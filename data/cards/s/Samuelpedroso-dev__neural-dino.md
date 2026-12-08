@@ -1,6 +1,6 @@
 # Samuelpedroso-dev/neural-dino
 
-⭐ 3 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Samuelpedroso-dev/neural-dino) · [官网](https://samuelpedroso-dev.github.io/neural-dino/) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Samuelpedroso-dev/neural-dino) · [官网](https://samuelpedroso-dev.github.io/neural-dino/) · 个人维护
 
 **用神经进化让神经网络自学习玩 Chrome 恐龙游戏的浏览器项目**
 

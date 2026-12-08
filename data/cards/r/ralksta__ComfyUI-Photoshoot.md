@@ -1,6 +1,6 @@
 # ralksta/ComfyUI-Photoshoot
 
-⭐ 294 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ralksta/ComfyUI-Photoshoot) · 个人维护
+⭐ 300 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ralksta/ComfyUI-Photoshoot) · 个人维护
 
 **ComfyUI 节点集：构建一次人物，生成保持一致的多图拍摄提示词系列**
 

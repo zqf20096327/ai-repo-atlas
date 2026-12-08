@@ -1,6 +1,6 @@
 # kasturibuilds/generative-loaders
 
-⭐ 247 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
+⭐ 248 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
 
 **React 加载态组件库：面向生成式界面的流式文本/占位动画**
 

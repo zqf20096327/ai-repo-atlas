@@ -1,6 +1,6 @@
 # lucidrains/locoformer
 
-⭐ 131 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
 
 **基于 Transformer-XL 的跨形态机器人运动模型库（wip）**
 

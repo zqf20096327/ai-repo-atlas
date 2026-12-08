@@ -1,6 +1,6 @@
 # uanu2002/TT-RSI
 
-⭐ 14 · Python · 推送 2026-11-30 · [GitHub](https://github.com/uanu2002/TT-RSI) · [官网](https://uanu2002.github.io/TT-RSI/) · 组织维护 · 中文 README
+⭐ 27 · Python · 推送 2026-11-30 · [GitHub](https://github.com/uanu2002/TT-RSI) · [官网](https://uanu2002.github.io/TT-RSI/) · 组织维护 · 中文 README
 
 **TT-RSI 论文官方代码库：测试时递归自我改进提升 LLM 推理**
 

@@ -1,6 +1,6 @@
 # redis-developer/langgraph-redis
 
-⭐ 246 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
+⭐ 247 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
 
 **为 LangGraph Agent 提供基于 Redis 的记忆与检查点存储库**
 

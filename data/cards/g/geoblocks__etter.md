@@ -1,6 +1,6 @@
 # geoblocks/etter
 
-⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
+⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
 
 **用 LLM 把自然语言位置查询解析为结构化地理过滤器**
 

@@ -1,6 +1,6 @@
 # cognicore-dev/cognicore-env
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
 
 **为 AI 编码 agent 提供本地持久记忆与会话交接的 MCP 服务器**
 

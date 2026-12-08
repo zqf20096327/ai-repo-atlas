@@ -1,6 +1,6 @@
 # K7so/K7so
 
-⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/K7so/K7so) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/K7so/K7so) · 个人维护 · 中文 README
 
 **给安全测试者的 Agent 自动化渗透测试平台**
 

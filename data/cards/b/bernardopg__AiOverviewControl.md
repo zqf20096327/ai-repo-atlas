@@ -1,6 +1,6 @@
 # bernardopg/AiOverviewControl
 
-⭐ 39 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
+⭐ 39 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
 
 **Dux Shell 插件：在状态栏汇总 40+ AI 提供商的额度与用量**
 

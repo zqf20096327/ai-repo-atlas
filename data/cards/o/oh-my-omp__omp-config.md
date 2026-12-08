@@ -1,6 +1,6 @@
 # oh-my-omp/omp-config
 
-⭐ 17 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/oh-my-omp/omp-config) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/oh-my-omp/omp-config) · 组织维护 · 中文 README
 
 **Oh My Pi 编码 agent 的版本化配置与插件清单仓库**
 

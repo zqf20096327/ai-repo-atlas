@@ -1,10 +1,10 @@
 # VersusControl/devops-ai-guidelines
 
-⭐ 1,585 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/VersusControl/devops-ai-guidelines) · [官网](https://versusincident.com) · 组织维护
+⭐ 1,586 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VersusControl/devops-ai-guidelines) · [官网](https://versusincident.com) · 组织维护
 
-**面向 DevOps 工程师的 AI 安全应用学习路线与指南集**
+**面向 DevOps 工程师的 AI 应用学习路径与安全指南**
 
-为 DevOps/SRE/平台/云工程师提供的 AI 学习路径仓库：五阶段路线图覆盖日常用 AI、CI/CD 集成、连接基础设施、agent 安全变更基础设施、生产运行 AI，每阶段附学习内容、项目示例（AWS + Stripe 支付平台上的 DevOps 助手）、完成判定与安全实践。另含存档区的多本指南/电子书（MCP、LangChain 日志 agent、SRE agent、评测等）。Phase 分阶段指南尚标注为即将提供。
+为 DevOps/SRE/平台/云工程师提供五阶段学习路线：从日常用 AI 辅助基础设施工作，到 CI/CD 集成、最小权限接入 AWS/Stripe、Agent 以 PR 形式提出变更，再到生产化运行。每阶段包含学习内容、项目实践（以 AWS 支付平台上的 DevOps assistant 为贯穿示例）、完成判定与安全实践。仓库另含各阶段指南与早期书籍/指南存档（可能过时）。MIT 许可，接受赞助。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 五阶段 AI 路线图，每阶段含学习内容、项目示例与安全实践
-- 贯穿 AWS + Stripe 支付平台 DevOps 助手的统一示例
-- 存档区含 MCP、LangChain agent、评测等多份指南与书籍
-- 面向 DevOps/SRE/平台/云工程师及团队负责人
+- 五阶段路线图，每阶段含学习内容、项目想法与 "Done when" 检查
+- 每阶段附带 AI 安全实践（隔离密钥、客户数据与生产环境）
+- 贯穿示例：AWS 上基于 Stripe 支付的 DevOps assistant
+- 提供多本早期书籍/指南存档（MCP、日志 Agent、评测等主题）
 
 ## 适用场景
 
-- 按路线图逐步把 AI 引入基础设施日常工作
-- 在 CI/CD 流水线中安全地加入 AI 审查步骤
-- 团队负责人寻找引入 AI 的分阶段安全方案
+- 按阶段学习在基础设施工作中引入 AI
+- 团队负责人寻找向团队安全引入 AI 的分步路径
+- 参考 Terraform 上下文包、AI 计划审查等项目实践
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `be2684616911` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `dcff3dba36b0` · [字段定义](../../DATASET.md)*

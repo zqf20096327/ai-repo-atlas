@@ -1,6 +1,6 @@
 # vancece/word-teacher
 
-⭐ 50 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/vancece/word-teacher) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/vancece/word-teacher) · 个人维护 · 中文 README
 
 **面向英语学习者的 AI 口语训练 Web 应用（对话+跟读+游戏）**
 

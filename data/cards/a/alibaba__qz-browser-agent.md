@@ -1,6 +1,6 @@
 # alibaba/qz-browser-agent
 
-⭐ 238 · HTML · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
+⭐ 239 · HTML · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
 
 **本地优先的 Chrome 浏览器 AI 代理：自动化、研究与数据提取**
 

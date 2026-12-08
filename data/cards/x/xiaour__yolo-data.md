@@ -1,6 +1,6 @@
 # xiaour/yolo-data
 
-⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/xiaour/yolo-data) · [官网](https://xiaour.github.io/yolo-data/) · 个人维护 · 中文 README
+⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xiaour/yolo-data) · [官网](https://xiaour.github.io/yolo-data/) · 个人维护 · 中文 README
 
 **企业级 Data Agent 平台：自然语言问数且每个数字可审计**
 

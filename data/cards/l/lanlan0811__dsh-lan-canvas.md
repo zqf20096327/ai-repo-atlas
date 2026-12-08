@@ -1,6 +1,6 @@
 # lanlan0811/dsh-lan-canvas
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://lanlan0811.github.io/dsh-lan-canvas) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://lanlan0811.github.io/dsh-lan-canvas) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：AI 生成 HTML 原型的无限画布工作台**
 

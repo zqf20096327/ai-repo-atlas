@@ -1,6 +1,6 @@
 # Illyism/dev-skills
 
-⭐ 27 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/Illyism/dev-skills) · [官网](https://il.ly/skills) · 个人维护
+⭐ 28 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/Illyism/dev-skills) · [官网](https://il.ly/skills) · 个人维护
 
 **面向 AI agent 的开发者与产品技能合集（SKILL.md 格式）**
 

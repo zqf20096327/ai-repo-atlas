@@ -1,6 +1,6 @@
 # computablefacts/cywise
 
-⭐ 20 · PHP · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/computablefacts/cywise) · [官网](https://cywise.io) · 组织维护
+⭐ 20 · PHP · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/computablefacts/cywise) · [官网](https://cywise.io) · 组织维护
 
 **面向中小企业/团队的自托管开源网络安全平台（漏洞扫描、加固、AI 助手）**
 

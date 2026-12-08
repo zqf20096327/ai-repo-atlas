@@ -1,6 +1,6 @@
 # cluaiz/cluaiz
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cluaiz/cluaiz) · [官网](https://cluaiz.com) · 组织维护
+⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cluaiz/cluaiz) · [官网](https://cluaiz.com) · 组织维护
 
 **本地 AI 推理引擎：多模态模型、agent 与统一 API 单进程运行**
 

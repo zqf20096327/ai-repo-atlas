@@ -1,6 +1,6 @@
 # lus-lang/lus
 
-⭐ 18 · C · 0BSD · 推送 2026-12-03 · [GitHub](https://github.com/lus-lang/lus) · [官网](https://lus.dev) · 个人维护
+⭐ 18 · C · 0BSD · 推送 2026-12-08 · [GitHub](https://github.com/lus-lang/lus) · [官网](https://lus.dev) · 个人维护
 
 **小型高效编程语言：让程序员快速上手开发程序**
 

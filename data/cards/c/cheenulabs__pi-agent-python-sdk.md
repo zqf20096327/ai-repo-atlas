@@ -1,6 +1,6 @@
 # cheenulabs/pi-agent-python-sdk
 
-⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cheenulabs/pi-agent-python-sdk) · [官网](https://pypi.org/project/pi-agent-python-sdk/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cheenulabs/pi-agent-python-sdk) · [官网](https://pypi.org/project/pi-agent-python-sdk/) · 组织维护
 
 **把终端编码 agent Pi 封装为 Python API 的社区 SDK**
 

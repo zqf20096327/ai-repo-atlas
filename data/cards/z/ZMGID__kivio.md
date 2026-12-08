@@ -1,6 +1,6 @@
 # ZMGID/kivio
 
-⭐ 606 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ZMGID/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地多 CLI 编排工作台：统一调度编码代理并内置 Rust Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

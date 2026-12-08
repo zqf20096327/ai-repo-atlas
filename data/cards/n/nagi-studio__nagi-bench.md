@@ -1,6 +1,6 @@
 # nagi-studio/nagi-bench
 
-⭐ 85 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
+⭐ 85 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
 **面向 LLM 用户与开发者的模型×Harness 同题盲评案例集**
 

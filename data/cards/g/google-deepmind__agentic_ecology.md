@@ -1,6 +1,6 @@
 # google-deepmind/agentic_ecology
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/agentic_ecology) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/agentic_ecology) · 组织维护
 
 **生态学（生物声学）数据处理的开源 agent 技能包**
 

@@ -1,6 +1,6 @@
 # rakgoorak/SuperAi-RAKKYXD
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护 · 中文 README
 
 **统一多家 AI 编程助手的本地优先桌面工作区**
 

@@ -1,6 +1,6 @@
 # Zhou-Shilin/Aether
 
-⭐ 798 · Kotlin · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Zhou-Shilin/Aether) · [官网](https://aether.baimoqilin.com) · 个人维护 · 中文 README
+⭐ 800 · Kotlin · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Zhou-Shilin/Aether) · [官网](https://aether.baimoqilin.com) · 个人维护 · 中文 README
 
 **面向 Android/iOS/macOS 的本地通用 AI Agent 应用**
 

@@ -1,6 +1,6 @@
 # vmiguellima/paperpuff
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vmiguellima/paperpuff) · [官网](https://paperpuff.me) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vmiguellima/paperpuff) · [官网](https://paperpuff.me) · 个人维护
 
 **为求职者本地定制、预览与导出针对不同职位的简历**
 

@@ -1,6 +1,6 @@
 # guicortei/feynman-technique
 
-⭐ 52 · Python · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/guicortei/feynman-technique) · [官网](https://dev.to/guicortei/feynman-never-wrote-basically-i-checked-all-88000-words-58bd) · 个人维护 · 中文 README
+⭐ 51 · Python · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/guicortei/feynman-technique) · [官网](https://dev.to/guicortei/feynman-never-wrote-basically-i-checked-all-88000-words-58bd) · 个人维护 · 中文 README
 
 **让 AI 用费曼式方法解释概念的 Agent Skill**
 

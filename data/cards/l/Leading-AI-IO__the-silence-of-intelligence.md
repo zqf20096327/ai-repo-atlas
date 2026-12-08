@@ -1,6 +1,6 @@
 # Leading-AI-IO/the-silence-of-intelligence
 
-⭐ 26 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护
+⭐ 26 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护
 
 **解读 Anthropic CEO Amodei 思想的 OSS 日/英电子书**
 

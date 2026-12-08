@@ -1,6 +1,6 @@
 # chyok/ollama-gui
 
-⭐ 282 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/chyok/ollama-gui) · [官网](https://chyok.github.io/ollama-gui/) · 个人维护
+⭐ 283 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/chyok/ollama-gui) · [官网](https://chyok.github.io/ollama-gui/) · 个人维护
 
 **给本地 Ollama 用户的单文件 Tkinter 图形聊天界面**
 

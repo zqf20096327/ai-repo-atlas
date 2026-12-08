@@ -1,6 +1,6 @@
 # microsoft/custom-monaco-copilot-demo
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/custom-monaco-copilot-demo) · 组织维护
+⭐ 52 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/custom-monaco-copilot-demo) · 组织维护
 
 **微软示例：基于 Monaco 与 OpenAI API 的 AI 辅助代码编辑器**
 

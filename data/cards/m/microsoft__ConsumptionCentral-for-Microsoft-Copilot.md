@@ -1,6 +1,6 @@
 # microsoft/ConsumptionCentral-for-Microsoft-Copilot
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot) · 组织维护
 
 **企业 FinOps 模板：统计各 Copilot 产品的额度消耗与成本**
 

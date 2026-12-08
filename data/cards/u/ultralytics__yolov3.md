@@ -1,6 +1,6 @@
 # ultralytics/yolov3
 
-⭐ 10,654 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护 · 中文 README
+⭐ 10,655 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护 · 中文 README
 
 **面向实时目标检测用户的 PyTorch 版 YOLOv3 训练推理库**
 

@@ -1,6 +1,6 @@
 # pelotech/smolbento
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pelotech/smolbento) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pelotech/smolbento) · 组织维护
 
 **在 smolvm microVM 中运行编码 agent 的沙箱命令行工具**
 

@@ -1,6 +1,6 @@
 # QwenLM/Qwen-RobotManip
 
-⭐ 188 · 推送 2026-06-29 · [GitHub](https://github.com/QwenLM/Qwen-RobotManip) · 组织维护 · 中文 README
+⭐ 189 · 推送 2026-06-29 · [GitHub](https://github.com/QwenLM/Qwen-RobotManip) · 组织维护 · 中文 README
 
 **机器人操作基础模型：面向研究者的 VLA 模型技术报告仓库**
 

@@ -1,6 +1,6 @@
 # nishtha-agarwal-211/Smart-Medicines
 
-⭐ 16 · JavaScript · 推送 2026-07-25 · [GitHub](https://github.com/nishtha-agarwal-211/Smart-Medicines) · 个人维护
+⭐ 15 · JavaScript · 推送 2026-07-25 · [GitHub](https://github.com/nishtha-agarwal-211/Smart-Medicines) · 个人维护
 
 **面向老年患者的 AI 用药管理助手：处方扫描、相互作用检测与提醒**
 

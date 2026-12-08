@@ -1,16 +1,16 @@
 # modelscope/DiffSynth-Studio
 
-⭐ 13,470 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
+⭐ 13,473 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
 
-**开源 Diffusion 模型推理与训练引擎，支持低显存运行**
+**给开发者的开源 Diffusion 模型推理与训练引擎**
 
-由 ModelScope 社区团队维护的 Diffusion 模型引擎，集成图像生成、视频生成、音频生成与画质评估类主流开源模型。关键机制包括跨磁盘/内存/显存的动态参数调度、NF4/INT8 等量化以降低推理与 LoRA 训练的显存需求、以及计算图驱动的分阶段训练。README 未给出完整安装步骤（页面外有 PyPI 与源码途径）；维护人力有限，新功能开发与 issue 响应速度受限制，旧版本功能不再维护。
+由 ModelScope 社区团队维护的 Diffusion 模型框架，集成图像、视频、音频生成及画质评估模型，提供推理与训练两条路径。核心机制包括跨磁盘/内存/显存的参数动态调度、NF4/INT8 等量化（含 EntroPack 压缩库）、低显存消费级 GPU 推理与 LoRA 训练、统一多 GPU 并行推理。README 说明当前开发者人手有限，新功能开发与 issue 响应速度受限；旧版本主要功能不再维护，需切换历史版本使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 集成图像/视频/音频生成与画质评估模型
-- 显存动态调度使消费级低显存 GPU 可运行大模型
-- NF4/INT8 量化支持推理与 LoRA 训练
-- 统一多 GPU 并行推理与 EntroPack 张量压缩后端
+- 集成图像/视频/音频生成与画质评估的开源 Diffusion 模型
+- 显存动态调度与 NF4/INT8 量化，低显存 GPU 可运行大模型
+- 支持推理的模型基本均可训练（基模型/LoRA/Adapter），并提供分阶段拆分训练
+- 提供统一 QuantizeConfig 量化入口与多 GPU 并行推理
 
 ## 适用场景
 
 - 在消费级 GPU 上运行大型扩散模型推理
-- 对扩散模型做 LoRA 微调训练
-- 生成/编辑图像、视频与音乐内容
+- 为图像/视频/音频生成模型做 LoRA 或全量训练
+- 在 ComfyUI 中以节点形式搭建生成工作流
+- 加载量化模型降低显存占用
 
 ## 场景标签
 
@@ -45,7 +46,7 @@
 
 > L16: Welcome to the magical world of Diffusion models! DiffSynth-Studio is an open-source Diffusion model engine develop
 > L20: * Model Support: The framework integrates mainstream open-source Diffusion models, covering image generation, video
-> L21: * VRAM Management: Dynamically schedules model parameters across disk, memory, and VRAM, allowing consumer-grade GP
+> L23: * Arbitrary Training: Almost every model that supports inference also supports training, whether base models, LoRAs
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b8cdc5c5823e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3397666dc466` · [字段定义](../../DATASET.md)*

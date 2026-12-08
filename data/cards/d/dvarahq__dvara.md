@@ -1,6 +1,6 @@
 # dvarahq/dvara
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dvarahq/dvara) · [官网](https://dvarahq.com) · 组织维护
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dvarahq/dvara) · [官网](https://dvarahq.com) · 组织维护
 
 **给开发者的 LLM 调用治理网关：策略、PII、审计**
 

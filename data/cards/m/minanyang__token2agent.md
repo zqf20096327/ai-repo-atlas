@@ -1,6 +1,6 @@
 # minanyang/token2agent
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
 
 **面向 AI/LLM 工程初学者的系统化学习路线图站点**
 

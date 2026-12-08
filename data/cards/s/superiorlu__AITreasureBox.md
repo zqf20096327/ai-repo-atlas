@@ -1,6 +1,6 @@
 # superiorlu/AITreasureBox
 
-⭐ 936 · Ruby · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
+⭐ 936 · Ruby · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
 
 **自动更新的 AI 实用仓库/工具/论文/教程收藏清单**
 

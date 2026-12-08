@@ -1,6 +1,6 @@
 # mlapaglia/OpenAlprWebhookProcessor
 
-⭐ 25 · C# · 推送 2026-12-06 · [GitHub](https://github.com/mlapaglia/OpenAlprWebhookProcessor) · [官网](https://ipcamtalk.com/threads/openalpr-webhook-processor-for-ip-cameras.53364/) · 个人维护
+⭐ 25 · C# · 推送 2026-12-07 · [GitHub](https://github.com/mlapaglia/OpenAlprWebhookProcessor) · [官网](https://ipcamtalk.com/threads/openalpr-webhook-processor-for-ip-cameras.53364/) · 个人维护
 
 **处理 OpenALPR webhooks 的车牌检测管理与摄像头叠加系统**
 

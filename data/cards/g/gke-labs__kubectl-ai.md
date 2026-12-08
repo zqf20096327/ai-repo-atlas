@@ -1,6 +1,6 @@
 # gke-labs/kubectl-ai
 
-⭐ 7,611 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gke-labs/kubectl-ai) · 组织维护
+⭐ 7,612 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gke-labs/kubectl-ai) · 组织维护
 
 **面向 Kubernetes 用户的 AI CLI 助手，将自然语言转为 K8s 操作**
 

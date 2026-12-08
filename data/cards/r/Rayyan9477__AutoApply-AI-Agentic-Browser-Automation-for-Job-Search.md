@@ -1,6 +1,6 @@
 # Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search
 
-⭐ 82 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
+⭐ 84 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
 
 **面向求职者的 AI 副驾：找职位、评分简历、生成定制申请材料**
 

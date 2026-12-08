@@ -1,6 +1,6 @@
 # epoko77-ai/im-not-ai
 
-⭐ 6,940 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/epoko77-ai/im-not-ai) · [官网](https://imnotai.kr) · 个人维护
+⭐ 6,953 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/epoko77-ai/im-not-ai) · [官网](https://imnotai.kr) · 个人维护
 
 **给韩语写作者的 AI 痕迹润色技能：去除译腔与机械句式**
 

@@ -1,6 +1,6 @@
 # oleeai/gen-ai-101
 
-⭐ 105 · JavaScript · 推送 2026-07-14 · [GitHub](https://github.com/oleeai/gen-ai-101) · [官网](https://www.olee.ai) · 组织维护
+⭐ 106 · JavaScript · 推送 2026-07-14 · [GitHub](https://github.com/oleeai/gen-ai-101) · [官网](https://www.olee.ai) · 组织维护
 
 **Node.js 生成式 AI 入门教学示例集与认证测评**
 

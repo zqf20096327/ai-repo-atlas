@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Spark-X2.6-4B
 
-⭐ 5 · Python · 推送 2026-10-22 · [GitHub](https://github.com/47thtechcorner/RayCodes_Spark-X2.6-4B) · [官网](https://youtu.be/xAdzUb7uBss) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 Python 代码修复 agent，基于 Spark-X2.6-4B 模型**
 

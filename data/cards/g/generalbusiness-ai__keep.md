@@ -1,6 +1,6 @@
 # generalbusiness-ai/keep
 
-⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/generalbusiness-ai/keep) · [官网](https://docs.keepnotes.ai/guides/quickstart/) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/generalbusiness-ai/keep) · [官网](https://docs.keepnotes.ai/guides/quickstart/) · 组织维护
 
 **为 AI agent 提供反思式语义记忆存储与检索的工具**
 

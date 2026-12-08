@@ -1,6 +1,6 @@
 # alvarolorentedev/opencode-mobile
 
-⭐ 390 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/alvarolorentedev/opencode-mobile) · [官网](https://getopencode.app/) · 个人维护
+⭐ 391 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/alvarolorentedev/opencode-mobile) · [官网](https://getopencode.app/) · 个人维护
 
 **为已用 OpenCode 的开发者提供移动端管理 agent 会话的客户端**
 

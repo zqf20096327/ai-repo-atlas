@@ -1,6 +1,6 @@
 # idris-botics/stepscribe-cad
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/idris-botics/stepscribe-cad) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/idris-botics/stepscribe-cad) · 个人维护
 
 **为设计新手把 STEP CAD 文件转为 LLM 可读上下文包**
 

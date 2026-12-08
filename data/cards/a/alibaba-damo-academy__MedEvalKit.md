@@ -1,6 +1,6 @@
 # alibaba-damo-academy/MedEvalKit
 
-⭐ 271 · Python · 推送 2026-02-24 · [GitHub](https://github.com/alibaba-damo-academy/MedEvalKit) · [官网](https://alibaba-damo-academy.github.io/lingshu/) · 组织维护 · 中文 README
+⭐ 272 · Python · 推送 2026-02-24 · [GitHub](https://github.com/alibaba-damo-academy/MedEvalKit) · [官网](https://alibaba-damo-academy.github.io/lingshu/) · 组织维护 · 中文 README
 
 **面向医疗大模型（LMM/LLM）的统一评测框架**
 

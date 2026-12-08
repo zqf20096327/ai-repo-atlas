@@ -1,6 +1,6 @@
 # snap-stanford/memorilla
 
-⭐ 1,712 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/snap-stanford/memorilla) · [官网](https://memory.stanford.edu) · 组织维护
+⭐ 1,718 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/snap-stanford/memorilla) · [官网](https://memory.stanford.edu) · 组织维护
 
 **面向 LLM 的潜在语义记忆系统：把文档集合压缩为 16 个记忆 token**
 

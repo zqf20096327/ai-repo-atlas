@@ -1,6 +1,6 @@
 # Zer0Qing/Muse
 
-⭐ 107 · Kotlin · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Zer0Qing/Muse) · [官网](https://museai.ltd) · 个人维护 · 中文 README
+⭐ 109 · Kotlin · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Zer0Qing/Muse) · [官网](https://museai.ltd) · 个人维护 · 中文 README
 
 **Android 本地优先个人 AI 助手：多模型聊天、记忆与真机自动化**
 

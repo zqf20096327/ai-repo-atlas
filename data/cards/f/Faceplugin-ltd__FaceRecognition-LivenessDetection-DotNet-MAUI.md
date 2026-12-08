@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI
 
-⭐ 53 · C# · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 54 · C# · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **给 .NET MAUI 开发者的设备端人脸识别与活体检测 SDK**
 

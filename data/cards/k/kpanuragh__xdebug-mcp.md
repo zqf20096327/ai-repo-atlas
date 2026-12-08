@@ -1,6 +1,6 @@
 # kpanuragh/xdebug-mcp
 
-⭐ 30 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kpanuragh/xdebug-mcp) · [官网](https://www.npmjs.com/package/xdebug-mcp) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kpanuragh/xdebug-mcp) · [官网](https://www.npmjs.com/package/xdebug-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 协议直接调试 PHP 的 Xdebug 服务器**
 

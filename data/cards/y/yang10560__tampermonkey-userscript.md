@@ -1,6 +1,6 @@
 # yang10560/tampermonkey-userscript
 
-⭐ 89 · JavaScript · 推送 2026-08-12 · [GitHub](https://github.com/yang10560/tampermonkey-userscript) · [官网](https://greasyfork.org/zh-CN/scripts/459997) · 个人维护 · 中文 README
+⭐ 88 · JavaScript · 推送 2026-08-12 · [GitHub](https://github.com/yang10560/tampermonkey-userscript) · [官网](https://greasyfork.org/zh-CN/scripts/459997) · 个人维护 · 中文 README
 
 **油猴用户脚本集合：含 ChatGPT 搜索引擎侧栏等浏览器增强脚本**
 

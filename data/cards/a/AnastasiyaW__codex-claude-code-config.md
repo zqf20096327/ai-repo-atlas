@@ -1,6 +1,6 @@
 # AnastasiyaW/codex-claude-code-config
 
-⭐ 218 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AnastasiyaW/codex-claude-code-config) · 个人维护
+⭐ 218 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AnastasiyaW/codex-claude-code-config) · 个人维护
 
 **给使用 Claude Code/Codex 的开发者的 agent 配置系统**
 

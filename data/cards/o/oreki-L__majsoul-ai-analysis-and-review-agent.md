@@ -1,6 +1,6 @@
 # oreki-L/majsoul-ai-analysis-and-review-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/oreki-L/majsoul-ai-analysis-and-review-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **雀魂玩家浏览器扩展：用自配 LLM 讲解每手牌的取舍**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

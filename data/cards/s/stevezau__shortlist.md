@@ -1,6 +1,6 @@
 # stevezau/shortlist
 
-⭐ 115 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
 **为 Plex 每个用户生成私人推荐行的 Docker 应用**
 

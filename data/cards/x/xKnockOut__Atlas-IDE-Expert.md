@@ -1,6 +1,6 @@
 # xKnockOut/Atlas-IDE-Expert
 
-⭐ 16 · Pascal · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
+⭐ 16 · Pascal · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
 
 **给 Delphi 开发者的 RAD Studio 插件：代码分析、补全与 MCP 接入**
 

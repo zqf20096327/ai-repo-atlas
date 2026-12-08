@@ -1,6 +1,6 @@
 # VectifyAI/PageIndex
 
-⭐ 40,888 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
+⭐ 40,919 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
 
 **给开发者的无向量、基于推理的文档 RAG 检索引擎**
 

@@ -1,6 +1,6 @@
 # pzc2004/HSR_Nous
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
 
 **《崩坏：星穹铁道》战斗模拟与配装优化的可复现实验环境**
 

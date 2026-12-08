@@ -1,6 +1,6 @@
 # raoufb3n/claude-code-wrapped
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/raoufb3n/claude-code-wrapped) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/raoufb3n/claude-code-wrapped) · [官网](https://claude-code-wrapped-beta.vercel.app) · 个人维护
 
 **为 Claude Code 用户生成年度使用统计的 Spotify Wrapped 风格图片**
 

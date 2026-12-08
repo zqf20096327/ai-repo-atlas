@@ -1,6 +1,6 @@
 # JeffWang0325/Image-Identification-for-Self-Driving-Cars
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JeffWang0325/Image-Identification-for-Self-Driving-Cars) · 个人维护 · 中文 README
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/JeffWang0325/Image-Identification-for-Self-Driving-Cars) · 个人维护 · 中文 README
 
 **自动驾驶影像识别桌面应用：YOLOv5 检测加红绿灯/标志分类**
 

@@ -1,6 +1,6 @@
 # gellston/MrD-Release
 
-⭐ 21 · MIT · 推送 2025-12-11 · [GitHub](https://github.com/gellston/MrD-Release) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C# WPF 图像标注与训练工具：标注分类数据集并训练模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

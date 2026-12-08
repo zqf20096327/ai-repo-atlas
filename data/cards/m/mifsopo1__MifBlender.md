@@ -1,6 +1,6 @@
 # mifsopo1/MifBlender
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
+⭐ 135 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
 
 **在运行中的 Blender 内工作的 AI 助手：437 个带类型检查的 MCP 工具**
 

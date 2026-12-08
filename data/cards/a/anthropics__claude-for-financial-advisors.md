@@ -1,6 +1,6 @@
 # anthropics/claude-for-financial-advisors
 
-⭐ 197 · HTML · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/claude-for-financial-advisors) · 组织维护
+⭐ 198 · HTML · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/claude-for-financial-advisors) · 组织维护
 
 **给财务顾问的 Claude Cowork 插件：8 个可运行工作流**
 

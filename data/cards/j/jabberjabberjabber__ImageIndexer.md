@@ -1,6 +1,6 @@
 # jabberjabberjabber/ImageIndexer
 
-⭐ 403 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/jabberjabberjabber/ImageIndexer) · 个人维护
+⭐ 404 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/jabberjabberjabber/ImageIndexer) · 个人维护
 
 **本地视觉模型为图片生成关键词与说明并写入元数据**
 

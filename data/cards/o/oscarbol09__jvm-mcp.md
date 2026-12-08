@@ -1,6 +1,6 @@
 # oscarbol09/jvm-mcp
 
-⭐ 11 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oscarbol09/jvm-mcp) · [官网](https://oscarbol09.github.io/jvm-mcp/) · 个人维护
+⭐ 10 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oscarbol09/jvm-mcp) · [官网](https://oscarbol09.github.io/jvm-mcp/) · 个人维护
 
 **给 Claude/Cursor 等 AI 助手提供 JVM 运行时诊断数据的 MCP 服务器**
 

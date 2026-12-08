@@ -1,6 +1,6 @@
 # backblaze-labs/b2-mcp
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/backblaze-labs/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/backblaze-labs/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
 
 **让 MCP 兼容 AI 客户端安全操作 Backblaze B2 存储的服务器**
 

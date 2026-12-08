@@ -1,6 +1,6 @@
 # alegauss/modelado
 
-⭐ 4 · C# · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/alegauss/modelado) · [官网](https://alegauss.com/modelado/) · 个人维护
+⭐ 5 · C# · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/alegauss/modelado) · [官网](https://alegauss.com/modelado/) · 个人维护
 
 **Windows 用户在本地把照片转成 3D 模型的 AI 应用**
 

@@ -1,6 +1,6 @@
 # Miragon/design-iq
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
 
 **给团队提供基于 Git 的实时协作建模工作区，AI 经 MCP 参与编辑**
 

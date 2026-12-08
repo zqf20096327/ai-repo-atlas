@@ -1,6 +1,6 @@
 # atalantahq/atalanta
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/atalantahq/atalanta) · [官网](https://atalanta.sh) · 组织维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/atalantahq/atalanta) · [官网](https://atalanta.sh) · 组织维护
 
 **YAML 编写移动/Web/API 测试的 Rust 单二进制测试运行器**
 

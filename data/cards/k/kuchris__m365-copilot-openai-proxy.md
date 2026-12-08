@@ -1,6 +1,6 @@
 # kuchris/m365-copilot-openai-proxy
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kuchris/m365-copilot-openai-proxy) · 个人维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kuchris/m365-copilot-openai-proxy) · 个人维护
 
 **本地代理：把 M365 Copilot 封装为 OpenAI 兼容 API**
 

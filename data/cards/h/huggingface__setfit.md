@@ -1,6 +1,6 @@
 # huggingface/setfit
 
-⭐ 2,875 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/setfit) · [官网](https://hf.co/docs/setfit) · 组织维护
+⭐ 2,876 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/setfit) · [官网](https://hf.co/docs/setfit) · 组织维护
 
 **Sentence Transformers 少样本微调框架，无需提示词**
 

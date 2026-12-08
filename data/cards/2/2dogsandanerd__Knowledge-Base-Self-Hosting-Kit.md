@@ -1,6 +1,6 @@
 # 2dogsandanerd/Knowledge-Base-Self-Hosting-Kit
 
-⭐ 355 · Python · NOASSERTION · 推送 2026-03-14 · [GitHub](https://github.com/2dogsandanerd/Knowledge-Base-Self-Hosting-Kit) · 个人维护
+⭐ 356 · Python · NOASSERTION · 推送 2026-03-14 · [GitHub](https://github.com/2dogsandanerd/Knowledge-Base-Self-Hosting-Kit) · 个人维护
 
 **自托管 RAG 知识库套件：本地摄取文档与代码并语义查询**
 

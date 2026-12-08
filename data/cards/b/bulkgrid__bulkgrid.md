@@ -1,6 +1,6 @@
 # bulkgrid/bulkgrid
 
-⭐ 92 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/bulkgrid/bulkgrid) · [官网](https://bulkgrid.com) · 组织维护
+⭐ 91 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/bulkgrid/bulkgrid) · [官网](https://bulkgrid.com) · 组织维护
 
 **为应用与 AI agent 提供网页搜索、抓取与索引检索的开发者工具**
 

@@ -1,6 +1,6 @@
 # DeepL/deepl-cli
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/DeepL/deepl-cli) · [官网](https://www.deepl.com) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DeepL/deepl-cli) · [官网](https://www.deepl.com) · 组织维护
 
 **面向开发者的 DeepL 翻译/写作 API 命令行客户端**
 

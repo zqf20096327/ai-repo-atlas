@@ -1,6 +1,6 @@
 # CloudDefenseAI/secure-agents-md
 
-⭐ 15 · MIT · 推送 2026-05-19 · [GitHub](https://github.com/CloudDefenseAI/secure-agents-md) · 组织维护
+⭐ 16 · MIT · 推送 2026-05-19 · [GitHub](https://github.com/CloudDefenseAI/secure-agents-md) · 组织维护
 
 **给 AI 编码代理的安全工作协议模板：加固版 AGENTS.md**
 

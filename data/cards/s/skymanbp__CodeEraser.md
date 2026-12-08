@@ -1,6 +1,6 @@
 # skymanbp/CodeEraser
 
-⭐ 16 · Haskell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/skymanbp/CodeEraser) · [官网](https://codeeraser.dev) · 个人维护 · 中文 README
+⭐ 16 · Haskell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/skymanbp/CodeEraser) · [官网](https://codeeraser.dev) · 个人维护 · 中文 README
 
 **拦截 agent 重复/膨胀写入的确定性写时守卫与代码质量工具**
 

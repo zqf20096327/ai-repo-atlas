@@ -1,6 +1,6 @@
 # aeewws/codex-mobile-oneapk
 
-⭐ 27 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aeewws/codex-mobile-oneapk) · 个人维护 · 中文 README
+⭐ 28 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aeewws/codex-mobile-oneapk) · 个人维护 · 中文 README
 
 **把本地 Codex 运行时打包进单 APK 的 Android 手机客户端**
 

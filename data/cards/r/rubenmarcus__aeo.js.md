@@ -1,6 +1,6 @@
 # rubenmarcus/aeo.js
 
-⭐ 150 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/rubenmarcus/aeo.js) · [官网](https://aeojs.org) · 个人维护
+⭐ 151 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/rubenmarcus/aeo.js) · [官网](https://aeojs.org) · 个人维护
 
 **面向 AI 搜索引擎的站点优化工具：生成 llms.txt 等发现性文件**
 

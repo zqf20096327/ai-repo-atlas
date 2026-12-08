@@ -1,6 +1,6 @@
 # yc-software/qm
 
-⭐ 16,414 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
+⭐ 16,505 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
 
 **团队可自托管的多人 agent 运行框架，接 Slack 与 Web**
 

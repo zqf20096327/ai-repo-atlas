@@ -1,6 +1,6 @@
 # mozilla-ai/otari
 
-⭐ 1,056 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mozilla-ai/otari) · [官网](https://otari.ai/) · 组织维护 · 中文 README
+⭐ 1,083 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mozilla-ai/otari) · [官网](https://otari.ai/) · 组织维护 · 中文 README
 
 **自托管的 AI 网关：一个端点接 40+ 模型供应商**
 

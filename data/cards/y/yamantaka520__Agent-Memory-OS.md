@@ -1,6 +1,6 @@
 # yamantaka520/Agent-Memory-OS
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/yamantaka520/Agent-Memory-OS) · [官网](https://pypi.org/project/agent-memory-os/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/yamantaka520/Agent-Memory-OS) · [官网](https://pypi.org/project/agent-memory-os/) · 个人维护
 
 **面向 AI agent 团队的本地优先共享记忆引擎，带 ACL 与 MCP 服务**
 

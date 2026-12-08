@@ -1,6 +1,6 @@
 # Institut-du-Numerique-Responsable/green-claude
 
-⭐ 92 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [官网](https://institut-du-numerique-responsable.github.io/green-claude/) · 组织维护
+⭐ 93 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [官网](https://institut-du-numerique-responsable.github.io/green-claude/) · 组织维护
 
 **让 Claude Code 按绿色软件规则写代码并提供本地生态审计的技能插件**
 

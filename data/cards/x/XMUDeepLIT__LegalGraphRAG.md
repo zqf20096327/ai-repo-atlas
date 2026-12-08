@@ -1,6 +1,6 @@
 # XMUDeepLIT/LegalGraphRAG
 
-⭐ 75 · Python · 推送 2026-10-31 · [GitHub](https://github.com/XMUDeepLIT/LegalGraphRAG) · [官网](https://arxiv.org/abs/2605.28120) · 组织维护 · 中文 README
+⭐ 76 · Python · 推送 2026-10-31 · [GitHub](https://github.com/XMUDeepLIT/LegalGraphRAG) · [官网](https://arxiv.org/abs/2605.28120) · 组织维护 · 中文 README
 
 **法律判决预测的多智能体图检索 RAG 评测框架（ACL'26 论文官方代码）**
 

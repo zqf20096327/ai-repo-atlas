@@ -1,6 +1,6 @@
 # recursionpharma/gflownet
 
-⭐ 294 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/recursionpharma/gflownet) · 组织维护
+⭐ 295 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/recursionpharma/gflownet) · 组织维护
 
 **面向图与分子数据的 GFlowNet 训练与环境库**
 

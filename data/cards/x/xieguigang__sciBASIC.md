@@ -1,6 +1,6 @@
 # xieguigang/sciBASIC
 
-⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
+⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
 
 **VB.NET 科学计算运行时：数据科学、深度学习与 LLM 推理脚本化**
 

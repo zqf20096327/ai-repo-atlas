@@ -1,6 +1,6 @@
 # vicfei/awesome-jev-prompts
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
 
 **Jev 类型化决策模型的提问模式与校准笔记策展清单**
 

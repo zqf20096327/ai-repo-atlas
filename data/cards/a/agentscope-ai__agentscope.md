@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope
 
-⭐ 37,249 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/agentscope-ai/agentscope) · [官网](https://docs.agentscope.io/) · 组织维护 · 中文 README
+⭐ 37,289 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentscope-ai/agentscope) · [官网](https://docs.agentscope.io/) · 组织维护 · 中文 README
 
 **构建与运行多模态 LLM agent 的开发者框架及配套服务**
 

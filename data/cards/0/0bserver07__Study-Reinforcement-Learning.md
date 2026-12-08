@@ -1,6 +1,6 @@
 # 0bserver07/Study-Reinforcement-Learning
 
-⭐ 168 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/0bserver07/Study-Reinforcement-Learning) · [官网](https://rl.yad.codes) · 个人维护
+⭐ 169 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/0bserver07/Study-Reinforcement-Learning) · [官网](https://rl.yad.codes) · 个人维护
 
 **RL 与 LLM 对齐的学习笔记与讲义集，面向学习者**
 

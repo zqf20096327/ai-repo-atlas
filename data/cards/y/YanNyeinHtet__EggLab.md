@@ -1,6 +1,6 @@
 # YanNyeinHtet/EggLab
 
-⭐ 85 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/YanNyeinHtet/EggLab) · [官网](https://github.com/YanNyeinHtet/EggLab/releases/latest) · 个人维护
+⭐ 84 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/YanNyeinHtet/EggLab) · [官网](https://github.com/YanNyeinHtet/EggLab/releases/latest) · 个人维护
 
 **Windows 本地 AI 图像生成编辑器：为 PhotoCraft 驱动设计代理**
 

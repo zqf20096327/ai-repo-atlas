@@ -1,6 +1,6 @@
 # raphaeltm/simple-agent-manager
 
-⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 组织维护
+⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 组织维护
 
 **自托管云平台上并行管理多个编码 agent 的协调工具**
 

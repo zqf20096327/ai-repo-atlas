@@ -1,6 +1,6 @@
 # afiaka87/clip-guided-diffusion
 
-⭐ 457 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/afiaka87/clip-guided-diffusion) · 个人维护
+⭐ 456 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/afiaka87/clip-guided-diffusion) · 个人维护
 
 **CLI/Python 模块：用扩散模型+CLIP 从文本生成图像**
 

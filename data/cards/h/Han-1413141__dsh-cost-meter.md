@@ -1,6 +1,6 @@
 # Han-1413141/dsh-cost-meter
 
-⭐ 801 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
+⭐ 804 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
 **DSH 插件：追踪会话与模型的成本、令牌与配额**
 

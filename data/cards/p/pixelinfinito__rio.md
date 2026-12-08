@@ -1,6 +1,6 @@
 # pixelinfinito/rio
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
 
 **终端优先的开源 AI 代码审查 CLI 与 TUI**
 

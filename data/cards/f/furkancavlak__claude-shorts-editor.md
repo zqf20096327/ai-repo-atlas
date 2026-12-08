@@ -1,6 +1,6 @@
 # furkancavlak/claude-shorts-editor
 
-⭐ 5 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/furkancavlak/claude-shorts-editor) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/furkancavlak/claude-shorts-editor) · 个人维护
 
 **让个人 Claude Code 代理从原始录像剪辑竖版 Short 的本地剪辑引擎**
 

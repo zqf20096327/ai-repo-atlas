@@ -1,6 +1,6 @@
 # Curated-Awesome-Lists/awesome-ai-music-generation
 
-⭐ 514 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) · 组织维护
+⭐ 515 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) · 组织维护
 
 **AI 音乐生成资源策展清单：项目、论文、课程与书籍**
 

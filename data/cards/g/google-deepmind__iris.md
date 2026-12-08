@@ -1,6 +1,6 @@
 # google-deepmind/iris
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/google-deepmind/iris) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/iris) · 组织维护
 
 **分布式黑盒优化库：大规模进化方法训练神经网络**
 

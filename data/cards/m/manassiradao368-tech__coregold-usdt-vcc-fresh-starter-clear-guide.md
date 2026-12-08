@@ -1,6 +1,6 @@
 # manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide
 
-⭐ 63 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 70 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向新手的 CoreGold 虚拟卡开卡与钱包绑定教程**
 

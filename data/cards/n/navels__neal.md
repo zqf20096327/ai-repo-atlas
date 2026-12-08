@@ -1,6 +1,6 @@
 # navels/neal
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/navels/neal) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/navels/neal) · 个人维护
 
 **规划驱动的多智能体编码循环工具：planner/coder/reviewer 协作实现计划**
 

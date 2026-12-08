@@ -1,6 +1,6 @@
 # 0dayInc/pwn
 
-⭐ 102 · Ruby · MIT · 推送 2026-12-04 · [GitHub](https://github.com/0dayInc/pwn) · [官网](https://github.com/0dayinc/pwn) · 组织维护
+⭐ 103 · Ruby · MIT · 推送 2026-12-07 · [GitHub](https://github.com/0dayInc/pwn) · [官网](https://github.com/0dayinc/pwn) · 组织维护
 
 **给红队与渗透测试者的开源安全自动化 Ruby 工具包，附 AI agent**
 

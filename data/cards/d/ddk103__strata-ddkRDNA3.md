@@ -1,6 +1,6 @@
 # ddk103/strata-ddkRDNA3
 
-⭐ 9 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ddk103/strata-ddkRDNA3) · 个人维护
+⭐ 9 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ddk103/strata-ddkRDNA3) · 个人维护
 
 **面向 AMD RX 7900 XTX 的 Strata 调优分叉与实测记录**
 

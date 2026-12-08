@@ -1,6 +1,6 @@
 # yaojingang/boss-ai
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
 
 **给团队的 AI 用量台账与 OKR 目标管理系统**
 

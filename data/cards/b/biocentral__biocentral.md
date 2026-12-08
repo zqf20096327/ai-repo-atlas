@@ -1,6 +1,6 @@
 # biocentral/biocentral
 
-⭐ 20 · Dart · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/biocentral/biocentral) · [官网](https://app.biocentral.cloud/) · 组织维护
+⭐ 20 · Dart · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/biocentral/biocentral) · [官网](https://app.biocentral.cloud/) · 组织维护
 
 **面向生物医学数据与机器学习连接的科研平台（Web+Python API）**
 

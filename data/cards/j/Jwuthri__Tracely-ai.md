@@ -1,6 +1,6 @@
 # Jwuthri/Tracely-ai
 
-⭐ 1,118 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Jwuthri/Tracely-ai) · [官网](https://tracely-ai.com) · 个人维护
+⭐ 1,117 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Jwuthri/Tracely-ai) · [官网](https://tracely-ai.com) · 个人维护
 
 **面向 AI agent 的 trace 原生 CI/CD：生产失败转为回归测试并拦截 PR**
 

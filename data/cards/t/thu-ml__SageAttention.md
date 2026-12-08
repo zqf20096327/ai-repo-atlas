@@ -1,6 +1,6 @@
 # thu-ml/SageAttention
 
-⭐ 4,034 · Cuda · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/thu-ml/SageAttention) · [官网](https://arxiv.org/abs/2410.02367) · 组织维护
+⭐ 4,038 · Cuda · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/thu-ml/SageAttention) · [官网](https://arxiv.org/abs/2410.02367) · 组织维护
 
 **为 LLM 与图像/视频模型提供量化 Attention 推理加速内核**
 

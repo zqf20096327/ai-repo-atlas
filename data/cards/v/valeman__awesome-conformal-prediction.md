@@ -1,6 +1,6 @@
 # valeman/awesome-conformal-prediction
 
-⭐ 1,352 · 推送 2026-12-05 · [GitHub](https://github.com/valeman/awesome-conformal-prediction) · 个人维护
+⭐ 1,353 · 推送 2026-12-05 · [GitHub](https://github.com/valeman/awesome-conformal-prediction) · 个人维护
 
 **共形预测资源策展清单：教程/论文/库导航**
 

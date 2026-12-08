@@ -1,6 +1,6 @@
 # microsoft/multi-agent-marketplace
 
-⭐ 201 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/multi-agent-marketplace) · [官网](https://microsoft.github.io/multi-agent-marketplace/) · 组织维护
+⭐ 202 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/multi-agent-marketplace) · [官网](https://microsoft.github.io/multi-agent-marketplace/) · 组织维护
 
 **模拟 LLM 买家/卖家 agent 市场的 Python 框架**
 

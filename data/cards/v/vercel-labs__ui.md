@@ -1,6 +1,6 @@
 # vercel-labs/ui
 
-⭐ 8,690 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vercel-labs/ui) · [官网](https://ui-sdk.dev) · 组织维护
+⭐ 8,751 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/vercel-labs/ui) · [官网](https://ui-sdk.dev) · 组织维护
 
 **供 AI agent 驱动构建 UI 的无头组件行为库**
 

@@ -1,6 +1,6 @@
 # kafein-technology/KAI-Flow
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kafein-technology/KAI-Flow) · [官网](https://kaiflow.io) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kafein-technology/KAI-Flow) · [官网](https://kaiflow.io) · 组织维护
 
 **节点式可视化 AI 工作流编排平台，用于搭建 LLM/Agent/RAG 应用**
 

@@ -1,6 +1,6 @@
 # esimov/caire
 
-⭐ 10,934 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/esimov/caire) · 个人维护
+⭐ 10,935 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/esimov/caire) · 个人维护
 
 **基于 seam carving 的内容感知图像缩放 CLI 工具与库**
 

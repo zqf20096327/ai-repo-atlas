@@ -1,6 +1,6 @@
 # sgl-project/rbg
 
-⭐ 319 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
+⭐ 320 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
 
 **面向开发者的 Kubernetes CRD，编排多角色 LLM 推理服务**
 

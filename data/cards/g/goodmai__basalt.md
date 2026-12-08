@@ -1,6 +1,6 @@
 # goodmai/basalt
 
-⭐ 11 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
+⭐ 16 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
 
 **把 Mac 变成本地 LLM 服务器的 Swift 推理服务**
 

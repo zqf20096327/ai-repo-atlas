@@ -1,6 +1,6 @@
 # wq19901103wq/wechat-mac-rpa
 
-⭐ 165 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wq19901103wq/wechat-mac-rpa) · [官网](https://wq19901103wq.github.io/wechat-mac-rpa/) · 个人维护 · 中文 README
+⭐ 165 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wq19901103wq/wechat-mac-rpa) · [官网](https://wq19901103wq.github.io/wechat-mac-rpa/) · 个人维护 · 中文 README
 
 **macOS 微信 GUI 自动化 Bot：视觉感知+LLM Agent 自动回复**
 

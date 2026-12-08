@@ -1,6 +1,6 @@
 # Mellowing-Potato/yanji-geo-saas
 
-⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
 
 **面向 GEO 代运营团队的自部署 AI 搜索优化项目工作台**
 

@@ -1,6 +1,6 @@
 # newnol/awesome-openwebui-stack
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/newnol/awesome-openwebui-stack) · [官网](https://newnol.github.io/awesome-openwebui-stack/#/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/newnol/awesome-openwebui-stack) · [官网](https://newnol.github.io/awesome-openwebui-stack/#/) · 个人维护
 
 **Open WebUI 生态工具与集成栈的策展目录**
 

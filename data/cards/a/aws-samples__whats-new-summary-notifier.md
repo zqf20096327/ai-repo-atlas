@@ -1,6 +1,6 @@
 # aws-samples/whats-new-summary-notifier
 
-⭐ 50 · TypeScript · MIT-0 · 推送 2026-12-06 · [GitHub](https://github.com/aws-samples/whats-new-summary-notifier) · 组织维护
+⭐ 50 · TypeScript · MIT-0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/whats-new-summary-notifier) · 组织维护
 
 **AWS 官方示例：多语言摘要 AWS What's New 并推送 Slack/Teams**
 

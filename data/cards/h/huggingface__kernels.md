@@ -1,6 +1,6 @@
 # huggingface/kernels
 
-⭐ 804 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
+⭐ 806 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
 
 **从 Hub 动态加载计算内核的 Python 库**
 

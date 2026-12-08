@@ -1,6 +1,6 @@
 # tinyhumansai/tinymemory
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/tinyhumansai/tinymemory) · 组织维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tinyhumansai/tinymemory) · 组织维护
 
 **面向 Agent 的标准化记忆层：可插拔引擎上的存取与召回**
 

@@ -1,6 +1,6 @@
 # couchbase/mcp-server-couchbase
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/couchbase/mcp-server-couchbase) · [官网](https://docs.couchbase.com/mcp-server/1.1/reference/common-overview.html) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/couchbase/mcp-server-couchbase) · [官网](https://docs.couchbase.com/mcp-server/1.1/reference/common-overview.html) · 组织维护
 
 **让 Claude、Cursor 等 MCP 客户端连接操作 Couchbase 数据库的服务器**
 

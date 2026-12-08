@@ -1,6 +1,6 @@
 # cocoyes/zhizhi-agent-runtime
 
-⭐ 183 · Go · MIT · 推送 2026-11-01 · [GitHub](https://github.com/cocoyes/zhizhi-agent-runtime) · [官网](https://deepyou.top) · 个人维护 · 中文 README
+⭐ 181 · Go · MIT · 推送 2026-11-01 · [GitHub](https://github.com/cocoyes/zhizhi-agent-runtime) · [官网](https://deepyou.top) · 个人维护 · 中文 README
 
 **给 Go 开发者的智能体运行时框架：模型+工具编排执行**
 

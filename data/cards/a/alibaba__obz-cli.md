@@ -1,6 +1,6 @@
 # alibaba/obz-cli
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/alibaba/obz-cli) · 组织维护 · 中文 README
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/alibaba/obz-cli) · 组织维护 · 中文 README
 
 **统一查询 10+ 可观测性后端的 Rust CLI，面向 AI Agent**
 

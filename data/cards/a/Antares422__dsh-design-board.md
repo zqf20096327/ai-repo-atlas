@@ -1,6 +1,6 @@
 # Antares422/dsh-design-board
 
-⭐ 6 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供设计画布插件，按内置设计体系生成可交互页面**
 

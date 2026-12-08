@@ -1,6 +1,6 @@
 # ShiZiMiao/RaspberryCode
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ShiZiMiao/RaspberryCode) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ShiZiMiao/RaspberryCode) · 个人维护 · 中文 README
 
 **给开发者的 AI 编程工作台：桌面应用+终端 Agent**
 

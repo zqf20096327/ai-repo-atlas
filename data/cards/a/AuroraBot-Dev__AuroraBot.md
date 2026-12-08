@@ -1,6 +1,6 @@
 # AuroraBot-Dev/AuroraBot
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AuroraBot-Dev/AuroraBot) · [官网](https://aurorabot-dev.github.io/AuroraBot/) · 组织维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AuroraBot-Dev/AuroraBot) · [官网](https://aurorabot-dev.github.io/AuroraBot/) · 组织维护 · 中文 README
 
 **为自主 Agent 提供持续存在运行环境的 Bot 框架**
 

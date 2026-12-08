@@ -1,6 +1,6 @@
 # elizabethfuentes12/demo-ai-video-editing-assistant
 
-⭐ 7 · Python · MIT-0 · 推送 2026-12-01 · [GitHub](https://github.com/elizabethfuentes12/demo-ai-video-editing-assistant) · 个人维护
+⭐ 13 · Python · MIT-0 · 推送 2026-12-01 · [GitHub](https://github.com/elizabethfuentes12/demo-ai-video-editing-assistant) · 个人维护
 
 **用 Strands Agents 剪辑口播视频并提供现场语音演示助手的示例库**
 

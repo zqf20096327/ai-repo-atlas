@@ -1,6 +1,6 @@
 # epam/ai-dial-core
 
-⭐ 663 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
+⭐ 663 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
 
 **DIAL 平台核心组件：为聊天/嵌入模型与应用提供统一 API**
 

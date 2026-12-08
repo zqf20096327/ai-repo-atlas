@@ -1,6 +1,6 @@
 # dronefreak/PromptScreen
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/dronefreak/PromptScreen) · [官网](https://pypi.org/project/promptscreen/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/dronefreak/PromptScreen) · [官网](https://pypi.org/project/promptscreen/) · 个人维护
 
 **检测 LLM 提示注入与越狱攻击的 Python 防护库**
 

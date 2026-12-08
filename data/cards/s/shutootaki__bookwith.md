@@ -1,6 +1,6 @@
 # shutootaki/bookwith
 
-⭐ 313 · TypeScript · AGPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/shutootaki/bookwith) · 个人维护 · 中文 README
+⭐ 312 · TypeScript · AGPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/shutootaki/bookwith) · 个人维护 · 中文 README
 
 **面向读者的 AI 对话式电子书阅读平台**
 

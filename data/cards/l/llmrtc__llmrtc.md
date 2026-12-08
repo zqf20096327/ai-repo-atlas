@@ -1,6 +1,6 @@
 # llmrtc/llmrtc
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/llmrtc/llmrtc) · [官网](https://www.llmrtc.org/) · 组织维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/llmrtc/llmrtc) · [官网](https://www.llmrtc.org/) · 组织维护
 
 **构建实时多模态语音/视觉 AI Agent 的 TypeScript SDK**
 

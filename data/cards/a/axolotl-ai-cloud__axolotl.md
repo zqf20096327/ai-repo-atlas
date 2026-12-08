@@ -1,10 +1,10 @@
 # axolotl-ai-cloud/axolotl
 
-⭐ 12,779 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/axolotl-ai-cloud/axolotl) · [官网](https://docs.axolotl.ai) · 组织维护
+⭐ 12,781 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/axolotl-ai-cloud/axolotl) · [官网](https://docs.axolotl.ai) · 组织维护
 
-**面向开发者的开源 LLM 微调与后训练框架**
+**开源 LLM 微调/后训练框架：配置化完成训练全流程**
 
-Axolotl 是一个开源的 LLM 后训练与微调工具，覆盖全量微调、LoRA/QLoRA、量化感知训练、偏好调优（DPO/IPO/KTO/ORPO）与 RL（GRPO/GDPO）等方法，支持文本、视觉与音频多模态模型。用户通过单个 YAML 配置文件贯穿数据预处理、训练、评估、量化与推理。提供 Docker 镜像与 PyPI 包，支持 FSDP2/DeepSpeed 单机多卡与 Torchrun/Ray 多节点训练；要求 NVIDIA（Ampere 及以上）或 AMD GPU，Python ≥3.12。
+面向需要训练大模型的研究者与工程师，覆盖数据预处理、训练、评估、量化与推理的单一 YAML 配置流水线。支持全量微调、LoRA/QLoRA、偏好优化（DPO/IPO/KTO/ORPO）、RL（GRPO/GDPO）、奖励建模，以及多模态与扩散语言模型训练。分布式方面提供 FSDP2、DeepSpeed、Torchrun/Ray 多节点并行。提供 PyPI 包与 Docker 镜像，附面向 AI 编码代理的内置文档（axolotl agent-docs）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Axolotl 是一个开源的 LLM 后训练与微调工具，覆盖全量微调、L
 
 ## 能力要点
 
-- 单 YAML 配置贯通数据预处理、训练、评估、量化与推理
-- 支持全量微调、LoRA/QLoRA、QAT（int8/int4/FP8/NVFP4/MXFP4）、DPO/GRPO 等多种训练方法
-- 支持多模态（图像/视频/音频）与 Hugging Face Hub 上的多类模型
-- 提供 Docker 镜像、PyPI 包及多云平台部署入口
+- 单一 YAML 配置贯穿数据预处理、训练、评估、量化、推理
+- 训练方法覆盖 LoRA/QLoRA、DPO/IPO/KTO/ORPO、GRPO/GDPO、QAT 与 FP8/NVFP4
+- 支持 VLM 与音频模型的多模态微调，及 FSDP2/DeepSpeed/Torchrun/Ray 分布式训练
+- 内置面向 AI 编码代理的文档（axolotl agent-docs），随 pip 包分发
 
 ## 适用场景
 
-- 在本地或多 GPU 环境微调开源 LLM
-- 对视觉语言模型做 LoRA 微调
-- 训练后导出 GGUF 并量化以部署到推理运行时
-- 通过云端 GPU 平台提交微调任务
+- 对 Hugging Face Hub 上的开源 LLM 做全量或 LoRA 微调
+- 在单机多卡或多节点集群上做分布式后训练
+- 训练后导出量化模型供 llama.cpp/Ollama 部署
+- 微调视觉-语言或多模态模型
 
 ## 场景标签
 
-`微调` `模型量化` `强化学习` · 领域:训练与推理
+`微调` `强化学习` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L81: Axolotl is a free and open-source tool designed to streamline post-training and fine-tuning for the latest large la
-> L88: - **Easy Configuration**: Re-use a single YAML configuration file across the full fine-tuning pipeline: dataset pre
-> L91: - **Cloud Ready**: We ship Docker images and also PyPI packages for use on cloud platforms and local hardware.
+> L3:  A Free and Open Source LLM Fine-tuning Framework
+> L86: Axolotl is a free and open-source tool designed to streamline post-training and fine-tuning for the latest large la
+> L93: - **Easy Configuration**: Re-use a single YAML configuration file across the full fine-tuning pipeline: dataset pre
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `47f1d3bc5a7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2c8ad0070cf7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # loupistai/loupist
 
-⭐ 85 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
+⭐ 85 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
 
 **面向投资者的开源 AI 研究桌面应用，本机保存研究记忆**
 

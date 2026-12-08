@@ -1,6 +1,6 @@
 # RolnickLab/antenna
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RolnickLab/antenna) · [官网](https://insectai.org) · 组织维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/RolnickLab/antenna) · [官网](https://insectai.org) · 组织维护
 
 **昆虫相机陷阱数据的处理与ML流水线管理平台**
 

@@ -1,6 +1,6 @@
 # qiuqianyi66/dsh-purge
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/qiuqianyi66/dsh-purge) · [官网](https://github.com/qiuqianyi66/dsh-purge#readme) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qiuqianyi66/dsh-purge) · [官网](https://github.com/qiuqianyi66/dsh-purge#readme) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本机红队评测插件：82 条宿主补丁，可一键还原**
 

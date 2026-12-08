@@ -1,6 +1,6 @@
 # askable-ui/askable
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/askable-ui/askable) · [官网](https://askable-ui.com) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/askable-ui/askable) · [官网](https://askable-ui.com) · 组织维护
 
 **前端 UI 上下文捕获库：把用户所见转为 LLM 实时结构化上下文**
 

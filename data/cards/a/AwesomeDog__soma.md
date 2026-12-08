@@ -1,6 +1,6 @@
 # AwesomeDog/soma
 
-⭐ 17 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/AwesomeDog/soma) · [官网](https://awesomedog.github.io/soma/) · 个人维护
+⭐ 18 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/AwesomeDog/soma) · [官网](https://awesomedog.github.io/soma/) · 个人维护
 
 **本地优先的文件语义搜索引擎：离线索引文档与多媒体**
 

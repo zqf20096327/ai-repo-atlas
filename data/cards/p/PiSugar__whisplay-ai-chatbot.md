@@ -1,6 +1,6 @@
 # PiSugar/whisplay-ai-chatbot
 
-⭐ 548 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
+⭐ 549 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
 
 **基于树莓派 Zero 2W/5 的掌上 AI 语音聊天机器人设备**
 

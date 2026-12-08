@@ -1,6 +1,6 @@
 # Devildonia/HaDeS-MOSS-Suite
 
-⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Devildonia/HaDeS-MOSS-Suite) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Devildonia/HaDeS-MOSS-Suite) · 个人维护
 
 **ComfyUI 的 MOSS-Image 模型节点套件：加载、合并与 LoRA 管理**
 

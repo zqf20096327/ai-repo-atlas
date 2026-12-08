@@ -1,6 +1,6 @@
 # Hy4ri/antigravity-flake
 
-⭐ 11 · Nix · 推送 2026-12-05 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
+⭐ 12 · Nix · 推送 2026-12-05 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
 
 **用 Nix flake 安装 Google Antigravity 全家桶的工具**
 

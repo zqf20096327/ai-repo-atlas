@@ -1,6 +1,6 @@
 # piper-tts-apps/piper-app-apple
 
-⭐ 71 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/piper-tts-apps/piper-app-apple) · 组织维护
+⭐ 71 · Swift · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/piper-tts-apps/piper-app-apple) · 组织维护
 
 **Piper 神经 TTS 的 iOS/macOS 官方应用移植**
 

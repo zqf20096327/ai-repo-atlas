@@ -1,6 +1,6 @@
 # zgsm-ai/everything-ai-coding
 
-⭐ 206 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
+⭐ 206 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
 **给编程 AI agent 用户聚合精选 MCP/Skills/Rules/Prompts 资源并一键安装**
 

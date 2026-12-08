@@ -1,6 +1,6 @@
 # NUS-Program-Verification/AutoRocq
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/NUS-Program-Verification/AutoRocq) · 组织维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/NUS-Program-Verification/AutoRocq) · 组织维护
 
 **LLM 驱动的 Rocq 定理证明 agent，用于程序验证**
 

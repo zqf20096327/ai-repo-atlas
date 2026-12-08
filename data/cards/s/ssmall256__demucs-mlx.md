@@ -1,6 +1,6 @@
 # ssmall256/demucs-mlx
 
-⭐ 48 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/ssmall256/demucs-mlx) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/ssmall256/demucs-mlx) · 个人维护
 
 **在 Apple Silicon 上分离歌曲人声/鼓/贝斯等分轨的 MLX 移植**
 

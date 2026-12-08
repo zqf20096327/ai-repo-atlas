@@ -1,6 +1,6 @@
 # laoxTu/secyud-tavern
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/laoxTu/secyud-tavern) · [官网](https://github.com/laoxTu/secyud-tavern-docs) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/laoxTu/secyud-tavern) · [官网](https://github.com/laoxTu/secyud-tavern-docs) · 个人维护 · 中文 README
 
 **自托管的 AI 角色扮演与互动叙事平台**
 

@@ -1,6 +1,6 @@
 # jedld/natural_20.py
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jedld/natural_20.py) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedld/natural_20.py) · 个人维护
 
 **D&D 5e 规则引擎+Gymnasium 环境，供 AI 研究**
 

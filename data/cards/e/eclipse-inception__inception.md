@@ -1,6 +1,6 @@
 # eclipse-inception/inception
 
-⭐ 738 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/eclipse-inception/inception) · [官网](https://eclipse-inception.github.io) · 组织维护
+⭐ 739 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/eclipse-inception/inception) · [官网](https://eclipse-inception.github.io) · 组织维护
 
 **语义文本标注平台：知识库实体链接+机器辅助建议**
 

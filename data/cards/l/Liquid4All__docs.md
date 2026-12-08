@@ -1,6 +1,6 @@
 # Liquid4All/docs
 
-⭐ 35 · MDX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Liquid4All/docs) · [官网](https://docs.liquid.ai) · 组织维护
+⭐ 34 · MDX · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Liquid4All/docs) · [官网](https://docs.liquid.ai) · 组织维护
 
 **Liquid AI LFM 开放权重模型的官方文档库**
 

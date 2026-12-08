@@ -1,6 +1,6 @@
 # reshaprio/reshapr
 
-⭐ 182 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/reshaprio/reshapr) · [官网](https://reshapr.io) · 组织维护
+⭐ 182 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/reshaprio/reshapr) · [官网](https://reshapr.io) · 组织维护
 
 **把现有 API 转为 MCP 工具的运行时，服务 AI Agent 接入**
 

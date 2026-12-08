@@ -1,6 +1,6 @@
 # ghorbelhamdi/buddy-android
 
-⭐ 396 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
+⭐ 409 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
 
 **悬浮气泡中的 Android AI 助手：让 agent 代你操作手机**
 

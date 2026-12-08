@@ -1,6 +1,6 @@
 # JonathanRiche/verde
 
-⭐ 39 · Zig · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
+⭐ 39 · Zig · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
 
 **编码 agent 的原生平铺桌面工作区：多 agent 并排协作**
 

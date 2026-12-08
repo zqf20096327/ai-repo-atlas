@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ 2,645 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ 2,645 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
 **Supabase 官方 Python SDK：在 Python 中访问 Postgres、认证、存储与实时流**
 

@@ -1,6 +1,6 @@
 # frmoretto/hardstop
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/frmoretto/hardstop) · 个人维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/frmoretto/hardstop) · 个人维护
 
 **Claude Code 命令执行前的安全校验插件，拦截危险命令**
 

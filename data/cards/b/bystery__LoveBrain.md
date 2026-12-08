@@ -1,6 +1,6 @@
 # bystery/LoveBrain
 
-⭐ 25 · Kotlin · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/bystery/LoveBrain) · 个人维护 · 中文 README
+⭐ 25 · Kotlin · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/bystery/LoveBrain) · [官网](https://github.com/bystery/LoveBrain/releases/latest) · 个人维护 · 中文 README
 
 **Android 悬浮窗 AI 聊天助手：帮你想回复，不代聊不代发**
 

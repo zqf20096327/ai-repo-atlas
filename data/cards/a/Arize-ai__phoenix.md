@@ -1,6 +1,6 @@
 # Arize-ai/phoenix
 
-⭐ 12,561 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
+⭐ 12,578 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
 
 **LLM 应用的观测与评估平台：追踪、评测、实验、提示管理**
 

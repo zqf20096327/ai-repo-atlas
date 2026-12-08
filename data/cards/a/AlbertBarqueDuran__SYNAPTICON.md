@@ -1,6 +1,6 @@
 # AlbertBarqueDuran/SYNAPTICON
 
-⭐ 13 · Python · NOASSERTION · 推送 2025-12-12 · [GitHub](https://github.com/AlbertBarqueDuran/SYNAPTICON) · [官网](https://albert-data.com/pages/synapticon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **EEG 信号解码为文本的 BCI 研究原型：脑电→自然语言闭环**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

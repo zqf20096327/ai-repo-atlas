@@ -1,6 +1,6 @@
 # ZeroDot1/LLMWikiNG
 
-⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
+⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
 
 **本地隐私 wiki 平台：用本地 LLM 把资料编译成互联知识库**
 

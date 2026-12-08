@@ -1,6 +1,6 @@
 # alibaba/page-agent
 
-⭐ 29,790 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/alibaba/page-agent) · [官网](https://alibaba.github.io/page-agent/) · 组织维护 · 中文 README
+⭐ 29,797 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alibaba/page-agent) · [官网](https://alibaba.github.io/page-agent/) · 组织维护 · 中文 README
 
 **为网页内嵌自然语言控制的 GUI Agent JS 库**
 

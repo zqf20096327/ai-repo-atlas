@@ -1,6 +1,6 @@
 # objeck/objeck-lang
 
-⭐ 167 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
 **内置 Agent/MCP/本地模型支持的面向对象编程语言与 JIT 运行时**
 

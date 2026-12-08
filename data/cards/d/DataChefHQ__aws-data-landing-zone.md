@@ -1,6 +1,6 @@
 # DataChefHQ/aws-data-landing-zone
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/DataChefHQ/aws-data-landing-zone) · [官网](https://datalandingzone.com) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/DataChefHQ/aws-data-landing-zone) · [官网](https://datalandingzone.com) · 组织维护
 
 **面向 AI/数据项目的 AWS 多账户 Landing Zone CDK 构造库**
 

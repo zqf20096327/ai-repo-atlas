@@ -1,6 +1,6 @@
 # monaa-research/monaa-guard
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/monaa-research/monaa-guard) · [官网](https://monaa.tech/guard) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/monaa-research/monaa-guard) · [官网](https://monaa.tech/guard) · 个人维护
 
 **为 Claude Code/Cursor 等 MCP agent 提供本地防火墙与 token 压缩的 CLI**
 

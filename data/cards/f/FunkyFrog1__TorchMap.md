@@ -1,6 +1,6 @@
 # FunkyFrog1/TorchMap
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
 
 **本地模型谱系与训练曲线看板，供开发者追踪模型版本**
 

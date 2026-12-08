@@ -1,6 +1,6 @@
 # kajisho5/Velisa
 
-⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kajisho5/Velisa) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kajisho5/Velisa) · 个人维护
 
 **为独立视频生产 Skill/Agent 提供开放契约与共享执行基础设施**
 

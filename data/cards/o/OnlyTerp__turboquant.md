@@ -1,6 +1,6 @@
 # OnlyTerp/turboquant
 
-⭐ 89 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OnlyTerp/turboquant) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OnlyTerp/turboquant) · 个人维护
 
 **Google TurboQuant 论文的开源实现：LLM 推理的 KV cache 量化压缩**
 

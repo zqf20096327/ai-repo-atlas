@@ -1,6 +1,6 @@
 # mizorewww/laya-mlx
 
-⭐ 7,145 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护
+⭐ 7,146 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护
 
 **给 Apple Silicon 用户的本地类型化决策推理运行时，输出校准概率**
 

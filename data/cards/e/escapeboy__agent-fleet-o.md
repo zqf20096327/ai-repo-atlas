@@ -1,6 +1,6 @@
 # escapeboy/agent-fleet-o
 
-⭐ 84 · PHP · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/escapeboy/agent-fleet-o) · [官网](https://fleetq.net) · 个人维护
+⭐ 84 · PHP · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/escapeboy/agent-fleet-o) · [官网](https://fleetq.net) · 个人维护
 
 **自托管的 AI Agent 编排平台：构建、运行、监控多 Agent 系统**
 

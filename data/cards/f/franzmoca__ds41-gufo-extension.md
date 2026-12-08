@@ -1,6 +1,6 @@
 # franzmoca/ds41-gufo-extension
 
-⭐ 18 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/franzmoca/ds41-gufo-extension) · 个人维护
+⭐ 17 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/franzmoca/ds41-gufo-extension) · 个人维护
 
 **在单台 AMD Strix Halo 上运行 DeepSeek V4.1 Flash 的 Gufo 扩展**
 

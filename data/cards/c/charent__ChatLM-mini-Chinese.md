@@ -1,6 +1,6 @@
 # charent/ChatLM-mini-Chinese
 
-⭐ 1,738 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/ChatLM-mini-Chinese) · 个人维护 · 中文 README
+⭐ 1,740 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/ChatLM-mini-Chinese) · 个人维护 · 中文 README
 
 **从零训练中文对话0.2B小模型的全流程开源项目**
 

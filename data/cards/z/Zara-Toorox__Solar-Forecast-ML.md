@@ -1,6 +1,6 @@
 # Zara-Toorox/Solar-Forecast-ML
 
-⭐ 319 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
+⭐ 319 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
 
 **Home Assistant 光伏发电量的本地 AI 预测集成**
 

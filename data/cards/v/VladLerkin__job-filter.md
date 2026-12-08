@@ -1,6 +1,6 @@
 # VladLerkin/job-filter
 
-⭐ 4 · Python · 推送 2026-12-05 · [GitHub](https://github.com/VladLerkin/job-filter) · 个人维护
+⭐ 5 · Python · 推送 2026-12-07 · [GitHub](https://github.com/VladLerkin/job-filter) · 个人维护
 
 **给资深工程师的多平台职位抓取与 AI 匹配评分工具**
 

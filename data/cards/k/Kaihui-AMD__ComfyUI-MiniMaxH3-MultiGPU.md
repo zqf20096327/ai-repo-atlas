@@ -1,6 +1,6 @@
 # Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU
 
-⭐ 17 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU) · 组织维护 · 中文 README
 
 **在 ComfyUI 中用两块 AMD GPU 序列并行推理 MiniMax H3**
 

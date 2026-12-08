@@ -1,10 +1,10 @@
 # axoviq-ai/synthadoc
 
-⭐ 1,961 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ 1,962 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护 · 中文 README
 
-**把原始文档编译成可审计本地 wiki 的 LLM 知识引擎**
+**把原始文档编译为可审计本地 wiki 的 LLM 知识引擎**
 
-读取 PDF、表格、网页、音视频等源文档，在摄取时用 LLM 合成为持久化结构化 wiki：自动构建 wikilinks、检测矛盾、标记孤儿页，每条声明带 ^[file:L-L] 行级引用。配套九个对话式维护工作流、5 状态生命周期机、审计日志与成本硬门槛、REST API、MCP server 与 Docker 镜像。输出为本地 Markdown，可在 Obsidian 中浏览编辑，支持个人到企业级部署，AGPL-3.0 许可。
+Synthadoc 读取 PDF、表格、PPT、网页、图像、视频、Word 及 AI 会话转录等原始文档，在摄取阶段用 LLM 将其合成为持久的结构化 wiki，输出为本地 Markdown 文件，可在 Obsidian 中使用。内置不可变审计日志（audit.db）、成本阈值软警告与硬闸门、三层缓存、九个对话式维护工作流（矛盾/孤页/引文修复等，写前需确认、可回滚），每条断言带 ^[file:L-L] 行级引文。提供 CLI、REST API、12 工具 MCP 服务器、Web UI、Docker 镜像与 AGPL-3.0 许可，网络仅绑定 localhost。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 摄取时编译知识，每条声明带行级引用与忠实性核查
-- 九个对话式维护工作流：矛盾/孤儿/断链修复，diff 预览可回滚
-- 不可变 audit.db 审计追踪与软警告/硬门槛成本控制
-- 多 LLM 后端：Gemini/Groq/Anthropic/OpenAI/DeepSeek/MiniMax/Qwen/本地 Ollama
+- 摄取时编译知识并自动构建交叉引用与 wikilinks，检测矛盾
+- 每条断言带行级引文，Obsidian Source Viewer 与引文完整性 lint
+- 九个对话式维护工作流，diff 预览、确认写入、可回滚
+- 不可变审计日志与成本软警告/硬闸门，3 层缓存
 
 ## 适用场景
 
-- 把散落的文档攒成可持续维护的团队知识库
-- 合规敏感场景下本地自管的审计型知识库
-- 用低成本小模型（Haiku/DeepSeek/MiniMax）做个人研究 wiki
-- 在 Obsidian 中浏览与编辑自动生成的 wiki
+- 把个人研究资料整理成可追溯出处的本地 wiki
+- 团队/企业内部知识库，需审计日志与本地合规
+- 多 wiki 注册后跨库查询并标注来源 wiki
+- 用维护工作流持续修复矛盾、孤页与失效引文
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L33: Synthadoc reads your raw source documents — PDFs, spreadsheets, PPTs, web pages, images, videos, Word files, TXTs, 
-> L43: |**A wiki that maintains itself**|Nine conversational maintenance workflows: contradiction, orphan, broken-citation
+> L106: |LLM wiki vs. RAG|Pre-compiled structured knowledge beats query-time synthesis for contradiction detection, graph 
 > L109: |Provider choice|LLM backends including free-tier Gemini and Groq, paid Anthropic/OpenAI/DeepSeek/MiniMax/Qwen (Da
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d361c4ba239f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3110d0c1a808` · [字段定义](../../DATASET.md)*

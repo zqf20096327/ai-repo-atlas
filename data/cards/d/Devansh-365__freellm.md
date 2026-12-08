@@ -1,6 +1,6 @@
 # Devansh-365/freellm
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
 **自托管 OpenAI 兼容网关：聚合 10 家免费 LLM 供应商自动切换**
 

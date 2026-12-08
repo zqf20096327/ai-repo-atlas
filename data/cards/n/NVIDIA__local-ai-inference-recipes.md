@@ -1,6 +1,6 @@
 # NVIDIA/local-ai-inference-recipes
 
-⭐ 39 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/local-ai-inference-recipes) · [官网](https://nvidia.github.io/local-ai-inference-recipes/) · 组织维护
+⭐ 41 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/local-ai-inference-recipes) · [官网](https://nvidia.github.io/local-ai-inference-recipes/) · 组织维护
 
 **NVIDIA 本地硬件上运行模型推理的配方集**
 

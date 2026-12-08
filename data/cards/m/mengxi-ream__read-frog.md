@@ -1,16 +1,16 @@
 # mengxi-ream/read-frog
 
-⭐ 10,632 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mengxi-ream/read-frog) · [官网](https://www.readfrog.app) · 组织维护 · 中文 README
+⭐ 10,645 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/mengxi-ream/read-frog) · [官网](https://www.readfrog.app) · 组织维护 · 中文 README
 
-**面向语言学习者的浏览器 AI 翻译与闪卡扩展，沉浸式翻译的开源替代**
+**浏览器内 AI 语言学习与翻译扩展：网页/字幕翻译+生词闪卡复习**
 
-浏览器扩展，将网页阅读转为语言学习流程：整页/划句翻译（双语或仅译文模式）、YouTube/Netflix/X/Bilibili 等视频字幕同步翻译、PDF 与 EPUB 在线翻译阅读。学习侧提供 Notebase 闪卡与 FSRS 间隔重复复习、划词标注释义、自定义 AI 动作模板、TTS 朗读。通过 Vercel AI SDK 接入 20+ AI 提供商并支持 Google/微软/DeepLX 免费翻译；部分功能（无字幕视频转录、多 PDF 下载）需 Pro/Ultra 订阅。提供 Chrome/Edge/Firefox 商店安装。
+面向语言学习者的浏览器扩展（Chrome/Edge/Firefox 商店分发），提供网页双语/仅译文两种模式、划词翻译与解释、生词行内注释、YouTube/Netflix/Bilibili 等平台字幕翻译，以及基于 FSRS 间隔重复调度的闪卡复习流程。通过 Vercel AI SDK 接入 20+ AI 供应商并支持自定义端点与 API key，另提供免费翻译通道（Google/Microsoft/DeepLX）。PDF 与 EPUB 翻译在其网站端完成，部分功能（AI 转写字幕、更多 PDF 额度）限于 Pro/Ultra 付费档。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 网页、划词、多平台视频字幕、PDF、EPUB 多形态翻译
-- 生词保存为闪卡并按 FSRS 间隔重复复习
-- 通过 Vercel AI SDK 接入 20+ AI 提供商，另配免费翻译后端
-- 划选工具栏自定义 AI 动作与 Alt+Shift+P 批量标注模式
+- 网页双语/仅译文翻译、划词翻译与行内生词注释
+- YouTube、Netflix、X、Bilibili 等平台的双语字幕翻译
+- 生词保存为闪卡并按 FSRS 间隔重复调度复习
+- 经 Vercel AI SDK 连接 20+ AI 供应商，支持自定义端点
 
 ## 适用场景
 
-- 读英文网页时对照双语译文并随手收藏生词
-- 看 YouTube/Netflix 视频时同步显示双语字幕
-- 把阅读中遇到的词汇按间隔重复计划复习
-- 为划选文本定义词典、改写、摘要等专属 AI 动作
+- 阅读外文网页时对照双语并随时查词、存生词卡
+- 观看 YouTube/Netflix 视频时同步显示双语字幕
+- 把日常阅读内容整理成间隔重复闪卡复习
 
 ## 场景标签
 
-`语音合成` `文档解析` · 领域:内容生成
+ · 领域:教育/语言学习工具
 
 ## 证据(README 行号)
 
 > L10: An AI language-learning extension for browsers, and an open-source alternative to Immersive Translate.
+> L11: Translate web pages, the sentences you select, and subtitles on YouTube, X, and Netflix. Then save the words you me
 > L160: Connect to 20+ AI providers through Vercel AI SDK: OpenAI, DeepSeek, Anthropic Claude, Google Gemini, xAI Grok, Gr
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `10fc66fd4ef2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1d9367100e54` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # griptape-ai/griptape
 
-⭐ 2,595 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/griptape-ai/griptape) · [官网](https://www.griptape.ai) · 组织维护
+⭐ 2,595 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/griptape-ai/griptape) · [官网](https://www.griptape.ai) · 组织维护
 
-**构建 AI agent 与工作流的模块化 Python 框架**
+**面向开发者的 Python 生成式 AI 应用框架**
 
-面向生成式 AI 应用开发的 Python 框架：以 Structures（Agents/Pipelines/Workflows）组织 Tasks，通过可替换的 Drivers 接入 LLM、向量存储、嵌入、图像生成、语音、Web 搜索与可观测性等外部服务；提供对话/任务/元记忆三种 Memory、内置与自定义 Tools，以及 RAG、抽取、摘要、评测四类 Engines。附带 Rulesets、Loaders、Chunkers、Tokenizers 等组件。另有可视化桌面产品 Griptape Nodes 供无代码使用，Apache 2.0 许可。
+Griptape 是一个 Python 框架，用于开发生成式 AI 应用，提供 LLM、RAG 等方面的抽象。核心组件包括 Structures（Agents/Pipelines/Workflows）、Tasks、三类 Memory、可更换 provider 的 Drivers（覆盖提示、嵌入、重排、向量存储、图像生成、语音转录、网页搜索抓取、可观测性）、内置与自定义 Tools，以及 RAG/抽取/摘要/评测等 Engines。通过 Drivers 可在改动少量业务逻辑的情况下切换外部服务与 provider。提供文档、Trade School 免费课程与示例代码，另有配套可视化桌面应用 Griptape Nodes。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Structures（Agents/Pipelines/Workflows）+ Tasks 的任务组织模型
-- 可替换 Drivers 覆盖 LLM、检索存储、多模态、Web 与可观测性
-- RAG/抽取/摘要/评测四类 Engines 与三类 Memory 组件
-- 内置 Tools 并支持自定义工具创建
+- Agents/Pipelines/Workflows 三类 Structures 组织任务
+- Drivers 抽象支持更换 LLM 与外部服务 provider
+- 内置 RAG、抽取、摘要、评测四类 Engines
+- 提供会话/任务/元数据三种 Memory 组件
 
 ## 适用场景
 
-- 构建多步骤的 AI agent 与并行工作流应用
-- 通过模块化 RAG 引擎搭建检索增强生成管线
-- 从非结构化文本抽取 JSON/CSV 数据或生成摘要
+- 构建带记忆与工具调用的 AI Agent
+- 搭建模块化 RAG 流水线
+- 从非结构化文本抽取 JSON/CSV 数据
+- 编排并行的多任务 AI 工作流
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Griptape is a Python framework designed to simplify the development of generative AI (genAI) applications.
-> L36: Drivers facilitate interactions with external resources and services in Griptape.
+> L37: They allow you to swap out functionality and providers with minimal changes to your business logic.
+> L75: - 📊 **RAG Engine** is an abstraction for implementing modular Retrieval Augmented Generation (RAG) pipelines.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `769eafb6eaed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `d5db538d39f9` · [字段定义](../../DATASET.md)*

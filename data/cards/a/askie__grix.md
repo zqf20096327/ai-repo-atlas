@@ -1,6 +1,6 @@
 # askie/grix
 
-⭐ 158 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/askie/grix) · [官网](https://grix.im/) · 组织维护 · 中文 README
+⭐ 158 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/askie/grix) · [官网](https://grix.im/) · 组织维护 · 中文 README
 
 **让用户像聊天一样与 AI 编码代理协作的跨平台即时通讯应用**
 

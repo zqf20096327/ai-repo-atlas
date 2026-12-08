@@ -1,6 +1,6 @@
 # FlowForgeLabAi/MiniMax-H3-8GB-Workflows
 
-⭐ 33 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlowForgeLabAi/MiniMax-H3-8GB-Workflows) · 组织维护 · 中文 README
+⭐ 34 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlowForgeLabAi/MiniMax-H3-8GB-Workflows) · 组织维护 · 中文 README
 
 **面向 8GB 笔记本 GPU 的 MiniMax H3 ComfyUI 三档工作流与实测指南**
 

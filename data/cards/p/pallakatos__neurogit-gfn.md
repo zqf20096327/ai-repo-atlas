@@ -1,6 +1,6 @@
 # pallakatos/neurogit-gfn
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pallakatos/neurogit-gfn) · [官网](https://pallakatos.github.io/neurogit-gfn/demo/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pallakatos/neurogit-gfn) · [官网](https://pallakatos.github.io/neurogit-gfn/demo/) · 个人维护
 
 **为开源权重 LLM 做 Git 式知识编辑与回滚的工具**
 

@@ -1,6 +1,6 @@
 # UNamurCSFaculty/mimosa-ml
 
-⭐ 20 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/UNamurCSFaculty/mimosa-ml) · [官网](https://mimosa-ml.readthedocs.io/en/latest/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/UNamurCSFaculty/mimosa-ml) · [官网](https://mimosa-ml.readthedocs.io/en/latest/) · 组织维护
 
 **面向函数型数据分析的多任务高斯过程框架**
 

@@ -1,6 +1,6 @@
 # NGT-labs/NGT
 
-⭐ 1,377 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NGT-labs/NGT) · 组织维护
+⭐ 1,376 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NGT-labs/NGT) · 组织维护
 
 **面向开发者的高维向量近似最近邻检索库与工具**
 

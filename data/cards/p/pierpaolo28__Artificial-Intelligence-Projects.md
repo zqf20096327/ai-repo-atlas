@@ -1,6 +1,6 @@
 # pierpaolo28/Artificial-Intelligence-Projects
 
-⭐ 387 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/pierpaolo28/Artificial-Intelligence-Projects) · [官网](https://pierpaolo28.github.io/work.html) · 个人维护
+⭐ 387 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/pierpaolo28/Artificial-Intelligence-Projects) · [官网](https://pierpaolo28.github.io/work.html) · 个人维护
 
 **个人 AI 项目合集：覆盖数据科学与机器学习多主题**
 

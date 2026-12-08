@@ -1,6 +1,6 @@
 # naftiko/ikanos
 
-⭐ 38 · Java · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 个人维护
+⭐ 38 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 个人维护
 
 **为 AI Agent 生成统一能力契约的规范驱动集成引擎**
 

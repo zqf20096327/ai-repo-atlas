@@ -1,6 +1,6 @@
 # jianzeki-dot/comfyui-ki-nodes
 
-⭐ 4 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/jianzeki-dot/comfyui-ki-nodes) · [官网](https://github.com/jianzeki-dot/comfyui-ki-nodes) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的 24 个自定义节点合集，覆盖视频续接、采样加速与调色**
 

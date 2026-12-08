@@ -1,6 +1,6 @@
 # yeshwanth95/Pix2Poly
 
-⭐ 138 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yeshwanth95/Pix2Poly) · 个人维护
+⭐ 139 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yeshwanth95/Pix2Poly) · 个人维护
 
 **从遥感影像端到端提取建筑物多边形轮廓的深度学习模型**
 

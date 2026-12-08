@@ -1,6 +1,6 @@
 # MushroomFleet/ComfyUI-FLUX2-JSON
 
-⭐ 31 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/ComfyUI-FLUX2-JSON) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/ComfyUI-FLUX2-JSON) · 个人维护
 
 **ComfyUI 自定义节点集：构建 FLUX.2 结构化 JSON 提示词**
 

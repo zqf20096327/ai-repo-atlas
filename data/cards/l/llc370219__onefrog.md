@@ -1,6 +1,6 @@
 # llc370219/onefrog
 
-⭐ 30 · Go · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/llc370219/onefrog) · 个人维护 · 中文 README
+⭐ 31 · Go · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/llc370219/onefrog) · 个人维护 · 中文 README
 
 **自托管 AI 运维面板：对话管理 SSH 服务器、Bot 与审批流程**
 

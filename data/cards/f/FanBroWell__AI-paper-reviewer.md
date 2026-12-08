@@ -1,6 +1,6 @@
 # FanBroWell/AI-paper-reviewer
 
-⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FanBroWell/AI-paper-reviewer) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/FanBroWell/AI-paper-reviewer) · 个人维护 · 中文 README
 
 **顶会论文投稿前自审的 prompt 工具箱（Claude/ChatGPT 可用）**
 

@@ -1,6 +1,6 @@
 # mistval/yozakura
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mistval/yozakura) · [官网](https://mistval.github.io/yozakura/) · 个人维护
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mistval/yozakura) · [官网](https://mistval.github.io/yozakura/) · 个人维护
 
 **LLM 驱动的社会模拟与角色扮演引擎：NPC 自主生活**
 

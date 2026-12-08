@@ -1,6 +1,6 @@
 # chekusu/wanman
 
-⭐ 730 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/chekusu/wanman) · [官网](http://wanman.ai) · 个人维护
+⭐ 732 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/chekusu/wanman) · [官网](http://wanman.ai) · 个人维护
 
 **本地多智能体矩阵运行时：编排 Claude Code/Codex 协同工作**
 

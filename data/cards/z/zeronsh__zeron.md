@@ -1,6 +1,6 @@
 # zeronsh/zeron
 
-⭐ 3,873 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
+⭐ 3,888 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
 
 **本地控制面板：统一管理多个编码代理的会话**
 

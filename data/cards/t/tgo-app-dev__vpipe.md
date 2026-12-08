@@ -1,6 +1,6 @@
 # tgo-app-dev/vpipe
 
-⭐ 287 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tgo-app-dev/vpipe) · 个人维护 · 中文 README
+⭐ 289 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tgo-app-dev/vpipe) · 个人维护 · 中文 README
 
 **Apple Silicon 上的本地多模态 AI 管线运行时与 Metal 推理**
 

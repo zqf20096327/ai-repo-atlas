@@ -1,6 +1,6 @@
 # tmy2623231/USB-Harness
 
-⭐ 18 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/tmy2623231/USB-Harness) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tmy2623231/USB-Harness) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 装进 U 盘的免安装便携 AI 助手**
 

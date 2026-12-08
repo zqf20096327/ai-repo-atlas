@@ -1,6 +1,6 @@
 # FlorianBruniaux/claude-code-ultimate-guide
 
-⭐ 7,634 · Python · CC-BY-SA-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
+⭐ 7,644 · Python · CC-BY-SA-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
 
 **面向开发者的 Claude Code 使用与工程化指南**
 

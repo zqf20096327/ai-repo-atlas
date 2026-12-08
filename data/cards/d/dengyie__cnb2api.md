@@ -1,6 +1,6 @@
 # dengyie/cnb2api
 
-⭐ 106 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dengyie/cnb2api) · [官网](https://github.com/dengyie/cnb2api#readme) · 个人维护 · 中文 README
+⭐ 107 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dengyie/cnb2api) · [官网](https://github.com/dengyie/cnb2api#readme) · 个人维护 · 中文 README
 
 **把 CNB 云工作区模型桥接为 OpenAI/Anthropic 兼容 API 的自托管网关**
 

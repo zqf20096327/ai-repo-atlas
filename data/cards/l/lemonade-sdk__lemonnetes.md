@@ -1,6 +1,6 @@
 # lemonade-sdk/lemonnetes
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lemonade-sdk/lemonnetes) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lemonade-sdk/lemonnetes) · 组织维护
 
 **给团队在 Kubernetes 上编排本地 Lemonade AI 服务的原型工具**
 

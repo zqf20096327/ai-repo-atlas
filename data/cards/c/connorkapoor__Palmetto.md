@@ -1,6 +1,6 @@
 # connorkapoor/Palmetto
 
-⭐ 29 · C++ · MIT · 推送 2026-01-19 · [GitHub](https://github.com/connorkapoor/Palmetto) · [官网](https://palmettocad.com) · 个人维护
+⭐ 30 · C++ · MIT · 推送 2026-01-19 · [GitHub](https://github.com/connorkapoor/Palmetto) · [官网](https://palmettocad.com) · 个人维护
 
 **面向制造服务的 CAD 特征识别与 DFM 检查 Web 工作台**
 

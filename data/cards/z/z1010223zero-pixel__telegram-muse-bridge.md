@@ -1,6 +1,6 @@
 # z1010223zero-pixel/telegram-muse-bridge
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
 
 **把 Meta Muse AI agent 接入 Telegram 的自托管桥接架构与脚本集**
 

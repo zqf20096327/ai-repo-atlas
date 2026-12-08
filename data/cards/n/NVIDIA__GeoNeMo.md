@@ -1,6 +1,6 @@
 # NVIDIA/GeoNeMo
 
-⭐ 242 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/GeoNeMo) · [官网](https://nvidia.github.io/GeoNeMo/) · 组织维护
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/GeoNeMo) · [官网](https://nvidia.github.io/GeoNeMo/) · 组织维护
 
 **把通用 AI agent 武装为地理空间 agent 的工具包**
 

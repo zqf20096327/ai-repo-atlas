@@ -1,6 +1,6 @@
 # BeckY824/daedalus-crm
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/BeckY824/daedalus-crm) · [官网](https://ai-daedalus.com) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/BeckY824/daedalus-crm) · [官网](https://ai-daedalus.com) · 组织维护 · 中文 README
 
 **本地优先的桌面端 AI CRM，AI 起草、人确认写入**
 

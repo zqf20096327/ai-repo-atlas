@@ -1,6 +1,6 @@
 # MushroomFleet/Runpod-init
 
-⭐ 13 · Shell · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/Runpod-init) · 个人维护
+⭐ 14 · Shell · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/Runpod-init) · 个人维护
 
 **RunPod GPU 实例的一键部署模板与初始化脚本合集**
 

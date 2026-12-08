@@ -1,6 +1,6 @@
 # maksimzayats/acodex
 
-⭐ 60 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/maksimzayats/acodex) · [官网](http://docs.acodex.dev/) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maksimzayats/acodex) · [官网](http://docs.acodex.dev/) · 个人维护
 
 **macOS 上连接 Codex 桌面应用的本地 MCP 自动化桥接工具**
 

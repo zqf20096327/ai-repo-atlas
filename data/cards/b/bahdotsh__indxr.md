@@ -1,6 +1,6 @@
 # bahdotsh/indxr
 
-⭐ 73 · Rust · MIT · 推送 2026-04-07 · [GitHub](https://github.com/bahdotsh/indxr) · [官网](https://github.com/bahdotsh/indxr) · 个人维护
+⭐ 74 · Rust · MIT · 推送 2026-04-07 · [GitHub](https://github.com/bahdotsh/indxr) · [官网](https://github.com/bahdotsh/indxr) · 个人维护
 
 **给 AI agent 用的代码库索引器与自更新知识 wiki（MCP 服务器）**
 

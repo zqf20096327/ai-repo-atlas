@@ -1,6 +1,6 @@
 # scality/shad
 
-⭐ 139 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/scality/shad) · [官网](https://scality.github.io/shad/) · 组织维护
+⭐ 141 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/scality/shad) · [官网](https://scality.github.io/shad/) · 组织维护
 
 **为时序异常检测研究者提供含根因标注的基准数据集**
 

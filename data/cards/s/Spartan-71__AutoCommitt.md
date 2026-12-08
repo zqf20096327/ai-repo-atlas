@@ -1,6 +1,6 @@
 # Spartan-71/AutoCommitt
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/Spartan-71/AutoCommitt) · [官网](https://pypi.org/project/autocommitt/) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Spartan-71/AutoCommitt) · [官网](https://pypi.org/project/autocommitt/) · 个人维护
 
 **为开发者用本地 Ollama 模型生成 Git 提交信息的 CLI 工具**
 

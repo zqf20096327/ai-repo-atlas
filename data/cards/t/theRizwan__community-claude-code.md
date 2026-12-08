@@ -1,6 +1,6 @@
 # theRizwan/community-claude-code
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/theRizwan/community-claude-code) · 个人维护
+⭐ 49 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/theRizwan/community-claude-code) · 个人维护
 
 **连接编码 agent 与任意 OpenAI 兼容模型的本地代理网关**
 

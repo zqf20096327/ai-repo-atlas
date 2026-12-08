@@ -1,6 +1,6 @@
 # diillson/chatcli
 
-⭐ 94 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
 **终端里的多模型 LLM CLI 客户端，带 coder agent 与质量检查框架**
 

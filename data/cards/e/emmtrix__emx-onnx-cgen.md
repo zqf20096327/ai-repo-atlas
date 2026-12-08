@@ -1,6 +1,6 @@
 # emmtrix/emx-onnx-cgen
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
 
 **把 ONNX 模型编译为嵌入式可审计 C 代码的确定性编译器**
 

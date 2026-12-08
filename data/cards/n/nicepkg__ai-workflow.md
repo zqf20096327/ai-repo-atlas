@@ -1,6 +1,6 @@
 # nicepkg/ai-workflow
 
-⭐ 298 · HTML · MIT · 推送 2026-01-20 · [GitHub](https://github.com/nicepkg/ai-workflow) · [官网](https://ai-workflow.xiaominglab.com/) · 组织维护 · 中文 README
+⭐ 299 · HTML · MIT · 推送 2026-01-20 · [GitHub](https://github.com/nicepkg/ai-workflow) · [官网](https://ai-workflow.xiaominglab.com/) · 组织维护 · 中文 README
 
 **面向 14+ AI 编码工具的 170+ 预置技能合集，一条命令加载领域专长**
 

@@ -1,10 +1,10 @@
 # mw00/project-maya
 
-⭐ 3,764 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
+⭐ 3,799 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
 
-**在本地 GPU 上运行多个超大 MoE 模型的推理运行时**
+**本地 GPU 运行多个超大 MoE 模型的推理引擎，配网页仪表盘与 API**
 
-Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash、Hy4-Flash、Ling-3.2-air、Inkling 2、Qwen4-35B 等多个大型 MoE 模型各构建专属推理引擎，将专家权重按使用频率分层放置于 GPU、RAM 与 NVMe SSD 之间并随对话迁移；启动时自动检测 GPU/CPU/RAM/SSD 并自行调优。提供 OpenAI- 与 Anthropic 兼容 API、浏览器聊天界面、模型下载/加载/删除页面与并发请求（部分模型最多 8 路）。通过 git clone 后运行 setup.sh 安装，支持 NVIDIA、AMD、Intel Arc 与 Windows。
+Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash 等 9 个模型各提供专用推理引擎，按对话使用情况把专家权重在 GPU、RAM 与 NVMe SSD 之间调度，并依据机器的 GPU/CPU/RAM/SSD 自动调优。提供 OpenAI 与 Anthropic 兼容 API（含工具调用）、浏览器内聊天与监控、模型下载/加载/删除页面，支持最多 8 个并发请求。源码方式安装，./setup.sh 询问模型后自动下载并启动，服务地址 127.0.0.1:8080；另提供 Windows 的 START-MAYA.bat。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash、Hy4-Flash�
 
 ## 能力要点
 
-- 每个模型配专属引擎，专家权重在 GPU/RAM/NVMe SSD 间分层调度
-- OpenAI- 与 Anthropic 兼容 API，支持工具调用
-- 部分模型支持最多 8 个并发请求
-- 内置浏览器聊天界面、监控面板与一键 setup.sh 安装
+- 为 9 个模型各建专用引擎，专家权重按热度在 GPU/RAM/SSD 间调度
+- OpenAI 与 Anthropic 兼容 API，含工具调用，面向 coding agents
+- 最多 8 个请求并发，浏览器内聊天、监控与模型管理页
+- 提供 Maya 自有量化（XS/S/M/L 档）并公布与原模型的 token 一致率
 
 ## 适用场景
 
-- 消费级/工作站硬件上本地运行数百 B 级 MoE 模型
-- 为本地编程 agent 提供 OpenAI/Anthropic 兼容 API 端点
-- 一台机器多人共享本地模型服务
-- 离线环境下运行模型，数据不出本机
+- 在单张 8-24 GB 消费级 GPU 的 PC 上本地运行 744B 级大模型
+- 为 coding agents 提供本地 Anthropic/OpenAI 兼容 API 后端
+- 一台 PC 上多人或多个 agent 会话共用同一模型服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L28: Models this size usually need a datacenter. Maya runs seven of them on the hardware you already have:
+> L30: keeps the experts your conversation uses most on the GPU, the next ones in RAM and the rest on your NVMe SSD, and m
 > L38: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
-> L51: git clone https://github.com/mw00/project-maya.git && cd project-maya
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a918508b20bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `06fe0c73c728` · [字段定义](../../DATASET.md)*

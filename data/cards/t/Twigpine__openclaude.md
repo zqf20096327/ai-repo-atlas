@@ -1,10 +1,10 @@
 # Twigpine/openclaude
 
-⭐ 34,672 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
+⭐ 34,683 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
 
-**面向多模型后端的终端 coding-agent CLI**
+**终端编码 Agent CLI：一套工作流接入云端与本地模型后端**
 
-开源的 coding-agent 命令行工具，可在云 API 与本地模型后端之间保持统一的终端工作流：提示、工具调用、子代理、MCP、斜杠命令与流式输出。支持 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama、Atomic Chat 等后端，通过 /provider 进行引导式配置并保存凭证档案。基于 npm 安装，运行需 Node.js ≥24.22.1（源码构建需 Bun），附 VS Code 扩展；后台会话为本地子进程，不启动守护进程或网络服务。
+开源的 coding-agent 命令行工具，在单一终端工作流中提供 prompts、文件/bash 工具、grep/glob、agents、tasks、MCP、slash 命令与流式输出；通过 /provider 进行引导式后端配置并保存 profile，支持会话恢复/fork、后台会话（--bg/ps/logs/wait/attach/agents）与 VS Code 扩展。需要 Node.js >=24.22.1，npm 全局安装，也提供 AUR 包；ripgrep 缺失时需系统级安装。面向在终端使用多种模型后端进行编码工作的开发者。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 一个 CLI 接入云 API 与本地模型后端，无需逐厂商工具
-- 内置 bash、文件工具、grep、glob、agents、tasks、MCP 与 web 工具
-- 会话恢复/分叉、会话管理及后台会话（--bg/agents/ps/logs/wait）
-- 配套 VS Code 扩展与 Arch Linux AUR 社区包
+- 一套 CLI 覆盖云端 API 与本地模型后端，/provider 保存配置 profile
+- 编码 Agent 工具集：bash、文件工具、grep/glob、agents、MCP、web 搜索
+- 后台会话管理：--bg 分离运行、ps/logs/wait/attach、agents 派发与权限/模型旗标
+- 会话恢复、fork 分支与基于后台模型的深度会话搜索
 
 ## 适用场景
 
-- 在终端用同一套工作流切换云端 API 和本地 Ollama 模型
-- 通过 /provider 保存多家服务商配置档案
-- 用后台会话在 CI 或脚本中运行长任务并等待结果
+- 在终端用同一套工具流切换不同云端或本地模型后端写代码
+- 用后台会话跑长时非交互编码任务并在 CI 中等待结果
+- 通过 MCP 与自定义 agents 扩展编码工作流
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `eb0925d19731` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e91c5207fd5a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tradytics/eiten
 
-⭐ 3,339 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://www.tradytics.com/) · 组织维护
+⭐ 3,340 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://www.tradytics.com/) · 组织维护
 
 **为投资者生成统计与算法投资组合的开源工具包**
 

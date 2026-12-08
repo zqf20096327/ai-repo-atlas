@@ -1,6 +1,6 @@
 # wyf-yfw/miniseek
 
-⭐ 4 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wyf-yfw/miniseek) · [官网](https://huggingface.co/collections/wyf-yfw/miniseek-6adc765159d38ab3236c49af) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **单卡 RTX 3090 从零训练的 DeepSeek-V4.1-Flash 缩小版语言模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

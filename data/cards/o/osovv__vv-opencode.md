@@ -1,6 +1,6 @@
 # osovv/vv-opencode
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
 
 **OpenCode 之上的规范优先代理开发流程层**
 

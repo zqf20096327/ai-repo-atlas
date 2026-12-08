@@ -1,6 +1,6 @@
 # gomlx/go-huggingface
 
-⭐ 95 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gomlx/go-huggingface) · 组织维护
+⭐ 95 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gomlx/go-huggingface) · 组织维护
 
 **Go 库：从 HuggingFace Hub 下载文件、模型、tokenizer 并转成 GoMLX**
 

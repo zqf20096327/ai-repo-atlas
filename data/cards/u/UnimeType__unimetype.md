@@ -1,6 +1,6 @@
 # UnimeType/unimetype
 
-⭐ 9 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护
+⭐ 11 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护
 
 **双语者输入法：ASCII 打字后一键转写为母语文字**
 

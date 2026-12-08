@@ -1,6 +1,6 @@
 # Merit-Systems/OpenInstinct
 
-⭐ 509 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Merit-Systems/OpenInstinct) · [官网](https://openinstinct.sh) · 组织维护
+⭐ 510 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Merit-Systems/OpenInstinct) · [官网](https://openinstinct.sh) · 组织维护
 
 **自托管的 iMessage 个人助理：代订票、代购物、管密码**
 

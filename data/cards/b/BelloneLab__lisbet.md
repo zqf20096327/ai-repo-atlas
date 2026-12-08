@@ -1,6 +1,6 @@
 # BelloneLab/lisbet
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/BelloneLab/lisbet) · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/BelloneLab/lisbet) · 组织维护
 
 **自监督 Transformer 模型：社会行为自动分割与分类**
 

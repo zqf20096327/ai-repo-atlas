@@ -1,6 +1,6 @@
 # STiFLeR7/memex
 
-⭐ 12 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/STiFLeR7/memex) · [官网](https://memex.stifler.in) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/STiFLeR7/memex) · [官网](https://memex.stifler.in) · 个人维护
 
 **为编码 Agent 维护代码库工程上下文的 MCP 服务器与钩子服务**
 

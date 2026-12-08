@@ -1,6 +1,6 @@
 # kanaworksai-hue/mochitoon
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/mochitoon) · 组织维护 · 中文 README
+⭐ 13 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/mochitoon) · 组织维护 · 中文 README
 
 **让 AI 代理一键安装的 Blender 卡通渲染插件**
 

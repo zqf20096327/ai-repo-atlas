@@ -1,6 +1,6 @@
 # Muqian-Sun/xiangsu-mcp-plus
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Muqian-Sun/xiangsu-mcp-plus) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Muqian-Sun/xiangsu-mcp-plus) · 个人维护 · 中文 README
 
 **给像塑（抖音 AR）用户的 MCP 服务：让 agent 操作编辑器与运营流程**
 

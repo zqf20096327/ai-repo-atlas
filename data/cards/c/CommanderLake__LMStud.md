@@ -1,6 +1,6 @@
 # CommanderLake/LMStud
 
-⭐ 10 · C# · 推送 2026-12-05 · [GitHub](https://github.com/CommanderLake/LMStud) · 个人维护
+⭐ 10 · C# · 推送 2026-12-08 · [GitHub](https://github.com/CommanderLake/LMStud) · 个人维护
 
 **Windows 桌面客户端：用 llama.cpp 本地运行和编排 GGUF 大模型**
 

@@ -1,6 +1,6 @@
 # zhao62/Deep-Residual-Shrinkage-Networks
 
-⭐ 505 · Python · 推送 2026-12-05 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 个人维护 · 中文 README
+⭐ 505 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 个人维护 · 中文 README
 
 **故障诊断用 DRSN 论文的官方代码实现与全文链接**
 

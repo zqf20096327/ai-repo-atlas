@@ -1,6 +1,6 @@
 # Coff0xc/coffee-skill
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护 · 中文 README
 
 **面向 Codex/AgentSkills 客户端的可安装工作流 skill 包**
 

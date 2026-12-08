@@ -1,6 +1,6 @@
 # laban254/insight-orchestra
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/laban254/insight-orchestra) · [官网](https://insight-orchestra.vercel.app/) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/laban254/insight-orchestra) · [官网](https://insight-orchestra.vercel.app/) · 个人维护
 
 **可自托管的多智能体 AI 数据分析师，自然语言查询本地数据**
 

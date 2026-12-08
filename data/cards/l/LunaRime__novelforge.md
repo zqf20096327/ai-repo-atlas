@@ -1,6 +1,6 @@
 # LunaRime/novelforge
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 组织维护 · 中文 README
 
 **为网文作者打造的 AI 小说写作桌面 IDE**
 

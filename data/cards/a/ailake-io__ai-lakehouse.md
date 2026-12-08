@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 个人维护
+⭐ 46 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 个人维护
 
 **面向 AI/数据团队的表数据+向量+HNSW 索引合一的 Iceberg 兼容文件格式**
 

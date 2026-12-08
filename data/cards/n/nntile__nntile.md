@@ -1,6 +1,6 @@
 # nntile/nntile
 
-⭐ 58 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nntile/nntile) · 组织维护
+⭐ 58 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nntile/nntile) · 组织维护
 
 **面向开发者的大神经网络分布式训练框架**
 

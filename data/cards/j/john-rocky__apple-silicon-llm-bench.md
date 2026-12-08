@@ -1,6 +1,6 @@
 # john-rocky/apple-silicon-llm-bench
 
-⭐ 78 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/john-rocky/apple-silicon-llm-bench) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/john-rocky/apple-silicon-llm-bench) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **给 iOS/Mac 开发者在 Apple Silicon 上实测各端侧 LLM 运行时的基准数据集**
 

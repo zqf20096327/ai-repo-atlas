@@ -1,6 +1,6 @@
 # engeldlgado/toshllm
 
-⭐ 294 · Swift · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/engeldlgado/toshllm) · [官网](https://toshllm.com) · 个人维护
+⭐ 295 · Swift · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/engeldlgado/toshllm) · [官网](https://toshllm.com) · 个人维护
 
 **在 Intel Mac + AMD GPU 上本地运行大语言模型的 macOS 原生应用**
 

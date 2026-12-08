@@ -1,6 +1,6 @@
 # betoxf/Usagebar
 
-⭐ 19 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
+⭐ 21 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
 
 **macOS 菜单栏应用：显示 Claude/Codex/Cursor 等 AI 编程工具的用量限额**
 

@@ -1,6 +1,6 @@
 # Hazenix/interview-prep-skills
 
-⭐ 265 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Hazenix/interview-prep-skills) · 个人维护 · 中文 README
+⭐ 267 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Hazenix/interview-prep-skills) · 个人维护 · 中文 README
 
 **面向求职者的 AI 技术面试陪练与简历出题 Agent Skills 集**
 

@@ -1,6 +1,6 @@
 # SAP/agent-quality-inspect
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/SAP/agent-quality-inspect) · [官网](https://sap.github.io/agent-quality-inspect/) · 组织维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP/agent-quality-inspect) · [官网](https://sap.github.io/agent-quality-inspect/) · 组织维护
 
 **面向用户画像的 agent 评测与自动错误分析工具包**
 

@@ -1,6 +1,6 @@
 # QwenLM/FlashQLA
 
-⭐ 787 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/QwenLM/FlashQLA) · 组织维护 · 中文 README
+⭐ 790 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/QwenLM/FlashQLA) · 组织维护 · 中文 README
 
 **基于 TileLang 的线性注意力高性能算子库，加速 GDN 训练推理**
 

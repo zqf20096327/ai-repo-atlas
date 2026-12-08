@@ -1,6 +1,6 @@
 # pdsuwwz/chatgpt-vue3-light-mvp
 
-⭐ 587 · Vue · MIT · 推送 2026-07-31 · [GitHub](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [官网](https://botkit.likemashang.com) · 个人维护 · 中文 README
+⭐ 586 · Vue · MIT · 推送 2026-07-31 · [GitHub](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [官网](https://botkit.likemashang.com) · 个人维护 · 中文 README
 
 **基于 Vue3 的 Chat Bot 单轮对话 Web 端 MVP 原型模板**
 

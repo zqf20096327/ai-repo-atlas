@@ -1,6 +1,6 @@
 # SamirAbouHaidar/HARP-NeXt
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/SamirAbouHaidar/HARP-NeXt) · 组织维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/SamirAbouHaidar/HARP-NeXt) · 组织维护
 
 **面向机器人与嵌入式系统的 3D LiDAR 语义分割网络（IROS 2025）**
 

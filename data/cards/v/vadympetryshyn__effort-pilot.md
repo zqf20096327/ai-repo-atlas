@@ -1,6 +1,6 @@
 # vadympetryshyn/effort-pilot
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vadympetryshyn/effort-pilot) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vadympetryshyn/effort-pilot) · 个人维护
 
 **按轮次自动设置 Claude Code 推理强度的插件**
 

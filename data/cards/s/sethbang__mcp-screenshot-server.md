@@ -1,6 +1,6 @@
 # sethbang/mcp-screenshot-server
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sethbang/mcp-screenshot-server) · 个人维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sethbang/mcp-screenshot-server) · 个人维护
 
 **给 AI 助手提供网页与系统截图能力的 MCP 服务器**
 

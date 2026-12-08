@@ -1,6 +1,6 @@
 # lyfuci/ai-terminal-manager
 
-⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lyfuci/ai-terminal-manager) · [官网](https://pypi.org/project/ai-terminal-manager/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lyfuci/ai-terminal-manager) · [官网](https://pypi.org/project/ai-terminal-manager/) · 个人维护 · 中文 README
 
 **tmux 内多 AI CLI 会话的统一管理与恢复工具**
 

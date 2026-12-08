@@ -1,6 +1,6 @@
 # fixie-ai/ultravox
 
-⭐ 4,588 · Python · MIT · 推送 2025-12-12 · [GitHub](https://github.com/fixie-ai/ultravox) · [官网](https://ultravox.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **实时语音多模态 LLM：音频直入 LLM，无需独立 ASR**
 
@@ -11,7 +11,7 @@ fixie-ai 开发的开源多模态 LLM，通过多模态投影器将音频直接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

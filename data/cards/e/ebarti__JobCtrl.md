@@ -1,6 +1,6 @@
 # ebarti/JobCtrl
 
-⭐ 84 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ebarti/JobCtrl) · [官网](https://jobctrl.dev) · 个人维护
+⭐ 84 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/ebarti/JobCtrl) · [官网](https://jobctrl.dev) · 个人维护
 
 **本地求职自动化应用：审批门控的职位发现与简历定制**
 

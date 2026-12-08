@@ -1,6 +1,6 @@
 # jedarden/duck-e
 
-⭐ 57 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jedarden/duck-e) · [官网](https://jedarden.com/projects/ducke/) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/duck-e) · [官网](https://jedarden.com/projects/ducke/) · 个人维护
 
 **浏览器语音橡皮鸭调试助手，经 OpenAI Realtime API 实时对话**
 

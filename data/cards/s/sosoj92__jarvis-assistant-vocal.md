@@ -1,6 +1,6 @@
 # sosoj92/jarvis-assistant-vocal
 
-⭐ 585 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sosoj92/jarvis-assistant-vocal) · 个人维护
+⭐ 586 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sosoj92/jarvis-assistant-vocal) · 个人维护
 
 **本地运行的法语语音助手，接 Claude/Ollama 控制家居、OBS、日程**
 

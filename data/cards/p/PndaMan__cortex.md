@@ -1,6 +1,6 @@
 # PndaMan/cortex
 
-⭐ 56 · Svelte · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/PndaMan/cortex) · [官网](https://cortexos.study) · 个人维护
+⭐ 57 · Svelte · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/PndaMan/cortex) · [官网](https://cortexos.study) · 个人维护
 
 **本地优先的桌面学习系统：把课件资料变成备考材料与引用溯源对话**
 

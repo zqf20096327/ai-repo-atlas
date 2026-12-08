@@ -1,6 +1,6 @@
 # Kovname/nano-banana-render
 
-⭐ 100 · Python · GPL-3.0 · 推送 2026-07-24 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
+⭐ 101 · Python · GPL-3.0 · 推送 2026-07-24 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
 
 **Blender 插件：用 Gemini 图像/视频模型渲染场景与编辑素材**
 

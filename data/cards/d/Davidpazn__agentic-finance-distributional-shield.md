@@ -1,6 +1,6 @@
 # Davidpazn/agentic-finance-distributional-shield
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
 
 **《Agentic Finance》配套代码：AI 交易代理的分布式风险屏蔽层**
 

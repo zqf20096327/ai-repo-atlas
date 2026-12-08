@@ -1,6 +1,6 @@
 # bthanhtung/squad-devkit
 
-⭐ 9 · Shell · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bthanhtung/squad-devkit) · [官网](https://squad-devkit.tungdadev.com/) · 个人维护
+⭐ 9 · Shell · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/bthanhtung/squad-devkit) · [官网](https://squad-devkit.tungdadev.com/) · 个人维护
 
 **多 agent 编码编排 CLI：经理规划、worker 隔离构建、合并前校验**
 

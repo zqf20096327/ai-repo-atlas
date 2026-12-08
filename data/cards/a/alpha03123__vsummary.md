@@ -1,6 +1,6 @@
 # alpha03123/vsummary
 
-⭐ 328 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/alpha03123/vsummary) · [官网](https://vsummary.net/) · 个人维护 · 中文 README
+⭐ 330 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/alpha03123/vsummary) · [官网](https://vsummary.net/) · 个人维护 · 中文 README
 
 **给视频学习者：AI 总结与本地知识库问答工具**
 

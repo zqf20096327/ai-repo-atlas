@@ -1,6 +1,6 @@
 # DavidHamlyn/GateFormer
 
-⭐ 4 · HTML · 推送 2026-10-23 · [GitHub](https://github.com/DavidHamlyn/GateFormer) · [官网](https://davidhamlyn.github.io/GateFormer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向光伏科研人员的天空图太阳辐照预测论文页**
 

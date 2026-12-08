@@ -1,6 +1,6 @@
 # jaeseok614/ai-hardware-fit
 
-⭐ 44 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护
 
 **选一块 GPU，得到可运行的 AI 模型、量化与显存/速度预估**
 

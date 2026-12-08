@@ -1,6 +1,6 @@
 # tum-pbs/tadpole
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
 
 **面向科研用户的 3D PDE 基础模型 Tadpole**
 

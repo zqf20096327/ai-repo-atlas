@@ -1,6 +1,6 @@
 # joedejesus/JJ_ML_DL_BOOK
 
-⭐ 26 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/joedejesus/JJ_ML_DL_BOOK) · [官网](https://github.com/joedejesus/JJ_ML_DL_BOOK) · 个人维护
+⭐ 28 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/joedejesus/JJ_ML_DL_BOOK) · [官网](https://github.com/joedejesus/JJ_ML_DL_BOOK) · 个人维护
 
 **西班牙语数据科学与机器学习实践教程书（143 个 Jupyter 笔记本）**
 

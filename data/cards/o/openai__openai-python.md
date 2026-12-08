@@ -1,6 +1,6 @@
 # openai/openai-python
 
-⭐ 32,317 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
+⭐ 32,320 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
 **OpenAI REST API 的官方 Python SDK**
 

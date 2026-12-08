@@ -1,6 +1,6 @@
 # wink-run/tokenbank
 
-⭐ 111 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 个人维护 · 中文 README
+⭐ 111 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 个人维护 · 中文 README
 
 **本地 LLM 网关：统一接入 AI 应用与 agent，记账、路由并共享闲置额度**
 

@@ -1,6 +1,6 @@
 # AIndoria/volition
 
-⭐ 70 · Python · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
 
 **自托管多 agent 系统：在 Proxmox LXC 中运行持久自克隆的 LLM agent 管理家庭实验室**
 

@@ -1,6 +1,6 @@
 # iAmGiG/gex-llm-patterns
 
-⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/iAmGiG/gex-llm-patterns) · 个人维护
+⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/iAmGiG/gex-llm-patterns) · 个人维护
 
 **用混淆测试验证 LLM 能否从期权数据推断市场结构的博士研究仓库**
 

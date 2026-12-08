@@ -1,6 +1,6 @@
 # CloudOpsBench/CloudOpsBench
 
-⭐ 92 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CloudOpsBench/CloudOpsBench) · [官网](https://cloudopsbench.ai) · 组织维护
+⭐ 93 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CloudOpsBench/CloudOpsBench) · [官网](https://cloudopsbench.ai) · 组织维护
 
 **面向 AI agent 的云端运维任务基准：45 个 AWS 任务评测**
 

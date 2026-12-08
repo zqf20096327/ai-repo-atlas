@@ -1,6 +1,6 @@
 # inkog-io/inkog
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/inkog-io/inkog) · [官网](https://inkog.io) · 组织维护
+⭐ 32 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/inkog-io/inkog) · [官网](https://inkog.io) · 组织维护
 
 **AI agent 代码的静态安全扫描器：上线前查注入、失控循环与合规缺口**
 

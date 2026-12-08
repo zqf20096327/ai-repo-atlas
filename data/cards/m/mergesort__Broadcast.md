@@ -1,6 +1,6 @@
 # mergesort/Broadcast
 
-⭐ 51 · Swift · MIT · 推送 2026-10-17 · [GitHub](https://github.com/mergesort/Broadcast) · [官网](https://build.ms/broadcast/docs) · 个人维护
+⭐ 51 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mergesort/Broadcast) · [官网](https://build.ms/broadcast/docs) · 个人维护
 
 **面向 Swift 应用与编码代理的结构化日志库**
 

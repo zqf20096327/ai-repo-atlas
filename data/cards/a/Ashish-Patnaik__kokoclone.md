@@ -1,6 +1,6 @@
 # Ashish-Patnaik/kokoclone
 
-⭐ 216 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/Ashish-Patnaik/kokoclone) · [官网](https://huggingface.co/spaces/PatnaikAshish/kokoclone) · 个人维护
+⭐ 217 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/Ashish-Patnaik/kokoclone) · [官网](https://huggingface.co/spaces/PatnaikAshish/kokoclone) · 个人维护
 
 **基于 Kokoro-ONNX 的多语言零样本语音克隆与变声系统**
 

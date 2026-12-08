@@ -1,6 +1,6 @@
 # Ricky610329/mup
 
-⭐ 11 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Ricky610329/mup) · [官网](https://www.npmjs.com/package/mup-mcp-server) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Ricky610329/mup) · [官网](https://www.npmjs.com/package/mup-mcp-server) · 个人维护 · 中文 README
 
 **给 LLM 聊天嵌入可交互 UI 组件的协议**
 

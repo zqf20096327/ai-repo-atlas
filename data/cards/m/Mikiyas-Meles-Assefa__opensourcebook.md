@@ -1,6 +1,6 @@
 # Mikiyas-Meles-Assefa/opensourcebook
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
 
 **开源 NotebookLM 替代品：把 PDF 和笔记生成讲解视频**
 

@@ -1,6 +1,6 @@
 # peonist-ai/crucible
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/peonist-ai/crucible) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/peonist-ai/crucible) · 组织维护
 
 **MoE 大模型专家压缩工具：剪枝/合并并评测，供消费级硬件本地推理**
 

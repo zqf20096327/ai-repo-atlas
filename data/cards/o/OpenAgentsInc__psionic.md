@@ -1,6 +1,6 @@
 # OpenAgentsInc/psionic
 
-⭐ 19 · C · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
+⭐ 19 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
 
 **纯 Coax 语言实现的 ML 推理与训练引擎，支持 Metal/CUDA/CPU**
 

@@ -1,6 +1,6 @@
 # hoornet/home-mind
 
-⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
+⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
 
 **给 Home Assistant 加持久记忆与语音控制的 AI 助手**
 

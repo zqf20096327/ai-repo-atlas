@@ -1,6 +1,6 @@
 # shahabahreini/YOLOMatic
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/shahabahreini/YOLOMatic) · [官网](https://shahabahreini.github.io/YOLOMatic/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/shahabahreini/YOLOMatic) · [官网](https://shahabahreini.github.io/YOLOMatic/) · 个人维护
 
 **面向 CV 开发者的终端训练工具：从菜单配置、训练并导出视觉模型**
 

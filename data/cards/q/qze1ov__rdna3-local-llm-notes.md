@@ -1,6 +1,6 @@
 # qze1ov/rdna3-local-llm-notes
 
-⭐ 4 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
+⭐ 4 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
 
 **在 2×RX 7900 XTX 上运行本地 LLM 的基准与配置笔记**
 

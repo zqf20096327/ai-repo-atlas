@@ -1,6 +1,6 @@
 # camilooscargbaptista/cv-fraud-detection
 
-⭐ 11 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/camilooscargbaptista/cv-fraud-detection) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/camilooscargbaptista/cv-fraud-detection) · 个人维护
 
 **面向文档取证场景的图像篡改检测 CV 流水线**
 

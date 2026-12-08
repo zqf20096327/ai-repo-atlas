@@ -1,6 +1,6 @@
 # google-deepmind/superhuman
 
-⭐ 848 · Lean · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google-deepmind/superhuman) · 组织维护
+⭐ 849 · Lean · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google-deepmind/superhuman) · 组织维护
 
 **DeepMind 数学推理团队的项目与数据集集合**
 

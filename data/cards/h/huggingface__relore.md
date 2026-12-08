@@ -1,6 +1,6 @@
 # huggingface/relore
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/relore) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/relore) · 组织维护
 
 **为 coding agent 索引仓库 issue/PR 历史并核对当前代码**
 

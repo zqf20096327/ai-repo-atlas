@@ -1,6 +1,6 @@
 # Rohit-Dnath/RAMen
 
-⭐ 40 · Go · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/Rohit-Dnath/RAMen) · 个人维护
+⭐ 41 · Go · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/Rohit-Dnath/RAMen) · 个人维护
 
 **面向 AI 应用的内存数据存储：兼容 Redis 协议，带向量检索、语义缓存与 MCP 服务端**
 

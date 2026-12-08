@@ -1,6 +1,6 @@
 # snyk/agent-scan
 
-⭐ 3,316 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/snyk/agent-scan) · 组织维护
+⭐ 3,329 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/snyk/agent-scan) · 组织维护
 
 **扫描本机 AI agent、MCP 服务器与 skills 的安全检测 CLI**
 

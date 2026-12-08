@@ -1,6 +1,6 @@
 # WindustH/wish-core
 
-⭐ 18 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/WindustH/wish-core) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/WindustH/wish-core) · 个人维护 · 中文 README
 
 **本地运行的极简 AI agent 执行框架，含 Web 应用与 HTTP API**
 

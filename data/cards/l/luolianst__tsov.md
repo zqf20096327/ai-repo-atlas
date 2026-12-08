@@ -1,6 +1,6 @@
 # luolianst/tsov
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/luolianst/tsov) · 个人维护 · 中文 README
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/luolianst/tsov) · 个人维护 · 中文 README
 
 **本地优先的 AI 音乐工作台：哼唱转 MIDI、对话式编曲混音导出**
 

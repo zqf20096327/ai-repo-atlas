@@ -1,6 +1,6 @@
 # aiperceivable/apcore-typescript
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aiperceivable/apcore-typescript) · [官网](https://aipartnerup.com/) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aiperceivable/apcore-typescript) · [官网](https://aipartnerup.com/) · 组织维护
 
 **TypeScript 的 AI 可感知模块开发框架：让接口可被 AI 调用并受治理**
 

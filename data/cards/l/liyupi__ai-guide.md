@@ -1,6 +1,6 @@
 # liyupi/ai-guide
 
-⭐ 22,697 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/liyupi/ai-guide) · [官网](https://ai.codefather.cn) · 个人维护 · 中文 README
+⭐ 22,722 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/liyupi/ai-guide) · [官网](https://ai.codefather.cn) · 个人维护 · 中文 README
 
 **免费 AI 知识库 + Vibe Coding 零基础教程，面向大众学习**
 

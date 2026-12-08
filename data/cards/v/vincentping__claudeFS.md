@@ -1,6 +1,6 @@
 # vincentping/claudeFS
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vincentping/claudeFS) · [官网](https://chromewebstore.google.com/detail/claudefs/dgejoeopjlibbnbglaheaokkhmddedcf?authuser=0&hl=en) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vincentping/claudeFS) · [官网](https://chromewebstore.google.com/detail/claudefs/dgejoeopjlibbnbglaheaokkhmddedcf?authuser=0&hl=en) · 个人维护 · 中文 README
 
 **把本地文件夹接入 claude.ai 的浏览器扩展，让 Claude 直接读写文件**
 

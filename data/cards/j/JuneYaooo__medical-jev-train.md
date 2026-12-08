@@ -1,6 +1,6 @@
 # JuneYaooo/medical-jev-train
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/JuneYaooo/medical-jev-train) · [官网](https://huggingface.co/JuneYao/medical-jev-4b) · 个人维护 · 中文 README
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/JuneYaooo/medical-jev-train) · [官网](https://huggingface.co/JuneYao/medical-jev-4b) · 个人维护 · 中文 README
 
 **医疗选择题判断模型 medical-jev-4b 的训练与评测代码**
 

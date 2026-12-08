@@ -1,6 +1,6 @@
 # DanyaVoredom/DanyScoot
 
-⭐ 3 · Kotlin · MIT · 推送 2026-10-26 · [GitHub](https://github.com/DanyaVoredom/DanyScoot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **控制 Urent 滑板车与 Edifier 耳机的 Android BLE 工具，带 AI 助手**
 
@@ -11,7 +11,7 @@ Android 应用（包名 ru.dany.scoot，最低 Android 6.0），通过 BLE 连�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # cryskai/crysk
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cryskai/crysk) · [官网](https://crysk.dev) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cryskai/crysk) · [官网](https://crysk.dev) · 个人维护
 
 **多智能体 PR 审查引擎：并行猎手找缺陷并分级阻断**
 

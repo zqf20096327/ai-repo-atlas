@@ -1,6 +1,6 @@
 # NatLibFi/Annif
 
-⭐ 280 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NatLibFi/Annif) · [官网](https://annif.org) · 组织维护
+⭐ 280 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/NatLibFi/Annif) · [官网](https://annif.org) · 组织维护
 
 **为图书馆、档案馆、博物馆自动生成主题标引的工具包**
 

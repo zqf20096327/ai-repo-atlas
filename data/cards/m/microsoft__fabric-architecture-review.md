@@ -1,6 +1,6 @@
 # microsoft/fabric-architecture-review
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/fabric-architecture-review) · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/fabric-architecture-review) · 组织维护
 
 **给企业评审团队的 Microsoft Fabric 租户架构审查加速器**
 

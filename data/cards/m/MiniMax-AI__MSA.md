@@ -1,6 +1,6 @@
 # MiniMax-AI/MSA
 
-⭐ 444 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MiniMax-AI/MSA) · 组织维护
+⭐ 462 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MiniMax-AI/MSA) · 组织维护
 
 **面向 NVIDIA SM100 的 FlashAttention 与稀疏 top-k 注意力内核库**
 

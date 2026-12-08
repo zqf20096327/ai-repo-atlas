@@ -1,6 +1,6 @@
 # CHSZLab/AgenticAlgorithmEngineering
 
-⭐ 186 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
+⭐ 186 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
 **把 AI Agent 变成算法工程优化者的 Claude Code/Codex 技能**
 

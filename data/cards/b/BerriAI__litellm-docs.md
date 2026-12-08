@@ -1,6 +1,6 @@
 # BerriAI/litellm-docs
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BerriAI/litellm-docs) · [官网](https://litellm.vercel.app) · 组织维护
+⭐ 62 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm-docs) · [官网](https://litellm.vercel.app) · 组织维护
 
 **LiteLLM 官方文档站点的文档源码仓库**
 

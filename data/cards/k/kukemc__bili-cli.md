@@ -1,6 +1,6 @@
 # kukemc/bili-cli
 
-⭐ 433 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kukemc/bili-cli) · 个人维护 · 中文 README
+⭐ 434 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kukemc/bili-cli) · 个人维护 · 中文 README
 
 **让 AI Agent 操作 B 站账号的命令行工具：登录、看视频、评论、投稿**
 

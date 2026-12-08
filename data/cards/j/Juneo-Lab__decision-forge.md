@@ -1,6 +1,6 @@
 # Juneo-Lab/decision-forge
 
-⭐ 562 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Juneo-Lab/decision-forge) · [官网](https://juneo-lab.github.io/decision-forge/) · 组织维护 · 中文 README
+⭐ 602 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Juneo-Lab/decision-forge) · [官网](https://juneo-lab.github.io/decision-forge/) · 组织维护 · 中文 README
 
 **把组织政策编译成可验证决策训练数据的 Python 管线**
 

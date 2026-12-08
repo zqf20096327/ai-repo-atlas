@@ -1,6 +1,6 @@
 # Lvyizhuo/MyProject-SDAgent
 
-⭐ 153 · Java · 推送 2026-11-16 · [GitHub](https://github.com/Lvyizhuo/MyProject-SDAgent) · [官网](http://mmgg.dpdns.org/login) · 个人维护 · 中文 README
+⭐ 151 · Java · 推送 2026-11-16 · [GitHub](https://github.com/Lvyizhuo/MyProject-SDAgent) · [官网](http://mmgg.dpdns.org/login) · 个人维护 · 中文 README
 
 **面向山东政策咨询场景的 RAG 多智能体问答系统**
 

@@ -1,6 +1,6 @@
 # UpstandPlatform/OpenRive
 
-⭐ 111 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UpstandPlatform/OpenRive) · [官网](https://openrive.upstand.dev) · 组织维护
+⭐ 112 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UpstandPlatform/OpenRive) · [官网](https://openrive.upstand.dev) · 组织维护
 
 **面向开发者的开源 Rive 动画编辑器，附带 CLI 与 MCP 服务器**
 

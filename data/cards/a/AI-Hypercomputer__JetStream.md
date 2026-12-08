@@ -1,6 +1,6 @@
 # AI-Hypercomputer/JetStream
 
-⭐ 475 · Python · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/AI-Hypercomputer/JetStream) · 组织维护
+⭐ 474 · Python · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/AI-Hypercomputer/JetStream) · 组织维护
 
 **XLA 设备（TPU）上吞吐与内存优化的 LLM 推理引擎**
 

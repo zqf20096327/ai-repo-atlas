@@ -1,6 +1,6 @@
 # cjccd/multi-platform-auto-upload
 
-⭐ 15 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/cjccd/multi-platform-auto-upload) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/cjccd/multi-platform-auto-upload) · 个人维护 · 中文 README
 
 **多平台视频/图文/商品内容自动发布的 CLI 工具，供人、脚本与 AI agent 调用**
 

@@ -1,6 +1,6 @@
 # psaegert/flash-ansr
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/psaegert/flash-ansr) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/psaegert/flash-ansr) · 个人维护
 
 **表格数据符号回归库：预训练模型直接拟合出符号表达式**
 

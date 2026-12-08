@@ -1,6 +1,6 @@
 # oracle/ai-optimizer
 
-⭐ 106 · Python · UPL-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/oracle/ai-optimizer) · [官网](https://www.oracle.com/database/ai-optimizer-toolkit/?source=:ex:tb:::::Githubrepo&SC=:ex:tb:::::Githubrepo&pcode=) · 组织维护
+⭐ 106 · Python · UPL-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/oracle/ai-optimizer) · [官网](https://www.oracle.com/database/ai-optimizer-toolkit/?source=:ex:tb:::::Githubrepo&SC=:ex:tb:::::Githubrepo&pcode=) · 组织维护
 
 **基于 Oracle AI Database 构建/测试/评估 GenAI 应用的平台**
 

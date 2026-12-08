@@ -1,6 +1,6 @@
 # aktalascloud/polaris-gfx803-rx580-zluda-rocm-hip-comfyui-windows
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/aktalascloud/polaris-gfx803-rx580-zluda-rocm-hip-comfyui-windows) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AMD RX 580 (gfx803) Windows 环境安装固定版本 AI 运行栈的工具**
 
@@ -11,7 +11,7 @@ Windows 安装器，为 AMD Polaris / gfx803 部署固定版本的 ZLUDA、HIP/R
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # wld007/dsh-medical-anonymizer
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wld007/dsh-medical-anonymizer) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wld007/dsh-medical-anonymizer) · 个人维护 · 中文 README
 
 **医疗病历批量匿名化 DSH 插件：假名替换+评估报告**
 

@@ -1,6 +1,6 @@
 # plune-ai/cairn
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
 
 **自主 QA 代理：探索 Web 应用并生成可运行的 Playwright 测试**
 

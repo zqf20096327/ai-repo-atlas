@@ -1,6 +1,6 @@
 # boromat/polcv
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/boromat/polcv) · [官网](https://boromat.pl/#polcv) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/boromat/polcv) · [官网](https://boromat.pl/#polcv) · 个人维护
 
 **面向波兰求职者的本地简历定制生成器**
 

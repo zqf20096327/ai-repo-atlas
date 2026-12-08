@@ -1,6 +1,6 @@
 # Dongdarealest/SkillClinic
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Dongdarealest/SkillClinic) · [官网](https://dongdarealest.github.io/SkillClinic/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Dongdarealest/SkillClinic) · [官网](https://dongdarealest.github.io/SkillClinic/) · 个人维护
 
 **审计本机 AI skill 文件的零依赖安全检查 CLI**
 

@@ -1,6 +1,6 @@
 # niedev/RTranslator
 
-⭐ 10,763 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/niedev/RTranslator) · 个人维护
+⭐ 10,771 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/niedev/RTranslator) · 个人维护
 
 **安卓离线实时翻译应用：本地运行语音识别与翻译模型**
 

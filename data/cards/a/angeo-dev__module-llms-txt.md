@@ -1,6 +1,6 @@
 # angeo-dev/module-llms-txt
 
-⭐ 18 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/angeo-dev/module-llms-txt) · [官网](https://angeo.dev/) · 组织维护
+⭐ 19 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/angeo-dev/module-llms-txt) · [官网](https://angeo.dev/) · 组织维护
 
 **为 Magento 2 商店生成 llms.txt 等 AI 可摄取文件的模块**
 

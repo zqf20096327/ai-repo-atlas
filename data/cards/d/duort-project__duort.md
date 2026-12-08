@@ -1,6 +1,6 @@
 # duort-project/duort
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duort-project/duort) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/duort-project/duort) · [官网](https://doi.org/10.5281/zenodo.24944506) · 组织维护
 
 **为机器人 System 1+System 2 策略提供低延迟推理服务的引擎**
 

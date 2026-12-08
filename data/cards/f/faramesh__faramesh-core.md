@@ -1,6 +1,6 @@
 # faramesh/faramesh-core
 
-⭐ 111 · Go · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/faramesh/faramesh-core) · [官网](https://docs.faramesh.dev/) · 组织维护
+⭐ 112 · Go · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/faramesh/faramesh-core) · [官网](https://docs.faramesh.dev/) · 组织维护
 
 **AI agent 工具调用的治理即代码层：声明式策略+本地守护进程**
 

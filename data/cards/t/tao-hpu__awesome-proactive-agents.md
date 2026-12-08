@@ -1,6 +1,6 @@
 # tao-hpu/awesome-proactive-agents
 
-⭐ 10 · Python · 推送 2026-10-16 · [GitHub](https://github.com/tao-hpu/awesome-proactive-agents) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-10-16 · [GitHub](https://github.com/tao-hpu/awesome-proactive-agents) · 个人维护 · 中文 README
 
 **主动式 AI 助手研究论文策展清单：何时介入的问题图谱**
 

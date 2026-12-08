@@ -1,6 +1,6 @@
 # Doleus/doleus
 
-⭐ 12 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/Doleus/doleus) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/Doleus/doleus) · 组织维护
 
 **面向图像 AI 模型的切片测试框架：量化子群体性能差距**
 

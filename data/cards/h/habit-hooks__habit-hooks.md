@@ -1,6 +1,6 @@
 # habit-hooks/habit-hooks
 
-⭐ 297 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/habit-hooks/habit-hooks) · [官网](http://habit-hooks.com/) · 个人维护
+⭐ 298 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/habit-hooks/habit-hooks) · [官网](http://habit-hooks.com/) · 个人维护
 
 **面向 AI 编码代理的代码坏味道检查器与教练式反馈工具**
 

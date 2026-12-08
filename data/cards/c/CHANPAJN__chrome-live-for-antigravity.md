@@ -1,6 +1,6 @@
 # CHANPAJN/chrome-live-for-antigravity
 
-⭐ 29 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
 
 **让 Antigravity 操作日常已登录 Chrome/Edge 的 MCP 桥接工具**
 

@@ -1,6 +1,6 @@
 # T3-Venture-Labs-Limited/clipyyy
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/T3-Venture-Labs-Limited/clipyyy) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/T3-Venture-Labs-Limited/clipyyy) · 组织维护
 
 **自托管的 AI 视频切片工具：长视频转短视频切片**
 

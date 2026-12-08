@@ -1,6 +1,6 @@
 # workflowcad/Workflow-CAD
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
 
 **给工程师的 agentic CAD 建模系统与 200 任务基准**
 

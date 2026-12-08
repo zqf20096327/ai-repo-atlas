@@ -1,6 +1,6 @@
 # notepower2k1/CapCap
 
-⭐ 424 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/notepower2k1/CapCap) · [官网](https://capcap-3al.pages.dev/vi/) · 个人维护
+⭐ 424 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/notepower2k1/CapCap) · [官网](https://capcap-3al.pages.dev/vi/) · 个人维护
 
 **Windows 视频本地化配音工具：STT→AI翻译→TTS→导出一条龙**
 

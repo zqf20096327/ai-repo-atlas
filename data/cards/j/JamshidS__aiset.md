@@ -1,6 +1,6 @@
 # JamshidS/aiset
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
 
 **把仓库变成带持久记忆的 Claude Code 多 agent 团队**
 

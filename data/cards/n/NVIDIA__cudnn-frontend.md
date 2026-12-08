@@ -1,6 +1,6 @@
 # NVIDIA/cudnn-frontend
 
-⭐ 1,026 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
+⭐ 1,026 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
 
 **面向 GPU 开发者的 cuDNN 图 API 与开源核接入库**
 

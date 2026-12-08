@@ -1,6 +1,6 @@
 # ylab-hi/DeepChopper
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ylab-hi/DeepChopper) · [官网](https://ylab-hi.github.io/DeepChopper/) · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ylab-hi/DeepChopper) · [官网](https://ylab-hi.github.io/DeepChopper/) · 组织维护
 
 **检测并切除 Nanopore 直接 RNA 测序嵌合 reads 的语言模型工具**
 

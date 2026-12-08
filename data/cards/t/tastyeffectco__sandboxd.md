@@ -1,6 +1,6 @@
 # tastyeffectco/sandboxd
 
-⭐ 1,011 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 个人维护
+⭐ 1,012 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 个人维护
 
 **自托管 AI 代理平台：代理在隔离沙箱中定时工作并按需构建应用**
 

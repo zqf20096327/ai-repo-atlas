@@ -1,6 +1,6 @@
 # modelpack/model-spec
 
-⭐ 243 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelpack/model-spec) · [官网](https://modelpack.org) · 组织维护
+⭐ 244 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelpack/model-spec) · [官网](https://modelpack.org) · 组织维护
 
 **CNCF 主持的 LLM 打包分发开放规范标准**
 

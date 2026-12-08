@@ -1,6 +1,6 @@
 # HelgeSverre/ollama-gui
 
-⭐ 1,279 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/HelgeSverre/ollama-gui) · [官网](https://ollama-gui.vercel.app/) · 个人维护
+⭐ 1,280 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HelgeSverre/ollama-gui) · [官网](https://ollama-gui.vercel.app/) · 个人维护
 
 **浏览器直连 Ollama 的本地 LLM 聊天 Web 界面**
 

@@ -1,6 +1,6 @@
 # lucasnevespereira/nevinho
 
-⭐ 27 · Go · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lucasnevespereira/nevinho) · 个人维护
+⭐ 28 · Go · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lucasnevespereira/nevinho) · 个人维护
 
 **自托管的个人 AI agent，可经 Discord 或终端使用**
 

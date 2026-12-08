@@ -1,6 +1,6 @@
 # createdbyadham/LiteDB
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/createdbyadham/LiteDB) · [官网](https://litedb-landing.vercel.app/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/createdbyadham/LiteDB) · [官网](https://litedb-landing.vercel.app/) · 个人维护
 
 **带 AI 写入护栏的 SQLite/PostgreSQL 桌面 SQL 客户端**
 

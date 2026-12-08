@@ -1,6 +1,6 @@
 # LordFoogThe4rd/miyapad
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/LordFoogThe4rd/miyapad) · [官网](https://miyapad.yukarin.top/) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/LordFoogThe4rd/miyapad) · [官网](https://miyapad.yukarin.top/) · 个人维护
 
 **浏览器端 LLM 协作写作界面，支持多后端生成文本**
 

@@ -1,6 +1,6 @@
 # herdodp/snapgent-connector
 
-⭐ 377 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/herdodp/snapgent-connector) · [官网](https://herdodp.github.io/snapgent-connector/) · 个人维护
+⭐ 380 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/herdodp/snapgent-connector) · [官网](https://herdodp.github.io/snapgent-connector/) · 个人维护
 
 **将网页 AI 聊天接入 VS Code 等 MCP 目标的浏览器扩展与本地桥**
 

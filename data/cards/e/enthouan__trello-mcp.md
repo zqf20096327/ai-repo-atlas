@@ -1,6 +1,6 @@
 # enthouan/trello-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/enthouan/trello-mcp) · [官网](https://trello-mcp.com) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/enthouan/trello-mcp) · [官网](https://trello-mcp.com) · 个人维护
 
 **自托管的 Trello MCP 服务器：让 MCP 客户端操作 Trello**
 

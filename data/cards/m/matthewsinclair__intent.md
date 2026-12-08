@@ -1,6 +1,6 @@
 # matthewsinclair/intent
 
-⭐ 26 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
 
 **给开发团队在仓库中记录代码意图并供编码 agent 读取的 CLI**
 

@@ -1,6 +1,6 @@
 # ForceInjection/AI-fundamentals
 
-⭐ 3,691 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
+⭐ 3,706 · HTML · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
 **面向 AI 工程师的基础设施知识库：GPU/CUDA 到 LLM/Agent 学习资源**
 

@@ -1,6 +1,6 @@
 # SuperDataScience-Community/ai-engineering
 
-⭐ 18 · Jupyter Notebook · 推送 2025-12-12 · [GitHub](https://github.com/SuperDataScience-Community/ai-engineering) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 工程系列课程的代码与资源仓库**
 

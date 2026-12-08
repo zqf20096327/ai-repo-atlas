@@ -1,6 +1,6 @@
 # mohitahlawat2001/ApothecaryShop
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mohitahlawat2001/ApothecaryShop) · [官网](https://apothecary-shop.vercel.app) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mohitahlawat2001/ApothecaryShop) · [官网](https://apothecary-shop.vercel.app) · 个人维护
 
 **药房的库存/采购/分销一体化管理系统**
 

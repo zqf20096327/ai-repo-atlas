@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
 **Mac 本地决策模型运行时：让 agent 低延迟获取概率判定**
 

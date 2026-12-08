@@ -1,6 +1,6 @@
 # weidu12123/Liyuan
 
-⭐ 300 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weidu12123/Liyuan) · 个人维护 · 中文 README
+⭐ 299 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weidu12123/Liyuan) · 个人维护 · 中文 README
 
 **基于 pi 的 AI 角色扮演 Agent 应用：用编码 Agent 原语做 RP 前端**
 

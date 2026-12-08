@@ -1,6 +1,6 @@
 # WFekik/HermOS-IDE
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/WFekik/HermOS-IDE) · [官网](https://hermos.is-a.dev/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/WFekik/HermOS-IDE) · [官网](https://hermos.is-a.dev/) · 个人维护
 
 **本地优先的 AI 编码桌面 IDE：自主 agent 本机改码、跑终端、操作浏览器**
 

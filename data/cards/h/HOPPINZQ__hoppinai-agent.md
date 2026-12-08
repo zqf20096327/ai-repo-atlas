@@ -1,6 +1,6 @@
 # HOPPINZQ/hoppinai-agent
 
-⭐ 158 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HOPPINZQ/hoppinai-agent) · [官网](https://hoppinzq.com/agent/index.html) · 个人维护 · 中文 README
+⭐ 158 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HOPPINZQ/hoppinai-agent) · [官网](https://hoppinzq.com/agent/index.html) · 个人维护 · 中文 README
 
 **Java 版 AI Agent 教学项目：11 个模块从零构建类 Claude Code 系统**
 

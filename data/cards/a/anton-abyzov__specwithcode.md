@@ -1,6 +1,6 @@
 # anton-abyzov/specwithcode
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/anton-abyzov/specwithcode) · [官网](https://specwithcode.com) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/anton-abyzov/specwithcode) · [官网](https://specwithcode.com) · 个人维护
 
 **一个桌面应用统一管理多个编码 Agent 并跨供应商续接任务线程**
 

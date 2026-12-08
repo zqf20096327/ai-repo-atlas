@@ -1,6 +1,6 @@
 # Resk-Security/Resk-LLM
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Resk-Security/Resk-LLM) · [官网](https://resk.fr/projects/resk-llm.html) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Resk-Security/Resk-LLM) · [官网](https://resk.fr/projects/resk-llm.html) · 组织维护
 
 **LLM 调用安全层：在输入期拦截提示注入并防护输出泄露**
 

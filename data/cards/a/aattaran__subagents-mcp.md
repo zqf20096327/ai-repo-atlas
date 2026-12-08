@@ -1,6 +1,6 @@
 # aattaran/subagents-mcp
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aattaran/subagents-mcp) · [官网](https://glama.ai/mcp/servers/aattaran/subagents-mcp) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aattaran/subagents-mcp) · [官网](https://glama.ai/mcp/servers/aattaran/subagents-mcp) · 个人维护
 
 **把多个订阅 CLI 与本地 Ollama 模型经 MCP 接入 Claude Code/claude.ai**
 

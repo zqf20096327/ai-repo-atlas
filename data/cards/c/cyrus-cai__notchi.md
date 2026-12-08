@@ -1,6 +1,6 @@
 # cyrus-cai/notchi
 
-⭐ 40 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
+⭐ 40 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
 
 **Mac 用户在刘海/菜单栏使用的个人 AI 助手应用**
 

@@ -1,6 +1,6 @@
 # joryeugene/dadbod-grip.nvim
 
-⭐ 186 · Lua · MIT · 推送 2026-11-03 · [GitHub](https://github.com/joryeugene/dadbod-grip.nvim) · [官网](https://jorypestorious.com/dadbod-grip-web/) · 个人维护
+⭐ 185 · Lua · MIT · 推送 2026-11-03 · [GitHub](https://github.com/joryeugene/dadbod-grip.nvim) · [官网](https://jorypestorious.com/dadbod-grip-web/) · 个人维护
 
 **Neovim 数据库编辑插件：表即缓冲区、分阶段变更、生成 SQL**
 

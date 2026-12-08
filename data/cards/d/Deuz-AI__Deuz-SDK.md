@@ -1,6 +1,6 @@
 # Deuz-AI/Deuz-SDK
 
-⭐ 74 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deuz-AI/Deuz-SDK) · [官网](https://deuz-sdk.tech) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deuz-AI/Deuz-SDK) · [官网](https://deuz-sdk.tech) · 个人维护
 
 **给开发者的 TypeScript AI SDK：构建带预算与收据的 agent**
 

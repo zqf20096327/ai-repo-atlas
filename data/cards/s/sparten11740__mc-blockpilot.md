@@ -1,6 +1,6 @@
 # sparten11740/mc-blockpilot
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sparten11740/mc-blockpilot) · [官网](https://www.curseforge.com/minecraft/mc-mods/blockpilot) · 个人维护
+⭐ 3 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sparten11740/mc-blockpilot) · [官网](https://www.curseforge.com/minecraft/mc-mods/blockpilot) · 个人维护
 
 **让 AI agent 通过 MCP 接口查看和操作 Minecraft 的 mod**
 

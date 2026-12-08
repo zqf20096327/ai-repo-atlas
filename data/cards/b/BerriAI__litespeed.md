@@ -1,6 +1,6 @@
 # BerriAI/litespeed
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/litespeed) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litespeed) · 组织维护
 
 **本地多模型协作编程 agent，覆盖终端、Mac 桌面与浏览器**
 

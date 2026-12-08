@@ -1,6 +1,6 @@
 # ravinperera/ai-token-efficiency-playbook
 
-⭐ 21 · Python · 推送 2026-12-03 · [GitHub](https://github.com/ravinperera/ai-token-efficiency-playbook) · 个人维护
+⭐ 21 · Python · 推送 2026-12-07 · [GitHub](https://github.com/ravinperera/ai-token-efficiency-playbook) · 个人维护
 
 **降低 AI 编程代理 token 消耗的即用指令与工作流手册**
 

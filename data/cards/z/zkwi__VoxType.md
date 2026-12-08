@@ -1,6 +1,6 @@
 # zkwi/VoxType
 
-⭐ 92 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zkwi/VoxType) · [官网](https://github.com/zkwi/VoxType/releases/latest) · 个人维护 · 中文 README
+⭐ 92 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zkwi/VoxType) · [官网](https://github.com/zkwi/VoxType/releases/latest) · 个人维护 · 中文 README
 
 **Windows 桌面语音输入工具：说话即转文字并粘贴**
 

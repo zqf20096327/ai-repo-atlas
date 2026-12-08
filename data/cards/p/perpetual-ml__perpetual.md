@@ -1,6 +1,6 @@
 # perpetual-ml/perpetual
 
-⭐ 721 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/perpetual-ml/perpetual) · [官网](https://perpetual-ml.github.io/perpetual) · 组织维护
+⭐ 722 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/perpetual-ml/perpetual) · [官网](https://perpetual-ml.github.io/perpetual) · 组织维护
 
 **免调参的梯度提升库：用 budget 参数单次训练得出模型**
 

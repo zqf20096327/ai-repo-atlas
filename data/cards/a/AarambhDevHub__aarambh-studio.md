@@ -1,6 +1,6 @@
 # AarambhDevHub/aarambh-studio
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/AarambhDevHub/aarambh-studio) · 组织维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/AarambhDevHub/aarambh-studio) · 组织维护
 
 **纯 Rust 从零实现的 decoder-only LLM 全流程系统（训练到服务）**
 

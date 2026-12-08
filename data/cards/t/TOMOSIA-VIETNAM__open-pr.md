@@ -1,6 +1,6 @@
 # TOMOSIA-VIETNAM/open-pr
 
-⭐ 46 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/TOMOSIA-VIETNAM/open-pr) · [官网](https://open-pr.vercel.app) · 组织维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TOMOSIA-VIETNAM/open-pr) · [官网](https://open-pr.vercel.app) · 组织维护 · 中文 README
 
 **给开发者提供在 PR 上直接运行的 AI 代码审查插件**
 

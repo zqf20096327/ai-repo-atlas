@@ -1,6 +1,6 @@
 # zhulinchng/jevper
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/zhulinchng/jevper) · [官网](https://zhulinchng.github.io/jevper/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/zhulinchng/jevper) · [官网](https://zhulinchng.github.io/jevper/) · 个人维护
 
 **在任意 OpenAI 兼容客户端上实现 Decisions/分类问答的 Python 封装库**
 

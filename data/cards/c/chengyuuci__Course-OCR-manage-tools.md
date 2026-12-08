@@ -1,6 +1,6 @@
 # chengyuuci/Course-OCR-manage-tools
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/chengyuuci/Course-OCR-manage-tools) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **帮学生从 PDF/Excel 课表识别课程并导出日历 ICS 的桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

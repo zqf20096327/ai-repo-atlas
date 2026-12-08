@@ -1,6 +1,6 @@
 # Stigern/VibeBasic
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Stigern/VibeBasic) · [官网](https://stigern.net/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Stigern/VibeBasic) · [官网](https://stigern.net/) · 个人维护
 
 **面向复古开发者的跨平台 Visual Basic 6 克隆 IDE，内置 AI 助手**
 

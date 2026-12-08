@@ -1,6 +1,6 @@
 # BIT-DataLab/Edit-Banana
 
-⭐ 5,510 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/BIT-DataLab/Edit-Banana) · [官网](https://www.editbanana.net) · 组织维护 · 中文 README
+⭐ 5,511 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/BIT-DataLab/Edit-Banana) · [官网](https://www.editbanana.net) · 组织维护 · 中文 README
 
 **把静态图表图像转换为可编辑 DrawIO 文件的工具**
 

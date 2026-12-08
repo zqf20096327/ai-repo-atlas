@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,426 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,450 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Strix Halo 单机的开源推理引擎，统一提供多模态模型服务**
+**面向 AMD Strix Halo 单机的一体化推理引擎**
 
-Gufo 是一个开源推理引擎，针对 AMD Strix Halo（Ryzen AI MAX+ 395，Radeon 8060S/gfx1151，最高 128 GiB 统一内存）单一机器调优内核，以单个二进制文件通过 OpenAI 兼容 API 提供文本、嵌入、语音、图像和视频模型服务。支持编码代理场景的长对话缓存、模型扩展注册表（gufo extension install），每个模型带质量报告并与独立参考对比。Linux 为主发布平台，原生支持 Windows；提供 Debian 包、Nix、源码构建等安装途径。自身代码 MIT 许可，模型权重遵循各自发布方条款。
+为 AMD Strix Halo（Ryzen AI MAX+ 395，Radeon 8060S/gfx1151，最高 128 GiB 统一内存）设计的开源推理引擎，以单一二进制提供文本、嵌入、语音、图像与视频模型的推理服务，通过 OpenAI 兼容 API 对外暴露。面向拥有该硬件的用户，内置面向 coding agent 的缓存、模型扩展机制，每个模型附独立参照的质量报告。支持 Linux 与 Windows，Debian 包、Nix、容器与源码构建多种安装方式。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Gufo 是一个开源推理引擎，针对 AMD Strix Halo（Ryzen AI MAX+ 395，R
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制提供文本/嵌入/语音/图像/视频模型的 OpenAI 兼容 API
-- 内核针对 Strix Halo (gfx1151) 调优，支持 128 GiB 统一内存
-- 为编码代理的长对话重发场景构建的缓存机制
-- 扩展机制可添加额外模型（gufo extension install）
+- 单二进制覆盖文本/嵌入/ASR/TTS/图像/视频模型，经 OpenAI 兼容 API 服务
+- 针对 gfx1151 芯片调优的内核，支持最高 128 GiB 统一内存
+- 为重发长对话的 coding agent 设计的缓存机制
+- 扩展机制可接入自定义模型（gufo extension install）
 
 ## 适用场景
 
-- 在 AMD Strix Halo 单机上本地运行大模型推理服务
-- 为编码代理（如 Codex、Open WebUI）提供本地 OpenAI 兼容后端
-- 本地运行语音识别、TTS、图像与视频生成等多种模态模型
+- 在 Strix Halo 机器上本地跑文本、语音、图像与视频模型
+- 为 coding agent 提供本地 OpenAI 兼容 API 与长对话缓存
+- 接入 Open WebUI、OpenAI SDK 或其他 agent 客户端
 
 ## 场景标签
 
-`推理引擎` `多模态` `图像生成` `视频生成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10: Gufo is an open-source inference engine for one machine: AMD Strix Halo, the
+> L12: unified memory. It serves text, embedding, speech, image and video models over
 > L13: OpenAI-compatible APIs, from a single binary with kernels tuned for that chip.
-> L86: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3d13e1ec6309` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `40b9d63baff0` · [字段定义](../../DATASET.md)*

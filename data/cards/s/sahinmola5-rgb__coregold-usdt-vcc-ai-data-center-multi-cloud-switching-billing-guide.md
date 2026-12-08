@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide
 
-⭐ 36 · 推送 2026-12-02 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 45 · 推送 2026-12-02 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold USDT 虚拟卡支付多云算力账单的操作指南**
 

@@ -1,6 +1,6 @@
 # sajadh76/awesome-AI-tools
 
-⭐ 29 · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护 · 中文 README
+⭐ 29 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护 · 中文 README
 
 **每周更新的 AI 工具策展清单，覆盖 100+ 工具**
 

@@ -1,6 +1,6 @@
 # lappemic/awesome-ai-built-games
 
-⭐ 154 · CC0-1.0 · 推送 2026-11-25 · [GitHub](https://github.com/lappemic/awesome-ai-built-games) · 个人维护
+⭐ 155 · CC0-1.0 · 推送 2026-11-25 · [GitHub](https://github.com/lappemic/awesome-ai-built-games) · 个人维护
 
 **AI 编程代理开发的可玩游戏策展清单**
 

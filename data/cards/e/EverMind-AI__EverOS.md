@@ -1,6 +1,6 @@
 # EverMind-AI/EverOS
 
-⭐ 14,059 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护
+⭐ 14,064 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护
 
 **给 AI agent 的便携本地记忆层，Markdown 存储**
 

@@ -1,6 +1,6 @@
 # HisMax/RedInk
 
-⭐ 5,770 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/HisMax/RedInk) · [官网](https://redink.top) · 个人维护 · 中文 README
+⭐ 5,775 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/HisMax/RedInk) · [官网](https://redink.top) · 个人维护 · 中文 README
 
 **面向小红书创作者的一句话生成图文内容的工具**
 

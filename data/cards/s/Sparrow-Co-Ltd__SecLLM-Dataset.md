@@ -1,6 +1,6 @@
 # Sparrow-Co-Ltd/SecLLM-Dataset
 
-⭐ 75 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
+⭐ 75 · Python · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
 
 **面向 LLM 训练的安全漏洞检测/修复静态分析数据集**
 

@@ -1,6 +1,6 @@
 # Zero-stargazer/group-meeting-ppt-skill
 
-⭐ 24 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Zero-stargazer/group-meeting-ppt-skill) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Zero-stargazer/group-meeting-ppt-skill) · 个人维护 · 中文 README
 
 **输入论文 PDF 生成可编辑中文组会汇报 PPTX 的 Codex Skill**
 

@@ -1,6 +1,6 @@
 # volcano-sh/volcano
 
-⭐ 6,139 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/volcano-sh/volcano) · [官网](https://volcano.sh) · 组织维护 · 中文 README
+⭐ 6,141 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/volcano-sh/volcano) · [官网](https://volcano.sh) · 组织维护 · 中文 README
 
 **给 Kubernetes 集群调度 AI/大数据/HPC 批处理作业**
 

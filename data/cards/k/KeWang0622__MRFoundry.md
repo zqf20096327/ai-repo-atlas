@@ -1,6 +1,6 @@
 # KeWang0622/MRFoundry
 
-⭐ 36 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
 
 **面向 MRI 科研 agent 的开源技能包：领域知识+工具+研究记忆**
 

@@ -1,6 +1,6 @@
 # Teamwork/mcp
 
-⭐ 29 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Teamwork/mcp) · [官网](https://mcp.ai.teamwork.com) · 组织维护
+⭐ 29 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Teamwork/mcp) · [官网](https://mcp.ai.teamwork.com) · 组织维护
 
 **Teamwork.com 的 MCP 服务器：让 LLM 操作项目管理平台**
 

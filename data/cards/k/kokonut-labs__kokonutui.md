@@ -1,6 +1,6 @@
 # kokonut-labs/kokonutui
 
-⭐ 2,462 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
+⭐ 2,464 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
 **为开发者提供 100+ 开源 AI 聊天与 agent React 组件**
 

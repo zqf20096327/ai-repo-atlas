@@ -1,6 +1,6 @@
 # docdyhr/simplenote-mcp-server
 
-⭐ 22 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/docdyhr/simplenote-mcp-server) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/docdyhr/simplenote-mcp-server) · 个人维护
 
 **让 Claude Desktop 读写 Simplenote 笔记的 MCP 服务器**
 

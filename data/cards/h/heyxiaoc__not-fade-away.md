@@ -1,6 +1,6 @@
 # heyxiaoc/not-fade-away
 
-⭐ 105 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/heyxiaoc/not-fade-away) · 个人维护 · 中文 README
+⭐ 104 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/heyxiaoc/not-fade-away) · 个人维护 · 中文 README
 
 **在自有 Mac 上自托管常驻 AI 伴侣的架构教程**
 

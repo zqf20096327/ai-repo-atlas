@@ -1,6 +1,6 @@
 # chengzhi-c/natural-talk
 
-⭐ 132 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/chengzhi-c/natural-talk) · [官网](https://linux.do) · 个人维护 · 中文 README
+⭐ 134 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/chengzhi-c/natural-talk) · [官网](https://linux.do) · 个人维护 · 中文 README
 
 **给 AI 客户端去除 AI 腔、恢复自然表达的中/英文规则集**
 

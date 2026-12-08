@@ -1,6 +1,6 @@
 # Nihilist-ZIO/prompt-library
 
-⭐ 223 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Nihilist-ZIO/prompt-library) · 个人维护 · 中文 README
+⭐ 227 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Nihilist-ZIO/prompt-library) · 个人维护 · 中文 README
 
 **面向普通用户的 153 条 AI 图像/视频提示词库**
 

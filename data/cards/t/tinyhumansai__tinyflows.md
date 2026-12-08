@@ -1,6 +1,6 @@
 # tinyhumansai/tinyflows
 
-⭐ 87 · Rust · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/tinyhumansai/tinyflows) · [官网](https://crates.io/crates/tinyflows) · 个人维护
+⭐ 87 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tinyhumansai/tinyflows) · [官网](https://crates.io/crates/tinyflows) · 个人维护
 
 **面向开发者的 Rust 工作流自动化引擎库**
 

@@ -1,6 +1,6 @@
 # microsoft/Resource2Skill
 
-⭐ 592 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Resource2Skill) · [官网](https://aka.ms/Resource2Skill) · 组织维护
+⭐ 609 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Resource2Skill) · [官网](https://aka.ms/Resource2Skill) · 组织维护
 
 **把人类多模态资源蒸馏为可执行 agent 技能的框架**
 

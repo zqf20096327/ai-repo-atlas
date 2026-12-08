@@ -1,6 +1,6 @@
 # Secure-Vector/securevector-ai-threat-monitor
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Secure-Vector/securevector-ai-threat-monitor) · [官网](https://securevector.io) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Secure-Vector/securevector-ai-threat-monitor) · [官网](https://securevector.io) · 组织维护
 
 **AI Agent 安全与可观测平台：审计每次工具调用并执行允许/阻断策略**
 

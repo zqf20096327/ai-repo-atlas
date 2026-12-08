@@ -1,6 +1,6 @@
 # AI-Hypercomputer/tpu-codesign
 
-⭐ 115 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-Hypercomputer/tpu-codesign) · [官网](https://ai-hypercomputer.github.io/tpu-codesign/) · 组织维护
+⭐ 116 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-Hypercomputer/tpu-codesign) · [官网](https://ai-hypercomputer.github.io/tpu-codesign/) · 组织维护
 
 **面向 TPU 用户的模型架构设计与优化指南文档**
 

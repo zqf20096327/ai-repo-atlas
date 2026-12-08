@@ -1,6 +1,6 @@
 # skygazer42/ragvia
 
-⭐ 629 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 个人维护 · 中文 README
+⭐ 629 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 个人维护 · 中文 README
 
 **面向企业的 RAG 知识库平台：解析、治理、本体、混合检索与回归评测**
 

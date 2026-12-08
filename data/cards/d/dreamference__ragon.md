@@ -1,6 +1,6 @@
 # dreamference/ragon
 
-⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
+⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
 **在本机 DGX Spark 等硬件上全本地运行的编码 agent**
 

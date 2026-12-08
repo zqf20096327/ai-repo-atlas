@@ -1,10 +1,10 @@
 # xyproto/algernon
 
-⭐ 3,030 · JavaScript · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
+⭐ 3,029 · JavaScript · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
 
-**给开发者的单文件多后端 Web 服务器，支持 Lua 脚本与 LLM 生成**
+**给开发者的免配置一体化 Go Web 服务器，含 LLM 页面生成**
 
-纯 Go 编写的自包含 Web 服务器，单个可执行文件内置 HTTP/2、HTTP/3 (QUIC)、Lua/Teal 脚本处理、Markdown/Pongo2/Amber/Sass/JSX/TypeScript 渲染，以及 BoltDB/Redis/Valkey/PostgreSQL/SQLite/MariaDB/MySQL/MSSQL 多种数据库后端。支持用户与权限管理、限流、插件（JSON-RPC）、自动刷新预览、交互式 REPL。通过 index.prompt 文件接入 Ollama 模型按提示生成内容。支持 Linux、macOS 与 64 位 Windows，默认 Redis 后端、无 Redis 时回退内置 Bolt。
+用 Go 编写的单可执行文件 Web 服务器，默认无需配置即可启动：支持 HTTP/2 与 HTTP/3(QUIC)、以 Lua/Teal 作为请求处理器，内置 Markdown、Pongo2、Amber、Sass、GCSS、JSX/TSX 等文件类型的即时渲染，数据库后端可选 Redis、内置 BoltDB、PostgreSQL、SQLite、MariaDB/MySQL、MSSQL、Valkey。特殊文件 index.prompt 可指定 Ollama 模型与提示词生成内容。带自动刷新预览、REPL、插件、用户权限与限速；Go 1.26+ 编译，亦提供多平台预编译包与 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单个可执行文件，无外部依赖，支持 HTTP/2 与 HTTP/3 (QUIC)
-- index.lua/index.md 等 15 种特殊文件名约定直接作为页面或处理器
-- index.prompt 文件接入 Ollama 模型生成内容
-- 多数据库后端：Redis/PostgreSQL/MySQL/MSSQL/SQLite/内置 BoltDB
+- 单文件自包含、免配置即可启动，内置 Lua 解释器与 BoltDB
+- index.prompt 文件通过 Ollama 模型生成页面内容
+- 支持 HTTP/2/HTTP/3(QUIC)、IPv6、限速、插件与用户权限
+- 自动刷新实时预览（Server Sent Events）
 
 ## 适用场景
 
-- 用 Lua 脚本快速搭建带数据后端的动态网站
-- 本地预览 Markdown/JSX/TSX 页面并自动刷新
-- 通过 prompt 文件让页面内容由 Ollama 模型生成
-- 在树莓派等小平台上运行自包含 Web 服务
+- 本地快速预览 Markdown 或前端页面
+- 用 Lua 脚本快速搭建小型 Web 服务与 API 处理器
+- 免搭建数据库环境的一体化 Web 应用部署
+- 通过 index.prompt 结合 Ollama 生成页面内容
 
 ## 场景标签
 
- · 领域:Web 开发/服务器软件
+ · 领域:Web 开发/服务器
 
 ## 证据(README 行号)
 
 > L9: Web server with built-in support for HTTP/2, HTTP/3 (QUIC), Lua, Teal, Markdown, Pongo2, HyperApp, Amber, Sass(SCSS)
 > L73:  * index.prompt is a content-type, an Ollama model, a blank line and a prompt, for generating content with LLMs.
+> L54: Written in Go. Uses Bolt (built-in), MySQL, PostgreSQL, SQLite or Valkey/Redis (recommended) for the database backe
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7c4bc4a9c034` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d8d8d8a5b59f` · [字段定义](../../DATASET.md)*

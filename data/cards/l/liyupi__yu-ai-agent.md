@@ -1,6 +1,6 @@
 # liyupi/yu-ai-agent
 
-⭐ 2,818 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-ai-agent) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
+⭐ 2,821 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-ai-agent) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
 
 **Java 后端开发者的 AI 智能体实战教学项目**
 

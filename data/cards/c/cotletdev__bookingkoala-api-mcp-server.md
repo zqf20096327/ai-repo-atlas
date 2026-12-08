@@ -1,6 +1,6 @@
 # cotletdev/bookingkoala-api-mcp-server
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/cotletdev/bookingkoala-api-mcp-server) · [官网](https://cotlet.dev/integrations/bookingkoala-api-mcp-server) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 BookingKoala 接入 ChatGPT/Claude 等 AI agent 的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

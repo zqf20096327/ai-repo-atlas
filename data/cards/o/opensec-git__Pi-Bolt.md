@@ -1,6 +1,6 @@
 # opensec-git/Pi-Bolt
 
-⭐ 897 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
+⭐ 898 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
 
 **将 Pi 编码 agent 预编译为单一原生可执行文件，供开发者快速启动**
 

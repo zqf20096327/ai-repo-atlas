@@ -1,10 +1,10 @@
 # dair-ai/AI-Papers-of-the-Week
 
-⭐ 13,413 · 推送 2026-11-30 · [GitHub](https://github.com/dair-ai/AI-Papers-of-the-Week) · 组织维护
+⭐ 13,416 · 推送 2026-12-07 · [GitHub](https://github.com/dair-ai/AI-Papers-of-the-Week) · 组织维护
 
-**DAIR.AI 维护的每周 AI 顶刊论文精选清单（含新闻订阅）**
+**为关注 AI 研究的读者每周汇总精选 AI 论文**
 
-DAIR.AI 维护的论文策展仓库，按周组织 2023 年至今的 AI/ML 论文精选列表，覆盖 2023-2026 各年度的每周条目链接；用户可通过订阅 newsletter 在邮箱每周接收论文清单，仓库同时提供 Twitter 与 Discord 关注渠道。README 本身仅含每周清单索引与订阅入口，不含论文内容、安装或运行说明。
+DAIR.AI 维护的每周论文精选仓库：按周整理并链接「Top AI Papers of the Week」系列，覆盖 2023 年 1 月至 2026 年 12 月的各周条目，并提供 newsletter 订阅将每周论文列表推送到邮箱。仓库本身不包含代码或安装流程，仅以归档列表形式组织内容，另附 Twitter 与 Discord 社区入口。适合想按周跟进机器学习研究动态的读者。
 
 ## 筛选速览
 
@@ -26,24 +26,23 @@ DAIR.AI 维护的论文策展仓库，按周组织 2023 年至今的 AI/ML 论�
 
 ## 能力要点
 
-- 按年份组织 2023 年至今的每周论文精选索引
-- 提供 newsletter 邮件订阅通道
+- 按年份与周次组织的每周 AI 论文精选列表（2023-2026）
+- 提供 newsletter 订阅，每周推送到邮箱
 - 附 Twitter 与 Discord 社区入口
 
 ## 适用场景
 
-- 每周追踪值得关注的 AI/ML 新论文
-- 订阅邮件获取论文清单而无需自行检索
-- 按时间回溯查找某一周的论文精选
+- 每周跟进新发表的 AI/机器学习论文
+- 按时间回溯查找某周的 AI 研究动态
+- 订阅邮件获取论文汇总而不必手动浏览
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Subscribe to our newsletter to get a weekly list of top AI papers in your inbox.
-> L5: At DAIR.AI we ❤️ reading AI papers so we've created this repo to highlight the top AI papers of every week.
 > L7: Here is the weekly series:
 
 ## 星数曲线
@@ -60,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `41a1fb2b8c25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2c90ada592c3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide
 
-⭐ 27 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 36 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向开发团队的 USDT 虚拟卡开卡与云服务支付流程指南**
 

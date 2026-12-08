@@ -1,6 +1,6 @@
 # aaryansinha16/AI-trader
 
-⭐ 93 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/aaryansinha16/AI-trader) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/aaryansinha16/AI-trader) · 个人维护
 
 **面向 NSE F&O 的日内期权算法交易研究平台（NIFTY）**
 

@@ -1,6 +1,6 @@
 # amitshekhariitbhu/ai-system-design
 
-⭐ 1,176 · Markdown · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,178 · Markdown · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向工程师的 AI 系统设计分步学习指南**
 

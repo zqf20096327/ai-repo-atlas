@@ -1,6 +1,6 @@
 # ModelOriented/shapviz
 
-⭐ 125 · R · GPL-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/ModelOriented/shapviz) · [官网](https://modeloriented.github.io/shapviz/) · 组织维护
+⭐ 126 · R · GPL-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/ModelOriented/shapviz) · [官网](https://modeloriented.github.io/shapviz/) · 组织维护
 
 **R 包：把 SHAP 值可视化成多种解释图形**
 

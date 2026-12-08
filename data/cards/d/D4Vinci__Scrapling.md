@@ -1,10 +1,10 @@
 # D4Vinci/Scrapling
 
-⭐ 108,285 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护 · 中文 README
+⭐ 108,448 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
 
-**给开发者的一体化 Python 网页抓取框架，含 MCP 接入**
+**Python 网页抓取框架：请求、渲染、解析到爬取一体化**
 
-Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析提取与并发爬取整合在一个库中。提供 Scrapy 风格的 Spider API、会话管理、代理轮换、自动重试与暂停/恢复、JSON/JSONL/CSV/XML 导出。可通过 Python、终端 CLI 或 AI agent 的 MCP 服务器与 Agent Skill 使用；支持 CSS/XPath 选择、相似元素追踪与干净的 Markdown 输出。经 PyPI 与 Docker 分发。
+将快速 HTTP 请求、隐身浏览器、解析与并发爬取整合于单个 Python 库：支持静态抓取、JavaScript 渲染、Cloudflare Turnstile 处理、持久会话、代理轮换、自动重试、暂停/恢复、流式输出，以及 JSON/JSONL/CSV/XML 导出。提供 Spider API（含 CrawlSpider、SitemapSpider 等模板）、CLI 与交互式 shell，并附带 MCP Server 与 Agent Skill 供 AI agent 调用。经 PyPI 与 Docker 分发，文档站为 scrapling.readthedocs.io。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析提�
 
 ## 能力要点
 
-- Scrapy 风格 Spider API 与并发爬取、AutoThrottle、暂停/恢复
-- Fetcher/StealthyFetcher 支持 TLS 指纹伪装、JS 渲染与 Cloudflare Turnstile 处理
-- MCP 服务器与 Agent Skill 供 AI agent 调用抓取
-- 自适应元素追踪与相似元素匹配、Markdown 输出
+- Spider API 支持并发爬取、AutoThrottle、暂停/恢复与流式模式
+- StealthyFetcher 支持 Playwright Chromium、TLS 指纹伪装与 Cloudflare 绕过
+- MCP Server 与 Agent Skill 使 AI agent 可直接调用抓取能力
+- 自适应元素追踪：页面变更后重新定位元素
 
 ## 适用场景
 
-- 从静态页或 JS 渲染页面提取结构化数据
-- 对整个网站做并发爬取并导出 JSON/CSV
-- 让 AI agent 通过 MCP 浏览网页并抽取数据
-- 采集 Shopify 公开商品列表
+- 从静态页面到整站爬取的数据采集
+- 抓取需 JavaScript 渲染或有反爬防护的网站
+- 通过 MCP 让 AI agent 浏览网页并提取数据
+- 将网站内容导出为 Markdown 或结构化 JSON/CSV
 
 ## 场景标签
 
@@ -47,7 +47,7 @@ Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析提�
 
 > L56: Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, an
 > L60: Use it from Python, the terminal, or your AI agent through its MCP server and Agent Skill. From extracting a few fi
-> L203: ### AI Features
+> L67: - **Scrape with AI or from your terminal**: An MCP server for AI agents to browse and extract data, an Agent Skill,
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `16f4a737e877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fd44294fe92b` · [字段定义](../../DATASET.md)*

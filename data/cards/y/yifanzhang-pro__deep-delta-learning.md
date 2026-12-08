@@ -1,6 +1,6 @@
 # yifanzhang-pro/deep-delta-learning
 
-⭐ 365 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/yifanzhang-pro/deep-delta-learning) · [官网](https://yifanzhang-pro.github.io/deep-delta-learning) · 组织维护
+⭐ 365 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yifanzhang-pro/deep-delta-learning) · [官网](https://yifanzhang-pro.github.io/deep-delta-learning) · 组织维护
 
 **Transformer 残差更新机制研究代码：DDL 结构化残差编辑**
 

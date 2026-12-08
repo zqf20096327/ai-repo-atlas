@@ -1,6 +1,6 @@
 # garan0613/pawwake
 
-⭐ 182 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/garan0613/pawwake) · 个人维护 · 中文 README
+⭐ 182 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/garan0613/pawwake) · 个人维护 · 中文 README
 
 **给任意 LLM 客户端加长期记忆的轻量转发网关**
 

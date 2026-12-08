@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-UnlimitedSVG
 
-⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
 
 **ComfyUI 图像转可编辑 SVG 矢量化节点包**
 

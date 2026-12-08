@@ -1,6 +1,6 @@
 # XiaomiMiMo/MiMo-Code
 
-⭐ 13,807 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/XiaomiMiMo/MiMo-Code) · [官网](https://mimo.xiaomi.com/mimocode) · 组织维护 · 中文 README
+⭐ 13,809 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/XiaomiMiMo/MiMo-Code) · [官网](https://mimo.xiaomi.com/mimocode) · 组织维护 · 中文 README
 
 **终端原生的 AI 编码助手：读写代码、管理 Git 并跨会话保持项目记忆**
 

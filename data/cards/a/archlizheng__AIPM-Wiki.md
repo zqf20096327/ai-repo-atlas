@@ -1,6 +1,6 @@
 # archlizheng/AIPM-Wiki
 
-⭐ 591 · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/archlizheng/AIPM-Wiki) · 个人维护 · 中文 README
+⭐ 593 · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/archlizheng/AIPM-Wiki) · 个人维护 · 中文 README
 
 **面向 AI 产品经理入门者的中文知识库与面试题库**
 

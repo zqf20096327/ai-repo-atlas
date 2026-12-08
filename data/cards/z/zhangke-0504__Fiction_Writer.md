@@ -1,6 +1,6 @@
 # zhangke-0504/Fiction_Writer
 
-⭐ 5 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
 
 **本地小说写作 Markdown 编辑器，可选 AI 助手**
 

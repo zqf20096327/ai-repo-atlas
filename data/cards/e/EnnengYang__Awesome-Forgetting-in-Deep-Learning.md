@@ -1,6 +1,6 @@
 # EnnengYang/Awesome-Forgetting-in-Deep-Learning
 
-⭐ 371 · 推送 2026-01-27 · [GitHub](https://github.com/EnnengYang/Awesome-Forgetting-in-Deep-Learning) · [官网](https://arxiv.org/abs/2307.09218) · 个人维护
+⭐ 371 · 推送 2026-12-08 · [GitHub](https://github.com/EnnengYang/Awesome-Forgetting-in-Deep-Learning) · [官网](https://arxiv.org/abs/2307.09218) · 个人维护
 
 **深度学习中遗忘现象的论文综述清单（TPAMI 2024）**
 

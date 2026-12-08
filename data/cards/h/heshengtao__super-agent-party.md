@@ -1,6 +1,6 @@
 # heshengtao/super-agent-party
 
-⭐ 2,869 · JavaScript · AGPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/heshengtao/super-agent-party) · [官网](https://www.agentparty.top) · 个人维护 · 中文 README
+⭐ 2,870 · JavaScript · AGPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/heshengtao/super-agent-party) · [官网](https://www.agentparty.top) · 个人维护 · 中文 README
 
 **自托管桌面 AI 伴侣：聊天、控制电脑、接入 IM 与直播**
 

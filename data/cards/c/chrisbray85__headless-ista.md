@@ -1,6 +1,6 @@
 # chrisbray85/headless-ista
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/chrisbray85/headless-ista) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/chrisbray85/headless-ista) · 个人维护
 
 **让 AI agent 无头驾驶 BMW ISTA+ 诊断的 MCP 服务器**
 

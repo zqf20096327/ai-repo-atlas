@@ -1,6 +1,6 @@
 # Hakorr/Userscripts
 
-⭐ 47 · JavaScript · 推送 2026-04-14 · [GitHub](https://github.com/Hakorr/Userscripts) · [官网](https://github.com/Hakorr) · 个人维护
+⭐ 48 · JavaScript · 推送 2026-04-14 · [GitHub](https://github.com/Hakorr/Userscripts) · [官网](https://github.com/Hakorr) · 个人维护
 
 **个人浏览器用户脚本合集，含多站点小工具**
 

@@ -1,6 +1,6 @@
 # NeoTheCapt/RedteamAgent
 
-⭐ 170 · Python · 推送 2026-08-02 · [GitHub](https://github.com/NeoTheCapt/RedteamAgent) · [官网](https://github.com/NeoTheCapt/RedteamAgent#quick-start) · 个人维护 · 中文 README
+⭐ 171 · Python · 推送 2026-08-02 · [GitHub](https://github.com/NeoTheCapt/RedteamAgent) · [官网](https://github.com/NeoTheCapt/RedteamAgent#quick-start) · 个人维护 · 中文 README
 
 **面向授权实验环境的自动化 AI 红队渗透测试 agent**
 

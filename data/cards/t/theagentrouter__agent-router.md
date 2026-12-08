@@ -1,6 +1,6 @@
 # theagentrouter/agent-router
 
-⭐ 2,487 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/theagentrouter/agent-router) · [官网](https://theagentrouter.ai/) · 组织维护
+⭐ 2,492 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/theagentrouter/agent-router) · [官网](https://theagentrouter.ai/) · 组织维护
 
 **平台团队的 AI 流量网关：统一接入各家生成式 AI 服务**
 

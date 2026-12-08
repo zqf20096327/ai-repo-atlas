@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护 · 中文 README
+⭐ 194 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护 · 中文 README
 
 **单卡运行 Qwen/Gemma 大模型的本地推理引擎**
 

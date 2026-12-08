@@ -1,6 +1,6 @@
 # bailinghub/bailinghub
 
-⭐ 129 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
+⭐ 129 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
 **让 Agent 通过对话安全操作你现有商城/SaaS/CRM/ERP 后台的中枢**
 

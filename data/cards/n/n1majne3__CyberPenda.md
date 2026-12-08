@@ -1,6 +1,6 @@
 # n1majne3/CyberPenda
 
-⭐ 54 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/n1majne3/CyberPenda) · [官网](https://cyberpenda-demo.vercel.app) · 个人维护
+⭐ 55 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/n1majne3/CyberPenda) · [官网](https://cyberpenda-demo.vercel.app) · 个人维护
 
 **本地优先的授权渗透测试 agent 工作区：红队可用**
 

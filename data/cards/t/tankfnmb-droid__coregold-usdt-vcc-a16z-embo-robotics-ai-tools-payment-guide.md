@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide
 
-⭐ 119 · 推送 2026-11-24 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 123 · 推送 2026-11-24 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **开发者海外订阅跨境支付教程：用 CoreGold 虚拟卡付款**
 

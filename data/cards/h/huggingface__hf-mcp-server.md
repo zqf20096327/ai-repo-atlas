@@ -1,6 +1,6 @@
 # huggingface/hf-mcp-server
 
-⭐ 329 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
+⭐ 329 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
 **把 LLM 客户端连接到 Hugging Face Hub 与 Gradio 应用的 MCP 服务器**
 

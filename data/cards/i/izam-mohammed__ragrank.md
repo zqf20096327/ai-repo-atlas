@@ -1,6 +1,6 @@
 # izam-mohammed/ragrank
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/izam-mohammed/ragrank) · [官网](https://ragrank.readthedocs.io/) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/izam-mohammed/ragrank) · [官网](https://ragrank.readthedocs.io/) · 个人维护
 
 **RAG 流水线评测工具库：给问答质量打分并可接入 CI**
 

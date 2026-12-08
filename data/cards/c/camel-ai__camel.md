@@ -1,6 +1,6 @@
 # camel-ai/camel
 
-⭐ 18,088 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/camel-ai/camel) · [官网](https://docs.camel-ai.org/)
+⭐ 18,092 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/camel-ai/camel) · [官网](https://docs.camel-ai.org/)
 
 **面向研究者的多智能体系统开源框架与数据生成工具**
 

@@ -1,6 +1,6 @@
 # nimbus-agent/Nimbus
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/nimbus-agent/Nimbus) · [官网](https://nimbus-agent.dev) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/nimbus-agent/Nimbus) · [官网](https://nimbus-agent.dev) · 组织维护
 
 **面向 DevOps 值班的本地优先 AI Agent，聚合跨工具事件上下文**
 

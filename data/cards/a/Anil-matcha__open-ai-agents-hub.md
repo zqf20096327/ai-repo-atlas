@@ -1,6 +1,6 @@
 # Anil-matcha/open-ai-agents-hub
 
-⭐ 38 · JavaScript · 推送 2026-08-29 · [GitHub](https://github.com/Anil-matcha/open-ai-agents-hub) · [官网](https://muapi.ai/agents) · 个人维护
+⭐ 39 · JavaScript · 推送 2026-08-29 · [GitHub](https://github.com/Anil-matcha/open-ai-agents-hub) · [官网](https://muapi.ai/agents) · 个人维护
 
 **自托管平台：单一界面构建、托管并对话各类 AI agent**
 

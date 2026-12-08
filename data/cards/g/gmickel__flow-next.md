@@ -1,6 +1,6 @@
 # gmickel/flow-next
 
-⭐ 737 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/gmickel/flow-next) · [官网](https://flow-next.dev) · 个人维护
+⭐ 738 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gmickel/flow-next) · [官网](https://flow-next.dev) · 个人维护
 
 **给编码 agent 的工作流插件：从 bug/需求到经验证的 PR**
 

@@ -1,6 +1,6 @@
 # Nanako0129/Syrtis-Windows
 
-⭐ 47 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
+⭐ 47 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
 
 **AI 编码代理 token 用量与配额的 Windows 托盘监控器**
 

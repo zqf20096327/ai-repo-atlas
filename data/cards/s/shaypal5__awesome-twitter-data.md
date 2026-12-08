@@ -1,6 +1,6 @@
 # shaypal5/awesome-twitter-data
 
-⭐ 1,140 · CC0-1.0 · 推送 2026-05-29 · [GitHub](https://github.com/shaypal5/awesome-twitter-data) · 个人维护
+⭐ 1,141 · CC0-1.0 · 推送 2026-05-29 · [GitHub](https://github.com/shaypal5/awesome-twitter-data) · 个人维护
 
 **Twitter 数据集与相关资源的策展清单**
 

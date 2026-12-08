@@ -1,6 +1,6 @@
 # wisflux/docmost-local-mcp
 
-⭐ 18 · Rust · MIT · 推送 2026-07-12 · [GitHub](https://github.com/wisflux/docmost-local-mcp) · [官网](https://www.npmjs.com/package/@wisflux/docmost-local-mcp) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-07-12 · [GitHub](https://github.com/wisflux/docmost-local-mcp) · [官网](https://www.npmjs.com/package/@wisflux/docmost-local-mcp) · 个人维护
 
 **自托管 Docmost 的 MCP server：让 AI 客户端读写 wiki**
 

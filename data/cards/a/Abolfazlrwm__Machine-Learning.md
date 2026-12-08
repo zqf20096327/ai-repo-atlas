@@ -1,6 +1,6 @@
 # Abolfazlrwm/Machine-Learning
 
-⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Abolfazlrwm/Machine-Learning) · [官网](https://abolfazlrwm.github.io/Machine-Learning/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Abolfazlrwm/Machine-Learning) · [官网](https://abolfazlrwm.github.io/Machine-Learning/) · 个人维护
 
 **机器学习作品集：从零实现的 GPT、波斯语 RAG、推荐系统等端到端项目**
 

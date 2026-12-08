@@ -1,6 +1,6 @@
 # hpdss-group/CCL-D
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hpdss-group/CCL-D) · 组织维护 · 中文 README
+⭐ 3 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hpdss-group/CCL-D) · 组织维护 · 中文 README
 
 **面向分布式 GPU 训练的诊断工具：定位慢速/挂起的集合通信**
 

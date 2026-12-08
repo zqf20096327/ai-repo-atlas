@@ -1,6 +1,6 @@
 # hugopstackhouse/MPSTime.jl
 
-⭐ 25 · Julia · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/hugopstackhouse/MPSTime.jl) · [官网](https://hugopstackhouse.github.io/MPSTime.jl/) · 组织维护
+⭐ 25 · Julia · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hugopstackhouse/MPSTime.jl) · [官网](https://hugopstackhouse.github.io/MPSTime.jl/) · 组织维护
 
 **用矩阵积态方法做时间序列分类与缺失填补的 Julia 库**
 

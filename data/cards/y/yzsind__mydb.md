@@ -1,6 +1,6 @@
 # yzsind/mydb
 
-⭐ 270 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yzsind/mydb) · 个人维护 · 中文 README
+⭐ 271 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yzsind/mydb) · 个人维护 · 中文 README
 
 **面向 HTAP 与 AI agent 的 MySQL 兼容数据库**
 

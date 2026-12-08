@@ -1,6 +1,6 @@
 # explosion/sense2vec
 
-⭐ 1,678 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/explosion/sense2vec) · [官网](https://explosion.ai/blog/sense2vec-reloaded) · 组织维护
+⭐ 1,679 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/explosion/sense2vec) · [官网](https://explosion.ai/blog/sense2vec-reloaded) · 组织维护
 
 **上下文键控词向量库：加载、查询与训练 sense2vec 模型**
 

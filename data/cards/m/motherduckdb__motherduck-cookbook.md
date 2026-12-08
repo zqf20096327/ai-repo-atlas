@@ -1,6 +1,6 @@
 # motherduckdb/motherduck-cookbook
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
 
 **给 MotherDuck 用户提供可直接运行的示例项目集**
 

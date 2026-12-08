@@ -1,6 +1,6 @@
 # google/adk-docs
 
-⭐ 1,553 · Shell · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google/adk-docs) · [官网](https://adk.dev) · 组织维护
+⭐ 1,555 · Shell · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/adk-docs) · [官网](https://adk.dev) · 组织维护
 
 **构建、评估与部署 AI agent 的代码优先多语言框架**
 

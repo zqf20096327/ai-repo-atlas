@@ -1,6 +1,6 @@
 # agentsope/SkillAlchemy
 
-⭐ 518 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agentsope/SkillAlchemy) · 组织维护 · 中文 README
+⭐ 517 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agentsope/SkillAlchemy) · 组织维护 · 中文 README
 
 **把简略需求与公开来源编译成可安装 agent 技能包**
 

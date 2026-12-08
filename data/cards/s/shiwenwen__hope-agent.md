@@ -1,6 +1,6 @@
 # shiwenwen/hope-agent
 
-⭐ 1,950 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shiwenwen/hope-agent) · 个人维护 · 中文 README
+⭐ 1,951 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shiwenwen/hope-agent) · 个人维护 · 中文 README
 
 **跨设备桌面个人 AI agent：记忆、自主目标与动态工作流**
 

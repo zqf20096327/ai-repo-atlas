@@ -1,6 +1,6 @@
 # axisvela/praxo-core-csharp
 
-⭐ 4 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-csharp) · [官网](https://axisvela.github.io/praxo-core/languages/csharp/) · 组织维护
+⭐ 4 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-csharp) · [官网](https://axisvela.github.io/praxo-core/languages/csharp/) · 组织维护
 
 **.NET 开发者的可嵌入 AI agent 框架（策略/工具/检查点）**
 

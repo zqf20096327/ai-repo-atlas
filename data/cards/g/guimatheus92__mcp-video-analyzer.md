@@ -1,6 +1,6 @@
 # guimatheus92/mcp-video-analyzer
 
-⭐ 139 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/guimatheus92/mcp-video-analyzer) · [官网](https://glama.ai/mcp/servers/guimatheus92/mcp-video-analyzer) · 个人维护
+⭐ 140 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/guimatheus92/mcp-video-analyzer) · [官网](https://glama.ai/mcp/servers/guimatheus92/mcp-video-analyzer) · 个人维护
 
 **MCP 视频分析服务器：为 AI agent 提供转录、关键帧、OCR 与元数据**
 

@@ -1,6 +1,6 @@
 # eduardoabreu81/forge-neo-extensions
 
-⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eduardoabreu81/forge-neo-extensions) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eduardoabreu81/forge-neo-extensions) · 个人维护
 
 **为 Forge Neo WebUI 提供默认的扩展索引清单**
 

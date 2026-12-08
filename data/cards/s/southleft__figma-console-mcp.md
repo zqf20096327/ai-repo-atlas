@@ -1,6 +1,6 @@
 # southleft/figma-console-mcp
 
-⭐ 3,551 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/southleft/figma-console-mcp) · [官网](https://southleft.com) · 个人维护
+⭐ 3,556 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/southleft/figma-console-mcp) · [官网](https://southleft.com) · 个人维护
 
 **把 Figma 设计系统暴露为 MCP 工具的 AI 连接服务器**
 

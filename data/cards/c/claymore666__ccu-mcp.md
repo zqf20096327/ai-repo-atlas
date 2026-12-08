@@ -1,6 +1,6 @@
 # claymore666/ccu-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/claymore666/ccu-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/claymore666/ccu-mcp) · 个人维护
 
 **把 HomeMatic 智能家居设备暴露为 MCP 工具供 AI 客户端调用**
 

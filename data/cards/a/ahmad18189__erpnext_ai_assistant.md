@@ -1,6 +1,6 @@
 # ahmad18189/erpnext_ai_assistant
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ahmad18189/erpnext_ai_assistant) · [官网](https://ahmad18189.github.io/) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ahmad18189/erpnext_ai_assistant) · [官网](https://ahmad18189.github.io/) · 个人维护
 
 **面向 Frappe/ERPNext 用户的阿拉伯语/英语 AI 助手面板**
 

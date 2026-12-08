@@ -1,6 +1,6 @@
 # IvanBBaev/servicenow-mcp-ai
 
-⭐ 13 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/)
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/)
 
 **连接 MCP 客户端与 ServiceNow 实例的 MCP 服务器，提供安全 AI 写入**
 

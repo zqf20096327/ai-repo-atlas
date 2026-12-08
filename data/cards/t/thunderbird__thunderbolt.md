@@ -1,10 +1,10 @@
 # thunderbird/thunderbolt
 
-⭐ 4,840 · TypeScript · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/thunderbird/thunderbolt) · [官网](https://thunderbolt.io) · 组织维护
+⭐ 4,841 · TypeScript · MPL-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/thunderbird/thunderbolt) · [官网](https://thunderbolt.io) · 组织维护
 
-**开源自托管多平台 AI 客户端：自选模型、本地掌控数据**
+**可本地部署的开源跨平台 AI 客户端，自选模型自有数据**
 
-Thunderbolt 是一个开源、跨平台的 AI 客户端，可在任意环境本地部署（on-prem），支持云端前沿模型、本地模型与自托管模型。客户端功能包括项目工作区、技能指令包、模型内嵌 Widget、HTML Artifacts、语音模式、MCP 服务器连接、ACP 外部编码代理接入、多设备同步与端到端加密。附带单二进制终端编码代理 thunderbolt（通过 ACP/MCP 桥接到应用）。提供 Docker Compose、Kubernetes、Pulumi (AWS) 三种自托管部署路径，后端基于 Postgres 与 PowerSync。
+Thunderbolt 是一个开源、跨平台、可本地部署（on-prem）的 AI 客户端，覆盖 web、iOS、Android、Mac、Linux 和 Windows。支持前沿模型、本地模型与私有化部署模型接入。核心机制包括：Projects 工作区指令继承、/slug 调用的 Skills、模型嵌入的 Widgets 与沙箱 iframe 渲染的 HTML Artifacts、MCP 服务器连接、ACP 外部编码 Agent 接入、本地优先 SQLite 存储配合可选同步与端到端加密。附带单二进制终端编码 Agent（thunderbolt CLI）。提供 Docker Compose、Kubernetes、Pulumi (AWS) 三种自托管方式；社区代码采用 MPL 2.0 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Thunderbolt 是一个开源、跨平台的 AI 客户端，可在任意环境本�
 
 ## 能力要点
 
-- 支持前沿模型、本地模型与 on-prem 模型接入
-- Web/iOS/Android/Mac/Linux/Windows 全平台可用
-- MCP 服务器连接与 ACP 编码代理接入
-- 本地优先 SQLite 存储，可选同步与端到端加密
+- 跨平台部署：web/iOS/Android/Mac/Linux/Windows，支持 on-prem 自托管
+- 兼容前沿模型、本地模型与私有化模型，支持 MCP 服务器与 ACP 编码 Agent 接入
+- 本地优先 SQLite 存储，可选多设备同步与端到端加密
+- 提供 Docker Compose / Kubernetes / Pulumi (AWS) 三种自托管目标
 
 ## 适用场景
 
-- 企业内网自托管部署 AI 客户端以掌控数据
-- 在统一的客户端中切换使用云端或本地模型
-- 通过 MCP/ACP 让模型连接外部工具与编码代理
+- 企业在内网环境自托管 AI 客户端，数据不出本地
+- 需要在不同设备间端到端加密同步对话记录
+- 通过 MCP 与外部编码 Agent 扩展客户端能力
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c6483a51ee69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `08a4b5c6d14d` · [字段定义](../../DATASET.md)*

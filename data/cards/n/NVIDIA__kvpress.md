@@ -1,6 +1,6 @@
 # NVIDIA/kvpress
 
-⭐ 1,277 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/kvpress) · 组织维护
+⭐ 1,278 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/kvpress) · 组织维护
 
 **为长上下文 LLM 研究者提供 KV cache 压缩方法与基准测试**
 

@@ -1,6 +1,6 @@
 # TauricResearch/TradingAgents
 
-⭐ 125,606 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TauricResearch/TradingAgents) · [官网](https://tauric.ai) · 组织维护 · 中文 README
+⭐ 125,742 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TauricResearch/TradingAgents) · [官网](https://tauric.ai) · 组织维护 · 中文 README
 
 **终端金融研究 Agent：提问后给出带来源标注的研究答案**
 

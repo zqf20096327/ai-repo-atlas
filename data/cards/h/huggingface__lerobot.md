@@ -1,6 +1,6 @@
 # huggingface/lerobot
 
-⭐ 29,262 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/lerobot) · [官网](https://huggingface.co/docs/lerobot) · 组织维护 · 中文 README
+⭐ 29,291 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/lerobot) · [官网](https://huggingface.co/docs/lerobot) · 组织维护 · 中文 README
 
 **机器人端到端学习的 PyTorch 库：模型、数据集与工具**
 

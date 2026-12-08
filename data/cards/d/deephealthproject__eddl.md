@@ -1,6 +1,6 @@
 # deephealthproject/eddl
 
-⭐ 38 · C++ · MIT · 推送 2026-07-10 · [GitHub](https://github.com/deephealthproject/eddl) · [官网](https://deephealthproject.github.io/eddl/) · 组织维护
+⭐ 38 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deephealthproject/eddl) · [官网](https://deephealthproject.github.io/eddl/) · 组织维护
 
 **C++ 分布式深度学习与张量运算库（CPU/GPU/FPGA）**
 

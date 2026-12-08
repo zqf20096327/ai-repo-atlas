@@ -1,6 +1,6 @@
 # nikiomori/Pretype
 
-⭐ 57 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikiomori/Pretype) · [官网](https://pretype.app) · 个人维护
+⭐ 58 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikiomori/Pretype) · [官网](https://pretype.app) · 个人维护
 
 **macOS 全系统离线 AI 自动补全：每个文本框内给出建议**
 

@@ -1,10 +1,10 @@
 # AtomicBot-ai/Atomic-Chat
 
-⭐ 2,291 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) · [官网](https://atomic.chat) · 组织维护
+⭐ 2,376 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) · [官网](https://atomic.chat) · 组织维护
 
-**本地运行开源大模型的桌面应用与推理引擎**
+**本地运行开源大模型的桌面 AI 应用与推理引擎**
 
-基于 Tauri 的本地 AI 应用与推理引擎：在 macOS/Windows/Linux/iOS/Android 上本地运行开放权重模型（GGUF、MLX 等），内置多个推理引擎（llama.cpp 系列、MLX-VLM、TensorRT-LLM、vLLM、SGLang 等）并在设置中按硬件安装；核心组件 atomic-chat-core 管理后端下载、模型与请求路由，并在 localhost:1337 提供 OpenAI 兼容 API，可接入各类 agent 与 IDE 插件；同时支持配置云服务商 API key。桌面端提供安装包，源码构建需 Node.js/Yarn/Rust。
+基于 Tauri 的桌面/移动端应用，内置多引擎推理层（atomic-chat-core 管理下载、启动与请求路由），在本地 CPU/GPU/NPU 上运行文本、视觉、图像、视频与音频模型；同时在 localhost:1337 提供 OpenAI 兼容 API，供任意 agent、CLI 或 IDE 插件接入。支持多引擎切换、投机解码、KV 缓存量化，并可内置接入 OpenAI、Anthropic、Groq 等云服务。提供 macOS/Windows/Linux 安装包与 iOS/Android 客户端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- OpenAI 兼容本地服务器（localhost:1337/v1），任意 agent/CLI/IDE 插件可直接接入
-- 多推理引擎管理：llama.cpp 系列、MLX-VLM、Foundry Local、GenieX、TensorRT-LLM、vLLM、SGLang 等
-- 本地运行文本、视觉、图像、视频与音频模型（stable-diffusion.cpp、audio.cpp）
-- 内置云服务商接入（OpenAI/Anthropic/Mistral/Groq 等），本地与云可混用
+- 在 localhost:1337 提供 OpenAI 兼容 API，客户端仅需改 base_url
+- 多引擎支持：llama.cpp、MLX、TensorRT-LLM、vLLM、SGLang、stable-diffusion.cpp、audio.cpp 等
+- 覆盖文本/视觉/图像/视频/音频模型，含 MTP、DFlash、EAGLE-3 投机解码与 TurboQuant KV cache
+- 一键启动 Claude Code、Codex CLI、Cline 等多个 agent 工具
 
 ## 适用场景
 
-- 在本地离线运行开放权重模型进行对话与生成
-- 为本地 agent 与编码工具提供 OpenAI 兼容推理后端
-- 按硬件（Apple Silicon/NPU/GPU）选择合适引擎运行模型
-- 通过本地 API 做语音合成与图像/视频生成
+- 在个人电脑上离线运行开源大模型对话
+- 为本地或云端 agent/CLI 工具提供本地模型推理后端
+- 本地生成图像、视频与语音/音效
+- 按硬件（Apple Silicon、NVIDIA、AMD NPU、Snapdragon）选择推理引擎
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
+`AI 助手` `图像生成` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: Local AI app and inference engine for agents. Run open-weight LLMs locally — private, on your machine.
+> L39: Atomic Chat runs an **OpenAI-compatible server at `http://localhost:1337/v1`** — a drop-in replacement for the Open
 > L100: Atomic Chat runs text, vision, image, video and audio models locally. Open **Settings → Providers** to install a p
-> L140: The engines are driven by **atomic-chat-core** — the core of Atomic Chat, in its own repository. It doesn't do inf
+> L141: The engines are driven by **atomic-chat-core** — the core of Atomic Chat, in its own repository. It doesn't do inf
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `95c1ad94080e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `98ded7cb2540` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zjunlp/SciAtlas
 
-⭐ 176 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/zjunlp/SciAtlas) · [官网](http://sciatlas.openkg.cn/) · 组织维护 · 中文 README
+⭐ 177 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/zjunlp/SciAtlas) · [官网](http://sciatlas.openkg.cn/) · 组织维护 · 中文 README
 
 **面向科研人员的文献知识图谱 CLI 客户端与研究工作流工具**
 

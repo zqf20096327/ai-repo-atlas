@@ -1,6 +1,6 @@
 # dyad-sh/dyad
 
-⭐ 22,535 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dyad-sh/dyad) · [官网](https://dyad.sh) · 组织维护
+⭐ 22,543 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/dyad-sh/dyad) · [官网](https://dyad.sh) · 组织维护
 
 **本地运行的开源 AI 应用构建器，面向进阶用户**
 

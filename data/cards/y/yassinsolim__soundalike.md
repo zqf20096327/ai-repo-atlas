@@ -1,6 +1,6 @@
 # yassinsolim/soundalike
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yassinsolim/soundalike) · [官网](https://soundalike.yassin.app) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yassinsolim/soundalike) · [官网](https://soundalike.yassin.app) · 个人维护
 
 **基于音频相似度的开源音乐发现工具：找听起来像你喜欢的歌**
 

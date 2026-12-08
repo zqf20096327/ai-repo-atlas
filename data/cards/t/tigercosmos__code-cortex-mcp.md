@@ -1,6 +1,6 @@
 # tigercosmos/code-cortex-mcp
 
-⭐ 13 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tigercosmos/code-cortex-mcp) · [官网](https://tigercosmos.github.io/code-cortex-mcp/) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tigercosmos/code-cortex-mcp) · [官网](https://tigercosmos.github.io/code-cortex-mcp/) · 个人维护
 
 **为 AI 编码 agent 提供代码库调用图索引的本地 MCP 服务器**
 

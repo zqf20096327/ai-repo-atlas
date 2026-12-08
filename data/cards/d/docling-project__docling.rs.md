@@ -1,6 +1,6 @@
 # docling-project/docling.rs
 
-⭐ 171 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
+⭐ 173 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
 **Rust 重写的文档转换器：把 PDF/Office/音频转为 LLM/RAG 可读格式**
 

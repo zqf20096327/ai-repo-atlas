@@ -1,6 +1,6 @@
 # LofiSu/OfferHunter
 
-⭐ 193 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
+⭐ 200 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
 
 **用 STAR 法则为 AI 求职者生成简历的开源技能**
 

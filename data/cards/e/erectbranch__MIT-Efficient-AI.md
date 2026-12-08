@@ -1,6 +1,6 @@
 # erectbranch/MIT-Efficient-AI
 
-⭐ 59 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/erectbranch/MIT-Efficient-AI) · [官网](https://erectbranch.github.io/#/MIT-Efficient-AI/notes/) · 组织维护
+⭐ 60 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/erectbranch/MIT-Efficient-AI) · [官网](https://erectbranch.github.io/#/MIT-Efficient-AI/notes/) · 组织维护
 
 **MIT 6.S965/6.5940 高效AI计算课程的讲义与实验索引**
 

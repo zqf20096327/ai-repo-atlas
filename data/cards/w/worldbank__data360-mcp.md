@@ -1,6 +1,6 @@
 # worldbank/data360-mcp
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/worldbank/data360-mcp) · [官网](https://worldbank.github.io/data360-mcp/) · 组织维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/worldbank/data360-mcp) · [官网](https://worldbank.github.io/data360-mcp/) · 组织维护
 
 **世界银行 Data360 数据的 MCP 服务器，供 LLM agent 检索发展指标**
 

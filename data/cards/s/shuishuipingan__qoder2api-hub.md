@@ -1,6 +1,6 @@
 # shuishuipingan/qoder2api-hub
 
-⭐ 705 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shuishuipingan/qoder2api-hub) · [官网](https://qoder2api-hub-eybpg15659n.qoder.zone) · 个人维护 · 中文 README
+⭐ 708 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shuishuipingan/qoder2api-hub) · [官网](https://qoder2api-hub-eybpg15659n.qoder.zone) · 个人维护 · 中文 README
 
 **给开发者把 Qoder 双区账号封装为 OpenAI/Anthropic 兼容接口的网关**
 

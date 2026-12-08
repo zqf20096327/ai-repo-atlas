@@ -1,6 +1,6 @@
 # amirsdream/Amness
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/amirsdream/Amness) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/amirsdream/Amness) · 个人维护
 
 **终端编程 agent 运行框架：任何模型 + 可视化防护栏**
 

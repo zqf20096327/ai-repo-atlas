@@ -1,10 +1,10 @@
 # agentscope-ai/agentscope-java
 
-⭐ 6,585 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agentscope-ai/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
+⭐ 6,598 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentscope-ai/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
 
-**Java 分布式生产级 Agent 构建框架**
+**面向企业开发者的分布式生产级 Java Agent 框架**
 
-AgentScope Java 2.0 是一个以 Maven 中央仓库发布的 Java 框架，用于构建分布式、可长期运行的 Agent。核心机制包括：32 类类型化事件流、工具调用三级权限门控（allow/approve/deny）、AOP 式 Middleware、本地/Docker/Kubernetes/E2B 沙箱工作区、子 Agent 编排（agent_spawn/agent_send），以及基于 Redis/MySQL/PostgreSQL 等的分布式会话与内存管理和跨副本会话恢复。要求 JDK 17+，模型提供方以独立扩展模块引入。许可为 Apache-2.0。
+AgentScope Java 2.0 是构建分布式、长时间运行 agent 的 Java 框架，发布于 Maven Central（io.agentscope）。核心机制包括：32 类类型化事件的统一事件流、工具调用三级权限控制（allow/approve/deny）、AOP 风格中间件、本地/Docker/Kubernetes/E2B 沙箱执行、agent_spawn 子代理编排，以及基于 Redis/MySQL/PostgreSQL 等后端的分布式会话管理与跨副本恢复。要求 JDK 17+，模型提供方以独立扩展模块形式接入。
 
 ## 筛选速览
 
@@ -21,24 +21,26 @@ AgentScope Java 2.0 是一个以 Maven 中央仓库发布的 Java 框架，用�
 ## 能力要点
 
 - 32 类类型化事件流支持实时前端渲染与 HITL
-- 工具调用权限门控：allow / require approval / deny
-- 分布式会话与状态存储（Redis/MySQL/PostgreSQL/OSS/COS）与跨副本恢复
-- 沙箱隔离执行：本地/Docker/Kubernetes/E2B 云沙箱
+- 三级权限引擎：敏感工具需用户审批
+- 会话/内存分布式管理，支持跨副本恢复与滚动部署
+- 分层记忆与自动上下文压缩（MEMORY.md + 磁盘事实日志）
 
 ## 适用场景
 
-- 在 Java 企业技术栈中构建长期运行的 Agent 应用
-- 需要多租户隔离与滚动重启下会话恢复的分布式 Agent 部署
-- 对敏感工具调用要求人工审批的受控执行场景
+- 在企业 Java 系统中构建多租户、可水平扩展的 agent 服务
+- 需要人工审批敏感工具调用的受控 agent 执行
+- 长时间运行任务的会话持久化与中断恢复
+- 多子代理编排与运行时事件转发
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L48: AgentScope Java 2.0 is a production-ready framework for building distributed, enterprise-grade agents, providing es
 > L82: > AgentScope Java requires **JDK 17** or higher.
+> L104: Other options: `agentscope-extensions-model-openai`, `agentscope-extensions-model-anthropic`, `agentscope-extensio
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7b230e70f7b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4366d6619572` · [字段定义](../../DATASET.md)*

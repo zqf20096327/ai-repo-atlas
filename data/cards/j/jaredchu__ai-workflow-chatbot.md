@@ -1,6 +1,6 @@
 # jaredchu/ai-workflow-chatbot
 
-⭐ 3 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/jaredchu/ai-workflow-chatbot) · [官网](https://lanterncove.jaredchu.com/) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/jaredchu/ai-workflow-chatbot) · [官网](https://lanterncove.jaredchu.com/) · 个人维护
 
 **在 Cloudflare Workers 上部署基于自有内容的 RAG 店面聊天机器人**
 

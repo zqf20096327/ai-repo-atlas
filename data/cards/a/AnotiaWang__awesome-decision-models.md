@@ -1,6 +1,6 @@
 # AnotiaWang/awesome-decision-models
 
-⭐ 766 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护 · 中文 README
+⭐ 767 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护 · 中文 README
 
 **决策模型（System One/typed）资源清单：API、开源权重、运行时与论文**
 

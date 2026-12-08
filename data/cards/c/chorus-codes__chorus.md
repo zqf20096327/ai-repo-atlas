@@ -1,6 +1,6 @@
 # chorus-codes/chorus
 
-⭐ 535 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/chorus-codes/chorus) · [官网](https://chorus.codes) · 组织维护
+⭐ 536 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/chorus-codes/chorus) · [官网](https://chorus.codes) · 组织维护
 
 **多 LLM 交叉评审工具：多厂商 AI 并行审查代码后才放行**
 

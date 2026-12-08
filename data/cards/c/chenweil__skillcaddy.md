@@ -1,6 +1,6 @@
 # chenweil/skillcaddy
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenweil/skillcaddy) · [官网](https://skillcaddy.51ai.vip) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenweil/skillcaddy) · [官网](https://skillcaddy.51ai.vip) · 个人维护 · 中文 README
 
 **本地 AI 技能中央库：按需 symlink 到各项目与 agent 目录**
 

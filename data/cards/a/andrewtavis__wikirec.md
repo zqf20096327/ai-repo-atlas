@@ -1,6 +1,6 @@
 # andrewtavis/wikirec
 
-⭐ 22 · Python · BSD-3-Clause · 推送 2026-02-21 · [GitHub](https://github.com/andrewtavis/wikirec) · 个人维护
+⭐ 21 · Python · BSD-3-Clause · 推送 2026-02-21 · [GitHub](https://github.com/andrewtavis/wikirec) · 个人维护
 
 **基于维基百科数据的内容推荐引擎框架**
 

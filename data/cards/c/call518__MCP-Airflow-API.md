@@ -1,6 +1,6 @@
 # call518/MCP-Airflow-API
 
-⭐ 54 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 组织维护
 
 **MCP 服务器：用自然语言查询和操作 Apache Airflow 工作流**
 

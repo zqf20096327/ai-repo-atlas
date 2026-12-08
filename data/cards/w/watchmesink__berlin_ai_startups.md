@@ -1,6 +1,6 @@
 # watchmesink/berlin_ai_startups
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · 个人维护
 
 **柏林活跃 AI/ML 公司目录：245 家，按行业组织含融资与招聘**
 

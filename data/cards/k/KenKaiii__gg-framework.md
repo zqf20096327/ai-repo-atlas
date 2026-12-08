@@ -1,6 +1,6 @@
 # KenKaiii/gg-framework
 
-⭐ 327 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/KenKaiii/gg-framework) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 329 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/KenKaiii/gg-framework) · [官网](https://www.kenkais.com) · 个人维护
 
 **复用已有 AI 订阅的桌面编码 Agent 与框架**
 

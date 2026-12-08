@@ -1,6 +1,6 @@
 # NVIDIA/ccluster
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/ccluster) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/ccluster) · 组织维护
 
 **AI 团队管理多云 GPU 集群与模型生命周期的 Kubernetes 平台**
 

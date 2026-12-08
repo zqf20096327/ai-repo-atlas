@@ -1,6 +1,6 @@
 # merefield/discourse-chatbot
 
-⭐ 87 · Ruby · GPL-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
+⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
 **为 Discourse 论坛提供带 RAG 检索的 AI 聊天机器人插件**
 

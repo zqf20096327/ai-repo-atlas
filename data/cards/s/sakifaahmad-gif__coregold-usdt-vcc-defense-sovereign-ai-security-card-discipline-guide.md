@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide
 
-⭐ 63 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 73 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人开发者的虚拟卡（CoreGold）开卡与绑定安全习惯指南**
 

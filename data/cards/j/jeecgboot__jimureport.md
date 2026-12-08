@@ -1,6 +1,6 @@
 # jeecgboot/jimureport
 
-⭐ 8,650 · Java · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/jimureport) · [官网](http://jimureport.com) · 组织维护 · 中文 README
+⭐ 8,652 · Java · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/jimureport) · [官网](http://jimureport.com) · 组织维护 · 中文 README
 
 **面向企业的开源报表与 BI 工具，AI 一句话生成报表与大屏**
 

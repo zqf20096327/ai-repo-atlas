@@ -1,6 +1,6 @@
 # FlowrabbitStudio/flowrabbit-studio
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-01-22 · [GitHub](https://github.com/FlowrabbitStudio/flowrabbit-studio) · [官网](https://flowrabbit.ai/) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-01-22 · [GitHub](https://github.com/FlowrabbitStudio/flowrabbit-studio) · [官网](https://flowrabbit.ai/) · 组织维护
 
 **低代码画布平台：为开发者构建 UI 中心的 GenAI 工作流**
 

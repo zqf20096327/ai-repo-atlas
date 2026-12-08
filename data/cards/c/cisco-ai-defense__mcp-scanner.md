@@ -1,6 +1,6 @@
 # cisco-ai-defense/mcp-scanner
 
-⭐ 1,137 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/cisco-ai-defense/mcp-scanner) · [官网](https://blogs.cisco.com/ai/securing-the-ai-agent-supply-chain-with-ciscos-open-source-mcp-scanner) · 组织维护
+⭐ 1,139 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/cisco-ai-defense/mcp-scanner) · [官网](https://blogs.cisco.com/ai/securing-the-ai-agent-supply-chain-with-ciscos-open-source-mcp-scanner) · 组织维护
 
 **扫描 MCP 服务器与工具的安全隐患，供 MCP 使用者排查威胁**
 

@@ -1,6 +1,6 @@
 # compactbench/compactbench
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/compactbench/compactbench) · [官网](https://compactbench.github.io/compactbench/) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/compactbench/compactbench) · [官网](https://compactbench.github.io/compactbench/) · 组织维护
 
 **LLM 上下文压缩方法的评测基准：测量压缩后保留了什么**
 

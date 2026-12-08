@@ -1,6 +1,6 @@
 # 3ALLBUY14/ComfyUI-Majordomo
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3ALLBUY14/ComfyUI-Majordomo) · [官网](https://space.bilibili.com/14642527?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3ALLBUY14/ComfyUI-Majordomo) · [官网](https://space.bilibili.com/14642527?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
 
 **ComfyUI 工作流节点整理插件：对齐、排列、配色与分组**
 

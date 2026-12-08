@@ -1,6 +1,6 @@
 # zuruoke/watermark-removal
 
-⭐ 5,231 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/zuruoke/watermark-removal) · 个人维护
+⭐ 5,234 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/zuruoke/watermark-removal) · 个人维护
 
 **用深度学习图像修复去除图片水印的工具**
 

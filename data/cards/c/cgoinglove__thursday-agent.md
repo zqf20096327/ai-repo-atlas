@@ -1,6 +1,6 @@
 # cgoinglove/thursday-agent
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/cgoinglove/thursday-agent) · [官网](https://youtu.be/7XmsAtwQGjo) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/cgoinglove/thursday-agent) · [官网](https://youtu.be/7XmsAtwQGjo) · 个人维护
 
 **开源语音助手：你说话，一组 AI bot 操作浏览器、shell 和文件**
 

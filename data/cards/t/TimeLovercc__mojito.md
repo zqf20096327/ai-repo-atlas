@@ -1,6 +1,6 @@
 # TimeLovercc/mojito
 
-⭐ 123 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TimeLovercc/mojito) · [官网](https://timelovercc.github.io/mojito/) · 个人维护 · 中文 README
+⭐ 124 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TimeLovercc/mojito) · [官网](https://timelovercc.github.io/mojito/) · 个人维护 · 中文 README
 
 **自托管的自我进化个人助手：通过对话让 Claude Code 改写应用本身**
 

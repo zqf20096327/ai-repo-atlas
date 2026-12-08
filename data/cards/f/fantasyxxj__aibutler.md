@@ -1,6 +1,6 @@
 # fantasyxxj/aibutler
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
 **带持久图记忆与持久身份的桌面 AI agent 运行时**
 

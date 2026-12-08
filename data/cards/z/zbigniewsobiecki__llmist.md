@@ -1,6 +1,6 @@
 # zbigniewsobiecki/llmist
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zbigniewsobiecki/llmist) · [官网](https://llmist.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zbigniewsobiecki/llmist) · [官网](https://llmist.dev) · 个人维护
 
 **面向开发者的 TypeScript 多供应商 LLM 客户端与 Agent 构建库**
 

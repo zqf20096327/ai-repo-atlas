@@ -1,6 +1,6 @@
 # stephenlzc/MBA-thesis-writing-guidance
 
-⭐ 13 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/stephenlzc/MBA-thesis-writing-guidance) · [官网](https://stephenlzc.github.io/MBA-thesis-writing-guidance/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/stephenlzc/MBA-thesis-writing-guidance) · [官网](https://stephenlzc.github.io/MBA-thesis-writing-guidance/) · 个人维护 · 中文 README
 
 **中国 MBA/EMBA 毕业论文的 AI 辅助写作规范与技能包**
 

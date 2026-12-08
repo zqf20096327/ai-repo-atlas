@@ -1,6 +1,6 @@
 # OpenADMET/openadmet-models
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
 
 **面向 ADMET 预测任务的机器学习建模工具库**
 

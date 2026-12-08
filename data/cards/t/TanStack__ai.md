@@ -1,6 +1,6 @@
 # TanStack/ai
 
-⭐ 3,412 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
+⭐ 3,415 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
 
 **面向 TypeScript 开发者的多提供商流式 AI 应用 SDK**
 

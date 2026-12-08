@@ -1,6 +1,6 @@
 # Blazity/atlas
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
+⭐ 26 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
 
 **为代码仓库生成共享 AI 上下文脚手架，供多种 coding agent 使用**
 

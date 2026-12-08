@@ -1,6 +1,6 @@
 # amgasanoff-bot/AM-Studio
 
-⭐ 31 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · [官网](https://amgasanoff-bot.github.io/AM-Studio/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · [官网](https://amgasanoff-bot.github.io/AM-Studio/) · 个人维护
 
 **Linux 本地图像生成与照片修复的 Vulkan 桌面 GUI**
 

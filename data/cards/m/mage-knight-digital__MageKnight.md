@@ -1,6 +1,6 @@
 # mage-knight-digital/MageKnight
 
-⭐ 11 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
 
 **Mage Knight 桌游的开源数字实现与 RL 训练环境**
 

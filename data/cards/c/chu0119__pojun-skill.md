@@ -1,6 +1,6 @@
 # chu0119/pojun-skill
 
-⭐ 49 · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/chu0119/pojun-skill) · 个人维护 · 中文 README
+⭐ 50 · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/chu0119/pojun-skill) · 个人维护 · 中文 README
 
 **授权渗透测试方法论的可移植 Agent Skill（纯提示驱动）**
 

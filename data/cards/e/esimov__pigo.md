@@ -1,6 +1,6 @@
 # esimov/pigo
 
-⭐ 4,749 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/esimov/pigo) · 个人维护
+⭐ 4,751 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/esimov/pigo) · 个人维护
 
 **纯 Go 人脸检测库：检测人脸、瞳孔与面部关键点**
 

@@ -1,6 +1,6 @@
 # huggingface/datatrove
 
-⭐ 3,448 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/datatrove) · 组织维护
+⭐ 3,449 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/datatrove) · 组织维护
 
 **面向 LLM 训练数据的大规模文本处理管道库**
 

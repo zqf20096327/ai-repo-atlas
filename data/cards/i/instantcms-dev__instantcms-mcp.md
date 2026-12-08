@@ -1,6 +1,6 @@
 # instantcms-dev/instantcms-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/instantcms-dev/instantcms-mcp) · [官网](https://www.npmjs.com/package/@maxisoft/instantcms-mcp) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/instantcms-dev/instantcms-mcp) · [官网](https://www.npmjs.com/package/@maxisoft/instantcms-mcp) · 组织维护
 
 **InstantCMS 2 开发用 MCP 服务器：101 个工具与源码校验的 API 知识库**
 

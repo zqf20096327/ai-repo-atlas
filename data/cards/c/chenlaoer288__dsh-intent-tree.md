@@ -1,6 +1,6 @@
 # chenlaoer288/dsh-intent-tree
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/chenlaoer288/dsh-intent-tree) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chenlaoer288/dsh-intent-tree) · 个人维护 · 中文 README
 
 **DSH 长会话意图树与压缩保真度审计插件**
 

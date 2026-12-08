@@ -1,6 +1,6 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,036 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护 · 中文 README
+⭐ 1,037 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护 · 中文 README
 
 **面向 NLP 从业者的日语自然语言处理资源清单（911 个仓库）**
 

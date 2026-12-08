@@ -1,6 +1,6 @@
 # imsai-sh/open-claude-design
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-05-15 · [GitHub](https://github.com/imsai-sh/open-claude-design) · [官网](https://www.imsai.cc/) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-05-15 · [GitHub](https://github.com/imsai-sh/open-claude-design) · [官网](https://www.imsai.cc/) · 个人维护 · 中文 README
 
 **开源复刻 Claude Design：浏览器内对话生成多文件 React 原型**
 

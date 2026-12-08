@@ -1,6 +1,6 @@
 # gotalab/skillport
 
-⭐ 421 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/gotalab/skillport) · 组织维护
+⭐ 420 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/gotalab/skillport) · 组织维护
 
 **Agent Skills 的验证、管理与分发工具，经 CLI 或 MCP 服务于各类 AI agent**
 

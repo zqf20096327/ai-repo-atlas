@@ -1,6 +1,6 @@
 # coder/registry
 
-⭐ 84 · HCL · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/coder/registry) · [官网](https://registry.coder.com) · 组织维护
+⭐ 84 · HCL · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/coder/registry) · [官网](https://registry.coder.com) · 组织维护
 
 **发布与发现 Coder 工作区 Terraform 模块的社区注册平台**
 

@@ -1,6 +1,6 @@
 # ansuman-shukla/Suki
 
-⭐ 30 · Swift · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ansuman-shukla/Suki) · 个人维护
+⭐ 30 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ansuman-shukla/Suki) · 个人维护
 
 **macOS 全局语音听写工具，自带 API Key，支持多模型**
 

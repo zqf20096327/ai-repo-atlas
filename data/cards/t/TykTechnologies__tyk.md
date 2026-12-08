@@ -1,10 +1,10 @@
 # TykTechnologies/tyk
 
-⭐ 10,909 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/TykTechnologies/tyk) · [官网](https://tyk.io/docs/getting-started/quick-start) · 组织维护
+⭐ 10,910 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/TykTechnologies/tyk) · [官网](https://tyk.io/docs/getting-started/quick-start) · 组织维护
 
-**云原生开源 API 与 AI 网关：管理 REST/GraphQL/gRPC/MCP 流量**
+**面向企业与云原生场景的 API 与 AI 网关，支持 MCP**
 
-Tyk Gateway 是以 Go 编写的云原生开源 API 与 AI 网关，支持 REST、SOAP、GraphQL、gRPC、TCP 与 MCP（Model Context Protocol）协议。提供认证（JWT/Bearer/Basic/客户端证书）、限流配额、分析日志、内容转换、多语言插件扩展等能力；MCP 网关解析 JSON-RPC 2.0 并按 tool/resource/prompt 粒度施加策略，还可从 REST API 生成 MCP 代理。面向构建与管理 API 的企业开发团队。安装方式包括 Docker、Helm/K8s、Ansible、各 Linux 发行版包与源码编译；LLM 层面的模型路由与治理由配套的 Tyk AI Studio 承担。仓库代码采用 MPL v2.0 与商业许可双许可（ee 目录）。
+用 Go 编写的开源 API 与 AI 网关，支持 REST、GraphQL、TCP、gRPC 与 MCP 协议。核心机制包括限流配额、多种认证（JWT/Bearer/Basic/客户端证书）、分析日志、热重载与插件架构（Python/JavaScript/Go/gRPC）。MCP 网关可解析 JSON-RPC 2.0 并按工具、资源、提示应用策略，还可从 REST API 直接生成 MCP 代理。提供 Docker、Helm、Ansible、系统包及源码编译等安装方式；Dashboard 与 Operator 等企业组件需许可，ee 目录代码为商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Tyk Gateway 是以 Go 编写的云原生开源 API 与 AI 网关，支持 REST�
 
 ## 能力要点
 
-- 支持 REST/SOAP/GraphQL/gRPC/TCP/MCP 多协议网关
-- MCP 网关：解析 JSON-RPC 2.0，按 tool/resource/prompt 粒度做认证、限流与审计
-- 从 REST API 直接生成 MCP 代理，无需单独搭建 MCP 服务器
-- 多语言插件架构（Python/JavaScript/Go/gRPC）与 API 版本管理
+- MCP 网关：对 AI agent 流量做认证、限流与按工具的访问控制
+- 支持从 REST API 直接生成 MCP 代理，无需单独托管 MCP 服务器
+- 多协议支持：REST（原生 OpenAPI）、SOAP、GraphQL、gRPC、TCP、MCP
+- 插件架构支持 Python/JavaScript/Go 及任何 gRPC 语言
 
 ## 适用场景
 
-- 为组织内外部 API 提供统一的认证、限流与分析入口
-- 在 AI agent 访问远程 MCP 服务器前加一层认证与按工具访问控制
-- 把已有 REST API 以 MCP 代理形式暴露给 AI agent 使用
+- 为 AI agent 访问 MCP 服务器提供认证、限流与审计
+- 为微服务 API 统一管理认证、限流与版本控制
+- 导入 OpenAPI/Swagger 文档快速搭建 API 网关
+- 对 LLM 流量做模型路由与预算管控（搭配 Tyk AI Studio）
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Tyk Gateway 是以 Go 编写的云原生开源 API 与 AI 网关，支持 REST�
 ## 证据(README 行号)
 
 > L20: **Tyk Gateway** is the cloud-native, open source, enterprise-ready API and AI Gateway supporting REST, GraphQL, TCP
+> L116: MCP Gateway: Put the gateway in front of remote Model Context Protocol servers so AI agent traffic is authenticate
 > L85: Tyk Gateway governs MCP traffic from AI agents, applying authentication, rate limiting and per-tool access control 
-> L90: MCP Gateway: Put the gateway in front of remote Model Context Protocol servers so AI agent traffic is authenticated
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `28e6354d5516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `fca94f4398ea` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter
 
-⭐ 25 · Dart · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 26 · Dart · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **Flutter 开发者的端侧人脸识别与活体检测 SDK**
 

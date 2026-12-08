@@ -1,6 +1,6 @@
 # Goldziher/prompt-template
 
-⭐ 29 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Goldziher/prompt-template) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Goldziher/prompt-template) · 个人维护
 
 **零依赖的 LLM 提示词模板 Python 库**
 

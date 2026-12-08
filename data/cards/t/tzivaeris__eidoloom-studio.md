@@ -1,6 +1,6 @@
 # tzivaeris/eidoloom-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/tzivaeris/eidoloom-studio) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tzivaeris/eidoloom-studio) · 个人维护
 
 **浏览器中的 AI agent 运行框架：接本地模型、先问后做**
 

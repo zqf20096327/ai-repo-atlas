@@ -1,6 +1,6 @@
 # JacksonBurns/astartes
 
-⭐ 104 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/JacksonBurns/astartes) · [官网](https://jacksonburns.github.io/astartes/) · 个人维护
+⭐ 105 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/JacksonBurns/astartes) · [官网](https://jacksonburns.github.io/astartes/) · 个人维护
 
 **sklearn 兼容的 ML 数据集算法化划分库**
 

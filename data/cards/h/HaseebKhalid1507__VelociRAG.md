@@ -1,6 +1,6 @@
 # HaseebKhalid1507/VelociRAG
 
-⭐ 12 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/HaseebKhalid1507/VelociRAG) · [官网](https://pypi.org/project/velocirag/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/HaseebKhalid1507/VelociRAG) · [官网](https://pypi.org/project/velocirag/) · 个人维护
 
 **面向 AI agent 的本地 RAG 库：ONNX 四层融合检索，MCP 接入**
 

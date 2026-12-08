@@ -1,6 +1,6 @@
 # melonlee/f4code
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/melonlee/f4code) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/melonlee/f4code) · 个人维护
 
 **本地模型优先的编程 agent GUI，一处服务器多端接入**
 

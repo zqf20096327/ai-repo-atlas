@@ -1,6 +1,6 @@
 # tensorforger/ComfyUI-Steppe
 
-⭐ 173 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
+⭐ 186 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
 
 **给 ComfyUI 用户提供生成式潜空间 2×/4× 图像视频上采样节点**
 

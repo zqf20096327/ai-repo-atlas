@@ -1,6 +1,6 @@
 # haggaishachar/agentfence
 
-⭐ 62 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/haggaishachar/agentfence) · [官网](https://agentfence.ai) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/haggaishachar/agentfence) · [官网](https://agentfence.ai) · 个人维护
 
 **面向开发者的 AI agent 安全自动化测试框架**
 

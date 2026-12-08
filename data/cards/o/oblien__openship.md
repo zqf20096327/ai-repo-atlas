@@ -1,10 +1,10 @@
 # oblien/openship
 
-⭐ 15,487 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/oblien/openship) · [官网](https://openship.io) · 组织维护 · 中文 README
+⭐ 15,500 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/oblien/openship) · [官网](https://openship.io) · 组织维护
 
-**自托管部署平台：从仓库到构建、路由、TLS 一条流水线**
+**自托管部署平台：指向仓库即构建、发布、路由并终止 TLS**
 
-面向代码仓库的自托管部署平台，内置 CI/CD：读取仓库的 package.json、框架配置与锁文件自动识别技术栈，构建为 Docker 镜像或裸进程发布，由 OpenResty 边缘做反向代理与 Let's Encrypt 证书签发，支持 GitHub webhook 推送即部署与单体仓库增量重建。提供桌面应用、Web 控制台、CLI、JS/TS SDK 四种接口，并暴露 MCP 端点与 REST API 供自动化与 AI agent 调用。数据库、域名、SSL、CDN、邮件、备份在同一处管理；Compose 模式仅限 Linux，其余环境运行 bare 模式。
+开源自托管部署平台，内置 CI/CD：读取仓库的 package.json、框架配置与 lockfile 自动识别技术栈，构建为 Docker 镜像或裸发布产物，以容器或受管进程运行，经 OpenResty 边缘做反向代理并签发 Let's Encrypt 证书。支持桌面应用、Web 仪表盘、CLI、JavaScript/TS SDK 四种接口，并提供 MCP 端点供 AI agent 调用与 GitHub webhook 推送部署。数据库、域名、SSL、CDN、邮件、备份在同一处管理。自托管免费，需 Node 22+。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 仓库零配置自动识别技术栈，构建配置冻结为快照以支持可复现回滚
-- OpenResty 边缘自动写入 vhost 并签发 Let's Encrypt 证书（HTTP-01）
-- GitHub webhook 推送即部署，仅重建单体仓库中被改动的服务
-- MCP 端点面向 AI agent，仅暴露显式加入的路由且每次调用重查权限
+- 零配置文件部署：自动检测技术栈、包管理器、构建/启动命令与端口
+- 快照冻结部署配置，重部署与回滚按原样重放
+- OpenResty 边缘自动域名路由与 Let's Encrypt 证书签发
+- MCP 端点面向 AI agent，按路由选择性暴露工具并校验权限
 
 ## 适用场景
 
-- 把 GitHub 仓库一键部署到自己的 VPS 并自动配域名与 HTTPS
-- 为团队搭建带预览环境与回滚的推送即部署流程
-- 通过 MCP 端点让 AI agent 代为部署与管理应用
+- 把 GitHub 仓库推送后自动构建部署到自己的 VPS
+- 团队内自托管管理多台服务器的应用发布与回滚
+- 用 Docker Compose 原样部署已有编排文件
 
 ## 场景标签
 
@@ -45,7 +45,6 @@
 ## 证据(README 行号)
 
 > L3:  Open-source, self-hostable deployment platform with built-in CI/CD.
-> L83: - **On Linux with Docker → Compose mode** (the default). Brings up the full stack — Postgres, Redis, API, dashboard
 > L174: An **MCP** endpoint (for AI agents) and a **REST API** round it out for automation. Only routes that opt in are ex
 
 ## 星数曲线
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `2520b6267ec4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `12e1de378cc0` · [字段定义](../../DATASET.md)*

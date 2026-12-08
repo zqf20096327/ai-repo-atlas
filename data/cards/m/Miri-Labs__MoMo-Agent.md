@@ -1,6 +1,6 @@
 # Miri-Labs/MoMo-Agent
 
-⭐ 37 · Swift · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
+⭐ 39 · Swift · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
 
 **自托管的 Apple 三端个人 Agent：本地语音转写与自组织记忆**
 

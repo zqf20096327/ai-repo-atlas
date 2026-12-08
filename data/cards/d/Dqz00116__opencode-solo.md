@@ -1,6 +1,6 @@
 # Dqz00116/opencode-solo
 
-⭐ 33 · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Dqz00116/opencode-solo) · 个人维护 · 中文 README
+⭐ 34 · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Dqz00116/opencode-solo) · 个人维护 · 中文 README
 
 **opencode 的多子代理编排配置：专家模型规划、快速模型执行**
 

@@ -1,6 +1,6 @@
 # athasdev/athas
 
-⭐ 3,317 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/athasdev/athas) · [官网](https://athas.dev) · 组织维护
+⭐ 3,319 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/athasdev/athas) · [官网](https://athas.dev) · 组织维护
 
 **Rust+GPU 绘制的跨平台轻量代码编辑器，带 AI agents**
 

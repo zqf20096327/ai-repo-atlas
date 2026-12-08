@@ -1,6 +1,6 @@
 # przeprogramowani/10x-bench-kit
 
-⭐ 63 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/przeprogramowani/10x-bench-kit) · [官网](https://10xbench.ai) · 组织维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/przeprogramowani/10x-bench-kit) · [官网](https://10xbench.ai) · 组织维护
 
 **给企业团队自建 coding AI Agent 基准测试的模板**
 

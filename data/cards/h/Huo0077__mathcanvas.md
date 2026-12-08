@@ -1,6 +1,6 @@
 # Huo0077/mathcanvas
 
-⭐ 28 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
 
 **面向师生与研究者的多领域 AI 数学/数电/财务作图工作台**
 

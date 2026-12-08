@@ -1,6 +1,6 @@
 # psyb0t/docker-reverse-engineer-anything
 
-⭐ 10 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
+⭐ 11 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
 
 **把 APK 逆向工具打包成 Docker，供 AI agent 通过 MCP 调用**
 

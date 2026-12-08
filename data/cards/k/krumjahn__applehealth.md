@@ -1,6 +1,6 @@
 # krumjahn/applehealth
 
-⭐ 474 · Python · 推送 2026-11-11 · [GitHub](https://github.com/krumjahn/applehealth) · [官网](https://applehealthdata.com) · 个人维护
+⭐ 475 · Python · 推送 2026-11-11 · [GitHub](https://github.com/krumjahn/applehealth) · [官网](https://applehealthdata.com) · 个人维护
 
 **面向开发者的 Apple Health 本地导出分析工具，含可选 AI 问答**
 

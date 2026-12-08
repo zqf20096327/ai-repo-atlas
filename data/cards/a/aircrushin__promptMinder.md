@@ -1,6 +1,6 @@
 # aircrushin/promptMinder
 
-⭐ 117 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/aircrushin/promptMinder) · [官网](https://prompt-minder.com) · 个人维护 · 中文 README
+⭐ 117 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/aircrushin/promptMinder) · [官网](https://prompt-minder.com) · 个人维护 · 中文 README
 
 **面向团队的提示词版本管理与协作平台**
 

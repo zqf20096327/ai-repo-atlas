@@ -1,6 +1,6 @@
 # MiniMax-AI/minimax-code
 
-⭐ 2,393 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://agent.minimax.io/download) · 组织维护 · 中文 README
+⭐ 2,415 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://agent.minimax.io/download) · 组织维护 · 中文 README
 
 **开发者终端里的开源编码代理 CLI，由 MiniMax 模型驱动**
 

@@ -1,6 +1,6 @@
 # InDate/devharness
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/InDate/devharness) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/InDate/devharness) · 个人维护
 
 **让 AI 助手通过 Chrome DevTools Protocol 直接调试 Web 应用的 MCP 服务器**
 

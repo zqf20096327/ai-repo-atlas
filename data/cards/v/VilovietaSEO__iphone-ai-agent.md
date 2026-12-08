@@ -1,6 +1,6 @@
 # VilovietaSEO/iphone-ai-agent
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
+⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
 
 **自托管的 iPhone 个人 AI 助手，经 iMessage 短信交互**
 

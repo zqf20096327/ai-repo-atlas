@@ -1,6 +1,6 @@
 # bondiano/sych
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bondiano/sych) · [官网](https://bondiano.github.io/sych/) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bondiano/sych) · [官网](https://bondiano.github.io/sych/) · 个人维护
 
 **确定性核心的代码审查 CLI/GitHub App：模型调用受限、发现带出处**
 

@@ -1,6 +1,6 @@
 # BDMisME/us-stock-radar
 
-⭐ 79 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/BDMisME/us-stock-radar) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/BDMisME/us-stock-radar) · 个人维护 · 中文 README
 
 **个人美股 AI 看盘雷达：规则引擎+常驻 LLM 分析师自架监控**
 

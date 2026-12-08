@@ -1,6 +1,6 @@
 # jamesarslan/local-agent-workbench
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
 
 **按项目文件夹启动编程 agent 的桌面应用，自选模型运行位置**
 

@@ -1,6 +1,6 @@
 # marimo-team/marimo
 
-⭐ 23,943 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/marimo-team/marimo) · [官网](https://marimo.io) · 组织维护
+⭐ 23,966 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/marimo-team/marimo) · [官网](https://marimo.io) · 组织维护
 
 **反应式 Python 笔记本：可复现实验、SQL 查询、可部署为应用**
 

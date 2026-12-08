@@ -1,6 +1,6 @@
 # jerry-token/serialbot
 
-⭐ 26 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/jerry-token/serialbot) · [官网](http://serialbot.aiany.cc/) · 个人维护 · 中文 README
+⭐ 26 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/jerry-token/serialbot) · [官网](http://serialbot.aiany.cc/) · 个人维护 · 中文 README
 
 **嵌入式开发者的串口调试助手，内置 MCP 让 AI agent 操作串口**
 

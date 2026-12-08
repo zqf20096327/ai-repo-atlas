@@ -1,6 +1,6 @@
 # agentscope-ai/ReMe
 
-⭐ 3,893 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
+⭐ 3,899 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的本地优先自演化记忆库与管理套件**
 

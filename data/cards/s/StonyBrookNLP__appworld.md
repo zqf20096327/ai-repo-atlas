@@ -1,6 +1,6 @@
 # StonyBrookNLP/appworld
 
-⭐ 571 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/StonyBrookNLP/appworld) · [官网](https://appworld.dev/) · 组织维护
+⭐ 573 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/StonyBrookNLP/appworld) · [官网](https://appworld.dev/) · 组织维护
 
 **评测函数调用与交互式编码 agent 的模拟应用世界基准**
 

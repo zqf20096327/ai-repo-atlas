@@ -1,6 +1,6 @@
 # Reina-Agent/Reina
 
-⭐ 33 · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 个人维护 · 中文 README
 
 **开源桌面 AI Agent：自带模型、多智能体协作与 MCP 技能**
 

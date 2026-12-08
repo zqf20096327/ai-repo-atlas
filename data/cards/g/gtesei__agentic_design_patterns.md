@@ -1,6 +1,6 @@
 # gtesei/agentic_design_patterns
 
-⭐ 21 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/gtesei/agentic_design_patterns) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/gtesei/agentic_design_patterns) · 个人维护 · 中文 README
 
 **Agentic AI 设计模式精选目录：28 种模式的讲解与可运行示例**
 

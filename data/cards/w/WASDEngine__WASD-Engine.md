@@ -1,6 +1,6 @@
 # WASDEngine/WASD-Engine
 
-⭐ 34 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
+⭐ 35 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
 **面向游戏开发者的开源 AI agent 游戏开发套件**
 

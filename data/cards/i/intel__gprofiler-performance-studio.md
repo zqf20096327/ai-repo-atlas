@@ -1,6 +1,6 @@
 # intel/gprofiler-performance-studio
 
-⭐ 200 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/intel/gprofiler-performance-studio) · [官网](https://github.com/intel/gprofiler-performance-studio) · 组织维护
+⭐ 200 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/intel/gprofiler-performance-studio) · [官网](https://github.com/intel/gprofiler-performance-studio) · 组织维护
 
 **gProfiler 连续性能分析平台的自托管后端与 UI**
 

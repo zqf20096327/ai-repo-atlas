@@ -1,6 +1,6 @@
 # gridaco/grida
 
-⭐ 2,738 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gridaco/grida) · [官网](https://grida.co) · 组织维护
+⭐ 2,738 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gridaco/grida) · [官网](https://grida.co) · 组织维护
 
 **开源画布工具，供设计师进行设计与创意工作**
 

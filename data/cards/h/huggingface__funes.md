@@ -1,6 +1,6 @@
 # huggingface/funes
 
-⭐ 803 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/funes) · 组织维护
+⭐ 807 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/funes) · 组织维护
 
 **为 AI 编码 agent 索引并检索历史会话的可持久化记忆工具**
 

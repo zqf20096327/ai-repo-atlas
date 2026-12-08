@@ -1,6 +1,6 @@
 # marceloeatworld/nixos-ai-skill
 
-⭐ 37 · Shell · 推送 2026-12-06 · [GitHub](https://github.com/marceloeatworld/nixos-ai-skill) · 个人维护
+⭐ 38 · Shell · 推送 2026-12-07 · [GitHub](https://github.com/marceloeatworld/nixos-ai-skill) · 个人维护
 
 **NixOS/Nix 文档的 AI 编程助手技能包，日更自动生成**
 

@@ -1,6 +1,6 @@
 # mob3net/mob3
 
-⭐ 56 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mob3net/mob3) · [官网](https://mob3.net) · 个人维护
+⭐ 58 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mob3net/mob3) · [官网](https://mob3.net) · 个人维护
 
 **面向 Vim 用户与 AI agent 的终端网页浏览器**
 

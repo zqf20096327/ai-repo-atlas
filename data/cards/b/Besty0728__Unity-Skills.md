@@ -1,6 +1,6 @@
 # Besty0728/Unity-Skills
 
-⭐ 1,983 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Besty0728/Unity-Skills) · [官网](https://www.micostar.cc) · 个人维护 · 中文 README
+⭐ 1,985 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Besty0728/Unity-Skills) · [官网](https://www.micostar.cc) · 个人维护 · 中文 README
 
 **让 AI 编码助手通过 REST 技能直接操作 Unity 编辑器**
 

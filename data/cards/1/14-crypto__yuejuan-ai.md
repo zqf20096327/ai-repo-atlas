@@ -1,6 +1,6 @@
 # 14-crypto/yuejuan-ai
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/14-crypto/yuejuan-ai) · 个人维护 · 中文 README
+⭐ 51 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/14-crypto/yuejuan-ai) · 个人维护 · 中文 README
 
 **教师用 LLM 在网上阅卷平台批改主观题的 Windows 桌面工具**
 

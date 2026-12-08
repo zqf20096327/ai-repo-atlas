@@ -1,6 +1,6 @@
 # DeepGym/deepgym
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
 **构建可验证奖励的 RL 环境库并记录 agent 轨迹**
 

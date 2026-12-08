@@ -1,6 +1,6 @@
 # Wuvomi/shortcut-cli
 
-⭐ 15 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Wuvomi/shortcut-cli) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Wuvomi/shortcut-cli) · 个人维护 · 中文 README
 
 **给 AI 生成/编辑 iOS 快捷指令用的无损格式转换 CLI**
 

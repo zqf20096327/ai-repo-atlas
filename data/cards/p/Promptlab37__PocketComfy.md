@@ -1,6 +1,6 @@
 # Promptlab37/PocketComfy
 
-⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Promptlab37/PocketComfy) · 组织维护
+⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Promptlab37/PocketComfy) · 组织维护
 
 **自托管 ComfyUI 的 Android/网页客户端：文生视频、图像、音乐与 3D**
 

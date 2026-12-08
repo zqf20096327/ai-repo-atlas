@@ -1,6 +1,6 @@
 # MauroDruwel/NIMStats
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MauroDruwel/NIMStats) · [官网](https://nimstats.maurodruwel.be) · 个人维护
+⭐ 64 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MauroDruwel/NIMStats) · [官网](https://nimstats.maurodruwel.be) · 个人维护
 
 **为 NVIDIA NIM 模型提供每小时基准测试与公开仪表盘**
 

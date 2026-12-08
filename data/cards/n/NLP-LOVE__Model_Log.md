@@ -1,6 +1,6 @@
 # NLP-LOVE/Model_Log
 
-⭐ 147 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/NLP-LOVE/Model_Log) · [官网](http://era.dx3906.info) · 个人维护 · 中文 README
+⭐ 146 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/NLP-LOVE/Model_Log) · [官网](http://era.dx3906.info) · 个人维护 · 中文 README
 
 **机器学习训练指标记录与曲线可视化的轻量工具**
 

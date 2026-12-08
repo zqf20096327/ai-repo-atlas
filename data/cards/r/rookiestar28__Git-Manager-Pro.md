@@ -1,6 +1,6 @@
 # rookiestar28/Git-Manager-Pro
 
-⭐ 23 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rookiestar28/Git-Manager-Pro) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rookiestar28/Git-Manager-Pro) · 个人维护 · 中文 README
 
 **管理 ComfyUI 自定义节点的批量 Git 与依赖安装工具集**
 

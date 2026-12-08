@@ -1,6 +1,6 @@
 # coval-ai/benchmarks
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
 
 **语音 AI 的可复现基准测试：测 TTS/STT/S2S 延迟与准确率**
 

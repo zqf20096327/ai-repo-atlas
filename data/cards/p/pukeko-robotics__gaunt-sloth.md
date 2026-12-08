@@ -1,6 +1,6 @@
 # pukeko-robotics/gaunt-sloth
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pukeko-robotics/gaunt-sloth) · [官网](https://gauntsloth.app) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pukeko-robotics/gaunt-sloth) · [官网](https://gauntsloth.app) · 组织维护
 
 **配置驱动的命令行 AI 编码助手：代码审查、PR 分析与问答**
 

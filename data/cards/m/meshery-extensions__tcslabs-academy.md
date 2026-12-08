@@ -1,6 +1,6 @@
 # meshery-extensions/tcslabs-academy
 
-⭐ 24 · Makefile · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/meshery-extensions/tcslabs-academy) · 组织维护
+⭐ 24 · Makefile · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/meshery-extensions/tcslabs-academy) · 组织维护
 
 **面向工程师的云原生+AI 认证学习内容仓库（Meshery Academy）**
 

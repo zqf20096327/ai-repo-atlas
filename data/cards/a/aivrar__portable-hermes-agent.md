@@ -1,6 +1,6 @@
 # aivrar/portable-hermes-agent
 
-⭐ 254 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/aivrar/portable-hermes-agent) · [官网](https://github.com/aivrar/portable-hermes-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 255 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/aivrar/portable-hermes-agent) · [官网](https://github.com/aivrar/portable-hermes-agent/releases/latest) · 个人维护 · 中文 README
 
 **把 Hermes Agent 打包成 Windows 免安装桌面 AI agent**
 

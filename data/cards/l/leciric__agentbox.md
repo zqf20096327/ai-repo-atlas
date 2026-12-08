@@ -1,6 +1,6 @@
 # leciric/agentbox
 
-⭐ 19 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
 
 **在本地电脑运行 AI 编程 agent 团队并逐一隔离的开源应用**
 

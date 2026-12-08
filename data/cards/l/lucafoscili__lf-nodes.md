@@ -1,6 +1,6 @@
 # lucafoscili/lf-nodes
 
-⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
 
 **ComfyUI 自定义节点套件：增强交互 UX、客户端 LLM 聊天与图像编辑**
 

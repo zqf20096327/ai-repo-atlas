@@ -1,6 +1,6 @@
 # siweina/dsh-novel-writer
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/siweina/dsh-novel-writer) · [官网](https://siweina.github.io/dsh-novel-writer/) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/siweina/dsh-novel-writer) · [官网](https://siweina.github.io/dsh-novel-writer/) · 个人维护 · 中文 README
 
 **给中文网文作者的本地写作工作台：取材、自检、改稿、查伏笔**
 

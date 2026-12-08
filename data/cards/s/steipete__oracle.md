@@ -1,6 +1,6 @@
 # steipete/oracle
 
-⭐ 4,083 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
+⭐ 4,085 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
 
 **开发者 CLI/MCP：把上下文打包发给多模型获取第二意见**
 

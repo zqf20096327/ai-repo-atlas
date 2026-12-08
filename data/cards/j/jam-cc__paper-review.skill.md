@@ -1,6 +1,6 @@
 # jam-cc/paper-review.skill
 
-⭐ 17 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jam-cc/paper-review.skill) · 个人维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jam-cc/paper-review.skill) · 个人维护 · 中文 README
 
 **供 AI 助手执行的研究论文审稿 skill：生成有据可查的审稿意见**
 

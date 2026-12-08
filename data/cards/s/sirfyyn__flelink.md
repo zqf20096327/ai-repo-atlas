@@ -1,6 +1,6 @@
 # sirfyyn/flelink
 
-⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sirfyyn/flelink) · [官网](https://flelink.run) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sirfyyn/flelink) · [官网](https://flelink.run) · 个人维护
 
 **一条命令在本地运行大模型的推理服务与桌面工具**
 

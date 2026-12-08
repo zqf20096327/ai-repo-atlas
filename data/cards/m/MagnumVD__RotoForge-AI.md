@@ -1,6 +1,6 @@
 # MagnumVD/RotoForge-AI
 
-⭐ 115 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/MagnumVD/RotoForge-AI) · [官网](https://ko-fi.com/s/5025cf0a06) · 个人维护
+⭐ 116 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/MagnumVD/RotoForge-AI) · [官网](https://ko-fi.com/s/5025cf0a06) · 个人维护
 
 **Blender 机器学习辅助动态遮罩（roto）生成扩展**
 

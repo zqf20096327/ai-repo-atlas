@@ -1,6 +1,6 @@
 # qdrant/fastembed
 
-⭐ 3,326 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/qdrant/fastembed) · [官网](https://qdrant.github.io/fastembed/) · 组织维护
+⭐ 3,329 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/qdrant/fastembed) · [官网](https://qdrant.github.io/fastembed/) · 组织维护
 
 **轻量 Python 嵌入生成库：文本/图像/多模态向量化与重排**
 

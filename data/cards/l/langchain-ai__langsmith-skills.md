@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-skills
 
-⭐ 166 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/langchain-ai/langsmith-skills) · 组织维护
+⭐ 166 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langsmith-skills) · 组织维护
 
 **已弃置的 LangSmith agent 技能集，迁移指引指向 langchain-skills**
 

@@ -1,6 +1,6 @@
 # lucidrains/x-jepa
 
-⭐ 147 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/lucidrains/x-jepa) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucidrains/x-jepa) · 个人维护
 
 **对 LeCun 倡导的 JEPA 架构路线的研究性实现仓库（wip）**
 

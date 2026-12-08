@@ -1,6 +1,6 @@
 # alondmnt/joplin-plugin-jarvis
 
-⭐ 363 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/alondmnt/joplin-plugin-jarvis) · 个人维护
+⭐ 362 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/alondmnt/joplin-plugin-jarvis) · 个人维护
 
 **Joplin 笔记的 AI 助手插件：对话、语义搜索与文献综述**
 

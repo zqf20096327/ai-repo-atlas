@@ -1,6 +1,6 @@
 # HG-ha/MTools
 
-⭐ 1,394 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
+⭐ 1,395 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
 
 **桌面多功能工具集：音视频/图片/文本处理并内置 AI 功能与本地 MCP 服务**
 

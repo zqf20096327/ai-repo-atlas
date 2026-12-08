@@ -1,6 +1,6 @@
 # ankurCES/WOPR_TUI_2026
 
-⭐ 17 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/ankurCES/WOPR_TUI_2026) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/ankurCES/WOPR_TUI_2026) · 个人维护
 
 **复刻1983年 WarGames WOPR 的冷战模拟终端游戏**
 

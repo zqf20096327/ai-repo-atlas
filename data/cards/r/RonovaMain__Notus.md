@@ -1,6 +1,6 @@
 # RonovaMain/Notus
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RonovaMain/Notus) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/RonovaMain/Notus) · 个人维护
 
 **面向老旧硬件的离线 GGUF 本地大模型聊天界面**
 

@@ -1,6 +1,6 @@
 # mohamedsabith/setupscore
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mohamedsabith/setupscore) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mohamedsabith/setupscore) · 个人维护
 
 **为 Claude Code 配置文件做体检与基准评测的 CLI 工具**
 

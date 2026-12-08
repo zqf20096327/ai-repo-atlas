@@ -1,6 +1,6 @@
 # arcadelab/deepdrr
 
-⭐ 287 · Python · GPL-3.0 · 推送 2026-01-07 · [GitHub](https://github.com/arcadelab/deepdrr) · 组织维护
+⭐ 288 · Python · GPL-3.0 · 推送 2026-01-07 · [GitHub](https://github.com/arcadelab/deepdrr) · 组织维护
 
 **从 CT 与网格仿真 X 光影像（DRR）的 GPU 框架，供合成训练数据**
 

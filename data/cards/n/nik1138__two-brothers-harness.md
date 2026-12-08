@@ -1,6 +1,6 @@
 # nik1138/two-brothers-harness
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nik1138/two-brothers-harness) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nik1138/two-brothers-harness) · 个人维护
 
 **双 AI 角色协作的 CLI harness：senior 与 junior 共享上下文做决策**
 

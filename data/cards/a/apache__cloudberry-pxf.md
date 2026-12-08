@@ -1,6 +1,6 @@
 # apache/cloudberry-pxf
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
 
 **让 Greenplum/Cloudberry 查询外部数据的扩展框架**
 

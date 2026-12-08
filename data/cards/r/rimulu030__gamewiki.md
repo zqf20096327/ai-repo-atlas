@@ -1,6 +1,6 @@
 # rimulu030/gamewiki
 
-⭐ 311 · Python · GPL-3.0 · 推送 2026-03-03 · [GitHub](https://github.com/rimulu030/gamewiki) · [官网](https://www.gamewiki.app) · 个人维护 · 中文 README
+⭐ 310 · Python · GPL-3.0 · 推送 2026-03-03 · [GitHub](https://github.com/rimulu030/gamewiki) · [官网](https://www.gamewiki.app) · 个人维护 · 中文 README
 
 **游戏内 Wiki 覆盖层工具：热键呼出 Wiki 与 Gemini 问答**
 

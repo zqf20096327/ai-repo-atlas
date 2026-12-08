@@ -1,6 +1,6 @@
 # QuoteMem/QuoteMem
 
-⭐ 31 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 组织维护
 
 **为 AI agent 提供保留原文引用的长期记忆服务**
 

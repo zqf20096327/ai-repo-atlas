@@ -1,6 +1,6 @@
 # AlexanderVNikitin/tsgm
 
-⭐ 236 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AlexanderVNikitin/tsgm) · [官网](https://tsgm.readthedocs.io) · 组织维护
+⭐ 235 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AlexanderVNikitin/tsgm) · [官网](https://tsgm.readthedocs.io) · 组织维护
 
 **合成时间序列数据集的生成与评估框架**
 

@@ -1,6 +1,6 @@
 # yashicon21/openfleet-tools
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yashicon21/openfleet-tools) · [官网](https://openfleet.tools) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yashicon21/openfleet-tools) · [官网](https://openfleet.tools) · 个人维护
 
 **让多 agent 并行跨仓库/多包执行同一大型代码变更**
 

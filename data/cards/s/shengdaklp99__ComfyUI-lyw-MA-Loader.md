@@ -1,6 +1,6 @@
 # shengdaklp99/ComfyUI-lyw-MA-Loader
 
-⭐ 55 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
+⭐ 56 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的可视化 LoRA 加载与管理工作流节点**
 

@@ -1,6 +1,6 @@
 # JhCircle/Kardia-R1
 
-⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Kardia-R1) · [官网](https://arxiv.org/pdf/2512.01282) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Kardia-R1) · [官网](https://arxiv.org/pdf/2512.01282) · 组织维护
 
 **共情对话研究框架与 22K 对话数据集，供 LLM 情感支持研究使用**
 

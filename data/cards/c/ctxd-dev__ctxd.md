@@ -1,6 +1,6 @@
 # ctxd-dev/ctxd
 
-⭐ 50 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ctxd-dev/ctxd) · [官网](https://ctxd.dev) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ctxd-dev/ctxd) · [官网](https://ctxd.dev) · 组织维护
 
 **为 AI agent 提供本地文件上下文的基础设施**
 

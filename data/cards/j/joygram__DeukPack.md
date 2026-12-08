@@ -1,6 +1,6 @@
 # joygram/DeukPack
 
-⭐ 19 · Handlebars · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护 · 中文 README
+⭐ 20 · Handlebars · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护 · 中文 README
 
 **给开发者：一种 IDL 生成 6 种语言的类型对象与序列化代码**
 

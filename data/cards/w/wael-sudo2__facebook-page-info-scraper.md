@@ -1,6 +1,6 @@
 # wael-sudo2/facebook-page-info-scraper
 
-⭐ 72 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/wael-sudo2/facebook-page-info-scraper) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/wael-sudo2/facebook-page-info-scraper) · 个人维护
 
 **免登录免 API key 的 Facebook 公共主页信息爬取库**
 

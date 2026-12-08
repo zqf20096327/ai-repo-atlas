@@ -1,6 +1,6 @@
 # ascaniolocorotondo/rebuild
 
-⭐ 3 · HTML · MIT · 推送 2026-10-28 · [GitHub](https://github.com/ascaniolocorotondo/rebuild) · [官网](https://ascaniolocorotondo.github.io/rebuild/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Claude 技能：按需重建付费软件的免费替代版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AlphaAvatar/AlphaAvatar
 
-⭐ 824 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/AlphaAvatar/AlphaAvatar) · [官网](https://www.alphaavatar.ai) · 组织维护
+⭐ 824 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AlphaAvatar/AlphaAvatar) · [官网](https://www.alphaavatar.ai) · 组织维护
 
 **可自托管的实时多模态个人 AI 助理框架**
 

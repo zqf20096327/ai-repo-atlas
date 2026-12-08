@@ -1,6 +1,6 @@
 # TeFuirnever/Murmur
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/TeFuirnever/Murmur) · [官网](https://tefuirnever.github.io/Murmur/) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/TeFuirnever/Murmur) · [官网](https://tefuirnever.github.io/Murmur/) · 个人维护 · 中文 README
 
 **本地优先的中文 AI 语音输入与转录桌面工具**
 

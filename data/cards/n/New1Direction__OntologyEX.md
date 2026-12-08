@@ -1,6 +1,6 @@
 # New1Direction/OntologyEX
 
-⭐ 12 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/New1Direction/OntologyEX) · [官网](https://new1direction.github.io/OntologyEX/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/New1Direction/OntologyEX) · [官网](https://new1direction.github.io/OntologyEX/) · 个人维护
 
 **让 AI 代理理解代码背后业务的可移植本体提取工具包**
 

@@ -1,6 +1,6 @@
 # pedrokohler/github-repo-to-single-file
 
-⭐ 13 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/pedrokohler/github-repo-to-single-file) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 GitHub 仓库或本地目录合并为单个 .txt/.pdf 的 CLI**
 

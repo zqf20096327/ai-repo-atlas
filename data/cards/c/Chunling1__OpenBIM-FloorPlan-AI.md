@@ -1,6 +1,6 @@
 # Chunling1/OpenBIM-FloorPlan-AI
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · [官网](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · [官网](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · 个人维护 · 中文 README
 
 **将建筑平面图分割为墙/窗/门的深度学习工具，面向建筑与BIM从业者**
 

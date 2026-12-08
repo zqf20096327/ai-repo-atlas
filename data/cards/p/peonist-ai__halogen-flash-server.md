@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,569 · Shell · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,585 · Shell · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 运行 Qwen 模型的本地推理服务器**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地服务 Qwen 模型的推理引擎**
 
-为 AMD Strix Halo 单一硬件编写的本地 LLM 推理服务器，通过一个端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API，面向 agent 长会话场景，README 报告各上下文深度下的 prefill/decode 吞吐与 agent 回合时延。默认服务 Qwen3.8-Flash-Next，同一镜像可运行 Qwen3.8-27B、Qwen4-35B-A3B（含图像输入）、Flint、Inkling-2-Mini 预览，可读取 llama.cpp GGUF 文件而无需转换，并提供量化自有微调（halogen quant）与 NPU 小模型服务。以容器镜像分发，权重从 Hugging Face 下载，需设置 BIOS UMA carve-out。
+面向单一 GPU（AMD Strix Halo / Ryzen AI Max+ 395）与特定模型家族（Qwen3.8 系列）编写的推理服务器，不走通用运行时，每个内核针对该硬件与模型定制。提供 OpenAI 兼容 API 与 Anthropic Messages API，支持投机解码且声明温度 0 时输出与串行贪婪解码字节一致；可直接读取 llama.cpp GGUF 文件，附带 `halogen quant` 将自有微调转为 checkpoint，并支持 NPU 小模型、图像输入与多模型服务。通过 podman/docker 镜像分发，权重从 Hugging Face 下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API
-- 直接读取 llama.cpp GGUF 检查点，无需转换步骤
-- 支持量化自有 Qwen4-35B-A3B / Flash-Next 微调为 halogen 检查点
-- 投机解码下输出与串行贪心解码字节一致，每次发布验证
+- 同一端口提供 OpenAI 兼容 API 与 Anthropic Messages API
+- 直接读取 llama.cpp GGUF 文件，无需转换步骤
+- 投机解码带逐字节一致性声明，含 draft head 与 prompt lookup 两种起草源
+- halogen quant 可将自有微调转换为 calibrate 后的 checkpoint
 
 ## 适用场景
 
-- 在 Strix Halo 机器上为 coding agent 提供长上下文本地推理后端
-- 用 OpenAI/Anthropic 兼容接口接入现有 agent 工具链
-- 在单机 128GB 统一内存上服务多会话并发请求
+- 在 Strix Halo 机器上本地运行 coding agent 的长上下文会话
+- 为本地 agent 工具（Codex/Claude Code）提供兼容 API 后端
+- 将自有 Qwen 微调量化后本地服务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **halogen™ is the fastest way to run Qwen3.8-Flash-Next on AMD Strix Halo,
-> L75: Since 0.7.0 the engine also opens a **llama.cpp GGUF** of this model directly:
-> L100: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
+> L9: Every kernel is written for this one GPU and this one model family. No
+> L102: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
+> L115: podman run --rm -p 8731:8731 \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1bfaf4b7a47e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `efceb033bb53` · [字段定义](../../DATASET.md)*

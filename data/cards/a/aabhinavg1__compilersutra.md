@@ -1,6 +1,6 @@
 # aabhinavg1/compilersutra
 
-⭐ 17 · MDX · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aabhinavg1/compilersutra) · [官网](https://compilersutra.com/) · 个人维护
+⭐ 17 · MDX · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aabhinavg1/compilersutra) · [官网](https://compilersutra.com/) · 个人维护
 
 **软件工程多领域技术学习平台：编译器/系统/GPU/AI 等教程**
 

@@ -1,6 +1,6 @@
 # riyogarta/syne
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/riyogarta/syne) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/riyogarta/syne) · 个人维护
 
 **自托管的个人 AI Telegram 助手：长期记忆存在你自己的服务器上**
 

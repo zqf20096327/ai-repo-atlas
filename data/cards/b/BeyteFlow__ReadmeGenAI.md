@@ -1,6 +1,6 @@
 # BeyteFlow/ReadmeGenAI
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 个人维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 个人维护
 
 **为开发者从 GitHub 仓库 URL 生成 README 的 Web 工具**
 

@@ -1,6 +1,6 @@
 # auth0/agent-skills
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/auth0/agent-skills) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/auth0/agent-skills) · 组织维护
 
 **给 AI 编码助手装上 Auth0 认证实现技能包**
 

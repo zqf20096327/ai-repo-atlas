@@ -1,6 +1,6 @@
 # liyupi/awesome-vibe-coding-websites
 
-⭐ 455 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 组织维护 · 中文 README
+⭐ 463 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 组织维护 · 中文 README
 
 **AI 生成的网站模板库：421 套带提示词的 vibe coding 模板**
 

@@ -1,6 +1,6 @@
 # daniandtheweb/sd.cpp-webui
 
-⭐ 178 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/daniandtheweb/sd.cpp-webui) · 个人维护
+⭐ 178 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/daniandtheweb/sd.cpp-webui) · 个人维护
 
 **stable-diffusion.cpp 的轻量 Gradio 本地文生图/视频界面**
 

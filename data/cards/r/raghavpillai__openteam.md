@@ -1,6 +1,6 @@
 # raghavpillai/openteam
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/raghavpillai/openteam) · [官网](https://openteam.so) · 组织维护
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/raghavpillai/openteam) · [官网](https://openteam.so) · 组织维护
 
 **自托管 AI agent 平台：持久记忆、浏览器/桌面操作与定时任务**
 

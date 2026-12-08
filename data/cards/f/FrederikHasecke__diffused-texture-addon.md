@@ -1,6 +1,6 @@
 # FrederikHasecke/diffused-texture-addon
 
-⭐ 265 · Python · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/FrederikHasecke/diffused-texture-addon) · 个人维护
+⭐ 266 · Python · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/FrederikHasecke/diffused-texture-addon) · 个人维护
 
 **Blender 插件：在网格上直接生成 Stable Diffusion 贴图**
 

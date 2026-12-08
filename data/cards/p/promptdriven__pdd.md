@@ -1,10 +1,10 @@
 # promptdriven/pdd
 
-⭐ 1,336 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
+⭐ 1,377 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
 
-**让提示词作为源代码的开发方法：先跑提示再生成代码**
+**开发者以提示词为源的工作流工具：先验证提示再生成代码**
 
-Prompt Driven Development 是一种开发方法与配套 CLI 工具（pdd-cli）：以提示文件为源，在生成代码之前通过可点击的实时预览验证行为，再用编码 agent 生成代码并对照提示做自动校验，可开 PR。工具运行于 Claude Code、Codex、Antigravity 等 agent 内部，无需单独记忆新工作流。本地使用不需账号，实时预览需在 promptdriven.ai 登录 GitHub 账号。npm 与 PyPI 均提供安装，要求 Node.js 22.16+。
+Prompt Driven Development 提供 pdd-cli，让提示词文件作为源、代码作为生成产物：在 Claude Code、Codex 等 coding agent 内运行，先从提示生成可点击预览（应用/CLI/API），调整提示后再由 agent 生成代码并自动校验其与提示一致，可开启 PR。提供 npm 与 Python（uv/pip）安装途径，npm 需 Node.js 16+；本地使用无需账号，实时预览需在 promptdriven.ai 登录。另含 Autopilot 自动处理 GitHub issues、pdd doctor 排障命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Prompt Driven Development 是一种开发方法与配套 CLI 工具（pdd-cli）
 
 ## 能力要点
 
-- 代码生成前可通过提示直接预览应用/CLI/API 行为
-- 自动校验生成的代码与提示文件一致
-- 运行于 Claude Code/Codex/Antigravity 内部，含 7 命令 CLI
-- Autopilot 支持自动处理 GitHub issues
+- 提示词为源、代码为生成产物的工作流
+- 编码前从提示生成可交互预览并调整
+- 自动校验生成代码与提示一致，可开 PR
+- Autopilot 自动处理 GitHub issues；pdd doctor 排障
 
 ## 适用场景
 
-- 在写代码前先验证功能设计想法
-- 让 agent 按提示生成代码并自动开 PR
-- 减少提示出错导致的返工循环
+- 写代码前先从提示词预览和验证应用行为
+- 在 Claude Code/Codex 工作流中以提示驱动开发
+- 让工具自动处理仓库中的 GitHub issues
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ Prompt Driven Development 是一种开发方法与配套 CLI 工具（pdd-cli）
 ## 证据(README 行号)
 
 > L8:  PDD runs inside Claude Code, Codex, and Antigravity — program and verify behavior in plain English prompts before g
+> L24: - **Prove the real code:** Prompts stay the source of truth, and automated checks verify your code matches the prom
 > L42:  Or run in your terminal: <code>npm install -g @promptdriven/pdd &amp;&amp; pdd setup</code> · Python/PyPI: <code>u
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `da668640084e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `25a1c81d8e26` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aj5649169-svg/littlebit-chat
 
-⭐ 7 · Kotlin · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/aj5649169-svg/littlebit-chat) · 个人维护
+⭐ 7 · Kotlin · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/aj5649169-svg/littlebit-chat) · 个人维护
 
 **100% 离线的 Android 本地 LLM 聊天应用，无网络权限**
 

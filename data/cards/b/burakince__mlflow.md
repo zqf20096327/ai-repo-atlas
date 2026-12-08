@@ -1,6 +1,6 @@
 # burakince/mlflow
 
-⭐ 29 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/burakince/mlflow) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/burakince/mlflow) · 个人维护
 
 **MLflow 追踪服务器的生产可用 Docker 镜像，含多云存储与认证扩展**
 

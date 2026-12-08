@@ -1,6 +1,6 @@
 # run-llama/ParseBench
 
-⭐ 666 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
+⭐ 668 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
 
 **评测文档解析工具 PDF 转结构化输出质量的基准**
 

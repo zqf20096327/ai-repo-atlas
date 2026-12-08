@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-BeeLLama-Low
 
-⭐ 28 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
+⭐ 31 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
 
 **面向 RTX 30/40/50 显卡用户的本地 LLM 运行时与模型包**
 

@@ -1,6 +1,6 @@
 # jipraks/yt-short-clipper
 
-⭐ 1,128 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jipraks/yt-short-clipper) · 个人维护
+⭐ 1,127 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jipraks/yt-short-clipper) · 个人维护
 
 **面向内容创作者的 Windows 桌面应用：将长视频转为带字幕的 9:16 短视频剪辑**
 

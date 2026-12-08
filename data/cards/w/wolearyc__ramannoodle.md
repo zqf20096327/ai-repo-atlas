@@ -1,6 +1,6 @@
 # wolearyc/ramannoodle
 
-⭐ 11 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/wolearyc/ramannoodle) · [官网](https://ramannoodle.readthedocs.io) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wolearyc/ramannoodle) · [官网](https://ramannoodle.readthedocs.io) · 个人维护
 
 **从第一性原理计算高效计算拉曼光谱的 Python API**
 

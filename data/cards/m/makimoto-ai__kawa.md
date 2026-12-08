@@ -1,6 +1,6 @@
 # makimoto-ai/kawa
 
-⭐ 19 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/makimoto-ai/kawa) · [官网](https://www.makimoto.ai/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/makimoto-ai/kawa) · [官网](https://www.makimoto.ai/) · 组织维护
 
 **新加坡托管的亚太多语言语音转文字转录 API**
 

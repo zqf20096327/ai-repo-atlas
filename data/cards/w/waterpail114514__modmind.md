@@ -1,6 +1,6 @@
 # waterpail114514/modmind
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/waterpail114514/modmind) · [官网](https://ether-studio.top/) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/waterpail114514/modmind) · [官网](https://ether-studio.top/) · 个人维护 · 中文 README
 
 **给 Minecraft 创作者的 AI 辅助桌面开发工作台**
 

@@ -1,6 +1,6 @@
 # elki-project/elki
 
-⭐ 833 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/elki-project/elki) · [官网](https://elki-project.github.io/) · 组织维护
+⭐ 834 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/elki-project/elki) · [官网](https://elki-project.github.io/) · 组织维护
 
 **Java 数据挖掘框架：面向聚簇与离群检测算法研究**
 

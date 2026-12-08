@@ -1,6 +1,6 @@
 # Ratnesh-181998/LLMOps-and-AIOps-Work
 
-⭐ 31 · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
+⭐ 31 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
 
 **个人 AI 工程师作品集：10 个 GenAI/LLMOps 项目索引**
 

@@ -1,6 +1,6 @@
 # modelscope/ms-agent
 
-⭐ 4,441 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelscope/ms-agent) · [官网](https://ms-agent-en.readthedocs.io) · 组织维护 · 中文 README
+⭐ 4,442 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/modelscope/ms-agent) · [官网](https://ms-agent-en.readthedocs.io) · 组织维护 · 中文 README
 
 **面向开发者的轻量级 Agent 框架，编排模型/工具/子智能体执行长任务**
 

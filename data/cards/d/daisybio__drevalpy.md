@@ -1,6 +1,6 @@
 # daisybio/drevalpy
 
-⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/daisybio/drevalpy) · [官网](https://www.nature.com/articles/s41467-026-72903-w) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/daisybio/drevalpy) · [官网](https://www.nature.com/articles/s41467-026-72903-w) · 组织维护
 
 **药物响应预测模型的标准化评估与基准测试工具包**
 

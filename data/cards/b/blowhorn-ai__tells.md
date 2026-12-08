@@ -1,6 +1,6 @@
 # blowhorn-ai/tells
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/blowhorn-ai/tells) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/blowhorn-ai/tells) · 组织维护
 
 **免费的浏览器机器人检测与指纹检查工具**
 

@@ -1,6 +1,6 @@
 # gujord/OpenAPI-MCP
 
-⭐ 70 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gujord/OpenAPI-MCP) · [官网](https://github.com/gujord/OpenAPI-MCP) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gujord/OpenAPI-MCP) · [官网](https://github.com/gujord/OpenAPI-MCP) · 个人维护
 
 **把 OpenAPI 规格转成 MCP 工具的代理，供 AI agent 调用外部 API**
 

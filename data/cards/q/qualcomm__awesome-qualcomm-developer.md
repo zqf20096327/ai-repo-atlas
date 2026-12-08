@@ -1,6 +1,6 @@
 # qualcomm/awesome-qualcomm-developer
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qualcomm/awesome-qualcomm-developer) · [官网](https://qualcomm.github.io/awesome-qualcomm-developer/) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qualcomm/awesome-qualcomm-developer) · [官网](https://qualcomm.github.io/awesome-qualcomm-developer/) · 组织维护
 
 **面向开发者的 Qualcomm 平台开源项目目录清单**
 

@@ -1,6 +1,6 @@
 # clusterzx/paperless-ai
 
-⭐ 6,213 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
+⭐ 6,220 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
 
 **为 Paperless-ngx 文档库自动生成标题标签并支持归档问答**
 

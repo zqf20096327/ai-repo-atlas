@@ -1,6 +1,6 @@
 # arielshakaramiro/assignment-model-experiment
 
-⭐ 4 · Jupyter Notebook · 推送 2026-10-22 · [GitHub](https://github.com/arielshakaramiro/assignment-model-experiment) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **印尼电商评论情感分析实验：对比传统ML与Gemini LLM**
 

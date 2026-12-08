@@ -1,6 +1,6 @@
 # sleeepeer/PISanitizer
 
-⭐ 20 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sleeepeer/PISanitizer) · [官网](https://arxiv.org/abs/2511.10720) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sleeepeer/PISanitizer) · [官网](https://arxiv.org/abs/2511.10720) · 组织维护
 
 **通过提示净化防御长上下文 LLM 提示注入攻击的研究代码**
 

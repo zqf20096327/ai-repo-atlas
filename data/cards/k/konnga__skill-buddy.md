@@ -1,6 +1,6 @@
 # konnga/skill-buddy
 
-⭐ 167 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/konnga/skill-buddy) · 个人维护 · 中文 README
+⭐ 176 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/konnga/skill-buddy) · 个人维护 · 中文 README
 
 **为多 AI 编码代理统一管理/安装/同步 Skills 与 MCP 的桌面工作台**
 

@@ -1,6 +1,6 @@
 # Ilyas-Khiat/feed-brain
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Ilyas-Khiat/feed-brain) · [官网](https://khiat.dev) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ilyas-Khiat/feed-brain) · [官网](https://khiat.dev) · 个人维护
 
 **个人知识库自动填充工具：把 YouTube/LinkedIn/X 内容转成 Obsidian 笔记**
 

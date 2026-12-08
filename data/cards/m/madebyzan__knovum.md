@@ -1,6 +1,6 @@
 # madebyzan/knovum
 
-⭐ 120 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/madebyzan/knovum) · [官网](https://madebyzan.github.io/knovum/) · 个人维护 · 中文 README
+⭐ 161 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/madebyzan/knovum) · [官网](https://madebyzan.github.io/knovum/) · 个人维护 · 中文 README
 
 **本地优先桌面 AI 知识工作台：整理资料并获得带出处引用的回答**
 

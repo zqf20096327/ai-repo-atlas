@@ -1,6 +1,6 @@
 # vllm-project/humming
 
-⭐ 392 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vllm-project/humming) · 组织维护 · 中文 README
+⭐ 396 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vllm-project/humming) · 组织维护 · 中文 README
 
 **面向量化推理的 JIT 编译 GEMM 核库，作为 vLLM 的量化后端**
 

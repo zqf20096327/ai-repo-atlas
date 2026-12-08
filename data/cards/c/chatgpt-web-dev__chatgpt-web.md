@@ -1,6 +1,6 @@
 # chatgpt-web-dev/chatgpt-web
 
-⭐ 1,861 · Vue · MIT · 推送 2026-03-04 · [GitHub](https://github.com/chatgpt-web-dev/chatgpt-web) · [官网](https://chatgpt-web.dev) · 组织维护 · 中文 README
+⭐ 1,862 · Vue · MIT · 推送 2026-03-04 · [GitHub](https://github.com/chatgpt-web-dev/chatgpt-web) · [官网](https://chatgpt-web.dev) · 组织维护 · 中文 README
 
 **带用户系统与多后端的第三方 ChatGPT Web 前端**
 

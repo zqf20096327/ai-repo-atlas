@@ -1,6 +1,6 @@
 # pedronahum/MetalHLO
 
-⭐ 26 · MLIR · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/pedronahum/MetalHLO) · 个人维护
+⭐ 27 · MLIR · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/pedronahum/MetalHLO) · 个人维护
 
 **在 Apple Silicon GPU 上执行 StableHLO 的编译器与 JAX 后端**
 

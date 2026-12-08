@@ -1,6 +1,6 @@
 # dream-num/workbuddy-univer-office
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/dream-num/workbuddy-univer-office) · [官网](https://univer.ai) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/dream-num/workbuddy-univer-office) · [官网](https://univer.ai) · 组织维护 · 中文 README
 
 **为 WorkBuddy 提供本地 Office 文档创建、预览与草稿审核的集成**
 

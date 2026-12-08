@@ -1,6 +1,6 @@
 # bgavran/TensorType
 
-⭐ 51 · Idris · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/bgavran/TensorType) · [官网](https://tensortype.org) · 个人维护
+⭐ 52 · Idris · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/bgavran/TensorType) · [官网](https://tensortype.org) · 个人维护
 
 **为结构化类型安全 AI 提供张量基础设施的 Idris 2 深度学习框架**
 

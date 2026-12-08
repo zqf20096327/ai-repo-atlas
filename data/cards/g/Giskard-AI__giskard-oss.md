@@ -1,6 +1,6 @@
 # Giskard-AI/giskard-oss
 
-⭐ 5,992 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Giskard-AI/giskard-oss) · [官网](https://docs.giskard.ai) · 组织维护
+⭐ 5,994 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Giskard-AI/giskard-oss) · [官网](https://docs.giskard.ai) · 组织维护
 
 **面向开发者的 LLM Agent 评测与红队测试库**
 

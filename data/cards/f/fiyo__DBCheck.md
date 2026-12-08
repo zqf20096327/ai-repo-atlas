@@ -1,6 +1,6 @@
 # fiyo/DBCheck
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
+⭐ 187 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
 
 **面向 DBA/运维的开源数据库巡检与运维平台，含 AI 诊断**
 

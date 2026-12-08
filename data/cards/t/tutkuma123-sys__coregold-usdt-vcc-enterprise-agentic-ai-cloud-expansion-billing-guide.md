@@ -1,6 +1,6 @@
 # tutkuma123-sys/coregold-usdt-vcc-enterprise-agentic-ai-cloud-expansion-billing-guide
 
-⭐ 22 · 推送 2026-12-03 · [GitHub](https://github.com/tutkuma123-sys/coregold-usdt-vcc-enterprise-agentic-ai-cloud-expansion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 31 · 推送 2026-12-03 · [GitHub](https://github.com/tutkuma123-sys/coregold-usdt-vcc-enterprise-agentic-ai-cloud-expansion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向开发者/团队：用 USDT 充值发行虚拟卡管理云与 AI 订阅支出**
 

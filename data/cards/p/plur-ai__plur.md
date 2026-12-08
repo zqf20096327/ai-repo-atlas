@@ -1,6 +1,6 @@
 # plur-ai/plur
 
-⭐ 326 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
+⭐ 326 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
 
 **为 AI agent 提供本地优先共享记忆的 MCP 记忆层**
 

@@ -1,6 +1,6 @@
 # rodnye/codepicker
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/rodnye/codepicker) · [官网](http://rodny.is-a.dev/codepicker/) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rodnye/codepicker) · [官网](http://rodny.is-a.dev/codepicker/) · 个人维护
 
 **把代码库转 Markdown 供 LLM 使用、并逆向写回的 CLI**
 

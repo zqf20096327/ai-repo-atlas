@@ -1,6 +1,6 @@
 # TangGee/aiopsterm
 
-⭐ 342 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TangGee/aiopsterm) · [官网](https://aiopsterm.com) · 组织维护 · 中文 README
+⭐ 345 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TangGee/aiopsterm) · [官网](https://aiopsterm.com) · 组织维护 · 中文 README
 
 **面向人和 AI 的运维终端：终端/SSH/数据库/K8s 一体化桌面工作区**
 

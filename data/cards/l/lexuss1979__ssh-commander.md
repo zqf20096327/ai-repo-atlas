@@ -1,6 +1,6 @@
 # lexuss1979/ssh-commander
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lexuss1979/ssh-commander) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lexuss1979/ssh-commander) · 个人维护
 
 **本地运行的 AI DevOps 应用：通过 SSH 在你的 VPS 上排查与运维**
 

@@ -1,6 +1,6 @@
 # Snapchat/GiGL
 
-⭐ 88 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Snapchat/GiGL) · [官网](https://snapchat.github.io/GiGL/) · 组织维护
+⭐ 88 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Snapchat/GiGL) · [官网](https://snapchat.github.io/GiGL/) · 组织维护
 
 **为开发者提供十亿级图神经网络的训练与推理库**
 

@@ -1,6 +1,6 @@
 # weicanie/prisma-ai
 
-⭐ 416 · TypeScript · AGPL-3.0 · 推送 2026-02-17 · [GitHub](https://github.com/weicanie/prisma-ai) · [官网](https://ai.pinkprisma.com) · 个人维护 · 中文 README
+⭐ 415 · TypeScript · AGPL-3.0 · 推送 2026-02-17 · [GitHub](https://github.com/weicanie/prisma-ai) · [官网](https://ai.pinkprisma.com) · 个人维护 · 中文 README
 
 **求职AI co-pilot：简历优化、岗位匹配、面试备战一体平台**
 

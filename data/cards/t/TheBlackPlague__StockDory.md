@@ -1,6 +1,6 @@
 # TheBlackPlague/StockDory
 
-⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TheBlackPlague/StockDory) · 个人维护
+⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/TheBlackPlague/StockDory) · 个人维护
 
 **现代 C++ 编写的神经网络国际象棋引擎（UCI 协议）**
 

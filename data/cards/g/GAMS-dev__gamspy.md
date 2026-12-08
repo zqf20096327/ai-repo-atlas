@@ -1,6 +1,6 @@
 # GAMS-dev/gamspy
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/GAMS-dev/gamspy) · [官网](https://gamspy.readthedocs.io) · 组织维护
+⭐ 137 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/GAMS-dev/gamspy) · [官网](https://gamspy.readthedocs.io) · 组织维护
 
 **用 Python 书写数学优化模型的建模库**
 

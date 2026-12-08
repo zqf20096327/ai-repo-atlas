@@ -1,6 +1,6 @@
 # sfortis/openai_tts
 
-⭐ 227 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/sfortis/openai_tts) · 个人维护
+⭐ 228 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/sfortis/openai_tts) · 个人维护
 
 **Home Assistant 的多供应商 TTS 集成：支持云端与自托管语音合成**
 

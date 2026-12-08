@@ -1,6 +1,6 @@
 # uttam-gelot/payo
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
 
 **通过访谈为项目生成 AGENTS.md 与 agent skills 并加钩子强制的 CLI**
 

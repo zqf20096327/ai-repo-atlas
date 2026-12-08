@@ -1,6 +1,6 @@
 # damianvtran/local-operator
 
-⭐ 235 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/damianvtran/local-operator) · [官网](https://local-operator.com) · 个人维护
+⭐ 235 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/damianvtran/local-operator) · [官网](https://local-operator.com) · 个人维护
 
 **本地 AI agent 运行时：托管多个协作 agent 并复用现有订阅**
 

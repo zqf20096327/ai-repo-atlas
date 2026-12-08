@@ -1,6 +1,6 @@
 # Ryder-Sun/Meldwork
 
-⭐ 1,615 · JavaScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Ryder-Sun/Meldwork) · [官网](https://ryder-sun.github.io/Meldwork/) · 个人维护 · 中文 README
+⭐ 1,616 · JavaScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Ryder-Sun/Meldwork) · [官网](https://ryder-sun.github.io/Meldwork/) · 个人维护 · 中文 README
 
 **本地多 Agent 协作工作台：让已有 Agent 共同推进任务**
 

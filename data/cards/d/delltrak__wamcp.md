@@ -1,6 +1,6 @@
 # delltrak/wamcp
 
-⭐ 32 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
+⭐ 33 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
 
 **把 WhatsApp 接入 AI Agent 的 MCP 服务器：169 个工具+实时事件**
 

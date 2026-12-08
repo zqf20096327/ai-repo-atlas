@@ -1,6 +1,6 @@
 # tommy0103/obelisk
 
-⭐ 984 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
+⭐ 985 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
 
 **把编码 Agent 的历史会话建索引，供 Agent 查询、供人浏览**
 

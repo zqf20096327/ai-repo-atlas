@@ -1,6 +1,6 @@
 # alexshpunt/pi-agent-computer-use
 
-⭐ 111 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
+⭐ 111 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
 
 **给 Pi coding agent 加 Windows 应用与浏览器操控能力的扩展**
 

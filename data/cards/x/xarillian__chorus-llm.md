@@ -1,6 +1,6 @@
 # xarillian/chorus-llm
 
-⭐ 22 · C++ · MIT · 推送 2026-10-23 · [GitHub](https://github.com/xarillian/chorus-llm) · 个人维护
+⭐ 22 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xarillian/chorus-llm) · 个人维护
 
 **面向多 agent 应用与游戏的可嵌入本地 LLM 运行时**
 

@@ -1,6 +1,6 @@
 # xkk6663/Harness_ESP32S31
 
-⭐ 13 · C · 推送 2026-11-12 · [GitHub](https://github.com/xkk6663/Harness_ESP32S31) · [官网](https://xkk6663.github.io/Harness_ESP32S31/) · 个人维护 · 中文 README
+⭐ 14 · C · 推送 2026-11-12 · [GitHub](https://github.com/xkk6663/Harness_ESP32S31) · [官网](https://xkk6663.github.io/Harness_ESP32S31/) · 个人维护 · 中文 README
 
 **ESP32-S31 开发板的多功能智能音箱固件（蓝牙音箱/副屏/对讲/OTA）**
 

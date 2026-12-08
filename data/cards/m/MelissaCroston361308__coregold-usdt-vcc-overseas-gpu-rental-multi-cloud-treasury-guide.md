@@ -1,6 +1,6 @@
 # MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide
 
-⭐ 103 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 114 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 算力租户的 CoreGold 虚拟卡支付开卡充值教程**
 

@@ -1,6 +1,6 @@
 # jaimitoes/ComfyUI-LTX2-TRAINER
 
-⭐ 22 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/jaimitoes/ComfyUI-LTX2-TRAINER) · [官网](https://github.com/Lightricks/LTX-2) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/jaimitoes/ComfyUI-LTX2-TRAINER) · [官网](https://github.com/Lightricks/LTX-2) · 个人维护
 
 **ComfyUI 内训练 LTX 2.X 视频模型 LoRA 的自定义节点**
 

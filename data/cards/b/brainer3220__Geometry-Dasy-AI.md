@@ -1,6 +1,6 @@
 # brainer3220/Geometry-Dasy-AI
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/brainer3220/Geometry-Dasy-AI) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brainer3220/Geometry-Dasy-AI) · 个人维护
 
 **用 CNN 物体检测与 DQN 自动玩 Geometry Dash 的 AI 项目**
 

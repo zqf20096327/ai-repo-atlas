@@ -1,6 +1,6 @@
 # ashlrai/phantom-secrets
 
-⭐ 21 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
 **给开发者的密钥隔离代理：AI 编码代理用密钥但看不到真实值**
 

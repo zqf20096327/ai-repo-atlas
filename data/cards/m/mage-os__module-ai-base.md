@@ -1,6 +1,6 @@
 # mage-os/module-ai-base
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mage-os/module-ai-base) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mage-os/module-ai-base) · 组织维护
 
 **Magento 统一配置与管理 AI 供应商及用量的基础模块**
 

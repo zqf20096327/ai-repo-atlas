@@ -1,6 +1,6 @@
 # Hyper-AI-Lab/cyber-ai-team
 
-⭐ 21 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Hyper-AI-Lab/cyber-ai-team) · [官网](https://github.com/Hyper-AI-Lab/cyber-ai-team#readme) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Hyper-AI-Lab/cyber-ai-team) · [官网](https://github.com/Hyper-AI-Lab/cyber-ai-team#readme) · 组织维护
 
 **给一人公司的自托管 AI 公司操作系统，多智能体协作+ERPNext 记录**
 

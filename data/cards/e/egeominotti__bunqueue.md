@@ -1,6 +1,6 @@
 # egeominotti/bunqueue
 
-⭐ 602 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 602 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
 **Bun 上的任务队列/调度/工作流引擎，内置 MCP 供 AI agent 调用**
 

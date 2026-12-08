@@ -1,6 +1,6 @@
 # weaviate/t2v-transformers-models
 
-⭐ 63 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/t2v-transformers-models) · 组织维护
+⭐ 63 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/t2v-transformers-models) · 组织维护
 
 **Weaviate 文本向量化模块的模型推理容器镜像集**
 

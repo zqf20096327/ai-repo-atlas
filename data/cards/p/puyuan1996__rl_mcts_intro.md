@@ -1,6 +1,6 @@
 # puyuan1996/rl_mcts_intro
 
-⭐ 12 · 推送 2025-12-14 · [GitHub](https://github.com/puyuan1996/rl_mcts_intro) · 组织维护 · 中文 README
+⭐ 13 · 推送 2025-12-14 · [GitHub](https://github.com/puyuan1996/rl_mcts_intro) · 组织维护 · 中文 README
 
 **强化学习与 MCTS 入门讲座 PPT 与学习资源清单**
 

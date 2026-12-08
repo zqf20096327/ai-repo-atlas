@@ -1,6 +1,6 @@
 # BrokkAi/muse-acp
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/BrokkAi/muse-acp) · [官网](https://github.com/BrokkAi/muse-acp/releases/latest) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/BrokkAi/muse-acp) · [官网](https://github.com/BrokkAi/muse-acp/releases/latest) · 组织维护
 
 **让 Zed 与 JetBrains 等 ACP 客户端使用 Muse Code 订阅的 Rust 适配器**
 

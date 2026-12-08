@@ -1,6 +1,6 @@
 # Yhoanes/deepseek-android
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yhoanes/deepseek-android) · [官网](https://yhoanes.github.io/deepseek-android/) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Yhoanes/deepseek-android) · [官网](https://yhoanes.github.io/deepseek-android/) · 个人维护
 
 **在 Android 手机本地运行 DeepSeek 自主编程 IDE 的原生 ARM64 APK**
 

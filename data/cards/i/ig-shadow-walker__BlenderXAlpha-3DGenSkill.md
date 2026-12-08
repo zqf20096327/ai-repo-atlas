@@ -1,6 +1,6 @@
 # ig-shadow-walker/BlenderXAlpha-3DGenSkill
 
-⭐ 32 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill) · 个人维护
 
 **让 AI 编码 agent 在 Blender 中按英文描述生成并布置 3D 场景**
 

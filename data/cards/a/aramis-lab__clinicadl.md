@@ -1,6 +1,6 @@
 # aramis-lab/clinicadl
 
-⭐ 192 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aramis-lab/clinicadl) · [官网](https://clinicadl.readthedocs.io/en/stable/) · 组织维护
+⭐ 192 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aramis-lab/clinicadl) · [官网](https://clinicadl.readthedocs.io/en/stable/) · 组织维护
 
 **神经影像研究的可复现深度学习 Python 库**
 

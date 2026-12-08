@@ -1,6 +1,6 @@
 # paulfxyz/cheap-inference
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulfxyz/cheap-inference) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulfxyz/cheap-inference) · 个人维护
 
 **40 个零依赖 Python 工具与 18 章指南：削减 LLM token 成本**
 

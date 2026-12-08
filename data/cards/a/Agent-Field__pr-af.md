@@ -1,6 +1,6 @@
 # Agent-Field/pr-af
 
-⭐ 675 · Go · 推送 2026-11-23 · [GitHub](https://github.com/Agent-Field/pr-af) · [官网](https://www.agentfield.ai) · 组织维护
+⭐ 675 · Go · 推送 2026-12-07 · [GitHub](https://github.com/Agent-Field/pr-af) · [官网](https://www.agentfield.ai) · 组织维护
 
 **基于 AgentField 的开源 PR 代码审查 Agent，供 CI/CD 深度审查**
 

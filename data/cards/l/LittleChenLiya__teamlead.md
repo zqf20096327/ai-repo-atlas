@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 68 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **给 coding agent 配团队领班：一句目标拆并行任务线，汇总成报告**
 

@@ -1,6 +1,6 @@
 # THUSI-Lab/Awesome-LFMs-Play-Games
 
-⭐ 62 · Python · 推送 2026-11-30 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
+⭐ 63 · Python · 推送 2026-11-30 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
 
 **游戏领域基础模型综述：研究者的论文资源清单**
 

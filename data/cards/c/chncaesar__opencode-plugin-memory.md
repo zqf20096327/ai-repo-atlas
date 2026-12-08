@@ -1,6 +1,6 @@
 # chncaesar/opencode-plugin-memory
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
 
 **OpenCode 插件：LLM 提议项目记忆，人工合 PR 才生效**
 

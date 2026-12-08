@@ -1,6 +1,6 @@
 # SAOS-3624/dsh-see-now
 
-⭐ 839 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/SAOS-3624/dsh-see-now) · 个人维护 · 中文 README
+⭐ 845 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAOS-3624/dsh-see-now) · 个人维护 · 中文 README
 
 **DSH 插件：按变化量筛选屏幕帧，低成本让 AI 看见屏幕**
 

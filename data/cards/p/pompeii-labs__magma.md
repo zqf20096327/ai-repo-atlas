@@ -1,6 +1,6 @@
 # pompeii-labs/magma
 
-⭐ 98 · TypeScript · 推送 2026-08-03 · [GitHub](https://github.com/pompeii-labs/magma) · [官网](https://magmadeploy.com) · 组织维护
+⭐ 99 · TypeScript · 推送 2026-08-03 · [GitHub](https://github.com/pompeii-labs/magma) · [官网](https://magmadeploy.com) · 组织维护
 
 **TypeScript AI agent 框架：用类与装饰器构建可部署的对话代理**
 

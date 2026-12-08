@@ -1,6 +1,6 @@
 # Nanako0129/sepia
 
-⭐ 4,045 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Nanako0129/sepia) · 个人维护 · 中文 README
+⭐ 4,058 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nanako0129/sepia) · 个人维护 · 中文 README
 
 **给 Agent 加载的去 AI 味写作技能包，修复叙事架构与文体规则**
 

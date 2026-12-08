@@ -1,6 +1,6 @@
 # awelist/awesome-ai-edge-computing
 
-⭐ 35 · Python · 推送 2026-12-04 · [GitHub](https://github.com/awelist/awesome-ai-edge-computing) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 35 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-ai-edge-computing) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **面向边缘设备运行 AI 模型的资源清单**
 

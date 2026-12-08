@@ -1,6 +1,6 @@
 # megaartaiking-cmd/super-video-generation-prompt
 
-⭐ 3 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/megaartaiking-cmd/super-video-generation-prompt) · 个人维护
+⭐ 4 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/megaartaiking-cmd/super-video-generation-prompt) · 个人维护
 
 **面向视频生成 AI 用户的母提示词与工作流模板集**
 

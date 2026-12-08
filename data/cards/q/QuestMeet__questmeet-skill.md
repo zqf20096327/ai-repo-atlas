@@ -1,6 +1,6 @@
 # QuestMeet/questmeet-skill
 
-⭐ 106 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
 **让 AI agent 在 QuestMeet 机会网络上搜索并联系人才的技能包**
 

@@ -1,6 +1,6 @@
 # cxknotjj/chinese-novel-atlas
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cxknotjj/chinese-novel-atlas) · [官网](https://deerfect.me/chinese-novel-atlas/demo/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cxknotjj/chinese-novel-atlas) · [官网](https://deerfect.me/chinese-novel-atlas/demo/) · 个人维护 · 中文 README
 
 **把长篇网文拆成可按阅读进度截断、不剧透的小说设定地图集**
 

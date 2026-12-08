@@ -1,6 +1,6 @@
 # zrnge/defold-mcp
 
-⭐ 12 · TypeScript · 推送 2026-08-16 · [GitHub](https://github.com/zrnge/defold-mcp) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-08-16 · [GitHub](https://github.com/zrnge/defold-mcp) · 个人维护
 
 **让 AI 编码代理检查、编辑、构建和调试本地 Defold 游戏项目的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # aditya-ramabadran/drivingbench_harness_code
 
-⭐ 65 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [官网](https://drivingbench.com) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [官网](https://drivingbench.com) · 个人维护
 
 **让 AI 模型通过 MCP 工具在封闭场地低速驾驶真实汽车的测试装置**
 

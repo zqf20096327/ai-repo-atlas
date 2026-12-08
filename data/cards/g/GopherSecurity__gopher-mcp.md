@@ -1,6 +1,6 @@
 # GopherSecurity/gopher-mcp
 
-⭐ 158 · C++ · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/GopherSecurity/gopher-mcp) · [官网](https://gopher.security) · 组织维护
+⭐ 158 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/GopherSecurity/gopher-mcp) · [官网](https://gopher.security) · 组织维护
 
 **面向 C++ 开发者的 MCP SDK：构建 MCP 服务器与客户端**
 

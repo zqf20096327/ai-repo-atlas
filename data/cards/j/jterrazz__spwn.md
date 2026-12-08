@@ -1,6 +1,6 @@
 # jterrazz/spwn
 
-⭐ 15 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
 
 **以代码方式编排 AI agent 的工具：声明式环境构建与运行**
 

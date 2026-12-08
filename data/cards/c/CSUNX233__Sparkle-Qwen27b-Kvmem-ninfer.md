@@ -1,6 +1,6 @@
 # CSUNX233/Sparkle-Qwen27b-Kvmem-ninfer
 
-⭐ 117 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/CSUNX233/Sparkle-Qwen27b-Kvmem-ninfer) · 个人维护 · 中文 README
+⭐ 115 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/CSUNX233/Sparkle-Qwen27b-Kvmem-ninfer) · 个人维护 · 中文 README
 
 **在 12GB 笔记本 GPU 上运行 27B 本地 Agent 的完整部署栈**
 

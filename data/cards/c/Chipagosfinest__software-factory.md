@@ -1,6 +1,6 @@
 # Chipagosfinest/software-factory
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Chipagosfinest/software-factory) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Chipagosfinest/software-factory) · 个人维护
 
 **面向工程团队的 agent 原生软件交付研究语料库**
 

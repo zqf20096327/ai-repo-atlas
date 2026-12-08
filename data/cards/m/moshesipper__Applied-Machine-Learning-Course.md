@@ -1,6 +1,6 @@
 # moshesipper/Applied-Machine-Learning-Course
 
-⭐ 58 · Python · 推送 2026-12-02 · [GitHub](https://github.com/moshesipper/Applied-Machine-Learning-Course) · 个人维护
+⭐ 58 · Python · 推送 2026-12-07 · [GitHub](https://github.com/moshesipper/Applied-Machine-Learning-Course) · 个人维护
 
 **面向学习者的应用机器学习课程大纲与资源清单**
 

@@ -1,6 +1,6 @@
 # xai-org/plugin-marketplace
 
-⭐ 408 · Python · 推送 2026-12-06 · [GitHub](https://github.com/xai-org/plugin-marketplace) · 组织维护
+⭐ 410 · Python · 推送 2026-12-07 · [GitHub](https://github.com/xai-org/plugin-marketplace) · 组织维护
 
 **Grok Build 官方插件市场目录：插件索引与分发仓库**
 

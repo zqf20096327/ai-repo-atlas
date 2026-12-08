@@ -1,6 +1,6 @@
 # 4paradigm/OpenMLDB
 
-⭐ 1,718 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/4paradigm/OpenMLDB) · [官网](https://openmldb.ai) · 组织维护 · 中文 README
+⭐ 1,719 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/4paradigm/OpenMLDB) · [官网](https://openmldb.ai) · 组织维护 · 中文 README
 
 **面向 ML 团队的开源特征计算数据库，统一训练与推理特征**
 

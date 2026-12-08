@@ -1,6 +1,6 @@
 # TGSAI/mdio-python
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TGSAI/mdio-python) · [官网](https://mdio.dev/) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TGSAI/mdio-python) · [官网](https://mdio.dev/) · 组织维护
 
 **面向多维能源数据的云原生分块存储引擎（Python 库）**
 

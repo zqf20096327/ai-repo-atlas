@@ -1,6 +1,6 @@
 # onlyflowstech/servicenow-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/onlyflowstech/servicenow-mcp) · [官网](https://onlyflows.tech) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/onlyflowstech/servicenow-mcp) · [官网](https://onlyflows.tech) · 组织维护
 
 **面向 ServiceNow 的 MCP 服务器：19 个工具覆盖 CRUD、CMDB 与 ATF**
 

@@ -1,6 +1,6 @@
 # n2cholas/awesome-jax
 
-⭐ 2,184 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/n2cholas/awesome-jax) · 个人维护
+⭐ 2,185 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/n2cholas/awesome-jax) · 个人维护
 
 **JAX 生态的库、模型与项目资源策展清单**
 

@@ -1,6 +1,6 @@
 # nuxt-ui-templates/chat
 
-⭐ 383 · Vue · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nuxt-ui-templates/chat) · [官网](https://chat-template.nuxt.dev) · 组织维护
+⭐ 383 · Vue · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nuxt-ui-templates/chat) · [官网](https://chat-template.nuxt.dev) · 组织维护
 
 **基于 Nuxt UI 与 AI SDK 的 AI 聊天机器人应用模板**
 

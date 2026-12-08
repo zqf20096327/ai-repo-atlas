@@ -1,6 +1,6 @@
 # Miguelgbastos/Kommo-MCP
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Miguelgbastos/Kommo-MCP) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Miguelgbastos/Kommo-MCP) · 个人维护
 
 **将 Cursor、Claude 等 MCP 客户端接入 Kommo CRM 的服务器**
 

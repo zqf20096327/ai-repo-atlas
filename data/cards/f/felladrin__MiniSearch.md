@@ -1,6 +1,6 @@
 # felladrin/MiniSearch
 
-⭐ 613 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/felladrin/MiniSearch) · [官网](https://felladrin-minisearch.hf.space) · 个人维护
+⭐ 613 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/felladrin/MiniSearch) · [官网](https://felladrin-minisearch.hf.space) · 个人维护
 
 **浏览器内运行的私有 AI 搜索引擎，自托管单容器部署**
 

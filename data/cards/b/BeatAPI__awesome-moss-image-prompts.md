@@ -1,6 +1,6 @@
 # BeatAPI/awesome-moss-image-prompts
 
-⭐ 7 · Python · 推送 2026-10-22 · [GitHub](https://github.com/BeatAPI/awesome-moss-image-prompts) · [官网](https://beatapi.io/moss-image-prompts) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **MOSS-Image 提示词示例库：500 条附图与生成参数的案例集**
 

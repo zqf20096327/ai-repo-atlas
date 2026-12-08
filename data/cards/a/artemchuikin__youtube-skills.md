@@ -1,6 +1,6 @@
 # artemchuikin/youtube-skills
 
-⭐ 139 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/artemchuikin/youtube-skills) · [官网](https://transcriptout.com/) · 个人维护
+⭐ 140 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/artemchuikin/youtube-skills) · [官网](https://transcriptout.com/) · 个人维护
 
 **为编码/聊天 agent 提供 YouTube 字幕获取与搜索能力的技能包**
 

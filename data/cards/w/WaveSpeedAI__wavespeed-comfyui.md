@@ -1,6 +1,6 @@
 # WaveSpeedAI/wavespeed-comfyui
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/WaveSpeedAI/wavespeed-comfyui) · [官网](https://wavespeed.ai) · 组织维护
+⭐ 66 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/WaveSpeedAI/wavespeed-comfyui) · [官网](https://wavespeed.ai) · 组织维护
 
 **ComfyUI 插件：在工作流中调用 WaveSpeed 托管的图像视频模型**
 

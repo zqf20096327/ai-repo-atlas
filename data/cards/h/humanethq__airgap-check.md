@@ -1,6 +1,6 @@
 # humanethq/airgap-check
 
-⭐ 22 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/humanethq/airgap-check) · 组织维护
+⭐ 21 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/humanethq/airgap-check) · 组织维护
 
 **审计 AI 应用离线场景下崩溃与静默外联的 Go CLI 工具**
 

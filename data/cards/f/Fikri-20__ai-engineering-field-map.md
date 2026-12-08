@@ -1,6 +1,6 @@
 # Fikri-20/ai-engineering-field-map
 
-⭐ 3 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Fikri-20/ai-engineering-field-map) · [官网](https://fikri-20.github.io/ai-engineering-field-map/) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Fikri-20/ai-engineering-field-map) · [官网](https://fikri-20.github.io/ai-engineering-field-map/) · 个人维护
 
 **面向 AI 工程师与独立创始人的交互式 AI 工程领域地图集**
 

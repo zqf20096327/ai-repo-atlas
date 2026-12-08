@@ -1,10 +1,10 @@
 # xianshang33/llm-paper-daily
 
-⭐ 1,345 · Python · 推送 2026-12-05 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
+⭐ 1,346 · Python · 推送 2026-12-07 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
 
-**面向 LLM/Agent 研究者的每日 arXiv 论文精选订阅仓库**
+**每日更新的 LLM/Agent 论文精选与分类订阅仓库**
 
-每日更新的 LLM 与 Agent 相关论文聚合仓库：每条条目附 arXiv 链接、相关 GitHub 仓库与中文总结，按月份日期组织成表格。订阅方式无需本地运行抓取脚本，用户可将一段提示词发给本地 Agent（OpenClaw、Codex 或 Claude Code），由 Agent 读取仓库的 paper-subscribe skill 与公开 feed-papers.json 完成本地配置、digest 预览与定时推送设置；该流程不在用户机器上运行论文抓取或总结生产流程。
+该仓库每天汇总最新的 LLM 与 Agent 相关 arXiv 论文，按日期列表组织，每条附 arXiv 链接、相关 GitHub 仓库与中文总结。用户无需手动配置脚本，可将一段固定提示词发送给本地 Agent（OpenClaw、Codex 或 Claude Code），由其依据仓库根目录 SUBSCRIBE.md 创建本地配置、预览 digest 并安装定时任务；本地订阅仅读取公开的 feed-papers.json，不运行抓取与总结流程。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 每日更新 LLM、Agent 论文，附 arXiv 地址、GitHub 仓库与中文总结
-- 通过 paper-subscribe skill 配合本地 Agent 完成订阅配置
-- 订阅只读取公开 feed-papers.json，本地不运行抓取/总结流程
+- 每日更新 LLM、Agent 论文，附 arXiv 地址、GitHub 仓库与总结
+- 提供 paper-subscribe skill 供本地 Agent 完成订阅配置
+- 订阅端仅读取公开 feed-papers.json，不在本地运行抓取流程
 
 ## 适用场景
 
-- 每天跟踪 LLM 与 Agent 方向的最新 arXiv 论文
-- 用本地 Agent 配置定时论文摘要推送
-- 查找论文对应的开源实现仓库
+- 每天跟踪最新 LLM/Agent 研究进展
+- 让本地 Agent 定时推送论文 digest
+- 为研究选题查找相关论文与开源实现
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `29ee8f8c24e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ad7ad22b25fa` · [字段定义](../../DATASET.md)*

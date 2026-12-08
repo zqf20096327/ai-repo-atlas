@@ -1,6 +1,6 @@
 # prp/oscar
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/prp/oscar) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/prp/oscar) · 组织维护
 
 **让 Apple Silicon Mac 以弹性内存运行超内存大型 MoE 模型**
 

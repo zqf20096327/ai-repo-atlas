@@ -1,6 +1,6 @@
 # sofiakholina/sofiakholina-3D-Texturing
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Texturing) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Texturing) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
 
 **在 ComfyUI 中用照片为自有 3D 模型生成纹理的工作流集**
 

@@ -1,6 +1,6 @@
 # repowise-dev/repowise
 
-⭐ 8,536 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/repowise-dev/repowise) · [官网](https://repowise.dev) · 组织维护 · 中文 README
+⭐ 8,551 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/repowise-dev/repowise) · [官网](https://repowise.dev) · 组织维护 · 中文 README
 
 **本地代码库索引与仪表盘，为开发者及其编码 agent 提供代码情报**
 

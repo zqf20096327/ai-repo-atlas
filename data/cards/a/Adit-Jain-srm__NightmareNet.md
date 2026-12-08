@@ -1,6 +1,6 @@
 # Adit-Jain-srm/NightmareNet
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
 
 **面向研究者的循环式对抗鲁棒性训练平台**
 

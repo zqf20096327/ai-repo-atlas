@@ -1,6 +1,6 @@
 # TranHoaiHung/figma-ui-mcp
 
-⭐ 272 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/TranHoaiHung/figma-ui-mcp) · 个人维护
+⭐ 273 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/TranHoaiHung/figma-ui-mcp) · 个人维护
 
 **让 AI 客户端直接在 Figma 画布绘制 UI 的 MCP 桥**
 

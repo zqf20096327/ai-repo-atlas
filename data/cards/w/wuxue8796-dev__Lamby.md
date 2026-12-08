@@ -1,6 +1,6 @@
 # wuxue8796-dev/Lamby
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/wuxue8796-dev/Lamby) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/wuxue8796-dev/Lamby) · 个人维护 · 中文 README
 
 **面向个人的本地桌宠应用，含专注计时与 AI Agent 完成提醒**
 

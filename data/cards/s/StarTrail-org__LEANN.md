@@ -1,6 +1,6 @@
 # StarTrail-org/LEANN
 
-⭐ 13,854 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护 · 中文 README
+⭐ 13,856 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护 · 中文 README
 
 **笔记本上的省存储向量数据库：本地私有 RAG**
 

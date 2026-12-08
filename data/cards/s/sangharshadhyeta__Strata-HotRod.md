@@ -1,6 +1,6 @@
 # sangharshadhyeta/Strata-HotRod
 
-⭐ 105 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
+⭐ 106 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
 **在 RTX 3060 12GB 低内存 PC 上本地运行 125B Qwen MoE 模型的推理引擎分叉**
 

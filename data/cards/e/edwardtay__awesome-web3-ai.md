@@ -1,6 +1,6 @@
 # edwardtay/awesome-web3-ai
 
-⭐ 10 · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/edwardtay/awesome-web3-ai) · 个人维护
+⭐ 10 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/edwardtay/awesome-web3-ai) · 个人维护
 
 **面向 Web3 开发者的 Web3 x AI 项目精选清单**
 

@@ -1,6 +1,6 @@
 # raintree-technology/docpull
 
-⭐ 30 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
 
 **本地优先的 CLI/MCP 服务器：为 AI 代理生成带引用的版本化上下文**
 

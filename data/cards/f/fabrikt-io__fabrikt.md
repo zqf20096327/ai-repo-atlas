@@ -1,6 +1,6 @@
 # fabrikt-io/fabrikt
 
-⭐ 299 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fabrikt-io/fabrikt) · [官网](https://try.fabrikt.io) · 组织维护
+⭐ 301 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fabrikt-io/fabrikt) · [官网](https://try.fabrikt.io) · 组织维护
 
 **从 OpenAPI 3 规范生成 Kotlin 代码的工具**
 

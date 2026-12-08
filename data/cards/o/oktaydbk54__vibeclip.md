@@ -1,6 +1,6 @@
 # oktaydbk54/vibeclip
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/oktaydbk54/vibeclip) · [官网](https://vibeclip.dev) · 个人维护
+⭐ 74 · Python · AGPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/oktaydbk54/vibeclip) · [官网](https://vibeclip.dev) · 个人维护
 
 **自托管 AI 视频编辑器：长视频切成竖屏短片，聊天改片**
 

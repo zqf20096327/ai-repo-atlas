@@ -1,6 +1,6 @@
 # Wyl-cmd/ai-gateway
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/Wyl-cmd/ai-gateway) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/Wyl-cmd/ai-gateway) · 个人维护 · 中文 README
 
 **本地自用的 LLM 路由网关：统一入口、多账号熔断与提示阶梯**
 

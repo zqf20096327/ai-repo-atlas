@@ -1,6 +1,6 @@
 # loofare/ArchRay
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/loofare/ArchRay) · [官网](https://archray.dev) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/loofare/ArchRay) · [官网](https://archray.dev) · 个人维护 · 中文 README
 
 **给 AI 编码代理生成离线 3D/2D 架构图的开发工具**
 

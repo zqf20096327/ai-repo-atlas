@@ -1,6 +1,6 @@
 # R00T-Kim/awesome-offensive-mcp
 
-⭐ 29 · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/R00T-Kim/awesome-offensive-mcp) · 个人维护
+⭐ 30 · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/R00T-Kim/awesome-offensive-mcp) · 个人维护
 
 **红队/渗透测试用 MCP 服务器策展清单**
 

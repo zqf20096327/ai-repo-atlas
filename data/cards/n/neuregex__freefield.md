@@ -1,6 +1,6 @@
 # neuregex/freefield
 
-⭐ 2,017 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/neuregex/freefield) · [官网](https://youtu.be/N7mv2v3Txeo) · 组织维护
+⭐ 2,043 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/neuregex/freefield) · [官网](https://youtu.be/N7mv2v3Txeo) · 组织维护
 
 **开源复刻 Higgsfield 的 ComfyUI 创作工作室：图像/视频/VFX/音频 120 个应用**
 

@@ -1,6 +1,6 @@
 # huggingface/xet-core
 
-⭐ 645 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/xet-core) · 组织维护
+⭐ 647 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/xet-core) · 组织维护
 
 **Hugging Face Hub 的 Xet 存储客户端，支撑 hf_hub 上传下载**
 

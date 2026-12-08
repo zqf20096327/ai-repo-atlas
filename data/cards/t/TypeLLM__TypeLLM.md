@@ -1,6 +1,6 @@
 # TypeLLM/TypeLLM
 
-⭐ 984 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TypeLLM/TypeLLM) · [官网](https://typellm.ai) · 组织维护
+⭐ 985 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TypeLLM/TypeLLM) · [官网](https://typellm.ai) · 组织维护
 
 **让现有 LLM 输出类型安全结构化结果的生成框架**
 

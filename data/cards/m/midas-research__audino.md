@@ -1,6 +1,6 @@
 # midas-research/audino
 
-⭐ 1,149 · TypeScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/midas-research/audino) · 组织维护
+⭐ 1,150 · TypeScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/midas-research/audino) · 组织维护
 
 **开源音频标注工具：为语音任务制作转写与标签数据**
 

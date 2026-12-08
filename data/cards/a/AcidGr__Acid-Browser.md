@@ -1,6 +1,6 @@
 # AcidGr/Acid-Browser
 
-⭐ 51 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AcidGr/Acid-Browser) · 个人维护 · 中文 README
+⭐ 53 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AcidGr/Acid-Browser) · 个人维护 · 中文 README
 
 **内置 AI Agent 的轻量 Android 浏览器**
 

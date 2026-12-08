@@ -1,6 +1,6 @@
 # FAHTHIZ/oasis
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/FAHTHIZ/oasis) · 个人维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/FAHTHIZ/oasis) · 个人维护
 
 **接任意模型的终端与自托管 Web 编码代理**
 

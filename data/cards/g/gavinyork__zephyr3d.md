@@ -1,6 +1,6 @@
 # gavinyork/zephyr3d
 
-⭐ 144 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gavinyork/zephyr3d) · [官网](https://zephyr3d.org) · 组织维护 · 中文 README
+⭐ 144 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gavinyork/zephyr3d) · [官网](https://zephyr3d.org) · 组织维护 · 中文 README
 
 **给浏览器开发者提供跨 WebGPU/WebGL2 的 TypeScript 3D 渲染引擎**
 

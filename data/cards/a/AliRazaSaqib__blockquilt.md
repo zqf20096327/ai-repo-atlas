@@ -1,6 +1,6 @@
 # AliRazaSaqib/blockquilt
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AliRazaSaqib/blockquilt) · [官网](https://blockquilt.vercel.app) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AliRazaSaqib/blockquilt) · [官网](https://blockquilt.vercel.app) · 个人维护
 
 **React 组件库：将 LLM 输出的 JSON 安全渲染为无障碍 UI**
 

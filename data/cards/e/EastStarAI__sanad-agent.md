@@ -1,6 +1,6 @@
 # EastStarAI/sanad-agent
 
-⭐ 47 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 个人维护 · 中文 README
+⭐ 47 · Dart · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 个人维护 · 中文 README
 
 **本地优先的跨平台 AI agent 客户端，统一管理多台电脑与服务器**
 

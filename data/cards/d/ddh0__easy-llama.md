@@ -1,6 +1,6 @@
 # ddh0/easy-llama
 
-⭐ 106 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ddh0/easy-llama) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ddh0/easy-llama) · 个人维护
 
 **封装 llama.cpp C API 的本地 LLM 推理 Python 库**
 

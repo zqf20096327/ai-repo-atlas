@@ -1,6 +1,6 @@
 # Mattbusel/tokio-prompt-orchestrator
 
-⭐ 62 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
+⭐ 62 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
 
 **Rust 编写的 LLM 代理：拦截重复 prompt、控制重试预算**
 

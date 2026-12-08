@@ -1,6 +1,6 @@
 # AbhaySingh71/AI-Powered-Healthcare-Intelligence-Network
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-06-10 · [GitHub](https://github.com/AbhaySingh71/AI-Powered-Healthcare-Intelligence-Network) · 个人维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-06-10 · [GitHub](https://github.com/AbhaySingh71/AI-Powered-Healthcare-Intelligence-Network) · 个人维护
 
 **面向患者与医生的医疗 AI 平台：疾病预测、用药推荐与问诊机器人**
 

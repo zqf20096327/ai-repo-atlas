@@ -1,10 +1,10 @@
 # 1jehuang/jcode
 
-⭐ 22,354 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
+⭐ 22,384 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
 
-**Rust 编写的多 agent 编程代理运行器：并行跑数十个 agent**
+**面向重负载多智能体开发流程的 Rust 编码代理工具**
 
-以终端 TUI 形式运行的编程 agent 工具，主打在同一仓库内并行运行数十个 agent 会话，附加会话内存开销低。Swarm 机制由服务器管理同仓库多 agent 协作：文件冲突通知、agent 间 DM/广播消息、agent 可自主孵化子 agent 组成主从结构。支持 Claude OAuth 与 OpenAI Codex OAuth 等多种 provider，提供自开发模式让 agent 修改自身源码并热重载，含 token 优化与 KV cache。
+用 Rust 编写的编码代理运行框架，核心机制是在同一仓库内并行运行数十个 agent，由服务端统一管理：当 agent B 已读取的文件被 agent A 修改时，服务端通知 B，支持 diff 核查与消息互通（单发、广播、仓库内广播），冲突由系统自动处理。agent 可通过 swarm 工具自主生成协作团队，将自己转为协调者、生成者为 worker。支持 Claude OAuth 与 OpenAI Codex OAuth，提供 self-dev 模式让 agent 修改自身源码并重载二进制。提供 macOS/Linux shell 脚本与 Windows PowerShell 安装方式，自动选择 x64/ARM64。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 同仓库多 agent Swarm 协作：冲突通知、消息通道、自动管理
-- agent 可通过 swarm tool 自主孵化并行 worker
-- 支持 Claude OAuth 与 OpenAI Codex OAuth 等多 provider
-- 自开发模式：agent 编辑、构建、测试自身源码并重载二进制
+- 同一仓库并行数十个 agent，附加会话内存开销低（README 基准数据约 3.3 MB/会话）
+- 服务端管理的 swarm 协作：文件变更通知、agent 间消息与冲突处理
+- 支持 Claude OAuth 与 OpenAI Codex OAuth 接入
+- self-dev 模式：agent 可编辑、构建、测试自身源码并热重载
 
 ## 适用场景
 
-- 在大型代码库并行开多个 agent 会话分头改代码
-- 让多个 agent 协作处理同一仓库且自动解决编辑冲突
-- 长时间多会话工作流下控制内存占用
+- 在同一代码仓库中并行运行多个编码 agent 处理任务
+- 让多个 agent 自动协调避免彼此的编辑冲突
+- 在低内存机器上运行大量 agent 会话
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L7:  High-performance coding agents.
-> L83: Spawn two or more agents in the same repo, and they will automatically be managed by the server to allow native col
-> L89: Supports a wide range of providers, including Claude OAuth and OpenAI Codex OAuth.
+> L92: Spawn two or more agents in the same repo, and they will automatically be managed by the server to allow native col
+> L98: Supports a wide range of providers, including Claude OAuth and OpenAI Codex OAuth.
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2cb8ccae1f97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0fbeddeeec18` · [字段定义](../../DATASET.md)*

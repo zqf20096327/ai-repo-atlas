@@ -1,6 +1,6 @@
 # bagusardin25/TeamDynamics
 
-⭐ 11 · TypeScript · 推送 2026-07-21 · [GitHub](https://github.com/bagusardin25/TeamDynamics) · [官网](https://teamdynamics.vercel.app) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-07-21 · [GitHub](https://github.com/bagusardin25/TeamDynamics) · [官网](https://teamdynamics.vercel.app) · 个人维护
 
 **多智能体模拟平台：预演团队危机与决策后果**
 

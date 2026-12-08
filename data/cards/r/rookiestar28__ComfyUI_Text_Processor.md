@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI_Text_Processor
 
-⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rookiestar28/ComfyUI_Text_Processor) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rookiestar28/ComfyUI_Text_Processor) · 个人维护
 
 **ComfyUI 文本处理节点包：20 个节点用于提示词与工作流自动化**
 

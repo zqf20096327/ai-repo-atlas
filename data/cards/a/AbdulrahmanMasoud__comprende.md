@@ -1,6 +1,6 @@
 # AbdulrahmanMasoud/comprende
 
-⭐ 66 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AbdulrahmanMasoud/comprende) · [官网](https://abdulrahmanmasoud.github.io/comprende/) · 个人维护
+⭐ 66 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AbdulrahmanMasoud/comprende) · [官网](https://abdulrahmanmasoud.github.io/comprende/) · 个人维护
 
 **让 AI 生成代码附带讲解并在合并前检验开发者理解度的插件**
 

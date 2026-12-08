@@ -1,6 +1,6 @@
 # binggandata/flowclone
 
-⭐ 11 · Kotlin · MIT · 推送 2026-11-20 · [GitHub](https://github.com/binggandata/flowclone) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · MIT · 推送 2026-11-20 · [GitHub](https://github.com/binggandata/flowclone) · 个人维护 · 中文 README
 
 **净室复刻 Google Flow 的安卓视频生成 App 教学项目**
 

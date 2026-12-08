@@ -1,6 +1,6 @@
 # matheusml/zsh-ai
 
-⭐ 233 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/matheusml/zsh-ai) · 个人维护
+⭐ 235 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/matheusml/zsh-ai) · 个人维护
 
 **zsh 插件：自然语言即时生成 shell 命令**
 

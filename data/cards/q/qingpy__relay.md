@@ -1,6 +1,6 @@
 # qingpy/relay
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/qingpy/relay) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/qingpy/relay) · 个人维护 · 中文 README
 
 **浏览器中运行的个人 LLM 聊天界面，自托管、数据单文件**
 

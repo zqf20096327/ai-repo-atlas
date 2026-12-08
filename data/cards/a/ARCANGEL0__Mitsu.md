@@ -1,6 +1,6 @@
 # ARCANGEL0/Mitsu
 
-⭐ 547 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
+⭐ 547 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
 
 **面向授权渗透测试的 agentic 框架客户端，AI 驱动侦察到后渗透**
 

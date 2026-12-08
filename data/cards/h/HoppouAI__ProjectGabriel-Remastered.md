@@ -1,6 +1,6 @@
 # HoppouAI/ProjectGabriel-Remastered
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/HoppouAI/ProjectGabriel-Remastered) · [官网](https://hoppou.ai) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HoppouAI/ProjectGabriel-Remastered) · [官网](https://hoppou.ai) · 组织维护
 
 **VRChat 实时 AI 伴侣：Gemini Live 语音对话、视觉与 OSC 控制**
 

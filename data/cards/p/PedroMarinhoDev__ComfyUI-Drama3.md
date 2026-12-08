@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-Drama3
 
-⭐ 210 · Python · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-Drama3) · [官网](https://pedromarinhodev.github.io/ComfyUI-Drama3/) · 个人维护
+⭐ 211 · Python · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-Drama3) · [官网](https://pedromarinhodev.github.io/ComfyUI-Drama3/) · 个人维护
 
 **在 ComfyUI 内本地运行 Fish Audio Drama 3 语音合成的节点包**
 

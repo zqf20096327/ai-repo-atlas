@@ -1,6 +1,6 @@
 # JKZeng-cell/moki-library-for-dsh
 
-⭐ 35 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/JKZeng-cell/moki-library-for-dsh) · [官网](https://github.com/JKZeng-cell/moki-library-for-dsh#readme) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/JKZeng-cell/moki-library-for-dsh) · [官网](https://github.com/JKZeng-cell/moki-library-for-dsh#readme) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 的本地文件库插件：文件管理与 AI 选区协同编辑**
 

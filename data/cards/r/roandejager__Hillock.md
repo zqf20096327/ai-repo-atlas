@@ -1,6 +1,6 @@
 # roandejager/Hillock
 
-⭐ 326 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/roandejager/Hillock) · 个人维护
+⭐ 325 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/roandejager/Hillock) · 个人维护
 
 **本地运行的神经符号记忆引擎，为离线 LLM 提供事实门控**
 

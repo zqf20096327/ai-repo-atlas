@@ -1,6 +1,6 @@
 # ancientcomputing/locallm
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ancientcomputing/locallm) · [官网](https://thisbrain.ai/locallm) · 组织维护
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ancientcomputing/locallm) · [官网](https://thisbrain.ai/locallm) · 组织维护
 
 **给 Mac 应用加本地 AI 聊天与工具调用的 Swift SDK**
 

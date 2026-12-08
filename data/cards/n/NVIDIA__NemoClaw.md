@@ -1,10 +1,10 @@
 # NVIDIA/NemoClaw
 
-⭐ 23,163 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
+⭐ 23,165 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
 
-**在 NVIDIA OpenShell 沙箱中更安全运行 AI agent 的参考栈**
+**在 OpenShell 沙箱中安全配置与部署 AI agent 的工具**
 
-NVIDIA 开源的参考技术栈，用于在 OpenShell 沙箱内运行受支持的 AI agent（OpenClaw、Hermes、LangChain Deep Agents Code）。通过 NemoClaw CLI 与 agent 专属别名提供引导式上手、托管推理、网络策略、托管集成、基于 OpenShell 的状态持久化和生命周期操作。新版 Agent Configs 为推荐配置方式，旧体验仍可用并提供迁移指南。当前优先方向包括安装可靠性、沙箱加固、凭据处理与网络策略默认值。
+NemoClaw Agent Configs 通过一份 YAML 声明式配置沙箱化 AI agent：选择 agent（OpenClaw/Hermes）、模型、工具与网络访问策略，经 nemoclaw plan 预览变更后 nemoclaw apply 应用部署。支持将 agent 沙箱作为 pod 运行在 Kubernetes/OpenShift，托管文件持久化到挂载存储，并提供 CLI 与 Rust SDK。支持托管 vLLM、Ollama、llama.cpp 推理服务或托管端点。Windows ARM64 无原生包，需从 WSL2 源码构建。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ NVIDIA 开源的参考技术栈，用于在 OpenShell 沙箱内运行受支持�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,25 +26,26 @@ NVIDIA 开源的参考技术栈，用于在 OpenShell 沙箱内运行受支持�
 
 ## 能力要点
 
-- 支持 OpenClaw（默认）、Hermes、LangChain Deep Agents Code 三类 agent
-- 提供托管推理、网络策略与出口控制等安全层
-- 基于 OpenShell 的沙箱状态持久化与生命周期操作
-- 终端交互式安装器支持 DGX/WSL 平台预设
+- YAML desired-state 工作流：plan 预览、apply 应用部署变更
+- 在 NVIDIA OpenShell 沙箱中运行 OpenClaw 或 Hermes agent
+- 支持托管 vLLM/Ollama/llama.cpp 推理或托管端点
+- 可将 agent 沙箱部署为 Kubernetes/OpenShift pod
 
 ## 适用场景
 
-- 在沙箱中运行 OpenClaw 等 agent 并限制网络出口
-- 为 agent 统一配置推理提供方与模型
-- 按安全最佳实践加固 agent 沙箱环境
+- 为 agent 沙箱声明网络策略并集中路由 API 凭据
+- 在自有 K8s 集群上以 pod 形式部署多个隔离 agent
+- 编辑同一 YAML 修改端口等设置后原地更新运行中的沙箱
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 运行与安全
+ · 领域:LLM 基础设施/agent 运行管理
 
 ## 证据(README 行号)
 
-> L12: NVIDIA NemoClaw is an open source reference stack for running supported AI agents more safely inside NVIDIA OpenShe
-> L13: It provides guided onboarding, managed inference, network policy, managed integrations, OpenShell-backed state pers
+> L9: Configure and deploy sandboxed AI agents from a YAML file.
+> L33: |Run sandboxed agents|Deploy OpenClaw or Hermes in an NVIDIA OpenShell sandbox and connect through its native inter
+> L34: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `051b3097ec00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2fc8e12dd904` · [字段定义](../../DATASET.md)*

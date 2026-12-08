@@ -1,6 +1,6 @@
 # FuJacob/cotabby
 
-⭐ 1,145 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/FuJacob/cotabby) · [官网](https://cotabby.app) · 组织维护
+⭐ 1,148 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/FuJacob/cotabby) · [官网](https://cotabby.app) · 组织维护
 
 **macOS 全系统任意输入框的本地 AI 自动补全工具**
 

@@ -1,6 +1,6 @@
 # HAL-42/AlchemyCat
 
-⭐ 106 · Python · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/HAL-42/AlchemyCat) · [官网](https://github.com/HAL-42/AlchemyCat) · 个人维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/HAL-42/AlchemyCat) · [官网](https://github.com/HAL-42/AlchemyCat) · 个人维护 · 中文 README
 
 **面向机器学习研究的 Python 配置系统与自动调参工具**
 

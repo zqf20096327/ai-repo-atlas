@@ -1,6 +1,6 @@
 # Blue-B/pisesh
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护
 
 **为 pi coding-agent 会话提供书签、搜索与恢复的终端 TUI**
 

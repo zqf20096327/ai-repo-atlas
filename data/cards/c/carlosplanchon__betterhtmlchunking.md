@@ -1,6 +1,6 @@
 # carlosplanchon/betterhtmlchunking
 
-⭐ 57 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
 
 **面向 LLM 处理的 HTML DOM 结构化分块 Python 库**
 

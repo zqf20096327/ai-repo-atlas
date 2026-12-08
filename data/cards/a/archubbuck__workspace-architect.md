@@ -1,6 +1,6 @@
 # archubbuck/workspace-architect
 
-⭐ 19 · Python · ISC · 推送 2026-12-04 · [GitHub](https://github.com/archubbuck/workspace-architect) · 个人维护
+⭐ 19 · Python · ISC · 推送 2026-12-07 · [GitHub](https://github.com/archubbuck/workspace-architect) · 个人维护
 
 **为 GitHub Copilot 等 AI 助手分发 400+ 专业 agent/指令/提示词的 CLI**
 

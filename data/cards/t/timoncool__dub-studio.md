@@ -1,6 +1,6 @@
 # timoncool/dub-studio
 
-⭐ 340 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/timoncool/dub-studio) · [官网](https://timoncool.github.io/dub-studio/) · 个人维护
+⭐ 340 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/timoncool/dub-studio) · [官网](https://timoncool.github.io/dub-studio/) · 个人维护
 
 **Windows 离线 AI 视频配音工作台：克隆原声配音并翻译字幕**
 

@@ -1,6 +1,6 @@
 # KhaledSMQ/greplm
 
-⭐ 14 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/KhaledSMQ/greplm) · [官网](https://greplm.com) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/KhaledSMQ/greplm) · [官网](https://greplm.com) · 个人维护
 
 **给 LLM 编码 agent 的本地代码索引与检索工具，省 token**
 

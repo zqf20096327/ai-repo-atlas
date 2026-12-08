@@ -1,6 +1,6 @@
 # NooBlock/astrbot-rag-kb
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/NooBlock/astrbot-rag-kb) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/NooBlock/astrbot-rag-kb) · 个人维护 · 中文 README
 
 **中文互联网梗/黑话 RAG 语料库（4544 chunk）附 AstrBot 导入工具**
 

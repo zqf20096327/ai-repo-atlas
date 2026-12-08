@@ -1,6 +1,6 @@
 # anshul-dying/books
 
-⭐ 4 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/anshul-dying/books) · [官网](https://anshul-dying.github.io/books/) · 个人维护
+⭐ 5 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/anshul-dying/books) · [官网](https://anshul-dying.github.io/books/) · 个人维护
 
 **139 本技术与非虚构书籍的个人整理书库（15 类）**
 

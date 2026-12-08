@@ -1,6 +1,6 @@
 # Phasekruwrath/Dify-Ai-Webui-Portable
 
-⭐ 92 · 推送 2026-12-06 · [GitHub](https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable) · 个人维护
+⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable) · 个人维护
 
 **面向 Windows 用户的 Dify Web UI 便携版打包，含本地配置与热键**
 

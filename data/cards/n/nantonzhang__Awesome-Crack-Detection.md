@@ -1,6 +1,6 @@
 # nantonzhang/Awesome-Crack-Detection
 
-⭐ 99 · 推送 2026-10-29 · [GitHub](https://github.com/nantonzhang/Awesome-Crack-Detection) · [官网](https://arxiv.org/abs/2508.10256) · 组织维护
+⭐ 100 · 推送 2026-10-29 · [GitHub](https://github.com/nantonzhang/Awesome-Crack-Detection) · [官网](https://arxiv.org/abs/2508.10256) · 组织维护
 
 **面向科研人员的深度学习裂缝检测论文综述清单**
 

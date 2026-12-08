@@ -1,6 +1,6 @@
 # Aminiwow/aminiformer
 
-⭐ 6 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Aminiwow/aminiformer) · 个人维护
+⭐ 7 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Aminiwow/aminiformer) · 个人维护
 
 **皇室战争实时卡牌对战 Transformer 策略网络与训练代码公开版**
 

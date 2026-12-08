@@ -1,6 +1,6 @@
 # NVIDIA/garak
 
-⭐ 10,332 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/garak) · [官网](https://discord.gg/uVch4puUCs) · 组织维护
+⭐ 10,349 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/garak) · [官网](https://discord.gg/uVch4puUCs) · 组织维护
 
 **面向 LLM 应用的漏洞扫描与红队测试 CLI 工具**
 

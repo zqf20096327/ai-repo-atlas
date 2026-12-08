@@ -1,6 +1,6 @@
 # isheng-eqi/dsh-hermes-memory
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/isheng-eqi/dsh-hermes-memory) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/isheng-eqi/dsh-hermes-memory) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的双库持久记忆插件，附网页管理面板**
 

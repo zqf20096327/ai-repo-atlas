@@ -1,6 +1,6 @@
 # mvanhorn/last30days-skill
 
-⭐ 81,416 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 81,989 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
 **AI agent 社交搜索技能：聚合 20+ 社交平台近 30 天讨论并生成简报**
 

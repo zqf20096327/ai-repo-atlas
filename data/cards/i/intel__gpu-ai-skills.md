@@ -1,6 +1,6 @@
 # intel/gpu-ai-skills
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
 
 **在 Intel GPU 上运行/基准/剖析 HF 模型的 Agent 技能集**
 

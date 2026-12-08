@@ -1,6 +1,6 @@
 # toki-plus/ai-highlight-clip
 
-⭐ 108 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 组织维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 组织维护 · 中文 README
 
 **AI 辅助长视频高光剪辑工具：转写评分定位候选片段**
 

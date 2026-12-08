@@ -1,6 +1,6 @@
 # Acacian/aegis
 
-⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Acacian/aegis) · [官网](https://acacian.github.io/aegis/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Acacian/aegis) · [官网](https://acacian.github.io/aegis/) · 组织维护
 
 **AI agent 治理层：一行代码为 12 个框架注入防护栏与审计**
 

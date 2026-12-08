@@ -1,6 +1,6 @@
 # gsVAM/SuperEGM
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/gsVAM/SuperEGM) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/gsVAM/SuperEGM) · 组织维护
 
 **把 Claude Code 变成 AI 工程团队的插件：从创意到可合并 PR**
 

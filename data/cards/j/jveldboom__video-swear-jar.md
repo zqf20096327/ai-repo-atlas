@@ -1,6 +1,6 @@
 # jveldboom/video-swear-jar
 
-⭐ 20 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/jveldboom/video-swear-jar) · 个人维护
+⭐ 20 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/jveldboom/video-swear-jar) · 个人维护
 
 **本地 Docker 工具：转录视频音频并剪除脏话片段**
 

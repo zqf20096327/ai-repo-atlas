@@ -1,6 +1,6 @@
 # epam/ai-dial-adapter-bedrock
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/epam/ai-dial-adapter-bedrock) · [官网](https://dialx.ai) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/epam/ai-dial-adapter-bedrock) · [官网](https://dialx.ai) · 组织维护
 
 **将 AWS Bedrock 模型接入 AI DIAL 平台的 LLM 适配器**
 

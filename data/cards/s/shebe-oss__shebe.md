@@ -1,6 +1,6 @@
 # shebe-oss/shebe
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/shebe-oss/shebe) · [官网](https://gitlab.com/rhobimd-oss/shebe) · 组织维护
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/shebe-oss/shebe) · [官网](https://gitlab.com/rhobimd-oss/shebe) · 组织维护
 
 **面向 AI 编码代理的本地 BM25 代码全文搜索工具**
 

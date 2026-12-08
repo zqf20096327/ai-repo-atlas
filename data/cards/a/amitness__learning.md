@@ -1,6 +1,6 @@
 # amitness/learning
 
-⭐ 7,009 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/amitness/learning) · [官网](https://twitter.com/amitness) · 个人维护
+⭐ 7,008 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/amitness/learning) · [官网](https://twitter.com/amitness) · 个人维护
 
 **个人学习日志：按类别记录 AI/软件工程学习资源与进度**
 

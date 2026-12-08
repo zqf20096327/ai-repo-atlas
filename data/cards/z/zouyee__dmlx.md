@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 62 · Zig · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 63 · Zig · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
 **面向 Apple Silicon 的 Zig 本地 LLM 推理运行时与服务端**
 

@@ -1,6 +1,6 @@
 # Bitterbot-AI/bitterbot-desktop
 
-⭐ 2,480 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Bitterbot-AI/bitterbot-desktop) · [官网](https://bitterbot.ai) · 组织维护
+⭐ 2,481 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Bitterbot-AI/bitterbot-desktop) · [官网](https://bitterbot.ai) · 组织维护
 
 **本地优先的个人 AI agent：持久记忆、Dream Engine 与可验证技能学习**
 

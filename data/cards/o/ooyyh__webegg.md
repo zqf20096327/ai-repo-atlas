@@ -1,6 +1,6 @@
 # ooyyh/webegg
 
-⭐ 5 · Go · 推送 2026-11-18 · [GitHub](https://github.com/ooyyh/webegg) · [官网](https://github.com/ooyyh/webegg/releases/latest) · 个人维护 · 中文 README
+⭐ 6 · Go · 推送 2026-11-18 · [GitHub](https://github.com/ooyyh/webegg) · [官网](https://github.com/ooyyh/webegg/releases/latest) · 个人维护 · 中文 README
 
 **本地 AI 控制面：驱动 Gemini 网页端执行 26 项真实编程工具**
 

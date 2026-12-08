@@ -1,6 +1,6 @@
 # MeetKai/functionary
 
-⭐ 1,592 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MeetKai/functionary) · 组织维护
+⭐ 1,593 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MeetKai/functionary) · 组织维护
 
 **支持工具调用的开源对话语言模型（含代码解释器）**
 

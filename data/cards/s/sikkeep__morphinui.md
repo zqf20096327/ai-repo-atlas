@@ -1,6 +1,6 @@
 # sikkeep/morphinui
 
-⭐ 22 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sikkeep/morphinui) · [官网](https://morphin.dev) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sikkeep/morphinui) · [官网](https://morphin.dev) · 个人维护
 
 **面向 AI 产品的 React 组件库：CLI 复制源码进项目**
 

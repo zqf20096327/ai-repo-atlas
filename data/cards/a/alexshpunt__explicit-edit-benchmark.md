@@ -1,6 +1,6 @@
 # alexshpunt/explicit-edit-benchmark
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alexshpunt/explicit-edit-benchmark) · [官网](https://huggingface.co/spaces/alexshpunt/benchmark-explorer) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alexshpunt/explicit-edit-benchmark) · [官网](https://huggingface.co/spaces/alexshpunt/benchmark-explorer) · 个人维护
 
 **评测编码 agent 文件编辑能力的基准：226 个字节级校验任务**
 

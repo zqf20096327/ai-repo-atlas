@@ -1,6 +1,6 @@
 # ShinMegamiBoson/lookatmyquant
 
-⭐ 803 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
+⭐ 813 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
 **面向 Apple Silicon/CUDA/iOS 的 LLM 量化编译器与本地推理运行时**
 

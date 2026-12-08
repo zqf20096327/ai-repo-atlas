@@ -1,6 +1,6 @@
 # Fosowl/3toks
 
-⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Fosowl/3toks) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Fosowl/3toks) · 个人维护
 
 **面向小型本地 LLM 的低 token 消耗 agent 框架**
 

@@ -1,6 +1,6 @@
 # sepandhaghighi/mytext
 
-⭐ 23 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护
 
 **面向 CLI 与 Python 的轻量 LLM 文本改写/润色/语气调整工具**
 

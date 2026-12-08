@@ -1,6 +1,6 @@
 # mrwadams/attackgen
 
-⭐ 1,280 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mrwadams/attackgen) · 个人维护
+⭐ 1,281 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mrwadams/attackgen) · 个人维护
 
 **基于 LLM 与 MITRE ATT&CK 生成定制化事件响应演练场景的工具**
 

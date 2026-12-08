@@ -1,6 +1,6 @@
 # 3-ark/Cognito-AI_Sidekick
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3-ark/Cognito-AI_Sidekick) · [官网](https://chromewebstore.google.com/detail/cognito/pphjdjdoclkedgiaahmiahladgcpohca?authuser=0&hl=en) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/3-ark/Cognito-AI_Sidekick) · [官网](https://chromewebstore.google.com/detail/cognito/pphjdjdoclkedgiaahmiahladgcpohca?authuser=0&hl=en) · 个人维护
 
 **带 RAG 与笔记功能的 Chrome 浏览器 AI 侧边栏助手**
 

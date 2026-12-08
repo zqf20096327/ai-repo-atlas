@@ -1,6 +1,6 @@
 # JustVugg/nanoeuler
 
-⭐ 127 · Cuda · MIT · 推送 2026-06-18 · [GitHub](https://github.com/JustVugg/nanoeuler) · 个人维护
+⭐ 128 · Cuda · MIT · 推送 2026-06-18 · [GitHub](https://github.com/JustVugg/nanoeuler) · 个人维护
 
 **从零手写 C/CUDA 实现的 GPT-2 级 LLM 训练管线**
 

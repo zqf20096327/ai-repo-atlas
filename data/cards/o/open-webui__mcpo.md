@@ -1,6 +1,6 @@
 # open-webui/mcpo
 
-⭐ 4,439 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/open-webui/mcpo) · [官网](https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp) · 组织维护
+⭐ 4,440 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/open-webui/mcpo) · [官网](https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp) · 组织维护
 
 **把 MCP 服务器工具转成 OpenAPI HTTP 接口的代理服务**
 

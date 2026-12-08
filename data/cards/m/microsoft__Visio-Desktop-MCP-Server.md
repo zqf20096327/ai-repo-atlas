@@ -1,6 +1,6 @@
 # microsoft/Visio-Desktop-MCP-Server
 
-⭐ 12 · SCSS · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/Visio-Desktop-MCP-Server) · 组织维护
+⭐ 14 · SCSS · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/Visio-Desktop-MCP-Server) · 组织维护
 
 **让 AI agent 创建和编辑 Visio 图表的 MCP 服务器（预览）**
 

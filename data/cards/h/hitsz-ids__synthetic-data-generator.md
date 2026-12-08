@@ -1,6 +1,6 @@
 # hitsz-ids/synthetic-data-generator
 
-⭐ 2,443 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/hitsz-ids/synthetic-data-generator) · 组织维护 · 中文 README
+⭐ 2,444 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hitsz-ids/synthetic-data-generator) · 组织维护 · 中文 README
 
 **为开发者生成结构化表格合成数据的框架，保护隐私**
 

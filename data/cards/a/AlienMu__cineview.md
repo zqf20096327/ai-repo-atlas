@@ -1,6 +1,6 @@
 # AlienMu/cineview
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/AlienMu/cineview) · [官网](https://cineview.pages.dev) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AlienMu/cineview) · [官网](https://cineview.pages.dev) · 个人维护 · 中文 README
 
 **无依赖的原生 HTML 落地页框架，附 AI 规划技能与设计参考**
 

@@ -1,6 +1,6 @@
 # Saxo0213/line-agent-assistant
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Saxo0213/line-agent-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 Claude/Codex 通过 LINE 接收指令并回复的 Windows 桌面助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

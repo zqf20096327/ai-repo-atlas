@@ -1,6 +1,6 @@
 # seyedehsanhadi/sloptrim
 
-⭐ 442 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/seyedehsanhadi/sloptrim) · 个人维护
+⭐ 444 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/seyedehsanhadi/sloptrim) · 个人维护
 
 **本地检测 AI 写作痕迹的 CLI 与 agent 插件，对保存的散文打分**
 

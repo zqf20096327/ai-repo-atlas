@@ -1,6 +1,6 @@
 # HaoAreYuDong/MachineLearningLM
 
-⭐ 60 · Python · MIT · 推送 2025-12-12 · [GitHub](https://github.com/HaoAreYuDong/MachineLearningLM) · [官网](https://huggingface.co/MachineLearningLM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在表格 ML 任务上扩展 many-shot 上下文学习的 LLM 与评测框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

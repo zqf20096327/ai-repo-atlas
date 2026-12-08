@@ -1,6 +1,6 @@
 # google-deepmind/long-form-factuality
 
-⭐ 699 · Python · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/google-deepmind/long-form-factuality) · [官网](https://arxiv.org/abs/2403.18802) · 组织维护
+⭐ 700 · Python · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/google-deepmind/long-form-factuality) · [官网](https://arxiv.org/abs/2403.18802) · 组织维护
 
 **LLM 长文本事实性基准：LongFact 提示集与 SAFE 评估器**
 

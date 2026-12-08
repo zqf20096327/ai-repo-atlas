@@ -1,6 +1,6 @@
 # lobehub/sd-webui-lobe-theme
 
-⭐ 2,712 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/lobehub/sd-webui-lobe-theme) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · 组织维护 · 中文 README
+⭐ 2,712 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/lobehub/sd-webui-lobe-theme) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · 组织维护 · 中文 README
 
 **给 Stable Diffusion WebUI 用户的现代化界面主题扩展**
 

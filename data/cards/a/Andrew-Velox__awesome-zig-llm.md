@@ -1,6 +1,6 @@
 # Andrew-Velox/awesome-zig-llm
 
-⭐ 21 · 推送 2026-09-25 · [GitHub](https://github.com/Andrew-Velox/awesome-zig-llm) · 个人维护
+⭐ 22 · 推送 2026-09-25 · [GitHub](https://github.com/Andrew-Velox/awesome-zig-llm) · 个人维护
 
 **Zig 语言的 LLM/机器学习生态项目策展清单**
 

@@ -1,6 +1,6 @@
 # automaticdai/rpi-object-detection
 
-⭐ 319 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/automaticdai/rpi-object-detection) · 个人维护
+⭐ 321 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/automaticdai/rpi-object-detection) · 个人维护
 
 **给树莓派开发者的实时目标检测与跟踪示例集**
 

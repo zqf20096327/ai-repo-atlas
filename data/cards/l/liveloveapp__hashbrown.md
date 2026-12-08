@@ -1,6 +1,6 @@
 # liveloveapp/hashbrown
 
-⭐ 736 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/liveloveapp/hashbrown) · [官网](https://www.hashbrown.dev) · 组织维护
+⭐ 736 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/liveloveapp/hashbrown) · [官网](https://www.hashbrown.dev) · 组织维护
 
 **为 Angular/React 应用构建浏览器端 AI 聊天与 agent 的框架**
 

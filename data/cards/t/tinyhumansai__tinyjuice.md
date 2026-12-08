@@ -1,6 +1,6 @@
 # tinyhumansai/tinyjuice
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/tinyhumansai/tinyjuice) · [官网](https://crates.io/crates/tinyjuice) · 组织维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tinyhumansai/tinyjuice) · [官网](https://crates.io/crates/tinyjuice) · 组织维护
 
 **面向终端重度 agent 的 token 压缩库：压缩工具输出进模型上下文**
 

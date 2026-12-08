@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide
 
-⭐ 12 · 推送 2026-12-03 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 23 · 推送 2026-12-03 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **给 AI/SaaS 开发团队的 USDT 虚拟卡开卡与支出管理教程**
 

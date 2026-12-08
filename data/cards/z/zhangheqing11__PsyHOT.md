@@ -1,6 +1,6 @@
 # zhangheqing11/PsyHOT
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/zhangheqing11/PsyHOT) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/zhangheqing11/PsyHOT) · 个人维护 · 中文 README
 
 **心理学/精神医学研究日报站：模型筛选94信源出中文精选**
 

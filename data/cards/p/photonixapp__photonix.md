@@ -1,6 +1,6 @@
 # photonixapp/photonix
 
-⭐ 1,953 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/photonixapp/photonix) · [官网](https://photonix.org/) · 组织维护
+⭐ 1,952 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/photonixapp/photonix) · [官网](https://photonix.org/) · 组织维护
 
 **自托管照片管理服务器：用 ML 识别帮你在多设备找到照片**
 

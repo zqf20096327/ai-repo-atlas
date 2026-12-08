@@ -1,6 +1,6 @@
 # Jdavid77/home-cluster
 
-⭐ 10 · HCL · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Jdavid77/home-cluster) · [官网](https://live.jnobrega.com) · 个人维护
+⭐ 10 · HCL · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Jdavid77/home-cluster) · 个人维护
 
 **个人家庭 Kubernetes 集群的 GitOps 配置仓库**
 

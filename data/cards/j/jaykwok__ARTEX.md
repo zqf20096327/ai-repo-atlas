@@ -1,6 +1,6 @@
 # jaykwok/ARTEX
 
-⭐ 181 · Go · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/jaykwok/ARTEX) · 个人维护 · 中文 README
+⭐ 187 · Go · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/jaykwok/ARTEX) · 个人维护 · 中文 README
 
 **给渗透测试者的 LLM 多 agent 自主渗透测试系统**
 

@@ -1,6 +1,6 @@
 # surrealdb/docs.surrealdb.com
 
-⭐ 124 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
+⭐ 124 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
 
 **SurrealDB 及其 Agent Memory 的官方文档站点源码**
 

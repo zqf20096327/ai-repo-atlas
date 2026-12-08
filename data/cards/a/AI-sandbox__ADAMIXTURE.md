@@ -1,6 +1,6 @@
 # AI-sandbox/ADAMIXTURE
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
 
 **为生物银行级基因数据做快速群体遗传聚类推断的工具**
 

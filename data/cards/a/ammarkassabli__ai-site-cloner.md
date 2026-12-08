@@ -1,6 +1,6 @@
 # ammarkassabli/ai-site-cloner
 
-⭐ 121 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
+⭐ 121 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
 
 **把在线网站测量式克隆为可维护 Next.js 应用的平台**
 

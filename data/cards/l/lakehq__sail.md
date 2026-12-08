@@ -1,45 +1,46 @@
 # lakehq/sail
 
-⭐ 3,536 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lakehq/sail) · [官网](https://lakesail.com) · 组织维护
+⭐ 3,541 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lakehq/sail) · [官网](https://lakesail.com) · 组织维护
 
-**Rust 编写的 Apache Spark 替代引擎，统一批处理/流处理/AI 负载**
+**Rust 编写的 Spark 替代引擎：统一批处理、流处理与 AI 工作负载**
 
-面向已有 Spark 用户的分布式计算引擎，以 Rust 实现并通过 Spark Connect 协议提供 Spark SQL 与 DataFrame API 兼容，PySpark 代码无需改写即可连接。构建于 Apache Arrow 与 DataFusion 之上，支持 Python UDF（零拷贝）、Delta Lake 与 Iceberg 表格式，以及多种目录与存储后端。安装方式为 PyPI 的 pysail 包或从源码构建，可本地单机运行，也可通过 Docker 镜像部署到 Kubernetes 集群。附带实验性 PySpark 函数兼容性检查脚本，README 标注该脚本不验证行为一致性。
+以 Rust 实现的分布式多模态计算引擎，兼容 Spark Connect 协议，无需改写代码即可运行 Spark SQL 与 DataFrame API，并提供 Python/Pandas/Arrow UDF 支持。通过 PyPI 包安装，支持本地服务器、CLI 或 Kubernetes 集群部署。原生支持 Delta Lake 与 Apache Iceberg 表格式，集成多个 catalog 提供方与多种存储后端；README 同时给出迁移检查脚本与基准测试结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Spark Connect 协议兼容，PySpark 代码无需改写即可连接
-- 基于 Apache Arrow 与 DataFusion 的列式向量化执行引擎
-- 原生支持 Delta Lake / Iceberg 表格式及多种目录与存储后端
-- 支持本地 CLI、Python API 与 Kubernetes 集群三种启动方式
+- 兼容 Spark Connect 协议，现有 PySpark 代码无需改写
+- 基于 Apache Arrow 与 DataFusion 的列式向量化执行
+- 原生支持 Delta Lake、Apache Iceberg 表格式与多类 catalog
+- 提供 Spark-to-Sail 兼容性扫描脚本辅助迁移
 
 ## 适用场景
 
-- 把现有 PySpark 批处理/ETL 负载迁移到 Rust 引擎运行
-- 在同一引擎上运行批处理、流处理与 AI 计算负载
-- 在 Kubernetes 集群中以分布式模式部署查询服务
+- 用 PySpark 代码接入 Sail 服务器执行批处理 ETL
+- 在 Kubernetes 上以集群模式运行分布式数据处理
+- 迁移现有 Spark 工作负载并检查函数兼容性
+- 读取写入 S3、HDFS 等多种存储上的湖仓表格式
 
 ## 场景标签
 
- · 领域:数据工程/分布式计算
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: Sail is a **drop-in Apache Spark replacement** written in Rust, unifying batch processing, stream processing, and co
-> L118: For over 15 years, Spark has been the default engine for distributed data processing, powering ETL, machine learni
-> L120: But the JVM foundation that made Spark possible is now what holds it back. Sail is built to be a familiar, perform
+> L10: - **Compatible** with the Spark Connect protocol, supporting the Spark SQL and DataFrame API with no code rewrites 
+> L55: **Option 3: Kubernetes.** You can deploy Sail on Kubernetes and run Sail in cluster mode for distributed processing
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `686258f95094` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `58cb4ca3f6fb` · [字段定义](../../DATASET.md)*

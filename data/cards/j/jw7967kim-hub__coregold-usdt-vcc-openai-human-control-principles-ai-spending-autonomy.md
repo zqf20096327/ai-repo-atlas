@@ -1,6 +1,6 @@
 # jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy
 
-⭐ 26 · 推送 2026-12-02 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 33 · 推送 2026-12-02 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **给 AI 开发者用的 USDT 充值 Visa/Mastercard 虚拟卡服务介绍**
 

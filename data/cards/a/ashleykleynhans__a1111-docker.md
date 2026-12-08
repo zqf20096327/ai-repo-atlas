@@ -1,6 +1,6 @@
 # ashleykleynhans/a1111-docker
 
-⭐ 11 · Shell · GPL-3.0 · 推送 2026-04-15 · [GitHub](https://github.com/ashleykleynhans/a1111-docker) · 个人维护
+⭐ 11 · Shell · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ashleykleynhans/a1111-docker) · 个人维护
 
 **打包 Stable Diffusion WebUI 及常用扩展的 Docker 镜像**
 

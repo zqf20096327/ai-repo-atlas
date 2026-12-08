@@ -1,6 +1,6 @@
 # Panoplos/pixi-mask
 
-⭐ 9 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Panoplos/pixi-mask) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Panoplos/pixi-mask) · 个人维护
 
 **在文本进入模型上下文前掩蔽密钥的 CLI 与 Rust 库**
 

@@ -1,6 +1,6 @@
 # google-deepmind/gemini-robotics-sdk
 
-⭐ 619 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/gemini-robotics-sdk) · 组织维护
+⭐ 626 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/gemini-robotics-sdk) · 组织维护
 
 **Gemini Robotics 模型全生命周期 SDK：访问/服务/评测/微调**
 

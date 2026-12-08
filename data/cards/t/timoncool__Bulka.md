@@ -1,6 +1,6 @@
 # timoncool/Bulka
 
-⭐ 79 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
+⭐ 79 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
 
 **带 AI 代理的浏览器端 live-coding 音乐平台**
 

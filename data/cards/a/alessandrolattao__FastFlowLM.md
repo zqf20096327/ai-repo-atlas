@@ -1,6 +1,6 @@
 # alessandrolattao/FastFlowLM
 
-⭐ 18 · Makefile · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/alessandrolattao/FastFlowLM) · [官网](https://copr.fedorainfracloud.org/coprs/alessandrolattao/fastflowlm) · 个人维护
+⭐ 18 · Makefile · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/alessandrolattao/FastFlowLM) · [官网](https://copr.fedorainfracloud.org/coprs/alessandrolattao/fastflowlm) · 个人维护
 
 **为 Fedora/RHEL 系发行版打包 FastFlowLM，在 AMD NPU 上跑 LLM**
 

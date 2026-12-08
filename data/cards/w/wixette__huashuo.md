@@ -1,6 +1,6 @@
 # wixette/huashuo
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/wixette/huashuo) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/wixette/huashuo) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上把中文小说做成多角色有声书**
 

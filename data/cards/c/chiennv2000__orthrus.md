@@ -1,6 +1,6 @@
 # chiennv2000/orthrus
 
-⭐ 486 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/chiennv2000/orthrus) · 个人维护
+⭐ 485 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/chiennv2000/orthrus) · 个人维护
 
 **无损加速 LLM 推理的双视角扩散解码框架**
 

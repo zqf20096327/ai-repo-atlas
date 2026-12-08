@@ -1,6 +1,6 @@
 # Rheosoph/flow-like
 
-⭐ 988 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Rheosoph/flow-like) · [官网](https://flow-like.com) · 组织维护
+⭐ 989 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Rheosoph/flow-like) · [官网](https://flow-like.com) · 组织维护
 
 **自托管低代码工作流平台：构建应用、自动化、数据与 AI 集成**
 

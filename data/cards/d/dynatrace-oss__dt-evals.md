@@ -1,6 +1,6 @@
 # dynatrace-oss/dt-evals
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/dynatrace-oss/dt-evals) · 组织维护
+⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dynatrace-oss/dt-evals) · 组织维护
 
 **为 Dynatrace AI Observability 用户评估 LLM 应用与 Agent 的 CLI**
 

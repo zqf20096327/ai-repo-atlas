@@ -1,6 +1,6 @@
 # longsurf-ai/openchart
 
-⭐ 453 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/longsurf-ai/openchart) · [官网](https://chart.chat) · 组织维护
+⭐ 454 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/longsurf-ai/openchart) · [官网](https://chart.chat) · 组织维护
 
 **面向交易者的开源图表工作台，可接入自有 AI agent**
 

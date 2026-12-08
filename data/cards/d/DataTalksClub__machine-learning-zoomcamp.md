@@ -1,10 +1,10 @@
 # DataTalksClub/machine-learning-zoomcamp
 
-⭐ 15,071 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) · [官网](https://courses.datatalks.club/register/ml-zoomcamp/) · 组织维护
+⭐ 15,074 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) · [官网](https://datatalks.club/courses/ml-zoomcamp) · 组织维护
 
-**面向工程师的免费 4 个月机器学习工程实战课程**
+**面向工程师的免费 4 个月 ML 工程实战课程**
 
-DataTalks.Club 出品的免费机器学习工程课程，覆盖从问题定义、数据准备、模型训练评估到通过 API 部署上线的完整流程。技术栈包括 Python、scikit-learn、TensorFlow、PyTorch、FastAPI、Docker、Kubernetes 与 AWS Lambda。支持随直播批次学习（含作业评分、同伴评审、证书资格）或按材料自学（免费但不评分、无证书）。前置要求为至少一年编程经验，不要求 ML 经验或本地 GPU，深度学习模块使用云端资源。
+DataTalks.Club 出品的免费机器学习工程课程，覆盖从问题定义、数据准备、模型训练评估到通过 API、Docker、Kubernetes 与 AWS Lambda 部署上线的完整路径。支持随期直播批次（作业评分、互评、排行榜、证书）或自学模式（随时开始，材料免费但无证书）。要求至少一年编程经验，无需 ML 基础，深度学习模块使用云端算力，不要求本地 GPU。
 
 ## 筛选速览
 
@@ -26,17 +26,16 @@ DataTalks.Club 出品的免费机器学习工程课程，覆盖从问题定义�
 
 ## 能力要点
 
-- 10 个模块 + 期中与两个 capstone 项目的完整课程结构
-- 覆盖模型训练到 FastAPI/Docker/Kubernetes/AWS Lambda 部署全链路
-- 支持直播批次（证书/评审/排行榜）与自学两种参与方式
-- 深度学习模块使用云端资源，不要求本地 GPU
+- 覆盖模型训练到生产部署（FastAPI/Docker/Kubernetes/AWS Lambda）的完整课程路径
+- 提供直播批次与自学两种参与方式，材料免费
+- 证书需在直播批次内提交两个项目并通过互评
+- 课程含中期项目与两个 capstone 项目用于作品集
 
 ## 适用场景
 
 - 有编程经验想转入机器学习工程方向
-- 系统学习模型从开发到生产部署的完整流程
-- 积累可放进作品集的端到端 ML 项目
-- 自学模式下免费使用全部课程材料
+- 系统学习模型部署与服务化流程
+- 通过端到端项目积累可展示的作品集
 
 ## 场景标签
 
@@ -44,9 +43,9 @@ DataTalks.Club 出品的免费机器学习工程课程，覆盖从问题定义�
 
 ## 证据(README 行号)
 
+> L3:  Machine Learning Zoomcamp: A Free Course on ML Engineering
+> L5:  A free, hands-on course on building, evaluating, and deploying machine learning systems.
 > L34: Machine Learning Zoomcamp is a free, practical course for people who want to learn machine learning engineering by 
-> L40: You will work with Python, NumPy, pandas, scikit-learn, TensorFlow, PyTorch, FastAPI, Docker, Kubernetes, and AWS L
-> L81: - A powerful computer or local GPU. The deep learning modules use cloud resources for more intensive computation.
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `81c5e780ec5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4bdd21bf33a8` · [字段定义](../../DATASET.md)*

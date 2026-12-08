@@ -1,6 +1,6 @@
 # langchain-ai/retrieval-agent-template-js
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/retrieval-agent-template-js) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/retrieval-agent-template-js) · 组织维护
 
 **LangGraph.js 检索问答 agent 起步模板**
 

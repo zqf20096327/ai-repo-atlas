@@ -1,6 +1,6 @@
 # lj1270998580-crypto/Agnes-help-skill
 
-⭐ 320 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/lj1270998580-crypto/Agnes-help-skill) · [官网](https://ailabing.cn/tools/agnes-creative-space/) · 个人维护 · 中文 README
+⭐ 320 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/lj1270998580-crypto/Agnes-help-skill) · [官网](https://ailabing.cn/tools/agnes-creative-space/) · 个人维护 · 中文 README
 
 **Agnes AI 全模态 API 的非官方文档与 Agent 支持 Skill**
 

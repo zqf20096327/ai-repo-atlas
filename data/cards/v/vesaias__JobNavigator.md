@@ -1,6 +1,6 @@
 # vesaias/JobNavigator
 
-⭐ 207 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vesaias/JobNavigator) · [官网](https://vesaias.github.io/JobNavigator-demo) · 个人维护
+⭐ 209 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vesaias/JobNavigator) · [官网](https://vesaias.github.io/JobNavigator-demo) · 个人维护
 
 **自托管多账号求职自动化平台：抓取职位、AI 评分并生成简历**
 

@@ -1,6 +1,6 @@
 # addozhang/dsh-discord
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/addozhang/dsh-discord) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/addozhang/dsh-discord) · 个人维护 · 中文 README
 
 **在 Discord 服务器中运行 DeepSeek Harness 会话的适配器插件**
 

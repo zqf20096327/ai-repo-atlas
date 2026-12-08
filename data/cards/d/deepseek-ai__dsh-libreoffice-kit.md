@@ -1,6 +1,6 @@
 # deepseek-ai/dsh-libreoffice-kit
 
-⭐ 245 · JavaScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/deepseek-ai/dsh-libreoffice-kit) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
+⭐ 246 · JavaScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/deepseek-ai/dsh-libreoffice-kit) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
 
 **Node.js 的 Office 文档转 PDF/渲染/编辑库，注重字体控制**
 

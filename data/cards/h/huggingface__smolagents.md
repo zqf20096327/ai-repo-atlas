@@ -1,6 +1,6 @@
 # huggingface/smolagents
 
-⭐ 30,695 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
+⭐ 30,714 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
 
 **为开发者提供的极简代码型 Agent 构建库**
 

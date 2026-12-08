@@ -1,6 +1,6 @@
 # hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide
 
-⭐ 5 · 推送 2026-12-04 · [GitHub](https://github.com/hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-04 · [GitHub](https://github.com/hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 CoreGold 美区虚拟卡开卡充值流程指南**
 

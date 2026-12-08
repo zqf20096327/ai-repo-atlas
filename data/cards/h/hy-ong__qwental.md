@@ -1,6 +1,6 @@
 # hy-ong/qwental
 
-⭐ 4 · C · MIT · 推送 2026-11-26 · [GitHub](https://github.com/hy-ong/qwental) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hy-ong/qwental) · 个人维护
 
 **面向开发者的本地 LLM 推理服务器：在 Apple M5 Max 上运行 Qwen3.8-Flash-Next**
 

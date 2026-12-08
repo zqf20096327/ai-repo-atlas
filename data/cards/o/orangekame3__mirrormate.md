@@ -1,6 +1,6 @@
 # orangekame3/mirrormate
 
-⭐ 496 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/orangekame3/mirrormate) · [官网](https://orangekame3.dev/mirrormate/) · 个人维护
+⭐ 497 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/orangekame3/mirrormate) · [官网](https://orangekame3.dev/mirrormate/) · 个人维护
 
 **自托管的语音优先智能镜 AI 助手，可全本地运行**
 

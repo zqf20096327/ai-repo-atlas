@@ -1,6 +1,6 @@
 # benjiyaya/ComfyUI-ReaVideoBreakdown
 
-⭐ 197 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) · 个人维护 · 中文 README
+⭐ 199 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) · 个人维护 · 中文 README
 
 **ComfyUI 节点：逐镜头解析视频并生成文生视频提示词**
 

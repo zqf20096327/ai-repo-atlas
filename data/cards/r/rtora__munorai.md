@@ -1,6 +1,6 @@
 # rtora/munorai
 
-⭐ 304 · 推送 2026-11-02 · [GitHub](https://github.com/rtora/munorai) · [官网](https://munorai.com) · 个人维护
+⭐ 304 · 推送 2026-12-07 · [GitHub](https://github.com/rtora/munorai) · [官网](https://munorai.com) · 个人维护
 
 **增强现有 AI 编程工具的接入层工具**
 

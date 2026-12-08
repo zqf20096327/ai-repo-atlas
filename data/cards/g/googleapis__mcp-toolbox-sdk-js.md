@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-js
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-js) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-js) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **在 JS Agent 应用中加载 MCP Toolbox 工具的 SDK**
 

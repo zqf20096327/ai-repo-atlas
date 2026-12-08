@@ -1,6 +1,6 @@
 # bibinprathap/VeritasGraph
 
-⭐ 328 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
+⭐ 326 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
 **本地运行的知识图谱 GraphRAG 框架：带本体治理与答案溯源**
 

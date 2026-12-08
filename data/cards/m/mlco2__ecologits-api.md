@@ -1,6 +1,6 @@
 # mlco2/ecologits-api
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mlco2/ecologits-api) · [官网](https://api.ecologits.ai/docs) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlco2/ecologits-api) · [官网](https://api.ecologits.ai/docs) · 组织维护
 
 **估算 LLM 生成请求环境影响的 API**
 

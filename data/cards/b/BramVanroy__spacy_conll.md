@@ -1,6 +1,6 @@
 # BramVanroy/spacy_conll
 
-⭐ 81 · Python · BSD-2-Clause · 推送 2026-11-26 · [GitHub](https://github.com/BramVanroy/spacy_conll) · [官网](https://bramvanroy.github.io/spacy_conll/) · 个人维护
+⭐ 82 · Python · BSD-2-Clause · 推送 2026-11-26 · [GitHub](https://github.com/BramVanroy/spacy_conll) · [官网](https://bramvanroy.github.io/spacy_conll/) · 个人维护
 
 **spaCy 管道组件：解析结果与 CoNLL-U 格式互转**
 

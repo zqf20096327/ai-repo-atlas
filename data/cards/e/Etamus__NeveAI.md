@@ -1,6 +1,6 @@
 # Etamus/NeveAI
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
+⭐ 67 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
 
 **隐私优先的本地 AI 编排平台，离线运行 LLM 与文档工具**
 

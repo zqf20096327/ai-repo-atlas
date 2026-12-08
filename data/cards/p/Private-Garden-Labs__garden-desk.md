@@ -1,6 +1,6 @@
 # Private-Garden-Labs/garden-desk
 
-⭐ 247 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
+⭐ 247 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
 
 **本地运行的桌面 AI agent：处理本地文件且不上云**
 

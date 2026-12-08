@@ -1,6 +1,6 @@
 # ericgla/hermes-agent-home-assistant-voice
 
-⭐ 10 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/ericgla/hermes-agent-home-assistant-voice) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/ericgla/hermes-agent-home-assistant-voice) · 个人维护
 
 **把 Hermes Agent 接入 Home Assistant 语音设备的自定义集成**
 

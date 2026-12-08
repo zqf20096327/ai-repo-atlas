@@ -1,6 +1,6 @@
 # scorbo2/TalkWithMe
 
-⭐ 301 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/scorbo2/TalkWithMe) · 个人维护
+⭐ 302 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/scorbo2/TalkWithMe) · 个人维护
 
 **本地单用户 AI 群聊应用：多人格对话配 TTS/STT**
 

@@ -1,6 +1,6 @@
 # sergey-automation/TurboPrefill
 
-⭐ 19 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sergey-automation/TurboPrefill) · 个人维护
+⭐ 19 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sergey-automation/TurboPrefill) · 个人维护
 
 **llama.cpp 多 GPU 长上下文 prefill 调度加速补丁**
 

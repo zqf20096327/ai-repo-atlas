@@ -1,6 +1,6 @@
 # Bino5150/lumina
 
-⭐ 205 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Bino5150/lumina) · 个人维护
+⭐ 205 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Bino5150/lumina) · 个人维护
 
 **本地优先的桌面 AI Agent 应用：多层记忆与约 90 个工具**
 

@@ -1,6 +1,6 @@
 # garudust-org/garudust-agent
 
-⭐ 33 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/garudust-org/garudust-agent) · [官网](https://garudust-org.github.io/garudust-agent/) · 组织维护 · 中文 README
+⭐ 34 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/garudust-org/garudust-agent) · [官网](https://garudust-org.github.io/garudust-agent/) · 组织维护 · 中文 README
 
 **Rust 自托管 AI agent 运行时：持久记忆、技能沉淀、多平台接入**
 

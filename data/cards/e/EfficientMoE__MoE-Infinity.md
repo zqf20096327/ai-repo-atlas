@@ -1,6 +1,6 @@
 # EfficientMoE/MoE-Infinity
 
-⭐ 388 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/EfficientMoE/MoE-Infinity) · 组织维护
+⭐ 389 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/EfficientMoE/MoE-Infinity) · 组织维护
 
 **为 MoE 大模型提供低显存推理与 OpenAI 兼容服务的 PyTorch 库**
 

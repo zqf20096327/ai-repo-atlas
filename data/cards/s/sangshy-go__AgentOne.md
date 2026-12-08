@@ -1,6 +1,6 @@
 # sangshy-go/AgentOne
 
-⭐ 11 · Java · MIT · 推送 2026-09-01 · [GitHub](https://github.com/sangshy-go/AgentOne) · 组织维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-09-01 · [GitHub](https://github.com/sangshy-go/AgentOne) · 组织维护 · 中文 README
 
 **企业私有部署 AI Agent 中台：模型接入/RAG/Agent 一站式搭建**
 

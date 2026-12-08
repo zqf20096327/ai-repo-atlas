@@ -1,6 +1,6 @@
 # black-yt/skills
 
-⭐ 18 · Python · 推送 2026-12-04 · [GitHub](https://github.com/black-yt/skills) · [官网](https://black-yt.github.io/skills/) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-07 · [GitHub](https://github.com/black-yt/skills) · [官网](https://black-yt.github.io/skills/) · 个人维护 · 中文 README
 
 **个人维护的可复用 agent skills 集合，覆盖论文写作与文档处理等**
 

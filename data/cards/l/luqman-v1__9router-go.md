@@ -1,6 +1,6 @@
 # luqman-v1/9router-go
 
-⭐ 329 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/luqman-v1/9router-go) · [官网](https://luqman-v1.github.io/9router-go/) · 个人维护
+⭐ 332 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/luqman-v1/9router-go) · [官网](https://luqman-v1.github.io/9router-go/) · 个人维护
 
 **给 CLI 编码工具用的 Go 单二进制 LLM 路由网关**
 

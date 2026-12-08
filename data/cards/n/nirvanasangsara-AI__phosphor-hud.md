@@ -1,6 +1,6 @@
 # nirvanasangsara-AI/phosphor-hud
 
-⭐ 20 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
+⭐ 20 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
 
 **macOS 悬浮 HUD：汇总多个 AI 编码订阅的用量与限额**
 

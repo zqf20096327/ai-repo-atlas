@@ -1,6 +1,6 @@
 # pipekit/talk-demos
 
-⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/pipekit/talk-demos) · [官网](https://pipekit.io) · 组织维护
+⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pipekit/talk-demos) · [官网](https://pipekit.io) · 组织维护
 
 **Pipekit 演讲配套代码与文档仓库：Argo/Kubernetes 会议 demo**
 

@@ -1,6 +1,6 @@
 # baalimago/clai
 
-⭐ 153 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/baalimago/clai) · 个人维护
+⭐ 154 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/baalimago/clai) · 个人维护
 
 **终端用户的命令行 AI 代理工具，接入多模型**
 

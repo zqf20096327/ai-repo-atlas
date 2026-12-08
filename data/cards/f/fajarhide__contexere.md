@@ -1,6 +1,6 @@
 # fajarhide/contexere
 
-⭐ 381 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fajarhide/contexere) · [官网](https://omni.weekndlabs.com/docs) · 个人维护
+⭐ 382 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fajarhide/contexere) · [官网](https://omni.weekndlabs.com/docs) · 个人维护
 
 **为多个 AI 编码 agent 提供统一上下文压缩与密钥脱敏的 CLI**
 

@@ -1,6 +1,6 @@
 # dsdred/1c-naparnik-admin
 
-⭐ 18 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
+⭐ 18 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
 **给 1С:Напарник 提供 OpenAI/Anthropic/Gemini 兼容网关与管理面板**
 

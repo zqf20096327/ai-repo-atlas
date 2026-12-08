@@ -1,6 +1,6 @@
 # canarybyte/veridrop
 
-⭐ 813 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/canarybyte/veridrop) · [官网](https://veridrop.app) · 个人维护 · 中文 README
+⭐ 816 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/canarybyte/veridrop) · [官网](https://veridrop.app) · 个人维护 · 中文 README
 
 **开发者：检测 AI API 中转站是否转发到真品模型**
 

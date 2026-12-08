@@ -1,6 +1,6 @@
 # divar-ir/ai-doc-gen
 
-⭐ 772 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/divar-ir/ai-doc-gen) · 组织维护
+⭐ 773 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/divar-ir/ai-doc-gen) · 组织维护
 
 **多 agent 代码库分析与文档生成系统，产出 README 与 AI 助手配置**
 

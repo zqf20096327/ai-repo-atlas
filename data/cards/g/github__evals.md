@@ -1,6 +1,6 @@
 # github/evals
 
-⭐ 36 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/github/evals) · 组织维护
+⭐ 37 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/github/evals) · 组织维护
 
 **为 Copilot 技能/自定义 agent/MCP 工具创建和比较评测的插件**
 

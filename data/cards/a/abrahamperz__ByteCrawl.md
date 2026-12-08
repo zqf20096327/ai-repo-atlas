@@ -1,6 +1,6 @@
 # abrahamperz/ByteCrawl
 
-⭐ 12 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/abrahamperz/ByteCrawl) · [官网](https://bytecrawl.vercel.app) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/abrahamperz/ByteCrawl) · [官网](https://bytecrawl.vercel.app) · 个人维护
 
 **给 AI agent 用的聚焦爬虫 MCP 服务器与 Python 库**
 

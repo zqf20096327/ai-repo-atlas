@@ -1,6 +1,6 @@
 # mnemoverse/awesome-agent-memory
 
-⭐ 69 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 组织维护
+⭐ 69 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 组织维护
 
 **面向 AI agent 的记忆系统与框架策展清单**
 

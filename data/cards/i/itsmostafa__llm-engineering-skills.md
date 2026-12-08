@@ -1,6 +1,6 @@
 # itsmostafa/llm-engineering-skills
 
-⭐ 26 · MIT · 推送 2026-05-06 · [GitHub](https://github.com/itsmostafa/llm-engineering-skills) · 个人维护
+⭐ 27 · MIT · 推送 2026-05-06 · [GitHub](https://github.com/itsmostafa/llm-engineering-skills) · 个人维护
 
 **面向 AI agent 的 LLM 工程技能集合，增强 Claude Code/Codex**
 

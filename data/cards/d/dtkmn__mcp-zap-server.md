@@ -1,6 +1,6 @@
 # dtkmn/mcp-zap-server
 
-⭐ 71 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
+⭐ 71 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
 
 **给 AI 客户端提供自托管 ZAP 扫描操作的 MCP 服务器**
 

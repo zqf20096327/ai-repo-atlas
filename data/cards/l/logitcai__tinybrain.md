@@ -1,6 +1,6 @@
 # logitcai/tinybrain
 
-⭐ 613 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/logitcai/tinybrain) · 组织维护 · 中文 README
+⭐ 620 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/logitcai/tinybrain) · 组织维护 · 中文 README
 
 **从零做中文小模型：数据、分词器、训练全流程开源**
 

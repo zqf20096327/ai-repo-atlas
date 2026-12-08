@@ -1,10 +1,10 @@
 # event-catalog/eventcatalog
 
-⭐ 2,994 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/event-catalog/eventcatalog) · [官网](https://eventcatalog.dev) · 组织维护
+⭐ 2,998 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/event-catalog/eventcatalog) · [官网](https://eventcatalog.dev) · 组织维护
 
-**面向软件架构的文档工具，含 AI 问答与 MCP 服务**
+**为工程团队与 AI agent 编目软件架构的文档工具**
 
-用于记录软件架构的文档工具：覆盖域、服务、消息与 Schema 的编写与版本化，提供架构可视化、Schema 浏览器（OpenAPI/AsyncAPI/Protobuf 等）、业务流程文档与 15+ 生成器（从 AsyncAPI/OpenAPI/Kafka 等自动生成）。AI 部分：内置自然语言 AI 聊天与 MCP 服务器，供人和工具查询目录内容。通过 npx 脚手架创建，本地 3000 端口运行；采用 BSL 1.1 源码可用许可，年收入与融资均低于 1000 万美元的组织免费使用，否则需订阅。
+EventCatalog 是软件架构文档工具：以文件形式记录领域、系统、服务、消息与 schema，生成展示各部分关联关系的网站，文档随代码存放在用户自己的仓库并自行托管。功能包括架构图、服务消息流向图、可搜索的 schema 浏览器（OpenAPI/AsyncAPI/Protobuf 等）、业务流程视图、语义化版本，以及 AI 聊天和 MCP server 供以自然语言询问架构。提供 15+ 个从 AsyncAPI、OpenAPI、Kafka 等生成文档的生成器；支持 OAuth2、RBAC 等组织功能。Node.js 运行，通过 npx 脚手架创建。BSL 1.1 许可，对营收/融资低于 1000 万美元的组织免费。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置 AI 聊天与 MCP 服务器，可用自然语言查询架构目录
-- 支持 OpenAPI/AsyncAPI/Protobuf/JSON Schema/Avro 等 Schema 浏览与字段检索
-- 15+ 生成器从 AsyncAPI、OpenAPI、Kafka、Confluent、AWS EventBridge 等自动生成文档
-- 资源支持语义版本化与企业特性（OAuth2、RBAC、破坏性变更检测）
+- AI 聊天与 MCP server，支持自然语言询问架构并供 AI 工具读取目录
+- schema 浏览器覆盖 OpenAPI、AsyncAPI、Protobuf、JSON Schema、Avro 等并可按字段搜索
+- 15+ 生成器从 AsyncAPI、OpenAPI、Kafka、Confluent、AWS EventBridge 生成文档
+- 语义化版本、OAuth2、RBAC、schema 治理与破坏性变更检测
 
 ## 适用场景
 
-- 为微服务/事件驱动架构编写和维护团队文档
-- 把架构决策记录、运行手册等文档与域、服务一起版本化管理
-- 让团队成员和 AI 工具通过自然语言或 MCP 查询架构信息
-- 从 AsyncAPI/OpenAPI/Kafka 等现有规范自动生成目录文档
+- 为微服务与事件驱动架构建立统一文档站点
+- 让团队成员搜索和查看各服务的 schema 与消息流向
+- 通过 MCP server 让 AI 工具读取架构目录回答问题
+- 用流程视图向读者展示业务流程的每一步
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+ · 领域:开发者工具/架构文档
 
 ## 证据(README 行号)
 
-> L3: ## The source-available documentation tool for software architectures.
-> L42: Ask questions about your architecture and business in natural language. The built-in AI chat and MCP server let you
+> L17: EventCatalog is a documentation tool for software architecture.
+> L25: - **Ask a question.** The AI chat and the MCP server answer questions about your architecture.
+> L83: - **AI chat and MCP server.** Ask questions about your architecture in usual language. Your AI tools can read the c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `9c2e784c1936` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4bd1f2a464a0` · [字段定义](../../DATASET.md)*

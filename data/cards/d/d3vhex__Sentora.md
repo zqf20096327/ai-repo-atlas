@@ -1,6 +1,6 @@
 # d3vhex/Sentora
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/d3vhex/Sentora) · 个人维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/d3vhex/Sentora) · 个人维护
 
 **自托管一体化 SIEM/EDR/SOAR 平台，内置本地 LLM 告警分诊**
 

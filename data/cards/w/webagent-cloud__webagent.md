@@ -1,6 +1,6 @@
 # webagent-cloud/webagent
 
-⭐ 19 · Python · MIT · 推送 2026-05-02 · [GitHub](https://github.com/webagent-cloud/webagent) · [官网](https://webagent.cloud) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-05-02 · [GitHub](https://github.com/webagent-cloud/webagent) · [官网](https://webagent.cloud) · 组织维护
 
 **自托管的 AI 浏览器自动化 Agent，用提示词构建可复用工作流**
 

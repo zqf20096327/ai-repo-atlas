@@ -1,6 +1,6 @@
 # EshkirenokCode/S-AI-pport
 
-⭐ 4 · Python · 推送 2026-12-03 · [GitHub](https://github.com/EshkirenokCode/S-AI-pport) · [官网](https://saipport.gulevskii.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SaaS 工单支持运营工作台：MCP 工具调查、人工审批修复、可复现评估**
 

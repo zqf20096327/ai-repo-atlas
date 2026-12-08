@@ -1,6 +1,6 @@
 # bartvantuijn/noton
 
-⭐ 206 · PHP · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/bartvantuijn/noton) · 个人维护
+⭐ 206 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/bartvantuijn/noton) · 个人维护
 
 **自托管文档平台，集成 Ollama/OpenClaw 提供私有 AI 功能**
 

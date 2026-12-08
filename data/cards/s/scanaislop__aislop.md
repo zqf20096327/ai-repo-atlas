@@ -1,6 +1,6 @@
 # scanaislop/aislop
 
-⭐ 813 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/scanaislop/aislop) · [官网](https://scanaislop.com) · 组织维护
+⭐ 815 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/scanaislop/aislop) · [官网](https://scanaislop.com) · 组织维护
 
 **扫描 AI 生成代码遗留问题的本地代码质量 CLI**
 

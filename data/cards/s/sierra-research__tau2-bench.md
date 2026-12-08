@@ -1,6 +1,6 @@
 # sierra-research/tau2-bench
 
-⭐ 2,576 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sierra-research/tau2-bench) · [官网](https://www.taubench.com) · 组织维护
+⭐ 2,588 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sierra-research/tau2-bench) · [官网](https://www.taubench.com) · 组织维护
 
 **客服 Agent 工具调用能力的多域评测基准框架**
 

@@ -1,6 +1,6 @@
 # google/budoux
 
-⭐ 1,813 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 组织维护
+⭐ 1,812 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 组织维护
 
 **面向网页开发者的轻量 CJK 断行整理工具**
 

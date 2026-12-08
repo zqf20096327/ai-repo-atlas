@@ -1,6 +1,6 @@
 # Master-Norna/yan
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Master-Norna/yan) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Master-Norna/yan) · 个人维护 · 中文 README
 
 **本地运行的中文聊天与轻量 Agent 界面，模型自接**
 

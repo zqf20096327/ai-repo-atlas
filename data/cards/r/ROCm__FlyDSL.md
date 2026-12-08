@@ -1,6 +1,6 @@
 # ROCm/FlyDSL
 
-⭐ 320 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ROCm/FlyDSL) · 组织维护
+⭐ 320 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ROCm/FlyDSL) · 组织维护
 
 **AMD GPU 上编写高性能 kernel 的 Python DSL 与 MLIR 编译栈**
 

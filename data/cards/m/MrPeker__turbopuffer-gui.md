@@ -1,6 +1,6 @@
 # MrPeker/turbopuffer-gui
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MrPeker/turbopuffer-gui) · [官网](https://mrpeker.github.io/turbopuffer-gui/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MrPeker/turbopuffer-gui) · [官网](https://mrpeker.github.io/turbopuffer-gui/) · 个人维护
 
 **Turbopuffer 向量数据库的第三方桌面 GUI 客户端**
 

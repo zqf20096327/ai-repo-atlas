@@ -1,6 +1,6 @@
 # OrderG-X/dsh-pages
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-pages) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-pages) · 个人维护 · 中文 README
 
 **DSH 插件：让模型把回答生成可交互网页嵌在对话里**
 

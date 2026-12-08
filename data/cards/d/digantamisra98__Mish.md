@@ -1,6 +1,6 @@
 # digantamisra98/Mish
 
-⭐ 1,299 · Jupyter Notebook · MIT · 推送 2026-07-20 · [GitHub](https://github.com/digantamisra98/Mish) · [官网](https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0928.pdf) · 个人维护
+⭐ 1,300 · Jupyter Notebook · MIT · 推送 2026-07-20 · [GitHub](https://github.com/digantamisra98/Mish) · [官网](https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0928.pdf) · 个人维护
 
 **自正则非单调神经网络激活函数，BMVC 2020 官方仓库**
 

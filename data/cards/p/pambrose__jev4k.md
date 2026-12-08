@@ -1,6 +1,6 @@
 # pambrose/jev4k
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pambrose/jev4k) · [官网](https://jev4k.com) · 个人维护
+⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pambrose/jev4k) · [官网](https://jev4k.com) · 个人维护
 
 **面向 TypeSafe Jev 模型的 Kotlin 多平台 DSL 与客户端**
 

@@ -1,6 +1,6 @@
 # leo-kuang-ai/spec-first
 
-⭐ 116 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
+⭐ 116 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
 
 **面向多种 AI coding 宿主的仓库原生工作流 Harness**
 

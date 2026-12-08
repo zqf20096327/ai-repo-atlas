@@ -1,6 +1,6 @@
 # bidual/awesome-dgx-spark
 
-⭐ 105 · Shell · CC0-1.0 · 推送 2026-11-04 · [GitHub](https://github.com/bidual/awesome-dgx-spark) · 个人维护 · 中文 README
+⭐ 107 · Shell · CC0-1.0 · 推送 2026-11-04 · [GitHub](https://github.com/bidual/awesome-dgx-spark) · 个人维护 · 中文 README
 
 **NVIDIA DGX Spark 个人 AI 超机的工具与指南资源清单**
 

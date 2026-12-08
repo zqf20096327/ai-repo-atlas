@@ -1,6 +1,6 @@
 # sacenox/mini-coder
 
-⭐ 36 · TypeScript · 推送 2026-10-02 · [GitHub](https://github.com/sacenox/mini-coder) · [官网](https://sacenox.github.io/mini-coder/) · 个人维护
+⭐ 37 · TypeScript · 推送 2026-10-02 · [GitHub](https://github.com/sacenox/mini-coder) · [官网](https://sacenox.github.io/mini-coder/) · 个人维护
 
 **极简终端编码 agent：可控模型输入、可视模型行为**
 

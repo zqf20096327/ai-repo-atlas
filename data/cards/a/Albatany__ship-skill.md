@@ -1,6 +1,6 @@
 # Albatany/ship-skill
 
-⭐ 6 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Albatany/ship-skill) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Albatany/ship-skill) · 个人维护
 
 **帮开发者把 agent skill 校验并一键发布成 GitHub 仓库**
 

@@ -1,6 +1,6 @@
 # DaoyuanLi2816/pairjudge
 
-⭐ 171 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://pypi.org/project/pairjudge/) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://pypi.org/project/pairjudge/) · 个人维护
 
 **成对偏好评判库：判定 A 胜/B 胜/平局并做位置偏差校正**
 

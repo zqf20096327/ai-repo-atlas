@@ -1,6 +1,6 @@
 # marcusmuller/magicobject
 
-⭐ 5 · C++ · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/marcusmuller/magicobject) · 个人维护
+⭐ 6 · C++ · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/marcusmuller/magicobject) · 个人维护
 
 **面向建筑师的 3D 模型整理工具：优化网格、UV、2D 符号并打包 Archicad 库**
 

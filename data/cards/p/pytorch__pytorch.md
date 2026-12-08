@@ -1,6 +1,6 @@
 # pytorch/pytorch
 
-⭐ 106,024 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
+⭐ 106,025 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
 
 **为 Python 开发者提供 GPU 加速的张量计算与动态神经网络库**
 

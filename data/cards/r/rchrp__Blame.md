@@ -1,6 +1,6 @@
 # rchrp/Blame
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
 
 **并行运行多个编码 agent 的桌面工具，每个带隔离环境与实时预览**
 

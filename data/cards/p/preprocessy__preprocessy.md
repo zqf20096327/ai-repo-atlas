@@ -1,6 +1,6 @@
 # preprocessy/preprocessy
 
-⭐ 44 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/preprocessy/preprocessy) · [官网](https://preprocessy.readthedocs.io) · 组织维护
+⭐ 44 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/preprocessy/preprocessy) · [官网](https://preprocessy.readthedocs.io) · 组织维护
 
 **Python 数据预处理流水线框架，为机器学习准备数据**
 

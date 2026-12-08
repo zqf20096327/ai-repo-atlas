@@ -1,6 +1,6 @@
 # Dix01/JARVIS
 
-⭐ 28 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Dix01/JARVIS) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Dix01/JARVIS) · 个人维护
 
 **Windows 本地优先语音 AI 助手：语音/视觉/图像与3D生成/80+工具**
 

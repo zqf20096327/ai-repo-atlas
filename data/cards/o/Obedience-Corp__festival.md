@@ -1,6 +1,6 @@
 # Obedience-Corp/festival
 
-⭐ 186 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Obedience-Corp/festival) · [官网](https://fest.build) · 组织维护 · 中文 README
+⭐ 191 · Shell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Obedience-Corp/festival) · [官网](https://fest.build) · 组织维护 · 中文 README
 
 **为 AI 编码代理提供计划、上下文与监督的工程化 CLI 框架**
 

@@ -1,6 +1,6 @@
 # tukorama/mcp-server-worldquantbrain
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tukorama/mcp-server-worldquantbrain) · [官网](https://pypi.org/project/mcp-server-worldquantbrain/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tukorama/mcp-server-worldquantbrain) · [官网](https://pypi.org/project/mcp-server-worldquantbrain/) · 个人维护
 
 **给 agent 接入 WorldQuant BRAIN 的 MCP 服务器与 LangChain 工具包**
 

@@ -1,6 +1,6 @@
 # brendanhasz/probflow
 
-⭐ 176 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/brendanhasz/probflow) · [官网](http://probflow.readthedocs.io) · 个人维护
+⭐ 176 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brendanhasz/probflow) · [官网](http://probflow.readthedocs.io) · 个人维护
 
 **构建贝叶斯概率模型的 Python 库，支持 TF/PyTorch/JAX 后端**
 

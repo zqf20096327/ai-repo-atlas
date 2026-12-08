@@ -1,6 +1,6 @@
 # uday629/posting-assistant
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/uday629/posting-assistant) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/uday629/posting-assistant) · 个人维护
 
 **桌面 AI 发帖助手：按个人风格写文案并经 Buffer 多渠道排期视频**
 

@@ -1,6 +1,6 @@
 # kaito-project/aikit
 
-⭐ 544 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kaito-project/aikit) · [官网](https://kaito-project.github.io/aikit/) · 组织维护
+⭐ 544 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kaito-project/aikit) · [官网](https://kaito-project.github.io/aikit/) · 组织维护
 
 **用容器镜像托管、构建、微调和部署开源 LLM 的平台**
 

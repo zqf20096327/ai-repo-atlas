@@ -1,6 +1,6 @@
 # datamllab/LoopTitan
 
-⭐ 295 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/datamllab/LoopTitan) · [官网](https://datamllab.github.io/LoopTitan/) · 组织维护
+⭐ 309 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/datamllab/LoopTitan) · [官网](https://datamllab.github.io/LoopTitan/) · 组织维护
 
 **给 MoE 研究者提供的 looped MoE 开放研究基础设施**
 

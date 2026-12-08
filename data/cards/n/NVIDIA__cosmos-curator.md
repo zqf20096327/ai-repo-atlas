@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-curator
 
-⭐ 329 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/cosmos-curator) · 组织维护
+⭐ 331 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/cosmos-curator) · 组织维护
 
 **物理 AI 训练数据治理工具包：视频切分、标注、过滤、去重**
 

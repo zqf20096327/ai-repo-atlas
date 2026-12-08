@@ -1,6 +1,6 @@
 # KonstantinosBarmpas/NeuroRVQ
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
 
 **生物信号分词器与基础模型实现，面向 BCI 科研**
 

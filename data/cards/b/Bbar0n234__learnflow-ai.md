@@ -1,6 +1,6 @@
 # Bbar0n234/learnflow-ai
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Bbar0n234/learnflow-ai) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Bbar0n234/learnflow-ai) · 个人维护
 
 **面向教师与演讲者的自托管 AI 教学材料生成工作台**
 

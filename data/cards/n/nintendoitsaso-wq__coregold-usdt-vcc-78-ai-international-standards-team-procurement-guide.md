@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide
 
-⭐ 115 · 推送 2026-11-25 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 119 · 推送 2026-11-25 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的海外虚拟卡开卡与采购管理操作指南**
 

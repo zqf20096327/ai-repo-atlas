@@ -1,6 +1,6 @@
 # netexist/tsaiface
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/netexist/tsaiface) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/netexist/tsaiface) · 个人维护 · 中文 README
 
 **面向中文用户的本地 AI 换脸工具：图片/视频/实时换脸**
 

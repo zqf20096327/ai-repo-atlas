@@ -1,6 +1,6 @@
 # deepseek-ai/DeepEP
 
-⭐ 10,500 · Cuda · MIT · 推送 2026-11-27 · [GitHub](https://github.com/deepseek-ai/DeepEP) · 组织维护 · 中文 README
+⭐ 10,502 · Cuda · MIT · 推送 2026-11-27 · [GitHub](https://github.com/deepseek-ai/DeepEP) · 组织维护 · 中文 README
 
 **面向 MoE 训练与推理的专家并行 GPU 通信库**
 

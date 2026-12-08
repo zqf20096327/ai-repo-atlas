@@ -1,6 +1,6 @@
 # iemqv/ultimate-frontend
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
 
 **给编码 agent 装的前端技能：设计、修 UI、验证可用性**
 

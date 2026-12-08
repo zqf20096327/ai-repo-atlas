@@ -1,6 +1,6 @@
 # jinghan-yu/personalAIstudio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinghan-yu/personalAIstudio) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jinghan-yu/personalAIstudio) · 个人维护 · 中文 README
 
 **自托管三引擎 CLI 工作台：手机端监控与调度科研 AI 任务**
 

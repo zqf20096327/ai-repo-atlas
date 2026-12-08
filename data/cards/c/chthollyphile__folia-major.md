@@ -1,6 +1,6 @@
 # chthollyphile/folia-major
 
-⭐ 14,133 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
+⭐ 14,182 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
 
 **以全屏歌词动画为核心的多源音乐播放器**
 

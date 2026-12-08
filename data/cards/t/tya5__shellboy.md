@@ -1,6 +1,6 @@
 # tya5/shellboy
 
-⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tya5/shellboy) · [官网](https://github.com/tya5/shellboy/blob/main/docs/guides/user-guide.md) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tya5/shellboy) · [官网](https://github.com/tya5/shellboy/blob/main/docs/guides/user-guide.md) · 个人维护
 
 **本地优先的终端 Agent：长时运行、可恢复、多线程协作**
 

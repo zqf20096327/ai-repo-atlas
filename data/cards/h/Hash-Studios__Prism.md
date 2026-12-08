@@ -1,6 +1,6 @@
 # Hash-Studios/Prism
 
-⭐ 682 · Dart · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/Hash-Studios/Prism) · [官网](https://play.google.com/store/apps/details?id=com.hash.prism) · 组织维护
+⭐ 683 · Dart · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/Hash-Studios/Prism) · [官网](https://play.google.com/store/apps/details?id=com.hash.prism) · 组织维护
 
 **面向 Android/iOS 的开源壁纸应用，含 AI 文生壁纸功能**
 

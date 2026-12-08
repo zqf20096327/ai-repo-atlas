@@ -1,6 +1,6 @@
 # StochasticTree/stochtree
 
-⭐ 78 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/StochasticTree/stochtree) · [官网](https://stochtree.ai/) · 组织维护
+⭐ 78 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/StochasticTree/stochtree) · [官网](https://stochtree.ai/) · 组织维护
 
 **构建随机树集成（BART/XBART）用于监督学习与因果推断**
 

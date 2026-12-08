@@ -1,6 +1,6 @@
 # tuirk/Kompl
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tuirk/Kompl) · [官网](https://kompl.wiki) · 个人维护
+⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tuirk/Kompl) · [官网](https://kompl.wiki) · 个人维护
 
 **自托管 LLM-wiki：把保存的内容编译成带引用的 wiki 并经 MCP 供 agent 查询**
 

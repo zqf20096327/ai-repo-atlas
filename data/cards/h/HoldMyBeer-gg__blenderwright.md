@@ -1,6 +1,6 @@
 # HoldMyBeer-gg/blenderwright
 
-⭐ 232 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/HoldMyBeer-gg/blenderwright) · [官网](https://blenderwright.holdmybeer.gg/) · 个人维护
+⭐ 248 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/HoldMyBeer-gg/blenderwright) · [官网](https://blenderwright.holdmybeer.gg/) · 个人维护
 
 **面向 AI 助手的 Blender MCP 服务器，自然语言驱动建模渲染**
 

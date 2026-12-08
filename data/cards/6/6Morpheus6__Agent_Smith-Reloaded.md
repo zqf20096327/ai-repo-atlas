@@ -1,6 +1,6 @@
 # 6Morpheus6/Agent_Smith-Reloaded
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/6Morpheus6/Agent_Smith-Reloaded) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/6Morpheus6/Agent_Smith-Reloaded) · 个人维护
 
 **本地优先的桌面自主编程 agent，接本地模型无需 API key**
 

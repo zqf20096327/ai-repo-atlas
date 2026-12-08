@@ -1,6 +1,6 @@
 # tum-pbs/ConFIG
 
-⭐ 126 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/ConFIG) · [官网](https://tum-pbs.github.io/ConFIG/) · 组织维护
+⭐ 127 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/ConFIG) · [官网](https://tum-pbs.github.io/ConFIG/) · 组织维护
 
 **多损失项优化的无冲突梯度方向方法库（ICLR2025 Spotlight）**
 

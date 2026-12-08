@@ -1,6 +1,6 @@
 # apistol78/traktor
 
-⭐ 595 · C++ · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apistol78/traktor) · 个人维护
+⭐ 595 · C++ · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/apistol78/traktor) · 个人维护
 
 **C++ 开源 3D 游戏引擎，内置编辑器与 MCP 服务器接入 AI**
 

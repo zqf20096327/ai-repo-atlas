@@ -1,6 +1,6 @@
 # Meeting-BaaS/speaking-meeting-bot
 
-⭐ 62 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Meeting-BaaS/speaking-meeting-bot) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Meeting-BaaS/speaking-meeting-bot) · 组织维护
 
 **基于 MeetingBaas 与 Pipecat 构建可加入线上会议的语音 AI 机器人**
 

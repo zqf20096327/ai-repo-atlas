@@ -1,6 +1,6 @@
 # Amal-David/awesome-jev
 
-⭐ 250 · Python · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/Amal-David/awesome-jev) · 个人维护
+⭐ 250 · Python · CC0-1.0 · 推送 2026-12-08 · [GitHub](https://github.com/Amal-David/awesome-jev) · 个人维护
 
 **Jev 生态策展清单：模型演示、SDK、技能与项目聚合**
 

@@ -1,6 +1,6 @@
 # Denys88/rl_games
 
-⭐ 1,413 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Denys88/rl_games) · 个人维护
+⭐ 1,413 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Denys88/rl_games) · 个人维护
 
 **面向 GPU 向量化仿真的强化学习训练库**
 

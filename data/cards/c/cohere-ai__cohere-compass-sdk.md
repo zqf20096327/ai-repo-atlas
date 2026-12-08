@@ -1,6 +1,6 @@
 # cohere-ai/cohere-compass-sdk
 
-⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cohere-ai/cohere-compass-sdk) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cohere-ai/cohere-compass-sdk) · 组织维护
 
 **对接 Compass 文档解析与索引的 Python SDK**
 

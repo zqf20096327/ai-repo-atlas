@@ -1,6 +1,6 @@
 # elastic/elastic-labs
 
-⭐ 1,143 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
+⭐ 1,143 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
 
 **Elastic 官方示例库：搜索/可观测/安全场景的笔记本与应用**
 

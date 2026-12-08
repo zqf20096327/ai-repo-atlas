@@ -1,6 +1,6 @@
 # vikotse/PaiMem
 
-⭐ 5 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vikotse/PaiMem) · 组织维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vikotse/PaiMem) · 组织维护 · 中文 README
 
 **为 LLM agent 提供可溯源长期记忆的检索服务**
 

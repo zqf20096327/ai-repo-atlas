@@ -1,10 +1,10 @@
 # lemonade-sdk/lemonade
 
-⭐ 6,361 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
+⭐ 6,376 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
 
-**本地 AI 服务器：在自有 GPU/NPU 上运行多模态本地模型**
+**本地 AI 服务器：在用户自己的 NPU/GPU 上运行 LLM 等多模态模型**
 
-Lemonade 提供两种形态：Lemonade Server 以服务形式安装，通过标准 OpenAI、Anthropic、Ollama API 供数百个应用连接；Embeddable Lemonade 为可打包进自有应用的二进制。支持文本生成、语音识别、TTS、图像/音频/3D 生成，模型格式覆盖 GGUF、FLM、ONNX，可从 Hugging Face 或 ModelScope 拉取，内置 Model Manager 与 CLI（run/pull/alias/backends）。提供 Windows/Linux/macOS/Docker/源码多种安装途径，由 AMD 赞助并针对 Ryzen AI、Radeon 等平台提供优化。
+Lemonade 提供两种形态：Lemonade Server 以 OpenAI、Anthropic、Ollama 兼容 API 暴露本地模型，可接入数百款应用；Embeddable Lemonade 是可打包进自有应用的可移植二进制。支持文本生成、语音识别、TTS、音频/图像/3D 生成与文本分类，模型格式覆盖 GGUF/FLM/ONNX，可从 Hugging Face 或 ModelScope 拉取。提供 Model Manager、模型别名与主备切换、Cloud Offload 路由到 OpenAI 兼容云提供商（实验性）。由社区维护，AMD 赞助，针对 Ryzen AI、Radeon 等硬件优化。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Lemonade 提供两种形态：Lemonade Server 以服务形式安装，通过标�
 
 ## 能力要点
 
-- 以 OpenAI/Anthropic/Ollama 标准 API 暴露本地模型（端口 http://localhost:13305/v1）
-- 支持 CPU、GPU（Vulkan/CUDA/ROCm/Metal）与 XDNA2 NPU 多后端推理引擎
-- 多模态：文本、whisper 语音识别、TTS、图像、音频与 3D 生成
-- 模型别名管理与 active-standby 故障切换；实验性 Cloud Offload 可路由到云端 OpenAI 兼容服务商
+- 通过标准 OpenAI/Anthropic/Ollama API 服务本地模型（端口 http://localhost:13305/v1）
+- 支持多模态：文本生成、whisper 语音识别、TTS、图像/音频/3D 生成、文本分类
+- 多后端多硬件支持：CPU/GPU/NPU，含 CUDA、ROCm、Vulkan、Metal 与 XDNA2 NPU
+- CLI 提供模型列表/下载/运行与别名主备故障切换
 
 ## 适用场景
 
-- 在自己的 PC 上私有免费地跑聊天、编程、语音与图像生成模型
-- 把本地模型接入 Open WebUI、Dify、AnythingLLM 等现有应用
-- 打包 Embeddable Lemonade 为自有应用提供本地 AI 能力
-- 在 AMD NPU/GPU 平台上获得针对 Ryzen AI 的优化推理
+- 在自己的 PC 上私密运行聊天、编码、语音与图像生成模型
+- 把本地 AI 能力通过 OpenAI 兼容 API 接入 Open WebUI、Dify 等应用
+- 将 Embeddable Lemonade 打包进自有应用提供本地多模态推理
+- 混合部署：本地模型搭配云端 OpenAI 兼容提供商路由
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L24: Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. U
 > L28: * **Lemonade Server** installs a service you can connect to hundreds of great apps using standard OpenAI, Anthropic
+> L112: Lemonade supports a wide variety of LLMs (**GGUF**, **FLM**, and **ONNX**), whisper, stable diffusion, etc. models
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c0b85ee8b24c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `530104dac4c0` · [字段定义](../../DATASET.md)*

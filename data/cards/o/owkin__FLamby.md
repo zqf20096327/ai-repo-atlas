@@ -1,6 +1,6 @@
 # owkin/FLamby
 
-⭐ 248 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/owkin/FLamby) · [官网](https://owkin.github.io/FLamby/) · 组织维护
+⭐ 249 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/owkin/FLamby) · [官网](https://owkin.github.io/FLamby/) · 组织维护
 
 **医疗跨孤岛联邦学习基准套件：7 个真实数据集与策略评测**
 

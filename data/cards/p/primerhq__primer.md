@@ -1,6 +1,6 @@
 # primerhq/primer
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
 
 **自托管的小型上下文优化 agent 舰队编排平台**
 

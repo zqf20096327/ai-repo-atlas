@@ -1,6 +1,6 @@
 # besidka/besidka
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 个人维护
 
 **自带 API Key 的开源 AI 聊天应用，按用量付费**
 

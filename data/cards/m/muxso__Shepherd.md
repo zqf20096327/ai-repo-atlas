@@ -1,6 +1,6 @@
 # muxso/Shepherd
 
-⭐ 15 · Rust · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/muxso/Shepherd) · 组织维护 · 中文 README
+⭐ 16 · Rust · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/muxso/Shepherd) · 组织维护 · 中文 README
 
 **监督 AI 开发全流程的工程平台：需求拆解、人工审批门与验证**
 

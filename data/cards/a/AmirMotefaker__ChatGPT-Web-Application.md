@@ -1,6 +1,6 @@
 # AmirMotefaker/ChatGPT-Web-Application
 
-⭐ 12 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/AmirMotefaker/ChatGPT-Web-Application) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Streamlit 的 ChatGPT 式网页聊天应用**
 

@@ -1,6 +1,6 @@
 # humansys/raise
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/humansys/raise) · [官网](https://raiseframework.ai) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/humansys/raise) · [官网](https://raiseframework.ai) · 组织维护
 
 **AI 辅助软件工程的确定性治理层：门禁+状态机+溯源**
 

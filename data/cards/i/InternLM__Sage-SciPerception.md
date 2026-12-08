@@ -1,6 +1,6 @@
 # InternLM/Sage-SciPerception
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
 
 **通过任务专用投影器把科学数据接入语言模型做分析预测**
 

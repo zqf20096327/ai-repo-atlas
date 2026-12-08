@@ -1,6 +1,6 @@
 # Exception-H/dsh-speak-plain
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Exception-H/dsh-speak-plain) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Exception-H/dsh-speak-plain) · 个人维护 · 中文 README
 
 **DSH 插件：把你选模型的最终回答润色成大白话**
 

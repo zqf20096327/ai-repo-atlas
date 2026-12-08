@@ -1,6 +1,6 @@
 # linedesk/taskdesk
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/linedesk/taskdesk) · [官网](https://linedesk.github.io/taskdesk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管后台 AI agent 平台：任务跑到完成才找你**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

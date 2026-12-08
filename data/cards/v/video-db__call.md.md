@@ -1,6 +1,6 @@
 # video-db/call.md
 
-⭐ 2,707 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
+⭐ 2,710 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
 
 **会议录制与实时转写桌面应用，供 agent 循环调用**
 

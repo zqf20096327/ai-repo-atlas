@@ -1,6 +1,6 @@
 # open-mmlab/labelbee
 
-⭐ 306 · TypeScript · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/open-mmlab/labelbee) · 组织维护 · 中文 README
+⭐ 307 · TypeScript · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/open-mmlab/labelbee) · 组织维护 · 中文 README
 
 **前端标注渲染与组件库，用于快速搭建数据标注应用**
 

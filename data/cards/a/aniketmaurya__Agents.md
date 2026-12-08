@@ -1,6 +1,6 @@
 # aniketmaurya/Agents
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/aniketmaurya/Agents) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aniketmaurya/Agents) · 个人维护
 
 **用开源 LLM 构建函数调用 Agent 工作流的框架**
 

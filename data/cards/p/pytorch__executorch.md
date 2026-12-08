@@ -1,6 +1,6 @@
 # pytorch/executorch
 
-⭐ 5,215 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pytorch/executorch) · [官网](https://executorch.ai) · 组织维护
+⭐ 5,216 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pytorch/executorch) · [官网](https://executorch.ai) · 组织维护
 
 **让开发者在手机/嵌入式设备本地运行 PyTorch AI 模型的运行时**
 

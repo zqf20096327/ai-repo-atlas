@@ -1,6 +1,6 @@
 # IstiN/flutter_agent_harness
 
-⭐ 92 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/IstiN/flutter_agent_harness) · [官网](https://fa1.dev) · 个人维护
+⭐ 92 · Dart · MIT · 推送 2026-12-08 · [GitHub](https://github.com/IstiN/flutter_agent_harness) · [官网](https://fa1.dev) · 个人维护
 
 **为 Dart/Flutter 开发者提供跨平台 AI agent 框架与终端编码 agent**
 

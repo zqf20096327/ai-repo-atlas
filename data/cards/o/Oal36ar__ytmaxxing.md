@@ -1,6 +1,6 @@
 # Oal36ar/ytmaxxing
 
-⭐ 8 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Oal36ar/ytmaxxing) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Oal36ar/ytmaxxing) · 个人维护
 
 **把 YouTube 长视频转成 AI agent 可用的技能与知识库的工具**
 

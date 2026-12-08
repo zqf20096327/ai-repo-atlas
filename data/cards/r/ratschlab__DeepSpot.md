@@ -1,6 +1,6 @@
 # ratschlab/DeepSpot
 
-⭐ 109 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/DeepSpot) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ratschlab/DeepSpot) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) · 组织维护
 
 **从H&E病理图像预测空间转录组学的深度学习模型**
 

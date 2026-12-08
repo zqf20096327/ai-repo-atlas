@@ -1,6 +1,6 @@
 # deepseek-ai/DeepJIT
 
-⭐ 490 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/deepseek-ai/DeepJIT) · 组织维护 · 中文 README
+⭐ 493 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/deepseek-ai/DeepJIT) · 组织维护 · 中文 README
 
 **给 C++/Python 扩展作者的 CUDA/昇腾内核 JIT 编译运行时**
 

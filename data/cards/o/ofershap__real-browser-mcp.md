@@ -1,6 +1,6 @@
 # ofershap/real-browser-mcp
 
-⭐ 61 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ofershap/real-browser-mcp) · 个人维护
+⭐ 62 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ofershap/real-browser-mcp) · 个人维护
 
 **让 AI 代理控制你已登录的真实 Chrome 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # byenzinoai/ComfyUI-Enzino-Video2Prompt
 
-⭐ 10 · Python · 推送 2026-11-21 · [GitHub](https://github.com/byenzinoai/ComfyUI-Enzino-Video2Prompt) · 个人维护
+⭐ 11 · Python · 推送 2026-11-21 · [GitHub](https://github.com/byenzinoai/ComfyUI-Enzino-Video2Prompt) · 个人维护
 
 **ComfyUI 节点：本地视觉模型把视频转写为 MiniMax H3 提示词**
 

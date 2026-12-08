@@ -1,6 +1,6 @@
 # datawhalechina/torch-rechub
 
-⭐ 1,248 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/datawhalechina/torch-rechub) · [官网](https://datawhalechina.github.io/torch-rechub/) · 组织维护 · 中文 README
+⭐ 1,248 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/torch-rechub) · [官网](https://datawhalechina.github.io/torch-rechub/) · 组织维护 · 中文 README
 
 **PyTorch 推荐系统学习与训练框架：教学+竞赛+小团队训练**
 

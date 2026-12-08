@@ -1,6 +1,6 @@
 # Somi-Project/Somi
 
-⭐ 29 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Somi-Project/Somi) · [官网](https://x.com/SomiProject) · 组织维护
+⭐ 30 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Somi-Project/Somi) · [官网](https://x.com/SomiProject) · 组织维护
 
 **本地自托管的桌面 AI agent 工作站：聊天/记忆/编码/语音/OCR**
 

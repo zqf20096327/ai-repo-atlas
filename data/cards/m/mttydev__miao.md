@@ -1,6 +1,6 @@
 # mttydev/miao
 
-⭐ 414 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
+⭐ 458 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
 **终端里的开源 AI 编码代理，自带会话与成本可见**
 

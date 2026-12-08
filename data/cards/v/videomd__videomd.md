@@ -1,6 +1,6 @@
 # videomd/videomd
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/videomd/videomd) · [官网](https://videomd.github.io/videomd/) · 组织维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/videomd/videomd) · [官网](https://videomd.github.io/videomd/) · 组织维护 · 中文 README
 
 **供 AI agent 分层读取视频拆解的开放格式与参考实现**
 

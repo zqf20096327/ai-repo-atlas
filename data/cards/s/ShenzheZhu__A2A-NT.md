@@ -1,6 +1,6 @@
 # ShenzheZhu/A2A-NT
 
-⭐ 32 · Python · 推送 2026-06-09 · [GitHub](https://github.com/ShenzheZhu/A2A-NT) · [官网](https://arxiv.org/abs/2506.00073) · 组织维护
+⭐ 33 · Python · 推送 2026-06-09 · [GitHub](https://github.com/ShenzheZhu/A2A-NT) · [官网](https://arxiv.org/abs/2506.00073) · 组织维护
 
 **面向研究者的 LLM 代理间消费市场谈判与交易基准**
 

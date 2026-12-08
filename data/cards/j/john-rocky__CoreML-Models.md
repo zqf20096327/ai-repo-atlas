@@ -1,6 +1,6 @@
 # john-rocky/CoreML-Models
 
-⭐ 1,903 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 1,904 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **面向 iOS/macOS 开发者的 Core ML 模型库目录**
 

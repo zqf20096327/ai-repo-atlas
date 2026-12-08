@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-email
 
-⭐ 58 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 60 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DSH 邮件插件：多账号收发与 AI 起草审批**
 

@@ -1,6 +1,6 @@
 # 0xHadyy/isl-python
 
-⭐ 482 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/0xHadyy/isl-python) · 个人维护
+⭐ 481 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/0xHadyy/isl-python) · 个人维护
 
 **个人学习笔记库：《统计学习导论》Python 实现与进度记录**
 

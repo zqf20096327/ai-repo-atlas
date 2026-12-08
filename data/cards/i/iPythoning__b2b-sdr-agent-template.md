@@ -1,6 +1,6 @@
 # iPythoning/b2b-sdr-agent-template
 
-⭐ 195 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/app) · 个人维护 · 中文 README
+⭐ 196 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/app) · 个人维护 · 中文 README
 
 **B2B 销售团队的 AI SDR 模板：六名数字工人跑完整销售流程**
 

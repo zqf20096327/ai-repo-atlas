@@ -1,6 +1,6 @@
 # keon/awesome-nlp
 
-⭐ 19,203 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/keon/awesome-nlp) · 个人维护
+⭐ 19,207 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/keon/awesome-nlp) · 个人维护
 
 **NLP 学习与研究资源的策展清单**
 

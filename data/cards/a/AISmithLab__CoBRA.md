@@ -1,6 +1,6 @@
 # AISmithLab/CoBRA
 
-⭐ 100 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/AISmithLab/CoBRA) · [官网](https://cobra.clawder.ai/) · 组织维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/AISmithLab/CoBRA) · [官网](https://cobra.clawder.ai/) · 组织维护 · 中文 README
 
 **科研工具包：用经典社科实验测量并调控 LLM agent 的认知偏差**
 

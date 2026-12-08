@@ -1,6 +1,6 @@
 # Farama-Foundation/Stable-Retro
 
-⭐ 1,045 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
+⭐ 1,045 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
 
 **为强化学习研究者把复古游戏转成 Gymnasium 环境**
 

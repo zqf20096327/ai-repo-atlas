@@ -1,6 +1,6 @@
 # openaeon/OpenAEON
 
-⭐ 91 · TypeScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/openaeon/OpenAEON) · [官网](http://docs.openaeon.ai) · 组织维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/openaeon/OpenAEON) · [官网](http://docs.openaeon.ai) · 组织维护 · 中文 README
 
 **自研认知循环架构的自主 agent 运行时：推理、记忆蒸馏与可观测控制台**
 

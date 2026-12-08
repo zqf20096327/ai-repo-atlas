@@ -1,6 +1,6 @@
 # Shishir435/ollama-client
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
 
 **浏览器侧边栏扩展：直接在浏览器中对话本地 LLM**
 

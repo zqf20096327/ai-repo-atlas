@@ -1,6 +1,6 @@
 # philffm/kaivo
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/philffm/kaivo) · [官网](http://kaivo.byphil.eu/) · 个人维护
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/philffm/kaivo) · [官网](http://kaivo.byphil.eu/) · 个人维护
 
 **浏览器阅读助手：本地或自选模型总结网页/PDF/YouTube**
 

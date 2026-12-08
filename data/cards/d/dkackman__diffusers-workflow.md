@@ -1,6 +1,6 @@
 # dkackman/diffusers-workflow
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
 
 **把 GPU 上的 Diffusers 封装成 agent 可驱动的任务引擎**
 

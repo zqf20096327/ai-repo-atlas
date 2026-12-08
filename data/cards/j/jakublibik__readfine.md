@@ -1,6 +1,6 @@
 # jakublibik/readfine
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/jakublibik/readfine) · [官网](https://readfine.app) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/jakublibik/readfine) · [官网](https://readfine.app) · 个人维护
 
 **自托管 RSS 阅读器，带过滤、相关性评分与可选 AI 摘要**
 

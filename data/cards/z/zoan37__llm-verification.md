@@ -1,6 +1,6 @@
 # zoan37/llm-verification
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zoan37/llm-verification) · [官网](https://zoan.space/llm-verification/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zoan37/llm-verification) · [官网](https://zoan.space/llm-verification/) · 个人维护
 
 **审计 LLM API 端点真伪并提供可验证推理回执协议**
 

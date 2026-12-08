@@ -1,6 +1,6 @@
 # NiuTrans/NLPBook
 
-⭐ 924 · 推送 2026-11-28 · [GitHub](https://github.com/NiuTrans/NLPBook) · 组织维护 · 中文 README
+⭐ 927 · 推送 2026-11-28 · [GitHub](https://github.com/NiuTrans/NLPBook) · 组织维护 · 中文 README
 
 **面向 NLP/深度学习学习者的神经网络与大模型教材**
 

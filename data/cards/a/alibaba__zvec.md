@@ -1,10 +1,10 @@
 # alibaba/zvec
 
-⭐ 16,321 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/alibaba/zvec) · [官网](https://zvec.org) · 组织维护 · 中文 README
+⭐ 16,323 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/alibaba/zvec) · [官网](https://zvec.org) · 组织维护 · 中文 README
 
-**嵌入式进程内向量数据库，面向应用开发者提供相似度检索**
+**嵌入应用内的轻量向量数据库，供开发者做相似度检索**
 
-以库形式直接嵌入应用的向量数据库，无需独立服务进程。提供稠密/稀疏向量索引、原生全文检索、以及向量相似度+全文+结构化过滤的混合查询；支持从内存到磁盘的多种索引类型（HNSW、IVF、DiskANN、RaBitQ 等）、WAL 持久化与多进程并发读。提供 Python/Node.js/Go/Rust/Java/Dart 六种语言的官方 SDK，覆盖 Linux/macOS/Windows/Android/iOS 平台。Python 需 64 位 3.10–3.14。
+进程内（in-process）向量数据库，以 SDK 库形式直接嵌入应用运行，无需独立服务器。功能覆盖稠密/稀疏向量索引、原生全文检索、向量+全文+结构化过滤的混合查询、WAL 持久化与多进程并发读。提供 Python/Node.js/Go/Rust/Java/Dart 六种官方 SDK，覆盖 Linux/macOS/Windows/Android/iOS 平台，另有面向人与 AI agent 的 zvec-grep 检索 CLI 和可视化调试工具 Zvec Studio。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@
 
 ## 能力要点
 
-- 进程内嵌入运行，纯本地、无服务、无配置
-- 稠密+稀疏向量与混合检索（向量+FTS+过滤）
-- WAL 持久化，进程崩溃或断电数据不丢失
-- 六语言官方 SDK，覆盖桌面、服务器与移动端
+- 进程内库形态：纯本地运行，无服务器、无配置
+- 稠密+稀疏向量、多向量查询，索引类型覆盖内存到磁盘（HNSW/IVF/DiskANN 等）
+- 混合检索：向量相似度、全文检索与结构化过滤融合于单次查询
+- 六种语言官方 SDK，覆盖移动端与边缘设备
 
 ## 适用场景
 
-- 为 RAG 应用提供本地向量存储与检索
-- 为 Agent 记录长期记忆数据
-- 在边缘设备或移动端离线运行语义搜索
-- 关键字与向量混合检索代码或文档
+- 在应用内本地存储与检索 embedding，无需部署独立数据库
+- 为 RAG 或 agent 记忆构建向量+全文混合检索层
+- 在边缘设备或移动端做本地相似度搜索
 
 ## 场景标签
 
-`向量数据库` `RAG` `语义搜索` `Agent 记忆` · 领域:Agent 开发
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L20: **Zvec** is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed directl
-> L41: - **Hybrid Search**: Fuse vector similarity, full-text search, and structured filters in a single query for precise
 > L44: - **Runs Anywhere**: As an in-process library, Zvec runs wherever your code runs — notebooks, servers, CLI tools, o
+> L52: |Python|`pip install zvec`|Source|
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `7164f075b921` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bcaec1192876` · [字段定义](../../DATASET.md)*

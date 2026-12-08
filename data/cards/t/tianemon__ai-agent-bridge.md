@@ -1,6 +1,6 @@
 # tianemon/ai-agent-bridge
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tianemon/ai-agent-bridge) · [官网](https://www.npmjs.com/package/@tianemon/ai-agent-bridge) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tianemon/ai-agent-bridge) · [官网](https://www.npmjs.com/package/@tianemon/ai-agent-bridge) · 个人维护 · 中文 README
 
 **读取其他 AI 编码工具会话的 CLI/MCP 桥接工具**
 

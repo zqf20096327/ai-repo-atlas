@@ -1,6 +1,6 @@
 # DataFog/datafog-python
 
-⭐ 81 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DataFog/datafog-python) · [官网](https://datafog.ai) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DataFog/datafog-python) · [官网](https://datafog.ai) · 组织维护
 
 **面向 AI agent 与 LLM 应用的离线 PII 检测与脱敏库**
 

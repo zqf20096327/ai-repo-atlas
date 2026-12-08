@@ -1,6 +1,6 @@
 # azrtydxb/Fastllm-proxy
 
-⭐ 110 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/azrtydxb/Fastllm-proxy) · [官网](https://fastllm.azrty.com/) · 个人维护
+⭐ 110 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/azrtydxb/Fastllm-proxy) · [官网](https://fastllm.azrty.com/) · 个人维护
 
 **面向自托管推理的低开销 LLM 网关/路由器**
 

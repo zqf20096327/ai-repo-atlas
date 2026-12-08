@@ -1,6 +1,6 @@
 # zcx960/AIA-selection-assistan
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/zcx960/AIA-selection-assistan) · 个人维护 · 中文 README
+⭐ 60 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/zcx960/AIA-selection-assistan) · 个人维护 · 中文 README
 
 **系统全局 AI 划词助手：划词、截图识图、接自定义 LLM API**
 

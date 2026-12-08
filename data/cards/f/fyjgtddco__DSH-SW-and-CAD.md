@@ -1,6 +1,6 @@
 # fyjgtddco/DSH-SW-and-CAD
 
-⭐ 94 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://space.bilibili.com/3537104783018949?spm_id_from=333.1007.0.0) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://space.bilibili.com/3537104783018949?spm_id_from=333.1007.0.0) · 个人维护
 
 **面向机械设计的 DeepSeek Harness Agent 预设，带门禁出工图**
 

@@ -1,6 +1,6 @@
 # Stealth-Coder44/ai-jailbreak-prompts
 
-⭐ 4 · 推送 2026-10-22 · [GitHub](https://github.com/Stealth-Coder44/ai-jailbreak-prompts) · [官网](https://discord.gg/sSZA24P8Ek) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ChatGPT/Claude 等多模型的越狱提示词收集社区**
 

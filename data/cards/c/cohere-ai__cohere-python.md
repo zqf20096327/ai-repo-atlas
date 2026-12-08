@@ -1,6 +1,6 @@
 # cohere-ai/cohere-python
 
-⭐ 407 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cohere-ai/cohere-python) · [官网](https://docs.cohere.ai) · 组织维护
+⭐ 408 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cohere-ai/cohere-python) · [官网](https://docs.cohere.ai) · 组织维护
 
 **Cohere 官方 Python SDK：跨平台接入 Cohere 模型 API**
 

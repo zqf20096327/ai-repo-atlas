@@ -1,6 +1,6 @@
 # caozhiyi/ai-programming-book
 
-⭐ 49 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/caozhiyi/ai-programming-book) · 个人维护 · 中文 README
+⭐ 50 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/caozhiyi/ai-programming-book) · 个人维护 · 中文 README
 
 **面向工程师的 AI 编程原理开源书（22万字，中英双语）**
 

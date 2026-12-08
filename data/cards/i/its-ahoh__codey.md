@@ -1,6 +1,6 @@
 # its-ahoh/codey
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
 
 **给开发者的多编码 agent 编排工作台，统一管理 Claude Code/Codex 等**
 

@@ -1,6 +1,6 @@
 # pytorch/docs
 
-⭐ 13 · HTML · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/pytorch/docs) · 组织维护
+⭐ 13 · HTML · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/pytorch/docs) · 组织维护
 
 **PyTorch 官方文档网站的自动生成源码仓库**
 

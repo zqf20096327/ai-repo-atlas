@@ -1,6 +1,6 @@
 # AIAnytime/Medical-RAG-using-Meditron-7B-LLM
 
-⭐ 62 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/Medical-RAG-using-Meditron-7B-LLM) · 个人维护
+⭐ 63 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/Medical-RAG-using-Meditron-7B-LLM) · 个人维护
 
 **基于 Meditron-7B 的医疗问答 RAG 应用**
 

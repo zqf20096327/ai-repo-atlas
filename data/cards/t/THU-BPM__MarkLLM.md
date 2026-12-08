@@ -1,6 +1,6 @@
 # THU-BPM/MarkLLM
 
-⭐ 1,097 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/THU-BPM/MarkLLM) · [官网](https://aclanthology.org/2024.emnlp-demo.7/) · 组织维护 · 中文 README
+⭐ 1,097 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/THU-BPM/MarkLLM) · [官网](https://aclanthology.org/2024.emnlp-demo.7/) · 组织维护 · 中文 README
 
 **面向 LLM 水印研究者与社区的开源水印工具包**
 

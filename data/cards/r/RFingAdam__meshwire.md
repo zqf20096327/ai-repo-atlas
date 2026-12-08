@@ -1,6 +1,6 @@
 # RFingAdam/meshwire
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RFingAdam/meshwire) · 个人维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/RFingAdam/meshwire) · 个人维护
 
 **让 MCP 客户端控制 Blender 的 MCP 服务器，含 225 个工具**
 

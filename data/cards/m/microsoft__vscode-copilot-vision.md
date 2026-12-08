@@ -1,6 +1,6 @@
 # microsoft/vscode-copilot-vision
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/vscode-copilot-vision) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/vscode-copilot-vision) · 组织维护
 
 **VS Code 扩展：让 GitHub Copilot 聊天支持图像输入与视觉问答**
 

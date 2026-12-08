@@ -1,6 +1,6 @@
 # Null-Square/null-agent
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 个人维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 个人维护
 
 **面向安全测试者的本地优先 AI 渗透测试平台**
 

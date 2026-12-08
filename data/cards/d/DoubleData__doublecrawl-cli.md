@@ -1,6 +1,6 @@
 # DoubleData/doublecrawl-cli
 
-⭐ 7 · 推送 2026-12-04 · [GitHub](https://github.com/DoubleData/doublecrawl-cli) · [官网](https://doublecrawl.com) · 组织维护
+⭐ 8 · 推送 2026-12-07 · [GitHub](https://github.com/DoubleData/doublecrawl-cli) · [官网](https://doublecrawl.com) · 组织维护
 
 **给终端脚本和 AI agent 提供网页抓取的命令行工具**
 

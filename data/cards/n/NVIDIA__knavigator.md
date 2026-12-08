@@ -1,6 +1,6 @@
 # NVIDIA/knavigator
 
-⭐ 91 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
+⭐ 91 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
 
 **面向 AI/ML 负载调度系统的 Kubernetes 测试与优化工具包**
 

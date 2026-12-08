@@ -1,6 +1,6 @@
 # Robin-WZQ/Awesome-Backdoor-on-LMMs
 
-⭐ 124 · 推送 2026-11-30 · [GitHub](https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs) · [官网](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176618816.64264497/v3) · 个人维护
+⭐ 124 · 推送 2026-12-07 · [GitHub](https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs) · [官网](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176618816.64264497/v3) · 个人维护
 
 **LMM 后门攻击与防御论文清单，服务安全研究者**
 

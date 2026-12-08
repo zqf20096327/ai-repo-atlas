@@ -1,6 +1,6 @@
 # Obyflow/obyflow
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Obyflow/obyflow) · [官网](https://obyflowapp.onrender.com) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Obyflow/obyflow) · [官网](https://obyflowapp.onrender.com) · 个人维护
 
 **CLI 优先的 AI 应用可观测性工具：本地追踪与 LLM 辅助根因排查**
 

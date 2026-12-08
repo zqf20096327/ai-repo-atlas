@@ -1,6 +1,6 @@
 # xx025/carrot
 
-⭐ 17,259 · 推送 2026-12-06 · [GitHub](https://github.com/xx025/carrot) · 个人维护 · 中文 README
+⭐ 17,260 · 推送 2026-12-06 · [GitHub](https://github.com/xx025/carrot) · 个人维护 · 中文 README
 
 **AI 工具导航目录：按场景分类的网站资源清单**
 

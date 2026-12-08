@@ -1,6 +1,6 @@
 # sgl-project/SpecForge
 
-⭐ 1,308 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sgl-project/SpecForge) · [官网](https://docs.sglang.ai/SpecForge/) · 组织维护
+⭐ 1,312 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sgl-project/SpecForge) · [官网](https://docs.sglang.ai/SpecForge/) · 组织维护
 
 **为 SGLang 训练投机解码模型的开源框架**
 

@@ -1,6 +1,6 @@
 # johnkklin/tw-legal-syllogism-workbench
 
-⭐ 9 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/johnkklin/tw-legal-syllogism-workbench) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/johnkklin/tw-legal-syllogism-workbench) · 个人维护 · 中文 README
 
 **台湾法学三段论推演工作台：本地法规 RAG 生成分析初稿**
 

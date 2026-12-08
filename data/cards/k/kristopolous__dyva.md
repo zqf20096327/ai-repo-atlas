@@ -1,6 +1,6 @@
 # kristopolous/dyva
 
-⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kristopolous/dyva) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kristopolous/dyva) · 个人维护
 
 **路由到公网 Ollama/vLLM 等推理主机的动态代理**
 

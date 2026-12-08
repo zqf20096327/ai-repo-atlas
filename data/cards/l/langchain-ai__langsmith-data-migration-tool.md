@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-data-migration-tool
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/langsmith-data-migration-tool) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langsmith-data-migration-tool) · 组织维护
 
 **LangSmith 实例间数据迁移 CLI：迁移用户/数据集/实验/提示词等**
 

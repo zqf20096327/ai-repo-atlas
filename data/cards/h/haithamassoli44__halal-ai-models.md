@@ -1,6 +1,6 @@
 # haithamassoli44/halal-ai-models
 
-⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/haithamassoli44/halal-ai-models) · [官网](https://haithamassoli44.github.io/halal-ai-models/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向穆斯林友好媒体需求的开放 AI 模型选型清单（292 个）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

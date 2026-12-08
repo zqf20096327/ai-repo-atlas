@@ -1,6 +1,6 @@
 # hiDaDeng/cntext
 
-⭐ 473 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
+⭐ 474 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
 
 **面向计算社会科学研究者的中文文本分析 Python 库**
 

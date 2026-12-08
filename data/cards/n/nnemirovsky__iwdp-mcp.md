@@ -1,6 +1,6 @@
 # nnemirovsky/iwdp-mcp
 
-⭐ 22 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nnemirovsky/iwdp-mcp) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nnemirovsky/iwdp-mcp) · [官网](https://nemirovsky.dev/projects/iwdp-mcp/) · 个人维护
 
 **让 AI agent 调试 iOS Safari 的 MCP server + CLI**
 

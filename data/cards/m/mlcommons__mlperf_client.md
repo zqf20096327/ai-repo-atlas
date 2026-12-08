@@ -1,6 +1,6 @@
 # mlcommons/mlperf_client
 
-⭐ 98 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mlcommons/mlperf_client) · [官网](https://mlcommons.org/benchmarks/client/) · 组织维护
+⭐ 99 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mlcommons/mlperf_client) · [官网](https://mlcommons.org/benchmarks/client/) · 组织维护
 
 **测量 PC 端 ML 推理性能的基准测试工具**
 

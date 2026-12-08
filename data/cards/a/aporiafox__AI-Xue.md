@@ -1,6 +1,6 @@
 # aporiafox/AI-Xue
 
-⭐ 10 · Typst · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aporiafox/AI-Xue) · [官网](https://aporiafox.github.io/AI-Xue/) · 个人维护 · 中文 README
+⭐ 459 · Typst · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aporiafox/AI-Xue) · [官网](https://aporiafox.github.io/AI-Xue/) · 个人维护 · 中文 README
 
 **面向高中生的开源 AI 通识教材（上下两册，Typst 源码+PDF）**
 

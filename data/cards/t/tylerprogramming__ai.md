@@ -1,6 +1,6 @@
 # tylerprogramming/ai
 
-⭐ 1,193 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/tylerprogramming/ai) · 个人维护
+⭐ 1,193 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tylerprogramming/ai) · 个人维护
 
 **YouTube 频道配套的 AI Agent 框架教程与示例代码库**
 

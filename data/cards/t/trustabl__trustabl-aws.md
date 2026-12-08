@@ -1,6 +1,6 @@
 # trustabl/trustabl-aws
 
-⭐ 52 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/trustabl/trustabl-aws) · 组织维护
+⭐ 52 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/trustabl-aws) · 组织维护
 
 **在 AWS CI/CD 中扫描 AI Agent 仓库的可靠性问题**
 

@@ -1,6 +1,6 @@
 # voidixyn/glassbrain
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/voidixyn/glassbrain) · [官网](https://voidixyn.github.io/glassbrain/) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/voidixyn/glassbrain) · [官网](https://voidixyn.github.io/glassbrain/) · 个人维护
 
 **查看与比对 agent 知识图谱的可视化与 diff 工具**
 

@@ -1,6 +1,6 @@
 # None9527/NofyAgents
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
 **声明式 Agent 编排框架：让 coding agent 通过 CLI/MCP 构建并运行其他 agent**
 

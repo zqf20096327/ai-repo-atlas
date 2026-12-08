@@ -1,6 +1,6 @@
 # xiongQvQ/-b2b-lead-hunter-skill
 
-⭐ 43 · Python · 推送 2026-11-05 · [GitHub](https://github.com/xiongQvQ/-b2b-lead-hunter-skill) · [官网](https://b2binsights.io/) · 个人维护 · 中文 README
+⭐ 44 · Python · 推送 2026-11-05 · [GitHub](https://github.com/xiongQvQ/-b2b-lead-hunter-skill) · [官网](https://b2binsights.io/) · 个人维护 · 中文 README
 
 **给外贸业务方做客户挖掘与开发信发送的 AI 技能包**
 

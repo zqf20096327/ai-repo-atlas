@@ -1,6 +1,6 @@
 # nexus-research-lab/nexus
 
-⭐ 167 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
+⭐ 167 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
 
 **面向个人与研究团队的多 Agent 协作工作台平台**
 

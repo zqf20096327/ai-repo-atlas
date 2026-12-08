@@ -1,6 +1,6 @@
 # cLin-c/paper-skill
 
-⭐ 155 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/cLin-c/paper-skill) · 个人维护 · 中文 README
+⭐ 156 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/cLin-c/paper-skill) · 个人维护 · 中文 README
 
 **面向中文科研作者的学术论文写作与投稿 Claude Code 提示词技能**
 

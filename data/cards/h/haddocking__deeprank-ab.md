@@ -1,6 +1,6 @@
 # haddocking/deeprank-ab
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-07-29 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
 
 **抗体-抗原对接模型打分工具：预测 DockQ 分数**
 

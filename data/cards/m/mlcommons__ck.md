@@ -1,6 +1,6 @@
 # mlcommons/ck
 
-⭐ 651 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/mlcommons/ck) · [官网](https://cTuning.ai/project/cmeta) · 组织维护
+⭐ 651 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlcommons/ck) · [官网](https://cTuning.ai/project/cmeta) · 组织维护
 
 **MLCommons 维护的 ML/MLOps 自动化框架，自动化运行与基准测试**
 

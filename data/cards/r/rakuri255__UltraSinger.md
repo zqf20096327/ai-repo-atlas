@@ -1,6 +1,6 @@
 # rakuri255/UltraSinger
 
-⭐ 571 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
+⭐ 572 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
 
 **从音乐自动生成 UltraStar 歌词音符与 MIDI 的卡拉OK制作工具**
 

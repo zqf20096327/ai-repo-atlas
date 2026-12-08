@@ -1,6 +1,6 @@
 # asf0/libstrix
 
-⭐ 25 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/asf0/libstrix) · 个人维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/asf0/libstrix) · 个人维护
 
 **AMD Strix Halo 上加速 vLLM 推理的 HIP 内核插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

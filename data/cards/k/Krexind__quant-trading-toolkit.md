@@ -1,6 +1,6 @@
 # Krexind/quant-trading-toolkit
 
-⭐ 10 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krexind/quant-trading-toolkit) · 个人维护
+⭐ 10 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krexind/quant-trading-toolkit) · 个人维护
 
 **为量化交易者提供技术指标策略脚本与可插拔回测框架**
 

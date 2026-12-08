@@ -1,6 +1,6 @@
 # lexy-ai/lexy
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/lexy-ai/lexy) · [官网](https://getlexy.com) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lexy-ai/lexy) · [官网](https://getlexy.com) · 组织维护
 
 **为 AI 应用提供数据管道与存储的平台（RAG/记忆/结构化提取）**
 

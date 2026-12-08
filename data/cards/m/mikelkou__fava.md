@@ -1,6 +1,6 @@
 # mikelkou/fava
 
-⭐ 43 · Jupyter Notebook · MIT · 推送 2026-11-09 · [GitHub](https://github.com/mikelkou/fava) · 组织维护
+⭐ 43 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mikelkou/fava) · 组织维护
 
 **用变分自编码器从组学数据构建蛋白质关联网络的方法**
 

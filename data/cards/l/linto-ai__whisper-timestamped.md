@@ -1,6 +1,6 @@
 # linto-ai/whisper-timestamped
 
-⭐ 2,864 · Python · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/linto-ai/whisper-timestamped) · 组织维护
+⭐ 2,865 · Python · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/linto-ai/whisper-timestamped) · 组织维护
 
 **为 Whisper 转录添加词级时间戳与置信度的 Python 扩展**
 

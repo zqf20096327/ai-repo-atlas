@@ -1,6 +1,6 @@
 # microsoft/ai-audio-descriptions
 
-⭐ 56 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/microsoft/ai-audio-descriptions) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/microsoft/ai-audio-descriptions) · 组织维护
 
 **用 AI 为视频生成可编辑的音频描述（无障碍旁白）草稿**
 

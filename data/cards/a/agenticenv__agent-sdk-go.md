@@ -1,6 +1,6 @@
 # agenticenv/agent-sdk-go
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agenticenv/agent-sdk-go) · [官网](https://docs.agenticenv.ai/) · 组织维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agenticenv/agent-sdk-go) · [官网](https://docs.agenticenv.ai/) · 组织维护
 
 **Go 语言 AI agent 持久化执行 SDK：崩溃后恢复运行**
 

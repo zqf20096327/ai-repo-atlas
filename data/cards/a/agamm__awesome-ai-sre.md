@@ -1,6 +1,6 @@
 # agamm/awesome-ai-sre
 
-⭐ 153 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/agamm/awesome-ai-sre) · [官网](https://github.com/agamm/awesome-ai-sre) · 个人维护
+⭐ 154 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/agamm/awesome-ai-sre) · [官网](https://github.com/agamm/awesome-ai-sre) · 个人维护
 
 **AI 驱动的 SRE 工具与平台策展清单（100+ 条）**
 

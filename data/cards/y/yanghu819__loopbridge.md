@@ -1,6 +1,6 @@
 # yanghu819/loopbridge
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/yanghu819/loopbridge) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/yanghu819/loopbridge) · 个人维护
 
 **循环语言模型的预填充/解码循环数解耦适配器，含训练评测代码**
 

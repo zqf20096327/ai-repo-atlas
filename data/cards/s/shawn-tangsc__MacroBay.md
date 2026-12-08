@@ -1,6 +1,6 @@
 # shawn-tangsc/MacroBay
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
+⭐ 143 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
 
 **面向加密交易者的桌面行情仪表盘，AI 分析附来源与截止时间**
 

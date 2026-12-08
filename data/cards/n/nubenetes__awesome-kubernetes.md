@@ -1,6 +1,6 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
 **云原生与 Kubernetes 资源策展档案（21,000+ 链接）**
 

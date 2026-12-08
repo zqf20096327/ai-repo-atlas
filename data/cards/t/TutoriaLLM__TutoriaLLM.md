@@ -1,6 +1,6 @@
 # TutoriaLLM/TutoriaLLM
 
-⭐ 304 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TutoriaLLM/TutoriaLLM) · [官网](https://tutoriallm.com) · 组织维护
+⭐ 304 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TutoriaLLM/TutoriaLLM) · [官网](https://tutoriallm.com) · 组织维护
 
 **面向 K-12 的自托管 LLM 编程学习平台**
 

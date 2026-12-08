@@ -1,6 +1,6 @@
 # rozx/Tsukuyomi
 
-⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rozx/Tsukuyomi) · [官网](https://tsukuyomi.rozx.moe/) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rozx/Tsukuyomi) · [官网](https://tsukuyomi.rozx.moe/) · 个人维护 · 中文 README
 
 **给小说读者的 AI 导入、阅读与翻译工作台**
 

@@ -1,6 +1,6 @@
 # GuyOnWifi/vllm-ladder
 
-⭐ 130 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
+⭐ 151 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
 
 **逐步构建的教学型 LLM 推理引擎（Qwen3-0.6B）**
 

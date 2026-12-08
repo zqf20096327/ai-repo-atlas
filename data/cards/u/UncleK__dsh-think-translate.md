@@ -1,6 +1,6 @@
 # UncleK/dsh-think-translate
 
-⭐ 91 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
+⭐ 91 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
 
 **DeepSeek Harness Web UI 的推理链/任务卡/答案多语言翻译插件**
 

@@ -1,6 +1,6 @@
 # ActiveCampaign/postmark-mcp
 
-⭐ 65 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ActiveCampaign/postmark-mcp) · [官网](https://postmarkapp.com/lp/mcp) · 组织维护
+⭐ 66 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ActiveCampaign/postmark-mcp) · [官网](https://postmarkapp.com/lp/mcp) · 组织维护
 
 **Postmark 官方 MCP 服务器：让 AI 助手收发与诊断事务邮件**
 

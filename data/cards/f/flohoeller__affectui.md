@@ -1,6 +1,6 @@
 # flohoeller/affectui
 
-⭐ 1,155 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
+⭐ 1,173 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
 
 **给开发者提供展示 agent 运行状态的 React 组件库**
 

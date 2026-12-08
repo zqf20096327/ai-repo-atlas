@@ -1,6 +1,6 @@
 # NerverDevs/nervecenter
 
-⭐ 878 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
+⭐ 905 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
 
 **面向 CLI 用户的多厂商模型代理服务器与账号接入管理**
 

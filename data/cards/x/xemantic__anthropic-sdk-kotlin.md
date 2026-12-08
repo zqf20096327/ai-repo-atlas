@@ -1,6 +1,6 @@
 # xemantic/anthropic-sdk-kotlin
 
-⭐ 67 · Kotlin · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/xemantic/anthropic-sdk-kotlin) · 个人维护
+⭐ 67 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xemantic/anthropic-sdk-kotlin) · 个人维护
 
 **面向 Kotlin 多平台的非官方 Anthropic SDK**
 

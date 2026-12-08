@@ -1,6 +1,6 @@
 # bide-ai/bide
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/bide-ai/bide) · [官网](https://bide-ai.com) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bide-ai/bide) · [官网](https://bide-ai.com) · 组织维护
 
 **给金融等高风险场景的 Go 开发者构建可审计的持久化 AI Agent**
 

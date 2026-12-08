@@ -1,6 +1,6 @@
 # j4flmao/agent-skills
 
-⭐ 49 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/j4flmao/agent-skills) · 个人维护
+⭐ 50 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/j4flmao/agent-skills) · 个人维护
 
 **587 个软件开发的 agent 技能清单，供编程 agent 安装**
 

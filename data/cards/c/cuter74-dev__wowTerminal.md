@@ -1,6 +1,6 @@
 # cuter74-dev/wowTerminal
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cuter74-dev/wowTerminal) · [官网](https://wowterminal.oopnwow.com/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cuter74-dev/wowTerminal) · [官网](https://wowterminal.oopnwow.com/) · 个人维护
 
 **带 AI 助手的 SSH/SFTP 终端桌面应用**
 

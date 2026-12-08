@@ -1,6 +1,6 @@
 # dipakkr/awesome-ai-engineering
 
-⭐ 22,685 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/dipakkr/awesome-ai-engineering) · 个人维护
+⭐ 22,694 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/dipakkr/awesome-ai-engineering) · 个人维护
 
 **面向学生与初级开发者的 AI/编程学习资源清单**
 

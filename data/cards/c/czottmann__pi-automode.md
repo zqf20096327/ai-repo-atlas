@@ -1,6 +1,6 @@
 # czottmann/pi-automode
 
-⭐ 236 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/czottmann/pi-automode) · [官网](https://npmx.dev/package/@czottmann/pi-automode) · 个人维护
+⭐ 238 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/czottmann/pi-automode) · [官网](https://npmx.dev/package/@czottmann/pi-automode) · 个人维护
 
 **为 Pi 编码 agent 提供 Claude Code 式自动模式的守门扩展**
 

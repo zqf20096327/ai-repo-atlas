@@ -1,6 +1,6 @@
 # vertopolkaLF/codex-minibar
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
 
 **Windows/Linux 托盘工具：聚合显示 AI 订阅用量与重置时间**
 

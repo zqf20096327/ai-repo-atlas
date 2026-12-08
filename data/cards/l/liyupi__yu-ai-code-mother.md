@@ -1,6 +1,6 @@
 # liyupi/yu-ai-code-mother
 
-⭐ 2,007 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-ai-code-mother) · [官网](https://www.codefather.cn/course/1948291549923344386) · 组织维护 · 中文 README
+⭐ 2,010 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-ai-code-mother) · [官网](https://www.codefather.cn/course/1948291549923344386) · 组织维护 · 中文 README
 
 **面向开发者的开源 AI 零代码应用生成平台**
 

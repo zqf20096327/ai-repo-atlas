@@ -1,6 +1,6 @@
 # ucsandman/DashClaw
 
-⭐ 319 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ucsandman/DashClaw) · [官网](https://www.dashclaw.io/) · 个人维护
+⭐ 320 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ucsandman/DashClaw) · [官网](https://www.dashclaw.io/) · 个人维护
 
 **为无人值守 AI agent 提供远程审批、策略拦截与执行留痕**
 

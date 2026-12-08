@@ -1,6 +1,6 @@
 # thingctx/thingctx
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/thingctx/thingctx) · [官网](https://thingctx.com) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/thingctx/thingctx) · [官网](https://thingctx.com) · 个人维护
 
 **把 API/设备描述转为 AI agent 工具的 Python 库，按操作授权**
 

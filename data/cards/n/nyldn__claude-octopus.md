@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,545 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,554 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
-**给 Claude Code 用户提供多模型交叉审查的插件：比对分歧再交付**
+**Claude Code 多模型协同插件：让多个模型交叉审查同一任务**
 
-以 Claude Code 为主宿的插件，同时可装到 Codex CLI、Cursor（经 MCP）、OpenCode、Factory Droid。默认休眠，仅当用户显式调用 /octo:* 命令时激活；接入最多 12 个外部模型服务，在研究与编码任务上做多模型对抗审查，75% 共识门标记分歧。含 31 个角色 persona、56 个斜杠命令、64 个技能模块，支持会话间持久记忆与 Dark Factory 自动流水线。要求 Claude Code v2.1.14+，原生支持 Linux/macOS，Windows 需经 WSL 或 SSH。
+以 Claude Code 为主宿主的插件，支持接入 12 个外部模型提供方（Codex、Copilot、Ollama、OpenRouter、Qwen 等），在用户显式调用 /octo:* 命令时让多个模型对同一研究、设计或编码任务给出意见，并以 75% 共识门标注分歧。默认不介入普通请求；含 31 个角色化 agent、56 个命令、64 个技能，支持跨会话持久记忆与 Dark Factory 自主流水线模式。要求 Claude Code v2.1.14+，Linux/macOS 原生运行，Windows 需经 WSL 或 SSH。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 接入 12 个外部模型服务，多模型意见分歧经 75% 共识门标记
-- 默认休眠、显式 /octo:* 才激活，普通请求不路由到 Octopus
-- 31 persona / 56 命令 / 64 技能的工作流模块体系
-- 支持 claude-mem、agentmemory、deja-vu 跨会话持久记忆
+- 接入 12 个外部模型提供方，内置 Claude Code 主宿主，零外部提供方即可启动
+- 75% 共识门在交付前标记多模型分歧
+- 31 个角色化 agent、56 个命令、64 个可复用技能模块
+- 支持 Claude Code、Codex CLI、Cursor（MCP）、OpenCode、Factory Droid 等多种宿主安装
 
 ## 适用场景
 
-- 交付前让多个模型交叉审查代码，暴露单一模型的盲点
-- 按任务选用架构、调试、TDD 等专用工作流
-- 输入 spec 后由 Dark Factory 自动跑完研发交付流水线
-- 在 Codex、Cursor、OpenCode 等不同宿主中复用同一套技能
+- 交付代码前用多个模型交叉审查以暴露分歧
+- 让多个模型对同一架构或设计问题给出对比意见
+- 在 Claude Code 中按任务选用专门工作流（架构、调试、TDD）
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a2b8f374d9d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4a3dee8831c5` · [字段定义](../../DATASET.md)*

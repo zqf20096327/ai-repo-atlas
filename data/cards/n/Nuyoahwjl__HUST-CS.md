@@ -1,6 +1,6 @@
 # Nuyoahwjl/HUST-CS
 
-⭐ 160 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Nuyoahwjl/HUST-CS) · [官网](https://1037.wiki) · 个人维护 · 中文 README
+⭐ 161 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Nuyoahwjl/HUST-CS) · [官网](https://1037.wiki) · 个人维护 · 中文 README
 
 **华科计算机课程资料存档：笔记、代码、实验报告与课件**
 

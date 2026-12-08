@@ -1,6 +1,6 @@
 # gethnet/litellm-connector-copilot
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/gethnet/litellm-connector-copilot) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/gethnet/litellm-connector-copilot) · 个人维护
 
 **VS Code 扩展：把 LiteLLM 代理上的多模型接入 Copilot Chat**
 

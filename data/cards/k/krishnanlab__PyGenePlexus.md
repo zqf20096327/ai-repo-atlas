@@ -1,6 +1,6 @@
 # krishnanlab/PyGenePlexus
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/krishnanlab/PyGenePlexus) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/krishnanlab/PyGenePlexus) · 组织维护
 
 **基于网络的基因功能相似性分类与全基因组预测 Python 库**
 

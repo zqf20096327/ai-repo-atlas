@@ -1,6 +1,6 @@
 # get-mcp-ads/meta-ads-mcp-server
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/get-mcp-ads/meta-ads-mcp-server) · [官网](https://www.getmcpads.com/tools/meta-ads) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/get-mcp-ads/meta-ads-mcp-server) · [官网](https://www.getmcpads.com/tools/meta-ads) · 组织维护
 
 **面向 MCP 客户端的 Meta 广告账户查询与修改工具服务器**
 

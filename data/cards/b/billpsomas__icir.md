@@ -1,6 +1,6 @@
 # billpsomas/icir
 
-⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/billpsomas/icir) · [官网](https://vrg.fel.cvut.cz/icir/) · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/billpsomas/icir) · [官网](https://vrg.fel.cvut.cz/icir/) · 组织维护
 
 **面向研究者的实例级组合图像检索论文实现与基准数据集**
 

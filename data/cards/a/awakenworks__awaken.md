@@ -1,6 +1,6 @@
 # awakenworks/awaken
 
-⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护
+⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护
 
 **自托管持久化 AI Agent 平台，可内嵌 Rust SDK 运行**
 

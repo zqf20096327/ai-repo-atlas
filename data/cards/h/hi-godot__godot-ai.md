@@ -1,6 +1,6 @@
 # hi-godot/godot-ai
 
-⭐ 3,952 · GDScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hi-godot/godot-ai) · 组织维护
+⭐ 3,966 · GDScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hi-godot/godot-ai) · 组织维护
 
 **将 MCP 客户端接入 Godot 编辑器的 MCP 服务器与工具集**
 

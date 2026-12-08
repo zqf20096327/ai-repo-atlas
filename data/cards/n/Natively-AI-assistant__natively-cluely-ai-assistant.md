@@ -1,10 +1,10 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,464 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,472 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**开源 AI 会议助手与面试 copilot，本地转录与笔记**
+**本地运行的 AI 面试辅助与会议记录助手，免机器人入会**
 
-桌面应用，实时转录会议与面试音频并在悬浮层给出回答，同时作为无 bot 的 AI 会议笔记工具：录制本机音频、生成总结、行动项与跟进邮件草稿，支持 Zoom/Google Meet/Teams。语音识别在本地运行（ONNX 模型、Apple Speech），LLM 可走内置套餐、自带 API key 或本地 Ollama；本地 RAG 用 SQLite 向量检索历史会议。macOS 12+ 或 Windows 10/11，30 分钟免费试用，付费套餐自 $8/月起，源码可见。
+面向求职者与会议参与者的桌面应用：从本机采集音频（无需机器人加入 Zoom/Google Meet/Teams），实时转写并生成会议纪要、行动项、跟进邮件草稿；面试场景下通过快捷键截屏并在悬浮窗中给出解题思路与代码。语音识别在设备端运行（ONNX 优化的 Whisper/Moonshine/Parakeet 模型，CoreML/Metal/DirectML 加速），本地 RAG 用 SQLite 向量检索历史会议。可用内置订阅、自带 API key 或 Ollama 本地模型，个人/教育/非商业用途免费，商业用途需付费计划。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 Whisper/Moonshine/Parakeet STT，支持 CoreML/Metal/DirectML 加速
-- 本地 RAG 记忆与可选 embeddings/rerankers（Gemini/OpenAI/Voyage/Jina/本地）
-- 9 种内置模式 persona 与 29 种笔记模板（部分为 Pro）
-- 隐身模式：对屏幕共享、Dock、任务栏隐藏
+- 设备端语音转写：Whisper、Moonshine、Parakeet 等 ONNX 模型，25 种语言
+- 无机器人会议记录：本机采集麦克风与系统音频，实时转写并生成纪要
+- 悬浮窗面试辅助：快捷键截屏后给出思路、代码与复杂度分析
+- 本地 RAG：SQLite 向量检索，支持跨历史会议提问与 PDF/DOCX 上下文
 
 ## 适用场景
 
-- 面试中实时获取回答与系统设计图示
-- 会议结束后自动生成笔记、行动项与跟进邮件
-- 跨历史会议提问并导出 Markdown/PDF 等格式
-- 完全离线运行以满足数据不出本机的需求
+- 面试中实时获取解题思路与代码参考
+- 会议结束后自动生成纪要、行动项与跟进邮件
+- 课上录音并按讲义文件做严格出处的问答
+- 用 Ollama 本地模型与设备端转写保持数据不出本机
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L90: Natively is a full AI meeting note taker too, in the same app. It records the call from your own computer (your mic
-> L120: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
-> L135: - **Local RAG Memory:** We embed your meetings locally using SQLite vector search so you can ask, "What did John s
+> L98: Natively is a full AI meeting note taker too, in the same app. It records the call from your own computer (your mic
+> L107: - **Runs your way:** fully on your computer with Ollama and on-device speech, on your own API key with no subscrip
+> L128: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `99065f24d814` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `497ee5ced5f7` · [字段定义](../../DATASET.md)*

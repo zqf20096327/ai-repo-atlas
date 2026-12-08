@@ -1,6 +1,6 @@
 # kaifcoder/gemini_multipdf_chat
 
-⭐ 225 · Python · MIT · 推送 2025-12-12 · [GitHub](https://github.com/kaifcoder/gemini_multipdf_chat) · [官网](https://gmultichat.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Gemini 的多 PDF 对话问答应用（Streamlit）**
 
@@ -11,7 +11,7 @@ Streamlit 网页应用：用户上传多个 PDF 文件，应用提取文本并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

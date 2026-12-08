@@ -1,6 +1,6 @@
 # Tejas-TA/predikit
 
-⭐ 994 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Tejas-TA/predikit) · [官网](https://pypi.org/project/predikit/) · 个人维护
+⭐ 993 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Tejas-TA/predikit) · [官网](https://pypi.org/project/predikit/) · 个人维护
 
 **把 sklearn/XGBoost 模型包装成 LLM agent 可调用工具的 Python 库**
 

@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 53 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/) · 个人维护 · 中文 README
+⭐ 57 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
 **Windows/macOS 桌面工具，一键在 Google Colab 部署视频模型与 LLM 代理**
 

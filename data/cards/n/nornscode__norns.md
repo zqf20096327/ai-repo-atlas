@@ -1,6 +1,6 @@
 # nornscode/norns
 
-⭐ 12 · Elixir · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
+⭐ 12 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
 
 **长时间运行 Agent 的编排运行时：崩溃/部署不中断**
 

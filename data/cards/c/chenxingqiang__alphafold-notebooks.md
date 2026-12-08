@@ -1,6 +1,6 @@
 # chenxingqiang/alphafold-notebooks
 
-⭐ 30 · Python · 推送 2026-12-03 · [GitHub](https://github.com/chenxingqiang/alphafold-notebooks) · 个人维护 · 中文 README
+⭐ 30 · Python · 推送 2026-12-08 · [GitHub](https://github.com/chenxingqiang/alphafold-notebooks) · 个人维护 · 中文 README
 
 **AlphaFold/Boltz 蛋白质模型微调框架与算法笔记本合集**
 

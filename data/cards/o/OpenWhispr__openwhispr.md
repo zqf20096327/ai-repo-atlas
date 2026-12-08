@@ -1,10 +1,10 @@
 # OpenWhispr/openwhispr
 
-⭐ 12,709 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OpenWhispr/openwhispr) · [官网](https://openwhispr.com) · 组织维护
+⭐ 12,756 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/OpenWhispr/openwhispr) · [官网](https://openwhispr.com) · 组织维护
 
-**跨平台语音转文字桌面应用：本地/云端听写与会议转写**
+**隐私优先的桌面语音转文字听写应用，支持本地与云模型**
 
-Electron 桌面应用，按全局热键说话即在光标处粘贴文字，支持听写翻译、会议自动检测与说话人分离、笔记语义搜索、音频文件导入转写。转录可选本地模型（Whisper/Parakeet 等，音频不出设备）或云服务（自带 API key）。核心功能本地可用且无账号无字数限制；官方云服务提供 2,000 词/周免费额度，更多功能需付费订阅。提供 macOS/Windows/Linux 安装包及移动端应用。
+桌面端语音听写应用：按全局热键说话，文字粘贴到光标处，覆盖听写、翻译听写、会议转写（说话人分离与声纹标注）、笔记、团队空间与音频文件导入。核心可完全离线运行，本地语音模型包括 OpenWhispr Ribbon 1、Whisper、Parakeet、Cohere Transcribe、Orukeet，音频不离开设备；也可用自带 API key 走云端。本地功能免费且无账户/字数限制，云端托管提供每周 2,000 词与每月 5 小时会议的免费额度，超出需付费计划。macOS/Windows 提供安装包，Linux 提供 AppImage/deb/rpm。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Electron 桌面应用，按全局热键说话即在光标处粘贴文字，支�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地离线转录（Whisper、Parakeet、Cohere、Orukeet），音频不离开设备
-- 内置语音助手可接入 GPT-5、Claude、Gemini、Groq、OpenRouter 或本地模型
-- 会议自动检测 Zoom/Teams/FaceTime，本地说话人分离与声纹识别
-- 本地 Whisper 支持 Metal、CUDA、Vulkan (AMD/Intel) GPU 加速
+- 本地离线转写模型（Ribbon 1、Whisper、Parakeet、Cohere、Orukeet），音频不出设备
+- 会议自动检测与本地说话人分离、声纹识别
+- 语音 AI 助手支持 GPT-5、Claude、Gemini、Groq、OpenRouter 及本地模型
+- 提供公共 API 与 MCP server 集成
 
 ## 适用场景
 
-- 按热键在任意应用中语音输入文字
-- 录制并转写线上会议并区分说话人
-- 导入音视频文件或 YouTube 链接批量转写
-- 在离线/隐私敏感环境下做语音转文字
+- 在任何应用中用热键口述并自动粘贴文字
+- 会议自动录制、转写并标注不同发言人
+- 批量转写已有音视频文件或 YouTube 链接
+- 完全离线环境下的私有语音转文字
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Electron 桌面应用，按全局热键说话即在光标处粘贴文字，支�
 
 > L12:  Privacy-first voice-to-text dictation with AI agents, meeting transcription, and notes. Cross-platform for macOS, 
 > L20: OpenWhispr turns your voice into text, notes, and actions from your desktop. Press a hotkey, speak, and your words 
-> L50: - **Local or cloud — your choice** — all core features (transcription, AI reasoning, speaker diarization, semantic 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cae453e0a53d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1e19798510ef` · [字段定义](../../DATASET.md)*

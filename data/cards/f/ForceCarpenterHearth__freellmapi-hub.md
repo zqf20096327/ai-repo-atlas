@@ -1,6 +1,6 @@
 # ForceCarpenterHearth/freellmapi-hub
 
-⭐ 212 · 推送 2026-12-04 · [GitHub](https://github.com/ForceCarpenterHearth/freellmapi-hub) · 个人维护
+⭐ 211 · 推送 2026-12-04 · [GitHub](https://github.com/ForceCarpenterHearth/freellmapi-hub) · 个人维护
 
 **一键运行的开源 LLM 网关 Windows 发行版，聚合免费供应商接口**
 

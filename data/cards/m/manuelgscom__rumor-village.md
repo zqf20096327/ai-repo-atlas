@@ -1,6 +1,6 @@
 # manuelgscom/rumor-village
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/rumor-village) · [官网](https://manuelgs.com/en/rumor-village/) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/rumor-village) · [官网](https://manuelgs.com/en/rumor-village/) · 个人维护 · 中文 README
 
 **用本地微调 LLM 驱动 100 个村民的谣言传播模拟游戏**
 

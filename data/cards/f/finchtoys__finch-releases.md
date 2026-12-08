@@ -1,6 +1,6 @@
 # finchtoys/finch-releases
 
-⭐ 87 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/finchtoys/finch-releases) · [官网](https://www.finchwork.app) · 组织维护 · 中文 README
+⭐ 87 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/finchtoys/finch-releases) · [官网](https://www.finchwork.app) · 组织维护 · 中文 README
 
 **Finch 桌面 AI Agent 的发布与扩展社区中心**
 

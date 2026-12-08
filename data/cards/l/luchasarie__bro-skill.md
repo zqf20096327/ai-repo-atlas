@@ -1,6 +1,6 @@
 # luchasarie/bro-skill
 
-⭐ 494 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luchasarie/bro-skill) · 个人维护
+⭐ 497 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luchasarie/bro-skill) · 个人维护
 
 **让 agent 用大白话重讲上一条回答的 /bro 技能**
 

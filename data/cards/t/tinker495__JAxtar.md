@@ -1,6 +1,6 @@
 # tinker495/JAxtar
 
-⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
 
 **面向神经启发式搜索研究的 GPU 批量并行 A*/Q* 求解库**
 

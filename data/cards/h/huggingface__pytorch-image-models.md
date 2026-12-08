@@ -1,6 +1,6 @@
 # huggingface/pytorch-image-models
 
-⭐ 37,324 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/pytorch-image-models) · [官网](https://huggingface.co/docs/timm) · 组织维护
+⭐ 37,328 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/pytorch-image-models) · [官网](https://huggingface.co/docs/timm) · 组织维护
 
 **PyTorch 图像编码器/骨干网络库：训练、评估、推理与预训练权重**
 

@@ -1,6 +1,6 @@
 # Harusame64/desktop-touch-mcp
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Harusame64/desktop-touch-mcp) · [官网](https://harusame64.github.io/desktop-touch-mcp/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Harusame64/desktop-touch-mcp) · [官网](https://harusame64.github.io/desktop-touch-mcp/) · 个人维护
 
 **Windows 桌面 computer-use MCP server，供 Claude 等 MCP 客户端操作本机应用**
 

@@ -1,6 +1,6 @@
 # Cranot/compile-code
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/Cranot/compile-code) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/Cranot/compile-code) · 个人维护
 
 **为编码 agent 预解析代码库事实的本地 CLI 编译器**
 

@@ -1,6 +1,6 @@
 # Crvesoft/CookLLM
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
 
 **本地大模型桌面启动器：统一管理多引擎与模型**
 

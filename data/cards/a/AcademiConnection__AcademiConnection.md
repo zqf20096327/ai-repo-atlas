@@ -1,6 +1,6 @@
 # AcademiConnection/AcademiConnection
 
-⭐ 10 · Python · 推送 2026-11-20 · [GitHub](https://github.com/AcademiConnection/AcademiConnection) · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-12-07 · [GitHub](https://github.com/AcademiConnection/AcademiConnection) · 个人维护 · 中文 README
 
 **给 AI Agent 用的学者人脉与课题组调研工具**
 

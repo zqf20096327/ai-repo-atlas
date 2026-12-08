@@ -1,6 +1,6 @@
 # steveopen1/artex-ld
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/steveopen1/artex-ld) · 个人维护 · 中文 README
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/steveopen1/artex-ld) · 个人维护 · 中文 README
 
 **给授权渗透测试者的 AI 自主渗透平台，输出证据级报告**
 

@@ -1,6 +1,6 @@
 # bastion-soft/bastion-prompt-protection
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/bastion-soft/bastion-prompt-protection) · [官网](https://bastionsoft.com) · 组织维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/bastion-soft/bastion-prompt-protection) · [官网](https://bastionsoft.com) · 组织维护
 
 **为 LLM 应用本地检测提示注入与越狱的 Python SDK**
 

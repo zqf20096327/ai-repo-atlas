@@ -1,6 +1,6 @@
 # thediymaker/obleth-gateway
 
-⭐ 32 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
+⭐ 32 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
 
 **面向共享 GPU 基础设施的多租户 AI 网关**
 

@@ -1,6 +1,6 @@
 # Hyper3Labs/HyperView
 
-⭐ 20 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/Hyper3Labs/HyperView) · [官网](https://hyper3labs.github.io/docs/hyperview/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/Hyper3Labs/HyperView) · [官网](https://hyper3labs.github.io/docs/hyperview/) · 组织维护
 
 **嵌入空间几何分析工作台：图像数据集转为可交互工作区**
 

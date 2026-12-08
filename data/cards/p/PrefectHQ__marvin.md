@@ -1,6 +1,6 @@
 # PrefectHQ/marvin
 
-⭐ 6,216 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PrefectHQ/marvin) · [官网](https://marvin.mintlify.app) · 组织维护
+⭐ 6,215 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PrefectHQ/marvin) · [官网](https://marvin.mintlify.app) · 组织维护
 
 **Python 库：用 LLM 提取结构化数据并执行任务**
 

@@ -1,6 +1,6 @@
 # relybytes/rely-office
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/relybytes/rely-office) · [官网](https://relybytes.com) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/relybytes/rely-office) · [官网](https://relybytes.com) · 组织维护
 
 **嵌入 AI 产品的 Office 编辑器库：读写 docx/xlsx/pptx/ODF**
 

@@ -1,6 +1,6 @@
 # acnlabs/OpenPersona
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/acnlabs/OpenPersona) · [官网](https://openpersona.co) · 组织维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/acnlabs/OpenPersona) · [官网](https://openpersona.co) · 组织维护
 
 **四层架构的 AI persona 生命周期框架：声明、生成、约束与演化**
 

@@ -1,6 +1,6 @@
 # invariantlabs-ai/explorer
 
-⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/explorer) · [官网](https://invariantlabs.ai/blog/explorer) · 组织维护
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/explorer) · [官网](https://invariantlabs.ai/blog/explorer) · 组织维护
 
 **可视化浏览与测试 AI Agent 执行轨迹的自托管工具**
 

@@ -1,6 +1,6 @@
 # ethanplusai/sellbird
 
-⭐ 8,752 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ethanplusai/sellbird) · [官网](https://sellbird.ai) · 个人维护
+⭐ 8,988 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ethanplusai/sellbird) · [官网](https://sellbird.ai) · 个人维护
 
 **跑在 Claude/ChatGPT 订阅上的开源冷邮件外联平台**
 

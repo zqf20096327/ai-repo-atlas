@@ -1,6 +1,6 @@
 # basilelt/overseer
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/basilelt/overseer) · [官网](https://basilelt.github.io/overseer/) · 个人维护
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/basilelt/overseer) · [官网](https://basilelt.github.io/overseer/) · 个人维护
 
 **统一运行与监督多个 AI 编码 agent 的桌面/移动应用**
 

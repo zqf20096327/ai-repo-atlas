@@ -1,6 +1,6 @@
 # rapttor/sparkbots
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rapttor/sparkbots) · [官网](https://rapttor.github.io/sparkbots/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rapttor/sparkbots) · [官网](https://rapttor.github.io/sparkbots/) · 个人维护
 
 **把多个 AI 编码 agent 会话可视化为 3D 办公室机器人**
 

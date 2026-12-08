@@ -1,6 +1,6 @@
 # thePloggy/CreatorOS-Studio
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/thePloggy/CreatorOS-Studio) · [官网](https://forge.taila06702.ts.net:8443) · 个人维护
+⭐ 98 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/thePloggy/CreatorOS-Studio) · [官网](https://forge.taila06702.ts.net:8443) · 个人维护
 
 **本地 GPU 角色视频工作室：训练固定角色并产出成片**
 

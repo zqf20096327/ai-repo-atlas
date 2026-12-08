@@ -1,6 +1,6 @@
 # sourceant/sourceant
 
-⭐ 35 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sourceant/sourceant) · [官网](https://sourceant.ai) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sourceant/sourceant) · [官网](https://sourceant.ai) · 组织维护
 
 **为 AI 编码代理提供持久记忆与代码图谱的 MCP 服务器**
 

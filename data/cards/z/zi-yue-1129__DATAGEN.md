@@ -1,6 +1,6 @@
 # zi-yue-1129/DATAGEN
 
-⭐ 1,821 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zi-yue-1129/DATAGEN) · 个人维护
+⭐ 1,820 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zi-yue-1129/DATAGEN) · 个人维护
 
 **面向数据分析研究者的多 Agent 自动化研究助手**
 

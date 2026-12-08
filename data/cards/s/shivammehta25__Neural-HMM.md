@@ -1,6 +1,6 @@
 # shivammehta25/Neural-HMM
 
-⭐ 164 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/shivammehta25/Neural-HMM) · 组织维护
+⭐ 164 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shivammehta25/Neural-HMM) · 组织维护
 
 **神经 HMM 文本转语音模型的论文官方实现**
 

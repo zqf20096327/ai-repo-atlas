@@ -1,6 +1,6 @@
 # MaxonT/aisync
 
-⭐ 54 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MaxonT/aisync) · [官网](https://maxont.github.io/aisync/) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MaxonT/aisync) · [官网](https://maxont.github.io/aisync/) · 个人维护 · 中文 README
 
 **多 AI 编码代理的共享上下文、文件声明与日志审计中心**
 

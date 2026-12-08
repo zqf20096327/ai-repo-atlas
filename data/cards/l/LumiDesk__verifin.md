@@ -1,6 +1,6 @@
 # LumiDesk/verifin
 
-⭐ 207 · Dart · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/LumiDesk/verifin) · [官网](https://verifin.talyra42.top) · 组织维护 · 中文 README
+⭐ 209 · Dart · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/LumiDesk/verifin) · [官网](https://verifin.talyra42.top) · 组织维护 · 中文 README
 
 **本地优先的 Android 记账应用，AI 仅生成草稿**
 

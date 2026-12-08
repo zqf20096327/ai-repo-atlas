@@ -1,6 +1,6 @@
 # iflytek/dolphin-mcp-pilot
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/iflytek/dolphin-mcp-pilot) · 组织维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/iflytek/dolphin-mcp-pilot) · 组织维护 · 中文 README
 
 **让 AI agent 操作 Apache DolphinScheduler 的 MCP 服务器**
 

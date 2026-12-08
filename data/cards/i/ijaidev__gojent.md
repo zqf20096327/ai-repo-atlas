@@ -1,6 +1,6 @@
 # ijaidev/gojent
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
 
 **Go 开发者的强类型 agent 运行时库**
 

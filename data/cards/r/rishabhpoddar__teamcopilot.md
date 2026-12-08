@@ -1,6 +1,6 @@
 # rishabhpoddar/teamcopilot
 
-⭐ 17 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/rishabhpoddar/teamcopilot) · [官网](https://teamcopilot.ai) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/rishabhpoddar/teamcopilot) · [官网](https://teamcopilot.ai) · 个人维护
 
 **面向团队的多用户 AI agent 平台：共享技能工作流与审批管控**
 

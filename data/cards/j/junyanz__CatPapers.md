@@ -1,6 +1,6 @@
 # junyanz/CatPapers
 
-⭐ 1,172 · Python · 推送 2026-01-24 · [GitHub](https://github.com/junyanz/CatPapers) · 个人维护
+⭐ 1,173 · Python · 推送 2026-01-24 · [GitHub](https://github.com/junyanz/CatPapers) · 个人维护
 
 **收录猫相关实验结果的计算机视觉/图形学/机器学习论文清单**
 

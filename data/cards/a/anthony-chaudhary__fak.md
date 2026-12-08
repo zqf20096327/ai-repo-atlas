@@ -1,6 +1,6 @@
 # anthony-chaudhary/fak
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
+⭐ 51 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
 
 **Go+CUDA 本地推理运行时，供 AI 代理作为开发者与运维者操作**
 

@@ -1,6 +1,6 @@
 # ContextJet-ai/awesome-llm-observability
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
 
 **LLM 可观测性工具策展清单 + 26 个可安装的 agent 技能**
 

@@ -1,6 +1,6 @@
 # llm4s/llm4s
 
-⭐ 285 · Scala · MIT · 推送 2026-12-06 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
+⭐ 287 · Scala · MIT · 推送 2026-12-07 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
 
 **Scala/JVM 的 LLM 应用开发框架：统一接入 18 家聊天服务商**
 

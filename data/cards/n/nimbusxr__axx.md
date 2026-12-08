@@ -1,6 +1,6 @@
 # nimbusxr/axx
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nimbusxr/axx) · [官网](https://axx.nimbusxr.us) · 个人维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/nimbusxr/axx) · [官网](https://axx.nimbusxr.us) · 个人维护
 
 **面向 agentic 软件的黑盒验收测试框架**
 

@@ -1,6 +1,6 @@
 # d4rken/clankermux
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/d4rken/clankermux) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/d4rken/clankermux) · 个人维护
 
 **自托管编码代理网关：把多个模型账号聚合到一个 API 后**
 

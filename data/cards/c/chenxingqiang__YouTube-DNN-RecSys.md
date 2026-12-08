@@ -1,6 +1,6 @@
 # chenxingqiang/YouTube-DNN-RecSys
 
-⭐ 70 · Python · 推送 2025-12-11 · [GitHub](https://github.com/chenxingqiang/YouTube-DNN-RecSys) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **YouTube 深度神经网络推荐系统的双语言参考实现**
 

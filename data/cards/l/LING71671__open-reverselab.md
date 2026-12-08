@@ -1,6 +1,6 @@
 # LING71671/open-reverselab
 
-⭐ 1,418 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/LING71671/open-reverselab) · [官网](https://ling71671.github.io/open-reverselab/) · 个人维护 · 中文 README
+⭐ 1,420 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/LING71671/open-reverselab) · [官网](https://ling71671.github.io/open-reverselab/) · 个人维护 · 中文 README
 
 **面向逆向工程人员的 AI 分析工作台，覆盖红/蓝双视角**
 

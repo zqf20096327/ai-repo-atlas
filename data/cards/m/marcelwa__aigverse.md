@@ -1,6 +1,6 @@
 # marcelwa/aigverse
 
-⭐ 94 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
 
 **面向 EDA/ML 研究者的 Python 逻辑综合与 AIG 处理库**
 

@@ -1,6 +1,6 @@
 # bgts-ai-org/bgts-context-engine
 
-⭐ 180 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/bgts-ai-org/bgts-context-engine) · 组织维护
+⭐ 181 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/bgts-ai-org/bgts-context-engine) · 组织维护
 
 **为 AI 编码 agent 提供确定性代码图上下文的检索引擎**
 

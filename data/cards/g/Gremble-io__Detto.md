@@ -1,6 +1,6 @@
 # Gremble-io/Detto
 
-⭐ 517 · Swift · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/Gremble-io/Detto) · [官网](https://detto.app) · 个人维护
+⭐ 518 · Swift · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/Gremble-io/Detto) · [官网](https://detto.app) · 个人维护
 
 **macOS 本地会议转录/语音备忘/全局听写的桌面应用**
 

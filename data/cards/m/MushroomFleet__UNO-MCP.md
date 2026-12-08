@@ -1,6 +1,6 @@
 # MushroomFleet/UNO-MCP
 
-⭐ 15 · TypeScript · ISC · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/UNO-MCP) · 个人维护
+⭐ 16 · TypeScript · ISC · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/UNO-MCP) · 个人维护
 
 **面向写作者的 MCP 服务器：叙事分析与散文扩写增强**
 

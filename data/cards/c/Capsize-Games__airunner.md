@@ -1,6 +1,6 @@
 # Capsize-Games/airunner
 
-⭐ 1,321 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Capsize-Games/airunner) · 组织维护
+⭐ 1,321 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Capsize-Games/airunner) · 组织维护
 
 **面向应用的离线推理服务：LLM对话、绘图、语音与工作流**
 

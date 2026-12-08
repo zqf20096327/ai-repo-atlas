@@ -1,6 +1,6 @@
 # fx-studio/vibe-coding-2026-essentials
 
-⭐ 19 · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/fx-studio/vibe-coding-2026-essentials) · [官网](https://fxstudio.dev) · 个人维护
+⭐ 20 · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/fx-studio/vibe-coding-2026-essentials) · [官网](https://fxstudio.dev) · 个人维护
 
 **面向不写代码 IT 人群的越南语 vibe coding 免费电子书**
 

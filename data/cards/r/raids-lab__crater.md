@@ -1,6 +1,6 @@
 # raids-lab/crater
 
-⭐ 585 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/raids-lab/crater) · [官网](https://raids-lab.github.io/crater/en/) · 组织维护 · 中文 README
+⭐ 585 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/raids-lab/crater) · [官网](https://raids-lab.github.io/crater/en/) · 组织维护 · 中文 README
 
 **给共享 GPU 集群团队提供 Kubernetes 原生 AI 训练推理管控平台**
 

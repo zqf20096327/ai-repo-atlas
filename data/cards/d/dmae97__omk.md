@@ -1,6 +1,6 @@
 # dmae97/omk
 
-⭐ 155 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dmae97/omk) · 个人维护
+⭐ 156 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dmae97/omk) · 个人维护
 
 **终端里的开源 AI 编码 agent：以自定义检查判定目标完成**
 

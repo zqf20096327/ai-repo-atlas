@@ -1,6 +1,6 @@
 # Lisa-Harness/lisa
 
-⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Lisa-Harness/lisa) · [官网](https://migus.org/lisa) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Lisa-Harness/lisa) · [官网](https://migus.org/lisa) · 组织维护
 
 **模块化 AI agent 运行时与 MCP 宿主框架**
 

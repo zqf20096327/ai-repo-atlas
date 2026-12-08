@@ -1,6 +1,6 @@
 # sesantanajr/hermes-atlas-evolution
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sesantanajr/hermes-atlas-evolution) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sesantanajr/hermes-atlas-evolution) · 个人维护
 
 **Hermes Agent 运维插件：自改进观测、课程沉淀与可撤销维护**
 

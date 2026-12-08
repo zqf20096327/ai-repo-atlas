@@ -1,6 +1,6 @@
 # BarrierPupa58/Upscayl
 
-⭐ 208 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
+⭐ 205 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
 
 **离线 AI 图片放大桌面应用：本地 GPU 4×/16× 无水印放大**
 

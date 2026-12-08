@@ -1,6 +1,6 @@
 # deepset-ai/haystack-core-integrations
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
 
 **为 Haystack 框架扩展组件与文档存储的集成包集合**
 

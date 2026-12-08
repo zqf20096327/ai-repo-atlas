@@ -1,6 +1,6 @@
 # kazdenc/builder-skills
 
-⭐ 46 · MIT · 推送 2026-03-09 · [GitHub](https://github.com/kazdenc/builder-skills) · 个人维护
+⭐ 47 · MIT · 推送 2026-03-09 · [GitHub](https://github.com/kazdenc/builder-skills) · 个人维护
 
 **面向 Claude Code 的 47 个技能集合，覆盖设计/产品/开发/浏览器自动化**
 

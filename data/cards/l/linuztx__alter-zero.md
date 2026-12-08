@@ -1,6 +1,6 @@
 # linuztx/alter-zero
 
-⭐ 185 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
+⭐ 187 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
 **终端里的开源编码 agent，兼顾安全研究与自动化任务**
 

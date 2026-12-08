@@ -1,6 +1,6 @@
 # naenumtou/ifrs9
 
-⭐ 135 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/naenumtou/ifrs9) · 个人维护
+⭐ 135 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/naenumtou/ifrs9) · 个人维护
 
 **IFRS 9 减值模型实现：PD/LGD/EAD 与 ECL 计算及分阶**
 

@@ -1,6 +1,6 @@
 # kyegomez/awesome-multi-agent-papers
 
-⭐ 1,730 · TeX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kyegomez/awesome-multi-agent-papers) · [官网](https://swarms.ai) · 组织维护
+⭐ 1,732 · TeX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kyegomez/awesome-multi-agent-papers) · [官网](https://swarms.ai) · 组织维护
 
 **多智能体研究论文精选清单，按主题分类**
 

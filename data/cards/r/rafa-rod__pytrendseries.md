@@ -1,6 +1,6 @@
 # rafa-rod/pytrendseries
 
-⭐ 169 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/rafa-rod/pytrendseries) · 个人维护
+⭐ 170 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/rafa-rod/pytrendseries) · 个人维护
 
 **时间序列趋势检测库：识别涨跌趋势并计算回撤指标**
 

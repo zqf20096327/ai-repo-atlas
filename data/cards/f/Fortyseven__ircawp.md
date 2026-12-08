@@ -1,6 +1,6 @@
 # Fortyseven/ircawp
 
-⭐ 14 · Python · 推送 2026-11-13 · [GitHub](https://github.com/Fortyseven/ircawp) · 个人维护
+⭐ 14 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Fortyseven/ircawp) · 个人维护
 
 **接入 OpenAI 兼容后端的 Slack 聊天机器人，支持插件与图像生成**
 

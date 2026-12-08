@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/LSTM-Time-Series-Forecasting
 
-⭐ 28 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/LSTM-Time-Series-Forecasting) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/LSTM-Time-Series-Forecasting) · 个人维护
 
 **PyTorch LSTM 时间序列预测教学/作品集项目，含合成数据生成与评估**
 

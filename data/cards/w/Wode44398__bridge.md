@@ -1,6 +1,6 @@
 # Wode44398/bridge
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Wode44398/bridge) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Wode44398/bridge) · 个人维护 · 中文 README
 
 **自托管工作台：在自己服务器跑 Claude Code，多端接入**
 

@@ -1,6 +1,6 @@
 # jina-ai/cli
 
-⭐ 182 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/jina-ai/cli) · [官网](https://jina.ai) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/jina-ai/cli) · [官网](https://jina.ai) · 组织维护
 
 **把 Jina AI 各 API 封装成 Unix 管道命令的 CLI**
 

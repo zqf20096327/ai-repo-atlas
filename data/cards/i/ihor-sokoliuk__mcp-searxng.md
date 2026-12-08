@@ -1,6 +1,6 @@
 # ihor-sokoliuk/mcp-searxng
 
-⭐ 1,406 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · [官网](https://www.npmjs.com/package/mcp-searxng) · 个人维护
+⭐ 1,408 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · [官网](https://www.npmjs.com/package/mcp-searxng) · 个人维护
 
 **让 AI 助手通过自托管 SearXNG 进行隐私网络搜索的 MCP 服务器**
 

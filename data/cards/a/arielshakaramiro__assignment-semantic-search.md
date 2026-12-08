@@ -1,6 +1,6 @@
 # arielshakaramiro/assignment-semantic-search
 
-⭐ 4 · Jupyter Notebook · 推送 2026-10-22 · [GitHub](https://github.com/arielshakaramiro/assignment-semantic-search) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **电商客服 FAQ 语义检索+LLM 问答原型（印尼语）**
 

@@ -1,6 +1,6 @@
 # kratu/wess_hmm
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/kratu/wess_hmm) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kratu/wess_hmm) · 个人维护
 
 **量化研究者用 HMM+Wasserstein 混合模型做市场状态识别**
 

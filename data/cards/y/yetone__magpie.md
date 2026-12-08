@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 46,204 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 46,660 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**本地网关池化多个付费订阅/API，供任意 agent 调用并自动切换**
+**多订阅池化本地网关：让任一 agent 用所有已购模型额度**
 
-一个本地网关应用：把用户付费的订阅计划（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）与 API key、本地模型池化到 127.0.0.1:3425 的统一网关，改写各 agent 配置中的密钥与 base URL，使 Claude Code、Codex 等任意 agent 可使用任意模型。网关翻译 OpenAI Chat、OpenAI Responses、Anthropic Messages、Gemini 四种协议，含流式、工具调用与推理；提供路由组（smart/order/rotate/usage/pace 五种模式）实现配额耗尽时的自动故障转移，另有本地隐私掩码功能在请求发出前遮蔽密钥等敏感值。支持 macOS/Windows/Linux、Docker 与 Termux，提供菜单栏、窗口、TUI、Web UI 与 CLI 形态。
+以本地应用与本地网关（127.0.0.1:3425）形式管理用户已订阅的各家模型服务：汇总订阅账号、按量计费 key 与本地模型为统一模型列表，改写各 agent 自身配置文件中的关键项实现任选模型；额度耗尽时按路由组规则（smart/order/rotate/usage/pace）切换账号或供应商；提供本地隐私脱敏、订阅账号发现、每日预热与插件机制。支持 macOS/Windows/Linux、Docker、Termux，含 GUI、TUI、Web UI 与 CLI。面向同时使用多个 agent、多个供应商或多账号的用户。
 
 ## 筛选速览
 
@@ -26,17 +26,16 @@
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI/Anthropic/Gemini 协议，含流式、工具调用与推理
-- 订阅池化与多账户故障转移，路由组五种调度模式
-- 本地隐私掩码：敏感值替换为占位符并在回复中还原，仅在内存持有
-- 原子改写 agent 配置并支持 Profiles 一键切换全部 agent 设置
+- 本地网关翻译 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议，含流式、工具调用与推理内容
+- 路由组五种模式在账号与供应商间自动接管，agent 侧不报错
+- 本地脱敏：key/邮箱等在请求发出前替换为占位符、回复中还原
+- 订阅账号发现可关闭（MAGPIE_NO_ACCOUNTS=1 或设置开关）
 
 ## 适用场景
 
-- 同时使用多个 AI agent 时统一管理和切换模型
-- 某个订阅配额用尽时自动切换到下一个账户或模型
-- 不让密钥和敏感文件内容发往厂商服务器
-- 通过 CLI 命令行为 agent 添加 provider 与指定模型
+- 让 Claude Code 使用 ChatGPT 订阅里的模型
+- 一个额度用完后自动切换到下一个账号或供应商
+- 在把 prompt 发给供应商前掩盖本机 key 与密码
 
 ## 场景标签
 
@@ -46,7 +45,6 @@
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L80:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0865355a4b2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ea65e84113d5` · [字段定义](../../DATASET.md)*

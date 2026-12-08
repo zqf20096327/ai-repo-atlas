@@ -1,6 +1,6 @@
 # wechat2ipad/wechat-ipad-protocol
 
-⭐ 355 · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/wechat2ipad/wechat-ipad-protocol) · 个人维护 · 中文 README
+⭐ 356 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wechat2ipad/wechat-ipad-protocol) · 个人维护 · 中文 README
 
 **微信iPad协议接口：供AI客服/私域机器人接入微信收发消息**
 

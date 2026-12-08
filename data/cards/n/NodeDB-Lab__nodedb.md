@@ -1,6 +1,6 @@
 # NodeDB-Lab/nodedb
 
-⭐ 259 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/NodeDB-Lab/nodedb) · [官网](https://nodedb.dev) · 组织维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NodeDB-Lab/nodedb) · [官网](https://nodedb.dev) · 组织维护
 
 **给 AI agent 提供多模型记忆与存储的数据库引擎**
 

@@ -1,6 +1,6 @@
 # MigoXLab/LMeterX
 
-⭐ 220 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/MigoXLab/LMeterX) · 组织维护 · 中文 README
+⭐ 221 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/MigoXLab/LMeterX) · 组织维护 · 中文 README
 
 **面向 LLM/HTTP/A2A/MCP 服务的通用 API 压测平台**
 

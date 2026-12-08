@@ -1,6 +1,6 @@
 # taskade/taskade
 
-⭐ 72 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
+⭐ 73 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
 **Taskade 官方文档与 App Kit 仓库：一个提示生成带 Agent 与自动化的应用**
 

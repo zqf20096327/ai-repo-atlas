@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-php
 
-⭐ 203 · PHP · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/anthropic-sdk-php) · 组织维护
+⭐ 203 · PHP · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/anthropic-sdk-php) · 组织维护
 
 **PHP 开发者接入 Claude API 的官方 SDK**
 

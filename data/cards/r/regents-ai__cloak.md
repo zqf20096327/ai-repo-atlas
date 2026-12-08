@@ -1,6 +1,6 @@
 # regents-ai/cloak
 
-⭐ 5 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
+⭐ 6 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
 
 **macOS 菜单栏应用：本地离线 AI 推理与密钥脱敏代理网关**
 

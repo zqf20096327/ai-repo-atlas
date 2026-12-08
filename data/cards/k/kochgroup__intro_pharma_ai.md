@@ -1,6 +1,6 @@
 # kochgroup/intro_pharma_ai
 
-⭐ 173 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/kochgroup/intro_pharma_ai) · [官网](https://doi.org/10.1002/ardp.202200628) · 组织维护
+⭐ 172 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/kochgroup/intro_pharma_ai) · [官网](https://doi.org/10.1002/ardp.202200628) · 组织维护
 
 **面向药学/化学学生的深度学习教学笔记本集**
 

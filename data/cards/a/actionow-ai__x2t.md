@@ -1,6 +1,6 @@
 # actionow-ai/x2t
 
-⭐ 23 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/actionow-ai/x2t) · [官网](https://x2t.actionow.ai) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/actionow-ai/x2t) · [官网](https://x2t.actionow.ai) · 组织维护 · 中文 README
 
 **自托管应用：AI 读取财经博主帖子并按战绩回测追踪其立场**
 

@@ -1,6 +1,6 @@
 # mochow13/keen-code
 
-⭐ 95 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
+⭐ 94 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
 
 **终端里的多模型 CLI 编码 Agent：读写文件与执行命令完成开发任务**
 

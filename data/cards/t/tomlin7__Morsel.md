@@ -1,6 +1,6 @@
 # tomlin7/Morsel
 
-⭐ 263 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tomlin7/Morsel) · [官网](https://morsel.tomlin7.com) · 个人维护
+⭐ 264 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tomlin7/Morsel) · [官网](https://morsel.tomlin7.com) · 个人维护
 
 **面向开发者的多平台开源代码编辑器（前身为 Biscuit）**
 

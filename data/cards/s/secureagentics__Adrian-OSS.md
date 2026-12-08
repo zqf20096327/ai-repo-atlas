@@ -1,6 +1,6 @@
 # secureagentics/Adrian-OSS
 
-⭐ 603 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secureagentics/Adrian-OSS) · [官网](https://secureagentics.ai) · 组织维护
+⭐ 605 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secureagentics/Adrian-OSS) · [官网](https://secureagentics.ai) · 组织维护
 
 **AI agent 运行时安全引擎：拦截恶意工具调用与提示注入**
 

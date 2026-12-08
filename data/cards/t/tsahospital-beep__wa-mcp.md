@@ -1,6 +1,6 @@
 # tsahospital-beep/wa-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tsahospital-beep/wa-mcp) · [官网](https://tsahospital-beep.github.io/wa-mcp/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tsahospital-beep/wa-mcp) · [官网](https://tsahospital-beep.github.io/wa-mcp/) · 个人维护
 
 **本地 MCP 服务器：让 Claude/Cursor 等 AI 助手搜索、读取、发送 WhatsApp 消息**
 

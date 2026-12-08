@@ -1,6 +1,6 @@
 # metorial/metorial-platform
 
-⭐ 223 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metorial/metorial-platform) · [官网](https://metorial.com/) · 组织维护
+⭐ 223 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/metorial/metorial-platform) · [官网](https://metorial.com/) · 组织维护
 
 **面向开发者的开源 MCP 集成平台，一次函数调用接入数千工具**
 

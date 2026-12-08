@@ -1,6 +1,6 @@
 # br0ny4/artex-redev
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/br0ny4/artex-redev) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/br0ny4/artex-redev) · 个人维护 · 中文 README
 
 **面向授权安全测试者的 AI 作业台：在线测试/逆向/审计/样本分诊统一策略执行**
 

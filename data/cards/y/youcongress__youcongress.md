@@ -1,6 +1,6 @@
 # youcongress/youcongress
 
-⭐ 18 · Elixir · MIT · 推送 2026-12-06 · [GitHub](https://github.com/youcongress/youcongress) · [官网](https://youcongress.org) · 个人维护
+⭐ 18 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/youcongress/youcongress) · [官网](https://youcongress.org) · 个人维护
 
 **AI 治理领域有出处语录数据库，附流动民主参与层**
 

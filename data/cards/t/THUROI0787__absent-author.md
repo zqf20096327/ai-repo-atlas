@@ -1,6 +1,6 @@
 # THUROI0787/absent-author
 
-⭐ 138 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/THUROI0787/absent-author) · [官网](https://thuroi0787.github.io/absent-author/) · 组织维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/THUROI0787/absent-author) · [官网](https://thuroi0787.github.io/absent-author/) · 组织维护 · 中文 README
 
 **给作者与审稿人用的 AI 代写论文识别证据库与 agent 技能**
 

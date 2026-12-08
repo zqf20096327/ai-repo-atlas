@@ -1,6 +1,6 @@
 # miragecoa/AI-Cubby
 
-⭐ 386 · Vue · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/miragecoa/AI-Cubby) · 个人维护 · 中文 README
+⭐ 387 · Vue · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/miragecoa/AI-Cubby) · 个人维护 · 中文 README
 
 **本地优先的文件/程序使用记录与资源管理器，AI 打标签**
 

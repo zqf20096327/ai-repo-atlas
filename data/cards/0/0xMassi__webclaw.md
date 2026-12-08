@@ -1,10 +1,10 @@
 # 0xMassi/webclaw
 
-⭐ 2,474 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
+⭐ 2,476 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
 
-**面向 LLM 与 agent 的本地网页内容提取工具（CLI/MCP/REST）**
+**面向 LLM 的本地网页内容提取工具：URL 转干净的 Markdown/JSON**
 
-Rust 编写的网页抓取与结构化提取工具，将 URL 转为干净的 markdown、JSON 或 LLM 就绪文本。提供 CLI、REST API、MCP server 与 Python 绑定，可通过 npx 安装器接入 Claude Code、Cursor 等 MCP 客户端，也可自托管服务器。功能覆盖单页抓取、主内容过滤、CSS/XPath 选择器、表格转 JSON、按文本查找元素、按问题保留相关段落、RAG 分块与编号引用。Windows 源码构建需 Rust、CMake、LLVM、NASM 等工具链。
+以 Rust 编写的网页内容提取工具，提供 CLI、MCP server、REST API、SDK 与可自托管 server 四种形态。核心机制：将 URL 转为 Markdown/JSON/LLM 优化文本，支持主内容过滤、include/exclude 选择器、CSS/XPath 取值、表格转 JSON、按文本查找元素及相似元素归纳、按问题打分保留相关段落、为 RAG 生成带 heading_path 与 token 估算的分块、链接编号引用。提供 npm 安装器自动配置 MCP，支持 JS 渲染页面，Python 包捆绑二进制且无 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的网页抓取与结构化提取工具，将 URL 转为干净的 mar
 
 ## 能力要点
 
-- CLI、MCP server、REST API 与 Python 包多种接入方式
-- CSS/XPath 选择器与 --field 输出结构化 JSON 记录
-- --chunk 按 token 估算生成 RAG 检索分块，支持 overlap 与爬取
-- --query 按问题对段落打分，仅保留相关内容
+- CLI / MCP server / REST API / SDK / 自托管 server 多形态交付
+- CSS 选择器与 XPath 1.0 取值，--similar 用一个示例归纳整组元素
+- --chunk 按 paragraph/list/table 边界生成带 heading_path 与 token 估算的 RAG 分块
+- MCP 接入 Claude Code / Cursor / Windsurf 等，npx create-webclaw 自动配置
 
 ## 适用场景
 
-- 为 RAG 管道把网页转成分块文本入库
-- 让 agent 通过 MCP 读取并提取页面结构化数据
-- 抓取页面数据表格导出为 JSON
-- 在长文档中按问题只保留相关段落供 agent 阅读
+- 把网页转成干净的 Markdown 给 LLM 或 RAG 管道当上下文
+- 抓取页面数据表格并导出 JSON
+- 为搜索索引生成带标题路径的文档分块
+- 通过 MCP 让编码助手直接读取网页内容
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ Rust 编写的网页抓取与结构化提取工具，将 URL 转为干净的 mar
 
 > L10:  CLI, MCP server, REST API, and SDKs for AI agents and RAG pipelines.
 > L31: webclaw.io is the hosted web extraction API for webclaw. This repo contains the open-source CLI, MCP server, extrac
+> L47: Use it from the terminal, wire it into Claude/Cursor through MCP, call the hosted API from your app, or self-host t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `48470f3c1792` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0a8230d0c8a8` · [字段定义](../../DATASET.md)*

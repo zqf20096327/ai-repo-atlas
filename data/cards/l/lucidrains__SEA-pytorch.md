@@ -1,6 +1,6 @@
 # lucidrains/SEA-pytorch
 
-⭐ 6 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lucidrains/SEA-pytorch) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucidrains/SEA-pytorch) · 个人维护
 
 **复现 Scaling Empowered Agents 论文的 PyTorch 实验代码（wip）**
 

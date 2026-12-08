@@ -1,6 +1,6 @@
 # huggingface/huggingface_hub
 
-⭐ 4,112 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/huggingface_hub) · [官网](https://huggingface.co/docs/huggingface_hub) · 组织维护
+⭐ 4,113 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/huggingface_hub) · [官网](https://huggingface.co/docs/huggingface_hub) · 组织维护
 
 **面向开发者的 Hugging Face Hub 官方 Python 客户端与 hf CLI**
 

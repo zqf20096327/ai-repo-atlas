@@ -1,6 +1,6 @@
 # arenekosreal/role-playing
 
-⭐ 11 · WTFPL · 推送 2025-12-25 · [GitHub](https://github.com/arenekosreal/role-playing) · 个人维护
+⭐ 12 · WTFPL · 推送 2025-12-25 · [GitHub](https://github.com/arenekosreal/role-playing) · 个人维护
 
 **为 LLM 角色扮演提供系统提示词的资料集**
 

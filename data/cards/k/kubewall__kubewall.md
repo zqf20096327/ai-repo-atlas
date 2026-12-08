@@ -1,6 +1,6 @@
 # kubewall/kubewall
 
-⭐ 1,950 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/kubewall/kubewall) · 组织维护
+⭐ 1,952 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/kubewall/kubewall) · 组织维护
 
 **单二进制自托管 Kubernetes 多集群管理面板，带 AI 排障**
 

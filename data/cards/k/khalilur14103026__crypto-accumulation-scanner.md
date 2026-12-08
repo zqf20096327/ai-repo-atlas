@@ -1,6 +1,6 @@
 # khalilur14103026/crypto-accumulation-scanner
 
-⭐ 163 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
+⭐ 163 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
 
 **给加密货币交易者的社区版囤积形态扫描机器人，Telegram 推送排名清单**
 

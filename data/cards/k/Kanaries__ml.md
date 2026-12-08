@@ -1,6 +1,6 @@
 # Kanaries/ml
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Kanaries/ml) · [官网](https://ml.kanaries.net/docs) · 组织维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Kanaries/ml) · [官网](https://ml.kanaries.net/docs) · 组织维护
 
 **JavaScript/TypeScript 的 scikit-learn 风格机器学习库**
 

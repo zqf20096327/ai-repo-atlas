@@ -1,6 +1,6 @@
 # e2b-dev/code-interpreter
 
-⭐ 2,437 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/e2b-dev/code-interpreter) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=code-interpreter) · 组织维护
+⭐ 2,438 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/e2b-dev/code-interpreter) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=code-interpreter) · 组织维护
 
 **给 AI 应用执行生成代码的云端沙箱 SDK**
 

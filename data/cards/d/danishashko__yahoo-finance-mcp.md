@@ -1,6 +1,6 @@
 # danishashko/yahoo-finance-mcp
 
-⭐ 27 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/danishashko/yahoo-finance-mcp) · [官网](https://www.npmjs.com/package/yahoo-finance-mcp-server) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/danishashko/yahoo-finance-mcp) · [官网](https://www.npmjs.com/package/yahoo-finance-mcp-server) · 个人维护
 
 **给 Claude 等 MCP 客户端提供 Yahoo Finance 股票数据的服务器**
 

@@ -1,6 +1,6 @@
 # HqiTao/TextInPlace
 
-⭐ 19 · Python · 推送 2025-12-27 · [GitHub](https://github.com/HqiTao/TextInPlace) · [官网](https://arxiv.org/abs/2503.06501) · 个人维护
+⭐ 20 · Python · 推送 2025-12-27 · [GitHub](https://github.com/HqiTao/TextInPlace) · [官网](https://arxiv.org/abs/2503.06501) · 个人维护
 
 **室内视觉位置识别框架：结合场景文本检测识别重复结构**
 

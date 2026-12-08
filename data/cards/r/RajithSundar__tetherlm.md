@@ -1,6 +1,6 @@
 # RajithSundar/tetherlm
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/RajithSundar/tetherlm) · [官网](https://github.com/RajithSundar/tetherlm) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/RajithSundar/tetherlm) · [官网](https://github.com/RajithSundar/tetherlm) · 个人维护
 
 **把插在 USB 的 Android 手机变成编码代理的本地 MCP 副处理器**
 

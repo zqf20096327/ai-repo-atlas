@@ -1,6 +1,6 @@
 # GB153/AlpacaAgent
 
-⭐ 10 · Python · 推送 2025-12-12 · [GitHub](https://github.com/GB153/AlpacaAgent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人的模型无关加密货币交易 agent 模板**
 

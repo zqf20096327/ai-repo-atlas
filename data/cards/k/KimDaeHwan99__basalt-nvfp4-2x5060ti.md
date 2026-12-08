@@ -1,6 +1,6 @@
 # KimDaeHwan99/basalt-nvfp4-2x5060ti
 
-⭐ 4 · 推送 2026-11-02 · [GitHub](https://github.com/KimDaeHwan99/basalt-nvfp4-2x5060ti) · 个人维护
+⭐ 5 · 推送 2026-11-02 · [GitHub](https://github.com/KimDaeHwan99/basalt-nvfp4-2x5060ti) · 个人维护
 
 **在双 RTX 5060 Ti 上运行 Qwen3.8 NVFP4 的实测配置参考**
 

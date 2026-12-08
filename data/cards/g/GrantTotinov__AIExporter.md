@@ -1,6 +1,6 @@
 # GrantTotinov/AIExporter
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护 · 中文 README
 
 **浏览器扩展：将 15 个 AI 聊天站点的对话导出为多种格式文件**
 

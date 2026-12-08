@@ -1,6 +1,6 @@
 # F0rger123/claude-business-god-mode
 
-⭐ 4 · PowerShell · MIT · 推送 2026-11-15 · [GitHub](https://github.com/F0rger123/claude-business-god-mode) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向小型服务企业：用 Claude Code 运行 CRM/广告/SEO/视频四类工作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

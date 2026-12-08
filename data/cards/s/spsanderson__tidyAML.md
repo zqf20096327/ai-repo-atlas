@@ -1,6 +1,6 @@
 # spsanderson/tidyAML
 
-⭐ 69 · R · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/spsanderson/tidyAML) · [官网](http://www.spsanderson.com/tidyAML/) · 个人维护
+⭐ 69 · R · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/spsanderson/tidyAML) · [官网](http://www.spsanderson.com/tidyAML/) · 个人维护
 
 **R 语言的 AutoML 包：批量生成、训练并比较 tidymodels 模型**
 

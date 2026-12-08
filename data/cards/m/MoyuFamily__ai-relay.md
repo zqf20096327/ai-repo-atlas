@@ -1,6 +1,6 @@
 # MoyuFamily/ai-relay
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.moyuday.com) · 组织维护 · 中文 README
+⭐ 131 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.moyuday.com) · 组织维护 · 中文 README
 
 **自托管个人 AI API 网关：统一接入多家 LLM 并自动轮换故障切换**
 

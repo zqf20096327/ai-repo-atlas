@@ -1,6 +1,6 @@
 # theyiliang/SciLoam
 
-⭐ 16 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/theyiliang/SciLoam) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/theyiliang/SciLoam) · 个人维护 · 中文 README
 
 **给小型科研团队：带权限、版本与可溯源问答的知识协同工作台**
 

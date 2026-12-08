@@ -1,6 +1,6 @@
 # stuinfla/Repo-Explainer
 
-⭐ 73 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/stuinfla/Repo-Explainer) · [官网](https://repo-explainer-six.vercel.app) · 个人维护
+⭐ 74 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/stuinfla/Repo-Explainer) · [官网](https://repo-explainer-six.vercel.app) · 个人维护
 
 **把 GitHub 仓库转成可视化讲解页的生成工具**
 

@@ -1,6 +1,6 @@
 # chi2liu/ABC-GRPO
 
-⭐ 439 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/chi2liu/ABC-GRPO) · [官网](https://arxiv.org/pdf/2601.03895) · 组织维护
+⭐ 440 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/chi2liu/ABC-GRPO) · [官网](https://arxiv.org/pdf/2601.03895) · 组织维护
 
 **面向 LLM 强化学习的 GRPO 改进算法（4 边界裁剪）官方代码**
 

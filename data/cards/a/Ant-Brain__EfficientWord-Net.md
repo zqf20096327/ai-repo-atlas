@@ -1,6 +1,6 @@
 # Ant-Brain/EfficientWord-Net
 
-⭐ 319 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/Ant-Brain/EfficientWord-Net) · [官网](https://ant-brain.github.io/EfficientWord-Net/) · 组织维护
+⭐ 320 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/Ant-Brain/EfficientWord-Net) · [官网](https://ant-brain.github.io/EfficientWord-Net/) · 组织维护
 
 **给开发者的少样本自定义热词检测 Python 引擎**
 

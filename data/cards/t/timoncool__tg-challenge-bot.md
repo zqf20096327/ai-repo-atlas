@@ -1,6 +1,6 @@
 # timoncool/tg-challenge-bot
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/timoncool/tg-challenge-bot) · [官网](https://t.me/nerual_dreming) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/timoncool/tg-challenge-bot) · [官网](https://t.me/nerual_dreming) · 个人维护
 
 **Telegram 群组 AI 挑战赛机器人：AI 生成主题，Cloudflare Workers 免费部署**
 

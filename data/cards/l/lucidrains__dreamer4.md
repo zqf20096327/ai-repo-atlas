@@ -1,6 +1,6 @@
 # lucidrains/dreamer4
 
-⭐ 222 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/dreamer4) · 个人维护
+⭐ 222 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucidrains/dreamer4) · 个人维护
 
 **面向研究者的 Dreamer 系列世界模型 PyTorch 实现**
 

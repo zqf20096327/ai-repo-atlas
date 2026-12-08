@@ -1,6 +1,6 @@
 # browserwing/browserwing
 
-⭐ 1,425 · Go · MIT · 推送 2026-08-08 · [GitHub](https://github.com/browserwing/browserwing) · [官网](https://www.browserwing.com) · 个人维护 · 中文 README
+⭐ 1,426 · Go · MIT · 推送 2026-08-08 · [GitHub](https://github.com/browserwing/browserwing) · [官网](https://www.browserwing.com) · 个人维护 · 中文 README
 
 **浏览器自动化平台：把网站操作变成 MCP 命令与脚本供 AI agent 调用**
 

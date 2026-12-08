@@ -1,6 +1,6 @@
 # trustabl/trustabl-vscode
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
 
 **VS Code/Cursor 扩展：保存时扫描 AI agent 代码的可靠性问题**
 

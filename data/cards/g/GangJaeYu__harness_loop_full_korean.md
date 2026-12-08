@@ -1,6 +1,6 @@
 # GangJaeYu/harness_loop_full_korean
 
-⭐ 10 · MIT · 推送 2026-11-01 · [GitHub](https://github.com/GangJaeYu/harness_loop_full_korean) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-11-01 · [GitHub](https://github.com/GangJaeYu/harness_loop_full_korean) · 个人维护 · 中文 README
 
 **面向 Claude Code 与 Codex 的韩语智能体开发技能插件**
 

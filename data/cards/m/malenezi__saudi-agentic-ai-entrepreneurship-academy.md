@@ -1,6 +1,6 @@
 # malenezi/saudi-agentic-ai-entrepreneurship-academy
 
-⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy) · [官网](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/) · 个人维护
+⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy) · [官网](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/) · 个人维护
 
 **沙特市场 AI 智能体创业的阿拉伯语开放式参考与课程**
 

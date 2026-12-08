@@ -1,6 +1,6 @@
 # petrobras/GeoSlicer
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/petrobras/GeoSlicer) · [官网](https://www.ltrace.com.br/geoslicer) · 组织维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/petrobras/GeoSlicer) · [官网](https://www.ltrace.com.br/geoslicer) · 组织维护
 
 **数字岩石图像分析平台：供地球科学家做 CT/薄片/钻孔成像分析**
 

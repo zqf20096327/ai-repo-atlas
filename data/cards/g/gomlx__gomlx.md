@@ -1,6 +1,6 @@
 # gomlx/gomlx
 
-⭐ 1,707 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gomlx/gomlx) · 个人维护
+⭐ 1,707 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gomlx/gomlx) · 个人维护
 
 **Go 语言的机器学习与数学框架：训练/微调/推理模型**
 

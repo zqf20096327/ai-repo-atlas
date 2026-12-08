@@ -1,6 +1,6 @@
 # CursedPrograms/Cursed-GPT
 
-⭐ 11 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CursedPrograms/Cursed-GPT) · [官网](https://cursedprograms.github.io/cursedgpt-pr/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CursedPrograms/Cursed-GPT) · [官网](https://cursedprograms.github.io/cursedgpt-pr/) · 个人维护
 
 **交互式 GPT-2 文本生成脚本，支持终端与 Flask 网页运行**
 

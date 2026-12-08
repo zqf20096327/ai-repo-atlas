@@ -1,6 +1,6 @@
 # fengyungithub/dsh-short-video-studio
 
-⭐ 53 · JavaScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/fengyungithub/dsh-short-video-studio) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fengyungithub/dsh-short-video-studio) · 个人维护 · 中文 README
 
 **本地 ComfyUI 上的 AI 短剧/动画画布创作工作台**
 

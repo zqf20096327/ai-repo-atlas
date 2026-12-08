@@ -1,6 +1,6 @@
 # trustabl/agent-dashboard
 
-⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/trustabl/agent-dashboard) · [官网](https://www.trustabl.ai) · 组织维护
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/agent-dashboard) · [官网](https://www.trustabl.ai) · 组织维护
 
 **本地单用户 Web 面板：对 agent 仓库做可靠性扫描与探针**
 

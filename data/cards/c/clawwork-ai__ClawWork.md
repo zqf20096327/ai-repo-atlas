@@ -1,6 +1,6 @@
 # clawwork-ai/ClawWork
 
-⭐ 535 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/clawwork-ai/ClawWork) · [官网](https://clawwork-ai.github.io/ClawWork/) · 组织维护 · 中文 README
+⭐ 536 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/clawwork-ai/ClawWork) · [官网](https://clawwork-ai.github.io/ClawWork/) · 组织维护 · 中文 README
 
 **给 OpenClaw 用户的多会话并行桌面客户端，本地管理 agent 任务**
 

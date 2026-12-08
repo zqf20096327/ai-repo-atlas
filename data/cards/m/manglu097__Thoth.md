@@ -1,6 +1,6 @@
 # manglu097/Thoth
 
-⭐ 22 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/manglu097/Thoth) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/manglu097/Thoth) · 组织维护
 
 **生成生物实验protocol的模型与数据集（ICLR 2026）**
 

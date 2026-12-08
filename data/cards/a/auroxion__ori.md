@@ -1,6 +1,6 @@
 # auroxion/ori
 
-⭐ 12 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/auroxion/ori) · 个人维护
+⭐ 13 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/auroxion/ori) · 个人维护
 
 **面向 Linux 终端用户的 AI 助手，TUI+Web 界面接入 OpenRouter**
 

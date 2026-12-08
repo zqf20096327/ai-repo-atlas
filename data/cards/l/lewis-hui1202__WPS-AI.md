@@ -1,6 +1,6 @@
 # lewis-hui1202/WPS-AI
 
-⭐ 104 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lewis-hui1202/WPS-AI) · [官网](https://wps-ai.llteac.cn/) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lewis-hui1202/WPS-AI) · [官网](https://wps-ai.llteac.cn/) · 个人维护 · 中文 README
 
 **给 WPS Office 四端挂多家大模型、AI 直接读写文档的助手插件**
 

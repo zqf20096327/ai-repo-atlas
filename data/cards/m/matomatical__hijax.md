@@ -1,6 +1,6 @@
 # matomatical/hijax
 
-⭐ 24 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/matomatical/hijax) · [官网](https://www.youtube.com/playlist?list=PLjl5MxRQg5xrQagVEKk9J5eWWZf6AmYSr) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/matomatical/hijax) · [官网](https://www.youtube.com/playlist?list=PLjl5MxRQg5xrQagVEKk9J5eWWZf6AmYSr) · 个人维护
 
 **面向深度学习研究者的 JAX 入门课程（12 讲+配套代码）**
 

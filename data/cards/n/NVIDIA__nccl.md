@@ -1,6 +1,6 @@
 # NVIDIA/nccl
 
-⭐ 5,284 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/nccl) · [官网](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html) · 组织维护
+⭐ 5,286 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/nccl) · [官网](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html) · 组织维护
 
 **面向 GPU 的多卡集合通信原语库（NCCL）**
 

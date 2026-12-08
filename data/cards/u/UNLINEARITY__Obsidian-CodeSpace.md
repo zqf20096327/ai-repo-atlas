@@ -1,6 +1,6 @@
 # UNLINEARITY/Obsidian-CodeSpace
 
-⭐ 277 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/UNLINEARITY/Obsidian-CodeSpace) · 个人维护 · 中文 README
+⭐ 277 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/UNLINEARITY/Obsidian-CodeSpace) · 个人维护 · 中文 README
 
 **Obsidian 代码文件管理插件：索引、查看、编辑与嵌入代码**
 

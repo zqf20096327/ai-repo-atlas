@@ -1,6 +1,6 @@
 # arco-design/arco-design-skill
 
-⭐ 77 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/arco-design/arco-design-skill) · 组织维护 · 中文 README
+⭐ 78 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/arco-design/arco-design-skill) · 组织维护 · 中文 README
 
 **面向 AI agent 的 Arco Design 组件库技能文件集**
 

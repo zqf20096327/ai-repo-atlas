@@ -1,6 +1,6 @@
 # jnMetaCode/agency-agents-ru
 
-⭐ 22 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-ru) · [官网](https://www.npmjs.com/package/agency-agents-ru) · 个人维护
+⭐ 23 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-ru) · [官网](https://www.npmjs.com/package/agency-agents-ru) · 个人维护
 
 **187 个俄语 AI agent 角色库：即装即用的专家人设**
 

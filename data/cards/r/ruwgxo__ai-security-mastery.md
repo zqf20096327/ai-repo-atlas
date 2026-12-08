@@ -1,6 +1,6 @@
 # ruwgxo/ai-security-mastery
 
-⭐ 14 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ruwgxo/ai-security-mastery) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ruwgxo/ai-security-mastery) · 个人维护
 
 **面向安全从业者的 90 天 AI 安全实战教程（开源书）**
 

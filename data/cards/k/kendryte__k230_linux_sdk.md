@@ -1,6 +1,6 @@
 # kendryte/k230_linux_sdk
 
-⭐ 69 · C · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
+⭐ 69 · C · BSD-2-Clause · 推送 2026-12-07 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
 
 **为 K230 RISC-V 芯片构建 Linux 系统镜像的 SDK**
 

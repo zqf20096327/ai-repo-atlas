@@ -1,6 +1,6 @@
 # arish096/linguaverse-ai
 
-⭐ 3 · JavaScript · 推送 2026-11-08 · [GitHub](https://github.com/arish096/linguaverse-ai) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/arish096/linguaverse-ai) · 个人维护
 
 **面向语言学习者的 AI 辅助学习平台：课程/游戏/口语练习**
 

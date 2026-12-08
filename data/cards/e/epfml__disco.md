@@ -1,6 +1,6 @@
 # epfml/disco
 
-⭐ 195 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/epfml/disco) · [官网](https://discolab.ai) · 组织维护
+⭐ 195 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/epfml/disco) · [官网](https://discolab.ai) · 组织维护
 
 **让非技术用户在浏览器里协作训练模型、不共享原始数据**
 

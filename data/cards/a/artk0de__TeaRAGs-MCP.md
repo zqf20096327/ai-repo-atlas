@@ -1,6 +1,6 @@
 # artk0de/TeaRAGs-MCP
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
 
 **为 AI 编码代理提供代码库语义索引与图谱检索的 MCP 服务**
 

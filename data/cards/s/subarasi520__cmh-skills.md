@@ -1,6 +1,6 @@
 # subarasi520/cmh-skills
 
-⭐ 3 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/subarasi520/cmh-skills) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/subarasi520/cmh-skills) · 个人维护 · 中文 README
 
 **语言学与社科研究者的语料-模型-人核验 agent 技能**
 

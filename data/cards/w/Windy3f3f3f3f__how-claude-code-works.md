@@ -1,6 +1,6 @@
 # Windy3f3f3f3f/how-claude-code-works
 
-⭐ 3,865 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Windy3f3f3f3f/how-claude-code-works) · [官网](https://windy3f3f3f3f.github.io/how-claude-code-works/#/) · 组织维护 · 中文 README
+⭐ 3,869 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Windy3f3f3f3f/how-claude-code-works) · [官网](https://windy3f3f3f3f.github.io/how-claude-code-works/#/) · 组织维护 · 中文 README
 
 **面向开发者的 Claude Code 源码架构深度解析文档集**
 

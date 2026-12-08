@@ -1,6 +1,6 @@
 # ThreeMoonsLab/agents-shipgate
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ThreeMoonsLab/agents-shipgate) · [官网](https://threemoonslab.com/agents-shipgate/) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThreeMoonsLab/agents-shipgate) · [官网](https://threemoonslab.com/agents-shipgate/) · 组织维护
 
 **AI 生成的 agent 能力变更的确定性合并门禁 CLI 与 GitHub Action**
 

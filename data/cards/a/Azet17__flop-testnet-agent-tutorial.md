@@ -1,6 +1,6 @@
 # Azet17/flop-testnet-agent-tutorial
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Azet17/flop-testnet-agent-tutorial) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Azet17/flop-testnet-agent-tutorial) · 个人维护
 
 **以 Agent 身份参与 FLOP testnet 的教程与脚本集**
 

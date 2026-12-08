@@ -1,6 +1,6 @@
 # okx/agent-trade-kit
 
-⭐ 529 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/okx/agent-trade-kit) · 组织维护 · 中文 README
+⭐ 531 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/okx/agent-trade-kit) · 组织维护 · 中文 README
 
 **给 AI agent 连接 OKX 交易所的 MCP 服务器与 CLI**
 

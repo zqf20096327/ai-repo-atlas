@@ -1,6 +1,6 @@
 # ScaleFree-Tech/yishape-math
 
-⭐ 232 · Java · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ScaleFree-Tech/yishape-math) · 组织维护 · 中文 README
+⭐ 230 · Java · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ScaleFree-Tech/yishape-math) · 组织维护 · 中文 README
 
 **Java 数学计算库：为开发者提供 NumPy 风格运算与 ML**
 

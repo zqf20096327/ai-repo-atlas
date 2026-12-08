@@ -1,6 +1,6 @@
 # matrixorigin/memoria
 
-⭐ 631 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/matrixorigin/memoria) · [官网](https://thememoria.ai/) · 组织维护
+⭐ 631 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/matrixorigin/memoria) · [官网](https://thememoria.ai/) · 组织维护
 
 **AI Agent 记忆的持久化版本管理层：快照/分支/回滚**
 

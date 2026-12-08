@@ -1,6 +1,6 @@
 # postmelee/hyper-waterfall
 
-⭐ 82 · JavaScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/postmelee/hyper-waterfall) · 个人维护 · 中文 README
+⭐ 81 · JavaScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/postmelee/hyper-waterfall) · 个人维护 · 中文 README
 
 **人类主导的 AI 编码工作流：把会话上下文沉淀为可复用项目记忆**
 

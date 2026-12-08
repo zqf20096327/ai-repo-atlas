@@ -1,6 +1,6 @@
 # ReactiveBayes/RxInfer.jl
 
-⭐ 428 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ReactiveBayes/RxInfer.jl) · [官网](https://rxinfer.com/) · 组织维护
+⭐ 428 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ReactiveBayes/RxInfer.jl) · [官网](https://rxinfer.com/) · 组织维护
 
 **Julia 贝叶斯推断库：从概率模型自动生成消息传递推断算法**
 

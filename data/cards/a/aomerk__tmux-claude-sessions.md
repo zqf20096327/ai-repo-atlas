@@ -1,6 +1,6 @@
 # aomerk/tmux-claude-sessions
 
-⭐ 13 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/aomerk/tmux-claude-sessions) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/aomerk/tmux-claude-sessions) · 个人维护
 
 **在 tmux 中浏览并恢复 Claude AI 会话的插件**
 

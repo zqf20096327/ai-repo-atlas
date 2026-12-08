@@ -1,6 +1,6 @@
 # zenml-io/mcp-zenml
 
-⭐ 48 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zenml-io/mcp-zenml) · [官网](https://www.zenml.io) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zenml-io/mcp-zenml) · [官网](https://www.zenml.io) · 组织维护
 
 **将 MCP 客户端接入 ZenML MLOps/LLMOps 管线的服务器**
 

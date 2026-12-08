@@ -1,6 +1,6 @@
 # RoyaleGym/RoyaleGym
 
-⭐ 35 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RoyaleGym/RoyaleGym) · [官网](https://royalegym.github.io/RoyaleGym/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/RoyaleGym/RoyaleGym) · [官网](https://royalegym.github.io/RoyaleGym/) · 个人维护
 
 **用 Python 训练 Clash Royale 机器人对战的 RL 环境库**
 

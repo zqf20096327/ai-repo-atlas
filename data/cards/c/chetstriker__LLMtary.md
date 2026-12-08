@@ -1,6 +1,6 @@
 # chetstriker/LLMtary
 
-⭐ 52 · Dart · MIT · 推送 2026-04-11 · [GitHub](https://github.com/chetstriker/LLMtary) · [官网](https://www.llmtary.com) · 个人维护
+⭐ 53 · Dart · MIT · 推送 2026-04-11 · [GitHub](https://github.com/chetstriker/LLMtary) · [官网](https://www.llmtary.com) · 个人维护
 
 **面向安全专业者的 LLM 驱动自动化渗透测试桌面平台**
 

@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/WarGames
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
 
 **LLM 驱动的地缘政治战略棋盘模拟，三国由 AI 对弈**
 

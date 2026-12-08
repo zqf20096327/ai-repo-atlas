@@ -1,6 +1,6 @@
 # mcdays94/pocock-agents
 
-⭐ 48 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mcdays94/pocock-agents) · 个人维护
+⭐ 49 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mcdays94/pocock-agents) · 个人维护
 
 **在 OpenCode 中运行 Matt Pocock 技能流的两个 agent 定义**
 

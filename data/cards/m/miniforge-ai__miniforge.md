@@ -1,6 +1,6 @@
 # miniforge-ai/miniforge
 
-⭐ 60 · Clojure · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
+⭐ 60 · Clojure · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
 **自主软件工厂：写一份 spec，自动产出带 PR 的完整开发流程**
 

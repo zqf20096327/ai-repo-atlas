@@ -1,6 +1,6 @@
 # Moh4696/free-ai-models
 
-⭐ 17 · MIT · 推送 2026-06-19 · [GitHub](https://github.com/Moh4696/free-ai-models) · 个人维护
+⭐ 18 · MIT · 推送 2026-06-19 · [GitHub](https://github.com/Moh4696/free-ai-models) · 个人维护
 
 **免费访问主流 AI 模型的 10 种方法指南（教程清单）**
 

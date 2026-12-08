@@ -1,6 +1,6 @@
 # emrewyt/apex-re
 
-⭐ 7 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/emrewyt/apex-re) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/emrewyt/apex-re) · 个人维护
 
 **为 AI 编码 Agent 提供逆向工程技能包与分析脚本**
 

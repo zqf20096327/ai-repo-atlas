@@ -1,6 +1,6 @@
 # 1abobik1/VocabTGBot
 
-⭐ 31 · Python · 推送 2026-10-15 · [GitHub](https://github.com/1abobik1/VocabTGBot) · 个人维护
+⭐ 29 · Python · 推送 2026-10-15 · [GitHub](https://github.com/1abobik1/VocabTGBot) · 个人维护
 
 **免费 Telegram 英语背单词机器人，AI 生成例句与语音识别**
 

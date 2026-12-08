@@ -1,6 +1,6 @@
 # wenboxia/airadar
 
-⭐ 22 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wenboxia/airadar) · [官网](https://wenboxia.github.io/airadar/) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wenboxia/airadar) · [官网](https://wenboxia.github.io/airadar/) · 个人维护 · 中文 README
 
 **每日定时运行的 AI 行业情报筛选与知识库工作流**
 

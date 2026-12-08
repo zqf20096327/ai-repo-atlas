@@ -1,6 +1,6 @@
 # life908/china-manufacturing-knowledge-base
 
-⭐ 50 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
+⭐ 52 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
 
 **覆盖制造业31大类51行业库的带出处中文行业知识库**
 

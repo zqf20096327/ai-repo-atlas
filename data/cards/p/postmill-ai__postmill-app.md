@@ -1,6 +1,6 @@
 # postmill-ai/postmill-app
 
-⭐ 362 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/postmill-ai/postmill-app) · [官网](https://postmill.ai) · 组织维护
+⭐ 365 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/postmill-ai/postmill-app) · [官网](https://postmill.ai) · 组织维护
 
 **自托管社交媒体管理平台，45+ 渠道统一发布与 AI 设计**
 

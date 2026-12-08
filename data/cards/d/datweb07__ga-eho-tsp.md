@@ -1,6 +1,6 @@
 # datweb07/ga-eho-tsp
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/datweb07/ga-eho-tsp) · 个人维护 · 中文 README
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/datweb07/ga-eho-tsp) · 个人维护 · 中文 README
 
 **用遗传算法与象群优化求解 TSP 的课程实验项目**
 

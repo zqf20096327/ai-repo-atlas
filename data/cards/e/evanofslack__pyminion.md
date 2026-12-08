@@ -1,6 +1,6 @@
 # evanofslack/pyminion
 
-⭐ 24 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/evanofslack/pyminion) · [官网](https://pypi.org/project/pyminion/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/evanofslack/pyminion) · [官网](https://pypi.org/project/pyminion/) · 个人维护
 
 **Dominion 卡牌游戏引擎与机器人对局模拟库**
 

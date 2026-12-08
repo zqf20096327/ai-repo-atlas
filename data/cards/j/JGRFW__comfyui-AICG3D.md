@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D
 
-⭐ 773 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D) · [官网](https://github.com/JGRFW/comfyui-AICG3D) · 个人维护 · 中文 README
+⭐ 782 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D) · [官网](https://github.com/JGRFW/comfyui-AICG3D) · 个人维护 · 中文 README
 
 **给 AI 视频创作者的 ComfyUI 插件：MiniMax H3 本地无限长视频工作流**
 

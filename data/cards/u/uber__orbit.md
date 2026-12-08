@@ -1,6 +1,6 @@
 # uber/orbit
 
-⭐ 2,085 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/uber/orbit) · [官网](https://orbit-ml.readthedocs.io/en/stable/) · 组织维护
+⭐ 2,084 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/uber/orbit) · [官网](https://orbit-ml.readthedocs.io/en/stable/) · 组织维护
 
 **贝叶斯时间序列预测 Python 库：概率模型输出预测与推断**
 

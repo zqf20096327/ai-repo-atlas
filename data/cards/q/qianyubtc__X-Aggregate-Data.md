@@ -1,6 +1,6 @@
 # qianyubtc/X-Aggregate-Data
 
-⭐ 17 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/qianyubtc/X-Aggregate-Data) · [官网](https://lanbuzhu.org) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/qianyubtc/X-Aggregate-Data) · [官网](https://lanbuzhu.org) · 个人维护 · 中文 README
 
 **让 AI Agent 免 API 读取 X/Twitter 数据的 Agent Skill**
 

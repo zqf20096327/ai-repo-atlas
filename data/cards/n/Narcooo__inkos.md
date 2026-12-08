@@ -1,6 +1,6 @@
 # Narcooo/inkos
 
-⭐ 11,623 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Narcooo/inkos) · 个人维护 · 中文 README
+⭐ 11,664 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Narcooo/inkos) · 个人维护 · 中文 README
 
 **面向小说/剧本/翻译创作者的故事创作 AI Agent 系统**
 

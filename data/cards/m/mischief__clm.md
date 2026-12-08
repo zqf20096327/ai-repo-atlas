@@ -1,6 +1,6 @@
 # mischief/clm
 
-⭐ 13 · C · ISC · 推送 2026-12-05 · [GitHub](https://github.com/mischief/clm) · 个人维护
+⭐ 13 · C · ISC · 推送 2026-12-07 · [GitHub](https://github.com/mischief/clm) · 个人维护
 
 **C 编写的可嵌入 LLM agent，带 Lua 插件与 MCP 客户端**
 

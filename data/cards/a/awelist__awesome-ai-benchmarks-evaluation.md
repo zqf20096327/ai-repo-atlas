@@ -1,6 +1,6 @@
 # awelist/awesome-ai-benchmarks-evaluation
 
-⭐ 14 · Python · 推送 2026-11-18 · [GitHub](https://github.com/awelist/awesome-ai-benchmarks-evaluation) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 14 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-ai-benchmarks-evaluation) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 模型评测基准与工具的资源清单（awesome list）**
 

@@ -1,6 +1,6 @@
 # VoltAgent/awesome-ai-agent-papers
 
-⭐ 1,933 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/VoltAgent/awesome-ai-agent-papers) · [官网](https://starterkit.getdesign.md/) · 组织维护
+⭐ 1,934 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/VoltAgent/awesome-ai-agent-papers) · [官网](https://starterkit.getdesign.md/) · 组织维护
 
 **面向 agent 开发者与研究者精选 2026 年 AI agent 论文清单**
 

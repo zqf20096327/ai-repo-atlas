@@ -1,6 +1,6 @@
 # AdemBoukhris457/Documents-Parsing-Lab
 
-⭐ 82 · Jupyter Notebook · 推送 2026-08-02 · [GitHub](https://github.com/AdemBoukhris457/Documents-Parsing-Lab) · 个人维护
+⭐ 81 · Jupyter Notebook · 推送 2026-08-02 · [GitHub](https://github.com/AdemBoukhris457/Documents-Parsing-Lab) · 个人维护
 
 **OCR 与文档解析模型的 Jupyter 实验笔记集合**
 

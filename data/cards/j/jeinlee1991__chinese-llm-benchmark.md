@@ -1,6 +1,6 @@
 # jeinlee1991/chinese-llm-benchmark
 
-⭐ 6,539 · 推送 2026-11-27 · [GitHub](https://github.com/jeinlee1991/chinese-llm-benchmark) · [官网](https://nonelinear.com.cn) · 组织维护 · 中文 README
+⭐ 6,540 · 推送 2026-11-27 · [GitHub](https://github.com/jeinlee1991/chinese-llm-benchmark) · [官网](https://nonelinear.com.cn) · 组织维护 · 中文 README
 
 **面向中文社区的中文大模型能力评测排行榜与缺陷库**
 

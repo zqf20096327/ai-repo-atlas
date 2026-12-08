@@ -1,6 +1,6 @@
 # rxolve/zpup
 
-⭐ 26 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rxolve/zpup) · [官网](https://rxolve.github.io/zpup/) · 个人维护
+⭐ 26 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rxolve/zpup) · [官网](https://rxolve.github.io/zpup/) · 个人维护
 
 **用 JSON 描述小型 3D 场景并渲染为平面 SVG 的库**
 

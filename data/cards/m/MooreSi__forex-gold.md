@@ -1,6 +1,6 @@
 # MooreSi/forex-gold
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/MooreSi/forex-gold) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/MooreSi/forex-gold) · 个人维护
 
 **XAUUSD 自动化交易应用：解析 Telegram 信号并经 MT5 下单管理**
 

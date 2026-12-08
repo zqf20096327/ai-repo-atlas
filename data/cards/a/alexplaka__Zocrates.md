@@ -1,6 +1,6 @@
 # alexplaka/Zocrates
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
 
 **Zotero 本地多 Agent 科研助手：基于个人文献库做可溯源问答**
 

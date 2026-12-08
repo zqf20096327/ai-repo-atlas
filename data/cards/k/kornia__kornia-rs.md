@@ -1,6 +1,6 @@
 # kornia/kornia-rs
 
-⭐ 772 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护 · 中文 README
+⭐ 772 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护 · 中文 README
 
 **Rust 底层 3D/图像视觉库：为 Rust 与 Python 提供图像 I/O 与处理**
 

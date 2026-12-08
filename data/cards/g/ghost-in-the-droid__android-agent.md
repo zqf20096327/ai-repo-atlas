@@ -1,6 +1,6 @@
 # ghost-in-the-droid/android-agent
 
-⭐ 437 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ghost-in-the-droid/android-agent) · [官网](https://ghostinthedroid.com) · 组织维护
+⭐ 439 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ghost-in-the-droid/android-agent) · [官网](https://ghostinthedroid.com) · 组织维护
 
 **给 AI agent 提供真实手机操控身体的移动设备自动化框架**
 

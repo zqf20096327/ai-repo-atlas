@@ -1,6 +1,6 @@
 # upstash/degree-guru
 
-⭐ 220 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/upstash/degree-guru) · [官网](https://degreeguru.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **教你在自有网站数据上构建 RAG 聊天机器人的开源模板**
 

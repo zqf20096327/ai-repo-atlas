@@ -1,10 +1,10 @@
 # ashhart/TensorFold
 
-⭐ 2,637 · Zig · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,646 · Zig · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**Zig 单二进制 LLM 推理服务引擎，支持 Metal 与 CUDA**
+**在 Apple Silicon 与 NVIDIA GPU 上以 Zig 二进制服务本地 LLM 的推理引擎**
 
-用 Zig 编写的语言模型推理与服务引擎：读取 checkpoint、对请求分词，并直接运行 Metal 或 CUDA kernel，在 Apple Silicon 与 NVIDIA GPU 上提供模型服务，不依赖 Python 或 MLX。提供 OpenAI 风格 chat/completions、completions、Responses 与 Anthropic Messages API，附带 tensorfold chat 终端聊天命令与 Mac 应用。Windows 需 Zig 0.17.0 与 CUDA 13.0 从源码构建。以 Apache-2.0 许可发布，模型权重有各自许可。
+TensorFold 用单个 Zig 二进制在 Metal 与 CUDA 后端上服务语言模型：读取 checkpoint、对请求分词并直接运行 Metal/CUDA kernel，服务端无需 Python 或 MLX 安装。提供 OpenAI 风格 chat/completions、completions、Responses 与 Anthropic Messages API，附 tensorfold chat 终端对话命令与 --check 快速验证流程。模型权重有独立许可证；Linux 需 glibc 2.28+ 与 NVIDIA 驱动 R580+（CUDA 13.0），Windows 需 Zig 0.17.0 从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Zig 单二进制服务，无需 Python 或 MLX 安装
-- 直接运行 Metal/CUDA kernel，覆盖 Apple Silicon 与 NVIDIA GPU
-- API 同时提供 chat/completions、Responses 与 Anthropic Messages 格式
-- 实验性 Living Weights：向运行中的模型权重写入新事实
+- 单 Zig 二进制服务模型，无需 Python 或 MLX 安装
+- 支持 Metal（Apple Silicon）与 CUDA（NVIDIA）内核
+- API 兼容 chat/completions、Responses 与 Anthropic Messages 格式
+- 内置 tensorfold chat 终端流式对话与脚本管道用法
 
 ## 适用场景
 
-- 在 Mac 上用 brew 一条命令拉起本地模型服务并测试推理
-- 为本地代码代理（如 Claude Code）提供可缓存的本地推理端点
-- 在 NVIDIA GPU 服务器上以 bearer 凭证方式提供模型 API
+- 在 Mac 或 NVIDIA GPU 本地起一个 OpenAI 兼容 API 服务
+- 用一条命令在终端与本地模型对话
+- 让 Claude Code 等编码代理连接本地推理服务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `51e018ede30a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f2ff1676253c` · [字段定义](../../DATASET.md)*

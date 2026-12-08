@@ -1,6 +1,6 @@
 # xmtlzzz/dsh-any-agent
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xmtlzzz/dsh-any-agent) · [官网](https://dsh-any-agent.xmtlz.dev/) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xmtlzzz/dsh-any-agent) · [官网](https://dsh-any-agent.xmtlz.dev/) · 个人维护
 
 **MCP 服务器：让任意 MCP 客户端驱动 DSH 作为长驻编码 agent**
 

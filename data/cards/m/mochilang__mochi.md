@@ -1,6 +1,6 @@
 # mochilang/mochi
 
-⭐ 342 · Scheme · MIT · 推送 2026-06-01 · [GitHub](https://github.com/mochilang/mochi) · [官网](https://mochi-lang.dev) · 组织维护
+⭐ 343 · Scheme · MIT · 推送 2026-06-01 · [GitHub](https://github.com/mochilang/mochi) · [官网](https://mochi-lang.dev) · 组织维护
 
 **面向 agent 与 AI 的静态类型嵌入式编程语言**
 

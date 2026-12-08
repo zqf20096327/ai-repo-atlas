@@ -1,10 +1,10 @@
 # amicalhq/amical
 
-⭐ 1,674 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护
+⭐ 1,676 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护 · 中文 README
 
-**面向普通用户的 macOS/Windows 免费开源离线语音输入应用**
+**macOS/Windows 本地语音打字应用：按住说话即转文字**
 
-Amical 是一款 macOS 与 Windows 桌面语音听写应用：按住按键说话，文字即插入任意应用的当前光标处。本地语音模型（Parakeet v3 与多档 Whisper）由 whisper.cpp 推理，macOS 走 Metal、Windows 走 Vulkan GPU 加速，首次下载模型后可完全离线工作，最多支持 99 种语言。另支持自定义词汇/替换、语音片段、Markdown 笔记、转录历史回放，并可接入 Ollama 或 OpenAI 兼容服务对文本按当前应用做格式化。提供 dmg/exe 安装包、Homebrew cask 与 iOS/Android 版本；Linux 尚无原生 helper 不受支持。
+开源听写应用，按住快捷键说话后文字直接出现在任意应用的光标处，支持免提模式和悬浮窗输入。下载一次语音模型后在本机转录，可离线使用，无需账号，支持最多 99 种语言。底层用 whisper.cpp 运行 Whisper 与 Parakeet 模型，通过 Metal（macOS）和 Vulkan（Windows）做 GPU 加速。可接入 Ollama、OpenAI 兼容服务器或 OpenRouter 做按应用场景的文本格式化。本地转录要求 macOS 15 及以上；Windows 提供安装包，源码开发需 Node.js 24.x、pnpm、CMake 及平台工具链。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Amical 是一款 macOS 与 Windows 桌面语音听写应用：按住按键说话
 
 ## 能力要点
 
-- 本地 Whisper/Parakeet 模型离线转录，whisper.cpp 推理并支持 Metal/Vulkan GPU 加速
-- 推送说话/免手/悬浮窗三种触发方式，转录可粘贴到任意应用
-- 自定义词汇表、替换规则、语音片段触发与转录历史
-- 可连接 Ollama、LM Studio 或 OpenRouter 做 AI 格式化
+- 本地模型转录，可完全离线使用，无需账号
+- Whisper 与 Parakeet 多档模型可选（~78 MB 至 ~3.1 GB）
+- 接入自有语言模型按当前应用格式化文本
+- 自定义词汇表、替换规则与 Snippets 快捷短语
 
 ## 适用场景
 
-- 在任何应用中用语音替代键盘输入
-- 无网络或不想使用云服务的环境做本地听写
-- 为邮件/聊天/笔记场景定制术语与文本格式化
-- 用语音片段快速插入会议链接或地址等常用文本
+- 在任意应用里按住快捷键语音输入替代打字
+- 离线环境下进行语音听写
+- 让邮件、聊天、笔记中的口述内容自动按场景排版
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `e61db3e30afa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `76075a978956` · [字段定义](../../DATASET.md)*

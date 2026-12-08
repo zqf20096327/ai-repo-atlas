@@ -1,6 +1,6 @@
 # dwmk/ai-smash
 
-⭐ 12 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/dwmk/ai-smash) · [官网](https://ai-smash.vercel.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/dwmk/ai-smash) · [官网](https://ai-smash.vercel.app) · 个人维护
 
 **浏览器内运行小型 LLM 的 3D 虚拟角色对话平台**
 

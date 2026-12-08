@@ -1,6 +1,6 @@
 # 0xZKnw/mlxl3
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
 
 **在 Apple Silicon 与 Windows GPU 上本地运行 EXL3 模型的桌面应用**
 

@@ -1,6 +1,6 @@
 # m-bonanno/job-radar
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/m-bonanno/job-radar) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/m-bonanno/job-radar) · 个人维护
 
 **意大利求职者的本地 AI 职位筛选推送工具**
 

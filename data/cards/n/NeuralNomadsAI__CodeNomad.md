@@ -1,10 +1,10 @@
 # NeuralNomadsAI/CodeNomad
 
-⭐ 2,684 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
+⭐ 2,685 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
 
-**面向 OpenCode 开发者的桌面/移动 AI 编码工作台**
+**为 OpenCode 用户提供跨桌面/浏览器/Android 的编码工作台**
 
-为 OpenCode V2 提供的原生桌面、WebAssembly 浏览器与 Android 工作区：多项目窗口与标签、嵌套会话与全历史时间线导航、Git worktree 管理、Missions 长任务编排、MCP 连接与面板扩展、语音输入与对话、远程访问（密码认证、HTTPS 配对、OpenTunnel 中继）。桌面包内置 Rust 后端 `codenomad-rs` 与 OpenCode 插件，运行时无需 Node.js，但需外部提供 OpenCode V2（≥2.4.2）与 Git；无 Git 时退化为目录模式。
+面向使用 OpenCode V2 编码代理的开发者，提供原生桌面（Windows/macOS/Linux）、WebAssembly 浏览器和 Android 客户端，连接 OpenCode 共享后台服务。功能包括多项目窗口、嵌套会话与时间线导航、Git worktree 管理、Missions 任务编排、MCP 连接管理、SideCar 面板扩展、语音输入、远程访问与手机配对。运行需 OpenCode V2 2.4.2+；无 Git 时以仅目录模式运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原生桌面、WebAssembly 浏览器与 Android 三端工作区，连接 OpenCode 共享后台服务
-- Missions：带依赖关系的一次性/定时/事件驱动长任务编排
-- 嵌套会话、fork、时间线全历史导航与 Git worktree 管理
-- 语音输入与朗读、SideCar 内嵌可信 Web 工具、沙箱化面板扩展
+- 原生桌面、WebAssembly 浏览器与 Android 三端接入同一 OpenCode 后台服务
+- Missions 依赖感知任务编排（一次性/定时/事件驱动）
+- Git worktree 创建与切换、变更审阅内嵌于工作台
+- Remote Control 经 OpenTunnel 中继配对，无需开放入站端口
 
 ## 适用场景
 
-- 在桌面/手机上管理多个项目的 AI 编码会话
-- 用 Git worktree 隔离并委托长时间运行的任务
-- 通过 OpenTunnel 远程配对，从移动设备接入开发机上的会话
+- 在多个项目与长会话间切换管理 OpenCode 编码会话
+- 用手机或浏览器远程接入开发机上的编码代理
+- 把耗时任务作为 Missions 委托给依赖感知的任务图
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: ## The AI Coding Cockpit for OpenCode
 > L5: CodeNomad is a **native desktop, WebAssembly browser, and Android workspace for OpenCode V2** — built for developers
-> L77: CodeNomad requires **OpenCode V2 2.4.2 or later** (**2.4.3** recommended). Newer or custom version labels undergo a
+> L7: > OpenCode gives you the engine. CodeNomad gives you the cockpit.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `63fddc2d08cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `2949db973f7f` · [字段定义](../../DATASET.md)*

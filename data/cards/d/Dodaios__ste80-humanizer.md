@@ -1,6 +1,6 @@
 # Dodaios/ste80-humanizer
 
-⭐ 1,333 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Dodaios/ste80-humanizer) · [官网](https://skills.sh/Dodaios/ste80-humanizer) · 组织维护
+⭐ 1,363 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Dodaios/ste80-humanizer) · [官网](https://skills.sh/Dodaios/ste80-humanizer) · 组织维护
 
 **去除 AI 痕迹并按 STE80 规则改写文本的 agent 技能**
 

@@ -1,6 +1,6 @@
 # Skyzi000/open-webui-extensions
 
-⭐ 83 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Skyzi000/open-webui-extensions) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Skyzi000/open-webui-extensions) · 个人维护 · 中文 README
 
 **为 Open WebUI 提供的子代理、并行工具等工具与过滤器集合**
 

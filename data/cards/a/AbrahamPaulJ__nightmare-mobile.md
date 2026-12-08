@@ -1,6 +1,6 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 378 · Kotlin · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
+⭐ 395 · Kotlin · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
 **在 Android 手机 NPU 上以节点图运行图像/视频扩散模型**
 

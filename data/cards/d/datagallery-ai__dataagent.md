@@ -1,6 +1,6 @@
 # datagallery-ai/dataagent
 
-⭐ 751 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
+⭐ 752 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
 
 **企业数据分析 AI agent 工作台：自然语言提问出结果**
 

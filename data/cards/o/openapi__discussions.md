@@ -1,6 +1,6 @@
 # openapi/discussions
 
-⭐ 14 · MIT · 推送 2026-09-09 · [GitHub](https://github.com/openapi/discussions) · 组织维护
+⭐ 14 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/openapi/discussions) · 组织维护
 
 **面向 API 开发者的社区讨论空间：提问、展示作品、交流想法**
 

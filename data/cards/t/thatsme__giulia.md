@@ -1,6 +1,6 @@
 # thatsme/giulia
 
-⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
+⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
 **面向 Elixir 开发者的本地代码智能守护进程，为 AI 客户端提供持久上下文**
 

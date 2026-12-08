@@ -1,6 +1,6 @@
 # igurss/mlx-chronos
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/igurss/mlx-chronos) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/igurss/mlx-chronos) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎基准测试套件与社区排行榜**
 

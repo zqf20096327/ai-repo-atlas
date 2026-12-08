@@ -1,6 +1,6 @@
 # FalkonML/falkon
 
-⭐ 204 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FalkonML/falkon) · [官网](https://falkonml.github.io/falkon/) · 组织维护
+⭐ 204 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/FalkonML/falkon) · [官网](https://falkonml.github.io/falkon/) · 组织维护
 
 **面向大规模数据的近似核岭回归 Python 求解器**
 

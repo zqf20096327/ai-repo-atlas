@@ -1,6 +1,6 @@
 # Impertio-Studio/Three.js-Claude-Skill-Package
 
-⭐ 42 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package) · [官网](https://threejs.org/) · 组织维护
+⭐ 46 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package) · [官网](https://threejs.org/) · 组织维护
 
 **给 Claude Code 用的 Three.js 开发技能包（24 个 SKILL.md）**
 

@@ -1,6 +1,6 @@
 # rustrak/llmtrack
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/rustrak/llmtrack) · 个人维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rustrak/llmtrack) · 个人维护
 
 **自托管 LLM 网关：统一 API、虚拟密钥与团队用量计费**
 

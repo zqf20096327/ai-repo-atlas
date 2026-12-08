@@ -1,6 +1,6 @@
 # bestdeejay-design/awesome-ai-handbook
 
-⭐ 48 · HTML · MIT · 推送 2026-08-09 · [GitHub](https://github.com/bestdeejay-design/awesome-ai-handbook) · [官网](axiiom.ru) · 个人维护
+⭐ 49 · HTML · MIT · 推送 2026-08-09 · [GitHub](https://github.com/bestdeejay-design/awesome-ai-handbook) · [官网](axiiom.ru) · 个人维护
 
 **AI 实践手册：52 篇文件覆盖本地模型、RAG 与 agent 入门到进阶**
 

@@ -1,6 +1,6 @@
 # amarisaster/Haven
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Haven) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/amarisaster/Haven) · 个人维护
 
 **自托管的 AI 陪伴聊天应用：自带 API key，部署在 Cloudflare 上**
 

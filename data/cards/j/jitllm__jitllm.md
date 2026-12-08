@@ -1,6 +1,6 @@
 # jitllm/jitllm
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
+⭐ 62 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
 
 **面向本地硬件的自适应 LLM 推理引擎与服务器**
 

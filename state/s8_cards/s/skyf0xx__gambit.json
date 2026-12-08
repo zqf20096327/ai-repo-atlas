@@ -1,1 +1,76 @@
-{"fn": "skyf0xx/gambit", "sha": "f420760c9c19", "source": "readme", "identity": {"one_liner": "为用户做战略思考与决策规划提供 AI 辅助的本地优先笔记应用", "review": "Gambit 是一个本地优先（local-first）PWA，定位为帮助用户理清思路、做决策并推进目标的「战略家」工具。应用以笔记本页面形式呈现战略地图、行动步骤、决策框架、风险分析、利益相关者对齐与目标愿景。其框架覆盖战略与系统思维、不确定性下的决策与预测、风险与红队分析、利益相关者与谈判分析、计划执行、实验与复盘。面向创业者、营销、个人目标等场景。开发者可克隆仓库后用 npm 安装并运行开发服务器；采用 MIT 许可。", "highlights": ["本地优先 PWA 形态，可克隆源码后 npm install 运行", "笔记本页面提供战略地图、决策框架、风险分析等视图", "覆盖战略思维、预测、红队分析、谈判与复盘等框架"], "use_cases": ["创业或组织活动时梳理目标与下一步行动", "在不确定性下做决策并做风险与红队分析", "个人健身、生活目标等的计划制定与进度追踪"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["决策支持", "战略规划", "PWA", "个人目标管理"], "domain": "决策支持/效率工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L13: **Gambit is a strategist** that helps you think it through, **make better decisions, and get things done.**", "L55: ```bash"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-08", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "skyf0xx/gambit",
+ "sha": "f420760c9c19",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为用户做战略思考与决策规划提供 AI 辅助的本地优先笔记应用",
+  "review": "Gambit 是一个本地优先（local-first）PWA，定位为帮助用户理清思路、做决策并推进目标的「战略家」工具。应用以笔记本页面形式呈现战略地图、行动步骤、决策框架、风险分析、利益相关者对齐与目标愿景。其框架覆盖战略与系统思维、不确定性下的决策与预测、风险与红队分析、利益相关者与谈判分析、计划执行、实验与复盘。面向创业者、营销、个人目标等场景。开发者可克隆仓库后用 npm 安装并运行开发服务器；采用 MIT 许可。",
+  "highlights": [
+   "本地优先 PWA 形态，可克隆源码后 npm install 运行",
+   "笔记本页面提供战略地图、决策框架、风险分析等视图",
+   "覆盖战略思维、预测、红队分析、谈判与复盘等框架"
+  ],
+  "use_cases": [
+   "创业或组织活动时梳理目标与下一步行动",
+   "在不确定性下做决策并做风险与红队分析",
+   "个人健身、生活目标等的计划制定与进度追踪"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "决策支持",
+   "战略规划",
+   "PWA",
+   "个人目标管理"
+  ],
+  "domain": "对话与助手",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "knowledge-base",
+   "ai-assistant"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L13: **Gambit is a strategist** that helps you think it through, **make better decisions, and get things done.**",
+   "L55: ```bash"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-08",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

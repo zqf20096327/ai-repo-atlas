@@ -1,6 +1,6 @@
 # lastreload/mnemonic-proxy
 
-⭐ 85 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
 **面向 AI 编码代理的上下文管理代理：原文归档与按需召回**
 

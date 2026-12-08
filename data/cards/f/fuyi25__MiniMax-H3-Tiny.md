@@ -1,6 +1,6 @@
 # fuyi25/MiniMax-H3-Tiny
 
-⭐ 196 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/fuyi25/MiniMax-H3-Tiny) · [官网](https://fuyi25.github.io/MiniMax-H3-Tiny/) · 个人维护
+⭐ 197 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/fuyi25/MiniMax-H3-Tiny) · [官网](https://fuyi25.github.io/MiniMax-H3-Tiny/) · 个人维护
 
 **MiniMax H3 的结构化剪枝版本：更小显存做音视频生成**
 

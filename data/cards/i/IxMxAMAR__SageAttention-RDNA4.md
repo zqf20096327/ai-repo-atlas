@@ -1,6 +1,6 @@
 # IxMxAMAR/SageAttention-RDNA4
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
 
 **面向 AMD RDNA4（RX 9070）的手写 HIP 量化注意力内核包**
 

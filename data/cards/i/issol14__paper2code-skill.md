@@ -1,6 +1,6 @@
 # issol14/paper2code-skill
 
-⭐ 47 · MIT · 推送 2026-01-08 · [GitHub](https://github.com/issol14/paper2code-skill) · 个人维护 · 中文 README
+⭐ 48 · MIT · 推送 2026-01-08 · [GitHub](https://github.com/issol14/paper2code-skill) · 个人维护 · 中文 README
 
 **把研究论文转为可执行代码的 Claude Code 技能（免额外 API 费用）**
 

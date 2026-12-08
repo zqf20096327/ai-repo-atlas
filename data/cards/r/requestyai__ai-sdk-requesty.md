@@ -1,6 +1,6 @@
 # requestyai/ai-sdk-requesty
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/requestyai/ai-sdk-requesty) · [官网](https://www.npmjs.com/package/@requesty/ai-sdk) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/requestyai/ai-sdk-requesty) · [官网](https://www.npmjs.com/package/@requesty/ai-sdk) · 组织维护
 
 **Vercel AI SDK 的 Requesty 模型接入包：访问 300+ LLM**
 

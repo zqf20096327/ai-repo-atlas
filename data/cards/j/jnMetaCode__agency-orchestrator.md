@@ -1,6 +1,6 @@
 # jnMetaCode/agency-orchestrator
 
-⭐ 2,532 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/jnMetaCode/agency-orchestrator) · [官网](https://ao.aiolaola.com) · 个人维护 · 中文 README
+⭐ 2,537 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/jnMetaCode/agency-orchestrator) · [官网](https://ao.aiolaola.com) · 个人维护 · 中文 README
 
 **让多个 AI 角色自动组队协作，一句话产出完整方案的多智能体编排工具**
 

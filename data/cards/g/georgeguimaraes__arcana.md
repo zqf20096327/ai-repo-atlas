@@ -1,6 +1,6 @@
 # georgeguimaraes/arcana
 
-⭐ 344 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/georgeguimaraes/arcana) · [官网](https://hexdocs.pm/arcana) · 个人维护
+⭐ 344 · Elixir · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/georgeguimaraes/arcana) · [官网](https://hexdocs.pm/arcana) · 个人维护
 
 **可嵌入 Elixir/Phoenix 应用的 RAG 库，含 agentic 流水线与仪表盘**
 

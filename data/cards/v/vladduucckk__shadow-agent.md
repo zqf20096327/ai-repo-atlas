@@ -1,6 +1,6 @@
 # vladduucckk/shadow-agent
 
-⭐ 39 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
 
 **给 agent 预设做影子对比与晋升决策门禁的评测 CLI**
 

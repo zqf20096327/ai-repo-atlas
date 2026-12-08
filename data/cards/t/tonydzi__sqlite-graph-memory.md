@@ -1,6 +1,6 @@
 # tonydzi/sqlite-graph-memory
 
-⭐ 20 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · 个人维护
 
 **面向编码 Agent 的持久记忆层：MCP 服务器 + SQLite 上的 Graph RAG**
 

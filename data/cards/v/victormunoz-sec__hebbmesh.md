@@ -1,6 +1,6 @@
 # victormunoz-sec/hebbmesh
 
-⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/hebbmesh) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/hebbmesh) · 个人维护 · 中文 README
 
 **为 AI Agent 提供零嵌入、零 LLM 调用的 Markdown 记忆引擎**
 

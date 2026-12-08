@@ -1,6 +1,6 @@
 # hobbytp/hobbytp.github.io
 
-⭐ 15 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hobbytp/hobbytp.github.io) · [官网](https://hobbytp.github.io/) · 个人维护 · 中文 README
+⭐ 15 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hobbytp/hobbytp.github.io) · [官网](https://hobbytp.github.io/) · 个人维护 · 中文 README
 
 **个人 AI 技术博客：论文解读、技术分析与开源项目分享**
 

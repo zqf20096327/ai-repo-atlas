@@ -1,6 +1,6 @@
 # zeokeel/ZeoKeel-Harness
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zeokeel/ZeoKeel-Harness) · [官网](https://www.zeokeel.com) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zeokeel/ZeoKeel-Harness) · [官网](https://www.zeokeel.com) · 组织维护 · 中文 README
 
 **为企业在内网桌面运行 DeepSeek Harness 的客户端+管控台**
 

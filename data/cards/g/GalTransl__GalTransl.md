@@ -1,6 +1,6 @@
 # GalTransl/GalTransl
 
-⭐ 2,452 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GalTransl/GalTransl) · 组织维护 · 中文 README
+⭐ 2,457 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GalTransl/GalTransl) · 组织维护 · 中文 README
 
 **面向Galgame玩家汉化者的大模型自动化翻译补丁制作工具**
 

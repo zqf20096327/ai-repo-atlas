@@ -1,6 +1,6 @@
 # decisionintelligence/Aurora
 
-⭐ 81 · Python · 推送 2026-04-29 · [GitHub](https://github.com/decisionintelligence/Aurora) · [官网](https://arxiv.org/pdf/2509.22295) · 组织维护
+⭐ 80 · Python · 推送 2026-04-29 · [GitHub](https://github.com/decisionintelligence/Aurora) · [官网](https://arxiv.org/pdf/2509.22295) · 组织维护
 
 **多模态时间序列预测基础模型：生成式概率预测**
 

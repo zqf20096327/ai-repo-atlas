@@ -1,6 +1,6 @@
 # mthamil107/prompt-shield
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
 
 **面向 LLM 应用的提示注入防火墙：35 个输入检测器+9 个输出扫描器**
 

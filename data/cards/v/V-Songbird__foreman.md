@@ -1,6 +1,6 @@
 # V-Songbird/foreman
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/V-Songbird/foreman) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Claude Code/Codex 提供跨会话项目路线图记忆的插件**
 
@@ -11,7 +11,7 @@ Foreman 是面向 AI 编码助手（Claude Code、Codex、Antigravity）的附�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

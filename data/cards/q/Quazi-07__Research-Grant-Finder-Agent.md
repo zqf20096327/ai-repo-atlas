@@ -1,6 +1,6 @@
 # Quazi-07/Research-Grant-Finder-Agent
 
-⭐ 29 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Quazi-07/Research-Grant-Finder-Agent) · 个人维护
+⭐ 28 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Quazi-07/Research-Grant-Finder-Agent) · 个人维护
 
 **面向科研人员的 NIH 基金机会智能检索与排序工具**
 

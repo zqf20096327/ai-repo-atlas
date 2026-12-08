@@ -1,6 +1,6 @@
 # fangvv/EdgeDI
 
-⭐ 18 · Python · 推送 2026-10-08 · [GitHub](https://github.com/fangvv/EdgeDI) · [官网](https://fangvv.github.io/EdgeDI/) · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/EdgeDI) · [官网](https://fangvv.github.io/EdgeDI/) · 组织维护 · 中文 README
 
 **IIoT 设备集群上分区分布式 DNN 推理框架（论文代码）**
 

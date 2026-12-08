@@ -1,6 +1,6 @@
 # xlnfinance/xln
 
-⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
+⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
 
 **面向金融机构的链下账户证明与净结算 L2 协议**
 

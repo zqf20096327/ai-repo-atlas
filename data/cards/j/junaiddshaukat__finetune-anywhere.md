@@ -1,6 +1,6 @@
 # junaiddshaukat/finetune-anywhere
 
-⭐ 7 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/junaiddshaukat/finetune-anywhere) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/junaiddshaukat/finetune-anywhere) · 个人维护
 
 **小模型微调并在本地运行的分硬件教程指南**
 

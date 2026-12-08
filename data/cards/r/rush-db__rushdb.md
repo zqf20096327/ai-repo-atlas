@@ -1,6 +1,6 @@
 # rush-db/rushdb
 
-⭐ 389 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rush-db/rushdb) · [官网](https://rushdb.com) · 组织维护 · 中文 README
+⭐ 392 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rush-db/rushdb) · [官网](https://rushdb.com) · 组织维护 · 中文 README
 
 **面向 AI 应用与 agent 的单二进制数据库：图/向量/分析一体**
 

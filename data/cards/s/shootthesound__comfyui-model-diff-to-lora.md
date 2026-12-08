@@ -1,6 +1,6 @@
 # shootthesound/comfyui-model-diff-to-lora
 
-⭐ 12 · Python · 推送 2026-07-27 · [GitHub](https://github.com/shootthesound/comfyui-model-diff-to-lora) · 个人维护
+⭐ 13 · Python · 推送 2026-07-27 · [GitHub](https://github.com/shootthesound/comfyui-model-diff-to-lora) · 个人维护
 
 **ComfyUI 节点：将两个模型差异提取为可分发的 LoRA 文件**
 

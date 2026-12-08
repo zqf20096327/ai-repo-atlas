@@ -1,6 +1,6 @@
 # LeoLin990405/oral-interview-transcription-skill
 
-⭐ 19 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LeoLin990405/oral-interview-transcription-skill) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LeoLin990405/oral-interview-transcription-skill) · 个人维护 · 中文 README
 
 **口述史逐字稿去口语化的 Claude Skill 流水线，存真优先**
 

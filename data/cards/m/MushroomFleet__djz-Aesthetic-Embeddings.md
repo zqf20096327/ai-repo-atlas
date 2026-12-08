@@ -1,6 +1,6 @@
 # MushroomFleet/djz-Aesthetic-Embeddings
 
-⭐ 12 · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/djz-Aesthetic-Embeddings) · 个人维护
+⭐ 13 · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/djz-Aesthetic-Embeddings) · 个人维护
 
 **Stable Diffusion 美学梯度嵌入合集，供 A1111 WebUI 使用**
 

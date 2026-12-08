@@ -1,6 +1,6 @@
 # Ijne/memplua
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/Ijne/memplua) · [官网](https://memplua.space) · 个人维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/Ijne/memplua) · [官网](https://memplua.space) · 个人维护 · 中文 README
 
 **本地后台运行的桌面应用：把音频内容转为结构化知识笔记**
 

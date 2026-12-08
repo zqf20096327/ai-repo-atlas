@@ -1,6 +1,6 @@
 # benjaminLedel/covey
 
-⭐ 12 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/benjaminLedel/covey) · [官网](https://covey.work) · 个人维护
+⭐ 12 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/benjaminLedel/covey) · [官网](https://covey.work) · 个人维护
 
 **自托管平台：像管理员工一样在企业内运行 AI agent**
 

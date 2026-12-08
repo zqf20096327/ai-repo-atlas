@@ -1,6 +1,6 @@
 # xorbitsai/inference
 
-⭐ 9,707 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护 · 中文 README
+⭐ 9,707 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护 · 中文 README
 
 **分布式模型推理平台：本地到集群部署多模态模型并提供 OpenAI 兼容 API**
 

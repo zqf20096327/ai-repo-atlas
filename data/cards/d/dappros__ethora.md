@@ -1,6 +1,6 @@
 # dappros/ethora
 
-⭐ 557 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dappros/ethora) · [官网](https://ethora.com/) · 组织维护
+⭐ 558 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dappros/ethora) · [官网](https://ethora.com/) · 组织维护
 
 **面向开发者的聊天/消息与对话式 AI SDK monorepo**
 

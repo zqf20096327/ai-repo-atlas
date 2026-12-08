@@ -1,6 +1,6 @@
 # huggingface/optimum
 
-⭐ 3,542 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/optimum) · [官网](https://huggingface.co/docs/optimum/main/) · 组织维护
+⭐ 3,543 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/optimum) · [官网](https://huggingface.co/docs/optimum/main/) · 组织维护
 
 **加速 Transformers 等模型推理与训练的硬件优化工具库**
 

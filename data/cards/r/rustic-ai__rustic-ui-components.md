@@ -1,6 +1,6 @@
 # rustic-ai/rustic-ui-components
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rustic-ai/rustic-ui-components) · [官网](https://rustic-ai.github.io/rustic-ui-components/) · 组织维护
+⭐ 71 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rustic-ai/rustic-ui-components) · [官网](https://rustic-ai.github.io/rustic-ui-components/) · 组织维护
 
 **构建多模态对话界面的 React 组件库**
 

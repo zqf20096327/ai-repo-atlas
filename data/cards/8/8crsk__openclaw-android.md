@@ -1,6 +1,6 @@
 # 8crsk/openclaw-android
 
-⭐ 21 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/8crsk/openclaw-android) · [官网](https://4ais.in) · 个人维护
+⭐ 22 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/8crsk/openclaw-android) · [官网](https://4ais.in) · 个人维护
 
 **在 Android 手机本地运行的 AI agent，通过读屏与模拟点击代办手机操作**
 

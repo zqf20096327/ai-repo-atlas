@@ -1,6 +1,6 @@
 # Water-Run/ft
 
-⭐ 73 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Water-Run/ft) · [官网](https://space.bilibili.com/68328330) · 组织维护 · 中文 README
+⭐ 75 · JavaScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Water-Run/ft) · [官网](https://space.bilibili.com/68328330) · 组织维护 · 中文 README
 
 **用 LLM 协助制作科普视频的开源动画仓库**
 

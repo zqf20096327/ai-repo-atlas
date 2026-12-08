@@ -1,6 +1,6 @@
 # AppsGanin/ai-free-vscode
 
-⭐ 62 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/AppsGanin/ai-free-vscode) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/AppsGanin/ai-free-vscode) · 个人维护
 
 **在 VS Code Copilot Chat 中免 API key 使用免费网页版 AI 模型**
 

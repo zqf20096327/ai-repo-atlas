@@ -1,6 +1,6 @@
 # Torrent-Vibe/Torrent-Vibe
 
-⭐ 158 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Torrent-Vibe/Torrent-Vibe) · [官网](https://qb-webui-site-inneis-projects.vercel.app) · 组织维护
+⭐ 157 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Torrent-Vibe/Torrent-Vibe) · [官网](https://qb-webui-site-inneis-projects.vercel.app) · 组织维护
 
 **qBittorrent 的现代化替代 Web 界面，含 AI 元数据增强**
 

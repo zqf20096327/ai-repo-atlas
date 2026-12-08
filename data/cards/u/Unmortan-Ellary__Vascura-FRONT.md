@@ -1,6 +1,6 @@
 # Unmortan-Ellary/Vascura-FRONT
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · 个人维护
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · 个人维护
 
 **单 HTML 文件的无依赖 LLM 聊天前端**
 

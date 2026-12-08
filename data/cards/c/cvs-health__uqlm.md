@@ -1,6 +1,6 @@
 # cvs-health/uqlm
 
-⭐ 1,216 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/cvs-health/uqlm) · [官网](https://cvs-health.github.io/uqlm/latest/index.html) · 组织维护
+⭐ 1,217 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/cvs-health/uqlm) · [官网](https://cvs-health.github.io/uqlm/latest/index.html) · 组织维护
 
 **开发者用的 LLM 幻觉检测库：为输出打置信度分**
 

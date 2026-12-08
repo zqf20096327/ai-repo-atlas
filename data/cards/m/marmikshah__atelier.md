@@ -1,6 +1,6 @@
 # marmikshah/atelier
 
-⭐ 53 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
+⭐ 88 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
 **供 AI Agent 通过 MCP 调用的无头像素画编辑器**
 

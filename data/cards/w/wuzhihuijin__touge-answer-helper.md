@@ -1,6 +1,6 @@
 # wuzhihuijin/touge-answer-helper
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wuzhihuijin/touge-answer-helper) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wuzhihuijin/touge-answer-helper) · 个人维护 · 中文 README
 
 **头歌/学习通用户脚本：抓题查题库，没答案的调大模型自动填回**
 

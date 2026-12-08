@@ -1,6 +1,6 @@
 # KerberosClaw/kc_ai_skills
 
-⭐ 81 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KerberosClaw/kc_ai_skills) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KerberosClaw/kc_ai_skills) · 个人维护 · 中文 README
 
 **中文優先的 Claude Code/Codex agent skills 實用合集**
 

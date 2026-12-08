@@ -1,6 +1,6 @@
 # Ararararararaki/comfyui-anima-toolkit
 
-⭐ 43 · JavaScript · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Ararararararaki/comfyui-anima-toolkit) · [官网](https://ararararararaki.github.io/comfyui-anima-toolkit/) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Ararararararaki/comfyui-anima-toolkit) · [官网](https://ararararararaki.github.io/comfyui-anima-toolkit/) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的 Anima 出图全流程工具箱插件**
 

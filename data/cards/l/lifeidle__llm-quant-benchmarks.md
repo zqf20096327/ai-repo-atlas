@@ -1,6 +1,6 @@
 # lifeidle/llm-quant-benchmarks
 
-⭐ 17 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · 个人维护 · 中文 README
+⭐ 17 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · 个人维护 · 中文 README
 
 **GGUF 量化模型选型数据集与报告：保真度、保留率与帕累托前沿对比**
 

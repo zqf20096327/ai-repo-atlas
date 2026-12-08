@@ -1,10 +1,10 @@
 # budtmo/docker-android
 
-⭐ 16,258 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
+⭐ 16,272 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
 
-**Docker 内运行 Android 模拟器的镜像，供开发测试用**
+**让开发者在 Docker 中运行 Android 模拟器并测试应用**
 
-Docker-Android 是一个用于 Android 应用开发与测试的 Docker 镜像：提供多种设备型号与皮肤的模拟器、noVNC 网页查看、日志 Web 分享、adb connect 容器外控制，可构建 Android 项目并运行 Appium/Espresso 等测试。镜像按 Android 版本（11-14）与用途（开发/类生产）分标签发布，另有 Genymotion 版与 MCP 版。支持 KVM 虚拟化、NVIDIA/AMD/Intel GPU、WSL2 加速与数据卷持久化；含 beta 版 MCP-Server、Appium MCP 与 AI-Agent（AI-Agent 为主办者赞助制 Pro 版功能）。
+Docker-Android 是一个面向 Android 应用开发与测试的 Docker 镜像，提供多种设备型号与皮肤的模拟器、noVNC 网页查看容器内部、日志共享 Web-UI、adb connect 外部控制、项目构建与 Appium/Espresso 等测试框架集成。支持 Jenkins 集成与部署到 AWS/Azure/GCP 云。beta 版的 MCP-Server 与 AI-Agent 功能可通过本地 LLM（Ollama/vLLM）以自然语言控制模拟器；AI-Agent 仅在基于赞助的 Pro 版提供，且镜像仅在 Ubuntu 宿主下运行、需宿主支持虚拟化。
 
 ## 筛选速览
 
@@ -27,21 +27,21 @@ Docker-Android 是一个用于 Android 应用开发与测试的 Docker 镜像：
 
 ## 能力要点
 
-- 提供多设备型号模拟器镜像（Android 11-14，开发/类生产两类）
-- 支持 noVNC 网页查看容器内画面与 adb connect 外部控制
-- 支持 http docker-android MCP-Server 与 Appium MCP（beta）
-- 可配置 NVIDIA/AMD/Intel GPU 与 WSL2 KVM 加速
+- 多设备型号/Android 版本的模拟器镜像，含 Production-like（Play Store）版本
+- noVNC 网页查看容器内画面、日志共享 Web-UI、adb connect 外部控制
+- MCP-Server 与 AI-Agent（beta），支持 Ollama/vLLM 本地 LLM 控制模拟器
+- 支持 NVIDIA/AMD/Intel GPU 加速与 WSL2 硬件加速
 
 ## 适用场景
 
-- 在容器里运行 Android 模拟器做 App 原生/Web/混合应用测试
-- 用 Appium 跑 UI 自动化测试
-- 在 Jenkins 流水线中部署模拟器
-- 上云部署到 Azure/AWS/GCP
+- 在容器里跑 Appium/Espresso 做安卓 UI 测试
+- 用自然语言让 AI Agent 操作 Android 模拟器
+- 在 Jenkins CI 中构建 Android 项目并执行测试
+- 把模拟器部署到 AWS/Azure/GCP 云环境
 
 ## 场景标签
 
- · 领域:开发工具/移动测试
+ · 领域:移动开发/测试基础设施
 
 ## 证据(README 行号)
 
@@ -64,4 +64,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2d8a98f23e72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `034ccf2a593d` · [字段定义](../../DATASET.md)*

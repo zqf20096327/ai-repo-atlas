@@ -1,6 +1,6 @@
 # steveyout/Freebies
 
-⭐ 127 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 个人维护
+⭐ 127 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 个人维护
 
 **免费资源目录网站：收录验证过的免费工具与站点**
 

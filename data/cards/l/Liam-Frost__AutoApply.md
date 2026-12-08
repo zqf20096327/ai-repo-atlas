@@ -1,6 +1,6 @@
 # Liam-Frost/AutoApply
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Liam-Frost/AutoApply) · 个人维护 · 中文 README
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Liam-Frost/AutoApply) · 个人维护 · 中文 README
 
 **本地运行的求职 AI Agent：找职位、评分、代填申请并跟踪结果**
 

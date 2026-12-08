@@ -1,6 +1,6 @@
 # oribi-oss/Oribi
 
-⭐ 25 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oribi-oss/Oribi) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oribi-oss/Oribi) · 组织维护
 
 **为 AI 分析生成 DataFrame 数据画像与结构化上下文的 Python 库**
 

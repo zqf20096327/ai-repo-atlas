@@ -1,6 +1,6 @@
 # noclickapp/noclick
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/noclickapp/noclick) · [官网](https://www.noclick.com) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/noclickapp/noclick) · [官网](https://www.noclick.com) · 组织维护
 
 **开源 AI agent 工作流自动化平台，可视化画布+约160集成**
 

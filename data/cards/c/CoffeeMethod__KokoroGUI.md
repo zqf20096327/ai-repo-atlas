@@ -1,6 +1,6 @@
 # CoffeeMethod/KokoroGUI
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/CoffeeMethod/KokoroGUI) · [官网](https://coffeemethod.github.io/KokoroGUI/) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CoffeeMethod/KokoroGUI) · [官网](https://coffeemethod.github.io/KokoroGUI/) · 个人维护
 
 **本地 TTS 音频制作 GUI：文本驱动多角色配音与时间线混音**
 

@@ -1,6 +1,6 @@
 # frankxai/claude-skills-library
 
-⭐ 51 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
 
 **为 Claude Code 等运行时提供 121 个 agent 技能与 8 个强制包**
 

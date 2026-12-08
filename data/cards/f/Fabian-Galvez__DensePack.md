@@ -1,6 +1,6 @@
 # Fabian-Galvez/DensePack
 
-⭐ 44 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Fabian-Galvez/DensePack) · [官网](https://fabian-galvez.github.io/DensePack/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Fabian-Galvez/DensePack) · [官网](https://fabian-galvez.github.io/DensePack/) · 个人维护
 
 **把文本打包成图像供 Claude Code 读取以降低 token 成本的插件**
 

@@ -1,6 +1,6 @@
 # TanayHingane/nutrigenius-recsys
 
-⭐ 53 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
+⭐ 57 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
 
 **印度食谱搜索基准：对比关键词、TF-IDF 与 MiniLM 排序**
 

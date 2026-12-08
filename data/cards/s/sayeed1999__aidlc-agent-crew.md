@@ -1,6 +1,6 @@
 # sayeed1999/aidlc-agent-crew
 
-⭐ 4 · Shell · 推送 2026-12-06 · [GitHub](https://github.com/sayeed1999/aidlc-agent-crew) · 个人维护
+⭐ 4 · Shell · 推送 2026-12-07 · [GitHub](https://github.com/sayeed1999/aidlc-agent-crew) · 个人维护
 
 **为 Claude Code 等编码 Agent 安装九角色多智能体开发流程包**
 

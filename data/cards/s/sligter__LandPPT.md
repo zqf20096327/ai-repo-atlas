@@ -1,10 +1,10 @@
 # sligter/LandPPT
 
-⭐ 3,659 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 个人维护 · 中文 README
+⭐ 3,660 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
 
-**基于 LLM 的 PPT 生成平台，文档/主题自动转演示文稿**
+**给需要做演示的用户：从文档/主题自动生成可编辑 PPT**
 
-LandPPT 是一个把「大纲→版式→配图→讲稿→导出」整合为 AI 工作流的演示文稿生成平台：输入主题或上传 PDF/Word/Markdown 等文档，经需求确认、大纲生成、深度研究补充、并行生成 HTML 幻灯片，再经侧边栏 AI 对话编辑后导出 PDF/HTML/PPTX/图片/DOCX 等格式，并支持 Edge-TTS 逐页讲解与 1080p 讲解视频。面向需要快速产出演示文稿的普通用户与开发者，提供 Web 界面与 REST/OpenAI 兼容接口。限制：基础生成需至少一个 AI Provider Key；标准可编辑 PPTX 导出依赖 Apryse 商业许可，无许可时仅能导出页内元素不可编辑的图片型 PPTX。
+基于大语言模型的演示文稿生成平台，输入主题或上传 PDF/Word/Excel/PowerPoint/Markdown 等文档，经大纲生成、可选深度研究（Tavily/SearXNG）、并行生成 HTML 幻灯片等阶段产出演示文稿，支持侧边栏 AI 对话编辑、讲稿与 Edge-TTS 逐页讲解音频、1080p 讲解视频导出及 PDF/PPTX/图片/DOCX 等多格式导出。可按角色（大纲/幻灯片/讲稿等）路由不同模型以控制成本。本地默认 SQLite 即可运行，生产推荐 Docker Compose 编排 PostgreSQL/Valkey/MinIO/Worker。基于生成依赖至少一个 AI Provider Key，纯图片幻灯片或旧版二进制 Office 格式不支持解析。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LandPPT 是一个把「大纲→版式→配图→讲稿→导出」整合为 AI
 
 ## 能力要点
 
-- 主题/文档到完整 PPT 的一键并行生成，四阶段工作流（需求确认→大纲→任务→生成）
-- 智能配图三源融合：本地图库 / Pixabay、Unsplash / DALL·E、SiliconFlow 等 AI 生图
-- 深度研究（Tavily + SearXNG）与多格式导出（PDF/HTML/PPTX/图片/DOCX/Markdown）
-- 讲稿与讲解视频：演讲稿生成 + Edge-TTS 逐页讲解，导出 1080p MP4
+- 主题/文档到完整 PPT 的工作流：大纲→HTML 幻灯片→讲稿→导出
+- 按角色路由不同 AI 模型（大纲/幻灯片/编辑/模板/讲稿）
+- 三源配图：本地图库/网络图库（Pixabay、Unsplash）/AI 生成
+- 导出多种 PPTX 类型：可编辑、SVG 对象、SVG 矢量、图片型
 
 ## 适用场景
 
-- 输入主题或上传文档，自动生成可编辑的专业演示文稿
-- 为生成的 PPT 配讲稿并导出带讲解音频的讲解视频
-- 通过 REST/OpenAI 兼容接口把 PPT 生成接入脚本或 CI 流程
-- 纯本地部署：推理侧接 Ollama，无需外部大模型 API
+- 把整理好的文档快速转成可编辑的演示文稿
+- 制作带逐页讲解音频和字幕的分享页
+- 通过 API 把 PPT 生成接入脚本或 n8n 等自动化流程
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ LandPPT 是一个把「大纲→版式→配图→讲稿→导出」整合为 AI
 ## 证据(README 行号)
 
 > L19: **一句话：** LandPPT 是基于大语言模型的智能演示文稿平台——输入主题或上传文档，自动生成可编辑的专业 PPT，并支持讲稿、讲解视频与多格式导出。
-> L58: LandPPT 将「写大纲 → 做版式 → 配图 → 写讲稿 → 导出」整合成一条 AI 工作流：
-> L312: - OpenAI 兼容：`/v1/chat/completions`、`/v1/completions`、`/v1/models`
+> L73: - OpenAI GPT、Anthropic Claude、Google Gemini、Azure OpenAI
+> L144: |基础生成（大纲 / HTML PPT）|至少一个 AI Provider Key|**必需**|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bb0242c1615c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b52c678e2ad2` · [字段定义](../../DATASET.md)*

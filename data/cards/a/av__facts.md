@@ -1,6 +1,6 @@
 # av/facts
 
-⭐ 208 · Rust · 推送 2026-06-03 · [GitHub](https://github.com/av/facts) · 个人维护
+⭐ 209 · Rust · 推送 2026-06-03 · [GitHub](https://github.com/av/facts) · 个人维护
 
 **面向 AI agent 的项目事实清单工具：原子声明+命令验证**
 

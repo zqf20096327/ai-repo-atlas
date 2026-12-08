@@ -1,10 +1,10 @@
 # Graphify-Labs/graphify
 
-⭐ 157,787 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Graphify-Labs/graphify) · [官网](graphify.com) · 组织维护
+⭐ 158,238 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Graphify-Labs/graphify) · [官网](graphify.com) · 组织维护
 
-**把代码库构建为可查询知识图谱的 AI 编程助手技能**
+**把代码库转成可查询知识图谱的开发者工具，供 AI 编码助手复用上下文**
 
-Graphify 以 CLI 形式安装后注册为 /graphify 技能，供 Claude Code、Cursor、Codex、Gemini CLI 等 20+ AI 编程助手调用，将代码、文档、SQL schema、配置与 PDF 等映射为知识图谱。代码部分用 tree-sitter AST 本地确定性解析，不调用 LLM；文档与媒体部分可配置调用助手模型或 API key 做语义处理。输出 graph.html、GRAPH_REPORT.md 与 graph.json 三个文件，支持 query/path/explain 查询，每条边标注 EXTRACTED 或 INFERRED 置信标签。跨文件链接解析覆盖约 40 种语言。
+通过 /graphify 技能接入 Claude Code、Cursor、Codex 等 20+ AI 编码助手，将代码、文档、PDF、图像、视频映射为知识图谱，输出 graph.html、GRAPH_REPORT.md、graph.json 三个文件供查询。代码解析用 tree-sitter AST 本地确定性完成，不调用 LLM、数据不出本机；每条边标注 EXTRACTED/INFERRED 区分来源。提供 explain/query/path 等查询命令，支持约 40 种语言的跨文件调用、导入、继承解析。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@ Graphify 以 CLI 形式安装后注册为 /graphify 技能，供 Claude Code、C
 
 ## 能力要点
 
-- tree-sitter AST 本地解析代码，无 LLM、无向量库、数据不出本机
-- 跨 calls/imports/inherits 链接解析覆盖约 40 种语言
-- query/path/explain 查询与逐边 EXTRACTED/INFERRED 置信标注
-- 一次安装适配 Claude Code、Cursor、Codex 等 20+ 助手平台
+- tree-sitter AST 本地解析，代码图谱构建零 LLM 调用、数据不出本机
+- 每条边带 EXTRACTED/INFERRED 置信标签，区分直接读取与推断
+- 支持 explain/query/path 三类查询与 Leiden 社区子系统划分
+- 一套安装覆盖 20+ AI 编码助手（macOS/Linux/Windows）
 
 ## 适用场景
 
-- 接手陌生项目时让助手解释主要组件如何连接
-- 排查 bug 时追踪端点与存储之间的调用路径
-- 给编码 agent 提供跨会话可复用的代码库上下文
+- 接手陌生项目时让助手解释组件如何连接
+- 改动共享组件前追踪其调用方与依赖
+- 排查 bug 时查询端点与存储之间的路径
+- 让编码 agent 跨会话复用代码库上下文
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`编码 Agent` `知识图谱` `文档解析` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L29: Type `/graphify` in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) int
-> L31: - **Code maps for free, fully local.** Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves y
-> L189: Then run `graphify install` once. It detects which assistant you run and registers the skill, so there is no per-a
+> L46: graphify install               # sets up Claude Code (the default)
+> L102: |**Cross-file links**|`calls` / `imports` / `inherits` / `mixes_in` resolved across ~40 languages via tree-sitter 
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `663b7ac813a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `1d3ed53f6cc3` · [字段定义](../../DATASET.md)*

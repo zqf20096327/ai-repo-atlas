@@ -1,6 +1,6 @@
 # metal-rl/MetalRL
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
 
 **在 Apple Silicon 上做全参数 RLVR 后训练的框架**
 

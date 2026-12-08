@@ -1,6 +1,6 @@
 # funkyhq/funky
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
 
 **面向 AI agent 的并行批量任务运行时引擎**
 

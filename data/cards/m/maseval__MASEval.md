@@ -1,6 +1,6 @@
 # maseval/MASEval
 
-⭐ 44 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/maseval/MASEval) · [官网](https://maseval.github.io/MASEval/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/maseval/MASEval) · [官网](https://maseval.github.io/MASEval/) · 组织维护
 
 **多智能体系统评测基准框架：统一接口跑基准测试**
 

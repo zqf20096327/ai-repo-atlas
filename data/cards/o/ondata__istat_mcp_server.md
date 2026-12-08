@@ -1,6 +1,6 @@
 # ondata/istat_mcp_server
 
-⭐ 24 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ondata/istat_mcp_server) · [官网](https://ondata.github.io/istat_mcp_server/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ondata/istat_mcp_server) · [官网](https://ondata.github.io/istat_mcp_server/) · 组织维护
 
 **供 MCP 客户端查询意大利 ISTAT 统计数据的 MCP 服务器**
 

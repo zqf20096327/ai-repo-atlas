@@ -1,6 +1,6 @@
 # shinthink/blitzstrike
 
-⭐ 523 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
+⭐ 560 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
 
 **MCP 安全审计工具服务器：给 AI agent 提供侦察、分析与验证工具**
 

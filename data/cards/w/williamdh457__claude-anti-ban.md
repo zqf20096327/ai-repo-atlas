@@ -1,6 +1,6 @@
 # williamdh457/claude-anti-ban
 
-⭐ 20 · PowerShell · MIT · 推送 2026-11-17 · [GitHub](https://github.com/williamdh457/claude-anti-ban) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Claude 用户的防封环境配置 skill：让 AI 自动完成一致性环境搭建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

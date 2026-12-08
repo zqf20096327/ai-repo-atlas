@@ -1,6 +1,6 @@
 # landing-ai/ade-document-processing-skills
 
-⭐ 74 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/landing-ai/ade-document-processing-skills) · 组织维护
+⭐ 74 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/landing-ai/ade-document-processing-skills) · 组织维护
 
 **教编程 Agent 调用 LandingAI ADE 做文档解析抽取的技能包**
 

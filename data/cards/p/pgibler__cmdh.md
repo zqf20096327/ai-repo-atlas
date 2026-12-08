@@ -1,6 +1,6 @@
 # pgibler/cmdh
 
-⭐ 136 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/pgibler/cmdh) · 个人维护
+⭐ 137 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/pgibler/cmdh) · 个人维护
 
 **在 shell 中用 LLM 将自然语言转换为 Linux 命令的工具**
 

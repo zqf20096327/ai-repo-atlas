@@ -1,6 +1,6 @@
 # kazarazat/chai-ui
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kazarazat/chai-ui) · [官网](https://chai-ui.com) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kazarazat/chai-ui) · [官网](https://chai-ui.com) · 个人维护
 
 **面向 AI 应用的设计系统组件库，统一界面操控多种生成模型**
 

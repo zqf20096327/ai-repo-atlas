@@ -1,6 +1,6 @@
 # danvoronov/CodeWithLLM-Updates
 
-⭐ 36 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/danvoronov/CodeWithLLM-Updates) · [官网](https://aicode.danvoronov.com) · 个人维护
+⭐ 36 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/danvoronov/CodeWithLLM-Updates) · [官网](https://aicode.danvoronov.com) · 个人维护
 
 **用 LLM 辅助编程的技巧与教程资源库**
 

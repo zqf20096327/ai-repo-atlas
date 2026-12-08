@@ -1,6 +1,6 @@
 # CosmicLaca/CairnMark
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
 
 **本地优先的浏览器端 LLM 聊天工作台，含基准测试创建**
 

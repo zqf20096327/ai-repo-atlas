@@ -1,6 +1,6 @@
 # AranAragan/kvalah
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AranAragan/kvalah) · [官网](https://github.com/AranAragan/kvalah/releases) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AranAragan/kvalah) · [官网](https://github.com/AranAragan/kvalah/releases) · 个人维护
 
 **本地开源模型（7–32B）的桌面编码 agent，单机家用 GPU 运行**
 

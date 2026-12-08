@@ -1,6 +1,6 @@
 # Tswoen/Paper-Agent
 
-⭐ 555 · Python · 推送 2026-11-26 · [GitHub](https://github.com/Tswoen/Paper-Agent) · 个人维护 · 中文 README
+⭐ 555 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Tswoen/Paper-Agent) · 个人维护 · 中文 README
 
 **面向科研人员的多智能体论文检索与综述写作工作台**
 

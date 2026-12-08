@@ -1,6 +1,6 @@
 # vigneshv1cky/harness-studio
 
-⭐ 19 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/vigneshv1cky/harness-studio) · [官网](https://github.com/vigneshv1cky/harness-studio/releases/latest) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/vigneshv1cky/harness-studio) · [官网](https://github.com/vigneshv1cky/harness-studio/releases/latest) · 个人维护
 
 **macOS/Linux 桌面编码 Agent 应用，任意模型操作代码与 UI**
 

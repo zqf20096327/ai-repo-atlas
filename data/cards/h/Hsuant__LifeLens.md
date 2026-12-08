@@ -1,6 +1,6 @@
 # Hsuant/LifeLens
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hsuant/LifeLens) · 个人维护 · 中文 README
+⭐ 41 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hsuant/LifeLens) · 个人维护 · 中文 README
 
 **为学习者提供携程/去哪儿旅游数据爬取与评论采集工具**
 

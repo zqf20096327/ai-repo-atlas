@@ -1,6 +1,6 @@
 # microsoft/AI-For-Beginners
 
-⭐ 71,621 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/AI-For-Beginners) · 组织维护
+⭐ 71,654 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/AI-For-Beginners) · 组织维护
 
 **面向初学者的 12 周 24 课时 AI 课程**
 

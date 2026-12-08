@@ -1,6 +1,6 @@
 # AI-Efficiency/Awesome-Efficient-Diffusion
 
-⭐ 214 · 推送 2026-11-16 · [GitHub](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) · 个人维护
+⭐ 216 · 推送 2026-11-16 · [GitHub](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) · 个人维护
 
 **面向研究者的高效扩散模型论文与代码精选清单**
 

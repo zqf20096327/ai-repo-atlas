@@ -1,6 +1,6 @@
 # zackshen/gguf
 
-⭐ 25 · Rust · MIT · 推送 2026-08-31 · [GitHub](https://github.com/zackshen/gguf) · [官网](https://github.com/zackshen/gguf) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zackshen/gguf) · [官网](https://github.com/zackshen/gguf) · 个人维护
 
 **Rust 开发者用的 GGUF 模型文件解析与写入库**
 

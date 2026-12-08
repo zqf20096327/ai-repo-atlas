@@ -1,6 +1,6 @@
 # RyanAlberts/best-of-Agent-Harnesses
 
-⭐ 1,686 · Python · CC-BY-SA-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
+⭐ 1,697 · Python · CC-BY-SA-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
 
 **AI agent harness 排名清单：按周更新 187 个项目并提供选型工具**
 

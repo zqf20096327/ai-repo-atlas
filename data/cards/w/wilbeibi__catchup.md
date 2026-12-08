@@ -1,6 +1,6 @@
 # wilbeibi/catchup
 
-⭐ 87 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
+⭐ 88 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
 **跨 AI 编码代理传递会话上下文并恢复工作的 CLI**
 

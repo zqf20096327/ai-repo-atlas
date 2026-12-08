@@ -1,6 +1,6 @@
 # nika-open/nika
 
-⭐ 103 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
+⭐ 103 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
 
 **把重复 AI 工作固化成可检查、可验证工作流文件的开发者工具**
 

@@ -1,6 +1,6 @@
 # forjd/better-writing
 
-⭐ 65 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
 
 **为 AI agent 提供清晰、具体、有人味文风的写作改写技能**
 

@@ -1,6 +1,6 @@
 # wetwaferworks/NanoTensorStreamEngine-o2
 
-⭐ 3 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wetwaferworks/NanoTensorStreamEngine-o2) · 个人维护
+⭐ 3 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wetwaferworks/NanoTensorStreamEngine-o2) · 个人维护
 
 **本地 LLM 流式推理引擎：模型打包后超出内存也能在本地运行**
 

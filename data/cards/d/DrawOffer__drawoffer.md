@@ -1,6 +1,6 @@
 # DrawOffer/drawoffer
 
-⭐ 4 · Swift · 推送 2026-12-01 · [GitHub](https://github.com/DrawOffer/drawoffer) · [官网](https://www.drawoffer.com) · 组织维护 · 中文 README
+⭐ 6 · Swift · 推送 2026-12-01 · [GitHub](https://github.com/DrawOffer/drawoffer) · [官网](https://www.drawoffer.com) · 组织维护 · 中文 README
 
 **面向应届生和求职者的 AI 求职桌面客户端**
 

@@ -1,6 +1,6 @@
 # tmoroney/auto-subs
 
-⭐ 4,659 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tmoroney/auto-subs) · [官网](https://tom-moroney.com/auto-subs/) · 个人维护
+⭐ 4,666 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tmoroney/auto-subs) · [官网](https://tom-moroney.com/auto-subs/) · 个人维护
 
 **给视频剪辑者的本地离线字幕生成工具，直连剪辑软件**
 

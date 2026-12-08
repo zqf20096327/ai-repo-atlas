@@ -1,6 +1,6 @@
 # magicwubiao/go-magic
 
-⭐ 37 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/magicwubiao/go-magic) · [官网](https://magictech.cc/) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/magicwubiao/go-magic) · [官网](https://magictech.cc/) · 个人维护 · 中文 README
 
 **给开发者的 Go 语言 AI Agent 框架，含 TUI 与 Web 面板**
 

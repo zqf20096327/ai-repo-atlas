@@ -1,6 +1,6 @@
 # xinvxueyuan/NovelAI-Image-MCP
 
-⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护 · 中文 README
 
 **将 NovelAI 图像生成以 MCP 工具形式接入 AI agent 的服务器**
 

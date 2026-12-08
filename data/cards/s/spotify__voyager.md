@@ -1,6 +1,6 @@
 # spotify/voyager
 
-⭐ 1,612 · C++ · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/spotify/voyager) · [官网](https://spotify.github.io/voyager/) · 组织维护
+⭐ 1,613 · C++ · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/spotify/voyager) · [官网](https://spotify.github.io/voyager/) · 组织维护
 
 **Python/Java 内存向量近似最近邻搜索库**
 

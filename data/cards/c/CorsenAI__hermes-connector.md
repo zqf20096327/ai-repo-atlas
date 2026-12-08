@@ -1,6 +1,6 @@
 # CorsenAI/hermes-connector
 
-⭐ 33 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CorsenAI/hermes-connector) · [官网](https://corsenai.github.io/hermes-connector/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CorsenAI/hermes-connector) · [官网](https://corsenai.github.io/hermes-connector/) · 组织维护
 
 **让 Hermes Agent 接管用户所选 Chrome 标签页的浏览器扩展**
 

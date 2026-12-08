@@ -1,6 +1,6 @@
 # MrLesk/agents-council
 
-⭐ 77 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
 
 **让多个 AI Agent 会话通过 MCP 互相协作讨论的 CLI 工具**
 

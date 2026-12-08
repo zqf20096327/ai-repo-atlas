@@ -1,6 +1,6 @@
 # srbarrios/agentic-test-explorer
 
-⭐ 38 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/srbarrios/agentic-test-explorer) · [官网](https://oscarbarrios.tech/agentic-test-explorer/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/srbarrios/agentic-test-explorer) · [官网](https://oscarbarrios.tech/agentic-test-explorer/) · 个人维护
 
 **AI 驱动的探索式 Web 测试框架：自动找 bug 并生成可复现脚本**
 

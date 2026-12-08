@@ -1,6 +1,6 @@
 # zeroclaw-labs/zeroclaw
 
-⭐ 33,697 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/zeroclaw-labs/zeroclaw) · [官网](https://www.zeroclaw.com/) · 组织维护
+⭐ 33,707 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/zeroclaw-labs/zeroclaw) · [官网](https://www.zeroclaw.com/) · 组织维护
 
 **单二进制 Rust agent 运行时：自托管多渠道个人 AI 助手**
 

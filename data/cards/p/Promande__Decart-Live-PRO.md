@@ -1,6 +1,6 @@
 # Promande/Decart-Live-PRO
 
-⭐ 14 · NOASSERTION · 推送 2026-07-25 · [GitHub](https://github.com/Promande/Decart-Live-PRO) · [官网](https://sdproweb.io/decartlivepro) · 个人维护
+⭐ 15 · NOASSERTION · 推送 2026-07-25 · [GitHub](https://github.com/Promande/Decart-Live-PRO) · [官网](https://sdproweb.io/decartlivepro) · 个人维护
 
 **面向直播的实时 AI 换脸与全身变换商业软件（Decart Live PRO）**
 

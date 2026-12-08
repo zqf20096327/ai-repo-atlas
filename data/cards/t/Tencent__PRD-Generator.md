@@ -1,6 +1,6 @@
 # Tencent/PRD-Generator
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent/PRD-Generator) · 组织维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent/PRD-Generator) · 组织维护 · 中文 README
 
 **AI 技能：一句话需求生成 PRD 与可点击原型**
 

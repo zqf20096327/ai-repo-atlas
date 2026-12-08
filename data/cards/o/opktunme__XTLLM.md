@@ -1,6 +1,6 @@
 # opktunme/XTLLM
 
-⭐ 18 · C++ · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/opktunme/XTLLM) · 个人维护
+⭐ 18 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/opktunme/XTLLM) · 个人维护
 
 **Windows 上用 Vulkan 在消费级 AMD GPU 跑超大 MoE 模型的推理引擎**
 

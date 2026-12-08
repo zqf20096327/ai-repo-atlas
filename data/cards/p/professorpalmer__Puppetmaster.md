@@ -1,6 +1,6 @@
 # professorpalmer/Puppetmaster
 
-⭐ 489 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/professorpalmer/Puppetmaster) · 个人维护
+⭐ 491 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/professorpalmer/Puppetmaster) · 个人维护
 
 **给 agent 编排工程任务的控制平面：持久化作业、worker 与结果管理**
 

@@ -1,6 +1,6 @@
 # semlinker/awesome-workbuddy
 
-⭐ 27 · CC0-1.0 · 推送 2026-07-19 · [GitHub](https://github.com/semlinker/awesome-workbuddy) · 个人维护 · 中文 README
+⭐ 28 · CC0-1.0 · 推送 2026-07-19 · [GitHub](https://github.com/semlinker/awesome-workbuddy) · 个人维护 · 中文 README
 
 **腾讯 WorkBuddy 学习资源、提示词与 Skills 的第三方策展清单**
 

@@ -1,6 +1,6 @@
 # lanlan0811/Tianshu-Canvas
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lanlan0811/Tianshu-Canvas) · [官网](https://lanlan0811.github.io/Tianshu-Canvas) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lanlan0811/Tianshu-Canvas) · [官网](https://lanlan0811.github.io/Tianshu-Canvas) · 个人维护 · 中文 README
 
 **天枢插件：AI 生成前端原型上画布，批注返修可落地**
 

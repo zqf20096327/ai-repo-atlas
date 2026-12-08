@@ -1,6 +1,6 @@
 # scarletdonorhovel/kiri-agent-extended
 
-⭐ 208 · 推送 2026-12-04 · [GitHub](https://github.com/scarletdonorhovel/kiri-agent-extended) · 组织维护
+⭐ 206 · 推送 2026-12-04 · [GitHub](https://github.com/scarletdonorhovel/kiri-agent-extended) · 组织维护
 
 **面向开发者的 Rust 编码 Agent CLI 社区分叉，扩展多模型接入**
 

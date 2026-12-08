@@ -1,6 +1,6 @@
 # QwenLM/open-computer-use
 
-⭐ 339 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护 · 中文 README
+⭐ 342 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护 · 中文 README
 
 **为 AI agent 提供桌面与浏览器控制的 MCP 运行时与 SDK**
 

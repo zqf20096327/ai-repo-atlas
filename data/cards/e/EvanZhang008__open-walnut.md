@@ -1,6 +1,6 @@
 # EvanZhang008/open-walnut
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护 · 中文 README
+⭐ 143 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护 · 中文 README
 
 **为开发者提供单网页管理本地与远程 Claude Code 会话**
 

@@ -1,6 +1,6 @@
 # JL-GUO/skill-siphon
 
-⭐ 33 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JL-GUO/skill-siphon) · 个人维护 · 中文 README
+⭐ 33 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JL-GUO/skill-siphon) · 个人维护 · 中文 README
 
 **把优秀 Agent Skill 提炼成可学习资料的技能工具**
 

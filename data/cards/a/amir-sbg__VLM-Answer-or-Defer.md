@@ -1,6 +1,6 @@
 # amir-sbg/VLM-Answer-or-Defer
 
-⭐ 3 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/amir-sbg/VLM-Answer-or-Defer) · [官网](https://amir-sbg.github.io/VLM-Answer-or-Defer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估 8 个 VLM 脑 MRI 置信度能否用于答题或转诊的研究代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

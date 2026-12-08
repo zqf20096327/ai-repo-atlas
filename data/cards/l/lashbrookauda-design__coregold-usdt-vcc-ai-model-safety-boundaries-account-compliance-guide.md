@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-ai-model-safety-boundaries-account-compliance-guide
 
-⭐ 108 · 推送 2026-11-25 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-model-safety-boundaries-account-compliance-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 113 · 推送 2026-11-25 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-model-safety-boundaries-account-compliance-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **海外 AI 会员订阅者的 USDT 虚拟卡开卡与防风控指南**
 

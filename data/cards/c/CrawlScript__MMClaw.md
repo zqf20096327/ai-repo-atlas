@@ -1,6 +1,6 @@
 # CrawlScript/MMClaw
 
-⭐ 152 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/CrawlScript/MMClaw) · 个人维护 · 中文 README
+⭐ 153 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/CrawlScript/MMClaw) · 个人维护 · 中文 README
 
 **纯 Python 轻量多模态 Agent 内核，可接入多渠道聊天**
 

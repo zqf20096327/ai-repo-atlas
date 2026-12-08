@@ -1,6 +1,6 @@
 # bitsandbytes-foundation/bitsandbytes
 
-⭐ 8,564 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/bitsandbytes-foundation/bitsandbytes) · [官网](https://huggingface.co/docs/bitsandbytes/main/en/index) · 组织维护
+⭐ 8,563 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bitsandbytes-foundation/bitsandbytes) · [官网](https://huggingface.co/docs/bitsandbytes/main/en/index) · 组织维护
 
 **面向 PyTorch 用户降低大模型显存占用的 k-bit 量化库**
 

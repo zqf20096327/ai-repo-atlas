@@ -1,6 +1,6 @@
 # mgorshkov/tinycoder-inference
 
-⭐ 61 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
+⭐ 62 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
 **面向 NVIDIA GPU 的本地推理引擎，支撑 TinyCoder 扩展与 API**
 

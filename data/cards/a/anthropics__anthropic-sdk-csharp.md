@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-csharp
 
-⭐ 352 · C# · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
+⭐ 352 · C# · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
 
 **供 C# 开发者接入 Claude API 的官方 SDK**
 

@@ -1,6 +1,6 @@
 # LofiSu/LofiBot
 
-⭐ 169 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
+⭐ 169 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
 
 **本地运行的个人 AI 代理：跨会话记忆、定时任务与原生桌面端**
 

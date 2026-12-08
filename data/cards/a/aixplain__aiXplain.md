@@ -1,6 +1,6 @@
 # aixplain/aiXplain
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/aixplain/aiXplain) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aixplain/aiXplain) · 组织维护
 
 **Python SDK：把 AI Agent 描述后一键部署为可调用的 API**
 

@@ -1,6 +1,6 @@
 # metaevo-ai/harness-zero
 
-⭐ 159 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/metaevo-ai/harness-zero) · 组织维护
+⭐ 161 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/metaevo-ai/harness-zero) · 组织维护
 
 **把优化过的 agent harness 行为蒸馏进模型权重的训练框架**
 

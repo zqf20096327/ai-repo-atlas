@@ -1,6 +1,6 @@
 # Mag1cFall/AIStudio2API
 
-⭐ 1,353 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
+⭐ 1,370 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
 **把 Google AI Studio 网页反代为 OpenAI/Anthropic/Gemini 兼容 API**
 

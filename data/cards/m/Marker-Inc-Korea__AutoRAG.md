@@ -1,6 +1,6 @@
 # Marker-Inc-Korea/AutoRAG
 
-⭐ 6,664 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · 组织维护 · 中文 README
+⭐ 6,816 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · 组织维护 · 中文 README
 
 **个人本地文档管理员 agent：检索、阅读并带引用回答电脑文件问题**
 

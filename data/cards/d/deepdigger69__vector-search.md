@@ -1,6 +1,6 @@
 # deepdigger69/vector-search
 
-⭐ 14 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/deepdigger69/vector-search) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deepdigger69/vector-search) · 个人维护
 
 **Go 编写的向量数据库：对数时间相似向量检索**
 

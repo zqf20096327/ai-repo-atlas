@@ -1,10 +1,10 @@
 # microsoft/apm
 
-⭐ 4,526 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,536 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
-**面向编码 agent 供应链的依赖管理器**
+**为 coding agent 依赖（技能/插件/MCP）提供的包管理器**
 
-APM 把 agent 加载的 skills、plugins、MCP servers 等当作依赖管理：用一个 apm.yml 清单声明，apm install 按各 harness（Claude Code、GitHub Copilot、Cursor、Codex 等）的自身格式写入配置，并用 apm.lock.yaml 记录 commit 与 SHA-256 哈希以保证可复现与完整性校验。提供传递依赖解析、漂移检测、隐藏 Unicode 内容扫描、组织级策略（apm-policy.yml）与 CI 门禁。面向在团队/组织规模运行编码 agent 的开发者。
+面向运行 coding agent 的团队，把 skills、prompts、plugins、MCP servers 等智能体加载内容统一为依赖：apm.yml 声明、apm.lock.yaml 以 commit 与 SHA-256 固定、apm install 为每个 harness（Copilot、Claude Code、Cursor 等）写出各自格式的文件，支持传递依赖解析、内容扫描、apm audit 漂移检测与 org policy 治理，并可导出 CycloneDX/SPDX 清单。提供 brew、curl、winget、pip 等多种安装途径。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ APM 把 agent 加载的 skills、plugins、MCP servers 等当作依赖管理：�
 
 ## 能力要点
 
-- 一个清单声明、按各 harness 自身格式写入，支持 9 种编码 agent 工具
-- 锁文件记录 commit 与 SHA-256 哈希，支持 --frozen 可复现安装与漂移检测
-- 安装时扫描隐藏 Unicode 指令注入字符并阻断高危发现
-- 组织级 apm-policy.yml 策略与 apm audit --ci PR 门禁，支持 CycloneDX/SPDX 导出
+- 一个 manifest 写入多个 harness 各自格式，含传递依赖解析
+- lockfile 以 commit + SHA-256 固定并做完整性校验与漂移检测
+- org policy 支持允许/拒绝来源与可执行文件，warn/block 模式分级
+- 内容扫描拦截隐藏 Unicode 指令字符
 
 ## 适用场景
 
-- 团队统一管理各仓库中 agent 的 skills 与 MCP server 配置
-- 在 CI 中校验 agent 依赖与锁文件一致，防止配置漂移
-- 企业通过自建 marketplace 发布经审批的 agent 能力包
+- 团队统一管理各仓库中 agent 加载的技能与 MCP 配置
+- CI 中用 lockfile 复现一致的 agent 环境并做 PR 检查
+- 企业自建经审批的 agent 能力 marketplace
 
 ## 场景标签
 
- · 领域:AI 开发工具链/依赖管理
+ · 领域:AI 生态/开发工具链
 
 ## 证据(README 行号)
 
 > L3: **An open-source, community-driven dependency manager for the agent supply chain.**
 > L18: **APM treats them as dependencies.** Declare them once in `apm.yml`. `apm install` writes each one in every harness
-> L86: Teams that run coding agents at scale end up building the same thing: a central team publishes approved skills, plu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d3b4d965b3a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `19e6f52cca33` · [字段定义](../../DATASET.md)*

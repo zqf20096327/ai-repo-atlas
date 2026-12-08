@@ -1,6 +1,6 @@
 # dodo-labs-ai/apive
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
 
 **给 AI 编码 agent 提供团队知识检索与引用的记忆层**
 

@@ -1,6 +1,6 @@
 # Nikhil-creat/deepoptima
 
-⭐ 4 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Nikhil-creat/deepoptima) · [官网](https://deepoptima.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **表格数据 AutoML 平台：上传 CSV 自动搜索模型**
 
@@ -11,7 +11,7 @@ DeepOptima Studio 是面向表格数据的 AutoML 平台：用户注册后上传
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

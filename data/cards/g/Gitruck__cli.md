@@ -1,6 +1,6 @@
 # Gitruck/cli
 
-⭐ 977 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Gitruck/cli) · [官网](https://ai-mcn.tv/gtrk) · 组织维护 · 中文 README
+⭐ 978 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Gitruck/cli) · [官网](https://ai-mcn.tv/gtrk) · 组织维护 · 中文 README
 
 **给 AI Agent 用的视频剪辑 CLI：把口播毛片变成可精修工程**
 

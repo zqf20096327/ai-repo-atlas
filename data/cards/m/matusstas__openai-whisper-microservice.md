@@ -1,6 +1,6 @@
 # matusstas/openai-whisper-microservice
 
-⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/matusstas/openai-whisper-microservice) · [官网](https://hub.docker.com/r/matusstas/openai-whisper-microservice) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/matusstas/openai-whisper-microservice) · [官网](https://hub.docker.com/r/matusstas/openai-whisper-microservice) · 个人维护
 
 **自托管 Whisper 语音转文字 API：Docker 内提供转写与字幕输出**
 

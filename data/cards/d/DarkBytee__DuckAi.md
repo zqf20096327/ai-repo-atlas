@@ -1,6 +1,6 @@
 # DarkBytee/DuckAi
 
-⭐ 32 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/DarkBytee/DuckAi) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/DarkBytee/DuckAi) · 个人维护
 
 **非官方免费 CLI：在终端使用 duck.ai 的聊天/图像/语音功能**
 

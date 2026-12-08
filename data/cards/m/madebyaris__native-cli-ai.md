@@ -1,6 +1,6 @@
 # madebyaris/native-cli-ai
 
-⭐ 212 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
+⭐ 212 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
 
 **Rust 单二进制编码 agent CLI，可编排多 provider 与后台会话**
 

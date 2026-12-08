@@ -1,6 +1,6 @@
 # badhope/spark
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
 
 **自托管的本地编程 agent：对话驱动读写代码，可审批回滚**
 

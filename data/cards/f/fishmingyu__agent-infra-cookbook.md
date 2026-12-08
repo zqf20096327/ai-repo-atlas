@@ -1,6 +1,6 @@
 # fishmingyu/agent-infra-cookbook
 
-⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
 
 **用 Python 标准库逐层搭建 agent 运行时的交互式教程**
 

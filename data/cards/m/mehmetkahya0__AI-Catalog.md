@@ -1,6 +1,6 @@
 # mehmetkahya0/AI-Catalog
 
-⭐ 505 · HTML · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
+⭐ 505 · HTML · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
 **面向普通用户的 AI 工具发现清单：收录 500+ 工具按 40+ 类组织**
 

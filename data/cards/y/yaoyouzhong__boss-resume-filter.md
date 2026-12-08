@@ -1,6 +1,6 @@
 # yaoyouzhong/boss-resume-filter
 
-⭐ 25 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yaoyouzhong/boss-resume-filter) · [官网](https://yaoyouzhong.github.io/boss-resume-filter/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yaoyouzhong/boss-resume-filter) · [官网](https://yaoyouzhong.github.io/boss-resume-filter/) · 个人维护 · 中文 README
 
 **面向招聘团队的本地桌面简历筛选与候选人跟进工作台**
 

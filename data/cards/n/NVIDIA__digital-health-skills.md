@@ -1,6 +1,6 @@
 # NVIDIA/digital-health-skills
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/digital-health-skills) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/digital-health-skills) · 组织维护
 
 **面向医疗 AI 的 agent 技能与临床 ASR 评测工作流指南**
 

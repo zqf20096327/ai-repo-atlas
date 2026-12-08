@@ -1,6 +1,6 @@
 # Claws-ZH/awesome-ai-api
 
-⭐ 104 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
+⭐ 103 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
 **开发者选型 AI API 中转站：每日探测的 189 家网关排行榜**
 

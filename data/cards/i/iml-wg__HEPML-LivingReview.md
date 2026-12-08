@@ -1,6 +1,6 @@
 # iml-wg/HEPML-LivingReview
 
-⭐ 458 · TeX · 推送 2026-11-02 · [GitHub](https://github.com/iml-wg/HEPML-LivingReview) · [官网](https://iml-wg.github.io/HEPML-LivingReview) · 组织维护
+⭐ 458 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/iml-wg/HEPML-LivingReview) · [官网](https://iml-wg.github.io/HEPML-LivingReview) · 组织维护
 
 **粒子物理机器学习文献的持续综述清单（已冻结归档）**
 

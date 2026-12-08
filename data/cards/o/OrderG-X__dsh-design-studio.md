@@ -1,6 +1,6 @@
 # OrderG-X/dsh-design-studio
 
-⭐ 245 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
+⭐ 266 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
 
 **DSH 右侧栏的 AI 设计工作台：一句话生成多屏设计并转代码**
 

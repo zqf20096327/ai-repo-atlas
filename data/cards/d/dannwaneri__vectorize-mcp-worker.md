@@ -1,6 +1,6 @@
 # dannwaneri/vectorize-mcp-worker
 
-⭐ 29 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/dannwaneri/vectorize-mcp-worker) · [官网](https://vectorize-mcp-worker.fpl-test.workers.dev/dashboard ) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/dannwaneri/vectorize-mcp-worker) · [官网](https://vectorize-mcp-worker.fpl-test.workers.dev/dashboard ) · 个人维护
 
 **部署在 Cloudflare Workers 上的混合检索 RAG 服务与 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # lanerchenbuna/QueryForge
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
 
 **面向业务用户的受治理 NL2SQL 分析平台：自然语言生成可审计 SQL**
 

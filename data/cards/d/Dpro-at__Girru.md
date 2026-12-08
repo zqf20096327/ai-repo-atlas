@@ -1,46 +1,46 @@
 # Dpro-at/Girru
 
-⭐ 1,481 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 个人维护
+⭐ 1,918 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 个人维护
 
-**面向个人与团队的本地优先 AI agent 工作区，统一管理多智能体与项目记忆**
+**开源 AI 桌面工作区：多 Agent 协作、共享记忆与本地模型运行**
 
-Girru 是一个开源桌面工作区（macOS/Windows/Linux），将多个 AI agent、项目、工具与已连接的计算机组织在同一环境中：可创建带专长与权限的 agent、按部门分工、在共享对话中协作；核心机制是本地项目记忆系统，用本地嵌入模型 qwen3-embedding:0.6b 做混合检索，支持版本化、审批制更新与跨编码工具共享（AGENTS.md/MCP）。连接方式包括现有订阅（Claude Code、Codex、Google Antigravity）、API 与本地模型；Android/iOS 尚在路线图。
+跨平台桌面应用，将 AI Agent、项目、工具与多台计算机组织进一个工作区：可按专业/性格/工具/模型创建多个 Agent 并分部门协作，通过本地协调 Agent 分派任务；核心是本地运行的统一项目记忆系统，用 qwen3-embedding:0.6b 做混合检索，并经 AGENTS.md 与 MCP 服务器向 Claude Code、Codex、Cursor 等编码工具提供同一份记忆。支持 OpenAI/Anthropic/Google/Ollama 连接、本地模型免订阅运行、Agent 权限与操作审批。macOS/Windows/Linux 提供安装包，Android/iOS 在路线图。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地记忆检索：100 万条记忆 36 ms（Mac），混合检索支持英/阿/德语
-- 记忆按项目/人物/任务组织，版本化更新、删除进 Trash 可恢复
-- 通过 AGENTS.md 与 MCP 记忆服务器共享给 Claude Code、Codex、Cursor、Copilot
-- 夜间空闲时段自动整理项目变更并生成晨报，新事实需人工审批
+- 本地记忆检索：100 万条记忆 36 ms（Apple M6），随回复约 20 ms 记忆开销
+- 经 AGENTS.md 与 MCP 记忆服务器对接 Claude Code、Codex、Cursor、Copilot 等编码工具
+- 可用既有订阅接入 Claude Code、Codex、Google Antigravity，无需单独 API key
+- Girru Store 分发应用、技能、MCP 服务器与扩展
 
 ## 适用场景
 
-- 让多个专长不同的 agent 分部门协作完成同一个项目
-- 在 Claude Code、Cursor 等编码工具间共享同一份项目知识
-- 在本地硬件上运行模型，保持工作流数据不出本机
-- 通过 Telegram/WhatsApp/Discord/Slack 等渠道接入 agent
+- 组建多 Agent 团队按部门分工推进项目
+- 让多个编码工具共享同一份项目记忆
+- 在本地硬件上运行模型并保留数据自主控制
+- 为部署工程师搭建连接业务系统的 Agent 工作区
 
 ## 场景标签
 
-`多智能体` `AI 助手` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `AI 助手` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
-> L55: Create agents with different specialties, personalities, tools, and preferred models. Organise them into department
-> L97: > - ⚡ **1 million memories searched in 36 ms** on your own computer, with the local model `qwen3-embedding:0.6b` — 
+> L151: Use supported local models alongside connected providers such as OpenAI, Anthropic, and Google. Available connecti
+> L219: - 💻 **One memory for your coding tools.** One project brief reaches Claude Code, Codex, Antigravity, Cursor and Co
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `465e8937a2b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8a17c85495c2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # firslov/asHub
 
-⭐ 139 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/firslov/asHub) · 个人维护 · 中文 README
+⭐ 139 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/firslov/asHub) · 个人维护 · 中文 README
 
 **面向开发者的桌面 Agent 工作台：会话、子代理与终端集中管理**
 

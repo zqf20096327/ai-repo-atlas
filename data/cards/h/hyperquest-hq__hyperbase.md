@@ -1,6 +1,6 @@
 # hyperquest-hq/hyperbase
 
-⭐ 652 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hyperquest-hq/hyperbase) · [官网](https://hyperquest.ai/hyperbase) · 组织维护
+⭐ 652 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperquest-hq/hyperbase) · [官网](https://hyperquest.ai/hyperbase) · 组织维护
 
 **语义超图基础库：将自然语言句子表示为有序递归超链接**
 

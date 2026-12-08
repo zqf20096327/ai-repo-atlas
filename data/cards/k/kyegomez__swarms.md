@@ -1,6 +1,6 @@
 # kyegomez/swarms
 
-⭐ 7,426 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护 · 中文 README
+⭐ 7,428 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护 · 中文 README
 
 **面向企业的多智能体编排框架：构建、部署与扩展 swarm 系统**
 

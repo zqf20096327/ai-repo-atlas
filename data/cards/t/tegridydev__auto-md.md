@@ -1,6 +1,6 @@
 # tegridydev/auto-md
 
-⭐ 168 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tegridydev/auto-md) · 个人维护
+⭐ 169 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tegridydev/auto-md) · 个人维护
 
 **把代码库/文档转换为 Markdown 与 RAG 就绪数据包的本地工具**
 

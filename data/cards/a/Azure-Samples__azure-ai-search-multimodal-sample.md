@@ -1,6 +1,6 @@
 # Azure-Samples/azure-ai-search-multimodal-sample
 
-⭐ 68 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Azure-Samples/azure-ai-search-multimodal-sample) · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Azure-Samples/azure-ai-search-multimodal-sample) · 组织维护
 
 **Azure 上的多模态 RAG 问答示例应用**
 

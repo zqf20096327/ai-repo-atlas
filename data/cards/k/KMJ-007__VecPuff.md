@@ -1,6 +1,6 @@
 # KMJ-007/VecPuff
 
-⭐ 14 · Rust · MIT · 推送 2026-03-07 · [GitHub](https://github.com/KMJ-007/VecPuff) · [官网](https://blog.karanjanthe.me/posts/vecpuff/) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-03-07 · [GitHub](https://github.com/KMJ-007/VecPuff) · [官网](https://blog.karanjanthe.me/posts/vecpuff/) · 个人维护
 
 **基于 S3 的 Rust 向量数据库，供学习可扩展向量检索架构**
 

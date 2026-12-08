@@ -1,6 +1,6 @@
 # youming-ai/umuo
 
-⭐ 8 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
+⭐ 8 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
 
 **给 macOS 用户的 BYOK 划词/截图/语音翻译工具**
 

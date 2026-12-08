@@ -1,6 +1,6 @@
 # robotgamedevelopers/inky
 
-⭐ 21 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
+⭐ 24 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
 
 **在 Apple 芯片上本地运行 Inkling 2 Mini 的推理引擎**
 

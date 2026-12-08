@@ -1,6 +1,6 @@
 # toxy4ny/php2shell-checker
 
-⭐ 5 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/toxy4ny/php2shell-checker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Debian 12/13 服务器做 PHP/Brotli 包漏洞只读审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

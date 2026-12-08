@@ -1,6 +1,6 @@
 # leopu00/job-hunter-team
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leopu00/job-hunter-team) · [官网](https://jobhunterteam.ai) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/leopu00/job-hunter-team) · [官网](https://jobhunterteam.ai) · 个人维护
 
 **自托管的 AI agent 求职团队：从职位发现到定制 CV 全流程**
 

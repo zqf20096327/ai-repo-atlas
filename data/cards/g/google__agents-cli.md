@@ -1,6 +1,6 @@
 # google/agents-cli
 
-⭐ 6,525 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
+⭐ 6,534 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
 
 **让编码助手成为在 Google Cloud 上构建、评估、部署 AI Agent 的专家的 CLI**
 

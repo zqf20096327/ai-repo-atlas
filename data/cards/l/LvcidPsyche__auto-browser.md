@@ -1,6 +1,6 @@
 # LvcidPsyche/auto-browser
 
-⭐ 926 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LvcidPsyche/auto-browser) · [官网](https://github.com/LvcidPsyche/auto-browser) · 个人维护
+⭐ 927 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/LvcidPsyche/auto-browser) · [官网](https://github.com/LvcidPsyche/auto-browser) · 个人维护
 
 **给 MCP 客户端和 LLM agent 提供可人工接管的共享浏览器**
 

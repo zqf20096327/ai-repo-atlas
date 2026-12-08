@@ -1,6 +1,6 @@
 # chaitin/KoalaQA
 
-⭐ 567 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/chaitin/KoalaQA) · [官网](https://koalaqa.docs.baizhi.cloud) · 组织维护 · 中文 README
+⭐ 568 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/chaitin/KoalaQA) · [官网](https://koalaqa.docs.baizhi.cloud) · 组织维护 · 中文 README
 
 **AI 大模型驱动的开源售后服务社区与智能客服产品**
 

@@ -1,10 +1,10 @@
 # Zipstack/unstract
 
-⭐ 7,499 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Zipstack/unstract) · [官网](https://unstract.com) · 组织维护
+⭐ 7,504 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Zipstack/unstract) · [官网](https://unstract.com) · 组织维护
 
-**用 LLM 将非结构化文档抽取为结构化 JSON 的平台**
+**面向企业与 ETL 场景的 LLM 文档结构化抽取平台**
 
-Unstract 是一个文档抽取平台：通过自然语言提示定义抽取模式，将 PDF、图片、扫描件等文档转为结构化 JSON，可部署为 REST API 或 ETL 流水线。提供 Prompt Studio 定义抽取模式、MCP Server 连接 AI agents、n8n 节点接入自动化流程；支持多种 LLM 提供商、向量数据库、文本抽取器与数据仓库目的地。本地部署需 Docker Compose 与至少 8 GB 内存；另有面向企业的云托管版本。
+Unstract Document Studio 是一个以 LLM 驱动非结构化数据抽取的平台：用自然语言提示定义抽取 schema（Prompt Studio），输入 PDF/图片/Office 文档等，输出结构化 JSON，可部署为 REST API 或 ETL 管道。支持多家 LLM 提供商、多种向量库与文本抽取器，内置 MCP Server 与 n8n 节点。面向金融、保险、医疗、KYC/合规等团队。以 Docker Compose 部署为主，另提供托管云与企业版（LLMChallenge 双模型校验、HITL 审核界面、SSO/RBAC、SOC 2 等认证）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Unstract 是一个文档抽取平台：通过自然语言提示定义抽取模�
 
 ## 能力要点
 
-- Prompt Studio 用自然语言定义文档抽取模式
-- REST API 与 ETL 流水线两种部署方式
-- MCP Server 连接 Claude 等 AI agents
-- 支持 OpenAI、Anthropic、Bedrock、Ollama 等多种 LLM 提供商
+- Prompt Studio 用自然语言定义文档抽取 schema
+- REST API 与 ETL 管道两种交付方式，输出结构化 JSON
+- 多 LLM 提供商适配表（OpenAI/Anthropic/Bedrock/Ollama/Gemini 等）
+- MCP Server 可连接 Claude 等 AI agent
 
 ## 适用场景
 
-- 把财务/保险/医疗类 PDF 文档批量抽取为 JSON 入库
-- 为 KYC 合规流程提供文档结构化接口
-- 从 S3/Google Drive 拉取文档抽取后写入 Snowflake/BigQuery
-- 通过 n8n 把文档抽取嵌入现有自动化工作流
+- 把发票、保单、KYC 文档批量抽取为结构化数据入仓
+- 将文档抽取封装为 API 给业务系统调用
+- 用 n8n 自动化工作流中嵌入文档抽取节点
+- 从 S3/GCS/Google Drive 拉取文件写入 Snowflake/BigQuery 等数仓
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Unstract 是一个文档抽取平台：通过自然语言提示定义抽取模�
 
 ## 证据(README 行号)
 
-> L27: Unstract uses LLMs to extract structured JSON from documents — PDFs, images, scans, you name it. Define what you wa
-> L37: |LLM integration|Build your own pipeline|Plug in any provider (OpenAI, Anthropic, Bedrock, Ollama)|
-> L49: Prompt Studio
+> L27: Unstract Document Studio uses LLMs to extract structured JSON from documents — PDFs, images, scans, you name it. De
+> L55: **ETL Pipeline** — Pull documents from a folder, process them, load to your warehouse. Docs →
+> L125: ### LLM Providers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c2ae32be1824` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b529e34e2add` · [字段定义](../../DATASET.md)*

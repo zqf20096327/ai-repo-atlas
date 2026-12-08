@@ -1,6 +1,6 @@
 # ohdearquant/lionagi
 
-⭐ 413 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
+⭐ 413 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
 **Python 多智能体编排框架，提供 CLI、类型化状态与治理机制**
 

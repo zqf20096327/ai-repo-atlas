@@ -1,6 +1,6 @@
 # ling-stack-org/ling-stack
 
-⭐ 985 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ling-stack-org/ling-stack) · 组织维护 · 中文 README
+⭐ 985 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ling-stack-org/ling-stack) · 组织维护 · 中文 README
 
 **为多模型 AI 协作者提供本地工作区的桌面/CLI 工作台**
 

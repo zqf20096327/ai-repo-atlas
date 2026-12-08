@@ -1,6 +1,6 @@
 # beetlebugorg/ztk
 
-⭐ 3 · Zig · BSD-2-Clause · 推送 2026-12-06 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
+⭐ 4 · Zig · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
 
 **供 AI agent 查看与操作的 Tk 兼容 GUI 工具包**
 

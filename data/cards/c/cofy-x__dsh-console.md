@@ -1,6 +1,6 @@
 # cofy-x/dsh-console
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/cofy-x/dsh-console) · [官网](https://dsh-console.cofy-x.space) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cofy-x/dsh-console) · [官网](https://dsh-console.cofy-x.space) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的原生终端工作台（TUI 客户端）**
 

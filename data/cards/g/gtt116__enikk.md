@@ -1,6 +1,6 @@
 # gtt116/enikk
 
-⭐ 78 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
 **开源 Computer Use Agent：用任意模型自主操控桌面应用**
 

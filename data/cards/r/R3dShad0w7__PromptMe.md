@@ -1,6 +1,6 @@
 # R3dShad0w7/PromptMe
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/R3dShad0w7/PromptMe) · 个人维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/R3dShad0w7/PromptMe) · 个人维护
 
 **故意含漏洞的 LLM 应用：以 CTF 挑战演示 OWASP LLM Top 10**
 

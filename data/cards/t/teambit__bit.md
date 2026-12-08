@@ -1,6 +1,6 @@
 # teambit/bit
 
-⭐ 18,506 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/teambit/bit) · [官网](https://bit.dev) · 组织维护
+⭐ 18,508 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/teambit/bit) · [官网](https://bit.dev) · 组织维护
 
 **给开发者的组件化构建系统，供人与 AI agent 复用组件**
 

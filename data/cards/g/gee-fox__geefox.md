@@ -1,6 +1,6 @@
 # gee-fox/geefox
 
-⭐ 207 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/gee-fox/geefox) · [官网](https://geefox.org) · 个人维护 · 中文 README
+⭐ 230 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/gee-fox/geefox) · [官网](https://geefox.org) · 个人维护 · 中文 README
 
 **AI Agent 驱动的无代码可视化爬虫桌面应用**
 

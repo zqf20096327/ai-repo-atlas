@@ -1,6 +1,6 @@
 # eosphoros-ai/DB-GPT
 
-⭐ 20,375 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/eosphoros-ai/DB-GPT) · [官网](http://docs.dbgpt.cn) · 组织维护 · 中文 README
+⭐ 20,384 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eosphoros-ai/DB-GPT) · [官网](http://docs.dbgpt.cn) · 组织维护 · 中文 README
 
 **面向数据工作者的可控数据 Agent 平台**
 

@@ -1,6 +1,6 @@
 # zhuzhuyule/MoePeekPlus
 
-⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhuzhuyule/MoePeekPlus) · 个人维护 · 中文 README
+⭐ 6 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhuzhuyule/MoePeekPlus) · 个人维护 · 中文 README
 
 **给 macOS 用户的划词 AI 解释与截图 OCR 菜单栏工作台**
 

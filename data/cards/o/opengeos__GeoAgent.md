@@ -1,6 +1,6 @@
 # opengeos/GeoAgent
 
-⭐ 577 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/opengeos/GeoAgent) · [官网](https://geoagent.gishub.org) · 组织维护
+⭐ 577 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/GeoAgent) · [官网](https://geoagent.gishub.org) · 组织维护
 
 **为地理空间 Python 库与 QGIS 提供统一 LLM agent 接入层**
 

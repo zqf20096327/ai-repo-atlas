@@ -1,6 +1,6 @@
 # uezo/dots-bridge
 
-⭐ 11 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/uezo/dots-bridge) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/uezo/dots-bridge) · 个人维护
 
 **把 OpenAI dots 接入自己应用的 Python 桥接器，提供 OpenAI 兼容 API**
 

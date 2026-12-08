@@ -1,10 +1,10 @@
 # MemTensor/memmy-agent
 
-⭐ 2,381 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MemTensor/memmy-agent) · [官网](https://memmy.bot) · 组织维护 · 中文 README
+⭐ 2,382 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MemTensor/memmy-agent) · [官网](https://memmy.bot) · 组织维护 · 中文 README
 
-**为多个 AI Agent 提供共享本地记忆与持久上下文的工具**
+**给多个 AI agent 提供共享本地记忆与上下文的个人 agent 中枢**
 
-Memmy Agent 把用户与各 AI 工具的协作历史整理为结构化记忆，存于本地 Memory 服务，供 Claude Code、Codex、Cursor 等多个 Agent 共享，实现跨工具的任务续接与上下文携带。本身含 Agent 运行时，可组织信息并继续未完成任务。提供桌面应用、memmy CLI/TUI、memmy-memory CLI 三种入口，并以 systemd 用户服务在本地运行 Memory Service 与 Gateway；BYOK 模式可接用户自有模型 API，注册赠送的试用 token 用尽后需切换。
+Memmy Agent 将本地 AI 协作历史转化为结构化记忆，供多个 agent 共享同一份持久上下文：支持跨 agent 任务延续（Remember/Relay/Act 三层机制），接入 DeepSeek Harness、Claude Code、Codex、Cursor、OpenClaw 等 agent。提供桌面应用、memmy TUI（systemd 用户服务运行本地 Memory Service 与 Gateway）、memmy-memory 独立 CLI（localhost:18960）及 OpenAI 兼容 API（:18990）。支持 BYOK 模式使用自有模型 API，也提供注册积分的托管模式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Memmy Agent 把用户与各 AI 工具的协作历史整理为结构化记忆，�
 
 ## 能力要点
 
-- 跨 Agent 共享本地记忆：DeepSeek Harness、Claude Code、Codex、Cursor 等均可接入
-- memmy-memory CLI 支持从脚本与 Agent 读写本地记忆服务（默认 127.0.0.1:18960）
-- memmy serve 提供 OpenAI 兼容 API（:18990）
-- BYOK 模式：试用 token 耗尽后使用用户自有模型 API
+- 跨 agent 共享本地记忆：Claude Code、Codex、Cursor 等连接同一份记忆
+- memmy serve 提供 OpenAI 兼容 API（:18990），memmy-memory 提供本地记忆服务（:18960）
+- systemd --user 服务方式运行 Memory Service 与 Gateway，绑定 localhost
+- 支持 BYOK 自有模型 API 与每月 1,000 免费积分的托管模式
 
 ## 适用场景
 
-- 在 Claude Code 与 Codex 等工具间切换时保留项目背景与进度
-- 为多个 AI Agent 提供统一的本地持久记忆
-- 单独运行本地记忆服务供脚本与调试流程调用
+- 在多个编码 agent 间切换时不丢失项目上下文与偏好
+- 将分散在各 AI 工具中的协作历史整合为本地结构化记忆
+- 脚本与调试流程中通过 CLI 读写本地记忆服务
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22:  Remember: Memmy remembers what you said and turns your local AI collaboration history into structured memory
-> L32: **DeepSeek Harness, OpenClaw, Hermes, Claude Code, Codex, Cursor, WorkBuddy, OpenCode, Pi...they all work!**
-> L68: The installer enables the local Memory Service immediately as `memmy-memory.service`. The first bare `memmy` invoca
+> L24:  Remember: Memmy remembers what you said and turns your local AI collaboration history into structured memory
+> L34: **DeepSeek Harness, OpenClaw, Hermes, Claude Code, Codex, Cursor, WorkBuddy, OpenCode, Pi...they all work!**
+> L87: memmy serve                                # Start the OpenAI-compatible API (:18990)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `570e8d98ff0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `80e65ffa332b` · [字段定义](../../DATASET.md)*

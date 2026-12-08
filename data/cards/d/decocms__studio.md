@@ -1,6 +1,6 @@
 # decocms/studio
 
-⭐ 421 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
+⭐ 421 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
 
 **组织内部 AI agent 的开源控制平面：接入工具、模型与成本追踪**
 

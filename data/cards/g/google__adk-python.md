@@ -1,6 +1,6 @@
 # google/adk-python
 
-⭐ 22,578 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 22,593 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
 **面向开发者的构建、评估与部署 AI Agent 的 Python 框架**
 

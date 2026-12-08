@@ -1,6 +1,6 @@
 # antocorr/TravelMore
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/antocorr/TravelMore) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/antocorr/TravelMore) · 个人维护
 
 **本地自托管的 AI 旅行规划器：行程树、地图与机票价格监控**
 

@@ -1,6 +1,6 @@
 # UCAS-GYX/YouTube-GDD
 
-⭐ 43 · Python · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/UCAS-GYX/YouTube-GDD) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **枪支检测数据集 YouTube-GDD：5000 图、16064 枪支标注**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

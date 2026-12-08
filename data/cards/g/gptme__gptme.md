@@ -1,6 +1,6 @@
 # gptme/gptme
 
-⭐ 4,506 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
+⭐ 4,507 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
 
 **在终端运行的个人 AI agent：执行 shell、写代码、浏览网页**
 

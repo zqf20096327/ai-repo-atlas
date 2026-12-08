@@ -1,6 +1,6 @@
 # microsoft/MegaDetector-Overhead
 
-⭐ 21 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/MegaDetector-Overhead) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/MegaDetector-Overhead) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
 
 **微软开源的航拍野生动物点检测模型（OWL 系列）**
 

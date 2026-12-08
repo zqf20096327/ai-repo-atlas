@@ -1,6 +1,6 @@
 # ecnu-sea/SEA
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/ecnu-sea/SEA) · [官网](https://ecnu-sea.github.io/) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/ecnu-sea/SEA) · [官网](https://ecnu-sea.github.io/) · 组织维护
 
 **面向科研作者的自动化论文评审框架（EMNLP 2024）**
 

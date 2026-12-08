@@ -1,6 +1,6 @@
 # Xquik-dev/hermes-tweet
 
-⭐ 42 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
 **给 Hermes Agent 接入 X/Twitter 搜索、监控与发帖的插件**
 

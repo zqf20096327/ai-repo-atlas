@@ -1,6 +1,6 @@
 # mindscale-noah/MindMemOS
 
-⭐ 939 · Python · 推送 2026-11-24 · [GitHub](https://github.com/mindscale-noah/MindMemOS) · [官网](https://mindmemos.cn) · 组织维护 · 中文 README
+⭐ 941 · Python · 推送 2026-12-07 · [GitHub](https://github.com/mindscale-noah/MindMemOS) · [官网](https://mindmemos.cn) · 组织维护 · 中文 README
 
 **为 AI agent 提供跨 agent 长期记忆存取的记忆操作系统层**
 

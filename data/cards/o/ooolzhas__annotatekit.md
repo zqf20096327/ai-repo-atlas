@@ -1,6 +1,6 @@
 # ooolzhas/annotatekit
 
-⭐ 28 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ooolzhas/annotatekit) · [官网](https://annotatekit.com) · 个人维护
+⭐ 29 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ooolzhas/annotatekit) · [官网](https://annotatekit.com) · 个人维护
 
 **iOS 应用内的可视化标注反馈工具：把绘图与批注转成编码代理的提示词**
 

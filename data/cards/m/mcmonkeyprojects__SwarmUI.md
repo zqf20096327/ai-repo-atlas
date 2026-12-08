@@ -1,6 +1,6 @@
 # mcmonkeyprojects/SwarmUI
 
-⭐ 4,858 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mcmonkeyprojects/SwarmUI) · 个人维护
+⭐ 4,862 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mcmonkeyprojects/SwarmUI) · 个人维护
 
 **模块化 Stable Diffusion 图像生成 WebUI，本地运行**
 

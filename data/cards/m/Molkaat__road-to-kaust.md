@@ -1,6 +1,6 @@
 # Molkaat/road-to-kaust
 
-⭐ 16 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
+⭐ 17 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
 
 **面向 ML/CS 申请者的 KAUST 全额资助项目申请指南**
 

@@ -1,6 +1,6 @@
 # ketle-man/comfyui-vrm-pose-editor
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ketle-man/comfyui-vrm-pose-editor) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ketle-man/comfyui-vrm-pose-editor) · 个人维护
 
 **ComfyUI 3D 姿态编辑节点：VRM/GLB/GLTF 摆姿并输出到工作流**
 

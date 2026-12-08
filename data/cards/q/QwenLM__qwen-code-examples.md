@@ -1,6 +1,6 @@
 # QwenLM/qwen-code-examples
 
-⭐ 148 · TypeScript · 推送 2026-05-19 · [GitHub](https://github.com/QwenLM/qwen-code-examples) · 组织维护 · 中文 README
+⭐ 149 · TypeScript · 推送 2026-05-19 · [GitHub](https://github.com/QwenLM/qwen-code-examples) · 组织维护 · 中文 README
 
 **Qwen Code 实用示例与最佳实践合集（技能/扩展/SDK）**
 

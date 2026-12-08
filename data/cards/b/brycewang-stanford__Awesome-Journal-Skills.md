@@ -1,6 +1,6 @@
 # brycewang-stanford/Awesome-Journal-Skills
 
-⭐ 1,514 · Stata · MIT · 推送 2026-12-02 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://www.copaper.ai) · 组织维护 · 中文 README
+⭐ 1,522 · Stata · MIT · 推送 2026-12-02 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://www.copaper.ai) · 组织维护 · 中文 README
 
 **为科研者提供按期刊定制的 Claude Code 技能包索引（300 包/744 刊）**
 

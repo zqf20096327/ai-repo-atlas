@@ -1,6 +1,6 @@
 # bzdvdn/speckeep
 
-⭐ 43 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
+⭐ 43 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
 **为 AI 编码代理提供基于纯文件的规格驱动开发流程与可追溯管理**
 

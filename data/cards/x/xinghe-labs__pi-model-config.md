@@ -1,6 +1,6 @@
 # xinghe-labs/pi-model-config
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xinghe-labs/pi-model-config) · [官网](https://www.npmjs.com/package/pi-model-config) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 Pi 用户添加并同步第三方模型端点配置的 CLI 扩展**
 
@@ -11,7 +11,7 @@ Pi 编码代理的扩展包：从 URL 与 API key 添加第三方、自托管或
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

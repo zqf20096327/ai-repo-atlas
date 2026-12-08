@@ -1,6 +1,6 @@
 # mrwogu/factory-droid-openai
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/mrwogu/factory-droid-openai) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mrwogu/factory-droid-openai) · 个人维护
 
 **非官方 OpenAI 兼容桥：让任意 OpenAI 客户端调用 Factory Droid**
 

@@ -1,6 +1,6 @@
 # huggingface/transformers-mic
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
 
 **为框架 CI 提供可执行模型集成契约（MIC）标准与工具**
 

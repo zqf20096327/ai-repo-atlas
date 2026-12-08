@@ -1,6 +1,6 @@
 # aibox22/readmeX
 
-⭐ 662 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aibox22/readmeX) · 个人维护 · 中文 README
+⭐ 660 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aibox22/readmeX) · 个人维护 · 中文 README
 
 **Agent Skill：让 AI 代理读仓库后撰写、审查并优化 README**
 

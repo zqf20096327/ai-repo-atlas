@@ -1,10 +1,10 @@
 # FB208/OpenBidKit_Yibiao
 
-⭐ 3,441 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/FB208/OpenBidKit_Yibiao) · [官网](https://yibiao.pro) · 个人维护 · 中文 README
+⭐ 3,452 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/FB208/OpenBidKit_Yibiao) · [官网](https://yibiao.pro) · 个人维护 · 中文 README
 
-**给投标企业的开源 AI 标书生成与投标工具箱**
+**给投标团队的开源 AI 标书生成与检查工具箱**
 
-面向招投标场景的 Electron 桌面工具，功能包括 AI 生成技术方案、图文生成、商务标、企业知识库管理、标书查重、废标项检查、招标文件解析（18 项）、多标段/多阶段投标支持等。技术栈为 Electron + React + TypeScript + SQLite，配置与生成结果保存在本机。接入 OpenAI 兼容 API，亦支持 ollama、lm studio 本地模型；由 Pi Agent 执行智能体任务。Windows/macOS 提供安装包，开发需 Node.js 22，本地打包需 .NET 10 SDK。采用 AGPL-3.0 协议。
+基于 Electron + React 的桌面端标书制作工具，功能包括招标文件解析（18 个解析项）、AI 生成技术方案与配图、已有方案扩写、本地知识库、多份标书查重、废标项检查、错别字与逻辑谬误检查、多标段与多阶段支持、导出模板设置等。生成结果保存在本地工作区，耗时任务落盘可恢复。支持 OpenAI 兼容 API 及 ollama、lm studio 等本地模型接入；README 提到 Pi Agent 处理智能体任务。Windows/macOS 提供安装包，开发调试需 Node.js 22，打包需 .NET 10 SDK。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 生成技术方案、已有方案扩写、字数无上限
-- 招标文件解析（18 个解析项）与标书查重、废标项检查、错别字检查
-- 本地知识库沉淀企业资料，支持多份标书查重
-- 支持 OpenAI 兼容 API 及 ollama、lm studio 本地模型接入
+- AI 生成技术方案、图文生成、商务标与标讯功能
+- 本地知识库沉淀企业资料与历史方案素材
+- 标书查重、废标项检查、错别字与逻辑谬误检查
+- 支持 OpenAI 兼容 API 与 ollama/lm studio 本地模型接入
 
 ## 适用场景
 
-- 生成投标文件的技术方案初稿并扩写润色
-- 建立企业知识库复用历史方案素材
-- 检查标书的重复表达与废标风险
-- 本地部署二开以适配团队投标流程
+- 根据招标文件用 AI 生成技术标初稿再人工定稿
+- 沉淀企业知识库供多份标书复用素材
+- 投标前对多份标书做查重与废标项检查
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L23:  易标投标工具箱是一款面向招投标场景的智能标书制作工具，完全开源，包括AI生成技术方案、图文生成、商务标、企业知识库管理、标书查重、废标项检查、标讯等，更多功能还在开发中。
-> L81:  支持文本模型、生图模型、文件解析方式配置，并由 Pi Agent 处理智能体任务。
-> L155: - **桌面端**：Electron Main / Preload 提供本地能力，Renderer 通过 `window.yibiao` 调用
+> L25:  支持OpenAI like模式的所有AI api，也支持ollama、lm studio等接入本地模型。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c5db7ac4b6e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `68e5f28bc26f` · [字段定义](../../DATASET.md)*

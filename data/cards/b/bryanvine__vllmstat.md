@@ -1,6 +1,6 @@
 # bryanvine/vllmstat
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/bryanvine/vllmstat) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/bryanvine/vllmstat) · 个人维护
 
 **vLLM 推理服务性能的终端监控仪表盘（nvtop 风格）**
 

@@ -1,6 +1,6 @@
 # huanweide/zhihuishu-yuketang-xuexitong-helper
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/huanweide/zhihuishu-yuketang-xuexitong-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/huanweide/zhihuishu-yuketang-xuexitong-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
 
 **网课自动看课答题的 Tampermonkey 油猴脚本**
 

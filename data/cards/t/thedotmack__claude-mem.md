@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 122,000 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 122,159 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为编码 Agent 提供跨会话持久记忆的插件工具**
+**为编码 agent 提供跨会话持久记忆的插件**
 
-Claude-Mem 在用户使用的编码 Agent 旁运行第二个观察者 Agent：通过生命周期 hooks 把每次工具调用交给本地 worker，压缩为短观察记录，下次会话启动时注入分层索引，按需展开细节。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ 个 Agent，部分 Agent 仅支持记忆搜索。提供 mem-search 三步检索、TeamBrain 团队共享、Cloud Sync（付费托管）、SQLite+FTS5 与 Chroma 混合检索，密钥可用 <private> 标签排除存储。
+Claude-Mem 在用户使用的编码 agent 旁运行一个观察 agent：通过生命周期钩子把每次工具调用交给本地 worker，由 observer 压缩为观察记录并写入本地 `~/.claude-mem`（SQLite+FTS5、Chroma 向量库混合检索），下次会话自动注入压缩索引，agent 按需取回细节。通过 npx 安装器或 Claude Code 插件市场安装，支持 13+ 个 agent；部分 agent 仅支持记忆搜索。云端同步与托管 observer 为付费/试用项目，可配置自备模型 key 或跳过登录。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ Claude-Mem 在用户使用的编码 Agent 旁运行第二个观察者 Agent：�
 
 ## 能力要点
 
-- hooks 捕获工具调用，观察者 Agent 生成会话观察与摘要
-- 分层渐进式上下文注入，仅打开所需详情
-- SQLite FTS5 与 Chroma 向量库混合检索
-- 支持 13+ 个编码 Agent，含 Claude Code 插件市场安装方式
+- 钩子捕获工具调用，第二个 agent 生成观察记录并注入后续会话
+- 本地存储于 ~/.claude-mem，SQLite FTS5 与 Chroma 向量库混合检索
+- 支持 Claude Code、Codex、Cursor、OpenCode 等 13+ agent，部分仅支持搜索
+- 分层渐进式上下文注入，可查看每层 token 开销
 
 ## 适用场景
 
-- 让编码 Agent 在新会话延续上次的工作上下文
-- 用自然语言检索项目历史中的修改记录
-- 团队共享 Agent 工作观察与审查队列
+- 让编码 agent 在新会话延续上次工作进展
+- 用自然语言检索项目历史里做过的修改与决策
+- 团队间共享 agent 工作记录与评审队列
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bc6c4e5340e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3d7c255b2ffb` · [字段定义](../../DATASET.md)*

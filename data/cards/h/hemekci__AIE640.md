@@ -1,6 +1,6 @@
 # hemekci/AIE640
 
-⭐ 85 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/hemekci/AIE640) · [官网](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · 组织维护
+⭐ 87 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/hemekci/AIE640) · [官网](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · 组织维护
 
 **面向研究生的 LLM 实践课程资料库：覆盖 transformer 到微调部署**
 

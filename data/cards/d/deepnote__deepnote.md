@@ -1,6 +1,6 @@
 # deepnote/deepnote
 
-⭐ 3,038 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/deepnote/deepnote) · [官网](https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main) · 组织维护
+⭐ 3,040 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/deepnote/deepnote) · [官网](https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main) · 组织维护
 
 **面向数据专业人员的 AI 时代开源数据笔记本，替代 Jupyter**
 

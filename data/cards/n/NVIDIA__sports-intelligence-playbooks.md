@@ -1,6 +1,6 @@
 # NVIDIA/sports-intelligence-playbooks
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/NVIDIA/sports-intelligence-playbooks) · [官网](https://nvidia.github.io/sports-intelligence-playbooks/latest/) · 组织维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/NVIDIA/sports-intelligence-playbooks) · [官网](https://nvidia.github.io/sports-intelligence-playbooks/latest/) · 组织维护
 
 **基于 NVIDIA AI 栈的体育视频多模态模型训练与推理手册**
 

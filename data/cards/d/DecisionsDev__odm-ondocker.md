@@ -1,6 +1,6 @@
 # DecisionsDev/odm-ondocker
 
-⭐ 54 · Shell · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/DecisionsDev/odm-ondocker) · [官网](https://odmdev.github.io/odm-ondocker/) · 组织维护
+⭐ 54 · Shell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/DecisionsDev/odm-ondocker) · [官网](https://odmdev.github.io/odm-ondocker/) · 组织维护
 
 **用 Docker Compose 部署 IBM ODM 决策管理平台的部署资料库**
 

@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope-go
 
-⭐ 88 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
+⭐ 89 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
 
 **给 Go 开发者提供的构建 LLM Agent 应用的库**
 

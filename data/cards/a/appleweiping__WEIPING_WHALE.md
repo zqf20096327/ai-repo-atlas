@@ -1,6 +1,6 @@
 # appleweiping/WEIPING_WHALE
 
-⭐ 131 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/appleweiping/WEIPING_WHALE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 DeepSeek 模型的小型终端编码 agent**
 
@@ -11,7 +11,7 @@ TypeScript 编写的约 8,500 行终端编码 agent，是 Rust 项目 CodeWhale 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

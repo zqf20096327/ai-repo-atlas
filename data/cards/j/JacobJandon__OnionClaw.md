@@ -1,6 +1,6 @@
 # JacobJandon/OnionClaw
 
-⭐ 127 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/JacobJandon/OnionClaw) · [官网](https://github.com/JacobJandon/OnionClaw) · 个人维护
+⭐ 128 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/JacobJandon/OnionClaw) · [官网](https://github.com/JacobJandon/OnionClaw) · 个人维护
 
 **给 AI agent 提供 Tor 暗网访问能力的 OpenClaw 技能**
 

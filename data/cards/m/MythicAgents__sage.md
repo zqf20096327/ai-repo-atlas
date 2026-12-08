@@ -1,6 +1,6 @@
 # MythicAgents/sage
 
-⭐ 57 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MythicAgents/sage) · 组织维护
+⭐ 57 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/MythicAgents/sage) · 组织维护
 
 **运行在 Mythic C2 内的 AI 操作代理，按审批执行渗透测试任务**
 

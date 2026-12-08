@@ -1,6 +1,6 @@
 # EtanHey/brainlayer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EtanHey/brainlayer) · [官网](https://brainlayer.etanheyman.com/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/EtanHey/brainlayer) · [官网](https://brainlayer.etanheyman.com/) · 个人维护
 
 **给 MCP 兼容 AI agent 提供跨会话持久记忆的本地服务器**
 

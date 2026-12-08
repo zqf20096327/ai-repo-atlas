@@ -1,6 +1,6 @@
 # mvdctop/Movie_Data_Capture
 
-⭐ 7,452 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mvdctop/Movie_Data_Capture) · [官网](https://www.mvdc.top) · 个人维护 · 中文 README
+⭐ 7,452 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mvdctop/Movie_Data_Capture) · [官网](https://www.mvdc.top) · 个人维护 · 中文 README
 
 **本地媒体文件元数据刮削与整理工具，AI 辅助解析**
 

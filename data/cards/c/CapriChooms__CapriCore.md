@@ -1,6 +1,6 @@
 # CapriChooms/CapriCore
 
-⭐ 461 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/CapriChooms/CapriCore) · [官网](https://capri-core.com/) · 组织维护
+⭐ 463 · JavaScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/CapriChooms/CapriCore) · [官网](https://capri-core.com/) · 组织维护
 
 **Windows 桌面 AI 伴侣：本地/API 模型、语音、记忆与桌面工具**
 

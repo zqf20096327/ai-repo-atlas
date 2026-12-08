@@ -1,46 +1,46 @@
 # chrisryugj/kordoc
 
-⭐ 3,249 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,274 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**为 AI 提供韩国公文读写：HWP/HWPX/PDF 等转 Markdown 并回写**
+**让 AI 读取并生成韩国公文：HWP/HWPX/PDF 等转 Markdown 的库/CLI/MCP**
 
-面向韩国公文场景的文档解析与生成工具：读取 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 文档与扫描图片，输出 Markdown、结构化 IR、RAG chunks；反向将 Markdown 写为 HWPX/HWP 公文，支持表格结构解析、本地 OCR（含手写）、格式保留补丁、表单填充、新旧对照、公共用语校验与个人信息遮罩。以 Node.js 库、CLI、HTTP API、MCP 服务器与 Python/Java SDK 形式提供，注册于官方 MCP Registry，README 附固定语料库的基准数据。
+面向韩国公文场景的文档转换工具，以 Node.js 库、CLI、HTTP API 和 MCP 服务器四种形式提供。读取 HWP 3.x/5.x、HWPX、PDF、Office、图片等格式并输出 Markdown、结构化数据与 RAG 分块，扫描件自动启用本地 OCR；同时支持 Markdown 生成 HWPX/HWP 公文、格式保留补丁、表单填充、新旧对照与校对。宣称无需 한컴오피스（Hancom Office），提供封闭网络（内网）模式与 gVisor 沙箱选项。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- HWP·HWPX·PDF·Office·扫描图 → Markdown/IR/RAG chunks，Markdown → HWPX·HWP
-- 本地 OCR（含手写识别、逐行坐标与备选输出），离线模式 KORDOC_OFFLINE=1 无需 API key
-- MCP 服务器提供 23 个工具，npx setup 自动注册到 Claude Desktop/Cursor 等客户端
-- 表单字段填充、格式保留补丁、新旧对照与 AI 文体校验等公文工作流
+- HWP/HWPX/PDF/Office/图片解析为 Markdown、IR 与 RAG chunks
+- Markdown 生成 HWPX/HWP 公文，支持格式保留补丁与表单填充
+- 本地 OCR（含手写识别），无 API key，支持内网模式 KORDOC_OFFLINE
+- MCP 服务器提供 23 个工具，支持 Claude Desktop/Code、Cursor、Codex 等客户端
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 直接读取 HWP、PDF、Excel 公文
-- 批量将公文转换为 Markdown 做 RAG 索引
-- 按机构模板批量填写表单并生成 HWPX 公文
-- 断网内网环境下的本地文档解析与 OCR
+- 把批量 HWP/HWPX/PDF 公文转成 Markdown 供 LLM 使用
+- 为 RAG 索引生成带标题路径的结构化 chunks
+- 让 Claude/Cursor 等 AI 通过 MCP 读取、比较、填充公文
+- 在无法访问外网的内网环境中本地解析与 OCR
 
 ## 场景标签
 
-`文档解析` `OCR` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPTX, 이미지(PNG·JPG·WebP·TIFF·GIF·BMP·AVIF·
-> L95: - **읽기**: 문서 → Markdown·IR·쪽별 본문·RAG 청크, 로컬 OCR(손글씨 인식 포함), 그림 속 QR 값(`--qr-codes`), 그림 형식 통일(`--image-format png|w
-> L147: **Q. Claude·Cursor 같은 AI가 한글 문서를 읽게 하려면?**
+> L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·BMP·
+> L45: |Claude Desktop·Claude Code·Cursor·Codex 등|`npx -y kordoc setup`: 설치된 클라이언트를 찾아 MCP를 등록합니다|
+> L97: - **작성**: Markdown → HWPX·HWP(HWP는 `npm install @rhwp/core` 뒤 `-o 문서.hwp`), 공문서 프리셋·부서 서식 견본(`--template`)·보고서 PDF 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9a82f4b588ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `83360130291a` · [字段定义](../../DATASET.md)*

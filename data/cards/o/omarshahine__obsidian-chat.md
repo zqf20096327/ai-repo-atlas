@@ -1,6 +1,6 @@
 # omarshahine/obsidian-chat
 
-⭐ 13 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/omarshahine/obsidian-chat) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/omarshahine/obsidian-chat) · 个人维护
 
 **Obsidian 的极简 AI 聊天插件：双供应商，支持移动端**
 

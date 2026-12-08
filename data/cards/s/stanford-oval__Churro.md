@@ -1,6 +1,6 @@
 # stanford-oval/Churro
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/stanford-oval/Churro) · [官网](https://stanford-oval.github.io/Churro/) · 组织维护
+⭐ 90 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/stanford-oval/Churro) · [官网](https://stanford-oval.github.io/Churro/) · 组织维护
 
 **历史文献 OCR 工具包：把手写/印刷扫描件转成可靠文本**
 

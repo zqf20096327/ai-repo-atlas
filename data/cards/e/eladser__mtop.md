@@ -1,6 +1,6 @@
 # eladser/mtop
 
-⭐ 13 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/eladser/mtop) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eladser/mtop) · 个人维护
 
 **本地 LLM 服务的终端监控器：查看模型、VRAM、请求与 tok/s**
 

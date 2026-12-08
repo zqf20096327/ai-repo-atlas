@@ -1,10 +1,10 @@
 # tickernelz/opencode-mem
 
-⭐ 1,923 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 组织维护 · 中文 README
+⭐ 1,924 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
 
-**OpenCode 插件：给编码 agent 提供本地向量库持久记忆**
+**为 OpenCode 编码 agent 提供跨会话持久记忆的插件**
 
-面向 OpenCode 编码 agent 的持久记忆插件：使用内嵌 Turso/libSQL 数据库与原生向量搜索存储跨会话的项目记忆，无需独立向量数据库。会话空闲时由后台 AI 请求自动抽取记忆，并在每次用户输入时将相关记忆与用户偏好画像注入模型上下文。支持多 provider 摘要模型、12+ 本地 CPU 嵌入模型或 OpenAI 兼容嵌入 API，提供 Web UI、凭据脱敏、加密、导出/导入与 schema 迁移。限制：本地嵌入需约 0.5–2 GB 内存，musl Linux 与 Intel Mac 无本地数据库绑定。
+以 OpenCode 插件形式安装（npm 包或本地源码检出），用内嵌 Turso/libSQL 向量数据库存储项目记忆。会话空闲时通过后台 AI 请求自动抽取记忆，检索后注入模型上下文，并跨项目学习用户偏好画像。支持 12+ 本地 CPU 嵌入模型或任意 OpenAI 兼容嵌入 API，配备 Web UI、凭据脱敏、Markdown 导出与导入。自动捕获要求能返回结构化/工具调用的 provider；musl Linux 与 Intel Mac 无本地数据库绑定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内嵌 Turso/libSQL 向量搜索，无需独立向量数据库
-- 会话空闲时后台 AI 自动抽取记忆，检索结果注入模型上下文
-- 跨项目用户画像学习与去重/合并等记忆维护机制
-- 捕获前凭据脱敏与 <private> 标签保护、可选静态加密
+- 内嵌 Turso/libSQL 向量库，无需独立向量数据库服务
+- 会话空闲后台 AI 请求自动抽取记忆并注入模型上下文
+- 捕获前凭据脱敏（API key、PEM 私钥、<private> 标签）
+- 12+ 本地 CPU 嵌入模型或 OpenAI 兼容嵌入 API，无需 GPU
 
 ## 适用场景
 
-- 让 OpenCode 编码 agent 在多个会话间保留项目上下文
-- 积累个人编码偏好与工作流画像供 agent 参考
-- 本地存储项目记忆以满足隐私要求
+- 让 OpenCode 编码 agent 记住项目技术决策并在下次会话复用
+- 跨项目沉淀个人编码偏好与工作流画像
+- 在本地离线保存记忆并防止凭据写入记忆库
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L14: A persistent memory system for AI coding agents that enables long-term context retention across sessions using loca
-> L18: - **Local database:** embedded Turso/libSQL with native vector search, stored under `storagePath`. No separate vect
+> L19: - **Intelligent prompt-based memory extraction (auto-capture):** when a session goes idle, a background AI request 
 > L23: - **Multi-provider AI support:** any provider configured in OpenCode (`opencodeProvider` / `opencodeModel`), or a m
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e2320cea7f45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `614e3b09c9e8` · [字段定义](../../DATASET.md)*

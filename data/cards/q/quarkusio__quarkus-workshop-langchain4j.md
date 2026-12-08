@@ -1,6 +1,6 @@
 # quarkusio/quarkus-workshop-langchain4j
 
-⭐ 119 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/quarkusio/quarkus-workshop-langchain4j) · [官网](http://quarkus.io/quarkus-workshop-langchain4j/) · 组织维护
+⭐ 119 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/quarkusio/quarkus-workshop-langchain4j) · [官网](http://quarkus.io/quarkus-workshop-langchain4j/) · 组织维护
 
 **Java 开发者学习用 Quarkus+LangChain4j 构建 AI 应用的工作坊教程**
 

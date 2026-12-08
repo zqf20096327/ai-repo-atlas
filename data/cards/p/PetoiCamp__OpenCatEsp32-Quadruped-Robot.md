@@ -1,6 +1,6 @@
 # PetoiCamp/OpenCatEsp32-Quadruped-Robot
 
-⭐ 570 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot) · [官网](https://www.petoi.com) · 组织维护
+⭐ 572 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot) · [官网](https://www.petoi.com) · 组织维护
 
 **面向 STEM 教育与机器狗研究的 ESP32 四足机器人开源框架**
 

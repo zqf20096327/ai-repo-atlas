@@ -1,6 +1,6 @@
 # frankhommers/autodesk-fusion-mcp
 
-⭐ 46 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankhommers/autodesk-fusion-mcp) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankhommers/autodesk-fusion-mcp) · 个人维护
 
 **在 Fusion 内运行的 MCP 服务器，让 AI agent 操作 CAD 会话**
 

@@ -1,6 +1,6 @@
 # yunhai89/yunzai-agent-plugin
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yunhai89/yunzai-agent-plugin) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yunhai89/yunzai-agent-plugin) · 个人维护 · 中文 README
 
 **Yunzai 机器人的 AI Agent 插件：对话、工具调用、记忆与工具进化**
 

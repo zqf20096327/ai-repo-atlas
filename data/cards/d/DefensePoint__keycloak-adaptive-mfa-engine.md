@@ -1,6 +1,6 @@
 # DefensePoint/keycloak-adaptive-mfa-engine
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/DefensePoint/keycloak-adaptive-mfa-engine) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/DefensePoint/keycloak-adaptive-mfa-engine) · 组织维护
 
 **Keycloak 本地化风险评估引擎：实时评分登录风险并返回分级 MFA 决策**
 

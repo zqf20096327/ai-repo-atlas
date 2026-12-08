@@ -1,6 +1,6 @@
 # awelist/awesome-chatgpt-prompts
 
-⭐ 10 · Python · 推送 2026-09-06 · [GitHub](https://github.com/awelist/awesome-chatgpt-prompts) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 10 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-chatgpt-prompts) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **面向 ChatGPT 用户的高质量提示词分类清单**
 

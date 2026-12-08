@@ -1,6 +1,6 @@
 # Tom6814/jmcomic-apk-mod-skill
 
-⭐ 19 · 推送 2026-08-28 · [GitHub](https://github.com/Tom6814/jmcomic-apk-mod-skill) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-08-28 · [GitHub](https://github.com/Tom6814/jmcomic-apk-mod-skill) · 个人维护 · 中文 README
 
 **面向 LLM 的 APK 逆向修改知识文档：自动化去广告**
 

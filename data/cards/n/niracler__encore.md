@@ -1,6 +1,6 @@
 # niracler/encore
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/niracler/encore) · [官网](https://encore.niracler.com) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/niracler/encore) · [官网](https://encore.niracler.com) · 个人维护 · 中文 README
 
 **回放 AI agent 会话的工具，类似 asciinema**
 

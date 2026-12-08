@@ -1,6 +1,6 @@
 # beingamanforever/Tech-Enhanced-AI-Interview-Learning-Platform
 
-⭐ 48 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-13 · [GitHub](https://github.com/beingamanforever/Tech-Enhanced-AI-Interview-Learning-Platform) · 个人维护
+⭐ 47 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-13 · [GitHub](https://github.com/beingamanforever/Tech-Enhanced-AI-Interview-Learning-Platform) · 个人维护
 
 **AI 模拟面试平台：语音对话提问并纠正语法与语速**
 

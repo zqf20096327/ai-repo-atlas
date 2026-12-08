@@ -1,6 +1,6 @@
 # conahmorgan2304/sentient
 
-⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
 **为 Home Assistant 语音助手提供共享记忆与家庭规则**
 

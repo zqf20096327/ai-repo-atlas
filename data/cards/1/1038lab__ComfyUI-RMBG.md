@@ -1,10 +1,10 @@
 # 1038lab/ComfyUI-RMBG
 
-⭐ 2,269 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 个人维护
+⭐ 2,274 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 个人维护
 
-**ComfyUI 背景移除与分割自定义节点，集成多种分割模型**
+**ComfyUI 抠图与分割节点包：去除背景/物体/人脸/服装分割**
 
-作为 ComfyUI 自定义节点提供背景移除与图像分割能力，覆盖物体、人脸、服装与时尚元素分割，集成 RMBG-3.0/2.0、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO 等模型。功能包括文本提示分割、实时背景替换、VRAM 即时卸载、批处理、视频背景移除与边缘精细化；模型在首次使用时自动下载，节点界面支持 7 种语言。安装经由 ComfyUI-Manager 或 pip 安装 requirements.txt，YOLO 节点需可选安装 ultralytics 包。
+一个 ComfyUI 自定义节点集合，利用 RMBG-2.0/3.0、BEN 系列、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO、GroundingDINO 等多种模型提供图像背景去除与分割能力，覆盖物体、人脸（19 类面部特征）、服装（18 类）与时尚元素分割，并支持文本提示分割、实时背景替换、透明层提取（AlphaAnything）、视频背景去除（VRMBG）与显存即时卸载。面向使用 ComfyUI 进行图像处理的用户，模型在首次使用时自动下载。50 个节点，UI 提供多语言翻译。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 集成 RMBG、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO 等多类分割/去背景模型
-- 支持标签与自然语言文本提示的物体分割（SAM 与 GroundingDINO）
-- 节点界面提供 7 种语言翻译，模型首次使用时自动下载
-- 支持批量处理、VRAM 即时卸载与 Apple Silicon (MPS) 加速
+- 集成 20+ 种模型：RMBG、BEN 系列、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO 等
+- 人脸分割支持 19 类面部特征，服装分割支持 18 类别
+- 文本提示分割，支持标签与自然语言两种输入
+- 支持 VRAM 即时卸载与 Apple Silicon (MPS) 加速
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中批量去除图片背景并输出透明通道
-- 用文本提示从图像中分割指定物体、人脸或服装类别
-- 对视频序列做逐帧去背景抠像
-- 生成 Soft Creature/服装分割蒙版用于后续图像处理流程
+- 在 ComfyUI 工作流中批量去除图片背景
+- 对人像进行人脸/服装/时尚元素的精细分割
+- 通过文本提示分割指定物体并生成遮罩
+- 视频逐帧去背景（去闪烁序列抠像）
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A sophisticated ComfyUI custom node engineered for advanced image background removal and precise segmentation of obj
-> L202: - Background Removal (RMBG & RMBG-3.0 Nodes)
-> L229: ### Method 1. install on ComfyUI-Manager, search `Comfyui-RMBG` and install
+> L11: A sophisticated ComfyUI custom node engineered for advanced image background removal and precise segmentation of ob
+> L217: - Background Removal (RMBG & RMBG-3.0 Nodes)
+> L226:  - All-in-one `AlphaAnything (RMBG)` node supporting 4 adapters: extract fine hairs, glass, smoke, or clean backgr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `44caa81fbd6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7dd96ee8fa05` · [字段定义](../../DATASET.md)*

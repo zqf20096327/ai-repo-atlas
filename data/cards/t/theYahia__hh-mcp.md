@@ -1,6 +1,6 @@
 # theYahia/hh-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/theYahia/hh-mcp) · [官网](https://www.npmjs.com/package/@theyahia/hh-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/theYahia/hh-mcp) · [官网](https://www.npmjs.com/package/@theyahia/hh-mcp) · 个人维护
 
 **面向 AI 代理的 hh.ru MCP 服务器：职位、简历、薪资查询**
 

@@ -1,6 +1,6 @@
 # felixdittrich92/OnnxTR
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/felixdittrich92/OnnxTR) · [官网](https://github.com/mindee/doctr) · 个人维护
+⭐ 203 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/felixdittrich92/OnnxTR) · [官网](https://github.com/mindee/doctr) · 个人维护
 
 **基于 ONNX 的 OCR 推理库，从文档中定位并识别文字**
 

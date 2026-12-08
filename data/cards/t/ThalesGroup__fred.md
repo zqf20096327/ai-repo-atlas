@@ -1,6 +1,6 @@
 # ThalesGroup/fred
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ThalesGroup/fred) · [官网](https://fredk8.dev) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThalesGroup/fred) · [官网](https://fredk8.dev) · 组织维护
 
 **企业级开源 AI Agent 平台：在私有数据与权限管控下部署运行团队 Agent**
 

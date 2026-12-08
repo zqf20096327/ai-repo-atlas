@@ -1,6 +1,6 @@
 # QwenLM/Confident-Decoding
 
-⭐ 36 · Python · 推送 2026-06-30 · [GitHub](https://github.com/QwenLM/Confident-Decoding) · 组织维护
+⭐ 37 · Python · 推送 2026-06-30 · [GitHub](https://github.com/QwenLM/Confident-Decoding) · 组织维护
 
 **推理时逐 token 选取低熵中间层 logits 的解码方法（vLLM 分支）**
 

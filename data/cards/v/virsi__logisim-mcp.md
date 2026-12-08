@@ -1,6 +1,6 @@
 # virsi/logisim-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virsi/logisim-mcp) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virsi/logisim-mcp) · 个人维护
 
 **让 LLM 无 GUI 设计与验证 Logisim 数字电路的 MCP 服务器**
 

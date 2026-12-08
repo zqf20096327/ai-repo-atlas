@@ -1,6 +1,6 @@
 # kurouna/elecxzy
 
-⭐ 23 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护 · 中文 README
+⭐ 22 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护 · 中文 README
 
 **带 MCP 服务器的 Emacs 键位文本编辑器（Windows）**
 

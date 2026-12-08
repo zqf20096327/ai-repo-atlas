@@ -1,6 +1,6 @@
 # yizhiyanhua-ai/fireworks-tech-graph
 
-⭐ 12,132 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) · [官网](https://yizhiyanhua-ai.github.io/fireworks-tech-graph/) · 个人维护 · 中文 README
+⭐ 12,145 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) · [官网](https://yizhiyanhua-ai.github.io/fireworks-tech-graph/) · 个人维护 · 中文 README
 
 **用自然语言生成工程级 SVG/PNG 技术图表的 Agent Skill**
 

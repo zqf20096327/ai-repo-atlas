@@ -1,6 +1,6 @@
 # DataTalksClub/datatalksclub.github.io
 
-⭐ 427 · Python · 推送 2026-12-02 · [GitHub](https://github.com/DataTalksClub/datatalksclub.github.io) · [官网](https://datatalks.club) · 组织维护
+⭐ 427 · Python · 推送 2026-12-07 · [GitHub](https://github.com/DataTalksClub/datatalksclub.github.io) · [官网](https://datatalks.club) · 组织维护
 
 **数据科学社区 DataTalks.Club 的静态网站源码仓库**
 

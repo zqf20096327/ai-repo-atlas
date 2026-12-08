@@ -1,6 +1,6 @@
 # strands-labs/strands-decider
 
-⭐ 1,339 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/strands-labs/strands-decider) · [官网](https://strandsagents.com/docs/labs/) · 组织维护
+⭐ 1,347 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/strands-labs/strands-decider) · [官网](https://strandsagents.com/docs/labs/) · 组织维护
 
 **面向 agent 工作流的小型快速决策模型，输出选项判定与置信度**
 

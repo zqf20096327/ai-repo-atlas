@@ -1,6 +1,6 @@
 # tristanwqy/GooFish-AIMonitor
 
-⭐ 47 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tristanwqy/GooFish-AIMonitor) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tristanwqy/GooFish-AIMonitor) · 个人维护 · 中文 README
 
 **本地运行的闲鱼二手监控控制台：大模型选品 + 降价提醒**
 

@@ -1,6 +1,6 @@
 # LLM-X-Factorer/awesome-geo-cn
 
-⭐ 51 · 推送 2026-11-30 · [GitHub](https://github.com/LLM-X-Factorer/awesome-geo-cn) · 个人维护 · 中文 README
+⭐ 52 · 推送 2026-11-30 · [GitHub](https://github.com/LLM-X-Factorer/awesome-geo-cn) · 个人维护 · 中文 README
 
 **面向中文内容创作者与站长的 GEO 资源策展清单**
 

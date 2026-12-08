@@ -1,6 +1,6 @@
 # haroldneo/transparent-finance-agent
 
-⭐ 87 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/haroldneo/transparent-finance-agent) · [官网](https://transparent-finance-agent.harold1998z.chatgpt.site) · 个人维护 · 中文 README
+⭐ 88 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/haroldneo/transparent-finance-agent) · [官网](https://transparent-finance-agent.harold1998z.chatgpt.site) · 个人维护 · 中文 README
 
 **面向一人公司的财务报税 Agent：票据记账、分析与报税闭环**
 

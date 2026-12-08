@@ -1,6 +1,6 @@
 # smaramwbc/statewave
 
-⭐ 255 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/smaramwbc/statewave) · [官网](https://statewave.ai) · 组织维护
+⭐ 255 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/smaramwbc/statewave) · [官网](https://statewave.ai) · 组织维护
 
 **面向 AI agent 的开源记忆运行时：可复现、带溯源的上下文包**
 

@@ -1,6 +1,6 @@
 # flaviomilan/fackel
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/flaviomilan/fackel) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/flaviomilan/fackel) · 个人维护
 
 **面向安全测试人员的 LLM 多代理渗透测试框架**
 

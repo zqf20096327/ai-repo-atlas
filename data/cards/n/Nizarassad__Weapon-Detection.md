@@ -1,6 +1,6 @@
 # Nizarassad/Weapon-Detection
 
-⭐ 10 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/Nizarassad/Weapon-Detection) · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/Nizarassad/Weapon-Detection) · 个人维护
 
 **面向科研者的枪支检测研究工件：对比四种深度学习模型**
 

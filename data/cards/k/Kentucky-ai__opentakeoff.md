@@ -1,6 +1,6 @@
 # Kentucky-ai/opentakeoff
 
-⭐ 1,041 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
+⭐ 1,066 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
 
 **给建筑承包商的本地开源工程量计算、估价与投标工具**
 

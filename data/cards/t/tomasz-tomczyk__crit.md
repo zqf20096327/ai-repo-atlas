@@ -1,6 +1,6 @@
 # tomasz-tomczyk/crit
 
-⭐ 1,386 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tomasz-tomczyk/crit) · [官网](https://crit.md) · 个人维护
+⭐ 1,391 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tomasz-tomczyk/crit) · [官网](https://crit.md) · 个人维护
 
 **为编码 agent 的计划、diff 与运行应用提供浏览器内评审的本地工具**
 

@@ -1,6 +1,6 @@
 # nshen7/alpha-gfn
 
-⭐ 125 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/nshen7/alpha-gfn) · 个人维护
+⭐ 126 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/nshen7/alpha-gfn) · 个人维护
 
 **用 GFlowNet 深度强化学习挖掘量化投资公式型 alpha 因子的框架**
 

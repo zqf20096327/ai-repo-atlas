@@ -1,6 +1,6 @@
 # inferstep/ATLAS
 
-⭐ 2,108 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/inferstep/ATLAS) · [官网](https://inferstep.com) · 组织维护
+⭐ 2,108 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/inferstep/ATLAS) · [官网](https://inferstep.com) · 组织维护
 
 **本地编码 agent：让小模型在自己硬件上完成软件工作**
 

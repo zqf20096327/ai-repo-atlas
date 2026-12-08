@@ -1,6 +1,6 @@
 # giskardleen/multi-agent-customer-support-system
 
-⭐ 6 · Python · 推送 2026-10-25 · [GitHub](https://github.com/giskardleen/multi-agent-customer-support-system) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Bedrock AgentCore 的多代理客服系统课程项目**
 

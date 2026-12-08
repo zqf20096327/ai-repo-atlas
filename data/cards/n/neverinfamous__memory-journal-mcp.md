@@ -1,6 +1,6 @@
 # neverinfamous/memory-journal-mcp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/neverinfamous/memory-journal-mcp) · [官网](https://search.adamic.tech/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/neverinfamous/memory-journal-mcp) · [官网](https://adamic.tech/articles/memory-journal-mcp-server) · 个人维护
 
 **为 AI 会话提供持久项目记忆与 GitHub 集成的 MCP 服务器**
 

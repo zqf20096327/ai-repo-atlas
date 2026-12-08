@@ -1,6 +1,6 @@
 # realentity/realentity-storm
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/realentity/realentity-storm) · 组织维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/realentity/realentity-storm) · 组织维护
 
 **自托管个人自动化 agent：对话描述需求，人工确认后执行**
 

@@ -1,6 +1,6 @@
 # boboabw/phone-agent
 
-⭐ 34 · Swift · 推送 2026-10-06 · [GitHub](https://github.com/boboabw/phone-agent) · 个人维护 · 中文 README
+⭐ 35 · Swift · 推送 2026-10-06 · [GitHub](https://github.com/boboabw/phone-agent) · 个人维护 · 中文 README
 
 **通过屏幕理解与 ESP32-S3 蓝牙外设操作 iPhone 的原生 AI 助手**
 

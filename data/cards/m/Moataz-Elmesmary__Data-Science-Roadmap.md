@@ -1,17 +1,17 @@
 # Moataz-Elmesmary/Data-Science-Roadmap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 4,440 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Moataz-Elmesmary/Data-Science-Roadmap) · [官网](https://www.linkedin.com/posts/moatazelmesmary_github-moataz-elmesmarydata-science-roadmap-activity-6974293994960769024-yCdi?utm_source=share&utm_medium=member_desktop) · 个人维护
 
-**数据科学自学路线图：分阶段免费学习资源清单**
+**数据科学自学路线图：分阶段整理免费学习资源**
 
-面向想进入数据科学领域的学习者的自学路线图仓库：先辨析 Data Science / Data Analytics / Data Engineering 三个方向的区别，再按 Beginner（统计、概率、Python/R、Pandas、SQL、可视化、数据仓库等）、Intermediate、Advanced 三阶段组织免费课程、书籍、视频与练习资源，含大量阿拉伯语课程链接。形态为纯资源清单（含视频、文章、书籍、项目建议），无可安装代码。
+该仓库为想进入数据科学领域的学习者提供免费自学路线图，按初级（统计、Python、数据清洗与可视化、SQL、数据仓库等 14 个主题）、中级（数学、机器学习）、高级（深度学习、部署）三个阶段组织资源链接，涵盖视频课程、书籍、文章，含阿拉伯语课程。附学习建议（选择 IDE、专注课程等）与三个岗位方向的概念区分。仓库本身不含代码，内容为资源清单。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三阶段（初级/中级/高级）学习路径组织
-- 覆盖统计、编程、Pandas/NumPy、SQL、数据仓库、ML 数学等主题
-- 辨析数据科学/数据分析/数据工程三方向职责与工具差异
-- 提供 IDE 选择建议（Anaconda、Colab、PyCharm 等）
+- 三阶段路线图：初级/中级/高级，覆盖统计到部署
+- 每主题汇集视频课程、书籍与文章链接
+- 区分数据科学/数据分析/数据工程三个方向
+- 包含阿拉伯语课程资源
 
 ## 适用场景
 
-- 按阶段系统地自学数据科学并找免费课程
-- 区分数据科学、数据分析、数据工程的职业方向
-- 寻找 SQL、数据可视化、数据仓库等专项免费资源
+- 为零基础自学数据科学规划学习路径
+- 按主题查找免费课程与书籍资源
+- 了解数据相关岗位方向的差异
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: ### Data Science Roadmap for anyone interested in how to break into the field!
 > L5:  This repository is intended to provide a free Self-Learning Roadmap to learn the field of Data Science. I provide s
+> L39: ## This track is divided into 3 phases :arrow_down:	:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `a1c0615dd61a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b6477102e6e2` · [字段定义](../../DATASET.md)*

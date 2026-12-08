@@ -1,6 +1,6 @@
 # MushroomFleet/LLM-Base-Prompts
 
-⭐ 45 · TypeScript · 推送 2026-06-12 · [GitHub](https://github.com/MushroomFleet/LLM-Base-Prompts) · [官网](http://www.scuffedepoch.com) · 个人维护
+⭐ 46 · TypeScript · 推送 2026-06-12 · [GitHub](https://github.com/MushroomFleet/LLM-Base-Prompts) · [官网](http://www.scuffedepoch.com) · 个人维护
 
 **LLM 系统提示词、agent 人格与认知框架的合集仓库**
 

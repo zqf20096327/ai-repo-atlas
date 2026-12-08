@@ -1,10 +1,10 @@
 # danielmiessler/Fabric
 
-⭐ 44,870 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 44,876 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**用众包 AI 提示词（Patterns）组织与调用 AI 的命令行框架**
+**用众包 AI 提示词模式增强人类工作的 CLI 框架**
 
-Fabric 是一个开源框架，将 AI 提示词按真实任务组织为可复用的 Patterns，用户可创建、收集并在自己喜欢的工具中调用这些提示；命令行用户可直接以 fabric 作为接口。安装方式覆盖一键脚本、二进制包、Homebrew/AUR/Winget/Scoop、Go 源码与 Docker。原生接入 OpenAI、Anthropic、Gemini、Ollama、Azure OpenAI、Bedrock、Vertex AI、LM Studio 等提供商，另支持大量 OpenAI 兼容后端；支持按 Pattern 配置模型、REST API 与 Swagger 文档。
+开源框架，将提示词组织为可复用的 Patterns，按真实任务分类收集与管理，可在各种 AI 工具中使用，也提供命令行与 REST API 作为直接接口。内置面向 YouTube 摘要、论文总结、写作、内容评分等生活与工作场景的模式库，支持 OpenAI、Anthropic、Ollama 等数十家提供商，支持按模式配置模型映射、模式别名、语音转写与多语言设置界面。提供安装脚本、多平台二进制、包管理器、源码编译与 Docker 镜像多种安装方式。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@ Fabric 是一个开源框架，将 AI 提示词按真实任务组织为可复用
 
 ## 能力要点
 
-- 按真实任务组织众包提示词 Patterns，可自定义并别名化调用
-- 原生接入 Ollama、LM Studio 等本地模型及多家云端提供商
-- 提供 REST API 与 Swagger/OpenAPI 交互式文档
-- 安装途径多样：一键脚本、brew/winget/scoop、go install、Docker
+- 以 Patterns 为核心的提示词收集与组织机制
+- 支持数十家 AI 提供商（原生集成 + OpenAI 兼容）
+- 提供 CLI、REST API、Swagger 文档与模式别名
+- 支持语音转写、按模式模型映射与多语言界面
 
 ## 适用场景
 
-- 把常用的总结、写作、代码解释提示词集中管理并在命令行调用
-- 提取 YouTube 视频与播客的要点
-- 总结学术论文与冗长内容
-- 通过 OpenAI speech-to-text 转录音视频文件
+- 在命令行直接调用总结/提取/评分等预设模式处理内容
+- 把分散在各处的提示词集中收集、版本化管理
+- 为团队提供统一的 REST API 接入各类 LLM
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
-> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
-> L253: Fabric supports a wide range of AI providers:
+> L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
+> L125: One of `fabric`'s primary features is helping people collect and integrate prompts, which we call _Patterns_, into
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d3662c2a21d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `effcfbe197e6` · [字段定义](../../DATASET.md)*

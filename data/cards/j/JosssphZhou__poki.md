@@ -1,10 +1,10 @@
 # JosssphZhou/poki
 
-⭐ 2,483 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护
+⭐ 2,498 · Swift · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护 · 中文 README
 
-**运行在 iPhone 上的开源手机操作 agent，替你点按、输入、滑动**
+**在 iPhone 上运行的手机 GUI agent 应用：代用户点按输入滑动**
 
-开源 iOS agent 应用，直接安装在 iPhone 上运行：读取屏幕内容，在真实应用内执行点按、输入、滚动等操作。安装需从 Mac 或 Windows 通过编码 agent 或安装包完成一次部署，之后脱离电脑独立运行；用户接入自己的模型账号（ChatGPT 订阅登录或多家 API key）。提供权限确认机制：支付、删除、钱包操作会暂停等待用户批准；支持保存技能重复调用、Dynamic Island 显示状态、锁屏时暂停。许可证 AGPL-3.0-only，要求 iOS 18 及以上设备。
+开源 iPhone agent 应用，直接运行在 iPhone 上，读取屏幕并在真实应用内执行点按、输入、滚动操作，安装后可脱离电脑独立运行。使用用户自己的模型账号（ChatGPT Plus/Pro 登录或 API key）。提供聊天指令、Action Button、Siri、语音等多种触发方式，支持保存技能一键复用；支付、删除、Wallet 类操作强制请求用户确认。通过 Mac/Windows 上的安装器或编码 agent 安装，需 iOS 18+ 及外部连接路由。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 在真实应用内读取屏幕并执行点按/输入/滚动操作
-- 支付、删除、Wallet 操作强制等待用户确认
-- 安装后脱离电脑独立运行，支持保存技能一键/语音调用
-- 接入自有模型账号：ChatGPT 订阅或多家 API key
+- 应用在 iPhone 本机运行，读取屏幕并在真实应用内执行操作
+- 支持自有模型账号：ChatGPT Plus/Pro 登录或 API key
+- 支付/删除/Wallet 操作强制请求用户确认
+- 支持保存技能、Dynamic Island 跟踪、语音对话触发
 
 ## 适用场景
 
-- 让 agent 代办日常琐事：查天气、记笔记、点外卖
-- 把重复操作保存为技能，从主屏或语音一键触发
-- 在手机上无人值守完成多步骤任务，敏感操作仍需人工批准
+- 让 agent 代办日常事务：查天气、查资料、创建备忘录
+- 把重复操作保存为技能，一键或语音启动
+- 在 Uber Eats 等真实应用中自动下单（需逐项确认）
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L23: Poki is an open-source iPhone agent that operates your entire iPhone for you. The Poki app runs directly on your iP
-> L41: 1. **Install once from a Mac or Windows PC.** Connect and unlock your iPhone over USB (a free Apple Account works),
+> L48: 2. **Connect and add your model account.** Accept **Trust**, turn on Developer Mode and Automation Mode when iOS as
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6a44a78197cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b6ae25a3d003` · [字段定义](../../DATASET.md)*

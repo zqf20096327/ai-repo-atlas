@@ -1,6 +1,6 @@
 # jaigouk/gpumod
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jaigouk/gpumod) · [官网](http://jaigouk.com/gpumod/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jaigouk/gpumod) · [官网](http://jaigouk.com/gpumod/) · 个人维护
 
 **Linux/NVIDIA 上 LLM 推理服务的 GPU 管理器**
 

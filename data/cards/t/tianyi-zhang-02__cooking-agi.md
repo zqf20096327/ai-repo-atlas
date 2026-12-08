@@ -1,6 +1,6 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
 
 **中英双语 ML/LLM 学习笔记站：带图示与代码练习**
 

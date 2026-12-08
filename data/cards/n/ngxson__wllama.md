@@ -1,6 +1,6 @@
 # ngxson/wllama
 
-⭐ 1,435 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ngxson/wllama) · [官网](https://huggingface.co/spaces/ngxson/wllama) · 个人维护
+⭐ 1,437 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ngxson/wllama) · [官网](https://huggingface.co/spaces/ngxson/wllama) · 个人维护
 
 **在浏览器内直接运行 llama.cpp 进行 LLM 推理的 Wasm 绑定库**
 

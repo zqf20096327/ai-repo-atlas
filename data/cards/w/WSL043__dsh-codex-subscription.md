@@ -1,6 +1,6 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 580 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 581 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中使用 ChatGPT 订阅的插件**
 

@@ -1,6 +1,6 @@
 # cafferychen777/mLLMCelltype
 
-⭐ 663 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cafferychen777/mLLMCelltype) · [官网](https://www.mllmcelltype.com/) · 个人维护 · 中文 README
+⭐ 662 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cafferychen777/mLLMCelltype) · [官网](https://www.mllmcelltype.com/) · 个人维护 · 中文 README
 
 **多 LLM 共识的单细胞 RNA 测序细胞类型注释工具**
 

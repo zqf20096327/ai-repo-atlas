@@ -1,6 +1,6 @@
 # EnArvy/Discord-Gemini-Chatbot
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-01-03 · [GitHub](https://github.com/EnArvy/Discord-Gemini-Chatbot) · 个人维护
+⭐ 35 · Python · GPL-3.0 · 推送 2026-01-03 · [GitHub](https://github.com/EnArvy/Discord-Gemini-Chatbot) · 个人维护
 
 **接入 Gemini API 的 Discord 聊天机器人**
 

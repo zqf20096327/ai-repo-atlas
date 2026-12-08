@@ -1,6 +1,6 @@
 # beastrog/aethens
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/beastrog/aethens) · [官网](https://beastrog.github.io/aethens/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/beastrog/aethens) · [官网](https://beastrog.github.io/aethens/) · 个人维护
 
 **审计 AI 评测中验证器的 CLI 与 GitHub Action，找出缺陷测试**
 

@@ -1,6 +1,6 @@
 # holistic-ai/holisticai
 
-⭐ 114 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/holistic-ai/holisticai) · [官网](https://holisticai.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 115 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/holistic-ai/holisticai) · [官网](https://holisticai.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向开发者的 AI 系统可信度评估与偏差缓解 Python 库**
 

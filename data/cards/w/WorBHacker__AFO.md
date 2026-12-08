@@ -1,6 +1,6 @@
 # WorBHacker/AFO
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/WorBHacker/AFO) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/WorBHacker/AFO) · 个人维护
 
 **Windows 本地 AI 生态：管理项目/终端/模型的枢纽加轻量桌面窗口**
 

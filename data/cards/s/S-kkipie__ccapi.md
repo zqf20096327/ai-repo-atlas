@@ -1,6 +1,6 @@
 # S-kkipie/ccapi
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/S-kkipie/ccapi) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/S-kkipie/ccapi) · 个人维护
 
 **把 Claude Code 订阅变成本地 Anthropic 兼容 API 的代理**
 

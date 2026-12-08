@@ -1,6 +1,6 @@
 # SourceShift/mini-ork
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/SourceShift/mini-ork) · [官网](https://miniork.dev) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/SourceShift/mini-ork) · [官网](https://miniork.dev) · 组织维护
 
 **给 AI agent 的任务操作系统：用执行证据核验每次修复**
 

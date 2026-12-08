@@ -1,6 +1,6 @@
 # arikusi/deepseek-mcp-server
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
 
 **面向 MCP 客户端的 DeepSeek 模型接入服务器**
 

@@ -1,6 +1,6 @@
 # bimwright/nwd-mcp
 
-⭐ 13 · C# · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/bimwright/nwd-mcp) · [官网](https://bimwright.dev) · 组织维护 · 中文 README
+⭐ 13 · C# · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bimwright/nwd-mcp) · [官网](https://bimwright.dev) · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 查询与脚本化操作 Navisworks 的网关**
 

@@ -1,6 +1,6 @@
 # klemensgc/modular-context-obsidian-plugin
 
-⭐ 103 · TypeScript · 推送 2026-10-15 · [GitHub](https://github.com/klemensgc/modular-context-obsidian-plugin) · 个人维护
+⭐ 104 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/klemensgc/modular-context-obsidian-plugin) · 个人维护
 
 **Obsidian 插件：把 vault 变成 LLM 知识库并暴露 25 个 Google Workspace MCP 工具**
 

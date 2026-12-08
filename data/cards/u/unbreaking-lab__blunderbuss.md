@@ -1,6 +1,6 @@
 # unbreaking-lab/blunderbuss
 
-⭐ 9 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
 
 **面向开发者的安全约束型 LLM 编码任务执行器**
 

@@ -1,6 +1,6 @@
 # Picovoice/falcon
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Picovoice/falcon) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Picovoice/falcon) · 组织维护
 
 **端侧说话人分离引擎：本地识别音频中不同说话人及其时段**
 

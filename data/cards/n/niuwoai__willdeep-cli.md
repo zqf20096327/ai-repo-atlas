@@ -1,6 +1,6 @@
 # niuwoai/willdeep-cli
 
-⭐ 252 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护 · 中文 README
+⭐ 252 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护 · 中文 README
 
 **自托管多智能体编码 Agent，面向私有化部署的 Rust CLI**
 

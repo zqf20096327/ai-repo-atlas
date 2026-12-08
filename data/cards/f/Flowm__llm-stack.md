@@ -1,6 +1,6 @@
 # Flowm/llm-stack
 
-⭐ 10 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/Flowm/llm-stack) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Flowm/llm-stack) · 个人维护
 
 **本地与托管 LLM 的一体化 Docker Compose 部署配置**
 

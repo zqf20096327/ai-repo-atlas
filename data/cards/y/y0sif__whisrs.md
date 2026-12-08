@@ -1,6 +1,6 @@
 # y0sif/whisrs
 
-⭐ 165 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
+⭐ 166 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
 
 **Linux 桌面语音工具：按键说话即输入，可云端或离线**
 

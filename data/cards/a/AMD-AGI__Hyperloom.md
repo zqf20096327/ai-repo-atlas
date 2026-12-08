@@ -1,6 +1,6 @@
 # AMD-AGI/Hyperloom
 
-⭐ 303 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
+⭐ 304 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
 
 **AMD GPU 上自动优化 LLM 推理负载的多智能体工具**
 

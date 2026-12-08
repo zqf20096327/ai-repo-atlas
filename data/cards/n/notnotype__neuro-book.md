@@ -1,6 +1,6 @@
 # notnotype/neuro-book
 
-⭐ 829 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/notnotype/neuro-book) · [官网](https://neurobook.net/) · 个人维护 · 中文 README
+⭐ 832 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/notnotype/neuro-book) · [官网](https://neurobook.net/) · 个人维护 · 中文 README
 
 **面向长篇小说作者的创意写作 IDE，Agent 协助审稿**
 

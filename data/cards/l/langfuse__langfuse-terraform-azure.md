@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-azure
 
-⭐ 38 · HCL · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
+⭐ 38 · HCL · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
 
 **在 Azure 上一键部署 Langfuse 自托管栈的 Terraform 模块**
 

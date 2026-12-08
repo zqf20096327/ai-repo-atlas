@@ -1,6 +1,6 @@
 # mukhlishga/gnn-powerflow
 
-⭐ 124 · Jupyter Notebook · 推送 2026-05-29 · [GitHub](https://github.com/mukhlishga/gnn-powerflow) · 个人维护
+⭐ 125 · Jupyter Notebook · 推送 2026-05-29 · [GitHub](https://github.com/mukhlishga/gnn-powerflow) · 个人维护
 
 **用图神经网络预测交流潮流计算的研究代码（硕士论文）**
 

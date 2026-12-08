@@ -1,10 +1,10 @@
 # shibing624/MedicalGPT
 
-⭐ 5,918 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/shibing624/MedicalGPT) · 个人维护 · 中文 README
+⭐ 5,919 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/shibing624/MedicalGPT) · 个人维护 · 中文 README
 
-**医疗大模型训练框架：复现 ChatGPT 四阶段训练全流程**
+**面向医疗场景的四阶段大模型训练框架（PT/SFT/RLHF/DPO）**
 
-以医疗领域为示例的 LLM 训练代码库，实现增量预训练(PT)、有监督微调(SFT)、奖励建模(RM)、PPO 强化学习、DPO、ORPO、GRPO 与独立 OPD(On-Policy Distillation) 全流程，各阶段提供 Python 训练脚本与 shell 一键脚本，支持 LoRA/QLoRA/全参训练。支持 Qwen、LLaMA、Baichuan、ChatGLM、Mistral、DeepSeek 等 20 余系列模型，支持 Agent 工具调用(Function Call)微调，并提供 Gradio 演示、RAG 问答 ChatPDF、LoRA 合并/量化等工具与 Colab 端到端教程。训练对显存有要求，QLoRA 4bit 7B 约需 6GB。
+MedicalGPT 是一个以医疗领域为例的大语言模型训练项目，按 ChatGPT 训练流程实现增量预训练、有监督微调、奖励建模、强化学习四阶段，并提供 DPO、ORPO、GRPO、OPD 等替代训练方法，附带 Gradio 推理界面、LoRA 合并工具和 Colab 教程。训练覆盖 LoRA/QLoRA/全参方式，README 给出各模型规模的显存估算表。项目发布多个基于 LLaMA、Baichuan 等基座微调的医疗模型权重。需要 GPU 或 --only_cpu 选项运行推理。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PT/SFT/RM/PPO/DPO/ORPO/GRPO/OPD 八种训练阶段完整实现，附 shell 一键脚本
-- Agent 工具调用微调，支持 default/qwen/glm4/llama3/mistral 五种 tool_format
-- 支持 Qwen3.5、LLaMA3、Mixtral MoE 等 20+ 系列模型，DeepSpeed ZeRO-3 MoE 训练
-- 提供 Gradio 演示、RAG 文件问答(chatpdf.py)、LoRA 合并与 Colab 端到端教程
+- 实现 PT、SFT、RLHF（RM+PPO）、DPO、ORPO、GRPO、OPD 全流程训练脚本
+- 支持 LoRA/QLoRA/全参训练，附显存需求估算表
+- 提供 Gradio 推理 Demo 与 FastAPI 服务、RAG 问答示例
+- 发布多个 SFT 微调后的中文医疗模型权重（LoRA 与合并版）
 
 ## 适用场景
 
-- 我需要在医疗领域数据上做增量预训练和指令微调，训练自己的领域大模型
-- 我想用 DPO/ORPO/GRPO 对已有模型做偏好对齐训练
-- 我想微调一个支持工具调用(Function Call)的 Agent 模型
-- 我想用 Colab 快速跑通 PT+SFT+RLHF 全流程
+- 训练医疗领域的对话大模型
+- 在领域语料上做增量预训练与指令微调
+- 用 RLHF/DPO 流程对齐模型偏好
+- 基于知识库文件做 RAG 医学问答
 
 ## 场景标签
 
-`微调` `模型训练` `强化学习` · 领域:训练与推理
+`RAG` `微调` `模型训练` `强化学习` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L18: **MedicalGPT** training medical GPT model with ChatGPT training pipeline, implemantation of Pretraining,
-> L19: Supervised Finetuning, RLHF(Reward Modeling and Reinforcement Learning), DPO(Direct Preference Optimization)
-> L148: |`training/`|核心训练代码，覆盖PT→SFT→RM→PPO/DPO/ORPO/GRPO全流程|训练模型|
+> L22: **MedicalGPT** 训练医疗大模型，实现了包括增量预训练、有监督微调、RLHF(奖励建模、强化学习训练)、DPO(直接偏好优化)
+> L72: 基于ChatGPT Training Pipeline，本项目实现了领域模型--医疗行业语言大模型的训练：
+> L164: |`training/`|核心训练代码，覆盖PT→SFT→RM→PPO/DPO/ORPO/GRPO全流程|训练模型|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `4f6b52217e0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `76f6f4d60eee` · [字段定义](../../DATASET.md)*

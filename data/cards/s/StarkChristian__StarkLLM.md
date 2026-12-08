@@ -1,6 +1,6 @@
 # StarkChristian/StarkLLM
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
 
 **Windows 本地文档问答助手，模型经 Ollama 在本机运行**
 

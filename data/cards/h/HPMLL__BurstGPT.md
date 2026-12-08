@@ -1,6 +1,6 @@
 # HPMLL/BurstGPT
 
-⭐ 304 · Python · CC-BY-4.0 · 推送 2026-06-30 · [GitHub](https://github.com/HPMLL/BurstGPT) · 组织维护
+⭐ 305 · Python · CC-BY-4.0 · 推送 2026-06-30 · [GitHub](https://github.com/HPMLL/BurstGPT) · 组织维护
 
 **真实 ChatGPT/GPT-4 请求负载追踪数据集，用于 LLM serving 研究**
 

@@ -1,6 +1,6 @@
 # Francis1998/multi-bot-agentic
 
-⭐ 11 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Francis1998/multi-bot-agentic) · [官网](https://github.com/Francis1998/multi-bot-agentic#readme) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Francis1998/multi-bot-agentic) · [官网](https://github.com/Francis1998/multi-bot-agentic#readme) · 个人维护
 
 **给开发者的确定性可审计多 bot agent 编排器**
 

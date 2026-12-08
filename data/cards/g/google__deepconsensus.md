@@ -1,6 +1,6 @@
 # google/deepconsensus
 
-⭐ 265 · Python · BSD-3-Clause · 推送 2026-04-07 · [GitHub](https://github.com/google/deepconsensus) · 组织维护
+⭐ 266 · Python · BSD-3-Clause · 推送 2026-04-07 · [GitHub](https://github.com/google/deepconsensus) · 组织维护
 
 **用 gap-aware transformer 纠正 PacBio CCS 测序错误的工具**
 

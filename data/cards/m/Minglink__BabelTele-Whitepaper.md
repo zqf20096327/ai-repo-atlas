@@ -1,6 +1,6 @@
 # Minglink/BabelTele-Whitepaper
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Minglink/BabelTele-Whitepaper) · [官网](https://minglink.github.io/BabelTele-Whitepaper/) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Minglink/BabelTele-Whitepaper) · [官网](https://minglink.github.io/BabelTele-Whitepaper/) · 个人维护 · 中文 README
 
 **面向 LLM 间通信与记忆的高密度语义编码规范白皮书**
 

@@ -1,6 +1,6 @@
 # NirDiamant/GenAI_Agents
 
-⭐ 25,224 · Jupyter Notebook · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NirDiamant/GenAI_Agents) · [官网](https://diamant-ai.com) · 个人维护
+⭐ 25,233 · Jupyter Notebook · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NirDiamant/GenAI_Agents) · [官网](https://diamant-ai.com) · 个人维护
 
 **GenAI agent 技术教程与实现集合：从对话机器人到多智能体系统**
 

@@ -1,6 +1,6 @@
 # qdrant/n8n-nodes-qdrant
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
 **n8n 官方 Qdrant 节点：在工作流中操作向量数据库**
 

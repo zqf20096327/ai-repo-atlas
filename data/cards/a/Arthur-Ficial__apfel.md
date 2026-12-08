@@ -1,6 +1,6 @@
 # Arthur-Ficial/apfel
 
-⭐ 6,640 · Swift · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Arthur-Ficial/apfel) · [官网](https://apfel.franzai.com) · 个人维护
+⭐ 6,643 · Swift · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Arthur-Ficial/apfel) · [官网](https://apfel.franzai.com) · 个人维护
 
 **把 Mac 内置 Apple 模型暴露为 CLI 与 OpenAI 兼容本地服务器**
 

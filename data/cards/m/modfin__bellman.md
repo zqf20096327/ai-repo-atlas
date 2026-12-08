@@ -1,6 +1,6 @@
 # modfin/bellman
 
-⭐ 71 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/modfin/bellman) · 组织维护
+⭐ 71 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/modfin/bellman) · 组织维护
 
 **统一接口调用多家 LLM 的 Go 库与代理服务**
 

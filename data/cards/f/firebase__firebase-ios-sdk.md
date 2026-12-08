@@ -1,6 +1,6 @@
 # firebase/firebase-ios-sdk
 
-⭐ 7,013 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/firebase/firebase-ios-sdk) · [官网](https://firebase.google.com) · 组织维护
+⭐ 7,014 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/firebase/firebase-ios-sdk) · [官网](https://firebase.google.com) · 组织维护
 
 **面向 Apple 平台开发者的 Firebase 官方 SDK 源码库**
 

@@ -1,6 +1,6 @@
 # SharadhNaidu/synapse-sr
 
-⭐ 15 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/SharadhNaidu/synapse-sr) · [官网](https://sharadhnaidu.github.io/synapse-sr/) · 个人维护
+⭐ 15 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/SharadhNaidu/synapse-sr) · [官网](https://sharadhnaidu.github.io/synapse-sr/) · 个人维护
 
 **Sentinel-2 卫星影像 10m→2m 超分辨率工具，附像素级信任图**
 

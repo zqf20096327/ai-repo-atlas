@@ -1,6 +1,6 @@
 # skops-dev/skops
 
-⭐ 532 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/skops-dev/skops) · [官网](https://skops.readthedocs.io/en/stable/) · 组织维护
+⭐ 532 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/skops-dev/skops) · [官网](https://skops.readthedocs.io/en/stable/) · 组织维护
 
 **帮助共享与部署 scikit-learn 模型的 Python 库**
 

@@ -1,6 +1,6 @@
 # justinchuby/model-explorer-onnx
 
-⭐ 73 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/justinchuby/model-explorer-onnx) · [官网](http://onnxvis.justinchuby.com/) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/justinchuby/model-explorer-onnx) · [官网](http://onnxvis.justinchuby.com/) · 个人维护
 
 **为 ONNX 模型提供 model-explorer 可视化的适配器**
 

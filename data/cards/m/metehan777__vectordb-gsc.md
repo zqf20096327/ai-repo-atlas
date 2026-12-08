@@ -1,6 +1,6 @@
 # metehan777/vectordb-gsc
 
-⭐ 20 · Python · 推送 2026-03-18 · [GitHub](https://github.com/metehan777/vectordb-gsc) · [官网](https://metehan.ai/blog/i-turned-16-months-of-google-search-console-data-into-a-vector-database-heres-what-i-learned/) · 个人维护
+⭐ 21 · Python · 推送 2026-03-18 · [GitHub](https://github.com/metehan777/vectordb-gsc) · [官网](https://metehan.ai/blog/i-turned-16-months-of-google-search-console-data-into-a-vector-database-heres-what-i-learned/) · 个人维护
 
 **把 Google Search Console 数据转为本地向量库并用 AI 做 SEO 分析的 CLI 工具**
 

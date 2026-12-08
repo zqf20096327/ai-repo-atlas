@@ -1,6 +1,6 @@
 # nomily-ai/nomily-app
 
-⭐ 1,015 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护
+⭐ 1,016 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护
 
 **BYOK 录音伴侣应用：转录、说话人分离、AI 摘要**
 

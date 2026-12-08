@@ -1,6 +1,6 @@
 # stared/livelossplot
 
-⭐ 1,321 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/stared/livelossplot) · 个人维护
+⭐ 1,321 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stared/livelossplot) · 个人维护
 
 **Jupyter Notebook 中实时绘制深度学习训练损失曲线的 Python 包**
 

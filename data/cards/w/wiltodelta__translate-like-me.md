@@ -1,6 +1,6 @@
 # wiltodelta/translate-like-me
 
-⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护
+⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护
 
 **macOS 菜单栏应用：快捷键原位翻译/改写文本并本地听写**
 

@@ -1,6 +1,6 @@
 # ThetaCursed/Illustrious-NoobAI-Style-Explorer
 
-⭐ 97 · JavaScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/ThetaCursed/Illustrious-NoobAI-Style-Explorer) · [官网](https://xlstyles.thetacursed.com/) · 个人维护
+⭐ 98 · JavaScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/ThetaCursed/Illustrious-NoobAI-Style-Explorer) · [官网](https://xlstyles.thetacursed.com/) · 个人维护
 
 **面向 Illustrious XL/NoobAI-XL 用户的 16,000+ 画师风格视觉参考库**
 

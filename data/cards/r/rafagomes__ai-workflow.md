@@ -1,6 +1,6 @@
 # rafagomes/ai-workflow
 
-⭐ 10 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rafagomes/ai-workflow) · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rafagomes/ai-workflow) · 个人维护
 
 **给 Claude Code 用的规范驱动开发工作流插件：agent 按规范实现并由独立 agent 审查 PR**
 

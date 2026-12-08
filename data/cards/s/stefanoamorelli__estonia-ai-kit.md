@@ -1,6 +1,6 @@
 # stefanoamorelli/estonia-ai-kit
 
-⭐ 82 · TypeScript · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/stefanoamorelli/estonia-ai-kit) · [官网](https://github.com/stefanoamorelli/estonia-ai-kit) · 个人维护
+⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/stefanoamorelli/estonia-ai-kit) · [官网](https://github.com/stefanoamorelli/estonia-ai-kit) · 个人维护
 
 **连接 AI 应用与爱沙尼亚政务/银行服务的 MCP 与 CLI 工具集**
 

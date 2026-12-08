@@ -1,6 +1,6 @@
 # dushaobindoudou/ovo
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/dushaobindoudou/ovo) · [官网](https://github.com/dushaobindoudou/ovo#readme) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/dushaobindoudou/ovo) · [官网](https://github.com/dushaobindoudou/ovo#readme) · 个人维护 · 中文 README
 
 **macOS 主动式 AI 桌面助手：观察屏幕并主动建议与执行操作**
 

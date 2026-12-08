@@ -1,6 +1,6 @@
 # spirosmaggioros/AlgoPlus
 
-⭐ 185 · C++ · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/spirosmaggioros/AlgoPlus) · [官网](https://spirosmaggioros.github.io/AlgoPlus) · 个人维护
+⭐ 184 · C++ · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/spirosmaggioros/AlgoPlus) · [官网](https://spirosmaggioros.github.io/AlgoPlus) · 个人维护
 
 **C++17 数据结构与算法实现库，含机器学习与图像处理模块**
 

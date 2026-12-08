@@ -1,6 +1,6 @@
 # lukabudik/alza-mcp-community
 
-⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/lukabudik/alza-mcp-community) · [官网](https://github.com/lukabudik/alza-mcp) · 个人维护 · 中文 README
+⭐ 106 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/lukabudik/alza-mcp-community) · [官网](https://github.com/lukabudik/alza-mcp) · 个人维护 · 中文 README
 
 **给 AI agent 提供 Alza.cz 电商接口的社区 MCP 服务器**
 

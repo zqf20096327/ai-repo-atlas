@@ -1,6 +1,6 @@
 # tommasocerruti/detllm
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tommasocerruti/detllm) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tommasocerruti/detllm) · 个人维护
 
 **LLM 推理确定性检验工具：测方差、定位差异原因**
 

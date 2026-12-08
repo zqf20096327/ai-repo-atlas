@@ -1,6 +1,6 @@
 # actian-devs/awesome-selfhosted-ai
 
-⭐ 7 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/actian-devs/awesome-selfhosted-ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 AI 工具策展清单：模型、推理、向量库、Agent 等分类收录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ankimcp/anki-mcp-server
 
-⭐ 598 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ankimcp/anki-mcp-server) · [官网](https://ankimcp.ai) · 个人维护
+⭐ 601 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ankimcp/anki-mcp-server) · [官网](https://ankimcp.ai) · 个人维护
 
 **让 AI 助手通过 MCP 协议操作 Anki 记忆卡片的中间层服务**
 

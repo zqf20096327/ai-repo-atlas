@@ -1,6 +1,6 @@
 # rsharp-lang/R-sharp
 
-⭐ 36 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/rsharp-lang/R-sharp) · [官网](https://rsharp.net/) · 个人维护
+⭐ 36 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rsharp-lang/R-sharp) · [官网](https://rsharp.net/) · 个人维护
 
 **基于 .NET 的类 R 向量化语言，用于生物信息数据分析**
 

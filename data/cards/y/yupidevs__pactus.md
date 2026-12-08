@@ -1,6 +1,6 @@
 # yupidevs/pactus
 
-⭐ 45 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yupidevs/pactus) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yupidevs/pactus) · 组织维护
 
 **轨迹分类算法评估框架：多数据集上测试分类方法**
 

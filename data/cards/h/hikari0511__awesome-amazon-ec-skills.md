@@ -1,6 +1,6 @@
 # hikari0511/awesome-amazon-ec-skills
 
-⭐ 280 · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/hikari0511/awesome-amazon-ec-skills) · 个人维护 · 中文 README
+⭐ 283 · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/hikari0511/awesome-amazon-ec-skills) · 个人维护 · 中文 README
 
 **亚马逊跨境卖家可用的 Claude AI Agent Skills 精选清单**
 

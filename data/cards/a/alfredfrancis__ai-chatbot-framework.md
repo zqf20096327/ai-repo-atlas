@@ -1,16 +1,16 @@
 # alfredfrancis/ai-chatbot-framework
 
-⭐ 2,190 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
+⭐ 2,189 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
 
-**自托管团队 AI agent：每人一个私有助手与沙盒电脑**
+**自托管的团队 AI 助手平台：每人一个带沙盒与文件的 agent**
 
-自托管的 AI agent 平台，v2 版本由意图/实体 NLU 聊天机器人构建器重构为 agent 形态。每个用户获得独立 Docker 沙盒（含持久 workspace、资源限制、gVisor 隔离），agent 提供读写编辑与 bash 四个工具、子 agent 并行、context.md/memory.md 文件式记忆、Agent Skills 技能格式、MCP 应用连接（Linear/Notion/Jira 等）、定时任务与个人 app 生成。架构为无状态进程 + Caddy + PostgreSQL + Redis，支持水平扩展、Kubernetes Helm 部署、成员角色管理与月度预算限制。
+自托管的 AI agent 应用：每个用户获得一个带持久 workspace 的 Docker 沙盒，agent 通过 read/write/edit/bash 四个工具读写文件、运行代码、连接应用（MCP/OAuth）、执行定时任务，并维护 context.md 与 memory.md 文件记忆。支持 Claude/OpenAI/Ollama/vLLM 等 LangChain 聊天提供方，用户可自带 key。面向非开发者团队成员，管理员可管理成员角色与月度预算。需自行部署服务器，部署前需按文档配置 gVisor、网络命名空间与防火墙等宿主机安全项。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每用户独立 Docker 沙盒，gVisor 隔离 + 出口防火墙
-- 四个工具（read/write/edit/bash）的 agent 循环，支持 steering 与并行子 agent
-- context.md/memory.md 文件记忆与 11 个内置 Agent Skills
-- Agent Client Protocol over WebSocket 开放协议，编辑器与自有应用可接入
+- 每用户一个 Docker 沙盒（持久 /workspace、资源限制、gVisor 隔离）
+- 支持多模型后端：Claude/OpenAI/Ollama/vLLM/LiteLLM 等，用户自带 key
+- MCP 应用连接：本地服务器跑在沙盒内，远程走 OAuth，一键接入 Linear/Notion 等
+- 子 agent 并行拆分任务，chat 走 Agent Client Protocol 可被编辑器接入
 
 ## 适用场景
 
-- 团队自托管一个每人可用的 AI 助手，数据留在自己服务器
-- 让 agent 连接 Linear/Notion/Jira 等应用执行日常任务
-- 设置定时任务（如工作日每天 08:00 运行提示词）
-- 按月预算控制每人的模型使用费用
+- 团队自托管，每人一个处理文件与定时任务的私人助手
+- 让 agent 读写个人文件并运行代码完成日常工作
+- 接入 Notion/Linear 等应用由 agent 代为操作
+- 用个人预算额度管理成员的模型用量
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  A self-hosted AI agent for everyone on your team.
-> L32: - **Any model.** Claude by default; OpenAI, Kado (Managed Free), Ollama,
-> L68: - **Built to scale.** Stateless app processes behind Caddy, with PostgreSQL and Redis. Add or remove
+> L25: Most agent tools are built for developers. This one is built for people who just want work done: they type
+> L27: things. You run it on your own server, with the model of your choice, and every user's work stays in
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4ddcbf4aeb5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `f4cf8a8c4a40` · [字段定义](../../DATASET.md)*

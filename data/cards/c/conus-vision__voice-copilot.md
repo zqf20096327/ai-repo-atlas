@@ -1,6 +1,6 @@
 # conus-vision/voice-copilot
 
-⭐ 11 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
 
 **给 CLI 编程 agent 配的第二位监督者：拦截危险命令并以语音汇报**
 

@@ -1,6 +1,6 @@
 # pixec/burrow
 
-⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/pixec/burrow) · 组织维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pixec/burrow) · 组织维护
 
 **在自有硬件上运行不可信代码的 MicroVM 沙箱**
 

@@ -1,6 +1,6 @@
 # openml/openml-python
 
-⭐ 381 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/openml/openml-python) · [官网](http://openml.github.io/openml-python/latest/) · 组织维护
+⭐ 381 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/openml/openml-python) · [官网](http://openml.github.io/openml-python/latest/) · 组织维护
 
 **OpenML 平台的 Python API：下载/上传数据集与实验结果**
 

@@ -1,6 +1,6 @@
 # leo123-tto/case-board
 
-⭐ 62 · Rust · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/leo123-tto/case-board) · [官网](https://lawtools.top/?utm_source=github&utm_medium=repo&utm_campaign=caseboard) · 个人维护 · 中文 README
+⭐ 62 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/leo123-tto/case-board) · [官网](https://lawtools.top/?utm_source=github&utm_medium=repo&utm_campaign=caseboard) · 个人维护 · 中文 README
 
 **律师个人案件可视化看板：LLM 抽取案件信息并生成分析报告**
 

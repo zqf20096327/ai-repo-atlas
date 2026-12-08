@@ -1,6 +1,6 @@
 # joutvhu/mapigate
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
 
 **面向 AI 编程助手的本地模型网关与 Token 优化器**
 

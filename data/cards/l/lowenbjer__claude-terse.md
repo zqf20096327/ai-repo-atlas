@@ -1,6 +1,6 @@
 # lowenbjer/claude-terse
 
-⭐ 59 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lowenbjer/claude-terse) · [官网](https://github.com/lowenbjer/claude-terse#readme) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lowenbjer/claude-terse) · [官网](https://github.com/lowenbjer/claude-terse#readme) · 个人维护
 
 **Claude Code 插件：让回复去掉冗长文风、直接给答案**
 

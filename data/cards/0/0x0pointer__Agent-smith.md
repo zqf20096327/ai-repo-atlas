@@ -1,6 +1,6 @@
 # 0x0pointer/Agent-smith
 
-⭐ 161 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
+⭐ 161 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
 
 **给授权渗透测试者的 AI hacking agent：自动执行侦察到报告的渗透流程**
 

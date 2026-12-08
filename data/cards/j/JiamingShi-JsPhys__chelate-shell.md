@@ -1,6 +1,6 @@
 # JiamingShi-JsPhys/chelate-shell
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JiamingShi-JsPhys/chelate-shell) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JiamingShi-JsPhys/chelate-shell) · 个人维护 · 中文 README
 
 **把 25 个本地 agent 技能编排为确定性流水线的研究/工程插件**
 

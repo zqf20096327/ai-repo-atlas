@@ -1,6 +1,6 @@
 # EIGHTfs/DeepSeekHarness-NAS
 
-⭐ 28 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
+⭐ 30 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的群晖 DSM / 飞牛 fnOS NAS 原生安装包**
 

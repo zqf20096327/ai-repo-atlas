@@ -1,6 +1,6 @@
 # Hejunlong27/AIAuditOx
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · [官网](https://aiauditox.l.cd/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · [官网](https://aiauditox.l.cd/) · 个人维护 · 中文 README
 
 **面向审计项目组的本地 AI 审计工作台与技能包**
 

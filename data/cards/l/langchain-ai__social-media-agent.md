@@ -1,6 +1,6 @@
 # langchain-ai/social-media-agent
 
-⭐ 3,081 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/social-media-agent) · 组织维护
+⭐ 3,082 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/social-media-agent) · 组织维护
 
 **生成并发布 Twitter/LinkedIn 帖子的 HITL 社媒 agent**
 

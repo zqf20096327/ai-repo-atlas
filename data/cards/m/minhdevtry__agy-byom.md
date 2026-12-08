@@ -1,6 +1,6 @@
 # minhdevtry/agy-byom
 
-⭐ 141 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
+⭐ 145 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
 
 **为 Google Antigravity 接入自定义 OpenAI/Anthropic 兼容模型的本地网关**
 

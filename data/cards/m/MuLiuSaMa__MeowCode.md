@@ -1,6 +1,6 @@
 # MuLiuSaMa/MeowCode
 
-⭐ 60 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MuLiuSaMa/MeowCode) · [官网](https://meowcode.cn) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MuLiuSaMa/MeowCode) · [官网](https://meowcode.cn) · 个人维护 · 中文 README
 
 **架构可自由编辑的本地编程 Agent 桌面应用**
 

@@ -1,6 +1,6 @@
 # tuanductran/hr-skills
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tuanductran/hr-skills) · [官网](https://hr-skills-web.vercel.app) · 个人维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tuanductran/hr-skills) · [官网](https://hr-skills-web.vercel.app) · 个人维护
 
 **面向 HR 团队的 Claude Agent Skills 领域知识库**
 

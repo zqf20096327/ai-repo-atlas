@@ -1,6 +1,6 @@
 # lightpanda-io/zenai
 
-⭐ 14 · Zig · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lightpanda-io/zenai) · 组织维护
+⭐ 14 · Zig · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lightpanda-io/zenai) · 组织维护
 
 **Zig 编写的多 AI API 客户端库：统一接口访问 LLM/搜索/判断模型**
 

@@ -1,6 +1,6 @@
 # leba01/stealthfetch
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/leba01/stealthfetch) · [官网](https://pypi.org/project/stealthfetch/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/leba01/stealthfetch) · [官网](https://pypi.org/project/stealthfetch/) · 个人维护
 
 **给 LLM/Agent 用的网页抓取库：URL 进，干净 markdown 出**
 

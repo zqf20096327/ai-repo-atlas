@@ -1,6 +1,6 @@
 # nkapila6/mcpsurfr
 
-⭐ 151 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nkapila6/mcpsurfr) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nkapila6/mcpsurfr) · 个人维护
 
 **无 API key 的本地网页搜索 MCP 服务器，结果在本机重排**
 

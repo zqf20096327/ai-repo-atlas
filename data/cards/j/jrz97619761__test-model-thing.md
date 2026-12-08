@@ -1,6 +1,6 @@
 # jrz97619761/test-model-thing
 
-⭐ 430 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jrz97619761/test-model-thing) · 个人维护
+⭐ 431 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jrz97619761/test-model-thing) · 个人维护
 
 **基于 MLX 的语言模型架构实验与训练 CLI 框架**
 

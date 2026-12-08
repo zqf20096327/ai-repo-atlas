@@ -1,6 +1,6 @@
 # vanloctech/youwee
 
-⭐ 1,693 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanloctech/youwee) · 组织维护 · 中文 README
+⭐ 1,697 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vanloctech/youwee) · 组织维护 · 中文 README
 
 **跨平台视频下载器 GUI：下载 1800+ 站点视频并提供 AI 摘要**
 

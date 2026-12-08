@@ -1,6 +1,6 @@
 # xg-gh-25/SwarmAI
 
-⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xg-gh-25/SwarmAI) · [官网](https://github.com/xg-gh-25) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xg-gh-25/SwarmAI) · [官网](https://github.com/xg-gh-25) · 个人维护 · 中文 README
 
 **自主运行并自我进化的 Agent 操作系统：领域知识驱动并行任务**
 

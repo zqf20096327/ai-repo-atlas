@@ -1,6 +1,6 @@
 # projectdiscovery/openrisk
 
-⭐ 180 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/projectdiscovery/openrisk) · 组织维护
+⭐ 180 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/projectdiscovery/openrisk) · 组织维护
 
 **读取 Nuclei 扫描结果并用 OpenAI 模型生成主机风险评分**
 

@@ -1,6 +1,6 @@
 # legostin/piomio
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
 
 **自托管的多智能体团队，代你处理邮件与日常事务**
 

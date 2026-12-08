@@ -1,6 +1,6 @@
 # La5u/Parsimony
 
-⭐ 14 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/La5u/Parsimony) · [官网](parsimony.lasu.dev) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/La5u/Parsimony) · [官网](parsimony.lasu.dev) · 个人维护
 
 **度量 AI 编码 agent 在公开基准补丁中增删代码量的分析工具**
 

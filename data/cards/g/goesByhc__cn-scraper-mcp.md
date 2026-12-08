@@ -1,6 +1,6 @@
 # goesByhc/cn-scraper-mcp
 
-⭐ 89 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/goesByhc/cn-scraper-mcp) · [官网](https://github.com/goesByhc/cn-scraper-mcp) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/goesByhc/cn-scraper-mcp) · [官网](https://github.com/goesByhc/cn-scraper-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 搜索中文互联网的 MCP 服务器（淘宝/知乎/B站等10平台）**
 

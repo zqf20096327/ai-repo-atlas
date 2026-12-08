@@ -1,6 +1,6 @@
 # Markgatcha/memos
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Markgatcha/memos) · [官网](https://context-core.dev/memos/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Markgatcha/memos) · [官网](https://context-core.dev/memos/) · 个人维护
 
 **为 AI agent 提供本地 SQLite 持久记忆层的工具**
 

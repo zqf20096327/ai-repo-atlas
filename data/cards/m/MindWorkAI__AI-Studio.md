@@ -1,6 +1,6 @@
 # MindWorkAI/AI-Studio
 
-⭐ 595 · C# · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/MindWorkAI/AI-Studio) · [官网](https://MindWorkAI.org/) · 组织维护
+⭐ 596 · C# · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/MindWorkAI/AI-Studio) · [官网](https://MindWorkAI.org/) · 组织维护
 
 **给个人与企业的跨平台桌面 LLM 客户端，统一接入多家云端与本地模型**
 

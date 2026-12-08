@@ -1,6 +1,6 @@
 # shuvarie/shuvarie
 
-⭐ 11 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shuvarie/shuvarie) · [官网](https://shuvarie.org) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shuvarie/shuvarie) · [官网](https://shuvarie.org) · 个人维护
 
 **终端里的 AI 编程 Agent：Rust TUI，读写文件与运行命令需用户许可**
 

@@ -1,6 +1,6 @@
 # Dhunu/gitOS
 
-⭐ 24 · Swift · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Dhunu/gitOS) · [官网](https://gitos.angelsaikia.com) · 个人维护
+⭐ 23 · Swift · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Dhunu/gitOS) · [官网](https://gitos.angelsaikia.com) · 个人维护
 
 **原生 macOS Git 客户端：按文件夹/仓库自动切换 GitHub 多账号**
 

@@ -1,6 +1,6 @@
 # neon-solutions/copybook
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/neon-solutions/copybook) · [官网](https://copybook.dev) · 组织维护
+⭐ 73 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/neon-solutions/copybook) · [官网](https://copybook.dev) · 组织维护
 
 **供开发团队定义、测试与追踪用户复制的代码片段和 agent 提示词**
 

@@ -1,6 +1,6 @@
 # mhajder/ai-response-generator
 
-⭐ 13 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mhajder/ai-response-generator) · 个人维护
+⭐ 13 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mhajder/ai-response-generator) · 个人维护
 
 **osTicket 客服工单系统的 AI 回复生成插件**
 

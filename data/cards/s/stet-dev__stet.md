@@ -1,6 +1,6 @@
 # stet-dev/stet
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stet-dev/stet) · [官网](https://getstet.dev) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stet-dev/stet) · [官网](https://getstet.dev) · 组织维护
 
 **给 AI 编码代理设护栏的 CLI+MCP 服务器，防止破坏既有功能**
 

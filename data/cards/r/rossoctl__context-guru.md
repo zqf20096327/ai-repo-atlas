@@ -1,6 +1,6 @@
 # rossoctl/context-guru
 
-⭐ 78 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rossoctl/context-guru) · [官网](https://rossoctl.github.io/context-guru/) · 个人维护
+⭐ 79 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rossoctl/context-guru) · [官网](https://rossoctl.github.io/context-guru/) · 个人维护
 
 **为 AI 编码代理做上下文与缓存优化以降低 token 成本**
 

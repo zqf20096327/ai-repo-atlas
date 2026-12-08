@@ -1,6 +1,6 @@
 # DCS-Premium-Freight-SRL/claude-for-freight
 
-⭐ 14 · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/DCS-Premium-Freight-SRL/claude-for-freight) · 组织维护
+⭐ 15 · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/DCS-Premium-Freight-SRL/claude-for-freight) · 组织维护
 
 **货运代理工作流的 Claude 插件套件：覆盖空海铁陆运输业务**
 

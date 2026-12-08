@@ -1,6 +1,6 @@
 # bpwhelan/GameSentenceMiner
 
-⭐ 941 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bpwhelan/GameSentenceMiner) · [官网](https://docs.gamesentenceminer.com) · 个人维护 · 中文 README
+⭐ 943 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/bpwhelan/GameSentenceMiner) · [官网](https://docs.gamesentenceminer.com) · 个人维护 · 中文 README
 
 **游戏沉浸式语言学习工具：自动截图录音 OCR 生成 Anki 卡片**
 

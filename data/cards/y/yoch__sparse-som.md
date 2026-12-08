@@ -1,6 +1,6 @@
 # yoch/sparse-som
 
-⭐ 20 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/yoch/sparse-som) · [官网](https://sparse-som.readthedocs.io/) · 个人维护
+⭐ 20 · C++ · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yoch/sparse-som) · [官网](https://sparse-som.readthedocs.io/) · 个人维护
 
 **面向稀疏高维数据的自组织映射（SOM）C++/Python 实现**
 

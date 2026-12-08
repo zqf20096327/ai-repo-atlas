@@ -1,6 +1,6 @@
 # ballerina-platform/module-ballerina-ai
 
-⭐ 24 · Ballerina · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ballerina-platform/module-ballerina-ai) · 组织维护
+⭐ 24 · Ballerina · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ballerina-platform/module-ballerina-ai) · 组织维护
 
 **Ballerina 语言的 AI agent 构建库**
 

@@ -1,6 +1,6 @@
 # sky-valley/pi
 
-⭐ 96 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sky-valley/pi) · 组织维护
+⭐ 96 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sky-valley/pi) · 组织维护
 
 **pi 的纯 Go 移植：多提供商 LLM API 与编码 agent，无 Node.js**
 

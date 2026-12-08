@@ -1,6 +1,6 @@
 # applypack/applypack
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/applypack/applypack) · [官网](https://applypack.dev) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/applypack/applypack) · [官网](https://applypack.dev) · 个人维护
 
 **自托管的求职搜索 AI 控制台：找职位、验真、改简历到跟踪申请**
 

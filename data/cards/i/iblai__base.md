@@ -1,6 +1,6 @@
 # iblai/base
 
-⭐ 218 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
+⭐ 218 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
 
 **ibl.ai 平台的 vibe coding 工具包：快速搭建带 AI 的应用**
 

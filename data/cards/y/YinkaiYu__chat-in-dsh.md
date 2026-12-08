@@ -1,6 +1,6 @@
 # YinkaiYu/chat-in-dsh
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/YinkaiYu/chat-in-dsh) · 个人维护 · 中文 README
+⭐ 53 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/YinkaiYu/chat-in-dsh) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 内运行原版 DeepSeek 网页聊天的插件**
 

@@ -1,6 +1,6 @@
 # ananmouaz/flutter_ai
 
-⭐ 15 · Dart · BSD-3-Clause · 推送 2026-10-03 · [GitHub](https://github.com/ananmouaz/flutter_ai) · [官网](https://pub.dev/packages/flutter_ai_elements) · 个人维护
+⭐ 16 · Dart · BSD-3-Clause · 推送 2026-10-03 · [GitHub](https://github.com/ananmouaz/flutter_ai) · [官网](https://pub.dev/packages/flutter_ai_elements) · 个人维护
 
 **Flutter AI 聊天工具包：流式对话、工具调用、生成式 UI 与语音**
 

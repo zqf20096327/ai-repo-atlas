@@ -1,6 +1,6 @@
 # serac-labs/serac
 
-⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/serac-labs/serac) · [官网](https://serac.build) · 组织维护
+⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/serac-labs/serac) · [官网](https://serac.build) · 组织维护
 
 **给 MCP 客户端接入 ServiceNow 的服务器与技能指南集**
 

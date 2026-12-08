@@ -1,6 +1,6 @@
 # Electron-libre/cardinal
 
-⭐ 5 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Electron-libre/cardinal) · [官网](https://github.com/Electron-libre/cardinal/blob/main/docs/tutorial.md) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Electron-libre/cardinal) · [官网](https://github.com/Electron-libre/cardinal/blob/main/docs/tutorial.md) · 个人维护
 
 **为多项目同步 Claude Code agent 技能、钩子与门禁的脚手架工具**
 

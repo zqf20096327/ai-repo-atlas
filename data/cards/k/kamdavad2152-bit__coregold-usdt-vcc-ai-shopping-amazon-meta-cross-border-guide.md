@@ -1,6 +1,6 @@
 # kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide
 
-⭐ 82 · 推送 2026-11-28 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 93 · 推送 2026-11-28 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境卖家与买家的 CoreGold 虚拟卡开卡使用教程**
 

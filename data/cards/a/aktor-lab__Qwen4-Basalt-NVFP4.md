@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
 
 **为 Basalt 引擎提供 Qwen4-35B-A3B NVFP4 量化推理的验证配方与配置**
 

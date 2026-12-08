@@ -1,6 +1,6 @@
 # jmxt3/gitscape.ai
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/jmxt3/gitscape.ai) · [官网](https://gitscape.ai) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/jmxt3/gitscape.ai) · [官网](https://gitscape.ai) · 个人维护
 
 **为 AI agent 编译代码库为技能并做安全扫描的工具**
 

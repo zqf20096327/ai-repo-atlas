@@ -1,6 +1,6 @@
 # SnowWarri0r/licai
 
-⭐ 68 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SnowWarri0r/licai) · 个人维护 · 中文 README
+⭐ 68 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SnowWarri0r/licai) · 个人维护 · 中文 README
 
 **本地运行的个人资产看板：统一管理 A股/港美股/基金理财并附市场问答 agent**
 

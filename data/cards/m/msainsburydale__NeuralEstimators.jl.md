@@ -1,6 +1,6 @@
 # msainsburydale/NeuralEstimators.jl
 
-⭐ 64 · Julia · MIT · 推送 2026-11-29 · [GitHub](https://github.com/msainsburydale/NeuralEstimators.jl) · 个人维护
+⭐ 64 · Julia · MIT · 推送 2026-12-07 · [GitHub](https://github.com/msainsburydale/NeuralEstimators.jl) · 个人维护
 
 **面向似然不可解场景的 Julia 神经网络仿真推断包**
 

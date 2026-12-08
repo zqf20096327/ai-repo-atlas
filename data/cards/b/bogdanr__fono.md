@@ -1,6 +1,6 @@
 # bogdanr/fono
 
-⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bogdanr/fono) · [官网](https://fono.page) · 个人维护
+⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/bogdanr/fono) · [官网](https://fono.page) · 个人维护
 
 **Linux 下的本地优先按键语音输入与语音助手**
 

@@ -1,6 +1,6 @@
 # yanstd888/9routerx-vscode
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanstd888/9routerx-vscode) · [官网](https://github.com/yanstd888/9routerx) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanstd888/9routerx-vscode) · [官网](https://github.com/yanstd888/9routerx) · 个人维护
 
 **面向开发者的 VS Code 扩展：将本地 9RouterX 网关模型接入编辑器**
 

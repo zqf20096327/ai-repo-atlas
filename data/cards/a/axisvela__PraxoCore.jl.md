@@ -1,6 +1,6 @@
 # axisvela/PraxoCore.jl
 
-⭐ 3 · Julia · MIT · 推送 2026-12-04 · [GitHub](https://github.com/axisvela/PraxoCore.jl) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护 · 中文 README
+⭐ 3 · Julia · MIT · 推送 2026-12-07 · [GitHub](https://github.com/axisvela/PraxoCore.jl) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护 · 中文 README
 
 **给 Julia 开发者的可嵌入 AI Agent 框架**
 

@@ -1,6 +1,6 @@
 # google/vizier
 
-⭐ 1,685 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/vizier) · [官网](https://oss-vizier.readthedocs.io) · 组织维护
+⭐ 1,686 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/vizier) · [官网](https://oss-vizier.readthedocs.io) · 组织维护
 
 **黑盒优化与超参调优的 Python 服务，源自 Google Vizier**
 

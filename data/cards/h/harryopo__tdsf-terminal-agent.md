@@ -1,6 +1,6 @@
 # harryopo/tdsf-terminal-agent
 
-⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 个人维护 · 中文 README
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 个人维护 · 中文 README
 
 **面向 Linux 运维与实训的 AI 终端工作台（Windows）**
 

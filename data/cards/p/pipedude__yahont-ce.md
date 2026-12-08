@@ -1,6 +1,6 @@
 # pipedude/yahont-ce
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
+⭐ 58 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
 
 **自托管企业知识平台：连接公司数据源，为团队与AI代理提供带出处的RAG检索与代理能力**
 

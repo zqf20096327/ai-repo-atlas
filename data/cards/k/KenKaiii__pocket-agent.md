@@ -1,6 +1,6 @@
 # KenKaiii/pocket-agent
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/pocket-agent) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/pocket-agent) · [官网](https://www.kenkais.com) · 个人维护
 
 **常驻菜单栏的个人 AI 助手，带持久记忆与自动化例程**
 

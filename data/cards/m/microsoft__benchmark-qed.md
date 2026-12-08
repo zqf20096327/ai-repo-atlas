@@ -1,6 +1,6 @@
 # microsoft/benchmark-qed
 
-⭐ 106 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/microsoft/benchmark-qed) · [官网](https://microsoft.github.io/benchmark-qed/) · 组织维护
+⭐ 106 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/benchmark-qed) · [官网](https://microsoft.github.io/benchmark-qed/) · 组织维护
 
 **微软开源的 RAG 系统自动化基准评测工具套件**
 

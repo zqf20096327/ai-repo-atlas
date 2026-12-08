@@ -1,6 +1,6 @@
 # github/spec-kit
 
-⭐ 154,155 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/github/spec-kit) · [官网](https://github.github.com/spec-kit/) · 组织维护 · 中文 README
+⭐ 154,402 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/github/spec-kit) · [官网](https://github.github.com/spec-kit/) · 组织维护 · 中文 README
 
 **给 AI 编码代理提供结构化流程与模板的开发工具包**
 

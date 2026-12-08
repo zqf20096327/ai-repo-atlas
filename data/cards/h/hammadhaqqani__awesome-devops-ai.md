@@ -1,6 +1,6 @@
 # hammadhaqqani/awesome-devops-ai
 
-⭐ 46 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
+⭐ 47 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
 
 **DevOps/SRE 人员的 AI 工具与 Agent 策展清单**
 

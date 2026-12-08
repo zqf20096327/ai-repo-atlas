@@ -1,6 +1,6 @@
 # llt22/talkio
 
-⭐ 365 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/llt22/talkio) · 个人维护 · 中文 README
+⭐ 366 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/llt22/talkio) · 个人维护 · 中文 README
 
 **本地优先的多模型群聊桌面应用，多个 AI 同场对话**
 

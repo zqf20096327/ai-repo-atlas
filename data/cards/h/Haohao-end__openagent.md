@@ -1,6 +1,6 @@
 # Haohao-end/openagent
 
-⭐ 757 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Haohao-end/openagent) · [官网](https://openllm.cloud) · 个人维护 · 中文 README
+⭐ 756 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Haohao-end/openagent) · [官网](https://openllm.cloud) · 个人维护 · 中文 README
 
 **全栈 AI 应用平台：构建、编排、发布智能体应用**
 

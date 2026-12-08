@@ -1,6 +1,6 @@
 # yululiangcmr222-del/long
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yululiangcmr222-del/long) · [官网](https://yululiangcmr222-del.github.io/long/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yululiangcmr222-del/long) · [官网](https://yululiangcmr222-del.github.io/long/) · 个人维护 · 中文 README
 
 **本地优先的编程 agent，接 OpenAI 兼容模型做文件编辑与 Bash 执行**
 

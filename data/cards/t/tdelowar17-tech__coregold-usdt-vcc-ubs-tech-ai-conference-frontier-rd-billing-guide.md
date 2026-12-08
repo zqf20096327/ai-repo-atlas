@@ -1,6 +1,6 @@
 # tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide
 
-⭐ 39 · 推送 2026-12-01 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 50 · 推送 2026-12-01 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 USDT 充值开虚拟卡支付指南（CoreGold）**
 

@@ -1,6 +1,6 @@
 # openreachtech/hora-core
 
-⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
+⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **向仓库分发 Claude Code 技能与 agent 定义的工具包**
 

@@ -1,6 +1,6 @@
 # Event-AHU/HARDVS
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/Event-AHU/HARDVS) · 组织维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/Event-AHU/HARDVS) · 组织维护 · 中文 README
 
 **事件相机人体活动识别的大规模数据集与基准（300 类、100K+ 序列）**
 

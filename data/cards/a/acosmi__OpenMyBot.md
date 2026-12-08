@@ -1,6 +1,6 @@
 # acosmi/OpenMyBot
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 个人维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 个人维护
 
 **面向独立完成工作的 AI 员工/数字同事桌面平台**
 

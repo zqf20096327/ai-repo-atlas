@@ -1,6 +1,6 @@
 # deemo0666/pallas-agent
 
-⭐ 144 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/deemo0666/pallas-agent) · [官网](https://pallas-agent.pages.dev/) · 个人维护 · 中文 README
+⭐ 265 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/deemo0666/pallas-agent) · [官网](https://pallas-agent.pages.dev/) · 个人维护 · 中文 README
 
 **跨 iPhone/iPad/Mac 的个人 AI 助手：代打电话、控屏、跑代码**
 

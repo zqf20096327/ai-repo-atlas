@@ -1,6 +1,6 @@
 # Yuvakunaal/local-ai-interviewer
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Yuvakunaal/local-ai-interviewer) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Yuvakunaal/local-ai-interviewer) · 个人维护
 
 **在本机隐私运行、由本地 LLM 评分的求职模拟面试应用**
 

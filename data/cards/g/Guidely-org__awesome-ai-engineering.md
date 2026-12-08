@@ -1,6 +1,6 @@
 # Guidely-org/awesome-ai-engineering
 
-⭐ 22 · 推送 2025-12-12 · [GitHub](https://github.com/Guidely-org/awesome-ai-engineering) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 工程学习资源、框架与库的策展清单**
 

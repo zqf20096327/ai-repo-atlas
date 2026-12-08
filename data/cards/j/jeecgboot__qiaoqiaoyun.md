@@ -1,6 +1,6 @@
 # jeecgboot/qiaoqiaoyun
 
-⭐ 172 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/qiaoqiaoyun) · [官网](https://www.qiaoqiaoyun.com) · 组织维护 · 中文 README
+⭐ 173 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/qiaoqiaoyun) · [官网](https://www.qiaoqiaoyun.com) · 组织维护 · 中文 README
 
 **企业免费零代码平台，可搭建业务系统与AI应用**
 

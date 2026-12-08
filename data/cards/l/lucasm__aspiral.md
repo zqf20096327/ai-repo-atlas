@@ -1,6 +1,6 @@
 # lucasm/aspiral
 
-⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
+⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
 
 **面向普通用户的跨搜索引擎与 AI 工具聚合助手**
 

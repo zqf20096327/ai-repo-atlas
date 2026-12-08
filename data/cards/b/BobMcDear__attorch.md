@@ -1,6 +1,6 @@
 # BobMcDear/attorch
 
-⭐ 609 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/BobMcDear/attorch) · 个人维护
+⭐ 609 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BobMcDear/attorch) · 个人维护
 
 **用 Triton 实现的 PyTorch 神经网络层子集库，供开发者改写**
 

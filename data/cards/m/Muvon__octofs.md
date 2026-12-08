@@ -1,6 +1,6 @@
 # Muvon/octofs
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Muvon/octofs) · [官网](https://octomind.run/product/octofs/) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Muvon/octofs) · [官网](https://octomind.run/product/octofs/) · 个人维护
 
 **Rust 编写的 MCP 文件系统服务器，供 AI 编程代理读写编辑文件**
 

@@ -1,6 +1,6 @@
 # axelered/papyrus
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/axelered/papyrus) · [官网](http://docs.axelered.com/papyrus) · 组织维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/axelered/papyrus) · [官网](http://docs.axelered.com/papyrus) · 组织维护
 
 **自托管文档处理 API：供 AI 应用读取转换任意文档**
 

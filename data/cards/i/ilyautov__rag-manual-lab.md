@@ -1,6 +1,6 @@
 # ilyautov/rag-manual-lab
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ilyautov/rag-manual-lab) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ilyautov/rag-manual-lab) · 个人维护
 
 **俄语免费 RAG 教材与 TypeScript 实验室，可运行检索实验**
 

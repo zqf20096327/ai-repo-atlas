@@ -1,6 +1,6 @@
 # gerdr-dev/gerdr
 
-⭐ 10 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护
 
 **多编程 agent 统一窗口：分屏会话、审批卡片与手机远程**
 

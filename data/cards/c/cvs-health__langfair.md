@@ -1,6 +1,6 @@
 # cvs-health/langfair
 
-⭐ 263 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cvs-health/langfair) · [官网](https://cvs-health.github.io/langfair/) · 组织维护
+⭐ 264 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cvs-health/langfair) · [官网](https://cvs-health.github.io/langfair/) · 组织维护
 
 **评估 LLM 用例偏见与公平性的 Python 库，供治理审计使用**
 

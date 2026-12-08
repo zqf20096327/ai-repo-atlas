@@ -1,6 +1,6 @@
 # PrismML-Eng/Bonsai-demo
 
-⭐ 3,758 · Shell · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PrismML-Eng/Bonsai-demo) · [官网](https://prismml.com/) · 组织维护
+⭐ 3,771 · Shell · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PrismML-Eng/Bonsai-demo) · [官网](https://prismml.com/) · 组织维护
 
 **本地运行 Bonsai 系列小模型的一键式演示包**
 

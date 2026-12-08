@@ -1,6 +1,6 @@
 # Exorust/opencyclone
 
-⭐ 7 · Kotlin · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Exorust/opencyclone) · [官网](https://opencyclone.vercel.app) · 个人维护
+⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Exorust/opencyclone) · [官网](https://opencyclone.vercel.app) · 个人维护
 
 **在自有 Android 手机上代用户执行应用内任务的 AI agent**
 

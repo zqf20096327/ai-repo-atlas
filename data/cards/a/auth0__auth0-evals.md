@@ -1,6 +1,6 @@
 # auth0/auth0-evals
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/auth0/auth0-evals) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/auth0/auth0-evals) · 组织维护
 
 **评测 AI agent 完成 Auth0 集成任务准确率的框架**
 

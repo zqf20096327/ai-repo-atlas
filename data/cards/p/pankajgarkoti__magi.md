@@ -1,6 +1,6 @@
 # pankajgarkoti/magi
 
-⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pankajgarkoti/magi) · [官网](https://computerreinvention.com/magi) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pankajgarkoti/magi) · [官网](https://computerreinvention.com/magi) · 个人维护
 
 **围绕 LLM agent 编排的 Fedora/Hyprland 桌面环境配置**
 

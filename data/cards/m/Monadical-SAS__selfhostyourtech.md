@@ -1,6 +1,6 @@
 # Monadical-SAS/selfhostyourtech
 
-⭐ 14 · Shell · 推送 2025-12-12 · [GitHub](https://github.com/Monadical-SAS/selfhostyourtech) · [官网](https://selfhostyour.tech) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 1-100 人企业的 Docker 自托管全家桶部署套件**
 

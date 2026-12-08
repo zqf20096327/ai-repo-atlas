@@ -1,6 +1,6 @@
 # przeprogramowani/10x-bench
 
-⭐ 15 · Astro · MIT · 推送 2026-11-01 · [GitHub](https://github.com/przeprogramowani/10x-bench) · [官网](https://10xbench.ai/) · 组织维护
+⭐ 15 · Astro · MIT · 推送 2026-12-07 · [GitHub](https://github.com/przeprogramowani/10x-bench) · [官网](https://10xbench.ai/) · 组织维护
 
 **LLM 一次性网站生成基准：多模型结果与评分看板**
 

@@ -1,6 +1,6 @@
 # JackYBT/zero-gradient-chess
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JackYBT/zero-gradient-chess) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JackYBT/zero-gradient-chess) · 个人维护
 
 **LLM 手写神经权重国象引擎的实验结果与溯源仓库**
 

@@ -1,6 +1,6 @@
 # catex-lab/opc-agent
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
 
 **把本机已装的多个 AI Agent CLI 收进 IM 界面的桌面应用**
 

@@ -1,6 +1,6 @@
 # llocuscompany/openkestrel
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/llocuscompany/openkestrel) · [官网](https://llocus.cc/kestrel) · 组织维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/llocuscompany/openkestrel) · [官网](https://llocus.cc/kestrel) · 组织维护
 
 **LLM 部署优化与精度认证 CLI：为本地推理服务寻找更快且可认证的配置**
 

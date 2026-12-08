@@ -1,6 +1,6 @@
 # Wetzel402/Skylite-UX
 
-⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 个人维护
+⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 个人维护
 
 **自托管开源家庭事务管理平台：日历、待办、购物清单**
 

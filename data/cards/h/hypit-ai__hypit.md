@@ -1,6 +1,6 @@
 # hypit-ai/hypit
 
-⭐ 32,594 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/hypit-ai/hypit) · [官网](https://hypit.ai) · 组织维护 · 中文 README
+⭐ 32,736 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hypit-ai/hypit) · [官网](https://hypit.ai) · 组织维护 · 中文 README
 
 **让编程 Agent 用 SVML 语言批量克隆/生成短视频的工作流系统**
 

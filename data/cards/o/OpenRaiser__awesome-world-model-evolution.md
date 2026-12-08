@@ -1,6 +1,6 @@
 # OpenRaiser/awesome-world-model-evolution
 
-⭐ 137 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/OpenRaiser/awesome-world-model-evolution) · 个人维护 · 中文 README
+⭐ 138 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/OpenRaiser/awesome-world-model-evolution) · 个人维护 · 中文 README
 
 **世界模型研究演进论文清单：从专用模型到统一多模态模型**
 

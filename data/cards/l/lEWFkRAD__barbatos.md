@@ -1,6 +1,6 @@
 # lEWFkRAD/barbatos
 
-⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lEWFkRAD/barbatos) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lEWFkRAD/barbatos) · 个人维护
 
 **单张 Blackwell GPU 上双 MoE 模型共驻推理引擎**
 

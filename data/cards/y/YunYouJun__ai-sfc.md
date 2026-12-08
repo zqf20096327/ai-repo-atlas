@@ -1,6 +1,6 @@
 # YunYouJun/ai-sfc
 
-⭐ 301 · TypeScript · MPL-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/YunYouJun/ai-sfc) · [官网](https://ai-sfc.yunyoujun.cn) · 个人维护 · 中文 README
+⭐ 301 · TypeScript · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/YunYouJun/ai-sfc) · [官网](https://ai-sfc.yunyoujun.cn) · 个人维护 · 中文 README
 
 **AI 生成春联的 Web 应用，支持登录计费与浏览器直连**
 

@@ -1,6 +1,6 @@
 # spxrogers/agentsync
 
-⭐ 44 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/spxrogers/agentsync) · [官网](https://agentsync.cc) · 个人维护
+⭐ 44 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/spxrogers/agentsync) · [官网](https://agentsync.cc) · 个人维护
 
 **统一同步多个 AI 编码代理的 MCP/记忆/技能配置**
 

@@ -1,6 +1,6 @@
 # chengtan9907/OpenSTL
 
-⭐ 1,170 · Python · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/chengtan9907/OpenSTL) · [官网](https://openstl.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,171 · Python · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/chengtan9907/OpenSTL) · [官网](https://openstl.readthedocs.io/en/latest/) · 组织维护
 
 **时空预测学习基准框架：统一训练评测视频/交通/气象预测方法**
 

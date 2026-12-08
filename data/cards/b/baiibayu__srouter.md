@@ -1,6 +1,6 @@
 # baiibayu/srouter
 
-⭐ 66 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护
 
 **自托管 AI 网关：60+ 提供商、1200+ 模型统一一个 OpenAI 兼容端点**
 

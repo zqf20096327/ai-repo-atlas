@@ -1,6 +1,6 @@
 # HiThink-Research/BizFinBench
 
-⭐ 171 · Python · 推送 2026-05-01 · [GitHub](https://github.com/HiThink-Research/BizFinBench) · [官网](https://hithink-research.github.io/BizFinBench/) · 组织维护 · 中文 README
+⭐ 172 · Python · 推送 2026-05-01 · [GitHub](https://github.com/HiThink-Research/BizFinBench) · [官网](https://hithink-research.github.io/BizFinBench/) · 组织维护 · 中文 README
 
 **面向真实金融业务的 LLM 评测基准（10万+中英双语题目）**
 

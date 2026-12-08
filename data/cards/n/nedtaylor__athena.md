@@ -1,6 +1,6 @@
 # nedtaylor/athena
 
-⭐ 39 · Fortran · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nedtaylor/athena) · 个人维护
+⭐ 39 · Fortran · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nedtaylor/athena) · 个人维护
 
 **面向物理应用的 Fortran 神经网络库：CNN、图网络与 PINN**
 

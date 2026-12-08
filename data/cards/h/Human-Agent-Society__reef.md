@@ -1,10 +1,10 @@
 # Human-Agent-Society/reef
 
-⭐ 7,554 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
+⭐ 7,554 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
 
-**让 agent 从使用反馈中持续自我改进的推理训练基础设施**
+**面向 agent 构建者的持续自我改进基础设施：记录调用与反馈并训练新版本**
 
-Reef 位于 agent 与模型之间，作为中间层服务流量：记录每次模型调用及其反馈（测试结果、评分、用户评价），将反馈转为训练样本，训练新的模型权重或 agent harness（提示词、规则、技能），经评估后切换服务版本且保持在线。学习循环含推理、采样、训练、评估四步。支持权重训练（GPU + Slime/SGLang 或 Tinker）与无 GPU 的 harness 演化（仅需模型 API）。uv 或 PyPI 安装，权重训练需 GPU 镜像。
+Reef 将 agent 视为 harness 与模型的组合，提供推理服务、记录与训练的闭环基础设施：推理层记录每次模型调用及其反馈（测试结果、评分、用户评价），sample 步骤将报告转为训练样本，train 生成新模型权重或新 harness（提示、规则、技能），evaluate 决定是否上线新版本并保留全部版本历史。模型权重训练需 GPU 栈（Slime/SGLang）或 Tinker，harness 进化仅需模型 API 与无 GPU。提供 PyPI 包与源码安装。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ Reef 位于 agent 与模型之间，作为中间层服务流量：记录每次�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 记录模型调用与反馈并转化为训练样本的四步学习循环
-- 权重训练（Slime/SGLang/Tinker）与 harness 演化（GEPA 等）两条路径
-- 版本管理与热切换：新版本经评估上线且服务不中断
-- OpenAI 兼容接口，客户端无需改动即可接入
+- 四步学习闭环：inference 记录调用、sample 生成样本、train 产出权重或 harness、evaluate 决定上线版本
+- 可进化 harness（提示、规则、技能文件树）而无需训练 GPU
+- 训练期间持续服务，支持流量分配与版本管理
+- 配方目录覆盖权重配方（SFT/SDFT/GEPA 等）与 harness 配方
 
 ## 适用场景
 
-- 让线上 agent 从用户交互中持续改进模型权重
-- 仅用模型 API 演化 coding agent 的技能与提示词
-- 在科学发现任务上做 test-time training
-- 管理训练产物的多版本发布与回滚
+- 让自建 agent 从真实用户使用中持续改进
+- 在自有 GPU 上训练或用 Tinker 更新 agent 模型权重
+- 仅用模型 API 进化编码 agent 的提示与技能
+- 科学发现问题上的测试时训练实验
 
 ## 场景标签
 
-`强化学习` `提示工程` `微调` · 领域:Agent 开发
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L14: Reef sits between your agent and its model. It records each model call and the feedback on it, such as a test resul
-> L96: |Ability|Inference engine (vLLM, SGLang, …)|RL training framework (Slime, veRL, AReaL, …)|**Reef**|
-> L246: 5. Connect an agent: any OpenAI-compatible client, the Python client, or a coding agent such as Claude Code, Codex
+> L14: An AI agent is a harness and a model. Reef encompasses both. It records each model call and the feedback on it, suc
+> L17: From that feedback it trains a new version of the model weights or of the harness (its prompts, rules and skills), 
+> L98: |Ability|Inference engine (vLLM, SGLang, …)|RL training framework (Slime, veRL, AReaL, …)|**Reef**|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9911d8e31250` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6e8dfab9119e` · [字段定义](../../DATASET.md)*

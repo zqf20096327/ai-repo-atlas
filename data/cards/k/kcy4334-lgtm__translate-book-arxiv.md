@@ -1,6 +1,6 @@
 # kcy4334-lgtm/translate-book-arxiv
 
-⭐ 44 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kcy4334-lgtm/translate-book-arxiv) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kcy4334-lgtm/translate-book-arxiv) · 个人维护
 
 **把 arXiv 论文 LaTeX 源码翻译成书籍 PDF 的 agent 技能**
 

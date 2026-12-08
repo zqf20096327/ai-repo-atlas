@@ -1,6 +1,6 @@
 # modeled-information-format/MIF
 
-⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 个人维护
 
 **AI 知识可移植交换的开放内容格式规范（Markdown+JSON-LD）**
 

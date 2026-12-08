@@ -1,6 +1,6 @@
 # kengio/databricks-certification-study-guide
 
-⭐ 88 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kengio/databricks-certification-study-guide) · 个人维护
+⭐ 89 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kengio/databricks-certification-study-guide) · 个人维护
 
 **面向备考者的 Databricks 六项认证开源学习指南**
 

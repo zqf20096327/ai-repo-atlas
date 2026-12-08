@@ -1,6 +1,6 @@
 # spdlearn/spd_learn
 
-⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/spdlearn/spd_learn) · [官网](http://spdlearn.org/) · 组织维护
+⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/spdlearn/spd_learn) · [官网](https://spdlearn.org) · 组织维护
 
 **面向神经解码研究者的 SPD 矩阵几何深度学习 PyTorch 库**
 

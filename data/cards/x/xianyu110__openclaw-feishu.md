@@ -1,6 +1,6 @@
 # xianyu110/openclaw-feishu
 
-⭐ 40 · 推送 2026-09-10 · [GitHub](https://github.com/xianyu110/openclaw-feishu) · 个人维护 · 中文 README
+⭐ 39 · 推送 2026-09-10 · [GitHub](https://github.com/xianyu110/openclaw-feishu) · 个人维护 · 中文 README
 
 **Clawdbot 本地 AI 助手安装与飞书接入中文教程**
 

@@ -1,6 +1,6 @@
 # iamtouchskyer/opc
 
-⭐ 199 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iamtouchskyer/opc) · 个人维护 · 中文 README
+⭐ 200 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iamtouchskyer/opc) · 个人维护 · 中文 README
 
 **单人多角色 Claude Code 技能：编排 21 个 agent 角色完成开发与质检**
 

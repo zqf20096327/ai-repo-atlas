@@ -1,6 +1,6 @@
 # EratoLab/erato
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
 
 **开源自托管 AI 聊天平台，面向私有化部署**
 

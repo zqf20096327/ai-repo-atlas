@@ -1,6 +1,6 @@
 # alexjbarnes/cockpit
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/alexjbarnes/cockpit) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/alexjbarnes/cockpit) · 个人维护
 
 **Claude Code 的 Web UI：多会话、定时任务与多模型接入**
 

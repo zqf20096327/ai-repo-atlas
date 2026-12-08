@@ -1,6 +1,6 @@
 # asaptf/swift-language-models
 
-⭐ 13 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/asaptf/swift-language-models) · [官网](https://www.amazon.com/dp/B0H7BPJLHC) · 个人维护
+⭐ 13 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/asaptf/swift-language-models) · [官网](https://www.amazon.com/dp/B0H7BPJLHC) · 个人维护
 
 **纯 Swift 从零实现语言模型的四部曲教程（n-gram→GPT→RAG）**
 

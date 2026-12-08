@@ -1,6 +1,6 @@
 # laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide
 
-⭐ 40 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 48 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI 开发者的虚拟信用卡服务指南：控制 Gemini API 支出**
 

@@ -1,6 +1,6 @@
 # LucasAlvarezS/soou
 
-⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LucasAlvarezS/soou) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LucasAlvarezS/soou) · 个人维护
 
 **给 AI agent 的本地第二大脑，附任务分类与编排**
 

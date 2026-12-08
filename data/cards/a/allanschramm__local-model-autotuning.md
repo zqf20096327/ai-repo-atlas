@@ -1,6 +1,6 @@
 # allanschramm/local-model-autotuning
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护 · 中文 README
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护 · 中文 README
 
 **llama.cpp 本地模型运行时参数的自动调优工具（爬山循环）**
 

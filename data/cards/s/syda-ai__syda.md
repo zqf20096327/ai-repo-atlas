@@ -1,6 +1,6 @@
 # syda-ai/syda
 
-⭐ 176 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
+⭐ 176 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
 
 **给开发者的 LLM 合成数据生成库：保持引用完整性的结构化表格与文档**
 

@@ -1,6 +1,6 @@
 # Benboerba620/ai-workspace-hub
 
-⭐ 86 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Benboerba620/ai-workspace-hub) · [官网](https://mp.weixin.qq.com/s?__biz=MzcwNTA3NjkzNQ==&mid=2247484256&idx=1&sn=8b7af107a56947b1d14b944445f19d38) · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Benboerba620/ai-workspace-hub) · [官网](https://mp.weixin.qq.com/s?__biz=MzcwNTA3NjkzNQ==&mid=2247484256&idx=1&sn=8b7af107a56947b1d14b944445f19d38) · 个人维护 · 中文 README
 
 **把 AI 编程助手变成长期记忆研究工作台**
 

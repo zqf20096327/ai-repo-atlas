@@ -1,6 +1,6 @@
 # birdnet-team/birdnet
 
-⭐ 174 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/birdnet-team/birdnet) · [官网](https://birdnet-team.github.io/birdnet/) · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/birdnet-team/birdnet) · [官网](https://birdnet-team.github.io/birdnet/) · 组织维护
 
 **给生态/生物声学研究者的鸟声物种识别 Python 库**
 

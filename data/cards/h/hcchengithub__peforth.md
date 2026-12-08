@@ -1,6 +1,6 @@
 # hcchengithub/peforth
 
-⭐ 37 · Python · 推送 2026-12-06 · [GitHub](https://github.com/hcchengithub/peforth) · [官网](https://hcchengithub.github.io/peforth/) · 个人维护
+⭐ 37 · Python · 推送 2026-12-07 · [GitHub](https://github.com/hcchengithub/peforth) · [官网](https://hcchengithub.github.io/peforth/) · 个人维护
 
 **AI 驱动的 Forth 编程环境：用对话生成并运行 Forth 代码**
 

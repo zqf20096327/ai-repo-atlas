@@ -1,6 +1,6 @@
 # lucidrains/alphafold3-pytorch
 
-⭐ 1,700 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
+⭐ 1,699 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
 
 **PyTorch 实现的 AlphaFold 3 蛋白质结构预测模型**
 

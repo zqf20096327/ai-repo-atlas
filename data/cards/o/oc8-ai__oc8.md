@@ -1,6 +1,6 @@
 # oc8-ai/oc8
 
-⭐ 135 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/oc8-ai/oc8) · [官网](https://oc8.ai/) · 组织维护
+⭐ 136 · Python · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/oc8-ai/oc8) · [官网](https://oc8.ai/) · 组织维护
 
 **企业自托管 AI agent 编排平台：跨 ERP/CRM 受治理地执行业务任务**
 

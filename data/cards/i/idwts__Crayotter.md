@@ -1,6 +1,6 @@
 # idwts/Crayotter
 
-⭐ 259 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/idwts/Crayotter) · [官网](https://idwts.github.io/Crayotter/) · 个人维护 · 中文 README
+⭐ 260 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/idwts/Crayotter) · [官网](https://idwts.github.io/Crayotter/) · 个人维护 · 中文 README
 
 **文字需求到成片的端到端 AI 视频剪辑智能体**
 

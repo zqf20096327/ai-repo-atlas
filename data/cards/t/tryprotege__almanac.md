@@ -1,6 +1,6 @@
 # tryprotege/almanac
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/tryprotege/almanac) · [官网](https://docs.tryprotege.com/almanac) · 组织维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/tryprotege/almanac) · [官网](https://docs.tryprotege.com/almanac) · 组织维护
 
 **面向 AI agent 的图增强数据访问平台（LightRAG+MCP）**
 

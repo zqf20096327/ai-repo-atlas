@@ -1,6 +1,6 @@
 # dreamrec/TDPilot
 
-⭐ 17 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dreamrec/TDPilot) · [官网](https://github.com/dreamrec/TDPilot/releases/latest) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dreamrec/TDPilot) · [官网](https://github.com/dreamrec/TDPilot/releases/latest) · 个人维护
 
 **让 AI agent 对话式操控 TouchDesigner 的本地 MCP 服务器（114 工具）**
 

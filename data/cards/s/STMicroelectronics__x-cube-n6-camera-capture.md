@@ -1,6 +1,6 @@
 # STMicroelectronics/x-cube-n6-camera-capture
 
-⭐ 17 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/x-cube-n6-camera-capture) · 组织维护
+⭐ 18 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/x-cube-n6-camera-capture) · 组织维护
 
 **STM32N6 开发板摄像头采集固件：把板子变成 PC 的 UVC 摄像头**
 

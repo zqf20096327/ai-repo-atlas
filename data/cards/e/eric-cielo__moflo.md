@@ -1,6 +1,6 @@
 # eric-cielo/moflo
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/eric-cielo/moflo) · [官网](https://cielolimitada.com/moflo) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eric-cielo/moflo) · [官网](https://cielolimitada.com/moflo) · 个人维护
 
 **给 Claude Code 的本地化 AI agent 编排工具包：记忆/路由/门禁**
 

@@ -1,6 +1,6 @@
 # ziv/inhouse
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ziv/inhouse) · [官网](https://inhouse.email/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ziv/inhouse) · [官网](https://inhouse.email/) · 个人维护
 
 **用本地 LLM 过滤与分析 Gmail 的桌面邮件客户端**
 

@@ -1,6 +1,6 @@
 # qarai-labs/qarai-agent-guard
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/qarai-labs/qarai-agent-guard) · [官网](https://qarai-labs.github.io/qarai-agent-guard/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/qarai-labs/qarai-agent-guard) · [官网](https://qarai-labs.github.io/qarai-agent-guard/) · 组织维护
 
 **构建安全 AI agent 的 Python 工具包，防注入/越狱/PII 泄露**
 

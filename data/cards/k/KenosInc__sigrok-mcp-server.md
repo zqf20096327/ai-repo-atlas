@@ -1,6 +1,6 @@
 # KenosInc/sigrok-mcp-server
 
-⭐ 18 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/KenosInc/sigrok-mcp-server) · [官网](https://kenosinc.github.io/sigrok-mcp-server/) · 组织维护
+⭐ 19 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/KenosInc/sigrok-mcp-server) · [官网](https://kenosinc.github.io/sigrok-mcp-server/) · 组织维护
 
 **让 Claude/Cursor 等 AI agent 操作逻辑分析仪的 MCP 服务器**
 

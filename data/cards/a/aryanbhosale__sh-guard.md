@@ -1,6 +1,6 @@
 # aryanbhosale/sh-guard
 
-⭐ 30 · Rust · GPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/aryanbhosale/sh-guard) · [官网](https://sh-guard.pages.dev) · 个人维护
+⭐ 31 · Rust · GPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/aryanbhosale/sh-guard) · [官网](https://sh-guard.pages.dev) · 个人维护
 
 **面向 AI 编程 agent 的 shell 命令风险分类器（Rust，<100μs）**
 

@@ -1,6 +1,6 @@
 # Institut-Polytechnique-de-Paris/time-disentanglement-lib
 
-⭐ 20 · Python · 推送 2025-12-11 · [GitHub](https://github.com/Institut-Polytechnique-de-Paris/time-disentanglement-lib) · [官网](https://institut-polytechnique-de-paris.github.io/time-disentanglement-lib/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向时序解耦表示学习研究的 PyTorch 实验框架**
 

@@ -1,6 +1,6 @@
 # sowork-dev/SoWork-Brainstorm-Kit
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/sowork-dev/SoWork-Brainstorm-Kit) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/sowork-dev/SoWork-Brainstorm-Kit) · 个人维护 · 中文 README
 
 **面向营销者与创作者的多角色 AI 头脑风暴文本包**
 

@@ -1,6 +1,6 @@
 # inference-gateway/inference-gateway
 
-⭐ 211 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
+⭐ 211 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
 **开发者用统一 OpenAI 兼容网关接入多家 LLM 提供商**
 

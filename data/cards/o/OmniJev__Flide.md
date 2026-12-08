@@ -1,6 +1,6 @@
 # OmniJev/Flide
 
-⭐ 596 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
+⭐ 602 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
 
 **为 Jev 决策模型提供快速推理服务的引擎，采用状态分叉机制**
 

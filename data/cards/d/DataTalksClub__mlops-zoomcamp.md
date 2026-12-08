@@ -1,10 +1,10 @@
 # DataTalksClub/mlops-zoomcamp
 
-⭐ 15,634 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/DataTalksClub/mlops-zoomcamp) · [官网](https://courses.datatalks.club/register/mlops-zoomcamp/) · 组织维护
+⭐ 15,641 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/DataTalksClub/mlops-zoomcamp) · [官网](https://datatalks.club/courses/mlops-zoomcamp) · 组织维护
 
-**面向数据从业者的 9 周免费 MLOps 课程**
+**面向数据从业者的免费 9 周 MLOps 开源课程**
 
-DataTalks.Club 出品的免费 9 周 MLOps 课程，内容覆盖实验跟踪（MLflow）、工作流编排、模型部署（Flask、AWS Kinesis/Lambda）、监控（Evidently、Grafana、Prometheus）及 CI/CD、Terraform 等最佳实践，以模块化课程、作业与期末项目组成。提供直播批次与自学两种形式，2026 年暂无直播批次，材料全部开放自学。面向有 Python、Docker 与一年以上编程经验的数据科学家、ML 工程师和软件工程师。
+DataTalks.Club 出品的免费 9 周 MLOps 课程，覆盖从训练实验到部署与监控的完整流程。课程包含 6 个模块（实验跟踪 MLflow、工作流编排、模型部署、监控 Prometheus/Evidently/Grafana、工程最佳实践 CI/CD 与 Terraform）和端到端毕业项目。支持随堂 cohort（含评分作业、互评、证书）与自学两种方式；2026 年暂无 cohort 计划，全部材料开源，自学随时可开始。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ DataTalks.Club 出品的免费 9 周 MLOps 课程，内容覆盖实验跟踪（M
 
 ## 能力要点
 
-- 9 个模块覆盖从实验跟踪到监控的 MLOps 全流程
-- 完成期末项目与互评可获得结业证书
-- 课程视频、材料、作业全部免费开放
-- Slack 社区支持提问与学习打卡
+- 9 周课程覆盖训练、实验、部署、监控全流程
+- 6 个模块含动手工作坊与作业
+- 端到端 MLOps 毕业项目
+- 自学与随堂 cohort 两种参与方式
 
 ## 适用场景
 
-- 系统学习将机器学习模型部署到生产环境的方法
-- 按模块自学 MLflow、编排、部署与监控工具链
-- 通过期末项目搭建可放入作品集的端到端 MLOps 流水线
+- 学习将机器学习模型部署到生产并可靠运维
+- 补齐实验跟踪、编排、监控等 MLOps 工程实践
+- 通过毕业项目构建个人作品集
 
 ## 场景标签
 
@@ -43,6 +43,7 @@ DataTalks.Club 出品的免费 9 周 MLOps 课程，内容覆盖实验跟踪（M
 
 ## 证据(README 行号)
 
+> L3:  MLOps Zoomcamp: A Free 9-Week Course on Productionizing ML Services
 > L28: MLOps (machine learning operations) is a must-know skill for many data professionals. This free 9-week course teach
 > L32: This course is for data scientists, ML engineers, and software engineers who want to learn how to put machine learn
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `669d4b42ed28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6bf13fbcda18` · [字段定义](../../DATASET.md)*

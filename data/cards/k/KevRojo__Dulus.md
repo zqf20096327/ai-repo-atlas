@@ -1,10 +1,10 @@
 # KevRojo/Dulus
 
-⭐ 2,395 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/KevRojo/Dulus) · [官网](https://dulus.ai/benchmarks) · 个人维护
+⭐ 2,391 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/KevRojo/Dulus) · [官网](https://dulus.ai/benchmarks) · 个人维护
 
-**桌面与终端 AI Agent 应用，用自有密钥或本地模型执行任务**
+**桌面与终端的多模型 AI agent，带记忆与多 agent 协作**
 
-Dulus 是运行于桌面和终端的开源 AI Agent：开源部分为终端 Agent（pip 安装），另提供闭源桌面应用版本。它可在用户文件、shell、内置浏览器与屏幕上执行操作，支持多模型切换、最多 26 个 Agent 的 Round Table 协作、带项目/会话范围的持久记忆、约 1,900 个 MCP 服务器与约 69,000 个技能的市场、插件自动适配，并提供 Telegram 配对与语音交互。自有 API 密钥或本地模型免费，托管模型按 Fuel 计费。
+开源的终端 AI agent（pip 安装）与闭源的桌面应用：agent 在文件、shell、浏览器、屏幕中执行任务，操作前请求确认；支持最多 26 个不同模型 agent 的 Round Table 协作、按 profile/project 分层的持久记忆、缓存优化的推理请求。可接入 40+ provider 集成、本地模型或官方托管模型（Fuel 余额计费），并提供 OpenAI 兼容 API。终端版 GPLv3 开源，桌面应用源码不公开。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Dulus 是运行于桌面和终端的开源 AI Agent：开源部分为终端 Agen
 
 ## 能力要点
 
-- 最多 26 个 Agent 的 Round Table 多模型协作与共享任务板
-- 约 1,900 个 MCP 服务器与约 69,000 个开放技能市场，Auto-adapt 将插件转为原生工具
-- 带范围的持久记忆：陈旧事实标记、新事实替换、旧事实归档
-- 40+ provider 集成，支持自有密钥、本地模型与托管模型，缓存优化的请求
+- 多模型 Round Table：最多 26 个 agent 共享任务板协作并汇总单一回答
+- 市场内置约 1,900 个 MCP 服务器、约 69,000 技能、1,946 插件，Auto-adapt 转为原生工具
+- 40+ provider 集成，支持本地模型与自有 API key，/model 对话中切换模型
+- 分层持久记忆：过期标记、新替旧、归档不删除
 
 ## 适用场景
 
-- 在终端让 Agent 修复测试、运行命令并验证结果
-- 让多个模型围绕同一问题辩论并汇总一个答案
-- 通过 Telegram 在手机上继续桌面上的对话
-- 从市场安装 MCP 服务器为 Agent 扩展工具
+- 让 agent 在本地文件与终端中自动完成编码和修复任务
+- 用自有 API key 或本地模型免费运行桌面 agent
+- 通过 Telegram 从手机继续同一个 agent 会话
+- 给不同模型分配任务并汇总多方意见做决策
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L41: > Dulus is an AI agent for your desktop and terminal. It works in your files, your shell, your browser and your scr
-> L172: **40+ provider integrations** — the major APIs, local runtimes, and Dulus's own hosted models — with one reasoning
-> L219: |**What it is**|The terminal agent where it all started|The full product: desktop app, terminal and phone|
+> L156: ### Any model
+> L205: |**Get it**|github.com/KevRojo/Dulus · `pip install dulus`|dulus.ai/download|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c032379a17b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9defcea31bd0` · [字段定义](../../DATASET.md)*

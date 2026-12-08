@@ -1,6 +1,6 @@
 # mingfeng6684/nxopen-mcp
 
-⭐ 23 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/mingfeng6684/nxopen-mcp) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/mingfeng6684/nxopen-mcp) · 个人维护 · 中文 README
 
 **为 AI 编码 agent 提供 NXOpen .NET API 知识检索的 MCP server**
 

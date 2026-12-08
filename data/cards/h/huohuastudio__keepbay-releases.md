@@ -1,6 +1,6 @@
 # huohuastudio/keepbay-releases
 
-⭐ 6 · 推送 2026-12-06 · [GitHub](https://github.com/huohuastudio/keepbay-releases) · [官网](https://keepbay.app) · 组织维护 · 中文 README
+⭐ 6 · 推送 2026-12-07 · [GitHub](https://github.com/huohuastudio/keepbay-releases) · [官网](https://keepbay.app) · 组织维护 · 中文 README
 
 **自部署 AI 资料管家：建索引管理现有文件夹，语义搜索与到期提醒**
 

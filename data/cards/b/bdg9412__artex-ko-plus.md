@@ -1,6 +1,6 @@
 # bdg9412/artex-ko-plus
 
-⭐ 299 · Go · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/bdg9412/artex-ko-plus) · 个人维护
+⭐ 302 · Go · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/bdg9412/artex-ko-plus) · 个人维护
 
 **韩语版安全验证平台：漏洞诊断、防御验证与自主狩猎**
 

@@ -1,6 +1,6 @@
 # hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide
 
-⭐ 118 · 推送 2026-11-20 · [GitHub](https://github.com/hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-11-20 · [GitHub](https://github.com/hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向移动应用付费用户的 CoreGold 虚拟卡绑卡与钱包设置指南**
 

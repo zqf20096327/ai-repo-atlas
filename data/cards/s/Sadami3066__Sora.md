@@ -1,6 +1,6 @@
 # Sadami3066/Sora
 
-⭐ 72 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Sadami3066/Sora) · 个人维护 · 中文 README
+⭐ 72 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Sadami3066/Sora) · 个人维护 · 中文 README
 
 **跨 Android/桌面/自建 Relay 的本地优先个人 AI Agent**
 

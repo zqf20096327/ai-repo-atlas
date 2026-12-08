@@ -1,6 +1,6 @@
 # huggingface/jobs-actions
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/huggingface/jobs-actions) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/huggingface/jobs-actions) · 组织维护
 
 **在 Hugging Face Jobs 上运行 GitHub Actions 的桥接工具**
 

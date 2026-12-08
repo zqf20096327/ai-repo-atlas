@@ -1,6 +1,6 @@
 # Brainwires/rullama-framework
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Brainwires/rullama-framework) · [官网](https://brainwires.dev/) · 组织维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Brainwires/rullama-framework) · [官网](https://brainwires.dev/) · 组织维护
 
 **Rust AI agent 框架：多提供商、工具编排、MCP 与 RAG**
 

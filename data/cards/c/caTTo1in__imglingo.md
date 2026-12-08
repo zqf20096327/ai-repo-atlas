@@ -1,6 +1,6 @@
 # caTTo1in/imglingo
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/caTTo1in/imglingo) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/caTTo1in/imglingo) · 个人维护 · 中文 README
 
 **开源浏览器扩展：原位翻译网页图片/图表/SVG 并保留排版**
 

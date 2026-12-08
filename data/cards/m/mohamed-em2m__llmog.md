@@ -1,6 +1,6 @@
 # mohamed-em2m/llmog
 
-⭐ 25 · HTML · 推送 2026-10-04 · [GitHub](https://github.com/mohamed-em2m/llmog) · 个人维护
+⭐ 25 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/mohamed-em2m/llmog) · 个人维护
 
 **用 VLM 做零训练目标检测与 YOLO 数据集重标注的库**
 

@@ -1,6 +1,6 @@
 # junxchan54-maker/mcd-cn-assistant
 
-⭐ 365 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/junxchan54-maker/mcd-cn-assistant) · 个人维护 · 中文 README
+⭐ 366 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/junxchan54-maker/mcd-cn-assistant) · 个人维护 · 中文 README
 
 **给麦当劳中国 MCP 用户的点餐 Agent 技能：活动/优惠/拼单算账**
 

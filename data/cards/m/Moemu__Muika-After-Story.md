@@ -1,6 +1,6 @@
 # Moemu/Muika-After-Story
 
-⭐ 13 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/Moemu/Muika-After-Story) · [官网](https://mas.snowy.moe) · 组织维护 · 中文 README
+⭐ 13 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/Moemu/Muika-After-Story) · [官网](https://mas.snowy.moe) · 组织维护 · 中文 README
 
 **基于情感状态机与事件循环的拟角色 LLM 聊天机器人框架**
 

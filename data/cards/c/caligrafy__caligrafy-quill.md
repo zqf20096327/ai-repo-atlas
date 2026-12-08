@@ -1,6 +1,6 @@
 # caligrafy/caligrafy-quill
 
-⭐ 10 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/caligrafy/caligrafy-quill) · [官网](https://caligrafy.com) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/caligrafy/caligrafy-quill) · [官网](https://caligrafy.com) · 组织维护
 
 **面向编码 agent 的 PHP MVC 框架：一次编写能力多端交付**
 

@@ -1,6 +1,6 @@
 # golemcloud/golem
 
-⭐ 1,519 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://learn.golem.cloud/) · 组织维护
+⭐ 1,519 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://learn.golem.cloud/) · 组织维护
 
 **分布式运行 WebAssembly 组件与构建 agent 的服务平台**
 

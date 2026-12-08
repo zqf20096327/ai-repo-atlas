@@ -1,6 +1,6 @@
 # trefeon/pi-freeflow
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/trefeon/pi-freeflow) · [官网](https://pi.dev/packages/pi-freeflow) · 个人维护
+⭐ 152 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/trefeon/pi-freeflow) · [官网](https://pi.dev/packages/pi-freeflow) · 个人维护
 
 **为 Pi/OMP 编码代理提供免费模型清单与中继代理**
 

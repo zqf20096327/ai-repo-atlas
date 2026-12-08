@@ -1,10 +1,10 @@
 # openclaw/clawsweeper
 
-⭐ 2,006 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,005 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**OpenClaw 仓库的周度巡检机器人：扫描 issue/PR 并提出关闭建议**
+**OpenClaw 仓库的 issue/PR 审查机器人：每周扫描并给出关闭建议**
 
-面向 OpenClaw 系列仓库的保守型 review bot：定时或事件驱动地扫描开放 issue 与 PR，生成含决策、证据、维护者评论草案与快照哈希的记录文件；仅在满足确定性安全门（如已在 main 实现、无法复现、重复、外部 PR 长期闲置等白名单情形）时提出关闭，apply 前重新校验实时 GitHub 状态。提供 @clawsweeper review/explain/stop 等评论命令、Cloudflare Durable Object/R2 状态存储、只读仪表盘，以及可选的 advisory 标签与 triage 页面。
+面向 OpenClaw 组织仓库的保守型审查机器人：按调度（活跃项每小时、陈旧项降频）扫描开放的 issue 与 PR，生成带决策、证据与拟发布评论的报告，经确定性安全门槛后才执行关闭动作。每个条目只同步一条可编辑的公共评论，并维护持久化记录与 Cloudflare Durable Object/R2 状态存储。限制：仅允许在明确的白名单类别（已实现、不可复现、重复、超期失活等）提出关闭；维护者条目默认保留；仅提供 GitHub 机器人形态运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每周定时与事件驱动的 issue/PR 审查，结果写入 records/ 记录文件
-- 确定性安全门限定可关闭情形，维护者条目默认保持开放
-- 每条目只同步一条可编辑的公开评论，附带隐藏裁决标记
-- Cloudflare 控制面提供只读队列/发布/健康遥测与 triage 仪表盘
+- 定时+事件驱动的 issue/PR 审查，输出带证据与 GitHub 快照哈希的报告
+- 确定性安全门槛决定是否提出关闭，限制在 11 类明确情形
+- 每条目一条标记评论原地编辑，避免重复评论
+- Cloudflare Worker 控制面板提供只读队列与发布遥测
 
 ## 适用场景
 
-- 为大型开源仓库自动化清理积压的旧 issue 与无效 PR
-- 按好Issue/需复现等 advisory 标签筛选可接手的工作
-- 用评论命令按需触发或停止对单个条目的自动审查
+- 自动化清理积压的 issue 与 PR 审查
+- 给维护者生成可过滤的 advisory 标签做分诊
+- 对外部长期失活 PR 做有凭据的关闭建议
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
-> L7: unchanged, high-confidence close proposals through deterministic safety gates.
 > L25: Scheduled runs scan open issues and pull requests, while target repositories can
+> L113: ClawSweeper may propose a close only when the item is clearly one of these:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ad5f20c35d18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `770a49b040c5` · [字段定义](../../DATASET.md)*

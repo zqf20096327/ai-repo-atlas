@@ -1,6 +1,6 @@
 # TrustifAI/typed_evals
 
-⭐ 19 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TrustifAI/typed_evals) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TrustifAI/typed_evals) · 个人维护
 
 **面向 LLM/RAG/Agent 的类型化评测与工具调用防护框架**
 

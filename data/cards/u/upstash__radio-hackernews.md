@@ -1,6 +1,6 @@
 # upstash/radio-hackernews
 
-⭐ 23 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/upstash/radio-hackernews) · [官网](https://radio-hackernews-web.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **读取 Hacker News 头条并生成 AI 摘要音频播报的应用示例**
 

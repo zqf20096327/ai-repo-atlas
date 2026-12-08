@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-parallel
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mindspore-ai/hyper-parallel) · 组织维护 · 中文 README
+⭐ 221 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mindspore-ai/hyper-parallel) · 组织维护 · 中文 README
 
 **面向昇腾 SuperPoD 的大模型分布式训练加速框架**
 

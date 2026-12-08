@@ -1,6 +1,6 @@
 # cunjun/McuBuddy
 
-⭐ 16 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/cunjun/McuBuddy) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/cunjun/McuBuddy) · 个人维护 · 中文 README
 
 **面向嵌入式固件开发者的 MCP 服务器：让 AI 调试真实 MCU 硬件**
 

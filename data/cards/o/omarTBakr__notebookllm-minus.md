@@ -1,6 +1,6 @@
 # omarTBakr/notebookllm-minus
 
-⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/omarTBakr/notebookllm-minus) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/omarTBakr/notebookllm-minus) · 个人维护
 
 **本地优先的开源 NotebookLM 替代：带精确引用的文档问答**
 

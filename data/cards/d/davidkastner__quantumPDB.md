@@ -1,6 +1,6 @@
 # davidkastner/quantumPDB
 
-⭐ 19 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/davidkastner/quantumPDB) · [官网](https://quantumpdb.readthedocs.io/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/davidkastner/quantumPDB) · [官网](https://quantumpdb.readthedocs.io/) · 组织维护
 
 **为蛋白质量子化学数据库搭建 DFT 计算与簇模型的工作流工具包**
 

@@ -1,6 +1,6 @@
 # SANTHAN-KUMAR/kllm
 
-⭐ 53 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
 
 **给开发者的免费 GPU 网关：在 Kaggle T4 上以本地 API 跑 GGUF 模型**
 

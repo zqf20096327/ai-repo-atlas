@@ -1,10 +1,10 @@
 # deusyu/translate-book
 
-⭐ 2,537 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,536 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**整本书翻译 Agent Skill：分块并行子 agent 翻译 PDF/DOCX/EPUB**
+**供各 Agent 运行时装载的整本书并行翻译技能**
 
-以 Agent Skill 形式运行的整本书翻译流水线：将 PDF/DOCX/EPUB/Markdown 输入经 Calibre 转换、切分为约 6000 字符的块，由 8 个并行子 agent 在独立上下文中翻译，配合 SHA-256 manifest 校验、chunk 级断点续跑与邻近块上下文消解，最后合并输出 HTML/DOCX/EPUB/PDF 多格式。安装方式为 npx skills add、git clone 或插件市场。面向使用 Claude Code、Codex、Cursor、OpenClaw 等 Agent Skills 兼容 agent 的用户。仅支持 macOS/Linux（Windows 需 WSL），依赖 Calibre 与 Pandoc。
+一个 Agent Skill：由支持 Agent Skills 的代理（Claude Code、Codex、Cursor、OpenClaw 等）装载后，将 PDF/DOCX/EPUB 整本书拆块，由 8 个并行子代理分别翻译，再经 SHA-256 清单校验、断点续翻与合并，输出 HTML/DOCX/EPUB/PDF 及可选双语对照页。转换依赖 Calibre 与 Pandoc，仅支持 macOS/Linux（Windows 需 WSL），要求代理能从技能启动子代理，否则直接停止。灵感来自 claude_translater，但重构为独立项目。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 8 个并行子 agent 独立上下文翻译，避免单会话上下文累积
-- SHA-256 manifest 校验与 chunk 级断点续跑、选择性重译
-- 输出 HTML（浮动目录）/DOCX/EPUB/PDF 多格式
-- 兼容 Cursor、Codex 等多 agent，并提供 Verified 最小验证测试
+- 8 个并行子代理翻译分块，各自独立上下文窗口
+- run_state.json 支持块级断点续翻与选择性重翻
+- SHA-256 清单校验防止过期或损坏输出被合并
+- 多格式输出：HTML/DOCX/EPUB/PDF 及可选双语对照页
 
 ## 适用场景
 
-- 把整本 PDF/EPUB 书籍翻译成任意语言
-- 需要断点续跑与完整性校验的长文档翻译
-- 在 Claude Code/Codex/Cursor 中以技能形式扩展整本书翻译能力
+- 把整本 PDF/EPUB 电子书翻译成任意语言
+- 生成段落对照的双语版本阅读材料
+- 长书翻译中断后从已完成分块处继续
 
 ## 场景标签
 
- · 领域:翻译/文档处理工具
+`AI 写作` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `57babdfe8716` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `448077030197` · [字段定义](../../DATASET.md)*

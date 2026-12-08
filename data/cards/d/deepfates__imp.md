@@ -1,6 +1,6 @@
 # deepfates/imp
 
-⭐ 261 · Elixir · MIT · 推送 2026-11-01 · [GitHub](https://github.com/deepfates/imp) · [官网](https://hex.pm/packages/imp) · 个人维护
+⭐ 261 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deepfates/imp) · [官网](https://hex.pm/packages/imp) · 个人维护
 
 **Elixir 版 DSPy 移植：声明式可优化的 LLM 程序框架**
 

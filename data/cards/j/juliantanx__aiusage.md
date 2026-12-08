@@ -1,6 +1,6 @@
 # juliantanx/aiusage
 
-⭐ 146 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/juliantanx/aiusage) · [官网](https://www.npmjs.com/package/@juliantanx/aiusage) · 个人维护 · 中文 README
+⭐ 146 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/juliantanx/aiusage) · [官网](https://www.npmjs.com/package/@juliantanx/aiusage) · 个人维护 · 中文 README
 
 **本地优先的 AI 编码助手用量追踪面板**
 

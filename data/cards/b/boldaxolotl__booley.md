@@ -1,6 +1,6 @@
 # boldaxolotl/booley
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/boldaxolotl/booley) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/boldaxolotl/booley) · 个人维护
 
 **让 Claude Code/Codex 在沙箱中执行 RTL 设计任务的开源 IDE**
 

@@ -1,6 +1,6 @@
 # LeonTing1010/tap
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/LeonTing1010/tap) · [官网](https://taprun.dev/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/LeonTing1010/tap) · [官网](https://taprun.dev/) · 个人维护 · 中文 README
 
 **浏览器自动化 MCP：AI 编译一次任务，之后零 token 确定性重放**
 

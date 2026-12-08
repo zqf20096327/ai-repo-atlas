@@ -1,6 +1,6 @@
 # Merserk/ComfyUI-Visual-Enhancer
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Merserk/ComfyUI-Visual-Enhancer) · [官网](https://visualenhancer.merserk.com) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Merserk/ComfyUI-Visual-Enhancer) · [官网](https://visualenhancer.merserk.com) · 个人维护
 
 **ComfyUI 自定义节点：接入 Visual Enhancer 做图像视频增强**
 

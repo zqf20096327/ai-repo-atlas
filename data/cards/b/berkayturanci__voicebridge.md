@@ -1,6 +1,6 @@
 # berkayturanci/voicebridge
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
 
 **手机语音双向操控本地编程 agent 的自托管桥接应用**
 

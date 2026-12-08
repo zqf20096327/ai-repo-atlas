@@ -1,6 +1,6 @@
 # skillberry-ai/cap-evolve
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/skillberry-ai/cap-evolve) · [官网](https://skillberry-ai.github.io/cap-evolve/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/skillberry-ai/cap-evolve) · [官网](https://skillberry-ai.github.io/cap-evolve/) · 组织维护
 
 **用自有评测自动优化 agent 提示词、工具与技能的开发者工具**
 

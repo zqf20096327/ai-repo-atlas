@@ -1,6 +1,6 @@
 # Alanosy/exam-platform
 
-⭐ 888 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Alanosy/exam-platform) · [官网](https://doc.alan.org.cn) · 个人维护 · 中文 README
+⭐ 887 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Alanosy/exam-platform) · [官网](https://doc.alan.org.cn) · 个人维护 · 中文 README
 
 **面向学校/培训机构的开箱即用在线考试系统（微服务+Vue3）**
 

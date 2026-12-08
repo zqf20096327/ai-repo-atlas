@@ -1,6 +1,6 @@
 # hengfengliya/beayy
 
-⭐ 96 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hengfengliya/beayy) · [官网](https://beayy.com) · 个人维护 · 中文 README
+⭐ 98 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hengfengliya/beayy) · [官网](https://beayy.com) · 个人维护 · 中文 README
 
 **本地优先的多设备自动日记工具，AI 定时写摘要**
 

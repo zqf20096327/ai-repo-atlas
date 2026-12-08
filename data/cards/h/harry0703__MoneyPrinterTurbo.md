@@ -1,10 +1,10 @@
 # harry0703/MoneyPrinterTurbo
 
-⭐ 147,991 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
+⭐ 148,275 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
 
-**给内容创作者：按主题一键自动生成高清短视频**
+**给内容创作者的一键生成高清短视频工具**
 
-一站式短视频生成工具：输入主题或关键词后，自动完成脚本生成、素材匹配、配音、字幕、背景音乐与成片合成，支持 9:16/16:9/1:1 三种画幅，并可在生成后自动上传至 TikTok、Instagram 和 YouTube Shorts。提供 AI Agent、WebUI、API、CLI 四种使用方式，脚本生成支持十余家模型服务，配音集成 Edge TTS、Azure Speech 等多套 TTS，字幕可由 TTS 时间戳或本地 Whisper 生成。需配置在线服务的 API Key；GPU 非必需，启用本地转录等链路时建议显卡。
+MoneyPrinterTurbo 输入主题或关键词后自动完成脚本生成、素材匹配、配音、字幕、背景音乐与合成，输出竖屏/横屏/方形三种画幅的短视频。提供 WebUI、API、CLI 与桌面版四种使用方式，支持批量生成与任务进度展示。脚本由云端大模型生成，配音集成 Edge TTS 等 TTS 服务，字幕可通过 TTS 时间戳或本地 Whisper 生成，生成后支持一键发布到 TikTok、Instagram 和 YouTube Shorts。安装途径包括桌面版下载、pip、源码部署、Docker 与 Google Colab。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 从主题自动完成脚本、配音、素材、字幕、配乐和剪辑的完整工作流
-- 四种使用方式：AI Agent、WebUI、API 和 CLI，支持批量生成
-- 集成 Edge TTS 等 11 种配音服务，支持 VoxCPM 声音克隆
-- 生成完成后自动上传至 TikTok、Instagram 和 YouTube Shorts
+- 从主题自动生成脚本、配音、素材、字幕、配乐并合成视频
+- 支持 AI Agent、WebUI、API 和 CLI 四种使用方式
+- 接入多家人模型服务、聚合平台与本地运行环境用于脚本生成
+- 生成后一键发布至 TikTok、Instagram 和 YouTube Shorts
 
 ## 适用场景
 
-- 输入主题批量生成短视频用于 TikTok/YouTube Shorts 发布
-- 在自动化流程中通过 API 调用视频生成
-- 用自定义脚本和本地素材生成带字幕配音的成片
+- 根据一个主题批量生成多条短视频
+- 自媒体内容发布到 TikTok/Instagram/YouTube
+- 通过 API 把视频生成接入自动化流程
 
 ## 场景标签
 
-`工作流自动化` `语音合成` `视频生成` · 领域:效率与自动化
+`视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
-> L150: - [x] 提供 **AI Agent、WebUI、API 和 CLI** 四种使用方式，既能快速上手，也能接入自动化流程
-> L158: - [x] 支持 Kimi / Moonshot AI、OpenAI、Anthropic Claude、Google Gemini、DeepSeek、阿里云通义千问、Microsoft Azure OpenAI、火山引擎方舟、x
+> L165: - [x] 提供 **AI Agent、WebUI、API 和 CLI** 四种使用方式，既能快速上手，也能接入自动化流程
+> L173: - [x] 支持 Kimi / Moonshot AI、OpenAI、Anthropic Claude、Google Gemini、DeepSeek、阿里云通义千问、Microsoft Azure OpenAI、火山引擎方舟、x
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `20687b64a84d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b2436072f60e` · [字段定义](../../DATASET.md)*

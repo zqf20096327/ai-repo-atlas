@@ -1,6 +1,6 @@
 # rasbt/ai-detector-from-scratch
 
-⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/rasbt/ai-detector-from-scratch) · [官网](https://magazine.sebastianraschka.com/p/ai-detector-from-scratch) · 个人维护
+⭐ 57 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/rasbt/ai-detector-from-scratch) · [官网](https://magazine.sebastianraschka.com/p/ai-detector-from-scratch) · 个人维护
 
 **从零构建 AI 文本检测器的端到端训练与推理项目**
 

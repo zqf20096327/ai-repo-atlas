@@ -1,6 +1,6 @@
 # Caistro-Labs/poros
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
 
 **流式 LoRA 微调引擎：在超显存模型上训练适配器**
 

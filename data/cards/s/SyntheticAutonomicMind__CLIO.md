@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/CLIO
 
-⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
+⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
 
 **终端内运行的 AI 编码 agent，支持 24 家模型提供商**
 

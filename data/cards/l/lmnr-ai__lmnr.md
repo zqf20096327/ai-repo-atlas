@@ -1,6 +1,6 @@
 # lmnr-ai/lmnr
 
-⭐ 3,556 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lmnr-ai/lmnr) · [官网](https://laminar.sh) · 组织维护
+⭐ 3,560 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lmnr-ai/lmnr) · [官网](https://laminar.sh) · 组织维护
 
 **面向 AI agent 的开源可观测性平台：追踪、评估、信号监控**
 

@@ -1,6 +1,6 @@
 # algolia/sitesearch
 
-⭐ 25 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/algolia/sitesearch) · [官网](https://sitesearch.algolia.com) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/algolia/sitesearch) · [官网](https://sitesearch.algolia.com) · 组织维护
 
 **面向网站的搜索 UI 组件库，含 Ask AI 对话功能**
 

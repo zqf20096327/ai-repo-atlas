@@ -1,10 +1,10 @@
 # chengzuopeng/stock-sdk
 
-⭐ 2,019 · TypeScript · ISC · 推送 2026-12-05 · [GitHub](https://github.com/chengzuopeng/stock-sdk) · [官网](https://stock-sdk.linkdiary.cn/) · 个人维护 · 中文 README
+⭐ 2,018 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/chengzuopeng/stock-sdk) · [官网](https://stock-sdk.linkdiary.cn/) · 个人维护 · 中文 README
 
-**给前端/Node 开发者的零依赖股票财经数据 SDK，带 MCP 接入 AI**
+**给前端/Node 开发者的零依赖股票财经数据 SDK**
 
-Monorepo 双包的 TypeScript 股票/财经数据 SDK：`stock-sdk` 零依赖、浏览器与 Node.js 双端通用；`stock-node-sdk` 为其严格超集，提供多源自动容错路由、代理池、磁盘缓存及财报、7×24 快讯、公告、可转债等 Node 专属数据。覆盖 A 股/港股/美股/基金/期货/期权的行情、K 线、筹码分布、技术指标、选股与本地回测。自带 CLI（94/114 命令）与零依赖 MCP server（93/113 工具），可将数据源接入 Cursor、Claude 等客户端。README 标明行情来自公开接口、有数十秒到数分钟延迟，不适合高频交易决策；v2 存在破坏性变更、无兼容别名。
+Monorepo 双包结构：stock-sdk（零依赖、浏览器+Node 双端）与 stock-node-sdk（Node 增强版，多源自动容错、代理池、磁盘缓存）。提供 A 股/港股/美股/基金/期货/期权的实时行情、K 线、资金流、财报、7×24 快讯与公告等命名空间 API，内置 14 项技术指标、信号识别、选股与本地回测，并附带 CLI 与 MCP server。实时行情来自腾讯财经、东方财富等公开接口，有数十秒到数分钟延迟，README 声明不适合高频交易决策。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Monorepo 双包的 TypeScript 股票/财经数据 SDK：`stock-sdk` 零依赖、
 
 ## 能力要点
 
-- 零依赖（基础包 0 依赖）浏览器 + Node.js 双端 TypeScript SDK
-- MCP server 一条命令启动，93/113 个工具接入 AI 客户端
-- Node 版多源自动容错（行情 3 源、K 线双源）与代理池/磁盘缓存
-- 内置 14 项技术指标、信号识别、链式选股与本地回测
+- 零依赖双端版与 Node 多源容错增强版一仓双包，API 严格对齐
+- 内置 MCP server（93/113 工具）与 7 个场景化 AI Skills（MCP Prompts）
+- 14 项技术指标、信号识别、链式选股器与本地回测
+- 统一符号模型：sh600519/00700/AAPL 等写法容错解析
 
 ## 适用场景
 
-- 前端直接搭建股票行情看板与数据可视化
-- Node 服务端做高可用行情采集与定时任务
-- 为 Cursor/Claude 等 AI 工具配置 MCP 股票数据源
-- 量化策略原型验证、指标信号识别与本地回测
+- Web 股票行情看板与数据可视化
+- Node 服务端高可用行情采集与磁盘缓存
+- 为 Cursor/Claude 等 AI 客户端接入财经数据 MCP 源
+- 量化策略原型验证与本地回测
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Monorepo 双包的 TypeScript 股票/财经数据 SDK：`stock-sdk` 零依赖、
 ## 证据(README 行号)
 
 > L11: 面向 **浏览器与 Node.js 的全栈股票 / 财经数据 TypeScript SDK 家族**（Monorepo 一仓双包）。
-> L13: 无需 Python，在 **浏览器或 Node.js** 中以统一的 TypeScript Schema 获取 **A 股 / 港股 / 美股 / 公募基金 / 期货 / 期权 / 财报 / 7×24 快讯 / 上市公司公告**。
 > L122: 内置零依赖 MCP server，一条命令启动（**AI 客户端跑在 Node 端，推荐直接使用 `stock-node-sdk@beta mcp` 获取 113 个全量工具 + 多源容错 + 财报/快讯/公告能力**；若偏好零
+> L210: > **数据延迟**：实时行情来自腾讯财经 / 东方财富等公开接口，**非实时撮合**，通常有数十秒到数分钟延迟，不适合高频交易决策。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d32a44fb49bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `158f1199f542` · [字段定义](../../DATASET.md)*

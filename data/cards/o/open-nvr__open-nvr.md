@@ -1,6 +1,6 @@
 # open-nvr/open-nvr
 
-⭐ 232 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/open-nvr/open-nvr) · [官网](https://opennvr.org) · 组织维护
+⭐ 235 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/open-nvr/open-nvr) · [官网](https://opennvr.org) · 组织维护
 
 **自托管视频 AI 平台：在自有硬件上为已有摄像头运行 AI 模型**
 

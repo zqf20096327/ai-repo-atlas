@@ -1,6 +1,6 @@
 # anxiong2025/25-Day-Agents-Course-by-Google
 
-⭐ 241 · Jupyter Notebook · 推送 2025-12-31 · [GitHub](https://github.com/anxiong2025/25-Day-Agents-Course-by-Google) · 个人维护 · 中文 README
+⭐ 242 · Jupyter Notebook · 推送 2025-12-31 · [GitHub](https://github.com/anxiong2025/25-Day-Agents-Course-by-Google) · 个人维护 · 中文 README
 
 **谷歌 25 天 AI Agents 课程的学习仓库与练习集**
 

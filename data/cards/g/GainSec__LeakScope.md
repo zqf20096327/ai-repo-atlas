@@ -1,6 +1,6 @@
 # GainSec/LeakScope
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/GainSec/LeakScope) · [官网](https://gainsec.com) · 组织维护
+⭐ 73 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/GainSec/LeakScope) · [官网](https://gainsec.com) · 组织维护
 
 **自托管外部暴露面发现与监控平台，聚合 20+ 服务取证**
 

@@ -1,6 +1,6 @@
 # Algolzw/FoD
 
-⭐ 32 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Algolzw/FoD) · [官网](https://algolzw.github.io/fod) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Algolzw/FoD) · [官网](https://algolzw.github.io/fod) · 个人维护
 
 **FoD：状态相关前向扩散模型的图像修复与无条件生成官方实现**
 

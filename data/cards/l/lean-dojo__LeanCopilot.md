@@ -1,6 +1,6 @@
 # lean-dojo/LeanCopilot
 
-⭐ 1,353 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/lean-dojo/LeanCopilot) · [官网](https://leandojo.org/leancopilot.html) · 组织维护
+⭐ 1,354 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/lean-dojo/LeanCopilot) · [官网](https://leandojo.org/leancopilot.html) · 组织维护
 
 **让 LLM 原生嵌入 Lean 4 的定理证明辅助工具**
 

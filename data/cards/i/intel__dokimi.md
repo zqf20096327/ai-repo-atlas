@@ -1,6 +1,6 @@
 # intel/dokimi
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/intel/dokimi) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/intel/dokimi) · 组织维护
 
 **为技能/文档/仓库指引对编码 Agent 效果做 A/B 评测的工具**
 

@@ -1,6 +1,6 @@
 # SugarMGP/MumuBot
 
-⭐ 30 · Go · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/SugarMGP/MumuBot) · 个人维护 · 中文 README
+⭐ 30 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SugarMGP/MumuBot) · 个人维护 · 中文 README
 
 **运行在 QQ 群与私聊里的拟人智能体，会聊天记事并融入群文化**
 

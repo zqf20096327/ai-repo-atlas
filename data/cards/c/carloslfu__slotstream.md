@@ -1,6 +1,6 @@
 # carloslfu/slotstream
 
-⭐ 682 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/carloslfu/slotstream) · 个人维护
+⭐ 682 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/carloslfu/slotstream) · 个人维护
 
 **在内存不足的 Apple Silicon Mac 上从 SSD 流式运行 105GB 大模型**
 

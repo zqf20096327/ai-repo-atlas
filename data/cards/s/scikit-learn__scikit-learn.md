@@ -1,6 +1,6 @@
 # scikit-learn/scikit-learn
 
-⭐ 68,510 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/scikit-learn/scikit-learn) · [官网](https://scikit-learn.org) · 组织维护
+⭐ 68,530 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/scikit-learn/scikit-learn) · [官网](https://scikit-learn.org) · 组织维护
 
 **Python 机器学习库：提供分类回归聚类等算法**
 

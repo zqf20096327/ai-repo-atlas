@@ -1,6 +1,6 @@
 # ubunye-ai-ecosystems/ubunye_engine
 
-⭐ 16 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ubunye-ai-ecosystems/ubunye_engine) · [官网](https://ubunye-ai-ecosystems.github.io/ubunye_engine/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ubunye-ai-ecosystems/ubunye_engine) · [官网](https://ubunye-ai-ecosystems.github.io/ubunye_engine/) · 组织维护
 
 **配置驱动的 Spark 数据/ML 流水线框架，同一任务多环境运行**
 

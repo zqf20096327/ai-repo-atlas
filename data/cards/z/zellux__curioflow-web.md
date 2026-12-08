@@ -1,6 +1,6 @@
 # zellux/curioflow-web
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
 
 **自托管阅读库：RSS/简报/网页/PDF/播客聚合与 AI 摘要**
 

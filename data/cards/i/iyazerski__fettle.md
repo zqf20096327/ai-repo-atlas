@@ -1,6 +1,6 @@
 # iyazerski/fettle
 
-⭐ 5 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/iyazerski/fettle) · [官网](https://iyazerski.github.io/fettle/) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iyazerski/fettle) · [官网](https://iyazerski.github.io/fettle/) · 个人维护
 
 **macOS 全局快捷键语法修正/改写/翻译/听写工具，本地运行**
 

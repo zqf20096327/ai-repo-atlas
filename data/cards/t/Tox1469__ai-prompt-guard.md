@@ -1,6 +1,6 @@
 # Tox1469/ai-prompt-guard
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Tox1469/ai-prompt-guard) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Tox1469/ai-prompt-guard) · 个人维护
 
 **LLM 应用的提示注入检测库，按权重累计并锁定用户**
 

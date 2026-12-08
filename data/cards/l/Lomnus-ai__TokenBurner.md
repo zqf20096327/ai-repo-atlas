@@ -1,6 +1,6 @@
 # Lomnus-ai/TokenBurner
 
-⭐ 175 · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Lomnus-ai/TokenBurner) · 组织维护
+⭐ 176 · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Lomnus-ai/TokenBurner) · 组织维护
 
 **Claude Code 技能：按需在扩展思考中消耗 token 的负载工具**
 

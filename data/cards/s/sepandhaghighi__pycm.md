@@ -1,6 +1,6 @@
 # sepandhaghighi/pycm
 
-⭐ 1,506 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sepandhaghighi/pycm) · [官网](http://pycm.io) · 个人维护
+⭐ 1,506 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sepandhaghighi/pycm) · [官网](http://pycm.io) · 个人维护
 
 **多分类混淆矩阵 Python 库：分类模型评估指标计算**
 

@@ -1,6 +1,6 @@
 # Bredrumb/TomoriBot
 
-⭐ 70 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://docs.tomoribot.app) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://docs.tomoribot.app) · 个人维护 · 中文 README
 
 **自托管 Discord 个人 AI 助手：记忆、多人格、工具调用**
 

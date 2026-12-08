@@ -1,6 +1,6 @@
 # sergeeey/Claude-cod-top-2026
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sergeeey/Claude-cod-top-2026) · [官网](https://github.com/sergeeey/Claude-cod-top-2026#readme) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sergeeey/Claude-cod-top-2026) · [官网](https://github.com/sergeeey/Claude-cod-top-2026#readme) · 个人维护 · 中文 README
 
 **为 Claude Code 加证据标记与审计门槛的开发配置层**
 

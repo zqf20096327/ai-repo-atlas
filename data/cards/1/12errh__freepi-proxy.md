@@ -1,6 +1,6 @@
 # 12errh/freepi-proxy
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/12errh/freepi-proxy) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/12errh/freepi-proxy) · 个人维护
 
 **面向编码 Agent 的本地免费推理代理：OpenAI/Anthropic 兼容接口+仪表盘**
 

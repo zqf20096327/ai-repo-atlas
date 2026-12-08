@@ -1,10 +1,10 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,099 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护
+⭐ 6,099 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护
 
-**macOS 菜单栏多功能控制中心，含 AI Agent 与远程控制**
+**macOS 菜单栏一体化控制中心：开关、监控、快捷指令与 AI 功能**
 
-把隐藏桌面图标、深色模式、保持唤醒、刘海管理等日常 macOS 控制集中到一个可定制的菜单栏应用；支持增删和排序开关、绑定快捷键、以桌面小组件形式放置控件。功能还包括按计划自动执行开关与 Shortcut 的 Schedules、每应用音量与均衡器的 Sound Mixer、屏幕截图/录屏集合与标注、Xcode 缓存清理、App 卸载器、桌面宠物（可用所选模型生成皮肤，并在 Codex/Claude Code 工作时做出动画反馈），以及通过 OnlyRemote 从 iPhone/iPad 控制本机。通过 Homebrew 或 DMG 安装。
+面向 macOS 用户的菜单栏工具，将隐藏桌面图标、切换外观、保持唤醒、刘海管理等日常控制整合为一个可定制的应用，支持增删排序开关、绑定快捷键、以桌面小组件呈现。附带功能包括：按计划自动执行开关的 Schedules、每应用音量与 10 段均衡器的 Sound Mixer、DDC/CI 亮度控制、截图与录屏收集编辑、Xcode 清理与应用卸载、iOS 远程控制（OnlyRemote）。AI 相关为可选功能：桌面宠物支持 AI 生成皮肤，宠物可在 Codex/Claude Code 工作时呈现动画，并提供 Codex/Claude Usage 标签页。通过 Homebrew 或 DMG 安装。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可增删排序的菜单栏开关，支持快捷键、桌面小组件与计划任务
-- 桌面宠物支持 AI 生成皮肤，可随 Codex/Claude Code 任务状态动画
-- Sound Mixer 提供每应用 10 段均衡器与多输出路由；Brightness 支持 DDC/CI 外接显示器控制
-- OnlyRemote 可从 iPhone/iPad 远程控制 Mac
+- 内置 40+ 系统开关，支持增删排序与快捷键绑定
+- Sound Mixer 提供每应用音量、均衡器与多设备输出路由
+- 桌面宠物支持 AI 生成皮肤并在 Codex/Claude Code 工作时动画反馈
+- OnlyRemote 支持从 iPhone/iPad 远程控制
 
 ## 适用场景
 
-- 统一管理 macOS 菜单栏的日常开关与快捷键
-- 定时自动执行静音、清倒垃圾、调暗屏幕等任务
-- 在 iPhone/iPad 上远程控制 Mac
-- 用 AI 生成个性化桌面宠物皮肤并跟踪 AI 编程任务状态
+- 集中管理 macOS 菜单栏开关与快捷指令
+- 定时自动化执行屏幕调暗、清空废纸篓等操作
+- 按应用调节音量与均衡器
+- 从 iPad 远程控制 Mac 开关与查看截图
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:桌面工具/效率
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `96e60525688f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `070c0560867f` · [字段定义](../../DATASET.md)*

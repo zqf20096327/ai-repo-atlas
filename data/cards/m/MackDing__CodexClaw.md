@@ -1,6 +1,6 @@
 # MackDing/CodexClaw
 
-⭐ 35 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/MackDing/CodexClaw) · [官网](https://opc.ren) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/MackDing/CodexClaw) · [官网](https://opc.ren) · 个人维护 · 中文 README
 
 **通过 Telegram 远程操控 Codex 的 bot，带 MCP 路由与多代理编排**
 

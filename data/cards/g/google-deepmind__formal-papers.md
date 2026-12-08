@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers
 
-⭐ 828 · Lean · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
+⭐ 1,296 · Lean · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
 
 **面向数学与计算机科学研究者的 Lean 4 论文形式化集合与共享库**
 

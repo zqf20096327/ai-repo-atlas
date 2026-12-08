@@ -1,6 +1,6 @@
 # joseferben/hands-please
 
-⭐ 32 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/joseferben/hands-please) · 个人维护
+⭐ 32 · TypeScript · 推送 2026-12-08 · [GitHub](https://github.com/joseferben/hands-please) · 个人维护
 
 **监控代码注释并后台运行编码 agent 的 CLI 工具**
 

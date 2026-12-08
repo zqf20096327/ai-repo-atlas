@@ -1,6 +1,6 @@
 # google-deepmind/hope
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/hope) · [官网](https://arxiv.org/abs/2607.21366) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/hope) · [官网](https://arxiv.org/abs/2607.21366) · 组织维护
 
 **深度网络数据免依赖渐进压缩与迁移微调的参考实现（HOPE/DEFT）**
 

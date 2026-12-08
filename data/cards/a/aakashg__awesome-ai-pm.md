@@ -1,6 +1,6 @@
 # aakashg/awesome-ai-pm
 
-⭐ 36 · MIT · 推送 2026-03-03 · [GitHub](https://github.com/aakashg/awesome-ai-pm) · [官网](https://www.news.aakashg.com) · 个人维护
+⭐ 37 · MIT · 推送 2026-03-03 · [GitHub](https://github.com/aakashg/awesome-ai-pm) · [官网](https://www.news.aakashg.com) · 个人维护
 
 **AI 产品经理策展知识清单：框架、工具、技能与资源**
 

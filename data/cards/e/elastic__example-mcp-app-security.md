@@ -1,6 +1,6 @@
 # elastic/example-mcp-app-security
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/elastic/example-mcp-app-security) · [官网](https://modelcontextprotocol.io/extensions/apps/overview) · 组织维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/elastic/example-mcp-app-security) · [官网](https://modelcontextprotocol.io/extensions/apps/overview) · 组织维护
 
 **为 SOC 分析师在 Claude/Cursor 内提供交互式安全运营面板的 MCP 应用**
 

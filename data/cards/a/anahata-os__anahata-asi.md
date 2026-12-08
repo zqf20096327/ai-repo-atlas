@@ -1,6 +1,6 @@
 # anahata-os/anahata-asi
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/anahata-os/anahata-asi) · [官网](http://asi.anahata.uno) · 个人维护
+⭐ 29 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anahata-os/anahata-asi) · [官网](http://asi.anahata.uno) · 个人维护
 
 **纯 Java 的气隙 ASI/AGI 容器与 agent 运行时**
 

@@ -1,6 +1,6 @@
 # mrdandelion6/learn-to-code
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-07-09 · [GitHub](https://github.com/mrdandelion6/learn-to-code) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mrdandelion6/learn-to-code) · 个人维护
 
 **个人编程语言与计算机科学学习笔记集合**
 

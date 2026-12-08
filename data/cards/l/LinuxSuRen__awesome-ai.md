@@ -1,6 +1,6 @@
 # LinuxSuRen/awesome-ai
 
-⭐ 18 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/LinuxSuRen/awesome-ai) · [官网](https://linuxsuren.github.io/awesome-ai/) · 个人维护 · 中文 README
+⭐ 19 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/LinuxSuRen/awesome-ai) · [官网](https://linuxsuren.github.io/awesome-ai/) · 个人维护 · 中文 README
 
 **AI 工具分类收录清单：对话、编程、开发、图像生成等 82+ 条**
 

@@ -1,6 +1,6 @@
 # SAP/project-aegis
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SAP/project-aegis) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP/project-aegis) · 组织维护
 
 **为 AI 工作流提供可组合 guardrail 的 Python 库**
 

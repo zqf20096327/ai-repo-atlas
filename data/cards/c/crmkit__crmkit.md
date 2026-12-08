@@ -1,6 +1,6 @@
 # crmkit/crmkit
 
-⭐ 44 · Go · MIT · 推送 2026-08-13 · [GitHub](https://github.com/crmkit/crmkit) · [官网](https://crmkit.ai) · 组织维护
+⭐ 45 · Go · MIT · 推送 2026-08-13 · [GitHub](https://github.com/crmkit/crmkit) · [官网](https://crmkit.ai) · 组织维护
 
 **面向 AI agent 的无界面 CRM 后端：纯 HTTP API 驱动**
 

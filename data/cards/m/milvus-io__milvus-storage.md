@@ -1,6 +1,6 @@
 # milvus-io/milvus-storage
 
-⭐ 57 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护 · 中文 README
+⭐ 57 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护 · 中文 README
 
 **面向向量数据库的 Apache Arrow 列式存储引擎**
 

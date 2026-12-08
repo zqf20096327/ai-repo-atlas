@@ -1,10 +1,10 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,495 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,495 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
-**面向开发者/科研的 JAX LLM 训练库，支持预训练与后训练**
+**面向模型训练者的 JAX LLM 预训练与后训练库**
 
-纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 进行训练。内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，支持预训练（可扩展至数万芯片）与后训练（SFT、GRPO、GSPO 等 RL 技术），并提供多模态 VLM 训练。通过 JAX 与 XLA 编译器实现从单机到大型集群的扩展；RL 采样依赖 vLLM。推荐从 PyPI 安装或使用预构建容器镜像。
+纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 进行训练。提供 Gemma、Llama、DeepSeek、Qwen、Mistral、Kimi 等模型库，支持从单主机到数万芯片规模的预训练，以及 SFT、GRPO、GSPO 等后训练技术；RL 采样借助 vLLM，多模态支持 Gemma 3/4 与 Llama 4 VLM。可从 PyPI 安装或使用预构建容器镜像，推荐 Python 3.12；也提供无 GCP 依赖的 decoupled 模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 Gemma、Llama、DeepSeek、Qwen、Mistral 等多家族模型的预训练与后训练
-- SFT 与 GRPO/GSPO 强化学习后训练，多主机 TPU 支持
-- 基于 JAX/XLA，从单主机扩展到数万芯片规模的集群
-- 提供 lm-eval、evalchemy 等评测框架对接与 checkpoint 转换
+- 支持最高数万芯片的分布式预训练与 SFT/GRPO/GSPO 后训练
+- 内置 Gemma、Llama、DeepSeek、Qwen、Kimi、GLM 等多厂商模型实现
+- 支持 Gemma 3/4 与 Llama 4 多模态 VLM 训练
+- 提供 Streaming DiLoCo 跨多 TPU slice 低通信训练
 
 ## 适用场景
 
-- 在 TPU/GPU 上从零预训练自有大模型
-- 对开源或专有模型做 SFT 或强化学习后训练
-- 作为参考实现 fork 后修改来实验模型架构
-- 训练后转换 checkpoint 并用 vLLM 部署服务
+- 在 TPU/GPU 上从零预训练或改造开源大模型
+- 对已有模型做 SFT 或强化学习后训练
+- 训练后导出 checkpoint 用 vLLM 部署服务
+- 在大规模 MoE 模型上做分布式训练实验
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `模型评测` · 领域:评测与运维
+`模型训练` `微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: MaxText is a high performance, highly scalable, open-source LLM library and reference implementation written in pure
 > L11: MaxText provides a library of high performance models to choose from, including Gemma, Llama, DeepSeek, Qwen, and M
-> L102: If you are post-training a model, whether it is proprietary or open source, MaxText provides a scalable framework 
+> L91: MaxText leverages JAX AI libraries and presents a cohesive and comprehensive demonstration of training at scale by 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0ee703317b6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7892fa8115f7` · [字段定义](../../DATASET.md)*

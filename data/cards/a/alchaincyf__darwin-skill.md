@@ -1,6 +1,6 @@
 # alchaincyf/darwin-skill
 
-⭐ 7,169 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alchaincyf/darwin-skill) · [官网](https://www.huasheng.ai/skills/darwin-skill/) · 个人维护 · 中文 README
+⭐ 7,219 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alchaincyf/darwin-skill) · [官网](https://www.huasheng.ai/skills/darwin-skill/) · 个人维护 · 中文 README
 
 **给 Skill 作者的技能自动进化系统：实跑评估、改进、保留或回滚**
 

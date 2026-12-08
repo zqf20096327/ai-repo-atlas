@@ -1,6 +1,6 @@
 # anush008/fastembed-rs
 
-⭐ 1,069 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
+⭐ 1,070 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
 
 **Rust 开发者本地生成向量嵌入与重排序的库**
 

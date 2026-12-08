@@ -1,6 +1,6 @@
 # dondetir/NeuralBridge_mcp
 
-⭐ 50 · Kotlin · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/dondetir/NeuralBridge_mcp) · [官网](https://dondetir.github.io/NeuralBridge_mcp/) · 个人维护
+⭐ 51 · Kotlin · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/dondetir/NeuralBridge_mcp) · [官网](https://dondetir.github.io/NeuralBridge_mcp/) · 个人维护
 
 **MCP 服务器：让 AI agent 直接控制 Android 设备执行自动化操作**
 

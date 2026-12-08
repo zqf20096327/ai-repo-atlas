@@ -1,6 +1,6 @@
 # Terrenceeeee/AI-frontend-engineering-starter
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Terrenceeeee/AI-frontend-engineering-starter) · [官网](https://terrenceeeee.github.io/AI-frontend-engineering-starter/) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Terrenceeeee/AI-frontend-engineering-starter) · [官网](https://terrenceeeee.github.io/AI-frontend-engineering-starter/) · 个人维护 · 中文 README
 
 **前端工程化实战项目集：Vue3+TS 全链路 Demo 与 AI 辅助审查**
 

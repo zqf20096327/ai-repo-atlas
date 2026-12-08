@@ -1,6 +1,6 @@
 # 10xGraph/10xGraph
 
-⭐ 32 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/10xGraph/10xGraph) · [官网](https://10xgraph.com) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/10xGraph/10xGraph) · [官网](https://10xgraph.com) · 组织维护
 
 **构建多 agent AI 系统的 Python 图编排框架，面向生产部署**
 

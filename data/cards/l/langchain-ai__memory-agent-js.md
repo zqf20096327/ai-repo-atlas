@@ -1,6 +1,6 @@
 # langchain-ai/memory-agent-js
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/memory-agent-js) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/memory-agent-js) · 组织维护
 
 **LangGraph.js 记忆型 ReAct Agent 示例：跨会话保存用户偏好**
 

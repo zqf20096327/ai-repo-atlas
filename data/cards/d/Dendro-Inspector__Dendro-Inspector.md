@@ -1,6 +1,6 @@
 # Dendro-Inspector/Dendro-Inspector
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
 
 **面向照片树木识别的多模态 agent 参考实现，核心是证据处理与评测**
 

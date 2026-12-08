@@ -1,6 +1,6 @@
 # koed-labs/koed
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
 
 **为 Codex/Claude Code/Pi 提供本地长期记忆的代理记忆层**
 

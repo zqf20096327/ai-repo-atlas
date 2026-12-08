@@ -1,6 +1,6 @@
 # ana52070/Quick-acp
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ana52070/Quick-acp) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ana52070/Quick-acp) · 个人维护 · 中文 README
 
 **把 AWS Quick 的 Claude 配额桥接到任意 ACP 编辑器的本地代理**
 

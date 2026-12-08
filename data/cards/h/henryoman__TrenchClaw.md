@@ -1,6 +1,6 @@
 # henryoman/TrenchClaw
 
-⭐ 17 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/henryoman/TrenchClaw) · [官网](https://trenchclaw.vercel.app) · 个人维护
+⭐ 18 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/henryoman/TrenchClaw) · [官网](https://trenchclaw.vercel.app) · 个人维护
 
 **面向 Solana 的 agentic AI 运行时：链上交易与研究助手**
 

@@ -1,6 +1,6 @@
 # UCSC-VLAA/OpenEmbed
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
 
 **面向检索开发者的多模态嵌入模型（0.8B–9B，开源数据与权重）**
 

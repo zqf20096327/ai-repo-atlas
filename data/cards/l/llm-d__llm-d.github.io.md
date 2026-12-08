@@ -1,6 +1,6 @@
 # llm-d/llm-d.github.io
 
-⭐ 12 · MDX · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/llm-d/llm-d.github.io) · [官网](https://llm-d.ai) · 组织维护
+⭐ 12 · MDX · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/llm-d/llm-d.github.io) · [官网](https://llm-d.ai) · 组织维护
 
 **llm-d 项目官网与文档站（llm-d.ai）的源码仓库**
 

@@ -1,6 +1,6 @@
 # antgroup/hugescm
 
-⭐ 132 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/antgroup/hugescm) · 组织维护 · 中文 README
+⭐ 132 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/antgroup/hugescm) · 组织维护 · 中文 README
 
 **面向大型仓库与 AI 模型开发的云端版本控制系统**
 

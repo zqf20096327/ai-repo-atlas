@@ -1,6 +1,6 @@
 # xrip/tinycode
 
-⭐ 26 · TypeScript · 推送 2026-01-11 · [GitHub](https://github.com/xrip/tinycode) · 个人维护
+⭐ 27 · TypeScript · 推送 2026-01-11 · [GitHub](https://github.com/xrip/tinycode) · 个人维护
 
 **单文件 AI 编程助手，调用 Claude 完成代码读写与命令执行**
 

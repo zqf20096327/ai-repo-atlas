@@ -1,6 +1,6 @@
 # putbullet/firearms-detection-system
 
-⭐ 11 · Python · MIT · 推送 2025-12-22 · [GitHub](https://github.com/putbullet/firearms-detection-system) · 个人维护
+⭐ 12 · Python · MIT · 推送 2025-12-22 · [GitHub](https://github.com/putbullet/firearms-detection-system) · 个人维护
 
 **结合枪支检测与姿态估计的实时持枪者检测系统**
 

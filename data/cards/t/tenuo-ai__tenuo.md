@@ -1,6 +1,6 @@
 # tenuo-ai/tenuo
 
-⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
 
 **为 AI Agent 提供任务级加密授权：限定工具与参数范围**
 

@@ -1,6 +1,6 @@
 # onnx/onnx
 
-⭐ 21,820 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/onnx/onnx) · [官网](https://onnx.ai/) · 组织维护
+⭐ 21,826 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/onnx/onnx) · [官网](https://onnx.ai/) · 组织维护
 
 **面向 AI 开发者的开源模型交换格式与互操作标准库**
 

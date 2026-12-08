@@ -1,6 +1,6 @@
 # loayabdalslam/NeuroOS
 
-⭐ 75 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/loayabdalslam/NeuroOS) · 个人维护
+⭐ 76 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/loayabdalslam/NeuroOS) · 个人维护
 
 **以 agent 为核心的本地桌面操作环境：14 个应用由一个 agent 循环驱动**
 

@@ -1,6 +1,6 @@
 # DannyVanpoucke/LSSVMlib
 
-⭐ 41 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DannyVanpoucke/LSSVMlib) · [官网](https://dannyvanpoucke.be/building-scikit-learn-regressor-lssvm-en/) · 个人维护
+⭐ 41 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DannyVanpoucke/LSSVMlib) · [官网](https://dannyvanpoucke.be/building-scikit-learn-regressor-lssvm-en/) · 个人维护
 
 **兼容 scikit-learn API 的 LS-SVM 机器学习 Python 库**
 

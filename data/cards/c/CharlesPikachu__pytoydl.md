@@ -1,6 +1,6 @@
 # CharlesPikachu/pytoydl
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/CharlesPikachu/pytoydl) · [官网](https://pytoydl.readthedocs.io/zh/latest/) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/CharlesPikachu/pytoydl) · [官网](https://pytoydl.readthedocs.io/zh/latest/) · 个人维护 · 中文 README
 
 **基于 numpy 的玩具深度学习框架，附系列实现教程**
 

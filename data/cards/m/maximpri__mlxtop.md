@@ -1,6 +1,6 @@
 # maximpri/mlxtop
 
-⭐ 160 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
+⭐ 162 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
 **本地 LLM 推理引擎的跨平台监控 TUI：看内存/GPU/吞吐瓶颈**
 

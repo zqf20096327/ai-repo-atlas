@@ -1,6 +1,6 @@
 # steven-jianhao-li/zotero-AI-Butler
 
-⭐ 1,926 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/steven-jianhao-li/zotero-AI-Butler) · [官网](https://github.com/steven-jianhao-li/zotero-AI-Butler/releases) · 个人维护 · 中文 README
+⭐ 1,927 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/steven-jianhao-li/zotero-AI-Butler) · [官网](https://github.com/steven-jianhao-li/zotero-AI-Butler/releases) · 个人维护 · 中文 README
 
 **Zotero 插件：自动用大模型精读文献库论文并生成笔记**
 

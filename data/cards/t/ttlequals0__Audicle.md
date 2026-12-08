@@ -1,6 +1,6 @@
 # ttlequals0/Audicle
 
-⭐ 109 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
+⭐ 110 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
 
 **自托管服务：把保存的文章转成个人播客订阅源**
 

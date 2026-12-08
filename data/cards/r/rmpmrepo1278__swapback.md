@@ -1,6 +1,6 @@
 # rmpmrepo1278/swapback
 
-⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/rmpmrepo1278/swapback) · [官网](https://pypi.org/project/swapback/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rmpmrepo1278/swapback) · [官网](https://pypi.org/project/swapback/) · 个人维护
 
 **本地代理：把 PII 替换为占位符后再发给 LLM，回复中还原**
 

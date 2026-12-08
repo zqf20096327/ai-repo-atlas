@@ -1,6 +1,6 @@
 # Asutorufa/dictdeck
 
-⭐ 73 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/Asutorufa/dictdeck) · 个人维护 · 中文 README
+⭐ 73 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/Asutorufa/dictdeck) · 个人维护 · 中文 README
 
 **自托管 AI 词典与翻译应用，含生词本、记忆卡与 Telegram bot**
 

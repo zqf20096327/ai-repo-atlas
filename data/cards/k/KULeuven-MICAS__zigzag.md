@@ -1,6 +1,6 @@
 # KULeuven-MICAS/zigzag
 
-⭐ 211 · C++ · MIT · 推送 2026-11-06 · [GitHub](https://github.com/KULeuven-MICAS/zigzag) · [官网](https://kuleuven-micas.github.io/zigzag/) · 组织维护
+⭐ 211 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KULeuven-MICAS/zigzag) · [官网](https://kuleuven-micas.github.io/zigzag/) · 组织维护
 
 **面向 DL 加速器的架构-映射设计空间探索框架**
 

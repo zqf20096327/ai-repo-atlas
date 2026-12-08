@@ -1,6 +1,6 @@
 # ModuRL/ModuRL
 
-⭐ 34 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ModuRL/ModuRL) · [官网](https://modurl.dev) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModuRL/ModuRL) · [官网](https://modurl.dev) · 个人维护
 
 **Rust 深度强化学习训练框架：算法、环境、模型一体化**
 

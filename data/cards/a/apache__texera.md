@@ -1,6 +1,6 @@
 # apache/texera
 
-⭐ 344 · Scala · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/texera) · [官网](https://texera.apache.org/) · 组织维护
+⭐ 346 · Scala · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/apache/texera) · [官网](https://texera.apache.org/) · 组织维护
 
 **给数据分析师提供 AI 智能体辅助的可视化数据科学工作流平台**
 

@@ -1,6 +1,6 @@
 # hybroai/a2a-adapter
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
+⭐ 110 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
 
 **把各种 agent 框架与本地 agent 包装成 A2A 协议服务器的 SDK/CLI**
 

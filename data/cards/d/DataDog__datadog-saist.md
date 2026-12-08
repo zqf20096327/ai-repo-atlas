@@ -1,6 +1,6 @@
 # DataDog/datadog-saist
 
-⭐ 111 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/DataDog/datadog-saist) · [官网](https://docs.datadoghq.com/security/code_security/) · 组织维护
+⭐ 111 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/DataDog/datadog-saist) · [官网](https://docs.datadoghq.com/security/code_security/) · 组织维护
 
 **AI-native SAST 工具：用 LLM 扫描代码漏洞**
 

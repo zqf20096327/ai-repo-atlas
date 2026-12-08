@@ -1,6 +1,6 @@
 # rohasnagpal/legal-ai-skills
 
-⭐ 225 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/rohasnagpal/legal-ai-skills) · 个人维护
+⭐ 226 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rohasnagpal/legal-ai-skills) · 个人维护
 
 **在 Claude Code/Codex 中搭建多角色 AI 法律事务所的技能插件**
 

@@ -1,6 +1,6 @@
 # marimo-team/codemirror-ai
 
-⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/marimo-team/codemirror-ai) · [官网](https://marimo-team.github.io/codemirror-ai/) · 组织维护
+⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/marimo-team/codemirror-ai) · [官网](https://marimo-team.github.io/codemirror-ai/) · 组织维护
 
 **为 CodeMirror 编辑器添加 AI 内联编辑与补全的扩展**
 

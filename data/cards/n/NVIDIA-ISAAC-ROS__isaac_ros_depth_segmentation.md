@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_depth_segmentation
 
-⭐ 56 · C++ · Apache-2.0 · 推送 2025-12-11 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_depth_segmentation) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器人开发者用 Bi3D 做立体深度分割与避障**
 
@@ -11,7 +11,7 @@ NVIDIA Isaac ROS 系列中的深度分割包：isaac_ros_bi3d 使用 Bi3D DNN �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/FoundryLocalAndroid
 
-⭐ 105 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/microsoft/FoundryLocalAndroid) · 组织维护
+⭐ 108 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/microsoft/FoundryLocalAndroid) · 组织维护
 
 **Android 端侧生成式 AI 推理 SDK，无需云端运行模型**
 

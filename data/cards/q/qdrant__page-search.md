@@ -1,6 +1,6 @@
 # qdrant/page-search
 
-⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
+⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
 
 **驱动 qdrant.tech 文档站的语义搜索服务与索引器**
 

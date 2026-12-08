@@ -1,6 +1,6 @@
 # Aiden-ML/Vera-Harness
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
 
 **模块化 Agent Harness：组合模型、工具、记忆与子智能体执行编码任务**
 

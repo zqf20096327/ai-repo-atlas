@@ -1,6 +1,6 @@
 # moyangzhan/langchain4j-aideepin
 
-⭐ 1,411 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/moyangzhan/langchain4j-aideepin) · [官网](http://www.aideepin.com) · 组织维护 · 中文 README
+⭐ 1,413 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/moyangzhan/langchain4j-aideepin) · [官网](http://www.aideepin.com) · 组织维护 · 中文 README
 
 **面向企业快速搭建智能助手的 AI 应用平台**
 

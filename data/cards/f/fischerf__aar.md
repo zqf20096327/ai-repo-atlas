@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **开源编码代理框架：本地/多提供商运行 CLI/TUI/IDE 中的 agent**
 

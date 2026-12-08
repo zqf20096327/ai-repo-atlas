@@ -1,6 +1,6 @@
 # hopoduck/agent-toast
 
-⭐ 26 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hopoduck/agent-toast) · [官网](https://github.com/hopoduck/agent-toast/releases/latest) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hopoduck/agent-toast) · [官网](https://github.com/hopoduck/agent-toast/releases/latest) · 个人维护
 
 **给终端 AI 编码代理用户的桌面通知工具：代理需要你时点击回到终端**
 

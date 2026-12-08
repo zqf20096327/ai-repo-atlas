@@ -1,6 +1,6 @@
 # praxis-proxy/praxis
 
-⭐ 128 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/praxis-proxy/praxis) · [官网](https://praxis.fast) · 组织维护
+⭐ 128 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/praxis-proxy/praxis) · [官网](https://praxis.fast) · 组织维护
 
 **给开发者构建代理服务器的 Rust 框架**
 

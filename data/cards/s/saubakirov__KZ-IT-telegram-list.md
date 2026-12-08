@@ -1,6 +1,6 @@
 # saubakirov/KZ-IT-telegram-list
 
-⭐ 147 · Python · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/saubakirov/KZ-IT-telegram-list) · [官网](https://saubakirov.github.io/KZ-IT-telegram-list/) · 个人维护
+⭐ 148 · Python · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/saubakirov/KZ-IT-telegram-list) · [官网](https://saubakirov.github.io/KZ-IT-telegram-list/) · 个人维护
 
 **哈萨克斯坦 IT 与创业 Telegram 社区名录（42群·36频道·4机器人）**
 

@@ -1,6 +1,6 @@
 # loop-js/loop.js
 
-⭐ 138 · TypeScript · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/loop-js/loop.js) · [官网](https://loop-js.mintlify.site/) · 组织维护
+⭐ 137 · TypeScript · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/loop-js/loop.js) · [官网](https://loop-js.mintlify.site/) · 组织维护
 
 **面向开发者的循环工程框架：目标驱动多轮 agent 运行直至独立验证通过**
 

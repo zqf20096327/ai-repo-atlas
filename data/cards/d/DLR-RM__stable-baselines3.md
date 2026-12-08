@@ -1,6 +1,6 @@
 # DLR-RM/stable-baselines3
 
-⭐ 14,110 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DLR-RM/stable-baselines3) · [官网](https://stable-baselines3.readthedocs.io) · 组织维护
+⭐ 14,112 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DLR-RM/stable-baselines3) · [官网](https://stable-baselines3.readthedocs.io) · 组织维护
 
 **给 RL 研究者与工程团队提供的 PyTorch 强化学习算法实现库**
 

@@ -1,6 +1,6 @@
 # dralgroup/mlatom
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dralgroup/mlatom) · [官网](http://mlatom.com) · 组织维护 · 中文 README
+⭐ 177 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dralgroup/mlatom) · [官网](http://mlatom.com) · 组织维护 · 中文 README
 
 **科研人员的机器学习+量子化学原子模拟软件包**
 

@@ -1,10 +1,10 @@
 # huggingface/diffusers
 
-⭐ 35,048 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护
+⭐ 35,064 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护
 
-**为开发者提供 PyTorch 扩散模型的推理与训练工具库**
+**面向开发者的 PyTorch 扩散模型推理与训练工具箱**
 
-Hugging Face 维护的 PyTorch 扩散模型库，覆盖图像、音频与分子 3D 结构的生成任务。核心由三部分组成：数行代码即可运行的推理 pipeline、可互换的噪声调度器、可组合搭建自定义系统的预训练模型模块。README 提供 pip/conda 安装方式、文本生成图像的快速上手示例，并列出文本生成图像、图生图、修复、超分辨率等任务对应的 pipeline 与 Hub 上的 30,000+ 检查点入口。设计取向为可用性与可定制性，并提示贡献者参考 .ai/ 目录的 AI agent 约定。
+Hugging Face 维护的扩散模型库，覆盖图像、音频及分子 3D 结构生成任务，同时支持推理与训练两种使用路径。三个核心组件：几行代码即可运行推理的扩散 pipeline、可互换的噪声调度器、可组合搭建自定义扩散系统的预训练模型模块。用户可从 Hub 加载 30,000+ 检查点，文档按加载、模块化构建、推理优化、训练等主题组织。README 声明设计取向为易用性与可定制性优先。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ Hugging Face 维护的 PyTorch 扩散模型库，覆盖图像、音频与分子 
 
 ## 能力要点
 
-- 提供数行代码完成推理的 diffusion pipeline 与 30,000+ 预训练检查点加载
-- 噪声调度器可互换，预训练模型可作为组件组合搭建自定义扩散系统
-- 覆盖文本生成图像、图生图、修复、超分辨率等任务及对应 pipeline 清单
-- 提供面向 AI agent 的贡献约定（.ai/ 目录、claude plugin 安装）
+- 预训练扩散 pipeline，少量代码完成推理
+- 可互换噪声调度器，调节扩散速度与输出质量
+- 预训练模型可作为模块组合成自定义扩散系统
+- 提供训练指南，支持自训练扩散模型
 
 ## 适用场景
 
-- 用几行代码加载预训练扩散模型生成图像
-- 训练自己的扩散模型或搭建自定义端到端生成系统
-- 按任务查找 Stable Diffusion、ControlNet、DDPM 等模型与 pipeline
+- 加载预训练模型做文生图推理
+- 组合模型与调度器搭建自定义扩散系统
+- 训练面向特定任务的扩散模型
+- 查阅 30,000+ Hub 检查点选择生成模型
 
 ## 场景标签
 
-`图像生成` `视频生成` `模型训练` · 领域:内容生成
+`图像生成` `模型训练` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: 🤗 Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and 
 > L11: - State-of-the-art diffusion pipelines that can be run in inference with just a few lines of code.
-> L74: If you are using an AI agent, please point it at the project conventions in `.ai/` first (install them as a plugin 
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `45d7760fb734` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8fd9f482960a` · [字段定义](../../DATASET.md)*

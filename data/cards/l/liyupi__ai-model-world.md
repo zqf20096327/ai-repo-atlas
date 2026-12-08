@@ -1,6 +1,6 @@
 # liyupi/ai-model-world
 
-⭐ 290 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/liyupi/ai-model-world) · [官网](https://bilibili.com/toy/ai-model-world) · 个人维护 · 中文 README
+⭐ 291 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/liyupi/ai-model-world) · [官网](https://bilibili.com/toy/ai-model-world) · 个人维护 · 中文 README
 
 **把 556 个大模型拟人化为像素小人的可视化站点**
 

@@ -1,6 +1,6 @@
 # Endrx2008/skorpion_os
 
-⭐ 17 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Endrx2008/skorpion_os) · [官网](https://skossite.pages.dev) · 个人维护
+⭐ 17 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Endrx2008/skorpion_os) · [官网](https://skossite.pages.dev) · 个人维护
 
 **内置本地 AI 助手的轻量级 Linux 发行版**
 

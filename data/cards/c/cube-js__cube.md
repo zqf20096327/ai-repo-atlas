@@ -1,6 +1,6 @@
 # cube-js/cube
 
-⭐ 21,343 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/cube-js/cube) · [官网](https://cube.dev) · 组织维护
+⭐ 21,351 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/cube-js/cube) · [官网](https://cube.dev) · 组织维护
 
 **开源语义层：统一指标定义，供 BI、应用与 AI agent 调用**
 

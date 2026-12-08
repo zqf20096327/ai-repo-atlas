@@ -1,6 +1,6 @@
 # iMerica/kubeclaw
 
-⭐ 41 · Go · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/iMerica/kubeclaw) · [官网](https://kubeclaw.ai) · 个人维护
+⭐ 41 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iMerica/kubeclaw) · [官网](https://kubeclaw.ai) · 个人维护
 
 **在 Kubernetes 上生产化部署 OpenClaw 的 Helm chart**
 

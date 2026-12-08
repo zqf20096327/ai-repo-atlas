@@ -1,6 +1,6 @@
 # AgriciDaniel/planckatron-claude-code
 
-⭐ 33 · PowerShell · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/planckatron-claude-code) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 34 · PowerShell · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/planckatron-claude-code) · [官网](https://agricidaniel.com) · 个人维护
 
 **Claude Code 的多 agent 并行编排技能（SKILL.md）**
 

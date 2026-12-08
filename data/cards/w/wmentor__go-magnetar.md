@@ -1,6 +1,6 @@
 # wmentor/go-magnetar
 
-⭐ 31 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
 **Go 单二进制 AI 聊天 agent：接入任意 OpenAI 兼容 LLM，带工具与 RAG**
 

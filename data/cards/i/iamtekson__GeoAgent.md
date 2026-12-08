@@ -1,6 +1,6 @@
 # iamtekson/GeoAgent
 
-⭐ 50 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/iamtekson/GeoAgent) · [官网](https://plugins.qgis.org/plugins/geo_agent/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/iamtekson/GeoAgent) · [官网](https://plugins.qgis.org/plugins/geo_agent/) · 个人维护
 
 **QGIS 插件：用自然语言执行地理空间分析流程**
 

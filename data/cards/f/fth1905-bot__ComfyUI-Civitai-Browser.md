@@ -1,6 +1,6 @@
 # fth1905-bot/ComfyUI-Civitai-Browser
 
-⭐ 29 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) · 个人维护
 
 **ComfyUI 内浏览 Civitai 工作流与模型并一键配齐的扩展**
 

@@ -1,6 +1,6 @@
 # AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects
 
-⭐ 111 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects) · 个人维护
 
 **面向工程师的 GenAI 生产化学习路线图与项目集**
 

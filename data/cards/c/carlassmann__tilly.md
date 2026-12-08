@@ -1,6 +1,6 @@
 # carlassmann/tilly
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
 
 **离线优先的关系日志 PWA，带 AI 助手记录人际往来**
 

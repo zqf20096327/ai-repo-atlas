@@ -1,10 +1,10 @@
 # asgeirtj/system_prompts_leaks
 
-⭐ 74,202 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
+⭐ 74,253 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
 
-**主流 AI 聊天产品泄露系统提示词的汇集仓库**
+**收录主流 AI 聊天产品泄露系统提示词的资料库**
 
-按厂商与产品组织多家 AI 产品的系统提示词存档，覆盖 Anthropic Claude/Claude Code、OpenAI ChatGPT/Codex、Google Gemini/Antigravity、xAI Grok、Meta Muse、Perplexity、Cursor 等，保留 2025 年 5 月以来的各历史版本，并以表格形式给出每条提示词的链接。内容按“最近更新”清单滚动维护，含已弃用产品专区。仓库自述被媒体报道与多篇学术论文引用。仅提供文本资料与链接，不含可运行程序。
+按厂商与产品组织的泄露系统提示词档案库，覆盖 ChatGPT/Claude/Gemini/Grok 等聊天产品及 Claude Code、Codex、Cursor 等编码工具，按版本归档（含 2025 年 5 月以来各版本），持续更新并区分新增、旧版本与弃用条目。无安装与运行环节，以 Markdown 文件形式阅读。被媒体报道与学术论文引用为资料来源，读者为研究提示词行为的研究者与开发者。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@
 
 ## 能力要点
 
-- 按厂商-产品两级结构组织，覆盖约二十家 AI 产品的系统提示词
-- 保留各产品历史版本的提示词（自述自 2025 年 5 月起）
-- 设最近更新表格与已弃用产品专区
-- 自述被华盛顿邮报、Simon Willison 及多篇学术论文引用
+- 覆盖 20 余款产品的系统提示词，按厂商/产品/版本组织
+- 保留历史版本并存档弃用产品的提示词
+- 持续更新近期新增条目并附变更日期与链接
+- 被媒体报道及多篇学术论文引用为资料来源
 
 ## 适用场景
 
-- 查阅某款聊天机器人的系统提示词原文
-- 研究各版本提示词的演变过程
-- 为提示词工程与学术研究提供语料
+- 查阅某款聊天机器人当前或历史版本的系统提示词
+- 研究各厂商提示词写法与安全策略的演变
+- 论文写作时引用泄露提示词的原始文本
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # System Prompts Leaks
 > L5: Claude · Claude Code · ChatGPT · Codex · Gemini · Antigravity · Grok · Muse · Perplexity · Cursor · Mistral · Kimi ·
+> L25: |What|Date|Link|
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e1a0c6fc1d71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a019d27d3c70` · [字段定义](../../DATASET.md)*

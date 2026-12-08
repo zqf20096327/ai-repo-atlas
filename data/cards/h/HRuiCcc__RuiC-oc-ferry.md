@@ -1,6 +1,6 @@
 # HRuiCcc/RuiC-oc-ferry
 
-⭐ 784 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/HRuiCcc/RuiC-oc-ferry) · 个人维护 · 中文 README
+⭐ 786 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/HRuiCcc/RuiC-oc-ferry) · 个人维护 · 中文 README
 
 **把 OpenCode 免费模型转发给 WorkBuddy/DSH 的托盘工具**
 

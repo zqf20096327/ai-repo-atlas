@@ -1,6 +1,6 @@
 # datamllab/HarborRL
 
-⭐ 432 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/datamllab/HarborRL) · 组织维护 · 中文 README
+⭐ 447 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/datamllab/HarborRL) · 组织维护 · 中文 README
 
 **轻量级 Agent 强化学习训练框架：在沙箱可验证任务上训练工具使用型 Agent**
 

@@ -1,6 +1,6 @@
 # jinchenma94/jinchenma-ai-video-editing
 
-⭐ 89 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护 · 中文 README
 
 **给 AI Agent 用的中文口播视频剪辑 Skill，产出字幕版或动效成片**
 

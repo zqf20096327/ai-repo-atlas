@@ -1,6 +1,6 @@
 # Darkatse/Enco
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Darkatse/Enco) · [官网](https://enco.sh/) · 个人维护 · 中文 README
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Darkatse/Enco) · [官网](https://enco.sh/) · 个人维护 · 中文 README
 
 **个人专属、自维护的常驻 AI 代理（Rust 内核 + WASM 插件）**
 

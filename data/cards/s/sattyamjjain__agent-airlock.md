@@ -1,6 +1,6 @@
 # sattyamjjain/agent-airlock
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://sattyamjjain.github.io/agent-airlock/) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://sattyamjjain.github.io/agent-airlock/) · 个人维护
 
 **AI agent 工具调用的进程内契约校验层，默认拒绝**
 

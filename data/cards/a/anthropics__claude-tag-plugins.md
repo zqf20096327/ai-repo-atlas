@@ -1,6 +1,6 @@
 # anthropics/claude-tag-plugins
 
-⭐ 81 · Shell · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/anthropics/claude-tag-plugins) · 组织维护
+⭐ 82 · Shell · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/anthropics/claude-tag-plugins) · 组织维护
 
 **将 Claude agent 接入常见 SaaS 服务的官方插件集合**
 

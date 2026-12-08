@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-embed
 
-⭐ 195 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-embed) · [官网](https://anythingllm.com) · 组织维护
+⭐ 195 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-embed) · [官网](https://anythingllm.com) · 组织维护
 
 **为 AnythingLLM 工作区生成可嵌入网站的聊天挂件**
 

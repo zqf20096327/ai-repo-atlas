@@ -1,6 +1,6 @@
 # 7wdn/7paws
 
-⭐ 217 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/7wdn/7paws) · 个人维护 · 中文 README
+⭐ 225 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/7wdn/7paws) · 个人维护 · 中文 README
 
 **Windows/macOS 3D 桌面小猫桌宠，支持 AI 定制专属猫咪**
 

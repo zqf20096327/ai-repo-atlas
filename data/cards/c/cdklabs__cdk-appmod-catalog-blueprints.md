@@ -1,6 +1,6 @@
 # cdklabs/cdk-appmod-catalog-blueprints
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cdklabs/cdk-appmod-catalog-blueprints) · [官网](https://cdklabs.github.io/cdk-appmod-catalog-blueprints/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cdklabs/cdk-appmod-catalog-blueprints) · [官网](https://cdklabs.github.io/cdk-appmod-catalog-blueprints/) · 组织维护
 
 **面向 AWS 的用例驱动 CDK 蓝图库：AI 聊天/文档处理等方案快速部署**
 

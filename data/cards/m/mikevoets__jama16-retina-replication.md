@@ -1,6 +1,6 @@
 # mikevoets/jama16-retina-replication
 
-⭐ 118 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mikevoets/jama16-retina-replication) · [官网](https://doi.org/10.1371/journal.pone.0217541) · 个人维护
+⭐ 118 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mikevoets/jama16-retina-replication) · [官网](https://doi.org/10.1371/journal.pone.0217541) · 个人维护
 
 **复现 JAMA 2016 糖尿病视网膜病变检测研究的代码**
 

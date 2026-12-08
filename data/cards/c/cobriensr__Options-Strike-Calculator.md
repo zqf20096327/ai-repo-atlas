@@ -1,6 +1,6 @@
 # cobriensr/Options-Strike-Calculator
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/cobriensr/Options-Strike-Calculator) · [官网](https://theta-options.com/) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/cobriensr/Options-Strike-Calculator) · [官网](https://theta-options.com/) · 个人维护
 
 **0DTE SPX 期权分析平台：定价、策略计算与 AI 图表分析**
 

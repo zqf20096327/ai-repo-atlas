@@ -1,6 +1,6 @@
 # ish-harness/ish-harness
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ish-harness/ish-harness) · [官网](https://ish-harness.github.io/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ish-harness/ish-harness) · [官网](https://ish-harness.github.io/) · 个人维护
 
 **给开发者的 Rust agent 运行时与持久化工作流引擎（6 语言 SDK）**
 

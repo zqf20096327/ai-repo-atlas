@@ -1,6 +1,6 @@
 # miounet11/life-kline
 
-⭐ 497 · TypeScript · Apache-2.0 · 推送 2025-12-22 · [GitHub](https://github.com/miounet11/life-kline) · [官网](https://www.life-kline.com) · 组织维护 · 中文 README
+⭐ 499 · TypeScript · Apache-2.0 · 推送 2025-12-22 · [GitHub](https://github.com/miounet11/life-kline) · [官网](https://www.life-kline.com) · 组织维护 · 中文 README
 
 **AI 大模型+八字命理的人生运势 K 线可视化 Web 应用**
 

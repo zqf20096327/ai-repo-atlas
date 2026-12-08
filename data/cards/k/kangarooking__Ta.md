@@ -1,6 +1,6 @@
 # kangarooking/Ta
 
-⭐ 72 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kangarooking/Ta) · 个人维护 · 中文 README
+⭐ 71 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kangarooking/Ta) · 个人维护 · 中文 README
 
 **给日常截图用户的 AI 原生截图工具：取字、翻译、长截图、钉图**
 

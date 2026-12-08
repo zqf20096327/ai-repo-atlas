@@ -1,6 +1,6 @@
 # oxylabs/agent-skills
 
-⭐ 865 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/oxylabs/agent-skills) · 组织维护
+⭐ 866 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oxylabs/agent-skills) · 组织维护
 
 **Oxylabs 产品的官方 Agent skills 集：让 AI 代理接入代理与抓取服务**
 

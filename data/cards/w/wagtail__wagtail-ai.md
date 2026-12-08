@@ -1,6 +1,6 @@
 # wagtail/wagtail-ai
 
-⭐ 206 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/wagtail/wagtail-ai) · [官网](https://wagtail-ai.readthedocs.io/latest) · 组织维护
+⭐ 207 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/wagtail/wagtail-ai) · [官网](https://wagtail-ai.readthedocs.io/latest) · 组织维护
 
 **给 Wagtail CMS 用户的 AI 内容辅助插件**
 

@@ -1,6 +1,6 @@
 # hotosm/fAIr
 
-⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hotosm/fAIr) · [官网](https://hotosm.github.io/fAIr/) · 组织维护
+⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hotosm/fAIr) · [官网](https://hotosm.github.io/fAIr/) · 组织维护
 
 **人道主义制图者运行并微调地理 AI 模型的工具**
 

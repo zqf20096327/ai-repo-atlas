@@ -1,6 +1,6 @@
 # TeleAI-UAGI/telemem
 
-⭐ 498 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
+⭐ 498 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
 
 **给对话型 AI Agent 提供长期角色记忆与视频多模态记忆层**
 

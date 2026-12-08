@@ -1,6 +1,6 @@
 # SyscallBrain/zerodroid
 
-⭐ 7 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SyscallBrain/zerodroid) · 组织维护
+⭐ 7 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SyscallBrain/zerodroid) · 组织维护
 
 **ZeroClaw 代理守护进程的原生 Android 手机客户端**
 

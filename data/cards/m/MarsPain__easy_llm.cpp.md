@@ -1,6 +1,6 @@
 # MarsPain/easy_llm.cpp
 
-⭐ 14 · C++ · 推送 2026-02-26 · [GitHub](https://github.com/MarsPain/easy_llm.cpp) · 个人维护 · 中文 README
+⭐ 15 · C++ · 推送 2026-02-26 · [GitHub](https://github.com/MarsPain/easy_llm.cpp) · 个人维护 · 中文 README
 
 **用于学习 LLM 推理流程的最小 C++ 框架（默认 Qwen2.5-0.5B）**
 

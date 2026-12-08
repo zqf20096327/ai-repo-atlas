@@ -1,6 +1,6 @@
 # mala-project/mala
 
-⭐ 106 · Python · BSD-3-Clause · 推送 2026-01-05 · [GitHub](https://github.com/mala-project/mala) · [官网](https://mala-project.github.io/mala/) · 组织维护
+⭐ 107 · Python · BSD-3-Clause · 推送 2026-01-05 · [GitHub](https://github.com/mala-project/mala) · [官网](https://mala-project.github.io/mala/) · 组织维护
 
 **用机器学习生成 DFT 代理模型的材料模拟框架**
 

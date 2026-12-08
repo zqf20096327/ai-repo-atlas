@@ -1,6 +1,6 @@
 # TilmanGriesel/chipper
 
-⭐ 484 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/TilmanGriesel/chipper) · [官网](https://chipper.tilmangriesel.com/) · 个人维护
+⭐ 485 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/TilmanGriesel/chipper) · [官网](https://chipper.tilmangriesel.com/) · 个人维护
 
 **面向折腾者的本地 RAG 工具：Web/CLI 界面与 Ollama 代理**
 

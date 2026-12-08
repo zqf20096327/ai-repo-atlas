@@ -1,6 +1,6 @@
 # gosha70/code-copilot-team
 
-⭐ 10 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gosha70/code-copilot-team) · [官网](https://gosha70.github.io/code-copilot-team/) · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gosha70/code-copilot-team) · [官网](https://gosha70.github.io/code-copilot-team/) · 个人维护
 
 **给开发者提供多 agent 编码规则与安全护栏的统一 harness**
 

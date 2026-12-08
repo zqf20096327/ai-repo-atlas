@@ -1,10 +1,10 @@
 # rlaope/oh-my-hermes
 
-⭐ 6,420 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
+⭐ 6,487 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
 
-**给 Hermes Agent 加并行 AI 同事与模型路由的运行层**
+**为 Hermes Agent 提供多模型并行协作与任务图编排的运行层**
 
-oh-my-hermes 是架在 Hermes Agent 之上的操作层：将用户目标拆成小节点图并行执行，每个工作道按类别（ultrabrain、deep、quick 等）路由到对应模型链与推理力度，provider 拒绝模型时沿链下移；内置百余个 omh-* 专家技能由路由按需加载，提供 LSP 工具、带书面理由的记忆审查、以测试/评审/CI 通过为准的完成判定；另提供基于 Tauri 的桌面应用聚合 Hermes 机器人与编码会话。通过 curl/brew/npm/bun 安装，需先有 Hermes Agent。
+oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不替换 Hermes 本体。它按工作类别（ultrabrain、deep、visual-engineering、quick 等）为每条并行 lane 选择模型链与推理强度，provider 拒绝时自动切换到链中下一模型；`/dag-ulw` 将目标拆成可并行执行的小节点图，并由独立节点验证目标、修复失败节点。附带百余个 `omh-*` 专家技能按需路由加载、可选 LSP 工具、带审计的长期记忆机制，以及集成 bots 与编码 agent 的 Tauri 桌面应用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ oh-my-hermes 是架在 Hermes Agent 之上的操作层：将用户目标拆成�
 
 ## 能力要点
 
-- 目标拆为节点图并行执行，节点间不共享写作用域，失败节点先修复再报告
-- 按工作类别路由模型链，provider 拒绝时自动下移，omh model 可查看与编辑
+- 按工作类别路由模型链与推理强度，provider 拒绝时链式回退
+- `/dag-ulw` 将目标转为并行节点图并独立验证目标
 - 百余个 omh-* 专家技能由路由按需加载为工具调用
-- 以测试/评审/CI 门实际通过作为 verified 判定，区分 reported done 与 verified
+- 提供 macOS/Linux/Windows 桌面应用与 OMH TUI
 
 ## 适用场景
 
-- 把一个大目标交给多个并行工作道分头完成并自动验证
-- 为不同类型任务（深度推理、快速修改、前端工程）配置不同模型与力度
-- 在一个桌面窗口里管理多个 Hermes 机器人与编码 agent 会话
+- 在 Hermes Agent 中并行执行拆解后的编码任务
+- 为不同工作类别配置并校准各模型家族的提示
+- 用 ulw-work/ulw-loop 等工作流驱动计划-构建-验证循环
 
 ## 场景标签
 
-`模型网关` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **oh-my-hermes** is an operating layer for Hermes Agent.
-> L87: > Hermes Agent by Nous Research The agent OMH runs on. OMH is an independent, unofficial layer on top.
+> L17: You keep talking to Hermes. OMH puts a coworker with its own skill and model on each lane, in parallel.
 > L270: Hermes Agent already runs the loop. OMH decides what goes into it: which
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `73ee3bff60e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `dce4feea5859` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # HiMyNameIsDavidKim/Study
 
-⭐ 29 · Jupyter Notebook · 推送 2026-10-26 · [GitHub](https://github.com/HiMyNameIsDavidKim/Study) · 个人维护
+⭐ 28 · Jupyter Notebook · 推送 2026-10-26 · [GitHub](https://github.com/HiMyNameIsDavidKim/Study) · 个人维护
 
 **个人数据科学/AI 学习与论文阅读记录仓库**
 

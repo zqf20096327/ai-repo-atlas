@@ -1,6 +1,6 @@
 # dogxii/iFace
 
-⭐ 158 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dogxii/iFace) · [官网](https://face.dogxi.me) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dogxii/iFace) · [官网](https://face.dogxi.me) · 个人维护 · 中文 README
 
 **工程师面试刷题工具，内置题库与自定义 AI 教练辅助**
 

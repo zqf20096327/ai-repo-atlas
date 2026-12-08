@@ -1,6 +1,6 @@
 # GetStream/ai-agent-tools-catalog
 
-⭐ 251 · 推送 2026-12-06 · [GitHub](https://github.com/GetStream/ai-agent-tools-catalog) · 组织维护
+⭐ 252 · 推送 2026-12-06 · [GitHub](https://github.com/GetStream/ai-agent-tools-catalog) · 组织维护
 
 **给 AI agent 开发者的现成工具目录（搜索/代码/生产力等分类）**
 

@@ -1,6 +1,6 @@
 # AdamPlatin123/Open-Deep-Research-workflow-on-Dify
 
-⭐ 321 · 推送 2026-08-18 · [GitHub](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · 个人维护 · 中文 README
+⭐ 322 · 推送 2026-08-18 · [GitHub](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · 个人维护 · 中文 README
 
 **Dify 平台上的 Deep Research 工作流：多源检索生成带引用长文报告**
 

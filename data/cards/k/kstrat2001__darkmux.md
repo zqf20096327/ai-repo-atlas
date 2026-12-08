@@ -1,6 +1,6 @@
 # kstrat2001/darkmux
 
-⭐ 12 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kstrat2001/darkmux) · [官网](https://darkmux.com) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kstrat2001/darkmux) · [官网](https://darkmux.com) · 个人维护
 
 **面向 Apple Silicon 的本地 AI 任务编排运行时：多机舰队执行任务图**
 

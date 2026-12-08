@@ -1,6 +1,6 @@
 # NVIDIA/anchor-bench
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/NVIDIA/anchor-bench) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/anchor-bench) · 组织维护
 
 **为机器人执行器建模与调参的配置驱动工具库**
 

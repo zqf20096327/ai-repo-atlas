@@ -1,6 +1,6 @@
 # QuantFunc/ComfyUI-QuantFunc
 
-⭐ 172 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
+⭐ 174 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
 **为 ComfyUI 提供量化加速的扩散模型推理引擎插件**
 

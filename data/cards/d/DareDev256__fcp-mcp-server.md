@@ -1,6 +1,6 @@
 # DareDev256/fcp-mcp-server
 
-⭐ 173 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护 · 中文 README
+⭐ 175 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护 · 中文 README
 
 **让 Claude 读取/编辑/生成 Final Cut Pro 时间线的 MCP 服务器**
 

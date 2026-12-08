@@ -1,6 +1,6 @@
 # seangalliher/ProbOS
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
 
 **以自主 agent 为组件的实验性操作系统运行时**
 

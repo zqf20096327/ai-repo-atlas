@@ -1,6 +1,6 @@
 # AgentsKit-io/agentskit
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AgentsKit-io/agentskit) · [官网](https://www.agentskit.io/) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AgentsKit-io/agentskit) · [官网](https://www.agentskit.io/) · 个人维护
 
 **给 JavaScript 开发者的模块化 AI agent 构建工具包**
 

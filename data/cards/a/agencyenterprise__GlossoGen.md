@@ -1,6 +1,6 @@
 # agencyenterprise/GlossoGen
 
-⭐ 30 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
 
 **运行多 LLM agent 团队受控实验的平台**
 

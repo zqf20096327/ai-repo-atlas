@@ -1,6 +1,6 @@
 # etherfunlab/eros-engine
 
-⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
+⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
 **AI 伴侣产品的 Rust 有状态核心：记忆、关系与人格决策**
 

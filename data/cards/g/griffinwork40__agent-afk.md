@@ -1,6 +1,6 @@
 # griffinwork40/agent-afk
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
 
 **可离开键盘的自主编码 agent：跑任务、自验证、发消息通知**
 

@@ -1,6 +1,6 @@
 # JoelDeonDsouza/Win-ielts
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/JoelDeonDsouza/Win-ielts) · [官网](https://win-ielts.vercel.app) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/JoelDeonDsouza/Win-ielts) · [官网](https://win-ielts.vercel.app) · 个人维护
 
 **借助 AI 的雅思备考 Web 应用：练习材料与个性化反馈**
 

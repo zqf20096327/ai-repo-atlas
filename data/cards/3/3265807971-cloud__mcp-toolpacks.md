@@ -1,6 +1,6 @@
 # 3265807971-cloud/mcp-toolpacks
 
-⭐ 37 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/3265807971-cloud/mcp-toolpacks) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/3265807971-cloud/mcp-toolpacks) · 个人维护 · 中文 README
 
 **按用途给 MCP 工具分组并整组开关的参考实现**
 

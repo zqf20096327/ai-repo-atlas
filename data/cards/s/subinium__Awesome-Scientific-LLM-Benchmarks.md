@@ -1,6 +1,6 @@
 # subinium/Awesome-Scientific-LLM-Benchmarks
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) · [官网](https://awesome-scientific-llm-benchmarks.vercel.app) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) · [官网](https://awesome-scientific-llm-benchmarks.vercel.app) · 个人维护
 
 **科学推理领域 LLM 评测基准的策展清单**
 

@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-seo
 
-⭐ 34,933 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 35,086 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
 **SEO 从业者的 Claude Code 插件：自动审计网站并生成行动清单**
 

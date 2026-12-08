@@ -1,6 +1,6 @@
 # Epistates/pmetal
 
-⭐ 340 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Epistates/pmetal) · [官网](https://pmetal.io) · 个人维护
+⭐ 340 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Epistates/pmetal) · [官网](https://pmetal.io) · 个人维护
 
 **为 Mac 用户在 Apple Silicon 上本地微调、推理与服务 LLM 的 Rust 框架**
 

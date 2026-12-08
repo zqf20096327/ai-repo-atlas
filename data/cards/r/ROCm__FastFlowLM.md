@@ -1,6 +1,6 @@
 # ROCm/FastFlowLM
 
-⭐ 2,116 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
+⭐ 2,121 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
 
 **在 AMD Ryzen AI NPU/iGPU 上本地运行 LLM 的运行时**
 

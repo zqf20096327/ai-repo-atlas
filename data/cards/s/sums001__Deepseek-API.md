@@ -1,6 +1,6 @@
 # sums001/Deepseek-API
 
-⭐ 394 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/sums001/Deepseek-API) · 个人维护
+⭐ 395 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/sums001/Deepseek-API) · 个人维护
 
 **把 DeepSeek 网页聊天转为本地 OpenAI 兼容 API**
 

@@ -1,6 +1,6 @@
 # nutriandrea/adobe-indesign-mcp
 
-⭐ 62 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nutriandrea/adobe-indesign-mcp) · [官网](https://github.com/nutriandrea/adobe-indesign-mcp) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nutriandrea/adobe-indesign-mcp) · [官网](https://github.com/nutriandrea/adobe-indesign-mcp) · 个人维护
 
 **让 AI agent 通过 MCP 控制 Adobe InDesign 排版文档**
 

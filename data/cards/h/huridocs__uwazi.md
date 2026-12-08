@@ -1,6 +1,6 @@
 # huridocs/uwazi
 
-⭐ 331 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/huridocs/uwazi) · [官网](http://www.uwazi.io) · 组织维护
+⭐ 331 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/huridocs/uwazi) · [官网](http://www.uwazi.io) · 组织维护
 
 **面向人权组织的文档收藏管理与共享的 Web 数据库应用**
 

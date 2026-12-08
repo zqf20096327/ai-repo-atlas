@@ -1,6 +1,6 @@
 # greyoak111/cccodroid
 
-⭐ 115 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/greyoak111/cccodroid) · [官网](https://cccodroid.net) · 个人维护 · 中文 README
+⭐ 117 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/greyoak111/cccodroid) · [官网](https://cccodroid.net) · 个人维护 · 中文 README
 
 **在 Android 手机上原生运行官方 Claude Code 的开发启动器**
 

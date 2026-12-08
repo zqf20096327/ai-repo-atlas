@@ -1,6 +1,6 @@
 # buildlucid/lucid-cms
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/buildlucid/lucid-cms) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/buildlucid/lucid-cms) · 组织维护
 
 **TypeScript 优先的无头 CMS，面向需要内容建模与发布流程的团队**
 

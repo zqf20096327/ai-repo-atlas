@@ -1,6 +1,6 @@
 # rndaom/Hermes3DS
 
-⭐ 4 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/rndaom/Hermes3DS) · [官网](https://github.com/rndaom/Hermes3DS/releases/latest) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rndaom/Hermes3DS) · [官网](https://github.com/rndaom/Hermes3DS/releases/latest) · 个人维护
 
 **在 3DS 掌机上与 Hermes Agent 对话的家庭brew客户端**
 

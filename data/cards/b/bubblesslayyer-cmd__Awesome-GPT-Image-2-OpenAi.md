@@ -1,6 +1,6 @@
 # bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi
 
-⭐ 62 · TypeScript · MIT · 推送 2026-04-23 · [GitHub](https://github.com/bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-04-23 · [GitHub](https://github.com/bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi) · 个人维护
 
 **面向 OpenAI GPT Image 2 的提示词合集，覆盖角色/设计/艺术类提示**
 

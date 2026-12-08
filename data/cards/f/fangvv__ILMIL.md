@@ -1,6 +1,6 @@
 # fangvv/ILMIL
 
-⭐ 17 · Python · 推送 2026-10-08 · [GitHub](https://github.com/fangvv/ILMIL) · [官网](https://fangvv.github.io/ILMIL/) · 组织维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/ILMIL) · [官网](https://fangvv.github.io/ILMIL/) · 组织维护 · 中文 README
 
 **基于多中间层知识蒸馏的目标检测增量学习论文代码**
 

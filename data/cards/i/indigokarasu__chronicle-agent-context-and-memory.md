@@ -1,6 +1,6 @@
 # indigokarasu/chronicle-agent-context-and-memory
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/indigokarasu/chronicle-agent-context-and-memory) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/indigokarasu/chronicle-agent-context-and-memory) · 个人维护
 
 **为 Hermes Agent 提供本地 SQLite 长期记忆与上下文压缩的插件**
 

@@ -1,6 +1,6 @@
 # aws-samples/amazon-bedrock-samples
 
-⭐ 1,544 · Jupyter Notebook · MIT-0 · 推送 2026-11-20 · [GitHub](https://github.com/aws-samples/amazon-bedrock-samples) · [官网](https://aws.amazon.com/bedrock/) · 组织维护
+⭐ 1,545 · Jupyter Notebook · MIT-0 · 推送 2026-11-20 · [GitHub](https://github.com/aws-samples/amazon-bedrock-samples) · [官网](https://aws.amazon.com/bedrock/) · 组织维护
 
 **Amazon Bedrock 官方示例代码集：帮助用户上手基础模型**
 

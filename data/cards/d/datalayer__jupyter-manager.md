@@ -1,6 +1,6 @@
 # datalayer/jupyter-manager
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/datalayer/jupyter-manager) · [官网](https://jupyter-manager.datalayer.tech) · 组织维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/datalayer/jupyter-manager) · [官网](https://jupyter-manager.datalayer.tech) · 组织维护
 
 **Jupyter 平台的可视化管理用户界面**
 

@@ -1,6 +1,6 @@
 # artemxdata/Car-Damage-Assessment-AI
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/artemxdata/Car-Damage-Assessment-AI) · 个人维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/artemxdata/Car-Damage-Assessment-AI) · 个人维护
 
 **面向保险/车队的车辆损伤视觉检测与决策系统**
 

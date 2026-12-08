@@ -1,6 +1,6 @@
 # hay-chat/hay-core
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
 
 **自托管电商 AI 客服系统：可执行查单、退款等操作**
 

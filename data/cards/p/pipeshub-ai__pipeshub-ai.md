@@ -1,6 +1,6 @@
 # pipeshub-ai/pipeshub-ai
 
-⭐ 4,189 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护 · 中文 README
+⭐ 4,191 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护 · 中文 README
 
 **为企业与 AI agent 提供跨 50+ 系统的权限感知搜索与引用回答**
 
@@ -11,7 +11,7 @@ PipesHub 是一个开源的企业上下文层平台：通过 50+ 连接器同步
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

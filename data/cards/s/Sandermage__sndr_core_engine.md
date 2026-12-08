@@ -1,6 +1,6 @@
 # Sandermage/sndr_core_engine
 
-⭐ 133 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Sandermage/sndr_core_engine) · [官网](https://github.com/Sandermage/sndr_core_engine) · 个人维护
+⭐ 132 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Sandermage/sndr_core_engine) · [官网](https://github.com/Sandermage/sndr_core_engine) · 个人维护
 
 **让 vLLM 在消费级 24GB NVIDIA 卡上运行 Qwen3.6/Gemma4 的运行时补丁层**
 

@@ -1,6 +1,6 @@
 # braindecode/braindecode
 
-⭐ 1,350 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/braindecode/braindecode) · [官网](https://braindecode.org/) · 组织维护
+⭐ 1,350 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/braindecode/braindecode) · [官网](https://braindecode.org/) · 组织维护
 
 **面向神经科学家的 EEG/ECoG/MEG 深度学习解码工具箱**
 

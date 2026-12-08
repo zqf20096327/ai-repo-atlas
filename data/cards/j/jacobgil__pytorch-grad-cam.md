@@ -1,6 +1,6 @@
 # jacobgil/pytorch-grad-cam
 
-⭐ 13,024 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
+⭐ 13,025 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
 
 **给视觉模型开发者的像素级归因解释库（20+ CAM 方法）**
 

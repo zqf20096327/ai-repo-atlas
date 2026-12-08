@@ -1,6 +1,6 @@
 # JayDev-27/Hikari
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JayDev-27/Hikari) · [官网](https://hikari-ai-companion.vercel.app) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JayDev-27/Hikari) · [官网](https://hikari-ai-companion.vercel.app) · 个人维护
 
 **macOS 桌面上的本地优先动漫 AI 伴侣，支持印地语/英语口型同步**
 

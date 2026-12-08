@@ -1,6 +1,6 @@
 # warpfront/hipfire
 
-⭐ 866 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/warpfront/hipfire) · 组织维护
+⭐ 867 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/warpfront/hipfire) · 组织维护
 
 **面向 AMD GPU 的本地 LLM 推理引擎**
 

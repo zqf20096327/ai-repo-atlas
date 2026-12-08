@@ -1,6 +1,6 @@
 # google-deepmind/android_env
 
-⭐ 1,264 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/android_env) · 组织维护
+⭐ 1,265 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/android_env) · 组织维护
 
 **面向 Android 设备交互的 RL 与 UI agent 研究平台**
 

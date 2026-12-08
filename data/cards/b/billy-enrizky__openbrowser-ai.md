@@ -1,6 +1,6 @@
 # billy-enrizky/openbrowser-ai
 
-⭐ 290 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
+⭐ 334 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
 **开发者用 LLM 编写代码驱动 CDP 实现浏览器自动化的框架**
 

@@ -1,6 +1,6 @@
 # wildboar-foundation/wildboar
 
-⭐ 34 · Python · BSD-3-Clause · 推送 2026-10-27 · [GitHub](https://github.com/wildboar-foundation/wildboar) · [官网](https://wildboar.dev) · 个人维护
+⭐ 34 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/wildboar-foundation/wildboar) · [官网](https://wildboar.dev) · 个人维护
 
 **时间序列机器学习 Python 库：分类/回归/解释与快速距离计算**
 

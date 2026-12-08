@@ -1,6 +1,6 @@
 # hoophq/hoop
 
-⭐ 874 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
+⭐ 873 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
 
 **AI Agent 运行时边车：脱敏数据并拦截破坏性命令**
 

@@ -1,6 +1,6 @@
 # JuanCMPDev/mediabox-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/JuanCMPDev/mediabox-mcp) · [官网](https://www.createmediabox.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JuanCMPDev/mediabox-mcp) · [官网](https://www.createmediabox.dev) · 个人维护
 
 **自托管媒体服务器编排器，经 MCP 由 AI 助手管理 Jellyfin 等服务**
 

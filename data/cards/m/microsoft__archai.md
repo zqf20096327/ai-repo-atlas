@@ -1,6 +1,6 @@
 # microsoft/archai
 
-⭐ 488 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/archai) · [官网](https://microsoft.github.io/archai) · 组织维护
+⭐ 488 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/archai) · [官网](https://microsoft.github.io/archai) · 组织维护
 
 **微软开源的神经架构搜索（NAS）研究库，加速高效深度网络生成**
 

@@ -1,6 +1,6 @@
 # meangrinch/LocalLens
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护
 
 **本地图片/视频离线语义搜索引擎：自然语言查找与以图搜图**
 

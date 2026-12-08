@@ -1,6 +1,6 @@
 # xiaoming6680/xm-video-engine
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/xiaoming6680/xm-video-engine) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xiaoming6680/xm-video-engine) · 个人维护 · 中文 README
 
 **给 AI Agent 用的音乐视频制作底座引擎**
 

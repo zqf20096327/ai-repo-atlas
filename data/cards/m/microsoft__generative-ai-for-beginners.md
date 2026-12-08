@@ -1,6 +1,6 @@
 # microsoft/generative-ai-for-beginners
 
-⭐ 124,971 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/generative-ai-for-beginners) · 组织维护
+⭐ 125,047 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/generative-ai-for-beginners) · 组织维护
 
 **面向初学者的生成式 AI 应用开发 21 课教程**
 

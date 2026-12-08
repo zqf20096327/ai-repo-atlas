@@ -1,6 +1,6 @@
 # atharva9167j/preso
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
 
 **AI 驱动的演示文稿生成平台：从提示/文本/文档生成幻灯片**
 

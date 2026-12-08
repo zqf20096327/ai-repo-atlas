@@ -1,6 +1,6 @@
 # xaboy/form-create-designer
 
-⭐ 2,384 · Vue · MIT · 推送 2026-11-05 · [GitHub](https://github.com/xaboy/form-create-designer) · [官网](https://view.form-create.com/) · 个人维护 · 中文 README
+⭐ 2,385 · Vue · MIT · 推送 2026-11-05 · [GitHub](https://github.com/xaboy/form-create-designer) · [官网](https://view.form-create.com/) · 个人维护 · 中文 README
 
 **Vue 低代码可视化表单设计器，拖拽生成表单并支持 AI 助理**
 

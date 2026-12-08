@@ -1,6 +1,6 @@
 # langchain-ai/langchain-litellm
 
-⭐ 62 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 个人维护
 
 **让 LangChain 通过 LiteLLM 调用多家模型提供商的集成包**
 

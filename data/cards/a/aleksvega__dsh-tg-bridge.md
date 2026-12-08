@@ -1,6 +1,6 @@
 # aleksvega/dsh-tg-bridge
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aleksvega/dsh-tg-bridge) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aleksvega/dsh-tg-bridge) · 个人维护 · 中文 README
 
 **Telegram 远程驱动 DeepSeek Harness 的桥接机器人插件**
 

@@ -1,6 +1,6 @@
 # janczakb/media-studio
 
-⭐ 4 · PHP · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/janczakb/media-studio) · [官网](https://studio.bjanczak.com/) · 个人维护
+⭐ 4 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/janczakb/media-studio) · [官网](https://studio.bjanczak.com/) · 个人维护
 
 **Laravel/Filament 自托管媒体库：组织、预览、编辑与分享资产**
 

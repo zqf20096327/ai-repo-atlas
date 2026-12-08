@@ -1,6 +1,6 @@
 # shura-v/valdis-ai
 
-⭐ 14 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/shura-v/valdis-ai) · [官网](https://valdis.app) · 个人维护
+⭐ 19 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/shura-v/valdis-ai) · [官网](https://valdis.app) · 个人维护
 
 **macOS/iOS 本地优先 AI 陪伴应用：3D 头像与端侧语音对话**
 

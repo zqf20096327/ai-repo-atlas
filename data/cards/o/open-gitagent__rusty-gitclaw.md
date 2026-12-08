@@ -1,6 +1,6 @@
 # open-gitagent/rusty-gitclaw
 
-⭐ 11 · Rust · MIT · 推送 2026-03-05 · [GitHub](https://github.com/open-gitagent/rusty-gitclaw) · [官网](https://github.com/open-gitagent/gitclaw) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-03-05 · [GitHub](https://github.com/open-gitagent/rusty-gitclaw) · [官网](https://github.com/open-gitagent/gitclaw) · 组织维护
 
 **git 原生 AI agent 框架：agent 以仓库形式定义与版本化**
 

@@ -1,6 +1,6 @@
 # RISE-UNIBAS/humanities_data_benchmark
 
-⭐ 35 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/RISE-UNIBAS/humanities_data_benchmark) · [官网](https://rise-services.rise.unibas.ch/benchmarks/) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/RISE-UNIBAS/humanities_data_benchmark) · [官网](https://rise-services.rise.unibas.ch/benchmarks/) · 组织维护
 
 **面向人文研究者的 LLM 基准套件：评估模型在数字人文任务上的表现**
 

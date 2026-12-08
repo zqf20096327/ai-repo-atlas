@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 3,889 · Markdown · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 3,895 · Markdown · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程岗位面试问答速查表，附视频讲解链接**
+**AI 工程面试问答清单：覆盖 LLM/RAG/MCP/Agent 等岗位考点**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试题库，面向 AI Engineer、LLM Engineer、MLOps Engineer 等 10 余种岗位的求职者。内容以问答列表组织，覆盖 LLM 基础（Transformer、注意力机制、KV Cache、MoE）、采样与解码策略、RLHF/DPO/GRPO 对齐方法，以及 Prompt Engineering（CoT、ReAct、注入攻防）等主题；多数问题给出对应视频讲解链接，声明持续更新新题。仓库本身不含代码，无安装或运行环节。
+由 Outcome School 创始人 Amit Shekhar 维护的面试问答集合，面向 AI Engineer、LLM Engineer、MLOps Engineer 等十余类岗位的面试准备。内容以问题列表形式组织，答案通过外链视频讲解，主题覆盖 LLM 基础（Transformer、注意力机制、KV Cache、采样策略）、提示工程（CoT、ReAct、注入防御）、RAG、MCP、Agent、微调与量化。README 声明会持续更新问答，无安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 LLM 基础、对齐训练、推理优化、Prompt Engineering 等主题的问答列表
-- 每题多附作者的视频讲解链接
-- 面向 10 余种 AI 工程相关岗位的求职准备
-- 声明持续补充新问题与答案
+- 按 LLM Fundamentals、Prompt Engineering 等章节组织的问题清单
+- 覆盖十余类 AI 工程岗位的面试考点（L9-L19）
+- 每个问题附视频讲解外链作为答案
+- 主题含 RLHF/DPO/GRPO、量化、KV Cache 等
 
 ## 适用场景
 
-- 准备 AI Engineer / LLM Engineer 岗位面试
-- 按主题清单查漏补缺 LLM 与 Agent 知识点
-- 查找相关概念的讲解视频入口
+- 准备 AI/LLM 工程师岗位的技术面试
+- 梳理 Transformer、注意力机制等基础知识盲区
+- 了解生产场景类问题（长上下文、幻觉、结构化输出）的考点
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
-> L7: > These interview questions and answers are helpful for roles such as:
-> L23: ### Prepared and maintained by the **Founder** of Outcome School: Amit Shekhar
+> L44: ### Must Know
+> L55: ### LLM Fundamentals
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `44be8f7b261f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5c1da607b769` · [字段定义](../../DATASET.md)*

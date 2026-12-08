@@ -1,6 +1,6 @@
 # ThinkEx-OSS/thinkex
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ThinkEx-OSS/thinkex) · [官网](https://thinkex.app) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ThinkEx-OSS/thinkex) · [官网](https://thinkex.app) · 组织维护
 
 **面向研究学习的源材料工作台：文档与 AI 对话并排**
 

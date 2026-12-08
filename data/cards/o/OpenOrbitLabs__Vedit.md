@@ -1,6 +1,6 @@
 # OpenOrbitLabs/Vedit
 
-⭐ 3 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/OpenOrbitLabs/Vedit) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/OpenOrbitLabs/Vedit) · 个人维护
 
 **给内容创作者的 AI 视频剪辑 CLI：自动剪口误并加字幕**
 

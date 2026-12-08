@@ -1,6 +1,6 @@
 # panbibliotekar/gaidet-declaration
 
-⭐ 13 · HTML · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/panbibliotekar/gaidet-declaration) · [官网](https://w3id.org/gaidet/) · 个人维护
+⭐ 14 · HTML · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/panbibliotekar/gaidet-declaration) · [官网](https://w3id.org/gaidet/) · 个人维护
 
 **帮研究者生成论文中生成式 AI 使用声明的 HTML 工具**
 

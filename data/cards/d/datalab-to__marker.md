@@ -1,6 +1,6 @@
 # datalab-to/marker
 
-⭐ 41,196 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
+⭐ 41,204 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
 
 **将 PDF/文档转换为 markdown、JSON、HTML 的解析工具**
 

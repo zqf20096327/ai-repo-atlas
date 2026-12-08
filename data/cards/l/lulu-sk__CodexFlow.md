@@ -1,6 +1,6 @@
 # lulu-sk/CodexFlow
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
 **给开发者的 AI 编码 agent 统一桌面工作台**
 

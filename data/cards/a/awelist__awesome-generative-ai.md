@@ -1,6 +1,6 @@
 # awelist/awesome-generative-ai
 
-⭐ 10 · Python · 推送 2026-09-06 · [GitHub](https://github.com/awelist/awesome-generative-ai) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 10 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-generative-ai) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **生成式 AI 工具、模型、数据集与论文的资源清单**
 

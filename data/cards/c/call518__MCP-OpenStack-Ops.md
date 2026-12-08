@@ -1,6 +1,6 @@
 # call518/MCP-OpenStack-Ops
 
-⭐ 54 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 个人维护
 
 **让 AI 助手通过自然语言查询和操作单个 OpenStack 项目的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # ThreeFish-AI/negentropy
 
-⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ThreeFish-AI/negentropy) · [官网](https://threefish.site) · 组织维护 · 中文 README
+⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThreeFish-AI/negentropy) · [官网](https://threefish.site) · 组织维护 · 中文 README
 
 **面向开发者的多智能体认知框架：一体五翼架构对抗信息熵增**
 

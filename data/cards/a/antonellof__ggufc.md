@@ -1,6 +1,6 @@
 # antonellof/ggufc
 
-⭐ 4 · C · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
+⭐ 4 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
 
 **把 GGUF 模型编译为无运行时 C99 代码的提前编译器**
 

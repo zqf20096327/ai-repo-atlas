@@ -1,6 +1,6 @@
 # NeptuneHub/AudioMuse-AI
 
-⭐ 3,069 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI) · [官网](https://neptunehub.github.io/AudioMuse-AI/) · 个人维护
+⭐ 3,077 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI) · [官网](https://neptunehub.github.io/AudioMuse-AI/) · 个人维护
 
 **自托管音乐库声学分析工具：为媒体服务器生成智能播放列表**
 

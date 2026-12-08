@@ -1,6 +1,6 @@
 # momijineko/llm-retry-proxy
 
-⭐ 22 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/momijineko/llm-retry-proxy) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/momijineko/llm-retry-proxy) · 个人维护 · 中文 README
 
 **LLM API 本地反向代理：上游过载/限流时自动重试与多 key 切换**
 

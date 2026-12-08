@@ -1,6 +1,6 @@
 # Whq02/MercuryCLI
 
-⭐ 76 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
+⭐ 89 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
 
 **终端原生 AI 编码 agent 环境，自带调试/LSP/结构化编辑**
 

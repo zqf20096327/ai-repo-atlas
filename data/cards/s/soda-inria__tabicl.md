@@ -1,6 +1,6 @@
 # soda-inria/tabicl
 
-⭐ 1,532 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/soda-inria/tabicl) · [官网](https://tabicl.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,535 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/soda-inria/tabicl) · [官网](https://tabicl.readthedocs.io/en/latest/) · 组织维护
 
 **面向数据科学者的开源表格基础模型：零样本分类/回归/预测**
 

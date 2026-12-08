@@ -1,6 +1,6 @@
 # ODINN-SciML/MassBalanceMachine
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ODINN-SciML/MassBalanceMachine) · [官网](https://massbalancemachine.readthedocs.io/en/latest/) · 组织维护
+⭐ 42 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ODINN-SciML/MassBalanceMachine) · [官网](https://massbalancemachine.readthedocs.io/en/latest/) · 组织维护
 
 **机器学习冰川物质平衡建模框架，融合观测与遥感数据**
 

@@ -1,6 +1,6 @@
 # JawherKl/llm-foundations
 
-⭐ 48 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/llm-foundations) · 个人维护
+⭐ 48 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JawherKl/llm-foundations) · 个人维护
 
 **面向软件工程师的 28 天 LLM 学习路径与项目实践**
 

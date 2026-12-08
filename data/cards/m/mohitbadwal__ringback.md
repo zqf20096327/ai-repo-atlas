@@ -1,6 +1,6 @@
 # mohitbadwal/ringback
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/mohitbadwal/ringback) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/mohitbadwal/ringback) · 个人维护
 
 **让 AI agent 通过 SIP 打电话给用户的 MCP 服务器套件**
 

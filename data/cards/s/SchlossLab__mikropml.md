@@ -1,6 +1,6 @@
 # SchlossLab/mikropml
 
-⭐ 65 · R · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/SchlossLab/mikropml) · [官网](http://www.schlosslab.org/mikropml) · 组织维护
+⭐ 65 · R · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/SchlossLab/mikropml) · [官网](http://www.schlosslab.org/mikropml) · 组织维护
 
 **面向监督学习的 R 语言机器学习流水线工具包**
 

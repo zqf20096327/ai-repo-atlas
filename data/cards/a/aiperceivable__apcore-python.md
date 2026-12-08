@@ -1,6 +1,6 @@
 # aiperceivable/apcore-python
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/aiperceivable/apcore-python) · [官网](https://aipartnerup.com/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aiperceivable/apcore-python) · [官网](https://aipartnerup.com/) · 组织维护
 
 **面向 AI 可调用能力的受治理模块开发框架**
 

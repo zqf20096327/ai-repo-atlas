@@ -1,6 +1,6 @@
 # QuinnDamerell/OctoPrint-OctoEverywhere
 
-⭐ 313 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere) · [官网](https://octoeverywhere.com) · 组织维护
+⭐ 313 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere) · [官网](https://octoeverywhere.com) · 组织维护
 
 **3D 打印机远程访问云插件，含 AI 打印失败检测**
 

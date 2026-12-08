@@ -1,6 +1,6 @@
 # TryllEngine/tryll-unreal-plugin
 
-⭐ 13 · C++ · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/TryllEngine/tryll-unreal-plugin) · [官网](https://www.tryllengine.com) · 组织维护
+⭐ 13 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/TryllEngine/tryll-unreal-plugin) · [官网](https://www.tryllengine.com) · 组织维护
 
 **UE5 插件：在玩家本机运行 LLM 与语音模型驱动 AI NPC**
 

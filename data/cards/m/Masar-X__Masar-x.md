@@ -1,6 +1,6 @@
 # Masar-X/Masar-x
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护 · 中文 README
 
 **面向大学生的双语 AI 学习平台：资料、测验与 AI 辅导**
 

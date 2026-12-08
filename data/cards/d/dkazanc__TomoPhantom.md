@@ -1,6 +1,6 @@
 # dkazanc/TomoPhantom
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/dkazanc/TomoPhantom) · [官网](https://dkazanc.github.io/TomoPhantom/) · 个人维护
+⭐ 134 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dkazanc/TomoPhantom) · [官网](https://dkazanc.github.io/TomoPhantom/) · 个人维护
 
 **生成 2D-4D 解析体模及其 Radon 变换的 CT 重建测试工具箱**
 

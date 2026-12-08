@@ -1,6 +1,6 @@
 # tdi/awesome-private-ai
 
-⭐ 201 · CC0-1.0 · 推送 2026-09-21 · [GitHub](https://github.com/tdi/awesome-private-ai) · 组织维护
+⭐ 202 · CC0-1.0 · 推送 2026-09-21 · [GitHub](https://github.com/tdi/awesome-private-ai) · 组织维护
 
 **私有化部署 AI 工具的策展清单：本地运行/构建/部署 AI 资源**
 

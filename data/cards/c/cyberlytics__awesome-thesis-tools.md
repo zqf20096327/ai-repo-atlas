@@ -1,6 +1,6 @@
 # cyberlytics/awesome-thesis-tools
 
-⭐ 11 · CC-BY-4.0 · 推送 2026-11-12 · [GitHub](https://github.com/cyberlytics/awesome-thesis-tools) · 个人维护
+⭐ 11 · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/cyberlytics/awesome-thesis-tools) · 个人维护
 
 **面向计算机/AI专业学生的毕业论文资源与工具清单**
 

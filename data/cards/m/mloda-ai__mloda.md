@@ -1,6 +1,6 @@
 # mloda-ai/mloda
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
 **AI agent 与数据源之间的插件化数据访问层**
 

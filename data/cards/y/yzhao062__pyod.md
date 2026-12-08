@@ -1,6 +1,6 @@
 # yzhao062/pyod
 
-⭐ 10,115 · Python · BSD-2-Clause · 推送 2026-11-22 · [GitHub](https://github.com/yzhao062/pyod) · [官网](https://pyod.dev/) · 组织维护
+⭐ 10,116 · Python · BSD-2-Clause · 推送 2026-11-22 · [GitHub](https://github.com/yzhao062/pyod) · [官网](https://pyod.dev/) · 组织维护
 
 **给数据科学家的多模态异常检测 Python 库，60+ 检测器与 Agent 工作流**
 

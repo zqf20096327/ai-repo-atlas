@@ -1,6 +1,6 @@
 # MackDing/andrej-karpathy-skills-zh
 
-⭐ 34 · 推送 2026-05-21 · [GitHub](https://github.com/MackDing/andrej-karpathy-skills-zh) · 个人维护 · 中文 README
+⭐ 35 · 推送 2026-05-21 · [GitHub](https://github.com/MackDing/andrej-karpathy-skills-zh) · 个人维护 · 中文 README
 
 **Karpathy 编码准则中文版：AI 编程助手的规则模板**
 

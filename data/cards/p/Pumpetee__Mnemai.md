@@ -1,6 +1,6 @@
 # Pumpetee/Mnemai
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Pumpetee/Mnemai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Markdown 记忆层桌面应用：为多个 AI 提供共享个人上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

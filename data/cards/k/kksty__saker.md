@@ -1,6 +1,6 @@
 # kksty/saker
 
-⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/kksty/saker) · 个人维护 · 中文 README
+⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kksty/saker) · 个人维护 · 中文 README
 
 **给授权渗透测试者的多 Agent 协作测试平台**
 

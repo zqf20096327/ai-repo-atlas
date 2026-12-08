@@ -1,6 +1,6 @@
 # Iman/javid-no-code-uncensored
 
-⭐ 22 · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Iman/javid-no-code-uncensored) · 个人维护 · 中文 README
+⭐ 23 · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Iman/javid-no-code-uncensored) · 个人维护 · 中文 README
 
 **本地无审查 LLM 选型与部署指南清单**
 

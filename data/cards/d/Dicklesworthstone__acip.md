@@ -1,6 +1,6 @@
 # Dicklesworthstone/acip
 
-⭐ 334 · Shell · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Dicklesworthstone/acip) · 个人维护
+⭐ 335 · Shell · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Dicklesworthstone/acip) · 个人维护
 
 **给 LLM 部署者的提示注入防御提示框架（可直接加入系统提示）**
 

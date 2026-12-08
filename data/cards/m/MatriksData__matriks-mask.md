@@ -1,6 +1,6 @@
 # MatriksData/matriks-mask
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/MatriksData/matriks-mask) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MatriksData/matriks-mask) · 组织维护
 
 **土耳其文本 PII 可逆脱敏 LiteLLM 防护栏，支持 KVKK 合规**
 

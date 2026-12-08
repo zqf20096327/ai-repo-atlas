@@ -1,6 +1,6 @@
 # continuedev/continue
 
-⭐ 36,630 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/continuedev/continue) · [官网](https://continue.dev) · 组织维护
+⭐ 36,638 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/continuedev/continue) · [官网](https://continue.dev) · 组织维护
 
 **面向开发者的开源编码代理：CLI、VS Code、JetBrains 三形态**
 

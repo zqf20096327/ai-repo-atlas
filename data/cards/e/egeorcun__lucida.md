@@ -1,6 +1,6 @@
 # egeorcun/lucida
 
-⭐ 179 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/egeorcun/lucida) · [官网](https://huggingface.co/egeorcun/lucida) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/egeorcun/lucida) · [官网](https://huggingface.co/egeorcun/lucida) · 个人维护
 
 **面向玻璃/迷彩/文字等难例的 BiRefNet 背景去除模型**
 

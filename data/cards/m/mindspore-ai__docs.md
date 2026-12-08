@@ -1,6 +1,6 @@
 # mindspore-ai/docs
 
-⭐ 167 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mindspore-ai/docs) · 组织维护 · 中文 README
+⭐ 167 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mindspore-ai/docs) · 组织维护 · 中文 README
 
 **MindSpore 框架官方文档源文件库：教程与 API 文档**
 

@@ -1,6 +1,6 @@
 # LuoDi-Nate/financial-management
 
-⭐ 382 · Java · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
+⭐ 383 · Java · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
 
 **自托管家庭资产管理系统：月度快照、真实年化与 AI 解读**
 

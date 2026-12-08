@@ -1,6 +1,6 @@
 # hassancs91/SimplerLLM
 
-⭐ 235 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/hassancs91/SimplerLLM) · [官网](https://simplerllm.com) · 个人维护
+⭐ 236 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/hassancs91/SimplerLLM) · [官网](https://simplerllm.com) · 个人维护
 
 **统一接口接入 11 家 LLM 的 Python 库，含故障转移与结构化输出**
 

@@ -1,6 +1,6 @@
 # Pro-GenAI/Agent-RT
 
-⭐ 18 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pro-GenAI/Agent-RT) · [官网](https://agent-rt.pro-genai.com) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pro-GenAI/Agent-RT) · [官网](https://agent-rt.pro-genai.com) · 组织维护
 
 **Python/TypeScript 的轻量 AI agent 运行时，内置安全与生产控制**
 

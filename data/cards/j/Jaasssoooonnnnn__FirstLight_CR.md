@@ -1,6 +1,6 @@
 # Jaasssoooonnnnn/FirstLight_CR
 
-⭐ 455 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Jaasssoooonnnnn/FirstLight_CR) · 个人维护 · 中文 README
+⭐ 461 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Jaasssoooonnnnn/FirstLight_CR) · 个人维护 · 中文 README
 
 **训练皇室战争离线对战 AI 的研究工具包**
 

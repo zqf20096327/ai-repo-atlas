@@ -1,6 +1,6 @@
 # manykarim/rf-mcp
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/manykarim/rf-mcp) · 个人维护
+⭐ 120 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/manykarim/rf-mcp) · 个人维护
 
 **让编码 Agent 通过 MCP 发现、编写、调试 Robot Framework 测试**
 

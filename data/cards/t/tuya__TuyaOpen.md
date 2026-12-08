@@ -1,6 +1,6 @@
 # tuya/TuyaOpen
 
-⭐ 1,973 · C · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/tuya/TuyaOpen) · [官网](https://tuyaopen.ai) · 组织维护 · 中文 README
+⭐ 1,977 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/tuya/TuyaOpen) · [官网](https://tuyaopen.ai) · 组织维护 · 中文 README
 
 **面向 IoT 硬件开发者的开源 AI Agent 跨平台 C/C++ SDK**
 

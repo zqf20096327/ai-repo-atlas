@@ -1,6 +1,6 @@
 # baidu-maps/jsapi-skills
 
-⭐ 46 · 推送 2026-09-07 · [GitHub](https://github.com/baidu-maps/jsapi-skills) · 组织维护 · 中文 README
+⭐ 47 · 推送 2026-09-07 · [GitHub](https://github.com/baidu-maps/jsapi-skills) · 组织维护 · 中文 README
 
 **百度地图 JSAPI 的 AI 助手技能包，供 Claude/Cursor 引用参考文档**
 

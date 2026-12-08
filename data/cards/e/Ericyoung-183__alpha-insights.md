@@ -1,6 +1,6 @@
 # Ericyoung-183/alpha-insights
 
-⭐ 75 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/Ericyoung-183/alpha-insights) · [官网](https://ericyoung-183.github.io/alpha-insights/) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/Ericyoung-183/alpha-insights) · [官网](https://ericyoung-183.github.io/alpha-insights/) · 个人维护
 
 **面向 Claude Code/Codex 的商业研究 AI 技能包**
 

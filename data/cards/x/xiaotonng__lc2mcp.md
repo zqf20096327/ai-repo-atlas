@@ -1,6 +1,6 @@
 # xiaotonng/lc2mcp
 
-⭐ 55 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/xiaotonng/lc2mcp) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/xiaotonng/lc2mcp) · 个人维护
 
 **把 LangChain 工具转换为 FastMCP 工具的一行代码适配器**
 

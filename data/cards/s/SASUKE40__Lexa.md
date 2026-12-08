@@ -1,6 +1,6 @@
 # SASUKE40/Lexa
 
-⭐ 10 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/SASUKE40/Lexa) · [官网](https://edward40.com/Lexa/) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SASUKE40/Lexa) · [官网](https://edward40.com/Lexa/) · 个人维护
 
 **macOS 菜单栏文本润色工具：快捷键调用 LLM 校对/改写/翻译选中文本**
 

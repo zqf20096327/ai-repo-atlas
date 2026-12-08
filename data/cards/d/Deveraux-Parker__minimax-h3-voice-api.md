@@ -1,6 +1,6 @@
 # Deveraux-Parker/minimax-h3-voice-api
 
-⭐ 21 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Deveraux-Parker/minimax-h3-voice-api) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Deveraux-Parker/minimax-h3-voice-api) · 个人维护
 
 **把 ComfyUI 里的 MiniMax H3 封装为 OpenAI/ElevenLabs 兼容语音 API**
 

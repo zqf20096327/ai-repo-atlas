@@ -1,6 +1,6 @@
 # lucidrains/bdh-cq
 
-⭐ 40 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lucidrains/bdh-cq) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lucidrains/bdh-cq) · 个人维护
 
 **BDH-CQ 循环潜在推理 Transformer 的 PyTorch 实现**
 

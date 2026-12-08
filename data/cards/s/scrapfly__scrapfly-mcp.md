@@ -1,6 +1,6 @@
 # scrapfly/scrapfly-mcp
 
-⭐ 16 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/scrapfly/scrapfly-mcp) · [官网](https://scrapfly.io/mcp-cloud) · 组织维护
+⭐ 16 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/scrapfly/scrapfly-mcp) · [官网](https://scrapfly.io/mcp-cloud) · 组织维护
 
 **面向 MCP 客户端的网页抓取工具服务器，让 AI 实时访问网站数据**
 

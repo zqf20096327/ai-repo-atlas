@@ -1,6 +1,6 @@
 # TaewoooPark/Motifcode
 
-⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TaewoooPark/Motifcode) · 个人维护
+⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/TaewoooPark/Motifcode) · 个人维护
 
 **为 Motif-3 模型定制的终端编码 agent 客户端**
 

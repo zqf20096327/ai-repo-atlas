@@ -1,6 +1,6 @@
 # EXXETA/exxperts
 
-⭐ 466 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
+⭐ 467 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
 
 **记忆可见可控的桌面 AI 工作台：保存前先审阅**
 

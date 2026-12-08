@@ -1,6 +1,6 @@
 # manomx/compacta
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/manomx/compacta) · [官网](https://github.com/manomx/compacta#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Codex/Claude Code 后台预生成对话摘要的 macOS 伴侣应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

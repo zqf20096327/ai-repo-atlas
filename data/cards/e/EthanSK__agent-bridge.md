@@ -1,6 +1,6 @@
 # EthanSK/agent-bridge
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EthanSK/agent-bridge) · [官网](https://ethansk.github.io/agent-bridge/) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/EthanSK/agent-bridge) · [官网](https://ethansk.github.io/agent-bridge/) · 个人维护
 
 **让多台机器上的 AI agent 会话通过 SSH 互通消息**
 

@@ -1,6 +1,6 @@
 # beyondworks/castra
 
-⭐ 32 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/beyondworks/castra) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/beyondworks/castra) · 个人维护
 
 **Claude Code 的执行姿态工作流与钩子运行时支持包**
 

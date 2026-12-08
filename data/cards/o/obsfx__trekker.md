@@ -1,6 +1,6 @@
 # obsfx/trekker
 
-⭐ 90 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/obsfx/trekker) · [官网](https://omercan.io/trekker) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/obsfx/trekker) · [官网](https://omercan.io/trekker) · 个人维护
 
 **为 AI 编码 agent 提供本地任务与 issue 跟踪的 CLI 工具**
 

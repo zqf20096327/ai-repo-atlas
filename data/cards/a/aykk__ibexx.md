@@ -1,6 +1,6 @@
 # aykk/ibexx
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aykk/ibexx) · [官网](https://ibexx.dev) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aykk/ibexx) · [官网](https://ibexx.dev) · 个人维护
 
 **面向爬山式优化的编码 agent 框架**
 

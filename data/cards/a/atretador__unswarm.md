@@ -1,6 +1,6 @@
 # atretador/unswarm
 
-⭐ 17 · C# · MIT · 推送 2026-10-08 · [GitHub](https://github.com/atretador/unswarm) · [官网](https://unswarm.dev/) · 个人维护
+⭐ 17 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/atretador/unswarm) · [官网](https://unswarm.dev/) · 个人维护
 
 **自托管 LLM 推理基础设施控制平面：多机调度与统一 API 网关**
 

@@ -1,6 +1,6 @@
 # smkalami/prompt-decorators
 
-⭐ 479 · MIT · 推送 2026-03-30 · [GitHub](https://github.com/smkalami/prompt-decorators) · 个人维护
+⭐ 478 · MIT · 推送 2026-03-30 · [GitHub](https://github.com/smkalami/prompt-decorators) · 个人维护
 
 **LLM 提示词装饰器框架：以 +++ 前缀声明式控制模型推理与输出**
 

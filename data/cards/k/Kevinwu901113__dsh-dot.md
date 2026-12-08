@@ -1,6 +1,6 @@
 # Kevinwu901113/dsh-dot
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Kevinwu901113/dsh-dot) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Kevinwu901113/dsh-dot) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 装一个住自己手机的有记忆角色插件**
 

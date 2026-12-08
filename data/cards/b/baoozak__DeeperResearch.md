@@ -1,6 +1,6 @@
 # baoozak/DeeperResearch
 
-⭐ 41 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/baoozak/DeeperResearch) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/baoozak/DeeperResearch) · 个人维护 · 中文 README
 
 **多智能体协作的深度研究系统：自动拆解课题并行检索并生成研报**
 

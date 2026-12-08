@@ -1,6 +1,6 @@
 # charliewwdev/OpenMontage
 
-⭐ 102 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/charliewwdev/OpenMontage) · [官网](https://openmontage.dtok.io) · 个人维护 · 中文 README
+⭐ 108 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/charliewwdev/OpenMontage) · [官网](https://openmontage.dtok.io) · 个人维护 · 中文 README
 
 **自托管的 AI 短剧/短视频/广告生成工坊**
 

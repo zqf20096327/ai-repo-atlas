@@ -1,6 +1,6 @@
 # Birubhai1964/interview-copilot
 
-⭐ 163 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
+⭐ 163 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
 
 **面试场景的实时 AI 辅导应用：转录问题并生成回答框架**
 

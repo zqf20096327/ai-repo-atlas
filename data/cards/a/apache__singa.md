@@ -1,6 +1,6 @@
 # apache/singa
 
-⭐ 3,599 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apache/singa) · 组织维护
+⭐ 3,600 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apache/singa) · 组织维护
 
 **Apache 基金会的分布式深度学习系统**
 

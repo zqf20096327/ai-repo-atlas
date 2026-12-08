@@ -1,6 +1,6 @@
 # chu0119/Pojun
 
-⭐ 766 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
+⭐ 795 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
 
 **面向授权渗透测试的多 Agent 自主红队平台**
 

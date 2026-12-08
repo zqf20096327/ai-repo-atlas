@@ -1,6 +1,6 @@
 # tmlr-group/AlphaApollo
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tmlr-group/AlphaApollo) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tmlr-group/AlphaApollo) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
 
 **给研究者的跨领域深度 agentic 推理执行系统**
 

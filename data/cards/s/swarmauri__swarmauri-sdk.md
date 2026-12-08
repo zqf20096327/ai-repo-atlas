@@ -1,6 +1,6 @@
 # swarmauri/swarmauri-sdk
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/swarmauri/swarmauri-sdk) · [官网](https://swarmauri.com) · 组织维护
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/swarmauri/swarmauri-sdk) · [官网](https://swarmauri.com) · 组织维护
 
 **面向开发者的模块化 Python SDK：组合 agent、LLM、向量库等组件**
 

@@ -1,6 +1,6 @@
 # Badtheorylabs/BTL-3
 
-⭐ 20 · C++ · MIT · 推送 2026-07-24 · [GitHub](https://github.com/Badtheorylabs/BTL-3) · 组织维护
+⭐ 21 · C++ · MIT · 推送 2026-07-24 · [GitHub](https://github.com/Badtheorylabs/BTL-3) · 组织维护
 
 **Bad Theory Labs 的 27B 编码与工具调用模型及原生本地推理运行时**
 

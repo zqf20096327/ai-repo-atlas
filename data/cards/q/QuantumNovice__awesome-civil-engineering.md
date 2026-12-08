@@ -1,6 +1,6 @@
 # QuantumNovice/awesome-civil-engineering
 
-⭐ 126 · Python · CC0-1.0 · 推送 2026-11-24 · [GitHub](https://github.com/QuantumNovice/awesome-civil-engineering) · 个人维护
+⭐ 127 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/QuantumNovice/awesome-civil-engineering) · [官网](https://quantumnovice.github.io/awesome-civil-engineering/) · 个人维护
 
 **土木工程软件与编程资源分类清单**
 

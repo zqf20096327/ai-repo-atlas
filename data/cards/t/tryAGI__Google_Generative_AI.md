@@ -1,6 +1,6 @@
 # tryAGI/Google_Generative_AI
 
-⭐ 10 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tryAGI/Google_Generative_AI) · [官网](https://tryagi.github.io/Google_Generative_AI/) · 组织维护
+⭐ 10 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tryAGI/Google_Generative_AI) · [官网](https://tryagi.github.io/Google_Generative_AI/) · 组织维护
 
 **面向 .NET 开发者的 Google Gemini API C# SDK**
 

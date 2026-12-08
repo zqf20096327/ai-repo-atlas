@@ -1,6 +1,6 @@
 # mlorentedev/hive
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mlorentedev/hive) · [官网](https://pypi.org/project/hive-vault/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mlorentedev/hive) · [官网](https://pypi.org/project/hive-vault/) · 个人维护
 
 **MCP 服务器：让 AI 编程助手按需访问 Obsidian 知识库**
 

@@ -1,6 +1,6 @@
 # canyueY/dsh-mnemosyne
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/canyueY/dsh-mnemosyne) · [官网](https://github.com/canyueY/dsh-mnemosyne) · 个人维护 · 中文 README
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/canyueY/dsh-mnemosyne) · [官网](https://github.com/canyueY/dsh-mnemosyne) · 个人维护 · 中文 README
 
 **面向 AI Agent 的模块化记忆与认知基础设施（含 DSH 插件适配层）**
 

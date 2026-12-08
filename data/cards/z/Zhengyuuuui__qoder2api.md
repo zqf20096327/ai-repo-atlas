@@ -1,6 +1,6 @@
 # Zhengyuuuui/qoder2api
 
-⭐ 132 · Go · 推送 2026-11-24 · [GitHub](https://github.com/Zhengyuuuui/qoder2api) · 个人维护 · 中文 README
+⭐ 133 · Go · 推送 2026-11-24 · [GitHub](https://github.com/Zhengyuuuui/qoder2api) · 个人维护 · 中文 README
 
 **将 Qoder AI 服务转为 OpenAI/Claude/Codex 兼容 API 的网关**
 

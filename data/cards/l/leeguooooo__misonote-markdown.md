@@ -1,6 +1,6 @@
 # leeguooooo/misonote-markdown
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2025-12-12 · [GitHub](https://github.com/leeguooooo/misonote-markdown) · [官网](https://docs.misonote.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Markdown 文档管理与预览系统，面向团队部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

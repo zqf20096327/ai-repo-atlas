@@ -1,6 +1,6 @@
 # semantica-agi/semantica
 
-⭐ 14,964 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/semantica-agi/semantica) · [官网](https://getsemantica.ai) · 组织维护
+⭐ 14,979 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/semantica-agi/semantica) · [官网](https://getsemantica.ai) · 组织维护
 
 **为受监管行业 AI 提供图谱化语义层与决策溯源**
 

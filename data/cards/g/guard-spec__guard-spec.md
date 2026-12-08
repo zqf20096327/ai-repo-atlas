@@ -1,6 +1,6 @@
 # guard-spec/guard-spec
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
 
 **自托管提示注入防火墙：LLM 应用前的 OpenAI 兼容网关**
 

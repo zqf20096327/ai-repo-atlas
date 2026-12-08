@@ -1,6 +1,6 @@
 # meathill/muicv
 
-⭐ 14 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/meathill/muicv) · [官网](https://muicv.com) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/meathill/muicv) · [官网](https://muicv.com) · 个人维护 · 中文 README
 
 **在 AI agent 里管理简历素材并生成求职简历的技能集**
 

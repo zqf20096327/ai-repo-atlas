@@ -1,6 +1,6 @@
 # pkill37/gitshaman.com
 
-⭐ 79 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
+⭐ 79 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
 
 **面向 Git 仓库的语义代码浏览与结构化检索 CLI**
 

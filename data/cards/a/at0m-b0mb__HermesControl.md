@@ -1,6 +1,6 @@
 # at0m-b0mb/HermesControl
 
-⭐ 3 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/at0m-b0mb/HermesControl) · [官网](https://at0m-b0mb.github.io/HermesControl/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Nous Hermes Agent 的桌面控制面板：隔离安装并管理全部配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

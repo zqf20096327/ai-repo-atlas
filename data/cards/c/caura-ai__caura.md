@@ -1,6 +1,6 @@
 # caura-ai/caura
 
-⭐ 579 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/caura-ai/caura) · [官网](https://caura.ai) · 组织维护
+⭐ 579 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/caura-ai/caura) · [官网](https://caura.ai) · 组织维护
 
 **为多租户多 agent 集群提供受治理共享记忆的服务层**
 

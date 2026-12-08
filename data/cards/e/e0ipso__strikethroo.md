@@ -1,6 +1,6 @@
 # e0ipso/strikethroo
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/e0ipso/strikethroo) · [官网](https://strikethroo.canpicasoft.com) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/e0ipso/strikethroo) · [官网](https://strikethroo.canpicasoft.com) · 个人维护
 
 **为 AI 编码助手提供规格驱动任务分解与计划审批的工作流工具**
 

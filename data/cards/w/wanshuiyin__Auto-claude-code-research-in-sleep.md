@@ -1,6 +1,6 @@
 # wanshuiyin/Auto-claude-code-research-in-sleep
 
-⭐ 20,499 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 个人维护 · 中文 README
+⭐ 20,552 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 个人维护 · 中文 README
 
 **以 Markdown 技能承载的自主 ML 研究工作流，挂载到任意 LLM agent**
 

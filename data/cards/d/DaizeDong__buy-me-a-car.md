@@ -1,6 +1,6 @@
 # DaizeDong/buy-me-a-car
 
-⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DaizeDong/buy-me-a-car) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DaizeDong/buy-me-a-car) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
 **面向 Claude 类 agent 的 16 项美国购车研究技能包**
 

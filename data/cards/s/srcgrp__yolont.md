@@ -1,6 +1,6 @@
 # srcgrp/yolont
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/srcgrp/yolont) · [官网](https://srcgrp.dev/yolont) · 组织维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/srcgrp/yolont) · [官网](https://srcgrp.dev/yolont) · 组织维护
 
 **LLM PR 审查工具：按团队规范评分 0-100 并记忆纠正**
 

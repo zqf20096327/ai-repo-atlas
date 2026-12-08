@@ -1,6 +1,6 @@
 # Alex2262/AltairChessEngine
 
-⭐ 62 · C++ · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Alex2262/AltairChessEngine) · 个人维护
+⭐ 63 · C++ · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Alex2262/AltairChessEngine) · 个人维护
 
 **UCI 协议 C++ 国际象棋引擎，供对弈与局面分析**
 

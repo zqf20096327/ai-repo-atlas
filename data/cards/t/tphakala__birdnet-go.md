@@ -1,6 +1,6 @@
 # tphakala/birdnet-go
 
-⭐ 2,510 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/tphakala/birdnet-go) · 个人维护
+⭐ 2,511 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/tphakala/birdnet-go) · 个人维护
 
 **自托管 24/7 声景监测器：本地识别鸟、蝙蝠等野生动物声音**
 

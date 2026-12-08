@@ -1,6 +1,6 @@
 # rasbt/reasoning-from-scratch
 
-⭐ 6,196 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rasbt/reasoning-from-scratch) · [官网](https://mng.bz/lZ5B) · 个人维护
+⭐ 6,203 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rasbt/reasoning-from-scratch) · [官网](https://mng.bz/lZ5B) · 个人维护
 
 **书籍配套代码：从零用 PyTorch 实现推理 LLM**
 

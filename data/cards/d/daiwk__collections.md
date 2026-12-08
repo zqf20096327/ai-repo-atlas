@@ -1,6 +1,6 @@
 # daiwk/collections
 
-⭐ 150 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/daiwk/collections) · [官网](https://www.daiwk.net/) · 个人维护 · 中文 README
+⭐ 151 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/daiwk/collections) · [官网](https://www.daiwk.net/) · 个人维护 · 中文 README
 
 **算法工程师的 LLM×搜广推×Agent 知识库与论文笔记**
 

@@ -1,6 +1,6 @@
 # TheRealPSV/ha-openwebui-conversation
 
-⭐ 53 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/TheRealPSV/ha-openwebui-conversation) · 个人维护
+⭐ 53 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/TheRealPSV/ha-openwebui-conversation) · 个人维护
 
 **Home Assistant 的 OpenWebUI 对话代理集成，支持网络搜索**
 

@@ -1,6 +1,6 @@
 # ersilia-os/ersilia
 
-⭐ 322 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ersilia-os/ersilia) · [官网](https://ersilia.io) · 组织维护
+⭐ 322 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ersilia-os/ersilia) · [官网](https://ersilia.io) · 组织维护
 
 **面向传染病与被忽视疾病研究的预训练 AI/ML 模型库与 CLI**
 

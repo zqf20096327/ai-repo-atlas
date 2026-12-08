@@ -1,6 +1,6 @@
 # yagobski/agentleak
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
 **AI agent 隐私泄露检测工具：审计工具调用、内存与日志等通道**
 

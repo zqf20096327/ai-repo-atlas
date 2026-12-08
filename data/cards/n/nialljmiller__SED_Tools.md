@@ -1,6 +1,6 @@
 # nialljmiller/SED_Tools
 
-⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nialljmiller/SED_Tools) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nialljmiller/SED_Tools) · [官网](https://data.nialljmiller.com/sed_tools/) · 个人维护
 
 **天文学工具包：获取/标准化恒星光谱网格并合成测光数据**
 

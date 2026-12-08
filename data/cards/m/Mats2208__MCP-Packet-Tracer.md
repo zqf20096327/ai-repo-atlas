@@ -1,6 +1,6 @@
 # Mats2208/MCP-Packet-Tracer
 
-⭐ 460 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Mats2208/MCP-Packet-Tracer) · [官网](https://www.mcpnetwork.top/) · 个人维护
+⭐ 462 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Mats2208/MCP-Packet-Tracer) · [官网](https://www.mcpnetwork.top/) · 个人维护
 
 **MCP 服务器：让 AI agent 用自然语言生成并部署 Cisco Packet Tracer 拓扑**
 

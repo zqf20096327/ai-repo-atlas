@@ -1,6 +1,6 @@
 # alvarofrancomartins/CRIMENET
 
-⭐ 12 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/alvarofrancomartins/CRIMENET) · [官网](https://alvarofrancomartins.com/crimenet/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/alvarofrancomartins/CRIMENET) · [官网](https://alvarofrancomartins.com/crimenet/) · 个人维护
 
 **用 LLM 从维基百科抽取的全球犯罪组织知识图谱数据集**
 

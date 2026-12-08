@@ -1,6 +1,6 @@
 # mohamed-benoughidene/clause-tracer
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mohamed-benoughidene/clause-tracer) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mohamed-benoughidene/clause-tracer) · 个人维护
 
 **本地优先的 AI 合同审查应用：自由职业者与小律所用自有 playbook 审查条款**
 

@@ -1,10 +1,10 @@
 # junhoyeo/tokscale
 
-⭐ 5,956 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
+⭐ 5,967 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
 
-**终端里统计多个 AI 编码代理 token 用量与成本的 CLI 工具**
+**终端里追踪多个 AI 编码代理 token 用量与成本的 CLI 工具**
 
-以 CLI/TUI 形式运行的工具：从 60 余个 AI 编码客户端的本地数据文件（SQLite、JSONL、JSON 会话记录等）读取 token 用量，借助 LiteLLM 定价数据计算成本，提供总览、模型、按日、按小时、会话详情等 TUI 视图与 3D 贡献图前端；支持将用量数据提交到公开排行榜并生成个人档案。面向使用多个 AI 编码代理、想在终端汇总用量与开销的开发者。
+Tokscale 是一个 CLI 工具与可视化仪表盘，读取本地多个 AI 编码代理产生的会话与用量数据文件（SQLite、JSONL、JSON 等），汇总 token 消耗与成本，提供 TUI 视图（总览、按模型、每日汇总、会话明细、按小时）与前端 3D 贡献图。用户可运行 submit 命令把用量数据提交到全球排行榜并生成公开档案。支持通过环境变量与覆盖路径配置数据位置；部分客户端需先执行对应的 sync 子命令拉取缓存。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 读取 60+ 个 AI 编码客户端的本地会话数据（Claude Code、Codex、Cursor、Gemini CLI、Cline 等）
-- 基于 LiteLLM 定价数据实时计算成本，支持阶梯定价与缓存 token 折扣
-- TUI 提供总览/模型/日汇总/小时/会话详情等视图
-- bunx tokscale submit 提交用量到全球排行榜并生成公开档案
+- 读取 60+ 种 AI 编码代理的本地数据文件并统一汇总 token 用量
+- TUI 提供总览、模型、每日汇总、会话明细、按小时等视图
+- 支持提交用量数据到全球排行榜并生成公开档案
+- 各代理数据路径支持环境变量覆盖
 
 ## 适用场景
 
-- 汇总我在多个 AI 编码代理上的 token 消耗
-- 查看每日/每小时的用量与成本趋势
-- 把我的用量提交到排行榜生成公开档案
+- 统计我在多个 AI 编码代理上消耗的 token 与费用
+- 查看每日/按小时/按会话的用量明细
+- 把用量提交到排行榜与他人对比
 
 ## 场景标签
 
- · 领域:开发者工具/用量监控
+ · 领域:开发工具/AI 编码代理用量监控
 
 ## 证据(README 行号)
 
 > L3: > A high-performance CLI tool and visualization dashboard for tracking token usage and costs across multiple AI codi
 > L47: **Tokscale** helps you monitor and analyze your token consumption from:
-> L118: Get real-time pricing calculations using 🚅 LiteLLM's pricing data, with support for tiered pricing models and cach
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `b2f0804d7779` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `412b1db38b73` · [字段定义](../../DATASET.md)*

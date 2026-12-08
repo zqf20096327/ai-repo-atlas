@@ -1,6 +1,6 @@
 # 0xTaoZ/brain-recall
 
-⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护
 
 **给编码 agent 提供跨工具共享本地记忆的 CLI+MCP 检索框架**
 

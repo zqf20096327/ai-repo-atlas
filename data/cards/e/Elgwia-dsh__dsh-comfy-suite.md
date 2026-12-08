@@ -1,6 +1,6 @@
 # Elgwia-dsh/dsh-comfy-suite
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Elgwia-dsh/dsh-comfy-suite) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Elgwia-dsh/dsh-comfy-suite) · 个人维护 · 中文 README
 
 **把 ComfyUI 接入 DSH 的整合插件：工作流出图与配置面板**
 

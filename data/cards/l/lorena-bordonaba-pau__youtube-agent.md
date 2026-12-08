@@ -1,6 +1,6 @@
 # lorena-bordonaba-pau/youtube-agent
 
-⭐ 31 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/lorena-bordonaba-pau/youtube-agent) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/lorena-bordonaba-pau/youtube-agent) · 个人维护 · 中文 README
 
 **分析 YouTube 频道的 Claude Code 智能体，每个数据标注来源**
 

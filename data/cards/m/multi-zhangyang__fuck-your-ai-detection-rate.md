@@ -1,6 +1,6 @@
 # multi-zhangyang/fuck-your-ai-detection-rate
 
-⭐ 119 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/multi-zhangyang/fuck-your-ai-detection-rate) · 个人维护 · 中文 README
+⭐ 120 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/multi-zhangyang/fuck-your-ai-detection-rate) · 个人维护 · 中文 README
 
 **本地运行的 DOCX/TXT 长文档改写与审阅工具**
 

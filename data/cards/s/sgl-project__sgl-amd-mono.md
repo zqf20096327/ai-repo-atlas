@@ -1,6 +1,6 @@
 # sgl-project/sgl-amd-mono
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
 
 **SGLang 在 AMD Instinct GPU 上的 monokernel 解码内核插件库**
 

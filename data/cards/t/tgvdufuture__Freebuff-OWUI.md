@@ -1,6 +1,6 @@
 # tgvdufuture/Freebuff-OWUI
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/tgvdufuture/Freebuff-OWUI) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tgvdufuture/Freebuff-OWUI) · 个人维护
 
 **本地桥接：让 OpenWebUI 通过 OpenAI 兼容端点驱动 Freebuff CLI**
 

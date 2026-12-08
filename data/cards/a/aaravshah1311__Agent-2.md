@@ -1,6 +1,6 @@
 # aaravshah1311/Agent-2
 
-⭐ 204 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/aaravshah1311/Agent-2) · 个人维护
+⭐ 204 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/aaravshah1311/Agent-2) · 个人维护
 
 **本地运行自主编码/终端/安全任务 AI Agent 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

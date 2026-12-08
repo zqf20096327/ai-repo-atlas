@@ -1,6 +1,6 @@
 # Hakubisual/pase-omo
 
-⭐ 39 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Hakubisual/pase-omo) · [官网](https://github.com/code-yeongyu/omo) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Hakubisual/pase-omo) · [官网](https://github.com/code-yeongyu/omo) · 个人维护
 
 **在 Paseo 中接入 OmO 5 agent 并可视化其 DAG 工作流的插件**
 

@@ -1,6 +1,6 @@
 # JustJoyful/Testcard
 
-⭐ 4 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/JustJoyful/Testcard) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给视频质量评估研究者：可复现的无参考视频质量基准与对比实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # simoncirstoiu/alice
 
-⭐ 417 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/simoncirstoiu/alice) · 个人维护
+⭐ 418 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/simoncirstoiu/alice) · 个人维护
 
 **面向 Frigate 摄像头用户的 YOLO 数据集标注与训练工具包**
 

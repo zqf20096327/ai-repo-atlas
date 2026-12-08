@@ -1,6 +1,6 @@
 # pixelsncodes/GesturePortal
 
-⭐ 30 · Python · 推送 2026-10-07 · [GitHub](https://github.com/pixelsncodes/GesturePortal) · [官网](https://github.com/pixelsncodes/GesturePortal#see-it-working) · 个人维护
+⭐ 31 · Python · 推送 2026-10-07 · [GitHub](https://github.com/pixelsncodes/GesturePortal) · [官网](https://github.com/pixelsncodes/GesturePortal#see-it-working) · 个人维护
 
 **手势控制本地 AI 摄像头：双手框选窗口揭示风格化画面**
 

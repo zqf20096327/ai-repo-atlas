@@ -1,6 +1,6 @@
 # julyfun/how-to
 
-⭐ 14 · Markdown · 推送 2026-12-06 · [GitHub](https://github.com/julyfun/how-to) · [官网](https://how-to.fun) · 个人维护 · 中文 README
+⭐ 14 · Markdown · 推送 2026-12-07 · [GitHub](https://github.com/julyfun/how-to) · [官网](https://how-to.fun) · 个人维护 · 中文 README
 
 **个人技术问题解决笔记仓库（30k 行，Markdown）**
 

@@ -1,6 +1,6 @@
 # the-protobuf-project/mcp
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/the-protobuf-project/mcp) · [官网](https://the-protobuf-project.org/ecosystem/mcp) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/the-protobuf-project/mcp) · [官网](https://the-protobuf-project.org/ecosystem/mcp) · 组织维护
 
 **protoc 插件：从 .proto 生成 Go/Rust/C++ 的 MCP 服务器**
 

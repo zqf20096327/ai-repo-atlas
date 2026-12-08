@@ -1,6 +1,6 @@
 # frankzch/ai-news-skill
 
-⭐ 25 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/frankzch/ai-news-skill) · [官网](https://inbrief.info) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/frankzch/ai-news-skill) · [官网](https://inbrief.info) · 个人维护 · 中文 README
 
 **让编码 agent 用自然语言获取每日 AI 新闻摘要的技能**
 

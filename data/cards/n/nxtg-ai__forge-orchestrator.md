@@ -1,6 +1,6 @@
 # nxtg-ai/forge-orchestrator
 
-⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
+⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
 **面向多 AI 编码工具共享仓库的 MCP 编排服务器**
 

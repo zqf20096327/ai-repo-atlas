@@ -1,6 +1,6 @@
 # dkedar7/embedchain-fastdash
 
-⭐ 66 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dkedar7/embedchain-fastdash) · [官网](https://embedchain-fastdash.fly.dev/) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dkedar7/embedchain-fastdash) · [官网](https://embedchain-fastdash.fly.dev/) · 个人维护
 
 **对话式 RAG 应用：通过聊天添加资料源并给出带引用的回答**
 

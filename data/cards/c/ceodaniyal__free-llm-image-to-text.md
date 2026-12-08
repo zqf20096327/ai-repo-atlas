@@ -1,6 +1,6 @@
 # ceodaniyal/free-llm-image-to-text
 
-⭐ 27 · Python · 推送 2025-12-11 · [GitHub](https://github.com/ceodaniyal/free-llm-image-to-text) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 OpenRouter 免费视觉 LLM 做图片文字提取的 Python 脚本**
 

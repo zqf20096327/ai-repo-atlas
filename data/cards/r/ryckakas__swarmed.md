@@ -1,6 +1,6 @@
 # ryckakas/swarmed
 
-⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ryckakas/swarmed) · [官网](https://swarmed.kauneckas.dev) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ryckakas/swarmed) · [官网](https://swarmed.kauneckas.dev) · 个人维护
 
 **并行运行多个编码 agent 的 Rust 桌面应用与 CLI**
 

@@ -1,6 +1,6 @@
 # Shizoqua/hermes-scout
 
-⭐ 9 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Shizoqua/hermes-scout) · [官网](https://shizoqua.github.io/hermes-scout/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shizoqua/hermes-scout) · [官网](https://shizoqua.github.io/hermes-scout/) · 个人维护
 
 **本地文件语义+关键词混合搜索工具，Hermes 插件与 CLI**
 

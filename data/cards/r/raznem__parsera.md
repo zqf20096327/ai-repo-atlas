@@ -1,6 +1,6 @@
 # raznem/parsera
 
-⭐ 1,372 · Python · GPL-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/raznem/parsera) · [官网](https://docs.parsera.org) · 组织维护
+⭐ 1,373 · Python · GPL-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/raznem/parsera) · [官网](https://docs.parsera.org) · 组织维护
 
 **用 LLM 抓取并结构化提取网页数据的轻量 Python 库**
 

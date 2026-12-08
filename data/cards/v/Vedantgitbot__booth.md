@@ -1,6 +1,6 @@
 # Vedantgitbot/booth
 
-⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
 **给 LLM 应用加输出检查点的 Python 库：拒绝不可靠输出**
 

@@ -1,6 +1,6 @@
 # OrderLab/TrainCheck
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
+⭐ 75 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
 
 **AI 训练的观测框架：学习健康运行的不变量以捕获静默训练错误**
 

@@ -1,6 +1,6 @@
 # mhajder/ghostfolio-mcp
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mhajder/ghostfolio-mcp) · [官网](https://pypi.org/project/ghostfolio-mcp/) · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mhajder/ghostfolio-mcp) · [官网](https://pypi.org/project/ghostfolio-mcp/) · 个人维护
 
 **让 AI agent 查询与管理 Ghostfolio 投资组合的 MCP 服务器**
 

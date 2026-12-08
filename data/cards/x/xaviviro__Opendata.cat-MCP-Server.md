@@ -1,6 +1,6 @@
 # xaviviro/Opendata.cat-MCP-Server
 
-⭐ 22 · TypeScript · 推送 2026-09-17 · [GitHub](https://github.com/xaviviro/Opendata.cat-MCP-Server) · [官网](https://opendata.cat/mcp/) · 组织维护
+⭐ 23 · TypeScript · 推送 2026-09-17 · [GitHub](https://github.com/xaviviro/Opendata.cat-MCP-Server) · [官网](https://opendata.cat/mcp/) · 组织维护
 
 **连接 LLM 与加泰罗尼亚 15 个开放数据门户的 MCP 服务器**
 

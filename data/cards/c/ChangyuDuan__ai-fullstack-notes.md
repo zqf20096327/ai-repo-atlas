@@ -1,6 +1,6 @@
 # ChangyuDuan/ai-fullstack-notes
 
-⭐ 4 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ChangyuDuan/ai-fullstack-notes) · 个人维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ChangyuDuan/ai-fullstack-notes) · 个人维护 · 中文 README
 
 **AI 全栈学习者的系统化中文笔记手册集**
 

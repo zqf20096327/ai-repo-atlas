@@ -1,6 +1,6 @@
 # ml4t/models
 
-⭐ 24 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 组织维护
 
 **面向实证资产定价与组合学习的金融专用模型库**
 

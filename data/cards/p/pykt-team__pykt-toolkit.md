@@ -1,6 +1,6 @@
 # pykt-team/pykt-toolkit
 
-⭐ 466 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/pykt-team/pykt-toolkit) · [官网](https://pykt.org) · 组织维护
+⭐ 467 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/pykt-team/pykt-toolkit) · [官网](https://pykt.org) · 组织维护
 
 **基于 PyTorch 的深度知识追踪模型基准测试库**
 

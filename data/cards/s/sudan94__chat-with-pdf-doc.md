@@ -1,6 +1,6 @@
 # sudan94/chat-with-pdf-doc
 
-⭐ 17 · Python · 推送 2026-08-13 · [GitHub](https://github.com/sudan94/chat-with-pdf-doc) · 个人维护
+⭐ 21 · Python · 推送 2026-08-13 · [GitHub](https://github.com/sudan94/chat-with-pdf-doc) · 个人维护
 
 **基于 LangGraph+OpenAI 的 PDF/DOC 文档问答聊天应用**
 

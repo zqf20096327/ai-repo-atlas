@@ -1,6 +1,6 @@
 # roedyrustam/vibes-plug
 
-⭐ 132 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/roedyrustam/vibes-plug) · [官网](https://roedyrustam.github.io/vibes-plug/) · 个人维护
+⭐ 132 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/roedyrustam/vibes-plug) · [官网](https://roedyrustam.github.io/vibes-plug/) · 个人维护
 
 **为 AI 编程 IDE 提供 179 技能与 8 子代理的插件**
 

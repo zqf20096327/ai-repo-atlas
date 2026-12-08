@@ -1,6 +1,6 @@
 # jan-janssen/gmailsorter
 
-⭐ 21 · Python · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/jan-janssen/gmailsorter) · [官网](http://gmailsorter.readthedocs.io) · 个人维护
+⭐ 21 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/jan-janssen/gmailsorter) · [官网](http://gmailsorter.readthedocs.io) · 个人维护
 
 **基于相似度学习自动分类 Gmail 邮件的服务端工具**
 

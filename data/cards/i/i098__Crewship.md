@@ -1,6 +1,6 @@
 # i098/Crewship
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/i098/Crewship) · [官网](https://crewship.si) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/i098/Crewship) · [官网](https://crewship.si) · 组织维护
 
 **在一台 Ubuntu VPS 上自托管并行运行 AI 编码 agent 的工具包**
 

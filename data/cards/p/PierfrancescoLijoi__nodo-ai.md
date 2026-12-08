@@ -1,6 +1,6 @@
 # PierfrancescoLijoi/nodo-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/PierfrancescoLijoi/nodo-ai) · [官网](https://github.com/PierfrancescoLijoi/nodo-ai/blob/main/docs/media/nodo-demo.mp4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的会议与文档记忆：录制、转录并给出带出处引用的问答**
 
@@ -11,7 +11,7 @@ NODO 录制或导入会议与文档，生成带说话人标签的时间戳转录
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `gpu-8g` | |

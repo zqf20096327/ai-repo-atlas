@@ -1,6 +1,6 @@
 # vllm-project/vllm-sail
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
 
 **为 vLLM 接入平头哥真武 AI 加速器的硬件插件**
 

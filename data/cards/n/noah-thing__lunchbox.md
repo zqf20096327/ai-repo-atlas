@@ -1,6 +1,6 @@
 # noah-thing/lunchbox
 
-⭐ 19 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
 
 **多 AI agent 共用协作的桌面工作区（Mac/Win/Linux）**
 

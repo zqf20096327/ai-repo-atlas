@@ -1,6 +1,6 @@
 # Blackman99/deskfolk
 
-⭐ 105 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
+⭐ 106 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
 
 **面向个人用户的多 Bot 桌面 Agent 工作台，任务托管与结果回看**
 

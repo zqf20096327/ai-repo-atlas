@@ -1,6 +1,6 @@
 # vtuber-plan/olah
 
-⭐ 308 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vtuber-plan/olah) · 组织维护 · 中文 README
+⭐ 309 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vtuber-plan/olah) · 组织维护 · 中文 README
 
 **自建 Hugging Face 镜像缓存服务，加速模型/数据集下载**
 

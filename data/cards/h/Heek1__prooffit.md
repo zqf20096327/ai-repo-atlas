@@ -1,6 +1,6 @@
 # Heek1/prooffit
 
-⭐ 3 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Heek1/prooffit) · [官网](https://prooffit.onrender.com) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Heek1/prooffit) · [官网](https://prooffit.onrender.com) · 个人维护
 
 **对比简历与职位要求并逐条给出证据支撑匹配报告的工具**
 

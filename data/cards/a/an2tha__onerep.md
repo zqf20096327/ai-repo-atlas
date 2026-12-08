@@ -1,6 +1,6 @@
 # an2tha/onerep
 
-⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/an2tha/onerep) · [官网](https://www.onerep.life) · 个人维护
+⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/an2tha/onerep) · [官网](https://www.onerep.life) · 个人维护
 
 **自托管可用的个人健身与营养追踪应用，带 AI 教练**
 

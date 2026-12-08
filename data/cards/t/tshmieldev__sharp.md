@@ -1,6 +1,6 @@
 # tshmieldev/sharp
 
-⭐ 35 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tshmieldev/sharp) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tshmieldev/sharp) · 个人维护
 
 **浏览器扩展：按你的一句话标准用 LLM 过滤 X 时间线**
 

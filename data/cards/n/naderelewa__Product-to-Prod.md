@@ -1,6 +1,6 @@
 # naderelewa/Product-to-Prod
 
-⭐ 48 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/naderelewa/Product-to-Prod) · [官网](https://new.naderelewa.com) · 个人维护
+⭐ 48 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/naderelewa/Product-to-Prod) · [官网](https://new.naderelewa.com) · 个人维护
 
 **面向 AI agent 的产品管理技能插件：从需求到发布产出证据标注文档**
 

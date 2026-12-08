@@ -1,6 +1,6 @@
 # Keljian/JSE
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Keljian/JSE) · [官网](https://ko-fi.com/keljian) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Keljian/JSE) · [官网](https://ko-fi.com/keljian) · 个人维护
 
 **本地优先的求职全流程桌面助手：抓取、匹配、生成材料、看板跟踪**
 

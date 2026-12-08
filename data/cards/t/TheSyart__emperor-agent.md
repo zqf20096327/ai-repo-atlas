@@ -1,6 +1,6 @@
 # TheSyart/emperor-agent
 
-⭐ 227 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/TheSyart/emperor-agent) · [官网](https://github.com/TheSyart/emperor-agent) · 个人维护 · 中文 README
+⭐ 227 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TheSyart/emperor-agent) · [官网](https://github.com/TheSyart/emperor-agent) · 个人维护 · 中文 README
 
 **面向个人用户的本地桌面 AI Agent 工作台**
 

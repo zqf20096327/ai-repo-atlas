@@ -1,6 +1,6 @@
 # yanliudesign/offer-toolkit-skill
 
-⭐ 592 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/yanliudesign/offer-toolkit-skill) · 个人维护 · 中文 README
+⭐ 594 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/yanliudesign/offer-toolkit-skill) · 个人维护 · 中文 README
 
 **面向求职者的 Claude 技能包：六个求职工具加顶层路由**
 

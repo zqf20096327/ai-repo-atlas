@@ -1,6 +1,6 @@
 # Moissanite-Labs/siliquant
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Moissanite-Labs/siliquant) · [官网](https://moissanite-labs.github.io/siliquant/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Moissanite-Labs/siliquant) · [官网](https://moissanite-labs.github.io/siliquant/) · 个人维护
 
 **模型权重量化的研究仓库：证明、计数与实验记录**
 

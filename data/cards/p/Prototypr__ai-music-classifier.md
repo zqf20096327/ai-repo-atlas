@@ -1,6 +1,6 @@
 # Prototypr/ai-music-classifier
 
-⭐ 13 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Prototypr/ai-music-classifier) · [官网](https://soullessmusic.com) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Prototypr/ai-music-classifier) · [官网](https://soullessmusic.com) · 组织维护
 
 **检测音频是否为 AI 生成的 FastAPI 分类服务**
 

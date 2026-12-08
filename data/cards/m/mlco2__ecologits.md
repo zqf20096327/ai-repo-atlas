@@ -1,6 +1,6 @@
 # mlco2/ecologits
 
-⭐ 365 · Python · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mlco2/ecologits) · [官网](https://ecologits.ai/) · 组织维护
+⭐ 366 · Python · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlco2/ecologits) · [官网](https://ecologits.ai/) · 组织维护
 
 **为通过 API 调用生成式 AI 的开发者估算能耗与环境足迹**
 

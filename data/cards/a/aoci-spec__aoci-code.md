@@ -1,10 +1,10 @@
 # aoci-spec/aoci-code
 
-⭐ 3,232 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
+⭐ 3,252 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
 
-**给编码 agent 提供持久化、Git 版本化的代码库与数据库知识索引**
+**给编码代理提供代码库与数据库索引的本地 MCP 服务**
 
-用 Go 编写的本地 MCP 服务器与 CLI，为编码 agent 维护一个持久、Git 版本化的项目索引：由模型逐文件撰写条目，记录文件职责、关联依赖、公共契约与不可破坏约束，agent 在任务开始前一次性读取索引，减少每次重复检索代码。首次构建约每 20 万行需一小时，之后 MCP 服务器检测变更并让 agent 增量维护索引。支持 MySQL/PostgreSQL 及带约束的 openGauss/SQLite 的表级数据库索引。仅本地运行，不联网、不存储凭据，索引随项目经 Git 管理。
+用 Go 编写的本地 MCP 服务器与 CLI，为代码库维护一份随 Git 版本化的纯文本索引：由模型逐文件撰写条目，记录职责、关联、公共契约与不可破坏的约束，代理先读索引再开始任务，减少每次重复搜索与重读。索引存于仓库内，变更后由 MCP 检测并驱动代理增量更新；另可为 MySQL/PostgreSQL（及 openGauss/SQLite）生成表级索引。本地运行、只读、不联网、不存凭证。当前版本 v0.2.0-rc13，采用 FSL-1.1-MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 逐文件条目索引：职责、关联代码、公共契约与约束，agent 一次读取覆盖全系统
-- 索引存于仓库内并由 Git 版本化，跨 agent、跨会话、跨交接复用
-- MCP 服务器自动检测变更并驱动索引增量维护
+- 逐文件纯文本索引，Git 版本化，跨代理、跨会话可复用
+- MCP 服务器检测代码变更并驱动代理增量维护索引
 - 支持 MySQL/PostgreSQL/openGauss/SQLite 的表级数据库索引
+- 本地运行：只读源码与表结构，不联网、不存储数据库凭证
 
 ## 适用场景
 
-- 让 agent 接手数十万行的既有代码库并继续开发
-- 项目换人、换 agent 或新开会话时快速恢复对系统的理解
-- 将代码与数据库结构知识一并交给 agent
+- 让编码代理接手现有大型代码库而不必反复重读
+- 更换代理、换人或新开会话时通过读索引快速恢复上下文
+- 非专业开发者持续迭代自己的系统
+- 让代理同时理解代码与数据库结构
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L89: **AOCI (AI-Oriented Cognition Infrastructure)** is the method and protocol: a layer between coding agents and softw
-> L5: **A persistent, Git-versioned map of your entire codebase — written by your coding agent, governed by a local MCP se
-> L50: **Have a database? Index it too.** MySQL and PostgreSQL are supported, and openGauss 6.0.5 and SQLite with constrai
+> L91: AOCI-CODE distills what actually matters for understanding and changing a system into a dense, plain-text index tha
+> L123: - A supported MCP host, such as Codex, Claude Code, Cursor, or OpenCode.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `058ef16eb835` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `28a817ce7635` · [字段定义](../../DATASET.md)*

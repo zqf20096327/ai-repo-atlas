@@ -1,6 +1,6 @@
 # ModelTC/LightCompress
 
-⭐ 755 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/ModelTC/LightCompress) · 组织维护 · 中文 README
+⭐ 756 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/ModelTC/LightCompress) · 组织维护 · 中文 README
 
 **压缩 LLM/VLM/视频生成模型的工具包，含量化、剪枝与 token 缩减算法**
 

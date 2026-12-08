@@ -1,6 +1,6 @@
 # esa/pagmo2
 
-⭐ 946 · C++ · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/esa/pagmo2) · [官网](https://esa.github.io/pagmo2/) · 组织维护
+⭐ 947 · C++ · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/esa/pagmo2) · [官网](https://esa.github.io/pagmo2/) · 组织维护
 
 **ESA 维护的 C++ 大规模并行优化科学计算库**
 

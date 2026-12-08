@@ -1,6 +1,6 @@
 # webis-de/small-text
 
-⭐ 648 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/webis-de/small-text) · [官网](https://small-text.readthedocs.io/) · 组织维护
+⭐ 648 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/webis-de/small-text) · [官网](https://small-text.readthedocs.io/) · 组织维护
 
 **文本分类的主动学习 Python 库：高效标注少量数据训练模型**
 

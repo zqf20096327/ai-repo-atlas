@@ -1,6 +1,6 @@
 # kekePower/cognito-ai-search
 
-⭐ 284 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/kekePower/cognito-ai-search) · [官网](https://blog.kekepower.com/blog/2025/may/30/new_release_-_cognito_ai_search_120.html) · 个人维护
+⭐ 284 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kekePower/cognito-ai-search) · [官网](https://blog.kekepower.com/blog/2025/may/30/new_release_-_cognito_ai_search_120.html) · 个人维护
 
 **本地 AI 助手与隐私网页搜索结合的自托管搜索页**
 

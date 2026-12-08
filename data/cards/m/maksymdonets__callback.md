@@ -1,6 +1,6 @@
 # maksymdonets/callback
 
-⭐ 8 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maksymdonets/callback) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maksymdonets/callback) · 个人维护
 
 **在 Claude Code 等 agent 里跑求职全流程的 Markdown 工作流**
 

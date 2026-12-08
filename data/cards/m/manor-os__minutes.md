@@ -1,6 +1,6 @@
 # manor-os/minutes
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/manor-os/minutes) · [官网](https://minutes.manorai.xyz) · 组织维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/manor-os/minutes) · [官网](https://minutes.manorai.xyz) · 组织维护 · 中文 README
 
 **面向创始人和小团队的会议记录转写与行动项提取工具**
 

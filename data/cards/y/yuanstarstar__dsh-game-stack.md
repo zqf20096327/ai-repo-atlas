@@ -1,6 +1,6 @@
 # yuanstarstar/dsh-game-stack
 
-⭐ 55 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/yuanstarstar/dsh-game-stack) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/yuanstarstar/dsh-game-stack) · 个人维护 · 中文 README
 
 **给 DSH agent 的打游戏插件合集：感知/视觉/学习/直播/启动器 5 包**
 

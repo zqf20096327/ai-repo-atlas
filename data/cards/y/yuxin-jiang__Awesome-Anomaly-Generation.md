@@ -1,6 +1,6 @@
 # yuxin-jiang/Awesome-Anomaly-Generation
 
-⭐ 22 · 推送 2025-12-12 · [GitHub](https://github.com/yuxin-jiang/Awesome-Anomaly-Generation) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **工业异常生成方法的分层分类论文清单**
 

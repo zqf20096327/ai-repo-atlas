@@ -1,6 +1,6 @@
 # shokribardiya/Angra-Desktop-V1-
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/shokribardiya/Angra-Desktop-V1-) · [官网](https://shokribardiya.github.io/Angra_AI/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/shokribardiya/Angra-Desktop-V1-) · [官网](https://shokribardiya.github.io/Angra_AI/) · 个人维护
 
 **本地优先的桌面 AI agent 工作台，受控编排模型完成编码/安全/研究任务**
 

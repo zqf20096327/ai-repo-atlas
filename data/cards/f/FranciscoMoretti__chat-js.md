@@ -1,6 +1,6 @@
 # FranciscoMoretti/chat-js
 
-⭐ 1,206 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
+⭐ 1,206 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
 
 **AI 聊天应用的脚手架工具包：生成可拥有的聊天应用代码**
 

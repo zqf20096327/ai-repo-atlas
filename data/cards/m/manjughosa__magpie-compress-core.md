@@ -1,6 +1,6 @@
 # manjughosa/magpie-compress-core
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/manjughosa/magpie-compress-core) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/manjughosa/magpie-compress-core) · 个人维护 · 中文 README
 
 **magpie 网关的上下文压缩插件：请求发出前改写 messages 降字节**
 

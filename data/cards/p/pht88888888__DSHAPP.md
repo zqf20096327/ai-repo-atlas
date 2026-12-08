@@ -1,6 +1,6 @@
 # pht88888888/DSHAPP
 
-⭐ 95 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/pht88888888/DSHAPP) · 个人维护 · 中文 README
+⭐ 94 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/pht88888888/DSHAPP) · 个人维护 · 中文 README
 
 **Android 客户端：内置 Termux+Node 在手机上运行 DSH 编码 Agent**
 

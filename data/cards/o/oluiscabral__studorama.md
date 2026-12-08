@@ -1,6 +1,6 @@
 # oluiscabral/studorama
 
-⭐ 111 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/oluiscabral/studorama) · [官网](https://studorama.vercel.app) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/oluiscabral/studorama) · [官网](https://studorama.vercel.app) · 个人维护
 
 **面向学习者的多 AI 提供商学习平台：生成题目并按间隔重复法复习**
 

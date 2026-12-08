@@ -1,6 +1,6 @@
 # modelscope/ms-swift
 
-⭐ 16,248 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 16,263 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
 **大模型与多模态模型的微调训练部署框架**
 

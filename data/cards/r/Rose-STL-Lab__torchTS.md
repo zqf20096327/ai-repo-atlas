@@ -1,6 +1,6 @@
 # Rose-STL-Lab/torchTS
 
-⭐ 85 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Rose-STL-Lab/torchTS) · [官网](https://rose-stl-lab.github.io/torchTS/) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Rose-STL-Lab/torchTS) · [官网](https://rose-stl-lab.github.io/torchTS/) · 组织维护
 
 **基于 PyTorch 的时间序列预测深度学习库，面向科研社区**
 

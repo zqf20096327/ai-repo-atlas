@@ -1,6 +1,6 @@
 # hqhq1025/ai-course-notes
 
-⭐ 231 · TeX · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/hqhq1025/ai-course-notes) · [官网](https://hqhq1025.github.io/ai-course-notes/) · 个人维护 · 中文 README
+⭐ 232 · TeX · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/hqhq1025/ai-course-notes) · [官网](https://hqhq1025.github.io/ai-course-notes/) · 个人维护 · 中文 README
 
 **AI/LLM 中文讲义合集：398 份 LaTeX 讲义在线阅读与编译**
 

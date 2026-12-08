@@ -1,6 +1,6 @@
 # paradedb/paradedb
 
-⭐ 9,593 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
+⭐ 9,594 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
 
 **为应用提供全文搜索、向量检索与聚合的 Postgres 扩展**
 

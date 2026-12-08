@@ -1,6 +1,6 @@
 # PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease
 
-⭐ 20 · Python · 推送 2026-06-17 · [GitHub](https://github.com/PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease) · [官网](https://ieeexplore.ieee.org/abstract/document/11541909) · 个人维护
+⭐ 21 · Python · 推送 2026-06-17 · [GitHub](https://github.com/PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease) · [官网](https://ieeexplore.ieee.org/abstract/document/11541909) · 个人维护
 
 **多模态深度学习框架：融合MRI与基因数据预测亨廷顿病**
 

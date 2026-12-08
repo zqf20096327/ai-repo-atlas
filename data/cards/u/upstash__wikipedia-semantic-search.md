@@ -1,6 +1,6 @@
 # upstash/wikipedia-semantic-search
 
-⭐ 472 · TypeScript · MIT · 推送 2025-12-12 · [GitHub](https://github.com/upstash/wikipedia-semantic-search) · [官网](https://wikipedia-semantic-search.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Upstash Vector 索引维基百科的语义搜索与 RAG 聊天示例项目**
 
@@ -11,7 +11,7 @@ Upstash 团队的演示工程：将 1.44 亿条来自 11 种语言维基百科�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

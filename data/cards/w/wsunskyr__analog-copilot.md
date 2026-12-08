@@ -1,6 +1,6 @@
 # wsunskyr/analog-copilot
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wsunskyr/analog-copilot) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wsunskyr/analog-copilot) · 个人维护 · 中文 README
 
 **给模拟 IC 设计者的 Cadence Virtuoso MCP 工具底座**
 

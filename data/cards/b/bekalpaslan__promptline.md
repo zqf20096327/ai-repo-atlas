@@ -1,6 +1,6 @@
 # bekalpaslan/promptline
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bekalpaslan/promptline) · [官网](https://promptline.cc) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bekalpaslan/promptline) · [官网](https://promptline.cc) · 个人维护
 
 **给天天用编码代理的开发者的全局热键提示词库工具**
 

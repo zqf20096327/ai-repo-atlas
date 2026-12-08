@@ -1,6 +1,6 @@
 # alpertarhan/pi-smart-compact
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
 **为 Pi Coding Agent 提供上下文清理、压缩校验与会话记忆的扩展**
 

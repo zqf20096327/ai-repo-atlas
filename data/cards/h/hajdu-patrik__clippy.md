@@ -1,6 +1,6 @@
 # hajdu-patrik/clippy
 
-⭐ 89 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hajdu-patrik/clippy) · [官网](https://hajdu-patrik.github.io/clippy/) · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hajdu-patrik/clippy) · [官网](https://clippyai.vercel.app) · 个人维护
 
 **本地 AI 短视频剪辑器：长视频转竖屏字幕切片**
 

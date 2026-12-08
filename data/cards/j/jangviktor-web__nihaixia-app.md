@@ -1,6 +1,6 @@
 # jangviktor-web/nihaixia-app
 
-⭐ 330 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jangviktor-web/nihaixia-app) · [官网](https://jangviktor-web.github.io/nihaixia-app/) · 个人维护 · 中文 README
+⭐ 332 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jangviktor-web/nihaixia-app) · [官网](https://jangviktor-web.github.io/nihaixia-app/) · 个人维护 · 中文 README
 
 **中医经方学习者与爱好者的离线辅助辨证与讲义检索 App**
 

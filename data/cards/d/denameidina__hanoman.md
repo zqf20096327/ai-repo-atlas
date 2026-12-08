@@ -1,6 +1,6 @@
 # denameidina/hanoman
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/denameidina/hanoman) · [官网](https://nafanesia.id/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/denameidina/hanoman) · [官网](https://nafanesia.id/) · 个人维护
 
 **多项目并行运行与监控 coding agent 的编排器+仪表盘**
 

@@ -1,6 +1,6 @@
 # scottvr/wtffmpeg
 
-⭐ 335 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/scottvr/wtffmpeg) · [官网](http://scottvr.github.io/wtffmpeg/) · 个人维护
+⭐ 333 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/scottvr/wtffmpeg) · [官网](http://scottvr.github.io/wtffmpeg/) · 个人维护
 
 **用 LLM 把自然语言转成可执行 ffmpeg 命令的终端 REPL 工具**
 

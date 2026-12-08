@@ -1,6 +1,6 @@
 # Nasiko-Labs/nasiko
 
-⭐ 11,901 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Nasiko-Labs/nasiko) · [官网](https://www.nasiko.com) · 组织维护
+⭐ 11,897 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Nasiko-Labs/nasiko) · [官网](https://www.nasiko.com) · 组织维护
 
 **为运行 AI 编码代理的团队提供发现、成本核算、模型路由与治理的运行时**
 

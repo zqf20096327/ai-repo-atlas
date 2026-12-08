@@ -1,6 +1,6 @@
 # jeecgboot/JeecgBoot
 
-⭐ 48,747 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/JeecgBoot) · [官网](https://jeecg.com) · 组织维护 · 中文 README
+⭐ 48,753 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/JeecgBoot) · [官网](https://jeecg.com) · 组织维护 · 中文 README
 
 **给 Java/Vue 开发者的 AI 低代码平台：AI 只生成业务差异部分**
 

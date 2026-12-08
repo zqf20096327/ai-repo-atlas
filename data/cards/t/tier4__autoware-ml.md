@@ -1,6 +1,6 @@
 # tier4/autoware-ml
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/tier4/autoware-ml) · [官网](https://tier4.github.io/autoware-ml/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tier4/autoware-ml) · [官网](https://tier4.github.io/autoware-ml/) · 组织维护
 
 **面向 Autoware 的机器学习框架：覆盖训练到部署全流程**
 

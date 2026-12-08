@@ -1,6 +1,6 @@
 # dhruv608/genai-notes
 
-⭐ 3 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dhruv608/genai-notes) · [官网](https://genai-notes.vercel.app) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dhruv608/genai-notes) · [官网](https://genai-notes.vercel.app) · 个人维护
 
 **面向 AI 工程学习者的生成式/代理式 AI 图文教程与可运行代码**
 

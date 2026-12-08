@@ -1,6 +1,6 @@
 # eren23/attocode
 
-⭐ 17 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/eren23/attocode) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eren23/attocode) · 个人维护
 
 **面向 MCP 编码客户端的代码库理解引擎**
 

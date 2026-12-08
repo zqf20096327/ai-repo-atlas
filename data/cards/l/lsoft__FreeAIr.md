@@ -1,6 +1,6 @@
 # lsoft/FreeAIr
 
-⭐ 31 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护 · 中文 README
+⭐ 32 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护 · 中文 README
 
 **Visual Studio 2022/2026 扩展：免费接入任意 OpenAI 兼容或 Anthropic LLM**
 

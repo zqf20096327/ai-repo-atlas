@@ -1,6 +1,6 @@
 # glincker/geokit
 
-⭐ 18 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/glincker/geokit) · [官网](https://geokit.dev) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/glincker/geokit) · [官网](https://geokit.dev) · 组织维护
 
 **网站 AI 就绪度审计工具：给网站打 0-100 分（GEO 版 Lighthouse）**
 

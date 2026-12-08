@@ -1,6 +1,6 @@
 # FurkanGozukara/Stable-Diffusion
 
-⭐ 2,791 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
+⭐ 2,793 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
 
 **生成式 AI 教学视频清单：覆盖 SD/FLUX 训练与部署教程**
 

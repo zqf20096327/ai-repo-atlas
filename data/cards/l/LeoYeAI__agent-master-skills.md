@@ -1,6 +1,6 @@
 # LeoYeAI/agent-master-skills
 
-⭐ 2,245 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 2,251 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
 **给 AI agent 用户的 3200+ 技能聚合清单，每日更新**
 

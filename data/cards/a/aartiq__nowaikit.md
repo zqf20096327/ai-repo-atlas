@@ -1,6 +1,6 @@
 # aartiq/nowaikit
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
 **连接 AI 客户端与 ServiceNow 的 MCP 服务器（500+ 工具）**
 

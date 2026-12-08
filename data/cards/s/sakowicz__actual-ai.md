@@ -1,6 +1,6 @@
 # sakowicz/actual-ai
 
-⭐ 553 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sakowicz/actual-ai) · 个人维护
+⭐ 554 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sakowicz/actual-ai) · 个人维护
 
 **为 Actual Budget 用 LLM 自动分类未归类交易的工具**
 

@@ -1,6 +1,6 @@
 # mtrnix/metronix-memory
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mtrnix/metronix-memory) · [官网](https://mtrnix.com) · 个人维护
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mtrnix/metronix-memory) · [官网](https://mtrnix.com) · 个人维护
 
 **自托管的 AI agent 记忆服务器：为 agent 提供持久记忆与混合检索**
 

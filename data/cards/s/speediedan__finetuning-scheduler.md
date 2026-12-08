@@ -1,6 +1,6 @@
 # speediedan/finetuning-scheduler
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/speediedan/finetuning-scheduler) · [官网](https://finetuning-scheduler.readthedocs.io) · 个人维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/speediedan/finetuning-scheduler) · [官网](https://finetuning-scheduler.readthedocs.io) · 个人维护
 
 **给 PyTorch Lightning 用户提供多阶段微调调度扩展**
 

@@ -1,6 +1,6 @@
 # kazupon/gunshi
 
-⭐ 481 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kazupon/gunshi) · [官网](https://gunshi.dev) · 个人维护
+⭐ 481 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kazupon/gunshi) · [官网](https://gunshi.dev) · 个人维护
 
 **面向人类与 AI agent 使用 CLI 的 JavaScript 命令行库**
 

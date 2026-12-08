@@ -1,6 +1,6 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,253 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,272 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
 **开发者的持久化 AI 工作区：跨会话记忆、无人值守持续运行**
 

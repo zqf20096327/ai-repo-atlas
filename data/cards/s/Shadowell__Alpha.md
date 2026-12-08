@@ -1,6 +1,6 @@
 # Shadowell/Alpha
 
-⭐ 48 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Shadowell/Alpha) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shadowell/Alpha) · 个人维护 · 中文 README
 
 **面向 A 股投资者的自进化量化选股与模拟交易系统**
 

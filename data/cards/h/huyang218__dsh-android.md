@@ -1,6 +1,6 @@
 # huyang218/dsh-android
 
-⭐ 10 · JavaScript · 推送 2026-08-23 · [GitHub](https://github.com/huyang218/dsh-android) · [官网](https://github.com/huyang218/dsh-android/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · 推送 2026-08-23 · [GitHub](https://github.com/huyang218/dsh-android) · [官网](https://github.com/huyang218/dsh-android/releases/latest) · 个人维护 · 中文 README
 
 **把 dsh host 与 client 一起装进 Android 手机独立运行**
 

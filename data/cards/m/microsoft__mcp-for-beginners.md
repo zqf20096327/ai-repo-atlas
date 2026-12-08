@@ -1,6 +1,6 @@
 # microsoft/mcp-for-beginners
 
-⭐ 17,807 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/mcp-for-beginners) · 组织维护
+⭐ 17,819 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/mcp-for-beginners) · 组织维护
 
 **面向开发者的 MCP 协议入门课程，跨 6 种语言示例**
 

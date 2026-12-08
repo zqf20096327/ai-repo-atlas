@@ -1,6 +1,6 @@
 # sudoeren/karpa
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sudoeren/karpa) · [官网](https://karpa.erencakar.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sudoeren/karpa) · [官网](https://karpa.erencakar.com) · 个人维护
 
 **隐私优先的本地 AI 翻译桌面应用，数据不离设备**
 

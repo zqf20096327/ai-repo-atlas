@@ -1,6 +1,6 @@
 # aashir-athar/MiND-Shot
 
-⭐ 11 · Python · 推送 2026-12-06 · [GitHub](https://github.com/aashir-athar/MiND-Shot) · [官网](https://aashir-athar.github.io/MiND-Shot/) · 个人维护
+⭐ 11 · Python · 推送 2026-12-07 · [GitHub](https://github.com/aashir-athar/MiND-Shot) · [官网](https://aashir-athar.github.io/MiND-Shot/) · 个人维护
 
 **跑在 GitHub Actions 上的 BTC/ETH 加密货币交易信号引擎，推送 Telegram 提醒**
 

@@ -1,6 +1,6 @@
 # crajah/post-graph-rag
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/crajah/post-graph-rag) · [官网](https://crajah.github.io/post-graph-rag/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/crajah/post-graph-rag) · [官网](https://crajah.github.io/post-graph-rag/) · 个人维护
 
 **Python GraphRAG 库：在 PostgreSQL 内做图+向量+全文混合检索**
 

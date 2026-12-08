@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript
 
-⭐ 121 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 122 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **浏览器端人脸识别与活体检测 JavaScript SDK**
 

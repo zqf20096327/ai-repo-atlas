@@ -1,6 +1,6 @@
 # superXdev/vesper
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/superXdev/vesper) · [官网](https://vesper.frd.lol) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/superXdev/vesper) · [官网](https://vesper.frd.lol) · 个人维护
 
 **面向市场/营销人员：调研公司与竞对，产出增长渠道与实验建议**
 

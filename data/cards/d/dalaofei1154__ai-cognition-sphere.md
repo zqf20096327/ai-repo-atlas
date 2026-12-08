@@ -1,6 +1,6 @@
 # dalaofei1154/ai-cognition-sphere
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dalaofei1154/ai-cognition-sphere) · [官网](https://ai-cognition-sphere.ai-cognition-sphere.workers.dev/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/dalaofei1154/ai-cognition-sphere) · [官网](https://ai-cognition-sphere.ai-cognition-sphere.workers.dev/) · 个人维护 · 中文 README
 
 **可交互的 AI 认知结构图谱：从生成式 AI 到物理 AI 的概念导航**
 

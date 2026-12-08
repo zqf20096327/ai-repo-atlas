@@ -1,6 +1,6 @@
 # ashleykleynhans/stable-diffusion-docker
 
-⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
+⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
 **给 Stable Diffusion 用户：预装多套 WebUI 与扩展的 Docker 镜像**
 

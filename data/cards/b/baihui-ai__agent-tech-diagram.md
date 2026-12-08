@@ -1,6 +1,6 @@
 # baihui-ai/agent-tech-diagram
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/baihui-ai/agent-tech-diagram) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/baihui-ai/agent-tech-diagram) · 组织维护 · 中文 README
 
 **为 AI Agent 提供确定性技术图表生成的 Skill 与 CLI**
 

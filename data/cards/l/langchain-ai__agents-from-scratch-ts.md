@@ -1,6 +1,6 @@
 # langchain-ai/agents-from-scratch-ts
 
-⭐ 52 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
+⭐ 52 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
 
 **LangGraph.js 邮件助手教程仓库：HITL 与记忆的渐进实现**
 

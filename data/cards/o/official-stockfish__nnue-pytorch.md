@@ -1,6 +1,6 @@
 # official-stockfish/nnue-pytorch
 
-⭐ 513 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/official-stockfish/nnue-pytorch) · 组织维护
+⭐ 512 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/official-stockfish/nnue-pytorch) · 组织维护
 
 **Stockfish NNUE 国际象棋评估网络的 PyTorch 训练器**
 

@@ -1,6 +1,6 @@
 # zs-andy/lms-cli
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zs-andy/lms-cli) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zs-andy/lms-cli) · 个人维护 · 中文 README
 
 **面向学生与 AI agent 的多平台 LMS 终端查询与只读 MCP 服务器**
 

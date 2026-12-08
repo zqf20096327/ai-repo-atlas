@@ -1,6 +1,6 @@
 # Zuofeng198/Keji-agent
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/Zuofeng198/Keji-agent) · [官网](https://github.com/Zuofeng198/keji#readme) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/Zuofeng198/Keji-agent) · [官网](https://github.com/Zuofeng198/keji#readme) · 个人维护 · 中文 README
 
 **Windows 本地/局域网多用户 AI 助手：网页对话与团队文件工作区**
 

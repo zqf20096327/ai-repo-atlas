@@ -1,6 +1,6 @@
 # thebozturk/yokla
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/thebozturk/yokla) · [官网](https://www.npmjs.com/package/yokla) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/thebozturk/yokla) · [官网](https://www.npmjs.com/package/yokla) · 个人维护
 
 **对话式 AI 助手的端到端测试 CLI：确定性校验回答质量与安全**
 

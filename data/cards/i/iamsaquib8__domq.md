@@ -1,6 +1,6 @@
 # iamsaquib8/domq
 
-⭐ 10 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iamsaquib8/domq) · [官网](https://iamsaquib8.github.io/domq/) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iamsaquib8/domq) · [官网](https://iamsaquib8.github.io/domq/) · 个人维护
 
 **多语言零依赖 HTML 解析器：输入混乱 HTML，输出树/文本/Markdown/JSON**
 

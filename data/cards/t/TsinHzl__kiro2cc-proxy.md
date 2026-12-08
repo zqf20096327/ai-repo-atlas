@@ -1,6 +1,6 @@
 # TsinHzl/kiro2cc-proxy
 
-⭐ 368 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/TsinHzl/kiro2cc-proxy) · 个人维护 · 中文 README
+⭐ 370 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TsinHzl/kiro2cc-proxy) · 个人维护 · 中文 README
 
 **把 Kiro 账号的模型代理给 Claude Code 与 Codex CLI 使用的网关**
 

@@ -1,6 +1,6 @@
 # Folkbench/folkbench
 
-⭐ 6,483 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Folkbench/folkbench) · [官网](https://folkbench.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **AI API 中转站评测榜单与本地配置切换客户端**
 
@@ -11,7 +11,7 @@ Folkbench 把 AI 中转站的公开目录、榜单快照与降智监控放在一
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

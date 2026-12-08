@@ -1,6 +1,6 @@
 # micode-ai/accounting-ai-agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/micode-ai/accounting-ai-agent) · [官网](https://eksiegowyai.pl) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/micode-ai/accounting-ai-agent) · [官网](https://eksiegowyai.pl) · 组织维护
 
 **面向波兰中小企业的 AI 会计与记账 Agent**
 

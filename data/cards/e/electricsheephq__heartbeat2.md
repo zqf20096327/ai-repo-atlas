@@ -1,6 +1,6 @@
 # electricsheephq/heartbeat2
 
-⭐ 171 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
 **让 Hermes agent 在消息间自主工作的唤醒/看护插件**
 

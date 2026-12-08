@@ -1,6 +1,6 @@
 # MasuRii/FBScrapeIdeas
 
-⭐ 74 · Python · MIT · 推送 2025-12-30 · [GitHub](https://github.com/MasuRii/FBScrapeIdeas) · 个人维护
+⭐ 75 · Python · MIT · 推送 2025-12-30 · [GitHub](https://github.com/MasuRii/FBScrapeIdeas) · 个人维护
 
 **登录抓取 Facebook 群组帖子并做 AI 分类分析的 CLI 工具**
 

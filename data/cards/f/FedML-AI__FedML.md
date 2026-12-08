@@ -1,6 +1,6 @@
 # FedML-AI/FedML
 
-⭐ 4,068 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/FedML-AI/FedML) · [官网](https://TensorOpera.ai) · 组织维护
+⭐ 4,069 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/FedML-AI/FedML) · [官网](https://TensorOpera.ai) · 组织维护
 
 **分布式训练、模型服务与联邦学习的统一 ML 库**
 

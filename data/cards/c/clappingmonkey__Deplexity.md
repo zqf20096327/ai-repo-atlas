@@ -1,6 +1,6 @@
 # clappingmonkey/Deplexity
 
-⭐ 28 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/clappingmonkey/Deplexity) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/clappingmonkey/Deplexity) · 个人维护
 
 **离线导出 Perplexity 对话、Spaces 与个人数据的 Go CLI**
 

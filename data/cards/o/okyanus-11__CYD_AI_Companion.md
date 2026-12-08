@@ -1,6 +1,6 @@
 # okyanus-11/CYD_AI_Companion
 
-⭐ 5 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/okyanus-11/CYD_AI_Companion) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/okyanus-11/CYD_AI_Companion) · 个人维护
 
 **ESP32 触摸屏设备上的 Wi-Fi AI 聊天固件，调用 Groq 接口**
 

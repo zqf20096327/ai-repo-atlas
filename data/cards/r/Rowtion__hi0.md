@@ -1,6 +1,6 @@
 # Rowtion/hi0
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Rowtion/hi0) · [官网](https://hi0.app) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Rowtion/hi0) · [官网](https://hi0.app) · 个人维护
 
 **为 MCP agent 提供隔离 Linux 桌面沙箱并按窗口流式呈现**
 

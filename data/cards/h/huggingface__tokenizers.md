@@ -1,6 +1,6 @@
 # huggingface/tokenizers
 
-⭐ 11,421 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
+⭐ 11,437 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
 
 **为研究与生产环境提供高性能分词器实现的库**
 

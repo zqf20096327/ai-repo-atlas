@@ -1,6 +1,6 @@
 # estebanmr99/lean-agents
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/estebanmr99/lean-agents) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/estebanmr99/lean-agents) · 个人维护
 
 **为多款编码 agent 一键安装共享规则、子代理与省 token 工具**
 

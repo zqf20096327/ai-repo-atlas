@@ -1,6 +1,6 @@
 # HaliteChallenge/Halite-III
 
-⭐ 202 · WebAssembly · MIT · 推送 2026-11-05 · [GitHub](https://github.com/HaliteChallenge/Halite-III) · 组织维护
+⭐ 202 · WebAssembly · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HaliteChallenge/Halite-III) · 组织维护
 
 **Two Sigma 主办的 AI 编程竞赛：写 bot 玩回合制策略游戏**
 

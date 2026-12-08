@@ -1,6 +1,6 @@
 # xingluoyuankong/loomy2api
 
-⭐ 27 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xingluoyuankong/loomy2api) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xingluoyuankong/loomy2api) · 个人维护 · 中文 README
 
 **讯飞星火 Loomy 平台的 OpenAI/Anthropic 兼容 API 网关**
 

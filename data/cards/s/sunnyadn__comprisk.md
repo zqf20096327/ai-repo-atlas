@@ -1,6 +1,6 @@
 # sunnyadn/comprisk
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sunnyadn/comprisk) · [官网](https://sunnyadn.github.io/comprisk/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sunnyadn/comprisk) · [官网](https://sunnyadn.github.io/comprisk/) · 个人维护
 
 **面向应用研究者的纯 Python 竞争风险生存分析工具包**
 

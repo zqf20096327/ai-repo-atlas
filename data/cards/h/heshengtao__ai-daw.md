@@ -1,6 +1,6 @@
 # heshengtao/ai-daw
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/heshengtao/ai-daw) · 个人维护 · 中文 README
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/heshengtao/ai-daw) · 个人维护 · 中文 README
 
 **可被 AI Agent 通过 MCP 操作的本地优先数字音频工作站**
 

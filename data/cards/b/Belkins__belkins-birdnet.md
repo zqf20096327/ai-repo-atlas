@@ -1,6 +1,6 @@
 # Belkins/belkins-birdnet
 
-⭐ 172 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Belkins/belkins-birdnet) · 组织维护
+⭐ 173 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Belkins/belkins-birdnet) · 组织维护
 
 **树莓派鸟类鸣声识别装置：实时鸟鸣检测生成手绘鸟图拼贴**
 

@@ -1,6 +1,6 @@
 # dashn9/rustenium
 
-⭐ 28 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dashn9/rustenium) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dashn9/rustenium) · 个人维护
 
 **Rust 多协议浏览器自动化库：同时支持 WebDriver BiDi 与 CDP**
 

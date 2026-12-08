@@ -1,6 +1,6 @@
 # dotnet/maui-labs
 
-⭐ 245 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dotnet/maui-labs) · [官网](https://dot.net/maui) · 组织维护
+⭐ 246 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dotnet/maui-labs) · [官网](https://dot.net/maui) · 组织维护
 
 **.NET MAUI 实验性工具与包集合，含设备端 AI API**
 

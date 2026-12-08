@@ -1,6 +1,6 @@
 # whystrohm/digital-twin-of-yourself
 
-⭐ 23 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/whystrohm/digital-twin-of-yourself) · [官网](https://whystrohm.com/twin) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/whystrohm/digital-twin-of-yourself) · [官网](https://whystrohm.com/twin) · 个人维护
 
 **从你的写作提取可测试的个人数字分身 System Prompt 工具**
 

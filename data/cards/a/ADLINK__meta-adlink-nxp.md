@@ -1,6 +1,6 @@
 # ADLINK/meta-adlink-nxp
 
-⭐ 16 · 推送 2026-12-03 · [GitHub](https://github.com/ADLINK/meta-adlink-nxp) · 组织维护
+⭐ 16 · 推送 2026-12-07 · [GitHub](https://github.com/ADLINK/meta-adlink-nxp) · 组织维护
 
 **ADLINK NXP i.MX 系列模块的统一 Yocto BSP 层**
 

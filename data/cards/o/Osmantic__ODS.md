@@ -1,6 +1,6 @@
 # Osmantic/ODS
 
-⭐ 8,110 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Osmantic/ODS) · [官网](https://osmantic.com) · 组织维护
+⭐ 8,131 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Osmantic/ODS) · [官网](https://osmantic.com) · 组织维护
 
 **把 PC/Mac/Linux 变成私有 AI 服务器的一键部署栈**
 

@@ -1,6 +1,6 @@
 # sphinxid/ocd
 
-⭐ 13 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sphinxid/ocd) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sphinxid/ocd) · 个人维护
 
 **opencode v2 终端 AI 编码代理的 Rust 重写替代实现**
 

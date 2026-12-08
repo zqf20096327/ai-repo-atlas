@@ -1,6 +1,6 @@
 # Clod/harnessed-llmwiki
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · 个人维护
 
 **本地优先的个人 LLM wiki：把文档整理成可阅读、可对话、带引证的知识库**
 

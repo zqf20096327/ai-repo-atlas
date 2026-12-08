@@ -1,6 +1,6 @@
 # AAYUSH412/Real-Estate-Website
 
-⭐ 148 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/AAYUSH412/Real-Estate-Website) · [官网](https://buildestate.vercel.app) · 个人维护
+⭐ 149 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/AAYUSH412/Real-Estate-Website) · [官网](https://buildestate.vercel.app) · 个人维护
 
 **面向印度市场的房产网站+管理面板，附带 AI 房源搜索**
 

@@ -1,6 +1,6 @@
 # The-Best-Codes/ai-model-directory
 
-⭐ 46 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/The-Best-Codes/ai-model-directory) · [官网](modeldirectory.dev) · 个人维护
+⭐ 46 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/The-Best-Codes/ai-model-directory) · [官网](modeldirectory.dev) · 个人维护
 
 **自动更新的 22,000+ AI 模型元数据目录**
 

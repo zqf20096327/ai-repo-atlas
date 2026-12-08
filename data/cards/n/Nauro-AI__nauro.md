@@ -1,6 +1,6 @@
 # Nauro-AI/nauro
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Nauro-AI/nauro) · [官网](https://nauro.ai/decision-system) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Nauro-AI/nauro) · [官网](https://nauro.ai/decision-system) · 组织维护
 
 **为 AI 辅助开发记录并复用项目决策的系统**
 

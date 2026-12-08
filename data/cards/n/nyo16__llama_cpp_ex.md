@@ -1,6 +1,6 @@
 # nyo16/llama_cpp_ex
 
-⭐ 10 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/nyo16/llama_cpp_ex) · 个人维护
+⭐ 10 · Elixir · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nyo16/llama_cpp_ex) · 个人维护
 
 **给 Elixir 开发者本地运行 LLM 的 llama.cpp 绑定库**
 

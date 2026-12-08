@@ -1,6 +1,6 @@
 # AliceLJY/telegram-ai-bridge
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AliceLJY/telegram-ai-bridge) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AliceLJY/telegram-ai-bridge) · 个人维护 · 中文 README
 
 **让多后端 AI agent 在 Telegram 群里协作的自托管桥接网关**
 

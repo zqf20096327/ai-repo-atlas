@@ -1,6 +1,6 @@
 # gaopengbin/cesium-mcp
 
-⭐ 155 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gaopengbin/cesium-mcp) · [官网](https://gaopengbin.github.io/cesium-mcp/) · 个人维护 · 中文 README
+⭐ 156 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gaopengbin/cesium-mcp) · [官网](https://gaopengbin.github.io/cesium-mcp/) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP/函数调用控制 CesiumJS 三维地图的运行时**
 

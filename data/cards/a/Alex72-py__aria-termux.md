@@ -1,6 +1,6 @@
 # Alex72-py/aria-termux
 
-⭐ 51 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Alex72-py/aria-termux) · [官网](https://dev.to/alex72py/i-built-aria-an-ai-terminal-co-pilot-for-termux-using-gemma-4-be4) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Alex72-py/aria-termux) · [官网](https://dev.to/alex72py/i-built-aria-an-ai-terminal-co-pilot-for-termux-using-gemma-4-be4) · 个人维护
 
 **Termux/Android 终端 AI 助手：问答、报错诊断与自动修复**
 

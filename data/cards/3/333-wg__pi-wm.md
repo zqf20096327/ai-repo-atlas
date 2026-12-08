@@ -1,6 +1,6 @@
 # 333-wg/pi-wm
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/333-wg/pi-wm) · [官网](https://wuming-official.pages.dev/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/333-wg/pi-wm) · [官网](https://wuming-official.pages.dev/) · 个人维护 · 中文 README
 
 **本地优先的 AI 编程 Agent 桌面工作台（Windows/macOS）**
 

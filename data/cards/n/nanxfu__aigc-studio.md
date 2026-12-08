@@ -1,6 +1,6 @@
 # nanxfu/aigc-studio
 
-⭐ 30 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
 
 **无独显电脑调用云端免费 GPU 生图并处理游戏素材的桌面工作台**
 

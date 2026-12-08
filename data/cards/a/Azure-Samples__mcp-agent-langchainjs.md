@@ -1,6 +1,6 @@
 # Azure-Samples/mcp-agent-langchainjs
 
-⭐ 207 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Azure-Samples/mcp-agent-langchainjs) · 组织维护
+⭐ 207 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Azure-Samples/mcp-agent-langchainjs) · 组织维护
 
 **用 LangChain.js 和 MCP 构建汉堡点餐 AI agent 的 Azure 示例工程**
 

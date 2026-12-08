@@ -1,6 +1,6 @@
 # TopDeliverer/Flux-Local-Ai-Windows
 
-⭐ 92 · 推送 2026-12-06 · [GitHub](https://github.com/TopDeliverer/Flux-Local-Ai-Windows) · 个人维护
+⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/TopDeliverer/Flux-Local-Ai-Windows) · 个人维护
 
 **Windows x64 便携版本地 AI 配套工具：热键、悬浮面板与配置管理**
 

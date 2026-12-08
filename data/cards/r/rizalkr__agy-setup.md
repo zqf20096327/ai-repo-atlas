@@ -1,6 +1,6 @@
 # rizalkr/agy-setup
 
-⭐ 39 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
 
 **为 Antigravity CLI/IDE 提供省 token 的配置包：9 种编排预设与 42 技能库**
 

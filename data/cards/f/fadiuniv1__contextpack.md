@@ -1,6 +1,6 @@
 # fadiuniv1/contextpack
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fadiuniv1/contextpack) · [官网](https://github.com/fadiuniv1/contextpack) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fadiuniv1/contextpack) · [官网](https://github.com/fadiuniv1/contextpack) · 个人维护
 
 **给开发者把仓库打包成 token 预算内 Markdown 文件的 CLI 工具**
 

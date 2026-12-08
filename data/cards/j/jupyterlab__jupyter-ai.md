@@ -1,6 +1,6 @@
 # jupyterlab/jupyter-ai
 
-⭐ 4,461 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/jupyterlab/jupyter-ai) · [官网](https://jupyter-ai.readthedocs.io/) · 组织维护
+⭐ 4,462 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/jupyterlab/jupyter-ai) · [官网](https://jupyter-ai.readthedocs.io/) · 组织维护
 
 **为 JupyterLab 接入 AI agent 的官方聊天扩展**
 

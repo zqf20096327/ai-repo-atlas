@@ -1,6 +1,6 @@
 # getaero-io/gtm-eng-skills
 
-⭐ 90 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/getaero-io/gtm-eng-skills) · [官网](https://code.deepline.com) · 组织维护
+⭐ 90 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/getaero-io/gtm-eng-skills) · [官网](https://code.deepline.com) · 组织维护
 
 **为 Claude Code 提供 10 个 GTM 销售/拓客 agent 技能集**
 

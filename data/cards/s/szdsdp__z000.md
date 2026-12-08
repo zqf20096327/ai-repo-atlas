@@ -1,6 +1,6 @@
 # szdsdp/z000
 
-⭐ 126 · Java · 推送 2026-11-25 · [GitHub](https://github.com/szdsdp/z000) · [官网](https://www.szdsoft.cn) · 组织维护 · 中文 README
+⭐ 132 · Java · 推送 2026-11-25 · [GitHub](https://github.com/szdsdp/z000) · [官网](https://www.szdsoft.cn) · 组织维护 · 中文 README
 
 **给企业的低代码AI平台：拖拽搭建费控、报销、财务共享等应用**
 

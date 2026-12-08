@@ -1,6 +1,6 @@
 # emergentmethods/asknews-python-sdk
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/emergentmethods/asknews-python-sdk) · [官网](https://docs.asknews.app) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/emergentmethods/asknews-python-sdk) · [官网](https://docs.asknews.app) · 组织维护
 
 **一行代码把新闻接入任意 LLM 的 Python SDK**
 

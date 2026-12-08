@@ -1,6 +1,6 @@
 # talos-kernel/Talos
 
-⭐ 16 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/talos-kernel/Talos) · [官网](https://talos-agent.ch) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/talos-kernel/Talos) · [官网](https://talos-agent.ch) · 组织维护
 
 **自托管 AI agent：以确定性权限内核约束终端/Telegram 上的模型操作**
 

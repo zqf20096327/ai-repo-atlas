@@ -1,6 +1,6 @@
 # matrixhub-ai/matrixhub
 
-⭐ 370 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/matrixhub-ai/matrixhub) · [官网](https://matrixhub.ai) · 组织维护
+⭐ 371 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/matrixhub-ai/matrixhub) · [官网](https://matrixhub.ai) · 组织维护
 
 **自托管企业级 AI 模型仓库，兼容 Hugging Face**
 

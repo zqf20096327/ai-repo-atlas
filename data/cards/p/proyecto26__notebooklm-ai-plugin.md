@@ -1,6 +1,6 @@
 # proyecto26/notebooklm-ai-plugin
 
-⭐ 68 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 个人维护
 
 **让 Claude Code 等 AI agent 操作 NotebookLM 的技能插件**
 

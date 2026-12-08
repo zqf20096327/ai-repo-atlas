@@ -1,6 +1,6 @@
 # geeks-accelerator/ollama-herd
 
-⭐ 38 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
 
 **把自有 Mac/Linux/Windows 机器组成一个 AI 推理端点的路由器**
 

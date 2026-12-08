@@ -1,6 +1,6 @@
 # John-Varghese-EH/Vant
 
-⭐ 67 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
+⭐ 72 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
 
 **把家用 GPU 电脑变成笔记本可远程接入的私有推理服务器**
 

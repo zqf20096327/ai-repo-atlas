@@ -1,6 +1,6 @@
 # eunomia-bpf/MCPtrace
 
-⭐ 78 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/eunomia-bpf/MCPtrace) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eunomia-bpf/MCPtrace) · 个人维护
 
 **MCP 服务器：让 AI 助手通过 bpftrace 追踪 Linux 内核**
 

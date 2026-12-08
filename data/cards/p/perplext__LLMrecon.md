@@ -1,6 +1,6 @@
 # perplext/LLMrecon
 
-⭐ 17 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/perplext/LLMrecon) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/perplext/LLMrecon) · 组织维护
 
 **面向安全研究者的 LLM 红队测试框架，实现 OWASP LLM Top 10**
 

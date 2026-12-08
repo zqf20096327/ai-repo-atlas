@@ -1,6 +1,6 @@
 # Parassharmaa/agent-sandbox
 
-⭐ 36 · Rust · MIT · 推送 2026-02-10 · [GitHub](https://github.com/Parassharmaa/agent-sandbox) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Parassharmaa/agent-sandbox) · 个人维护
 
 **给 AI agent 开发者的 WASM 沙箱执行环境库**
 

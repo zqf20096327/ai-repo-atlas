@@ -1,6 +1,6 @@
 # daekeun-ml/evaluate-llm-on-korean-dataset
 
-⭐ 49 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset) · 个人维护
 
 **韩语 LLM/SLM 基准评测套件：9 个韩文数据集多供应商批量跑分**
 

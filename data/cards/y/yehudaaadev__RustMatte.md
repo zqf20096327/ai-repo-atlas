@@ -1,6 +1,6 @@
 # yehudaaadev/RustMatte
 
-⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
+⭐ 52 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
 
 **本地离线运行的 AI 图片背景移除桌面应用与 CLI**
 

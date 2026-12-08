@@ -1,6 +1,6 @@
 # AI4SIM/model-collection
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/AI4SIM/model-collection) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AI4SIM/model-collection) · 组织维护
 
 **物理过程代理模型的 PyTorch Lightning 训练管线集合**
 

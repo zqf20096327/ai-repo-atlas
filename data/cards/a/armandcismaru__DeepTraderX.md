@@ -1,6 +1,6 @@
 # armandcismaru/DeepTraderX
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/armandcismaru/DeepTraderX) · 个人维护
+⭐ 23 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/armandcismaru/DeepTraderX) · 个人维护
 
 **深度学习交易代理：在多线程金融市场模拟中交易与评测**
 

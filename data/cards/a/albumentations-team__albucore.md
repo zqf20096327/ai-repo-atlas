@@ -1,6 +1,6 @@
 # albumentations-team/albucore
 
-⭐ 122 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
+⭐ 122 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
 
 **面向计算机视觉开发者的高性能图像处理原子函数库**
 

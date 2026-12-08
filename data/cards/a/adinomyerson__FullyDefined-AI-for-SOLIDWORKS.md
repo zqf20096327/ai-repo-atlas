@@ -1,6 +1,6 @@
 # adinomyerson/FullyDefined-AI-for-SOLIDWORKS
 
-⭐ 6 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/adinomyerson/FullyDefined-AI-for-SOLIDWORKS) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/adinomyerson/FullyDefined-AI-for-SOLIDWORKS) · 个人维护
 
 **SOLIDWORKS 的 MCP 服务器：让 AI 应用按设计意图生成零件**
 

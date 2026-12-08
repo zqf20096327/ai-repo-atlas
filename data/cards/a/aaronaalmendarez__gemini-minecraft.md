@@ -1,6 +1,6 @@
 # aaronaalmendarez/gemini-minecraft
 
-⭐ 15 · Java · MIT · 推送 2026-03-19 · [GitHub](https://github.com/aaronaalmendarez/gemini-minecraft) · 个人维护
+⭐ 16 · Java · MIT · 推送 2026-03-19 · [GitHub](https://github.com/aaronaalmendarez/gemini-minecraft) · 个人维护
 
 **Minecraft Fabric 模组：Gemini 驱动的游戏内 AI 伴侣**
 

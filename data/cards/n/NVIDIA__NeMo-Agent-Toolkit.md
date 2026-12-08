@@ -1,10 +1,10 @@
 # NVIDIA/NeMo-Agent-Toolkit
 
-⭐ 2,723 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit) · [官网](https://docs.nvidia.com/nemo/agent-toolkit/latest/) · 组织维护
+⭐ 2,724 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit) · [官网](https://docs.nvidia.com/nemo/agent-toolkit/latest/) · 组织维护
 
-**为开发者提供连接与优化多 AI agent 团队的开源工具包**
+**NVIDIA 开源的 AI agent 开发与优化工具库，供开发者构建团队化 agent**
 
-NVIDIA 出品的开源库（Apache 2.0），用于连接与优化 AI agent 团队：提供框架无关的插桩层，可搭配 LangChain、LlamaIndex、CrewAI、Microsoft Semantic Kernel、Google ADK 等框架；内置工作流剖析、可观测性、离线评估、超参与 prompt 优化器、强化学习微调，支持 MCP 与 A2A 协议，附带聊天 UI 与 nat CLI。注意 README 顶部声明该工具包已弃用，2026 年底 EOL，需迁移至 NeMo Relay/Helix/Fabric。
+NVIDIA 开源的 Python 库，面向开发 agent 工作流的开发者，提供框架无关的 agent 接入层：与 LangChain、LlamaIndex、CrewAI、Semantic Kernel、Google ADK 等框架配合使用。核心机制包括工作流级 profiling（从 agent 到单 token）、运行时可观测性追踪、离线评测系统、超参与 prompt 自动优化、强化学习微调，并支持 MCP 与 A2A 协议、FastMCP 发布为 MCP server。可选依赖按框架分组安装。README 顶部声明项目已 End-of-Life，不再接受贡献或更新。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NVIDIA 出品的开源库（Apache 2.0），用于连接与优化 AI agent 团�
 
 ## 能力要点
 
-- 框架无关插桩：搭配 LangChain、LlamaIndex、CrewAI、Semantic Kernel、Google ADK 等使用
-- 从 agent 级到 token 级的工作流剖析与可观测性
-- 离线评估系统、超参/prompt 自动优化、强化学习微调
-- 支持 MCP 与 A2A 协议，可经 FastMCP 将工作流发布为 MCP 服务器
+- 框架无关接入 LangChain/LlamaIndex/CrewAI/Semantic Kernel/Google ADK
+- profiling 到 token 级、运行时追踪与离线评测系统
+- 超参与 prompt 自动优化器及 RL 微调
+- 支持 MCP、A2A 协议，可用 FastMCP 发布工作流为 MCP server
 
 ## 适用场景
 
-- 为已有的 agent 工作流添加性能剖析与执行追踪
-- 对 agent 应用做离线评估并自动优化 prompt 配置
-- 把自建 agent 工具以 MCP 服务器形式对外提供
+- 为现有 agent 工作流接入性能分析与可观测性
+- 离线评测并优化 agent 的 prompt 与超参配置
+- 将 agent 工作流发布为 MCP server 供他人调用
+- 构建分布式多 agent 团队（A2A 协议）
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` `模型评测` `强化学习` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: *NVIDIA NeMo Agent Toolkit adds intelligence to AI agents across any framework—enhancing speed, accuracy, and decis
-> L34:  - 🧩 **Framework Agnostic:** Work side-by-side with agentic frameworks to add the instrumentation necessary for obs
-> L41: - 🚀 **Agent Optimization:** Improve your agent's quality, accuracy, and performance with a suite of tools for all p
+> L21: *NVIDIA NeMo Agent Toolkit adds intelligence to AI agents across any framework—enhancing speed, accuracy, and decis
+> L36:  - 🧩 **Framework Agnostic:** Work side-by-side with agentic frameworks to add the instrumentation necessary for obs
+> L40: - 📈 **Agent Insights:** Utilize NeMo Agent Toolkit instrumentation to better understand how your agents function at
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c92faeb87835` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4a712c0b2f8e` · [字段定义](../../DATASET.md)*

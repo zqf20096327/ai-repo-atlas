@@ -1,6 +1,6 @@
 # google/agentmesh
 
-⭐ 1,893 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google/agentmesh) · [官网](https://google.github.io/agentmesh/) · 组织维护
+⭐ 1,902 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google/agentmesh) · [官网](https://google.github.io/agentmesh/) · 组织维护
 
 **AI agent 私有网络节点：发布/发现服务并验证身份**
 

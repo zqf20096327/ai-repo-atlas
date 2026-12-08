@@ -1,6 +1,6 @@
 # Lukiloke/harnais
 
-⭐ 4 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Lukiloke/harnais) · 个人维护
+⭐ 6 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Lukiloke/harnais) · 个人维护
 
 **终端 AI 编码 Agent：对话驱动 shell 工具循环与子代理**
 

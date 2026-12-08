@@ -1,6 +1,6 @@
 # aliammari1/awesome-ai-tools
 
-⭐ 120 · TypeScript · CC0-1.0 · 推送 2026-11-08 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev) · 个人维护
+⭐ 121 · TypeScript · CC0-1.0 · 推送 2026-11-08 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev) · 个人维护
 
 **按19类整理的400+AI工具目录，供按任务查找选型**
 

@@ -1,6 +1,6 @@
 # Nikhil-creat/cloudpulse-ai
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Nikhil-creat/cloudpulse-ai) · [官网](https://cloudpuls.23641a05k6.workers.dev/#top) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多云 FinOps 与安全自动修复的 AI 平台，供云运维团队使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

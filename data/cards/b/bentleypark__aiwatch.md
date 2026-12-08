@@ -1,6 +1,6 @@
 # bentleypark/aiwatch
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bentleypark/aiwatch) · [官网](https://ai-watch.dev/) · 个人维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/bentleypark/aiwatch) · [官网](https://ai-watch.dev/) · 个人维护
 
 **监控 50 个 AI 服务状态的实时仪表盘**
 

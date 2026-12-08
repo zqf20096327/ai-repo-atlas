@@ -1,6 +1,6 @@
 # dliedke/ClaudeCodeExtension
 
-⭐ 84 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
+⭐ 86 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
 
 **VS 内嵌多 AI 编码 Agent 的客户端扩展**
 

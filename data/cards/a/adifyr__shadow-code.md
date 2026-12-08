@@ -1,6 +1,6 @@
 # adifyr/shadow-code
 
-⭐ 80 · TypeScript · GPL-3.0 · 推送 2026-03-12 · [GitHub](https://github.com/adifyr/shadow-code) · 个人维护
+⭐ 81 · TypeScript · GPL-3.0 · 推送 2026-03-12 · [GitHub](https://github.com/adifyr/shadow-code) · 个人维护
 
 **VS Code/Cursor 扩展：用伪代码提示让 AI 生成目标语言代码**
 

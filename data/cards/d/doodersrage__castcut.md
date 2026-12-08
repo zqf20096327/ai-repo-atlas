@@ -1,6 +1,6 @@
 # doodersrage/castcut
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
 
 **本地 AI 角色短片创作工具：用 ComfyUI 生成一致角色的图像与影片**
 

@@ -1,6 +1,6 @@
 # Zhao73/free-astra
 
-⭐ 40 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Zhao73/free-astra) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Zhao73/free-astra) · 个人维护
 
 **把 Prism 网页会话桥接进本地 Codex 免费用 GPT-6-Astra 的适配器**
 

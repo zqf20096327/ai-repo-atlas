@@ -1,6 +1,6 @@
 # barrydeen/nimbo
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/barrydeen/nimbo) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/barrydeen/nimbo) · 个人维护
 
 **自托管 Markdown 知识库与文件盘，附带 OpenAI 兼容 agent**
 

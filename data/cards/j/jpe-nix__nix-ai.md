@@ -1,6 +1,6 @@
 # jpe-nix/nix-ai
 
-⭐ 12 · Nix · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jpe-nix/nix-ai) · 个人维护
+⭐ 12 · Nix · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jpe-nix/nix-ai) · 个人维护
 
 **Nix 声明式管理 AI 编码工具链与 MCP 服务器的 home-manager 模块**
 

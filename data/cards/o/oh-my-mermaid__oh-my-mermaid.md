@@ -1,6 +1,6 @@
 # oh-my-mermaid/oh-my-mermaid
 
-⭐ 3,420 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/oh-my-mermaid/oh-my-mermaid) · 组织维护 · 中文 README
+⭐ 3,424 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/oh-my-mermaid/oh-my-mermaid) · 组织维护 · 中文 README
 
 **让 AI 分析代码库并生成 Mermaid 架构文档的开发者 CLI**
 

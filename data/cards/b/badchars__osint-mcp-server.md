@@ -1,6 +1,6 @@
 # badchars/osint-mcp-server
 
-⭐ 69 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/badchars/osint-mcp-server) · [官网](https://github.com/badchars/osint-mcp) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/badchars/osint-mcp-server) · [官网](https://github.com/badchars/osint-mcp) · 个人维护
 
 **为 AI agent 提供 37 个 OSINT 工具的统一 MCP 服务器**
 

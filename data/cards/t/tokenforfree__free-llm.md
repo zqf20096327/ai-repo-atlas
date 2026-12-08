@@ -1,6 +1,6 @@
 # tokenforfree/free-llm
 
-⭐ 3 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tokenforfree/free-llm) · [官网](https://tokenforfree.github.io/free-llm/) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tokenforfree/free-llm) · [官网](https://tokenforfree.github.io/free-llm/) · 个人维护 · 中文 README
 
 **面向开发者的免费 LLM API/额度站点实测合集清单**
 

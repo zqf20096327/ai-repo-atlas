@@ -1,6 +1,6 @@
 # duanqy1995/juxta
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
 
 **BYOK 双语网页/字幕/PDF 翻译阅读 Chrome 扩展**
 

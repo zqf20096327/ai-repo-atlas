@@ -1,6 +1,6 @@
 # traceloop/hub
 
-⭐ 236 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/traceloop/hub) · [官网](https://www.traceloop.com/docs/hub) · 组织维护
+⭐ 236 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/traceloop/hub) · [官网](https://www.traceloop.com/docs/hub) · 组织维护
 
 **Rust 编写的 LLM 网关：统一 OpenAI 兼容 API 接多家提供商**
 

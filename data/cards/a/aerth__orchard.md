@@ -1,6 +1,6 @@
 # aerth/orchard
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/aerth/orchard) · [官网](https://github.com/aerth/orchard) · 个人维护
+⭐ 3 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/aerth/orchard) · [官网](https://github.com/aerth/orchard) · 个人维护
 
 **Go 语言微型 AI agent 库：工具编排循环的执行框架**
 

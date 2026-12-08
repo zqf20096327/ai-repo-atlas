@@ -1,6 +1,6 @@
 # bytedance/deer-flow
 
-⭐ 86,186 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bytedance/deer-flow) · [官网](https://deerflow.tech) · 组织维护 · 中文 README
+⭐ 86,243 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bytedance/deer-flow) · [官网](https://deerflow.tech) · 组织维护 · 中文 README
 
 **开源超级 Agent 运行环境：自动化研究、编码与内容创作**
 

@@ -1,6 +1,6 @@
 # yotsuda/SplashShell
 
-⭐ 28 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/@ytsuda/ripple) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/splashshell) · 个人维护
 
 **让 AI 与用户共享同一终端会话的 MCP 服务器**
 

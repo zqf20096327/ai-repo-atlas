@@ -1,6 +1,6 @@
 # wb04307201/spring-ai-loom-agent
 
-⭐ 313 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wb04307201/spring-ai-loom-agent) · 个人维护 · 中文 README
+⭐ 312 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wb04307201/spring-ai-loom-agent) · 个人维护 · 中文 README
 
 **给 Spring Boot 应用加开箱即用 AI Agent 能力的 starter 库**
 

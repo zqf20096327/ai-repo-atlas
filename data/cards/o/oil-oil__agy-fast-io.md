@@ -1,6 +1,6 @@
 # oil-oil/agy-fast-io
 
-⭐ 177 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/oil-oil/agy-fast-io) · [官网](https://www.oiloil.org) · 个人维护 · 中文 README
+⭐ 178 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/oil-oil/agy-fast-io) · [官网](https://www.oiloil.org) · 个人维护 · 中文 README
 
 **给 Antigravity Agent 减少回合与云端审查等待的规则插件**
 

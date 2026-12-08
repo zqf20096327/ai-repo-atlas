@@ -1,6 +1,6 @@
 # UnderleveledBuilder/awesome-story-skills
 
-⭐ 24 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/UnderleveledBuilder/awesome-story-skills) · 个人维护 · 中文 README
+⭐ 24 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/UnderleveledBuilder/awesome-story-skills) · 个人维护 · 中文 README
 
 **可安装的 AI 写故事工具清单：845 个 skill/应用按叙事方法分类**
 

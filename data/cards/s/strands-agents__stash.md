@@ -1,6 +1,6 @@
 # strands-agents/stash
 
-⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/strands-agents/stash) · [官网](https://strandsagents.com/docs/user-guide/stash) · 组织维护
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/strands-agents/stash) · [官网](https://strandsagents.com/docs/user-guide/stash) · 组织维护
 
 **给 agent 的文件系统化上下文工作区：记忆/知识库/MCP 挂载为一个目录**
 

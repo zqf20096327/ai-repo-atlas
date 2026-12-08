@@ -1,6 +1,6 @@
 # Th0rgal/orb
 
-⭐ 735 · Lean · 推送 2026-12-06 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
+⭐ 736 · Lean · 推送 2026-12-07 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
 
 **统一管理 AI 提供商、机器与 agent 运行环境的客户端**
 

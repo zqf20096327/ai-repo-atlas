@@ -1,6 +1,6 @@
 # jwuthri-cloud/QuireAi
 
-⭐ 91 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jwuthri-cloud/QuireAi) · [官网](https://jwuthri-cloud.github.io/QuireAi/) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jwuthri-cloud/QuireAi) · [官网](https://jwuthri-cloud.github.io/QuireAi/) · 个人维护
 
 **Jupyter 笔记本的 AI-native IDE：让 agent 读内核状态并编辑运行单元格**
 

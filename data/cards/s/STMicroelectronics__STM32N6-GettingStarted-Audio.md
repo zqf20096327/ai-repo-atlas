@@ -1,6 +1,6 @@
 # STMicroelectronics/STM32N6-GettingStarted-Audio
 
-⭐ 16 · C · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-Audio) · 组织维护
+⭐ 17 · C · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-Audio) · 组织维护
 
 **STM32N6 上音频事件检测与语音增强的嵌入式 AI 示例包**
 

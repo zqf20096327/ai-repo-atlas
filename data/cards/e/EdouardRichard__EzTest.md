@@ -1,6 +1,6 @@
 # EdouardRichard/EzTest
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EdouardRichard/EzTest) · 个人维护 · 中文 README
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EdouardRichard/EzTest) · 个人维护 · 中文 README
 
 **面向小型 QA 团队的 AI 端到端测试平台：需求到报告**
 

@@ -1,6 +1,6 @@
 # lasso-security/claude-hooks
 
-⭐ 272 · TypeScript · MIT · 推送 2026-01-08 · [GitHub](https://github.com/lasso-security/claude-hooks) · [官网](https://lasso.security) · 组织维护
+⭐ 273 · TypeScript · MIT · 推送 2026-01-08 · [GitHub](https://github.com/lasso-security/claude-hooks) · [官网](https://lasso.security) · 组织维护
 
 **给 Claude Code 用户的间接提示注入防御钩子集合**
 

@@ -1,6 +1,6 @@
 # aspectrr/deer
 
-⭐ 404 · Go · MIT · 推送 2026-04-21 · [GitHub](https://github.com/aspectrr/deer) · [官网](https://trydeer.sh/product) · 个人维护
+⭐ 404 · Go · MIT · 推送 2026-04-21 · [GitHub](https://github.com/aspectrr/deer) · 个人维护
 
 **调试与运维 Elasticsearch 的 AI agent，沙箱验证后生成 Ansible 变更**
 

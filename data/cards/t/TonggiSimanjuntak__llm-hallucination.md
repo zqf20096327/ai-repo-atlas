@@ -1,6 +1,6 @@
 # TonggiSimanjuntak/llm-hallucination
 
-⭐ 9 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/TonggiSimanjuntak/llm-hallucination) · 组织维护
+⭐ 9 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/TonggiSimanjuntak/llm-hallucination) · 组织维护
 
 **印尼语公共服务问题 LLM 幻觉检测与 RAG 缓解研究项目**
 

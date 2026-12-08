@@ -1,6 +1,6 @@
 # pascalorg/lingo
 
-⭐ 26 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pascalorg/lingo) · [官网](https://lingo.pascal.app) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pascalorg/lingo) · [官网](https://lingo.pascal.app) · 组织维护
 
 **零依赖解析库：把自然语言数量/单位/日期/区间转为规范值**
 

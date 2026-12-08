@@ -1,6 +1,6 @@
 # diceframe/diceframe
 
-⭐ 186 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/diceframe/diceframe) · [官网](https://diceframe.com) · 组织维护 · 中文 README
+⭐ 186 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/diceframe/diceframe) · [官网](https://diceframe.com) · 组织维护 · 中文 README
 
 **可自部署的 AI 跑团引擎，支持 D&D/CoC 等规则与多人 WebUI**
 

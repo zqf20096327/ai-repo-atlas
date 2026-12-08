@@ -1,6 +1,6 @@
 # z91772524-ai/pojia-next
 
-⭐ 1,331 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/z91772524-ai/pojia-next) · [官网](https://github.com/z91772524-ai/pojia-next/releases/latest) · 个人维护 · 中文 README
+⭐ 1,339 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/z91772524-ai/pojia-next) · [官网](https://github.com/z91772524-ai/pojia-next/releases/latest) · 个人维护 · 中文 README
 
 **为四个 AI 客户端一键替换内置提示词的 Windows 工具**
 

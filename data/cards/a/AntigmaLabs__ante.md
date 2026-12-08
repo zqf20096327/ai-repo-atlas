@@ -1,16 +1,16 @@
 # AntigmaLabs/ante
 
-⭐ 2,106 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,119 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
-**离线优先的 Rust 终端编码 agent harness**
+**终端 coding agent 运行时：一个 Rust 二进制接入云/本地模型跑代理任务**
 
-Ante 是一个约 15 MB 的自包含 Rust 二进制编码 agent harness，无运行时依赖。用户可在终端 TUI、无头 CI、编辑器（ACP）、Slack/Discord 网关或以 SDK 方式运行它，通过自带 API key 接入 Anthropic、OpenAI、Gemini、DeepSeek 等云端模型，或用内置推理引擎加载本地 GGUF 模型完全离线运行（上下文可低至 32K）。行为通过 settings 文件与 --profile 配置系统提示、工具集与权限；提供 JSONL 无头模式、会话恢复与 /term 终端编排。Windows 需 WSL。
+Ante 是 Antigma Labs 发布的约 15 MB 自包含 Rust 二进制 agent harness，零运行时依赖。支持接入 Anthropic、OpenAI、Gemini、DeepSeek、Grok、OpenRouter 或自定义端点的 API key，也可用内置推理引擎在本地加载 GGUF 模型离线运行。提供交互式 TUI、headless JSONL 模式、stdio 服务器、编辑器 ACP 与 Slack/Discord 网关；通过 settings profile 可替换单个二进制的系统提示、工具集与技能。安装脚本支持 macOS/Linux，Windows 需 WSL。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@ Ante 是一个约 15 MB 的自包含 Rust 二进制编码 agent harness，无运
 
 ## 能力要点
 
-- 内置本地推理引擎，无需 API key 即可离线运行 agent 循环
-- 单二进制设计：Grep、git 等原语内嵌，支持 JSONL 无头模式与会话恢复
-- settings profile 可替换系统提示、工具集、skills 与权限，同一二进制切换多种 agent 形态
-- 通过 /term 编排 Claude Code、Codex 等其他 agent 的交互会话
+- 内置本地推理引擎，支持 GGUF（本地文件或 Hugging Face），最小 32K 上下文运行完整 agent 循环
+- JSONL headless/daemon、会话恢复、工具作用域限制，可被其他 agent 或 CI 程序化调用
+- --profile 切换 settings 文件定义系统提示、工具、技能与权限；支持 MCP 服务器配置
+- /term 可编排 Claude Code、Codex 等已安装的其他 agent CLI 终端会话
 
 ## 适用场景
 
-- 在终端中对代码库进行问答、修改与测试
-- 在 CI 管道或脚本中以 JSONL 无头模式调用 agent
-- 用本地模型处理敏感文件而不上传到远程 API
-- 在 Zed/JetBrains 编辑器或 Slack/Discord 中驱动 agent
+- 在终端里用云或本地模型执行代码修改、审查等 agent 任务
+- 敏感文件留在本地，用离线模型处理不发送到远程 API
+- 在 CI 或脚本中以 JSONL 方式程序化调用编码 agent
+- 协调多个 agent CLI 会话并交叉比对它们的回答
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Ante 是一个约 15 MB 的自包含 Rust 二进制编码 agent harness，无运
 
 > L5: **A ghost in your shell.** One ~15 MB Rust binary from Antigma Labs with zero runtime dependencies, built to get the
 > L7: Bring your own API keys (Anthropic, OpenAI, Gemini, DeepSeek, Grok, OpenRouter, or custom endpoints) or run locally 
-> L16: ante --offline-model qwen3.8-27b -p "add error handling"        # zero API keys, runs locally
+> L23: We care about **the harness, not a co-trained model or a secret prompt**. The harness and the model are a dynamic d
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `64b9c03af1f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f70214ddeb4f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dhaupin/vant
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
 
 **面向长期运行 agent 的记忆优先操作系统与运行时**
 

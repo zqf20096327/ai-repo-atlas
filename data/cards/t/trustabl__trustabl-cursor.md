@@ -1,6 +1,6 @@
 # trustabl/trustabl-cursor
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
 
 **面向 Cursor 的 MCP server 插件：静态扫描 AI-agent 代码库的可靠性与安全问题**
 

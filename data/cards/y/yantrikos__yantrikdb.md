@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
 
 **为 AI agent 提供带遗忘与矛盾检测的认知记忆引擎**
 

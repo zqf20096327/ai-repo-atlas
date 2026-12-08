@@ -1,6 +1,6 @@
 # knows-cloud/paperless-iq
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 组织维护
 
 **Paperless-NGX 的自托管 AI 附加组件：元数据建议与文档对话**
 

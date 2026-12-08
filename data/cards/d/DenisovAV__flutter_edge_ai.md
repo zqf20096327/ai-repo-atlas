@@ -1,6 +1,6 @@
 # DenisovAV/flutter_edge_ai
 
-⭐ 673 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DenisovAV/flutter_edge_ai) · [官网](https://flutteredge.ai) · 组织维护
+⭐ 673 · Dart · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DenisovAV/flutter_edge_ai) · [官网](https://flutteredge.ai) · 组织维护
 
 **Flutter 端侧 AI 插件族：离线运行 LLM、RAG 与语音**
 

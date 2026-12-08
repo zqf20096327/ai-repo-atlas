@@ -1,6 +1,6 @@
 # AI4Science-WestlakeU/group-meeting-materials
 
-⭐ 27 · 推送 2026-12-04 · [GitHub](https://github.com/AI4Science-WestlakeU/group-meeting-materials) · [官网](https://ai4s.lab.westlake.edu.cn/) · 组织维护 · 中文 README
+⭐ 28 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AI4Science-WestlakeU/group-meeting-materials) · [官网](https://ai4s.lab.westlake.edu.cn/) · 组织维护 · 中文 README
 
 **实验室组会资料汇编：生成模型与机器学习主题分享**
 
@@ -11,7 +11,7 @@ TalentLab（Tailin Wu 实验室，西湖大学）组会资料合集仓库，收�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

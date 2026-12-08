@@ -1,10 +1,10 @@
 # DasterProkio/awesome-ai-companion
 
-⭐ 1,341 · HTML · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 个人维护 · 中文 README
+⭐ 1,345 · HTML · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 个人维护 · 中文 README
 
-**面向长期 AI 伴侣关系的开源项目清单（人机恋大全）**
+**长期 AI 伴侣/桌面宠物的开源项目策展清单**
 
-收录 AI 伴侣/桌面宠物/长期记忆/主动对话相关的开源软件、基础设施与社区的 awesome 清单。条目按伴侣客户端与工作区、虚拟手机与伴侣空间等类别组织，每条标注语言、运行平台（Android/iOS/Self-host/Web/CLI 等）与状态（ready/adapt/infra/verify）。声明对每个收录项目阅读过代码，新条目自动扫描恶意代码与漏洞依赖，未完成或不清晰的条目标记 verify 或 adapt。
+一个 Awesome 类清单，收录面向长期 AI 伴侣关系的开源软件、基础设施与社区项目，覆盖伴侣客户端、虚拟手机、伴侣空间等类别。每条条目附语言、平台标签与状态标记（ready/adapt/infra/verify），并声明对收录项目做了代码阅读、恶意代码模式扫描与依赖漏洞检查，未完成或不明确的项目以 verify/adapt 标注提示读者自行核查。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 每个条目附状态标签（ready/adapt/infra/verify）与运行平台标注
-- 声明逐项目阅读代码并自动扫描恶意代码与漏洞依赖
-- 涵盖 Android/iOS/桌面/自托管等多平台伴侣客户端与 Live2D 桌宠
-- 提供中文版说明
+- 条目按状态标记 ready/adapt/infra/verify 分级
+- 声明对每个项目阅读代码并自动扫描恶意代码模式与漏洞依赖
+- 条目带平台标签（Android/iOS/Self-host/Web/CLI 等）
+- 覆盖伴侣客户端、桌面宠物、虚拟手机等多个子类别
 
 ## 适用场景
 
-- 想自托管一个有长期记忆和主动性的 AI 伴侣
-- 为 Android 寻找支持本地模型与插件的角色聊天客户端
-- 搭建 Live2D 桌面宠物或虚拟手机式伴侣界面
-- 评估某伴侣项目的成熟度与安全风险后再采用
+- 为自建 AI 伴侣应用查找可复用的开源客户端或框架
+- 按平台和成熟度筛选可自托管的伴侣类项目
+- 查找带长期记忆与主动性机制的桌面宠物/虚拟手机项目
 
 ## 场景标签
 
-`聊天机器人` `精选清单` · 领域:对话与助手
+`精选清单` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8:  Software, infrastructure, and communities for long-term AI companion relationships.
 > L13: We read the code of every project here, and each description says what it actually does.
-> L23: ## Companion Clients & Workspaces
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `20653970dd1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e800f818c157` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sspaeti/obsidian-note-taking-assistant
 
-⭐ 68 · Python · 推送 2026-08-02 · [GitHub](https://github.com/sspaeti/obsidian-note-taking-assistant) · [官网](https://explore.ssp.sh) · 个人维护
+⭐ 69 · Python · 推送 2026-08-02 · [GitHub](https://github.com/sspaeti/obsidian-note-taking-assistant) · [官网](https://explore.ssp.sh) · 个人维护
 
 **本地优先的 Obsidian 笔记 RAG 检索系统：语义+图谱查询**
 

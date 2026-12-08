@@ -1,6 +1,6 @@
 # tobocop2/lilbee
 
-⭐ 74 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
 **单可执行文件的本地模型引擎：跑本地模型并对你的文件给出带引用的答案**
 

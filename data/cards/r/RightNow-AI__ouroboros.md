@@ -1,6 +1,6 @@
 # RightNow-AI/ouroboros
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-04-02 · [GitHub](https://github.com/RightNow-AI/ouroboros) · [官网](https://www.rightnowai.co) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为递归 Transformer 生成动态权重的超网络研究库**
 
@@ -11,7 +11,7 @@ PyTorch 研究项目：在递归 transformer 块上挂载 CompactController 超�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

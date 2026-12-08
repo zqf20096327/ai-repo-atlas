@@ -1,6 +1,6 @@
 # eduardovbe/CharFactory
 
-⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/eduardovbe/CharFactory) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/eduardovbe/CharFactory) · 个人维护
 
 **面向 MUGEN/Ikemen GO 角色作者的 AI 辅助角色编辑器**
 

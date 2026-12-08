@@ -1,6 +1,6 @@
 # geekatron/jerry
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/geekatron/jerry) · [官网](https://jerry.geekatron.org) · 个人维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/geekatron/jerry) · [官网](https://jerry.geekatron.org) · 个人维护
 
 **给 Claude Code 会话加行为护栏与知识积累的插件**
 

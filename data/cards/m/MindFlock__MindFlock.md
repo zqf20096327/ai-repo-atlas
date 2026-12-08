@@ -1,6 +1,6 @@
 # MindFlock/MindFlock
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 组织维护
 
 **本地编排多个 AI 编码 agent 的桌面工作台，由工单队列驱动**
 

@@ -1,6 +1,6 @@
 # PriorLabs/tabpfn-client
 
-⭐ 259 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
+⭐ 260 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
 
 **为数据科学工作者提供表格基础模型 TabPFN 的 API 客户端**
 

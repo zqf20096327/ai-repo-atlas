@@ -1,10 +1,10 @@
 # vllm-project/vllm-ascend
 
-⭐ 3,220 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
+⭐ 3,235 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
 
 **让 vLLM 在华为昇腾 NPU 上运行的社区硬件插件**
 
-vLLM 社区官方维护的硬件插件，遵循 Hardware pluggable RFC，通过可插拔硬件接口将昇腾 NPU 与 vLLM 解耦集成。支持 Transformer、MoE、Embedding、多模态等开源模型在昇腾 NPU 上运行。前置条件包括 Atlas 系列/950 系列硬件、Linux、Python 3.12、CANN 9.2.1、PyTorch 与 TorchNPU 及与插件同版本的 vLLM。提供 main 与 releases 分支、版本策略、昇腾 CI 质量监控、社区周会与 DeepWiki 知识库。
+vLLM Ascend 是由社区维护的 vLLM 硬件插件，遵循 vLLM 社区的 Hardware pluggable RFC，以硬件可插拔接口将昇腾 NPU 与 vLLM 的集成解耦。通过该插件，Transformer 类、MoE、Embedding 及多模态大模型可在昇腾 NPU 上运行。运行前提为 Linux、Python 3.12、CANN 9.2.1、PyTorch/TorchNPU 及与插件同版本的 vLLM，支持 Atlas 800I A2/A3、Atlas 300I Duo 等硬件。项目由 vLLM 社区官方仓库承接，提供 Support Matrix、DeepWiki、博客与周会等配套资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM 社区官方维护的硬件插件，遵循 Hardware pluggable RFC，通过�
 
 ## 能力要点
 
-- 实现 vLLM Hardware pluggable RFC 的可插拔硬件接口
-- 支持 Transformer、MoE、Embedding、多模态模型在昇腾 NPU 上运行
-- 由 vLLM 社区官方创建的仓库（vllm-project 组织）
-- 提供 Support Matrix、版本策略与 main/releases 分支维护机制
+- 遵循 Hardware pluggable RFC 的硬件可插拔接口，解耦 NPU 与 vLLM 集成
+- 支持 Transformer 类、MoE、Embedding 与多模态大模型在昇腾 NPU 上运行
+- 由 vLLM 社区官方创建的仓库，版本与 vLLM 对齐并经 Ascend CI 质量监控
+- 提供 Support Matrix、DeepWiki 知识库与工程博客
 
 ## 适用场景
 
-- 在华为昇腾 NPU 上部署和提供 vLLM 推理服务
-- 在昇腾环境运行 MoE、多模态等开源大模型
-- 参与昇腾后端插件的开发与二次开发
+- 在华为昇腾 Atlas 服务器上部署 vLLM 推理服务
+- 在昇腾 NPU 上运行 MoE、多模态等开源大模型
+- 为 vLLM 做昇腾后端的二次开发与贡献
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ vLLM 社区官方维护的硬件插件，遵循 Hardware pluggable RFC，通过�
 
 ## 证据(README 行号)
 
-> L32: vLLM Ascend (`vllm-ascend`) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Asc
-> L34: It is the recommended approach for supporting the Ascend backend within the vLLM community. It adheres to the princ
+> L33: vLLM Ascend (`vllm-ascend`) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Asc
+> L35: It is the recommended approach for supporting the Ascend backend within the vLLM community. It adheres to the princ
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `10e02fdd3f80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4742a8ccb231` · [字段定义](../../DATASET.md)*

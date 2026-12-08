@@ -1,6 +1,6 @@
 # JunLin615/os-optics
 
-⭐ 53 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
 
 **给光学工程师与 AI agent 的本地 Python 光学设计与仿真引擎**
 

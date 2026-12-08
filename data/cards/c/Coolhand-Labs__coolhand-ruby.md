@@ -1,6 +1,6 @@
 # Coolhand-Labs/coolhand-ruby
 
-⭐ 12 · Ruby · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Coolhand-Labs/coolhand-ruby) · [官网](https://coolhandlabs.com) · 组织维护
+⭐ 12 · Ruby · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Coolhand-Labs/coolhand-ruby) · [官网](https://coolhandlabs.com) · 组织维护
 
 **为 Ruby 应用自动记录并分析 LLM API 调用的监控 SDK**
 

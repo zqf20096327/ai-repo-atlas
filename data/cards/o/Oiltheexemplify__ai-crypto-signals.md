@@ -1,6 +1,6 @@
 # Oiltheexemplify/ai-crypto-signals
 
-⭐ 177 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
+⭐ 176 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
 
 **给加密交易者生成带置信度评分的本地模型交易信号**
 

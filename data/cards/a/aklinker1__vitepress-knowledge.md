@@ -1,6 +1,6 @@
 # aklinker1/vitepress-knowledge
 
-⭐ 78 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aklinker1/vitepress-knowledge) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aklinker1/vitepress-knowledge) · 个人维护
 
 **为 VitePress 文档站生成知识文件并自托管 AI 聊天机器人**
 

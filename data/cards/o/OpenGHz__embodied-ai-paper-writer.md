@@ -1,6 +1,6 @@
 # OpenGHz/embodied-ai-paper-writer
 
-⭐ 20 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/OpenGHz/embodied-ai-paper-writer) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/OpenGHz/embodied-ai-paper-writer) · 个人维护 · 中文 README
 
 **具身智能顶会论文写作技能包：从63篇论文提炼写作范式**
 

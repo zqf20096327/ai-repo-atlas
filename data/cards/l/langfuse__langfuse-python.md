@@ -1,6 +1,6 @@
 # langfuse/langfuse-python
 
-⭐ 526 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-python) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
+⭐ 527 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/langfuse-python) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
 **为 Python 开发者提供 Langfuse 平台的 LLM 可观测 SDK**
 

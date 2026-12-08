@@ -1,6 +1,6 @@
 # sansan0/TrendRadar
 
-⭐ 64,133 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/sansan0/TrendRadar) · [官网](https://sansan0.github.io/TrendRadar/) · 个人维护 · 中文 README
+⭐ 64,196 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/sansan0/TrendRadar) · [官网](https://sansan0.github.io/TrendRadar/) · 个人维护 · 中文 README
 
 **个人舆情与热点监控助手：聚合多平台热点并 AI 筛选推送**
 

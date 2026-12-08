@@ -1,6 +1,6 @@
 # xinbetween/learn-llm-inference-from-scratch
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/xinbetween/learn-llm-inference-from-scratch) · [官网](https://llminference.xinbetween.com/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/xinbetween/learn-llm-inference-from-scratch) · [官网](https://llminference.xinbetween.com/) · 个人维护 · 中文 README
 
 **从零构建 LLM 推理引擎的动手教程（20 章 NumPy 实现）**
 

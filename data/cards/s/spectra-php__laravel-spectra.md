@@ -1,6 +1,6 @@
 # spectra-php/laravel-spectra
 
-⭐ 47 · PHP · MIT · 推送 2026-12-06 · [GitHub](https://github.com/spectra-php/laravel-spectra) · [官网](https://spectraphp.com) · 个人维护
+⭐ 47 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/spectra-php/laravel-spectra) · [官网](https://spectraphp.com) · 个人维护
 
 **Laravel 应用的 AI/LLM 调用观测与成本预算工具**
 

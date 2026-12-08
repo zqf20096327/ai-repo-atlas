@@ -1,6 +1,6 @@
 # cohere-ai/north-mcp-python-sdk
 
-⭐ 15 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cohere-ai/north-mcp-python-sdk) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cohere-ai/north-mcp-python-sdk) · 组织维护
 
 **Cohere North 平台的 MCP 服务器 Python SDK，含认证扩展**
 

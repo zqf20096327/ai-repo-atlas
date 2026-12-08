@@ -1,6 +1,6 @@
 # IBazylchuk/paparats-mcp
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/IBazylchuk/paparats-mcp) · [官网](https://www.npmjs.com/package/@paparats/cli) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/IBazylchuk/paparats-mcp) · [官网](https://www.npmjs.com/package/@paparats/cli) · 个人维护
 
 **自托管语义代码搜索 MCP 服务器：让 AI 编码 agent 跨仓库按含义查代码**
 

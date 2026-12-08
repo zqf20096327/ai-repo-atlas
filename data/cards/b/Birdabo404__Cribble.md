@@ -1,6 +1,6 @@
 # Birdabo404/Cribble
 
-⭐ 17 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
+⭐ 18 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
 
 **统计 AI 工具使用时长的浏览器扩展与全球排行榜**
 

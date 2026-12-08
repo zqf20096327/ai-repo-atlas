@@ -1,6 +1,6 @@
 # openeverest/openeverest
 
-⭐ 997 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
+⭐ 997 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
 
 **面向开发者在 Kubernetes 上部署管理数据库/存储/LLM 的平台**
 

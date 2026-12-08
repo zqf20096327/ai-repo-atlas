@@ -1,6 +1,6 @@
 # FutureMLS-Lab/FlashStates
 
-⭐ 422 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
+⭐ 423 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
 
 **面向 Agent 式 LLM 推理的混合状态管理 vLLM 扩展**
 

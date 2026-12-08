@@ -1,6 +1,6 @@
 # ThomasVitale/llm-apps-java-spring-ai
 
-⭐ 790 · Java · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ThomasVitale/llm-apps-java-spring-ai) · 个人维护
+⭐ 791 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThomasVitale/llm-apps-java-spring-ai) · 个人维护
 
 **Java 开发者用 Spring AI 构建 LLM 应用的示例集**
 

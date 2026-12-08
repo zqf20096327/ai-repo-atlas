@@ -1,6 +1,6 @@
 # caojiaolong/spaces-index
 
-⭐ 328 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/caojiaolong/spaces-index) · [官网](https://caojiaolong.github.io/spaces-index/) · 个人维护 · 中文 README
+⭐ 329 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/caojiaolong/spaces-index) · [官网](https://caojiaolong.github.io/spaces-index/) · 个人维护 · 中文 README
 
 **给科学空间读者的第三方文章索引：检索、系列阅读、复制原文问AI**
 

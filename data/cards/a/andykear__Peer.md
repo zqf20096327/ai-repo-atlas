@@ -1,6 +1,6 @@
 # andykear/Peer
 
-⭐ 31 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/andykear/Peer) · [官网](https://www.clockworkct.co.uk) · 个人维护
+⭐ 32 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/andykear/Peer) · [官网](https://www.clockworkct.co.uk) · 个人维护
 
 **让 Claude 像独立思考同事的提示词技能，抑制附和与空话**
 

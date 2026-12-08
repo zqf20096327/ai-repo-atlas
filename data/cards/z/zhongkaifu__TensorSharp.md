@@ -1,6 +1,6 @@
 # zhongkaifu/TensorSharp
 
-⭐ 690 · C# · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
+⭐ 693 · C# · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
 
 **给 .NET 开发者的本地 GGUF 模型推理引擎与 Agent 运行时**
 

@@ -1,6 +1,6 @@
 # Horonomos-laps/Yana-AI
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Horonomos-laps/Yana-AI) · [官网](https://horonomos.com) · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Horonomos-laps/Yana-AI) · [官网](https://horonomos.com) · 组织维护 · 中文 README
 
 **给 AI agent 加治理控制层的本地运行时：限制其可执行的操作**
 

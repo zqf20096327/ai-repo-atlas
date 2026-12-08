@@ -1,6 +1,6 @@
 # oaknational/oak-ai-lesson-assistant
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/oaknational/oak-ai-lesson-assistant) · [官网](https://labs.thenational.academy) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oaknational/oak-ai-lesson-assistant) · [官网](https://labs.thenational.academy) · 组织维护
 
 **Oak 国家学院的教师 AI 备课助手（Aila）开发仓库**
 

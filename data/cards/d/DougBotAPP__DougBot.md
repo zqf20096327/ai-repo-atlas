@@ -1,6 +1,6 @@
 # DougBotAPP/DougBot
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DougBotAPP/DougBot) · [官网](https://dougbot.app) · 组织维护
+⭐ 49 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/DougBotAPP/DougBot) · [官网](https://dougbot.app) · 组织维护
 
 **团队与 AI agent 协同工作的开源自托管工作区**
 

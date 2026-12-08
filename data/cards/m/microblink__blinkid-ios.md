@@ -1,6 +1,6 @@
 # microblink/blinkid-ios
 
-⭐ 400 · Swift · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-ios) · [官网](http://microblink.github.io/blinkid-ios/) · 组织维护
+⭐ 401 · Swift · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-ios) · [官网](http://microblink.github.io/blinkid-ios/) · 组织维护
 
 **iOS 开发者的 AI 证件扫描 SDK：识别多种身份证件**
 

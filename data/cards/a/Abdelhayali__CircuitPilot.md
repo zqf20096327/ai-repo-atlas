@@ -1,6 +1,6 @@
 # Abdelhayali/CircuitPilot
 
-⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
+⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
 
 **对话式 PCB 设计助手：从描述生成原理图、布局与 Gerber**
 

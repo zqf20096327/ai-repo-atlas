@@ -1,6 +1,6 @@
 # remembra-ai/remembra
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/remembra-ai/remembra) · [官网](https://remembra.dev) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/remembra-ai/remembra) · [官网](https://remembra.dev) · 组织维护
 
 **跨工具跨机器的编码 agent 会话交接工具（MCP server + CLI）**
 

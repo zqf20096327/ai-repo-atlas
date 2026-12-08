@@ -1,6 +1,6 @@
 # miaixzo/bus
 
-⭐ 796 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
+⭐ 794 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
 
 **Java 企业级应用/服务总线框架，提供全套业务组件与中间件**
 

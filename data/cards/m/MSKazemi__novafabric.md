@@ -1,6 +1,6 @@
 # MSKazemi/novafabric
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
 
 **给 AI agent 运行做录制回放与证据存证的 CLI 基础设施**
 

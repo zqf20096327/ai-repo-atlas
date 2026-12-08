@@ -1,6 +1,6 @@
 # maxLWS/agy-memory
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/maxLWS/agy-memory) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/maxLWS/agy-memory) · 个人维护 · 中文 README
 
 **Antigravity 的本地零依赖跨会话记忆 MCP 插件**
 

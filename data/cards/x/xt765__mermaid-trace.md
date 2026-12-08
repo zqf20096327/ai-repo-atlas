@@ -1,6 +1,6 @@
 # xt765/mermaid-trace
 
-⭐ 81 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/xt765/mermaid-trace) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/xt765/mermaid-trace) · 个人维护 · 中文 README
 
 **将 Python 代码执行自动转为 Mermaid 时序图的日志可视化库**
 

@@ -1,6 +1,6 @@
 # spacepacket1/e3d-pod2vid
 
-⭐ 15 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/spacepacket1/e3d-pod2vid) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/spacepacket1/e3d-pod2vid) · 个人维护
 
 **将播客音频自动转为成片并发布 YouTube/社媒的流水线**
 

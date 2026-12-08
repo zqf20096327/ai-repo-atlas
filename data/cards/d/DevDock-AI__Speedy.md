@@ -1,6 +1,6 @@
 # DevDock-AI/Speedy
 
-⭐ 157 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/DevDock-AI/Speedy) · 组织维护
+⭐ 159 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/DevDock-AI/Speedy) · 组织维护
 
 **消费级 GPU 上的本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
 

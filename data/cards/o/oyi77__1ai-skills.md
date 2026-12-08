@@ -1,6 +1,6 @@
 # oyi77/1ai-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oyi77/1ai-skills) · [官网](https://oyi77.github.io/1ai-skills) · 个人维护
 
 **面向 AI agent 的技能库：1188 个跨 19 类工作流技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

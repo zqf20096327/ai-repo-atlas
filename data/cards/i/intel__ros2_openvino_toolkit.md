@@ -1,6 +1,6 @@
 # intel/ros2_openvino_toolkit
 
-⭐ 190 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
+⭐ 190 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
 
 **在 Intel 硬件上为 ROS 2 集成 OpenVINO 推理工具集**
 

@@ -1,6 +1,6 @@
 # Poushali-02/seedreach
 
-⭐ 18 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Poushali-02/seedreach) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Poushali-02/seedreach) · 个人维护
 
 **为求职者查找初创公司并生成个性化 cold email 草稿的 CLI**
 

@@ -1,6 +1,6 @@
 # laststance/git-gpt-commit
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/laststance/git-gpt-commit) · [官网](https://www.npmjs.com/package/@laststance/git-gpt-commit) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/laststance/git-gpt-commit) · [官网](https://www.npmjs.com/package/@laststance/git-gpt-commit) · 个人维护
 
 **给 Git 用户的 AI 生成 commit message 扩展**
 

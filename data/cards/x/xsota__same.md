@@ -1,6 +1,6 @@
 # xsota/same
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xsota/same) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xsota/same) · 个人维护
 
 **给开发者的本地多 provider AI agent 桌面工作区**
 

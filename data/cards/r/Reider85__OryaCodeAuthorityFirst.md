@@ -1,6 +1,6 @@
 # Reider85/OryaCodeAuthorityFirst
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Reider85/OryaCodeAuthorityFirst) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Reider85/OryaCodeAuthorityFirst) · 个人维护
 
 **记录 AI 编码会话代码来源的 CLI/TUI 溯源工具**
 

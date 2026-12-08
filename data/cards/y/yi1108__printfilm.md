@@ -1,6 +1,6 @@
 # yi1108/printfilm
 
-⭐ 7,085 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yi1108/printfilm) · [官网](https://www.printfilm.com) · 个人维护 · 中文 README
+⭐ 7,087 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yi1108/printfilm) · [官网](https://www.printfilm.com) · 个人维护 · 中文 README
 
 **把文案想法做成短视频与 AI 漫剧的自托管创作平台**
 

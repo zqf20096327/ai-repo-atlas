@@ -1,6 +1,6 @@
 # radianceskills-dev/tincan-releases
 
-⭐ 4 · 推送 2026-11-26 · [GitHub](https://github.com/radianceskills-dev/tincan-releases) · [官网](https://tincan.rdskills-lab.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 原生 AI Agent 工作台：本地沙盒、SSH、MCP 与离线模型**
 

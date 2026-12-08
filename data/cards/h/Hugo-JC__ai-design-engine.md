@@ -1,6 +1,6 @@
 # Hugo-JC/ai-design-engine
 
-⭐ 3 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/Hugo-JC/ai-design-engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 与设计师提供 UI 生成上下文与设计校验的工具**
 

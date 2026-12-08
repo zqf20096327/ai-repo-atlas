@@ -1,6 +1,6 @@
 # EL4CTEO/rust-blender-mcp
 
-⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
+⭐ 783 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
 
 **给 LLM 客户端接入 Blender 的 Rust MCP 服务器**
 

@@ -1,6 +1,6 @@
 # cacheplane/b4run
 
-⭐ 249 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 个人维护
+⭐ 248 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 个人维护
 
 **给 TypeScript 团队在 LangGraph.js 上提供约定式 agent 框架**
 

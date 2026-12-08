@@ -1,6 +1,6 @@
 # open-webui/oikb
 
-⭐ 443 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/open-webui/oikb) · 组织维护
+⭐ 444 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/open-webui/oikb) · 组织维护
 
 **将多源文档增量同步到 Open WebUI 知识库的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # dustalov/evalica
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
 **给研究者做配对比较排名与排行榜的统计评估工具包**
 

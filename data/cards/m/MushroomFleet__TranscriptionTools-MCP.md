@@ -1,6 +1,6 @@
 # MushroomFleet/TranscriptionTools-MCP
 
-⭐ 20 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/TranscriptionTools-MCP) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/TranscriptionTools-MCP) · 个人维护
 
 **面向 MCP 客户端的转录文本处理服务器：格式化、修复与摘要**
 

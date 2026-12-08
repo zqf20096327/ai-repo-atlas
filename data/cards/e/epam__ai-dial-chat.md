@@ -1,6 +1,6 @@
 # epam/ai-dial-chat
 
-⭐ 500 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/epam/ai-dial-chat) · [官网](https://chat.dialx.ai) · 组织维护
+⭐ 500 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/epam/ai-dial-chat) · [官网](https://chat.dialx.ai) · 组织维护
 
 **AI DIAL 的默认聊天 UI：React+NestJS 全栈聊天应用**
 

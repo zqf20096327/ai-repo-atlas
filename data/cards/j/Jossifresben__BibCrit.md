@@ -1,6 +1,6 @@
 # Jossifresben/BibCrit
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Jossifresben/BibCrit) · [官网](https://bibcrit.app/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Jossifresben/BibCrit) · [官网](https://bibcrit.app/) · 个人维护
 
 **面向圣经文本批评学者的 AI 辅助分析 Web 工具**
 

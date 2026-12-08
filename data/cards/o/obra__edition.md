@@ -1,6 +1,6 @@
 # obra/edition
 
-⭐ 48 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/obra/edition) · 个人维护
+⭐ 54 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/obra/edition) · 个人维护
 
 **自托管 RSS/Atom 阅读器：聚合同一事件为中性简报**
 

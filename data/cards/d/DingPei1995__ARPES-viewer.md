@@ -1,6 +1,6 @@
 # DingPei1995/ARPES-viewer
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护 · 中文 README
 
 **ARPES 实验数据到出版级图像的 PyQt 分析工具，可由 AI agent 驱动**
 

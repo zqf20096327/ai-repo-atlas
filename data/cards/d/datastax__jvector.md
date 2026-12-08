@@ -1,10 +1,10 @@
 # datastax/jvector
 
-⭐ 1,759 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
+⭐ 1,758 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
 
-**Java 嵌入式 ANN 向量搜索库，构建可磁盘检索的图索引**
+**Java 语言的近似最近邻向量搜索库，构建可增量更新的图索引**
 
-JVector 是一个 Java 近似最近邻（ANN）向量搜索库，索引结构结合 HNSW 式层级与每层 Vamana 图，支持并发与增量构建，并可从磁盘以压缩向量方式检索。搜索分两遍：先用量化码（PQ/ASH/BQ）遍历图，再用全精度或 NVQ 向量重排。构建需 JDK 22 与 Maven，库本身运行于 Java 11+；Linux x86-64/AArch64 可选编译 SIMD 原生库。通过 Maven Central 以 io.github.jbellis:jvector 发布，附带示例程序与教程。
+JVector 是 Datastax 维护的 Java 库，用于近似最近邻（ANN）向量搜索：图索引在每层结合 HNSW 式层级与 Vamana 算法，支持并发与增量构建，可从磁盘以压缩向量检索。搜索分两遍执行：先用 PQ/ASH/BQ 等量化码遍历图，再用全精度或 NVQ 向量重排。面向需要在 Java 应用中嵌入向量搜索的开发者；提供 Maven Central 依赖、示例程序与教程，Linux 上可通过原生 SIMD 库加速。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ JVector 是一个 Java 近似最近邻（ANN）向量搜索库，索引结构结
 
 ## 能力要点
 
-- HNSW 层级与 Vamana 图结合的索引结构，支持并发与增量构建
-- 两遍搜索：量化码遍历 + FP32/NVQ 重排
-- PQ、实验性 ASH、BQ、NVQ 多种量化器可选
-- fused 索引将邻居码存入磁盘记录，支持大于内存的索引
+- HNSW+Vamana 图索引，支持并发与增量构建、磁盘检索
+- 多种量化器：PQ（稳定默认）、BQ、实验性 ASH、NVQ 重排
+- 原生 SIMD 加速（Java 22+，Linux x86-64/AArch64），兼容 Java 11 运行
+- 流式构建与队列化批量查询 API，面向数据库集成
 
 ## 适用场景
 
-- 为 Java 应用嵌入向量相似度搜索
-- 构建超过内存容量的大规模向量索引并从磁盘检索
-- 在向量数据持续到达时进行流式索引构建与搜索
+- 在 Java 应用中嵌入大规模向量相似度检索
+- 内存放不下全精度向量时用量化码构建与索引服务
+- 数据库集成场景下的批量向量查询投影
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f38c07c611cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `db646bb66aa2` · [字段定义](../../DATASET.md)*

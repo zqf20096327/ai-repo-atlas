@@ -1,6 +1,6 @@
 # kLOsk/adloop
 
-⭐ 307 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
+⭐ 308 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
 
 **让 AI 客户端读写 Google Ads 等广告平台的 MCP 服务器**
 

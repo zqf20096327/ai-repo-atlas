@@ -1,6 +1,6 @@
 # agentevals-dev/agentevals
 
-⭐ 172 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
+⭐ 172 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
 
 **给 agent 开发者的 OpenTelemetry 轨迹评测工具**
 

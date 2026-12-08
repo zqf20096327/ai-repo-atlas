@@ -1,6 +1,6 @@
 # dialectmaterial/extensa
 
-⭐ 16 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
+⭐ 136 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
 
 **在 8 GB 笔记本 GPU 上以 112-128 tok/s 运行 35B 模型的推理引擎**
 

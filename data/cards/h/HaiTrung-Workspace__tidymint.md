@@ -1,6 +1,6 @@
 # HaiTrung-Workspace/tidymint
 
-⭐ 9 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HaiTrung-Workspace/tidymint) · [官网](https://tidymint.app) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HaiTrung-Workspace/tidymint) · [官网](https://tidymint.app) · 个人维护
 
 **面向 AI 工具使用者的开源 Mac 清理工具**
 

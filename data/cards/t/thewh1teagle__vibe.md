@@ -1,6 +1,6 @@
 # thewh1teagle/vibe
 
-⭐ 8,334 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/thewh1teagle/vibe) · [官网](https://thewh1teagle.github.io/vibe/) · 个人维护
+⭐ 8,347 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/thewh1teagle/vibe) · [官网](https://thewh1teagle.github.io/vibe/) · 个人维护
 
 **离线本地语音转录桌面应用：音频视频转文字与摘要**
 

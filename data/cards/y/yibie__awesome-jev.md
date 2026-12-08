@@ -1,6 +1,6 @@
 # yibie/awesome-jev
 
-⭐ 2,672 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yibie/awesome-jev) · 个人维护
+⭐ 2,680 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yibie/awesome-jev) · 个人维护
 
 **收录基于 Jev 类型化决策模型构建的项目与实践的清单**
 

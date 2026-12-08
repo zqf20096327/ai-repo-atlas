@@ -1,6 +1,6 @@
 # Thomaszhou22/prompt-optimizer-skill
 
-⭐ 26 · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Thomaszhou22/prompt-optimizer-skill) · 个人维护 · 中文 README
+⭐ 27 · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Thomaszhou22/prompt-optimizer-skill) · 个人维护 · 中文 README
 
 **跨平台提示词优化技能包：模板匹配+宿主 AI 优化提示词**
 

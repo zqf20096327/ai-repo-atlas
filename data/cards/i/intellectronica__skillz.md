@@ -1,6 +1,6 @@
 # intellectronica/skillz
 
-⭐ 409 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/intellectronica/skillz) · [官网](https://okigu.com/skillz) · 个人维护
+⭐ 408 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/intellectronica/skillz) · [官网](https://okigu.com/skillz) · 个人维护
 
 **MCP 服务器：让任意 MCP 客户端加载 Claude 风格技能为可调用工具**
 

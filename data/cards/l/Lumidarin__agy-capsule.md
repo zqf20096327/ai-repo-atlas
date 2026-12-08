@@ -1,6 +1,6 @@
 # Lumidarin/agy-capsule
 
-⭐ 481 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Lumidarin/agy-capsule) · 个人维护 · 中文 README
+⭐ 487 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Lumidarin/agy-capsule) · 个人维护 · 中文 README
 
 **为 Antigravity 编辑器提供上下文/配额/用量监控的插件**
 

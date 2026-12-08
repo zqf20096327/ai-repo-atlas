@@ -1,6 +1,6 @@
 # PriorLabs/TabPFN
 
-⭐ 8,596 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/PriorLabs/TabPFN) · [官网](http://priorlabs.ai) · 组织维护
+⭐ 8,610 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/PriorLabs/TabPFN) · [官网](http://priorlabs.ai) · 组织维护
 
 **表格数据基础模型库：单次前向传播完成分类与回归预测**
 

@@ -1,6 +1,6 @@
 # xcena-dev/maru
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
 **为 LLM 推理提供 CXL 共享内存上的 KV cache 存储引擎**
 

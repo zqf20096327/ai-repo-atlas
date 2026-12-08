@@ -1,6 +1,6 @@
 # Source-Robotics/PAROL6-Desktop-robot-arm
 
-⭐ 3,541 · HTML · CERN-OHL-S-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) · [官网](https://docs.source-robotics.com/PAROL-docs/) · 组织维护
+⭐ 3,545 · HTML · CERN-OHL-S-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) · [官网](https://docs.source-robotics.com/PAROL-docs/) · 组织维护
 
 **开源 3D 打印 6 轴桌面机械臂：提供全套自制资料**
 

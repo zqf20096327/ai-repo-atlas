@@ -1,6 +1,6 @@
 # QwenLM/RationaleRM
 
-⭐ 36 · Python · 推送 2026-03-18 · [GitHub](https://github.com/QwenLM/RationaleRM) · 组织维护 · 中文 README
+⭐ 37 · Python · 推送 2026-03-18 · [GitHub](https://github.com/QwenLM/RationaleRM) · 组织维护 · 中文 README
 
 **对齐奖励模型推理过程的研究项目与评测框架**
 

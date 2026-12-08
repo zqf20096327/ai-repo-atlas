@@ -1,6 +1,6 @@
 # UniGood/hermes-active
 
-⭐ 36 · Python · 推送 2026-12-06 · [GitHub](https://github.com/UniGood/hermes-active) · 组织维护 · 中文 README
+⭐ 44 · Python · 推送 2026-12-06 · [GitHub](https://github.com/UniGood/hermes-active) · 组织维护 · 中文 README
 
 **给 Hermes Agent 加主动消息与持续意识层的伴生服务**
 

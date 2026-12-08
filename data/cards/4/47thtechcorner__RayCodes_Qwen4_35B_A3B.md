@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwen4_35B_A3B
 
-⭐ 3 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4_35B_A3B) · [官网](https://youtu.be/GvgpbdvsDDc) · 个人维护
+⭐ 5 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4_35B_A3B) · [官网](https://youtu.be/GvgpbdvsDDc) · 个人维护
 
 **在 16GB RAM/4GB 显存笔记本上本地运行 Qwen4-35B-A3B 的压力测试套件**
 

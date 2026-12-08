@@ -1,6 +1,6 @@
 # vantu1998/universal-ai-starter
 
-⭐ 5 · PowerShell · MIT · 推送 2026-10-23 · [GitHub](https://github.com/vantu1998/universal-ai-starter) · [官网](https://github.com/vantu1998/universal-ai-starter/releases/tag/v1.3.0) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编码工具注入规范驱动工作流的仓库内框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yonatantussa/chainofexperience
 
-⭐ 12 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
 
 **从人机交互轨迹学习预测 AI agent 何时需人工介入的研究框架**
 

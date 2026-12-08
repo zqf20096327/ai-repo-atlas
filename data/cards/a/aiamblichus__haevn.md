@@ -1,6 +1,6 @@
 # aiamblichus/haevn
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aiamblichus/haevn) · [官网](https://haevn.pages.dev/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aiamblichus/haevn) · [官网](https://haevn.pages.dev/) · 个人维护
 
 **Chrome 扩展：多平台 AI 对话的本地归档、搜索与导出**
 

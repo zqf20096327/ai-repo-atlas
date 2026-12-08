@@ -1,6 +1,6 @@
 # fangfufu/LLM-book-generator
 
-⭐ 44 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
+⭐ 44 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
 
 **用 LLM 自动生成整本书的命令行工具，输出 DOCX 手稿**
 

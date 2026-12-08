@@ -1,6 +1,6 @@
 # borealisalastor-byte/ai-vision-lab
 
-⭐ 26 · Python · 推送 2026-12-06 · [GitHub](https://github.com/borealisalastor-byte/ai-vision-lab) · 个人维护 · 中文 README
+⭐ 91 · Python · 推送 2026-12-08 · [GitHub](https://github.com/borealisalastor-byte/ai-vision-lab) · [官网](https://borealisalastor-byte.github.io/ai-vision-lab/) · 个人维护 · 中文 README
 
 **Fashion-MNIST 服装分类基准：CNN 对比三个经典 ML 基线**
 

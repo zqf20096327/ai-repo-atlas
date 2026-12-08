@@ -1,6 +1,6 @@
 # axisvela/praxo-core-haskell
 
-⭐ 5 · Haskell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-haskell) · [官网](https://axisvela.github.io/praxo-core/languages/haskell/) · 组织维护
+⭐ 5 · Haskell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-haskell) · [官网](https://axisvela.github.io/praxo-core/languages/haskell/) · 组织维护
 
 **Haskell 可嵌入 AI Agent 框架，带策略与检查点**
 

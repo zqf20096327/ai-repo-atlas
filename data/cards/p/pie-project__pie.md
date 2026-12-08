@@ -1,6 +1,6 @@
 # pie-project/pie
 
-⭐ 249 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
+⭐ 249 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
 **模型推理服务引擎：以可编程 inferlet 方式驱动模型**
 

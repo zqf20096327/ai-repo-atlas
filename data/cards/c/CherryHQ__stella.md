@@ -1,6 +1,6 @@
 # CherryHQ/stella
 
-⭐ 55 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/CherryHQ/stella) · [官网](https://stella.cherryai.com) · 组织维护 · 中文 README
+⭐ 55 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/CherryHQ/stella) · [官网](https://stella.cherryai.com) · 组织维护 · 中文 README
 
 **面向团队的共享 AI 同事系统：多用户多 agent、记忆与工具沙箱**
 

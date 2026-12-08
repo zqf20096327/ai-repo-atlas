@@ -1,6 +1,6 @@
 # Atomic-Mail/atomic-mail-agentic
 
-⭐ 258 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
+⭐ 258 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
 
 **给 AI agent 用的邮箱服务：自动注册收发邮件免人工介入**
 

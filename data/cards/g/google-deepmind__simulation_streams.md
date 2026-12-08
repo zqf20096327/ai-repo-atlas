@@ -1,6 +1,6 @@
 # google-deepmind/simulation_streams
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/google-deepmind/simulation_streams) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/google-deepmind/simulation_streams) · 组织维护
 
 **用 LLM 构建复杂模拟的开发平台（ECS + 图形编辑器）**
 

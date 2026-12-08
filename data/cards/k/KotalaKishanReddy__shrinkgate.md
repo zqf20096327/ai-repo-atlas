@@ -1,6 +1,6 @@
 # KotalaKishanReddy/shrinkgate
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/KotalaKishanReddy/shrinkgate) · [官网](https://crates.io/crates/shrinkgate) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/KotalaKishanReddy/shrinkgate) · [官网](https://crates.io/crates/shrinkgate) · 个人维护
 
 **为 coding agent 本地缩减重复工具输出的 Rust 网关**
 

@@ -1,6 +1,6 @@
 # microsoft/copilot-for-eclipse
 
-⭐ 130 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/copilot-for-eclipse) · [官网](https://marketplace.eclipse.org/content/github-copilot) · 组织维护
+⭐ 130 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/copilot-for-eclipse) · [官网](https://marketplace.eclipse.org/content/github-copilot) · 组织维护
 
 **微软官方的 Eclipse IDE GitHub Copilot 插件**
 

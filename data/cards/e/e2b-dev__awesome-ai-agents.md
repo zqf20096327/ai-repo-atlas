@@ -1,6 +1,6 @@
 # e2b-dev/awesome-ai-agents
 
-⭐ 31,222 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/e2b-dev/awesome-ai-agents) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents) · 组织维护
+⭐ 31,244 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/e2b-dev/awesome-ai-agents) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents) · 组织维护
 
 **开源与闭源 AI 自主 agent 的分类清单**
 

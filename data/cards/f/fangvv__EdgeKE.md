@@ -1,6 +1,6 @@
 # fangvv/EdgeKE
 
-⭐ 11 · Python · 推送 2026-10-08 · [GitHub](https://github.com/fangvv/EdgeKE) · [官网](https://fangvv.github.io/EdgeKE/) · 组织维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/EdgeKE) · [官网](https://fangvv.github.io/EdgeKE/) · 组织维护 · 中文 README
 
 **工业边缘设备上按需 DNN 推理系统：知识蒸馏+提前退出**
 

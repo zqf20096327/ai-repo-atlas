@@ -1,6 +1,6 @@
 # Gavri-dev/kAIhoot
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Gavri-dev/kAIhoot) · [官网](https://github.com/Gavri-dev/kaBot/releases) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Gavri-dev/kAIhoot) · [官网](https://github.com/Gavri-dev/kAIhoot/releases) · 个人维护
 
 **Kahoot 实时答题的 AI Chrome 扩展，自动作答全题型**
 

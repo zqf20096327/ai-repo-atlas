@@ -1,6 +1,6 @@
 # Panto92/Opencognit
 
-⭐ 108 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
+⭐ 109 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
 
 **在桌面窗口统一编排多个编码 CLI agent**
 

@@ -1,6 +1,6 @@
 # malevrigns/agent-jev
 
-⭐ 375 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/malevrigns/agent-jev) · 个人维护 · 中文 README
+⭐ 376 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/malevrigns/agent-jev) · 个人维护 · 中文 README
 
 **给 Agent 循环用的毫秒级决策小模型：状态进、分布出**
 

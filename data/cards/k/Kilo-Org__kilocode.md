@@ -1,6 +1,6 @@
 # Kilo-Org/kilocode
 
-⭐ 28,221 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Kilo-Org/kilocode) · [官网](https://kilo.ai/) · 组织维护
+⭐ 28,238 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Kilo-Org/kilocode) · [官网](https://kilo.ai/) · 组织维护
 
 **面向开发者的开源编码 Agent，覆盖 VS Code/JetBrains/CLI**
 

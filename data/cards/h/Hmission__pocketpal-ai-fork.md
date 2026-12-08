@@ -1,6 +1,6 @@
 # Hmission/pocketpal-ai-fork
 
-⭐ 16 · C++ · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Hmission/pocketpal-ai-fork) · 个人维护 · 中文 README
+⭐ 15 · C++ · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Hmission/pocketpal-ai-fork) · 个人维护 · 中文 README
 
 **手机离线运行的端侧开源 AI 伙伴：聊天、生图、语音、绘本、TRPG**
 

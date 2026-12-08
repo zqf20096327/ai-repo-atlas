@@ -1,6 +1,6 @@
 # ZhenHaoFu810/StataFlow
 
-⭐ 171 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
+⭐ 170 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
 
 **对齐 Stata 的 Python 计量经济学回归库，供研究者拟合模型**
 

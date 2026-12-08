@@ -1,6 +1,6 @@
 # OPCchuhai/awesome-opc-chuhai
 
-⭐ 20 · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/OPCchuhai/awesome-opc-chuhai) · [官网](https://opcchuhai.com) · 个人维护 · 中文 README
+⭐ 22 · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/OPCchuhai/awesome-opc-chuhai) · [官网](https://opcchuhai.com) · 个人维护 · 中文 README
 
 **华人一人公司/独立开发者的 AI 出海资源清单**
 

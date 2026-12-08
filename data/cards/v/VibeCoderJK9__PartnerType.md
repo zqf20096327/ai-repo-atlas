@@ -1,6 +1,6 @@
 # VibeCoderJK9/PartnerType
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
 
 **自托管的开源 PRM：渠道伙伴管理配本地 AI 助手**
 

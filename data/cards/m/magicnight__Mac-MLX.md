@@ -1,6 +1,6 @@
 # magicnight/Mac-MLX
 
-⭐ 92 · Swift · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
+⭐ 93 · Swift · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
 
 **给 Mac 用户的本地 LLM 运行工具：原生 SwiftUI 应用+CLI+常驻 API**
 

@@ -1,6 +1,6 @@
 # Qovery/qovery-migration-ai-agent
 
-⭐ 25 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Qovery/qovery-migration-ai-agent) · [官网](https://migrate.qovery.com) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Qovery/qovery-migration-ai-agent) · [官网](https://migrate.qovery.com) · 组织维护
 
 **用 AI 自动生成配置、把 Heroku 等应用迁移到 Qovery 的工具**
 

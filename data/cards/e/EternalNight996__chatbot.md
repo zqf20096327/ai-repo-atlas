@@ -1,6 +1,6 @@
 # EternalNight996/chatbot
 
-⭐ 5 · Python · 推送 2026-12-06 · [GitHub](https://github.com/EternalNight996/chatbot) · [官网](https://github.com/EternalNight996/chatbot) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-08 · [GitHub](https://github.com/EternalNight996/chatbot) · [官网](https://github.com/EternalNight996/chatbot) · 个人维护 · 中文 README
 
 **给个人/小团队的本地优先 QQ 多机器人桌面控制台**
 

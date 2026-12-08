@@ -1,6 +1,6 @@
 # aaronsb/google-workspace-mcp
 
-⭐ 201 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
+⭐ 206 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
 
 **MCP 服务器：让 AI 代理访问 Gmail/日历/Drive 等 Google Workspace**
 

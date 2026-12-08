@@ -1,6 +1,6 @@
 # anthropics/cargo-nix-plugin
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/anthropics/cargo-nix-plugin) · 组织维护
+⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/cargo-nix-plugin) · 组织维护
 
 **Nix 插件：原生解析 Cargo workspace，按 crate 构建 Rust 项目**
 

@@ -1,6 +1,6 @@
 # lenML/Speech-AI-Forge
 
-⭐ 1,421 · Python · AGPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/lenML/Speech-AI-Forge) · 个人维护 · 中文 README
+⭐ 1,422 · Python · AGPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/lenML/Speech-AI-Forge) · 个人维护 · 中文 README
 
 **围绕 TTS 模型的语音合成/识别项目：API Server + Gradio WebUI**
 

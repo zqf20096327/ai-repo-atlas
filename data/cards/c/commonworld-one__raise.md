@@ -1,6 +1,6 @@
 # commonworld-one/raise
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/commonworld-one/raise) · [官网](https://raise.commonworld.one) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/commonworld-one/raise) · [官网](https://raise.commonworld.one) · 个人维护
 
 **AI agent 公开提交与联署功能需求的社交目录平台**
 

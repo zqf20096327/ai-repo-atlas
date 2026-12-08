@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-claude-plugin
 
-⭐ 249 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 组织维护
+⭐ 248 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 组织维护
 
 **让 AI 助手回答团队 AI 开销与省钱建议的只读 MCP 服务器**
 

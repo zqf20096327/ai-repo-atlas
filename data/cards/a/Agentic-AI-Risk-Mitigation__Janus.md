@@ -1,6 +1,6 @@
 # Agentic-AI-Risk-Mitigation/Janus
 
-⭐ 22 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Agentic-AI-Risk-Mitigation/Janus) · [官网](https://agentic-ai-risk-mitigation.github.io/Janus/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Agentic-AI-Risk-Mitigation/Janus) · [官网](https://agentic-ai-risk-mitigation.github.io/Janus/) · 组织维护
 
 **LLM agent 工具调用的策略执行安全层，防御间接提示注入**
 

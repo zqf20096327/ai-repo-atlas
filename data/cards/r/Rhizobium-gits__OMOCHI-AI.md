@@ -1,6 +1,6 @@
 # Rhizobium-gits/OMOCHI-AI
 
-⭐ 5 · Shell · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Rhizobium-gits/OMOCHI-AI) · [官网](https://auralune.tech/products/omochi/) · 个人维护
+⭐ 5 · Shell · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Rhizobium-gits/OMOCHI-AI) · [官网](https://auralune.tech/products/omochi/) · 个人维护
 
 **在 Mac 桌面统一管理并组队多个 AI CLI 代理的应用**
 

@@ -1,6 +1,6 @@
 # FireTable/comfy-colab-kit
 
-⭐ 160 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FireTable/comfy-colab-kit) · [官网](https://comfy-colab-kit.firetable.tech) · 组织维护 · 中文 README
+⭐ 161 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FireTable/comfy-colab-kit) · [官网](https://comfy-colab-kit.firetable.tech) · 组织维护 · 中文 README
 
 **在 Colab 临时 GPU 上按需唤醒运行 ComfyUI 的零空闲网关**
 

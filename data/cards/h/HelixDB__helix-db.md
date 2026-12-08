@@ -1,6 +1,6 @@
 # HelixDB/helix-db
 
-⭐ 6,345 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/HelixDB/helix-db) · [官网](https://helix-db.com) · 组织维护
+⭐ 6,348 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HelixDB/helix-db) · [官网](https://helix-db.com) · 组织维护
 
 **面向 AI 应用的图数据库：内置向量与全文检索**
 

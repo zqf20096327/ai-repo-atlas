@@ -1,6 +1,6 @@
 # babarot/oksskolten
 
-⭐ 519 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/babarot/oksskolten) · [官网](https://oksskolten.com) · 个人维护
+⭐ 520 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/babarot/oksskolten) · [官网](https://oksskolten.com) · 个人维护
 
 **自托管 RSS 阅读器：全文抓取并内置 AI 摘要/翻译/对话**
 

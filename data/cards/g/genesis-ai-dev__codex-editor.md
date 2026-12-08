@@ -1,6 +1,6 @@
 # genesis-ai-dev/codex-editor
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/genesis-ai-dev/codex-editor) · [官网](https://codexeditor.app) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/genesis-ai-dev/codex-editor) · [官网](https://codexeditor.app) · 组织维护
 
 **面向圣经翻译项目的 VS Code 扩展，带 AI 辅助起草**
 

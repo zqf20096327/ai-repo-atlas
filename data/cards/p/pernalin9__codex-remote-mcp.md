@@ -1,6 +1,6 @@
 # pernalin9/codex-remote-mcp
 
-⭐ 3 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/pernalin9/codex-remote-mcp) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/pernalin9/codex-remote-mcp) · 个人维护 · 中文 README
 
 **将本机 Codex 封装为远程 MCP 的双 Agent 协作桥**
 

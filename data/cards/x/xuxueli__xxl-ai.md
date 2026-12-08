@@ -1,6 +1,6 @@
 # xuxueli/xxl-ai
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xuxueli/xxl-ai) · [官网](http://www.xuxueli.com/xxl-ai/) · 个人维护 · 中文 README
+⭐ 88 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xuxueli/xxl-ai) · [官网](http://www.xuxueli.com/xxl-ai/) · 个人维护 · 中文 README
 
 **团队与个人的 AI Agent 编排开发平台（云+桌面双形态）**
 

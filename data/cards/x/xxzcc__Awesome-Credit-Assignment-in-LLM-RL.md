@@ -1,6 +1,6 @@
 # xxzcc/Awesome-Credit-Assignment-in-LLM-RL
 
-⭐ 236 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
 
 **LLM 强化学习信用分配论文策展清单（47 法+29 新条目）**
 

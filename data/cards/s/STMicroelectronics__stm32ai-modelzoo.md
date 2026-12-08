@@ -1,6 +1,6 @@
 # STMicroelectronics/stm32ai-modelzoo
 
-⭐ 807 · 推送 2026-11-30 · [GitHub](https://github.com/STMicroelectronics/stm32ai-modelzoo) · 组织维护
+⭐ 809 · 推送 2026-11-30 · [GitHub](https://github.com/STMicroelectronics/stm32ai-modelzoo) · 组织维护
 
 **面向 STM32 设备的 AI 模型库（已弃用）**
 

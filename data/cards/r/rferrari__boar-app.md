@@ -1,6 +1,6 @@
 # rferrari/boar-app
 
-⭐ 46 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
+⭐ 46 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
 **离线可用的 Android 本地 AI 研究助手，答案带本地出处引用**
 

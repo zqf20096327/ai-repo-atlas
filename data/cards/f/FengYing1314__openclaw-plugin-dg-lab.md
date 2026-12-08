@@ -1,6 +1,6 @@
 # FengYing1314/openclaw-plugin-dg-lab
 
-⭐ 11 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/FengYing1314/openclaw-plugin-dg-lab) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/FengYing1314/openclaw-plugin-dg-lab) · 个人维护 · 中文 README
 
 **OpenClaw 插件：通过 WebSocket 控制郊狼 DG-Lab V3 电刺激设备**
 

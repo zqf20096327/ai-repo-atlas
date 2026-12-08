@@ -1,6 +1,6 @@
 # Auto-Vio/autovio
 
-⭐ 41 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/Auto-Vio/autovio) · [官网](https://auto-vio.github.io/autovio-docs/) · 组织维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/Auto-Vio/autovio) · [官网](https://auto-vio.github.io/autovio-docs/) · 组织维护
 
 **开源端到端 AI 视频生成流水线：文本提示生成 MP4**
 

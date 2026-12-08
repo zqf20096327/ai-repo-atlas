@@ -1,6 +1,6 @@
 # BigDataBiology/SemiBin
 
-⭐ 175 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
 
 **给微生物组研究者：用深度学习做宏基因组分箱的工具**
 

@@ -1,6 +1,6 @@
 # ChiakoRh/cui-skills
 
-⭐ 6 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ChiakoRh/cui-skills) · [官网](https://skills.sh/ChiakoRh/cui-skills) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ChiakoRh/cui-skills) · [官网](https://skills.sh/ChiakoRh/cui-skills) · 个人维护
 
 **面向 AI agent 的 CUI 界面开发技能集（4 个）**
 

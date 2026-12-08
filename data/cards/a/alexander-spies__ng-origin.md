@@ -1,6 +1,6 @@
 # alexander-spies/ng-origin
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alexander-spies/ng-origin) · [官网](https://alexander-spies.github.io/ng-origin/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alexander-spies/ng-origin) · [官网](https://alexander-spies.github.io/ng-origin/) · 个人维护
 
 **Alt+Click 复制 Angular 元素来源的开发工具，供 AI 编码代理与 bug 报告使用**
 

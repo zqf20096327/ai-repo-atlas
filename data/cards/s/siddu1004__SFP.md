@@ -1,6 +1,6 @@
 # siddu1004/SFP
 
-⭐ 56 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siddu1004/SFP) · [官网](https://www.npmjs.com/package/sfp-hive) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siddu1004/SFP) · [官网](https://www.npmjs.com/package/sfp-hive) · 个人维护
 
 **为 AI 编码工具按需挑选 1-3 个技能的本地技能路由器**
 

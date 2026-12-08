@@ -1,6 +1,6 @@
 # 0xmariowu/Autosearch
 
-⭐ 57 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/Autosearch) · [官网](https://www.autosearch.dev/) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/0xmariowu/Autosearch) · [官网](https://www.autosearch.dev/) · 个人维护 · 中文 README
 
 **给 AI agent 的 MCP 原生深度搜索工具：接入 40 个信息渠道**
 

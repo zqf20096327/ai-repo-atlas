@@ -1,6 +1,6 @@
 # thededman/ai-plays-mario
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
 
 **在 Mac 本地用强化学习与 LLM 教练自学玩《超级马里奥兄弟》的项目**
 

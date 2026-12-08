@@ -1,16 +1,16 @@
 # guillaumemeyer/watermarks-remover
 
-⭐ 29,799 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · [官网](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
+⭐ 29,898 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
 
-**为自有内容清除多厂商 AI 溯源水印的 agent 技能与本地服务**
+**剥离自有内容中多厂商 AI 水印/溯源标记的 Agent 技能与本地服务**
 
-由 agent skill 与纯 stdlib Python HTTP 服务两部分组成：skill 是薄客户端，通过 HTTP 调用服务，agent 宿主无需 Python。清理分三层——确定性脚本处理不可见 Unicode/bidi/tag 字符，agent 改写处理统计型文本水印，文件层剥离 C2PA/EXIF/XMP/文档属性，覆盖 PNG 到 MP4 等多种格式。支持 Claude Code 插件市场安装、PostToolUse hook 对 agent 写入文件做确定性检查/清理，并提供 pre-commit 门禁与 CI SARIF 导出。限制：hook 无法过滤聊天消息中的文本。
+由 agent skill 与 stdlib Python HTTP 服务两层组成，清除用户自有文本与文件中的多厂商 AI 溯源标记：Layer A 用确定性 Python 脚本处理不可见 Unicode、bidi、tag 字符；Layer B 借助 agent 重写处理统计型文本水印；文件层清理 C2PA/EXIF/XMP 等元数据，支持 PNG/PDF/DOCX/MP4 等多种格式。技能是纯 markdown 薄客户端，通过 HTTP 调用服务，宿主无需 Python；提供 Claude Code 插件市场、多 agent 宿主安装器及 PostToolUse hook 自动清理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 三层清理：确定性脚本、agent 改写、文件元数据剥离（C2PA/EXIF/XMP）
-- 多宿主安装目标：Claude Code、Codex、Cursor、Cowork、Grok
-- PostToolUse hook 对 agent 写入文件执行确定性 check/clean 两种模式
-- 服务仅依赖 Python 3.10+ stdlib，无第三方依赖
+- 三层清理：不可见字符（确定性脚本）、统计文本水印（agent 重写）、文件元数据（C2PA/EXIF/XMP）
+- 支持 Claude Code、Codex、Cursor、Grok、Cowork 等多个 agent 宿主的技能安装
+- PostToolUse hook 在 agent 写文件时自动检测/清理（check/clean 两种模式）
+- 核心服务仅依赖 Python 3.10+ 标准库，无第三方依赖
 
 ## 适用场景
 
-- 清理自己生成的 AI 文本中的不可见水印字符
-- 剥离自有图片/文档中的 C2PA 与 EXIF 元数据
-- 让 Claude Code 在写文件时自动检查并按需清理溯源标记
-- 在 git 提交前通过 pre-commit 门禁拦截带水印的文件
+- 清理自己生成文档中的不可见 AI 溯源字符
+- 在 git 提交前用 pre-commit 门禁检查文件水印
+- 为 claude.ai/Cowork 会话上传打包好的清理技能
 
 ## 场景标签
 
- · 领域:AI 生态工具/内容溯源与隐私
+ · 领域:内容工具/隐私
 
 ## 证据(README 行号)
 
 > L14: Agent skill + stdlib Python service to strip **multi-vendor AI provenance marks** from text and files — for privacy
-> L16: |Layer|Target|How|
-> L22: Vendors / ecosystems (class-level): **Claude**, **Gemini / SynthID-Text**, **Mistral / Keyrings + TextOrca**, **Ope
+> L18: |**A**|Invisible Unicode, exotic spaces, bidi, tag chars|Deterministic Python scripts|
+> L26: Skill path: `skills/remove-ai-marks/`
+> L27: Service path: `service/`
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `91deb01332af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `aee13532541a` · [字段定义](../../DATASET.md)*

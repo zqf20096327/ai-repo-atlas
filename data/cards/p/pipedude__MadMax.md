@@ -1,6 +1,6 @@
 # pipedude/MadMax
 
-⭐ 18 · Python · 推送 2026-06-13 · [GitHub](https://github.com/pipedude/MadMax) · 个人维护
+⭐ 19 · Python · 推送 2026-06-13 · [GitHub](https://github.com/pipedude/MadMax) · 个人维护
 
 **面向设备的实时语音 agent，带本地唤醒词与长期记忆**
 

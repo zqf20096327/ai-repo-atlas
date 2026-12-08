@@ -1,6 +1,6 @@
 # PerryLink/dsh-auto-review
 
-⭐ 256 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
+⭐ 257 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 审批请求提供第二模型自动裁决的插件**
 

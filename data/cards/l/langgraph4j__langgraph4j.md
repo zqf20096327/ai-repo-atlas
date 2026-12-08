@@ -1,10 +1,10 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,136 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
+⭐ 2,138 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 个人维护
 
-**Java 版 LangGraph：构建有状态多 Agent 应用**
+**Java 生态的多智能体有状态图编排库**
 
-LangGraph4j 是一个 Java 库，用于构建基于 LLM 的有状态、多 Agent 应用。核心机制：StateGraph 定义节点与边，支持循环图、条件路由、共享 AgentState 与 reducer 状态更新、checkpoint 持久化（内存/MySQL/PostgreSQL/Redis/MongoDB/文件等后端）、PlantUML/Mermaid 图可视化，以及可嵌入的 Studio Web UI 用于运行和调试图。通过 Maven 依赖引入，要求 Java 17+，与 Langchain4j 和 Spring AI 框架集成。
+面向 Java 开发者的 LLM 多智能体应用构建库：通过 StateGraph 定义有状态、支持环路的图结构，节点执行计算并经 reducer 更新共享 AgentState，条件边决定动态控制流。提供检查点持久化（内存/MySQL/PostgreSQL/Redis/MongoDB/文件）、PlantUML/Mermaid 图可视化、异步与流式执行，以及可嵌入的 Studio Web UI 调试图。与 Langchain4j 和 Spring AI 集成，经 Maven Central 分发，要求 Java 17+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LangGraph4j 是一个 Java 库，用于构建基于 LLM 的有状态、多 Agent
 
 ## 能力要点
 
-- 支持循环图与条件边，面向 Agent 控制流
-- checkpoint 持久化，提供多种存储后端 saver 模块
-- Studio Web UI 可视化运行与调试图
-- 与 Langchain4j 和 Spring AI 集成
+- 支持环路与条件边的有状态图执行模型
+- Checkpoint 持久化含 MySQL/PostgreSQL/Redis/MongoDB 等后端 saver 模块
+- PlantUML/Mermaid 图可视化与 Studio Web UI 调试
+- 内置 Langchain4j 与 Spring AI 集成
 
 ## 适用场景
 
-- 在 Java 技术栈中构建多 Agent 协作工作流
-- 需要可恢复/长期运行的 Agent 流程（checkpoint 持久化）
-- 用可视化 Studio 调试复杂图结构
-- 在 Spring AI 或 Langchain4j 项目中编排 Agent
+- 在 Java 项目中构建需要记忆与任务交接的多智能体应用
+- 为长时间运行的可恢复 agent 工作流接入检查点持久化
+- 用 Studio 可视化运行和调试 agent 图结构
 
 ## 场景标签
 
@@ -38,7 +37,7 @@ LangGraph4j 是一个 Java 库，用于构建基于 LLM 的有状态、多 Agent
 
 ## 证据(README 行号)
 
-> L7: LangGraph for Java. A library for building stateful, multi-agents applications with LLMs, built for work with [langc
+> L7: LangGraph for Java is a library for Graph Engineering, designed to build sophisticated AI agentic architectures with
 > L33: LangGraph4j is a Java library for building stateful, multi-agent applications with Large Language Models (LLMs). It
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2265c327493c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1db8d81a9c52` · [字段定义](../../DATASET.md)*

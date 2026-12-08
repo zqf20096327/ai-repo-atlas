@@ -1,6 +1,6 @@
 # BioMedIA-MBZUAI/EchoAlign
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/BioMedIA-MBZUAI/EchoAlign) · [官网](https://biomedia-mbzuai.github.io/EchoAlign/) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/BioMedIA-MBZUAI/EchoAlign) · [官网](https://biomedia-mbzuai.github.io/EchoAlign/) · 组织维护
 
 **超声心动图视觉-语言基础模型：检测、分级、测量与分割**
 

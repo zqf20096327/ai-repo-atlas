@@ -1,6 +1,6 @@
 # geek-fun/sqlkit
 
-⭐ 314 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
+⭐ 315 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
 
 **面向开发者的 AI SQL 客户端，支持 70+ 数据库**
 

@@ -1,6 +1,6 @@
 # Colin-XKL/FeedCraft
 
-⭐ 315 · Go · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Colin-XKL/FeedCraft) · [官网](https://feed-craft-doc.vercel.app/) · 个人维护 · 中文 README
+⭐ 316 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Colin-XKL/FeedCraft) · [官网](https://feed-craft-doc.vercel.app/) · 个人维护 · 中文 README
 
 **RSS 中间件：为订阅源加全文、翻译、AI 摘要与筛选**
 

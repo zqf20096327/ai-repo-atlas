@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,069 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,133 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**自托管 AI 笔记与知识库：三栏工作流+同步+MCP**
+**AI 笔记与知识库应用：Evernote/Obsidian 替代，全平台同步**
 
-开源笔记与知识库工作区，保留树视图·笔记列表·编辑器三栏布局，提供全平台客户端与 Web 端。支持富文本/Markdown 双模式编辑、思维导图、Mermaid 图表、白板、多维表格、网页剪藏（20+ 平台解析）以及 Evernote/Obsidian/Notion 等导入迁移。可部署在 Cloudflare 免费额度（Serverless）或通过 Docker 自托管于 VPS/NAS。AI 部分包括侧边栏助手（BYOK 接入 OpenAI/Anthropic/Gemini/自定义端点）、对话式生成图表与信息图、音视频转录，以及内置 Remote MCP 与桌面 ACP 供外部 Agent 读写笔记。
+开源三栏式（目录树·列表·编辑器）笔记与知识库工作区，支持富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记；通过 Cloudflare Workers 免费额度或 Docker 自托管部署，提供 macOS/Windows/Linux/Android/iOS 客户端与 Chrome/Edge/Firefox 网页剪藏扩展，内置 20+ 平台结构化解析与 Evernote/Obsidian/Notion 等迁移导入。AI 部分包括侧栏助手（BYOK 接 OpenAI/Anthropic/Gemini 等端点）、对话式生成表格/思维导图/信息图、音视频转录，以及原生 MCP/ACP 协议供外部 Agent 读写笔记。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三栏工作流 + 全平台同步，支持 Cloudflare Serverless 零成本部署或 Docker 自托管
-- BYOK 兼容 OpenAI/Anthropic/Gemini/自定义端点的侧边栏 AI 助手
-- 内置 Remote MCP 与桌面 ACP（可驱动 Codex、Claude Code 等本地 Agent）
-- 20+ 平台的网页剪藏解析与 Evernote/Obsidian/Notion/SiYuan 等一键迁移
+- 三栏工作流 + 富文本/Markdown 双模式编辑，支持 10,000+ 笔记规模
+- Cloudflare 免费额度或 Docker 两种部署方式，无服务器也可运行
+- 内置 Remote MCP 与桌面 ACP，外部 Agent 可按白名单权限读写笔记
+- 20+ 平台网页剪藏解析与 Evernote/Obsidian/Notion/SiYuan 一键迁移
 
 ## 适用场景
 
-- 把 Evernote/Obsidian 笔记整体迁移到自托管知识库
-- 在 Cloudflare 免费额度上零成本运行多设备同步笔记
-- 让外部 AI Agent 通过 MCP 直接读写我的笔记
-- 剪藏知乎/公众号/YouTube 等内容到结构化知识库
+- 替代 Evernote/Obsidian 做多设备云同步笔记
+- 把微信公众号聊天记录、网页文章、播客归档进知识库
+- 让 Claude Code 等 Agent 通过 MCP 读写个人笔记
+- 零成本在 Cloudflare 上自托管私人知识库
 
 ## 场景标签
 
-`知识库管理` `AI 助手` `文档解析` · 领域:对话与助手
+`知识库管理` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
+> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 > L83: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `eed4a730be77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5674e1f3d35e` · [字段定义](../../DATASET.md)*

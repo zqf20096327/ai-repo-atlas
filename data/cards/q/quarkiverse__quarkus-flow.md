@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-flow
 
-⭐ 127 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/quarkiverse/quarkus-flow) · [官网](https://docs.quarkiverse.io/quarkus-flow/dev) · 组织维护
+⭐ 127 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/quarkiverse/quarkus-flow) · [官网](https://docs.quarkiverse.io/quarkus-flow/dev) · 组织维护
 
 **给 Quarkus 开发者的 OpenWorkflow 工作流引擎，可编排 Agentic AI**
 

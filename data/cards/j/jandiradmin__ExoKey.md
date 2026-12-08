@@ -1,6 +1,6 @@
 # jandiradmin/ExoKey
 
-⭐ 5 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jandiradmin/ExoKey) · [官网](https://exokey.top) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 键盘布局自动纠正与本地 AI 补全的菜单栏工具**
 
@@ -11,7 +11,7 @@ ExoKey 是 macOS 菜单栏应用，修正英文/俄文/乌克兰文布局下打�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

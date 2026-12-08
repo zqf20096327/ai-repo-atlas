@@ -1,6 +1,6 @@
 # pengwow/axon_quant
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
 
 **面向量化开发者的 AI 原生事件驱动交易引擎**
 

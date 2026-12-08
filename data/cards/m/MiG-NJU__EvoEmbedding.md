@@ -1,6 +1,6 @@
 # MiG-NJU/EvoEmbedding
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/MiG-NJU/EvoEmbedding) · [官网](https://MIG-NJU.github.io/EvoEmbedding/) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/MiG-NJU/EvoEmbedding) · [官网](https://MIG-NJU.github.io/EvoEmbedding/) · 组织维护
 
 **可演化嵌入模型：为长上下文检索与Agent记忆生成上下文感知表示**
 

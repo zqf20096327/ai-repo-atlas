@@ -1,6 +1,6 @@
 # matthewprice/JobFinderOS
 
-⭐ 234 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matthewprice/JobFinderOS) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matthewprice/JobFinderOS) · 个人维护
 
 **在 Claude Code 内运行的求职 agent 套件：爬岗、打分、备面试、写外联**
 

@@ -1,6 +1,6 @@
 # travisjneuman/.claude
 
-⭐ 116 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/travisjneuman/.claude) · [官网](https://claude.travisjneuman.com) · 个人维护
+⭐ 116 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/travisjneuman/.claude) · [官网](https://claude.travisjneuman.com) · 个人维护
 
 **给 Claude Code 用户的即插即用技能配置包：183 技能自动路由**
 

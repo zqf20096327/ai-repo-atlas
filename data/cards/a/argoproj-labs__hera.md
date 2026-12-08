@@ -1,6 +1,6 @@
 # argoproj-labs/hera
 
-⭐ 953 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/argoproj-labs/hera) · [官网](https://hera.rtfd.io) · 组织维护
+⭐ 954 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/argoproj-labs/hera) · [官网](https://hera.rtfd.io) · 组织维护
 
 **在 Python 中构建与提交 Argo Workflows 的原生 SDK**
 

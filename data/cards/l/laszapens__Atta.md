@@ -1,6 +1,6 @@
 # laszapens/Atta
 
-⭐ 58 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/laszapens/Atta) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/laszapens/Atta) · 个人维护
 
 **供 LLM agent 驱动的参数化 CAD 内核：先测量验证再交付**
 

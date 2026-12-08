@@ -1,6 +1,6 @@
 # black-robe-sanfeng/pika-clean
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/black-robe-sanfeng/pika-clean) · [官网](https://pikaclean.daoly.top) · 个人维护 · 中文 README
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/black-robe-sanfeng/pika-clean) · [官网](https://pikaclean.daoly.top) · 个人维护 · 中文 README
 
 **macOS 清理工具：删除前用 AI 解释每个文件能否删**
 

@@ -1,6 +1,6 @@
 # sinabs/spring-agent-scope
 
-⭐ 100 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
+⭐ 101 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
 
 **基于 AgentScope Java 2.0 的 Spring Boot agent 服务工程实践项目**
 

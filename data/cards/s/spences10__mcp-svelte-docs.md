@@ -1,6 +1,6 @@
 # spences10/mcp-svelte-docs
 
-⭐ 124 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/spences10/mcp-svelte-docs) · 个人维护
+⭐ 124 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/spences10/mcp-svelte-docs) · 个人维护
 
 **为 AI 工具提供 Svelte 5/SvelteKit 文档查询的 MCP 服务器**
 

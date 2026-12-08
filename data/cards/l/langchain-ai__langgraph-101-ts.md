@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-101-ts
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/langgraph-101-ts) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langgraph-101-ts) · 组织维护
 
 **LangGraph/LangChain TypeScript Agent 开发实训教程仓库**
 

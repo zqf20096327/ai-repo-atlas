@@ -1,6 +1,6 @@
 # julioczn/graphite
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/julioczn/graphite) · [官网](https://julioczn.github.io/graphite/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/julioczn/graphite) · [官网](https://julioczn.github.io/graphite/) · 个人维护
 
 **面向开发者与 DBA 的多数据库桌面客户端，带 AI 助手与 MCP 服务**
 

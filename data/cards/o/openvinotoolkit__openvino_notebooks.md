@@ -1,6 +1,6 @@
 # openvinotoolkit/openvino_notebooks
 
-⭐ 3,263 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/openvinotoolkit/openvino_notebooks) · [官网](https://openvinotoolkit.github.io/openvino_notebooks/) · 组织维护 · 中文 README
+⭐ 3,264 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openvinotoolkit/openvino_notebooks) · [官网](https://openvinotoolkit.github.io/openvino_notebooks/) · 组织维护 · 中文 README
 
 **OpenVINO 推理工具包的 Jupyter notebook 教程集**
 

@@ -1,6 +1,6 @@
 # caTTo1in/EchoMind
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
 
 **课堂学习与面试备考的实时听写总结与透明悬浮桌面助手**
 

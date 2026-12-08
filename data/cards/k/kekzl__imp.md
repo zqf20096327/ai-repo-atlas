@@ -1,6 +1,6 @@
 # kekzl/imp
 
-⭐ 80 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kekzl/imp) · 个人维护
+⭐ 80 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
 **在 NVIDIA Blackwell 显卡上本地私有运行 AI 聊天模型**
 

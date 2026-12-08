@@ -1,6 +1,6 @@
 # iammrduncan/fxbot
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/iammrduncan/fxbot) · [官网](https://fxbot.sh) · 个人维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iammrduncan/fxbot) · [官网](https://fxbot.sh) · 个人维护
 
 **自托管的个人 AI 助手平台：任意模型、自有机器、手机访问**
 

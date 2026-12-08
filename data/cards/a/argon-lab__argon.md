@@ -1,6 +1,6 @@
 # argon-lab/argon
 
-⭐ 182 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
+⭐ 182 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
 
 **给 AI agent 提供可合并/回滚的 MongoDB 沙箱数据库**
 

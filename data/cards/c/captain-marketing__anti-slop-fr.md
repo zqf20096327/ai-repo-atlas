@@ -1,6 +1,6 @@
 # captain-marketing/anti-slop-fr
 
-⭐ 16 · MIT · 推送 2026-05-25 · [GitHub](https://github.com/captain-marketing/anti-slop-fr) · [官网](https://captainmarketing.io) · 个人维护
+⭐ 17 · MIT · 推送 2026-05-25 · [GitHub](https://github.com/captain-marketing/anti-slop-fr) · [官网](https://captainmarketing.io) · 个人维护
 
 **法语写作用 Claude skill：让 AI 文本读起来更像人写的**
 

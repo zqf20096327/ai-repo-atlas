@@ -1,6 +1,6 @@
 # PLANIT-TECH/primamcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/PLANIT-TECH/primamcp) · [官网](https://mcp.planitprima.com/) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PLANIT-TECH/primamcp) · [官网](https://mcp.planitprima.com/) · 组织维护
 
 **为 AI 助手提供可引用德国与欧盟法律原文的 MCP 服务器**
 

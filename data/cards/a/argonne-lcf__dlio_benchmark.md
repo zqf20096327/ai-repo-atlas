@@ -1,6 +1,6 @@
 # argonne-lcf/dlio_benchmark
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/argonne-lcf/dlio_benchmark) · [官网](https://dlio-benchmark.readthedocs.io) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/argonne-lcf/dlio_benchmark) · [官网](https://dlio-benchmark.readthedocs.io) · 组织维护
 
 **深度学习应用的 I/O 基准测试工具，模拟数据加载 I/O 行为**
 

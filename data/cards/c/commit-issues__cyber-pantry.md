@@ -1,6 +1,6 @@
 # commit-issues/cyber-pantry
 
-⭐ 49 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/commit-issues/cyber-pantry) · [官网](https://www.cyberpantry.org) · 个人维护
+⭐ 51 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/commit-issues/cyber-pantry) · [官网](https://www.cyberpantry.org) · 个人维护
 
 **面向安全学习者的 350+ 免费网络安全资源分级清单**
 

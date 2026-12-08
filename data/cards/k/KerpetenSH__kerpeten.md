@@ -1,6 +1,6 @@
 # KerpetenSH/kerpeten
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
 
 **终端里的 AI 代码审查 CLI：双模型互相质证减少误报**
 

@@ -1,6 +1,6 @@
 # vroomfondel/dgxarley
 
-⭐ 14 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/vroomfondel/dgxarley) · 个人维护
+⭐ 14 · Python · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/vroomfondel/dgxarley) · 个人维护
 
 **用 Ansible 部署 4 台 DGX Spark K3s 集群跑分布式 LLM 推理**
 

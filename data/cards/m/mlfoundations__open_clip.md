@@ -1,6 +1,6 @@
 # mlfoundations/open_clip
 
-⭐ 14,309 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
+⭐ 14,313 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
 **CLIP 对比学习模型的开源 PyTorch 实现，供训练与零样本推理**
 

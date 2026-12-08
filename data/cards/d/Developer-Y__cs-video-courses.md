@@ -1,10 +1,10 @@
 # Developer-Y/cs-video-courses
 
-⭐ 85,137 · 推送 2026-11-28 · [GitHub](https://github.com/Developer-Y/cs-video-courses) · 个人维护
+⭐ 85,141 · 推送 2026-12-07 · [GitHub](https://github.com/Developer-Y/cs-video-courses) · 个人维护
 
-**计算机科学视频课程清单：按学科整理全球高校公开课**
+**计算机科学公开课清单：收录带视频的大学课程链接**
 
-收录带视频讲授的大学级计算机课程链接的清单仓库，按计算机科学导论、数据结构与算法、系统编程、操作系统等类别组织，条目注明学校、学期与视频来源（MIT OCW、Stanford、Berkeley、IIT、UNSW 等）。维护者通过 PR 接受新增课程，要求为真正的大学级别课程，不收录小型 MOOC、基础教程或广告链接；仓库另附 NOTES 与 CONTRIBUTING 指南。可见部分以列表为主，无安装或运行内容。
+按计算机科学学科方向组织的高校课程链接清单，收录 MIT、Stanford、UC Berkeley、CMU、IIT 等院校的课程条目，覆盖计算机入门、数据结构与算法、系统编程、操作系统等类别，多数条目附视频播放列表或课程网站链接，可见部分含 40 条以上算法与数据结构课程。清单由社区以 PR 方式贡献，README 中不包含安装、运行或代码内容，仅提供目录链接与贡献规范。
 
 ## 筛选速览
 
@@ -26,24 +26,24 @@
 
 ## 能力要点
 
-- 按学科类别组织的大学视频课程链接列表
-- 条目标注学校、学期与视频播放源（YouTube/Bilibili/OCW 等）
-- 通过 CONTRIBUTING.md 接受社区 PR 贡献
+- 按学科类别组织的高校课程链接清单
+- 多数条目附视频播放列表或课程主页链接
+- 社区 PR 贡献维护，不接受 MOOC 或基础教程链接
 
 ## 适用场景
 
-- 查找某学科（算法、系统、机器学习等）的大学公开课视频
-- 自学计算机科学课程时挑选讲授资源
-- 对比不同高校同一门课的讲授版本
+- 找一门带完整视频的算法或数据结构课程
+- 按主题浏览各大学的计算机系公开课
+- 收集某学科方向的学习资料线索
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Computer Science courses with video lectures
-> L8: - You are welcome to contribute, please create PR for actual college/University level courses. Please do not add lin
+> L14: ## Courses
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5a8e9022c858` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b46ff2b5dce7` · [字段定义](../../DATASET.md)*

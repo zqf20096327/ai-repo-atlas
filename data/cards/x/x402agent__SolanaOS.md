@@ -1,6 +1,6 @@
 # x402agent/SolanaOS
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
 
 **面向交易者与开发者的 Solana 本地自治代理运行时**
 

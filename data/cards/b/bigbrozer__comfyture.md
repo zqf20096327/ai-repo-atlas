@@ -1,6 +1,6 @@
 # bigbrozer/comfyture
 
-⭐ 16 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bigbrozer/comfyture) · [官网](https://hub.docker.com/r/bigbrozer/comfyture) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bigbrozer/comfyture) · [官网](https://hub.docker.com/r/bigbrozer/comfyture) · 个人维护
 
 **自托管 ComfyUI 的 Docker 镜像与 compose 栈**
 

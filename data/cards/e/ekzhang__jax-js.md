@@ -1,6 +1,6 @@
 # ekzhang/jax-js
 
-⭐ 958 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ekzhang/jax-js) · [官网](https://jax-js.com) · 个人维护
+⭐ 958 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ekzhang/jax-js) · [官网](https://jax-js.com) · 个人维护
 
 **浏览器端 JAX 风格 ML 库，运行于 WebGPU 与 Wasm**
 

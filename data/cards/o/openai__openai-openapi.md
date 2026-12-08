@@ -1,6 +1,6 @@
 # openai/openai-openapi
 
-⭐ 2,599 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/openai/openai-openapi) · [官网](https://platform.openai.com/docs/api-reference/introduction) · 组织维护
+⭐ 2,601 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/openai/openai-openapi) · [官网](https://platform.openai.com/docs/api-reference/introduction) · 组织维护
 
 **OpenAI REST API 的 OpenAPI 3.1 规范文档仓库**
 

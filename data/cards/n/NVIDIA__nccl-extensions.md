@@ -1,6 +1,6 @@
 # NVIDIA/nccl-extensions
 
-⭐ 85 · Cuda · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
+⭐ 85 · Cuda · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
 **基于 NCCL 的 AI 通信模式库：加速 MoE 与 RL 张量通信**
 

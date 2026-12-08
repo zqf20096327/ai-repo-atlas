@@ -1,6 +1,6 @@
 # TeamSloppy/Sloppy
 
-⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/TeamSloppy/Sloppy) · [官网](https://sloppy.team) · 组织维护
+⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/TeamSloppy/Sloppy) · [官网](https://sloppy.team) · 组织维护
 
 **Swift 编写的多 agent 运行时与可视化控制平面**
 

@@ -1,6 +1,6 @@
 # CaoMeiYouRen/momei
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CaoMeiYouRen/momei) · [官网](https://demo.momei.app/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CaoMeiYouRen/momei) · [官网](https://demo.momei.app/) · 个人维护 · 中文 README
 
 **AI 驱动、原生国际化的开发者博客平台**
 

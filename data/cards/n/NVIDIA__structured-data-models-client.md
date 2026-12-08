@@ -1,6 +1,6 @@
 # NVIDIA/structured-data-models-client
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/structured-data-models-client) · [官网](https://github.com/NVIDIA/structured-data-models-client) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/structured-data-models-client) · [官网](https://github.com/NVIDIA/structured-data-models-client) · 组织维护
 
 **面向 NVIDIA 表格/关系型基础模型的预测查询 Python 客户端**
 

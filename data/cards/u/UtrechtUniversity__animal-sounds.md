@@ -1,6 +1,6 @@
 # UtrechtUniversity/animal-sounds
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/UtrechtUniversity/animal-sounds) · [官网](https://utrechtuniversity.github.io/animal-sounds) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/UtrechtUniversity/animal-sounds) · [官网](https://utrechtuniversity.github.io/animal-sounds) · 组织维护
 
 **检测野生动物录音中黑猩猩叫声的音频分类流水线**
 

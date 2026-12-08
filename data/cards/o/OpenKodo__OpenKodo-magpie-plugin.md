@@ -1,6 +1,6 @@
 # OpenKodo/OpenKodo-magpie-plugin
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
 
 **在 Magpie/OpenCode 中接入 OpenKodo 模型的 provider 插件**
 

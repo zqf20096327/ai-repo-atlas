@@ -1,6 +1,6 @@
 # bubu626/TinySpark
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
 
 **给初学者逐行注释 DeepSeek-V3 并从零训练 100M 小模型的教学项目**
 

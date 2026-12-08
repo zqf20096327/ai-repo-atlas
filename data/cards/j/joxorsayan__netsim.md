@@ -1,6 +1,6 @@
 # joxorsayan/netsim
 
-⭐ 13 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/joxorsayan/netsim) · [官网](https://netsim-lab.osc-fr1.scalingo.io) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/joxorsayan/netsim) · [官网](https://netsim-lab.osc-fr1.scalingo.io) · 个人维护
 
 **浏览器内 CCNA 网络模拟器，带 Cisco 风格 CLI 与设备端 AI 导师**
 

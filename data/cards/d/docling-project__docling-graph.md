@@ -1,6 +1,6 @@
 # docling-project/docling-graph
 
-⭐ 1,006 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/docling-project/docling-graph) · 组织维护
+⭐ 1,008 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/docling-project/docling-graph) · 组织维护
 
 **将非结构化文档转换为可查询知识图谱的工具包**
 

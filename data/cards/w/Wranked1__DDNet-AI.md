@@ -1,6 +1,6 @@
 # Wranked1/DDNet-AI
 
-⭐ 58 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Wranked1/DDNet-AI) · [官网](https://wranked1.github.io/DDNet-AI/) · 个人维护
+⭐ 60 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Wranked1/DDNet-AI) · [官网](https://wranked1.github.io/DDNet-AI/) · 个人维护
 
 **自主玩 DDNet block 模式的游戏机器人，带桌面窗口**
 

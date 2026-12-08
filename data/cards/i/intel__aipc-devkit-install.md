@@ -1,6 +1,6 @@
 # intel/aipc-devkit-install
 
-⭐ 48 · PowerShell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/intel/aipc-devkit-install) · [官网](https://www.intel.com/content/www/us/en/ai-pc/overview.html) · 组织维护
+⭐ 49 · PowerShell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/intel/aipc-devkit-install) · [官网](https://www.intel.com/content/www/us/en/ai-pc/overview.html) · 组织维护
 
 **为开发者在 Intel AI PC 上一键搭建开发环境的安装器**
 

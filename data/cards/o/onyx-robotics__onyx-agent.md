@@ -1,6 +1,6 @@
 # onyx-robotics/onyx-agent
 
-⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/onyx-robotics/onyx-agent) · [官网](https://www.onyxresearch.ai/) · 组织维护
+⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/onyx-robotics/onyx-agent) · [官网](https://www.onyxresearch.ai/) · 组织维护
 
 **组织级科研图谱：AI agent 团队自动发现硬件系统的代码改进**
 

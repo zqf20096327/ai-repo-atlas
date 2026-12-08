@@ -1,6 +1,6 @@
 # RapierCraftStudios/ForgeDock
 
-⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
+⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
 
 **面向开发团队的 GitHub issue 自动转 PR 的 AI 编码流水线**
 

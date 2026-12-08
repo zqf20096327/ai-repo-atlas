@@ -1,6 +1,6 @@
 # smixs/iva-agent
 
-⭐ 318 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/smixs/iva-agent) · [官网](https://iva-agent.com) · 个人维护
+⭐ 318 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/smixs/iva-agent) · [官网](https://iva-agent.com) · 个人维护
 
 **自托管的 Telegram 个人 AI 助手，带分层长期记忆**
 

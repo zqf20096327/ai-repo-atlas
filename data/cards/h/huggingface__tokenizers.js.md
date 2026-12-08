@@ -1,6 +1,6 @@
 # huggingface/tokenizers.js
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
+⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
 
 **纯 JS/TS 实现的分词器库，浏览器/Node 直接运行主流 tokenizer**
 

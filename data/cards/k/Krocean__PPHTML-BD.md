@@ -1,6 +1,6 @@
 # Krocean/PPHTML-BD
 
-⭐ 132 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护 · 中文 README
+⭐ 145 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护 · 中文 README
 
 **让 AI 在 PowerPoint 幻灯片内嵌入可交互网页的 agent 技能**
 

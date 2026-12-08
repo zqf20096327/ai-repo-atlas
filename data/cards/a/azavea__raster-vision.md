@@ -1,6 +1,6 @@
 # azavea/raster-vision
 
-⭐ 2,248 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/azavea/raster-vision) · [官网](https://docs.rastervision.io) · 组织维护
+⭐ 2,250 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/azavea/raster-vision) · [官网](https://docs.rastervision.io) · 组织维护
 
 **面向开发者与遥感分析者的卫星/航拍影像深度学习库与框架**
 

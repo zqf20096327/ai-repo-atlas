@@ -1,6 +1,6 @@
 # arais-labs/sentinel
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/arais-labs/sentinel) · 组织维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/arais-labs/sentinel) · 组织维护
 
 **把聊天、桌面、终端与 agent 工具聚合到一个桌面应用的 AI 工作区**
 

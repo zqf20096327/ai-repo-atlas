@@ -1,6 +1,6 @@
 # Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot
 
-⭐ 57 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · [官网](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · 个人维护
+⭐ 58 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · [官网](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · 个人维护
 
 **基于 LangChain 与 Streamlit 的学习问答聊天机器人**
 

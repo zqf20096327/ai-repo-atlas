@@ -1,6 +1,6 @@
 # Arize-ai/openinference
 
-⭐ 1,356 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Arize-ai/openinference) · [官网](http://openinf.dev/) · 组织维护
+⭐ 1,360 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Arize-ai/openinference) · [官网](http://openinf.dev/) · 组织维护
 
 **为 AI 应用提供 OpenTelemetry 追踪的插桩规范与库集合**
 

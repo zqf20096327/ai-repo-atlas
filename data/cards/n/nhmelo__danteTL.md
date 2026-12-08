@@ -1,6 +1,6 @@
 # nhmelo/danteTL
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/nhmelo/danteTL) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nhmelo/danteTL) · 个人维护
 
 **Windows 实时游戏屏幕翻译工具：OCR 叠加层读取游戏文字并翻译**
 

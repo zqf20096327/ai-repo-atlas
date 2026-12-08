@@ -1,6 +1,6 @@
 # Gsync/jobsync
 
-⭐ 1,577 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Gsync/jobsync) · [官网](https://jobsync.ca) · 个人维护
+⭐ 1,577 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Gsync/jobsync) · [官网](https://jobsync.ca) · 个人维护
 
 **自托管求职追踪应用：AI 简历评审、职位匹配与自动发现**
 

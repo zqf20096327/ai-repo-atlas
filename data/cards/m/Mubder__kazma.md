@@ -1,6 +1,6 @@
 # Mubder/kazma
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mubder/kazma) · [官网](https://kazma.ai/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mubder/kazma) · [官网](https://kazma.ai/) · 个人维护
 
 **自托管双语（英/阿）AI agent 平台，行动前请求批准**
 

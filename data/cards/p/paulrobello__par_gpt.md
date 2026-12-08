@@ -1,6 +1,6 @@
 # paulrobello/par_gpt
 
-⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulrobello/par_gpt) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulrobello/par_gpt) · 个人维护
 
 **多模型 CLI 工具：命令行调用各类 LLM 与可执行工具的 Agent 模式**
 

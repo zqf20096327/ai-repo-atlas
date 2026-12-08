@@ -1,6 +1,6 @@
 # askads/mcp-vk-ads
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/askads/mcp-vk-ads) · [官网](https://www.npmjs.com/package/mcp-vk-ads) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/askads/mcp-vk-ads) · [官网](https://www.npmjs.com/package/mcp-vk-ads) · 组织维护
 
 **把 VK Ads 广告账户接入 AI 应用的 MCP 服务器**
 

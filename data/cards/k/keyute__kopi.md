@@ -1,6 +1,6 @@
 # keyute/kopi
 
-⭐ 10 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/keyute/kopi) · [官网](https://blow.sg/blog/kopi) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/keyute/kopi) · [官网](https://blow.sg/blog/kopi) · 个人维护
 
 **Go 编写的终端编码 agent：单二进制，沙箱内审批执行**
 

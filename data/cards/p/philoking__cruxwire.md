@@ -1,6 +1,6 @@
 # philoking/cruxwire
 
-⭐ 18 · HTML · MIT · 推送 2026-06-28 · [GitHub](https://github.com/philoking/cruxwire) · [官网](https://cruxwire.app) · 个人维护
+⭐ 19 · HTML · MIT · 推送 2026-06-28 · [GitHub](https://github.com/philoking/cruxwire) · [官网](https://cruxwire.app) · 个人维护
 
 **自托管本地 LLM 新闻阅读器：对 RSS 源打分、去重、摘要**
 

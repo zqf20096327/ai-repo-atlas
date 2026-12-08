@@ -1,6 +1,6 @@
 # K-saif/Weapon-Detection-and-Alarm-System
 
-⭐ 32 · HTML · MIT · 推送 2026-06-21 · [GitHub](https://github.com/K-saif/Weapon-Detection-and-Alarm-System) · 个人维护
+⭐ 33 · HTML · MIT · 推送 2026-06-21 · [GitHub](https://github.com/K-saif/Weapon-Detection-and-Alarm-System) · 个人维护
 
 **实时武器检测与告警系统：监控摄像头流并自动发邮件/Telegram 警报**
 

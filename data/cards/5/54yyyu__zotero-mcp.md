@@ -1,6 +1,6 @@
 # 54yyyu/zotero-mcp
 
-⭐ 6,296 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/54yyyu/zotero-mcp) · [官网](https://stevenyuyy.com/zotero-mcp/) · 个人维护
+⭐ 6,336 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/54yyyu/zotero-mcp) · [官网](https://stevenyuyy.com/zotero-mcp/) · 个人维护
 
 **把 Zotero 文献库接入 Claude/ChatGPT 等 AI 助手的 MCP 服务器**
 

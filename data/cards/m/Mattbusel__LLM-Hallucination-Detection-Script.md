@@ -1,6 +1,6 @@
 # Mattbusel/LLM-Hallucination-Detection-Script
 
-⭐ 19 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Mattbusel/LLM-Hallucination-Detection-Script) · [官网](https://mattbusel.github.io/LLM-Hallucination-Detection-Script/) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mattbusel/LLM-Hallucination-Detection-Script) · [官网](https://mattbusel.github.io/LLM-Hallucination-Detection-Script/) · 个人维护 · 中文 README
 
 **从 token logprobs 标记 LLM 回答低置信片段的 Rust CLI/库**
 

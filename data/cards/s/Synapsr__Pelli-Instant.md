@@ -1,6 +1,6 @@
 # Synapsr/Pelli-Instant
 
-⭐ 20 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
 **摄影师的本地 AI 选片工具：自动剔除糊片闭眼与重复**
 

@@ -1,6 +1,6 @@
 # minrag/minRAG
 
-⭐ 14 · Go · AGPL-3.0 · 推送 2026-06-04 · [GitHub](https://github.com/minrag/minRAG) · [官网](https://gitee.com/minrag/minrag) · 组织维护 · 中文 README
+⭐ 14 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/minrag/minRAG) · [官网](https://gitee.com/minrag/minrag) · 组织维护 · 中文 README
 
 **零安装、双击即用的轻量 RAG 知识库系统（≤1万行）**
 

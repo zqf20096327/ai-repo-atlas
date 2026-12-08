@@ -1,6 +1,6 @@
 # redhat-na-ssa/demo-ai-gitops-catalog
 
-⭐ 18 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/redhat-na-ssa/demo-ai-gitops-catalog) · [官网](https://redhat-na-ssa.github.io/demo-ai-gitops-catalog/) · 组织维护
+⭐ 18 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/redhat-na-ssa/demo-ai-gitops-catalog) · [官网](https://redhat-na-ssa.github.io/demo-ai-gitops-catalog/) · 组织维护
 
 **OpenShift 上供给 AI/ML 工作负载的 GitOps 配置与演示目录**
 

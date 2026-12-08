@@ -1,6 +1,6 @@
 # turin-dev/rish-mcp
 
-⭐ 32 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/turin-dev/rish-mcp) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/turin-dev/rish-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 远程执行 Android 设备 adb shell 的自托管工具**
 

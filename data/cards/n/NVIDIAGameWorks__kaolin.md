@@ -1,6 +1,6 @@
 # NVIDIAGameWorks/kaolin
 
-⭐ 5,205 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIAGameWorks/kaolin) · 组织维护
+⭐ 5,205 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIAGameWorks/kaolin) · 组织维护
 
 **面向 3D 深度学习科研的 PyTorch GPU 模块库**
 

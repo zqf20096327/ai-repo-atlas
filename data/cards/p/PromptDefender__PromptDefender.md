@@ -1,6 +1,6 @@
 # PromptDefender/PromptDefender
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/PromptDefender/PromptDefender) · [官网](https://promptshield.readme.io) · 组织维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/PromptDefender/PromptDefender) · [官网](https://promptshield.readme.io) · 组织维护
 
 **多层提示注入防护服务：输入清洗、提示包裹与响应校验**
 

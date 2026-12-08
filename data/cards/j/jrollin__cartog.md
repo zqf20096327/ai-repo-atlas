@@ -1,6 +1,6 @@
 # jrollin/cartog
 
-⭐ 22 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jrollin/cartog) · [官网](https://www.cartog.dev) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jrollin/cartog) · [官网](https://www.cartog.dev) · 个人维护
 
 **本地代码知识图谱 CLI/MCP 服务器：图谱结构查询+RAG 语义检索**
 

@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 94 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 94 · Dart · MIT · 推送 2026-12-08 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **Dart/Flutter 端侧 LLM 推理包：统一 API 跑 GGUF 与 LiteRT-LM**
 

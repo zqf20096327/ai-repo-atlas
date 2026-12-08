@@ -1,6 +1,6 @@
 # shivammehta25/Matcha-TTS
 
-⭐ 1,376 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
+⭐ 1,376 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
 
 **基于条件流匹配的非自回归神经 TTS 模型官方实现**
 

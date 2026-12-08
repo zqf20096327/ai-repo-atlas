@@ -1,6 +1,6 @@
 # JohnSnowLabs/spark-nlp
 
-⭐ 4,162 · Scala · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/JohnSnowLabs/spark-nlp) · [官网](https://sparknlp.org/) · 组织维护
+⭐ 4,164 · Scala · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/JohnSnowLabs/spark-nlp) · [官网](https://sparknlp.org/) · 组织维护
 
 **基于 Apache Spark 的分布式 NLP 与 LLM 处理库**
 

@@ -1,6 +1,6 @@
 # lttxzmj/chinese-law-corpus
 
-⭐ 45 · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/lttxzmj/chinese-law-corpus) · [官网](https://gitee.com/chengzi_h/chinese-law-corpus) · 个人维护 · 中文 README
+⭐ 46 · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/lttxzmj/chinese-law-corpus) · [官网](https://gitee.com/chengzi_h/chinese-law-corpus) · 个人维护 · 中文 README
 
 **中国法律法规与案例结构化 JSON 语料库，供 RAG/NLP 使用**
 

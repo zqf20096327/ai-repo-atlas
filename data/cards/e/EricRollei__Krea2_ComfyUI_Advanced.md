@@ -1,6 +1,6 @@
 # EricRollei/Krea2_ComfyUI_Advanced
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
 
 **在 ComfyUI 中运行 Krea 2 图像模型的 diffusers 自定义节点包**
 

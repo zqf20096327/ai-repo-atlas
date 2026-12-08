@@ -1,6 +1,6 @@
 # feiskyer/koder
 
-⭐ 95 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
 
 **面向开发者的终端 AI 编码助手（Python TUI 运行时）**
 

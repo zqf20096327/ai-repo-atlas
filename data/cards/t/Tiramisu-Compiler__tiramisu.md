@@ -1,6 +1,6 @@
 # Tiramisu-Compiler/tiramisu
 
-⭐ 966 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Tiramisu-Compiler/tiramisu) · [官网](http://tiramisu-compiler.org) · 组织维护
+⭐ 967 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Tiramisu-Compiler/tiramisu) · [官网](http://tiramisu-compiler.org) · 组织维护
 
 **多面体编译器：用 C++ API 表达并优化数据并行算法**
 

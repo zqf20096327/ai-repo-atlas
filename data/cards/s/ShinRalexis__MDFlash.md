@@ -1,6 +1,6 @@
 # ShinRalexis/MDFlash
 
-⭐ 13 · C · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/ShinRalexis/MDFlash) · [官网](https://www.elecktrastudio.com) · 个人维护 · 中文 README
+⭐ 14 · C · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/ShinRalexis/MDFlash) · [官网](https://www.elecktrastudio.com) · 个人维护 · 中文 README
 
 **Windows 平台的所见即所得 Markdown 编辑器，带离线 AI 助手**
 

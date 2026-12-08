@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-MacOS
 
-⭐ 21 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-MacOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-MacOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **macOS SDK：接入 Xmax 模型做实时交互式视频生成**
 

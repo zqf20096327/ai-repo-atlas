@@ -1,6 +1,6 @@
 # axisvela/praxo-core-elixir
 
-⭐ 3 · Elixir · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-elixir) · [官网](https://axisvela.github.io/praxo-core/languages/elixir/) · 组织维护
+⭐ 3 · Elixir · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-elixir) · [官网](https://axisvela.github.io/praxo-core/languages/elixir/) · 组织维护
 
 **Elixir 可嵌入式 AI agent 框架：策略、工具、事件、检查点**
 

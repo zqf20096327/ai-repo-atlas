@@ -1,6 +1,6 @@
 # jaylfc/taosmd
 
-⭐ 87 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
+⭐ 87 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
 **本地离线运行的 AI 记忆系统：零损失归档+知识图谱+混合检索**
 

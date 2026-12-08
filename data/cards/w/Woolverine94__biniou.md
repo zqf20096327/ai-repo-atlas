@@ -1,6 +1,6 @@
 # Woolverine94/biniou
 
-⭐ 1,156 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ 1,156 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
 
 **本地自托管的生成式 AI WebUI：在个人电脑上生成多媒体内容**
 

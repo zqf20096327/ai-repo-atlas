@@ -1,6 +1,6 @@
 # tt-a1i/archify
 
-⭐ 104,469 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 105,618 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
 **AI Agent 技能：将想法/代码库转为交互式图表与单页解答**
 

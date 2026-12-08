@@ -1,6 +1,6 @@
 # Clare-Nie/MemOnce
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Clare-Nie/MemOnce) · [官网](https://clare-nie.github.io/MemOnce/) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Clare-Nie/MemOnce) · [官网](https://clare-nie.github.io/MemOnce/) · 个人维护
 
 **面向研究者的长上下文 LLM 记忆架构实现与训练/推理代码**
 

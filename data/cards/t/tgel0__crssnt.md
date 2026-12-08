@@ -1,6 +1,6 @@
 # tgel0/crssnt
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tgel0/crssnt) · [官网](https://crssnt.com) · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tgel0/crssnt) · [官网](https://crssnt.com) · 个人维护
 
 **把 RSS/Atom 订阅源转为 LLM 友好 Markdown/JSON 的 API 服务**
 

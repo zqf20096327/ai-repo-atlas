@@ -1,6 +1,6 @@
 # prestonlogan/Qwen4-35B-Single-DGX-Spark
 
-⭐ 17 · Python · 推送 2026-12-05 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
+⭐ 19 · Python · 推送 2026-12-07 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上以 vLLM 部署 Qwen4-35B-A3B 的运行配方**
 

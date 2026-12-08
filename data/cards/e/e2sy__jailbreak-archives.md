@@ -1,6 +1,6 @@
 # e2sy/jailbreak-archives
 
-⭐ 153 · Roff · MIT · 推送 2026-12-06 · [GitHub](https://github.com/e2sy/jailbreak-archives) · [官网](https://www.youtube.com/@mayankforge) · 个人维护
+⭐ 158 · Roff · MIT · 推送 2026-12-07 · [GitHub](https://github.com/e2sy/jailbreak-archives) · [官网](https://www.youtube.com/@mayankforge) · 个人维护
 
 **面向 AI 安全研究的 LLM 越狱提示词结构化版本化存档（16 条，7 模型族）**
 

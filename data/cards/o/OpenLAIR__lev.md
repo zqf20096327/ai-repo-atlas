@@ -1,6 +1,6 @@
 # OpenLAIR/lev
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/OpenLAIR/lev) · [官网](https://openlair.github.io/lev/) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/OpenLAIR/lev) · [官网](https://openlair.github.io/lev/) · 组织维护
 
 **单检查点多深度的循环决策模型：对给定选项输出概率**
 

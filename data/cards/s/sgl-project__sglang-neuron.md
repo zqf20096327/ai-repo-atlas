@@ -1,6 +1,6 @@
 # sgl-project/sglang-neuron
 
-⭐ 20 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
+⭐ 21 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
 **在 AWS Trainium NeuronCores 上运行 SGLang 的平台插件**
 

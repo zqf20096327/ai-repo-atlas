@@ -1,6 +1,6 @@
 # Threadsmith-NET/Threadsmith.NET
 
-⭐ 12 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Threadsmith-NET/Threadsmith.NET) · 个人维护
+⭐ 12 · C# · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Threadsmith-NET/Threadsmith.NET) · 个人维护
 
 **面向 .NET 开发者的终端编码 agent 工具：编译器语义托管 AI 改码**
 

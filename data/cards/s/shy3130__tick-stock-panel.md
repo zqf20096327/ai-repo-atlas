@@ -1,6 +1,6 @@
 # shy3130/tick-stock-panel
 
-⭐ 8,759 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shy3130/tick-stock-panel) · [官网](https://tsp.shy313.com) · 个人维护 · 中文 README
+⭐ 8,789 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shy3130/tick-stock-panel) · [官网](https://tsp.shy313.com) · 个人维护 · 中文 README
 
 **自托管 A 股量化工作台：自建策略、监控与回测，AI 助手辅助取数与策略**
 

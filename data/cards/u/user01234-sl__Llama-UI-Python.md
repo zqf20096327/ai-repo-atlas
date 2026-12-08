@@ -1,6 +1,6 @@
 # user01234-sl/Llama-UI-Python
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
 
 **面向 Termux/Android 的 llama.cpp 终端聊天前端**
 

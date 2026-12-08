@@ -1,6 +1,6 @@
 # EdwardAThomson/DungeonGPT-JS
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/EdwardAThomson/DungeonGPT-JS) · [官网](https://dungeongpt.xyz/) · 个人维护
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/EdwardAThomson/DungeonGPT-JS) · [官网](https://dungeongpt.xyz/) · 个人维护
 
 **带 LLM 地下城主的角色扮演网页游戏**
 

@@ -1,6 +1,6 @@
 # beckettlab/beckett-godot-mcp
 
-⭐ 54 · GDScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 个人维护
+⭐ 55 · GDScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 个人维护
 
 **嵌入 Godot 编辑器的零 sidecar MCP 服务器，供 AI agent 开发游戏**
 

@@ -1,6 +1,6 @@
 # danfeistar/house-skills-kit
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/danfeistar/house-skills-kit) · [官网](https://clawhub.ai/skills/house-skills-kit) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/danfeistar/house-skills-kit) · [官网](https://clawhub.ai/skills/house-skills-kit) · 个人维护 · 中文 README
 
 **中文房地产行业的 AI 技能库：7 类角色 30 个技能**
 

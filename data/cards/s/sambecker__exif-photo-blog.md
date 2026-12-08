@@ -1,10 +1,10 @@
 # sambecker/exif-photo-blog
 
-⭐ 1,728 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/sambecker/exif-photo-blog) · [官网](https://photos.sambecker.com) · 个人维护
+⭐ 1,728 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/sambecker/exif-photo-blog) · [官网](https://photos.sambecker.com) · 个人维护
 
-**摄影师博客模板：每张照片展示 EXIF 参数并支持 AI 生成描述**
+**摄影博客模板：每张图片展示 EXIF 参数并支持 AI 生成描述**
 
-基于 Next.js 的照片博客模板，通过 Vercel 一键部署，需配置 Vercel Postgres 与 Vercel Blob 存储。核心功能包括照片上传时自动提取 EXIF（光圈/快门/ISO）、标签组织、无限滚动、OG 图自动生成、CMD-K 搜索、内置认证与 RSS/JSON 订阅。可选启用 AI 能力：配置 Vercel AI Gateway（推荐路径）或直连 OpenAI/OpenAI 兼容端点后，可自动生成照片的标题、说明、标签与语义字段，并支持基于颜色的排序。还可接 Google Places/Geocoding API 添加位置信息。支持 S3、Cloudflare R2、MinIO 等存储后端，附带本地脚本进行程序化上传。
+基于 Next.js 的摄影博客模板，通过 Vercel 一键部署，需要 Vercel Postgres 与 Vercel Blob 存储。上传照片时自动提取 EXIF 数据（光圈、快门、ISO），支持标签整理、无限滚动、明暗模式、OG 图自动生成、CMD-K 搜索与 RSS/JSON 订阅。可选启用 AI 功能：调用视觉模型为照片生成标题、标签与文字描述，支持 Vercel AI Gateway 或直接 OpenAI/OpenAI 兼容端点；另支持 Fujifilm、OM SYSTEM 等胶片模拟配方分类。本地开发需 Node.js 与 Vercel CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 照片上传时自动提取 EXIF 相机参数
-- 可配置 Vercel AI Gateway 或 OpenAI 兼容端点生成照片描述/标签
-- 支持 Vercel Blob、S3、Cloudflare R2、MinIO 存储后端
-- 内置认证、CMD-K 搜索、OG 图自动生成与 RSS/JSON 订阅
+- 照片上传时提取并展示 EXIF 相机参数
+- AI 视觉模型自动生成标题、标签、文字描述（Vercel AI Gateway 或 OpenAI 兼容端点）
+- 支持 S3、Cloudflare R2、MinIO 等多种对象存储的程序化上传
+- Fujifilm 配方与胶片模拟分类展示
 
 ## 适用场景
 
-- 搭建展示拍摄参数的个人摄影博客
-- 上传照片时自动生成标题与标签描述
-- 将照片库托管到自有 S3/R2/MinIO 存储
+- 搭建展示相机拍摄参数的个人摄影博客
+- 上传照片后自动生成标题与标签减少手动整理
+- 按镜头、机身、胶片模拟等维度组织照片库
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 
 > L27: - Photo upload with EXIF extraction
 > L33: - AI-generated text descriptions
-> L110: To enable AI-powered color analysis and text descriptions of photos, configure a provider. Vercel AI Gateway is th
+> L109: ### AI content generation
+> L111: To enable AI-powered color analysis and text descriptions of photos, configure a provider. Vercel AI Gateway is th
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d93ae02752b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d2d2ceb320f4` · [字段定义](../../DATASET.md)*

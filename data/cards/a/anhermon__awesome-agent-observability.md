@@ -1,6 +1,6 @@
 # anhermon/awesome-agent-observability
 
-⭐ 67 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/anhermon/awesome-agent-observability) · [官网](https://anhermon.dev/awesome-agent-observability/) · 个人维护
+⭐ 69 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/anhermon/awesome-agent-observability) · [官网](https://anhermon.dev/awesome-agent-observability/) · 个人维护
 
 **面向 agent 工程师的 LLM 可观测性与评测工具策展清单**
 

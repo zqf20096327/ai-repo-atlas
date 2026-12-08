@@ -1,6 +1,6 @@
 # helmholtz-analytics/heat
 
-⭐ 256 · Python · 推送 2026-12-04 · [GitHub](https://github.com/helmholtz-analytics/heat) · [官网](https://heat.readthedocs.io/) · 组织维护
+⭐ 256 · Python · 推送 2026-12-08 · [GitHub](https://github.com/helmholtz-analytics/heat) · [官网](https://heat.readthedocs.io/) · 组织维护
 
 **分布式张量与机器学习框架：Python 高性能数据计算**
 

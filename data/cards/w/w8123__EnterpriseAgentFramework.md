@@ -1,6 +1,6 @@
 # w8123/EnterpriseAgentFramework
 
-⭐ 1,148 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 个人维护 · 中文 README
+⭐ 1,160 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 个人维护 · 中文 README
 
 **面向已有企业业务系统的智能体开发与运行平台**
 

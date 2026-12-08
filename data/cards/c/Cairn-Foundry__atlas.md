@@ -1,6 +1,6 @@
 # Cairn-Foundry/atlas
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Cairn-Foundry/atlas) · 个人维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Cairn-Foundry/atlas) · 个人维护
 
 **给开发者编排与监督多个 Claude Code 编码 agent 的桌面工厂**
 

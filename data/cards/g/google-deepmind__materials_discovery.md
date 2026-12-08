@@ -1,6 +1,6 @@
 # google-deepmind/materials_discovery
 
-⭐ 1,254 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/google-deepmind/materials_discovery) · 组织维护
+⭐ 1,255 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/google-deepmind/materials_discovery) · 组织维护
 
 **GNoME 稳定材料数据集与模型定义（52万+无机晶体）**
 

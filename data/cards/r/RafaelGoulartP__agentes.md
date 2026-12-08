@@ -1,6 +1,6 @@
 # RafaelGoulartP/agentes
 
-⭐ 9 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/RafaelGoulartP/agentes) · [官网](https://github.com/RafaelGoulartP/agentes#readme) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/RafaelGoulartP/agentes) · [官网](https://github.com/RafaelGoulartP/agentes#readme) · 个人维护 · 中文 README
 
 **自托管的 GitHub issue→PR 编码代理编排系统**
 

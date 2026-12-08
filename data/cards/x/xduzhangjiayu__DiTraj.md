@@ -1,6 +1,6 @@
 # xduzhangjiayu/DiTraj
 
-⭐ 21 · Python · 推送 2025-12-11 · [GitHub](https://github.com/xduzhangjiayu/DiTraj) · [官网](https://xduzhangjiayu.github.io/DiTraj_Project_Page/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DiT 视频生成模型的免训练轨迹控制框架（论文官方实现）**
 

@@ -1,6 +1,6 @@
 # lancedb/yoloexplorer
 
-⭐ 146 · Python · 推送 2026-11-02 · [GitHub](https://github.com/lancedb/yoloexplorer) · 组织维护
+⭐ 146 · Python · 推送 2026-12-07 · [GitHub](https://github.com/lancedb/yoloexplorer) · 组织维护
 
 **用 SQL 与向量语义搜索迭代 YOLO/CV 数据集的探索工具**
 

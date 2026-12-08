@@ -1,6 +1,6 @@
 # Dodaios/Dodaios
 
-⭐ 483 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Dodaios/Dodaios) · [官网](https://dodaios.ai) · 个人维护 · 中文 README
+⭐ 485 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Dodaios/Dodaios) · [官网](https://dodaios.ai) · 个人维护 · 中文 README
 
 **本地开源桌面助手：统一调度多个编码 agent 与模型**
 

@@ -1,6 +1,6 @@
 # steph-dove/klaussy-desktop
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/steph-dove/klaussy-desktop) · [官网](https://klaussy.com) · 组织维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/steph-dove/klaussy-desktop) · [官网](https://klaussy.com) · 组织维护
 
 **多智能体编码 IDE：并行运行编码 agent 并在提交前审查**
 

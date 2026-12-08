@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY-Embodied
 
-⭐ 881 · Python · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Embodied) · 组织维护 · 中文 README
+⭐ 882 · Python · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Embodied) · 组织维护 · 中文 README
 
 **面向物理世界具身智能体的视觉-语言基础模型及推理代码**
 

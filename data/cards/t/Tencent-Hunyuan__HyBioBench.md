@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HyBioBench
 
-⭐ 37 · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · 组织维护 · 中文 README
+⭐ 38 · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · 组织维护 · 中文 README
 
 **腾讯出品的生命科学 AI Agent 基准，19 个真实科研任务评测**
 

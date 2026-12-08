@@ -1,6 +1,6 @@
 # speak2jerome/llmdyno
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/speak2jerome/llmdyno) · [官网](https://zynxtech.in/projects/llmdyno/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/speak2jerome/llmdyno) · [官网](https://zynxtech.in/projects/llmdyno/) · 个人维护
 
 **为开发者提供本地与云端 LLM 编码代理基准测试工具**
 

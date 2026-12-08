@@ -1,6 +1,6 @@
 # CliMA/Oceananigans.jl
 
-⭐ 1,459 · Julia · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
+⭐ 1,459 · Julia · MIT · 推送 2026-12-08 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
 
 **海洋流体动力学 Julia 模拟库：在 CPU/GPU 上求解 Boussinesq 方程**
 

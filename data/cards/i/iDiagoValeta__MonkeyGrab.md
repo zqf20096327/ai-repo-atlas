@@ -1,6 +1,6 @@
 # iDiagoValeta/MonkeyGrab
 
-⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
 
 **本地多语言 PDF 问答 RAG 系统，数据不出本机**
 

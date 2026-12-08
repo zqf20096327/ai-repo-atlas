@@ -1,6 +1,6 @@
 # f4roukb/open-data-sci
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
 
 **自主完成数据科学与机器学习全流程的 AI agent，本地/云均可运行**
 

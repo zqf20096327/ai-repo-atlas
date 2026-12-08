@@ -1,6 +1,6 @@
 # ItsSNOWMOBILE/aftertake
 
-⭐ 23 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ItsSNOWMOBILE/aftertake) · [官网](https://itssnowmobile.github.io/aftertake/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ItsSNOWMOBILE/aftertake) · [官网](https://itssnowmobile.github.io/aftertake/) · 个人维护
 
 **在本地 GPU 上生成、重铸与剪辑视频的开源 AI 视频工作室**
 

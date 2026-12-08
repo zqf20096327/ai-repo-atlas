@@ -1,6 +1,6 @@
 # microsoft/mcp-dotnet-samples
 
-⭐ 204 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/mcp-dotnet-samples) · [官网](https://aka.ms/mcp/dotnet/samples) · 组织维护
+⭐ 205 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/mcp-dotnet-samples) · [官网](https://aka.ms/mcp/dotnet/samples) · 组织维护
 
 **微软官方的 .NET MCP 服务器/客户端示例集**
 

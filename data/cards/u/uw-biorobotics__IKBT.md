@@ -1,6 +1,6 @@
 # uw-biorobotics/IKBT
 
-⭐ 222 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/uw-biorobotics/IKBT) · [官网](https://www.jair.org/index.php/jair/article/view/11592) · 组织维护
+⭐ 222 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/uw-biorobotics/IKBT) · [官网](https://www.jair.org/index.php/jair/article/view/11592) · 组织维护
 
 **为机械臂研究者生成逆运动学符号/混合闭式解的 Python 包**
 

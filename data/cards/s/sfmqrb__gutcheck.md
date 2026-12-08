@@ -1,6 +1,6 @@
 # sfmqrb/gutcheck
 
-⭐ 15 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/sfmqrb/gutcheck) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/sfmqrb/gutcheck) · 个人维护
 
 **本地 CPU 语义 grep：用自然语言问题筛选日志、diff 与 JSON 行**
 

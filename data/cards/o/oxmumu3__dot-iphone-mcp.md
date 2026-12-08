@@ -1,6 +1,6 @@
 # oxmumu3/dot-iphone-mcp
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oxmumu3/dot-iphone-mcp) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-iphone-mcp) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oxmumu3/dot-iphone-mcp) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-iphone-mcp) · 个人维护 · 中文 README
 
 **零依赖 MCP 服务器：让桌面 AI Agent 直连 iPhone 并支持灵动岛审批**
 

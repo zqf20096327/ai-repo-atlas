@@ -1,6 +1,6 @@
 # MysterionRise/adaptive-knowledge-graph
 
-⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MysterionRise/adaptive-knowledge-graph) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MysterionRise/adaptive-knowledge-graph) · 个人维护
 
 **本地优先的知识图谱 AI 导师：面向开放教材的带引用问答与自适应测验**
 

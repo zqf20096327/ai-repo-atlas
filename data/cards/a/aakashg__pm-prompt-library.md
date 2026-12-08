@@ -1,6 +1,6 @@
 # aakashg/pm-prompt-library
 
-⭐ 18 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aakashg/pm-prompt-library) · [官网](https://www.news.aakashg.com/p/pm-prompt-library) · 个人维护
+⭐ 19 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aakashg/pm-prompt-library) · [官网](https://www.news.aakashg.com/p/pm-prompt-library) · 个人维护
 
 **产品经理 AI 提示词集合：25 条免费样本，全库 82 条**
 

@@ -1,6 +1,6 @@
 # RoboticWorx/PolyCast5
 
-⭐ 24 · C · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 组织维护
+⭐ 24 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 组织维护
 
 **ESP32 开源多协议无线遥控器固件，AI 语音键盘与红外/LoRa 控制一体**
 

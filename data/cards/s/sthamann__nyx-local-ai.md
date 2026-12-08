@@ -1,6 +1,6 @@
 # sthamann/nyx-local-ai
 
-⭐ 109 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sthamann/nyx-local-ai) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sthamann/nyx-local-ai) · 个人维护
 
 **面向 VS Code/Cursor 的本地优先 AI 编码 Agent 侧边栏面板**
 

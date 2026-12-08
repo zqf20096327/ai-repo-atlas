@@ -1,6 +1,6 @@
 # imkofty/Hermuse
 
-⭐ 180 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/imkofty/Hermuse) · 个人维护 · 中文 README
+⭐ 179 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/imkofty/Hermuse) · 个人维护 · 中文 README
 
 **自托管个人 AI agent 部署脚本栈：一键装 Hermes+9Router+Telegram 网关**
 

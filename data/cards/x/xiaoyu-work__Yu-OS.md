@@ -1,6 +1,6 @@
 # xiaoyu-work/Yu-OS
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xiaoyu-work/Yu-OS) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xiaoyu-work/Yu-OS) · 个人维护
 
 **面向开发者的 agent 原生操作系统：AI 作为系统层运行**
 

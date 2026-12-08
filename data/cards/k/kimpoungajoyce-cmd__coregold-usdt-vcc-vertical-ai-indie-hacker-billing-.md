@@ -1,6 +1,6 @@
 # kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-
 
-⭐ 116 · 推送 2026-11-23 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 121 · 推送 2026-11-23 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海独立开发者的虚拟卡开卡与账单管理教程**
 

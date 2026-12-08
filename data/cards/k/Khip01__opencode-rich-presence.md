@@ -1,6 +1,6 @@
 # Khip01/opencode-rich-presence
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Khip01/opencode-rich-presence) · [官网](https://khip01.github.io/opencode-rich-presence/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Khip01/opencode-rich-presence) · [官网](https://khip01.github.io/opencode-rich-presence/) · 个人维护
 
 **给 OpenCode 用户的 Discord Rich Presence 插件**
 

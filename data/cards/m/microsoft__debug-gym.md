@@ -1,6 +1,6 @@
 # microsoft/debug-gym
 
-⭐ 309 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/debug-gym) · [官网](https://aka.ms/debug-gym/) · 组织维护
+⭐ 309 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/debug-gym) · [官网](https://aka.ms/debug-gym/) · 组织维护
 
 **面向 LLM agent 的文本式交互调试环境框架**
 

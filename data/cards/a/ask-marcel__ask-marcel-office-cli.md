@@ -1,6 +1,6 @@
 # ask-marcel/ask-marcel-office-cli
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ask-marcel/ask-marcel-office-cli) · [官网](https://www.npmjs.com/package/ask-marcel-office-cli) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ask-marcel/ask-marcel-office-cli) · [官网](https://www.npmjs.com/package/ask-marcel-office-cli) · 个人维护
 
 **为 AI agent 提供只读访问 Microsoft 365 数据的命令行与 MCP 服务器**
 

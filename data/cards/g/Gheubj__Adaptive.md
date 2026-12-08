@@ -1,6 +1,6 @@
 # Gheubj/Adaptive
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Gheubj/Adaptive) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Gheubj/Adaptive) · 个人维护
 
 **面向消费级硬件的本地 AI 推理基准与运行时管理工具箱**
 

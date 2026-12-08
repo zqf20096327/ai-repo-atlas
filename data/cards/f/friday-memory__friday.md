@@ -1,6 +1,6 @@
 # friday-memory/friday
 
-⭐ 68 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/friday-memory/friday) · [官网](https://pypi.org/project/friday-memory/) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/friday-memory/friday) · [官网](https://pypi.org/project/friday-memory/) · 组织维护
 
 **为 AI 编程 agent 提供跨会话持久记忆层的自托管服务**
 

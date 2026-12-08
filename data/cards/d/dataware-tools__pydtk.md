@@ -1,6 +1,6 @@
 # dataware-tools/pydtk
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/dataware-tools/pydtk) · [官网](https://dataware-tools.github.io/pydtk/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dataware-tools/pydtk) · [官网](https://dataware-tools.github.io/pydtk/) · 组织维护
 
 **Python 数据管理工具包：统一接口读取与处理多类数据**
 

@@ -1,6 +1,6 @@
 # Omakase-Robotics-Org/omakase-bench
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Omakase-Robotics-Org/omakase-bench) · 组织维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Omakase-Robotics-Org/omakase-bench) · 组织维护 · 中文 README
 
 **机器人大模型仿真基准测试框架：跑任务出评分报告**
 

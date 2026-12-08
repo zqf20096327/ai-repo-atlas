@@ -1,6 +1,6 @@
 # clearfeed/quix
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/clearfeed/quix) · [官网](https://quixagent.app) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/clearfeed/quix) · [官网](https://quixagent.app) · 组织维护
 
 **在 Slack 中用自然语言操作 Jira/GitHub/HubSpot 的 AI 代理**
 

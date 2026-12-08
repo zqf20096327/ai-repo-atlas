@@ -1,6 +1,6 @@
 # poweruserz/OpenTokenUsage
 
-⭐ 83 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/poweruserz/OpenTokenUsage) · [官网](https://opentokenusage.app) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/poweruserz/OpenTokenUsage) · [官网](https://opentokenusage.app) · 个人维护
 
 **Windows 11 托盘应用：集中查看 AI 编码工具的用量与限额**
 

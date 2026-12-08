@@ -1,6 +1,6 @@
 # rinshadkk/selfbrowse
 
-⭐ 8 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rinshadkk/selfbrowse) · [官网](https://selfbrowse.ai/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rinshadkk/selfbrowse) · [官网](https://selfbrowse.ai/) · 个人维护
 
 **给开发者的低 token 浏览器 agent：以编号清单代替 DOM/截图**
 

@@ -1,6 +1,6 @@
 # Haruhi764/OmniCAD-Skill
 
-⭐ 408 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Haruhi764/OmniCAD-Skill) · 个人维护 · 中文 README
+⭐ 433 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Haruhi764/OmniCAD-Skill) · 个人维护 · 中文 README
 
 **给 Codex 等 AI Agent 用的二维 CAD 自动绘图与验收技能包**
 

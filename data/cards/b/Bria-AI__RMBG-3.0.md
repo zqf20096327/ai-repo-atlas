@@ -1,6 +1,6 @@
 # Bria-AI/RMBG-3.0
 
-⭐ 360 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Bria-AI/RMBG-3.0) · [官网](https://bria.ai/) · 组织维护
+⭐ 361 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Bria-AI/RMBG-3.0) · [官网](https://bria.ai/) · 组织维护
 
 **给开发者提供图像背景移除模型（RMBG-3.0/2.0）的本地运行脚本**
 

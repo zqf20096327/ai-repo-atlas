@@ -1,6 +1,6 @@
 # OrbiqLabs/orbiq-engine
 
-⭐ 16 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
+⭐ 20 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
 
 **为 Fish Audio Drama-3 提供 6 GB 显卡实时 TTS 与语音克隆的 C++/CUDA 运行时**
 

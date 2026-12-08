@@ -1,6 +1,6 @@
 # dinhgia2106/VIMEK
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://dinhgia2106.github.io/VIMEK/) · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://dinhgia2106.github.io/VIMEK/) · 个人维护
 
 **Windows/macOS 越南语输入法，带离线 AI 声调建议**
 

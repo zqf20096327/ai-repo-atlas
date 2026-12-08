@@ -1,6 +1,6 @@
 # meshapplied/goethe
 
-⭐ 92 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 个人维护
+⭐ 93 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 个人维护
 
 **自托管推理网关：在自己机器上三步提供 OpenAI 兼容 API**
 

@@ -1,6 +1,6 @@
 # Chimera-Protocol/csl-core
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/Chimera-Protocol/csl-core) · [官网](https://runtime.chimera-protocol.com/) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/Chimera-Protocol/csl-core) · [官网](https://runtime.chimera-protocol.com/) · 组织维护
 
 **发现并治理主机上 AI agent 的策略执行框架：Z3+TLA+ 证明、模型外强制**
 

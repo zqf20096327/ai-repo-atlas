@@ -1,6 +1,6 @@
 # meta-pytorch/torchx
 
-⭐ 431 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/meta-pytorch/torchx) · [官网](https://pytorch.org/torchx) · 组织维护
+⭐ 431 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/meta-pytorch/torchx) · [官网](https://pytorch.org/torchx) · 组织维护
 
 **面向 PyTorch 应用的通用作业启动器，覆盖训练到生产管线**
 

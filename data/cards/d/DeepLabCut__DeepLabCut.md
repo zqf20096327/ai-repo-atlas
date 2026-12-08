@@ -1,6 +1,6 @@
 # DeepLabCut/DeepLabCut
 
-⭐ 5,863 · Python · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/DeepLabCut/DeepLabCut) · [官网](http://deeplabcut.org) · 组织维护
+⭐ 5,863 · Python · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/DeepLabCut/DeepLabCut) · [官网](http://deeplabcut.org) · 组织维护
 
 **面向动物行为学研究的无标记姿态估计工具箱**
 

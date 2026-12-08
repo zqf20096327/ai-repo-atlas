@@ -1,6 +1,6 @@
 # stone16/Invoice-Manager
 
-⭐ 59 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stone16/Invoice-Manager) · 个人维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stone16/Invoice-Manager) · 个人维护 · 中文 README
 
 **自部署发票管理与报销工作台：OCR+AI 双引擎识别与查重**
 

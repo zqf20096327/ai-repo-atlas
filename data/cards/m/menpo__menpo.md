@@ -1,6 +1,6 @@
 # menpo/menpo
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/menpo/menpo) · [官网](http://www.menpo.org) · 组织维护
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/menpo/menpo) · [官网](http://www.menpo.org) · 组织维护
 
 **面向 ML/CV 研究者的标注图像与网格数据处理工具库**
 

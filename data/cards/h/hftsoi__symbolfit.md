@@ -1,6 +1,6 @@
 # hftsoi/symbolfit
 
-⭐ 76 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
 
 **自动符号回归参数拟合库：为数据寻找带不确定度的闭式函数**
 

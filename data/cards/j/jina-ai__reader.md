@@ -1,6 +1,6 @@
 # jina-ai/reader
 
-⭐ 12,311 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jina-ai/reader) · [官网](https://jina.ai/reader) · 组织维护
+⭐ 12,315 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jina-ai/reader) · [官网](https://jina.ai/reader) · 组织维护
 
 **把任意 URL/文件转为 LLM 友好输入，并提供网页搜索服务**
 

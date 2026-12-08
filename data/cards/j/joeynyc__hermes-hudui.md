@@ -1,6 +1,6 @@
 # joeynyc/hermes-hudui
 
-⭐ 1,871 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joeynyc/hermes-hudui) · 个人维护 · 中文 README
+⭐ 1,873 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joeynyc/hermes-hudui) · 个人维护 · 中文 README
 
 **为 Hermes 记忆型 AI Agent 提供浏览器端监控仪表盘**
 

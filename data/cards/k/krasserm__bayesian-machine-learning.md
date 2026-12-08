@@ -1,6 +1,6 @@
 # krasserm/bayesian-machine-learning
 
-⭐ 1,922 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/krasserm/bayesian-machine-learning) · 个人维护
+⭐ 1,921 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/krasserm/bayesian-machine-learning) · 个人维护
 
 **贝叶斯机器学习方法的教学笔记本合集**
 

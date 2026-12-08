@@ -1,6 +1,6 @@
 # SciSharp/NumSharp
 
-⭐ 1,486 · C# · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SciSharp/NumSharp) · [官网](https://scisharp.github.io/NumSharp/) · 组织维护
+⭐ 1,487 · C# · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SciSharp/NumSharp) · [官网](https://scisharp.github.io/NumSharp/) · 组织维护
 
 **给 .NET 开发者的 NumPy 风格多维数组计算库**
 

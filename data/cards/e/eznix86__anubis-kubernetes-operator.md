@@ -1,6 +1,6 @@
 # eznix86/anubis-kubernetes-operator
 
-⭐ 18 · Makefile · MIT · 推送 2026-11-13 · [GitHub](https://github.com/eznix86/anubis-kubernetes-operator) · 个人维护
+⭐ 18 · Makefile · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eznix86/anubis-kubernetes-operator) · 个人维护
 
 **在 Kubernetes 上管理 Anubis 防火墙代理的 Operator**
 

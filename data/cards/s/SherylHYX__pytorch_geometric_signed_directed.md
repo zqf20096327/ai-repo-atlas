@@ -1,6 +1,6 @@
 # SherylHYX/pytorch_geometric_signed_directed
 
-⭐ 149 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/SherylHYX/pytorch_geometric_signed_directed) · [官网](https://pytorch-geometric-signed-directed.readthedocs.io/en/latest/) · 组织维护
+⭐ 148 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/SherylHYX/pytorch_geometric_signed_directed) · [官网](https://pytorch-geometric-signed-directed.readthedocs.io/en/latest/) · 组织维护
 
 **PyTorch Geometric 的符号/有向图神经网络扩展库**
 

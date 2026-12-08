@@ -1,6 +1,6 @@
 # ENTERPILOT/GoModel
 
-⭐ 1,452 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
+⭐ 1,457 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
 **面向开发者的 Go 编写 AI 网关：统一 API 接入多家模型提供商**
 

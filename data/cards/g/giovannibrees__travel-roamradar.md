@@ -1,6 +1,6 @@
 # giovannibrees/travel-roamradar
 
-⭐ 32 · HTML · NOASSERTION · 推送 2026-07-24 · [GitHub](https://github.com/giovannibrees/travel-roamradar) · [官网](roamradar.app) · 个人维护
+⭐ 34 · HTML · NOASSERTION · 推送 2026-07-24 · [GitHub](https://github.com/giovannibrees/travel-roamradar) · [官网](roamradar.app) · 个人维护
 
 **自托管的个人旅行时间线应用，自动汇集航班酒店行程**
 

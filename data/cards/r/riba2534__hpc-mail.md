@@ -1,6 +1,6 @@
 # riba2534/hpc-mail
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/riba2534/hpc-mail) · [官网](https://hpc.email) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/riba2534/hpc-mail) · [官网](https://hpc.email) · 个人维护 · 中文 README
 
 **给需要多域名接码的个人/团队：跑在 Cloudflare 上的无服务器邮箱系统**
 

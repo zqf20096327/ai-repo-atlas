@@ -1,6 +1,6 @@
 # dashitongzhi/MingJian
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/dashitongzhi/MingJian) · 组织维护 · 中文 README
+⭐ 35 · Python · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/dashitongzhi/MingJian) · 组织维护 · 中文 README
 
 **多智能体决策支持平台：证据采集、辩论与情景仿真生成可审计建议**
 

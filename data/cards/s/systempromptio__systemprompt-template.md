@@ -1,6 +1,6 @@
 # systempromptio/systemprompt-template
 
-⭐ 30 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/systempromptio/systemprompt-template) · [官网](https://systemprompt.io) · 组织维护
+⭐ 29 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/systempromptio/systemprompt-template) · [官网](https://systemprompt.io) · 组织维护
 
 **自托管 AI 治理评估模板：网关认证、授权、限流与审计**
 

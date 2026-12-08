@@ -1,6 +1,6 @@
 # wanghuayu666/LycheePro
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
 
 **把多个网页版 AI 聚合到一个窗口并与本地 Agent 协同执行的桌面应用**
 

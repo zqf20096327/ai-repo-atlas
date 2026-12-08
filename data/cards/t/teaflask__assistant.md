@@ -1,6 +1,6 @@
 # teaflask/assistant
 
-⭐ 10 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/teaflask/assistant) · [官网](https://docs.teaflask.com/assistant-ui) · 组织维护
+⭐ 11 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/teaflask/assistant) · [官网](https://docs.teaflask.com/assistant-ui) · 组织维护
 
 **可嵌入 SaaS 产品的 AI 助手前端组件，由平台托管**
 

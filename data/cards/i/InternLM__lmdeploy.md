@@ -1,6 +1,6 @@
 # InternLM/lmdeploy
 
-⭐ 8,168 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/InternLM/lmdeploy) · [官网](https://lmdeploy.readthedocs.io/en/latest) · 组织维护
+⭐ 8,170 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/InternLM/lmdeploy) · [官网](https://lmdeploy.readthedocs.io/en/latest) · 组织维护
 
 **面向开发者的 LLM 压缩、部署与服务工具包**
 

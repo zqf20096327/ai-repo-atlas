@@ -1,6 +1,6 @@
 # SylphxAI/anymd
 
-⭐ 1,088 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SylphxAI/anymd) · [官网](https://anymd.sylphx.com) · 组织维护
+⭐ 1,090 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SylphxAI/anymd) · [官网](https://anymd.sylphx.com) · 组织维护
 
 **给 AI agent 的文档转 Markdown 工具：本地运行的 Rust MCP 服务器和 CLI**
 

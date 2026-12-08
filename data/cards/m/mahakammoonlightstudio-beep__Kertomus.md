@@ -1,6 +1,6 @@
 # mahakammoonlightstudio-beep/Kertomus
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mahakammoonlightstudio-beep/Kertomus) · [官网](https://mahakammoonlightstudio-beep.github.io/Kertomus/) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mahakammoonlightstudio-beep/Kertomus) · [官网](https://mahakammoonlightstudio-beep.github.io/Kertomus/) · 组织维护
 
 **本地优先的 AI 聊天与小说写作桌面工作室**
 

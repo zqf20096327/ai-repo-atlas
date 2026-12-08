@@ -1,6 +1,6 @@
 # juinwei7/Shiyin
 
-⭐ 216 · C# · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
+⭐ 217 · C# · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
 
 **给 Mac 用户：本地录音转写、识别发言人并生成带时间戳会议纪要**
 

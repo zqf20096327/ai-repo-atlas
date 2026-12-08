@@ -1,6 +1,6 @@
 # eulogik/fugusashi
 
-⭐ 22 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/eulogik/fugusashi) · [官网](https://eulogik.github.io/fugusashi/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eulogik/fugusashi) · [官网](https://eulogik.github.io/fugusashi/) · 个人维护
 
 **自托管的 LLM 路由与多智能体编排引擎，可解释路由决策**
 

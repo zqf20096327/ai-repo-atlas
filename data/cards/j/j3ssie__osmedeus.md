@@ -1,6 +1,6 @@
 # j3ssie/osmedeus
 
-⭐ 6,682 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/j3ssie/osmedeus) · [官网](https://www.osmedeus.org/) · 个人维护 · 中文 README
+⭐ 6,684 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/j3ssie/osmedeus) · [官网](https://www.osmedeus.org/) · 个人维护 · 中文 README
 
 **面向安全工作者的声明式工作流编排引擎**
 

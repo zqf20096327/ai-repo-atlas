@@ -1,6 +1,6 @@
 # kaijiabo/open-sunsama
 
-⭐ 207 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/kaijiabo/open-sunsama) · [官网](https://opensunsama.com) · 个人维护
+⭐ 211 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/kaijiabo/open-sunsama) · [官网](https://opensunsama.com) · 个人维护
 
 **AI 可操控的开源日计划工具：看板、时间块、专注模式**
 

@@ -1,6 +1,6 @@
 # Deepity-HQ/Deepity
 
-⭐ 25 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 个人维护
+⭐ 25 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 个人维护
 
 **C++/CUDA 实现的预测编码网络训练引擎库**
 

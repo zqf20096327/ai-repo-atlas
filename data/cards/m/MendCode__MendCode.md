@@ -1,6 +1,6 @@
 # MendCode/MendCode
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
 
 **终端编码 agent：守护进程托管会话，多引擎统一界面**
 

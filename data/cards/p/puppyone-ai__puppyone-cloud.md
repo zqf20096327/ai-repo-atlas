@@ -1,6 +1,6 @@
 # puppyone-ai/puppyone-cloud
 
-⭐ 1,302 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/puppyone-ai/puppyone-cloud) · [官网](https://www.puppyone.ai) · 组织维护
+⭐ 1,302 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/puppyone-ai/puppyone-cloud) · [官网](https://www.puppyone.ai) · 组织维护
 
 **托管 agent 项目为 Git 仓库的团队云基础设施**
 

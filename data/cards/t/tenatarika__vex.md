@@ -1,6 +1,6 @@
 # tenatarika/vex
 
-⭐ 12 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/tenatarika/vex) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/tenatarika/vex) · 个人维护
 
 **面向 AI agent 的混合代码检索工具（结构+语义）**
 

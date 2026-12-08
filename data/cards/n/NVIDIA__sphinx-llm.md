@@ -1,6 +1,6 @@
 # NVIDIA/sphinx-llm
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA/sphinx-llm) · [官网](https://sphinx-llm.readthedocs.io) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/sphinx-llm) · [官网](https://sphinx-llm.readthedocs.io) · 组织维护
 
 **为 Sphinx 文档生成 LLM 可消费输出与构建期内容的扩展**
 

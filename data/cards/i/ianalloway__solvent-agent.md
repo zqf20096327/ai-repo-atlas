@@ -1,6 +1,6 @@
 # ianalloway/solvent-agent
 
-⭐ 115 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
 **离线优先的 Python AI agent，模拟自融资研究业务的报价与支出管控**
 

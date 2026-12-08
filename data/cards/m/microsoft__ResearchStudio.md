@@ -1,6 +1,6 @@
 # microsoft/ResearchStudio
 
-⭐ 3,937 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/ResearchStudio) · [官网](https://aka.ms/ResearchStudio) · 组织维护
+⭐ 3,951 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/ResearchStudio) · [官网](https://aka.ms/ResearchStudio) · 组织维护
 
 **覆盖科研全流程的 AI 技能集：从研究问题到论文发表**
 

@@ -1,6 +1,6 @@
 # Choeng-Rayu/rayu-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Choeng-Rayu/rayu-cli) · [官网](https://rayucode.com) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Choeng-Rayu/rayu-cli) · [官网](https://rayucode.com) · 个人维护
 
 **面向开发者的终端 AI 编码 Agent CLI，多 Provider 与本地模型**
 

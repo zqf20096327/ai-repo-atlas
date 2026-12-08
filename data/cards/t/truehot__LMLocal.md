@@ -1,6 +1,6 @@
 # truehot/LMLocal
 
-⭐ 36 · C# · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/truehot/LMLocal) · 个人维护
+⭐ 37 · C# · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/truehot/LMLocal) · 个人维护
 
 **面向 Visual Studio 2022/2026 的 AI 编码助手扩展**
 

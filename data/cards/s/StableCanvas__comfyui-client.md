@@ -1,6 +1,6 @@
 # StableCanvas/comfyui-client
 
-⭐ 153 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/StableCanvas/comfyui-client) · [官网](https://stablecanvas.github.io/comfyui-client/) · 个人维护
+⭐ 152 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/StableCanvas/comfyui-client) · [官网](https://stablecanvas.github.io/comfyui-client/) · 个人维护
 
 **ComfyUI 的 JS API 客户端，覆盖全部 REST/WebSocket 接口**
 

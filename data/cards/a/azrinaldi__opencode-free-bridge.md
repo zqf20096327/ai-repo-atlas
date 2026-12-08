@@ -1,6 +1,6 @@
 # azrinaldi/opencode-free-bridge
 
-⭐ 130 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/azrinaldi/opencode-free-bridge) · 个人维护
+⭐ 131 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/azrinaldi/opencode-free-bridge) · 个人维护
 
 **本地 OpenAI 兼容桥：让任意客户端调用 OpenCode 免费层模型**
 

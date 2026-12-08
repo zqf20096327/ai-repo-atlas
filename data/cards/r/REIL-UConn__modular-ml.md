@@ -1,6 +1,6 @@
 # REIL-UConn/modular-ml
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/REIL-UConn/modular-ml) · [官网](https://modular-ml.readthedocs.io) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/REIL-UConn/modular-ml) · [官网](https://modular-ml.readthedocs.io) · 组织维护
 
 **面向科研的模块化可复现 ML 实验框架**
 

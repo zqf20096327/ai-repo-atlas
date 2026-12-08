@@ -1,6 +1,6 @@
 # Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025
 
-⭐ 51 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025) · [官网](https://www.finalproject.in) · 个人维护
+⭐ 50 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025) · [官网](https://www.finalproject.in) · 个人维护
 
 **面向学生的 30 个 AI 毕业设计项目选题清单（附视频教程）**
 

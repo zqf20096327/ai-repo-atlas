@@ -1,6 +1,6 @@
 # arxhr007/lxask
 
-⭐ 274 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
+⭐ 277 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
 **本地离线 Linux 命令助手：1.5B 模型生成并校验命令**
 

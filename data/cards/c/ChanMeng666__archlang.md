@@ -1,6 +1,6 @@
 # ChanMeng666/archlang
 
-⭐ 312 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
+⭐ 323 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
 **把户型图当代码写的 DSL，AI 生成源码并编译出图纸**
 

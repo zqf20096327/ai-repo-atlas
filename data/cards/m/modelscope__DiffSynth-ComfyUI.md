@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-ComfyUI
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
 
 **将 DiffSynth-Studio 生成能力接入 ComfyUI 的自定义节点插件**
 

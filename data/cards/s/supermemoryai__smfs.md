@@ -1,6 +1,6 @@
 # supermemoryai/smfs
 
-⭐ 495 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/supermemoryai/smfs) · [官网](https://smfs.ai) · 组织维护
+⭐ 495 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/supermemoryai/smfs) · [官网](https://smfs.ai) · 组织维护
 
 **把 Supermemory 记忆暴露为本地文件系统供 AI 代理读写检索**
 

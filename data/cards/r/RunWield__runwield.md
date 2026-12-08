@@ -1,6 +1,6 @@
 # RunWield/runwield
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
 
 **给 AI 编码代理加计划审批与验证门的工作流工具**
 

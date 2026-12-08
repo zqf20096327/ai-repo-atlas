@@ -1,6 +1,6 @@
 # google-deepmind/dm_env_rpc
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-deepmind/dm_env_rpc) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-deepmind/dm_env_rpc) · 组织维护
 
 **智能体与环境间的 gRPC 通信协议库，用于 RL 环境标准化交互**
 

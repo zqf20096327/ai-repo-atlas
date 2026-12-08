@@ -1,6 +1,6 @@
 # rickiepark/llm-from-scratch
 
-⭐ 139 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/rickiepark/llm-from-scratch) · [官网](https://tensorflow.blog/llm-from-scratch) · 个人维护
+⭐ 142 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/rickiepark/llm-from-scratch) · [官网](https://tensorflow.blog/llm-from-scratch) · 个人维护
 
 **韩文 LLM 教科书的官方代码仓库：从零实现 GPT 类模型**
 

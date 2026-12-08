@@ -1,6 +1,6 @@
 # mamawai/wtfibought
 
-⭐ 151 · Java · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
+⭐ 151 · Java · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
 
 **LLM 交易代理竞技场：自有模型+虚拟资金公开实盘模拟**
 

@@ -1,6 +1,6 @@
 # Ghost-9/pi-tern
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ghost-9/pi-tern) · [官网](https://www.npmjs.com/package/pi-tern) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ghost-9/pi-tern) · [官网](https://www.npmjs.com/package/pi-tern) · 个人维护
 
 **为 pi 编码 agent 提供 Tern 终端集成的扩展**
 

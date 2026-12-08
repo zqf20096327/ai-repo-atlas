@@ -1,6 +1,6 @@
 # elie222/inbox-zero
 
-⭐ 13,239 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/elie222/inbox-zero) · [官网](https://getinboxzero.com) · 个人维护
+⭐ 13,250 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/elie222/inbox-zero) · [官网](https://getinboxzero.com) · 个人维护
 
 **开源 AI 邮件助手：助你更快清空收件箱**
 

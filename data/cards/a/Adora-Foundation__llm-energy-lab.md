@@ -1,6 +1,6 @@
 # Adora-Foundation/llm-energy-lab
 
-⭐ 13 · Python · 推送 2025-12-11 · [GitHub](https://github.com/Adora-Foundation/llm-energy-lab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **测量与比较 LLM 推理能耗、排放与行为的 Web 基准平台**
 

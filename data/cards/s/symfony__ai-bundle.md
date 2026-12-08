@@ -1,6 +1,6 @@
 # symfony/ai-bundle
 
-⭐ 34 · PHP · MIT · 推送 2026-12-03 · [GitHub](https://github.com/symfony/ai-bundle) · [官网](https://symfony.com/packages/ai-bundle) · 组织维护
+⭐ 34 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/symfony/ai-bundle) · [官网](https://symfony.com/packages/ai-bundle) · 组织维护
 
 **Symfony AI 组件的集成 Bundle，接入 Symfony 生态**
 

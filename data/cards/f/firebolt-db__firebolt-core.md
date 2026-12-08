@@ -1,6 +1,6 @@
 # firebolt-db/firebolt-core
 
-⭐ 260 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/firebolt-db/firebolt-core) · [官网](https://firebolt.io/core) · 组织维护
+⭐ 260 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/firebolt-db/firebolt-core) · [官网](https://firebolt.io/core) · 组织维护
 
 **给数据分析团队的自托管分布式查询引擎**
 

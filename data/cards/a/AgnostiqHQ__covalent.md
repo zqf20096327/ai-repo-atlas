@@ -1,6 +1,6 @@
 # AgnostiqHQ/covalent
 
-⭐ 870 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/AgnostiqHQ/covalent) · [官网](https://www.covalent.xyz) · 组织维护
+⭐ 870 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AgnostiqHQ/covalent) · [官网](https://www.covalent.xyz) · 组织维护
 
 **面向 AI/ML 工程师的 Python 工作流编排库：一行改动在任何云/本地集群跑计算任务**
 

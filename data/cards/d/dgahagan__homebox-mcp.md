@@ -1,6 +1,6 @@
 # dgahagan/homebox-mcp
 
-⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dgahagan/homebox-mcp) · [官网](https://pypi.org/project/homebox-mcp/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dgahagan/homebox-mcp) · [官网](https://pypi.org/project/homebox-mcp/) · 个人维护
 
 **让 Claude 等 MCP 客户端用自然语言管理 Homebox 家庭库存的服务器**
 

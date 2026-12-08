@@ -1,6 +1,6 @@
 # daniel-st3/ai-cfo-agent
 
-⭐ 12 · TypeScript · 推送 2026-03-08 · [GitHub](https://github.com/daniel-st3/ai-cfo-agent) · [官网](https://github.com/daniel-st3/ai-cfo-agent) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-03-08 · [GitHub](https://github.com/daniel-st3/ai-cfo-agent) · [官网](https://github.com/daniel-st3/ai-cfo-agent) · 个人维护
 
 **面向初创团队的 AI CFO：上传 CSV 生成财务看板与决策建议**
 

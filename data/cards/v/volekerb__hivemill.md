@@ -1,6 +1,6 @@
 # volekerb/hivemill
 
-⭐ 47 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/volekerb/hivemill) · [官网](https://hivemill.dev) · 个人维护
+⭐ 50 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/volekerb/hivemill) · [官网](https://hivemill.dev) · 个人维护
 
 **自托管 Claude Code agent 运行器：以证明与裁判把关 PR 合并**
 

@@ -1,6 +1,6 @@
 # pic-standard/pic-standard
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
 
 **给 AI agent 的高危工具调用加证据验证门的开源标准**
 

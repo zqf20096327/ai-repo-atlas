@@ -1,6 +1,6 @@
 # marcusrbrown/systematic
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
 
 **为 OpenCode/Pi/Claude Code 提供工程化 AI 工作流的技能与 agent 插件**
 

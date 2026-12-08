@@ -1,6 +1,6 @@
 # google-deepmind/torax
 
-⭐ 762 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/google-deepmind/torax) · [官网](https://torax.readthedocs.io) · 组织维护
+⭐ 763 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/torax) · [官网](https://torax.readthedocs.io) · 组织维护
 
 **面向聚变科研的可微分托卡马克一维输运模拟器**
 

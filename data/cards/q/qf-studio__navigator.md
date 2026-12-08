@@ -1,6 +1,6 @@
 # qf-studio/navigator
 
-⭐ 358 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/qf-studio/navigator) · [官网](https://quantflow.studio) · 组织维护
+⭐ 359 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/qf-studio/navigator) · [官网](https://quantflow.studio) · 组织维护
 
 **为 Claude Code 开发者延长会话长度的上下文工程插件**
 

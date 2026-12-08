@@ -1,6 +1,6 @@
 # 7sen1ot/ClawGod_Y
 
-⭐ 162 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
+⭐ 163 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
 
 **给开发者的 Claude Code 运行时补丁，面向授权渗透测试**
 

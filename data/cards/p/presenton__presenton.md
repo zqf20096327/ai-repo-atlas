@@ -1,6 +1,6 @@
 # presenton/presenton
 
-⭐ 12,184 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
+⭐ 12,202 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
 
 **开源 AI 演示文稿生成器与 API：从提示生成可编辑 PPTX**
 

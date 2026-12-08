@@ -1,6 +1,6 @@
 # Scottcjn/vintage-voice
 
-⭐ 39 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/vintage-voice) · [官网](https://elyanlabs.ai) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/vintage-voice) · [官网](https://elyanlabs.ai) · 个人维护
 
 **复刻历史语音风格的开源 TTS 微调模型（跨大西洋腔等）**
 

@@ -1,6 +1,6 @@
 # intel/intel-accel-for-llm
 
-⭐ 20 · C · 推送 2026-11-30 · [GitHub](https://github.com/intel/intel-accel-for-llm) · 组织维护
+⭐ 20 · C · 推送 2026-12-07 · [GitHub](https://github.com/intel/intel-accel-for-llm) · 组织维护
 
 **利用 Intel 硬件加速器提升 LLM 推理性能的 IAXL 库**
 

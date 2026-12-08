@@ -1,6 +1,6 @@
 # justyns/silverbullet-ai
 
-⭐ 111 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/justyns/silverbullet-ai) · [官网](https://ai.silverbullet.md/) · 个人维护
+⭐ 111 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/justyns/silverbullet-ai) · [官网](https://ai.silverbullet.md/) · 个人维护
 
 **为 SilverBullet 笔记工具集成 LLM 的插件**
 

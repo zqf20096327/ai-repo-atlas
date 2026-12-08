@@ -1,6 +1,6 @@
 # agent-ix/quoin
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
 
 **面向编码 agent 的规格驱动开发技能包：先写合规规格再开发**
 

@@ -1,6 +1,6 @@
 # jcommaret/kodia
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jcommaret/kodia) · 个人维护
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jcommaret/kodia) · 个人维护
 
 **基于 VS Code 的开源 AI 代码编辑器，可接入云端或本地模型**
 

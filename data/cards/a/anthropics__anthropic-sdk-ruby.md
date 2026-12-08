@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-ruby
 
-⭐ 382 · Ruby · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
+⭐ 382 · Ruby · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
 
 **在 Ruby 应用中访问 Claude API 的官方 SDK**
 

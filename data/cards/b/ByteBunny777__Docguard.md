@@ -1,6 +1,6 @@
 # ByteBunny777/Docguard
 
-⭐ 35 · Go · MIT · 推送 2026-07-08 · [GitHub](https://github.com/ByteBunny777/Docguard) · 个人维护
+⭐ 36 · Go · MIT · 推送 2026-07-08 · [GitHub](https://github.com/ByteBunny777/Docguard) · 个人维护
 
 **扫描文档中隐藏提示注入内容的 Go CLI，供 RAG 索引前把关**
 

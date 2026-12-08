@@ -1,6 +1,6 @@
 # microblink/blinkid-react-native
 
-⭐ 188 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-react-native) · 组织维护
+⭐ 189 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-react-native) · 组织维护
 
 **React Native 应用中的身份证件扫描插件**
 

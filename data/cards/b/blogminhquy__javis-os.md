@@ -1,6 +1,6 @@
 # blogminhquy/javis-os
 
-⭐ 1,020 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blogminhquy/javis-os) · [官网](https://javisos.com) · 个人维护 · 中文 README
+⭐ 1,035 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/blogminhquy/javis-os) · [官网](https://javisos.com) · 个人维护 · 中文 README
 
 **自托管的多模型 AI 劳动力编排平台，可换模型不丢记忆**
 

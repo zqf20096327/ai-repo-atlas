@@ -1,6 +1,6 @@
 # nanaism/yomiyasu
 
-⭐ 3,673 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nanaism/yomiyasu) · 组织维护
+⭐ 3,683 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nanaism/yomiyasu) · 组织维护
 
 **把 AI 生成的日语润色成自然日语的 Agent Skill**
 

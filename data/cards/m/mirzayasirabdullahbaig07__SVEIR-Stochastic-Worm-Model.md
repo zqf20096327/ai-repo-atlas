@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/SVEIR-Stochastic-Worm-Model
 
-⭐ 45 · Python · 推送 2025-12-11 · [GitHub](https://github.com/mirzayasirabdullahbaig07/SVEIR-Stochastic-Worm-Model) · [官网](https://sveir-stochastic-worm-model.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **随机 SVEIR 蠕虫传播模型：模拟无线网络中蠕虫扩散与灭绝条件**
 

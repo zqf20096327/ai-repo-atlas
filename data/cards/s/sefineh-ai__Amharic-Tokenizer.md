@@ -1,6 +1,6 @@
 # sefineh-ai/Amharic-Tokenizer
 
-⭐ 99 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/sefineh-ai/Amharic-Tokenizer) · [官网](https://pypi.org/project/amharic-tokenizer) · 个人维护
+⭐ 99 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sefineh-ai/Amharic-Tokenizer) · [官网](https://pypi.org/project/amharic-tokenizer) · 个人维护
 
 **阿姆哈拉语音节感知 BPE 分词器库，含训练与 CLI**
 

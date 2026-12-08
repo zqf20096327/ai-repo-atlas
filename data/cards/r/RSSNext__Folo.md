@@ -1,6 +1,6 @@
 # RSSNext/Folo
 
-⭐ 39,429 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/RSSNext/Folo) · [官网](https://app.folo.is) · 组织维护
+⭐ 39,445 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/RSSNext/Folo) · [官网](https://app.folo.is) · 组织维护
 
 **面向读者的 AI RSS 阅读器：聚合订阅并提供摘要与翻译**
 

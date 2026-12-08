@@ -1,6 +1,6 @@
 # OpenDataBox/awesome-agent-memory
 
-⭐ 66 · 推送 2026-12-02 · [GitHub](https://github.com/OpenDataBox/awesome-agent-memory) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
+⭐ 66 · 推送 2026-12-08 · [GitHub](https://github.com/OpenDataBox/awesome-agent-memory) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
 
 **按四条轴线分类整理的 Agent 记忆系统论文清单**
 

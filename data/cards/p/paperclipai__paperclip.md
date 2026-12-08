@@ -1,6 +1,6 @@
 # paperclipai/paperclip
 
-⭐ 119,962 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/paperclipai/paperclip) · [官网](https://paperclip.ing) · 组织维护
+⭐ 120,279 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/paperclipai/paperclip) · [官网](https://paperclip.ing) · 组织维护
 
 **给团队编排管理 AI agent 的开源控制台**
 

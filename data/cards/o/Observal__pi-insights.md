@@ -1,6 +1,6 @@
 # Observal/pi-insights
 
-⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/Observal/pi-insights) · [官网](https://www.npmjs.com/package/@observal/pi-insights) · 组织维护
+⭐ 62 · TypeScript · AGPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/Observal/pi-insights) · [官网](https://www.npmjs.com/package/@observal/pi-insights) · 组织维护
 
 **Pi 编码代理的个人使用分析扩展：扫描会话生成洞察报告**
 

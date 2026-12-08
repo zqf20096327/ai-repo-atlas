@@ -1,6 +1,6 @@
 # xckevin/magic-english-buddy
 
-⭐ 752 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/xckevin/magic-english-buddy) · [官网](https://xckevin.github.io/magic-english-buddy/) · 个人维护 · 中文 README
+⭐ 754 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/xckevin/magic-english-buddy) · [官网](https://xckevin.github.io/magic-english-buddy/) · 个人维护 · 中文 README
 
 **给儿童用的离线优先英语分级阅读学习 PWA**
 

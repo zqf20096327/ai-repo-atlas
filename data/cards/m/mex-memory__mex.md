@@ -1,10 +1,10 @@
 # mex-memory/mex
 
-⭐ 1,798 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护
+⭐ 1,801 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护
 
-**为工程师与 AI agent 在仓库内保存并校验团队记忆的 CLI**
+**面向工程团队：把评审修正沉淀为编码代理可用的规则**
 
-MEX 是一个全局安装的 npm CLI，将用户写下的笔记、规则和决策注入到每个新的 Claude Code 与 Codex 会话中：每条笔记附带对代码的检查，当代码使其失效时被扣留不再投喂，改为指向当前代码。笔记保存在本地，通过经人工评审的 git 分支在团队间共享；生成自己的规则文件而不改动 CLAUDE.md/AGENTS.md。限制：会话起始简报仅容纳约 1000 字符；beta 版无 Hub、MCP server 与 skills，仅支持 Claude Code 与 Codex。
+以 npm 全局 CLI 形式安装，运行于仓库内并通过 Git 分支共享的团队记忆工具。`mex learn` 读取 GitHub 拉取请求评审历史，提取评审者反复提出的修正并写成规则，逐条要求引用原文证据并匹配今日代码；`mex note` 保存团队笔记，每次对照代码校验，代码变更导致笔记失效时予以扣留。通过 hooks 向每个新的 Claude Code 与 Codex 会话注入仍成立的规则与笔记。需要 Node.js >=22.17、GitHub 仓库、`gh` 登录及 Claude Code 或 Codex。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ MEX 是一个全局安装的 npm CLI，将用户写下的笔记、规则和决�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 笔记随代码校验，失效笔记被扣留而非投喂给 agent
-- 通过 Claude Code/Codex 的 hooks 与规则文件注入每个新会话
-- 团队共享走 git 分支评审，无需托管服务、账号或 API key
-- mex recall/check 为无模型调用的只读操作
+- 从 PR 评审历史学习规则，逐条要求逐字证据并校验当前代码
+- 笔记带代码校验，代码变化使其失效时自动扣留并告知会话
+- 通过 Git 分支共享团队规则与笔记，PR 审阅后生效
+- mex check / recall 只读无模型调用
 
 ## 适用场景
 
-- 把团队踩坑结论写一次，让后续每次 agent 会话都能看到
-- 代码变更后自动拦截已过时的笔记，避免 agent 用错误信息
-- 通过 PR 评审方式在团队成员间共享 agent 上下文
+- 把评审者反复口头纠正的问题固化为代理规则
+- 新成员的 Claude Code/Codex 会话自动获得团队约定
+- 代码变更后防止过时笔记误导代理
+- 推送前用 mex check --diff 校验笔记仍成立
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Agents forget between sessions, and the notes you leave them go stale when the code moves. MEX delivers your notes t
-> L59: - **Tell it once.** `mex note` saves a fact, rule or decision in your words. It reaches every new Claude Code and C
-> L141: - **Telemetry is on by default.** MEX sends anonymous usage counts: never code, file paths, prompts or repo names.
+> L5: Your reviewers have already told your coding agent what to do, in pull-request comments it has never read. MEX Deep 
+> L22: > **MEX 0.9.0-beta.2.1** has two halves. **Deep Learn** (`mex learn`) turns the corrections in your team's past pul
+> L29: Needs Node.js 22.17 or later on Windows, macOS or Linux, plus Claude Code or Codex.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d99602f42621` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4048724cff67` · [字段定义](../../DATASET.md)*

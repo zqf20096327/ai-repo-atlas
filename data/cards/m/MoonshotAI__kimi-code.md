@@ -1,6 +1,6 @@
 # MoonshotAI/kimi-code
 
-⭐ 8,367 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoonshotAI/kimi-code) · [官网](https://www.kimi.com/code/docs/) · 组织维护 · 中文 README
+⭐ 8,384 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MoonshotAI/kimi-code) · [官网](https://www.kimi.com/code/docs/) · 组织维护 · 中文 README
 
 **终端内运行的 AI 编码 agent CLI，读写代码并执行任务**
 

@@ -1,6 +1,6 @@
 # mrviduus/textstack
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
 
 **技术书籍阅读器：查词释义、间隔复习、可自托管阅读**
 

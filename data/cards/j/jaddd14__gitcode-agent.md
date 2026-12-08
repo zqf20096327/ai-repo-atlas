@@ -1,6 +1,6 @@
 # jaddd14/gitcode-agent
 
-⭐ 11 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jaddd14/gitcode-agent) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jaddd14/gitcode-agent) · 个人维护
 
 **本地优先的终端编码 agent：在仓库中读改代码并按权限执行**
 

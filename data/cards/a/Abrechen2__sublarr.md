@@ -1,6 +1,6 @@
 # Abrechen2/sublarr
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
 
 **面向动漫媒体库的自托管字幕管理器，支持本地 AI 翻译**
 

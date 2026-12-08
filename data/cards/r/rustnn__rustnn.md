@@ -1,6 +1,6 @@
 # rustnn/rustnn
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rustnn/rustnn) · [官网](https://rustnn.github.io/rustnn/) · 组织维护
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rustnn/rustnn) · [官网](https://rustnn.github.io/rustnn/) · 组织维护
 
 **W3C WebNN API 的 Rust 实现，供 Rust/C/C++ 开发者执行神经网络图**
 

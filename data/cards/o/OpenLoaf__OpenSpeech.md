@@ -1,6 +1,6 @@
 # OpenLoaf/OpenSpeech
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/OpenLoaf/OpenSpeech) · [官网](https://openspeech-website.hexems.com) · 组织维护 · 中文 README
+⭐ 15 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/OpenLoaf/OpenSpeech) · [官网](https://openspeech-website.hexems.com) · 组织维护 · 中文 README
 
 **跨平台 AI 语音输入桌面应用：按键说话即转文字入光标**
 

@@ -1,6 +1,6 @@
 # d3d0n/better-lavka-mcp
 
-⭐ 53 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/d3d0n/better-lavka-mcp) · [官网](https://pypi.org/project/better-lavka-mcp/) · 个人维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/d3d0n/better-lavka-mcp) · [官网](https://pypi.org/project/better-lavka-mcp/) · 个人维护
 
 **让 AI 助手代用户下单 Yandex Lavka（乌兹别克斯坦）生鲜的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # 1wps67/Reducio-rag
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1wps67/Reducio-rag) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/1wps67/Reducio-rag) · 个人维护 · 中文 README
 
 **本地可溯源知识库系统：给 Agent 提供带页码证据的检索**
 

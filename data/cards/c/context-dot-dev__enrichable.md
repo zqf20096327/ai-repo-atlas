@@ -1,6 +1,6 @@
 # context-dot-dev/enrichable
 
-⭐ 320 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/context-dot-dev/enrichable) · [官网](https://www.enrichable.io) · 组织维护
+⭐ 323 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/context-dot-dev/enrichable) · [官网](https://www.enrichable.io) · 组织维护
 
 **面向销售/增长团队的 AI 表格：按提示生成名单并联网逐行调研**
 

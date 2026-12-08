@@ -1,6 +1,6 @@
 # FloofLogic/Floofclaw
 
-⭐ 13 · C · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/FloofLogic/Floofclaw) · [官网](https://floofclaw.com/) · 组织维护
+⭐ 13 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/FloofLogic/Floofclaw) · [官网](https://floofclaw.com/) · 组织维护
 
 **C11 编写的持久化 AI agent 运行时，事件驱动、可重启恢复**
 

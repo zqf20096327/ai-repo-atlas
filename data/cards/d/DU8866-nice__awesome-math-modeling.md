@@ -1,6 +1,6 @@
 # DU8866-nice/awesome-math-modeling
 
-⭐ 16 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/DU8866-nice/awesome-math-modeling) · 个人维护 · 中文 README
+⭐ 16 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/DU8866-nice/awesome-math-modeling) · 个人维护 · 中文 README
 
 **数学建模竞赛的 AI 工具与资源策展清单（120 项）**
 

@@ -1,6 +1,6 @@
 # bingooyong/repo-wiki-agent
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/bingooyong/repo-wiki-agent) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bingooyong/repo-wiki-agent) · 个人维护 · 中文 README
 
 **为任意代码仓库生成结构化 Wiki 文档的本地优先 Python CLI**
 

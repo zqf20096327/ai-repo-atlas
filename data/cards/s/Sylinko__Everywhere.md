@@ -1,6 +1,6 @@
 # Sylinko/Everywhere
 
-⭐ 6,388 · C# · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Sylinko/Everywhere) · [官网](https://everywhere.sylinko.com) · 组织维护 · 中文 README
+⭐ 6,393 · C# · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Sylinko/Everywhere) · [官网](https://everywhere.sylinko.com) · 组织维护 · 中文 README
 
 **桌面屏幕感知 AI 助手，跨应用帮你完成任务**
 

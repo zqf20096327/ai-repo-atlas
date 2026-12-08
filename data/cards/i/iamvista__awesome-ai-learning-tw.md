@@ -1,6 +1,6 @@
 # iamvista/awesome-ai-learning-tw
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/iamvista/awesome-ai-learning-tw) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/iamvista/awesome-ai-learning-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
 
 **台湾 AI 学习资源清单：十站路线学 AI，面向大众**
 

@@ -1,6 +1,6 @@
 # versyxdigital/mkeditor
 
-⭐ 235 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/versyxdigital/mkeditor) · [官网](https://versyxdigital.github.io/mkeditor) · 组织维护
+⭐ 235 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/versyxdigital/mkeditor) · [官网](https://versyx.digital/mkeditor) · 组织维护
 
 **带 AI 助手的 Markdown 编辑器，支持多 AI 提供商接入**
 

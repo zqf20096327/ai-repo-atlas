@@ -1,6 +1,6 @@
 # jegly/Box
 
-⭐ 1,078 · Kotlin · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
+⭐ 1,078 · Kotlin · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
 
 **Android 全离线端侧 AI 应用套件（Google AI Edge Gallery 分叉）**
 

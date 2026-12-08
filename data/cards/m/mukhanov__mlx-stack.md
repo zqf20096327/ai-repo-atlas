@@ -1,6 +1,6 @@
 # mukhanov/mlx-stack
 
-⭐ 9 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mukhanov/mlx-stack) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mukhanov/mlx-stack) · 个人维护
 
 **macOS 菜单栏应用：把本地 MLX/llama.cpp 模型服务给编码 agent**
 

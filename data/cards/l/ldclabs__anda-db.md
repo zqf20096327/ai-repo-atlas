@@ -1,6 +1,6 @@
 # ldclabs/anda-db
 
-⭐ 34 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ldclabs/anda-db) · [官网](https://anda.ai) · 组织维护 · 中文 README
+⭐ 34 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ldclabs/anda-db) · [官网](https://anda.ai) · 组织维护 · 中文 README
 
 **面向 AI Agent 长期记忆的 Rust 嵌入式数据库**
 

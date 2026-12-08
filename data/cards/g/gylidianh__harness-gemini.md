@@ -1,6 +1,6 @@
 # gylidianh/harness-gemini
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gylidianh/harness-gemini) · [官网](https://github.com/gylidianh/harness-gemini/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 桌面 AI 工作台：集中聊天、编程、生图与浏览**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SurajSanap/College.ai-main
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SurajSanap/College.ai-main) · [官网](https://surajsanap.github.io/College.ai-main/) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SurajSanap/College.ai-main) · [官网](https://surajsanap.github.io/College.ai-main/) · 个人维护
 
 **面向学生与求职者的 AI 学习求职工具集（PDF 问答/简历/面试）**
 

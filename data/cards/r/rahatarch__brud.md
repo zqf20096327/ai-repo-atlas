@@ -1,6 +1,6 @@
 # rahatarch/brud
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
 **把现有应用功能安全接入 AI 客户端的 MCP 控制层**
 

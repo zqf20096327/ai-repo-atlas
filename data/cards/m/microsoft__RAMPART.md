@@ -1,6 +1,6 @@
 # microsoft/RAMPART
 
-⭐ 430 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/RAMPART) · [官网](https://microsoft.github.io/RAMPART/) · 组织维护
+⭐ 430 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/RAMPART) · [官网](https://microsoft.github.io/RAMPART/) · 组织维护
 
 **面向 AI agent 的安全红队测试框架（pytest 原生）**
 

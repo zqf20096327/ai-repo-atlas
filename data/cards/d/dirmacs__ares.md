@@ -1,6 +1,6 @@
 # dirmacs/ares
 
-⭐ 19 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/dirmacs/ares) · [官网](https://dirmacs.github.io/ares/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dirmacs/ares) · [官网](https://dirmacs.github.io/ares/) · 个人维护
 
 **Rust 编写的可组合 AI agent 运行时服务器与嵌入库**
 

@@ -1,6 +1,6 @@
 # GetSHIM/shim
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/GetSHIM/shim) · [官网](https://getshim.tech) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/GetSHIM/shim) · [官网](https://getshim.tech) · 组织维护
 
 **面向 OpenAI/Anthropic/Gemini 流量的信任边界网关**
 

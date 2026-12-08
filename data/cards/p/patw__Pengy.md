@@ -1,6 +1,6 @@
 # patw/Pengy
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/patw/Pengy) · [官网](https://pengy.catbee.ca) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/patw/Pengy) · [官网](https://pengy.catbee.ca) · 个人维护
 
 **本地优先的 LLM agent 客户端：桌面/CLI/Web 三界面带 16 个工具**
 

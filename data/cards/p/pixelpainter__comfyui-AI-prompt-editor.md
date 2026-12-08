@@ -1,6 +1,6 @@
 # pixelpainter/comfyui-AI-prompt-editor
 
-⭐ 30 · JavaScript · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/pixelpainter/comfyui-AI-prompt-editor) · [官网](https://registry.comfy.org/nodes/comfyui-ai-prompt-editor) · 个人维护
+⭐ 30 · JavaScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pixelpainter/comfyui-AI-prompt-editor) · [官网](https://registry.comfy.org/nodes/comfyui-ai-prompt-editor) · 个人维护
 
 **ComfyUI 提示词编辑节点：本地 Ollama 驱动的 AI 提示词写作室**
 

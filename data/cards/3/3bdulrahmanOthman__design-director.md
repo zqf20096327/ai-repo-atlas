@@ -1,6 +1,6 @@
 # 3bdulrahmanOthman/design-director
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
 
 **给 AI agent 提供结构化设计创意指导流程的 agent skill**
 

@@ -1,6 +1,6 @@
 # agentpit-io/hunter-community
 
-⭐ 626 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agentpit-io/hunter-community) · [官网](https://hunter-community.agentpit.io) · 组织维护 · 中文 README
+⭐ 626 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentpit-io/hunter-community) · [官网](https://hunter-community.agentpit.io) · 组织维护 · 中文 README
 
 **自部署多智能体投研终端，覆盖 A股/港股/美股分析**
 

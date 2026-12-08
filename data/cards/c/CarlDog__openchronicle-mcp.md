@@ -1,6 +1,6 @@
 # CarlDog/openchronicle-mcp
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/CarlDog/openchronicle-mcp) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/CarlDog/openchronicle-mcp) · 个人维护
 
 **面向 LLM agent 的持久记忆数据库，REST+MCP 双通道服务**
 

@@ -1,6 +1,6 @@
 # chenyufengedu-dev/ContentToMd
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/chenyufengedu-dev/ContentToMd) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chenyufengedu-dev/ContentToMd) · 个人维护 · 中文 README
 
 **把视频、音频、截图、PDF 整理成 Markdown 笔记存入 Obsidian 的 Windows 工具**
 

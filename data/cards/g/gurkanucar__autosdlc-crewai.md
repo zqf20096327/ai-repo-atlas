@@ -1,6 +1,6 @@
 # gurkanucar/autosdlc-crewai
 
-⭐ 5 · HTML · 推送 2026-11-05 · [GitHub](https://github.com/gurkanucar/autosdlc-crewai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CrewAI 多智能体流水线：从想法生成完整软件项目**
 

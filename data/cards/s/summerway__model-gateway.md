@@ -1,6 +1,6 @@
 # summerway/model-gateway
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/summerway/model-gateway) · [官网](https://model-gateway.maplesnow.cn) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/summerway/model-gateway) · [官网](https://model-gateway.maplesnow.cn) · 个人维护 · 中文 README
 
 **自托管 LLM 网关：多渠道统一接入、fallback 接力与用量看板**
 

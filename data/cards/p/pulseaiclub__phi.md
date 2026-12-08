@@ -1,6 +1,6 @@
 # pulseaiclub/phi
 
-⭐ 1,015 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://pulseaiclub.github.io/) · 组织维护 · 中文 README
+⭐ 1,016 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://pulseaiclub.github.io/) · 组织维护 · 中文 README
 
 **终端里的轻量 AI 编码 Agent：TUI/无头两种模式改代码**
 

@@ -1,6 +1,6 @@
 # tanaikech/adk-gas
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tanaikech/adk-gas) · [官网](https://medium.com/google-cloud/agent-development-kit-for-google-apps-script-2413e97e8d84) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tanaikech/adk-gas) · [官网](https://medium.com/google-cloud/agent-development-kit-for-google-apps-script-2413e97e8d84) · 个人维护
 
 **面向 Google Apps Script 的 Agent 开发工具包，用 Gemini 构建 AI agent**
 

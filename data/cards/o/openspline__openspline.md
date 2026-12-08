@@ -1,6 +1,6 @@
 # openspline/openspline
 
-⭐ 468 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/openspline/openspline) · [官网](https://www.openspline.dev/) · 组织维护
+⭐ 470 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/openspline/openspline) · [官网](https://www.openspline.dev/) · 组织维护
 
 **给语音 AI agent 加实时数字人视频的开发库**
 

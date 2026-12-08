@@ -1,6 +1,6 @@
 # sametkabay/agent-council
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sametkabay/agent-council) · [官网](https://sametkabay.github.io/agent-council/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sametkabay/agent-council) · [官网](https://sametkabay.github.io/agent-council/) · 个人维护
 
 **浏览器内 LLM 多智能体议会：并行回答、匿名互评、修订排序**
 

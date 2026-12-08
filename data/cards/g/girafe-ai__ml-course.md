@@ -1,6 +1,6 @@
 # girafe-ai/ml-course
 
-⭐ 3,610 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/girafe-ai/ml-course) · 组织维护
+⭐ 3,612 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/girafe-ai/ml-course) · 组织维护
 
 **开源机器学习课程（含深度学习）的讲义与作业材料库**
 

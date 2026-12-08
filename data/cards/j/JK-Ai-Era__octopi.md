@@ -1,6 +1,6 @@
 # JK-Ai-Era/octopi
 
-⭐ 135 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 个人维护 · 中文 README
+⭐ 135 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 个人维护 · 中文 README
 
 **面向开发者的 agent 运行时引擎：会话、记忆与治理一体**
 

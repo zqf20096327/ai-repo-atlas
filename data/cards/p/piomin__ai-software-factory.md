@@ -1,6 +1,6 @@
 # piomin/ai-software-factory
 
-⭐ 242 · Python · 推送 2026-12-06 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
+⭐ 276 · Python · 推送 2026-12-07 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
 
 **在 K8s/OpenShift 上把 GitHub issue 自动转成 PR 的自托管 AI 软件工厂**
 

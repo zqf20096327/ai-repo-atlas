@@ -1,6 +1,6 @@
 # zeusftk/FTK_Comfyui_Agent
 
-⭐ 187 · Python · 推送 2026-02-10 · [GitHub](https://github.com/zeusftk/FTK_Comfyui_Agent) · 个人维护 · 中文 README
+⭐ 188 · Python · 推送 2026-02-10 · [GitHub](https://github.com/zeusftk/FTK_Comfyui_Agent) · 个人维护 · 中文 README
 
 **对话调用 ComfyUI 的多媒体生成桌面工具：文/图生视频、换脸、配音**
 

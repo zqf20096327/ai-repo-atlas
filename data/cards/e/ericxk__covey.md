@@ -1,6 +1,6 @@
 # ericxk/covey
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ericxk/covey) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ericxk/covey) · 个人维护 · 中文 README
 
 **在飞书里调度编程 Agent 小队的自托管管家机器人**
 

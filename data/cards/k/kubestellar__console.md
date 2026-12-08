@@ -1,6 +1,6 @@
 # kubestellar/console
 
-⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
+⭐ 158 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
 
 **Kubernetes 多集群管理控制台，为开发者提供引导式安装任务与 AI 辅助**
 

@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow
 
-⭐ 24 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 35 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的 OpenAI Dots 与 AI Agent 工作流介绍文章**
 

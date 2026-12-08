@@ -1,6 +1,6 @@
 # LiuYuancheng/Deepseek_Local_LATA
 
-⭐ 12 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/LiuYuancheng/Deepseek_Local_LATA) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LiuYuancheng/Deepseek_Local_LATA) · 个人维护
 
 **DeepSeek 本地部署的学习文章、测试与应用合集**
 

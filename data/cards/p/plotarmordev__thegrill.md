@@ -1,6 +1,6 @@
 # plotarmordev/thegrill
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/plotarmordev/thegrill) · 组织维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/plotarmordev/thegrill) · 组织维护
 
 **测量你的改动是否让 LLM 服务器变快的基准测试 CLI**
 

@@ -1,6 +1,6 @@
 # aws-samples/sample-connector-for-bedrock
 
-⭐ 104 · TypeScript · MIT-0 · 推送 2026-12-06 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
+⭐ 104 · TypeScript · MIT-0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
 
 **面向 AWS 用户的 Bedrock API 转发与虚拟密钥管理工具**
 

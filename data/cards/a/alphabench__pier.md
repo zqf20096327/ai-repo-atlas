@@ -1,6 +1,6 @@
 # alphabench/pier
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/alphabench/pier) · [官网](https://www.piercode.com) · 组织维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/alphabench/pier) · [官网](https://www.piercode.com) · 组织维护
 
 **终端里的编码代理 CLI：用自然语言规划、改码、跑命令**
 

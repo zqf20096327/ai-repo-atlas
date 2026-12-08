@@ -1,6 +1,6 @@
 # chainstack/dev-portal
 
-⭐ 13 · MDX · 推送 2026-12-04 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
+⭐ 13 · MDX · 推送 2026-12-07 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
 
 **Chainstack 区块链开发者文档门户，含托管 MCP 服务**
 

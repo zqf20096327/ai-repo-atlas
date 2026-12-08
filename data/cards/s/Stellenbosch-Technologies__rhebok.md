@@ -1,6 +1,6 @@
 # Stellenbosch-Technologies/rhebok
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
 
 **为 AI 编码 agent 提供本地检索与记忆的 MCP server**
 

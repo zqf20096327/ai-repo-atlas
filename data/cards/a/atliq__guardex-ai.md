@@ -1,6 +1,6 @@
 # atliq/guardex-ai
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/atliq/guardex-ai) · [官网](https://pypi.org/project/guardex-ai/) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/atliq/guardex-ai) · [官网](https://pypi.org/project/guardex-ai/) · 组织维护
 
 **本地运行的 LLM 输入输出安全防护 Python SDK**
 

@@ -1,6 +1,6 @@
 # invergent-ai/surogate
 
-⭐ 898 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/invergent-ai/surogate) · [官网](https://surogate.ai) · 组织维护
+⭐ 899 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/invergent-ai/surogate) · [官网](https://surogate.ai) · 组织维护
 
 **面向 LLM 开发者的 C++/CUDA 训练与推理一体工具包**
 

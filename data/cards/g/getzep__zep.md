@@ -1,6 +1,6 @@
 # getzep/zep
 
-⭐ 5,039 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/getzep/zep) · [官网](https://help.getzep.com) · 组织维护
+⭐ 5,042 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/getzep/zep) · [官网](https://help.getzep.com) · 组织维护
 
 **Zep Cloud 的示例与框架集成仓库：帮助开发者接入 agent 上下文层**
 

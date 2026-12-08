@@ -1,6 +1,6 @@
 # testdino-hq/playwright-skill
 
-⭐ 431 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/testdino-hq/playwright-skill) · [官网](https://www.testdino.com) · 组织维护
+⭐ 432 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/testdino-hq/playwright-skill) · [官网](https://www.testdino.com) · 组织维护
 
 **给 AI 编码代理加载的 79 篇 Playwright 测试最佳实践指南**
 

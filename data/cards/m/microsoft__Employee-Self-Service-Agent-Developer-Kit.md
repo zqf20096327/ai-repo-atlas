@@ -1,6 +1,6 @@
 # microsoft/Employee-Self-Service-Agent-Developer-Kit
 
-⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit) · 组织维护
 
 **定制 Microsoft ESS 员工自助 agent 的开发者工具包**
 

@@ -1,6 +1,6 @@
 # jparkerweb/llm-distillery
 
-⭐ 13 · JavaScript · 推送 2026-05-12 · [GitHub](https://github.com/jparkerweb/llm-distillery) · [官网](https://www.npmjs.com/package/llm-distillery) · 组织维护
+⭐ 14 · JavaScript · 推送 2026-05-12 · [GitHub](https://github.com/jparkerweb/llm-distillery) · [官网](https://www.npmjs.com/package/llm-distillery) · 组织维护
 
 **用 LLM 做 map-reduce 摘要把长文本压缩到目标 token 数的 Node 库**
 

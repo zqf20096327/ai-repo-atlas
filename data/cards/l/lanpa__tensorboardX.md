@@ -1,6 +1,6 @@
 # lanpa/tensorboardX
 
-⭐ 8,004 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
+⭐ 8,006 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
 
 **给 PyTorch 等框架训练写 TensorBoard 事件的记录库**
 

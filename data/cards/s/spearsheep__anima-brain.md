@@ -1,6 +1,6 @@
 # spearsheep/anima-brain
 
-⭐ 93 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/spearsheep/anima-brain) · [官网](https://anima-lab.io) · 个人维护 · 中文 README
+⭐ 92 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/spearsheep/anima-brain) · [官网](https://anima-lab.io) · 个人维护 · 中文 README
 
 **为 AI 陪伴类 Agent 提供本地持久记忆与情感连续性的 Python SDK**
 

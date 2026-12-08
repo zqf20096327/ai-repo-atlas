@@ -1,6 +1,6 @@
 # groundlight/python-sdk
 
-⭐ 57 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/groundlight/python-sdk) · [官网](https://code.groundlight.ai) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/groundlight/python-sdk) · [官网](https://code.groundlight.ai) · 组织维护
 
 **访问 Groundlight 云端视觉问答 API 的 Python SDK**
 

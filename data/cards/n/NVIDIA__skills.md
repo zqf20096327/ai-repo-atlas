@@ -1,10 +1,10 @@
 # NVIDIA/skills
 
-⭐ 4,368 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/skills) · [官网](https://docs.nvidia.com/skills) · 组织维护
+⭐ 4,383 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/skills) · [官网](https://docs.nvidia.com/skills) · 组织维护
 
-**NVIDIA 官方 Agent 技能与插件目录，装入编码代理使用**
+**NVIDIA 官方 Agent 技能/插件目录，装进编码代理使用 NVIDIA 工作流**
 
-NVIDIA 官方维护的 Agent Skills 与插件目录：技能是教 AI 编码代理使用 NVIDIA 软件的便携指令集，覆盖 Physical AI 与机器人、仿真、CUDA-X 库、RAG 与 AI Blueprints 及平台工具；插件将某产品的技能加所需的本地 MCP 服务器打包为一次安装。技能与插件由各产品仓库通过自动同步管线每日镜像到本目录，发布前经签名、扫描与评估，通过 skills CLI 安装进 Claude Code、Codex、Cursor 等代理。
+NVIDIA 官方维护的 Agent Skills 与 Plugins 目录：技能是指导 AI 编码代理正确使用 NVIDIA 软件的便携指令集，覆盖 Physical AI 与机器人、仿真、CUDA-X 库、RAG 与 AI Blueprints 等；插件将产品的多个技能与所需的本地 MCP 服务器打包为一次安装。技能从各产品仓库每日自动镜像至此，每个技能与 Verified Plugin 在发布前经过签名、扫描与评估。通过 skills CLI 安装到 Claude Code、Codex、Cursor 等代理，并持续新增与更新条目。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ NVIDIA 官方维护的 Agent Skills 与插件目录：技能是教 AI 编码代�
 
 ## 能力要点
 
-- 通过 skills CLI 安装技能、按 plugin marketplace 安装 Verified Plugin
-- 技能与插件经自动同步管线每日镜像，发布前签名、扫描并评估
-- 支持 Claude Code、Codex、Cursor、OpenClaw、Hermes、Kiro 等多个代理目标
-- Skill Finder 技能可搜索目录并推荐安装
+- 通过 npx skills CLI 安装技能，支持指定单个技能、目标代理与免交互安装
+- Verified Plugin 将技能与本地 MCP 服务器打包为单次安装
+- 技能每日自动同步镜像，发布前经过签名、扫描与评估
+- nvidia-skill-finder 技能可搜索目录并推荐所需技能与插件
 
 ## 适用场景
 
 - 让编码代理按官方流程调用 cuOpt、cuDF、BioNeMo 等 NVIDIA 工具
-- 把整套产品工具链以插件形式一次性装入代理
-- 在多个代理中同步安装并保持技能更新
+- 为 Claude Code/Codex/Cursor 一键安装某产品的完整技能工具集
+- 规划 LLM 推理服务的 GPU 选型与部署配置
 
 ## 场景标签
 
-`编码 Agent` `RAG` · 领域:编码与开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `439c168ef411` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `8ff1d06b8c3f` · [字段定义](../../DATASET.md)*

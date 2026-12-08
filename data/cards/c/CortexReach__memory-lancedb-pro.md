@@ -1,6 +1,6 @@
 # CortexReach/memory-lancedb-pro
 
-⭐ 4,444 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/CortexReach/memory-lancedb-pro) · [官网](https://www.bilibili.com/video/BV1zUf2BGEgn/) · 个人维护 · 中文 README
+⭐ 4,442 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/CortexReach/memory-lancedb-pro) · [官网](https://www.bilibili.com/video/BV1zUf2BGEgn/) · 个人维护 · 中文 README
 
 **基于数据管道的可定制知识库问答系统**
 

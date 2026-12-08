@@ -1,6 +1,6 @@
 # shihao101/jiutouniao
 
-⭐ 14 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shihao101/jiutouniao) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shihao101/jiutouniao) · 个人维护 · 中文 README
 
 **面向授权渗透测试的多阶段 AI 智能体平台**
 

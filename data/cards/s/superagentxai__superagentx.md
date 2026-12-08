@@ -1,6 +1,6 @@
 # superagentxai/superagentx
 
-⭐ 212 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/superagentxai/superagentx) · [官网](https://superagentx.ai) · 组织维护
+⭐ 211 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/superagentxai/superagentx) · [官网](https://superagentx.ai) · 组织维护
 
 **开源模块化 agentic AI 框架：规划执行工作流并内置人工审批治理**
 

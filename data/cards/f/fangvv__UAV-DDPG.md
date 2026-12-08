@@ -1,6 +1,6 @@
 # fangvv/UAV-DDPG
 
-⭐ 731 · Python · 推送 2026-12-02 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 个人维护 · 中文 README
+⭐ 731 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 个人维护 · 中文 README
 
 **研究者复现无人机辅助边缘计算卸载的 DDPG 算法**
 

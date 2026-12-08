@@ -1,6 +1,6 @@
 # 1012905/DeepSeek-Reasonix-rs
 
-⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · [官网](https://1012905.github.io/DeepSeek-Reasonix-rs/) · 个人维护 · 中文 README
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · [官网](https://1012905.github.io/DeepSeek-Reasonix-rs/) · 个人维护 · 中文 README
 
 **本地运行的 AI 编码代理，提供桌面、CLI、网页与编辑器四种入口**
 

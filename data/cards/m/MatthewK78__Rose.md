@@ -1,6 +1,6 @@
 # MatthewK78/Rose
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/MatthewK78/Rose) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MatthewK78/Rose) · 个人维护
 
 **面向 PyTorch 训练的无状态切片范围均衡优化器**
 

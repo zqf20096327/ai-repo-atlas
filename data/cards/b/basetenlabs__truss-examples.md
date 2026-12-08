@@ -1,6 +1,6 @@
 # basetenlabs/truss-examples
 
-⭐ 237 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/basetenlabs/truss-examples) · [官网](https://trussml.com) · 组织维护
+⭐ 237 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/basetenlabs/truss-examples) · [官网](https://trussml.com) · 组织维护
 
 **Truss 模型部署示例集：数十个可直接部署的示例**
 

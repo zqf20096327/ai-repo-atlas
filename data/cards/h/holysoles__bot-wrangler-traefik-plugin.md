@@ -1,6 +1,6 @@
 # holysoles/bot-wrangler-traefik-plugin
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/holysoles/bot-wrangler-traefik-plugin) · 个人维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/holysoles/bot-wrangler-traefik-plugin) · 个人维护
 
 **管理 LLM 爬虫流量的 Traefik 中间件插件：统一 robots.txt 并处置恶意 bot**
 

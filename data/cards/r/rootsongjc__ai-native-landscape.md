@@ -1,6 +1,6 @@
 # rootsongjc/ai-native-landscape
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
 
 **为开发者提供开源 AI 原生项目的人工策展目录**
 

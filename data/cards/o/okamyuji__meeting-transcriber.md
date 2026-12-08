@@ -1,6 +1,6 @@
 # okamyuji/meeting-transcriber
 
-⭐ 16 · Python · 推送 2026-12-06 · [GitHub](https://github.com/okamyuji/meeting-transcriber) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-07 · [GitHub](https://github.com/okamyuji/meeting-transcriber) · 个人维护 · 中文 README
 
 **完全本地运行的日语会议转写与议事录自动生成工具**
 

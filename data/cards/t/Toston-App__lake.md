@@ -1,6 +1,6 @@
 # Toston-App/lake
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Toston-App/lake) · [官网](https://toston.app) · 组织维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Toston-App/lake) · [官网](https://toston.app) · 组织维护
 
 **开源个人财务管理器的后端，支持 WhatsApp 记账**
 

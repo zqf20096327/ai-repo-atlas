@@ -1,6 +1,6 @@
 # MoonshotAI/Kimi-Vendor-Verifier
 
-⭐ 218 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) · 组织维护 · 中文 README
+⭐ 219 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) · 组织维护 · 中文 README
 
 **验证 Kimi 模型供应商部署是否达到精度与 API 功能要求的评测工具**
 

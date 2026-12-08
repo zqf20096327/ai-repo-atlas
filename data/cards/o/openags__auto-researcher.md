@@ -1,6 +1,6 @@
 # openags/auto-researcher
 
-⭐ 11 · TypeScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/openags/auto-researcher) · [官网](https://openags.com/) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/openags/auto-researcher) · [官网](https://openags.com/) · 组织维护 · 中文 README
 
 **自主科学研究框架：AI agent 团队端到端完成从文献到论文**
 

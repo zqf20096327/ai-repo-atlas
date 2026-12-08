@@ -1,6 +1,6 @@
 # chelinho139/wow-ai
 
-⭐ 197 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
+⭐ 198 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
 
 **在魔兽世界中与 Claude Code 等编码代理对话的插件+桥接工具**
 

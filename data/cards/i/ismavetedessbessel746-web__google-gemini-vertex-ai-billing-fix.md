@@ -1,6 +1,6 @@
 # ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix
 
-⭐ 125 · 推送 2026-11-10 · [GitHub](https://github.com/ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 131 · 推送 2026-11-10 · [GitHub](https://github.com/ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡绑定 GCP 结算账号的图文指南**
 

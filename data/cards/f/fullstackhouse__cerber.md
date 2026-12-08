@@ -1,6 +1,6 @@
 # fullstackhouse/cerber
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fullstackhouse/cerber) · [官网](https://fullstack.house/blog/cerber) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fullstackhouse/cerber) · [官网](https://fullstack.house/blog/cerber) · 组织维护
 
 **本地优先的 AI 代码评审驾驶舱：Claude 起草，人来决定发送**
 

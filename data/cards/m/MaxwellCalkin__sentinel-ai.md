@@ -1,6 +1,6 @@
 # MaxwellCalkin/sentinel-ai
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/MaxwellCalkin/sentinel-ai) · [官网](https://maxwellcalkin.github.io/sentinel-ai/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/MaxwellCalkin/sentinel-ai) · [官网](https://maxwellcalkin.github.io/sentinel-ai/) · 个人维护
 
 **给 LLM 应用的实时安全防护层：11 类扫描器拦截注入与泄露**
 

@@ -1,6 +1,6 @@
 # mitmath/JuliaComputation
 
-⭐ 114 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/mitmath/JuliaComputation) · [官网](https://computationalthinking.mit.edu) · 组织维护
+⭐ 114 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/mitmath/JuliaComputation) · [官网](https://computationalthinking.mit.edu) · 组织维护
 
 **MIT 2026 秋季 Julia 计算课程资料库：以交互笔记本学计算思维**
 

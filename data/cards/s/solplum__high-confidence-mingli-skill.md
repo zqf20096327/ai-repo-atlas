@@ -1,6 +1,6 @@
 # solplum/high-confidence-mingli-skill
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/solplum/high-confidence-mingli-skill) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/solplum/high-confidence-mingli-skill) · 个人维护 · 中文 README
 
 **装进 agent CLI 的命理解读技能：三盘互译+置信度门禁**
 

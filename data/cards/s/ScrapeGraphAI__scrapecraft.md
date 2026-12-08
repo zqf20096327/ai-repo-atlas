@@ -1,6 +1,6 @@
 # ScrapeGraphAI/scrapecraft
 
-⭐ 732 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/ScrapeGraphAI/scrapecraft) · 组织维护
+⭐ 733 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/ScrapeGraphAI/scrapecraft) · 组织维护
 
 **面向网页抓取的 AI 编辑器：自然语言构建抓取流水线**
 

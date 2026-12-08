@@ -1,6 +1,6 @@
 # google/XNNPACK
 
-⭐ 2,521 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/google/XNNPACK) · 组织维护
+⭐ 2,523 · C · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google/XNNPACK) · 组织维护
 
 **面向移动/服务器/Web 的神经网络算子优化库，供框架底层加速**
 

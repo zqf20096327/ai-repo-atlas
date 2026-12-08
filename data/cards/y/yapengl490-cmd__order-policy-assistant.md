@@ -1,6 +1,6 @@
 # yapengl490-cmd/order-policy-assistant
 
-⭐ 49 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yapengl490-cmd/order-policy-assistant) · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yapengl490-cmd/order-policy-assistant) · 个人维护 · 中文 README
 
 **给电商买家与商家的只读订单售后核查助手，回答附带政策引用**
 

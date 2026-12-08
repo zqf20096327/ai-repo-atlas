@@ -1,6 +1,6 @@
 # Dingent/Dingent
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Dingent/Dingent) · [官网](https://ngdc.cncb.ac.cn/dingent/) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Dingent/Dingent) · [官网](https://ngdc.cncb.ac.cn/dingent/) · 组织维护
 
 **面向开发者的一体化 AI Agent 应用开发框架**
 

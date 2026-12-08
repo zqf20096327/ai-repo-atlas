@@ -1,6 +1,6 @@
 # NavodPeiris/speechlib
 
-⭐ 268 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
+⭐ 267 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
 
 **统一说话人分离、识别与转录的 Python 管线库**
 

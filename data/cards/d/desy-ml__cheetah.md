@@ -1,6 +1,6 @@
 # desy-ml/cheetah
 
-⭐ 74 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
 
 **为加速器 ML 应用提供的可微粒子加速器光学仿真库**
 

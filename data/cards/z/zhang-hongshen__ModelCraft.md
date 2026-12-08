@@ -1,6 +1,6 @@
 # zhang-hongshen/ModelCraft
 
-⭐ 50 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zhang-hongshen/ModelCraft) · [官网](https://zhanghongshen.com/products/modelcraft) · 个人维护
+⭐ 50 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zhang-hongshen/ModelCraft) · [官网](https://zhanghongshen.com/products/modelcraft) · 个人维护
 
 **macOS 本地优先 AI 助手：运行 MLX 模型与 agent 工具**
 

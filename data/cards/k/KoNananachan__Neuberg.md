@@ -1,6 +1,6 @@
 # KoNananachan/Neuberg
 
-⭐ 237 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/KoNananachan/Neuberg) · [官网](https://neuberg.ai) · 个人维护
+⭐ 238 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/KoNananachan/Neuberg) · [官网](https://neuberg.ai) · 个人维护
 
 **开源自托管金融终端：516 个数据面板+AI 新闻分析+多资产交易**
 

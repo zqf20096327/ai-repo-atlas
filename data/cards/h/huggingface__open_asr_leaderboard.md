@@ -1,6 +1,6 @@
 # huggingface/open_asr_leaderboard
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
+⭐ 292 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
 **ASR 模型准确率公开排行榜：跨数据集对比语音识别模型**
 

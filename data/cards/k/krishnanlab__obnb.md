@@ -1,6 +1,6 @@
 # krishnanlab/obnb
 
-⭐ 22 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/krishnanlab/obnb) · [官网](https://obnb.readthedocs.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/krishnanlab/obnb) · [官网](https://obnb.readthedocs.io) · 组织维护
 
 **生物医学网络基准图数据集构建的 Python 工具包**
 

@@ -1,6 +1,6 @@
 # Hermes-brasil/hermes-brasil
 
-⭐ 163 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 组织维护
+⭐ 163 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 组织维护
 
 **面向巴西社区的 Hermes Agent 葡语 skills、指南与集成资源库**
 

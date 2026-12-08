@@ -1,6 +1,6 @@
 # gabrielmaialva33/winx-code-agent
 
-⭐ 41 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gabrielmaialva33/winx-code-agent) · [官网](https://crates.io/crates/winx-code-agent) · 个人维护
+⭐ 41 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gabrielmaialva33/winx-code-agent) · [官网](https://crates.io/crates/winx-code-agent) · 个人维护
 
 **让远程 AI agent 通过 MCP 接入本地开发环境的运行时**
 

@@ -1,6 +1,6 @@
 # edvinhallvaxhiu/langchain-task-steering
 
-⭐ 21 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/edvinhallvaxhiu/langchain-task-steering) · [官网](https://pypi.org/project/langchain-task-steering/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/edvinhallvaxhiu/langchain-task-steering) · [官网](https://pypi.org/project/langchain-task-steering/) · 个人维护
 
 **LangChain agent 的隐式状态机任务管道中间件**
 

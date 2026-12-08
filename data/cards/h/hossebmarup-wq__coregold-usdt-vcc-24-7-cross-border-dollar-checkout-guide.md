@@ -1,6 +1,6 @@
 # hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide
 
-⭐ 117 · 推送 2026-11-23 · [GitHub](https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 121 · 推送 2026-11-23 · [GitHub](https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向独立开发者与跨境卖家的 USDT+虚拟卡美元支付流程指南**
 

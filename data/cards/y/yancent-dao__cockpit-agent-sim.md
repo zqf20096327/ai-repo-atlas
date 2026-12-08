@@ -1,6 +1,6 @@
 # yancent-dao/cockpit-agent-sim
 
-⭐ 98 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yancent-dao/cockpit-agent-sim) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yancent-dao/cockpit-agent-sim) · 个人维护 · 中文 README
 
 **面向智能座舱业务的零后端 Agent 演示框架**
 

@@ -1,6 +1,6 @@
 # lucialuka/OpenAssembler
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
 
 **ML 仓库编译器：将 Python/CUDA 编译为 NVIDIA SASS 与 cubin**
 

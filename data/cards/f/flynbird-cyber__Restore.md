@@ -1,6 +1,6 @@
 # flynbird-cyber/Restore
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/flynbird-cyber/Restore) · [官网](https://github.com/flynbird-cyber/Restore/issues/1) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/flynbird-cyber/Restore) · [官网](https://github.com/flynbird-cyber/Restore/issues/1) · 个人维护
 
 **AUTOMATIC1111 WebUI 扩展：一键恢复丢失的 txt2img 图片画廊**
 

@@ -1,6 +1,6 @@
 # diaoquesang/A-detailed-summarization-about-bone-suppression-in-Chest-X-rays
 
-⭐ 18 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/diaoquesang/A-detailed-summarization-about-bone-suppression-in-Chest-X-rays) · 个人维护 · 中文 README
+⭐ 19 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/diaoquesang/A-detailed-summarization-about-bone-suppression-in-Chest-X-rays) · 个人维护 · 中文 README
 
 **胸部 X 光骨抑制论文/代码/数据集综述清单**
 

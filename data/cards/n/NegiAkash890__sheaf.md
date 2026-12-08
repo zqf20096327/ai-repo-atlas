@@ -1,6 +1,6 @@
 # NegiAkash890/sheaf
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NegiAkash890/sheaf) · [官网](https://sheaf-site-nine-rouge.vercel.app/) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NegiAkash890/sheaf) · [官网](https://sheaf-site-nine-rouge.vercel.app/) · 个人维护
 
 **本地 AI 整理 Mac 杂乱文件夹的桌面应用**
 

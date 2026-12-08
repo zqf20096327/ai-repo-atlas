@@ -1,6 +1,6 @@
 # jwkim04/tesseract-npu
 
-⭐ 26 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/jwkim04/tesseract-npu) · 个人维护
+⭐ 27 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/jwkim04/tesseract-npu) · 个人维护
 
 **开源全栈 FPGA NPU，用于在 AMD Alveo U200 上运行 LLM 推理**
 

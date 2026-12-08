@@ -1,6 +1,6 @@
 # visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide
 
-⭐ 115 · 推送 2026-11-23 · [GitHub](https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 119 · 推送 2026-11-23 · [GitHub](https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向虚拟卡用户挑选稳定 VCC 平台的实战指南**
 

@@ -1,6 +1,6 @@
 # realZillionX/InspireSkill
 
-⭐ 587 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
+⭐ 589 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
 
 **给启智平台科研用户：把算力操作搬进本地 CLI 与 AI Agent**
 

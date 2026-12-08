@@ -1,6 +1,6 @@
 # Britneycode/dsh-fish-soul
 
-⭐ 65 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
 
 **QQ/B站/抖音单角色人格伴侣 bot 插件：按人记忆、会主动开口**
 

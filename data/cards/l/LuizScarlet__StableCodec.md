@@ -1,6 +1,6 @@
 # LuizScarlet/StableCodec
 
-⭐ 104 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/LuizScarlet/StableCodec) · [官网](https://arxiv.org/abs/2506.21977) · 组织维护 · 中文 README
+⭐ 105 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/LuizScarlet/StableCodec) · [官网](https://arxiv.org/abs/2506.21977) · 组织维护 · 中文 README
 
 **面向科研者的单步扩散极低码率图像压缩模型（ICCV 2025）**
 

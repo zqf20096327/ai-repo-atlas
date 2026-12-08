@@ -1,10 +1,10 @@
 # HKUDS/nanobot
 
-⭐ 50,587 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
+⭐ 50,622 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
 
-**自托管个人 AI agent 工作区：浏览器/终端/聊天应用中运行**
+**自托管的轻量个人 AI agent 工作区（WebUI/终端/聊天应用）**
 
-nanobot 提供一个轻量 Python 网关与 WebUI，用户可在浏览器、终端（TUI/单次 CLI）及 Telegram、Discord、Slack、微信、飞书等 15+ 聊天应用中与 AI 模型对话和执行任务。支持并行多会话（四窗格八并发）、流中排队、跨会话 @ 引用、记忆、定时任务与触发器、MCP 预设、图像生成。需 Python 3.11+ 及云模型服务、OAuth 订阅或本地模型服务器；支持 Docker Compose、systemd、LaunchAgent 自托管与 SSH 远程访问。
+以单个轻量 Python 网关为核心的 AI agent 工作区，用户通过 WebUI、终端 TUI/CLI 或 15+ 聊天应用（Telegram、Discord、Slack、飞书、微信、WhatsApp 等）与 agent 交互；支持四个窗格并行多会话、流中排队、跨会话 @ 引用上下文、MCP 工具与预设、记忆、定时任务与触发器。模型来源支持云服务商、OAuth 订阅或本地模型服务器；可远程 SSH 访问与后台网关运行；部署方式包括 Docker Compose、systemd、LaunchAgent 与 Render。
 
 ## 筛选速览
 
@@ -27,20 +27,21 @@ nanobot 提供一个轻量 Python 网关与 WebUI，用户可在浏览器、终�
 
 ## 能力要点
 
-- 单 Python 网关（约 149 MiB）驱动 WebUI 与 TUI，四窗格八并发会话
-- 接入 15+ 聊天应用（Telegram/Discord/Slack/微信/飞书等）
-- 支持 MCP 预设、记忆与定时任务/触发器
-- 提供 Python SDK、Docker Compose/systemd/LaunchAgent 部署方式
+- 单 Python 网关（约 149 MiB）支撑 WebUI 与 TUI 共享会话历史
+- 四窗格并行多会话、流中排队、跨会话 @mentions
+- 接入 15+ 聊天应用频道，支持 MCP 预设与图像生成
+- 部署方式覆盖 Docker Compose、systemd、LaunchAgent、Render
 
 ## 适用场景
 
-- 在已有聊天应用中接入自托管的个人 AI 助手
-- 在浏览器工作台中并行管理多个 AI 会话并跨会话引用上下文
-- 通过 SSH 在远程服务器上运行并从本地访问
+- 自托管一个可从浏览器或终端访问的个人 agent 工作区
+- 把 agent 接入 Telegram/Discord/微信/飞书等聊天应用
+- 在多窗格中并行管理多个 agent 会话任务
+- 用本地模型服务器离线运行个人 agent
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` `聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8b8e9c72fa71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `31d0e946b553` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AVADSA25/codec
 
-⭐ 107 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
+⭐ 107 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
 
 **把 Mac 变成纯本地语音控制 AI 工作站的命令层**
 

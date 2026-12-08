@@ -1,6 +1,6 @@
 # Ramakm/agentic-ai-from-scratch
 
-⭐ 119 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ramakm/agentic-ai-from-scratch) · [官网](https://agentic-ai-from-scratch.vercel.app) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ramakm/agentic-ai-from-scratch) · [官网](https://agentic-ai-from-scratch.vercel.app) · 个人维护
 
 **面向学习者的 16 阶段 Agent 开发教程：从零手写而非套框架**
 

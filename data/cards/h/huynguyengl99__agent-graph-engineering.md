@@ -1,6 +1,6 @@
 # huynguyengl99/agent-graph-engineering
 
-⭐ 20 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/huynguyengl99/agent-graph-engineering) · [官网](https://huynguyengl99.github.io/series/agent-graph-engineering/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/huynguyengl99/agent-graph-engineering) · [官网](https://huynguyengl99.github.io/series/agent-graph-engineering/) · 个人维护
 
 **面向开发者的 LLM 客服 agent 生产级参考实现**
 

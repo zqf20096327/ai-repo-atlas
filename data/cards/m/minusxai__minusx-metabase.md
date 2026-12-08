@@ -1,6 +1,6 @@
 # minusxai/minusx-metabase
 
-⭐ 352 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/minusxai/minusx-metabase) · [官网](https://minusx.ai) · 组织维护
+⭐ 352 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/minusxai/minusx-metabase) · [官网](https://minusx.ai) · 组织维护
 
 **嵌入 Metabase 的 AI 数据分析师浏览器扩展**
 

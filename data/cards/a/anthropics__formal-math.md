@@ -1,6 +1,6 @@
 # anthropics/formal-math
 
-⭐ 2,115 · Lean · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/anthropics/formal-math) · 组织维护
+⭐ 2,248 · Lean · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/anthropics/formal-math) · 组织维护
 
 **Anthropic 发布的 Lean 4 机器验证形式化数学证明集合**
 

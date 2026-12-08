@@ -1,6 +1,6 @@
 # jdnichollsc/seam
 
-⭐ 28 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
 
 **本地 GPU 视频转场生成器：两图/两片段/3D 模型生成 AI 过渡**
 

@@ -1,6 +1,6 @@
 # craft-mann/wisemann
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
 
 **本地离线的引用式文档问答 Mac 应用，保护隐私**
 

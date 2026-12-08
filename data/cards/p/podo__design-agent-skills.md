@@ -1,6 +1,6 @@
 # podo/design-agent-skills
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/podo/design-agent-skills) · [官网](https://www.npmjs.com/package/design-agent-skills) · 组织维护
+⭐ 40 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/podo/design-agent-skills) · [官网](https://www.npmjs.com/package/design-agent-skills) · 组织维护
 
 **为 AI 编码 agent 提供按需安装的设计技能索引目录**
 

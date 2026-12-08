@@ -1,6 +1,6 @@
 # JetBrains/teamcity-cli
 
-⭐ 134 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/JetBrains/teamcity-cli) · [官网](https://jb.gg/tc/docs) · 组织维护
+⭐ 134 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/JetBrains/teamcity-cli) · [官网](https://jb.gg/tc/docs) · 组织维护
 
 **供终端用户与 AI agent 操作 TeamCity 的官方命令行客户端**
 

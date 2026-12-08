@@ -1,6 +1,6 @@
 # Socialpranker/deepdive
 
-⭐ 252 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
+⭐ 253 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
 
 **Claude Code 深度研究技能：把提问变成多阶段文档化调查流水线**
 

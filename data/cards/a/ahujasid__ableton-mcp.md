@@ -1,6 +1,6 @@
 # ahujasid/ableton-mcp
 
-⭐ 3,515 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ahujasid/ableton-mcp) · 个人维护
+⭐ 3,519 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ahujasid/ableton-mcp) · 个人维护
 
 **让 LLM 通过 MCP 控制 Ableton Live 进行音乐制作**
 

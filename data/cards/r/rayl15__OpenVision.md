@@ -1,6 +1,6 @@
 # rayl15/OpenVision
 
-⭐ 247 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/rayl15/OpenVision) · 个人维护
+⭐ 247 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rayl15/OpenVision) · 个人维护
 
 **开源 iOS 应用：把 Meta Ray-Ban 眼镜接入云端或本地 AI 助手**
 

@@ -1,6 +1,6 @@
 # microsoft/ppteval
 
-⭐ 22 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/microsoft/ppteval) · [官网](https://microsoft.github.io/ppteval/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/ppteval) · [官网](https://microsoft.github.io/ppteval/) · 组织维护
 
 **评测计算机使用 Agent 的 PowerPoint 任务基准**
 

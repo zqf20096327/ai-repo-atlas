@@ -1,10 +1,10 @@
 # Ephemeral-AI-Lab/layerfs
 
-⭐ 2,956 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
+⭐ 2,966 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
 
-**给 AI Agent 提供可写临时工作区的分层文件系统**
+**为 AI Agent 提供可写工作区与共享提交历史的分层文件系统**
 
-LayerFS 为每个 agent 挂载一个完整的可写 Workspace，底层共享已提交历史且不复制基础数据；每次工具调用或改动以去重 checkpoint 形式提交，可分支、回滚与合并，支持多 agent 并行协作。后端为 SQLite 或 PostgreSQL Store，通过 FUSE/NFS 挂载，提供 CLI、Node SDK 与 MCP server 共 85 个调用；Linux 与 macOS 运行，Windows 经 WSL2。当前为 2.0.0-rc.2 预发布，SQLite Normal profile 未声明断电持久性。
+LayerFS 是面向 agent 的文件系统层：每个 agent 挂载一个完整可写的 Workspace，底层不复制基线数据，写入进入自身 overlay，提交时以内容分块去重方式保存为 Commit。多个 agent 可并行工作，支持分支（Branch）、递归 fork、合并与冲突拒绝（含 .lww 规则），Store 后端支持 SQLite 与 PostgreSQL，备份到 Cloudflare R2/MinIO，提供 CLI、Node 包与 MCP server 共 85 个调用。限制：不承诺掉电持久性，FUSE 视图省略部分 POSIX 节点类型，顺序写性能低于对比基线。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ LayerFS 为每个 agent 挂载一个完整的可写 Workspace，底层共享已�
 
 ## 能力要点
 
-- 每 agent 独立可写 Workspace，提交去重 checkpoint，可分支/回滚/合并
-- SQLite 与 PostgreSQL 双 Store 后端，SQLite 无需数据库服务器
-- 内容分块去重存储：157 个快照存为 100 MB（README 自述数据）
-- 提供 layerfs CLI、Node SDK 与 MCP server，共 85 个调用
+- 每个 agent 挂载完整可写 Workspace，写入保存为去重 Commit
+- 多 agent 并行：分支、递归 fork、合并、冲突拒绝与 .lww 规则
+- Store 支持 SQLite 与 PostgreSQL，备份至 Cloudflare R2/MinIO
+- 统一调用表：CLI、Node 包与 MCP server，85 个调用
 
 ## 适用场景
 
-- 为并行运行的多个 agent 提供隔离文件工作区
-- 记录 agent 每一步文件操作并随时回滚
-- 多个机器上的 agent 共享同一份提交历史
+- 多个 agent 并行修改同一项目文件时的分支与合并
+- agent 每步操作自动生成可回溯的 checkpoint
+- 新挂载即时带上依赖与被忽略文件，避免重复安装
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  LayerFS is the substrate under your agents. Each one mounts a complete, writable
-> L8:  Workspace over shared committed history, does its work, commits what it changed,
-> L95: To see agents use it, try **LayerFS × DSH**, the `dsh-layerfs` plugin for
+> L96: To see agents use it, try **LayerFS × DSH**, the `dsh-layerfs` plugin for
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c468d1f964bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ceb2fcb78811` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # anthropics/claude-plugins-community
 
-⭐ 4,987 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/claude-plugins-community) · 组织维护
+⭐ 4,995 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anthropics/claude-plugins-community) · 组织维护
 
-**Claude Cowork 与 Claude Code 的社区插件市场镜像清单**
+**Claude Cowork/Code 的社区插件市场只读镜像**
 
-Anthropic 组织下的社区插件市场只读镜像：以 .claude-plugin/marketplace.json 文件形式提供可安装的社区插件列表，每夜从内部审核流水线同步。所有条目均经 claude.ai 提交、通过自动化安全扫描并获分发批准。用户可在 claude.com/plugins（Cowork）安装，或通过 Claude Code 命令行添加该市场并安装插件；插件提交走 clau.de 链接，仓库不接受直接 PR。
+Anthropic 维护的社区插件清单仓库，以 .claude-plugin/marketplace.json 列出可供安装的社区插件，每晚从 Anthropic 内部审核流水线同步。每个插件经 claude.ai 提交、通过自动安全扫描后发布。Claude Code 用户可通过 claude plugin 命令安装，提交插件需走 clau.de 通道，直接 PR 会自动关闭。仓库已声明弃用，将归档后删除，插件迁移至 claude.ai/plugins。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,24 @@ Anthropic 组织下的社区插件市场只读镜像：以 .claude-plugin/market
 
 ## 能力要点
 
-- marketplace.json 插件列表每夜从内部审核流水线同步
-- 条目均通过自动化安全扫描并经批准分发
-- 支持 Claude Code 命令行添加市场并安装插件
-- 直接对仓库提 PR 会被自动关闭，变更仅来自内部流水线
+- marketplace.json 清单每晚从内部审核流水线同步
+- 插件经自动安全扫描后批准分发
+- Claude Code 支持命令行安装社区插件
+- 仓库已弃用，迁移至 claude.ai/plugins
 
 ## 适用场景
 
-- 为 Claude Code 添加社区插件市场并安装插件
-- 在 claude.com/plugins 浏览 Cowork 可用社区插件
-- 通过提交链接将自有插件纳入社区市场
+- 在 Claude Code 中浏览并安装社区插件
+- 查看官方认可的安全审核过的插件目录
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:LLM 基础设施/插件生态
 
 ## 证据(README 行号)
 
-> L7: A **read-only mirror** of the community plugin marketplace. The `.claude-plugin/marketplace.json` file here is the l
-> L20: claude plugin marketplace add anthropics/claude-plugins-community
+> L6: Community-contributed plugins for Claude Cowork and Claude Code.
+> L10: A **read-only mirror** of the community plugin marketplace. The `.claude-plugin/marketplace.json` file here is the 
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `6b7979d48509` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `74975e0c0240` · [字段定义](../../DATASET.md)*

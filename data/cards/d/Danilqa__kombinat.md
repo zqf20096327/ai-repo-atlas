@@ -1,6 +1,6 @@
 # Danilqa/kombinat
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Danilqa/kombinat) · [官网](https://kombinat.tech) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Danilqa/kombinat) · [官网](https://kombinat.tech) · 个人维护
 
 **在仓库 markdown 文件中定义例程，让 Claude Code/Codex 等 CLI agent 定时或 webhook 运行**
 

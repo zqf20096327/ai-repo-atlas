@@ -1,6 +1,6 @@
 # chengzhiyi/pi-webapp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
 
 **为 Pi 编码 agent 提供对话、文件、终端与 Git 一体的工作台**
 

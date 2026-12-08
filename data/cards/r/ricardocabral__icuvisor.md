@@ -1,6 +1,6 @@
 # ricardocabral/icuvisor
 
-⭐ 43 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ricardocabral/icuvisor) · [官网](https://icuvisor.app/) · 个人维护
+⭐ 44 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ricardocabral/icuvisor) · [官网](https://icuvisor.app/) · 个人维护
 
 **为 intervals.icu 训练数据提供本地 MCP 服务器的 Go 工具**
 

@@ -1,6 +1,6 @@
 # harumiWeb/exstruct
 
-⭐ 204 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
+⭐ 207 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
 
 **为 LLM/RAG 与 AI agent 提供 Excel 结构化提取与补丁式编辑**
 

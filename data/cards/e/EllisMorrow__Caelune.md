@@ -1,6 +1,6 @@
 # EllisMorrow/Caelune
 
-⭐ 44 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/EllisMorrow/Caelune) · [官网](https://ellismorrow.github.io/Caelune/) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EllisMorrow/Caelune) · [官网](https://ellismorrow.github.io/Caelune/) · 个人维护 · 中文 README
 
 **本地优先的私人知识检索 Windows 桌面应用与只读 MCP 服务器**
 

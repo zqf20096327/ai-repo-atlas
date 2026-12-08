@@ -1,6 +1,6 @@
 # microsoft/work-iq
 
-⭐ 1,074 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
+⭐ 1,075 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
 
 **让 AI 助手接入 Microsoft 365 数据的 MCP 服务与 CLI**
 

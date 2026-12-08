@@ -1,6 +1,6 @@
 # duriantaco/ravage
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
 
 **对授权目标的 Web 安全测试 CLI：确定性侦察+可选模型驱动攻击**
 

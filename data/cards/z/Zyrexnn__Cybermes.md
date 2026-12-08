@@ -1,6 +1,6 @@
 # Zyrexnn/Cybermes
 
-⭐ 1,094 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Zyrexnn/Cybermes) · 个人维护
+⭐ 1,098 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Zyrexnn/Cybermes) · 个人维护
 
 **面向授权渗透测试的 AI Agent 安全评估框架**
 

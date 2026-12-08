@@ -1,6 +1,6 @@
 # lowwwbank/anything-to-course
 
-⭐ 43 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/lowwwbank/anything-to-course) · 个人维护
+⭐ 42 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/lowwwbank/anything-to-course) · 个人维护
 
 **把任意材料变成学习科学式自学课程的 AI agent 技能**
 

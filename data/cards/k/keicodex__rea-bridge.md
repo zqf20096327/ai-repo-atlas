@@ -1,6 +1,6 @@
 # keicodex/rea-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/keicodex/rea-bridge) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/keicodex/rea-bridge) · 个人维护
 
 **教 AI agent 将网页聊天/客户端逆向为 OpenAI 兼容 API 的技能包**
 

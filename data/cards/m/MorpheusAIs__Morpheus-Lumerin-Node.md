@@ -1,6 +1,6 @@
 # MorpheusAIs/Morpheus-Lumerin-Node
 
-⭐ 24 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node) · [官网](https://mor.org) · 组织维护
+⭐ 24 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node) · [官网](https://mor.org) · 组织维护
 
 **接入 Morpheus 去中心化 LLM 网络的桌面聊天客户端与代理路由节点**
 

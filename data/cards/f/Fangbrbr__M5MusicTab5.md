@@ -1,6 +1,6 @@
 # Fangbrbr/M5MusicTab5
 
-⭐ 17 · C · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fangbrbr/M5MusicTab5) · [官网](https://fangbrbr.github.io/M5MusicTab5/) · 个人维护 · 中文 README
+⭐ 18 · C · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fangbrbr/M5MusicTab5) · [官网](https://fangbrbr.github.io/M5MusicTab5/) · 个人维护 · 中文 README
 
 **M5Stack Tab5 音乐探索终端固件，12 个音乐 App 加 AI 语音助手**
 

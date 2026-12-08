@@ -1,6 +1,6 @@
 # KoljaB/Linguflex
 
-⭐ 812 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/KoljaB/Linguflex) · 个人维护
+⭐ 813 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/KoljaB/Linguflex) · 个人维护
 
 **Jarvis 式语音 AI 助手框架：本地语音对话与生活功能集成**
 

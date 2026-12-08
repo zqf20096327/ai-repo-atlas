@@ -1,6 +1,6 @@
 # shuanbao0/agent-factory
 
-⭐ 26 · JavaScript · GPL-3.0 · 推送 2026-04-11 · [GitHub](https://github.com/shuanbao0/agent-factory) · [官网](https://shuanbao0.github.io/agent-factory) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · GPL-3.0 · 推送 2026-04-11 · [GitHub](https://github.com/shuanbao0/agent-factory) · [官网](https://shuanbao0.github.io/agent-factory) · 个人维护 · 中文 README
 
 **单人驱动的自包含多智能体协作平台，内置 OpenClaw 引擎**
 

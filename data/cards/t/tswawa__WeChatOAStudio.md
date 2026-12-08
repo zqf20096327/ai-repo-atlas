@@ -1,6 +1,6 @@
 # tswawa/WeChatOAStudio
 
-⭐ 8 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/tswawa/WeChatOAStudio) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/tswawa/WeChatOAStudio) · 个人维护 · 中文 README
 
 **面向公众号作者的 AI 自动采集写稿与发表工作台**
 

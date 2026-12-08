@@ -1,6 +1,6 @@
 # altafino/crazy
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/altafino/crazy) · [官网](https://github.com/altafino/crazy#readme) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/altafino/crazy) · [官网](https://github.com/altafino/crazy#readme) · 个人维护
 
 **Linux 桌面工作台：描述应用，由 AI 编码代理构建并安装**
 

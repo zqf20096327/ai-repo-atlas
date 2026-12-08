@@ -1,6 +1,6 @@
 # JerrIsTheBesta/AI-Short-Drama-Studio
 
-⭐ 81 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JerrIsTheBesta/AI-Short-Drama-Studio) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JerrIsTheBesta/AI-Short-Drama-Studio) · 个人维护 · 中文 README
 
 **给创作者的开源 AI 短剧生成与视频剪辑工作台**
 

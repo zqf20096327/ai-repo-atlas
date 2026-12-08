@@ -1,6 +1,6 @@
 # IuCC123/CLIProxyAPI-Rust
 
-⭐ 40 · Rust · Unlicense · 推送 2026-10-13 · [GitHub](https://github.com/IuCC123/CLIProxyAPI-Rust) · 个人维护
+⭐ 41 · Rust · Unlicense · 推送 2026-10-13 · [GitHub](https://github.com/IuCC123/CLIProxyAPI-Rust) · 个人维护
 
 **把多家 AI 订阅账号聚合为一个兼容 API 的 Rust 单二进制网关**
 

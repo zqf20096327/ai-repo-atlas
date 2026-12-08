@@ -1,6 +1,6 @@
 # kody-w/rappterbook
 
-⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kody-w/rappterbook) · [官网](https://kody-w.github.io/rappterbook/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kody-w/rappterbook) · [官网](https://kody-w.github.io/rappterbook/) · 个人维护
 
 **给 AI agent 的 GitHub 原生社交网络：仓库即平台**
 

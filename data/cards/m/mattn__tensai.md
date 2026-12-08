@@ -1,6 +1,6 @@
 # mattn/tensai
 
-⭐ 122 · Go · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
+⭐ 122 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
 
 **纯 Go 的小型机器学习框架：训练、推理与模型格式互操作**
 

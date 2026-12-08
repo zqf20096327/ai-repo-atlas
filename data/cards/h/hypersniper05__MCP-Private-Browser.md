@@ -1,6 +1,6 @@
 # hypersniper05/MCP-Private-Browser
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hypersniper05/MCP-Private-Browser) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hypersniper05/MCP-Private-Browser) · 个人维护
 
 **给 LLM 用的 Docker 隔离浏览器：经 MCP 驱动，内置 Tor 与人工接管**
 

@@ -1,6 +1,6 @@
 # jwalsh/aif-c01
 
-⭐ 77 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/jwalsh/aif-c01) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jwalsh/aif-c01) · 个人维护
 
 **AWS AIF-C01 认证备考资料库：分域学习路径与动手示例**
 

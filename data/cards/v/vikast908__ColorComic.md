@@ -1,6 +1,6 @@
 # vikast908/ColorComic
 
-⭐ 23 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/vikast908/ColorComic) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/vikast908/ColorComic) · 个人维护
 
 **本地给黑白漫画/韩漫 PDF 上色的深度学习 Web 应用**
 

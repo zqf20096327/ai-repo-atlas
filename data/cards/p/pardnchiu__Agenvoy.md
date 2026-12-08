@@ -1,6 +1,6 @@
 # pardnchiu/Agenvoy
 
-⭐ 688 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
+⭐ 693 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
 **在本地机器上 24/7 运行的个人 AI agent 运行框架**
 

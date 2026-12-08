@@ -1,6 +1,6 @@
 # Darthflute/social-calendar-skill
 
-⭐ 42 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Darthflute/social-calendar-skill) · 个人维护
+⭐ 42 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Darthflute/social-calendar-skill) · 个人维护
 
 **给营销人员的 Claude Code 社媒内容技能：一键生成月度日历与审计报告**
 

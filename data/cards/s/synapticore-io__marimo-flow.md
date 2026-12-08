@@ -1,6 +1,6 @@
 # synapticore-io/marimo-flow
 
-⭐ 17 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
 
 **面向物理信息 ML 的多智能体科学计算平台，编排 PINA 工作流**
 

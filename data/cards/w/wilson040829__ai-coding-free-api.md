@@ -1,6 +1,6 @@
 # wilson040829/ai-coding-free-api
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
 
 **面向 AI Coding 用户的免费 API 公益中转站精选导航清单**
 

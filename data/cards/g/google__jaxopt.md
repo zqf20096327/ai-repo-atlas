@@ -1,6 +1,6 @@
 # google/jaxopt
 
-⭐ 1,073 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google/jaxopt) · [官网](https://jaxopt.github.io) · 组织维护
+⭐ 1,074 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google/jaxopt) · [官网](https://jaxopt.github.io) · 组织维护
 
 **JAX 生态的硬件加速、可批处理、可微分优化器库（已停维）**
 

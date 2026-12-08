@@ -1,6 +1,6 @@
 # Hufe921/canvas-editor
 
-⭐ 5,281 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Hufe921/canvas-editor) · [官网](https://hufe.club/canvas-editor-docs) · 个人维护
+⭐ 5,284 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Hufe921/canvas-editor) · [官网](https://hufe.club/canvas-editor-docs) · 个人维护
 
 **浏览器内 Canvas/SVG 渲染的所见即所得富文本编辑器**
 

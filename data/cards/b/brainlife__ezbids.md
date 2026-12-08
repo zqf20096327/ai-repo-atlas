@@ -1,6 +1,6 @@
 # brainlife/ezbids
 
-⭐ 32 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
 
 **神经科学数据到 BIDS 标准的转换工具，本地去标识**
 

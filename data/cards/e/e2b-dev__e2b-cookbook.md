@@ -1,10 +1,10 @@
 # e2b-dev/e2b-cookbook
 
-⭐ 1,434 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/e2b-dev/e2b-cookbook) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b-cookbook) · 组织维护
+⭐ 1,434 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/e2b-dev/e2b-cookbook) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b-cookbook) · 组织维护
 
-**面向使用 E2B SDK 构建的开发者的示例与指南集**
+**E2B SDK 的示例与指南集合，面向 agent 开发者**
 
-收录使用 E2B SDK 的示例代码与指南：覆盖 LLM 提供商接入（OpenAI、Anthropic、Google、Mistral、Groq、Fireworks、Together、WatsonX 等）、AI 框架集成（LangChain、LangGraph、CrewAI、Pydantic AI、Vercel AI SDK 等）、强化学习、MCP、远程执行集成与具体用例。每个示例按 Python/TypeScript 提供，并配有夜间测试套件：示例被上传到全新沙箱安装运行，以退出码判定通过，需配置 E2B_API_KEY 及所用提供商密钥。
+E2B 官方示例库，收录使用 E2B SDK 构建的示例代码与指南：覆盖 OpenAI、Anthropic、Google、Mistral、Groq、Together 等多家 LLM 提供商的 code interpreter 与 agent 运行示例，以及 LangChain、LangGraph、CrewAI、Vercel AI SDK 等框架集成、MCP 示例和强化学习场景。所有示例通过 tests/run-examples.ts 在 nightly 中对线上 E2B 运行，需 E2B_API_KEY 及对应提供商密钥。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 LLM 提供商、框架集成、MCP、强化学习等分类组织的示例目录
-- 每个示例提供 Python 与/或 TypeScript 两种语言版本
-- 夜间测试套件自动在真实 E2B 沙箱中运行全部示例并报告结果
-- hello-world 示例仅需 E2B_API_KEY 即可运行
+- 按提供商、框架集成、MCP、远程执行、强化学习分类组织的示例目录
+- 示例含 Python 与 TypeScript 两种实现
+- nightly 测试套件将每个示例上传到全新沙箱运行验证
+- MCP Groq Exa 示例已标注 deprecated
 
 ## 适用场景
 
-- 查找将 E2B 沙箱接入特定 LLM 提供商的示例代码
-- 参考 LangChain/CrewAI 等框架与代码解释器的集成方式
-- 了解在沙箱中运行 Claude Code、Codex 等 CLI 工具的做法
-- 在沙箱中执行数据分析、代码解释、Web 自动化等任务时参考用例
+- 查找在 E2B 沙箱中运行代码解释器的参考实现
+- 了解不同 LLM 提供商接入 E2B 的方式
+- 为 agent 框架（LangChain/CrewAI 等）查找沙箱执行集成示例
+- 在本地以测试套件方式运行全部示例
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L6: Example code and guides for building with E2B SDK.
 > L10: ## Examples
-> L345: Every example is exercised nightly against live E2B by `tests/run-examples.ts`: each
+> L348: Every example is exercised nightly against live E2B by `tests/run-examples.ts`: each
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `26f82fe4e995` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7de5f88480c2` · [字段定义](../../DATASET.md)*

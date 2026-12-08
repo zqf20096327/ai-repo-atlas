@@ -1,6 +1,6 @@
 # JCodesMore/ai-website-cloner-template
 
-⭐ 40,778 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JCodesMore/ai-website-cloner-template) · [官网](https://dsc.gg/jcodesmore) · 组织维护
+⭐ 40,849 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JCodesMore/ai-website-cloner-template) · [官网](https://dsc.gg/jcodesmore) · 组织维护
 
 **AI 编码代理一条命令重建任意网站为 Next.js 应用的模板**
 

@@ -1,6 +1,6 @@
 # openai/teen-safety-policy-pack
 
-⭐ 28 · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/teen-safety-policy-pack) · 组织维护
+⭐ 29 · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/teen-safety-policy-pack) · 组织维护
 
 **面向青少年保护的提示词安全策略包，配合安全模型做分类**
 

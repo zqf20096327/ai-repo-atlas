@@ -1,6 +1,6 @@
 # jessepinkman9900/claude-second-brain
 
-⭐ 191 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jessepinkman9900/claude-second-brain) · [官网](https://jessepinkman9900.github.io/claude-second-brain/) · 个人维护
+⭐ 192 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jessepinkman9900/claude-second-brain) · [官网](https://jessepinkman9900.github.io/claude-second-brain/) · 个人维护
 
 **脚手架工具：搭建由 AI agent 维护的个人知识库**
 

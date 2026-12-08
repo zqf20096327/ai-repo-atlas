@@ -1,6 +1,6 @@
 # liberation-data/fornax4j
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/liberation-data/fornax4j) · [官网](https://fornax4j.org/) · 组织维护
+⭐ 3 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/liberation-data/fornax4j) · [官网](https://fornax4j.org/) · 组织维护
 
 **让 Java/JVM 开发者在本地 GPU 上直接调用开源生成式模型的绑定库**
 

@@ -1,6 +1,6 @@
 # gonkalabs/opengnk
 
-⭐ 20 · Go · 推送 2026-09-21 · [GitHub](https://github.com/gonkalabs/opengnk) · 组织维护
+⭐ 21 · Go · 推送 2026-09-21 · [GitHub](https://github.com/gonkalabs/opengnk) · 组织维护
 
 **把 Gonka 去中心化推理网络封装为 OpenAI 兼容 API 的代理**
 

@@ -1,6 +1,6 @@
 # Danielskry/Awesome-RAG
 
-⭐ 1,439 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/Danielskry/Awesome-RAG) · 个人维护
+⭐ 1,443 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/Danielskry/Awesome-RAG) · 个人维护
 
 **RAG 系统构建资源地图：工具、框架、技术与教程目录**
 

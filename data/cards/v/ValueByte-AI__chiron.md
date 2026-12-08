@@ -1,6 +1,6 @@
 # ValueByte-AI/chiron
 
-⭐ 3 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ValueByte-AI/chiron) · 组织维护 · 中文 README
+⭐ 5 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ValueByte-AI/chiron) · 组织维护 · 中文 README
 
 **测量并预测人类行为的心理学基础模型**
 

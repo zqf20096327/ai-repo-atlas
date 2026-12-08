@@ -1,6 +1,6 @@
 # OlegChe77/local-ai
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/OlegChe77/local-ai) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/OlegChe77/local-ai) · 个人维护
 
 **Windows 一键安装本地 AI 聊天：按硬件选模型并装 Ollama**
 

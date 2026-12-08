@@ -1,6 +1,6 @@
 # jolibrain/joliGEN
 
-⭐ 291 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/jolibrain/joliGEN) · [官网](https://www.joligen.com) · 组织维护
+⭐ 291 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jolibrain/joliGEN) · [官网](https://www.joligen.com) · 组织维护
 
 **面向真实应用的图像到图像生成模型训练框架（GAN/扩散/一致性模型）**
 

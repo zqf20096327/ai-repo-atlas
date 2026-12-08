@@ -1,6 +1,6 @@
 # ROOT94-MAX/DiscordAITranslator
 
-⭐ 28 · JavaScript · GPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/ROOT94-MAX/DiscordAITranslator) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · GPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/ROOT94-MAX/DiscordAITranslator) · 个人维护 · 中文 README
 
 **Discord 频道级 AI 翻译插件：收发消息与历史消息自动翻译**
 

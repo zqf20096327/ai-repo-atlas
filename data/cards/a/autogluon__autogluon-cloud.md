@@ -1,6 +1,6 @@
 # autogluon/autogluon-cloud
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/autogluon/autogluon-cloud) · [官网](https://auto.gluon.ai/cloud) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/autogluon/autogluon-cloud) · [官网](https://auto.gluon.ai/cloud) · 组织维护
 
 **为开发者提供在 AWS SageMaker 上训练与部署 AutoGluon 模型的 Python 库**
 

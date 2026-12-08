@@ -1,10 +1,10 @@
 # modelscope/FunClip
 
-⭐ 6,679 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
+⭐ 6,681 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
 
-**给视频创作者提供语音识别与 LLM 辅助的本地视频剪辑工具**
+**本地视频语音转写、字幕生成与 LLM 辅助剪辑工具**
 
-本地部署的自动化视频剪辑工具：调用 FunASR Paraformer 系列模型对视频做语音识别并生成时间戳，用户从识别结果中选取文本片段或说话人 ID，即可导出对应视频片段与完整/片段 SRT 字幕。内置中文热词定制（SeACo-Paraformer）与 CAM++ 说话人识别；LLM 辅助剪辑可通过 OpenAI 兼容网关（OrcaRouter/Cheaper Inference/OpenRouter）调用，需自备 API key。通过 Gradio 提供 Web 界面，也可部署在服务器经浏览器访问；可选 MOSS-Transcribe-Diarize 后端经本地 vLLM 服务处理长音频。
+完全开源、本地部署的视频剪辑工具：调用 FunASR Paraformer 系列模型对视频做语音识别，用户从识别结果中选择文本片段或说话人，一键剪辑对应片段并可选烧录字幕。内置 Paraformer-Large 中文 ASR、SeACo-Paraformer 热词定制、CAM++ 说话人识别；LLM 辅助剪辑为可选功能，需配置 API key，本地基础功能无需 LLM。通过 Gradio 界面交互，可本地运行也可部署服务器经浏览器访问，支持多段剪辑并输出完整与片段 SRT 字幕。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 集成 Paraformer-Large 中文语音识别与一体化时间戳预测
-- SeACo-Paraformer 热词定制与 CAM++ 说话人识别剪辑
-- 多段自由剪辑，自动输出完整与片段 SRT 字幕
-- Gradio 本地界面，默认不开放公网分享、无需 LLM key
+- 集成 Paraformer-Large ASR 与 SeACo-Paraformer 热词定制
+- CAM++ 说话人识别，按说话人 ID 剪辑特定说话人片段
+- 多段自由剪辑，自动输出完整视频与目标片段的 SRT 字幕
+- Gradio 界面，可本地运行或部署服务器浏览器访问
 
 ## 适用场景
 
-- 从访谈或口播视频里按台词片段剪辑出短片
-- 按说话人 ID 剪出某个发言者的所有片段
-- 为剪辑出的视频自动烧录中文字幕
-- 用 LLM 从转录文本中选取片段做辅助剪辑
+- 按台词文本从长视频剪出对应片段
+- 按说话人身份剪辑某个发言人的内容
+- 为视频自动生成并烧录中文字幕
+- 指定人名、实体词作热词提升识别准确度
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L16: **FunClip** is a fully open-source, locally deployed automated video clipping tool. It leverages Alibaba TONGYI spe
 > L20: - 🔥Try AI clipping using LLM in FunClip now.
+> L24: - The functionalities are realized through Gradio interaction, offering simple installation and ease of use. It can
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `14a5e1940a45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `aa9db42e0bd4` · [字段定义](../../DATASET.md)*

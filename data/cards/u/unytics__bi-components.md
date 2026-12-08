@@ -1,6 +1,6 @@
 # unytics/bi-components
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
 
 **可嵌入的仪表盘 HTML 标签库，供 LLM 安全生成仪表盘**
 

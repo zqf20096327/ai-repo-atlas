@@ -1,6 +1,6 @@
 # LSX-UniWue/SuperGLEBer
 
-⭐ 23 · Python · 推送 2025-12-11 · [GitHub](https://github.com/LSX-UniWue/SuperGLEBer) · [官网](https://supergleber.professor-x.de/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **德语理解评测基准套件：29 个任务评估德语 LLM**
 

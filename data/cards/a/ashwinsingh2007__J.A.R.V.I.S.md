@@ -1,6 +1,6 @@
 # ashwinsingh2007/J.A.R.V.I.S
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashwinsingh2007/J.A.R.V.I.S) · [官网](https://ashwinsingh2007.github.io/J.A.R.V.I.S/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashwinsingh2007/J.A.R.V.I.S) · [官网](https://ashwinsingh2007.github.io/J.A.R.V.I.S/) · 个人维护
 
 **macOS 语音助手：唤醒词对话、本地语音与记忆，Claude Code 驱动**
 

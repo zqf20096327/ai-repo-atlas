@@ -1,6 +1,6 @@
 # NVlabs/OmniVinci
 
-⭐ 681 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/NVlabs/OmniVinci) · [官网](https://nvlabs.github.io/OmniVinci/) · 组织维护
+⭐ 682 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/NVlabs/OmniVinci) · [官网](https://nvlabs.github.io/OmniVinci/) · 组织维护
 
 **NVIDIA 开源全模态 LLM：视觉、音频、语言联合理解**
 

@@ -1,6 +1,6 @@
 # hexsyro/loan-default-detective
 
-⭐ 58 · Jupyter Notebook · MIT · 推送 2026-10-30 · [GitHub](https://github.com/hexsyro/loan-default-detective) · 个人维护
+⭐ 57 · Jupyter Notebook · MIT · 推送 2026-10-30 · [GitHub](https://github.com/hexsyro/loan-default-detective) · 个人维护
 
 **用 6 种经典 ML 模型预测 135 万笔贷款违约的教学型分析项目**
 

@@ -1,6 +1,6 @@
 # tensorflow/tfx
 
-⭐ 2,188 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
+⭐ 2,189 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
 
 **给 ML 工程师：基于 TensorFlow 的生产级端到端 ML 流水线平台**
 

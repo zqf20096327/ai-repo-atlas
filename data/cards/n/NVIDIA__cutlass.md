@@ -1,6 +1,6 @@
 # NVIDIA/cutlass
 
-⭐ 10,812 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/cutlass) · [官网](https://docs.nvidia.com/cutlass/index.html) · 组织维护
+⭐ 10,816 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/cutlass) · [官网](https://docs.nvidia.com/cutlass/index.html) · 组织维护
 
 **CUDA 高性能线性代数（GEMM）C++ 模板与 Python DSL 库**
 

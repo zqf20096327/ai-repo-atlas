@@ -1,6 +1,6 @@
 # arxdsilva/agent-office
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/arxdsilva/agent-office) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/arxdsilva/agent-office) · 个人维护
 
 **为 AI 编码 agent 提供共享项目记忆与交接的桌面工作台**
 

@@ -1,6 +1,6 @@
 # FireRedTeam/FireRedASR2S
 
-⭐ 751 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/FireRedTeam/FireRedASR2S) · 组织维护 · 中文 README
+⭐ 752 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/FireRedTeam/FireRedASR2S) · 组织维护 · 中文 README
 
 **一体化工业级语音识别系统：ASR/VAD/LID/标点四模块**
 

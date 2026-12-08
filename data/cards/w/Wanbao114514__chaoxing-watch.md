@@ -1,6 +1,6 @@
 # Wanbao114514/chaoxing-watch
 
-⭐ 4 · Shell · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Wanbao114514/chaoxing-watch) · 个人维护 · 中文 README
+⭐ 5 · Shell · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Wanbao114514/chaoxing-watch) · 个人维护 · 中文 README
 
 **学习通章节刷课 agent skill：自动播放视频并答题**
 

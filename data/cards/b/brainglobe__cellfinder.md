@@ -1,6 +1,6 @@
 # brainglobe/cellfinder
 
-⭐ 233 · Python · BSD-3-Clause · 推送 2026-11-04 · [GitHub](https://github.com/brainglobe/cellfinder) · [官网](https://brainglobe.info/documentation/cellfinder/index.html) · 组织维护
+⭐ 233 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/brainglobe/cellfinder) · [官网](https://brainglobe.info/documentation/cellfinder/index.html) · 组织维护
 
 **科研用户在大体积 3D 显微图像中自动检测细胞**
 

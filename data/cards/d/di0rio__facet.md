@@ -1,6 +1,6 @@
 # di0rio/facet
 
-⭐ 5 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/di0rio/facet) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/di0rio/facet) · 个人维护
 
 **在一个桌面窗口统一运行 Claude/Codex 等多个 AI CLI 的客户端**
 

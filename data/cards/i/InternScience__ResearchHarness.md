@@ -1,6 +1,6 @@
 # InternScience/ResearchHarness
 
-⭐ 53 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/InternScience/ResearchHarness) · [官网](https://huggingface.co/spaces/InternScience/ResearchHarness) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/InternScience/ResearchHarness) · [官网](https://huggingface.co/spaces/InternScience/ResearchHarness) · 个人维护 · 中文 README
 
 **轻量通用工具调用 LLM agent 运行时：跑基准评测与个人助理**
 

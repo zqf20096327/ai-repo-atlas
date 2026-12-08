@@ -1,6 +1,6 @@
 # censgate/redact
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
 
 **Rust 实现的 PII/密钥检测与脱敏引擎，含网关与证据链**
 

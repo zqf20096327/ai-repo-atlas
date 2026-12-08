@@ -1,6 +1,6 @@
 # Edge-AI-HQ/proactive-assistant
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Edge-AI-HQ/proactive-assistant) · [官网](https://proactive-ai-web-prod.fly.dev/) · 组织维护 · 中文 README
+⭐ 84 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Edge-AI-HQ/proactive-assistant) · [官网](https://proactive-ai-web-prod.fly.dev/) · 组织维护 · 中文 README
 
 **面向个人的主动式 AI 助手：后台构建记忆并主动推送建议卡片**
 

@@ -1,6 +1,6 @@
 # anwerj/youtube-uploader-mcp
 
-⭐ 77 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anwerj/youtube-uploader-mcp) · 个人维护
+⭐ 78 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anwerj/youtube-uploader-mcp) · 个人维护
 
 **MCP 服务器：让 AI 客户端直接上传/更新/定时发布 YouTube 视频**
 

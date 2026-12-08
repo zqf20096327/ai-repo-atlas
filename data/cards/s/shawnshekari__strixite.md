@@ -1,6 +1,6 @@
 # shawnshekari/strixite
 
-⭐ 112 · C++ · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
+⭐ 113 · C++ · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
 
 **面向 AMD Strix Halo 单芯片的从零手写 LLM 推理引擎**
 

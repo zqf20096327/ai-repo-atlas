@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-writer
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-writer) · [官网](https://wonseokjung.github.io/connect-ai-writer/) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-writer) · [官网](https://wonseokjung.github.io/connect-ai-writer/) · 个人维护
 
 **给个人创作者与YouTuber的AI写作代理：一键产出多平台帖与配图**
 

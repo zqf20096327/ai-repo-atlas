@@ -1,6 +1,6 @@
 # ahaodev/shadmin
 
-⭐ 179 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ahaodev/shadmin) · [官网](https://shadmin.ahaodev.com) · 个人维护 · 中文 README
+⭐ 179 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ahaodev/shadmin) · [官网](https://shadmin.ahaodev.com) · 个人维护 · 中文 README
 
 **Go + React 的企业级全栈 RBAC 权限管理系统**
 

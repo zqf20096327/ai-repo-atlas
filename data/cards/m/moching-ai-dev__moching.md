@@ -1,6 +1,6 @@
 # moching-ai-dev/moching
 
-⭐ 15 · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/moching-ai-dev/moching) · [官网](https://mochingcode.com) · 组织维护 · 中文 README
+⭐ 14 · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/moching-ai-dev/moching) · [官网](https://mochingcode.com) · 组织维护 · 中文 README
 
 **控制整台电脑的桌面 AI 操作员：290+ 工具自动执行任务**
 

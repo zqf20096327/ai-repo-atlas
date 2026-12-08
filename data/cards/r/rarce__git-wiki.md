@@ -1,6 +1,6 @@
 # rarce/git-wiki
 
-⭐ 22 · Shell · MIT · 推送 2026-06-04 · [GitHub](https://github.com/rarce/git-wiki) · 个人维护
+⭐ 23 · Shell · MIT · 推送 2026-06-04 · [GitHub](https://github.com/rarce/git-wiki) · 个人维护
 
 **在自有 git 仓库中自维护知识 wiki 的 Agent 技能**
 

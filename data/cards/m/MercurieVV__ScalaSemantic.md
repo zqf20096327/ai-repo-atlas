@@ -1,6 +1,6 @@
 # MercurieVV/ScalaSemantic
 
-⭐ 24 · Scala · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MercurieVV/ScalaSemantic) · [官网](https://mercurievv.github.io/ScalaSemantic/) · 个人维护
+⭐ 24 · Scala · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MercurieVV/ScalaSemantic) · [官网](https://mercurievv.github.io/ScalaSemantic/) · 个人维护
 
 **给 AI 编码代理的 Scala 语义分析 MCP 服务器**
 

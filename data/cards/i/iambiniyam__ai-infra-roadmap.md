@@ -1,6 +1,6 @@
 # iambiniyam/ai-infra-roadmap
 
-⭐ 14 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/iambiniyam/ai-infra-roadmap) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iambiniyam/ai-infra-roadmap) · 个人维护
 
 **AI 基础设施学习路线图：9 层栈地图与 6 阶段进阶**
 

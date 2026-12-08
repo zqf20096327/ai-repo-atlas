@@ -1,6 +1,6 @@
 # qianhaoq/dota2.ai
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
 **Dota 2 玩家的赛后复盘教练：解析录像给出证据化分析**
 

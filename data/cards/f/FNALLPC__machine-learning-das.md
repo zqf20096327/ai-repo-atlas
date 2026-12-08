@@ -1,6 +1,6 @@
 # FNALLPC/machine-learning-das
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-10-12 · [GitHub](https://github.com/FNALLPC/machine-learning-das) · [官网](https://fnallpc.github.io/machine-learning-das/) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FNALLPC/machine-learning-das) · [官网](https://fnallpc.github.io/machine-learning-das/) · 组织维护
 
 **LPC DAS 机器学习短课教程集：用多框架构建粒子物理分类器**
 

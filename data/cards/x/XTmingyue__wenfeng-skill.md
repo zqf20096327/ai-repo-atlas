@@ -1,6 +1,6 @@
 # XTmingyue/wenfeng-skill
 
-⭐ 29 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/XTmingyue/wenfeng-skill) · 个人维护 · 中文 README
+⭐ 30 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/XTmingyue/wenfeng-skill) · 个人维护 · 中文 README
 
 **从单本小说提炼叙事与文风规则、生成可复用写作 Skill 的蒸馏器**
 

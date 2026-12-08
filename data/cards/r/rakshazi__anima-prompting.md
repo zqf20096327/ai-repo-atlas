@@ -1,6 +1,6 @@
 # rakshazi/anima-prompting
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
 
 **教 agent 写 Anima 提示词并经 ComfyUI 渲染的技能包**
 

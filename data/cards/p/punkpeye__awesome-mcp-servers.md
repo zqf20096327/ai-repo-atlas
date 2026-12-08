@@ -1,10 +1,10 @@
 # punkpeye/awesome-mcp-servers
 
-⭐ 98,883 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/punkpeye/awesome-mcp-servers) · [官网](https://glama.ai/mcp/servers) · 个人维护
+⭐ 98,922 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/punkpeye/awesome-mcp-servers) · [官网](https://glama.ai/mcp/servers) · 个人维护 · 中文 README
 
-**面向 AI 开发者的 MCP 服务器策展清单，按类别组织**
+**MCP 服务器策展清单：按 50+ 类别收录自部署实现**
 
-一份以多语言（英/繁中/简中/日/韩/泰等）维护的 Model Context Protocol 服务器聚合清单，收录可自行安装运行的自托管服务器条目，另以链接指向远程托管服务器清单与客户端清单。条目按 50+ 个功能类别（聚合器、数据库、浏览器自动化、金融等）组织，并用表情符号标注实现语言（Python/TypeScript/Go/Rust 等）、本地/云服务形态与支持的操作系统；配有官方实现🎖️标记、客户端资源、教程链接与配套网页版目录。
+一份 Model Context Protocol（MCP）服务器的精选清单，收录可自行安装运行的 GitHub 开源实现，并标注官方实现、编程语言（Python/TypeScript/Go/Rust/Java 等）、本地/云作用域与支持的操作系统。清单按 50 多个类别（聚合器、浏览器自动化、数据库、编码代理、金融、知识记忆等）组织，另附 MCP 协议介绍、客户端清单指引与教程链接，并提供与仓库同步的网页版目录。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 收录自托管 MCP 服务器的策展清单，按 50+ 类别组织
-- 条目标注实现语言、本地/云形态与 macOS/Windows/Linux 支持
-- 配套网页版目录，与仓库同步
-- 附教程（TDQS、MCP Quickstart、Claude Desktop 配置 SQLite）与客户端清单链接
+- 按 50+ 功能类别组织的服务器条目，覆盖本地与云两种作用域
+- 每条目标注编程语言、官方实现徽章与 macOS/Windows/Linux 支持
+- 附 MCP 协议说明、客户端清单（awesome-mcp-clients）与远程服务器清单指引
+- 提供与仓库同步的网页版目录
 
 ## 适用场景
 
-- 为 AI 应用查找可接入特定资源（数据库、文件、API）的 MCP 服务器
-- 按编程语言或部署形态筛选 MCP 服务器实现
-- 寻找官方实现的 MCP 服务器以接入现有工具链
+- 为 AI 客户端寻找可自部署的 MCP 服务器实现
+- 按领域（数据库、浏览器自动化、知识记忆等）浏览 MCP 生态
+- 查阅 MCP 协议入门教程与快速上手资料
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 
 > L18: A curated list of awesome Model Context Protocol (MCP) servers.
 > L24: MCP is an open protocol that enables AI models to securely interact with local and remote resources through standar
-> L74: * 🔗 - Aggregators
+> L69: ## Server Implementations
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `bb5e74c1c4a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `d41782eff5fe` · [字段定义](../../DATASET.md)*

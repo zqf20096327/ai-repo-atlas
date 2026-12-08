@@ -1,10 +1,10 @@
 # charmbracelet/crush
 
-⭐ 29,287 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护
+⭐ 29,296 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护
 
-**终端里的 agentic 编程工具，接入用户自选 LLM**
+**终端里的 agentic 编程助手，可接入多种 LLM**
 
-Crush 是一款在终端中运行的 agentic 编程工具，将用户的工具、代码与工作流接入所选 LLM。支持通过 OpenAI 或 Anthropic 兼容 API 配置多模型，可在会话中切换模型并保留上下文；每个项目可维护多个会话。利用 LSP 提供额外上下文，通过 MCP（http/stdio/sse）扩展能力，MCP 服务器可经 Claude Channels 向会话推送实时事件。覆盖 macOS、Linux、Windows、Android 及 BSD 等平台，提供 Homebrew、Nix、Debian/Fedora 包等多种安装途径。默认模型清单由开源仓库 Catwalk 管理，官方模型提供方为 Charm 的 Hyper。许可证为 FSL-1.1-MIT。
+Crush 是运行在终端中的编程 Agent 工具，将开发者的工具、代码与工作流接入所选 LLM。支持通过 OpenAI 或 Anthropic 兼容 API 接入多模型，可在会话中途切换模型并保留上下文；以会话为单位管理项目的多个工作上下文，利用 LSP 获取代码上下文，并可通过 MCP（http/stdio/sse）扩展能力。提供 Homebrew、Nix、Debian/Ubuntu、Fedora/RHEL、Scoop 等安装方式，支持 macOS、Linux、Windows、Android、FreeBSD 等。许可为 FSL-1.1-MIT。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ Crush 是一款在终端中运行的 agentic 编程工具，将用户的工具�
 
 ## 能力要点
 
-- 多模型接入：OpenAI 或 Anthropic 兼容 API，可中途切换并保留上下文
-- 利用 LSP 提供额外上下文
-- 通过 MCP（http/stdio/sse）扩展能力，支持 Claude Channels 实时事件推送
-- 多平台终端支持，含 client/server 模式与 HTTP API
+- 多模型接入：OpenAI/Anthropic 兼容 API，可中途切换模型并保留上下文
+- 利用 LSP 为 Agent 提供代码上下文
+- 通过 MCP（http/stdio/sse）扩展工具能力，支持 Claude Channels 实时事件推送
+- 覆盖 macOS/Linux/Windows/Android/FreeBSD 等多平台终端
 
 ## 适用场景
 
-- 在终端中让 LLM 代理完成编码任务
-- 在同一项目中维护多个工作会话与上下文
-- 接入本地模型或 Bedrock/Vertex AI 等自有渠道进行编码辅助
+- 在终端里让 LLM Agent 辅助阅读和修改代码
+- 在多个项目会话间保持各自的上下文
+- 通过 MCP 把 CI 失败、webhook 等事件接入编程会话
 
 ## 场景标签
 
@@ -45,7 +45,8 @@ Crush 是一款在终端中运行的 agentic 编程工具，将用户的工具�
 ## 证据(README 行号)
 
 > L7:  Your new coding bestie, now available in your favourite terminal. Your tools, your code, and your workflows, wired 
-> L59: You can also use Crush with Anthropic, OpenAI, Gemini, OpenRouter, Bedrock,
+> L14: - **Multi-Model:** choose from a wide range of LLMs or add your own via OpenAI-
+> L19: - **Extensible:** add capabilities via MCPs (`http`, `stdio`, and `sse`)
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a5a0185c330f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f653d49496d9` · [字段定义](../../DATASET.md)*

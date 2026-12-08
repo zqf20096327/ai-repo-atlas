@@ -1,6 +1,6 @@
 # microsoft/physical-ai-toolchain
 
-⭐ 140 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/physical-ai-toolchain) · 组织维护
+⭐ 141 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/physical-ai-toolchain) · 组织维护
 
 **机器人/物理 AI 全生命周期工具链：采集→训练→评估→部署**
 

@@ -1,6 +1,6 @@
 # adkit/ads-skills
 
-⭐ 49 · MIT · 推送 2026-11-28 · [GitHub](https://github.com/adkit/ads-skills) · [官网](https://adkit.so) · 个人维护
+⭐ 51 · MIT · 推送 2026-11-28 · [GitHub](https://github.com/adkit/ads-skills) · [官网](https://adkit.so) · 个人维护
 
 **教 AI 代理投放广告的 Claude 技能包**
 

@@ -1,6 +1,6 @@
 # mojtaba-arvin/data-to-decision-copilot
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
 
 **只读数据分析 copilot：自然语言问题转为可审计查询与决策依据**
 

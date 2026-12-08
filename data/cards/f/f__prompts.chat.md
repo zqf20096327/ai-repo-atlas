@@ -1,6 +1,6 @@
 # f/prompts.chat
 
-⭐ 179,361 · MDX · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/f/prompts.chat) · [官网](https://prompts.chat) · 个人维护
+⭐ 179,443 · MDX · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/f/prompts.chat) · [官网](https://prompts.chat) · 个人维护
 
 **面向 AI 用户的开源提示词库：浏览、分享与自托管提示词**
 

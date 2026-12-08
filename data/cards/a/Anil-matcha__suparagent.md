@@ -1,6 +1,6 @@
 # Anil-matcha/suparagent
 
-⭐ 7,270 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Anil-matcha/suparagent) · [官网](https://suparagent.ai) · 个人维护
+⭐ 7,275 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Anil-matcha/suparagent) · [官网](https://suparagent.ai) · 个人维护
 
 **为个人和小团队提供可自托管的 AI 同事工作区**
 

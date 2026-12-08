@@ -1,6 +1,6 @@
 # pyg-team/pyg-lib
 
-⭐ 244 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
+⭐ 244 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
 
 **PyTorch Geometric 的底层图神经网络算子库**
 

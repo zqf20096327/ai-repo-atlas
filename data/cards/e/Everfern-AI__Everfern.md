@@ -1,6 +1,6 @@
 # Everfern-AI/Everfern
 
-⭐ 112 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Everfern-AI/Everfern) · [官网](https://everfern.app) · 组织维护
+⭐ 113 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Everfern-AI/Everfern) · [官网](https://everfern.app) · 组织维护
 
 **本地运行的桌面 AI 代理：像人一样操作电脑完成任意任务**
 

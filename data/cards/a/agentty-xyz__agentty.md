@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **终端中的多 Agent 编码会话管理器，隔离分支并审查 diff**
 

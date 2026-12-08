@@ -1,6 +1,6 @@
 # VforVitorio/F1-StratLab
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/VforVitorio/F1-StratLab) · [官网](https://f1stratlab.com/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/VforVitorio/F1-StratLab) · [官网](https://f1stratlab.com/) · 个人维护
 
 **面向 F1 车迷与研究者：六智能体逐圈推演回放并解释比赛策略**
 

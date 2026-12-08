@@ -1,6 +1,6 @@
 # RomeroYang/free-llm-api-deals
 
-⭐ 10 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
+⭐ 10 · Python · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
 
 **为开发者汇总 LLM API 免费额度与折扣的数据清单**
 

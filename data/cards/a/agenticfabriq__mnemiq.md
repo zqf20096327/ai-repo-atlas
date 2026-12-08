@@ -1,6 +1,6 @@
 # agenticfabriq/mnemiq
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
 
 **可调优的文本转 SQL 引擎：在自有数据库上问答与评测**
 

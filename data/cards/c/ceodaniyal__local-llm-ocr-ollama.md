@@ -1,6 +1,6 @@
 # ceodaniyal/local-llm-ocr-ollama
 
-⭐ 14 · Python · 推送 2025-12-11 · [GitHub](https://github.com/ceodaniyal/local-llm-ocr-ollama) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Ollama 视觉模型做免费离线 OCR 的 Python 脚本**
 

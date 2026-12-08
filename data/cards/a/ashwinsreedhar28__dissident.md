@@ -1,6 +1,6 @@
 # ashwinsreedhar28/dissident
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ashwinsreedhar28/dissident) · [官网](https://huggingface.co/collections/ashwin-sreedhar/dissident-v2-verified-bf16-abliterated-checkpoints-6b0f0cb8c6e154c27bd41767) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **bf16 拒绝方向消融与本地安全评测的复现工具**
 
@@ -11,7 +11,7 @@ Python 包（MIT，前身 persona-lab），在 bf16 下对 dense、hybrid-attent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

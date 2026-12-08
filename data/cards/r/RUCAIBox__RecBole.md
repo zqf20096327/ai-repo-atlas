@@ -1,6 +1,6 @@
 # RUCAIBox/RecBole
 
-⭐ 4,634 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RUCAIBox/RecBole) · [官网](https://recbole.io/) · 组织维护 · 中文 README
+⭐ 4,635 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RUCAIBox/RecBole) · [官网](https://recbole.io/) · 组织维护 · 中文 README
 
 **面向推荐算法研究的统一 PyTorch 实现库**
 

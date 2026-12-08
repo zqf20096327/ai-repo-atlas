@@ -1,6 +1,6 @@
 # zkzkGamal/zkzkAgent
 
-⭐ 15 · Python · 推送 2026-11-16 · [GitHub](https://github.com/zkzkGamal/zkzkAgent) · 个人维护
+⭐ 15 · Python · 推送 2026-12-07 · [GitHub](https://github.com/zkzkGamal/zkzkAgent) · 个人维护
 
 **给 Linux 用户的本地 AI 系统管理 agent，多节点路由架构**
 

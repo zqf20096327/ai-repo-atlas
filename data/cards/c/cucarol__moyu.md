@@ -1,6 +1,6 @@
 # cucarol/moyu
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cucarol/moyu) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cucarol/moyu) · 个人维护 · 中文 README
 
 **让 AI agent 在 3D 像素牌桌上自动与你玩游戏的插件**
 

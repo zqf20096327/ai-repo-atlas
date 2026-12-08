@@ -1,6 +1,6 @@
 # claudioemmanuel/squeez
 
-⭐ 257 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/claudioemmanuel/squeez) · 个人维护
+⭐ 258 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/claudioemmanuel/squeez) · 个人维护
 
 **为 7 个 AI 编码 CLI 压缩工具输出以节省上下文 token 的 hook 工具**
 

@@ -1,6 +1,6 @@
 # psmarter/mini-infer
 
-⭐ 221 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/psmarter/mini-infer) · [官网](https://smarter.xin/) · 个人维护 · 中文 README
+⭐ 222 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/psmarter/mini-infer) · [官网](https://smarter.xin/) · 个人维护 · 中文 README
 
 **从零实现的 LLM 推理引擎，含分页 KV 缓存与 OpenAI 兼容服务**
 

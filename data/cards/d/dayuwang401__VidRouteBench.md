@@ -1,6 +1,6 @@
 # dayuwang401/VidRouteBench
 
-⭐ 276 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dayuwang401/VidRouteBench) · [官网](https://arxiv.org/abs/2611.28099) · 个人维护
+⭐ 284 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dayuwang401/VidRouteBench) · [官网](https://arxiv.org/abs/2611.28099) · 个人维护
 
 **预算约束下文生图视频模型路由的评测基准（16 条 arm）**
 

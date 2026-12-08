@@ -1,6 +1,6 @@
 # PriceNing/LLM-AIO-Gateway
 
-⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PriceNing/LLM-AIO-Gateway) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PriceNing/LLM-AIO-Gateway) · 个人维护 · 中文 README
 
 **统一 OpenAI/Anthropic 协议的 LLM API 网关，支持视觉注入**
 

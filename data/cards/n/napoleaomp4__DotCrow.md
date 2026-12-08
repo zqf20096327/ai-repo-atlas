@@ -1,6 +1,6 @@
 # napoleaomp4/DotCrow
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/napoleaomp4/DotCrow) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/napoleaomp4/DotCrow) · 个人维护
 
 **本地运行的多 agent AI 任务执行工具：委派整任务由六个 agent 协作完成**
 

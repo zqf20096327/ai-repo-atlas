@@ -1,6 +1,6 @@
 # JIGGAI/ClawKitchen
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/JIGGAI/ClawKitchen) · [官网](https://clawkitchen.ai) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/JIGGAI/ClawKitchen) · [官网](https://clawkitchen.ai) · 组织维护
 
 **OpenClaw 多 agent 管理控制台插件（Web 仪表盘）**
 

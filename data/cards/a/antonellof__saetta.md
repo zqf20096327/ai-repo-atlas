@@ -1,6 +1,6 @@
 # antonellof/saetta
 
-⭐ 26 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/antonellof/saetta) · [官网](https://saetta.dev) · 个人维护
+⭐ 26 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/antonellof/saetta) · [官网](https://saetta.dev) · 个人维护
 
 **Mac 本地编码 agent 运行时：单二进制内置推理引擎跑开源编码模型**
 

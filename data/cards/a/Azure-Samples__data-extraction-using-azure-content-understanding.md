@@ -1,6 +1,6 @@
 # Azure-Samples/data-extraction-using-azure-content-understanding
 
-⭐ 30 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/Azure-Samples/data-extraction-using-azure-content-understanding) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/Azure-Samples/data-extraction-using-azure-content-understanding) · 组织维护
 
 **基于 Azure Content Understanding 的文档数据提取与自然语言查询示例方案**
 

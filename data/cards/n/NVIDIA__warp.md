@@ -1,6 +1,6 @@
 # NVIDIA/warp
 
-⭐ 7,414 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/warp) · [官网](https://nvidia.github.io/warp/stable/) · 组织维护
+⭐ 7,416 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/warp) · [官网](https://nvidia.github.io/warp/stable/) · 组织维护
 
 **给仿真/机器人/ML 开发者的 GPU 可微分 Python 核框架**
 

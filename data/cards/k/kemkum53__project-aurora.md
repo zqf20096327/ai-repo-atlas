@@ -1,6 +1,6 @@
 # kemkum53/project-aurora
 
-⭐ 6 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kemkum53/project-aurora) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kemkum53/project-aurora) · 个人维护
 
 **自托管语音家庭助手：中枢大脑加设备经协议配对**
 

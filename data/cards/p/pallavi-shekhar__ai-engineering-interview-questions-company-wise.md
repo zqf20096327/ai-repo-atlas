@@ -1,10 +1,10 @@
 # pallavi-shekhar/ai-engineering-interview-questions-company-wise
 
-⭐ 2,161 · Markdown · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
+⭐ 2,169 · Markdown · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
 
-**面向 AI 工程师求职者的分公司面试题库**
+**35 家公司 AI 工程面试题公司分册清单（含答案链接）**
 
-由 Outcome School 维护的 AI 工程面试题汇编：收录 35 家公司公开报道的面试题，按公司组织，覆盖 AI Engineer、LLM Engineer、MLOps 等 15 类岗位。题目按 LLM 内部机制、推理与服务、RAG、Agent 等主题分组，标注提问公司与答案链接，答案以外链形式提供，持续更新。README 说明题目来自公开信息，不保证覆盖具体面试流程，无安装运行环节。
+由 Outcome School 维护的面试准备资料：收录 35 家公司 AI 工程岗位面试中公开报道过的真实问题，按公司分节组织，并单列跨公司高频问题。覆盖 LLM 内部机制、推理与 GPU 性能、RAG 与检索、Agent 与工具调用等主题，多数问题附有外部答案链接。适用于 AI 工程师、LLM 工程师、MLOps 等岗位求职者。README 说明题目来自公开报道，且会持续更新。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 35 家公司面试题按公司分组，标注每题提问方
-- 通用高频题单独汇总，避免跨公司重复
-- 覆盖 LLM 架构、推理优化、RAG、Agent 等主题
-- 每题附外部答案链接，持续补充更新
+- 收录 35 家公司的面试问题并按公司分节组织
+- 跨公司高频问题单独汇总，每题标注出题公司
+- 主题覆盖 LLM 内部机制、推理/服务/GPU 性能、RAG、Agent 与工具调用
+- 多数问题附答案链接，持续更新
 
 ## 适用场景
 
-- 准备 AI/LLM 工程岗位面试，按目标公司查题
-- 梳理 LLM 推理、RAG、Agent 等主题的常见考点
-- 了解各公司面试关注的重点方向
+- 准备 AI 工程师/LLM 工程师岗位面试
+- 按目标公司查看其面试考察重点
+- 系统梳理 LLM 推理与 RAG 领域知识点
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: > Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with an
-> L46: - Questions are compiled from publicly reported interview experiences. Nothing here is confidential. Interview loop
+> L44: ## How to use this
 > L55: ### LLM Internals and Architecture
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ed949cefa02f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ebf145e7a41b` · [字段定义](../../DATASET.md)*

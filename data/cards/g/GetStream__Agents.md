@@ -1,6 +1,6 @@
 # GetStream/Agents
 
-⭐ 8,228 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://visionagents.ai) · 组织维护
+⭐ 8,229 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://visionagents.ai) · 组织维护
 
 **用 Go 快速搭建文本/语音/视频 AI Agent 的后端框架**
 

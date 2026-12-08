@@ -1,6 +1,6 @@
 # hendersontrent/correctipy
 
-⭐ 12 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/hendersontrent/correctipy) · [官网](http://correctipy.readthedocs.io/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/hendersontrent/correctipy) · [官网](http://correctipy.readthedocs.io/) · 个人维护
 
 **对相关样本上两个ML模型比较的校正统计检验Python库**
 

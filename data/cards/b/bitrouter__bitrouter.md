@@ -1,6 +1,6 @@
 # bitrouter/bitrouter
 
-⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
+⭐ 244 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
 **本地部署的 LLM 网关：为 agent 工作负载提供可审计的模型路由**
 

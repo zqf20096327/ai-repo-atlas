@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide
 
-⭐ 60 · 推送 2026-11-30 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 68 · 推送 2026-11-30 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **独立开发者用 CoreGold 虚拟卡管理多个 AI 工具订阅的指南**
 

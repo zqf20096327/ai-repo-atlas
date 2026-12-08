@@ -1,6 +1,6 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 39,585 · Dart · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
+⭐ 40,347 · Dart · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 装进手机：本机运行 AI 编码代理，也能遥控电脑**
 

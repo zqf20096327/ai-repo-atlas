@@ -1,6 +1,6 @@
 # the-snowpear/omp-studio
 
-⭐ 291 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
+⭐ 298 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
 
 **oh-my-pi 编码代理的跨平台桌面 GUI 工作台**
 

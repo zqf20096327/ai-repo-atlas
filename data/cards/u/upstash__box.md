@@ -1,6 +1,6 @@
 # upstash/box
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/upstash/box) · [官网](https://upstash.com/docs/box) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/upstash/box) · [官网](https://upstash.com/docs/box) · 组织维护
 
 **Upstash Box 的 TypeScript/Python SDK 与 CLI：沙箱化 AI 编程 agent**
 

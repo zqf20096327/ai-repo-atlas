@@ -1,6 +1,6 @@
 # nay-cat/ChromeChat
 
-⭐ 15 · JavaScript · 推送 2026-05-22 · [GitHub](https://github.com/nay-cat/ChromeChat) · [官网](https://nay-cat.github.io/ChromeChat/) · 个人维护
+⭐ 16 · JavaScript · 推送 2026-05-22 · [GitHub](https://github.com/nay-cat/ChromeChat) · [官网](https://nay-cat.github.io/ChromeChat/) · 个人维护
 
 **浏览器内离线聊天 PWA：调用 Chrome 内置 Gemini Nano，无需服务器或 API key**
 

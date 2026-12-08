@@ -1,6 +1,6 @@
 # wici-ai/inferssd
 
-⭐ 1,216 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
+⭐ 1,223 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
 
 **从 SSD 流式加载超大 MoE 模型的本地推理引擎**
 

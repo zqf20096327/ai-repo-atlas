@@ -1,6 +1,6 @@
 # Just-Curieous/Curie
 
-⭐ 373 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Just-Curieous/Curie) · [官网](https://www.just-curieous.com/) · 组织维护
+⭐ 373 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Just-Curieous/Curie) · [官网](https://www.just-curieous.com/) · 组织维护
 
 **给科研人员的 AI 实验自动化代理：从假设到报告端到端执行**
 

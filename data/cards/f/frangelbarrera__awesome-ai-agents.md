@@ -1,6 +1,6 @@
 # frangelbarrera/awesome-ai-agents
 
-⭐ 22 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/frangelbarrera/awesome-ai-agents) · 个人维护
+⭐ 22 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/frangelbarrera/awesome-ai-agents) · 个人维护
 
 **AI agent 工具策展清单：覆盖框架、编码/自动化/安全 agent 等 22 类**
 

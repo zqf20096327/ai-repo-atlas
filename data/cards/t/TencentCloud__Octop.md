@@ -1,6 +1,6 @@
 # TencentCloud/Octop
 
-⭐ 12,984 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TencentCloud/Octop) · [官网](https://octop.cloud) · 组织维护 · 中文 README
+⭐ 13,058 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TencentCloud/Octop) · [官网](https://octop.cloud) · 组织维护 · 中文 README
 
 **自托管多用户多 Agent 的个人/团队 AI 助手平台**
 

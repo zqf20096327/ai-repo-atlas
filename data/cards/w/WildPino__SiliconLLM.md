@@ -1,6 +1,6 @@
 # WildPino/SiliconLLM
 
-⭐ 17 · C · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
+⭐ 17 · C · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
 
 **面向消费级 CPU 的原生 LLM 架构研究项目与 C 推理引擎**
 

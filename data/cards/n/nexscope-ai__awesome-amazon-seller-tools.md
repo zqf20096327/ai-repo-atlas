@@ -1,6 +1,6 @@
 # nexscope-ai/awesome-amazon-seller-tools
 
-⭐ 53 · 推送 2026-11-11 · [GitHub](https://github.com/nexscope-ai/awesome-amazon-seller-tools) · 组织维护
+⭐ 52 · 推送 2026-11-11 · [GitHub](https://github.com/nexscope-ai/awesome-amazon-seller-tools) · 组织维护
 
 **面向 Amazon 卖家的电商工具与 AI agent 策展清单**
 

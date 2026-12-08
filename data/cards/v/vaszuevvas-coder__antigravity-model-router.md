@@ -1,6 +1,6 @@
 # vaszuevvas-coder/antigravity-model-router
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/vaszuevvas-coder/antigravity-model-router) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/vaszuevvas-coder/antigravity-model-router) · 个人维护
 
 **为 Google Antigravity 提供模型路由、MCP 与守护栏的插件**
 

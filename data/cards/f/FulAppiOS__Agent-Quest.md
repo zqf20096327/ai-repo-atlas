@@ -1,6 +1,6 @@
 # FulAppiOS/Agent-Quest
 
-⭐ 190 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/FulAppiOS/Agent-Quest) · [官网](https://www.fulvioscichilone.it/agent-quest/) · 个人维护
+⭐ 192 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/FulAppiOS/Agent-Quest) · [官网](https://www.fulvioscichilone.it/agent-quest/) · 个人维护
 
 **把 Claude Code 与 Codex 会话可视化为幻想村庄的监控仪表盘**
 

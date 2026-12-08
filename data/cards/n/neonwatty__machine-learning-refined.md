@@ -1,10 +1,10 @@
 # neonwatty/machine-learning-refined
 
-⭐ 2,319 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/neonwatty/machine-learning-refined) · [官网](https://www.mlrefined.com/) · 组织维护
+⭐ 2,317 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/neonwatty/machine-learning-refined) · [官网](https://www.mlrefined.com/) · 组织维护
 
-**机器学习教材配套资源库：章节PDF、笔记、练习与讲义**
+**《Machine Learning Refined》教材配套资源库：用 Python 从零构建 ML 基础**
 
-《Machine Learning Refined》第二版教材的官方配套仓库，提供各章节 PDF 下载、Jupyter/Colab 源笔记本、练习、PPTX 讲义及学习路线图。教学法强调直觉、数学推导与不依赖高层库的 Python 从零实现，覆盖优化方法、回归、分类、无监督学习、核方法、神经网络、树模型与自动微分等主题，面向自学读者与高校教师。技术前置仅需 Python 与线性代数基础。
+大学教材 Machine Learning Refined 第二版的配套仓库：提供全部章节 PDF、Jupyter/Collab 源码笔记本、练习题、PPTX 讲义幻灯片与数据集下载，并给出面向独立学习者与授课教师的两条使用路径及四类课程的学习路线图。内容覆盖优化方法（零阶/一阶/二阶）、线性回归与分类、无监督学习、特征工程、核方法、神经网络与树模型，强调不用高层库从零实现模型。技术前提仅要求基础 Python 与矩阵数学。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 各章节 PDF、Jupyter 笔记本、练习与讲义可下载
-- 从零实现 ML 模型的教学法（直觉→推导→实现）
-- 提供四种课程/自学路线图（要点版、完整版、优化、深度学习）
-- 提供 Colab 与本地 Jupyter 运行方式
+- 14 章 PDF 教材、Jupyter/Collab 笔记本、练习与 PPTX 讲义一站式获取
+- 覆盖零阶/一阶/二阶优化、线性模型、核方法、神经网络与树模型
+- 面向独立学习者与教师分别提供入门指引与学习路线图
+- 附线性代数、自动微分等先修主题的附录内容
 
 ## 适用场景
 
-- 自学机器学习基础并从零实现经典模型
-- 高校教师选用教材并获取讲义与练习
-- 按路线图规划课程或自学路径
+- 自学机器学习基础，从零用 Python 实现经典模型
+- 教师为大学课程准备讲义、练习与教学路线图
+- 查找梯度下降、逻辑回归等主题的可视化笔记本示例
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L7: This repository contains a range of resources associated with the 2nd edition of the university textbook Machine Lea
 > L13: - Read or download the chapter PDFs
+> L74: Early drafts of the 2nd edition were released as Jupyter / Collab notebooks and are shared below.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `7ee3230af4b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `abf00379ebf6` · [字段定义](../../DATASET.md)*

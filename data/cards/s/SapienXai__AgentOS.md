@@ -1,6 +1,6 @@
 # SapienXai/AgentOS
 
-⭐ 144 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
+⭐ 145 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
 
 **OpenClaw 的数字员工控制台：集中管理 agent、任务与审批**
 

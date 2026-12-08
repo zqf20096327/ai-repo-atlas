@@ -1,6 +1,6 @@
 # video-db/StreamRAG
 
-⭐ 506 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
+⭐ 507 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
 
 **给开发者的视频库搜索/播放 Agent 接入方案**
 

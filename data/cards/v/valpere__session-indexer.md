@@ -1,6 +1,6 @@
 # valpere/session-indexer
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/valpere/session-indexer) · [官网](https://valpere.github.io/projects/session-indexer/) · 个人维护
+⭐ 42 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/valpere/session-indexer) · [官网](https://valpere.github.io/projects/session-indexer/) · 个人维护
 
 **对个人 Claude Code 会话历史做逐项目语义检索的 CLI 工具**
 

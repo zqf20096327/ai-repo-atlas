@@ -1,6 +1,6 @@
 # zhiyuanvision-lang/BothPage
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zhiyuanvision-lang/BothPage) · [官网](https://zhiyuanv.com/bothpage.html) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/zhiyuanvision-lang/BothPage) · [官网](https://zhiyuanv.com/bothpage.html) · 组织维护 · 中文 README
 
 **开发者与 ML 研究者的本地 Markdown+Git 笔记，与 AI agent 共同维护**
 

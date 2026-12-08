@@ -1,6 +1,6 @@
 # koelony/munia
 
-⭐ 32 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
 
 **macOS/Windows 语音键盘：按键说话，润色后文本直接落位**
 

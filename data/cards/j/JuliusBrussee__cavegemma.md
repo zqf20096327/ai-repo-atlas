@@ -1,6 +1,6 @@
 # JuliusBrussee/cavegemma
 
-⭐ 124 · Python · 推送 2026-11-17 · [GitHub](https://github.com/JuliusBrussee/cavegemma) · [官网](https://huggingface.co/JBrussee/gemma-4-31B-caveman) · 个人维护
+⭐ 125 · Python · 推送 2026-11-17 · [GitHub](https://github.com/JuliusBrussee/cavegemma) · [官网](https://huggingface.co/JBrussee/gemma-4-31B-caveman) · 个人维护
 
 **以穴居人简练风格输出回答的 Gemma 4 31B LoRA 微调模型**
 

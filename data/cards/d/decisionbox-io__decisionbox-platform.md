@@ -1,6 +1,6 @@
 # decisionbox-io/decisionbox-platform
 
-⭐ 124 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/decisionbox-io/decisionbox-platform) · [官网](https://decisionbox.io) · 组织维护
+⭐ 124 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/decisionbox-io/decisionbox-platform) · [官网](https://decisionbox.io) · 组织维护
 
 **连接数据仓库的自主 AI 数据发现分析平台**
 

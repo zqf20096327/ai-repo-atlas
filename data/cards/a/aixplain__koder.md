@@ -1,6 +1,6 @@
 # aixplain/koder
 
-⭐ 34 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/aixplain/koder) · [官网](https://koder.aixplain.com) · 组织维护
+⭐ 34 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/aixplain/koder) · [官网](https://koder.aixplain.com) · 组织维护
 
 **给开发者用的桌面与终端 AI 编程 agent，带权限控制**
 

@@ -1,6 +1,6 @@
 # crftwr/keyhac
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 组织维护
 
 **Python 脚本化键盘自定义工具：改键并可由 AI 代写自动化**
 

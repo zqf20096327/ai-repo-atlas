@@ -1,6 +1,6 @@
 # google/cybernetic-agent-governance-engine
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
 **AI agent 工具调用的运行时治理控制面：策略放行或拒绝并出凭证**
 

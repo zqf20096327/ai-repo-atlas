@@ -1,6 +1,6 @@
 # Sillyanonymous/ProjectSigma
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Sillyanonymous/ProjectSigma) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Sillyanonymous/ProjectSigma) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
 
 **自托管的 AI 角色卡库：百万级卡片管理、搜索、聊天与站点浏览**
 

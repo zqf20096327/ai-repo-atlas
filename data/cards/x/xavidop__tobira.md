@@ -1,6 +1,6 @@
 # xavidop/tobira
 
-⭐ 5 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xavidop/tobira) · [官网](https://xavidop.github.io/tobira/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一个终端客户端统一浏览/查询/解释多种数据库，内置只读防护**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

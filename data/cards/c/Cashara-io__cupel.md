@@ -1,6 +1,6 @@
 # Cashara-io/cupel
 
-⭐ 15 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Cashara-io/cupel) · [官网](https://www.buildpaperless.com.au/eunomia) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Cashara-io/cupel) · [官网](https://www.buildpaperless.com.au/eunomia) · 组织维护
 
 **自托管的 AI agent 共享记忆库：通过 MCP/REST 供各 AI 应用查询**
 

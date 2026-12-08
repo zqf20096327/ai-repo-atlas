@@ -1,6 +1,6 @@
 # eegdash/EEGDash
 
-⭐ 93 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
+⭐ 93 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
 
 **为神经科学研究者提供 985+ BIDS 格式脑电数据集的目录与 Python 库**
 

@@ -1,6 +1,6 @@
 # mycodespace-ai/devcapsule
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
 
 **将编码 agent、IDE 与调试工具置于同一 Docker 容器的开发环境工具**
 

@@ -1,6 +1,6 @@
 # dvmazur/async_llm
 
-⭐ 27 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dvmazur/async_llm) · [官网](https://dvmazur.github.io/async_llm/) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dvmazur/async_llm) · [官网](https://dvmazur.github.io/async_llm/) · 组织维护
 
 **免训练异步 LLM Agent 构建框架，基于共享缓存并发推理**
 

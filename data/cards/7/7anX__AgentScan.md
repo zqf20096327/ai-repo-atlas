@@ -1,6 +1,6 @@
 # 7anX/AgentScan
 
-⭐ 111 · Go · MIT · 推送 2026-08-01 · [GitHub](https://github.com/7anX/AgentScan) · 个人维护 · 中文 README
+⭐ 109 · Go · MIT · 推送 2026-08-01 · [GitHub](https://github.com/7anX/AgentScan) · 个人维护 · 中文 README
 
 **一条命令盘点 MCP、A2A Agent Card 与 LLM 开放接口暴露面**
 

@@ -1,6 +1,6 @@
 # CelestialCreator/pocket-pi
 
-⭐ 27 · Kotlin · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/CelestialCreator/pocket-pi) · [官网](https://github.com/CelestialCreator/pocket-pi/releases/latest) · 个人维护
+⭐ 28 · Kotlin · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/CelestialCreator/pocket-pi) · [官网](https://github.com/CelestialCreator/pocket-pi/releases/latest) · 个人维护
 
 **在 Android 手机上单 APK 运行 Pi 编程代理的应用**
 

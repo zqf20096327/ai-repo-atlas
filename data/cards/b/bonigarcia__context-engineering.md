@@ -1,6 +1,6 @@
 # bonigarcia/context-engineering
 
-⭐ 199 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bonigarcia/context-engineering) · [官网](https://hubs.la/Q04ksQ8J0) · 个人维护
+⭐ 199 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bonigarcia/context-engineering) · [官网](https://hubs.la/Q04ksQ8J0) · 个人维护
 
 **面向从业者的上下文工程书籍配套资源与示例集**
 

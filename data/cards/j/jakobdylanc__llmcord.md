@@ -1,6 +1,6 @@
 # jakobdylanc/llmcord
 
-⭐ 846 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jakobdylanc/llmcord) · 个人维护
+⭐ 847 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jakobdylanc/llmcord) · 个人维护
 
 **把 Discord 变成多人协作 LLM 聊天前端的机器人**
 

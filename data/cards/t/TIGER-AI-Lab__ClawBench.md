@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/ClawBench
 
-⭐ 1,420 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/TIGER-AI-Lab/ClawBench) · [官网](https://claw-bench.com) · 组织维护 · 中文 README
+⭐ 1,423 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TIGER-AI-Lab/ClawBench) · [官网](https://claw-bench.com) · 组织维护 · 中文 README
 
 **评测浏览器 AI agent 完成日常在线任务的基准**
 

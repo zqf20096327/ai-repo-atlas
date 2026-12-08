@@ -1,6 +1,6 @@
 # qunqin24/Pulse
 
-⭐ 688 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://github.com/qunqin24/Pulse/releases/latest) · 个人维护 · 中文 README
+⭐ 691 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://github.com/qunqin24/Pulse/releases/latest) · 个人维护 · 中文 README
 
 **给 macOS 开发者在屏幕边缘显示 84 个 AI 编码工具用量余量的监视器**
 

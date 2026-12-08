@@ -1,6 +1,6 @@
 # cathyzhang0905/wechat-radar
 
-⭐ 13 · Python · 推送 2026-09-07 · [GitHub](https://github.com/cathyzhang0905/wechat-radar) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cathyzhang0905/wechat-radar) · 个人维护 · 中文 README
 
 **AI 驱动的微信公众号智能日报工具：自动抓取筛选推送**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

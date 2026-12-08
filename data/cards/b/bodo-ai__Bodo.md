@@ -1,6 +1,6 @@
 # bodo-ai/Bodo
 
-⭐ 386 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/bodo-ai/Bodo) · [官网](https://docs.bodo.ai) · 组织维护
+⭐ 386 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bodo-ai/Bodo) · [官网](https://docs.bodo.ai) · 组织维护
 
 **大规模 Python 数据处理的 Pandas 替代库**
 

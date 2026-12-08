@@ -1,6 +1,6 @@
 # Fzkuji/OpenProgram
 
-⭐ 413 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
+⭐ 419 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
 **开源 agent harness：用 Python 程序编写与运行 LLM agent**
 

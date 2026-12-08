@@ -1,6 +1,6 @@
 # synchopate/llama-modchip
 
-⭐ 1,469 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
+⭐ 1,472 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
 
 **在纯 CPU 上运行 26B–284B MoE 大模型的本地推理引擎**
 

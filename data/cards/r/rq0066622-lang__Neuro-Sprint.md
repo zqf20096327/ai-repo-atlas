@@ -1,6 +1,6 @@
 # rq0066622-lang/Neuro-Sprint
 
-⭐ 55 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/rq0066622-lang/Neuro-Sprint) · 个人维护
+⭐ 55 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/rq0066622-lang/Neuro-Sprint) · 个人维护
 
 **纯前端 HTML/CSS/JS 脑力训练网页应用，含 5 个认知训练模块**
 

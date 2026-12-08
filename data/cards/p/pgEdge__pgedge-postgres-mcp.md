@@ -1,6 +1,6 @@
 # pgEdge/pgedge-postgres-mcp
 
-⭐ 253 · Go · PostgreSQL · 推送 2026-12-04 · [GitHub](https://github.com/pgEdge/pgedge-postgres-mcp) · [官网](https://docs.pgedge.com/pgedge-postgres-mcp-server) · 组织维护
+⭐ 253 · Go · PostgreSQL · 推送 2026-12-07 · [GitHub](https://github.com/pgEdge/pgedge-postgres-mcp) · [官网](https://docs.pgedge.com/pgedge-postgres-mcp-server) · 组织维护
 
 **PostgreSQL MCP 服务器，让 LLM 客户端以自然语言查询数据库**
 

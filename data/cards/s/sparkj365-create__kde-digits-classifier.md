@@ -1,6 +1,6 @@
 # sparkj365-create/kde-digits-classifier
 
-⭐ 7 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sparkj365-create/kde-digits-classifier) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sparkj365-create/kde-digits-classifier) · 个人维护
 
 **手写数字的贝叶斯 KDE 分类器库，含调参评估**
 

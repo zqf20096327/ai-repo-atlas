@@ -1,6 +1,6 @@
 # maida-ai/maida
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/maida-ai/maida) · [官网](https://maida.ai) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/maida-ai/maida) · [官网](https://maida.ai) · 组织维护
 
 **AI agent 行为回归门禁：合并前检查 agent 变更是否破坏行为**
 

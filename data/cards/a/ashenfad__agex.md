@@ -1,6 +1,6 @@
 # ashenfad/agex
 
-⭐ 44 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ashenfad/agex) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ashenfad/agex) · 个人维护
 
 **在版本化工作区上运行的 Python agent 框架**
 

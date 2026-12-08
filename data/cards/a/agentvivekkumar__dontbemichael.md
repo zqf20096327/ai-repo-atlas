@@ -1,6 +1,6 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 592 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 793 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
 **让小型企业运行一支 AI 员工办公室的桌面应用**
 

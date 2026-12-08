@@ -1,6 +1,6 @@
 # azula1A89/mindmap
 
-⭐ 20 · C++ · MIT · 推送 2025-12-12 · [GitHub](https://github.com/azula1A89/mindmap) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C++ 编写的思维导图编辑器，可选接入本地 LLM 生成灵感**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # davidalmeida90/quant-models
 
-⭐ 37 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/davidalmeida90/quant-models) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/davidalmeida90/quant-models) · 个人维护
 
 **量化金融模型的开源 Python 实现集合：期权定价、波动率、组合与蒙特卡洛**
 

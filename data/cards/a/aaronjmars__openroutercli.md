@@ -1,6 +1,6 @@
 # aaronjmars/openroutercli
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aaronjmars/openroutercli) · [官网](https://www.npmjs.com/package/@aaronjmars/openroutercli) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aaronjmars/openroutercli) · [官网](https://www.npmjs.com/package/@aaronjmars/openroutercli) · 个人维护
 
 **覆盖全部 OpenRouter 端点的非官方 CLI，面向人类与 LLM agent**
 

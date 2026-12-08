@@ -1,6 +1,6 @@
 # fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide
 
-⭐ 118 · 推送 2026-11-24 · [GitHub](https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-11-24 · [GitHub](https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者订阅海外 AI 服务的 CoreGold 虚拟卡开通指南**
 

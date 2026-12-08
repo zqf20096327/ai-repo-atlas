@@ -1,6 +1,6 @@
 # ziningshu-code/memory-system-mvp
 
-⭐ 151 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ziningshu-code/memory-system-mvp) · [官网](https://github.com/ziningshu-code/memory-system-mvp#install) · 个人维护 · 中文 README
+⭐ 185 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ziningshu-code/memory-system-mvp) · [官网](https://github.com/ziningshu-code/memory-system-mvp#install) · 个人维护 · 中文 README
 
 **为 Node.js 聊天应用提供跨会话对话记忆检索的 SDK**
 

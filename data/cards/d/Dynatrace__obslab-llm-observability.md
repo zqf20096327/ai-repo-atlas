@@ -1,6 +1,6 @@
 # Dynatrace/obslab-llm-observability
 
-⭐ 19 · HTML · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Dynatrace/obslab-llm-observability) · [官网](https://dynatrace.github.io/obslab-llm-observability/) · 组织维护
+⭐ 20 · HTML · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Dynatrace/obslab-llm-observability) · [官网](https://dynatrace.github.io/obslab-llm-observability/) · 组织维护
 
 **Dynatrace 的旅行建议 LLM 演示应用，展示 AI 可观测性**
 

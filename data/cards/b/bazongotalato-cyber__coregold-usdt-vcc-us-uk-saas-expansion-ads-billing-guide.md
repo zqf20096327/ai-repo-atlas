@@ -1,6 +1,6 @@
 # bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide
 
-⭐ 57 · 推送 2026-11-30 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 68 · 推送 2026-11-30 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的 CoreGold USDT 虚拟卡开卡与绑定指南**
 

@@ -1,6 +1,6 @@
 # enulus/OpenPackage
 
-⭐ 620 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/enulus/OpenPackage) · [官网](https://openpackage.dev) · 个人维护
+⭐ 621 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/enulus/OpenPackage) · [官网](https://openpackage.dev) · 个人维护
 
 **面向 AI 编程工具的配置包管理器：统一安装规则/命令/代理/技能**
 

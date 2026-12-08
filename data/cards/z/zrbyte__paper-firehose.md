@@ -1,6 +1,6 @@
 # zrbyte/paper-firehose
 
-⭐ 10 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/zrbyte/paper-firehose) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zrbyte/paper-firehose) · 个人维护
 
 **科研小组的论文追踪工具：RSS 过滤排名并生成 LLM 摘要**
 

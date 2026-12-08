@@ -1,6 +1,6 @@
 # colloq-edu/colloq
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/colloq-edu/colloq) · [官网](https://colloq.cc) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/colloq-edu/colloq) · [官网](https://colloq.cc) · 个人维护
 
 **自托管的 Python/数据科学/ML 共享课堂，浏览器一键加入**
 

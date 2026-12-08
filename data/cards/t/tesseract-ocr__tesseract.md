@@ -1,10 +1,10 @@
 # tesseract-ocr/tesseract
 
-⭐ 77,807 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tesseract-ocr/tesseract) · [官网](https://tesseract-ocr.github.io/) · 组织维护
+⭐ 77,826 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tesseract-ocr/tesseract) · [官网](https://tesseract-ocr.github.io/) · 组织维护
 
-**OCR 引擎库与命令行工具：识别 100+ 种语言文字**
+**OCR 引擎：识别 100+ 种语言的图片文字**
 
-包含 OCR 引擎 libtesseract 和命令行程序 tesseract。第 4 版引入基于 LSTM 神经网络的行识别引擎，同时通过 --oem 0 兼容第 3 版的字符模式识别旧引擎。支持 Unicode（UTF-8），开箱即支持 100 多种语言，可训练识别其他语言。输入支持 PNG、JPEG、TIFF 等图像格式，输出纯文本、hOCR、PDF、TSV、ALTO、PAGE 等格式。依赖 Leptonica 库读写图像，不包含 GUI 应用，需配合 traineddata 训练数据文件使用。
+开源 OCR 引擎，包含 C/C++ 库 libtesseract 和命令行程序 tesseract。第 4 版起提供基于 LSTM 神经网络的行识别引擎，同时通过 --oem 0 保留第 3 版字符模式识别的旧引擎。支持 Unicode/UTF-8，开箱支持 100 多种语言；输入支持 PNG、JPEG、TIFF 等图像格式；输出支持纯文本、hOCR、PDF、TSV、ALTO、PAGE 等格式；可通过训练识别其他语言。不含 GUI 应用，运行依赖 Leptonica 图像库和 traineddata 语言数据文件。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- LSTM 神经网络引擎与 legacy 引擎（--oem 0）两种 OCR 模式
-- 开箱支持 100+ 种语言，可自行训练新语言
-- 多种输出格式：纯文本/hOCR/PDF/TSV/ALTO/PAGE
+- LSTM 神经网络 OCR 引擎与旧版字符模式引擎（--oem 0）双模式
+- 开箱识别 100 多种语言，可自行训练新语言
+- 输出格式覆盖纯文本/hOCR/PDF/TSV/ALTO/PAGE
 - 提供 C/C++ API 及多语言 wrapper
 
 ## 适用场景
 
-- 从扫描文档图片提取可搜索的 PDF 或文本
-- 批量识别截图、票据图像中的文字并导出 TSV
-- 在应用中通过 libtesseract C/C++ API 集成 OCR 功能
+- 从扫描件或图片中提取文字到文本或 PDF
+- 为自己的应用集成文字识别能力（C/C++ API 或语言绑定）
+- 训练模型识别新的语言或字符集
 
 ## 场景标签
 
@@ -45,7 +45,6 @@
 
 > L14: This package contains an **OCR engine** - `libtesseract` and a **command line program** - `tesseract`.
 > L16: Tesseract 4 adds a new neural net (LSTM) based OCR engine which is focused on line recognition, but also still supp
-> L22: Tesseract has **unicode (UTF-8) support**, and can **recognize more than 100 languages** "out of the box".
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `0e25806ebb2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `83ae30998f08` · [字段定义](../../DATASET.md)*

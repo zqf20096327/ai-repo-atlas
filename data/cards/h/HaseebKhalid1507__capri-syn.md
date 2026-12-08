@@ -1,6 +1,6 @@
 # HaseebKhalid1507/capri-syn
 
-⭐ 43 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HaseebKhalid1507/capri-syn) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HaseebKhalid1507/capri-syn) · 个人维护
 
 **把 Edgerunners 的 Capri 做成桌面宠物，接 agent 会话陪你干活**
 

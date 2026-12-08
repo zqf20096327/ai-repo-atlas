@@ -1,6 +1,6 @@
 # gongminmin/AIHoloImager
 
-⭐ 197 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gongminmin/AIHoloImager) · 个人维护
+⭐ 197 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gongminmin/AIHoloImager) · 个人维护
 
 **从少量照片或视频生成 3D 网格的重建工具（Windows）**
 

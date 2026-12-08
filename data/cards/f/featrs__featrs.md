@@ -1,6 +1,6 @@
 # featrs/featrs
 
-⭐ 74 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
+⭐ 74 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
 
 **Rust 特征工程库：基于 Polars 提供预处理转换器**
 

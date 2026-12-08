@@ -1,6 +1,6 @@
 # woodfishhhh/obituary
 
-⭐ 135 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
+⭐ 139 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
 
 **给临时文件设定寿命的本地工具，可让 AI coding agent 自行标记其产物**
 

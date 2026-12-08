@@ -1,6 +1,6 @@
 # ys-ll/uniterm
 
-⭐ 1,374 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
+⭐ 1,384 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
 **给运维/开发者的内置 AI Agent 的多协议终端**
 

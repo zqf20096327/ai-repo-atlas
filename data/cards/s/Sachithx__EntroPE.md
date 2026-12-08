@@ -1,6 +1,6 @@
 # Sachithx/EntroPE
 
-⭐ 53 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Sachithx/EntroPE) · [官网](https://arxiv.org/pdf/2509.26157) · 个人维护
+⭐ 54 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Sachithx/EntroPE) · [官网](https://arxiv.org/pdf/2509.26157) · 个人维护
 
 **时间序列预测模型的官方论文复现实现（NeurIPS 2026）**
 

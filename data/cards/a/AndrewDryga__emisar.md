@@ -1,6 +1,6 @@
 # AndrewDryga/emisar
 
-⭐ 471 · Elixir · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AndrewDryga/emisar) · [官网](https://emisar.dev/) · 个人维护
+⭐ 471 · Elixir · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AndrewDryga/emisar) · [官网](https://emisar.dev/) · 个人维护
 
 **给 AI agent 提供受策略约束的基础设施操作通道**
 

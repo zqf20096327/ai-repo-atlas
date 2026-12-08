@@ -1,6 +1,6 @@
 # brokspace/brok
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/brokspace/brok) · [官网](https://github.com/brokspace/brok) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/brokspace/brok) · [官网](https://github.com/brokspace/brok) · 组织维护
 
 **开发者本地工作区的代码搜索与 agent 工具集**
 

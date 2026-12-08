@@ -1,6 +1,6 @@
 # MontrealAI/AGIJobsv0
 
-⭐ 69 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MontrealAI/AGIJobsv0) · [官网](https://montrealai.github.io/AGIJobsv0/) · 组织维护
+⭐ 69 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MontrealAI/AGIJobsv0) · [官网](https://montrealai.github.io/AGIJobsv0/) · 组织维护
 
 **为 agent 任务的发布、审查与结算提供链上合约与工具集**
 

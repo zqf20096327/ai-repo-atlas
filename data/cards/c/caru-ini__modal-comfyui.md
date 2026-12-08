@@ -1,6 +1,6 @@
 # caru-ini/modal-comfyui
 
-⭐ 57 · Python · 推送 2026-10-31 · [GitHub](https://github.com/caru-ini/modal-comfyui) · 个人维护
+⭐ 58 · Python · 推送 2026-10-31 · [GitHub](https://github.com/caru-ini/modal-comfyui) · 个人维护
 
 **在 Modal 上部署 ComfyUI：自动伸缩与模型管理模板**
 

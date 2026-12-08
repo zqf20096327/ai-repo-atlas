@@ -1,6 +1,6 @@
 # opengeos/segment-geospatial
 
-⭐ 4,231 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/opengeos/segment-geospatial) · [官网](https://samgeo.gishub.org) · 个人维护
+⭐ 4,233 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/segment-geospatial) · [官网](https://samgeo.gishub.org) · 个人维护
 
 **用 SAM 对地理空间遥感数据做分割的 Python 包**
 

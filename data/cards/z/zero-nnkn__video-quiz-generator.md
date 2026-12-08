@@ -1,6 +1,6 @@
 # zero-nnkn/video-quiz-generator
 
-⭐ 21 · Python · 推送 2026-11-02 · [GitHub](https://github.com/zero-nnkn/video-quiz-generator) · 个人维护
+⭐ 21 · Python · 推送 2026-12-07 · [GitHub](https://github.com/zero-nnkn/video-quiz-generator) · 个人维护
 
 **从视频生成测验题的 Web 应用：转写加 LLM 出题**
 

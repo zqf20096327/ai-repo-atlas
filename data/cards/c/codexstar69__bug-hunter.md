@@ -1,6 +1,6 @@
 # codexstar69/bug-hunter
 
-⭐ 619 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/codexstar69/bug-hunter) · 个人维护
+⭐ 620 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/codexstar69/bug-hunter) · 个人维护
 
 **给 AI 编码代理安装的对抗式代码审计技能**
 

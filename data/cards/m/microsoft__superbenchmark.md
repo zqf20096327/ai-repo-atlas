@@ -1,6 +1,6 @@
 # microsoft/superbenchmark
 
-⭐ 402 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/superbenchmark) · [官网](https://aka.ms/superbench) · 组织维护
+⭐ 402 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/superbenchmark) · [官网](https://aka.ms/superbench) · 组织维护
 
 **面向 AI 基础设施的验证与性能剖析工具**
 

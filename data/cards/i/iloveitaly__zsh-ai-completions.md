@@ -1,6 +1,6 @@
 # iloveitaly/zsh-ai-completions
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iloveitaly/zsh-ai-completions) · [官网](https://github.com/iloveitaly/zsh-ai-completions) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iloveitaly/zsh-ai-completions) · [官网](https://github.com/iloveitaly/zsh-ai-completions) · 个人维护
 
 **为 zsh 用户提供 AI 生成的命令行补全脚本**
 

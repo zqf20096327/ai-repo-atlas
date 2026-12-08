@@ -1,6 +1,6 @@
 # alisson-anjos/ComfyUI-LocateAnything
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/alisson-anjos/ComfyUI-LocateAnything) · 个人维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/alisson-anjos/ComfyUI-LocateAnything) · 个人维护
 
 **ComfyUI 节点：封装 NVIDIA LocateAnything-3B 视觉定位模型**
 

@@ -1,6 +1,6 @@
 # AmritaBot/AmritaGO
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/AmritaBot/AmritaGO) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AmritaBot/AmritaGO) · 个人维护 · 中文 README
 
 **本地运行的 Agent 工作台：对话、工具调用、MCP 与插件扩展**
 

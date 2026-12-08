@@ -1,6 +1,6 @@
 # inite-ai/inite-brain-service
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护
 
 **为 AI agent 提供长期记忆的双时态知识图谱服务**
 

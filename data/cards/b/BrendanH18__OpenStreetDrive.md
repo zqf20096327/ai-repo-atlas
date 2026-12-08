@@ -1,6 +1,6 @@
 # BrendanH18/OpenStreetDrive
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
 
 **基于 OpenStreetMap 的 3D 驾驶模拟器与基准，供对比不同 AI 驾驶决策**
 

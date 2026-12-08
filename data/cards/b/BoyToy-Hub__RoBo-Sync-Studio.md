@@ -1,6 +1,6 @@
 # BoyToy-Hub/RoBo-Sync-Studio
 
-⭐ 74 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/BoyToy-Hub/RoBo-Sync-Studio) · 组织维护
+⭐ 74 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/BoyToy-Hub/RoBo-Sync-Studio) · 组织维护
 
 **Roblox Studio 实时同步 AI 助手插件，辅助 Luau 脚本开发**
 

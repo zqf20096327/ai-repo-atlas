@@ -1,16 +1,16 @@
 # KunAgent/Kun
 
-⭐ 6,389 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
+⭐ 6,393 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
 
-**本地优先桌面 AI 工作台：写代码、文档、设计与 Agent 协作**
+**本地优先的 AI Agent 工作台：写代码、做文档、多 Agent 协作**
 
-跑在本机的 Electron 桌面应用，Code、Work、对话共用一个本地运行时：项目/终端/Git/Diff、Design 画布、论文库、报告产物库集中在一处。可把任务分派给个人 Agent 或外部 Agent（Claude Code、Codex、OpenCode）协作。会话、记忆、设置留在本地，工具执行默认需批准；模型由用户自行接入，提供本地网关复用同一份 Provider 配置。GUI 与 TUI 共用同一运行时。PolyForm Noncommercial 许可，商业使用需授权。
+跑在本机的 Electron 桌面应用，Code、Work 与 Agent 对话共用同一个本地运行时：项目管理、终端、Git/Diff、Design 画布、文档与论文工作区、报告产物库，并把任务分派给个人 Agent 或外部 Agent 协作执行。数据（会话、记忆、设置）留在本机，工具与目录权限默认需批准；模型由用户自行接入，支持 OpenAI/Anthropic 兼容接口与本地模型。GUI 与终端 TUI 共用 `kun serve` 运行时。许可证为 PolyForm Noncommercial，商业使用需作者书面授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- GUI 与 TUI 共用同一 kun serve 运行时
-- 多 Agent 协作：与个人 Agent、Claude Code、Codex、OpenCode 私聊或拉群
-- Design 画布方案确认后交给 Agent 实现
-- 本地数据存储、工具执行默认需批准
+- GUI 与 TUI 共用同一本地运行时（kun serve），线程与审批互通
+- 个人 Agent 与 Codex/Claude Code/OpenCode 私聊或拉群协作、分派任务
+- MCP / Skills、Loops、Extension 平台扩展工作流，本地模型网关复用 Provider 配置
+- 数据本机存储，工具与目录权限默认需用户批准
 
 ## 适用场景
 
-- 在本机用一个工作区同时管代码、文档和论文
-- 把任务分派给多个 Agent 并跟踪进展
-- 接入自定义或本地模型做日常编码与写作
+- 在一个桌面工作区里完成代码修改、文档撰写与资料分析
+- 把任务分派给多个 Agent 并跟踪各自的执行进展
+- 接入本地或自有 API Key 的模型，保持会话数据不出本机
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `多智能体` `AI 写作` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  本地优先的 AI 工作台：写代码、做文档、和 Agent 一起推进事情。
 > L23: Kun 是跑在你电脑上的桌面应用。Code、Work 和对话共用一个本地运行时：写代码、做设计、处理文档和论文，也能把任务交给不同的 Agent 协作完成。会话、记忆和设置留在本机，模型由你自己接入。
-> L29:  模型与网关：接入任意兼容 Provider，本地网关复用同一份配置
+> L28:  Agent 对话：和个人 Agent、Codex、Claude Code、OpenCode 私聊或拉群
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `cb28a403fbee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8dc50e0dd3ad` · [字段定义](../../DATASET.md)*

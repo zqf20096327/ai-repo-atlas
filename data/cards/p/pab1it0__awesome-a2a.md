@@ -1,6 +1,6 @@
 # pab1it0/awesome-a2a
 
-⭐ 192 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/pab1it0/awesome-a2a) · [官网](https://github.com/pab1it0/awesome-a2a) · 个人维护
+⭐ 193 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/pab1it0/awesome-a2a) · [官网](https://github.com/pab1it0/awesome-a2a) · 个人维护
 
 **A2A 协议服务器、客户端与教程的策展清单**
 

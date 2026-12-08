@@ -1,6 +1,6 @@
 # trailofbits/fickling
 
-⭐ 681 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trailofbits/fickling) · 组织维护
+⭐ 680 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trailofbits/fickling) · 组织维护
 
 **给 AI/ML 开发者的 pickle 反编译与恶意文件检测工具**
 

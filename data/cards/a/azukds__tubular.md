@@ -1,6 +1,6 @@
 # azukds/tubular
 
-⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向 polars/pandas 数据框的 ML 特征工程与预处理库**
 

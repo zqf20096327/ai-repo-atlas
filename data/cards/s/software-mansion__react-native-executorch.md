@@ -1,6 +1,6 @@
 # software-mansion/react-native-executorch
 
-⭐ 1,804 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/software-mansion/react-native-executorch) · [官网](https://executorch.swmansion.com) · 组织维护
+⭐ 1,811 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/software-mansion/react-native-executorch) · [官网](https://executorch.swmansion.com) · 组织维护
 
 **React Native 端侧 AI 推理库：零联网离线运行模型**
 

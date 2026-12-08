@@ -1,6 +1,6 @@
 # vitali87/code-graph-rag
 
-⭐ 5,469 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
+⭐ 5,471 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
 
 **为多语言代码库建知识图谱，用自然语言查询与编辑代码**
 

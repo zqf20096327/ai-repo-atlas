@@ -1,6 +1,6 @@
 # NKI-AI/direct
 
-⭐ 322 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/NKI-AI/direct) · [官网](https://docs.aiforoncology.nl/direct) · 组织维护
+⭐ 322 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NKI-AI/direct) · [官网](https://docs.aiforoncology.nl/direct) · 组织维护
 
 **面向科研人员的加速 MRI 重建 PyTorch 工具包**
 

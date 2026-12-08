@@ -1,6 +1,6 @@
 # Megents/Megent
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Megents/Megent) · [官网](https://www.megent.dev) · 个人维护
+⭐ 99 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Megents/Megent) · [官网](https://www.megent.dev) · 个人维护
 
 **为 AI Agent 工具调用提供策略拦截的安全中间件**
 

@@ -1,6 +1,6 @@
 # nwaoga/loft
 
-⭐ 3 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nwaoga/loft) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nwaoga/loft) · 个人维护
 
 **本地文件离线问答的桌面条应用，答案带出处引用**
 

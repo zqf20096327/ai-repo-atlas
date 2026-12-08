@@ -1,6 +1,6 @@
 # gitseed-dev/gitseed
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gitseed-dev/gitseed) · [官网](https://gitseed.dev) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gitseed-dev/gitseed) · [官网](https://gitseed.dev) · 组织维护
 
 **给开发者自托管的 AI 编码 agent 沙箱控制平面，隔离 Git 凭据**
 

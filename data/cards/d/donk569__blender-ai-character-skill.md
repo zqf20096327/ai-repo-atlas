@@ -1,6 +1,6 @@
 # donk569/blender-ai-character-skill
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
 
 **给 AI 助手用的 Blender 角色流水线：图→模型→骨架→动画**
 

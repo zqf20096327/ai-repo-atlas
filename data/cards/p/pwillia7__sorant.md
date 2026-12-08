@@ -1,6 +1,6 @@
 # pwillia7/sorant
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pwillia7/sorant) · [官网](https://sorant.dev) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pwillia7/sorant) · [官网](https://sorant.dev) · 个人维护
 
 **自有 ComfyUI 的视频/音乐/图片生成 Web 前端**
 

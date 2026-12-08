@@ -1,6 +1,6 @@
 # FoShmily/ai-paper-system
 
-⭐ 546 · 推送 2026-11-26 · [GitHub](https://github.com/FoShmily/ai-paper-system) · [官网](https://www.openlun.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向教培/商户的AI论文写作SaaS白标系统**
 

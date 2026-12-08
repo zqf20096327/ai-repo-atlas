@@ -1,6 +1,6 @@
 # LudwigKienle/ai-video-production-editor
 
-⭐ 206 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
+⭐ 210 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
 
 **给影人和 AI 艺术家的本地优先 AI 视频制作编辑器**
 

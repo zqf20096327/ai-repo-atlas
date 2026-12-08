@@ -1,6 +1,6 @@
 # GeostatsGuy/MachineLearningCourse
 
-⭐ 178 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/GeostatsGuy/MachineLearningCourse) · 组织维护
+⭐ 179 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/GeostatsGuy/MachineLearningCourse) · 组织维护
 
 **地下资源机器学习研究生课程的学生项目作品集**
 

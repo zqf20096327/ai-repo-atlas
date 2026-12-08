@@ -1,6 +1,6 @@
 # blundergoat/goat-flow
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blundergoat/goat-flow) · [官网](https://goat-flow.com) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/blundergoat/goat-flow) · [官网](https://goat-flow.com) · 个人维护
 
 **为 AI 编码代理加装护栏与结构化工作流的本地工具与仪表盘**
 

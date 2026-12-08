@@ -1,6 +1,6 @@
 # open-covenant/covenant
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/open-covenant/covenant) · [官网](https://opencovenant.org) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/open-covenant/covenant) · [官网](https://opencovenant.org) · 组织维护
 
 **为长期自主编程 agent 提供能力签权、审计与记忆的 Rust 运行层**
 

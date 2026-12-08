@@ -1,6 +1,6 @@
 # NVIDIA/daqiri
 
-⭐ 55 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/daqiri) · [官网](https://www.holoscan.org/daqiri/) · 组织维护
+⭐ 55 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/daqiri) · [官网](https://www.holoscan.org/daqiri/) · 组织维护
 
 **为科学/工业仪器开发者提供以太网传感器数据到 GPU 的高速采集**
 

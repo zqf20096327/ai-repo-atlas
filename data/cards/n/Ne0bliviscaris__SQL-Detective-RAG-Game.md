@@ -1,6 +1,6 @@
 # Ne0bliviscaris/SQL-Detective-RAG-Game
 
-⭐ 11 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Ne0bliviscaris/SQL-Detective-RAG-Game) · 个人维护
+⭐ 11 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Ne0bliviscaris/SQL-Detective-RAG-Game) · 个人维护
 
 **面向游戏玩家的本地 RAG 侦探解谜应用：用自然语言查询数据库破案**
 

@@ -1,6 +1,6 @@
 # temporalio/skill-temporal-developer
 
-⭐ 243 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/temporalio/skill-temporal-developer) · [官网](https://temporal.io) · 组织维护
+⭐ 244 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/temporalio/skill-temporal-developer) · [官网](https://temporal.io) · 组织维护
 
 **给编码 agent 用的 Temporal 开发技能包**
 

@@ -1,6 +1,6 @@
 # 1111philo/plato
 
-⭐ 26 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/1111philo/plato) · [官网](https://philosophers.group/plato-agentic-classroom/) · 组织维护
+⭐ 26 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/1111philo/plato) · [官网](https://philosophers.group/plato-agentic-classroom/) · 组织维护
 
 **开源 AI 微学习平台：AI 教练对话式带学习者完成示范式课程**
 

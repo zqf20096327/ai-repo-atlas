@@ -1,6 +1,6 @@
 # JasonYANG170/ch57x-dev-skill
 
-⭐ 12 · C · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/ch57x-dev-skill) · 个人维护 · 中文 README
+⭐ 11 · C · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/ch57x-dev-skill) · 个人维护 · 中文 README
 
 **沁恒 CH57x 系列 BLE 单片机开发的 AI Agent 技能包**
 

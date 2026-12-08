@@ -1,6 +1,6 @@
 # noeira/noeira
 
-⭐ 14 · Mojo · MIT · 推送 2026-12-05 · [GitHub](https://github.com/noeira/noeira) · [官网](https://noeira.ai) · 组织维护
+⭐ 14 · Mojo · MIT · 推送 2026-12-07 · [GitHub](https://github.com/noeira/noeira) · [官网](https://noeira.ai) · 组织维护
 
 **纯 Mojo 实现的端到端物理 AI 全栈：仿真、学习到机器人部署**
 

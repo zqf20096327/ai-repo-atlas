@@ -1,6 +1,6 @@
 # TheApathy/flux-engine
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
 **面向 Blackwell GPU 的 Rust 本地 LLM 推理服务器**
 

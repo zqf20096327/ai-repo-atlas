@@ -1,6 +1,6 @@
 # SimplyLiz/ckb
 
-⭐ 115 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/SimplyLiz/ckb) · [官网](https://github.com/SimplyLiz/CodeMCP/wiki) · 组织维护
+⭐ 116 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/SimplyLiz/ckb) · [官网](https://github.com/SimplyLiz/CodeMCP/wiki) · 组织维护
 
 **面向 AI 编程助手与开发者的代码知识查询后端**
 

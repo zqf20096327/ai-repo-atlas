@@ -1,6 +1,6 @@
 # DocSlicer/DocSlicer
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/DocSlicer/DocSlicer) · [官网](https://www.docslicer.ai/docs) · 组织维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/DocSlicer/DocSlicer) · [官网](https://www.docslicer.ai/docs) · 组织维护
 
 **面向 RAG/agent 管线的确定性文档解析与分块库，附 MCP 服务器**
 

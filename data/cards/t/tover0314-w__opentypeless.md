@@ -1,6 +1,6 @@
 # tover0314-w/opentypeless
 
-⭐ 721 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tover0314-w/opentypeless) · [官网](https://www.opentypeless.com) · 组织维护 · 中文 README
+⭐ 723 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tover0314-w/opentypeless) · [官网](https://www.opentypeless.com) · 组织维护 · 中文 README
 
 **开源跨平台 AI 语音输入工具：按键说话即得润色文本**
 

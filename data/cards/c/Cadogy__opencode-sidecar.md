@@ -1,6 +1,6 @@
 # Cadogy/opencode-sidecar
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Cadogy/opencode-sidecar) · [官网](https://www.opencodesidecar.com/) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Cadogy/opencode-sidecar) · [官网](https://www.opencodesidecar.com/) · 个人维护
 
 **OpenCode 编程 agent 的 VS Code/Cursor 聊天侧栏 GUI**
 

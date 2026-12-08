@@ -1,6 +1,6 @@
 # grandexecuti/esp32-iphone-agent-windows
 
-⭐ 4 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/grandexecuti/esp32-iphone-agent-windows) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 Windows PC 通过 ESP32+AirPlay 控制真实 iPhone 并供 AI 操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

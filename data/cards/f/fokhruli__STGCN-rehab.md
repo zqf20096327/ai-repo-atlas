@@ -1,6 +1,6 @@
 # fokhruli/STGCN-rehab
 
-⭐ 46 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/fokhruli/STGCN-rehab) · [官网](https://fokhruli.github.io/STGCN-rehab/) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/fokhruli/STGCN-rehab) · [官网](https://fokhruli.github.io/STGCN-rehab/) · 个人维护
 
 **面向论文的康复动作评分模型：STGCN 训练与评估代码**
 

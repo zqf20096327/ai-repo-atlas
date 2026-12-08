@@ -1,6 +1,6 @@
 # chedim/babyseat
 
-⭐ 22 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
 **本地运行的带实时记忆的 LLM 代理座椅，替代全量聊天历史**
 

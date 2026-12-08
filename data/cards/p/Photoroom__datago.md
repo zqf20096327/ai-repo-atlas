@@ -1,6 +1,6 @@
 # Photoroom/datago
 
-⭐ 129 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
+⭐ 129 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
 **给 Python 图像 ML 训练提供 GB/s 并行数据加载的 Rust 库**
 

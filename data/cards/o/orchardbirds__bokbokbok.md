@@ -1,6 +1,6 @@
 # orchardbirds/bokbokbok
 
-⭐ 39 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/orchardbirds/bokbokbok) · [官网](https://orchardbirds.github.io/bokbokbok/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/orchardbirds/bokbokbok) · [官网](https://orchardbirds.github.io/bokbokbok/) · 个人维护
 
 **为 XGBoost/LightGBM 提供自定义损失函数与评估指标的 Python 库**
 

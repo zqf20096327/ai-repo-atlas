@@ -1,6 +1,6 @@
 # wso2/labs-agentic-engineer
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wso2/labs-agentic-engineer) · 组织维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wso2/labs-agentic-engineer) · 组织维护
 
 **WSO2 实验平台：在企业平台内用多 agent 驱动软件开发全流程**
 

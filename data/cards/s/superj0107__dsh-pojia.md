@@ -1,6 +1,6 @@
 # superj0107/dsh-pojia
 
-⭐ 199 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
+⭐ 216 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
 **DSH 宿主插件：清洗宿主闸门并注入破甲内核，统一 /pojia 命令**
 

@@ -1,6 +1,6 @@
 # NVIDIA/nvshmem
 
-⭐ 609 · Cuda · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/nvshmem) · [官网](https://docs.nvidia.com/nvshmem/api/index.html) · 组织维护
+⭐ 608 · Cuda · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/nvshmem) · [官网](https://docs.nvidia.com/nvshmem/api/index.html) · 组织维护
 
 **面向 NVIDIA GPU 集群的一侧通信并行编程库（OpenSHMEM 风格）**
 

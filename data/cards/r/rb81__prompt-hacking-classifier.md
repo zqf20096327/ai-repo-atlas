@@ -1,6 +1,6 @@
 # rb81/prompt-hacking-classifier
 
-⭐ 20 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/prompt-hacking-classifier) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/prompt-hacking-classifier) · 个人维护
 
 **检测提示注入/越狱的小型自托管模型防护方案**
 

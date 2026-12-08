@@ -1,6 +1,6 @@
 # mcp-use/mcp-use
 
-⭐ 11,057 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mcp-use/mcp-use) · [官网](https://manufact.com) · 组织维护
+⭐ 11,056 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mcp-use/mcp-use) · [官网](https://manufact.com) · 组织维护
 
 **TypeScript MCP 全栈框架：为开发者构建 MCP 服务器与应用**
 

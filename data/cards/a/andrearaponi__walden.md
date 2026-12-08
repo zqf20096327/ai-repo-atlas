@@ -1,6 +1,6 @@
 # andrearaponi/walden
 
-⭐ 65 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
+⭐ 65 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
 **规格驱动开发 CLI：证明代码符合规格并追踪失效证据**
 

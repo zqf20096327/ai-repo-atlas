@@ -1,6 +1,6 @@
 # MasihMoafi/Elpis
 
-⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
+⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
 
 **Linux 编码 agent 的管理工具：控制每个 agent 能看到什么**
 

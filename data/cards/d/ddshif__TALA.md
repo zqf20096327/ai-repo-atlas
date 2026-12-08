@@ -1,6 +1,6 @@
 # ddshif/TALA
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
 
 **科研用循环 Transformer 注意力架构：共享 token 潜变量压缩 KV 缓存**
 

@@ -1,6 +1,6 @@
 # YouMind-OpenLab/awesome-grok-imagine-prompts
 
-⭐ 62 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [官网](https://youmind.com/grok-imagine-prompts) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [官网](https://youmind.com/grok-imagine-prompts) · 个人维护 · 中文 README
 
 **Grok Imagine 视频生成提示词社区合集（3459 条）**
 

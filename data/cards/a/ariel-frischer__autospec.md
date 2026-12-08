@@ -1,6 +1,6 @@
 # ariel-frischer/autospec
 
-⭐ 150 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ariel-frischer/autospec) · [官网](https://ariel-frischer.github.io/autospec/) · 个人维护
+⭐ 151 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ariel-frischer/autospec) · [官网](https://ariel-frischer.github.io/autospec/) · 个人维护
 
 **给开发者的 spec→plan→tasks→implement 自动化 CLI**
 

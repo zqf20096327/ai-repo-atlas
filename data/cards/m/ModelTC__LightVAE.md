@@ -1,6 +1,6 @@
 # ModelTC/LightVAE
 
-⭐ 50 · Python · 推送 2026-11-25 · [GitHub](https://github.com/ModelTC/LightVAE) · [官网](https://arxiv.org/abs/2610.14726) · 组织维护
+⭐ 51 · Python · 推送 2026-11-25 · [GitHub](https://github.com/ModelTC/LightVAE) · [官网](https://arxiv.org/abs/2610.14726) · 组织维护
 
 **视频 VAE 解码器压缩库：为 Wan/H3 提供快速解码**
 

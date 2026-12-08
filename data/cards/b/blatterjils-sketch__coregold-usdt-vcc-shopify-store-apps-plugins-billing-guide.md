@@ -1,6 +1,6 @@
 # blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide
 
-⭐ 91 · 推送 2026-11-27 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 99 · 推送 2026-11-27 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向独立电商卖家的虚拟卡使用教程：按店铺分账并阻止插件续费**
 

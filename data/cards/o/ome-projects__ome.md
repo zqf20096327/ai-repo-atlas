@@ -1,6 +1,6 @@
 # ome-projects/ome
 
-⭐ 529 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ome-projects/ome) · [官网](http://ome-projects.github.io/ome/) · 组织维护
+⭐ 528 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ome-projects/ome) · [官网](http://ome-projects.github.io/ome/) · 组织维护
 
 **面向企业的 LLM 服务 Kubernetes Operator：模型管理与 GPU 调度**
 

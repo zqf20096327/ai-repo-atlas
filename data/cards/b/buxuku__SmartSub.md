@@ -1,6 +1,6 @@
 # buxuku/SmartSub
 
-⭐ 6,274 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/buxuku/SmartSub) · [官网](https://smartsub.linxiaodong.com/) · 个人维护 · 中文 README
+⭐ 6,284 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/buxuku/SmartSub) · [官网](https://smartsub.linxiaodong.com/) · 个人维护 · 中文 README
 
 **给视频创作者的一站式离线字幕生成、翻译、配音与烧录桌面工具**
 

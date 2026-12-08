@@ -1,6 +1,6 @@
 # NVIDIA/jaxpp
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/NVIDIA/jaxpp) · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/NVIDIA/jaxpp) · 组织维护
 
 **面向 JAX 用户的 LLM 大规模训练 MPMD 流水线并行库**
 

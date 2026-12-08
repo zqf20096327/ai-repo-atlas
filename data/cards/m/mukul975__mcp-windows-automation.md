@@ -1,6 +1,6 @@
 # mukul975/mcp-windows-automation
 
-⭐ 63 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mukul975/mcp-windows-automation) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mukul975/mcp-windows-automation) · 个人维护
 
 **通过 MCP 让 AI 助手控制 Windows 的自动化服务器**
 

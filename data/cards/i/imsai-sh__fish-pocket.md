@@ -1,6 +1,6 @@
 # imsai-sh/fish-pocket
 
-⭐ 527 · Swift · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/imsai-sh/fish-pocket) · [官网](https://apps.apple.com/cn/app/fish-pocket/id6830703602) · 个人维护 · 中文 README
+⭐ 530 · Swift · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/imsai-sh/fish-pocket) · [官网](https://apps.apple.com/cn/app/fish-pocket/id6830703602) · 个人维护 · 中文 README
 
 **在 iPhone/iPad 本机运行 DeepSeek Harness 智能体引擎的原生 App**
 

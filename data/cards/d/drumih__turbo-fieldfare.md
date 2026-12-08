@@ -1,6 +1,6 @@
 # drumih/turbo-fieldfare
 
-⭐ 7,487 · Swift · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
+⭐ 7,490 · Swift · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
 
 **让 8GB M 系列 MacBook 在约 2GB 内存运行 Gemma 4 26B 的本地推理运行时**
 

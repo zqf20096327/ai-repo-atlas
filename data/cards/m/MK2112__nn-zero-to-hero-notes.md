@@ -1,6 +1,6 @@
 # MK2112/nn-zero-to-hero-notes
 
-⭐ 253 · Jupyter Notebook · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MK2112/nn-zero-to-hero-notes) · 个人维护
+⭐ 254 · Jupyter Notebook · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MK2112/nn-zero-to-hero-notes) · 个人维护
 
 **Karpathy「神经网络从零到英雄」课程的笔记合集**
 

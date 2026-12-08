@@ -1,6 +1,6 @@
 # hubeiqiao/ode-muse-body
 
-⭐ 40 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/hubeiqiao/ode-muse-body) · [官网](https://youtu.be/0wcoqi5CVuQ) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/hubeiqiao/ode-muse-body) · [官网](https://youtu.be/0wcoqi5CVuQ) · 个人维护
 
 **让 AI agent 经 ESP32 蓝牙实体操控闲置 iPad 的具身系统**
 

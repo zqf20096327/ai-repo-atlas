@@ -1,6 +1,6 @@
 # fanhuayishiy/ai-crew-pass
 
-⭐ 201 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/fanhuayishiy/ai-crew-pass) · [官网](https://badge.fhysy.com/) · 个人维护 · 中文 README
+⭐ 202 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/fanhuayishiy/ai-crew-pass) · [官网](https://badge.fhysy.com/) · 个人维护 · 中文 README
 
 **给 AI 角色和自定义形象生成可拖拽翻面的 3D 工牌**
 

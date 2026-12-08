@@ -1,6 +1,6 @@
 # microsoft/SPARROW-Playground
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SPARROW-Playground) · [官网](https://microsoft.github.io/SPARROW-Playground/) · 组织维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/SPARROW-Playground) · [官网](https://microsoft.github.io/SPARROW-Playground/) · 组织维护
 
 **微软生物多样性 AI 工具的实验场：相机陷阱/音频/视频数据上运行检测模型**
 

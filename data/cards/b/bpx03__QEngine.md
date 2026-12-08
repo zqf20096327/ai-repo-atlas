@@ -1,6 +1,6 @@
 # bpx03/QEngine
 
-⭐ 125 · Cuda · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
+⭐ 158 · Cuda · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
 **面向 RTX 3090 级 GPU 的本地 LLM 推理引擎与 OpenAI/Anthropic 兼容服务器**
 

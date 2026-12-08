@@ -1,6 +1,6 @@
 # Giton22/kyllene
 
-⭐ 478 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Giton22/kyllene) · [官网](https://kyllene.app) · 个人维护
+⭐ 479 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Giton22/kyllene) · [官网](https://kyllene.app) · 个人维护
 
 **管理自托管 Hermes Agent 网关的 Android 客户端**
 

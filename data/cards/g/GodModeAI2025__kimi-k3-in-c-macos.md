@@ -1,6 +1,6 @@
 # GodModeAI2025/kimi-k3-in-c-macos
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/GodModeAI2025/kimi-k3-in-c-macos) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/GodModeAI2025/kimi-k3-in-c-macos) · 个人维护
 
 **把 kimi-k3-in-c 推理引擎移植到 macOS（Apple Silicon）的补丁与安装器**
 

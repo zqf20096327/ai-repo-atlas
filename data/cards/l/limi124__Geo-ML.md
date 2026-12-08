@@ -1,6 +1,6 @@
 # limi124/Geo-ML
 
-⭐ 44 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/limi124/Geo-ML) · 个人维护 · 中文 README
+⭐ 45 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/limi124/Geo-ML) · 个人维护 · 中文 README
 
 **面向地理/GIS/遥感方向读者的中文机器学习实战教程（8 章 Notebook）**
 

@@ -1,6 +1,6 @@
 # Bodhan-AI/Bodhan-AI-Cookbook
 
-⭐ 13 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook) · 组织维护
+⭐ 13 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook) · 组织维护
 
 **面向开发者的 Bodhan AI API 示例与教程集**
 

@@ -1,6 +1,6 @@
 # google-deepmind/alphagenome
 
-⭐ 2,276 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/alphagenome) · [官网](https://www.alphagenomedocs.com) · 组织维护
+⭐ 2,277 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/alphagenome) · [官网](https://www.alphagenomedocs.com) · 组织维护
 
 **给基因组研究者提供 AlphaGenome 模型的 Python API 访问**
 

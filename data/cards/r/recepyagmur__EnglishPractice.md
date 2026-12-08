@@ -1,6 +1,6 @@
 # recepyagmur/EnglishPractice
 
-⭐ 91 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/recepyagmur/EnglishPractice) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/recepyagmur/EnglishPractice) · 个人维护
 
 **面向土耳其语者的本地离线英语口语/写作练习应用**
 

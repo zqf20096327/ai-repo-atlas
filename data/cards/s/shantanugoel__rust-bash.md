@@ -1,6 +1,6 @@
 # shantanugoel/rust-bash
 
-⭐ 34 · Rust · MIT · 推送 2026-04-05 · [GitHub](https://github.com/shantanugoel/rust-bash) · [官网](https://rustbash.dev/) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-04-05 · [GitHub](https://github.com/shantanugoel/rust-bash) · [官网](https://rustbash.dev/) · 个人维护
 
 **面向 AI Agent 的 Rust 沙箱化 bash 解释器，带虚拟文件系统**
 

@@ -1,6 +1,6 @@
 # whitecircle/killbench
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/whitecircle/killbench) · [官网](https://whitecircle.ai/killbench) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/whitecircle/killbench) · [官网](https://whitecircle.ai/killbench) · 组织维护
 
 **LLM 决策偏见评测基准：多模型采集与数据集构建工具**
 

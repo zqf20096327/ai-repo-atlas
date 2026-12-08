@@ -1,6 +1,6 @@
 # nerasse/my-claw-app
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nerasse/my-claw-app) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nerasse/my-claw-app) · 个人维护
 
 **my-claw agent 服务器的 Android/网页客户端**
 

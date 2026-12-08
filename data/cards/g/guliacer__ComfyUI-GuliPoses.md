@@ -1,6 +1,6 @@
 # guliacer/ComfyUI-GuliPoses
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/guliacer/ComfyUI-GuliPoses) · [官网](https://github.com/guliacer/ComfyUI-GuliNodes) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/guliacer/ComfyUI-GuliPoses) · [官网](https://github.com/guliacer/ComfyUI-GuliNodes) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的白模姿态参考图库节点，画廊内选图即输出**
 

@@ -1,6 +1,6 @@
 # jrullan/ducklab
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/jrullan/ducklab) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jrullan/ducklab) · 个人维护
 
 **自托管多 LLM 开发流水线：以测试门禁约束模型写码全程**
 

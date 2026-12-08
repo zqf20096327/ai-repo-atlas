@@ -1,6 +1,6 @@
 # AnasProgrammer2/netcopilot
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/AnasProgrammer2/netcopilot) · [官网](https://netcopilot.app) · 个人维护
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AnasProgrammer2/netcopilot) · [官网](https://netcopilot.app) · 个人维护
 
 **给网络工程师的 AI SSH 客户端，ARIA 只读诊断网络故障**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

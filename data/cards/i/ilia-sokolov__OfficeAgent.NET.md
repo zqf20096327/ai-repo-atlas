@@ -1,6 +1,6 @@
 # ilia-sokolov/OfficeAgent.NET
 
-⭐ 31 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ilia-sokolov/OfficeAgent.NET) · [官网](https://www.nuget.org/packages/OfficeAgent.Mcp) · 个人维护
+⭐ 31 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ilia-sokolov/OfficeAgent.NET) · [官网](https://www.nuget.org/packages/OfficeAgent.Mcp) · 个人维护
 
 **让 AI agent/.NET 应用安全编辑 Word/PPT/Excel 的 MCP 服务器与库**
 

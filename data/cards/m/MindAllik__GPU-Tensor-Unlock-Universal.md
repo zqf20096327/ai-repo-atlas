@@ -1,6 +1,6 @@
 # MindAllik/GPU-Tensor-Unlock-Universal
 
-⭐ 46 · C · GPL-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/MindAllik/GPU-Tensor-Unlock-Universal) · 个人维护 · 中文 README
+⭐ 48 · C · GPL-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/MindAllik/GPU-Tensor-Unlock-Universal) · 个人维护 · 中文 README
 
 **为 RTX 20/30/40 系显卡解锁 Tensor Core 全速率的驱动前工具**
 

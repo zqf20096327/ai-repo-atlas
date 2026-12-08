@@ -1,6 +1,6 @@
 # tudor-city-ventures/tinfoil-kit
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tudor-city-ventures/tinfoil-kit) · [官网](https://tinfoilkit.com) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tudor-city-ventures/tinfoil-kit) · [官网](https://tinfoilkit.com) · 组织维护
 
 **离线应急知识套件：断网时提供本地 AI 问答、离线图书馆与离线地图**
 

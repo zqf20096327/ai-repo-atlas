@@ -1,6 +1,6 @@
 # andrew-shwetzer/recruiter-plugin
 
-⭐ 19 · Python · 推送 2026-04-28 · [GitHub](https://github.com/andrew-shwetzer/recruiter-plugin) · 个人维护
+⭐ 20 · Python · 推送 2026-04-28 · [GitHub](https://github.com/andrew-shwetzer/recruiter-plugin) · 个人维护
 
 **面向招聘者的 Claude Code 插件：22 个招聘技能装进终端**
 

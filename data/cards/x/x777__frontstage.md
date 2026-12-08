@@ -1,6 +1,6 @@
 # x777/frontstage
 
-⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-09-12 · [GitHub](https://github.com/x777/frontstage) · [官网](https://frontstage.studio) · 个人维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-09-12 · [GitHub](https://github.com/x777/frontstage) · [官网](https://frontstage.studio) · 个人维护
 
 **浏览器/Windows 的 AI 原生多轨视频编辑器**
 

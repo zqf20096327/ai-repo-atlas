@@ -1,6 +1,6 @@
 # P0lar1zzZ/Ombre-Brain
 
-⭐ 159 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/P0lar1zzZ/Ombre-Brain) · 个人维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/P0lar1zzZ/Ombre-Brain) · 个人维护 · 中文 README
 
 **给 Claude 用的长期情绪记忆 MCP 服务器，基于 Obsidian 存储**
 

@@ -1,6 +1,6 @@
 # HappyZK/boomflow-cadence-mcp
 
-⭐ 3 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HappyZK/boomflow-cadence-mcp) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HappyZK/boomflow-cadence-mcp) · 个人维护 · 中文 README
 
 **让 AI agent 检查与自动化 Cadence 原理图和 PCB 的 MCP 服务器**
 

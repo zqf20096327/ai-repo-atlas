@@ -1,6 +1,6 @@
 # trefeon/Zed2Api
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/trefeon/Zed2Api) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 PI/OMP 把 Zed 订阅当原生模型提供方使用的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

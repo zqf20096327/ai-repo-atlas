@@ -1,6 +1,6 @@
 # xxy0722/dsh-purge-deep
 
-⭐ 27 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/xxy0722/dsh-purge-deep) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/xxy0722/dsh-purge-deep) · 个人维护 · 中文 README
 
 **dsh 桌面版破甲插件的深度分支：多层提示注入与兼容修复**
 

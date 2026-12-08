@@ -1,6 +1,6 @@
 # microsoft/OmniParser
 
-⭐ 25,671 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/OmniParser) · 组织维护
+⭐ 25,672 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/OmniParser) · 组织维护
 
 **将 UI 截图解析为结构化元素的 GUI Agent 屏幕解析工具**
 

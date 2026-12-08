@@ -1,6 +1,6 @@
 # ai-boost/awesome-prompts
 
-⭐ 9,401 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ai-boost/awesome-prompts) · [官网](https://agentcraft.dev/en/prompts/agents/) · 组织维护 · 中文 README
+⭐ 9,406 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ai-boost/awesome-prompts) · [官网](https://agentcraft.dev/en/prompts/agents/) · 组织维护 · 中文 README
 
 **面向 LLM 与 agent 开发者的提示词、框架与论文清单**
 

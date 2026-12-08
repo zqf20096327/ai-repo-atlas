@@ -1,6 +1,6 @@
 # francelico/PERSIST
 
-⭐ 133 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/francelico/PERSIST) · [官网](https://francelico.github.io/persist.github.io/) · 组织维护
+⭐ 134 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/francelico/PERSIST) · [官网](https://francelico.github.io/persist.github.io/) · 组织维护
 
 **科研代码：生成可探索体素世界的持久 3D 状态世界模型**
 

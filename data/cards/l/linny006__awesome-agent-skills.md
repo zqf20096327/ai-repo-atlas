@@ -1,6 +1,6 @@
 # linny006/awesome-agent-skills
 
-⭐ 47 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/awesome-agent-skills) · 个人维护 · 中文 README
+⭐ 48 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/awesome-agent-skills) · 个人维护 · 中文 README
 
 **AI agent 技能的自动更新目录：按质量评级收录可用技能**
 

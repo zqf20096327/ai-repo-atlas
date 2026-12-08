@@ -1,6 +1,6 @@
 # wangjc683/galley
 
-⭐ 73 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/wangjc683/galley) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wangjc683/galley) · 个人维护 · 中文 README
 
 **本地运行的个人 AI 助理：替你在终端、文件与浏览器中完成任务**
 

@@ -1,6 +1,6 @@
 # nok/sklearn-porter
 
-⭐ 1,303 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/nok/sklearn-porter) · 个人维护
+⭐ 1,303 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/nok/sklearn-porter) · 个人维护
 
 **将训练好的 scikit-learn 模型转译为 7 种语言的代码库**
 

@@ -1,6 +1,6 @@
 # datalayer/jupyter-ai-agents
 
-⭐ 163 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-21 · [GitHub](https://github.com/datalayer/jupyter-ai-agents) · [官网](https://jupyter-ai-agents.datalayer.tech) · 组织维护
+⭐ 163 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/datalayer/jupyter-ai-agents) · [官网](https://jupyter-ai-agents.datalayer.tech) · 组织维护
 
 **JupyterLab 的 AI Agent：对话操控笔记本并执行代码**
 

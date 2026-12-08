@@ -1,6 +1,6 @@
 # mmhospedagem/mvo-whats-php
 
-⭐ 15 · PHP · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/mmhospedagem/mvo-whats-php) · [官网](https://mmhospedagem.github.io/mvo-whats-php/) · 组织维护
+⭐ 15 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mmhospedagem/mvo-whats-php) · [官网](https://mmhospedagem.github.io/mvo-whats-php/) · 组织维护
 
 **PHP 原生 WhatsApp 协议库：QR 连接、多会话、消息与媒体**
 

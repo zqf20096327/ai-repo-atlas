@@ -1,6 +1,6 @@
 # 2026heshao/dsh-armory
 
-⭐ 164 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/2026heshao/dsh-armory) · [官网](https://github.com/2026heshao/dsh-armory#readme) · 个人维护 · 中文 README
+⭐ 167 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/2026heshao/dsh-armory) · [官网](https://github.com/2026heshao/dsh-armory#readme) · 个人维护 · 中文 README
 
 **DSH 用户的 MCP/技能/专家管理看板：装过什么、连没连上一眼可见**
 

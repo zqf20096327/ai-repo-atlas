@@ -1,6 +1,6 @@
 # sprklai/zenii
 
-⭐ 24 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/sprklai/zenii) · [官网](https://zenii.sprklai.com) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/sprklai/zenii) · [官网](https://zenii.sprklai.com) · 个人维护
 
 **本地 AI 后端：一个守护进程让桌面/CLI/脚本共享 AI 记忆与工具**
 

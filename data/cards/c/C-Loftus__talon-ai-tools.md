@@ -1,6 +1,6 @@
 # C-Loftus/talon-ai-tools
 
-⭐ 93 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/C-Loftus/talon-ai-tools) · [官网](http://colton.place/talon-ai-tools/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/C-Loftus/talon-ai-tools) · [官网](http://colton.place/talon-ai-tools/) · 个人维护
 
 **用 Talon 语音命令操作 LLM 与 AI 工具的口部输入工具集**
 

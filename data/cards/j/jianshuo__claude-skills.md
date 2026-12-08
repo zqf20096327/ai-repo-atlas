@@ -1,6 +1,6 @@
 # jianshuo/claude-skills
 
-⭐ 148 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jianshuo/claude-skills) · 个人维护 · 中文 README
+⭐ 149 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jianshuo/claude-skills) · 个人维护 · 中文 README
 
 **作者个人在 Claude Code 中使用的视频制作与公众号发布 skill 合集**
 

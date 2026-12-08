@@ -1,6 +1,6 @@
 # adongwanai/yanqi-obsidian
 
-⭐ 32 · JavaScript · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/adongwanai/yanqi-obsidian) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/adongwanai/yanqi-obsidian) · 个人维护 · 中文 README
 
 **把 Markdown 笔记导出成小红书/抖音/B站等图文卡片的 Obsidian 插件**
 

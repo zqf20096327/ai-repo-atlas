@@ -1,6 +1,6 @@
 # coseto6125/egent-code-plexus
 
-⭐ 10 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/coseto6125/egent-code-plexus) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/coseto6125/egent-code-plexus) · 个人维护
 
 **为 AI 编码 agent 提供代码结构图查询的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # dualverse-ai/pocketrl
 
-⭐ 132 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
+⭐ 137 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
 
 **面向 LLM 调优者的低成本 RLVR 训练库：7B 单卡 RTX 5090 可训**
 

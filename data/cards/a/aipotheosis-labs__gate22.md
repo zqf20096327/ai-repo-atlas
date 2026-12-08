@@ -1,6 +1,6 @@
 # aipotheosis-labs/gate22
 
-⭐ 181 · TypeScript · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/aipotheosis-labs/gate22) · [官网](https://gateway.aci.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向团队的开源 MCP 网关与控制平面，治理 agent 工具权限与审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

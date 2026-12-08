@@ -1,6 +1,6 @@
 # ankinote-ai/ankinote
 
-⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ankinote-ai/ankinote) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ankinote-ai/ankinote) · 组织维护 · 中文 README
 
 **为 Anki 用户用 AI 自动生成单词/句子/理科题卡片**
 

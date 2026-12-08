@@ -1,6 +1,6 @@
 # MushroomFleet/DJZ-Nodes
 
-⭐ 81 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Nodes) · [官网](http://www.scuffedepoch.com) · 个人维护
+⭐ 82 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Nodes) · [官网](http://www.scuffedepoch.com) · 个人维护
 
 **面向 ComfyUI 用户的 75+ 自定义节点集合：视频特效/批处理/提示词工具**
 

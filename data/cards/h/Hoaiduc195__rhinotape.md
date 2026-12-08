@@ -1,6 +1,6 @@
 # Hoaiduc195/rhinotape
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hoaiduc195/rhinotape) · [官网](https://pypi.org/project/rhinotape/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hoaiduc195/rhinotape) · [官网](https://pypi.org/project/rhinotape/) · 个人维护
 
 **LLM HTTP/SSE 调用的录制回放与断言测试工具包**
 

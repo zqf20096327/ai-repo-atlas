@@ -1,6 +1,6 @@
 # dPeluChe/trs
 
-⭐ 16 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 组织维护
 
 **压缩终端输出以降低 AI 编程 agent 的 token 消耗**
 

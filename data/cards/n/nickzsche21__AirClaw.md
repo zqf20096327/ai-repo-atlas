@@ -1,6 +1,6 @@
 # nickzsche21/AirClaw
 
-⭐ 120 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/nickzsche21/AirClaw) · [官网](https://pypi.org/project/airclaw/) · 个人维护
+⭐ 121 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/nickzsche21/AirClaw) · [官网](https://pypi.org/project/airclaw/) · 个人维护
 
 **让 OpenClaw agent 跑在本地模型上的 OpenAI 兼容网关**
 

@@ -1,6 +1,6 @@
 # weike-zhang/ai-novel-studio
 
-⭐ 237 · Go · MIT · 推送 2026-10-03 · [GitHub](https://github.com/weike-zhang/ai-novel-studio) · 个人维护 · 中文 README
+⭐ 238 · Go · MIT · 推送 2026-10-03 · [GitHub](https://github.com/weike-zhang/ai-novel-studio) · 个人维护 · 中文 README
 
 **AI 互动小说创作台：世界构建、分支选择与角色状态持久化**
 

@@ -1,6 +1,6 @@
 # minorcell/mini-claude-code
 
-⭐ 71 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://www.bilibili.com/video/BV1eiwRzPE4n) · 个人维护 · 中文 README
+⭐ 72 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://www.bilibili.com/video/BV1eiwRzPE4n) · 个人维护 · 中文 README
 
 **Go 实现的教学向终端 Code Agent（Mini Claude Code）**
 

@@ -1,6 +1,6 @@
 # mostafasadeghi97/design2code
 
-⭐ 688 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mostafasadeghi97/design2code) · 个人维护
+⭐ 689 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mostafasadeghi97/design2code) · 个人维护
 
 **把设计截图/线框/Figma 转成 HTML/CSS/JS 代码的 Web 应用**
 

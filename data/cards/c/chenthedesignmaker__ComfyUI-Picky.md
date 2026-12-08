@@ -1,6 +1,6 @@
 # chenthedesignmaker/ComfyUI-Picky
 
-⭐ 46 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/chenthedesignmaker/ComfyUI-Picky) · 个人维护
+⭐ 47 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/chenthedesignmaker/ComfyUI-Picky) · 个人维护
 
 **ComfyUI 开源影视工作室：为 MiniMax H3 管理分镜、takes 与选优**
 

@@ -1,6 +1,6 @@
 # anthropics/k12-teacher-skills
 
-⭐ 679 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/anthropics/k12-teacher-skills) · 组织维护
+⭐ 681 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/k12-teacher-skills) · 组织维护
 
 **给 K-12 教师的四个 Claude 代理技能与配套评测框架**
 

@@ -1,6 +1,6 @@
 # lumpenspace/raft
 
-⭐ 178 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/lumpenspace/raft) · [官网](https://raft.hyperplex.org) · 个人维护
+⭐ 178 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lumpenspace/raft) · [官网](https://raft.hyperplex.org) · 个人维护
 
 **用微调+RAG 复刻特定人物对话风格的人物代理训练管线**
 

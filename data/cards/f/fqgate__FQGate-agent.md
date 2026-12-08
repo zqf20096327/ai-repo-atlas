@@ -1,6 +1,6 @@
 # fqgate/FQGate-agent
 
-⭐ 284 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/fqgate/FQGate-agent) · 个人维护 · 中文 README
+⭐ 285 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/fqgate/FQGate-agent) · 个人维护 · 中文 README
 
 **为 Codex/Claude Code 等 AI 工具接入本机 A 股实时行情与 Level-2 数据**
 

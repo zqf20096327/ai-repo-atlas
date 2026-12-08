@@ -1,6 +1,6 @@
 # Lamatic/AgentKit
 
-⭐ 381 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lamatic/AgentKit) · [官网](https://git.new/agentkit) · 组织维护
+⭐ 382 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lamatic/AgentKit) · [官网](https://git.new/agentkit) · 组织维护
 
 **Lamatic 平台的 AI Agent 应用模板库：70 个可部署 Kit**
 

@@ -1,6 +1,6 @@
 # Wolfe-Jam/faf-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 组织维护
 
 **从代码仓库生成 AI 编码 agent 上下文文件的 CLI**
 

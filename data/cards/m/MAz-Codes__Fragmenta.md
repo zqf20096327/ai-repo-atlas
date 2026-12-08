@@ -1,6 +1,6 @@
 # MAz-Codes/Fragmenta
 
-⭐ 75 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
+⭐ 76 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
 
 **给音乐人的开源文本到音频微调、生成与现场演出桌面应用**
 

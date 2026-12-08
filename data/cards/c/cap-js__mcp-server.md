@@ -1,6 +1,6 @@
 # cap-js/mcp-server
 
-⭐ 120 · JavaScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/cap-js/mcp-server) · [官网](https://cap.cloud.sap/docs) · 组织维护
+⭐ 120 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cap-js/mcp-server) · [官网](https://cap.cloud.sap/docs) · 组织维护
 
 **供 AI 编码助手接入的 CAP 应用开发 MCP 服务器**
 

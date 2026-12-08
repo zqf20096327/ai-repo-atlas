@@ -1,6 +1,6 @@
 # deepnote/vscode-deepnote
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/deepnote/vscode-deepnote) · [官网](https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote) · 组织维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/deepnote/vscode-deepnote) · [官网](https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote) · 组织维护
 
 **在 VS Code/Cursor/Windsurf 中运行 Deepnote 数据笔记本的扩展**
 

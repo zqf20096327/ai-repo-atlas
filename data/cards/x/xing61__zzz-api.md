@@ -1,6 +1,6 @@
 # xing61/zzz-api
 
-⭐ 993 · 推送 2026-11-17 · [GitHub](https://github.com/xing61/zzz-api) · [官网](https://platform.zhizengzeng.com/#/login?aff=github) · 组织维护 · 中文 README
+⭐ 994 · 推送 2026-11-17 · [GitHub](https://github.com/xing61/zzz-api) · [官网](https://platform.zhizengzeng.com/#/login?aff=github) · 组织维护 · 中文 README
 
 **面向企业和开发者的大模型 API 接口服务（代理网关）**
 

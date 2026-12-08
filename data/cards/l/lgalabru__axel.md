@@ -1,6 +1,6 @@
 # lgalabru/axel
 
-⭐ 339 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 个人维护
+⭐ 352 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 个人维护
 
 **终端里的多 Agent 编排工具：线程化驱动编码 Agent**
 

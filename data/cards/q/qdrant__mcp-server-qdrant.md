@@ -1,6 +1,6 @@
 # qdrant/mcp-server-qdrant
 
-⭐ 1,583 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qdrant/mcp-server-qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ 1,585 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qdrant/mcp-server-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
 **给 MCP 客户端提供 Qdrant 语义记忆存取的官方服务器**
 

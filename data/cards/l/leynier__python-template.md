@@ -1,6 +1,6 @@
 # leynier/python-template
 
-⭐ 37 · Jinja · MIT · 推送 2026-12-01 · [GitHub](https://github.com/leynier/python-template) · [官网](https://python-template.leynier.dev) · 个人维护
+⭐ 37 · Jinja · MIT · 推送 2026-12-07 · [GitHub](https://github.com/leynier/python-template) · [官网](https://python-template.leynier.dev) · 个人维护
 
 **Copier 模板：按层组合生成 Python 与 AI 生产级项目**
 

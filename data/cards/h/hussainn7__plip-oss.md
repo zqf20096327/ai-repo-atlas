@@ -1,6 +1,6 @@
 # hussainn7/plip-oss
 
-⭐ 47 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hussainn7/plip-oss) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hussainn7/plip-oss) · 个人维护
 
 **驻留 Mac 刘海区的屏幕感知 AI 助手，代你点击操作**
 

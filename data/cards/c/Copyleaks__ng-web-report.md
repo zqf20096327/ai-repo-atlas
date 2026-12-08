@@ -1,6 +1,6 @@
 # Copyleaks/ng-web-report
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Copyleaks/ng-web-report) · [官网](https://copyleaks.com) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Copyleaks/ng-web-report) · [官网](https://copyleaks.com) · 组织维护
 
 **面向 Angular 的 Copyleaks 抄袭与 AI 检测报告 UI 组件**
 

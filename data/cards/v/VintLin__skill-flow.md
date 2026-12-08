@@ -1,6 +1,6 @@
 # VintLin/skill-flow
 
-⭐ 271 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/VintLin/skill-flow) · 个人维护 · 中文 README
+⭐ 271 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/VintLin/skill-flow) · 个人维护 · 中文 README
 
 **跨编程 Agent 统一安装与管理 skills 的 CLI/桌面工具**
 

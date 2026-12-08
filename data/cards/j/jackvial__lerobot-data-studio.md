@@ -1,6 +1,6 @@
 # jackvial/lerobot-data-studio
 
-⭐ 58 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/jackvial/lerobot-data-studio) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/jackvial/lerobot-data-studio) · 个人维护
 
 **非官方的 LeRobot 数据集网页编辑器：删除 episode 生成干净数据集**
 

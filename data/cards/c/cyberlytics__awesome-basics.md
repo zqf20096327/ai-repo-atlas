@@ -1,6 +1,6 @@
 # cyberlytics/awesome-basics
 
-⭐ 15 · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/cyberlytics/awesome-basics) · 个人维护
+⭐ 15 · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/cyberlytics/awesome-basics) · 个人维护
 
 **德语计算机科学/AI 学习资源清单（本科层级）**
 

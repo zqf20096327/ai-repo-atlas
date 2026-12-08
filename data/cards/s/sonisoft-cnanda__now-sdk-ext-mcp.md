@@ -1,6 +1,6 @@
 # sonisoft-cnanda/now-sdk-ext-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/sonisoft-cnanda/now-sdk-ext-mcp) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sonisoft-cnanda/now-sdk-ext-mcp) · 组织维护
 
 **让 AI 助手直接操作 ServiceNow 实例的 MCP 服务器**
 

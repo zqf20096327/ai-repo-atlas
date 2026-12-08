@@ -1,6 +1,6 @@
 # shiguanggougouo/Time-image
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
 
 **ComfyUI 的八个实用节点：提示词/尺寸、对齐、缓存、合成等**
 

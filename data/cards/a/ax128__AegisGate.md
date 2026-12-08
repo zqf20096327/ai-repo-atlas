@@ -1,6 +1,6 @@
 # ax128/AegisGate
 
-⭐ 74 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ax128/AegisGate) · [官网](https://github.com/ax128/AegisGate) · 个人维护 · 中文 README
+⭐ 75 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ax128/AegisGate) · [官网](https://github.com/ax128/AegisGate) · 个人维护 · 中文 README
 
 **自托管 LLM API 安全网关：过滤请求与响应、脱敏与审计**
 

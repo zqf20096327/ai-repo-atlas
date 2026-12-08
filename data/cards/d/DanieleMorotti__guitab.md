@@ -1,6 +1,6 @@
 # DanieleMorotti/guitab
 
-⭐ 4 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/DanieleMorotti/guitab) · [官网](https://danielemorotti.github.io/guitab/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把独奏吉他录音转成 gp5 吉他谱的本地转录工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

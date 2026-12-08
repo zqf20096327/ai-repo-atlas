@@ -1,6 +1,6 @@
 # Skyzi000/open-webui-graphiti-memory
 
-⭐ 30 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Skyzi000/open-webui-graphiti-memory) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Skyzi000/open-webui-graphiti-memory) · 个人维护 · 中文 README
 
 **为 Open WebUI 提供基于 Graphiti 的时序知识图谱记忆扩展**
 

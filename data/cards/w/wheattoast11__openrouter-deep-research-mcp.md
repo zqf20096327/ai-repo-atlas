@@ -1,6 +1,6 @@
 # wheattoast11/openrouter-deep-research-mcp
 
-⭐ 56 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/wheattoast11/openrouter-deep-research-mcp) · [官网](https://terminals.tech) · 个人维护
+⭐ 57 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/wheattoast11/openrouter-deep-research-mcp) · [官网](https://terminals.tech) · 个人维护
 
 **面向多智能体深度研究的 MCP 服务器，经 OpenRouter 调度多模型**
 

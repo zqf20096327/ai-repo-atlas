@@ -1,6 +1,6 @@
 # chenyumo166/moziAI-35B-A3B-MOE-MTP
 
-⭐ 13 · Jinja · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/chenyumo166/moziAI-35B-A3B-MOE-MTP) · 组织维护 · 中文 README
+⭐ 13 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/chenyumo166/moziAI-35B-A3B-MOE-MTP) · 组织维护 · 中文 README
 
 **本地部署的金融垂直多模态 MoE 大模型（35B，GGUF）**
 

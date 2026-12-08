@@ -1,6 +1,6 @@
 # trvon/yams
 
-⭐ 372 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trvon/yams) · [官网](https://yamsmemory.ai/) · 个人维护
+⭐ 372 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/trvon/yams) · [官网](https://yamsmemory.ai/) · 个人维护
 
 **面向 LLM 与本地应用的持久化内容寻址记忆存储**
 

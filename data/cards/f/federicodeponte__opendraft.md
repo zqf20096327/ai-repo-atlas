@@ -1,6 +1,6 @@
 # federicodeponte/opendraft
 
-⭐ 553 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/federicodeponte/opendraft) · [官网](https://opendraft.xyz) · 个人维护
+⭐ 554 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/federicodeponte/opendraft) · [官网](https://opendraft.xyz) · 个人维护
 
 **研究者用：多 agent 生成带 DOI 核验引用的论文草稿**
 

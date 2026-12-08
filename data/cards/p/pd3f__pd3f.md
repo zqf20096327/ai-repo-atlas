@@ -1,6 +1,6 @@
 # pd3f/pd3f
 
-⭐ 338 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/pd3f/pd3f) · [官网](https://pd3f.com) · 个人维护
+⭐ 337 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/pd3f/pd3f) · [官网](https://pd3f.com) · 个人维护
 
 **自托管 PDF 文本提取库：还原段落、去页眉页脚、补 OCR**
 

@@ -1,6 +1,6 @@
 # rilldata/rill
 
-⭐ 3,023 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rilldata/rill) · [官网](https://www.rilldata.com) · 组织维护
+⭐ 3,023 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rilldata/rill) · [官网](https://www.rilldata.com) · 组织维护
 
 **面向人与 AI agent 的 BI 工具：以代码定义数据模型、指标与看板**
 

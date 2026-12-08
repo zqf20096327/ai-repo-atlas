@@ -1,6 +1,6 @@
 # dreamnight16/MCM-Resource
 
-⭐ 10 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/dreamnight16/MCM-Resource) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dreamnight16/MCM-Resource) · 个人维护 · 中文 README
 
 **数学建模竞赛知识库：模型文档+代码实现+赛事指南**
 

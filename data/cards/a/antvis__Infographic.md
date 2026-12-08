@@ -1,6 +1,6 @@
 # antvis/Infographic
 
-⭐ 7,225 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/antvis/Infographic) · [官网](https://infographic.antv.vision) · 组织维护 · 中文 README
+⭐ 7,231 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/antvis/Infographic) · [官网](https://infographic.antv.vision) · 组织维护 · 中文 README
 
 **给开发者和 AI Agent 的声明式信息图生成与渲染引擎**
 

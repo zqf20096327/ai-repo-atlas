@@ -1,6 +1,6 @@
 # codertesla/ai-coding-deals
 
-⭐ 159 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/codertesla/ai-coding-deals) · 个人维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/codertesla/ai-coding-deals) · 个人维护 · 中文 README
 
 **AI 编程工具省钱指南：汇总免费额度与折扣**
 

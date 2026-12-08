@@ -1,6 +1,6 @@
 # in100tiva/KeyHybrid
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/in100tiva/KeyHybrid) · [官网](https://in100tiva.github.io/KeyHybrid/) · 个人维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/in100tiva/KeyHybrid) · [官网](https://in100tiva.github.io/KeyHybrid/) · 个人维护
 
 **本地 AI 密钥保险库与 OpenAI 兼容网关，避免真实密钥泄露**
 

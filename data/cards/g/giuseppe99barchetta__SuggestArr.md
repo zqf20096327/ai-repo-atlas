@@ -1,6 +1,6 @@
 # giuseppe99barchetta/SuggestArr
 
-⭐ 1,411 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
+⭐ 1,411 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
 
 **根据 Jellyfin/Plex/Emby 观看记录自动向 Seer 发起影视推荐请求**
 

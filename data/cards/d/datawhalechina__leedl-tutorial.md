@@ -1,6 +1,6 @@
 # datawhalechina/leedl-tutorial
 
-⭐ 16,893 · Jupyter Notebook · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/datawhalechina/leedl-tutorial) · 组织维护 · 中文 README
+⭐ 16,894 · Jupyter Notebook · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/leedl-tutorial) · 组织维护 · 中文 README
 
 **中文深度学习入门教程：基于李宏毅课程的 PDF 电子书**
 

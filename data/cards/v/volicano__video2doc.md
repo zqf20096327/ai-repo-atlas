@@ -1,6 +1,6 @@
 # volicano/video2doc
 
-⭐ 5 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/volicano/video2doc) · [官网](https://pypi.org/project/video2doc/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把面试/教学视频转成带配图单页图文教程的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

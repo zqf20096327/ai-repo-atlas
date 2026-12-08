@@ -1,6 +1,6 @@
 # agentprojectcontext/apx
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agentprojectcontext/apx) · [官网](https://apxagent.app/) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/agentprojectcontext/apx) · [官网](https://apxagent.app/) · 组织维护
 
 **本地自托管的多智能体团队运行时：多渠道对话与任务协作**
 

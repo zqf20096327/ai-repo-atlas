@@ -1,6 +1,6 @@
 # antoineleeman/SLS_safety_filter
 
-⭐ 11 · MATLAB · MIT · 推送 2025-12-11 · [GitHub](https://github.com/antoineleeman/SLS_safety_filter) · [官网](https://www.research-collection.ethz.ch/handle/20.500.11850/615512) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **控制系统安全滤波器论文的 MATLAB 复现代码**
 
@@ -11,7 +11,7 @@ L4DC 2023 论文《Predictive Safety Filter using System Level Synthesis》的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

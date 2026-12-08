@@ -1,6 +1,6 @@
 # Izzetee/PiPiMink
 
-⭐ 30 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Izzetee/PiPiMink) · 个人维护
+⭐ 30 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Izzetee/PiPiMink) · 个人维护
 
 **按用户自建基准路由 prompt 到最适 LLM 的 Go 代理服务**
 

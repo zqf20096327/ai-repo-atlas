@@ -1,6 +1,6 @@
 # biosshot/kicad-copilot
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/biosshot/kicad-copilot) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/biosshot/kicad-copilot) · 个人维护
 
 **面向 KiCad 的 MCP 服务器：让 AI agent 用自然语言操作原理图与 PCB**
 

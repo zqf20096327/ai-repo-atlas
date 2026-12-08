@@ -1,6 +1,6 @@
 # shepsci/kaggle-skill
 
-⭐ 116 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shepsci/kaggle-skill) · [官网](https://github.com/shepsci/kaggle-skill) · 个人维护
+⭐ 117 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shepsci/kaggle-skill) · [官网](https://github.com/shepsci/kaggle-skill) · 个人维护
 
 **给 AI 编码 agent 接入 Kaggle 的技能插件：查赛况、管提交**
 

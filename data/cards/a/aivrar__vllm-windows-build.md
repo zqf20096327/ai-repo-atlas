@@ -1,6 +1,6 @@
 # aivrar/vllm-windows-build
 
-⭐ 70 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/aivrar/vllm-windows-build) · [官网](https://github.com/aivrar/vllm-windows-build/wiki) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/aivrar/vllm-windows-build) · [官网](https://github.com/aivrar/vllm-windows-build/wiki) · 个人维护
 
 **为 Windows 用户提供的 vLLM 原生预编译 CUDA 轮子**
 

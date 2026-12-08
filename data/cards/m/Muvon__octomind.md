@@ -1,6 +1,6 @@
 # Muvon/octomind
 
-⭐ 662 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 个人维护
+⭐ 666 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 个人维护
 
 **给开发者的开源编码 Agent 运行时：一个二进制驱动模型操作代码库**
 

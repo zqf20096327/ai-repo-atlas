@@ -1,10 +1,10 @@
 # antvis/AVA
 
-⭐ 1,703 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/antvis/AVA) · [官网](https://ava.antv.vision) · 组织维护 · 中文 README
+⭐ 1,709 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/antvis/AVA) · [官网](https://ava.antv.vision) · 组织维护 · 中文 README
 
-**面向 AI agent 的 JavaScript 自然语言数据分析与可视化框架**
+**面向 AI agent 的 JavaScript 可视化分析框架，用自然语言分析数据**
 
-由 antvis 维护的 JavaScript 可视化分析框架，自称 AI-native，定位为 JavaScript 版 PandasAI。工作流覆盖数据接入、schema 检查、数据画像、语义定义、问题建议、自然语言分析、可视化与追问，并生成可核验的 SQL 与结果。支持 CSV/JSON/Parquet/Excel 及 SQLite/MySQL/PostgreSQL/ClickHouse 等多数据源联合查询，可本地选择执行引擎与模型端点，提供 npm 库、CLI 与 agent skill 三种使用方式，附公开基准评测。需 Node.js 22.13+。
+以 npm 包与 CLI 形式发布的可视化分析技术框架，定位为 JavaScript 版 PandasAI。工作流覆盖数据接入、schema 检查、数据画像、语义定义、问题建议、分析与图表生成，并给出可核验的 SQL 与结果；本地执行，可自选执行引擎与模型端点。支持 CSV/JSON/Parquet/Excel 及多种数据库源，可发布基准测试，另提供 agent skill 安装方式（npx skills add）。需 Node.js 22.13+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- load→schema/profile/semantic→suggest→analyze→visualize 的完整分析工作流
-- 支持 CSV/Excel/Parquet 等文件与 MySQL/PostgreSQL/ClickHouse/Snowflake 等数据库接入
-- 提供 CLI 命令行与 npx skills add 的 agent skill 集成方式
-- 附 DataBench 与 Spider2-Lite 基准评测结果
+- agent 工作流：数据接入→画像→语义定义→建议→分析→可视化，SQL 与结果可核验
+- 跨数据源连接：文件与数据库可在单一查询中 join
+- 本地执行，可自选执行引擎与模型端点
+- npm 安装或作为 agent skill 接入（npx skills add antvis/AVA）
 
 ## 适用场景
 
-- 在 Node.js 应用中接入自然语言数据分析能力
-- 让 AI agent 执行带可核验 SQL 的数据工作流
-- 对 CSV/数据库数据进行自动画像与图表可视化
+- 在应用或 agent 中用自然语言分析 CSV/数据库数据
+- 分析时检查背后的查询与结果以核验答案
+- 根据问题与数据自动生成对应图表
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L25: AVA (AVA examples Visual Analytics) is a technology framework designed for more convenient visual analytics. **A** 
+> L28:  AVA agent workflow: data access, schema inspection, profiling, metric definitions, analysis, visualization, and fo
 > L32: > **Think of AVA as PandasAI for JavaScript. 💬📊🤖**
-> L34: > It brings natural-language data analysis and visualization to your apps and AI agents.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `81034d723b1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `148e48abec2f` · [字段定义](../../DATASET.md)*

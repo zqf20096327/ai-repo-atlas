@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/minecraft-agentic
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/NoblerWorks-HQ/minecraft-agentic) · [官网](https://noblerworks.com/) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NoblerWorks-HQ/minecraft-agentic) · [官网](https://noblerworks.com/) · 组织维护
 
 **多智能体 LLM 驱动 Minecraft 机器人协作建造，浏览器观看**
 

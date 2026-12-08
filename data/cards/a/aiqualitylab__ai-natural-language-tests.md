@@ -1,6 +1,6 @@
 # aiqualitylab/ai-natural-language-tests
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/aiqualitylab/ai-natural-language-tests) · [官网](http://tests.aiqualitylab.org/) · 组织维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/aiqualitylab/ai-natural-language-tests) · [官网](http://tests.aiqualitylab.org/) · 组织维护
 
 **从自然语言需求生成并执行 E2E 测试的平台，面向测试/工程团队**
 

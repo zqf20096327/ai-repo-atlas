@@ -1,6 +1,6 @@
 # shoebpate1/ai-agent-hacking-writeups
 
-⭐ 52 · CC0-1.0 · 推送 2026-08-22 · [GitHub](https://github.com/shoebpate1/ai-agent-hacking-writeups) · [官网](https://research.shoebpatel.com/how-to-hack-ai-agents/) · 个人维护
+⭐ 53 · CC0-1.0 · 推送 2026-08-22 · [GitHub](https://github.com/shoebpate1/ai-agent-hacking-writeups) · [官网](https://research.shoebpatel.com/how-to-hack-ai-agents/) · 个人维护
 
 **AI agent 攻击公开报告汇编（281 篇），供学习 agent 测试**
 

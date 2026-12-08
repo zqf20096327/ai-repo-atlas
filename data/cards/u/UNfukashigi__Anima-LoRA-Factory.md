@@ -1,6 +1,6 @@
 # UNfukashigi/Anima-LoRA-Factory
 
-⭐ 92 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护
+⭐ 93 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护
 
 **无需编程知识的 Anima 扩散模型 LoRA 训练 GUI 工具**
 

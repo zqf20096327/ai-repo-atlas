@@ -1,6 +1,6 @@
 # Ubanillx/smartclass-backend
 
-⭐ 254 · Java · AGPL-3.0 · 推送 2026-02-06 · [GitHub](https://github.com/Ubanillx/smartclass-backend) · 个人维护 · 中文 README
+⭐ 253 · Java · AGPL-3.0 · 推送 2026-02-06 · [GitHub](https://github.com/Ubanillx/smartclass-backend) · 个人维护 · 中文 README
 
 **基于Spring Boot与Dify的学习平台后端，含AI对话与教学管理**
 

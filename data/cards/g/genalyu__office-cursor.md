@@ -1,6 +1,6 @@
 # genalyu/office-cursor
 
-⭐ 340 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/genalyu/office-cursor) · 个人维护 · 中文 README
+⭐ 411 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/genalyu/office-cursor) · 个人维护 · 中文 README
 
 **在 macOS 的 PowerPoint/Word 中预览 AI 修改建议，Tab 采纳**
 

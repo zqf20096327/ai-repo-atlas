@@ -1,6 +1,6 @@
 # KazKozDev/book-translator
 
-⭐ 141 · Python · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
+⭐ 142 · Python · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
 
 **本地整书 AI 翻译应用：用 Ollama 把 EPUB/PDF/DOCX 译成完整书**
 

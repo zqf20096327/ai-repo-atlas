@@ -1,10 +1,10 @@
 # ddalcu/mlx-serve
 
-⭐ 2,775 · Zig · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
+⭐ 2,792 · Zig · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
 
-**为 Apple Silicon 用户提供本地 LLM 推理服务器，兼容 OpenAI/Anthropic API**
+**macOS 本地 LLM 与媒体推理服务器，兼容 OpenAI/Anthropic/Ollama API**
 
-面向 Mac 的本地 LLM 与媒体服务器：一个原生应用加一个本地服务器，在同一端口提供 OpenAI、Anthropic 和 Ollama 三种 API，可离线运行，无需 Python 与账户，MIT 许可。功能覆盖本地模型聊天、配合 Claude Code 等编码代理、图像/视频/音乐/语音/3D 生成、30 语言语音转写、多 Mac 协同运行大模型。支持 MLX 架构模型与 GGUF，应用按 Mac 内存建议模型，提供 Homebrew 安装与源码构建（Zig 后端 + Swift 前端，需 Xcode）。
+面向 Apple Silicon 的本地推理服务器与 macOS 应用：通过 MLX 与 llama.cpp 运行开放模型，提供聊天、图像、视频、音乐、语音与 3D 生成，单端口同时暴露 OpenAI、Anthropic 与 Ollama 三种 API。提供桌面应用、CLI 与 Homebrew 安装，无需 Python、可离线运行、MIT 许可；应用按 Mac 内存推荐模型，支持把专家权重从 SSD 流式读取以运行更大模型，iPhone 版需 A17 Pro 及以上。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 同一端口提供 OpenAI、Anthropic 和 Ollama API，支持流式、工具调用、JSON schema、视觉与推理
-- 支持编码代理：mlx-serve launch claude 可在本地模型上运行 Claude Code、Codex、OpenCode 等
-- 媒体能力：FLUX.2 图像、LTX-Video 视频、ACE-Step 音乐、Qwen3-TTS 语音克隆、Hunyuan3D
-- 128 GB Mac 可从 SSD 读取专家权重运行大模型，两台 Mac 可经 Thunderbolt 5 共跑一个模型
+- 单端口同时提供 OpenAI、Anthropic Messages 与 Ollama API，含流式、工具调用与 JSON schema
+- 支持图像/视频/音乐/语音（30 种语言转写）/3D 生成等媒体端点
+- 本地模型驱动编码代理：可启动 Claude Code、Codex 等
+- 按 Mac 内存分档推荐模型，支持 SSD 流式读取专家权重与多机协作
 
 ## 适用场景
 
-- 在 Mac 上离线运行本地模型进行聊天与编码代理工作
-- 让使用 OpenAI/Anthropic API 的现有工具指向本地服务器
-- 在本地生成图像、视频、音乐或克隆语音
-- 在内存有限的 Mac 上选择并运行适合的模型
+- 在 Mac 上离线运行开放模型并通过 OpenAI 兼容 API 接入现有工具
+- 让 Claude Code/Codex 等编码代理使用本地模型
+- 在本地生成图片、视频、音乐并做会议转写
+- 在 128 GB Mac 上运行超出内存的大模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Run open models on your Mac: chat, coding agents, images, video, music, speech and 3D. One native app and one local 
+> L37: The server listens on `http://localhost:11234`. Point any OpenAI, Anthropic or Ollama client at it, or open that ad
 > L54: - **The APIs your tools already use.** OpenAI chat, completions and Responses, Anthropic Messages and Ollama, all o
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7988997048a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `794b34205b00` · [字段定义](../../DATASET.md)*

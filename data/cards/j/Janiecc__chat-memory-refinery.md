@@ -1,6 +1,6 @@
 # Janiecc/chat-memory-refinery
 
-⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
 
 **把 ChatGPT 聊天导出提炼为可审计长期记忆候选的离线工具**
 

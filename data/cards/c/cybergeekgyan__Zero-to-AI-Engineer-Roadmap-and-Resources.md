@@ -1,6 +1,6 @@
 # cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources
 
-⭐ 66 · 推送 2026-03-10 · [GitHub](https://github.com/cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources) · [官网](https://cybergeekgyan.github.io/Zero-to-AI-Engineer-Roadmap-and-Resources/) · 个人维护
+⭐ 67 · 推送 2026-03-10 · [GitHub](https://github.com/cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources) · [官网](https://cybergeekgyan.github.io/Zero-to-AI-Engineer-Roadmap-and-Resources/) · 个人维护
 
 **AI 工程师成长路线图与资源清单，覆盖基础到面试**
 

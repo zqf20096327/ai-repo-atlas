@@ -1,6 +1,6 @@
 # NVIDIA/Megatron-LM
 
-⭐ 18,633 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html) · 组织维护
+⭐ 18,647 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html) · 组织维护
 
 **给研究/工程团队的大规模 transformer 训练库**
 

@@ -1,6 +1,6 @@
 # huggingface/huggingface-inference-toolkit
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/huggingface-inference-toolkit) · [官网](https://ui.endpoints.huggingface.co/) · 组织维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/huggingface-inference-toolkit) · [官网](https://ui.endpoints.huggingface.co/) · 组织维护
 
 **在容器中部署 Transformers/Diffusers/Sentence-Transformers 模型的服务工具包**
 

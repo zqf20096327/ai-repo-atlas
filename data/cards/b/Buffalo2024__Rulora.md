@@ -1,6 +1,6 @@
 # Buffalo2024/Rulora
 
-⭐ 135 · JavaScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Buffalo2024/Rulora) · 个人维护 · 中文 README
+⭐ 136 · JavaScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Buffalo2024/Rulora) · 个人维护 · 中文 README
 
 **可嵌入 AI Agent 的控制组件：输出校验、有界循环与群体决策冻结**
 

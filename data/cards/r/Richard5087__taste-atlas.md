@@ -1,6 +1,6 @@
 # Richard5087/taste-atlas
 
-⭐ 47 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Richard5087/taste-atlas) · [官网](https://richard5087.github.io/taste-atlas/) · 个人维护 · 中文 README
+⭐ 72 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Richard5087/taste-atlas) · [官网](https://richard5087.github.io/taste-atlas/) · 个人维护 · 中文 README
 
 **面向学习者的跨学科品味图谱：7 板块 81 个母题漫游修习**
 

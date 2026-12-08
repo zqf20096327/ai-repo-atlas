@@ -1,6 +1,6 @@
 # mrwogu/promptscript
 
-⭐ 327 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
+⭐ 326 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
 **AI 编码助手规则的统一源码编译器：一次编写，多工具部署**
 

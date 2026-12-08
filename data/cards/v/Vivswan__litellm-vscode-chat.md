@@ -1,6 +1,6 @@
 # Vivswan/litellm-vscode-chat
 
-⭐ 75 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Vivswan/litellm-vscode-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=vivswan.litellm-vscode-chat) · 个人维护
+⭐ 76 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Vivswan/litellm-vscode-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=vivswan.litellm-vscode-chat) · 个人维护
 
 **让 VS Code Copilot Chat 接入 100+ LLM 的 LiteLLM 扩展**
 

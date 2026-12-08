@@ -1,6 +1,6 @@
 # poloclub/wizmap
 
-⭐ 540 · TypeScript · MIT · 推送 2026-01-22 · [GitHub](https://github.com/poloclub/wizmap) · [官网](https://poloclub.github.io/wizmap/) · 组织维护
+⭐ 541 · TypeScript · MIT · 推送 2026-01-22 · [GitHub](https://github.com/poloclub/wizmap) · [官网](https://poloclub.github.io/wizmap/) · 组织维护
 
 **在浏览器中交互探索大规模机器学习嵌入的的可视化工具**
 

@@ -1,6 +1,6 @@
 # irsdl/webhacklist
 
-⭐ 930 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
+⭐ 931 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
 
 **2006 年以来官方 Web Hacking 十大技术研究存档**
 

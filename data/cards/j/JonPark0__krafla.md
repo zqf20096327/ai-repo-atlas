@@ -1,6 +1,6 @@
 # JonPark0/krafla
 
-⭐ 3 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JonPark0/krafla) · [官网](https://jonpark0.github.io/krafla/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无依赖 C11 推理引擎：让无 GPU 的旧 CPU 跑 INT8/INT4 LLM**
 
@@ -11,7 +11,7 @@ Krafla 是一个零依赖的 C11 推理运行时，运行 Llama 系列解码器 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

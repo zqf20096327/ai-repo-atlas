@@ -1,6 +1,6 @@
 # flowork-os/agent-android
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/flowork-os/agent-android) · [官网](https://floworkos.com) · 组织维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/flowork-os/agent-android) · [官网](https://floworkos.com) · 组织维护 · 中文 README
 
 **面向 root Android 设备的自主 AI 代理与桌面启动器**
 

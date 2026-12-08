@@ -1,6 +1,6 @@
 # hyperfx-ai/marketing-skills
 
-⭐ 135 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyperfx-ai/marketing-skills) · [官网](https://www.hyperfx.ai/mcp) · 组织维护
+⭐ 135 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperfx-ai/marketing-skills) · [官网](https://www.hyperfx.ai/mcp) · 组织维护
 
 **给 AI agent 装营销技能：投放、社媒、SEO、竞品与素材生成**
 

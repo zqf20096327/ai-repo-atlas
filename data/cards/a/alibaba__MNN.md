@@ -1,6 +1,6 @@
 # alibaba/MNN
 
-⭐ 16,726 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/alibaba/MNN) · 组织维护 · 中文 README
+⭐ 16,740 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/alibaba/MNN) · 组织维护 · 中文 README
 
 **面向移动/嵌入式设备的轻量深度学习推理与训练引擎**
 

@@ -1,6 +1,6 @@
 # ankurhalder/codebase-snapshot
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ankurhalder/codebase-snapshot) · [官网](https://ankurhalder.github.io/codebase-snapshot/) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ankurhalder/codebase-snapshot) · [官网](https://ankurhalder.github.io/codebase-snapshot/) · 个人维护
 
 **把代码仓库转为可验证的 LLM 上下文快照的 CLI**
 

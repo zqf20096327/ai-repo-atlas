@@ -1,6 +1,6 @@
 # Blave-TW/blave-agent
 
-⭐ 395 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
+⭐ 397 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
 
 **面向交易者的量化桌面工作区：用 Claude Code/Codex 把交易想法变成回测策略并实盘运行**
 

@@ -1,6 +1,6 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,205 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentle-ai.gentlemanprogramming.com/) · 组织维护
+⭐ 3,278 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentle-ai.gentlemanprogramming.com/) · 组织维护
 
 **面向 Pi 的编码 agent 终端工作区：编排会话、变更与审查**
 

@@ -1,6 +1,6 @@
 # admiralpunk/Provena
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/admiralpunk/Provena) · [官网](https://admiralpunk.github.io/Provena/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/admiralpunk/Provena) · [官网](https://admiralpunk.github.io/Provena/) · 个人维护
 
 **为 AI 编码代理提供带溯源审计的自托管记忆（MCP）**
 

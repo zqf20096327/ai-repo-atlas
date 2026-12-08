@@ -1,6 +1,6 @@
 # Auxx-Ai/auxx-ai
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Auxx-Ai/auxx-ai) · [官网](https://auxx.ai) · 组织维护
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Auxx-Ai/auxx-ai) · [官网](https://auxx.ai) · 组织维护
 
 **面向 Shopify 商家的开源 AI 邮件客服工单 CRM**
 

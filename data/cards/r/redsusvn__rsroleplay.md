@@ -1,6 +1,6 @@
 # redsusvn/rsroleplay
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/redsusvn/rsroleplay) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/redsusvn/rsroleplay) · 个人维护
 
 **部署在 Cloudflare Workers 上的自托管 AI 角色扮演聊天客户端**
 

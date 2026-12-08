@@ -1,6 +1,6 @@
 # Wayan123/multi-plc-agent
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Wayan123/multi-plc-agent) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Wayan123/multi-plc-agent) · 个人维护
 
 **统一 MCP 服务器：让 AI agent 在 10 种 PLC 工程软件中编写梯形图**
 

@@ -1,6 +1,6 @@
 # jztan/pdf-mcp
 
-⭐ 178 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jztan/pdf-mcp) · [官网](https://pdf-mcp.jztan.com) · 个人维护
+⭐ 178 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jztan/pdf-mcp) · [官网](https://pdf-mcp.jztan.com) · 个人维护
 
 **面向 AI agent 的 PDF 检索 MCP 服务器：带页级证据的问答检索**
 

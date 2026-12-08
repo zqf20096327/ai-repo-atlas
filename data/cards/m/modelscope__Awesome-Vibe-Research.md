@@ -1,6 +1,6 @@
 # modelscope/Awesome-Vibe-Research
 
-⭐ 483 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
+⭐ 484 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
 
 **面向 AI 辅助科研的开放共建资源清单仓库**
 

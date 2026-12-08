@@ -1,6 +1,6 @@
 # oracle-samples/oracle-aidp-samples
 
-⭐ 63 · Python · UPL-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
+⭐ 63 · Python · UPL-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
 
 **Oracle AI 数据平台 Workbench 的示例笔记本集合**
 

@@ -1,6 +1,6 @@
 # SPREsxm/claude-pcb-designer
 
-⭐ 28 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SPREsxm/claude-pcb-designer) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SPREsxm/claude-pcb-designer) · 个人维护 · 中文 README
 
 **让 AI 编程代理执行 PCB 设计、评审与投板发布的 Agent Skill**
 

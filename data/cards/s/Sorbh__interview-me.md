@@ -1,6 +1,6 @@
 # Sorbh/interview-me
 
-⭐ 68 · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Sorbh/interview-me) · 个人维护
+⭐ 69 · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Sorbh/interview-me) · 个人维护
 
 **Claude Code 技能：以架构师式访谈把模糊需求转为规范文档**
 

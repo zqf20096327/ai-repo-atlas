@@ -1,6 +1,6 @@
 # fengshenx/dsh-leader-agent
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fengshenx/dsh-leader-agent) · [官网](https://fengshenx.github.io/dsh-leader-agent/) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fengshenx/dsh-leader-agent) · [官网](https://fengshenx.github.io/dsh-leader-agent/) · 个人维护 · 中文 README
 
 **给开发者并行编排多个编码 Agent 的 Leader/Worker 插件**
 

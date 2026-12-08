@@ -1,10 +1,10 @@
 # anthropics/claude-plugins-official
 
-⭐ 49,298 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/anthropics/claude-plugins-official) · [官网](https://code.claude.com/docs/en/plugins) · 组织维护
+⭐ 49,386 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anthropics/claude-plugins-official) · [官网](https://code.claude.com/docs/en/plugins) · 组织维护
 
-**Anthropic 官方维护的 Claude Code 插件市场仓库**
+**Anthropic 官方维护的 Claude Code 插件市场目录**
 
-Anthropic 管理的 Claude Code 插件目录与 marketplace：/plugins 收录 Anthropic 自研插件，/external_plugins 保留提交入口迁移前的第三方插件及频道插件（Discord、Telegram 等）。插件通过 Claude Code 的 /plugin install 命令或 Discover 浏览安装。README 规定第三方插件须在 claude.ai/directory/manage 提交，本仓库 PR 不被受理；并说明插件命名不可变、renames 迁移映射与 skill-bundle（无 manifest 的 SKILL.md 打包）机制。
+由 Anthropic 官方管理的 Claude Code 插件市场仓库，仅托管 Anthropic 自有插件；第三方插件提交已迁移至 claude.ai/directory/manage，marketplace.json 对第三方逐步收缩。插件经 Claude Code 的 /plugin install 命令安装，仓库定义了标准插件目录结构（plugin.json 元数据）、不可变命名与 renames 自动迁移机制，以及无 manifest 的 skill-bundle 插件声明方式。安装前需自行评估插件信任风险。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Anthropic 管理的 Claude Code 插件目录与 marketplace：/plugins 收录 An
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,25 +27,25 @@ Anthropic 管理的 Claude Code 插件目录与 marketplace：/plugins 收录 An
 
 ## 能力要点
 
-- 通过 Claude Code 插件系统直接安装：/plugin install {plugin-name}@claude-plugins-official
-- 插件 name 为不可变 slug，renames 映射支持自动迁移
-- 支持 skill-bundle 插件：直接声明 SKILL.md 路径数组
-- 每个插件目录在 PR 时由仓库检查覆盖
+- 通过 Claude Code 插件系统直接安装：/plugin install {name}@claude-plugins-official
+- 定义标准插件结构与 plugin.json 元数据规范
+- 插件名不可变，支持 renames 映射自动迁移旧安装
+- 支持无 manifest 的 skill-bundle 插件（strict: false 声明 skills 数组）
 
 ## 适用场景
 
-- 为 Claude Code 查找并安装 Anthropic 官方插件
-- 开发插件时参照 /plugins/example-plugin 参考实现
-- 了解插件 marketplace.json 结构与命名规则
+- 在 Claude Code 中发现并安装 Anthropic 官方插件
+- 为 Claude Code 开发插件时参考 example-plugin 参考实现
+- 将仓库内的 SKILL.md 技能打包为插件分发
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:开发者工具/AI 编码生态
 
 ## 证据(README 行号)
 
-> L3: Anthropic's own plugins for Claude, and the `claude-plugins-official` marketplace for Claude Code.
-> L22: Plugins can be installed directly from this marketplace via Claude Code's plugin system.
+> L6: Anthropic's own plugins for Claude, and the `claude-plugins-official` marketplace for Claude Code.
+> L23: Plugins can be installed directly from this marketplace via Claude Code's plugin system.
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `5cdbc7413e4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `88737a6e5b5c` · [字段定义](../../DATASET.md)*

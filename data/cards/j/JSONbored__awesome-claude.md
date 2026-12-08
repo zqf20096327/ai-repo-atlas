@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 309 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 309 · MDX · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 工作流资产的策展目录与注册表：收录并分发 agent/MCP/技能等资源**
 

@@ -1,6 +1,6 @@
 # hugalafutro/model-hotel
 
-⭐ 58 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hugalafutro/model-hotel) · 个人维护
+⭐ 58 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hugalafutro/model-hotel) · 个人维护
 
 **多提供商 LLM 网关：统一端点、故障转移、模型自动发现**
 

@@ -1,10 +1,10 @@
 # JOYCEQL/magic-resume
 
-⭐ 11,677 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/JOYCEQL/magic-resume) · [官网](https://magicv.art) · 个人维护 · 中文 README
+⭐ 11,698 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/JOYCEQL/magic-resume) · [官网](https://magicv.art) · 个人维护 · 中文 README
 
-**面向求职者的在线简历编辑器，带 AI 辅助写作**
+**在线 AI 简历编辑器：实时预览与 AI 辅助写作**
 
-基于 TanStack Start 与 Framer Motion 的在线简历编辑器，支持自定义主题、实时预览、自动保存、本地存储与 PDF 导出，路线图显示已支持导入 PDF/Markdown、多语言与自定义模型。AI 部分为 AI 辅助写作，通过可选的 AI Provider 配置接入，用户可自选模型并填写 API key；无法直连 OpenAI/Gemini/Anthropic 的地区可设置 AI_PROXY_URL 代理。提供 git clone 源码与 Docker Compose 两种部署方式，许可为 Apache 2.0 附加非商业使用限制。
+基于 TanStack Start 与 Framer Motion 的在线简历编辑器，提供实时预览、自定义主题、暗色模式、PDF 导出、自动保存与本地存储。AI 部分支持辅助写作、自定义模型，可在 AI Providers 中配置 OrcaRouter 并填入自己的 API key，或连接 DeepSeek、Qwen、豆包等直连服务。部署支持 pnpm 构建、Docker Compose，海外不可达区域可配置 AI_PROXY_URL。许可为 Apache 2.0 附加非商业使用限制，禁止商用（含 SaaS/转售）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时预览、自动保存与本地存储的在线简历编辑
-- AI 辅助写作，支持自定义模型与 API key 配置
-- 导出 PDF，支持导入 PDF/Markdown 等格式
-- Docker Compose 一键部署，支持 Cloudflare Workers/Node/Docker
+- 实时预览、自定义主题、导出 PDF、自动保存与本地存储
+- AI 辅助写作，支持自定义模型与 OrcaRouter 接入
+- DeepSeek、Qwen、豆包直连，支持 AI_PROXY_URL 代理配置
+- Docker Compose 一键部署，支持 Cloudflare Workers
 
 ## 适用场景
 
-- 在线制作并导出个人求职简历
-- 通过 AI 辅助撰写简历内容
-- 自建部署一个私有简历编辑服务
+- 创建个人专业简历并导出 PDF
+- 用 AI 辅助撰写简历内容
+- 自托管在线简历编辑服务（非商业用途）
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: Magic Resume is a modern online resume editor that makes creating professional resumes simple and enjoyable. Built 
-> L142: - [x] AI-assisted writing
-> L147: - [x] Custom model
+> L13: Magic Resume is a modern online resume editor that makes creating professional resumes simple and enjoyable. Built 
+> L143: - [x] AI-assisted writing
+> L148: - [x] Custom model
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6dfb0d1fca5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fa24e4766b1c` · [字段定义](../../DATASET.md)*

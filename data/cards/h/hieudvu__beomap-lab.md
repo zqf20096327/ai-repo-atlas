@@ -1,6 +1,6 @@
 # hieudvu/beomap-lab
 
-⭐ 6 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
 
 **为 Claude 用户提供 AI 动画短视频制作技能与实验笔记**
 

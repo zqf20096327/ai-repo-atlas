@@ -1,6 +1,6 @@
 # romaluev/jev-ego
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/romaluev/jev-ego) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/romaluev/jev-ego) · 个人维护
 
 **驱动 ego lite 浏览器的 TypeScript agent，供编码 agent 操控网页**
 

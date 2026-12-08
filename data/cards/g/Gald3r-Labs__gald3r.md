@@ -1,6 +1,6 @@
 # Gald3r-Labs/gald3r
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
 **给多个 AI 编程工具共享的持久化任务/计划“大脑”引擎**
 

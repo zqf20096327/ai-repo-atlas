@@ -1,6 +1,6 @@
 # kyegomez/Open-EmbeddingGemma
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/kyegomez/Open-EmbeddingGemma) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/kyegomez/Open-EmbeddingGemma) · 个人维护
 
 **PyTorch 实现的 740M 参数多模态嵌入模型 EmbeddingGemma 2**
 

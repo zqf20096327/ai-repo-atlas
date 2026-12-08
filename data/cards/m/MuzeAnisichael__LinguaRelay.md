@@ -1,6 +1,6 @@
 # MuzeAnisichael/LinguaRelay
 
-⭐ 29 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/MuzeAnisichael/LinguaRelay) · [官网](https://github.com/MuzeAnisichael/LinguaRelay/releases/latest) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/MuzeAnisichael/LinguaRelay) · [官网](https://github.com/MuzeAnisichael/LinguaRelay/releases/latest) · 个人维护 · 中文 README
 
 **Windows 实时系统音频翻译字幕工具，支持中日英韩 12 路线**
 

@@ -1,6 +1,6 @@
 # yyydddkkk/nib-code
 
-⭐ 25 · Zig · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
+⭐ 25 · Zig · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
 
 **轻量级命令行编码 agent：单脚本读改检项目**
 

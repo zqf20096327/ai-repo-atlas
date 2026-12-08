@@ -1,6 +1,6 @@
 # microsoft/Agent365-Samples
 
-⭐ 114 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Agent365-Samples) · 组织维护
+⭐ 114 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/Agent365-Samples) · 组织维护
 
 **微软 Agent 365 SDK 的示例代理与提示词集**
 

@@ -1,6 +1,6 @@
 # ad-si/Detra
 
-⭐ 5 · Rust · ISC · 推送 2026-12-03 · [GitHub](https://github.com/ad-si/Detra) · 个人维护
+⭐ 6 · Rust · ISC · 推送 2026-12-03 · [GitHub](https://github.com/ad-si/Detra) · 个人维护
 
 **面向开发者的全确定性 Qwen LLM 推理引擎：同一输入逐位复现输出**
 

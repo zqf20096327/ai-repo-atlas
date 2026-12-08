@@ -1,6 +1,6 @@
 # open-resource-discovery/a2a-editor
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/open-resource-discovery/a2a-editor) · [官网](https://open-resource-discovery.github.io/a2a-editor/playground) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/open-resource-discovery/a2a-editor) · [官网](https://open-resource-discovery.github.io/a2a-editor/playground) · 组织维护
 
 **A2A 协议 agent 的编辑/查看/测试 UI 组件**
 

@@ -1,6 +1,6 @@
 # RobotecAI/agentic-mobile-manipulator
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
 
 **在 AMD Ryzen AI 上端到端运行仓储机器人 agentic 操作演示**
 

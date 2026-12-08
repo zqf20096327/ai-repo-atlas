@@ -1,6 +1,6 @@
 # modelscope/mcore-bridge
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/mcore-bridge) · [官网](https://swift.readthedocs.io/en/latest/Megatron-SWIFT/Mcore-Bridge.html) · 组织维护 · 中文 README
+⭐ 108 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/modelscope/mcore-bridge) · [官网](https://swift.readthedocs.io/en/latest/Megatron-SWIFT/Mcore-Bridge.html) · 组织维护 · 中文 README
 
 **为开发者提供 300+ 大模型的 Megatron-Core 定义库，简化训练**
 

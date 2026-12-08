@@ -1,6 +1,6 @@
 # EnzoGitHub27/datapizza-streamlit-interface
 
-⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
 
 **面向非技术用户的本地/云端 LLM 聊天界面，含 RAG 与隐私保护**
 

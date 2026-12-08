@@ -1,6 +1,6 @@
 # 0xmariowu/AgentLint
 
-⭐ 71 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/AgentLint) · [官网](https://www.agentlint.app/) · 个人维护 · 中文 README
+⭐ 72 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/AgentLint) · [官网](https://www.agentlint.app/) · 个人维护 · 中文 README
 
 **面向 AI 编码 Agent 工作流配置的静态检查工具**
 

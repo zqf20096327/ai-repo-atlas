@@ -1,6 +1,6 @@
 # nsdmlk/SmallGBM
 
-⭐ 16 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/nsdmlk/SmallGBM) · [官网](https://nsdmlk.github.io/SmallGBM/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nsdmlk/SmallGBM) · [官网](https://nsdmlk.github.io/SmallGBM/) · 个人维护
 
 **面向小数据集(n<1000)的梯度提升分类库**
 

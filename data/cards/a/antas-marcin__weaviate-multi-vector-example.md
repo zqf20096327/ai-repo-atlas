@@ -1,6 +1,6 @@
 # antas-marcin/weaviate-multi-vector-example
 
-⭐ 15 · Jupyter Notebook · 推送 2026-10-03 · [GitHub](https://github.com/antas-marcin/weaviate-multi-vector-example) · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/antas-marcin/weaviate-multi-vector-example) · 个人维护
 
 **Weaviate + ColQwen2 多向量嵌入与 MUVERA 量化的 PDF 相似检索示例**
 

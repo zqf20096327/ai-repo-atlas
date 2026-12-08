@@ -1,6 +1,6 @@
 # avnlp/dspy-opt
 
-⭐ 15 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/avnlp/dspy-opt) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/avnlp/dspy-opt) · 组织维护
 
 **基于 DSPy 的 RAG 流水线自动优化框架**
 

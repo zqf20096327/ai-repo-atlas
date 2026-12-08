@@ -1,6 +1,6 @@
 # officecli/officedex
 
-⭐ 1,065 · JavaScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officecli.io) · 组织维护 · 中文 README
+⭐ 1,066 · JavaScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officecli.io) · 组织维护 · 中文 README
 
 **面向办公用户的桌面应用：一句话生成 Word/PPT/Excel 文档**
 

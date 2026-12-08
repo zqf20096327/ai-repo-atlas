@@ -1,6 +1,6 @@
 # vipulawl/reddit-leads
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/vipulawl/reddit-leads) · 个人维护
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/vipulawl/reddit-leads) · 个人维护
 
 **自托管 Reddit 销售线索发现工具：LLM 区分真实买家**
 

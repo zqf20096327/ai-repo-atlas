@@ -1,6 +1,6 @@
 # mindsdb/anton
 
-⭐ 754 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
+⭐ 754 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
 
 **自改进通用 agent 运行时：接任意任务，自主规划执行**
 

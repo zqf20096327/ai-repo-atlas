@@ -1,6 +1,6 @@
 # verl-project/laminar
 
-⭐ 82 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/verl-project/laminar) · [官网](https://doi.org/10.1145/3767295.3803580) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/verl-project/laminar) · [官网](https://doi.org/10.1145/3767295.3803580) · 组织维护
 
 **面向 LLM 与长程 agent 的可扩展 RL 后训练框架**
 

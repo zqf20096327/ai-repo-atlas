@@ -1,6 +1,6 @@
 # alchaincyf/fanbox
 
-⭐ 1,114 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/alchaincyf/fanbox) · [官网](https://github.com/alchaincyf/fanbox/releases/latest) · 个人维护 · 中文 README
+⭐ 1,116 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/alchaincyf/fanbox) · [官网](https://github.com/alchaincyf/fanbox/releases/latest) · 个人维护 · 中文 README
 
 **给 vibe coding 用的本地驾驶舱：管文件、指挥 agent、看清改动**
 

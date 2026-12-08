@@ -1,6 +1,6 @@
 # meangrinch/MangaTranslator
 
-⭐ 387 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/meangrinch/MangaTranslator) · 个人维护
+⭐ 388 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/meangrinch/MangaTranslator) · 个人维护
 
 **一键翻译漫画/韩漫/国漫图像的桌面应用**
 

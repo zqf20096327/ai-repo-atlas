@@ -1,6 +1,6 @@
 # hupe1980/mako
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/hupe1980/mako) · [官网](https://hupe1980.github.io/mako/) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hupe1980/mako) · [官网](https://hupe1980.github.io/mako/) · 个人维护
 
 **德国能源市场的市场通信与结算运行平台，含 AI 助手**
 

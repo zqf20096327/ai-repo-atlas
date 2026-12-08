@@ -1,6 +1,6 @@
 # Maximo101/Local-LLM-Benchmark
 
-⭐ 3 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Maximo101/Local-LLM-Benchmark) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Maximo101/Local-LLM-Benchmark) · 个人维护
 
 **本地 LLM 自动基准测试套件：测速、显存功耗与准确率**
 

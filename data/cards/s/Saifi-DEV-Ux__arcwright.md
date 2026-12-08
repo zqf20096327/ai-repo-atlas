@@ -1,6 +1,6 @@
 # Saifi-DEV-Ux/arcwright
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Saifi-DEV-Ux/arcwright) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Saifi-DEV-Ux/arcwright) · 个人维护
 
 **以 Claude 为架构师、调度本地/云模型 agent 团队写代码的编排工具**
 

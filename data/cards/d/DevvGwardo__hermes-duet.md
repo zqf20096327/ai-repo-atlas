@@ -1,6 +1,6 @@
 # DevvGwardo/hermes-duet
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DevvGwardo/hermes-duet) · [官网](https://devvgwardo.github.io/hermes-duet/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Hermes agent 提供主动式手机助手：单线程、晨报与审批卡**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

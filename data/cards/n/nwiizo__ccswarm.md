@@ -1,6 +1,6 @@
 # nwiizo/ccswarm
 
-⭐ 156 · Rust · MIT · 推送 2026-11-07 · [GitHub](https://github.com/nwiizo/ccswarm) · [官网](https://crates.io/crates/ccswarm) · 个人维护
+⭐ 157 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nwiizo/ccswarm) · [官网](https://crates.io/crates/ccswarm) · 个人维护
 
 **为 Claude Code/Codex 编排可复现多阶段编码工作流的 CLI**
 

@@ -1,6 +1,6 @@
 # inkoalawetrust/Smart-Marines
 
-⭐ 39 · LGPL-2.1 · 推送 2026-12-03 · [GitHub](https://github.com/inkoalawetrust/Smart-Marines) · 个人维护
+⭐ 39 · LGPL-2.1 · 推送 2026-12-06 · [GitHub](https://github.com/inkoalawetrust/Smart-Marines) · 个人维护
 
 **Doom 智能海军陆战队员 NPC 模组资源**
 

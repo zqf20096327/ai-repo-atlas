@@ -1,6 +1,6 @@
 # cyberkaida/reverse-engineering-assistant
 
-⭐ 999 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/cyberkaida/reverse-engineering-assistant) · 个人维护
+⭐ 1,001 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/cyberkaida/reverse-engineering-assistant) · 个人维护
 
 **Ghidra MCP 服务器：让 LLM 执行逆向工程分析任务**
 

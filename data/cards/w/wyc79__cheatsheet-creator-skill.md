@@ -1,6 +1,6 @@
 # wyc79/cheatsheet-creator-skill
 
-⭐ 13 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/wyc79/cheatsheet-creator-skill) · 个人维护
+⭐ 14 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/wyc79/cheatsheet-creator-skill) · 个人维护
 
 **面向学生的 agent 技能：从课程材料生成复习速查表**
 

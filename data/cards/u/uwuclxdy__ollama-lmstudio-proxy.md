@@ -1,6 +1,6 @@
 # uwuclxdy/ollama-lmstudio-proxy
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/uwuclxdy/ollama-lmstudio-proxy) · 个人维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/uwuclxdy/ollama-lmstudio-proxy) · 个人维护
 
 **让 Ollama API 客户端直接使用 LM Studio 模型的 Rust 代理服务器**
 

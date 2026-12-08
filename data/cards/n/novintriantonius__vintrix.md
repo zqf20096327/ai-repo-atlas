@@ -1,6 +1,6 @@
 # novintriantonius/vintrix
 
-⭐ 7 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/novintriantonius/vintrix) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管代码库知识图谱平台：将仓库转为可交互图并带上下文 AI 问答**
 
@@ -11,7 +11,7 @@ Vintrix 将多仓库或单体代码库转换为可查询的知识图谱：内存
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

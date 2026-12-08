@@ -1,6 +1,6 @@
 # chatwoot/ai-agents
 
-⭐ 165 · Ruby · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chatwoot/ai-agents) · [官网](https://ai-agents.chatwoot.dev/) · 组织维护
+⭐ 165 · Ruby · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chatwoot/ai-agents) · [官网](https://ai-agents.chatwoot.dev/) · 组织维护
 
 **面向 Ruby 开发者的多 agent 工作流构建 SDK**
 

@@ -1,6 +1,6 @@
 # dengxuezhao/TypeFree
 
-⭐ 133 · Kotlin · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/dengxuezhao/TypeFree) · 个人维护 · 中文 README
+⭐ 135 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dengxuezhao/TypeFree) · 个人维护 · 中文 README
 
 **Android 双引擎输入法：librime 码表键盘与 BYOK/端侧 AI 语音**
 

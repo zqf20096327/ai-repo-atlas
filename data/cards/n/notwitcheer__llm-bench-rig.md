@@ -1,6 +1,6 @@
 # notwitcheer/llm-bench-rig
 
-⭐ 49 · Python · 推送 2026-12-06 · [GitHub](https://github.com/notwitcheer/llm-bench-rig) · 个人维护
+⭐ 49 · Python · 推送 2026-12-07 · [GitHub](https://github.com/notwitcheer/llm-bench-rig) · 个人维护
 
 **NVIDIA GPU 上的 LLM 双引擎基准测试流水线**
 

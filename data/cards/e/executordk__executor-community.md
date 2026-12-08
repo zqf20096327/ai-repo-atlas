@@ -1,6 +1,6 @@
 # executordk/executor-community
 
-⭐ 59 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 组织维护
+⭐ 59 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 组织维护
 
 **Windows 桌面工作流/启动器应用的社区资源仓库**
 

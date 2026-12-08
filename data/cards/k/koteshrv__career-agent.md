@@ -1,6 +1,6 @@
 # koteshrv/career-agent
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/koteshrv/career-agent) · [官网](https://careeragent.fyi) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/koteshrv/career-agent) · [官网](https://careeragent.fyi) · 个人维护
 
 **自托管求职助手：抓取职位、按简历排序、生成定制简历**
 

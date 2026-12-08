@@ -1,6 +1,6 @@
 # FaureGalliard/vocal-teleprompter
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/FaureGalliard/vocal-teleprompter) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FaureGalliard/vocal-teleprompter) · 个人维护
 
 **跟随语音滚动的提词器，可对屏幕共享隐藏**
 

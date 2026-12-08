@@ -1,6 +1,6 @@
 # vigorlee/eidra-agent
 
-⭐ 89 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/vigorlee/eidra-agent) · 个人维护 · 中文 README
+⭐ 90 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/vigorlee/eidra-agent) · 个人维护 · 中文 README
 
 **面向角色扮演、持久记忆与对抗评测的智能体 CLI 原型**
 

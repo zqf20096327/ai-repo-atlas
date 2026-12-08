@@ -1,6 +1,6 @@
 # arhuman/mnemos
 
-⭐ 19 · Go · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/arhuman/mnemos) · [官网](https://www.doolta.com/en/project/mnemos/) · 个人维护
+⭐ 19 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/arhuman/mnemos) · [官网](https://www.doolta.com/en/project/mnemos/) · 个人维护
 
 **本地优先的 MCP 记忆服务器：为 AI agent 提供可引用出处的项目记忆**
 

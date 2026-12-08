@@ -1,6 +1,6 @@
 # janhq/jan
 
-⭐ 46,489 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/janhq/jan) · [官网](https://jan.ai/) · 组织维护
+⭐ 46,509 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/janhq/jan) · [官网](https://jan.ai/) · 组织维护
 
 **给个人用户的本地离线 LLM 客户端：下载并运行模型**
 

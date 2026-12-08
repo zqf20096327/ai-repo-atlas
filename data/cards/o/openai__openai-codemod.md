@@ -1,6 +1,6 @@
 # openai/openai-codemod
 
-⭐ 68 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
+⭐ 72 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
 
 **让 Codex 按可审计流程执行技术迁移的技能插件**
 

@@ -1,6 +1,6 @@
 # AnswerDotAI/ModernBERT
 
-⭐ 1,786 · Python · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/AnswerDotAI/ModernBERT) · [官网](https://arxiv.org/abs/2412.13663) · 组织维护
+⭐ 1,787 · Python · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/AnswerDotAI/ModernBERT) · [官网](https://arxiv.org/abs/2412.13663) · 组织维护
 
 **ModernBERT 预训练与评测的研究代码库**
 

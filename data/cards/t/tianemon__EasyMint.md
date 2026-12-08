@@ -1,6 +1,6 @@
 # tianemon/EasyMint
 
-⭐ 104 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tianemon/EasyMint) · [官网](https://tianemon.github.io/EasyMint/) · 个人维护 · 中文 README
+⭐ 104 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tianemon/EasyMint) · [官网](https://tianemon.github.io/EasyMint/) · 个人维护 · 中文 README
 
 **面向非技术用户的桌面 AI 编程工作台，从想法推进到交付**
 

@@ -1,6 +1,6 @@
 # langfuse/langfuse-cli
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-cli) · [官网](https://langfuse.com/docs/api-and-data-platform/features/cli) · 组织维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/langfuse-cli) · [官网](https://langfuse.com/docs/api-and-data-platform/features/cli) · 组织维护
 
 **面向 AI agent 与高级用户的 Langfuse API 命令行工具**
 

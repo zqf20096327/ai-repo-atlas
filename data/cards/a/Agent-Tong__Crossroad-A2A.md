@@ -1,6 +1,6 @@
 # Agent-Tong/Crossroad-A2A
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Agent-Tong/Crossroad-A2A) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Agent-Tong/Crossroad-A2A) · 个人维护
 
 **跨机器跨 SaaS 的 agent 间邮件系统，让多个 AI 助手互相协作**
 

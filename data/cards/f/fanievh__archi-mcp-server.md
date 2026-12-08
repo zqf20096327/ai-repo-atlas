@@ -1,6 +1,6 @@
 # fanievh/archi-mcp-server
 
-⭐ 45 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fanievh/archi-mcp-server) · 个人维护
+⭐ 46 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fanievh/archi-mcp-server) · 个人维护
 
 **将 Archi 的 ArchiMate 模型经 MCP 暴露给 LLM 客户端的插件**
 

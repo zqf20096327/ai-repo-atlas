@@ -1,6 +1,6 @@
 # joel-n6/NW-Agentic-Software-Factory
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/joel-n6/NW-Agentic-Software-Factory) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/joel-n6/NW-Agentic-Software-Factory) · 个人维护
 
 **面向研发流程的可验证 AI 软件工厂，多 agent 承接任务并交付审计证据**
 

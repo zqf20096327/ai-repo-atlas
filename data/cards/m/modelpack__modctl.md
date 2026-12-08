@@ -1,6 +1,6 @@
 # modelpack/modctl
 
-⭐ 86 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/modelpack/modctl) · [官网](https://modelpack.github.io/modctl/) · 组织维护 · 中文 README
+⭐ 86 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/modelpack/modctl) · [官网](https://modelpack.github.io/modctl/) · 组织维护 · 中文 README
 
 **管理 OCI 模型制品的命令行工具（build/pull/push）**
 

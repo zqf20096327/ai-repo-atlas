@@ -1,6 +1,6 @@
 # vanshyadav1408/Omentir
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
 **自托管 LinkedIn 销售触达工作区：找线索、写话术、跑营销活动**
 

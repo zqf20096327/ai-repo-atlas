@@ -1,6 +1,6 @@
 # shenhao-stu/GAgent
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/shenhao-stu/GAgent) · [官网](https://gaagent.ai/) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/shenhao-stu/GAgent) · [官网](https://gaagent.ai/) · 个人维护 · 中文 README
 
 **手机上的自进化 Android 屏幕操作 Agent，BYOK 接模型**
 

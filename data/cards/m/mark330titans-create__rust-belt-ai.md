@@ -1,6 +1,6 @@
 # mark330titans-create/rust-belt-ai
 
-⭐ 5 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mark330titans-create/rust-belt-ai) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mark330titans-create/rust-belt-ai) · 个人维护
 
 **教你在 DDR3 老工作站+二手数据中心卡上搭建本地推理机的 field guide**
 

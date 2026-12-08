@@ -1,6 +1,6 @@
 # open-webui/docs
 
-⭐ 935 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/open-webui/docs) · [官网](https://docs.openwebui.com) · 组织维护
+⭐ 936 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/open-webui/docs) · [官网](https://docs.openwebui.com) · 组织维护
 
 **Open WebUI 的文档站点源码与构建流程**
 

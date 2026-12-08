@@ -1,6 +1,6 @@
 # llopresto87/Cypress
 
-⭐ 134 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/llopresto87/Cypress) · 个人维护
+⭐ 139 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/llopresto87/Cypress) · 个人维护
 
 **给 AI 编码工具安装一套多角色 Agent 工作流规范的种子文件**
 

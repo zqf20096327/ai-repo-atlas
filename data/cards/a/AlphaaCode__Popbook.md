@@ -1,6 +1,6 @@
 # AlphaaCode/Popbook
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/AlphaaCode/Popbook) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/AlphaaCode/Popbook) · 个人维护
 
 **把课程 PDF 转成浏览器中交互式 3D 立体教科书的工具**
 

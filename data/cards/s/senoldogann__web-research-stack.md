@@ -1,6 +1,6 @@
 # senoldogann/web-research-stack
 
-⭐ 12 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/senoldogann/web-research-stack) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/senoldogann/web-research-stack) · 个人维护
 
 **面向 AI agent 的网页搜索/抓取 MCP 服务器与 CLI/REST 工具**
 

@@ -1,6 +1,6 @@
 # hazelhu644-collab/tiktok-creator-sop-tool
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/hazelhu644-collab/tiktok-creator-sop-tool) · [官网](https://tiktok-creator-sop-tool.vercel.app) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hazelhu644-collab/tiktok-creator-sop-tool) · [官网](https://tiktok-creator-sop-tool.vercel.app) · 个人维护 · 中文 README
 
 **给 TikTok Shop 卖家做达人建联与跟进管理的 SOP 工作台**
 

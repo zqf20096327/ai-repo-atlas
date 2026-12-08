@@ -1,6 +1,6 @@
 # jimoto-no-llm/rustdsh
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
+⭐ 110 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
 **本地 LLM agent 推理进程的 Rust 微编排器与启动器**
 

@@ -1,6 +1,6 @@
 # NVIDIA/torch-harmonics
 
-⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
+⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
 
 **球面可微信号处理与球面机器学习的 PyTorch 库**
 

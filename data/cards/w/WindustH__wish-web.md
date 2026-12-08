@@ -1,6 +1,6 @@
 # WindustH/wish-web
 
-⭐ 11 · Vue · MIT · 推送 2026-12-02 · [GitHub](https://github.com/WindustH/wish-web) · 个人维护 · 中文 README
+⭐ 11 · Vue · MIT · 推送 2026-12-07 · [GitHub](https://github.com/WindustH/wish-web) · 个人维护 · 中文 README
 
 **AI agent harness Wish 的跨设备 Web 界面**
 

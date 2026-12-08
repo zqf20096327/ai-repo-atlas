@@ -1,6 +1,6 @@
 # virtengine/bosun
 
-⭐ 286 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/virtengine/bosun) · [官网](https://bosun.engineer) · 组织维护
+⭐ 286 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/virtengine/bosun) · [官网](https://bosun.engineer) · 组织维护
 
 **自主软件工程师的控制平面：调度多个 AI 执行器完成交付**
 

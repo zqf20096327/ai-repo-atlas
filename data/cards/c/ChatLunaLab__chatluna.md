@@ -1,6 +1,6 @@
 # ChatLunaLab/chatluna
 
-⭐ 449 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ChatLunaLab/chatluna) · [官网](https://chatluna.chat) · 组织维护 · 中文 README
+⭐ 450 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ChatLunaLab/chatluna) · [官网](https://chatluna.chat) · 组织维护 · 中文 README
 
 **Koishi 平台的多模型 LLM 聊天机器人插件**
 

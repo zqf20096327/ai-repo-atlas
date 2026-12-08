@@ -1,6 +1,6 @@
 # TecnicalBot/mobile-agent
 
-⭐ 101 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/TecnicalBot/mobile-agent) · [官网](https://mobileagent.technicalbot.in/) · 个人维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TecnicalBot/mobile-agent) · [官网](https://mobileagent.technicalbot.in/) · 个人维护
 
 **在手机上本地运行的开源 AI agent 应用**
 

@@ -1,6 +1,6 @@
 # aovestdipaperino/plank
 
-⭐ 38 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
 
 **给开发者的 Rust 终端编程 Agent，支持本地与远程模型**
 

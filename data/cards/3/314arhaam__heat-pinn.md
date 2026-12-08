@@ -1,6 +1,6 @@
 # 314arhaam/heat-pinn
 
-⭐ 186 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/314arhaam/heat-pinn) · 个人维护
+⭐ 187 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/314arhaam/heat-pinn) · 个人维护
 
 **求解 2D 稳态热传导方程的物理信息神经网络（PINN）**
 

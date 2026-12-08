@@ -1,6 +1,6 @@
 # Nikhil-creat/jarwis
 
-⭐ 4 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Nikhil-creat/jarwis) · [官网](https://jarwis-six.vercel.app) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nikhil-creat/jarwis) · [官网](https://jarwis-six.vercel.app) · 个人维护
 
 **为开发者提供 99 个 AI 助手的多智能体平台，含简历生成器**
 

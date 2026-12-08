@@ -1,6 +1,6 @@
 # s2b-dev/smart-second-brain
 
-⭐ 1,363 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/s2b-dev/smart-second-brain) · [官网](https://smartsecondbrain.dev) · 个人维护
+⭐ 1,363 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/s2b-dev/smart-second-brain) · [官网](https://smartsecondbrain.dev) · 个人维护
 
 **让 Obsidian 笔记库具备语义搜索、智能图谱与 AI 助手的插件**
 

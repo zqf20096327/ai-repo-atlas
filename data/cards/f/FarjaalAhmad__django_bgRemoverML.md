@@ -1,6 +1,6 @@
 # FarjaalAhmad/django_bgRemoverML
 
-⭐ 198 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/FarjaalAhmad/django_bgRemoverML) · 个人维护
+⭐ 197 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/FarjaalAhmad/django_bgRemoverML) · 个人维护
 
 **Django Web 服务：用 ML 移除图片背景**
 

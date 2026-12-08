@@ -1,6 +1,6 @@
 # enieuwy/showy-quota
 
-⭐ 27 · Rust · MIT · 推送 2026-10-29 · [GitHub](https://github.com/enieuwy/showy-quota) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/enieuwy/showy-quota) · 个人维护
 
 **在 SketchyBar/Zellij/tmux 常驻显示 AI 套餐配额的工具**
 

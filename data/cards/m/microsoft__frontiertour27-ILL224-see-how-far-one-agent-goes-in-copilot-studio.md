@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio
 
-⭐ 12 · PowerShell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio) · 组织维护
+⭐ 13 · PowerShell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio) · 组织维护
 
 **Copilot Studio 构建 Supplier Assurance Agent 的动手实验课程材料**
 

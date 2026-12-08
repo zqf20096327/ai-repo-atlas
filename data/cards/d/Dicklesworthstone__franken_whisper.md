@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 98 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 99 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
 **面向 Agent 的 Rust ASR 统一编排栈：内置纯 Rust Whisper 引擎与统一 JSON 接口**
 

@@ -1,6 +1,6 @@
 # lucidrains/dex-mimic-anything
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lucidrains/dex-mimic-anything) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lucidrains/dex-mimic-anything) · 个人维护
 
 **DexMimicAnyone 论文的非官方实现（WIP）：从人类示范学习手内操作技能**
 

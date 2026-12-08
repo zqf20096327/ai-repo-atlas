@@ -1,6 +1,6 @@
 # zjunlp/LLMAgentPapers
 
-⭐ 3,152 · 推送 2026-12-06 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护 · 中文 README
+⭐ 3,153 · 推送 2026-12-06 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护 · 中文 README
 
 **面向研究者的 LLM Agent 必读论文清单**
 

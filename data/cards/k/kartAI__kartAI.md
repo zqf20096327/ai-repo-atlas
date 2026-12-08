@@ -1,6 +1,6 @@
 # kartAI/kartAI
 
-⭐ 19 · Python · 推送 2025-12-12 · [GitHub](https://github.com/kartAI/kartAI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向挪威建筑地图数据改进的航拍图像分割模型研究项目**
 

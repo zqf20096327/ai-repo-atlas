@@ -1,6 +1,6 @@
 # sannabotdev/sannabotapp
 
-⭐ 59 · TypeScript · 推送 2026-03-27 · [GitHub](https://github.com/sannabotdev/sannabotapp) · 组织维护
+⭐ 58 · TypeScript · 推送 2026-03-27 · [GitHub](https://github.com/sannabotdev/sannabotapp) · 组织维护
 
 **Android 语音 AI 助手：通过 LLM agent 循环直接操控手机**
 

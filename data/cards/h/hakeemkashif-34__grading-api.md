@@ -1,6 +1,6 @@
 # hakeemkashif-34/grading-api
 
-⭐ 3 · Java · 推送 2026-10-23 · [GitHub](https://github.com/hakeemkashif-34/grading-api) · [官网](https://www.youtube.com/watch?v=dd3trAH_h2Q) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教师上传批改试卷照片，自动抽取学生姓名、成绩与课程信息**
 

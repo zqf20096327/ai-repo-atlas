@@ -1,6 +1,6 @@
 # protocorn/clippy-vision
 
-⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
 
 **本地屏幕活动记录助手：截图历史可被 MCP 客户端查询**
 

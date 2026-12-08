@@ -1,6 +1,6 @@
 # strands-labs/benchmark-harnesses
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/strands-labs/benchmark-harnesses) · [官网](https://strandsagents.com) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/strands-labs/benchmark-harnesses) · [官网](https://strandsagents.com) · 组织维护
 
 **基于 Strands 的 agentic 基准测试 agent 与 harness 集合**
 

@@ -1,6 +1,6 @@
 # Irven-Systems/AXIOM-AI
 
-⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
 
 **本地优先的 AI 模型与数据工作台：训练前检查模型、数据与硬件**
 

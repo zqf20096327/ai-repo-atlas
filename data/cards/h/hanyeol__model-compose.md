@@ -1,6 +1,6 @@
 # hanyeol/model-compose
 
-⭐ 125 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hanyeol/model-compose) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hanyeol/model-compose) · 个人维护 · 中文 README
 
 **用单个 YAML 声明式编排 AI 管线与应用的开源框架**
 

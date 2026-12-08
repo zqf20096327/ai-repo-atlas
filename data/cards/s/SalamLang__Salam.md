@@ -1,6 +1,6 @@
 # SalamLang/Salam
 
-⭐ 108 · TeX · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
+⭐ 110 · TeX · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
 **面向初学者的通用/系统编程语言，支持波斯语与英语写代码**
 

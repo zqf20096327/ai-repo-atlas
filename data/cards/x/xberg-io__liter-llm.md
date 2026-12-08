@@ -1,6 +1,6 @@
 # xberg-io/liter-llm
 
-⭐ 271 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xberg-io/liter-llm) · [官网](https://docs.liter-llm.xberg.io) · 组织维护
+⭐ 271 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xberg-io/liter-llm) · [官网](https://docs.liter-llm.xberg.io) · 组织维护
 
 **为多语言开发者提供统一调用 174 个 LLM 提供商的单一客户端**
 

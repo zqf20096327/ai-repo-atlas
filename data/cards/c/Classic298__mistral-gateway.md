@@ -1,6 +1,6 @@
 # Classic298/mistral-gateway
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Classic298/mistral-gateway) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Classic298/mistral-gateway) · 个人维护
 
 **本地代理：让 OpenAI 兼容客户端使用 Mistral Vibe 订阅内的模型**
 

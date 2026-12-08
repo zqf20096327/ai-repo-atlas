@@ -1,6 +1,6 @@
 # m4bwav/sfxwright
 
-⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
 **游戏/影视音效生产技能：AI agent 规划、合成、检测并记录来源**
 

@@ -1,6 +1,6 @@
 # neurogen-dev/NeuroAPI
 
-⭐ 1,316 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/neurogen-dev/NeuroAPI) · [官网](https://neuroapi.host) · 组织维护
+⭐ 1,315 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/neurogen-dev/NeuroAPI) · [官网](https://neuroapi.host) · 组织维护
 
 **将 Codex CLI 与 Claude Code 一键接入 NeuroAPI（俄 AI API）的安装器**
 

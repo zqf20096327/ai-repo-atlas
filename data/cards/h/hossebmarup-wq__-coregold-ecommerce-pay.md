@@ -1,6 +1,6 @@
 # hossebmarup-wq/-coregold-ecommerce-pay
 
-⭐ 127 · 推送 2026-10-30 · [GitHub](https://github.com/hossebmarup-wq/-coregold-ecommerce-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 132 · 推送 2026-10-30 · [GitHub](https://github.com/hossebmarup-wq/-coregold-ecommerce-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **跨境卖家海外虚拟卡服务的推广页，非软件项目**
 

@@ -1,6 +1,6 @@
 # greekr4/rever-browser
 
-⭐ 73 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
+⭐ 74 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
 
 **供开发者配合编码 agent 做网页 API 逆向的 Rust 桌面浏览器**
 

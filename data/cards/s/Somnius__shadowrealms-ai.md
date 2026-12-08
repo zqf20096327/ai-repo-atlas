@@ -1,6 +1,6 @@
 # Somnius/shadowrealms-ai
 
-⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
 **自托管的黑暗世界跑团 Web 应用：AI 主持人带掷骰、语音与记忆**
 

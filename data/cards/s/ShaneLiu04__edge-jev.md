@@ -1,6 +1,6 @@
 # ShaneLiu04/edge-jev
 
-⭐ 5 · Python · 推送 2026-11-08 · [GitHub](https://github.com/ShaneLiu04/edge-jev) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-07 · [GitHub](https://github.com/ShaneLiu04/edge-jev) · 个人维护 · 中文 README
 
 **端侧全本地快慢双系统级联路由推理运行时**
 

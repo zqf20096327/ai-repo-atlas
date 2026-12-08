@@ -1,6 +1,6 @@
 # quuuuj/hrm
 
-⭐ 489 · Java · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/quuuuj/hrm) · 个人维护 · 中文 README
+⭐ 488 · Java · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/quuuuj/hrm) · 个人维护 · 中文 README
 
 **面向企业的前后端分离人事管理系统，含审批流与 RAG 问答**
 

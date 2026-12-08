@@ -1,6 +1,6 @@
 # KHU-VLL/DeltaDirect
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/KHU-VLL/DeltaDirect) · [官网](https://jong980812.github.io/which-way-did-it-move/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/KHU-VLL/DeltaDirect) · [官网](https://jong980812.github.io/which-way-did-it-move/) · 组织维护
 
 **修正 Video-LLM 运动方向盲区的训练目标与数据集实现**
 

@@ -1,6 +1,6 @@
 # unixwin/WinuxCmd
 
-⭐ 277 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
+⭐ 278 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
 
 **给 Windows 用户提供 176 个原生 Linux 命令的单文件工具**
 

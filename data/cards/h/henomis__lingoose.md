@@ -1,6 +1,6 @@
 # henomis/lingoose
 
-⭐ 834 · Go · MIT · 推送 2026-03-15 · [GitHub](https://github.com/henomis/lingoose) · [官网](https://simonevellei.com/lingoose) · 个人维护
+⭐ 835 · Go · MIT · 推送 2026-03-15 · [GitHub](https://github.com/henomis/lingoose) · [官网](https://simonevellei.com/lingoose) · 个人维护
 
 **构建 AI/LLM 应用的 Go 框架（模块化抽象层）**
 

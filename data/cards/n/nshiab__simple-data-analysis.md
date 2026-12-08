@@ -1,6 +1,6 @@
 # nshiab/simple-data-analysis
 
-⭐ 360 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
+⭐ 361 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
 
 **基于 DuckDB 的 TypeScript 数据分析库，含 AI 与地理空间功能**
 

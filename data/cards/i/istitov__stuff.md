@@ -1,6 +1,6 @@
 # istitov/stuff
 
-⭐ 50 · Shell · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
+⭐ 50 · Shell · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
 
 **面向 Gentoo 用户的 ebuild 覆盖层：打包本地 AI、科学计算等软件**
 

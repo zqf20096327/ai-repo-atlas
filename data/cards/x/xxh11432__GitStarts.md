@@ -1,6 +1,6 @@
 # xxh11432/GitStarts
 
-⭐ 3 · Python · 推送 2026-12-03 · [GitHub](https://github.com/xxh11432/GitStarts) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用自然语言匹配与对比 GitHub 开源项目的选型平台**
 

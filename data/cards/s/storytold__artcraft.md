@@ -1,6 +1,6 @@
 # storytold/artcraft
 
-⭐ 43,180 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/storytold/artcraft) · [官网](https://getartcraft.com) · 组织维护
+⭐ 43,249 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/storytold/artcraft) · [官网](https://getartcraft.com) · 组织维护
 
 **面向艺术家/设计师/影视人的 AI 图像与视频创作 IDE**
 

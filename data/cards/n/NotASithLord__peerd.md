@@ -1,6 +1,6 @@
 # NotASithLord/peerd
 
-⭐ 437 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NotASithLord/peerd) · [官网](https://peerd.ai) · 个人维护
+⭐ 438 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NotASithLord/peerd) · [官网](https://peerd.ai) · 个人维护
 
 **面向浏览器用户的浏览器内 AI agent 运行时（扩展）**
 

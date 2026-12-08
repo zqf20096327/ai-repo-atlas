@@ -1,6 +1,6 @@
 # cvarley/Nev
 
-⭐ 3 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/cvarley/Nev) · [官网](https://www.nev-ai.com/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cvarley/Nev) · [官网](https://www.nev-ai.com/) · 个人维护
 
 **给 .NET/C# 开发者的本地语义决策引擎**
 

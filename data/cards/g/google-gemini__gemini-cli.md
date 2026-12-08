@@ -1,6 +1,6 @@
 # google-gemini/gemini-cli
 
-⭐ 109,698 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-gemini/gemini-cli) · [官网](https://geminicli.com) · 组织维护
+⭐ 109,748 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-gemini/gemini-cli) · [官网](https://geminicli.com) · 组织维护
 
 **面向企业与开发者的 Gemini 终端 AI 代理 CLI**
 

@@ -1,6 +1,6 @@
 # ningengit/il2cppStudio
 
-⭐ 26 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
 
 **面向逆向工程者的 Unity IL2CPP 反编译与分析工具套件**
 

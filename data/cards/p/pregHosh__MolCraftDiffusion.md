@@ -1,6 +1,6 @@
 # pregHosh/MolCraftDiffusion
 
-⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pregHosh/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pregHosh/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 个人维护
 
 **面向计算化学的 3D 分子生成统一框架：训练/生成/评测一体化**
 

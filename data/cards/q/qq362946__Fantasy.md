@@ -1,6 +1,6 @@
 # qq362946/Fantasy
 
-⭐ 1,505 · C# · 推送 2026-12-04 · [GitHub](https://github.com/qq362946/Fantasy) · [官网](https://github.com/qq362946/Fantasy) · 个人维护 · 中文 README
+⭐ 1,507 · C# · 推送 2026-12-04 · [GitHub](https://github.com/qq362946/Fantasy) · [官网](https://github.com/qq362946/Fantasy) · 个人维护 · 中文 README
 
 **面向游戏开发者的 C# 分布式游戏服务器框架，配套官方 AI Skills**
 

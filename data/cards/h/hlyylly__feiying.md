@@ -1,6 +1,6 @@
 # hlyylly/feiying
 
-⭐ 62 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hlyylly/feiying) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hlyylly/feiying) · 个人维护 · 中文 README
 
 **发片名即从 Telegram 自动搜片入库并流播的自托管工具**
 

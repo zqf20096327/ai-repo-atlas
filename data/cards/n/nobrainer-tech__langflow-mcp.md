@@ -1,6 +1,6 @@
 # nobrainer-tech/langflow-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nobrainer-tech/langflow-mcp) · [官网](https://nobrainer.tech/langflow-mcp/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nobrainer-tech/langflow-mcp) · [官网](https://nobrainer.tech/langflow-mcp/) · 个人维护
 
 **让 AI 助手通过 MCP 管理 Langflow 的服务器**
 

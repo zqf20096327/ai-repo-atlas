@@ -1,6 +1,6 @@
 # oceanix-pr/Memozia
 
-⭐ 4 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oceanix-pr/Memozia) · [官网](https://github.com/oceanix-pr/Memozia/wiki) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oceanix-pr/Memozia) · [官网](https://github.com/oceanix-pr/Memozia/wiki) · 个人维护
 
 **macOS 本地优先会议助手：录音转写、说话人分离与 AI 摘要**
 

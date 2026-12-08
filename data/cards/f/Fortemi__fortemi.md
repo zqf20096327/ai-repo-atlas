@@ -1,6 +1,6 @@
 # Fortemi/fortemi
 
-⭐ 31 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Fortemi/fortemi) · 组织维护
+⭐ 31 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Fortemi/fortemi) · 组织维护
 
 **面向 AI 应用的自托管智能知识库，供 RAG 与 agent 记忆使用**
 

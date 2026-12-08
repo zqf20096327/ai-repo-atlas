@@ -1,10 +1,10 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,647 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,651 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**面向职场人的 1419 个 AI Agent 技能 Markdown 库**
+**面向 AI 助手用户的 1470 个专业任务技能库（markdown）**
 
-开源的 Agent Skills 库：1419 个纯 Markdown SKILL.md 文件，每个教授 AI 助手完成一项职业任务（写 PRD、解读租约、复盘等），内含工作框架、输出模板、质量检查与反模式。通过 npx 安装器、Claude Code 插件市场、MCP 服务器或 REST API 分发给 Claude、ChatGPT、Gemini、Cursor、Codex 等工具；其中 21 个为 Claude Duet 类常驻 agent 设计，带审批门与注入演练沙盒。MIT 许可，无运行时、无账号依赖。
+PM Skills 是一个开源的 Agent Skills 库，每个技能为一个纯 markdown 的 SKILL.md 文件，教导 AI 助手完成一项专业任务（写 PRD、解读租约、复盘、付款前设置限额等），内容含框架、输出模板、质量检查与反模式。MIT 许可。提供 npx 安装器、Claude Code 插件目录条目、MCP 服务器、粘贴卡与离线包等多种分发方式，支持 Claude、ChatGPT、Gemini、Cursor、Codex 等工具，并为常驻 agent（如 Claude Duet）提供 21 个专用技能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 1419 个纯 Markdown 技能文件，MIT 许可
-- npx 安装器、Claude 插件目录、MCP 服务器与 REST API 四种分发方式
-- 21 个面向常驻 agent（Claude Duet）的技能，含审批门与 kill switch 设计
-- 73 个技能提供简体中文版，含 16 个中文职场技能包
+- 1470 个 SKILL.md 技能文件，每技能覆盖一项专业任务
+- 多种安装路径：npx CLI、Claude Code 插件、MCP 服务器、粘贴卡、离线包
+- 21 个面向无人值守 agent 的 Duet-ready 技能（审批门槛、引用简报等机制）
+- 中文技能卡支持豆包/元宝/千问/Kimi 等中文 agent
 
 ## 适用场景
 
-- 让 AI 把用户访谈笔记直接产出 PRD 与风险清单
-- 解读租约、账单、合同等文件中的金额条款
-- 配置常驻 agent 的晨报与审批策略
-- 用中文生成周报、述职与复盘文档
+- 把客户访谈笔记一键转成 PRD、风险登记表和干系人更新
+- 为常驻 agent 设置付款前审批与操作回执规则
+- 用粘贴卡在聊天类 agent 应用中调用专业任务技能
+- 中国大陆网络环境下通过 npmmirror 镜像安装
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L61: PM Skills is an open-source library of 1419 Agent Skills — plain-markdown SKILL.md files that teach an AI assistant
-> L131: A skill is one plain-markdown SKILL.md file: a description that tells your assistant when to load it, plus the wor
+> L18: **PM Skills is a free, open-source library of 1470 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
+> L3: # 🧠 PM Skills: 1470 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b58eddf4a16b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a80521697d35` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # iamzifei/wechat-article-formatter-skill
 
-⭐ 79 · CSS · 推送 2026-11-08 · [GitHub](https://github.com/iamzifei/wechat-article-formatter-skill) · 个人维护 · 中文 README
+⭐ 80 · CSS · 推送 2026-11-08 · [GitHub](https://github.com/iamzifei/wechat-article-formatter-skill) · 个人维护 · 中文 README
 
 **将 Markdown 排版为微信公众号 HTML 的 Claude Code 技能**
 

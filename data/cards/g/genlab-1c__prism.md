@@ -1,6 +1,6 @@
 # genlab-1c/prism
 
-⭐ 62 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
+⭐ 63 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
 **1С/BSL 代码生成的开源可执行基准与模型排行榜**
 
@@ -33,7 +33,7 @@ PRISM 是一个可执行的 LLM 基准，衡量模型为 1С:Предприят�
 
 ## 场景标签
 
- · 领域:LLM 评测/代码生成基准
+`代码生成` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 

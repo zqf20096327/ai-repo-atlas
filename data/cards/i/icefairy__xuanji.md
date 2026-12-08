@@ -1,6 +1,6 @@
 # icefairy/xuanji
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/icefairy/xuanji) · [官网](https://icefairy.github.io/xuanji/) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/icefairy/xuanji) · [官网](https://icefairy.github.io/xuanji/) · 个人维护 · 中文 README
 
 **Go 单二进制 AI 网关：OpenAI/Anthropic 双协议上游汇聚与成本分流**
 

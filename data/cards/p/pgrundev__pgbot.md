@@ -1,46 +1,45 @@
 # pgrundev/pgbot
 
-⭐ 1,528 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pgrundev/pgbot) · [官网](https://pgbot.dev) · 个人维护
+⭐ 1,532 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pgrundev/pgbot) · [官网](https://pgbot.dev) · 个人维护
 
-**面向 AI agent 的 PostgreSQL 只读诊断工具**
+**给开发者和 DBA 的 PostgreSQL 只读健康诊断工具，可为 AI agent 输出结构化结果**
 
-单个静态二进制以只读角色连接 PostgreSQL，读取数据库自带统计视图，输出以 findings 为先的健康报告（缓存命中、锁等待、无用索引、autovacuum、慢查询等），并对比基线指出变化。核心检查全部在 Go 中由 SQL 计算得出，确定性且无需 API key；可选的 ask/explain AI 层仅对同一批 findings 做自然语言解读。提供 MCP 服务器与版本化 --json 契约供 agent 消费。支持 PostgreSQL 14–18，Linux/macOS/Windows 的 amd64 与 arm64。
+单一静态二进制，以 pg_monitor 只读角色连接 PostgreSQL 14–18，读取数据库自带统计视图，输出按严重度分级的健康报告、未用索引分析、查询洞察，并通过本地基线对比上次运行的差异。所有发现在 Go 中由 SQL 确定性计算；可选 AI 层（ask/explain 命令）仅用自然语言解释这些发现，需一个模型 key。面向 agent 提供 --json 版本化契约（1.6.0）、MCP 服务器与 Claude Code 插件。定位为一次性诊断工具，不做仪表盘与长期监控。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 只读保障基于 pg_monitor 登录角色，路径中无写权限
-- 每次运行写入本地基线，从第三次运行起报告变化
-- findings 由 SQL 在 Go 中确定性计算，AI 层只解读不生成
-- pgbot mcp 通过 Model Context Protocol 向 AI agent 输出 findings
+- 单一静态二进制、只读角色、无需部署 agent 或外部服务
+- 本地基线记忆，报告自第三次运行起指出变化及影响
+- 确定性发现 + 可选 AI 解释层（AI 不生成发现）
+- 版本化 --json 契约、MCP 服务器与 Claude Code 插件
 
 ## 适用场景
 
-- 上线前对不熟悉的数据库做只读健康诊断
-- 在 CI 中以退出码和 SARIF/JUnit 输出做门禁
-- 让 AI agent 通过 MCP 获取结构化的 Postgres findings
-- 比较两个基线快照定位查询回退原因
+- 十秒内获得数据库健康诊断而不部署监控平台
+- 接手不熟悉的数据库时做只读体检
+- 让 AI agent 通过 --json/MCP 获取结构化 Postgres 发现
 
 ## 场景标签
 
- · 领域:数据库/可观测性工具
+ · 领域:数据库运维/可观测性
 
 ## 证据(README 行号)
 
-> L100: |**Built for agents**|`--json` is a versioned, PII-free contract; `pgbot mcp` exposes the same findings over the M
-> L211: |`mcp`|serve the findings to an AI agent over MCP|
-> L104: pgbot is a **point-in-time diagnostic you run**, not a monitoring platform you
+> L58: - **Deterministic** — every finding is computed in Go from SQL; AI only explains.
+> L60: - **Built for agents** — versioned `--json`, an MCP server, a skill and a Claude Code plugin.
+> L122: Everything else — `inspect`, `queries`, `indexes`, MCP, CI — is fully
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `616f1257e552` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `61ce366adf85` · [字段定义](../../DATASET.md)*

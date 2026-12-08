@@ -1,6 +1,6 @@
 # google-deepmind/strategicwm
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/strategicwm) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/strategicwm) · 组织维护
 
 **用 LLM 从自然语言构建博弈树并做博弈论分析的 Python 库**
 

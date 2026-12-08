@@ -1,6 +1,6 @@
 # HugoXK/lares
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/HugoXK/lares) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/HugoXK/lares) · 个人维护 · 中文 README
 
 **面向个人用户的 AI 陪伴引擎：因果记忆、持久人格与主动关怀**
 

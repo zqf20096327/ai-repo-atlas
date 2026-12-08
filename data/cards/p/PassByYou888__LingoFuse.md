@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse
 
-⭐ 20 · C++ · MIT · 推送 2026-11-21 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net) · 个人维护 · 中文 README
+⭐ 20 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net) · 个人维护 · 中文 README
 
 **零 IDL 跨语言 RPC 框架：任意语言函数跨进程跨机直接互调**
 

@@ -1,6 +1,6 @@
 # emil14/llms-for-the-rest-of-us
 
-⭐ 5 · Astro · 推送 2026-12-04 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
+⭐ 5 · Astro · 推送 2026-12-07 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
 
 **面向无 ML 背景开发者的 LLM 原理交互式教程**
 

@@ -1,6 +1,6 @@
 # PhilipAD/health-export-mcp
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PhilipAD/health-export-mcp) · [官网](https://www.healthexport.dev) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PhilipAD/health-export-mcp) · [官网](https://www.healthexport.dev) · 个人维护
 
 **把 Apple Health 数据暴露给 AI agent 查询的本地 MCP 服务器**
 

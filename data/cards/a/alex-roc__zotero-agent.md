@@ -1,6 +1,6 @@
 # alex-roc/zotero-agent
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/alex-roc/zotero-agent) · [官网](https://alex-roc.github.io/zotero-agent) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/alex-roc/zotero-agent) · [官网](https://alex-roc.github.io/zotero-agent) · 个人维护
 
 **让终端或 AI agent 本地读写 Zotero 文献库的 CLI+MCP 工具**
 

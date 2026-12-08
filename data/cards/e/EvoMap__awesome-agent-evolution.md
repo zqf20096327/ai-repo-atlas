@@ -1,6 +1,6 @@
 # EvoMap/awesome-agent-evolution
 
-⭐ 250 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护 · 中文 README
+⭐ 250 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护 · 中文 README
 
 **AI Agent 进化、记忆系统与多智能体协议的开源项目清单**
 

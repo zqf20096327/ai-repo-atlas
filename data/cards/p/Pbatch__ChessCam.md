@@ -1,6 +1,6 @@
 # Pbatch/ChessCam
 
-⭐ 275 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
+⭐ 275 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
 
 **用手机摄像头替代国际象棋电子棋盘、直播记谱的应用**
 

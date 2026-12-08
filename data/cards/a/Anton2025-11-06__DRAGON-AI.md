@@ -1,6 +1,6 @@
 # Anton2025-11-06/DRAGON-AI
 
-⭐ 213 · Vue · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Anton2025-11-06/DRAGON-AI) · 个人维护 · 中文 README
+⭐ 213 · Vue · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Anton2025-11-06/DRAGON-AI) · 个人维护 · 中文 README
 
 **企业级 AI Agent 平台：集成模型网关、RAG 与工作流编排**
 

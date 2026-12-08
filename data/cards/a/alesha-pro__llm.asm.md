@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 6,358 · Assembly · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 6,594 · Assembly · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **裸机 UEFI Ring-0 AI 操作系统，单卡运行 MoE 模型**
 

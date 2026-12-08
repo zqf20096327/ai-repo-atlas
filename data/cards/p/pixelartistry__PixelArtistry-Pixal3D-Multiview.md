@@ -1,6 +1,6 @@
 # pixelartistry/PixelArtistry-Pixal3D-Multiview
 
-⭐ 45 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
+⭐ 47 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
 
 **本地 ComfyUI 工作流：一句话生成四视图转三 part3D 网格**
 

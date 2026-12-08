@@ -1,6 +1,6 @@
 # prompt-armor/prompt-armor
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/prompt-armor/prompt-armor) · [官网](https://pypi.org/project/prompt-armor/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/prompt-armor/prompt-armor) · [官网](https://pypi.org/project/prompt-armor/) · 组织维护
 
 **离线 LLM 提示注入检测器：5 层并行分析，毫秒级判定**
 

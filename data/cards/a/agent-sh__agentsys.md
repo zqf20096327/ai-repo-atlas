@@ -1,6 +1,6 @@
 # agent-sh/agentsys
 
-⭐ 1,032 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/agent-sh/agentsys) · [官网](https://agent-sh.github.io/agentsys/) · 组织维护
+⭐ 1,033 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/agent-sh/agentsys) · [官网](https://agent-sh.github.io/agentsys/) · 组织维护
 
 **AI agent 编排运行时：接管代码之外的开发流程**
 

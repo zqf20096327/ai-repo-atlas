@@ -1,6 +1,6 @@
 # LINJIANG12/video2book-courses
 
-⭐ 470 · 推送 2026-11-16 · [GitHub](https://github.com/LINJIANG12/video2book-courses) · 个人维护 · 中文 README
+⭐ 479 · 推送 2026-11-16 · [GitHub](https://github.com/LINJIANG12/video2book-courses) · 个人维护 · 中文 README
 
 **97 门网课的 AI 重构教材/笔记/逐字稿库，供学习复习**
 

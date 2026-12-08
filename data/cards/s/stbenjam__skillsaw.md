@@ -1,6 +1,6 @@
 # stbenjam/skillsaw
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
 
 **AI 编码代理配置文件的 linter：检查 skills/hooks/MCP 配置**
 

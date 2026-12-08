@@ -1,6 +1,6 @@
 # touchine-ojo/OJO-Design-Skills
 
-⭐ 216 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/touchine-ojo/OJO-Design-Skills) · [官网](https://ojo.art) · 组织维护 · 中文 README
+⭐ 218 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/touchine-ojo/OJO-Design-Skills) · [官网](https://ojo.art) · 组织维护 · 中文 README
 
 **为 AI 编码 agent 安装的可复用 UI/UX 设计技能包**
 

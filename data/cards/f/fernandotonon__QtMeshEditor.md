@@ -1,6 +1,6 @@
 # fernandotonon/QtMeshEditor
 
-⭐ 74 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fernandotonon/QtMeshEditor) · [官网](http://editor.qtmesh.dev/) · 个人维护
+⭐ 74 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fernandotonon/QtMeshEditor) · [官网](http://editor.qtmesh.dev/) · 个人维护
 
 **为独立游戏开发者提供的 3D 资产处理工具：扫描、转换、修动画、材质编辑**
 

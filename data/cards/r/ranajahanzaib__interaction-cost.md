@@ -1,6 +1,6 @@
 # ranajahanzaib/interaction-cost
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ranajahanzaib/interaction-cost) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ranajahanzaib/interaction-cost) · 个人维护
 
 **从初始请求预测人-AI 对话轮次与追问概率的本地研究平台**
 

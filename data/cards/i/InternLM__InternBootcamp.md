@@ -1,6 +1,6 @@
 # InternLM/InternBootcamp
 
-⭐ 353 · Python · 推送 2026-09-12 · [GitHub](https://github.com/InternLM/InternBootcamp) · 组织维护 · 中文 README
+⭐ 353 · Python · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/InternBootcamp) · 组织维护 · 中文 README
 
 **面向 LLM 智能体训练与评测的可扩展合成任务环境框架**
 

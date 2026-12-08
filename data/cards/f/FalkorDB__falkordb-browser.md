@@ -1,6 +1,6 @@
 # FalkorDB/falkordb-browser
 
-⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的浏览器端查询可视化管理界面**
 

@@ -1,6 +1,6 @@
 # orneryd/NornicDB
 
-⭐ 936 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/orneryd/NornicDB) · 个人维护
+⭐ 937 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/orneryd/NornicDB) · 个人维护
 
 **兼容 Neo4j 的图+向量+时序数据库，面向 AI 应用**
 

@@ -1,6 +1,6 @@
 # fitchmultz/pi-posthorse
 
-⭐ 298 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
+⭐ 298 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
 **Pi 编码代理的上下文滚动扩展：无摘要换新窗口**
 

@@ -1,6 +1,6 @@
 # Significant-Gravitas/AutoGPT
 
-⭐ 188,312 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Significant-Gravitas/AutoGPT) · [官网](https://agpt.co) · 组织维护
+⭐ 188,348 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Significant-Gravitas/AutoGPT) · [官网](https://agpt.co) · 组织维护
 
 **给企业和个人的一组可指挥的 AI 专家团队平台**
 

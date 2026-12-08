@@ -1,6 +1,6 @@
 # openai/fence
 
-⭐ 188 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openai/fence) · 组织维护
+⭐ 188 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/openai/fence) · 组织维护
 
 **给 GitHub Actions CI 作业加出站过滤与运行器锁定的 Action**
 

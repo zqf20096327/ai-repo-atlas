@@ -1,6 +1,6 @@
 # CharlieGalvin/lexsi-labs-reflexive-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
 
 **Agent 幻觉自愈训练环：检测失败并重训模型**
 

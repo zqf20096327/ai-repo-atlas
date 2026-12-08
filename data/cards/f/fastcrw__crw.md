@@ -1,6 +1,6 @@
 # fastcrw/crw
 
-⭐ 1,359 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 个人维护
+⭐ 1,365 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 个人维护
 
 **面向开发者与 AI agent 的 Rust 网页抓取/爬取/搜索 API**
 

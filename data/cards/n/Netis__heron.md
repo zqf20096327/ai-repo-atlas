@@ -1,6 +1,6 @@
 # Netis/heron
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Netis/heron) · [官网](https://heron-ai.pages.dev) · 组织维护 · 中文 README
+⭐ 114 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Netis/heron) · [官网](https://heron-ai.pages.dev) · 组织维护 · 中文 README
 
 **从网络流量被动重建 LLM/Agent 调用与指标的可观测性工具**
 

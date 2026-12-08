@@ -1,6 +1,6 @@
 # vidispine/hull
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vidispine/hull) · [官网](https://hull.readthedocs.io/en/latest/) · 组织维护
+⭐ 293 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vidispine/hull) · [官网](https://hull.readthedocs.io/en/latest/) · 组织维护
 
 **Helm 库图表：在 values.yaml 中直接定义 Kubernetes 对象**
 

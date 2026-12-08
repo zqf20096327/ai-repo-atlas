@@ -1,6 +1,6 @@
 # cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU
 
-⭐ 50 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
 
 **为 AutoDL 租卡用户提供的本地 GPU 库存监测与自动开机工具**
 

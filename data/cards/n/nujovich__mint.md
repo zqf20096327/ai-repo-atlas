@@ -1,6 +1,6 @@
 # nujovich/mint
 
-⭐ 27 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/nujovich/mint) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nujovich/mint) · 个人维护
 
 **审计遗留 CSS 并生成可导出设计系统的 CLI/网页工具**
 

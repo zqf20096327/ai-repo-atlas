@@ -1,6 +1,6 @@
 # microsoft/SWE-bench-Live
 
-⭐ 266 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/SWE-bench-Live) · [官网](https://swe-bench-live.github.io/) · 组织维护
+⭐ 270 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/SWE-bench-Live) · [官网](https://swe-bench-live.github.io/) · 组织维护
 
 **为 agent 开发者提供持续更新的多语言 SWE 基准与评测工具**
 

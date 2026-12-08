@@ -1,6 +1,6 @@
 # fishfinger44/MatteDesk
 
-⭐ 53 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
+⭐ 53 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
 **面向 VFX 流程的浏览器内抠像/roto 工具，为 AI agent 提供 REST API**
 

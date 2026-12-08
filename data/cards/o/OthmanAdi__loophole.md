@@ -1,6 +1,6 @@
 # OthmanAdi/loophole
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OthmanAdi/loophole) · [官网](https://othmanadi.github.io/loophole/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OthmanAdi/loophole) · [官网](https://othmanadi.github.io/loophole/) · 个人维护
 
 **让 LLM/MCP 客户端控制 Ableton Live 的 MCP 服务器扩展套件**
 

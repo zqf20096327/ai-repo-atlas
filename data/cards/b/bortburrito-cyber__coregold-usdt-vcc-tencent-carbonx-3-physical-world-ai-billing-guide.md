@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide
 
-⭐ 14 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 25 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向研发团队讲解用 CoreGold 虚拟卡管理跨境软件与算力支出的指南**
 

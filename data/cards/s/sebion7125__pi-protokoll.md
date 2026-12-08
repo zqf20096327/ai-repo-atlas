@@ -1,6 +1,6 @@
 # sebion7125/pi-protokoll
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sebion7125/pi-protokoll) · [官网](https://pi.dev/packages/pi-protokoll) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sebion7125/pi-protokoll) · [官网](https://pi.dev/packages/pi-protokoll) · 个人维护 · 中文 README
 
 **Pi 编码 agent 扩展：用本地 LLM 做长会话上下文压缩**
 

@@ -1,6 +1,6 @@
 # rasbt/LLMs-from-scratch
 
-⭐ 109,635 · Jupyter Notebook · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/rasbt/LLMs-from-scratch) · [官网](https://amzn.to/4fqvn0D) · 个人维护
+⭐ 109,692 · Jupyter Notebook · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/rasbt/LLMs-from-scratch) · [官网](https://amzn.to/4fqvn0D) · 个人维护
 
 **从零用 PyTorch 实现 GPT 类 LLM 的配套代码库（学习者用）**
 

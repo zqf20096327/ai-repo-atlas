@@ -1,6 +1,6 @@
 # Faixiang/Moodle-MCP
 
-⭐ 210 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护 · 中文 README
+⭐ 210 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护 · 中文 README
 
 **连接 Moodle API 的零依赖只读 MCP 服务器，供 AI 客户端调用**
 

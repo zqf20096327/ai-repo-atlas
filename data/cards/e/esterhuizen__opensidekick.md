@@ -1,6 +1,6 @@
 # esterhuizen/opensidekick
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
 
 **供用户自带任意 LLM 的 Chrome 开源浏览器操作 Agent 侧边栏扩展**
 

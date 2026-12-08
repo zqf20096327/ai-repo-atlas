@@ -1,6 +1,6 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,299 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 1,303 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
 **面向多硬件的 LLM 量化压缩与推理工具包**
 

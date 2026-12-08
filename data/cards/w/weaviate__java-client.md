@@ -1,6 +1,6 @@
 # weaviate/java-client
 
-⭐ 34 · Java · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/java-client) · 组织维护
+⭐ 34 · Java · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/java-client) · 组织维护
 
 **Java 开发者连接 Weaviate 向量数据库的官方客户端**
 

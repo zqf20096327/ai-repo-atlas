@@ -1,6 +1,6 @@
 # eracle/OpenOutreach
 
-⭐ 3,966 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/eracle/OpenOutreach) · [官网](https://openoutreach.app) · 个人维护
+⭐ 3,980 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/eracle/OpenOutreach) · [官网](https://openoutreach.app) · 个人维护
 
 **自助托管的 B2B 获客 AI agent：描述产品即自动寻找、解释并邮件触达潜在客户**
 

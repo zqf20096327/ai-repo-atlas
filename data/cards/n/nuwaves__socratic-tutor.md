@@ -1,6 +1,6 @@
 # nuwaves/socratic-tutor
 
-⭐ 8 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/nuwaves/socratic-tutor) · [官网](https://nuwaves.xyz) · 个人维护
+⭐ 10 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/nuwaves/socratic-tutor) · [官网](https://nuwaves.xyz) · 个人维护
 
 **把 LLM 变成苏格拉底式私人导师的 agent 技能**
 

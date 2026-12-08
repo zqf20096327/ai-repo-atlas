@@ -1,10 +1,10 @@
 # unslothai/unsloth
 
-⭐ 81,630 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
+⭐ 82,180 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
 
-**运行与训练本地 LLM 及扩散模型的桌面应用**
+**本地运行与训练 LLM/扩散模型的桌面应用**
 
-Unsloth 提供三种形态：Desktop 桌面应用、Studio Web UI 与 Core 代码库，用于在本地运行和微调 LLM、扩散、决策、嵌入、音频等模型，支持 LoRA/QLoRA/GRPO/DPO 等训练方式与 GGUF 等导出格式。通过 OpenAI 兼容 API 提供服务，可经 `unsloth start` 将 Claude Code、Codex 等 agent 接入本地模型，并带 RAG、网页搜索、沙箱与远程 HTTPS 部署能力。Windows/macOS/Linux 提供安装包，另有 Docker 镜像与 pip 安装路径。
+Unsloth 提供桌面应用（Desktop）、Web UI（Studio）与代码库（Core）三种形态，用于本地运行和微调 LLM、扩散、决策、嵌入、音频等模型，支持 GGUF/MLX/NVFP4/FP8 等格式导出。运行侧包含 Agent 工具调用、浏览器与计算机操作、搜索与 RAG、局域网/远程 HTTPS 访问及 OpenAI 兼容 API；训练侧提供 LoRA、QLoRA、GRPO、DPO 等方法，并给出 Notebook 示例。安装覆盖 Windows/macOS/Linux，提供 Docker 镜像与源码构建路径。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ Unsloth 提供三种形态：Desktop 桌面应用、Studio Web UI 与 Core 代�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,27 +27,27 @@ Unsloth 提供三种形态：Desktop 桌面应用、Studio Web UI 与 Core 代�
 
 ## 能力要点
 
-- 本地运行与微调 LLM、扩散、TTS、嵌入等模型，支持 LoRA/QLoRA/GRPO/DPO/FP8
-- OpenAI 兼容 API 服务，`unsloth start` 一条命令接入 Claude Code/Codex 等 agent
-- 支持 GGUF/MLX 格式与 Vulkan/CPU 后端，覆盖 NVIDIA/AMD/Intel GPU
-- 提供 Docker 镜像、Cloudflare HTTPS 远程访问与反向代理部署配置
+- 桌面/Web UI/代码库三种使用形态
+- 通过 unsloth start 一条命令将 Claude Code、Codex 等 agent 接入本地模型
+- 支持 LoRA/QLoRA/GRPO/DPO/FP8 等训练方式与 GGUF 等格式导出
+- 支持 NVIDIA/AMD/Intel GPU、CPU 及 Vulkan 后端
 
 ## 适用场景
 
-- 在本地桌面运行和对话开源 LLM
-- 用自己的数据微调模型并导出 GGUF 部署
-- 把本地模型接入 Claude Code 等 agent 工具链
-- 通过 Web UI 或局域网/远程 HTTPS 提供模型服务
+- 在本地桌面运行 GGUF/MLX 模型并通过 API 供其他工具调用
+- 将 Claude Code/Codex 等 agent 连接到本地模型使用
+- 用 Notebook 微调 LLM/TTS/嵌入模型并导出部署
+- 从 PDF/CSV/DOCX 构建训练数据集
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`微调` `强化学习` `图像生成` `RAG` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4: Unsloth is the first desktop app to run and train models.
-> L84: * **Fine-tuning:** Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no 
-> L109: Unsloth can be used in three ways: **Unsloth Desktop**, the desktop app; **Unsloth Studio**, the web UI; or **Unsl
+> L74: * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-
+> L113: ## 📥 Install
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `954a83ca43a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ac8254384438` · [字段定义](../../DATASET.md)*

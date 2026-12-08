@@ -1,6 +1,6 @@
 # barredterra/pretty_release_notes
 
-⭐ 39 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/barredterra/pretty_release_notes) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/barredterra/pretty_release_notes) · 个人维护
 
 **把 GitHub 自动生成的发布说明改写为可读句子的 CLI/库/API 工具**
 

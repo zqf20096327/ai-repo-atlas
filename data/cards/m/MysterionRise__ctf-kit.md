@@ -1,6 +1,6 @@
 # MysterionRise/ctf-kit
 
-⭐ 13 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MysterionRise/ctf-kit) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MysterionRise/ctf-kit) · 个人维护
 
 **给 CTF 选手的 AI 辅助解题工具包：插件+CLI**
 

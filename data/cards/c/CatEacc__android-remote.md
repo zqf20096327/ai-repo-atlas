@@ -1,6 +1,6 @@
 # CatEacc/android-remote
 
-⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CatEacc/android-remote) · [官网](https://cateacc.github.io) · 个人维护 · 中文 README
+⭐ 17 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CatEacc/android-remote) · [官网](https://cateacc.github.io) · 个人维护 · 中文 README
 
 **给个人用户的开源全平台 60 FPS 远控与安卓 AI 操控 MCP 平台**
 

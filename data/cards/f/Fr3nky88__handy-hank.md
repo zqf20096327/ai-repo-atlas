@@ -1,6 +1,6 @@
 # Fr3nky88/handy-hank
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
 
 **让前端编码代理规划、本地 LLM 在沙箱中执行任务的工具**
 

@@ -1,6 +1,6 @@
 # google-deepmind/formal-quantum-computation
 
-⭐ 155 · Lean · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/google-deepmind/formal-quantum-computation) · 组织维护
+⭐ 157 · Lean · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/google-deepmind/formal-quantum-computation) · 组织维护
 
 **量子程序形式化规范与验证的 Lean 4 库**
 

@@ -1,6 +1,6 @@
 # THUboran/china-law-mcp
 
-⭐ 11 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/THUboran/china-law-mcp) · [官网](https://pypi.org/project/china-law-mcp/) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/THUboran/china-law-mcp) · [官网](https://pypi.org/project/china-law-mcp/) · 组织维护 · 中文 README
 
 **给 AI 提供中国法条检索与引用核验的 MCP 服务器**
 

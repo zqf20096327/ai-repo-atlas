@@ -1,6 +1,6 @@
 # agentistics/agentistics
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/agentistics/agentistics) · [官网](https://agentistics.com.br) · 个人维护
+⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agentistics/agentistics) · [官网](https://agentistics.com.br) · 个人维护
 
 **本机分析 AI 编码助手使用数据的仪表盘**
 

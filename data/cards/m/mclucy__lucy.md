@@ -1,6 +1,6 @@
 # mclucy/lucy
 
-⭐ 59 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 个人维护 · 中文 README
+⭐ 59 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 个人维护 · 中文 README
 
 **Minecraft 服务器的声明式包管理器：CLI 安装管理模组与核心**
 

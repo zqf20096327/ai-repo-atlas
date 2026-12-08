@@ -1,6 +1,6 @@
 # 04mg/caw
 
-⭐ 112 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/04mg/caw) · [官网](https://caw.rocks) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/04mg/caw) · [官网](https://caw.rocks) · 个人维护
 
 **在浏览器中并排运行与管理多个 AI 编程 Agent 的 Web 界面**
 

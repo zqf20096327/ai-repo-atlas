@@ -1,6 +1,6 @@
 # LogneBudo/llmxray
 
-⭐ 30 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护 · 中文 README
+⭐ 29 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护 · 中文 README
 
 **本地 Ollama 观测代理：让工具经它转发调用并可视化每轮细节**
 

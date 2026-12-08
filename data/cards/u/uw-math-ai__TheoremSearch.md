@@ -1,6 +1,6 @@
 # uw-math-ai/TheoremSearch
 
-⭐ 26 · Jupyter Notebook · 推送 2026-10-03 · [GitHub](https://github.com/uw-math-ai/TheoremSearch) · [官网](https://theoremsearch.com) · 组织维护
+⭐ 27 · Jupyter Notebook · 推送 2026-10-03 · [GitHub](https://github.com/uw-math-ai/TheoremSearch) · [官网](https://theoremsearch.com) · 组织维护
 
 **覆盖 900 万数学定理的语义检索 API，供数学家与证明 agent 使用**
 

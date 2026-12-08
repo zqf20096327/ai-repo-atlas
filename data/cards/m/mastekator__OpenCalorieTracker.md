@@ -1,6 +1,6 @@
 # mastekator/OpenCalorieTracker
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mastekator/OpenCalorieTracker) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mastekator/OpenCalorieTracker) · 个人维护
 
 **自托管 PWA 卡路里追踪：拍照识别菜品并记录饮食日记**
 

@@ -1,6 +1,6 @@
 # flyxl/datazen
 
-⭐ 120 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/flyxl/datazen) · [官网](https://flyxl.github.io/datazen/) · 个人维护 · 中文 README
+⭐ 120 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/flyxl/datazen) · [官网](https://flyxl.github.io/datazen/) · 个人维护 · 中文 README
 
 **面向开发者的开源桌面数据库客户端，支持 AI 诊断与 MCP**
 

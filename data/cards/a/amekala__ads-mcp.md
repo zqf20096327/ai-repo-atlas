@@ -1,6 +1,6 @@
 # amekala/ads-mcp
 
-⭐ 110 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/amekala/ads-mcp) · [官网](https://www.adspirer.com) · 组织维护
+⭐ 111 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/amekala/ads-mcp) · [官网](https://www.adspirer.com) · 组织维护
 
 **跨平台广告管理的远程 MCP 服务器，供 AI 助手调用 400+ 广告工具**
 

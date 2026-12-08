@@ -1,6 +1,6 @@
 # RamtinMoslemi/KAN-Papers
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/RamtinMoslemi/KAN-Papers) · [官网](https://ramtinmoslemi.github.io/KAN-Papers/) · 个人维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/RamtinMoslemi/KAN-Papers) · [官网](https://ramtinmoslemi.github.io/KAN-Papers/) · 个人维护
 
 **KAN 论文聚合清单：按月整理 Kolmogorov-Arnold 网络文献**
 

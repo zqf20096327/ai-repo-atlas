@@ -1,6 +1,6 @@
 # seaavey/SRouter
 
-⭐ 29 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/seaavey/SRouter) · [官网](https://srouter.web.id) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/seaavey/SRouter) · [官网](https://srouter.web.id) · 个人维护
 
 **Rust 自托管 LLM 网关：一个端点聚合多供应商 OAuth 账号**
 

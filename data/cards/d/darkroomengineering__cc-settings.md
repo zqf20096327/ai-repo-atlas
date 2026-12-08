@@ -1,6 +1,6 @@
 # darkroomengineering/cc-settings
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
 
 **给 Claude Code/Codex 安装 Darkroom 团队工作流与安全配置**
 

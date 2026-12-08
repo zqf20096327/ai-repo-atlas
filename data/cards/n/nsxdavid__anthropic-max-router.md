@@ -1,6 +1,6 @@
 # nsxdavid/anthropic-max-router
 
-⭐ 66 · TypeScript · MIT · 推送 2025-12-21 · [GitHub](https://github.com/nsxdavid/anthropic-max-router) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2025-12-21 · [GitHub](https://github.com/nsxdavid/anthropic-max-router) · 个人维护
 
 **把 Claude MAX 订阅转为双格式 API 代理供任意 AI 工具调用**
 

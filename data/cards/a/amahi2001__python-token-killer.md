@@ -1,6 +1,6 @@
 # amahi2001/python-token-killer
 
-⭐ 15 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/amahi2001/python-token-killer) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/amahi2001/python-token-killer) · 个人维护
 
 **零依赖 Python 库：压缩任意 Python 对象以减少 LLM token**
 

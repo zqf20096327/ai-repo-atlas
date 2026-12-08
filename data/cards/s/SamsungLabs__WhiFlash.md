@@ -1,6 +1,6 @@
 # SamsungLabs/WhiFlash
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/SamsungLabs/WhiFlash) · [官网](https://samsunglabs.github.io/WhiFlash/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/SamsungLabs/WhiFlash) · [官网](https://samsunglabs.github.io/WhiFlash/) · 组织维护
 
 **面向 LLM 研究者的投机解码加速方法实现：token 级路由两种 drafter**
 

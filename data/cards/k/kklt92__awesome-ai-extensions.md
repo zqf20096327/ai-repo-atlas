@@ -1,6 +1,6 @@
 # kklt92/awesome-ai-extensions
 
-⭐ 537 · CC0-1.0 · 推送 2026-04-08 · [GitHub](https://github.com/kklt92/awesome-ai-extensions) · 个人维护
+⭐ 538 · CC0-1.0 · 推送 2026-04-08 · [GitHub](https://github.com/kklt92/awesome-ai-extensions) · 个人维护
 
 **AI 浏览器扩展/插件策展清单，按用途分类收录**
 

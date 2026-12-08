@@ -1,6 +1,6 @@
 # ooboqoo/shiping
 
-⭐ 1,286 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ooboqoo/shiping) · 个人维护 · 中文 README
+⭐ 1,290 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ooboqoo/shiping) · 个人维护 · 中文 README
 
 **截屏 + AI 桌面工具，看懂屏幕上的题目、代码与图表**
 

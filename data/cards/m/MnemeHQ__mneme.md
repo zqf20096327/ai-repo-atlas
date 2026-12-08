@@ -1,6 +1,6 @@
 # MnemeHQ/mneme
 
-⭐ 36 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MnemeHQ/mneme) · [官网](https://mnemehq.com) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MnemeHQ/mneme) · [官网](https://mnemehq.com) · 组织维护
 
 **面向 agentic 软件开发的决策与控制层：防止架构漂移**
 

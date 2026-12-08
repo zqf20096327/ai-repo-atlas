@@ -1,6 +1,6 @@
 # ageerle/ruoyi-ai
 
-⭐ 5,853 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-ai) · [官网](https://doc.ruoyiai.chat) · 组织维护 · 中文 README
+⭐ 5,855 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-ai) · [官网](https://doc.ruoyiai.chat) · 组织维护 · 中文 README
 
 **企业级全栈 AI 助手平台：多模型、知识库 RAG 与多 Agent 编排**
 

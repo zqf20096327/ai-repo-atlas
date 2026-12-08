@@ -1,6 +1,6 @@
 # adkit/ads-mcp
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adkit/ads-mcp) · [官网](https://adkit.so) · 组织维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adkit/ads-mcp) · [官网](https://adkit.so) · 组织维护
 
 **通过 MCP 让 AI agent 管理多平台广告活动的服务器**
 

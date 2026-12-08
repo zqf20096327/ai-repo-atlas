@@ -1,6 +1,6 @@
 # clidey/whodb
 
-⭐ 5,080 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
+⭐ 5,081 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
 
 **自托管数据库工作台：浏览、编辑、查询与 AI 问答**
 

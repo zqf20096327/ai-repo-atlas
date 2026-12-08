@@ -1,6 +1,6 @@
 # Soflutionltd/McpHub
 
-⭐ 12 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Soflutionltd/McpHub) · [官网](https://soflutionltd.github.io/McpHub/) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Soflutionltd/McpHub) · [官网](https://soflutionltd.github.io/McpHub/) · 组织维护
 
 **面向 AI 编辑器的 MCP 服务器安全网关，将数百工具收敛为 3 个**
 

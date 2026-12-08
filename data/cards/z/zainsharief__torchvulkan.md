@@ -1,6 +1,6 @@
 # zainsharief/torchvulkan
 
-⭐ 58 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zainsharief/torchvulkan) · 个人维护
+⭐ 60 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zainsharief/torchvulkan) · 个人维护
 
 **为 PyTorch 注册 Vulkan 设备：任意 GPU 上无 CUDA 训练推理**
 

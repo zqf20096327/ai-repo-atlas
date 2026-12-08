@@ -1,6 +1,6 @@
 # StudentTraineeCenter/edu-agent
 
-⭐ 25 · TypeScript · MIT · 推送 2025-12-30 · [GitHub](https://github.com/StudentTraineeCenter/edu-agent) · [官网](https://app-eduagent-dev-swc-web-yq6q81.azurewebsites.net/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向学生与教育者的 AI 个性化学习平台（RAG+Agent）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

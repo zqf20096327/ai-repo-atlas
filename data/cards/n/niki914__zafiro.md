@@ -1,6 +1,6 @@
 # niki914/zafiro
 
-⭐ 414 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
+⭐ 415 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
 
 **Android 上的 BYOK AI agent，可操控手机执行任务**
 

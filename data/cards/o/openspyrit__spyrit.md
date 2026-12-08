@@ -1,6 +1,6 @@
 # openspyrit/spyrit
 
-⭐ 70 · Python · LGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/openspyrit/spyrit) · [官网](https://spyrit.readthedocs.io/en/) · 组织维护
+⭐ 70 · Python · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/openspyrit/spyrit) · [官网](https://spyrit.readthedocs.io/en/) · 组织维护
 
 **单像素成像的 PyTorch 深度图像重建工具箱**
 

@@ -1,6 +1,6 @@
 # tristmeister/HEISS-UI
 
-⭐ 90 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
+⭐ 91 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
 
 **给 ComfyUI 用户的本地图像生成前端，无需节点图**
 

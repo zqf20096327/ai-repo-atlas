@@ -1,6 +1,6 @@
 # trustabl/agent-reliability-analyzer
 
-⭐ 94 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/trustabl/agent-reliability-analyzer) · [官网](https://www.trustabl.ai/products/) · 组织维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/agent-reliability-analyzer) · [官网](https://www.trustabl.ai/products/) · 组织维护
 
 **给 AI agent 开发者的代码可靠性静态扫描与修复 CLI**
 

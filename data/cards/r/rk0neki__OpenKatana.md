@@ -1,6 +1,6 @@
 # rk0neki/OpenKatana
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/rk0neki/OpenKatana) · 个人维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/rk0neki/OpenKatana) · 个人维护
 
 **让 AI agent 用代码驱动视频剪辑的开源剪辑引擎**
 

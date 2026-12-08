@@ -1,6 +1,6 @@
 # aorumbayev/herdr-workflows
 
-⭐ 54 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aorumbayev/herdr-workflows) · [官网](https://aorumbayev.github.io/herdr-workflows/) · 个人维护
+⭐ 55 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aorumbayev/herdr-workflows) · [官网](https://aorumbayev.github.io/herdr-workflows/) · 个人维护
 
 **herdr 插件：用 YAML 声明重复工作流并从热键启动**
 

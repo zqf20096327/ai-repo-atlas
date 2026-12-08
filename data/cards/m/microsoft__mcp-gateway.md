@@ -1,6 +1,6 @@
 # microsoft/mcp-gateway
 
-⭐ 932 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/mcp-gateway) · [官网](https://microsoft.github.io/mcp-gateway/) · 组织维护
+⭐ 935 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/mcp-gateway) · [官网](https://microsoft.github.io/mcp-gateway/) · 组织维护
 
 **面向开发者的 MCP 服务器反向代理与生命周期管理网关**
 

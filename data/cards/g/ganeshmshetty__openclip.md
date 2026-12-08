@@ -1,6 +1,6 @@
 # ganeshmshetty/openclip
 
-⭐ 865 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ganeshmshetty/openclip) · [官网](https://getopenclip.app) · 个人维护
+⭐ 874 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ganeshmshetty/openclip) · [官网](https://getopenclip.app) · 个人维护
 
 **macOS 选中文本操作弹窗：脚本、AI 动作与扩展工作流**
 

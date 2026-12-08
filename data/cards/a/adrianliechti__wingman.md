@@ -1,6 +1,6 @@
 # adrianliechti/wingman
 
-⭐ 81 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
+⭐ 81 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
 
 **开源 LLM 推理中心：统一 API 前置多家模型供应商**
 

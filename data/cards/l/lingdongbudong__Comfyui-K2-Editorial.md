@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-K2-Editorial
 
-⭐ 133 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/lingdongbudong/Comfyui-K2-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 147 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/lingdongbudong/Comfyui-K2-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的 Krea2 白垩光长文提示词自动装配节点**
 

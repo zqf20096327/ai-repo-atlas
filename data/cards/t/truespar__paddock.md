@@ -1,6 +1,6 @@
 # truespar/paddock
 
-⭐ 174 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/truespar/paddock) · 组织维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/truespar/paddock) · 组织维护
 
 **面向 NVIDIA GPU 与 Apple Silicon 的原生 Rust 开放模型推理服务器**
 

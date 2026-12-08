@@ -1,6 +1,6 @@
 # CrowKing63/ToastBar
 
-⭐ 52 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
+⭐ 52 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
 
 **Windows 划词弹出 AI 动作栏：翻译/摘要/改写/自定义提示词**
 

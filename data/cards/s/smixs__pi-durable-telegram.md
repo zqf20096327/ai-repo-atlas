@@ -1,6 +1,6 @@
 # smixs/pi-durable-telegram
 
-⭐ 62 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
 
 **把 pi 编码 agent 常驻服务器，经 Telegram 对话与它交互**
 

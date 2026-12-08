@@ -1,6 +1,6 @@
 # baaadtrippp/slack-agent-starter
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/baaadtrippp/slack-agent-starter) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/baaadtrippp/slack-agent-starter) · 个人维护
 
 **在 Vercel 上运行自己的 Slack AI agent 参考实现**
 

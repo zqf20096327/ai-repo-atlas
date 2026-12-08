@@ -1,6 +1,6 @@
 # Unheat/Kites
 
-⭐ 50 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Unheat/Kites) · [官网](https://kites-translator.pages.dev/) · 个人维护
+⭐ 52 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Unheat/Kites) · [官网](https://kites-translator.pages.dev/) · 个人维护
 
 **浏览器内漫画翻译 Chrome 扩展：本地 WebGPU 全流程翻译**
 

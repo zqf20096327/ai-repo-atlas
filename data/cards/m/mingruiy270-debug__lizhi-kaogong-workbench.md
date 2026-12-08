@@ -1,6 +1,6 @@
 # mingruiy270-debug/lizhi-kaogong-workbench
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/mingruiy270-debug/lizhi-kaogong-workbench) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/mingruiy270-debug/lizhi-kaogong-workbench) · 个人维护 · 中文 README
 
 **本地优先的公考学习工作台，可选接入云端或本地 AI**
 

@@ -1,6 +1,6 @@
 # codeably-ai/codeably
 
-⭐ 47 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
 
 **自托管的 agentic 软件工厂：工单进去，验证过的 PR 出来**
 

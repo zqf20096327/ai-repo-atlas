@@ -1,6 +1,6 @@
 # ovg-project/kvcached
 
-⭐ 2,061 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
+⭐ 2,062 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
 
 **共享 GPU 上 LLM 服务的弹性 KV cache 虚拟化库**
 

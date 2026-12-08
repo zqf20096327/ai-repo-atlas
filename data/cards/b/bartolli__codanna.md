@@ -1,6 +1,6 @@
 # bartolli/codanna
 
-⭐ 765 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/bartolli/codanna) · [官网](https://docs.codanna.sh/) · 个人维护
+⭐ 766 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/bartolli/codanna) · [官网](https://docs.codanna.sh/) · 个人维护
 
 **面向 AI 编码 agent 的本地代码智能 MCP 服务器与 CLI**
 

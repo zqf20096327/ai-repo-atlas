@@ -1,6 +1,6 @@
 # xuyang-liu16/hermes-code-bridge
 
-⭐ 43 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/xuyang-liu16/hermes-code-bridge) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/xuyang-liu16/hermes-code-bridge) · 个人维护 · 中文 README
 
 **让 Hermes Agent 调度本地编码 CLI（Codex/Claude Code 等）的插件与技能**
 

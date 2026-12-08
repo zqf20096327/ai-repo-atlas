@@ -1,6 +1,6 @@
 # tereno-xyz/nami
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tereno-xyz/nami) · [官网](https://www.tereno.xyz) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tereno-xyz/nami) · [官网](https://www.tereno.xyz) · 组织维护
 
 **面向 Base 链的开源自主经济代理，做智能合约风险检查**
 

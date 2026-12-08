@@ -1,6 +1,6 @@
 # postgres-ai/database-lab-engine
 
-⭐ 2,815 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/postgres-ai/database-lab-engine) · [官网](https://postgres.ai/products/dblab_engine) · 组织维护
+⭐ 2,815 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/postgres-ai/database-lab-engine) · [官网](https://postgres.ai/products/dblab_engine) · 组织维护
 
 **PostgreSQL 数据库秒级克隆与分支工具，服务开发测试环境**
 

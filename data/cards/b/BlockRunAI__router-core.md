@@ -1,6 +1,6 @@
 # BlockRunAI/router-core
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BlockRunAI/router-core) · [官网](https://blockrun.ai/clawrouter) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BlockRunAI/router-core) · [官网](https://blockrun.ai/clawrouter) · 组织维护
 
 **给 LLM 应用与 agent 的本地确定性模型路由引擎**
 

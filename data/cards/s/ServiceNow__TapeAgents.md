@@ -1,6 +1,6 @@
 # ServiceNow/TapeAgents
 
-⭐ 319 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/ServiceNow/TapeAgents) · [官网](https://arxiv.org/abs/2412.08445) · 组织维护
+⭐ 320 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/ServiceNow/TapeAgents) · [官网](https://arxiv.org/abs/2412.08445) · 组织维护
 
 **LLM Agent 开发全生命周期框架：以可回放 Tape 日志为核心**
 

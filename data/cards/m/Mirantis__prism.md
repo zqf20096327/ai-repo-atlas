@@ -1,6 +1,6 @@
 # Mirantis/prism
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://docs.lenshq.io/prism-agent/) · 组织维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://docs.lenshq.io/prism-agent/) · 组织维护
 
 **企业自托管 AI 助手：对话结束后仍持续记忆与执行任务**
 

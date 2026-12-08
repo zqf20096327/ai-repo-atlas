@@ -1,6 +1,6 @@
 # squallopen/superpowers-zh-adapters
 
-⭐ 39 · PowerShell · MIT · 推送 2026-11-04 · [GitHub](https://github.com/squallopen/superpowers-zh-adapters) · 组织维护 · 中文 README
+⭐ 40 · PowerShell · MIT · 推送 2026-11-04 · [GitHub](https://github.com/squallopen/superpowers-zh-adapters) · 组织维护 · 中文 README
 
 **为 8 款 AI 编程工具提供 superpowers 技能的中文适配安装层**
 

@@ -1,6 +1,6 @@
 # nemo-crypto/Web3
 
-⭐ 122 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/nemo-crypto/Web3) · [官网](https://nemo-crypto.github.io/Web3/) · 个人维护 · 中文 README
+⭐ 128 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/nemo-crypto/Web3) · [官网](https://nemo-crypto.github.io/Web3/) · 个人维护 · 中文 README
 
 **Web3 中文实战课程：148 课带练习与验收**
 

@@ -1,10 +1,10 @@
 # open-pencil/open-pencil
 
-⭐ 10,355 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护
+⭐ 10,452 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护
 
-**开源设计编辑器，读写 .fig 文件并内置 AI 助手**
+**开源设计编辑器：读写 Figma/Sketch 文件并内置 AI 与 MCP**
 
-基于 Tauri/Skia/Vue 的开源设计编辑器，可读写 .fig、.pen、.sketch 文件，支持组件与变体、自动布局、实时协作（WebRTC P2P + Yjs）、云端可选托管。内置 AI 助手带 100+ 工具创建和修改画布节点，BYOK 方式接入多家模型服务商；提供 headless CLI（XPath 查询、lint、格式转换、导出 PNG/JSX/PPTX 等）、Figma Plugin API 兼容的 eval 脚本、MCP server 供外部 agent 操作打开的文档，以及嵌入其他应用的 Vue SDK。桌面安装包约 20 MB，亦可作为 PWA 在浏览器运行。
+基于 Tauri v2 + Vue 3 + Skia WASM 的开源（MIT）设计编辑器，可读写 .fig/.pen/.sketch 文件，提供桌面安装包、浏览器 PWA 与 headless Vue SDK。AI 部分：内置聊天助手带 100+ 工具创建和修改画布节点，BYOK 接入多家模型服务，无后端无账号；提供 MCP server（stdio/HTTP）供 Claude Code、Cursor 等编码代理操控运行中的应用；CLI 支持 XPath 查询、格式转换、lint 分析、设计 token 提取与 Figma Plugin API 脚本执行。协作通过 WebRTC P2P 实现无服务器实时共同编辑。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 读取与写入原生 Figma .fig 文件，兼容 Sketch/pen.dev 文档
-- 内置 AI 助手 100+ 工具，BYOK 接入 OpenRouter/Anthropic/OpenAI/DeepSeek 等或兼容端点
-- headless CLI：XPath 查询、lint、格式转换、多格式导出，支持 Figma Plugin API 的 eval 脚本
-- MCP server 连接 Claude Code/Cursor/Windsurf 等 agent 操作打开的文档
+- 内置 AI 聊天助手，100+ 工具创建与修改画布节点，BYOK 接入 OpenRouter/Anthropic/OpenAI/DeepSeek 等
+- MCP server 连接编码代理检查、修改、导出打开的文档，CLI 可脱离应用直接处理文件
+- 原生读写 .fig 文件，支持 XPath 查询、lint、格式转换与 JSX/Tailwind 导出
+- WebRTC P2P 实时协作，无服务器无账号，含语音通话与跟随模式
 
 ## 适用场景
 
-- 无需 Figma 账户查看、编辑和导出 .fig 设计文件
-- 用自然语言对话让 AI 创建和修改设计节点
-- 通过脚本/MCP 批量检查、转换、导出设计资产与 design tokens
-- 团队通过 WebRTC 链接实时协作编辑设计稿
+- 用自然语言描述让 AI 在画布上生成和修改设计
+- 打开和编辑 Figma/Sketch 文件并导出为 PNG/SVG/PPTX/JSX 等
+- 让 Claude Code/Cursor 等编码代理通过 MCP 检查和修改设计文档
+- 团队通过分享链接进行无服务器的实时协同设计
 
 ## 场景标签
 
- · 领域:设计/创意工具
+ · 领域:设计/生产力工具
 
 ## 证据(README 行号)
 
-> L9: Open-source design editor. Opens `.fig`, `.pen`, and `.sketch` design files, includes built-in AI, and ships as a pr
-> L34: - **AI builds designs** — describe what you want in chat, 100+ tools create and modify nodes. Bring your own key fo
-> L137: Press ⌘ J ( Ctrl J on Windows and Linux) to open the AI assistant. It has 100+ tools that can create shapes, set f
+> L3:  Open-source design editor. Opens <code>.fig</code>, <code>.pen</code>, and <code>.sketch</code> design files, inclu
+> L42: - **AI builds designs** — describe what you want in chat, 100+ tools create and modify nodes. Bring your own key fo
+> L43: - **Fully programmable** — headless CLI, XPath queries, Figma Plugin API plus an `openpencil` API via `eval`, MCP s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `eba17c372ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7db0f96fc8af` · [字段定义](../../DATASET.md)*

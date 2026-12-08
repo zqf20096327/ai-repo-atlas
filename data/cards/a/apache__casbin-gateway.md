@@ -1,6 +1,6 @@
 # apache/casbin-gateway
 
-⭐ 654 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
+⭐ 655 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
 
 **本地代理网关：统一监控与管理 AI 编码代理的模型接入**
 

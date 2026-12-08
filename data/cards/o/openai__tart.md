@@ -1,6 +1,6 @@
 # openai/tart
 
-⭐ 8,185 · Swift · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/openai/tart) · [官网](https://tart.run) · 组织维护
+⭐ 8,202 · Swift · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/openai/tart) · [官网](https://tart.run) · 组织维护
 
 **Apple Silicon 上构建、运行和管理 macOS/Linux 虚拟机的工具集**
 

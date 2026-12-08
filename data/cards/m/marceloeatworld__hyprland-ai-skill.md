@@ -1,6 +1,6 @@
 # marceloeatworld/hyprland-ai-skill
 
-⭐ 10 · Shell · 推送 2026-12-05 · [GitHub](https://github.com/marceloeatworld/hyprland-ai-skill) · 个人维护
+⭐ 11 · Shell · 推送 2026-12-07 · [GitHub](https://github.com/marceloeatworld/hyprland-ai-skill) · 个人维护
 
 **为 AI 编码助手提供每日自动更新的 Hyprland wiki 文档**
 

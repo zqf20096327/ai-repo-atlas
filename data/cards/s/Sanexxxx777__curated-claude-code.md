@@ -1,6 +1,6 @@
 # Sanexxxx777/curated-claude-code
 
-⭐ 15 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Sanexxxx777/curated-claude-code) · [官网](https://shulgin.is-a.dev) · 个人维护
+⭐ 15 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Sanexxxx777/curated-claude-code) · [官网](https://shulgin.is-a.dev) · 个人维护
 
 **Claude Code 的精选技能与安全护栏自进化工具集**
 

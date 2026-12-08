@@ -1,6 +1,6 @@
 # trekhleb/yesbrainer
 
-⭐ 38 · HTML · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/trekhleb/yesbrainer) · [官网](https://yesbrainer.ai) · 个人维护
+⭐ 39 · HTML · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/trekhleb/yesbrainer) · [官网](https://yesbrainer.ai) · 个人维护
 
 **浏览器端多模型议事应用：一个问题并发多模型辩论出共识或裁决**
 

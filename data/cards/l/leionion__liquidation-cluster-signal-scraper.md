@@ -1,6 +1,6 @@
 # leionion/liquidation-cluster-signal-scraper
 
-⭐ 12 · Python · 推送 2026-03-16 · [GitHub](https://github.com/leionion/liquidation-cluster-signal-scraper) · 个人维护
+⭐ 11 · Python · 推送 2026-03-16 · [GitHub](https://github.com/leionion/liquidation-cluster-signal-scraper) · 个人维护
 
 **监控清算热力图与持仓量、预警轧空轧多的加密交易信号机器人**
 

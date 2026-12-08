@@ -1,6 +1,6 @@
 # chamanthmvs/Phishing-Website-Detection
 
-⭐ 213 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/chamanthmvs/Phishing-Website-Detection) · [官网](https://chamanthmvs.github.io/Phishing-Website-Detection/) · 个人维护
+⭐ 212 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/chamanthmvs/Phishing-Website-Detection) · [官网](https://chamanthmvs.github.io/Phishing-Website-Detection/) · 个人维护
 
 **机器学习 URL 分类服务：识别钓鱼网站链接**
 

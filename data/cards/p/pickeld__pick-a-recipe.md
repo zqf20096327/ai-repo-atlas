@@ -1,6 +1,6 @@
 # pickeld/pick-a-recipe
 
-⭐ 60 · Python · 推送 2026-12-06 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
 **从短视频提取食谱并自动导入自托管菜谱管理器**
 
@@ -11,7 +11,7 @@ Python/Web 应用：用 yt-dlp 下载 TikTok/YouTube/Instagram 等平台视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

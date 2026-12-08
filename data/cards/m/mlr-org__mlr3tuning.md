@@ -1,6 +1,6 @@
 # mlr-org/mlr3tuning
 
-⭐ 60 · R · LGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/mlr-org/mlr3tuning) · [官网](https://mlr3tuning.mlr-org.com/) · 组织维护
+⭐ 60 · R · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlr-org/mlr3tuning) · [官网](https://mlr3tuning.mlr-org.com/) · 组织维护
 
 **面向 mlr3 生态的 R 超参数优化包**
 

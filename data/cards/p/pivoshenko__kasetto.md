@@ -1,6 +1,6 @@
 # pivoshenko/kasetto
 
-⭐ 221 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
+⭐ 223 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
 
 **为多 AI Agent 环境提供声明式、可复现的统一管理工具**
 

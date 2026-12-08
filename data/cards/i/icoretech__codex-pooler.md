@@ -1,6 +1,6 @@
 # icoretech/codex-pooler
 
-⭐ 247 · Elixir · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
+⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
 
 **自托管 Codex 网关：给团队与 agent 提供稳定池化 API 密钥**
 

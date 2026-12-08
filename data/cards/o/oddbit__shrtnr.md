@@ -1,6 +1,6 @@
 # oddbit/shrtnr
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
 
 **自托管短链接服务：REST API、类型化 SDK 与 MCP server**
 

@@ -1,6 +1,6 @@
 # cssmagic/Awesome-AI
 
-⭐ 309 · 推送 2026-12-06 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
+⭐ 310 · 推送 2026-12-08 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
 **面向 AI 学习使用者的 LLM/编程/创作工具资料清单**
 

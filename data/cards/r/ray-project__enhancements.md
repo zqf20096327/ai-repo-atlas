@@ -1,6 +1,6 @@
 # ray-project/enhancements
 
-⭐ 68 · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/ray-project/enhancements) · 组织维护
+⭐ 68 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ray-project/enhancements) · 组织维护
 
 **Ray 项目的功能提案（REP）流程与决策跟踪仓库**
 

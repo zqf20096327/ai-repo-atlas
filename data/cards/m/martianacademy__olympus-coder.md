@@ -1,6 +1,6 @@
 # martianacademy/olympus-coder
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/martianacademy/olympus-coder) · [官网](https://olympuscoder.com) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/martianacademy/olympus-coder) · [官网](https://olympuscoder.com) · 组织维护
 
 **统一桌面工作台：在一个应用里管理所有 ACP 编码 agent**
 

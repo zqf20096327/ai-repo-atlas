@@ -1,6 +1,6 @@
 # SecureCodeWarrior/ai-security-rules
 
-⭐ 68 · 推送 2026-02-06 · [GitHub](https://github.com/SecureCodeWarrior/ai-security-rules) · [官网](https://securecodewarrior.com) · 组织维护
+⭐ 69 · 推送 2026-02-06 · [GitHub](https://github.com/SecureCodeWarrior/ai-security-rules) · [官网](https://securecodewarrior.com) · 组织维护
 
 **面向 AI 编码助手的安全规则文件集，引导安全编码**
 

@@ -1,6 +1,6 @@
 # finos/jupyterlab_templates
 
-⭐ 413 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/finos/jupyterlab_templates) · 组织维护
+⭐ 413 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/finos/jupyterlab_templates) · 组织维护
 
 **JupyterLab 笔记本模板扩展：从指定目录加载模板供选用**
 

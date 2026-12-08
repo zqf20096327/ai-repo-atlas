@@ -1,6 +1,6 @@
 # NERVsystems/cotlib
 
-⭐ 13 · Go · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NERVsystems/cotlib) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NERVsystems/cotlib) · 组织维护
 
 **Go 语言 Cursor-on-Target (CoT) XML 消息解析/校验/生成库**
 

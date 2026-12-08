@@ -1,6 +1,6 @@
 # enwove/flyx
 
-⭐ 255 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
+⭐ 260 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
 **零依赖本地 LLM 推理引擎：单可执行文件跑 GGUF 并提供 OpenAI/Anthropic API**
 

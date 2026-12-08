@@ -1,6 +1,6 @@
 # ThorstenBrach/TcAgent
 
-⭐ 22 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
 
 **让 AI 编码代理操作 TwinCAT 3 IDE 的 MCP 服务器与 VS 扩展**
 

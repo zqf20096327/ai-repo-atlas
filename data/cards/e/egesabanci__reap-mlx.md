@@ -1,6 +1,6 @@
 # egesabanci/reap-mlx
 
-⭐ 23 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/egesabanci/reap-mlx) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/egesabanci/reap-mlx) · 个人维护
 
 **Apple Silicon 上对 MLX-LM MoE 模型做 REAP 专家剪枝的 Python 工具**
 

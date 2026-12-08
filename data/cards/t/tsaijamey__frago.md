@@ -1,6 +1,6 @@
 # tsaijamey/frago
 
-⭐ 116 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护
 
 **在本地运行角色化 AI 数字员工团队并管理共享上下文的自动化基础设施**
 

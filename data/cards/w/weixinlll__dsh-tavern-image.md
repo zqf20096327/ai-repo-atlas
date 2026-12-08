@@ -1,6 +1,6 @@
 # weixinlll/dsh-tavern-image
 
-⭐ 21 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/weixinlll/dsh-tavern-image) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/weixinlll/dsh-tavern-image) · 个人维护 · 中文 README
 
 **DSH Tavern 的剧情配图插件：读取正文选场景并接生图服务出图**
 

@@ -1,6 +1,6 @@
 # Ranork/remnus-app
 
-⭐ 76 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Ranork/remnus-app) · [官网](https://remnus.com) · 个人维护
+⭐ 78 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Ranork/remnus-app) · [官网](https://remnus.com) · 个人维护
 
 **MCP 原生的开源协作工作区：页面/数据库/看板供人与 AI 代理共编**
 

@@ -1,6 +1,6 @@
 # Quantco/spox
 
-⭐ 101 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/Quantco/spox) · [官网](https://spox.readthedocs.io/en/latest/) · 组织维护
+⭐ 101 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/Quantco/spox) · [官网](https://spox.readthedocs.io/en/latest/) · 组织维护
 
 **用 Python 代码构建 ONNX 模型图的库**
 

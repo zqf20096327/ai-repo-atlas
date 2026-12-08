@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 39 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
 **将已登录 Chrome 会话分叉给无头 AI 代理浏览器，避免窗口被抢焦点**
 

@@ -1,6 +1,6 @@
 # ItzCrazyKns/Vane
 
-⭐ 38,425 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ItzCrazyKns/Vane) · 个人维护
+⭐ 38,447 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ItzCrazyKns/Vane) · 个人维护
 
 **自托管隐私优先 AI 搜索问答引擎，带引用来源**
 

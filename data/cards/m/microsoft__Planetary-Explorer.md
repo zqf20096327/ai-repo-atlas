@@ -1,6 +1,6 @@
 # microsoft/Planetary-Explorer
 
-⭐ 201 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Planetary-Explorer) · 组织维护
+⭐ 201 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/Planetary-Explorer) · 组织维护
 
 **微软的AI地理空间应用：用自然语言探索地球科学数据**
 

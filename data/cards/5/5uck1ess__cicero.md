@@ -1,6 +1,6 @@
 # 5uck1ess/cicero
 
-⭐ 70 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/5uck1ess/cicero) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/5uck1ess/cicero) · 个人维护
 
 **自托管语音前端：用语音对话驱动编码 agent 干活**
 

@@ -1,6 +1,6 @@
 # wufufu770/reArtex
 
-⭐ 21 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/wufufu770/reArtex) · 个人维护 · 中文 README
+⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/wufufu770/reArtex) · 个人维护 · 中文 README
 
 **LLM 多 agent 驱动的自主渗透测试系统（Artex 二开）**
 

@@ -1,6 +1,6 @@
 # isaachinman/encephalon
 
-⭐ 93 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/isaachinman/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 个人维护
+⭐ 94 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/isaachinman/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 个人维护
 
 **为编码 agent 提供随 Git 存储的可检索本地知识库**
 

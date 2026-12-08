@@ -1,6 +1,6 @@
 # ArnaudGuiovanna/tutor-mcp
 
-⭐ 115 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ArnaudGuiovanna/tutor-mcp) · [官网](https://tutor-mcp.dev/) · 个人维护 · 中文 README
+⭐ 117 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ArnaudGuiovanna/tutor-mcp) · [官网](https://tutor-mcp.dev/) · 个人维护 · 中文 README
 
 **把 LLM 变成自适应辅导系统的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # shaqmughal/seekstone
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
 
 **面向 MCP 客户端的 Obsidian 库直读检索服务器**
 

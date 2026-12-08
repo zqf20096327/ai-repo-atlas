@@ -1,6 +1,6 @@
 # OpenBMB/BMInf
 
-⭐ 587 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/OpenBMB/BMInf) · 组织维护 · 中文 README
+⭐ 586 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/OpenBMB/BMInf) · 组织维护 · 中文 README
 
 **大规模预训练语言模型的低资源推理优化库**
 

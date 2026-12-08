@@ -1,6 +1,6 @@
 # mxfold/mxfold2
 
-⭐ 164 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mxfold/mxfold2) · 组织维护
+⭐ 165 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mxfold/mxfold2) · 组织维护
 
 **为科研人员从 RNA 序列预测二级结构的深度学习工具**
 

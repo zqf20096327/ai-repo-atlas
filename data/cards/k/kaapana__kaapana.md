@@ -1,6 +1,6 @@
 # kaapana/kaapana
 
-⭐ 281 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/kaapana/kaapana) · [官网](https://www.kaapana.ai) · 组织维护
+⭐ 281 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kaapana/kaapana) · [官网](https://www.kaapana.ai) · 组织维护
 
 **面向医疗影像分析的开放平台工具包与联邦学习框架**
 

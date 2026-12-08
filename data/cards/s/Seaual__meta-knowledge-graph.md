@@ -1,6 +1,6 @@
 # Seaual/meta-knowledge-graph
 
-⭐ 18 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/Seaual/meta-knowledge-graph) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/Seaual/meta-knowledge-graph) · 个人维护 · 中文 README
 
 **面向科研者的 LLM 学术知识图谱引擎：从论文 PDF 抽取概念并交互可视化**
 

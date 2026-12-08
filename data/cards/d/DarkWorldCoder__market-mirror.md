@@ -1,6 +1,6 @@
 # DarkWorldCoder/market-mirror
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DarkWorldCoder/market-mirror) · [官网](https://darkworldcoder.github.io/market-mirror/) · 个人维护 · 中文 README
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/DarkWorldCoder/market-mirror) · [官网](https://darkworldcoder.github.io/market-mirror/) · 个人维护 · 中文 README
 
 **自托管的 AI 营销模拟器：用模拟买家预演广告、定价与销售话术**
 

@@ -1,6 +1,6 @@
 # sophgo/tpu-mlir
 
-⭐ 1,033 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sophgo/tpu-mlir) · 组织维护 · 中文 README
+⭐ 1,034 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sophgo/tpu-mlir) · 组织维护 · 中文 README
 
 **面向 Sophgo TPU 的 MLIR 机器学习编译器：模型转 bmodel**
 

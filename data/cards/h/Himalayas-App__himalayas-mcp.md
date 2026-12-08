@@ -1,6 +1,6 @@
 # Himalayas-App/himalayas-mcp
 
-⭐ 21 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Himalayas-App/himalayas-mcp) · [官网](https://himalayas.app/mcp) · 组织维护
+⭐ 22 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Himalayas-App/himalayas-mcp) · [官网](https://himalayas.app/mcp) · 组织维护
 
 **远程招聘平台 Himalayas 的 MCP 服务器：求职/招聘工具接入 AI 助手**
 

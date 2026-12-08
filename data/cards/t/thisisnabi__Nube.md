@@ -1,6 +1,6 @@
 # thisisnabi/Nube
 
-⭐ 5 · Go · 推送 2026-10-24 · [GitHub](https://github.com/thisisnabi/Nube) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI agent 以沙箱、预算、可审计工作负载运行的编排器**
 

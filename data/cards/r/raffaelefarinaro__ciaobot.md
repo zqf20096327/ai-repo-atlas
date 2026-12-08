@@ -1,6 +1,6 @@
 # raffaelefarinaro/ciaobot
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
 
 **围绕 Claude Code/OpenCode 的个人助理与第二大脑工作区**
 

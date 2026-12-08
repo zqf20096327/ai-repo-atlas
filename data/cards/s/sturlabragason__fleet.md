@@ -1,6 +1,6 @@
 # sturlabragason/fleet
 
-⭐ 8 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
 
 **在单个 tmux 窗口中并排运行和监督多个 AI 编码代理**
 

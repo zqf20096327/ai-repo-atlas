@@ -1,6 +1,6 @@
 # cocofhu/grasp
 
-⭐ 356 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护 · 中文 README
+⭐ 357 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护 · 中文 README
 
 **自托管工作区：可视化编排多个编码 agent 并管理并行开发**
 

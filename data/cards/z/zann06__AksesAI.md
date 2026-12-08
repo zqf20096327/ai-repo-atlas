@@ -1,6 +1,6 @@
 # zann06/AksesAI
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zann06/AksesAI) · [官网](https://www.akses-ai.my.id) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zann06/AksesAI) · [官网](https://www.akses-ai.my.id) · 个人维护
 
 **印尼社区维护的免费/低价 AI 资源目录（免费 API、token 价格等）**
 

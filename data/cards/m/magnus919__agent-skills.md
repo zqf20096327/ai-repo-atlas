@@ -1,6 +1,6 @@
 # magnus919/agent-skills
 
-⭐ 206 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/magnus919/agent-skills) · 个人维护
+⭐ 208 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/magnus919/agent-skills) · 个人维护
 
 **面向 agent 框架的可复用 AI 技能合集**
 

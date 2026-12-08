@@ -1,6 +1,6 @@
 # ClickHouse/loom
 
-⭐ 294 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
 
 **为 AI agent 提供共享长期记忆、文档检索与代码索引的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # NVIDIA/auto-ontology-eval
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/auto-ontology-eval) · 组织维护
+⭐ 229 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/auto-ontology-eval) · 组织维护
 
 **衡量 Auto-Ontology 对 text-to-SQL 准确率提升的评测工具包**
 

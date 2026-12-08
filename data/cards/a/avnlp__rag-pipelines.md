@@ -1,6 +1,6 @@
 # avnlp/rag-pipelines
 
-⭐ 16 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/avnlp/rag-pipelines) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/avnlp/rag-pipelines) · 组织维护
 
 **面向医疗与金融问答的 RAG 管道框架：检索、生成与评测一体**
 

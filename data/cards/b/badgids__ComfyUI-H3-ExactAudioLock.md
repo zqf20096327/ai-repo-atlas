@@ -1,6 +1,6 @@
 # badgids/ComfyUI-H3-ExactAudioLock
 
-⭐ 17 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/badgids/ComfyUI-H3-ExactAudioLock) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/badgids/ComfyUI-H3-ExactAudioLock) · 个人维护
 
 **ComfyUI 自定义节点包：为 MiniMax H3 锁定精确目标音频**
 

@@ -1,6 +1,6 @@
 # devcristianlopez/lemoria
 
-⭐ 17 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/devcristianlopez/lemoria) · [官网](https://agents.lemoria.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 辅助开发提供持久记忆与 SDD 编排的 CLI 系统**
 
@@ -11,7 +11,7 @@ Python CLI 工具，面向使用 OpenCode 的开发者：将开发流程组织�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

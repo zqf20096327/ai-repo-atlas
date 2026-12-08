@@ -1,6 +1,6 @@
 # pioneer666-user/aftertaste-reader
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pioneer666-user/aftertaste-reader) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pioneer666-user/aftertaste-reader) · 个人维护 · 中文 README
 
 **面向读源码的开发者：把 AI 讲解与固定提交源码对照阅读**
 

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/RepoProbe
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/Tencent-Hunyuan/RepoProbe) · 组织维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/Tencent-Hunyuan/RepoProbe) · 组织维护 · 中文 README
 
 **仓库级代码理解评测基准：500 道源自 GitHub Discussions 的开放题**
 

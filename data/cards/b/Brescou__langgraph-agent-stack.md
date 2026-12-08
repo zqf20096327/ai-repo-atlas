@@ -1,6 +1,6 @@
 # Brescou/langgraph-agent-stack
 
-⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Brescou/langgraph-agent-stack) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Brescou/langgraph-agent-stack) · 个人维护
 
 **面向 ML 工程师的多 agent LangGraph 生产级自托管模板**
 

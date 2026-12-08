@@ -1,6 +1,6 @@
 # dxu2/underthread
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dxu2/underthread) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dxu2/underthread) · 个人维护 · 中文 README
 
 **给 Claude Code 用户的本地多 agent 团队仪表盘，人工一键审批产出**
 

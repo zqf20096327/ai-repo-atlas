@@ -1,6 +1,6 @@
 # orion-gz/EasyPaper
 
-⭐ 42 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
+⭐ 42 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
 
 **给研究者的 PDF 工作区：AI 翻译、阅读、批注与对话**
 

@@ -1,6 +1,6 @@
 # pytorch/vision
 
-⭐ 18,055 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/pytorch/vision) · [官网](https://pytorch.org/vision) · 组织维护
+⭐ 18,059 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/pytorch/vision) · [官网](https://pytorch.org/vision) · 组织维护
 
 **为 PyTorch 用户提供计算机视觉数据集、变换与模型架构的库**
 

@@ -1,6 +1,6 @@
 # TharaneshA/answergit
 
-⭐ 169 · TypeScript · 推送 2025-12-11 · [GitHub](https://github.com/TharaneshA/answergit) · [官网](https://answergit.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 驱动的 GitHub 仓库浏览器：提问获得代码解释**
 

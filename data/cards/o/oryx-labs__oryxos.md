@@ -1,6 +1,6 @@
 # oryx-labs/oryxos
 
-⭐ 218 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
+⭐ 218 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
 
 **企业级自托管 Agent OS：统一构建、运行并治理 AI Agent 应用**
 

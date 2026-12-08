@@ -1,6 +1,6 @@
 # arcships/aimux
 
-⭐ 299 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arcships/aimux) · 个人维护 · 中文 README
+⭐ 300 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/arcships/aimux) · 个人维护 · 中文 README
 
 **给开发者提供 Rust 编写的统一 LLM 接入层，一套 API 接入 330 家服务商**
 

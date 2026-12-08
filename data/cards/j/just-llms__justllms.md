@@ -1,6 +1,6 @@
 # just-llms/justllms
 
-⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/just-llms/justllms) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/just-llms/justllms) · 组织维护
 
 **多供应商 LLM 统一接口的 Python 编排库**
 

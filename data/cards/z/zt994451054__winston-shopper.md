@@ -1,6 +1,6 @@
 # zt994451054/winston-shopper
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zt994451054/winston-shopper) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zt994451054/winston-shopper) · 个人维护 · 中文 README
 
 **AI 编程助手只读查询淘宝/京东/拼多多购物数据的技能包**
 

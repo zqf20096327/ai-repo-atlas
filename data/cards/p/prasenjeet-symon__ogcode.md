@@ -1,6 +1,6 @@
 # prasenjeet-symon/ogcode
 
-⭐ 148 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/prasenjeet-symon/ogcode) · [官网](https://ogcode.in) · 个人维护
+⭐ 148 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/prasenjeet-symon/ogcode) · [官网](https://ogcode.in) · 个人维护
 
 **本地优先、自托管的编码 agent：浏览器中完成编码任务**
 

@@ -1,6 +1,6 @@
 # sebytzr16/on-device-llm
 
-⭐ 41 · Dart · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/sebytzr16/on-device-llm) · [官网](https://github.com/sebytzr16/on-device-llm/releases/latest) · 个人维护
+⭐ 42 · Dart · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/sebytzr16/on-device-llm) · [官网](https://github.com/sebytzr16/on-device-llm/releases/latest) · 个人维护
 
 **Android 与 Windows 上的本地离线 AI 助手应用**
 

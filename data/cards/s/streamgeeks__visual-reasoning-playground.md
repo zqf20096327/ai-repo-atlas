@@ -1,6 +1,6 @@
 # streamgeeks/visual-reasoning-playground
 
-⭐ 77 · JavaScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/streamgeeks/visual-reasoning-playground) · [官网](https://VisualReasoning.ai) · 组织维护
+⭐ 78 · JavaScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/streamgeeks/visual-reasoning-playground) · [官网](https://VisualReasoning.ai) · 组织维护
 
 **面向广播/ProAV 的 17 个视觉语言模型演示工具集**
 

@@ -1,6 +1,6 @@
 # wonsukchoi/domain-experts
 
-⭐ 32 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wonsukchoi/domain-experts) · [官网](https://domainexperts.dev/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wonsukchoi/domain-experts) · [官网](https://domainexperts.dev/) · 组织维护
 
 **为 AI agent 提供职业专家角色定义库，按需加载专家推理**
 

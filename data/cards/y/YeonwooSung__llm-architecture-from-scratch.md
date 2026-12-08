@@ -1,6 +1,6 @@
 # YeonwooSung/llm-architecture-from-scratch
 
-⭐ 742 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/YeonwooSung/llm-architecture-from-scratch) · 个人维护
+⭐ 741 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/YeonwooSung/llm-architecture-from-scratch) · 个人维护
 
 **用 PyTorch 从零实现主流 LLM 架构的教学仓库**
 

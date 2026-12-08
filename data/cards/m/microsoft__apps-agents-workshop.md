@@ -1,6 +1,6 @@
 # microsoft/apps-agents-workshop
 
-⭐ 55 · HTML · MIT · 推送 2026-10-22 · [GitHub](https://github.com/microsoft/apps-agents-workshop) · 组织维护
+⭐ 55 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/apps-agents-workshop) · 组织维护
 
 **微软 Power Platform 智能应用与 Agent 动手实验工作坊材料**
 

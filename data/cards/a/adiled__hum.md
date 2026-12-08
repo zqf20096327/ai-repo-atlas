@@ -1,6 +1,6 @@
 # adiled/hum
 
-⭐ 11 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adiled/hum) · [官网](https://adiled.github.io/hum) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/adiled/hum) · [官网](https://adiled.github.io/hum) · 个人维护
 
 **自称为 agentic 内核框架的 AI 系统，用于分布式 agent 协作**
 

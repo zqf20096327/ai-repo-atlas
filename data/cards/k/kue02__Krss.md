@@ -1,6 +1,6 @@
 # kue02/Krss
 
-⭐ 147 · TypeScript · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kue02/Krss) · 个人维护 · 中文 README
+⭐ 149 · TypeScript · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kue02/Krss) · 个人维护 · 中文 README
 
 **自托管 RSS 阅读器：单二进制+SQLite，内置 AI 摘要翻译**
 

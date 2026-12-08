@@ -1,6 +1,6 @@
 # PikoClaw/PikoClaw
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/PikoClaw/PikoClaw) · [官网](https://pikoclaw.com) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/PikoClaw/PikoClaw) · [官网](https://pikoclaw.com) · 组织维护
 
 **Rust 编写的开源 AI 编程 agent CLI，面向开发者**
 

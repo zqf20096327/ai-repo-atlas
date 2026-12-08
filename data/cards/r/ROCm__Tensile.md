@@ -1,6 +1,6 @@
 # ROCm/Tensile
 
-⭐ 263 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ROCm/Tensile) · [官网](https://github.com/ROCm/rocm-libraries) · 组织维护
+⭐ 263 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ROCm/Tensile) · [官网](https://github.com/ROCm/rocm-libraries) · 组织维护
 
 **已弃用：GPU 上 GEMM/张量收缩基准驱动后端库生成工具**
 

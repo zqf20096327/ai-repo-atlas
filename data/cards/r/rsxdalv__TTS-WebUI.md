@@ -1,6 +1,6 @@
 # rsxdalv/TTS-WebUI
 
-⭐ 3,323 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
+⭐ 3,323 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
 
 **聚合多款 TTS 与音乐生成模型的 Web 界面**
 

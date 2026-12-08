@@ -1,6 +1,6 @@
 # PrivateInverter/ComfyUI
 
-⭐ 208 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
+⭐ 205 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
 
 **本地运行的节点式扩散模型生成图形界面与后端**
 

@@ -1,6 +1,6 @@
 # hanlulong/openecon-data
 
-⭐ 98 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hanlulong/openecon-data) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 99 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hanlulong/openecon-data) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
 **给 AI agent 提供经济数据的 MCP 服务器与自然语言查询 Web 应用**
 

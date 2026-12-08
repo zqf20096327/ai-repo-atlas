@@ -1,6 +1,6 @@
 # garritfra/llmtee
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/garritfra/llmtee) · 个人维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/garritfra/llmtee) · 个人维护
 
 **给个人与小团队：自托管 LLM 代理，记录调用成本并设预算上限**
 

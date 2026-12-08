@@ -1,6 +1,6 @@
 # yanfei0725/dsh-qwen-paint
 
-⭐ 51 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
 
 **DSH 本机生图/视频/TTS 插件：经 ComfyUI 本地生成**
 

@@ -1,6 +1,6 @@
 # LettuceAI/app
 
-⭐ 171 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/LettuceAI/app) · [官网](https://lettuceai.app) · 组织维护
+⭐ 172 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/LettuceAI/app) · [官网](https://lettuceai.app) · 组织维护
 
 **隐私优先的本地优先 AI 角色扮演与故事创作应用**
 

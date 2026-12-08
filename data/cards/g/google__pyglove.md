@@ -1,6 +1,6 @@
 # google/pyglove
 
-⭐ 725 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/pyglove) · 组织维护
+⭐ 725 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/pyglove) · 组织维护
 
 **Python 对象操控库：符号化编程支撑 AutoML 与程序搜索**
 

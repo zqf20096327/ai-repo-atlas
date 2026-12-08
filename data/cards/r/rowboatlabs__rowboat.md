@@ -1,6 +1,6 @@
 # rowboatlabs/rowboat
 
-⭐ 18,350 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护 · 中文 README
+⭐ 18,354 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护 · 中文 README
 
 **多智能体群聊协作平台，可自托管服务器**
 

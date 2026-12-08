@@ -1,6 +1,6 @@
 # asterisk-labs/geozl
 
-⭐ 10 · C · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
+⭐ 10 · C · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
 
 **面向地球观测数据的 OpenZL 地理空间编解码扩展**
 

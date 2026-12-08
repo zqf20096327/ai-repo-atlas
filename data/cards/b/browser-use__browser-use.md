@@ -1,6 +1,6 @@
 # browser-use/browser-use
 
-⭐ 122,896 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/browser-use/browser-use) · [官网](https://browser-use.com) · 组织维护
+⭐ 122,993 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/browser-use/browser-use) · [官网](https://browser-use.com) · 组织维护
 
 **开源浏览器 Agent 基础设施：模型写 Python 驱动真实浏览器完成任务**
 

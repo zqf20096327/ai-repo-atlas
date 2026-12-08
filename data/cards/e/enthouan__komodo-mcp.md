@@ -1,6 +1,6 @@
 # enthouan/komodo-mcp
 
-⭐ 9 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/enthouan/komodo-mcp) · [官网](https://komodo-mcp.com) · 个人维护
+⭐ 9 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/enthouan/komodo-mcp) · [官网](https://komodo-mcp.com) · 个人维护
 
 **给 LLM 客户端提供 Komodo 基础设施读写工具的 Rust MCP 服务器**
 

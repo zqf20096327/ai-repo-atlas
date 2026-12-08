@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **让多台 DSH 电脑零公网 IP 加密组网共享会话的插件**
 

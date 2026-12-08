@@ -1,6 +1,6 @@
 # NiceEval/NiceEval
 
-⭐ 166 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 个人维护 · 中文 README
+⭐ 166 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 个人维护 · 中文 README
 
 **给 agent 开发者写单元测试式评测并用其对比实验**
 

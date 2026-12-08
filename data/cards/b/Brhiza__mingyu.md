@@ -1,6 +1,6 @@
 # Brhiza/mingyu
 
-⭐ 623 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Brhiza/mingyu) · [官网](https://sydf.cc) · 个人维护 · 中文 README
+⭐ 626 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Brhiza/mingyu) · [官网](https://sydf.cc) · 个人维护 · 中文 README
 
 **给命理爱好者与 AI 用户的纯本地 48 项术数排盘引擎**
 

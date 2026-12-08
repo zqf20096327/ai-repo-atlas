@@ -1,6 +1,6 @@
 # hasso5703/alzeo
 
-⭐ 294 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
+⭐ 294 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
 
 **一条命令把 DGX Spark/GB10 装成私有 AI 服务器**
 

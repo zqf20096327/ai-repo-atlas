@@ -1,6 +1,6 @@
 # oliver-kriska/scribe
 
-⭐ 71 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
+⭐ 71 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
 **开发者本地知识库：LLM 自动从代码与会话中沉淀可复用经验**
 

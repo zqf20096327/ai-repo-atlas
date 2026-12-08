@@ -1,6 +1,6 @@
 # enthouan/simplelogin-mcp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/enthouan/simplelogin-mcp) · [官网](https://simplelogin-mcp.com) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/enthouan/simplelogin-mcp) · [官网](https://simplelogin-mcp.com) · 个人维护
 
 **面向 SimpleLogin 用户的自托管 MCP 服务器：用 AI 客户端管理邮件别名**
 

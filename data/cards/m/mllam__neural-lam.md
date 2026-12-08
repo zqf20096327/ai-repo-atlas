@@ -1,6 +1,6 @@
 # mllam/neural-lam
 
-⭐ 314 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mllam/neural-lam) · [官网](https://kutt.to/mllam) · 组织维护
+⭐ 314 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mllam/neural-lam) · [官网](https://kutt.to/mllam) · 组织维护
 
 **面向研究者的区域有限域图神经网络天气预报模型库**
 

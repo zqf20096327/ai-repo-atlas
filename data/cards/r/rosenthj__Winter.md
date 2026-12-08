@@ -1,6 +1,6 @@
 # rosenthj/Winter
 
-⭐ 100 · C++ · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/rosenthj/Winter) · 个人维护
+⭐ 100 · C++ · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rosenthj/Winter) · 个人维护
 
 **UCI 国际象棋引擎：搜索加小型神经网络评估对局**
 

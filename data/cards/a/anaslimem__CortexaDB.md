@@ -1,6 +1,6 @@
 # anaslimem/CortexaDB
 
-⭐ 59 · Rust · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/anaslimem/CortexaDB) · [官网](https://cortexa-db.vercel.app) · 个人维护
+⭐ 60 · Rust · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/anaslimem/CortexaDB) · [官网](https://cortexa-db.vercel.app) · 个人维护
 
 **面向 AI agent 记忆的嵌入式向量/图/时序数据库**
 

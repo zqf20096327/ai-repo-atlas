@@ -1,6 +1,6 @@
 # joungminsung/OpenDocuments
 
-⭐ 125 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/joungminsung/OpenDocuments) · [官网](https://joungminsung.github.io/OpenDocuments/) · 个人维护 · 中文 README
+⭐ 126 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/joungminsung/OpenDocuments) · [官网](https://joungminsung.github.io/OpenDocuments/) · 个人维护 · 中文 README
 
 **自托管 RAG 平台：对组织文档做带引用的 AI 搜索**
 

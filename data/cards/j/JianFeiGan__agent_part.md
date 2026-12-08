@@ -1,6 +1,6 @@
 # JianFeiGan/agent_part
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/JianFeiGan/agent_part) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/JianFeiGan/agent_part) · 个人维护 · 中文 README
 
 **跨境电商多 Agent 系统：商品分析到 AI 文案/图/视频生成并刊登**
 

@@ -1,6 +1,6 @@
 # Loopera-ai/loopera
 
-⭐ 555 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Loopera-ai/loopera) · [官网](https://loopera.cn) · 组织维护 · 中文 README
+⭐ 556 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Loopera-ai/loopera) · [官网](https://loopera.cn) · 组织维护 · 中文 README
 
 **面向基本面量化团队的研究智能体产品（公开资料仓库，无代码）**
 

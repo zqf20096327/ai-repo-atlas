@@ -1,6 +1,6 @@
 # smartworldarafath/Local-AI
 
-⭐ 14 · Kotlin · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/smartworldarafath/Local-AI) · [官网](https://github.com/smartworldarafath/Local-AI/releases) · 个人维护
+⭐ 13 · Kotlin · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/smartworldarafath/Local-AI) · [官网](https://github.com/smartworldarafath/Local-AI/releases) · 个人维护
 
 **Android 端本地优先 AI 助手：多模型接入+本地 RAG 记忆+工具调用**
 

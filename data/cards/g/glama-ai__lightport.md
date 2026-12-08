@@ -1,6 +1,6 @@
 # glama-ai/lightport
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/glama-ai/lightport) · [官网](https://lightport.dev) · 组织维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/glama-ai/lightport) · [官网](https://lightport.dev) · 组织维护
 
 **轻量 AI 网关：把各 LLM 提供商转为 OpenAI 兼容接口**
 

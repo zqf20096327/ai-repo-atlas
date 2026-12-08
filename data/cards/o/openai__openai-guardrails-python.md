@@ -1,6 +1,6 @@
 # openai/openai-guardrails-python
 
-⭐ 273 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/openai/openai-guardrails-python) · [官网](https://guardrails.openai.com) · 组织维护
+⭐ 275 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/openai/openai-guardrails-python) · [官网](https://guardrails.openai.com) · 组织维护
 
 **给 LLM 应用加可配置安全与合规检查的 Python 护栏库**
 

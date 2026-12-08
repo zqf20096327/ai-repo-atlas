@@ -1,6 +1,6 @@
 # BindsNET/bindsnet
 
-⭐ 1,706 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/BindsNET/bindsnet) · 组织维护
+⭐ 1,706 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/BindsNET/bindsnet) · 组织维护
 
 **基于 PyTorch 的脉冲神经网络仿真库，面向 ML/RL 研究者**
 

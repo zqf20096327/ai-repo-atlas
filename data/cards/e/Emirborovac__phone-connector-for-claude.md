@@ -1,6 +1,6 @@
 # Emirborovac/phone-connector-for-claude
 
-⭐ 95 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
 
 **让 Claude Code 控制安卓手机/模拟器的插件，代管应用操作**
 

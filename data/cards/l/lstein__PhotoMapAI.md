@@ -1,6 +1,6 @@
 # lstein/PhotoMapAI
 
-⭐ 93 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lstein/PhotoMapAI) · [官网](https://lstein.github.io/PhotoMapAI/) · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lstein/PhotoMapAI) · [官网](https://lstein.github.io/PhotoMapAI/) · 个人维护 · 中文 README
 
 **本地照片收藏的 AI 语义地图浏览器与相似度搜索工具**
 

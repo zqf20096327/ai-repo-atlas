@@ -1,6 +1,6 @@
 # stellarfeline/delvewright
 
-⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/stellarfeline/delvewright) · 个人维护 · 中文 README
+⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/stellarfeline/delvewright) · 个人维护 · 中文 README
 
 **AI 生成 Minecraft 冒险地图的 Claude Code 技能：提示词进，可玩 RPG 地牢数据包出**
 

@@ -1,6 +1,6 @@
 # biforax/proxicord
 
-⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/biforax/proxicord) · [官网](https://biforax.com) · 组织维护
+⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/biforax/proxicord) · [官网](https://biforax.com) · 组织维护
 
 **面向开发者的 CPU 端向量检索引擎：无 GPU 做高召回语义搜索**
 

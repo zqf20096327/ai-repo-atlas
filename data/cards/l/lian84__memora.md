@@ -1,6 +1,6 @@
 # lian84/memora
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lian84/memora) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/lian84/memora) · 个人维护
 
 **自托管的文件优先个人 AI 助手，基于 Pi 构建**
 

@@ -1,6 +1,6 @@
 # IGNF/odeon
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/IGNF/odeon) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/IGNF/odeon) · 组织维护
 
 **面向 GIS 遥感深度学习的任务无关框架（语义分割转型中）**
 

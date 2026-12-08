@@ -1,6 +1,6 @@
 # ccfos/huatuo
 
-⭐ 1,155 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
+⭐ 1,156 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
 
 **给 Linux 内核与 AI 基础设施提供内核级可观测性**
 

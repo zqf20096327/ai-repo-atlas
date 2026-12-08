@@ -1,6 +1,6 @@
 # oracle/oracle-db-agent-sdk
 
-⭐ 8 · Python · UPL-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/oracle/oracle-db-agent-sdk) · [官网](https://docs.oracle.com/en/database/oracle/oracle-database/26/odbae/oracle-ai-database-agent-engine/overview.html) · 组织维护
+⭐ 28 · Python · UPL-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/oracle/oracle-db-agent-sdk) · [官网](https://docs.oracle.com/en/database/oracle/oracle-database/26/odbae/oracle-ai-database-agent-engine/overview.html) · 组织维护
 
 **供开发者在 Oracle AI 数据库中构建与运行 AI agent 的 Python SDK**
 

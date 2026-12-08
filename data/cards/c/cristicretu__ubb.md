@@ -1,6 +1,6 @@
 # cristicretu/ubb
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cristicretu/ubb) · [官网](https://cristicretu.github.io/ubb) · 个人维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cristicretu/ubb) · [官网](https://cristicretu.github.io/ubb) · 个人维护
 
 **计算机本科全部课程作业与考试的公开代码档案**
 

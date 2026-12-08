@@ -1,6 +1,6 @@
 # zocomputer/Zo
 
-⭐ 67 · 推送 2026-11-25 · [GitHub](https://github.com/zocomputer/Zo) · [官网](https://www.zocomputer.com) · 组织维护
+⭐ 67 · 推送 2026-12-07 · [GitHub](https://github.com/zocomputer/Zo) · [官网](https://www.zocomputer.com) · 组织维护
 
 **带 AI 能力的个人云端电脑：存储文件、连接工具并构建项目**
 

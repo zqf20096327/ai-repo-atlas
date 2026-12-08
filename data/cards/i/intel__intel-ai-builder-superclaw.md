@@ -1,6 +1,6 @@
 # intel/intel-ai-builder-superclaw
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/intel/intel-ai-builder-superclaw) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/intel/intel-ai-builder-superclaw) · 组织维护
 
 **企业本地优先的 Windows AI 代理桌面应用：本地模型+沙箱执行**
 

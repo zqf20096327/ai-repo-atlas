@@ -1,6 +1,6 @@
 # Tabish0007/Infer-broker
 
-⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Tabish0007/Infer-broker) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Tabish0007/Infer-broker) · 个人维护
 
 **K8s 上多团队自助 GPU 推理平台，带配额队列与按团队计费**
 

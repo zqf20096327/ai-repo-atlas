@@ -1,10 +1,10 @@
 # simplexai-labs/PolyStrata
 
-⭐ 2,134 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
+⭐ 2,262 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
 
-**在普通 PC 上一键运行多个大模型的本地推理服务器**
+**在自己 PC 上本地运行大型 AI 模型的推理服务器**
 
-PolyStrata 是面向 Windows/Linux 的本地 LLM 运行器，含两个推理引擎：Strata 引擎跑 Qwen3.8-Flash-Next 与 Hy4-Flash，自研引擎跑 GLM 5.3 Flash、DeepSeek V4 Flash、LFM2.5、Qwen3.6 等 13 个 MoE 模型（多为实验性）。服务器运行中可切换已装模型，在 localhost 暴露 OpenAI/Anthropic API 供应用与编码 agent 调用。各模型有明确的显卡 VRAM、RAM、磁盘与系统要求表；Windows 与 Linux 提供一键安装。
+PolyStrata 在普通 PC 上运行通常需要服务器的 AI 模型，覆盖聊天、写代码和应用/编码 Agent 对接，数据不出本机。支持十四个模型，运行在两个引擎上：Qwen3.8-Flash-Next 与 Hy4-Flash 用 Strata 项目的引擎（NVIDIA/AMD 12 GB 以上显卡），其余十三个用专为 PolyStrata 编写的引擎（ Experimental，Linux 为主，多数也支持 Windows）。Windows 与 Linux 提供一键安装，在 localhost 提供 OpenAI/Anthropic API，服务器运行中可切换已安装模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PolyStrata 是面向 Windows/Linux 的本地 LLM 运行器，含两个推理引�
 
 ## 能力要点
 
-- 两个引擎共运行 14 个模型，服务器运行中可切换
-- 在 localhost 提供 OpenAI/Anthropic 兼容 API
-- 详细的各模型显卡/RAM/磁盘/系统要求表
-- 内置 benchmark 命令可在本机测量 tokens/s
+- 两个引擎运行十四个模型，服务器运行中可切换模型
+- localhost 提供 OpenAI/Anthropic 兼容 API
+- 一键安装（Windows/Linux）
+- 内置基准测试命令与专家显存/内存占用调节参数
 
 ## 适用场景
 
-- 在没有服务器的家用 PC 上运行大模型对话与代码生成
-- 为 Claude Code 等编码 agent 提供本地模型后端
-- 数据不出本机的私有部署推理
+- 在无服务器的个人电脑上运行大模型聊天与代码生成
+- 为本地的编码 Agent（如 Claude Code）提供 API 后端
+- 在 8 GB 显存的笔记本上按量化规格运行较小模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ PolyStrata 是面向 Windows/Linux 的本地 LLM 运行器，含两个推理引�
 
 > L18: PolyStrata runs large AI models on a normal PC, models that usually need a server. They chat, write code and work
 > L21: It runs fourteen models, on two engines:
-> L26: The other thirteen run on an engine written for PolyStrata, with one NVIDIA card or two: on Linux, and all but GLM 
+> L24:  12 GB or more, on Windows or Linux. It also reads pictures. Its engine is the Strata project's, unchanged.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bc46c1935bd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `951ff1d35fe1` · [字段定义](../../DATASET.md)*

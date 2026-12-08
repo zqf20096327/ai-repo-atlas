@@ -1,6 +1,6 @@
 # kogakure/hotaru
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/kogakure/hotaru) · [官网](https://hotaru.rocks) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kogakure/hotaru) · [官网](https://hotaru.rocks) · 个人维护
 
 **自托管 RSS 阅读器：按 Signal/Facts/Hype 打分排序信息流**
 

@@ -1,6 +1,6 @@
 # microblink/blinkid-flutter
 
-⭐ 84 · Dart · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-flutter) · 组织维护
+⭐ 85 · Dart · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-flutter) · 组织维护
 
 **为 Flutter 跨平台应用提供证件扫描的插件**
 

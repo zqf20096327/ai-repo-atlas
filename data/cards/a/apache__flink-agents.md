@@ -1,6 +1,6 @@
 # apache/flink-agents
 
-⭐ 500 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/apache/flink-agents) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
+⭐ 500 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/apache/flink-agents) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
 
 **基于 Apache Flink 的 Agentic AI 框架，供分布式场景构建多 agent**
 

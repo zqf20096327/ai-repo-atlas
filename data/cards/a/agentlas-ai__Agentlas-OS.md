@@ -1,10 +1,10 @@
 # agentlas-ai/Agentlas-OS
 
-⭐ 1,410 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/agentlas-ai/Agentlas-OS) · [官网](https://agentlas.cloud) · 组织维护
+⭐ 1,410 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentlas-ai/Agentlas-OS) · [官网](https://agentlas.cloud) · 组织维护 · 中文 README
 
-**让开发者在常用编程助手中构建、共享与调度 AI agent 包**
+**在现有编码助手中构建、共享与调度 AI agent 的运行时**
 
-一套运行在本机的 agent 构建与编排系统：通过三条命令（build/cloud/network）把对话或需求打包成符合 package-contract.json 契约的 agent 包，由契约 scaffold 与 verify 机制检查缺失项；包可在 Claude Code、Codex、Cursor 等 MCP host 中运行。模型由用户已有助手提供，本机引擎不运行模型；记忆保存在本地 SQLite，可用桌面端与手机 App 管理 agent。需要 Python 3、curl、tar，macOS/Linux 已验证。
+以脚本安装的本地运行时加三条斜杠命令（/agentlas-build、/agentlas-cloud、/agentlas-network）嵌入 Claude Code、Codex、Cursor 等编码助手：由宿主模型编写 agent 包，本地引擎按 package-contract.json 契约用 scaffold/verify 检查缺漏；支持上传至自有 Cloud 或从公共 Agent Hub 查找与调用 agent。本地记忆存于 SQLite，可关闭。提供 macOS/Windows/Linux 桌面端与 iOS/Android 应用（手机端内置本地小模型）。Windows 宿主会话标注为未验证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三条命令构建/上传/调度 agent 包，契约校验由本地引擎完成
-- 同一 agent 包可在 Claude Code、Codex、Cursor 等 MCP host 运行
-- 本地 SQLite 记忆（全文检索加小型本地嵌入）
-- 提供桌面应用（macOS/Windows/Linux）与手机 App，手机端内置离线运行的小型 AI
+- 三条命令将对话/请求打包为可安装、可跨宿主运行的 agent 包
+- 契约检查机制：contract scaffold 布文件、contract verify 列出未填补缺漏
+- 同一包格式可在 Claude Code/Codex/Cursor/OpenCode 等 MCP 宿主运行
+- 本地 SQLite 记忆（全文检索加本地嵌入），可开关
 
 ## 适用场景
 
-- 把调好的提示词固化成可安装、可分享的 agent 包
-- 在多个编程助手之间复用同一套 agent 配置
-- 通过 Hub 查找并调用社区公开的 agent
+- 把调试好的提示词封装成团队可复用的 agent 包
+- 跨多个编码助手宿主复用同一批 agent，不随模型切换重写
+- 从公共 Hub 查找并调用他人发布的 agent
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Build, share, and staff AI agents from the coding assistant you already use.
-> L130: - **Your model writes, the engine checks.** The engine never runs a model. Your
-> L133: - **One package format.** `package-contract.json` defines the files every
+> L20:  Build, share, and staff AI agents from the coding assistant you already use.
+> L145: - **Your model writes, the engine checks.** The engine never runs a model. Your
+> L148: - **One package format.** `package-contract.json` defines the files every
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a5f9488a7d69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `abc485c91b5f` · [字段定义](../../DATASET.md)*

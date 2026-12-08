@@ -1,6 +1,6 @@
 # sinanuozdemir/ai-experiments
 
-⭐ 16 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/sinanuozdemir/ai-experiments) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/sinanuozdemir/ai-experiments) · 个人维护
 
 **个人 AI/ML 实验合集：可复现的探索型 notebook 仓库**
 

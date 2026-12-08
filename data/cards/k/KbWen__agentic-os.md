@@ -1,6 +1,6 @@
 # KbWen/agentic-os
 
-⭐ 249 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KbWen/agentic-os) · [官网](https://www.kbwen.com/tags/agentic-os/) · 个人维护 · 中文 README
+⭐ 250 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KbWen/agentic-os) · [官网](https://www.kbwen.com/tags/agentic-os/) · 个人维护 · 中文 README
 
 **AI 编码 agent 的治理层：强制门控工作流与证据校验**
 

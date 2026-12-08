@@ -1,6 +1,6 @@
 # skp-kz/bilem.ai
 
-⭐ 10 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/skp-kz/bilem.ai) · [官网](https://bilem.ai) · 组织维护
+⭐ 10 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/skp-kz/bilem.ai) · [官网](https://bilem.ai) · 组织维护
 
 **把哈萨克斯坦 1C 会计账套接入 AI 助手的 Windows MCP 服务**
 

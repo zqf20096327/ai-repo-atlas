@@ -1,6 +1,6 @@
 # BlazeStudio/HH-Auto-Response
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/BlazeStudio/HH-Auto-Response) · [官网](https://blazestudio.github.io/HH-Auto-Response/) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/BlazeStudio/HH-Auto-Response) · [官网](https://blazestudio.github.io/HH-Auto-Response/) · 个人维护
 
 **面向求职者的 hh.ru 自动投递桌面工具：AI 写信、填问卷、处理聊天**
 

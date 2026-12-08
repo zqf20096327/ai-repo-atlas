@@ -1,6 +1,6 @@
 # InternLM/xtuner
 
-⭐ 5,223 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 5,223 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
 **面向超大规模 MoE 模型的 LLM 训练引擎**
 

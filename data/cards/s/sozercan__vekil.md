@@ -1,6 +1,6 @@
 # sozercan/vekil
 
-⭐ 23 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
 
 **本地 AI 网关：用统一端点代理多上游模型服务**
 

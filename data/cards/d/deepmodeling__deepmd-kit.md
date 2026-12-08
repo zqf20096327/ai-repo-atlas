@@ -1,6 +1,6 @@
 # deepmodeling/deepmd-kit
 
-⭐ 2,099 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/deepmodeling/deepmd-kit) · [官网](https://docs.deepmodeling.com/projects/deepmd/) · 组织维护 · 中文 README
+⭐ 2,100 · Python · LGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/deepmodeling/deepmd-kit) · [官网](https://docs.deepmodeling.com/projects/deepmd/) · 组织维护 · 中文 README
 
 **面向分子动力学的深度势能模型训练与部署工具包**
 

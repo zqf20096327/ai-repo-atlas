@@ -1,6 +1,6 @@
 # KGupta171025/KALKI-1.5
 
-⭐ 10 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/KGupta171025/KALKI-1.5) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KGupta171025/KALKI-1.5) · 个人维护
 
 **面向企业的多智能体智能操作系统：整合 LLM、RAG 与防御性安全**
 

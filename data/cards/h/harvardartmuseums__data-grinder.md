@@ -1,6 +1,6 @@
 # harvardartmuseums/data-grinder
 
-⭐ 17 · Python · 推送 2026-12-04 · [GitHub](https://github.com/harvardartmuseums/data-grinder) · 组织维护
+⭐ 17 · Python · 推送 2026-12-07 · [GitHub](https://github.com/harvardartmuseums/data-grinder) · 组织维护
 
 **将图像并行送入多个第三方视觉/LLM 服务提取元数据的脚本与 API 服务**
 

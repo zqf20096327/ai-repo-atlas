@@ -1,6 +1,6 @@
 # GBeurier/nirs4all
 
-⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GBeurier/nirs4all) · 组织维护
+⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/GBeurier/nirs4all) · 组织维护
 
 **近红外光谱数据建模与预测的 Python 库**
 

@@ -1,6 +1,6 @@
 # umstek/zero-shot-ie-bench
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/umstek/zero-shot-ie-bench) · [官网](https://zsib.umstek.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/umstek/zero-shot-ie-bench) · [官网](https://zsib.umstek.com) · 个人维护
 
 **零样本信息抽取与分类基准：评测 88 个模型并公开榜单**
 

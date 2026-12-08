@@ -1,6 +1,6 @@
 # hsbaoyin/AIagent98
 
-⭐ 3 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hsbaoyin/AIagent98) · 个人维护 · 中文 README
+⭐ 3 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hsbaoyin/AIagent98) · [官网](https://hsbaoyin.github.io/AIagent98/) · 个人维护 · 中文 README
 
 **给 Windows 98 用户：本地运行的 AI agent 客户端，可操作文件与命令行**
 

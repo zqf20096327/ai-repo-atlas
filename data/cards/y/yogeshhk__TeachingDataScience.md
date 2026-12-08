@@ -1,6 +1,6 @@
 # yogeshhk/TeachingDataScience
 
-⭐ 306 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yogeshhk/TeachingDataScience) · 个人维护
+⭐ 306 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yogeshhk/TeachingDataScience) · 个人维护
 
 **面向教师与学习者的 AI/数据科学开源 LaTeX 课程讲义**
 

@@ -1,6 +1,6 @@
 # AMRITO-KUNDU/llmscribe
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
 
 **为 AI coding agent 提供跨平台结构化文件系统操作的 MCP 服务器**
 

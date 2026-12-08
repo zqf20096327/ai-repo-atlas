@@ -1,6 +1,6 @@
 # dsphper/lanhu-mcp
 
-⭐ 2,630 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dsphper/lanhu-mcp) · 个人维护 · 中文 README
+⭐ 2,632 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dsphper/lanhu-mcp) · 个人维护 · 中文 README
 
 **给 AI 编程工具接入蓝湖需求文档与设计稿的 MCP 服务器**
 

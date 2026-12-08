@@ -1,6 +1,6 @@
 # jnamaya/SAFi
 
-⭐ 73 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护 · 中文 README
+⭐ 73 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护 · 中文 README
 
 **AI agent 治理网关：实时策略管控、工具调用审核与审计留痕**
 

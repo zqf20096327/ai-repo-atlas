@@ -1,6 +1,6 @@
 # Haruno19/kuri
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Haruno19/kuri) · 个人维护
+⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Haruno19/kuri) · 个人维护
 
 **macOS 原生本地优先 LLM 客户端：对话、思考并在沙盒中执行操作**
 

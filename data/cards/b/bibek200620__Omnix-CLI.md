@@ -1,6 +1,6 @@
 # bibek200620/Omnix-CLI
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bibek200620/Omnix-CLI) · [官网](https://www.omni-x.co.in/cli) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bibek200620/Omnix-CLI) · [官网](https://www.omni-x.co.in/cli) · 个人维护
 
 **终端 AI 编码代理：从目标生成架构、计划与代码**
 

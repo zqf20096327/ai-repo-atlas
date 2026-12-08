@@ -1,6 +1,6 @@
 # cqfn/aibolit-mcp-server
 
-⭐ 27 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/cqfn/aibolit-mcp-server) · [官网](https://www.npmjs.com/package/aibolit-mcp-server) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cqfn/aibolit-mcp-server) · [官网](https://www.npmjs.com/package/aibolit-mcp-server) · 组织维护
 
 **把 Aibolit Java 静态分析接入 AI Agent 的 MCP 服务器**
 

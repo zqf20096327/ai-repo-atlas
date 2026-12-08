@@ -1,6 +1,6 @@
 # tancheng33/tingo
 
-⭐ 52 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
+⭐ 53 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
 **Mac 本地优先会议纪要应用：录音离线转写并生成可溯源纪要**
 

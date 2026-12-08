@@ -1,6 +1,6 @@
 # aouicher/graphmind
 
-⭐ 219 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aouicher/graphmind) · [官网](https://getgraphmind.com) · 个人维护
+⭐ 220 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aouicher/graphmind) · [官网](https://getgraphmind.com) · 个人维护
 
 **把代码库建成知识图谱供 AI 助手查询与记忆的本地 MCP 工具集**
 

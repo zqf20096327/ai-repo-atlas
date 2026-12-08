@@ -1,6 +1,6 @@
 # Jim137/qkan
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
 
 **为研究者提供量子启发 KAN 网络的 PyTorch 实现库**
 

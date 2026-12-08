@@ -1,6 +1,6 @@
 # EverMind-AI/Raven
 
-⭐ 6,433 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护
+⭐ 6,446 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护
 
 **多智能体编排平台：协调多个 agent 完成复杂任务**
 

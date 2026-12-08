@@ -1,6 +1,6 @@
 # ajtgjmdjp/edinet-mcp
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ajtgjmdjp/edinet-mcp) · [官网](https://pypi.org/project/edinet-mcp/) · 个人维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ajtgjmdjp/edinet-mcp) · [官网](https://pypi.org/project/edinet-mcp/) · 个人维护 · 中文 README
 
 **日本 EDINET 财务披露的 XBRL 解析库与 MCP 服务器**
 

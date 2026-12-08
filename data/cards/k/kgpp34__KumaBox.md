@@ -1,6 +1,6 @@
 # kgpp34/KumaBox
 
-⭐ 66 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
+⭐ 68 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
 **面向 agent 与不可信负载的 microVM 沙箱运行时**
 

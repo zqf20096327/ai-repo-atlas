@@ -1,6 +1,6 @@
 # ontomato-ai/OntoPlato
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
 
 **面向企业的开源本体平台：治理数据身份权限并用 Agent 查询分析**
 

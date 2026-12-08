@@ -1,6 +1,6 @@
 # enclavum/otaku
 
-⭐ 171 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://otaku.sh) · 组织维护
+⭐ 172 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://otaku.sh) · 组织维护
 
 **本地运行的角色扮演与创意写作 LLM 前端**
 

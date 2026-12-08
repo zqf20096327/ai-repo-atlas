@@ -1,6 +1,6 @@
 # bug-ops/mcp-execution
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
 **把 MCP 服务器生成为 TypeScript SDK，减少模型上下文占用**
 

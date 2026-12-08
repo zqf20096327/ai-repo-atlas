@@ -1,6 +1,6 @@
 # kenfox0115/CastWorkshop
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/kenfox0115/CastWorkshop) · [官网](https://castworkshop.com) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/kenfox0115/CastWorkshop) · [官网](https://castworkshop.com) · 个人维护
 
 **本地 AI 角色工作室：持久角色生成对话、图像与视频**
 

@@ -1,6 +1,6 @@
 # bts-io/codehawk
 
-⭐ 61 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
+⭐ 83 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
 
 **在自家 GitHub Actions 中运行的 AI PR 审查与安全扫描工具**
 

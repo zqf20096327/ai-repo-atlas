@@ -1,6 +1,6 @@
 # frangelbarrera/Awesome-Hacking-with-AI
 
-⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
 
 **面向安全从业者的 AI 安全资源策展指南（双向：AI 助攻安全/AI 自身安全）**
 

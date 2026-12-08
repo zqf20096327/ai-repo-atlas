@@ -1,6 +1,6 @@
 # yaoleifly/ai-stock-pool
 
-⭐ 114 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://stocks.mastersgo.cc) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://stocks.mastersgo.cc) · 个人维护 · 中文 README
 
 **AI 产业链美股/A股股票池研究工作台：图谱、发现与政策压力**
 

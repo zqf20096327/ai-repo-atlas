@@ -1,6 +1,6 @@
 # hackertech142/liya-ai-workstation
 
-⭐ 12 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/hackertech142/liya-ai-workstation) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hackertech142/liya-ai-workstation) · 个人维护
 
 **桌面端 agentic AI 助手工作站：长期记忆+多智能体+本地视觉**
 

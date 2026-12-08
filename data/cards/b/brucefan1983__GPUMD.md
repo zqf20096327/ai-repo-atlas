@@ -1,6 +1,6 @@
 # brucefan1983/GPUMD
 
-⭐ 877 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护 · 中文 README
+⭐ 879 · Cuda · 推送 2026-12-07 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护 · 中文 README
 
 **GPU 上的分子动力学模拟软件包，供科研人员模拟材料性质**
 

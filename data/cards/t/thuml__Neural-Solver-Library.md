@@ -1,6 +1,6 @@
 # thuml/Neural-Solver-Library
 
-⭐ 351 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/thuml/Neural-Solver-Library) · 组织维护
+⭐ 352 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/thuml/Neural-Solver-Library) · 组织维护
 
 **神经 PDE 求解器的基准评测与复现代码库**
 

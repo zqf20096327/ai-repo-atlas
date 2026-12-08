@@ -1,10 +1,10 @@
 # coroot/coroot
 
-⭐ 8,043 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/coroot/coroot) · [官网](https://coroot.com) · 组织维护
+⭐ 8,045 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/coroot/coroot) · [官网](https://coroot.com) · 组织维护
 
-**给运维/开发者的开源可观测性工具，AI 定位根因**
+**为云原生团队提供无侵入可观测性与 AI 根因分析**
 
-Coroot 是开源的可观测性与 APM 工具，面向运维与开发团队。基于 eBPF 实现零侵入采集指标、日志、链路追踪与持续性能剖析，提供服务地图、预定义检查、SLO 跟踪与告警，并支持部署跟踪与按应用维度的云成本监控（AWS/GCP/Azure）。其 AI 能力用于根因分析：自动识别问题并在告警中汇总相关检查结果。以 Docker 容器或 Kubernetes 部署方式运行，另有 Coroot Enterprise 版本。
+面向 Kubernetes/微服务环境的开源可观测性与 APM 平台：通过 eBPF 自动采集指标、日志、追踪与持续性能剖析数据，无需修改应用代码即可生成覆盖全系统的服务地图；内置预定义巡检与应用健康摘要、SLO 追踪与告警聚合、日志模式聚类（基于 ClickHouse 检索）、一键性能剖析、部署跟踪与云成本监控。AI 部分体现为基于这些巡检结果的根因分析。可通过 Docker 容器运行或部署到 Kubernetes 集群，另有企业版与在线演示。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Coroot 是开源的可观测性与 APM 工具，面向运维与开发团队。�
 
 ## 能力要点
 
-- eBPF 零侵入采集指标、日志、追踪与剖析
-- 预定义检查自动审计应用，SLO 违例汇总为单一告警
-- 部署跟踪：自动发现并对比每次发布的性能变化
-- 按应用粒度的云成本监控
+- 基于 eBPF 的零侵入数据采集：指标、日志、追踪与剖析自动获取
+- 预定义巡检自动识别问题，SLO 告警聚合为单条通知
+- 日志模式聚类与日志-追踪关联，检索基于 ClickHouse
+- 部署跟踪：自动比对每次发布与上一版本的表现
 
 ## 适用场景
 
-- 监控 Kubernetes 集群中微服务的健康与 SLO
-- 排查异常请求的分布式链路与代码级性能剖析
-- 跟踪每次部署带来的性能与成本变化
+- 统一监控微服务集群的指标、日志与分布式追踪
+- 服务不满足 SLO 时收到聚合的根因排查结果
+- 排查 CPU/内存异常尖峰并定位到代码行
+- 按应用维度跟踪云成本变化
 
 ## 场景标签
 
- · 领域:运维/可观测性
+ · 领域:云原生/可观测性运维
 
 ## 证据(README 行号)
 
 > L6: ## Open-source observability augmented with actionable insights
 > L15: * Metrics, logs, traces, and profiles are gathered automatically by using eBPF
+> L46: * Coroot can automatically identify over 80% of issues
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `c5139430635f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `45937c13b614` · [字段定义](../../DATASET.md)*

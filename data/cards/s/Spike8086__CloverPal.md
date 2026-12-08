@@ -1,6 +1,6 @@
 # Spike8086/CloverPal
 
-⭐ 25 · HTML · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
+⭐ 26 · HTML · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
 
 **安卓全离线 LLM 客户端，支持多角色角色扮演与语音输入**
 

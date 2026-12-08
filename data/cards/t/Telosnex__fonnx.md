@@ -1,6 +1,6 @@
 # Telosnex/fonnx
 
-⭐ 297 · Dart · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Telosnex/fonnx) · [官网](https://telosnex.github.io/fonnx/) · 组织维护
+⭐ 297 · Dart · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Telosnex/fonnx) · [官网](https://telosnex.github.io/fonnx/) · 组织维护
 
 **在 Flutter 全平台本地运行 ONNX 模型的库**
 

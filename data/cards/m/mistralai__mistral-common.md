@@ -1,6 +1,6 @@
 # mistralai/mistral-common
 
-⭐ 974 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mistralai/mistral-common) · 组织维护
+⭐ 974 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mistralai/mistral-common) · 组织维护
 
 **Mistral 模型官方推理预处理库：分词与请求校验**
 

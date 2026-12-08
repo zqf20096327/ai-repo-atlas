@@ -1,6 +1,6 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
 
 **给开发者的本地任务助手：编排 12 个编码 agent 协作**
 

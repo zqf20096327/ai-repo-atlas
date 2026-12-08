@@ -1,6 +1,6 @@
 # xflops/flame
 
-⭐ 58 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xflops/flame) · [官网](https://xflops.io) · 组织维护
+⭐ 58 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xflops/flame) · [官网](https://xflops.io) · 组织维护
 
 **面向 AI Agent、强化学习等弹性工作负载的分布式运行引擎**
 

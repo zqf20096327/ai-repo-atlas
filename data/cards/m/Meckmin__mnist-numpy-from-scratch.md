@@ -1,6 +1,6 @@
 # Meckmin/mnist-numpy-from-scratch
 
-⭐ 7 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Meckmin/mnist-numpy-from-scratch) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Meckmin/mnist-numpy-from-scratch) · 个人维护
 
 **仅用 NumPy 从零实现 MNIST 手写数字识别神经网络**
 

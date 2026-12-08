@@ -1,6 +1,6 @@
 # Sceeps/entrolut
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Sceeps/entrolut) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 LLM 提供亚 1-bit 压缩格式与 CUDA GEMV 推理引擎**
 
@@ -11,7 +11,7 @@ EntroLUT 提供训练后压缩格式 .elut 与融合 CUDA GEMV 推理引擎：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

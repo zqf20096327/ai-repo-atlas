@@ -1,6 +1,6 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 455 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · 组织维护 · 中文 README
+⭐ 458 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 运行时策展的插件与技能清单**
 

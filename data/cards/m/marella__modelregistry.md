@@ -1,6 +1,6 @@
 # marella/modelregistry
 
-⭐ 25 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marella/modelregistry) · [官网](https://modelregistry.io) · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/marella/modelregistry) · [官网](https://modelregistry.io) · 个人维护
 
 **开源 AI 模型的去中心化分发注册目录**
 

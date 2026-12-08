@@ -1,6 +1,6 @@
 # Tencent/workrally
 
-⭐ 227 · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/Tencent/workrally) · [官网](https://workrally.qq.com/) · 组织维护 · 中文 README
+⭐ 228 · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/Tencent/workrally) · [官网](https://workrally.qq.com/) · 组织维护 · 中文 README
 
 **给 AI Agent 调用 AIGC 漫剧视频创作流程的 CLI 技能集**
 

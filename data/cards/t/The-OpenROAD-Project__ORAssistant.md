@@ -1,6 +1,6 @@
 # The-OpenROAD-Project/ORAssistant
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
 
 **OpenROAD EDA 工具的 RAG 问答助手，解答文档与常见问题**
 

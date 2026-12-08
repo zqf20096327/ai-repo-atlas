@@ -1,6 +1,6 @@
 # RyderAsKing/Winku
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RyderAsKing/Winku) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/RyderAsKing/Winku) · 个人维护
 
 **屏幕边缘常驻的双眼桌面 AI 助手：按键输入/长按说话，看屏代操作**
 

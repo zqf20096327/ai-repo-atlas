@@ -1,6 +1,6 @@
 # lynote-ai/humanize-text
 
-⭐ 3,473 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lynote-ai/humanize-text) · [官网](https://lynote.ai/ai-humanizer) · 组织维护 · 中文 README
+⭐ 3,474 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lynote-ai/humanize-text) · [官网](https://lynote.ai/ai-humanizer) · 组织维护 · 中文 README
 
 **开发者用的开源 AI 文本人性化改写管道，含完整步骤追踪**
 

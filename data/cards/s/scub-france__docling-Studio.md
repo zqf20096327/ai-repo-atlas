@@ -1,6 +1,6 @@
 # scub-france/docling-Studio
 
-⭐ 284 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
+⭐ 283 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
 
 **给 AI agent 提供 PDF 精确检索与引用的 MCP 文档服务**
 

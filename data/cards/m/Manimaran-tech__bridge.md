@@ -1,6 +1,6 @@
 # Manimaran-tech/bridge
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护
 
 **把本地代码目录安全接入网页版 AI 客户端的 MCP 工具**
 

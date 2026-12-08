@@ -1,6 +1,6 @@
 # yologdev/yopedia
 
-⭐ 77 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/yologdev/yopedia) · [官网](https://yologdev.github.io/yopedia/) · 组织维护
+⭐ 77 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/yologdev/yopedia) · [官网](https://yologdev.github.io/yopedia/) · 组织维护
 
 **人类与 agent 共读共写的开源 wiki，由多个 AI agent 自主构建维护**
 

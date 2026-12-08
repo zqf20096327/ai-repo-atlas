@@ -1,6 +1,6 @@
 # sparklyr/sparklyr
 
-⭐ 970 · R · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sparklyr/sparklyr) · [官网](https://spark.posit.co/) · 组织维护
+⭐ 971 · R · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sparklyr/sparklyr) · [官网](https://spark.posit.co/) · 组织维护
 
 **R 语言接入 Apache Spark 的接口包，用于分布式数据处理与建模**
 

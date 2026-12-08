@@ -1,6 +1,6 @@
 # Krocean/XLHTML-BD
 
-⭐ 12 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
+⭐ 13 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
 
 **AI 技能：把 HTML 嵌入 Excel 工作表并与单元格双向绑定**
 

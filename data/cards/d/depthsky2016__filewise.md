@@ -1,6 +1,6 @@
 # depthsky2016/filewise
 
-⭐ 20 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
 
 **Mac 本机读文件内容并批量生成可读文件名的管理器**
 

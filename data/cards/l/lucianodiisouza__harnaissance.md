@@ -1,6 +1,6 @@
 # lucianodiisouza/harnaissance
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lucianodiisouza/harnaissance) · [官网](https://apps.oprimo.dev) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lucianodiisouza/harnaissance) · [官网](https://apps.oprimo.dev) · 个人维护
 
 **自托管的 coding agent 编排器：把任务分派给 Claude Code 等执行**
 

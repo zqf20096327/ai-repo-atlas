@@ -1,6 +1,6 @@
 # archie0732/healthy-diet-ai-agent
 
-⭐ 556 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/archie0732/healthy-diet-ai-agent) · 个人维护 · 中文 README
+⭐ 554 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/archie0732/healthy-diet-ai-agent) · 个人维护 · 中文 README
 
 **营养建议 AI agent 与版本感知 RAG 检索研究后端**
 

@@ -1,10 +1,10 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 14,797 · JavaScript · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 个人维护
+⭐ 14,862 · JavaScript · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
 
-**永久免费额度 LLM API 清单：按厂商列出密钥入口与模型限额**
+**永久免费 LLM API 清单：供开发者按免费额度选择接口**
 
-Awesome 系列清单，收录提供永久免费层的文本推理 LLM API，按厂商自营 API 与第三方推理平台两类组织。每条目给出 API key 获取页面链接、native 与 OpenAI 兼容 base URL、模型表的上下文长度/最大输出/模态/速率限制，并标注是否需信用卡、验证方式与地区。清单由 manifest.build 赞助维护，LLM7.io 等条目注明免费通道可能随时终止。
+收录提供永久免费层级的 LLM 文本推理 API 的清单，按 Provider APIs（模型训练方自营）与 Inference providers（第三方托管开源权重模型）两类组织；每个条目列出获取 API key 的链接、Base URL、模型上下文长度、最大输出、模态与速率限制，并注明是否需要信用卡、地区限制与商业化条款。多数提供商提供 OpenAI 兼容端点。清单由 manifest.build 赞助维护。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Awesome 系列清单，收录提供永久免费层的文本推理 LLM API，按�
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条免费 API 附密钥申请页、base URL 与速率限制表
-- 区分厂商自营 API 与第三方推理平台两类
-- 标注各条目的信用卡/手机/实名验证要求与地区
-- 注明 OpenAI 兼容端点与原生端点可共存
+- 按 Provider APIs 与 Inference providers 两类组织条目
+- 每条记录 Base URL、上下文长度、最大输出、模态与速率限制
+- 标注多数提供商的 OpenAI 兼容端点
+- 标注信用卡要求、地区与商用限制条款
 
 ## 适用场景
 
-- 为个人项目挑选有永久免费额度的 LLM API
-- 对比各家免费层速率限制与模型上下文长度
-- 查找 OpenAI 兼容格式的免费推理端点
+- 为个人项目挑选不收费的 LLM API 并注册 API key
+- 按速率限制与上下文长度对比各免费 API 额度
+- 查找 OpenAI 兼容端点的免费推理服务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Awesome 系列清单，收录提供永久免费层的文本推理 LLM API，按�
 ## 证据(README 行号)
 
 > L9:  LLM APIs with permanent free tiers for text inference.
-> L71: APIs run by the companies that train or fine-tune the models themselves.
+> L75: ## Provider APIs
+> L146: Third-party platforms that host open-weight models from various sources.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ce414761628d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f1040266ec3a` · [字段定义](../../DATASET.md)*

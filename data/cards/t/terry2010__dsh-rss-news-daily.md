@@ -1,6 +1,6 @@
 # terry2010/dsh-rss-news-daily
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
 
 **dsh 新闻插件：RSS 聚合订阅 + AI 每日精选与翻译**
 

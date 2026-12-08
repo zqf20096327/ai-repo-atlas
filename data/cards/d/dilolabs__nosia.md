@@ -1,6 +1,6 @@
 # dilolabs/nosia
 
-⭐ 213 · Ruby · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dilolabs/nosia) · [官网](https://hub.docker.com/r/dilolabs/nosia) · 组织维护
+⭐ 213 · Ruby · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dilolabs/nosia) · [官网](https://hub.docker.com/r/dilolabs/nosia) · 组织维护
 
 **自托管 AI RAG + MCP 平台：在私有数据上运行 AI 模型**
 

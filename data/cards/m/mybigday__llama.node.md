@@ -1,6 +1,6 @@
 # mybigday/llama.node
 
-⭐ 23 · C++ · 推送 2026-12-02 · [GitHub](https://github.com/mybigday/llama.node) · 个人维护
+⭐ 23 · C++ · 推送 2026-12-07 · [GitHub](https://github.com/mybigday/llama.node) · 个人维护
 
 **llama.cpp 的 Node.js 绑定，供 Node 与浏览器运行 LLaMA 模型**
 

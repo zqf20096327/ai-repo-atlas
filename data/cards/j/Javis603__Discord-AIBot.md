@@ -1,6 +1,6 @@
 # Javis603/Discord-AIBot
 
-⭐ 206 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Javis603/Discord-AIBot) · [官网](https://discord.gg/HmdNVVvw5P) · 个人维护 · 中文 README
+⭐ 204 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Javis603/Discord-AIBot) · [官网](https://discord.gg/HmdNVVvw5P) · 个人维护 · 中文 README
 
 **Discord 多模型 AI 助手机器人：对话、画图、搜索**
 

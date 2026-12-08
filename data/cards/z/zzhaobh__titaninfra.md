@@ -1,6 +1,6 @@
 # zzhaobh/titaninfra
 
-⭐ 27 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
+⭐ 27 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
 
 **基于 TorchTitan 的 LLM 全栈训练框架：预训练/SFT/CPT/RL 统一 API**
 

@@ -1,6 +1,6 @@
 # MechaCritter/Python-Visual-Similarity
 
-⭐ 22 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/MechaCritter/Python-Visual-Similarity) · [官网](https://mechacritter.github.io/Python-Visual-Similarity/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MechaCritter/Python-Visual-Similarity) · [官网](https://mechacritter.github.io/Python-Visual-Similarity/) · 个人维护
 
 **面向图像检索与聚类的图像相似度计算库（传统+深度方法）**
 

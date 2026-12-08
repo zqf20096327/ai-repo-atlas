@@ -1,6 +1,6 @@
 # treeverse/vscode-dvc
 
-⭐ 218 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/treeverse/vscode-dvc) · [官网](https://marketplace.visualstudio.com/items?itemName=lakefs.lakefs-dvc) · 组织维护
+⭐ 218 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/treeverse/vscode-dvc) · [官网](https://marketplace.visualstudio.com/items?itemName=lakefs.lakefs-dvc) · 组织维护
 
 **VS Code 扩展：在 IDE 内追踪与可视化 DVC 管理的 ML 实验**
 

@@ -1,6 +1,6 @@
 # mikenguyen13/data_analysis
 
-⭐ 101 · TeX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
+⭐ 101 · TeX · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
 
 **面向零基础读者的数据分析/因果推断 R 语言开源教材**
 

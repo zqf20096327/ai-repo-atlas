@@ -1,6 +1,6 @@
 # Black0S/Comfy-Launcher-MultiOS
 
-⭐ 11 · Shell · 推送 2026-07-09 · [GitHub](https://github.com/Black0S/Comfy-Launcher-MultiOS) · 个人维护
+⭐ 12 · Shell · 推送 2026-07-09 · [GitHub](https://github.com/Black0S/Comfy-Launcher-MultiOS) · 个人维护
 
 **Linux/macOS 上一键安装、启动、更新 ComfyUI 的 Bash 脚本**
 

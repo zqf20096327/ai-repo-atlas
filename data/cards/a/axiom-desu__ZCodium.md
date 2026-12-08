@@ -1,6 +1,6 @@
 # axiom-desu/ZCodium
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/axiom-desu/ZCodium) · [官网](https://axiom-desu.github.io/ZCodium/) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/axiom-desu/ZCodium) · [官网](https://axiom-desu.github.io/ZCodium/) · 个人维护 · 中文 README
 
 **ZCode AI 编程工作台的社区 fork：补全官方包独有功能**
 

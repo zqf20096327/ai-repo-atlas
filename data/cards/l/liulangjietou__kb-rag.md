@@ -1,6 +1,6 @@
 # liulangjietou/kb-rag
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/liulangjietou/kb-rag) · 个人维护 · 中文 README
+⭐ 27 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/liulangjietou/kb-rag) · 个人维护 · 中文 README
 
 **自托管企业知识库/RAG 系统：文档接入、混合检索与有据问答**
 

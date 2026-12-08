@@ -1,6 +1,6 @@
 # Blue0w/VLA-Step-by-Step
 
-⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
 
 **面向非 AI 专业人士的从零搭建 VLA 模型动手教程**
 

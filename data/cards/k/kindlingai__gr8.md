@@ -1,6 +1,6 @@
 # kindlingai/gr8
 
-⭐ 95 · Cuda · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kindlingai/gr8) · 组织维护
+⭐ 96 · Cuda · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kindlingai/gr8) · 组织维护
 
 **在消费级硬件（DGX Spark）上本地运行大模型的 CUDA 推理引擎**
 

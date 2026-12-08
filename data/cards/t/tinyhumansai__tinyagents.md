@@ -1,6 +1,6 @@
 # tinyhumansai/tinyagents
 
-⭐ 140 · Rust · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/tinyhumansai/tinyagents) · [官网](https://github.com/tinyhumansai/tinyagents/wiki) · 组织维护
+⭐ 140 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tinyhumansai/tinyagents) · [官网](https://github.com/tinyhumansai/tinyagents/wiki) · 组织维护
 
 **Rust 语言的 provider 中立 agent 框架，供 Rust 服务构建可恢复的模型/工具循环**
 

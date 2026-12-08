@@ -1,6 +1,6 @@
 # wahidmukhtar76/stable-diffusion-guide
 
-⭐ 118 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
+⭐ 118 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
 
 **面向学习者的 Stable Diffusion 图像生成结构化教程与参考指南**
 

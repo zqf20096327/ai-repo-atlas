@@ -1,6 +1,6 @@
 # mljar/mljar-supervised
 
-⭐ 3,309 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mljar/mljar-supervised) · [官网](https://mljar.com) · 组织维护
+⭐ 3,308 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mljar/mljar-supervised) · [官网](https://mljar.com) · 组织维护
 
 **表格数据 AutoML 库：训练、调参、解释与自动文档**
 

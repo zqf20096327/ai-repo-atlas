@@ -1,6 +1,6 @@
 # EasyRoc/edu-rag
 
-⭐ 72 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 个人维护 · 中文 README
+⭐ 74 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 个人维护 · 中文 README
 
 **面向 K12 教育场景的本地 RAG 知识库问答框架**
 

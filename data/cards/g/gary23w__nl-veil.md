@@ -1,6 +1,6 @@
 # gary23w/nl-veil
 
-⭐ 119 · Zig · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gary23w/nl-veil) · [官网](https://veil.garrettstimpson.ca/) · 个人维护
+⭐ 119 · Zig · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gary23w/nl-veil) · [官网](https://veil.garrettstimpson.ca/) · 个人维护
 
 **开源 AI 编程桌面应用：多 agent 并行协作并保留项目记忆**
 

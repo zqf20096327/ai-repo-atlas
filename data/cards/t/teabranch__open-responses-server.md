@@ -1,6 +1,6 @@
 # teabranch/open-responses-server
 
-⭐ 183 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/teabranch/open-responses-server) · [官网](https://open-responses-server.teabranch.dev) · 个人维护
+⭐ 184 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/teabranch/open-responses-server) · [官网](https://open-responses-server.teabranch.dev) · 个人维护
 
 **把任意 OpenAI 兼容后端桥接为 Responses API 的服务器，支持 MCP**
 

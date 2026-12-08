@@ -1,6 +1,6 @@
 # ever-works/awesome-mcp-servers
 
-⭐ 142 · CC-BY-SA-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
+⭐ 142 · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
 
 **MCP 服务器策展目录：4,245 条收录，按 184 类组织**
 

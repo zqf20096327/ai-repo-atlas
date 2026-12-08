@@ -1,6 +1,6 @@
 # mohdibrahimaiml/epi-recorder
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 组织维护
+⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 组织维护
 
 **把 AI agent 决策封存为可离线验证的审计文件**
 

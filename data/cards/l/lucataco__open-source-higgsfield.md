@@ -1,6 +1,6 @@
 # lucataco/open-source-higgsfield
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/lucataco/open-source-higgsfield) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/lucataco/open-source-higgsfield) · 个人维护
 
 **本地 ComfyUI 视频角色替换工具：保持运镜与画面换演员**
 

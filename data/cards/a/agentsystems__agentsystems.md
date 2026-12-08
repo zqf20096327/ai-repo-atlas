@@ -1,6 +1,6 @@
 # agentsystems/agentsystems
 
-⭐ 114 · Shell · Apache-2.0 · 推送 2026-02-15 · [GitHub](https://github.com/agentsystems/agentsystems) · [官网](https://agentsystems.ai) · 组织维护
+⭐ 116 · Shell · Apache-2.0 · 推送 2026-02-15 · [GitHub](https://github.com/agentsystems/agentsystems) · [官网](https://agentsystems.ai) · 组织维护
 
 **自托管的第三方 AI agent 应用商店与运行时**
 

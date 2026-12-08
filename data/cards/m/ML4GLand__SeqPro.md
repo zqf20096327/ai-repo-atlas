@@ -1,6 +1,6 @@
 # ML4GLand/SeqPro
 
-⭐ 14 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ML4GLand/SeqPro) · [官网](https://ml4gland.github.io/SeqPro/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ML4GLand/SeqPro) · [官网](https://ml4gland.github.io/SeqPro/) · 组织维护
 
 **DNA/RNA/蛋白质序列预处理 Python 库**
 

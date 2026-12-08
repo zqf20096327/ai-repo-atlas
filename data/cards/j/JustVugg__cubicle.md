@@ -1,6 +1,6 @@
 # JustVugg/cubicle
 
-⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
 
 **给开发者的像素风本地多 Agent 园区，让 AI 员工分工干活**
 

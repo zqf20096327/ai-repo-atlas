@@ -1,6 +1,6 @@
 # sandraschi/advanced-memory-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sandraschi/advanced-memory-mcp) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sandraschi/advanced-memory-mcp) · 个人维护 · 中文 README
 
 **给 MCP 助手提供持久记忆的知识管理服务器**
 

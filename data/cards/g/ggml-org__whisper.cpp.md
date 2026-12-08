@@ -1,6 +1,6 @@
 # ggml-org/whisper.cpp
 
-⭐ 55,961 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ggml-org/whisper.cpp) · 组织维护
+⭐ 55,994 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ggml-org/whisper.cpp) · 组织维护
 
 **OpenAI Whisper 语音识别模型的 C/C++ 推理实现**
 

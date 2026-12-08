@@ -1,6 +1,6 @@
 # ni-c/imap-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ni-c/imap-mcp) · [官网](https://imap-mcp.ni-c.de) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ni-c/imap-mcp) · [官网](https://imap-mcp.ni-c.de) · 个人维护
 
 **给 MCP 客户端接入 IMAP 邮箱的 server：读信/检索/整理/存草稿，不可发信**
 

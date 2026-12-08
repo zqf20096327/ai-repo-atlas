@@ -1,6 +1,6 @@
 # gogoymh/git-ontology-agent
 
-⭐ 36 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
 
 **以 git 分支管理 agent 任务中途请求与合并的框架**
 

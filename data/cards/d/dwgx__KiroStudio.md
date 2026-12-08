@@ -1,6 +1,6 @@
 # dwgx/KiroStudio
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/dwgx/KiroStudio) · [官网](https://github.com/dwgx/KiroStudio/releases/latest) · 个人维护 · 中文 README
+⭐ 20 · Rust · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/dwgx/KiroStudio) · [官网](https://github.com/dwgx/KiroStudio/releases/latest) · 个人维护 · 中文 README
 
 **把 Kiro/AWS Q 转成 Anthropic 协议的 API 网关，含管理面板**
 

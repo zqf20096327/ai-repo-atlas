@@ -1,6 +1,6 @@
 # taishan666/MaxKB4j
 
-⭐ 148 · Java · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
+⭐ 148 · Java · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
 
 **Java 团队的开源 LLMOps 平台：RAG 与可视化工作流引擎**
 

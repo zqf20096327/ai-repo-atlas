@@ -1,6 +1,6 @@
 # microsoft/amplifier-agent
 
-⭐ 10 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/amplifier-agent) · [官网](https://microsoft.github.io/amplifier-agent/) · 组织维护
+⭐ 10 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/amplifier-agent) · [官网](https://microsoft.github.io/amplifier-agent/) · 组织维护
 
 **可嵌入应用的 agent 库：替产品承担 agentic 工程**
 

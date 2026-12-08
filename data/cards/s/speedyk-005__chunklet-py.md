@@ -1,6 +1,6 @@
 # speedyk-005/chunklet-py
 
-⭐ 88 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
 
 **面向 LLM/RAG 开发者的多格式文本、代码、文档分块 Python 库**
 

@@ -1,6 +1,6 @@
 # financier-py/study_materials
 
-⭐ 11 · 推送 2026-11-26 · [GitHub](https://github.com/financier-py/study_materials) · 个人维护
+⭐ 10 · 推送 2026-11-26 · [GitHub](https://github.com/financier-py/study_materials) · 个人维护
 
 **计算机科学学习资料与课程链接合集（俄语）**
 

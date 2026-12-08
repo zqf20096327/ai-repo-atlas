@@ -1,6 +1,6 @@
 # hexagon-codes/hexclaw
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hexagon-codes/hexclaw) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hexagon-codes/hexclaw) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
 
 **自托管 Go AI Agent 服务：连接多模型、工具、知识与自动化**
 

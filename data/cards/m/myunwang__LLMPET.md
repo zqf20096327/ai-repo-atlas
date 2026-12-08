@@ -1,6 +1,6 @@
 # myunwang/LLMPET
 
-⭐ 132 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/myunwang/LLMPET) · 个人维护 · 中文 README
+⭐ 131 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/myunwang/LLMPET) · 个人维护 · 中文 README
 
 **盯 Claude Code/Codex/dsh 状态的桌宠工作台，供开发者监看授权与用量**
 

@@ -1,6 +1,6 @@
 # astro-weights/astro-weights
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/astro-weights/astro-weights) · [官网](https://astro-weights.dev) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/astro-weights/astro-weights) · [官网](https://astro-weights.dev) · 个人维护
 
 **对开源 LLM 权重做小型低秩编辑的工具库**
 

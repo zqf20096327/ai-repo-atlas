@@ -1,6 +1,6 @@
 # Zleap-AI/Zleap-Agent
 
-⭐ 225 · TypeScript · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Zleap-AI/Zleap-Agent) · [官网](https://zleap.com) · 组织维护 · 中文 README
+⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Zleap-AI/Zleap-Agent) · [官网](https://zleap.com) · 组织维护 · 中文 README
 
 **面向本地小参数模型的 workspace 优先 agent 运行框架**
 

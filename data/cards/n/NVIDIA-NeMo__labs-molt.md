@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/labs-molt
 
-⭐ 1,419 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
+⭐ 1,420 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
-**面向研究者的 HuggingFace 原生 agentic RL 训练框架**
+**面向研究者的 agentic RL 训练框架，基于 HuggingFace 生态**
 
-基于 Ray、vLLM 与 NeMo AutoModel + FSDP2 构建的强化学习研究框架，覆盖 SFT 与 RL 两条训练路径。以 Ray 编排 agent worker、vLLM 引擎与 trainer 三类进程，支持全异步 rollout、多轮工具调用、VLM 环境与 Python 自定义奖励。模型保持 PyTorch/HuggingFace 布局，checkpoint 同时供 vLLM 与 trainer 读取。提供 TP/EP/CP 并行与 Adam CPU offload，RL 路径约 9.2K 行代码。需 CUDA 13 环境，PyPI 包声明为非受支持的安装路径。
+Molt 是一个面向 agentic 强化学习研究的开源框架，由 Ray 调度进程、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单个 actor。奖励以 Python 编写（Env 或 ChatAgent），支持 grader、多轮工具循环、VLM 环境与 LLM-as-judge。模型保持 HuggingFace 布局的普通 PyTorch 模块，同一 checkpoint 目录同时服务 vLLM 与训练器，无需权重转换。RL 路径约 9.2K 行代码，通过 TP/EP/CP 与 Adam CPU offload 支持 1T 级 MoE。要求 CUDA 13，PyPI 包非受支持安装路径。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Gymnasium 对齐的 Env.step()/ChatAgent.run() agent API
-- 完全异步运行时：rollout、训练与权重同步重叠
-- TP/EP/CP 并行支持 1T 级 MoE，GLM-5.2 (753B) 配方见 README
-- 单 checkpoint 目录同时服务 vLLM 推理与训练
+- Gymnasium 对齐的 Env.step()/ChatAgent.run() 奖励接口，任意 Python 可作为奖励
+- vLLM 与训练器共用同一 HuggingFace checkpoint 目录，无需权重转换
+- FSDP2 + TP/EP/CP 支持 4B 至 1T 级 MoE，同一路径共享入口
+- 提供 Docker 镜像与本地 pip 安装两种方式，含 SFT 与 RL 入口
 
 ## 适用场景
 
-- 为 LLM/agent 研究做多轮工具调用的 RL 训练
-- 在单机 4B 到多节点 753B 间用同一入口点扩展实验
-- 用自定义 Python 奖励函数训练 agent 策略
+- 为多轮工具调用 agent 训练做 RL 研究
+- 在多节点 GPU 集群上训练大参数量 MoE 模型
+- 用自定义 Python 奖励函数（如 LLM judge）做 RLVR 实验
+- 同一框架先做 SFT 再接 agentic RL
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **A Hugging Face-native, minimal, and scalable framework for agentic RL research.**
 > L40: multi-turn tool loop, a VLM environment, or an LLM judge. Three components do the rest. **Ray**
-> L76: |🤖 **Agentic-first**|One Gymnasium-aligned API, `Env.step()` or `ChatAgent.run()`, covers graders, multi-turn tools
+> L41: places the processes and runs the async queues, **vLLM** generates the rollouts, and **NeMo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `8790e05dd2da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `c4506c7acf8a` · [字段定义](../../DATASET.md)*

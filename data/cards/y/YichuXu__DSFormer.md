@@ -1,6 +1,6 @@
 # YichuXu/DSFormer
 
-⭐ 104 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/YichuXu/DSFormer) · [官网](https://www.sciencedirect.com/science/article/pii/S089360802500190X?dgcid=author1) · 组织维护 · 中文 README
+⭐ 105 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/YichuXu/DSFormer) · [官网](https://www.sciencedirect.com/science/article/pii/S089360802500190X?dgcid=author1) · 组织维护 · 中文 README
 
 **高光谱图像分类的双选择性融合 Transformer 网络（论文代码）**
 

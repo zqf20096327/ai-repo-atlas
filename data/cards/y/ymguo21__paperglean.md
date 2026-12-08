@@ -1,6 +1,6 @@
 # ymguo21/paperglean
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ymguo21/paperglean) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ymguo21/paperglean) · 个人维护
 
 **给编码 agent 的每日论文筛选与研究信息流工具**
 

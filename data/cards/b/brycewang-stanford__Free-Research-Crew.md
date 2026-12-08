@@ -1,6 +1,6 @@
 # brycewang-stanford/Free-Research-Crew
 
-⭐ 279 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
+⭐ 279 · Python · CC0-1.0 · 推送 2026-12-08 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
 
 **给研究者一支 AI 助研团队，把研究问题推进成论文**
 

@@ -1,6 +1,6 @@
 # Faceplugin-ltd/Face-Recognition-SDK
 
-⭐ 59 · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/Face-Recognition-SDK) · [官网](https://faceplugin.com/face-recognition/) · 组织维护
+⭐ 60 · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/Face-Recognition-SDK) · [官网](https://faceplugin.com/face-recognition/) · 组织维护
 
 **全离线人脸识别 SDK：1:1 核验、1:N 识别与活体检测**
 

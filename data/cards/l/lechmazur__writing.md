@@ -1,6 +1,6 @@
 # lechmazur/writing
 
-⭐ 486 · 推送 2026-11-17 · [GitHub](https://github.com/lechmazur/writing) · 个人维护
+⭐ 487 · 推送 2026-11-17 · [GitHub](https://github.com/lechmazur/writing) · 个人维护
 
 **LLM 短篇创意写作基准：约束要素写作的成对盲评排行榜**
 

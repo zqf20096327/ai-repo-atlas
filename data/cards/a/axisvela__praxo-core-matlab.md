@@ -1,6 +1,6 @@
 # axisvela/praxo-core-matlab
 
-⭐ 3 · MATLAB · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-matlab) · [官网](https://axisvela.github.io/praxo-core/languages/matlab/) · 组织维护
+⭐ 3 · MATLAB · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-matlab) · [官网](https://axisvela.github.io/praxo-core/languages/matlab/) · 组织维护
 
 **面向 MATLAB/Octave 开发者的可嵌入 AI agent 框架**
 

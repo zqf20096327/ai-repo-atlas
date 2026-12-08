@@ -1,6 +1,6 @@
 # Coff0xc/agentharbor
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Coff0xc/agentharbor) · [官网](https://github.com/Coff0xc/agentharbor) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Coff0xc/agentharbor) · [官网](https://github.com/Coff0xc/agentharbor) · 个人维护 · 中文 README
 
 **安全运维人员的蜜罐：诱捕 HTTP/SSH/MCP/伪 OpenAI 请求并留存加密证据**
 

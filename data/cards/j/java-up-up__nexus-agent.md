@@ -1,6 +1,6 @@
 # java-up-up/nexus-agent
 
-⭐ 686 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/java-up-up/nexus-agent) · [官网](https://javaup.chat/super-agent/overview/project-intro) · 个人维护 · 中文 README
+⭐ 687 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/java-up-up/nexus-agent) · [官网](https://javaup.chat/super-agent/overview/project-intro) · 个人维护 · 中文 README
 
 **企业级 AI 智能体对话平台：Agent、RAG 问答与工具调用全链路**
 

@@ -1,6 +1,6 @@
 # google-marketing-solutions/ariel
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-marketing-solutions/ariel) · [官网](https://github.com/google-marketing-solutions/ariel) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-marketing-solutions/ariel) · [官网](https://github.com/google-marketing-solutions/ariel) · 组织维护
 
 **广告视频 AI 配音翻译工具：上传视频生成多语言配音**
 

@@ -1,6 +1,6 @@
 # wccjitou-lgtm/openvsp-ai-r2
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/wccjitou-lgtm/openvsp-ai-r2) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/wccjitou-lgtm/openvsp-ai-r2) · 个人维护 · 中文 README
 
 **基于 OpenVSP 的简体中文 AI 辅助飞行器概念设计原型**
 

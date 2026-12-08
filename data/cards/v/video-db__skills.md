@@ -1,6 +1,6 @@
 # video-db/skills
 
-⭐ 160 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/skills) · [官网](https://docs.videodb.io) · 组织维护
+⭐ 161 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/skills) · [官网](https://docs.videodb.io) · 组织维护
 
 **让 AI agent 用自然语言完成视频处理的服务端技能包**
 

@@ -1,6 +1,6 @@
 # datopian/portaljs
 
-⭐ 2,375 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/datopian/portaljs) · [官网](https://www.portaljs.com) · 组织维护
+⭐ 2,376 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/datopian/portaljs) · [官网](https://www.portaljs.com) · 组织维护
 
 **AI 技能驱动的数据门户构建框架，从需求描述生成门户**
 

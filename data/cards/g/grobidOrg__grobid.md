@@ -1,6 +1,6 @@
 # grobidOrg/grobid
 
-⭐ 5,259 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/grobidOrg/grobid) · [官网](https://grobid.readthedocs.io) · 组织维护
+⭐ 5,261 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/grobidOrg/grobid) · [官网](https://grobid.readthedocs.io) · 组织维护
 
 **从学术 PDF 抽取结构化文献信息的机器学习库**
 

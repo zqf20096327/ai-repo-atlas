@@ -1,6 +1,6 @@
 # zhupipi07/qwen21-3DScenePoseEditor
 
-⭐ 4 · Python · 推送 2026-10-22 · [GitHub](https://github.com/zhupipi07/qwen21-3DScenePoseEditor) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 插件：浏览器里摆 3D 人物道具生成控制图供 Qwen 出图**
 

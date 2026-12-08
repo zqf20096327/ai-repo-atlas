@@ -1,6 +1,6 @@
 # awsaman-ai/queryforge
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/awsaman-ai/queryforge) · [官网](https://queryforge-service.amtry.in) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/awsaman-ai/queryforge) · [官网](https://queryforge-service.amtry.in) · 个人维护
 
 **自然语言转安全查询的库：LLM 填 AST，确定性编译为 SQL/Mongo 等**
 

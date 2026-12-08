@@ -1,6 +1,6 @@
 # khannoussi-malek/PaperLab
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/khannoussi-malek/PaperLab) · [官网](https://khannoussi-malek.github.io/PaperLab/) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/khannoussi-malek/PaperLab) · [官网](https://khannoussi-malek.github.io/PaperLab/) · 个人维护
 
 **研究者的本地优先 PDF 阅读器：笔记锚定页面，AI 回答引用原文**
 

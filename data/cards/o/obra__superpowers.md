@@ -1,6 +1,6 @@
 # obra/superpowers
 
-⭐ 333,840 · Shell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/obra/superpowers) · 个人维护
+⭐ 334,514 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/obra/superpowers) · 个人维护
 
 **为编码 Agent 安装的技能化软件开发方法论框架**
 

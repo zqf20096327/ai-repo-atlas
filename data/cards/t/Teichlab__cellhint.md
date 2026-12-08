@@ -1,6 +1,6 @@
 # Teichlab/cellhint
 
-⭐ 125 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/Teichlab/cellhint) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/Teichlab/cellhint) · 组织维护
 
 **单细胞数据跨数据集细胞类型自动统一与整合工具**
 

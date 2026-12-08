@@ -1,6 +1,6 @@
 # JoseEstevez520/curio
 
-⭐ 11 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
 
 **本地阅读伴侣：点击文中词汇即就地上下文解释**
 

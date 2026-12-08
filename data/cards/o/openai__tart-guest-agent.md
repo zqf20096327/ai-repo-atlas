@@ -1,6 +1,6 @@
 # openai/tart-guest-agent
 
-⭐ 45 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
+⭐ 45 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
 
 **Tart 虚拟机内运行的 guest agent 守护服务**
 

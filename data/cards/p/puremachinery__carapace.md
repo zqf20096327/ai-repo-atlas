@@ -1,6 +1,6 @@
 # puremachinery/carapace
 
-⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/puremachinery/carapace) · [官网](https://getcara.io/) · 组织维护
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/puremachinery/carapace) · [官网](https://getcara.io/) · 组织维护
 
 **本地优先的个人 AI 助手，注重安全，多渠道多模型接入**
 

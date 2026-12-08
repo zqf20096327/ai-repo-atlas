@@ -1,16 +1,16 @@
 # zai-org/ZCode
 
-⭐ 9,082 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/zai-org/ZCode) · [官网](https://zcode.z.ai/) · 组织维护 · 中文 README
+⭐ 9,101 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/zai-org/ZCode) · [官网](https://zcode.z.ai/) · 组织维护 · 中文 README
 
 **Z.ai 的 AI 编程工作台：桌面、Web 与终端 Agent**
 
-ZCode 是 AI 编程工作台，仓库包含 Electron 桌面客户端、Web 界面、HTTP/WebSocket 后端服务、共享 UI，以及 Agent CLI 与运行时源码。命令行发行包统一以 zcode 启动，无参数进入 TUI，--web 启动浏览器界面，均在本机运行无需 Electron；Web 模式支持局域网访问与令牌认证。支持 SSH/WSL 远程连接、UI Plugin 扩展机制，通过 pnpm workspace 组织，需 Node.js 24.14.0 与 pnpm 10.33.2 构建。
+ZCode 是 AI 编程工作台，仓库包含 Electron 桌面客户端、Web 客户端、HTTP/WebSocket 后端、共享 UI，以及 Agent CLI 与运行时源码。命令行发行包统一以 zcode 命令启动：无参数进入 TUI，--web 启动浏览器界面，两种模式在本机运行无需 Electron；Web 模式支持访问令牌认证与局域网监听。开发基于 Git、Node.js 24.14.0 与 pnpm 10.33.2，通过 mise.toml 固定版本，支持 UI 插件扩展与远程（SSH/WSL）项目连接。面向使用 AI 辅助编程的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ ZCode 是 AI 编程工作台，仓库包含 Electron 桌面客户端、Web 界�
 
 ## 能力要点
 
-- 提供桌面应用、浏览器界面和终端 Agent 三种形态
-- 命令行发行包统一 zcode 入口：TUI / Web / Agent CLI
-- SSH/WSL 远程功能与 UI Plugin 插件机制
-- pnpm workspace 单仓管理客户端、后端与 CLI 源码
+- 提供桌面应用、浏览器界面和终端 TUI 三种形态，统一 zcode 命令入口
+- 支持 UI Plugin 扩展机制，含画布协作示例与插件 PR 流程
+- 支持 SSH/WSL 远程功能，资源经 SFTP 上传到远程
+- 可配置 Provider（ZCODE_BUILTIN_PROVIDER_CONFIG_FILE）与认证令牌
 
 ## 适用场景
 
-- 在桌面或终端中使用 AI Agent 辅助编写代码
-- 通过浏览器界面在局域网内访问本机编程 Agent
-- 开发 UI Plugin 扩展工作台能力
+- 在桌面或终端中通过 Agent 辅助编写与修改代码
+- 通过浏览器界面在局域网内访问本机 Agent 服务
+- 基于插件机制扩展工作台 UI 能力
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: ZCode 是 AI 编程工作台，提供桌面应用、浏览器界面和终端 Agent。本仓库包含客户端、后端服务、共享 UI，以及 Agent CLI 与运行时源码。
-> L91: 命令行发行包包含 TUI、Web 和 Agent，统一使用 `zcode` 启动：无参数进入 TUI；第一个参数为 `--web` 时启动 Web；其他参数交给现有 Agent CLI 处理。两种模式都在本机运行，无需 Elect
+> L93: 命令行发行包包含 TUI、Web 和 Agent，统一使用 `zcode` 启动：无参数进入 TUI；第一个参数为 `--web` 时启动 Web；其他参数交给现有 Agent CLI 处理。两种模式都在本机运行，无需 Elect
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `1b8fd27cb955` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `bf69f1db69c4` · [字段定义](../../DATASET.md)*

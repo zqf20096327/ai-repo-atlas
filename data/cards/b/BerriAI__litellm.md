@@ -1,10 +1,10 @@
 # BerriAI/litellm
 
-⭐ 64,617 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
+⭐ 64,695 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
 
-**统一接入 100+ LLM 提供商的 AI 网关与 Python SDK**
+**统一调用 100+ LLM API 的开源 AI 网关与 Python SDK**
 
-LiteLLM 是开源 AI Gateway，为 OpenAI、Anthropic、Bedrock、Azure 等 100+ LLM 提供商提供统一的 OpenAI 格式调用接口。可作为 Python SDK 直接集成，也可部署为团队/组织共用的代理服务器，提供虚拟密钥、费用追踪、guardrails、负载均衡与管理后台。支持 /chat/completions、/embeddings、/images、/audio、/rerank 等端点，并提供 A2A 代理、MCP 网关与自动路由功能。面向需要多提供商接入管理的开发者与企业。
+以 OpenAI 格式提供对 100+ LLM 供应商的统一调用接口，可用作 Python SDK 直接集成，也可部署为代理服务器形式的集中式网关。功能覆盖虚拟密钥、费用追踪、负载均衡、护栏、管理面板、自动路由、A2A Agent 调用与 MCP 工具桥接。支持 Docker 等部署方式，另有企业版分层。基于 Rust core 与 Python SDK 实现，自称 P95 延迟 8ms（1k RPS 基准）。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ LiteLLM 是开源 AI Gateway，为 OpenAI、Anthropic、Bedrock、Azure 等 100+
 
 ## 能力要点
 
-- 统一 API 接入 100+ LLM 提供商，OpenAI 格式直接替换
-- Python SDK 与可自托管的 AI Gateway（代理服务器）两种形态
-- 虚拟密钥、费用追踪、guardrails、负载均衡、管理后台
-- MCP 网关与 A2A Agent 接入支持
+- 以 OpenAI 格式统一调用 100+ LLM 供应商
+- 提供 Python SDK 与可自托管的代理服务器（AI Gateway）两种使用形态
+- 内置虚拟密钥、费用追踪、护栏、负载均衡与管理面板
+- 支持 MCP 网关与 A2A Agent 协议调用
 
 ## 适用场景
 
-- 团队统一管理多家 LLM 提供商的密钥、路由与费用
-- 在多个模型提供商之间做负载均衡与自动路由
-- 将 MCP 服务器工具接入任意 LLM 调用
-- 让 Claude Code/Codex 等代理工具走自有网关调用任意模型
+- 为团队部署集中式 LLM 网关并统一管理密钥与费用
+- 在不改代码的情况下切换不同 LLM 供应商
+- 通过网关将 MCP 服务器工具接入任意模型
+- 为多个模型请求配置自动路由与负载均衡
 
 ## 场景标签
 
@@ -47,7 +47,7 @@ LiteLLM 是开源 AI Gateway，为 OpenAI、Anthropic、Bedrock、Azure 等 100+
 
 > L40: LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI
 > L42: Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a central
-> L53: - **Production-ready gateway** — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard o
+> L103: ### AI Gateway (Proxy Server)
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c0a465e6916c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `a79f1301ab34` · [字段定义](../../DATASET.md)*

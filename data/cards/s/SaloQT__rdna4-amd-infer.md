@@ -1,6 +1,6 @@
 # SaloQT/rdna4-amd-infer
 
-⭐ 30 · C · 推送 2026-12-06 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
+⭐ 32 · C · 推送 2026-12-07 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
 
 **面向 RX 9070 XT 的本地 LLM 推理引擎，免装 Windows ROCm**
 

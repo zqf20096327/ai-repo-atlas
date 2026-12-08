@@ -1,6 +1,6 @@
 # z7k3/DaFeiYu
 
-⭐ 6 · JavaScript · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/z7k3/DaFeiYu) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/z7k3/DaFeiYu) · 个人维护 · 中文 README
 
 **微信 AI 陪伴机器人：群聊回复、记忆与语音/表情消息**
 

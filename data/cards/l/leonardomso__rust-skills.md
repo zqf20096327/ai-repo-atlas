@@ -1,6 +1,6 @@
 # leonardomso/rust-skills
 
-⭐ 805 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/leonardomso/rust-skills) · 个人维护
+⭐ 815 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/leonardomso/rust-skills) · 个人维护
 
 **给 AI 编码代理提供 268 条 Rust 规范规则的技能库**
 

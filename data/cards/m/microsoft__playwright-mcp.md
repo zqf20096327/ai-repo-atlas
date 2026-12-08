@@ -1,6 +1,6 @@
 # microsoft/playwright-mcp
 
-⭐ 40,612 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
+⭐ 40,708 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
 
 **让 LLM 通过 MCP 协议自动化操作浏览器的服务器**
 

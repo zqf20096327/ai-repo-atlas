@@ -1,6 +1,6 @@
 # jlcodes99/cockpit-tools
 
-⭐ 21,050 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
+⭐ 21,115 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
 
 **管理 18 种 AI IDE 账号的桌面工具：切号、配额监控与多开**
 

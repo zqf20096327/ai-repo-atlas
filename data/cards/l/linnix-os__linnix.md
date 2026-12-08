@@ -1,6 +1,6 @@
 # linnix-os/linnix
 
-⭐ 253 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/linnix-os/linnix) · 组织维护
+⭐ 253 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/linnix-os/linnix) · 组织维护
 
 **eBPF+PSI 的 Kubernetes 可观测性工具：定位哪个进程在拖慢谁**
 

@@ -1,6 +1,6 @@
 # openai/homebrew-tools
 
-⭐ 34 · Ruby · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
+⭐ 34 · Ruby · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
 
 **OpenAI 官方 Homebrew tap，分发 OpenAI CLI 及 Tart 相关命令行工具**
 

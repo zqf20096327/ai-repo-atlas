@@ -1,6 +1,6 @@
 # qiantongtech/qKnow
 
-⭐ 302 · Java · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
+⭐ 302 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
 
 **面向企业的知识增强 AI agent 平台：知识库+知识图谱+可视化编排**
 

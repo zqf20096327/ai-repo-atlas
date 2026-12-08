@@ -1,6 +1,6 @@
 # linux4life1/front-porch-AI
 
-⭐ 98 · Dart · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
+⭐ 98 · Dart · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
 
 **本地优先的角色扮演聊天桌面应用，自带 TTS 与图像生成**
 

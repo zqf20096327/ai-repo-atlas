@@ -1,6 +1,6 @@
 # apt-oss/libro
 
-⭐ 399 · Jupyter Notebook · MIT · 推送 2026-02-25 · [GitHub](https://github.com/apt-oss/libro) · [官网](https://apt-oss.github.io/libro) · 组织维护 · 中文 README
+⭐ 397 · Jupyter Notebook · MIT · 推送 2026-02-25 · [GitHub](https://github.com/apt-oss/libro) · [官网](https://apt-oss.github.io/libro) · 组织维护 · 中文 README
 
 **可定制、易集成的 Notebook 方案，含 AI 辅助开发能力**
 

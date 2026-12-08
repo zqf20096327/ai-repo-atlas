@@ -1,6 +1,6 @@
 # aaron888hacker/-yolov8-
 
-⭐ 96 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
 
 **基于 YOLOv8-Pose 的坐姿检测 GUI，识别低头驼背等坐姿**
 

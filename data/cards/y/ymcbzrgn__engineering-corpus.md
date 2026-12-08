@@ -1,6 +1,6 @@
 # ymcbzrgn/engineering-corpus
 
-⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ymcbzrgn/engineering-corpus) · [官网](https://engineeringcorpus.com) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ymcbzrgn/engineering-corpus) · [官网](https://engineeringcorpus.com) · 个人维护
 
 **面向编码 agent 的本地代码语料研究工具，每条引用附精确出处回执**
 

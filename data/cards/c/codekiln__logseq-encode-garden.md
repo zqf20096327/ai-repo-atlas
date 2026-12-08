@@ -1,6 +1,6 @@
 # codekiln/logseq-encode-garden
 
-⭐ 12 · Alloy · 推送 2026-12-06 · [GitHub](https://github.com/codekiln/logseq-encode-garden) · [官网](https://codekiln.github.io/logseq-encode-garden/) · 个人维护
+⭐ 13 · Alloy · 推送 2026-12-07 · [GitHub](https://github.com/codekiln/logseq-encode-garden) · [官网](https://codekiln.github.io/logseq-encode-garden/) · 个人维护
 
 **个人 Logseq 知识库：可让 AI agent 基于其内容回答关于作者的问题**
 

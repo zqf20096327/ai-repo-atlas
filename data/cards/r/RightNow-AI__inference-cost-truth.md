@@ -1,6 +1,6 @@
 # RightNow-AI/inference-cost-truth
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/RightNow-AI/inference-cost-truth) · [官网](https://www.rightnowai.co) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 推理成本与 GPU 租价核验数据集：每条数字带出处**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

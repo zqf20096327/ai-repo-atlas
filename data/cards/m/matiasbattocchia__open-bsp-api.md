@@ -1,6 +1,6 @@
 # matiasbattocchia/open-bsp-api
 
-⭐ 681 · TypeScript · Unlicense · 推送 2026-12-06 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
+⭐ 681 · TypeScript · Unlicense · 推送 2026-12-07 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
 **自托管多租户 WhatsApp/Instagram 消息平台，供企业和 Agent 接入**
 

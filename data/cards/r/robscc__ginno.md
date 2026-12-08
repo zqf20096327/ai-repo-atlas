@@ -1,6 +1,6 @@
 # robscc/ginno
 
-⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/robscc/ginno) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/robscc/ginno) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent 桌面应用，含可视化工作流与本地知识库**
 

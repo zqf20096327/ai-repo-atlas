@@ -1,10 +1,10 @@
 # Barca0412/Introduction-to-Quantitative-Finance
 
-⭐ 1,913 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
+⭐ 1,915 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
 
-**量化入门教程站：讲义、研报目录与每日 AI×金融论文雷达**
+**湖南大学学生社团维护的量化金融中文学习站与 AI 金融论文雷达**
 
-湖南大学金融科技协会 Quant Group 维护的量化学习资源站：教程讲义按完整小项目组织（附代码、样例数据与 AI 编程参考提示词），知识库覆盖多因子、回测、组合优化概念，另整理 194 份卖方金工研报与一百多篇论文目录。FinPaperRadar 组件经 GitHub Actions 每日抓取 arXiv 15 个分类新论文，用大模型打标签、写中文摘要，发布到网站、Hugging Face 数据集与 README。讲义部分依赖 CSMAR 数据库，需高校或机构账号。
+由湖南大学金融科技协会 Quant Group 维护的开源量化学习项目：核心是整理自高校《量化投资》课程的实战讲义（附代码、样例数据与 AI 编程提示词），配套多因子/回测/组合优化知识库、194 份卖方金工研报与论文目录。特色组件 FinPaperRadar 通过 GitHub Actions 每日抓取 arXiv 15 个分类的新论文，由大模型打标签、生成中文摘要与评分，发布到网站及 Hugging Face 数据集（Parquet 格式），支持语义检索。讲义实战需 CSMAR 数据库的高校或机构账号。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 每讲一个完整实战小项目，附代码、样例数据与练习
-- FinPaperRadar 每日抓取 arXiv 并由大模型生成中文摘要与标签，支持语义检索
-- 整理 194 份卖方金工研报与一百多篇学术论文目录
-- 完整历史数据以 Parquet 发布于 Hugging Face 与 GitHub Release
+- FinPaperRadar 每日抓取 arXiv 论文并由大模型生成中文摘要、标签与评分
+- 完整历史数据以 Parquet 发布在 Hugging Face，GitHub Release 提供镜像
+- 整理自《量化投资》课程的完整实战讲义，附 AI 编程参考提示词
+- 收录 194 份卖方金工研报与一百多篇学术论文目录
 
 ## 适用场景
 
-- 系统学习量化研究流程（数据、因子、回测、组合）
-- 每天追踪 AI×金融领域 arXiv 新论文的中文摘要
-- 查找国内卖方金工研报与量化开源项目清单
+- 系统学习量化研究流程：从取数据、算 Beta 到回测
+- 每天跟踪 AI × 金融方向的最新 arXiv 论文并读中文摘要
+- 下载论文雷达数据集自行做文献分析
+- 查找多因子、回测、组合优化等方向的开源项目与研报
 
 ## 场景标签
 
-`金融量化` `教程课程` `语义搜索` `科研工具` · 领域:知识与检索
+`金融量化` `科研工具` `教程课程` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `807367c7179e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ad67f6002e28` · [字段定义](../../DATASET.md)*

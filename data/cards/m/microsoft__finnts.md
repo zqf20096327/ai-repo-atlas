@@ -1,6 +1,6 @@
 # microsoft/finnts
 
-⭐ 283 · R · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
+⭐ 283 · R · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
 
 **微软开源的 R 自动化金融时间序列预测框架**
 

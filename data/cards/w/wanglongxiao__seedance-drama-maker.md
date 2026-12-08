@@ -1,6 +1,6 @@
 # wanglongxiao/seedance-drama-maker
 
-⭐ 22 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/wanglongxiao/seedance-drama-maker) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wanglongxiao/seedance-drama-maker) · 个人维护 · 中文 README
 
 **多 Agent 全自动 AI 短剧生成系统：一句话产出成片**
 

@@ -1,6 +1,6 @@
 # mongodb-developer/MongoDB-vector-search-langchain
 
-⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/mongodb-developer/MongoDB-vector-search-langchain) · 组织维护
+⭐ 13 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/mongodb-developer/MongoDB-vector-search-langchain) · 组织维护
 
 **LangChain 与 MongoDB 向量检索集成的教学 Notebook**
 

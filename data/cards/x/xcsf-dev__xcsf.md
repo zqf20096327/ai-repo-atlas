@@ -1,6 +1,6 @@
 # xcsf-dev/xcsf
 
-⭐ 37 · C · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcsf-dev/xcsf) · 组织维护
+⭐ 37 · C · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xcsf-dev/xcsf) · 组织维护
 
 **面向科研/开发者的规则型在线进化学习分类器系统库**
 

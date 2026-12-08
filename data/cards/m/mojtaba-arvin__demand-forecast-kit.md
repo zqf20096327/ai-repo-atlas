@@ -1,6 +1,6 @@
 # mojtaba-arvin/demand-forecast-kit
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
 
 **面向中小企业的概率化需求预测与补货优化 Python 工具包**
 

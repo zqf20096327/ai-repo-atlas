@@ -1,6 +1,6 @@
 # sandst1/remind
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/sandst1/remind) · [官网](https://sandst1.github.io/remind/) · 个人维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/sandst1/remind) · [官网](https://sandst1.github.io/remind/) · 个人维护
 
 **面向 AI Agent 的本地长期记忆层（MCP/CLI）**
 

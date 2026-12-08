@@ -1,6 +1,6 @@
 # ID-Robots/clawbox
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
 
 **基于 NVIDIA Jetson 的私人 AI 助理一体机（OpenClaw OS）**
 

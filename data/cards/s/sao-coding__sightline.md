@@ -1,6 +1,6 @@
 # sao-coding/sightline
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/sao-coding/sightline) · 个人维护 · 中文 README
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sao-coding/sightline) · 个人维护 · 中文 README
 
 **给 Windows 上 AI 编码代理提供窗口截图与进程监控的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # fralapo/clippyme
 
-⭐ 80 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/fralapo/clippyme) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/fralapo/clippyme) · 个人维护
 
 **自托管 Web 应用：把长视频自动切成竖屏短视频并发布**
 

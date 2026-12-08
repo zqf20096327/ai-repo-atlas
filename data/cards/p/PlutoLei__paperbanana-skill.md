@@ -1,6 +1,6 @@
 # PlutoLei/paperbanana-skill
 
-⭐ 64 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/PlutoLei/paperbanana-skill) · [官网](https://github.com/PlutoLei/paperbanana-skill#quick-start) · 个人维护 · 中文 README
+⭐ 65 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/PlutoLei/paperbanana-skill) · [官网](https://github.com/PlutoLei/paperbanana-skill#quick-start) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 生成学术图表与可编辑幻灯片的 agent 技能**
 

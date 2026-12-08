@@ -1,6 +1,6 @@
 # anthropics/claude-for-legal
 
-⭐ 10,189 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/anthropics/claude-for-legal) · 组织维护
+⭐ 10,199 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/anthropics/claude-for-legal) · 组织维护
 
 **面向法律工作流的 Claude 插件套件：agents、技能与连接器**
 

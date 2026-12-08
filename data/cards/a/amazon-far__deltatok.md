@@ -1,6 +1,6 @@
 # amazon-far/deltatok
 
-⭐ 280 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/amazon-far/deltatok) · [官网](https://deltatok.github.io) · 组织维护
+⭐ 279 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/amazon-far/deltatok) · [官网](https://deltatok.github.io) · 组织维护
 
 **CVPR 2026 论文官方实现：帧间差分 token 化与世界模型预测**
 

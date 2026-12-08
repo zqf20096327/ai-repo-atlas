@@ -1,6 +1,6 @@
 # langchain-ai/docs
 
-⭐ 462 · MDX · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/docs) · [官网](https://docs.langchain.com) · 组织维护
+⭐ 465 · MDX · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/docs) · [官网](https://docs.langchain.com) · 组织维护
 
 **LangChain 全家桶官方文档仓库与构建管线**
 

@@ -1,6 +1,6 @@
 # microsoft/agenticai-design-patterns
 
-⭐ 700 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/agenticai-design-patterns) · 组织维护
+⭐ 702 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/agenticai-design-patterns) · 组织维护
 
 **面向企业开发者的 Azure 上的 Agentic AI 设计模式目录**
 

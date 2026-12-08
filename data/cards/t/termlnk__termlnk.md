@@ -1,6 +1,6 @@
 # termlnk/termlnk
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/termlnk/termlnk) · [官网](https://termlnk.com) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/termlnk/termlnk) · [官网](https://termlnk.com) · 组织维护 · 中文 README
 
 **带 AI 助手的跨平台智能终端与 SSH/SFTP 客户端**
 

@@ -1,6 +1,6 @@
 # humanizerai/agent-skills
 
-⭐ 59 · MIT · 推送 2026-02-05 · [GitHub](https://github.com/humanizerai/agent-skills) · [官网](https://humanizerai.com) · 组织维护
+⭐ 60 · MIT · 推送 2026-02-05 · [GitHub](https://github.com/humanizerai/agent-skills) · [官网](https://humanizerai.com) · 组织维护
 
 **面向 Claude Code 等 Agent 的 AI 检测与文本拟人化技能集**
 

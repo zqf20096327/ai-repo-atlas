@@ -1,6 +1,6 @@
 # ra3orblade/swarm
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ra3orblade/swarm) · [官网](https://getswarm.vercel.app) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ra3orblade/swarm) · [官网](https://getswarm.vercel.app) · 个人维护
 
 **本地优先的 AI agent 开发控制面板：实时观测会话、任务台账与规则管控**
 

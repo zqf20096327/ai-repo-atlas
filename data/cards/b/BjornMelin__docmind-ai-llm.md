@@ -1,6 +1,6 @@
 # BjornMelin/docmind-ai-llm
 
-⭐ 154 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/BjornMelin/docmind-ai-llm) · [官网](https://github.com/BjornMelin/docmind-ai-llm) · 个人维护
+⭐ 155 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/BjornMelin/docmind-ai-llm) · [官网](https://github.com/BjornMelin/docmind-ai-llm) · 个人维护
 
 **本地优先的文档分析应用：本地 LLM 加持的解析、检索与多智能体问答**
 

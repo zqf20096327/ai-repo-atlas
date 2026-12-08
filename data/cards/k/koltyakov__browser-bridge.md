@@ -1,6 +1,6 @@
 # koltyakov/browser-bridge
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
 
 **连接 AI 编码 Agent 与真实 Chrome 标签页的本地桥接工具**
 

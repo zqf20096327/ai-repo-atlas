@@ -1,6 +1,6 @@
 # TEN-framework/ten-framework
 
-⭐ 11,254 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/TEN-framework/ten-framework) · [官网](https://agent.theten.ai/) · 组织维护 · 中文 README
+⭐ 11,257 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/TEN-framework/ten-framework) · [官网](https://agent.theten.ai/) · 组织维护 · 中文 README
 
 **构建实时多模态对话语音 AI agent 的开源框架**
 

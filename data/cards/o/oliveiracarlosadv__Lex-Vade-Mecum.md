@@ -1,6 +1,6 @@
 # oliveiracarlosadv/Lex-Vade-Mecum
 
-⭐ 5 · HTML · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/oliveiracarlosadv/Lex-Vade-Mecum) · 个人维护
+⭐ 6 · HTML · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/oliveiracarlosadv/Lex-Vade-Mecum) · 个人维护
 
 **面向 AI 与 RAG 使用场景的巴西法律 Markdown 语料库**
 

@@ -1,6 +1,6 @@
 # evoelsewhere/evo-harness
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/evoelsewhere/evo-harness) · [官网](https://evoelsewhere.asia) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/evoelsewhere/evo-harness) · [官网](https://evoelsewhere.asia) · 组织维护
 
 **本地优先的 AI agent 桌面工作区，聚合聊天、文件、终端与浏览器**
 

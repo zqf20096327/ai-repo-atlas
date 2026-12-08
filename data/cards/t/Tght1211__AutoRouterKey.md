@@ -1,6 +1,6 @@
 # Tght1211/AutoRouterKey
 
-⭐ 20 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Tght1211/AutoRouterKey) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Tght1211/AutoRouterKey) · 个人维护 · 中文 README
 
 **自动化批量注册 Outlook 与 OpenRouter 账号并创建 API Key 的工具**
 

@@ -1,6 +1,6 @@
 # Neal006/deja
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Neal006/deja) · [官网](https://www.npmjs.com/package/dejactx) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Neal006/deja) · [官网](https://www.npmjs.com/package/dejactx) · 个人维护
 
 **给编码 agent 的本地代理：去重旧上下文并按成本模型逐出，降低 token 账单**
 

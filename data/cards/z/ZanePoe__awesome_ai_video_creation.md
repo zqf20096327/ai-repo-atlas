@@ -1,6 +1,6 @@
 # ZanePoe/awesome_ai_video_creation
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
 
 **AI 视频创作开源项目目录：按流水线环节分类收录**
 

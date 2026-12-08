@@ -1,6 +1,6 @@
 # PhilAnderson1/Mullsmith
 
-⭐ 6 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PhilAnderson1/Mullsmith) · 个人维护
+⭐ 7 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PhilAnderson1/Mullsmith) · 个人维护
 
 **自托管多用户 AI 助手：单 Go 可执行文件接入本地/云端模型**
 

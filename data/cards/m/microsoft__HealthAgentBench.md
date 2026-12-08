@@ -1,6 +1,6 @@
 # microsoft/HealthAgentBench
 
-⭐ 74 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/HealthAgentBench) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/HealthAgentBench) · 组织维护
 
 **面向研究者的健康任务 agent 终端基准套件（75 任务）**
 

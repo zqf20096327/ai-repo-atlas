@@ -1,6 +1,6 @@
 # bluewings1211/codebase-RAG
 
-⭐ 15 · Python · MIT · 推送 2025-12-11 · [GitHub](https://github.com/bluewings1211/codebase-RAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **帮助 AI agent 与开发者理解和检索代码库的 RAG MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

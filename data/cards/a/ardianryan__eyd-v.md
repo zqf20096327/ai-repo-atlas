@@ -1,6 +1,6 @@
 # ardianryan/eyd-v
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ardianryan/eyd-v) · [官网](https://ejaan.kemendikdasmen.go.id) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ardianryan/eyd-v) · [官网](https://ejaan.kemendikdasmen.go.id) · 个人维护
 
 **面向 AI Agent 与开发者的印尼语正字法（EYD V）规则、数据集与 linter 工具集**
 

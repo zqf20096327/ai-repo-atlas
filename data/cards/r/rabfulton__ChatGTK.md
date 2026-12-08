@@ -1,6 +1,6 @@
 # rabfulton/ChatGTK
 
-⭐ 12 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/rabfulton/ChatGTK) · [官网](https://github.com/rabfulton/ChatGTK) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rabfulton/ChatGTK) · [官网](https://github.com/rabfulton/ChatGTK) · 个人维护
 
 **Linux 桌面 GTK 多模型 AI 聊天客户端**
 

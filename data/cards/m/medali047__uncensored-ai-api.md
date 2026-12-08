@@ -1,6 +1,6 @@
 # medali047/uncensored-ai-api
 
-⭐ 20 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/medali047/uncensored-ai-api) · [官网](https://apixoai.online/?src=gh-one) · 组织维护
+⭐ 23 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/medali047/uncensored-ai-api) · [官网](https://apixoai.online/?src=gh-one) · 组织维护
 
 **一个 key 调用无审查/去除审查模型与主流模型的付费 API 服务**
 

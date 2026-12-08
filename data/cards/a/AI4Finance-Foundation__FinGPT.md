@@ -1,10 +1,10 @@
 # AI4Finance-Foundation/FinGPT
 
-⭐ 21,773 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AI4Finance-Foundation/FinGPT) · [官网](https://fingpt.io) · 组织维护 · 中文 README
+⭐ 21,775 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AI4Finance-Foundation/FinGPT) · [官网](https://fingpt.io) · 组织维护
 
-**面向金融场景的开源大语言模型项目与微调框架**
+**面向金融场景的开源金融大语言模型项目**
 
-由 AI4Finance Foundation 维护的金融大语言模型项目：在 HuggingFace 发布基于 Llama2/ChatGLM2/Falcon/Bloom/MPT/Qwen 等开源底座、以 LoRA 微调的金融模型，任务覆盖情感分析、关系抽取、NER、金融问答与股价走势预测（FinGPT-Forecaster）。配套指令微调数据集、基准测试与五层架构（数据源/数据工程/LLM/任务/应用）。可用云 API（OpenAI）推理或本地 GPU 运行，单张 RTX 3090 可完成 8bit/QLoRA 微调。
+由 AI4Finance Foundation 维护的开源金融大语言模型项目，提供基于 Llama2、ChatGLM2、Falcon、Bloom 等基座模型经 LoRA 微调的金融模型，覆盖金融情感分析、关系抽取、命名实体识别、金融问答与股价走势预测（FinGPT-Forecaster）等任务；配套发布指令微调数据集与 Benchmark。模型托管在 HuggingFace，支持在单张 RTX 3090 上以 8bit/QLoRA 微调，也提供云端 API 推理路径与 Replit 运行指引。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 发布多任务金融 LLM 与情感分析模型至 HuggingFace
-- LoRA/QLoRA 轻量微调，单张 RTX 3090 即可训练
-- FinGPT-Forecaster 提供股票下周走势预测的 HuggingFace Space 演示
-- 提供指令微调数据集与 FinGPT-Benchmark 基准
+- 提供多任务金融 LLM（llama2/falcon/bloom/mpt/chatglm2/qwen 基座 LoRA 微调）
+- 发布金融指令微调数据集（情感分析、关系抽取、NER、QA 等 6 类）
+- FinGPT-Forecaster 提供股票走势预测的 HuggingFace Space 演示
+- 支持 LoRA/8bit/QLoRA 在单张 RTX 3090 上微调
 
 ## 适用场景
 
-- 对财经新闻和推文做金融情感分析
-- 微调出适配特定市场的金融 LLM
-- 输入 ticker 生成公司分析与下周股价走势预测
-- 运行金融 NLP 任务（NER、关系抽取、金融问答）
+- 对金融新闻和推文做情感分析
+- 预测个股未来一周的价格走势
+- 训练自己的金融领域微调模型
+- 复现金融 LLM 基准测试结果
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 ## 证据(README 行号)
 
 > L22: FinGPT is an open-source financial large language model project developed and maintained by the AI4Finance Foundati
-> L109:  * What's new: **Best trainable and inferable FinGPT for sentiment analysis on a single RTX 3090, which is even be
+> L111:  * FinGPT v3 series are LLMs finetuned with the LoRA method on the News and Tweets sentiment analysis dataset whic
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `e17b5ec8375e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `0d089fcb3cb0` · [字段定义](../../DATASET.md)*

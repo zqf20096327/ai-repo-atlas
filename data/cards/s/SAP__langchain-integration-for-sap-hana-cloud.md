@@ -1,6 +1,6 @@
 # SAP/langchain-integration-for-sap-hana-cloud
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/SAP/langchain-integration-for-sap-hana-cloud) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP/langchain-integration-for-sap-hana-cloud) · 组织维护
 
 **将 LangChain 接入 SAP HANA Cloud 的向量与知识图谱集成包**
 

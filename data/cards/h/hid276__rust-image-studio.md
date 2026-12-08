@@ -1,6 +1,6 @@
 # hid276/rust-image-studio
 
-⭐ 11 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/hid276/rust-image-studio) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/hid276/rust-image-studio) · 个人维护
 
 **给创作者和开发者的本地离线 AI 图像生成桌面应用**
 

@@ -1,6 +1,6 @@
 # thanasud/apec-telemetry
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/thanasud/apec-telemetry) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/thanasud/apec-telemetry) · 个人维护 · 中文 README
 
 **Antigravity 插件：本地查看当前模型、任务交接与上下文占用**
 

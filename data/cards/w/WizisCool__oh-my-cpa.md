@@ -1,6 +1,6 @@
 # WizisCool/oh-my-cpa
 
-⭐ 532 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/WizisCool/oh-my-cpa) · [官网](https://omc.junze.dev) · 个人维护 · 中文 README
+⭐ 537 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/WizisCool/oh-my-cpa) · [官网](https://omc.junze.dev) · 个人维护 · 中文 README
 
 **CLIProxyAPI 的自托管 Web 管理控制台：集中 OAuth、路由与用量观测**
 

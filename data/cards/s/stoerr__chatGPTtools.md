@@ -1,6 +1,6 @@
 # stoerr/chatGPTtools
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stoerr/chatGPTtools) · [官网](https://chatgpttools.stoerr.net/) · 个人维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stoerr/chatGPTtools) · [官网](https://chatgpttools.stoerr.net/) · 个人维护
 
 **个人维护的 ChatGPT 命令行脚本、bookmarklet 与网页工具集合**
 

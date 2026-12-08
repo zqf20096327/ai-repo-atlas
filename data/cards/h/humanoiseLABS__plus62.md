@@ -1,6 +1,6 @@
 # humanoiseLABS/plus62
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/humanoiseLABS/plus62) · [官网](https://humanoise.vercel.app/) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/humanoiseLABS/plus62) · [官网](https://humanoise.vercel.app/) · 组织维护
 
 **给编码 Agent 装印尼语开发者人设与输出规范层的 CLI 工具**
 

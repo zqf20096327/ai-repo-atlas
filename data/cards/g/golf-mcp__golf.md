@@ -1,6 +1,6 @@
 # golf-mcp/golf
 
-⭐ 841 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/golf-mcp/golf) · [官网](https://golf.dev/) · 组织维护
+⭐ 842 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/golf-mcp/golf) · [官网](https://golf.dev/) · 组织维护
 
 **用 Python 文件构建 MCP 服务器的框架，自动发现编译组件**
 

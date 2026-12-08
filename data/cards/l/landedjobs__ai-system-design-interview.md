@@ -1,6 +1,6 @@
 # landedjobs/ai-system-design-interview
 
-⭐ 5 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-system-design-interview) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-system-design-interview&utm_content=repo-about) · 组织维护
+⭐ 6 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-system-design-interview) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-system-design-interview&utm_content=repo-about) · 组织维护
 
 **AI 工程师的 LLM 系统设计面试题解集：16 篇完整答案**
 

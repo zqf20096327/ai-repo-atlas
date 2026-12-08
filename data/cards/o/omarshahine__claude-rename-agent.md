@@ -1,6 +1,6 @@
 # omarshahine/claude-rename-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/omarshahine/claude-rename-agent) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/omarshahine/claude-rename-agent) · 个人维护
 
 **基于 Claude Agent SDK 的 AI 文件重命名代理**
 

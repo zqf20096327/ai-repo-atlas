@@ -1,16 +1,16 @@
 # Chevey339/kelivo
 
-⭐ 4,910 · Dart · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Chevey339/kelivo) · [官网](https://kelivo.psycheas.top) · 个人维护 · 中文 README
+⭐ 4,930 · Dart · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Chevey339/kelivo) · [官网](https://kelivo.psycheas.top) · 个人维护 · 中文 README
 
-**跨平台移动与桌面 LLM 聊天客户端，接入多模型与 Agent 工作区**
+**面向手机与桌面的开源多平台 LLM 聊天客户端**
 
-基于 Flutter 构建的开源 LLM 客户端，覆盖 Android、iOS、macOS、Windows、Linux，并提供 HarmonyOS 版本仓库。用户填入自有 API key 或账号登录即可切换 OpenAI、Gemini、Claude、DeepSeek、OpenRouter 及任意 OpenAI 兼容端点。除聊天外，支持绑定工作区让模型读写文件与执行命令（移动端经 PRoot Linux 沙箱、桌面端经系统 shell）、MCP 服务器接入、技能导入、长期记忆、24 种网页搜索服务与语音识别/合成。会话与设置本地存储，支持 WebDAV/S3 备份。
+基于 Flutter 的跨平台 LLM 客户端，覆盖 Android、iOS、macOS、Windows 与 Linux（HarmonyOS 版在独立仓库维护）。用户接入自己的 API key 或登录订阅账号后使用模型；支持 OpenAI/Gemini/Claude 原生协议及任意 OpenAI 兼容端点，含自托管模型。模型可调用 MCP 服务器、导入技能、联网搜索，并可绑定工作区读写文件与执行命令（移动端经 PRoot/iSH 的 Linux 沙盒，桌面端走系统 shell）。数据本地存储，无自有账号系统，支持 WebDAV/S3 备份。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持原生 OpenAI/Claude/Gemini 协议及任意 OpenAI 兼容端点与自托管模型
-- 工作区绑定后模型获得 shell、文件读写等 8 个工具，移动端在 PRoot Linux 沙箱内执行
-- 接入 MCP 服务器（Streamable HTTP/SSE/STDIO）并支持 SKILL.md 技能导入
-- 多 API key 负载均衡、按提供商代理设置与提示缓存
+- 接入 OpenAI、Gemini、Claude 协议及任意 OpenAI 兼容端点，含自托管模型
+- 工作区提供 8 个工具（shell/读写文件/grep 等），移动端在 Linux 沙盒内运行
+- MCP 支持（Streamable HTTP/SSE/STDIO）与 SKILL.md 技能导入
+- 长期记忆后台管线：提取、去重、合并为四类记忆
 
 ## 适用场景
 
-- 在手机和桌面用一个应用切换多家模型服务
-- 让模型在本地沙箱中读写文件、运行命令完成任务
-- 接入 MCP 服务器和自定义技能扩展助手能力
-- 会话数据全部留在本地并自行备份
+- 在手机和电脑上用一个客户端切换多个模型服务商
+- 让模型在工作区里读写文件并执行命令完成任务的 Agent 使用
+- 通过 MCP 服务器与自定义技能扩展客户端能力
+- 本地存储对话与设置，自行备份到 WebDAV/S3
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5: **An open-source LLM client for mobile and desktop.**
 > L26: Kelivo is a cross-platform LLM client built with Flutter for Android, iOS, macOS, Windows and Linux. Connect your o
-> L103: - **Native protocols**: OpenAI Chat Completions and Responses API, Google Gemini and Vertex AI, and Anthropic Clau
-> L114: - **Workspaces**: bind a conversation to a workspace to give the model eight tools: `shell`, `read_file`, `view_im
+> L28: Kelivo goes beyond chat. Models can search the web, call MCP servers, follow skills and remember what matters to yo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `9785e1f41e15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1e05b7f5b8bd` · [字段定义](../../DATASET.md)*

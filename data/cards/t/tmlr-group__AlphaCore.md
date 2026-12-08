@@ -1,6 +1,6 @@
 # tmlr-group/AlphaCore
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tmlr-group/AlphaCore) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tmlr-group/AlphaCore) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
 
 **给 Alpha 系 agent 应用提供共享执行运行时与工具沙箱**
 

@@ -1,6 +1,6 @@
 # OlehDemishev/AIHubBar
 
-⭐ 4 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OlehDemishev/AIHubBar) · [官网](https://olehdemishev.github.io/AIHubBar/) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/OlehDemishev/AIHubBar) · [官网](https://olehdemishev.github.io/AIHubBar/) · 个人维护 · 中文 README
 
 **macOS 菜单栏 AI 服务用量与会话管理面板**
 

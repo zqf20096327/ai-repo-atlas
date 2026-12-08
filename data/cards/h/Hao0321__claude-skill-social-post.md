@@ -1,6 +1,6 @@
 # Hao0321/claude-skill-social-post
 
-⭐ 922 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Hao0321/claude-skill-social-post) · [官网](https://www.facebook.com/lo.jain.hao) · 个人维护 · 中文 README
+⭐ 923 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Hao0321/claude-skill-social-post) · [官网](https://www.facebook.com/lo.jain.hao) · 个人维护 · 中文 README
 
 **给社群经营者用 Claude Code/Codex 自动撰写与发布社群贴文的 Skill**
 

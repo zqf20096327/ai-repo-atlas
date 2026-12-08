@@ -1,6 +1,6 @@
 # Tencent/AI-Infra-Guard
 
-⭐ 7,896 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Tencent/AI-Infra-Guard) · [官网](https://tencent.github.io/AI-Infra-Guard/) · 组织维护 · 中文 README
+⭐ 7,902 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Tencent/AI-Infra-Guard) · [官网](https://tencent.github.io/AI-Infra-Guard/) · 组织维护 · 中文 README
 
 **AI 红队测试平台：扫描 AI 基础设施与 Agent/MCP/技能安全风险**
 

@@ -1,6 +1,6 @@
 # Hariketsu/bilidude
 
-⭐ 4 · TypeScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Hariketsu/bilidude) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Chrome 侧边栏扩展：用自己的大模型总结和提问 B 站视频**
 
@@ -11,7 +11,7 @@ BiliDude 是一个 Chrome 扩展，读取当前 B 站视频的字幕并发给用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

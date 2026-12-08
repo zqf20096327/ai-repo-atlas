@@ -1,6 +1,6 @@
 # PushkarDesai-06/LearnPath
 
-⭐ 13 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/PushkarDesai-06/LearnPath) · [官网](https://learnpathxyz.vercel.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/PushkarDesai-06/LearnPath) · [官网](https://learnpathxyz.vercel.app) · 个人维护
 
 **为学习者生成并动态调整个性化课程路径的 AI 学习平台**
 

@@ -1,6 +1,6 @@
 # mareasw/ontoskills
 
-⭐ 23 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
 
 **将 SKILL.md 编译为 OWL 2 本体的神经符号技能编译器**
 

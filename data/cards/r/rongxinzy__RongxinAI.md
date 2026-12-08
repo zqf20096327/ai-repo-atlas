@@ -1,6 +1,6 @@
 # rongxinzy/RongxinAI
 
-⭐ 165 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/rongxinzy/RongxinAI) · [官网](https://www.rongxzyai.com) · 组织维护 · 中文 README
+⭐ 165 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rongxinzy/RongxinAI) · [官网](https://www.rongxzyai.com) · 组织维护 · 中文 README
 
 **开源桌面 AI 智能体：内置免费模型与本地 GGUF，聊天应用派任务**
 

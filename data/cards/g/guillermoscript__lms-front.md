@@ -1,6 +1,6 @@
 # guillermoscript/lms-front
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/guillermoscript/lms-front) · [官网](https://preciopana.com) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/guillermoscript/lms-front) · [官网](https://preciopana.com) · 个人维护
 
 **面向创作者与学校的多租户开源 LMS，可自托管售卖课程**
 

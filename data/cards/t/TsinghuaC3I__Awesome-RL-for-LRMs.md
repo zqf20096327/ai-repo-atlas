@@ -1,6 +1,6 @@
 # TsinghuaC3I/Awesome-RL-for-LRMs
 
-⭐ 2,503 · TeX · MIT · 推送 2026-11-18 · [GitHub](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) · [官网](https://arxiv.org/abs/2509.08827) · 组织维护 · 中文 README
+⭐ 2,504 · TeX · MIT · 推送 2026-11-18 · [GitHub](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) · [官网](https://arxiv.org/abs/2509.08827) · 组织维护 · 中文 README
 
 **面向研究者的强化学习训练大推理模型论文集**
 

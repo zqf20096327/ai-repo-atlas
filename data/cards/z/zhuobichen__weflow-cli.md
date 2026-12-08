@@ -1,6 +1,6 @@
 # zhuobichen/weflow-cli
 
-⭐ 223 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
+⭐ 228 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
 
 **本地读取微信聊天记录并导出、检索与 RAG 问答的 CLI 工具**
 

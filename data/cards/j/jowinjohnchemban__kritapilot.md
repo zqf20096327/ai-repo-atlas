@@ -1,6 +1,6 @@
 # jowinjohnchemban/kritapilot
 
-⭐ 13 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/jowinjohnchemban/kritapilot) · [官网](https://pypi.org/project/kritapilot/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/jowinjohnchemban/kritapilot) · [官网](https://pypi.org/project/kritapilot/) · 个人维护
 
 **让 AI 代理与内置聊天在 Krita 中作画、修图、生成动画视频的 MCP 服务器**
 

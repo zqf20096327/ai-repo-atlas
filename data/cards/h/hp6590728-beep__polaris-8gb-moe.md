@@ -1,6 +1,6 @@
 # hp6590728-beep/polaris-8gb-moe
 
-⭐ 3 · PowerShell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hp6590728-beep/polaris-8gb-moe) · 个人维护
+⭐ 3 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hp6590728-beep/polaris-8gb-moe) · 个人维护
 
 **在 8GB Polaris GPU 上跑 Qwen3.6-35B MoE 的完整调优记录**
 

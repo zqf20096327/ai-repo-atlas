@@ -1,6 +1,6 @@
 # LuckyPools/luck-report-server
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/LuckyPools/luck-report-server) · 个人维护 · 中文 README
+⭐ 19 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/LuckyPools/luck-report-server) · 个人维护 · 中文 README
 
 **内置 AI 助手的开源中国式复杂报表引擎**
 

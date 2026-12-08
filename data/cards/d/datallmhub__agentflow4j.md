@@ -1,6 +1,6 @@
 # datallmhub/agentflow4j
 
-⭐ 146 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
+⭐ 146 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
 
 **Java 多智能体工作流框架：编排、治理与人审一体化**
 

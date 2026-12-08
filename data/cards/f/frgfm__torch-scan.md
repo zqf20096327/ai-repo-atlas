@@ -1,6 +1,6 @@
 # frgfm/torch-scan
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/frgfm/torch-scan) · [官网](https://frgfm.github.io/torch-scan/) · 个人维护
+⭐ 221 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/frgfm/torch-scan) · [官网](https://frgfm.github.io/torch-scan/) · 个人维护
 
 **给 PyTorch 开发者度量模型资源开销的分析库**
 

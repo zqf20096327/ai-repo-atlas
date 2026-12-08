@@ -1,6 +1,6 @@
 # 2501Pr0ject/RAGnarok-AI
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/2501Pr0ject/RAGnarok-AI) · [官网](https://ra-gnarok-ai-q3an.vercel.app) · 组织维护
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/2501Pr0ject/RAGnarok-AI) · [官网](https://ra-gnarok-ai-q3an.vercel.app) · 组织维护
 
 **本地优先的 RAG 评测框架：评估、基准与监控 RAG 流水线**
 

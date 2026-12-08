@@ -1,6 +1,6 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 个人维护 · 中文 README
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 个人维护 · 中文 README
 
 **把 AI 编码 CLI 接入 11 个聊天渠道的自托管 Agent 网关**
 

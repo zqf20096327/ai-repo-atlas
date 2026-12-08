@@ -1,6 +1,6 @@
 # patlux/pi-commandcode-provider
 
-⭐ 217 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
+⭐ 218 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
 
 **为 pi/OMP 接入 Command Code Provider API 的自定义模型提供方扩展**
 

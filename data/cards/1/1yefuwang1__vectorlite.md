@@ -1,6 +1,6 @@
 # 1yefuwang1/vectorlite
 
-⭐ 360 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
+⭐ 360 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
 **SQLite 向量检索扩展：让任意语言用 SQL 做 ANN 搜索**
 

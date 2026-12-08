@@ -1,6 +1,6 @@
 # humanlayer/humanlayer
 
-⭐ 13,007 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/humanlayer/humanlayer) · [官网](https://humanlayer.dev/code) · 组织维护
+⭐ 13,011 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/humanlayer/humanlayer) · [官网](https://humanlayer.dev/code) · 组织维护
 
 **团队统一托管与协作编码 agent 的桌面/Web 平台**
 

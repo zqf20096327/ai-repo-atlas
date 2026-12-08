@@ -1,6 +1,6 @@
 # ZSeven-W/dsh-game-studio
 
-⭐ 1,162 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
+⭐ 1,178 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
 
 **用一句话生成可玩小游戏的 agent 插件：预览、AI 配图、一键发布**
 

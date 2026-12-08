@@ -1,6 +1,6 @@
 # eullm/eullm
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
 
 **本地 GGUF 模型运行时：提供 OpenAI/Ollama 兼容 API 与审计记录**
 

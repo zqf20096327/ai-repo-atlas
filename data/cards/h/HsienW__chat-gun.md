@@ -1,6 +1,6 @@
 # HsienW/chat-gun
 
-⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
+⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
 
 **开发者用的全栈 Agent 应用：治理机制完备的对话与客服演示**
 

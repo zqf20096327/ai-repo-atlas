@@ -1,6 +1,6 @@
 # app-vox/vox
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/app-vox/vox) · [官网](https://usevox.app/) · 组织维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/app-vox/vox) · [官网](https://usevox.app/) · 组织维护
 
 **本地 Whisper 语音转文字工具，音频不出设备**
 

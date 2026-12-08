@@ -1,6 +1,6 @@
 # veeno7/mininet-browser
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/veeno7/mininet-browser) · [官网](https://veeno7.github.io/mininet-browser/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让任意 AI 驱动的浏览器：多 AI 分标签操控网页，用户掌控审批**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

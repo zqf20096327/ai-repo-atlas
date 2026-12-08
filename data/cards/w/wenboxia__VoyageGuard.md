@@ -1,6 +1,6 @@
 # wenboxia/VoyageGuard
 
-⭐ 16 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/wenboxia/VoyageGuard) · [官网](https://voyageguard-two.vercel.app) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wenboxia/VoyageGuard) · [官网](https://voyageguard-two.vercel.app) · 个人维护 · 中文 README
 
 **出行气象决策 Agent：大风天判断航班/船班风险**
 

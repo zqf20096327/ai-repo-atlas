@@ -1,6 +1,6 @@
 # stijnverpoest/triathlon-agent-public
 
-⭐ 11 · Python · 推送 2026-10-20 · [GitHub](https://github.com/stijnverpoest/triathlon-agent-public) · 个人维护
+⭐ 11 · Python · 推送 2026-12-07 · [GitHub](https://github.com/stijnverpoest/triathlon-agent-public) · 个人维护
 
 **为铁三/跑步/越野跑者逐周制定训练计划的多 agent 教练工作流**
 

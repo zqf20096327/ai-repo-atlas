@@ -1,6 +1,6 @@
 # khanhtq29vn/contextcraft
 
-⭐ 66 · Zig · MIT · 推送 2026-12-03 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
+⭐ 65 · Zig · MIT · 推送 2026-12-03 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
 
 **为 LLM 生成预算内代码库上下文的压缩工具**
 

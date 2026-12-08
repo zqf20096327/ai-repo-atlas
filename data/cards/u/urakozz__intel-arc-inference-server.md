@@ -1,6 +1,6 @@
 # urakozz/intel-arc-inference-server
 
-⭐ 44 · C++ · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
+⭐ 46 · C++ · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
 **面向 Intel Arc Pro B70 显卡的从零编写的 LLM 推理服务器**
 

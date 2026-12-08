@@ -1,6 +1,6 @@
 # orzcls/PersonaLingo
 
-⭐ 33 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/orzcls/PersonaLingo) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/orzcls/PersonaLingo) · 个人维护
 
 **面向雅思口语学习者的个性化语料库生成器（Agent 技能+后端）**
 

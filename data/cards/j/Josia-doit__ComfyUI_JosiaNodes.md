@@ -1,6 +1,6 @@
 # Josia-doit/ComfyUI_JosiaNodes
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Josia-doit/ComfyUI_JosiaNodes) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Josia-doit/ComfyUI_JosiaNodes) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的轻量化中文图像/视频生成实用节点集**
 

@@ -1,6 +1,6 @@
 # stochasticai/xTuring
 
-⭐ 2,681 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stochasticai/xTuring) · [官网](https://xturing.stochastic.ai) · 组织维护
+⭐ 2,681 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stochasticai/xTuring) · [官网](https://xturing.stochastic.ai) · 组织维护
 
 **开源 LLM 微调/评测/推理库，本地或私有云个性化模型**
 

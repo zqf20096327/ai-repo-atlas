@@ -1,6 +1,6 @@
 # explAIn-channel/bratan-robot
 
-⭐ 3 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/explAIn-channel/bratan-robot) · [官网](https://www.youtube.com/@explAIn_ru) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用二手扫地机+安卓手机+3D打印柯基外壳做的自主家庭机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

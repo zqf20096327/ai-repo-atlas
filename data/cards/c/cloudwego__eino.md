@@ -1,6 +1,6 @@
 # cloudwego/eino
 
-⭐ 13,780 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cloudwego/eino) · [官网](https://www.cloudwego.io/docs/eino/) · 组织维护 · 中文 README
+⭐ 13,790 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cloudwego/eino) · [官网](https://www.cloudwego.io/docs/eino/) · 组织维护 · 中文 README
 
 **Go 语言的 LLM/AI 应用开发框架**
 

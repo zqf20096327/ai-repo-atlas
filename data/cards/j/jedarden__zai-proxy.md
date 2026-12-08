@@ -1,6 +1,6 @@
 # jedarden/zai-proxy
 
-⭐ 11 · Go · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jedarden/zai-proxy) · [官网](https://jedarden.com) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/zai-proxy) · [官网](https://jedarden.com) · 个人维护
 
 **为 Z.AI Claude API 提供代理、限流与指标看板**
 

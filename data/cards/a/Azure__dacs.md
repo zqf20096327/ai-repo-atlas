@@ -1,6 +1,6 @@
 # Azure/dacs
 
-⭐ 43 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Azure/dacs) · 组织维护
+⭐ 45 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Azure/dacs) · 组织维护
 
 **面向 Kubernetes 数据密集型负载的分布式缓存加速系统**
 

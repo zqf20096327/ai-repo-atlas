@@ -1,6 +1,6 @@
 # evansinho/Lumina
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/evansinho/Lumina) · [官网](https://uselumina.io) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/evansinho/Lumina) · [官网](https://uselumina.io) · 组织维护
 
 **LLM 应用自托管可观测平台：追踪成本、延迟与质量**
 

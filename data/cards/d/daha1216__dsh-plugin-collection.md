@@ -1,6 +1,6 @@
 # daha1216/dsh-plugin-collection
 
-⭐ 21 · PowerShell · 推送 2026-11-17 · [GitHub](https://github.com/daha1216/dsh-plugin-collection) · 个人维护 · 中文 README
+⭐ 22 · PowerShell · 推送 2026-11-17 · [GitHub](https://github.com/daha1216/dsh-plugin-collection) · 个人维护 · 中文 README
 
 **DeepSeek Harness 第三方插件精选目录：索引、安装与更新命令**
 

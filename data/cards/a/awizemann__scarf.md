@@ -1,6 +1,6 @@
 # awizemann/scarf
 
-⭐ 933 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护
+⭐ 935 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护
 
 **为 Hermes AI agent 提供原生 macOS/iOS 图形管理客户端**
 

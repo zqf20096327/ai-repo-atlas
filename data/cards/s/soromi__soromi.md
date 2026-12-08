@@ -1,6 +1,6 @@
 # soromi/soromi
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/soromi/soromi) · [官网](https://soromi.dev) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/soromi/soromi) · [官网](https://soromi.dev) · 个人维护
 
 **给 AI 编码 agent 的统一宿主：按项目管理终端、账号与会话**
 

@@ -1,6 +1,6 @@
 # TechGuardCoders/nuemac
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TechGuardCoders/nuemac) · [官网](https://techguardcoders.github.io/nuemac/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TechGuardCoders/nuemac) · [官网](https://techguardcoders.github.io/nuemac/) · 组织维护
 
 **面向 16GB Apple Silicon Mac 的本地 LLM 推理引擎**
 

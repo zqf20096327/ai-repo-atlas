@@ -1,6 +1,6 @@
 # kevinnie2003/LOMAssistant
 
-⭐ 163 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kevinnie2003/LOMAssistant) · 个人维护 · 中文 README
+⭐ 164 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kevinnie2003/LOMAssistant) · 个人维护 · 中文 README
 
 **给《活侠传》玩家的全能 Mod：AI 陪玩、剧情辅助与存档增强**
 

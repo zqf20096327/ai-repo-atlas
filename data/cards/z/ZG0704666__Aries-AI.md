@@ -1,6 +1,6 @@
 # ZG0704666/Aries-AI
 
-⭐ 148 · Kotlin · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ZG0704666/Aries-AI) · [官网](https://aries-agent.com) · 个人维护 · 中文 README
+⭐ 147 · Kotlin · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ZG0704666/Aries-AI) · [官网](https://aries-agent.com) · 个人维护 · 中文 README
 
 **安卓端 AI Agent：自然语言自动操控手机跨应用执行任务**
 

@@ -1,6 +1,6 @@
 # seojoonkim/prompt-guard
 
-⭐ 181 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
+⭐ 182 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
 
 **保护 AI agent 免受提示注入攻击的防御库**
 

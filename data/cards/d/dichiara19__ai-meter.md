@@ -1,6 +1,6 @@
 # dichiara19/ai-meter
 
-⭐ 5 · C# · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dichiara19/ai-meter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Windows 11 任务栏显示各 AI 服务用量与限额的监控工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

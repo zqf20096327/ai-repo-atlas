@@ -1,6 +1,6 @@
 # Mohamedelrefaie/CarCrashNet
 
-⭐ 40 · 推送 2026-08-03 · [GitHub](https://github.com/Mohamedelrefaie/CarCrashNet) · [官网](https://arxiv.org/abs/2605.07098) · 组织维护
+⭐ 39 · 推送 2026-08-03 · [GitHub](https://github.com/Mohamedelrefaie/CarCrashNet) · [官网](https://arxiv.org/abs/2605.07098) · 组织维护
 
 **结构碰撞仿真的大规模数据集与层级神经求解器基准**
 

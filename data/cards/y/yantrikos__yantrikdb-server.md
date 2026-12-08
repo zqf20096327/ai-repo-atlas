@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb-server
 
-⭐ 183 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 183 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
 
 **面向 AI agent 的认知记忆数据库：去重、矛盾检测与时间衰减**
 

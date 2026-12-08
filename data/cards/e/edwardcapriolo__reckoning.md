@@ -1,6 +1,6 @@
 # edwardcapriolo/reckoning
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/edwardcapriolo/reckoning) · 个人维护
+⭐ 51 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/edwardcapriolo/reckoning) · 个人维护
 
 **面向 Java 开发者的本地 LLM 推理引擎，支持生成/嵌入/分类**
 

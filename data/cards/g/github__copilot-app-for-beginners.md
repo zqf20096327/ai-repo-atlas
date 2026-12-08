@@ -1,6 +1,6 @@
 # github/copilot-app-for-beginners
 
-⭐ 202 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/github/copilot-app-for-beginners) · [官网](https://gh.io/copilot-app-course) · 组织维护
+⭐ 204 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/github/copilot-app-for-beginners) · [官网](https://gh.io/copilot-app-course) · 组织维护
 
 **GitHub Copilot 桌面应用入门课程：教你指挥 AI 编码 agent**
 

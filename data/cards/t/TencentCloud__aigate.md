@@ -1,6 +1,6 @@
 # TencentCloud/aigate
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/TencentCloud/aigate) · 组织维护 · 中文 README
+⭐ 6 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TencentCloud/aigate) · 组织维护 · 中文 README
 
 **面向企业团队的自托管单二进制 LLM 网关**
 

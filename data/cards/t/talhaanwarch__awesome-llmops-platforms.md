@@ -1,6 +1,6 @@
 # talhaanwarch/awesome-llmops-platforms
 
-⭐ 41 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
+⭐ 41 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
 
 **面向 LLM 运维的开源工具清单：160 个可自托管工具按类编排**
 

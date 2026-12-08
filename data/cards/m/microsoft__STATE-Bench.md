@@ -1,6 +1,6 @@
 # microsoft/STATE-Bench
 
-⭐ 115 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/STATE-Bench) · [官网](https://microsoft.github.io/STATE-Bench/leaderboard/) · 组织维护
+⭐ 116 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/STATE-Bench) · [官网](https://microsoft.github.io/STATE-Bench/leaderboard/) · 组织维护
 
 **评测 AI agent 在企业多步工作流任务上的基准（450 任务）**
 

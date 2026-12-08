@@ -1,6 +1,6 @@
 # CatCatUncle/openworkbuddy
 
-⭐ 458 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/CatCatUncle/openworkbuddy) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
+⭐ 460 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/CatCatUncle/openworkbuddy) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
 
 **本机运行的 AI 办公工作台：一句话生成可编辑 PPT/Word/Excel/网页**
 

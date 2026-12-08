@@ -1,6 +1,6 @@
 # DanWahlin/agent-arcade
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DanWahlin/agent-arcade) · [官网](https://danwahlin.github.io/agent-arcade/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DanWahlin/agent-arcade) · [官网](https://danwahlin.github.io/agent-arcade/) · 个人维护
 
 **桌面透明覆盖层复古街机游戏合集，供等待 AI agent 时游玩**
 

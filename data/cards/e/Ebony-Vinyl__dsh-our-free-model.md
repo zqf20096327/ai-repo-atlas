@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 95,248 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 95,708 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 组织维护 · 中文 README
 
-**dsh 的免费模型 provider 插件：免 Key 接入多个模型渠道**
+**给 dsh 加免费模型车道的 provider 插件，免 Key 直用多组模型**
 
-dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，装上后模型选择器新增多组模型：免费车道（OpenCode 免密网关与 Kilo 免费池，无需账号或 Key）、十个账号渠道、内置 77 家提供商的聚合渠道，以及可串成降级链的路由。插件以纯挂载方式运行，不改内核、无构建步骤、零运行时依赖；每次刷新向上游重新拉取模型清单，可用性由本机网络出口实测。另提供 OpenAI 兼容的本地转发网关、用量看板与插件中心。免费额度由上游单方面提供，可能限流、收费或下线，隐私边界文档说明请求会上游可见。
+面向 DeepSeek Harness（dsh）的模型 provider 插件：安装后在模型选择器中追加多组模型，其中免费车道通过 OpenCode 免密网关与 Kilo 公共网关直连，无需账号或 API Key。以纯挂载方式运行，不改内核、无构建步骤、零运行时依赖；模型清单每次刷新向上游拉取，可用性由本机网络出口实测。另提供本地网关（Chat Completions/Responses/Anthropic Messages 三种线协议）、降级路由链、token 压缩、用量看板与插件内升级，也可不装 dsh 以独立服务方式运行。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，装�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,16 @@ dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，装�
 
 ## 能力要点
 
-- 免费车道免登录、免注册、免 API Key 使用模型
+- 免费车道直连 OpenCode 与 Kilo 网关，无需登录、注册或 API Key
 - 本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议
-- 聚合渠道内置 77 家提供商，支持降级链路由
-- 升级清单采用 Ed25519 签名校验
+- 多模型降级链（combo）与思考强度真实预算下发
+- 纯插件挂载：不改内核、无构建步骤、零依赖
 
 ## 适用场景
 
-- 在 dsh 里不填 Key 直接对话免费模型
-- 把自有账号渠道与 Key 渠道串成自动降级链
-- 让本机其它工具通过本地网关复用这些模型
+- 在 dsh 中不注册账号直接调用免费模型对话
+- 让本机其他工具通过本地网关复用同一批模型
+- 多个模型串成降级链避免单点失败
 
 ## 场景标签
 
@@ -45,7 +45,6 @@ dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，装�
 ## 证据(README 行号)
 
 > L66: dsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。
-> L68: 插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。
 > L80: |让本机其它工具复用|本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议|
 
 ## 星数曲线
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0b93c8e54a68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `dce810a9a2a6` · [字段定义](../../DATASET.md)*

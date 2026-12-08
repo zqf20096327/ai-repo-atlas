@@ -1,6 +1,6 @@
 # mindspore-ai/community
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/mindspore-ai/community) · 组织维护 · 中文 README
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mindspore-ai/community) · 组织维护 · 中文 README
 
 **MindSpore 社区治理资料仓库：章程、CLA、行为准则等**
 

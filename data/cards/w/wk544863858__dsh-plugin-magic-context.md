@@ -1,6 +1,6 @@
 # wk544863858/dsh-plugin-magic-context
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wk544863858/dsh-plugin-magic-context) · 个人维护 · 中文 README
 
 **为 DSH 会话提供持久记忆与上下文回收的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）桌面端的插件：将项目知识沉淀到插件自�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

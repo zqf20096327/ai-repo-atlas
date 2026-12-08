@@ -1,6 +1,6 @@
 # nitrain/nitrain
 
-⭐ 1,881 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/nitrain/nitrain) · 组织维护
+⭐ 1,882 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/nitrain/nitrain) · 组织维护
 
 **医学影像 AI 训练框架：采样、增强、训练、可视化**
 

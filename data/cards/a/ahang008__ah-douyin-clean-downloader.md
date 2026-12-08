@@ -1,6 +1,6 @@
 # ahang008/ah-douyin-clean-downloader
 
-⭐ 259 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/ahang008/ah-douyin-clean-downloader) · 个人维护 · 中文 README
+⭐ 260 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/ahang008/ah-douyin-clean-downloader) · 个人维护 · 中文 README
 
 **Codex 技能：下载抖音原视频、转写归档与批量改写口播稿**
 

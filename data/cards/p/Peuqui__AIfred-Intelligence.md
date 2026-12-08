@@ -1,6 +1,6 @@
 # Peuqui/AIfred-Intelligence
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
 
 **自托管多智能体个人助理：工具链、辩论模式、语音与本地推理**
 

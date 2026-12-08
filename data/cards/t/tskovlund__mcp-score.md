@@ -1,6 +1,6 @@
 # tskovlund/mcp-score
 
-⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tskovlund/mcp-score) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tskovlund/mcp-score) · 个人维护
 
 **让 AI 助手生成与编辑乐谱的 MCP server（MusicXML+MuseScore）**
 

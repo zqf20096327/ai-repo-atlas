@@ -1,6 +1,6 @@
 # epam/ai-dial-sdk
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/epam/ai-dial-sdk) · [官网](https://dialx.ai) · 组织维护
+⭐ 203 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/epam/ai-dial-sdk) · [官网](https://dialx.ai) · 组织维护
 
 **为 AI DIAL 平台构建应用与模型适配器的 Python SDK**
 

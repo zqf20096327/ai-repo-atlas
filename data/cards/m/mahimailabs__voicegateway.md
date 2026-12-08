@@ -1,6 +1,6 @@
 # mahimailabs/voicegateway
 
-⭐ 60 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/mahimailabs/voicegateway) · [官网](https://voicegateway.dev) · 组织维护
+⭐ 61 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/mahimailabs/voicegateway) · [官网](https://voicegateway.dev) · 组织维护
 
 **LiveKit 语音 Agent 的容量测试与通话画像仪表盘**
 

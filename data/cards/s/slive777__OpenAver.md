@@ -1,6 +1,6 @@
 # slive777/OpenAver
 
-⭐ 384 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/slive777/OpenAver) · 个人维护 · 中文 README
+⭐ 385 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/slive777/OpenAver) · 个人维护 · 中文 README
 
 **本地 JAV 元数据刮削与媒体库管理桌面应用，产出 NFO 供媒体服务器使用**
 

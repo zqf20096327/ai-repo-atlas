@@ -1,6 +1,6 @@
 # douglasjunior/agent-remote-control
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/douglasjunior/agent-remote-control) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/douglasjunior/agent-remote-control) · 个人维护
 
 **远程指挥多个 AI 编码代理协作写码并开 PR 的自托管服务**
 

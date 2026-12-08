@@ -1,6 +1,6 @@
 # jgmontoya/shaka
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jgmontoya/shaka) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jgmontoya/shaka) · 个人维护
 
 **给 AI 编程助手的本地共享上下文/记忆/工作流/安全钩子框架**
 

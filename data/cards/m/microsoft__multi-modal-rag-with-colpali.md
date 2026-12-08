@@ -1,6 +1,6 @@
 # microsoft/multi-modal-rag-with-colpali
 
-⭐ 27 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/multi-modal-rag-with-colpali) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/multi-modal-rag-with-colpali) · 组织维护
 
 **面向企业的视觉文档 RAG 部署加速器（AKS + ColPali）**
 

@@ -1,6 +1,6 @@
 # Cyclenerd/google-cloud-litellm-proxy
 
-⭐ 65 · Dockerfile · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Cyclenerd/google-cloud-litellm-proxy) · 个人维护
+⭐ 66 · Dockerfile · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Cyclenerd/google-cloud-litellm-proxy) · 个人维护
 
 **在 Google Cloud 上部署 LiteLLM 代理的指南（OpenAI 格式访问 Vertex AI 模型）**
 

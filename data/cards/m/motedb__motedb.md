@@ -1,6 +1,6 @@
 # motedb/motedb
 
-⭐ 52 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/motedb/motedb) · [官网](https://motedb.github.io) · 组织维护
+⭐ 52 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/motedb/motedb) · [官网](https://motedb.github.io) · 组织维护
 
 **面向具身智能与机器人的嵌入式多模态 SQL 数据库**
 

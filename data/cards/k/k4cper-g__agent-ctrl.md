@@ -1,6 +1,6 @@
 # k4cper-g/agent-ctrl
 
-⭐ 70 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/k4cper-g/agent-ctrl) · 个人维护
+⭐ 71 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/k4cper-g/agent-ctrl) · 个人维护
 
 **供 AI agent 驱动原生桌面 UI 的 Rust 命令行工具**
 

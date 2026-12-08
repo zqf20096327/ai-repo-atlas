@@ -1,6 +1,6 @@
 # obscurusinf-lab/tiberius-ai
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/obscurusinf-lab/tiberius-ai) · [官网](https://github.com/obscurusinf-lab/tiberius-ai/releases/latest) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/obscurusinf-lab/tiberius-ai) · [官网](https://github.com/obscurusinf-lab/tiberius-ai/releases/latest) · 个人维护
 
 **在个人电脑本地运行的 AI 助手：对话、文档问答、图像与语音**
 

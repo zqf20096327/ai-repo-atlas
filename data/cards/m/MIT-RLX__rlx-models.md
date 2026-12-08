@@ -1,6 +1,6 @@
 # MIT-RLX/rlx-models
 
-⭐ 40 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/MIT-RLX/rlx-models) · [官网](https://crates.io/crates/rlx-models) · 组织维护
+⭐ 40 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/MIT-RLX/rlx-models) · [官网](https://crates.io/crates/rlx-models) · 组织维护
 
 **为 RLX 编译器/运行时提供 226 个模型族的 Rust 移植库**
 

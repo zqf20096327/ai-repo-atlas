@@ -1,6 +1,6 @@
 # immortal71/openoncology
 
-⭐ 74 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/immortal71/openoncology) · [官网](https://www.oncopurpose.com/) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/immortal71/openoncology) · [官网](https://www.oncopurpose.com/) · 个人维护
 
 **为测序实验室与肿瘤医生匹配肿瘤基因变异的证据与药物排序**
 

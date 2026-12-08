@@ -1,6 +1,6 @@
 # hoodini/yuv-studio
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
+⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
 **给视频创作者与 AI Agent 的浏览器端视频编辑器**
 

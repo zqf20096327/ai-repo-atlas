@@ -1,6 +1,6 @@
 # Health-525/courseraptor
 
-⭐ 50 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Health-525/courseraptor) · [官网](https://courseraptor.com) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Health-525/courseraptor) · [官网](https://courseraptor.com) · 个人维护 · 中文 README
 
 **面向大学生的本地优先 AI 学习工作台：课表、待办、资料一站整理**
 

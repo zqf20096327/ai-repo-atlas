@@ -1,6 +1,6 @@
 # beehive-lab/jitllm
 
-⭐ 305 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
+⭐ 305 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
 **JVM 上的 GPU LLM 推理与服务引擎，纯 Java 实现**
 

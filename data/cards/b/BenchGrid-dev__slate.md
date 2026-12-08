@@ -1,6 +1,6 @@
 # BenchGrid-dev/slate
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/BenchGrid-dev/slate) · [官网](https://slate.benchgrid.dev) · 组织维护 · 中文 README
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/BenchGrid-dev/slate) · [官网](https://slate.benchgrid.dev) · 组织维护 · 中文 README
 
 **面向人类与 AI agent 的 NixOS Linux 桌面系统**
 

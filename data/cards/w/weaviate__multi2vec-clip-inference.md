@@ -1,6 +1,6 @@
 # weaviate/multi2vec-clip-inference
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/multi2vec-clip-inference) · 组织维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/multi2vec-clip-inference) · 组织维护
 
 **为 Weaviate multi2vec-clip 模块提供 CLIP 多模态向量的推理容器**
 

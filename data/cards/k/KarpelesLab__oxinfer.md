@@ -1,6 +1,6 @@
 # KarpelesLab/oxinfer
 
-⭐ 7 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **纯 Rust 本地推理引擎：在任意设备上运行语言/视觉/图像/语音/嵌入模型**
 
@@ -11,7 +11,7 @@ oxinfer 用纯 Rust 实现本地推理，无需 BLAS 或机器学习框架，直
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

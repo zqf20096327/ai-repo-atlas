@@ -1,6 +1,6 @@
 # tryatlas/atlas
 
-⭐ 9,075 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tryatlas/atlas) · [官网](https://www.tryatlas.cc/) · 组织维护
+⭐ 9,074 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tryatlas/atlas) · [官网](https://www.tryatlas.cc/) · 组织维护
 
 **给工程团队记录并管理多个编码 agent 会话的协作层**
 

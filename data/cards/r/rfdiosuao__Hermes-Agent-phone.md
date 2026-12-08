@@ -1,6 +1,6 @@
 # rfdiosuao/Hermes-Agent-phone
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/Hermes-Agent-phone) · 组织维护 · 中文 README
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/Hermes-Agent-phone) · 组织维护 · 中文 README
 
 **通过 HTTP API 让 AI Agent 控制 Android 设备的自动化应用**
 

@@ -1,6 +1,6 @@
 # OrrisTech/Awesome-AI-Design-Tools
 
-⭐ 14 · 推送 2026-11-28 · [GitHub](https://github.com/OrrisTech/Awesome-AI-Design-Tools) · [官网](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools) · 组织维护
+⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/OrrisTech/Awesome-AI-Design-Tools) · [官网](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools) · 组织维护
 
 **AI 设计工具策展清单：按设计领域分类收录工具条目**
 

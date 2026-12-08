@@ -1,6 +1,6 @@
 # Yaro-lu/ruanruan
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Yaro-lu/ruanruan) · [官网](https://github.com/Yaro-lu/ruanruan#readme) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Yaro-lu/ruanruan) · [官网](https://github.com/Yaro-lu/ruanruan#readme) · 个人维护 · 中文 README
 
 **微信上的长期拟人人物 Agent：连续人格、动态生活与独立审稿**
 

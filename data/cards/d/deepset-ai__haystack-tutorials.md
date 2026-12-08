@@ -1,6 +1,6 @@
 # deepset-ai/haystack-tutorials
 
-⭐ 378 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/deepset-ai/haystack-tutorials) · [官网](https://haystack.deepset.ai/tutorials) · 组织维护
+⭐ 378 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/deepset-ai/haystack-tutorials) · [官网](https://haystack.deepset.ai/tutorials) · 组织维护
 
 **Haystack 框架的官方教程集合仓库**
 

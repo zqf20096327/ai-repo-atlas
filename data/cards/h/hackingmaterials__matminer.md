@@ -1,6 +1,6 @@
 # hackingmaterials/matminer
 
-⭐ 633 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hackingmaterials/matminer) · [官网](https://hackingmaterials.github.io/matminer/) · 组织维护
+⭐ 633 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hackingmaterials/matminer) · [官网](https://hackingmaterials.github.io/matminer/) · 组织维护
 
 **材料科学领域的数据挖掘 Python 工具库**
 

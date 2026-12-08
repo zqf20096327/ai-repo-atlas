@@ -1,10 +1,10 @@
 # vladmandic/sdnext
 
-⭐ 7,388 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
+⭐ 7,391 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
 
-**面向用户的扩散模型图像/视频生成与编辑 WebUI**
+**面向生成图像/视频创作者的一体化 Diffusion WebUI**
 
-开源 Web 界面，用于以文本或图像生成/编辑图像与视频：支持文生图、图生图、文生视频、图生视频、内绘/外绘、放大、字幕标注、着色等处理，可用 LoRA、ControlNet、IP-Adapters 引导生成。运行于 NVIDIA/AMD/Intel/Apple Silicon/CPU 多种硬件，内置安装器管理依赖与更新，提供 Docker 容器配方与 Windows 一体化启动器 exe。代码基于 AUTOMATIC1111 的 Stable Diffusion WebUI 原始代码库构建，面向直接使用扩散模型产出的创作者。
+SD.Next 是一个开源 Web 界面，用于使用多种扩散模型生成与编辑图像和视频，支持文生图、图生图、文生视频、图生视频等工作流，并提供 LoRA、ControlNet、IP-Adapter、提示词增强等引导手段，以及打标、放大、插帧、上色等处理功能。内置安装器负责依赖管理与更新，支持 SDNQ 量化与 CPU/GPU 显存调配，可在 NVIDIA、AMD、Intel、Apple Silicon 及 CPU 等多种硬件配置上运行，提供桌面与移动端界面、多主题和多语言。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 文生图/图生图/文生视频/图生视频与内绘、外绘、放大、字幕等处理
-- LoRA、ControlNet、IP-Adapters 引导生成，模型自动检测与参考列表自动下载
-- 支持 NVIDIA CUDA、AMD ROCm/ZLUDA、Intel IPEX、OpenVINO、Apple MPS 与 CPU-only
-- 内置安装器管理依赖与更新，提供 Docker 配方与 Windows exe 启动器
+- 支持文生图、图生图、文生视频、图生视频及 inpaint/outpaint 等编辑工作流
+- 跨硬件运行：CUDA、ROCm、ZLUDA、Intel IPEX、OpenVINO、Apple MPS 与 CPU-only
+- 内置安装器管理依赖与更新，支持 SDNQ 量化与显存 offloading
+- 支持 LoRA、ControlNet、IP-Adapter 与自定义脚本扩展
 
 ## 适用场景
 
-- 用本地 GPU 生成和编辑图像或视频
-- 为图像添加字幕、标签并做放大、插帧、着色处理
-- 通过 ControlNet/LoRA 精细控制生成结果
+- 用文本或图像生成图片和视频并进行编辑精修
+- 给图像批量打标、放大、插帧、上色
+- 在 AMD/Intel/Apple 等非 CUDA 环境下运行扩散模型
+- 通过队列调度批量生成任务
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: SD.Next is a state-of-the-art open-source web interface for generating and editing images and video with a wide rang
-> L56: - **Generate:** Text-to-image, image-to-image, text-to-video, and image-to-video.
+> L35: - **Generate and edit:** Create **images** or **videos** from text or images; *edit, inpaint, outpaint, refine, det
+> L70: SD.Next supports a range of hardware, with GPU acceleration and CPU-only execution. Supported platforms include:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `019d5139616e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `202cc2416343` · [字段定义](../../DATASET.md)*

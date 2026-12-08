@@ -1,6 +1,6 @@
 # pielas-activy/humanizer-pl
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/pielas-activy/humanizer-pl) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/pielas-activy/humanizer-pl) · 个人维护
 
 **波兰语+英语双语的去 AI 痕迹改写技能，供 Claude Code 使用**
 

@@ -1,6 +1,6 @@
 # Shreyasdbz/threat-forge
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Shreyasdbz/threat-forge) · [官网](https://www.threatforge.dev) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shreyasdbz/threat-forge) · [官网](https://www.threatforge.dev) · 个人维护
 
 **为开发者提供画布式威胁建模与 AI 辅助 STRIDE 分析**
 

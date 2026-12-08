@@ -1,6 +1,6 @@
 # sail-sg/oat
 
-⭐ 678 · Python · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/sail-sg/oat) · 组织维护
+⭐ 679 · Python · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/sail-sg/oat) · 组织维护
 
 **面向研究的 LLM 在线对齐训练框架，支持 PPO/GRPO/在线 DPO 等算法**
 

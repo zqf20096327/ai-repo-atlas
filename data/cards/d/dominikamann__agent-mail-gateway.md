@@ -1,6 +1,6 @@
 # dominikamann/agent-mail-gateway
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dominikamann/agent-mail-gateway) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dominikamann/agent-mail-gateway) · 个人维护
 
 **给 AI agent 分配独立受控邮箱的自托管 MCP/REST 网关**
 

@@ -1,6 +1,6 @@
 # Nyx-Amanises/AI-Intelligent-Learning-Assistant-System
 
-⭐ 12 · TSQL · 推送 2026-12-06 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
+⭐ 13 · TSQL · 推送 2026-12-07 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
 
 **全栈 AI 学习助手：资料 RAG 检索、AI 出题总结与学习分析**
 

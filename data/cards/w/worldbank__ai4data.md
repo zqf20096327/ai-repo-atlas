@@ -1,6 +1,6 @@
 # worldbank/ai4data
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/worldbank/ai4data) · [官网](https://worldbank.github.io/ai4data/) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/worldbank/ai4data) · [官网](https://worldbank.github.io/ai4data/) · 组织维护
 
 **世界银行项目工具集：用 AI 生产/治理统计数据并让数据可被 AI 使用**
 

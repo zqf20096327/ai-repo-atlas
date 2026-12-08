@@ -1,6 +1,6 @@
 # sbtxdy/agyrs
 
-⭐ 6 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
+⭐ 8 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的 Rust 双引擎 MCP+CLI 工作台**
 

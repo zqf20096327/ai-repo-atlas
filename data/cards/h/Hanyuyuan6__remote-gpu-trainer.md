@@ -1,6 +1,6 @@
 # Hanyuyuan6/remote-gpu-trainer
 
-⭐ 43 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Hanyuyuan6/remote-gpu-trainer) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hanyuyuan6/remote-gpu-trainer) · 个人维护 · 中文 README
 
 **让编码 Agent 在租用 GPU 上安全训练并守护检查点与计费**
 

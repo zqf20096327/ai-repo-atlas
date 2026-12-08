@@ -1,6 +1,6 @@
 # xhinzz/firered-ai-switch
 
-⭐ 7 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/xhinzz/firered-ai-switch) · [官网](https://xhinzz.github.io/firered-ai-switch/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在真实 Switch 硬件上自动游玩宝可梦火红的视觉 AI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

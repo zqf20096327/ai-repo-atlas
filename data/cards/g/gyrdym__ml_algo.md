@@ -1,6 +1,6 @@
 # gyrdym/ml_algo
 
-⭐ 198 · Dart · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/gyrdym/ml_algo) · [官网](https://gyrdym.github.io/ml_algo/) · 个人维护
+⭐ 197 · Dart · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/gyrdym/ml_algo) · [官网](https://gyrdym.github.io/ml_algo/) · 个人维护
 
 **为 Dart 开发者提供原生机器学习算法的库**
 

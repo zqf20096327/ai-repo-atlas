@@ -1,6 +1,6 @@
 # Kisahime/promptmaker
 
-⭐ 11 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Kisahime/promptmaker) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Kisahime/promptmaker) · 个人维护
 
 **本地桌面工作室：把想法整理成面向图像/视频模型的提示词**
 

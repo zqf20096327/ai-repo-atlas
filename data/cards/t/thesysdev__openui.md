@@ -1,10 +1,10 @@
 # thesysdev/openui
 
-⭐ 19,181 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/thesysdev/openui) · [官网](https://www.openui.com) · 组织维护
+⭐ 20,785 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/thesysdev/openui) · [官网](https://www.openui.com) · 组织维护
 
-**面向开发者的生成式 UI 框架：以流式语言渲染模型输出为界面**
+**生成式 UI 开源标准：让 LLM 输出流式渲染为交互界面**
 
-由 Thesys 维护的全栈、框架无关的 Generative UI 框架，核心是 OpenUI Lang——一种面向模型生成 UI 的紧凑流式语言，README 称比等效 JSON 少用至多 67% token。机制为：从开发者定义的组件库生成系统提示，发送给任意模型，再将流式输出渐进渲染为 React/Vue/Svelte/Angular 界面。以 npm 包矩阵形式提供（含 CLI 脚手架、聊天 UI、可观测性组件），并有 Agent Skill 供 AI 编程助手使用。
+OpenUI 是一个全栈、框架无关的生成式 UI 框架，核心是流式优先的紧凑语言 OpenUI Lang：从组件库生成系统提示词，模型流式输出结构化 UI，由渲染器逐步渲染。官方提供 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose 一方运行时，@openuidev/channels 可将输出编译为 Slack、Teams、Discord、Telegram、WhatsApp 原生交互消息。自带组件库（图表/表单/表格）与聊天界面，声明比 JSON 少用最高 67% token，附基准测试复现步骤。MIT 许可，npm CLI 脚手架创建应用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- OpenUI Lang 流式语言，README 称最多省 67% token
-- React/Vue/Svelte/Angular 四个运行时
-- 组件库驱动提示生成与受限渲染
-- 内置图表/表单/表格等组件库与聊天界面
+- OpenUI Lang 流式 UI 语言，声明较 JSON 少用最高 67% token（附 benchmark）
+- 支持 React/Vue/Svelte/Angular/SwiftUI/Jetpack Compose 六方运行时
+- 将模型输出编译为 Slack/Teams/Discord/Telegram/WhatsApp 原生交互消息
+- 从自有组件库生成系统提示词与 JSON schema
 
 ## 适用场景
 
-- 为 AI 助手/copilot 产品构建可流式渲染的界面
+- 为 AI 助手/copilot 构建流式生成的交互界面
+- 在 Slack/Teams 等聊天平台以原生卡片回复用户
 - 用自有组件库约束模型可生成的 UI 范围
-- 快速脚手架一个端到端生成式 UI 聊天应用
 
 ## 场景标签
 
- · 领域:前端/LLM 应用框架
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language
-> L28: At the center of OpenUI is **OpenUI Lang**: a compact, streaming-first language for model-generated UI. Instead of 
-> L79: |`@openuidev/langchain`|LangChain and LangGraph agents|Agent transformer and server helpers that stream OpenUI thro
+> L80: |`@openuidev/langchain`|LangChain and LangGraph agents|Agent transformer and server helpers that stream OpenUI thro
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `d65ef178bec3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `05c884199b51` · [字段定义](../../DATASET.md)*

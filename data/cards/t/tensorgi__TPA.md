@@ -1,6 +1,6 @@
 # tensorgi/TPA
 
-⭐ 465 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/tensorgi/TPA) · [官网](https://tensorgi.github.io/TPA) · 组织维护
+⭐ 465 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tensorgi/TPA) · [官网](https://tensorgi.github.io/TPA) · 组织维护
 
 **Tensor Product Attention Transformer (T6) 官方预训练代码**
 

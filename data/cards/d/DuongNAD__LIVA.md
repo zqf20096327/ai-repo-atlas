@@ -1,6 +1,6 @@
 # DuongNAD/LIVA
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/DuongNAD/LIVA) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/DuongNAD/LIVA) · 个人维护
 
 **面向 Windows 用户的 100% 本地离线桌面 AI 助手**
 

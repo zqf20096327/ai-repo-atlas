@@ -1,6 +1,6 @@
 # Octen-Team/octen-mcp
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Octen-Team/octen-mcp) · [官网](https://docs.octen.ai/integrations/octen-mcp-server) · 组织维护
+⭐ 24 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Octen-Team/octen-mcp) · [官网](https://docs.octen.ai/integrations/octen-mcp-server) · 组织维护
 
 **给 MCP 客户端的 Octen 联网搜索/网页抽取服务器**
 

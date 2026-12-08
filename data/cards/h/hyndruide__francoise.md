@@ -1,6 +1,6 @@
 # hyndruide/francoise
 
-⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/hyndruide/francoise) · 个人维护
+⭐ 3 · Python · 推送 2026-12-06 · [GitHub](https://github.com/hyndruide/francoise) · 个人维护
 
 **Home Assistant 语音/聊天助手的 Add-on：多引擎 AI 管家**
 

@@ -1,6 +1,6 @@
 # bojieli/ai-infra-book
 
-⭐ 8,621 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bojieli/ai-infra-book) · [官网](https://bojieli.github.io/ai-infra-book/) · 个人维护 · 中文 README
+⭐ 8,655 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bojieli/ai-infra-book) · [官网](https://bojieli.github.io/ai-infra-book/) · 个人维护 · 中文 README
 
 **面向工程师的开源书稿：量化推导 LLM 推理与训练系统设计**
 

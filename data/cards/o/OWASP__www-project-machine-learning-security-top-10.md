@@ -1,6 +1,6 @@
 # OWASP/www-project-machine-learning-security-top-10
 
-⭐ 112 · HTML · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/OWASP/www-project-machine-learning-security-top-10) · [官网](http://owasp.org/www-project-machine-learning-security-top-10/) · 组织维护
+⭐ 113 · HTML · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/OWASP/www-project-machine-learning-security-top-10) · [官网](http://owasp.org/www-project-machine-learning-security-top-10/) · 组织维护
 
 **OWASP 机器学习系统安全十大风险清单项目**
 

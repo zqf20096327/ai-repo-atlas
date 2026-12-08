@@ -1,6 +1,6 @@
 # fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide
 
-⭐ 20 · 推送 2026-12-03 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-12-03 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **AI 订阅付费场景下 CoreGold 虚拟卡开卡与充值操作指南**
 

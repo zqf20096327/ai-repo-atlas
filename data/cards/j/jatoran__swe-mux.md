@@ -1,6 +1,6 @@
 # jatoran/swe-mux
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/jatoran/swe-mux) · [官网](https://swemux.dev) · 个人维护 · 中文 README
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jatoran/swe-mux) · [官网](https://swemux.dev) · 个人维护 · 中文 README
 
 **在手机上统一操控各类 coding agent 会话的终端复用器**
 

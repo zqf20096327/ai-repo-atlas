@@ -1,6 +1,6 @@
 # SAP/aas-mcp-server
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SAP/aas-mcp-server) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP/aas-mcp-server) · 组织维护
 
 **把 AAS 数字孪生 API 暴露为 MCP 工具的桥接服务器**
 

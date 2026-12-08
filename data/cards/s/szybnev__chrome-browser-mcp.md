@@ -1,6 +1,6 @@
 # szybnev/chrome-browser-mcp
 
-⭐ 7 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/szybnev/chrome-browser-mcp) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/szybnev/chrome-browser-mcp) · 个人维护 · 中文 README
 
 **给 AI 客户端控制真实 Chrome 标签页的扩展与 MCP 服务器**
 

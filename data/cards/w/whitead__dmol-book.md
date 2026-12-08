@@ -1,6 +1,6 @@
 # whitead/dmol-book
 
-⭐ 760 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/whitead/dmol-book) · [官网](https://dmol.pub) · 个人维护
+⭐ 761 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/whitead/dmol-book) · [官网](https://dmol.pub) · 个人维护
 
 **分子与材料深度学习开放教科书，可在线阅读或本地构建**
 

@@ -1,6 +1,6 @@
 # kodolaHQ/Ressac
 
-⭐ 4 · TypeScript · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kodolaHQ/Ressac) · [官网](https://getressac.app) · 组织维护
+⭐ 4 · TypeScript · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kodolaHQ/Ressac) · [官网](https://getressac.app) · 组织维护
 
 **基于 Firefox 的 macOS 浏览器，可开启浏览代理**
 

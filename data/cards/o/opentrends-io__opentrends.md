@@ -1,6 +1,6 @@
 # opentrends-io/opentrends
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 组织维护 · 中文 README
+⭐ 72 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 组织维护 · 中文 README
 
 **给用户与 AI 提供一手 AI/科技资讯的聚合雷达**
 

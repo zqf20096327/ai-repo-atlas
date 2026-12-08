@@ -1,6 +1,6 @@
 # fb-labs/ZhiBiao
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/fb-labs/ZhiBiao) · 组织维护 · 中文 README
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/fb-labs/ZhiBiao) · 组织维护 · 中文 README
 
 **面向投标团队的招标解析与标书生成平台**
 

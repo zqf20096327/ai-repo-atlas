@@ -1,6 +1,6 @@
 # IbrahimSobh/llms
 
-⭐ 395 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/IbrahimSobh/llms) · 个人维护
+⭐ 396 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/IbrahimSobh/llms) · 个人维护
 
 **大语言模型理论教程仓库：从 n-gram 到 Transformer 与实践**
 

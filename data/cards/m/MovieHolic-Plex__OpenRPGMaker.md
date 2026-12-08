@@ -1,6 +1,6 @@
 # MovieHolic-Plex/OpenRPGMaker
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/MovieHolic-Plex/OpenRPGMaker) · [官网](https://openrpgmaker.com) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/MovieHolic-Plex/OpenRPGMaker) · [官网](https://openrpgmaker.com) · 组织维护
 
 **给创作者的 AI 辅助像素 JRPG 制作引擎**
 

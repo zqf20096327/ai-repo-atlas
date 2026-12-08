@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 个人维护
 
 **给 Claude Code/Codex/Antigravity 用的开源 Mac 桌面 GUI**
 

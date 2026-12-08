@@ -1,6 +1,6 @@
 # gensecaihq/Wazuh-MCP-Server
 
-⭐ 288 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gensecaihq/Wazuh-MCP-Server) · [官网](https://wazuhmcp.netlify.app/) · 组织维护
+⭐ 290 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gensecaihq/Wazuh-MCP-Server) · [官网](https://wazuhmcp.netlify.app/) · 组织维护
 
 **把 Wazuh SIEM 接入 MCP 客户端的安全工具服务器**
 

@@ -1,6 +1,6 @@
 # ultron-hq/openhud
 
-⭐ 9 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ultron-hq/openhud) · [官网](https://openhud.ai) · 组织维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ultron-hq/openhud) · [官网](https://openhud.ai) · 组织维护
 
 **给 AI agent 提供屏幕查看与键鼠控制能力的桌面工具**
 

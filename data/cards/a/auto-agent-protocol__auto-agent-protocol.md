@@ -1,6 +1,6 @@
 # auto-agent-protocol/auto-agent-protocol
 
-⭐ 113 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/auto-agent-protocol/auto-agent-protocol) · [官网](https://autoagentprotocol.org/) · 组织维护
+⭐ 114 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/auto-agent-protocol/auto-agent-protocol) · [官网](https://autoagentprotocol.org/) · 组织维护
 
 **汽车经销商与买家 Agent 之间的开放契约规范（MCP/A2A/PAP）**
 

@@ -1,6 +1,6 @@
 # xmpuspus/kb-arena
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xmpuspus/kb-arena) · [官网](https://pypi.org/project/kb-arena/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xmpuspus/kb-arena) · [官网](https://pypi.org/project/kb-arena/) · 个人维护
 
 **面向开发者：在自有文档上评测 19 种检索架构**
 

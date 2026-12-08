@@ -1,6 +1,6 @@
 # AbrahamPaulJ/tensorlens
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AbrahamPaulJ/tensorlens) · 个人维护
+⭐ 5 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AbrahamPaulJ/tensorlens) · 个人维护
 
 **IDA 插件：在二进制中定位嵌入的 ML 模型并还原 TFLite 内核**
 

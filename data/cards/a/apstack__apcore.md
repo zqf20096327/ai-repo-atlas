@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **面向开发者的 AI 可感知模块框架：统一校验与治理 Agent/API 调用**
 

@@ -1,6 +1,6 @@
 # GobbyAI/gobby
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/GobbyAI/gobby) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/GobbyAI/gobby) · 个人维护
 
 **本地守护进程：把任务交给多个 AI 编码 CLI，自主跑完产出 PR**
 

@@ -1,6 +1,6 @@
 # ryasrk/llm.asm
 
-⭐ 7 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
+⭐ 8 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
 
 **给底层/嵌入式开发者用汇编实现的大模型推理引擎**
 

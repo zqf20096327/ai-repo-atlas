@@ -1,6 +1,6 @@
 # Chenking-maker/api-rank
 
-⭐ 38 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/Chenking-maker/api-rank) · [官网](https://api-rank-lake.vercel.app) · 个人维护 · 中文 README
+⭐ 38 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/Chenking-maker/api-rank) · [官网](https://api-rank-lake.vercel.app) · 个人维护 · 中文 README
 
 **AI API中转站排行榜网站，帮开发者挑选API代理平台**
 

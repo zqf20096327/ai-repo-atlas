@@ -1,6 +1,6 @@
 # hongfaqiu/strata-manager
 
-⭐ 76 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hongfaqiu/strata-manager) · [官网](https://strata-manager.cosfoc.com) · 组织维护 · 中文 README
+⭐ 77 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hongfaqiu/strata-manager) · [官网](https://strata-manager.cosfoc.com) · 组织维护 · 中文 README
 
 **为本地推理引擎 Strata 提供模型与服务的桌面管理工作台**
 

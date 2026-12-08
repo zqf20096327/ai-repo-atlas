@@ -1,6 +1,6 @@
 # SWE-agent/SWE-agent
 
-⭐ 20,931 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/SWE-agent/SWE-agent) · [官网](https://swe-agent.com) · 组织维护
+⭐ 20,942 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SWE-agent/SWE-agent) · [官网](https://swe-agent.com) · 组织维护
 
 **科研团队的自动修复 GitHub issue 的 LM agent**
 

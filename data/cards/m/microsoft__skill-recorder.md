@@ -1,6 +1,6 @@
 # microsoft/skill-recorder
 
-⭐ 5,983 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/skill-recorder) · 组织维护
+⭐ 5,989 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/skill-recorder) · 组织维护
 
 **把一次屏幕操作录制成可复用 Agent 技能的桌面工具**
 

@@ -1,6 +1,6 @@
 # cmusatyalab/steeleagle
 
-⭐ 19 · Python · GPL-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/cmusatyalab/steeleagle) · [官网](https://cmusatyalab.github.io/steeleagle/) · 组织维护
+⭐ 19 · Python · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cmusatyalab/steeleagle) · [官网](https://cmusatyalab.github.io/steeleagle/) · 组织维护
 
 **将商用无人机接入边缘算力的自主飞行软件套件**
 

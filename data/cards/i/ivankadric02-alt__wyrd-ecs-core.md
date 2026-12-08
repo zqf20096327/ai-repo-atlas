@@ -1,6 +1,6 @@
 # ivankadric02-alt/wyrd-ecs-core
 
-⭐ 119 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/ivankadric02-alt/wyrd-ecs-core) · 个人维护
+⭐ 119 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/ivankadric02-alt/wyrd-ecs-core) · 个人维护
 
 **面向 AI 世界模型的 ECS 实时数据架构方案（概念蓝图）**
 

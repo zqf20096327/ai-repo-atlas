@@ -1,6 +1,6 @@
 # mollendorff-ai/forge
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mollendorff-ai/forge) · [官网](https://forge.mollendorff.ai) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mollendorff-ai/forge) · [官网](https://forge.mollendorff.ai) · 组织维护
 
 **面向 FP&A 与 AI agent 的纯文本财务建模引擎**
 

@@ -1,10 +1,10 @@
 # simplexai-labs/linger
 
-⭐ 6,292 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护 · 中文 README
+⭐ 6,372 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
 
-**完全本地运行的桌面个人 AI 代理，含记忆与主动提醒**
+**在消费级 PC/Mac 本地全量运行的个人信息 agent**
 
-Linger 是在个人电脑上本地运行的桌面个人代理：内置 PolyStrata MoE 推理引擎，将模型高频专家保留在 GPU、其余放入 RAM/SSD，使 125B 模型在 12 GB 显卡加 64 GB 内存上运行；提供 Model Autopilot 检测硬件并推荐安装模型、夜间将 Gmail/Slack/日历等内容整理为可搜索的 wiki 记忆、主动式 Another Me 代理随事件跟进并通过每夜规则重写自我调整，以及 36 任务的个人代理基准评测。
+Linger 是一个开源的个人 agent 桌面应用，在用户本机运行本地模型，宣称 125B 模型可在 12 GB GPU 上通过自研 MoE 推理引擎 PolyStrata 运行（热门专家驻留 GPU，其余放 RAM/SSD）。功能包括：Model Autopilot 检测硬件并推荐安装模型；夜间将 Gmail/Outlook/Slack/日历等来源整理为个人 wiki 供各 agent 检索；主动式 Another Me 依事件时间线决定何时提醒，并通过每夜 Dreaming 重写决策规则实现隐式强化。本地推理不产生 token 费用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Linger 是在个人电脑上本地运行的桌面个人代理：内置 PolyStrat
 
 ## 能力要点
 
-- PolyStrata 引擎按专家热度分层存放于 GPU/RAM/SSD，降低本地运行对显存的要求
-- Model Autopilot 检测 GPU/显存/内存/带宽并推荐、安装、验证模型
-- 夜间将邮件、聊天、会议整理为个人 wiki 页面供所有代理检索
-- Another Me 主动跟进事件，并通过每夜 Dreaming 重写决策规则
+- PolyStrata MoE 推理引擎：125B 模型在 12 GB GPU + 64 GB RAM 上运行
+- Model Autopilot：检测 GPU/内存/带宽并推荐、安装模型
+- 个人 wiki 记忆：夜间将邮件/聊天/会议整理为图谱页面，LoCoMo 基准 95%
+- Another Me 主动提醒与每夜规则自改写（Dreaming）
 
 ## 适用场景
 
-- 在自己电脑上零 token 费用运行个人 AI 代理
-- 让代理跨邮件、聊天、会议维护可搜索的个人记忆库
-- 让代理主动跟进待办并在必要时提醒
+- 在本机上运行个人 AI 助理并保持数据不出设备
+- 让 agent 团队协作处理邮件、日程与文档
+- 在消费级 GPU 上运行大参数量本地模型
 
 ## 场景标签
 
-`模型评测` `推理引擎` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `多智能体` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Linger is an open-source personal agent with a Claude-class brain running locally on your PC.
-> L16:  Linger in 28.5 seconds: a metal laptop opens, sets up a local model and connects apps. Mail, chats and meetings be
 > L33: Efficient AI model–harness co-design brings a full local agent to consumer Macs and PCs. Our MoE inference engine, 
+> L103: Tell one agent, and every agent knows. Another Me reads back through your inbox, then each night files your mail, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `5626dd22157e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `addbf4bfe21c` · [字段定义](../../DATASET.md)*

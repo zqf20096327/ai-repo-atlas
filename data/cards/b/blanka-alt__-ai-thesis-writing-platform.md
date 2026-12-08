@@ -1,6 +1,6 @@
 # blanka-alt/-ai-thesis-writing-platform
 
-⭐ 308 · 推送 2026-11-25 · [GitHub](https://github.com/blanka-alt/-ai-thesis-writing-platform) · [官网](https://mysoul.echomysoul.us.kg/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向教培/创业团队的 AI 论文写作平台源码（OEM 白标）**
 

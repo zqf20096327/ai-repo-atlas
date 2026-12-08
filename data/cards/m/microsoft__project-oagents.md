@@ -1,6 +1,6 @@
 # microsoft/project-oagents
 
-⭐ 313 · C# · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/project-oagents) · 组织维护
+⭐ 313 · C# · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/project-oagents) · 组织维护
 
 **构建事件驱动 AI Agent 的 .NET 框架**
 

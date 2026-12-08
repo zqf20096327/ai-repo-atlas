@@ -1,6 +1,6 @@
 # sbi-dev/sbi
 
-⭐ 894 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
+⭐ 893 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
 
 **科研与工程用户的贝叶斯仿真推断 Python 库**
 

@@ -1,6 +1,6 @@
 # yxw007/vscode-translate-next
 
-⭐ 77 · CSS · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yxw007/vscode-translate-next) · 个人维护 · 中文 README
+⭐ 77 · CSS · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yxw007/vscode-translate-next) · 个人维护 · 中文 README
 
 **面向程序员的 VSCode 翻译插件：悬停/注释/终端翻译与变量命名**
 

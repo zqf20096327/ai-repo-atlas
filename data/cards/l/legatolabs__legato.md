@@ -1,6 +1,6 @@
 # legatolabs/legato
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/legatolabs/legato) · [官网](https://legato.computer) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/legatolabs/legato) · [官网](https://legato.computer) · 组织维护
 
 **开源 computer-use 运行时：接任意 OpenAI 兼容模型操控桌面**
 

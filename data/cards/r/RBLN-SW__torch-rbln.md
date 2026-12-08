@@ -1,6 +1,6 @@
 # RBLN-SW/torch-rbln
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/RBLN-SW/torch-rbln) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RBLN-SW/torch-rbln) · 组织维护
 
 **让 PyTorch 在 Rebellions NPU 上运行的 PyTorch 扩展**
 

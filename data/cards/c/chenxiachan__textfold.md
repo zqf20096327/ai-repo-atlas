@@ -1,16 +1,16 @@
 # chenxiachan/textfold
 
-⭐ 1,681 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护 · 中文 README
+⭐ 1,689 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护 · 中文 README
 
-**面向读者与研究者：把论文/网页/文件折叠为五级细节阅读**
+**把论文/网页/文件/AI 回复折叠成五级细节的本地阅读器**
 
-TextFold 是本地运行的阅读工具：粘贴链接（arXiv、PubMed Central、bioRxiv、Wikipedia、GitHub 等）或拖入 PDF、Office、EPUB 等文件，由 AI 将每个段落折叠为五个细节级别（全文→关键句→要点→主线→主题地图），可逐级缩放回到原文，支持段落定位对照 PDF 原页、划线笔记随级别缩放、逐句翻译、提问并链接到出处段落，以及 Zotero/Obsidian/浏览器扩展集成。模型连接复用本地已有的 Claude Code、Codex、ChatGPT 订阅或 API key。应用可下载安装包，或以 Python 包运行。
+一个在本机运行的阅读工具：粘贴链接（arXiv、PubMed Central、bioRxiv、Wikipedia、GitHub 等）或拖入 PDF/Office/EPUB 等文件，由模型把每个段落折叠为五级细节（全文→摘句→要点→主线→标题地图），逐级缩放并可回到作者原文；支持给 Claude Code/Pi 的 agent 回复折叠、选段提问并链接到出处、逐句翻译、高亮笔记、14 天有效期的分享链接。提供 macOS/Windows 安装包与 Python 包（localhost:3017），需连接一个已有模型（CLI、订阅计划或 API key），无账号。可选安装约 3.4 GB 的 MinerU PDF 引擎以更完整读取扫描件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ TextFold 是本地运行的阅读工具：粘贴链接（arXiv、PubMed Central�
 
 ## 能力要点
 
-- 段落级五级折叠（Full/Brief/Key/Takeaway/Topic），每级可回到作者原文
-- 浏览器扩展一键抓取当前页面（Chrome/Edge/Brave）
-- 支持 Zotero 库读取、Obsidian 关联与折叠 agent 回复（Claude Code/Pi）
-- 读取本地 PDF 与文档，可选 MinerU 引擎处理扫描件
+- 五级细节折叠（全文/摘句/要点/主线/地图），每段可回溯原文
+- 浏览器扩展一键抓取 Chrome/Edge/Brave 当前页，支持分享链接（14 天过期）
+- 接入已有模型：Claude Code、ChatGPT 计划、OpenRouter 或多家 API key/Ollama
+- 选段提问带出处链接，逐句翻译，高亮笔记随缩放保留
 
 ## 适用场景
 
-- 分级阅读 arXiv 论文，从概览逐级展开到全文
-- 折叠 AI agent 的长回复，按键逐级缩放阅读
-- 阅读网页文章时保留登录态和付费内容并折叠
-- 把 Zotero 文献库接入本地阅读并回传批注
+- 阅读长论文时按需选择细节层级，降低认知负担
+- 折叠 agent 每次回复，只看关键句
+- 结合 Zotero/Obsidian 管理文献阅读流
+- 给他人发折叠阅读链接，对方无需安装
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ TextFold 是本地运行的阅读工具：粘贴链接（arXiv、PubMed Central�
 
 ## 证据(README 行号)
 
-> L26: Choose the level of detail you need, and lower your cognitive load.
-> L142: |An API key|**Settings › Add provider**: Anthropic, OpenAI, DeepSeek, Qwen, Zhipu GLM, Kimi, MiniMax, Google, Olla
-> L11: Runs on your computer
+> L5:  Fold it, instead of summarizing it. AI decides what each level leaves out. Every paragraph opens back to the author
+> L111: **Download the app** for macOS (Apple silicon or Intel) or Windows. Everything it needs is inside, Python included
+> L149: TextFold uses a model you already have, and there is no account to create. It looks for one when it starts; if it 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `59432894a3af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `434c23062cc8` · [字段定义](../../DATASET.md)*

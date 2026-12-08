@@ -1,6 +1,6 @@
 # AmberSahdev/Open-Interface
 
-⭐ 2,748 · Python · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/AmberSahdev/Open-Interface) · 个人维护
+⭐ 2,751 · Python · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/AmberSahdev/Open-Interface) · 个人维护
 
 **让 LLM 自动操作键鼠完成电脑任务 的桌面应用**
 

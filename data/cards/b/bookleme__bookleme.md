@@ -1,6 +1,6 @@
 # bookleme/bookleme
 
-⭐ 471 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bookleme/bookleme) · 个人维护 · 中文 README
+⭐ 496 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bookleme/bookleme) · 个人维护 · 中文 README
 
 **把书籍编译成可安装 Agent Skill 的 Python 编译工具链**
 

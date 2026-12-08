@@ -1,6 +1,6 @@
 # kubecub/CloudBuildAI
 
-⭐ 13 · Go · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kubecub/CloudBuildAI) · [官网](https://kubecub.github.io/CloudBuildAI/) · 组织维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kubecub/CloudBuildAI) · [官网](https://kubecub.github.io/CloudBuildAI/) · 组织维护 · 中文 README
 
 **输入 GitHub 仓库地址，AI 自动生成 Dockerfile 与 K8s 部署文件**
 

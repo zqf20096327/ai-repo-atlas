@@ -1,6 +1,6 @@
 # aurelio-labs/graphai
 
-⭐ 23 · Python · 推送 2026-09-11 · [GitHub](https://github.com/aurelio-labs/graphai) · [官网](https://pypi.org/project/graphai-lib/) · 组织维护
+⭐ 24 · Python · 推送 2026-09-11 · [GitHub](https://github.com/aurelio-labs/graphai) · [官网](https://pypi.org/project/graphai-lib/) · 组织维护
 
 **面向 AI 工程师的极简异步图式 Agent 框架**
 

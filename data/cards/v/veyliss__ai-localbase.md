@@ -1,6 +1,6 @@
 # veyliss/ai-localbase
 
-⭐ 392 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/veyliss/ai-localbase) · 个人维护 · 中文 README
+⭐ 393 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/veyliss/ai-localbase) · 个人维护 · 中文 README
 
 **本地优先的 RAG 知识库系统：把本地文档接入向量检索与大模型对话**
 

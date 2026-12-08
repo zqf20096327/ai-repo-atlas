@@ -1,10 +1,10 @@
 # can4hou6joeng4/boss-agent-cli
 
-⭐ 2,338 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
+⭐ 2,344 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
 
-**面向真人与 AI Agent 的 BOSS 直聘求职 CLI**
+**求职者与招聘者用 CLI/MCP 操作 BOSS 直聘全流程**
 
-将职位发现、福利筛选、本地候选池、投递沟通与招聘者链路统一到一个 Python CLI。真人通过终端向导操作，Agent 通过 JSON 信封、boss schema 能力自描述、MCP（90 个工具）或 Python API 调用同一套 workflow 与状态。内置 AI 求职功能（JD 分析、简历润色、模拟面试等），本地模型权重外置，支持 OpenAI 兼容接口。长流程受 timeout、retry、预算、checkpoint 与平台风控边界约束，状态存于本地 ~/.boss-agent。
+面向真人与 AI Agent 双受众的 BOSS 直聘命令行工具：真人运行 `boss` 进入终端向导，Agent 通过 MCP、subprocess JSON 或 Python SDK 调用同一套 workflow。功能覆盖职位搜索与 8 维筛选、福利 AND 匹配、HR 活跃度过滤、本地候选池、简历投递沟通、招聘者候选人处理与可恢复批量采集。stdout 仅输出七键 JSON 信封，`boss schema` 为能力真源，可导出 openai-tools/anthropic-tools/mcp-tools 定义；长流程受预算、checkpoint 与 stop 控制，命中平台风控即停止并返回恢复命令。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- JSON 七键信封输出与 boss schema 能力真源，适配 CLI 编排/Shell Agent/MCP/Python SDK
-- 福利关键词 AND 真实匹配筛选与 HR 活跃度筛选
-- 本地 AI 求职功能：JD 分析、简历润色、候选池匹配、模拟面试等
-- 可恢复采集：SQLite 断点、预算约束、增量导出 JSON/CSV/XLSX
+- 39 个顶层命令 + 15 个招聘者子命令，`boss schema` 暴露能力目录
+- 福利筛选按 AND 逻辑真实匹配并支持本地匹配分排序
+- 七键 JSON 信封 + 结构化错误码（code/recoverable/recovery_action）
+- 批量采集含 SQLite 断点与预算/停止控制，导出脱敏
 
 ## 适用场景
 
-- 用 AI Agent 帮我按福利条件筛选岗位并管理投递
-- 本地运行 AI 做 JD 分析和简历定向优化
-- 招聘者用命令行处理候选人搜索与简历接收
+- 用福利筛选和 HR 活跃度过滤精准找岗位再投递
+- 让 Claude 等 Agent 通过 MCP 代为执行搜索与沟通
+- 招聘者批量处理候选人、简历与职位管理
+- 可恢复的批量采集并导出 CSV/XLSX 做离线复盘
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` · 领域:效率与自动化
+`工作流自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L25: boss-agent-cli 把职位发现、福利筛选、本地简历与 AI、投递沟通、招聘者候选人处理和可恢复采集统一到一个 CLI。真人直接运行 `boss` 进入纯终端向导；Agent 使用 JSON、schema、MCP 或 Py
-> L27: 对 Agent 而言，它是一个可发现、可约束、可恢复的招聘 harness：`boss schema` 暴露能力，七键信封统一结果，MCP 与 Python API 复用同一套 workflow，长流程受平台风控边界与预算约束。
-> L41: - **Schema 驱动 + JSON 信封**：stdout 只输出 `{ok, schema_version, command, data, pagination, error, hints}` 七键信封，`boss sch
+> L42: - **Schema 驱动 + JSON 信封**：stdout 只输出 `{ok, schema_version, command, data, pagination, error, hints}` 七键信封，`boss sch
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `33bd2c4bb4e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a5b5002322a8` · [字段定义](../../DATASET.md)*

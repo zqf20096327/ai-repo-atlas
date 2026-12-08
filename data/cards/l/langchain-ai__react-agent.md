@@ -1,6 +1,6 @@
 # langchain-ai/react-agent
 
-⭐ 863 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/react-agent) · 组织维护
+⭐ 864 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/react-agent) · 组织维护
 
 **LangGraph 官方 ReAct agent 模板，供 Studio 中构建定制 agent**
 

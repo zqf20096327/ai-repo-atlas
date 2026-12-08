@@ -1,6 +1,6 @@
 # jongoh369/aurax-ucil
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/jongoh369/aurax-ucil) · 个人维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jongoh369/aurax-ucil) · [官网](https://jongoh369.github.io/aurax-ucil/) · 个人维护
 
 **给生成式 AI 工作流提供防止回归的 DPC 护栏工具包**
 

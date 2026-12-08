@@ -1,6 +1,6 @@
 # Crokily/pi-durable-bot
 
-⭐ 340 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
+⭐ 372 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
 **在自己账号与聊天应用里运行的持久个人 AI agent 机器人**
 

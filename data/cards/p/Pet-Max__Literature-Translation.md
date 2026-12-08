@@ -1,6 +1,6 @@
 # Pet-Max/Literature-Translation
 
-⭐ 7 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Pet-Max/Literature-Translation) · 个人维护 · 中文 README
+⭐ 7 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Pet-Max/Literature-Translation) · 个人维护 · 中文 README
 
 **面向科研用户的英文学术文献 PDF/MD 中文翻译桌面应用**
 

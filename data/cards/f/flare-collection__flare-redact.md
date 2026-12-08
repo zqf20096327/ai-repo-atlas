@@ -1,6 +1,6 @@
 # flare-collection/flare-redact
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
 
 **给开发者把日志/Sentry/LLM 提示中的密钥与 PII 脱敏的库**
 

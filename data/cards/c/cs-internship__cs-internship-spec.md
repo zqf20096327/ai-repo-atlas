@@ -1,6 +1,6 @@
 # cs-internship/cs-internship-spec
 
-⭐ 88 · 推送 2026-11-24 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 中文 README
+⭐ 88 · 推送 2026-12-07 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 中文 README
 
 **面向实习生的 CS 培训项目规范与课程文档库**
 

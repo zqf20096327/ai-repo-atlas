@@ -1,6 +1,6 @@
 # Arbhh/XCcv_Multi-functional-Platform
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Arbhh/XCcv_Multi-functional-Platform) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Arbhh/XCcv_Multi-functional-Platform) · 个人维护 · 中文 README
 
 **给工业视觉从业者的离线标注训练部署一体化桌面平台**
 

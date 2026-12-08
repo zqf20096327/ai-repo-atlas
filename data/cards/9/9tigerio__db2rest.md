@@ -1,6 +1,6 @@
 # 9tigerio/db2rest
 
-⭐ 477 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/9tigerio/db2rest) · [官网](https://db2rest.com) · 组织维护
+⭐ 477 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/9tigerio/db2rest) · [官网](https://db2rest.com) · 组织维护
 
 **为关系数据库即时生成 REST 数据 API 的低代码平台**
 

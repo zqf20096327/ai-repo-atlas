@@ -1,6 +1,6 @@
 # google-deepmind/regress-lm
 
-⭐ 373 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-deepmind/regress-lm) · 组织维护
+⭐ 374 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/regress-lm) · 组织维护
 
 **序列到序列数值预测库：从可分词输入预测浮点数**
 

@@ -1,6 +1,6 @@
 # ToBeSuperior/Graph-Me-Maybe
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ToBeSuperior/Graph-Me-Maybe) · [官网](https://graphme.io) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ToBeSuperior/Graph-Me-Maybe) · [官网](https://graphme.io) · 个人维护
 
 **把文档和邮件建成知识图谱的桌面 RAG 应用**
 

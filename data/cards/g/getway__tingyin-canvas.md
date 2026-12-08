@@ -1,6 +1,6 @@
 # getway/tingyin-canvas
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
 
 **面向 AI 视频创作的开源无限画布分镜工作台**
 

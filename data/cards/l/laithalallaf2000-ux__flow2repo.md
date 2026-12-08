@@ -1,6 +1,6 @@
 # laithalallaf2000-ux/flow2repo
 
-⭐ 5 · HTML · MIT · 推送 2026-10-22 · [GitHub](https://github.com/laithalallaf2000-ux/flow2repo) · [官网](https://flow2repo.laithalallaf.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **帮设计者把 AI 生成的 HTML 设计转成可运行 React 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # steel-dev/steel-browser
 
-⭐ 8,070 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/steel-dev/steel-browser) · [官网](https://steel.dev) · 组织维护
+⭐ 8,076 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/steel-dev/steel-browser) · [官网](https://steel.dev) · 组织维护
 
 **面向 AI Agents 与应用的浏览器自动化 API 沙箱**
 

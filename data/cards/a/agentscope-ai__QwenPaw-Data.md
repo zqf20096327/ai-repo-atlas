@@ -1,6 +1,6 @@
 # agentscope-ai/QwenPaw-Data
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agentscope-ai/QwenPaw-Data) · 组织维护 · 中文 README
+⭐ 215 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentscope-ai/QwenPaw-Data) · 组织维护 · 中文 README
 
 **企业数据团队的自然语言数据分析 Agent 系统**
 

@@ -1,6 +1,6 @@
 # nuxt-ui-templates/chat-vue
 
-⭐ 103 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nuxt-ui-templates/chat-vue) · [官网](https://chat-vue-template.nuxt.dev) · 组织维护
+⭐ 103 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nuxt-ui-templates/chat-vue) · [官网](https://chat-vue-template.nuxt.dev) · 组织维护
 
 **给 Vue 开发者的 Nuxt UI AI 聊天应用模板**
 

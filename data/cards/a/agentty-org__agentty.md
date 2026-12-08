@@ -1,6 +1,6 @@
 # agentty-org/agentty
 
-⭐ 564 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agentty-org/agentty) · [官网](https://agentty.org) · 组织维护
+⭐ 565 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/agentty-org/agentty) · [官网](https://agentty.org) · 组织维护
 
 **终端里的 AI 结对编程工具：单一静态二进制，可接入任意模型**
 

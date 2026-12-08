@@ -1,6 +1,6 @@
 # alexsergivan/kwant
 
-⭐ 710 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ 710 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
 **自托管的 AI 机器人团队应用：多账号协作、任务核验与审批**
 

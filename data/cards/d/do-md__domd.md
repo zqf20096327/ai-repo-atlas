@@ -1,6 +1,6 @@
 # do-md/domd
 
-⭐ 594 · TypeScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 组织维护 · 中文 README
+⭐ 595 · TypeScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 组织维护 · 中文 README
 
 **面向 AI 流式输出与大型文件的 Markdown 所见即所得编辑器**
 

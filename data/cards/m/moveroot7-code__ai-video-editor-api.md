@@ -1,6 +1,6 @@
 # moveroot7-code/ai-video-editor-api
 
-⭐ 120 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
+⭐ 120 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
 
 **面向开发者的云端视频剪辑 API：自动裁剪、字幕生成与批处理**
 

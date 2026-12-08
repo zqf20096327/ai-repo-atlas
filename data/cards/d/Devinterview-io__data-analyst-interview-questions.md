@@ -1,6 +1,6 @@
 # Devinterview-io/data-analyst-interview-questions
 
-⭐ 96 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-analyst-interview-questions) · 组织维护
+⭐ 97 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-analyst-interview-questions) · 组织维护
 
 **面向求职者的数据分析师面试题库：99 道机器学习与数据科学问答**
 

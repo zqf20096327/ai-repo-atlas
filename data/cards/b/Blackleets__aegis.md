@@ -1,6 +1,6 @@
 # Blackleets/aegis
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Blackleets/aegis) · [官网](https://aegis-sage-eight.vercel.app) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blackleets/aegis) · [官网](https://aegis-sage-eight.vercel.app) · 个人维护
 
 **自托管 OSINT 态势感知平台：实时地图层+侦察工具+AI 简报**
 

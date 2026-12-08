@@ -1,6 +1,6 @@
 # git-disl/Vaccine
 
-⭐ 55 · Shell · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/git-disl/Vaccine) · [官网](https://arxiv.org/abs/2402.01109) · 组织维护
+⭐ 56 · Shell · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/git-disl/Vaccine) · [官网](https://arxiv.org/abs/2402.01109) · 组织维护
 
 **面向有害微调攻击的 LLM 安全对齐训练方法（NeurIPS 2024）**
 

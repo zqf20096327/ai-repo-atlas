@@ -1,6 +1,6 @@
 # iconben/z-image-studio
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/iconben/z-image-studio) · 个人维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iconben/z-image-studio) · 个人维护
 
 **本地运行 Z-Image-Turbo 文生图的 CLI/WebUI/MCP 服务器**
 

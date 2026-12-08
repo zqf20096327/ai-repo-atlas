@@ -1,6 +1,6 @@
 # IBM/aihwkit-lightning
 
-⭐ 51 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
 
 **面向模拟存内计算硬件的规模化感知训练工具包**
 

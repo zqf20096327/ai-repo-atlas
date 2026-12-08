@@ -1,6 +1,6 @@
 # mkemeter/obsidian-vaultgate-mcp
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/mkemeter/obsidian-vaultgate-mcp) · 个人维护
+⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mkemeter/obsidian-vaultgate-mcp) · 个人维护
 
 **让任意 MCP AI 客户端本地读写 Obsidian 笔记库的 MCP 服务器**
 

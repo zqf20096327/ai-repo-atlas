@@ -1,6 +1,6 @@
 # invana/invana
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
 
 **人与 AI agent 共用的本体治理知识图谱操作系统**
 

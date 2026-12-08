@@ -1,10 +1,10 @@
 # CaviraOSS/LongMemory
 
-⭐ 4,614 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
+⭐ 4,616 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
-**为 LLM 应用与 Agent 提供本地持久化记忆存储**
+**为 LLM 应用与 agent 提供本地持久化、可治理的长期记忆存储**
 
-TypeScript 实现的认知记忆引擎，为 LLM 应用和自主 Agent 提供持久化记忆层：SQLite 本地存储、时序真值（记录时间与有效时间分离）、不可变内容与溯源、多模式召回（strict/historical/associative/grounded）、生命周期衰减与治理策略。提供库、CLI、HTTP 服务、MCP、dashboard 与 VS Code 扩展等多种形态，通过 MCP 接入 Claude Code、Codex、Gemini CLI、Cursor 等主机，Python SDK 为零依赖 HTTP 客户端，引擎保留在自托管服务端。
+LongMemory 是面向 LLM 应用与自主 agent 的认知记忆引擎，基于 SQLite 提供本地持久化存储，支持时间真值、不可变内容与溯源、五种召回模式（严格/历史/联想/落地/多语言）以及按项目/租户/用户/角色的权限治理。以 TypeScript 引擎交付，覆盖 npm 库、CLI、HTTP 服务、MCP、仪表盘和 VS Code 扩展；内存模式无需外部服务，落地证据回答适配器最多一次模型调用。README 未给出许可与部署硬件要求细节。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TypeScript 实现的认知记忆引擎，为 LLM 应用和自主 Agent 提供持
 
 ## 能力要点
 
-- SQLite 本地优先存储，内存模式无需外部数据库
-- 多模式召回：时序门控、矛盾检测、置信度与权限门控
-- 通过 MCP 接入 Claude Code/Codex/Cursor/VS Code 等 Agent 主机
-- 嵌入支持 OpenAI 兼容 API、Gemini、AWS Bedrock、Ollama 及本地 HTTP 模型
+- SQLite 本地持久化，含时间真值与不可变溯源
+- strict/historical/associative/grounded/multilingual 五种召回模式
+- 通过 MCP 接入 Claude Code、Codex、Cursor、n8n 等多类宿主
+- npm/CLI/HTTP/MCP/仪表盘/VS Code 同一 TypeScript 引擎
 
 ## 适用场景
 
-- 让编码 Agent 跨会话记住项目决策、架构与故障历史
-- 团队共享持久化项目记忆空间
-- 为自动化工作流（n8n/Dify/Flowise）添加可治理的记忆工具
+- 让 Claude Code、Cursor 等 AI 编码工具跨会话记住项目决策与历史
+- 团队共享项目记忆，避免每个人重复解释上下文
+- 在 n8n/Dify/Flowise 工作流中加入带治理的记忆能力
+- 为 Python 框架（LangGraph/CrewAI/AutoGen）的 agent 接入持久记忆
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ TypeScript 实现的认知记忆引擎，为 LLM 应用和自主 Agent 提供持
 
 > L15: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
 > L22: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
-> L169: - **Operational surfaces** through HTTP, MCP, dashboard, VS Code, n8n, and framework-native MCP clients.
+> L174: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3b44a7f7d40a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b322134122b8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # langchain-ai/helm
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/helm) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/helm) · 组织维护
 
 **Kubernetes 上部署 LangChain 应用的 Helm chart 仓库**
 

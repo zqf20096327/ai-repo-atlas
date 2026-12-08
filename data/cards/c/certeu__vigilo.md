@@ -1,6 +1,6 @@
 # certeu/vigilo
 
-⭐ 89 · Python · EUPL-1.2 · 推送 2026-12-03 · [GitHub](https://github.com/certeu/vigilo) · 组织维护
+⭐ 90 · Python · EUPL-1.2 · 推送 2026-12-07 · [GitHub](https://github.com/certeu/vigilo) · 组织维护
 
 **面向自有应用的 AI 智能体安全评估平台，出具证据支撑的报告**
 

@@ -1,6 +1,6 @@
 # chengrouter/chengos
 
-⭐ 391 · Shell · 推送 2026-11-24 · [GitHub](https://github.com/chengrouter/chengos) · [官网](https://chengos.dev) · 组织维护 · 中文 README
+⭐ 390 · Shell · 推送 2026-11-24 · [GitHub](https://github.com/chengrouter/chengos) · [官网](https://chengos.dev) · 组织维护 · 中文 README
 
 **面向开发者的可视化 AI 工作流与智能体构建运行平台**
 

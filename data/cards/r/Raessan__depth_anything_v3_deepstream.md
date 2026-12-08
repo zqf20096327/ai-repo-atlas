@@ -1,6 +1,6 @@
 # Raessan/depth_anything_v3_deepstream
 
-⭐ 24 · C++ · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/Raessan/depth_anything_v3_deepstream) · 个人维护
+⭐ 23 · C++ · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/Raessan/depth_anything_v3_deepstream) · 个人维护
 
 **Depth Anything V3 单目深度估计的 DeepStream/TensorRT 实时推理管线**
 

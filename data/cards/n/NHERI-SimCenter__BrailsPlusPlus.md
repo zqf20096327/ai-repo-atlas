@@ -1,6 +1,6 @@
 # NHERI-SimCenter/BrailsPlusPlus
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/NHERI-SimCenter/BrailsPlusPlus) · [官网](https://simcenter.designsafe-ci.org/backend-components/brails/) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NHERI-SimCenter/BrailsPlusPlus) · [官网](https://simcenter.designsafe-ci.org/backend-components/brails/) · 组织维护
 
 **生成大范围地理区域建筑资产清单的面向对象框架**
 

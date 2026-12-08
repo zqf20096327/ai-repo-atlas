@@ -1,6 +1,6 @@
 # andr3wV/VibeScript
 
-⭐ 12 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/andr3wV/VibeScript) · [官网](https://www.npmjs.com/package/vibescript) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言描述生成网页应用的提示词驱动编程语言**
 

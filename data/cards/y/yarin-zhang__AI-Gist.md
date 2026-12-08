@@ -1,6 +1,6 @@
 # yarin-zhang/AI-Gist
 
-⭐ 926 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/yarin-zhang/AI-Gist) · [官网](https://getaigist.com) · 个人维护 · 中文 README
+⭐ 927 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/yarin-zhang/AI-Gist) · [官网](https://getaigist.com) · 个人维护 · 中文 README
 
 **隐私优先的 AI 提示词管理与生成工具**
 

@@ -1,6 +1,6 @@
 # davis7dotsh/better-context
 
-⭐ 1,147 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/davis7dotsh/better-context) · [官网](https://btca.dev) · 个人维护
+⭐ 1,146 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/davis7dotsh/better-context) · [官网](https://btca.dev) · 个人维护
 
 **让编码 Agent 通过搜索库源码获取最新上下文的技能**
 

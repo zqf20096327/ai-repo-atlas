@@ -1,6 +1,6 @@
 # crestai-labs/feld
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/crestai-labs/feld) · 组织维护 · 中文 README
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/crestai-labs/feld) · 组织维护 · 中文 README
 
 **为编码 agent 循环提供的控制平面：会话可见、可协调**
 

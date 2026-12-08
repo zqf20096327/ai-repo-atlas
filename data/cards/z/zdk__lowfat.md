@@ -1,6 +1,6 @@
 # zdk/lowfat
 
-⭐ 590 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/zdk/lowfat) · 个人维护
+⭐ 589 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/zdk/lowfat) · 个人维护
 
 **为 AI agent 过滤 CLI 输出与文件内容以降低 token 成本的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # llm-d/llm-d
 
-⭐ 5,416 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/llm-d/llm-d) · [官网](https://www.llm-d.ai) · 组织维护
+⭐ 5,423 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/llm-d/llm-d) · [官网](https://www.llm-d.ai) · 组织维护
 
 **Kubernetes 上的分布式 LLM 推理编排栈**
 

@@ -1,6 +1,6 @@
 # sandbaseai/cli
 
-⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
+⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
 **把 25 种 AI 客户端接入 2900+ 模型与数据 API 的 CLI/MCP 桥**
 

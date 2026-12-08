@@ -1,6 +1,6 @@
 # weixijia/mas-office
 
-⭐ 110 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/weixijia/mas-office) · [官网](https://www.xijiawei.com/mas-office/) · 个人维护 · 中文 README
+⭐ 120 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/weixijia/mas-office) · [官网](https://www.xijiawei.com/mas-office/) · 个人维护 · 中文 README
 
 **多智能体系统可视化运行框架：设计、监督并核查 AI 团队**
 

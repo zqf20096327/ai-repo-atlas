@@ -1,6 +1,6 @@
 # jiiim/llmenubar
 
-⭐ 11 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
 
 **macOS 菜单栏应用，管理本地推理引擎的启停与配置**
 

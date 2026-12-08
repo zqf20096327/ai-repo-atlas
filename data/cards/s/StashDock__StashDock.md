@@ -1,6 +1,6 @@
 # StashDock/StashDock
 
-⭐ 963 · HTML · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/StashDock/StashDock) · [官网](https://stashdock.app) · 组织维护 · 中文 README
+⭐ 996 · HTML · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/StashDock/StashDock) · [官网](https://stashdock.app) · 组织维护 · 中文 README
 
 **本地可视化上下文库：管理链接/文件/提示词供 AI 对话复用**
 

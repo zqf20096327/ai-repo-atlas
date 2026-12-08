@@ -1,6 +1,6 @@
 # Ayuilos/Miffan
 
-⭐ 318 · Kotlin · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Ayuilos/Miffan) · [官网](https://miffan.ayuilos.me) · 个人维护 · 中文 README
+⭐ 318 · Kotlin · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Ayuilos/Miffan) · [官网](https://miffan.ayuilos.me) · 个人维护 · 中文 README
 
 **Android AI 聊天客户端，支持多伙伴协作与远程电脑控制**
 

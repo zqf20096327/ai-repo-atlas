@@ -1,6 +1,6 @@
 # impactbrussels/FounderOS
 
-⭐ 11 · Shell · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/impactbrussels/FounderOS) · [官网](https://impact.brussels) · 个人维护
+⭐ 13 · Shell · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/impactbrussels/FounderOS) · [官网](https://impact.brussels) · 个人维护
 
 **给初次创业者的开源 AI 技能集：覆盖从验证到融资全旅程**
 

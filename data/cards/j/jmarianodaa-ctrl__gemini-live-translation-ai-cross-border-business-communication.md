@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication
 
-⭐ 25 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 36 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **关于 AI 实时语音翻译在跨境业务中应用的文章**
 

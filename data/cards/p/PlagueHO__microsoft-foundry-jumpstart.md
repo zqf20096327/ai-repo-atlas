@@ -1,6 +1,6 @@
 # PlagueHO/microsoft-foundry-jumpstart
 
-⭐ 12 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/PlagueHO/microsoft-foundry-jumpstart) · [官网](https://danielscottraynsford.com/projects/azure-ai-foundry-jumpstart/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/PlagueHO/microsoft-foundry-jumpstart) · [官网](https://danielscottraynsford.com/projects/azure-ai-foundry-jumpstart/) · 个人维护
 
 **面向 Azure 订阅的 Microsoft Foundry 零信任环境部署加速器**
 

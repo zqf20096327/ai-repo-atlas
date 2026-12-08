@@ -1,6 +1,6 @@
 # bosun-ai/swiftide
 
-⭐ 815 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/bosun-ai/swiftide) · [官网](https://swiftide.rs) · 组织维护
+⭐ 817 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/bosun-ai/swiftide) · [官网](https://swiftide.rs) · 组织维护
 
 **Rust 开发者构建 LLM 应用与 RAG 流水线的框架**
 

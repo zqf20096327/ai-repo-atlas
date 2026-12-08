@@ -1,6 +1,6 @@
 # sanhaji182/lintasan
 
-⭐ 18 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sanhaji182/lintasan) · [官网](https://sanhaji182.github.io/lintasan/) · 个人维护
+⭐ 18 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sanhaji182/lintasan) · [官网](https://sanhaji182.github.io/lintasan/) · 个人维护
 
 **Go 编写的自托管 LLM 网关：单一 OpenAI 兼容端点接入多家 AI 提供商**
 

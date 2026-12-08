@@ -1,6 +1,6 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 380 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护
+⭐ 380 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护
 
 **TypeSafe Jev 生态的证据分级索引，每 2 小时自动重建**
 

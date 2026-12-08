@@ -1,6 +1,6 @@
 # huggingface/gym-pusht
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/huggingface/gym-pusht) · 组织维护
+⭐ 216 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/huggingface/gym-pusht) · 组织维护
 
 **PushT 推块任务的 Gymnasium 仿真环境，供强化学习训练评测**
 

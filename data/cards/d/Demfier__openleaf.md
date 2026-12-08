@@ -1,6 +1,6 @@
 # Demfier/openleaf
 
-⭐ 129 · TypeScript · 推送 2026-06-13 · [GitHub](https://github.com/Demfier/openleaf) · [官网](https://chromewebstore.google.com/detail/openleaf-citation-search/jjcmeicpmfcimamdmchabfpjcljieafk) · 个人维护
+⭐ 130 · TypeScript · 推送 2026-06-13 · [GitHub](https://github.com/Demfier/openleaf) · [官网](https://chromewebstore.google.com/detail/openleaf-citation-search/jjcmeicpmfcimamdmchabfpjcljieafk) · 个人维护
 
 **面向 Overleaf 的 AI 引文检索与论文评审浏览器扩展**
 

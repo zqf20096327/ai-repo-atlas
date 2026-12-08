@@ -1,6 +1,6 @@
 # petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide
 
-⭐ 73 · 推送 2026-11-28 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 81 · 推送 2026-11-28 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向独立开发者的 USDT 虚拟卡开卡与绑卡操作指南**
 

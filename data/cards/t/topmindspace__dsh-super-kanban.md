@@ -1,6 +1,6 @@
 # topmindspace/dsh-super-kanban
 
-⭐ 158 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 个人维护 · 中文 README
+⭐ 160 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 个人维护 · 中文 README
 
 **DSH 会话任务的 AI 看板插件：自动建卡、跟进与验收**
 

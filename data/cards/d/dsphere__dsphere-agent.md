@@ -1,6 +1,6 @@
 # dsphere/dsphere-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dsphere/dsphere-agent) · [官网](http://www.dsphereai.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 操作 DSphere 浏览器的本地连接器**
 
@@ -11,7 +11,7 @@ DSphere Agent 是官方 Skill 与本地 stdio MCP 服务器（`dsphere-agent`）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

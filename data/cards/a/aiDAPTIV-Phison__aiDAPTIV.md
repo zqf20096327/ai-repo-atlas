@@ -1,6 +1,6 @@
 # aiDAPTIV-Phison/aiDAPTIV
 
-⭐ 23 · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/aiDAPTIV-Phison/aiDAPTIV) · [官网](https://phisonaidaptiv.com/) · 组织维护
+⭐ 24 · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/aiDAPTIV-Phison/aiDAPTIV) · [官网](https://phisonaidaptiv.com/) · 组织维护
 
 **用 NVMe SSD 扩展 GPU 显存的 LLM 训练/推理中间件**
 

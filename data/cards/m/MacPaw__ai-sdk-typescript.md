@@ -1,6 +1,6 @@
 # MacPaw/ai-sdk-typescript
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MacPaw/ai-sdk-typescript) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MacPaw/ai-sdk-typescript) · 组织维护
 
 **MacPaw AI Gateway 的 TypeScript 客户端 SDK：统一接入网关模型能力**
 

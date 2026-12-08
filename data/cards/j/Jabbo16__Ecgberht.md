@@ -1,6 +1,6 @@
 # Jabbo16/Ecgberht
 
-⭐ 27 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
+⭐ 27 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
 
 **Java 编写的星际争霸母巢之战 AI 机器人，专打人族**
 

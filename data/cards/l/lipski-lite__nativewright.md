@@ -1,6 +1,6 @@
 # lipski-lite/nativewright
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/lipski-lite/nativewright) · 个人维护
+⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/lipski-lite/nativewright) · 个人维护
 
 **给 AI 编码 agent 用的持久化浏览器守护进程**
 

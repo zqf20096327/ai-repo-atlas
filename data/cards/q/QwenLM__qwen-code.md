@@ -1,6 +1,6 @@
 # QwenLM/qwen-code
 
-⭐ 31,164 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/QwenLM/qwen-code) · [官网](https://qwenlm.github.io/qwen-code-docs/en/users/overview) · 组织维护 · 中文 README
+⭐ 31,194 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenLM/qwen-code) · [官网](https://qwenlm.github.io/qwen-code-docs/en/users/overview) · 组织维护 · 中文 README
 
 **面向开发者的终端 AI 编码代理 CLI**
 

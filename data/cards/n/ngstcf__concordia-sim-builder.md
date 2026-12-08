@@ -1,6 +1,6 @@
 # ngstcf/concordia-sim-builder
 
-⭐ 13 · HTML · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/ngstcf/concordia-sim-builder) · [官网](https://c3.unu.edu/projects/ai/simulator) · 组织维护
+⭐ 14 · HTML · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/ngstcf/concordia-sim-builder) · [官网](https://c3.unu.edu/projects/ai/simulator) · 组织维护
 
 **给社科研究者提供无代码 Web UI 来配置和运行 LLM 多智能体社会仿真**
 

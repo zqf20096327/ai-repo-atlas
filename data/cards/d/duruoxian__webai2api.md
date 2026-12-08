@@ -1,6 +1,6 @@
 # duruoxian/webai2api
 
-⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
 
 **把四家 AI 网页版反代成 OpenAI 兼容 API 的本地网关**
 

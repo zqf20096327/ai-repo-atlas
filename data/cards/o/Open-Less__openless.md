@@ -1,6 +1,6 @@
 # Open-Less/openless
 
-⭐ 4,241 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 组织维护 · 中文 README
+⭐ 4,247 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 组织维护 · 中文 README
 
 **开源 AI 语音输入工具：按住说话，松开得润色文字**
 

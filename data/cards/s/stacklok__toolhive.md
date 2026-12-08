@@ -1,6 +1,6 @@
 # stacklok/toolhive
 
-⭐ 2,370 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stacklok/toolhive) · [官网](https://stacklok.com/download/) · 组织维护
+⭐ 2,373 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/stacklok/toolhive) · [官网](https://stacklok.com/download/) · 组织维护
 
 **企业级 MCP 服务器运行与管理平台**
 

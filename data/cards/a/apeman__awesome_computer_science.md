@@ -1,6 +1,6 @@
 # apeman/awesome_computer_science
 
-⭐ 595 · MPL-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/apeman/awesome_computer_science) · 个人维护
+⭐ 596 · MPL-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/apeman/awesome_computer_science) · 个人维护
 
 **计算机科学与工程本科课程的完整大纲核对清单**
 

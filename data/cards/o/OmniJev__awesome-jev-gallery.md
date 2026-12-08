@@ -1,6 +1,6 @@
 # OmniJev/awesome-jev-gallery
 
-⭐ 495 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 个人维护
+⭐ 495 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 个人维护
 
 **Jev/System One 模型的论文、开源实现与评测清单**
 

@@ -1,6 +1,6 @@
 # gregyuzik/AskKit
 
-⭐ 3 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gregyuzik/AskKit) · [官网](https://swiftpackageindex.com/gregyuzik/AskKit) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gregyuzik/AskKit) · [官网](https://swiftpackageindex.com/gregyuzik/AskKit) · 个人维护
 
 **SwiftUI 应用的 AI 问答界面库，基于 Apple 基础模型回答应用数据问题**
 

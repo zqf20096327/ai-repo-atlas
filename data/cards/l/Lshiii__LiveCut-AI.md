@@ -1,6 +1,6 @@
 # Lshiii/LiveCut-AI
 
-⭐ 35 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
+⭐ 46 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
 
 **给创作者用 Agent 从长视频找片段并核对后导出剪辑成片**
 

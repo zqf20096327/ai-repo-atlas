@@ -1,6 +1,6 @@
 # wso2/docs-agent-platform
 
-⭐ 13 · MDX · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wso2/docs-agent-platform) · [官网](https://wso2.com/agent-platform/docs/) · 组织维护
+⭐ 13 · MDX · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wso2/docs-agent-platform) · [官网](https://wso2.com/agent-platform/docs/) · 组织维护
 
 **WSO2 Agent Manager 平台的文档源仓库**
 

@@ -1,6 +1,6 @@
 # Luckolite/Sheet-Music-Recognition
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
 
 **离线乐谱识别工具：将乐谱图像/PDF转为 MusicXML、MIDI 等格式**
 

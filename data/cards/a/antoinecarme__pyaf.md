@@ -1,6 +1,6 @@
 # antoinecarme/pyaf
 
-⭐ 462 · Python · BSD-3-Clause · 推送 2026-10-04 · [GitHub](https://github.com/antoinecarme/pyaf) · 个人维护
+⭐ 462 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/antoinecarme/pyaf) · 个人维护
 
 **面向开发者的 Python 自动时间序列预测库**
 

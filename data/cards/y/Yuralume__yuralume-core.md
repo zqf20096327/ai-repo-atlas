@@ -1,6 +1,6 @@
 # Yuralume/yuralume-core
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/Yuralume/yuralume-core) · [官网](https://yuralume.com/) · 个人维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/Yuralume/yuralume-core) · [官网](https://yuralume.com/) · 个人维护
 
 **自托管 AI 陪伴平台：角色拥有日程、记忆与主动消息**
 

@@ -1,6 +1,6 @@
 # nemo-crypto/agent
 
-⭐ 67 · Go · 推送 2026-12-06 · [GitHub](https://github.com/nemo-crypto/agent) · 组织维护 · 中文 README
+⭐ 70 · Go · 推送 2026-12-06 · [GitHub](https://github.com/nemo-crypto/agent) · 组织维护 · 中文 README
 
 **开发者的 AI Agent 全栈开发实战工程与 EVM 资金流监控示例**
 

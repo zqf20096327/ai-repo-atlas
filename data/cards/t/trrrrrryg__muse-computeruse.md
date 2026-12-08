@@ -1,6 +1,6 @@
 # trrrrrryg/muse-computeruse
 
-⭐ 50 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/trrrrrryg/muse-computeruse) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/trrrrrryg/muse-computeruse) · 个人维护 · 中文 README
 
 **让 Muse 智能体经 MCP 稳定远程操控 Windows 电脑的桥接套件**
 

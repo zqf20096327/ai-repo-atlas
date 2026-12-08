@@ -1,6 +1,6 @@
 # Erotemic/shitspotter
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/Erotemic/shitspotter) · 个人维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/Erotemic/shitspotter) · 个人维护
 
 **狗粪便图片检测算法与开放数据集，面向手机应用找屎**
 

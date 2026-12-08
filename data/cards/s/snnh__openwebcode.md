@@ -1,6 +1,6 @@
 # snnh/openwebcode
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/snnh/openwebcode) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/snnh/openwebcode) · 个人维护 · 中文 README
 
 **浏览器即用的 AI 编码工作台，agent 读写代码、跑命令、管沙盒**
 

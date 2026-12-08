@@ -1,6 +1,6 @@
 # MushroomFleet/DJZ-Workflows
 
-⭐ 120 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Workflows) · [官网](http://www.scuffedepoch.com) · 个人维护
+⭐ 121 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Workflows) · [官网](http://www.scuffedepoch.com) · 个人维护
 
 **1000+ ComfyUI 工作流合集，覆盖 AI 图像与视频生成**
 

@@ -1,6 +1,6 @@
 # datalab-to/chandra
 
-⭐ 12,814 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datalab-to/chandra) · [官网](https://www.datalab.to) · 组织维护
+⭐ 12,820 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/datalab-to/chandra) · [官网](https://www.datalab.to) · 组织维护
 
 **OCR 模型：将图像与 PDF 转为保留版面的 HTML/Markdown/JSON**
 

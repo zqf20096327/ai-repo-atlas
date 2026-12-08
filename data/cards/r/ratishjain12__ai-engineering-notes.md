@@ -1,6 +1,6 @@
 # ratishjain12/ai-engineering-notes
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ratishjain12/ai-engineering-notes) · [官网](https://learn.ratishfolio.com) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ratishjain12/ai-engineering-notes) · [官网](https://learn.ratishfolio.com) · 个人维护
 
 **AI 工程主题的公开学习笔记站，逐题记录理解与资源**
 

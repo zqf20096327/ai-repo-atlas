@@ -1,6 +1,6 @@
 # georgian-io/pyoats
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/georgian-io/pyoats) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/georgian-io/pyoats) · 组织维护
 
 **面向时间序列的异常检测 Python 库，统一接口适配多模型**
 

@@ -1,6 +1,6 @@
 # citrolabs/ego-lite
 
-⭐ 26,481 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/citrolabs/ego-lite) · [官网](https://lite.ego.app) · 组织维护 · 中文 README
+⭐ 26,694 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/citrolabs/ego-lite) · [官网](https://lite.ego.app) · 组织维护 · 中文 README
 
 **供 AI agent 共享登录态并行执行网页自动化的浏览器**
 

@@ -1,6 +1,6 @@
 # genielabs/HomeGenie
 
-⭐ 460 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
+⭐ 461 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
 
 **本地优先的家庭自动化平台，内置本地 Agentic AI 与视觉套件**
 

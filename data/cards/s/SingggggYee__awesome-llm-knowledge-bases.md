@@ -1,6 +1,6 @@
 # SingggggYee/awesome-llm-knowledge-bases
 
-⭐ 44 · CC0-1.0 · 推送 2026-04-09 · [GitHub](https://github.com/SingggggYee/awesome-llm-knowledge-bases) · [官网](https://github.com/SingggggYee/awesome-llm-knowledge-bases#contents) · 个人维护
+⭐ 45 · CC0-1.0 · 推送 2026-04-09 · [GitHub](https://github.com/SingggggYee/awesome-llm-knowledge-bases) · [官网](https://github.com/SingggggYee/awesome-llm-knowledge-bases#contents) · 个人维护
 
 **构建 LLM 个人知识库的工具策展清单**
 

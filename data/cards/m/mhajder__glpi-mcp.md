@@ -1,6 +1,6 @@
 # mhajder/glpi-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mhajder/glpi-mcp) · [官网](https://pypi.org/project/glpi-mcp-server/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mhajder/glpi-mcp) · [官网](https://pypi.org/project/glpi-mcp-server/) · 个人维护
 
 **让 AI agent 通过 MCP 操作 GLPI 工单、资产与知识库的服务器**
 

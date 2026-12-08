@@ -1,6 +1,6 @@
 # null-void-Q/real-time-violence-detection
 
-⭐ 11 · Python · 推送 2026-01-06 · [GitHub](https://github.com/null-void-Q/real-time-violence-detection) · 个人维护
+⭐ 12 · Python · 推送 2026-01-06 · [GitHub](https://github.com/null-void-Q/real-time-violence-detection) · 个人维护
 
 **基于 I3D 的实时视频暴力检测演示（Gradio Web 界面）**
 

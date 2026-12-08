@@ -1,6 +1,6 @@
 # jiiim/ds-menu-bar
 
-⭐ 18 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
 
 **macOS 菜单栏控制工具：启停并监控本地 ds4-server 进程**
 

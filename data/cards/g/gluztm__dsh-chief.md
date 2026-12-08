@@ -1,6 +1,6 @@
 # gluztm/dsh-chief
 
-⭐ 139 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
+⭐ 142 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的安全督导与参谋插件**
 

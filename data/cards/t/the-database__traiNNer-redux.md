@@ -1,6 +1,6 @@
 # the-database/traiNNer-redux
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/the-database/traiNNer-redux) · [官网](https://trainner-redux.readthedocs.io) · 个人维护
+⭐ 143 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/the-database/traiNNer-redux) · [官网](https://trainner-redux.readthedocs.io) · 个人维护
 
 **图像超分与修复的 PyTorch 模型训练框架**
 

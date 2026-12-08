@@ -1,6 +1,6 @@
 # aimclub/GOLEM
 
-⭐ 75 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/aimclub/GOLEM) · [官网](https://thegolem.readthedocs.io) · 组织维护
+⭐ 75 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/aimclub/GOLEM) · [官网](https://thegolem.readthedocs.io) · 组织维护
 
 **面向图结构模型的进化优化与学习框架**
 

@@ -1,6 +1,6 @@
 # geek-fun/dockit
 
-⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护
+⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护
 
 **给开发者的多 NoSQL 数据库桌面 GUI 客户端**
 

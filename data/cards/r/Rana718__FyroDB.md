@@ -1,6 +1,6 @@
 # Rana718/FyroDB
 
-⭐ 218 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
+⭐ 220 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
 
 **Redis 协议兼容的内存 KV 数据库与 PostgreSQL 缓存代理**
 

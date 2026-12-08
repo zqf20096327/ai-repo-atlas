@@ -1,6 +1,6 @@
 # lucidrains/survival-rl
 
-⭐ 14 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
 
 **生存分析用于强化学习的探索库：预测事件到达时间并提取策略**
 

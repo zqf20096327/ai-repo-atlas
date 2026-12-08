@@ -1,6 +1,6 @@
 # rulith-dev/rulith-inference
 
-⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 个人维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 个人维护 · 中文 README
 
 **在单台 AMD Strix Halo Windows 机器上本地运行 125B MoE 模型的桌面应用**
 

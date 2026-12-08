@@ -1,10 +1,10 @@
 # jackwener/OpenCLI
 
-⭐ 31,891 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
+⭐ 32,303 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
 
-**把任意网站变成 CLI，供 AI agent 通过已登录 Chrome 操作网页**
+**把任意网站变成 CLI，让 AI agent 操作登录态浏览器**
 
-通用浏览器自动化 CLI：无需站点适配器即可导航、点击、填表、提取与截图，内置 Bilibili、知乎、小红书、Reddit 等站点适配器提供可复用的确定性命令。命令默认输出 JSON 结构化结果，通过浏览器 Bridge 扩展连接本地 Chrome。面向 AI agent 设计：可将 opencli-browser 等 skill 安装进 Claude Code、Cursor 等代理，由代理用自然语言驱动页面操作；也提供适配器编写与自动修复流程。桌面端提供 OpenCLIApp，CLI 场景走 npm 安装，npm 安装需 Node.js >= 20.18.1。
+通用浏览器自动化 CLI：将网站与浏览器会话转为确定性接口，供人类与 AI agent 使用。三条使用路径：内置适配器（Bilibili、Zhihu、Reddit 等）提供固定站点命令；把 opencli-browser 等 skill 安装进 Claude Code/Cursor 等 agent，agent 借助登录态 Chrome 完成导航、点击、填表、提取；用 opencli-adapter-author skill 端到端编写新适配器。命令默认输出 JSON，桌面版提供安装包与系统托盘 UI，npm 方式需 Node.js >= 20.18.1 并配合 Chrome Bridge 扩展与本地守护进程。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 内置多站点适配器，命令默认输出 JSON 并带统一错误结构
-- opencli-browser skill 让 AI agent 用已登录 Chrome 导航、点击、填表、提取
-- opencli-adapter-author skill 引导从站点侦察到适配器测试的端到端编写
-- 支持多 Chrome profile 别名管理与一次性标签页清理策略
+- 无需站点适配即可导航、点击、填表、提取、截图任意网页
+- 通过 skill 接入 Claude Code/Cursor 等 agent，复用用户登录态 Chrome 会话
+- 内置多站点适配器，并提供适配器编写、测试与自动修复（autofix）skill
+- 命令默认 JSON 输出，多 Chrome profile 支持与显式会话管理
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 直接操作我登录过的浏览器完成填表和抓取
-- 用命令行获取 Bilibili、HackerNews 等站点的热榜数据
-- 为新网站编写可复用的 CLI 适配器并自动修复失效命令
+- 让 AI agent 帮我检查小红书通知、填表单或抓取页面数据
+- 为尚未覆盖的网站编写可复用的命令行适配器
+- 在 CI/服务器环境用 CLI 确定性抓取站点数据
+- 内置适配器失效时用 autofix skill 修复命令
 
 ## 场景标签
 
@@ -44,9 +45,9 @@
 
 ## 证据(README 行号)
 
-> L13: OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative**. Navigat
-> L149: OpenCLI's browser commands are designed to be used by AI Agents — not run manually. Install skills into your AI ag
-> L18: - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor
+> L17: OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative**. Navigat
+> L22: - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor
+> L153: OpenCLI's browser commands are designed to be used by AI Agents — not run manually. Install skills into your AI ag
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e3cce5bfce68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9ccf2f4c6f12` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # wzxsdf/DeepRAG
 
-⭐ 102 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
 
 **基于 LangGraph 的 CRAG 纠正式 RAG 问答系统工程实现**
 

@@ -1,6 +1,6 @@
 # ok-oldking/ok-script
 
-⭐ 885 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ok-oldking/ok-script) · [官网](https://ok-script.com/) · 个人维护 · 中文 README
+⭐ 891 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ok-oldking/ok-script) · [官网](https://ok-script.com/) · 个人维护 · 中文 README
 
 **给编程代理用的 Windows/安卓自动化框架：MCP 驱动生成任务**
 

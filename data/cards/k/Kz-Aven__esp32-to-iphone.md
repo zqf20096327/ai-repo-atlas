@@ -1,6 +1,6 @@
 # Kz-Aven/esp32-to-iphone
 
-⭐ 11 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Kz-Aven/esp32-to-iphone) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Kz-Aven/esp32-to-iphone) · 个人维护 · 中文 README
 
 **用 ESP32-S3 硬件让 AI Agent 通过 MCP 控制真实 iPhone**
 

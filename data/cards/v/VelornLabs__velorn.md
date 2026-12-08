@@ -1,6 +1,6 @@
 # VelornLabs/velorn
 
-⭐ 558 · JavaScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/VelornLabs/velorn) · [官网](https://velorn.ai) · 组织维护 · 中文 README
+⭐ 560 · JavaScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/VelornLabs/velorn) · [官网](https://velorn.ai) · 组织维护 · 中文 README
 
 **面向创作者与 agent 的开源 AI 视频工作站与时间线编辑器**
 

@@ -1,6 +1,6 @@
 # arc53/DocsGPT
 
-⭐ 18,401 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arc53/DocsGPT) · [官网](https://www.docsgpt.cloud/) · 组织维护 · 中文 README
+⭐ 18,406 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/arc53/DocsGPT) · [官网](https://www.docsgpt.cloud/) · 组织维护 · 中文 README
 
 **自托管的文档知识 AI agent 平台，回答带出处**
 

@@ -1,6 +1,6 @@
 # arslanrakh/write-human
 
-⭐ 13 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/arslanrakh/write-human) · [官网](https://www.npmjs.com/package/writehuman) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/arslanrakh/write-human) · [官网](https://www.npmjs.com/package/writehuman) · 个人维护
 
 **离线 linter：标记文本中 LLM 风味语句并给出比值分数**
 

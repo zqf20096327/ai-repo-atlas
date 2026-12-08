@@ -1,6 +1,6 @@
 # KellamA/pi2
 
-⭐ 4 · Swift · 推送 2026-12-04 · [GitHub](https://github.com/KellamA/pi2) · 组织维护
+⭐ 4 · Swift · 推送 2026-12-08 · [GitHub](https://github.com/KellamA/pi2) · 组织维护
 
 **Mac 上的 AI agent 宿主应用：项目化调度多 agent 且工作不因崩溃丢失**
 

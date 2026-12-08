@@ -1,6 +1,6 @@
 # stmorgenstern/diff-soup
 
-⭐ 57 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/stmorgenstern/diff-soup) · [官网](https://stmorgenstern.github.io/diff-soup/) · 个人维护
+⭐ 58 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/stmorgenstern/diff-soup) · [官网](https://stmorgenstern.github.io/diff-soup/) · 个人维护
 
 **JAX 编写的可微分多物理场仿真与物理约束机器学习库**
 

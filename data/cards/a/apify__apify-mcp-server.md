@@ -1,10 +1,10 @@
 # apify/apify-mcp-server
 
-⭐ 19,537 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
+⭐ 19,732 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
 
-**把 AI agent 接入 Apify Store 数千个抓取工具的 MCP 服务器**
+**让 AI agent 通过 MCP 接入 Apify Store 数千抓取与自动化工具的服务器**
 
-Apify 官方的 Model Context Protocol 服务器，向 AI agent 暴露 Apify Store 中的数千个 Actor（网页抓取、数据提取、浏览器自动化）。Agent 通过 search-actors/fetch-actor-details/call-actor/get-dataset-items 四步发现并调用 Actor，服务器还提供文档检索、运行与存储管理、任务调度、API 调用等辅助工具。支持托管端点（OAuth/Bearer token，mcp.apify.com）与本地 stdio 模式（npx @apify/actors-mcp-server，需 Node.js 22+）；另提供 MCP bundle 文件与 Docker MCP 目录条目。Actor 的执行与数据存储仍在 Apify 平台。
+Apify 官方 Model Context Protocol 服务器，将 Apify Store 上的数千个 Actor（抓取、爬取、浏览器自动化工具）暴露为 agent 可发现和调用的工具。agent 通过 search-actors 搜索 Actor、fetch-actor-details 读取输入/输出 schema 与定价、call-actor 运行、get-dataset-items 读取结构化结果。支持托管端点（OAuth/Bearer token）与本地 stdio 模式（npx 安装，Node.js 22+）；Actors 在两种模式下均在 Apify 平台运行与存储结果。提供工具按类别/名称选择、文档检索、运行与存储管理等辅助工具。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Apify 官方的 Model Context Protocol 服务器，向 AI agent 暴露 Apify Sto
 
 ## 能力要点
 
-- 通过 search-actors/call-actor/get-dataset-items 等工具让 agent 发现并调用 Apify Store 的 Actor
-- 支持托管 HTTP（OAuth/Bearer）与本地 stdio（npx @apify/actors-mcp-server）两种运行方式
-- 依据 Actor 声明的输入/输出 schema 自动生成工具参数与输出 schema
-- 附带文档检索、运行日志、任务调度、Apify API 等辅助工具
+- 将数千个 Apify Store Actor 转为 MCP 工具，agent 可搜索、检查定价、调用并读取结果
+- 支持托管（https://mcp.apify.com，OAuth/Bearer）与本地 stdio（npx @apify/actors-mcp-server）两种运行方式
+- Server Actor 的输出 schema 以 JSON Schema 在运行前告知 agent（上限 64 KB）
+- 附带文档检索、运行/存储读取、任务与调度管理等平台辅助工具
 
 ## 适用场景
 
-- 让 agent 抓取电商、社交媒体、地图等网站数据
-- 为 RAG 抓取网页内容
-- 为营销场景做 SERP 监控与线索获取
+- 让 agent 抓取社交媒体、搜索引擎、地图、电商等网站数据
+- 为 RAG 爬取网页内容作为语料
+- 通过一个 MCP 连接完成 SERP 监控、线索生成与 enrichment
+- 把特定 Actor（如 instagram-scraper、rag-web-browser）作为独立工具暴露给 agent
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Apify 官方的 Model Context Protocol 服务器，向 AI agent 暴露 Apify Sto
 
 > L19: **The official Apify Model Context Protocol (MCP) server gives AI agents web scraping, data extraction, and browser
 > L23: Your agent searches Apify Store, checks an Actor's input and pricing, runs it, and reads the structured results, so
+> L127: The hosted remote MCP server with OAuth is the recommended option. Use the local server when you want to run the M
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `412af8b78254` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9098dc599d0a` · [字段定义](../../DATASET.md)*

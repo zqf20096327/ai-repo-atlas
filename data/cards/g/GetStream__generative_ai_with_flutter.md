@@ -1,6 +1,6 @@
 # GetStream/generative_ai_with_flutter
 
-⭐ 15 · Dart · 推送 2026-10-13 · [GitHub](https://github.com/GetStream/generative_ai_with_flutter) · 组织维护
+⭐ 16 · Dart · 推送 2026-10-13 · [GitHub](https://github.com/GetStream/generative_ai_with_flutter) · 组织维护
 
 **Flutter 示例应用：在聊天中演示 Gemini API 与 Stream Chat SDK**
 

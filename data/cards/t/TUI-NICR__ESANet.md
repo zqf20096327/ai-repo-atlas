@@ -1,6 +1,6 @@
 # TUI-NICR/ESANet
 
-⭐ 283 · Python · Apache-2.0 · 推送 2026-01-01 · [GitHub](https://github.com/TUI-NICR/ESANet) · 组织维护
+⭐ 284 · Python · Apache-2.0 · 推送 2026-01-01 · [GitHub](https://github.com/TUI-NICR/ESANet) · 组织维护
 
 **面向移动机器人的高效 RGB-D 室内语义分割网络**
 

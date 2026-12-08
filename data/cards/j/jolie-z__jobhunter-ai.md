@@ -1,6 +1,6 @@
 # jolie-z/jobhunter-ai
 
-⭐ 57 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/jolie-z/jobhunter-ai) · 个人维护 · 中文 README
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jolie-z/jobhunter-ai) · [官网](https://jobhunter.joliezeng.top/) · 个人维护 · 中文 README
 
 **面向求职者的全链路自动化投递平台：抓取、评估、改写、投递**
 

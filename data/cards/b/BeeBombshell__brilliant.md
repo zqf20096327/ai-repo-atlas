@@ -1,6 +1,6 @@
 # BeeBombshell/brilliant
 
-⭐ 24 · TypeScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/BeeBombshell/brilliant) · [官网](https://brilliant.beebombshell.com) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BeeBombshell/brilliant) · [官网](https://brilliant.beebombshell.com) · 个人维护
 
 **对话式 AI 日历应用：通过聊天管理 Google 日程**
 

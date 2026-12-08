@@ -1,6 +1,6 @@
 # HarnessRouter/harnessrouter
 
-⭐ 4,650 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
+⭐ 4,653 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
 **为构建 agent 产品的开发者提供统一的 agent harness 接入 API**
 

@@ -1,6 +1,6 @@
 # CopilotKit/CopilotKit
 
-⭐ 39,156 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CopilotKit/CopilotKit) · [官网](https://docs.copilotkit.ai) · 组织维护
+⭐ 39,177 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/CopilotKit/CopilotKit) · [官网](https://docs.copilotkit.ai) · 组织维护
 
 **给 AI Agent 加前端界面的开源 React/Angular 等框架**
 

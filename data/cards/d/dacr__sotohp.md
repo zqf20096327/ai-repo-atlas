@@ -1,6 +1,6 @@
 # dacr/sotohp
 
-⭐ 44 · Scala · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dacr/sotohp) · 个人维护
+⭐ 44 · Scala · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dacr/sotohp) · 个人维护
 
 **AI 驱动的海量照片管理：人脸识别、标注与搜索**
 

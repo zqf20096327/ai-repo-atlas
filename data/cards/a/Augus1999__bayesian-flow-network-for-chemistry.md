@@ -1,6 +1,6 @@
 # Augus1999/bayesian-flow-network-for-chemistry
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/Augus1999/bayesian-flow-network-for-chemistry) · [官网](https://augus1999.github.io/bayesian-flow-network-for-chemistry/) · 组织维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Augus1999/bayesian-flow-network-for-chemistry) · [官网](https://augus1999.github.io/bayesian-flow-network-for-chemistry/) · 组织维护
 
 **面向化学任务的贝叶斯流网络模型库：分子/蛋白质生成与性质预测**
 

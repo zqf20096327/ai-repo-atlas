@@ -1,6 +1,6 @@
 # wanxingai/LightAgent
 
-⭐ 1,255 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/wanxingai/LightAgent) · 组织维护 · 中文 README
+⭐ 1,254 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/wanxingai/LightAgent) · 组织维护 · 中文 README
 
 **轻量 Python Agent 框架：工具、记忆、守护、多代理与工作流编排**
 

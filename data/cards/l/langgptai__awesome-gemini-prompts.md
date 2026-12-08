@@ -1,6 +1,6 @@
 # langgptai/awesome-gemini-prompts
 
-⭐ 506 · CC0-1.0 · 推送 2026-11-14 · [GitHub](https://github.com/langgptai/awesome-gemini-prompts) · [官网](https://www.langgpt.ai) · 个人维护 · 中文 README
+⭐ 507 · CC0-1.0 · 推送 2026-11-14 · [GitHub](https://github.com/langgptai/awesome-gemini-prompts) · [官网](https://www.langgpt.ai) · 个人维护 · 中文 README
 
 **面向 Gemini 用户的提示词示例集合，含中文与思维链模板**
 

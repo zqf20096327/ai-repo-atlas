@@ -1,6 +1,6 @@
 # DeezGit21/phantom-phone
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DeezGit21/phantom-phone) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DeezGit21/phantom-phone) · 个人维护
 
 **让 AI agent 自主操控真实 Android 手机的工具**
 

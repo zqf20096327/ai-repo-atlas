@@ -1,6 +1,6 @@
 # GeniusDevam/littlebit-gguf
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/GeniusDevam/littlebit-gguf) · [官网](https://huggingface.co/DaddyDevam/littlebit-qwen3-0.6b) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/GeniusDevam/littlebit-gguf) · [官网](https://huggingface.co/DaddyDevam/littlebit-qwen3-0.6b) · 个人维护
 
 **在 llama.cpp 中以 Q1_0 格式运行 sub-1-bit LittleBit 模型**
 

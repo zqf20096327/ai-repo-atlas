@@ -1,6 +1,6 @@
 # timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · [官网](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · [官网](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · 组织维护
 
 **多租户 AWS Bedrock token 用量监控与成本治理平台**
 

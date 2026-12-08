@@ -1,6 +1,6 @@
 # shipwords-dev/shipwords
 
-⭐ 388 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/shipwords-dev/shipwords) · [官网](https://shipwords.dev) · 组织维护 · 中文 README
+⭐ 389 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/shipwords-dev/shipwords) · [官网](https://shipwords.dev) · 组织维护 · 中文 README
 
 **给开发者做新词 AI 站群的 TypeScript 启动框架**
 

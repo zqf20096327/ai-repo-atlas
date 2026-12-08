@@ -1,6 +1,6 @@
 # Francis1998/agentic-career-search
 
-⭐ 102 · Python · 推送 2026-11-27 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
+⭐ 102 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
 
 **求职者用的职位发现后端：119 个 ATS 适配器、可解释评分、定时刷新与简历匹配**
 

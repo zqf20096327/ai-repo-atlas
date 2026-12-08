@@ -1,6 +1,6 @@
 # beycom/onetool-mcp
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/beycom/onetool-mcp) · [官网](https://onetool.beycom.online) · 组织维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/beycom/onetool-mcp) · [官网](https://onetool.beycom.online) · 组织维护
 
 **单一 MCP 服务器：以 Python 代码调用 250+ 工具并代理现有 MCP 服务**
 

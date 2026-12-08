@@ -1,6 +1,6 @@
 # Zhayr1/BitMamba-2
 
-⭐ 27 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Zhayr1/BitMamba-2) · [官网](https://zenodo.org/records/18394665) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Zhayr1/BitMamba-2) · [官网](https://zenodo.org/records/18394665) · 个人维护
 
 **1.58-bit Mamba-2 状态空间模型的 JAX 预训练代码与模型**
 

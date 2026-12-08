@@ -1,6 +1,6 @@
 # Skill2Cochon/C.L.O.V.I.S
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Skill2Cochon/C.L.O.V.I.S) · [官网](https://clovis-app.vercel.app) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Skill2Cochon/C.L.O.V.I.S) · [官网](https://clovis-app.vercel.app) · 个人维护 · 中文 README
 
 **Android 开源语音助手：对话式操控手机应用，可自选 AI 模型**
 

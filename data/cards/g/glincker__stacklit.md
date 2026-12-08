@@ -1,6 +1,6 @@
 # glincker/stacklit
 
-⭐ 134 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/glincker/stacklit) · [官网](https://stacklit.glinr.com/) · 个人维护
+⭐ 136 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/glincker/stacklit) · [官网](https://stacklit.glinr.com/) · 个人维护
 
 **为 AI 编码代理生成并维护代码库地图的 CLI 工具**
 

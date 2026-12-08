@@ -1,6 +1,6 @@
 # opengeos/geospatial-ml
 
-⭐ 156 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/opengeos/geospatial-ml) · [官网](https://ml.gishub.org) · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/geospatial-ml) · [官网](https://ml.gishub.org) · 个人维护
 
 **一条命令安装地理空间分析与机器学习常用包的 Python 元包**
 

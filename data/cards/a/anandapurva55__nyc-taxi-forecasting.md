@@ -1,6 +1,6 @@
 # anandapurva55/nyc-taxi-forecasting
 
-⭐ 35 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/anandapurva55/nyc-taxi-forecasting) · [官网](https://anandapurva55.github.io/nyc-taxi-forecasting/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/anandapurva55/nyc-taxi-forecasting) · [官网](https://anandapurva55.github.io/nyc-taxi-forecasting/) · 个人维护
 
 **基于 AWS 的纽约出租车需求与车费预测端到端 MLOps 系统**
 

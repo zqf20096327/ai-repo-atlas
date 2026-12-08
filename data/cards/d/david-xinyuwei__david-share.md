@@ -1,6 +1,6 @@
 # david-xinyuwei/david-share
 
-⭐ 449 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
+⭐ 450 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
 
 **面向工程师的 AI Agents 与深度学习代码、基准与讲解合集**
 

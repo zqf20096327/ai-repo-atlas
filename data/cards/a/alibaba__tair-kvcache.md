@@ -1,6 +1,6 @@
 # alibaba/tair-kvcache
 
-⭐ 290 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/alibaba/tair-kvcache) · 组织维护 · 中文 README
+⭐ 291 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/alibaba/tair-kvcache) · 组织维护 · 中文 README
 
 **阿里云面向 LLM 推理的 KVCache 管理与推理模拟系统**
 

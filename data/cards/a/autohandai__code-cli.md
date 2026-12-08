@@ -1,6 +1,6 @@
 # autohandai/code-cli
 
-⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
+⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
 
 **终端原生 AI 编码 agent：读代码库、规划并执行修改**
 

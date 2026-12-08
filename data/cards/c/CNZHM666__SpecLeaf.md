@@ -1,6 +1,6 @@
 # CNZHM666/SpecLeaf
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/?lang=zh#/overview) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/) · 个人维护 · 中文 README
 
 **面向 AI 对话用户的本地项目文档整理浏览器扩展**
 

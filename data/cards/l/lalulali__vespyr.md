@@ -1,6 +1,6 @@
 # lalulali/vespyr
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lalulali/vespyr) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lalulali/vespyr) · 个人维护 · 中文 README
 
 **文件式多智能体引擎：向仓库安装 20 个协作 AI 角色**
 

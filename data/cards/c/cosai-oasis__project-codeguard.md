@@ -1,6 +1,6 @@
 # cosai-oasis/project-codeguard
 
-⭐ 384 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/cosai-oasis/project-codeguard) · [官网](https://project-codeguard.org/) · 组织维护
+⭐ 385 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/cosai-oasis/project-codeguard) · [官网](https://project-codeguard.org/) · 组织维护
 
 **给 AI 编码代理嵌入默认安全实践的规则与技能集**
 

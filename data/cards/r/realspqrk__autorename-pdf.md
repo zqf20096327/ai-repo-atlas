@@ -1,6 +1,6 @@
 # realspqrk/autorename-pdf
 
-⭐ 127 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/realspqrk/autorename-pdf) · 个人维护
+⭐ 126 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/realspqrk/autorename-pdf) · 个人维护
 
 **用 AI 按内容自动重命名并归档 PDF 的桌面/命令行工具**
 

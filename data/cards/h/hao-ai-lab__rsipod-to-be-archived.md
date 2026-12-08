@@ -1,6 +1,6 @@
 # hao-ai-lab/rsipod-to-be-archived
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/hao-ai-lab/rsipod-to-be-archived) · [官网](https://haoailab.com/blogs/rsipod/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/hao-ai-lab/rsipod-to-be-archived) · [官网](https://haoailab.com/blogs/rsipod/) · 组织维护
 
 **给 ML 引擎热更新与多 Agent 共享 GPU 池的基础设施工具**
 

@@ -1,6 +1,6 @@
 # IvenKooLab/comfy-agent
 
-⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
 
 **本地 AI 短剧创作台：桌面窗口管理 ComfyUI 生图生视频**
 

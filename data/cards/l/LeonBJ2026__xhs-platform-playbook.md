@@ -1,6 +1,6 @@
 # LeonBJ2026/xhs-platform-playbook
 
-⭐ 4 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/LeonBJ2026/xhs-platform-playbook) · 个人维护 · 中文 README
+⭐ 5 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/LeonBJ2026/xhs-platform-playbook) · 个人维护 · 中文 README
 
 **自媒体创作者的小红书/抖音合规与算法判断层 AI 技能**
 

@@ -1,6 +1,6 @@
 # secretflow/serving
 
-⭐ 17 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secretflow/serving) · [官网](https://www.secretflow.org.cn/en/docs/serving) · 组织维护
+⭐ 18 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secretflow/serving) · [官网](https://www.secretflow.org.cn/en/docs/serving) · 组织维护
 
 **面向隐私计算机器学习模型的隐私保护推理服务系统**
 

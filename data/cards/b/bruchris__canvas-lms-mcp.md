@@ -1,6 +1,6 @@
 # bruchris/canvas-lms-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bruchris/canvas-lms-mcp) · [官网](https://bruchris.github.io/canvas-lms-mcp/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bruchris/canvas-lms-mcp) · [官网](https://bruchris.github.io/canvas-lms-mcp/) · 个人维护
 
 **让 AI agent 通过 MCP 读取和操作 Canvas LMS 的服务器**
 

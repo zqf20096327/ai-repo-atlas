@@ -1,6 +1,6 @@
 # JetBrains/koog
 
-⭐ 4,683 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/JetBrains/koog) · [官网](https://docs.koog.ai) · 组织维护
+⭐ 4,686 · Kotlin · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/JetBrains/koog) · [官网](https://docs.koog.ai) · 组织维护
 
 **面向 JVM/Kotlin 开发者的多平台 AI agent 构建框架**
 

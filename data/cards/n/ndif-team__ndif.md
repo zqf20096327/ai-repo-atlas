@@ -1,6 +1,6 @@
 # ndif-team/ndif
 
-⭐ 51 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
 
 **nnsight 的远程深度推理服务端：研究者在大模型上运行干预实验**
 

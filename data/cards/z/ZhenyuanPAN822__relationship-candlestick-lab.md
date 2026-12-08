@@ -1,6 +1,6 @@
 # ZhenyuanPAN822/relationship-candlestick-lab
 
-⭐ 85 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/ZhenyuanPAN822/relationship-candlestick-lab) · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/ZhenyuanPAN822/relationship-candlestick-lab) · 个人维护 · 中文 README
 
 **把两人的聊天记录量化成关系K线走势图的分析工具**
 

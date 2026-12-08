@@ -1,6 +1,6 @@
 # datawhalechina/zero-to-sglang
 
-⭐ 2,468 · Python · 推送 2026-12-05 · [GitHub](https://github.com/datawhalechina/zero-to-sglang) · [官网](https://datawhalechina.github.io/zero-to-sglang/) · 组织维护 · 中文 README
+⭐ 2,475 · Python · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/zero-to-sglang) · [官网](https://datawhalechina.github.io/zero-to-sglang/) · 组织维护 · 中文 README
 
 **从零构建 mini-sglang 的 LLM 推理教程课程**
 

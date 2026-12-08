@@ -1,6 +1,6 @@
 # iblai/os
 
-⭐ 587 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iblai/os) · [官网](https://ibl.ai/join) · 组织维护
+⭐ 587 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/iblai/os) · [官网](https://ibl.ai/join) · 组织维护
 
 **给企业构建、部署和管理多平台 AI 对话 agent 的开源前端**
 

@@ -1,6 +1,6 @@
 # Duskultrail59/Ollama-Windows-Portable
 
-⭐ 95 · 推送 2026-12-06 · [GitHub](https://github.com/Duskultrail59/Ollama-Windows-Portable) · 个人维护
+⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/Duskultrail59/Ollama-Windows-Portable) · 个人维护
 
 **从本地文件夹运行 Ollama 的 Windows x64 便携包**
 

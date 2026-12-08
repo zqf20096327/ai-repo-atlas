@@ -1,6 +1,6 @@
 # vicfei/awesome-ai-quant
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/vicfei/awesome-ai-quant) · 个人维护 · 中文 README
+⭐ 3 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/vicfei/awesome-ai-quant) · 个人维护 · 中文 README
 
 **为 AI 工程师进入量化金融整理的资源清单**
 

@@ -1,6 +1,6 @@
 # ModelTC/ComfyUI-Lightx2vWrapper
 
-⭐ 95 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
 
 **在 ComfyUI 中接入 LightX2V 推理的自定义节点**
 

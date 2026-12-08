@@ -1,6 +1,6 @@
 # redf0x1/camofox-browser
 
-⭐ 462 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/redf0x1/camofox-browser) · 个人维护
+⭐ 463 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/redf0x1/camofox-browser) · 个人维护
 
 **给 AI agent 提供反检测浏览器自动化的 REST 服务器**
 

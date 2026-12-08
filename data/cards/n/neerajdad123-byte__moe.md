@@ -1,6 +1,6 @@
 # neerajdad123-byte/moe
 
-⭐ 12 · Cuda · MIT · 推送 2026-11-01 · [GitHub](https://github.com/neerajdad123-byte/moe) · 个人维护
+⭐ 13 · Cuda · MIT · 推送 2026-11-01 · [GitHub](https://github.com/neerajdad123-byte/moe) · 个人维护
 
 **在 6GB 笔记本 GPU 上以约 68 tok/s 运行 Qwen3.6-35B MoE 的本地推理运行时**
 

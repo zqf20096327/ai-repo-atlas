@@ -1,6 +1,6 @@
 # signalridge/mare
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/signalridge/mare) · [官网](https://signalridge.github.io/mare/) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/signalridge/mare) · [官网](https://signalridge.github.io/mare/) · 个人维护
 
 **可扩展的 AI 编码 agent 框架：Rust 内核 + Lua 5.5 热重载插件**
 

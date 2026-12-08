@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Agent-Toolkit-Examples
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples) · [官网](https://github.com/NVIDIA/NeMo-Agent-Toolkit) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples) · [官网](https://github.com/NVIDIA/NeMo-Agent-Toolkit) · 组织维护
 
 **NVIDIA NeMo Agent Toolkit 的社区示例集合，面向新手与经验用户**
 

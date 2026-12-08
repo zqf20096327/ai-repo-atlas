@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 69,708 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 69,735 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**Claude Code 使用最佳实践与工作流策展清单**
+**面向开发者的 Claude Code 最佳实践与工作流编目**
 
-面向 Claude Code 用户的实践知识库：整理 Subagents、Commands、Skills、Hooks、MCP、Memory 等功能的官方与社区实现位置，收录 Command→Agent→Skill 编排工作流示例，汇总多套社区开发工作流（Research→Plan→Execute→Review→Ship 模式）、跨模型使用方式（Plugin/MCP/Router）以及 84 条提示词、规划、上下文管理等技巧，并按星数排列技能与子代理集合仓库。
+收录 Claude Code 的功能概念表（Subagents、Commands、Skills、Hooks、MCP、Plugins、Memory 等）及其配置文件位置，整理 13 套社区开发工作流方法论（Research→Plan→Execute→Review→Ship 模式）、跨模型协作机制（Plugin/MCP/Router 三种桥接方式）、SKILL.md 技能集合仓库与 subagent 集合仓库列表，以及 84 条来自 Boris Cherny、Thariq 等来源的使用技巧，按 Prompting/Planning/Context 等主题分类。
 
 ## 筛选速览
 
@@ -26,20 +26,21 @@
 
 ## 能力要点
 
-- 汇总 Subagents/Commands/Skills/Hooks/MCP/Memory 等功能的实践实现位置
-- 提供 Command→Agent→Skill 编排工作流实现
-- 收录 13 套社区开发工作流与 84 条使用技巧
-- 整理 Claude Code 搭配 Codex/Gemini/Ollama 等模型的 Plugin/MCP/Router 三种机制
+- Claude Code 功能概念表：Subagents/Commands/Skills/Hooks/MCP 等的配置位置
+- 13 套社区工作流方法论汇总，统一为 Research→Plan→Execute→Review→Ship 模式
+- 跨模型协作三种机制：Plugin、MCP、Router（含 claude-code-router 等工具表）
+- 84 条使用技巧按主题分类（Prompting/Planning/Context 等）
 
 ## 适用场景
 
-- 为团队制定 Claude Code 编码工作流规范
-- 查找已验证的 subagent 与 skill 配置做法
-- 学习上下文管理与长会话使用技巧
+- 上手 Claude Code 时查阅各功能的概念与配置位置
+- 为团队挑选一套社区验证的 agent 工作流方法论
+- 配置 Claude Code 调用其他模型（Codex、Gemini、本地模型）
+- 学习上下文管理与子代理使用等实操技巧
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`编码 Agent` `精选清单` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0a6ca5139bf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `090352abe553` · [字段定义](../../DATASET.md)*

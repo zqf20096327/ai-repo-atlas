@@ -1,6 +1,6 @@
 # OpenNMT/CTranslate2
 
-⭐ 4,782 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/OpenNMT/CTranslate2) · [官网](https://opennmt.net/CTranslate2) · 组织维护
+⭐ 4,784 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/OpenNMT/CTranslate2) · [官网](https://opennmt.net/CTranslate2) · 组织维护
 
 **面向开发者的 Transformer 模型 CPU/GPU 推理引擎**
 

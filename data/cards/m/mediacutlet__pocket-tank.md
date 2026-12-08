@@ -1,6 +1,6 @@
 # mediacutlet/pocket-tank
 
-⭐ 319 · C · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mediacutlet/pocket-tank) · [官网](https://pocketank.com) · 个人维护
+⭐ 327 · C · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mediacutlet/pocket-tank) · [官网](https://pocketank.com) · 个人维护
 
 **在 ESP32-S3 上用 14M 参数 LLM 驱动虚拟鱼缸的嵌入式项目**
 

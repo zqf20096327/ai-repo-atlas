@@ -1,6 +1,6 @@
 # 0xheycat/isometric-game-skills
 
-⭐ 62 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/0xheycat/isometric-game-skills) · [官网](https://0xheycat.github.io/isometric-game-skills/demo/) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/0xheycat/isometric-game-skills) · [官网](https://0xheycat.github.io/isometric-game-skills/demo/) · 个人维护
 
 **为 AI 编码 agent 编写等距游戏技能的知识库（21 个 SKILL.md）**
 

@@ -1,6 +1,6 @@
 # Future-House/aviary
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Future-House/aviary) · [官网](https://futurehouse.gitbook.io/futurehouse-cookbook/aviary) · 组织维护
+⭐ 291 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Future-House/aviary) · [官网](https://futurehouse.gitbook.io/futurehouse-cookbook/aviary) · 组织维护
 
 **语言智能体强化学习环境库：科学任务的 gymnasium**
 

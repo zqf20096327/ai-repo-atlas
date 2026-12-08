@@ -1,6 +1,6 @@
 # chfr19820610-cell/AIComics
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/chfr19820610-cell/AIComics) · [官网](https://chfr1982.gumroad.com) · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/chfr19820610-cell/AIComics) · [官网](https://chfr1982.gumroad.com) · 个人维护 · 中文 README
 
 **全本地运行的 AI 漫剧自动生成系统：故事到成片发布一站式**
 

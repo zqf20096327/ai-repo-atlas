@@ -1,6 +1,6 @@
 # ruvnet/ruv-FANN
 
-⭐ 396 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ruvnet/ruv-FANN) · [官网](https://ruv.io) · 个人维护
+⭐ 397 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ruvnet/ruv-FANN) · [官网](https://ruv.io) · 个人维护
 
 **Rust/JS/WASM 小型神经网络库：权重编程与模型修订管理**
 

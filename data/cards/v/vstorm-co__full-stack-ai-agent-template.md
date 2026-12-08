@@ -1,6 +1,6 @@
 # vstorm-co/full-stack-ai-agent-template
 
-⭐ 2,023 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vstorm-co/full-stack-ai-agent-template) · [官网](https://vstorm-co.github.io/full-stack-ai-agent-template/) · 组织维护
+⭐ 2,025 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vstorm-co/full-stack-ai-agent-template) · [官网](https://vstorm-co.github.io/full-stack-ai-agent-template/) · 组织维护
 
 **生成 FastAPI+Next.js 全栈 AI Agent 应用的项目模板生成器**
 

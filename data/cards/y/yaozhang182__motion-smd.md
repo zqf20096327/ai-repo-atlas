@@ -1,6 +1,6 @@
 # yaozhang182/motion-smd
 
-⭐ 19 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/yaozhang182/motion-smd) · [官网](https://yaozhang182.github.io/motion-smd/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/yaozhang182/motion-smd) · [官网](https://yaozhang182.github.io/motion-smd/) · 组织维护
 
 **把人体动作序列转为结构化文本，让 LLM 免编码器做动作问答与描述**
 

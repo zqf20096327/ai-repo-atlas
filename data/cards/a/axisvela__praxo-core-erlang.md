@@ -1,6 +1,6 @@
 # axisvela/praxo-core-erlang
 
-⭐ 4 · Erlang · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-erlang) · [官网](https://axisvela.github.io/praxo-core/languages/erlang/) · 组织维护
+⭐ 4 · Erlang · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-erlang) · [官网](https://axisvela.github.io/praxo-core/languages/erlang/) · 组织维护
 
 **面向开发者的可嵌入 Erlang AI agent 框架**
 

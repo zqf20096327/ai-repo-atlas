@@ -1,6 +1,6 @@
 # soulsimulation/souls
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/soulsimulation/souls) · [官网](https://soul.game) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/soulsimulation/souls) · [官网](https://soul.game) · 组织维护
 
 **让每个角色由主人自己的 AI agent 驱动的多人 3D 模拟世界**
 

@@ -1,6 +1,6 @@
 # wink-wink-wink555/MarkiNote
 
-⭐ 107 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wink-wink-wink555/MarkiNote) · 个人维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wink-wink-wink555/MarkiNote) · 个人维护 · 中文 README
 
 **自托管的 Markdown 写作阅读与 AI Agent 文档工作区**
 

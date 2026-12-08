@@ -1,6 +1,6 @@
 # Donnadieu/one
 
-⭐ 4 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Donnadieu/one) · [官网](https://donnadieu.github.io/one) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给非技术用户的 Mac 本地个人 AI 助手，一键安装语音引导**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

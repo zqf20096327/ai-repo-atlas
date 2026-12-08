@@ -1,6 +1,6 @@
 # YURIBEDRAN/rubi
 
-⭐ 14 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/YURIBEDRAN/rubi) · [官网](https://yuribedran.github.io/rubi/) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/YURIBEDRAN/rubi) · [官网](https://yuribedran.github.io/rubi/) · 个人维护 · 中文 README
 
 **AI 编程助手的上下文管理器：知识图谱+提前压缩降 token 成本**
 

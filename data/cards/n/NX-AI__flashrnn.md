@@ -1,6 +1,6 @@
 # NX-AI/flashrnn
 
-⭐ 190 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/flashrnn) · 组织维护
+⭐ 191 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/flashrnn) · 组织维护
 
 **给深度学习研究者的传统 RNN 高速 CUDA/Triton 核函数库**
 

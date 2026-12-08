@@ -1,6 +1,6 @@
 # ImRevoltexee/gonka-autoinject
 
-⭐ 46 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ImRevoltexee/gonka-autoinject) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ImRevoltexee/gonka-autoinject) · 个人维护
 
 **自动化批量注册 GonkaRouter 账号并把密钥注入 9Router 的守护工具**
 

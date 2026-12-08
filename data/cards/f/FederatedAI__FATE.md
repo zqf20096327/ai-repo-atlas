@@ -1,6 +1,6 @@
 # FederatedAI/FATE
 
-⭐ 6,112 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/FederatedAI/FATE) · 组织维护
+⭐ 6,113 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/FederatedAI/FATE) · 组织维护
 
 **面向企业与机构的工业级联邦学习开源框架**
 

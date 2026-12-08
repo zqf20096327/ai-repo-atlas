@@ -1,6 +1,6 @@
 # wangyongpeng90/cuckoo-code
 
-⭐ 311 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/wangyongpeng90/cuckoo-code) · 个人维护 · 中文 README
+⭐ 312 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/wangyongpeng90/cuckoo-code) · 个人维护 · 中文 README
 
 **给开发者的零 Token 成本本地 Agent 桌面端：网页版 AI 执行本地工具**
 

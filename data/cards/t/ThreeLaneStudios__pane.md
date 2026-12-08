@@ -1,6 +1,6 @@
 # ThreeLaneStudios/pane
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ThreeLaneStudios/pane) · [官网](https://paneapp.ai/) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ThreeLaneStudios/pane) · [官网](https://paneapp.ai/) · 个人维护
 
 **本地优先的开源桌面工作区：运行自有的 AI agents**
 

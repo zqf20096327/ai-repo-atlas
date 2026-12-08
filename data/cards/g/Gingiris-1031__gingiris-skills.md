@@ -1,6 +1,6 @@
 # Gingiris-1031/gingiris-skills
 
-⭐ 93 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · [官网](https://tools.gingiris.com/skills/) · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · [官网](https://tools.gingiris.com/skills/) · 个人维护 · 中文 README
 
 **为创始人与增长团队提供基于证据的 AI agent 技能库**
 

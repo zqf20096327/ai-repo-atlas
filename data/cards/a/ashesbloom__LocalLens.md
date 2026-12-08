@@ -1,6 +1,6 @@
 # ashesbloom/LocalLens
 
-⭐ 177 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ashesbloom/LocalLens) · [官网](Locallens.in) · 个人维护
+⭐ 178 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ashesbloom/LocalLens) · [官网](Locallens.in) · 个人维护
 
 **离线 AI 照片整理桌面应用：按人脸/地点/日期本地分组**
 

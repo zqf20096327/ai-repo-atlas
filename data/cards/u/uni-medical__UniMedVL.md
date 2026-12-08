@@ -1,6 +1,6 @@
 # uni-medical/UniMedVL
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/uni-medical/UniMedVL) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/uni-medical/UniMedVL) · 组织维护
 
 **医学多模态基础模型：单一 14B 检查点统一理解与生成**
 

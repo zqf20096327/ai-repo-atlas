@@ -1,6 +1,6 @@
 # leishifu666/lsf-website-design
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leishifu666/lsf-website-design) · [官网](https://lsfweb.pantoria.cn) · 个人维护 · 中文 README
+⭐ 99 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leishifu666/lsf-website-design) · [官网](https://lsfweb.pantoria.cn) · 个人维护 · 中文 README
 
 **给 AI 编程助手用的网页设计与交付技能包**
 

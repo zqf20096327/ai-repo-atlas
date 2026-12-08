@@ -1,6 +1,6 @@
 # VibeBench/VibeSearchBench
 
-⭐ 107 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/VibeBench/VibeSearchBench) · [官网](https://vibebench.github.io/VibeSearchBench.github.io/) · 组织维护
+⭐ 108 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/VibeBench/VibeSearchBench) · [官网](https://vibebench.github.io/VibeSearchBench.github.io/) · 组织维护
 
 **多轮主动搜索 agent 评测基准：200 长程任务，三元组 F1 评分**
 

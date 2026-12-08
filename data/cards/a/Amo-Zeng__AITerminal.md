@@ -1,6 +1,6 @@
 # Amo-Zeng/AITerminal
 
-⭐ 62 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Amo-Zeng/AITerminal) · 个人维护 · 中文 README
+⭐ 61 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Amo-Zeng/AITerminal) · 个人维护 · 中文 README
 
 **给开发者与运维人员的 AI 接管式桌面终端**
 

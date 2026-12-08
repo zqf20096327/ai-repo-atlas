@@ -1,6 +1,6 @@
 # woaiys3/deepseek-harness-android-app
 
-⭐ 746 · Java · MIT · 推送 2026-11-29 · [GitHub](https://github.com/woaiys3/deepseek-harness-android-app) · [官网](https://dshaa.xin) · 个人维护 · 中文 README
+⭐ 751 · Java · MIT · 推送 2026-11-29 · [GitHub](https://github.com/woaiys3/deepseek-harness-android-app) · [官网](https://dshaa.xin) · 个人维护 · 中文 README
 
 **让 AI 免 Root 操作 Android 手机的 DeepSeek Harness APK 打包**
 

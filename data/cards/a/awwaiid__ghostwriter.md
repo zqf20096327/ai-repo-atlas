@@ -1,6 +1,6 @@
 # awwaiid/ghostwriter
 
-⭐ 574 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/awwaiid/ghostwriter) · 个人维护
+⭐ 576 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/awwaiid/ghostwriter) · 个人维护
 
 **把 reMarkable2 电纸书变成视觉大模型的书写交互界面**
 

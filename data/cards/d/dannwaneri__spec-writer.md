@@ -1,6 +1,6 @@
 # dannwaneri/spec-writer
 
-⭐ 29 · 推送 2026-03-18 · [GitHub](https://github.com/dannwaneri/spec-writer) · 个人维护
+⭐ 30 · 推送 2026-03-18 · [GitHub](https://github.com/dannwaneri/spec-writer) · 个人维护
 
 **把模糊需求转成规格、技术方案与任务拆解的 Claude Code 技能**
 

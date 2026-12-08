@@ -1,6 +1,6 @@
 # iammrduncan/awesome-local-ai
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/iammrduncan/awesome-local-ai) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iammrduncan/awesome-local-ai) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
 
 **本地运行 AI 的资源清单：推理引擎、硬件指南与论文**
 

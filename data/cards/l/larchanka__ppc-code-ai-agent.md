@@ -1,6 +1,6 @@
 # larchanka/ppc-code-ai-agent
 
-⭐ 10 · Perl · MIT · 推送 2026-12-04 · [GitHub](https://github.com/larchanka/ppc-code-ai-agent) · [官网](https://ppca.mobila.name) · 个人维护
+⭐ 10 · Perl · MIT · 推送 2026-12-07 · [GitHub](https://github.com/larchanka/ppc-code-ai-agent) · [官网](https://ppca.mobila.name) · 个人维护
 
 **PowerPC 老款 Mac 上的终端 AI 编码代理**
 

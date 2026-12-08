@@ -1,6 +1,6 @@
 # memoket/memoket-kite
 
-⭐ 239 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/memoket/memoket-kite) · [官网](https://memoket.ai) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/memoket/memoket-kite) · [官网](https://memoket.ai) · 组织维护
 
 **给 AI agent 提供无向量的长期记忆引擎库**
 

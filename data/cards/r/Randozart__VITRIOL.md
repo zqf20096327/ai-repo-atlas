@@ -1,6 +1,6 @@
 # Randozart/VITRIOL
 
-⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Randozart/VITRIOL) · 个人维护
+⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Randozart/VITRIOL) · 个人维护
 
 **在老旧硬件上实验性运行 GGUF 模型的 llama.cpp 分支**
 

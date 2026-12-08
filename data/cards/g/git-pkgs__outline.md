@@ -1,6 +1,6 @@
 # git-pkgs/outline
 
-⭐ 11 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/git-pkgs/outline) · [官网](https://git-pkgs.dev) · 组织维护
+⭐ 11 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/git-pkgs/outline) · [官网](https://git-pkgs.dev) · 组织维护
 
 **把源码树压缩为结构骨架供 LLM 使用的 Go 库与 CLI**
 

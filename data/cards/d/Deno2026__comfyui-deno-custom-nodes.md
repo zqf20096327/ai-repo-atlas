@@ -1,6 +1,6 @@
 # Deno2026/comfyui-deno-custom-nodes
 
-⭐ 246 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Deno2026/comfyui-deno-custom-nodes) · [官网](https://github.com/Deno2026/comfyui-deno-custom-nodes#readme) · 个人维护
+⭐ 247 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Deno2026/comfyui-deno-custom-nodes) · [官网](https://github.com/Deno2026/comfyui-deno-custom-nodes#readme) · 个人维护
 
 **为 ComfyUI 用户提供图像视频生产流程的节点集合**
 

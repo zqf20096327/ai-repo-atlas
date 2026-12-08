@@ -1,6 +1,6 @@
 # Tencent/WeKnora
 
-⭐ 38,968 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Tencent/WeKnora) · [官网](https://weknora.weixin.qq.com) · 组织维护 · 中文 README
+⭐ 39,076 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Tencent/WeKnora) · [官网](https://weknora.weixin.qq.com) · 组织维护 · 中文 README
 
 **面向企业的开源 LLM 知识库平台：RAG、Agent 与 Wiki 三合一**
 

@@ -1,6 +1,6 @@
 # APMonitor/pds
 
-⭐ 87 · Jupyter Notebook · MIT · 推送 2026-09-01 · [GitHub](https://github.com/APMonitor/pds) · [官网](https://apmonitor.com/pds) · 组织维护
+⭐ 88 · Jupyter Notebook · MIT · 推送 2026-09-01 · [GitHub](https://github.com/APMonitor/pds) · [官网](https://apmonitor.com/pds) · 组织维护
 
 **面向工程师的机器学习课程材料库（Python）**
 

@@ -1,6 +1,6 @@
 # DDNdles/USTC-Question-Bank
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
 
 **面向 USTC 本科课程的结构化题库：题干、解析、知识点树与可信分级**
 

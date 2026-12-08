@@ -1,6 +1,6 @@
 # apoapostolov/hermes-agent-awesome-plugins
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
+⭐ 68 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
 **为 Hermes Agent 桌面与 CLI 提供 27 个可安装插件的插件包**
 

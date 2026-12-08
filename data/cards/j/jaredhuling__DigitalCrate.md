@@ -1,6 +1,6 @@
 # jaredhuling/DigitalCrate
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/jaredhuling/DigitalCrate) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/jaredhuling/DigitalCrate) · 个人维护
 
 **把本地音乐库挖掘成可演奏采样库的音乐制作工具**
 

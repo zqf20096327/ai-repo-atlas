@@ -1,6 +1,6 @@
 # initMAX/Zabbix-UI-Widgets-ChatGPT
 
-⭐ 13 · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/initMAX/Zabbix-UI-Widgets-ChatGPT) · [官网](https://www.initmax.com/product/chatgpt/) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/initMAX/Zabbix-UI-Widgets-ChatGPT) · [官网](https://www.initmax.com/product/chatgpt/) · 组织维护
 
 **Zabbix 仪表盘内的 AI 聊天小组件，接入多家模型答疑**
 

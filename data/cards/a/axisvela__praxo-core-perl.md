@@ -1,6 +1,6 @@
 # axisvela/praxo-core-perl
 
-⭐ 4 · Perl · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-perl) · [官网](https://axisvela.github.io/praxo-core/languages/perl/) · 组织维护
+⭐ 4 · Perl · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-perl) · [官网](https://axisvela.github.io/praxo-core/languages/perl/) · 组织维护
 
 **Perl 嵌入式 AI agent 框架：agent 循环、工具分发与策略控制**
 

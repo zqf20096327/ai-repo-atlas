@@ -1,6 +1,6 @@
 # spk-c/ninfer-all-rtx4090
 
-⭐ 78 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
+⭐ 82 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
 
 **在 RTX 4090 24GB 上原生推理 Qwen4-35B-A3B 的引擎**
 

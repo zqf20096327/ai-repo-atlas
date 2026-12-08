@@ -1,6 +1,6 @@
 # Heming9/agenterm
 
-⭐ 107 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Heming9/agenterm) · 个人维护 · 中文 README
+⭐ 107 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Heming9/agenterm) · 个人维护 · 中文 README
 
 **让 AI agent 经 MCP 控制任意远程电脑的终端协助工具**
 

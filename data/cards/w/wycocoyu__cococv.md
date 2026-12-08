@@ -1,6 +1,6 @@
 # wycocoyu/cococv
 
-⭐ 190 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
+⭐ 190 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
 
 **AI 简历平台：对话生成、诊断并直出 XeLaTeX 一页纸 PDF**
 

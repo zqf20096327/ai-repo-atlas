@@ -1,6 +1,6 @@
 # bradsec/ComfyUI_StringEssentials
 
-⭐ 37 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/bradsec/ComfyUI_StringEssentials) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/bradsec/ComfyUI_StringEssentials) · 个人维护
 
 **ComfyUI 字符串处理自定义节点集，用于改写提示词与 LLM 输出文本**
 

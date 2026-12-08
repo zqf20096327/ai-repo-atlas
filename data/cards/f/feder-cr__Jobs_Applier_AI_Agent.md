@@ -1,6 +1,6 @@
 # feder-cr/Jobs_Applier_AI_Agent
 
-⭐ 32,759 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · 组织维护
+⭐ 32,769 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · 组织维护
 
 **给求职者的自动搜索与代投简历机器人**
 

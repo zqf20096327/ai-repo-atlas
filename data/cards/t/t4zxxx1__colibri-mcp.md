@@ -1,6 +1,6 @@
 # t4zxxx1/colibri-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/t4zxxx1/colibri-mcp) · [官网](https://github.com/t4zxxx1/colibri-mcp#readme) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/t4zxxx1/colibri-mcp) · [官网](https://github.com/t4zxxx1/colibri-mcp#readme) · 个人维护
 
 **为 AI agent 提供网页浏览的 MCP 服务器：页面转紧凑文本**
 

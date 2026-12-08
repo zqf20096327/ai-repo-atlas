@@ -1,6 +1,6 @@
 # fal-ai-community/video-starter-kit
 
-⭐ 2,422 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/fal-ai-community/video-starter-kit) · 组织维护
+⭐ 2,421 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/fal-ai-community/video-starter-kit) · 组织维护
 
 **浏览器端 AI 视频应用开发脚手架（Next.js+Remotion+fal.ai）**
 

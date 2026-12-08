@@ -1,6 +1,6 @@
 # tgagor/docker-gemini-cli
 
-⭐ 19 · Dockerfile · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tgagor/docker-gemini-cli) · [官网](https://gagor.pro/2025/10/running-gemini-cli-in-a-docker-container/) · 个人维护
+⭐ 19 · Dockerfile · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tgagor/docker-gemini-cli) · [官网](https://gagor.pro/2025/10/running-gemini-cli-in-a-docker-container/) · 个人维护
 
 **将 Gemini CLI 封装为 Docker 镜像，免装 Node.js 即可运行**
 

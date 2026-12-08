@@ -1,6 +1,6 @@
 # dkylewillis/vera
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dkylewillis/vera) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dkylewillis/vera) · 个人维护
 
 **把文档转成可搜索 .vera 文件的本地检索归档工具**
 

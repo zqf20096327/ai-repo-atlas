@@ -1,6 +1,6 @@
 # open-edge-platform/geti
 
-⭐ 1,387 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/open-edge-platform/geti) · [官网](https://docs.geti.intel.com) · 组织维护
+⭐ 1,387 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/open-edge-platform/geti) · [官网](https://docs.geti.intel.com) · 组织维护
 
 **为开发者与企业提供从标注到部署的本地计算机视觉模型训练平台**
 

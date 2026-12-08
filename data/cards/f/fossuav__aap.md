@@ -1,6 +1,6 @@
 # fossuav/aap
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/fossuav/aap) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fossuav/aap) · 组织维护
 
 **ArduPilot 平台的 LLM 代码生成规则手册与技能包**
 

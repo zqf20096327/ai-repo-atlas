@@ -1,6 +1,6 @@
 # haplollc/Gepetto
 
-⭐ 44 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/Gepetto) · 个人维护
+⭐ 45 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/Gepetto) · 个人维护
 
 **iOS/macOS 浏览器 agent 库：小模型驱动真实 WKWebView，人可随时接管**
 

@@ -1,6 +1,6 @@
 # duburcqa/jiminy
 
-⭐ 302 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/duburcqa/jiminy) · [官网](https://duburcqa.github.io/jiminy) · 个人维护
+⭐ 301 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/duburcqa/jiminy) · [官网](https://duburcqa.github.io/jiminy) · 个人维护
 
 **面向机器人强化学习的快速多体动力学仿真器**
 

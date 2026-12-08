@@ -1,6 +1,6 @@
 # nf-core/drugresponseeval
 
-⭐ 32 · Nextflow · MIT · 推送 2026-11-16 · [GitHub](https://github.com/nf-core/drugresponseeval) · [官网](https://nf-co.re/drugresponseeval) · 组织维护
+⭐ 32 · Nextflow · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nf-core/drugresponseeval) · [官网](https://nf-co.re/drugresponseeval) · 组织维护
 
 **为研究者提供药物响应预测模型的标准化评估流程**
 

@@ -1,6 +1,6 @@
 # injaneity/inkling-dlsa
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/injaneity/inkling-dlsa) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/injaneity/inkling-dlsa) · 个人维护
 
 **为 Inkling-2-Mini 提供免微调的亚二次稀疏注意力补丁与蒸馏路由器**
 

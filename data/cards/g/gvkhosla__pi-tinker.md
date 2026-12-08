@@ -1,6 +1,6 @@
 # gvkhosla/pi-tinker
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/gvkhosla/pi-tinker) · [官网](https://www.npmjs.com/package/pi-tinker) · 个人维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gvkhosla/pi-tinker) · [官网](https://www.npmjs.com/package/pi-tinker) · 个人维护
 
 **在 Pi 内用 Tinker 微调开源模型的工具包，含托管训练流程**
 

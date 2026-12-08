@@ -1,6 +1,6 @@
 # open-multi-agent/open-multi-agent
 
-⭐ 7,095 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open-multi-agent/open-multi-agent) · [官网](https://open-multi-agent.com/go/repo) · 组织维护 · 中文 README
+⭐ 7,096 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open-multi-agent/open-multi-agent) · [官网](https://open-multi-agent.com/go/repo) · 组织维护 · 中文 README
 
 **自托管 TypeScript 多智能体运行时：审批门禁与可审计运行记录**
 

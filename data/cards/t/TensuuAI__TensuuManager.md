@@ -1,6 +1,6 @@
 # TensuuAI/TensuuManager
 
-⭐ 5 · 推送 2026-12-06 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
+⭐ 6 · 推送 2026-12-06 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
 
 **自托管 QQ 群管理平台，规则治理+可选 AI 辅助**
 

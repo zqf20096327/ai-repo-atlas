@@ -1,6 +1,6 @@
 # Hainrixz/editor-pro-max
 
-⭐ 320 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
+⭐ 321 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
 
 **让 Claude Code 成为视频编辑器：自然语言生成 MP4**
 

@@ -1,6 +1,6 @@
 # Quasynvo/Quasnooze
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Quasynvo/Quasnooze) · [官网](https://quasynvo.github.io/Quasnooze/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Quasynvo/Quasnooze) · [官网](https://quasynvo.github.io/Quasnooze/) · 个人维护
 
 **本地优先的个人 AI 语音助手，多渠道接入**
 

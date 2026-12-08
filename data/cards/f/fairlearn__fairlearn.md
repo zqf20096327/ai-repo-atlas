@@ -1,6 +1,6 @@
 # fairlearn/fairlearn
 
-⭐ 2,314 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fairlearn/fairlearn) · [官网](https://fairlearn.org) · 组织维护
+⭐ 2,313 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fairlearn/fairlearn) · [官网](https://fairlearn.org) · 组织维护
 
 **评估并缓解机器学习模型公平性问题的 Python 库**
 

@@ -1,6 +1,6 @@
 # lihor-hub/news-dashboard
 
-⭐ 35 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lihor-hub/news-dashboard) · [官网](https://docs.lihor.ro/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lihor-hub/news-dashboard) · [官网](https://docs.lihor.ro/) · 个人维护
 
 **给开发者的自托管技术新闻收件箱，带 AI 摘要与问答回顾**
 

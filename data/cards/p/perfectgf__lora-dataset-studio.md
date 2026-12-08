@@ -1,6 +1,6 @@
 # perfectgf/lora-dataset-studio
 
-⭐ 418 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 组织维护
+⭐ 423 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 组织维护
 
 **本地浏览器端图像/视频工作室：做数据集并训练 LoRA**
 

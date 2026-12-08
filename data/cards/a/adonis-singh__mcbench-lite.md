@@ -1,6 +1,6 @@
 # adonis-singh/mcbench-lite
 
-⭐ 3 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/adonis-singh/mcbench-lite) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/adonis-singh/mcbench-lite) · 个人维护
 
 **让 AI 模型以 Agent 方式在 Minecraft 世界中搭建并横向对比的本地应用**
 

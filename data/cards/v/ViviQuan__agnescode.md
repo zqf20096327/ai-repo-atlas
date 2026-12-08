@@ -1,6 +1,6 @@
 # ViviQuan/agnescode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ViviQuan/agnescode) · [官网](https://github.com/ViviQuan/agnescode) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ViviQuan/agnescode) · [官网](https://github.com/ViviQuan/agnescode) · 个人维护 · 中文 README
 
 **内置免费 Agnes AI 的终端 AI 编程 Agent**
 

@@ -1,6 +1,6 @@
 # soohyunme/oci-service-starter
 
-⭐ 11 · HCL · MIT · 推送 2026-11-27 · [GitHub](https://github.com/soohyunme/oci-service-starter) · 个人维护
+⭐ 12 · HCL · MIT · 推送 2026-11-27 · [GitHub](https://github.com/soohyunme/oci-service-starter) · 个人维护
 
 **帮个人开发者/小团队在 OCI 上由 AI 代理引导部署容器化 Web 服务的 Terraform 起始模板**
 

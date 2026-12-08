@@ -1,6 +1,6 @@
 # xemantic/xemantic-ai-tool-schema
 
-⭐ 52 · Kotlin · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/xemantic/xemantic-ai-tool-schema) · 组织维护
+⭐ 53 · Kotlin · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/xemantic/xemantic-ai-tool-schema) · 组织维护
 
 **Kotlin 多平台库：为 @Serializable 类生成 LLM 工具调用 JSON Schema**
 

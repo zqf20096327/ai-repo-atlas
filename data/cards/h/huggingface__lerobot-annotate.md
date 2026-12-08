@@ -1,6 +1,6 @@
 # huggingface/lerobot-annotate
 
-⭐ 46 · Python · 推送 2026-01-29 · [GitHub](https://github.com/huggingface/lerobot-annotate) · 组织维护
+⭐ 45 · Python · 推送 2026-01-29 · [GitHub](https://github.com/huggingface/lerobot-annotate) · 组织维护
 
 **为 LeRobot 数据集添加子任务与对话标注的 Web 界面**
 

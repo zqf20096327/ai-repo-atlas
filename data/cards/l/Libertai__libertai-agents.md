@@ -1,6 +1,6 @@
 # Libertai/libertai-agents
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Libertai/libertai-agents) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Libertai/libertai-agents) · 组织维护
 
 **在 Aleph Cloud 上构建自治 AI Agent 的插件与工具集**
 

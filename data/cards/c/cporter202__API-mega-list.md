@@ -1,6 +1,6 @@
 # cporter202/API-mega-list
 
-⭐ 8,501 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/cporter202/API-mega-list) · 个人维护
+⭐ 8,506 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/cporter202/API-mega-list) · 个人维护
 
 **收录 11,860 个 API 的分类目录清单，供开发者检索取用**
 

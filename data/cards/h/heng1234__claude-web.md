@@ -1,6 +1,6 @@
 # heng1234/claude-web
 
-⭐ 97 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
+⭐ 96 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
 
 **为 Claude Code CLI 提供本地 Web 可视化界面的工作台**
 

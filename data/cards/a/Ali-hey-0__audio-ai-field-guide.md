@@ -1,6 +1,6 @@
 # Ali-hey-0/audio-ai-field-guide
 
-⭐ 146 · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Ali-hey-0/audio-ai-field-guide) · [官网](https://huggingface.co/learn/audio-course) · 个人维护
+⭐ 147 · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Ali-hey-0/audio-ai-field-guide) · [官网](https://huggingface.co/learn/audio-course) · 个人维护
 
 **音频 AI 心智模型参考指南：从波形到语音系统全流程**
 

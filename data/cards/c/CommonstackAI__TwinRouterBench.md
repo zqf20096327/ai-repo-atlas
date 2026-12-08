@@ -1,6 +1,6 @@
 # CommonstackAI/TwinRouterBench
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/CommonstackAI/TwinRouterBench) · [官网](https://commonstackai.github.io/TwinRouterBench/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/CommonstackAI/TwinRouterBench) · [官网](https://commonstackai.github.io/TwinRouterBench/) · 组织维护
 
 **LLM 逐步路由评测基准：为 agent 每步调用选出足够的最便宜模型**
 

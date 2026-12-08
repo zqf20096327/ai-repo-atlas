@@ -1,6 +1,6 @@
 # jgravelle/jdocmunch-mcp
 
-⭐ 209 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/jgravelle/jdocmunch-mcp) · [官网](https://j.gravelle.us/jDocMunch) · 个人维护
+⭐ 209 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/jgravelle/jdocmunch-mcp) · [官网](https://j.gravelle.us/jDocMunch) · 个人维护
 
 **面向编程 Agent 的 MCP 文档检索服务：按节取文档而非整文件**
 

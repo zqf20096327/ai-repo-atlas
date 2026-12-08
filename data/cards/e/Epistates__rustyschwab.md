@@ -1,6 +1,6 @@
 # Epistates/rustyschwab
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Epistates/rustyschwab) · [官网](https://docs.rs/rustyschwab) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Epistates/rustyschwab) · [官网](https://docs.rs/rustyschwab) · 个人维护
 
 **面向自动化策略与 LLM agent 的非官方嘉信理财交易 SDK 与 MCP server**
 

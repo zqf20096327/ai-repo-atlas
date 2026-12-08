@@ -1,6 +1,6 @@
 # Android-PowerUser/ScreenOperator
 
-⭐ 16 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
+⭐ 16 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
 
 **Android 应用：用视觉 LLM 的指令操作手机屏幕**
 

@@ -1,6 +1,6 @@
 # context-dot-dev/context-dev-cli
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
 
 **为开发者提供终端内网页抓取/搜索并输出 LLM 就绪数据的 CLI**
 

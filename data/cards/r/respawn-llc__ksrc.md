@@ -1,6 +1,6 @@
 # respawn-llc/ksrc
 
-⭐ 96 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/respawn-llc/ksrc) · 组织维护
+⭐ 97 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/respawn-llc/ksrc) · 组织维护
 
 **让 AI agent 用两条命令检索读取 Gradle 第三方依赖源码的 CLI 工具**
 

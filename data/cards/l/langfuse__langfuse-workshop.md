@@ -1,6 +1,6 @@
 # langfuse/langfuse-workshop
 
-⭐ 66 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langfuse/langfuse-workshop) · [官网](https://langfuse.com/workshop) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langfuse/langfuse-workshop) · [官网](https://langfuse.com/workshop) · 组织维护
 
 **面向开发者的 Langfuse 端到端 AI 工程实战教程**
 

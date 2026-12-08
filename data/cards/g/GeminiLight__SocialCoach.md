@@ -1,6 +1,6 @@
 # GeminiLight/SocialCoach
 
-⭐ 521 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/GeminiLight/SocialCoach) · [官网](https://tianfu.wang/SocialCoach/) · 组织维护 · 中文 README
+⭐ 523 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/GeminiLight/SocialCoach) · [官网](https://tianfu.wang/SocialCoach/) · 组织维护 · 中文 README
 
 **面向个人用户的 AI 情商教练应用：情境对练与原话复盘**
 

@@ -1,6 +1,6 @@
 # edvardgrishin27/nativeprompt
 
-⭐ 130 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/edvardgrishin27/nativeprompt) · [官网](https://pypi.org/project/nativeprompt/) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/edvardgrishin27/nativeprompt) · [官网](https://pypi.org/project/nativeprompt/) · 个人维护
 
 **按目标模型官方规则离线检查提示词的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # xuiltul/animaworks
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xuiltul/animaworks) · 组织维护 · 中文 README
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xuiltul/animaworks) · 组织维护 · 中文 README
 
 **让 AI agent 组成 24/7 自主协作组织的框架**
 

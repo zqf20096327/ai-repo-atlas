@@ -1,6 +1,6 @@
 # linbei0/EcomGen
 
-⭐ 272 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/linbei0/EcomGen) · 个人维护 · 中文 README
+⭐ 273 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/linbei0/EcomGen) · 个人维护 · 中文 README
 
 **面向个人卖家的本地优先电商 AI 套图生成工作台**
 

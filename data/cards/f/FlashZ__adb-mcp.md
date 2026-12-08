@@ -1,6 +1,6 @@
 # FlashZ/adb-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/FlashZ/adb-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/FlashZ/adb-mcp) · 个人维护
 
 **让 AI agent 通过 MCP 工具控制 Android 设备的 adb 封装服务器**
 

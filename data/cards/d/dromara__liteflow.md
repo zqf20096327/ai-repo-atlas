@@ -1,6 +1,6 @@
 # dromara/liteflow
 
-⭐ 3,919 · Java · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/dromara/liteflow) · 组织维护 · 中文 README
+⭐ 3,920 · Java · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/dromara/liteflow) · 组织维护 · 中文 README
 
 **面向 Java 开发者的组件编排规则引擎，可将 AI Agent 编排进业务规则**
 

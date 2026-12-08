@@ -1,6 +1,6 @@
 # RabbittuX/purrge
 
-⭐ 598 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/RabbittuX/purrge) · [官网](https://static.yellowrabbit.online/purrge/index.html) · 个人维护 · 中文 README
+⭐ 604 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/RabbittuX/purrge) · [官网](https://static.yellowrabbit.online/purrge/index.html) · 个人维护 · 中文 README
 
 **macOS/Windows 的 AI 磁盘清理工具：低空间提醒，AI 逐项评估后用户确认才清理**
 

@@ -1,6 +1,6 @@
 # TulipFarm/huntsman
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 个人维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 个人维护
 
 **自托管网页抓取服务：把任意页面转为干净 Markdown 供 LLM/agent 使用**
 

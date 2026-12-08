@@ -1,6 +1,6 @@
 # SrihariSr/Forge
 
-⭐ 24 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SrihariSr/Forge) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SrihariSr/Forge) · 个人维护
 
 **从零实现的 Python 可微机器学习框架，含生成 C 的深度学习编译器**
 

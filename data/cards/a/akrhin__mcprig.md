@@ -1,6 +1,6 @@
 # akrhin/mcprig
 
-⭐ 6 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/akrhin/mcprig) · [官网](https://akrhin.github.io/mcprig/) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/akrhin/mcprig) · [官网](https://akrhin.github.io/mcprig/) · 个人维护
 
 **自托管 MCP 网关：单 Go 二进制把多 MCP 服务器收敛为十个元工具**
 

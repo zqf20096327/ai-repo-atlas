@@ -1,6 +1,6 @@
 # liushengyu/memexos
 
-⭐ 17 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/liushengyu/memexos) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/liushengyu/memexos) · 个人维护 · 中文 README
 
 **为个人与 AI agent 构建可持续维护的个人知识库（记忆系统）**
 

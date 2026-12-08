@@ -1,6 +1,6 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 98 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护
+⭐ 107 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护
 
 **让 AI agent 替你操作 Android 手机的开源应用**
 

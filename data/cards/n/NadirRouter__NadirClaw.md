@@ -1,6 +1,6 @@
 # NadirRouter/NadirClaw
 
-⭐ 665 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
+⭐ 665 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
 
 **自托管 LLM 路由器：将简单提示路由到低价模型以降低 API 成本**
 

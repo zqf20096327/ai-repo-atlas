@@ -1,6 +1,6 @@
 # shen-shanshan/vllm-dev-skills
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
 
 **为 vLLM 开发者提供覆盖开发全生命周期的 Claude Code 技能集**
 

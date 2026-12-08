@@ -1,6 +1,6 @@
 # Armandpl/furuta
 
-⭐ 43 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Armandpl/furuta) · 组织维护
+⭐ 42 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Armandpl/furuta) · 组织维护
 
 **旋转倒立摆机器人的构建与强化学习训练项目**
 

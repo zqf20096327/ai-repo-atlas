@@ -1,6 +1,6 @@
 # AutoVerse-ai/Verse-library
 
-⭐ 40 · Jupyter Notebook · NCSA · 推送 2026-12-06 · [GitHub](https://github.com/AutoVerse-ai/Verse-library) · [官网](https://autoverse-ai.github.io/Verse-library/) · 组织维护
+⭐ 40 · Jupyter Notebook · NCSA · 推送 2026-12-07 · [GitHub](https://github.com/AutoVerse-ai/Verse-library) · [官网](https://autoverse-ai.github.io/Verse-library/) · 组织维护
 
 **科研用多智能体混合系统建模、仿真与可达集验证库**
 

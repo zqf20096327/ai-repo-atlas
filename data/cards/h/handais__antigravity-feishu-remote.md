@@ -1,6 +1,6 @@
 # handais/antigravity-feishu-remote
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/handais/antigravity-feishu-remote) · [官网](https://github.com/handais/antigravity-feishu-remote#readme) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/handais/antigravity-feishu-remote) · [官网](https://github.com/handais/antigravity-feishu-remote#readme) · 个人维护 · 中文 README
 
 **通过飞书 WebSocket 远程控制本机 Antigravity 的插件**
 

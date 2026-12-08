@@ -1,6 +1,6 @@
 # jmrenouard/MicroLLM
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jmrenouard/MicroLLM) · [官网](https://microllm.lightpath.fr) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jmrenouard/MicroLLM) · [官网](https://microllm.lightpath.fr) · 个人维护
 
 **为 AI Agent 提供本地 CPU 低延迟校准决策引擎**
 

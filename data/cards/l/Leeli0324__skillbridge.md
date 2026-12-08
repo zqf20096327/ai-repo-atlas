@@ -1,6 +1,6 @@
 # Leeli0324/skillbridge
 
-⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Leeli0324/skillbridge) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Leeli0324/skillbridge) · 个人维护
 
 **把一份 SKILL.md 编译到 45+ 个 AI 编码代理的技能分发 CLI**
 

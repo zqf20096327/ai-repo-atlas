@@ -1,6 +1,6 @@
 # cpeoples/ai-watermark-detector
 
-⭐ 12 · Rust · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cpeoples/ai-watermark-detector) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cpeoples/ai-watermark-detector) · 个人维护
 
 **检测文本水印与验证 C2PA 文件溯源的 Rust CLI 工具**
 

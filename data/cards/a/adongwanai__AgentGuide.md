@@ -1,6 +1,6 @@
 # adongwanai/AgentGuide
 
-⭐ 12,551 · MDX · CC-BY-4.0 · 推送 2026-11-27 · [GitHub](https://github.com/adongwanai/AgentGuide) · [官网](https://adongwanai.github.io/AgentGuide/) · 个人维护 · 中文 README
+⭐ 12,583 · MDX · CC-BY-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/adongwanai/AgentGuide) · [官网](https://adongwanai.github.io/AgentGuide/) · 个人维护 · 中文 README
 
 **面向算法/开发岗求职者的 AI Agent 学习指南与题库**
 

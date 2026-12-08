@@ -1,6 +1,6 @@
 # solvela-ai/solvela
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/solvela-ai/solvela) · [官网](https://solvela.ai) · 组织维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/solvela-ai/solvela) · [官网](https://solvela.ai) · 组织维护
 
 **面向 AI agent 的 Solana 链上 USDC 支付型 LLM API 网关**
 

@@ -1,6 +1,6 @@
 # Renset/macai
 
-⭐ 944 · Swift · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/Renset/macai) · [官网](https://macai.chat) · 个人维护
+⭐ 945 · Swift · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/Renset/macai) · [官网](https://macai.chat) · 个人维护
 
 **原生 macOS AI 聊天客户端：一个应用接入多家 AI 服务**
 

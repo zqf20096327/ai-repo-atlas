@@ -1,6 +1,6 @@
 # emiliioaguirre/youtube-live-tts
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/emiliioaguirre/youtube-live-tts) · 个人维护
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emiliioaguirre/youtube-live-tts) · 个人维护
 
 **把 YouTube 直播聊天实时朗读出来的 TTS 工具**
 

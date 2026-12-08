@@ -1,6 +1,6 @@
 # HimanshuMohanty-Git24/upasarathi
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HimanshuMohanty-Git24/upasarathi) · [官网](https://upasarathi.pages.dev) · 个人维护
+⭐ 119 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HimanshuMohanty-Git24/upasarathi) · [官网](https://upasarathi.pages.dev) · 个人维护
 
 **13 部奥义书知识图谱阅读站+检测 AI 迎合倾向的对齐评测工具**
 

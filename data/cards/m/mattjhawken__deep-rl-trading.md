@@ -1,6 +1,6 @@
 # mattjhawken/deep-rl-trading
 
-⭐ 14 · Python · 推送 2026-12-05 · [GitHub](https://github.com/mattjhawken/deep-rl-trading) · 个人维护
+⭐ 14 · Python · 推送 2026-12-07 · [GitHub](https://github.com/mattjhawken/deep-rl-trading) · 个人维护
 
 **基于 transformer 深度强化学习的股票交易 agent**
 

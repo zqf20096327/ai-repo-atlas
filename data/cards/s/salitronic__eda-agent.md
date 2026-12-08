@@ -1,6 +1,6 @@
 # salitronic/eda-agent
 
-⭐ 454 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
+⭐ 458 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
 
 **让 AI 驱动 Altium Designer 在线编辑设计的 MCP 服务器**
 

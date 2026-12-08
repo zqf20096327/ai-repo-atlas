@@ -1,6 +1,6 @@
 # nerasse/my-claw
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nerasse/my-claw) · [官网](https://nerasse.github.io/my-claw/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nerasse/my-claw) · [官网](https://nerasse.github.io/my-claw/) · 个人维护
 
 **自托管的单用户 AI agent 编排器，跑在自己的机器上**
 

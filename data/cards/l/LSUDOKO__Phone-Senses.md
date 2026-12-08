@@ -1,6 +1,6 @@
 # LSUDOKO/Phone-Senses
 
-⭐ 69 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护 · 中文 README
 
 **让 Hermes Agent/Claude 经 Termux:API 读取安卓手机的 32 个工具插件**
 

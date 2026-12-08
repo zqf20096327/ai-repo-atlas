@@ -1,6 +1,6 @@
 # BOTCAHX/RTXZY-MD
 
-⭐ 472 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BOTCAHX/RTXZY-MD) · [官网](https://api.botcahx.eu.org) · 组织维护
+⭐ 471 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BOTCAHX/RTXZY-MD) · [官网](https://api.botcahx.eu.org) · 组织维护
 
 **给 WhatsApp 用户的多设备机器人：自动收发消息与媒体处理**
 

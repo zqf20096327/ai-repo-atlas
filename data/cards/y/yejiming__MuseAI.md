@@ -1,6 +1,6 @@
 # yejiming/MuseAI
 
-⭐ 728 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/yejiming/MuseAI) · 个人维护 · 中文 README
+⭐ 726 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/yejiming/MuseAI) · 个人维护 · 中文 README
 
 **本地 AI 伴侣、文字冒险与穿书互动桌面应用**
 

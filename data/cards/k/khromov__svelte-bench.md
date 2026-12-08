@@ -1,6 +1,6 @@
 # khromov/svelte-bench
 
-⭐ 192 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
+⭐ 193 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
 
 **面向 Svelte 5 组件生成的 LLM 评测基准**
 

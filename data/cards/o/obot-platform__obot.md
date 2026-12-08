@@ -1,6 +1,6 @@
 # obot-platform/obot
 
-⭐ 1,254 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/obot-platform/obot) · [官网](https://obot.ai) · 组织维护
+⭐ 1,260 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/obot-platform/obot) · [官网](https://obot.ai) · 组织维护
 
 **面向组织的开源 AI 治理平台：管理 MCP 服务器、模型网关与审计**
 

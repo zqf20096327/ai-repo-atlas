@@ -1,6 +1,6 @@
 # jax-ml/bonsai
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/jax-ml/bonsai) · 组织维护
+⭐ 249 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/jax-ml/bonsai) · 组织维护
 
 **流行模型的极简 JAX 实现，降低 JAX 上手门槛**
 

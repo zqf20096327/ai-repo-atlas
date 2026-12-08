@@ -1,6 +1,6 @@
 # LikithMeruvu/AI-Clipping-Software
 
-⭐ 50 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/LikithMeruvu/AI-Clipping-Software) · [官网](https://dqzlwjzg.manus.space) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/LikithMeruvu/AI-Clipping-Software) · [官网](https://dqzlwjzg.manus.space) · 个人维护
 
 **把长视频自动切成带字幕竖屏短视频的剪辑工具**
 

@@ -1,6 +1,6 @@
 # growerp/growerp
 
-⭐ 116 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/growerp/growerp) · [官网](https://www.growerp.com) · 组织维护
+⭐ 117 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/growerp/growerp) · [官网](https://www.growerp.com) · 组织维护
 
 **Flutter+Moqui 的模块化开源 ERP，含 AI 助手/Agent 治理**
 

@@ -1,6 +1,6 @@
 # 0xdeadf1sh/T1DMAI
 
-⭐ 89 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/0xdeadf1sh/T1DMAI) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/0xdeadf1sh/T1DMAI) · 个人维护
 
 **1 型糖尿病血糖预测模型库：自训模型与 30 余模型对比评测**
 

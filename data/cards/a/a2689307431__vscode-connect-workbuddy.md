@@ -1,6 +1,6 @@
 # a2689307431/vscode-connect-workbuddy
 
-⭐ 8 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/a2689307431/vscode-connect-workbuddy) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/a2689307431/vscode-connect-workbuddy) · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 模型接入 VS Code Copilot Chat 的扩展**
 

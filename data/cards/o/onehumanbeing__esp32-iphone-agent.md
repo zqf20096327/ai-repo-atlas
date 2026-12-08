@@ -1,10 +1,10 @@
 # onehumanbeing/esp32-iphone-agent
 
-⭐ 5,921 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
+⭐ 5,960 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32 板让 AI 模型操作真实 iPhone 的 agent**
+**用 $7 ESP32 板让 AI 模型操作真实 iPhone**
 
-由三部分组成：ESP32-S3 板作为「眼睛」（接收 iPhone AirPlay 屏幕镜像 H.264 流）与「手」（USB/蓝牙 HID 注入点击滑动），iOS App 作为闭环大脑运行 planner+actor 模型、指针校准与操作回放。无需 Mac、开发者账号或越狱，支持 iOS 16.4+ 与 Android 6.0+，模型可接入内置免费线路或任意 OpenAI 兼容视觉 API，另提供 esp32agent CLI/MCP 服务端供编码 agent 驱动真机。限制：镜像 480×1040/5fps，密码、Apple Pay 等界面不可见。
+通过 ESP32-S3 开发板实现 AI 对真实 iPhone 的操作：板子经 AirPlay 接收屏幕镜像（作为眼睛），经 USB/蓝牙 HID 注入点击与滑动（作为手），iPhone 上的配套 App 运行 planner/actor 模型闭环执行任务，无需 Mac、开发者账号或越狱。支持 iPhone 8 至最新机型（iOS 16.4+）及 Android 6.0+，内置免费模型线路或接入任意 OpenAI 兼容视觉端点；另提供 MCP server、CLI（npm 安装）供编码 agent 驱动手机，固件与 iOS App 可从源码构建。限制包括镜像 480×1040@5fps、密码/Apple Pay/DRM 画面不可见等。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ESP32-S3 板经 AirPlay 取屏、USB/蓝牙 HID 操控，替代 Mac+Xcode 方案
+- ESP32-S3 经 AirPlay 取屏 + USB/蓝牙 HID 模拟点击，替代 Mac+tether 方案
 - 任意 OpenAI 兼容视觉端点可用（vLLM/SGLang/llama.cpp/Ollama/云 API）
-- esp32agent CLI 与 MCP 服务端，可被 Claude Code/Cursor 等调用
-- 开源 Manina-4B 视觉定位模型与 Midscene E2E 测试适配器
+- 提供 MCP server 与 Manina CLI，供 Claude Code/Cursor 等 agent 驱动手机
+- 自研 Manina-4B-HD/Lite 开放权重模型，ScreenSpot-v2 mobile 96.81%
 
 ## 适用场景
 
-- 让 AI 在真机 iPhone 上代做应用内任务（如刷课、设置操作）
-- 为 iPhone 应用搭建自然语言端到端自动化测试
-- 在编码 agent 中通过 MCP 远程操控一部真机
+- 让 AI 自动完成 iPhone 上的应用操作任务
+- 通过 MCP 让本地编码 agent 控制真机做端到端测试
+- 无 Mac 环境下做 iOS 自动化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L16:  An AI agent that uses a real iPhone like a person.
-> L84: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + ac
-> L99: |**Vision model**|Built-in free line, Manina API, or any OpenAI-compatible vision endpoint.|
+> L17:  A $7 ESP32-S3 board is its eyes (AirPlay) and hands (USB or Bluetooth HID). No jailbreak, no computer, open source
+> L85: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + ac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6127dd8166e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c6044eb28e4c` · [字段定义](../../DATASET.md)*

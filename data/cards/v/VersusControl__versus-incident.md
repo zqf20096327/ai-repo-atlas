@@ -1,6 +1,6 @@
 # VersusControl/versus-incident
 
-⭐ 977 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VersusControl/versus-incident) · [官网](https://versusincident.com) · 组织维护
+⭐ 979 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VersusControl/versus-incident) · [官网](https://versusincident.com) · 组织维护
 
 **自托管 AI SRE 代理：自动检测事件并升级 on-call**
 

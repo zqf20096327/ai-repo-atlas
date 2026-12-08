@@ -1,6 +1,6 @@
 # windreamer/flash-attention3-wheels
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/windreamer/flash-attention3-wheels) · [官网](https://windreamer.github.io/flash-attention3-wheels/) · 个人维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/windreamer/flash-attention3-wheels) · [官网](https://windreamer.github.io/flash-attention3-wheels/) · 个人维护
 
 **Flash Attention 3 预编译 wheel 下载源，免去本地编译**
 

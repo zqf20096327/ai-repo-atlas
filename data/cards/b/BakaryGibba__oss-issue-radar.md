@@ -1,6 +1,6 @@
 # BakaryGibba/oss-issue-radar
 
-⭐ 3 · Python · 推送 2026-12-06 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
 
 **每 6 小时扫描开源研究项目并汇总未认领 issue 的 GitHub Action**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

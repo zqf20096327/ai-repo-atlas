@@ -1,6 +1,6 @@
 # opencoredev/sandbox-sdk
 
-⭐ 122 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
 
 **给 TypeScript 开发者的多后端沙箱统一 API**
 

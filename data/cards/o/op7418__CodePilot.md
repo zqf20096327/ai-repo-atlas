@@ -1,6 +1,6 @@
 # op7418/CodePilot
 
-⭐ 6,541 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/op7418/CodePilot) · [官网](https://www.codepilot.sh/) · 个人维护 · 中文 README
+⭐ 6,543 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/op7418/CodePilot) · [官网](https://www.codepilot.sh/) · 个人维护 · 中文 README
 
 **多模型 AI Agent 桌面客户端：接入多家服务商并支持手机远程控制**
 

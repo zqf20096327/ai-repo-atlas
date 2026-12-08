@@ -1,6 +1,6 @@
 # ratschlab/DeepSpotM
 
-⭐ 68 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/DeepSpotM) · [官网](https://doi.org/10.64898/2026.06.19.26356060 ) · 组织维护
+⭐ 68 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ratschlab/DeepSpotM) · [官网](https://doi.org/10.64898/2026.06.19.26356060 ) · 组织维护
 
 **从病理图像预测全转录组空间基因表达的科研模型**
 

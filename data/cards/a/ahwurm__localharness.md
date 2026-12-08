@@ -1,6 +1,6 @@
 # ahwurm/localharness
 
-⭐ 83 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
 **面向本地 LLM 的开源 agent harness：YAML 定义 agent+工具+权限门**
 

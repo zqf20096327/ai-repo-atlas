@@ -1,6 +1,6 @@
 # DemoMacro/office-open
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DemoMacro/office-open) · [官网](https://www.office-open.com/) · 组织维护 · 中文 README
+⭐ 44 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DemoMacro/office-open) · [官网](https://www.office-open.com/) · 组织维护 · 中文 README
 
 **面向 AI agent 与代码调用的 Office 文档生成/解析/修补库**
 

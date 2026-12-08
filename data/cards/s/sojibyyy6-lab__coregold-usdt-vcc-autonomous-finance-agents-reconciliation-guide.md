@@ -1,6 +1,6 @@
 # sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide
 
-⭐ 52 · 推送 2026-11-30 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 63 · 推送 2026-11-30 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向财务操作者：用 USDT 充值与虚拟卡整理报销结构的操作指南**
 

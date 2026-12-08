@@ -1,6 +1,6 @@
 # fangyuan-3149/book-learning-tutor
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/fangyuan-3149/book-learning-tutor) · [官网](https://github.com/fangyuan-3149/book-learning-tutor) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/fangyuan-3149/book-learning-tutor) · [官网](https://github.com/fangyuan-3149/book-learning-tutor) · 个人维护 · 中文 README
 
 **把本地电子书课程化并由 AI 逐课教学的 Agent 技能**
 

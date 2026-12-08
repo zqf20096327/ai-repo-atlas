@@ -1,6 +1,6 @@
 # pelmesh619/itmo_conspects
 
-⭐ 219 · Markdown · Unlicense · 推送 2026-12-04 · [GitHub](https://github.com/pelmesh619/itmo_conspects) · [官网](https://pelmesh619.github.io/itmo_conspects/) · 个人维护
+⭐ 219 · Markdown · Unlicense · 推送 2026-12-07 · [GitHub](https://github.com/pelmesh619/itmo_conspects) · [官网](https://pelmesh619.github.io/itmo_conspects/) · 个人维护
 
 **ITMO 大学软件工程学生的多科目课程笔记合集**
 

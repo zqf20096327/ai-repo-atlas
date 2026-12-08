@@ -1,6 +1,6 @@
 # microsoft/sre-agent
 
-⭐ 196 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/sre-agent) · 组织维护
+⭐ 197 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/sre-agent) · 组织维护
 
 **Azure SRE Agent 的官方资源中心：事件诊断运维助手**
 

@@ -1,6 +1,6 @@
 # Mooshieblob1/MooshieUI
 
-⭐ 237 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Mooshieblob1/MooshieUI) · [官网](https://mooshieui.com) · 个人维护
+⭐ 238 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Mooshieblob1/MooshieUI) · [官网](https://mooshieui.com) · 个人维护
 
 **面向 ComfyUI 新手的多模态生成前端界面**
 

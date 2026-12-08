@@ -1,6 +1,6 @@
 # jaisurya-dev-art/rigby2d
 
-⭐ 471 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jaisurya-dev-art/rigby2d) · [官网](https://rigby2d.com) · 个人维护
+⭐ 483 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jaisurya-dev-art/rigby2d) · [官网](https://rigby2d.com) · 个人维护
 
 **游戏与影视工作者的开源 2D 骨骼动画编辑器**
 

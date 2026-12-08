@@ -1,6 +1,6 @@
 # aliasfoxkde/FireCraft
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
 
 **开源 Rust 图形编辑器：复刻 Fireworks 矢量+位图工作流**
 

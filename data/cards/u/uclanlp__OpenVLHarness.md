@@ -1,6 +1,6 @@
 # uclanlp/OpenVLHarness
 
-⭐ 745 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/uclanlp/OpenVLHarness) · [官网](https://openvlharness.github.io/) · 组织维护
+⭐ 745 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/uclanlp/OpenVLHarness) · [官网](https://openvlharness.github.io/) · 组织维护
 
 **给多模态大模型接视觉工具与记忆的 Agent 框架**
 

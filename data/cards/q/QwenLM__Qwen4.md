@@ -1,6 +1,6 @@
 # QwenLM/Qwen4
 
-⭐ 591 · 推送 2026-12-04 · [GitHub](https://github.com/QwenLM/Qwen4) · [官网](https://qwen.ai) · 组织维护 · 中文 README
+⭐ 624 · 推送 2026-12-04 · [GitHub](https://github.com/QwenLM/Qwen4) · [官网](https://qwen.ai) · 组织维护 · 中文 README
 
 **阿里通义团队 Qwen4 开源基座模型权重仓库**
 

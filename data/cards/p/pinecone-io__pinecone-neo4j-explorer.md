@@ -1,6 +1,6 @@
 # pinecone-io/pinecone-neo4j-explorer
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/pinecone-io/pinecone-neo4j-explorer) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pinecone-io/pinecone-neo4j-explorer) · 组织维护
 
 **Pinecone+Neo4j 集成示例：分析探索最高法院案例**
 

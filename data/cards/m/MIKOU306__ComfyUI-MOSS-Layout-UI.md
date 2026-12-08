@@ -1,6 +1,6 @@
 # MIKOU306/ComfyUI-MOSS-Layout-UI
 
-⭐ 23 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/MIKOU306/ComfyUI-MOSS-Layout-UI) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MIKOU306/ComfyUI-MOSS-Layout-UI) · 个人维护 · 中文 README
 
 **ComfyUI 排版插件：画布拖框生成 MOSS-Image 布局提示词 JSON**
 

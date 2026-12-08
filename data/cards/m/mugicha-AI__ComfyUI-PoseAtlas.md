@@ -1,6 +1,6 @@
 # mugicha-AI/ComfyUI-PoseAtlas
 
-⭐ 141 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/mugicha-AI/ComfyUI-PoseAtlas) · 个人维护 · 中文 README
+⭐ 146 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/mugicha-AI/ComfyUI-PoseAtlas) · 个人维护 · 中文 README
 
 **把 PoseAtlas 参考图集做成 ComfyUI 图库节点**
 

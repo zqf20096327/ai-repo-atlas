@@ -1,6 +1,6 @@
 # vllm-project/vllm-gaudi
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
 
 **为 vLLM 接入 Intel Gaudi 加速器的硬件插件**
 

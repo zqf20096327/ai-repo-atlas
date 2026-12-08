@@ -1,6 +1,6 @@
 # dogbro2/durable-pi
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dogbro2/durable-pi) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dogbro2/durable-pi) · 个人维护 · 中文 README
 
 **自架多用户 AI 工作台：持久 agent + 知识库 + 可分享文件**
 

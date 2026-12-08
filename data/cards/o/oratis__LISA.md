@@ -1,6 +1,6 @@
 # oratis/LISA
 
-⭐ 244 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
+⭐ 244 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
 
 **开源个人 AI 助手：规划、写作与个人知识管理**
 

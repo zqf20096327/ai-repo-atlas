@@ -1,6 +1,6 @@
 # Ganesh-403/semantic-plagiarism-detector
 
-⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ganesh-403/semantic-plagiarism-detector) · [官网](https://semantic-plagiarism-detector.streamlit.app/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ganesh-403/semantic-plagiarism-detector) · [官网](https://semantic-plagiarism-detector.streamlit.app/) · 个人维护
 
 **面向教师作业审查的语义查重系统：识别改写式抄袭**
 

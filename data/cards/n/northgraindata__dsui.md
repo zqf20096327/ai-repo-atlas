@@ -1,6 +1,6 @@
 # northgraindata/dsui
 
-⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
+⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
 
 **自托管的数据栈统一控制平面，内置跨服务 AI 助手**
 

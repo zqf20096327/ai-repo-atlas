@@ -1,10 +1,10 @@
 # av/harbor
 
-⭐ 3,293 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
+⭐ 3,296 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
 
-**一条命令拉起本地 LLM 全栈的 CLI 与配套应用**
+**一条命令拉起完整本地 LLM 服务栈的 CLI 与配套应用**
 
-Harbor 提供 CLI 与配套桌面应用，通过 `harbor up` 以 Docker Compose 编排启动本地 LLM 栈：推理后端（Ollama、llama.cpp、vLLM 等）、前端（Open WebUI 等）及搜索、语音、图像生成等配套服务，并自动完成跨服务接线。另含 MCP 管理、配置 profile、命令历史、隧道暴露与 eject 导出 docker-compose 功能。作者定位为本地开发环境的助手工具，非部署方案；服务运行依赖 Docker。
+Harbor 提供 CLI 和桌面配套应用，通过 `harbor up` 一条命令用 Docker Compose 编排本地 LLM 服务栈：推理后端（Ollama、llama.cpp、vLLM 等）、前端 UI（Open WebUI 等）及辅助服务（SearXNG 搜索、Speaches 语音、ComfyUI 图像生成）预接线互联。支持 `harbor launch` 将本地 OpenAI 兼容后端接入宿主机编码工具，Boost 模块串联代理化工作流，`harbor eject` 可导出独立 docker-compose 文件。定位为本地开发环境助手而非部署方案。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Harbor 提供 CLI 与配套桌面应用，通过 `harbor up` 以 Docker Compose 
 
 ## 能力要点
 
-- 单命令启动预连线的本地 LLM 栈（harbor up ollama/searxng 等）
-- 支持多种推理引擎与 macOS Metal / Linux GPU 宿主推理（dmr/mlx/omlx）
-- harbor launch 将 OpenAI 兼容后端接入 claude/codex/copilot 等 12 种编码 CLI
-- eject 可将当前配置导出为独立 docker-compose 文件
+- 一条 `harbor up` 命令编排 Docker Compose 并完成跨服务连接配置
+- 汇集数百个服务：后端、UI、搜索、语音、图像生成、RAG、MCP 管理、工作流
+- `harbor launch` 将宿主机编码工具接入 Harbor OpenAI 兼容后端
+- `harbor eject` 导出独立 docker-compose 文件
 
 ## 适用场景
 
-- 快速在本地搭建带 Web UI 的 LLM 试验环境
-- 让本地编码 Agent CLI 使用自托管后端模型
-- 一键启动带联网搜索 RAG、语音对话或图像生成的聊天栈
+- 在本地一键拉起 Open WebUI 加推理后端的完整环境
+- 给编码 CLI 指定本地后端模型而不用手改各家配置
+- 探索和组合搜索、语音、图像生成等本地 AI 服务
+- 配置试验后导出为独立 Docker Compose 自行维护
 
 ## 场景标签
 
-`图像生成` `RAG` `推理引擎` · 领域:内容生成
+ · 领域:LLM 基础设施/本地部署编排
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `ae2e2b9b049f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `693e36b5b46b` · [字段定义](../../DATASET.md)*

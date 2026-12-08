@@ -1,6 +1,6 @@
 # sparkle-reasoning/sparkle
 
-⭐ 17 · Python · MIT · 推送 2025-12-12 · [GitHub](https://github.com/sparkle-reasoning/sparkle) · [官网](https://arxiv.org/abs/2506.04723) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **剖析 RL 下 LLM 数学推理的评估框架与课程式训练方法**
 
@@ -11,7 +11,7 @@ NeurIPS'25 论文配套代码库：提供沿计划执行、知识利用、子问
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

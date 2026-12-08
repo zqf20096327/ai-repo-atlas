@@ -1,6 +1,6 @@
 # sleepy-zone/ai-ref-library-cn
 
-⭐ 818 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/sleepy-zone/ai-ref-library-cn) · [官网](https://sleepyzone.online/ai-ref-library-cn/) · 个人维护 · 中文 README
+⭐ 820 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/sleepy-zone/ai-ref-library-cn) · [官网](https://sleepyzone.online/ai-ref-library-cn/) · 个人维护 · 中文 README
 
 **AI 作图参考素材的中文检索站：脸/姿势/服装三库**
 

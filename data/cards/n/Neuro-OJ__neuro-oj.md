@@ -1,6 +1,6 @@
 # Neuro-OJ/neuro-oj
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Neuro-OJ/neuro-oj) · [官网](https://neuro-oj.icu) · 组织维护 · 中文 README
+⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Neuro-OJ/neuro-oj) · [官网](https://neuro-oj.icu) · 组织维护 · 中文 README
 
 **面向 AI 认证与竞赛的开源在线评测平台（类 OJ）**
 

@@ -1,6 +1,6 @@
 # silvexe/RepertIA
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/silvexe/RepertIA) · [官网](https://github.com/silvexe/RepertIA/releases/latest) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/silvexe/RepertIA) · [官网](https://t.me/RepertIA) · 个人维护
 
 **取证分析工具：磁盘镜像/手机提取/无人机日志，AI 助手可选**
 

@@ -1,6 +1,6 @@
 # lumia431/photon_infer
 
-⭐ 121 · C++ · MIT · 推送 2026-01-02 · [GitHub](https://github.com/lumia431/photon_infer) · 个人维护
+⭐ 119 · C++ · MIT · 推送 2026-01-02 · [GitHub](https://github.com/lumia431/photon_infer) · 个人维护
 
 **C++20 实现的高性能 LLM 推理引擎，支持 vLLM 式连续批处理**
 

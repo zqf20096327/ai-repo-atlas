@@ -1,6 +1,6 @@
 # weauratech/pi-memctx
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/weauratech/pi-memctx) · [官网](https://weauratech.github.io/pi-memctx) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/weauratech/pi-memctx) · [官网](https://weauratech.github.io/pi-memctx) · 组织维护
 
 **给 Pi 编程代理的本地 Markdown 记忆层扩展**
 

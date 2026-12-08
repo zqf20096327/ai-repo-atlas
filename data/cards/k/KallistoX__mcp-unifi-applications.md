@@ -1,6 +1,6 @@
 # KallistoX/mcp-unifi-applications
 
-⭐ 42 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
 
 **供 AI agent 查询 UniFi 官方 API 文档的 MCP server**
 

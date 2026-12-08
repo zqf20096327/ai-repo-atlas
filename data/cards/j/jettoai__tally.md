@@ -1,6 +1,6 @@
 # jettoai/tally
 
-⭐ 10 · Swift · MIT · 推送 2026-11-16 · [GitHub](https://github.com/jettoai/tally) · [官网](https://github.com/jettoai/tally/releases/latest/download/Tally.dmg) · 组织维护
+⭐ 10 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jettoai/tally) · [官网](https://github.com/jettoai/tally/releases/latest/download/Tally.dmg) · 组织维护
 
 **macOS 菜单栏应用：并排显示多个 Claude/Codex 账号用量额度**
 

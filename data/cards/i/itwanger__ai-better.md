@@ -1,6 +1,6 @@
 # itwanger/ai-better
 
-⭐ 29 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/itwanger/ai-better) · [官网](https://javabetter.cn/ai/video/) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/itwanger/ai-better) · [官网](https://javabetter.cn/ai/video/) · 个人维护 · 中文 README
 
 **面向求职者的 AI Agent 面试题库：369 题图文+视频讲解**
 

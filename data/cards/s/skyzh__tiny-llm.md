@@ -1,6 +1,6 @@
 # skyzh/tiny-llm
 
-⭐ 5,838 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/skyzh/tiny-llm) · [官网](https://tiny-llm.dev) · 个人维护
+⭐ 5,841 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/skyzh/tiny-llm) · [官网](https://tiny-llm.dev) · 个人维护
 
 **面向系统工程师在 Apple Silicon 上手写 LLM 推理系统的课程**
 

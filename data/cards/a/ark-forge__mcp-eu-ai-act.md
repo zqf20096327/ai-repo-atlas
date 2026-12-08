@@ -1,6 +1,6 @@
 # ark-forge/mcp-eu-ai-act
 
-⭐ 12 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ark-forge/mcp-eu-ai-act) · [官网](https://arkforge.fr/mcp-eu-ai-act.html) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ark-forge/mcp-eu-ai-act) · [官网](https://arkforge.fr/mcp-eu-ai-act.html) · 组织维护
 
 **扫描代码库中 AI 框架使用并检测 EU AI Act/GDPR 合规的 CLI 与 MCP 服务器**
 

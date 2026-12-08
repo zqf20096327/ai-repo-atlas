@@ -1,6 +1,6 @@
 # tsaipifong/whirl-llm
 
-⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tsaipifong/whirl-llm) · 个人维护 · 中文 README
+⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tsaipifong/whirl-llm) · 个人维护 · 中文 README
 
 **面向 AMD RDNA GPU 的 Windows 原生 LLM 推理引擎**
 

@@ -1,6 +1,6 @@
 # SciML/ComponentArrays.jl
 
-⭐ 378 · Julia · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
+⭐ 378 · Julia · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
 
 **给 Julia 用户的嵌套命名分量数组库，用于模型组合与求解器**
 

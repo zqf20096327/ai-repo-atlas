@@ -1,6 +1,6 @@
 # AUB-HTP/AUB-HTP
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/AUB-HTP/AUB-HTP) · [官网](https://aub-htp.github.io/AUB-HTP/) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AUB-HTP/AUB-HTP) · [官网](https://aub-htp.github.io/AUB-HTP/) · 组织维护
 
 **分析 Alpha 稳定（重尾）分布的 Python 工具包**
 

@@ -1,6 +1,6 @@
 # Ankit-ku-panda/Portable-USB-AI
 
-⭐ 15 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Ankit-ku-panda/Portable-USB-AI) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Ankit-ku-panda/Portable-USB-AI) · 个人维护
 
 **U 盘便携离线聊天助手：llama.cpp+GGUF 免安装本地对话**
 

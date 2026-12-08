@@ -1,6 +1,6 @@
 # brucechou1983/chainlit_langgraph
 
-⭐ 97 · Python · MIT · 推送 2025-12-19 · [GitHub](https://github.com/brucechou1983/chainlit_langgraph) · 个人维护
+⭐ 98 · Python · MIT · 推送 2025-12-19 · [GitHub](https://github.com/brucechou1983/chainlit_langgraph) · 个人维护
 
 **Chainlit+LangGraph 集成模板：快速搭建多模型对话 AI 应用**
 

@@ -1,6 +1,6 @@
 # GentlemanHu/Tabby-MCP
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护
+⭐ 81 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护
 
 **给 Tabby 终端装 MCP 服务器：让 AI 助手安全操控终端与文件**
 

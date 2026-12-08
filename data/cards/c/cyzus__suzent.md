@@ -1,6 +1,6 @@
 # cyzus/suzent
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cyzus/suzent) · [官网](https://suzent.com/) · 个人维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/cyzus/suzent) · [官网](https://suzent.com/) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent：记忆、权限与运行时归用户所有**
 

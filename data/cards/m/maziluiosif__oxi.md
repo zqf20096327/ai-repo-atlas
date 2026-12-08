@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 37 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **多编码代理统一桌面客户端：一个会话中切换 Claude Code、Codex 等代理**
 

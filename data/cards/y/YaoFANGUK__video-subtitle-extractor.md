@@ -1,6 +1,6 @@
 # YaoFANGUK/video-subtitle-extractor
 
-⭐ 9,785 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/YaoFANGUK/video-subtitle-extractor) · 个人维护 · 中文 README
+⭐ 9,791 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/YaoFANGUK/video-subtitle-extractor) · 个人维护 · 中文 README
 
 **从视频硬字幕本地 OCR 提取并生成 srt 字幕文件的 GUI 工具**
 

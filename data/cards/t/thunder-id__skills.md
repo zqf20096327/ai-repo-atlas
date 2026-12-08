@@ -1,6 +1,6 @@
 # thunder-id/skills
 
-⭐ 35 · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/thunder-id/skills) · 组织维护
+⭐ 35 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/thunder-id/skills) · 组织维护
 
 **ThunderID 的 agent 技能与插件集，帮助开发者接入身份服务**
 

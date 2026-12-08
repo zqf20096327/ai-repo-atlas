@@ -1,6 +1,6 @@
 # ELO-Digital-Office/ix-api-ai
 
-⭐ 5 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ELO-Digital-Office/ix-api-ai) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ELO-Digital-Office/ix-api-ai) · 组织维护
 
 **面向 AI 编码代理的 ELO Indexserver REST API 文档与示例集**
 

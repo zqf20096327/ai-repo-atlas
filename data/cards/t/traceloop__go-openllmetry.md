@@ -1,6 +1,6 @@
 # traceloop/go-openllmetry
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-01-17 · [GitHub](https://github.com/traceloop/go-openllmetry) · [官网](https://www.traceloop.com/openllmetry) · 组织维护
+⭐ 48 · Go · Apache-2.0 · 推送 2026-01-17 · [GitHub](https://github.com/traceloop/go-openllmetry) · [官网](https://www.traceloop.com/openllmetry) · 组织维护
 
 **面向 Go 的 LLM 应用可观测性 SDK，基于 OpenTelemetry**
 

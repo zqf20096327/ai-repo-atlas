@@ -1,10 +1,10 @@
 # vava-nessa/free-coding-models
 
-⭐ 2,972 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护
+⭐ 2,976 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护 · 中文 README
 
-**帮开发者实时测速并挑选免费编码 LLM 的 CLI 工具**
+**面向开发者：实时测速 188 个免费编码模型并一键写入编码工具**
 
-终端工具（含 Web Dashboard 与本地路由守护进程），对 22 个提供商的 222 个免费编码模型并行 ping，展示实时延迟与 0-100 稳定性评分（综合 p95 延迟、抖动、尖峰率与在线率），并基于 SWE-bench Verified 划分档位。选定后直接把模型写入 OpenCode、Goose、Crush、Aider 等编码工具的配置并启动。Node.js 18+ 通过 npm 安装，无需本地编译；支持自定义 OpenAI 兼容端点，界面提供英文与简体中文。
+一个 Node.js CLI 工具（含 TUI、Web Dashboard、本地路由守护进程三种形态），对来自 21 个 provider 的 188 个免费/免费额度编码模型并行 ping，计算结合 p95 延迟、抖动、尖峰率与在线率的 Stability Score（0-100），并基于 SWE-bench Verified 给出 tier 分级。选定模型后直接写入目标编码工具（OpenCode、Goose、Aider、Cline 等 20+ 种）的配置并启动。支持自定义 OpenAI 兼容端点（Ollama、LM Studio、vLLM），Smart Router 提供自动故障转移的本地 OpenAI 兼容端点。需各 provider 的免费 API key；健康探测会消耗 provider 配额。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 并行 ping 222 个模型，输出实时延迟与稳定性评分
-- 选中模型后一键写入编码工具配置并启动
-- 本地 OpenAI 兼容 Smart Model Router，含熔断与自动故障转移
-- 支持添加 Ollama/LM Studio/vLLM 等自定义 OpenAI 兼容端点
+- 对 21 provider / 188 模型并行延迟探测与 Stability Score 评分
+- 一键将所选模型写入 20+ 种编码工具配置并启动
+- 本地 OpenAI 兼容 Smart Router，带熔断与自动故障转移
+- 支持 customProviders 添加任意 OpenAI 兼容端点（Ollama/LM Studio/vLLM）
 
 ## 适用场景
 
-- 想快速找到当前延迟最低的免费编码模型
-- 把免费模型一键接入 Aider、Cline、Goose 等编码工具
-- 通过本地路由端点获得模型故障自动切换
-- 把 Ollama 或 LM Studio 本地服务纳入统一测速与路由
+- 实时找出当前延迟最低/最稳定的免费编码模型
+- 无需付费即可为本地编码 Agent 配置可用模型
+- 通过本地路由端点实现多模型自动切换兜底
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6:  Live latency, stability and verdicts for 222 models from 22 providers, then install the one you pick straight into 
-> L28: `free-coding-models` (FCM) answers that by pinging every model in parallel, showing live latency, and computing a *
-> L30: Once you pick a model, FCM writes it directly into your coding tool's config and opens the tool, so you go from *"w
+> L6:  Live latency, stability and verdicts for 188 models from 21 providers, then install the one you pick straight into 
+> L26: There is a large catalog of free and free-limited coding models (**21 providers / 188 live models**, generated from
+> L157: A local OpenAI-compatible daemon: point any coding tool at `http://localhost:19280/v1` with model `fcm` (key `fcm-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `16e037393a50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `48565813a608` · [字段定义](../../DATASET.md)*

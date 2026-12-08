@@ -1,6 +1,6 @@
 # openvetta/open-vetta
 
-⭐ 618 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openvetta/open-vetta) · [官网](https://www.openvetta.com) · 组织维护 · 中文 README
+⭐ 661 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openvetta/open-vetta) · [官网](https://www.openvetta.com) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作区：代码/文档/数据任务一站执行**
 

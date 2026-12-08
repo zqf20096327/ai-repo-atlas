@@ -1,6 +1,6 @@
 # geospaitial-lab/aviary
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/geospaitial-lab/aviary) · [官网](https://geospaitial-lab.github.io/aviary) · 组织维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/geospaitial-lab/aviary) · [官网](https://geospaitial-lab.github.io/aviary) · 组织维护
 
 **地理空间数据的 ML 推理模块化框架，少样板跑 AI 模型**
 

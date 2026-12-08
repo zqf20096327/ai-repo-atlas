@@ -1,6 +1,6 @@
 # hamc/blastproof
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hamc/blastproof) · [官网](https://www.npmjs.com/package/blastproof) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hamc/blastproof) · [官网](https://www.npmjs.com/package/blastproof) · 个人维护
 
 **面向 PR 的 AI 端到端测试代理：按 diff 影响选跑、补草稿并打分卡合并**
 

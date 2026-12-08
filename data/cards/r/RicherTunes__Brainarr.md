@@ -1,6 +1,6 @@
 # RicherTunes/Brainarr
 
-⭐ 45 · C# · MIT · 推送 2026-09-14 · [GitHub](https://github.com/RicherTunes/Brainarr) · 个人维护
+⭐ 46 · C# · MIT · 推送 2026-09-14 · [GitHub](https://github.com/RicherTunes/Brainarr) · 个人维护
 
 **Lidarr 的本地优先 AI 音乐推荐导入清单插件**
 

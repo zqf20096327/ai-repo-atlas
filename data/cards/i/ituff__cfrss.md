@@ -1,6 +1,6 @@
 # ituff/cfrss
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/ituff/cfrss) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/ituff/cfrss) · 个人维护 · 中文 README
 
 **部署在 Cloudflare 免费版的单用户自托管 RSS 阅读器**
 

@@ -1,6 +1,6 @@
 # open-spaced-repetition/fsrs-rs
 
-⭐ 474 · Rust · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
+⭐ 475 · Rust · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
 
 **间隔重复算法 FSRS 的 Rust 实现（优化器+调度器）**
 

@@ -1,6 +1,6 @@
 # TadMSTR/searxng-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/TadMSTR/searxng-mcp) · [官网](https://www.npmjs.com/package/@tadmstr/searxng-mcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TadMSTR/searxng-mcp) · [官网](https://www.npmjs.com/package/@tadmstr/searxng-mcp) · 个人维护
 
 **给 AI agent 提供隐私网页搜索的 MCP 服务器**
 

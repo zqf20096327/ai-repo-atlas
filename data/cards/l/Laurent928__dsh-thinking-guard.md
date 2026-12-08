@@ -1,6 +1,6 @@
 # Laurent928/dsh-thinking-guard
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Laurent928/dsh-thinking-guard) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Laurent928/dsh-thinking-guard) · 个人维护 · 中文 README
 
 **DSH 插件：检测并清理思考通道里的占位循环**
 

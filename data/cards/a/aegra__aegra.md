@@ -1,10 +1,10 @@
 # aegra/aegra
 
-⭐ 1,355 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
+⭐ 1,357 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
 
-**自托管 AI agent 后端，替代 LangSmith Deployments**
+**自托管 AI Agent 后端，替代 LangSmith Deployments**
 
-基于 FastAPI 与 PostgreSQL 的自托管 agent 后端服务，兼容 LangGraph SDK 与 Agent Protocol，现有 LangGraph 代码无需修改即可接入。提供 worker 架构（Redis 任务队列、多实例水平扩展）、定时任务、webhook、人机协作审批门、SSE 流式输出、PostgreSQL 检查点持久化、pgvector 语义存储与 OpenTelemetry 追踪。鉴权支持 JWT/OAuth/Firebase。安装方式为 aegra-cli、源码加 docker compose。
+基于 FastAPI 与 PostgreSQL 的自托管 Agent 部署后端，兼容 LangGraph SDK 与 Agent Protocol，无需修改现有 LangGraph 代码即可运行。提供 Redis 任务队列的 Worker 架构、定时任务、Webhook、SSE 流式输出、人机协作审批门、pgvector 语义存储与 OpenTelemetry 追踪扇出。支持 JWT/OAuth/Firebase 认证，提供 CLI 初始化项目，可经 Docker、PaaS 或 Kubernetes 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 兼容 LangGraph SDK 与 Agent Protocol v2 线程级 SSE 流式
-- Redis 任务队列 worker 架构，每实例 30 并发 run 与租约式崩溃恢复
-- 定时任务、webhook 回调与人机协作审批门
-- pgvector 语义存储与 OpenTelemetry 追踪分发
+- 使用相同 LangGraph SDK 与 API 的自托管部署后端
+- Redis 任务队列、租约式崩溃恢复与多实例水平扩展
+- 定时任务、Webhook、审批门与 SSE 流式重连
+- pgvector 语义存储与 OTLP 追踪扇出
 
 ## 适用场景
 
-- 在自己的服务器上部署 LangGraph agent，无需使用 LangSmith 云
-- 需要自定义 JWT/OAuth 鉴权与自有 Postgres 数据库的 agent 后端
-- 为 agent 运行添加定时触发与 webhook 通知
-- 将追踪数据分发到 Langfuse、Phoenix 等 OTLP 后端
+- 在自己的服务器上运行 LangGraph Agent 而不依赖托管云
+- 给 Agent 应用配置自定义 JWT/OAuth 认证
+- 为 Agent 运行设置定时触发与完成回调
+- 将追踪数据发送到 Langfuse、Phoenix 等 OTLP 后端
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L5:  Self-hosted LangSmith Deployments alternative. Your infrastructure, your rules.
 > L18: Aegra is a drop-in replacement for LangSmith Deployments. Use the same LangGraph SDK, same APIs, but run it on your
-> L79: - **Worker architecture** - Redis job queue with 30 concurrent runs per instance, lease-based crash recovery, and h
 > L84: - **Persistent state** - PostgreSQL checkpoints via LangGraph
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `5de731134157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `31714b65c448` · [字段定义](../../DATASET.md)*

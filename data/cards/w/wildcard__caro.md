@@ -1,6 +1,6 @@
 # wildcard/caro
 
-⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/wildcard/caro) · [官网](https://caro.sh/) · 组织维护
+⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/wildcard/caro) · [官网](https://caro.sh/) · 组织维护
 
 **把自然语言转成安全 POSIX 命令的本地 LLM CLI**
 

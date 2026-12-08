@@ -1,6 +1,6 @@
 # brycewang-stanford/AER-Skills
 
-⭐ 63 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/brycewang-stanford/AER-Skills) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brycewang-stanford/AER-Skills) · 个人维护 · 中文 README
 
 **面向经济学研究者的 AER 投稿全流程 agent skill 栈**
 

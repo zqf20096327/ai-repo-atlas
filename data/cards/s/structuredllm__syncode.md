@@ -1,6 +1,6 @@
 # structuredllm/syncode
 
-⭐ 343 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/structuredllm/syncode) · [官网](https://structuredllm.com) · 组织维护
+⭐ 344 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/structuredllm/syncode) · [官网](https://structuredllm.com) · 组织维护
 
 **面向开发者的 LLM 语法约束解码框架，保证输出符合给定文法**
 

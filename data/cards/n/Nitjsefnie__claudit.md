@@ -1,6 +1,6 @@
 # Nitjsefnie/claudit
 
-⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
 
 **自托管 Claude Code 用量仪表盘：成本与项目归因统计**
 

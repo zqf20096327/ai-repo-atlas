@@ -1,6 +1,6 @@
 # baryhuang/llm-in-mac
 
-⭐ 29 · C · MIT · 推送 2026-12-05 · [GitHub](https://github.com/baryhuang/llm-in-mac) · 个人维护
+⭐ 29 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/baryhuang/llm-in-mac) · 个人维护
 
 **在 Apple Silicon Mac 上以纯 C/Metal 原生运行文本、语音、视频模型**
 

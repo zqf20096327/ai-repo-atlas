@@ -1,6 +1,6 @@
 # akdeb/ElatoAI
 
-⭐ 2,132 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/akdeb/ElatoAI) · [官网](https://www.elatoai.com) · 组织维护 · 中文 README
+⭐ 2,135 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/akdeb/ElatoAI) · [官网](https://www.elatoai.com) · 组织维护 · 中文 README
 
 **在 ESP32 硬件上运行实时语音 AI 的全栈方案，面向 AI 玩具/陪伴设备**
 

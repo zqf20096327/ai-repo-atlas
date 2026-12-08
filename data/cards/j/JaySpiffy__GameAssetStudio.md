@@ -1,6 +1,6 @@
 # JaySpiffy/GameAssetStudio
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · 个人维护
+⭐ 186 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · 个人维护
 
 **本地运行的 2D/2.5D 游戏资产生成工作台，含 MCP 工具**
 

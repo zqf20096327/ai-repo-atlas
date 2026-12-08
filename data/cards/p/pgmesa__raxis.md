@@ -1,6 +1,6 @@
 # pgmesa/raxis
 
-⭐ 37 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
+⭐ 40 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
 
 **面向学习者的 PyTorch 核心可读 C++20 重实现**
 

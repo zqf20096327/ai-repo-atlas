@@ -1,6 +1,6 @@
 # blaisewf/colab-gpu-allocator
 
-⭐ 4 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blaisewf/colab-gpu-allocator) · 个人维护
+⭐ 7 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blaisewf/colab-gpu-allocator) · 个人维护
 
 **为 colab-cli 提供按优先级排队分配 Colab GPU 运行时的 Bash 脚本**
 

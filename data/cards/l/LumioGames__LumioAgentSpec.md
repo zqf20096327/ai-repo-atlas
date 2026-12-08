@@ -1,6 +1,6 @@
 # LumioGames/LumioAgentSpec
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/LumioGames/LumioAgentSpec) · [官网](https://lumiogames.cn/studio/) · 组织维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LumioGames/LumioAgentSpec) · [官网](https://lumiogames.cn/studio/) · 组织维护 · 中文 README
 
 **给多编码 agent 用户的 spec 驱动项目管理框架**
 

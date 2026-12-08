@@ -1,6 +1,6 @@
 # InditexTech/cerbia
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/InditexTech/cerbia) · [官网](https://inditextech.github.io/cerbia/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/InditexTech/cerbia) · [官网](https://inditextech.github.io/cerbia/) · 组织维护
 
 **面向 AI/LLM 管道的模块化威胁检测与守门库**
 

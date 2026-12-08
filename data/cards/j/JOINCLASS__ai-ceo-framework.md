@@ -1,6 +1,6 @@
 # JOINCLASS/ai-ceo-framework
 
-⭐ 64 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 个人维护
+⭐ 65 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 个人维护
 
 **一人公司运营的多 agent 框架，基于 Claude Code**
 

@@ -1,6 +1,6 @@
 # theonly1me/shadowclone
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
 
 **统一管理并分发个人编码规范技能到多种编码 agent 的工具**
 

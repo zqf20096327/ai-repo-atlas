@@ -1,6 +1,6 @@
 # doronp/gitmemory
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/doronp/gitmemory) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/doronp/gitmemory) · 个人维护
 
 **为 AI agent 保存压缩丢失上下文的 git 版本化记忆工具**
 

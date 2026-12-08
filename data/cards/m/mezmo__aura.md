@@ -1,6 +1,6 @@
 # mezmo/aura
 
-⭐ 415 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mezmo/aura) · [官网](https://www.mezmo.com/aura) · 组织维护
+⭐ 415 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mezmo/aura) · [官网](https://www.mezmo.com/aura) · 组织维护
 
 **可自托管部署的 SRE 智能体平台，用于生产基础设施运维**
 

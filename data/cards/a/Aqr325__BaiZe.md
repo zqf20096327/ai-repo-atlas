@@ -1,6 +1,6 @@
 # Aqr325/BaiZe
 
-⭐ 27 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Aqr325/BaiZe) · 个人维护 · 中文 README
+⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Aqr325/BaiZe) · 个人维护 · 中文 README
 
 **给安全测试人员的 LLM 多 Agent 自主渗透测试系统**
 

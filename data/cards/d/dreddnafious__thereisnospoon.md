@@ -1,6 +1,6 @@
 # dreddnafious/thereisnospoon
 
-⭐ 1,248 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/dreddnafious/thereisnospoon) · 个人维护
+⭐ 1,249 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/dreddnafious/thereisnospoon) · 个人维护
 
 **为工程师从第一性原理讲解机器学习的入门读物**
 

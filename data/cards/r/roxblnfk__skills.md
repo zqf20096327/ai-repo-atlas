@@ -1,6 +1,6 @@
 # roxblnfk/skills
 
-⭐ 66 · PHP · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/roxblnfk/skills) · 个人维护
+⭐ 67 · PHP · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/roxblnfk/skills) · 个人维护
 
 **Composer 插件：把 AI Skills 作为 PHP 依赖分发并同步**
 

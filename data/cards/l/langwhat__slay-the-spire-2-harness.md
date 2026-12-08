@@ -1,6 +1,6 @@
 # langwhat/slay-the-spire-2-harness
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langwhat/slay-the-spire-2-harness) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langwhat/slay-the-spire-2-harness) · 个人维护 · 中文 README
 
 **用 LLM agent 打杀戮尖塔 2 的 harness，含录像与离线回放**
 

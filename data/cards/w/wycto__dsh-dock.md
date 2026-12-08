@@ -1,6 +1,6 @@
 # wycto/dsh-dock
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wycto/dsh-dock) · [官网](https://www.npmjs.com/package/dsh-dock) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wycto/dsh-dock) · [官网](https://www.npmjs.com/package/dsh-dock) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：一个面板统一管理用量记账、模型与通知等小功能**
 

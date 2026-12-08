@@ -1,6 +1,6 @@
 # onlybooks/llm
 
-⭐ 198 · Jupyter Notebook · 推送 2026-04-22 · [GitHub](https://github.com/onlybooks/llm) · [官网](https://www.onlybook.co.kr/entry/llm) · 组织维护 · 中文 README
+⭐ 199 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/onlybooks/llm) · [官网](https://www.onlybook.co.kr/entry/llm) · 组织维护 · 中文 README
 
 **LLM 实战应用开发书籍的配套实练代码仓库**
 

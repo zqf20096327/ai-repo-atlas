@@ -1,6 +1,6 @@
 # fugazi/test-automation-skills-agents
 
-⭐ 275 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fugazi/test-automation-skills-agents) · 个人维护
+⭐ 276 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fugazi/test-automation-skills-agents) · 个人维护
 
 **面向 QA 自动化工程师的 AI agents/instructions/skills 知识库**
 

@@ -1,6 +1,6 @@
 # NVIDIA/hyperflare-inference
 
-⭐ 959 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
+⭐ 963 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
 
 **面向 NVIDIA SM120/121 工作站的本地推理服务器**
 

@@ -1,6 +1,6 @@
 # luigifreda/slamplay
 
-⭐ 451 · C++ · 推送 2026-05-19 · [GitHub](https://github.com/luigifreda/slamplay) · 个人维护
+⭐ 452 · C++ · 推送 2026-05-19 · [GitHub](https://github.com/luigifreda/slamplay) · 个人维护
 
 **C++ SLAM 实验框架：一站式整合前后端与深度学习工具链**
 

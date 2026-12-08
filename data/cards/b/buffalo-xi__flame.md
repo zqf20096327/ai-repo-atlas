@@ -1,6 +1,6 @@
 # buffalo-xi/flame
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/buffalo-xi/flame) · 个人维护 · 中文 README
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/buffalo-xi/flame) · 个人维护 · 中文 README
 
 **给团队用的多租户 AI agent 平台：构建/编排 agent 并以 MCP/RPC 暴露**
 

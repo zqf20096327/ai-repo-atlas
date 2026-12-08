@@ -1,6 +1,6 @@
 # ProgrammerPeasant/llmtop
 
-⭐ 14 · Rust · MIT · 推送 2026-06-05 · [GitHub](https://github.com/ProgrammerPeasant/llmtop) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-06-05 · [GitHub](https://github.com/ProgrammerPeasant/llmtop) · 个人维护
 
 **终端 GPU 监控器：关联本地 LLM 服务与功耗/成本指标**
 

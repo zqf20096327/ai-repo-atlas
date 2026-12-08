@@ -1,6 +1,6 @@
 # brittain9/speech-kit-obsidian-plugin
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/brittain9/speech-kit-obsidian-plugin) · [官网](https://community.obsidian.md/plugins/local-dictation) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/brittain9/speech-kit-obsidian-plugin) · [官网](https://obsidian.md/plugins?id=local-dictation) · 个人维护
 
 **Obsidian 语音工具包：本地听写、转录、翻译与朗读**
 

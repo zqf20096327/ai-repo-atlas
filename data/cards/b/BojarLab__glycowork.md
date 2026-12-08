@@ -1,6 +1,6 @@
 # BojarLab/glycowork
 
-⭐ 106 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BojarLab/glycowork) · [官网](https://Bojarlab.github.io/glycowork) · 组织维护
+⭐ 106 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BojarLab/glycowork) · [官网](https://Bojarlab.github.io/glycowork) · 组织维护
 
 **糖链数据科学 Python 包：解析、分析糖链及其生物学角色**
 

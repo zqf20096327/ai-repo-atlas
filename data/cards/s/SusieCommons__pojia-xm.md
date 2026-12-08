@@ -1,6 +1,6 @@
 # SusieCommons/pojia-xm
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SusieCommons/pojia-xm) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SusieCommons/pojia-xm) · 个人维护 · 中文 README
 
 **Windows 工具：替换四个 AI 客户端的内置系统提示词**
 

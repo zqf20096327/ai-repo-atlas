@@ -1,6 +1,6 @@
 # GoBrrr-ai/voice-containers
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/GoBrrr-ai/voice-containers) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/GoBrrr-ai/voice-containers) · 组织维护
 
 **面向 Jetson 边缘 GPU 的语音识别与合成 Docker 镜像集**
 

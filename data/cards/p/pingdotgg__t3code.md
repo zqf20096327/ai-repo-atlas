@@ -1,6 +1,6 @@
 # pingdotgg/t3code
 
-⭐ 91,061 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
+⭐ 92,524 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
 
 **在桌面与手机上统一控制本机编程 agent 的控制面**
 

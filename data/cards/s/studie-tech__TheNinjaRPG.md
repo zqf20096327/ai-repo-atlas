@@ -1,6 +1,6 @@
 # studie-tech/TheNinjaRPG
 
-⭐ 107 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
+⭐ 107 · TypeScript · 推送 2026-12-08 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
 
 **网页忍者游戏 TheNinja-RPG Core 4 的官方源码**
 

@@ -1,6 +1,6 @@
 # hardenedlinux/SonicBoom
 
-⭐ 42 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
+⭐ 43 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
 **无 Python 的本地 LLM 张量运行时与 OpenAI 兼容推理服务器**
 

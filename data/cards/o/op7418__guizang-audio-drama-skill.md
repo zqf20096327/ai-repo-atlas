@@ -1,6 +1,6 @@
 # op7418/guizang-audio-drama-skill
 
-⭐ 61 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
+⭐ 64 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
 
 **给已有 AI 广播剧配插画字幕视频的 Claude/Codex/Devin skill**
 

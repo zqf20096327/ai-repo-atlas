@@ -1,6 +1,6 @@
 # lk-eternal/lk-harness
 
-⭐ 14 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/lk-eternal/lk-harness) · [官网](https://lk-ai.top/harness) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/lk-eternal/lk-harness) · [官网](https://lk-ai.top/harness) · 个人维护 · 中文 README
 
 **桌面 Agent 宿主：让本地 Agent 经飞书/微信/手机随时受指挥**
 

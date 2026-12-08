@@ -1,6 +1,6 @@
 # aimagelab/mammoth
 
-⭐ 853 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/aimagelab/mammoth) · 组织维护
+⭐ 855 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/aimagelab/mammoth) · 组织维护
 
 **为持续学习研究者提供 70+ 方法与 23 个数据集的 PyTorch 基准框架**
 

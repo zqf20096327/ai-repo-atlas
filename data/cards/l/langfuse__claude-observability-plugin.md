@@ -1,6 +1,6 @@
 # langfuse/claude-observability-plugin
 
-⭐ 32 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/langfuse/claude-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/claude-code) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/langfuse/claude-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/claude-code) · 组织维护
 
 **将 Claude Code 会话遥测发送到 Langfuse 的追踪插件**
 

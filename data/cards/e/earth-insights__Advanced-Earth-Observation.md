@@ -1,6 +1,6 @@
 # earth-insights/Advanced-Earth-Observation
 
-⭐ 35 · Python · 推送 2026-12-06 · [GitHub](https://github.com/earth-insights/Advanced-Earth-Observation) · [官网](https://earth-insights.github.io/Advanced-Earth-Observation) · 组织维护 · 中文 README
+⭐ 36 · Python · 推送 2026-12-07 · [GitHub](https://github.com/earth-insights/Advanced-Earth-Observation) · [官网](https://earth-insights.github.io/Advanced-Earth-Observation) · 组织维护 · 中文 README
 
 **基础模型时代的遥感/对地观测论文库（21 主题）**
 

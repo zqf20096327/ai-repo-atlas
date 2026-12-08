@@ -1,6 +1,6 @@
 # tianye1999/callpilot
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tianye1999/callpilot) · [官网](https://tianye1999.github.io/callpilot/) · 个人维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tianye1999/callpilot) · [官网](https://tianye1999.github.io/callpilot/) · 个人维护 · 中文 README
 
 **把 4G 模组变成 AI 电话代理：接打电话、收发短信、过 IVR**
 

@@ -1,6 +1,6 @@
 # CoooderSan/weaver
 
-⭐ 7 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CoooderSan/weaver) · 个人维护 · 中文 README
+⭐ 7 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CoooderSan/weaver) · 个人维护 · 中文 README
 
 **自托管 agent 控制平面：管理版本、部署、运行与审计**
 

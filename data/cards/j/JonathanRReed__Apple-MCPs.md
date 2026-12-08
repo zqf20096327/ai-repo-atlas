@@ -1,6 +1,6 @@
 # JonathanRReed/Apple-MCPs
 
-⭐ 41 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
 
 **给 AI 客户端提供 macOS 应用本地访问的 MCP 服务器**
 

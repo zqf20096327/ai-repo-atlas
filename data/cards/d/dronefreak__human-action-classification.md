@@ -1,6 +1,6 @@
 # dronefreak/human-action-classification
 
-⭐ 268 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dronefreak/human-action-classification) · [官网](https://huggingface.co/dronefreak/mc3-18-ucf101) · 个人维护
+⭐ 269 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dronefreak/human-action-classification) · [官网](https://huggingface.co/dronefreak/mc3-18-ucf101) · 个人维护
 
 **面向开发者的人体动作识别模型库与工具包**
 

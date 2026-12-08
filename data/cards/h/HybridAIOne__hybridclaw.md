@@ -1,6 +1,6 @@
 # HybridAIOne/hybridclaw
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
+⭐ 166 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
 **自托管企业 AI 助手运行时，提供沙箱执行与审批治理**
 

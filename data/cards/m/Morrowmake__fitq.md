@@ -1,6 +1,6 @@
 # Morrowmake/fitq
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
 **面向 LLM 权重的开放 trellis 量化格式与转换工具**
 

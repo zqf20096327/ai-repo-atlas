@@ -1,6 +1,6 @@
 # ineedbots/iw5_bot_warfare
 
-⭐ 157 · GSC · 推送 2026-03-12 · [GitHub](https://github.com/ineedbots/iw5_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 158 · GSC · 推送 2026-03-12 · [GitHub](https://github.com/ineedbots/iw5_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **给 MW3 多人游戏添加可玩 AI 机器人的 GSC 模组**
 

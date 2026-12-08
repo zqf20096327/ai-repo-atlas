@@ -1,6 +1,6 @@
 # tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations
 
-⭐ 195 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations) · [官网](https://www.freecodecamp.org/news/the-math-behind-artificial-intelligence-book) · 个人维护
+⭐ 196 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations) · [官网](https://www.freecodecamp.org/news/the-math-behind-artificial-intelligence-book) · 个人维护
 
 **面向工程师的 AI 数学基础书籍（含 Python 示例）**
 

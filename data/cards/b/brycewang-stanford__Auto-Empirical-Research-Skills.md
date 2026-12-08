@@ -1,10 +1,10 @@
 # brycewang-stanford/Auto-Empirical-Research-Skills
 
-⭐ 5,483 · Stata · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
+⭐ 5,505 · Stata · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
-**面向实证社会科学研究者的 1,151 个 AI 智能体技能合集库**
+**面向实证社会科学研究的 AI 智能体技能库（78 合集/1,151 个 skill）**
 
-AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）合集库，收录 78 个合集、1,151 个 skill，按选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与同行评审、降 AIGC 与投稿九个研究阶段组织。内容包含少量自研旗舰 skill 与经安全审计的社区 skill 上游快照，保留来源与许可证信息。旗舰流程由 19 项数值基准与 42 个行为评测场景检验；支持通过 Claude Code 插件市场、复制 skill 文件夹或由智能体代装三种方式安装，并支持用户上传 skill。
+由斯坦福 REAP × StatsPAI 团队维护的 agent skills 库，按选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与同行评审等九个研究阶段组织 78 个合集、1,151 个 skill；其中 7 个合集为自研旗舰（含 StatsPAI 因果推断引擎与 Paper-WorkFlow 端到端编排器），其余为经安全审计的上游快照。旗舰流程配有 19 项数值基准与 42 个行为评测场景。安装方式包括让 Claude Code/Codex 智能体代装、插件市场及手动复制 skill 文件夹。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skill
 
 ## 能力要点
 
-- 收录 78 个合集、1,151 个 skill，覆盖实证研究九个阶段
-- 旗舰流程配 19 项数值基准任务与 42 个行为评测场景
-- 收录内容经系统性安全审计（52/52 合集）并保留上游来源与许可证
-- 支持 Claude Code 插件市场安装与多语言 README
+- 78 个合集、1,151 个 skill，按九个实证研究阶段组织
+- 自研 StatsPAI 因果推断引擎：单次 sp.causal(...) 调用完成 DID/RD/IV/SCM/DML
+- Paper-WorkFlow 元编排器串联端到端流程，各阶段产物写入磁盘、可中途接手
+- 收录内容经安全审计，保留来源与许可证信息
 
 ## 适用场景
 
-- 为 Claude Code 等智能体装配实证研究各阶段的技能
-- 按识别策略（DID/RD/IV/SCM/DML）检索因果推断相关 skill
-- 查找学术写作、降 AIGC 与投稿相关的技能合集
+- 让 Claude Code 智能体按 skill 完成从数据清洗到投稿初稿的实证分析
+- 查找某一研究方法（如 DID、RD、IV）对应的现成技能合集
+- 使用 aers-score 评测自己的智能体在实证研究任务上的表现
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L13: **面向实证社会科学研究的 AI 智能体技能库**
 > L28: AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 `catalog/skills.json` 为准），覆盖选题、文献综述、数据获取、
 > L30: 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `078cd4dc5626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `f315ccb95cb0` · [字段定义](../../DATASET.md)*

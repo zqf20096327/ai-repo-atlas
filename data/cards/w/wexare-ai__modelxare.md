@@ -1,6 +1,6 @@
 # wexare-ai/modelxare
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
 
 **去中心化小模型平台：签名发布、本地校验并在设备/浏览器运行**
 

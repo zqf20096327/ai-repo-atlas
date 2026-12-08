@@ -1,6 +1,6 @@
 # desktop-commander/remote-desktop-commander
 
-⭐ 273 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/desktop-commander/remote-desktop-commander) · [官网](https://mcp.desktopcommander.app) · 组织维护
+⭐ 277 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/desktop-commander/remote-desktop-commander) · [官网](https://mcp.desktopcommander.app) · 组织维护
 
 **把 AI 客户端远程接入本机文件与终端的托管 MCP 服务**
 

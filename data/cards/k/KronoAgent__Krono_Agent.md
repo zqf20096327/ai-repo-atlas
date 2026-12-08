@@ -1,6 +1,6 @@
 # KronoAgent/Krono_Agent
 
-⭐ 3 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KronoAgent/Krono_Agent) · [官网](https://kronoagent.github.io/Krono_Agent/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KronoAgent/Krono_Agent) · [官网](https://kronoagent.github.io/Krono_Agent/) · 个人维护
 
 **Windows 原生 AI agent 工作台，集成本地模型与工具调用**
 

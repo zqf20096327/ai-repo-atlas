@@ -1,6 +1,6 @@
 # zeikar/iki
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zeikar/iki) · [官网](https://zeikar.dev/iki/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页端 2D 角色引擎：自动绑定生成可动 .iki 模型**
 
@@ -11,7 +11,7 @@ MIT 许可的 Web 2D 木偶引擎，在网页中播放可动的 2D 角色（眨�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

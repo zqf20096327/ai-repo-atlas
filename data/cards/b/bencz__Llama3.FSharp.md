@@ -1,6 +1,6 @@
 # bencz/Llama3.FSharp
 
-⭐ 3 · F# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bencz/Llama3.FSharp) · 个人维护
+⭐ 4 · F# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bencz/Llama3.FSharp) · 个人维护
 
 **给开发者的 Llama/Qwen 本地推理运行时（F#，CPU/GPU/混合）**
 

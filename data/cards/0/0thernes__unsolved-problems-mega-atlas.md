@@ -1,6 +1,6 @@
 # 0thernes/unsolved-problems-mega-atlas
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/0thernes/unsolved-problems-mega-atlas) · [官网](https://0thernes.github.io/unsolved-problems-mega-atlas/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/0thernes/unsolved-problems-mega-atlas) · [官网](https://0thernes.github.io/unsolved-problems-mega-atlas/) · 个人维护
 
 **2,006 条未解难题的知识图谱数据集与离线检索工具套件**
 

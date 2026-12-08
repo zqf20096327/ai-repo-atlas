@@ -1,6 +1,6 @@
 # illhammf/friday-ai
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/illhammf/friday-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 WhatsApp 的个人 AI 助手：聊天、识图、语音与生图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

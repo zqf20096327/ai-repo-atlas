@@ -1,6 +1,6 @@
 # pihedy/laravel-cobol
 
-⭐ 225 · COBOL · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pihedy/laravel-cobol) · [官网](https://pihedy.github.io/laravel-cobol/) · 个人维护 · 中文 README
+⭐ 244 · COBOL · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pihedy/laravel-cobol) · [官网](https://pihedy.github.io/laravel-cobol/) · 个人维护 · 中文 README
 
 **把 Laravel 开发体验移植到 COBOL 的恶搞性 Web 框架**
 

@@ -1,6 +1,6 @@
 # screenpipe/screenpipe
 
-⭐ 22,682 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
+⭐ 22,701 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
 
 **本地录屏+转写构建可审查工作流，交给任意 agent 自动化**
 

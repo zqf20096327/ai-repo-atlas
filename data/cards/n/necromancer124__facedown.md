@@ -1,6 +1,6 @@
 # necromancer124/facedown
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/necromancer124/facedown) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/necromancer124/facedown) · 个人维护
 
 **AI 代理可用不可读的密钥保管库：按名使用但看不到值**
 

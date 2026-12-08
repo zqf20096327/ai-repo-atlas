@@ -1,6 +1,6 @@
 # arthjean/paneflow
 
-⭐ 109 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
+⭐ 109 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
 
 **面向编码 agent 的原生终端复用器：并行运行与检视会话**
 

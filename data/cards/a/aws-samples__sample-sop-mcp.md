@@ -1,6 +1,6 @@
 # aws-samples/sample-sop-mcp
 
-⭐ 10 · Python · MIT-0 · 推送 2026-11-14 · [GitHub](https://github.com/aws-samples/sample-sop-mcp) · 组织维护
+⭐ 10 · Python · MIT-0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/sample-sop-mcp) · 组织维护
 
 **把流程转为 SOP，供 AI 代理逐步执行的可审计 MCP 服务器**
 

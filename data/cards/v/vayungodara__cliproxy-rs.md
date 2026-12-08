@@ -1,6 +1,6 @@
 # vayungodara/cliproxy-rs
 
-⭐ 91 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
+⭐ 92 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
 
 **本地代理端点：让 Codex CLI 与 Claude Code 使用 DeepSeek/GLM/Kimi 等 API**
 

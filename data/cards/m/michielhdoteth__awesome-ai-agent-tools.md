@@ -1,6 +1,6 @@
 # michielhdoteth/awesome-ai-agent-tools
 
-⭐ 82 · JavaScript · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
+⭐ 86 · JavaScript · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
 
 **AI 编码助手的技能、MCP、循环等组件聚合清单（762 项）**
 

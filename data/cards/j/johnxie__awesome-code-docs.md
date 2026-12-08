@@ -1,6 +1,6 @@
 # johnxie/awesome-code-docs
 
-⭐ 67 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/johnxie/awesome-code-docs) · [官网](https://github.com/johnxie/awesome-code-docs#-tutorial-catalog) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/johnxie/awesome-code-docs) · [官网](https://github.com/johnxie/awesome-code-docs#-tutorial-catalog) · 个人维护
 
 **面向开发者的 AI agents/LLM 框架/编码工具深度教程合集**
 

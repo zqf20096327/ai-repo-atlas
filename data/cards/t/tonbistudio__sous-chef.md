@@ -1,6 +1,6 @@
 # tonbistudio/sous-chef
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tonbistudio/sous-chef) · 组织维护
+⭐ 66 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tonbistudio/sous-chef) · 组织维护
 
 **本地视频编辑器：AI 代理自动粗剪屏幕录制并配手动时间线**
 

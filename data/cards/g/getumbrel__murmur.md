@@ -1,6 +1,6 @@
 # getumbrel/murmur
 
-⭐ 105 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
+⭐ 108 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
 
 **自托管 Hermes agents 的统一聊天界面客户端**
 

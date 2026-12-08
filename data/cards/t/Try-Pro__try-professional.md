@@ -1,6 +1,6 @@
 # Try-Pro/try-professional
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Try-Pro/try-professional) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Try-Pro/try-professional) · 个人维护
 
 **把多 agent 组织成公司层级来分工完成任务的框架**
 

@@ -1,6 +1,6 @@
 # FudanCVL/AVI-Bench
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/FudanCVL/AVI-Bench) · [官网](https://fudancvl.github.io/AVI-Bench/) · 组织维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/FudanCVL/AVI-Bench) · [官网](https://fudancvl.github.io/AVI-Bench/) · 组织维护
 
 **评测 Omni-MLLM 视听联合推理的基准（14 任务 5,864 样本）**
 

@@ -1,6 +1,6 @@
 # mrkanitkar/playwright-praman
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mrkanitkar/playwright-praman) · [官网](http://praman.dev/) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mrkanitkar/playwright-praman) · [官网](http://praman.dev/) · 个人维护
 
 **面向 SAP 测试工程师的 UI5 Playwright 测试自动化插件**
 

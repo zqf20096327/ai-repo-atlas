@@ -1,6 +1,6 @@
 # vinta/pangu.js
 
-⭐ 4,871 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
+⭐ 4,873 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
 
 **为中英混排文本自动插入空格的 JS 库与 Chrome 扩展**
 

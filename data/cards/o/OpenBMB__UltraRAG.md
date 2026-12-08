@@ -1,6 +1,6 @@
 # OpenBMB/UltraRAG
 
-⭐ 5,762 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/OpenBMB/UltraRAG) · [官网](https://ultrarag.github.io/) · 组织维护 · 中文 README
+⭐ 5,762 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/OpenBMB/UltraRAG) · [官网](https://ultrarag.github.io/) · 组织维护 · 中文 README
 
 **低代码 MCP 框架，帮助开发者编排复杂 RAG 流水线**
 

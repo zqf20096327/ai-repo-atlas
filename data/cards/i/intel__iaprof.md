@@ -1,6 +1,6 @@
 # intel/iaprof
 
-⭐ 263 · C++ · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/intel/iaprof) · 组织维护
+⭐ 264 · C++ · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/intel/iaprof) · 组织维护
 
 **面向 Intel Xe GPU 的性能剖析器，生成 AI 火焰图**
 

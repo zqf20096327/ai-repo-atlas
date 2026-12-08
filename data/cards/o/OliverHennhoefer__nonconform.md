@@ -1,6 +1,6 @@
 # OliverHennhoefer/nonconform
 
-⭐ 58 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/OliverHennhoefer/nonconform) · [官网](https://oliverhennhoefer.github.io/nonconform/) · 个人维护
+⭐ 58 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/OliverHennhoefer/nonconform) · [官网](https://oliverhennhoefer.github.io/nonconform/) · 个人维护
 
 **为异常检测器提供统计误报率保证的 Python 校准库**
 

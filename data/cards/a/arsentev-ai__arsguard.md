@@ -1,6 +1,6 @@
 # arsentev-ai/arsguard
 
-⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://arsentev.ai/research/arsguard) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://arsentev.ai/research/arsguard) · 个人维护
 
 **在 AI agent 读取前检测英/西/俄文本中提示注入的本地神经网络**
 

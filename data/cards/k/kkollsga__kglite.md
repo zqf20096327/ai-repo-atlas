@@ -1,6 +1,6 @@
 # kkollsga/kglite
 
-⭐ 82 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
+⭐ 82 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
 **给 LLM agent 用的嵌入式 Cypher 知识图谱库**
 

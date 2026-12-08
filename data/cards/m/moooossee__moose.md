@@ -1,6 +1,6 @@
 # moooossee/moose
 
-⭐ 71 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/moooossee/moose) · [官网](https://moooossee.github.io/) · 个人维护
+⭐ 76 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/moooossee/moose) · [官网](https://moooossee.github.io/) · 个人维护
 
 **Linux 原生 GTK 桌面应用：统一管理本地与云端 AI 对话**
 

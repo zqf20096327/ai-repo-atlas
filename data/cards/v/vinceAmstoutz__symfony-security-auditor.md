@@ -1,6 +1,6 @@
 # vinceAmstoutz/symfony-security-auditor
 
-⭐ 102 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vinceAmstoutz/symfony-security-auditor) · 个人维护
+⭐ 102 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vinceAmstoutz/symfony-security-auditor) · 个人维护
 
 **给 Symfony 应用做多 Agent AI 安全审计的 CLI/Bundle 工具**
 

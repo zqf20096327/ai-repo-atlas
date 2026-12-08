@@ -1,6 +1,6 @@
 # cited-cc/cited
 
-⭐ 55 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/cited-cc/cited) · [官网](https://cited.cc) · 组织维护
+⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/cited-cc/cited) · [官网](https://cited.cc) · 组织维护
 
 **自托管的开源 AI 引用监测平台：追踪品牌在 AI 回答中的引用**
 

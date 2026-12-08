@@ -1,6 +1,6 @@
 # SunnyLich/OpenWand
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SunnyLich/OpenWand) · [官网](https://sunnylich.github.io/OpenWand/) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SunnyLich/OpenWand) · [官网](https://sunnylich.github.io/OpenWand/) · 个人维护 · 中文 README
 
 **桌面端 AI 协作工具：快捷键唤起，自动取上下文问答**
 

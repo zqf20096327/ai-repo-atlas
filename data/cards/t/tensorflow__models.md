@@ -1,6 +1,6 @@
 # tensorflow/models
 
-⭐ 77,630 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/tensorflow/models) · 组织维护
+⭐ 77,627 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/tensorflow/models) · 组织维护
 
 **TensorFlow 用户的 SOTA 模型与建模方案实现仓库**
 

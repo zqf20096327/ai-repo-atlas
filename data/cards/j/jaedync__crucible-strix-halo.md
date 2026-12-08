@@ -1,6 +1,6 @@
 # jaedync/crucible-strix-halo
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · [官网](https://srv.jaedyn.me/strix-halo-engine-optimization/index.html) · 个人维护
+⭐ 68 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · [官网](https://srv.jaedyn.me/strix-halo-engine-optimization/index.html) · 个人维护
 
 **在 AMD Strix Halo 上运行 EXL3/FP8 大模型的推理引擎**
 

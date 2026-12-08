@@ -1,6 +1,6 @@
 # google-deepmind/optax
 
-⭐ 2,377 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/optax) · [官网](https://optax.readthedocs.io) · 组织维护
+⭐ 2,380 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/optax) · [官网](https://optax.readthedocs.io) · 组织维护
 
 **面向 JAX 的梯度处理与优化器构建库**
 

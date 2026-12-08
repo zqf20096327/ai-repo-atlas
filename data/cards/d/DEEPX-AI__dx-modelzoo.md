@@ -1,6 +1,6 @@
 # DEEPX-AI/dx-modelzoo
 
-⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DEEPX-AI/dx-modelzoo) · [官网](https://developer.deepx.ai/modelzoo/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DEEPX-AI/dx-modelzoo) · [官网](https://developer.deepx.ai/modelzoo/) · 组织维护
 
 **面向 DEEPX NPU 的模型管理、评测与编译框架**
 

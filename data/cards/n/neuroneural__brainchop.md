@@ -1,6 +1,6 @@
 # neuroneural/brainchop
 
-⭐ 666 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
+⭐ 672 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
 
 **浏览器内本地运行的 3D MRI 脑部分割与渲染工具**
 

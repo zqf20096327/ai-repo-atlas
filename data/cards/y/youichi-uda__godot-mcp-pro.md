@@ -1,6 +1,6 @@
 # youichi-uda/godot-mcp-pro
 
-⭐ 652 · GDScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
+⭐ 653 · GDScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
 **让 AI 助手直接操作 Godot 4 编辑器的 MCP 服务器**
 

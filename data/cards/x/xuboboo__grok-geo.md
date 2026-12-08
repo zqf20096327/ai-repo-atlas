@@ -1,6 +1,6 @@
 # xuboboo/grok-geo
 
-⭐ 16 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/xuboboo/grok-geo) · [官网](https://github.com/xuboboo/grok-geo) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/xuboboo/grok-geo) · [官网](https://github.com/xuboboo/grok-geo) · 个人维护 · 中文 README
 
 **面向品牌营销者的 AI 搜索（GEO）品牌可见度诊断 Agent Skill**
 

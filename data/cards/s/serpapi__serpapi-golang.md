@@ -1,6 +1,6 @@
 # serpapi/serpapi-golang
 
-⭐ 32 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/serpapi/serpapi-golang) · [官网](https://serpapi.com) · 组织维护
+⭐ 33 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/serpapi/serpapi-golang) · [官网](https://serpapi.com) · 组织维护
 
 **给 Go 开发者接入 SerpApi 搜索数据的官方封装库**
 

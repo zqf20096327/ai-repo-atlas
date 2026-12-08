@@ -1,6 +1,6 @@
 # BaumSebastian/DDACS
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-09-25 · [GitHub](https://github.com/BaumSebastian/DDACS) · [官网](https://doi.org/10.18419/DARUS-4801) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-09-25 · [GitHub](https://github.com/BaumSebastian/DDACS) · [官网](https://doi.org/10.18419/DARUS-4801) · 个人维护
 
 **面向 ML 研究者的 3.2 万例钣金拉深 FEM 仿真数据集接口**
 

@@ -1,6 +1,6 @@
 # manasijatech/ananta-market-stack
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/manasijatech/ananta-market-stack) · [官网](https://manasija.in/ananta-market-stack) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/manasijatech/ananta-market-stack) · [官网](https://manasija.in/ananta-market-stack) · 组织维护
 
 **自托管交易与行情工作台：统一接入多家印度券商账户**
 

@@ -1,6 +1,6 @@
 # sofiakholina/sofiakholina-s_tools
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/sofiakholina/sofiakholina-s_tools) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-s_tools) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
 
 **ComfyUI 的 3D 模型加载/保存/纹理烘焙自定义节点集**
 

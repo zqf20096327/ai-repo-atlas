@@ -1,6 +1,6 @@
 # d3xvn/ergo
 
-⭐ 19 · Dart · MIT · 推送 2026-03-14 · [GitHub](https://github.com/d3xvn/ergo) · 个人维护
+⭐ 20 · Dart · MIT · 推送 2026-03-14 · [GitHub](https://github.com/d3xvn/ergo) · 个人维护
 
 **面向 Lean 4 形式化证明的 AI 辅助 IDE（Flutter 构建）**
 

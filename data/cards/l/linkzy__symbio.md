@@ -1,6 +1,6 @@
 # linkzy/symbio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/linkzy/symbio) · [官网](https://symbio.linkzy.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/linkzy/symbio) · [官网](https://symbio.linkzy.dev) · 个人维护
 
 **在浏览器里协调多 AI agent 团队协作同一项目的本地 Web 应用**
 

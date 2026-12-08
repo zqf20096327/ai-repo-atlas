@@ -1,18 +1,18 @@
 # lancedb/lancedb
 
-⭐ 12,048 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lancedb/lancedb) · [官网](https://lancedb.com/docs) · 组织维护
+⭐ 12,054 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lancedb/lancedb) · [官网](https://lancedb.com/docs) · 组织维护
 
-**面向 AI/ML 应用的嵌入式多模态向量检索数据库**
+**面向多模态 AI 的嵌入式检索库：存储、特征、搜索、训练**
 
-基于 Lance 列式格式的向量数据库，支持在应用进程内运行（Embedded），数据可存于本地磁盘或对象存储。提供向量相似度搜索、全文搜索与 SQL 查询，可存储/查询/过滤向量、元数据及文本、图像、视频、点云等多模态数据；支持零拷贝、自动数据版本管理与 GPU 构建向量索引。提供 Python、TypeScript、Rust SDK 与 REST API，并与 LangChain、LlamaIndex、DuckDB 等集成。企业版提供分布式搜索与安全能力。
+基于开放 Lance 列式格式的多模态数据检索与管理库，核心以 Rust 编写，提供 Python/TypeScript/Rust SDK 与 REST API。以嵌入式方式运行在应用内（类似 SQLite），数据存于本地磁盘或对象存储。同一张版本化表上支持存储图像/视频/音频/文本与嵌入、增量添加特征列、向量/全文/混合检索（带 SQL 过滤）、行级筛选与时间旅行版本管理，并可流式输出到 PyTorch。企业版提供分布式索引等生产级功能。Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 毫秒级检索数十亿向量的向量搜索与先进索引
-- 向量相似度搜索、全文搜索与 SQL 三种查询方式
-- 多模态数据（文本/图像/视频/点云）存储与过滤
-- 零拷贝、自动版本管理，GPU 构建向量索引
+- 向量、全文与混合检索，支持 SQL 过滤，可作用于数十亿行
+- 多模态数据（图像/视频/音频/文本/嵌入）与元数据同表存储
+- 嵌入式运行，数据在本地磁盘或对象存储
+- StreamingDataset 将打乱批次直接流入 PyTorch 训练
 
 ## 适用场景
 
-- 为多模态 AI 应用搭建向量检索与语义搜索
-- 在本地或对象存储中管理 PB 级向量与元数据
-- 结合 LangChain/LlamaIndex 构建 RAG 应用
-- 构建推荐系统与图像相似度搜索
+- 为多模态 AI 应用构建向量检索与语义搜索
+- 管理训练数据集并保持实验可复现（版本/时间旅行）
+- 从同一张表流式读取打乱批次进行 PyTorch 训练
+- 在本地或对象存储上做嵌入数据的增删改查与筛选
 
 ## 场景标签
 
-`向量数据库` `语义搜索` `RAG` `推荐系统` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: LanceDB is designed for fast, scalable, and production-ready vector search. It is built on top of the Lance columna
-> L30: - **Comprehensive Search**: Support for vector similarity search, full-text search and SQL.
-> L40: - **Seamless Integration**: Python, Node.js, Rust, and REST APIs for easy integration. Native Python and Javascript
+> L16: Store images, video, audio, text and embeddings next to their metadata, in versioned tables. Add feature columns wi
+> L44: |**Search**|Vector, full-text and hybrid search with SQL filters, over billions of rows.|Search →|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `77cc3ff10e01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2c50826ff41e` · [字段定义](../../DATASET.md)*

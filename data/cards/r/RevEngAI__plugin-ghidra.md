@@ -1,6 +1,6 @@
 # RevEngAI/plugin-ghidra
 
-⭐ 201 · Java · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RevEngAI/plugin-ghidra) · [官网](https://reveng.ai) · 组织维护
+⭐ 202 · Java · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RevEngAI/plugin-ghidra) · [官网](https://reveng.ai) · 组织维护
 
 **逆向工程师用的 Ghidra 插件：上传二进制做 AI 分析与函数改名**
 

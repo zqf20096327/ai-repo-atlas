@@ -1,6 +1,6 @@
 # huggingface/ratchet
 
-⭐ 772 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/ratchet) · 组织维护
+⭐ 773 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/ratchet) · 组织维护
 
 **浏览器/原生跨平台 ML 推理工具包，GPU 加速**
 

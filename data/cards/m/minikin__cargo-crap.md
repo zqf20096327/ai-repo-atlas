@@ -1,6 +1,6 @@
 # minikin/cargo-crap
 
-⭐ 439 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/minikin/cargo-crap) · 个人维护
+⭐ 439 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/minikin/cargo-crap) · 个人维护
 
 **为 Rust/TS/JS 代码计算 CRAP 分数、定位复杂未测函数的工具**
 

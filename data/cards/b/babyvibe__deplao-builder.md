@@ -1,6 +1,6 @@
 # babyvibe/deplao-builder
 
-⭐ 281 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 组织维护
+⭐ 283 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 组织维护
 
 **多账号 Zalo/Messenger/Telegram 桌面运营台：CRM、自动化与 AI 助手**
 

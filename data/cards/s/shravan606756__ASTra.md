@@ -1,6 +1,6 @@
 # shravan606756/ASTra
 
-⭐ 13 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
 
 **Java 代码库 AST 解析+语义索引问答服务，自然语言查代码**
 

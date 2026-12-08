@@ -1,6 +1,6 @@
 # sintefneodroid/agent
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/sintefneodroid/agent) · [官网](https://pypi.org/project/Neodroid/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sintefneodroid/agent) · [官网](https://pypi.org/project/Neodroid/) · 个人维护
 
 **Neodroid 平台环境上的强化学习智能体算法实现集合**
 

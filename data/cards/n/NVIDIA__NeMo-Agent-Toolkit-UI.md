@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Agent-Toolkit-UI
 
-⭐ 110 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI) · 组织维护
+⭐ 110 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI) · 组织维护
 
 **为 NeMo Agent Toolkit 工作流提供网页聊天界面的前端应用**
 

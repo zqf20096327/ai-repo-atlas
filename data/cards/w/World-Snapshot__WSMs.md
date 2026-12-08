@@ -1,6 +1,6 @@
 # World-Snapshot/WSMs
 
-⭐ 33 · Jupyter Notebook · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/World-Snapshot/WSMs) · [官网](https://world-snapshot.github.io/WSMs/) · 组织维护
+⭐ 33 · Jupyter Notebook · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/World-Snapshot/WSMs) · [官网](https://world-snapshot.github.io/WSMs/) · 组织维护
 
 **统一上千视觉任务的生成式世界模型 WSM 及训练/推理代码**
 

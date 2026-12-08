@@ -1,6 +1,6 @@
 # xiaonancs/hermes-agent-study
 
-⭐ 45 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/hermes-agent-study) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/hermes-agent-study) · 个人维护 · 中文 README
 
 **Hermes Agent 源码深度研究文集（39 篇/97 图/5 项目对比）**
 

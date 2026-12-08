@@ -1,6 +1,6 @@
 # microsoft/markitdown
 
-⭐ 200,099 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/markitdown) · 组织维护
+⭐ 200,292 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/markitdown) · 组织维护
 
 **将各类文件与 Office 文档转换为 Markdown 的 Python 工具**
 

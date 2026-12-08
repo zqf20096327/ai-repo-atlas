@@ -1,6 +1,6 @@
 # Aurite-ai/agent-verifier
 
-⭐ 47 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Aurite-ai/agent-verifier) · [官网](https://aurite.ai) · 组织维护
+⭐ 48 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Aurite-ai/agent-verifier) · [官网](https://aurite.ai) · 组织维护
 
 **面向编码 Agent 的代码验证技能：发码前检查安全、质量与 Agent 模式**
 

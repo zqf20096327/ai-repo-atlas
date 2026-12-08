@@ -1,6 +1,6 @@
 # chyyynh/commonplot
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/chyyynh/commonplot) · [官网](https://commonplot.co) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/chyyynh/commonplot) · [官网](https://commonplot.co) · 个人维护
 
 **把链接/订阅源/PDF 摄取为可读资源的引擎，供 Claude/ChatGPT 调用**
 

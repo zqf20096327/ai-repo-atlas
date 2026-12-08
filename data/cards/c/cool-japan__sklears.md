@@ -1,6 +1,6 @@
 # cool-japan/sklears
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/sklears) · [官网](https://github.com/cool-japan/sklears) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/cool-japan/sklears) · [官网](https://github.com/cool-japan/sklears) · 组织维护
 
 **Rust 实现的机器学习库，复刻 scikit-learn API**
 

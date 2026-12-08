@@ -1,6 +1,6 @@
 # c-vision/GMBasic
 
-⭐ 9 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/c-vision/GMBasic) · 个人维护
+⭐ 9 · C · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/c-vision/GMBasic) · 个人维护
 
 **面向开发者的 AI 增强 BASIC：四后端编译器+本地 LLM 栈**
 

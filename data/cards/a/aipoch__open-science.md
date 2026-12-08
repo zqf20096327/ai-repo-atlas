@@ -1,10 +1,10 @@
 # aipoch/open-science
 
-⭐ 5,036 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护
+⭐ 5,036 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护 · 中文 README
 
-**本地优先的科研 AI 工作台：可复现研究记录与代理工作流**
+**本地优先的 AI 科研工作台：可复现研究与 agent 工作流**
 
-面向科研人员的桌面应用：以 Agent 会话驱动研究任务，支持 Python/R 执行、可扩展技能、MCP 工具与连接器，产出可追溯的 artifact。通过导出 .science 研究包分享对话分支、文件版本与验证证据，接收方可导入只读记录并 Fork 续作；还能从会话生成含英文解说的 Research Film（HTML/MP4）。支持 macOS/Windows/Linux 安装包与独立 CLI，模型后端由用户在首次设置时自行连接。
+面向科研人员的桌面应用：将对话分支、文件版本、Notebook 记录与验证证据打包为可分享的 .science 研究包，接收方可只读追溯结果来源，也可生成带英文解说的 Research Film 并导出 HTML/MP4。内置 Agent 支持运行中纠正、技能市场与团队服务器，提供 MCP 工具与连接器、Python/R 执行环境。提供桌面安装包、独立 CLI（内置 Node.js）与 Web UI 三种形态，覆盖 macOS/Windows/Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- .science 研究包：导出会话分支、文件版本与验证证据，可导入并 Fork 续作
-- Research Film：由所配置模型从会话生成带英文解说的 HTML/MP4 展示
-- MCP 集成：Core/Research/Literature 三组本地 stdio 服务器供外部 agent 接入
-- Notebook 支持 Python/R 执行、PDF 提取与 OCR 语言包
+- .science 研究包可追溯图表到输入，支持只读导入与 Fork
+- Research Film 从会话记录生成，可下载 HTML 播放器或导出 MP4
+- 通过本地 stdio MCP 服务器（core/research/literature 三组）接入外部 agent
+- 支持技能市场、团队服务器与运行中纠正 Agent
 
 ## 适用场景
 
-- 分享带证据链的研究结果供同行导入检查与复现
-- 让外部 coding agent 通过 MCP 操作本机研究项目
-- 团队内通过技能市场发布与共享技能
+- 分享可追溯证据的科研成果给合作者复现
+- 让外部 agent 通过 MCP 查询和操作科研工作台
+- 科研流程中运行 Python/R 并留存可复现工件
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3:  AIPOCH Open-Science is a local-first open-source AI research workbench for reproducible science, with flexible mode
 > L60: **Hand off a result with a `.science` package.** Export the conversation branches, file versions, Notebook records,
+> L127: 2. Attach files, select a model and approval mode, then send the task. Use `@` to reference project files or `/` t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f7f3fb22fa11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8cec2c98b968` · [字段定义](../../DATASET.md)*

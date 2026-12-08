@@ -1,6 +1,6 @@
 # Michaelzhao9/cms-harness
 
-⭐ 80 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
+⭐ 99 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
 
 **单二进制自托管应用环境：AI 搭建草稿，人工确认发布**
 

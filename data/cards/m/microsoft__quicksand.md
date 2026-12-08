@@ -1,6 +1,6 @@
 # microsoft/quicksand
 
-⭐ 446 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
+⭐ 446 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
 
 **为 AI agent 提供零依赖的隔离 Linux 虚拟机沙箱**
 

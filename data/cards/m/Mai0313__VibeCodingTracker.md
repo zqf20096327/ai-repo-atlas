@@ -1,6 +1,6 @@
 # Mai0313/VibeCodingTracker
 
-⭐ 14 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mai0313/VibeCodingTracker) · [官网](https://mai0313.github.io/VibeCodingTracker/) · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mai0313/VibeCodingTracker) · [官网](https://mai0313.github.io/VibeCodingTracker/) · 个人维护 · 中文 README
 
 **追踪 Claude Code/Codex 等 AI 编程助手用量与成本的 Rust CLI/TUI**
 

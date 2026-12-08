@@ -1,6 +1,6 @@
 # berylliumsec/nebula
 
-⭐ 1,180 · Python · BSD-2-Clause · 推送 2026-12-06 · [GitHub](https://github.com/berylliumsec/nebula) · [官网](https://www.berylliumsec.com) · 个人维护
+⭐ 1,181 · Python · BSD-2-Clause · 推送 2026-12-07 · [GitHub](https://github.com/berylliumsec/nebula) · [官网](https://www.berylliumsec.com) · 个人维护
 
 **给授权渗透测试者的 AI agent 管理平台：监督代理完成安全测试**
 

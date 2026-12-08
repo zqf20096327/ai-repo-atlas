@@ -1,6 +1,6 @@
 # bbossgroups/bboss-elastic-tran
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bbossgroups/bboss-elastic-tran) · [官网](http://www.bbossgroups.com) · 组织维护 · 中文 README
+⭐ 27 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bbossgroups/bboss-elastic-tran) · [官网](http://www.bbossgroups.com) · 组织维护 · 中文 README
 
 **Java 数据采集同步 ETL 工具与 Elasticsearch ORM 客户端**
 

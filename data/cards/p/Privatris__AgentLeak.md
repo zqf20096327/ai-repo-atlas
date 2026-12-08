@@ -1,6 +1,6 @@
 # Privatris/AgentLeak
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/Privatris/AgentLeak) · [官网](https://www.agentleak.org) · 组织维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Privatris/AgentLeak) · [官网](https://www.agentleak.org) · 组织维护
 
 **多智能体 LLM 系统内部信道隐私泄漏基准**
 

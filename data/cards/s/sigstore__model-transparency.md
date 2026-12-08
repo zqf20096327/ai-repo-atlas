@@ -1,6 +1,6 @@
 # sigstore/model-transparency
 
-⭐ 253 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sigstore/model-transparency) · 组织维护
+⭐ 253 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sigstore/model-transparency) · 组织维护
 
 **为 ML 模型提供签名与验证的供应链安全库**
 

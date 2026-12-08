@@ -1,6 +1,6 @@
 # gil-son/language-ai-engineering-lab
 
-⭐ 133 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/gil-son/language-ai-engineering-lab) · 个人维护
+⭐ 134 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/gil-son/language-ai-engineering-lab) · 个人维护
 
 **语言 AI 工程学习路径仓库：从 NLP 基础到生产系统**
 

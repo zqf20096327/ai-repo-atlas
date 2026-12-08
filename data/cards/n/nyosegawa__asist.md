@@ -1,6 +1,6 @@
 # nyosegawa/asist
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/nyosegawa/asist) · [官网](https://asist-agent.com) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nyosegawa/asist) · [官网](https://asist-agent.com) · 个人维护 · 中文 README
 
 **Mac/Windows 实时语音助手：对话、日程邮件卡片与代理任务**
 

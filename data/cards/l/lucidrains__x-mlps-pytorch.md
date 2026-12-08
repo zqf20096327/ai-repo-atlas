@@ -1,6 +1,6 @@
 # lucidrains/x-mlps-pytorch
 
-⭐ 50 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/lucidrains/x-mlps-pytorch) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucidrains/x-mlps-pytorch) · 个人维护
 
 **PyTorch MLP 及变体实现集合库，免重复实现**
 

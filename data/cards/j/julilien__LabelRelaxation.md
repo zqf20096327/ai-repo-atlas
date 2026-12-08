@@ -1,6 +1,6 @@
 # julilien/LabelRelaxation
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/julilien/LabelRelaxation) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/julilien/LabelRelaxation) · 个人维护
 
 **PyTorch 版 label relaxation 损失函数库：改进分类校准**
 

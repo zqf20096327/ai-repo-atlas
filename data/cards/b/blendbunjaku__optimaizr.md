@@ -1,6 +1,6 @@
 # blendbunjaku/optimaizr
 
-⭐ 259 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blendbunjaku/optimaizr) · [官网](https://optimaizr.com) · 个人维护
+⭐ 261 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blendbunjaku/optimaizr) · [官网](https://optimaizr.com) · 个人维护
 
 **本地 CLI：为 AI 编码代理找出并省下浪费的 token 开销**
 

@@ -1,6 +1,6 @@
 # rblalock/omakaseagent
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/rblalock/omakaseagent) · [官网](https://omakaseagent.com) · 个人维护
+⭐ 22 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/rblalock/omakaseagent) · [官网](https://omakaseagent.com) · 个人维护
 
 **给 AI 编程 agent 的工作质量标准：十二条规则+评审门+项目记忆**
 

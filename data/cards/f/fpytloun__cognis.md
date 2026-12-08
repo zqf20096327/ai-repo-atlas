@@ -1,6 +1,6 @@
 # fpytloun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/fpytloun/cognis) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/fpytloun/cognis) · 个人维护
 
 **自托管 Agent OS：构建、对话、委派与安全执行 AI 代理工作**
 

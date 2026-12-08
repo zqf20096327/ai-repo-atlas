@@ -1,6 +1,6 @@
 # Li-Guijiang/DreamAI
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Li-Guijiang/DreamAI) · [官网](https://github.com/Li-Guijiang) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Li-Guijiang/DreamAI) · [官网](https://github.com/Li-Guijiang) · 个人维护 · 中文 README
 
 **通用 AI 助手 agent：提供 CLI/Web/桌面三种形态，支持多步规划与工具调用**
 

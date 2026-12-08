@@ -1,6 +1,6 @@
 # Lelu-ai/lelu
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
 **为 AI agent 动作提供授权门控与人工审批的开源引擎**
 

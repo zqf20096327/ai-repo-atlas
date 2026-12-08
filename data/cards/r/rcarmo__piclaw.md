@@ -1,6 +1,6 @@
 # rcarmo/piclaw
 
-⭐ 931 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rcarmo/piclaw) · [官网](https://rcarmo.github.io/projects/piclaw/) · 个人维护
+⭐ 934 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rcarmo/piclaw) · [官网](https://rcarmo.github.io/projects/piclaw/) · 个人维护
 
 **自托管的单用户 AI 工作区，基于 Pi Coding Agent**
 

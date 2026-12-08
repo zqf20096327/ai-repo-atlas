@@ -1,6 +1,6 @@
 # ikokkari/AI
 
-⭐ 17 · Java · GPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/ikokkari/AI) · 个人维护
+⭐ 17 · Java · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ikokkari/AI) · 个人维护
 
 **大学 AI 课程的教学材料集：讲义、阅读与 Prolog/Java/Python 代码**
 

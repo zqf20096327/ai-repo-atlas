@@ -1,6 +1,6 @@
 # lightdock/lightdock
 
-⭐ 415 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lightdock/lightdock) · [官网](https://lightdock.org/) · 组织维护
+⭐ 416 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lightdock/lightdock) · [官网](https://lightdock.org/) · 组织维护
 
 **蛋白质-蛋白质/肽/DNA 对接模拟框架，基于萤火虫群优化算法**
 

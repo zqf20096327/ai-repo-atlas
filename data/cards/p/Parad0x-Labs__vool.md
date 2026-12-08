@@ -1,6 +1,6 @@
 # Parad0x-Labs/vool
 
-⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
 
 **本地优先的个人 agent 运行时：本地模型执行任务并留存记忆**
 

@@ -1,6 +1,6 @@
 # N0b1e6/Ncode
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/N0b1e6/Ncode) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/N0b1e6/Ncode) · 个人维护 · 中文 README
 
 **授权渗透测试 agent：人机协同门控、证据闭环的单机安全工具**
 

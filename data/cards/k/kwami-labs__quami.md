@@ -1,6 +1,6 @@
 # kwami-labs/quami
 
-⭐ 10 · Vue · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/kwami-labs/quami) · [官网](https://quami.io) · 个人维护
+⭐ 10 · Vue · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/kwami-labs/quami) · [官网](https://quami.io) · 个人维护
 
 **以 3D AI 伴生体为中心、连接主流应用的 Web OS**
 

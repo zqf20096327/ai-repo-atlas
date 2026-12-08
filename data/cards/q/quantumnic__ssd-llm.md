@@ -1,6 +1,6 @@
 # quantumnic/ssd-llm
 
-⭐ 67 · Rust · MIT · 推送 2026-11-21 · [GitHub](https://github.com/quantumnic/ssd-llm) · 个人维护
+⭐ 68 · Rust · MIT · 推送 2026-11-21 · [GitHub](https://github.com/quantumnic/ssd-llm) · 个人维护
 
 **在 Apple Silicon 上用 SSD 扩展内存运行 70B+ LLM 的推理引擎**
 

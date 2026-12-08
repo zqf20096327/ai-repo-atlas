@@ -1,6 +1,6 @@
 # UnicomAI/wanwu
 
-⭐ 2,390 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/UnicomAI/wanwu) · 组织维护 · 中文 README
+⭐ 2,391 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/UnicomAI/wanwu) · 组织维护 · 中文 README
 
 **企业级多租户 AI Agent 开发平台，构建智能体、工作流与 RAG**
 

@@ -1,6 +1,6 @@
 # vllm-project/afd-plugin
 
-⭐ 256 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
+⭐ 256 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
 
 **vLLM 的注意力-FFN 分离插件，面向 GPU/NPU 部署**
 

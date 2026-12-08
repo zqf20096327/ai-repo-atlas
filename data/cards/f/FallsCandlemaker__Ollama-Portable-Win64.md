@@ -1,6 +1,6 @@
 # FallsCandlemaker/Ollama-Portable-Win64
 
-⭐ 95 · 推送 2026-12-06 · [GitHub](https://github.com/FallsCandlemaker/Ollama-Portable-Win64) · 个人维护
+⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/FallsCandlemaker/Ollama-Portable-Win64) · 个人维护
 
 **Ollama 的 Windows x64 便携版打包，支持配置与备份**
 

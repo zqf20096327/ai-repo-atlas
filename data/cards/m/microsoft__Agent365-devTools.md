@@ -1,6 +1,6 @@
 # microsoft/Agent365-devTools
 
-⭐ 61 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Agent365-devTools) · 组织维护
+⭐ 61 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/Agent365-devTools) · 组织维护
 
 **面向开发者的 Agent 365 应用开发部署管理 CLI**
 

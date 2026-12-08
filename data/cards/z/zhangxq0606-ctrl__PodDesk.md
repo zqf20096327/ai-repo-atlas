@@ -1,6 +1,6 @@
 # zhangxq0606-ctrl/PodDesk
 
-⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/zhangxq0606-ctrl/PodDesk) · [官网](https://poddesk.captainxq.me) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/zhangxq0606-ctrl/PodDesk) · [官网](https://poddesk.captainxq.me) · 个人维护 · 中文 README
 
 **本地优先的双语播客与视频 AI 问答工作台**
 

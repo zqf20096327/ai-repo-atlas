@@ -1,6 +1,6 @@
 # Fr0zenCrane/UniCoT
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/Fr0zenCrane/UniCoT) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/Fr0zenCrane/UniCoT) · 组织维护
 
 **ICLR 2026 论文项目：扩展 MLLM 的文本-视觉统一思维链推理框架**
 

@@ -1,6 +1,6 @@
 # leocavalcante/pls
 
-⭐ 13 · TypeScript · BSD-3-Clause · 推送 2026-02-03 · [GitHub](https://github.com/leocavalcante/pls) · 个人维护
+⭐ 14 · TypeScript · BSD-3-Clause · 推送 2026-02-03 · [GitHub](https://github.com/leocavalcante/pls) · 个人维护
 
 **面向 AI 编程代理的 PHP 语言服务器（LSP 3.17）**
 

@@ -1,6 +1,6 @@
 # nexaforgelab/english-skill
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/nexaforgelab/english-skill) · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/nexaforgelab/english-skill) · 组织维护 · 中文 README
 
 **面向 AI Agent/提示工程的 100 个开源英语学习技能库**
 

@@ -1,6 +1,6 @@
 # microsoft/llmail-inject-challenge
 
-⭐ 29 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/microsoft/llmail-inject-challenge) · [官网](https://arxiv.org/abs/2506.09956) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/llmail-inject-challenge) · [官网](https://arxiv.org/abs/2506.09956) · 组织维护
 
 **LLMail-Inject 提示注入攻防挑战赛的实现代码与数据分析**
 

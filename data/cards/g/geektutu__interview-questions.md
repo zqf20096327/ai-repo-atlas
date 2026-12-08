@@ -1,6 +1,6 @@
 # geektutu/interview-questions
 
-⭐ 1,151 · Jupyter Notebook · 推送 2026-09-05 · [GitHub](https://github.com/geektutu/interview-questions) · [官网](https://geektutu.com/post/qa-ml.html) · 个人维护 · 中文 README
+⭐ 1,150 · Jupyter Notebook · 推送 2026-09-05 · [GitHub](https://github.com/geektutu/interview-questions) · [官网](https://geektutu.com/post/qa-ml.html) · 个人维护 · 中文 README
 
 **机器学习/深度学习/Python/Go 面试笔试题整理仓库**
 

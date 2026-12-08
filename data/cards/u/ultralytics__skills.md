@@ -1,6 +1,6 @@
 # ultralytics/skills
 
-⭐ 47 · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护 · 中文 README
+⭐ 50 · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护 · 中文 README
 
 **给 AI 编码代理提供 YOLO 计算机视觉全流程技能文档**
 

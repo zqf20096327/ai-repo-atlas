@@ -1,6 +1,6 @@
 # Comfy-Org/ComfyUI
 
-⭐ 150,240 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · 组织维护
+⭐ 150,403 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · 组织维护
 
 **面向视觉创作者的节点式扩散模型生成引擎与后端**
 

@@ -1,6 +1,6 @@
 # microsoft/copilot-studio-gallery
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/copilot-studio-gallery) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/copilot-studio-gallery) · 组织维护
 
 **Copilot Studio 智能体与工作流方案的社区画廊站点**
 

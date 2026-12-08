@@ -1,6 +1,6 @@
 # gridctl/gridctl
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
+⭐ 47 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
 
 **给开发者用版本管理文件声明并统一网关化 MCP 服务器的工具**
 

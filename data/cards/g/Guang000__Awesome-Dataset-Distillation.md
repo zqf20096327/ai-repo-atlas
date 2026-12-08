@@ -1,6 +1,6 @@
 # Guang000/Awesome-Dataset-Distillation
 
-⭐ 1,986 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Guang000/Awesome-Dataset-Distillation) · [官网](https://guang000.github.io/Awesome-Dataset-Distillation/) · 个人维护
+⭐ 1,987 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Guang000/Awesome-Dataset-Distillation) · [官网](https://guang000.github.io/Awesome-Dataset-Distillation/) · 个人维护
 
 **数据集蒸馏领域论文策展清单（awesome-list）**
 

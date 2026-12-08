@@ -1,6 +1,6 @@
 # MinghuiChen43/awesome-trustworthy-deep-learning
 
-⭐ 394 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
+⭐ 394 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
 
 **可信深度学习研究论文清单：按攻击/防御等主题持续更新**
 

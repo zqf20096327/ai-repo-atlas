@@ -1,6 +1,6 @@
 # CCOSTAN/Home-AssistantConfig
 
-⭐ 5,339 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
+⭐ 5,340 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
 
 **公开的 Home Assistant 家庭自动化配置参考，供浏览与借鉴**
 

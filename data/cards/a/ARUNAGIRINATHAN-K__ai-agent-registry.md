@@ -1,6 +1,6 @@
 # ARUNAGIRINATHAN-K/ai-agent-registry
 
-⭐ 359 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry) · [官网](https://openagentregistry.vercel.app/) · 个人维护
+⭐ 360 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry) · [官网](https://openagentregistry.vercel.app/) · 个人维护
 
 **收录 500+ AI agent 与框架的开源发现目录**
 

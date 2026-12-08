@@ -1,6 +1,6 @@
 # ZhuLinsen/alphasift
 
-⭐ 689 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhuLinsen/alphasift) · [官网](https://alphasift.zhulinsen.tech/) · 个人维护 · 中文 README
+⭐ 704 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ZhuLinsen/alphasift) · [官网](https://alphasift.zhulinsen.tech/) · 个人维护 · 中文 README
 
 **个人投资者的 AI 量化选股引擎，附公开验真账本**
 

@@ -1,6 +1,6 @@
 # radionets-project/radionets
 
-⭐ 20 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/radionets-project/radionets) · [官网](https://radionets.readthedocs.io/en/latest/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/radionets-project/radionets) · [官网](https://radionets.readthedocs.io/en/latest/) · 组织维护
 
 **用卷积神经网络重建射电干涉数据的深度学习框架**
 

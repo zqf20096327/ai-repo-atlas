@@ -1,6 +1,6 @@
 # mathworks/MATLAB-Simulink-Challenge-Project-Hub
 
-⭐ 2,294 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub) · 组织维护
+⭐ 2,297 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub) · 组织维护
 
 **为本科生/研究生提供 MATLAB+Simulink 挑战课题清单**
 

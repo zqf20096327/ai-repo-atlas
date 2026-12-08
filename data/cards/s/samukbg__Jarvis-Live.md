@@ -1,6 +1,6 @@
 # samukbg/Jarvis-Live
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/samukbg/Jarvis-Live) · [官网](https://jarvis-live.xyz) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/samukbg/Jarvis-Live) · [官网](https://jarvis-live.xyz) · 个人维护
 
 **自托管实时语音 AI 助手：照片级虚拟形象+委派编码 Agent 执行任务**
 

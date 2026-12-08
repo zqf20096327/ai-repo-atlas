@@ -1,6 +1,6 @@
 # stephanecharette/DarkMark
 
-⭐ 234 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/stephanecharette/DarkMark) · [官网](https://www.ccoderun.ca/darkmark/Summary.html) · 个人维护
+⭐ 233 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/stephanecharette/DarkMark) · [官网](https://www.ccoderun.ca/darkmark/Summary.html) · 个人维护
 
 **为 Darknet/YOLO 标注图像的 C++ 桌面工具**
 

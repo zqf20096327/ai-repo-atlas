@@ -1,6 +1,6 @@
 # preloop/preloop
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
+⭐ 97 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
 **AI Agent 控制平面：统一治理工具与模型调用、成本与审批**
 

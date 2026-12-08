@@ -1,6 +1,6 @@
 # lucidrains/BS-RoFormer
 
-⭐ 1,047 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucidrains/BS-RoFormer) · 个人维护
+⭐ 1,049 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucidrains/BS-RoFormer) · 个人维护
 
 **音乐源分离模型 BS-RoFormer 的 PyTorch 实现**
 

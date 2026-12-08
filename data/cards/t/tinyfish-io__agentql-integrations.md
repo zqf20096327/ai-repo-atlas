@@ -1,6 +1,6 @@
 # tinyfish-io/agentql-integrations
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tinyfish-io/agentql-integrations) · [官网](https://docs.agentql.com/integrations) · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tinyfish-io/agentql-integrations) · [官网](https://docs.agentql.com/integrations) · 组织维护
 
 **AgentQL 与自动化工作流和 AI agent 框架的集成集合**
 

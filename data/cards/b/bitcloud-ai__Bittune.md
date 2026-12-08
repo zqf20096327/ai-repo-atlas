@@ -1,6 +1,6 @@
 # bitcloud-ai/Bittune
 
-⭐ 584 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/bitcloud-ai/Bittune) · 组织维护 · 中文 README
+⭐ 598 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/bitcloud-ai/Bittune) · 组织维护 · 中文 README
 
 **在你自己的 GPU 上部署、压测、调优 vLLM/SGLang 的本地 Agent**
 

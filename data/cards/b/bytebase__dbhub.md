@@ -1,6 +1,6 @@
 # bytebase/dbhub
 
-⭐ 4,075 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bytebase/dbhub) · [官网](https://dbhub.ai) · 组织维护
+⭐ 4,088 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bytebase/dbhub) · [官网](https://dbhub.ai) · 组织维护
 
 **轻量数据库 MCP 服务器，让 AI 客户端连接查询多种数据库**
 

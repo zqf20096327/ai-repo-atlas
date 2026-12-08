@@ -1,6 +1,6 @@
 # mashhq/mash
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mashhq/mash) · [官网](https://getmash.io/) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mashhq/mash) · [官网](https://getmash.io/) · 组织维护
 
 **给编码 agent 用户聚合检索多工具聊天历史的本地搜索工具**
 

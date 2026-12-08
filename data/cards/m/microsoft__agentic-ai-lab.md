@@ -1,6 +1,6 @@
 # microsoft/agentic-ai-lab
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2025-12-12 · [GitHub](https://github.com/microsoft/agentic-ai-lab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Azure AI Foundry 与 AI Agent 开发实战工作坊（教程/实验仓库）**
 
@@ -11,7 +11,7 @@ Microsoft 维护的端到端动手实验仓库，以渐进式 Jupyter Notebook �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Xz3r0-M/ComfyUI-Xz3r0-Nodes
 
-⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Xz3r0-M/ComfyUI-Xz3r0-Nodes) · [官网](https://xz3r0-m.github.io/ComfyUI-Xz3r0-Nodes/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Xz3r0-M/ComfyUI-Xz3r0-Nodes) · [官网](https://xz3r0-m.github.io/ComfyUI-Xz3r0-Nodes/) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点集：工作流基础功能节点与多媒体数据中枢 XDataHub**
 

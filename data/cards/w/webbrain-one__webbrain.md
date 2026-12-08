@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,858 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
+⭐ 1,869 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
-**给浏览器用户的侧栏 AI 代理：读页面、填表单、自动执行多步任务**
+**面向浏览器用户的 AI 代理扩展：读页问答并自动执行网页任务**
 
-WebBrain 是运行在 Chrome/Firefox/Edge 侧栏的浏览器扩展，内置 AI 代理：通过无障碍树读取页面文本、链接、表单、表格与 PDF，并可点击、输入、滚动、上传下载完成多步任务（最多 195 步的工具循环）。三种模式控制代理权限：Ask 只读回答，Act 操作页面，Dev 增加源码/控制台/网络诊断与可回退编辑。模型由用户选择：默认托管模型 WebBrain Compass 1.0 免配置，也支持本地 OpenAI 兼容服务器（llama.cpp、Ollama、vLLM 等）或各家云端 API，Chromium 上内置 154 张 provider 卡片。从 Chrome/Firefox/Edge 商店安装，或从源码加载。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展（monorepo），在侧边栏内置 AI 代理：可读取当前页面回答问题（Ask），或代用户点击、输入、导航、填表完成多步任务（Act/Dev）。模型由用户选择：托管默认、本地 OpenAI 兼容服务器（llama.cpp/Ollama 等）或云 API，内置 155 个供应商卡片。支持计划审批、可保存工作流、定时与轮询任务、按标签页会话。安装来自各浏览器商店或源码加载；Firefox 永久安装需签名。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ WebBrain 是运行在 Chrome/Firefox/Edge 侧栏的浏览器扩展，内置 AI �
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式权限控制，支持 /ask、/act、/dev 前缀指定
-- 本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器接入，自动检测上下文窗口并自动压缩
-- Vision 模式以截图坐标操作页面，只回传变化区域
-- 保存工作流、定时任务 /schedule 与页面轮询 /watch
+- Ask/Act/Dev 三种模式控制代理可执行的操作范围
+- 自选模型：本地 llama.cpp/Ollama/vLLM 服务器、云 API 或托管默认
+- 成功运行可编译为可复用、可导出的工作流；支持 /schedule 定时与 /watch 轮询
+- 基于可访问性树读取页面，含 Vision 截图坐标操作模式
 
 ## 适用场景
 
-- 让代理总结当前页面、提取定价相关链接
-- 让代理自动填表单、点按钮完成网页操作
-- 轮询监控某个页面，条件满足时自动执行动作
-- 把一次成功的操作保存为可复用工作流
+- 让 AI 总结当前页面或提取页面中的链接
+- 自动填写表单、导航并完成多步网页操作
+- 将一次成功的操作保存为可重跑的工作流
+- 定时或轮询监控页面变化并触发动作
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L26: type, and navigate its way through. It runs on the model you choose — a local
 > L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
+> L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
+> L126: Settings → Models → LLM ships **155 built-in provider cards on Chromium** (154 on Firefox),
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6a85f352cd46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `eb0735bd9112` · [字段定义](../../DATASET.md)*

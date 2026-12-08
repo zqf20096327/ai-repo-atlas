@@ -1,6 +1,6 @@
 # trymirai/uzu
 
-⭐ 3,553 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
+⭐ 3,574 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
 
 **本地 LLM 推理引擎：在苹果芯片等设备上运行模型推理**
 

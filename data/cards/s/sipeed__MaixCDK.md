@@ -1,6 +1,6 @@
 # sipeed/MaixCDK
 
-⭐ 143 · C · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/sipeed/MaixCDK) · [官网](https://wiki.sipeed.com/maixcdk/) · 组织维护 · 中文 README
+⭐ 144 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/sipeed/MaixCDK) · [官网](https://wiki.sipeed.com/maixcdk/) · 组织维护 · 中文 README
 
 **嵌入式 C/C++ 开发套件：在 Maix 板上快速构建 AI 视觉/听觉应用**
 

@@ -1,6 +1,6 @@
 # MochiDiffusion/MochiDiffusion
 
-⭐ 7,976 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) · 组织维护 · 中文 README
+⭐ 7,977 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) · 组织维护 · 中文 README
 
 **Mac 本地原生运行 Stable Diffusion 与 FLUX.2 Klein 的图像生成应用**
 

@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D-CSR
 
-⭐ 54 · Python · 推送 2026-12-02 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-CSR) · [官网](https://aigcsi.cn) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-CSR) · [官网](https://aigcsi.cn) · 个人维护 · 中文 README
 
 **ComfyUI 四节点插件：把视频里的人物/场景替换成新角色/环境**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

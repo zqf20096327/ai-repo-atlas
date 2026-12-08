@@ -1,6 +1,6 @@
 # juspay/xyne-spaces
 
-⭐ 837 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/juspay/xyne-spaces) · [官网](https://xyne.ai) · 组织维护
+⭐ 838 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/juspay/xyne-spaces) · [官网](https://xyne.ai) · 组织维护
 
 **企业与 agent 协作的上下文层平台：统一接入、检索与代理执行**
 

@@ -1,6 +1,6 @@
 # henriquegpb/codestatus
 
-⭐ 12 · Swift · MIT · 推送 2026-09-11 · [GitHub](https://github.com/henriquegpb/codestatus) · [官网](https://codestatus.dev) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2026-09-11 · [GitHub](https://github.com/henriquegpb/codestatus) · [官网](https://codestatus.dev) · 个人维护
 
 **菜单栏应用：追踪 Claude Code/Codex 会话状态并提醒**
 

@@ -1,6 +1,6 @@
 # microblink/blinkid-android
 
-⭐ 468 · Kotlin · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/microblink/blinkid-android) · [官网](http://microblink.github.io/blinkid-android/) · 组织维护
+⭐ 469 · Kotlin · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/microblink/blinkid-android) · [官网](http://microblink.github.io/blinkid-android/) · 组织维护
 
 **面向 Android 原生应用的 AI 证件扫描与数据提取 SDK**
 

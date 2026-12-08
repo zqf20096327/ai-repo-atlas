@@ -1,6 +1,6 @@
 # blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide
 
-⭐ 28 · 推送 2026-12-02 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 37 · 推送 2026-12-02 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向全球团队：用 USDT 充值的虚拟卡支付 AWS 与 AI API 账单的指南**
 

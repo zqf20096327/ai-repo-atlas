@@ -1,6 +1,6 @@
 # jutsuhq/kawarimi-local-character-swap
 
-⭐ 7 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jutsuhq/kawarimi-local-character-swap) · [官网](https://jutsustudio.com/kawarimi/) · 组织维护
+⭐ 8 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jutsuhq/kawarimi-local-character-swap) · [官网](https://jutsustudio.com/kawarimi/) · 组织维护
 
 **本地 GPU 视频角色替换工具：单张图换掉视频中人物**
 

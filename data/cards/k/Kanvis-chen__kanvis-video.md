@@ -1,6 +1,6 @@
 # Kanvis-chen/kanvis-video
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Kanvis-chen/kanvis-video) · [官网](https://kanvis-chen.github.io/kanvis-homepage/open/?tab=workbench) · 个人维护 · 中文 README
+⭐ 60 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Kanvis-chen/kanvis-video) · [官网](https://kanvis-chen.github.io/kanvis-homepage/open/?tab=workbench) · 个人维护 · 中文 README
 
 **给内容创作者：把中文长文变成可导演、可编辑的视频项目流水线**
 

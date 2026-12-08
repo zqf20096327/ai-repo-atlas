@@ -1,6 +1,6 @@
 # project-ryoma/ryoma
 
-⭐ 404 · Python · Apache-2.0 · 推送 2026-02-01 · [GitHub](https://github.com/project-ryoma/ryoma) · [官网](https://project-ryoma.github.io/ryoma/) · 组织维护
+⭐ 403 · Python · Apache-2.0 · 推送 2026-02-01 · [GitHub](https://github.com/project-ryoma/ryoma) · [官网](https://project-ryoma.github.io/ryoma/) · 组织维护
 
 **面向数据分析/工程/可视化的 AI 数据 Agent 框架**
 

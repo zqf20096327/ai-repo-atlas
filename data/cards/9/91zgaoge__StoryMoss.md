@@ -1,6 +1,6 @@
 # 91zgaoge/StoryMoss
 
-⭐ 82 · Rust · 推送 2026-12-06 · [GitHub](https://github.com/91zgaoge/StoryMoss) · [官网](https://storymoss.top) · 个人维护 · 中文 README
+⭐ 82 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/91zgaoge/StoryMoss) · [官网](https://storymoss.top) · 个人维护 · 中文 README
 
 **给小说作者的 AI 导演式桌面创作软件，管理资产并生成续写**
 

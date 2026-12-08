@@ -1,6 +1,6 @@
 # JuliusBrussee/caveman
 
-⭐ 125,243 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/JuliusBrussee/caveman) · [官网](https://docs.caveman.so/caveman) · 个人维护
+⭐ 125,462 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/JuliusBrussee/caveman) · [官网](https://docs.caveman.so/caveman) · 个人维护
 
 **给编程 agent 减少读写 token 的技能与本地代理**
 

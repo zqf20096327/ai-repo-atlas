@@ -1,6 +1,6 @@
 # JamieLivingstone/ArchStudio
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JamieLivingstone/ArchStudio) · [官网](https://archstudio.app) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JamieLivingstone/ArchStudio) · [官网](https://archstudio.app) · 个人维护
 
 **理解系统架构的架构图编辑器，AI 改动可像 PR 逐条审阅**
 

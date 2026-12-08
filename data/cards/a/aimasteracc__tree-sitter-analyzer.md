@@ -1,6 +1,6 @@
 # aimasteracc/tree-sitter-analyzer
 
-⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aimasteracc/tree-sitter-analyzer) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aimasteracc/tree-sitter-analyzer) · 组织维护
 
 **为 AI 编码代理提供跨语言代码结构分析服务的 MCP 服务器**
 

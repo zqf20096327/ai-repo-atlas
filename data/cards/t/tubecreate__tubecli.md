@@ -1,6 +1,6 @@
 # tubecreate/tubecli
 
-⭐ 177 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tubecreate/tubecli) · [官网](https://tubecli.app) · 组织维护 · 中文 README
+⭐ 177 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tubecreate/tubecli) · [官网](https://tubecli.app) · 组织维护 · 中文 README
 
 **自托管多 Agent 团队：自动做视频、操作浏览器、部署网站**
 

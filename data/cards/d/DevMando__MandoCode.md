@@ -1,6 +1,6 @@
 # DevMando/MandoCode
 
-⭐ 19 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
+⭐ 19 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
 
 **基于 Ollama 的 .NET 终端 AI 编码助手，多 agent 协作**
 

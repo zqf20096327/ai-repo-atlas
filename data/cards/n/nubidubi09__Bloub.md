@@ -1,6 +1,6 @@
 # nubidubi09/Bloub
 
-⭐ 10 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
 
 **驻留 Mac 刘海区的主动式 AI 助手，含浏览器与 agent 模式**
 

@@ -1,6 +1,6 @@
 # n-kostadinov/yfinance-agent-mcp
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/n-kostadinov/yfinance-agent-mcp) · [官网](https://n-kostadinov.github.io/yfinance-agent-mcp/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/n-kostadinov/yfinance-agent-mcp) · [官网](https://n-kostadinov.github.io/yfinance-agent-mcp/) · 个人维护
 
 **给 AI 交易研究 agent 提供只读 Yahoo Finance 行情数据的 MCP 服务器**
 

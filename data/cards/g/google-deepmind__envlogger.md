@@ -1,6 +1,6 @@
 # google-deepmind/envlogger
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-deepmind/envlogger) · 组织维护
+⭐ 138 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/envlogger) · 组织维护
 
 **给强化学习研究者记录环境交互轨迹的工具**
 

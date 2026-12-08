@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-SimulMT
 
-⭐ 307 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-SimulMT) · 组织维护 · 中文 README
+⭐ 306 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-SimulMT) · 组织维护 · 中文 README
 
 **腾讯混元中英双向实时同声传译模型，边听边译并保留说话人音色**
 

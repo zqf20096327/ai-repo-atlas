@@ -1,6 +1,6 @@
 # TabularisDB/tabularis
 
-⭐ 5,622 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
+⭐ 5,629 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
 
 **开源桌面 SQL 工作台，内置 MCP 服务器供 AI agent 读库查询**
 

@@ -1,6 +1,6 @@
 # lucidrains/PENNe-pytorch
 
-⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/PENNe-pytorch) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/PENNe-pytorch) · 个人维护
 
 **PENNe 等变神经网络的 PyTorch 实现（wip）**
 

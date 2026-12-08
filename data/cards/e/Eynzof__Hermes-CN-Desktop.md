@@ -1,6 +1,6 @@
 # Eynzof/Hermes-CN-Desktop
 
-⭐ 1,953 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
+⭐ 1,954 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
 
 **Hermes Agent 中文社区的桌面客户端，管理本地 Agent 内核**
 

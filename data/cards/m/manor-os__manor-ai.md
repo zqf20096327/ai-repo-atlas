@@ -1,6 +1,6 @@
 # manor-os/manor-ai
 
-⭐ 133 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护 · 中文 README
+⭐ 134 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护 · 中文 README
 
 **给中小团队的自托管 AI agent 工作台：带审批与审计**
 

@@ -1,6 +1,6 @@
 # revolover00/scenelingo
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/revolover00/scenelingo) · [官网](https://t.me/SceneLingoo_bot) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/revolover00/scenelingo) · [官网](https://t.me/SceneLingoo_bot) · 个人维护
 
 **面向语言学习者的 Telegram 机器人：按 CEFR 等级推送电影片段学语言**
 

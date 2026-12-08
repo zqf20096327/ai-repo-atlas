@@ -1,6 +1,6 @@
 # convertigo/convertigo
 
-⭐ 396 · Java · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/convertigo/convertigo) · [官网](https://www.convertigo.com) · 组织维护
+⭐ 397 · Java · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/convertigo/convertigo) · [官网](https://www.convertigo.com) · 组织维护
 
 **低代码/无代码全栈企业应用构建与自托管平台**
 

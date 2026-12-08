@@ -1,6 +1,6 @@
 # matheusmongarde/pagecraft
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
+⭐ 72 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
 
 **在 Claude Code/Codex 内运行的落地页可视化编辑器**
 

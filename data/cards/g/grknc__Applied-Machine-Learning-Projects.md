@@ -1,6 +1,6 @@
 # grknc/Applied-Machine-Learning-Projects
 
-⭐ 37 · Jupyter Notebook · 推送 2026-02-23 · [GitHub](https://github.com/grknc/Applied-Machine-Learning-Projects) · 个人维护
+⭐ 38 · Jupyter Notebook · 推送 2026-02-23 · [GitHub](https://github.com/grknc/Applied-Machine-Learning-Projects) · 个人维护
 
 **面向训练营学员的经典机器学习项目模板与实例目录（25 例/8 行业）**
 

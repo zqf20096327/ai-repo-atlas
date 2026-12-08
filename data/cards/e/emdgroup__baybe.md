@@ -1,6 +1,6 @@
 # emdgroup/baybe
 
-⭐ 540 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emdgroup/baybe) · [官网](https://emdgroup.github.io/baybe/) · 组织维护
+⭐ 540 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emdgroup/baybe) · [官网](https://emdgroup.github.io/baybe/) · 组织维护
 
 **科研与工程人员的贝叶斯实验设计（DOE）工具箱**
 

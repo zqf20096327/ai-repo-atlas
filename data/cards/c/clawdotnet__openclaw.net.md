@@ -1,6 +1,6 @@
 # clawdotnet/openclaw.net
 
-⭐ 541 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/clawdotnet/openclaw.net) · [官网](https://www.agentqi.dev) · 组织维护 · 中文 README
+⭐ 541 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/clawdotnet/openclaw.net) · [官网](https://www.agentqi.dev) · 组织维护 · 中文 README
 
 **.NET 自托管 AI agent 运行时，带桌面伴侣应用**
 

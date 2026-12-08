@@ -1,6 +1,6 @@
 # Eignex/kumulant
 
-⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Eignex/kumulant) · [官网](https://eignex.com/docs/kumulant) · 组织维护
+⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Eignex/kumulant) · [官网](https://eignex.com/docs/kumulant) · 组织维护
 
 **Kotlin 多平台流式机器学习库：在线回归、bandit 与流式统计**
 

@@ -1,6 +1,6 @@
 # ZhijunBioinf/Teaching_MachineLearning-and-DataMining
 
-⭐ 48 · Jupyter Notebook · 推送 2025-12-11 · [GitHub](https://github.com/ZhijunBioinf/Teaching_MachineLearning-and-DataMining) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向生信初学者的 Python 机器学习实验教学课程**
 

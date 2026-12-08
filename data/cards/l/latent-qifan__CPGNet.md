@@ -1,6 +1,6 @@
 # latent-qifan/CPGNet
 
-⭐ 11 · Python · 推送 2026-06-01 · [GitHub](https://github.com/latent-qifan/CPGNet) · [官网](https://arxiv.org/abs/2603.30008) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-06-01 · [GitHub](https://github.com/latent-qifan/CPGNet) · [官网](https://arxiv.org/abs/2603.30008) · 个人维护 · 中文 README
 
 **RGB-偏振条件引导的伪装目标检测框架**
 

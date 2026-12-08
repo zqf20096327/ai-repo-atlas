@@ -1,6 +1,6 @@
 # salir-se/prompt-studio
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/salir-se/prompt-studio) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/salir-se/prompt-studio) · 个人维护
 
 **面向 AI agent 的可视化提示词构建与验证工作台**
 

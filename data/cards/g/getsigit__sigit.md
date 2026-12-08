@@ -1,6 +1,6 @@
 # getsigit/sigit
 
-⭐ 64 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://zed.dev/acp/agent/sigit) · 组织维护
+⭐ 67 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://zed.dev/acp/agent/sigit) · 组织维护
 
 **在本地设备上运行推理的模块化编码 Agent**
 

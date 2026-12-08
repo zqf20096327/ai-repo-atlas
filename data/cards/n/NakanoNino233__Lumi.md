@@ -1,6 +1,6 @@
 # NakanoNino233/Lumi
 
-⭐ 37 · Swift · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/NakanoNino233/Lumi) · [官网](https://github.com/NakanoNino233/Lumi/releases/latest) · 个人维护 · 中文 README
+⭐ 36 · Swift · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/NakanoNino233/Lumi) · [官网](https://github.com/NakanoNino233/Lumi/releases/latest) · 个人维护 · 中文 README
 
 **原生 iOS/Android AI 好友应用：自定义人设、本地记忆与朋友圈**
 
