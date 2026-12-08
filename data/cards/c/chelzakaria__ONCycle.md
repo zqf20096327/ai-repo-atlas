@@ -44,13 +44,13 @@ ONCycle 是一个火车延误追踪平台：实时查看列车延误状态、浏
 
 ```mermaid
 xychart-beta
-    title "chelzakaria/ONCycle 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "chelzakaria/ONCycle 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-07 11 → 2026-12-07 10（-1）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

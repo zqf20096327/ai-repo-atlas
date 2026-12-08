@@ -45,13 +45,13 @@ DFDetect 提供面向静态照片的换脸痕迹检测：网页端支持图片�
 
 ```mermaid
 xychart-beta
-    title "aaronchong888/DeepFake-Detect 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 161 --> 165
-    line [162, 164, 164]
+    title "aaronchong888/DeepFake-Detect 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 163 --> 165
+    line [164, 164]
 ```
 
-2026-11-07 162 → 2026-12-07 164（+2）
+2026-11-08 164 → 2026-12-08 164（+0）
 
 
 ---

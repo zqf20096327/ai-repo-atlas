@@ -45,12 +45,12 @@ CodeSentinel 是一个多智能体代码审查系统：将粘贴的代码或 Git
 ```mermaid
 xychart-beta
     title "prisha-singla-dev/multi-agent-code-review 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

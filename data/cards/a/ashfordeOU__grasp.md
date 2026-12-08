@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/ashfordeOU/grasp) · [官网](https://ashfordeou.github.io/grasp) · 个人维护
 
-**代码架构分析与可视化套件，含 150 工具 MCP 服务器**
+**给开发者的代码架构可视化与 150 工具 MCP 服务器**
 
-面向开发者的代码架构分析套件：将 GitHub/GitLab 仓库或本地代码库解析为依赖图、架构图等 10 种视图，支持 35 种语言（tree-sitter AST）。核心交付形态包括浏览器端两个 HTML 文件（零安装、零数据收集）、npm 分发的 MCP 服务器（150 工具，供 Claude Code、Cursor 等 agent 调用获取仓库上下文）、IDE 扩展与浏览器扩展。附加能力：OSV.dev 等多源漏洞扫描、DORA 指标、SQLite+Kuzu 持久化存储、文档摄入的多模态知识图谱（PDF/OCR/音视频，本地 Whisper）。AI 聊天面板支持 11 个提供商，默认关闭。
+Grasp 将 GitHub/GitLab 仓库或本地代码目录转换为交互式架构图，基于 tree-sitter AST 分析生成依赖图、安全扫描、DORA 指标、ORM 追踪与 git 变更影响等。以多种形态分发：两个 HTML 文件组成的浏览器应用（零安装、代码不出本机）、npm 全局安装的 CLI 与 MCP 服务器（供 Claude Code/Cursor 等 agent 调用）、VS Code/JetBrains 插件及 Chrome/Firefox 浏览器扩展。内置多 LLM 聊天层（默认关闭，API key 仅存 localStorage），支持本地 Ollama 自动探测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 150 个 MCP 工具 + 8 Resources + 2 Prompts，供 MCP 兼容 agent 获取仓库上下文
-- 浏览器端零安装运行：两个 HTML 文件，代码不离本机
-- 35 语言 tree-sitter AST 分析，10 种图视图、11 种导出格式
-- 多模态知识图谱：摄入 PDF/DOCX/图像 OCR/音视频并支持带引用的自然语言问答
+- 150 个 MCP 工具 + 8 Resources + 2 Prompts，支持 35 种语言分析
+- 浏览器端零安装运行，代码不离开本机、无账号无 cookie
+- 多模态知识图谱：摄取 PDF/DOCX/图片 OCR/音视频（本地 Whisper）并入图查询
+- 供应链安全：OSV.dev 依赖 CVE 扫描、SBOM/SARIF 生成、SLSA L2 npm 溯源
 
 ## 适用场景
 
-- 接手新团队时快速生成代码库架构图与风险热点
-- 让 Claude Code/Cursor 等 AI 助手通过 MCP 获取精简仓库上下文
-- 扫描依赖 CVE、生成 SBOM/SARIF 做安全审查
-- 跨团队仓库健康度与 DORA 指标看板
+- 接手新团队代码库时快速生成架构地图与热点定位
+- 让 Claude Code/Cursor 等 AI agent 通过 MCP 工具读取仓库上下文
+- 安全审查：扫描依赖 CVE、生成 SBOM/SARIF 报告
+- 工程管理者跨仓库查看 DORA 指标与技术债务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L54: **Grasp** turns any GitHub or GitLab repository — cloud or self-hosted — or local codebase into an interactive arch
-> L94: |MCP-native — works with Claude Code, Cursor, Copilot, Continue, etc.|✅ 150 tools, 8 Resources, 2 Prompts|
-> L183: |**Claude Code**|`claude mcp add grasp -- npx -y grasp-mcp-server`|Native MCP — all 150 tools + 8 Resources + 2 Pr
+> L48: **Grasp** turns any GitHub or GitLab repository — cloud or self-hosted — or local codebase into an interactive arch
+> L62: |**11 AI providers** *(+ unlimited via routers)*|Direct: Anthropic Claude (3 models), OpenAI (GPT-4o + o-series), G
+> L88: |MCP-native — works with Claude Code, Cursor, Copilot, Continue, etc.|✅ 150 tools, 8 Resources, 2 Prompts|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ashfordeOU/grasp 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 29 --> 35
-    line [30, 31, 32, 33, 34, 34]
+    title "ashfordeOU/grasp 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34, 34]
 ```
 
-2026-11-07 30 → 2026-12-07 34（+4）
+2026-11-08 31 → 2026-12-08 34（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `504483a0e92f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `cef28ec0ac49` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kobar-Project/KoBar 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 94 --> 98
-    line [95, 97, 97]
+    title "Kobar-Project/KoBar 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 96 --> 98
+    line [97, 97]
 ```
 
-2026-11-07 95 → 2026-12-07 97（+2）
+2026-11-08 97 → 2026-12-08 97（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "streamient/streamient 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 48]
+    title "streamient/streamient 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
 ```
 
-2026-11-07 49 → 2026-12-07 48（-1）
+2026-11-08 48 → 2026-12-08 48（+0）
 
 
 ---

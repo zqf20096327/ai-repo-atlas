@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NJUIS-Students/NJUIS-Students.github.io 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 151 --> 161
-    line [152, 158, 159, 160, 160]
+    title "NJUIS-Students/NJUIS-Students.github.io 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160, 160]
 ```
 
-2026-11-07 152 → 2026-12-07 160（+8）
+2026-11-08 158 → 2026-12-08 160（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 35 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
-**开源桌面 AI agent 应用，接入自有 AI 账号处理代码、文件与网络任务**
+**开源桌面 AI 代理：接 Copilot/ChatGPT/API/本地模型执行任务**
 
-面向终端用户的原生桌面 AI agent 应用（Windows/macOS/Linux，C#/.NET + Avalonia），可执行代码修改、shell 命令、文件与网络任务，并支持 Android/移动网页伴侣端接续对话。模型接入方式包括 GitHub Copilot、ChatGPT 计划登录、API 提供商（OpenRouter、Microsoft Foundry 等）或本地模型（Ollama、LM Studio）；agent 运行时由 GitHub Copilot SDK 提供，即使使用其他模型提供商，Copilot 运行时仍执行 agent。支持 MCP 连接器、图像生成、技能与记忆、工具审批（含可选的 Copilot 本地 OS 沙箱）。桌面包自包含，无需 .NET SDK 安装。
+基于 C#/.NET 与 Avalonia 的桌面代理应用，支持 Windows、macOS 与 Linux，另有 Android 伴生客户端与移动网页端。用户可让代理处理代码、文件、文档与网页任务，并通过项目、skills、自定义代理与 memories 组织上下文；支持流式回复、工具活动展示、MCP 连接器、图像生成、后台任务与手机续接会话。代理运行时由 Microsoft Copilot SDK 提供；会话与设置存于本地，但模型请求可向所用服务发送上下文；可执行命令与修改文件，需用户审批与备份。
 
 ## 筛选速览
 
@@ -20,39 +20,41 @@
 
 ## 能力要点
 
-- 多接入路径：GitHub Copilot、ChatGPT 计划登录、API 提供商、本地模型（Ollama/LM Studio）
-- Copilot SDK 提供 agent 运行时，流式回复、推理与工具活动可见
-- Android APK 与移动网页/PWA 伴侣端接续桌面对话
-- MCP 连接器、技能/自定义 agent/记忆、项目组织与工具审批控制
+- 接入 GitHub Copilot、ChatGPT 登录、API 提供商（OpenRouter、Microsoft Foundry）与本地模型（Ollama、LM Studio）
+- MCP 连接器与插件、图像生成、后台任务、Android 伴生客户端续接会话
+- 通过 skills、自定义代理与 memories 复用上下文；工具审批与 Copilot 本地 OS 沙箱
+- Windows-only 桌面 UI 自动化与嵌入式浏览器等计算机使用工具
 
 ## 适用场景
 
-- 在桌面上用对话方式完成代码修改、shell 命令与文件任务
-- 用已有 Copilot 或 ChatGPT 订阅驱动本地 agent，不另付 API 费用
-- 在手机上继续桌面端开始的对话任务
+- 用已有的 Copilot 订阅或 API key 在桌面执行代码与文件任务
+- 从手机继续桌面上的对话与后台任务
+- 通过 MCP 连接器接入自己选用的服务
+- 搭配 Ollama 或 LM Studio 的本地模型运行代理
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: Work on code, files, documents and the web, and pick up a task from your phone.
-> L6: Bring GitHub Copilot, a ChatGPT plan, an API key or a local model. Lumi is a
-> L9: The GitHub Copilot SDK supplies the agent runtime.
+> L3: **The open-source agent for your desktop. It works with the AI you already have.**
+> L7: native desktop application for **Windows, macOS and Linux**, built with C#/.NET
+> L8: and Avalonia, with an Android and mobile web companion.
+> L9: The Microsoft Copilot SDK, formerly the GitHub Copilot SDK, supplies the agent runtime.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "adirh3/Lumi 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 8 --> 37
-    line [10, 28, 29, 30, 31, 32, 33, 34, 33, 32, 33, 34, 35]
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 27 --> 36
+    line [28, 29, 30, 31, 32, 33, 34, 33, 32, 33, 34, 35, 35]
 ```
 
-2026-11-02 10 → 2026-12-07 35（+25）
+2026-11-08 28 → 2026-12-08 35（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `434747cbe1c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1930575f0701` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
 
-**中英双语 ML/LLM 学习与面试准备笔记站**
+**中英双语 ML/LLM 学习笔记站：带图示与代码练习**
 
-个人维护的中英双语 ML/LLM 学习笔记静态站点：内容覆盖模型原理（Transformer/BERT/CLIP）、训练与后训练（PPO/RLHF）、推理、RAG、深度强化学习、技术史与求职笔记，配分步图解、代码练习与项目走查。按新手入门、学习计划、面试速览等路线组织，阅读进度保存在浏览器本地。提供面向 Claude Code/Codex 等 agent 的面试陪练技能（npx 安装），可用 Python 3.12 从源码本地构建运行。内容采用 CC BY 4.0（笔记）与 MIT（代码）许可。
+一个免费开放阅读的双语（英文/中文）机器学习与语言模型笔记网站，内容覆盖 Transformer 原理、训练与后训练、推理与服务、检索、Agent 与生产系统等，配有分步图示、自检题与代码练习。面向 ML 初学者、面试备考者与想深入单一主题的读者，按'入门路线/主题路线/技术时间线'组织阅读路径。本地以 Python 3.12 脚本构建静态站点即可运行，无需数据库；笔记为 CC BY 4.0，代码为 MIT。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 中英双语对照笔记，站点内一键切换语言
-- 配套 AI agent 面试陪练技能，逐题反馈与弱项记录
-- 路线化学习：入门、学习计划、面试速览、自测
-- 含分步图解、代码练习与 143 条带出处的技术史里程碑
+- 分步图示与 worked examples 连接原理阅读与代码实现
+- 按读者目标组织入门路线、主题路线与技术时间线
+- 每篇笔记带反馈入口，社区 PR 需非作者 CODEOWNER 审查
+- 自建检查脚本：单元测试、泄漏检查与双语一致性校验
 
 ## 适用场景
 
-- 系统学习 ML/LLM 基础与后训练等内容
-- 面试前按角色快速复习 ML/LLM 与算法
-- 让 AI agent 陪练模拟面试并追踪弱项
+- 零基础入门机器学习并动手训练一个小模型
+- 对照自检题复习准备机器学习/LLM 面试
+- 按顺序系统学习 Transformer、后训练或推理服务
+- 本地构建站点离线阅读全部笔记
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3: **ML / LLM notes for learning, building, and interview preparation.**
-> L50: - **Engineering practice** — Recommendation, RAG, and post-training systems: how data, training, serving, and evalu
+> L3: **Bilingual notes on ML and language models.** Work through a training step on paper, follow a token through a Trans
+> L27: - **How models learn:** Training basics · Deep RL · Post-training · LLM-as-a-Judge
+> L48: These are working notes, not an official curriculum. We share public knowledge, never company-specific material. No
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tianyi-zhang-02/cooking-agi 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 26 --> 37
-    line [27, 35, 36, 36]
+    title "tianyi-zhang-02/cooking-agi 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 34 --> 37
+    line [35, 36, 36]
 ```
 
-2026-11-07 27 → 2026-12-07 36（+9）
+2026-11-08 35 → 2026-12-08 36（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `92f8fefa8d1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7ec4737668bb` · [字段定义](../../DATASET.md)*

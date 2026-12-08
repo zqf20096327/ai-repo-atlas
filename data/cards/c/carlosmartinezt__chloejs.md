@@ -45,13 +45,13 @@ Chloe 是运行在用户自己机器上的 Node.js agent 运行时：agent 以 T
 
 ```mermaid
 xychart-beta
-    title "carlosmartinezt/chloejs 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "carlosmartinezt/chloejs 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-07 13 → 2026-12-07 14（+1）
+2026-11-08 14 → 2026-12-08 14（+0）
 
 
 ---

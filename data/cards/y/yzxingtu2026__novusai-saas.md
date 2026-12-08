@@ -1,10 +1,10 @@
 # yzxingtu2026/novusai-saas
 
-⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 个人维护 · 中文 README
 
-**面向二次开发的多租户 AI SaaS 开发框架**
+**给企业开发者提供带 AI Agent/RAG 链路的多租户 SaaS 框架**
 
-基于 FastAPI + Vue 3 + PostgreSQL 的多租户 SaaS 开发框架，内置 admin/tenant/user 三端应用、RBAC 权限、插件系统、Agent→Skill→AIGateway 的 AI 运行链路、RAG 相关文档处理、Celery 异步任务、Socket.IO 实时通知、CRUD 代码生成与 Alembic 迁移等能力，定位为企业级 SaaS 与 AI 原生业务系统的工程底座。提供源码开发与 Docker Compose 全栈两种启动方式，附生产编排参考文件。环境需 Python 3.10+、Node.js 20.19+、PostgreSQL、Redis。
+面向二次开发的多租户 AI SaaS 开发框架，内置平台管理端、企业端、用户端三类产品面，提供 RBAC 权限体系、插件系统、Socket.IO 实时通知、Celery 异步任务、CRUD 代码生成与 Alembic 数据库迁移。AI 侧采用 Agent → Skill → AIGateway 链路，可扩展模型、技能、知识库与工具调用，配合 pgvector 支持知识库场景。提供源码开发与 Docker Compose 两种运行方式，前后端分离（FastAPI + Vue 3）。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Agent → Skill → AIGateway 的 AI 业务链路，可扩展模型/技能/知识库/工具
-- admin/tenant/user 三端隔离 + 多租户数据访问模型
-- 后端/前端插件系统与插件生命周期、扩展点
-- CRUD 代码生成与回滚清单机制
+- Agent → Skill → AIGateway 的业务 AI 链路，可扩展模型、技能、知识库与工具调用
+- 多租户数据隔离与 RBAC、菜单权限、数据权限、操作审计
+- 后端/前端插件系统与插件生命周期管理
+- CRUD 代码生成并支持生成产物回滚
 
 ## 适用场景
 
-- 作为企业级 SaaS 或行业应用的二次开发底座
-- 构建带 AI Agent 与知识库的多租户业务系统
-- 通过插件与扩展目录组织交付项目
+- 作为企业级 SaaS 产品的工程底座进行二次开发
+- 搭建带知识库问答能力的行业 AI 应用
+- 构建平台-企业-用户多端隔离的多租户系统
 
 ## 场景标签
 
-`RAG` `Agent 框架` · 领域:Agent 开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: NovusAI SaaS 是一个面向二次开发的多租户 AI SaaS 开发框架。它提供平台管理端、企业端、用户端、权限体系、插件系统、AI Agent 运行链路、实时通知、附件存储、代码生成与数据库迁移等基础能力，适合作为企业级 
 > L27: |AI 运行时|支持 **Agent → Skill → AIGateway** 的业务 AI 链路，可扩展模型、技能、知识库与工具调用。|
+> L56: |部署参考|Docker、Docker Compose|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yzxingtu2026/novusai-saas 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 26 --> 34
-    line [27, 28, 29, 30, 31, 32, 33, 33]
+    title "yzxingtu2026/novusai-saas 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 27 → 2026-12-07 33（+6）
+2026-11-08 28 → 2026-12-08 33（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `8a8d755dd464` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `211d3ef4ea77` · [字段定义](../../DATASET.md)*

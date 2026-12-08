@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Han-DongHeun/nvmon) · [官网](https://pypi.org/project/nvmon/) · 个人维护
 
-**终端中的 NVIDIA GPU 监视器：单 Python 文件、零依赖**
+**终端里的 NVIDIA GPU 监视器：单文件查看共享服务器 GPU 占用**
 
-基于 NVML 的终端 GPU 监视工具，以单文件 Python 实现、无第三方依赖，支持离线服务器拷贝运行。展示 GPU 利用率/显存曲线、功耗温度、PCIe 流量、按账户与 conda 环境分组的进程/作业树（识别 torchrun、deepspeed 等启动器及其 worker），可对作业发 SIGTERM/SIGKILL，提供四种视图、多主题与每主机配置记忆。面向共享 GPU 服务器（如 H100 集群）上的深度学习使用者。
+以单个 Python 文件实现的终端 NVIDIA GPU 监视工具，无第三方依赖，Python 3.6.1+ 即可运行。按 GPU 绘制利用率时间曲线，展示功耗、温度、风扇、时钟与 PCIe 流量，并把进程按账户与 conda 环境聚合为 job（识别 torchrun/deepspeed 等启动器）。支持四种视图、多主题、点击选择 job、按 GPU 隐藏/显示，可用 t/k 对选中的自有 job 发送 SIGTERM/SIGKILL，设置按主机保存在本地配置文件。可在 ssh 下运行，Windows 下无 t 键。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 单 Python 文件、零依赖，可无安装直接运行（Python 3.6.1+）
-- 按账户/conda 环境分组的进程树，识别 torchrun、deepspeed 等 launcher 及 worker
-- 显示利用率/显存曲线、Tensor Core 占用（H100 及更新）、PCIe 流量与降速告警
-- 四种视图、十余种主题、按连接主机记忆设置
+- 单 Python 文件、零依赖，可 curl 下载后直接运行
+- 按账户与 conda 环境聚合进程为 job，可选中后终止或杀死
+- 四种视图（曲线/进程/纯数字/GPU+MEM）与多套配色主题
+- 适配 ssh、低色彩终端与中日韩双宽字符环境
 
 ## 适用场景
 
-- 在共享 GPU 服务器上查看自己和他人的训练任务占用
-- 通过 ssh 在终端实时监控多卡利用率与显存
-- 对失控的训练作业直接终止或杀死
-- 在窄窗口侧边以纯数字模式常驻显示 GPU 状态
+- 在多人共享的 GPU 训练服务器上查看各 job 的占用与归属
+- 通过 ssh 监控远程主机的 GPU 利用率与显存
+- 选中并终止自己跑飞的训练进程
 
 ## 场景标签
 
- · 领域:系统监控/深度学习基础设施
+ · 领域:开发运维/GPU 监控
 
 ## 证据(README 行号)
 
 > L3: A fancy NVIDIA GPU monitor for the terminal. One Python file, no dependencies.
+> L72: A **job** is a process, or a launcher (torchrun, deepspeed…) with its workers.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Han-DongHeun/nvmon 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 31 --> 36
-    line [32, 34, 35, 35]
+    title "Han-DongHeun/nvmon 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-07 35（+3）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `29787a013eae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `016d09a26ed3` · [字段定义](../../DATASET.md)*

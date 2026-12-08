@@ -40,6 +40,18 @@ Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protoco
 > L3: A local REST API server that automates real browser sessions to interact with AI web interfaces. No API keys require
 > L23: ## Supported providers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeffrey-nz/browser-ai-bridge 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f3947452b8fb` · [字段定义](../../DATASET.md)*

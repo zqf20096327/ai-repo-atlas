@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · GPL-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/kamerlinlab/KIF) · [官网](https://kamerlinlab.github.io/KIF/) · 组织维护
 
-**从 MD 轨迹识别调控构象变化的关键分子相互作用的 Python 包**
+**识别调控蛋白质构象变化关键分子相互作用的 Python 包**
 
-面向分子动力学研究的 Python 包：读取 MD 轨迹帧，识别其中全部非共价相互作用作为特征，结合用户自定义的目标变量（连续或分类），通过机器学习、统计分析或网络分析对相互作用按其与构象变化的关联度打分，并可转换为逐残基分数；生成 PyMOL 与 ChimeraX 可视化脚本及残基相关性/距离矩阵。要求轨迹先完成 imaging 去除周期性效应；0.2.0 起不再依赖 PyContact。提供多篇教程（PTP1B、KE07、PDZ3 等）。
+面向分子动力学模拟的 Python 分析包：读取用户 MD 轨迹，识别其中的非共价相互作用，并用机器学习、统计分析或网络分析方法为这些相互作用打分，衡量其与用户定义描述符（目标变量）的关联度，可将每相互作用得分汇总到残基层级；同时生成兼容 PyMOL 的可视化脚本与残基相关/距离矩阵用于图论分析。要求轨迹预先做周期性镜像处理；依赖 Python 3.12-3.14（3.15 因 catboost 与 MDAnalysis 尚不支持而被排除）。目标用户为计算生物/生物物理研究者。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 识别轨迹中全部非共价相互作用并按与构象变化的关联打分
-- 支持机器学习、统计与图论网络分析，分数可转换为逐残基分数
-- 生成 PyMOL（0.4.0 起支持 ChimeraX）可视化脚本
-- 目标变量可自定义，支持连续回归与分类变量
+- 对 MD 轨迹非共价相互作用进行重要性打分，支持连续或分类目标变量
+- 生成 PyMOL 兼容可视化脚本与残基层级得分
+- 提供残基相关与距离矩阵，支持图论网络分析（无需目标变量）
+- 提供 5 个教程及 Colab 笔记本，含 PTP1B、KE07、PDZ3 案例
 
 ## 适用场景
 
-- 分析酶催化或构象变化（如 PTP1B WPD-loop 开合）的关键相互作用
-- 用图论方法研究蛋白质相互作用网络与别构
-- 在 3D 结构上可视化关键相互作用分析结果
+- 分析酶催化过程中哪些残基相互作用与催化事件相关
+- 按 RMSD 定义构象状态后筛选驱动构象变化的关键相互作用
+- 构建蛋白质相互作用网络并研究别构效应
 
 ## 场景标签
 
- · 领域:计算生物学/生物物理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L20:  - Identify important non-covalent interactions that are associated with any conformational change you are interest
-> L36: 3. Load your non-covalent interactions data and optionally generated target data into KIF and perform some combinat
+> L16:  - Identify important non-covalent interactions that are associated with any conformational change you are interest
+> L32: 3. Load your non-covalent interactions data and optionally generated target data into KIF and perform some combinat
+> L39: - Python 3.15 is not supported as catboost and MDAnalysis (dependencies of KIF) do not yet support Python 3.15.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kamerlinlab/KIF 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `45341fcd3bc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ee1b44179ffc` · [字段定义](../../DATASET.md)*

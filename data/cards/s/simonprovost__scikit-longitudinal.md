@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "simonprovost/scikit-longitudinal 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 83 --> 88
-    line [84, 86, 87, 86, 86]
+    title "simonprovost/scikit-longitudinal 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 85 --> 88
+    line [86, 87, 86, 86]
 ```
 
-2026-11-07 84 → 2026-12-07 86（+2）
+2026-11-08 86 → 2026-12-08 86（+0）
 
 
 ---

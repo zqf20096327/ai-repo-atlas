@@ -41,6 +41,18 @@ SyntropyLabs 的 Python SDK，通过一次 init() 调用自动插桩 LLM 客户�
 > L40: - LLM clients: OpenAI (Chat Completions and Responses), Anthropic, Bedrock (`boto3` and `aiobotocore`), Google GenA
 > L41: - Agent frameworks: LangChain and LangGraph (through LangChain callbacks), LiteLLM, LlamaIndex, Google ADK, the Cla
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Syntropylabs-ai/evalkit_sdk_py 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-07 11 → 2026-12-08 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ba903a260076` · [字段定义](../../DATASET.md)*

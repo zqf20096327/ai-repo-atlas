@@ -41,6 +41,18 @@
 > L32: Test-time methods today mostly **vote**: sample independent answers, trust the majority. **TT-RSI** lets the model 
 > L56: torchrun --standalone --nproc_per_node=4 train.py --model Qwen/Qwen3-4B --dataset data/aime26.json --output checkpo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uanu2002/TT-RSI 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-07 14 → 2026-12-08 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `88500491dc74` · [字段定义](../../DATASET.md)*

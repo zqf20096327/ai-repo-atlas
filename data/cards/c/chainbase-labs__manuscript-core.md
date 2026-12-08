@@ -45,13 +45,13 @@ Chainbase 团队维护的区块链数据流处理框架：用户以 manuscript.y
 
 ```mermaid
 xychart-beta
-    title "chainbase-labs/manuscript-core 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-07"]
-    y-axis "stars" 690 --> 696
-    line [691, 695, 694, 694]
+    title "chainbase-labs/manuscript-core 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-08"]
+    y-axis "stars" 693 --> 696
+    line [695, 694, 694]
 ```
 
-2026-11-07 691 → 2026-12-07 694（+3）
+2026-11-08 695 → 2026-12-08 694（-1）
 
 
 ---

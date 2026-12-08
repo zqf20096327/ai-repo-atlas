@@ -40,6 +40,18 @@
 > L5: An independent agent evaluation platform: it treats the agent under test as a black box and uses a reproducible case
 > L44: The general P0 path exists alongside the Enterprise Support entry point above. It provides a versioned `GeneralCase
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KaelLee335/agent-evaluation-platform 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-07 18 → 2026-12-08 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d7405435b433` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Monash 大学团队发表于 WACV 2025 的论文官方仓库，提出 GTA-HDR �
 ```mermaid
 xychart-beta
     title "HrishavBakulBarua/GTA-HDR 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-07 37 → 2026-12-07 37（+0）
+2026-11-08 37 → 2026-12-08 37（+0）
 
 
 ---

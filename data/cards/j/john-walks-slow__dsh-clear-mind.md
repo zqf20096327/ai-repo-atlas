@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "john-walks-slow/dsh-clear-mind 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-12-07"]
+    title "john-walks-slow/dsh-clear-mind 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-11", "2026-12-08"]
     y-axis "stars" 5 --> 11
-    line [8, 6, 10, 10]
+    line [6, 10, 10]
 ```
 
-2026-11-02 8 → 2026-12-07 10（+2）
+2026-11-06 6 → 2026-12-08 10（+4）
 
 
 ---

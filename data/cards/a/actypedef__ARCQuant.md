@@ -2,9 +2,9 @@
 
 ⭐ 35 · Cuda · 推送 2026-11-11 · [GitHub](https://github.com/actypedef/ARCQuant) · 组织维护
 
-**面向低比特 LLM 的 NVFP4 量化框架（ACL 2026 论文代码）**
+**面向 LLM 低比特量化的 NVFP4 残差通道量化框架代码**
 
-论文配套的量化框架：针对 NVFP4 等细粒度低比特格式中激活离群值导致的精度损失，捕获关键通道的量化残差并以增广残差通道（ARC）方式融合回计算，避免传统混合精度拆分多分支带来的 kernel 启动开销与内存碎片。支持 NVFP4/MXFP4/HiF4/INT4 格式，提供 CUDA kernel 构建、reorder_indices 预处理与精度/效率评测脚本；已支持 vLLM 集成与 Mixtral，并已合入 NVIDIA TensorRT-LLM。面向具备 CUDA 12.8 环境的研究与推理开发者，从源码安装并编译 kernel。
+ACL 2026 论文 ARCQuant 的开源实现：通过捕获关键通道的量化残差并以增广残差通道形式融合回计算，在 NVFP4 等细粒度量化格式下保持精度，避免传统混合精度分支带来的额外开销。提供 CUDA 内核、vLLM 集成支持、预处理脚本生成 reorder_indices 与 select_num，支持 NVFP4/MXFP4/HiF4/INT4 多种格式与精度评估。需 CUDA 12.8 环境，从源码克隆构建内核。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- NVFP4/MXFP4/HiF4/INT4 多格式量化支持
-- 增广残差通道（ARC）将关键通道残差融合回计算
-- 提供 NVFP4 CUDA kernel 与预处理/评测脚本
-- 已集成进 NVIDIA TensorRT-LLM，支持 vLLM 集成
+- NVFP4/MXFP4/HiF4/INT4 多量化格式支持
+- 增广残差通道机制：将关键通道量化残差融合回计算
+- 提供 CUDA 内核与 vLLM 集成支持
+- 预处理脚本生成 reorder_indices 与 select_num
 
 ## 适用场景
 
-- 对 LLM 做 NVFP4 低比特量化并评测精度
-- 在细粒度量化下缓解激活离群值导致的精度下降
-- 复现论文结果或基于 vLLM 评测推理效率
+- 复现论文中 NVFP4 量化的精度与效率结果
+- 对 Mixtral 等模型应用低比特量化并评估精度
+- 研究细粒度量化格式下的离群值处理方法
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L8: **ARCQuant** is a high-performance quantization framework for low-bit LLMs that improves accuracy under fine-grained
-> L71: ARCQuant supports multiple formats, including NVFP4, MXFP4, HiF4, and INT4. You can modify the `quant_type` paramet
-> L36: Please make sure that CUDA 12.8 is available in your environment.
+> L24: - [x] Support vLLM integration.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "actypedef/ARCQuant 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 35, 35]
+    title "actypedef/ARCQuant 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-07 33 → 2026-12-07 35（+2）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `72a4843c33a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4f0a14bd3db1` · [字段定义](../../DATASET.md)*

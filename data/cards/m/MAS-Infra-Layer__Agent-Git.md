@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MAS-Infra-Layer/Agent-Git 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 92 --> 96
-    line [93, 95, 95]
+    title "MAS-Infra-Layer/Agent-Git 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
 ```
 
-2026-11-07 93 → 2026-12-07 95（+2）
+2026-11-08 95 → 2026-12-08 95（+0）
 
 
 ---

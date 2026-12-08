@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pguso/ai-product-from-scratch 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 42 --> 47
-    line [43, 45, 46, 46]
+    title "pguso/ai-product-from-scratch 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-11-07 43 → 2026-12-07 46（+3）
+2026-11-08 45 → 2026-12-08 46（+1）
 
 
 ---

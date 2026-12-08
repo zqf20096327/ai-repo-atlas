@@ -44,13 +44,13 @@ ComfyUI 自定义节点，将 ESRGAN 架构超分模型（4x-UltraSharp、RealES
 
 ```mermaid
 xychart-beta
-    title "yuvraj108c/ComfyUI-Upscaler-Tensorrt 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
+    title "yuvraj108c/ComfyUI-Upscaler-Tensorrt 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 250 --> 253
-    line [251, 252, 251, 251]
+    line [252, 251, 251]
 ```
 
-2026-11-07 251 → 2026-12-07 251（+0）
+2026-11-08 252 → 2026-12-08 251（-1）
 
 
 ---

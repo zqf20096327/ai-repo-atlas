@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcus-beauregard/agent-runner 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-07"]
+    title "marcus-beauregard/agent-runner 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-08"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-22 11 → 2026-12-07 10（-1）
+2026-11-22 11 → 2026-12-08 10（-1）
 
 
 ---

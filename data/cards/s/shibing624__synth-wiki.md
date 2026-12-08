@@ -45,13 +45,13 @@ Python 实现的命令行工具：把 Markdown/PDF/DOCX/代码等源文件放入
 
 ```mermaid
 xychart-beta
-    title "shibing624/synth-wiki 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    title "shibing624/synth-wiki 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-07 16 → 2026-12-07 15（-1）
+2026-11-08 15 → 2026-12-08 15（+0）
 
 
 ---

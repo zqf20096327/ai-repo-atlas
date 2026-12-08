@@ -43,13 +43,13 @@ Speech Squad 团队参加 MTC-AIC 2 挑战的提交代码：基于 3200 万参�
 
 ```mermaid
 xychart-beta
-    title "yousefkotp/Egyptian-Arabic-ASR-and-Diarization 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    title "yousefkotp/Egyptian-Arabic-ASR-and-Diarization 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-07 21 → 2026-12-07 22（+1）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

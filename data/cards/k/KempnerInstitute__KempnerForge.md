@@ -46,13 +46,13 @@ Kempner Institute 维护的 PyTorch 原生训练框架：通过 TOML 配置切�
 
 ```mermaid
 xychart-beta
-    title "KempnerInstitute/KempnerForge 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 20 --> 26
-    line [21, 23, 24, 25, 25]
+    title "KempnerInstitute/KempnerForge 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-07 21 → 2026-12-07 25（+4）
+2026-11-08 23 → 2026-12-08 25（+2）
 
 
 ---

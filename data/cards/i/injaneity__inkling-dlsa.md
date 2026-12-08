@@ -40,6 +40,18 @@
 > L5: `inkling-dlsa` replaces Inkling-2-Mini's 8 logical global attention passes with BF16 Triton kernels (exact local att
 > L19: **Requirements:** Linux, NVIDIA GPU with Triton support (Ampere/Hopper/Blackwell), Python 3.10+, PyTorch 2.6+, and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "injaneity/inkling-dlsa 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `30fb89cbe4b4` · [字段定义](../../DATASET.md)*

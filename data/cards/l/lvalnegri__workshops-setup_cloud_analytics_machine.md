@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lvalnegri/workshops-setup_cloud_analytics_machine 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-06", "2026-12-08"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-06 17 → 2026-12-07 17（+0）
+2026-12-06 17 → 2026-12-08 17（+0）
 
 
 ---

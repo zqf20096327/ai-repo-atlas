@@ -40,6 +40,18 @@
 > L12: 独立的 **Chrome / Edge 浏览器扩展（Manifest V3）**——**无需安装 Tampermonkey（油猴），也无需在笔记本里粘贴任何守卫代码**。打开 Google Colab，点击左下角悬浮面板的 **「
 > L15: - **一键开抢，零代码侵入**：自动在 Colab 左下角注入可拖动、可折叠的中文悬浮面板，无需改动笔记本单元格；同时支持扩展模式与独立控制台注入双模运行。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liraelcelebrate-beep/colab-gpu-grabber 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1f16d2c722da` · [字段定义](../../DATASET.md)*

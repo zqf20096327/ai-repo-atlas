@@ -2,9 +2,9 @@
 
 ⭐ 33 · C · 推送 2026-12-06 · [GitHub](https://github.com/yui0/catseye) · 个人维护 · 中文 README
 
-**单头文件 C 神经网络库及示例应用集**
+**C 语言单头文件神经网络库，直接训练与推理**
 
-以 header-only 形式提供的 C 语言神经网络库：include catseye.h 即可在 C 项目中编写模型，无需安装依赖。支持多种激活/损失函数、SGD/Momentum/AdaGrad/RMSProp/Adam 优化器、卷积/反卷积/池化/批归一化等层类型，可读取 PNG/CIFAR/MNIST 数据。另含 GGUF/LLM 推理运行时头文件、语音转录 CLI 及 GAN/自编码器/超分辨率/word2vec 等示例。GPGPU（OpenCL/OpenGL）部分标注为开发中。给想在 C 中直接实现和训练神经网络的开发者使用。
+以 catseye.h 单头文件形式提供的 C 语言神经网络库，无需安装、直接包含后用 C 编写模型。支持 MLP、卷积/反卷积、批归一化等层类型，多种激活函数与优化算法，读取 PNG/MNIST/CIFAR 数据，含数据增强与 OpenCL/OpenGL 的 GPGPU 路径。仓库另含 GGUF/LLM 推理运行时、语音转录 CLI、PLaMo 翻译 CLI、超分辨率与 word2vec 示例。构建用 make，Colab 提供示例演示。日文 README 可用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- header-only 单文件设计，include 即用、无安装依赖
-- 支持 MLP/卷积/反卷积/子像素卷积/池化/批归一化等层与五种优化器
-- 读取 PNG/CIFAR/MNIST 格式并含数据增强（噪声/缩放/平移）
-- 附 GGUF/LLM 推理运行时头文件与语音转录 CLI
+- 单头文件、无需安装，include 后即可编写模型
+- 覆盖 CNN、自编码器、GAN、感知机等网络与 MNIST/CIFAR 数据加载
+- OpenCL/OpenGL 支持 GPGPU 运算
+- 附带 GGUF/LLM 推理运行时与语音转录、翻译 CLI
 
 ## 适用场景
 
-- 在 C 项目中手写并训练 CNN/MLP 模型
-- 跑 MNIST/CIFAR-10 手写数字与图像识别示例
-- 学习反向传播、自编码器与 GAN 的 C 语言实现
+- 在 C 项目里训练 CNN 识别手写数字或 CIFAR 图片
+- 运行自编码器与 GAN 示例生成图像
+- 用 Colab 笔记本在线跑 MNIST/CIFAR 训练示例
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: Neural network library and applications in C.
-> L22: - Lightweight and minimalistic:
-> L24:  - Just include catseye.h and write your model in c. There is nothing to install.
+> L25:  - Just include catseye.h and write your model in c. There is nothing to install.
+> L33: - Supported networks:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yui0/catseye 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `64ff51b8094c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8a55dc4e01c2` · [字段定义](../../DATASET.md)*

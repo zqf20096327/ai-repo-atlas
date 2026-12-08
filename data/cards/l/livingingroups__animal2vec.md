@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/livingingroups/animal2vec) · 组织维护
 
-**面向稀有动物发声事件的自监督 transformer 模型与数据集**
+**面向生物声学稀疏事件音频的自监督 transformer 模型**
 
-动物叫声音频分析的自监督 transformer 模型实现：先在无标注音频上预训练，再用少量标注数据微调，可在稀疏不平衡的生物声学数据上做发声事件检测；配套发布 MeerKAT 猫鼬发声标注数据集（1068 小时、59 GB）。基于 fairseq 框架构建，提供预处理脚本、预训练/微调/推理命令与模型权重下载；限制为仅支持 Python 3.6–3.9（3.10 不可用），Docker 镜像与 HuggingFace Transformers 权重尚在准备中。面向生物声学与生态学研究者。
+论文官方仓库，提供 animal2vec 模型代码与 MeerKAT 狐獴叫声标注数据集（1068 小时音频，其中 184 小时完成全量标注）的获取入口。模型先从无标注音频自监督预训练，再用少量标注数据微调，支持少样本场景。README 说明基于 fairseq 框架加载权重、用脚本把自有音频切分为 10 秒片段并生成 manifest、执行预训练/微调/推理命令；Python 3.10 存在模块冲突不可用，docker 镜像与 HuggingFace 权重仍在制作中。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 针对稀疏不平衡音频的自监督预训练+微调训练方案
-- 发布 MeerKAT 数据集：1068 小时猫鼬发声音频，184 小时毫秒级标注
-- 提供预处理、manifest 生成、预训练/微调/推理全流程脚本与模型权重
-- 基于 fairseq 框架，可加载 .pt checkpoint 做自有数据推理
+- 自监督预训练 + 标注微调的两阶段训练方案，支持少样本学习
+- 随附 MeerKAT 数据集：384,592 条 10 秒样本、毫秒级标注，托管于 Max Planck Edmond 仓库
+- 提供数据准备脚本（音频切片与 manifest 生成）及预训练/微调/推理命令
+- 模型权重为 fairseq checkpoint（.pt）格式
 
 ## 适用场景
 
-- 对野外录制的动物发声音频做自动检测与分类
-- 用自己的无标注/少量标注音频做声学预训练与微调
-- 获取大规模非人哺乳动物标注声学数据集用于研究
+- 对狐獴等动物叫声录音做事件检测预测
+- 在标注稀缺的生物声学数据上做少样本分类
+- 用自有音频数据预训练/微调 transformer 模型
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: Bioacoustic research, vital for understanding animal behavior, conservation, and ecology, faces a monumental challe
-> L90: ```python animal2vec_inference.py --path=/path/to/audio_data --out-path=/path/to/desired/output_folder --model-path
+> L86: ### Use the finetuned animal2vec model to do inference on your own data
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "livingingroups/animal2vec 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-07 34 → 2026-12-07 34（+0）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fc16ff0806bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `50c9e97c9f04` · [字段定义](../../DATASET.md)*

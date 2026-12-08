@@ -41,6 +41,18 @@
 > L14: framework—not a thin wrapper around fine-tuning tools. With TorchTitan as the
 > L102: |**RL training**|Native message-centric GRPO and critic-free PPO: typed recipe, function/message environments with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zzhaobh/titaninfra 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-07 27 → 2026-12-08 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `580980ac3b3d` · [字段定义](../../DATASET.md)*

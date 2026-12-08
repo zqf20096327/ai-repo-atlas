@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/anderson-ntlabs/cidadao.ai-backend) · [官网](https://anderson-ntlabs.github.io/cidadao.ai-technical-docs/docs/intro) · 个人维护
 
-**巴西政府透明度数据的多智能体分析后端 API**
+**面向巴西政府透明数据的 20 智能体调查分析后端**
 
-Cidadão.AI 的 FastAPI 后端：以 20 个具巴西文化身份命名的 AI 智能体（其中 17 个从事政府透明度分析），从 30 余个联邦与州级政府 API（Portal da Transparência、PNCP、TCE 等）读取合同与支出数据，经编排器协调进行异常检测（FFT、Z-score、IQR）、模式分析与葡萄牙语自然语言问答，通过 SSE 流式聊天返回。主 LLM 为 Maritaca AI，Anthropic Claude 作为自动降级备选。部署于 Railway（PostgreSQL+Redis），本地默认 SQLite 与内存缓存。本仓库为 MIT 开源镜像，issue 与 PR 不被跟踪，实际演进在平台侧。
+Cidadão.AI 的后端 API 仓库（MIT 开源镜像），用 FastAPI 构建多智能体系统，接入 30+ 巴西联邦与州级政府公开数据 API，对政府合同与支出做异常检测（FFT、Z-score、IQR）、模式分析与报告生成，用户通过葡萄牙语自然语言聊天（SSE 流式）获得调查结果。部署在 Railway，依赖 PostgreSQL 与 Redis（本地可退回 SQLite 与内存缓存），含 1,514 个测试。注意：本仓库为镜像，issues 与 PR 不被跟进，维护在站外进行。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Cidadão.AI 的 FastAPI 后端：以 20 个具巴西文化身份命名的 AI 智
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 20 个智能体，17 个面向政府透明度分析（异常检测、法律分析、审计等）
-- 集成 30+ 巴西联邦与州级政府透明度 API
-- SSE 流式实时聊天，葡萄牙语自然语言接口
-- 1,514 个测试，覆盖率 76.29%
+- 20 个具巴西文化身份的专业化智能体，含编排器与异常检测
+- 接入 30+ 政府透明度 API（联邦 8 个、州级 5 个）
+- 葡萄牙语自然语言聊天界面，SSE 流式响应
+- 提供 Ollama/PostgreSQL/Redis 组件的自托管文档
 
 ## 适用场景
 
-- 用葡萄牙语自然语言查询巴西政府合同与支出异常
-- 自动监控透明度门户数据并生成调查报告
-- 复用智能体代码向巴西 AI 解决方案库提交方案
+- 调查巴西政府合同与支出中的异常模式
+- 通过自然语言提问获取政府公开数据的分析结果
+- 自托管一套政府透明度多智能体分析服务
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Cidadão.AI 的 FastAPI 后端：以 20 个具巴西文化身份命名的 AI 智
 
 ## 证据(README 行号)
 
+> L115: **Cidadão.AI** analisa contratos governamentais brasileiros usando **20 agentes de IA especializados** com identid
 > L50: **Democratizando o acesso aos dados de transparência governamental brasileira através de 20 agentes de IA especiali
-> L114: **Cidadão.AI** analisa contratos governamentais brasileiros usando **20 agentes de IA especializados** com identid
-> L121: - **Chat em Tempo Real** - Respostas SSE streaming dos agentes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anderson-ntlabs/cidadao.ai-backend 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6b0668328327` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1581d77121f6` · [字段定义](../../DATASET.md)*

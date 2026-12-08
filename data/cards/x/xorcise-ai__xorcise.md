@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xorcise-ai/xorcise 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 27 --> 34
-    line [28, 33, 33]
+    title "xorcise-ai/xorcise 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-07 28 → 2026-12-07 33（+5）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---

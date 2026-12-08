@@ -45,13 +45,13 @@ ICLR 2026 论文 InftyThink 的官方代码与数据仓库，作者来自浙江�
 
 ```mermaid
 xychart-beta
-    title "ZJU-REAL/InftyThink 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    title "ZJU-REAL/InftyThink 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
 ```
 
-2026-11-07 58 → 2026-12-07 59（+1）
+2026-11-08 59 → 2026-12-08 59（+0）
 
 
 ---

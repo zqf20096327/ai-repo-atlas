@@ -40,6 +40,18 @@
 > L3: Yapay zekâ mühendisliğini **Türkçe**, **sıfırdan** ve **kendi ellerinle yazarak** öğrenmek için açık kaynak bir ders
 > L7: > Dersler yazıldıkça müfredat sayfasında ✅ ile işaretleniyor. Şu an **Faz 0–6 (43 ders)** hazır.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoshkaX/Sifirdan_Ai_Muhendisligi 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `220220081a11` · [字段定义](../../DATASET.md)*

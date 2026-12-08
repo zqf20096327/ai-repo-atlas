@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "J-Pster/Psters_AI_Workflow 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 285 --> 290
-    line [289, 286, 286]
+    title "J-Pster/Psters_AI_Workflow 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 285 --> 287
+    line [286, 286]
 ```
 
-2026-11-07 289 → 2026-12-07 286（-3）
+2026-11-08 286 → 2026-12-08 286（+0）
 
 
 ---

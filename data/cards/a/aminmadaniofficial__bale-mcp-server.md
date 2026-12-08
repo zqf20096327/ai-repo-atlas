@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aminmadaniofficial/bale-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 8 --> 15
-    line [9, 13, 14, 14]
+    title "aminmadaniofficial/bale-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 12 --> 15
+    line [13, 14, 14]
 ```
 
-2026-11-07 9 → 2026-12-07 14（+5）
+2026-11-08 13 → 2026-12-08 14（+1）
 
 
 ---

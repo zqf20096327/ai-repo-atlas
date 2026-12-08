@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**跨平台常驻 AI 虚拟人格引擎：在 Discord/Telegram/Twitch/Minecraft 中同一心智**
+**跨 Discord/Telegram/Twitch/Minecraft 的持久人格 AI 代理引擎**
 
-面向个人用户的常驻 AI 人格（persona）引擎：一个心智同时接入 Discord、Telegram、Twitch 聊天和原版 Minecraft 服务器，通过感知总线、注意力门控（按优先级批处理消息）、单一滑动上下文窗口（默认 150k 可调至 500k）与三层 SQLite 记忆（日记/人物卡/自我认知）驱动。本地模型即可运行，也可接 OpenRouter/OpenAI/Groq/Claude 等 API key。提供 FastAPI+React 控制台、OBS 直播形象（图片/VRM/VTube Studio）、技能插件架构与夜间自我整理。默认 API 无鉴权，仅绑定 127.0.0.1。
+一个常驻运行的 AI 人格引擎：单一心智接入 Discord 语音/文字、Telegram、Twitch 聊天与原版 Minecraft 服务器。机制上包含注意力门（按优先级批量合并消息、控制推理成本）、三层记忆（日记、人物卡、夜间固化的自我认知，存于单个 SQLite 文件）、150k 默认滑窗上下文，以及可开关的 Skill 插件体系。默认以本地模型运行、无需 API key，提供 FastAPI 后端与 React 前端仪表盘、VRM/Live2D 形象推流、流式语音输出；通过 install.sh/ps 或 uv 运行。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@
 
 ## 能力要点
 
-- 一个心智同时运行于 Discord/Telegram/Twitch/Minecraft 四个平台
-- 注意力门控按优先级批处理消息，控制成本
-- 三层记忆（日记/人物卡/自我认知）存于单一可检查的 SQLite 文件
-- 插件式 Skill 架构，能力可在运行时开关
-- 一条命令安装（uv 脚本），本地模型运行无需 API key
+- 注意力门：按优先级批量合并消息，每批一次推理周期
+- SQLite 三层记忆：日记、人物卡、夜间 self-lore 固化
+- 通过 BeaCraft Fabric 客户端 mod 在原版服务器上扮演真实玩家
+- 支持 PNG/VRM/VTube Studio 三种推流形象与口型同步
 
 ## 适用场景
 
-- 搭建自己的常驻 AI 虚拟主播/虚拟人格
-- 让 AI 在 Minecraft 服务器上作为玩家与真人互动
-- 在多个聊天平台保留同一份记忆与人格对话
+- 搭建跨平台常驻 AI 主播/虚拟形象，与观众实时互动
+- 让 AI 以玩家身份加入 Minecraft 服务器一起游玩
+- 运行有长期记忆、可跨会话记住用户的私人陪伴 AI
+- 低成本接入 Twitch 高频聊天室，只回应重点消息
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  An always-on AI persona across Discord, Telegram, Twitch and a vanilla
-> L25: A chatbot waits for a message and answers it. Bea does not wait.
-> L240: Every one of these is a **Skill**: a plugin that can perceive, expose tools,
+> L8:  Minecraft server. The same mind in all of them, not a bot per platform.
+> L27: **She perceives.** Twitch chat, a voice in a Discord call, a death in Minecraft,
+> L99: Three layers, all of them in one SQLite file you can open, inspect, back up or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "emqnuele/projectBEA 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 26 --> 35
-    line [27, 29, 30, 31, 32, 34, 34]
+    title "emqnuele/projectBEA 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 28 --> 35
+    line [29, 30, 31, 32, 34, 34]
 ```
 
-2026-11-07 27 → 2026-12-07 34（+7）
+2026-11-08 29 → 2026-12-08 34（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `06bae0556c5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7d0a279474dc` · [字段定义](../../DATASET.md)*

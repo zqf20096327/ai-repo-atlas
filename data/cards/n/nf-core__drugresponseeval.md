@@ -2,9 +2,9 @@
 
 ⭐ 32 · Nextflow · MIT · 推送 2026-11-16 · [GitHub](https://github.com/nf-core/drugresponseeval) · [官网](https://nf-co.re/drugresponseeval) · 组织维护
 
-**药物响应预测模型的标准化评测框架（Nextflow 流程）**
+**为研究者提供药物响应预测模型的标准化评估流程**
 
-DrEval 由 PyPI 包 drevalpy 与本仓库的 Nextflow 流水线组成，用于对药物响应预测模型做统计与生物学上可复现的评测：自动加载数据集（CTRP/GDSC/CCLE/BeatAML 等），在交叉验证中训练与评估各模型，按网格搜索选超参，支持随机化与稳健性检验，并生成汇总图表与排行榜（Nemenyi 检验的临界差异图）。模型接口灵活，统计模型到神经网络均可接入，研究者可将自有模型纳入目录对比。面向生物信息学研究者运行。
+DrEval 由 drevalpy PyPI 包与 Nextflow 流水线两部分组成，用于以统计和生物学上可靠的方式评估药物响应预测模型：加载数据后按交叉验证训练与评估各模型，网格搜索确定最优超参数，可选随机化与稳健性测试，并生成结果汇总图。模型接口灵活，支持统计模型到神经网络，研究者可将自建模型加入目录。运行依赖 Nextflow，支持 conda/docker/singularity。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ DrEval 由 PyPI 包 drevalpy 与本仓库的 Nextflow 流水线组成，用于�
 
 ## 能力要点
 
-- 交叉验证 + 网格搜索超参的标准化评测协议
-- 支持随机化测试与 N 次重复的稳健性测试
-- 内置排行榜与 Nemenyi 检验的临界差异图
-- 灵活模型接口，支持统计模型到神经网络，可接入自有模型
+- 交叉验证评估与逐模型网格搜索调参的标准化流程
+- 可选随机化测试与稳健性测试（N 次 重训练）
+- 灵活模型接口，支持任意类型预测模型接入目录
+- 基于 Nemenyi 检验的临界差异图排行榜
 
 ## 适用场景
 
-- 我把自己的药物响应预测模型接入标准化评测与其他模型对比
-- 在多个公开数据集上复现统一的交叉验证与超参调优
-- 查看模型排行榜了解各方法的相对表现
+- 将自己的药物响应预测模型与其他模型做公平对比
+- 在多个公开药物响应数据集上做交叉验证基准测试
+- 为论文生成可复现的模型评估结果与图表
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L24: **DrEval** is a bioinformatics framework that includes a PyPI package (drevalpy) and a Nextflow
-> L26: meaningful, and reproducible. DrEval simplifies the implementation of drug response prediction
 > L28: standardized evaluation protocols and preprocessing workflows. With DrEval, hyperparameter
+> L34: 2. All models are trained and evaluated in a cross-validation setting
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nf-core/drugresponseeval 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    title "nf-core/drugresponseeval 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-07 30 → 2026-12-07 32（+2）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c08b7808c936` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `827504b80370` · [字段定义](../../DATASET.md)*

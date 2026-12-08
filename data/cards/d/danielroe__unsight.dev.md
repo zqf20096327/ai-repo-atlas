@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "danielroe/unsight.dev 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 134 --> 155
-    line [135, 154, 154]
+    title "danielroe/unsight.dev 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 153 --> 155
+    line [154, 154]
 ```
 
-2026-11-07 135 → 2026-12-07 154（+19）
+2026-11-08 154 → 2026-12-08 154（+0）
 
 
 ---

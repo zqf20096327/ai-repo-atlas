@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WenjieDu/Awesome_Imputation 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 427 --> 430
-    line [429, 428, 428]
+    title "WenjieDu/Awesome_Imputation 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 427 --> 429
+    line [428, 428]
 ```
 
-2026-11-07 429 → 2026-12-07 428（-1）
+2026-11-08 428 → 2026-12-08 428（+0）
 
 
 ---

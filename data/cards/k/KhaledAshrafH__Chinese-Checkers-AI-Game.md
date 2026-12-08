@@ -41,6 +41,18 @@
 > L23: - Alpha-Beta Pruning Algorithm: The AI opponent utilizes the Alpha-Beta Pruning algorithm to decide on its moves. T
 > L28: - Difficulty Levels: The game supports different difficulty levels (Easy, Medium, Hard) characterized by the depth 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KhaledAshrafH/Chinese-Checkers-AI-Game 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `78587de721f8` · [字段定义](../../DATASET.md)*

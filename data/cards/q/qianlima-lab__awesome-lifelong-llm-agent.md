@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qianlima-lab/awesome-lifelong-llm-agent 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    title "qianlima-lab/awesome-lifelong-llm-agent 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
     y-axis "stars" 338 --> 341
-    line [339, 340, 339, 339]
+    line [340, 339, 339]
 ```
 
-2026-11-07 339 → 2026-12-07 339（+0）
+2026-11-08 340 → 2026-12-08 339（-1）
 
 
 ---

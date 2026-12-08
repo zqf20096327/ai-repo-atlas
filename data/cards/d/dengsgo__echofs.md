@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
 
-**把任意目录变成可分享、可挂载的 Web 站点的 Rust 文件服务器**
+**单二进制 Rust HTTP 文件服务器：目录秒变带 Web UI 的站点**
 
-单二进制 Rust HTTP 文件服务器：将指定目录以 Web UI 形式发布，支持图片/音视频在线预览、链接与二维码分享、浏览器内文件管理，同时默认暴露读写 WebDAV，可在 Finder/Explorer/Nautilus 挂载为网络驱动器。面向个人与团队做文件共享、PC/手机互连和轻量 NAS 场景。提供预编译二进制与可选 egui 桌面控制面板（构建时启用 --features gui），支持 Basic Auth、限速、路径遍历防护、ZIP 流式下载等；本体无 AI 功能。中文文档与双语 GUI 可用。
+以 Rust 编写的轻量 HTTP 文件服务器，将任意目录变成带 Web UI 的小型站点：浏览器内预览图片/音视频、链接与二维码分享、上传/重命名/删除/移动等文件管理，并以读写 WebDAV 暴露同一目录，可挂载为 Finder/Explorer 网络盘。单二进制、零运行时依赖，支持 Basic Auth、HTTP Range、文件夹 ZIP 流式下载、限速与路径穿越防护；另提供构建期可选的 egui 桌面控制面板（英文/简体中文双语）。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 单二进制、零运行时依赖，覆盖 Linux/macOS/Windows 多架构预编译包
-- 读写 WebDAV 可挂载为网络驱动器，支持 11 种方法
-- 内置响应式 Web UI：预览、管理、分享（链接/二维码）、三套主题
-- 可选 egui 桌面控制面板（中英双语），macOS 提供 .dmg 应用包
+- 单二进制零运行时依赖，覆盖 Linux/macOS/Windows 预编译包
+- 读写 WebDAV 挂载为网络盘（PROPFIND/PUT/MOVE 等 10 种方法）
+- 浏览器文件管理与媒体预览、二维码/链接分享
+- 可选 egui 桌面控制面板，构建期 --features gui 启用
 
 ## 适用场景
 
-- 在局域网内与朋友或团队快速共享文件夹
-- 把目录挂载为网络驱动器，当轻量 NAS 存放和串流影片
-- 用手机文件管理器直接访问电脑上的文件
+- 团队/朋友间跨设备共享文件，PC 与手机互传
+- 作为轻量 NAS 在大屏上管理与串流影片
+- 在 Finder/Explorer 中把远程目录挂载为网络盘进行读写
 
 ## 场景标签
 
- · 领域:文件共享/网络存储工具
+ · 领域:文件共享/自托管服务
 
 ## 证据(README 行号)
 
 > L10: EchoFS is a lightweight HTTP file server written in Rust: it turns any directory into a tiny site with a modern web
-> L17: - **Web UI** — Built-in modern responsive web UI with breadcrumb navigation, list/grid views, and sortable columns.
+> L14: - **Single Binary** — Tiny footprint, zero runtime dependencies, blazing-fast startup
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dengsgo/echofs 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "dengsgo/echofs 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-08"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 32, 33, 32, 33, 33]
+    line [33, 32, 33, 32, 33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `c95b1a49fef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `94a696c89120` · [字段定义](../../DATASET.md)*

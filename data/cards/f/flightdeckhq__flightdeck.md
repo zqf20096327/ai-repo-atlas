@@ -1,10 +1,10 @@
 # flightdeckhq/flightdeck
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 组织维护
 
-**自托管的 AI agent 可观测与控制平面**
+**自托管二进制的 AI agent 可观测与控制平台**
 
-面向生产环境与编码 agent 的自托管可观测与控制平面：生产 agent 通过 flightdeck-sensor Python 包以 init()+patch() 接入，编码 agent 通过 Claude Code 插件接入。所有 LLM 调用、MCP 事件与工具调用实时流入仪表盘，提供 fleet 视图、agent 仪表盘、事件搜索与 run 检查。控制面支持 token 预算（警告/降级/阻断三级阈值）、MCP 服务器允许/阻止策略、停止 agent 与自定义指令。限制：Claude Code 插件为 hook 型，无法在调用中执行指令，MCP 覆盖仅限工具调用。
+以单个自托管二进制运行的 AI agent 观测与控制平面：将 agent 的每次 LLM 调用、工具调用与 MCP 调用实时汇总到一个仪表盘，并支持按 agent 设置 token 预算、MCP 服务器准入策略和 kill switch。接入方式包括 Claude Code 插件、Python sensor（pip 安装，patch Anthropic/OpenAI/litellm SDK）与 OpenTelemetry 上报；数据存 SQLite（可选 Postgres），提供集群视图、运行检查、成本估算与按 flavor 分组的分析。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时 fleet 视图与 per-agent 时间线：LLM 调用、MCP 事件、工具调用、策略事件
-- token 预算三级执行：80% 警告、90% 降级换便宜模型、100% 抛 BudgetExceededError
-- 传感器拦截 Anthropic/OpenAI/litellm SDK 与 LangChain/LangGraph/LlamaIndex/CrewAI 等框架
-- MCP 六类事件观测与 per-flavor 服务器允许/阻止策略
+- 单二进制自托管，仪表盘默认 http://localhost:4000，数据存 SQLite
+- Python sensor 两行代码接入，拦截 Anthropic/OpenAI/google-genai/litellm 调用
+- token 预算与 MCP 服务器准入/拦截策略在 agent 内执行
+- kill switch 与自定义 directives，可停止单个或一类 agent
 
 ## 适用场景
 
-- 生产环境 agent 的 token 成本、延迟与错误率监控
-- 为 agent 设置并集中执行 token 预算与 MCP 服务器白名单
-- Claude Code 编码会话纳入 fleet 统一观测
-- 多 agent 树状结构与 sub-agent 关系排查
+- 在同一仪表盘实时查看团队所有 coding agent 与生产 agent 的调用
+- 为各 agent 设置 token 预算并在超限时降级或拦截
+- 统一允许或封锁某些 MCP 服务器
+- 按 agent、模型、框架统计 token、延迟与估算成本
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 
 ## 证据(README 行号)
 
-> L3: Flightdeck is a self-hosted observability and control plane for production and coding agents.
-> L11: Production agents add the `flightdeck-sensor` Python package to their entrypoint - `init()` + `patch()`, no other c
+> L4:  An observability and control plane for AI agents: every LLM, tool and MCP call as it happens, with token budgets, M
+> L118: Flightdeck is an observability and control plane for AI agents that you host yourself. Every LLM call, tool call a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "flightdeckhq/flightdeck 星数(近 11 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 15 --> 36
-    line [16, 27, 28, 29, 30, 31, 32, 33, 34, 35, 35]
+    title "flightdeckhq/flightdeck 星数(近 10 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 26 --> 36
+    line [27, 28, 29, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 16 → 2026-12-07 35（+19）
+2026-11-08 27 → 2026-12-08 35（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7d6e7b96b7cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f3f51140b44d` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiaminres/drop-the-ffn 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "jiaminres/drop-the-ffn 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 10 --> 15
-    line [11, 14]
+    line [11, 14, 14]
 ```
 
-2026-12-06 11 → 2026-12-07 14（+3）
+2026-12-06 11 → 2026-12-08 14（+3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
 
-**面向 Paperless-ngx 用户：用本地或云端 LLM 与文档档案对话**
+**给 Paperless-ngx 档案库加上可对话的 AI 阅读层**
 
-自托管的 Paperless-ngx 前端 AI 应用：通过视觉 LLM 逐页读取归档文档，生成摘要、表格、行动项与截止日期，支持带引用溯源的对话检索、语义搜索（multilingual-e5 + ChromaDB）、Markdown 笔记库、语音备忘、深度研究、文档生成与 AI 命名。模型按用户配置，兼容 Anthropic/OpenAI 兼容端点，本地可经 Ollama 运行。需配合 Paperless-ngx 与视觉模型使用，以 Docker 镜像部署，个人 homelab 项目、单一维护者。
+以 Paperless-ngx 为文档存储与权限来源的伴生应用：同步时逐页渲染文档交给视觉 LLM 读取，生成摘要、表格、期限与动作，写入 JSON sidecar 与 ChromaDB 嵌入（multilingual-e5）。提供带引用编号的档案聊天、深度研究、Markdown 笔记库、语音备忘、OCR 回写、文档生成与主动提醒等功能。依赖一个视觉模型与一个聊天 LLM 端点；首启需下载约 2.2 GB 嵌入模型。个人 homelab 项目，MIT 许可，非全职维护。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 视觉 LLM 逐页摄取文档，提取摘要/表格/行动项/截止日期
-- 答案带引用编号，点击可跳转 PDF 原文高亮段落
-- 按用户配置模型，兼容 Ollama/vLLM 等本地运行时与云端提供商
-- Markdown 笔记库、语音备忘、深度研究与 DIN-5008 文档生成
+- 逐页视觉 LLM 摄取：摘要、表格、期限按文档类型提取
+- 聊天回答带引用编号，一键定位 PDF 原文页并高亮段落
+- 模型注册表按用户配置，支持 anthropic/openai 兼容两种后端与自定义 base URL
+- 可安装 PWA，支持手机与桌面，英语/德语界面
 
 ## 适用场景
 
-- 给自托管的 Paperless-ngx 档案加一个可对话的 AI 界面
-- 从合同与票据中自动提取截止日期和待办
-- 在手机上以 PWA 查询文档并查看原文出处
+- 用自然语言检索和问答自己的 Paperless-ngx 文档档案
+- 从合同、证书中自动提取取消期限与付款义务并在仪表板跟踪
+- 扫描件经视觉模型读取后将文本回写以修复全文搜索
+- 在手机上通过 PWA 查阅档案、编辑笔记并接收推送提醒
 
 ## 场景标签
 
-`文档问答` `语义搜索` · 领域:知识与检索
+`OCR` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L25: Paperless-ngx stores and organizes your documents. PaperlessBrain reads them —
 > L29: - **Chat with your archive** — an agentic tool loop that searches, reads,
-> L34: - **Vision-LLM ingestion** — every page rendered and read by a vision model:
-> L113: |A vision-capable model|for ingestion — local via Ollama (Qwen-VL class, can live on another machine) or any cloud
+> L139: Models are added **per user** in *Settings > AI Models* — base URL, API key,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vailsen/paperless-brain 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
+    title "vailsen/paperless-brain 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-08"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 32, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7dbf78b18321` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e40d07a7ca73` · [字段定义](../../DATASET.md)*

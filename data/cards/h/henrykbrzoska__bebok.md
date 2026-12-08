@@ -42,6 +42,18 @@ Bebok 由 Rust 无头引擎（axum + tokio，HTTP + SSE + WebSocket）承担会�
 > L68: ### Agents & verification
 > L126: ### Providers & models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "henrykbrzoska/bebok 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cce062eb9fd9` · [字段定义](../../DATASET.md)*

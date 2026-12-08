@@ -41,6 +41,18 @@ StudyPal 是面向学生作业辅导的桌面应用：摄像头检测纸面并�
 > L68: Capture and inference run in a separate native process of the same Rust binary, so a camera or driver hiccup never 
 > L120: - [x] Configurable chat / ASR / TTS endpoints, with presets for DeepSeek, Zhipu, SiliconFlow, Bailian and Doubao s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zjmdong/studypal 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-07 24 → 2026-12-08 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ec1220ec87ea` · [字段定义](../../DATASET.md)*

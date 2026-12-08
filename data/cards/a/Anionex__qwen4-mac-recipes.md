@@ -41,6 +41,18 @@
 > L3: 在 Apple 芯片 Mac 上运行 Qwen4-35B-A3B，支持文本和图片。正式发布的混合精度权重可从 ModelScope 或 Hugging Face 直接下载。使用 DFlash2 时另下草稿模型。下载与安装
 > L13: - **Pi 三题合计 110.1 tok/s，1M 满窗仍有 72.9 tok/s。** 普通版使用 DFlash2、NVFP4 KV 和 128K 窗口，Pi 开启 `xhigh`，三题各跑两轮，按总解码时间合计，6 次中有 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anionex/qwen4-mac-recipes 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-07 19 → 2026-12-08 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `65b073114a16` · [字段定义](../../DATASET.md)*

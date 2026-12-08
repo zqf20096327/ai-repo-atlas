@@ -40,6 +40,18 @@ Rust + CUDA 13.0（sm_120a）实现的单进程单 GPU 推理引擎，在一张 
 > L14: **Barbatos (`ASW-G-08`)** is a ground-up **Rust + CUDA 13.0 (`sm_120a`)** single-process, single-GPU **Twin-Reactor
 > L92: |`crates/barbatos-server`|OpenAI-compatible Axum HTTP/SSE server (`/v1/chat/completions`, `/v1/models`, `/v1/health
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lEWFkRAD/barbatos 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `5d5a4d195513` · [字段定义](../../DATASET.md)*

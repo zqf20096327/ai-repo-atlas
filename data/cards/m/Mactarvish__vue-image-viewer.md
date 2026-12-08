@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mactarvish/vue-image-viewer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    title "Mactarvish/vue-image-viewer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-07 43 → 2026-12-07 42（-1）
+2026-11-08 42 → 2026-12-08 42（+0）
 
 
 ---

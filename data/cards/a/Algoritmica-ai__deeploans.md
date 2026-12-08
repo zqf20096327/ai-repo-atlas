@@ -45,13 +45,13 @@ Apache 2.0 许可的信贷数据工具集合，覆盖贷款级数据的摄取、
 
 ```mermaid
 xychart-beta
-    title "Algoritmica-ai/deeploans 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 15 --> 19
-    line [16, 18, 18]
+    title "Algoritmica-ai/deeploans 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-07 16 → 2026-12-07 18（+2）
+2026-11-08 18 → 2026-12-08 18（+0）
 
 
 ---

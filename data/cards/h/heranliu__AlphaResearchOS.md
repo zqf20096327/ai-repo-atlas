@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "heranliu/AlphaResearchOS 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 111 --> 114
-    line [113, 112, 112]
+    title "heranliu/AlphaResearchOS 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
 ```
 
-2026-11-07 113 → 2026-12-07 112（-1）
+2026-11-08 112 → 2026-12-08 112（+0）
 
 
 ---

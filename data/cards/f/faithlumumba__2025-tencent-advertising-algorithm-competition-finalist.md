@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "faithlumumba/2025-tencent-advertising-algorithm-competition-finalist 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-07 27 → 2026-12-07 27（+0）
+2026-11-08 27 → 2026-12-08 27（+0）
 
 
 ---

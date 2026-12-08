@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bieniu/ha-perplexity) · 个人维护
 
-**在 Home Assistant 中接入 Perplexity 的对话助手集成**
+**Home Assistant 的 Perplexity 对话代理与 AI 任务集成**
 
-Home Assistant 自定义集成，通过 Perplexity Agent API 将 Perplexity 接入 Home Assistant：可作为语音助手的 conversation agent，或作为 AI Task 平台生成数据（如天气描述、摄像头画面物体计数）。提供 Fast/Low/Medium/High 四种预设与可选 reasoning effort 配置，支持通过 Assist API 的 LLM 工具控制实体、GetLiveContext 读取实体实时状态、语音设备定时器与延迟命令。Sonar 模型已停用，存量配置自动迁移为预设。经 HACS 或手动安装，需自行申请 API key。
+为 Home Assistant 提供 Perplexity 集成：可将其配置为语音助手的对话代理，支持 Fast/Low/Medium/High 四种预设与可选推理强度配置；提供 AI Task 平台用于界面内的 AI 建议，以及基于 Perplexity Decisions API 的 ai_task.evaluate，用概率回答是非/选择/评分问题并支持图像附件评估；可控制暴露给 Assist 的实体并通过 GetLiveContext 工具读取实时实体状态，支持带计时器的延迟指令。安装来自 Home Assistant Marketplace 或手动安装，需在 Perplexity 账户页生成 API key。因 Perplexity 停用 Sonar 模型，集成已迁移到 Agent API 并自动迁移旧配置条目。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@ Home Assistant 自定义集成，通过 Perplexity Agent API 将 Perplexity 接�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Conversation 平台与 AI Task 平台两种接入方式
-- Fast/Low/Medium/High 预设（Agent API）及可选 reasoning effort 配置
-- 通过 Assist 的 LLM 工具控制实体、GetLiveContext 获取实时状态
-- Sonar 模型停用后存量条目自动迁移为预设
+- 作为 Home Assistant 语音助手的 Perplexity 对话代理（beta）
+- AI task evaluation 经 Decisions API 输出概率型答案，支持 PNG/JPEG/WebP 图像附件
+- 四种 Agent API 预设（Fast/Low/Medium/High）与可配置推理强度
+- 通过 Assist API 的 LLM 工具控制实体暴露并经 GetLiveContext 获取实时状态
 
 ## 适用场景
 
-- 把 Perplexity 设为我语音助手的对话代理
-- 用 AI Task 在家庭助理界面生成天气描述等建议
-- 通过对话控制暴露给 Assist 的实体并查询家中设备状态
+- 用 Perplexity 作为 Home Assistant 的语音对话代理
+- 让 AI 根据相机快照统计车辆数量并生成天气描述
+- 让 AI 依据概率判断是否发送通知
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`语音 Agent` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Perplexity integration for Home Assistant.
-> L29: Now you can add Perplexity conversation agent or AI task configuration.
-> L54: - **Fast**, **Low**, **Medium** and **High** Perplexity presets (Agent API); see what each preset does
+> L52: Perplexity integration supports:
+> L54: - Conversation platform (beta)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bieniu/ha-perplexity 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
+    title "bieniu/ha-perplexity 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 33, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 34 → 2026-12-08 33（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `3e32aca3ba17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `56d26a910b48` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Python 数据整理包，将数组/图像、DataFrame、文本等 messy 数据�
 ```mermaid
 xychart-beta
     title "ContextLab/data-wrangler 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

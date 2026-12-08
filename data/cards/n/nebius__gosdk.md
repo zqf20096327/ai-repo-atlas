@@ -45,12 +45,12 @@ Nebius AI Cloud 官方 Go SDK，基于 gRPC 封装 nebius.com 全部 API，供�
 ```mermaid
 xychart-beta
     title "nebius/gosdk 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-20", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-07 16 → 2026-12-07 17（+1）
+2026-11-08 16 → 2026-12-08 17（+1）
 
 
 ---

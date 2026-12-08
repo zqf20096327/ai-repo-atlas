@@ -46,12 +46,12 @@ Neural Graffiti 是一个实验性 PyTorch 层，将液态神经网络思想与�
 ```mermaid
 xychart-beta
     title "babycommando/neuralgraffiti 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 273 --> 275
     line [274, 274]
 ```
 
-2026-11-07 274 → 2026-12-07 274（+0）
+2026-11-08 274 → 2026-12-08 274（+0）
 
 
 ---

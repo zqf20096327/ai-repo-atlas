@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joeynyc/spark-doctor 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 163 --> 167
-    line [164, 166, 166]
+    title "joeynyc/spark-doctor 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 165 --> 167
+    line [166, 166]
 ```
 
-2026-11-07 164 → 2026-12-07 166（+2）
+2026-11-08 166 → 2026-12-08 166（+0）
 
 
 ---

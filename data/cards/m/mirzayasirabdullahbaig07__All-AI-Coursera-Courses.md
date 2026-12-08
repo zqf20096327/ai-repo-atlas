@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirzayasirabdullahbaig07/All-AI-Coursera-Courses 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-23", "2026-12-07"]
+    title "mirzayasirabdullahbaig07/All-AI-Coursera-Courses 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-23", "2026-12-08"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 46, 47, 47]
+    line [47, 46, 47, 47]
 ```
 
-2026-11-07 46 → 2026-12-07 47（+1）
+2026-11-08 47 → 2026-12-08 47（+0）
 
 
 ---

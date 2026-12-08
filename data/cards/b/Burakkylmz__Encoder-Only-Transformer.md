@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Burakkylmz/Encoder-Only-Transformer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-12-07"]
-    y-axis "stars" 13 --> 18
-    line [14, 16, 17, 17]
+    title "Burakkylmz/Encoder-Only-Transformer 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-08"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-11-02 14 → 2026-12-07 17（+3）
+2026-11-08 16 → 2026-12-08 17（+1）
 
 
 ---

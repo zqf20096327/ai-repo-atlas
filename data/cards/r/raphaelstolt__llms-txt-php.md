@@ -2,9 +2,9 @@
 
 ⭐ 33 · PHP · MIT · 推送 2026-11-19 · [GitHub](https://github.com/raphaelstolt/llms-txt-php) · 个人维护
 
-**PHP 库：创建/解析/校验/发现/展开 llms.txt 文件**
+**PHP 开发者读写与校验 llms.txt 文件的库**
 
-面向 PHP 应用与文档系统的 llms.txt 格式处理库：提供单一 API 创建并序列化 llms.txt 文档，解析本地文件、URL 或 Markdown 字符串（保留段落结构与空白，规范化 BOM 与换行差异），校验必需与推荐元素并输出错误/警告，按规范的 link relations 与 URL 约定发现 llms.txt 及 Markdown 资源，将链接文档展开为 XML LLM 上下文或 llms-full.txt，并支持在 HTML 中嵌入/提取 text/llms.txt 块。无 Composer 运行时依赖，可注入自定义 fetcher。配套 CLI 为独立包，需另行安装。
+面向 PHP 应用的 llms.txt 格式处理库，覆盖创建/序列化、从文件/URL/字符串解析、按规范校验必填与推荐元素、基于链接关系与 URL 约定发现 llms.txt 和 Markdown 资源、把链接文档展开为 XML LLM 上下文或 llms-full.txt，以及在 HTML 中嵌入与提取 text/llms.txt 块。无 Composer 运行时依赖，通过 Composer 安装；命令行功能由配套的 stolt/llms-txt-php-cli 包提供。README 声明开发过程使用 AI 辅助，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 创建、解析、校验 llms.txt 文档（含错误与警告明细）
-- 基于 link relations 的 Discovery：生成/读取 alternate、describedby 链接与覆盖 URL 解析
-- 链接文档展开为 XML LLM 上下文或 llms-full.txt，支持自定义 fetcher
-- llms.txt 内容以 text/llms.txt script 标签嵌入 HTML 及反向提取
+- 创建、解析、校验 llms.txt 文档并输出错误与警告
+- 按规范链接关系发现 Markdown 表示与覆盖页面的 llms.txt
+- 将链接文档展开为 XML LLM 上下文或 llms-full.txt
+- 支持自定义 fetcher，无 Composer 运行时依赖
 
 ## 适用场景
 
-- 为文档站点生成并校验 llms.txt 供 LLM 与 agent 读取
-- 在 PHP 应用中发现并解析页面对应的 llms.txt 与 Markdown 版本
-- 将站点文档展开为 LLM 上下文文件注入 AI 流程
+- 为网站或文档集生成结构化的 llms.txt 供 LLM 使用
+- 在应用中解析并校验第三方站点的 llms.txt
+- 把项目文档展开为 llms-full.txt 或 LLM 上下文文件
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L13: A PHP library for creating, parsing, validating, discovering, and expanding `/llms.txt` files.
 > L15: Build and consume machine-readable Markdown context for LLMs and AI agents with a focused PHP API and no Composer r
+> L19: `llms.txt` is an emerging Markdown-based convention for providing LLMs and AI agents with a concise, structured ove
+> L21: `llms-txt-php` gives PHP applications one API for working with that format:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "raphaelstolt/llms-txt-php 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d11346125854` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `990a21538935` · [字段定义](../../DATASET.md)*

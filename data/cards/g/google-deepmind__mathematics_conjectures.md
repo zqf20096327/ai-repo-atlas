@@ -43,13 +43,13 @@ DeepMind 论文《Advancing mathematics by guiding human intuition with AI》的
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/mathematics_conjectures 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 384 --> 389
-    line [385, 386, 387, 386, 387, 388, 387, 387]
+    title "google-deepmind/mathematics_conjectures 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 385 --> 389
+    line [386, 387, 386, 387, 388, 387, 387]
 ```
 
-2026-11-07 385 → 2026-12-07 387（+2）
+2026-11-08 386 → 2026-12-08 387（+1）
 
 
 ---

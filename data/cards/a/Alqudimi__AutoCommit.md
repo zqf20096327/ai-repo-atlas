@@ -46,12 +46,12 @@ AutoCommit 是一个 Git 自动化平台：连接 GitHub 仓库后，调用语�
 ```mermaid
 xychart-beta
     title "Alqudimi/AutoCommit 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    x-axis ["2026-12-04", "2026-12-08"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-04 18 → 2026-12-07 18（+0）
+2026-12-04 18 → 2026-12-08 18（+0）
 
 
 ---

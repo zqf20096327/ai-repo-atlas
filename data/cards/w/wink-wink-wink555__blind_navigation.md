@@ -45,13 +45,13 @@ ARIADNE 是为视障人士提供的辅助导航系统：百度步行路线与 GP
 
 ```mermaid
 xychart-beta
-    title "wink-wink-wink555/blind_navigation 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
-    y-axis "stars" 39 --> 44
-    line [40, 42, 43, 43]
+    title "wink-wink-wink555/blind_navigation 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
+    y-axis "stars" 41 --> 44
+    line [42, 43, 43]
 ```
 
-2026-11-07 40 → 2026-12-07 43（+3）
+2026-11-08 42 → 2026-12-08 43（+1）
 
 
 ---

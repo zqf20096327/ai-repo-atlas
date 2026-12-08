@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 33 --> 46
-    line [34, 45]
+    line [34, 45, 45]
 ```
 
-2026-12-06 34 → 2026-12-07 45（+11）
+2026-12-06 34 → 2026-12-08 45（+11）
 
 
 ---

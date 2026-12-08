@@ -41,6 +41,18 @@ AgentaOS 以 merchant of record 身份作为法律卖方销售产品：代收卡
 > L61: The Claude Code plugin gives your coding agent the AgentaOS tools and a guide to the integration patterns:
 > L70: Other MCP clients can run the MCP server from the `agentaos` package. It has 31 tools, the same operations as the C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AgentaOS/agentaos 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b1fbf4f8c47b` · [字段定义](../../DATASET.md)*

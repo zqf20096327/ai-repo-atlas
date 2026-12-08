@@ -1,10 +1,10 @@
 # ciaren-labs/Ciaren
 
-⭐ 37 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ciaren-labs/Ciaren) · [官网](https://ciaren.com) · 个人维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ciaren-labs/Ciaren) · [官网](https://ciaren.com) · 组织维护
 
-**本地优先的可视化 ETL 与数据/ML 流水线构建器，可导出 Python 代码**
+**本地优先的可视化 ETL 工具，支持提示词生成数据流水线**
 
-开源、本地优先的可视化 ETL 与低代码数据流水线工具：在画布上拖拽节点完成数据加载、清洗、联结、校验与转换，训练轻量机器学习模型，并调度运行；每个节点支持实时预览，流水线可导出为独立可运行的 pandas / Polars / lazy Polars 脚本或 Jupyter notebook，无专有运行时。面向数据分析师、数据工程师与 ML 从业者，支持插件扩展（自定义节点、连接器、模型类型）。以 pip 安装（wheel 内置 React 编辑器）、Docker Compose 或源码运行，SQLite 开箱即用。当前为 Alpha 阶段，1.0 前 API 与数据模型可能变更。
+开源、本地运行的可视化 ETL 与数据流水线构建器：拖拽节点完成清洗、转换、数据质量校验与轻量机器学习流程，每个节点可实时预览数据，支持调度运行，并可将流程导出为独立的 pandas/Polars Python 代码或 Jupyter notebook。核心无需模型 API key；可选的 Flow assistant 使用用户自备的 provider key 生成流程提案，需用户确认后才应用。插件机制支持自定义节点、连接器与 ML 模型类型。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 拖拽式画布构建数据与 ML 流水线，节点级实时预览
-- 导出独立 pandas / Polars / lazy Polars 脚本与 Jupyter notebook，无专有运行时
-- 本地优先执行（SQLite 开箱即用），数据不必离开本机
-- 插件架构支持自定义节点、连接器与 ML 模型类型（.ciarenplugin 包）
+- 拖拽式可视化构建 ETL 与 ML 流水线，节点级实时数据预览
+- 流程导出为独立 pandas/Polars Python 代码或 Jupyter notebook
+- 提示词生成流程的 Flow assistant，需用户确认后应用，可回溯撤销
+- 插件架构：自定义节点、连接器、ML 模型类型可独立打包分发
 
 ## 适用场景
 
-- 不写代码地完成数据清洗、转换与校验，并导出可审查的 Python 脚本
-- 在单机上原型化可重复运行的本地数据流水线，再用 CLI/API/SDK 自动化
-- 在画布上训练和评估轻量 ML 模型并跟踪 MLflow 指标
+- 清洗、重塑并校验数据集，导出为可读的 pandas/Polars 代码
+- 把 Jupyter 中的探索性数据流程转为可重复、可调度的流水线
+- 本地训练轻量机器学习模型并配合 MLflow 追踪
+- 作为插件作者分发自定义数据节点与连接器
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L40: Ciaren is an open-source, local-first **visual ETL tool** and **low-code data
-> L145: - **Machine learning:** split, train, cross-validate, predict, evaluate,
+> L5:  Open-source visual ETL on your machine. Wire the flow, run it on pandas or Polars, export the Python.
+> L53: Ciaren is also a visual ETL tool on its own. You drag nodes onto a canvas to load, clean, join, validate and transf
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ciaren-labs/Ciaren 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "ciaren-labs/Ciaren 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-07 36 → 2026-12-07 37（+1）
+2026-11-08 37 → 2026-12-08 37（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d1db361e030c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3e73348e537a` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: It is built with TypeScript (Fastify, SQLite, Vue 3) and runs as a single Node.js process – no external database, n
 > L23: - **Your choice of provider:** Claude Code or Codex on your server (no API key), or Anthropic, OpenAI, Google Gemin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Schneewittchelchen/elysium-cms 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fe2f6e66a261` · [字段定义](../../DATASET.md)*

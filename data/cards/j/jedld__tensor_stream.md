@@ -40,6 +40,18 @@
 > L5: TensorStream is an opensource framework for machine learning for ruby, its goal is to allow machine learning models 
 > L7: TensorStream is designed to support various backends with a Pure Ruby and OpenCL implementation. These implementatio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jedld/tensor_stream 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 501 --> 503
+    line [502, 502]
+```
+
+2026-12-07 502 → 2026-12-08 502（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ab39b87788ea` · [字段定义](../../DATASET.md)*

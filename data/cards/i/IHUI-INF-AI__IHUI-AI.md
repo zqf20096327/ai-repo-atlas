@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/IHUI-INF-AI/IHUI-AI) · [官网](https://aizhs.top) · 个人维护 · 中文 README
 
-**自托管全栈 AI 平台：模型网关+Agent 编排+多租户后端+8 端前端**
+**面向自托管需求的全栈 AI 平台：模型网关+Agent 编排+多租户后端+8 端前端**
 
-个人开发者维护的自托管全栈 AI 平台 monorepo：业务后端为 Fastify 5 + Drizzle + PostgreSQL（行级安全 RLS 多租户、pgvector），AI 服务为 FastAPI + LangGraph + LiteLLM + MCP，声称入库 118 个模型；前端覆盖 Web、API、小程序、移动 App、桌面（Tauri）、浏览器扩展、CLI 与 Capacitor 壳共 9 个 app 包。提供 Docker Compose 一条命令部署与本地 pnpm 开发模式，环境需 Node.js≥20、PostgreSQL≥15+pgvector、Redis≥7、Python≥3.12。采用 Apache-2.0 与商用授权的双许可模式，源码嵌入版权溯源水印并设 CI 校验。README 大量数字由脚本现场统计生成。
+自托管的全栈 AI 平台，由模型网关、Agent 编排（LangGraph+MCP+A2A）、多租户业务后端与多端前端组成。后端为 Fastify+Drizzle+PostgreSQL（RLS 行级安全），AI 服务为 FastAPI+LangGraph+LiteLLM+MCP，数据层使用 PostgreSQL+pgvector+Redis；前端覆盖 Web/小程序/移动/桌面/扩展/CLI 等 9 个 app 包，共享 16 个 packages。提供 RAG 知识库、Agent 市场、计费、i18n 等业务域，部署走 Docker Compose，并附带部署手册、监控与工程守门脚本。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- LiteLLM 模型网关 + LangGraph Agent 编排 + MCP，声称入库 118 个模型
-- PostgreSQL 行级安全（RLS）多租户，配 pgvector 向量检索与 Redis
-- 9 个 app 包覆盖 Web/API/小程序/移动/桌面/扩展/CLI，16 个共享包
-- Docker Compose 一条命令部署，提供迁移、监控、蓝绿发布等运维文档
+- AI 服务基于 FastAPI + LangGraph + LiteLLM + MCP，承担模型网关、Agent 引擎、RAG 与工作流
+- PostgreSQL 行级安全（RLS）多租户 + pgvector 向量检索
+- 9 个 app 包覆盖 Web/API/小程序/移动/桌面/扩展/CLI，共享 16 个 packages
+- README 数字由脚本现算生成并有守门校验（gen-doc-numbers / check-doc-numbers）
 
 ## 适用场景
 
-- 自托管一套带多租户与计费的 AI SaaS 平台
-- 通过统一网关接入多家 LLM 并编排 Agent 与 RAG 知识库
-- 一套代码库同时交付 Web、小程序、移动、桌面与浏览器扩展多端
+- 自托管一套带多租户与计费的 LLM 网关和 Agent 平台
+- 搭建带 RAG 知识库与 Agent 市场的 AI 业务系统
+- 同时提供 Web、小程序、移动 App、桌面等多端 AI 入口
 
 ## 场景标签
 
-`Agent 框架` `模型网关` `RAG` `聊天机器人` · 领域:Agent 开发
+`Agent 框架` `模型网关` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23:  自托管的全栈 AI 平台 :模型网关 + Agent 编排 + 多租户业务后端 + 8 端前端 · Apache 2.0 商业可用 · 5 分钟 Fork 到上线
 > L45: |一句话|自托管的全栈 AI 平台:模型网关 + Agent 编排 + 多租户业务后端 + 8 端前端|
+> L47: |AI 服务|`apps/ai-service` — FastAPI + LangGraph + LiteLLM + MCP(Python)|
 > L137: |AI 服务|`apps/ai-service`|FastAPI + LangGraph + LiteLLM + MCP|模型网关、Agent 引擎、RAG、工作流|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "IHUI-INF-AI/IHUI-AI 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    title "IHUI-INF-AI/IHUI-AI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-11-07 31 → 2026-12-07 33（+2）
+2026-11-08 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a8478f28ca3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `523a5b963bab` · [字段定义](../../DATASET.md)*

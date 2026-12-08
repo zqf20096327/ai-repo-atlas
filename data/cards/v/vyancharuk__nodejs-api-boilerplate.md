@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vyancharuk/nodejs-api-boilerplate 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 163 --> 166
-    line [165, 164, 164]
+    title "vyancharuk/nodejs-api-boilerplate 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 163 --> 165
+    line [164, 164]
 ```
 
-2026-11-07 165 → 2026-12-07 164（-1）
+2026-11-08 164 → 2026-12-08 164（+0）
 
 
 ---

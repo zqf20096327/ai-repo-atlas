@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anujdutt9/Handwritten-Digit-Recognition-using-Deep-Learning 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 271 --> 274
-    line [272, 273, 273]
+    title "anujdutt9/Handwritten-Digit-Recognition-using-Deep-Learning 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 272 --> 274
+    line [273, 273]
 ```
 
-2026-11-07 272 → 2026-12-07 273（+1）
+2026-11-08 273 → 2026-12-08 273（+0）
 
 
 ---

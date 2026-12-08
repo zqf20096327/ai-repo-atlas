@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TianhongDai/reinforcement-learning-algorithms 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 696 --> 699
-    line [698, 697, 697]
+    title "TianhongDai/reinforcement-learning-algorithms 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 696 --> 698
+    line [697, 697]
 ```
 
-2026-11-07 698 → 2026-12-07 697（-1）
+2026-11-08 697 → 2026-12-08 697（+0）
 
 
 ---

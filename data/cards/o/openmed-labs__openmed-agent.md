@@ -46,13 +46,13 @@ OpenMed Agent 是一个在终端运行的 CLI AI 代理，供临床医生、医�
 
 ```mermaid
 xychart-beta
-    title "openmed-labs/openmed-agent 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-07"]
-    y-axis "stars" 33 --> 38
-    line [34, 36, 37, 37]
+    title "openmed-labs/openmed-agent 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-08"]
+    y-axis "stars" 35 --> 38
+    line [36, 37, 37]
 ```
 
-2026-11-07 34 → 2026-12-07 37（+3）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---

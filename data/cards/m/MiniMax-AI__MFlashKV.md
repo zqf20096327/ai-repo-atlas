@@ -41,6 +41,18 @@ C++17/CUDA 编写的加速器存储访问库：在 SSD 宿主机上通过内核�
 > L16: |NVIDIA CUDA|A GPU warp drives a RoCEv2 RC queue pair through DOCA GPUNetIO.|Batch descriptors, CUDA API|
 > L17: |Ascend 950 AIV|An AIV drives a dedicated UDMA queue to segments exported by a local CPU URMA endpoint.|Batch descr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MiniMax-AI/MFlashKV 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 214 --> 216
+    line [215, 215]
+```
+
+2026-12-07 215 → 2026-12-08 215（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `67f2e9650b5e` · [字段定义](../../DATASET.md)*

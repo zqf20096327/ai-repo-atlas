@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lirantal/awesome-mcp-best-practices 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 84 --> 88
-    line [85, 87, 86, 87, 87]
+    title "lirantal/awesome-mcp-best-practices 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 85 --> 88
+    line [87, 86, 87, 87]
 ```
 
-2026-11-07 85 → 2026-12-07 87（+2）
+2026-11-08 87 → 2026-12-08 87（+0）
 
 
 ---

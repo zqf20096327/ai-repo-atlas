@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
 
-**给编码 agent 的 MRI 科研技能与参考知识库（7 个技能）**
+**面向 MRI 科研 agent 的开源技能包：领域知识+工具+研究记忆**
 
-面向编码 agent 的 MRI 研究指导资源库：提供 7 个可安装技能（Markdown 指令与辅助工具），覆盖 MRI 物理、序列设计、重建、深度学习重建、扩散 MRI、硬件与科研工作流，指导 agent 选择与使用 PyPulseq、KomaMRI、BART、SigPy、MRtrix3、DIPY 等既有科学工具；附带按主题组织的论文/教科书注释书目与项目本地研究记忆笔记本（.mrfoundry/）。技能安装不包含科学应用本体，科学工具需单独安装；结果依赖具体 agent 与工具访问，README 明示其为示例而非保证。
+MRFoundry 是供编程型研究 agent 使用的开源技能包，覆盖 MRI 物理、序列设计、图像重建与扩散分析。技能以 Markdown 指令与辅助脚本形式组织，配合项目记忆目录 .mrfoundry/ 记录实验、偏好与经验教训；改进通过研究者评审的 PR 回写共享技能包，不训练模型权重。科研工具（PyPulseq、KomaMRI、BART、MRtrix3 等）需另行安装，由 agent 按技能指引在隔离环境中配置。研究者设定问题并评估结论，agent 负责规划、执行与检查。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 7 个可安装技能覆盖序列设计、重建、扩散 MRI 等 MRI 科研环节
-- 指导 agent 在隔离环境中安装并测试 PyPulseq/KomaMRI/BART 等既有工具
-- 带完整引文与来源链接的注释参考书目（含论文、课程、数据集）
-- 项目本地研究记忆笔记本（INDEX/runs/lessons 结构）
+- 7 类 MRI 技能：研究流程、序列设计、重建、深度学习重建、扩散 MRI、硬件等
+- .mrfoundry/ 项目记忆：检索→执行→评估→更新→复用循环
+- 研究者评审驱动的技能改进机制，改进知识而不改模型权重
+- 论文写作指南支持 MRM/MICCAI/JMRI/IEEE TMI 投稿流程
 
 ## 适用场景
 
-- 让编码 agent 按领域知识设计并模拟 MRI 序列、重建数据
-- 为 MRI 重建研究规划基线、指标与文献综述
-- 在项目内沉淀实验记录与可复用研究经验
-- 按 MRM/MICCAI 等期刊要求规划论文写作与证据映射
+- 让编码 agent 设计并仿真 MRI 序列后重建数据
+- 规划可复现的 MRI 重建对比研究
+- 整理实验记录并起草期刊论文计划
+- 为 DWI/DTI 分析选择工具与验证流程
 
 ## 场景标签
 
-`科研工具` `知识库管理` `教程课程` · 领域:知识与检索
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L11: Coding agents can write MRI code, but choosing the right signal model, data convention, tool and validation takes d
-> L40: Choose one, several or all seven skills. Browse the skills directory. These are Markdown instructions and supportin
-> L132: **Papers and textbooks by skill →** — all seven skills have an
+> L9: **MRFoundry is an open-source skill package for research agents working across MRI physics, acquisition, reconstruct
+> L42: Choose individual skills or the full package. Browse the skills directory. These are Markdown instructions and supp
+> L116: A lesson should change a concrete decision in the next task, then be checked again. Keep user preferences separate
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "KeWang0622/MRFoundry 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 29 --> 37
-    line [30, 31, 32, 33, 35, 36, 36]
+    title "KeWang0622/MRFoundry 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-15", "2026-12-03", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 35, 36, 36]
 ```
 
-2026-11-07 30 → 2026-12-07 36（+6）
+2026-11-08 31 → 2026-12-08 36（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9849841e2117` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `60e4a64c6ee0` · [字段定义](../../DATASET.md)*

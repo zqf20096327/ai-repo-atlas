@@ -40,6 +40,18 @@
 > L3: This project contains an implementation of a Linear Regression model from scratch in Python, as well as an example u
 > L7: To use the Linear Regression model, simply import the `LinearRegression` class from the `LinearRegression.py` file i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mahdi-eth/Linear-Regression-from-Scratch 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-07 16 → 2026-12-08 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1d97d346ecf2` · [字段定义](../../DATASET.md)*

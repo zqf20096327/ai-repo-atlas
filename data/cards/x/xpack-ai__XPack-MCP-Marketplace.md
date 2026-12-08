@@ -45,13 +45,13 @@ XPack 是一个自托管的开源 MCP 市场建站平台：一键将 OpenAPI 转
 
 ```mermaid
 xychart-beta
-    title "xpack-ai/XPack-MCP-Marketplace 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 170 --> 174
-    line [173, 171, 172, 172]
+    title "xpack-ai/XPack-MCP-Marketplace 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 170 --> 173
+    line [171, 172, 172]
 ```
 
-2026-11-07 173 → 2026-12-07 172（-1）
+2026-11-08 171 → 2026-12-08 172（+1）
 
 
 ---

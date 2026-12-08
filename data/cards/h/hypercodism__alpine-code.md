@@ -44,13 +44,13 @@ MIT 许可的开源桌面端 coding agent，附图形界面：打开本地文件
 
 ```mermaid
 xychart-beta
-    title "hypercodism/alpine-code 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 28 --> 38
-    line [29, 36, 37, 37]
+    title "hypercodism/alpine-code 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 35 --> 38
+    line [36, 37, 37]
 ```
 
-2026-11-07 29 → 2026-12-07 37（+8）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---

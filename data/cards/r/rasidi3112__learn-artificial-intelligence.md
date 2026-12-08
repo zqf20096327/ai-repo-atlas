@@ -1,10 +1,10 @@
 # rasidi3112/learn-artificial-intelligence
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护
 
-**面向初学者与教师的免费开源 AI 静态课程网站（17 模块）**
+**面向初学者/学生/教师的免费开源 AI 课程静态网站**
 
-一个无构建步骤、纯 HTML/CSS/JavaScript 的静态网站课程：17 个模块从神经网络基础覆盖到 LLM、AI Agent、RAG 与边缘 AI，共约 380 分钟阅读量，含浏览器内神经网络训练 playground、37 题随机化测验、15 种语言界面、进度追踪、笔记与自签发 PDF 证书。所有数据存于 localStorage，可 JSON 导入导出，首次访问后可离线运行。面向学生、转行者和教师，可直接部署到 GitHub Pages 或校内网。
+一个纯静态的 AI 入门课程网站：17 个模块（从神经网络到 LLM、RAG、AI Agent）、37 题测验、浏览器内神经网络训练沙盘，支持 15 种语言界面与课程内容。无注册、无追踪、无构建步骤，进度/笔记/证书数据存于 localStorage 并支持 JSON 导出导入，Service Worker 实现离线访问。可直接打开链接使用，或 git clone 后用任意静态服务器本地运行，也可部署到 GitHub Pages/Netlify。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 17 个模块，380 分钟阅读量，覆盖从神经元到 RAG 与边缘 AI
-- 浏览器内神经网络 playground：可拖动权重、加层、观察决策边界
-- 37 题随机化测验 + 自签发 PDF 证书 + JSON 进度导出
-- 15 种语言（含 RTL 阿拉伯语），localStorage 存储与离线缓存
+- 17 个模块、380 分钟阅读，覆盖 NLP、强化学习、RAG 评估等主题
+- 浏览器内神经网络沙盘：拖拽权重、加层、观察决策边界变化
+- 15 种语言（含 RTL 阿拉伯语）的课程与测验内容
+- 纯 HTML/CSS/JS 无依赖，localStorage 存储，一次访问后可离线使用
 
 ## 适用场景
 
-- 自学 AI 基础，从零开始系统了解神经网络到 LLM
-- 课堂教学：学生免注册打开链接即学，导出测验结果作作业凭证
-- 校内网或离线环境下运行完整课程
+- 零基础自学 AI 概念并完成测验拿证书
+- 教师给学生布置课程作业并导出进度作为凭证
+- 低网络条件的教室在内网/离线环境授课
+- 多语言班级中每位学生选择自己的界面语言
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:教育/学习资源
 
 ## 证据(README 行号)
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "rasidi3112/learn-artificial-intelligence 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
-    y-axis "stars" 26 --> 33
-    line [27, 31, 32, 32]
+    title "rasidi3112/learn-artificial-intelligence 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-07 27 → 2026-12-07 32（+5）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `790c70bacdff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ea6b22f6475c` · [字段定义](../../DATASET.md)*

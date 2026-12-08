@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "devmount/GermanWordEmbeddings 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    title "devmount/GermanWordEmbeddings 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
     y-axis "stars" 243 --> 246
-    line [245, 244, 245, 245]
+    line [244, 245, 245]
 ```
 
-2026-11-07 245 → 2026-12-07 245（+0）
+2026-11-08 244 → 2026-12-08 245（+1）
 
 
 ---

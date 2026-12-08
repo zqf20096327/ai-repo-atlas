@@ -46,12 +46,12 @@ WordPress 插件：通过 WP-Cron 每日检查所监控的 GitHub 仓库新发�
 ```mermaid
 xychart-beta
     title "jakemgold/github-release-posts-wordpress 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-07 19 → 2026-12-07 20（+1）
+2026-11-08 19 → 2026-12-08 20（+1）
 
 
 ---

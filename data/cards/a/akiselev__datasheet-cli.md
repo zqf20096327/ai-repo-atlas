@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/akiselev/datasheet-cli) · 个人维护
 
-**用 Gemini 从电子元件 PDF 数据手册提取结构化数据的 CLI**
+**面向 LLM agent 与硬件工程师的元器件数据手册提取 CLI**
 
-Rust 编写的命令行工具：将 PDF 数据手册上传至 Gemini（默认 gemini-3.8-flash，可用 --model 覆盖），输出可导入 CAD/符号生成器/设计规则检查的结构化 JSON。提供 12 类提取任务（pinout、footprint、电气规格、电源、高速约束、应用电路网表、自定义 prompt 等），并集成 Mouser/DigiKey/JLCPCB/SnapEDA 元件搜索与下载、SVD 寄存器文件检索、库存价格查询。PDF 缓存 48 小时避免重复上传。限制：仅支持 Gemini，不支持 OpenAI/Anthropic；无 OCR 扫描件支持。
+Rust 编写的命令行工具：将 PDF 数据手册上传至 Gemini 的视觉能力，抽取引脚配置、封装尺寸、电气规格、供电要求、高速布线约束、应用电路网表等结构化 JSON，输出可接入 CAD 工具与文档流水线。同时集成 Mouser、DigiKey、JLCPCB/LCSC、SnapEDA 的元器件搜索、数据手册下载、库存与价格查询。依赖 Google AI Studio API key；PDF 结果缓存 48 小时；二进制发布暂未提供，需从源码编译（Rust 1.95+）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的命令行工具：将 PDF 数据手册上传至 Gemini（默认 ge
 
 ## 能力要点
 
-- 12 类提取任务输出结构化 JSON，支持自定义 prompt 与 JSON schema
-- Mouser/DigiKey/JLCPCB/SnapEDA 分销商集成：搜索、下载、库存价格
-- SVD 寄存器映射文件检索（872 文件、25 厂商，无需 API key）
-- PDF 上传 Gemini File API 后本地缓存 48 小时
+- 12 种抽取任务（pinout/footprint/characteristics/power/high-speed/application-circuit/custom 等）输出结构化 JSON
+- 集成 Mouser/DigiKey/JLCPCB/SnapEDA 的搜索、下载、库存与定价查询
+- SnapEDA 路径返回精确 CAD 坐标（非 LLM 解读），支持 altium/eagle/kicad 下载格式
+- 抽取附带防幻觉机制：验证数据、缺失值显式标注 null
 
 ## 适用场景
 
-- 从数据手册提取引脚表生成 KiCad 原理图符号
-- 提取封装尺寸用于 PCB 焊盘设计
-- 批量比较多款电源芯片的电气规格
-- 查询元件库存、价格与生命周期状态
+- PCB 设计中快速提取芯片引脚表生成原理图符号
+- 批量抽取多款器件的电气参数做对比
+- 为 LLM agent 提供元器件数据的结构化接口
+- 从数据手册中裁剪封装图导出 PNG
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Rust 编写的命令行工具：将 PDF 数据手册上传至 Gemini（默认 ge
 
 > L3: A command-line tool that extracts structured data from PDF datasheets using LLMs. Point it at a datasheet, get back 
 > L16: Datasheets are the lifeblood of hardware design, but they're trapped in PDFs that were designed for humans to read,
-> L68: That's it. The tool handles uploading the PDF to Gemini, manages caching (PDFs are cached for 48 hours to avoid re-
+> L68: 1. Get a Google AI Studio API key (free tier works)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "akiselev/datasheet-cli 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    title "akiselev/datasheet-cli 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-07 30 → 2026-12-07 32（+2）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `97a81e3f4fe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1e714795b724` · [字段定义](../../DATASET.md)*

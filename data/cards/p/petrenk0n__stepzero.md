@@ -42,6 +42,18 @@ PyTorch 小型代码库（decoder-only Transformer、预训练脚本、AdamW 与
 > L4: script, and two optimizers), a set of lessons that walk through the code, and a local
 > L16: and watching what happens. You don't need an ML background. Lessons define each term the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "petrenk0n/stepzero 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-07 8 → 2026-12-08 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f19e8ce7b190` · [字段定义](../../DATASET.md)*

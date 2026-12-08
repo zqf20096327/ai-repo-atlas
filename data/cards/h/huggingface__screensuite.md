@@ -43,13 +43,13 @@ Hugging Face 维护的 GUI agent 评测套件，覆盖感知（ScreenSpot 系列
 
 ```mermaid
 xychart-beta
-    title "huggingface/screensuite 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 147 --> 153
-    line [148, 150, 151, 152, 152]
+    title "huggingface/screensuite 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 149 --> 153
+    line [150, 151, 152, 152]
 ```
 
-2026-11-07 148 → 2026-12-07 152（+4）
+2026-11-08 150 → 2026-12-08 152（+2）
 
 
 ---

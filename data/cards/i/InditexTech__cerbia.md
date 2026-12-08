@@ -45,13 +45,13 @@ CerbIA 围绕 AI agent 的输入和输出组装安全门（gate）：一个门�
 
 ```mermaid
 xychart-beta
-    title "InditexTech/cerbia 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 32 --> 53
-    line [33, 52, 52]
+    title "InditexTech/cerbia 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
 ```
 
-2026-11-07 33 → 2026-12-07 52（+19）
+2026-11-08 52 → 2026-12-08 52（+0）
 
 
 ---

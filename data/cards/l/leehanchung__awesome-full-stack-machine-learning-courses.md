@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leehanchung/awesome-full-stack-machine-learning-courses 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-07"]
+    title "leehanchung/awesome-full-stack-machine-learning-courses 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-08"]
     y-axis "stars" 536 --> 539
-    line [537, 538, 537, 538, 537, 537]
+    line [538, 537, 538, 537, 537]
 ```
 
-2026-11-07 537 → 2026-12-07 537（+0）
+2026-11-08 538 → 2026-12-08 537（-1）
 
 
 ---

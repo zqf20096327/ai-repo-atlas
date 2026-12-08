@@ -40,6 +40,18 @@
 > L23: 1. **Gemini 1.5 Flash Vision:** Scans produce in crates, segments 40+ native Indian vegetable varieties, and calcul
 > L24: 2. **Gemini Live Indic Voice Agent:** Semi-literate vendors speak naturally in regional dialects (Hindi, Marathi, T
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TechByteco/thela-os 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f87766418f4e` · [字段定义](../../DATASET.md)*

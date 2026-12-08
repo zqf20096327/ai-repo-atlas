@@ -1,16 +1,16 @@
 # IvenKooLab/comfy-agent
 
-⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 组织维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
 
-**ComfyUI 本地桌面工作台：创作、模板、模型管理与短剧批量流水线**
+**本地 AI 短剧创作台：桌面窗口管理 ComfyUI 生图生视频**
 
-面向本地 ComfyUI 用户的零依赖桌面客户端（约 10MB exe，纯 Python 标准库后端 + 原生 JS 前端）：集成文生图/文生图视频创作（Flux、MiniMax H3）、600+ 官方模板、可视化 SVG 工作流编辑器、支持断点续传的模型管理器、角色 LoRA 绑定、分集短剧批量流水线（剧本→分镜→批量队列→拼接 BGM），并内置 MCP server（stdio + JSON-RPC 2.0）供外部 agent 调用。需本地运行 ComfyUI（默认 127.0.0.1:8188）。
+本地优先的桌面 AI 创作台，通过原生窗口（pywebview/WebView2）管理本机 ComfyUI：中文提示词自动增强为英文后调用 Flux/H3 等工作流生图生视频，提供画廊、600+ 官方模板库、SVG 可视化工作流编辑、模型断点续传下载、任务队列、分集脚本到成片拼接的短剧产线（含镜头预检门禁）以及 Obsidian 知识库。后端纯 Python 标准库、前端原生 JS；需本机 ComfyUI 运行于 127.0.0.1:8188，另内置 MCP 服务器供外部 Agent 调用。Windows 安装包从 Releases 获取，源码模式用 python 启动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 600+ ComfyUI 官方模板预览与一键载入
-- 角色 LoRA 绑定与分集短剧批量流水线
-- 模型预设套件一键断点续传下载
-- 内置零依赖 MCP server，可被 Claude Desktop/Cursor 等调用
+- 12 个功能页覆盖创作、画廊、模板、工作流、模型管理、产线、启动器、知识库等
+- 短剧产线：分集脚本解析→镜头清单→批量排队→拼接成片，含 18 条出片前门禁规则
+- 内置零依赖 MCP 服务器（stdio + JSON-RPC 2.0），暴露 query_status/submit_generation 等 4 个工具
+- 中文输入自动增强为英文提示词（GLM 精修，MyMemory 兜底）
 
 ## 适用场景
 
-- 用桌面窗口管理本地 ComfyUI 的生成、队列与模型
-- 制作分集短剧：剧本到分镜到批量出片
-- 通过 MCP 让外部 agent 驱动 ComfyUI 工作流
+- 用中文提示词在本地显卡上批量生图生视频做短剧
+- 一键下载模型与 ComfyUI 官方模板并可视化管理工作流
+- 把本地 ComfyUI 能力通过 MCP 接入 Claude Desktop/Cursor 等外部 Agent
+- 分集脚本到成片拼接的短剧批量生产与镜头质量预检
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L14: One native window that runs your local ComfyUI end to end: prompt-to-image/video creation, a gallery, a visual work
-> L36: - 🔌 **MCP Server** — expose ComfyAgent to any MCP host (see below)
+> L10: 本地优先的 AI 创作台：一个原生窗口管理你的 ComfyUI —— 中文提示词生图/生视频、成果画廊、可视化工作流、600+ 模板库、模型管理、任务队列、产线批次、Obsidian 知识库、硬件监控。
+> L21: - 🎨 **创作**：中文输入自动增强为英文提示词（GLM 精修，MyMemory 兜底）→ Flux / **MOSS-Image** / **FLUX 3 Klein**（2026-10 双新开源，已内置）生图 / H3 W4
+> L44: ## MCP Server（外部 Agent 接入）
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "IvenKooLab/comfy-agent 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 29 --> 36
-    line [30, 31, 32, 33, 34, 35, 35]
+    title "IvenKooLab/comfy-agent 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 30 → 2026-12-07 35（+5）
+2026-11-08 31 → 2026-12-08 35（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7561243f27fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ff6b2f26ba54` · [字段定义](../../DATASET.md)*

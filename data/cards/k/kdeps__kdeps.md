@@ -46,13 +46,13 @@ kdeps 将单个 workflow.yaml 编译为自托管的 AI agent：定时任务、�
 
 ```mermaid
 xychart-beta
-    title "kdeps/kdeps 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    title "kdeps/kdeps 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
 ```
 
-2026-11-07 37 → 2026-12-07 38（+1）
+2026-11-08 38 → 2026-12-08 38（+0）
 
 
 ---

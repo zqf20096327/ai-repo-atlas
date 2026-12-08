@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
-**零依赖的 LLM 输出校验层：结构化判定是否信任模型回答**
+**给 LLM 应用加输出检查点的 Python 库：拒绝不可靠输出**
 
-面向 LLM 应用开发者的 Python 检查点库：在模型响应与应用后续动作之间插入校验层，提供 check()（解析、歧义、置信度、自定义验证器，失败按原因重试）、check_with_evidence()（用应用提供的比较函数核验答案与证据，自身不调用 LLM）和异步 acheck() 三个 API，输出结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）。零依赖、供应商无关，模型调用函数、证据检索均由应用侧提供。提供 Groq、Gemini、Anthropic、Ollama 的可运行集成示例及 RAG 比较器研究记录，声明示例结果非通用准确性保证。
+零依赖的 Python 检查点层，插入在模型响应与应用下一步动作之间：booth.check() 包装应用已有的模型调用函数，对输出做解析、歧义、置信度与自定义校验检查，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）供应用决定放行或拒绝；check_with_evidence() 用调用方提供的比较器核验答案与证据的一致性，本身不调用 LLM。支持同步与异步 API、provider 无关、自定义输出指令与重试次数。库自身不做事实正确性保证，可靠性取决于比较器选择。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- check/check_with_evidence/acheck 三种校验 API，返回结构化 BoothResult 与五种状态码
-- 零依赖、供应商无关，应用自带模型调用函数与比较器
-- 证据核验模式（check_with_evidence）不自行调用 LLM
-- 提供 Groq/Gemini/Anthropic/Ollama 集成示例与 NLI/关键词比较器的对比记录
+- 三个 API：check()（同步）、acheck()（异步）、check_with_evidence()（证据比对，不调用 LLM）
+- 五种结构化状态码（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）与诊断字段
+- 零依赖、provider 无关：由应用提供模型调用函数
+- 自定义 suffix 替换输出指令，为推理类任务留出思考空间
 
 ## 适用场景
 
-- LLM 应用在执行模型输出前拦截低置信、歧义或无证据的回答
-- 退款政策等文档问答场景中核验答案是否与给定证据一致
-- 区分模型调用失败与校验失败等不同故障类型
+- 拦截编造回答：按政策文档证据核验模型答案后再放行
+- 在生产流水线中区分解析失败、低置信度与调用失败的原因
+- 本地小模型上验证自报置信度的可靠性
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L36: BOOTH adds a checkpoint between an LLM response and your application's next action. It returns a structured `BoothR
-> L109: BOOTH provides three primary APIs:
-> L177: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
+> L161: |`booth.check()`|Synchronous|Evaluates model responses for parsing, ambiguity, confidence, and an optional custom 
+> L225: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Vedantgitbot/booth 星数(近 14 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 19 --> 37
-    line [20, 26, 27, 28, 29, 30, 31, 32, 33, 34, 33, 34, 36, 36]
+    title "Vedantgitbot/booth 星数(近 13 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 25 --> 37
+    line [26, 27, 28, 29, 30, 31, 32, 33, 34, 33, 34, 36, 36]
 ```
 
-2026-11-07 20 → 2026-12-07 36（+16）
+2026-11-08 26 → 2026-12-08 36（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `cee2685be3c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f744b3c99293` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ README 描述一个托管式 API 中转站服务：把 GPT、Claude、Gemini、G
 > L16: 把 GPT、Claude、Gemini、Grok、DeepSeek 这些模型收进**同一个接口**。你拿一串密钥、填一个地址，任何支持 OpenAI 协议的客户端立刻能用。
 > L97: |**兼容 OpenAI 协议**|base_url 指过来就行，OpenAI SDK、开源客户端、插件、脚本全都能直接用，业务代码一行不用改|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kuku-momo/pojia-pojia 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `b348e0c433f3` · [字段定义](../../DATASET.md)*

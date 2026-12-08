@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "holysoles/bot-wrangler-traefik-plugin 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 17 --> 23
-    line [18, 21, 22, 22]
+    title "holysoles/bot-wrangler-traefik-plugin 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-07 18 → 2026-12-07 22（+4）
+2026-11-08 21 → 2026-12-08 22（+1）
 
 
 ---

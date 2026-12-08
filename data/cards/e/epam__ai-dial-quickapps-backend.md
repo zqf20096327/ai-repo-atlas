@@ -45,12 +45,12 @@ Quick Apps (2.0) 是构建 DIAL 应用的组合器：通过 JSON-schema 校验�
 ```mermaid
 xychart-beta
     title "epam/ai-dial-quickapps-backend 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

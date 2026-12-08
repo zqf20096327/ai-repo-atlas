@@ -45,12 +45,12 @@ mlr3 生态的 R 扩展包，实现 Successive Halving 与 Hyperband 两种多�
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3hyperband 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-07 19 → 2026-12-07 19（+0）
+2026-11-08 19 → 2026-12-08 19（+0）
 
 
 ---

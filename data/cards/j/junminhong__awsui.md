@@ -45,13 +45,13 @@ Python CLI 工具，解决 AWS profile 命名因机器而异的问题：将项�
 
 ```mermaid
 xychart-beta
-    title "junminhong/awsui 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    title "junminhong/awsui 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
 ```
 
-2026-11-07 124 → 2026-12-07 125（+1）
+2026-11-08 125 → 2026-12-08 125（+0）
 
 
 ---

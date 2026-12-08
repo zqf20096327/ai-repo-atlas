@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "maximer-v/qwenderwriter 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    title "maximer-v/qwenderwriter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-02 7 → 2026-12-07 8（+1）
+2026-11-08 8 → 2026-12-08 8（+0）
 
 
 ---

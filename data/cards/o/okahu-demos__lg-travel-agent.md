@@ -45,12 +45,12 @@ Okahu 团队维护的演示型 Python 应用：基于 LangGraph 多 Agent 框架
 ```mermaid
 xychart-beta
     title "okahu-demos/lg-travel-agent 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-07 12 → 2026-12-07 12（+0）
+2026-11-08 12 → 2026-12-08 12（+0）
 
 
 ---

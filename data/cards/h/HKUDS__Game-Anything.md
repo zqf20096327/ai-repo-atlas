@@ -40,6 +40,18 @@
 > L64:  Describe your learning goal to your AI coding assistant. With Game-Anything, it turns the goal into a browser game
 > L276: Game-Anything is a harness for AI coding tools. It has five layers.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HKUDS/Game-Anything 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 538 --> 540
+    line [539, 539]
+```
+
+2026-12-07 539 → 2026-12-08 539（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c50eb13a1121` · [字段定义](../../DATASET.md)*

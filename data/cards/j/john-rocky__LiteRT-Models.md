@@ -2,9 +2,9 @@
 
 ⭐ 33 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**Android 端侧 TFLite 模型库：91 个经 GPU 转换的 .tflite 模型**
+**120+ 个转成 LiteRT/tflite 的 Android 端侧模型库**
 
-面向 Android 开发者的转换模型库：收录 91 个由 PyTorch 经 Google litert-torch 转换的 .tflite 模型（截至 2026-09-08），覆盖目标检测、姿态估计、OCR、语音识别、TTS、LLM 对话等任务。每个模型附下载链接、输入输出形状、预处理说明、生成该模型的转换脚本与独立 Kotlin 示例应用。模型在手机 GPU 上通过 CompiledModel 全算子运行（无 CPU 回退），聊天模型运行于 LiteRT-LM；GPU 兼容性改写收录在转换指南与 litert_gpu_toolkit 中。不使用 MediaPipe 与厂商 SDK。表中给出各机型实测延迟。
+将 120 余个模型转换为可在 Android 上通过 LiteRT（原 TensorFlow Lite）运行的 `.tflite` 格式，按检测/分割/姿态/图像增强/语音识别/TTS/聊天/翻译/嵌入/时序预测等任务分类，附输入输出形状、预处理说明、转换脚本与独立的 Kotlin 示例应用。多数模型通过 CompiledModel 在手机 GPU 上执行；超过约 150 MB 的模型需从文件路径加载；聊天模型运行于 LiteRT-LM。使用方式为下载模型文件并加入 Google Maven 依赖，从 TensorFlow Lite 迁移提供包名映射文档。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 91 个 PyTorch→.tflite 转换模型，附转换脚本与 Kotlin 示例应用
-- CompiledModel GPU 全算子委托运行，无 CPU 回退，不依赖 MediaPipe 与厂商 SDK
-- 覆盖检测/分割/姿态/OCR/TTS/ASR/嵌入/LLM 对话等多类任务
-- 提供 GPU 兼容性改写的转换指南与 litert_gpu_toolkit
+- 120+ 个已转换为 .tflite 的模型，覆盖检测、分割、语音、生成等多类任务
+- 多数模型通过 CompiledModel 在手机 GPU 上运行全部算子
+- 每个模型附输入输出形状、预处理、转换脚本与 Kotlin 示例应用
+- 提供 PyTorch 模型 GPU 转换工具包 litert_gpu_toolkit
 
 ## 适用场景
 
-- 查找可在 Android GPU 上直接运行的端侧模型并获取延迟参考
-- 参照转换脚本与指南把自己的 PyTorch 模型转到 .tflite GPU 路径
-- 用现成 Kotlin 示例应用快速验证某模型在目标机型上的表现
+- 在 Android 应用中集成本地目标检测或分割模型
+- 在手机上运行端侧语音识别与语音合成
+- 将自有 PyTorch 模型转换为可 GPU 运行的 tflite
 
 ## 场景标签
 
-`目标检测` `OCR` `语音识别` `语音合成` · 领域:内容生成
+`语音合成` `语音识别` `目标检测` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: LiteRT is Google's on-device ML runtime for Android and the successor to TensorFlow Lite (renamed 2024-09): PyTorch 
-> L5: This repository is the model zoo for that path: **91 converted models** (as of 2026-09-08), each with its download, 
+> L3: This repo has more than 120 models converted to run on Android with LiteRT, Google's on-device ML runtime. LiteRT is
+> L30: |Task|Models|
+> L51: MODELS.md lists every model with its speed and download.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "john-rocky/LiteRT-Models 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 25 --> 34
-    line [26, 27, 28, 29, 30, 31, 32, 33]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-13", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 26 → 2026-12-07 33（+7）
+2026-11-08 27 → 2026-12-08 33（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `df8a91b891ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `1bacf4d9e3c6` · [字段定义](../../DATASET.md)*

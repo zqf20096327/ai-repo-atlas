@@ -44,13 +44,13 @@ Azure 官方沉浸式工坊，指导开发者基于微软 Copilot 技术栈（Az
 
 ```mermaid
 xychart-beta
-    title "Azure/intelligent-app-workshop 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 207 --> 211
-    line [208, 210, 210]
+    title "Azure/intelligent-app-workshop 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 209 --> 211
+    line [210, 210]
 ```
 
-2026-11-07 208 → 2026-12-07 210（+2）
+2026-11-08 210 → 2026-12-08 210（+0）
 
 
 ---

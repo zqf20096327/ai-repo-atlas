@@ -42,6 +42,18 @@
 > L100: Quire talks to Claude through the Claude Agent SDK,
 > L100: Quire talks to Claude through the Claude Agent SDK,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jwuthri-cloud/QuireAi 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
+```
+
+2026-12-07 91 → 2026-12-08 91（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `a607b2f0aaab` · [字段定义](../../DATASET.md)*

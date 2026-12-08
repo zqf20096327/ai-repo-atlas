@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KavinduLaX/LibertyWing-Airline-Delay-Prediction-System 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-22", "2026-12-07"]
+    title "KavinduLaX/LibertyWing-Airline-Delay-Prediction-System 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-22", "2026-12-08"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 16, 15, 15]
+    line [15, 16, 15, 15]
 ```
 
-2026-11-02 16 → 2026-12-07 15（-1）
+2026-11-08 15 → 2026-12-08 15（+0）
 
 
 ---

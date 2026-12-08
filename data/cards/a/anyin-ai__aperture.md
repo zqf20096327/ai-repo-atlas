@@ -1,58 +1,58 @@
 # anyin-ai/aperture
 
-⭐ 32 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anyin-ai/aperture) · 组织维护 · 中文 README
+⭐ 32 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
 
-**自托管的品牌 AI 搜索可见度监测与分析工具**
+**品牌 AI 可见性监控与分析的自托管平台（尚无代码）**
 
-面向品牌方、代理机构与 SEO/AEO 团队的开源 AI 可见度监测基础设施：跟踪品牌在 ChatGPT、Perplexity 等 LLM 搜索引擎中是否被提及/推荐，支持竞品引用对比、跨模型/语言/市场的结构化审计与随时间变化的追踪。采用 BYOK 模式，自带 OpenAI 与 Perplexity API key 接入，兼容任意 OpenAI 兼容端点（Ollama、vLLM 等），可自托管、无按席位收费。安全限制：API key 在本地 SQLite 中明文存储且默认无身份验证，需保持在 localhost/私有网络或置于反向代理之后。
+面向品牌方探测 AI 系统对品牌的表述、度量 AI 爬虫与 AI 引荐在站点上的行为，并检查站点为这些系统提供的内容；目标是将探测结果转化为 brief、草稿、告警与 agent 会话。架构为 Bazel 多语言 monorepo：Java core-api（唯一公共 API 与 Postgres 写入方）、Python Temporal 探测与 agent 服务、Kafka/ClickHouse 分析、Rust collector 与 CLI、Go crawler/notifier、TypeScript mcp-server、Next.js 前端。当前仓库不含可运行代码，仅含决策、架构与前三份 spec，Docker Compose 单机为声明支持安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 监测 AI 模型对品牌的推荐与竞品引用情况
-- 跨模型、语言、市场的结构化可见度审计与时间追踪
-- BYOK：自带 OpenAI/Perplexity key，支持任意 OpenAI 兼容端点（Ollama、vLLM 等）
-- 自托管，数据留在本地服务器
+- 探测 ChatGPT、Perplexity、Google AI Overviews 等系统中的品牌可见性
+- BYOK 自托管：模型 key 归运行者所有
+- 八服务五语言的 Bazel monorepo，Temporal 工作流 + Kafka/ClickHouse 流
+- 当前仓库仅含规格文档，代码自 spec 000 起步
 
 ## 适用场景
 
-- 跟踪我的品牌在 ChatGPT/Perplexity 回答中是否被推荐
-- 查看哪些竞品在 AI 搜索中被引用而我未被提及
-- 评估内容优化对 AI 可见度的影响
+- 监控品牌在各类 AI 回答中的呈现并生成改进行动项
+- 度量站点收到的 AI 爬虫流量与 AI 引荐来源
+- 自托管地用自有模型 key 运行品牌可见性分析
 
 ## 场景标签
 
- · 领域:AI 搜索可见度分析
+`网页抓取` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Track how your brand appears (or doesn't) across ChatGPT, Perplexity, Google AI Overviews, and other LLM-powered sea
-> L15: - **Monitor** — Track whether AI models recommend your brand for the queries that matter
-> L17: - **Audit** — Run structured visibility audits across models, languages, and markets
+> L5: Aperture probes what AI systems say about a brand, measures what AI crawlers and AI referrals do on its site, and ch
+> L9: Nothing in this repository runs yet. It holds the decisions, the architecture, the delivery rules and the first thre
+> L21: - **Self-hosted and open.** One machine with Docker Compose is a supported install. Model keys belong to whoever ru
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "anyin-ai/aperture 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    title "anyin-ai/aperture 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32, 32]
 ```
 
-2026-11-07 29 → 2026-12-07 32（+3）
+2026-11-08 30 → 2026-12-08 32（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9703e621c6c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `19c8f6ff79fa` · [字段定义](../../DATASET.md)*

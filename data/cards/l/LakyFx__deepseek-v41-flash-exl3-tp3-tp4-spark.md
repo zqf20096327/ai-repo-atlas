@@ -45,13 +45,13 @@ TensorFold 项目的部署配方仓库：给出在 3 或 4 台 NVIDIA DGX Spark 
 
 ```mermaid
 xychart-beta
-    title "LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 16 --> 24
-    line [17, 20, 21, 22, 23, 23]
+    title "LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23, 23]
 ```
 
-2026-11-02 17 → 2026-12-07 23（+6）
+2026-11-08 20 → 2026-12-08 23（+3）
 
 
 ---

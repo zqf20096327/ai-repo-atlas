@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TalEliyahu/awesome-business-of-cybersecurity 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 94 --> 98
-    line [95, 97, 96, 97, 97]
+    title "TalEliyahu/awesome-business-of-cybersecurity 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 95 --> 98
+    line [97, 96, 97, 97]
 ```
 
-2026-11-07 95 → 2026-12-07 97（+2）
+2026-11-08 97 → 2026-12-08 97（+0）
 
 
 ---

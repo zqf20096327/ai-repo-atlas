@@ -2,17 +2,17 @@
 
 ⭐ 34 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/timazed/CodexKit) · 个人维护
 
-**在 iOS/macOS 应用中嵌入 OpenAI Codex 风格 agent 的 Swift SDK**
+**iOS/macOS 开发者的 Swift AI Agent SDK，免 API key 接入**
 
-面向 iOS 17+/macOS 14+ 应用的 Swift SDK，提供 ChatGPT 登录（浏览器 OAuth 与设备码）、可恢复会话线程（SQLite 或 Realm 持久化）、流式类型化输出、应用自定义工具（带审批门与并行限制）、人设/技能/本地记忆等能力。配套的可选 npm 包 @timazed/codexkit 供 Node.js 后端执行 SDK 预备的文本、结构化 JSON 与图像生成/编辑请求，后端需自行负责鉴权、队列与存储。npm 包不支持工具调用与完整 agent 运行时，每次调用仅一次提供商尝试。
+原生 Swift AI agent SDK，供开发者构建 iOS 与 macOS 应用：用户通过自己的 ChatGPT 账号登录驱动应用内 AI 功能，无需开发者管理 API key。内置 agent 运行时，支持流式输出、应用自定义工具（含审批控制）、SQLite（GRDB）或 Realm 会话持久化、可选本地记忆、SwiftUI 集成，以及图像输入/生成/编辑。要求 iOS 17+/macOS 14+/Swift 6.1+，非官方 OpenAI SDK，模型与用量取决于用户账号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ChatGPT 浏览器 OAuth 与设备码登录，macOS 可复用本地 Codex 会话
-- SQLite/Realm 双持久化适配器的可恢复线程与上下文压缩
-- 应用自定义工具带审批门、技能策略限制与有界并行执行
-- npm 包在 Node 后端执行预备的文本/JSON/图像请求，零运行时依赖
+- ChatGPT 账号登录，内置集成无需 API key
+- 流式响应与应用自定义工具（带审批控制）
+- SQLite（GRDB）或 Realm 两种持久化适配器
+- SwiftUI 集成与可选本地记忆
 
 ## 适用场景
 
-- 在 iOS/macOS 应用内构建带 ChatGPT 账号登录的对话 agent
-- 让后端执行 App 预备的结构化 JSON 或图像生成请求
-- 为 agent 添加带审批门的自定义工具与本地记忆
+- 在 iOS/macOS 应用中嵌入基于用户 ChatGPT 账号的 AI 对话
+- 构建可读取应用数据或执行授权操作的 agent
+- 需要会话持久化与可恢复对话的应用
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L6: `CodexKit` is a Swift SDK for embedding Codex-style agents in **iOS 17+ and macOS 14+** apps. It provides ChatGPT si
-> L8: The optional `@timazed/codexkit` npm package lets Node.js backends execute CodexKit-prepared **text, structured JSON
+> L10: CodexKit is a native Swift AI agent SDK with streaming, app-defined tools, **SQLite or Realm** conversation persist
+> L69: CodexKit runs agent orchestration inside your app: conversation state, tool execution, approvals, and persistence. 
+> L32: |`CodexKit`|Agent runtime, authentication, tools, and memory APIs|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "timazed/CodexKit 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 34, 34]
+    title "timazed/CodexKit 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6509df61b396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ecc9a620c0fd` · [字段定义](../../DATASET.md)*

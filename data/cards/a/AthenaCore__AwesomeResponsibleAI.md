@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AthenaCore/AwesomeResponsibleAI 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 154 --> 159
-    line [155, 157, 158, 158]
+    title "AthenaCore/AwesomeResponsibleAI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 156 --> 159
+    line [157, 158, 158]
 ```
 
-2026-11-07 155 → 2026-12-07 158（+3）
+2026-11-08 157 → 2026-12-08 158（+1）
 
 
 ---

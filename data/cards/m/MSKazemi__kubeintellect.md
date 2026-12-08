@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
-**Kubernetes 的对话式 AI SRE：诊断根因并审批后执行修复**
+**面向 Kubernetes 运维的 AI SRE：自然语言诊断与审批后修复**
 
-面向平台/DevOps/SRE 工程师的自然语言 Kubernetes 运维框架：协调器将问题分派给 pod、metrics、logs、events 子代理，实时查询 kubectl、Prometheus（PromQL）与 Loki（LogQL），关联证据后给出根因解释；scale/restart/delete 等变更操作在 RBAC（admin/operator/readonly）与人工审批门控下执行。读操作即时运行，需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+；仓库含 v1–v4 四代实现，v4 为当前支持版本，自托管运行。
+LLM 编排的多 agent 框架，用自然语言对 Kubernetes 集群做根因分析与操作：协调器将问题分发给 pod、metrics、logs、events 子 agent，实时查询 kubectl、Prometheus（PromQL）、Loki（LogQL）并关联证据回答。所有变更操作（scale/restart/delete）暂停等待人工审批，配 RBAC（admin/operator/readonly），自动变更默认 A1 需显式 allowlist。需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+；仓库含 v1–v4 四代实现，v4 为当前支持线。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 多代理协调器关联 kubectl 状态、Prometheus 指标与 Loki 日志做根因分析
-- 变更操作需显式人工审批，带 RBAC 角色门控，自主级别默认封顶 A1
-- 提供 kq CLI 客户端与自托管 API 服务器，容器镜像带 sigstore 证明与 SBOM
-- v1–v4 四代实现共存，v4 为当前平台版，init 向导可部署故障场景供练习
+- 多 agent 关联 kubectl 状态、Prometheus 指标与 Loki 日志输出根因
+- 破坏性操作强制人工审批门 + RBAC 三级角色
+- Docker 镜像带 sigstore 签名证明与 SBOM，PyPI 与 Snap 可安装
+- 仓库保留 v1–v4 四代架构谱系，各代独立 README 与文档
 
 ## 适用场景
 
-- 事故响应时用自然语言询问 pod 崩溃原因并拿到关联证据的根因分析
-- 对话式探索集群状态、重启次数、资源压力与 PromQL/LogQL 结果
-- 在审批门与 RBAC 约束下执行 scale/restart/delete 等受控变更
-- 通过 init 向导部署故障 pod 场景进行诊断演练
+- 故障响应时用自然语言问 pod 崩溃原因并拿到关联证据
+- 以对话方式巡检集群状态、重启计数与 PromQL/LogQL 结果
+- 在审批门控制下执行扩缩容、重启、删除等集群操作
+- 用 init 向导部署故障场景练习 RCA
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: KubeIntellect is an open-source, LLM-orchestrated multi-agent framework — **the human-governed AI SRE for Kubernete
-> L44: - **KubeIntellect is an open-source framework for conversational, natural-language Kubernetes operations** — root-c
-> L172: - **Incident response** — "why is this pod crashlooping?" correlates events, logs, and metrics into a root-cause a
+> L45: - **It is for** platform engineers, DevOps engineers, SREs, and Kubernetes operators who want to troubleshoot and m
+> L48: - **It is different from read-only AI diagnostics tools** because it can also *act* — scale, restart, delete — but 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MSKazemi/kubeintellect 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 33 --> 43
-    line [34, 36, 38, 39, 40, 41, 42, 42]
+    title "MSKazemi/kubeintellect 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 35 --> 43
+    line [36, 38, 39, 40, 41, 42, 42]
 ```
 
-2026-11-07 34 → 2026-12-07 42（+8）
+2026-11-08 36 → 2026-12-08 42（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dd7a33a7242b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `716ca74e45ae` · [字段定义](../../DATASET.md)*

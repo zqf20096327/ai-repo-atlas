@@ -45,13 +45,13 @@ YASAKANI 是在 Windows/Linux 单张 NVIDIA RTX GPU 上本地运行 Qwen3.8-27B�
 
 ```mermaid
 xychart-beta
-    title "yasakani-dev/yasakani 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    title "yasakani-dev/yasakani 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 165 --> 184
-    line [166, 180, 183]
+    line [166, 180, 183, 183]
 ```
 
-2026-12-05 166 → 2026-12-07 183（+17）
+2026-12-05 166 → 2026-12-08 183（+17）
 
 
 ---

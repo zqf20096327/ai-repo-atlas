@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SilvioBaratto/optimizer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 175 --> 178
-    line [176, 177, 177]
+    title "SilvioBaratto/optimizer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 176 --> 178
+    line [177, 177]
 ```
 
-2026-11-07 176 → 2026-12-07 177（+1）
+2026-11-08 177 → 2026-12-08 177（+0）
 
 
 ---

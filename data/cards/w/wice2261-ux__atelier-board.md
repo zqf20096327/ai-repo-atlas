@@ -45,13 +45,13 @@ Atelier Board 是一个运行在浏览器中的实时交互画布，把构图、
 
 ```mermaid
 xychart-beta
-    title "wice2261-ux/atelier-board 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "wice2261-ux/atelier-board 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-06 8 → 2026-12-07 9（+1）
+2026-12-06 8 → 2026-12-08 9（+1）
 
 
 ---

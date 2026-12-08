@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "R00T-Kim/awesome-offensive-mcp 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-12-07"]
-    y-axis "stars" 27 --> 31
-    line [28, 30, 29, 29]
+    title "R00T-Kim/awesome-offensive-mcp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-08"]
+    y-axis "stars" 28 --> 31
+    line [30, 29, 29]
 ```
 
-2026-11-07 28 → 2026-12-07 29（+1）
+2026-11-08 30 → 2026-12-08 29（-1）
 
 
 ---

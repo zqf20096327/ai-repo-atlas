@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThisTakou/Converter-Python-to-Rust 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 31 --> 38
-    line [37, 34, 35, 32, 32]
+    title "ThisTakou/Converter-Python-to-Rust 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 31 --> 36
+    line [34, 35, 32, 32]
 ```
 
-2026-11-07 37 → 2026-12-07 32（-5）
+2026-11-08 34 → 2026-12-08 32（-2）
 
 
 ---

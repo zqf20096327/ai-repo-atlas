@@ -44,13 +44,13 @@ Salik Hussain 的个人学术与研究作品集：围绕低资源乌尔都语 NL
 
 ```mermaid
 xychart-beta
-    title "salikhussain71-code/salikhussain71-code.github.io 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 47, 48, 48]
+    title "salikhussain71-code/salikhussain71-code.github.io 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 48, 48]
 ```
 
-2026-11-07 44 → 2026-12-07 48（+4）
+2026-11-08 45 → 2026-12-08 48（+3）
 
 
 ---

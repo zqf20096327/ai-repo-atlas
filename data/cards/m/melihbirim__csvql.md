@@ -2,9 +2,9 @@
 
 ⭐ 32 · Zig · MIT · 推送 2026-12-06 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
-**面向 AI agent 的本地 CSV 只读 SQL 查询引擎与 MCP 服务器**
+**让 AI agent 在本地以只读 SQL 查询 CSV 文件的 MCP 服务器**
 
-用 Zig 实现的单二进制查询工具，直接在 CSV 文件所在位置执行 SELECT，无需导入或建库，支持 GROUP BY、内连接、子查询 IN 等子集 SQL，并以 MCP 服务器形式供 Claude Code/Desktop、VS Code Copilot 等 agent 调用，返回限行的 JSON 结果。安全机制包括只读构造（无写语句）、无网络调用、--root 沙箱、输出上限（约100行/12KB）与 --audit JSONL 审计日志。限制：无窗口函数与外连接，仅支持 CSV 输入。提供 Homebrew、预编译二进制、Python/Node 库与源码编译安装。
+csvql 以单个 Zig 二进制运行 SELECT 于 CSV/TSV/xlsx 原地，无需导入或服务器，并作为 MCP 服务器供 agent 调用。安全机制包括：SQL 解析器无写语句、二进制无网络代码、--mcp 默认限制在工作目录内、--deny-columns 屏蔽私有列、单次调用输出约 100 行/12 KB 上限、--audit 记录 JSONL 审计日志。发布于 npm、PyPI、Homebrew 与 GitHub Releases 预编译包，也提供 Python/Node 库。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CSV 原地只读 SQL 查询，无需导入/服务器，单个静态 Zig 二进制
-- 以 MCP 服务器接入 Claude Code/Desktop 与 VS Code Copilot
-- 只读构造、无网络调用、--root 路径沙箱与查询级 JSONL 审计
-- 聚合内存平坦（0.7GB 与 8GB 文件均约 74MB）
+- MCP 模式输出上限约 100 行/12 KB，防止填满模型上下文
+- 只读与无网络代码按构造实现，支持 --root 目录限制与 --deny-columns 列级屏蔽
+- 聚合查询内存恒定（8 GB 文件约 74 MB），附带性能复现脚本
+- 提供 csv_query/csv_schema/csv_list 三个 MCP 工具与 Claude Code/Claude Desktop 一键注册
 
 ## 适用场景
 
-- 让 agent 直接查询本机大 CSV 文件，仅取回少量结果行
-- 在数据所在服务器上部署并通过 SSH 远程供 agent 查询
-- 对 agent 的数据访问做路径沙箱与审计记录
+- 让 agent 直接查询本地或服务器上的大 CSV 文件而不移动数据
+- 限制 agent 只能读指定目录和指定列
+- 通过 SSH 在数据所在服务器上运行，仅传回 SQL 与小结果集
 
 ## 场景标签
 
@@ -37,21 +37,20 @@
 
 ## 证据(README 行号)
 
-> L7: **Read-only SQL on CSV files, in place, for AI agents.**
-> L56: ## For agents (MCP)
+> L11: csvql (published as `csvql-query` on npm and PyPI, `csvql` on Homebrew) runs `SELECT` on CSV files where they sit: 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "melihbirim/csvql 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    title "melihbirim/csvql 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-07 30 → 2026-12-07 32（+2）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `986b3beaaa86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c7af0d58813b` · [字段定义](../../DATASET.md)*

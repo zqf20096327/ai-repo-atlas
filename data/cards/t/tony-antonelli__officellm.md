@@ -42,6 +42,18 @@
 > L49: - **The agent you already have.** OfficeLLM runs Claude Code, Codex CLI, GitHub Copilot CLI or Gemini CLI from your
 > L151: Each document type plugs in as a `DocumentCompiler` (Tectonic for LaTeX, a bundler for HTML slides) and each agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tony-antonelli/officellm 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-07 6 → 2026-12-08 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `aff31a913fe0` · [字段定义](../../DATASET.md)*

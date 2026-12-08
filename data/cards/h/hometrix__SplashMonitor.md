@@ -2,9 +2,9 @@
 
 ⭐ 34 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hometrix/SplashMonitor) · 个人维护
 
-**面向 Apple Silicon 上 Splash 本地推理引擎的原生 macOS 监控与管理桌面应用**
+**监控 Inco AI Splash 本地推理引擎的 macOS 原生桌面应用**
 
-SwiftUI 编写的 macOS 菜单栏/桌面应用，为 Inco AI 的 Splash 本地推理引擎提供图形化操作：实时指标仪表盘（prefill/decode 速度、KV Cache 命中、TTFT/ITL）、统一内存监控与压力告警、模型管理（本地目录、Hugging Face/NVIDIA 官方量化目录浏览与下载遥测）、服务器启停与热切换，以及 Claude Code、OpenCode、Codex 等编码 agent 启动器。要求先安装 Splash 引擎（brew tap）。提供 DMG、Homebrew Cask 与源码编译三种安装方式，双语（西/英）界面。
+面向 Apple Silicon Mac 用户的 Splash 推理引擎图形监控套件：此前 Splash 只能通过命令行操作，本应用提供菜单栏与桌面窗口形态，覆盖实时指标仪表盘（prefill/decode tok/s、KV Cache 命中率、TTFT/ITL 延迟、Metal 统一内存占用）、Hugging Face 模型一键下载与热切换、服务器启停与 CLI 参数配置、多轮流式聊天 Playground、已连接客户端检测及 Claude Code/Codex 等代码 Agent 启动器。前置条件是需先用 Homebrew 安装 Inco AI 的 Splash 引擎（M3+、macOS 26.4+、36GB 内存）。提供 brew cask、脚本安装与 DMG 三种安装途径，双语界面，MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ SwiftUI 编写的 macOS 菜单栏/桌面应用，为 Inco AI 的 Splash 本地�
 
 ## 能力要点
 
-- 实时监控 prefill/decode tok/s、KV Cache 命中率、TTFT/ITL 与 Apple Neural Engine 状态
-- 统一内存监控与系统内存压力哨兵，支持一键内存释放
-- 模型管理：本地目录、Hugging Face 与 NVIDIA NVFP4/FP8 目录浏览、下载遥测、GGUF 变体支持
-- 内置 Claude Code、Claude Cowork、OpenCode、Codex、Hermes、Pi、DeepSeek Harness 启动器
+- 实时仪表盘：prefill/decode tok/s、KV Cache 命中率、TTFT/ITL、Metal 内存监控与内存压力告警
+- Hugging Face 模型目录浏览、下载遥测与模型热切换（含 GGUF 变体与 NVIDIA NVFP4/FP8 量化）
+- 内置多轮流式聊天 Playground，支持 <think> 折叠与 Markdown 渲染
+- 检测已连接客户端（Claude Desktop/Cursor/VS Code 等）并提供 OpenAI 兼容 endpoint 的接入指南
 
 ## 适用场景
 
-- 在 Mac 菜单栏实时查看本地推理引擎的 tokens 速度与内存占用
-- 图形化下载与管理 Hugging Face 上的 Splash 模型
-- 一键启动本地推理服务器并拉起 Claude Code 等编码 agent
+- 在菜单栏实时查看 Splash 本地推理的 token 速度与内存占用
+- 图形化管理本地模型下载、切换与服务器启停
+- 给 Claude Desktop、Cursor 等 IDE 客户端配置本地推理网关
+- 对本地模型做冒烟测试与速度基准诊断
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:AI 基础设施/推理监控工具
 
 ## 证据(README 行号)
 
 > L29: Hasta ahora, Splash solo podía operarse desde la línea de comandos. **Splash Monitor** transforma esa experiencia e
-> L125: Splash Monitor es un monitor gráfico para el motor de inferencia local **Splash** de Inco AI. Antes de instalar Sp
+> L131: Splash Monitor es un monitor gráfico para el motor de inferencia local **Splash** de Inco AI. Antes de instalar Sp
+> L45: #### 📊 Dashboard de Métricas en Tiempo Real
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hometrix/SplashMonitor 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 24 --> 35
-    line [25, 30, 31, 32, 33, 34]
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-07 25 → 2026-12-07 34（+9）
+2026-11-08 30 → 2026-12-08 34（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d667344552d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e3bab18c3389` · [字段定义](../../DATASET.md)*

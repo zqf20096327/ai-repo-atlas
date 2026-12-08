@@ -46,13 +46,13 @@ parmanu 是一个命令行编码 Agent，目标是让 9B 级小型本地模型�
 
 ```mermaid
 xychart-beta
-    title "dadwritestech/parmanu 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "dadwritestech/parmanu 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 4 --> 10
-    line [5, 9]
+    line [5, 9, 9]
 ```
 
-2026-12-06 5 → 2026-12-07 9（+4）
+2026-12-06 5 → 2026-12-08 9（+4）
 
 
 ---

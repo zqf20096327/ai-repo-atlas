@@ -45,13 +45,13 @@ DocIngest 爬取文档站点，以 markdown 形式版本化存储，用 Redis �
 
 ```mermaid
 xychart-beta
-    title "Amal-David/docingest 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 19 --> 23
-    line [20, 22, 22]
+    title "Amal-David/docingest 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-07 20 → 2026-12-07 22（+2）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

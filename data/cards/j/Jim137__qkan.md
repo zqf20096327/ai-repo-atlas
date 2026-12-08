@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
 
-**论文官方实现的量子启发 Kolmogorov-Arnold 网络库**
+**为研究者提供量子启发 KAN 网络的 PyTorch 实现库**
 
-论文《Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks》的官方 PyTorch 实现，供科研与开发者构建和训练 QKAN 模型。核心机制是以量子变分激活函数（QVAF）替代 KAN 的样条激活，提供 exact/flash/cute/cutile/cutn 五种求解器，后四种为 GPU 优化（Triton、CuTe DSL、cuQuantum），支持 BF16/FP8 混合精度、QKAN 专用优化器、激活检查点、CUDA graph 加速。另含 PennyLane 版量子电路演示（未做性能优化）。经 pip 安装，含函数拟合、分类、生成建模示例。
+论文《Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks》的官方实现库，提供 QKAN 模型层、数据集生成工具与多种量子线路求解器：默认 exact 基 CPU/通用 GPU 路径，另有 flash/cute/cutile/cutn（NVIDIA GPU）、flydsl（AMD ROCm）、mlx（Apple silicon）与 qml（PennyLane 演示）等求解器。支持 BF16/FP8 混合精度、专用优化器、激活检查点、CUDA graph 训练与推理加速，示例覆盖函数拟合、分类与生成建模。pip 安装，GPU 求解器需按平台安装对应 extra。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 量子变分激活函数（QVAF）的 PyTorch 实现，官方论文代码
-- 五种求解器，含 Triton/CuTe/cuQuantum GPU 优化版本
-- BF16/FP8 混合精度与 QKAN 专用优化器（QKANAdamMini 等）
-- CUDA graph 训练/推理加速与激活检查点
+- 多种硬件求解器：CUDA/Triton、ROCm FlyDSL、Apple MLX、PennyLane 演示
+- BF16/FP8 混合精度与 FP8 预缩放状态检查点
+- QKAN 专用优化器、激活检查点、Triton 融合 epilogue 与 CUDA graph 训练步
+- 支持节点可视化、剪枝与层扩展
 
 ## 适用场景
 
-- 复现论文中的 QKAN 实验与函数拟合/分类任务
-- 将量子变分激活函数用于自定义 PyTorch 模型训练
-- 研究混合精度与 GPU 求解器对 KAN 类网络的影响
+- 用 QKAN 做函数拟合、分类或生成建模实验
+- 在 NVIDIA/AMD/Apple GPU 上加速量子启发激活函数的训练与推理
+- 复现论文中的 KAN 变体基准并对比不同求解器
 
 ## 场景标签
 
- · 领域:机器学习/量子启发算法
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18: This is the official repository for the paper:
 > L23: We provide a PyTorch implementation of QKAN with:
+> L87: Here's a minimal working example for function fitting using QKAN:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Jim137/qkan 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    title "Jim137/qkan 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-11-07 31 → 2026-12-07 34（+3）
+2026-11-08 32 → 2026-12-08 34（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2a3414c3074e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6190f3199b87` · [字段定义](../../DATASET.md)*

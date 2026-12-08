@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenRaiser/awesome-world-model-evolution 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 135 --> 139
-    line [136, 138, 137, 137]
+    title "OpenRaiser/awesome-world-model-evolution 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 136 --> 139
+    line [138, 137, 137]
 ```
 
-2026-11-07 136 → 2026-12-07 137（+1）
+2026-11-08 138 → 2026-12-08 137（-1）
 
 
 ---

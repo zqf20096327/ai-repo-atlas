@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "August06exe/ai-landing-consultant 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
+    title "August06exe/ai-landing-consultant 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
     y-axis "stars" 51 --> 60
-    line [58, 59, 52, 52]
+    line [59, 52, 52]
 ```
 
-2026-11-07 58 → 2026-12-07 52（-6）
+2026-11-08 59 → 2026-12-08 52（-7）
 
 
 ---

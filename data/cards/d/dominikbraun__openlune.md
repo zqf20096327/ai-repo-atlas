@@ -44,13 +44,13 @@ OpenLune 是一款 CLI 工具：用户在一个 manifest.yaml 中声明 instruct
 
 ```mermaid
 xychart-beta
-    title "dominikbraun/openlune 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "dominikbraun/openlune 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 0 --> 62
-    line [4, 33, 44, 57]
+    line [4, 33, 44, 57, 57]
 ```
 
-2026-12-03 4 → 2026-12-07 57（+53）
+2026-12-03 4 → 2026-12-08 57（+53）
 
 
 ---

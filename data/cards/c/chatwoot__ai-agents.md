@@ -44,13 +44,13 @@ Provider 无关的 Ruby AI Agents SDK，用于构建多 agent 工作流：提供
 
 ```mermaid
 xychart-beta
-    title "chatwoot/ai-agents 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 162 --> 166
-    line [163, 164, 165, 165]
+    title "chatwoot/ai-agents 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 163 --> 166
+    line [164, 165, 165]
 ```
 
-2026-11-07 163 → 2026-12-07 165（+2）
+2026-11-08 164 → 2026-12-08 165（+1）
 
 
 ---

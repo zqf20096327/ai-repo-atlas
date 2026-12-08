@@ -45,13 +45,13 @@ Lomina 是 lomo.dev 对 Lamina（Strata 推理引擎的分支）的再分支，�
 
 ```mermaid
 xychart-beta
-    title "lomolabs/lomina 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    title "lomolabs/lomina 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-08"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-05 5 → 2026-12-07 6（+1）
+2026-12-05 5 → 2026-12-08 6（+1）
 
 
 ---

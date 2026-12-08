@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "minorcell/mini-claude-code 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
-    y-axis "stars" 69 --> 73
-    line [70, 72, 71, 71]
+    title "minorcell/mini-claude-code 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
+    y-axis "stars" 70 --> 73
+    line [72, 71, 71]
 ```
 
-2026-11-07 70 → 2026-12-07 71（+1）
+2026-11-08 72 → 2026-12-08 71（-1）
 
 
 ---

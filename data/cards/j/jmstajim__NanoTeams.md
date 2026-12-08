@@ -2,9 +2,9 @@
 
 ⭐ 35 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jmstajim/NanoTeams) · [官网](https://github.com/jmstajim/NanoTeams/releases/) · 个人维护
 
-**macOS 本地多智能体 AI 编码团队应用，全程离线运行**
+**macOS 本地优先的 AI 编码代理与多智能体团队应用**
 
-面向 Mac 开发者的原生 Swift/SwiftUI 应用，通过本机 Ollama 或 LM Studio 运行本地模型：用户以 Supervisor 身份创建任务，由 PM、工程师、代码评审等角色按工件依赖协作执行；Coding Assistant/Coding Agent 可读写文件、运行 git 与 Xcode 构建。含自主调度的 Autovisor、需逐条批准的 Bash 与屏幕控制、51 个内置工具、本地模型速度基准等。要求 macOS 15.0+、Ollama 0.9+ 或 LM Studio 0.4.0+；无云端、无 API key、无遥测，文件访问沙箱限定于工作目录。
+面向 Mac 开发者的本地优先 AI 编码应用：通过 Ollama、LM Studio 或 Splash 在设备上运行本地模型，提供编码助手对话、编码代理自动改码，以及按角色分工的多智能体团队（PM→技术负责人→工程师→审查等流水线）。Autovisor 可自主创建、调度、回答与审查任务；支持 MCP 工具服务器、外部代理（Claude Code 等）作为监督者、Bash 沙箱执行、屏幕控制、51 个内置工具与本地语义搜索。为原生 Swift/SwiftUI 应用，零第三方依赖，默认无遥测。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多角色 AI 团队按工件依赖流水线协作，支持团队间委派与自定义团队导入导出
-- Autovisor 自主创建/调度/审核任务，默认 3 小时睡眠计时器
-- Bash 与屏幕控制默认人工逐条批准，可交由设备端判定器接管
-- 本地模型基准：测生成速度、首 token 时间与 prefill，输出中位数排行榜
+- 多智能体团队：角色分工、团队会议投票、跨团队任务委派
+- Autovisor 自动监督者可自主创建/调度/回答/审查任务，带 3 小时默认休眠计时
+- 支持 MCP 工具服务器与外部代理（Claude Code/Codex/Cursor）作为监督驱动，所有工具调用默认手动审批
+- 51 个内置工具覆盖文件、终端、git、Xcode 构建测试与屏幕控制，纯本地运行无遥测
 
 ## 适用场景
 
-- 用本地模型让 AI 团队规划、实现并评审代码改动
-- 代码不能离开本机的隐私优先或 NDA 场景下做 AI 辅助开发
-- 用自然语言把多文件任务委派给工程团队并跟踪工件流水线
+- 在不联网/受 NDA 约束的环境下用本地模型完成编码任务
+- 让一组 AI 角色按需求→设计→实现→审查的流程协作完成一个工程任务
+- 外出时让 Autovisor 自主推进工作文件夹里的任务队列
+- 接入已有的编码代理（如 Claude Code）作为监督者驱动本地模型干活
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: **NanoTeams is a free, open-source, local-first AI coding agent and multi-agent AI team app for macOS.** It runs 10
-> L13: Chat with the **Coding Assistant** to read and edit your files, or let the **Coding Agent** make small changes itse
-> L48: Take the **FAANG Team**: you describe what you want → PM writes requirements → UX researches and designs → Tech Lea
+> L14: **NanoTeams is a free, open-source, local-first AI coding agent and multi-agent AI team app for macOS.** It runs 10
+> L18: *Built for Mac developers who run local models in Ollama, LM Studio, or Splash and anyone whose code can't leave th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jmstajim/NanoTeams 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "jmstajim/NanoTeams 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-07 34 → 2026-12-07 35（+1）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `3bb99bba5ce0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7970549844d3` · [字段定义](../../DATASET.md)*

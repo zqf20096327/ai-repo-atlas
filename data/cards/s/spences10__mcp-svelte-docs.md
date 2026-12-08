@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "spences10/mcp-svelte-docs 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 122 --> 125
-    line [123, 124, 124]
+    title "spences10/mcp-svelte-docs 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 123 --> 125
+    line [124, 124]
 ```
 
-2026-11-07 123 → 2026-12-07 124（+1）
+2026-11-08 124 → 2026-12-08 124（+0）
 
 
 ---

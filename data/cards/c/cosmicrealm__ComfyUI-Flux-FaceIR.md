@@ -44,13 +44,13 @@ ComfyUI 自定义节点扩展，封装 FLUX FaceIR 人脸修复流程：支持�
 
 ```mermaid
 xychart-beta
-    title "cosmicrealm/ComfyUI-Flux-FaceIR 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 63 --> 67
-    line [66, 65, 64, 64]
+    title "cosmicrealm/ComfyUI-Flux-FaceIR 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 63 --> 66
+    line [65, 64, 64]
 ```
 
-2026-11-07 66 → 2026-12-07 64（-2）
+2026-11-08 65 → 2026-12-08 64（-1）
 
 
 ---

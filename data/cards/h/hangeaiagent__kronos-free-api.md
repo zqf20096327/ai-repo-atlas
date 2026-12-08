@@ -45,13 +45,13 @@ AgentPit 运营的云端金融 AI API 服务，提供三个接口：Google 实�
 
 ```mermaid
 xychart-beta
-    title "hangeaiagent/kronos-free-api 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "hangeaiagent/kronos-free-api 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-07 11 → 2026-12-07 12（+1）
+2026-11-08 12 → 2026-12-08 12（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
 
-**自托管的多人多智能体运行平台：团队自建自审计 Agent 团队**
+**自托管的 multi-agent 编排运行时：企业团队运行与审计 AI agents**
 
-面向专业团队的自托管多人 agentic OS：以频道形式让 Agent 团队与员工在同一共享上下文协作，由编排器将任务分派给专家 Agent 与插件工具。关键机制包括 Privacy Shield（数据源原始结果留在本地、仅向模型提供去标识摘要）、答案校验（核对金额/日期/票据引用并可拦截被驳斥的回答）、哈希链回执与调用栈追踪。通过 Docker Compose 部署（Postgres 等三个容器），自备 LLM key，当前为 public preview，1.0 前插件 API 之外的接口可能变更。
+由 byte5 GmbH 维护的 TypeScript 项目，以 Docker Compose 运行三个容器（Postgres、middleware、admin UI），提供渠道接入（web chat、Teams、Slack、Telegram、Discord、WhatsApp）、orchestrator 分发的 agent 团队、Conductor 确定性工作流、no-code agent Builder 与插件中心（30 个插件）。内置 Privacy Shield（数据源原始结果留在服务器，模型只接收脱敏摘要）、答案核验与哈希链 receipts。MIT 许可，处于 public preview，API 与数据库 schema 在 1.0.0 前可能变更。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Privacy Shield：原始数据留在服务器，模型只收到去标识摘要
-- 答案校验可 enforce 拦截含被驳斥声明的回答
-- 哈希链回执与调用栈查看器逐步审计 Agent 运行
-- Conductor 确定性工作流：持久化审批与崩溃恢复
+- 一条 docker compose up 部署：自有 Postgres、自有 LLM key、自有基础设施
+- Privacy Shield 在服务器保留数据源原始结果，向模型传递脱敏摘要
+- Conductor 工作流链式编排 agent/action/人工步骤，含持久审批与崩溃恢复
+- 30 个插件连接 Microsoft 365、Google Workspace、Odoo、GitHub 等
 
 ## 适用场景
 
-- 让 Agent 团队在本企业自有基础设施上处理真实客户数据
-- 需要对 Agent 每一步操作留痕审计的合规场景
-- 通过 Teams/Slack/Telegram 等渠道与团队共享同一批 Agent
-- 用无代码 Builder 快速生成并安装自有 Agent 插件
+- 团队在自有服务器上运行多 agent 协作并留痕审计
+- 欧盟/数据合规场景下用自有 LLM key 处理客户数据
+- 用 no-code Builder 描述并生成 agent，打包为 ZIP 安装
 
 ## 场景标签
 
@@ -39,20 +38,21 @@
 ## 证据(README 行号)
 
 > L14: **idaria is a self-hostable, multiplayer agentic OS that makes AI dependable
-> L36: - 🔌 **30 plugins in the hub**: Connect Microsoft 365, Google Workspace, Odoo, Confluence, GitHub, Dynamics CRM and 
+> L70: Channels hand each turn to the orchestrator, which routes it to specialist
+> L73: pass the Privacy Shield on their way to your LLM provider. The
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "byte5ai/idaria 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-07"]
+    title "byte5ai/idaria 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-08"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-07 33（+1）
+2026-11-30 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `06d385a14adf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f2bc0e87bbe4` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Windows 桌面应用：放入 mp3、YouTube 下载或音乐视频，一分钟左
 ```mermaid
 xychart-beta
     title "aiismsofficial-ui/riffchart 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-07"]
+    x-axis ["2026-11-29", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-07 3（+0）
+2026-11-29 3 → 2026-12-08 3（+0）
 
 
 ---

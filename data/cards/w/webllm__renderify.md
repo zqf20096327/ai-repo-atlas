@@ -1,10 +1,10 @@
 # webllm/renderify
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/webllm/renderify) · [官网](https://webllm.github.io/renderify) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/webllm/renderify) · [官网](https://webllm.github.io/renderify) · 个人维护
 
-**浏览器端运行时渲染 LLM 生成的 JSX/TSX，无需构建步骤**
+**给 LLM/Agent 应用渲染模型生成 UI 的浏览器运行时**
 
-面向 LLM 聊天/Agent 平台的前端渲染运行时：接收模型输出的 JSX/TSX 或结构化 RuntimePlan，经 @babel/standalone 内联转译与 JSPM CDN 模块解析后在浏览器直接渲染，无需后端编译与部署。执行前有安全策略检查（4 档 profile、模块白名单、执行预算），支持流式渐进渲染、React 生态兼容桥（映射到 preact/compat）与 MCP Apps 适配器；LLM 本身可选，也可作为纯渲染器接入自有模型管线。限制：仅支持浏览器 ESM 兼容子集，Node 内建模块与不支持方案会被拒绝。
+Renderify 是 generative UI 的浏览器端渲染层：接收 RuntimePlan JSON 或模型生成的 JSX/TSX 源码，经校验与安全策略检查后在浏览器渲染，无需构建服务器或部署步骤。默认通道渲染纯声明式计划（支持列表、条件、表单双向绑定、状态流转，无代码执行）；开放通道在 opaque-origin sandbox iframe 中经 @babel/standalone 与 JSPM 运行模型源码。可与 Vercel AI SDK、AG-UI、MCP Apps 等框架配合，LLM 为可选（可仅作渲染器）。npm 分发，含 React 绑定与 CLI playground。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 零构建：@babel/standalone + JSPM 运行时转译与模块解析
-- 执行前安全策略检查（strict/balanced/trusted/relaxed 四档）
-- 结构化 RuntimePlan 与原始 TSX/JSX 双输入路径，LLM 可选
-- @renderify/llm 内置 OpenAI/Anthropic/Google/Ollama/LM Studio 提供方
+- 双通道渲染：校验过的 RuntimePlan 默认通道 + sandbox iframe 运行模型 JSX/TSX
+- 零构建：源码经 @babel/standalone + JSPM CDN 在浏览器直接转译执行
+- 安全策略：四种 profile（strict/balanced/trusted/relaxed）、模块白名单、执行预算与动作 allowlist
+- 内置 OpenAI、Anthropic、Google、Ollama、LM Studio、Codex 提供商适配（@renderify/llm）
 
 ## 适用场景
 
-- 聊天平台把模型输出即时渲染成可交互仪表盘或表单
-- Agent 工具链动态生成操作界面而非纯文本回复
-- 自然语言描述意图后秒级生成可运行 UI 原型
-- 通过 MCP Apps 适配器在协议宿主中展示离线 RuntimePlan
+- 聊天/Agent 平台把模型输出渲染成仪表盘、表单、卡片
+- Agent 分析数据后动态生成交互式操作界面而非纯文本
+- 低代码场景下用户自然语言描述即生成可运行 UI 组件
+- 运行时生成上下文感知的动态表单与审批流
 
 ## 场景标签
 
- · 领域:LLM 应用前端/生成式 UI
+ · 领域:前端/LLM 应用开发工具
 
 ## 证据(README 行号)
 
-> L11: > Renderify is a runtime-first, bundleless dynamic renderer that lets LLMs produce real, interactive UI on the fly.
-> L62: - **Zero-build rendering**: LLM-generated JSX/TSX runs directly in the browser via `@babel/standalone` + JSPM CDN. 
-> L68: - **LLM is optional**: You can use Renderify as a renderer-only runtime by supplying RuntimePlan/source from your o
+> L23: Renderify is the rendering layer for generative UI. Return a RuntimePlan from a
+> L54: Agent frameworks and protocols decide how UI travels between a model, your
+> L116: - **LLM is optional**: You can use Renderify as a renderer-only runtime by supplying RuntimePlan/source from your 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "webllm/renderify 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5f0b4a11528f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `87689a4d2229` · [字段定义](../../DATASET.md)*

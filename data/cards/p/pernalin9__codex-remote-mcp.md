@@ -40,6 +40,18 @@
 > L3: 将本机 **Codex** 封装为远程 MCP 服务的个人双 Agent 协作桥（支持 Windows / macOS）。项目面向 **Gemini 网页端** 做了深度适配，同时也支持其他远程 MCP 客户端，以及 Antigra
 > L21: - **适配本地编程 Agent 直连**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pernalin9/codex-remote-mcp 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b40b22dcda87` · [字段定义](../../DATASET.md)*

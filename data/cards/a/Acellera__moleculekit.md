@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Acellera/moleculekit 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 248 --> 251
-    line [249, 250, 250]
+    title "Acellera/moleculekit 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 249 --> 251
+    line [250, 250]
 ```
 
-2026-11-07 249 → 2026-12-07 250（+1）
+2026-11-08 250 → 2026-12-08 250（+0）
 
 
 ---

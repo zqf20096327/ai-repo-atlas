@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mobile-Sensing-and-UbiComp-Laboratory/NormWear 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 69 --> 73
-    line [70, 71, 72, 72]
+    title "Mobile-Sensing-and-UbiComp-Laboratory/NormWear 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 70 --> 73
+    line [71, 72, 72]
 ```
 
-2026-11-07 70 → 2026-12-07 72（+2）
+2026-11-08 71 → 2026-12-08 72（+1）
 
 
 ---

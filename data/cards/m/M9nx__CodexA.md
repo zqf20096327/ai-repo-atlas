@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/M9nx/CodexA) · [官网](https://codex-a.dev) · 个人维护
 
-**本地语义代码搜索与索引引擎，供 AI 助手调用理解大型代码库**
+**给 AI 编码助手与开发者提供本地代码库语义搜索与理解工具**
 
-面向 AI 编码助手（GitHub Copilot、Cursor、Cline 等）与开发者的本地代码智能引擎：索引仓库、用 tree-sitter 解析符号、sentence-transformers/FAISS 生成向量嵌入，提供语义/BM25/正则/混合检索、调用图、依赖图与代码质量分析，内置 Rust 搜索核心（HNSW）。通过 13 个工具以 CLI、HTTP 桥接服务器和 MCP 协议暴露给任意 AI agent，另提供 VS Code 扩展与编辑器插件。AI 命令可选配置 OpenAI/Ollama 提供方；PyTorch 后端约需 2 GB RAM，低内存可用 ONNX。
+本地运行的语义代码智能 CLI：索引仓库、解析函数/类结构、生成嵌入并支持语义/关键词/混合/正则多模式搜索；内置 Rust 搜索引擎（HNSW、BM25、tree-sitter）。通过 CLI、HTTP bridge、MCP server 三种方式向 AI agent 暴露 13 个工具，可与 GitHub Copilot 等助手集成。语义索引需安装 ml extras（PyTorch 约 2 GB RAM，可选 ONNX 后端），LLM 命令需另行配置 provider。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语义/关键词/正则/混合（RRF）多模式代码检索，FAISS+HNSW 向量索引
-- 13 个工具经 CLI、HTTP 桥接与 MCP 协议供 AI agent 调用
-- tree-sitter AST 解析 10 种语言，支持调用图、依赖图与影响分析
-- VS Code 扩展与 Zed/JetBrains/Neovim 等编辑器插件
+- 13 个工具经 CLI/HTTP/MCP 暴露给任意 AI agent 调用
+- Rust 原生搜索引擎：HNSW 近邻检索、BM25、tree-sitter AST（10 种语言）
+- 多模式搜索：语义、BM25、正则、RRF 混合、ripgrep 后备
+- 4 阶段 RAG 流水线：检索→去重→重排→组装，带来源引用
 
 ## 适用场景
 
-- 让 GitHub Copilot 等 AI 助手在大型代码库中做语义查找与上下文获取
-- 本地索引并检索跨仓库工作区的代码
-- 查看符号的调用关系、依赖与修改影响范围
+- 让 Copilot/Cursor 等 AI 助手在大代码库中做语义检索与影响分析
+- 本地索引私有仓库并做跨仓库搜索与依赖分析
+- 为 agent 框架提供 MCP 形式的代码理解工具集
+- 用 TUI 在终端交互式探索代码结构
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: **CodexA** is a lightweight developer intelligence engine designed to cooperate
-> L16: tooling. It indexes codebases locally, performs semantic search, and exposes a
+> L17: structured tool protocol that any AI agent can call over HTTP or CLI.
 > L29: |**AI Agent Protocol**|13 built-in tools exposed via HTTP bridge, MCP server (13 tools with pagination/cursors), MC
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "M9nx/CodexA 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `7ece7d94258e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `0c805f09ef48` · [字段定义](../../DATASET.md)*

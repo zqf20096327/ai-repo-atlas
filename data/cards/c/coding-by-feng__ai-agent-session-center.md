@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "coding-by-feng/ai-agent-session-center 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 92 --> 98
-    line [93, 95, 96, 97, 97]
+    title "coding-by-feng/ai-agent-session-center 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 94 --> 98
+    line [95, 96, 97, 97]
 ```
 
-2026-11-07 93 → 2026-12-07 97（+4）
+2026-11-08 95 → 2026-12-08 97（+2）
 
 
 ---

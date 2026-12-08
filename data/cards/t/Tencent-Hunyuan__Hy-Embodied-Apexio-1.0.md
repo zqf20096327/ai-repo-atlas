@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    title "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 13 --> 20
-    line [14, 16, 19]
+    line [14, 16, 19, 19]
 ```
 
-2026-12-05 14 → 2026-12-07 19（+5）
+2026-12-05 14 → 2026-12-08 19（+5）
 
 
 ---

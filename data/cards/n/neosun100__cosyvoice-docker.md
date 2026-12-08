@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neosun100/cosyvoice-docker 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "neosun100/cosyvoice-docker 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-07 88 → 2026-12-07 89（+1）
+2026-11-08 89 → 2026-12-08 89（+0）
 
 
 ---

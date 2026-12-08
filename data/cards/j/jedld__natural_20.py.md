@@ -45,13 +45,13 @@ D&D 5e 模拟引擎，提供 Gymnasium 兼容的强化学习/LLM agent 环境、
 
 ```mermaid
 xychart-beta
-    title "jedld/natural_20.py 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-07"]
+    title "jedld/natural_20.py 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-08"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-07 11（+1）
+2026-12-02 10 → 2026-12-08 11（+1）
 
 
 ---

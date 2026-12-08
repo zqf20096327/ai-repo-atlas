@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bentleypark/aiwatch) · [官网](https://ai-watch.dev/) · 个人维护
 
-**48 个 AI 服务的实时状态监控面板与可靠性排行**
+**监控 50 个 AI 服务状态的实时仪表盘**
 
-面向依赖 AI 服务状态信息的开发者：通过 Cloudflare Workers 每 5 分钟采集 48 个 AI 服务（LLM API、编码代理、语音、推理基础设施等 8 类）的状态页数据与 36 个端点的直接 RTT 探测，展示实时状态、延迟趋势、30 天加权可用率（由 AIWatch 依据各服务商公开记录自行计算）、事件时间线与 AIWatch Score 综合可靠性评分。附带 Discord/Slack/RSS 告警、状态徽章、公开 API（限速 60 req/min）、Chrome 扩展与 Claude Code 插件（Beta）。前端 React 19 + Vite，后端 Cloudflare Workers，需 Node.js 20+ 与 Cloudflare 账号从源码运行。
+基于 React + Cloudflare Workers 构建的 AI 服务监控仪表盘：聚合 Claude、OpenAI、Gemini、GitHub Copilot 等 50 个服务的状态、延迟、事件与 30 天可用率。可用率按加权公式自行计算而非照抄厂商页面；提供 RTT 直接探测、组件级状态、Discord/Slack/RSS 告警、AIWatch Score 可靠性评分、公开 API v1 与 SVG 状态徽章。事故分析集成 AI 自动分析（可选，需 Anthropic API key），另有浏览器扩展与 Claude Code 插件。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 48 个 AI 服务的实时状态/延迟/事件监控，36 个端点直接 RTT 探测
-- 30 天加权可用率由 AIWatch 自行计算，另有 AIWatch Score 综合可靠性评分
-- Discord/Slack/RSS 告警与 RTT 退化检测、状态页交叉验证防误报
-- 公开 API、SVG 状态徽章、Chrome 扩展与 Claude Code 插件（Beta）
+- 聚合 50 个 AI 服务（LLM API、编码代理、语音、推理基础设施等类别）的状态与事件
+- 自行加权计算 30 天可用率，与厂商公布百分比可不同
+- 直接探测端点 RTT 并跟踪延迟退化（含状态页交叉验证防误报）
+- 公开 API v1（免认证、60 req/min）与实时 SVG 状态徽章
 
 ## 适用场景
 
-- 依赖多家 AI API 的开发者在故障时快速确认上游服务是否宕机
-- 在团队 Discord/Slack 中接收 AI 服务状态变更告警
-- 在 README 或文档中嵌入 AI 服务实时状态徽章
-- 通过公开 API 将 AI 服务状态接入自有工具
+- 调用多家 AI API 前查看各服务当前状态与延迟
+- 通过 Discord/Slack 接收所用 AI 服务的事故告警
+- 在项目 README 中嵌入 AI 服务实时状态徽章
+- 用公开 API 拉取 AI 服务可用率做内部报表
 
 ## 场景标签
 
- · 领域:AI 服务监控/可观测性
+ · 领域:开发者工具/监控
 
 ## 证据(README 行号)
 
-> L16: Real-time monitoring dashboard for **48 AI services** — track status, latency, uptime, and incidents across major A
-> L41: - **Uptime** — 30-day uptime **computed by AIWatch** from each provider's own published records, rather than copied
-> L50: - **AIWatch Score** — Composite reliability score combining uptime, incidents, recovery time, and probe-based respo
+> L17: Real-time monitoring dashboard for **AI services** — track status, latency, uptime, and incidents across major AI p
+> L62: - **Claude Code plugin (Beta)** — a background outage monitor that notifies you the moment an upstream AI service g
+> L170: |Alerts|Discord Webhook (Worker proxy) · Slack via native `/feed` RSS · RSS feeds|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bentleypark/aiwatch 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-04", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `57f51fc043ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `47b00010f2f9` · [字段定义](../../DATASET.md)*

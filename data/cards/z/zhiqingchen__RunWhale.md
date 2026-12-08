@@ -45,13 +45,13 @@ RunWhale 是面向手机端的 AI 编码 Agent：用户可在移动设备上创�
 
 ```mermaid
 xychart-beta
-    title "zhiqingchen/RunWhale 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "zhiqingchen/RunWhale 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-10-21 9 → 2026-12-07 10（+1）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

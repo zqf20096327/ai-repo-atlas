@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Liu-Ming-Yu/alpha-forge 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 179 --> 183
-    line [180, 182, 182]
+    title "Liu-Ming-Yu/alpha-forge 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
 ```
 
-2026-11-07 180 → 2026-12-07 182（+2）
+2026-11-08 182 → 2026-12-08 182（+0）
 
 
 ---

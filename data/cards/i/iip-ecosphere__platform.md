@@ -45,12 +45,12 @@ oktoflow（IIP-Ecosphere）是面向工业4.0/IIoT的平台：通过模型驱动
 ```mermaid
 xychart-beta
     title "iip-ecosphere/platform 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-07 26 → 2026-12-07 26（+0）
+2026-11-08 26 → 2026-12-08 26（+0）
 
 
 ---

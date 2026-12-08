@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEmotionStudio/ComfyUI-ShaderNoiseKSampler 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
+    title "AEmotionStudio/ComfyUI-ShaderNoiseKSampler 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
     y-axis "stars" 68 --> 71
-    line [70, 69, 70, 70]
+    line [69, 70, 70]
 ```
 
-2026-11-07 70 → 2026-12-07 70（+0）
+2026-11-08 69 → 2026-12-08 70（+1）
 
 
 ---

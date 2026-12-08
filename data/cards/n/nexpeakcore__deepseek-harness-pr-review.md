@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nexpeakcore/deepseek-harness-pr-review 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    title "nexpeakcore/deepseek-harness-pr-review 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-11-07 42 → 2026-12-07 43（+1）
+2026-11-08 43 → 2026-12-08 43（+0）
 
 
 ---

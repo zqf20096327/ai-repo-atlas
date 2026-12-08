@@ -45,12 +45,12 @@ LangChain 团队提供的 Managed Deep Agents 工具：通过 mda CLI 初始化 
 ```mermaid
 xychart-beta
     title "langchain-ai/managed-deepagents 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 20 --> 27
-    line [21, 25, 26]
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 24 --> 27
+    line [25, 26, 26]
 ```
 
-2026-11-07 21 → 2026-12-07 26（+5）
+2026-11-08 25 → 2026-12-08 26（+1）
 
 
 ---

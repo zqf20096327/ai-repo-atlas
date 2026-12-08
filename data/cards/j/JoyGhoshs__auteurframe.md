@@ -41,6 +41,18 @@ AuteurFrame 将一句话、脚本或字幕文件转为带旁白的动画影片�
 > L4:  Type a brief. A swarm of AI agents researches, writes, animates, critiques, scores and masters a finished film,
 > L30: |**Any model**|Anthropic, OpenAI, Gemini, OpenRouter, Groq, DeepSeek, Mistral, xAI, Together, Ollama, LM Studio or 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JoyGhoshs/auteurframe 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `06e4c5b55c48` · [字段定义](../../DATASET.md)*

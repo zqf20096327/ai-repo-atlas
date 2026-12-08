@@ -46,12 +46,12 @@ Swarms API 的 Python SDK：从 Python 3.9+ 应用访问 Swarms REST API，提�
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/swarms-client 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

@@ -46,12 +46,12 @@ WSDM 2026 论文 LookAhead Tuning 的官方代码库，提供两种数据中心�
 ```mermaid
 xychart-beta
     title "zjunlp/LookAheadTuning 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-07 17 → 2026-12-07 17（+0）
+2026-11-08 17 → 2026-12-08 17（+0）
 
 
 ---

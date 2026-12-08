@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "NikoRaisanen/instant-cover-letter 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-02 50 → 2026-12-07 50（+0）
+2026-11-08 50 → 2026-12-08 50（+0）
 
 
 ---

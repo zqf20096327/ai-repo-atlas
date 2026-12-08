@@ -40,6 +40,18 @@
 > L7: 单文件、零依赖、跨平台的角色记忆库。给陪伴型 AI 一个"海马体"：记得人、记得事、记得自己说过什么。
 > L33: - **零依赖**：只用 Python 标准库（`sqlite3` / `argparse` / `json` / `re`）。不需要 `pip install`，macOS / Windows / Linux 直接跑。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nircay/companion-memory 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `dc8792c3eff8` · [字段定义](../../DATASET.md)*

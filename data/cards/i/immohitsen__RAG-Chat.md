@@ -45,13 +45,13 @@ React + FastAPI 构建的 RAG 文档问答应用：用户注册登录后可上�
 
 ```mermaid
 xychart-beta
-    title "immohitsen/RAG-Chat 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "immohitsen/RAG-Chat 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-07 20 → 2026-12-07 21（+1）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

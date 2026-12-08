@@ -38,6 +38,18 @@ GitHub 个人主页的 README 配置仓库，内容为个人简介页：自我�
 > L5: # Hi there 👋
 > L8:  - 🔭 I’m currently working in Offensive AI Laboratory and Red Team of Hackteam.Red.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "toxy4ny/toxy4ny 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-07 58 → 2026-12-08 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6a53298a892f` · [字段定义](../../DATASET.md)*

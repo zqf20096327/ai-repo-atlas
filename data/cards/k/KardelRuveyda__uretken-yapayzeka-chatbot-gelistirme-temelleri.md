@@ -43,12 +43,12 @@ Marmara 大学与 Yıldız Technical 大学课程『生成式 AI 辅助聊天机
 ```mermaid
 xychart-beta
     title "KardelRuveyda/uretken-yapayzeka-chatbot-gelistirme-temelleri 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
     y-axis "stars" 60 --> 63
     line [62, 61, 61]
 ```
 
-2026-11-07 62 → 2026-12-07 61（-1）
+2026-11-08 62 → 2026-12-08 61（-1）
 
 
 ---

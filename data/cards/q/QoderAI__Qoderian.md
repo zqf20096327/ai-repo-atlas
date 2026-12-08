@@ -2,15 +2,15 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/QoderAI/Qoderian) · [官网](https://qoderai.github.io/Qoderian/docs/introduction) · 组织维护 · 中文 README
 
-**在 Obsidian 内嵌入 Qoder CLI 作为 AI 协作者的插件**
+**把 Qoder CLI 嵌入 Obsidian 库的 AI 协作插件**
 
-Obsidian 桌面插件，将 Qoder CLI（qodercli）作为 agent 嵌入笔记库，库目录即 agent 工作目录：支持文件读写/编辑/搜索、bash 命令（实验性、需开启）、斜杠命令与技能、子 agent、MCP 服务器接入与多标签会话。登录与凭据完全由本地 qodercli 管理，插件不索取 API key；输入与附件经 qodercli 发送到 Qoder 服务。仅支持桌面端（Obsidian v1.7.2+），Qoder 是唯一集成对象，无 provider 注册机制。该项目从 MIT 许可的 Claudian 衍生。
+Obsidian 插件，通过 @qoder-ai/qoder-agent-sdk 驱动 qodercli 子进程，把笔记库作为 agent 的工作目录。功能包括侧栏流式对话、@ 引用笔记入上下文、选中文本的 Inline Edit（带 diff 预览）、斜杠命令与 skills、权限模式切换、MCP 服务器接入、多会话标签与子代理渲染。仅支持桌面端（macOS/Linux/Windows），要求 Obsidian v1.7.2+ 并登录本地 Qoder CLI；Qoder 是唯一集成，无 provider 注册表或路由层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Obsidian 桌面插件，将 Qoder CLI（qodercli）作为 agent 嵌入笔记库�
 
 ## 能力要点
 
-- vault 即 agent 工作目录：读/写/编辑/搜索文件与多步工作流
-- 通过 MCP（stdio/SSE/HTTP）接入外部工具
-- Inline Edit 提供 diff 预览后就地改写选中文字
-- 登录由本地 qodercli 管理，插件不经手 API key
+- 对话中读取、写入、编辑、搜索库内文件，多步工作流开箱可用
+- Inline Edit 原地改写选中文本并带接受前 diff 预览
+- 通过 MCP（stdio/SSE/HTTP）接入外部工具，应用内配置
+- 多会话标签，支持 resume、fork、rewind 与子代理内联渲染
 
 ## 适用场景
 
-- 在 Obsidian 笔记库内直接与 AI agent 协作整理、改写笔记
-- 通过对话让 agent 在库内执行多步文件操作
-- 把外部工具经 MCP 挂入笔记工作流
+- 在 Obsidian 里让 agent 直接整理、改写、总结笔记
+- 用 @ 引用把多篇笔记带入上下文进行问答
+- 以权限模式控制 agent 对库文件的读写与 shell 执行
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@ Obsidian 桌面插件，将 Qoder CLI（qodercli）作为 agent 嵌入笔记库�
 
 ```mermaid
 xychart-beta
-    title "QoderAI/Qoderian 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 30 --> 35
-    line [31, 33, 34, 34]
+    title "QoderAI/Qoderian 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-11-07 31 → 2026-12-07 34（+3）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `fc8ba4522113` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `6352d56a1828` · [字段定义](../../DATASET.md)*

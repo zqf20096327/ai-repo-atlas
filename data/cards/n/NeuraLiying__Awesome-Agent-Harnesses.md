@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeuraLiying/Awesome-Agent-Harnesses 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 47 --> 101
-    line [51, 91, 95, 97, 97]
+    title "NeuraLiying/Awesome-Agent-Harnesses 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 90 --> 98
+    line [91, 95, 97, 97]
 ```
 
-2026-11-07 51 → 2026-12-07 97（+46）
+2026-11-08 91 → 2026-12-08 97（+6）
 
 
 ---

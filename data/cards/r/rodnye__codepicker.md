@@ -45,13 +45,13 @@ Node.js 命令行工具 codepicker，双向转换代码与 Markdown：pick 命�
 
 ```mermaid
 xychart-beta
-    title "rodnye/codepicker 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 10 --> 16
-    line [11, 15, 15]
+    title "rodnye/codepicker 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-07 11 → 2026-12-07 15（+4）
+2026-11-08 15 → 2026-12-08 15（+0）
 
 
 ---

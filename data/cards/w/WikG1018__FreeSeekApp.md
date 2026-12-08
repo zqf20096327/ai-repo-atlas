@@ -41,6 +41,18 @@
 > L5: FreeSeek 是一个自带模型 API Key 的开源聊天客户端，支持 Android、Windows 和浏览器。可以接入 DeepSeek 官方模型，也可以使用自己的模型服务。聊天记录和附件保存在当前应用或浏览器中，可用 ZIP
 > L37: |**使用人设、记忆和 Agent**|设置中管理人设与自动记忆。在 Android 和网页端开启 Agent 后，可让它查资料、分步执行并生成文件。后台和工具能力随平台而异。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WikG1018/FreeSeekApp 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `55da0c7ddf17` · [字段定义](../../DATASET.md)*

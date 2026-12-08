@@ -41,6 +41,18 @@
 > L50: H3 generates 4–15-second clips at 24 FPS. This pack chains those clips into a
 > L76: |`MultishotAdvanceSampler` / Multishot Advance Sampler|Main multi-shot sampler with continuity options, prompt spli
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KursatAs/ComfyUI-H3-Multishot-Advance 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7906763dcef0` · [字段定义](../../DATASET.md)*

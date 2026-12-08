@@ -2,9 +2,9 @@
 
 ⭐ 32 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ericwang915/agent-hive) · [官网](https://ericwang915.github.io/agent-hive/) · 个人维护 · 中文 README
 
-**macOS 桌面应用：统一调度多个 coding agent CLI 协作**
+**把多个编程 agent CLI 组队调度的 macOS 应用**
 
-Agent Hive 是一款开源 macOS 应用，把 Claude Code、Codex、Gemini CLI、Antigravity、DeepSeek Harness、Cursor Agent 等 coding-agent CLI 作为"蜜蜂"统一运行：支持定时任务、事件触发、最多六只蜂的接力评审链、Queen 主导的群组分派，以及长期记忆与可复用技能的生成。应用本身不带 API key、无自有服务器，复用用户已有的 CLI 登录与订阅；仅支持 macOS 12+，需要至少一个 agent CLI 在 PATH 上。
+Agent Hive 是一款开源 macOS 应用，把 Claude Code、Codex、Gemini CLI、Antigravity、DeepSeek Harness、Cursor Agent 等编程 agent CLI 同时运行并组织成团队：每个 agent 是一只'蜜蜂'，可单独对话、按时间表定时运行或由事件（提交、PR、评论、CI 失败）触发；可串成最多六只的接力链（一写一审）、由'Queen'主 agent 分派组任务。复用用户已有的 CLI 登录与订阅，本身不附带、不存储 API key。需 macOS 12+ 且 PATH 上至少有一个 agent CLI。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Agent Hive 是一款开源 macOS 应用，把 Claude Code、Codex、Gemini CLI�
 
 ## 能力要点
 
-- 混合编排多种 agent CLI：接力评审、并行 worktree、自动合并
-- 定时与事件触发（commits、PR、评论、CI 失败、其他 bee 完成）
-- Queen 群组分派与 @mention 路由，无需 API key
-- 夜间把对话沉淀为长期记忆与可复用技能
+- 混合多 agent 团队：任意接受 prompt 的 CLI 均可接入
+- 时间表调度与事件触发，含 Mac 睡眠补跑与每日预算上限
+- Queen 主 agent 分派任务，接力链最多六只、审查回路最多三轮
+- 夜间整理长期记忆与可复用技能，附带 honeycomb 可视化视图
 
 ## 适用场景
 
-- 同时管理多个 coding agent 并让它们互相评审代码
-- 用定时任务和事件触发让 agent 在我不在时自动工作
-- 按每日预算控制 agent 自动运行的 token 开销
+- 同时管理多个编程 agent 而不开一堆终端
+- 定时或由 GitHub 事件自动触发 agent 运行
+- 搭建'一个写、一个审、一个测'的接力工作流
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: Agent Hive is a macOS app that runs several coding-agent CLIs at once and lets them work as a team. Each agent is a
-> L27: It uses the CLIs and logins you already have, including a Claude or ChatGPT subscription. It ships no API keys, sto
+> L29: Agent Hive is a macOS app that runs several coding-agent CLIs at once and lets them work as a team. Each agent is a
+> L31: It uses the CLIs and logins you already have, including a Claude or ChatGPT subscription. It ships no API keys, sto
+> L64: - At least one agent CLI on your `PATH`: `claude`, `codex`, `gemini`, `agy`, `dsh` or Cursor's `agent` (older insta
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ericwang915/agent-hive 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-08"]
     y-axis "stars" 2 --> 34
     line [4, 14, 21, 23, 27, 30, 31, 32, 32]
 ```
 
-2026-11-20 4 → 2026-12-07 32（+28）
+2026-11-20 4 → 2026-12-08 32（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `a142007e9338` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b3e0a99a4562` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
 
-**Chroma 向量数据库的 .NET 客户端库，支持 Chroma Cloud**
+**给 .NET 开发者提供 Chroma 向量数据库的客户端库**
 
-发布于 NuGet 的 .NET 客户端（ChromaDotNet.Client），为 Chroma 与 Chroma Cloud 提供集合/租户/数据库管理、记录读写、带过滤的最近邻查询、Chroma Cloud Search API（含 BM25 混合检索）以及 OpenTelemetry 追踪与指标。系社区项目，为 ssone95/ChromaDB.Client 的延续（原包已在 NuGet 标记弃用），测试覆盖 Chroma 0.4.10 至 1.5.9。配套包提供依赖注入、本地 Chroma 运行与嵌入计算，被 .NET Foundation AI Community Toolkit、Semantic Kernel 生态等项目使用。
+以 NuGet 包 ChromaDotNet.Client 发布的 .NET 客户端，面向使用 Chroma 与 Chroma Cloud 的 .NET 开发者，覆盖集合、租户与数据库的读写，带过滤条件的最近邻查询，分布式 Chroma 的 Search API 与 BM25 混合搜索，以及 OpenTelemetry 追踪与指标。为独立社区项目，与 Chroma Inc. 无隶属关系，是已废弃的 ssone95/ChromaDB.Client 的延续版，测试覆盖 Chroma 0.4.10 至 1.5.9，并附带备份恢复 CLI、依赖注入包与浏览器快速上手示例。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖集合/租户/数据库、记录读写、带过滤的最近邻查询
-- Chroma Cloud Search API 与 BM25 混合检索
-- OpenTelemetry 追踪与指标支持
-- 配套 ChromaDotNet.Local 免 Docker 本地运行与 ChromaDotNet.Embeddings 嵌入计算包
+- 支持集合/租户/数据库、记录读写与带过滤的最近邻查询
+- 支持分布式 Chroma 的 Search API 与 BM25 混合搜索
+- 提供 OpenTelemetry 追踪与指标
+- 附带备份恢复库与独立 CLI 命令 chromadotnet
 
 ## 适用场景
 
-- 在 .NET 应用中接入 Chroma 或 Chroma Cloud 存取向量数据
-- 通过 GitHub Codespaces 在浏览器内快速试用库的功能
-- 为 Semantic Kernel / Agent Framework 等框架提供 Chroma 后端
+- 在 .NET 应用中读写 Chroma 集合并执行相似度检索
+- 构建 RAG 示例时接入 Chroma 向量数据库
+- 备份与恢复 Chroma 集合
+- 连接 Chroma Cloud 并使用其专属操作
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L13: _ChromaDB.Client_, published on NuGet as `ChromaDotNet.Client`, is a .NET client for Chroma and Chroma Cloud. It co
-> L16: - writing and reading records, and nearest neighbor queries with filters;
 > L26: - CommunityToolkit.VectorData.Chroma: the Chroma provider for Microsoft.Extensions.VectorData, in the AI Community 
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ChromaDotNet/ChromaDB.Client 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e05eb07f5176` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2a0c3b4ded55` · [字段定义](../../DATASET.md)*

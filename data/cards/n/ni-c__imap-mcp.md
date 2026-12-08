@@ -40,6 +40,18 @@
 > L15: A Model Context Protocol (MCP) server for any IMAP
 > L19: Lets MCP clients like Claude Code, Claude Desktop or Codex read and search your mail, organise
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ni-c/imap-mcp 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `87e433e07805` · [字段定义](../../DATASET.md)*

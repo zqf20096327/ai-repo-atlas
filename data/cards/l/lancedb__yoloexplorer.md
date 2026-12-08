@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lancedb/yoloexplorer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 146]
+    title "lancedb/yoloexplorer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 145 --> 147
+    line [146, 146]
 ```
 
-2026-11-07 145 → 2026-12-07 146（+1）
+2026-11-08 146 → 2026-12-08 146（+0）
 
 
 ---

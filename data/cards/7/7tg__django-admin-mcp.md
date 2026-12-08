@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/7tg/django-admin-mcp) · [官网](https://7tg.github.io/django-admin-mcp/) · 个人维护
 
-**把 Django Admin 模型暴露为 MCP 工具的 Python 包**
+**让 AI 助手通过 MCP 安全操作 Django admin 的后端组件**
 
-Django 应用，向 ModelAdmin 添加一个 mixin 即可为 MCP 客户端生成 CRUD、admin actions、关系遍历、变更历史等工具。每次调用经过 ModelAdmin 权限检查与 full_clean 验证，操作写入 Django LogEntry 审计日志。令牌机制按用户绑定权限，支持过期与撤销，敏感字段可用 mcp_fields 排除。仅依赖 Django 与 Pydantic，通过 JSON-RPC 2.0 over HTTP 提供端点。面向在 Django 项目中接入 AI agent 的开发者。
+一个 Django app：向 ModelAdmin 添加 mixin 后，自动为模型生成 MCP 工具（分页读取、单条/批量写、admin action 执行、关系遍历、历史查看等），供 Claude Code 等 MCP 客户端调用。每次调用都经过 Django admin 的权限校验、full_clean 验证与 LogEntry 审计；按用户发放令牌，支持字段级暴露范围、令牌过期与撤销、敏感值脱敏。依赖仅 Django 与 Pydantic，pip 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Django 应用，向 ModelAdmin 添加一个 mixin 即可为 MCP 客户端生成 
 
 ## 能力要点
 
-- 从既有 ModelAdmin 自动生成 MCP 工具（CRUD/批量操作/admin actions）
-- 所有调用经过 Django 权限检查与 full_clean 验证，写入 LogEntry 审计日志
-- 令牌机制：每令牌独立权限、可过期、可撤销
-- 仅依赖 Django 与 Pydantic，无 MCP SDK 或额外 HTTP 栈
+- 一个 mixin 将 ModelAdmin 自动生成为 MCP 工具（CRUD、bulk、actions、related、history）
+- 所有调用走 Django admin 权限与审计（LogEntry 记录在令牌所属用户下）
+- 令牌体系：哈希存储、权限与组交叉、可配置过期与撤销
+- mcp_fields/mcp_exclude_fields 限制字段暴露，get_queryset 限制行范围
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端在权限约束下操作 Django 管理后台数据
-- 通过 admin actions 让 agent 执行发布、退款、导出 CSV 等既有操作
-- 审计 AI agent 对数据的每一步变更
+- 让 Claude 等 AI 助手在权限受控下对后台数据做增删改查
+- 让 agent 执行已注册的 admin action（如发布、导出 CSV）
+- 为后台数据操作保留完整审计记录的场景
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L14: Add a mixin to your `ModelAdmin` and MCP clients get CRUD, admin actions and relationship traversal, inside Django'
-> L64: **3. Point your MCP client at it**, for example in a `.mcp.json` for Claude Code:
+> L32: A generic Django MCP server or a hand-rolled FastMCP wrapper asks you to define tools, schemas and permission check
+> L97: Plus `find_models` to discover everything exposed, MCP prompts for common workflows, and read-only resources at `mo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "7tg/django-admin-mcp 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    title "7tg/django-admin-mcp 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-07 30 → 2026-12-07 33（+3）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2450c79a859f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0166b56a3349` · [字段定义](../../DATASET.md)*

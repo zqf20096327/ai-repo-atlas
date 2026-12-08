@@ -46,12 +46,12 @@ DataVyn Labs 开发的 Streamlit Web 聊天应用，通过 Ollama 云端 API（o
 ```mermaid
 xychart-beta
     title "anshk1234/DataVyn-Labs-X-Ollama-agents 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-11-07 21 → 2026-12-07 23（+2）
+2026-11-08 22 → 2026-12-08 23（+1）
 
 
 ---

@@ -44,13 +44,13 @@ BigML.io 官方 Python 客户端库：通过 API 创建、获取、更新、删�
 
 ```mermaid
 xychart-beta
-    title "bigmlcom/python 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 293 --> 296
-    line [294, 295, 295]
+    title "bigmlcom/python 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 294 --> 296
+    line [295, 295]
 ```
 
-2026-11-07 294 → 2026-12-07 295（+1）
+2026-11-08 295 → 2026-12-08 295（+0）
 
 
 ---

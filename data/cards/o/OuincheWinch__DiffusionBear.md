@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 个人维护
 
-**Apple Silicon Mac 本地 AI 图像生成工作室应用**
+**Apple Silicon Mac 本地 AI 图像生成工作室，离线运行多模型**
 
-面向 macOS（Apple Silicon）用户的免费本地图像生成工作室，基于 Apple MLX 框架在 Metal GPU 上运行 SDXL 及其衍生、FLUX.1/2/3、MOSS-Image、Qwen-Image、Krea 2、Z-Image-Turbo、Bria FIBO 2.0 等 12+ 检查点，模型 4-bit 量化并针对 16 GB 统一内存调优，权重首次从 Hugging Face/Civitai 下载后可 100% 离线使用。提供画布 Virtual Boxes 空间布局、参考图编辑、遮罩重绘、LoRA 支持与 Draw Things/DiffusionBee 库只读导入。限制：仅限 Apple Silicon，无 CUDA/CPU 路径，要求 macOS 26.2+。以自包含 .app 安装包分发，无需安装 Python/Xcode。
+面向 macOS Apple Silicon 的本地图像生成应用，基于 MLX/Metal 框架，仅支持 Apple Silicon 且无 CUDA/CPU 路径。支持 SDXL 系、FLUX.1/2/3、Qwen-Image 2.1、Krea 2、Z-Image-Turbo 等多种模型，权重首次下载后完全离线运行，无需账号或云端。提供分层内存管理管线、FP16 计算、低内存 VAE 解码、8 GB Mac 的 SSD 流式加载等内存优化，并内置本地 REST API 与 MCP 服务器供 agent 调用。以 arm64 安装包分发，MIT 许可。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12+ 检查点、8 个模型家族，4-bit 量化适配 16 GB 统一内存
-- 画布 Virtual Boxes 空间布局控制（无需 ControlNet）
-- 权重首次下载后 100% 离线运行，无账户无云端
-- 自包含 .app，捆绑 Python/MLX 运行时，可只读导入 Draw Things/DiffusionBee 模型库
+- 基于 Apple MLX/Metal，100% 本地离线生成，无账号无云端
+- 支持 SDXL、FLUX.1/2/3、Qwen-Image、Krea 2、Z-Image-Turbo 等多引擎
+- 分级内存管线、FP16、行条带 VAE 解码、8 GB Mac SSD 流式加载
+- 内置本地 REST API 与 MCP server（11 工具），可由 agent 离线驱动
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上离线生成图像，无需云端账户
-- 用画布框线精确控制海报排版与主体位置
-- 复用已下载的 Civitai SDXL 检查点与 LoRA 本地创作
+- 在 Mac 上离线生成图像，不经云端
+- 在 8-16 GB 内存的 Mac 上运行大模型图像生成
+- 通过 MCP/REST API 让本地 agent 调用图像生成
 
 ## 场景标签
 
@@ -37,22 +37,23 @@
 
 ## 证据(README 行号)
 
-> L13: **DiffusionBear** A free macOS studio that runs SDXL (and its derivatives), FLUX.1, FLUX.2 Klein 4B/9B, FLUX.3 Klei
-> L16: It is built on Apple's MLX framework, so it is
-> L17: **Apple Silicon only**. There is no CUDA or CPU path — MLX is macOS/Metal
+> L7:  v0.5.3 &nbsp;·&nbsp; a local-first image generation studio for Apple Silicon
+> L17:  Built on MLX / Metal
+> L30: It is built on Apple's MLX framework, so it is
+> L31: **Apple Silicon only**. There is no CUDA or CPU path — MLX is macOS/Metal
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OuincheWinch/DiffusionBear 星数(近 10 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 7 --> 36
-    line [9, 26, 27, 28, 29, 30, 31, 33, 34, 34]
+    title "OuincheWinch/DiffusionBear 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 25 --> 35
+    line [26, 27, 28, 29, 30, 31, 33, 34, 34]
 ```
 
-2026-11-07 9 → 2026-12-07 34（+25）
+2026-11-08 26 → 2026-12-08 34（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `9ac73efab178` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `a3d437736db5` · [字段定义](../../DATASET.md)*

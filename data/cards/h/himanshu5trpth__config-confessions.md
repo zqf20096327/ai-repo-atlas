@@ -42,6 +42,18 @@
 > L80: ```sh
 > L122: |`cfg install-host HOST`|Copy the portable `/cfg` skill into `claude`, `antigravity`, `codex`, or `cursor`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "himanshu5trpth/config-confessions 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `254273a864c3` · [字段定义](../../DATASET.md)*

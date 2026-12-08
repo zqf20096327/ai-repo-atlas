@@ -46,12 +46,12 @@ EMSANet 论文（IEEE Xplore/arXiv）的官方代码库，基于 PyTorch，在�
 ```mermaid
 xychart-beta
     title "TUI-NICR/EMSANet 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-07 71 → 2026-12-07 71（+0）
+2026-11-08 71 → 2026-12-08 71（+0）
 
 
 ---

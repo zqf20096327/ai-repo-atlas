@@ -42,13 +42,13 @@ DeepMind 维护的独立 Lean 4 形式化仓库，收录 2023 年数学与计算
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-papers-2023 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "google-deepmind/formal-papers-2023 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 15 --> 47
-    line [17, 45]
+    line [17, 45, 45]
 ```
 
-2026-12-06 17 → 2026-12-07 45（+28）
+2026-12-06 17 → 2026-12-08 45（+28）
 
 
 ---

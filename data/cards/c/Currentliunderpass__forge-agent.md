@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Currentliunderpass/forge-agent 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 14 --> 24
-    line [23, 15, 15]
+    title "Currentliunderpass/forge-agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-02 23 → 2026-12-07 15（-8）
+2026-11-08 15 → 2026-12-08 15（+0）
 
 
 ---

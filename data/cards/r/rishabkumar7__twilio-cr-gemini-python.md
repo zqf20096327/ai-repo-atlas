@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · 推送 2026-11-13 · [GitHub](https://github.com/rishabkumar7/twilio-cr-gemini-python) · 个人维护
 
-**用 Twilio 电话与 Gemini API 实现双向语音对话的 AI 助手**
+**开发者：用 Twilio 通话+Gemini 构建电话语音 AI 助手**
 
-Python/FastAPI 应用：拨打 Twilio 号号后，经 ConversationRelay 建立 WebSocket 连接，Twilio 转写用户语音为文本，服务端调用 Google Gemini（gemini-2.5-flash）生成回复，再由 Twilio 内置 TTS 播放，实现电话两轮对话。运行需 Python 3.10+、Twilio 账号与号码、Google AI API key，并通过 ngrok 暴露本地 8080 端口。安装方式为 git clone 源码加 pip 安装依赖。
+基于 FastAPI 的 Python 应用：用户拨打 Twilio 号码后，ConversationRelay 建立 WebSocket 连接，通话语音由 Twilio 转写为文本，发送给 Google Gemini API（gemini-2.5-flash）生成回复，再经 Twilio TTS 转为语音播放。支持 Gemini 函数调用（tools.py 中的本地函数，如店铺营业时间查询）。运行需 Python 3.10+、Twilio 账号与语音号码、Google AI API Key，本地服务需通过 ngrok 暴露公网并配置语音 webhook。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python/FastAPI 应用：拨打 Twilio 号号后，经 ConversationRelay 建立 W
 
 ## 能力要点
 
-- 基于 Twilio ConversationRelay 的 WebSocket 双向通话
-- 调用 Gemini gemini-2.5-flash 生成对话回复
-- FastAPI 服务端处理 /twiml 与 /ws 端点
-- 使用 Twilio 内置 TTS 播放回复
+- Twilio ConversationRelay 经 WebSocket 传递转写文本与回复
+- 使用 gemini-2.5-flash 模型生成自然语言回答
+- 支持 Gemini 函数调用本地工具（tools.py）
+- Twilio TTS 将文本回复转为语音播放
 
 ## 适用场景
 
-- 搭建可拨打电话咨询的 AI 语音助手
-- 学习 Twilio ConversationRelay 与 Gemini API 的集成方式
-- 为业务电话线路接入 AI 自动应答
+- 给店铺或业务热线接入电话 AI 问答
+- 学习 ConversationRelay 与 Gemini 的集成方式
+- 实现支持函数调用的电话语音助手原型
 
 ## 场景标签
 
@@ -37,21 +37,21 @@ Python/FastAPI 应用：拨打 Twilio 号号后，经 ConversationRelay 建立 W
 
 ## 证据(README 行号)
 
-> L7: This application allows users to call a Twilio number and interact with an AI assistant powered by Google's `gemini-
-> L65: 4. The server sends the transcribed text to the **Google Gemini API** and gets a response.
+> L3: This project creates a AI voice assistant that uses Twilio Voice and ConversationRelay, and the Google Gemini API to
+> L69: 4. The server sends the transcribed text to the **Google Gemini API** and gets a response.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rishabkumar7/twilio-cr-gemini-python 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34]
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-11-07 32 → 2026-12-07 34（+2）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1336be160c5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bcbb7b66b1ab` · [字段定义](../../DATASET.md)*

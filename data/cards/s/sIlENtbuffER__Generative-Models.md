@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sIlENtbuffER/Generative-Models 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 158 --> 161
-    line [160, 159, 159]
+    title "sIlENtbuffER/Generative-Models 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 158 --> 160
+    line [159, 159]
 ```
 
-2026-11-07 160 → 2026-12-07 159（-1）
+2026-11-08 159 → 2026-12-08 159（+0）
 
 
 ---

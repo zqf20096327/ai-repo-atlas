@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "muandet-lab/ipml-course 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 146 --> 151
-    line [147, 150, 150]
+    title "muandet-lab/ipml-course 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 149 --> 151
+    line [150, 150]
 ```
 
-2026-11-07 147 → 2026-12-07 150（+3）
+2026-11-08 150 → 2026-12-08 150（+0）
 
 
 ---

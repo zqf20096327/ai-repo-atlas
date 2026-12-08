@@ -44,13 +44,13 @@ Lombiq 维护的 Tailwind v4 开发 agent 技能仓库，含 tailwind-4-docs 技
 
 ```mermaid
 xychart-beta
-    title "Lombiq/Tailwind-Agent-Skills 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 76 --> 81
-    line [77, 79, 80, 79, 78, 78]
+    title "Lombiq/Tailwind-Agent-Skills 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 77 --> 81
+    line [79, 80, 79, 78, 78]
 ```
 
-2026-11-07 77 → 2026-12-07 78（+1）
+2026-11-08 79 → 2026-12-08 78（-1）
 
 
 ---

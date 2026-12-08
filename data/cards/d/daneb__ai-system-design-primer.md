@@ -41,6 +41,18 @@
 > L7: Learn how to design systems built on large language models: the trade-offs, the components, and the
 > L36: **Learn how to design AI systems.** Each topic is a short page you can read in ten minutes, with a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daneb/ai-system-design-primer 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-07 13 → 2026-12-08 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c065df65ce76` · [字段定义](../../DATASET.md)*

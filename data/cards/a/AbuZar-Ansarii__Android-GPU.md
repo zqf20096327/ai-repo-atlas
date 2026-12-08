@@ -2,9 +2,9 @@
 
 ⭐ 36 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/AbuZar-Ansarii/Android-GPU) · 个人维护
 
-**把 Android 手机变成 PC 的离线 AI 加速器（本地 LLM 推理服务器）**
+**把 Android 手机变成 PC 的离线本地 LLM 推理加速器**
 
-在 Android 手机端通过 Termux 编译并运行 llama.cpp，将 LLM 推理与内存占用完全放在手机上，PC 仅负责浏览器界面：经 USB（adb forward 8080）或局域网 Wi-Fi 访问手机上的 Web UI 与 OpenAI 兼容 API（/v1）。支持 Vulkan 移动 GPU 卸载、ARM DotProd 指令、大核绑定、Flash Attention 与 8-bit KV Cache；内置 135M–3B 模型预设下载与 .gguf 存储扫描。限制：需 Termux 与 USB 调试，模型规模受手机 RAM 分层约束。
+通过 Termux 脚本在 Android 手机上编译并运行 llama.cpp，将 LLM 推理算力放到手机端执行：提供一键脚本（克隆仓库、编译 llama.cpp、下载 135M–3B 模型、启动 8080 端口的 Web UI 与 API 服务）和手动 adb 推送两种部署方式。支持 Vulkan 移动 GPU 卸载、ARM Dot Product 指令、大核绑核、Flash Attention 等加速选项，通过 USB (ADB) 或局域网 Wi-Fi 从 PC 访问。按手机 RAM 分档推荐量化模型，内置多模态视觉支持与 OpenAI 兼容 API。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 手机端 llama.cpp 推理 + PC 端浏览器访问的 USB/Wi-Fi 双通道架构
-- OpenAI 兼容 API（localhost:8080/v1），可接入 Continue/Roo Code/Cline 等
-- Vulkan 移动 GPU 卸载、ARMv8.2 DotProd、大核 taskset 绑定等加速机制
-- 按手机 RAM 分层的量化模型目录与 .gguf 存储扫描加载
+- 一键 Termux 脚本完成克隆、编译 llama.cpp、下载模型并启动 8080 端口服务
+- 支持 Vulkan 移动 GPU 卸载、ARM Dot Product 指令与大核绑核等加速机制
+- USB (ADB) 隧道与局域网 Wi-Fi 两种 PC 连接方式
+- 提供 OpenAI 兼容 API 与 Ollama 格式端点，适配 VS Code 插件与手机端应用
 
 ## 适用场景
 
-- 低配笔记本用户用手机算力跑本地 LLM
-- 在 VS Code 插件或 Python 脚本中调用手机上的本地 OpenAI 兼容 API
-- 完全离线、无云端依赖地使用小型量化模型对话
+- 让无独显的旧笔记本通过手机运行本地 LLM
+- 为 VS Code 的 Continue/Cline 等插件提供本地推理端点
+- 在无网络环境下用手机浏览器直接对话本地模型
+- 给 AutoDroid 等手机自动化 Agent 提供 Ollama 格式接口
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L8: **Offload local LLM compute, neural execution, and RAM allocation directly to your Android smartphone over high-spee
-> L116: * **🔌 Universal OpenAI API Compatibility:** Direct drop-in endpoint at `http://localhost:8080/v1` for VS Code exte
 > L25: > 3. Installs compilers and builds `llama.cpp` using all phone CPU cores.
+> L27: > 5. Launches the Web UI and OpenAI API server at `http://localhost:8080`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AbuZar-Ansarii/Android-GPU 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 21 --> 37
-    line [22, 29, 30, 31, 32, 33, 34, 35, 36, 36]
+    title "AbuZar-Ansarii/Android-GPU 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-02 22 → 2026-12-07 36（+14）
+2026-11-08 29 → 2026-12-08 36（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `8a7c6ed3962e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8675363e69e2` · [字段定义](../../DATASET.md)*

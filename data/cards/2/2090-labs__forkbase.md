@@ -40,6 +40,18 @@
 > L18: **Forkbase is the backend for products that run themselves.** Agents act on real data, on their own, and nothing
 > L31: One binary. It runs over a Postgres you already have, or on the bundled Chronos engine. `supabase-js` works against
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "2090-labs/forkbase 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `452d1ed8ee4c` · [字段定义](../../DATASET.md)*

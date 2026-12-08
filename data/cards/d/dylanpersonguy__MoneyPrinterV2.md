@@ -45,13 +45,13 @@ Python 自动化工具集，围绕四条变现工作流：YouTube Shorts 自动�
 
 ```mermaid
 xychart-beta
-    title "dylanpersonguy/MoneyPrinterV2 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 13 --> 18
-    line [14, 16, 17, 17]
+    title "dylanpersonguy/MoneyPrinterV2 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-11-07 14 → 2026-12-07 17（+3）
+2026-11-08 16 → 2026-12-08 17（+1）
 
 
 ---

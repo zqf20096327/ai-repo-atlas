@@ -40,6 +40,18 @@ webuild 是一个 Rust 编写的桌面工作室与 CLI，用户用自然语言�
 > L16: **webuild is an AI-native app studio with a TDD gate.** You describe the problem; any AI engine
 > L5:  Describe the app. Any AI builds it. Tests decide what ships.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aloproducao2/webuild 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `dc377a782d2e` · [字段定义](../../DATASET.md)*

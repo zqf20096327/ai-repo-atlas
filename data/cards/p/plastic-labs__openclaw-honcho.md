@@ -45,13 +45,13 @@ OpenClaw 的记忆插件，接入 Honcho 的 peer 范式：分别为用户与代
 
 ```mermaid
 xychart-beta
-    title "plastic-labs/openclaw-honcho 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 86 --> 97
-    line [87, 95, 96, 96]
+    title "plastic-labs/openclaw-honcho 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 94 --> 97
+    line [95, 96, 96]
 ```
 
-2026-11-07 87 → 2026-12-07 96（+9）
+2026-11-08 95 → 2026-12-08 96（+1）
 
 
 ---

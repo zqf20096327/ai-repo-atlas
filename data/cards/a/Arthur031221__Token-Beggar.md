@@ -45,13 +45,13 @@ Token Beggar 是 Claude Code 插件，由 Skill、7 个 hooks、一个 worker ag
 
 ```mermaid
 xychart-beta
-    title "Arthur031221/Token-Beggar 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "Arthur031221/Token-Beggar 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-02 3 → 2026-12-07 4（+1）
+2026-11-08 4 → 2026-12-08 4（+0）
 
 
 ---

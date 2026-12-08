@@ -46,12 +46,12 @@ OriginRouter 是运行在本机的 OpenAI/Anthropic 兼容网关，将 Claude Co
 ```mermaid
 xychart-beta
     title "origin-corps/origin-router 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-06", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-07 3（+0）
+2026-12-06 3 → 2026-12-08 3（+0）
 
 
 ---

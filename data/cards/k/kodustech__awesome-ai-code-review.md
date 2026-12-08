@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kodustech/awesome-ai-code-review 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 49 --> 55
-    line [50, 54, 54]
+    title "kodustech/awesome-ai-code-review 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-07 50 → 2026-12-07 54（+4）
+2026-11-08 54 → 2026-12-08 54（+0）
 
 
 ---

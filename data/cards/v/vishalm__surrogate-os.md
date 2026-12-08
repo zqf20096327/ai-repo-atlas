@@ -45,12 +45,12 @@ Surrogate OS 是一个用 TypeScript（Next.js + Fastify）构建的平台：输
 ```mermaid
 xychart-beta
     title "vishalm/surrogate-os 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-07 11 → 2026-12-07 11（+0）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

@@ -44,13 +44,13 @@ MentisDB 以守护进程形式为 AI 编码代理提供两类存储：append-onl
 
 ```mermaid
 xychart-beta
-    title "CloudLLM-ai/mentisdb 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 86 --> 93
-    line [87, 91, 92, 92]
+    title "CloudLLM-ai/mentisdb 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 90 --> 93
+    line [91, 92, 92]
 ```
 
-2026-11-07 87 → 2026-12-07 92（+5）
+2026-11-08 91 → 2026-12-08 92（+1）
 
 
 ---

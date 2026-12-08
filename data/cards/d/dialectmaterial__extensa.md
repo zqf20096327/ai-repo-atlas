@@ -42,6 +42,18 @@ C++20 与 CUDA 从零构建的 LLM 推理引擎，面向 8 GB 以上消费级 NV
 > L46: - **Linux x86_64** with an **NVIDIA Blackwell GPU** (`sm_120a`: RTX 5060 / 5070 / 5080 / 5090 / PRO 5000, ≥ 8 GB VR
 > L48: - **Build tools:** CUDA Toolkit 13.0+ (12.x+ for `sm_86`/`sm_89`), `g++` (C++20), `ninja`, `liburing`, `libpcre2`, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dialectmaterial/extensa 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-07 16 → 2026-12-08 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c80c42e01a02` · [字段定义](../../DATASET.md)*

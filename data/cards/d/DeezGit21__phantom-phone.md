@@ -41,6 +41,18 @@ Phantom Phone 提供 gateway 服务器与 agent 运行时：agent 设定目标�
 > L9: An agent sets a goal; Phantom Phone captures the screen (UI tree first, vision
 > L53: 4. **MCP** — `phantom-phone mcp` runs a stdio MCP server exposing the phone as
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DeezGit21/phantom-phone 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `17adf63cc3c9` · [字段定义](../../DATASET.md)*

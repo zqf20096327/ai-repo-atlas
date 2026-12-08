@@ -44,13 +44,13 @@ Python 应用：用 OpenCV 从摄像头实时检测人脸，再用预训练深�
 
 ```mermaid
 xychart-beta
-    title "SGCODEX/Music-Recommendation-Using-Facial-Expressions 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 59 --> 63
-    line [60, 61, 62, 61, 61]
+    title "SGCODEX/Music-Recommendation-Using-Facial-Expressions 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 60 --> 63
+    line [61, 62, 61, 61]
 ```
 
-2026-11-07 60 → 2026-12-07 61（+1）
+2026-11-08 61 → 2026-12-08 61（+0）
 
 
 ---

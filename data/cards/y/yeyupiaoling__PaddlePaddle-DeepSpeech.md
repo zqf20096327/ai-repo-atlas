@@ -45,13 +45,13 @@ DeepSpeech2 论文的 PaddlePaddle 实现，提供端到端 ASR 训练与推理�
 
 ```mermaid
 xychart-beta
-    title "yeyupiaoling/PaddlePaddle-DeepSpeech 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-12-07"]
+    title "yeyupiaoling/PaddlePaddle-DeepSpeech 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-12-08"]
     y-axis "stars" 762 --> 766
-    line [764, 763, 764, 765, 764, 764]
+    line [763, 764, 765, 764, 764]
 ```
 
-2026-11-07 764 → 2026-12-07 764（+0）
+2026-11-08 763 → 2026-12-08 764（+1）
 
 
 ---

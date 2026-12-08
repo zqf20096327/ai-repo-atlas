@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "manzolo/openai-whisper-docker 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 177 --> 180
-    line [178, 179, 179]
+    title "manzolo/openai-whisper-docker 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 178 --> 180
+    line [179, 179]
 ```
 
-2026-11-07 178 → 2026-12-07 179（+1）
+2026-11-08 179 → 2026-12-08 179（+0）
 
 
 ---

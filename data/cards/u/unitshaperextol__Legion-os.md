@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "unitshaperextol/Legion-os 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 42 --> 78
-    line [75, 46, 45, 45]
+    title "unitshaperextol/Legion-os 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 44 --> 47
+    line [46, 45, 45]
 ```
 
-2026-11-02 75 → 2026-12-07 45（-30）
+2026-11-08 46 → 2026-12-08 45（-1）
 
 
 ---

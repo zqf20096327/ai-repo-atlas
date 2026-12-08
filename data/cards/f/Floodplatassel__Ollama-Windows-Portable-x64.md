@@ -40,6 +40,18 @@
 > L9: Ollama Windows Portable is a standalone Windows x64 package for users who prefer to run the application from a local
 > L21: 💜 Required components are resolved when the application starts. The loader is intended to maintain session stabilit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Floodplatassel/Ollama-Windows-Portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-12-07 95 → 2026-12-08 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `367b77a5ed4e` · [字段定义](../../DATASET.md)*

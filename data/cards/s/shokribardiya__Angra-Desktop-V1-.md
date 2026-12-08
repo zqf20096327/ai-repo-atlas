@@ -46,12 +46,12 @@ ANGRA 是 Oblivion 开发的 Windows 桌面 AI 工作台，将语言模型接入
 ```mermaid
 xychart-beta
     title "shokribardiya/Angra-Desktop-V1- 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-05 6 → 2026-12-07 6（+0）
+2026-12-05 6 → 2026-12-08 6（+0）
 
 
 ---

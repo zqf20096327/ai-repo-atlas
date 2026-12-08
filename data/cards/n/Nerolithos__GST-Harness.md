@@ -41,6 +41,18 @@ GST（Genius·Student·Teacher）是一个 Python agent harness：用户提供�
 > L7: Give GST a baseline and a grader. The **Student** proposes a patch, the **Teacher** reviews when configured, and the
 > L13: Use GST when you can supply a baseline, a repeatable judge, and a clear direction of improvement. The candidate can
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nerolithos/GST-Harness 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-07 9 → 2026-12-08 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3e8718eb937e` · [字段定义](../../DATASET.md)*

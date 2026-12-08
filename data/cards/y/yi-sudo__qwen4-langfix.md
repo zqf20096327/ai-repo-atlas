@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yi-sudo/qwen4-langfix 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "yi-sudo/qwen4-langfix 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 8
-    line [3, 7]
+    line [3, 7, 7]
 ```
 
-2026-12-06 3 → 2026-12-07 7（+4）
+2026-12-06 3 → 2026-12-08 7（+4）
 
 
 ---

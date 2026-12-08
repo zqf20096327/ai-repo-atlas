@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SnowCheetos/AutoMoonBot) · 个人维护
 
-**用异构图神经网络与强化学习做算法交易的实验性代码库**
+**面向量化交易者的异构图+强化学习交易研究代码库**
 
-面向量化交易研究者的个人项目，计划以异构图神经网络（基于 torch_geometric）与强化学习（含 policy gradient 的历史迭代）实现加密货币自动交易，思路受 Medallion Fund 公开方法论启发，强调利用多源公开数据与风险控制。README 明确声明内容仅供教育与信息目的，非金融产品或投资建议。项目处于早期未完成状态：Graphs、Installation、Quick Start 等章节均为占位文字，仅提供 pytest 测试流程与 legacy 目录中的旧实现。
+以时序异构图表示证券世界：公司、证券、发布者、文章与申报文件为节点，真实关系为类型化边；graph 模型读取时点快照，actor-critic 策略产生交易决策。核心为 Rust 实现的双时态图存储（moonrs），通过 maturin 暴露 Python 接口；数据以 Arrow/Parquet 追加式存储，首个 provider 为 SEC EDGAR。内建执行模拟器与 walk-forward 回测框架，以 log-growth、CVaR、drawdown 为指标。声明仅为教育用途、非投资建议，状态为 pre-alpha。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 使用 torch_geometric 构建图神经网络
-- 强化学习方法（actor-critic，主题标签声明）
-- tests 目录提供 pytest 测试脚本
-- legacy 目录保留 policy gradient 与经典集成两类旧实现
+- 双时态图存储与 point-in-time 快照（按 valid time/known time 消除前视与幸存者偏差）
+- Rust 执行模拟器建模佣金、冲击成本、融资、拆股、停牌与退市
+- LLM 仅离线用于生成节点特征与关系边，不进入交易循环
+- 统一 Strategy 协议与 walk-forward 回测框架，含 check_causal 因果校验
 
 ## 适用场景
 
-- 研究图神经网络与强化学习在加密货币交易中的应用
-- 参考 legacy 代码了解交易算法的迭代过程
-- 作为教育与信息用途的算法交易实现参考
+- 研究基于异构图与强化学习的量化交易策略
+- 构建带 known_time/valid_time 语义的时点金融数据管道
+- 在包含交易成本与约束的模拟器中做 walk-forward 回测
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L1: This repository contains code and resources for automated algorithmic trading implementations. All content provided 
-> L43: This project utilizes `torch_geometric` for Graph Neural Networks, I recommend visiting their site and install all 
+> L29: This project represents that world as a **temporal heterogeneous graph**: companies, securities, publishers, articl
+> L53: Requires Rust ≥ 1.97 (edition 2024) and Python ≥ 3.14.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SnowCheetos/AutoMoonBot 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-07"]
+    x-axis ["2026-11-14", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-14 36 → 2026-12-07 36（+0）
+2026-11-14 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `65ab1936b19f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `55fb4805dacd` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 桌面应用，与 Zotero 协同工作：通过 Zotero 本地 API 读取
 
 ```mermaid
 xychart-beta
-    title "avibecoder42/Zotivity 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 21 --> 28
-    line [22, 27, 27]
+    title "avibecoder42/Zotivity 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-02 22 → 2026-12-07 27（+5）
+2026-11-08 27 → 2026-12-08 27（+0）
 
 
 ---

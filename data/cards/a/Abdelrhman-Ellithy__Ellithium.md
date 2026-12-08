@@ -2,9 +2,9 @@
 
 ⭐ 37 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Abdelrhman-Ellithy/Ellithium) · [官网](https://abdelrhman-ellithy.github.io/ellithium.github.io/) · 个人维护
 
-**面向 SDET 的 Java 统一测试自动化框架，含 AI 自愈与 LLM 生成**
+**AI 加持的 Java 统一测试自动化框架：Web/移动/API/数据库测试**
 
-基于 Selenium/Appium/TestNG/Cucumber/Rest Assured 的统一测试自动化框架，覆盖 Web、移动（Android/iOS）、API 及 SQL/NoSQL 数据库测试，支持 BDD、并行执行、跨浏览器、Allure 报告与 BrowserStack/LambdaTest/Sauce Labs 云真机。AI 能力包括三层级联的定位器自愈（算法/本地嵌入模型/LLM）、Codegen 录制、自然语言会话内测试扩展、手工用例转脚本与 LLM 测试生成，支持 8 类 LLM 提供商含本地 Ollama。以 Maven 依赖接入，需 JDK 25。
+基于 Maven 的 Java 测试自动化框架，整合 TestNG、Cucumber、Rest Assured、Selenium、Appium，覆盖 Web、移动、API 及 SQL/NoSQL 数据库测试，支持 BDD、跨浏览器、并行执行、无头模式与 Allure 报告。AI 部分包括三级 Self-Healing 定位器恢复（算法启发式→内置本地模型→LLM）、Codegen 录制生成代码、自然语言会话内扩展测试步骤、手工用例转自动化脚本，LLM 通过 ai-config.properties 配置。要求 JDK 25 与 Maven 3.9.9+。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 三层级联定位器自愈（算法启发式/本地嵌入模型/LLM）
-- LLM 测试生成、BDD Feature 生成与手工用例转脚本
-- Web/移动/API/SQL/NoSQL 全覆盖，支持 8 类 LLM 提供商（含本地 Ollama）
-- Codegen 录制器生成 TestNG 类或 Page Object，支持 iframe/Shadow DOM/Appium
+- 三级 Self-Healing 级联：算法启发式（离线）→设备端本地模型→LLM 生成替代定位器
+- Codegen 录制器将浏览器操作生成为 TestNG 类或 Page Object，支持 iframe 与 Shadow DOM
+- 手工测试用例（JSON/文本）一键转换为 Page Object、TestNG 测试与 BDD feature 文件
+- 支持 BrowserStack、LambdaTest、Sauce Labs 云设备实验室与 Jenkins/GitHub Actions/GitLab CI 集成
 
 ## 适用场景
 
-- 用 Maven 项目搭建 Web/移动/API/数据库统一自动化测试
-- 页面元素变动时依靠自愈机制维持测试可运行
-- 把 JSON 手工测试用例批量转为 TestNG 与 BDD 脚本
+- 为 Web 与移动应用搭建统一的自动化测试工程
+- 测试脚本中定位器失效时自动修复
+- 将已有手工测试用例批量转为自动化脚本与 BDD 文件
+- 对 REST API 与多种 SQL/NoSQL 数据库做后端测试
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L25: **Ellithium** is a Unified powerful, flexible, and scalable test automation framework designed to streamline and en
 > L54: |AI Self-Healing|Codegen Recorder|LLM Test Generation|Live In-Session Test Extension|Manual Test → Script|BDD Featu
-> L76: **🔧 AI Self-Healing** — When a locator breaks at runtime, Ellithium recovers automatically through a three-tier cas
-> L125: |OpenAI|Anthropic|Gemini|DeepSeek|Groq|Qwen|Local / Ollama|Custom Endpoint|
+> L72: ### 🤖 AI-Powered Features
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Abdelrhman-Ellithy/Ellithium 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-04", "2026-12-07"]
+    title "Abdelrhman-Ellithy/Ellithium 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-07", "2026-12-08"]
     y-axis "stars" 32 --> 38
-    line [33, 36, 37]
+    line [33, 36, 37, 37]
 ```
 
-2026-11-07 33 → 2026-12-07 37（+4）
+2026-11-08 33 → 2026-12-08 37（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4b5a4c51e93f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `189bb912754e` · [字段定义](../../DATASET.md)*

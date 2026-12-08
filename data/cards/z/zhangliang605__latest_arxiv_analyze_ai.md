@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/zhangliang605/latest_arxiv_analyze_ai) · 个人维护
 
-**每日用 LLM 分析 600+ 篇 arXiv 最新论文并输出摘要订阅**
+**每日 LLM 解析 600+ 篇 arXiv 论文的自动摘要源**
 
-自动化论文追踪项目：按主题（cs.AI、cs.CL、cs.CV、cs.LG、cs.SE 等）抓取最新 arXiv 论文，用 LLM 提取 background、innovation、conclusion 三个字段，每日导出 markdown 文件与 RSS/ATOM 订阅源，供读者订阅获取 AI 分析的论文摘要。用户也可 fork 仓库在本地或 GitHub Actions 工作流中运行代码自行分析；支持通过 Zotero、Readkit 等工具导入订阅内容。
+该项目每日抓取 arXiv 最新论文，按子领域（cs.AI、cs.CL、cs.CV、cs.LG、cs.SE 等）分类后用 LLM 提取 background、innovation、conclusion 三项内容，以 markdown 与 RSS/ATOM 文件每日导出。用户可直接订阅提供的 RSS/ATOM 源获取每日结果，也可将仓库导入 Zotero 管理文献，或 fork 仓库在本地或 GitHub Actions 上自行运行分析流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每日抓取并分析 600+ 篇最新 arXiv 论文
-- LLM 提取 background/innovation/conclusion 三字段
-- 结果以 markdown 文件与 RSS/ATOM 订阅源每日导出
-- 可 fork 后在本地或 GitHub Actions 自动运行
+- 每日抓取并用 LLM 提取论文的背景/创新点/结论
+- 以 markdown 与 RSS/ATOM 文件每日导出
+- 支持 fork 后在本地或 GitHub Actions 自动运行
+- 提供可直接订阅的 RSS/ATOM 源
 
 ## 适用场景
 
-- 订阅 RSS/ATOM 每日获取 AI 分析的 arXiv 论文摘要
-- 通过 Zotero 导入并管理这些论文条目
-- fork 仓库自建针对特定主题的论文分析流水线
+- 订阅 RSS 每日跟踪 AI 领域最新论文要点
+- 将论文摘要导入 Zotero 管理参考文献
+- fork 后定制自己关注方向的每日论文分析
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "zhangliang605/latest_arxiv_analyze_ai 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `eaaf69c5e891` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d26264c785ba` · [字段定义](../../DATASET.md)*

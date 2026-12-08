@@ -46,13 +46,13 @@ GridPath 提供三部分：可嵌入 Web 应用的 React 电子表格组件（Ru
 
 ```mermaid
 xychart-beta
-    title "pixelsmasher13/gridpath 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 5 --> 12
-    line [6, 10, 11, 11]
+    title "pixelsmasher13/gridpath 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-07 6 → 2026-12-07 11（+5）
+2026-11-08 10 → 2026-12-08 11（+1）
 
 
 ---

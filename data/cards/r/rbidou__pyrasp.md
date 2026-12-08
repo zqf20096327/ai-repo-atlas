@@ -45,13 +45,13 @@ PyRASP 是面向 Python 生态的应用运行时自我防护（RASP）包，以�
 
 ```mermaid
 xychart-beta
-    title "rbidou/pyrasp 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "rbidou/pyrasp 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-07 39 → 2026-12-07 40（+1）
+2026-11-08 40 → 2026-12-08 40（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Microsoft 维护的端到端动手实验仓库，以渐进式 Jupyter Notebook �
 ```mermaid
 xychart-beta
     title "microsoft/agentic-ai-lab 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-07"]
+    x-axis ["2026-11-07", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-06 33 → 2026-12-07 33（+0）
+2026-11-07 33 → 2026-12-08 33（+0）
 
 
 ---

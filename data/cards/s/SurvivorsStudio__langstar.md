@@ -46,12 +46,12 @@ LangStar 是一个可视化 no-code/low-code 平台，用户通过拖拽节点�
 ```mermaid
 xychart-beta
     title "SurvivorsStudio/langstar 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-07 11 → 2026-12-07 11（+0）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

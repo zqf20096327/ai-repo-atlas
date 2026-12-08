@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mobile-Artificial-Intelligence/llama_sdk 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-07"]
+    title "Mobile-Artificial-Intelligence/llama_sdk 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-29", "2026-12-08"]
     y-axis "stars" 121 --> 125
-    line [122, 124, 123, 122, 122]
+    line [124, 123, 122, 122]
 ```
 
-2026-11-07 122 → 2026-12-07 122（+0）
+2026-11-08 124 → 2026-12-08 122（-2）
 
 
 ---

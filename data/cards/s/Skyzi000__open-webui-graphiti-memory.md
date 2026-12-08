@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Skyzi000/open-webui-graphiti-memory 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 28 --> 32
-    line [29, 31, 30, 30]
+    title "Skyzi000/open-webui-graphiti-memory 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 29 --> 32
+    line [31, 30, 30]
 ```
 
-2026-11-07 29 → 2026-12-07 30（+1）
+2026-11-08 31 → 2026-12-08 30（-1）
 
 
 ---

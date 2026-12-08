@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/v0lka/skills) · 个人维护
 
-**面向研发任务的 AI agent 技能合集（约 40 个技能）**
+**面向研究与开发任务的 AI agent 技能集合**
 
-一套可安装到 AI agent 的技能（skills）集合，覆盖研究（deeper-research、study-paper、TRIZ 求解）、工程研究流程（假设图、实验跟踪、综合报告）、安全（SECURITY.md 生成、OWASP 审查）、写作（俄语文本人性化）与开发（Go 惯用法、规范驱动开发、代码评审）等类别。每个技能独立针对一种任务意图，通过 npx skills CLI 整体或按名安装，也可手动经 agent 接口加载。MIT 许可。
+一组按 SKILL.md 形式组织的 AI agent 技能，分为 Research（深度研究、论文研读、TRIZ、SCAMPER 等 9 项）、Engineering Research（迭代工程研究方法论 7 项）、Agentic（提示词审查、技能创建）、Security（SECURITY.md 生成、OWASP 安全审查）、Writing（俄语 AI 文本人性化）、Development（代码/架构/性能审查、规范驱动开发、Go 编写实践）等类别；通过 skills.sh 的 CLI 安装，可整体或按单项安装。作者为个人维护者，MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 研究、工程研究、安全、写作、开发等 7 大类技能
-- 工程研究类覆盖从立项到综合报告的迭代流程（假设图 Mermaid DAG）
-- 安全类生成含威胁模型的 SECURITY.md 并做 OWASP 审查
-- npx skills add 支持整体或按技能名安装
+- 涵盖研究、工程研究、安全、开发六大类共 30 余项独立技能
+- 迭代工程研究方法论工作流（假设卡片、实验跟踪、综合报告）
+- 安全审查技能映射 CWE、按 CVSS v4.0 排序并运行生态扫描器
+- 通过 npx skills add 命令整体或单项安装
 
 ## 适用场景
 
-- 给 AI agent 装上论文研读与多源研究能力
-- 用规范驱动开发技能维护项目规格与代码一致
-- 对代码变更做 OWASP/CVSS 安全审查
+- 让 agent 执行多源调研并生成带引用的综合报告
+- 对代码变更做安全审查与架构评审
+- 在项目中建立并维护规范驱动开发流程
+- 学习并规避 Go 常见编码错误
 
 ## 场景标签
 
-`代码审查` `网络安全` `科研工具` · 领域:编码与开发
+`网络安全` `代码审查` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A set of AI agent skills designed to solve research and development tasks.
-> L24: Skills that automate the Iterative Engineering Research Methodology — from initial brief to final report. See engin
+> L116: These skills can be installed using the Skills CLI from skills.sh:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "v0lka/skills 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-08"]
     y-axis "stars" 27 --> 35
     line [28, 29, 31, 32, 33, 34, 34]
 ```
 
-2026-11-07 28 → 2026-12-07 34（+6）
+2026-11-08 28 → 2026-12-08 34（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `02a5845a81c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `24350a9ffa34` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sinanuozdemir/oreilly-ai-agents 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
-    y-axis "stars" 321 --> 329
-    line [322, 326, 328, 328]
+    title "sinanuozdemir/oreilly-ai-agents 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    y-axis "stars" 325 --> 329
+    line [326, 328, 328]
 ```
 
-2026-11-07 322 → 2026-12-07 328（+6）
+2026-11-08 326 → 2026-12-08 328（+2）
 
 
 ---

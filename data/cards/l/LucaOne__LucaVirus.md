@@ -45,13 +45,13 @@ LucaVirus 是面向病毒序列的统一核酸-蛋白语言模型，基于 LucaO
 
 ```mermaid
 xychart-beta
-    title "LucaOne/LucaVirus 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 80 --> 85
-    line [81, 84, 84]
+    title "LucaOne/LucaVirus 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
 ```
 
-2026-11-07 81 → 2026-12-07 84（+3）
+2026-11-08 84 → 2026-12-08 84（+0）
 
 
 ---

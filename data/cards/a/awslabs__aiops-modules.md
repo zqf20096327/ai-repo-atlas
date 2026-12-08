@@ -46,13 +46,13 @@ awslabs 维护的基础设施即代码模块集合，配合 SeedFarmer CLI 使�
 
 ```mermaid
 xychart-beta
-    title "awslabs/aiops-modules 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 102 --> 106
-    line [103, 104, 105, 105]
+    title "awslabs/aiops-modules 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 103 --> 106
+    line [104, 105, 105]
 ```
 
-2026-11-07 103 → 2026-12-07 105（+2）
+2026-11-08 104 → 2026-12-08 105（+1）
 
 
 ---

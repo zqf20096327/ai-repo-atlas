@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "newrelic-experimental/preflight 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 64 --> 70
-    line [65, 67, 68, 69, 69]
+    title "newrelic-experimental/preflight 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 66 --> 70
+    line [67, 68, 69, 69]
 ```
 
-2026-11-07 65 → 2026-12-07 69（+4）
+2026-11-08 67 → 2026-12-08 69（+2）
 
 
 ---

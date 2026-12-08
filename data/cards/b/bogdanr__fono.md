@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/bogdanr/fono) · [官网](https://fono.page) · 个人维护
 
-**Linux 本地优先的语音听写与语音助手（单二进制全栈）**
+**Linux 下的本地优先按键语音输入与语音助手**
 
-面向 Linux 桌面用户的语音工具：按热键说话即可将文字打进任意焦点窗口（听写），或按另一键与 AI 对话并流式朗读回复。单个约 22-60 MB 二进制内置 Whisper 语音识别、TTS、本地 LLM（llama.cpp）、唤醒词与说话人识别；每个阶段均可单独切换到云服务商。支持 X11/Wayland、Vulkan 跨厂商 GPU 加速，可作为 Wyoming 服务端与 OpenAI/Ollama 兼容 API 供局域网设备（Home Assistant 等）调用；macOS 与 Windows 移植为实验性。
+面向 Linux 的单二进制语音工具：按热键说话，文字输入到焦点窗口，或向 LLM 助手提问并语音播回答。内置 Whisper 语音转文字、llama.cpp 本地模型、TTS、唤醒词与说话人识别；每个阶段可独立切换到云端服务商。提供安装脚本、发行版包、无头服务器模式与 Docker 容器，可作为 Home Assistant 等设备的 Wyoming/OpenAI 兼容语音后端。macOS 与 Windows 为实验性移植。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 单二进制内置 STT/TTS/本地 LLM/唤醒词/说话人识别全栈
-- F7 听写、F8 语音问答双热键，支持推送式与长按两种按键模式
-- 每阶段（STT/润色/助手/TTS）可独立切换本地或云服务商，热重载
-- 以 Wyoming 协议与 OpenAI/Ollama 兼容 API 服务整个局域网，含 Docker 容器
+- 单二进制包含 STT/TTS/本地 LLM/唤醒词/说话人识别完整语音栈
+- 每阶段可独立切换本地或云端服务商，热重载无需重启
+- 支持 Wyoming 协议与 OpenAI/Ollama 兼容 API，可作局域网语音后端
+- 跨厂商 GPU 加速（Vulkan：NVIDIA/AMD/Intel）
 
 ## 适用场景
 
-- 在任意 Linux 应用里用语音输入文字
-- 免云端账号获得本地语音问答助手
-- 让 Home Assistant、编辑器或 MCP 编程 agent 复用同一语音后端
+- 在任意应用中按键口述文字
+- 作为 Home Assistant 的本地语音后端
+- 通过语音驱动 Claude Code 等 MCP 编码代理
+- 在无头服务器上为全屋设备提供语音服务
 
 ## 场景标签
 
-`语音 Agent` `语音识别` · 领域:对话与助手
+`语音 Agent` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Press a key and speak, and Fono types into any app, answers as a voice assistant,
-> L62: - 🎙️ **It does everything voice.** Dictate into any window, ask a question and hear the answer, or drive your tools
+> L7: (speech-to-text, natural voices, a local LLM, wake word, speaker ID)
 > L65: - 🔒 **Local-first, actually.** With the default setup nothing leaves your machine. Whisper speech-to-text and a sha
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bogdanr/fono 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 25 --> 35
-    line [26, 32, 33, 34, 34]
+    title "bogdanr/fono 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-11-07 26 → 2026-12-07 34（+8）
+2026-11-08 32 → 2026-12-08 34（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bd978d65f6db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5af9b7940272` · [字段定义](../../DATASET.md)*

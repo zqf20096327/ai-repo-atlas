@@ -40,6 +40,18 @@
 > L19: **OpenANImates** is a local-first Rust 3D companion engine with a transparent click-through desktop client, an inte
 > L27: - **OpenANI-1 neural motion** — real-time 30 fps body + 52-channel ARKit facial animation driven by speech audio, g
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "howdeploy/OpenANImates 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c74f6c6efa42` · [字段定义](../../DATASET.md)*

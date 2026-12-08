@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenkanglin198904/Personal_External_Brain 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 198 --> 202
-    line [199, 200, 201, 201]
+    title "chenkanglin198904/Personal_External_Brain 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 199 --> 202
+    line [200, 201, 201]
 ```
 
-2026-11-07 199 → 2026-12-07 201（+2）
+2026-11-08 200 → 2026-12-08 201（+1）
 
 
 ---

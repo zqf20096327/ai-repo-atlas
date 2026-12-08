@@ -43,13 +43,13 @@ Python 编写的资格评估引擎：将 MBZUAI、KAUST、LUMS 等院校硕士�
 
 ```mermaid
 xychart-beta
-    title "salikhussain71-code/MS-AI-Admission-Eligibility-Engine 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-07"]
+    title "salikhussain71-code/MS-AI-Admission-Eligibility-Engine 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-23", "2026-12-08"]
     y-axis "stars" 113 --> 117
-    line [115, 114, 115, 116, 116]
+    line [114, 115, 116, 116]
 ```
 
-2026-11-07 115 → 2026-12-07 116（+1）
+2026-11-08 114 → 2026-12-08 116（+2）
 
 
 ---

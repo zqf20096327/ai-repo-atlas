@@ -45,12 +45,12 @@ Lithicsoft Trainer Studio 生态的配套 Python 工具包（内部简称 ATIF�
 ```mermaid
 xychart-beta
     title "ahmadluthfan421-star/Lithicsoft-Trainer-Forge 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-07 57 → 2026-12-07 57（+0）
+2026-11-08 57 → 2026-12-08 57（+0）
 
 
 ---

@@ -47,13 +47,13 @@ Aether 是面向家庭用户的智能家居 AI 管家：通过自然语言对话
 
 ```mermaid
 xychart-beta
-    title "tk-fantasy/fantasy 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    title "tk-fantasy/fantasy 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-07 16 → 2026-12-07 17（+1）
+2026-11-08 17 → 2026-12-08 17（+0）
 
 
 ---

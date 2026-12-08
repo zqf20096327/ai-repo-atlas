@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "modelscope/DiffSynth-WebUI 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 56 --> 61
-    line [57, 59, 60, 60]
+    title "modelscope/DiffSynth-WebUI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 58 --> 61
+    line [59, 60, 60]
 ```
 
-2026-11-07 57 → 2026-12-07 60（+3）
+2026-11-08 59 → 2026-12-08 60（+1）
 
 
 ---

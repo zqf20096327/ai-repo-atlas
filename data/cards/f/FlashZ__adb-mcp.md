@@ -41,6 +41,18 @@
 > L5: Give an AI agent (Claude Code, or any MCP client) direct, first-class control of an
 > L16: **90 tools** across 9 groups. Every tool returns structured JSON — never raw terminal text.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FlashZ/adb-mcp 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `18dd91f983c6` · [字段定义](../../DATASET.md)*

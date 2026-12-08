@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/arthurdjn/pytorch-pointcloud) · [官网](https://pytorch-pointcloud.org) · 个人维护
 
-**点云深度学习模型库：提供预训练权重与统一接口**
+**点云深度学习 PyTorch 模型库：预训练权重+统一接口**
 
-面向 3D 点云的 PyTorch 模型库，收录 PointNet++、KPConv、RandLA-Net、VoteNet、SPVCNN、3DETR、PointTransformer、OctFormer、PointMamba 等模型的实现、预训练权重、数据集处理与推理接口，风格类似 timm 与 PyG。支持分类、部件分割、室内分割检测、LiDAR 分割检测等任务；checkpoint 携带预处理变换、指标与许可信息。多数模型需 pyg-lib，部分需为对应 torch/CUDA 版本编译扩展（spconv、flash-attn 等）。作者自述处于 alpha 阶段，预期存在破坏性变更。
+以 timm/PyG 风格组织的点云深度学习库，收录 PointNet++、KPConv、RandLA-Net、VoteNet、SPVCNN、3DETR、PointTransformer、OctFormer、PointMamba 等模型，提供预训练权重、数据集、变换与推理接口；checkpoint 内含模型变换、指标与许可信息，可用 return_info 读取并套用到自有数据。覆盖分类、部件分割、室内检测分割、LiDAR 分割检测等任务，附带示例与训练配方。当前处于 alpha 阶段，接口可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录多种点云架构的预训练权重与统一创建接口
-- checkpoint 附带预处理变换、指标、许可等元信息
-- 以 timm/PyG 风格组织，提供 inferers 与 transforms
+- 收录 PointNet++/KPConv/RandLA-Net/SPVCNN/3DETR/OctFormer/PointMamba 等多个点云模型的预训练权重
+- 统一接口 create_model 加载模型并返回 transform、metrics、license 等 checkpoint 信息
+- 变换可通过 allow_missing_keys 跳过缺失键，适配自有数据
+- Apache 2.0 许可，提供 PyPI 安装与文档
 
 ## 适用场景
 
-- 直接加载预训练点云模型做分割或检测推理
-- 跨架构复用 backbone 与 layers 并做基准比较
-- 配合自有数据训练点云模型（附训练配方示例）
+- 加载预训练点云模型做语义分割或目标检测推理
+- 在统一接口下跨架构做点云基准比较
+- 将点云 backbone/layer 复用到自己的项目
 
 ## 场景标签
 
@@ -37,20 +38,20 @@
 ## 证据(README 行号)
 
 > L3:  Deep learning on point clouds, with PyTorch.
-> L58: model, info = tp.create_model("randlanet.semantickitti.tsung-han-wu", task="semantic-segmentation", pretrained=True
+> L70: `torch-pointcloud` is a library of pretrained models that makes common layers and backbones easy to reuse. It does
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "arthurdjn/pytorch-pointcloud 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 29 --> 37
-    line [30, 33, 34, 36, 36]
+    title "arthurdjn/pytorch-pointcloud 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 32 --> 37
+    line [33, 34, 36, 36]
 ```
 
-2026-11-07 30 → 2026-12-07 36（+6）
+2026-11-08 33 → 2026-12-08 36（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0c9f45e86bfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fb607102f9b3` · [字段定义](../../DATASET.md)*

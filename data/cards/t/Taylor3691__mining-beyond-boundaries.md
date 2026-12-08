@@ -45,13 +45,13 @@ Data Mining 2026 课程小组项目（5 名学生），用 Python 实现三类�
 
 ```mermaid
 xychart-beta
-    title "Taylor3691/mining-beyond-boundaries 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 39 --> 42
-    line [41, 40, 40]
+    title "Taylor3691/mining-beyond-boundaries 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-07 41 → 2026-12-07 40（-1）
+2026-11-08 40 → 2026-12-08 40（+0）
 
 
 ---

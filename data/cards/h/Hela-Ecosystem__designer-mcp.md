@@ -45,13 +45,13 @@ TypeScript 实现的 Model Context Protocol（MCP）服务器，属于 HeLa MCP 
 
 ```mermaid
 xychart-beta
-    title "Hela-Ecosystem/designer-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 14 --> 19
-    line [15, 17, 18, 18]
+    title "Hela-Ecosystem/designer-mcp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-02 15 → 2026-12-07 18（+3）
+2026-11-08 17 → 2026-12-08 18（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "theteatoast/local-vuln-research-pipeline 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 171 --> 177
-    line [172, 174, 175, 176, 176]
+    title "theteatoast/local-vuln-research-pipeline 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 173 --> 177
+    line [174, 175, 176, 176]
 ```
 
-2026-11-07 172 → 2026-12-07 176（+4）
+2026-11-08 174 → 2026-12-08 176（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "massimodeluisa/recursive-decomposition-skill 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56, 56]
+    title "massimodeluisa/recursive-decomposition-skill 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56, 56]
 ```
 
-2026-11-07 53 → 2026-12-07 56（+3）
+2026-11-08 54 → 2026-12-08 56（+2）
 
 
 ---

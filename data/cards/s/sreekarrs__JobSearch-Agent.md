@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sreekarrs/JobSearch-Agent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 64 --> 71
-    line [65, 70, 70]
+    title "sreekarrs/JobSearch-Agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-07 65 → 2026-12-07 70（+5）
+2026-11-08 70 → 2026-12-08 70（+0）
 
 
 ---

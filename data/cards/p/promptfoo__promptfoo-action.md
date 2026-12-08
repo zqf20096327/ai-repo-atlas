@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "promptfoo/promptfoo-action 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 76 --> 85
-    line [77, 81, 84, 84]
+    title "promptfoo/promptfoo-action 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 80 --> 85
+    line [81, 84, 84]
 ```
 
-2026-11-07 77 → 2026-12-07 84（+7）
+2026-11-08 81 → 2026-12-08 84（+3）
 
 
 ---

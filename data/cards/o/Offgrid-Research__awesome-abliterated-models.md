@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Offgrid-Research/awesome-abliterated-models 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "Offgrid-Research/awesome-abliterated-models 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 61 --> 124
-    line [66, 91, 108, 119]
+    line [66, 91, 108, 119, 119]
 ```
 
-2026-12-04 66 → 2026-12-07 119（+53）
+2026-12-04 66 → 2026-12-08 119（+53）
 
 
 ---

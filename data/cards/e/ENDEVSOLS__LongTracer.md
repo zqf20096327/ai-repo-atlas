@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ENDEVSOLS/LongTracer) · [官网](https://endevsols.com/open-source/longtracer) · 组织维护
 
-**检测 LLM 回答幻觉的验证与追踪库：逐条声明对照来源核验**
+**给 RAG 应用核验 LLM 回答是否有据的幻觉检测库**
 
-面向 RAG 应用的 Python 幻觉检测与追踪 SDK：将 LLM 回答拆分为声明句，用 STS 双编码器（all-MiniLM-L6-v2）匹配来源句子，再用 NLI 交叉编码器（nli-deberta-v3-xsmall）判定蕴含/矛盾/中立，输出信任分与幻觉标记；核心不依赖向量库和 LLM 提供方，只接收字符串。提供 LangChain/LlamaIndex/Haystack/LangGraph 适配器、CLI、内置 Web Dashboard、多项目追踪（SQLite/Memory/Mongo/Postgres/Redis 后端）、OpenTelemetry 导出与告警通知。要求 Python 3.11+。
+Python SDK，将 LLM 回答拆分为逐句声明，先用 all-MiniLM-L6-v2 双编码器做 STS 匹配源文档句子，再用 nli-deberta-v3-xsmall 交叉编码器做蕴含/矛盾/中性分类，输出信任分与幻觉标记。提供 check() 一行式 API、CLI 命令与类型化 CaseResult（含执行状态与策略门控）。内置 Web 仪表盘、阈值告警（Slack/Discord/Webhook/邮件）、OpenTelemetry 导出与多项目追踪，追踪数据可存 SQLite/Mongo/Postgres/Redis。核心不依赖向量库与 LLM，仅接收字符串输入。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- STS + NLI 混合核验，无需 LLM 调用与向量库
-- LangChain/LlamaIndex/Haystack/LangGraph 框架适配器，3 行接入自动验证
-- 内置 Web Dashboard 与多项目追踪，支持 5 种存储后端
-- OpenTelemetry 导出（兼容 Jaeger/Datadog/Grafana Tempo）与信任分阈值告警
+- 混合 STS + NLI 两阶段声明核验，输出信任分与逐句证据
+- LangChain/LlamaIndex/Haystack/LangGraph 适配器，3 行接入
+- 内置 Web 仪表盘、OpenTelemetry 导出与告警通知
+- 核心无向量库与 LLM 依赖，字符串进、核验结果出
 
 ## 适用场景
 
-- RAG 上线后自动核验每条回答是否有来源支撑
-- 在 LangChain/LlamaIndex/Haystack 管线中接入幻觉检测
-- 多项目追踪幻觉率并通过 Webhook/Slack 告警
+- 给 RAG 问答系统检测回答中的幻觉声明
+- 生产环境通过仪表盘和告警监控回答信任分
+- 将核验 trace 导出到 Jaeger/Grafana 等可观测平台
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`RAG` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L18: Detect hallucinations in LLM-generated responses. LongTracer verifies every claim against source documents using hy
-> L88: 1. **Claim splitting** — LLM response is split into individual sentences/claims
-> L106: # Your chain.invoke() now auto-verifies every response
+> L71: No vector store dependency. No LLM dependency. Just strings in, verification out.
+> L177: LongTracer **v0.2.0+** introduces a complete, production-ready observability suite.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ENDEVSOLS/LongTracer 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-07 37 → 2026-12-07 37（+0）
+2026-11-08 37 → 2026-12-08 37（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `857555c88ef2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fc161261cfae` · [字段定义](../../DATASET.md)*

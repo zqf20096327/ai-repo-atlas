@@ -44,13 +44,13 @@ Rust 编写的命令行工具：从代码真实 import 构建依赖图，提供�
 
 ```mermaid
 xychart-beta
-    title "Reim-developer/Sephera 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    title "Reim-developer/Sephera 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
 ```
 
-2026-11-07 77 → 2026-12-07 78（+1）
+2026-11-08 78 → 2026-12-08 78（+0）
 
 
 ---

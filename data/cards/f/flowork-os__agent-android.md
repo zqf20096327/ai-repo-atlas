@@ -41,6 +41,18 @@ FlowOS Mobile 将标准 Android 设备改造成自主 AI 工作站：以透明�
 > L31: - 💎 **Optical Crystal Glass Launcher (`FlowOSLauncher.apk`):**
 > L35: - 🧠 **Native Rust Agent Core (`mrflow-rs`):**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flowork-os/agent-android 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8a6f622201e4` · [字段定义](../../DATASET.md)*

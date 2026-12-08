@@ -2,9 +2,9 @@
 
 ⭐ 32 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 个人维护
 
-**10,464 个 Grok Bot 提示词模板库：按职业/工作类型检索安装**
+**面向职业用户的 10,000+ Grok Bot 提示模板目录**
 
-面向使用 xAI Grok Bot 的用户与 agent 的模板目录：收录 10,464 个 Markdown 格式的 Bot 模板，按 21 个职业领域和 27 类工作组织，可按任务/职位搜索。使用方式为复制 .md 内容粘贴给 Grok Bot 完成自我配置；付费 job plan（$29/年）提供按职位匹配、自动安装与每周更新，并提供 MCP 服务器（Streamable HTTP、OAuth 2.1/bearer key、4 个只读工具）接入 agent。3,945 个模板改编自他人作品并保留原许可（多为 CC BY/MIT），本库自身工作为 MIT。
+收录 10,944 个 Grok Bot 模板（.md 文件）的目录库，按 21 个职业领域与 27 类工作类型组织，MIT 许可。用户可按任务或职位搜索，复制模板粘贴到 Grok Bot 使用；另有付费 job plan（$29/年）提供按职位匹配模板、MCP 服务器接入（只读目录检索）与每周更新检查。4,425 个模板改编自他人开源作品，各自保留原许可并在 CREDITS.md 署名。仓库由在线目录自动生成。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 10,464 个模板，21 个职业领域 × 27 类工作组织
-- MCP 服务器提供 templates_for_job / get_template / search_templates / list_categories 四个只读工具
-- 每个模板含 Identity/Capabilities/Connectors/Boundaries/First run 结构化段落
-- 3,945 个改编模板逐文件标注 adapted_from 与原许可
+- 10,944 个模板按 21 个职业领域、27 类工作类型分类
+- 通过 MCP 服务器以 4 个只读工具检索目录（templates_for_job/get_template/search_templates/list_categories）
+- 提供 catalog.json 与网站 API/llms.txt 供开发者与 agent 使用
+- 4,425 个模板注明 adapted_from 来源与 source_license
 
 ## 适用场景
 
-- 按我的职位找到适用的 Grok Bot 模板并复制安装
-- 让 agent 通过 MCP 检索整个模板目录自动配置 Bot 团队
-- 开发者通过 catalog.json 与网站 API 程序化访问模板
+- 按职业字段查找可粘贴到 Grok Bot 的现成模板
+- 通过 MCP 让自己的 agent 搜索并获取整个模板目录
+- 按职位描述批量匹配并配置一组协作 bot
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  A library of 10,000+ ready-made Grok Bot templates
 > L11:  TemplatesGrokBot.com is a library of 10,000+ ready-made Grok Bot templates. Search by task or job title,
-> L125: Your Grok Bot can search this catalog itself through the TemplatesGrokBot MCP server, part of the job plan.
+> L106: |Generative AI and LLM|Work with language models, agents and their plumbing.|687|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "templatesgrokbot/templatesgrokbot.com 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 20 --> 34
-    line [33, 22, 21, 25, 28, 30, 32, 32]
+    title "templatesgrokbot/templatesgrokbot.com 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 20 --> 33
+    line [22, 21, 25, 28, 30, 32, 32]
 ```
 
-2026-11-07 33 → 2026-12-07 32（-1）
+2026-11-08 22 → 2026-12-08 32（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `caa29f4ea8fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `320854a49380` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ ATRI 是 AstrBot（The Alkaid Project）下的记忆层组件，实现方式为�
 ```mermaid
 xychart-beta
     title "AstrBotDevs/atri 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

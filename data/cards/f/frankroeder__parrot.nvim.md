@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "frankroeder/parrot.nvim 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 791 --> 794
-    line [793, 792, 792]
+    title "frankroeder/parrot.nvim 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 791 --> 793
+    line [792, 792]
 ```
 
-2026-11-07 793 → 2026-12-07 792（-1）
+2026-11-08 792 → 2026-12-08 792（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Agent Harness Kit（AHK）以 npm 包形式发布全局 `ahk` 命令，为 AI �
 
 ```mermaid
 xychart-beta
-    title "enmanuelmag/agent-harness-kit 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-04", "2026-12-07"]
+    title "enmanuelmag/agent-harness-kit 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-04", "2026-12-08"]
     y-axis "stars" 182 --> 185
-    line [183, 184, 183, 184, 184]
+    line [184, 183, 184, 184]
 ```
 
-2026-11-07 183 → 2026-12-07 184（+1）
+2026-11-08 184 → 2026-12-08 184（+0）
 
 
 ---

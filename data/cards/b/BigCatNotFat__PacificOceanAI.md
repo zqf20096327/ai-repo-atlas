@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BigCatNotFat/PacificOceanAI 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 140 --> 144
-    line [143, 141, 141]
+    title "BigCatNotFat/PacificOceanAI 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 140 --> 142
+    line [141, 141]
 ```
 
-2026-11-07 143 → 2026-12-07 141（-2）
+2026-11-08 141 → 2026-12-08 141（+0）
 
 
 ---

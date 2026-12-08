@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MaestroAI-Company/sampler-hub 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-07"]
+    title "MaestroAI-Company/sampler-hub 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 12
-    line [3, 11]
+    line [3, 11, 11]
 ```
 
-2026-11-27 3 → 2026-12-07 11（+8）
+2026-11-27 3 → 2026-12-08 11（+8）
 
 
 ---

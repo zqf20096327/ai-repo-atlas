@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "klemensgc/modular-context-obsidian-plugin 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 98 --> 104
-    line [99, 101, 102, 103, 103]
+    title "klemensgc/modular-context-obsidian-plugin 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 100 --> 104
+    line [101, 102, 103, 103]
 ```
 
-2026-11-07 99 → 2026-12-07 103（+4）
+2026-11-08 101 → 2026-12-08 103（+2）
 
 
 ---

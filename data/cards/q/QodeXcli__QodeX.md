@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/QodeXcli/QodeX) · [官网](https://qodexcli.github.io/QodeX/) · 组织维护
 
-**本地优先的终端 AI 编码 agent，默认跑本地模型**
+**本地优先的终端 AI 编码代理 CLI，驱动本地模型改代码**
 
-运行在终端里的 agentic 编码 CLI：默认通过 Ollama / LM Studio 运行 Qwen3-Coder 等本地模型，Claude / GPT / Gemini / DeepSeek 为可选云端回退。提供 100+ 内置工具（文件编辑、Tree-sitter 代码图、Playwright 浏览器、dev server、网页搜索、vision），并在 agent 循环外围运行确定性护栏：语法门、完成门、按语言自动验证、Git 沙箱、Docker 进程沙箱。另含自我改进技能循环、跨会话本地记忆、Telegram/Discord/Slack 网关、cron 定时任务与可分享的实时 artifact。Apache-2.0，安装方式为 curl 安装脚本。
+QodeX 是一个运行在终端的本地优先编码代理 CLI，默认通过 Ollama/LM Studio 使用 Qwen3-Coder 等本地模型，云模型（Claude/GPT/Gemini/DeepSeek）需显式启用。围绕模型循环提供确定性护栏：语法门、完成门、按语言的自动校验（tsc/eslint/ruff/go vet 等）、交互式 diff 审批、git 沙箱与可选 Docker shell 隔离。另含技能自改进循环、本地分层记忆、100+ 内置工具、Telegram/Discord/Slack 机器人接入、定时任务调度与 Token 缓存优化。Apache-2.0，支持英语与波斯语。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 默认经 Ollama / LM Studio 运行本地模型，云端模型为 opt-in 回退
-- 语法门/完成门/自动验证等确定性护栏运行在 agent 循环外围
-- 100+ 工具：AST 编辑、Tree-sitter 代码图、Playwright 浏览器、Docker/DB/MCP
-- 自我改进技能循环（独立评审模型 + UCB1 A/B + 情景记忆）
+- 默认本地模型（Qwen3-Coder via Ollama/LM Studio），云模型需 opt-in
+- 确定性护栏：语法门/完成门/自动校验/git 沙箱/Docker shell
+- 100+ 内置工具与任意 MCP 服务器接入
+- 自改进技能循环、本地分层记忆与 cron 定时任务
 
 ## 适用场景
 
-- 在终端里用自然语言驱动代码阅读、编辑、测试与 PR 生成
-- 本地跑 Qwen 模型做编码助手，代码不出本机
-- 无人值守定时任务（Autonomous Verified PR）与手机端遥控 agent
+- 在终端用本地模型读取、编辑并验证代码改动
+- 无人值守的定时任务（沙箱分支上验证后开 PR）
+- 通过 Telegram/Discord/Slack 从手机驱动同一个代理
+- 在隔离容器中运行 shell 命令保护宿主机
 
 ## 场景标签
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "QodeXcli/QodeX 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "QodeXcli/QodeX 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `1f11d530403e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `65e62ad7deef` · [字段定义](../../DATASET.md)*

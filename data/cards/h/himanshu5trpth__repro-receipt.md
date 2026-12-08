@@ -42,6 +42,18 @@
 > L78: 1. **Provenance and secret redaction (`provenance.py`).** Before running your command, Repro Receipt reads the curr
 > L34: |Claude|`skills/repro/SKILL.md` with `.claude-plugin/plugin.json`|`/repro-receipt:repro` where plugin skills are su
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "himanshu5trpth/repro-receipt 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8e1f31d6fe24` · [字段定义](../../DATASET.md)*

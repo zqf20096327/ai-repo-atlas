@@ -44,13 +44,13 @@ AdversarialFlow Engine 是一个测试与验证框架及配套工具包，将测
 
 ```mermaid
 xychart-beta
-    title "Frisher1/ClaudeCode-Workflow-Lab 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 114 --> 118
-    line [117, 116, 115, 115]
+    title "Frisher1/ClaudeCode-Workflow-Lab 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 114 --> 117
+    line [116, 115, 115]
 ```
 
-2026-11-07 117 → 2026-12-07 115（-2）
+2026-11-08 116 → 2026-12-08 115（-1）
 
 
 ---

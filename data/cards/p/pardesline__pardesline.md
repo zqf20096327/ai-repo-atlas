@@ -46,13 +46,13 @@ Python 库，用清单（manifest）描述 43 个公开 3D 与医学数据集，
 
 ```mermaid
 xychart-beta
-    title "pardesline/pardesline 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    title "pardesline/pardesline 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-07 8 → 2026-12-07 10（+2）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

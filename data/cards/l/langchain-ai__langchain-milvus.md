@@ -44,13 +44,13 @@ langchain-ai 维护的集成包，将 Milvus 向量数据库接入 LangChain：�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-milvus 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    title "langchain-ai/langchain-milvus 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
 ```
 
-2026-11-07 59 → 2026-12-07 60（+1）
+2026-11-08 60 → 2026-12-08 60（+0）
 
 
 ---

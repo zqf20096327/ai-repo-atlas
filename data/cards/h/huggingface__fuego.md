@@ -42,13 +42,13 @@ Hugging Face 维护的项目，定位为在云端运行代码的接口，具体�
 
 ```mermaid
 xychart-beta
-    title "huggingface/fuego 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 85 --> 88
-    line [87, 86, 86]
+    title "huggingface/fuego 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-11-07 87 → 2026-12-07 86（-1）
+2026-11-08 86 → 2026-12-08 86（+0）
 
 
 ---

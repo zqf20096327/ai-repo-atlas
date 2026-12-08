@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kianxyzw/comfyui-model-linker 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 68 --> 73
-    line [69, 71, 72, 72]
+    title "kianxyzw/comfyui-model-linker 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 70 --> 73
+    line [71, 72, 72]
 ```
 
-2026-11-07 69 → 2026-12-07 72（+3）
+2026-11-08 71 → 2026-12-08 72（+1）
 
 
 ---

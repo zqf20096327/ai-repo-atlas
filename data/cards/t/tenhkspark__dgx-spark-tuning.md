@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tenhkspark/dgx-spark-tuning 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    title "tenhkspark/dgx-spark-tuning 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-02 6 → 2026-12-07 8（+2）
+2026-11-08 8 → 2026-12-08 8（+0）
 
 
 ---

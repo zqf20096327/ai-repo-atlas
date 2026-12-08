@@ -41,6 +41,18 @@
 > L12: Two Claude skills for designing, reviewing and troubleshooting backend architecture. Both start from one question (
 > L89: Copy a skill folder into your Claude skills directory, for example:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "di37/system-design-skills 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-07 7 → 2026-12-08 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4878475dc280` · [字段定义](../../DATASET.md)*

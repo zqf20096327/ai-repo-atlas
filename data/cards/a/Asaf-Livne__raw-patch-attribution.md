@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Asaf-Livne/raw-patch-attribution) · [官网](https://asaf-livne.github.io/RPA/) · 组织维护
 
-**黑盒图像溯源 CNN：仅凭像素判定生成图像的来源模型**
+**研究者用的图像来源模型归因工具：从像素判断生成模型**
 
-特拉维夫大学团队发布的 Raw-Patch Attribution（RPA）研究代码：用约 600 万参数的轻量 CNN，把图像切成 64×64 重叠 patch 逐块打分，再经 overlap 校正的加权平均聚合为图像级标签，在 25/27 个生成器的 DRAGON 与 OpenFake 基准上做闭集归因。仅依赖图像本身，不需要生成器权重、VAE 或提示词，支持 64²到 4096² 分辨率不重训。同一骨干还支持开集拒识、无监督模型谱系聚类与少样本线性头适配。提供 pip 安装、预训练 checkpoint（各约 25MB）、训练/评测/适配脚本。
+RPA（Raw-Patch Attribution）提供一个约 6M 参数的 CNN，将输入图像切分为 64×64 patch 逐一分类后加权聚合，输出该图像由哪个文生图模型生成的归因标签；仅依赖原始像素，不读取生成器权重、VAE 或 prompt。提供 DRAGON（25 类）与 OpenFake（27 类）预训练 checkpoint、train/eval/adapt 脚本，并支持开集拒绝、无监督谱系聚类与少量样本适配新模型。面向研究与取证场景，Python/PyTorch 实现，MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 约 6M 参数 CNN 做黑盒模型归因，仅需图像无需生成器权重
-- 64²到 4096² 分辨率不变，推理成本与候选模型数无关
-- 开集拒识、无监督模型谱系聚类、少样本线性头适配共用同一骨干
-- 发布 DRAGON(25类)/OpenFake(27类) 预训练 checkpoint
+- ~6M 参数 CNN，仅凭原始像素做黑盒模型归因
+- 分辨率 64² 至 4096² 无需重训练，推理成本与候选模型数无关
+- 同一 backbone 支持开集拒绝、无监督谱系发现与 few-shot 适配
+- 发布 DRAGON/OpenFake 两个预训练 checkpoint（各约 25 MB）
 
 ## 适用场景
 
-- 判定一张 AI 生成图像出自哪个文生图模型
-- 拒识训练中未见过的生成器（开集归因）
-- 通过少量标注样本把新生成器纳入已有归因模型
-- 无监督聚类分析生成模型之间的谱系关系
+- 判断一张图像出自哪个文生图模型
+- 对未见过的生成器做开集拒绝与来源聚类
+- 冻结 backbone 后用少量标注图像适配新模型
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L12: *Attribute an image to the model that generated it — from raw pixels, with a ~6M-parameter CNN.*
-> L26: The rapid proliferation of generative models raises the **model attribution**
-> L27: problem: given only an image, can we determine which model produced it?
+> L14: *Attribute an image to the model that generated it — from raw pixels, with a ~6M-parameter CNN.*
+> L35: **RPA** (Raw-Patch Attribution) attributes images in the strictest black-box
+> L60: |**02**|**Per-patch classification**|A compact ~6M-parameter CNN — three strided-conv blocks, global average pool, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Asaf-Livne/raw-patch-attribution 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-15", "2026-11-20", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-20", "2026-12-08"]
     y-axis "stars" 34 --> 37
     line [36, 35, 36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b40423c1ad60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a0d7eacdaac8` · [字段定义](../../DATASET.md)*

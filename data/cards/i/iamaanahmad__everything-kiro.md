@@ -2,9 +2,9 @@
 
 ⭐ 32 · 推送 2026-11-16 · [GitHub](https://github.com/iamaanahmad/everything-kiro) · 个人维护
 
-**Kiro IDE 配置集合：agents、skills、hooks、MCP 集成**
+**为 Kiro IDE 用户提供配套配置：agents、hooks、skills、steering 模板**
 
-面向 Kiro IDE 用户的配置文件合集：提供 8 个自定义 agent（含 tools 权限范围）、steering 文件、10 类触发器的 hooks、基于 YAML 能力的权限规则、EARS 格式的 Spec 工作流文件，以及 Knowledge Base 与 Guided MCP 两类 Power 封装。所有配置随 Kiro IDE 1.0 实际 schema 维护，文档同时说明 AGENTS.md、Agent Focus Mode、Cloud Sessions 等机制。安装方式为 git clone 后复制 .kiro 目录到工作区，需自行填入 MCP 凭据。不包含 Kiro Crew 的 manifest 与编排工作流。
+一组与 Kiro IDE 当前 schema 保持同步的配置集合，包含 .kiiro 目录结构下的 steering 文件、hooks JSON、权限 YAML、8 个自定义 agent、specs 工作流、powers、workflow recipe 及 MCP 配置模板。安装方式为 git clone 后将 .kiro 文件夹复制进工作区，再编辑 mcp.json 替换占位符凭证。README 同时承担兼容性文档角色，逐条说明各机制的工作方式与引入版本；明确不包含 Crew manifest 与自主编排工作流。MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 8 个自定义 agent，各带 tools 权限范围
-- 10 类触发器的 hooks，含可阻断操作的动作（exit code 2）
-- YAML 能力权限系统（fs_read/shell/mcp 等，deny>ask>allow）
-- EARS 格式三阶段 Spec 工作流（requirements/design/tasks）
+- 覆盖 steering/hooks/permissions/agents/specs/powers/workflows/MCP 的完整 .kiro 配置模板
+- 8 个自定义 agent 各自带工具作用域，可会话中途切换并保留历史
+- hook 支持 12 种触发器，部分触发器可以退出码 2 阻断操作
+- 配置与 Kiro 版本（IDE/CLI）逐条对应标注引入版本
 
 ## 适用场景
 
-- 把整套 .kiro 配置一键放入工作区获得预设 agent 与 hooks
-- 参考 Kiro 当前 schema 编写自己的 steering 文件与权限规则
-- 学习 Power 封装与 MCP 服务器接入方式
+- 把整套 .kiro 配置放入工作区，快速获得 agent/hook/skill 配置
+- 按 Spec 工作流生成 requirements/design/tasks 三阶段文件
+- 参考 examples/permissions.yaml 配置能力级权限规则
+- 为 Kiro CLI 的 Crew 复用已有 steering、hooks 与 agent 配置
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Everything Kiro
 > L3: **A collection of Kiro IDE configurations — agents, hooks, steering files, powers, and skills — kept in sync with Ki
+> L27: `manual` and `auto` steering files show up as slash commands (`/filename`). This replaced the old "manual hook trig
+> L157: ## Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iamaanahmad/everything-kiro 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-07"]
+    title "iamaanahmad/everything-kiro 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-05", "2026-12-08"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 31, 32, 32]
+    line [32, 31, 32, 32]
 ```
 
-2026-11-07 31 → 2026-12-07 32（+1）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3f07f920555c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3f27678a4933` · [字段定义](../../DATASET.md)*

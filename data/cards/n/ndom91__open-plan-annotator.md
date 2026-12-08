@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ndom91/open-plan-annotator 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 97 --> 101
-    line [98, 100, 100]
+    title "ndom91/open-plan-annotator 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
 ```
 
-2026-11-07 98 → 2026-12-07 100（+2）
+2026-11-08 100 → 2026-12-08 100（+0）
 
 
 ---

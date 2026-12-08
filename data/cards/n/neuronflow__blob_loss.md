@@ -40,6 +40,18 @@ blob loss 的示例实现，用于语义分割中提升欠表示（实例不均�
 > L5: > blob loss is designed to increase detection of underrepresented (instance imbalanced) instances. We see many paper
 > L13: https://arxiv.org/abs/2205.08209
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neuronflow/blob_loss 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-07 37 → 2026-12-08 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d82a037a34d7` · [字段定义](../../DATASET.md)*

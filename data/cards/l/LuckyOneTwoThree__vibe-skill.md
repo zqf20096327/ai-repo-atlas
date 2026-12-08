@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LuckyOneTwoThree/vibe-skill) · [官网](https://luckyonetwothree.github.io/all-skill-html/) · 个人维护 · 中文 README
 
-**127 个覆盖产品全生命周期的 AI Agent 技能集（PM×UI×后端）**
+**覆盖产品全生命周期的 AI Agent Skills 方法论集合**
 
-将软件产品从 0 到 1 的方法论提取为 127 个 SKILL.md 格式的 AI Agent Skill，按 PM 产品方法论（106 个）、UI 设计与前端（9 个）、后端架构（10 个）、跨领域协调（2 个）组织。每个 Skill 是可独立执行的方法论 Pipeline，由编排器调度子 Skill 并在阶段卡口等待人类确认；领域间通过 PRD、OpenAPI 契约等 12+ 条数据契约衔接。兼容 Trae / Claude Code 的 Agent Skills 开放标准，部署方式为将 Skill 文件夹扁平复制到 .trae/skills/ 目录。
+将软件产品从 0 到 1 的全生命周期方法论结构化为 131 个 AI Agent Skill，按 PM（110）、UI（9）、Backend（10）、跨领域协调（2）四大领域组织，每个 Skill 为独立 SKILL.md 文件，通过编排器调度子 Skill 并在阶段卡口等待人类审批。兼容 Trae / Claude Code 的 Agent Skills 开放标准，提供 npm 脚本执行的可编排协议（pipeline JSON、schema 校验、审批命令）及跨领域数据契约（PRD、OpenAPI 契约、设计令牌等）。部署方式为将 Skill 文件夹扁平复制到 .trae/skills/ 目录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 127 个 Skill 分四大领域，含编排器/Pipeline/外部扩展三类角色
-- 编排器在阶段卡口暂停等待人类审批的人机协作设计
-- PRD/OpenAPI/设计令牌等跨领域数据契约衔接产品到实现全链路
-- 兼容 Trae / Claude Code Agent Skills 开放标准，提供 codex 扁平化部署目标
+- 131 个 Skill 覆盖产品探索、战略、设计、度量、增长、项目管理全周期
+- 编排器在阶段卡口暂停等待人类审批，人机协作分界设计
+- 跨领域通过 PRD、OpenAPI 契约、设计令牌等数据契约衔接
+- 提供 npm 可执行编排：JSON pipeline、schema 校验与审批命令
 
 ## 适用场景
 
-- 在 Trae 或 Claude Code 中按产品阶段调用对应方法论 Skill
-- 用编排器串联从需求洞察到发布运营的完整产品流程
-- 按需部署当前项目阶段所需的 Skill 子集
+- 用 AI Agent 按方法论 pipeline 做市场竞品分析与需求洞察
+- 从 PRD 驱动 UI 页面生成与后端 API 设计的全流程产品构建
+- 上线后用 Skill 做数据分析、A/B 实验与增长运营
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L27: 将软件产品从 **0 到 1 的全生命周期方法论**，提取为 **127 个源 AI Agent Skill**，覆盖四大领域：
+> L27: 将软件产品从 **0 到 1 的全生命周期方法论**，提取为 **131 个源 AI Agent Skill**，覆盖四大领域：
 > L36: 兼容 Trae / Claude Code 的 Agent Skills 开放标准。每个 Skill 是一个可独立执行的方法论 Pipeline，编排器（Orchestrator）负责调度子 Skill 的执行顺序和阶段卡口。四大
-> L57: 1. **全量部署**：将所有 `{skill-name}/` 文件夹复制到 `.trae/skills/` 下，扁平平铺
+> L174: > **Skill 提取规则**：只有标记 ✅ 的目录下包含可部署的 Skill 文件。每个 Skill 的最小单元是 `{skill-name}/SKILL.md`，部署时只需将最内层的 `{skill-name}/` 文件夹
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LuckyOneTwoThree/vibe-skill 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-27", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-27", "2026-12-08"]
     y-axis "stars" 32 --> 39
     line [33, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-07 33 → 2026-12-07 38（+5）
+2026-11-08 33 → 2026-12-08 38（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `786c2537aa1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4d2e21abcc5d` · [字段定义](../../DATASET.md)*

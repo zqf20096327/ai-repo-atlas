@@ -2,9 +2,9 @@
 
 ⭐ 35 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/vvtech-ai/PhoneAgent) · 组织维护 · 中文 README
 
-**开源安卓客户端：用 AI Agent 完成真实电话任务**
+**面向消费者：用语音或文本下发任务，AI 代理真实打电话并回传结果**
 
-Kotlin/Jetpack Compose 编写的 Android 客户端：用户以语音或文字描述电话任务（如订餐、会议邀约），Agent 补全时间/联系人等要素，确认后经托管服务与 SIP 通讯网络拨打真实电话，返回状态、通话转写与任务结果，并支持实时翻译与切换语音模型。仓库仅含客户端源码，后端、Call Skill SDK 与运行时未开源；需邀请码激活，APK 要求 Android 8.0+ arm64 设备。
+开源 Android 客户端，用于真实电话任务：用户以语音或文本描述订餐、通知、跨语言通话等请求，应用补全时间、地点、联系人等关键信息，经确认后执行受支持的通话流程，回传通话状态、转写与任务结果。架构上分为 Agent（任务决策与编排）、语音模型（ASR/LLM/TTS 级联或端到端 Realtime Voice，经托管服务切换）与 SIP 通信网络三层。客户端源码公开可本地构建（Flutter/Dart），但后端不开源，应用处于受控测试阶段，需邀请码激活，连接托管服务。
 
 ## 筛选速览
 
@@ -15,44 +15,44 @@ Kotlin/Jetpack Compose 编写的 Android 客户端：用户以语音或文字描
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语音/文字创建任务，确认后执行真实电话流程并返回转写与结果
-- 实时翻译通话并展示双方转写文本
-- 可在托管服务提供的语音模型间切换
-- Call Skill 设计提案机制（SDK 与运行时尚未发布）
+- 语音/文本建任务，确认后执行通话并回传转写与结果
+- 两种语音模型集成路径：级联 ASR+LLM+TTS 与端到端 Realtime Voice
+- 实时翻译通话，双语转写与翻译展示
+- 客户端源码开放，Flutter 本地构建，默认连托管服务
 
 ## 适用场景
 
-- 让 AI 代打餐厅预订、会议邀约等电话任务
-- 进行跨语言实时翻译通话
-- 设计并提交可复用的 Call Skill 用例提案
+- 让 AI 代理打电话订餐厅并拿到通话结果
+- 跨语言通话时显示双方转写与翻译
+- 整理联系人后由 AI 拨打会议邀请并汇总结果
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **An open-source intelligent Agent built for real phone tasks.**
-> L5: Describe a reservation, notification, coordination task, or cross-language call by voice or text. PhoneAgent helps f
-> L40: - **Switch voice models**: Select from the models currently available through the hosted service based on the task.
+> L61: PhoneAgent separates task decisions, voice interaction, and phone connectivity. The Agent decides what to do and wh
+> L176: |Included in This Repository|Not Included in This Repository|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vvtech-ai/PhoneAgent 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 30 --> 36
-    line [31, 33, 34, 35, 35]
+    title "vvtech-ai/PhoneAgent 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-11-07 31 → 2026-12-07 35（+4）
+2026-11-08 33 → 2026-12-08 35（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2840ac7a6265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9627a2ee446c` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "beevibe-ai/beevibe-cto 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 102 --> 105
-    line [104, 103, 103]
+    title "beevibe-ai/beevibe-cto 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 102 --> 104
+    line [103, 103]
 ```
 
-2026-11-07 104 → 2026-12-07 103（-1）
+2026-11-08 103 → 2026-12-08 103（+0）
 
 
 ---

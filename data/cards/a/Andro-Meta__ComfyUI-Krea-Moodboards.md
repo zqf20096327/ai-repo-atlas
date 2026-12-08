@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andro-Meta/ComfyUI-Krea-Moodboards 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-07"]
+    title "Andro-Meta/ComfyUI-Krea-Moodboards 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
     y-axis "stars" 18 --> 22
-    line [20, 19, 21, 21]
+    line [19, 21, 21]
 ```
 
-2026-11-07 20 → 2026-12-07 21（+1）
+2026-11-08 19 → 2026-12-08 21（+2）
 
 
 ---

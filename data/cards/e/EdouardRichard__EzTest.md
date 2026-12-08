@@ -40,6 +40,18 @@
 > L26: **EzTest is a self-hosted, AI-driven, semi-autonomous end-to-end testing platform for web
 > L167: Chrome / Microsoft Edge), and an **OpenAI-compatible LLM endpoint** for the AI features (optional for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EdouardRichard/EzTest 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cf04630ea286` · [字段定义](../../DATASET.md)*

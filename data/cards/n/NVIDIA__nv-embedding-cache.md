@@ -2,9 +2,9 @@
 
 ⭐ 33 · C++ · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/NVIDIA/nv-embedding-cache) · 组织维护
 
-**面向推荐系统的分层嵌入查表 SDK，支持超 GPU 显存的嵌入推理**
+**推荐系统的高性能分层 embedding 查找缓存 SDK**
 
-NVIDIA 维护的领域专用 SDK，用 GPU/Host 内存中的软件缓存与定制 CUDA 核加速推荐系统的嵌入查表，主要面向嵌入规模超出本地 GPU 显存容量的推荐推理场景。提供四种配置：全 GPU 线性内存（GPULayer）、GPU 缓存+线性内存（LinearUVM）、GPU/Host 分层缓存+远程参数服务器（Hierarchical）、纯 CPU Host 查表（HostLayer），提供 Python 与 C++ 两套接口。安装需 C++17 编译器、CUDA 12.8+、CMake 3.18+、Python 3.10+ 与 Torch，从源码构建，可用 Dockerfile 满足前置条件；Redis 为可选测试依赖。
+面向推荐系统的领域专用 SDK，处理超出单卡 GPU 显存容量的 embedding 查找。机制上组合 GPU/主机内存的多级软件缓存与定制 CUDA 内核，提供四种内存分配配置：全量 GPU 线性内存、GPU 缓存加线性内存、含远程参数服务器的分层缓存、纯 CPU 主机内存查找。提供 Python 绑定与 C++ 接口（如 NVEmbedding/HierarchicalEmbeddingLayer），附带样例、基准测试脚本与文档。构建需 CUDA 12.8+、CMake、C++17 编译器，Redis 仅部分测试可选。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ NVIDIA 维护的领域专用 SDK，用 GPU/Host 内存中的软件缓存与定�
 
 ## 能力要点
 
-- GPU/Host 分层缓存加速嵌入查表，面向超显容量的推荐推理
-- 四种内存配置：GPULayer / LinearUVM / Hierarchical / HostLayer
-- Python（NVEmbedding）与 C++ 双接口，pip 安装 Python 绑定
-- 提供文档、示例与基准测试脚本
+- 四种分层内存配置（GPULayer/LinearUVM/Hierarchical/HostLayer）
+- GPU/主机内存多级缓存与定制 CUDA 内核加速 embedding 查找
+- 提供 Python 绑定与 C++ 接口及样例、基准测试脚本
 
 ## 适用场景
 
-- 推荐模型推理时嵌入表超出单卡显存的查表加速
-- 构建带远程参数服务器的分层嵌入缓存
-- 对比不同 GPU/Host 内存配置下的查表性能
+- 推荐系统推理时 embedding 超出 GPU 显存容量的场景
+- 需要 GPU 缓存加主机内存或远程参数服务器分层存放 embedding
+- 纯 CPU 环境下通过多线程查找 embedding
 
 ## 场景标签
 
-`推荐系统` `推理引擎` · 领域:学习与行业
+`推荐系统` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: NV Embedding Cache is a domain-specific SDK for high performance recommender systems embedding lookup.
-> L8: We accelerate embedding lookups with a combination of SW caches in GPU/Host memory and customized CUDA kernels.
+> L9: The main focus is recommender inference with embeddings that exceed the local GPU's memory capacity.
+> L24: - CUDA 12.8+ (earlier version will work with minor code changes)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/nv-embedding-cache 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-07"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-08"]
     y-axis "stars" 28 --> 34
     line [29, 31, 32, 33, 33]
 ```
 
-2026-11-06 29 → 2026-12-07 33（+4）
+2026-11-07 29 → 2026-12-08 33（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d8beb3b343cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `32d728099090` · [字段定义](../../DATASET.md)*

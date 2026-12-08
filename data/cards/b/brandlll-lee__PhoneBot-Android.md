@@ -46,12 +46,12 @@ PhoneBot 是运行在 Android 手机上的 AI 代理应用：通过无障碍服�
 ```mermaid
 xychart-beta
     title "brandlll-lee/PhoneBot-Android 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    x-axis ["2026-12-04", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-07 3（+0）
+2026-12-04 3 → 2026-12-08 3（+0）
 
 
 ---

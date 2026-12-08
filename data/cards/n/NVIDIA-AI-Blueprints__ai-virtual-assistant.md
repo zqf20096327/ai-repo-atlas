@@ -45,13 +45,13 @@ NVIDIA AI Blueprint 系列的客服虚拟助手参考方案：基于 NIM 微服�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-AI-Blueprints/ai-virtual-assistant 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 279 --> 286
-    line [280, 283, 284, 285, 285]
+    title "NVIDIA-AI-Blueprints/ai-virtual-assistant 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 282 --> 286
+    line [283, 284, 285, 285]
 ```
 
-2026-11-07 280 → 2026-12-07 285（+5）
+2026-11-08 283 → 2026-12-08 285（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/itential/itential-mcp) · 组织维护
 
-**连接 LLM 与 Itential 网络自动化平台的 MCP 服务器**
+**面向平台工程师的 MCP 服务器：让 LLM 操作 Itential 网络自动化平台**
 
-Itential 官方维护的 Model Context Protocol 服务器，向 AI 助手暴露 79 个工具（默认启用 78 个、1 个实验性），覆盖网络设备配置、命令执行、合规管理、工作流编排与执行监控、平台健康监控、组件生命周期、资源模型管理等 13 个标签类别。要求 Python 3.10+ 并可访问 Itential Platform 实例，支持 basic/OAuth 2.0/JWT 认证，提供 stdio 与 HTTP（Streamable HTTP）传输，SSE 已标记弃用；可经 pip、源码或 GHCR 容器镜像安装运行，并通过标签体系与角色配置控制可用工具。
+将 Itential Platform 接入 MCP 协议的服务器：提供 79 个默认启用的自动化工具，覆盖设备配置、命令执行、合规管理、工作流执行、作业跟踪、平台健康监控、适配器与应用生命周期管理等 13 个标签类别。支持 stdio 与 HTTP 两种传输方式、basic auth/OAuth 2.0/JWT 认证、基于标签的工具过滤，以及 CLI/环境变量/配置文件三种配置途径。需 Python 3.11+ 且可访问 Itential Platform 实例；操作确认（elicitation）与 OpenTelemetry 追踪默认关闭、需显式开启。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Itential 官方维护的 Model Context Protocol 服务器，向 AI 助手暴露 
 
 ## 能力要点
 
-- 79 个自动化工具，覆盖 13 个标签类别
-- stdio / HTTP（Streamable HTTP）传输，SSE 已弃用
-- 标签过滤与按角色（管理员/网络工程师/开发者）裁剪工具集
-- 支持 basic auth / OAuth 2.0 / JWT 认证与容器化部署
+- 79 个自动化工具，按 13 个标签类别组织并支持标签过滤
+- stdio 与 Streamable HTTP 传输，可选 TLS 加密
+- 支持 basic auth、OAuth 2.0、JWT 与基于角色的访问
+- 可选的 MCP elicitation 操作确认与 OpenTelemetry 追踪
 
 ## 适用场景
 
-- 让 AI 助手管理 Itential Platform 上的网络自动化与工作流
-- 通过 MCP 客户端监控平台健康与执行作业状态
-- 按角色配置裁剪暴露给模型的工具集合
+- 让 AI 助手代为管理网络设备配置与合规计划
+- 通过自然语言启动和监控自动化工作流
+- 运维人员查询平台健康状态并管理应用/适配器生命周期
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Itential 官方维护的 Model Context Protocol 服务器，向 AI 助手暴露 
 ## 证据(README 行号)
 
 > L10: A Model Context Protocol _(MCP)_ server that provides comprehensive tools for connecting LLMs to Itential Platform.
-> L23: - **79 Automation Tools** (78 enabled by default; 1 experimental tool is opt-in): Comprehensive toolkit across 13 t
+> L23: - **79 Automation Tools** (all enabled by default): Comprehensive toolkit across 13 tag categories for all network 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "itential/itential-mcp 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `19d50971c46e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `154f67db8b04` · [字段定义](../../DATASET.md)*

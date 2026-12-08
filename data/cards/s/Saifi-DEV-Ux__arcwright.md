@@ -46,12 +46,12 @@ Arcwright 是 Claude Code 的插件，把 Claude 设为项目架构师：由 Cla
 ```mermaid
 xychart-beta
     title "Saifi-DEV-Ux/arcwright 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-07"]
+    x-axis ["2026-12-02", "2026-12-08"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-02 6 → 2026-12-07 6（+0）
+2026-12-02 6 → 2026-12-08 6（+0）
 
 
 ---

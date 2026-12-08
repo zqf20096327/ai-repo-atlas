@@ -44,13 +44,13 @@ TypeScript 原生（NestJS API + React/Vite SPA）的多智能体交易分析应
 
 ```mermaid
 xychart-beta
-    title "QuantiaAI/helm-agents 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
+    title "QuantiaAI/helm-agents 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
     y-axis "stars" 86 --> 89
-    line [88, 87, 88, 88]
+    line [87, 88, 88]
 ```
 
-2026-11-07 88 → 2026-12-07 88（+0）
+2026-11-08 87 → 2026-12-08 88（+1）
 
 
 ---

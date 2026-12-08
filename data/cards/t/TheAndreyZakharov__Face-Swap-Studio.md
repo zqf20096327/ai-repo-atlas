@@ -41,6 +41,18 @@
 > L10: The project combines multiple external neural-network models, a face-detection pipeline, optional post-processing t
 > L55: Face Swap Studio starts a local backend server and opens a dedicated macOS application window.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheAndreyZakharov/Face-Swap-Studio 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `19616294bc2e` · [字段定义](../../DATASET.md)*

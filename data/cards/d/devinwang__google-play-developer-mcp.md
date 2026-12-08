@@ -45,13 +45,13 @@ TypeScript 实现的 Model Context Protocol 服务器，封装 Android Publisher
 
 ```mermaid
 xychart-beta
-    title "devinwang/google-play-developer-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-11-30", "2026-12-07"]
+    title "devinwang/google-play-developer-mcp 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-30", "2026-12-07", "2026-12-08"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-02 11 → 2026-12-07 14（+3）
+2026-11-08 11 → 2026-12-08 14（+3）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sdsubhajitdas/Brain-Tumor-Segmentation 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
-    y-axis "stars" 295 --> 299
-    line [296, 297, 298, 298]
+    title "sdsubhajitdas/Brain-Tumor-Segmentation 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    y-axis "stars" 296 --> 299
+    line [297, 298, 298]
 ```
 
-2026-11-07 296 → 2026-12-07 298（+2）
+2026-11-08 297 → 2026-12-08 298（+1）
 
 
 ---

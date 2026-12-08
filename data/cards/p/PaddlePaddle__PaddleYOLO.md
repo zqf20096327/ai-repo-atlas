@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/PaddleYOLO 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 665 --> 668
-    line [667, 666, 666]
+    title "PaddlePaddle/PaddleYOLO 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 665 --> 667
+    line [666, 666]
 ```
 
-2026-11-07 667 → 2026-12-07 666（-1）
+2026-11-08 666 → 2026-12-08 666（+0）
 
 
 ---

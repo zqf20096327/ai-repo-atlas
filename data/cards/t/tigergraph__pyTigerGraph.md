@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tigergraph/pyTigerGraph 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 37 --> 41
-    line [38, 40, 40]
+    title "tigergraph/pyTigerGraph 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-07 38 → 2026-12-07 40（+2）
+2026-11-08 40 → 2026-12-08 40（+0）
 
 
 ---

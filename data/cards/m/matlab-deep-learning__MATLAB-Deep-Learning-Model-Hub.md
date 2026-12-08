@@ -44,13 +44,13 @@ MathWorks 维护的 MATLAB 预训练模型索引（Model Hub）：按计算机�
 
 ```mermaid
 xychart-beta
-    title "matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-18", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 561 --> 567
-    line [562, 563, 564, 565, 566, 566]
+    title "matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-18", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 562 --> 567
+    line [563, 564, 565, 566, 566]
 ```
 
-2026-11-07 562 → 2026-12-07 566（+4）
+2026-11-08 563 → 2026-12-08 566（+3）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Where will a small aircraft be in the next two minutes? From the last 11 seconds of its track and the surface wind, 
 > L17: **The question.** *Under the same inputs and the same evaluation, how far does each family of models go (physics, c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Giovanipt2/TrajAir-Forecasting 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cfbb6eee1169` · [字段定义](../../DATASET.md)*

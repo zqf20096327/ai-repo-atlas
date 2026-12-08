@@ -45,12 +45,12 @@ ZON-Forge TS 是一个 TypeScript 实现的格式转换库，读取 ZON（基于
 ```mermaid
 xychart-beta
     title "adhamalaabadawy60-pixel/zon-to-json-bridge 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-07 70 → 2026-12-07 70（+0）
+2026-11-08 70 → 2026-12-08 70（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 35 · MDX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Liquid4All/docs) · [官网](https://docs.liquid.ai) · 组织维护
 
-**Liquid AI 官方文档仓库：LFM 模型开发指南与 MCP 接入**
+**Liquid AI LFM 开放权重模型的官方文档库**
 
-Liquid AI 的官方文档仓库，收录围绕开放权重 LFM 模型在笔记本、移动与边缘设备上构建应用的指南、API 参考与教程，托管于 docs.liquid.ai。文档站点提供 MCP 服务器（https://docs.liquid.ai/mcp），可供 Claude Code、Cursor 等 AI 编码工具实时查询文档内容。文档基于 Mintlify 构建，需 Node.js 环境，通过 npm 安装 CLI 后本地运行；内置链接检查与 append-only 的 URL 快照机制保障链接可解析。文档以 CC BY-SA 4.0 许可发布。
+Liquid AI 的官方文档仓库，托管于 docs.liquid.ai，内容覆盖在笔记本、移动与边缘设备上使用其开放权重 LFM 模型的指南、API 参考与教程。仓库提供 MCP 服务器（https://docs.liquid.ai/mcp），使 Claude Code、Cursor 等 AI 编码工具可实时查询文档；贡献者可用 Mintlify CLI 本地运行文档站点，仓库还内置链接检查与链接快照 CI 工作流防止失效 URL。文档采用 CC BY-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Liquid AI 的官方文档仓库，收录围绕开放权重 LFM 模型在笔记�
 
 ## 能力要点
 
-- 覆盖开放权重 LFM 模型在笔记本/移动/边缘设备的使用指南、API 参考与教程
 - 托管 MCP 服务器，供 AI 编码工具实时查询文档
-- 基于 Mintlify 构建，支持本地开发服务器与自动重载
-- append-only 的 URL 快照机制与 CI 链接校验
+- Mintlify 驱动的本地开发服务器（mintlify dev）
+- 链接快照 CI：URL 移除须显式从 active 移到 deleted
+- API 参考页面由 openapi.json 自动生成
 
 ## 适用场景
 
-- 查阅 LFM 模型在边缘设备上的部署与 API 用法
-- 把 Liquid 文档接入 Claude Code 或 Cursor 作为实时知识源
-- 参与贡献或本地预览 Liquid AI 文档
+- 在笔记本、手机或边缘设备上部署 LFM 模型时查阅指南
+- 让 Claude Code/Cursor 直接检索 Liquid 官方文档作上下文
+- 为文档贡献内容并本地预览
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:LLM 文档/开发者资源
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@ Liquid AI 的官方文档仓库，收录围绕开放权重 LFM 模型在笔记�
 
 ```mermaid
 xychart-beta
-    title "Liquid4All/docs 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 30 --> 36
-    line [31, 34, 35, 34, 35, 35]
+    title "Liquid4All/docs 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 34, 35, 35]
 ```
 
-2026-11-07 31 → 2026-12-07 35（+4）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `09501364fa8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `322b2a7b0946` · [字段定义](../../DATASET.md)*

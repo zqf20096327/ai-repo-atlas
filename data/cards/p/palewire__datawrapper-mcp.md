@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "palewire/datawrapper-mcp 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 59 --> 65
-    line [60, 63, 64, 64]
+    title "palewire/datawrapper-mcp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 62 --> 65
+    line [63, 64, 64]
 ```
 
-2026-11-07 60 → 2026-12-07 64（+4）
+2026-11-08 63 → 2026-12-08 64（+1）
 
 
 ---

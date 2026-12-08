@@ -45,12 +45,12 @@ agex 是构建在 nontainer 工作区（文件系统、shell、沙箱 Python）�
 ```mermaid
 xychart-beta
     title "ashenfad/agex 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-07 44 → 2026-12-07 44（+0）
+2026-11-08 44 → 2026-12-08 44（+0）
 
 
 ---

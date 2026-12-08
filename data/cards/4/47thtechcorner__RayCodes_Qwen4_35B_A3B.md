@@ -41,6 +41,18 @@
 > L13: > Run Alibaba's 56.4B-weight **Qwen4-35B-A3B** (35B MoE + 20B Engram + 2B MTP) locally via Python-controlled `llama
 > L39: python main.py
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "47thtechcorner/RayCodes_Qwen4_35B_A3B 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f9e8beed4e97` · [字段定义](../../DATASET.md)*

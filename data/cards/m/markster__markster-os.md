@@ -45,13 +45,13 @@ Markster OS 是一套基于 ScaleOS 方法论的 B2B GTM（进入市场）操作
 
 ```mermaid
 xychart-beta
-    title "markster/markster-os 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
-    y-axis "stars" 50 --> 55
-    line [51, 53, 54, 54]
+    title "markster/markster-os 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-08"]
+    y-axis "stars" 52 --> 55
+    line [53, 54, 54]
 ```
 
-2026-11-07 51 → 2026-12-07 54（+3）
+2026-11-08 53 → 2026-12-08 54（+1）
 
 
 ---

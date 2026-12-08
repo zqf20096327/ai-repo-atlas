@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "keith-yan/vibe-service-guardian 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 107 --> 110
-    line [109, 108, 108]
+    title "keith-yan/vibe-service-guardian 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 107 --> 109
+    line [108, 108]
 ```
 
-2026-11-07 109 → 2026-12-07 108（-1）
+2026-11-08 108 → 2026-12-08 108（+0）
 
 
 ---

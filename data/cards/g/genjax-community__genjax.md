@@ -44,13 +44,13 @@ MIT 概率计算项目 Gen 语言在 JAX 上的实现（社区版）：以生成
 
 ```mermaid
 xychart-beta
-    title "genjax-community/genjax 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    title "genjax-community/genjax 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-07 57 → 2026-12-07 58（+1）
+2026-11-08 58 → 2026-12-08 58（+0）
 
 
 ---

@@ -42,13 +42,13 @@ Rust 过程宏 crate，在编译阶段调用 OpenAI（或兼容）API 生成 Rus
 
 ```mermaid
 xychart-beta
-    title "germangb/ai-bindgen 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 120 --> 123
-    line [121, 122, 122]
+    title "germangb/ai-bindgen 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 121 --> 123
+    line [122, 122]
 ```
 
-2026-11-07 121 → 2026-12-07 122（+1）
+2026-11-08 122 → 2026-12-08 122（+0）
 
 
 ---

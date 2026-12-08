@@ -44,13 +44,13 @@ HyperBO（Prior Discovery）是 JMLR 论文《Pre-trained Gaussian processes for
 
 ```mermaid
 xychart-beta
-    title "google-research/hyperbo 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
+    title "google-research/hyperbo 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
     y-axis "stars" 107 --> 110
-    line [108, 109, 108, 108]
+    line [109, 108, 108]
 ```
 
-2026-11-07 108 → 2026-12-07 108（+0）
+2026-11-08 109 → 2026-12-08 108（-1）
 
 
 ---

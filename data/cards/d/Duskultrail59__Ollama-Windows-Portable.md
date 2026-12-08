@@ -39,6 +39,18 @@
 > L9: Ollama Windows Portable is a standalone 64-bit Windows package for users who want to run the application from a loca
 > L17: 🩵 The self-contained archive is designed to run from a local folder on supported 64-bit Windows versions, without w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Duskultrail59/Ollama-Windows-Portable 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-12-07 95 → 2026-12-08 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `2711671ea6ae` · [字段定义](../../DATASET.md)*

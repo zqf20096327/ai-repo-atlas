@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/Varn1t/EDAgent) · 个人维护
 
-**本地多智能体探索性数据分析工具：CSV 进、EDA 报告出**
+**面向数据分析者的多智能体自动 EDA 工具，产出报告与清洗数据**
 
-基于 LangGraph 与 Ollama 的探索性数据分析流水线：输入 CSV 或 Excel 数据集后，10 个专职 AI agent 依次执行 schema 检查、质量评估、统计、离群检测、清洗、相关性、特征重要性、综合叙述、模型推荐与特征工程，产出 Streamlit 交互面板、自包含 HTML 报告、相关性热力图与清洗后数据集。Python 计算在全量数据上运行，传给 LLM 的数据有截断上限以控制上下文。全程本地推理，需预装 Ollama 并拉取模型（默认 llama3.2）。
+读取 CSV/Excel 数据集后，运行由 LangGraph 编排的 11 个专用 agent 的 EDA 流水线：涵盖 schema/质量/统计/异常值检测、数据清洗、相关性分析、基线模型（scikit-learn 5 折交叉验证）、模型推荐与特征工程，最终生成 HTML 报告、Streamlit 仪表盘、清洗后数据集及可复现的清洗脚本。LLM 推理前先运行确定性 Python 计算，传入 LLM 的数据被截断以防上下文过载。默认经 Ollama 本地运行，也可通过 Claude Code 或 Anthropic API 使用 Claude；LLM 生成的清洗代码在受限独立进程中执行并附带超时与自纠错循环。安装方式为 pip 安装依赖后以 Streamlit 或 CLI 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 阶段 LangGraph 流水线，每节点先跑 Python 工具再由 LLM 总结
-- 数据清洗采用确定性预清洗 + LLM 二次处理的双通道策略
-- 输出 Streamlit 仪表盘、HTML 报告、热力图与清洗后数据集
-- 100% 本地运行，无 API key，可换任意 Ollama 兼容模型
+- 11-agent LangGraph 流水线，无依赖关系的 agent 并行执行
+- 两段式清洗：确定性 Python 预清洗 + LLM 边缘案例处理，输出可复现清洗脚本
+- 默认支持 Ollama 本地推理，无需数据离开本机
+- Ask 标签页：自然语言提问，模型生成 pandas 代码在受限进程中运行
 
 ## 适用场景
 
-- 我不会写 EDA 代码，丢个 CSV 想直接得到完整分析报告
-- 数据有脏值，希望自动清洗并对比清洗前后差异
-- 想选模型和特征工程方向，需要 AI 给出建议
+- 拿到一份 CSV 后自动完成完整的探索性数据分析并生成报告
+- 自动清洗脏数据（缺失值、重复行、货币符号）并下载干净数据集
+- 选择预测目标列后获取基于实测分数的基线模型推荐
+- 在本地用 Ollama 离线分析隐私敏感数据
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L9: An agentic, LLM-powered Exploratory Data Analysis pipeline built with LangGraph and Ollama.
-> L32: schema → quality → stats → outliers → cleaning → correlation → importance → synthesis → model_rec → feature_eng
-> L35: Each node runs a Python analysis tool first, then passes the raw result to the LLM to reason over and summarize in 
+> L9: An agentic, LLM-powered Exploratory Data Analysis pipeline built with LangGraph.
+> L19: You give it a CSV or Excel dataset and pick the column you want to predict. It spins up an **11-agent LangGraph pip
+> L26: - **Cross-validated baseline models** (scikit-learn) so the model recommendation rests on real scores
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Varn1t/EDAgent 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 35 --> 51
-    line [50, 38, 39, 38, 37, 36, 36]
+    title "Varn1t/EDAgent 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 35 --> 40
+    line [38, 39, 38, 37, 36, 36]
 ```
 
-2026-11-07 50 → 2026-12-07 36（-14）
+2026-11-08 38 → 2026-12-08 36（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `644858a90f95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0df951171d06` · [字段定义](../../DATASET.md)*

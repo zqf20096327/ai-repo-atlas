@@ -44,13 +44,13 @@ SIGNIA 是面向 Solana 的结构编译器：读取 Git 仓库、数据集、规
 
 ```mermaid
 xychart-beta
-    title "SIGNIAINDEX/SIGNIA 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 126 --> 129
-    line [128, 127, 127]
+    title "SIGNIAINDEX/SIGNIA 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 126 --> 128
+    line [127, 127]
 ```
 
-2026-11-07 128 → 2026-12-07 127（-1）
+2026-11-08 127 → 2026-12-08 127（+0）
 
 
 ---

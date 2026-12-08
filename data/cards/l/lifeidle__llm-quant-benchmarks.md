@@ -40,6 +40,18 @@
 > L130: |`site/SOURCES.md` / EN / 交互版|**数据来源台账**：18 组数据、427 个可核对数值、6 项缺口说明|
 > L161: - `site/assets/` — 9 组数据源（JSON）、92 张 SVG 与 92 张带仓库水印的透明 PNG
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/llm-quant-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-07 17 → 2026-12-08 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `857046366afa` · [字段定义](../../DATASET.md)*

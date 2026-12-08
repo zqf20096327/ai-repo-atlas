@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jwuthri-cloud/AiComicBook 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 11 --> 23
-    line [22, 12, 12]
+    title "jwuthri-cloud/AiComicBook 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-07 22 → 2026-12-07 12（-10）
+2026-11-08 12 → 2026-12-08 12（+0）
 
 
 ---

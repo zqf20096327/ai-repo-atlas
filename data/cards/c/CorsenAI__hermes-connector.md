@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CorsenAI/hermes-connector) · [官网](https://corsenai.github.io/hermes-connector/) · 组织维护
 
-**把本地 Hermes Agent 会话接入用户选定 Chrome 标签页的浏览器扩展**
+**让 Hermes Agent 接管用户所选 Chrome 标签页的浏览器扩展**
 
-Corsen AI 开发的开源 Chrome 扩展（Manifest V3），为本地安装的 Hermes Agent 提供精确的浏览器控制通道：用户在侧边栏选择 Hermes 会话并显式附加标签页后，Hermes 可读取页面、执行点击/输入/滚动等操作，未附加的标签页不可访问。由扩展、本地 companion（安装 Hermes 侧插件并运行 127.0.0.1 回环 broker）配对组成，两者版本必须完全一致。面向 Hermes Agent 用户，从 Chrome Web Store 安装，无云端中继、无遥测。
+Chrome 浏览器扩展（Manifest V3），通过本地 companion 在 127.0.0.1 回环端口上与本地 Hermes Agent（Desktop/CLI）建立认证连接，把用户明确附加的标签页接入指定 Hermes 会话，支持读取页面、导航、点击、输入、截图与标签页管理，且并发会话相互隔离；未经附加的标签页对 Agent 不可见。扩展与 companion 版本必须严格一致，仅回环通信、无云中继，页面内容发送到用户本地 Hermes 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Corsen AI 开发的开源 Chrome 扩展（Manifest V3），为本地安装的 He
 
 ## 能力要点
 
-- 侧边栏选择会话并显式附加标签页，未附加标签不可访问
-- companion 在本地回环地址运行已认证 broker（版本须与扩展完全一致）
-- 0.2.4 支持自动发现 Hermes Desktop 会话，无需单独打开 web dashboard
-- 无中继/账号/遥测，配对密钥不外发，快照中对敏感字段做脱敏
+- 用户显式附加标签页后 Hermes 才能读取与控制，作用域精确隔离
+- 本地 companion 经 127.0.0.1 回环 HMAC 认证，无云中继/遥测
+- 支持读取页面、导航点击输入、截图、标签页管理等浏览器动作
+- 多 Chrome profile 与多 Hermes 会话并发时保持身份与路由隔离
 
 ## 适用场景
 
-- 让本地 Hermes Agent 在我指定的浏览器标签页内读页面、点按钮、填表单
-- 并行运行多个 Hermes 任务且互相隔离，各只控制各自附加的标签
-- 在已登录的正常 Chrome 配置文件中让 agent 操作网站而不另开自动化浏览器
+- 让 Hermes Agent 在我已登录的 Chrome 里代为操作网页
+- 多项目并行时把不同任务限制在各自的标签页范围内
+- 本地运行 Hermes 时避免隐藏自动化浏览器和标签页混淆
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Corsen AI 开发的开源 Chrome 扩展（Manifest V3），为本地安装的 He
 ## 证据(README 行号)
 
 > L3: Hermes Connector is an open-source Chrome browser extension for Hermes Agent
-> L5: you choose. Hermes can then read and control those tabs without using a hidden
-> L168: A Chrome extension cannot register browser tools directly inside a local Hermes
+> L102: You need a local Hermes Agent installation, desktop Chrome 120 or newer, and the
+> L172: A Chrome extension cannot register browser tools directly inside a local Hermes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CorsenAI/hermes-connector 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 27 --> 34
-    line [28, 29, 30, 31, 32, 33]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 28 → 2026-12-07 33（+5）
+2026-11-08 29 → 2026-12-08 33（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `35e9a14f2837` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9559f4f914c2` · [字段定义](../../DATASET.md)*

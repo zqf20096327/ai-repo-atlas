@@ -45,13 +45,13 @@ wahl.chat 的平台源码：面向德国联邦/州/地方选举的政治信息�
 
 ```mermaid
 xychart-beta
-    title "wahl-chat/wahl-chat-app 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    title "wahl-chat/wahl-chat-app 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-07 12 → 2026-12-07 11（-1）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # thediymaker/obleth-gateway
 
-⭐ 32 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 组织维护
+⭐ 32 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
 
-**面向共享 GPU 集群的多租户 AI 网关：公平调度与统一接入**
+**面向共享 GPU 基础设施的多租户 AI 网关**
 
-用 Rust 编写的多租户 AI 网关，部署在负载均衡器与上游模型服务（OpenAI 或任意 OpenAI 兼容后端，如 vLLM/SGLang/llama.cpp）之间。提供加权公平共享准入调度、按模型独立资源池、自动模型选择（model: auto 按容量/成本/契合度打分）、租户级护栏、成本/能耗/计费核算，以及 Slurm/Kubernetes 上的模型部署管理。支持 OpenAI 与 Anthropic SDK 直接接入，仅改 base URL；另提供 /v1/verdicts 类型化决策接口。数据面仅读 Redis，遥测在 ClickHouse 宕机时写本地 WAL。许可为 BSL 1.1。
+以 Rust 编写的 AI 网关，部署在负载均衡器与上游后端（OpenAI 兼容 API 或本地托管服务）之间，为多租户场景提供身份、加权公平准入、自动模型选择、健康探测与成本/能耗/计费核算。支持 Chat、embeddings、rerank、语音、图像/视频生成、Anthropic Messages API 与 MCP 服务器等端点；在 HPC 集群上以 Slurm 作业方式启动模型，在 Kubernetes 上按就绪副本调整池大小。数据面仅依赖 Redis 与进程内缓存，Postgres/ClickHouse 故障不影响请求服务。
 
 ## 筛选速览
 
@@ -20,18 +20,17 @@
 
 ## 能力要点
 
-- 按模型分池的加权公平共享准入调度，多副本共享 Redis 集群级限额
-- 自动模型选择：硬过滤后按空闲容量、成本与任务契合度打分
-- /v1/verdicts 类型化决策接口，基于首 token 概率分布返回布尔/选择/评分判定
-- Slurm 作业方式启动模型并保活，Kubernetes 按就绪副本动态调整池大小
-- 遥测在 ClickHouse 宕机时写本地 WAL，恢复后重放
+- 加权公平排队调度：组→租户→密钥逐层按权重分配，多副本经 Redis 实现集群级限额
+- model: auto 自动选模型：按能力过滤、容量/成本/匹配度打分，可选分类模型判断难度
+- 模型增益（boons）：为缺少能力的模型补 vision、结构化输出、工具循环、投机解码、RAG 等
+- Verdicts 端点：单 token 调用输出带概率分布的布尔/选项/评分型结构化判定
 
 ## 适用场景
 
-- 高校 GPU 集群给多团队/租户分配模型服务配额
-- 把多个 OpenAI 兼容后端聚合成一个端点并做自动路由
-- 对租户请求做成本核算与费用分摊
-- 在 HPC/Slurm 环境托管模型并通过 OpenAI/Anthropic SDK 访问
+- 大学集群/本地部署中多个租户共享 GPU 跑模型
+- 客户端不改 SDK 只换 base URL 即接入 OpenAI 与 Anthropic 后端
+- 让 Claude Code 指向自托管模型使用 Anthropic Messages API
+- 以结构化 verdict 替代解析生成文本做业务判定
 
 ## 场景标签
 
@@ -41,19 +40,20 @@
 
 > L8: **obleth is a multi-tenant AI gateway for shared GPU infrastructure — university clusters, on-prem deployments, and 
 > L12: Point your clients at obleth and register your models. The gateway adds identity, weighted fairshare admission, aut
+> L5: License: BSL 1.1
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "thediymaker/obleth-gateway 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 23 --> 33
-    line [24, 25, 26, 27, 30, 31, 32, 32]
+    title "thediymaker/obleth-gateway 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 24 --> 33
+    line [25, 26, 27, 30, 31, 32, 32]
 ```
 
-2026-11-07 24 → 2026-12-07 32（+8）
+2026-11-08 25 → 2026-12-08 32（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `c5bfac8add61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c3c6c82392a4` · [字段定义](../../DATASET.md)*

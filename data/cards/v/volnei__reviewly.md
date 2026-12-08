@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/volnei/reviewly) · 个人维护
 
-**给开发者的本地优先 GitHub PR 审查桌面应用，AI 在本机运行**
+**本地优先的 GitHub PR 审查桌面应用，可在本机运行私有 AI**
 
-基于 Tauri 2（Rust + React）的原生桌面应用，覆盖 macOS/Windows/Linux，将 GitHub PR 审查整合进单一工作区：按待审/自己的 PR/可合并分组的收件箱、统一或分栏 diff 视图、行内评论批量提交为一次 GitHub review、Checks 重跑、Dependabot 告警、本地 clone 集成与 SQLite 离线缓存。AI 部分通过用户本机的 Claude/Codex/Gemini CLI 或 OpenAI 兼容端点（含 Ollama/LM Studio/OpenRouter）提供分层审查、引导式讲解与对话问答；GitHub token 存于系统钥匙串。以安装包形式分发，GPL-3.0。
+基于 Tauri 2（Rust + React/TypeScript）构建的桌面应用，将 PR 审查整合为单一流程：按需审查/阻塞/待合并分类的收件箱、变更地图与建议阅读顺序、diff 与讨论同屏、草稿评论跨重启保留，并可将审查提交回 GitHub。AI 部分提供变更简报、引导式审查与按 PR 对话，通过用户本机的 Claude/Codex/Antigravity/Gemini CLI 或自选 OpenAI 兼容端点执行，项目自身不托管 AI 服务。PR 数据缓存在本地 SQLite，凭据存于系统钥匙串。Hobby 版免费开源，Teams 版按用户付费提供组织级协调功能。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 走本机 CLI（Claude/Codex/Gemini）或用户自配的 OpenAI 兼容端点，diff 不经中转服务器
-- 分层审查模式：按依赖顺序将大 PR 切成多个语义层逐层阅读
-- 行内评论批量提交、per-PR 草稿与 viewed-files 跟踪
-- PR 本地 SQLite 缓存，列表离线可用
+- 收件箱按需审查、阻塞、待合并、待回复分类组织
+- 变更简报、引导式审查与 Ask AI 三种 AI 工作流
+- AI 通过本机 CLI 或自选 OpenAI 兼容端点运行，无托管 AI 服务
+- 支持 GitHub Enterprise Server 与仓库范围令牌登录
 
 ## 适用场景
 
-- 在一个桌面窗口里处理分散在多个浏览器标签的 PR 审查工作
-- 让本机 AI 带我通读大型变更并生成讲解/建议评论
-- 在不把代码发给第三方服务器的前提下做 AI 辅助审查
+- 集中管理多个仓库的 PR 审查请求与队列
+- 在本机用自选 AI 助手辅助阅读和理解大型 diff
+- 在开启 PR 前对本地分支进行审查
+- 组织内共享审查所有权、优先级与 SLA（Teams 版）
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5:  A fast, local-first desktop app for reviewing GitHub pull requests — with AI that runs on your own machine.
-> L14: Reviewly is a native desktop console (macOS, Windows, Linux) that turns PR review from a dozen browser tabs into on
-> L18: > **Local-first by design.** Your GitHub token lives in the OS keychain. AI review runs through *your* local CLI (C
+> L8:  A fast, local-first desktop workspace for reviewing GitHub pull requests with private AI and optional team coordina
+> L28: - **Private AI.** Use Claude, Codex, Antigravity, Gemini or an OpenAI-compatible endpoint you control. Reviewly doe
+> L96: |Provider|Execution model|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "volnei/reviewly 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 18 --> 34
-    line [19, 28, 30, 31, 32, 33, 33]
+    title "volnei/reviewly 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 27 --> 34
+    line [28, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 19 → 2026-12-07 33（+14）
+2026-11-08 28 → 2026-12-08 33（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4f07a5a56f38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `63e64fab6700` · [字段定义](../../DATASET.md)*

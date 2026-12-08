@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
 
-**分离编写代码与测试的 AI 测试工具：验收标准对编码代理保密**
+**从验收标准生成测试套件并驱动代码收敛的测试工具**
 
-面向开发者的 Python 测试工具，针对自包含数据处理模块（ETL、合并、计算、校验）。工作分三步：--score 在代码副本中逐个注入故障，找出未被现有测试覆盖的行为（不调用模型、免费）；--scaffold 起草验收标准 YAML（spec 代理只读 README 与 docstring，不读代码）；--tasks 由测试代理依据标准写测试，另一个看不到验收标准的编码代理修复代码副本直至通过，--take-tests 将测试拷回项目。支持 Gemini/Anthropic/OpenAI API key，可作 MCP 服务器运行（已在 VS Code 与 Claude Code 测试），也可 --install-skill 安装技能文件。限制：不适合大型既有仓库。
+qikly 是一个 Python 测试工具：先对代码副本植入故障评估现有测试盲区（--score，免费无 key），再从验收标准生成任务文件（--scaffold），由看不到验收标准的测试 agent 写 pytest 套件、由看不到标准的独立编码 agent 修复代码副本直至收敛（--tasks），可产出测试与完整审计记录。通过 MCP server 接入 VS Code 与 Claude Code，也可作为 CLI 运行。限定自包含 Python 数据变换模块，不支持大型仓库，收敛失败是正常结果；需要 GNU patch，未收敛会退出非零。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 测试代理与编码代理分离：编码代理永不接触验收标准
-- --score 注入故障评估现有测试覆盖，不调用模型、免费
-- spec 代理只读 README 与 docstrings 起草验收标准，不读代码
-- 提供 MCP 服务器模式与 Claude Code/Codex/Cursor 等 Skill 安装
+- 故障植入评分（--score）免费无 key，找出测试未覆盖的行为缺口
+- 测试与编码双 agent 信息隔离：编码 agent 永远看不到验收标准，并有 withheld 测试防止泄露
+- 三阶段流程：先从规范生成集成/系统测试，再写实现，最后生成单元测试
+- 以 MCP server 运行并提供 Claude Skill 安装
 
 ## 适用场景
 
-- 验证 AI 编码代理写的代码，不信任同一代理自写的测试
-- 为自包含 Python 模块（ETL/计算/校验）生成独立测试套件
-- 在需要独立验证的领域（汽车、医疗设备、金融）做代码收敛
+- 评估他人或 AI 写的 Python 模块的测试盲区
+- 从验收标准独立生成测试后再驱动实现收敛
+- CI 中只对 pull request 变更行做测试评分
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L105: 3. **`--tasks` runs it**, which needs an API key (Google Gemini, Anthropic or
-> L190: qikly runs as an MCP server, so an agent in
+> L130: ## Use it from your coding agent
+> L150: qikly takes the answer key away from the student. It writes a test suite from
+> L220: Gemini by default; OpenAI and Anthropic are supported. One provider per run.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gal-a/qikly 星数(近 12 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 17 --> 37
-    line [18, 19, 21, 22, 23, 24, 25, 26, 33, 34, 36, 36]
+    title "gal-a/qikly 星数(近 11 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 18 --> 37
+    line [19, 21, 22, 23, 24, 25, 26, 33, 34, 36, 36]
 ```
 
-2026-11-07 18 → 2026-12-07 36（+18）
+2026-11-08 19 → 2026-12-08 36（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `1a7e71f5e920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `767752b478d2` · [字段定义](../../DATASET.md)*

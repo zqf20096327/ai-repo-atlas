@@ -2,9 +2,9 @@
 
 ⭐ 33 · 推送 2026-11-26 · [GitHub](https://github.com/kennethleungty/kennethleungty) · 个人维护
 
-**个人数据科学与 AI 技术项目/文章策展目录（20 类）**
+**数据科学/AI 从业者的个人项目与文章作品集索引**
 
-Kenneth Leung 的个人技术作品集 README，按云计算、计算机视觉、数据库、生成式 AI 与 Agentic AI、机器学习、MLOps、NLP、负责任 AI 等 20 个类别组织，条目为文章、站点与配套仓库的链接表格，带星标标注个人偏好项目。内容为已发布教程与项目的索引，提供 Topmate 职业咨询入口与 Buy Me A Coffee 赞助链接。不含可安装的软件本体。
+Kenneth Leung 的个人技术作品集主页，以分类清单形式整理其撰写的教程文章与开源仓库链接，按 9 个类别组织：Agentic AI 与 LLM 工程、云与 MLOps、数据工程与治理、机器学习、应用数据科学、CV/NLP、数据应用与可视化、开发者工具包、认证与课程。条目多为带文章与仓库链接的项目介绍，不含安装与运行说明。提供职业指导/技术交流的联系方式与赞助入口。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@ Kenneth Leung 的个人技术作品集 README，按云计算、计算机视觉�
 
 ## 能力要点
 
-- 20 个类别组织的技术作品与文章链接目录
-- 覆盖生成式 AI/Agentic AI、MLOps、计算机视觉、NLP 等主题
-- 部分条目附配套代码仓库链接
+- 按 9 类组织的项目与文章清单，条目附文章/仓库链接
+- 覆盖 Agentic AI、MLOps、CV/NLP 等主题的教程合集
+- 包含认证备考笔记（AWS、Azure、Tableau 等）
 
 ## 适用场景
 
-- 浏览查找数据科学与 AI 领域的教程与实践项目
-- 按类别了解作者在各技术方向的作品
-- 寻找 LLM 本地推理、RAG、MLOps 流水线等主题的实现参考
+- 查找数据科学与 LLM 工程方向的学习教程
+- 浏览某位从业者的项目经历与写作内容
+- 备考 AWS/Azure ML 相关认证时找参考笔记
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L25: ## Portfolio Contents
-> L33: 8. Generative AI and Agentic AI
+> L39: |Title|Article/Site|Repo|
+> L5: - You can find my tech portfolio here (which I started building before the age of LLMs), where every project is born
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kennethleungty/kennethleungty 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
+    title "kennethleungty/kennethleungty 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b8d59b9b02c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `db7e0440c0f3` · [字段定义](../../DATASET.md)*

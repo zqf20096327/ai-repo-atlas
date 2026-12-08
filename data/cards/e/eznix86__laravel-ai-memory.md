@@ -2,9 +2,9 @@
 
 ⭐ 32 · PHP · MIT · 推送 2026-10-26 · [GitHub](https://github.com/eznix86/laravel-ai-memory) · [官网](https://packagist.org/packages/eznix86/laravel-ai-memory) · 个人维护
 
-**给 Laravel AI SDK 的 agent 记忆扩展：存储、检索与注入上下文**
+**为 Laravel AI SDK 的 Agent 提供长期记忆的 PHP 包**
 
-Laravel AI SDK 的 agentic 记忆扩展包：通过 AgentMemory Facade 存储/召回记忆，用 StoreMemory/RecallMemory 工具让 agent 自行决定存取，WithMemory 中间件在每次 prompt 前检索相关记忆并前置注入。机制上内容经 toEmbeddings() 转为向量存入 PostgreSQL pgvector，召回时按余弦相似度取候选并 rerank，支持相似度阈值、召回条数等配置。要求 PHP 8.4+、Laravel 12+ 与向量兼容数据库，提供 Pest + TestContainers 集成测试与 AgentMemory::fake() 测试替身。
+一个 Laravel 包，把 agent 的长期记忆存进一张带 pgvector 的 PostgreSQL 表：每轮对话后由队列任务用 LLM 抽取事实，按用户（或团队）隔离存储；检索时用嵌入模型按当前 prompt 召回相关记忆注入上下文；每周定时任务合并同主题记忆并归档衰减项。要求 PHP 8.4+、Laravel 12.62+/13.15+、Laravel AI SDK 1.3+、PostgreSQL、队列 worker 及支持结构化输出的 LLM 与嵌入模型。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Laravel AI SDK 的 agentic 记忆扩展包：通过 AgentMemory Facade 存储/�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- StoreMemory/RecallMemory agent 工具让模型自行决定存取记忆
-- WithMemory 中间件自动检索并前置注入相关记忆
-- pgvector 余弦相似度检索 + rerank 重排
-- AgentMemory::fake() 提供确定性 embeddings 的测试替身
+- 单张 PostgreSQL 表存储长期记忆，迁移自动添加 pgvector 扩展
+- 每轮对话后 LLM 抽取事实，LLM 判重与合并
+- RecallMemory 按嵌入向量检索记忆注入 prompt
+- 提供单元/特性/eval 三级测试方案，Memories::fake() 无需模型调用
 
 ## 适用场景
 
-- 让我的 Laravel agent 记住用户偏好与历史决策
-- 多 agent/工具协作时持久化共享事实避免重复上下文
-- 按相似度检索记忆作为 prompt 上下文注入
+- 让客服 agent 记住用户身份、偏好与工作方式
+- 为团队共享 agent 记忆（owner 指向团队）
+- 从设置页或应用事件向 agent 注入事实
 
 ## 场景标签
 
@@ -37,23 +37,21 @@ Laravel AI SDK 的 agentic 记忆扩展包：通过 AgentMemory Facade 存储/�
 
 ## 证据(README 行号)
 
-> L5: Agentic memory for Laravel AI SDK. It keeps your agent in context.
-> L11: - laravel AI SDK
-> L56: use Eznix86\AI\Memory\Tools\RecallMemory;
-> L58: use Laravel\Ai\Contracts\Agent;
+> L5: Long-term memory for agents of the Laravel AI SDK, in one PostgreSQL table.
+> L18: - Laravel AI SDK 1.3+
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eznix86/laravel-ai-memory 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-11", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-07 31 → 2026-12-07 32（+1）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `497906e37c0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c3e1edc3def2` · [字段定义](../../DATASET.md)*

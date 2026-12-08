@@ -41,6 +41,18 @@
 > L15: 把**一句话创意**变成**成片 MP4** 的单机全流程工具：
 > L22: 适用于：竖屏短剧创作、AI 叙事视频实验、低成本动画/写实短剧生产、ComfyUI 工作流工程化实践。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "richard3153/drama-studio 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `dfeccdafae8b` · [字段定义](../../DATASET.md)*

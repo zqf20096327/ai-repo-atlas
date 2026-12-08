@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VectorInstitute/vector-inference 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 109 --> 112
-    line [110, 111, 111]
+    title "VectorInstitute/vector-inference 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 110 --> 112
+    line [111, 111]
 ```
 
-2026-11-07 110 → 2026-12-07 111（+1）
+2026-11-08 111 → 2026-12-08 111（+0）
 
 
 ---

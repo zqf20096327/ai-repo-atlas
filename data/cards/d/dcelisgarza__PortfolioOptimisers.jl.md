@@ -2,16 +2,16 @@
 
 ⭐ 32 · Julia · EUPL-1.2 · 推送 2026-12-06 · [GitHub](https://github.com/dcelisgarza/PortfolioOptimisers.jl) · [官网](https://dcelisgarza.github.io/PortfolioOptimisers.jl/stable/) · 个人维护
 
-**Julia 投资组合优化库：50+风险度量与多种组合构造算法**
+**Julia 投资组合优化库：50+风险度量与层级优化**
 
-面向量化金融开发者与研究者的 Julia 组合优化库。以可组合的不可变估计器构成：先验（含四种 Black-Litterman 变体与熵池化）、超过 50 种风险度量（CVaR/EVaR/RLVaR/回撤/OWA 等）、协方差估计与去噪，优化器覆盖均值-风险、风险预算、层次风险平价、HERC、嵌套聚类优化等。基于 JuMP 构建数学规划问题，可对接任意 JuMP 支持的求解器（如 Clarabel、HiGHS），库本身不附带求解器；支持 walk-forward 与组合交叉验证及超参数搜索。为 Julia 注册包，经 Pkg 安装。README 声明内容不构成投资建议。
+面向 Julia 的投资组合优化库，组件为不可变估计器、可组合替换先验/风险度量/约束。提供均值-风险、风险预算、层级风险平价、HERC、嵌套聚类优化等优化器，50+ 风险度量（CVaR/EVaR/RLVaR、回撤类等），四种 Black-Litterman 变体与熵池化，Gerber 等协方差估计及去噪，支持预算/基数/换手等约束，基于 JuMP 构建（不自带求解器，需自行提供），支持 walk-forward 交叉验证与超参调优，离散分配可将权重转为整股数量。通过 Julia 包管理器安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | EUPL-1.2 |
+| 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 50+ 种风险度量（CVaR、EVaR、RLVaR、回撤、OWA 等）
-- 层次风险平价、HERC、嵌套聚类优化、风险预算等优化器
-- 四种 Black-Litterman 变体与熵池化观点融入
-- 基于 JuMP，可使用任意 JuMP 支持的求解器
+- 50+ 风险度量（方差、CVaR、EVaR、RLVaR、多类回撤、偏度峰度等）
+- 层级风险平价、HERC、嵌套聚类优化、风险预算等优化器
+- 四种 Black-Litterman 变体、熵池化与意见池化先验
+- 基于 JuMP，可接入任何 JuMP 支持的求解器
 
 ## 适用场景
 
-- 在 Julia 中构建最小方差或均值-风险投资组合
-- 用 Black-Litterman 或熵池化融入主观观点
-- 对组合做 walk-forward 与组合交叉验证并调参
-- 将最优权重经混合整数规划转为整股分配
+- 计算最小方差或风险预算组合权重
+- 用 Black-Litterman/熵池化引入观点做资产配置
+- walk-forward 交叉验证回测组合策略
+- 将权重按现金金额转换为整股买入方案
 
 ## 场景标签
 
@@ -38,22 +38,21 @@
 
 ## 证据(README 行号)
 
+> L3: `PortfolioOptimisers.jl` is a portfolio optimisation (portfolio optimization) library for Julia.
 > L20: - The optimisers include mean-risk, risk budgeting and relaxed risk budgeting, near-optimal centering, hierarchical
-> L21: - The library has over 50 risk measures. Among them are variance, semi-moments, mean absolute deviation, VaR, CVaR,
-> L70: We compute the returns with `prices_to_returns`. `PortfolioOptimisers.jl` builds its optimisation problems with `Ju
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dcelisgarza/PortfolioOptimisers.jl 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-07"]
-    y-axis "stars" 24 --> 33
-    line [25, 30, 31, 32, 32]
+    title "dcelisgarza/PortfolioOptimisers.jl 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-23", "2026-12-08"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32, 32]
 ```
 
-2026-11-07 25 → 2026-12-07 32（+7）
+2026-11-08 30 → 2026-12-08 32（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 low · 依据 README sha `613fea808316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `cd2eb58f59f8` · [字段定义](../../DATASET.md)*

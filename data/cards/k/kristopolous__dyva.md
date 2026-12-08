@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kristopolous/dyva) · 个人维护
 
-**动态 AI 代理：将公网扫描到的模型主机聚合成统一路由池**
+**路由到公网 Ollama/vLLM 等推理主机的动态代理**
 
-Dyva 是一个动态代理，从 Shodan、ZoomEye、Censys、hunter.how、FOFA 等来源获取 Ollama、vLLM、LM Studio、ComfyUI 等公开主机，组成模型池并以统一接口提供文本生成、嵌入、视觉、图像/视频/音乐生成、TTS 等能力，支持故障转移、上下文窗口缩放与蜜罐检测。提供模型查询语法按名称、大小、发布时间等条件切片路由池，并兼容 Ollama 客户端。通过 uvx 一行命令运行，内存占用低于 1GB；README 说明运行可能触发 CDN 蜜罐的临时封禁（约 4 天），可禁用公开扫描仅用自有主机列表。
+Dyva 是一个动态代理：从 Shodan、ZoomEye、Censys、Hunter.how、FOFA 等搜索引擎发现公开的推理主机，统一路由到 Ollama、vLLM、LM Studio、llama.cpp、ComfyUI 等多种后端，提供故障转移、上下文压缩与蜜罐检测。以模型查询语法（按名称/大小/日期切片、逗号回退、竖线池化）选取模型子集。兼容 Ollama、OpenAI、Anthropic API，可接入编码工具与桌面 agent。通过 uvx 或一键脚本安装，README 同时警示扫描公网主机可能触发 CDN 临时封禁。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Dyva 是一个动态代理，从 Shodan、ZoomEye、Censys、hunter.how、FOFA �
 
 ## 能力要点
 
-- 聚合 Shodan/ZoomEye/Censys/FOFA 等来源发现的多种本地推理与图像生成主机
-- 模型查询语法按 glob、大小、发布日期、回退链切片路由池
-- 兼容 Ollama 客户端 API，附带含聊天、图像生成、子代理、地理图等功能的前端
-- 故障转移、上下文窗口缩放与蜜罐检测/隔离机制
+- 统一路由 20 种推理后端，含 failover 与蜜罐检测
+- 模型查询语法：glob/回退/池化/按大小与日期过滤
+- 兼容 ollama、OpenAI、Anthropic 三种 API
+- 内存占用低于 300MB，支持 Linux/Windows/Mac/Android
 
 ## 适用场景
 
-- 把散落公网的闲置 GPU 主机聚合成统一推理池使用
-- 在任意应用中以查询语法指定模型池子集作为后端
-- 用自有主机列表替代公开扫描，构建私有路由服务
+- 把分散的多台本地推理主机统一成一个 API 入口
+- 在编码工具中通过 OpenAI 兼容接口调用公网推理池
+- 用查询语法按大小/日期挑选可用模型并自动回退
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理路由
 
 ## 证据(README 行号)
 
-> L6: **Dyva** is a dynamic proxy that routes to Ollama, vLLM, LM Studio, LocalAI, SGLang, KTransformers, MLX, llama.cpp, 
-> L18: Along with being so ollama-compatible the ollama client doesn't know the difference, dyva has a feature-rich front-
+> L10: **Dyva** is a dynamic proxy that routes to
+> L15: Dyva is capable of text generation, embeddings, systemone (JEV) decision models, vision, tool calling, image genera
+> L17: It's ollama, OpenAI, and Anthropic compatible so you can use it in coding harnesses, desktop agents like hermes, or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kristopolous/dyva 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 28 --> 37
-    line [29, 32, 33, 34, 36, 36]
+    title "kristopolous/dyva 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 36, 36]
 ```
 
-2026-11-07 29 → 2026-12-07 36（+7）
+2026-11-08 32 → 2026-12-08 36（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8b0fbc607cb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bf9a507d9439` · [字段定义](../../DATASET.md)*

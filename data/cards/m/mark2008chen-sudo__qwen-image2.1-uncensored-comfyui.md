@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mark2008chen-sudo/qwen-image2.1-uncensored-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 12, 13, 13]
+    title "mark2008chen-sudo/qwen-image2.1-uncensored-comfyui 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 11 --> 14
+    line [13, 12, 13, 13]
 ```
 
-2026-11-07 11 → 2026-12-07 13（+2）
+2026-11-08 13 → 2026-12-08 13（+0）
 
 
 ---

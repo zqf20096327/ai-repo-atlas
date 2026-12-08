@@ -45,12 +45,12 @@ Python 因果推断库，按研究场景（Classic RCT、CUPED、Unconfoundednes
 ```mermaid
 xychart-beta
     title "causalis-causalcraft/Causalis 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-07 24 → 2026-12-07 24（+0）
+2026-11-08 24 → 2026-12-08 24（+0）
 
 
 ---

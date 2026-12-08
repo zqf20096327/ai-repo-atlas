@@ -2,34 +2,34 @@
 
 ⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/carbon-design-system/Carbon-Monitor) · 组织维护
 
-**面向 Carbon 设计系统的 AI PR 审查器与 IBM Cloud 定时 agent 运行框架**
+**IBM Carbon 仓库的 agentic AI PR 审查与 agent 调度框架**
 
-Carbon Monitor 由两部分组成：一是 carbon-design-system/carbon 单仓的自动 PR 审查器，每个开放 PR 经 IBM Bob（默认）或 Claude 的 CLI agent 审查，Carbon 相关声明（组件 props、tokens、图标、无障碍模式）通过 Carbon MCP 服务器核验，结果以一条含内联评论与建议摘要的 GitHub review 形式发布；二是可复用的 agent 运行框架，部署在 IBM Cloud Code Engine，提供定时调度、并发运行、单次花费上限、Web 控制台、Elasticsearch 遥测与 Slack 摘要。附带 adapt-harness 技能可适配其他仓库、任务或 agent。运行审查需 IBM 网络访问（Bob）与 IBMid 认证的 Carbon MCP。
+对 carbon-design-system/carbon 与 carbon-ai-chat 的开放 PR 运行 AI CLI agent 审查：抓取开放 PR 并打包 diff，默认用 IBM Bob（或 Claude Code CLI）执行审查，Carbon 特定声明经 Carbon MCP 工具核验，结果以 inline 评论加总结的方式发回 PR，并附三级建议与四级严重度分类。同时是一个可复用的 agent 运行框架：在 IBM Cloud Code Engine 上定时并行运行、单次消费上限、Web 控制台、Elasticsearch 遥测与 Slack 摘要，另附 skill 引导用户改造成其他仓库或其他任务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- IBM Bob / Claude 双 agent 支持，一个环境变量切换，其他 CLI 需一个适配文件
-- Carbon MCP 核验 Carbon API 相关声明（code_search、docs_search 等工具）
-- IBM Cloud Code Engine 上的定时调度、花费上限、Elasticsearch 遥测与 Slack 摘要
-- adapt-harness 技能引导最多十个问题生成适配 SPEC
+- IBM Bob 与 Claude Code 双 agent，环境变量一键切换
+- 每条 Carbon 特定声明经 Carbon MCP（code_search/docs_search 等）核验
+- 定时调度、每 run 消费上限、Elasticsearch 遥测与 Slack 摘要
+- 附 carbon-monitor-adapt-harness skill，引导改造到其他仓库或任务
 
 ## 适用场景
 
-- 自动审查 Carbon Design System 仓库的开放 PR 并发布结构化评审
-- 把 harness 指向自己的仓库或其他系统（Jira、ServiceNow、数据库）定时运行 agent 任务
-- 团队通过 Slack 接收每日 PR 审查摘要，通过控制台查看花费与运行状态
+- 为 Carbon 系仓库自动审查每个开放 PR 并留下分级结论
+- 把定时运行 agent 的框架复用到自己的仓库或 Jira/ServiceNow 类任务
+- 在 Slack 与 Kibana 面板跟踪审查运行与花费
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Carbon Monitor 由两部分组成：一是 carbon-design-system/carbon 单仓的
 
 ## 证据(README 行号)
 
-> L7: Carbon Monitor is two things. It is a working reviewer for the
-> L13: instead. It is also a harness for running any agent on a schedule in IBM Cloud, with cost
-> L57: The agent is IBM Bob or Claude. Carbon Monitor is the harness around it:
+> L5: **Agentic AI pull request reviews, grounded by Carbon MCP.**
+> L10: CLI agent (IBM Bob by default, or Claude), every Carbon-specific claim (component
+> L14: instead. It is also a harness for running any agent on a schedule in IBM Cloud, with cost
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "carbon-design-system/Carbon-Monitor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 30 --> 36
-    line [31, 33, 34, 35, 35]
+    title "carbon-design-system/Carbon-Monitor 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-11-02 31 → 2026-12-07 35（+4）
+2026-11-08 33 → 2026-12-08 35（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `923750947436` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `0dcf31dbf329` · [字段定义](../../DATASET.md)*

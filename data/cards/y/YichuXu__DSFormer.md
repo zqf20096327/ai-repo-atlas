@@ -45,12 +45,12 @@ Neural Networks 2025 论文 DSFormer 的官方 PyTorch 实现：一种用于高�
 ```mermaid
 xychart-beta
     title "YichuXu/DSFormer 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-07 104 → 2026-12-07 104（+0）
+2026-11-08 104 → 2026-12-08 104（+0）
 
 
 ---

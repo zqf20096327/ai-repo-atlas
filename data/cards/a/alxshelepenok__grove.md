@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/alxshelepenok/grove) · 个人维护
 
-**面向 AI 编码代理的机器强制工作流协议，任务需可验证证据才能关闭**
+**为 AI 编码代理提供机器强制工作流协议与推理图**
 
-Grove 是一套约束 AI 编码代理的工作流协议：将项目状态组织为带类型边的推理图（Area/Goal/Work/Decision/Question/Assumption/Discovery 八类节点），以确定性不变量存储于校验和锁文件中。代理在无证据记录时无法将工作项标记为完成，未满足 Definition of Ready 的任务无法启动；状态更新通过原子化 fitness 增量进行。提供 CLI、内置 MCP 服务器、桌面应用与可即插的 agent 技能包，兼容 Claude Code、Codex、Gemini CLI、Cursor、Windsurf、Cline、GitHub Copilot 等代理。Discovery 与 Delivery 双轨并行。限制：桌面应用为实验性且未在 macOS 上测试，CLI 与 MCP 服务器为稳定接口。
+面向长周期、多会话 agent 项目的形式化工作流协议：任务需可证伪证据才能关闭，决策、假设、问题持久化在带类型边的推理图中，状态以带校验和的 lockfile 存储并由确定性不变量强制执行。通过 CLI、内置 MCP server 与 agent skill 包集成到工作区，另有实验性桌面界面（Tauri + WebGL）。`grove next`/`grove packet` 机械式路由下一步所需上下文，支持因果锥分析。AGPL 3.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Grove 是一套约束 AI 编码代理的工作流协议：将项目状态组织�
 
 ## 能力要点
 
-- 八类节点（Area/Goal/Work/Decision/Question/Assumption/Discovery 等）组成带机器可校验边的类型化推理图
-- 确定性不变量存于单一校验和锁文件：无证据不能标记完成，DoR 未满足不能开工
-- 提供 CLI（grove next/grove packet）、内置 MCP 服务器、桌面应用与 agent 技能包
-- causality cone 映射前置依赖与变更影响范围
+- 任务须附可证伪证据记录才能标记完成，防止虚假进度
+- 推理图持久化决策/假设/问题，支持跨 agent、跨客户端交接
+- grove packet 按需注入上下文并计算因果锥与脆弱度评分
+- 提供 CLI、MCP server 与 drop-in skill bundle 三种接入方式
 
 ## 适用场景
 
-- 跨会话、跨代理的长周期重构或多会话功能开发
-- 安全与合规等需要审计轨迹的工作追踪决策与假设
-- 让不同客户端/模型的代理从已验证状态接力继续任务
-- 单次提示让代理对整个代码库做 Discovery 阶段分析并构建推理图
+- 多会话长期重构时保持 agent 对项目状态的一致认知
+- 安全与合规工作需要每条结论可审计追溯
+- 一个 agent 中途停止后另一个 agent 从已验证状态续做
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L42: Works with Claude Code, Codex, Gemini CLI, Cursor, Windsurf, Cline, GitHub
+> L11:  G raph-driven R easoning O ver V erified E vidence. A formal workflow protocol designed to keep deep, long-running
 > L43: Copilot, and any other agent. **Grove includes a CLI, a built-in MCP server, and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alxshelepenok/grove 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 34, 34]
+    title "alxshelepenok/grove 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 34, 34]
 ```
 
-2026-11-07 29 → 2026-12-07 34（+5）
+2026-11-08 30 → 2026-12-08 34（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8cfff507e379` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `57b75f0cc463` · [字段定义](../../DATASET.md)*

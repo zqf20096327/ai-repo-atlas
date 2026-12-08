@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/coredipper/operon) · [官网](https://pypi.org/project/operon-ai/) · 个人维护
 
-**面向 AI agent 系统的生物学启发控制模式库**
+**为 AI Agent 系统提供类型化接口与可验证结构保证的 Python 框架**
 
-研究级 Python 库，提供可验证结构保证的 agent 控制构建块：reviewer gates、specialist swarms、skill organisms、managed_organism 等 Pattern-First API，并保留底层接线与分析层。核心机制包括：Certificate（定理名+verify_fn 外部复验）、ApprovalToken 双密钥执行、advise_topology 在运行前分析接线图风险（可观测性/路由成本/收敛深度）、双时态记忆（valid time 与 record time）。biological 母题（基因调控网络、免疫系统、代谢优先级门控、群体感应）被具体实现。通过 convergence 包适配 6 个外部 agent 框架（Swarms/DeerFlow/AnimaWorks/Ralph/A-Evolve/Scion）至统一 IR，证书可跨框架经 A2A parts 传输，并可编译到 LangGraph。自述 API 仍在演进。
+Operon 是一个受生物学结构启发的 Python 库，针对 Agent 系统的结构性失效问题（相关性幻觉、链式传递损耗、工具发现开销、无防护循环）提供形式化机制：PatternSpec 定义类型化接线图与可重放的 Certificate 义务，Realization 以严格/松弛函子实现模式并量化退化，CognitiveLightCone 结合双时间轴记忆分析多 Agent 扩展。约 65 个导出分五层组织，提供 LangGraph/A2A/DSPy 证书契约适配器，附带 7 篇论文与文档站点。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Certificate/ApprovalToken 机制：结构保证以可外部复验的证明工件形式存在
-- advise_topology 在运行前分析接线图风险（可观测性、路由成本、收敛深度）
-- 适配 6 个外部 agent 框架至统一 IR，证书经 A2A parts 跨框架传输
-- 双时态记忆支持信念状态重建（“stage X 决策时系统知道什么”）
+- PatternSpec 类型化接线图 + 可机械重放的 Certificate 义务
+- 双时间轴 BiTemporalMemory 与认知光锥分析
+- 五层架构约 65 个聚焦导出，含 ReviewerGate 等控制 motifs
+- LangGraph/A2A/GasCity/AgentFlow/DSPy 证书契约适配器
 
 ## 适用场景
 
-- 为多 agent 流水线添加带外部复验的审查门控
-- 在运行前评估 agent 接线拓扑的风险画像
-- 把现有 Swarms/LangGraph 等框架的 agent 结构纳入统一分析并跨框架迁移
-- 需要可审计决策依据的 agent 工作流（双时态记忆）
+- 为多 Agent 系统添加结构可验证的控制模式
+- 用双时间轴记忆重建过去信念状态
+- 在 LangGraph/DSPy 等框架间以证书契约移植 Agent 拓扑
 
 ## 场景标签
 
@@ -38,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L20: Operon is a library for making that structure explicit. It gives you pattern-first building blocks like reviewer ga
-> L28: - **Framework-neutral by design.** `operon_ai.convergence` adapts six external agent frameworks (Swarms, DeerFlow, 
+> L3: **Functorial pattern spaces and verifiable interfaces for reliable AI agent systems**
+> L14: Most agent systems fail structurally, not locally: correlated hallucinations slip past same-model reviewers, sequen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "coredipper/operon 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "coredipper/operon 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 33 → 2026-12-07 35（+2）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a63fa47251da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e5830f9e8457` · [字段定义](../../DATASET.md)*

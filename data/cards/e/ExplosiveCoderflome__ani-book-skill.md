@@ -46,13 +46,13 @@ Ani Book Skill 是一个安装到 Codex 的创作流程 Skill：把开书选题�
 
 ```mermaid
 xychart-beta
-    title "ExplosiveCoderflome/ani-book-skill 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-07"]
+    title "ExplosiveCoderflome/ani-book-skill 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 124 --> 128
-    line [125, 126, 127]
+    line [125, 126, 127, 127]
 ```
 
-2026-12-04 125 → 2026-12-07 127（+2）
+2026-12-04 125 → 2026-12-08 127（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L113: 把 `skills/novel-atlas/` 挂到 Agent 的 skill root（或让 Agent 直接读它的 `SKILL.md`）即可；不需要启动服务，也不调用外部模型 API。
 > L106: |`analyze`|“分析《我的书》完本”|分章、批次抽取、合并、校验、快照|`atlas/`、`index.html`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cxknotjj/chinese-novel-atlas 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b96a9d224773` · [字段定义](../../DATASET.md)*

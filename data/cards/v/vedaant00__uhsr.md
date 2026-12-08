@@ -44,13 +44,13 @@ Python 检索库，将 BM25 词法检索与 FAISS（本地）/Pinecone（云端�
 
 ```mermaid
 xychart-beta
-    title "vedaant00/uhsr 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    title "vedaant00/uhsr 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-07 21 → 2026-12-07 22（+1）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

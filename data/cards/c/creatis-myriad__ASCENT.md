@@ -44,13 +44,13 @@ ASCENT 是面向心脏超声图像分析的深度学习工具箱：对超声图�
 
 ```mermaid
 xychart-beta
-    title "creatis-myriad/ASCENT 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 49]
+    title "creatis-myriad/ASCENT 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-07 50 → 2026-12-07 49（-1）
+2026-11-08 49 → 2026-12-08 49（+0）
 
 
 ---

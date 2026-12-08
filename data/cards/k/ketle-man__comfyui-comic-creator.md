@@ -1,10 +1,10 @@
 # ketle-man/comfyui-comic-creator
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
 
-**运行在 ComfyUI 上的漫画页面制作 SPA 自定义节点**
+**基于 ComfyUI 的漫画页面制作工具：分格排版+图像编辑+AI 生成**
 
-以 ComfyUI 自定义节点形式提供的单页应用，覆盖漫画制作流程：作品/页面管理、SVG 导入或向导创建分镜模板、向格内配置图像/对话框/文本/形状/3D 姿势，输出 JPEG/PNG/WebP/SVG/PDF/EPUB。提供基于图层的画布编辑器（画笔/蒙版/填充/PSD 读写等）、字体管理、脚本管理与 OCR 文本插入。AI 部分：经 Workflow Studio 的 I2I/T2I 生成、Inpaint/Outpaint 局部重绘（Nanobanana），以及 SAM3 分割。面向使用 ComfyUI 的漫画创作者，需依赖多个联动节点获得完整功能。
+以 ComfyUI 自定义节点形式运行的漫画页面制作单页应用：支持作品/页面管理、模板分格（SVG 导入或画线分割向导）、图层式图像编辑、气泡与文字排版、字体管理、脚本管理与 3D 姿态摆 pose；AI 部分通过 ComfyUI Workflow 串联实现 I2I/T2I 生成、Inpaint/Outpaint 与基于 SAM3 的分割抠图。可输出 JPEG/PNG/WebP/SVG/PDF/EPUB。运行依赖 ComfyUI 本体，面向漫画创作者。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 分层图像编辑器与 SVG/PSD 双向支持，输出含 PDF/EPUB 共 6 种格式
-- 经 Workflow Studio 执行 I2I/T2I、Inpaint/Outpaint 生成
-- VRM/GLB 3D 姿势摆放与 3D 文字（Three.js 挤出）烧录进画面
-- 网点、集中线、背景图案等漫画专用工具与脚本管理/OCR 插字
+- 图层式编辑器：分格分割/变形、气泡、竖排文字、矢量绘图、笔压响应画笔与蒙版
+- Generate 联动按页面/单格分别设定 Positive/Negative 提示词执行 I2I/T2I 生成
+- PSD 读写保留图层结构，输出 JPEG/PNG/WebP/SVG/PDF/EPUB 并嵌入元数据
+- VRM/GLB 3D 姿态编辑与 SAM3D 人物姿态估计、SAM3 分割抠图
 
 ## 适用场景
 
-- 在 ComfyUI 内一站式排版和绘制漫画页面
-- 用 AI 生成/局部重绘填充分格画面，再进行排版与文字加工
-- 用 3D 模型摆姿势作为分格草稿或成品素材
+- 从分格模板到成稿一条龙制作漫画页面并导出 EPUB/PDF
+- 在编辑器内对单格图片做 I2I 生成或 Outpaint 扩图
+- 把 VRM 模型摆 pose 后烧录进漫画格
+- 导入 PSD/分格 SVG 模板继续排版编辑
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ketle-man/comfyui-comic-creator 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-08"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-02 30 → 2026-12-07 33（+3）
+2026-11-08 30 → 2026-12-08 33（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `2dc832c0c017` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `debe83046d1d` · [字段定义](../../DATASET.md)*

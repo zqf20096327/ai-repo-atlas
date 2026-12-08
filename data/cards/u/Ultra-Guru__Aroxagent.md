@@ -41,6 +41,18 @@
 > L87: |任一 **OpenAI 兼容端点**：OpenAI（含 o1/o3/o4-mini/gpt-5 严格推理模型）/ DeepSeek / Qwen(DashScope) / OpenRouter / Gemini OpenAI 兼
 > L114: |🖐️|**工具系统 V5**|**238 个静态注册工具**（v4 渐进披露：77 个 CORE 常驻，按需展开）+ 八层执行硬化（超时/重试/限流/熔断/追踪/批量/组合动作/环境门控）+ MCP/技能/插件动态扩展|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ultra-Guru/Aroxagent 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-07 22 → 2026-12-08 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0565f57a0754` · [字段定义](../../DATASET.md)*

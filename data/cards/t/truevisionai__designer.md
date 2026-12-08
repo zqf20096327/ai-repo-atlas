@@ -44,13 +44,13 @@ Truevision Designer 是面向自动驾驶车辆与机器人测试验证的 3D �
 
 ```mermaid
 xychart-beta
-    title "truevisionai/designer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 147 --> 150
-    line [148, 149, 149]
+    title "truevisionai/designer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 148 --> 150
+    line [149, 149]
 ```
 
-2026-11-07 148 → 2026-12-07 149（+1）
+2026-11-08 149 → 2026-12-08 149（+0）
 
 
 ---

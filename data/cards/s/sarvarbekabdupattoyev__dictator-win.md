@@ -46,13 +46,13 @@ Telegram macOS 版 Dictator 的 Windows 移植。内置 Hermes Agent 在本机�
 
 ```mermaid
 xychart-beta
-    title "sarvarbekabdupattoyev/dictator-win 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    title "sarvarbekabdupattoyev/dictator-win 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 750 --> 759
-    line [751, 758, 755]
+    line [751, 758, 755, 755]
 ```
 
-2026-12-05 751 → 2026-12-07 755（+4）
+2026-12-05 751 → 2026-12-08 755（+4）
 
 
 ---

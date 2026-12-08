@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "juemu536476849/paper-deck-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    title "juemu536476849/paper-deck-pipeline 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-08"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-04 6 → 2026-12-07 7（+1）
+2026-12-04 6 → 2026-12-08 7（+1）
 
 
 ---

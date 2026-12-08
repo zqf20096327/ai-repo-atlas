@@ -44,12 +44,12 @@ Python 库 contentmap：以网站 XML sitemap 为起点抓取页面内容，生�
 ```mermaid
 xychart-beta
     title "philippe2803/contentmap 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-07 49 → 2026-12-07 49（+0）
+2026-11-08 49 → 2026-12-08 49（+0）
 
 
 ---

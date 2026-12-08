@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fasuiker/ai-graphics-paper-writing 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
+    title "Fasuiker/ai-graphics-paper-writing 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-07", "2026-12-08"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-07 12 → 2026-12-07 14（+2）
+2026-11-08 12 → 2026-12-08 14（+2）
 
 
 ---

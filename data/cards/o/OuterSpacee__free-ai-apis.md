@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "OuterSpacee/free-ai-apis 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "OuterSpacee/free-ai-apis 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 549 --> 554
-    line [550, 553]
+    line [550, 553, 553]
 ```
 
-2026-12-06 550 → 2026-12-07 553（+3）
+2026-12-06 550 → 2026-12-08 553（+3）
 
 
 ---

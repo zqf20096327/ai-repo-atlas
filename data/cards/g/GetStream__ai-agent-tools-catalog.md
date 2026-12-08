@@ -40,6 +40,18 @@
 > L3: ## Discover a repository of tools to plug and play with your AI agents easily.
 > L7: |Tool/Toolkit|Description|Pricing|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GetStream/ai-agent-tools-catalog 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 250 --> 252
+    line [251, 251]
+```
+
+2026-12-07 251 → 2026-12-08 251（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7e94379c08f2` · [字段定义](../../DATASET.md)*

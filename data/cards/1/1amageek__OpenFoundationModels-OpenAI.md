@@ -45,12 +45,12 @@ OpenFoundationModels 框架的 OpenAI provider，让开发者通过 Apple Founda
 ```mermaid
 xychart-beta
     title "1amageek/OpenFoundationModels-OpenAI 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

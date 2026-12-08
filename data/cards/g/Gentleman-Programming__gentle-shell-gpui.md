@@ -40,6 +40,18 @@
 > L5:  The Gentle Shell desktop app: a native workspace for AI coding agents, with your terminals, files, Git and previews
 > L56: The app does not reimplement Gentle Shell. Each agent tab starts `gentle-shell --mode rpc` and talks to it over Pi'
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gentleman-Programming/gentle-shell-gpui 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 173 --> 175
+    line [174, 174]
+```
+
+2026-12-07 174 → 2026-12-08 174（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `96d4737fee25` · [字段定义](../../DATASET.md)*

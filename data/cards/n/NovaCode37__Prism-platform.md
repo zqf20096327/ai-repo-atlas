@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NovaCode37/Prism-platform 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    title "NovaCode37/Prism-platform 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-08"]
     y-axis "stars" 240 --> 243
-    line [241, 242]
+    line [241, 242, 242]
 ```
 
-2026-12-05 241 → 2026-12-07 242（+1）
+2026-12-05 241 → 2026-12-08 242（+1）
 
 
 ---

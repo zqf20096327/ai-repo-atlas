@@ -40,6 +40,18 @@ O'Reilly 图书《Data Algorithms》的配套源码仓库，覆盖 31 章加 14 
 > L12: Source code for the book **Data Algorithms** by
 > L14: distributed algorithms for data analysis, bioinformatics and machine learning,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mahmoudparsian/data-algorithms-book 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 1081 --> 1083
+    line [1082, 1082]
+```
+
+2026-12-07 1,082 → 2026-12-08 1,082（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `5fa70f27de10` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 桌面应用，通过自然语言对话调用并执行 ComfyUI 工作流
 
 ```mermaid
 xychart-beta
-    title "zeusftk/FTK_Comfyui_Agent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 185 --> 188
-    line [186, 187, 187]
+    title "zeusftk/FTK_Comfyui_Agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 186 --> 188
+    line [187, 187]
 ```
 
-2026-11-07 186 → 2026-12-07 187（+1）
+2026-11-08 187 → 2026-12-08 187（+0）
 
 
 ---

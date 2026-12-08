@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
-**面向开发者的反向 ETL 工具：用 YAML 把数仓数据同步回业务系统**
+**面向 code-first 数据栈的反向 ETL：仓库数据写回业务工具**
 
-命令行反向 ETL 工具：以 Git 仓库中版本化的 YAML 声明同步任务，将 BigQuery、Snowflake、DuckDB、PostgreSQL 等 12 种数据源的数据写入 Slack、HubSpot、Salesforce、S3 等 36 种目的地，数据直接从仓库到目的地。提供 plan/apply 审查机制（只读变更集、delete 防护、fill_empty 填充策略）、CI 集成（GitHub Actions/Dagster/Airflow）、Mermaid DAG 文档生成，以及内置 MCP server 和 Claude Code 技能让 AI 工具代写与执行同步。Apache 2.0 开源，pip 安装，自托管。
+将数据仓库中的数据激活回业务工具（Slack、HubSpot、CRM 等）的反向 ETL 命令行工具：同步以 YAML 声明并版本化在用户自己的仓库中，数据从仓库直达目的地，不经托管中转。与 dbt 工作流衔接，提供 dlt 加载→dbt 转换→drt 激活的定位；`drt plan`/`drt apply` 支持写入前审查与变更守卫（如 max_delete_pct）。提供 16 类源连接器与 38 类目的地连接器、MCP server、Claude Code skills 及 Dagster/Airflow 等调度集成，Apache 2.0 自托管，边界见 OPEN_CORE.md。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 12 种源 + 36 种目的地的反向 ETL，YAML 声明式配置
-- drt plan/apply 审查机制：只读变更集、max_delete_pct 删除防护、fill_empty 填充策略
-- 内置 MCP server 暴露 17 个工具，可由 Claude/Cursor 等 AI 客户端调用
-- 官方 Claude Code 技能（斜杠命令）生成/调试/迁移同步配置
+- YAML 声明式同步，版本化在 Git，drt plan/drt apply 写前审查与删除守卫
+- 内置 MCP server（18 个工具）与 Claude Code skills（6 个命令）
+- 13 种源连接器、38 种目的地连接器，write_policy: fill_empty 等写入策略
+- 可从 dbt manifest.json 或 Apache Ossie 语义模型脚手架生成同步文件
 
 ## 适用场景
 
-- 把 dbt 加工后的数仓模型同步回 CRM、Slack、广告平台等业务工具
-- 在 CI 流水线中以 plan 评审 + merge 后 apply 的方式执行同步
-- 让 Claude 等 AI 助手通过 MCP 生成和运行同步配置
+- 把数仓中算好的字段回填到 HubSpot/Pipedrive 等 CRM 空缺字段
+- 把数据同步到 Slack/Discord/Google Sheets 供业务团队使用
+- 在 GitHub Actions/Dagster 中以 CI 方式调度与审查数据同步
+- 通过 Claude/Cursor 等 MCP 客户端管理同步的运行与排错
 
 ## 场景标签
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "drt-hub/drt 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
+    title "drt-hub/drt 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-08"]
     y-axis "stars" 35 --> 38
-    line [37, 36, 37, 37]
+    line [36, 37, 37]
 ```
 
-2026-11-07 37 → 2026-12-07 37（+0）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `99099df09386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c7c2b74da40f` · [字段定义](../../DATASET.md)*

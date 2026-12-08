@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
-**校验项目文档一致性并为 AI agent 生成修复提示的 CLI 工具**
+**AI 辅助开发中文档漂移检测与规范校验 CLI**
 
-面向规范驱动开发（CDD）的文档校验层：检查文档声明与仓库证据是否一致（如 API-Reference 端点对照 OpenAPI spec），检测漂移，输出 CDD 成熟度评分。漂移分为机械类（docguard fix --write 自动改，无 AI）与 agent 类（diagnose 输出 AI 可执行的修复提示）。作为 GitHub Spec Kit 官方社区扩展校验 spec.md/plan.md/tasks.md 结构，另提供 MCP server（只读、Docker 镜像）、pre-commit 钩子、GitLab CI 组件与 GitHub Action。分发渠道为 npm 核心包（无安装脚本）、PyPI 薄包装（仍需 Node.js 18+）与 Homebrew。README 明确引用研究但不据此声称工具有效性。
+面向规范驱动开发（CDD）的文档强制层 CLI：以文档为唯一事实源，将文档声明与代码比对，检测漂移并按 mechanical/agent 两类标注修复方式——机械性修复由 `fix --write` 自动完成，需判断的重写以提示词交给编码 agent。提供 28 个命令、CDD 完整度评分、evidence 声明校验，分发形式覆盖 npm/PyPI/Docker（MCP server）/GitHub Action/Homebrew，并作为 GitHub Spec Kit 社区扩展集成。MIT 许可，核心为 Node.js 实现。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- diagnose→AI 修复→guard 验证的文档漂移闭环，区分机械修复与 agent 修复
-- Spec Kit 官方社区扩展，校验 spec/plan/tasks 的章节结构与 FR/SC/T ID 追溯
-- 只读 MCP server 以 GHCR 容器镜像分发，无需 Node.js
-- guard/diagnose 支持 JSON 输出并标记每个 issue 的 mechanical/agent 归属
+- diagnose→agent 修复→guard 校验的 AI 循环，每条失败转为修复提示词
+- 机械漂移由 fix --write 确定性自动修复，无需 AI
+- MCP server 只读运行于 Docker 容器，stdio 传输
+- Spec Kit 扩展：校验 spec.md/plan.md/tasks.md 的结构与 ID 追溯
 
 ## 适用场景
 
-- 在 CI/pre-commit 中拦截文档与代码漂移
-- 让编码 agent 按 diagnose 生成的提示修复过时文档
-- 校验 Spec Kit 产出的 spec.md/plan.md/tasks.md 质量
-- 为 AI agent 提供经校验的共享文档上下文
+- CI 中拦截文档与代码不一致的合并
+- 让编码 agent 按 diagnose 输出的提示词自动修文档
+- Spec Kit 项目中逐步校验规格与任务文档质量
 
 ## 场景标签
 
- · 领域:开发者工具/文档治理
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L33: DocGuard enforces **Canonical-Driven Development (CDD)** — a methodology where documentation is the source of truth
-> L135: diagnose  →  AI reads prompts  →  AI fixes docs  →  guard verifies
-> L165: DocGuard is a community extension for GitHub's **Spec Kit** framework. While Spec Kit focuses on **creating** spec
+> L5: > **The enforcement layer for Spec-Driven Development.**
+> L38: DocGuard enforces **Canonical-Driven Development (CDD)**. In CDD, the documentation is the source of truth, not an 
+> L130: - **MCP** (Claude, Cursor, any MCP client) — `claude mcp add docguard -- npx -y docguard-cli mcp`; read-only tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "raccioly/docguard 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    title "raccioly/docguard 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-11-07 32 → 2026-12-07 34（+2）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `547c6c855c00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cbc0a7ede4ac` · [字段定义](../../DATASET.md)*

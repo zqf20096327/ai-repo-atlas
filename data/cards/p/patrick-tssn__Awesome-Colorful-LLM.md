@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "patrick-tssn/Awesome-Colorful-LLM 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 130 --> 133
-    line [131, 132, 132]
+    title "patrick-tssn/Awesome-Colorful-LLM 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 131 --> 133
+    line [132, 132]
 ```
 
-2026-11-07 131 → 2026-12-07 132（+1）
+2026-11-08 132 → 2026-12-08 132（+0）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
 
-**本地实验性 RAG 实验场：调试检索质量与上下文组装**
+**本地 RAG 实验实验室：定位检索与上下文组装失败原因**
 
-面向研究者和工程师的实验性 RAG 系统，用于研究 RAG 流水线为何失败：由 DocClassify（文档分类与元数据生成）、RAGLoad（四路并行索引：ChromaDB 向量、BM25、实体共现图、Regex 动词/名词索引）、RAGChat（多轮对话 CLI，含合规过滤、翻译、查询改写、混合检索、重排、策略门控上下文组装）与 RAGChatService（OpenAI 兼容 REST API，可接入 Open WebUI）四个应用组成。每轮输出置信度指标（C_top、C_coverage 等）供调参。作者声明其为洞察工具而非日常生产级 RAG。
+定位为实验性 RAG 研究工作台（MIT 许可，状态 Experimental），围绕四个应用组成流水线：DocClassify 用 LLM 关键词抽取做文档预分类并输出可 SQL 过滤的 CSV；RAGLoad 构建 ChromDB 向量、BM25、实体共现图与正则词性四路并行索引，含合规过滤链与 7 种分块策略；RAGChat/RAGChatService 提供多轮对话与 Open WebUI 集成。每轮输出置信度分解（C_final、C_coverage 等，由 LLM judge 与静态分数动态确定，不与金标答案对比）。面向研究者、工程师与学习者，作者声明它是洞察工具而非日常生产 RAG。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 四路混合检索：向量 + BM25 + 实体图 + Regex，经加权 RRF 融合
-- 多算法合规过滤链（Regex+Levenshtein、Jaccard、BM25、KeyBERT）于存储与生成前后各运行一次
-- 逐句答案溯源（grounding）与每轮置信度指标输出
-- OpenAI 兼容 API 与 Open WebUI 集成，检索参数暴露为 Advanced Parameters
+- 每轮输出置信度分解指标，量化评估检索质量
+- 四路并行索引：向量、BM25、实体共现图、正则词性
+- 十阶段检索流水线：问题拆分、查询改写、混合检索、重排与上下文组装
+- DocClassify 支持 SQL 过滤决定哪些文档进入索引
 
 ## 适用场景
 
-- 在小语料上试验并比较 RAG 检索与分块参数，带回自己的系统
-- 调试多轮对话中的上下文组装失败与语料冲突问题
-- 通过 Open WebUI 使用本地 RAG 管线并可视化答案溯源
+- 调试多轮对话中代词漂移导致的 RAG 失败
+- 在小语料上对比不同检索策略与分块参数
+- 用置信度指标替代直觉评估检索改动效果
+- 在受限硬件上运行本地 RAG 实验
 
 ## 场景标签
 
-`RAG` `科研工具` · 领域:知识与检索
+`RAG` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L16: **RAG‑LCC is an experimental Retrieval‑Augmented Generation (RAG) lab focused on understanding and controlling retr
-> L40: Short: If you want to understand *why* your RAG fails, RAG-LCC gives you a playground to experiment with the parame
-> L48: The system is built around four applications that form a deliberate pipeline:
+> L57: **RAG‑LCC is an experimental Retrieval‑Augmented Generation (RAG) lab focused on understanding and controlling retr
+> L73: Short: If you want to understand *why* your RAG fails, RAG-LCC gives you a playground to experiment with the parame
+> L81: The system is built around four applications that form a deliberate pipeline:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HarinezumIgel/RAG-LCC 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "HarinezumIgel/RAG-LCC 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-07 34 → 2026-12-07 35（+1）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9e6b2733e763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `141e5a2bc67b` · [字段定义](../../DATASET.md)*

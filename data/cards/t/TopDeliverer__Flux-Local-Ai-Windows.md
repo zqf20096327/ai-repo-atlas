@@ -41,6 +41,18 @@
 > L17: 🩵 The optional overlay provides quick access during use. Keys can be remapped to your preferences.
 > L34: |Memory|4 GB RAM minimum; 8 GB or more recommended|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TopDeliverer/Flux-Local-Ai-Windows 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
+```
+
+2026-12-07 92 → 2026-12-08 92（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `e9aade8080fb` · [字段定义](../../DATASET.md)*

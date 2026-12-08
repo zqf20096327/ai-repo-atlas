@@ -41,6 +41,18 @@
 > L25: Native C++/CUDA ComfyUI plugin for **QuantFunc** — **the fastest diffusion model inference engine** for **MiniMax-H
 > L29: - **Drop-in ComfyUI nodes:** Native loaders for all 4 families (incl. LTX-2.5 quantized connectors & `QuantFuncVide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuantFunc/ComfyUI-QuantFunc 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 171 --> 173
+    line [172, 172]
+```
+
+2026-12-07 172 → 2026-12-08 172（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c8b1aeed64ea` · [字段定义](../../DATASET.md)*

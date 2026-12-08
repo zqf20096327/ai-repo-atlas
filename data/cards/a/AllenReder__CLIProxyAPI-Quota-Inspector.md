@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AllenReder/CLIProxyAPI-Quota-Inspector 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    title "AllenReder/CLIProxyAPI-Quota-Inspector 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-08"]
     y-axis "stars" 31 --> 34
-    line [33, 32]
+    line [33, 32, 32]
 ```
 
-2026-11-07 33 → 2026-12-07 32（-1）
+2026-11-08 33 → 2026-12-08 32（-1）
 
 
 ---

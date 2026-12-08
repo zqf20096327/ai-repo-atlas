@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abelchrispin5-glitch/Keras-Forge-CNN-Studio 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-07 56 → 2026-12-07 56（+0）
+2026-11-08 56 → 2026-12-08 56（+0）
 
 
 ---

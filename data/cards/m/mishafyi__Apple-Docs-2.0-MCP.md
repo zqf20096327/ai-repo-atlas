@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mishafyi/Apple-Docs-2.0-MCP) · [官网](https://www.npmjs.com/package/apple-docs-2.0-mcp) · 个人维护
 
-**给 AI 编程助手读 Apple 开发者文档的 MCP 服务器**
+**为 AI 助手接入 Apple 开发者文档的 MCP 服务器**
 
-通过 Model Context Protocol 向 Claude、Cursor、VS Code、Zed 等 MCP 客户端提供 Apple 开发者文档访问：API 参考、文章、示例代码、Human Interface Guidelines、App Store Connect 帮助与 2014–2026 共 1,700 场 WWDC session（含 1,416 份字幕与 715 份代码示例，离线读取）。内置 336,723 页的离线索引（search_docs_map），文档页通过单一 HTTP 客户端抓取 developer.apple.com，带缓存、限速（100 次/分钟、搜索间隔 15 秒）与重试。为 kimsungwhee/Apple-Docs-MCP 的 fork。npm 分发，无需 API key。
+基于 Model Context Protocol 的文档检索服务器，供 Claude、Cursor、VS Code、Zed 等 MCP 客户端读取 Apple 开发者文档：覆盖 API 参考、Human Interface Guidelines、App Store Connect Help、示例代码教程，以及内置离线的 1,700 场 WWDC 演讲（1,416 份带时间戳转录、715 份代码示例）。提供搜索、按名查页、整页读取、框架目录等 7 个工具；文档页实时抓取 developer.apple.com 并按 URL 缓存，请求带重试与频率控制。无需 API key 或账号，通过 npx 以 npm 包形式分发。是 Apple Docs MCP 的 fork。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 336,723 页离线 docs map，可按名称查找 API、文章、Info.plist 键与 web-service 端点
-- 1,700 场 WWDC session（2014–2026）离线可查：字幕、章节、带时间戳的代码示例
-- 文档页渲染为 Markdown，含完整签名、继承关系、平台兼容版本与弃用替代
-- 限速、重试、缓存机制，无需 API key 或账号
+- 7 个 MCP 工具：搜索、文档地图、整页 Markdown 读取、WWDC 内容检索等
+- 内置 WWDC 2014–2026 共 1,700 场演讲的转录与代码，离线可用
+- search_docs_map 离线索引 338,609 个页面标题
+- 无需 API key 或账号，npx 一条命令接入
 
 ## 适用场景
 
-- 让 Claude/Cursor 里的编程助手在写 iOS 代码前先查 Apple 官方文档
-- 通过 API 名或错误信息直接定位对应文档页
-- 查找 WWDC session 中介绍某 API 的讲解与示例代码
-- 按主题（如机器学习）浏览全部 Apple 框架目录
+- 让编码 agent 查询 Swift/SwiftUI API 文档后再写代码
+- 在 Claude Desktop 里按名称查找 Apple 框架符号或 HIG 条目
+- 离线检索 WWDC 演讲转录与示例代码
 
 ## 场景标签
 
- · 领域:开发者工具/文档接入
+ · 领域:开发者工具/文档检索
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "mishafyi/Apple-Docs-2.0-MCP 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07"]
+    title "mishafyi/Apple-Docs-2.0-MCP 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
     y-axis "stars" 25 --> 33
-    line [26, 27, 29, 30, 32]
+    line [26, 27, 29, 30, 32, 32]
 ```
 
-2026-11-07 26 → 2026-12-07 32（+6）
+2026-11-08 26 → 2026-12-08 32（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e53611cbc095` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4db42fa13973` · [字段定义](../../DATASET.md)*

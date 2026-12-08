@@ -45,13 +45,13 @@ DocTranslator 是基于 Vue 3 + Flask + MySQL/SQLite 的文档翻译 Web 应用�
 
 ```mermaid
 xychart-beta
-    title "mingchen666/DocTranslator 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-07"]
+    title "mingchen666/DocTranslator 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-12-08"]
     y-axis "stars" 284 --> 288
-    line [286, 285, 286, 287, 287]
+    line [285, 286, 287, 287]
 ```
 
-2026-11-07 286 → 2026-12-07 287（+1）
+2026-11-08 285 → 2026-12-08 287（+2）
 
 
 ---

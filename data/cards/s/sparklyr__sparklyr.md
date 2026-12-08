@@ -44,13 +44,13 @@ sparklyr 是 CRAN 上的 R 包，提供到 Apache Spark 的连接与操作接口
 
 ```mermaid
 xychart-beta
-    title "sparklyr/sparklyr 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 969 --> 973
-    line [972, 971, 970, 970]
+    title "sparklyr/sparklyr 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 969 --> 972
+    line [971, 970, 970]
 ```
 
-2026-11-07 972 → 2026-12-07 970（-2）
+2026-11-08 971 → 2026-12-08 970（-1）
 
 
 ---

@@ -45,13 +45,13 @@ smoothstone 由技能（skill）与命令行工具 stone 组成：小模型不�
 
 ```mermaid
 xychart-beta
-    title "Students-of-Local/smoothstone 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-07"]
+    title "Students-of-Local/smoothstone 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-07", "2026-12-08"]
     y-axis "stars" 81 --> 85
-    line [82, 83, 84]
+    line [82, 83, 84, 84]
 ```
 
-2026-11-26 82 → 2026-12-07 84（+2）
+2026-11-26 82 → 2026-12-08 84（+2）
 
 
 ---

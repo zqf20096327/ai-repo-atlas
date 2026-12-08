@@ -45,13 +45,13 @@ Android 应用，基于 Google LiteRT 推理引擎在手机 GPU 上本地运行 
 
 ```mermaid
 xychart-beta
-    title "Cyclenerd/android-llm-server 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 26 --> 34
-    line [27, 31, 32, 33, 33]
+    title "Cyclenerd/android-llm-server 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-07 27 → 2026-12-07 33（+6）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---

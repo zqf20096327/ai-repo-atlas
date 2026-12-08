@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mathaix/OpenClawMachines 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 59 --> 64
-    line [60, 62, 63, 63]
+    title "mathaix/OpenClawMachines 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 61 --> 64
+    line [62, 63, 63]
 ```
 
-2026-11-07 60 → 2026-12-07 63（+3）
+2026-11-08 62 → 2026-12-08 63（+1）
 
 
 ---

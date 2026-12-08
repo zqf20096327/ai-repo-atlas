@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DragonflyRobotics/Neuroxide 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 103 --> 107
-    line [104, 105, 106, 106]
+    title "DragonflyRobotics/Neuroxide 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 104 --> 107
+    line [105, 106, 106]
 ```
 
-2026-11-07 104 → 2026-12-07 106（+2）
+2026-11-08 105 → 2026-12-08 106（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlorianBruniaux/cc-copilot-bridge 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 60 --> 65
-    line [61, 63, 64, 64]
+    title "FlorianBruniaux/cc-copilot-bridge 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 62 --> 65
+    line [63, 64, 64]
 ```
 
-2026-11-07 61 → 2026-12-07 64（+3）
+2026-11-08 63 → 2026-12-08 64（+1）
 
 
 ---

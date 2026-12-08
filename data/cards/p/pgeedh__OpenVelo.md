@@ -2,34 +2,34 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/pgeedh/OpenVelo) · 个人维护
 
-**用手机视频做自行车 fitting 的开源本地姿态分析工具**
+**骑行者用 30 秒手机视频本地完成自行车 Fitting 测量**
 
-OpenVelo 是面向骑行者的开源 bike fitting 工具：读取 30 秒侧面骑行视频，用 MediaPipe Pose（可选 RTMPose）估计关节关键点，经两态 Viterbi 腿部身份跟踪、Hampel/Savitzky–Golay 清洗、鲁棒圆拟合求曲柄角、4 次谐波 Fourier 回归建模关节角随曲柄角的变化，输出膝/髋/躯干/肩/肘角度及 95% 置信区间（整圈 bootstrap），并基于骑手身高换算毫米级座垫高度调整，生成排序调整建议与 PDF 报告。全程本地运行，无账号、无云端 AI 服务。以 Python 源码提供，conda/venv + pip 安装，python app.py 启动。
+OpenVelo 是一个本地运行的自行车 fitting 分析工具：用户上传或录制 30 秒侧向踩踏视频，程序用 MediaPipe（可选 RTMPose）做姿态估计，经腿部身份追踪（Viterbi）、滤波清洗、曲柄角建模（鲁棒傅里叶回归）输出膝关节、髋、躯干等角度及 95% 置信区间，并生成排序的调整建议与 PDF 报告。全部处理在本机离线完成，无需账号、API key 或云服务。安装需 conda 或 venv 环境，通过 python app.py 启动 Web 界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 视频→姿态关键点→腿部身份跟踪→角度(θ)谐波回归的测量流水线
-- 关节角统计带 95% 置信区间（整圈 bootstrap，B=200）
-- 由骑手身高换算毫米级座垫高度调整，含座垫高度模拟器
-- 完全本地离线运行，无账号与云服务
+- 从手机视频提取关节角度并给出 95% 置信区间（stroke bootstrap）
+- 双状态 Viterbi 追踪修复左右腿标签互换
+- 内置 saddle-height simulator 与侧对比分析视频导出
+- 完全离线运行，视频与结果不出本机
 
 ## 适用场景
 
-- 在家自助测量骑行姿态关节角度作为 fitting 基线
-- 调整座垫/把立后复测对比调整前后数据
-- 导出 PDF fitting 报告存档历史记录
+- 在家自查骑行姿势，调整座垫高度后再拍视频对比
+- 为铁三训练记录并跟踪 fit 变化历史
+- 生成带骨架叠加的分析视频发给教练参考
 
 ## 场景标签
 
@@ -37,20 +37,21 @@ OpenVelo 是面向骑行者的开源 bike fitting 工具：读取 30 秒侧面�
 
 ## 证据(README 行号)
 
-> L10: **OpenVelo** turns a 30-second phone video of you pedalling into a professional bike fit. It tracks your joints, mo
+> L11: **OpenVelo** is a studio-grade bike fit from a short phone video: no fitter, no appointment, no subscription. It tr
+> L99: Each frame is processed by **MediaPipe Pose Landmarker Heavy** (33 landmarks including heel and toe, bundled in `sr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pgeedh/OpenVelo 星数(近 10 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 23 --> 37
-    line [24, 28, 29, 30, 32, 33, 34, 35, 36, 36]
+    title "pgeedh/OpenVelo 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 27 --> 37
+    line [28, 29, 30, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-07 24 → 2026-12-07 36（+12）
+2026-11-08 28 → 2026-12-08 36（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `bdd46c5b3926` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c075ada7f0ee` · [字段定义](../../DATASET.md)*

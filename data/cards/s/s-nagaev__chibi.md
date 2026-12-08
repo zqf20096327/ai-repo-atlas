@@ -2,15 +2,15 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/s-nagaev/chibi) · [官网](https://chibi.bot) · 个人维护
 
-**自托管 Telegram AI 伴侣机器人：编排多家模型执行任务**
+**自托管 Telegram AI 伴侣机器人，编排多家 AI 提供商完成任务**
 
-Chibi 是一个自托管的异步 Telegram 机器人，将多个 AI 提供商、工具与子代理编排为一个对话界面，产出代码修改、研究综述、图像/视频/音乐生成与运维任务结果。核心机制包括：按任务路由不同模型、可递归派生的并行子代理、后台异步长任务、文件系统与终端工具（带审核）、持久记忆与上下文自动摘要、MCP 扩展（GitHub/浏览器/数据库等）。需为每个提供商配置 API key，支持用户白名单与访问控制。
+Chibi 是一个自托管的异步 Telegram 机器人，将多个 AI 提供商、工具与子代理编排起来交付结果：代码修改、研究综合、媒体生成与运营任务。核心机制包括递归子代理委派、后台异步执行、文件系统与终端访问、持久记忆与上下文摘要、内置技能系统（可用 .md 文件扩展），并支持通过 MCP 接入 GitHub、浏览器、数据库等外部工具。需配置各提供商 API key，支持用户白名单与工具安全限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,40 @@ Chibi 是一个自托管的异步 Telegram 机器人，将多个 AI 提供商、
 
 ## 能力要点
 
-- 同一对话内多提供商编排，可中途切换模型并按成本/能力/速度选择
+- 跨提供商编排：可在会话中途切换模型，按任务路由
 - 递归子代理与后台异步任务执行
-- MCP 集成（GitHub、浏览器、数据库、Docker、Blender/Figma）
-- 图像/视频/音乐/语音多模态生成，支持自定义 skills 目录
+- 内置技能系统：安装包自带技能，可通过 skills_dir 中 .md 文件自定义
+- 通过 MCP 接入 GitHub、浏览器、Docker、数据库等外部工具
 
 ## 适用场景
 
-- 在 Telegram 中让子代理并行跑测试、分析失败并给出修复建议
-- 派研究代理汇总资料并定时交付综述报告
-- 生成配图与音乐等多模态内容
-- 通过 MCP 让机器人审查 PR 并更新文档
+- 在 Telegram 里让 AI 跑测试、分析失败并给出修复方案
+- 派多个子代理并行做调研，30 分钟后交付综合报告
+- 生成图像、视频与配乐并一起交付
+- 通过 MCP 让 AI 审查 PR 并更新文档
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L27: **Chibi** is an asynchronous, self-hosted **Telegram-based digital companion** that orchestrates multiple AI provid
 > L39: Chibi supports multiple providers behind a single conversation. Add one key or many - Chibi can route per task.
+> L233: ### 🔌 Extensible via MCP (Model Context Protocol)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "s-nagaev/chibi 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-07"]
+    title "s-nagaev/chibi 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-08"]
     y-axis "stars" 53 --> 58
-    line [55, 54, 56, 57, 56, 56]
+    line [54, 56, 57, 56, 56]
 ```
 
-2026-11-07 55 → 2026-12-07 56（+1）
+2026-11-08 54 → 2026-12-08 56（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `edb58cae4f84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `60fa56595012` · [字段定义](../../DATASET.md)*

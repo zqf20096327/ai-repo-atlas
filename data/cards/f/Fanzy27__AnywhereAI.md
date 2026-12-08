@@ -46,13 +46,13 @@ AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，�
 
 ```mermaid
 xychart-beta
-    title "Fanzy27/AnywhereAI 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "Fanzy27/AnywhereAI 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 6 --> 23
-    line [7, 22]
+    line [7, 22, 22]
 ```
 
-2026-12-06 7 → 2026-12-07 22（+15）
+2026-12-06 7 → 2026-12-08 22（+15）
 
 
 ---

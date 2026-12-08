@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisualFrisson/ComfyUI-OneShotMV) · 个人维护
 
-**ComfyUI 本地音乐视频生成工具：一首歌加一句话产出对嘴型 MV**
+**给音乐人和创作者：一首歌加一句话生成本地口型音乐视频**
 
-以 ComfyUI 自定义节点和 Studio 应用形式提供的本地音乐视频生成工具：读取歌曲并分析节拍、段落与分离人声/鼓轨，用 LTX-2.3 视频模型与 Krea 2 图像模型（文本编码 Gemma 3）根据一句世界观描述生成角色肖像、演唱片段与空镜，SyncNet 评分对嘴型并自动重拍不合格片段，最终按节拍剪辑并叠加鼓驱动的音频反应特效，输出 MP4、EDL 与 Final Cut Pro/Premiere XML。提供 Studio 应用、ComfyUI 工作流（Director 节点）与 Comfy SDK 脚本三种运行方式，全程本地运行开源权重模型。
+以 ComfyUI 自定义节点与内嵌 Studio 应用的形式运行：输入一首歌曲与一句世界观描述，自动分析歌曲节拍与能量段落、生成角色与分镜计划、绘制演唱者肖像，并用 LTX-2.3 逐镜头生成对口型的视频片段，经 SyncNet 评分的重拍检查后自动剪辑，输出 MP4、EDL 与 Final Cut Pro XML。提供 Studio、ComfyUI 工作流与 Comfy SDK 三种使用方式；支持 Single Artist 模式用用户照片驱动演唱者，可导入自己的图片与导出 Premiere/DaVinci 工程文件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 歌曲分析驱动分镜规划与按能量级别的剪辑策略
-- LTX-2.3 音频到视频生成对嘴型片段，SyncNet 评分自动重拍
-- 视觉检查肖像合格性（单人、性别、构图、时代一致性）并重做
-- 三种运行方式：Studio 应用、ComfyUI Director 节点、Comfy SDK 命令行
+- 三种运行方式（Studio 应用 / ComfyUI 工作流 / SDK 脚本）驱动同一套节点
+- LTX-2.3 音频到视频生成口型片段，SyncNet 评分触发重拍
+- 按歌曲能量自动剪辑并支持音频反应特效与调色后期，无需重渲染
+- 提供 demo 模式（?demo）可零渲染浏览全部界面
 
 ## 适用场景
 
-- 用一首歌和一句世界观描述生成完整对嘴型音乐视频
-- 用自己的照片或图片文件夹生成单人演唱视频
-- 在 ComfyUI 中以工作流或脚本方式自动化音乐视频制作
-- 导出 EDL/XML 到 Premiere Pro 或 DaVinci Resolve 继续剪辑
+- 为自己的歌曲快速生成本地渲染的口型 MV
+- 在 ComfyUI 工作流中定制分镜与重拍策略
+- 导出 EDL/XML 到 Premiere Pro 或 DaVinci 做精剪
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: Give OneShot MV a song and one line about the world it lives in. It listens to the song, invents a cast for that wor
-> L25: 6. LTX-2.3 turns each portrait into a clip that sings the isolated vocal.
 > L57: |The Studio (recommended)|Everyone|An app inside ComfyUI: the brief, the plan, live rendering, the result, post pro
+> L58: |The ComfyUI workflow|People who build in ComfyUI|The Director node: a song, a World and the same settings the Stud
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "VisualFrisson/ComfyUI-OneShotMV 星数(近 16 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 1 --> 38
-    line [4, 5, 7, 15, 20, 21, 22, 24, 25, 27, 29, 31, 32, 34, 35, 35]
+    title "VisualFrisson/ComfyUI-OneShotMV 星数(近 15 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 2 --> 38
+    line [5, 7, 15, 20, 21, 22, 24, 25, 27, 29, 31, 32, 34, 35, 35]
 ```
 
-2026-11-02 4 → 2026-12-07 35（+31）
+2026-11-08 5 → 2026-12-08 35（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `a0f5bebdc7bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f71921b2b0eb` · [字段定义](../../DATASET.md)*

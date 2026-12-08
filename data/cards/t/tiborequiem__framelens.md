@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tiborequiem/framelens 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "tiborequiem/framelens 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 3 --> 39
-    line [6, 36]
+    line [6, 36, 36]
 ```
 
-2026-12-06 6 → 2026-12-07 36（+30）
+2026-12-06 6 → 2026-12-08 36（+30）
 
 
 ---

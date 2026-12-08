@@ -2,9 +2,9 @@
 
 ⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
 
-**团队级 AI 模型统一网关：一个端点聚合多供应商**
+**团队级 AI 模型统一网关：一个端点接入多家模型供应商**
 
-自托管的 AI 模型网关，将 OpenAI、Anthropic、DeepSeek 等多家上游供应商聚合为一个 OpenAI / Anthropic 兼容端点，团队成员只需更改 base_url 即可在 Claude Code、Cursor 等客户端使用。功能包括协议双向转换、按团队分配模型的智能路由、Fusion 多模型并发与裁判综合、实时统计、Key 管理与轮换、代理池、计费与权限分层、沙箱插件系统。需 Node.js 与 PostgreSQL，提供一键包、Docker 与源码三种部署方式，GPL-3.0 许可。
+CrewRouter 是可自托管的 AI 模型网关，把 OpenAI、Anthropic、Gemini、DeepSeek 等上游供应商聚合为一个 OpenAI / Anthropic / Gemini 兼容端点，团队成员使用网关下发的 Key 调用，供应商密钥保留在网关内。提供协议自动转换、按团队路由、Fusion 多模型并发裁判、用量统计与计费、Key 管理与代理池。支持 Personal / Team 两种 Edition（初始化后固定）。通过一键包、Docker 或 Node.js 源码部署，依赖 PostgreSQL ≥ 14，并提供 Desktop 安装包、npm 发布的 TypeScript SDK 与 CLI。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多供应商聚合为单一 OpenAI/Anthropic 兼容端点，协议双向转换
-- Fusion 模式：同一请求并发多模型并由裁判模型综合
-- API Key 管理：时间调度、模型绑定、动态轮换、密钥对成员不可见
-- 沙箱插件框架与插件商店，中英双语国际化
+- 聚合多供应商为一个 OpenAI / Anthropic / Gemini 兼容端点，只需改 base_url
+- 协议双向自动转换：Gemini 客户端可调其它上游，OpenAI/Anthropic 客户端可调 Gemini 上游
+- Fusion 模式并发多模型并由裁判模型综合回答
+- 团队权限、限额计费、Key 调度与插件商店
 
 ## 适用场景
 
-- 团队统一管理多家模型供应商的访问与密钥
-- 在 Claude Code / Cursor 等工具中只改 base_url 接入网关
-- 按团队分配模型、限额与计费，追踪请求量、Token 与成本
+- 为团队统一发放模型访问 Key，隐藏供应商密钥
+- 让 Claude Code、Cursor 等客户端只改 base_url 即可接入多供应商
+- 统计各模型、Key、时间的请求量、Token 与成本
+- 通过代理池与密钥轮换管理跨境上游访问
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L15: **团队级 AI 模型统一网关** · OpenAI / Anthropic 双协议 · 自托管
-> L29: CrewRouter 把多家上游模型供应商收成 **一个 OpenAI / Anthropic 兼容端点**。团队成员只拿网关下发的 Key，用 Claude Code、Codex、Cursor、OpenCode、Cherry S
-> L35: - [x] **多供应商聚合** — OpenAI、Anthropic、DeepSeek 等，一个端点全部接入
+> L5:  一个 API 端点，接入所有 AI 模型。
+> L37: CrewRouter 把多家上游模型供应商收成 **一个 OpenAI / Anthropic / Gemini 兼容端点**。团队成员只拿网关下发的 Key，用 Claude Code、Codex、Cursor、OpenCode
+> L43: - [x] **多供应商聚合** — OpenAI、Anthropic、Gemini、DeepSeek 等，一个端点全部接入
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BloretCrew/CrewRouter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "BloretCrew/CrewRouter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-07 34 → 2026-12-07 35（+1）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d45de64490eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `fb293d93afe3` · [字段定义](../../DATASET.md)*

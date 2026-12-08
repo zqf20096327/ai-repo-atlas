@@ -1,10 +1,10 @@
 # liyupi/awesome-vibe-coding-websites
 
-⭐ 455 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
+⭐ 455 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 组织维护 · 中文 README
 
-**面向网站开发者的 AI 生成网站模板与提示词清单**
+**AI 生成的网站模板库：421 套带提示词的 vibe coding 模板**
 
-收录 420 个网站模板与 1013 个由 15 个 AI 模型生成的在线演示，每个模板附原始提示词与 DESIGN.md，可粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具中复现同类站点。按落地页、SaaS、作品集、电商、仪表盘等 10 类组织，并提供同一提示词在两个模型间的对比展示。站点采用 React、Tailwind CSS、Three.js、Vite 等前端栈。模板库托管在 VibeFather 上浏览，许可证为 CC BY-NC 4.0。
+开源的 vibe coding 网站模板库，收录 421 个原创模板与 1,014 个可在线预览的 demo，由 15 个 AI 模型（MiniMax、GLM、GPT、Gemini、Claude、Kimi、Grok、DeepSeek 系列）生成。每个模板附带构建该 demo 的完整提示词与 DESIGN.md，用户替换其中的变量后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具即可复现同类站点。按站点类型分为落地页、SaaS、作品集、电商、仪表盘、3D/游戏等类别，并提供同一提示词由两个模型生成的对比展示。许可为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 420 个模板与 1013 个在线演示，均附精确提示词与 DESIGN.md
-- 15 个 AI 模型（MiniMax、GLM、GPT、Gemini、Claude、Kimi、Grok、DeepSeek）生成
-- 同一提示词由两个模型分别生成的对比展示（54 组模型对比）
-- 按落地页/SaaS/电商/仪表盘等 10 个类别组织
+- 421 个模板均附带构建所用的精确提示词与 DESIGN.md
+- 1,014 个 demo 在线可预览，桌面与移动端均已核验
+- 54 组同提示词双模型对比展示
+- 模板使用 React、Tailwind CSS、Three.js、Vite 等真实前端技术栈
 
 ## 适用场景
 
-- 找一套已测试过的提示词让 AI 编码工具生成落地页或 SaaS 站点
-- 对比不同 AI 模型对同一前端提示词的产出差异
-- 为作品集、电商页、仪表盘等项目寻找模板起点
+- 找一套已测试过的提示词作为新网站项目的起点
+- 对比不同 AI 模型在同一前端提示词下的输出差异
+- 快速搭建落地页、SaaS 官网、作品集或仪表盘原型
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L9:  420 original website templates and 1,013 live demos built by AI coding agents — each with the exact prompt and a DE
-> L20: **Awesome Vibe Coding Websites** is a free, open library of 420 original vibe coding website templates and 1,013 li
+> L7:  Awesome Vibe Coding Websites
+> L20: **Awesome Vibe Coding Websites** is a free, open library of 421 original vibe coding website templates and 1,014 li
+> L22: It's made for developers, designers, indie hackers and anyone who builds websites with AI. Browse by site type, sty
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "liyupi/awesome-vibe-coding-websites 星数(近 20 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "liyupi/awesome-vibe-coding-websites 星数(近 21 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 0 --> 499
-    line [10, 16, 17, 18, 19, 83, 96, 104, 141, 303, 340, 370, 383, 385, 404, 418, 436, 441, 446, 455]
+    line [10, 16, 17, 18, 19, 83, 96, 104, 141, 303, 340, 370, 383, 385, 404, 418, 436, 441, 446, 455, 455]
 ```
 
-2026-11-13 10 → 2026-12-07 455（+445）
+2026-11-13 10 → 2026-12-08 455（+445）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `87dd36f46324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4783549e6d4f` · [字段定义](../../DATASET.md)*

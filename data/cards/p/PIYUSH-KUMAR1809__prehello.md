@@ -46,13 +46,13 @@ prehello 扫描仓库与用户级 agent 配置，统计 Claude Code、Cursor、C
 
 ```mermaid
 xychart-beta
-    title "PIYUSH-KUMAR1809/prehello 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "PIYUSH-KUMAR1809/prehello 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-02 3 → 2026-12-07 4（+1）
+2026-11-08 4 → 2026-12-08 4（+0）
 
 
 ---

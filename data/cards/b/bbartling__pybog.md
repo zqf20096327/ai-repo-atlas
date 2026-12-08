@@ -44,13 +44,13 @@ PyBog 是一个 Python 库，将 Niagara kitControl 线图构建为带类型校�
 
 ```mermaid
 xychart-beta
-    title "bbartling/pybog 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "bbartling/pybog 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-12-06 17 → 2026-12-07 18（+1）
+2026-12-06 17 → 2026-12-08 18（+1）
 
 
 ---

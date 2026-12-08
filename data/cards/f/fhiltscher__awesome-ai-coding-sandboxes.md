@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
 
-**面向 AI 编程 agent 的沙箱/隔离方案安全态势清单**
+**为运行 AI 编码代理代码的沙箱做安全分级策展清单**
 
-策展型 awesome 清单：收录 38 个用于运行 AI 编程 agent（Claude Code、Codex、OpenHands 等）代码的沙箱方案，按安全态势排序——隔离层级（microVM/gVisor/容器/进程）、出站网络管控（deny-default/allowlist/configurable）与密钥处理（brokered/env-in），以对比矩阵呈现并附数据分析。每个单元格可溯源至项目自身文档，矩阵数据由 CI 从单一 JSON 源生成。另列 VM/容器/进程/文件系统与 WebAssembly 四类未入矩阵项目；声明仅读文档不做渗透测试。
+按安全姿态优先组织的沙箱方案策展清单，收录约 40 个条目，用于隔离运行 AI 编码代理生成的代码。以隔离层级（microVM/gVisor/容器/进程）、出站流量控制强度、凭据处理方式（brokered/env-in）三维构建对比矩阵，每个单元格溯源至项目自身文档，并附结构化数据由 CI 校验。清单另按微虚拟机、容器/gVisor、进程与命名空间三类补充未入矩阵的开源项目，声明不评测冷启动与吞吐。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 38 个沙箱方案的对比矩阵：隔离层级、出站管控、密钥处理、许可证
-- 矩阵数据由 CI 从 sandboxes.json 单一数据源生成，防止漂移
-- 单元格标注来源为项目自身文档，无文档处标 ? 不猜测
-- 按 microVM、容器/gVisor、进程/命名空间、文件系统/Wasm 四类组织
+- 按隔离层级、出站控制、凭据处理三维组织的对比矩阵
+- 每个矩阵单元格溯源至项目自身文档，缺失处标注 ? 而非猜测
+- 矩阵数据由 CI 重新生成并比对，防止结构化数据漂移
+- 明确声明仅读文档不做渗透测试，不测量冷启动/吞吐/定价
 
 ## 适用场景
 
-- 为 AI 编程 agent 选型运行其生成代码的沙箱
-- 按出站网络与密钥暴露风险筛选隔离方案
-- 了解沙箱生态中默认拒绝出站方案的分布情况
+- 为 AI 编码代理选择代码执行沙箱方案
+- 按出站流量默认拒绝与凭据托管需求筛选候选
+- 了解沙箱隔离技术（Firecracker/gVisor/Landlock 等）生态分布
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Coding Sandboxes Awesome
 > L3: > A curated list of sandboxing and isolation solutions for running the code of autonomous **AI coding agents** (Clau
-> L11: ## Comparison matrix
 > L18: |Project|Isolation|Egress control|Secrets|Self-host / Managed|State|License|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fhiltscher/awesome-ai-coding-sandboxes 星数(近 9 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 26 --> 36
-    line [27, 28, 29, 31, 32, 33, 34, 35, 35]
+    title "fhiltscher/awesome-ai-coding-sandboxes 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 27 --> 36
+    line [28, 29, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 27 → 2026-12-07 35（+8）
+2026-11-08 28 → 2026-12-08 35（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `09a49091026d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3cb5ed48cae8` · [字段定义](../../DATASET.md)*

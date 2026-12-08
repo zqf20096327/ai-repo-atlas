@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ThewindMom/151-trading-strategies) · 个人维护
 
-**面向量化开发者的 151 交易策略 FastAPI 实现（68 个非期权策略）**
+**量化研究者：以 REST API 实现 68 个非期权交易策略**
 
-以 FastAPI 实现论文《151 Trading Strategies》（Kakushadze & Serur, 2018）中 68 个非期权交易策略的 REST API 服务：覆盖股票、ETF、固定收益、指数、波动率、外汇、大宗商品、期货、结构化产品、可转债、加密货币与宏观等 16 类资产，每个策略对应一个 POST 端点；其中少量策略使用机器学习方法（KNN、ANN、情绪分析）。明确排除需期权数据的策略（第 2 节全部及 6.3/7.4/7.5/13.2）。通过 pip 安装依赖并用 uvicorn 启动，自带 Swagger 文档。适用于量化研究与策略原型验证。
+基于 FastAPI 的交易策略 API 服务，将《151 Trading Strategies》一书中 68 个非期权策略实现为 REST 端点，覆盖股票、ETF、固定收益、指数、波动率、外汇、大宗商品、期货、结构化产品、可转债、加密货币与宏观共 12 个类别。安装后经 uvicorn 启动，提供 /docs 自动文档与 Python requests 调用示例。期权类策略（第 2 章等）明确排除。README 未提供数据源、回测与实盘说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 68 个非期权策略按 16 类资产组织为 REST 端点
-- FastAPI 自带交互式 API 文档（/docs）
-- 少量策略采用机器学习方法（KNN、ANN、情绪分析）
-- 明确列出不实现的期权类策略清单
+- 68 个非期权策略实现为 POST REST 端点，覆盖 12 个资产类别
+- KNN 与 ANN/情感分析两个机器学习类策略端点
+- FastAPI 自动 API 文档（/docs）
+- 策略描述以 Kakushadze & Serur (2018) 论文为例源
 
 ## 适用场景
 
-- 快速调用论文中的交易策略进行量化研究验证
-- 为量化原型系统提供统一的策略计算后端
-- 按资产类别浏览并测试动量、套利、均值回归等策略
+- 以 HTTP 调用方式获取特定交易策略的信号输出
+- 查阅各资产类别策略端点并对照原论文理解
+- 作为自建量化服务的策略端点框架
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: FastAPI implementation of non-options trading strategies from the paper "151 Trading Strategies" by Zura Kakushadze 
+> L3: FastAPI implementation of non-options trading strategies, using 151 Trading Strategies by Zura Kakushadze and Juan A
 > L41: |POST /stocks/knn|3.17 Machine Learning (KNN)|
 > L145: |POST /crypto/ann|18.2 ANN (Neural Network)|
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "ThewindMom/151-trading-strategies 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 21 --> 34
-    line [22, 28, 29, 30, 31, 32, 33, 33]
+    title "ThewindMom/151-trading-strategies 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 22 → 2026-12-07 33（+11）
+2026-11-08 28 → 2026-12-08 33（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 low · 依据 README sha `ca138ac69ebe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5975e41b1215` · [字段定义](../../DATASET.md)*

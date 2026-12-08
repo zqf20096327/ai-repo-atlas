@@ -44,13 +44,13 @@ TypeScript 实现的 Model Context Protocol 服务器，供 AI 助手向 ntfy.sh
 
 ```mermaid
 xychart-beta
-    title "gitmotion/ntfy-me-mcp 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-19", "2026-12-04", "2026-12-07"]
+    title "gitmotion/ntfy-me-mcp 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-04", "2026-12-07", "2026-12-08"]
     y-axis "stars" 75 --> 80
-    line [76, 77, 78, 79]
+    line [76, 77, 78, 79, 79]
 ```
 
-2026-11-07 76 → 2026-12-07 79（+3）
+2026-11-08 76 → 2026-12-08 79（+3）
 
 
 ---

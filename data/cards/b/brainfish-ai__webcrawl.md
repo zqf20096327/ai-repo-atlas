@@ -45,12 +45,12 @@ Webcrawl 是一个本地网页抓取工具，通过 MCP server 和 Agent Skills�
 ```mermaid
 xychart-beta
     title "brainfish-ai/webcrawl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-07"]
+    x-axis ["2026-12-02", "2026-12-08"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-07 15（+0）
+2026-12-02 15 → 2026-12-08 15（+0）
 
 
 ---

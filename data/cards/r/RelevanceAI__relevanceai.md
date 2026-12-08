@@ -44,13 +44,13 @@ Relevance AI 官方 Python SDK：通过客户端接入 Relevance AI 平台（需
 
 ```mermaid
 xychart-beta
-    title "RelevanceAI/relevanceai 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 284 --> 288
-    line [285, 286, 287, 287]
+    title "RelevanceAI/relevanceai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 285 --> 288
+    line [286, 287, 287]
 ```
 
-2026-11-07 285 → 2026-12-07 287（+2）
+2026-11-08 286 → 2026-12-08 287（+1）
 
 
 ---

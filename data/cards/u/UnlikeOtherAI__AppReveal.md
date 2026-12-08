@@ -2,9 +2,9 @@
 
 ⭐ 35 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/UnlikeOtherAI/AppReveal) · 组织维护
 
-**给 LLM agent 控制原生应用的调试期 MCP server**
+**调试版内嵌 MCP 服务器，让 LLM agent 检查与控制原生应用**
 
-嵌入 iOS/macOS/Android/Flutter/React Native/Windows 应用的调试专用 MCP server：应用调用 AppReveal.start() 后在本地网络启动 HTTP 服务并经 mDNS 广播，外部 agent 通过 MCP 工具读取屏幕/元素/视图树、应用状态、导航栈、网络流量、日志与 WebView DOM，并执行点击、输入、滚动、批量操作等控制。各平台在 release 构建中零代码路径，MCP 请求需会话令牌，仅限本地网络/回环。提供 npm 安装的 CLI 用于服务发现与 MCP 请求。
+以框架/库形式嵌入 iOS、macOS、Android、Flutter、React Native 及 Windows 应用的 debug 构建，应用内启动 MCP HTTP 服务器并通过 mDNS 在局域网广播，供外部 MCP 客户端（Claude、SDK、curl 等）调用工具。工具覆盖 UI 检查与操作（元素树、点击、输入、截图、导航）、应用状态与诊断（状态快照、导航栈、feature flags、网络流量、日志）、WebView DOM 检查与交互，以及批量操作。代码仅编译进 debug 构建，release 构建无痕；MCP POST 需会话令牌，仅限本地网络。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 跨 6 类平台共享同一 MCP 工具面（UI/状态/诊断/WebView DOM/批量操作）
-- mDNS 广播 _appreveal._tcp，agent 自动发现或直连 localhost
-- release 构建零生产足迹（#if DEBUG / debugImplementation / __DEV__ 守卫）
-- token 高效的 DOM 查询工具（get_dom_summary/get_dom_text 等）
+- 跨平台 MCP 工具集：UI 操作、状态快照、导航栈、网络流量、日志诊断
+- WebView DOM 检查与 CSS 选择器交互，含省 token 的摘要类查询
+- 批量操作工具支持单次调用执行多步并按时序延迟
+- 代码仅进 debug 构建，release 无生产足迹；会话令牌鉴权、敏感头脱敏
 
 ## 适用场景
 
-- 让 LLM agent 像 Playwright 一样驱动我的原生调试构建做 UI 自动化
-- 开发调试时读取应用状态、网络流量与日志做问题排查
-- agent 测试混合 WebView 应用时直接查询和操作页面 DOM
+- 让 LLM agent 调试与自动化测试移动/桌面原生应用
+- 读取应用运行时状态、feature flags 与网络请求排障
+- 对含 WebView 的应用做结构化 DOM 级检查与交互
+- 用 CLI 发现局域网内 MCP 服务并发送 MCP 请求
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L7: Debug-only in-app MCP server for iOS, macOS, Android, Flutter, React Native, and Windows app stacks. Lets LLM agents
 > L20: 1. App calls `AppReveal.start()` in a debug build
-> L274: There is now a dedicated AppReveal CLI in CLI/README.md for discovering `_appreveal._tcp` services, listing availa
+> L284: - MCP POST requests require a generated per-session token; unauthenticated `GET /health` is available for diagnost
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "UnlikeOtherAI/AppReveal 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-02", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-07 34 → 2026-12-07 35（+1）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bbe0bfbe30fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `476569061994` · [字段定义](../../DATASET.md)*

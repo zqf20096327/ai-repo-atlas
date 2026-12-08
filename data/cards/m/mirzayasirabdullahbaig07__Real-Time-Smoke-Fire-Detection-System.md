@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirzayasirabdullahbaig07/Real-Time-Smoke-Fire-Detection-System 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-07"]
-    y-axis "stars" 23 --> 29
-    line [24, 27, 28, 27, 27]
+    title "mirzayasirabdullahbaig07/Real-Time-Smoke-Fire-Detection-System 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-08"]
+    y-axis "stars" 26 --> 29
+    line [27, 28, 27, 27]
 ```
 
-2026-11-07 24 → 2026-12-07 27（+3）
+2026-11-08 27 → 2026-12-08 27（+0）
 
 
 ---

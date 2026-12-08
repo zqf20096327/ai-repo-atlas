@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Onyxoacolander/ai-image-upscaler 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "Onyxoacolander/ai-image-upscaler 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 175 --> 179
-    line [178, 176]
+    line [178, 176, 176]
 ```
 
-2026-12-06 178 → 2026-12-07 176（-2）
+2026-12-06 178 → 2026-12-08 176（-2）
 
 
 ---

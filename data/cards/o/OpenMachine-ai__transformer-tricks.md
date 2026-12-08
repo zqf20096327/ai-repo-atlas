@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenMachine-ai/transformer-tricks 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 233 --> 238
-    line [234, 236, 237, 237]
+    title "OpenMachine-ai/transformer-tricks 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 235 --> 238
+    line [236, 237, 237]
 ```
 
-2026-11-07 234 → 2026-12-07 237（+3）
+2026-11-08 236 → 2026-12-08 237（+1）
 
 
 ---

@@ -39,6 +39,18 @@
 
 > L16: **V — the carrier** is a persona layer for OpenCode: a named primary agent with a locked voice, a two-line reply he
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "e2sy/opencode 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-07 8 → 2026-12-08 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `992cab0d11b7` · [字段定义](../../DATASET.md)*

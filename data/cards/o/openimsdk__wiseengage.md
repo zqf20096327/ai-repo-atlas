@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "openimsdk/wiseengage 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 156 --> 159
-    line [158, 157, 157]
+    title "openimsdk/wiseengage 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
 ```
 
-2026-11-07 158 → 2026-12-07 157（-1）
+2026-11-08 157 → 2026-12-08 157（+0）
 
 
 ---

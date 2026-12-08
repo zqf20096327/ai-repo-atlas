@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "apimarthu2fpeug/ollama-alternatives 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 50 --> 83
-    line [52, 81, 81]
+    title "apimarthu2fpeug/ollama-alternatives 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
 ```
 
-2026-11-07 52 → 2026-12-07 81（+29）
+2026-11-08 81 → 2026-12-08 81（+0）
 
 
 ---

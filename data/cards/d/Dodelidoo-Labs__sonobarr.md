@@ -44,13 +44,13 @@ Flask + Socket.IO 自托管应用：读取 Lidarr 曲库中的艺人，调用 La
 
 ```mermaid
 xychart-beta
-    title "Dodelidoo-Labs/sonobarr 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 380 --> 385
-    line [384, 382, 381, 381]
+    title "Dodelidoo-Labs/sonobarr 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 380 --> 383
+    line [382, 381, 381]
 ```
 
-2026-11-07 384 → 2026-12-07 381（-3）
+2026-11-08 382 → 2026-12-08 381（-1）
 
 
 ---

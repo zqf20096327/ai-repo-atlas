@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "calchiwo/ExplainThisRepo 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    title "calchiwo/ExplainThisRepo 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-08"]
     y-axis "stars" 87 --> 90
-    line [88, 89]
+    line [88, 89, 89]
 ```
 
-2026-12-04 88 → 2026-12-07 89（+1）
+2026-12-04 88 → 2026-12-08 89（+1）
 
 
 ---

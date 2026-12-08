@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vasikmansuri/universal-calling-agent-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 3 --> 14
-    line [4, 13, 13]
+    title "vasikmansuri/universal-calling-agent-toolkit 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-07 4 → 2026-12-07 13（+9）
+2026-11-08 13 → 2026-12-08 13（+0）
 
 
 ---

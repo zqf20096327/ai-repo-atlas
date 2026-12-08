@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "frank-luongt/faos-skills-marketplace 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 34 --> 41
-    line [35, 38, 39, 40, 40]
+    title "frank-luongt/faos-skills-marketplace 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40, 40]
 ```
 
-2026-11-07 35 → 2026-12-07 40（+5）
+2026-11-08 38 → 2026-12-08 40（+2）
 
 
 ---

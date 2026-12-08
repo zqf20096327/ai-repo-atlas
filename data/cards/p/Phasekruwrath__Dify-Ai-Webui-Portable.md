@@ -40,6 +40,18 @@
 > L9: Dify Ai Webui is a portable 64-bit Windows package for users who want an AI web UI with local settings and optional 
 > L29: 💚 The self-contained x64 archive is intended for Windows 10 and Windows 11. Steam and standalone launches are suppo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Phasekruwrath/Dify-Ai-Webui-Portable 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
+```
+
+2026-12-07 92 → 2026-12-08 92（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4c6b86380575` · [字段定义](../../DATASET.md)*

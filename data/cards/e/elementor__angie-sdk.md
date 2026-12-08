@@ -46,12 +46,12 @@ Elementor 维护的 TypeScript SDK，用于为 WordPress AI 助手 Angie 创建�
 ```mermaid
 xychart-beta
     title "elementor/angie-sdk 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-07 28 → 2026-12-07 28（+0）
+2026-11-08 28 → 2026-12-08 28（+0）
 
 
 ---

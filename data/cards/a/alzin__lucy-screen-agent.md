@@ -46,13 +46,13 @@ Flutter/Kotlin 编写的 Android 应用，通过语音指令驱动 GUI 自动化
 
 ```mermaid
 xychart-beta
-    title "alzin/lucy-screen-agent 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 9 --> 14
-    line [10, 12, 13, 13]
+    title "alzin/lucy-screen-agent 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-07 10 → 2026-12-07 13（+3）
+2026-11-08 12 → 2026-12-08 13（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NadirAliOfficial/mt5-lstm-gbpusd-bot 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    title "NadirAliOfficial/mt5-lstm-gbpusd-bot 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 16, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-07 16 → 2026-12-07 16（+0）
+2026-11-08 15 → 2026-12-08 16（+1）
 
 
 ---

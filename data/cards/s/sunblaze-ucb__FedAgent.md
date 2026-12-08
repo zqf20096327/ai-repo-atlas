@@ -45,13 +45,13 @@ FedAgent 是用于 LLM agent 联邦强化学习训练的 Python 库：在 verl 0
 
 ```mermaid
 xychart-beta
-    title "sunblaze-ucb/FedAgent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-21", "2026-12-07"]
+    title "sunblaze-ucb/FedAgent 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-07", "2026-12-08"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-07 21 → 2026-12-07 23（+2）
+2026-11-08 21 → 2026-12-08 23（+2）
 
 
 ---

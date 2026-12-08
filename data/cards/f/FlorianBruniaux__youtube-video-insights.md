@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlorianBruniaux/youtube-video-insights 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-07"]
+    title "FlorianBruniaux/youtube-video-insights 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-15", "2026-12-08"]
     y-axis "stars" 22 --> 26
-    line [24, 23, 24, 25, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-11-07 24 → 2026-12-07 25（+1）
+2026-11-08 23 → 2026-12-08 25（+2）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abineshabee/Sing-Language-Detection 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 40 --> 45
-    line [41, 44, 44]
+    title "Abineshabee/Sing-Language-Detection 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-07 41 → 2026-12-07 44（+3）
+2026-11-08 44 → 2026-12-08 44（+0）
 
 
 ---

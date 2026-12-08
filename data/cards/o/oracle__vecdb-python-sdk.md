@@ -46,13 +46,13 @@ Oracle 官方发布的 Python SDK，将向量搜索、嵌入与 RAG 能力接入
 
 ```mermaid
 xychart-beta
-    title "oracle/vecdb-python-sdk 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
-    y-axis "stars" 69 --> 74
-    line [70, 72, 73, 73]
+    title "oracle/vecdb-python-sdk 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
+    y-axis "stars" 71 --> 74
+    line [72, 73, 73]
 ```
 
-2026-11-07 70 → 2026-12-07 73（+3）
+2026-11-08 72 → 2026-12-08 73（+1）
 
 
 ---

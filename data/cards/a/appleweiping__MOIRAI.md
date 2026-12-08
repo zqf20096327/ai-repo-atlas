@@ -42,6 +42,18 @@
 > L9: While single-pass novel scripts and flat RAG pipelines can draft plausible isolated scenes, multi-chapter generation
 > L65: |**Delivery Surfaces**|CLI or notebook script|TUI + headless CLI|Studio + CLI + Agent skill|Desktop/Web Markdown ID
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "appleweiping/MOIRAI 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
+```
+
+2026-12-07 131 → 2026-12-08 131（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `bca3115e80b9` · [字段定义](../../DATASET.md)*

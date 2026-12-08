@@ -44,13 +44,13 @@ LangGraph.js 的空项目模板：核心逻辑在 src/agent/graph.ts 中实现�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/new-langgraphjs-project 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 74 --> 79
-    line [75, 77, 78, 77, 77]
+    title "langchain-ai/new-langgraphjs-project 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 76 --> 79
+    line [77, 78, 77, 77]
 ```
 
-2026-11-07 75 → 2026-12-07 77（+2）
+2026-11-08 77 → 2026-12-08 77（+0）
 
 
 ---

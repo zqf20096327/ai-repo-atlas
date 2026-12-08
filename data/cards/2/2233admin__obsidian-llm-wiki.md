@@ -46,13 +46,13 @@ LLM Wiki 将团队原始资料目录（raw/）编译为 Obsidian wiki：生成�
 
 ```mermaid
 xychart-beta
-    title "2233admin/obsidian-llm-wiki 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 35 --> 40
-    line [36, 38, 39, 39]
+    title "2233admin/obsidian-llm-wiki 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 37 --> 40
+    line [38, 39, 39]
 ```
 
-2026-11-07 36 → 2026-12-07 39（+3）
+2026-11-08 38 → 2026-12-08 39（+1）
 
 
 ---

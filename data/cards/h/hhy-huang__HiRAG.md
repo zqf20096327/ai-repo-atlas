@@ -44,13 +44,13 @@ HiRAG 是论文《Retrieval-Augmented Generation with Hierarchical Knowledge》�
 
 ```mermaid
 xychart-beta
-    title "hhy-huang/HiRAG 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 551 --> 557
-    line [556, 555, 553, 552, 553, 553]
+    title "hhy-huang/HiRAG 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 551 --> 556
+    line [555, 553, 552, 553, 553]
 ```
 
-2026-11-07 556 → 2026-12-07 553（-3）
+2026-11-08 555 → 2026-12-08 553（-2）
 
 
 ---

@@ -44,13 +44,13 @@ TensorFlow 生态下的模型公平性评测与可视化工具：面向二分类
 
 ```mermaid
 xychart-beta
-    title "tensorflow/fairness-indicators 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 356 --> 360
-    line [357, 358, 359, 359]
+    title "tensorflow/fairness-indicators 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 357 --> 360
+    line [358, 359, 359]
 ```
 
-2026-11-07 357 → 2026-12-07 359（+2）
+2026-11-08 358 → 2026-12-08 359（+1）
 
 
 ---

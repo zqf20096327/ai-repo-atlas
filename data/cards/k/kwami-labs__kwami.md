@@ -45,13 +45,13 @@ Kwami 是一个运行在浏览器的 TypeScript ESM 库，用于构建 3D AI 伴
 
 ```mermaid
 xychart-beta
-    title "kwami-labs/kwami 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "kwami-labs/kwami 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-07 49 → 2026-12-07 50（+1）
+2026-11-08 50 → 2026-12-08 50（+0）
 
 
 ---

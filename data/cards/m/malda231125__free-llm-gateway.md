@@ -45,12 +45,12 @@ OpenAI 兼容的 LLM 网关，聚合 Google、Groq、Cerebras、Mistral、NVIDIA
 ```mermaid
 xychart-beta
     title "malda231125/free-llm-gateway 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 9 --> 19
-    line [10, 16, 17, 18]
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18, 18]
 ```
 
-2026-11-07 10 → 2026-12-07 18（+8）
+2026-11-08 16 → 2026-12-08 18（+2）
 
 
 ---

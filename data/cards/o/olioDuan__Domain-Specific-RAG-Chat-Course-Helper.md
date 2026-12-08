@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olioDuan/Domain-Specific-RAG-Chat-Course-Helper 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-07 83 → 2026-12-07 83（+0）
+2026-11-08 83 → 2026-12-08 83（+0）
 
 
 ---

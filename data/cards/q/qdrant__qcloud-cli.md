@@ -44,13 +44,13 @@ Qdrant 官方维护的 CLI，用于在终端中管理 Qdrant Cloud 的集群、�
 
 ```mermaid
 xychart-beta
-    title "qdrant/qcloud-cli 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 19 --> 23
-    line [20, 22, 22]
+    title "qdrant/qcloud-cli 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-07 20 → 2026-12-07 22（+2）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

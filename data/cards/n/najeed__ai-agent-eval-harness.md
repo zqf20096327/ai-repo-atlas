@@ -45,13 +45,13 @@ AgentV 是面向企业业务工作流的多 agent 评测与验证 harness（Mult
 
 ```mermaid
 xychart-beta
-    title "najeed/ai-agent-eval-harness 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 43 --> 49
-    line [44, 46, 47, 48, 48]
+    title "najeed/ai-agent-eval-harness 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48, 48]
 ```
 
-2026-11-07 44 → 2026-12-07 48（+4）
+2026-11-08 46 → 2026-12-08 48（+2）
 
 
 ---

@@ -4,7 +4,7 @@
 
 **贝叶斯优化资源策展清单：教程、书籍、库与论文**
 
-由个人维护的贝叶斯优化资源聚合清单，按教程、书籍、软件库、论文分组组织。软件部分收录 Ax、BoTorch、Trieste 等 20 余个库及 Optuna、Hyperopt 等相关 HPO 工具；论文部分按综述、基础、代理模型设计、采集函数、高维等主题排列成阅读清单，并附入门路径建议（教程→书→库）。另有 web 版本与 unmaintained.md 归档不再维护的库。
+由 Richard Cornelius Suwandi 维护的贝叶斯优化资源清单，按入门路径（教程→书籍→软件库）与资源类型组织：收录 Ax、BoTorch、SMAC3 等活跃维护的 BO/HPO 库、Optuna 等相关工具、领域专用库，以及按 Surveys、Foundations、Surrogate Design、Acquisition Functions、High-Dimensional 等问题设置分组的论文阅读列表，并维护 archived 包的单独清单。提供 GitHub 与网页两个版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 软件条目覆盖 20 余个活跃维护的 BO 库与相关 HPO 工具
-- 论文按综述/基础/代理设计/采集函数/高维等主题组织为阅读清单
-- 提供入门路径建议：教程→书籍→库（如 Ax 与 BoTorch 的定位差异）
-- 不再维护的库单独归档于 unmaintained.md
+- 按教程→书籍→库的入门顺序组织内容
+- 收录 20+ 个活跃维护的贝叶斯优化软件库
+- 论文按问题设置（代理模型设计、采集函数、高维等）分组
+- 维护与主线分离的 unmaintained 包清单
 
 ## 适用场景
 
-- 入门贝叶斯优化时按清单选择教程与教材
-- 为项目选型时对比可用的 BO 库
-- 按主题阅读采集函数、高维等方向的经典与新论文
+- 为调参任务挑选贝叶斯优化库
+- 系统学习贝叶斯优化的教程与论文路径
+- 查找特定问题设置（高维/多保真/约束）的相关方法
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L7: A curated list of Bayesian optimization resources, maintained by Richard Cornelius Suwandi.
-> L41: - Ax - Adaptive experimentation platform on top of BoTorch, with constraints, multi-objective, and mixed spaces.
+> L11: ## Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "richardcsuwandi/awesome-bo 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-16", "2026-11-28", "2026-12-07"]
+    title "richardcsuwandi/awesome-bo 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28", "2026-12-07", "2026-12-08"]
     y-axis "stars" 29 --> 35
-    line [30, 31, 32, 33, 34]
+    line [30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-07 30 → 2026-12-07 34（+4）
+2026-11-08 30 → 2026-12-08 34（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0ee84be76c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0ec4444910c8` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ MethodCraft 系列：三个 Skill Creator（learning/design/build），各自通
 
 ```mermaid
 xychart-beta
-    title "balancegsr/skill-creators 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 15 --> 24
-    line [16, 20, 21, 22, 23, 23]
+    title "balancegsr/skill-creators 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23, 23]
 ```
 
-2026-11-07 16 → 2026-12-07 23（+7）
+2026-11-08 20 → 2026-12-08 23（+3）
 
 
 ---

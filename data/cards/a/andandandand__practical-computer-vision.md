@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "andandandand/practical-computer-vision 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 203 --> 206
-    line [205, 204, 204]
+    title "andandandand/practical-computer-vision 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 203 --> 205
+    line [204, 204]
 ```
 
-2026-11-07 205 → 2026-12-07 204（-1）
+2026-11-08 204 → 2026-12-08 204（+0）
 
 
 ---

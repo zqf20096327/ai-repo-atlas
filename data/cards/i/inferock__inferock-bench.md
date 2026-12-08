@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "inferock/inferock-bench 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 108 --> 112
-    line [109, 111, 111]
+    title "inferock/inferock-bench 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 110 --> 112
+    line [111, 111]
 ```
 
-2026-11-07 109 → 2026-12-07 111（+2）
+2026-11-08 111 → 2026-12-08 111（+0）
 
 
 ---

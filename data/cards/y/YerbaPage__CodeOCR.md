@@ -45,13 +45,13 @@ ISSTA 2026 论文 'Seeing is Coding' 的官方实现：研究将源码渲染为�
 
 ```mermaid
 xychart-beta
-    title "YerbaPage/CodeOCR 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 35
-    line [32, 34, 34]
+    title "YerbaPage/CodeOCR 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-07 32 → 2026-12-07 34（+2）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---

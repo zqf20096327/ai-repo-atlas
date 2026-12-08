@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/brcampidelli/chimera-agent) · 个人维护
 
-**多模型融合、可自我治理的自托管 AI agent**
+**自托管的多模型协作 AI agent：多模型回答并合成，可跨会话记忆**
 
-开源（Apache-2.0）自主 agent，Python 3.11-3.13，处于 alpha 阶段。核心机制：对难题同时询问多个模型，由一个模型比较答案、合成器合并输出；可跨会话存储用户告知的事实并沉淀为可复用技能；高风险动作经过安全检查，不可信代码可在断网容器中运行（容器隔离为可选项）。支持作为消息应用 bot 部署、7×24 服务器运行，通过单一接口接入托管或本地模型。README 明确声明：累积学习未显示出可测量的任务提升，七次预注册实验无显著效应并撤回过一次阳性结果；安全层为启发式污点追踪而非真实数据流。附预注册基准测试（SWE-bench 局部切片等），并公示失败与撤回记录。
+基于 Python 3.11-3.13 的自托管 agent：对困难问题同时询问多个模型，由一个模型比较答案、再由合成器生成综合回复；支持跨会话存储用户告知的事实、把重复任务转为可复用技能，并可自主规划、使用工具、编辑文件、运行测试，仅保留通过的变更。风险动作先经安全检查，不可信代码可在可选的网络隔离容器中运行。通过 PyPI 安装，可运行于消息应用 bot、服务器部署与桌面应用；README 明确标注为 alpha，并声明学习机制尚未被证实提升任务效果。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多模型并发作答＋模型比较＋合成器合并的融合机制
-- 事实跨会话存储与重复任务转为可复用技能（学习效果无显著证据，项目自行声明）
-- 风险动作安全检查、破坏性操作需确认、可选断网容器沙箱
-- 以真实 diff 与 A/B 结果为门控的自我进化步骤，附预注册基准与撤回记录
+- 多模型询问+模型比较+合成器生成单一回答，按需触发以控制成本
+- 自主完成目标：拆解、使用工具、编辑文件、运行测试并保留通过的变更
+- 跨会话事实存储与可复用技能机制（可选）
+- prompt injection 防御层默认开启，附带基准与 null result 公开发布
 
 ## 适用场景
 
-- 自托管一个可接入多种托管/本地模型的自主 agent
-- 让它代为执行目标：拆解任务、编辑文件、跑测试，仅保留通过的改动
-- 作为消息应用 bot 或 7×24 服务器服务运行
-- 查看带置信区间的诚实基准与撤回记录以评估项目成熟度
+- 自托管一个多模型协作的对话助手与任务执行 agent
+- 把消息应用接入 24/7 运行的 AI bot
+- 让 agent 自主修改代码并自行验证后提交变更
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `编码 Agent` · 领域:Agent 开发
+`聊天机器人` `编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L23: For hard questions, Chimera asks **several** AI models at once; a model compares their answers,
-> L43: - 🧠 **Several models, one answer.** For tough questions, Chimera asks several models the same thing, lets one model
+> L28: Give it a goal and it plans, uses tools, checks its own work, and keeps only what actually works.
 > L44: - 🚀 **It does the work, not just talk.** Give it a goal. It breaks it down, uses tools, edits files, runs the tests
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "brcampidelli/chimera-agent 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-16", "2026-11-27", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-27", "2026-12-08"]
     y-axis "stars" 28 --> 33
     line [29, 30, 32, 32]
 ```
 
-2026-11-07 29 → 2026-12-07 32（+3）
+2026-11-08 29 → 2026-12-08 32（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b62d02cb6393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9af808ddb7de` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 36 · 推送 2026-11-13 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
 
-**给 AI agent 注入 UX 专业能力的五个 SKILL.md 技能文件**
+**给 AI 编码代理注入 UX 专业能力的 5 个 SKILL.md 技能文件**
 
-由 uxuiprinciples.com 维护的 agent 技能包：五个 SKILL.md 文件分别做界面评估（195 条研究原则）、UX 反模式检测、AI/LLM 界面审查（61 条原则）、流程检查与编码会话 UX 上下文注入，兼容 Cursor、Windsurf、kx、Claude Code 及任何读取 SKILL.md 的框架。技能仅依赖 LLM 推理即可运行；配置 UXUI_API_KEY（付费计划，$19/年起）可解锁原则编码、2,300+ 学术引用、严重度分级与修复方案等增强输出。flow-checker 需 API key。安装方式为复制 SKILL.md 到项目根目录。
+以 SKILL.md 形式分发的五个技能，让读取该格式的代理框架获得界面评估、UX 反模式检测、AI/LLM 界面审计、流程检查与编码会话注入 UX 上下文的能力。基础功能仅依赖 LLM 推理即可运行；设置 UXUI_API_KEY 后输出增强内容：195 条原则编码、2,400+ 学术引用、严重度分级与修复配方，API key 随 Principles Library 订阅（$59/年）提供。技能通过 curl 复制文件方式安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五个 SKILL.md 技能：评估/反模式检测/AI 界面审查/流程检查/编码上下文注入
-- 无 API key 也可用 LLM 推理运行（flow-checker 除外）
-- API key 解锁 195 条原则编码、2,300+ 学术引用与修复方案
-- 兼容任何读取 SKILL.md 的 agent 框架
+- 5 个 SKILL.md：界面评估、反模式检测、AI 界面审计、流程检查、vibe coding 顾问
+- 基于 6 部分 195 条 UX/UI 原则分类体系（含 Part 5 的 61 条 AI 原生原则）
+- 无 key 时仅靠 LLM 推理运行；有 key 解锁原则编码、引用与修复配方
+- 配套 MCP 服务器与 Cursor/Claude Code/Windsurf 上下文包（免费）
 
 ## 适用场景
 
-- 让 Cursor/Claude Code 等编码 agent 在生成组件时带上 UX 上下文
-- 对现有界面做基于研究原则的 UX 评估与反模式检测
-- 审查 AI/LLM 产品的界面设计
+- 让 Claude Code/Cursor 在生成组件前获得 UX 原则上下文
+- 对现有界面做可用性与可访问性审计
+- 检查 AI/LLM 产品界面的 61 条专项原则合规情况
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L7: Five SKILL.md files that inject UX expertise into AI agents. Works with Cursor, Windsurf, kx, Claude Code, and any f
-> L15: |Skill|Description|API Required|
-> L62: The skills reference the uxuiprinciples 6-part taxonomy:
+> L9: Each skill runs on LLM inference alone. Add a `UXUI_API_KEY` to unlock enriched output: principle codes, 2,400+ acad
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "uxuiprinciples/agent-skills 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 25 --> 37
-    line [26, 30, 31, 32, 33, 34, 35, 36]
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 29 --> 37
+    line [30, 31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-07 26 → 2026-12-07 36（+10）
+2026-11-08 30 → 2026-12-08 36（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `21eb11b29dd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cbd5fa9a355d` · [字段定义](../../DATASET.md)*

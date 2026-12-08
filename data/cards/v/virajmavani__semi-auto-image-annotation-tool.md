@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "virajmavani/semi-auto-image-annotation-tool 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 595 --> 597
     line [596, 596]
 ```
 
-2026-11-07 596 → 2026-12-07 596（+0）
+2026-11-08 596 → 2026-12-08 596（+0）
 
 
 ---

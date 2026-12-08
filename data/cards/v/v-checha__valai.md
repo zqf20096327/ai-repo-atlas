@@ -46,12 +46,12 @@ TypeScript schema 验证库，针对 LLM 输出、function calling 与结构化�
 ```mermaid
 xychart-beta
     title "v-checha/valai 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-07 22 → 2026-12-07 22（+0）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

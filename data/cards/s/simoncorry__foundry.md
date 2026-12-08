@@ -44,13 +44,13 @@ Foundry 是一套由 20 个 markdown 命令文件组成的 agent 流程，运行
 
 ```mermaid
 xychart-beta
-    title "simoncorry/foundry 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 40 --> 50
-    line [41, 48, 49, 49]
+    title "simoncorry/foundry 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 47 --> 50
+    line [48, 49, 49]
 ```
 
-2026-11-07 41 → 2026-12-07 49（+8）
+2026-11-08 48 → 2026-12-08 49（+1）
 
 
 ---

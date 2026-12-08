@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bpauli/gccli) · 个人维护
 
-**面向 Garmin Connect 的命令行工具，附 AI 助手技能**
+**面向 Garmin 用户的终端 CLI，AI 助手可驱动**
 
-用 Go 编写的 Garmin Connect CLI：覆盖活动、健康数据、身体成分、训练计划、设备、装备、目标徽章、营养、社交、高尔夫等命令面，输出 JSON/TSV 供脚本使用；支持多账号、浏览器 SSO 与 headless 登录、OAuth token 自动刷新、OS keyring 凭据存储、429/5xx 重试策略。仓库附带 SKILL.md 格式的 agent 技能，可使 Claude Code、Codex、Hermes、OpenClaw 等 AI 助手以自然语言驱动该 CLI，含自由文本力量训练记录的引导流程。安装途径为 Homebrew 或 Go 源码构建。
+用 Go 编写的 Garmin Connect 命令行客户端，覆盖活动下载/上传、健康数据、身体成分、训练、课程、设备、装备、目标、社交等接口，JSON/TSV 输出便于脚本化。凭据存于系统密钥环，token 自动刷新，429/5xx 重试。附带 SKILL.md 格式的 agent skill，使 Claude Code、Codex、Hermes、OpenClaw 等助手能用自然语言驱动 CLI，并支持 Garmin 中国域名。安装提供 Homebrew 与源码构建（Go 1.26+）。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 覆盖 Garmin Connect 活动/健康/训练/设备/装备等完整命令面的 CLI
-- JSON/TSV 输出，--json 输出在主版本内保持稳定
-- OS keyring 凭据存储、多账号、token 自动刷新与重试策略
-- 内置 SKILL.md agent 技能，供 Claude Code/Codex/Hermes/OpenClaw 以自然语言调用
+- 附带 SKILL.md agent skill，兼容 Claude Code/Codex/Hermes/OpenClaw
+- JSON-first 输出，主版本内保持稳定，适合脚本与 agent 解析
+- OAuth token 存于系统密钥环，自动刷新，支持 headless 与 MFA 登录
+- 覆盖活动、健康、训练、设备、装备、社交等完整命令面
 
 ## 适用场景
 
-- 用脚本或命令行批量导出和管理我的 Garmin 健康与运动数据
-- 让 AI 助手通过对话查询睡眠、下载跑步记录或记录力量训练
-- 在服务器上无浏览器环境访问 Garmin Connect 数据
+- 在终端查询和下载 Garmin 活动（FIT/GPX/TCX）
+- 让 AI 助手用自然语言记录训练、查询睡眠数据
+- 管理多个 Garmin 账户与设备设置
+- 自动化同步健康数据到自有脚本
 
 ## 场景标签
 
- · 领域:健康/运动数据工具
+ · 领域:健康健身/开发者工具
 
 ## 证据(README 行号)
 
 > L10: Fast, script-friendly CLI for Garmin Connect. Access activities, health data, body composition, workouts, courses, 
 > L34: - **Agent-ready** - ships a bundled agent skill (`skills/gccli/`) that plugs into AI assistants like Claude Code, C
+> L117: The skill uses the portable `SKILL.md` format (frontmatter + Markdown) and works with any agent runtime that suppo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bpauli/gccli 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-22", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-08"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-07 31 → 2026-12-07 33（+2）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f51e8c68619c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a64481f1f01f` · [字段定义](../../DATASET.md)*

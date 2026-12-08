@@ -44,13 +44,13 @@ Android 端应用，接收视觉 LLM 下发的指令并执行屏幕操作，可�
 
 ```mermaid
 xychart-beta
-    title "Android-PowerUser/ScreenOperator 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "Android-PowerUser/ScreenOperator 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-11-07 14 → 2026-12-07 16（+2）
+2026-11-08 15 → 2026-12-08 16（+1）
 
 
 ---

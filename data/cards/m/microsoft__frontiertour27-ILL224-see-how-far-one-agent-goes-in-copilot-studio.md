@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的 ILL224 课程配套仓库，面向课程学员�
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-07"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-08"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-06 10 → 2026-12-07 12（+2）
+2026-11-07 10 → 2026-12-08 12（+2）
 
 
 ---

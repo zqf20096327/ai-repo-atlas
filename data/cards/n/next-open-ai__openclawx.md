@@ -45,12 +45,12 @@ OpenClawX 是 Electron + Vue + Fastify 构建的桌面 Agent 工作台：用户�
 ```mermaid
 xychart-beta
     title "next-open-ai/openclawx 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-04", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
     y-axis "stars" 54 --> 57
     line [56, 55, 55]
 ```
 
-2026-11-07 56 → 2026-12-07 55（-1）
+2026-11-08 56 → 2026-12-08 55（-1）
 
 
 ---

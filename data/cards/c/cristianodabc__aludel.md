@@ -46,12 +46,12 @@ Aludel 是面向 Elixir 应用的 Phoenix 原生 LLM 评测工作台，将提示
 ```mermaid
 xychart-beta
     title "cristianodabc/aludel 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-07 41 → 2026-12-07 41（+0）
+2026-11-08 41 → 2026-12-08 41（+0）
 
 
 ---

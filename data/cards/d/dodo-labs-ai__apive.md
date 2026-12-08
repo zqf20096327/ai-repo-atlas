@@ -41,6 +41,18 @@
 > L35:  document is split into source passages. Agents search them over MCP by
 > L143: Apive sits between the systems where your team writes things down and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dodo-labs-ai/apive 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 105 --> 107
+    line [106, 106]
+```
+
+2026-12-07 106 → 2026-12-08 106（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2e499c181194` · [字段定义](../../DATASET.md)*

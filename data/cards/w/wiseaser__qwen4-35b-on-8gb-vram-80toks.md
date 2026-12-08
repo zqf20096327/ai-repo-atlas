@@ -41,6 +41,18 @@
 > L24: 8 GB of VRAM is the hard constraint: the weights do not fit, so all 256 experts stay in host
 > L58: Day-to-day decode lands around 70 tok/s and stays there in real long-context tasks. The 87.1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wiseaser/qwen4-35b-on-8gb-vram-80toks 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-07 43 → 2026-12-08 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `032660ba5252` · [字段定义](../../DATASET.md)*

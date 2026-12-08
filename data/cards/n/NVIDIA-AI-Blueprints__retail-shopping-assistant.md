@@ -45,13 +45,13 @@ NVIDIA 发布的零售购物顾问参考蓝图：基于 LangChain Deep Agents（
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-AI-Blueprints/retail-shopping-assistant 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 102 --> 112
-    line [103, 108, 109, 110, 111, 111]
+    title "NVIDIA-AI-Blueprints/retail-shopping-assistant 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 107 --> 112
+    line [108, 109, 110, 111, 111]
 ```
 
-2026-11-07 103 → 2026-12-07 111（+8）
+2026-11-08 108 → 2026-12-08 111（+3）
 
 
 ---

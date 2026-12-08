@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "technamooz/technamooz-free-Ai 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 7 --> 39
-    line [9, 36, 37, 37]
+    title "technamooz/technamooz-free-Ai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 35 --> 38
+    line [36, 37, 37]
 ```
 
-2026-11-02 9 → 2026-12-07 37（+28）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---

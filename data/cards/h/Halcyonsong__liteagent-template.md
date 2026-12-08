@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Halcyonsong/liteagent-template 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
+    title "Halcyonsong/liteagent-template 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 51, 51]
+    line [50, 51, 51]
 ```
 
-2026-11-07 51 → 2026-12-07 51（+0）
+2026-11-08 50 → 2026-12-08 51（+1）
 
 
 ---

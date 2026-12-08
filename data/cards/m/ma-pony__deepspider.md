@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ma-pony/deepspider 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 19 --> 25
-    line [20, 24, 24]
+    title "ma-pony/deepspider 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-07 20 → 2026-12-07 24（+4）
+2026-11-08 24 → 2026-12-08 24（+0）
 
 
 ---

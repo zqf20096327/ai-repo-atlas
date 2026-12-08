@@ -41,6 +41,18 @@
 > L13: * `intc`: intc的核心功能部分, config manager和dataclass的核心，项目实际运行中只会依赖这一部分
 > L31: 除了用于`config`，`intc`还可以直接作为`dataclass`使用，它可以将我们使用`intc`定义的`dataclass`转化为`json schema`用于如`LLM`的数据类型约束，还可以对如`LLM`返回值在内
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cstsunfu/intc 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-07 28 → 2026-12-08 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5fedb76f284e` · [字段定义](../../DATASET.md)*

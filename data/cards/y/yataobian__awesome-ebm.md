@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yataobian/awesome-ebm 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 400 --> 403
-    line [401, 402, 402]
+    title "yataobian/awesome-ebm 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 401 --> 403
+    line [402, 402]
 ```
 
-2026-11-07 401 → 2026-12-07 402（+1）
+2026-11-08 402 → 2026-12-08 402（+0）
 
 
 ---

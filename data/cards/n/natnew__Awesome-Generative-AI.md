@@ -2,9 +2,9 @@
 
 ⭐ 33 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/natnew/Awesome-Generative-AI) · [官网](https://generative-ai-hub.gitbook.io/awesomegenerativeai/) · 个人维护
 
-**生成式 AI 资源策展清单：教程、工具、平台分类导航**
+**生成式 AI 资源清单：为学习者聚合工具、项目与教程**
 
-由 NatNew 与贡献者维护的生成式 AI 主题 awesome 清单：收录入门指南、生成式 AI 概念解读（McKinsey/Gartner/Nvidia 等文章链接）、教育课程、精选项目、交互体验、信息图等栏目；并按类别组织工具列表，涵盖 Agent 构建平台、AI 原生 IDE 与编辑器、AI 安全与红队工具、文章、语音生成器、自动化工具及最佳实践。条目为表格化整理，标注平台、提供方、适用场景与关键特性。面向生成式 AI 的学习者和选型者。
+以 awesome-list 形式组织生成式 AI 领域资源，按类别列出 agent 平台、AI IDE、安全评测工具、教程、文章、音频生成工具与自动化工具等条目，每条附来源与描述；另含 What is Generative AI 定义汇编、信息图与社区贡献入口。内容为链接与表格式的目录展示，不含可运行代码，无安装步骤。面向初学者到进阶学习者，以及寻找工具与学习路径的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Agent 平台、AI IDE、AI 安全、语音生成、自动化等类别组织的资源清单
-- 收录教育课程（OpenAI Academy、DeepLearning.AI、LangChain Academy 等）
-- 生成式 AI 概念解读与信息图等入门材料
-- 近期新增条目跟踪（LangGraph、Inspect AI、DSPy、RAGAS 等）
+- 按类别组织的生成式 AI 资源列表（agent 平台、IDE、安全、文章等）
+- 聚合多机构对生成式 AI 的定义与教程链接
+- 信息图与图像类工具条目
+- 接受社区贡献并定期更新条目
 
 ## 适用场景
 
-- 初学者系统了解生成式 AI 概念与入门路径
-- 按类别查找 Agent 构建平台或 AI 编码工具
-- 查找 AI 安全与红队测试工具和最佳实践
+- 为进入生成式 AI 领域查找学习资料与课程
+- 按类别浏览 agent 平台与 AI 编码工具选型线索
+- 查找 AI 安全与红队测试相关工具与框架
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L24: **Awesome-Generative-AI** is your go-to open source repository for exploring the dynamic and creative world of gene
-> L137: ## Awesome Generative AI List
+> L25: **Awesome-Generative-AI** is your go-to open source repository for exploring the dynamic and creative world of gene
+> L138: ## Awesome Generative AI List
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "natnew/Awesome-Generative-AI 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `99c436be1b76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3b9b0b979678` · [字段定义](../../DATASET.md)*

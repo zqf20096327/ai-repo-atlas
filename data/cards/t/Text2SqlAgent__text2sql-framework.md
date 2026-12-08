@@ -45,13 +45,13 @@ Python SDK：不预做模式检索、不用 RAG 或语义层，将单个 execute
 
 ```mermaid
 xychart-beta
-    title "Text2SqlAgent/text2sql-framework 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 161 --> 165
-    line [162, 163, 164, 164]
+    title "Text2SqlAgent/text2sql-framework 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 162 --> 165
+    line [163, 164, 164]
 ```
 
-2026-11-07 162 → 2026-12-07 164（+2）
+2026-11-08 163 → 2026-12-08 164（+1）
 
 
 ---

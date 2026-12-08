@@ -45,13 +45,13 @@ NextCRM 是一个自托管 CRM，数据存于用户自己的 PostgreSQL 数据�
 
 ```mermaid
 xychart-beta
-    title "pdovhomilja/nextcrm-app 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07"]
+    title "pdovhomilja/nextcrm-app 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-08"]
     y-axis "stars" 745 --> 751
-    line [746, 749, 750]
+    line [746, 749, 750, 750]
 ```
 
-2026-12-02 746 → 2026-12-07 750（+4）
+2026-12-02 746 → 2026-12-08 750（+4）
 
 
 ---

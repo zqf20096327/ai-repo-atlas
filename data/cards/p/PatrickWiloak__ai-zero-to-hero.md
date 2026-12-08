@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/PatrickWiloak/ai-zero-to-hero) · [官网](https://ai.noblerworks.com/) · 组织维护
 
-**免费 AI 学习资源库：156 篇论文白话解读 + 学习/应用/治理指南**
+**免费 AI 学习资源库：156 篇论文通俗解读 + 31 篇科普讲解**
 
-Nobler Works 维护的 AI 知识仓库，由六大指南板块组成：Learn（按受众的学习路径与基础概念）、AI at Work（按角色划分的实践手册与团队推广）、Build（动手项目如聊天机器人、RAG、MCP agent）、Tools 选型、Safety & Governance 与 Careers，另含 Anthropic/NVIDIA/AWS/Azure 等厂商 AI 认证备考指南。核心为研究图书馆：156 篇 AI 影响力论文的白话摘要与 31 篇解释文档，按类别与 68 个主题标签组织，配 papers.json/papers.csv 机器可读清单与生成脚本，可通过网站 ai.noblerworks.com 阅读。
+Nobler Works 维护的 AI 学习资料集合，包含六大指南板块（学习路径、职场应用、动手项目、工具选型、安全治理、职业发展）与研究文献库。文献库收录 156 篇影响现代 AI 的论文，以通俗语言写成 summary.md 并按架构、语言模型等类别组织；另提供 31 篇讲解页、术语表、阅读路线图与多家厂商 AI 认证的学习指南。内容配套网站 ai.noblerworks.com 提供检索，并有 papers.json/csv 机器可读清单及构建脚本。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Nobler Works 维护的 AI 知识仓库，由六大指南板块组成：Learn（�
 
 ## 能力要点
 
-- 156 篇 AI 论文的白话摘要，按类别与 68 个主题标签组织
-- 31 篇 Explainers 覆盖模型家族、基准、算力成本与政策
-- 六大指南板块：学习、工作应用、构建项目、工具选型、安全治理、职业
-- 8 家厂商 AI 认证的备考指南与可导入 Anki 的闪卡
+- 156 篇 AI 论文按类别组织的通俗语言摘要
+- 31 篇讲解页覆盖模型家族、基准、算力、政策等主题
+- Anthropic/NVIDIA/AWS/Azure 等认证的学习指南、闪卡与题库
+- papers.json/csv 机器可读清单与 manifest 构建脚本
 
 ## 适用场景
 
-- 从零开始系统学习 AI 概念与研究脉络
-- 为 Anthropic/AWS/Azure 等 AI 认证考试备考
-- 在工作中引入 AI 或向团队推广时查找按角色的实践手册
-- 快速理解某篇经典论文讲了什么、为什么重要
+- 从零开始系统学习 AI 并按路线图阅读经典论文
+- 备考 Anthropic、AWS、Azure 等 AI/机器学习认证
+- 查找某篇论文（如 Transformer、Mamba、DPO）的通俗解读
+- 为企业团队引入 AI 寻找操作手册与治理参考
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L49: **Everything AI in one place, free.** Six guide pillars take you from zero to hero - **Learn** (paths by audience, 
 > L51: Underneath sits the research library: the **156 most influential papers** and landmark essays that shaped modern AI
 > L86: - 🧭 **Explainers** - 31 dated pages on model families, benchmarks, concepts, compute, policy, the ecosystem and ope
+> L98: Study guides for the AI and machine learning certifications, one folder per exam under `certifications/`: an overvi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PatrickWiloak/ai-zero-to-hero 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 8 --> 34
-    line [10, 14, 17, 18, 19, 20, 21, 23, 24, 26, 28, 30, 32]
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 13 --> 33
+    line [14, 17, 18, 19, 20, 21, 23, 24, 26, 28, 30, 32, 32]
 ```
 
-2026-11-02 10 → 2026-12-07 32（+22）
+2026-11-08 14 → 2026-12-08 32（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `0d1dfd5ddfba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d15658db65fd` · [字段定义](../../DATASET.md)*

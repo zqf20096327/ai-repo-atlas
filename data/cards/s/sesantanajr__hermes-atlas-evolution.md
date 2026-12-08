@@ -41,6 +41,18 @@
 > L6: Turns recurring tool errors into measured one-sentence lessons, tracks whether every profile is evolving (`0–100`), 
 > L22: **Atlas Evolution** (`hermes-atlas-evolution`) observes every profile from inside Hermes without storing conversati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sesantanajr/hermes-atlas-evolution 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7f9a855ccae1` · [字段定义](../../DATASET.md)*

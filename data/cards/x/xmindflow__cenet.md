@@ -44,13 +44,13 @@ MICCAI 2025 论文 CENet 的官方 PyTorch 实现，覆盖心脏 MRI（ACDC）�
 
 ```mermaid
 xychart-beta
-    title "xmindflow/cenet 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 37 --> 43
-    line [38, 41, 42, 42]
+    title "xmindflow/cenet 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 40 --> 43
+    line [41, 42, 42]
 ```
 
-2026-11-07 38 → 2026-12-07 42（+4）
+2026-11-08 41 → 2026-12-08 42（+1）
 
 
 ---

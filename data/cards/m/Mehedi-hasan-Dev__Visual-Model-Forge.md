@@ -46,12 +46,12 @@ PerceptaForge 是浏览器端的图像分类训练工具：在可视化画布上
 ```mermaid
 xychart-beta
     title "Mehedi-hasan-Dev/Visual-Model-Forge 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-07 53 → 2026-12-07 53（+0）
+2026-11-08 53 → 2026-12-08 53（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awrshift/agent-memory-kit) · 个人维护
 
-**给 Claude Code 加显式确认记忆的插件：代理提议、你批准、逐行带日期**
+**给 Claude Code 加可读记忆的插件：纯文本文件+用户审批**
 
-Claude Code 插件，为编码代理提供基于纯文本文件的记忆系统：代理在 MEMORY.md 中写入带日期的单行事实并告知用户，任何内容在用户批准前不会成为规则或知识条目；会话结束时提炼模式、写交接笔记，下次启动由 hook 自动加载。内含 7 个 hooks（含 git/密钥守卫）、10 个 skills、4 个 agents 及子代理协作方法。无数据库、无服务、无 API key，声明非 Anthropic 官方项目。
+一个 Claude Code 插件，为单人跨多个客户/项目使用 agent 的场景提供持久记忆：记忆以带日期的纯文本行存放在用户自己的目录（热缓存 MEMORY.md、会话交接笔记、知识库与规则），由 hooks 在每次会话开始时加载。任何内容升格为规则或知识文章都需用户明确同意（模式需在 3+ 天出现）。四个 hooks 负责会话加载、压缩前检查、密钥文件拦截与会话计数；另含 close-session、memory-audit、setup、tour 四个 skills。无数据库、无服务、无 API key，MIT 许可，独立项目、非 Anthropic 官方。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Claude Code 插件，为编码代理提供基于纯文本文件的记忆系统�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记忆以带日期纯文本行存储，升级为规则/知识需用户逐项批准
-- 7 个 hooks：会话启动加载记忆、压缩前保护、git/密钥守卫等
-- 提供子代理协作方法：先写 spec 文件，报告视为待验证输入
-- 每客户独立文件夹，记忆与工作文档分离
+- 记忆为仓库内的纯文本带日期行，可读、可 diff、可提交共享
+- hooks 在会话开始注入记忆，pre-compact 防未保存即压缩
+- guard-secrets 阻止私钥/证书文件进入 transcript（崩溃即阻断）
+- 按客户一目录隔离工作产物，记忆与规则跨项目共享
 
 ## 适用场景
 
-- 让 Claude Code 跨会话记住客户偏好与项目上下文
-- 多客户工作时代理按客户文件夹隔离读取文档
-- 对子代理产出做事实核查再采信
+- 一名自由职业者用 Claude Code 同时服务多个客户，切换上下文不重复解释
+- 希望 agent 记住偏好但每条规则都经自己审批
+- 多台机器或多人协作时通过 git 共享项目记忆
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Claude Code 插件，为编码代理提供基于纯文本文件的记忆系统�
 
 ## 证据(README 行号)
 
-> L7: Claude Memory Kit is a Claude Code plugin that gives your coding agent a memory made of plain text files in your own
-> L26: How Claude Memory Kit works: you talk, the agent writes plain files in your folder, hooks load them at the next sta
-> L42: /plugin marketplace add awrshift/agent-memory-kit
+> L7: A Claude Code plugin for one person running several clients and projects: it gives the agent a memory made of plain
+> L15: Claude Code plugin
+> L24: How it works: you talk, Claude Code writes plain files in your folder, hooks load them at the next start
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "awrshift/agent-memory-kit 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-16", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-11-07 34 → 2026-12-07 33（-1）
+2026-11-08 34 → 2026-12-08 33（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d8734c2d4fa0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `00b241afa645` · [字段定义](../../DATASET.md)*

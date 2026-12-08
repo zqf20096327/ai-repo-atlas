@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
 
-**三维偏微分方程的自动编码器科学基础模型**
+**面向科研用户的 3D PDE 基础模型 Tadpole**
 
-慕尼黑工业大学团队发布的科学基础模型，以自编码器方式在三维 PDE 数据上预训练，采用 GPU 求解器在线生成合成训练数据以规避 3D 数据的存储与 IO 瓶颈。支持自编码重建、动力学预测与生成建模等多种下游任务；动力学学习采用低秩适配、潜空间变换与重引入跳连的参数高效微调策略。预训练权重托管在 Hugging Face，通过 pip 从 GitHub 安装；在线学习框架与微调教程尚未补充。
+Tadpole 是三维偏微分方程（PDE）的基础模型，以自编码器方式预训练，并通过 GPU 求解器的在线数据生成框架合成训练数据，避免 3D PDE 数据的存储与 I/O 瓶颈。支持自编码、动力学预测、生成建模等多种下游任务，动力学任务采用 LoRA、潜空间变换与 skip 连接的参数高效微调策略。提供 pip 安装、Hugging Face 预训练权重与教程，面向科研人员进行 PDE 学习与物理仿真研究。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 以自编码器范式在三维 PDE 数据上预训练基础模型
-- GPU 求解器在线生成数据，规避 3D 数据存储与 IO 瓶颈
-- 支持自编码、动力学预测、生成建模等多下游任务
-- 预训练权重托管于 Hugging Face
+- 以自编码器预训练学习 PDE 解的表示
+- GPU 在线数据生成，无需 3D 数据存储与 IO
+- 支持自编码、动力学预测、生成建模等下游任务
+- 参数高效微调策略（LoRA+潜空间变换+skip 连接）
 
 ## 适用场景
 
-- 加载预训练权重对三维 PDE 解做重建与预测
-- 在物理仿真任务上做参数高效微调
-- 科研复现论文中的在线学习预训练方法
+- 加载预训练权重对 3D PDE 任务做微调
+- 构建 PDE 代理模型用于物理仿真研究
+- 运行在线学习框架生成训练数据
 
 ## 场景标签
 
-`科研工具` `模型训练` `微调` · 领域:学习与行业
+`微调` `模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L18: Tadpole is a foundation model for three-dimensional partial differential equations (PDEs).
-> L26: (2) Tadpole is pretrained with ***online learning***, utilizing a GPU-based solver to generate diverse data distrib
-> L28: (3) Tadpole is able to process ***multiple downstream tasks***, including autoencoding, dynamics prediction, and ge
+> L24: Tadpole is a foundation model for three-dimensional partial differential equations (PDEs).
+> L34: (3) Tadpole is able to process ***multiple downstream tasks***, including autoencoding, dynamics prediction, and ge
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tum-pbs/tadpole 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 23 --> 37
-    line [24, 29, 30, 31, 32, 34, 35, 36, 36]
+    title "tum-pbs/tadpole 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 34, 35, 36, 36]
 ```
 
-2026-11-02 24 → 2026-12-07 36（+12）
+2026-11-08 29 → 2026-12-08 36（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `9279312db84d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `971abb34e905` · [字段定义](../../DATASET.md)*

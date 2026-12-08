@@ -45,13 +45,13 @@ LinaPro 是一个 AI 原生全栈框架：后端基于 Go（GoFrame），前端�
 
 ```mermaid
 xychart-beta
-    title "linaproai/linapro 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 162 --> 171
-    line [163, 170, 170]
+    title "linaproai/linapro 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 169 --> 171
+    line [170, 170]
 ```
 
-2026-11-07 163 → 2026-12-07 170（+7）
+2026-11-08 170 → 2026-12-08 170（+0）
 
 
 ---

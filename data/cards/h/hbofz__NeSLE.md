@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hbofz/NeSLE) · [官网](https://github.com/hbofz/NeSLE/tree/main/docs) · 个人维护
 
-**GPU 上的 NES 模拟器 RL 栈：单卡并行数千环境训练智能体**
+**把 NES 模拟器跑进 CUDA 内核，为 RL 训练提供 GPU 并行环境**
 
-将 NES 模拟（6502 CPU、PPU、总线、OAM DMA）整体实现在单个 CUDA kernel 中，每线程跑一台完整 NROM 主机，一次 kernel launch 步进数千个独立环境，观测驻留显存无需回传主机。提供 SB3 兼容的 NesleVecEnv 向量化环境、GPU 驻留的 PPO 实现（DLPack 与 PyTorch 交换张量）、超级马里奥兄弟奖励与 RAM 解析，以及八个世界的 FCEUX 存档快照重置与课程训练。限制：仅支持 Mapper 0 (NROM)；Windows 下 WDDM 驱动限制 PPO 吞吐；需自备合法 ROM。安装需 Python 3.10+、CUDA GPU、CUDA Toolkit 12.x 与 C++20 工具链，从源码构建。
+NeSLE 将完整 NES 硬件（6502 CPU、PPU、总线）实现为 CUDA 内核，每线程运行一台主机，观测数据留在 GPU 上，供强化学习训练循环使用。提供与 Stable-Baselines3 兼容的 VecEnv、GPU 内 PPO 训练脚本、8 个世界的存档状态即时重置、GPU 内奖励塑形与 Mario RAM 解析。需 CUDA GPU、CUDA Toolkit 12.x、Python 3.10+ 与 C++20 编译器，从源码 pip 安装；仅支持 Mapper 0/2/34/94，不含 ROM，需用户自备合法 ROM，Windows 训练吞吐受限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 CUDA kernel 内每线程模拟一台完整 NES，观测驻留设备内存
-- GPU 驻留 PPO：rollout、GAE、优化器均在显存中运行
-- 实现 SB3 VecEnv 契约（含 auto-reset），可接入现有 SB3 训练代码
-- 八个世界 FCEUX 存档快照重置，支持 round-robin 课程训练
+- 单个 CUDA 内核运行数千台 NES 主机，观测不出 GPU
+- Stable-Baselines3 兼容 VecEnv，可接入现有 RL 代码
+- 内置 8 个世界的存档状态实现即时重置
+- GPU 内奖励塑形与 Mario RAM 解析
 
 ## 适用场景
 
-- 在单块 GPU 上并行数千个超级马里奥兄弟环境做 PPO 训练
-- 把现有 Stable-Baselines3 训练代码迁移到 GPU 向量化环境
-- 复现 README 的性能与正确性检验结果
+- 大规模并行环境训练 PPO 智能体玩 Super Mario Bros.
+- 替代 CPU 模拟器栈，缩短 RL 循环等待模拟器的耗时
+- 在单张 GPU 上进行数千至数万环境的并行仿真实验
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: NeSLE emulates the NES entirely inside a CUDA kernel: 6502 CPU, PPU, bus, and
-> L9: SB3-compatible vectorized environment, a GPU-resident PPO implementation, and
-> L26: - **GPU-resident PPO.** `nesle.native_ppo` keeps rollouts, GAE, and the
+> L5: NeSLE runs the whole NES (6502 CPU, PPU, bus) inside a CUDA kernel, one thread
+> L33: - **Stable-Baselines3 compatible** `VecEnv`, drops into existing code.
+> L39: Needs a CUDA GPU, CUDA Toolkit 12.x, Python 3.10+, and a C++20 compiler.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hbofz/NeSLE 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    title "hbofz/NeSLE 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
 ```
 
-2026-11-07 35 → 2026-12-07 36（+1）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `cdc4cac1c2cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c296bd3c81a6` · [字段定义](../../DATASET.md)*

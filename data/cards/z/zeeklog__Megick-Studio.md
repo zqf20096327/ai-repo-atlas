@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeeklog/Megick-Studio 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 26 --> 30
-    line [27, 29, 29]
+    title "zeeklog/Megick-Studio 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-11-07 27 → 2026-12-07 29（+2）
+2026-11-08 29 → 2026-12-08 29（+0）
 
 
 ---

@@ -41,6 +41,18 @@ Hi0 在本地 micro-VM 中运行一个隔离的 Linux 桌面，供 Claude Code�
 > L18: Hi0 gives external AI agents (Claude Code, Codex, Grok Build, Antigravity, OpenClaw, and other MCP clients) their o
 > L67: Hi0 exposes 12 tools over Streamable HTTP (`http://127.0.0.1:17700/mcp`) and stdio (`@hi0/mcp-server`):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rowtion/hi0 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `89412691c33e` · [字段定义](../../DATASET.md)*

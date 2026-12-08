@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lamalab-org/MatText 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 41 --> 45
-    line [42, 44, 44]
+    title "lamalab-org/MatText 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-07 42 → 2026-12-07 44（+2）
+2026-11-08 44 → 2026-12-08 44（+0）
 
 
 ---

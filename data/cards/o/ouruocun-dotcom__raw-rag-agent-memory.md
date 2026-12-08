@@ -40,6 +40,18 @@
 > L3: A drop-in **Agent Skill + Local MCP Memory System** for desktop AI coding agents — built primarily for **Antigravity
 > L51: ## Exposed MCP Tools (13)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ouruocun-dotcom/raw-rag-agent-memory 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0fdfc3eb2c2c` · [字段定义](../../DATASET.md)*

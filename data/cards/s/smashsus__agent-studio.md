@@ -40,6 +40,18 @@
 > L5: A provider-neutral AI agent and chat workspace for Android. Connect any OpenAI-compatible model or web session, stag
 > L22: Most mobile AI apps stop at a basic chat screen. **Agent Studio** gives you clean **Raw Chat** by default alongside
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smashsus/agent-studio 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e2198f3dd884` · [字段定义](../../DATASET.md)*

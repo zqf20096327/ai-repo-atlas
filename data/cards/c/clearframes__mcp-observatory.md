@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "clearframes/mcp-observatory 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-07"]
+    title "clearframes/mcp-observatory 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-08"]
     y-axis "stars" 112 --> 115
-    line [114, 113]
+    line [114, 113, 113]
 ```
 
-2026-11-22 114 → 2026-12-07 113（-1）
+2026-11-22 114 → 2026-12-08 113（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护 · 中文 README
 
-**带 AI Agent 集成的本地与远程终端运维桌面工作台**
+**Rust+GPUI 原生桌面终端与远程运维工作台，内置 AI Agent**
 
-基于 Tauri 2 的桌面终端与远程运维工作台，面向开发与运维人员：统一 Local/SSH/SFTP/RDP/Telnet/Serial 连接、多 Tab 分屏终端、SFTP 双面板传输与远程文本编辑、SSH 主机上的 Docker/Podman/Compose 管理、tmux、SSH 隧道与服务器监控（含 GPU/NPU 视图）。AI 部分为 Agent Launcher：可启动 Codex、Claude、PI Agent 与自定义 CLI，并通过仅监听回环地址的 Kerminal MCP 向 Agent 暴露终端、文件、容器等运行态工具；审批与审计由 MCP host 负责。GPL-3.0-or-later 授权，提供三平台安装包。
+用 Rust、GPUI 与 GPUI Kit 构建的原生桌面工作台：在本机、SSH、SFTP、嵌入式 RDP、Telnet 与串口会话中提供分屏、标签组与多窗口操作，并集成文件传输、容器（Docker/Podman/Compose）、tmux、端口转发与服务器监控等运维工具。AI 相关机制包括内置 Agent 侧栏（启动 Codex、Claude Code、PI Agent 等 CLI）、stdio/HTTP 双模 MCP 服务供外部 AI 客户端调用运行态工具族，以及零 WebView 的纯 GPUI 插件系统。提供 Windows/Linux/macOS 安装包，macOS 包未签名公证，需手动清除隔离属性。
 
 ## 筛选速览
 
@@ -12,48 +12,48 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 Agent Launcher 支持 Codex、Claude、PI Agent 与自定义 CLI
-- Kerminal MCP（loopback Streamable HTTP）暴露终端、SFTP、容器、tmux、端口转发等运行态工具
-- SFTP 双面板传输：队列、断点续传、冲突策略与远程文件编辑（revision 校验）
-- SSH 主机上管理 Docker/Podman/Compose，含容器内文件操作与 GPU/NPU 监控视图
+- 多协议会话：本机 Shell、SSH、SFTP、嵌入式原生 RDP（IronRDP）、Telnet、串口
+- 双模 MCP：无窗口 stdio（kerminal-mcp）与本地 Streamable HTTP 服务
+- 零 WebView 纯 GPUI 插件系统，Sidecar/Oneshot 子进程隔离运行
+- 六区自定义工具栏、TOML 配置与 XChaCha20-Poly1305 加密凭据 Vault
 
 ## 适用场景
 
-- 在一个工作台内管理本机与多台远程服务器的终端、文件与容器运维
-- 让 Codex/Claude 等 Agent 通过 MCP 直接操作终端与基础设施执行任务
-- 跨主机传输文件与编排 SSH 隧道、tmux 会话
-- 多 Pane 批量向多台服务器发送命令并集中确认当前目标
+- 在单一桌面应用中并行管理本机与多台远程服务器的终端会话
+- 通过 SSH 管理服务器容器、tmux 会话与端口转发
+- 让外部 AI 客户端经 MCP 调用终端、SFTP 与容器操作工具
+- 用 Rust SDK 开发原生插件扩展连接类型与 MCP 工具
 
 ## 场景标签
 
- · 领域:开发运维工具/终端
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: Kerminal 是一个本地优先的桌面终端和远程运维工作台。它围绕“当前目标”组织本机与远程终端、SFTP、Docker/Podman、Compose、tmux、SSH 隧道、服务器监控和 Agent 会话，让开发、排障和交付不必
-> L19: 内置 Agent Launcher 支持 Codex、Claude、PI Agent 和可持久化的自定义 CLI。每个终端 Tab 都有独立的右栏助手与历史；每个 Agent 会话都有独立工作目录，仍可通过 Kerminal MC
-> L33: |MCP|本机 loopback Streamable HTTP；提供终端、SSH/SFTP、容器与容器文件、tmux、端口转发、服务器信息、历史和诊断等运行态工具。|
+> L14: Kerminal 是用 Rust、GPUI 和 GPUI Kit 构建的原生桌面工作台。你可以在彩色标签组、多级分屏与多窗口中并行操作本机、SSH、SFTP、嵌入式 RDP、Telnet 与串口会话；从自定义工具栏随时唤出文件传输
+> L73: ## AI Agent 与双模 MCP
+> L45: 4. **启用 AI 与扩展。** 在右侧 Agent 面板直接启动 Codex / Claude Code / PI Agent；在「设置 → MCP」复制无窗口 `kerminal-mcp` 配置给外部 AI 宿主，或在「设置
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kongweiguang/Kerminal 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "kongweiguang/Kerminal 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 33 → 2026-12-07 35（+2）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `18cedf92ad7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a972f93f8c64` · [字段定义](../../DATASET.md)*

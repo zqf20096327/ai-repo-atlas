@@ -44,12 +44,12 @@ Python 实现的聚类算法集合，覆盖划分式（Mini-Batch KMeans++、CLA
 ```mermaid
 xychart-beta
     title "saitejabandaru-in/big-data-clustering-analytics 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-07 11 → 2026-12-07 11（+0）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

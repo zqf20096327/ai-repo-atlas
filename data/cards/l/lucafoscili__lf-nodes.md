@@ -2,15 +2,15 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
 
-**ComfyUI 自定义节点套件：交互式图像编辑、LLM 节点与工作流工具**
+**ComfyUI 自定义节点套件：增强交互 UX、客户端 LLM 聊天与图像编辑**
 
-面向 ComfyUI 用户的自定义节点套件，基于 Stencil.js 的 LF Widgets webcomponents 提供前端交互组件。功能覆盖分析统计、CivitAI 元数据管理、图像/潜空间处理、JSON 操作、带历史记录的原语节点、图像加载与编辑（inpaint、亮度/对比度等）、可视化小说叙事图，以及连接本地运行 LLM 的 Messenger 节点（测试于 Koboldcpp，兼容免鉴权 OpenAI 兼容端点）。另含默认关闭的 Workflow Runner miniapp，可注册 HTTP 路由运行工作流。支持 ComfyUI Manager、ZIP 或 git clone 安装。
+面向 ComfyUI 的自定义节点套件，涵盖分析统计、CivitAI 元数据管理、图像滤镜与编辑、JSON/latent 操作、逻辑控制、seed 生成、区域选择及视觉小说叙事图等十余类节点。其中 LLM 节点（如 Messenger）连接本地运行的 LLM 端点并管理角色。前端基于 Stencil.js webcomponents 库，编译产物随包附带；另含默认关闭、需环境变量开启的 Workflow Runner 小应用。安装支持 ComfyUI Manager 或手动 ZIP/Git clone，手动方式需自行安装 Python 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 交互式图像编辑节点 LF_LoadAndEditImages（inpaint、饱和度、亮度、对比度）
-- LLM 节点对接本地运行 LLM，Messenger 节点含角色管理
-- Workflow Runner miniapp 支持外部工作流注册与结构预检脚本
-- 前端组件来自 LF Widgets webcomponents 库
+- 客户端 LLM 聊天节点，连接本地 OpenAI 兼容端点并管理角色
+- 交互式图像编辑节点（LF_LoadAndEditImages），支持 inpainting 与亮度/对比度等调整
+- Workflow Runner 小应用，默认关闭、通过环境变量开启并可注册自定义工作流
+- Primitive 历史记录、CivitAI 元数据抓取与保存、工作流 JSON 预检脚本
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中进行工作流内的图像编辑
-- 用本地 LLM 搭建对话/角色节点参与生成流程
-- 管理与展示 CivitAI 模型元数据
-- 以 Workflow Runner 将 ComfyUI 工作流封装为可复用 miniapp
+- 在 ComfyUI 工作流中途加载并编辑图像再传给下游节点
+- 在 ComfyUI 内与本地 LLM 进行聊天交互
+- 追踪 checkpoint/LoRA 使用情况与图像直方图
+- 将 ComfyUI 工作流打包为带输入输出表单的小应用
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: A suite of custom nodes for ComfyUI aimed at enhancing user experience with more interactive and visually engaging 
 > L26: - **LLM nodes**: Interface with locally running LLMs, like the Messenger node, which also manages characters.
-> L174: The LLM nodes were tested with Koboldcpp, but any Open AI-compatible endpoint that does not require authentication
+> L168: The image editor node (`LF_LoadAndEditImages`) allows users to load images from disk and perform editing operation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucafoscili/lf-nodes 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1161f948db74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4ae496bb9934` · [字段定义](../../DATASET.md)*

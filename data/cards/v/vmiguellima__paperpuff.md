@@ -42,6 +42,18 @@
 > L48: - **1-Click Sign in with ChatGPT (No API Key Needed)**: Connect your existing ChatGPT Plus or Pro plan directly in 
 > L51: - **Strict Anti-Hallucination Grounding**: A deterministic Rust grounding layer (`src-tauri/src/ai/grounding.rs`) a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vmiguellima/paperpuff 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f287f3fbec7e` · [字段定义](../../DATASET.md)*

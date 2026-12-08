@@ -46,12 +46,12 @@ grafta 以 MCP 工具集形式接入用户已有的 AI 应用（Claude Desktop/C
 ```mermaid
 xychart-beta
     title "grafta-design/grafta 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-06", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-07 3（+0）
+2026-12-06 3 → 2026-12-08 3（+0）
 
 
 ---

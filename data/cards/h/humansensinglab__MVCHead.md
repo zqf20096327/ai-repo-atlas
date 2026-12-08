@@ -44,13 +44,13 @@ CVPR 2026 论文项目，作者来自卡内基梅隆大学。提出 MVCHead：�
 
 ```mermaid
 xychart-beta
-    title "humansensinglab/MVCHead 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "humansensinglab/MVCHead 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-07 27 → 2026-12-07 29（+2）
+2026-11-08 28 → 2026-12-08 29（+1）
 
 
 ---

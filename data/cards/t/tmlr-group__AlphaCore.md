@@ -41,6 +41,18 @@ AlphaCore 是 Alpha 生态四个 Python 包中的基础层，为 AlphaApollo、A
 > L17: AlphaHebe. It unifies model adapters,
 > L40: |**AlphaCore** (this repository)|Model adapters, sandboxed tool execution, memory, storage, environment contracts, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tmlr-group/AlphaCore 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d7f22557057c` · [字段定义](../../DATASET.md)*

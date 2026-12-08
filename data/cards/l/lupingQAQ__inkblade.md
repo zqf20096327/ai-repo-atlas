@@ -46,13 +46,13 @@ InkBlade 在已授权 Pod 内投放静态 Rust 探针，按十层模板（架构
 
 ```mermaid
 xychart-beta
-    title "lupingQAQ/inkblade 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "lupingQAQ/inkblade 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-02 4 → 2026-12-07 6（+2）
+2026-11-08 5 → 2026-12-08 6（+1）
 
 
 ---

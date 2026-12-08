@@ -45,13 +45,13 @@ ComfyUI 自定义节点包，将 muapi.ai 上的 Google Gemini Omni API 封装�
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/gemini-omni-comfyui 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    title "Anil-matcha/gemini-omni-comfyui 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-07 24 → 2026-12-07 23（-1）
+2026-11-08 23 → 2026-12-08 23（+0）
 
 
 ---

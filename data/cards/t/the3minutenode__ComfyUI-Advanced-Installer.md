@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "the3minutenode/ComfyUI-Advanced-Installer 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-26", "2026-12-07"]
+    title "the3minutenode/ComfyUI-Advanced-Installer 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-26", "2026-12-08"]
     y-axis "stars" 28 --> 32
-    line [30, 29, 30, 31, 31]
+    line [29, 30, 31, 31]
 ```
 
-2026-11-02 30 → 2026-12-07 31（+1）
+2026-11-08 29 → 2026-12-08 31（+2）
 
 
 ---

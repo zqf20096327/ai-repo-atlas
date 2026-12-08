@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MihaiBuilds/memory-vault 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 64 --> 69
-    line [65, 67, 68, 68]
+    title "MihaiBuilds/memory-vault 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 66 --> 69
+    line [67, 68, 68]
 ```
 
-2026-11-07 65 → 2026-12-07 68（+3）
+2026-11-08 67 → 2026-12-08 68（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "umstek/zero-shot-ie-bench 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-07"]
+    title "umstek/zero-shot-ie-bench 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-07", "2026-12-08"]
     y-axis "stars" 6 --> 11
-    line [7, 10]
+    line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-07 10（+3）
+2026-10-18 7 → 2026-12-08 10（+3）
 
 
 ---

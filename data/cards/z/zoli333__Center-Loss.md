@@ -37,6 +37,18 @@
 > L1: Pytorch implementation Center Loss article:
 > L5: Paper: https://ydwen.github.io/papers/WenECCV16.pdf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zoli333/Center-Loss 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-07 14 → 2026-12-08 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ac3281fedf85` · [字段定义](../../DATASET.md)*

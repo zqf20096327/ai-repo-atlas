@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "linogaliana/python-datascientist 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 183 --> 188
-    line [184, 186, 187, 187]
+    title "linogaliana/python-datascientist 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 185 --> 188
+    line [186, 187, 187]
 ```
 
-2026-11-07 184 → 2026-12-07 187（+3）
+2026-11-08 186 → 2026-12-08 187（+1）
 
 
 ---

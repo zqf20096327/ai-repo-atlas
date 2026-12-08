@@ -45,12 +45,12 @@ OpenMOSS MOSS-TTS-Nano (0.1B) 的单文件 C11 推理实现，仅依赖 onnxrunt
 ```mermaid
 xychart-beta
     title "li-ming1/moss-tts-nano-c 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-02 3 → 2026-12-07 4（+1）
+2026-11-08 3 → 2026-12-08 4（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ramnezer/herodium) · 个人维护
 
-**开发者向 Linux 防御工具种子框架：整合多层防护组件**
+**给开发者的一体化 Linux 安全防护框架，整合多引擎防御**
 
-以特权后台引擎形式运行的 Debian 系 Linux 安全框架，作为构建和测试防御工具的种子基础：实时文件监控、USB 媒体扫描、进程与命令行检查（ClamAV 后端扫描并终止染毒进程）、可选 Falco eBPF 运行时行为告警、Maltrail 网络监控（可经 iptables/ipset 阻断恶意 IP）、AppArmor/sysctl/Fail2Ban 加固与定时扫描。安装需 root，交互式 installer 配置 systemd 服务；部署采用锁定哈希、暂存校验与自动回滚机制。面向开发者与安全研究人员在 VM/沙箱中测试使用，非企业级成品。
+Herodium 以特权后台服务形式运行，将实时文件监控、USB 外接介质扫描、基于 ClamAV 的进程与文件检测（支持隔离/删除/告警动作）、可选 Falco（eBPF 驱动、alert-only）运行时行为监控、基于 Maltrail 日志的网络阻断（iptables/ipset）、AppArmor/sysctl/ZRAM/Fail2Ban 加固与 systemd 定时扫描整合为模块化系统。安装器提供 Timeshift 快照、供应链锁定（SHA-256 哈希、stage 部署与自动回滚）。定位为种子框架而非企业套件，建议先在 VM/沙箱测试；仅支持 apt/systemd 的 Debian 系发行版，需 root 权限。主题含 ai 标签，但 README 未描述 AI 机制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ClamAV 集成：隔离/删除/告警三档处置，基于 (device, inode) 校验防止误操作替换文件
-- Falco eBPF 运行时监控，仅告警模式，ERROR+ 高信号规则策略，JSONL 事件流消费
-- 供应链策略：依赖 SHA-256 锁定、暂存区验证、提交前须达到 PROTECTED 健康态，失败自动回滚
-- Maltrail 集成可主动拉黑恶意 IP（ipset + iptables），定时黑名单清理
+- 整合 ClamAV、Falco、Maltrail、AppArmor、Fail2Ban 等系统级组件的多层防御
+- Falco 集成为单向 alert-only 事件流，不做自动处置，仅加载 ERROR+ 高信号规则
+- 安装器提供 staged 部署、SHA-256 哈希锁定与失败自动回滚
+- 威胁处置绑定 (device, inode) 校验，拒绝作用于被替换路径
 
 ## 适用场景
 
-- 在 Debian 系系统上搭建可审阅、可修改的多层防御基座
-- 研究文件监控、运行时行为告警与网络阻断的联动
-- 在 VM/实验环境中测试安全工具组合与加固策略
+- 在 Debian/Ubuntu 机器上搭建可定制的实时主机防护
+- 测试与研究 Linux 防御工具的整合方案
+- 对 USB 外接介质与运行中进程做自动查杀
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L4: > Herodium is a developer-oriented Linux security framework for testing, research, and controlled deployments.
 > L13: **Herodium** is a developer-oriented Linux security project designed as a **seed framework** for building and testi
-> L37: - Uses ClamAV-backed scanning logic to identify infected binaries or loaded files.
+> L15: It runs as a privileged background engine and combines multiple defensive layers into one modular system: real-time
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ramnezer/herodium 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-12", "2026-11-20", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-20", "2026-12-08"]
     y-axis "stars" 35 --> 38
     line [36, 37, 36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `a81a4308c695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `5f57ae6f9d53` · [字段定义](../../DATASET.md)*

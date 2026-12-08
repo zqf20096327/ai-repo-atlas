@@ -46,13 +46,13 @@ KAOS 是一个 agent 操作层/运行时，将持久化 agent 所需的子系统
 
 ```mermaid
 xychart-beta
-    title "spyrae/kronos-agent-os 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 53 --> 68
-    line [54, 67, 67]
+    title "spyrae/kronos-agent-os 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-07 54 → 2026-12-07 67（+13）
+2026-11-08 67 → 2026-12-08 67（+0）
 
 
 ---

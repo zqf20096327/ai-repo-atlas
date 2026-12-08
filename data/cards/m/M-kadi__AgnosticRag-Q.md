@@ -2,9 +2,9 @@
 
 ⭐ 35 · 推送 2026-11-18 · [GitHub](https://github.com/M-kadi/AgnosticRag-Q) · 个人维护
 
-**云无关的多模态 RAG/GraphRAG/Text-to-SQL 平台，面向企业 AI 应用构建**
+**面向企业的可配置多模态 RAG 与 Agentic 工作流平台**
 
-基于 FastAPI 的 Agentic AI 平台，组合 Qdrant 向量检索、BM25 混合搜索、Neo4j 知识图谱，支持 PDF/表格/图片/音频/OCR 等多模态摄取与检索（ColQwen/ColPali 多向量、Whisper+CLAP 音频）。AgnosticRagRouter 按 LLM 路由查询至多个 RAG 后端并合并结果；RagSQL 用 GraphRAG 缩减大库 schema 后生成 SQL 并经 SQLGlot 校验；AgnosticRagMCP 通过 MCP 接入 Odoo、PostgreSQL、Telegram、Teams 等企业服务。LLM 提供方（OpenAI/Gemini/Ollama/本地模型）经配置切换，提供 Docker 模块化部署、Web Chatbot 与桌面 GUI。给构建企业搜索、知识库问答与自然语言数据库应用的开发者使用。
+以 FastAPI + Qdrant + Neo4j + Redis 构建的企业级 RAG 平台，整合多模态检索（文本/CSV/PDF/图像/音频）、GraphRAG 多跳推理、自然语言转 SQL（RagSQL）、LLM 后端智能路由、MCP 企业集成（Odoo、PostgreSQL、Telegram、Teams 等）与可视化工作流引擎（含 HITL 审批）。全部能力通过 JSON 配置驱动，可替换 LLM 提供商与检索策略而无需改业务代码，支持本地、本地部署与云端部署。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- LLM 路由的 AgnosticRagRouter 多后端编排与结果合并
-- GraphRAG（Qdrant+Neo4j）含多跳推理与多种查询策略
-- RagSQL 大库 schema 检索 + SQLGlot 校验的自然语言查库
-- MCP 企业集成（Odoo/PostgreSQL/Telegram/Teams 等）与可插拔 LLM 提供方
+- 多模态 RAG：BM25+稠密向量混合检索、重排序、ColQwen/ColPali 图像检索、Whisper+CLAP 音频检索
+- GraphRAG 结合 Qdrant 语义向量与 Neo4j 知识图谱，提供 5+ 种查询策略
+- RagSQL 用 GraphRAG 定位数据库 schema，SQLGlot 校验后经 SQLAlchemy/MCP 执行
+- 配置驱动架构（rag_settings.json 等）与可插拔 LLM 提供商
 
 ## 适用场景
 
-- 搭建企业私有文档与知识图谱的多模态搜索
-- 用自然语言查询大型 PostgreSQL 数据库
-- 把 RAG 能力接入 Telegram/Teams/Odoo 等企业渠道与系统
+- 搭建企业智能助手与多模态文档检索系统
+- 用自然语言查询 PostgreSQL 业务数据库
+- 通过 Telegram/Teams/WhatsApp 接入企业知识库
+- 编排带人工审批环节的 AI 业务流程
 
 ## 场景标签
 
-`RAG` `数据分析` · 领域:效率与自动化
+`RAG` `知识图谱` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **AgnosticRag-Q** is a cloud-agnostic and LLM-agnostic **Agentic AI, RAG, GraphRAG & RagSQL platform** for building 
-> L192: - Directly as a FastAPI backend
-> L194: - As a foundation for custom enterprise applications
+> L3: **AgnosticRag-Q** is a **cloud-agnostic, LLM-agnostic Agentic AI platform** integrating **Multi-Modal RAG, GraphRAG,
+> L15: - **AgnosticRagRouter – Intelligent AI Routing:** Dynamically selects and orchestrates multiple RAG backends, Graph
+> L136: - **Pluggable LLM Providers** including OpenAI, Gemini, Ollama, Hugging Face Transformers, and local models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "M-kadi/AgnosticRag-Q 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 30 --> 36
-    line [31, 34, 35, 35]
+    title "M-kadi/AgnosticRag-Q 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 31 → 2026-12-07 35（+4）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `18c920d65a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f4f6669e15e4` · [字段定义](../../DATASET.md)*

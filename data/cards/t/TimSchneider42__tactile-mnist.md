@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TimSchneider42/tactile-mnist 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 16 --> 21
-    line [17, 20, 19, 19]
+    title "TimSchneider42/tactile-mnist 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 18 --> 21
+    line [20, 19, 19]
 ```
 
-2026-11-07 17 → 2026-12-07 19（+2）
+2026-11-08 20 → 2026-12-08 19（-1）
 
 
 ---

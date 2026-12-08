@@ -45,13 +45,13 @@ Evalution 是 Python 编写的 LLM 评测工具包，内置 153 个基准套件�
 
 ```mermaid
 xychart-beta
-    title "ModelCloud/Evalution 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    title "ModelCloud/Evalution 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-07 16 → 2026-12-07 17（+1）
+2026-11-08 17 → 2026-12-08 17（+0）
 
 
 ---

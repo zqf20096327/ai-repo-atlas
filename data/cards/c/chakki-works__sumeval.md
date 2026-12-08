@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "chakki-works/sumeval 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 624 --> 627
-    line [625, 626, 626]
+    title "chakki-works/sumeval 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 625 --> 627
+    line [626, 626]
 ```
 
-2026-11-07 625 → 2026-12-07 626（+1）
+2026-11-08 626 → 2026-12-08 626（+0）
 
 
 ---

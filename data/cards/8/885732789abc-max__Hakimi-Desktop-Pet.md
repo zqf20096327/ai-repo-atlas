@@ -41,6 +41,18 @@
 > L51: |**支持模型**|OpenAI / Gemini API / DeepSeek / 硅基流动 / OpenRouter / **本地 Ollama（免费）**|Google Gemini 网页版原生模型 + 联网搜索 + 原生 
 > L27: - **🎮 内置 58 款游戏黑话 & 公式弹幕库**：覆盖《杀戮尖塔》《艾尔登法环》《黑神话：悟空》《英雄联盟》《CS2》《无畏契约》《原神》《崩铁》《绝区零》《鸣潮》《怪物猎人》《以撒的结合》《空洞骑士》《环世界》《泰拉瑞亚》
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "885732789abc-max/Hakimi-Desktop-Pet 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `42465320a4cf` · [字段定义](../../DATASET.md)*

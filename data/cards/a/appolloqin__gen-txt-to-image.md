@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "appolloqin/gen-txt-to-image 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 106 --> 111
-    line [107, 110, 110]
+    title "appolloqin/gen-txt-to-image 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
 ```
 
-2026-11-07 107 → 2026-12-07 110（+3）
+2026-11-08 110 → 2026-12-08 110（+0）
 
 
 ---

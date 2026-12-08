@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/neocortex-link/neocortex-unity-sdk) · [官网](https://neocortex.link) · 组织维护
 
-**把 Neocortex 平台上的 AI 角色接入 Unity 游戏的 SDK**
+**为 Unity 开发者接入 Neocortex 平台智能 NPC 的 SDK**
 
-Neocortex Unity SDK：将用户在 Neocortex 网页平台上构建的角色导入 Unity 游戏，使其能对话、听取语音输入、执行动作并相互交谈。功能包括桌面/移动/WebGL 通用的麦克风组件、按行携带情绪的回复、动作关键词触发、场景物体感知标签、多角色共享对话（含 AI 导演决定发言顺序）、一键生成的聊天 UI，以及用量与额度查询。需要 Neocortex 账号、Unity 6 及以上版本与 Git，通过 Unity Package Manager 以 git URL 方式安装，并粘贴 API key。附带六个示例场景。
+面向 Unity 6 游戏开发者的 SDK，将 Neocortex 网页平台上构建的角色接入游戏，提供文本/语音双向输入输出、按情绪分行的有序回复、动作关键词触发、场景物体感知、多角色共享会话（AI 导演分配发言）、ARKit 风格口型同步、一键生成的聊天 UI、用量额度查询与可重试的错误处理。通过 Unity Package Manager 以 git URL 安装，需 Neocortex 账号与 API key，附 7 个示例场景。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Neocortex Unity SDK：将用户在 Neocortex 网页平台上构建的角色导�
 
 ## 能力要点
 
-- 文本/语音输入输出的角色对话组件，支持桌面、移动与 WebGL
-- 回复按行携带情绪信息，可逐行配音与动画
-- 角色可感知场景中标签物体并触发作者定义的动作关键词
-- 多角色共享对话由 AI 导演决定发言顺序
+- 文本/语音双向对话与逐行情绪标注的回复
+- 场景物体感知与多角色群聊（AI 导演分配发言）
+- ARKit 风格流式口型同步
+- 用量与额度感知，附带 7 个示例场景
 
 ## 适用场景
 
-- 在 Unity 游戏中接入会说话的智能 NPC 或虚拟助手
-- 搭建多角色群体对话场景
-- 控制每个玩家的 AI 用量与功能开关
+- 给游戏 NPC 添加语音对话与情绪化表现
+- 构建多角色共享会话的游戏剧情场景
+- 为角色添加场景物体感知与动作触发
 
 ## 场景标签
 
- · 领域:游戏开发/对话式 AI
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Bring the characters you build on the Neocortex web platform into your Unity game: characters that talk, listen, act
-> L19: - A Neocortex account, sign up here
+> L22: - Unity 6 (6000.0) or above, download here
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "neocortex-link/neocortex-unity-sdk 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c7b0cf1256e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1e03be31c70e` · [字段定义](../../DATASET.md)*

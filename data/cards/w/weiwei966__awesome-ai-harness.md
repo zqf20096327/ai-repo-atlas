@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weiwei966/awesome-ai-harness 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    title "weiwei966/awesome-ai-harness 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-08"]
     y-axis "stars" 136 --> 139
-    line [137, 138]
+    line [137, 138, 138]
 ```
 
-2026-11-07 137 → 2026-12-07 138（+1）
+2026-11-08 137 → 2026-12-08 138（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L64: - **See where your time goes** — Automatically records computer activity in the background and visualizes it in a r
 > L65: - **AI daily report** — A local model summarizes your activities throughout the day into a daily report
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tomotsugu-dev/Backglance 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 301 --> 303
+    line [302, 302]
+```
+
+2026-12-07 302 → 2026-12-08 302（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `99ee254571f4` · [字段定义](../../DATASET.md)*

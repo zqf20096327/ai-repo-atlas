@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itallstartedwithaidea/google-ads-api-agent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "itallstartedwithaidea/google-ads-api-agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-07 31 → 2026-12-07 32（+1）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---

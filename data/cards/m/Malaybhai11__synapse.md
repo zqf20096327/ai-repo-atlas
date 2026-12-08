@@ -41,6 +41,18 @@
 > L6: - Ask questions about your sources, search by meaning, and turn findings into notes.
 > L8: - Connect a hosted AI provider or run models locally with Ollama.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Malaybhai11/synapse 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
+```
+
+2026-12-07 73 → 2026-12-08 73（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e7083a135674` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ ARIS 主仓库（约 10k stars）的姊妹探索仓库：把计划-起草-跨模
 
 ```mermaid
 xychart-beta
-    title "wanshuiyin/ARIS-Anything 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 54 --> 59
-    line [55, 58, 58]
+    title "wanshuiyin/ARIS-Anything 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-07 55 → 2026-12-07 58（+3）
+2026-11-08 58 → 2026-12-08 58（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuanchenBei/Awesome-Graphs-Meet-Agents 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 210 --> 214
-    line [211, 212, 213, 212, 212]
+    title "YuanchenBei/Awesome-Graphs-Meet-Agents 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 211 --> 214
+    line [212, 213, 212, 212]
 ```
 
-2026-11-07 211 → 2026-12-07 212（+1）
+2026-11-08 212 → 2026-12-08 212（+0）
 
 
 ---

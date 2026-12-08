@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/apenab/pyrlm-runtime) · [官网](https://arxiv.org/html/2512.24601v1) · 个人维护
 
-**递归语言模型（RLM）的 Python 运行时库，处理长上下文**
+**为开发者提供的递归语言模型最小 Python 运行时**
 
-受 MIT CSAIL 论文启发的 RLM 运行时库：将大上下文作为环境状态放入 Python REPL，LLM 写代码检索、切分数据并对小模型做递归子调用，以每步恒定 token 处理任意长上下文。提供 OpenAI 兼容/Vertex AI/自定义/Fake 等适配器、SmartRouter 按上下文大小自动路由、文件缓存、两种重排器、多查询检索与追踪调试。通过 pip 安装，需 Python 3.12+ 与 LLM API key。
+受 MIT CSAIL 论文 Recursive Language Models 启发的 Python 运行时：将大上下文作为 Python REPL 中的环境状态，LLM 编写代码检查、搜索与分块数据，并按需向更小模型发起递归子调用，实现恒定 token 用量处理大上下文。提供 RLM 主循环、Context、多类 Adapter（OpenAI 兼容/Vertex AI/自定义）、Policy 资源限制、Trace、文件缓存、按上下文大小路由的 SmartRouter，以及 Listwise/Tournament 重排器与多查询检索。需 Python 3.12+，通过 pip/uv 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 上下文置于 REPL，LLM 写代码检查/搜索/切分并递归子调用小模型
-- 适配 OpenAI 兼容 API（OpenAI/Anthropic 代理/Ollama/LM Studio/vLLM）、Vertex AI 与自定义协议
-- SmartRouter 按上下文大小在直接调用与 RLM 间自动选择
-- ListwiseReranker/TournamentReranker 与 QueryRewriter 多查询检索组件
+- REPL 环境状态机制处理任意大上下文，恒定每步 token 用量
+- 多 Adapter 接入：OpenAI 兼容 API（Ollama/LM Studio/vLLM）、Vertex AI、自定义协议
+- SmartRouter 按上下文大小在直接调用与 RLM 间自动选择，4 种执行策略
+- Listwise/Tournament 双重排器、多查询检索与 NDCG/Recall 评估指标
 
 ## 适用场景
 
-- 处理超出 LLM 上下文窗口的超长文档问答
-- 长上下文任务的检索重排与多查询扩展
-- 以确定性 FakeAdapter 离线测试 RLM 循环
+- 长上下文问答与文档分析，控制 token 消耗
+- 接入自有 OpenAI 兼容后端（含 Ollama/vLLM）运行 RLM 循环
+- 大规模文档池的检索重排与多查询召回
+- 为非标准 API 编写自定义 Adapter 驱动运行时
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Minimal Python runtime for **Recursive Language Models (RLMs)** — inspired by the MIT CSAIL paper _"Recursive Langua
-> L151: Adapters connect pyrlm-runtime to any LLM provider.
+> L157: Adapters connect pyrlm-runtime to any LLM provider.
+> L161: Works with OpenAI, Anthropic (via proxy), Ollama, LM Studio, vLLM, and any OpenAI-compatible API.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "apenab/pyrlm-runtime 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a0aadd105ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c3b39242e800` · [字段定义](../../DATASET.md)*

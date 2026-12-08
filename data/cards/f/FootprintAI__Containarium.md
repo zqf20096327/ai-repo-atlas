@@ -2,9 +2,9 @@
 
 ⭐ 321 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
 
-**为 AI agent 提供持久隔离沙箱的自托管运行时**
+**自托管 agent 运行时：给 AI agent 提供隔离的持久 SSH 沙箱**
 
-自托管的 agent 运行时：每个 agent 在非特权容器（LXC 或 Kubernetes 后端）中获得一个可通过 SSH 持久访问的 box，状态跨运行保留。通过 eBPF 实现按租户的出口策略并记录审计日志；提供模型网关使 provider API key 不落入 box 内。管理面通过 MCP server 暴露，box 内另有 agent-box MCP server 提供 shell_exec、文件读写等工具。支持 Claude Code、Gemini、Codex、Cursor 等 MCP 客户端接入，提供 hosted 云与自托管两种路径。
+自托管平台，为 AI agent 分配持久、可 SSH 访问的非特权容器（box），支持 LXC 与 Kubernetes 后端，提供按租户的 eBPF 出口策略、审计日志与模型网关以隔离 provider API key。管理面通过 MCP 暴露，box 内运行 agent-box MCP 服务器提供 shell_exec 与文件操作工具；配套 CLI 支持创建 box、同步 SSH 配置、在 box 内安装/运行 agent 并断线重连输出流。需要一台可 sudo 的 Ubuntu 24.04 VM。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 每个 agent 一个持久、SSH 可达的非特权容器 box
-- eBPF 出口策略、审计日志、模型网关隔离 API key
-- 双 MCP server：平台管理面 + box 内 shell/文件操作工具
-- agent 运行断线后可 byte-exact 重连续看日志
+- 每个 agent 一个持久 SSH 可达的非特权容器
+- eBPF 每租户出口策略与审计记录的拒绝日志
+- 双 MCP 服务器：平台管理面 + box 内 agent-box（shell_exec/文件操作）
+- code run 断线后可字节级精确重连输出流
 
 ## 适用场景
 
-- 给 coding agent 提供隔离的开发与验证环境
-- 让 agent 部署的应用通过域名对外提供 HTTPS 服务
-- CI 失败后保留 box 供 agent 调试
+- 给 agent 提供独立于本机的持久开发运行环境
+- 限制 agent 的网络出口与爆炸半径
+- 在服务器上长时间运行 agent 任务并随时回看输出
+- 把 box 上运行的应用暴露到公网域名
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 运行时
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "FootprintAI/Containarium 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 309 --> 322
-    line [310, 317, 318, 319, 320, 321, 321]
+    title "FootprintAI/Containarium 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 316 --> 322
+    line [317, 318, 319, 320, 321, 321]
 ```
 
-2026-11-07 310 → 2026-12-07 321（+11）
+2026-11-08 317 → 2026-12-08 321（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6babd030104e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `38696409ab4c` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L21: 💜 The self-contained archive runs from a local folder without writing to protected system locations. Steam and stan
 > L32: |Windows|10 22H2 or 11 23H2 / 24H2, 64-bit|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Toothulcompact/Flux-Local-Ai-Portable 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 92 --> 94
+    line [93, 93]
+```
+
+2026-12-07 93 → 2026-12-08 93（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `e7af6bd839c8` · [字段定义](../../DATASET.md)*

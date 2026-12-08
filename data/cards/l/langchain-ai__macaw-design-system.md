@@ -44,13 +44,13 @@ LangChain 官方维护的共享 UI 与设计基础库，以三个 npm 包发布�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/macaw-design-system 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14, 14]
+    title "langchain-ai/macaw-design-system 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-07 10 → 2026-12-07 14（+4）
+2026-11-08 12 → 2026-12-08 14（+2）
 
 
 ---

@@ -45,12 +45,12 @@ ApDepth 是基于 Marigold（Stable Diffusion）的单目深度估计框架，�
 ```mermaid
 xychart-beta
     title "Haruko386/ApDepth 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-07 17 → 2026-12-07 17（+0）
+2026-11-08 17 → 2026-12-08 17（+0）
 
 
 ---

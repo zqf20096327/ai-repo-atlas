@@ -42,6 +42,18 @@
 > L39: - **Use the model you want.** Nine providers use one interface. Use an API key, a GitHub Copilot or ChatGPT
 > L81: The HTTP face is a separate service. It serves an OpenAI-compatible chat completions API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/amplifier-agent 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9d86010d9821` · [字段定义](../../DATASET.md)*

@@ -41,13 +41,13 @@ Ted 是用 Python3 编写的多用途聊天机器人，通过 NLP 与深度学�
 
 ```mermaid
 xychart-beta
-    title "Karan-Malik/Chatbot 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 130 --> 134
-    line [131, 133, 133]
+    title "Karan-Malik/Chatbot 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 132 --> 134
+    line [133, 133]
 ```
 
-2026-11-07 131 → 2026-12-07 133（+2）
+2026-11-08 133 → 2026-12-08 133（+0）
 
 
 ---

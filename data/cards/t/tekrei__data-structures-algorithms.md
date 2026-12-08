@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tekrei/data-structures-algorithms 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-06", "2026-12-08"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-06 13 → 2026-12-07 13（+0）
+2026-12-06 13 → 2026-12-08 13（+0）
 
 
 ---

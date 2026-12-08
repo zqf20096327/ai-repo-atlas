@@ -42,6 +42,18 @@
 > L12: 10 站學習路線｜200 項免費資源｜12 項付費延伸｜4 位作者
 > L60: - 免費資源總表：依類型排列的全部免費資源
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iamvista/awesome-ai-learning-tw 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c6c1e861c0bc` · [字段定义](../../DATASET.md)*

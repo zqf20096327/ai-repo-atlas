@@ -41,6 +41,18 @@
 > L102: ## Agent 智能集成 (MCP)
 > L104: `v0.4.0` 起内置 stdio MCP 服务器，让任意支持 Model Context Protocol 的 LLM Agent（opencode、Claude Desktop 等）直接以结构化工具驱动播放、检索与曲库管理
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xuepoo/agent-lx-music 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e8435361e5d7` · [字段定义](../../DATASET.md)*

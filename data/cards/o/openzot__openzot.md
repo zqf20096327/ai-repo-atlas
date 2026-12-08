@@ -1,10 +1,10 @@
 # openzot/openzot
 
-⭐ 32 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/openzot/openzot) · [官网](https://zot.im) · 组织维护
+⭐ 32 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/openzot/openzot) · [官网](https://zot.im) · 个人维护
 
-**单文件自动软件工厂：按工单自动编码构建测试直到验收**
+**无人值守的自动化软件工厂：接工单自动写码测试修复**
 
-约 11 MiB 的单一二进制编码 agent：接收包含目标、验收标准与约束的 YAML 工单，自动完成规划、编辑、构建、测试与修复直至工单结束，无聊天循环与逐次审批，无托管引擎与遥测。通过用户自己的 key 连接任意 OpenAI 兼容提供商（默认 zai/glm-5.2，支持 anthropic、本地 ollama、网关、自定义端点）。提供压缩循环检测、可恢复日志与无人值守运行能力；注意 --dir 不是沙箱，且项目处于 0.x 阶段，行为可能变更。
+zot 是单二进制（约 11 MiB）的自动化编码 agent：读取包含目标、验收标准和约束的工作订单（YAML 文件），自行规划、编辑、构建、测试并修复直至完成，无需逐条确认编辑的对话循环。支持无人值守运行机制：上下文压缩、循环检测、可恢复日志、watch 模式监听订单文件夹。直接对接任意 OpenAI 兼容模型供应商，自带密钥，无遥测。支持 Linux/macOS（amd64/arm64），附容器镜像与源码构建方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制（约 11 MiB）运行，无托管引擎与遥测
-- 工单（YAML）驱动：队列、批量、流式执行直至验收
-- 支持任意 OpenAI 兼容提供商，含本地 ollama 与自定义端点
-- 内建压缩、循环检测与可恢复日志，面向无人值守运行
+- 工单驱动：YAML 订单含目标、验收标准与约束，支持队列/批量/流式
+- 单 ~11 MiB 二进制，直接对接任意 OpenAI 兼容 provider，无遥测
+- 无人值守机制：压缩、循环检测、可恢复日志、--watch 订单投递箱
+- 公开运行的 factory 实例，每 30 分钟按常驻订单交付
 
 ## 适用场景
 
-- 开发者提交工单让 agent 无人值守地完成编码与测试
-- 用本地或自有 API key 运行编码 agent，数据不出本机
-- 以 watch 模式把目录作为任务投递箱持续处理工单
+- 下达明确验收标准的编码任务让 agent 自主完成
+- 挂机持续运行常驻订单自动交付产出
+- 本地 ollama 或自建网关接入自定义模型端点
 
 ## 场景标签
 
@@ -38,22 +38,21 @@
 ## 证据(README 行号)
 
 > L9: zot is an automated software factory in a single ~11 MiB binary. It takes a
-> L11: constraints to hold - and plans, edits, builds, tests and fixes until the work
-> L32: zot defaults to the `zai` provider running `glm-5.2`. Export a key, write an
-> L43: `--provider anthropic`, a local `--provider ollama`, a gateway, a custom
+> L42: the folder into a drop box. Any OpenAI-compatible provider works -
+> L50: - **Built to run unattended.** Compaction, loop detection, resumable logs. → how it works
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openzot/openzot 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 25 --> 33
-    line [26, 29, 30, 31, 32, 32]
+    title "openzot/openzot 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32, 32]
 ```
 
-2026-11-07 26 → 2026-12-07 32（+6）
+2026-11-08 29 → 2026-12-08 32（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ccc3291a86dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `63e6686e32c1` · [字段定义](../../DATASET.md)*

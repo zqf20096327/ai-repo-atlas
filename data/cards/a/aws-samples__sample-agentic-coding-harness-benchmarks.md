@@ -44,13 +44,13 @@ AWS samples 出品的样例仓库，包含两部分：基准测试 harness 驱�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentic-coding-harness-benchmarks 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 17 --> 26
-    line [18, 21, 22, 23, 24, 25, 25]
+    title "aws-samples/sample-agentic-coding-harness-benchmarks 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-07 18 → 2026-12-07 25（+7）
+2026-11-08 21 → 2026-12-08 25（+4）
 
 
 ---

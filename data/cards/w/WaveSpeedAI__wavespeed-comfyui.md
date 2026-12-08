@@ -46,13 +46,13 @@ WaveSpeed AI 官方发布的 ComfyUI 自定义节点插件：通过统一的 Pre
 
 ```mermaid
 xychart-beta
-    title "WaveSpeedAI/wavespeed-comfyui 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-30", "2026-12-07"]
+    title "WaveSpeedAI/wavespeed-comfyui 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
     y-axis "stars" 63 --> 66
-    line [65, 64, 65, 65]
+    line [64, 65, 65]
 ```
 
-2026-11-07 65 → 2026-12-07 65（+0）
+2026-11-08 64 → 2026-12-08 65（+1）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EimanTahir027/Python-Programming-Basics-For-Artificial-Intelligence 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-11-07 155 → 2026-12-07 155（+0）
+2026-11-08 155 → 2026-12-08 155（+0）
 
 
 ---

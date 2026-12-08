@@ -45,13 +45,13 @@ Glowbom Labs 的公开仓库，覆盖 Mobile（iPhone/iPad/Vision Pro，经 Test
 
 ```mermaid
 xychart-beta
-    title "glowbom/Glowbom 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 43 --> 46
-    line [45, 44, 44]
+    title "glowbom/Glowbom 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-07 45 → 2026-12-07 44（-1）
+2026-11-08 44 → 2026-12-08 44（+0）
 
 
 ---

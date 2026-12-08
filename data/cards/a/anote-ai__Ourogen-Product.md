@@ -2,57 +2,57 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/anote-ai/Ourogen-Product) · [官网](https://chat.anote.ai/) · 组织维护
 
-**面向开发者的多智能体 AI 系统框架与配套助手**
+**面向开发者与企业的多智能体 AI 助手 monorepo**
 
-Anote 的 monorepo，包含多智能体 AI 系统的核心组件：Orchestrator 负责任务分配、执行与监控，Agent 为自主执行单元，多个 Agent 组成 Crew 按顺序或分层 Workflow 协作。产品形态覆盖 Web 聊天应用、Flask 后端、npm 发布的编码 CLI、VS Code 扩展、Electron 桌面端与移动端。内置 Agent Registry 提供编码、RFP 撰写、邮件营销、求职等领域的领域 Agent。本地启动通过 docker compose 一键拉起 web、backend、MySQL、Redis 与 Tika。
+Ourogen 是一个 monorepo，包含 Web 聊天应用、Flask 后端、代码 CLI、VS Code 扩展、Electron 桌面应用、移动端与 SDK 等多个包，提供聊天、文档问答和编程辅助。核心机制为多智能体协作：Orchestrator 负责任务分配与监控，Agent、Task、Crew、Workflows 组织协作策略，Models（GPT、Claude、Mistral、Gemini、Llama）与 Tools（搜索、数据提取、文件上传等）支撑执行，内置 Registry 提供编码、RFP、外联等场景 Agent。本地启动依赖 Docker Compose，并提供 npm 发布的 CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Orchestrator/Crew/Workflow 多智能体协作架构
-- docker compose 一键启动 web、backend、MySQL、Redis、Tika
-- Agent Registry 内置编码、RFP、外联、求职等领域 Agent
-- npm CLI、VS Code 扩展、Electron 桌面端等多种分发形式
+- 多智能体框架：Orchestrator/Agent/Task/Crew/Workflows 协作机制
+- 多包形态：Web、CLI、VS Code 扩展、Electron 桌面、移动端与 TS/Python SDK
+- Agent Registry 内置 AI 编码、RFP、外联、求职等领域 Agent
+- 支持 GPT、Claude、Mistral、Gemini、Llama 等模型接入
 
 ## 适用场景
 
-- 自动化功能实现与 pull request 流程
-- 批量生成与发送定制化外联邮件
-- 为开发者搭建与部署协作式多 Agent 系统
+- 搭建多智能体协作系统并管理任务分配
+- 用 AI 辅助完成编码、PR 与功能实现
+- 自动化邮件外联与线索生成流程
+- 通过聊天与文档问答获取 AI 回答
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `AI 助手` `文档问答` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: Ourogen grew out of Autonomous Intelligence, an open-source research project by
-> L32: |**Orchestrator**|Central hub for task assignment, execution, and monitoring. Manages agent interactions and refine
-> L37: |**Models**|Backbone of intelligent agents, enabling capabilities like natural language understanding and reasoning
+> L5: Ourogen is an AI assistant for chat, questions about your documents, and coding help. This
+> L34: |**Orchestrator**|Central hub for task assignment, execution, and monitoring. Manages agent interactions and refine
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anote-ai/Ourogen-Product 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-07"]
+    x-axis ["2026-11-22", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-22 36 → 2026-12-07 36（+0）
+2026-11-22 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c88c1d8fac57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `62ec126027b9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # okfcli/okf
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
 
-**OKF 知识目录格式的厂商中立 Go CLI：创建/校验/索引/搜索**
+**面向 AI Agent 的 OKF 知识目录 CLI：创建、校验、检索与图分析**
 
-面向 Open Knowledge Format（OKF，以带 YAML frontmatter 的 markdown 表示数据目录知识的开放格式）的命令行工具，单个静态二进制、无运行时依赖。命令覆盖 init、validate、lint、index、list、show、search、backlinks、graph 等，实现 OKF v0.2 的溯源、信任分级、生命周期与经证明计算契约校验。设计为 agent-first：okf schema 输出机器可读的 CLI 元数据、命令默认输出 JSON、错误采用结构化信封并带稳定退出码与规则 ID，支持 SARIF 供 CI 集成。项目处于早期开发阶段，serve/render/Go 库为规划功能。
+okf 是 Open Knowledge Format（OKF）的 Go 实现命令行工具，覆盖 bundle 的创建、规范校验、lint、索引生成、标签/文本搜索、反链与图结构检查。为使 AI Agent 无需读文档即可驱动，提供三机制：`okf schema` 输出机器可读的完整 CLI 元数据、默认 JSON 输出、结构化错误信封与稳定退出码。单静态二进制、无运行时依赖，validate 支持 SARIF 2.1.0 供 GitHub 代码扫描接入。项目处于早期开发，`serve`/`render`/`okf-go` 库尚在计划中。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 单个静态二进制，无运行时依赖，可校验百万级概念
-- agent-first：schema 元数据、默认 JSON 输出、结构化错误信封与稳定规则 ID
-- 实现 OKF v0.2：溯源、信任分级、生命周期、经证明计算契约
-- validate 可输出 SARIF 2.1.0 供 GitHub 代码扫描集成
+- `okf schema` 输出每条命令的机器可读元数据，供 Agent 一次调用掌握全部 CLI 表面
+- 所有命令默认输出 JSON，错误以结构化信封与稳定退出码返回
+- validate 支持 SARIF 2.1.0 输出，可直接被 GitHub Code Scanning 摄取
+- 实现 OKF v0.2 的溯源、信任层级、生命周期与证明计算等一等特性
 
 ## 适用场景
 
-- 让 AI agent 自主创建、校验并修复 OKF 知识包
-- 审计迁移或收购遗留的大型 OKF 知识包并生成健康报告
-- 在 CI 中对 OKF 变更做质量门禁与代码扫描
-- 新成员入职时用 agent 逐层浏览团队知识地图
+- 让 AI Agent 自主编写并校验数据目录概念文档的流水线
+- 迁移或收购后对大型 OKF bundle 做健康度审计
+- 在 CI 中以 `okf validate` 作为 PR 质量门禁
+- 新成员由 Agent 引导浏览团队知识图谱
 
 ## 场景标签
 
-`知识图谱` `知识库管理` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "okfcli/okf 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 28 --> 34
-    line [29, 31, 30, 31, 33, 33]
+    title "okfcli/okf 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 29 --> 34
+    line [31, 30, 31, 33, 33]
 ```
 
-2026-11-07 29 → 2026-12-07 33（+4）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b4d24904f8b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0da07a872486` · [字段定义](../../DATASET.md)*

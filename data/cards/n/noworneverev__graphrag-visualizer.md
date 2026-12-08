@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "noworneverev/graphrag-visualizer 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 428 --> 432
-    line [429, 430, 431, 431]
+    title "noworneverev/graphrag-visualizer 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 429 --> 432
+    line [430, 431, 431]
 ```
 
-2026-11-07 429 → 2026-12-07 431（+2）
+2026-11-08 430 → 2026-12-08 431（+1）
 
 
 ---

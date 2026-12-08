@@ -1,10 +1,10 @@
 # MaxonT/TRACES.md
 
-⭐ 37 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MaxonT/TRACES.md) · [官网](https://maxont.github.io/TRACES.md/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MaxonT/TRACES.md) · [官网](https://maxont.github.io/TRACES.md/) · 个人维护
 
-**记录 AI agent 实际操作的开源追溯格式与 CLI**
+**记录 AI agent 执行轨迹的开放格式与 CLI，用于错误分析**
 
-一个开放格式加命令行工具：以每个任务一个仅追加的纯文本/JSONL 文件，按时间戳、工具、动作、结果逐行记录 agent 的每次调用，失败也如实记录。提供 init/run/append/validate/stats/fmt 等命令；validate 会拒绝隐瞒失败的记录（如 ok 旁边是非零退出码）。面向运行编码 agent 的开发者，用于错误分析与自我优化。Python 3.9+ 标准库实现，附 Docker 镜像与 JSON Schema，MIT 许可。
+TRACES.md 定义一种开放文本格式，为 AI agent 的每次工具调用、命令及结果记录一行客观日志（含失败），每个任务一个追加式文件，并提供 traces CLI 执行 init/run/append/validate/stats/fmt 等操作；validate 可检测隐瞒失败的记录，stats 输出按 agent 与工具的失败率，支持 Markdown 与 JSONL 双向转换。面向运行 coding agent 的开发者，仅依赖 Python 3.9+ 标准库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每任务一个仅追加文件，每行一条 ts | tool | action | result 记录
-- traces validate 拒绝隐瞒失败的 trace（如 ok 配非零退出码）
-- Markdown 与 JSONL 双格式无损互转，带 JSON Schema
-- 仅标准库依赖，Python 3.9+，支持 Docker 运行
+- 每任务一个追加式 trace 文件，逐行记录时间、工具、动作与结果
+- traces validate 检测隐瞒失败的记录（如 ok 与非零退出码并存）
+- Markdown 与 JSONL 两种格式经 traces fmt 无损互转，附 JSON Schema
+- CLI 仅依赖 Python 3 标准库，提供 docker 运行方式
 
 ## 适用场景
 
-- 让编码 agent 运行时自动留下可回放的操作记录
-- 分析各 agent/工具的失败率与错误模式
-- 审计 agent 是否如实记录了失败步骤
+- 分析 coding agent 执行任务时的报错与失败步骤
+- 统计各 agent 与各工具的失败率
+- 让 agent 每次任务留下可回放的操作记录以便自优化
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L14: TRACES.md is a simple, open format for recording what AI agents did.
-> L17: Think of TRACES.md as a **flight recorder for agents**: a dedicated, predictable place where every tool call, comma
+> L23:  traces --help in a terminal: a gradient TRACES pixel logo, then the commands grouped as record, check, read and an
+> L97: TRACES.md — a simple, open format for recording what AI agents did. It came out of running several coding agents (C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MaxonT/TRACES.md 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 0 --> 40
-    line [3, 21, 29, 30, 34, 36, 37, 37]
+    title "MaxonT/TRACES.md 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 20 --> 38
+    line [21, 29, 30, 34, 36, 37, 37]
 ```
 
-2026-11-07 3 → 2026-12-07 37（+34）
+2026-11-08 21 → 2026-12-08 37（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ea1fad7361f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5de45c7c81cb` · [字段定义](../../DATASET.md)*

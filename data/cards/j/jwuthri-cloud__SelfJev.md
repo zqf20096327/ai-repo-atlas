@@ -44,13 +44,13 @@ SelfJev 是一个自托管的决策模型（selfjev-4b，基于 Qwen3.5-4B 加 r
 
 ```mermaid
 xychart-beta
-    title "jwuthri-cloud/SelfJev 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 32 --> 51
-    line [50, 34, 33, 33]
+    title "jwuthri-cloud/SelfJev 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 32 --> 35
+    line [34, 33, 33]
 ```
 
-2026-11-07 50 → 2026-12-07 33（-17）
+2026-11-08 34 → 2026-12-08 33（-1）
 
 
 ---

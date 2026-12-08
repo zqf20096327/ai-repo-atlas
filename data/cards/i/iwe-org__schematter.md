@@ -45,13 +45,13 @@ schematter 是 document-schema 格式的验证器：用 JSON-Schema 风格的 YA
 
 ```mermaid
 xychart-beta
-    title "iwe-org/schematter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 16 --> 21
-    line [17, 20, 20]
+    title "iwe-org/schematter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-07 17 → 2026-12-07 20（+3）
+2026-11-08 20 → 2026-12-08 20（+0）
 
 
 ---

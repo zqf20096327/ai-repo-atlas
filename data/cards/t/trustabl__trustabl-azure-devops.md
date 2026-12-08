@@ -45,13 +45,13 @@ Azure DevOps 流水线任务，封装专有工具 trustabl：下载其官方发�
 
 ```mermaid
 xychart-beta
-    title "trustabl/trustabl-azure-devops 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 18 --> 26
-    line [19, 25, 25]
+    title "trustabl/trustabl-azure-devops 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-07 19 → 2026-12-07 25（+6）
+2026-11-08 25 → 2026-12-08 25（+0）
 
 
 ---

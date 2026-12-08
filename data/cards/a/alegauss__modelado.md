@@ -45,13 +45,13 @@ Windows 桌面应用，把物体照片转成 3D 模型并编辑已有模型：3D
 
 ```mermaid
 xychart-beta
-    title "alegauss/modelado 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-07"]
+    title "alegauss/modelado 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-22 3 → 2026-12-07 4（+1）
+2026-11-22 3 → 2026-12-08 4（+1）
 
 
 ---

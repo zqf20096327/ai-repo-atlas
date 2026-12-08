@@ -45,12 +45,12 @@ openereverest.io 官网的源码仓库：OpenEverest 自称首个开源的数据
 ```mermaid
 xychart-beta
     title "openeverest/openeverest.github.io 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-07 11 → 2026-12-07 11（+0）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

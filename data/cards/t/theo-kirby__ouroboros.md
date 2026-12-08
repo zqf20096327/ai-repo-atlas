@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/theo-kirby/ouroboros) · [官网](https://borris.dev) · 个人维护
 
-**让 Claude Code/Codex/Pi 长时间自主跑任务的循环框架**
+**长时程自主 agent 循环框架：以章程驱动三角色循环运行数小时**
 
-面向需要 agent 连续运行数小时的开发者的 Python 框架：一份 charter（使命、完成标准、约束、质量门槛）指导 Actor/Critic/Scribe 三角色循环——Actor 完成并测试一项改动，Critic 只读评审、对照 charter 回退不合格改动并写下一个 prompt，Scribe 记录过程并折叠记忆。需 Python 3.12+、uv 和至少一个已登录的 agent CLI（claude/codex/pi），用 tmux/tern/systemd 会话维持运行。提供用量上限、卡死检测、实时运行页面与 Pushover 推送。
+一个面向长时间运行的 agent 编排框架：用户编写章程（使命、完成判据、约束、质量线），由 Claude Code、Codex 或 Pi 等 CLI 充当 actor/critic/scribe 或 worker/writer 角色循环执行，critic 对不合格更改回退、scribe 记录经过；章程不可被 agent 修改。提供 Python 3.12+ 的 uv 安装方式、YAML 配置（含回退 harness、用量窗口计量）、实时运行页面与海报/论文/产品报告模板输出，内存支持 Governor/Flywheel 图存储或 markdown 文件回退。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Actor/Critic/Scribe 三角色循环，charter 由 agent 不可编辑
-- 用量窗口计量与多 harness 回退切换，运行不阻塞
-- append-only 记忆与 state-claims 图，支持文件或 Flywheel/Governor 后端
-- 每次运行的实时页面（进度/用量/记忆图/迭代时间线）与 Pushover 告警
+- actor-critic-scribe 循环：critic 只读评审并可回退不合格更改
+- 章程（goal.md）不可被 agent 编辑，完成判据以可验证声明书写
+- 用量限额切换回退 harness，支持 tmux/systemd 脱离终端长跑
+- 运行页面与 poster/paper/product 报告模板，Pushover 告警
 
 ## 适用场景
 
-- 让 agent 按我写好的章程通宵推进项目并获得可读分支
-- 出差时通过手机查看长时运行的进度与告警
-- 对 agent 产出做逐项对照章程的评审与回退
+- 让 agent 过夜自主推进研究或开发任务，早上审阅运行分支与报告
+- 为长跑任务配置完成判据、约束与用量上限
+- 生成研究成果的海报/论文式报告或开发进度报告
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Autonomous framework for long-running agents
 > L17: guides Claude Code, Codex or Pi through a loop that runs for hours: one agent
-> L30: You need Python 3.12+, `uv`, and at least one
+> L28: ## Install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "theo-kirby/ouroboros 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "theo-kirby/ouroboros 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-02 31 → 2026-12-07 32（+1）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d00e4ab21e82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e07cacbe305f` · [字段定义](../../DATASET.md)*

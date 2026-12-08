@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/TovTechOrg/Tov-learn) · [官网](https://tovtech.org) · 组织维护
 
-**基于 Claude Code 的交互式 AI 教学 skill，用间隔重复学习编程**
+**在 Claude Code 中运行的 AI 家教技能：间隔重复学 AI 开发**
 
-作为 Claude Code skill 运行的交互式 AI 家教：通过 /learn 命令启动课程，按模块编号浏览课程，教学采用 Journey Format（问题—洞察—项目关联—思考题），quiz 后按分数安排 2/13/34/89 天的间隔重复复习。支持智能续学（提示逾期复习课程）、HTML 可视化进度仪表盘、扫描学习者自己的项目生成架构图作为教学示例，以及可选 TTS 语音朗读。当前课程为 AI Dev，旧课程已归档。需要 Claude Code（Pro 及以上）。
+以 Claude Code skill 形式发布的交互式教学工具：逐节对话式授课并检查理解，扫描用户项目生成架构图作为实例，按测验得分设定间隔重复复习日期（2/13/34/89 天），/learn 命令支持恢复进度、生成 HTML 进度看板。内置 AI Dev 课程（Claude Code、Claude API、agents、MCP），支持希伯来语/英语及可选 TTS 朗读。依赖 Claude Code（Pro 及以上），TTS、幻灯片查看器等附加功能仅限 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 间隔重复复习调度（按 quiz 分数 2/13/34/89 天）
-- 扫描学习者代码库生成可视化架构图并用作课程示例
-- HTML 进度仪表盘（掌握中/进行中/未开始 + 分数）
-- 支持希伯来语/英语与可选 TTS 朗读
+- 对话式分节教学与随堂测验，测验得分决定复习间隔（2/13/34/89 天）
+- 扫描用户代码库生成架构图，将课程概念绑定到用户自己的项目
+- /learn 智能恢复：列出逾期复习、进行中与下一课
+- 进度看板 /learn status 生成 HTML 报告
 
 ## 适用场景
 
-- 我想系统学习 AI 开发并有复习提醒
-- 让导师用我自己正在做的项目解释概念
-- 查看学习进度与待复习课程
+- 跟随时随地的对话式家教系统学习 Claude Code 与 AI 开发
+- 把正在做的项目作为实例来理解课程概念
+- 靠间隔重复日程安排课程复习
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L11: Interactive AI tutor, built as a Claude Code skill.
-> L118: Every section is taught using the **Journey Format**:
+> L8: Built for Claude Code
+> L13: Most AI courses are videos you watch once and forget. Tov-learn is an interactive tutor that runs as a Claude Code 
+> L32: - Claude Code installed (Pro plan or higher)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TovTechOrg/Tov-learn 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-02", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-07 36 → 2026-12-07 37（+1）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `386366e1c307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e9b3ebd86fb6` · [字段定义](../../DATASET.md)*

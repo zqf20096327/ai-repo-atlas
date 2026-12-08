@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whitecircle/circle-guard-bench 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
+    title "whitecircle/circle-guard-bench 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
     y-axis "stars" 80 --> 83
-    line [82, 81, 82, 82]
+    line [81, 82, 82]
 ```
 
-2026-11-07 82 → 2026-12-07 82（+0）
+2026-11-08 81 → 2026-12-08 82（+1）
 
 
 ---

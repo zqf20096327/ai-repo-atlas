@@ -2,57 +2,58 @@
 
 ⭐ 32 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
-**在安卓手机本地运行 pi coding agent 的应用，保留完整扩展生态**
+**手机上的 AI Agent 客户端：离线聊天、本地 Linux 编码、硬件视频/GPU 创作引擎**
 
-一个安卓 App，将终端 coding agent pi 以官方 npm 包形式随 APK 分发，通过其 --mode rpc（JSONL over stdio）驱动，不 fork 或打补丁。App 内打包 Ubuntu 24.04 用户态、Node.js 24.19、git/ripgrep/fd 与 proot，无需 root 即可执行真实 Linux 工具。扩展机制与桌面端一致：扩展、技能、主题、提示词均为普通文件，可用自然语言让 agent 自行搜索、编写、安装。另附设备层扩展（默认关闭、逐项授权）可读屏、点按、读写文件。模型推理依赖用户自配服务或局域网 Ollama/llama.cpp/vLLM，App 不含模型权重。提供 arm64 APK（Android 8.0+），无商店版本，需从 release 或 CI 产物获取。
+基于官方 Pi SDK（@earendil-works/pi-coding-agent 1.7.0）构建的第三方 Android 客户端，定位为手机端 AI agent。核心三块：日常聊天（离线 Markdown/MathJax/Mermaid 渲染、系统级分享入口、本地 JSONL 历史）；本地 Ubuntu 24.04 ARM64 Linux 环境（多标签 PTY 终端、文件查看器、词级 diff 代码编辑）；可选启用的 Android 原生媒体/GPU 引擎（Media3 硬件视频编辑、GPU WebView、AGSL 着色器、Shizuku Shell），默认关闭不占 prompt tokens。需自备模型账户或 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以官方 pi 包 + RPC 模式驱动引擎，扩展生态与桌面端一致
-- APK 内置 Ubuntu 用户态 + Node.js + proot，无需 root、不依赖 Termux
-- 13 条 provider 预设；模型请求发往用户自配服务或局域网运行时
-- 设备能力（读屏/点按/文件等 30 个端点）默认全关、按类授权
+- 内置 Ubuntu 24.04 ARM64 Linux 环境（Node.js/Git/ripgrep）供 agent 编辑代码与运行命令
+- Media3 Transformer 硬件视频编辑与 SoC 硬件 H.264/HEVC 编码
+- GPU WebView 渲染 HTML/Three.js/Canvas 动画并编码为 CFR MP4
+- 兼容上游 Pi 扩展、skills、MCP 与 ~/.pi 布局
 
 ## 适用场景
 
-- 在安卓手机上运行与桌面一致的 pi coding agent 及其扩展
-- 通过自然语言让 agent 自行安装、编写扩展与技能
-- 让 agent 在授权范围内读写本机文件、操作手机界面
+- 用自己的 API key 或 OAuth 订阅在手机上进行离线 AI 聊天
+- 让 AI agent 在手机本地 Linux 环境里读写代码并执行命令
+- 用 AI 在手机上剪辑视频、做 LUT 调色、渲染代码动画
+- 通过 Shizuku 执行 ADB/root 级设备命令
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `聊天机器人` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L23: 一个安卓 App，把 pi 跑在手机本地。
-> L25: pi 是终端里的 coding agent。它的能力几乎全部来自**可扩展性**——而这个 App 的第一件事，
-> L152: - **不做离线推理。** 本地执行不等于本地模型——要么连你自己的服务，要么用局域网里的 Ollama / llama.cpp / vLLM。App 不含任何模型权重。
+> L4:  An AI agent on your phone — clean offline chat, local Linux coding, and hardware-accelerated media &amp; GPU creati
+> L24: - **For everyday chat**: A clean, vendor-neutral mobile chat app with your own model accounts or API keys, offline 
+> L26: - **When you want AI to edit videos, render code animations, or drive a real browser**: An opt-in **Android-Native 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "heikeyangle-code/pi-android 星数(近 13 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 12 --> 33
-    line [13, 17, 18, 20, 21, 22, 24, 25, 26, 30, 31, 32, 32]
+    title "heikeyangle-code/pi-android 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 16 --> 33
+    line [17, 18, 20, 21, 22, 24, 25, 26, 30, 31, 32, 32]
 ```
 
-2026-11-07 13 → 2026-12-07 32（+19）
+2026-11-08 17 → 2026-12-08 32（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c86789132ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2cbcbdde9920` · [字段定义](../../DATASET.md)*

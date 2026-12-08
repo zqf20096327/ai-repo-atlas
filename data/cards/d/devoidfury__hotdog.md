@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/devoidfury/hotdog) · 个人维护
 
-**零依赖的本地开源权重 AI agent 运行框架**
+**面向本地开源模型的零依赖 AI agent 运行框架**
 
-面向本地开源权重模型的 agent harness（框架）：连接 llama.cpp、llama-swap、vllm 或任意 OpenAI 兼容端点，在自有硬件上运行 agent 栈。运行时完全由仓库内 TypeScript 构成，无 npm 依赖、无构建步骤，仅需 Bun >= 1.4.2（源码运行）或可选 npm 安装 @read-receipt/hotdog。功能含工具调用、MCP 客户端、扩展架构、profile、子 agent 与工作流图、上下文压缩等。默认防护栏较少，建议在容器/VM 中运行；macOS/Windows 未测试。
+一个基于 Bun 的 agent harness，通过 TypeScript 源码直接运行，无任何 npm 依赖、无构建步骤。指向 llama.cpp/llama-swap/vllm 等 OpenAI 兼容端点，在本地硬件上跑完整 agent 栈。提供工具调用、扩展架构、Profile 组合、MCP 客户端、子代理与工作流图、JSONL 机器接口、工具调用审批门控，并以进程外执行器与 bwrap/seatbelt 沙箱执行工具命令。支持 one-shot CLI、交互式 CLI、Web UI 与 stdio RPC 四种模式。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 零运行时依赖，源码即运行时，支持 git clone 直跑与 npm 发布双途径
-- 工具调用、MCP 客户端（HTTP+stdio）、扩展架构、profile 组合配置
-- 子 agent、工作流图、上下文自动压缩与 JSONL 会话日志
-- 工具执行隔离：进程外执行器、可选 bubblewrap jail、userGate 审批
+- 零运行时依赖，依赖 Bun 从源码直接运行
+- 支持 MCP 客户端（HTTP + stdio）与子代理/工作流图
+- 工具调用审批门控与 bwrap/seatbelt 沙箱隔离
+- one-shot/交互式 CLI/Web UI/JSONL RPC 四种运行模式
 
 ## 适用场景
 
-- 用本地 llama.cpp/vllm 等后端运行编码与任务 agent
-- 按需扩展工具与系统提示，组装自定义 agent
-- 对供应链敏感、希望可审计源码的用户运行 agent 栈
+- 在本地硬件上运行编码类 AI agent，不依赖云服务
+- 通过扩展和 Profile 定制自己的 agent 行为与工具集
+- 以 JSONL 机器接口将 agent 集成到其他程序
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **agent harness built for local, open-weight models.** Point it at llama.cpp, llama-swap, vllm, or any OpenAI-compat
-> L5: **Zero dependencies** - bring your own Bun and hotdog will run from source code. No `npm install`, no `node_modules`
+> L78: - **Tool calling** -- File operations, bash, HTTP requests, web search, and more
+> L84: - **Subagents and Workflow graphs** -- Delegate work to background task agents, workflows for long-horizon tasks wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "devoidfury/hotdog 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 20 --> 33
-    line [21, 24, 25, 26, 27, 28, 29, 32]
+    x-axis ["2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 23 --> 33
+    line [24, 25, 26, 27, 28, 29, 32, 32]
 ```
 
-2026-11-07 21 → 2026-12-07 32（+11）
+2026-11-08 24 → 2026-12-08 32（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b2e457098b66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bfbc30da5f83` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Vowpal Wabbit 生态下的强化学习客户端库，提供 RL 循环交互侧�
 
 ```mermaid
 xychart-beta
-    title "VowpalWabbit/reinforcement_learning 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    title "VowpalWabbit/reinforcement_learning 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-07 73 → 2026-12-07 74（+1）
+2026-11-08 74 → 2026-12-08 74（+0）
 
 
 ---

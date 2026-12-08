@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ScrapeGraphAI/Scrapegraph-demo 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 115 --> 122
-    line [116, 120, 121, 121]
+    title "ScrapeGraphAI/Scrapegraph-demo 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 119 --> 122
+    line [120, 121, 121]
 ```
 
-2026-11-07 116 → 2026-12-07 121（+5）
+2026-11-08 120 → 2026-12-08 121（+1）
 
 
 ---

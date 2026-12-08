@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rugvedrc/Smart-House-Price-Predictor 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    x-axis ["2026-12-04", "2026-12-08"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-04 16 → 2026-12-07 16（+0）
+2026-12-04 16 → 2026-12-08 16（+0）
 
 
 ---

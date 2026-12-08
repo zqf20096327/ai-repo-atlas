@@ -39,6 +39,18 @@
 > L10: MiniLMs is a research project focused on studying and implementing minimalist language model architectures. The pro
 > L27: A curated collection of learning materials, reference implementations, and research papers used throughout the proj
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kuberwastaken/MiniLMs 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6b4364026e84` · [字段定义](../../DATASET.md)*

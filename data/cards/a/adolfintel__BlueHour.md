@@ -40,6 +40,18 @@
 > L4: This project aims to bring **Vintage Nvidia Techdemos** to modern hardware, with a focus on correctness and future-p
 > L64: This project was developed entirely by me and a local instance of Qwen 3.8 Flash Next, using period-correct hardwar
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adolfintel/BlueHour 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9d6f9ce26705` · [字段定义](../../DATASET.md)*

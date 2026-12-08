@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "baifanxxx/awesome-active-learning 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 806 --> 812
-    line [807, 810, 811, 811]
+    title "baifanxxx/awesome-active-learning 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 809 --> 812
+    line [810, 811, 811]
 ```
 
-2026-11-07 807 → 2026-12-07 811（+4）
+2026-11-08 810 → 2026-12-08 811（+1）
 
 
 ---

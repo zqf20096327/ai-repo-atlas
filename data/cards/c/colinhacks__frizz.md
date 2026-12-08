@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
 
-**本地运行的 Claude Code / Codex 编排控制台与任务队列**
+**本地运行的浏览器端 agent 会话控制台，集中管理多个 agent CLI 线程**
 
-运行在 localhost 的 agent 控制台：以浏览器面板驱动用户已订阅登录的 Claude Code 与 Codex CLI（自带固定版本副本），自身不带模型。核心机制包括：按项目分板的多项目单服务器（端口 9393）、agent 需要用户决策时生成问题卡片的任务队列、每线程独立后台进程（关闭浏览器或停止 Frizz 后线程仍在运行）、Snooze 定时唤醒、Goal 周期性重发目标、GitHub issue/PR 只读集成与 CI/PR 观察器。仅绑定 127.0.0.1，无云端/账号/遥测。要求 Node 22.13+ 与 Claude Code 或 Codex 订阅，支持 macOS/Linux/Windows，通过 npx frizz 运行。
+Frizz 是一个运行在 localhost 的浏览器界面工具，把 Claude Code、Codex、OpenCode、Antigravity 及 ACP 类 agent CLI 的会话统一到看板上管理：线程按 Pinned/Queue/Running/Snoozed/Done 分组，agent 停下时以带选项的问题卡、待办清单形式交付决策；支持评论引用、定时唤醒、持续目标、GitHub issue/PR 转线程与 CI/PR 监听。要求 Node 22.13+ 与已有订阅或 OpenCode，纯本地运行、无账号无遥测。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 驱动 Claude Code 与 Codex 订阅，可逐线程选择后端并同时运行
-- 任务队列以问题卡片呈现 agent 待决策事项，支持多选项与备注
-- 线程为独立分离后台进程，重启后自动重连仍在运行的会话
-- 本地运行：绑定 127.0.0.1，无账号与遥测，审计日志记录于本地 JSONL
+- 浏览器看板统一管理多个 agent CLI 线程，后台进程运行、关标签页不中断
+- 问题卡式交互：agent 以字母选项提问替代长文本输出
+- 支持 Snooze 定时唤醒、持续 Goal 重发提示、CI/PR 状态监听自动恢复
+- 纯本地运行，状态存于用户目录，支持启动前缀注入密钥或代理
 
 ## 适用场景
 
-- 在一个面板里同时管理多个仓库的多个 coding agent 会话
-- 把 agent 的提问、阻塞集中成待办队列逐个处理，替代轮询终端
-- 设置定时目标让 agent 持续推进（如直到 CI 变绿）
+- 同时开多个 agent 任务时集中查看进度，不用轮询终端
+- 把 GitHub issue 一键转成 agent 线程并等待 CI 结果
+- 通过本地切换器管理多个 Claude Code/Codex 账号配额
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L40: - 🤖 **Claude Code *and* Codex.** Pick the backend per thread and run both against the same repo at once. Frizz supp
-> L35: Frizz is a browser tab, a queue, and the agent CLIs you already pay for. It brings no model of its own, automates n
+> L40: Frizz is a browser tab and the agent CLIs you already pay for. It brings no model of its own, automates none of you
+> L147: > No. It drives Claude Code, Codex, OpenCode, Antigravity or another ACP agent on your machine, under your own acc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "colinhacks/frizz 星数(近 9 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 27 --> 37
-    line [28, 29, 30, 31, 32, 33, 34, 36, 36]
+    title "colinhacks/frizz 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 33, 34, 36, 36]
 ```
 
-2026-11-07 28 → 2026-12-07 36（+8）
+2026-11-08 29 → 2026-12-08 36（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `593e52f68460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ddff1820572b` · [字段定义](../../DATASET.md)*

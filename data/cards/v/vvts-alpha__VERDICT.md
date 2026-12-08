@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/vvts-alpha/VERDICT) · 组织维护
 
-**带证据核验的 AI 自动化 Web 渗透测试桌面应用**
+**面向授权测试者的桌面 AI 渗透测试工具，产出带证据的发现**
 
-面向安全测试人员与 Bug Bounty 参与者的 Windows 桌面应用：以模型引导调查结合确定性探针，对登录后的 Web 应用做注入、访问控制、会话、业务逻辑、秘密泄露与盲回调等检测；每个发现需失败阴性对照与至少两次成功重放确认，附请求/响应与浏览器证据供人工复核。内嵌浏览器处理 SSO/MFA/CAPTCHA 登录并捕获会话；支持 Claude、OpenAI 兼容端点等模型配置，可集成 Burp Suite Professional 主动扫描，导出 HTML/PDF/Markdown 报告。仅授权测试使用，安装包未签名。
+VERDICT 是一个 Windows 桌面应用，将模型引导的调查与确定性探针结合，对 Web/API 应用做登录后安全评估：映射站点结构、跨账户角色测试、复核每个发现对应的请求/响应与浏览器证据，并导出 HTML/PDF/Markdown/CSV 报告。覆盖注入、访问控制、会话、业务逻辑、密钥暴露与盲回调检测。应用内嵌运行时与服务，本地运行评估；需自备 LLM 凭据，可选接入 Burp Suite Pro 做主动扫描。许可为 PolyForm Noncommercial，仅限非商业用途。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 重放式确认：阴性对照失败+两次成功重放才算发现
-- 内嵌浏览器完成 SSO/MFA/CAPTCHA 手动登录并捕获会话
-- Deep/Light 双模型配置，支持 OpenAI 兼容自定义端点与本地模型服务
-- 可接 Burp Suite Professional 串行主动扫描与 Collaborator 回调
+- 从 URL 出发的评估工作流：站点映射、角色定义、发现复核、报告导出
+- 内嵌浏览器支持 SSO/MFA/CAPTCHA 手动登录并捕获会话后继续诊断
+- 基于重放的发现确认：需阴性对照失败加至少两次阳性重放
+- 可选 Burp Suite Professional 主动扫描与 Collaborator 带外回调
 
 ## 适用场景
 
-- 对我拥有或获授权的 Web 应用做登录后自动化渗透测试
-- Bug Bounty 中核验发现真实性并导出带证据的报告
-- 跨账号角色测试访问控制问题
+- 对自己拥有或获授权的系统做自动化 Web 安全评估
+- 需要登录态（SSO/MFA）的应用渗透测试取证
+- 生成含请求/响应证据的评估报告用于复核
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L5: **Web and API security assessments, from login to evidence, in one desktop app.**
 > L15: VERDICT combines model-guided investigation with deterministic probes and evidence review. The Windows app includes
-> L35: The engine covers injection, access control, sessions, business logic, secret exposure, and blind callbacks. See de
+> L31: |**Review evidence**|Inspect findings alongside requests, responses, and captured browser evidence. Tested, exclude
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vvts-alpha/VERDICT 星数(近 9 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 25 --> 35
-    line [26, 27, 28, 31, 32, 33, 34, 33, 32]
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 26 --> 35
+    line [27, 28, 31, 32, 33, 34, 33, 32, 32]
 ```
 
-2026-11-07 26 → 2026-12-07 32（+6）
+2026-11-08 27 → 2026-12-08 32（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d5dbc1617c2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `058258372ddb` · [字段定义](../../DATASET.md)*

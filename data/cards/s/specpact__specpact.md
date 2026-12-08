@@ -45,12 +45,12 @@ Node.js CLI 工具，为 AI 辅助开发提供规格驱动开发（Spec-Driven D
 ```mermaid
 xychart-beta
     title "specpact/specpact 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-07 14 → 2026-12-07 14（+0）
+2026-11-08 14 → 2026-12-08 14（+0）
 
 
 ---

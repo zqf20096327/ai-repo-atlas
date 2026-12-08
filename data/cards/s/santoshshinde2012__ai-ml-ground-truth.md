@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "santoshshinde2012/ai-ml-ground-truth 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-12-07"]
-    y-axis "stars" 38 --> 43
-    line [39, 41, 42, 42]
+    title "santoshshinde2012/ai-ml-ground-truth 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-08"]
+    y-axis "stars" 40 --> 43
+    line [41, 42, 42]
 ```
 
-2026-11-02 39 → 2026-12-07 42（+3）
+2026-11-08 41 → 2026-12-08 42（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Ariadne 是一个 Rust 编写的 MCP 服务器，面向编码代理：将 Kubern
 ```mermaid
 xychart-beta
     title "REASY/k8s-ariadne-rs 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-07 22 → 2026-12-07 22（+0）
+2026-11-08 22 → 2026-12-08 22（+0）
 
 
 ---

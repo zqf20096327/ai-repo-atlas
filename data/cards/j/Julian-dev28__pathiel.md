@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Julian-dev28/pathiel) · [官网](https://julian-dev28.github.io/pathiel/) · 个人维护
 
-**让 Claude 在 Hyperliquid 交易永续合约的 MCP 服务器插件**
+**让 Claude 通过 MCP 在 Hyperliquid 交易永续合约的工具**
 
-免费开源的 Hyperliquid MCP 服务器与 Claude Code 插件：提供 30 个工具，从 Claude Code、Claude Desktop、Cursor 或任意 MCP 客户端读取 Hyperliquid 永续合约行情与账户并下单。每笔交易为带止损和止盈目标的括号单，默认风险配置 3 倍杠杆、每笔权益 1%。提供原油（布伦特/WTI）与金属（金/银）交易台简报。无密钥时只读；公开安装默认运行于主网、涉及真实资金，可用环境变量切换至测试网。安装需 Claude Code 与 Python 3.11+。
+开源的 Hyperliquid MCP server 与 Claude Code 插件，提供 30 个工具：读取永续合约行情、订单簿、资金费与账户持仓，并通过 place_bracket 下单。每笔订单为带入场、止损、止盈的 bracket 单，默认风控为 3 倍杠杆、每笔 1% 权益。无密钥时只读，添加 API 钱包后可实盘，支持 testnet。提供原油、金属、S&P 500 与 HYPE 的 desk briefs。面向使用 Claude Code/Claude Desktop/Cursor 等 MCP 客户端的交易者。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 30 个 MCP 工具覆盖行情、账户、风控、下单与交易台
-- 每单必带止损与止盈的括号单结构，默认 3x / 1% 风险配置
-- 无密钥只读模式，测试网一键切换
-- 原油与金属交易台简报（EIA、FRED、CFTC 等公开数据源）
+- 30 个 MCP 工具，覆盖行情读取、账户读取、风控头寸计算与下单
+- 每笔订单强制 bracket 结构：入场、止损、止盈一体，拒绝低于 2R 的单
+- 无密钥即只读，API 钱包密钥只能交易不能提现
+- 七个订单工具标记为 destructive，Claude Code 每次实盘调用前询问
 
 ## 适用场景
 
-- 在 Claude Code 中用自然语言查询 Hyperliquid 行情与持仓
-- 通过对话让 Claude 按固定风险规则下括号单交易永续合约
-- 先用测试网或 dry-run 模式练习下单流程
+- 在 Claude Code 中研究 Hyperliquid 永续市场行情与资金费
+- 让 Claude 按预设风控参数代为计算头寸并下单
+- 用 testnet 与模拟资金练习交易流程
+- 获取原油、贵金属等 desk briefs 作为研究起点
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21: pathiel is a free, open-source Hyperliquid MCP server and Claude Code plugin: 30 tools that read Hyperliquid perpet
-> L10: MCP server
+> L90: pathiel is two MCP servers that speak stdio, so anything that runs MCP can use them: Claude Code, Claude Desktop, C
+> L162: `scripts/pathiel-mcp-server.py` lists 30 tools over stdio to a plugin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Julian-dev28/pathiel 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-07"]
+    x-axis ["2026-11-13", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-13 36 → 2026-12-07 36（+0）
+2026-11-13 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `78dc729428b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `1877ad791c84` · [字段定义](../../DATASET.md)*

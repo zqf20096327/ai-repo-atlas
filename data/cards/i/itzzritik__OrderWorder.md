@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itzzritik/OrderWorder 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 138 --> 143
-    line [139, 142, 142]
+    title "itzzritik/OrderWorder 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 141 --> 143
+    line [142, 142]
 ```
 
-2026-11-07 139 → 2026-12-07 142（+3）
+2026-11-08 142 → 2026-12-08 142（+0）
 
 
 ---

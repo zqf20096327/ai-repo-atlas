@@ -45,13 +45,13 @@ Hegelion 是一个 Python 库 + MCP 服务器，向 LLM 编辑器（Claude Deskt
 
 ```mermaid
 xychart-beta
-    title "Hmbown/Hegelion 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 173 --> 177
-    line [174, 176, 175, 175]
+    title "Hmbown/Hegelion 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 174 --> 177
+    line [176, 175, 175]
 ```
 
-2026-11-07 174 → 2026-12-07 175（+1）
+2026-11-08 176 → 2026-12-08 175（-1）
 
 
 ---

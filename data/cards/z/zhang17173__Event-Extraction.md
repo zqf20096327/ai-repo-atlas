@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhang17173/Event-Extraction 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 607 --> 610
-    line [608, 609, 609]
+    title "zhang17173/Event-Extraction 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 608 --> 610
+    line [609, 609]
 ```
 
-2026-11-07 608 → 2026-12-07 609（+1）
+2026-11-08 609 → 2026-12-08 609（+0）
 
 
 ---

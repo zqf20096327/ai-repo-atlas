@@ -40,6 +40,18 @@
 > L21: 💜 The self-contained x64 archive runs from a local folder without writing to protected system locations. The packag
 > L45: The source documents this default `config/settings.json` profile:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TileAreaNurture/Flux-Local-Ai 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
+```
+
+2026-12-07 92 → 2026-12-08 92（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c4a1a591fc8d` · [字段定义](../../DATASET.md)*

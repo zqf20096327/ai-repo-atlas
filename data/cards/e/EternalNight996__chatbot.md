@@ -41,6 +41,18 @@ Windows 桌面控制台（Tauri 2 + Python sidecar），把多个 QQ 机器人�
 > L14: **Chatbot** 把多个 QQ 机器人、AI 对话、长期记忆和渠道任务放进一个 Windows 桌面控制台。它不依赖云端账号体系，机器人实例、聊天数据、记忆库和素材都优先留在本机；需要接外部模型或开放平台时，再由你显式配置。
 > L56: |渠道|MCP 渠道中台|✅|Agent 可通过 MCP 以任务方式调用渠道能力|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EternalNight996/chatbot 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f04fc9d5f6ad` · [字段定义](../../DATASET.md)*

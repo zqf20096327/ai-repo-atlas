@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TadMSTR/homelab-agent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 42 --> 47
-    line [43, 46, 46]
+    title "TadMSTR/homelab-agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-07 43 → 2026-12-07 46（+3）
+2026-11-08 46 → 2026-12-08 46（+0）
 
 
 ---

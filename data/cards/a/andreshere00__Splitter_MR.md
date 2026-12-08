@@ -46,12 +46,12 @@ SplitterMR 是将多格式数据读取并切分为 LLM 可用文本块的 Python
 ```mermaid
 xychart-beta
     title "andreshere00/Splitter_MR 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-07 28 → 2026-12-07 28（+0）
+2026-11-08 28 → 2026-12-08 28（+0）
 
 
 ---

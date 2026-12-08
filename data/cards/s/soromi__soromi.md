@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/soromi/soromi) · [官网](https://soromi.dev) · 个人维护
 
-**AI 编程 agent 的桌面工作台：多项目终端、账号隔离与远程查看**
+**给 AI 编码 agent 的统一宿主：按项目管理终端、账号与会话**
 
-基于 Rust daemon + Electron 的开源桌面应用，为 AI 编程 agent CLI 提供统一运行环境：每个项目文件夹获得独立工作区、终端与账号，daemon 持有全部状态，关闭窗口后 agent 继续运行。支持 Claude Code、Codex、Grok Build 三类 provider，通过环境变量（如 CLAUDE_CONFIG_DIR、CODEX_HOME、GROK_HOME）实现多账号隔离，并借助 agent 自身 hook 事件触发通知。提供端到端加密的配对设备远程查看能力（XChaCha20-Poly1305，中继为可自部署的 Cloudflare Worker），手机客户端处于开发中未发布。macOS/Windows/Linux 提供安装包。
+一个桌面应用加常驻 daemon，把每个工作文件夹组织成 workspace：各带终端、agent CLI 与独立账号，可像 Slack 工作区一样切换；关闭窗口后 agent 继续运行，重新打开可恢复会话。内置账号隔离（各 agent 指向独立配置目录）、基于 hook 事件的完成/权限提醒、文件夹范围限定、技能侧边栏、文件树预览，以及经 XChaCha20-Poly1305 端到端加密中继的远程访问（手机客户端开发中）。提供 macOS 安装包、Linux deb/rpm，daemon 可单独装在 Linux 服务器；源码开发需 Node 22+、pnpm 10 与 Rust。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 每工作区独立终端、多标签并行运行多个 agent，重启后可恢复
-- 通过环境变量为每个 agent 分配独立账号配置目录，实现多登录隔离
-- 端到端加密中继支持远程设备接入，中继可自部署到自己的 Cloudflare 账号
-- daemon 为唯一状态权威，所有 UI（桌面/移动）均为无状态 viewport
+- daemon 常驻持有 PTY 与会话状态，UI 仅为无状态 viewport
+- 按 provider 插件化管理 Claude Code / Codex / Grok Build CLI，支持账号隔离与事件钩子
+- 设备配对的端到端加密远程访问，无入站端口，中继可用自有 Cloudflare Worker
+- workspace 可导出为文件分享，通知与防休眠等陪伴功能
 
 ## 适用场景
 
-- 同时管理多个项目的 AI 编程 agent，像切换 Slack 工作区一样切换
-- 为工作、个人、客户账号分别运行同一 agent 且互不混淆
-- 离开电脑时收到 agent 请求权限或完成的通知
-- 在 Linux 服务器上安装 daemon，从手机远程查看和接管终端会话
+- 在多个项目间切换并保持各 agent 会话不中断
+- 让工作/个人/客户账号在各自 agent 中互不混淆
+- 通过手机或另一台设备接续查看并操作远程 agent 终端
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 运行环境
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L165: A provider is a coding-agent CLI Soromi can run, isolate per account, and listen to. Adding one
-> L174:  &nbsp; Claude&nbsp;Code
-> L180:  &nbsp; Codex
+> L164: A provider is a coding-agent CLI Soromi can run, isolate per account, and listen to. Adding one
+> L204: Soromi is one idea repeated everywhere: **the daemon is the product, and every UI is just a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "soromi/soromi 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
-    y-axis "stars" 31 --> 36
-    line [32, 34, 35, 35]
+    title "soromi/soromi 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-07 35（+3）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1051682118b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `faf60c3e5f05` · [字段定义](../../DATASET.md)*

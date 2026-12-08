@@ -42,6 +42,18 @@
 > L26: Most AI game-art scripts stop at generating raw square PNGs. **Game Asset Studio** handles the entire production pi
 > L43: 7. **AI Agent Native (`126` Stdio MCP Tools + Bundled Skills)**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JaySpiffy/GameAssetStudio 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-07 33 → 2026-12-08 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e2a8222faae0` · [字段定义](../../DATASET.md)*

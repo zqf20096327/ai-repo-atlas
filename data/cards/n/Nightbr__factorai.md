@@ -44,13 +44,13 @@ Rust 编写的桌面端 Agentic Development Environment（ADE）：将每个会�
 
 ```mermaid
 xychart-beta
-    title "Nightbr/factorai 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 29 --> 35
-    line [30, 32, 33, 34, 34]
+    title "Nightbr/factorai 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-11-07 30 → 2026-12-07 34（+4）
+2026-11-08 32 → 2026-12-08 34（+2）
 
 
 ---

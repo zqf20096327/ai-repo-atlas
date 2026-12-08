@@ -44,13 +44,13 @@ Simpod 通过原生 Swift helper 捕获 iOS 模拟器画面（H.264 60FPS、MJPE
 
 ```mermaid
 xychart-beta
-    title "cscoderr/simpod 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    title "cscoderr/simpod 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 26 --> 29
+    line [27, 28, 28]
 ```
 
-2026-11-07 26 → 2026-12-07 28（+2）
+2026-11-08 27 → 2026-12-08 28（+1）
 
 
 ---

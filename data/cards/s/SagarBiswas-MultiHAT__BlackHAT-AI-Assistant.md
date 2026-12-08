@@ -45,12 +45,12 @@ Python 编写的本地桌面工具，基于 Tkinter 构建 GUI。用户输入自
 ```mermaid
 xychart-beta
     title "SagarBiswas-MultiHAT/BlackHAT-AI-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-07 21 → 2026-12-07 21（+0）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

@@ -46,13 +46,13 @@ checkmate 为 AI 编码 agent 提供一套目标驱动的行为规则：先识�
 
 ```mermaid
 xychart-beta
-    title "rover-001/checkmate 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 3 --> 10
-    line [4, 9, 9]
+    title "rover-001/checkmate 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
 ```
 
-2026-11-07 4 → 2026-12-07 9（+5）
+2026-11-08 9 → 2026-12-08 9（+0）
 
 
 ---

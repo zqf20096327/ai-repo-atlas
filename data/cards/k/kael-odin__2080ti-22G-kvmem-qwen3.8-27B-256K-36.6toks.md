@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kael-odin/2080ti-22G-kvmem-qwen3.8-27B-256K-36.6toks 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    title "kael-odin/2080ti-22G-kvmem-qwen3.8-27B-256K-36.6toks 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-10-21 8 → 2026-12-07 10（+2）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

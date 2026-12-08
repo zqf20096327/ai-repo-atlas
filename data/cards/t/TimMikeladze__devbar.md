@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TimMikeladze/devbar) · [官网](https://devbar.sh) · 个人维护
 
-**给前端开发者的网页标注工具栏：采集 UI 信息并生成交给 AI agent 的提示**
+**网站内嵌标注工具栏：采集 UI 信息生成 agent 可用的提示词**
 
-可挂载在任意网站的 React 工具栏：通过 Select/Marker/Draw/Capture/Record 工具在页面上标注，采集元素选择器、计算样式、React 组件树路径与截图，连同任务描述导出为 markdown 提示、JSON、HTML 或 PDF。内置本地 CLI 服务器，可将报告分发给项目中的 agent CLI（claude/codex/opencode）自动执行，或通过 MCP 让已打开的 agent 会话检查、截图当前页面。另提供 Manifest V3 Chrome 扩展，无需修改站点代码即可启用。仅限 localhost 页面与本地回环运行。
+以 React 组件、CDN 脚本或 Chrome 扩展形式嵌入任意网站的调试工具栏，提供 Select/Marker/Draw/Capture/Record 五种标注工具，采集元素选择器、计算样式、React 组件树与截图并导出为单个 prompt。通过本地 CLI（bunx devbar.sh）将报告推送给项目内运行的 agent CLI（claude/codex/opencode），或经 MCP 供已开启的 agent 会话拉取；另提供 Workspace 路由查看运行状态、模型与费用。标注捕获仅在 localhost 页面探测，分发保持在 loopback。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 元素选择器、React 组件树、计算样式与截图采集并导出为 agent 提示
-- 报告可自动分发给 claude/codex/opencode agent CLI，或经 MCP 供已有会话拉取
-- Manifest V3 Chrome 扩展可在任意页面注入工具栏，无需改站点代码
-- 提供 .md/.json/.html/.pdf 四种导出格式
+- Select 工具捕获元素选择器、React 组件路径与诊断信息，支持键盘在父子/兄弟节点间切换
+- 标注与任务说明合并导出为 agent-ready prompt，截图以文件形式供 agent 读取
+- 内置 stdio MCP 服务器（自实现，不依赖 MCP SDK），供已有 agent 会话拉取报告并检查/截图页面
+- Agent tab 展示运行队列、所用模型、费用与 agent 的完整 prompt 与输出
 
 ## 适用场景
 
-- 在网页上圈点 UI 问题并一键生成给 AI agent 修复的提示
-- 把 UI 缺陷整理成可附加到工单的独立 HTML/PDF 报告
-- 让已打开的 agent 会话通过 MCP 实时检查和截图我正在看的页面
+- 前端评审时标注 UI 问题并一键派发给本地编码 agent 修改
+- 让已开启的 agent 会话通过 MCP 检查和截图当前浏览的页面
+- 导出带选择器与组件树的结构化 bug 报告
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/前端调试与 agent 工作流
 
 ## 证据(README 行号)
 
-> L3: Drop-in toolbar for any website. Annotate the UI and capture selectors, computed
-> L4: styles, React component trees, and screenshots as an agent-ready prompt.
-> L102: - **Push** — the report is handed to an agent CLI (`claude`, `codex`, or
+> L103: - **Push** — the report is handed to an agent CLI (`claude`, `codex`, or
+> L111: claude mcp add devbar -- bunx devbar.sh mcp
+> L117: |`devbar mcp`|MCP server on stdio|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TimMikeladze/devbar 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    title "TimMikeladze/devbar 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-11-07 31 → 2026-12-07 33（+2）
+2026-11-08 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `cdaab4036ec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d5d019733d41` · [字段定义](../../DATASET.md)*

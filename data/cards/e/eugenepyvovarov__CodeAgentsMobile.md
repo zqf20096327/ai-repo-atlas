@@ -44,13 +44,13 @@ OpenCode 的 iOS 移动客户端：用户连接任意 Linux SSH 服务器，在�
 
 ```mermaid
 xychart-beta
-    title "eugenepyvovarov/CodeAgentsMobile 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 156 --> 161
-    line [157, 158, 159, 160, 160]
+    title "eugenepyvovarov/CodeAgentsMobile 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160, 160]
 ```
 
-2026-11-07 157 → 2026-12-07 160（+3）
+2026-11-08 158 → 2026-12-08 160（+2）
 
 
 ---

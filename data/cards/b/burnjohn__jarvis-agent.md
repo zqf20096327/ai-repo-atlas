@@ -42,6 +42,18 @@
 > L123: The **engine** is a plain Node process that owns all state. Claude only thinks: it is started as `claude -p`
 > L135: |State|Postgres 18 with an append-only journal|`compose.yaml`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "burnjohn/jarvis-agent 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-07 17 → 2026-12-08 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `03377d101767` · [字段定义](../../DATASET.md)*

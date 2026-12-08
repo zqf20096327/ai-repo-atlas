@@ -2,15 +2,15 @@
 
 ⭐ 35 · TypeScript · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/unstackedapps/opensuitemcp) · [官网](https://opensuitemcp.com) · 组织维护
 
-**面向 NetSuite 的 MCP 客户端/服务器：用 AI 对话操作业务数据**
+**NetSuite ERP 的 MCP 客户端：让 AI 模型连接企业业务数据**
 
-自托管的 NetSuite MCP 客户端，提供聊天 UI，接入 NetSuite AI Connector Service 与 MCP Standard Tools，可在对话中运行 SuiteQL、记录、报表、保存搜索等工具；自带角色（Personas）、四来源技能体系（Oracle/Community/Connected/Custom）与 Companion 提示词库。支持自带 LLM key（Gemini/Claude/OpenAI/OpenAI 兼容端点），也可作为 MCP 服务器让外部 agent 以用户身份操作 NetSuite 工作区。需 Node.js 22+ 与 Docker（本地 PostgreSQL/Redis/SearXNG），仅限内部使用自托管，商业权利由 Unstacked Apps 保留。
+Source-available 的 NetSuite MCP 客户端，提供聊天 UI 接入 NetSuite AI Connector Service 与 MCP Standard Tools，可在对话中运行 SuiteQL、记录、报表与保存的搜索。支持 BYO LLM key（Gemini/Claude/OpenAI 或 OpenAI 兼容端点）、Personas 角色系统、四种来源的技能包管理（Oracle/Community/Connected/Custom）、Companion 提示词库；也可作为 MCP server 供外部 agent 以用户身份操作工作区。支持单命令服务器安装与 AWS 部署，自托管供内部使用，商业权利归 Unstacked Apps。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 聊天中直接运行 NetSuite 的 SuiteQL、记录、报表、保存搜索等 MCP 工具
-- 可作为 MCP 服务器，让外部 AI agent 以用户身份与权限操作 NetSuite 工作区（OAuth 2.1/DCR 或 Bearer 认证）
-- 四来源技能体系（Oracle/Community/Connected/Custom）与角色（Personas）机制
-- 自带 LLM key：支持 Gemini、Claude、OpenAI 及 OpenAI 兼容端点
+- 通过 NetSuite AI Connector + MCP Standard Tools 在聊天中运行 SuiteQL、记录、报表与保存的搜索
+- 可同时作为 MCP server，外部 agent 经 OAuth 2.1 或 Bearer 认证以用户权限操作
+- 四种技能来源（Oracle/Community/Connected/Custom）与 Auto/Slash command/Disabled 三种调用模式
+- 支持 pnpm bootstrap:aws 一键在 AWS 部署与一键销毁
 
 ## 适用场景
 
-- 用对话方式查询和操作 NetSuite 业务数据
-- 让外部 AI agent 以我的身份在 NetSuite 工作区内执行任务
-- 通过内置专家角色与技能库定制业务助手
+- 让团队通过对话查询和操作 NetSuite 业务数据
+- 为不同岗位配置专属 Persona 与配套技能
+- 把外部 AI agent 接入企业 NetSuite 工作区
+- 在 AWS 或自有 Linux 服务器上自托管部署
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L7: Source-available **NetSuite MCP client** — chat UI for NetSuite’s AI Connector Service, MCP Standard Tools, Companio
 > L9: Bring your own LLM keys (**Google Gemini**, **Anthropic Claude**, **OpenAI**, or an **OpenAI-compatible** endpoint).
-> L89: With AI Connector + MCP Standard Tools connected, chat can run SuiteQL, records, reports, saved searches, and relat
+> L102: OpenSuiteMCP can also be an **MCP server**, so an external AI agent works
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "unstackedapps/opensuitemcp 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 28 --> 36
-    line [29, 31, 32, 33, 34, 35, 35]
+    title "unstackedapps/opensuitemcp 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 29 → 2026-12-07 35（+6）
+2026-11-08 31 → 2026-12-08 35（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `cd7c9bca659f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9dfd9b14a4e0` · [字段定义](../../DATASET.md)*

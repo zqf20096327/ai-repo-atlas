@@ -43,12 +43,12 @@ Jupyter Notebook/Google Colab 项目：加载预训练 Mask R-CNN 模型对视�
 ```mermaid
 xychart-beta
     title "AsadiAhmad/Object-Tracking 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-07 13 → 2026-12-07 12（-1）
+2026-11-08 13 → 2026-12-08 12（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/c8dhjp4tyv-bit/hawkpoint-npu-llm) · 个人维护
 
-**在 AMD XDNA1 NPU 上运行小模型推理的研究运行时**
+**在 AMD XDNA1 NPU 上运行小型 LLM 的推理运行时**
 
-面向 Phoenix/Hawk Point Ryzen AI 处理器第一代 XDNA NPU（npu1 AIE2 阵列）的实验性 LLM 推理项目，基于 MLIR-AIE/IRON 将 SmolLM 135M 与 Qwen2.5 0.5B 的解码层实现为 AIE2 内核。仓库含三条独立路径：原生 MLIR-AIE 运行时（附 OpenAI 兼容 API 服务器）、Ollama XDNA1 补丁（让 Ollama Qwen 模型跨 CPU/GPU/NPU 共享）、以及 Colibri 直连 C/XDNA 后端。限制：硬件上下文固定 64 token，仅支持四个特定 checkpoint，需自行搭建 MLIR-AIE 环境与匹配驱动/固件，作者声明非生产就绪且与 AMD 等无关联。
+面向 Phoenix/Hawk Point Ryzen AI 处理器的实验性研究项目：提供三条独立运行路径——原生 MLIR-AIE/IRON 运行时、Ollama XDNA1 补丁、Colibri C/XDNA 后端，将 SmolLM 135M 与 Qwen2.5 0.5B 检查点编译到 AIE2 阵列执行，CPU 负责分词与编排。附带 OpenAI 兼容 API 服务器、终端聊天、Open WebUI 启动器、Prometheus 指标与 Dockerfile/Compose。仅支持四个匹配硬件图的检查点，非 AMD 官方项目，alpha 标签不代表可用于生产。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将 decoder projections/RMSNorm/RoPE/attention/KV cache/SwiGLU 实现为 AIE2 内核直接运行于 npu1
-- Ollama XDNA1 补丁使 Ollama Qwen 模型跨 CPU、GPU、NPU 共享
-- OpenAI 兼容 /v1/chat/completions API，支持流式、多候选、采样参数与 prefix 缓存
-- 提供 Docker Compose 部署、Prometheus 指标端点与 Open WebUI 一键启动
+- 三条独立 XDNA1 运行路径：原生 MLIR-AIE、Ollama 补丁、Colibri 后端
+- OpenAI 兼容 /v1/chat/completions 与 /v1/completions 端点，支持流式输出
+- 可配置 NPU/CPU 层卸载的混合执行与前缀缓存
+- 仅接受 hidden size/层数/词表等匹配已实现硬件图的检查点
 
 ## 适用场景
 
-- 在 Ryzen AI 笔记本上让小参数模型占用 NPU 运行推理
-- 给现有 Ollama 工作流接入 XDNA1 NPU 后端
-- 研究 AIE2 阵列上 transformer 内核的部署与性能分析
+- 在 Ryzen AI NPU 上本地推理 SmolLM/Qwen 小模型
+- 通过 Ollama 补丁让现有 Qwen 模型调度 NPU
+- 为 Open WebUI 提供 OpenAI 兼容的本地 NPU 后端
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: Run compatible SmolLM 135M and Qwen2.5 0.5B transformer checkpoints on the
-> L5: The implementation uses MLIR-AIE/IRON and targets the `npu1` AIE2 array
-> L31: |Ollama XDNA1 patch|Existing Ollama Qwen models shared across CPU, GPU, and NPU|
+> L26: This repository now contains three independent XDNA1 paths:
+> L30: |Native MLIR-AIE runtime below|Small supported checkpoints with a custom OpenAI-compatible server|
+> L158: - OpenAI-compatible `POST /v1/chat/completions` and `POST /v1/completions`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "c8dhjp4tyv-bit/hawkpoint-npu-llm 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 26 --> 34
-    line [27, 31, 32, 33, 32, 32]
+    title "c8dhjp4tyv-bit/hawkpoint-npu-llm 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 32, 32]
 ```
 
-2026-11-07 27 → 2026-12-07 32（+5）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `f5b6fda8673a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `06ed003726cc` · [字段定义](../../DATASET.md)*

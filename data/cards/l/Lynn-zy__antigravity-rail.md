@@ -41,6 +41,18 @@
 > L31: Antigravity Rail 把动态生成的 `rules/AGENTS.md`、三个 `fail-open` 运行时 Hook（`PostToolUse` 与 `PreInvocation`）和侧边栏 Sidecar 面板组合
 > L37: |运行开销|纯文本|纯 Node.js ESM（>= 20），0 个 npm 依赖，正常轮次 Hook 零额外上下文注入|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lynn-zy/antigravity-rail 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `dd241addf955` · [字段定义](../../DATASET.md)*

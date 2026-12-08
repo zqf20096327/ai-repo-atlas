@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/oaknational/oak-ai-lesson-assistant) · [官网](https://labs.thenational.academy) · 组织维护
 
-**Oak 国家学院的 AI 课程规划助手（Aila）monorepo**
+**Oak 国家学院的教师 AI 备课助手（Aila）开发仓库**
 
-Oak National Academy 面向教师课程规划的 AI 助手项目仓库，以 Turborepo monorepo 组织，包含 Next.js 应用与 aila 包等组件。README 声明项目主要为内部使用，不预期外部用户运行，安装文档（pnpm、Doppler 密钥管理、Docker Postgres 数据库、Prisma schema）面向内部环境。包含 Jest 与 Playwright 测试、ESLint/Prettier/Sonar 等代码质量工具，目前不接受外部代码贡献。
+Oak National Academy 的 AI 项目集合，核心为 AI 备课助手 Aila，采用 Turborepo monorepo 组织，包含 NextJS 应用与 aila 等包。README 以内部开发流程为主：pnpm 安装、Doppler 密钥管理、Postgres+pgvector 的 Docker 数据库启动、Jest/Playwright 测试（含带 @openai 标签的真实 API 测试）、Sonar/ESLint/Prettier 等质量工具链，以及基于 conventional commit 的发布流程。README 声明主要面向内部使用，暂不接受外部贡献。
 
 ## 筛选速览
 
@@ -20,37 +20,39 @@ Oak National Academy 面向教师课程规划的 AI 助手项目仓库，以 Tur
 
 ## 能力要点
 
-- Turborepo monorepo 结构，含 Next.js 应用与 aila 包
-- 使用 Doppler CLI 管理密钥
-- Docker 启动 Postgres（含 pgvector）并用 Prisma 管理数据
-- 提供 Jest 单元测试与 Playwright 端到端测试
+- Turborepo monorepo，含 NextJS 应用与 packages/aila 组件
+- 使用 Postgres + pgvector 的 Docker 数据库环境
+- Playwright 端到端测试，含调用 OpenAI API 的 @openai 标签测试
+- Sonar/ESLint/Prettier/Dependency Cruiser 质量工具链
 
 ## 适用场景
 
-- Oak 内部开发与测试 AI 课程规划工具
-- 了解教育机构 AI 助手项目的工程组织方式
+- 研究 Oak 备课助手 Aila 的实现结构
+- 复用其 monorepo 工程化与测试组织方式
+- 了解教育场景 AI 应用的内部开发流程
 
 ## 场景标签
 
- · 领域:教育/AI 应用
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: > **Disclaimer**
+> L6: > This project is intended primarily for internal use by Oak National Academy. While the repository is public, there
 > L8: Oak AI Lesson Assistant is a project focused on experimenting with AI models and their applications. This repository
+> L131: For local agentic failure-injection commands, see packages/aila/src/lib/agentic-system/MANUAL_TESTING.md.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oaknational/oak-ai-lesson-assistant 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `059f61666098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `339c071cb5c2` · [字段定义](../../DATASET.md)*

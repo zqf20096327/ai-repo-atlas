@@ -42,6 +42,18 @@
 > L44: Most Android local LLM apps wrap a single runtime in a basic chat list — and lock voice mode or a local API server 
 > L48: - **⚡ Multi-Runtime + Hardware NPU & Vulkan:** Run **6 model formats** (`.gguf`, `.litertlm`, `.task`, `.onnx`, `.s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShounakPatra/Solus 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-07 19 → 2026-12-08 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b21f43d69336` · [字段定义](../../DATASET.md)*

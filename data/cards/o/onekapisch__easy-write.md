@@ -2,9 +2,9 @@
 
 ⭐ 36 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onekapisch/easy-write) · [官网](https://www.onekapisch.com/products/easy-write/) · 个人维护
 
-**Mac 菜单栏翻译改写工具：快捷键就地替换文本，本地模型驱动**
+**Mac 上免切换应用的原位翻译改写工具，端侧运行无需账号**
 
-面向 macOS 26+ Apple Silicon 用户的就地翻译与改写应用：在任意应用中选中文本、按快捷键，文本即被原位替换为指定语气的译文（德语 Sie/du、法语 vous/tu 等正式/非正式区分）。由 Apple Intelligence 端侧模型驱动，无账户、无 API key、无云端，文本不出本机。支持 13 种语言、自定义动作、术语表、本地历史（默认关闭）。需授权 Accessibility 权限，安装方式为签名公证的 DMG 或源码构建，Homebrew 未提供。
+面向在非母语环境下写邮件、消息与文档的 Mac 用户：通过快捷键选中并原位替换文本，翻译支持德/法语等正式与非正式语气区分，附带语法修正、缩短、礼貌回复等自定义动作。核心机制是调用 macOS 26 系统内置的 Apple Intelligence 端侧模型，文本不离开本机，无需账号、API key 或额外模型安装。限制：需要 Apple Silicon、macOS 26+ 并开启 Apple Intelligence，目标应用需通过 Accessibility 暴露选中文本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 选中文本后快捷键原位替换，支持正式/非正式语气区分
-- 完全依赖 Apple Intelligence 端侧模型，无账户无 API key
-- Easy Write Bar（⌥⌘K）支持任意指令一次性运行，结果流式预览
-- 支持 13 种语言与自定义改写动作，可分享为链接
+- 基于 macOS 内置 Apple Intelligence 端侧模型，无需账号/API key/云端
+- 选中文本原位替换，支持正式/非正式语气（Sie vs du、vous vs tu 等）
+- 支持 13 种语言及自定义改写动作（语法修正、缩短、keigo 等）
+- 可选历史记录默认关闭，禁用即删除本地历史文件
 
 ## 适用场景
 
-- 写外语邮件/消息时一键翻译并原位替换，省去复制粘贴
-- 按对话对象切换正式与非正式语气（如德语 Sie/du）
-- 在不可编辑的文本上用阅读卡片模式翻译成母语
-- 用自定义动作修正语法、缩短或礼貌化回复
+- 在邮件和即时通讯中用非母语写作时原位翻译并保持正确语气
+- 对不可编辑的文本翻译成母语并朗读
+- 一键执行语法修正、缩短或礼貌回复等改写动作
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L9: grammar, make it shorter, reply politely. Powered entirely by Apple's **on-device** model (Apple
-> L41: **Easy Write uses the AI already built into macOS 26** — so it's private *and* there's nothing to set
-> L163: Your text never leaves your Mac. The model runs locally; there is no analytics, no telemetry, and no
+> L7: Select text in apps that expose it through macOS Accessibility, press a shortcut, and it's **replaced in place** wit
+> L10: Intelligence). **No accounts. No API keys. No cloud.** Your text never leaves your Mac.
+> L108: - **macOS 26 (Tahoe) or later** on **Apple Silicon**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "onekapisch/easy-write 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-07"]
+    title "onekapisch/easy-write 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-08"]
     y-axis "stars" 32 --> 37
-    line [34, 33, 34, 35, 36, 36]
+    line [33, 34, 35, 36, 36]
 ```
 
-2026-11-07 34 → 2026-12-07 36（+2）
+2026-11-08 33 → 2026-12-08 36（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `82ac69ef8198` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3348f8c671c5` · [字段定义](../../DATASET.md)*

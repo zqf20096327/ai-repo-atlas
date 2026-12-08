@@ -40,6 +40,18 @@ Motion Agent 由 AE 面板、本地命令桥、agent 技能集和分析工具组
 > L3: > Let Claude Code or Codex drive Adobe After Effects: read the project, build rigs, write
 > L11: Motion Agent is an After Effects panel, a local command bridge, a set of agent skills, and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itswenxin/mome-flow 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `7e5165fb9597` · [字段定义](../../DATASET.md)*

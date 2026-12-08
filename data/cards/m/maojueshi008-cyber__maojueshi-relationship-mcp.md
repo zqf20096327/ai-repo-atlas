@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 4 --> 12
-    line [5, 8, 9, 11]
+    line [5, 8, 9, 11, 11]
 ```
 
-2026-11-30 5 → 2026-12-07 11（+6）
+2026-11-30 5 → 2026-12-08 11（+6）
 
 
 ---

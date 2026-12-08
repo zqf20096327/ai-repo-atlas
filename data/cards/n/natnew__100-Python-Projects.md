@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "natnew/100-Python-Projects 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 178 --> 181
-    line [179, 180, 180]
+    title "natnew/100-Python-Projects 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 179 --> 181
+    line [180, 180]
 ```
 
-2026-11-07 179 → 2026-12-07 180（+1）
+2026-11-08 180 → 2026-12-08 180（+0）
 
 
 ---

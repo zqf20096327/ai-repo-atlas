@@ -46,12 +46,12 @@ ICLR 2026 论文《Training Deep Normalization-Free Spiking Neural Networks with
 ```mermaid
 xychart-beta
     title "vwOvOwv/DeepEISNN 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-08 10 → 2026-12-07 11（+1）
+2026-11-08 10 → 2026-12-08 11（+1）
 
 
 ---

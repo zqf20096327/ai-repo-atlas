@@ -41,6 +41,18 @@
 > L7: A deterministic technical diagram Skill & CLI engine built for **AI Agents** and engineering teams — featuring **18 
 > L28: Install as an **AI Agent Skill** in one command (works with **Claude Code, Cursor, Codex, Antigravity, OpenCode**, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baihui-ai/agent-tech-diagram 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `23ce5ff82030` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SpookySandwich/dsh-plugin-smooth-stream 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-13", "2026-12-05", "2026-12-07"]
+    title "SpookySandwich/dsh-plugin-smooth-stream 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-05", "2026-12-07", "2026-12-08"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 12, 11]
+    line [12, 11, 12, 11, 11]
 ```
 
-2026-11-07 12 → 2026-12-07 11（-1）
+2026-11-08 12 → 2026-12-08 11（-1）
 
 
 ---

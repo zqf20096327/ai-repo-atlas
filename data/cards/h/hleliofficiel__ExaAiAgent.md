@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hleliofficiel/ExaAiAgent) · 个人维护
 
-**AI 驱动的渗透测试 agent 框架，多 agent 协作与 Docker 沙箱执行**
+**给开发与安全团队的 AI 渗透测试框架，自动发现并验证漏洞**
 
-面向开发者和安全团队的 AI 网络安全 agent：以多 agent 协作方式执行渗透测试，工具包括 HTTP 代理、浏览器自动化、终端环境、Python 运行时、侦察与 API 模糊测试等，检测 SQL 注入、XSS、SSRF、JWT、K8s RBAC 等 20 类漏洞，并通过实际 PoC 验证发现结果。工具在 Docker 沙箱中执行，支持多 LLM 后端（OpenAI/Anthropic/OpenRouter/Ollama 等），提供 CLI/TUI、headless 模式与 GitHub Actions 集成，另有 SKILL.md 供其他 AI agent 接管操作。需 Docker 与 Python 3.12+。
+以多 agent 协作方式执行安全测试的 Python 框架：动态执行代码、发现漏洞并以 PoC 验证后输出报告，覆盖 web、API、云、容器与 LLM 目标。通过 LiteLLM 接入多家 LLM 提供商；工具在 Docker 沙箱内运行，内置 TargetScope 与命令防护等安全机制；提供 CLI/TUI、WebSocket 实时仪表盘、MCP server 接入，报告支持 SARIF/CSV/HTML，并可嵌入 CI/CD 流程做安全门禁。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 多 agent 协作编排，20 个漏洞检测模块（含 K8s、prompt injection）
-- 通过实际 PoC 验证漏洞以减少误报
-- 工具在 Docker 沙箱中执行，首次运行自动拉取沙箱镜像
-- 支持多 LLM 后端与 headless/CI 模式，SKILL.md 供外部 AI agent 操作
+- 多 agent 协作编排，配 EvidenceStore 反幻觉证据锚定
+- 99+ 集成安全工具与 64 个 prompt 模块，自动检测 GraphQL/WebSocket/OAuth 等攻击面
+- CVE 情报整合 EPSS、CISA KEV、OSV 与 GitHub advisories
+- exaai mcp 一条命令接入任意 MCP 客户端
 
 ## 适用场景
 
-- 自动化渗透测试并生成 PoC 验证
-- Bug Bounty 研究与漏洞扫描自动化
-- CI/CD 流水线中集成安全测试
-- 云与容器（AWS/Azure/GCP/K8s）配置安全审计
+- 对自己的应用做自动化渗透测试并获取 PoC 证据
+- 在 CI/CD 流水线中做安全门禁
+- 漏洞赏金研究中的侦察与验证
+- 云与 Kubernetes 配置安全审计
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Advanced AI-Powered Cybersecurity Agent for Comprehensive Penetration Testing
-> L79: ExaAiAgent is an elite AI-powered cybersecurity agent that acts like a real penetration tester - running your code 
-> L88: - 🧠 **Multi-LLM Support** - OpenAI, Anthropic, Gemini, local models
+> L44: ExaAiAgent is an AI-powered security testing framework that runs like a penetration tester: it executes code dynami
+> L52: - Multi-LLM support through LiteLLM: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, and any compatible provider
+> L239: ExaAiAgent combines a multi-agent orchestration engine, a LiteLLM provider abstraction, a Docker sandbox runtime, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hleliofficiel/ExaAiAgent 星数(近 10 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 10 --> 35
-    line [12, 15, 19, 22, 27, 29, 31, 32, 33, 33]
+    title "hleliofficiel/ExaAiAgent 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 14 --> 34
+    line [15, 19, 22, 27, 29, 31, 32, 33, 33]
 ```
 
-2026-11-07 12 → 2026-12-07 33（+21）
+2026-11-08 15 → 2026-12-08 33（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8f8b915d8c79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a77da5b9621f` · [字段定义](../../DATASET.md)*

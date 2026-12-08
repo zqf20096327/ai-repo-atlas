@@ -45,12 +45,12 @@ Obsidian 社区插件，把任意打开的 Markdown 文件作为对话窗口，�
 ```mermaid
 xychart-beta
     title "AurelienStebe/Gladdis 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-07 46 → 2026-12-07 46（+0）
+2026-11-08 46 → 2026-12-08 46（+0）
 
 
 ---

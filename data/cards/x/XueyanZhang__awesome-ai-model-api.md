@@ -41,6 +41,18 @@
 > L10: ## API Providers
 > L225: ## Open Source Projects
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XueyanZhang/awesome-ai-model-api 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-07 31 → 2026-12-08 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8629ac74d3b7` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "songqiang321/Awesome-AI-Papers 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    title "songqiang321/Awesome-AI-Papers 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
 ```
 
-2026-11-07 99 → 2026-12-07 100（+1）
+2026-11-08 100 → 2026-12-08 100（+0）
 
 
 ---

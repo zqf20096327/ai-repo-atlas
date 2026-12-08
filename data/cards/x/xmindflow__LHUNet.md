@@ -45,13 +45,13 @@ MICCAI 2025 论文 LHU-Net 的官方实现：基于层级 U-Net 编码器-解码
 
 ```mermaid
 xychart-beta
-    title "xmindflow/LHUNet 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    title "xmindflow/LHUNet 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-07 70 → 2026-12-07 71（+1）
+2026-11-08 71 → 2026-12-08 71（+0）
 
 
 ---

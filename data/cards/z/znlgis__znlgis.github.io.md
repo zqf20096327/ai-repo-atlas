@@ -43,13 +43,13 @@ znlgis 维护的 Jekyll 静态博客，托管于 GitHub Pages，内容按 GIS �
 
 ```mermaid
 xychart-beta
-    title "znlgis/znlgis.github.io 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "znlgis/znlgis.github.io 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-07 22 → 2026-12-07 25（+3）
+2026-11-08 23 → 2026-12-08 25（+2）
 
 
 ---

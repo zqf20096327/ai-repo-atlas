@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
-**给开发者的文档转 LLM 可用 Markdown 工具，含韩国 HWP 解析**
+**把 PDF/Office/HWP 等文档转成 LLM 可用的 Markdown 的 Python 库**
 
-提供单函数 convert_file 的 Python 库与 CLI，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转换为 Markdown，保留表格合并单元格、脚注、公式转 LaTeX 等结构。自带 HWP 5.x 解析器与基于内容的格式检测；不可信文件在带内存/时间限制的隔离 worker 进程中处理。图片与扫描页可接 OpenAI/Claude/Gemini 视觉模型描述；提供 LangChain/LlamaIndex/LightRAG loader、MCP server 及 Dify/Open WebUI 等插件。需 Python 3.12+；遗留 .doc/.ppt 的图片需装 LibreOffice。
+提供单一 Python 函数将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转换为 Markdown，保留合并单元格、脚注、公式（转 LaTeX）等结构，并按文件内容而非扩展名识别格式。针对不可信上传提供进程隔离、内存/时间限制与字符预算控制。自带 CLI，并配有 LangChain/LlamaIndex/LightRAG 加载器、MCP server 及 Dify、Open WebUI、Hermes Agent、Claude Code 插件。MIT 许可，无 GPU 与模型下载要求；图片描述需接入视觉模型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从头实现的 HWP 5.x/HWPX 解析器，支持 CP949 检测与 NFC 归一化
-- 按内容而非扩展名检测格式，对 zip 炸弹等做边界限制并在隔离进程运行
-- 图片可接 OpenAI/Claude/Gemini 视觉模型描述或仅转录文字
-- 提供 LangChain/LlamaIndex/LightRAG loader 与 MCP server
+- 单一 convert_file 函数支持十余种格式到 Markdown 的离线确定性转换
+- 从零实现的 HWP 5.x/HWPX 解析器，面向韩文办公文档场景
+- 图片/扫描页可接入 OpenAI、Claude 或 Gemini 视觉模型描述或转录
+- 提供 LangChain、LlamaIndex、LightRAG、MCP 及 Dify/Open WebUI 等集成
 
 ## 适用场景
 
-- 把韩国办公的 HWP 报告转成 LLM 可读的 Markdown
-- 为 RAG 流水线按页/幻灯片/工作表切分文档
-- 在服务端安全处理用户上传的不可信文件
+- 为 RAG 流程准备干净的 Markdown 语料
+- 批量解析韩文 HWP/HWPX 报告
+- 在服务端安全转换不可信的用户上传文件
+- 给 Claude Code/Cursor 等 agent 接入本地文档读取能力
 
 ## 场景标签
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "hyeonsang010716/OpenDocKit 星数(近 16 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "hyeonsang010716/OpenDocKit 星数(近 17 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 6 --> 79
-    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 55, 59, 65, 69, 71, 72, 73]
+    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 55, 59, 65, 69, 71, 72, 73, 73]
 ```
 
-2026-11-15 12 → 2026-12-07 73（+61）
+2026-11-15 12 → 2026-12-08 73（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `cafb70e17b96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4da81d865c95` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # hwdsl2/speakcrate
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 组织维护 · 中文 README
 
-**自托管文本转语音 API：基于 Kokoro，兼容 OpenAI 接口**
+**自托管 TTS API：兼容 OpenAI 语音端点，本地生成语音**
 
-基于 Kokoro-82M 模型的自托管 TTS 服务，以 Docker 镜像（hwdsl2/kokoro-server）形式部署在 Linux CPU（amd64/arm64）或 NVIDIA GPU（:cuda 镜像，仅 linux/amd64）上。提供 OpenAI 兼容端点 POST /v1/audio/speech，含 54 种声音、9 种语言，支持 mp3/wav/flac/opus/aac/pcm 六种输出格式与 audio/SSE 两种流式返回。支持 Bearer 鉴权、环境变量配置、docker-compose 部署，以及通过 KOKORO_LOCAL_ONLY 离线运行。文本上限 4096 字符；instructions 字段接受但不被引擎支持。
+基于 Kokoro 模型的自托管文本转语音 API，以 Docker 镜像形式发布（原 docker-kokoro，镜像名 hwdsl2/kokoro-server）。提供 OpenAI 兼容的 POST /v1/audio/speech 端点，兼容 OpenAI SDK 与应用的语音名别名；支持 9 种语言 54 个音色、按句流式输出（audio/SSE）、六种音频格式、API key 鉴权与密钥文件挂载。CPU（amd64/arm64）或 NVIDIA GPU（CUDA，仅 amd64）运行，模型约 320 MB 首次启动下载并缓存，支持 KOKORO_LOCAL_ONLY 离线部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1/audio/speech 端点，OpenAI SDK 可直连
-- 54 种声音、9 种语言，接受 OpenAI 声音别名映射到本地 Kokoro 声音
-- audio/SSE 流式返回与六种输出格式
-- CPU 与 NVIDIA GPU（CUDA）镜像，支持离线预缓存模型运行
+- OpenAI 兼容语音端点，接受 OpenAI 音色别名映射到 Kokoro 音色
+- 9 种语言 54 个音色，audio/SSE 流式输出与 6 种格式
+- CPU（amd64/arm64）与 NVIDIA GPU（:cuda 镜像）部署
+- 离线模式（KOKORO_LOCAL_ONLY）与模型持久化缓存
 
 ## 适用场景
 
-- 在自有服务器上搭建私有 TTS API，音频不出本地
-- 让使用 OpenAI SDK 的应用切换到自托管语音合成后端
-- 在无外网的隔离环境（air-gapped）运行 TTS 服务
+- 在自有服务器上部署私有 TTS 服务，音频不出本机
+- 用现有 OpenAI SDK/应用对接本地语音合成
+- 内网或隔离环境离线运行语音合成
+- 树莓派/Graviton 等 arm64 设备上运行 TTS
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L9: SpeakCrate is a self-hosted text-to-speech API powered by Kokoro. It provides an OpenAI-compatible speech endpoint, 
 > L15: - **OpenAI-compatible API:** `POST /v1/audio/speech` for text-to-speech requests from compatible OpenAI SDKs and ap
+> L17: - **Voices and languages:** 54 high-quality voices across 9 languages (English, Japanese, Chinese, Spanish, French,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hwdsl2/speakcrate 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-07 31 → 2026-12-07 32（+1）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0182c4a40a5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `02066f439320` · [字段定义](../../DATASET.md)*

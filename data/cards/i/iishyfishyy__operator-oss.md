@@ -45,13 +45,13 @@ Operator 是基于 Web 的编码 agent 编排工作台：每个任务在隔离�
 
 ```mermaid
 xychart-beta
-    title "iishyfishyy/operator-oss 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 206 --> 212
-    line [207, 210, 211, 211]
+    title "iishyfishyy/operator-oss 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 209 --> 212
+    line [210, 211, 211]
 ```
 
-2026-11-07 207 → 2026-12-07 211（+4）
+2026-11-08 210 → 2026-12-08 211（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Formax 是开源的 Claude Code 风格 AI 编程助手，提供终端 TUI 与 We
 
 ```mermaid
 xychart-beta
-    title "yusifeng/formax 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 183 --> 193
-    line [192, 184, 184]
+    title "yusifeng/formax 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 183 --> 185
+    line [184, 184]
 ```
 
-2026-11-07 192 → 2026-12-07 184（-8）
+2026-11-08 184 → 2026-12-08 184（+0）
 
 
 ---

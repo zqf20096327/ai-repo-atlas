@@ -45,12 +45,12 @@ ComfyUI 顶栏按钮插件：解析当前工作流 MarkdownNote/Note 节点（�
 ```mermaid
 xychart-beta
     title "KoLt-Real/ComfyUI-ModelFetcher 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-07 13 → 2026-12-07 13（+0）
+2026-11-08 13 → 2026-12-08 13（+0）
 
 
 ---

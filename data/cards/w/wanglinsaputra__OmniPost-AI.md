@@ -44,13 +44,13 @@ Chrome 扩展（MV3，Vite+CRXJS 构建，TypeScript）：用户描述主题后�
 
 ```mermaid
 xychart-beta
-    title "wanglinsaputra/OmniPost-AI 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
+    title "wanglinsaputra/OmniPost-AI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-08"]
     y-axis "stars" 51 --> 54
-    line [52, 53, 52, 52]
+    line [53, 52, 52]
 ```
 
-2026-11-07 52 → 2026-12-07 52（+0）
+2026-11-08 53 → 2026-12-08 52（-1）
 
 
 ---

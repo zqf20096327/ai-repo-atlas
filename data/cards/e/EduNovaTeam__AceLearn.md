@@ -46,12 +46,12 @@ AceLearn 是运行在本机的单用户课件速读桌面应用（Electron/TypeS
 ```mermaid
 xychart-beta
     title "EduNovaTeam/AceLearn 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-07 4（+0）
+2026-12-05 4 → 2026-12-08 4（+0）
 
 
 ---

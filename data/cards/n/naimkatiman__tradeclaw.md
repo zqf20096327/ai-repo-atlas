@@ -45,13 +45,13 @@ Next.js + PostgreSQL 单仓应用，内嵌技术指标引擎（RSI/MACD/EMA/BB/S
 
 ```mermaid
 xychart-beta
-    title "naimkatiman/tradeclaw 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "naimkatiman/tradeclaw 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-07 43 → 2026-12-07 45（+2）
+2026-11-08 44 → 2026-12-08 45（+1）
 
 
 ---

@@ -44,13 +44,13 @@ L-Acoustics 研究团队论文 'Real-time Low-latency Music Source Separation us
 
 ```mermaid
 xychart-beta
-    title "lucidrains/HS-TasNet 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 111 --> 116
-    line [112, 114, 115, 115]
+    title "lucidrains/HS-TasNet 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 113 --> 116
+    line [114, 115, 115]
 ```
 
-2026-11-07 112 → 2026-12-07 115（+3）
+2026-11-08 114 → 2026-12-08 115（+1）
 
 
 ---

@@ -45,13 +45,13 @@ Vercel Streamdown 的 Svelte 移植版，为流式 AI 应用提供一体化 Mark
 
 ```mermaid
 xychart-beta
-    title "beynar/svelte-streamdown 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 104 --> 111
-    line [105, 108, 109, 110, 110]
+    title "beynar/svelte-streamdown 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 107 --> 111
+    line [108, 109, 110, 110]
 ```
 
-2026-11-07 105 → 2026-12-07 110（+5）
+2026-11-08 108 → 2026-12-08 110（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "julianspaeth/random-survival-forest 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
+    title "julianspaeth/random-survival-forest 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-08"]
     y-axis "stars" 64 --> 67
-    line [66, 65, 66, 66]
+    line [65, 66, 66]
 ```
 
-2026-11-07 66 → 2026-12-07 66（+0）
+2026-11-08 65 → 2026-12-08 66（+1）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 36 · C# · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/truehot/LMLocal) · 个人维护
 
-**Visual Studio 的 AI 编程助手扩展，支持本地与云端模型**
+**面向 Visual Studio 2022/2026 的 AI 编码助手扩展**
 
-面向 Visual Studio 2022/2026 用户的 AI 编程助手扩展，提供 IDE 内聊天、代码自动补全、agentic 文件编辑、构建/测试执行与专门 subagent。后端可接本地引擎（LM Studio、Ollama、Jan、Llama.cpp、Unsloth）及任意 OpenAI 兼容云端 API，内置 Ollama、Groq、OpenRouter、Google AI Studio、DeepSeek 的专属 provider 适配。默认关闭写入工具，修改经 Changes 面板追踪并支持一键回滚；支持 MCP 扩展、模型热切换、会话历史恢复。通过 VS Marketplace 或手动 VSIX 安装，依赖 Edge WebView2。
+以 Visual Studio 扩展（VSIX/Marketplace）形式分发，在 IDE 内提供聊天窗口，支持编辑文件、运行构建/测试并在 Changes 面板一键回滚。默认写操作关闭、只读，需在设置中显式开启。后端可接 LM Studio、Ollama、Jan、Llama.cpp、Unsloth 本地服务器或任意 OpenAI 兼容 API；另有代码搜索、构建测试、架构与评审等专用 subagent，各配独立模型。内置本地 FIM 模型驱动的行尾多行补全，支持 MCP（stdio/http）扩展工具。需 VS 2022 17.8+ 或 2026 及 Edge WebView2。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- IDE 内聊天 + agentic 文件编辑 + 行级 AI 补全
-- 内置 Ollama/Groq/OpenRouter/DeepSeek 等 provider 适配，兼容任意 OpenAI 兼容 API
-- 默认禁用写入工具，修改经 Changes 面板追踪、一键回滚
-- MCP 扩展（stdio/http）与专门 subagent 机制
+- 默认只读、写工具需显式开启，Changes 面板一键回滚
+- 支持 LM Studio/Ollama/Jan/Llama.cpp/Unsloth 本地引擎与 OpenAI 兼容云 API
+- 专用 subagent（搜索/构建测试/架构/评审），主模型接收压缩结果以减少 token
+- MCP（stdio/http）扩展外部工具
 
 ## 适用场景
 
-- 在 Visual Studio 里用本地模型做代码对话与自动补全
-- 让 AI 代理执行构建、测试与代码修改并随时回滚
-- 通过 MCP 接入外部工具扩展能力
+- 在 VS 2022/2026 内对话式编辑代码并运行构建与测试
+- 通过 LM Studio/Ollama 等本地引擎在离线环境使用编码助手
+- 用本地 FIM 模型获得行尾多行补全
+- 接入 MCP 为助手添加外部工具
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **LM Local** is an AI coding assistant for Visual Studio 2022/2026 with agentic capabilities. It works with local en
-> L27: - **💬 Chat & Agentic Actions** – In‑IDE chat with streaming, agentic file edits, builds/tests, manual rollback via 
-> L128: - ⌨️ **AI Inline Autocompletions** – AI‑powered line completion. When your cursor is at the end of a line, the AI 
+> L33: - **🔌 MCP Extensibility** – Add external tools via Model Context Protocol (stdio/http).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "truehot/LMLocal 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 27 --> 37
-    line [28, 30, 31, 33, 34, 35, 36, 36]
+    title "truehot/LMLocal 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 29 --> 37
+    line [30, 31, 33, 34, 35, 36, 36]
 ```
 
-2026-11-07 28 → 2026-12-07 36（+8）
+2026-11-08 30 → 2026-12-08 36（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e721d829b5e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `452dae6219b8` · [字段定义](../../DATASET.md)*

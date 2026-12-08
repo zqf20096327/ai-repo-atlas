@@ -44,13 +44,13 @@ ModelScope 维护的 ComfyUI 自定义节点插件：把 DiffSynth-Studio 的模
 
 ```mermaid
 xychart-beta
-    title "modelscope/DiffSynth-ComfyUI 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "modelscope/DiffSynth-ComfyUI 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-07 11 → 2026-12-07 14（+3）
+2026-11-08 12 → 2026-12-08 14（+2）
 
 
 ---

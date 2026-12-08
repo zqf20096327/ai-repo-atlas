@@ -40,6 +40,18 @@
 > L13: > **Run Alibaba's 57B-parameter Qwen4-35B-A3B Mixture-of-Experts model locally on consumer Windows hardware by keep
 > L46: - 💳 **Zero-Cost Local Agent Endpoint:** Expose OpenAI- and Anthropic-compatible APIs locally so Python scripts and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "47thtechcorner/RayCodes_Qwen4Strata 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4e24155ae235` · [字段定义](../../DATASET.md)*

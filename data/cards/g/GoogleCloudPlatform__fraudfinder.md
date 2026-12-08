@@ -44,13 +44,13 @@ Google Cloud 官方的 Data to AI 实验室系列，以实时交易欺诈检测�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/fraudfinder 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-07"]
+    title "GoogleCloudPlatform/fraudfinder 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-11-30", "2026-12-08"]
     y-axis "stars" 249 --> 253
-    line [251, 252, 250, 251, 251]
+    line [252, 250, 251, 251]
 ```
 
-2026-11-07 251 → 2026-12-07 251（+0）
+2026-11-08 252 → 2026-12-08 251（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # astack-tech/astack
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 组织维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 个人维护 · 中文 README
 
-**TypeScript 可组合式 AI 应用构建框架，基于流式编程范式**
+**TypeScript 组件化框架：构建 AI 应用与 Agent**
 
-AStack 是用 TypeScript 实现的可组合 AI 应用框架，采用'一切皆组件'理念与 Flow-Based Programming（FBP）范式、monadic 函数组合及 ReactiveX Observable 流构建。组件通过端口连接组成流水线，支持无锁并发、三种执行模式与统一工具接口，可接入多种 LLM 提供商（示例含 Deepseek）。适用场景包括 Agent、内容生成流水线、数据处理与多模态应用。框架构建于 Hlang 之上并保持与其兼容；README 含与 Haystack 的功能对比表。要求 Node.js v18+，通过 git clone 源码安装，自述处于 Beta 阶段。
+AStack 是面向 AI 应用的 TypeScript 框架，核心规则是一切皆组件：模型、工具、Agent 与自定义逻辑均为带输入输出端口的组件，Pipeline 将端口连接成图，数据沿连接流动。运行时为基于 RxJS 的 HLang 流式编程运行时，每条连接是一个 observable 流。组件可独立调用 run(input) 或加入管道，Agent、多步工作流与路由由这些原语构成。安装需 Node.js 20+，按 npm 包拆分为 core/components/tools/integrations，当前处于 public beta，API 可能变动。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ AStack 是用 TypeScript 实现的可组合 AI 应用框架，采用'一切皆�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 组件化架构 + FBP/monadic 组合构建 AI 系统
-- 基于 ReactiveX Observable 流与无锁并发
-- Pipeline 三种执行模式与拓扑一次构建复用
-- 统一工具接口接入多种 LLM 提供商
+- 组件+端口+Pipeline 的类型化响应式数据流模型
+- Agent 仅依赖 chatCompletion 接口，兼容任意 OpenAI 协议 API
+- 提供 Agent、StreamingAgent、RLMAgent、TextSplitter、ToolInvoker 等组件
+- 12 个单文件示例覆盖组件、路由、工具调用到流式 Agent
 
 ## 适用场景
 
-- 构建带工具调用的多轮对话 Agent
-- 搭建自动搜索、分析并生成研究报告的流水线
-- 以数据流方式编排多组件 AI 工作流
+- 用 TypeScript 搭建基于组件图结构的 AI 应用
+- 接入 OpenAI 兼容 API（含本地 Ollama/vLLM）构建 Agent
+- 构建多步工作流如大纲-草稿-编辑链路
+- 通过 SSE 将流式 Agent 提供为 HTTP 服务
 
 ## 场景标签
 
@@ -37,22 +38,21 @@ AStack 是用 TypeScript 实现的可组合 AI 应用框架，采用'一切皆�
 
 ## 证据(README 行号)
 
-> L19: AStack is a composable framework designed to simplify the development of AI applications through a "everything is a
-> L31: - **Multi-Model Support**: Seamless integration with various LLM providers
-> L68: - **AI Agents**: Build autonomous agents that can reason, plan, and execute tasks using tools
+> L13: AStack is a TypeScript framework for AI applications. It has one rule: **everything is a component**. Models, tools
+> L72: An agent depends on one interface, `chatCompletion(messages)`, not on a vendor. `OpenAICompatible` calls any API th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "astack-tech/astack 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    title "astack-tech/astack 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
 ```
 
-2026-11-07 35 → 2026-12-07 36（+1）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d21bfd23c643` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `60660a526437` · [字段定义](../../DATASET.md)*

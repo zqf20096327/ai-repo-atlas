@@ -41,6 +41,18 @@ Web 应用：用户在地图上选择真实 OpenStreetMap 区域，后端导入 
 > L12: The project imports real OSM data, builds a browser-based 3D city scene, generates a SUMO traffic scenario, runs mi
 > L226: - `UrbanFlow AI control` — UrbanFlow AI loads the latest saved JSON checkpoint model and controls SUMO traffic lig
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheAndreyZakharov/UrbanFlow-AI 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-07 15 → 2026-12-08 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ef198d163b9f` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Oiltheexemplify/ai-crypto-signals 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "Oiltheexemplify/ai-crypto-signals 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 176 --> 181
-    line [180, 177]
+    line [180, 177, 177]
 ```
 
-2026-12-06 180 → 2026-12-07 177（-3）
+2026-12-06 180 → 2026-12-08 177（-3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ai-process/ktms) · [官网](https://ai-process.dev) · 组织维护
 
-**自托管 LLM 网关：密钥托管、规则路由、降级与限流**
+**自托管 LLM 网关：统一端点、密钥托管与规则路由**
 
-用 Go 编写的单进程 LLM 网关（KTMS/Keystone）：统一保管 OpenAI、Anthropic、Gemini、DeepSeek、TypeSafe 等厂商密钥（AES-256-GCM 加密存于 Postgres），客户端按 effort/属性经有序规则表路由到含降级的模型链；提供每分钟请求数与每日 token 预算限流（Redis）、异步批生成、语音合成、图像生成、OpenAI 兼容 HTTP API、gRPC 管理服务与用量上报。附带 ktms-node 代理可注册 ollama/vllm 等本地推理引擎。部署形态为 Docker 镜像、Docker Compose、Helm chart 或源码编译；必需 Postgres，Redis 可选。README 含与 LiteLLM 等网关的基准测试数据。
+以 Go 单二进制运行的自托管 LLM 网关与模型调度服务：服务只访问一个端点，网关持有并加密存储各厂商 API 密钥（AES-256-GCM，存于 Postgres），按规则将请求映射到模型链并在故障时回退，执行限速与 USD 消费上限，并逐调用记录用量。提供 gRPC 双服务（9090 端口）与 OpenAI 兼容 HTTP API（8080 端口），配置以单个 YAML 声明式管理。快速启动依赖 Docker Compose 及 Postgres、Redis。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 厂商密钥加密托管（AES-256-GCM，存 Postgres），客户端不接触密钥
-- effort + 属性的运行时规则路由与模型链降级，改规则无需重部署
-- 每分钟请求数/每日 token 预算限流，按 API key 与终端用户，基于 Redis
-- OpenAI 兼容 HTTP API（:8080/v1）+ gRPC（:9090），单 Go 二进制，官方称 ~67 MB 镜像/~7 MiB 空闲内存/<1 ms 附加延迟
+- 厂商密钥集中加密存储，客户端不可见
+- 基于 needs/attributes 与规则的模型路由，运行时可改，含回退与熔断
+- 兼容 OpenAI /v1、OpenAI Responses 与 Anthropic Messages API
+- 支持自有硬件节点（Ollama/vLLM/llama.cpp/FreeToken）与受限数据本地路由
 
 ## 适用场景
 
-- 多厂商 LLM 密钥与路由策略统一收口，避免密钥散落在各业务服务
-- 服务调用统一端点，按规则自动降级与限流
-- 通过 ktms-node 把 ollama/vllm 等本地推理引擎注册进网关
-- 需要 OpenAI 兼容端点对接现有 SDK 与工具的团队
+- 为多个内部服务统一管理 LLM 密钥与配额
+- 按成本与能力规则在多家厂商间路由请求
+- 将受限数据请求限制在自有推理节点上运行
+- 为已有 OpenAI SDK 或 CLI 改指向网关而不改代码
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L10: A self-hosted LLM gateway and model switchboard. Your services talk to one endpoint; Keystone holds
-> L23: - **OpenAI-compatible HTTP API.** Point any OpenAI SDK or tool at `http://host:8080/v1`
-> L34:  your services ──gRPC (Bearer ktms_…)──▶ KTMS ──▶ OpenAI / Anthropic / Gemini / DeepSeek / TypeSafe
+> L36: - **Drop-in APIs.** OpenAI-compatible `/v1`, the OpenAI Responses API and the Anthropic Messages
+> L62: |`ktms.v1.GatewayService`|`GenerateText`, `GenerateTextStream`, `SubmitBatch`, `GetBatch`, `ListBatchResults`, `Can
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ai-process/ktms 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 18 --> 34
-    line [19, 22, 23, 25, 33, 33]
+    title "ai-process/ktms 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-27", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 21 --> 34
+    line [22, 23, 25, 33, 33]
 ```
 
-2026-11-02 19 → 2026-12-07 33（+14）
+2026-11-08 22 → 2026-12-08 33（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `eef8dbbb183f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ddd651e78e83` · [字段定义](../../DATASET.md)*

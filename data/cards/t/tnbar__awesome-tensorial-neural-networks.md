@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tnbar/awesome-tensorial-neural-networks 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 155 --> 161
-    line [156, 159, 160, 159, 159]
+    title "tnbar/awesome-tensorial-neural-networks 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 158 --> 161
+    line [159, 160, 159, 159]
 ```
 
-2026-11-07 156 → 2026-12-07 159（+3）
+2026-11-08 159 → 2026-12-08 159（+0）
 
 
 ---

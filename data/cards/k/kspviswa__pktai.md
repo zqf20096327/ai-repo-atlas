@@ -40,6 +40,18 @@
 > L7: Meet pktai — a modern, Textual-powered TUI that blends Wireshark-like workflows with an AI copilot. Open a pcap, bro
 > L74: - **LLM Abstraction**: `LLMService` (OpenAI-compatible) talks to Ollama; switch models easily.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kspviswa/pktai 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-07 30 → 2026-12-08 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fa453b103f24` · [字段定义](../../DATASET.md)*

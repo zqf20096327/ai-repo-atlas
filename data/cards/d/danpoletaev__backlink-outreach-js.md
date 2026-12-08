@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "danpoletaev/backlink-outreach-js 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 65 --> 71
-    line [66, 68, 69, 70, 70]
+    title "danpoletaev/backlink-outreach-js 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70, 70]
 ```
 
-2026-11-07 66 → 2026-12-07 70（+4）
+2026-11-08 68 → 2026-12-08 70（+2）
 
 
 ---

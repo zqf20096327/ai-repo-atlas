@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/luckeyfaraday/Athena) · 个人维护
 
-**AI 编程 agent 的本地桌面工作台：并排运行多家 agent 终端**
+**AI 编码 agent 的本地桌面指挥室：统一启动与恢复多 agent 会话**
 
-基于 Electron + React 与 FastAPI 后端的本地桌面应用，用于并排运行 AI 编程 agent。通过 node-pty 与 xterm.js 嵌入终端窗格，可启动 Codex、OpenCode、Claude Code、Athena Code、Grok、Hermes 及 shell 会话，发现并恢复磁盘上的原生 agent 会话，读取终端/聊天视图中的用户与助手消息。提供 MCP 服务器让 Hermes 驱动工作区，并读取 Claude/Codex 订阅配额。支持四窗格网格、工作区标签、跨机器 Tailscale 远程访问与主题系统。从源码运行需 Node.js 与 Python 3.11+，打包版自带后端运行时；agent CLI 为可选依赖。
+Electron + React + FastAPI 构建的本地桌面应用，在嵌入式终端（node-pty + xterm.js）中并排运行 shell、Codex、OpenCode、Claude Code、Athena Code、Grok 和 Hermes 会话，支持四窗格网格、原生会话历史的发现与恢复、按 workspace 分标签页管理，并提供订阅用量表盘、13 套主题与命令面板。通过内置 MCP 服务器让 Hermes 读取会话、跨窗格发消息并生成可见终端；不向项目目录写入文件。
 
 ## 筛选速览
 
@@ -16,44 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在嵌入 PTY 终端中并行运行 Codex/OpenCode/Claude Code/Athena Code/Grok/Hermes/shell 会话
-- 发现磁盘上的原生 agent 会话并支持恢复、重命名、聚焦等操作
-- MCP 服务器暴露 Athena 工具，让 Hermes 驱动桌面工作区并管理长期记忆
-- 读取 Claude/Codex 签名账户的订阅配额窗口与重置倒计时
+- 单应用内嵌多 agent 终端（PTY 四窗格网格），可恢复磁盘上的原生会话历史
+- MCP 服务器暴露 Athena 工具，让 Hermes 驱动工作区（读会话、发消息、生成终端）
+- Claude/Codex 订阅配额多账户用量表盘与重置倒计时
+- 终端/聊天双视图，聊天视图保留 Markdown 与代码块
 
 ## 适用场景
 
-- 在一个桌面应用中并排管理多个 AI 编程 agent 与终端
-- 恢复之前在原生 CLI 中留下的 agent 会话继续工作
-- 让 Hermes 通过 MCP 检查会话、向窗格发消息并派生可见终端
-- 通过 Tailscale 在命令室中查看另一台电脑的终端
+- 在同一界面并排运行多个 AI 编码 agent 并行开发
+- 恢复之前在终端里做过的 Codex/Claude Code 会话继续工作
+- 通过 Tailscale 在多台电脑间切换查看终端
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L26: Athena is a local desktop workspace for running AI coding agents side by side. It gives developers one Electron app
 > L60: |App type|Local desktop app for AI coding agent orchestration|
-> L122: - Expose Athena health, Hermes memory, native sessions, transcripts, and terminal spawning through MCP.
+> L65: |MCP support|`mcp_server/` exposes Athena tools to Hermes|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "luckeyfaraday/Athena 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 35, 34, 35, 34, 34]
+    title "luckeyfaraday/Athena 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [35, 34, 35, 34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 35 → 2026-12-08 34（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d2fee043af70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7f6537865b49` · [字段定义](../../DATASET.md)*

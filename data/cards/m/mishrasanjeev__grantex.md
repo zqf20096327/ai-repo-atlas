@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
-**面向 AI agent 的委托授权、身份与审计基础设施（SDK+服务）**
+**为 AI agent 提供委托授权、身份与审计的基础设施**
 
-Grantex 是为 AI agent 设计的委托授权协议与参考实现：给每个 agent 发可验证身份与来自人或组织的限时、可撤销、限定范围授权，支持多级委托、服务端验证与审计记录，并实现 OAuth Agent Grants 草案（PAR、PKCE S256、DPoP、RFC 7009 撤销）。补充能力包括 agent 预付钱包（x402 v2 支付、PostgreSQL 原子预留、Base USDC EIP-3009）与 OACP 商务授权层。SDK 为 Apache 2.0，服务器为源码可得（Personal Use 1.0），自托管需自行提供 PostgreSQL、HTTPS ingress、托管适配器等依赖。
+Grantex 是面向 AI agent 的委托授权协议与参考实现：为每个 agent 提供可验证身份，从人或组织获得带范围、限时、可撤销的权限，支持多级 agent 委托、服务端验证与不可篡改审计记录。包含 Apache 2.0 开源的 TypeScript/Python/Go SDK 与 source-available 的授权服务。协议层补位 OAuth 2.0 与 MCP：OAuth 管应用与用户授权，MCP 连接模型与工具，Grantex 证明哪个 agent 可代表谁执行什么操作。另含 agent 预付费钱包与 x402 v2 支付能力。组织商用或自托管需签署商业协议。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Grantex 是为 AI agent 设计的委托授权协议与参考实现：给每个 a
 
 ## 能力要点
 
-- 可验证 agent 身份 + 限时/可撤销/限定范围的委托授权
-- 实现 OAuth Agent Grants 草案（PAR/PKCE S256/DPoP/刷新轮换/撤销），2,138 项服务端测试
-- agent 预付钱包：x402 v2、原子预留、策略门控签名与链上对账
-- OACP 签发/验签与审计见证检查点
+- 委托授权协议：范围化、限时、可撤销的 agent 权限与加密身份
+- 实现 OAuth Agent Grants IETF 草案（PAR、PKCE S256、DPoP、RFC 8693/7009）
+- agent 预付费钱包与 x402 v2 支付消息、Base USDC EIP-3009 支付
+- 提供 MCP Tool Server 与 DPDP/EU AI Act 合规映射
 
 ## 适用场景
 
-- 让服务端核验某个 AI agent 能替谁做哪些操作
-- 为 agent 配置带预算与止付控制的预付钱包支付
-- 记录 agent 委托与决策的不可篡改审计链
+- 让 AI agent 代表用户调用第三方服务，服务端可验证其权限范围
+- 多 agent 间进行权限委托并保留审计记录
+- 为 agent 配置带预算与人工审批的预付费钱包
+- 满足 DPDP 或 EU AI Act 的合规映射需求
 
 ## 场景标签
 
- · 领域:AI agent 安全基础设施
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L44: Grantex is a delegated authorization protocol and reference implementation for AI agents, with open-source SDKs and
-> L46: Grantex complements OAuth 2.0 and MCP: OAuth handles application and user authorization, MCP connects models to too
+> L57: Grantex is a delegated authorization protocol and reference implementation for AI agents, with open-source SDKs and
+> L59: Grantex complements OAuth 2.0 and MCP: OAuth handles application and user authorization, MCP connects models to too
+> L180: ## OAuth Agent Grants Profile
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mishrasanjeev/grantex 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "mishrasanjeev/grantex 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `75c84cf281e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4021259f94b9` · [字段定义](../../DATASET.md)*

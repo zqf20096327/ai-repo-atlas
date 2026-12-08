@@ -41,6 +41,18 @@
 > L44: |`LKH3Composer`|MiniMaxH3 Long-Video Composer (LK)|One-stop composition: whole-film prompt + model pick + shot coll
 > L53: |`LKH3AVDecode`|MiniMax-H3 AV Decode & Save (LK)|Packed AV latent → frames + audio + final mp4. Auto mode: short fi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nohave1688-k/comfyui-minmaxh3-lk 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `22e5b81aff8b` · [字段定义](../../DATASET.md)*

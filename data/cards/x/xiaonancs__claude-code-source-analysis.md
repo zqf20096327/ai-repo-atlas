@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaonancs/claude-code-source-analysis 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 93 --> 100
-    line [94, 97, 98, 99, 99]
+    title "xiaonancs/claude-code-source-analysis 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 96 --> 100
+    line [97, 98, 99, 99]
 ```
 
-2026-11-07 94 → 2026-12-07 99（+5）
+2026-11-08 97 → 2026-12-08 99（+2）
 
 
 ---

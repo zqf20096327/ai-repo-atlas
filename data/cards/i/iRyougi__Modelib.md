@@ -42,6 +42,18 @@ Modelib 是《杀戮尖塔2》的接口模组，运行在游戏进程内，通�
 > L44: - **正式客户端模式**：装进你自己的游戏（例如从创意工坊订阅，或者把 `Modelib.dll` 和 `Modelib.json` 放进游戏目录的 `mods/Modelib/`），从 Steam 正常启动。Modelib 自
 > L110: |`runtimes/onnx/`|通用轻量共享运行环境 `Modelib.Runtime.Onnx`（Python + NumPy + ONNX Runtime）构建脚本与入口|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iRyougi/Modelib 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `1c62c59e28be` · [字段定义](../../DATASET.md)*

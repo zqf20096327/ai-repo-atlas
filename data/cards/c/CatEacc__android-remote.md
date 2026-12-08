@@ -41,6 +41,18 @@
 > L31: |**电脑 <-> 电脑全平台互控（Win / macOS / Ubuntu / Debian）**|支持 **Win 控 Win / macOS / Ubuntu / Debian** 以及任意浏览器直连：内置 **远程电脑地址
 > L36: |**AI Phone-Use MCP 服务器**|内置标准 Streamable HTTP (`POST /mcp`) 与 Stdio MCP 服务端，提供 10 个原子操控工具（截图、UI 控件树、点击、滑动、输入、启动应用、
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CatEacc/android-remote 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `19bb7846adac` · [字段定义](../../DATASET.md)*

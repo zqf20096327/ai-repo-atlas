@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anurag-Basuri/AI-Based-Exam-Evaluation-System 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-12-03", "2026-12-04", "2026-12-07"]
+    title "Anurag-Basuri/AI-Based-Exam-Evaluation-System 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-07 14 → 2026-12-07 17（+3）
+2026-11-08 14 → 2026-12-08 17（+3）
 
 
 ---

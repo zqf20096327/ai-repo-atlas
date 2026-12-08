@@ -41,6 +41,18 @@ open201miles 生态的可复用技能目录，收录 142 个公开技能（另�
 > L49: This repository is the reusable skill catalog of the open201miles ecosystem (formerly ellmos). It contains standalo
 > L161: The current public catalog contains 142 public runtime skills (380 tracked across local suites):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open201miles/skills 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4f1a70d67d2b` · [字段定义](../../DATASET.md)*

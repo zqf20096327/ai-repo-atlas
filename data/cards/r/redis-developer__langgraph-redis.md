@@ -45,13 +45,13 @@ redis-developer 维护的 Python 库，为 LangGraph 提供 Redis 实现，含�
 
 ```mermaid
 xychart-beta
-    title "redis-developer/langgraph-redis 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 239 --> 247
-    line [240, 243, 244, 246, 246]
+    title "redis-developer/langgraph-redis 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 242 --> 247
+    line [243, 244, 246, 246]
 ```
 
-2026-11-07 240 → 2026-12-07 246（+6）
+2026-11-08 243 → 2026-12-08 246（+3）
 
 
 ---

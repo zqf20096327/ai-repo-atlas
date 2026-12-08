@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
 
-**给 Grasshopper3D 设计师的 AI 组件与助手插件（100+ 工具，8 家模型商）**
+**为 Grasshopper3D 提供 AI 组件、画布助手与 MCP 服务的插件**
 
-Rhino/Grasshopper 的 AI 插件：提供上下文感知的对话助手（可读取画布组件、搜索 McNeel/Ladybug 论坛与网页）与 100+ AI 组件，覆盖脚本生成（Python/C#/VB.NET/IronPython）、图像生成与分析、音频转录与合成、文件转 Markdown，以及用 GhJSON 纯文本格式对 Grasshopper 定义做 diff/patch。AI 返回原生 Grasshopper 数据类型。支持 OpenAI/Anthropic/Gemini/Mistral/DeepSeek/OpenRouter 及本地 Ollama/LocalAI，需 Rhino 8.0+ 与 API key 或本地服务器，经 Rhino Package Manager 安装。
+SmartHopper 是 Rhino/Grasshopper3D 的开源插件，把 AI 能力嵌入参数化建模流程：提供 90+ 原生 Grasshopper 组件（Text/Image/File/Web to AI 输入端与 AI to Text/Number/JSON/Script 等输出端），一个可访问 80+ 工具的画布 Agent 助手，以及内置 MCP 服务器供 Claude Desktop、Cursor、VS Code 等外部代理审阅并提交画布改动（分阶段 diff 审核与 Ctrl+Z 撤销）。支持 6 个云端与 2 个本地模型提供商，API 密钥经 OS 加密存储，可完全离线运行。需 Rhino 8.0 及以上，Windows/macOS 可用。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Rhino/Grasshopper 的 AI 插件：提供上下文感知的对话助手（可读�
 
 ## 能力要点
 
-- 上下文感知 AI 助手可读取画布并搜索论坛/网页
-- 生成 Python/C#/VB.NET/IronPython 脚本组件
-- 创建并维护 GhJSON：Grasshopper 定义纯文本格式，可 diff/patch/版本控制
-- AI 输出为原生 Grasshopper 数据类型（文本/数字/图像/音频/JSON）
+- 90+ 原生 Grasshopper 组件，AI 输出直接接入数据树与原生类型
+- 画布 Agent 助手：读组件、诊断运行错误、搜索 McNeel/Ladybug 论坛、暂存画布改动
+- 内置本地 token 保护的 MCP 服务器，供外部代理经审核管道提交改动
+- 支持 8 个模型提供商，含 Ollama/LocalAI 离线本地运行
 
 ## 适用场景
 
-- 在 Grasshopper 参数化流程里直接调用 LLM、图像与音频模型
-- 让 AI 代写脚本组件并搭建/整理 Grasshopper 定义
-- 用 GhJSON 格式对设计定义做版本管理与 AI 编辑
+- 在 Grasshopper 参数化定义中直接嵌入文本、图像、脚本生成能力
+- 用 AI 助手诊断画布上组件的运行错误并逐项审核其改动
+- 通过 MCP 让 Claude Desktop/Cursor 等外部代理操作 Grasshopper 定义
+- 离线环境下用本地模型处理脚本生成与文档转 Markdown
 
 ## 场景标签
 
-`AI 助手` `代码生成` `图像生成` · 领域:编码与开发
+`AI 助手` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: SmartHopper brings a context-aware AI assistant and a suite of AI-powered components into Grasshopper3D. It gives d
-> L26: - **Use the AI provider you prefer.** OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, OpenRouter, or run local
+> L1: # SmartHopper - AI-Powered Tools and Assistant for Grasshopper3D
+> L18: **80+ AI tools · 90+ Grasshopper components · 8 AI providers · MCP Server**
+> L103: - **Rhino 8.0 or newer** on Windows or macOS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "architects-toolkit/SmartHopper 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    title "architects-toolkit/SmartHopper 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 36]
 ```
 
-2026-11-07 33 → 2026-12-07 36（+3）
+2026-11-08 34 → 2026-12-08 36（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5a416bc4761d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7dc20a4b621d` · [字段定义](../../DATASET.md)*

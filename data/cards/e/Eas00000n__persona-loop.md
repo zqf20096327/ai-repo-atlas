@@ -41,6 +41,18 @@
 > L7: 这个 skill 不帮你「写」人设。它用真正上线的那个模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再告诉你是人设里的哪一句话惹的祸。
 > L57: 它会用到扮演角色的那个模型的 API（任何 OpenAI 兼容接口都行，DeepSeek、OpenAI、OpenRouter、本地 Ollama），用三个环境变量给它：`PERSONA_BASE_URL`、`PERSONA_MOD
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Eas00000n/persona-loop 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
+```
+
+2026-12-07 80 → 2026-12-08 80（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `232cc5b8d02a` · [字段定义](../../DATASET.md)*

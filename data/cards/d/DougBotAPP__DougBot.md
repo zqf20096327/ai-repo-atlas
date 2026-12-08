@@ -41,6 +41,18 @@
 > L29: DougBot brings conversations, tasks, files, reviews and routines into one place. AI agents join your groups like
 > L64:  Connect your apps. Any MCP server, plus Gmail, Google Drive, Slack, Instagram and many more through Composio. The 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DougBotAPP/DougBot 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `91eb935cce43` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ STAR-Bench 是一个评测音频模型时空推理能力（audio 4D intelligence
 
 ```mermaid
 xychart-beta
-    title "InternLM/StarBench 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 45 --> 50
-    line [46, 48, 49, 49]
+    title "InternLM/StarBench 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 47 --> 50
+    line [48, 49, 49]
 ```
 
-2026-11-07 46 → 2026-12-07 49（+3）
+2026-11-08 48 → 2026-12-08 49（+1）
 
 
 ---

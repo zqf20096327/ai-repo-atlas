@@ -2,9 +2,9 @@
 
 ⭐ 35 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/exelite-dev/Free-Gemini-pro-API) · 个人维护
 
-**自托管代理：把 Gemini/DeepSeek/ChatGPT 网页会话转成 OpenAI/Anthropic 兼容 API**
+**自托管 API 代理：将 Gemini 等网页会话转为 OpenAI/Anthropic 兼容接口**
 
-基于 FastAPI 的自托管 AI 代理服务器：读取 Gemini、DeepSeek（V3/R1，内置纯 Python 23 轮 Keccak-f[1600] PoW 求解器）与 ChatGPT 的网页会话 Cookie，转换为 OpenAI 兼容（/v1/chat/completions）与 Anthropic 兼容（/anthropic/v1/messages）端点，支持 SSE 流式与 reasoning_content 思考流。机制包括账号池轮询与冷却切换、后台 Cookie 自动刷新、TLS 指纹模拟（curl-cffi Chrome-120）、sk-omni API key 管理与波斯语管理面板。需 Python 3.11+ 或 Docker 部署，凭据通过浏览器 DevTools 提取 Cookie 获得。
+基于 FastAPI 的自托管 AI 代理服务器，将 Google Gemini、DeepSeek（V3/R1，含 PoW 求解器）和 ChatGPT 网页会话转换为 OpenAI 兼容与 Anthropic 兼容的 API 端点，支持 SSE 流式输出、reasoning_content 思考流、工具调用 JSON Schema 注入、多账号轮询与 cookie 自动刷新。提供带波斯语界面的管理面板（账号管理、API 密钥、流量图表、Playground）。使用需自备 Google 账号 cookie 凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Gemini/DeepSeek/ChatGPT 三源代理为 OpenAI/Anthropic 兼容端点
-- 账号池轮询负载均衡与自动冷却故障切换，后台自动刷新 Cookie
-- DeepSeekHashV1 PoW 纯 Python 求解器（23 轮 Keccak-f[1600]）
-- 含流量图表、Playground 与 Cookie 提取指南的管理面板
+- OpenAI 与 Anthropic 双格式兼容端点（/v1/chat/completions 与 /v1/messages）
+- 账号池轮询负载均衡、冷却故障转移与后台 cookie 自动刷新
+- DeepSeek-R1/Gemini Extended 的实时 reasoning_content 思考流
+- Chrome 扩展自动同步 cookie 轮换与波斯语管理面板
 
 ## 适用场景
 
-- 把 Gemini 网页版会话封装成 OpenAI 格式 API 供现有客户端调用
-- 在 Cursor IDE、NextChat 等工具中接入自托管代理端点
-- 多账号池化分摊请求负载并自动切换可用账号
+- 让仅支持 OpenAI/Anthropic API 格式的客户端接入 Gemini 网页会话
+- 管理多个 Gemini 账号做轮询与故障转移
+- 在管理面板 Playground 中直接测试各模型对话
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L23: **A high-performance, self-hosted AI proxy server that translates Google Gemini, DeepSeek (V3 & R1 with automatic P
-> L38: |🤝 **OpenAI Compatible**|Drop-in replacement for `POST /v1/chat/completions` and `GET /v1/models`|
-> L39: |🔶 **Anthropic Compatible**|Full `POST /anthropic/v1/messages` support|
+> L24: **A high-performance, self-hosted AI proxy server that translates Google Gemini, DeepSeek (V3 & R1 with automatic P
+> L42: |🤝 **OpenAI Compatible**|Drop-in replacement for `POST /v1/chat/completions` and `GET /v1/models`|
+> L43: |🔶 **Anthropic Compatible**|Dual `POST /v1/messages` and `POST /anthropic/v1/messages` support|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "exelite-dev/Free-Gemini-pro-API 星数(近 14 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 19 --> 36
-    line [20, 22, 23, 24, 26, 27, 29, 30, 31, 32, 33, 34, 35, 35]
+    title "exelite-dev/Free-Gemini-pro-API 星数(近 13 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 21 --> 36
+    line [22, 23, 24, 26, 27, 29, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 20 → 2026-12-07 35（+15）
+2026-11-08 22 → 2026-12-08 35（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `2f067acd92f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `8ebf2a8e04ff` · [字段定义](../../DATASET.md)*

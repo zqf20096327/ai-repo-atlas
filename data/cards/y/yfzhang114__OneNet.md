@@ -44,13 +44,13 @@ OneNet 论文的 PyTorch 官方实现，同时包含 Detect-then-Adapt（D3A）�
 
 ```mermaid
 xychart-beta
-    title "yfzhang114/OneNet 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 126 --> 129
-    line [127, 128, 128]
+    title "yfzhang114/OneNet 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 127 --> 129
+    line [128, 128]
 ```
 
-2026-11-07 127 → 2026-12-07 128（+1）
+2026-11-08 128 → 2026-12-08 128（+0）
 
 
 ---

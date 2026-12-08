@@ -44,13 +44,13 @@ Piramid 是一个 Rust 编写的 AI 推理系统项目，研究语言模型在�
 
 ```mermaid
 xychart-beta
-    title "ashworks1706/piramid 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "ashworks1706/piramid 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-07 15 → 2026-12-07 16（+1）
+2026-11-08 16 → 2026-12-08 16（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fabricioctelles/jump-skills) · [官网](https://jumpskills.ninja) · 个人维护
 
-**AI 编码 agent 的元技能集合：按需路由到各云厂商专家技能**
+**为 AI 编码 agent 提供按任务路由到专项技能的元技能库**
 
-面向 AI 编码 agent（Claude Code、Cursor、Kiro、Codex、Copilot 等）的元技能（Ninja）库：每个 Ninja 是一个编排层，接收任务描述后识别、按需加载并执行对应专家技能。技能聚合自 AWS、Microsoft、Google、Datadog、Firecrawl 等官方仓库（如 AWS 230+、Google Cloud 85+、Datadog 57 条）。安装方式为克隆本仓库后运行 sync-repos.sh 同步外部技能仓库，再由 install-ninjas.sh 自动检测并安装到各 agent 的技能目录；明确声明不能用 npx skills 安装。
+由多个"Ninja"元技能组成的仓库：用户描述任务后，Ninja 从策展的技能库中识别相关专项技能、按需加载其指令并执行。覆盖 AWS（230+ 技能）、Azure、Google Cloud、Google AI、Datadog、Firecrawl、Google Ads/Mobile/Firebase/Analytics 及视频制作等来源仓库，安装脚本可检测并写入 Claude Code、Kiro、Cursor、Codex、OpenCode、VS Code Copilot 等多种 agent 的 skills 目录。不能通过 npx 安装，需 clone 仓库并运行 sync-repos.sh 与 install-ninjas.sh。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- Ninja 元技能按任务描述路由到专家技能并按需加载执行
-- 聚合 AWS/Azure/Google Cloud/Google AI/Datadog/Firecrawl 等多个官方技能仓库
-- 安装器自动检测 Claude Code、Cursor、Codex、Copilot 等多个 agent 并安装
-- Video Ninja 覆盖 92 条技能指令（HyperFrames、ffmpeg、DaVinci Resolve 等）
+- 按任务描述路由到最合适的专项技能的元技能编排机制
+- 聚合 AWS、Azure、Google、Datadog、Firecrawl 等官方仓库的数百条技能
+- 安装脚本自动检测并写入多种 AI 编码 agent 的 skills 目录
+- 需本地 clone 并运行 sync-repos.sh 同步外部技能仓库
 
 ## 适用场景
 
-- 让我的编码 agent 通过一个入口调用 AWS/Azure/GCP 各领域专家技能
-- 为多个 AI 编码 agent 统一安装一批云与 DevOps 技能
-- 视频制作工作流中编排抓取、剪辑、字幕等技能
+- 让编码 agent 按需调用云基础设施运维技能
+- 在多 provider 云环境中由一个入口分发专项任务
+- 用 agent 执行视频剪辑与网页抓取等专项工作流
 
 ## 场景标签
 
-`精选清单` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: **Ninjas** are intelligent **meta-skills** — master orchestrators that route your requests to the most appropriate 
-> L82: |Claude Code|`~/.claude/skills/`|
+> L42: > Jump Skills is a **meta-repository** that orchestrates skills from multiple external repositories. Most Ninja ski
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fabricioctelles/jump-skills 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-25", "2026-12-07"]
+    title "fabricioctelles/jump-skills 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-25", "2026-12-08"]
     y-axis "stars" 31 --> 35
-    line [33, 32, 33, 34, 34]
+    line [32, 33, 34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 32 → 2026-12-08 34（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5ffb6bc0647d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `d5c31f10a0c4` · [字段定义](../../DATASET.md)*

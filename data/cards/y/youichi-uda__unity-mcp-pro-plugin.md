@@ -46,13 +46,13 @@ Unity 编辑器插件，通过 WebSocket 将 Claude、Cursor、Windsurf、VS Cod
 
 ```mermaid
 xychart-beta
-    title "youichi-uda/unity-mcp-pro-plugin 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-05", "2026-12-07"]
+    title "youichi-uda/unity-mcp-pro-plugin 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-05", "2026-12-08"]
     y-axis "stars" 80 --> 84
-    line [82, 83, 82, 81, 81]
+    line [83, 82, 81, 81]
 ```
 
-2026-11-07 82 → 2026-12-07 81（-1）
+2026-11-08 83 → 2026-12-08 81（-2）
 
 
 ---

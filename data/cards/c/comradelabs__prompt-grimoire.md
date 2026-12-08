@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "comradelabs/prompt-grimoire 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-07 5（+0）
+2026-12-05 5 → 2026-12-08 5（+0）
 
 
 ---

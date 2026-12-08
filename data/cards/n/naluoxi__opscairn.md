@@ -45,13 +45,13 @@ OpsCairn 是一个自托管（self-hosted）的运维控制台，将服务器管
 
 ```mermaid
 xychart-beta
-    title "naluoxi/opscairn 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "naluoxi/opscairn 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-06 3 → 2026-12-07 5（+2）
+2026-12-06 3 → 2026-12-08 5（+2）
 
 
 ---

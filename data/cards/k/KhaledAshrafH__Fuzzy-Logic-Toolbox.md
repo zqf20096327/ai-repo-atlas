@@ -41,6 +41,18 @@ Java 编写的模糊推理系统工具箱：用纯文本定义输入输出变量
 > L107: |**Fuzzy logic**|Triangular and trapezoidal membership functions, min / max / 1 − μ for AND / OR / NOT, Weighted-a
 > L120: **Prerequisites:** JDK 15 or newer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KhaledAshrafH/Fuzzy-Logic-Toolbox 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7b098615aae7` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # hanlulong/econ-slides-skill
 
-⭐ 37 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
 
-**把经济学论文转成 Beamer 演讲稿的 Agent Skill**
+**为经济学者将论文转为带计时讲稿的 Beamer 演示文稿**
 
-面向 Claude Code 与 Codex 的 Agent Skill：输入论文与时长（15–90 分钟），产出 Beamer 幻灯片与带计时和 Q&A 的演讲脚本，支持会议报告、求职市场演讲与讨论人（discussant）幻灯片三种体裁。机制上先建立 claim–evidence 台账核对数字出处，再由 compile_deck.py/check_deck.py/check_script.py 编译 PDF、检测排版与计时问题并逐页视觉检查。运行需 Python 3.10+、XeLaTeX 发行版与 PyMuPDF；不替用户撰写论文内容或编造数据。
+面向 Claude Code 与 Codex 的 Agent Skill：读取经济学论文（PDF/LaTeX 源），按 15–90 分钟总时长生成会议、求职报告与评议人（discussant）三类 Beamer 幻灯及逐帧计时讲稿。机制包括：大纲前对论断与数字做出处核对（supported/conflicted 等分类）、compile_deck.py 编译并运行 BibTeX/Biber、check_deck.py 与 check_script.py 检查溢出、引用缺失与计时，输出前对每页 PDF 做视觉检查。需 Python 3.10+、PyMuPDF 及含 XeLaTeX 的 TeX 发行版。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 论文→演讲：15–90 分钟时长规划与讲稿结构生成
-- 带计时、Q&A 块与逐帧同步的排练脚本（默认留 20–25% 提问时间）
-- claim–evidence 台账：每个标题论断分类溯源，数字追踪到表和页码
-- 编译/几何检测/逐页视觉检查的验证闭环脚本
+- 论文→幻灯+逐帧计时讲稿，按 15–90 分钟场合重排论证单元
+- 论断与数字出处台账：每条标题映射到表格与页码
+- 编译+几何测量+逐页视觉检查的验证闭环
+- 支持修改既有 deck 与切换 3 个内置主题或任意 stock Beamer 主题
 
 ## 适用场景
 
-- 为学术会议或求职市场演讲把论文快速变成 Beamer 幻灯片
-- 生成与幻灯片逐帧同步的排练讲稿
-- 为他人论文准备讨论人（discussant）点评幻灯片
-- 在 15 与 90 分钟版本之间重排同一篇论文的演讲
+- 把实证论文做成 30 分钟会议报告并预留 Q&A 时间
+- 为研讨会或求职报告准备 20 分钟讲稿
+- 作为评议人快速准备带具体建议的评论 slides
+- 在现有机构模板风格上追加附录与讨论页
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L17: `econ-slides` is an Agent Skill for Claude Code and Codex. AI-generated slides
-> L28: - **Paper → talk.** Give it a manuscript and a total-session clock from 15 to
-> L67: 5. **A real verification loop.** `compile_deck.py` compiles and triages errors;
+> L55: 2. **Claim and number provenance.** Before outlining, the skill checks prose
+> L68: 5. **A real verification loop.** `compile_deck.py` compiles, runs BibTeX or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hanlulong/econ-slides-skill 星数(近 12 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 24 --> 38
-    line [25, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 37]
+    title "hanlulong/econ-slides-skill 星数(近 11 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 26 --> 38
+    line [27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 37]
 ```
 
-2026-11-07 25 → 2026-12-07 37（+12）
+2026-11-08 27 → 2026-12-08 37（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `e2a5e62a68d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `d31f6577a3ea` · [字段定义](../../DATASET.md)*

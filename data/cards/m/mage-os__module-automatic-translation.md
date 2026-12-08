@@ -2,9 +2,9 @@
 
 ⭐ 33 · PHP · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mage-os/module-automatic-translation) · 组织维护
 
-**Magento 商店的 AI 内容自动翻译模块（产品/分类/CMS 页面）**
+**Magento/Mage-OS 商店的 AI 内容自动翻译模块**
 
-MageOS 的 Magento 2 扩展，通过 AI 翻译引擎自动翻译产品、分类、CMS 页面与静态块内容。默认集成 DeepL、OpenAI 和 Google Gemini 三种引擎，可通过实现 TranslatorInterface 扩展其他引擎。产品翻译支持 cron 定时任务与后台手动按钮两种方式，分类、页面与静态块仅支持手动翻译；模块自动创建 'skip translation' 与 'last translation date' 属性标记已翻译产品，支持按天数配置的周期性自动重译。注意：页面与静态块翻译会覆盖原内容，建议先使用 'Save & Duplicate' 复制。通过 Composer 安装。
+面向 Magento/Mage-OS 商店的翻译扩展：对商品、分类、页面和静态块内容调用 AI 翻译引擎生成多语言文本。默认集成 DeepL、OpenAI 与 Google Gemini，可通过实现 TranslatorInterface 扩展其他引擎。商品翻译支持按 cron 计划自动执行或后台按钮手动触发，并写入 skip translation 与 last translation date 属性防止重复翻译，支持按天数周期自动重译；分类、页面与静态块仅支持手动翻译，页面/静态块保存时会覆盖原文，需配合 Save & Duplicate 使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MageOS 的 Magento 2 扩展，通过 AI 翻译引擎自动翻译产品、分类�
 
 ## 能力要点
 
-- 默认集成 DeepL / OpenAI / Google Gemini 三种翻译引擎，可扩展
-- 产品翻译支持 cron 定时任务与后台手动按钮
-- 基于 'skip translation' 与 'last translation date' 属性的重译标记机制
-- 按 store view 维度的启用/源语言/目标语言配置
+- 原生集成 DeepL、OpenAI、Google Gemini 三种翻译引擎，接口可扩展
+- 商品翻译支持 cron 定时批量执行与后台按钮手动触发
+- 通过 skip translation / last translation date 属性标记已译商品，支持按天数自动重译
+- 翻译属性、源/目标语言、引擎凭据均可在后台配置，支持按 store view 启用
 
 ## 适用场景
 
-- 多语言 Magento 商店批量翻译产品内容
-- 定期自动重译内容有更新的产品
-- 翻译分类、CMS 页面与静态块以覆盖新语言市场
+- 为 Magento 商店的商品目录批量生成多语言文本
+- 定期把商品描述等属性的翻译更新到最新内容
+- 为分类、CMS 页面和静态块手动生成目标语言版本
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ MageOS 的 Magento 2 扩展，通过 AI 翻译引擎自动翻译产品、分类�
 ```mermaid
 xychart-beta
     title "mage-os/module-automatic-translation 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7b1cf0438fe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `813f01ea506d` · [字段定义](../../DATASET.md)*

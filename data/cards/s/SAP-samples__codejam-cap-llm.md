@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/SAP-samples/codejam-cap-llm) · 组织维护
 
-**SAP CAP + Generative AI Hub 培训课程仓库（CodeJam 练习材料）**
+**CAP 与 Generative AI Hub CodeJam 教程材料仓库**
 
-SAP 官方 samples 账号下的 CodeJam 培训内容仓库：通过 10 个顺序练习（含 1 个可选）指导学员使用 SAP Cloud Application Programming Model（CAP）与 CDS 定义服务，接入 SAP AI Core、Generative AI Hub 与 SAP HANA Cloud Vector Engine，在 SAP BTP 上以 OData 服务形式暴露 genAI 能力。练习覆盖向量嵌入生成、职位发布服务实现、数据脱敏（匿名化/假名化）等，面向线下活动学员，需提前满足先决条件并使用活动期间临时提供的 BTP 子账户。
+SAP 官方 CodeJam 活动的教学内容仓库，包含 10 个练习、指南与训练项目，主题是通过 CAP（Cloud Application Programming Model）将 SAP AI Core 的生成式 AI 能力以 OData 服务形式暴露。练习覆盖 AI Launchpad 中的 Generative AI Hub、AI Core 连接配置、HANA Cloud 向量引擎、向量嵌入、职位发布服务实现及数据脱敏（匿名化/假名化）。学员在活动期间使用主办方提供的 BTP 子账户完成练习。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SAP 官方 samples 账号下的 CodeJam 培训内容仓库：通过 10 个顺序
 
 ## 能力要点
 
-- 10 个练习覆盖 CAP 服务定义、AI Core 连接配置、向量引擎探索
-- 练习生成向量嵌入并实现 Job Posting Service
-- 包含数据脱敏（匿名化/假名化）内容
-- 支持 Prompt Engineering 可选练习（AI Launchpad）
+- 10 个有序练习覆盖从工作区搭建到 OData AI 服务实现
+- 练习内容涉及 Generative AI Hub、HANA Cloud Vector Engine 与向量嵌入
+- 包含数据脱敏（匿名化/假名化）主题的练习
+- 附 YouTube 视频与 learning.sap.com 等延伸学习资源
 
 ## 适用场景
 
-- 参加 SAP CodeJam 活动时按序完成练习
-- 学习如何在 CAP/BTP 上暴露生成式 AI 能力
-- 了解 SAP HANA Cloud Vector Engine 与向量嵌入的用法
+- 参加 SAP CodeJam 现场按练习逐步动手操作
+- 自学如何在 CAP 应用中接入 SAP AI Core 基础模型
+- 了解在 BTP 上构建向量嵌入与 RAG 类服务的流程
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ SAP 官方 samples 账号下的 CodeJam 培训内容仓库：通过 10 个顺序
 
 > L9: This repository contains the material for the "Expose SAP AI Core capabilities with the SAP Cloud Application Progra
 > L13: This CodeJam introduces attendees to aspects of exposing generative artificial intelligence (genAI) capabilities to
-> L15: During this event, you'll become acquainted with the theory behind genAI, SAP AI Core, SAP AI Launchpad, and learn 
+> L29: These are the exercises, each in their directory, sometimes with supporting files and scripts. We will work through
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SAP-samples/codejam-cap-llm 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-20", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b25b0cea4bd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8bdf75462838` · [字段定义](../../DATASET.md)*

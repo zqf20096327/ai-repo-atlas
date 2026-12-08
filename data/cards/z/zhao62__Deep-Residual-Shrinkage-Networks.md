@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhao62/Deep-Residual-Shrinkage-Networks 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 504 --> 506
     line [505, 505]
 ```
 
-2026-12-05 505 → 2026-12-07 505（+0）
+2026-12-05 505 → 2026-12-08 505（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/xuhan-rgb/zotero-ai-sidebar) · 个人维护 · 中文 README
 
-**Zotero 内置的论文 AI 研究助手侧栏插件**
+**Zotero 7–10 内的 AI 科研侧边栏插件，边读边问边译**
 
-面向 Zotero 7–10 的研究助手插件：在侧栏中就当前论文提问，插件读取 PDF（arXiv 论文取 LaTeX 源），展示工具调用过程，可将回答写回笔记或生成 PDF 高亮。支持 API 模式（Anthropic、OpenAI 或 OpenAI 兼容端点）与 WEB 模式（通过本地 Web Agent 镜像 ChatGPT、DeepSeek、Kimi 等网站对话，需 Node.js 20+ 与浏览器）。另含全文总览生成、@素材引用、沉浸式 PDF 翻译、Quick Ask 临时会话等功能；设置与历史本地存储，可选 WebDAV 同步。以 .xpi 文件安装，无 Docker/桌面安装包。
+面向 Zotero 7–10（Windows/Linux/macOS）的插件，在侧边栏提供与当前论文对话、段落提问、@ 引用图表/公式/其他文献、逐句翻译并保存为批注、生成阅读路线与章节概览、导出笔记到 PDF 等功能。提供两种模式：API 模式通过 Anthropic、OpenAI 或 OpenAI 兼容端点调用模型，带工具调用轨迹与来源链接；WEB 模式经本地 Web Agent（Node.js 20+ 与 Chrome/Edge/Firefox）驱动 ChatGPT、DeepSeek、ChatGLM、Z.ai、Kimi 等网站。插件经 GitHub Releases 的 .xpi 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 读取论文 PDF/arXiv LaTeX 源并展示工具调用过程的侧栏问答
-- API 与 WEB 双模式：OpenAI 兼容端点，或镜像 ChatGPT/DeepSeek/Kimi 等网站对话
-- 沉浸式 PDF 翻译与关键术语对照高亮
-- @ 引用论文图片/表格/公式，多篇论文对比提问
+- API 与 WEB 双模式：API key 端点或本地 Web Agent 驱动 AI 网站
+- @ 附加图表、表格、公式与多文献，支持跨文献对比提问
+- 逐句翻译保存为批注，全文解析可用 arXiv LaTeX 源或 MinerU 解析的 PDF
+- WebDAV 同步、JSON 备份、浮动桌面工作区与多聊天并行
 
 ## 适用场景
 
-- 读论文时在 Zotero 内直接提问、总结与对比
-- 对论文做沉浸式逐句翻译并保留阅读位置
-- 把 AI 回答写回 Zotero 笔记并给 PDF 加高亮
+- 读论文时向 AI 提问并把有用回答存入 Zotero 笔记
+- 边读边翻译句子并保存为批注
+- 在一个问题中引用多篇文献做对比分析
 
 ## 场景标签
 
-`文档问答` `科研工具` · 领域:知识与检索
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: An AI research assistant that lives inside Zotero. Ask about the paper you're reading; the sidebar reads its PDF (or
-> L17: - **Ask anything about the paper you're reading** — _"summarize this"_, _"what's the core contribution"_, _"compare
-> L18: - **Choose API or WEB for each conversation** — use configured API presets directly, or mirror ChatGPT, DeepSeek, C
+> L5: An AI research assistant inside Zotero. Discuss papers using PDF text, arXiv LaTeX sources, annotations, and images;
+> L12: - **API and WEB modes** — use Anthropic, OpenAI, or an OpenAI-compatible endpoint, or chat through ChatGPT, DeepSee
+> L25: The plugin manifest targets **Zotero 7–10** on Windows, Linux, and macOS.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xuhan-rgb/zotero-ai-sidebar 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    title "xuhan-rgb/zotero-ai-sidebar 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 34 --> 37
+    line [35, 36, 36]
 ```
 
-2026-11-07 34 → 2026-12-07 36（+2）
+2026-11-08 35 → 2026-12-08 36（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `52ee7821c357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c2b3b5e3eb3b` · [字段定义](../../DATASET.md)*

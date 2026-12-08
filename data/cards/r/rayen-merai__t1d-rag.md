@@ -40,6 +40,18 @@
 > L3: A Retrieval-Augmented Generation (RAG) chatbot that answers questions about type 1 diabetes
 > L17: 3. A local LLM (Qwen 2.5 via Ollama) writes the answer from those chunks only.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rayen-merai/t1d-rag 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7caea2191a01` · [字段定义](../../DATASET.md)*

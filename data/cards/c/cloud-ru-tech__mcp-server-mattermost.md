@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cloud-ru-tech/mcp-server-mattermost 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-07"]
-    y-axis "stars" 48 --> 55
-    line [49, 52, 53, 54, 54]
+    title "cloud-ru-tech/mcp-server-mattermost 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-08"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54, 54]
 ```
 
-2026-11-07 49 → 2026-12-07 54（+5）
+2026-11-08 52 → 2026-12-08 54（+2）
 
 
 ---

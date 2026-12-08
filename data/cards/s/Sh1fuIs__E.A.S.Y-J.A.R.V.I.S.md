@@ -42,6 +42,18 @@
 > L25: - **Research → plan → act.** Jarvis searches the web for what it needs, plans the steps and carries them out, check
 > L107: Gemini runs in a loop. It **researches** with web search and by reading pages, **plans**, then **acts** with tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sh1fuIs/E.A.S.Y-J.A.R.V.I.S 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ade8a77cb8fa` · [字段定义](../../DATASET.md)*

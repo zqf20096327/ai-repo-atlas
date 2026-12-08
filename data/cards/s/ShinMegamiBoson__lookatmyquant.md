@@ -45,13 +45,13 @@ LookAtMyQuant 提供一个量化编译器与多平台运行时：按 KL 散度�
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 778 --> 805
-    line [780, 803]
+    line [780, 803, 803]
 ```
 
-2026-12-06 780 → 2026-12-07 803（+23）
+2026-12-06 780 → 2026-12-08 803（+23）
 
 
 ---

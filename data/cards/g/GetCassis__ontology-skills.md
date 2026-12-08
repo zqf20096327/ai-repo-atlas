@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
 
-**为分析 agent 构建和扩展数据仓库本体（ontology）的技能包**
+**为分析型 agent 构建和扩展数据本体（ontology）的技能集**
 
-提供 ontology-bootstrap 与 ontology-expansion 两个技能，供编码 agent 从 schema 导出、dbt 项目、文档、看板导出和语义层（Power BI/MetricFlow/Cube/LookML）中构建分析本体。核心机制是证据约束：优先采用用户自有文本，无法举证的列留空并归档问题，每个声明标注来源，并由判定 pass 复核。运行在四个检查点暂停，由用户做业务判断；以可审查的 Git 文件树输出。支持 npx 安装技能或克隆仓库以纯 Python 脚本手动运行，需自备编码 agent 与模型。
+提供两个编码代理技能：ontology-bootstrap 从既有数据资产（schema 导出、dbt 项目、仪表盘导出、语义层）构建初始本体，ontology-expansion 扩展已维护的本体。运行过程以证据为核心：列描述优先沿用用户自己的文档，无法证实则留空并生成问题；每条声明标注来源并有 judge 复核环节。输出为可像代码一样评审的文件树，运行在四个 checkpoint 处暂停交由用户裁决商业含义。在 GitLab 公开分析项目上覆盖 97.4% 列。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 从 schema/dbt/文档/看板/语义层读取证据构建本体，产出可审查的文件树
-- 无证据支持的列留空并归档问题，每条声明携带来源，含判定 pass 复核
-- 四个检查点暂停，业务判断留给用户；可增量扩展（每次 20-30 表）
-- 确定性阶段为免费脚本，LLM 仅用于证据支撑的起草阶段
+- ontology-bootstrap / ontology-expansion 两个技能从 schema、dbt、仪表盘、语义层构建与扩展本体
+- 每条声明标注来源并经 judge 复核，无证据的定义留空并生成问题
+- 四个人工 checkpoint：范围、域树、指标佐证、阻塞性问题
+- 本地运行，无账号、无 key、无遥测；可 --emit dbt 合并回 dbt 项目
 
 ## 适用场景
 
-- 为 text-to-SQL / 分析 agent 建立带证据的数据仓库语义层
-- 审计现有 dbt 项目中文档与 SQL 的矛盾
-- 为已有本体按增量扩展新数据域
+- 为分析 agent 生成带证据的数据本体与指标定义
+- 给现有 dbt 项目批量补齐列文档并暴露矛盾点
+- 把 Power BI/Cube/LookML 等语义层指标纳入统一本体
+- 分批（每次 20-30 表）渐进扩展仓库的语义层
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Skills for building and expanding the context an analytics agent needs. Both start from
-> L6: - **ontology-bootstrap** builds a first ontology from what your stack already has.
-> L8: - **ontology-expansion** grows one you already maintain.
+> L68:    npx skills add GetCassis/ontology-skills --skill ontology-bootstrap --full-depth
+> L140: The skill drives these steps for you. To drive them yourself, clone this repository and install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "GetCassis/ontology-skills 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03", "2026-12-07"]
+    title "GetCassis/ontology-skills 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-08"]
     y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35]
+    line [31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-08 31 → 2026-12-07 35（+4）
+2026-11-08 31 → 2026-12-08 35（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `873ddae58263` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `280eff68738b` · [字段定义](../../DATASET.md)*

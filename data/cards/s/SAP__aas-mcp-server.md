@@ -46,12 +46,12 @@ OpenAPI-to-MCP 桥接适配器：读取 IDTA Part 2 的 AAS OpenAPI 规范，按
 ```mermaid
 xychart-beta
     title "SAP/aas-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-06", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-07 10（+0）
+2026-12-06 10 → 2026-12-08 10（+0）
 
 
 ---

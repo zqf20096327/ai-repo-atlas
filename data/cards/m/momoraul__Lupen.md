@@ -2,9 +2,9 @@
 
 ⭐ 32 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/momoraul/Lupen) · 个人维护
 
-**给 Claude Code/Codex 会话做逐轮成本核算的 macOS 菜单栏应用**
+**本地逐轮核算 Claude Code 与 Codex 会话成本的 macOS 工具**
 
-面向 macOS（26+，Apple Silicon）的菜单栏应用与 CLI，读取本地的 Claude Code 与 Codex 会话 JSONL 日志，按 Turn、Step、SkillGroup、SubAgent 逐层重算成本：用原始 token 与公开价格表重定价，并与官方报告总额做差异核对。支持全文搜索并恢复会话、附件来源标记、5 小时限额的贝叶斯估计，以及输出 JSON/CSV 与 verify/budget 退出码门禁供 CI 使用。零网络请求，数据不离开本机。通过 Homebrew cask 或签名 DMG 安装，也可从源码构建。
+Lupen 是一款 macOS 菜单栏应用，直接读取本机的 Claude Code 与 Codex 会话日志，按 provider、session、turn、step、sub-agent 维度重新计算成本，并与报告总额比对以标出差异（cost drift verification）。支持全文搜索并可在 Terminal 中恢复会话（claude --resume / codex resume）、追踪附件进入上下文的来源、估算 5 小时限额消耗。同一二进制可作 lupen CLI，输出 table/JSON/CSV，并提供 verify/budget 退出码门禁用于 CI。零网络请求、无需 API key；要求 macOS 26+ 与 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 从原始 token 重算每轮成本并与官方报告总额 diff 核对
-- 成本按 Turn/Step/SkillGroup/SubAgent 逐层归因，子代理费用可回卷父轮
-- 全文搜索会话并经 `claude --resume` / `codex resume` 恢复
-- 同一二进制兼作 `lupen` CLI，verify/budget 提供 CI 退出码门禁
-- 零网络请求，仅读取本地会话文件
+- 从原始 token 与公开价格表重算每笔成本并 diff 核验
+- 按 turn/step/skill group/sub-agent 细分且子代理成本可归因
+- 全文搜索会话并可一键 resume 到原 CLI
+- 同一二进制提供 lupen CLI，支持 --json/--csv 与 CI 退出码门禁
 
 ## 适用场景
 
-- 想知道今天 AI 编码花的钱具体落在哪个会话、哪一轮、哪个子代理
-- 在 CI 或提交钩子中用 verify/budget 门禁拦截超支或成本漂移
-- 以 JSON/CSV 导出按项目、技能、模型维度的花费报表
+- 查清当日 AI 编码花费具体来自哪个会话、哪一轮、哪个子代理
+- 在 CI 或 commit hook 中用 verify/budget 校验成本漂移与预算
+- 本地索引历史编码会话并按 prompt 内容检索续接
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5:  Lupen recomputes your spend straight from the raw Claude Code and Codex logs — broken down by turn, step, and sub-a
-> L46: - **Cost drift verification** — Run the **Verify Usage** window to recompute every cost from raw tokens and the pub
-> L54: - **Zero network** — Lupen only reads local Claude Code and Codex files on disk. No API keys, no telemetry, no clou
+> L45: - **Provider mode** — Choose Claude Code or Codex. Lupen shows only that provider's sessions, conversations, dropdo
+> L53: - **Scriptable `lupen` CLI** — The same app binary is a command line over the same local index: every report as a t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "momoraul/Lupen 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-23", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-08"]
     y-axis "stars" 31 --> 34
     line [33, 32, 32]
 ```
 
-2026-11-07 33 → 2026-12-07 32（-1）
+2026-11-08 33 → 2026-12-08 32（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1850ebcac3a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `74d6634136c9` · [字段定义](../../DATASET.md)*

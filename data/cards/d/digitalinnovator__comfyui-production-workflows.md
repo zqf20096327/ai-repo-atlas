@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "digitalinnovator/comfyui-production-workflows 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 17 --> 24
-    line [18, 20, 21, 22, 23, 23]
+    title "digitalinnovator/comfyui-production-workflows 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23, 23]
 ```
 
-2026-11-07 18 → 2026-12-07 23（+5）
+2026-11-08 20 → 2026-12-08 23（+3）
 
 
 ---

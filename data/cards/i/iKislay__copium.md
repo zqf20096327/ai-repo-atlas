@@ -45,13 +45,13 @@ Copium 是部署在 agent 与 AI 提供商之间的本地压缩代理：拦截 C
 
 ```mermaid
 xychart-beta
-    title "iKislay/copium 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    title "iKislay/copium 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
 ```
 
-2026-11-07 20 → 2026-12-07 19（-1）
+2026-11-08 19 → 2026-12-08 19（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/seedance2-comfyui 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-07"]
+    title "Anil-matcha/seedance2-comfyui 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-12-08"]
     y-axis "stars" 48 --> 51
-    line [50, 49, 50, 50]
+    line [49, 50, 50]
 ```
 
-2026-11-07 50 → 2026-12-07 50（+0）
+2026-11-08 49 → 2026-12-08 50（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L4: provisioned with one script. Ask a question, get an answer with cited source files, drawn only from
 > L28: The agent runs entirely inside Copilot Studio: there is no code to host. It is a **harness-type agent**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Metafiziks/copilot-studio-agent 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-07 9 → 2026-12-08 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7f35c7f36d42` · [字段定义](../../DATASET.md)*

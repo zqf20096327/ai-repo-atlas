@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Templates-For-Dynamics-365-Supply-Chain-Management-Demand-Forecasting-With-Azure-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-07"]
+    x-axis ["2026-11-07", "2026-12-08"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-06 17 → 2026-12-07 17（+0）
+2026-11-07 17 → 2026-12-08 17（+0）
 
 
 ---

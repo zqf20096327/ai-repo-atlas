@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FedericoTs/quantprobe 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 89 --> 94
-    line [90, 93, 93]
+    title "FedericoTs/quantprobe 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 92 --> 94
+    line [93, 93]
 ```
 
-2026-11-07 90 → 2026-12-07 93（+3）
+2026-11-08 93 → 2026-12-08 93（+0）
 
 
 ---

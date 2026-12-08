@@ -44,12 +44,12 @@ pytoda 是 PaccMann 项目下的 Python 包，为基于 PyTorch 的深度学习�
 ```mermaid
 xychart-beta
     title "PaccMann/paccmann_datasets 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-07 29 → 2026-12-07 29（+0）
+2026-11-08 29 → 2026-12-08 29（+0）
 
 
 ---

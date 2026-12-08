@@ -41,6 +41,18 @@
 > L127: Your skills live in `skills/<name>/SKILL.md` — a superset of the Claude
 > L180: ## Supported agents (45 targets)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Leeli0324/skillbridge 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-07 21 → 2026-12-08 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e60edbf1a84f` · [字段定义](../../DATASET.md)*

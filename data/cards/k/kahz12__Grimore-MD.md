@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kahz12/Grimore-MD) · 个人维护
 
-**本地优先的知识库守护进程：自动索引打标并问答你的文档库**
+**本地优先的 Markdown 知识库自动管理守护进程：语义索引、自动打标、问答**
 
-用 Python 编写的本地优先认知守护进程，监控 Markdown/PDF/EPUB/DOCX/ODT/RTF/HTML/TXT 格式的文档库，通过本地 LLM 自动打标签、摘要、归入层级分类，构建 BM25 与向量余弦混合检索索引（RRF 融合），并以带引文方式回答问题。提供交互 shell、只读 MCP、HTTP API 与浏览器 UI、Obsidian 插件（0.1.1 手动安装）及图导出。默认要求 Ollama 的对话与嵌入模型，也可切换到 OpenAI 兼容后端（llama.cpp server、vLLM、LM Studio、OpenRouter、OpenAI）。隐私上默认拒绝非回环 LLM 端点，破坏性操作默认 dry-run。需 Python 3.11+ 与 git 初始化的库，支持 Linux/Windows/Termux。
+监视用户文档库（Markdown、PDF、EPUB、DOCX、ODT、RTF、HTML、TXT），通过本地 LLM 自动打标签、生成摘要与层级分类，构建 SQLite+FTS5 与向量混合检索（BM25 与余弦经 RRF 融合），并在交互 shell 中对文档库流式回答带引用的问题。默认拒绝非回环地址的 LLM 调用，破坏性操作默认 dry-run，二进制格式以 sidecar 写回、不改原文件。支持 MCP、HTTP API、Obsidian 插件和 OpenAI 兼容后端。项目因硬件限制暂时暂停。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 LLM 自动打标、摘要、层级分类与混合语义索引
-- Oracle 带引文问答，引文可定位到 PDF 页码/标题（如 [[Title#p.42]]）
-- 多表面：交互 shell、MCP、HTTP API、Obsidian 插件、图导出
-- 默认拒绝非回环 LLM 端点、破坏性操作默认 dry-run 的本地优先隐私模型
+- 监视混合格式文档库，本地 LLM 自动打标、摘要与归类
+- BM25+向量经 RRF 融合检索，问答带 [[Title#p.42]] 式引用
+- 默认 loopback-only、--dry-run、PII 检测与 prompt-injection 中和
+- MCP/HTTP API/Obsidian 插件/Graphviz 与 Canvas 导出等多入口
 
 ## 适用场景
 
-- 给 Obsidian 等个人笔记库做自动索引、打标与分类
-- 对自己混合格式的文档库提问并获得带出处的回答
-- 在不联网、不出本机的前提下运行 RAG 知识引擎
+- 在本地对个人知识库提问并保留出处引用
+- 自动为 Markdown 笔记库生成标签、摘要与分类
+- 导出笔记链接图为 Graphviz 或 Obsidian Canvas
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L14: Grimore watches your vault — **Markdown, PDF, EPUB, DOCX, ODT, RTF, HTML, TXT** — auto-tags every document, builds 
-> L26: Type a question, the Oracle streams back an answer with citations into your own notes.
+> L16: Grimore watches your vault — **Markdown, PDF, EPUB, DOCX, ODT, RTF, HTML, TXT** — auto-tags every document, builds 
+> L113: - **Cognition** — local LLM tags, summarises and files each document into one hierarchical category. Section-aware
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kahz12/Grimore-MD 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-08"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 35, 35]
 ```
 
-2026-11-07 34 → 2026-12-07 35（+1）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6ce150eaf605` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3add627fb50a` · [字段定义](../../DATASET.md)*

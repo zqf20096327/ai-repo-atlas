@@ -46,13 +46,13 @@ PyreCrawl 是一个自托管的 MCP（Model Context Protocol）服务器，通�
 
 ```mermaid
 xychart-beta
-    title "SanggonBoy/PyreCrawl 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 21 --> 27
-    line [22, 23, 25, 26, 26]
+    title "SanggonBoy/PyreCrawl 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 22 --> 27
+    line [23, 25, 26, 26]
 ```
 
-2026-11-07 22 → 2026-12-07 26（+4）
+2026-11-08 23 → 2026-12-08 26（+3）
 
 
 ---

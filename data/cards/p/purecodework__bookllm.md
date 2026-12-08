@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "purecodework/bookllm 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 43 --> 47
-    line [46, 44, 44]
+    title "purecodework/bookllm 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-07 46 → 2026-12-07 44（-2）
+2026-11-08 44 → 2026-12-08 44（+0）
 
 
 ---

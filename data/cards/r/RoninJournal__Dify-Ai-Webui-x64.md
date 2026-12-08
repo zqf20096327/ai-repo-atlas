@@ -40,6 +40,18 @@
 > L9: Dify Ai Webui is a portable Windows x64 distribution for AI web UI users who want local settings, optional backups a
 > L21: 💜 A dynamic module loader resolves required components when the application starts. It is intended to keep sessions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RoninJournal/Dify-Ai-Webui-x64 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
+```
+
+2026-12-07 92 → 2026-12-08 92（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cbd3cec46e04` · [字段定义](../../DATASET.md)*

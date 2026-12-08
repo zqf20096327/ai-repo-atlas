@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/Google-Cloud-Containers 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 187 --> 190
-    line [189, 188, 188]
+    title "huggingface/Google-Cloud-Containers 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 187 --> 189
+    line [188, 188]
 ```
 
-2026-11-07 189 → 2026-12-07 188（-1）
+2026-11-08 188 → 2026-12-08 188（+0）
 
 
 ---

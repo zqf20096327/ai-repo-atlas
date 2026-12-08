@@ -45,13 +45,13 @@ Google gTech 出品的视频语音翻译重配音工具：通过 Web 界面上�
 
 ```mermaid
 xychart-beta
-    title "google-marketing-solutions/ariel 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
+    title "google-marketing-solutions/ariel 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-08"]
     y-axis "stars" 65 --> 68
-    line [66, 67, 66, 66]
+    line [67, 66, 66]
 ```
 
-2026-11-07 66 → 2026-12-07 66（+0）
+2026-11-08 67 → 2026-12-08 66（-1）
 
 
 ---

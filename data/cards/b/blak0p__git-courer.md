@@ -44,13 +44,13 @@ Go 编写的 MCP 服务器，向 AI agent 暴露 13 个结构化 Git 工具（st
 
 ```mermaid
 xychart-beta
-    title "blak0p/git-courer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 43 --> 47
-    line [44, 46, 46]
+    title "blak0p/git-courer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-07 44 → 2026-12-07 46（+2）
+2026-11-08 46 → 2026-12-08 46（+0）
 
 
 ---

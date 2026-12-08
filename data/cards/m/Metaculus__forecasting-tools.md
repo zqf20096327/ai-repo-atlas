@@ -44,13 +44,13 @@ Python + Streamlit 构建的预测与研究工具集：提供可直接接入 Met
 
 ```mermaid
 xychart-beta
-    title "Metaculus/forecasting-tools 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-07"]
-    y-axis "stars" 86 --> 92
-    line [87, 89, 90, 91, 91]
+    title "Metaculus/forecasting-tools 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-08"]
+    y-axis "stars" 88 --> 92
+    line [89, 90, 91, 91]
 ```
 
-2026-11-07 87 → 2026-12-07 91（+4）
+2026-11-08 89 → 2026-12-08 91（+2）
 
 
 ---

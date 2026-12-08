@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
+    title "ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 29, 29]
+    line [30, 29, 29]
 ```
 
-2026-11-07 29 → 2026-12-07 29（+0）
+2026-11-08 30 → 2026-12-08 29（-1）
 
 
 ---

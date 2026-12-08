@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Randozart/VITRIOL 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 36 --> 40
-    line [37, 39, 39]
+    title "Randozart/VITRIOL 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-02 37 → 2026-12-07 39（+2）
+2026-11-08 39 → 2026-12-08 39（+0）
 
 
 ---

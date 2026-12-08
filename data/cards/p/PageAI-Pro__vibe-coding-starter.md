@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "PageAI-Pro/vibe-coding-starter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 366 --> 369
-    line [368, 367, 367]
+    title "PageAI-Pro/vibe-coding-starter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 366 --> 368
+    line [367, 367]
 ```
 
-2026-11-07 368 → 2026-12-07 367（-1）
+2026-11-08 367 → 2026-12-08 367（+0）
 
 
 ---

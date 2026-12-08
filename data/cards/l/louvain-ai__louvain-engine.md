@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/louvain-ai/louvain-engine) · [官网](https://louvain.ai/engine) · 组织维护
 
-**为企业 agent/RAG 提供带权限校验的混合检索引擎**
+**企业 AI agent 的带权限围栏混合检索引擎**
 
-自托管检索引擎：将本地文档经 file readers 切分为 passages，以 pgvector 向量与 BM25 关键词索引在 Postgres 中，检索时先执行权限围栏再融合排序，通过 MCP（三个 louvain_* 工具）与 HTTP 供 agent 调用。插件化架构（readers/sources/retrievers/rerankers/surfaces），用 engine.config.ts 配置，Docker Compose 一键启动；Apache-2.0 许可。README 说明其不含账号体系、不做答案生成、无连接器与 OCR。
+自托管的检索引擎：对企业文档做关键词（BM25 sidecar）与向量（pgvector）混合搜索，每条查询在 SQL WHERE 子句内先行执行权限围栏，避免检索后过滤导致的 top-k 缺失与计数/片段泄露。文档经文件读取器解析为 passage 后索引进 Postgres + pgvector；以 MCP 工具（search/lookup/read 三个）和 HTTP、浏览器界面三种方式暴露，插件以普通函数形式在 engine.config.ts 中声明，可替换读取器、来源、重排器等部件。依赖 Docker Compose、Node 22、pnpm 10。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 每次查询先过权限围栏，SQL 层面限定可读集合
-- 向量+BM25 混合检索，可一行接入 reranker（本地 bge-reranker 或 Cohere API）
-- 通过 MCP 提供三个检索工具，可直接注册到 Claude 等客户端
-- 插件化架构，./engine plugin new 生成带测试的插件骨架
+- 权限围栏写入每条 SQL 语句的 WHERE 子句，隐藏文档不参与排序/计数/返回
+- 关键词与向量混合检索，可选重排器（本地 BAAI/bge-reranker-v2-m3 或 Cohere API）
+- 通过 MCP 三工具（search/lookup/read）向 agent 提供带来源的文档
+- 插件式架构：文件读取器、来源、redact 步骤、重排器均可在 config 中声明替换
 
 ## 适用场景
 
-- 给企业内部文档建一个带权限控制的检索后端
-- 为 MCP 客户端 agent 提供文档搜索工具
-- 自托管 RAG 检索层，文档不出本机
+- 给企业内部 agent 接入带权限控制的文档搜索
+- 搭建自托管 RAG 检索层，把召回结果交给自己的 agent 生成答案
+- 按读者授权隔离文档集合的企业搜索
 
 ## 场景标签
 
-`文档解析` `RAG` `语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: The open retrieval engine behind Louvain: it finds the right document in your company’s files, behind a permission
-> L109: - **Three ways in.** MCP tools for your agent at `/mcp`, an HTTP door for ingest (off unless configured), and
-> L116: Gives an agent the three tools over MCP, with the token the server wrote. The server listens at
+> L12: The open retrieval engine behind Louvain: it finds the right document in your company’s files, behind a permission
+> L27: **Fits your stack.** MCP tools for your agents, plugins as plain functions, and Postgres underneath. Open source,
+> L131: - **Three ways in.** MCP tools for your agent at `/mcp`, an HTTP door for ingest (off unless configured), and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "louvain-ai/louvain-engine 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-08"]
     y-axis "stars" 0 --> 36
     line [3, 6, 7, 8, 10, 15, 17, 18, 19, 21, 22, 33, 33]
 ```
 
-2026-11-16 3 → 2026-12-07 33（+30）
+2026-11-16 3 → 2026-12-08 33（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `8a3a2a261db1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c7131b57c266` · [字段定义](../../DATASET.md)*

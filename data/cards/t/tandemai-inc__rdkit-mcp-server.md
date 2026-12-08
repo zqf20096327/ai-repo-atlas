@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tandemai-inc/rdkit-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 41 --> 49
-    line [42, 48, 48]
+    title "tandemai-inc/rdkit-mcp-server 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
 ```
 
-2026-11-07 42 → 2026-12-07 48（+6）
+2026-11-08 48 → 2026-12-08 48（+0）
 
 
 ---

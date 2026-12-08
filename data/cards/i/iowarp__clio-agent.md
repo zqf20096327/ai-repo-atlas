@@ -46,13 +46,13 @@ CLIO 是 IOWarp 下的科研数据 AI 工作区，提供 Desktop 与浏览器两
 
 ```mermaid
 xychart-beta
-    title "iowarp/clio-agent 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    title "iowarp/clio-agent 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-07 10 → 2026-12-07 13（+3）
+2026-11-08 13 → 2026-12-08 13（+0）
 
 
 ---

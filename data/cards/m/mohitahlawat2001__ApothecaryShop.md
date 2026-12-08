@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mohitahlawat2001/ApothecaryShop) · [官网](https://apothecary-shop.vercel.app) · 个人维护
 
-**面向药房/医院的药品库存与采购分销管理系统（MERN）**
+**药房的库存/采购/分销一体化管理系统**
 
-基于 MERN 栈（MongoDB/Express/React/Node.js）的药品库存管理系统，功能包括库存与效期管理、采购与供应商订单、分销记录、库存变动可视化图表，以及基于角色的访问控制（Admin/Inventory Manager/Procurement Staff/Distribution Staff）。AI 为其中功能：仪表盘的 AI 库存分析与基于图片的商品搜索，需要 Google Cloud 账号（OAuth 与 Gemini AI）。本地开发需配置 .env 环境变量，前后端分别通过 npm 安装运行于 5000/5173 端口。
+基于 MERN 栈（Node.js、Express、MongoDB、React、TailwindCSS）的药品库存管理系统，覆盖产品与效期跟踪、库存变动记录与图表可视化、供应商与采购订单管理、分销记录监控，并提供基于角色的访问控制（Admin、Inventory Manager、Procurement Staff 等 5 类角色）。AI 部分包括仪表盘的 AI 库存分析、基于图片的产品搜索与智能洞察，依赖 Google Cloud 账号启用 Google OAuth 与 Gemini 功能。前后端均以 npm 运行，需配置 .env 环境变量。
 
 ## 筛选速览
 
@@ -20,37 +20,39 @@
 
 ## 能力要点
 
-- 库存、采购、分销、供应商全流程管理与效期追踪
-- 五种角色 + 功能访问矩阵的角色权限控制
-- Gemini AI 库存分析与图片商品搜索（需 Google Cloud 账号）
-- 库存变动交互式图表可视化
+- 角色访问矩阵覆盖 5 类角色的功能权限划分
+- 效期跟踪与库存变动的交互式图表展示
+- 基于图片的产品搜索与 AI 库存分析（依赖 Gemini）
+- GitHub Actions 每日自动检查依赖更新并开 PR
 
 ## 适用场景
 
-- 药房或医院集中管理药品库存与效期预警
+- 药房或医院集中管理药品库存与效期
 - 管理供应商与采购订单流程
-- 按角色分配库存/采购/分销权限
+- 按角色分配库存、采购、分销的操作权限
 
 ## 场景标签
 
- · 领域:医疗/库存管理
+ · 领域:企业应用/医药库存管理
 
 ## 证据(README 行号)
 
-> L82: - **Dashboard**: At-a-glance statistics and AI-powered inventory analysis
+> L2: Pharmaceutical Inventory System 🧑‍⚕️ Build a software application that helps manage and track the stock, procurement
+> L92: - **Dashboard**: At-a-glance statistics and AI-powered inventory analysis
+> L97: - **AI Integration**: Image-based product search and intelligent insights
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mohitahlawat2001/ApothecaryShop 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `eeb778ebcd30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `627d10de5e9c` · [字段定义](../../DATASET.md)*

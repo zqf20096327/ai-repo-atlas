@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "terrytangyuan/awesome-kubeflow 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 230 --> 233
-    line [231, 232, 232]
+    title "terrytangyuan/awesome-kubeflow 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 231 --> 233
+    line [232, 232]
 ```
 
-2026-11-07 231 → 2026-12-07 232（+1）
+2026-11-08 232 → 2026-12-08 232（+0）
 
 
 ---

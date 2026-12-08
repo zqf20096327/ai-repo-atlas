@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sudomichael/agentgraphed 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 45 --> 48
-    line [47, 46, 46]
+    title "sudomichael/agentgraphed 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-07 47 → 2026-12-07 46（-1）
+2026-11-08 46 → 2026-12-08 46（+0）
 
 
 ---

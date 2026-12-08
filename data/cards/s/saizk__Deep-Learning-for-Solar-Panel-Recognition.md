@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saizk/Deep-Learning-for-Solar-Panel-Recognition 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 133 --> 135
     line [134, 134]
 ```
 
-2026-11-07 134 → 2026-12-07 134（+0）
+2026-11-08 134 → 2026-12-08 134（+0）
 
 
 ---

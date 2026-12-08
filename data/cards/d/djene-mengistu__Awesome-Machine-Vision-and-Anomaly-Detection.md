@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21, 21]
+    title "djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21, 21]
 ```
 
-2026-11-07 17 → 2026-12-07 21（+4）
+2026-11-08 18 → 2026-12-08 21（+3）
 
 
 ---

@@ -44,13 +44,13 @@ OpenCode 编辑器的视觉插件（TypeScript）加自动配置的 Python 运�
 
 ```mermaid
 xychart-beta
-    title "itsmeadarsh2008/opencode-senses 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
+    title "itsmeadarsh2008/opencode-senses 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
     y-axis "stars" 92 --> 95
-    line [94, 93, 94, 94]
+    line [93, 94, 94]
 ```
 
-2026-11-07 94 → 2026-12-07 94（+0）
+2026-11-08 93 → 2026-12-08 94（+1）
 
 
 ---

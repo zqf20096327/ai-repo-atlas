@@ -41,6 +41,18 @@
 > L24:  mode and instructions. Claude Code by default; Codex, Gemini CLI, OpenCode, Qwen Code, Copilot, Goose and Cursor
 > L40: - **Driven from the shell** with one command, `bin/agent-workflow` (JSON replies): for you, your scripts, and the a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smyrgeorge/agent-workflow 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c315cfab82a0` · [字段定义](../../DATASET.md)*

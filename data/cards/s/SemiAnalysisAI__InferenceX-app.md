@@ -45,13 +45,13 @@ InferenceX™ 的配套仪表板，用于可视化 LLM 推理基准数据。Infe
 
 ```mermaid
 xychart-beta
-    title "SemiAnalysisAI/InferenceX-app 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 46 --> 52
-    line [47, 51, 50, 51, 51]
+    title "SemiAnalysisAI/InferenceX-app 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 49 --> 52
+    line [51, 50, 51, 51]
 ```
 
-2026-11-07 47 → 2026-12-07 51（+4）
+2026-11-08 51 → 2026-12-08 51（+0）
 
 
 ---

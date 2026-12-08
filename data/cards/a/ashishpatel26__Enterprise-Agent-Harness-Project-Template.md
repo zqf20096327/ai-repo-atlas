@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashishpatel26/Enterprise-Agent-Harness-Project-Template 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9, 9]
+    title "ashishpatel26/Enterprise-Agent-Harness-Project-Template 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 7 --> 10
+    line [8, 9, 9]
 ```
 
-2026-11-02 6 → 2026-12-07 9（+3）
+2026-11-08 8 → 2026-12-08 9（+1）
 
 
 ---

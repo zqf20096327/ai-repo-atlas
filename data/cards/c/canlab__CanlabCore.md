@@ -44,13 +44,13 @@ Canlab 认知与情感神经科学实验室（Tor Wager 组）维护的 MATLAB �
 
 ```mermaid
 xychart-beta
-    title "canlab/CanlabCore 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 170 --> 174
-    line [171, 173, 173]
+    title "canlab/CanlabCore 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 172 --> 174
+    line [173, 173]
 ```
 
-2026-11-07 171 → 2026-12-07 173（+2）
+2026-11-08 173 → 2026-12-08 173（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Term-SD 是用 Bash 编写、以 Dialog 作为终端前端界面的 AI 软件管
 
 ```mermaid
 xychart-beta
-    title "licyk/term-sd 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    title "licyk/term-sd 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-07 29 → 2026-12-07 28（-1）
+2026-11-08 28 → 2026-12-08 28（+0）
 
 
 ---

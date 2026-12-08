@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blundergoat/goat-flow) · [官网](https://goat-flow.com) · 个人维护
 
-**给 AI 编程 agent 的 harness 工程系统与本地仪表盘**
+**为 AI 编码代理加装护栏与结构化工作流的本地工具与仪表盘**
 
-面向 Claude Code、Codex、Antigravity CLI、Copilot CLI 四种编码 agent 的 harness 管理工具：安装确定性系统文件、部署执行循环（READ→SCOPE→ACT→VERIFY）、八个技能工作流、防护钩子与跨会话学习循环，并通过 manifest 注册表在四种 agent 间保持同一 harness。本地仪表盘提供审计、提示词、终端会话、计划跟踪等视图；另有完整 CLI 用于 CI 与脚本。限制：嵌入终端需可选 node-pty 编译，凭据脱敏自述非完善 DLP。
+面向 Claude Code、Codex、Antigravity、Copilot 四种编码代理的 harness 工具：审计项目代理配置、安装护栏与 deny hooks、提供带阶段与人工关卡的结构化 /goat-* 技能工作流，并通过学习循环将失败沉淀为跨会话经验。清单式注册表使同一套 harness 跨四个代理复用。提供本地仪表盘（8 类视图）与等价的 CLI 命令，支持 CI/脚本调用。需 Node.js 20.12+，默认无需 C++ 工具链，嵌入式终端需可选 node-pty。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- manifest 注册表使同一 harness 覆盖四种编码 agent
-- 工具级钩子拦截危险命令、仓库发布与密钥路径访问
-- 学习循环将已验证失败转为可复用教训
-- 本地仪表盘含审计、24 个提示词预设、PTY 终端会话
+- 执行循环（READ→SCOPE→ACT→VERIFY）与自主分级强制约束
+- 工具级 hooks 在执行前拦截破坏性命令与密钥路径访问
+- manifest 注册表同一 harness 覆盖 Claude Code/Codex/Antigravity/Copilot
+- 学习循环将已验证失败转为 lessons、footguns 与 decisions
 
 ## 适用场景
 
-- 为编码 agent 安装结构化工作流与防护钩子
-- 跨 Claude Code/Codex/Copilot 对比审计 harness 配置
-- 在 CI 中用 CLI 命令做确定性审计与评分
+- 给团队的 AI 编码代理批量安装统一护栏并定期审计
+- 让编码代理在结构化工作流中工作并在关键节点人工把关
+- 在 CI 或脚本中对代理配置做通过/失败检查
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **An AI coding agent harness and local dashboard for Claude Code, OpenAI Codex, Google Antigravity, and GitHub Copil
-> L5: GOAT Flow audits agent setup, installs guardrails and deny hooks, provides structured `/goat-*` workflows, and prese
 > L133: GOAT Flow's manifest-backed registry supports **Claude Code, Codex, Google Antigravity, and Copilot CLI**. Their i
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "blundergoat/goat-flow 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    title "blundergoat/goat-flow 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-07 33 → 2026-12-07 32（-1）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `36355e33b5b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `387f67c4e50f` · [字段定义](../../DATASET.md)*

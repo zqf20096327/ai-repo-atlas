@@ -44,12 +44,12 @@ lucidrains 对 Wang 等（CMU 机器人研究所，2025）论文 Evolutionary Po
 ```mermaid
 xychart-beta
     title "lucidrains/evolutionary-policy-optimization 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-07 112 → 2026-12-07 112（+0）
+2026-11-08 112 → 2026-12-08 112（+0）
 
 
 ---

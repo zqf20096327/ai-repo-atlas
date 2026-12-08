@@ -44,13 +44,13 @@ Python 应用，通过 Reddit API 抓取配置的与探索性 subreddit 的帖�
 
 ```mermaid
 xychart-beta
-    title "Mohamedsaleh14/Reddit_Scrapper 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 213 --> 219
-    line [214, 216, 217, 218, 218]
+    title "Mohamedsaleh14/Reddit_Scrapper 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 215 --> 219
+    line [216, 217, 218, 218]
 ```
 
-2026-11-07 214 → 2026-12-07 218（+4）
+2026-11-08 216 → 2026-12-08 218（+2）
 
 
 ---

@@ -46,12 +46,12 @@ ScopeAtlas 是一个应用研究工作区：从官方 Socrata 数据源摄取市
 ```mermaid
 xychart-beta
     title "ranajahanzaib/construction-scope-normalizer 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-07"]
+    x-axis ["2026-12-04", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-07 3（+0）
+2026-12-04 3 → 2026-12-08 3（+0）
 
 
 ---

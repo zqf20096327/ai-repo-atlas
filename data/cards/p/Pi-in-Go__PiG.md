@@ -40,6 +40,18 @@ PiG 将上游 TypeScript 编码代理 Pi（pin 1.8.0）按行为契约翻译为 
 > L19: PiG is Pi, the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary. The binary
 > L86: Pi is the reference implementation. PiG follows Pi's behavior and design unless a Go constraint or an approved prod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pi-in-Go/PiG 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 939 --> 941
+    line [940, 940]
+```
+
+2026-12-07 940 → 2026-12-08 940（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `edd3794a43fd` · [字段定义](../../DATASET.md)*

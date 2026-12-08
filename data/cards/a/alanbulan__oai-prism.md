@@ -44,13 +44,13 @@ Go 单二进制网关，将 prism.openai.com 的私有协议（start+轮询、Se
 
 ```mermaid
 xychart-beta
-    title "alanbulan/oai-prism 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
+    title "alanbulan/oai-prism 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    line [26, 27, 27]
 ```
 
-2026-11-07 27 → 2026-12-07 27（+0）
+2026-11-08 26 → 2026-12-08 27（+1）
 
 
 ---

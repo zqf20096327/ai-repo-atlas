@@ -45,13 +45,13 @@ ICLR 2026 论文 Aurora 的官方代码仓库，提供预训练多模态时间�
 
 ```mermaid
 xychart-beta
-    title "decisionintelligence/Aurora 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    title "decisionintelligence/Aurora 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
     y-axis "stars" 79 --> 82
-    line [81, 80, 81, 81]
+    line [80, 81, 81]
 ```
 
-2026-11-07 81 → 2026-12-07 81（+0）
+2026-11-08 80 → 2026-12-08 81（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-specship 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 255 --> 259
-    line [256, 258, 258]
+    title "aws-samples/sample-specship 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 257 --> 259
+    line [258, 258]
 ```
 
-2026-11-07 256 → 2026-12-07 258（+2）
+2026-11-08 258 → 2026-12-08 258（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eclipse-langium/langium-ai) · 组织维护
 
-**帮助将 LLM 接入 Langium DSL 的工具套件：评测、拆分与 Agent 技能**
+**帮助开发者围绕 Langium DSL 构建与评估 LLM 工具链的套件**
 
-围绕 Langium 领域特定语言（DSL）的 AI 工具套件，由三部分组成：核心库 langium-ai-tools 提供 LLM 生成 DSL 代码的校验评测器、按 AST 节点切分文档的 Splitter、语法规则覆盖率分析器、vitest 风格测试 API 与多模型评测矩阵；CLI（lai）驱动 init→生成描述符→生成系统提示词→评测→分析的迭代流程；另附带面向编码代理（Claude Code、Codex 等）的 Agent 技能，可生成 MCP 服务器将 DSL 解析器与校验器暴露为工具。以 npm 包形式分发，MIT 许可。
+Eclipse Langium 旗下的一套 npm 包，包含核心库 langium-ai-tools（评估器、按 AST 节点切分器、语法规则分析器、vitest 风格评估测试 API）、CLI 工具 lai（init/gen/evaluate/analyze 等命令，驱动描述符生成→系统提示词生成→评估→分析的迭代流程），以及面向 Claude Code、Codex 等编码代理的 markdown 技能文档集，还可生成将 DSL 解析器/校验器暴露为 MCP 工具的服务器。面向使用 Langium 定义 DSL 的开发者，MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- LangiumEvaluator 用真实解析器/校验器校验 LLM 生成的 DSL 代码并输出结构化诊断与评分
-- lai CLI 驱动 init→gen descriptor→gen sysprompt→evaluate→analyze 的迭代流程
-- 按 AST 节点类型切分 DSL 文档以供向量库等管道摄取
-- Agent 技能可生成将 DSL 解析器/校验器暴露为工具的 MCP 服务器
+- 核心库提供 LLM 生成 DSL 代码的评估器与结构化诊断评分
+- CLI 支持描述符、系统提示词、评估套件的生成与多 runner 对比矩阵
+- 附带可安装到 Claude Code/Codex/Gemini CLI 等代理的技能文档
+- 可生成 MCP 服务器，将 DSL 解析器与校验器暴露为 MCP 工具
 
 ## 适用场景
 
-- 为我的 DSL 项目评测不同 LLM 生成代码的语法与语义正确性
-- 迭代优化面向 DSL 的系统提示词并跟踪评测结果
-- 让编码代理通过技能和 MCP 服务器理解并校验我的 DSL
+- 为自定义 DSL 生成并评估系统提示词
+- 按 AST 结构切分 DSL 文档以供向量库摄入
+- 为编码代理安装理解自家 DSL 的技能文档
+- 生成 MCP 服务器实现 DSL 代码的实时校验
 
 ## 场景标签
 
-`模型评测` `提示工程` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Langium AI is a suite of tools that make it easier to integrate AI applications with Langium DSLs. It provides a co
-> L35: - **Evaluator** (`LangiumEvaluator`) — validates LLM-generated DSL code against your real parser and validator, ret
+> L33: **langium-ai-tools** is the core library. It provides provider-agnostic building blocks that leverage your existing
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "eclipse-langium/langium-ai 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    title "eclipse-langium/langium-ai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-07 30 → 2026-12-07 32（+2）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e07f347e8bf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f47e5577f38e` · [字段定义](../../DATASET.md)*

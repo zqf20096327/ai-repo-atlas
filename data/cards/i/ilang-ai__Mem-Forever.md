@@ -1,10 +1,10 @@
 # ilang-ai/Mem-Forever
 
-⭐ 36 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护 · 中文 README
 
-**面向 AI 编程工具的 Git 原生持久记忆模板仓库**
+**给 AI agent 的 Git 原生持久记忆引擎**
 
-以 GitHub 模板仓库形式提供的 AI agent 记忆层：用户 fork 模板创建私有仓库，AI 工具读取仓库内指令文件与 .ilang/ 目录下的 soul.md（行为画像）和 memory.md（决策日志），从对话中自动抽取偏好并持续更新，实现跨会话、跨工具的持久记忆。兼容 Claude Code、Cursor、Codex、Copilot、Gemini CLI 等通过文件读取配置的工具，网页端 ChatGPT/Claude 可上传 soul.md。指令文件基于 iLang v4.0 协议，数据存储在用户自己的仓库，无服务器与遥测。
+基于 iLang v5.0 协议的 Git 原生持久记忆引擎：一个私有 Git 仓库作为可携带的 agent 大脑，通过 Kolmogorov 式生成推导、里程碑交接文件与三态密钥账本（plain/encoded/sealed）维护跨会话状态，启动时仅加载约 400 token 的 BRAIN.md 索引并按需读取主题文件。密钥授权存放在仓库外的机器 .git/config 中，恢复路径仅需 Python 3.10+ 标准库。支持无工具的网页聊天（粘贴消息）与带 shell 的 agent 两种接入方式，无外部 Python 依赖、无遥测。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- fork 模板仓库即用，零安装零配置
-- soul.md 画像 + memory.md 追加式日志的 Git 原生存储
-- 兼容 Claude Code/Cursor/Codex/Copilot/Gemini CLI 等工具的自动读取
-- 指令规则基于 iLang v4.0 协议，支持多变体与衰减规则
+- K→T→C 生成推导记忆，启动固定约 400 token，主题文件按需懒加载
+- 三态密钥账本 + 仓库外机器授权（brain.grant），敏感门（root/payment/dns/registrar）需人工 OTP
+- 恢复路径零口令、零 LLM 参与：python tools/brain.py ledger decode 仅需仓库与标准库
+- 八种指令文件镜像（CLAUDE.md/AGENTS.md/GEMINI.md/.cursorrules 等）逐字节对齐 SKILL.md
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编程助手跨会话记住我的偏好与项目决策
-- 多个项目分别维护独立的记忆仓库
-- 在网页版 ChatGPT/Claude 中上传 soul.md 延续个人画像
+- 让 Claude Code/Codex 等编码 agent 在会话关闭后接续此前的工作状态
+- 在 agent 工作流中安全管理服务器与 API 凭据并控制其访问范围
+- 在无工具的网页聊天中通过粘贴消息携带记忆上下文
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L23: > A persistent memory layer for AI agents, built on the iLang protocol.
-> L39: **Mem-Forever** is a Git-native memory layer that lets any AI agent remember you permanently. Memories are stored a
-> L79: |Tool|Auto-reads|How|
+> L48: > **Mem-Forever (v3.3)** is a Git-native persistent memory engine built on the iLang v5.0 protocol. One private Git
+> L119: Both blocks end in the same place: a private brain on your disk, checked, on branch `main`, ready to push to an em
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ilang-ai/Mem-Forever 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-05", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 19 --> 37
-    line [20, 21, 24, 28, 34, 36, 36]
+    title "ilang-ai/Mem-Forever 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-12-05", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 20 --> 37
+    line [21, 24, 28, 34, 36, 36]
 ```
 
-2026-11-07 20 → 2026-12-07 36（+16）
+2026-11-08 21 → 2026-12-08 36（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `87800c9f18bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `bedb7b355de3` · [字段定义](../../DATASET.md)*

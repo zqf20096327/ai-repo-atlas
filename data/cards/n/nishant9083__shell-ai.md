@@ -40,6 +40,18 @@
 > L3: An agentic coding assistant for your terminal that runs on **local models**. Shell AI reads and edits your code, run
 > L48: ollama pull qwen3.5:9b
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nishant9083/shell-ai 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-07 15 → 2026-12-08 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1fa759d5604c` · [字段定义](../../DATASET.md)*

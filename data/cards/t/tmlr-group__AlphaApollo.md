@@ -42,6 +42,18 @@ AlphaApollo 将基础模型、领域工具与技能、专家模型及可验证�
 > L53: |**AlphaApollo** (this repository)|Workflows, native and external agent loops, verifiers, selection, domain tools, 
 > L65: 2. **Execute.** The native runtime runs each role turn by turn and routes tool
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tmlr-group/AlphaApollo 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-07 54 → 2026-12-08 54（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `64b18fb21771` · [字段定义](../../DATASET.md)*

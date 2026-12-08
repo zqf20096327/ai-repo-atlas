@@ -45,13 +45,13 @@ PointCNN 提出对点云先做 X-变换再用卷积（X-Conv/X-DeConv）的通�
 
 ```mermaid
 xychart-beta
-    title "yangyanli/PointCNN 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 1434 --> 1437
-    line [1435, 1436, 1436]
+    title "yangyanli/PointCNN 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 1435 --> 1437
+    line [1436, 1436]
 ```
 
-2026-11-07 1,435 → 2026-12-07 1,436（+1）
+2026-11-08 1,436 → 2026-12-08 1,436（+0）
 
 
 ---

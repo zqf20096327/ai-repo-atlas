@@ -45,13 +45,13 @@ GitHub 原生的实用手册与资源库，指导经济学与金融学研究者�
 
 ```mermaid
 xychart-beta
-    title "SuperJayLiu/AI-for-Economics-and-Finance-Research 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 29 --> 36
-    line [30, 32, 33, 34, 35, 35]
+    title "SuperJayLiu/AI-for-Economics-and-Finance-Research 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-16", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35, 35]
 ```
 
-2026-11-07 30 → 2026-12-07 35（+5）
+2026-11-08 32 → 2026-12-08 35（+3）
 
 
 ---

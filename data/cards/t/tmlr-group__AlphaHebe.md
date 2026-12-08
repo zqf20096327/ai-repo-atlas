@@ -40,6 +40,18 @@ AlphaHebe 面向 LLM agent 开发者提供反馈驱动的迭代优化流程：�
 > L15: AlphaHebe diagnoses feedback, proposes harness edits or model updates, evaluates candidates and selects the next ve
 > L22: |Harness optimization methods|GEPA/ComBEE, TextGrad, SkillOpt, Meta-Harness and AFlow|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tmlr-group/AlphaHebe 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-07 6 → 2026-12-08 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `928313665e03` · [字段定义](../../DATASET.md)*

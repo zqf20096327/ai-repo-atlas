@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kmkrworks/LiteGPT) · 个人维护
 
-**201M 参数的开源小语言模型及完整训练管线**
+**从零训练的开源小型语言模型及完整训练管线**
 
-LiteGPT V2 是从零实现的 201M 参数语言模型：自带架构实现（RoPE、RMSNorm、SwiGLU、分组查询注意力，28 层×768）、自训 32,768 词元 BPE 分词器与自有权重，4,096 token 上下文。设计在 RTX 4090 笔记本 GPU 完成，预训练在租用 A100 上进行 37 小时。提供 Base、Instruct 及 GGUF 版本，可在 llama.cpp/LM Studio 运行，也可用 Hugging Face Transformers 加载，附带离线 Python API 与命令行。所有数据集修订、决策与结果记录随仓库公开。
+201M 参数小型语言模型项目：包含自研架构（RoPE、QK-norm、SwiGLU、GQA）、自训 BPE tokenizer、数据准备、训练循环、评测与发布工具的完整管线。模型在单张租用 A100 上预训练 37 小时，设计测试在 RTX 4090 笔记本 GPU 上完成。提供 Base 与 Instruct 两个版本及 GGUF 格式，可经 Transformers、自带引擎（Python 3.12 + uv）、llama.cpp 与 LM Studio 运行，浏览器内聊天可在本地完全离线。所有实验记录与结果公开于 runs/ 与 docs/。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ LiteGPT V2 是从零实现的 201M 参数语言模型：自带架构实现（RoP
 
 ## 能力要点
 
-- 架构、分词器、训练循环、评测与发布工具全部自建
-- Q8_0 文件 215 MB，在 4 个笔记本 CPU 线程上 189 tok/s 解码
-- 微调后 Banking77 意图准确率 91.4%，99.99% MASSIVE 请求输出合法 JSON
-- Transformers 加载无需远程代码
+- 完整自建训练管线：架构、tokenizer、数据、训练、评测、发布工具
+- Q8_0 GGUF 文件 215 MB，可在 4 线程笔记本 CPU 上解码
+- 自带推理引擎离线 Python API 与 CLI
+- 全部运行记录（runs/）与 34 张图表随仓库公开
 
 ## 适用场景
 
-- 在笔记本或纯 CPU 环境本地运行小语言模型
-- 研究小模型的完整训练管线与实验记录
-- 通过 llama.cpp 或 LM Studio 部署 GGUF 版本
+- 在本地 CPU 或笔记本 GPU 上离线运行小型语言模型
+- 研究小型模型从零到发布的完整训练流程
+- 微调后做结构化输出任务（意图分类、JSON 生成）
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`模型训练` `模型评测` `推理引擎` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: LiteGPT V2 is a 201M-parameter model with its own architecture implementation, its own trained tokenizer and its own
 > L9: |LiteGPT-V2-Base|The pretrained model, 4,096-token context|
+> L39: - **Easy to use:** loads in Hugging Face Transformers with no remote code, and ships with an offline Python API and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kmkrworks/LiteGPT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-07"]
+    x-axis ["2026-11-10", "2026-12-08"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-07 34（+0）
+2026-11-10 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7566d1741534` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7bb5a03d1c80` · [字段定义](../../DATASET.md)*

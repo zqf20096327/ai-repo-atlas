@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lin-jun-xiang/agent-line-bot 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 146 --> 150
-    line [147, 149, 149]
+    title "Lin-jun-xiang/agent-line-bot 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 148 --> 150
+    line [149, 149]
 ```
 
-2026-11-07 147 → 2026-12-07 149（+2）
+2026-11-08 149 → 2026-12-08 149（+0）
 
 
 ---

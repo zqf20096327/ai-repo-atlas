@@ -42,6 +42,18 @@
 > L67: Ask about an error or a variable and the model can read the latest traceback, recent console output and the variabl
 > L83: While Spyder runs it serves MCP at `http://127.0.0.1:8769/mcp`, so coding agents can read your editor and consoles 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "costantinoai/spyder-ai-assistant 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8934f750f07a` · [字段定义](../../DATASET.md)*

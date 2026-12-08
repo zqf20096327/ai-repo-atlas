@@ -45,13 +45,13 @@ Milvus 的轻量级纯 Python 实现，面向本地开发、notebook、测试与
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-lite 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 463 --> 467
-    line [464, 466, 466]
+    title "milvus-io/milvus-lite 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 465 --> 467
+    line [466, 466]
 ```
 
-2026-11-07 464 → 2026-12-07 466（+2）
+2026-11-08 466 → 2026-12-08 466（+0）
 
 
 ---

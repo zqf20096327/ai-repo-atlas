@@ -46,13 +46,13 @@ OpenNote 是一款 Flutter 构建的跨平台笔记应用，覆盖 Markdown/富�
 
 ```mermaid
 xychart-beta
-    title "The-Flash-7/open-note 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 59 --> 63
-    line [60, 61, 62, 62]
+    title "The-Flash-7/open-note 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 60 --> 63
+    line [61, 62, 62]
 ```
 
-2026-11-07 60 → 2026-12-07 62（+2）
+2026-11-08 61 → 2026-12-08 62（+1）
 
 
 ---

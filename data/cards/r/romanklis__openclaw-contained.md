@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/romanklis/openclaw-contained) · 个人维护
 
-**在 Docker/gVisor 沙箱中运行 AI agent 的可审计编排平台**
+**为 OpenClaw agent 提供沙箱隔离与人工审批的编排平台**
 
-包裹 OpenClaw agent 运行时的独立编排层：以能力制安全模型在 Docker 容器中运行 agent，初始仅最小权限，新增包、网络等能力需经人工审批并触发镜像重建。由 Temporal 提供持久化工作流，gVisor（runsc）提供用户态内核隔离，每次 LLM 调用均记录审计日志，并通过 Trivy 自动生成 SPDX/CycloneDX 双格式 SBOM。支持 Ollama、Gemini、Anthropic、OpenAI 多提供方路由，内置 Open WebUI 聊天界面与 OpenAI 兼容 API 网关。以 15 个 Docker Compose 服务部署，需 Docker 24+ 与 16GB 以上内存。
+TaskForge 是独立的编排层，包装 OpenClaw agent 运行时：agent 在 Docker 容器（可选 gVisor）中以最小权限启动，安装新包、联网等能力需经人工审批，每次审批触发镜像重建；所有 LLM 调用记录请求/响应与 token 计数供审计。基于 Temporal 实现持久化工作流，支持 Ollama/Gemini/Anthropic/OpenAI 多供应商路由、Trivy 生成 SBOM 与漏洞扫描、按镜像类型的包白名单供应链治理，并提供 Open WebUI 聊天入口与 OpenAI 兼容 API 网关。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 能力制安全：agent 请求新能力需人工审批并重建容器镜像
-- gVisor（runsc）用户态内核隔离，无需特权模式
-- Temporal 持久化工作流，审批时可暂停/恢复
-- Trivy 自动生成 SPDX/CycloneDX SBOM 与漏洞扫描
+- gVisor 沙箱隔离与基于能力的权限审批（human-in-the-loop）
+- 审批触发不可变镜像重建，Trivy 自动生成 SPDX/CycloneDX SBOM
+- Temporal 持久化工作流，可暂停/恢复并抗崩溃
+- OpenAI 兼容 API 网关，Open WebUI 预接线
 
 ## 适用场景
 
-- 以沙箱隔离方式安全运行会生成代码的 AI agent
-- 对 agent 的每次 LLM 调用与能力变更留痕审计
-- 通过 Open WebUI 聊天界面下达任务并让 agent 构建部署应用
-- 治理 agent 镜像的软件供应链（包白名单、SBOM）
+- 安全运行会执行生成代码的 AI agent
+- 对 agent 的 LLM 调用与依赖变更做完整审计
+- 团队审批管控 agent 安装包与网络访问
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`网络安全` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **Auditable Agent Orchestration for OpenClaw**
+> L8: > TaskForge is an independent orchestration layer that wraps the OpenClaw agent runtime.
 > L18: TaskForge runs AI agents in sandboxed Docker containers with **capability-based security**.
-> L30: - **Multi-provider LLM routing** — Ollama, Gemini, Anthropic, and OpenAI via a unified OpenAI-compatible proxy
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "romanklis/openclaw-contained 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-12-05", "2026-12-06", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06", "2026-12-08"]
     y-axis "stars" 31 --> 34
     line [32, 33, 32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `6f2b30a75f4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `63ee9afa38a7` · [字段定义](../../DATASET.md)*

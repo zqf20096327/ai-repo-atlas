@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ictinnovations/asterisk-ai-voice-agent) · [官网](https://ictinnovations.com/asterisk-ai-voice-agent-audiosocket-open-source/) · 组织维护
 
-**自托管的 Asterisk AI 电话语音代理边车**
+**自托管 AI 电话语音代理：在 Asterisk 通话中接入 STT→LLM→TTS**
 
-与 Asterisk PBX 通过 AudioSocket 桥接通话的侧车服务：运行流式 STT→LLM→TTS 循环，让来电者与 AI 进行可打断的往返对话。语音输入支持 OpenAI Whisper、ElevenLabs Scribe 或 60db；LLM 默认为 Anthropic Claude（流式逐 token，可按 PORTING.md 接口替换）；语音输出用本地 Piper 或 ElevenLabs。支持 barge-in 打断、工具调用（webhook 回调）、YAML 人设配置，并提供 Docker 与 pip 两种安装方式，需 Asterisk 18+ 与 Python 3.10+。
+一个与 Asterisk PBX 配合的 sidecar 服务：通过 AudioSocket（或可选 chan_websocket）接收通话音频，运行流式语音识别→LLM→语音合成循环，支持打断（barge-in）、工具调用与通话转接/回调等 webhook 逻辑。LLM 为 Anthropic Claude（可按模块接口换用其他模型），TTS 默认本地 Piper（无需 API key），STT 支持 OpenAI Whisper、ElevenLabs Scribe、60db。按 persona（YAML）配置问候语、提示词、声音与工具；以 Docker 或 pip 安装，需 Asterisk 18+ 与所选服务商 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 流式 STT→LLM→TTS 循环，支持 barge-in 打断
-- LLM 默认 Anthropic Claude，流式 token 输出，可按模块接口替换
-- 工具调用经用户控制的 webhook（转接/回呼/CRM 查询）
-- Piper TTS 完全本地运行，无需 API key
+- 流式 STT→LLM→TTS 循环，LLM 逐 token 输出以降低响应等待
+- 支持打断与 WebRTC VAD 端点检测
+- 工具调用通过自控 webhook 执行（转接、回调、CRM 查询）
+- Piper 本地 TTS 无需 key；persona 用 YAML 定义
 
 ## 适用场景
 
-- 给现有 Asterisk 电话系统接入 AI 语音应答
-- 自托管呼叫中心/客服电话代理，不经按分钟计费的 SaaS
-- 通过工具 webhook 让电话代理转接、查 CRM、安排回呼
+- 给公司电话热线接入 AI 坐席进行真实对话
+- 让 AI 在通话中执行转接、预约回拨、查 CRM
+- 在自托管 PBX 上用本地 TTS 跑语音代理，不经过按分钟计费的 SaaS
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L7: Put an AI agent on the phone. Asterisk bridges a live call to this sidecar over AudioSocket, and the sidecar runs a 
 > L21: - **The brain** is Anthropic Claude, streamed token-by-token so the agent starts replying before the whole answer i
+> L35: 3. It speaks the greeting (TTS → AUDIO frames), then loops: caller audio → STT → on a final transcript, stream the 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ictinnovations/asterisk-ai-voice-agent 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-25", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 24 --> 33
-    line [25, 28, 29, 30, 31, 32, 32]
+    title "ictinnovations/asterisk-ai-voice-agent 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-25", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 27 --> 33
+    line [28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-07 25 → 2026-12-07 32（+7）
+2026-11-08 28 → 2026-12-08 32（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `90f0b28557e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1c8f837203f8` · [字段定义](../../DATASET.md)*

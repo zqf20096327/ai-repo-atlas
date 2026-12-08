@@ -45,13 +45,13 @@ LingShu 是用 Java 编写的 Agent 引擎，设计为嵌入 Spring Boot 进程�
 
 ```mermaid
 xychart-beta
-    title "lingshu-ai-agent/lingshu 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "lingshu-ai-agent/lingshu 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-11-07 10 → 2026-12-07 13（+3）
+2026-11-08 11 → 2026-12-08 13（+2）
 
 
 ---

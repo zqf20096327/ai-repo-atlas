@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "doanbactam/awesome-stable-diffusion 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-07"]
+    title "doanbactam/awesome-stable-diffusion 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-20", "2026-12-08"]
     y-axis "stars" 81 --> 85
-    line [83, 82, 83, 84, 84]
+    line [82, 83, 84, 84]
 ```
 
-2026-11-07 83 → 2026-12-07 84（+1）
+2026-11-08 82 → 2026-12-08 84（+2）
 
 
 ---

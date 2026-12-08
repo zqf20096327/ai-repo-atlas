@@ -45,13 +45,13 @@ earendil-works/pi（TypeScript 单体仓库）的 Rust 移植，覆盖 agent 运
 
 ```mermaid
 xychart-beta
-    title "nktkt/pi 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    title "nktkt/pi 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-07 19 → 2026-12-07 21（+2）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Rifteo 维护的 agent 技能库：以方法论文件形式向 AI agent 注入�
 
 ```mermaid
 xychart-beta
-    title "Rifteo/skills 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 37 --> 40
-    line [39, 38, 38]
+    title "Rifteo/skills 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
 ```
 
-2026-11-07 39 → 2026-12-07 38（-1）
+2026-11-08 38 → 2026-12-08 38（+0）
 
 
 ---

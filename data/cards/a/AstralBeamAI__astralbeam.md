@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
 
-**嵌入式 AI agent SDK：给 Web 应用添加 Cursor 风格助手**
+**为应用快速嵌入 AI 助手的开源 agent SDK**
 
-面向应用开发者的开源 agent 方案：将可对话的 AI agent 嵌入自有应用，支持回答查询、与应用交互、渲染应用自身的 UI 组件以及处理用户文件；提供自托管部署，或使用 AstralBeam Cloud 托管服务。README 附带嵌入了该 agent 的 Linear 克隆演示，仓库按目录拆分许可（MIT 与 AGPL-3.0-only），公司主体 AstralBeam Inc. 维护。可见 README 未给出详细安装步骤，仅含 npm 徽标。
+AstralBeam 提供将 AI 助手嵌入应用的方案：助手可回答问题、通过应用的工具执行操作、在聊天中渲染应用的 UI 组件并处理用户文件。以 React 相关技术栈构建，支持自托管部署或使用 AstralBeam Cloud。仓库按目录拆分许可：website/sdk/cli/examples 为 MIT，其余为 AGPL-3.0-only。README 以快速上手、部署、本地开发与贡献文档链接为主，具体安装步骤在文档站中。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 将 Cursor 风格 agent 嵌入自有应用
-- agent 可渲染应用自身 UI 组件并处理用户文件
-- 支持自托管或 AstralBeam Cloud
+- 助手可调用应用的工具执行操作并在聊天中渲染 UI 组件
+- 支持自托管部署或使用 AstralBeam Cloud 托管
+- 提供聊天组件与 SDK、CLI、示例目录
+- 按目录区分 MIT 与 AGPL-3.0-only 许可
 
 ## 适用场景
 
-- 给自己的 Web 应用添加能操作应用内功能的 AI 助手
-- 自托管部署面向用户的应用内 agent
+- 给现有 Web 应用嵌入可对话并执行操作的 AI 助手
+- 在聊天界面中展示自有 UI 组件
+- 自托管部署一套面向应用的 agent 服务
 
 ## 场景标签
 
@@ -35,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: AstralBeam adds a Cursor-style AI agent to your app in minutes. It answers queries, interacts with your app, renders
-> L13: Start with local setup, then see contributing for project structure and validation or architecture for implementati
+> L7: Add an AI assistant to your app with AstralBeam. It answers questions, takes actions through your app's tools, rende
+> L23: - Files under `website`, `sdk`, `cli`, and `examples` are licensed under the MIT License, except for third-party ma
+> L24: - All other files in this repository are licensed under the GNU Affero General Public License v3.0 only (`AGPL-3.0-
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AstralBeamAI/astralbeam 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 27 --> 34
-    line [28, 32, 33, 33]
+    title "AstralBeamAI/astralbeam 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-11-07 28 → 2026-12-07 33（+5）
+2026-11-08 32 → 2026-12-08 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `7bed19efe62c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `fdfb4794b481` · [字段定义](../../DATASET.md)*

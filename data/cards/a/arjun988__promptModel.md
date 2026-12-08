@@ -46,13 +46,13 @@ PromptForge（PyPI 包名 tuneprompt）对 LLM 提示词从清晰度、具体性
 
 ```mermaid
 xychart-beta
-    title "arjun988/promptModel 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
+    title "arjun988/promptModel 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 32, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---

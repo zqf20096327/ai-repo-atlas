@@ -40,6 +40,18 @@
 > L3: **Zero-dependency Zig + Apple Metal GPU inference engine and built-in local coding agent for Qwen4-35B-A3B — enginee
 > L7: AirMind compiles to a single native binary with **zero external runtime dependencies** (no Python runtime required f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fxsjy/AirMind 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `082b8c294c66` · [字段定义](../../DATASET.md)*

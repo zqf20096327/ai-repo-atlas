@@ -2,9 +2,9 @@
 
 ⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/defai-digital/ax-engine) · [官网](https://ax-engine.app) · 组织维护
 
-**面向 Apple Silicon 的本地多模型 LLM 推理运行时，提供 OpenAI 兼容接口**
+**在 Apple Silicon 上本地运行语言/嵌入/视觉/语音模型的推理引擎**
 
-Mac 优先的 Apple Silicon 本地推理运行时，基于 MLX 运行模型图，单进程内常驻多个 Qwen/Gemma/GLM 等模型，按请求路由（chat 与 embeddings 并存），引擎内实现连续批处理、分块预填充、分页 KV 与跨请求前缀复用，并提供图像/视频对话、OCR、Whisper 转写能力。以 OpenAI 兼容 HTTP 端点、Python 绑定与语言 SDK 交付，可经 pip、独立签名 tarball 或 Homebrew 安装。要求 macOS 26+ 与 M2 及以上芯片；MTP 加速为显式实验性 opt-in，部分量化包的准入与认证仍在流程中；NVIDIA/CUDA 机队服务归属另一产品 AX Serving。
+基于 MLX 的本地推理引擎，提供三种使用形态：macOS 桌面应用（含模型目录下载、Playground、系统设置）、CLI 服务器（OpenAI 兼容 HTTP 端点，支持 SSE 流式）以及 Python/Rust SDK 内嵌推理。架构上含会话层与调度器，按模型维护独立 session，执行 decode-first 批处理。限制方面：桌面应用要求 Apple Silicon 与 macOS 26.2+，M1 不支持；CLI 示例的 27B 模型包需约 20 GB 磁盘与 32 GB 统一内存；README 附带与其他引擎（oMLX、mlx-lm 等）在 M5 Max 上的性能对照表。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@ Mac 优先的 Apple Silicon 本地推理运行时，基于 MLX 运行模型图�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单进程多模型常驻，按请求 model 字段路由 chat 与 embeddings
-- 引擎内调度：连续批处理、分块预填充、分页 KV 账本与跨请求前缀复用
-- MLX 图上原生运行图像/视频对话、OCR 与 Whisper 转写/翻译
-- pip、独立 tarball、Homebrew 三种安装通道，端点 OpenAI 兼容
+- macOS 应用、CLI 服务器、Python/Rust SDK 三种启动方式
+- OpenAI 兼容服务器（/v1/chat/completions、/v1/models），SSE 流式输出
+- 支持语言、嵌入及部分视觉、语音模型的本地推理
+- 提供 DFlash2 投机解码路径与模型包认证/资格记录
 
 ## 适用场景
 
-- 在 Mac 上本地同时服务多个 LLM 与嵌入模型并通过 OpenAI 兼容 API 调用
-- 利用前缀复用提升多请求场景下的吞吐
-- 本地运行多模态对话、OCR 与语音转写端点
+- 在没有外网 API 的 Mac 上运行本地聊天与嵌入服务
+- 通过 OpenAI 兼容端点把本地模型接入现有客户端或 agent
+- 在 Apple Silicon 上用 Python 或 Rust 做进程内推理
+- 按统一内存大小从模型目录选择合适的本地模型
 
 ## 场景标签
 
-`推理引擎` `多模态` `OCR` `语音识别` · 领域:感知与多模态
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L9: Install with pip, a standalone download, or Homebrew and serve
-> L73: - **You own the stack you serve** — AX runs the MLX graph, KV/runtime, and
-> L95: Clients enter through the HTTP server, the Python binding, or a language SDK.
+> L9: Run language, embedding, and supported vision and speech models locally
+> L15: |Serve models from Terminal or connect an OpenAI-compatible client|Run the CLI server|
+> L181: HTTP and in-process callers enter the session layer. For a native generation step, AX admits runnable work, plans 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "defai-digital/ax-engine 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 31 --> 36
-    line [32, 34, 35, 35]
+    title "defai-digital/ax-engine 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-07 35（+3）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2930d81cb440` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d026f62cc10f` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Electron + Next.js 桌面应用，面向需要编写提示词的用户：将粗�
 
 ```mermaid
 xychart-beta
-    title "shadowquillapp/shadowquillapp 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "shadowquillapp/shadowquillapp 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-07 27 → 2026-12-07 28（+1）
+2026-11-08 28 → 2026-12-08 28（+0）
 
 
 ---

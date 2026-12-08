@@ -45,13 +45,13 @@ AutoZyme 提供两条路径：一是安装 AutoZyme-Library，获得 Seurat、Sc
 
 ```mermaid
 xychart-beta
-    title "ElliotXie/autozyme 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 52 --> 84
-    line [54, 80, 81, 82, 82]
+    title "ElliotXie/autozyme 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82, 82]
 ```
 
-2026-11-07 54 → 2026-12-07 82（+28）
+2026-11-08 80 → 2026-12-08 82（+2）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
+    title "RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
     y-axis "stars" 95 --> 98
-    line [96, 97, 96, 96]
+    line [97, 96, 96]
 ```
 
-2026-11-07 96 → 2026-12-07 96（+0）
+2026-11-08 97 → 2026-12-08 96（-1）
 
 
 ---

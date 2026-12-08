@@ -44,13 +44,13 @@ Manifest V3 Chrome 扩展，支持 ChatGPT、Claude、Gemini、Grok 四个站点
 
 ```mermaid
 xychart-beta
-    title "Seokwoooo/lucian-ai-chat-exporter 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-07"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "Seokwoooo/lucian-ai-chat-exporter 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-02 8 → 2026-12-07 10（+2）
+2026-11-08 9 → 2026-12-08 10（+1）
 
 
 ---

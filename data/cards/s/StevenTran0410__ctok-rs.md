@@ -40,6 +40,18 @@ sanderland/ctok 的非官方 Rust 移植，以 Python（Pyo3）与 Rust crate �
 > L26: `ctok-rs` is an offline Claude token counter and tokenizer for Python and Rust: you give it text and a Claude versi
 > L41: pip install ctok-rs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StevenTran0410/ctok-rs 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e0c711c31e15` · [字段定义](../../DATASET.md)*

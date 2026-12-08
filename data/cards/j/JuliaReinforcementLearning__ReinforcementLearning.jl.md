@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuliaReinforcementLearning/ReinforcementLearning.jl 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 652 --> 656
-    line [653, 654, 655, 655]
+    title "JuliaReinforcementLearning/ReinforcementLearning.jl 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 653 --> 656
+    line [654, 655, 655]
 ```
 
-2026-11-07 653 → 2026-12-07 655（+2）
+2026-11-08 654 → 2026-12-08 655（+1）
 
 
 ---

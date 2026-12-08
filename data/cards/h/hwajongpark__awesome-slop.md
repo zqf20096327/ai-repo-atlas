@@ -40,6 +40,18 @@
 > L3: > Tools, research, and word-lists for catching and fixing **AI slop**: the tells that mark writing as machine-genera
 > L5: Most "AI detector" products are black boxes built and evaluated mainly on English, and they misfire even there: they
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hwajongpark/awesome-slop 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3fd52a0d747e` · [字段定义](../../DATASET.md)*

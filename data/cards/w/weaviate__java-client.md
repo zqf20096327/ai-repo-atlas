@@ -2,9 +2,9 @@
 
 ⭐ 34 · Java · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/java-client) · 组织维护
 
-**Weaviate 向量数据库的官方 Java 客户端库**
+**Java 开发者连接 Weaviate 向量数据库的官方客户端**
 
-面向 Java 开发者的 Weaviate 数据库官方客户端（client6，v6.3.1）：通过 HTTP 与 gRPC 连接 Weaviate 实例，支持 API Key、Resource owner password、Client credentials 等多种认证方式。提供集合管理、单条与批量数据写入（含自定义 UUID 与一维/多维向量）、语义搜索（nearVector/nearText）与混合查询等 API。采用 Tucked Builder 模式以 lambda 表达式减少样板代码，另含内置 ORM 支持自定义 Java 类型。限制：需 Weaviate v1.32+；Java 9+ 需添加 --add-opens JVM 参数；动态批处理尚未支持。以 Maven 依赖形式提供，含 shaded uber-JAR 版本。
+Weaviate 官方 Java 客户端（artifactId: client6），通过 Maven 依赖引入，用于连接本地或 Weaviate Cloud 实例，执行集合管理、数据插入（单条与批量）、向量嵌入读写及语义/混合/BM25 查询。API 采用 Tucked Builder 模式以 lambda 表达式构造查询并支持自动补全；提供 CollectionHandle 线程安全句柄、泛型属性类型与内置 ORM；支持 API Key、密码、客户端凭证等多种认证方式。要求服务端至少 v1.32，Java 9+ 需添加 JVM 反射开放参数。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Tucked Builder 模式以 lambda 表达式构建查询，减少样板代码
-- 支持一维与多维（ColBERT 族）向量嵌入的 Vectors 抽象
-- 内置 ORM 可将对象属性映射为自定义 Java 类型
-- 支持本地实例、自定义连接与 Weaviate Cloud（含 API Key 认证）三种连接方式
+- 支持连接本地实例与 Weaviate Cloud 集群的便捷方法
+- Tucked Builder 模式构造 nearVector/hybrid 等查询
+- Vectors 容器类型支持 1 维与 2 维（ColBERT 类）向量嵌入
+- API Key / 密码 / 客户端凭证 / bearer token 四种认证方式
 
 ## 适用场景
 
-- 在 Java 应用中连接并操作 Weaviate 向量数据库
-- 以强类型方式写入向量数据并执行语义/混合搜索
-- 构建 uber-JAR 时使用 shaded 版本正确解析 gRPC 依赖
+- 在 Java 应用中读写 Weaviate 集合并执行语义检索
+- 构建基于向量数据库的检索类应用后端
+- 向 Weaviate Cloud 集群认证并管理数据
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Official Weaviate Java Client.
-> L307: songs.query.nearVector(
+> L8: > `client6` does not support many of the legacy features supported in other clients. Ensure your instance is running
+> L141: WeaviateClient wcd = WeaviateClient.connectToWeaviateCloud("my-cluster-url.io", "my-api-key");
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "weaviate/java-client 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-07 34 → 2026-12-07 34（+0）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b7bf0ce40edc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8162121c1a74` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
-**Go 语言的 LLM 多后端 SDK：一套类型安全 API 接入 20+ 家模型服务商**
+**Go 开发者的统一 LLM 接入库：多后端补全/工具调用/流式输出**
 
-面向 Go 开发者的生成式 AI 客户端库，为 Anthropic、OpenAI、Gemini、DeepSeek、Ollama、llama.cpp 等 27 个后端提供统一接口，每个后端均可访问原生 API 与完整消息 schema（Go struct）。核心机制：通过反射定义工具调用、struct 声明 JSON 输出 schema 并解码回复、SystemOne 类型化决策推理、go 1.23 迭代器流式输出、HTTP 层录制回放的冒烟测试，以及基于实测行为生成的服务商功能计分板。支持图像/PDF/音频/视频多模态、网页搜索与引用生成。库无全局状态、依赖精简。限制：未标注版本成熟度，计分板列明各后端未支持的功能。
+面向 Go 语言的 AI/LLM 接入库，为约 25 个 provider 提供统一客户端 API：同步与流式补全（含思维链）、基于 Go 反射的结构化工具调用、Go struct 直接序列化为 JSON schema 输出、嵌入、实时音视频会话、多模态输入输出（图像/PDF/音频/视频）、Web 搜索、批量处理、文件上传、token 用量与配额解析、HTTP 层录制回放的冒烟测试。无状态设计，依赖少，附各 provider 实际行为的 scoreboard 与可 go run 的示例集。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 API 覆盖 27 个后端，含本地运行的 Ollama 与 llama.cpp
-- 工具调用与 JSON schema 通过 Go struct 反射定义，无需手写 JSON
-- HTTP 层录制/回放 API 调用，测试无需重复付费
-- 基于实测行为生成各服务商功能计分板
+- 约 25 个 provider 的统一接入，含本地运行的 llama.cpp 与 Ollama
+- 基于 Go 反射与 struct 序列化的类型安全工具调用与 JSON schema 输出
+- go 1.23 迭代器流式输出，覆盖思维链与工具调用
+- HTTP 层录制回放的冒烟测试与 provider 行为 scoreboard
 
 ## 适用场景
 
-- Go 项目接入多家 LLM 服务商并按需切换
-- 构建带工具调用与结构化输出的 agent 应用
-- 本地 Ollama/llama.cpp 与云端模型共用同一套代码
+- 在 Go 服务中接入多家 LLM 后端做文本补全与流式输出
+- 用 Go struct 定义工具让 LLM 调用
+- 构建需要嵌入、引用、Web 搜索的 RAG 应用
+- 对 API 调用做录制回放的可复现测试
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: The opinionated high performance professional-grade AI package for Go.
+> L13: - **Full functionality**: Full access to each backend-specific functionality.
 > L53: |Provider|🌐|Mode|➛In|Out➛|Tool|JSON|Batch|File|Cite|Text|Probs|Limits|Usage|Finish|
-> L69: |llamacpp|🏠|Sync, Stream, SystemOne, Embed🧠|🎤💬📸|🎯💬🧬|✅🪨🔀|✅[]|❌|❌|❌|🌱📏🛑|✅|❌|✅|✅|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "maruel/genai 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-07"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    title "maruel/genai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-08"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-11-07 32 → 2026-12-07 34（+2）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `be64d96f0944` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7503a2bd9f32` · [字段定义](../../DATASET.md)*

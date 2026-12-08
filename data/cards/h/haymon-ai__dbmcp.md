@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
 
-**把 AI 助手接入 SQL 数据库的 MCP 服务器，含只读与防护**
+**面向 AI 客户端访问 SQL 数据库的隐私优先 MCP 服务器**
 
-单二进制 MCP 服务器（约 7 MB，无 Python/Node/Docker 依赖），将 AI 助手连接到 MySQL/MariaDB、PostgreSQL 或 SQLite。提供 schema 发现（listTables/listViews/listTriggers/listFunctions 等）、readQuery/writeQuery 数据访问、DDL 工具与 explainQuery；默认只读模式隐藏写工具。支持 stdio（Claude Desktop、Cursor）与 HTTP 传输，可经内嵌 SSH 隧道访问远程数据库，非回环绑定要求 Bearer token。配置优先级为 CLI 标志 > 环境变量 > 默认值。
+dbmcp 是一个 MCP 服务器，充当 AI 客户端与 MySQL/MariaDB/PostgreSQL/SQLite 数据库之间的中间层：查询结果中的邮箱、电话、银行卡号、身份证号、API key 等敏感值在服务器内被替换为带键的令牌，使相同值保持一致以支持计数、分组和连接；48 种内置数据类型检测，可选本地模型补充人名、地名识别；支持列级规则覆盖别名、视图、CTE、join 等路径；默认只读，HTTP 传输支持 bearer 认证，MySQL/MariaDB/PostgreSQL 可经 SSH 隧道连接。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- MySQL/MariaDB、PostgreSQL、SQLite 四种后端由一个二进制支持
-- 内建只读模式默认屏蔽写查询与 DDL 工具
-- 内嵌 SSH 客户端隧道（密钥/密码认证、known_hosts 校验、自动重连）
-- stdio 与 HTTP/SSE 双传输，HTTP 支持 Bearer token 与 Origin/Host 白名单
+- 默认脱敏：敏感值替换为带键令牌，等值保持相等
+- 48 种内置数据类型检测，可选本地模型识别人名/地名/公司名
+- 四种 MCP 工具：objects、read、write、explain；默认只读
+- stdio 与 HTTP 传输；SSH 隧道、bearer 认证、Origin allowlist
 
 ## 适用场景
 
-- 让 Claude Desktop / Cursor 等 MCP 客户端直接查询我的数据库
-- 通过 SSH 堡垒机访问内网数据库而不暴露公网
-- 以只读模式安全地把生产库结构暴露给 AI 助手
+- 让 Claude Desktop/Cursor 等 AI 客户端安全查询含敏感数据的生产库
+- 通过 MCP 向 AI 助手暴露只读 SQL 查询能力
+- 本地部署中对查询结果做 DLP 脱敏后再交给模型
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:数据库工具/AI 基础设施
 
 ## 证据(README 行号)
 
-> L8: A single-binary MCP server for SQL databases. Connect your AI assistant to MySQL/MariaDB, PostgreSQL, or SQLite with
-> L17: - **MCP tools** — schema discovery (`listDatabases`, `listTables`, `listViews`, `listTriggers`, `listFunctions`, `l
-> L19: - **Multiple transports** — stdio (for Claude Desktop, Cursor) and HTTP (for remote/multi-client)
+> L8: The privacy first MCP server for SQL databases.
+> L24: - **MCP tools** — schema discovery (`objects`), data access (`read`, `write`), and `explain`. Read-only mode hides 
+> L26: - **Transports** — stdio (for Claude Desktop, Cursor) and HTTP (for remote/multi-client)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "haymon-ai/dbmcp 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "haymon-ai/dbmcp 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `10fcdd4c6894` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `92dd716d4e5d` · [字段定义](../../DATASET.md)*

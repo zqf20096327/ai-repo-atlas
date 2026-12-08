@@ -40,6 +40,18 @@
 > L3: A lightweight, dependency-free Bash wrapper around `colab-cli` that reliably waits for and allocates a Google Colab 
 > L7: - **Priority-ordered GPU fallback:** Cycles through a list of accelerators (e.g. `H100 G4 A100` or `A100 L4 T4`) unt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blaisewf/colab-gpu-allocator 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e9c9b07911aa` · [字段定义](../../DATASET.md)*

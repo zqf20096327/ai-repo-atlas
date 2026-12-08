@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huguryildiz/ieee-acm-paper-writing 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 10 --> 16
-    line [11, 13, 14, 15, 15]
+    title "huguryildiz/ieee-acm-paper-writing 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15, 15]
 ```
 
-2026-11-02 11 → 2026-12-07 15（+4）
+2026-11-08 13 → 2026-12-08 15（+2）
 
 
 ---

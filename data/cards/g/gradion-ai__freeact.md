@@ -44,13 +44,13 @@ Freeact 是一个通用 AI agent，在 ipybox 提供的有状态执行环境中�
 
 ```mermaid
 xychart-beta
-    title "gradion-ai/freeact 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 129 --> 132
-    line [130, 131, 131]
+    title "gradion-ai/freeact 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
 ```
 
-2026-11-07 130 → 2026-12-07 131（+1）
+2026-11-08 131 → 2026-12-08 131（+0）
 
 
 ---

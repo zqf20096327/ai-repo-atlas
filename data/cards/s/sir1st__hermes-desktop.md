@@ -45,13 +45,13 @@ Electron 打包壳：将独立 Python 运行时、hermes-agent（Nous Research �
 
 ```mermaid
 xychart-beta
-    title "sir1st/hermes-desktop 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    title "sir1st/hermes-desktop 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
 ```
 
-2026-11-07 72 → 2026-12-07 73（+1）
+2026-11-08 73 → 2026-12-08 73（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnisKaram/Unity-Modular-Game-Architecture 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 15 --> 20
-    line [16, 19, 18, 19, 19]
+    title "AnisKaram/Unity-Modular-Game-Architecture 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 17 --> 20
+    line [19, 18, 19, 19]
 ```
 
-2026-11-07 16 → 2026-12-07 19（+3）
+2026-11-08 19 → 2026-12-08 19（+0）
 
 
 ---

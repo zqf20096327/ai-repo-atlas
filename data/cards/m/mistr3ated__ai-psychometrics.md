@@ -41,6 +41,18 @@
 > L5: I am a psychologist interested in how artificial intelligence can improve psychometric assessment. This repository h
 > L9: The folders follow the six parts of the book. Each one links to the chapter it belongs to.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mistr3ated/ai-psychometrics 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9e1166481349` · [字段定义](../../DATASET.md)*

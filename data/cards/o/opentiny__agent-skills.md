@@ -45,12 +45,12 @@ OpenTiny 维护的 agent 技能仓库，收录使用 TinyVue 等产品进行开�
 ```mermaid
 xychart-beta
     title "opentiny/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-07 19 → 2026-12-07 19（+0）
+2026-11-08 19 → 2026-12-08 19（+0）
 
 
 ---

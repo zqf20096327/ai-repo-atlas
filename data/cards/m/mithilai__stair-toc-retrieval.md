@@ -44,13 +44,13 @@ STAIR（STructure Aware Information Retriever）的独立复现实现：以文�
 
 ```mermaid
 xychart-beta
-    title "mithilai/stair-toc-retrieval 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-11", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 10, 11, 12, 13, 13]
+    title "mithilai/stair-toc-retrieval 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 5 --> 14
+    line [6, 10, 11, 12, 13, 13]
 ```
 
-2026-10-31 5 → 2026-12-07 13（+8）
+2026-11-01 6 → 2026-12-08 13（+7）
 
 
 ---

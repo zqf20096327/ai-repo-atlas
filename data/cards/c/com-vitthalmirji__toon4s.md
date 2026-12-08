@@ -2,9 +2,9 @@
 
 ⭐ 32 · Scala · MIT · 推送 2026-11-04 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
 
-**TOON 数据格式的 Scala/JVM 实现：面向 LLM 的紧凑序列化**
+**JVM 上的 TOON 序列化库：压缩 LLM 提示词中的 JSON 数据**
 
-Token-Oriented Object Notation（TOON）的 Scala 实现库，用于在 JSON 与 TOON 之间编解码。TOON 格式结合 YAML 风格缩进与 CSV 风格表头，供 LLM prompt 使用以减少 token 数量（README 称 30-60%）。面向 Scala/Java 开发者：核心库零依赖，提供 Scala 3 派生的类型化 Encoder/Decoder、纯函数式 Either 错误处理、流式 visitor（常数内存处理百万行）、Strict/Lenient 严格度模式，以及带 token 统计与分隔符优化的 CLI。通过 Maven Central 分发，支持 sbt/Maven/Gradle/Mill 等构建工具。
+toon4s 是 Token-Oriented Object Notation（TOON）在 JVM 上的 Scala 实现，TOON 是一种混合 YAML 缩进与 CSV 表头风格的 LLM 友好数据格式，README 声称相对 JSON 可节省 30-60% token 且保持 JSON 兼容。提供 Scala/Java 双 API（Encoder/Decoder、JToon4s）、CLI（编码/解码、--stats 统计 token、--optimize 选择分隔符、多种 tokenizer）、流式 visitor 与 Strict/Lenient 两种校验模式。面向在 JVM/Scala 项目中向 LLM 传递结构化数据的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Token-Oriented Object Notation（TOON）的 Scala 实现库，用于在 JSON 与
 
 ## 能力要点
 
-- JSON↔TOON 编解码，保持 JSON 兼容并减少 token 用量
-- Scala 3 派生的类型化 Encoder/Decoder（无 Any）
-- 零依赖核心库（<100KB），流式 visitor 常数内存处理大数据
-- CLI 提供 --stats token 统计、--optimize 分隔符选择、cl100k/o200k 等 tokenizer 选项
+- JSON 与 TOON 双向编解码，保持 JSON 兼容
+- CLI 内置 --stats token 统计与 --optimize 分隔符选择，支持 cl100k/o200k/p50k/r50k tokenizer
+- 零依赖核心（491KB JAR），提供流式 visitor 与 Jackson/Circe/Play JSON 的 TreeWalker 适配
+- Scala 3 派生 Encoder/Decoder，Java 通过 JToon4s 使用
 
 ## 适用场景
 
-- 把结构化数据编码成 TOON 放入 LLM prompt 以节省 token
-- 校验 LLM 返回的 TOON/JSON 数据（行数校验、Strict 模式）
-- 在 Scala/Java 项目中以类型化 API 序列化与反序列化数据
-- CI/CD 中用 CLI 统计 token 节省情况
+- 在 LLM 提示词中传递结构化订单/列表数据以减少 token 消耗
+- 用数组表头做行数校验，验证模型返回的数据完整性
+- 在 CI/CD 中用 --stats 跟踪 token 节省情况
+- 处理大规模数据的编码/修复（如 Spark 流水线）
 
 ## 场景标签
 
@@ -38,23 +38,22 @@ Token-Oriented Object Notation（TOON）的 Scala 实现库，用于在 JSON 与
 
 ## 证据(README 行号)
 
-> L11: `toon4s` is the idiomatic Scala implementation
+> L12: of Token-Oriented Object Notation (TOON),
 > L13: a compact, LLM-friendly data format that blends YAML-style indentation with CSV-like tabular efficiency.
-> L206: ## Using TOON in LLM prompts
-> L233: For response validation, decode the model output using `Toon.decode` (if the LLM responds in TOON) or rehydrate JS
+> L14: **Save 30-60% on LLM token costs** while maintaining full JSON compatibility.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "com-vitthalmirji/toon4s 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e265d7f87b3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9f02efd83a11` · [字段定义](../../DATASET.md)*

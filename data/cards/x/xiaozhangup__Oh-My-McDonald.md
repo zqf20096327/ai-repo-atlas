@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaozhangup/Oh-My-McDonald 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 45 --> 124
-    line [51, 118, 118]
+    title "xiaozhangup/Oh-My-McDonald 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 117 --> 119
+    line [118, 118]
 ```
 
-2026-11-07 51 → 2026-12-07 118（+67）
+2026-11-08 118 → 2026-12-08 118（+0）
 
 
 ---

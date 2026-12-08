@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Yangs-AI/Younger) · [官网](https://datasets.yangs.ai/younger) · 组织维护
 
-**AI 生成神经网络架构数据集（Younger）及其配套代码库**
+**AI 生成神经网络架构数据集 Younger 的代码与工具包**
 
-维护 Younger 数据集相关代码与应用的仓库。Younger 是论文所述首个 AI 生成神经网络架构数据集，当前分支代码与论文版本可能不一致，论文对应代码需切换到 paper 分支。代码以多个独立子包形式组织（younger 内核、logics-ir、apps-dl 等），通过 Git submodules 连接、独立发布到 GitHub 与 PyPI，提供 pip 安装与源码可编辑安装两种途径。数据集浏览下载功能首次发布尚未就绪，自动下载与预处理计划在未来版本提供。
+维护 Younger 数据集相关代码与应用的仓库。以 monorepo 形式组织多个子包（kernel、logics-ir、apps-dl 等），通过 Git submodules 连接，各子包独立发布到 GitHub 与 PyPI；核心包通过 extras 安装可选功能组，运行时依赖含 ONNX、torch、torch-geometric、networkx 等。当前 Bench 包与 Conda 分发推迟，数据集首次发布准备中。面向使用该数据集的研究者与开发者。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 论文所述首个 AI 生成神经网络架构数据集
-- 多子包架构：内核 + logics-ir + apps-dl，经 submodules 独立发布
-- pip 安装核心包并按需安装可选功能组（logics/apps）
-- paper 分支保留与论文对应的代码版本
+- AI 生成神经网络架构数据集（AIGNNA）的官方代码库
+- monorepo + Git submodules 的多子包发布机制，kernel/logics/apps 独立发版
+- pip extras 按需安装功能组（logics=IR、apps=深度学习工具）
+- 依赖 torch-geometric、ONNX、networkx 等处理神经网络架构数据
 
 ## 适用场景
 
-- 获取与论文对应的 Younger 数据集代码
-- 基于数据集开展 AI 生成神经网络架构研究
-- 以可编辑安装方式参与子包开发与发布流程
+- 获取并使用 Younger 数据集开展研究
+- 安装子包处理或加载神经网络架构数据
+- 引用论文时获取对应版本的代码（paper 分支）
 
 ## 场景标签
 
- · 领域:AI 研究/数据集
+ · 领域:AI 数据集/科研资源
 
 ## 证据(README 行号)
 
 > L3: This repository maintains all code related to using the Younger dataset and its related applications.
-> L91: 1. Yang, Z., Gao, W., Peng, L., Huang, Y., Tang, F., & Zhan, J. (2024). Younger: The First Dataset for Artificial I
+> L94: 1. Yang, Z., Gao, W., Peng, L., Huang, Y., Tang, F., & Zhan, J. (2024). Younger: The First Dataset for Artificial I
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Yangs-AI/Younger 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `eaf1f8b050dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `38ef3d9eaeea` · [字段定义](../../DATASET.md)*

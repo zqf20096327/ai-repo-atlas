@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sajadapp/Youtube-Trend-Analyzer 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
+    title "Sajadapp/Youtube-Trend-Analyzer 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
     y-axis "stars" 40 --> 43
-    line [42, 41, 42, 42]
+    line [41, 42, 42]
 ```
 
-2026-11-07 42 → 2026-12-07 42（+0）
+2026-11-08 41 → 2026-12-08 42（+1）
 
 
 ---

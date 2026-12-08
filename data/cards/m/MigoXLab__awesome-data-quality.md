@@ -2,9 +2,9 @@
 
 ⭐ 32 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
 
-**数据质量资源策展清单：覆盖传统/LLM/多模态等数据类型**
+**面向研究者与从业者的数据质量资源、工具与论文合集**
 
-面向 data-centric AI 研究者与实践者的 awesome 清单，按传统数据、LLM 预训练/微调数据、多模态、表格、时间序列、图数据等类别组织，收录论文、工具与项目。LLM 部分包含预训练数据清洗工具（Dolma、CCNet）、微调数据平台（Argilla）、数据集（FineWeb、RedPajama）与推理数据资源。条目附年份与一句话描述，部分条目含商业产品与 CLI 工具。仓库本身不提供代码或安装方式。
+按数据类型组织的策展清单，覆盖传统数据、LLM 预训练/微调数据、多模态数据三大板块，每个板块下分列论文与工具/项目条目，并附数据就绪度评估子节。条目附一句话说明与年份，收录对象包括验证框架、数据画像库、清洗工具与公开数据集（如 The Pile、FineWeb、LAION-5B）。仓库本体不含可安装代码，定位为数据为中心 AI 的参考资料。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 7+ 种数据类型分类组织条目
-- 覆盖 LLM 预训练/微调/数据管理全链路资源
-- 收录认知工程与测试时扩展方向的训练数据集
+- 覆盖传统数据、LLM 预训练/微调数据、多模态数据的数据质量资源
+- 每类下分论文与工具/项目两部分，条目附年份与一句话说明
+- 含数据就绪度评估与推理数据质量子节
 
 ## 适用场景
 
-- 为数据清洗与验证项目选型查找工具
-- 了解 LLM 预训练数据质量领域的论文脉络
-- 按数据类型（表格/时序/图）查找专用质量工具
+- 做数据清洗与验证前查找相关工具与论文
+- 为 LLM 预训练或微调筛选数据质量方向的参考资料
+- 调研多模态数据集与数据策展方法
 
 ## 场景标签
 
@@ -37,20 +37,21 @@
 ## 证据(README 行号)
 
 > L1: # Awesome Data Quality Awesome
-> L3: Resources, tools, papers, and projects for ensuring data reliability and effectiveness across traditional data, LLM 
+> L5: ## Contents
+> L9: Data quality is a critical aspect of any data-driven application or research. This repository collects resources rel
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MigoXLab/awesome-data-quality 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-30", "2026-12-06", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-06", "2026-12-08"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `12050d2d4311` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `feb76c051644` · [字段定义](../../DATASET.md)*

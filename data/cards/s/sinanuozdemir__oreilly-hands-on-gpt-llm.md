@@ -44,12 +44,12 @@ O'Reilly Live Online 培训《Deploying GPT & Large Language Models》的代码�
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-hands-on-gpt-llm 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-07 145 → 2026-12-07 145（+0）
+2026-11-08 145 → 2026-12-08 145（+0）
 
 
 ---

@@ -46,13 +46,13 @@ ST Model Factory 旗下的 STM32 AI Model Zoo 服务仓库：提供覆盖计算�
 
 ```mermaid
 xychart-beta
-    title "STMicroelectronics/stm32ai-modelzoo-services 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 165 --> 176
-    line [166, 170, 171, 172, 174, 175, 175]
+    title "STMicroelectronics/stm32ai-modelzoo-services 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 169 --> 176
+    line [170, 171, 172, 174, 175, 175]
 ```
 
-2026-11-07 166 → 2026-12-07 175（+9）
+2026-11-08 170 → 2026-12-08 175（+5）
 
 
 ---

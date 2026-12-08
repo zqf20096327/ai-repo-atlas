@@ -45,13 +45,13 @@ Electron 桌面应用，为处理表格数据的科学家提供 notebook-first �
 
 ```mermaid
 xychart-beta
-    title "Xueyang-Song/academia-ml 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 16]
+    title "Xueyang-Song/academia-ml 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-07 17 → 2026-12-07 16（-1）
+2026-11-08 16 → 2026-12-08 16（+0）
 
 
 ---

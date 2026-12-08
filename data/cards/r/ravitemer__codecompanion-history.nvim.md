@@ -45,13 +45,13 @@ Neovim Lua 插件，作为 codecompanion.nvim 的扩展运行：自动或手动�
 
 ```mermaid
 xychart-beta
-    title "ravitemer/codecompanion-history.nvim 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 193 --> 196
-    line [194, 195, 195]
+    title "ravitemer/codecompanion-history.nvim 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 194 --> 196
+    line [195, 195]
 ```
 
-2026-11-07 194 → 2026-12-07 195（+1）
+2026-11-08 195 → 2026-12-08 195（+0）
 
 
 ---

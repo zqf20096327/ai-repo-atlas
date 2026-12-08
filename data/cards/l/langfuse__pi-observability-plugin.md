@@ -44,13 +44,13 @@ Langfuse 官方为 pi 编码 agent 提供的可观测性扩展：监听 Pi 生�
 
 ```mermaid
 xychart-beta
-    title "langfuse/pi-observability-plugin 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 20 --> 39
-    line [21, 36, 37, 38, 38]
+    title "langfuse/pi-observability-plugin 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38, 38]
 ```
 
-2026-11-07 21 → 2026-12-07 38（+17）
+2026-11-08 36 → 2026-12-08 38（+2）
 
 
 ---

@@ -44,13 +44,13 @@ SomNLP-Translate 是面向英语–索马里语机器翻译的平行数据项目
 
 ```mermaid
 xychart-beta
-    title "somastllc/SomNLP-Translate 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "somastllc/SomNLP-Translate 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---

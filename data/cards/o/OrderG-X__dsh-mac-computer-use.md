@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的 macOS computer use 插件，通过 11 个 desktop_*
 
 ```mermaid
 xychart-beta
-    title "OrderG-X/dsh-mac-computer-use 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 3 --> 13
-    line [4, 9, 11, 12, 12]
+    title "OrderG-X/dsh-mac-computer-use 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 8 --> 13
+    line [9, 11, 12, 12]
 ```
 
-2026-11-07 4 → 2026-12-07 12（+8）
+2026-11-08 9 → 2026-12-08 12（+3）
 
 
 ---

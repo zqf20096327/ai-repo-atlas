@@ -40,6 +40,18 @@
 > L5: > **彻底摆脱云端向量库依赖，直接转为手机 CPU 本地硬跑**——这是一套专为**陪伴式 AI 长期记忆与历史对话联想**微调的中文端侧轻量模型系列（`22.9 MB` 极速/强化双小粗排 + `98 MB` QAT-INT8 
 > L135: 仓库内置了与 HuggingFace `BertTokenizer` 逐 token 100% 一致的纯 Python 分词器（examples/bert_tokenizer.py），只需 `onnxruntime` 和 `nu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bxybfy-hash/kurolace-memory-models 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f387950f0928` · [字段定义](../../DATASET.md)*

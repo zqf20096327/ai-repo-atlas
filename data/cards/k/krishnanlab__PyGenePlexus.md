@@ -44,12 +44,12 @@ GenePlexus 分析流程的 Python 包：读取输入基因列表，在生物网�
 ```mermaid
 xychart-beta
     title "krishnanlab/PyGenePlexus 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-07 21 → 2026-12-07 21（+0）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

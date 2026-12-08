@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hddevteam/smart-form-filler 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 44 --> 48
-    line [45, 47, 47]
+    title "hddevteam/smart-form-filler 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-07 45 → 2026-12-07 47（+2）
+2026-11-08 47 → 2026-12-08 47（+0）
 
 
 ---

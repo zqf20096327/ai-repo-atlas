@@ -42,6 +42,18 @@
 > L41: |**On your own GPU (no key)**|19 models: Z-Image, SDXL, Stable Diffusion 1.5, FLUX, Qwen-Image (pictures); MiniMax 
 > L191: - **AI Agent:** describe what you want; it plans, asks you to confirm, then generates. Pick a Skill for a guided f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "synvia-corp/Open-Higgsfield 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
+```
+
+2026-12-07 84 → 2026-12-08 84（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `54497ab4b6f7` · [字段定义](../../DATASET.md)*

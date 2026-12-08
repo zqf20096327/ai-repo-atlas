@@ -40,6 +40,18 @@ Python 编写的实时网络摄像头背景替换工作室，使用 ONNX Runtime
 > L8: **Real-Time-WC_bremover** is a lightweight, **privacy-first** real-time AI webcam background replacement studio buil
 > L10: Instead of cheap binary segmentation with blurry Gaussian halos—which leaks chairs, posters, and doorway motion—**R
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Srg719/Real-Time-WC_bremover 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `729bbc2b9f7d` · [字段定义](../../DATASET.md)*

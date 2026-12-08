@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbuZar-Ansarii/PrivatePixelPrompt 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 69 --> 76
-    line [70, 73, 74, 75, 75]
+    title "AbuZar-Ansarii/PrivatePixelPrompt 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75, 75]
 ```
 
-2026-11-07 70 → 2026-12-07 75（+5）
+2026-11-08 73 → 2026-12-08 75（+2）
 
 
 ---

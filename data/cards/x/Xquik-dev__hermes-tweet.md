@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
-**Hermes Agent 的 X/Twitter 搜索与操作插件**
+**给 Hermes Agent 接入 X/Twitter 搜索、监控与发帖的插件**
 
-面向 Hermes Agent 的插件，附带 Skill 与 2 个斜杠命令，通过 Xquik API 提供 102 个 OpenAPI 生成的端点访问（33 个预付费读取、7 条直连 MPP 路由）。读取与操作分离：tweet_read 调用目录端点，tweet_action 调用私有或变更类端点且默认关闭，需设置 HERMES_TWEET_ENABLE_ACTIONS=true。通过 hermes plugins 命令安装，唯一依赖 httpx 已由 Hermes 核心提供；需配置 XQUIK_API_KEY。声明与 X Corp 无关联。
+将 Xquik REST API 封装为 Hermes Agent 插件，提供 182 个 OpenAPI 生成的端点，覆盖推文搜索、时间线读取、粉丝导出、账号监控与发帖回复。工具分为 tweet_explore（本地目录查询）、tweet_read（读端点）、tweet_action（私有/写操作，默认关闭，需环境变量启用并逐次审批）。读取仅需 Xquik API key，无需 X 官方开发者账号；运行依赖 Hermes 自带的 httpx，可经 PyPI 安装包补充。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- tweet_explore/tweet_read/tweet_action 三工具，读取与变更操作分离
-- tweet_action 默认禁用，需环境变量显式启用，凭证不作参数传入
-- 102 个 OpenAPI 生成端点（33 个预付费读取、7 条 MPP 路由）
-- 附 /xstatus 与 /xtrends 两个斜杠命令
+- 182 个 OpenAPI 生成的 X 端点，读与写拆分为独立工具
+- 写操作默认关闭，需环境变量开启并逐次用户审批
+- 无需 X 官方开发者账号，公共读取仅用 Xquik API key
+- 凭证在请求时注入，工具不接受凭据参数
 
 ## 适用场景
 
-- 在 Hermes Agent 中搜索和读取 X/Twitter 帖子与时间线
-- 导出关注者/关注列表、监控指定账号
-- 在代理流程中发帖或回复
+- 让 Hermes Agent 用自然语言搜索和监控 X 账号动态
+- 导出指定账号的粉丝/关注列表
+- 经审批流程让 Agent 代发推文或回复
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:AI Agent 工具/社交媒体数据
 
 ## 证据(README 行号)
 
-> L6: Add Twitter API search, monitoring, and approved X actions to
-> L14: The plugin bundles a Hermes Skill and 2 slash commands.
+> L5: Hermes Tweet brings the Xquik API to Hermes agents.
+> L96: The plugin bundles a Hermes Skill and 2 slash commands.
+> L100: |`tweet_explore`|Search the bundled catalog. Makes no API call.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Xquik-dev/hermes-tweet 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-08"]
     y-axis "stars" 36 --> 43
     line [37, 38, 39, 40, 41, 42, 42]
 ```
 
-2026-11-07 37 → 2026-12-07 42（+5）
+2026-11-08 37 → 2026-12-08 42（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cf51b4d6ddc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b4bab1d4e2fe` · [字段定义](../../DATASET.md)*

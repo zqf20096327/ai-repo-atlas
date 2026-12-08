@@ -45,13 +45,13 @@ UnimeType 是覆盖 macOS/Windows/Linux/iOS/Android/ChromeOS 的输入法客户�
 
 ```mermaid
 xychart-beta
-    title "UnimeType/unimetype 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-07"]
+    title "UnimeType/unimetype 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 10
-    line [3, 5, 7, 9]
+    line [3, 5, 7, 9, 9]
 ```
 
-2026-11-25 3 → 2026-12-07 9（+6）
+2026-11-25 3 → 2026-12-08 9（+6）
 
 
 ---

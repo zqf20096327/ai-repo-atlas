@@ -46,13 +46,13 @@ Opsis 是基于 ComfyUI 的自托管视频生成工作台：用户选择模型�
 
 ```mermaid
 xychart-beta
-    title "sanchezrobertodev/opsis 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-07"]
+    title "sanchezrobertodev/opsis 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 11
-    line [3, 4, 10]
+    line [3, 4, 10, 10]
 ```
 
-2026-11-12 3 → 2026-12-07 10（+7）
+2026-11-12 3 → 2026-12-08 10（+7）
 
 
 ---

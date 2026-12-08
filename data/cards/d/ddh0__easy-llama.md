@@ -46,12 +46,12 @@ Python 包，通过 ctypes 接口封装 llama.cpp 的 C/C++ API（libllama），
 ```mermaid
 xychart-beta
     title "ddh0/easy-llama 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-07 106 → 2026-12-07 106（+0）
+2026-11-08 106 → 2026-12-08 106（+0）
 
 
 ---

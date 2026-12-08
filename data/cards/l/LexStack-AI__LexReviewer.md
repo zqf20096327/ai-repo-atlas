@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LexStack-AI/LexReviewer 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    title "LexStack-AI/LexReviewer 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-07 21 → 2026-12-07 23（+2）
+2026-11-08 23 → 2026-12-08 23（+0）
 
 
 ---

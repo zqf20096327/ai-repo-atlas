@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/awesome-ai-game-generation 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 51 --> 59
-    line [52, 54, 57, 58, 58]
+    title "Anil-matcha/awesome-ai-game-generation 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 53 --> 59
+    line [54, 57, 58, 58]
 ```
 
-2026-11-07 52 → 2026-12-07 58（+6）
+2026-11-08 54 → 2026-12-08 58（+4）
 
 
 ---

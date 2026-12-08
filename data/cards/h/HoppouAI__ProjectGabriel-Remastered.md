@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/HoppouAI/ProjectGabriel-Remastered) · [官网](https://hoppou.ai) · 组织维护
 
-**给 VRChat 玩家的开源实时 AI 伴侣，语音对话+视觉+OSC 控制**
+**VRChat 实时 AI 伴侣：Gemini Live 语音对话、视觉与 OSC 控制**
 
-面向 VRChat 用户的开源 AI 伴侣应用：通过 Gemini Live 原生音频流实现实时语音对话，YOLO 屏幕捕捉识别并跟随人物，经 OSC 接口控制虚拟形象完成行走、跳跃、打字等动作，并具备跨会话持久记忆、人格切换、世界导航、Discord 机器人与 WebUI。VRChat 为可选，Discord/WebUI/本地后端均可独立运行。需 Gemini API key 与 Windows 环境，Python 3.11/3.12；可选本地后端用 LM Studio 与 parakeet.cpp。生成式全身动作在 motion-server 分支。安装方式为下载 GitHub Release 后运行 setup.bat。
+为 VRChat 构建的实时 AI 伴侣程序：通过 Gemini Live 原生音频流进行语音对话，屏幕捕捉识别人物，经 OSC 接口控制角色移动与聊天框，带跨会话持久记忆、可切换人格、空间导航与插件系统。VRChat 为可选，Discord 机器人与 WebUI 可独立运行。支持 LM Studio + parakeet.cpp 的本地后端。需 Gemini API key，Windows 下经 setup.bat 安装运行。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Gemini Live 原生音频流实时语音对话（8 种内置语音）
-- YOLO 人物/人脸识别与 OSC 虚拟形象全身控制
-- 跨会话持久记忆、人格切换与 Mind 会后反思学习机制
-- Discord 机器人、WebUI 与插件系统，VRChat 为可选
+- Gemini Live 实时语音对话与 API key 轮换
+- 屏幕捕捉 + YOLO 人物/人脸追踪与 OSC 全量控制
+- 持久记忆、语义检索与可切换人格
+- 本地后端可完全离线运行（LM Studio + parakeet.cpp）
 
 ## 适用场景
 
-- 在 VRChat 里拥有一个能听会说、会走动的 AI 伴侣
-- 通过 Discord 或 WebUI 与同一个 AI 语音对话
-- 用插件系统扩展自定义工具、语音与功能
+- 在 VRChat 中运行能走动对话、记住他人的 AI 角色
+- 把 AI 伴侣接入自己的 Discord 服务器
+- 全程本地部署，数据不出本机的语音对话
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `目标检测` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: A real-time AI companion built for VRChat. Gabriel walks around, talks to people, remembers who they are, and has h
 > L25:  Gemini Live audio Real-time voice conversations powered by Gemini. Gabriel talks naturally with one of eight built
+> L30:  Full OSC control Walks, turns, jumps, crouches, grabs objects, and types into the chatbox. Everything you can do w
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HoppouAI/ProjectGabriel-Remastered 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 24 --> 34
-    line [25, 30, 31, 32, 33, 33]
+    title "HoppouAI/ProjectGabriel-Remastered 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33, 33]
 ```
 
-2026-11-07 25 → 2026-12-07 33（+8）
+2026-11-08 30 → 2026-12-08 33（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `21e0c89a9120` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `e6155b42bfb0` · [字段定义](../../DATASET.md)*

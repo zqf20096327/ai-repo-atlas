@@ -42,6 +42,18 @@
 > L9: /plugin marketplace add maquina-app/rails-claude-code
 > L145: - None beyond Claude Code — the assistant reads, runs, and edits project files with its built-in tools.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maquina-app/rails-claude-code 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-07 48 → 2026-12-08 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9dfebf9db3d3` · [字段定义](../../DATASET.md)*

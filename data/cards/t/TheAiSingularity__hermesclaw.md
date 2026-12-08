@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheAiSingularity/hermesclaw 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 72 --> 77
-    line [73, 75, 76, 76]
+    title "TheAiSingularity/hermesclaw 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 74 --> 77
+    line [75, 76, 76]
 ```
 
-2026-11-07 73 → 2026-12-07 76（+3）
+2026-11-08 75 → 2026-12-08 76（+1）
 
 
 ---

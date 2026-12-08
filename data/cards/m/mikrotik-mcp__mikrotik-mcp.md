@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
-**把 MikroTik 路由器变成 AI 可调用的 924 个 MCP 工具**
+**把 MikroTik 路由器接入 MCP 客户端的管理服务器**
 
-基于 Bun 的 MCP 服务器，通过 SSH 连接一台或多台 MikroTik RouterOS，将防火墙、路由、DHCP/DNS、无线、QoS 及完整 VPN 套件（WireGuard/IPsec/L2TP/OpenVPN 等）暴露为 924 个带风险标注（读/写/破坏性）的工具，供 Claude Desktop、Cursor 等 MCP 客户端以自然语言调用。机制包括事务性 Safe Mode（会话断开自动回滚）、命令注入防护、连接池、SSH 跳板、攻击检测、离线模拟器与本地观测仪表盘。路由器端无需安装任何软件。
+MikroTik MCP 是一个 MCP 服务器，将 Claude、Codex 等 MCP 客户端连接到一台或多台 MikroTik 路由器，用于网络巡检、连接排查、变更预览与结果核验。服务器运行在 Bun 上，默认通过 SSH 连接路由器，路由器侧无需安装 agent。提供 Web 仪表盘，覆盖网络操作、调查取证、受控变更（计划、Safe Mode、回滚）与 MCP 工作区，并支持路由器间带宽测试。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 924 个覆盖 RouterOS 各范围的 MCP 工具，按读/写/破坏性标注风险
-- 事务性 Safe Mode：变更暂存内存，会话断开自动回滚
-- SSH 直连 + 跳板 + 连接池，无需在路由器上装代理
-- 攻击检测、离线防火墙模拟器、explain_device 配置解读与实时观测仪表盘
+- MCP 服务器形式连接 Claude、Codex 等 MCP 客户端与 MikroTik 路由器
+- 默认 SSH 直连，路由器侧无需 agent
+- 仪表盘提供受控变更流程：计划、Safe Mode、快照与回滚
+- 支持手动与定时的路由器间带宽测试及结果通知
 
 ## 适用场景
 
-- 用自然语言查看和修改路由器防火墙、路由与 DHCP 配置
-- 让 AI 指导建立 WireGuard 或 IKEv2 站点到站点 VPN
-- 排查 VLAN 不通、端口饱和等网络问题
-- 审计路由器配置并在无人值守计划任务中跟踪变更
+- 通过 MCP 客户端对话式巡检和排查 MikroTik 网络
+- 以 Safe Mode 与回滚流程执行路由器配置变更
+- 集中管理多台路由器并做故障转移
 
 ## 场景标签
 
- · 领域:网络运维/设备管理
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: `@usex/mikrotik-mcp` turns **MikroTik RouterOS** into **924 Model Context Protocol
-> L12: tools** any MCP client (Claude Desktop, Claude Code, Cursor, …) can call to read and
-> L14: agent, no package to install on RouterOS — runs on **Bun**, and
+> L8: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network, 
+> L3:  RouterOS management, diagnostics and evidence for your AI assistant.
+> L30: Import the matching **public** key into the intended RouterOS user, then verify connectivity with `auth-check` befo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mikrotik-mcp/mikrotik-mcp 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 22 --> 35
-    line [23, 26, 27, 28, 29, 30, 34, 34]
+    title "mikrotik-mcp/mikrotik-mcp 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 25 --> 35
+    line [26, 27, 28, 29, 30, 34, 34]
 ```
 
-2026-11-07 23 → 2026-12-07 34（+11）
+2026-11-08 26 → 2026-12-08 34（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `45da101faa74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `88a9dbc2323a` · [字段定义](../../DATASET.md)*

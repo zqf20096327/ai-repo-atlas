@@ -45,12 +45,12 @@ Xtraplayation 是一个在浏览器中运行的可视化学习工具：用户输
 ```mermaid
 xychart-beta
     title "kiarashfa/Xtraplaytion 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-07 3（+0）
+2026-12-05 3 → 2026-12-08 3（+0）
 
 
 ---

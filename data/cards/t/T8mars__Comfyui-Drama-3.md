@@ -1,10 +1,10 @@
 # T8mars/Comfyui-Drama-3
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护 · 中文 README
+⭐ 36 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护
 
-**DRAMA-3 本地语音创作工作室与 ComfyUI 原生节点集**
+**给 ComfyUI 用户的本地 DRAMA-3 语音生成工作室与原生节点**
 
-面向 Fish Audio DRAMA-3 的本地语音创作工具，由 T8star 提供：一个 Windows 整合包形式的本地 Studio（选角、多 take 表演、导演修订、infill、录音准备、导出 WAV/分轨/SRT），以及 30 个 ComfyUI 原生节点（四种 Scene 模式、长文本、流式、Session、转录与词对齐），推理直接在 ComfyUI 内运行。语音克隆基于参考音频条件化，无需训练；附带本地 ASR（Qwen3-ASR、R2T2）、VAD 与可选 CAM++ 说话人模型。限制：依赖版本固定（Transformers 4.57.1、Torch 2.8 + CUDA 12.8 目标环境），速度/表演质量不做保证。
+为 ComfyUI 提供 Fish Audio DRAMA-3 的原生节点集与本地语音创作工作室：上传参考音频建立角色声库，导入台词/长文本/SRT，生成多版本配音，支持导演修订、infill 区域编辑、导出 WAV/角色分轨/SRT。免训练的原生参考音色条件机制；Studio 默认开启静音生成自动重试；内容绑定指纹实现续作。提供作者打包的 Windows 完整包（含 Python 环境与依赖），ComfyUI 侧需 0.40.0+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 参考音频原生条件化语音克隆，无需训练
-- 30 个 ComfyUI 原生节点 + 19 个画布工作流，ComfyUI 内直接推理
-- Director 修订、infill、多 take 试听与锁定的创意项目管理
-- 本地 ASR/对齐/VAD/说话人建议（Qwen3-ASR、R2T2、FireRedVAD、可选 CAM++）
+- 30 个原生 ComfyUI V3 节点与 19 个画布工作流，推理直接在 ComfyUI 内运行
+- 版本化声音库：参考音频、自动本地转写、声卡快照与可移植声音包
+- 导演修订与源绑定 revise/infill，生成替代 take 且保留区域外 PCM
+- 交付支持 44.1/48 kHz、LUFS、角色分轨与 SRT 导出
 
 ## 适用场景
 
-- 为剧本/配音项目用参考音频生成角色语音并管理多 take
-- 在 ComfyUI 画布中搭建 DRAMA-3 语音生成工作流
-- 录音后自动转录、分段并提取语音参考版本
+- 在 ComfyUI 工作流中直接生成多角色配音
+- 上传参考音频克隆角色声线并按情绪/语速导演表演
+- 导入 SRT 与长文本批量配音并导出分轨与字幕
+- 跨机器迁移完整项目 ZIP 继续制作
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: A local voice creation studio and native ComfyUI nodes for Fish Audio DRAMA-3, by T8star. Built with Fish Audio.
-> L55: **30 native V3 nodes**, standard `AUDIO`, and **19 canvas workflow JSONs**. Inference runs directly in ComfyUI with
+> L76: **30 native V3 nodes**, standard `AUDIO`, and **19 canvas workflow JSONs**. Inference runs directly in ComfyUI with
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "T8mars/Comfyui-Drama-3 星数(近 10 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 1 --> 39
-    line [4, 23, 25, 28, 29, 30, 33, 35, 36, 36]
+    title "T8mars/Comfyui-Drama-3 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 22 --> 37
+    line [23, 25, 28, 29, 30, 33, 35, 36, 36]
 ```
 
-2026-11-07 4 → 2026-12-07 36（+32）
+2026-11-08 23 → 2026-12-08 36（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e318030c0db9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b0453a9e5b13` · [字段定义](../../DATASET.md)*

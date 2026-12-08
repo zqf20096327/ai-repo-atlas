@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "allient/create-fastapi-project 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 120 --> 124
-    line [123, 121, 121]
+    title "allient/create-fastapi-project 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 120 --> 122
+    line [121, 121]
 ```
 
-2026-11-07 123 → 2026-12-07 121（-2）
+2026-11-08 121 → 2026-12-08 121（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L16: - **混合检索 + 城市过滤 + 重排序**：向量检索与 BM25 关键词检索融合，按问题中提到的城市过滤，再用 Cross-Encoder 精排
 > L42: |生成|DeepSeek API（`deepseek-flash`，OpenAI 兼容接口，关闭思考模式），temperature = 0.1|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zhucheng-Pan/suzhou-talent-policy-rag 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-07 5 → 2026-12-08 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5b04bba0e2ae` · [字段定义](../../DATASET.md)*

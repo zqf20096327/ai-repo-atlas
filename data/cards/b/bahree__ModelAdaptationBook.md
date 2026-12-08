@@ -45,13 +45,13 @@ Manning 出版社图书《LLM Customization and Fine-Tuning: Adaptation, Distill
 
 ```mermaid
 xychart-beta
-    title "bahree/ModelAdaptationBook 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 15 --> 22
-    line [16, 19, 20, 21, 21]
+    title "bahree/ModelAdaptationBook 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21, 21]
 ```
 
-2026-11-07 16 → 2026-12-07 21（+5）
+2026-11-08 19 → 2026-12-08 21（+2）
 
 
 ---

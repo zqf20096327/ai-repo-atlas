@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiangylin5-hue/meta-ads-agent 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 33 --> 87
-    line [37, 82, 83, 83]
+    title "jiangylin5-hue/meta-ads-agent 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 81 --> 84
+    line [82, 83, 83]
 ```
 
-2026-11-07 37 → 2026-12-07 83（+46）
+2026-11-08 82 → 2026-12-08 83（+1）
 
 
 ---

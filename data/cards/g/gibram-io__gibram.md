@@ -44,13 +44,13 @@ GibRAM 是一个在内存中运行的知识图谱服务器，面向 RAG/GraphRAG
 
 ```mermaid
 xychart-beta
-    title "gibram-io/gibram 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    title "gibram-io/gibram 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 106 --> 108
+    line [107, 107]
 ```
 
-2026-11-07 106 → 2026-12-07 107（+1）
+2026-11-08 107 → 2026-12-08 107（+0）
 
 
 ---

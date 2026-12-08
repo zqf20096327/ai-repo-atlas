@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/logits-processor-zoo 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 389 --> 393
-    line [390, 392, 392]
+    title "NVIDIA/logits-processor-zoo 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 391 --> 393
+    line [392, 392]
 ```
 
-2026-11-07 390 → 2026-12-07 392（+2）
+2026-11-08 392 → 2026-12-08 392（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
 
-**为 OpenCode/Pi/Claude Code 提供复合工程循环的技能与 Agent 插件**
+**为 OpenCode/Pi/Claude Code 提供工程化 AI 工作流的技能与 agent 插件**
 
-面向 AI 编程工具的插件：将头脑风暴、计划、执行、评审四阶段封装为结构化技能，引导 AI 完成需求探索、实现规划、编码与代码评审，并沉淀学习记录。内置 33 个技能与 37 个专项 Agent（架构、安全、性能、设计、评审）。同一套内容支持 OpenCode、Pi、Claude Code 三种 harness，各提供原生安装路径；另可通过 npx skills 仅导出技能内容给 Cursor、Copilot 等其他 harness（不含工具注册）。MIT 许可。
+一个复合工程循环插件：将 brainstorm、plan、work、review 四阶段封装为结构化技能，引导 AI 完成需求探索、实现规划、执行与代码评审，并沉淀经验。捆绑 34 个技能与 44 个专职 agent（架构/安全/性能/设计/评审），含编排器与角色 agent。同一份内容通过 npm 或 Claude plugin marketplace 安装到 OpenCode（v1.18.29+/v2.2.5+）、Pi、Claude Code 三种 harness，旧版 OpenCode 不支持；也可经 npx skills 输出纯内容供 Cursor、Copilot 等使用。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- brainstorm/plan/work/review 四阶段复合工程循环
-- 内置 33 个技能与 37 个专项 Agent（架构/安全/性能/设计/评审）
-- 一套内容支持 OpenCode、Pi、Claude Code 三种 harness
-- npx skills 可向任意 harness 导出技能内容（仅内容，无工具注册）
+- 34 个捆绑技能与 44 个专职 agent（含编排器与 5 个角色 agent）
+- brainstorm→plan→work→review 四阶段复合工程循环
+- 同一源内容支持 OpenCode、Pi、Claude Code 三种 harness 原生安装
+- npx skills 输出可移植技能内容（仅内容，无工具注册）
 
 ## 适用场景
 
-- 让 Claude Code / OpenCode / Pi 按 /ce: 命令执行完整工程流程
-- 把团队工程规范编码进 AI 编程环境形成可重复工作流
-- 为 Cursor/Copilot 等工具复用技能内容
+- 让 AI 编码工具按团队流程完成规划、实现与评审
+- 在多个 AI 编码 harness 间复用同一套工作流技能
+- 为功能开发运行完整的 brainstorm/plan/work/review 循环
 
 ## 场景标签
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "marcusrbrown/systematic 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 24 --> 34
-    line [25, 28, 29, 30, 31, 32, 33, 33]
+    title "marcusrbrown/systematic 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-07 25 → 2026-12-07 33（+8）
+2026-11-08 28 → 2026-12-08 33（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `aca10397555e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bf0d421f35f9` · [字段定义](../../DATASET.md)*

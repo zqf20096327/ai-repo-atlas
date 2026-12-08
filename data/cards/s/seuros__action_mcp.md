@@ -45,13 +45,13 @@ ActionMCP 是面向生产环境 Rails 应用的 MCP 协议实现 gem，聚焦服
 
 ```mermaid
 xychart-beta
-    title "seuros/action_mcp 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 122 --> 126
-    line [123, 125, 125]
+    title "seuros/action_mcp 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
 ```
 
-2026-11-07 123 → 2026-12-07 125（+2）
+2026-11-08 125 → 2026-12-08 125（+0）
 
 
 ---

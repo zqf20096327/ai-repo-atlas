@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jangviktor-web/ye-tianshi-skill 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 4 --> 11
-    line [5, 9, 10, 10]
+    title "jangviktor-web/ye-tianshi-skill 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-07 5 → 2026-12-07 10（+5）
+2026-11-08 9 → 2026-12-08 10（+1）
 
 
 ---

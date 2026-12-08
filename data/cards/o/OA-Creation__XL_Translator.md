@@ -42,6 +42,18 @@
 > L18: - **文件格式不变**：译文写回原文件，格式、版式、公式、编号尽量原样保留；可选双语对照或仅译文。
 > L96: |云端|OpenAI、Claude、DeepSeek、智谱 GLM、阿里百炼、硅基流动，以及其他 OpenAI 兼容接口|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OA-Creation/XL_Translator 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-07 41 → 2026-12-08 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `71af8ea40fe5` · [字段定义](../../DATASET.md)*

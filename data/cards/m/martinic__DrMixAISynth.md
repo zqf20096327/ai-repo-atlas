@@ -44,12 +44,12 @@ Doctor Mix 与 Martinic 合作开发的概念验证（proof-of-concept）合成�
 ```mermaid
 xychart-beta
     title "martinic/DrMixAISynth 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-07 54 → 2026-12-07 54（+0）
+2026-11-08 54 → 2026-12-08 54（+0）
 
 
 ---

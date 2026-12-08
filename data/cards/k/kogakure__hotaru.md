@@ -40,6 +40,18 @@
 > L5:  A self-hosted feed reader that sorts the signal from the noise.
 > L68: - Optional: an OpenRouter key for the AI features. Without one, Hotaru is a plain feed reader. Each user can bring 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kogakure/hotaru 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f08f65ab052c` · [字段定义](../../DATASET.md)*

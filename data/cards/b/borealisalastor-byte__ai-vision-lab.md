@@ -40,6 +40,18 @@
 > L5: A runnable deep-learning starter project on the **Fashion-MNIST** dataset that compares **logistic regression, linea
 > L12: - **One-command reproduction**: `python run_all.py` runs EDA, baseline training, CNN training, evaluation and plott
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "borealisalastor-byte/ai-vision-lab 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-07 26 → 2026-12-08 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6c73fec40c68` · [字段定义](../../DATASET.md)*

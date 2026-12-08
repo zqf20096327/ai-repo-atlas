@@ -45,13 +45,13 @@ DarkNode 是一个完全本地运行的 AI 代理，加载 Llama-3-8B-Uncensored
 
 ```mermaid
 xychart-beta
-    title "local-uncensored-ai/darknode-local-uncensored-ai 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "local-uncensored-ai/darknode-local-uncensored-ai 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 11 --> 37
-    line [13, 20, 25, 28, 30, 35]
+    line [13, 20, 25, 28, 30, 35, 35]
 ```
 
-2026-12-02 13 → 2026-12-07 35（+22）
+2026-12-02 13 → 2026-12-08 35（+22）
 
 
 ---

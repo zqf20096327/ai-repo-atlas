@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TartarusAIDev/awesome-ai-coding-agents 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-29", "2026-11-30", "2026-12-07"]
+    title "TartarusAIDev/awesome-ai-coding-agents 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-08"]
     y-axis "stars" 19 --> 25
-    line [20, 21, 23, 24]
+    line [20, 21, 23, 24, 24]
 ```
 
-2026-11-18 20 → 2026-12-07 24（+4）
+2026-11-18 20 → 2026-12-08 24（+4）
 
 
 ---

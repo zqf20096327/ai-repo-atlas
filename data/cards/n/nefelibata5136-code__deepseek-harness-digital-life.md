@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nefelibata5136-code/deepseek-harness-digital-life 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-11-29", "2026-12-07"]
-    y-axis "stars" 13 --> 34
-    line [14, 31, 32, 33, 33]
+    title "nefelibata5136-code/deepseek-harness-digital-life 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-29", "2026-12-08"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-07 14 → 2026-12-07 33（+19）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---

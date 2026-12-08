@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ToolBrain/ToolBrain 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 205 --> 208
-    line [206, 207, 207]
+    title "ToolBrain/ToolBrain 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 206 --> 208
+    line [207, 207]
 ```
 
-2026-11-07 206 → 2026-12-07 207（+1）
+2026-11-08 207 → 2026-12-08 207（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "spatie/laravel-markdown-response 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 82 --> 87
-    line [83, 84, 85, 86, 86]
+    title "spatie/laravel-markdown-response 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86, 86]
 ```
 
-2026-11-07 83 → 2026-12-07 86（+3）
+2026-11-08 84 → 2026-12-08 86（+2）
 
 
 ---

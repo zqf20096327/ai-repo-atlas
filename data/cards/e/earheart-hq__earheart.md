@@ -1,10 +1,10 @@
 # earheart-hq/earheart
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 个人维护
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 组织维护
 
-**热键语音输入工具：口述 prompt 粘贴到编码 agent**
+**给编程 agent 的本地语音听写工具：热键说话直接粘贴**
 
-Electron 桌面应用，按全局热键后语音输入，在设备本地用 NVIDIA Parakeet 转录、Granite 4.0 Micro 清理（去填充词、修正起头），再粘贴到当前聚焦的应用——终端里的 Claude Code、Codex、Cursor 聊天框或其他文本框。无需账号、遥测或 Python；支持 Clean/Verbatim/Polished 清理风格、技术词典、Always replace 规则、口述片段、可选 OpenAI 兼容 API 后端。可选向已安装的 Codex/Claude Code 发送任务（默认关闭）。支持 macOS、Windows、Linux。
+一款桌面听写应用（Electron，macOS/Linux/Windows）：按全局热键说话，语音在本机由 NVIDIA Parakeet 转写，再用 Granite 4.0 Micro 清理口头语、假开头与回退表述，粘贴到当前聚焦的应用——终端里的 Claude Code、Codex CLI、Cursor 聊天框或任意文本框。模型在应用内进程运行，无 Python、无账号、无遥测；也可改用自建或托管 API。面向与编程 agent 长提示词交互的开发者，兼作通用听写。当前只粘贴不提交，agent 不能语音回话。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面应用，按全局热键后语音输入，在设备本地用 NVID
 
 ## 能力要点
 
-- 本地转录（Parakeet）+ 本地清理（Granite 4.0 Micro），音频与文本不出机器
-- 热键口述后直接粘贴到聚焦窗口，不抢焦点
-- 技术词典与 Always replace 规则保证术语拼写
-- 支持暂停续录、口述片段、按目的地格式化等设置项
+- 端到端本地运行：Parakeet 转写 + Granite 4.0 Micro 清理均在设备上，音频与文本不外传
+- 粘贴到任意聚焦窗口，无需集成、插件或 API key
+- 技术词典、Always replace 规则与口语片段（snippets）支持
+- 提供 Stream Deck 插件、语音命令、按目的地格式化等扩展功能
 
 ## 适用场景
 
-- 向 Claude Code / Codex / Cursor 口述长 prompt，省去打字
-- 邮件、issue、笔记等任意文本框的通用语音听写
-- 录入 pnpm、kubectl 等术语时保持拼写准确
+- 对着终端里的 Claude Code/Codex 口述长提示词，免去打字
+- 向 Cursor/VS Code 聊天框口述需求并自行回车提交
+- 在邮件、笔记、GitHub issue 等任意文本框做通用听写
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Electron 桌面应用，按全局热键后语音输入，在设备本地用 NVID
 
 ## 证据(README 行号)
 
+> L43: Earheart turns that part into talking. Press a global hotkey, say what you
 > L44: want, press it again: your speech is transcribed on-device (NVIDIA Parakeet),
-> L46: backtracking), and **pasted straight into whatever app has focus** — the
-> L207:  telemetry, cloud requirement, or network hop.
+> L50: **Your voice and transcripts stay on your machine**, which matters more for agent prompts than for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "earheart-hq/earheart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-08"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-07 35（+1）
+2026-11-30 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ed16ec23da2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4717241a608f` · [字段定义](../../DATASET.md)*

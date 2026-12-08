@@ -43,13 +43,13 @@ chat.md 是一个 Visual Studio Code 扩展，将 AI 对话以 .chat.md 纯文�
 
 ```mermaid
 xychart-beta
-    title "rusiaaman/chat.md 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 157 --> 160
-    line [159, 158, 158]
+    title "rusiaaman/chat.md 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 157 --> 159
+    line [158, 158]
 ```
 
-2026-11-07 159 → 2026-12-07 158（-1）
+2026-11-08 158 → 2026-12-08 158（+0）
 
 
 ---

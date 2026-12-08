@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikenguyen13/data_analysis 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 98 --> 102
-    line [99, 101, 101]
+    title "mikenguyen13/data_analysis 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 100 --> 102
+    line [101, 101]
 ```
 
-2026-11-07 99 → 2026-12-07 101（+2）
+2026-11-08 101 → 2026-12-08 101（+0）
 
 
 ---

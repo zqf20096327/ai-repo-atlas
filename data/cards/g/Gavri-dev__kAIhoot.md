@@ -44,13 +44,13 @@ Chrome MV3 浏览器扩展：加入 Kahoot 游戏后拦截浏览器与服务器�
 
 ```mermaid
 xychart-beta
-    title "Gavri-dev/kAIhoot 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    title "Gavri-dev/kAIhoot 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-07 12 → 2026-12-07 14（+2）
+2026-11-08 14 → 2026-12-08 14（+0）
 
 
 ---

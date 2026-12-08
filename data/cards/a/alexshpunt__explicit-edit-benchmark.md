@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexshpunt/explicit-edit-benchmark 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 37 --> 41
-    line [40, 39, 38, 39, 39]
+    title "alexshpunt/explicit-edit-benchmark 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 37 --> 40
+    line [39, 38, 39, 39]
 ```
 
-2026-11-07 40 → 2026-12-07 39（-1）
+2026-11-08 39 → 2026-12-08 39（+0）
 
 
 ---

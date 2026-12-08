@@ -41,6 +41,18 @@ Windows 托盘应用：按全局热键 Ctrl+Alt+V 在光标处弹出提示词库
 > L113: **Why not PowerToys Advanced Paste?** It runs a model over your clipboard,
 > L145: - **Windows only, for now.** A macOS port is planned, with no date yet; it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bekalpaslan/promptline 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-07 15 → 2026-12-08 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f60db75efbfd` · [字段定义](../../DATASET.md)*

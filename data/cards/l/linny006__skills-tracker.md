@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/skills-tracker) · 个人维护 · 中文 README
 
-**每15分钟追踪 GitHub 新增 'skills' 仓库的自动更新清单**
+**实时追踪 GitHub 上新增 'skills' 仓库的自动化榜单**
 
-由 GitHub Actions 定时任务驱动的实时追踪仓库：每 15 分钟通过 GitHub Search API 搜索名为 'skills' 的新仓库，采集星标数、语言、更新时间与描述，重写条目表格；条目随上游变化新增或移除。面向开发者、投资者与研究者，用于观察 AI agent 技能生态的命名趋势。README 提供英/中/日/韩/西/葡多语言版本，当前收录约百条条目。
+通过 GitHub Actions 定时任务每 15 分钟调用 GitHub Search API，扫描名称含 'skills' 的新仓库，采集 star 数、语言构成与元数据，自动重写 README 中的条目表格，用于观察 AI agent 技能生态的命名趋势。面向开发者、投资者与研究者。数据每次提交对应上游真实变更（新增/移除条目）。README 提供多语言版本，追踪机制依赖 GitHub Search API，未提供安装或运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- GitHub Actions cron 每 15 分钟自动更新
-- 数据来源为 GitHub Search API，每次提交对应上游真实变化
-- 条目含星标数、语言、更新时间与描述，过期项自动移除
-- 提供六种语言的 README
+- GitHub Actions 每 15 分钟自动更新榜单
+- 数据来源为 GitHub Search API，每次提交对应真实数据变更
+- 多语言 README（英/中/日/韩/西/葡）
 
 ## 适用场景
 
-- 发现新出现的 AI agent skills 仓库
-- 跟踪 agent 技能生态的命名与增长趋势
-- 按星标和语言筛选值得关注的技能库
+- 观察 AI agent 技能仓库的命名与热度趋势
+- 发现新出现的 Claude Code / Codex 技能仓库
+- 研究 agent 技能生态的研究者与投资者获取数据
 
 ## 场景标签
 
@@ -44,14 +43,14 @@
 
 ```mermaid
 xychart-beta
-    title "linny006/skills-tracker 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 25 --> 33
-    line [26, 31, 32, 31, 32, 32]
+    title "linny006/skills-tracker 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 31, 32, 32]
 ```
 
-2026-11-07 26 → 2026-12-07 32（+6）
+2026-11-08 31 → 2026-12-08 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `434432de35ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `21510dc18394` · [字段定义](../../DATASET.md)*

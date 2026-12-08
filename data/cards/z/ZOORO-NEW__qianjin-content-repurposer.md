@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZOORO-NEW/qianjin-content-repurposer 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 15 --> 21
-    line [16, 20, 19, 20, 20]
+    title "ZOORO-NEW/qianjin-content-repurposer 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 18 --> 21
+    line [20, 19, 20, 20]
 ```
 
-2026-11-07 16 → 2026-12-07 20（+4）
+2026-11-08 20 → 2026-12-08 20（+0）
 
 
 ---

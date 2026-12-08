@@ -45,13 +45,13 @@ SIB（瑞士生物信息学研究所）的 PyTorch 短期实操课程仓库：�
 
 ```mermaid
 xychart-beta
-    title "sib-swiss/pytorch-practical-training 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    title "sib-swiss/pytorch-practical-training 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 38 --> 41
+    line [39, 40, 40]
 ```
 
-2026-11-07 38 → 2026-12-07 40（+2）
+2026-11-08 39 → 2026-12-08 40（+1）
 
 
 ---

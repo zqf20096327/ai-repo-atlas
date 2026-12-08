@@ -42,6 +42,18 @@
 > L24: |🔍 **SHAP Integration**|Deep insights into model behavior using SHAP (SHapley Additive exPlanations).|
 > L56: To use LLM-powered explanations, you need to set up the following environment variable:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ombhojane/explainableai 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-07 27 → 2026-12-08 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `977716a88515` · [字段定义](../../DATASET.md)*

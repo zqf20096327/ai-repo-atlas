@@ -44,13 +44,13 @@ Model Context Protocol 服务器的策展清单：收录官方参考实现与社
 
 ```mermaid
 xychart-beta
-    title "JustInCache/awesome-mcp-collection 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 21, 21]
+    title "JustInCache/awesome-mcp-collection 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-22", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 21, 21]
 ```
 
-2026-11-07 17 → 2026-12-07 21（+4）
+2026-11-08 18 → 2026-12-08 21（+3）
 
 
 ---

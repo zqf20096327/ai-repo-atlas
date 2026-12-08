@@ -42,6 +42,18 @@
 > L91:   or SIP        system)     think  (Ollama LLM + tools) ──► PostgreSQL ◄── Dashboard (owners, admin)
 > L95: Everything is open source and runs on your own server. No paid AI APIs.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sthunaivi-ai/thunaivi-voice-ai 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-07 8 → 2026-12-08 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1421928ac281` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/huyedits/Symbio) · 个人维护
 
-**Mac 本地自微调 AI agent：从纠错中学习并回滚变差的 LoRA**
+**在 Mac 本地自我微调的 AI agent，把纠正变为训练样本并自动回滚退化结果**
 
-面向 Mac 用户的本地 AI agent，围绕 MLX 本地模型运行，无云端推理。核心机制：自动收集用户纠错与工具失败后的成功恢复作为训练数据，积累后执行小规模 LoRA 微调并热加载适配器；以 golden set 做回归评估，变差则自动回滚。附带可学习技能（Markdown 流程训练专用 worker 适配器）、本地记忆与 RAG、网页研究、浏览器与 macOS 无障碍 API 桌面控制、Telegram 网关、Mixture of Agents、权限门控，以及训练过程可视化桌面宠物。仅支持 macOS。
+运行于 Apple silicon Mac 的本地 agent：检测用户对回答的纠正，转为训练样本，累积后在本地执行 LoRA 微调；每次微调前有 golden-set 基线与内存预检，微调后重新评分，回归即自动回滚适配器。工具含沙箱 shell/Python、浏览器、桌面控制、文件与定时任务，发送/删除类操作需用户批准。数据与权重保留在本机，无云推理。限制：仅支持 Apple silicon（树内 CUDA 后端未实测），14B 模型需 24GB 内存，沙箱非安全边界，单人项目且许多功能为实验性。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纠错与工具恢复自动转为训练数据并执行 LoRA 微调，基座模型冻结
-- golden set 回归保护：变差的微调自动回滚
-- 通过 macOS 无障碍 API 读取窗口控件树执行桌面操作，无需视觉模型
-- LoRA 训练过程以桌面宠物实时可视化（鱼干=训练步、尾巴=loss）
+- 纠正→训练样本→LoRA 微调→回归检测→自动回滚的完整本地训练闭环
+- 技能系统：Markdown 写流程，训练专属 worker 适配器，三方对比评估
+- 失败工具调用后的成功恢复也被捕获为训练样本
+- 适配器 Merkle 根密封校验，OOM 可恢复日志等训练安全机制
 
 ## 适用场景
 
-- 让常驻本机的 agent 从我的纠错中持续学习而不膨胀系统提示词
-- 在 Mac 上自动完成浏览、桌面操作、笔记与研究等任务
-- 通过 Telegram 从手机使用本地实例
+- 让本地 agent 通过我的日常纠正持续改进
+- 为特定任务训练专属技能适配器并量化对比
+- 在无云依赖、无遥测的环境下运行个人自动化 agent
 
 ## 场景标签
 
-`微调` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`微调` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L35: Corrections and successful tool recoveries are automatically collected as training examples. Once enough examples a
-> L5: > Runs on your Mac. Remembers what matters. Learns new skills. Fine-tunes itself with LoRA. No cloud inference. No s
-> L64: * **No API required for inference** — the default architecture is designed around local models.
+> L3: **A local agent that fine-tunes itself on your corrections — and rolls back the runs that made it worse.**
+> L25: Symbio turns corrections into training data. When enough pile up, it runs a
+> L30: you correct it ─► mistake note ─► training sample ─► LoRA fine-tune
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huyedits/Symbio 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fb62ef5ca2dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fe6ecdde10b5` · [字段定义](../../DATASET.md)*

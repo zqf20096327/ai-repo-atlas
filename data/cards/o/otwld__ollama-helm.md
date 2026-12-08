@@ -44,13 +44,13 @@ OTWLD 维护的社区 Helm chart，用于在 Kubernetes 集群中部署 Ollama �
 
 ```mermaid
 xychart-beta
-    title "otwld/ollama-helm 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
-    y-axis "stars" 593 --> 597
-    line [594, 595, 596, 596]
+    title "otwld/ollama-helm 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
+    y-axis "stars" 594 --> 597
+    line [595, 596, 596]
 ```
 
-2026-11-07 594 → 2026-12-07 596（+2）
+2026-11-08 595 → 2026-12-08 596（+1）
 
 
 ---

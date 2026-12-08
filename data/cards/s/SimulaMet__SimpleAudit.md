@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SimulaMet/SimpleAudit) · 组织维护
 
-**本地优先的多语言 AI 安全审计与红队测试框架**
+**对 AI 系统做对抗性红队审计与安全评分的本地框架**
 
-由 Simula/SimulaMet 与挪威卫生署合作开发的 AI 安全审计框架，通过对抗性探测场景对 AI 系统做多语言审计与红队测试，默认支持本地运行的开源模型（无需 API），也可选评估 API 托管模型。提供 LLM 法官裁决、重复运行稳定性分析（熵/一致性阈值）、adaptive_reruns 预算重跑、judge 鲁棒性检查（提示词变体、法官交换、转录扰动）与 rejudge 复评等机制，配套 SimpleAudit Studio 网页界面。以 pip 包发布，要求 Python 3.11+。
+Simula/SimulaMet 与挪威卫生局合作的 AI 安全审计框架，通过对抗性探测对模型做多语言审计与红队测试，支持本地开源模型（无需 API），也可选调用 API 托管模型做评估。内置实验机制：跨模型场景包对比、多次重复测判定稳定性（熵/序数离散度）、仅对脆弱场景的自适应重跑，以及对已存对话记录的裁判鲁棒性检查（换提示词、换裁判、转录扰动、重判）。经 PyPI 安装，另提供 SimpleAudit Studio 网页界面与在线演示。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 对抗性探测场景审计与红队测试，本地优先、默认不收集用户数据
-- 稳定性分析：归一化熵、一致率、脆弱场景标记（阈值 60%）
-- judge 鲁棒性检查：reframing、法官交换、转录扰动（道歉/免责/权威声明等 5 种）、rejudge 复评
-- SimpleAudit Studio 网页 UI 用于构建场景、运行审计与结果对比
+- 本地优先运行开源模型，默认不收集或传输用户数据
+- 重复审计的稳定性分析：熵、序数离散度与 fragile 标记
+- adaptive_reruns 仅对脆弱场景追加重跑，可断点续跑
+- 裁判鲁棒性检查：PromptVariant、换裁判重判与转录扰动变体
 
 ## 适用场景
 
-- 对自研或第三方 AI 系统做安全红队测试
-- 同一场景包跨多个模型运行对比审计结果
-- 核验 LLM 法官裁决的稳定性，识别脆弱结论
+- 上线前对自建 AI 系统做红队安全审计
+- 跨多个模型运行同一场景包并比较审计结果
+- 检验 LLM 裁判打分是否随措辞/裁判模型漂移
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`模型评测` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L9: **Lightweight AI Safety Auditing Framework**
 > L13: SimpleAudit is a simple, extensible, local-first framework for multilingual auditing and red-teaming of AI systems 
-> L66: Run the same scenario pack across multiple models and compare results.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "SimulaMet/SimpleAudit 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 28 --> 36
-    line [29, 31, 32, 33, 34, 35, 35]
+    title "SimulaMet/SimpleAudit 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-07 29 → 2026-12-07 35（+6）
+2026-11-08 31 → 2026-12-08 35（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `71648bc7fa0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `66111d47e9aa` · [字段定义](../../DATASET.md)*

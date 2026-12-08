@@ -44,13 +44,13 @@ JSUnpack 是基于 AI 的 JavaScript 反编译与分析工具，面向需要理�
 
 ```mermaid
 xychart-beta
-    title "zhongguagua/ai-code-decompile 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 131 --> 140
-    line [139, 132, 134, 134]
+    title "zhongguagua/ai-code-decompile 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 131 --> 135
+    line [132, 134, 134]
 ```
 
-2026-11-07 139 → 2026-12-07 134（-5）
+2026-11-08 132 → 2026-12-08 134（+2）
 
 
 ---

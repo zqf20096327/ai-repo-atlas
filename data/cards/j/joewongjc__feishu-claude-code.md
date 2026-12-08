@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joewongjc/feishu-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 166 --> 170
-    line [169, 167, 167]
+    title "joewongjc/feishu-claude-code 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 166 --> 168
+    line [167, 167]
 ```
 
-2026-11-07 169 → 2026-12-07 167（-2）
+2026-11-08 167 → 2026-12-08 167（+0）
 
 
 ---

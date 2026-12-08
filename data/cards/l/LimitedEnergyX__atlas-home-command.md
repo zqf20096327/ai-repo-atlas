@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LimitedEnergyX/atlas-home-command 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-07"]
+    title "LimitedEnergyX/atlas-home-command 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-07", "2026-12-08"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-07 10（+1）
+2026-10-18 9 → 2026-12-08 10（+1）
 
 
 ---

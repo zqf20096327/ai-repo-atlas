@@ -43,13 +43,13 @@ Engine 是一个开源的 LLM 驱动软件工程师命令行工具，模型无�
 
 ```mermaid
 xychart-beta
-    title "Engine-Labs/engine-core 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 143 --> 146
-    line [144, 145, 145]
+    title "Engine-Labs/engine-core 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 144 --> 146
+    line [145, 145]
 ```
 
-2026-11-07 144 → 2026-12-07 145（+1）
+2026-11-08 145 → 2026-12-08 145（+0）
 
 
 ---

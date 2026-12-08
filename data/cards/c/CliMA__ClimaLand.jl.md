@@ -45,13 +45,13 @@ CliMA 地球系统模型的陆面分量代码库，以 Julia 编写，可单独�
 
 ```mermaid
 xychart-beta
-    title "CliMA/ClimaLand.jl 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    title "CliMA/ClimaLand.jl 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-07 73 → 2026-12-07 74（+1）
+2026-11-08 74 → 2026-12-08 74（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L18: The field of Large Language Models is moving fast. This repository provides a structured path to not just keep up, 
 > L22: ## 🧭 The 28-Day Learning Path
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JawherKl/llm-foundations 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-07 48 → 2026-12-08 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2bf4e3ba2f0b` · [字段定义](../../DATASET.md)*

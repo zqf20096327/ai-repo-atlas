@@ -2,9 +2,9 @@
 
 ⭐ 36 · Dockerfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/b-data/jupyterlab-r-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/r-project/docker-stack) · 组织维护
 
-**多架构 JupyterLab R 语言 Docker 镜像栈，面向数据科学开发**
+**面向 R 用户的 JupyterLab 多架构 Docker 镜像栈**
 
-提供 base→tidyverse→verse→geospatial→qgisprocess 五层构建链的 JupyterLab R Docker 镜像，支持 linux/amd64 与 linux/arm64/v8，可在 Apple M 系列 Docker Desktop 上运行。镜像内置 R、code-server（Code - OSS）、Git、RStudio（4.4.0+）、Pandoc、Quarto、TinyTeX 等工具；另提供 devtools/docker 等子标签组合。镜像从 GitLab Container Registry 拉取或本地 docker build，需预装 Docker；CUDA 加速版本在另一仓库。
+提供一组多架构（linux/amd64、linux/arm64/v8）JupyterLab R Docker 镜像，按 base→tidyverse→verse→geospatial→qgisprocess 构建链分层，镜像内置 code-server、RStudio、Git/Git LFS、Quarto、TinyTeX、QGIS 等工具；另有 CUDA 基础的 GPU 加速镜像变体。目标用户是需要容器化 R 开发环境的数据科学工作者。安装依赖 Docker，可自建镜像或从项目 GitLab Container Registry 拉取运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
+- 多架构镜像支持 linux/amd64 与 linux/arm64/v8，可运行于 Apple M 系列
 - 五层镜像构建链：base→tidyverse→verse→geospatial→qgisprocess
-- 多架构支持 linux/amd64 与 linux/arm64/v8（含 Apple M 系列）
-- 内置 code-server、RStudio、Git、Quarto、TinyTeX 等工具
-- 提供 devtools/docker/root 等子标签组合与 Podman rootless 用法
+- 镜像内置 code-server（浏览器版 Code - OSS）与 RStudio 双 IDE
+- 提供 root/devtools/docker 等多种 subtag 变体与 Podman rootless 运行方式
 
 ## 适用场景
 
-- 用容器快速搭建 R 数据科学开发环境
-- 在 ARM 设备（含 Apple M 系列）上运行 JupyterLab R 环境
-- 需要 code-server 或 RStudio 的浏览器端 IDE 环境
+- 用 Docker 快速获得带 tidyverse/geospatial 工具链的 JupyterLab 环境
+- 在 Apple Silicon 或 ARM 设备上运行容器化 R 开发环境
+- 需要浏览器内 code-server 与 RStudio 并存的数据科学工作台
 
 ## 场景标签
 
- · 领域:数据科学/开发环境
+ · 领域:开发环境/数据科学工具链
 
 ## 证据(README 行号)
 
+> L8: Multi-arch (`linux/amd64`, `linux/arm64/v8`) docker images:
 > L33: * **JupyterLab**: A web-based interactive development environment for Jupyter
-> L34:  notebooks, code, and data. The images include
-> L54:  * **R**: A language and environment for statistical computing and graphics.
+> L283: * jupyter/docker-stacks
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-r-docker-stack 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-07 36 → 2026-12-07 36（+0）
+2026-11-08 36 → 2026-12-08 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `75c23b5a93df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `f564eddfb34d` · [字段定义](../../DATASET.md)*

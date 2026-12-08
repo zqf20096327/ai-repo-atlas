@@ -41,6 +41,18 @@
 > L12: - **Serving engines**: llama.cpp `llama-server` · NInfer · TabbyAPI (ExLlamaV3) · oMLX (Apple Silicon MLX)
 > L18: dsh plugin --profile web add github:Yunado/dsh-qwen-local-qol#v0.3.10
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yunado/dsh-qwen-local-qol 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-07 29 → 2026-12-08 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `be662cc7f294` · [字段定义](../../DATASET.md)*

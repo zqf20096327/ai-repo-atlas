@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "berkaygediz/SolidWriting 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 38 --> 46
-    line [39, 45, 45]
+    title "berkaygediz/SolidWriting 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-07 39 → 2026-12-07 45（+6）
+2026-11-08 45 → 2026-12-08 45（+0）
 
 
 ---

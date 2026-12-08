@@ -45,13 +45,13 @@ NVIDIA 维护的 Python ETL 工具包，用于在 CAE、气象/气候、分子�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/physicsnemo-curator 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-07"]
+    title "NVIDIA/physicsnemo-curator 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07", "2026-12-08"]
     y-axis "stars" 65 --> 69
-    line [66, 67, 68]
+    line [66, 67, 68, 68]
 ```
 
-2026-11-06 66 → 2026-12-07 68（+2）
+2026-11-07 66 → 2026-12-08 68（+2）
 
 
 ---

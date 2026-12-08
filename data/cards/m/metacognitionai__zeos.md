@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/metacognitionai/zeos) · [官网](https://github.com/metacognitionai/zeos/tree/main/docs/ProjectDescription) · 组织维护
 
-**面向 LLM 任务的类操作系统内核：优先级抢占调度与确定性重放**
+**给 LLM 任务提供内核级调度与确定性回放的 transformer 操作系统**
 
-将实时操作系统的编程范式应用于 transformer 驱动系统：以任务描述符层级组织 LLM 作业，由内核执行优先级抢占式调度（在 token 边界内切换），管道提供数据流与阻塞调度，中断驱动切换，并保存挂起作业状态以支持恢复；恢复时注入世界变化 diff。内容携带来源环标，效果在管道边界做能力检查，将提示注入纳入受管故障类别。以 Python 包与源码方式提供，演示可接 Claude API 或本地 llama.cpp Qwen。作者声明为初始版本，API 与日志格式可能变化。
+ZEOS 以实时操作系统的结构来编排由 transformer 驱动的复杂系统：任务描述符层级由内核调度，中断驱动抢占式切换（在一个 token 边界内发生），管道同时承担数据流与阻塞式调度，挂起任务栈支持恢复；恢复时内核注入世界变化的 diff。文本内容携带来源环级别，效果在管道边界做能力检查，将提示注入归为受管理的故障类别。初始版本覆盖 jobs、interrupts 和 pipes，公开 API 与日志格式可能在版本间变化。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 内核负责优先级抢占调度，作业阻塞于管道而非轮询
-- 挂起状态栈与恢复时注入世界变化 diff
-- 提示注入作为受管故障类：来源环标与管道边界能力检查
-- 演示可接 Claude API 或本地 llama.cpp，内核无法区分后端
+- 内核负责优先级抢占调度，任务阻塞于管道且零成本轮询
+- 文本携带来源环，管道边界做能力检查以管理提示注入
+- 每次执行逐行记录日志事件（journal），支持确定性回放
+- 内核与具体模型解耦：Claude API 与本地 llama.cpp 可互换
 
 ## 适用场景
 
-- 为多 LLM 作业构建抢占式调度与中断响应系统
-- 构建需要挂起/恢复且保持世界一致性的 agent 系统
-- 以结构化机制而非拒绝策略应对恶意指令
+- 用优先级抢占方式编排多个 LLM 代理任务的实时协作
+- 需要逐事件日志与可复现行为的 LLM 程序开发
+- 研究结构性防御提示注入的机制
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: ZEOS programs complex, real-time, transformer-mediated systems the way real-time
+> L10: operating systems are programmed: a hierarchy of task descriptors scheduled by a
 > L23: - **Scheduling belongs to a kernel, not the model** -- jobs block on pipes at zero
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "metacognitionai/zeos 星数(近 8 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 23 --> 33
-    line [24, 27, 28, 29, 30, 31, 32, 32]
+    title "metacognitionai/zeos 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 26 --> 33
+    line [27, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-07 24 → 2026-12-07 32（+8）
+2026-11-08 27 → 2026-12-08 32（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `5561c768edde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `78db46bf2374` · [字段定义](../../DATASET.md)*

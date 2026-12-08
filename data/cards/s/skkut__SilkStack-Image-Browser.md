@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
 
-**本地浏览与整理 ComfyUI 等 AI 生成图片的桌面浏览器**
+**本地浏览与整理 ComfyUI 生成图像的管理器**
 
-基于 Electron/React 的本地图片浏览器，扫描文件夹并解析 ComfyUI、Automatic1111 等工具写入的元数据，支持按 prompt、模型、采样器等搜索过滤、自动监视输出目录、相似图堆叠、拖拽回 ComfyUI 加载工作流。它是 Image MetaHub v0.13.0 的 fork。语义搜索、AI 自动打标、相似度堆叠等 AI 功能属付费模块，经 WebGPU 在本地 GPU 运行，且该模块不包含在本仓库中，开源构建为纯图片浏览器。
+面向本地浏览 AI 生成图像的桌面应用，是 Image MetaHub v0.13.0 的 fork。扫描本地文件夹并解析 ComfyUI、Automatic1111 的元数据，支持按 prompt、模型、steps、CFG、sampler、seed 等字段搜索过滤，提供自适应网格、相册、相似图聚类堆叠、双图对比擦除、拖拽图片到 ComfyUI 载入工作流。AI 功能（语义搜索、自动打标、相似堆叠）为付费部分，通过本地 GPU 上的 WebGPU 运行，不上传数据。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 解析 ComfyUI/Automatic1111 元数据，按 prompt、模型、seed、CFG 等搜索过滤
-- Auto-Watch 实时监视生成输出目录，可拖拽图片回 ComfyUI 加载工作流
-- AI 功能（语义搜索、自动打标、相似度堆叠）付费且经 WebGPU 全本地运行，模块不在本仓库
-- 开源构建不含 AI 模块，作为纯本地图片浏览器编译运行
+- 解析 ComfyUI 与 Automatic1111 元数据，按模型、CFG、sampler、seed 等过滤
+- 基于本地嵌入模型的语义搜索与跨语言查询（Qwen3-Embedding 或 Arctic Embed）
+- 本地 LLM 自动生成最多 15 个标签及同义词
+- 向量相似度聚类堆叠，附 prompt 差异高亮
 
 ## 适用场景
 
-- 本地管理和检索 ComfyUI/A1111 生成的大量图片
-- 生成过程中实时监视输出文件夹并按提示词找图
-- 把相似生成结果堆叠分组并高亮 prompt 差异（付费功能）
+- 本地整理与检索 ComfyUI 生成的图片库
+- 按语义描述找回记不清 prompt 的图片
+- 挑选同主题生成的相似图做 LoRA 训练集
+- 拖拽图片到 ComfyUI 自动载入工作流
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **SilkStack Image Browser** is a **local image browser and manager** focused on viewing AI-generated images.
-> L115: > **Note:** the `ai-intelligence` module (semantic search, auto-tagging, vector similarity) is *not* part of this 
+> L25: - **AI features (premium)** - semantic search, AI auto-tagging and similarity stacks, all running **fully locally**
+> L47: The AI features are the premium part of SilkStack. They are unlocked with a license key in **Settings → License** -
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "skkut/SilkStack-Image-Browser 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 31 --> 37
-    line [32, 34, 35, 36, 36]
+    title "skkut/SilkStack-Image-Browser 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 36]
 ```
 
-2026-11-07 32 → 2026-12-07 36（+4）
+2026-11-08 34 → 2026-12-08 36（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `145b273c57d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b4a32509fcae` · [字段定义](../../DATASET.md)*

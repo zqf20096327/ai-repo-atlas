@@ -44,13 +44,13 @@ ggml-easy 是一个 header-only 的 C++ 库，封装 GGML（llama.cpp 所用的�
 
 ```mermaid
 xychart-beta
-    title "ngxson/ggml-easy 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
+    title "ngxson/ggml-easy 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 47 --> 50
-    line [48, 49, 48, 48]
+    line [49, 48, 48]
 ```
 
-2026-11-07 48 → 2026-12-07 48（+0）
+2026-11-08 49 → 2026-12-08 48（-1）
 
 
 ---

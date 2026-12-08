@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YouMind-OpenLab/awesome-grok-imagine-prompts 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-07"]
-    y-axis "stars" 56 --> 63
-    line [57, 59, 60, 61, 62, 62]
+    title "YouMind-OpenLab/awesome-grok-imagine-prompts 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-08"]
+    y-axis "stars" 58 --> 63
+    line [59, 60, 61, 62, 62]
 ```
 
-2026-11-07 57 → 2026-12-07 62（+5）
+2026-11-08 59 → 2026-12-08 62（+3）
 
 
 ---

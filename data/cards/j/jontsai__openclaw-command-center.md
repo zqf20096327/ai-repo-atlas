@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jontsai/openclaw-command-center 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 246 --> 251
-    line [247, 249, 250, 250]
+    title "jontsai/openclaw-command-center 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 248 --> 251
+    line [249, 250, 250]
 ```
 
-2026-11-07 247 → 2026-12-07 250（+3）
+2026-11-08 249 → 2026-12-08 250（+1）
 
 
 ---

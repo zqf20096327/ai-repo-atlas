@@ -44,13 +44,13 @@ Python 桌面应用（PyQt5 GUI），通过 MQL4/Files 目录的 .txt 文件桥�
 
 ```mermaid
 xychart-beta
-    title "toki-plus/ai-trader-for-mt4 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "toki-plus/ai-trader-for-mt4 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 29 --> 32
+    line [30, 31, 31]
 ```
 
-2026-11-07 29 → 2026-12-07 31（+2）
+2026-11-08 30 → 2026-12-08 31（+1）
 
 
 ---

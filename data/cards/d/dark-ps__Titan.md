@@ -41,6 +41,18 @@ Python 应用，内置本地 Web 服务器与浏览器界面，从终端工具 P
 > L42: |Model connections|Built-in model entries, OpenAI-compatible providers, Anthropic Messages API providers, Ollama, L
 > L44: |Agent extensions|Built-in Python tools, editable custom tools, reusable skills and MCP servers|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dark-ps/Titan 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-07 22 → 2026-12-08 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `f1bec774f31c` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eduardo-de-bastiani/slideshow-skill 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "eduardo-de-bastiani/slideshow-skill 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 18 --> 39
-    line [19, 38]
+    line [19, 38, 38]
 ```
 
-2026-12-06 19 → 2026-12-07 38（+19）
+2026-12-06 19 → 2026-12-08 38（+19）
 
 
 ---

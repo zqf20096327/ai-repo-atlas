@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "vectordbz/vectordbz 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 270 --> 276
-    line [271, 275, 275]
+    title "vectordbz/vectordbz 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 274 --> 276
+    line [275, 275]
 ```
 
-2026-11-07 271 → 2026-12-07 275（+4）
+2026-11-08 275 → 2026-12-08 275（+0）
 
 
 ---

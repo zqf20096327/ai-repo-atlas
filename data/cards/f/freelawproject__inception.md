@@ -45,13 +45,13 @@ FreeLaw Project 维护的 FastAPI 微服务，基于 SentenceTransformers 模型
 
 ```mermaid
 xychart-beta
-    title "freelawproject/inception 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 63 --> 69
-    line [64, 65, 66, 67, 68, 68]
+    title "freelawproject/inception 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 67, 68, 68]
 ```
 
-2026-11-07 64 → 2026-12-07 68（+4）
+2026-11-08 65 → 2026-12-08 68（+3）
 
 
 ---

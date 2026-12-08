@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tshmieldev/sharp) · 个人维护
 
-**用自选 LLM 按自然语言规则过滤 X 时间线的浏览器扩展**
+**浏览器扩展：按你的一句话标准用 LLM 过滤 X 时间线**
 
-面向 X 用户的 Chrome/Firefox 浏览器扩展：用户用自然语言描述想看或不想看的内容，决策模型对每条帖子打分，配合滑杆将帖子折叠为隐藏行。支持按作者规则、屏蔽词预过滤、纠错示例反馈给模型；可经 OpenRouter、Vercel AI Gateway 或 TypeSafe AI 接入分类器，也可改用 OpenAI、Anthropic 或 OpenAI 兼容端点的对话模型。无账户无服务器，API key 存于浏览器直连提供商。另含 YouTube Shorts 隐藏、灰度显示等无模型功能。Firefox 需 140 或更新版本。
+Chrome/Firefox 扩展，用自然语言描述想看或不想看的内容，由分类模型对每条帖子打分并按滑块阈值折叠进 Hidden 行。支持按作者豁免/隐藏规则、模型前拦截的屏蔽词、用错误标注示例纠正模型、未判定帖子先占位防跳动；分类模型经 OpenRouter/Vercel AI Gateway/TypeSafe AI 访问，也可换任意聊天模型。无自有服务器与账号，API key 存本地、直接向提供商付费。安装走应用商店或 Bun 源码构建。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 自然语言描述过滤规则，模型对每条帖子打分并按滑杆隐藏
-- 支持 OpenRouter/Vercel AI Gateway/TypeSafe AI 分类器及任意对话模型（含 OpenAI 兼容端点）
-- 纠错反馈作为 few-shot 示例送入模型，可按作者设置规则
-- 无账户无服务器，API key 仅存于浏览器
+- 自然语言定义过滤规则，分类模型逐帖打分并给出置信度
+- 近阈值帖子置于着色横幅后，阈值可调
+- 标注纠正作为示例回传模型；可同步告知 X 不感兴趣
+- 图片仅在文字存疑时先转为文字描述再判定
 
 ## 适用场景
 
-- 过滤 X 时间线上的加密货币宣传、钓鱼互动类内容
-- 只保留特定主题（如软件工程）相关的帖子
-- 隐藏 YouTube Shorts 与评论区、降低界面色彩干扰
+- 隐藏 X 时间线上的加密币推销和钓鱼贴
+- 只保留软件工程相关内容
+- 给 YouTube 做 Shorts/缩略图/灰度等降噪（不依赖模型）
 
 ## 场景标签
 
- · 领域:浏览器扩展/社交媒体工具
+ · 领域:效率/内容过滤工具
 
 ## 证据(README 行号)
 
 > L5: Filter your X timeline with an AI model you choose and pay for directly.
 > L39: - **A classifier by default.** A decision model scores every post: fast, nearly
+> L41:  you set where the lines fall. Reach it through OpenRouter, Vercel AI Gateway or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tshmieldev/sharp 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-08"]
     y-axis "stars" 31 --> 36
     line [32, 33, 34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-07 35（+3）
+2026-11-08 32 → 2026-12-08 35（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `45d761b30883` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `28feb8273f01` · [字段定义](../../DATASET.md)*

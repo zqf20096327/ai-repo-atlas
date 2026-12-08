@@ -44,13 +44,13 @@ IEEE TGRS 2024 论文（ESI 高被引）的 PyTorch 官方实现。面向无监�
 
 ```mermaid
 xychart-beta
-    title "DegangWang97/IEEE_TGRS_DirectNet 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "DegangWang97/IEEE_TGRS_DirectNet 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-07 14 → 2026-12-07 15（+1）
+2026-11-08 15 → 2026-12-08 15（+0）
 
 
 ---

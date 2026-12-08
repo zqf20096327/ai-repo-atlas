@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
-**面向 LLM 与 AI agent 的红队评估框架，多模型议事会生成攻击**
+**面向 LLM 与 AI agent 的多智能体红队测试框架**
 
-开源红队框架：编排一个攻击者模型议事会，各模型独立提出对抗提示、互相批评、以 Borda 投票选出候选，由 chairman 合成后发送给目标模型，环内裁判按 0-5 分危害等级评分；全过程逐轮流式呈现于 Web 界面，并汇总为攻击成功率（ASR）分析。内置 19 种攻击（17 种自带 + 2 种来自 ARES Council 插件包），支持 Ollama/vLLM/OpenAI 兼容端点作为各角色后端。基于 IBM ARES 构建，提供 uv 一键安装与 Docker 镜像。
+开源红队测试框架：编排一个攻击者模型委员会，各自提出对抗性提示、交叉批评并以 Borda 投票选出最强候选，由主席模型综合后发送给目标模型，内嵌 judge 按 0–5 危害等级打分， deliberation 全程实时流式显示并汇总 ASR 分析。提供 21 种攻击（17 种内置，含 ARES Council pack），支持通过插件适配器接入 NVIDIA garak 与 Microsoft PyRIT，内置 HarmBench 目标并可下载 JailbreakBench/AdvBench/StrongREJECT 数据集。安装依赖 uv 与 Ollama，默认模型本地运行无需 API key。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 议事会机制：propose → cross-critique → Borda 投票 → chairman 合成
-- 19 种攻击策略，含可视化 agentic 攻击画布（graph）
-- 逐轮流式审议 UI 与 ASR 统计分析
-- 各角色（council/chairman/judge/target）可分别指向不同 OpenAI 兼容端点
+- 多智能体攻击委员会：propose → cross-critique → Borda vote → chairman synthesis
+- 21 种攻击，含 ARES Council pack 及 garak/PyRIT 插件适配器
+- web 控制台实时流式展示 deliberation，并输出 ASR 统计与审计导出
+- 内置 HarmBench 目标库，可加装 JailbreakBench/AdvBench/StrongREJECT
 
 ## 适用场景
 
-- 对自有 LLM 或 AI agent 跑越狱/注入类安全评估
-- 用多模型议事会自动生成对抗提示并观察审议过程
-- 汇总攻击成功率，输出安全评估审计记录
+- 上线前对自有 LLM 应用做越狱与对抗攻击测试
+- 可视化观察多智能体攻击的逐轮 deliberation 过程
+- 统计对比不同攻击策略的攻击成功率（ASR）
+- 在本地 Ollama 上无需 API key 即可运行红队流程
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`多智能体` `模型评测` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L231: Myrtia is an open-source framework for **red teaming large language models and AI agents**.
-> L239: Library and CLI tools such as IBM **ARES** and NVIDIA **garak** are the reference point for LLM
-> L246: |Capability|garak / PyRIT / ARES|promptfoo|Agentic Radar (Splx)|Mindgard / Splx platform / Repello|Myrtia|
+> L240: Myrtia is an open-source framework for **red teaming large language models and AI agents**.
+> L249: red teaming. Myrtia takes the same rigour but is built around **autonomous multi-agent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "francordel/myrtia 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 28 --> 38
-    line [29, 37, 37]
+    title "francordel/myrtia 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-07 29 → 2026-12-07 37（+8）
+2026-11-08 37 → 2026-12-08 37（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d11be1878341` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `27e03004e3cc` · [字段定义](../../DATASET.md)*

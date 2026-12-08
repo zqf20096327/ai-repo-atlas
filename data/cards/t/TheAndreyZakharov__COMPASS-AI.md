@@ -42,6 +42,18 @@
 > L49: - local LLM explanations through Ollama and Qwen;
 > L57: The original project direction is a `TaskEmployeeMatchingNet` neural matching model that predicts the probability o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheAndreyZakharov/COMPASS-AI 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-07 12 → 2026-12-08 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `156af18f33ec` · [字段定义](../../DATASET.md)*

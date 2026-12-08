@@ -1,10 +1,10 @@
 # NosytLabs/openclaw-droid
 
-⭐ 36 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 组织维护
+⭐ 36 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 个人维护
 
-**在 Android Termux 上一键安装 OpenClaw AI 网关的脚本**
+**Android 上通过 Termux 运行 OpenClaw 网关的一键安装器**
 
-基于 Sagar Tamang 的 Bionic Bypass 指南编写的自动化安装脚本：在 Termux 中通过 proot-distro 安装 Ubuntu 容器，容器内安装 curl/git/build-essential、Node.js 22 与 openclaw，并创建 hijack.js 补丁（置空 os.networkInterfaces）绕过系统检测。安装后通过 openclaw 配置向导设置网关（须绑定 127.0.0.1 回环）、LLM 模型及 Telegram/WhatsApp 社交通道，支持语音集成，零 root 运行。面向想在手机上运行本地 LLM 网关的用户。
+将博客指南自动化为单个 shell 脚本的安装器：在 Termux 中安装 proot-distro 与 Ubuntu 容器，再安装 Node.js 22 与 openclaw，并创建 Bionic Bypass（hijack.js 屏蔽网络接口枚举）。用户随后运行 openclaw config 配置网关、LLM 模型与 Telegram/WhatsApp 通道，以 127.0.0.1 回环绑定启动网关。无 Root 要求，README 附 Termux 按键技巧与 dpkg/绑定崩溃排查。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 单条 curl 命令在 Termux 中自动完成 Ubuntu 容器与 OpenClaw 安装
-- Bionic Bypass（hijack.js + NODE_OPTIONS）绕过 Android 环境限制
-- 零 root，基于 Termux + proot-distro 运行
-- 配置向导支持网关绑定、LLM 模型与 Telegram/WhatsApp 配对
+- 单条 curl 命令自动完成 Termux→Ubuntu→Node 22→OpenClaw 全流程
+- Bionic Bypass 劫持 os.networkInterfaces（/root/hijack.js + NODE_OPTIONS）
+- 配置向导支持 Telegram 配对与 WhatsApp 通道接入
+- Termux + proot-distro 运行，无需 Root
 
 ## 适用场景
 
-- 在 Android 手机上部署 OpenClaw AI 网关运行本地 LLM
-- 通过 Telegram/WhatsApp 将手机 LLM 接入社交渠道
-- 无 root 权限的移动设备上搭建 AI agent 环境
+- 在 Android 手机上本地运行 OpenClaw 网关
+- 通过 Telegram 配对在移动端接入 LLM 网关
+- 无 Root 设备上按社区指南自动部署 Node 环境
 
 ## 场景标签
 
-`模型网关` `AI 助手` · 领域:Agent 开发
+ · 领域:移动端开发工具/LLM基础设施
 
 ## 证据(README 行号)
 
 > L5: This installer automates the exact steps from the "Bionic Bypass" guide to run OpenClaw on Android using Termux and 
-> L13: - **Automated Setup**: Installs Node 22, OpenClaw, and the Bionic Bypass automatically.
+> L48: Run the configuration wizard to set up your Gateway, LLM Models, and Social Channels (Telegram/WhatsApp):
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NosytLabs/openclaw-droid 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 35 --> 51
-    line [50, 37, 36, 36]
+    title "NosytLabs/openclaw-droid 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 35 --> 38
+    line [37, 36, 36]
 ```
 
-2026-11-02 50 → 2026-12-07 36（-14）
+2026-11-08 37 → 2026-12-08 36（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `97e651ba9474` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2f9793c73790` · [字段定义](../../DATASET.md)*

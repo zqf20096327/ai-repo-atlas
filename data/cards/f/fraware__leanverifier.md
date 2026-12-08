@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "fraware/leanverifier 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    title "fraware/leanverifier 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-11-07 87 → 2026-12-07 88（+1）
+2026-11-08 88 → 2026-12-08 88（+0）
 
 
 ---

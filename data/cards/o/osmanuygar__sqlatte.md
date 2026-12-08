@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/osmanuygar/sqlatte) · [官网](https://osmanuygar.github.io/sqlatte-docs/) · 个人维护
 
-**面向分析师与 AI agent 的受治数据层：自然语言转 SQL 统一管控**
+**为数据团队提供带治理与审计的自然语言转 SQL 层**
 
-在数据库与用户/AI 代理之间提供治理层：分析师用聊天界面提问，AI 代理通过原生 MCP server（stdio/SSE/Streamable HTTP）接入，所有查询统一经过意图检测→SQL 生成→验证→审计流程。提供短时效 token、字段掩码（hash/partial/redact）、目录/模式级权限限制、多租户与可选 LDAP 认证。含语义层（业务名/JOIN/指标定义）、自动图表与仪表盘、AI 洞察引擎、BigQuery 运维控制台、定时查询与审计日志。LLM 由 Anthropic Claude 提供，Python 3.8+，支持 Trino/BigQuery/Postgres，源码安装运行。
+SQLatte 定位于 AI 代理与分析师之间的治理数据层：人类的聊天查询与 AI 代理的 MCP 调用都经过同一套意图检测→SQL 生成→校验→审计流水线，避免 AI 代理绕过管控。机制包括短期令牌、schema 范围授权、一键撤销、敏感字段掩码（hash/partial/redact）、语义层元数据、仪表盘与定时报告。支持 Trino、BigQuery、Postgres 后端，以 Python 服务形式运行，要求 Python 3.8+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 原生 MCP server，三种传输模式（stdio/SSE/Streamable HTTP）
-- 人与 AI 查询共用同一验证与审计管道，无未审计路径
-- 短时效 token、字段级掩码、一键吊销的凭据隔离机制
-- 语义层、自动图表、AI 洞察与 BigQuery 运维控制台
+- 原生 MCP 服务器：Claude Desktop/Claude Code 等客户端经短期令牌获得受审计的数据访问
+- 人类与 AI 查询走同一校验与审计流水线，无独立未审计路径
+- 敏感字段掩码三策略（SHA-256 hash/部分隐藏/redact），管理面板在线配置
+- BigQuery 运维控制台：成本分析、安全审计、性能诊断与告警
 
 ## 适用场景
 
-- 让分析师用自然语言查询数据仓库并获得图表结果
-- 给 AI 代理提供受控、可审计的数据仓库访问而不下发原始凭据
-- SaaS 产品通过可嵌入 widget 加入对话式数据界面
-- 企业对 LLM 调用与查询做合规审计与成本追踪
+- 让分析师用自然语言查询数据仓库，替代提交 SQL 工单
+- 平台/安全团队管控 AI 代理访问数仓且不下发原始凭证
+- SaaS 产品通过嵌入式组件提供对话式数据查询
+- 集中管理业务指标定义与自动 JOIN 语义层
 
 ## 场景标签
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "osmanuygar/sqlatte 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "osmanuygar/sqlatte 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-07 31 → 2026-12-07 32（+1）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `83cff1063f60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e0b6f5b933e1` · [字段定义](../../DATASET.md)*

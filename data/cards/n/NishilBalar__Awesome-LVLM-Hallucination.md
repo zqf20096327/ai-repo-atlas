@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NishilBalar/Awesome-LVLM-Hallucination 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 332 --> 338
-    line [333, 335, 336, 337, 337]
+    title "NishilBalar/Awesome-LVLM-Hallucination 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 334 --> 338
+    line [335, 336, 337, 337]
 ```
 
-2026-11-07 333 → 2026-12-07 337（+4）
+2026-11-08 335 → 2026-12-08 337（+2）
 
 
 ---

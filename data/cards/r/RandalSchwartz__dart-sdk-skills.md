@@ -2,9 +2,9 @@
 
 ⭐ 35 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RandalSchwartz/dart-sdk-skills) · 个人维护
 
-**Dart/Flutter SDK 版本知识技能包：补齐 AI 编程代理的知识空档**
+**为 AI 编码代理提供 Dart/Flutter SDK 版本与迁移知识技能**
 
-面向 AI 编程代理的 SKILL.md 格式技能仓库，收录两大技能：dart-sdk-changelog 覆盖 Dart 语言特性、实验性 flag、宏与 Augmentations、版本矩阵及 Dart 1.x 遗留代码迁移流水线；flutter-sdk-changelog 覆盖 Widget 弃用替换对照、Material 2→3 迁移、Flutter 版本与捆绑 Dart SDK 映射及旧版 Flutter 应用分阶段迁移。目标是弥补 LLM 训练截止造成的 SDK 知识空档，使 Claude Code、Cursor、GitHub Copilot 等代理在各版本 SDK 下产出正确代码。通过 npx skills、Dart skills CLI 或手动克隆安装。
+以 agent skills 形式打包的 Dart 与 Flutter SDK 参考资料库，包含两个顶层技能：dart-sdk-changelog（语言特性、实验性标志、静态元编程、minSdk 查找、遗留代码迁移）与 flutter-sdk-changelog（widget 弃用替换、Material 2→3 迁移、框架与 SDK 版本映射）。目标是弥补 LLM 训练截止时间造成的版本知识缺口，供 Claude Code、Cursor 等 AI 编码代理安装使用。提供 npx/skills CLI 一键安装及手动 clone 方式，附 AGENTS.md 供代理维护更新。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 两大技能：dart-sdk-changelog 与 flutter-sdk-changelog
-- 语言特性→最低 SDK 版本矩阵与 Widget 弃用替换对照表
-- Dart 1.x / Flutter 1.0 遗留代码的分阶段迁移 runbook
-- npx skills / Dart skills CLI / 手动符号链接三种安装途径
+- 两个顶层技能：dart-sdk-changelog 与 flutter-sdk-changelog
+- Dart 1.x/Flutter 1.0 到现代版本的遗留代码迁移 runbook
+- 语言特性最低 SDK 版本矩阵与 widget 替换对照表
+- 支持 npx skills、Dart skills CLI 及手动安装
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编程代理写出版本正确的 Dart/Flutter 代码
-- 查询语言特性或 Widget 的最低 SDK 与现代替代 API
-- 迁移 Dart 1.x 或旧版 Flutter 遗留代码库
+- 让 AI 编码代理写出符合目标 SDK 版本的 Dart/Flutter 语法
+- 查找 widget/API 弃用后的现代替代写法
+- 迁移 Dart 1.x 或旧版 Flutter 遗留项目到现代版本
+- 查询某语言特性所需的最低 SDK 版本
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: Authoritative, version-by-version agent skills for the **Dart & Flutter SDKs**: language features, core APIs, experi
 > L8: Designed to bridge LLM training cutoff gaps, ensuring AI coding agents (Claude Code, Google Antigravity, OpenAI Code
-> L42: This repository bundles two top-level, progressively disclosed skills:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RandalSchwartz/dart-sdk-skills 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 31 --> 36
-    line [32, 34, 35, 35]
+    title "RandalSchwartz/dart-sdk-skills 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-07 35（+3）
+2026-11-08 34 → 2026-12-08 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `33c01a9016d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cff28698ce28` · [字段定义](../../DATASET.md)*

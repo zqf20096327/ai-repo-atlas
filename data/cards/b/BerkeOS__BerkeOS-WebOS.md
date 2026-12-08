@@ -41,6 +41,18 @@
 > L31: |BerkeAI is part of the shell: chat, voice, file actions, a command-palette agent, photo search, and your **own loc
 > L55: - **Bring your own model (BYOM):** Ollama / LM Studio / llama.cpp / vLLM endpoints, in-browser **WebLLM** (WebGPU) 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BerkeOS/BerkeOS-WebOS 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `168071d912b7` · [字段定义](../../DATASET.md)*

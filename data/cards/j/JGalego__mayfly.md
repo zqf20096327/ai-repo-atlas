@@ -45,12 +45,12 @@ Mayfly 是一个 Podman Desktop 扩展：用户用自然语言描述需求，模
 ```mermaid
 xychart-beta
     title "JGalego/mayfly 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-07 3（+0）
+2026-12-05 3 → 2026-12-08 3（+0）
 
 
 ---

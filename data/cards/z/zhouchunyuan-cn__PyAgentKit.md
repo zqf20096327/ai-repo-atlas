@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhouchunyuan-cn/PyAgentKit 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 10 --> 22
-    line [11, 21, 21]
+    title "zhouchunyuan-cn/PyAgentKit 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-07 11 → 2026-12-07 21（+10）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

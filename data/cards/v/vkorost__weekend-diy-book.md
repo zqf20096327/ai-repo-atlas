@@ -2,9 +2,9 @@
 
 ⭐ 36 · Shell · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/vkorost/weekend-diy-book) · 个人维护
 
-**AI 一个周末写成的 Claude Code 进阶技术书，附自写指南**
+**面向资深开发者的 Claude Code 智能体开发指南书（AI 撰写）**
 
-一本由 Claude Code 通过多 agent 流水线在一个周末写成的技术书，面向已有数月日常使用经验的 Claude Code 用户，内容覆盖 agentic 编排、MCP 集成、CI/CD 自动化、提示词技巧、大型代码库策略、故障恢复与团队采用。免费提供 EPUB/PDF/Word 及 Markdown 版本，2026 年 7 月版已对照当前 CLI 与官方文档校验。仓库另含产出该书的 assignment 文件，用户可 fork 后替换主题自行生成一本书；重建需运行 build.sh，依赖 Pandoc 与 XeLaTeX。许可为 CC0 公共领域。
+一本完全由 Claude Code 在一个周末内撰写的技术书，面向已有数月日常使用经验的 Claude Code 用户，内容覆盖智能体编排、MCP 集成、CI/CD 自动化、面向智能体工具的提示词技巧、大型代码库策略、故障恢复与团队采用等。README 明确说明这不是入门指南，需先读官方文档。仓库提供 EPUB/PDF/Word/Markdown 四种格式下载，并附 assignment 文件供读者替换素材后在 Claude Code 中生成自己的书。重建需 Pandoc 与 XeLaTeX。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 整本书由 Claude Code 多 agent 流水线生成并经官方文档校验
-- 免费提供 EPUB/PDF/Word/Markdown 四种格式
-- 附 assignment 文件，可 fork 后替换主题生成自己的书
-- build.sh 确定性重建，依赖 Pandoc 与 XeLaTeX
+- EPUB/PDF/Word/Markdown 四种格式免费下载，EPUB 面向电子墨水阅读器
+- 附完整 assignment 文件（多智能体撰写流程配方），可复现生成自己的书
+- 2026 年 7 月版对照 Claude Code CLI 与 Anthropic 官方文档核验后重建
+- build.sh 确定性组装章节源并生成两种格式
 
 ## 适用场景
 
-- 进阶 Claude Code 用户系统提升 agentic 开发能力
-- 在电纸书（Kindle/Kobo/reMarkable）上阅读技术书
-- 复用 assignment 文件一个周末生成自己主题的书
+- 已有数月 Claude Code 使用经验，想深入智能体编排与团队采用
+- 在 Kindle/Kobo 等 e-ink 设备上离线阅读技术书
+- fork 仓库替换素材，用同一套流程生成自己主题的书
 
 ## 场景标签
 
-`教程课程` `AI 写作` · 领域:内容生成
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A technical book about Claude Code — written entirely by Claude Code in one weekend,
-> L19: A book for experienced Claude Code users who want to get significantly better. It covers agentic orchestration, MCP
-> L36: The most interesting file in this repo isn't the book — it's the assignment file.
+> L21: A book for experienced Claude Code users who want to get significantly better. It covers agentic orchestration, MCP
+> L23: This is not a beginner's guide. If you've never used Claude Code, start with the official documentation. This book 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vkorost/weekend-diy-book 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-07"]
-    y-axis "stars" 31 --> 37
-    line [32, 35, 36, 36]
+    title "vkorost/weekend-diy-book 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-12-08"]
+    y-axis "stars" 34 --> 37
+    line [35, 36, 36]
 ```
 
-2026-11-07 32 → 2026-12-07 36（+4）
+2026-11-08 35 → 2026-12-08 36（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `550d4e9fcd25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6122b220241f` · [字段定义](../../DATASET.md)*

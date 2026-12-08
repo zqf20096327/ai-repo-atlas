@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
 
-**论文实现：优化多参考图像生成的 harness，无需训练生成器**
+**面向研究者的图像生成 harness 自动优化方法官方实现**
 
-论文 "Harness Optimization for Agentic Multi-Reference Image Generation" 的官方实现。核心思想是不训练图像生成器，而是优化其外层的 harness 程序：由编码 agent（Claude Code）以束搜索迭代写出 harness 代码，在未见验证任务上筛选。产出的 AutoRef-Harness 围绕冻结生成器（FLUX.2 [klein] 4B/9B、Qwen-Image-Edit-2511）与推理模型（GPT-5.5）执行：改写提示词、生成结构多样的草稿、失败感知筛选与按投诉修订。运行搜索需 CUDA GPU（48GB）、Claude Code CLI 与带 GPU 的 Docker。
+论文 “Harness Optimization for Agentic Multi-Reference Image Generation” 的官方实现：在生成模型与推理模型均冻结不训练的前提下，由编码代理自动重写协调两者的外围程序（harness）。因 VLM 评分噪声，采用任务分离与 Beam Search 保留多个候选防止丢失。配套 AutoRef-Harness 以参考图定位提示改写、多样化草稿、失败感知选择与投诉导向修订四步生成图像，提供 MultiBanana 基准评测脚本；需要 48GB CUDA GPU、OpenAI API key，搜索功能还需 Claude Code CLI 与 Docker。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 不训练生成器，通过编码 agent 束搜索自动优化 harness 代码
-- AutoRef-Harness 将 FLUX.2 [klein] 4B 从 5.72 提升到 7.37（held-out MultiBanana）
-- 支持 FLUX.2 [klein] 9B 与 Qwen-Image-Edit-2511 生成器，可迁移到未见参考数
-- 搜索过程支持中断恢复，结果与日志写入 outputs/
+- 无需训练：冻结生成器与推理模型，由编码代理优化 harness
+- Task Separation + Beam Search 抑制 VLM 评分噪声导致的候选丢失
+- 支持三种生成器：flux-klein-4b/9b 与 qwen-image-edit-2511，可跨参考数与模型迁移
+- 提供 MultiBanana 官方裁判（Qwen3-VL-8B，五维 1-10 分）评测脚本
 
 ## 适用场景
 
-- 多张参考图合成一张符合指令的图像
-- 复现论文的 harness 搜索流程与 MultiBanana 评测
-- 在自有多参考图像生成任务上自动优化 harness
+- 复现论文中 harness 自动优化搜索实验
+- 在多参考图文生图任务上评测不同生成器
+- 以不同编码代理（--proposer manual）运行搜索循环
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`编码 Agent` `模型评测` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L25: **AutoRef** improves a generator without training it. It optimizes the **harness**: the program
-> L67: python -m autoref.generate --refs dog.png hat.png beach.png \
+> L21: **AutoRef** is the first **harness optimization** method for image generation. Keeping both the image generator and
+> L23: The resulting **AutoRef-Harness** substantially boosts `FLUX.2 [klein] 4B` on the MultiBanana benchmark, being comp
+> L43: ### 🛠️ Setup
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "KuOnoda/AutoRef 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37, 37]
+    title "KuOnoda/AutoRef 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37, 37]
 ```
 
-2026-11-07 33 → 2026-12-07 37（+4）
+2026-11-08 34 → 2026-12-08 37（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `ae5cc66ba44d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `16a17cdaf475` · [字段定义](../../DATASET.md)*

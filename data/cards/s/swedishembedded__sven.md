@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
 
-**Rust 编写的终端 AI agent：读码、执行命令、完成任务的 TUI 与 CI 运行器**
+**给开发者用的键盘驱动终端 AI 编码 Agent**
 
-用 Rust 构建的键盘驱动终端 AI agent，以交互式 TUI 和无头 CI 运行器两种形态工作，底层共用一个分层状态机内核：模型只提议动作、不驱动执行。能力包括读代码、运行命令、写文件、搜索网页、向子 agent 委派任务，支持超过三十个模型提供方、MCP 客户端/服务器与 ACP 编辑器协议，并有 sven-sdk 将内核嵌入自有应用。可配套同栈项目 brain 在本地硬件上提供模型服务，无需云账号；也支持 OpenRouter 等托管提供方的 API key。提供安装脚本与源码构建两种安装方式，Apache 2.0 许可。
+用 Rust 编写的终端 AI Agent，以交互式 TUI 和无头 CI 运行器两种形态工作，同一状态机内核驱动所有入口。给一段自然语言任务后，它读取代码、运行命令、写文件、搜索网页、通过子 Agent 分派子任务，也可由 Markdown 工作流文件驱动。支持 30 余个模型供应商、MCP 客户端/服务器与 ACP 编辑器接入，提供 sven-sdk 将内核嵌入自有应用，harness 以 YAML 定义可验证的 Agent 程序。模型须经 sven 账号、自备 API key 或本地 brain 服务提供。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TUI 与无头 CI 共用同一 HSM 内核，模型提议动作但不驱动执行
-- 工具与委派：文件/搜索/shell/web/GDB 与子 agent 团队任务板
-- 三十余个模型提供方，支持 MCP 客户端/服务器与 ACP
-- sven-sdk 嵌入内核；harness 以 YAML 定义可验证任务
+- TUI 与 CI 无头运行共享同一分层状态机内核，模型提议动作但不驱动执行
+- agent/chat/research/plan/sdlc 五种模式与审批机制
+- 30 余个模型供应商、MCP 双端、ACP 编辑器接入
+- sven-sdk 嵌入内核 + YAML harness 定义与验证（run/validate/inspect/replay）
 
 ## 适用场景
 
-- 在终端里用自然语言让 agent 读代码、执行命令并完成开发任务
-- 用 Markdown workflow 文件在 CI 中无头运行 agent
-- 通过 brain 在本地硬件服务模型，配合托管模型并行使用
+- 在终端里用自然语言完成代码阅读、修改与命令执行
+- 在 CI 中用 Markdown 工作流文件无头运行 Agent 任务
+- 通过本地 brain 服务让 Agent 完全离线运行模型
+- 用 sven-sdk 把 Agent 内核嵌入自己的应用
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Give sven a task in plain English. It reads your code, runs commands, writes
-> L27: |**sven** (this repository)|**Runs the agent.** A terminal AI agent that reads code, runs tools and works through t
+> L61: - **More than thirty model providers**, MCP client and server, and ACP for editors.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "swedishembedded/sven 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 32 --> 36
-    line [33, 35, 34, 34]
+    title "swedishembedded/sven 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 33 --> 36
+    line [35, 34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 35 → 2026-12-08 34（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9cbd3d783a62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9a0f9eb1d874` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Primitive Bench 的开源验证层：提供覆盖网页搜索、抽取、OCR、�
 ```mermaid
 xychart-beta
     title "primitive-bench/primitive-bench 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 121 --> 123
     line [122, 122]
 ```
 
-2026-11-07 122 → 2026-12-07 122（+0）
+2026-11-08 122 → 2026-12-08 122（+0）
 
 
 ---

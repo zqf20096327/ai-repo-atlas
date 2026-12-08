@@ -45,12 +45,12 @@ Noema 将声明式编程范式应用于语言模型：开发者用 Python 类型
 ```mermaid
 xychart-beta
     title "AlbanPerli/Noema-Declarative-AI 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-07 81 → 2026-12-07 81（+0）
+2026-11-08 81 → 2026-12-08 81（+0）
 
 
 ---

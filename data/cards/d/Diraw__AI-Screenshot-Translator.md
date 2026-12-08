@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Diraw/AI-Screenshot-Translator 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 210 --> 213
-    line [212, 211, 211]
+    title "Diraw/AI-Screenshot-Translator 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 210 --> 212
+    line [211, 211]
 ```
 
-2026-11-07 212 → 2026-12-07 211（-1）
+2026-11-08 211 → 2026-12-08 211（+0）
 
 
 ---

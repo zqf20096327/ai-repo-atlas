@@ -45,13 +45,13 @@ Ruby gem，为 Ruby 与 Rails 应用提供概率式控制流：以英文问句�
 
 ```mermaid
 xychart-beta
-    title "carldaws/hunch 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 12 --> 21
-    line [20, 13, 13]
+    title "carldaws/hunch 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-07 20 → 2026-12-07 13（-7）
+2026-11-08 13 → 2026-12-08 13（+0）
 
 
 ---

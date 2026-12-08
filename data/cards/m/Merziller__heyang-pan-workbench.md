@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Merziller/heyang-pan-workbench 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "Merziller/heyang-pan-workbench 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 4 --> 11
-    line [5, 10]
+    line [5, 10, 10]
 ```
 
-2026-12-06 5 → 2026-12-07 10（+5）
+2026-12-06 5 → 2026-12-08 10（+5）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · ISC · 推送 2026-12-05 · [GitHub](https://github.com/SakethKanchi/parley) · [官网](https://sakethkanchi.github.io/parley-landing/) · 个人维护
 
-**自托管 Discord 会议机器人：本地按说话人转录并生成结构化 AI 笔记**
+**自托管 Discord 机器人：录音、本地转录并生成结构化会议笔记**
 
-基于 Node.js（discord.js）与 Python faster-whisper sidecar 的自托管 Discord 语音会议记录机器人。利用 Discord 每用户独立音频流实现精确按说话人归属（无需 ML 说话人分离），会议结束后本地转录、合并为带时间戳的说话人标记文稿，送入可插拔的摘要器（Gemini 默认、OpenAI 兼容端点或离线 Ollama），将 TL;DR、议题、决议、行动项与发言时长统计发布到 Discord 讨论串，并附带自托管 Web 管理面板（浏览/搜索/看板/配置）。支持 Docker Compose 一键部署，仅转录文本离开本机。
+Node.js 编写的自托管 Discord 语音会议机器人：自动加入语音频道按说话人分轨录音，经本地 faster-whisper sidecar 转录成按说话人标注的时间线文稿，再交给可插拔摘要器生成 TL;DR、决策、行动项与发言时长统计，发帖到 Discord 线程。附带本地 Web 管理面板，提供会议浏览、行动项管理、全文检索（SQLite FTS5）与配置界面。音频本地处理后即删除，仅最终文稿文本可选发送给云端摘要器，或用 Ollama 完全离线运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Discord 独立音频流实现精确按说话人归属，无需 ML 说话人分离
-- 可插拔摘要器：Gemini / OpenAI 兼容端点 / 离线 Ollama，按服务器切换
-- 本地 faster-whisper sidecar：NVIDIA GPU 自动加速（5–15x）、批处理推理、CPU 回退
-- Docker Compose 一键运行机器人 + whisper sidecar + 仪表盘，SQLite FTS5 全文检索
+- 按说话人精确归因的本地转录（Discord 分用户音频流，无需 ML 说话人分离）
+- 可插拔摘要器：Gemini 默认 / OpenAI 兼容端点 / Ollama 全离线，按服务器切换
+- faster-whisper sidecar 自动检测 NVIDIA GPU，批处理推理提升 1.7–2.6x 吞吐
+- 内置 Web 面板：会议浏览、行动项、发言时长分析与全文检索
 
 ## 适用场景
 
-- 团队在 Discord 语音会议后自动获得结构化纪要与行动项
-- 不想用 SaaS 会议笔记服务，自托管并保留全部数据
-- 离线场景：本地 whisper + Ollama 实现零云端依赖
+- 在 Discord 语音会议后自动获得结构化纪要与行动项
+- 团队需要会议记录数据不出内网的隐私方案
+- 按人追踪跨会议待办任务与发言时长
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  Parley records your Discord voice meetings, transcribes them per-speaker on your own machine,
 > L28:  A live voice meeting becomes a per-speaker transcript, then structured notes — TL;DR, decisions, action items, tal
-> L66: - **Pluggable summarizer.** Google Gemini (default, free tier), any OpenAI-compatible endpoint, or fully-offline Ol
+> L84: 2. When the meeting ends, the bot leaves immediately and processes in the background (the dashboard shows a **Proce
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "SakethKanchi/parley 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 31 --> 38
-    line [32, 33, 35, 36, 37, 36, 36]
+    title "SakethKanchi/parley 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 32 --> 38
+    line [33, 35, 36, 37, 36, 36]
 ```
 
-2026-11-07 32 → 2026-12-07 36（+4）
+2026-11-08 33 → 2026-12-08 36（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `38bcba3f0618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a01439c5463f` · [字段定义](../../DATASET.md)*

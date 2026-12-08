@@ -45,13 +45,13 @@ EchoLingua 是一个开源的多语言 token 效率基准框架：基于 10,000+
 
 ```mermaid
 xychart-beta
-    title "Apil-Shrestha/token-efficiency-lex 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
+    title "Apil-Shrestha/token-efficiency-lex 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
     y-axis "stars" 114 --> 117
-    line [116, 115, 116, 116]
+    line [115, 116, 116]
 ```
 
-2026-11-07 116 → 2026-12-07 116（+0）
+2026-11-08 115 → 2026-12-08 116（+1）
 
 
 ---

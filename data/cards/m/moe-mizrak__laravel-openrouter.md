@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moe-mizrak/laravel-openrouter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 158 --> 161
-    line [159, 160, 160]
+    title "moe-mizrak/laravel-openrouter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 159 --> 161
+    line [160, 160]
 ```
 
-2026-11-07 159 → 2026-12-07 160（+1）
+2026-11-08 160 → 2026-12-08 160（+0）
 
 
 ---

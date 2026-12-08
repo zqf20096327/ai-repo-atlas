@@ -45,13 +45,13 @@ Rust CLI + TUI 形式的体验发现 harness：指向 checkout、storefront 或�
 
 ```mermaid
 xychart-beta
-    title "ollie-shop/discovery 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    title "ollie-shop/discovery 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20]
+    line [18, 19, 20, 20]
 ```
 
-2026-12-05 18 → 2026-12-07 20（+2）
+2026-12-05 18 → 2026-12-08 20（+2）
 
 
 ---

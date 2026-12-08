@@ -44,13 +44,13 @@ Seeed Projects 维护的分章教程仓库：教授在 Raspberry Pi 上利用 AI
 
 ```mermaid
 xychart-beta
-    title "Seeed-Projects/Tutorial-of-AI-Kit-with-Raspberry-Pi-From-Zero-to-Hero 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 314 --> 319
-    line [315, 317, 318, 317, 318, 318]
+    title "Seeed-Projects/Tutorial-of-AI-Kit-with-Raspberry-Pi-From-Zero-to-Hero 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 316 --> 319
+    line [317, 318, 317, 318, 318]
 ```
 
-2026-11-07 315 → 2026-12-07 318（+3）
+2026-11-08 317 → 2026-12-08 318（+1）
 
 
 ---

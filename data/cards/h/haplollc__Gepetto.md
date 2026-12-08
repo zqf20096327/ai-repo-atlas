@@ -45,13 +45,13 @@ Swift Package 形式的浏览器自动化 agent 库，面向 iOS/macOS 开发者
 
 ```mermaid
 xychart-beta
-    title "haplollc/Gepetto 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 40 --> 45
-    line [41, 43, 44, 44]
+    title "haplollc/Gepetto 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-02 41 → 2026-12-07 44（+3）
+2026-11-08 43 → 2026-12-08 44（+1）
 
 
 ---

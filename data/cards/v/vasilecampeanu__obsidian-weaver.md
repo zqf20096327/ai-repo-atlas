@@ -44,13 +44,13 @@ Weaver 是一个 Obsidian 插件，在笔记工作流中嵌入类 ChatGPT 的聊
 
 ```mermaid
 xychart-beta
-    title "vasilecampeanu/obsidian-weaver 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
+    title "vasilecampeanu/obsidian-weaver 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
     y-axis "stars" 221 --> 224
-    line [222, 223, 222, 222]
+    line [223, 222, 222]
 ```
 
-2026-11-07 222 → 2026-12-07 222（+0）
+2026-11-08 223 → 2026-12-08 222（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L16: 3. **Deterministic Pre-Ship Audit (`motion-kit-review` + `motion-kit lint` + Live Browser Auditor)** — zero-depende
 > L64: MotionKit ships a built-in stdio MCP server with 5 tools: `search_motion_specs`, `get_motion_spec` (with custom acc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wangjian-damon/motion-kit 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ccb5ff96198c` · [字段定义](../../DATASET.md)*

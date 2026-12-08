@@ -46,12 +46,12 @@ OceanBase 官方维护的 monorepo，为 seekdb 与 OceanBase 提供向量数据
 ```mermaid
 xychart-beta
     title "oceanbase/seekdb-js 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-07 19 → 2026-12-07 19（+0）
+2026-11-08 19 → 2026-12-08 19（+0）
 
 
 ---

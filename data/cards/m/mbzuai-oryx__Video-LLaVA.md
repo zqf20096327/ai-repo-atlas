@@ -44,13 +44,13 @@ MBZUAI 团队发布的视频大型多模态模型（LMM），在对话式视频�
 
 ```mermaid
 xychart-beta
-    title "mbzuai-oryx/Video-LLaVA 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 262 --> 265
-    line [263, 264, 264]
+    title "mbzuai-oryx/Video-LLaVA 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 263 --> 265
+    line [264, 264]
 ```
 
-2026-11-07 263 → 2026-12-07 264（+1）
+2026-11-08 264 → 2026-12-08 264（+0）
 
 
 ---

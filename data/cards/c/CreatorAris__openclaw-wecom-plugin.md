@@ -45,12 +45,12 @@ OpenClaw 的企业微信（WeCom）通道插件：提供 HTTP 回调服务器接
 ```mermaid
 xychart-beta
     title "CreatorAris/openclaw-wecom-plugin 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

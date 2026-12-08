@@ -46,12 +46,12 @@ DuckPage 开源的 LLM 推理引擎，用 Rust 主机与手写 HIP 内核实现�
 ```mermaid
 xychart-beta
     title "duckpage/malleus 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-07 3（+0）
+2026-12-05 3 → 2026-12-08 3（+0）
 
 
 ---

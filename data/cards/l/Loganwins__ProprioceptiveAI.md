@@ -42,6 +42,18 @@
 > L54: |**See inside** (deep mode)|A live layer-by-layer map of the network while it writes.|Runs the model's open weights
 > L162: Or add just the MCP server: `lens mcp` runs Lens as an MCP server.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Loganwins/ProprioceptiveAI 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-07 36 → 2026-12-08 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ba3952d8fa0b` · [字段定义](../../DATASET.md)*

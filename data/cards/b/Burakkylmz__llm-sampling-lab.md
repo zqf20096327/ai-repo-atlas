@@ -45,13 +45,13 @@ Python 教学项目，通过三条路径讲解 LLM 采样：用 Groq Chat Comple
 
 ```mermaid
 xychart-beta
-    title "Burakkylmz/llm-sampling-lab 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 18 --> 26
-    line [19, 23, 24, 25, 25]
+    title "Burakkylmz/llm-sampling-lab 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-02 19 → 2026-12-07 25（+6）
+2026-11-08 23 → 2026-12-08 25（+2）
 
 
 ---

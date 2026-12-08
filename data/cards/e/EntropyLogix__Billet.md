@@ -41,6 +41,18 @@
 > L31: blt-loop. blt-loop needs `git` and `jq`. Add `--no-loop` after `sh -s --` to
 > L119: blt-loop skill for all agents and the `blt-loop` command next to `blt`. If that
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EntropyLogix/Billet 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `5ae8ea68e869` · [字段定义](../../DATASET.md)*

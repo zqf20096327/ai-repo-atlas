@@ -45,13 +45,13 @@ Hysia 是基于多模态学习的视频、商品与广告分析系统（Hysia Vi
 
 ```mermaid
 xychart-beta
-    title "cap-ntu/Video-to-Retail-Platform 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 145 --> 148
-    line [147, 146, 146]
+    title "cap-ntu/Video-to-Retail-Platform 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 145 --> 147
+    line [146, 146]
 ```
 
-2026-11-07 147 → 2026-12-07 146（-1）
+2026-11-08 146 → 2026-12-08 146（+0）
 
 
 ---

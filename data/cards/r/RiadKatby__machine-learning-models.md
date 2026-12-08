@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RiadKatby/machine-learning-models 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-07 82 → 2026-12-07 82（+0）
+2026-11-08 82 → 2026-12-08 82（+0）
 
 
 ---

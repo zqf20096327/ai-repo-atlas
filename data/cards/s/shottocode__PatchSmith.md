@@ -45,13 +45,13 @@ PatchSmith 自动识别游戏引擎（Unity/Unreal/GameMaker/Godot 等），定�
 
 ```mermaid
 xychart-beta
-    title "shottocode/PatchSmith 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 3 --> 11
-    line [4, 8, 9, 10, 10]
+    title "shottocode/PatchSmith 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10, 10]
 ```
 
-2026-11-07 4 → 2026-12-07 10（+6）
+2026-11-08 8 → 2026-12-08 10（+2）
 
 
 ---

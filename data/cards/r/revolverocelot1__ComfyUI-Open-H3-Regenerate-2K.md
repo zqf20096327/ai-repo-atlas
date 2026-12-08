@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "revolverocelot1/ComfyUI-Open-H3-Regenerate-2K 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-07"]
-    y-axis "stars" 2 --> 9
-    line [3, 6, 7, 8, 8]
+    title "revolverocelot1/ComfyUI-Open-H3-Regenerate-2K 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-19", "2026-12-08"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-02 3 → 2026-12-07 8（+5）
+2026-11-08 6 → 2026-12-08 8（+2）
 
 
 ---

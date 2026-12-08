@@ -44,13 +44,13 @@ Vintrix 将多仓库或单体代码库转换为可查询的知识图谱：内存
 
 ```mermaid
 xychart-beta
-    title "novintriantonius/vintrix 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    title "novintriantonius/vintrix 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-11-02 6 → 2026-12-07 7（+1）
+2026-11-08 7 → 2026-12-08 7（+0）
 
 
 ---

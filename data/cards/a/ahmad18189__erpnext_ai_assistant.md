@@ -42,6 +42,18 @@
 > L75: You bring an OpenAI-compatible key and keep it in ERP AI Settings. The panel runs on your site.
 > L85: All three run as the signed-in user, with that user's roles. None of them can save a record without the person pres
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ahmad18189/erpnext_ai_assistant 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-07 4 → 2026-12-08 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `20b0af397fd8` · [字段定义](../../DATASET.md)*

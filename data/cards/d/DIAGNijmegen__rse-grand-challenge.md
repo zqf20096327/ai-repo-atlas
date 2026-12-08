@@ -45,13 +45,13 @@ grand-challenge.org 是一个面向生物医学影像机器学习方案的端到
 
 ```mermaid
 xychart-beta
-    title "DIAGNijmegen/rse-grand-challenge 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 193 --> 197
-    line [194, 195, 196, 196]
+    title "DIAGNijmegen/rse-grand-challenge 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 194 --> 197
+    line [195, 196, 196]
 ```
 
-2026-11-07 194 → 2026-12-07 196（+2）
+2026-11-08 195 → 2026-12-08 196（+1）
 
 
 ---

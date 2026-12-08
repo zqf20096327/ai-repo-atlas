@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnonymousOnyx22/brightspace-d2l-mcp 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 9 --> 29
-    line [28, 11, 10, 10]
+    title "AnonymousOnyx22/brightspace-d2l-mcp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 9 --> 12
+    line [11, 10, 10]
 ```
 
-2026-11-07 28 → 2026-12-07 10（-18）
+2026-11-08 11 → 2026-12-08 10（-1）
 
 
 ---

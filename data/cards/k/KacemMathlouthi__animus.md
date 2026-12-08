@@ -45,13 +45,13 @@ animus 是一个面向终端用户的交互式编码 agent：用户描述主题�
 
 ```mermaid
 xychart-beta
-    title "KacemMathlouthi/animus 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    title "KacemMathlouthi/animus 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-07 19 → 2026-12-07 21（+2）
+2026-11-08 21 → 2026-12-08 21（+0）
 
 
 ---

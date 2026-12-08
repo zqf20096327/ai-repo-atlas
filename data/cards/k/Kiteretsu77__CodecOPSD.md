@@ -45,13 +45,13 @@ CodecOPSD 针对序列式生成器（MiniMax-H3 Ref2VA、MiniMax-H3-Image 等）
 
 ```mermaid
 xychart-beta
-    title "Kiteretsu77/CodecOPSD 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    title "Kiteretsu77/CodecOPSD 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 52 --> 88
-    line [55, 64, 85]
+    line [55, 64, 85, 85]
 ```
 
-2026-12-05 55 → 2026-12-07 85（+30）
+2026-12-05 55 → 2026-12-08 85（+30）
 
 
 ---

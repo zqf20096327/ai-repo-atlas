@@ -45,13 +45,13 @@ Rust 编写的 AI-native 视频编辑器与运行时：结构化 JSON 组合（c
 
 ```mermaid
 xychart-beta
-    title "ChaosRealmsAI/NextFrame 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "ChaosRealmsAI/NextFrame 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-07 24 → 2026-12-07 25（+1）
+2026-11-08 25 → 2026-12-08 25（+0）
 
 
 ---

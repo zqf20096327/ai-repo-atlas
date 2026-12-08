@@ -45,12 +45,12 @@ MicroAI Security & Monitoring 是部署在边缘设备上的安全监控 agent�
 ```mermaid
 xychart-beta
     title "MicroAIInc/MicroAI-Security-and-Monitoring 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-07 60 → 2026-12-07 60（+0）
+2026-11-08 60 → 2026-12-08 60（+0）
 
 
 ---

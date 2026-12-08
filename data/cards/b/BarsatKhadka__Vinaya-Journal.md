@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BarsatKhadka/Vinaya-Journal 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
-    y-axis "stars" 170 --> 174
-    line [171, 172, 173, 173]
+    title "BarsatKhadka/Vinaya-Journal 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
+    y-axis "stars" 171 --> 174
+    line [172, 173, 173]
 ```
 
-2026-11-07 171 → 2026-12-07 173（+2）
+2026-11-08 172 → 2026-12-08 173（+1）
 
 
 ---

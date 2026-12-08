@@ -46,13 +46,13 @@ Clausura 是为 CI/CD 流水线设计的 CLI 工具：对代码库运行有界�
 
 ```mermaid
 xychart-beta
-    title "liuyanghejerry/Clausura 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 203 --> 206
-    line [204, 205, 205]
+    title "liuyanghejerry/Clausura 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 204 --> 206
+    line [205, 205]
 ```
 
-2026-11-07 204 → 2026-12-07 205（+1）
+2026-11-08 205 → 2026-12-08 205（+0）
 
 
 ---

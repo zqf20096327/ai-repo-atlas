@@ -2,9 +2,9 @@
 
 ⭐ 37 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
 
-**单机本地推理编排平台：按 VRAM 自动配置并热切换多后端模型**
+**家庭本地 AI 推理编排平台：自动算参数、按显存调度、热切换模型**
 
-用 Go 编写的单二进制本地推理编排器，自身不运行模型，而是调度 llama-server、stable-diffusion.cpp、whisper.cpp、vLLM、TabbyAPI 等 HTTP 推理服务。核心机制是读取 GGUF 头信息、采样实际空闲 VRAM，按架构逐模型计算上下文长度、GPU offload、MoE 分层与 KV-cache 大小，生成可编辑的启动参数，并按请求热切换模型，对外暴露 OpenAI 与 Anthropic 兼容 API。附带带登录的聊天应用，支持图像生成、语音、联网搜索与 Hugging Face 模型下载。限制：需要用户已有或由其安装推理后端。
+单 Go 二进制加一个 YAML 文件构成的本地推理编排平台：扫描模型文件夹，从 GGUF 头读取元数据，按架构计算上下文长度、GPU offload、CPU-MoE 分配与 KV-cache 大小，对照实际空闲显存决定加载方案，并在一个 OpenAI 与 Anthropic 兼容 API 后按需热切换模型（不自己跑模型，而是调度 llama-server、stable-diffusion.cpp、whisper.cpp、vLLM、TabbyAPI 等推理服务器，空闲时回收）。附带多用户登录的聊天前端，支持网页搜索、图像生成、语音、音乐生成与 Hugging Face 模型下载。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 读取 GGUF 头并按实际空闲 VRAM 逐模型计算启动参数
-- 在单一 OpenAI/Anthropic 兼容 API 后按请求热切换模型
-- 编排 llama-server/vLLM/stable-diffusion.cpp/whisper.cpp 等任意 HTTP 推理后端
-- KV-cache 驱逐前快照到磁盘、多端口共享调度器、Prometheus 指标
+- 从 GGUF 头自动计算各架构的参数与显存预算，无需手写每模型配置
+- 请求驱动热切换：自动换入/换出模型，KV-cache 可在换出后快照恢复
+- 统一 OpenAI/Anthropic 兼容 API，覆盖文本、图像、TTS、转录、音乐后端
+- 自带聊天应用：多用户登录、服务端历史、web_search/fetch_page 工具调用
 
 ## 适用场景
 
-- 在一台家用 GPU 机器上统一运行聊天、图像与语音模型
-- 让多个本地模型按需加载、自动避让显存
-- 给家庭内多台设备提供带登录的私有聊天前端
+- 家用 GPU 上让全家通过手机/笔记本访问私有聊天、画图与语音服务
+- 免去为每个新量化模型手写上下文、层数、KV-cache 等配置
+- 在一张卡上让常驻小模型与按需大模型按规则共存
+- 本地起一个 OpenAI 兼容端点给其他应用接入多模型
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L13: Quartermaster is an all-in-one local inference platform. Point it at your models folder: it works
 > L21: It is a single Go binary and one YAML file. It does not run models itself: it orchestrates the
 > L22: inference servers you already trust (llama-server, stable-diffusion.cpp, whisper.cpp, vLLM, TabbyAPI
-> L30: - OpenAI + Anthropic API
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Quartermaster-Labs/Quartermaster 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-08"]
     y-axis "stars" 32 --> 38
     line [33, 35, 36, 37, 37]
 ```
 
-2026-11-07 33 → 2026-12-07 37（+4）
+2026-11-08 33 → 2026-12-08 37（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `27408986e144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bb996f8f759e` · [字段定义](../../DATASET.md)*

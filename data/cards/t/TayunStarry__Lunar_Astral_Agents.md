@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TayunStarry/Lunar_Astral_Agents 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
+    title "TayunStarry/Lunar_Astral_Agents 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
     y-axis "stars" 32 --> 35
-    line [34, 33, 34, 34]
+    line [33, 34, 34]
 ```
 
-2026-11-07 34 → 2026-12-07 34（+0）
+2026-11-08 33 → 2026-12-08 34（+1）
 
 
 ---

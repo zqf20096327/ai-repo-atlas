@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidrosenberg/mlcourse 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 585 --> 588
-    line [587, 586, 586]
+    title "davidrosenberg/mlcourse 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 585 --> 587
+    line [586, 586]
 ```
 
-2026-11-07 587 → 2026-12-07 586（-1）
+2026-11-08 586 → 2026-12-08 586（+0）
 
 
 ---

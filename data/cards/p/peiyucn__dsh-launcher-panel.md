@@ -44,13 +44,13 @@ VS Code 扩展，用于启动/停止 DeepSeek Harness（dsh）并在内置浏览
 
 ```mermaid
 xychart-beta
-    title "peiyucn/dsh-launcher-panel 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-07"]
-    y-axis "stars" 10 --> 19
-    line [11, 12, 13, 18, 18]
+    title "peiyucn/dsh-launcher-panel 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-08"]
+    y-axis "stars" 11 --> 19
+    line [12, 13, 18, 18]
 ```
 
-2026-11-07 11 → 2026-12-07 18（+7）
+2026-11-08 12 → 2026-12-08 18（+6）
 
 
 ---

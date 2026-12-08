@@ -44,13 +44,13 @@ Kessler 是用于空间碰撞规避与评估的仿真推断与机器学习 Pytho
 
 ```mermaid
 xychart-beta
-    title "kesslerlib/kessler 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    title "kesslerlib/kessler 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
 ```
 
-2026-11-07 68 → 2026-12-07 69（+1）
+2026-11-08 69 → 2026-12-08 69（+0）
 
 
 ---

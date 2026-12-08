@@ -44,12 +44,12 @@ Stable Diffusion 架构的最小化 PyTorch 复现项目，支持 text-to-image 
 ```mermaid
 xychart-beta
     title "notaryanramani/mini-stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-07 11 → 2026-12-07 11（+0）
+2026-11-08 11 → 2026-12-08 11（+0）
 
 
 ---

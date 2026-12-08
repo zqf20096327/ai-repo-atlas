@@ -2,15 +2,15 @@
 
 ⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/milvus-io/talon) · 组织维护
 
-**分布式 S3 对象存储缓存（Rust）：元数据不随数据增长**
+**为对象存储提供分布式缓存，元数据不随数据增长**
 
-用 Rust 编写的分布式对象存储缓存系统：命名空间、文件大小、目录结构均从对象存储自身的 key listing 派生，普通文件不占用元数据记录；协调器无状态、active-active 运行。读取采用零拷贝路径（sendfile/splice + io_uring）。可通过 FUSE 挂载或 Python/Java/C/Rust SDK 访问，支持预热（load/batch load）与 S3 429/503 重试。提供 Docker Compose、Helm 与源码构建三种安装方式，内置管理控制台。当前为 v0.1 pre-1.0，API 与磁盘布局可能变化；硬链接与 POSIX 锁定以报错方式拒绝。
+用 Rust 编写的分布式对象存储缓存，由 coordinator、worker、管理控制台组成。核心机制：可从对象存储 key 列表重建的元数据（命名空间、大小、mtime、目录结构）不落库，普通文件零元数据记录，无 inode 上限与单点；S3 客户端可直接读取其写入内容。读取路径基于 io_uring 与 sendfile/splice 零拷贝，README 给出回环与跨节点两组吞吐数据。提供 FUSE 挂载与 Python/Java/C/Rust SDK、批量预热命令。v0.2 处于 pre-1.0，API 与磁盘布局可能变化；硬链接与 POSIX 锁定被拒绝而非模拟。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 元数据从 S3 key listing 派生，普通文件零元数据记录
-- 零拷贝读取路径（sendfile/splice，io_uring 驱动）
-- FUSE 挂载与 Python/Java/C/Rust SDK 四种访问方式
-- 支持按文件/批量的缓存预热与 S3 限流自动重试
+- 元数据零记录设计：命名空间与目录结构由 S3 key 列表推导，无每文件行数
+- 普通 S3 客户端可直接读取 Talon 写入的数据，无专有磁盘格式
+- io_uring 零拷贝读路径，提供回环与 25GbE 跨节点成对基准数据
+- pjdfstest 99.2% 通过率可一键复现；coordinator 无状态 active-active
 
 ## 适用场景
 
-- 为模型训练与 checkpoint 读写加速 S3 数据访问
-- notebook 环境以目录树形式挂载对象存储桶
-- 跨云读取与数据分析场景的共享缓存
-- Kubernetes 上部署 active-active 协调器的生产集群
+- 模型训练数据与 checkpoint 读取加速
+- notebook 场景下的数据共享与跨云读取
+- 分析工作负载的 S3 前置缓存
 
 ## 场景标签
 
- · 领域:存储/缓存基础设施
+ · 领域:存储/数据基础设施
 
 ## 证据(README 行号)
 
-> L232: - **Deciding if Talon fits** — Use cases: model
-> L234:  analytics — including where it does *not* help.
+> L6: **An object-store cache whose metadata does not grow with your data — so there
+> L229: - **Deciding if Talon fits** — Use cases: model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "milvus-io/talon 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-07"]
-    y-axis "stars" 29 --> 36
-    line [30, 32, 34, 35, 35]
+    title "milvus-io/talon 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
+    y-axis "stars" 31 --> 36
+    line [32, 34, 35, 35]
 ```
 
-2026-11-07 30 → 2026-12-07 35（+5）
+2026-11-08 32 → 2026-12-08 35（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `6f9fcc766e41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f53d01edb094` · [字段定义](../../DATASET.md)*

@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Shreejan-git/ai_ml_companies_in_nepal 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---

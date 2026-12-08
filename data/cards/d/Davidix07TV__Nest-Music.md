@@ -45,13 +45,13 @@ Nest Music 是 Metrolist 与 Kodama 项目的 fork，为终端用户提供 YouTu
 
 ```mermaid
 xychart-beta
-    title "Davidix07TV/Nest-Music 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-07"]
-    y-axis "stars" 10 --> 18
-    line [11, 13, 16, 17, 17]
+    title "Davidix07TV/Nest-Music 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-11-30", "2026-12-08"]
+    y-axis "stars" 12 --> 18
+    line [13, 16, 17, 17]
 ```
 
-2026-11-07 11 → 2026-12-07 17（+6）
+2026-11-08 13 → 2026-12-08 17（+4）
 
 
 ---

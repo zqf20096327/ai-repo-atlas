@@ -45,12 +45,12 @@ msitarzewski/agency-agents 的日语社区版，收录 413 个 AI 专家角色�
 ```mermaid
 xychart-beta
     title "sscodeai/agency-agents-ja 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-07 10 → 2026-12-07 10（+0）
+2026-11-08 10 → 2026-12-08 10（+0）
 
 
 ---

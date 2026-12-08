@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tenhkspark/langguard 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "tenhkspark/langguard 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 15 --> 21
-    line [16, 20]
+    line [16, 20, 20]
 ```
 
-2026-12-06 16 → 2026-12-07 20（+4）
+2026-12-06 16 → 2026-12-08 20（+4）
 
 
 ---

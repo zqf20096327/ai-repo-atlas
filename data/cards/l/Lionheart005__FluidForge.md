@@ -40,6 +40,18 @@
 > L13: Then you decide what objective function (`Objectives` / `Fitness`) the algorithm should optimize for — plus optiona
 > L32: FluidForge is a code-first optimization framework that couples parametric C# geometry generation (3D voxel modeling
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lionheart005/FluidForge 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9c547d708256` · [字段定义](../../DATASET.md)*

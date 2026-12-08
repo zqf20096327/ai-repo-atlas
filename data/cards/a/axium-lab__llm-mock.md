@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/axium-lab/llm-mock) · 组织维护
 
-**自托管多厂商 LLM API mock 服务器，用于集成测试**
+**自托管的多厂商 LLM API mock 服务器：无需真实 key 做集成测试**
 
-本地运行的 LLM 提供商 API mock 服务器：以相同端点、响应形状、错误封装与 SSE 流式格式复刻 OpenAI、Anthropic、Gemini、Gemini Enterprise 与 Azure 的契约，返回确定性回复（id 为内容哈希、时间戳由其派生），无状态。通过请求头（如 x-llm-mock-response）控制回复内容，覆盖鉴权成败、内容过滤等失败路径，CI 中用官方 SDK 验证兼容性。面向需要在 CI 中测试 LLM 集成而不消耗真实 API 调用或暴露密钥的开发者；可用 Bun 运行源码或 Docker 镜像部署。
+为集成测试提供的本地 LLM 厂商 API 模拟服务器：通过改 baseURL 接入，应用代码零改动。模拟 OpenAI、Anthropic、Gemini、Gemini Enterprise、Azure 等七条 API 通道的端点、响应结构、错误封套与 SSE 流式约定，覆盖 chat completions、Responses API、Messages API、工具调用、embeddings、文件上传、批处理与 token 计数。响应确定性（id 为内容哈希），无状态设计；通过请求头控制指定回复或强制错误码。用 Bun 运行或 Docker 部署，另有免费托管实例。面向在 CI 中测试 LLM 集成的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 复刻 5 个提供商（OpenAI/Anthropic/Gemini/Gemini Enterprise/Azure）的 API 契约与错误封装
-- 确定性无状态回复：同一请求返回相同字节，适配快照测试
-- 请求头控制回复内容（文本、Base64、tool calls、内容过滤判定）
-- 提供免费托管实例 api.llm-mock.dev 与 GHCR 多架构 Docker 镜像
+- 七条厂商 API 通道，端点/错误封套/SSE 约定逐一对齐官方 SDK
+- 响应确定性：id 为内容哈希，快照测试友好
+- 请求头控制回复内容与强制 429/500/503/529 等错误状态
+- 官方 openai/anthropic/google/azure SDK 在 CI 中作为客户端验证兼容性
 
 ## 适用场景
 
-- 在 CI 中测试 LLM 应用而不产生真实 API 费用
-- 验证应用的错误处理路径（无效密钥、未知模型、验证错误）
-- 开源项目提供一个无需密钥即可对接的演示端点
+- CI 中测试 LLM 集成而不支付真实 API 费用
+- 避免测试环境泄漏 API key
+- 测试 SDK 的错误处理路径（限流、无效 key、内容过滤）
+- 对依赖 LLM 的应用做快照测试
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L12: **A drop-in mock of LLM provider APIs for integration tests and open source projects. Change the `baseURL`, keep yo
-> L14: Testing an app built on an LLM SDK usually means paying for real API calls in CI, or leaking a key into a place it 
+> L36: - **Zero setup.** One Docker command, or `bun install && bun start`. The valid keys ship in the repo.
+> L40: Each provider mounts under its own prefix and implements its own contract — its own auth scheme, its own error enve
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "axium-lab/llm-mock 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-05", "2026-12-07"]
-    y-axis "stars" 26 --> 33
-    line [27, 29, 30, 31, 32, 32]
+    title "axium-lab/llm-mock 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-20", "2026-12-05", "2026-12-08"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32, 32]
 ```
 
-2026-11-07 27 → 2026-12-07 32（+5）
+2026-11-08 29 → 2026-12-08 32（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `47622d5f180d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `207e8082f90d` · [字段定义](../../DATASET.md)*

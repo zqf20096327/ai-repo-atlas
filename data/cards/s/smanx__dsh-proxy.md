@@ -2,56 +2,56 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/smanx/dsh-proxy) · [官网](https://github.com/smanx/dsh-proxy/releases) · 个人维护 · 中文 README
 
-**把本地 DSH 服务暴露到局域网的反向代理（HTTP+WS）**
+**把本地 DSH 服务转发到局域网的 HTTP/WebSocket 反向代理**
 
-面向 DSH（DeepSeek Harness）用户的双形态反向代理：插件版随 `dsh web` 启停、带设置页面；独立可执行版有 Go（6-7 MB，标准库实现）与 Node.js SEA 打包（83-119 MB）两个等价单文件版本。核心机制包括 HTTP+WebSocket 全协议转发、Basic Auth（含 WS 握手统一校验）、Origin 对齐与 Host 改写以通过 DSH `/api` 同源校验、`crypto.randomUUID` polyfill 注入、可选免 token 首次访问（会移除 DSH 自身 token 校验，需与用户名密码搭配）。支持交互式配置记忆与 CLI 免交互参数，5 平台构建产物由 CI 自动发布。
+面向 DeepSeek Harness（DSH）用户：把运行在 127.0.0.1:3080 的 DSH 服务通过 HTTP + WebSocket 反向代理暴露给局域网设备访问。提供两种形态：作为 DSH 插件（npm/GitHub/本地路径安装，随 dsh web 或桌面应用启停，带设置页面），或 Go/Node 单文件独立可执行版。支持 Basic Auth、Origin 对齐与 Host 改写、HTML 注入 crypto.randomUUID polyfill，以及 dsh 0.1.1+ 的 loopback 信任补丁。限制：桌面端只能经图形界面安装插件；默认凭据 admin/admin 需自行修改。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- HTTP + WebSocket 反向代理，LAN 访问 DSH 本地 3080 端口
-- 插件版随 `dsh web` 启停，带设置页面（状态/端口/凭据）
-- Go 单文件版 6-7 MB（标准库 httputil.ReverseProxy）与 Node SEA 版两个等价实现
-- 免交互 CLI 参数与 config.json 配置记忆，支持计划任务
+- 插件版随 dsh web/桌面应用启停，无需单独进程，带局域网代理设置页面
+- 独立版提供 Go（6-7 MB）与 Node SEA（83-119 MB）两个等价单文件可执行程序，覆盖 win/linux/macos 五平台
+- Basic Auth 统一校验 HTTP 与 WS 握手，支持免 token 首次访问（默认关闭）
+- 重写所服务 JS 以解除 LAN 访问下的设置页不可用提示
 
 ## 适用场景
 
-- 在局域网其他设备上访问本机运行的 DSH 服务
-- 为局域网暴露的 DSH 加 Basic Auth 访问控制
-- 无需常驻独立进程，以插件方式随 dsh web 托管代理
+- 在手机/平板等局域网设备上访问本机运行的 DSH 界面
+- 给局域网代理加上用户名密码与启动 token 免粘贴
+- 在无 Node 环境的机器上用单文件可执行程序起代理
 
 ## 场景标签
 
- · 领域:网络代理/AI 工具配套
+ · 领域:网络工具/代理
 
 ## 证据(README 行号)
 
 > L5: HTTP + WebSocket 反向代理：把局域网端口转发到本地 DSH 服务 `127.0.0.1:3080`。
-> L10: **推荐 DSH（DeepSeek Harness）用户使用**：把代理作为插件装进 web profile，**随 `dsh web` 启停**，无需单独进程、无需下载可执行文件，带完整设置页面。
+> L10: **推荐 DSH（DeepSeek Harness）用户使用**：把代理作为插件装进 `web` 或 `desktop` profile，**随 `dsh web` / 桌面应用启停**，无需单独进程、无需下载可执行文件，带完整设
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "smanx/dsh-proxy 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 26 --> 33
-    line [27, 32, 32]
+    title "smanx/dsh-proxy 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-07 27 → 2026-12-07 32（+5）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `9457503b4a3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `830691b45c4d` · [字段定义](../../DATASET.md)*

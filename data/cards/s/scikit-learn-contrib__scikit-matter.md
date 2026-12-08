@@ -45,12 +45,12 @@ scikit-matter 提供 scikit-learn 兼容的工具集合，实现源自材料科�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/scikit-matter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-14", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-14", "2026-12-08"]
     y-axis "stars" 97 --> 100
     line [98, 99, 99]
 ```
 
-2026-11-07 98 → 2026-12-07 99（+1）
+2026-11-08 98 → 2026-12-08 99（+1）
 
 
 ---

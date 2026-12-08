@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Leo-Corporation/ColorPicker 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
-    y-axis "stars" 105 --> 109
-    line [108, 107, 106, 106]
+    title "Leo-Corporation/ColorPicker 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-08"]
+    y-axis "stars" 105 --> 108
+    line [107, 106, 106]
 ```
 
-2026-11-07 108 → 2026-12-07 106（-2）
+2026-11-08 107 → 2026-12-08 106（-1）
 
 
 ---

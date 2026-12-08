@@ -46,13 +46,13 @@ Feather Wand 是 Apache JMeter 的 AI 插件（jar 形式），提供聊天界�
 
 ```mermaid
 xychart-beta
-    title "QAInsights/jmeter-ai 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    title "QAInsights/jmeter-ai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-08"]
+    y-axis "stars" 65 --> 68
+    line [66, 67, 67]
 ```
 
-2026-11-07 65 → 2026-12-07 67（+2）
+2026-11-08 66 → 2026-12-08 67（+1）
 
 
 ---

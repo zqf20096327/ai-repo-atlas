@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Burakkylmz/llm-token-economics-lab 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 17 --> 25
-    line [18, 22, 23, 24, 24]
+    title "Burakkylmz/llm-token-economics-lab 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-12-04", "2026-12-08"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-02 18 → 2026-12-07 24（+6）
+2026-11-08 22 → 2026-12-08 24（+2）
 
 
 ---

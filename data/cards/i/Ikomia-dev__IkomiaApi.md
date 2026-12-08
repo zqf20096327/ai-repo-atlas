@@ -45,13 +45,13 @@ Ikomia API 是一个 Python 库，将研究算法封装为可部署任务：通�
 
 ```mermaid
 xychart-beta
-    title "Ikomia-dev/IkomiaApi 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 245 --> 248
-    line [247, 246, 246]
+    title "Ikomia-dev/IkomiaApi 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 245 --> 247
+    line [246, 246]
 ```
 
-2026-11-07 247 → 2026-12-07 246（-1）
+2026-11-08 246 → 2026-12-08 246（+0）
 
 
 ---

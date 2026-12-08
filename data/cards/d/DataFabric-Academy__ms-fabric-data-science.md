@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DataFabric-Academy/ms-fabric-data-science 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 97 --> 100
-    line [98, 99, 99]
+    title "DataFabric-Academy/ms-fabric-data-science 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 98 --> 100
+    line [99, 99]
 ```
 
-2026-11-07 98 → 2026-12-07 99（+1）
+2026-11-08 99 → 2026-12-08 99（+0）
 
 
 ---

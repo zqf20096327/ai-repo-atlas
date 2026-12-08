@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alpha9584/mimir-visual-decoder 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "Alpha9584/mimir-visual-decoder 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 5 --> 9
-    line [6, 8]
+    line [6, 8, 8]
 ```
 
-2026-12-06 6 → 2026-12-07 8（+2）
+2026-12-06 6 → 2026-12-08 8（+2）
 
 
 ---

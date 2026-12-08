@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-papers 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "google-deepmind/formal-papers 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 105 --> 893
-    line [170, 828]
+    line [170, 828, 828]
 ```
 
-2026-12-06 170 → 2026-12-07 828（+658）
+2026-12-06 170 → 2026-12-08 828（+658）
 
 
 ---

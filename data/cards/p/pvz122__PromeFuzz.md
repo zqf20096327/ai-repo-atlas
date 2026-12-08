@@ -45,13 +45,13 @@ PromeFuzz 是利用大语言模型为 C/C++ 库自动生成模糊测试 harness�
 
 ```mermaid
 xychart-beta
-    title "pvz122/PromeFuzz 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 62 --> 66
-    line [63, 65, 65]
+    title "pvz122/PromeFuzz 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-07 63 → 2026-12-07 65（+2）
+2026-11-08 65 → 2026-12-08 65（+0）
 
 
 ---

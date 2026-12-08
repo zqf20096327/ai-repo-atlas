@@ -45,12 +45,12 @@ OpenClaw 的连接插件：通过 REST API 与 Socket.IO 将 OpenClaw 接入 Ope
 ```mermaid
 xychart-beta
     title "Skyzi000/openclaw-open-webui-channels 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-30", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-07 57 → 2026-12-07 58（+1）
+2026-11-08 57 → 2026-12-08 58（+1）
 
 
 ---

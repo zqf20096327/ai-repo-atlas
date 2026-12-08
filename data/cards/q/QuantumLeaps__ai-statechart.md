@@ -45,13 +45,13 @@ Quantum Leaps 发布的 Linear Statechart Notation 参考实现演示：以缩�
 
 ```mermaid
 xychart-beta
-    title "QuantumLeaps/ai-statechart 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    title "QuantumLeaps/ai-statechart 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 8 --> 28
-    line [9, 11, 19, 22, 27]
+    line [9, 11, 19, 22, 27, 27]
 ```
 
-2026-12-03 9 → 2026-12-07 27（+18）
+2026-12-03 9 → 2026-12-08 27（+18）
 
 
 ---

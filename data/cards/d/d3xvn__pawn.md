@@ -40,6 +40,18 @@
 > L3: A **0.94M-parameter** chess transformer that plays without search: one forward pass per move,
 > L110: Requires macOS on Apple silicon (MLX), uv, and for matches and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "d3xvn/pawn 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 97 --> 99
+    line [98, 98]
+```
+
+2026-12-07 98 → 2026-12-08 98（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0363c1884222` · [字段定义](../../DATASET.md)*

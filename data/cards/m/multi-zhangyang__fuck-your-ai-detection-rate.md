@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "multi-zhangyang/fuck-your-ai-detection-rate 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-07"]
-    y-axis "stars" 114 --> 121
-    line [115, 119, 120, 119, 119]
+    title "multi-zhangyang/fuck-your-ai-detection-rate 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-03", "2026-12-08"]
+    y-axis "stars" 118 --> 121
+    line [119, 120, 119, 119]
 ```
 
-2026-11-07 115 → 2026-12-07 119（+4）
+2026-11-08 119 → 2026-12-08 119（+0）
 
 
 ---

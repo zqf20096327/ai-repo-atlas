@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cskonopka/broadcast-research 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    title "cskonopka/broadcast-research 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 13, 13]
+    line [14, 13, 13]
 ```
 
-2026-11-07 13 → 2026-12-07 13（+0）
+2026-11-08 14 → 2026-12-08 13（-1）
 
 
 ---

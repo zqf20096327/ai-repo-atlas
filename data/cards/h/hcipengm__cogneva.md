@@ -2,57 +2,57 @@
 
 ⭐ 37 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hcipengm/cogneva) · 个人维护 · 中文 README
 
-**分布式 AI 多智能体自治系统：自启动、自运行、自进化的数字员工框架**
+**分布式多智能体自治系统：数字员工长期自主运行**
 
-Rust 编写的分布式 AI 多智能体自治系统，围绕三阶段能力组织：元启动（单条 bootstrap.sh 在空白 Linux 机器上探测环境、自适应选择 K3s/K8s 部署并自修复依赖）；真自治（cog-orchestrator 目标分解、cog-agent ReAct 内核、Squad 自组织协作，无预设 DAG，事件总线驱动）；全进化（源码级 + 制品级双轨演化，带 A/B 统计验证与沙箱内 git apply/cargo test/原子切换、失败自动回滚）。进化输入来自 WebUI/API/GitHub issue 与系统自省，支持 A2A 协议接入。需 Rust 1.85+，系统处于自评 R4 阶段（其自定标尺，非行业标准）。
+以 Rust 编写的分布式多智能体自治系统，自称定位为可 24×7 运行的数字员工基础设施。机制分三层：Meta-bootstrapping 通过 bootstrap.sh 在空白 Linux 机器上自动探测环境、部署 K3s/K8s 并启动网关与 WebUI；Real-autonomy 由事件总线驱动的感知-决策-执行闭环实现目标分解、自组织协作与故障自愈，无预设 DAG；Omni-evolution 观测运行时数据、反思提炼经验，生成代码变更与可热交换的策略工件，经 A/B 评测后原子切换并自动回滚。README 给出 R0–R5 的 RSI 成熟度阶梯并标注自身位于 R4。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单命令 bootstrap.sh 从空白 Linux 机器自适应部署 K3s/K8s
-- 无预设 DAG 的多 Agent 事件总线协作与自愈（Respawner/BinarySwitcher）
-- 源码级+制品级双轨自我进化，A/B 统计显著性验证与自动回滚
-- A2A 协议接口与 GitHub issue/PR 外部进化输入
+- 单一 shell 命令从空白 Linux 机器完成环境探测、K3s/K8s 自适应部署与自修复
+- 事件总线驱动的多 Agent 实时协作，无预设 DAG，故障自动恢复或回滚
+- 双轨进化：源码级代码变更 + 运行时可热交换的 JSON 策略工件（append-only 版本、ACTIVE 指针回滚）
+- 变更经 git apply --check、cargo test、A/B 统计显著性验证后原子切换
 
 ## 适用场景
 
-- 让数字员工 7×24 小时朝目标自主执行长周期任务
-- 搭建可自我部署、自我修复、自我改进的 AI 基础设施
-- 通过 WebUI/API/A2A 下达目标并跟踪系统自主执行
+- 在服务器上长期托管多 Agent 协作任务，设定目标后由系统自行推进
+- 让系统根据 GitHub issue/PR 或 API 注入的目标自我迭代代码与策略
+- 通过 A2A 协议向系统提交演化意图并流式获取状态
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Cogneva (pronounced /kɒɡˈneɪvə/), from **Cognition** + **Emerge** + **Nova**, is a **distributed AI multi-agent aut
-> L34: - **Bootstrapping architecture**: a minimal Rust bootstrapper acts as the "seed of the system". It checks itself, r
-> L46: - **Decision layer**: `cog-orchestrator` decomposes goals into tasks; `MetaLearning` recommends strategies based on
+> L47: - **Execution layer**: `cog-orchestrator`'s **Process** (DAG orchestration) drives `cog-collaboration`'s **Squad** 
+> L65: - **External intent / goal input**: humans or other AIs inject requirements, problems, and goals through WebUI, API
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hcipengm/cogneva 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 33 --> 39
-    line [34, 36, 37, 38, 37, 37]
+    title "hcipengm/cogneva 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-15", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38, 37, 37]
 ```
 
-2026-11-07 34 → 2026-12-07 37（+3）
+2026-11-08 36 → 2026-12-08 37（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `55ffa6ee9569` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `3d68d58468a8` · [字段定义](../../DATASET.md)*

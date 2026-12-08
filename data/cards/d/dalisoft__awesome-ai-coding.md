@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dalisoft/awesome-ai-coding 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 42 --> 49
-    line [43, 47, 48, 48]
+    title "dalisoft/awesome-ai-coding 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 46 --> 49
+    line [47, 48, 48]
 ```
 
-2026-11-07 43 → 2026-12-07 48（+5）
+2026-11-08 47 → 2026-12-08 48（+1）
 
 
 ---

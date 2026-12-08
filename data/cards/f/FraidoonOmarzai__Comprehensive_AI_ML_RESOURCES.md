@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FraidoonOmarzai/Comprehensive_AI_ML_RESOURCES 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-07 39 → 2026-12-07 39（+0）
+2026-11-08 39 → 2026-12-08 39（+0）
 
 
 ---

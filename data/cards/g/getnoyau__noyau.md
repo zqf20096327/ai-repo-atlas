@@ -42,6 +42,18 @@
 > L6:  For developers, builders and teams — run 25+ AI agent CLIs on your machine with shared memory, GitLab/GitHub/Jira w
 > L70: Noyau pairs a coding workspace with an orchestration layer:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getnoyau/noyau 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-07 33 → 2026-12-08 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `528a1df1e586` · [字段定义](../../DATASET.md)*

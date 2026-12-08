@@ -46,13 +46,13 @@ relore 将一个仓库完整的 issue 与 pull-request 历史建索引，并在�
 
 ```mermaid
 xychart-beta
-    title "huggingface/relore 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
+    title "huggingface/relore 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 9 --> 65
-    line [13, 39, 61]
+    line [13, 39, 61, 61]
 ```
 
-2026-11-07 13 → 2026-12-07 61（+48）
+2026-11-08 13 → 2026-12-08 61（+48）
 
 
 ---

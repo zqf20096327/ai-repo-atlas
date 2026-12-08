@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nondual-Observer/dna-weight-editing 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-07"]
+    title "Nondual-Observer/dna-weight-editing 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-07", "2026-12-08"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-19 3 → 2026-12-07 4（+1）
+2026-11-19 3 → 2026-12-08 4（+1）
 
 
 ---

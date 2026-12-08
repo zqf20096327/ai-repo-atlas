@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mayaradaher/challenge-Amazon 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
+    title "mayaradaher/challenge-Amazon 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
     y-axis "stars" 28 --> 31
-    line [30, 29, 30, 30]
+    line [29, 30, 30]
 ```
 
-2026-11-07 30 → 2026-12-07 30（+0）
+2026-11-08 29 → 2026-12-08 30（+1）
 
 
 ---

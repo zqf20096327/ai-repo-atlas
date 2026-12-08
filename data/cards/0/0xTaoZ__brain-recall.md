@@ -1,10 +1,10 @@
 # 0xTaoZ/brain-recall
 
-⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护
 
-**给编码 agent 提供跨会话共享记忆的本地检索框架**
+**给编码 agent 提供跨工具共享本地记忆的 CLI+MCP 检索框架**
 
-将 Claude Code、Codex、Gemini CLI、OpenCode、Cursor 等编码 agent 已产生的会话日志与记忆文件做原文索引（SQLite 全文 + trigram），提供规则层（git 版本化、人工审核）与证据层（按需搜索）两层结构；agent 通过 CLI 命令或 MCP 服务器搜索历史，返回带 file:line 出处的内容。全程无 LLM 调用、无网络、数据不出本机；ingest 阶段先移除凭据再入库，支持私有域隔离与 forget 删除。基准显示对历史工作问题的回答覆盖从 17/29 提升至 28/29，单次检索返回约 2k token。
+将 Claude Code、Codex、Gemini CLI、OpenCode、Cursor 等编码 agent 已写入磁盘的会话日志与记忆文件原样索引进本地 SQLite 全文检索库，配合 git 版本化的规则层（CLAUDE.md/AGENTS.md 约定）组成两层记忆。检索走词法三元组索引，无 LLM 调用、无网络请求，命中带 file:line 出处；ingest 前做密钥脱敏与无关内容过滤。通过 pip 安装，提供 CLI 与 MCP server 两种接入方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对多 agent 原始会话日志做 verbatim 索引，检索无需 LLM 调用
-- CLI 与 MCP 服务器两种接入方式，兼容任意 MCP 客户端
-- ingest 前移除凭据，命中结果带出处标注防提示注入重放
-- 可索引安装前已有的历史会话，无预热期
+- Raw-RAG 路线：原样索引会话日志，写入时不做 LLM 抽取改写
+- 本地 SQLite 全文索引，无 LLM 调用、无服务器、无数据外发
+- ingest 前脱敏密钥，命中带 file:line 可审计出处
+- MCP server 接入（uvx brain-recall mcp）供 Cursor、Claude Desktop 等客户端使用
 
 ## 适用场景
 
-- 让编码 agent 回答上次怎么修复、哪个版本被固定等历史问题
-- 团队多个 agent 共享同一份约定与决策规则
-- 在工作笔记本上离线检索 agent 历史，数据不出本机
-- 压缩长会话前保留可检索的完整历史
+- 让 Claude Code 直接回答'上次怎么修的这个问题'而不重做调查
+- 团队多个 agent（Codex 周一修的 bug，Claude Code 周五也能查到）
+- 在办公笔记本上本地索引历史会话，密钥不进索引
+- 缩短长会话：用 2k token 检索代替重读 56k token 会话
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L7: **One memory framework for every coding agent, every model and every teammate.**
-> L10: every new session starts blank. `brain-recall` turns everything your agents
-> L37: In Cursor, Claude Desktop or any MCP client: `uvx brain-recall mcp` (details).
+> L9: Claude Code, Codex, Gemini CLI, OpenCode: each agent keeps its own notes, and
+> L41: In Cursor, Claude Desktop or any MCP client: `uvx brain-recall mcp` (details).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "0xTaoZ/brain-recall 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "0xTaoZ/brain-recall 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 10 --> 39
-    line [12, 37]
+    line [12, 37, 37]
 ```
 
-2026-12-06 12 → 2026-12-07 37（+25）
+2026-12-06 12 → 2026-12-08 37（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7d408613acc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `eb19d0bf1ecd` · [字段定义](../../DATASET.md)*

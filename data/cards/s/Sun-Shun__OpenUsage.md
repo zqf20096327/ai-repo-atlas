@@ -40,6 +40,18 @@
 > L5: An always-on-top, lightweight desktop usage dock for local AI coding tools on Linux and macOS, with presentation and
 > L60: |Tool|Local Detection Source|Displayed Data|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sun-Shun/OpenUsage 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `678702ab51b2` · [字段定义](../../DATASET.md)*

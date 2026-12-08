@@ -41,6 +41,18 @@ SillyTavern 的 fork，前端经重设计为 GNOME/KDE 风格的图形 shell，�
 > L153: 2. **A focus on roleplay and storytelling.** SillyBunny has a more opinionated purpose than upstream SillyTavern. 
 > L154: 3. **Modernised features.** We aim to constantly implement new and interesting features that can take advantage of
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SillyBunnyTeam/SillyBunny 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 165 --> 167
+    line [166, 166]
+```
+
+2026-12-07 166 → 2026-12-08 166（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8f0b37e9c269` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bjcoombs/ai-native-toolkit) · 个人维护
 
-**面向 AI 协作开发的 Claude Code 插件与 Agent Skills 工具集**
+**为 AI 参与开发的仓库提供就绪度评估与技能集的 Claude Code 插件**
 
-一个 Claude Code 插件，同时提供可上传到 claude.ai、Claude Desktop 等支持 skills 格式助手的独立技能包。核心含五个技能：/assess 按 0-8 共 9 层契约模型对代码库做 AI 就绪度评分并生成复杂度热点图与文档导航图，/huddle 提供六顶帽结构化多视角审议，/deslop 检测并移除 AI 写作痕迹，/skill-forge 通过评审轮次强化技能，/semantic-compress 压缩 LLM 指令文档。另有 GitHub Action 形式的 CI 评估门，其确定性引擎不消耗 AI token。限制：完整插件需 Claude Code，独立版仅覆盖部分技能。
+以 Claude Code 插件形式提供一组 agent skills：/assess 用确定性引擎给仓库的 AI agent 就绪度评分并输出 1-4 级自主度 Step 与阻塞门；/huddle 做六顶思考帽多方 deliberation；/deslop 检测并清除 AI 生成文本痕迹；/skill-forge 经评审轮次加固技能；另有跨仓库同步、状态报告与文档矛盾检测等技能。部分技能提供独立 ZIP，可上传至支持 skills 格式的任意助手。还提供同名 GitHub Action 作为 CI 门禁，采集数据阶段零 AI token。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- /assess 按 9 层契约模型（0-8）评分并生成复杂度热点 SVG 与文档导航图 SVG
-- /deslop 基于 Wikipedia 'Signs of AI writing' 检测 AI 写作痕迹
-- 技能以独立 Agent Skills ZIP 发布，不依赖 Claude Code
-- GitHub Action 版评估门使用零 AI token 的确定性引擎
+- /assess 输出自主度 Step（1 Assisted 到 4 Autonomous）及阻断下一级的具名门
+- 生成复杂度热点热图与文档可导航性图 SVG，支持前后对比与三类公共仓库校准
+- /deslop 基于 Wikipedia 的 AI 写作特征清单检测夸饰、三段式、填充措辞等
+- CI 门禁（GitHub Action）与 /assess 共用确定性引擎，采集阶段零 AI token
 
 ## 适用场景
 
-- 评估团队代码库引入 AI agent 贡献者的就绪度
-- 在 PR 中以 CI 门禁检查代码库 AI 就绪指标
-- 清理 AI 生成内容中的写作痕迹
-- 通过六顶帽流程做多视角技术审议
+- 评估仓库是否已具备让 AI agent 安全自主贡献的条件
+- 在 PR 流程中以 CI 门禁持续约束代码库的 AI 可读性
+- 批量同步并巡检组织下多个仓库的状态与就绪度
+- 清洗 AI 生成文档中可辨识的写作痕迹
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: A Claude Code plugin - and a set of standalone skills for **any AI assistant**: skills and agents for AI-native deve
-> L25: - **`/assess`** - score any codebase's readiness for AI agent contributors against a 9-layer (0-8) contract model (
+> L9: This is a Claude Code plugin with skills and agents for AI-native development. It is also a set of standalone skills
+> L17: > **Here from the GitHub Marketplace?** You found the **AI-Readiness Assess Gate**, the CI-gate half of this toolki
+> L29: - **`/assess`** measures how ready a codebase is for AI agent contributors (the glossary explains each term in plai
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bjcoombs/ai-native-toolkit 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-08"]
     y-axis "stars" 31 --> 38
     line [32, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-07 32 → 2026-12-07 37（+5）
+2026-11-08 32 → 2026-12-08 37（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b1ec2fe7ec25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `45ae975f8cdb` · [字段定义](../../DATASET.md)*

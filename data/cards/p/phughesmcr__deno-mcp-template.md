@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/phughesmcr/deno-mcp-template) · [官网](https://jsr.io/@phughesmcr/deno-mcp-template) · 个人维护
 
-**Deno 编写 MCP 服务器的全功能模板：一键生成多格式分发**
+**用 Deno 构建与发布 MCP 服务器的模板仓库**
 
-面向 TypeScript 开发者的 MCP 服务器项目模板：克隆后运行 setup 脚本替换占位符即可开始开发。内置 STDIO 与 Streamable HTTP 双传输、限流/CORS/bearer 认证等安全中间件、Deno KV 持久化状态、cron 定时任务、microVM 沙箱代码执行、实验性 MCP 任务工作流与 MCP Apps 交互式 UI。单一代码库可产出 JSR 包、原生二进制、DXT 扩展或 Deno Deploy 云端部署，并附 GitHub Actions CI/CD 工作流。
+面向 TypeScript 开发者的 MCP 服务器起始模板：克隆后经 setup 任务改名即可开发，内置 STDIO 与无状态 HTTP 双传输、限流/CORS/bearer 认证等安全中间件、Deno KV 持久化、微VM 沙箱执行、示例 tools/resources/prompts、MCP Apps UI 与 GitHub Actions CI/CD。同一代码库可产出本地 STDIO 服务、HTTP 服务、JSR 包、跨平台原生二进制（win/mac/linux 五目标）、.mcpb 捆绑包及 Deno Deploy 托管应用。基于 @modelcontextprotocol/server 2.x 与协议 2026-07-28 版，通过 --legacy-stdio 兼容 2025 版客户端（如 Claude Desktop）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单代码库支持 STDIO/HTTP 双传输与五种分发格式（JSR/二进制/DXT/Deploy）
-- 内置限流、CORS、bearer 认证、TLS、会话管理等安全中间件
-- Deno KV 持久化状态与 KV 事件存储的会话恢复
-- @deno/sandbox microVM 沙箱执行不受信代码
+- 一份代码产出 STDIO/HTTP 服务、JSR 包、原生二进制、.mcpb 捆绑与 Deno Deploy 五种分发形式
+- 内置限流、CORS、bearer 认证、DNS rebinding 校验等 HTTP 安全中间件
+- Deno KV 持久化与 @deno/sandbox 微VM 沙箱执行
+- deno task strip 一键精简示例代码，保留最小骨架
 
 ## 适用场景
 
-- 快速搭建可投入生产的 MCP 服务器项目骨架
-- 将 MCP 服务器打包为 DXT 扩展供 Claude Desktop 一键安装
-- 在 Cursor、Claude Code 等 MCP 客户端中接入本地或远程服务器
+- 快速启动一个生产级 MCP 服务器开发项目
+- 把 MCP 工具打包成 Claude Desktop 一键安装的 .mcpb
+- 为自有领域逻辑接入 elicitation、sampling、KV 订阅等 MCP 特性
+- 用 GitHub Actions 自动化 MCP 服务器的发布与部署
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发者工具
+ · 领域:LLM 基础设施/MCP 开发工具
 
 ## 证据(README 行号)
 
-> L18: **The batteries-included starting point for building production MCP servers in TypeScript.**
-> L20: Clone, run setup, start building. Ships with STDIO + HTTP transports, security middleware, persistent state, sandbo
-> L29: - a local STDIO server for Cursor, Claude Desktop, or any MCP client
+> L17: **The batteries-included starting point for building production MCP servers in TypeScript.**
+> L19: Clone, run setup, start building. Ships with STDIO + HTTP transports, security middleware, persistent state, sandbo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "phughesmcr/deno-mcp-template 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "phughesmcr/deno-mcp-template 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-07 33 → 2026-12-07 34（+1）
+2026-11-08 34 → 2026-12-08 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1ee238d4e659` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `e15438177f47` · [字段定义](../../DATASET.md)*

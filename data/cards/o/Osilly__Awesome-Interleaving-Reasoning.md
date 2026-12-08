@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Osilly/Awesome-Interleaving-Reasoning 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    title "Osilly/Awesome-Interleaving-Reasoning 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
     y-axis "stars" 282 --> 285
-    line [283, 284, 283, 283]
+    line [284, 283, 283]
 ```
 
-2026-11-07 283 → 2026-12-07 283（+0）
+2026-11-08 284 → 2026-12-08 283（-1）
 
 
 ---

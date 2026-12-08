@@ -40,6 +40,18 @@
 > L12: Checkstack is a self-hosted, source-available monitoring platform. It runs health checks, ingests your metrics, log
 > L23: - **🤖 Full AI parity.** The built-in AI assistant and the MCP server expose one shared tool registry, so an agent c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "enyineer/checkstack 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-07 21 → 2026-12-08 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6f2bd3ebf756` · [字段定义](../../DATASET.md)*

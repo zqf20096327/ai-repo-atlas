@@ -1,10 +1,10 @@
 # kaiser-data/free-llm-proxy-router
 
-⭐ 32 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 组织维护
+⭐ 32 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 个人维护
 
-**Go 单二进制免费 LLM 代理路由器：聚合各家免费额度为一个 OpenAI 兼容端点**
+**把各家免费 LLM 额度聚合为单一 OpenAI 兼容端点的本地代理**
 
-用 Go 编写的本地代理服务器，将多家提供商的免费层（OpenRouter、Groq、Gemini、Cerebras、GitHub Models、Ollama 等 10 家）聚合为 localhost:8080 上的单一 OpenAI 兼容端点。请求按 13 种路由策略选择模型，遇 429 限流时经 5 级回退链自动切换提供商并对限流方设置冷却；免费模型目录通过扫描提供商 API 自动发现。附带 catalog 扫描与 benchmark 两个辅助二进制。面向想在脚本、agent、homelab 或 CI 中获得免费推理而不部署大型网关的开发者，需自备至少一个 API key。
+用 Go 编写的单个静态二进制，运行在本地，将用户持有的多家厂商免费额度（Groq、Gemini、Cerebras、OpenRouter、GitHub Models 等 16 家）暴露为一个 OpenAI 兼容端点。核心机制：从厂商模型 API 自动发现免费模型（每周重扫，479 个）、按策略排序（auto/speed/coding/long_context 等）、失败回退链（429/404/401 等状态触发冷却与切换）、流式透传，全部失败时返回 503 与 Retry-After。约 12 MB 内存占用，提供安装脚本、.deb/.rpm/.apk 包、Windows zip 与 Docker。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点聚合 10 家免费层提供商
-- 5 级自动回退链与 429 冷却机制
-- 13 种路由策略（speed/volume/coding/long_context 等）
-- 免费模型目录由扫描提供商 API 自动发现，每周刷新
+- 单静态二进制（约 10 MB，无运行时、无数据库），空闲内存约 12 MB
+- 自动扫描 16 家厂商模型 API 生成免费模型目录，每周刷新
+- 429/404/401 等状态驱动的按模型/按密钥冷却与回退链
+- model=auto 或策略名（coding/speed/long_context 等）路由
 
 ## 适用场景
 
-- 让 aider、Cline、Open WebUI 等工具用免费模型额度持续工作
-- 脚本或 CI 中避免免费额度限流中断
-- 树莓派/NAS/低配 VPS 上运行轻量 LLM 代理
+- 让依赖单个免费额度的脚本或编码 agent 在限额后自动切换到其他免费模型
+- 多个 GUI 工具统一指向 localhost:8080/v1 共享一套免费额度
+- 在树莓派、RISC-V 开发板等低配设备上为本地 agent 提供模型端点
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L9: Point any OpenAI-compatible tool at `localhost:8080`. When Groq hits its rate limit, the request moves to Gemini, th
-> L33: - **Single endpoint** at `localhost:8080` — drop-in replacement for the OpenAI API
-> L35: - **Falls back** automatically when a provider is rate-limited or unavailable
+> L5: **One Go binary turns every free LLM tier you have into a single OpenAI-compatible endpoint.**
+> L64: 1. **Your tool** sends a normal OpenAI chat request, with `model` set to `auto`, a strategy (`coding`, `speed`, `lo
+> L107: In GUI tools (Continue, Cline, Open WebUI, LibreChat…), add an "OpenAI-compatible" provider with base URL `http://
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kaiser-data/free-llm-proxy-router 星数(近 12 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
-    y-axis "stars" 8 --> 34
-    line [10, 14, 16, 18, 19, 21, 23, 26, 27, 29, 31, 32]
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"]
+    y-axis "stars" 13 --> 33
+    line [14, 16, 18, 19, 21, 23, 26, 27, 29, 31, 32, 32]
 ```
 
-2026-11-07 10 → 2026-12-07 32（+22）
+2026-11-08 14 → 2026-12-08 32（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `96697429ed27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b81df8c07758` · [字段定义](../../DATASET.md)*

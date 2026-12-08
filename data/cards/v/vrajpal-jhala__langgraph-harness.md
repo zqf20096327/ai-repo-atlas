@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vrajpal-jhala/langgraph-harness) · [官网](https://vrajpal-jhala.github.io/langgraph-harness/) · 个人维护
 
-**面向 GitLab 的自托管 AI 编程代理平台**
+**自托管的 GitLab/GitHub AI 编码代理平台**
 
-基于 LangGraph 构建的自托管平台，提供四种代理：MR 审查（webhook 触发读 diff 并发评论）、工作项/任务自主处理（在 Kata Containers VM 沙箱内运行并开 draft MR）、以及带 GitLab 工具访问的交互式聊天。支持 OpenRouter/Gemini/Groq/Ollama/sglang 多模型接入，BullMQ 队列与持久化检查点，评论发布前有筛查与运行中纠偏机制。需 Node.js 22+、Docker 与 GitLab 凭据，通过 npm 本地运行或 Docker Compose 部署。
+基于 LangGraph 构建的自托管 AI 编码代理平台，面向使用 GitLab 和 GitHub 的开发团队。包含四种代理：MR Review 在 webhook 事件触发时读取 diff 并发布评论；Work Item Resolve 与 Task Resolve 在 Kata Containers 沙箱 VM 内自主解决 issue 或任务并开草稿 MR；Chat 提供带工具访问的交互助手，敏感工具调用需人工审批。通过 OpenRouter、Gemini、Groq 或本地 Ollama/sglang 实例接入 LLM，Docker Compose 自托管部署，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四种代理共享同一基础：MR 审查、工作项处理、任务处理、聊天
-- 代理运行在 Kata Containers VM 沙箱（每沙箱独立 guest 内核）
-- 多模型接入：OpenRouter、Gemini、Groq、Ollama 或 sglang
-- 持久化检查点支持运行中断后续跑，评论发布前筛查
+- 四种代理：MR 评审、issue/任务自主解决、带工具的项目上下文聊天
+- Kata Containers 独立沙箱 VM，每条运行持久检查点可断点恢复
+- 评论发布前筛查、运行中异常检测与纠正的守护机制
+- 多 LLM 提供商支持，含本地 Ollama/sglang
 
 ## 适用场景
 
-- GitLab 团队用 AI 自动审查合并请求
-- 指派 issue 后由代理自主开 draft MR 并跟进评论
-- 通过聊天界面向 AI 查询项目上下文并执行工具操作
+- 自动评审 merge request 和 pull request
+- 指派 issue 让代理自主修复并提交草稿 MR
+- 在自建基础设施上运行编码代理而非托管服务
+- 与了解项目上下文的代理对话查询和操作仓库
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: **Self-hosted AI coding agent platform for GitLab, built with LangGraph**
-> L25: - 🔍 **MR Review** — fires on webhook events, reads the diff, drafts comments, publishes them. No polling, no manual
-> L47: - **Agent** — Multi-provider LLM (OpenRouter, Gemini, Groq, Ollama, or sglang) with GitLab MCP tools and skill-base
+> L5: **Self-hosted AI coding agent platform for GitLab and GitHub, built with LangGraph**
+> L7: Reviews merge and pull requests, resolves issues and tasks autonomously, and chats with full project context — remem
+> L47: - **Agent** — Multi-provider LLM (OpenRouter, Gemini, Groq, Ollama, or sglang) with GitLab and GitHub MCP tools and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vrajpal-jhala/langgraph-harness 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "vrajpal-jhala/langgraph-harness 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-07 32 → 2026-12-07 33（+1）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7a119af28980` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6360c2fb93ff` · [字段定义](../../DATASET.md)*

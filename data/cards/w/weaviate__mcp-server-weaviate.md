@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "weaviate/mcp-server-weaviate 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 160 --> 163
-    line [161, 162, 162]
+    title "weaviate/mcp-server-weaviate 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 161 --> 163
+    line [162, 162]
 ```
 
-2026-11-07 161 → 2026-12-07 162（+1）
+2026-11-08 162 → 2026-12-08 162（+0）
 
 
 ---

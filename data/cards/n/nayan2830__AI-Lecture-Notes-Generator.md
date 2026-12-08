@@ -41,6 +41,18 @@
 > L5: Upload a lecture recording to generate a transcript, descriptive title, summary, detailed notes, cheatsheet, intervi
 > L260: The external generation endpoint is `POST https://openrouter.ai/api/v1/chat/completions`. Both the main applicatio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nayan2830/AI-Lecture-Notes-Generator 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0c2fb4167b9c` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WanLanglin/-awesome-cc-harness 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 106 --> 112
-    line [107, 110, 111, 111]
+    title "WanLanglin/-awesome-cc-harness 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 109 --> 112
+    line [110, 111, 111]
 ```
 
-2026-11-07 107 → 2026-12-07 111（+4）
+2026-11-08 110 → 2026-12-08 111（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L21: Have Node.js 18+ and some Claude Code history on this computer? Run:
 > L29: ## Use it inside Claude Code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raoufb3n/claude-code-wrapped 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-07 6 → 2026-12-08 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0b82518377cb` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ MapReader 是用于大规模探索和分析地图图像的开源 Python 库，�
 
 ```mermaid
 xychart-beta
-    title "maps-as-data/MapReader 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 150 --> 154
-    line [151, 153, 153]
+    title "maps-as-data/MapReader 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 152 --> 154
+    line [153, 153]
 ```
 
-2026-11-07 151 → 2026-12-07 153（+2）
+2026-11-08 153 → 2026-12-08 153（+0）
 
 
 ---

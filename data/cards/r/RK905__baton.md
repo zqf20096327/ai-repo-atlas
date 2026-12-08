@@ -44,13 +44,13 @@ Baton 将 Claude Code、Cursor、Copilot 等各种 agent 会话转换为带有�
 
 ```mermaid
 xychart-beta
-    title "RK905/baton 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-07"]
+    title "RK905/baton 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-12-06 34 → 2026-12-07 35（+1）
+2026-12-06 34 → 2026-12-08 35（+1）
 
 
 ---

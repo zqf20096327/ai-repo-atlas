@@ -46,12 +46,12 @@ Node.js 编写的 Antigravity（`agy` CLI）飞书远程控制插件：以 WebSo
 ```mermaid
 xychart-beta
     title "handais/antigravity-feishu-remote 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-07"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-08"]
     y-axis "stars" 4 --> 8
     line [5, 6, 7, 7]
 ```
 
-2026-11-28 5 → 2026-12-07 7（+2）
+2026-11-28 5 → 2026-12-08 7（+2）
 
 
 ---

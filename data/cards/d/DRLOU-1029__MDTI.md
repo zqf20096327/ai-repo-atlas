@@ -46,13 +46,13 @@ MDTI 是一个运行在麦当劳官方 MCP Server 上的 Agent Skill：12 道二
 
 ```mermaid
 xychart-beta
-    title "DRLOU-1029/MDTI 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 2 --> 9
-    line [3, 8, 8]
+    title "DRLOU-1029/MDTI 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-07 3 → 2026-12-07 8（+5）
+2026-11-08 8 → 2026-12-08 8（+0）
 
 
 ---

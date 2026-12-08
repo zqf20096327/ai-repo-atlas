@@ -43,12 +43,12 @@ lucidrains 发布的 DexMimicAnything 论文代码实现仓库，论文出自 Wu
 ```mermaid
 xychart-beta
     title "lucidrains/dex-mimic-anything 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-07"]
+    x-axis ["2026-12-05", "2026-12-08"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-07 3（+0）
+2026-12-05 3 → 2026-12-08 3（+0）
 
 
 ---

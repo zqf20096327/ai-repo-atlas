@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
-**为 Dota 2 玩家提供基于录像证据的赛后复盘**
+**Dota 2 玩家的赛后复盘教练：解析录像给出证据化分析**
 
-下载并解析 .dem 录像，生成约 250 KB 的 trace，由 agent 通过 23 个查询工具调查死亡、团战、技能释放、物品时机与目标，输出前用 verifyReview 代码门校验每个时间戳与数字，未支持的声明被修复或丢弃。提供 Web、DeepSeek Harness 插件、MCP server、CLI 与 HTTP API 四种使用界面，支持英语/简体中文/俄语三语输出。依赖录像存在；过期比赛可回退到 OpenDota 解析的降级复盘。
+面向 Dota 2 玩家的赛后复盘工具：下载并解析 Valve/Perfect World 的 .dem 录像为紧凑 trace，由 23 个事实查询工具配合机制知识库进行调查，代码级 verifyReview 校验每条时间戳、数字与引用，未获支持的句子被修复或丢弃，最终输出本场失误、可执行 playbook、团战曲线与战术地图。提供 Web、DeepSeek Harness 桌面插件、MCP Server、CLI 与 HTTP API 四种使用面，支持英/中/俄/西四语。许可为 PolyForm Noncommercial 1.0.0（非商用）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 23 个查询工具调查解析后的录像 trace
-- verifyReview 代码门校验每条声明，证据从 trace 重算而非来自模型输出
-- Web/DSH 插件/MCP/CLI 四种界面，三语支持
-- 2D 小地图时刻回放与一键跳转 Dota 2 客户端
+- 解析 .dem 录像生成约 250KB trace，23 个 lookup 工具调查并由代码强制事实校验
+- 四种使用面：Web、DeepSeek Harness 桌面插件、MCP Server、CLI/HTTP API
+- 雾中/视野类声明被拒绝，缺失数据保持 null 并标注 gaps
+- 跨补丁机制过滤（如 7.41f 场次不产生新补丁能力幻觉）
 
 ## 适用场景
 
-- 复盘自己比赛中的死亡与团战决策
-- 绑定多个 Steam 账号查看跨场习惯与下一场焦点
-- 基于版本补丁数据做阵容与胜率问答
+- 复盘输掉或险胜的对局，找出门误与团战转折点
+- 给五人车队跑三阶段复盘并生成对战海报 PNG
+- 把复盘能力接入 Claude Code/Cursor 等 AI 助手（MCP）
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:电子竞技/游戏分析
 
 ## 证据(README 行号)
 
-> L12: Most Dota 2 tools stop at end-of-game KDA. **dota2.ai downloads and parses your actual `.dem` replay**, investigate
-> L82: |**Tools give facts; the model judges**|No hard-coded rule picks "the main reason" or "whose fault". The agent rece
-> L108: One pure review engine powers four surfaces — with full **English (`en`), Chinese (`zh`), and Russian (`ru`)** sup
+> L12: **dota2.ai** is an AI-native Dota 2 replay coach (`v149`). Instead of guessing from end-of-game KDA, it downloads a
+> L59: 2. **23 Fact & Mechanics Lookup Tools (`lib/agent`)**: Tools return facts, patch-verified mechanics references, and
+> L60: 3. **Code-Enforced Verification (`lib/agent/review/verify.js`)**: Every timestamp, stat, item share, and `ref` is v
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "qianhaoq/dota2.ai 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-08"]
     y-axis "stars" 12 --> 33
     line [13, 27, 30, 31, 32, 32]
 ```
 
-2026-12-02 13 → 2026-12-07 32（+19）
+2026-12-02 13 → 2026-12-08 32（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `4ac67314c883` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `07787b8c970f` · [字段定义](../../DATASET.md)*

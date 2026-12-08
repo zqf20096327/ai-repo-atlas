@@ -2,34 +2,35 @@
 
 ⭐ 35 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Geoalert/mapflow-qgis) · [官网](https://docs.mapflow.ai/api/qgis_mapflow.html) · 组织维护
 
-**QGIS 插件：在 QGIS 内调用 Mapflow 从卫星影像提取地物**
+**QGIS 插件：在 QGIS 内用 AI 模型从影像提取建筑物、道路、林地等要素**
 
-Geoalert 官方的 QGIS 插件，作为 Mapflow AI 服务的客户端：用户在 QGIS 中指定要提取的地物类型（建筑轮廓含高度、森林、工地、道路）、区域与影像源，由云端 Mapflow 模型完成检测并输出矢量要素。影像源支持本地 GeoTIFF 上传、Mapbox Satellite 等瓦片服务、XYZ/WMS 链接及 Mapflow 影像目录。安装通过 QGIS 官方插件仓库完成；仓库另含基于 Docker 的自动化测试与 ruff/pyright 静态检查流程，CI 仅覆盖 Linux + QGIS 3.28 LTR。
+Geoalert 的 Mapflow 官方 QGIS 插件（4.0 版，Mapflow Next）：在 QGIS 内选择场景（建筑物、林地、道路、建筑高度等），插件自动配置模型与缩放，将卫星/航空/无人机影像（Mapbox/ArcGIS 底图、影像目录、GeoTIFF、XYZ 图层）交由 Mapflow 服务器处理，结果以带样式的图层返回，可编辑、导出为 GeoJSON。按面积与影像以 credits 计费，运行前显示价格。需 Mapflow 账号登录；支持 QGIS 3.28+ 与 QGIS 4；团队项目管理、审核与 API token 等功能在 Mapflow Web 端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 在 QGIS 内调用 Mapflow 服务检测建筑/森林/工地/道路等地物
-- 支持本地 GeoTIFF、Mapbox Satellite、XYZ/WMS 等多种影像源
-- 通过 QGIS 官方插件仓库安装（搜索 'Mapflow'）
-- 测试在 qgis/qgis Docker 镜像内运行，无需宿主 QGIS
+- 场景化任务预设模型、选项与缩放，也可自选模型
+- 支持多种影像来源：底图、影像目录、GeoTIFF、XYZ 图层
+- 结果以带样式的 QGIS 图层返回，可保存为 GeoJSON
+- 运行前按面积与影像实时显示 credits 价格
 
 ## 适用场景
 
-- 在 QGIS 工作流中直接对卫星/航空影像做建筑物或道路提取
-- 上传本地 GeoTIFF 或指定在线瓦片服务进行地物检测
-- 批量从影像目录选取影像并处理
+- 为城市地图更新提取单个新城区的建筑物
+- 将无人机勘测的 GeoTIFF 直接上传并提取要素
+- 检索最新卫星影像并对特定区域跑提取任务
+- 在 QGIS 内查看、编辑并导出历史处理结果
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ Geoalert 官方的 QGIS 插件，作为 Mapflow AI 服务的客户端：用户�
 
 ## 证据(README 行号)
 
-> L3: At Geoalert, we employ Artificial Intelligence (AI) and Machine Learning (ML) to detect and extract real-world objec
-> L17: **Geoalert Mapflow plugin for QGIS**
-> L20: The plugin can be found in the official QGIS plugin repository and can be installed by going to Plugins -> Manage a
+> L4: Mapflow by Geoalert runs AI models on the imagery you
+> L13: - **Start from a scenario.** Pick a ready-made task (map every building, forest and tree cover, roads,
+> L30: 1. **Install.** In QGIS, open Plugins › Manage and Install Plugins…, search for **Mapflow Next** and install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Geoalert/mapflow-qgis 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-07 35 → 2026-12-07 35（+0）
+2026-11-08 35 → 2026-12-08 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `5aa8f6e273c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a231cce83d33` · [字段定义](../../DATASET.md)*

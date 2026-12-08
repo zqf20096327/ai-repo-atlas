@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tegridydev/abstract-agent) · 个人维护
 
-**本地模型驱动的科研假设生成工具：检索文献并产出提案**
+**用本地模型生成并评审科研假设、标题与摘要的 Agent 工具**
 
-面向研究者的 Python 本地工具：围绕选定主题在 arXiv、Semantic Scholar、PubMed 等 10 个学术数据源检索，构建证据卡片，再调用本地 Ollama 模型（如 gemma3:4b）完成候选构想的生成、评审、修订与最接近在先工作的检索，最终输出提案或带中止原因的证据记录。流程分为规划、生成、评审、写作四个环节，各环节可指定不同模型。默认证据门槛为两个 facet 下六篇相关文献。文献查询会出网，推理在本地 Ollama 时不出机器；结果以 JSON 与文本保存。README 明确提示产出的提案仍需人工核查。
+面向科研探索的本地 AI Agent 工具：检索 arXiv、Semantic Scholar、PubMed 等学术来源，构建证据记录，由本地模型提出、评审并修订研究假设，写入最接近现有工作的查重后再产出提案（含标题与摘要）。每次运行保存检索结果、模型指标、警告与中间上下文供回溯。推理默认经本地 Ollama 完成，云模型需用户同意并产生警告。需 Python 3.11–3.14、uv 0.13.10+ 与 Ollama。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 10 个学术检索适配器（arXiv/Semantic Scholar/PubMed/OpenAlex 等）
-- 证据卡片机制，默认门槛为两 facet 下 6 篇相关文献
-- 规划/生成/评审/写作可分别指定不同本地模型
-- 每次运行保留证据、模型指标、警告等完整记录
+- 多阶段流程：检索→证据卡片→提出/评审/修订→最近工作查重→保存提案
+- 10 个学术检索适配器（arXiv、Semantic Scholar、PubMed、OpenAlex 等）
+- 可为规划、生成、评审、写作分别指定不同模型
+- 运行记录含证据、模型指标与警告，JSON + 文本双格式输出
 
 ## 适用场景
 
-- 围绕研究主题梳理在先文献并生成候选研究假设
-- 在本地模型上完成假设的生成与评审流程
-- 回溯一次研究探索中检索到了什么、模型在哪卡住
+- 在不依赖云端的前提下探索科研课题的假设方向
+- 回溯一次提案背后的检索结果与证据来源
+- 按研究主题检索跨多个学术数据库的现有文献
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`多智能体` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: Abstract Agent searches scholarly sources, builds an evidence record and asks local models to
-> L49: 1. Search the topic and related facets across the scholarly providers.
+> L7: propose and critique possible directions. It checks the closest prior art before writing a proposal.
+> L26: The menu walks through the topic, models and run settings. You can use one model throughout
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tegridydev/abstract-agent 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-07 32 → 2026-12-07 32（+0）
+2026-11-08 32 → 2026-12-08 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `97f1535583bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1aec2d87d5d9` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Sandbank 把 Agent 身份、memory、artifact、audit log 与 checkpoint 固化�
 
 ```mermaid
 xychart-beta
-    title "chekusu/sandbank 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-07"]
-    y-axis "stars" 174 --> 180
-    line [175, 176, 178, 179, 179]
+    title "chekusu/sandbank 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-08"]
+    y-axis "stars" 175 --> 180
+    line [176, 178, 179, 179]
 ```
 
-2026-11-07 175 → 2026-12-07 179（+4）
+2026-11-08 176 → 2026-12-08 179（+3）
 
 
 ---

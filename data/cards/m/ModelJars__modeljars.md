@@ -2,9 +2,9 @@
 
 ⭐ 32 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
 
-**JVM 生态的模型编目与分发规范：用 Maven 坐标管理本地模型**
+**给 JVM 开发者的本地模型 marker JAR 目录与运行时**
 
-社区维护的 marker-JAR 约定与目录：为本地/远程模型工件赋予普通 JVM 依赖坐标与 classpath 元数据，大权重文件保留在外部（指向 Hugging Face 等上游的 commit 固定版本与 SHA-256），紧凑负载可打包进 JAR。每个 marker 携带许可、量化变体、后端兼容性与性能档案等元数据，Gradle 生成聚合目录。配套 GraalVM 原生 CLI（无需 JDK）支持搜索、校验下载、缓存管理、硬件可运行性检查与 JBang demo 生成；JVM Runtime 需 Java 25+，可选 CUDA/Tornado 后端做 GPU 加速。
+社区维护的 JVM marker JAR 约定与目录：以普通 Maven/Gradle 依赖坐标声明模型，marker JAR 内嵌 registry.properties、model.json 等元数据，指向 commit-pinned 的外部权重或捆绑载荷，并带 SHA-256 校验、许可与后端兼容信息。提供自包含 GraalVM 原生 CLI（无需 JDK）用于检索目录、拉取并校验权重、生成演示程序；应用通过 JVM Runtime 加载模型执行嵌入、语音合成、对话、工具调用与重排。JVM Runtime 要求 Java 25+，GPU 加速为可选 CUDA 后端。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- marker JAR 携带许可、量化变体、后端兼容性、性能档案等机器可读元数据
-- pull 按 SHA-256 与字节大小逐文件校验，内容寻址缓存，不启动推理
-- CLI 为 GraalVM 原生可执行文件，无需 JDK；支持 JSON/plain 输出与别名
-- 模型检查点（catalog/models.json）与性能证据独立版本化管理，含发布资格审查
+- marker JAR 以 Maven/Gradle 坐标声明模型，元数据含校验和、许可与量化变体
+- 自包含原生 CLI 支持目录检索、交互补全、pull 校验下载与 demo 程序生成
+- 内容寻址缓存按字节大小与 SHA-256 校验权重，离线可用缓存目录
+- 可选 backend-cuda 后端通过 FFM API 加载 NVIDIA 驱动并带容量门控
 
 ## 适用场景
 
-- 在 Maven/Gradle 工程中以依赖坐标声明并加载模型
-- 下载前审查模型来源、许可与本地硬件可运行性
-- 为聊天/嵌入/语音/重排等能力生成可运行的 JBang 示例程序
+- 在 Java 应用中以依赖方式打包和加载本地模型
+- CLI 检索合格模型目录并校验来源后下载权重
+- 生成 JBang 演示程序测试嵌入/对话/语音/工具调用能力
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型分发
+ · 领域:AI 基础设施/模型分发
 
 ## 证据(README 行号)
 
 > L5: ModelJars is a community-owned marker-JAR convention for local and remote model artifacts.
 > L47: The `modeljars` CLI is a self-contained GraalVM native executable; using it does not require a JDK.
-> L147: Applications use the stable JVM Runtime artifact and add one model dependency for every model they
+> L151: Applications use the stable JVM Runtime artifact and add one model dependency for every model they
+> L168: `modeljars` exposes `modeljars-core`, Models, and both Models execution backends. Each marker
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ModelJars/modeljars 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-06", "2026-12-07"]
-    y-axis "stars" 25 --> 33
-    line [26, 30, 31, 32, 32]
+    title "ModelJars/modeljars 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06", "2026-12-08"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32, 32]
 ```
 
-2026-11-07 26 → 2026-12-07 32（+6）
+2026-11-08 30 → 2026-12-08 32（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `91985756a30a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d6c70c0b2bb5` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ ICML 2026 论文 LAMP 的官方代码实现，为参数可控、可解释的 3D 
 > L24: The result is a generator that works with **as few as 50 training shapes**, supports **safe extrapolation up to ±10
 > L37: Three stages: **(I)** overfit a per-mesh SIREN SDF decoder from a shared anchor initialization so the per-shape wei
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghadinehme/LAMP 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f68ef6cf679f` · [字段定义](../../DATASET.md)*

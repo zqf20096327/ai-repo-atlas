@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Leooo-Huang/awesome-human-activity-recognition 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 230 --> 238
-    line [237, 231, 232, 231, 231]
+    title "Leooo-Huang/awesome-human-activity-recognition 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 230 --> 233
+    line [231, 232, 231, 231]
 ```
 
-2026-11-07 237 → 2026-12-07 231（-6）
+2026-11-08 231 → 2026-12-08 231（+0）
 
 
 ---

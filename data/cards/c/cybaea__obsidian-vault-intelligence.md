@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cybaea/obsidian-vault-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-07"]
-    y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82, 82]
+    title "cybaea/obsidian-vault-intelligence 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-08"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82, 82]
 ```
 
-2026-11-07 79 → 2026-12-07 82（+3）
+2026-11-08 80 → 2026-12-08 82（+2）
 
 
 ---

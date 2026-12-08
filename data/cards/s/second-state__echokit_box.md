@@ -43,13 +43,13 @@ Second State 维护的 EchoKit 语音设备固件，面向 ESP32-S3（xtensa-esp
 
 ```mermaid
 xychart-beta
-    title "second-state/echokit_box 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-07"]
-    y-axis "stars" 216 --> 220
-    line [217, 218, 219, 219]
+    title "second-state/echokit_box 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
+    y-axis "stars" 217 --> 220
+    line [218, 219, 219]
 ```
 
-2026-11-07 217 → 2026-12-07 219（+2）
+2026-11-08 218 → 2026-12-08 219（+1）
 
 
 ---

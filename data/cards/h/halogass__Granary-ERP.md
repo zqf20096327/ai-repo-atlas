@@ -41,6 +41,18 @@ Granary 是自托管的免费 ERP，覆盖 CRM 与销售、财务与多币种、
 > L34: One web application covers CRM and sales, finance, HR and payroll, projects, manufacturing and inventory,
 > L37: OpenAI-compatible API, Gemini, DeepSeek, or a local model through Ollama), or connect your own AI client over MCP.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "halogass/Granary-ERP 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-07 3 → 2026-12-08 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a27bd3644dc3` · [字段定义](../../DATASET.md)*

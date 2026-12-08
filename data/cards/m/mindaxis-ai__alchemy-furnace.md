@@ -46,13 +46,13 @@ Wails 桌面应用，本地运行 Go 网关、Python 引擎与 Next.js UI，数�
 
 ```mermaid
 xychart-beta
-    title "mindaxis-ai/alchemy-furnace 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    title "mindaxis-ai/alchemy-furnace 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-08"]
+    y-axis "stars" 58 --> 61
+    line [59, 60, 60]
 ```
 
-2026-11-07 58 → 2026-12-07 60（+2）
+2026-11-08 59 → 2026-12-08 60（+1）
 
 
 ---

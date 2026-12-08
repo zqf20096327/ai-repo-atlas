@@ -1,10 +1,10 @@
 # buraksenyurt/ai-based-development-lecture
 
-⭐ 33 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
+⭐ 33 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 组织维护
 
-**AI 辅助软件开发课程讲义与示例仓库（面向大学课堂）**
+**面向本科生的 AI 辅助软件开发课程讲义与示例代码库**
 
-面向 Konya 食品与农业大学软件工程及 Pamukkale 大学相关专业的课程仓库，收录讲课文档与示例应用。内容围绕将 AI 工具接入软件开发流程：以 AI 周期表讲解 prompt、embedding、RAG、Guardrails 等术语；课程实践中用 Claude Sonnet 模型生成 CV 银行项目（JSON 转 HTML 页面、.NET Clean Architecture 后端、MongoDB、Swagger），并逐步涉及异常处理、调试与 Docker 使用，另附安全、技术债、架构等议题与课后作业。仓库为教学文档与代码集合，非可安装的独立产品。
+土耳其语课程仓库，属 Sektör Kampüste 项目，为本科系学生开设的「AI 辅助软件开发」课程提供文档与示例应用。分两部分：第一部分讲授传统软件开发基础（异常处理、测试、架构、分布式系统等 8 章）；第二部分讲授如何结合现代 AI 工具开发软件，覆盖 RAG 与本地知识库搭建、MCP server 编写、自定义 Agent 与 Skill、Agentic Coding、LoRA 微调、AI 安全与反模式等 12 章。每章附课程目标说明与示例标签，另含复习指南、术语表、期末样卷等资料。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按教学日（Gün 00/01/02…）组织文档与示例应用
-- 以 AI 周期表（Reactive/Retrieval/Orchestration/Validation/Models）组织术语讲解
-- 贯穿 CV Bank 示例项目：Claude 模型生成 .NET Clean Architecture 后端与前端页面
-- 每课附实践要点（prompt 编写、依赖安全、分块生成代码等）
+- 课程分传统软件基础与 AI 辅助开发两部分共 20 章
+- 第二部分覆盖 RAG、MCP server、Agent/Skill、LoRA 微调等主题
+- 示例使用 .NET、Python、Node.js、Docker、Qdrant、LM Studio 等工具
+- 附安全提示：prompt 中的敏感数据风险、AI 生成代码审查、token 成本
 
 ## 适用场景
 
-- 学习如何将 AI 工具集成进软件开发流程
-- 参照 CV Bank 示例逐步实践 AI 辅助开发
-- 作为软件工程课程的教学材料
+- 学习 RAG、MCP、Agentic Coding 等 AI 开发概念
+- 参考课程示例在 .NET/Python 项目中实践 AI 辅助开发
+- 了解 AI 开发中的安全风险与常见反模式
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: Konya Gıda ve Tarım Üniversitesi Yazılım Mühendisliği ve Pamukkale Üniversitesi Elektrik-Elektronik Mühendisliği ve 
-> L10: Yapay zeka araçları günümüzün en popüler konularından biri olsa da, bu araçların yazılım geliştirme süreçlerine ent
+> L3: Sektör Kampüste projesi kapsamında lisans bölümleri için açılan derse ait doküman ve örnek uygulamaların yer aldığı 
+> L5: Ders iki eksen üzerinde ilerler. İlk kısımda geleneksel temel yazılım geliştirme konuları *(hata yönetimi, kod kalit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "buraksenyurt/ai-based-development-lecture 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-02", "2026-12-07"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    title "buraksenyurt/ai-based-development-lecture 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-12-02", "2026-12-08"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-07 30 → 2026-12-07 33（+3）
+2026-11-08 31 → 2026-12-08 33（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `3c9383cbc4f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `df3a1ab9d312` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ TACL 2022 论文 Transformer Grammars 的官方实现，基于 JAX。模型将�
 ```mermaid
 xychart-beta
     title "google-deepmind/transformer_grammars 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-11-07 142 → 2026-12-07 142（+0）
+2026-11-08 142 → 2026-12-08 142（+0）
 
 
 ---

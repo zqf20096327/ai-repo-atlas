@@ -47,12 +47,12 @@ CollieAi 提供的 LLM Firewall 是部署在应用与 LLM 提供商之间的透�
 ```mermaid
 xychart-beta
     title "CollieAi/llm-firewall 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-07 47 → 2026-12-07 47（+0）
+2026-11-08 47 → 2026-12-08 47（+0）
 
 
 ---

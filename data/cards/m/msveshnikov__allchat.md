@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "msveshnikov/allchat 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
-    y-axis "stars" 254 --> 257
-    line [255, 256, 256]
+    title "msveshnikov/allchat 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-08"]
+    y-axis "stars" 255 --> 257
+    line [256, 256]
 ```
 
-2026-11-07 255 → 2026-12-07 256（+1）
+2026-11-08 256 → 2026-12-08 256（+0）
 
 
 ---

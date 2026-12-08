@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
 
-**macOS 语音键盘：任意应用内说话即得整洁文本**
+**macOS/Windows 语音键盘：按键说话，润色后文本直接落位**
 
-面向 macOS（Apple Silicon）的语音输入工具：按快捷键在任何应用中说话，经语音识别、填充词去除、自订修正与标点处理后，将文本粘贴到光标处，另支持翻译与针对选中文本提问。默认在本地运行 whisper.cpp（识别）与 llama.cpp server（润色），一键设置按硬件自动下载模型并校验 SHA-256；也可接入任何 OpenAI 兼容服务器或自有 API key 的云服务。MIT 许可，无账号、无遥测，提供 DMG 安装包与源码构建路径（需 Rust、Node.js 22.12+、Xcode CLT、CMake）。
+以快捷键触发的语音输入工具：按住或点按快捷键说话，将语音转为文本，去除填充词、应用自纠错、补标点并粘贴到光标处，还支持翻译选中文本与提问。内置 whisper.cpp 做语音识别、llama.cpp server 做 AI 润色，一键下载模型并做 SHA-256 校验；也可接入任意 OpenAI 兼容服务器或自有云服务密钥。按语言预设（Markdown 文件）+ 路由机制区分所讲语言，应用各自规则。提供 DMG/EXE 安装包、便携版与源码构建（Rust/Node/CMake）。隐私上无账号、无遥测。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 快捷键即说即粘贴，支持填充词清理、自订修正与标点
-- 语言预设与路由：按识别语言套用对应书写规则（如粤语、英语、普通话）
-- 本地运行 whisper.cpp 与 llama.cpp server，模型自动下载并校验 SHA-256
-- 最多三个翻译目标语言，录音中按键切换
+- whisper.cpp 本地识别 + llama.cpp 本地润色，Apple Silicon 与带独显的 Windows 一键装模型
+- 语言预设路由：按检测语言与提示词（如粤语语气词）套用对应书写规则
+- 翻译目标语言可在录音中按 Shift 实时切换（最多 3 个）
+- 无账号、无遥测、无历史记录，音频只流向用户指定位置
 
 ## 适用场景
 
-- 在任意应用中用语音替代键盘输入文字
-- 说话同时口译为其他语言
-- 选中一段文本让 AI 改写或回答问题
-- 粤语使用者在 Apple Silicon Mac 上本地语音打字
+- 在任意应用里用语音输入并自动润色成干净文本
+- 说粤语/普通话等语言时按语言套用各自的书写规范
+- 口述内容即时翻译成另一语言替换选中文本
+- 在本地或自有 GPU 服务器上跑语音与润色模型，避免云端
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L17: Munia is a voice keyboard for macOS. Hold or tap a shortcut and speak. Munia turns your
-> L86: whisper.cpp handles speech recognition inside the app,
-> L87: and llama.cpp's server handles AI polish. Press
+> L17: Munia is a voice keyboard for macOS and Windows. Hold or tap a shortcut and speak. Munia turns your
+> L97: whisper.cpp handles speech recognition inside the app,
+> L104: Prefer a GPU computer on your network or a cloud key? Munia works with any OpenAI-compatible
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "koelony/munia 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07"]
+    title "koelony/munia 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-08"]
     y-axis "stars" 26 --> 33
-    line [27, 28, 29, 31, 32]
+    line [27, 28, 29, 31, 32, 32]
 ```
 
-2026-11-28 27 → 2026-12-07 32（+5）
+2026-11-28 27 → 2026-12-08 32（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4cf827af56ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ad8a7b0e45a6` · [字段定义](../../DATASET.md)*

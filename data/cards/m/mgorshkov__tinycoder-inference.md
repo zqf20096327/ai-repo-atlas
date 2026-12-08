@@ -40,6 +40,18 @@
 > L3: **High-performant local inference engine** behind the TinyCoder AI VS Code extension and the TinyCoder OpenAI API. T
 > L11: call llama.cpp, ggml, Candle, PyTorch, ExLlamaV3, or any other inference
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mgorshkov/tinycoder-inference 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
+```
+
+2026-12-07 61 → 2026-12-08 61（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `22b5603aa521` · [字段定义](../../DATASET.md)*

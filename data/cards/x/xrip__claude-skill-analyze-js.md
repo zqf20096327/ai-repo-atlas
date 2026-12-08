@@ -42,6 +42,18 @@
 > L6: **Secondary use:** Standalone CLI tool via `npx js-analyzer-cli`
 > L30: ## What is a Claude Code Skill?
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xrip/claude-skill-analyze-js 星数(近 2 点)"
+    x-axis ["2026-12-07", "2026-12-08"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-07 10 → 2026-12-08 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `81fac30a46eb` · [字段定义](../../DATASET.md)*

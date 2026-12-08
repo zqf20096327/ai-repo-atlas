@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/pubnub/pubnub-mcp-server) · [官网](https://www.npmjs.com/package/@pubnub/mcp) · 组织维护
 
-**向 LLM 工具暴露 PubNub 文档与 API 的 MCP 服务器**
+**向 AI 编码工具暴露 PubNub SDK 文档与 API 的 MCP 服务器**
 
-PubNub 官方维护的 Model Context Protocol 服务器，把 20+ 语言的 SDK 文档、应用与 keyset 管理、实时消息收发、用户/频道管理、Presence、Illuminate 与 Insights 分析等能力以 MCP 工具形式提供给 Cursor、VS Code、Claude Code/Desktop、Codex、Gemini CLI 等 AI 助手。提供托管版（https://mcp.pubnub.com，HTTP + OAuth，免安装）与本地版（npx @pubnub/mcp@latest，stdio，需 Node.js ≥20，API key 可选解锁更多功能），用 TypeScript 编写并附带测试。
+PubNub 官方提供的 Model Context Protocol 服务器，供 Cursor、Claude Desktop、Claude Code、Codex、Gemini CLI、VS Code、OpenCode 等 MCP 客户端接入。托管版（mcp.pubnub.com）经 OAuth 认证免安装；本地版通过 npx 运行、需 Node.js v20+。提供的工具覆盖 20+ 语言的 SDK 文档检索、应用与 keyset 管理、消息收发与订阅、presence 查询、App Context CRUD、用量指标与 Illuminate 分析资源管理。部分功能（如完整分析）需 PubNub Manage Premium；建议配置 Service Integration API key 以解锁更多功能。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ PubNub 官方维护的 Model Context Protocol 服务器，把 20+ 语言的 SDK 
 
 ## 能力要点
 
-- 托管版免安装，OAuth 自动认证；本地版用 npx 运行
-- 覆盖 SDK 文档查询、应用/keyset 管理、实时消息收发、App Context CRUD
-- 提供 HIPAA 合规聊天与 React 应用脚手架等内置 prompts
-- 支持 8 种以上 MCP 兼容 AI 客户端的接入配置说明
+- 提供 get_sdk_documentation 等 20+ 语言 SDK 文档与迁移指南工具
+- 支持 PubNub 应用/keyset 管理与用量指标查询
+- 提供消息收发、订阅、presence 与 App Context CRUD 工具
+- 托管版 OAuth 认证免安装，本地版 npx 一行启动
 
 ## 适用场景
 
-- 在 IDE 内让 AI 助手查阅 PubNub SDK 文档并生成代码
-- 通过 AI 助手管理 PubNub 应用、keyset 与实时消息通道
-- 用内置 prompts 快速搭建 HIPAA 合规聊天或 React 实时应用
+- 在 AI 编码助手中直接查询 PubNub SDK 文档与最佳实践
+- 通过对话创建和管理 PubNub 应用与 keyset
+- 让 AI 代理代为收发实时消息和查询频道 presence
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发者工具/实时通信 API
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ PubNub 官方维护的 Model Context Protocol 服务器，把 20+ 语言的 SDK 
 ```mermaid
 xychart-beta
     title "pubnub/pubnub-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-07"]
+    x-axis ["2026-11-08", "2026-12-08"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-07 33 → 2026-12-07 33（+0）
+2026-11-08 33 → 2026-12-08 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `386ba29e5459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d76a5f0afbf9` · [字段定义](../../DATASET.md)*
