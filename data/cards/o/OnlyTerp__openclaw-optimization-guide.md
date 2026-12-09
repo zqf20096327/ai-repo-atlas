@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OnlyTerp/openclaw-optimization-guide 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 392 --> 396
-    line [393, 395, 394, 394]
+    title "OnlyTerp/openclaw-optimization-guide 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 393 --> 396
+    line [395, 394, 394]
 ```
 
-2026-11-08 393 → 2026-12-08 394（+1）
+2026-11-10 395 → 2026-12-09 394（-1）
 
 
 ---

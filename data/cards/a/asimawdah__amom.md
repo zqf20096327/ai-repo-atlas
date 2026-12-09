@@ -45,12 +45,12 @@ Amom 由单个 SQLite 数据库、Python 库、CLI 与 MCP server 组成，为�
 ```mermaid
 xychart-beta
     title "asimawdah/amom 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
+    x-axis ["2026-12-06", "2026-12-09"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-06 7 → 2026-12-08 7（+0）
+2026-12-06 7 → 2026-12-09 7（+0）
 
 
 ---

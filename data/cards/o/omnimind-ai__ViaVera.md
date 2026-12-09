@@ -45,12 +45,12 @@ SwiftUI 编写的 Apple 平台（iPhone/ipad/Mac）原生 AI 代理应用，实�
 ```mermaid
 xychart-beta
     title "omnimind-ai/ViaVera 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 12（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flynbird-cyber/Visual-Finisher 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-05", "2026-12-09"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-05 6 → 2026-12-08 6（+0）
+2026-12-05 6 → 2026-12-09 6（+0）
 
 
 ---

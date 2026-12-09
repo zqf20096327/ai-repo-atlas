@@ -46,12 +46,12 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 接入 IDE：提供 WebView
 ```mermaid
 xychart-beta
     title "Corsinvest/cv4vs-agents 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-08 18 → 2026-12-08 18（+0）
+2026-11-10 18 → 2026-12-09 18（+0）
 
 
 ---

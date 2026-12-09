@@ -45,12 +45,12 @@ Rust 编写、Python 可用的嵌入式数据库，作为 AI agent 的长期记�
 ```mermaid
 xychart-beta
     title "anaslimem/CortexaDB 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-08 59 → 2026-12-08 59（+0）
+2026-11-10 59 → 2026-12-09 60（+1）
 
 
 ---

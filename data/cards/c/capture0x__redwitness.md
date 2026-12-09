@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
 
-**面向 LLM 应用的 AI 渗透测试平台，检测注入与泄露**
+**给 LLM 应用做渗透测试的 AI 安全平台**
 
-对聊天机器人、RAG 管道与 AI Agent 执行授权范围内的安全测试：先签署签名授权范围（目标、攻击类型、时限、预算），再由引擎发送内置 146 个探针或自带的攻击用例，可选攻击模型改写被拒回复，判决模型逐条核验并要求原文引用，随后通过 k-of-n 重放确认，输出 OWASP LLM Top 10 矩阵、MITRE ATLAS 映射与 PDF/Word 报告。测试覆盖系统提示词、RAG 文档、工具、Agent 与向量库、MCP 服务器审计。自托管、无遥测，Docker Compose 或 .deb 包安装，判决模型需配置 API key 或本地模型。
+面向自有或获授权的 LLM 应用、RAG 管道与 AI Agent 的渗透测试平台：攻击提示注入、越狱、系统提示泄漏、数据外泄、MCP 工具投毒等 15 类问题。测试在签名授权范围内执行，每个发现附带逐字证据、经 k-of-n 重放验证，并映射到 OWASP LLM Top 10、MITRE ATLAS 与 NIST AI RMF；judge 模型判定违规须引用原文。内置 146 个探针，支持自定义载荷文件。Docker Compose 部署，可无 API key 跑演示。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 签名授权范围 + Governor 强制限制每个请求，云元数据始终阻断
-- 146 个内置探针：OWASP starter/扩展套件与 11 个高级场景
-- 判决须原文引用 + k-of-n 重放 + 金丝雀标记才计为 verified
-- MCP 服务器审计：毒化工具描述、机密、开放访问与 rug pulls，默认只读
+- 146 个内置探针覆盖 15 类攻击，含 12 技巧越狱集与 MCP 服务器审计
+- 签名 scope + Governor 强制授权边界，云端 metadata 请求被屏蔽
+- judge 判定须逐字引用回复原文，重放验证后才标记 verified
+- 输出 OWASP 矩阵与 PDF/Word 客户报告，自托管无遥测
 
 ## 适用场景
 
-- 上线前对自有聊天机器人做提示注入与越狱测试
-- 审计 Agent 与 MCP 服务器的工具滥用和数据外泄风险
-- 生成可交付客户的 OWASP 合规矩阵与 PDF/Word 报告
+- 上线前对自有聊天机器人做授权红队测试
+- 审计 RAG 文档与向量库的注入与泄漏风险
+- 审计 MCP 服务器的工具描述投毒与秘密暴露
+- 生成给客户的合规测试报告
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L3:  AI penetration testing platform for LLM applications
 > L5: Find prompt injection, jailbreaks, system prompt leaks, data exfiltration and tool abuse in chatbots, RAG pipelines 
-> L42: 3. **A judge model checks every answer.** It decides whether a rule was broken, and its verdict only counts when it
+> L6: Every test runs inside a signed authorization scope, and every finding is proven with verbatim evidence, confirmed b
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "capture0x/redwitness 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 0 --> 162
-    line [7, 39, 74, 121, 136, 146, 148, 148]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 0 --> 165
+    line [7, 39, 74, 121, 136, 146, 148, 151]
 ```
 
-2026-11-30 7 → 2026-12-08 148（+141）
+2026-11-30 7 → 2026-12-09 151（+144）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8353a6930317` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f1d89b2be16e` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ ModelScope 官方维护的 MCP 服务器，基于 FastMCP v2 构建，向 AI age
 ```mermaid
 xychart-beta
     title "modelscope/modelscope-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-08 25 → 2026-12-08 25（+0）
+2026-11-10 25 → 2026-12-09 25（+0）
 
 
 ---

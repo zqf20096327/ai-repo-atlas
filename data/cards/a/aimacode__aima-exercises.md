@@ -45,12 +45,12 @@ Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》的习�
 ```mermaid
 xychart-beta
     title "aimacode/aima-exercises 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-30", "2026-12-09"]
     y-axis "stars" 1111 --> 1113
     line [1112, 1112]
 ```
 
-2026-11-30 1,112 → 2026-12-08 1,112（+0）
+2026-11-30 1,112 → 2026-12-09 1,112（+0）
 
 
 ---

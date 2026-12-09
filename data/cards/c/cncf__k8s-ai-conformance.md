@@ -2,9 +2,9 @@
 
 ⭐ 328 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cncf/k8s-ai-conformance) · 组织维护
 
-**CNCF 的 Kubernetes AI 负载一致性认证项目**
+**为 Kubernetes 平台运行 AI 负载提供一致性认证标准**
 
-由 CNCF 维护的 Kubernetes AI Conformance 认证项目：定义 Kubernetes 平台可靠运行 AI/ML 工作负载（训练、推理、Agentic）所需的能力基线，覆盖加速器、网络、调度、可观测性、安全与 Operator 支持等要求。面向平台厂商提交一致性清单 YAML 与证据 PR，v1.37 起支持自动化测试结果加人工声明的混合验证；认证按产品与配置颁发，有效期一年，前提是已通过基础 Kubernetes 一致性认证。
+CNCF 下的 Kubernetes AI Conformance 项目，定义 Kubernetes 平台可靠运行 AI/ML 负载所需的能力基线，覆盖训练、推理、Agent 负载三类场景。认证流程要求平台先通过基础 Kubernetes 一致性认证，再提交检查清单 YAML、公开证据及（v1.37 起推荐的）自动化测试产物，由 CNCF 审核后授予，证书一年有效、按产品与配置分别认证。面向 Kubernetes 平台供应商与社区贡献者。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 定义 AI/ML 工作负载在 Kubernetes 上的可移植性能力基线
-- v1.37+ 支持 automated tests 加 manual attestation 的混合验证
-- 认证有效期一年，per-product / per-configuration 颁发
-- 要求先通过基础 Kubernetes Conformance
+- 定义 AI/ML 负载在 Kubernetes 平台上的可移植性能力基线
+- v1.37 起支持自动化测试与人工声明的混合验证方式
+- 按 Kubernetes 版本提供一致性检查清单（1.35/1.36/1.37）
+- 证书一年有效，按产品与配置分别认证
 
 ## 适用场景
 
-- Kubernetes 平台厂商申请 AI 负载一致性认证
-- AI 工具生态以统一基线做构建与测试
-- 最终用户核对已认证的 Kubernetes 平台
+- Kubernetes 平台供应商提交 AI 一致性认证
+- 社区参与制定 AI 负载一致性测试与需求
+- 为 AI 工具生态提供可测试的平台基线
 
 ## 场景标签
 
- · 领域:云原生/AI 基础设施标准
+ · 领域:云原生/Kubernetes 基础设施
 
 ## 证据(README 行号)
 
 > L18: The Kubernetes AI Conformance Program defines the capabilities a Kubernetes platform needs to reliably run AI and m
-> L22: AI/ML workloads tend to stress clusters in unique ways (accelerators, bursty traffic, and strict isolation). Today,
+> L87: |**Testing**|Help develop automated conformance tests in kubernetes-sigs/ai-conformance|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cncf/k8s-ai-conformance 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 315 --> 329
-    line [316, 320, 323, 322, 323, 324, 325, 327, 328, 328]
+    title "cncf/k8s-ai-conformance 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 319 --> 329
+    line [320, 323, 322, 323, 324, 325, 327, 328, 328]
 ```
 
-2026-11-08 316 → 2026-12-08 328（+12）
+2026-11-10 320 → 2026-12-09 328（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `596ac24f119b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b33520e9fbdc` · [字段定义](../../DATASET.md)*

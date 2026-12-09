@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "financier-py/study_materials 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-08"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-09"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-27 11 → 2026-12-08 11（+0）
+2026-11-27 11 → 2026-12-09 10（-1）
 
 
 ---

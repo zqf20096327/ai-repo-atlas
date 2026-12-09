@@ -2,9 +2,9 @@
 
 ⭐ 426 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
 
-**面向个人与团队的自托管 AI agent 聊天应用，接入日历邮件文档等工具**
+**基于 Matrix 的自托管 AI Agent 聊天应用**
 
-基于 Matrix 开放聊天协议的多 agent 平台：每个 agent 是 Matrix 上的真实用户，可在 MindRoom Chat 或其他 Matrix 客户端对话，也可通过桥接接入 Slack、Telegram、WhatsApp、Discord。Agent 可连接 100+ 工具与任意 MCP server，支持多 agent 协作、持久记忆（Mem0+ChromaDB）、RAG 知识库、知识图谱、浏览器操作、语音转录与定时任务。每个 agent 可选本地或云端模型，支持自托管或托管版，提供 uvx 命令行与 macOS 原生应用两种运行方式。
+以 Matrix 开放聊天协议为基础的 Agent 平台：每个 Agent 是 Matrix 上的真实用户，可接入日历、邮件、文档、GitHub 等 100+ 工具与任意 MCP 服务器。支持多 Agent 编排、持久记忆（Mem0 + ChromaDB）、知识库 RAG、交互式画布、工具调用审批、语音转录与定时任务。每个 Agent 可绑定不同模型，本地或云端均可；提供 uvx 运行、macOS 原生应用与 Helm/Kubernetes 部署路径，可全栈自托管或使用托管版。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 每个 agent 是 Matrix 真实用户，支持桥接到 Slack/Telegram/WhatsApp/Discord
-- 100+ 工具集成与任意 MCP server，带工具调用审批与沙箱执行
-- 持久记忆（Mem0+ChromaDB）、自动技能学习与 Graphiti 知识图谱
-- 按 agent/房间/线程路由模型，本地 Ollama 与云模型可混用
+- 每个 Agent 是 Matrix 真实用户，可经桥接接入 Slack/Telegram/WhatsApp/Discord
+- 100+ 工具集成与任意 MCP 服务器，支持工具调用审批与沙箱执行
+- 持久记忆（Mem0 + ChromaDB）、自动技能学习与知识图谱
+- 按 Agent/房间/线程的模型路由，本地 Ollama 与云模型混用
 
 ## 适用场景
 
-- 让个人 agent 管理日历、提醒、笔记并处理语音消息
-- 团队共享 agent 检索邮件、文档、工单和代码并起草周报
-- 通过桌面桥接让远程服务器上的 agent 操作自己电脑上的应用
-- 用定时任务让 agent 按计划发布状态简报
+- 让个人 Agent 管理日历、提醒、笔记和家庭实验室
+- 团队共享 Agent 处理邮件分类、周报起草与跨文档检索
+- 通过桥接在已有聊天工具中与自托管 Agent 对话
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `RAG` `知识图谱` · 领域:Agent 开发
+`聊天机器人` `多智能体` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L19: MindRoom gives you a personal agent for your calendar, notes, trips, and homelab, and shared agents for your team's
 > L20: Every agent is a real user on Matrix, the open chat standard, so you talk to it in MindRoom Chat, in any other Matr
-> L118: - **Multi-agent orchestration** — define specialist agents and teams in `config.yaml` or the dashboard; built-in r
-> L143: - **Model routing** — a different model per agent, room, or thread (`/model` and `/room_model`); route sensitive r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mindroom-ai/mindroom 星数(近 19 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 355 --> 430
-    line [361, 363, 365, 368, 369, 370, 371, 372, 373, 395, 405, 409, 410, 411, 414, 420, 422, 424, 424]
+    title "mindroom-ai/mindroom 星数(近 18 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 357 --> 432
+    line [363, 365, 368, 369, 370, 371, 372, 373, 395, 405, 409, 410, 411, 414, 420, 422, 424, 426]
 ```
 
-2026-11-08 361 → 2026-12-08 424（+63）
+2026-11-10 363 → 2026-12-09 426（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `aa5d638baf1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `d4c18e32d23d` · [字段定义](../../DATASET.md)*

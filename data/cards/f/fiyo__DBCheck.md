@@ -2,9 +2,9 @@
 
 ⭐ 187 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
 
-**面向 DBA/运维的开源数据库巡检与运维平台，含 AI 诊断**
+**面向 DBA 与运维团队的开源数据库巡检与运维平台**
 
-RaccoonX（原名 DBCheck）是跨平台数据库巡检与运维平台，面向 DBA、数据库工程师、DevOps 与基础设施团队。支持 22 种数据库、839 条巡检规则，自动生成 Word 巡检报告；提供慢查询分析、锁诊断、索引健康、配置基线、实时监控、定时任务、MCP Server（12 个工具）、多语言 UI 等功能。AI 部分：本地 Ollama 或兼容云 API 的辅助分析、自然语言巡检对话、RAG 知识库、多专家协同诊断中心。以 Docker 镜像、Linux 二进制包或源码方式运行。
+RaccoonX（原名 DBCheck）是一个跨平台数据库巡检与运维平台，目标用户为 DBA、数据库工程师、DevOps 与基础设施团队。平台通过配置驱动采集数据库元数据、配置、性能与安全信息，按规则引擎评估并生成 Word 巡检报告；支持 22 种数据库、839 条巡检规则，提供慢查询分析、锁诊断、索引健康、基线比对、定时任务与多语言 UI。AI 侧通过本地 Ollama 或兼容云 API 做辅助诊断、巡检对话与 RAG 知识库，并提供 MCP Server 暴露 12 个工具给 MCP 客户端。Docker 镜像自带 JDK/JDBC，ARM64 下部分 Oracle/GBase 原生驱动不可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ RaccoonX（原名 DBCheck）是跨平台数据库巡检与运维平台，面向 
 
 ## 能力要点
 
-- 支持 22 种数据库、839 条巡检规则并生成 Word 报告
-- AI 诊断支持本地 Ollama 或兼容云 API，含自然语言巡检对话与 RAG 知识库
-- MCP Server 暴露 12 个工具供 Claude、Cursor 等 MCP 客户端调用
-- 多架构 Docker 镜像与二进制发布，覆盖 x86_64/aarch64（含麒麟/鲲鹏/飞腾）
+- 22 种数据库、839 条巡检规则，自动生成 Word 巡检报告
+- AI 辅助诊断：本地 Ollama 或兼容云 API，含巡检对话与 RAG 知识库
+- MCP Server 暴露 12 个工具（9 只读 + 3 需审批写入）给 Claude、Cursor 等客户端
+- 多架构 Docker 镜像与 x86_64/aarch64 Linux 二进制，支持银河麒麟等国产服务器部署
 
 ## 适用场景
 
-- 对生产环境多种数据库实例做批量巡检并产出报告
-- 用慢查询、锁、索引与配置基线模块排查数据库问题
-- 通过 MCP 客户端以自然语言调用巡检工具
-- 信创环境下在麒麟/ARM64 服务器上部署数据库巡检
+- 对生产环境多种数据库做统一批量巡检并输出报告
+- 通过 AI 对话与知识库辅助分析慢查询与锁问题
+- 在麒麟/ARM64 国产服务器上部署数据库巡检平台
+- 用定时任务持续监控实例状态并推送 Email/Webhook 告警
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ RaccoonX（原名 DBCheck）是跨平台数据库巡检与运维平台，面向 
 
 > L7: > **RaccoonX** is an open-source, cross-platform database inspection and operations platform designed for DBAs, data
 > L115: |🤖 AI Diagnostics|Local Ollama or compatible cloud APIs for AI-assisted analysis|
-> L117: |🧰 MCP Server|Exposes 12 tools (9 read-only + 3 approval-gated writes) to Claude, Cursor and other MCP clients|
+> L322: RaccoonX provides configuration-driven database inspection.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fiyo/DBCheck 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 180 --> 188
-    line [181, 183, 185, 186, 187, 187]
+    title "fiyo/DBCheck 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 182 --> 188
+    line [183, 185, 186, 187, 187]
 ```
 
-2026-11-08 181 → 2026-12-08 187（+6）
+2026-11-10 183 → 2026-12-09 187（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `99d70f8211ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `cc80c35ab1ae` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ dbmcp 是一个 MCP 服务器，充当 AI 客户端与 MySQL/MariaDB/PostgreSQL/
 ```mermaid
 xychart-beta
     title "haymon-ai/dbmcp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-08 33 → 2026-12-08 33（+0）
+2026-11-10 33 → 2026-12-09 34（+1）
 
 
 ---

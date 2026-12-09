@@ -2,9 +2,9 @@
 
 ⭐ 187 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
-**免配置免费账号池的非官方 opencode 构建，开箱即用**
+**自备免费账号池的 opencode 非官方构建，无需自带 key**
 
-在 opencode 之上的构建版本：首次运行自动准备免费账号并持续在后台补充，请求按账号池轮换发出，用尽的 key 被跳过；整个网络不可用时自动换地址重连并继续同一请求，过程记录到日志。免费模型以 `TH-` 前缀出现在模型选择器中。使用方无需注册或粘贴 key，机器侧唯一依赖是 Node.js 20+（供账号助手使用）。提供 macOS/Linux/Windows 安装脚本与手动安装二进制。
+基于 opencode 的非官方构建：首次运行自动准备免费账号并在后台持续扩充账号池，按请求轮换使用免费 key；网络被拒时自动换新地址重发同一请求并在页脚提示。保留原 opencode TUI，另增加模型组合（/combo 轮换多模型并在失败时回退）、回复与代码风格开关、shell 输出压缩（RTK）节省 token。依赖 Node.js 20+，提供 macOS/Linux/Windows 安装脚本与手动二进制安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 首次运行自动准备免费账号，后台持续补充账号池
-- 请求按池内 key 轮换，用尽即静默跳过
-- 网络异常时自动换地址重连并重放请求，日志另行记录
-- 支持 TUI 与一次性 `run` 命令两种使用方式
+- 免费账号池自动准备与按请求轮换，无需自带 key
+- /combo 模型组合按回合轮换并在失败时回退下一成员
+- RTK 过滤器压缩 shell 输出以减少 token
+- 被拒时自动切换新地址重发请求，过程记录到日志
 
 ## 适用场景
 
-- 不想自行注册或配置 API key 直接使用 opencode TUI
-- 免费额度频繁受限时保持编码会话连续
-- 用一行命令对仓库做一次性解释/提问
+- 想使用 opencode TUI 但不想自己注册账号或粘贴 key
+- 在免费额度限制下让请求自动换 key/换网络继续
+- 用模型组合降低单一模型不可用导致中断的风险
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: All credit for the editor, the TUI and the whole foundation goes to the opencode project —
-> L8: <https://github.com/anomalyco/opencode>. This is a build on top of it, not a fork of its authors;
-> L15: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
+> L3: An unofficial opencode build that keeps a free-tier turn
+> L18: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
+> L31: - **Model combos.** `/combo` names a set of models, from any providers. Pick the combo in the model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TkgJamuKeliling/opencode-hop 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 108 --> 126
-    line [109, 120, 122, 123, 125, 125]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 102 --> 194
+    line [109, 120, 122, 123, 125, 187]
 ```
 
-2026-12-03 109 → 2026-12-08 125（+16）
+2026-12-03 109 → 2026-12-09 187（+78）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `671113e4a1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `de66a9a6fd04` · [字段定义](../../DATASET.md)*

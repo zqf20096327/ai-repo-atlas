@@ -40,6 +40,18 @@
 > L3: Turns a link, a topic, a repository, photos or a long video into 9:16 vertical
 > L110: Requires **Python 3.11+**, **Node 20+** and **FFmpeg**. One command per
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JoasASantos/ShortsCreator 星数(近 2 点)"
+    x-axis ["2026-10-18", "2026-12-09"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-10-18 5 → 2026-12-09 10（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `f8448c60f45b` · [字段定义](../../DATASET.md)*

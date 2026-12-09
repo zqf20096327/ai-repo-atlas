@@ -47,12 +47,12 @@ OpenColab 是一个以 CLI 和 Telegram 为控制面的科研 agent 编排工具
 ```mermaid
 xychart-beta
     title "jimezsa/opencolab 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

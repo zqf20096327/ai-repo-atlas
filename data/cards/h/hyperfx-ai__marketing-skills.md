@@ -2,9 +2,9 @@
 
 ⭐ 135 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperfx-ai/marketing-skills) · [官网](https://www.hyperfx.ai/mcp) · 组织维护
 
-**给 AI agent 装营销技能：投放、社媒、SEO、竞品与素材生成**
+**给 AI agent 用的营销技能集：广告投放、SEO、竞品研究等 24 项**
 
-以 SKILL.md 形式发布的 24 个营销技能集合，覆盖付费广告（Google/Meta/TikTok/Amazon 等）、社媒发布、SEO 与竞品研究、广告素材与博客生成、冷邮件与生命周期邮件、GA4 分析等。技能通过 Hyper MCP 提供的 100+ 集成和内置工具执行，可在 Claude Code、Cursor、Codex 等支持 Agent Skills 规范的 agent 上运行；每个动作可配置审批规则。安装依赖 npx skills 命令，工具调用需配置相应平台集成。
+面向 AI agent 的营销领域技能集合，含 24 个 SKILL.md 格式技能，覆盖付费广告（Google/Meta/TikTok 等 9 个平台）、社交媒体发布、SEO 与竞品研究、图片/视频创意生成、邮件生命周期与分析。技能本身是 markdown 工作流与决策规则，实际工具调用通过 Hyper MCP 提供（100+ 集成与内置工具），可在支持 Agent Skills 规范的 50+ agent 中运行。需在 app.hyperfx.ai 配置 MCP 并接入对应平台集成。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 24 个营销技能，覆盖投放、社媒、SEO、竞品、创意、邮件、分析
-- 通过 Hyper MCP 单一端点提供 100+ 平台集成与内置工具
-- 技能可在支持 Agent Skills 规范的 50+ agent 上运行
-- 每个动作可按 action 配置审批守卫
+- 24 个营销技能：付费广告、社媒、SEO、竞品、创意生成、邮件、分析
+- 通过 Hyper MCP 提供 100+ 直接集成与内置工具（爬虫、图像/视频生成等）
+- 支持 Claude Code、Cursor、Codex 等 50+ 兼容 Agent Skills 规范的 agent
+- 技能可组合执行多步骤营销任务，每个动作可配置审批规则
 
 ## 适用场景
 
 - 让 agent 规划并上线 Google/Meta/TikTok 广告投放
-- 抓取竞品广告与社媒趋势生成投放素材
-- 搭建 B2B 冷邮件与用户生命周期邮件流程
-- 用自然语言查 GA4 数据并排查转化波动
+- 自动进行关键词研究与竞品情报汇总
+- 批量生成符合品牌风格的广告图片与视频创意
+- 搭建冷邮件外联与用户生命周期邮件流程
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: # Marketing Skills for AI Agents
 > L9: A skill is a markdown file (`SKILL.md`) with the workflows, decision rules, and example tool calls your agent needs 
-> L41: npx skills add hyperfx-ai/marketing-skills
+> L5: These skills run on the Hyper MCP, which gives your agent 100+ direct integrations and built-in marketing tools thro
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hyperfx-ai/marketing-skills 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
     y-axis "stars" 110 --> 137
     line [112, 115, 116, 118, 119, 123, 130, 131, 132, 133, 134, 135, 135]
 ```
 
-2026-11-08 112 → 2026-12-08 135（+23）
+2026-11-10 112 → 2026-12-09 135（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9a7a3cb66c0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b2ce11cad743` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # SapienXai/AgentOS
 
-⭐ 145 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
+⭐ 145 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 组织维护
 
-**OpenClaw 的数字员工控制台：集中管理 agent、任务与审批**
+**为 OpenClaw 提供 Agent 团队运营控制台的操作系统层**
 
-AgentOS 是构建在 OpenClaw 运行时之上的开源操作层，以 Next.js/React/TypeScript 应用形式提供。用户可创建工作区与数字 worker，为其配置身份、上下文、记忆、策略、工具与模型访问；以即时、定时、周期或一次性方式分派任务；检视运行活动、transcript、输出、token 用量与生成文件；通过审批机制保持人对敏感操作的控制。OpenClaw 负责 Gateway、agent 运行时与执行原语，AgentOS 不替代 OpenClaw，只提供其上的人类操作界面与诊断控制。
+AgentOS 是面向 OpenClaw 运行时的开源控制层，以 Web 界面形式提供工作区、数字工人、任务、模型、通道与审批的集中管理：用户可创建带身份、策略、记忆和模型访问的 worker，派发即时/定时/周期任务，查看运行记录、transcript、token 用量与产出文件。底层由 OpenClaw Gateway 负责 agent 运行与执行原语，AgentOS 自身不执行推理；安装方式含 GitHub releases 的 macOS/Windows/Linux CLI 安装包、npm 全局包，以及 Railway 一键部署模板（含独立 browser-worker 服务与持久卷）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AgentOS 是构建在 OpenClaw 运行时之上的开源操作层，以 Next.js/Re
 
 ## 能力要点
 
-- 集中管理多个 OpenClaw agent 的工作区、任务与运行状态
-- worker 构建器可配置身份、模型、心跳、文件访问与网络策略
-- 任务支持即时、cron 定时、间隔与未来一次性执行
-- 提供 CLI（npm/shell 安装器）、OpenClaw 插件与 Railway 部署模板
+- 工作区/worker/任务的集中创建、派发与运行状态检视
+- 通过 Setup Center 连接模型 provider 并验证可用性
+- 提供 ClawHub 官方 OpenClaw 插件，委托原生 CLI 而非内嵌第二套运行时
+- Railway 部署模板含持久卷、密钥生成与私有网络配置
 
 ## 适用场景
 
-- 把多个 AI agent 组成团队并按项目工作区组织协作
-- 需要审批与审计机制管控 agent 的敏感操作
-- 检视 agent 任务的运行记录、token 消耗与产出文件
-- 通过 Railway 一键部署含浏览器 worker 的 agent 运行环境
+- 把多个 OpenClaw agent 组织成带审批边界的工作团队
+- 从单一界面查看 agent 任务的运行状态、token 用量与产出
+- 用 Railway 快速部署带浏览器能力的 AgentOS 服务
 
 ## 场景标签
 
@@ -40,20 +39,20 @@ AgentOS 是构建在 OpenClaw 运行时之上的开源操作层，以 Next.js/Re
 
 > L8:  AgentOS is an open-source operating layer for building and running teams of digital workers.
 > L11:  Powered by OpenClaw as the agent runtime.
-> L263: AgentOS does not replace OpenClaw. OpenClaw is the kernel; AgentOS is the human operating layer above it.
+> L250: |AgentOS|Organizes workers and workspaces, presents live state, dispatches work, and provides control and diagnost
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SapienXai/AgentOS 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 132 --> 145
-    line [133, 134, 136, 137, 138, 139, 140, 141, 142, 143, 144, 144]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 132 --> 146
+    line [133, 134, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145]
 ```
 
-2026-11-08 133 → 2026-12-08 144（+11）
+2026-11-10 133 → 2026-12-09 145（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6fb8d6031564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0b8150eb328c` · [字段定义](../../DATASET.md)*

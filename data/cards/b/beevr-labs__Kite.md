@@ -46,12 +46,12 @@ Kite 是一个 Python agent 框架，通过 pip 安装、CLI 一条命令从自�
 ```mermaid
 xychart-beta
     title "beevr-labs/Kite 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 12（+1）
 
 
 ---

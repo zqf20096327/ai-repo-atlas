@@ -45,13 +45,13 @@ Oracle 官方维护的 AIDP Workbench 示例笔记本合集，基于 Apache Spar
 
 ```mermaid
 xychart-beta
-    title "oracle-samples/oracle-aidp-samples 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-22", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 58 --> 64
-    line [59, 60, 61, 62, 63, 63]
+    title "oracle-samples/oracle-aidp-samples 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 59 --> 64
+    line [60, 61, 62, 63, 63]
 ```
 
-2026-11-08 59 → 2026-12-08 63（+4）
+2026-11-10 60 → 2026-12-09 63（+3）
 
 
 ---

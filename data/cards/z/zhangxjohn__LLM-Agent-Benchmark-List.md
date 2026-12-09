@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhangxjohn/LLM-Agent-Benchmark-List 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-12-08"]
-    y-axis "stars" 172 --> 176
-    line [173, 174, 175, 175]
+    title "zhangxjohn/LLM-Agent-Benchmark-List 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
+    y-axis "stars" 173 --> 176
+    line [174, 175, 175]
 ```
 
-2026-11-08 173 → 2026-12-08 175（+2）
+2026-11-10 174 → 2026-12-09 175（+1）
 
 
 ---

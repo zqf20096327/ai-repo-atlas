@@ -45,13 +45,13 @@ Blazor Web App 与 Minimal API 示例：加载 PDF/DOCX/TXT/MD 文档，生成�
 
 ```mermaid
 xychart-beta
-    title "marcominerva/SqlDatabaseVectorSearch 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-04", "2026-12-08"]
+    title "marcominerva/SqlDatabaseVectorSearch 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-04", "2026-12-09"]
     y-axis "stars" 144 --> 148
-    line [145, 146, 145, 146, 147, 147]
+    line [146, 145, 146, 147, 147]
 ```
 
-2026-11-08 145 → 2026-12-08 147（+2）
+2026-11-10 146 → 2026-12-09 147（+1）
 
 
 ---

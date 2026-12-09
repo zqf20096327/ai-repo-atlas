@@ -2,15 +2,15 @@
 
 ⭐ 462 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MiniMax-AI/MSA) · 组织维护
 
-**面向 NVIDIA SM100 的 FlashAttention 与稀疏 top-k 注意力内核库**
+**面向 NVIDIA SM100 的稀疏注意力内核库，供长上下文训练推理使用**
 
-MiniMax 开源的注意力算子库，为 NVIDIA SM100 GPU 提供 dense FlashAttention 与稀疏 top-k 注意力内核，含稀疏 prefill、paged FP8 decode 与 FP4 索引器，支持 BF16/FP8/NVFP4/FP4。两个栈共享一个 Python 包：csrc 源码在首次导入时由 Jinja 模板 JIT 编译，CuTe-DSL 栈经 cute.compile 运行时编译；提供基准测试脚本与冒烟测试。要求 SM100 GPU、CUDA Toolkit、Python ≥3.10、Linux x86_64。
+MiniMax 开源的稀疏注意力内核实现：MSA 为 NVIDIA SM100 提供稠密 FlashAttention 与 sparse top-k 注意力内核；MSA2 是用于 MiniMax-M4 长上下文训练与推理的块稀疏注意力架构，采用共享 KV、多层前瞻与最大值块评分。仓库含 csrc JIT 与 CuTe-DSL 两条 JIT 编译栈及桥接层，支持 BF16/FP8/NVFP4/FP4，提供 Python API、冒烟测试与基准脚本。要求 NVIDIA SM100 GPU、CUDA Toolkit 与 Python ≥3.10，仅测试 Linux x86_64。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@ MiniMax 开源的注意力算子库，为 NVIDIA SM100 GPU 提供 dense FlashAtt
 
 ## 能力要点
 
-- dense FlashAttention 与稀疏 top-k 注意力内核（fmha_sm100 / sparse_topk_select）
-- 支持 BF16/FP8/NVFP4/FP4 与 paged FP8 decode
-- csrc 运行时 JIT 编译 + CuTe-DSL 运行时编译双栈共享一个 Python 包
-- 附 TSV 输出的基准脚本与 pytest 冒烟测试
+- csrc JIT 与 CuTe-DSL 双栈共享一个 Python 包（fmha_sm100）
+- 支持 BF16 / FP8 / NVFP4 / FP4 及 paged FP8 decode
+- 提供密集、分页、稀疏 prefill/decode 的基准脚本（TSV 输出）
+- 社区维护的 nv_dev 分支提供 NVIDIA GPU 训练/推理内核
 
 ## 适用场景
 
-- 在 SM100 GPU 上为推理/训练集成稀疏注意力内核
-- 对 dense/paged/sparse attention 各精度做基准测试
-- 通过 kernels 库从 Hugging Face Hub 直接加载内核
+- 为 SM100 GPU 上的长上下文模型训练接入稀疏注意力内核
+- 对注意力算子做 FP8/BF16 吞吐基准测试
+- 将现有稠密注意力调用一行切换到稀疏后端
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型推理内核
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L14: **MSA** (`fmha_sm100`) ships dense FlashAttention and sparse top-k attention
-> L26: |**CuTe-DSL**|`python/fmha_sm100/cute/`|Full sparse attention (forward + paged FP8 decode, BF16 / FP8 / NVFP4 / FP4
+> L17: **MiniMax Sparse Attention 2 (MSA2)** is the block-sparse attention architecture
+> L32: **MSA** (`fmha_sm100`) ships dense FlashAttention and sparse top-k attention
+> L52: - **GPU**: NVIDIA SM100.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MSA 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 435 --> 445
-    line [436, 437, 438, 439, 440, 441, 440, 439, 440, 441, 444, 444]
+    title "MiniMax-AI/MSA 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 435 --> 464
+    line [437, 438, 439, 440, 441, 440, 439, 440, 441, 444, 462]
 ```
 
-2026-11-08 436 → 2026-12-08 444（+8）
+2026-11-10 437 → 2026-12-09 462（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `b00f87702a4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `4c7220c48825` · [字段定义](../../DATASET.md)*

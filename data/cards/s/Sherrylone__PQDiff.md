@@ -46,12 +46,12 @@ PQDiff 是论文 Continuous-Multiple Image Outpainting in One-Step via Positiona
 ```mermaid
 xychart-beta
     title "Sherrylone/PQDiff 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-08 92 → 2026-12-08 92（+0）
+2026-11-10 92 → 2026-12-09 92（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Agent Brain 是为 AI agent 与应用提供的 RAG 文档与源码索引及语�
 
 ```mermaid
 xychart-beta
-    title "SpillwaveSolutions/agent-brain 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 118 --> 123
-    line [119, 120, 121, 122, 122]
+    title "SpillwaveSolutions/agent-brain 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 119 --> 124
+    line [120, 121, 122, 123]
 ```
 
-2026-11-08 119 → 2026-12-08 122（+3）
+2026-11-10 120 → 2026-12-09 123（+3）
 
 
 ---

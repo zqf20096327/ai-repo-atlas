@@ -46,13 +46,13 @@ Python 编写的 AI agent 评测框架，针对操作 HPC 系统的 agent：90 �
 
 ```mermaid
 xychart-beta
-    title "MSKazemi/aobench 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-10-23", "2026-12-08"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "MSKazemi/aobench 星数(近 2 点)"
+    x-axis ["2026-10-23", "2026-12-09"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-10-21 11 → 2026-12-08 10（-1）
+2026-10-23 10 → 2026-12-09 10（+0）
 
 
 ---

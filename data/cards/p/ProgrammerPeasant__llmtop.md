@@ -46,12 +46,12 @@ Rust 编写的终端 TUI GPU 监控工具，面向本地 LLM 服务器运维：�
 ```mermaid
 xychart-beta
     title "ProgrammerPeasant/llmtop 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 15（+1）
 
 
 ---

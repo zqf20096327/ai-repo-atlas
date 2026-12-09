@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 12 --> 38
-    line [14, 28, 36, 36]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 11 --> 48
+    line [14, 28, 36, 45]
 ```
 
-2026-12-03 14 → 2026-12-08 36（+22）
+2026-12-03 14 → 2026-12-09 45（+31）
 
 
 ---

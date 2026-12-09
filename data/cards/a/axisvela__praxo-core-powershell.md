@@ -45,12 +45,12 @@ PRAXO-CORE 的 PowerShell 实现：以共享 C# 运行时为底座的包装层�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-powershell 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-08"]
+    x-axis ["2026-11-23", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-08 3（+0）
+2026-11-23 3 → 2026-12-09 3（+0）
 
 
 ---

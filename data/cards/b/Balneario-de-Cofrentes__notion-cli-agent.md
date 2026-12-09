@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Balneario-de-Cofrentes/notion-cli-agent 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-12-08"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 92, 92]
+    title "Balneario-de-Cofrentes/notion-cli-agent 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    y-axis "stars" 90 --> 93
+    line [91, 92, 92]
 ```
 
-2026-11-08 90 → 2026-12-08 92（+2）
+2026-11-10 91 → 2026-12-09 92（+1）
 
 
 ---

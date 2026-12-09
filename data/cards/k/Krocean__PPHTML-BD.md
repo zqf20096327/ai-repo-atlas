@@ -1,10 +1,10 @@
 # Krocean/PPHTML-BD
 
-⭐ 145 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护 · 中文 README
+⭐ 145 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
 
-**让 AI 在 PowerPoint 幻灯片内嵌入可交互网页的 agent 技能**
+**把网页 HTML 嵌入 PowerPoint 幻灯片放映的 AI agent 技能**
 
-一个面向 AI agent（Claude Code、Codex、Gemini CLI）的技能仓库：按用户口述内容生成 HTML 页面并打包为单个 .pptm 文件，在 PowerPoint 幻灯片放映中通过宏调用 WebView2（Edge 引擎）在幻灯片位置渲染网页；同时附带浏览器可打开的 .html 版本。提供 23 种示例页面、17 种主题、5 种演示结构模板，以及样式模仿、已有 PPT 转 HTML、HTML 转 PowerPoint 可编辑形状（.pptx）、放映中编辑/投票、自动放映检查等脚本。Windows 制作需 Windows 10/11 与 PowerPoint 桌面版，Mac 制作需 Python 3.9+。
+以 Claude Code / Codex / Gemini CLI 技能形式提供的工具：AI 读取用户文字、数字、表格后生成网页式幻灯片，打包为单个 .pptm 文件，放映时通过宏调起 WebView2（Edge 引擎）在幻灯片位置渲染可滚动、动画、3D、输入框的实时网页；同时打包 Microsoft 365 交互式内容与纯浏览器版 .html，供无宏环境回放。含 23 种示例页、17 种主题、5 种演示结构模板，支持把现有 HTML 嵌入既有 PPT、把 .pptx 转成单文件网页、把 HTML 重绘为可编辑形状的 .pptx，并内置自动放映检查脚本。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 幻灯片放映中嵌入可滚动、动画、3D、输入框的实时网页（WebView2/IE11 回退/静态图三级降级）
-- 支持 Claude Code、Codex、Gemini CLI 三种 agent 调用，也可不用 AI 直接运行 PowerShell/Python 脚本
-- 一个 .pptm 文件跨 Windows/Mac 播放，宏被禁时可用 Microsoft 365 交互式内容或网页版
-- 可将 HTML 重绘为无宏、可在 PowerPoint 中编辑形状的 .pptx
+- 放映中通过 WebView2 宏在幻灯片内运行实时网页，兼容降级到 IE11 引擎或静态图
+- 同一 .pptm 跨 Windows/Mac 播放，附带宏受限环境的 Microsoft 365 交互内容与浏览器版 .html
+- 支持 .pptx→单文件网页转换、HTML→可编辑形状 .pptx、现有 HTML 嵌入指定幻灯片位置
+- 自动在隐藏 PowerPoint 中跑放映逐页检查，并附 doctor.ps1 环境自检
 
 ## 适用场景
 
-- 把带交互演示（投票、画笔、输入）的内容做成可放映的 PPT
-- 需要交付 .pptm/.pptx 文件但希望页面像网页一样动起来
-- 把已有 PPTX 转为可在浏览器翻页、含演讲者备注的单文件 HTML
+- 需要交付 PPT 文件但希望页面像网页一样可滚动交互
+- 把已有的 React/Vue 构建产物或成品 HTML 嵌入现有演示文稿指定位置
+- 无服务器、单文件分发带字体嵌入的交互式演示给未装插件的接收者
+- 把旧 .pptx 转成浏览器可直接打开的单页网页
 
 ## 场景标签
 
- · 领域:办公/演示文稿工具
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: AI(Claude Code·Codex·Gemini CLI)에게 "이 내용을 눌러 볼 수 있는 발표 자료로 만들어 줘"라고 말하면 `.pptm` 이 나옵니다.
+> L106: - 슬라이드 쇼가 시작되면 파일 안의 작은 매크로가 **Microsoft Edge 의 엔진(WebView2)** 을 슬라이드 쇼 창 안, HTML 자리 위에 정확히 띄웁니다. 페이지는 파일 안에 들어 있습
 > L126: |AI|쓰는 프로그램|
-> L130: |Gemini|Gemini CLI (터미널의 `gemini`)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Krocean/PPHTML-BD 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 84 --> 136
-    line [88, 98, 104, 105, 118, 132, 132]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 83 --> 150
+    line [88, 98, 104, 105, 118, 132, 145]
 ```
 
-2026-12-02 88 → 2026-12-08 132（+44）
+2026-12-02 88 → 2026-12-09 145（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fce401ee8d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `28b476262353` · [字段定义](../../DATASET.md)*

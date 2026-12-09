@@ -2,16 +2,16 @@
 
 ⭐ 431 · JavaScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SilvaTechB/silva-md-bot) · [官网](https://silva-session-selector.vercel.app/) · 组织维护
 
-**WhatsApp 多设备机器人：自动交互、AI 助手与媒体下载**
+**WhatsApp 多设备机器人：1400+ 命令、AI 助手与群组自动化**
 
-面向 WhatsApp 个人与群组场景的多设备机器人，宣称提供 1,400+ 命令。通过 Session ID 绑定 WhatsApp 账号后部署到多种托管平台或本地 Node.js 环境运行。功能涵盖消息防护（反删除/反链接/防骚扰）、YouTube/TikTok/Instagram 等媒体下载、群组管理（成员/警告/投票）、游戏娱乐命令，以及基于 ch.at（无需 API key）或可选 OpenAI 兼容 API 的 Agent v2 助手，支持工具调用与持久聊天记忆。可选 Postgres 加密存储会话数据。
+基于 Node.js 与 Baileys 的 WhatsApp 多设备机器人，通过 Session ID 绑定用户账号后运行，提供命令菜单、群组防骚扰套件（防删除/防链接/防刷屏等 9 项）、YouTube/TikTok/Instagram 等媒体下载，以及带工具调用与持久记忆的 Agent v2 助手（默认走 ch.at 无需 API key，可选 OpenAI 兼容接口）。部署支持一键按钮到 Heroku/Railway/Koyeb/Replit 等主机，或本地 git clone 用 PM2 常驻；Postgres 存储为可选，未配置时仍可运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Agent v2 助手：工具调用、持久记忆、网络查询，默认经 ch.at 无需 API key
-- 1,400+ 命令覆盖媒体下载、群组管理、防护与游戏
-- 支持 Heroku/Railway/Koyeb/Replit 等多平台一键部署与 PM2 常驻
-- 可选 AES-256-GCM 加密的 Postgres 存储
+- Agent v2 助手支持工具调用、网页查询与持久聊天记忆，默认 ch.at 后端免 API key
+- 9 项群组保护功能（anti-call/anti-delete/anti-link/anti-flood 等）
+- 多平台一键部署按钮（Heroku/Railway/Koyeb/Replit/Silva Host）
+- 媒体下载命令覆盖 YouTube、TikTok、Instagram、Facebook、X
 
 ## 适用场景
 
-- 在 WhatsApp 中用命令下载各平台视频与音频
-- 群主自动管理成员、警告与入群审批
-- 通过对话式 AI 助手完成计算、天气与记忆备忘
-- 自动防删消息恢复与群防骚扰
+- 在 WhatsApp 群组中自动管理链接、刷屏与成员变动
+- 聊天中直接调用 AI 助手做计算、查天气、翻译
+- 下载各社交平台视频/音频并发送到聊天
+- 自托管一个长期在线的 WhatsApp 机器人
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: > **A powerful multi-device WhatsApp bot — 1,400+ commands, AI agent, 19 smart features, anti-ban protection.**
-> L121: Agent v2 is the primary Silva assistant backed by ch.at and does not require an API key. It can use approved tools
-> L88: **Requirements:** Node.js 20+ · Git
+> L159: Try it with `.autopilot calculate 25 * 4`, `.autopilot weather in Nairobi`, or `.autopilot remember that I prefer 
+> L217: AI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SilvaTechB/silva-md-bot 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09"]
     y-axis "stars" 419 --> 432
     line [420, 421, 422, 421, 422, 423, 424, 425, 430, 431, 431]
 ```
 
-2026-11-08 420 → 2026-12-08 431（+11）
+2026-11-10 420 → 2026-12-09 431（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ee6114389b18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6d2d2efb7183` · [字段定义](../../DATASET.md)*

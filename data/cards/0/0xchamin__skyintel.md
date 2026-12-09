@@ -46,12 +46,12 @@ Python/Starlette 后端 + CesiumJS 前端的实时追踪平台：通过 ADSB.lol
 ```mermaid
 xychart-beta
     title "0xchamin/skyintel 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-08 19 → 2026-12-08 19（+0）
+2026-11-10 19 → 2026-12-09 19（+0）
 
 
 ---

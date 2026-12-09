@@ -45,12 +45,12 @@ Ampere 是一个 Kotlin Multiplatform 框架，核心机制是让 agent 认知�
 ```mermaid
 xychart-beta
     title "socket-link/ampere 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-08 40 → 2026-12-08 40（+0）
+2026-11-10 40 → 2026-12-09 40（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Python/FastAPI 实现的 RAG 框架：覆盖文档解析（PDF/PPT/Excel，含 O
 ```mermaid
 xychart-beta
     title "DataArcTech/RAG-ARC 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-08 48 → 2026-12-08 48（+0）
+2026-11-10 48 → 2026-12-09 48（+0）
 
 
 ---

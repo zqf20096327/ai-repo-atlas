@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SJTU-DMTai/Awesome-Data-Agent-Papers 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    title "SJTU-DMTai/Awesome-Data-Agent-Papers 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 64 --> 67
+    line [65, 66, 66]
 ```
 
-2026-11-08 64 → 2026-12-08 66（+2）
+2026-11-10 65 → 2026-12-09 66（+1）
 
 
 ---

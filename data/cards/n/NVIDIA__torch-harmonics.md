@@ -2,9 +2,9 @@
 
 ⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
 
-**球面可微信号处理与球面机器学习的 PyTorch 库**
+**PyTorch 球面信号处理库：可微 SHT 与神经算子构件**
 
-torch-harmonics 在 PyTorch 中实现球面上的可微信号处理与机器学习，最初为支撑 Spherical Fourier Neural Operators（SFNO）而开发。所有功能以 torch.nn.Module 提供，支持 torch.compile，部分层带有自研 CPU/CUDA kernel；提供球谐变换、谱卷积、DISCO 卷积、球面注意力、重采样/积分/随机场，以及覆盖 6 种网格（含 HEALPix）的统一网格描述符，另有用于模型并行的分布式版本。要求 Python 3.11+ 与 PyTorch 2.9+，旧版本组合需 Docker 或源码编译且未经测试。
+在 PyTorch 中实现球面上的可微信号处理与机器学习：提供球谐变换（标量/向量、正/逆）、谱卷积、DISC O 卷积、球面注意力、重采样/积分/高斯随机场等模块，全部以 torch.nn.Module 形式提供，可微且兼容 torch.compile。最初为实现球面傅里叶神经算子（SFNO）而写，被用于构建可微 PDE 求解器。支持六种经纬网格、径向积网格与二维进程网格的分布式版本；要求 Python≥3.11、PyTorch≥2.9，自定义 CUDA 扩展需 GPU 架构≥7.0。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ torch-harmonics 在 PyTorch 中实现球面上的可微信号处理与机器学�
 
 ## 能力要点
 
-- 球谐变换（标量/向量，正/逆）及谱卷积、DISCO 卷积、球面注意力等层
-- 6 种球面网格（含 HEALPix）统一描述符，可组合径向网格处理体数据
-- 每个层提供分布式对应版本，支持 2D 进程网格模型并行
-- 提供 15 个教程 notebook，覆盖 SHT、PDE 求解与 SFNO 训练
+- 球谐变换（标量/向量，正/逆）以 torch.nn.Module 提供，支持独立截断参数
+- 谱卷积、DISCO 卷积、球面全局/邻域注意力等神经算子构件
+-  equiangular/Fejér-1/Legendre-Gauss/Lobatto/trapezoidal/HEALPix 六种网格及径向积网格
+- torch_harmonics.distributed 提供每个层的分布式对应实现（2D 进程网格）
 
 ## 适用场景
 
-- 在球面数据上做可微的谱变换与滤波（如气候/再分析数据）
-- 训练球面神经算子（SFNO）或构建可微 PDE 求解器
-- 处理 HEALPix 等天文/地理网格数据并跨网格转换
-- 大规模分布式训练中按经纬度切分球面张量
+- 构建球面上的神经算子模型（如 SFNO）用于气象/气候类场预测
+- 对球面数据做可微的谱变换与积分运算
+- 实现球面上的可微 PDE 求解器
+- 在大规模并行训练中对球面层做模型并行切分
 
 ## 场景标签
 
- · 领域:机器学习库/科学计算
+ · 领域:科学计算/机器学习库
 
 ## 证据(README 行号)
 
 > L16: torch-harmonics implements differentiable signal processing and machine learning on the sphere in PyTorch. The pack
 > L20: All of it is provided as `torch.nn.Module`s, differentiable, `torch.compile`-friendly, with custom CPU and CUDA ker
+> L30: torch-harmonics has been used to implement a variety of differentiable PDE solvers, which generated the animations 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/torch-harmonics 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 726 --> 736
-    line [727, 729, 731, 733, 734, 735, 734, 734]
+    title "NVIDIA/torch-harmonics 星数(近 7 点)"
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 728 --> 736
+    line [729, 731, 733, 734, 735, 734, 734]
 ```
 
-2026-11-08 727 → 2026-12-08 734（+7）
+2026-11-10 729 → 2026-12-09 734（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5ef86606455e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c03fcfcb072d` · [字段定义](../../DATASET.md)*

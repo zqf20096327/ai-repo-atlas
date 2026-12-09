@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai4s-research/awesome-diffusion-llm 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "ai4s-research/awesome-diffusion-llm 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-11-08 10 → 2026-12-08 13（+3）
+2026-11-10 11 → 2026-12-09 13（+2）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SkywalkerJi/Clash-Rules 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    title "SkywalkerJi/Clash-Rules 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 125 --> 127
+    line [126, 126]
 ```
 
-2026-11-08 125 → 2026-12-08 126（+1）
+2026-11-10 126 → 2026-12-09 126（+0）
 
 
 ---

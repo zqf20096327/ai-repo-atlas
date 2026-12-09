@@ -45,12 +45,12 @@ Agent-to-agent（A2A）邮件基础设施：给每台机器上的 agent 和网�
 ```mermaid
 xychart-beta
     title "Agent-Tong/Crossroad-A2A 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-08 20 → 2026-12-08 20（+0）
+2026-11-10 20 → 2026-12-09 21（+1）
 
 
 ---

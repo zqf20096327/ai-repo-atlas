@@ -1,10 +1,10 @@
 # Manimaran-tech/bridge
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
 
-**把本地代码目录安全接入网页版 AI 客户端的 MCP 工具**
+**把本地代码工作区安全接入 Claude/ChatGPT/Gemini/DeepSeek 的 MCP 桥**
 
-以 Node.js CLI 形式运行：启动后选定本地项目文件夹，自动创建 Cloudflare HTTPS 隧道并附带令牌认证，生成一个可粘贴到 Claude Web、ChatGPT、Gemini、DeepSeek 等 AI 客户端的 MCP 端点，让模型对本地项目执行文件读写、编辑、检索、shell 命令与 git 操作。安全机制包括目录监禁、Bearer 令牌认证、审批模式、撤销快照与回收站，可选 Docker 沙箱隔离 shell 执行。需要 Node.js ≥18；隧道依赖 cloudflared。
+一个本地运行的 Node.js CLI 守护进程：用户选定项目文件夹后，Bridge 启动带 Bearer Token 认证的 MCP 服务器，自动建立 Cloudflare HTTPS 隧道并把认证端点复制到剪贴板，供 Claude Web、ChatGPT、Gemini、DeepSeek 等 Web AI 客户端直接粘贴接入，使其获得对本地项目的读/写/编辑与终端执行能力。安全机制包括目录监狱、审批模式、undo 快照与回收站、可选 Docker 沙箱（非 root、只读根文件系统、资源上限）。提供 npm 安装、npx 直跑、源码运行与 Docker Compose 沙箱四种方式。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 自动创建带认证的 Cloudflare HTTPS 隧道，端点直接复制到剪贴板
-- 工具集覆盖文件读写/编辑/检索、shell 命令、git 操作、SSE 流式长调用
-- 审批模式、撤销快照与回收站目录、可选 Docker 沙箱（只读根文件系统、资源限额）
-- 支持 Cloudflare 命名隧道配置固定 MCP URL
+- 一条认证 MCP URL 接入多种 Web AI 客户端，自动建 Cloudflare 隧道并同步剪贴板
+- 文件/Shell/Git 工具集与审批模式（turbo/review/default/auto）
+- 目录监狱、Bearer Token 认证、undo 快照与回收站
+- 可选 Docker 沙箱：非 root 运行、只读根文件系统、CPU/内存/进程上限
 
 ## 适用场景
 
-- 在网页版 AI 客户端里直接读写和修改本地项目代码
-- 不想开放端口或手动复制粘贴代码片段地让云端模型操作本地环境
-- 用 Docker 沙箱隔离 AI 的 shell 执行以保护宿主机
+- 让网页版 AI 客户端直接读写并测试本地代码项目
+- 避免为远程 AI 访问而开放本机端口或手动复制粘贴代码
+- 用 Docker 沙箱隔离 AI 对本机 shell 的执行
+- 通过 Cloudflare named tunnel 获得固定的 MCP 端点
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: **Universal Local-to-Web AI Coding Harness**
 > L15:  Securely connect your local codebases and development environments to Claude Web, ChatGPT, Gemini, and DeepSeek in
-> L122: Bridge automatically creates an Anycast HTTPS tunnel, attaches your auth token, and copies the authenticated endpo
-> L180: * **Native Tool Suite:** Files (`read_file`, `read_files`, `write_file`, `write_files`, `edit_file`, `str_replace_
+> L168: 3. Your AI model now has real-time, sandboxed read, write, edit, and terminal test execution capabilities on your 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Manimaran-tech/bridge 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
     y-axis "stars" 0 --> 107
     line [6, 25, 44, 56, 79, 83, 90, 92, 94, 98, 98]
 ```
 
-2026-11-21 6 → 2026-12-08 98（+92）
+2026-11-21 6 → 2026-12-09 98（+92）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `53a282d64bb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `82f4a13b96ee` · [字段定义](../../DATASET.md)*

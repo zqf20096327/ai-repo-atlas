@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leionion/liquidation-cluster-signal-scraper 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 10 --> 14
-    line [13, 11, 12, 12]
+    title "leionion/liquidation-cluster-signal-scraper 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 11]
 ```
 
-2026-11-08 13 → 2026-12-08 12（-1）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

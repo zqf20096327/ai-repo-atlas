@@ -45,12 +45,12 @@ ccc 是一个 CLI 工具，用于在 Kimi、GLM、MiniMax 等多个 Claude Code 
 ```mermaid
 xychart-beta
     title "guyskk/claude-code-config-switcher 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-08 88 → 2026-12-08 88（+0）
+2026-11-10 88 → 2026-12-09 88（+0）
 
 
 ---

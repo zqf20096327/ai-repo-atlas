@@ -46,12 +46,12 @@ Syncfusion 维护的智能组件与示例仓库：Smart Paste Button 从剪贴�
 ```mermaid
 xychart-beta
     title "syncfusion/smart-ai-samples 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-08 25 → 2026-12-08 24（-1）
+2026-11-10 25 → 2026-12-09 24（-1）
 
 
 ---

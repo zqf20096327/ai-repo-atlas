@@ -45,13 +45,13 @@ Electron 桌面应用，用户与内置 Assistant（编排者）对话，Assista
 
 ```mermaid
 xychart-beta
-    title "sethyuan/orca-imboss 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "sethyuan/orca-imboss 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-08 22 → 2026-12-08 24（+2）
+2026-11-10 23 → 2026-12-09 25（+2）
 
 
 ---

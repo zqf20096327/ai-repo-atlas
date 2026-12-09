@@ -2,9 +2,9 @@
 
 ⭐ 877 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护
 
-**本地优先的桌面 AI Bot 团队：代办任务、风险步骤需批准**
+**本地优先的桌面 AI Bot 团队应用：分组协作、批准后再执行**
 
-Pi Bot 是运行在用户自己电脑（macOS/Windows/Linux）上的桌面应用：用户与具名 Bot 直接或群聊协作，Bot 在指定工作目录内规划、运行命令、编辑文件并互相交接；每次工具调用经过统一策略引擎，命令在沙箱中执行，风险步骤等待用户批准并写入审计日志。聊天、文件、密钥保存在本地，无遥测。可接入 Claude Code、Codex 等编码代理作为 Bot，并支持 Android 应用远程批准。Apache-2.0，提供安装包与源码构建两条路径。
+Pi Bot 是一款 Electron 桌面应用，用户在个人电脑上组建多个具名 Bot（开发者/研究员/写手等角色），可直接对话或放入群组由协调者拆解任务；Bot 在指定工作目录内规划、执行命令、编辑文件，每次工具调用经统一策略引擎并在沙箱中运行，风险步骤需用户批准，macOS 支持检查点回滚。通过 Android 应用端到端加密连接远程批准。聊天、文件、密钥留在本地，无遥测，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Pi Bot 是运行在用户自己电脑（macOS/Windows/Linux）上的桌面应用
 
 ## 能力要点
 
-- 命令沙箱执行 + 单一策略引擎审批 + 审计日志
-- Android 端到端加密连接，手机上批准执行步骤
-- macOS 自动检查点回滚变更
-- 群聊协作：协调者规划并分配步骤给成员 Bot
+- 多个 Bot 群组协作：协调者规划任务并分发、汇总结果，执行前需用户确认
+- 统一策略引擎与沙箱（@anthropic-ai/sandbox-runtime），操作写入审计日志
+- Claude Code、Codex、Cursor、OpenCode、Antigravity 可作为 Bot 加入
+- Android 应用端到端加密连接，手机远程批准执行步骤
 
 ## 适用场景
 
-- 在本地电脑上让多个 AI Bot 协作完成开发/写作任务
-- 从手机远程批准 Bot 的风险操作
-- 把 Claude Code、Codex 等编码代理拉进群聊协同
+- 让多个 AI Bot 在本地文件夹协作完成编码/研究/写作任务
+- 高风险命令执行前在手机上远程批准
+- 接入 MCP 服务器、技能与知识库扩展 Bot 能力
+- 配置定时、文件夹触发或连接触发的例行任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `浏览器自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
+> L30: commands, edit files and hand work to each other, while every risky step waits for your approval.
 > L42: - **Bots and roles.** Create Bots with a name, a role (developer, researcher, writer, translator,
-> L53: - **Models.** Local models through Ollama, OpenRouter, your own API keys, and supported
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "w01fb0ss/PiBot 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 77 --> 933
-    line [148, 362, 506, 592, 654, 676, 713, 741, 765, 796, 824, 847, 858, 862, 862]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 76 --> 949
+    line [148, 362, 506, 592, 654, 676, 713, 741, 765, 796, 824, 847, 858, 862, 877]
 ```
 
-2026-11-22 148 → 2026-12-08 862（+714）
+2026-11-22 148 → 2026-12-09 877（+729）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d25db6450bab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `941e98816769` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-05", "2026-12-09"]
+    y-axis "stars" 7 --> 19
+    line [8, 18]
 ```
 
-2026-12-05 8 → 2026-12-08 8（+0）
+2026-12-05 8 → 2026-12-09 18（+10）
 
 
 ---

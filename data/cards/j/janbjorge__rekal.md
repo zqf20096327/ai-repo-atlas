@@ -46,12 +46,12 @@ rekal 是一个命令行工具，agent 通过 shell 调用三条命令（recall/
 ```mermaid
 xychart-beta
     title "janbjorge/rekal 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-08 52 → 2026-12-08 52（+0）
+2026-11-10 52 → 2026-12-09 53（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 325 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
 
-**流式异常检测库：逐点在线检测多变量/单变量异常**
+**Python 流式异常检测库：逐点在线学习与打分**
 
-Python 流式异常检测库，提供 50+ 在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每个数据点到达时逐点打分与学习，内存有界。通过管道组合符将预处理、检测、校准串联，提供共形校准把任意分数映射到 [0,1] 并生成告警，含漂移监测与 prequential 评估（AUROC 等 17 个 ODDS 数据集、58 条 NAB 序列）。提供 PyPI/conda 安装，支持 Python 3.11–3.14，无需 JVM。
+面向实时遥测、日志、交易与时序数据的流式异常检测 Python 库，逐点打分与学习，内存有界。提供 50+ 多元/单变量在线检测器（LODA、RobustRandomCutForest、HalfSpaceTrees、xStream、DAMP、SAND 等），配 conformal 概率校准与阈值过滤生成告警、漂移自适应检测器，以及 prequential 评估工具（AUROC 等指标与流回放器）。支持用 `|` 组合预处理、检测、校准的管道，与 PyOD、River、scikit-learn 互操作。pip/conda 安装，核心检测器无 JVM 依赖。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Python 流式异常检测库，提供 50+ 在线检测器（LODA、RRCF、Half-S
 
 ## 能力要点
 
-- 50+ 在线多变量与单变量检测器，逐点 fit_score_partial 接口
-- 共形/SPOT 概率校准与阈值过滤生成告警
-- 10 个漂移监测器与 prequential 流式评估
-- 管道组合与 LODA.explain_partial() 特征归因
+- 50+ 多元与单变量在线检测器，逐点 fit/score 更新
+- Conformal/SPOT 概率校准与阈值过滤生成二值告警
+- 10 个漂移监控器与漂移自适应检测器
+- 管道用 `|` 组合，含 DrainLogParser 在线日志解析与 LODA 特征归因
 
 ## 适用场景
 
-- 对卫星遥测/传感器数据流实时检测异常
-- 金融交易流水的亚毫秒级欺诈打分
-- 服务器日志流与网络入侵流量的在线异常检测
-- 对带概念漂移的时间序列做漂移自适应检测
+- 对 Kafka 消费流逐点做实时异常打分与告警
+- 检测卫星遥测、服务器日志中的概念漂移异常
+- 信用卡交易亚毫秒级欺诈打分并解释告警特征
+- 在 17 个 ODDS / 58 条 NAB 序列上做 prequential 评估
 
 ## 场景标签
 
- · 领域:机器学习/异常检测
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for real-time telemetry, logs, transactions, and time series.
 > L8:  PySAD scores and learns from each point as it arrives with bounded memory, calibrated alerts, drift handling, and p
-> L167: Covers multivariate and univariate streams: robust/seasonal statistics (`MAD`, `SeasonalHybridESD`, `FluxEV`), for
+> L160: Batch detectors train on a fixed dataset. Streaming detectors update as points arrive, without waiting for a compl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "selimfirat/pysad 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 317 --> 326
-    line [318, 319, 320, 321, 322, 321, 322, 323, 325, 325]
+    title "selimfirat/pysad 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 318 --> 326
+    line [319, 320, 321, 322, 321, 322, 323, 325, 325]
 ```
 
-2026-11-08 318 → 2026-12-08 325（+7）
+2026-11-10 319 → 2026-12-09 325（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d61e43b41c50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7ab511898abb` · [字段定义](../../DATASET.md)*

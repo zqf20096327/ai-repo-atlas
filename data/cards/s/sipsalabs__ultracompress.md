@@ -45,12 +45,12 @@ Sipsa Labs 保留的历史研究仓库：记录将 fp16/bf16 transformer 压缩�
 ```mermaid
 xychart-beta
     title "sipsalabs/ultracompress 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

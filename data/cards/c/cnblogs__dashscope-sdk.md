@@ -2,9 +2,9 @@
 
 ⭐ 119 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
 
-**博客园维护的非官方 .NET DashScope（百炼）服务 SDK**
+**给 .NET 开发者的非官方 DashScope（百炼）服务 SDK**
 
-面向 .NET 开发者封装阿里云 DashScope（百炼）服务访问：提供 DashScopeClient 客户端、ASP.NET Core 依赖注入集成包，并实现 Microsoft.Extensions.AI 的 IChatClient 等接口，覆盖文本生成、多模态、嵌入、TTS、语音识别、实时会话、图像生成、工具调用、联网搜索与托管文件上传下载。SDK 内置多模态/文本端点白名单，可按模型自动选择端点，亦支持 AutoSyncModelList 按服务端模型列表动态判定；遥测可接入 OpenTelemetry。属于服务接入 SDK，模型输出由远端服务产生。
+由博客园团队维护的非官方 DashScope（百炼）.NET SDK，提供三个 NuGet 包：通用客户端、ASP.NET Core 集成包与 Microsoft.Extensions.AI 适配包。支持文本补全、嵌入、对话、TTS、语音识别、实时会话与图像生成客户端；按模型白名单自动选择多模态/文本端点，支持 AutoSyncModelList 从服务端模型列表查询，提供 OpenTelemetry 遥测、工具调用、联网搜索与代码解释器的映射。默认北京区域，可指定新加坡等其他区域。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提供 NuGet 三个包：通用 SDK、ASP.NET Core 集成、Microsoft.Extensions.AI 适配
-- 支持文本/多模态对话、嵌入、TTS、语音转写、实时会话与图像生成客户端
-- 内置端点白名单并支持 AutoSyncModelList 按服务端模型列表自动选择 API
-- 遥测与 OpenTelemetry gen_ai 语义约定集成，含 ToolCall 与联网搜索引用标注
+- 三个 NuGet 包：通用 SDK、ASP.NET Core DI 集成、Microsoft.Extensions.AI 适配
+- 支持对话、嵌入、TTS、语音转文字、实时会话、图像生成等客户端类型
+- 内置多模态/文本端点白名单，支持 AutoSyncModelList 服务端模型列表查询
+- OpenTelemetry 遥测、函数调用、HostedWebSearchTool 与 HostedCodeInterpreterTool 映射
 
 ## 适用场景
 
-- 在 .NET 应用中接入 DashScope/百炼服务调用 qwen 系列模型
-- 通过 Microsoft.Extensions.AI 的 IChatClient 抽象统一调用对话与嵌入能力
-- 为 ASP.NET Core 应用以依赖注入方式配置 DashScope 客户端
-- 需要对话引用来源或上传文件供 qwen-long 等模型阅读的场景
+- 在 .NET 应用中通过依赖注入接入 DashScope 服务
+- 用 Microsoft.Extensions.AI 的 IChatClient 抽象调用通义千问等模型
+- 在 ASP.NET Core 中配置 API key 与区域后直接调用文本补全与嵌入
+- 为模型管线接入 OpenTelemetry 遥测与联网搜索/代码解释器工具
 
 ## 场景标签
 
- · 领域:LLM 基础设施/服务 SDK
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
 > L7: A non-official DashScope (Bailian) service SDK maintained by Cnblogs.
-> L15: Install NuGet package `Cnblogs.DashScope.Sdk`
 > L57: var client = new DashScopeClient("your-api-key", region: DashScopeRegion.Singapore).AsChatClient("qwen4-max");
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "cnblogs/dashscope-sdk 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-08 119 → 2026-12-08 119（+0）
+2026-11-10 119 → 2026-12-09 119（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `093384a6ab54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `39502a39aafa` · [字段定义](../../DATASET.md)*

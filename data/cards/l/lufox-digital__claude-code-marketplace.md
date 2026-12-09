@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/claude-code-marketplace 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
-    y-axis "stars" 97 --> 99
-    line [98, 98]
+    x-axis ["2026-12-05", "2026-12-09"]
+    y-axis "stars" 97 --> 100
+    line [98, 99]
 ```
 
-2026-12-05 98 → 2026-12-08 98（+0）
+2026-12-05 98 → 2026-12-09 99（+1）
 
 
 ---

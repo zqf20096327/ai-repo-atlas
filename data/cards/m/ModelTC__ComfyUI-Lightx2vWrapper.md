@@ -2,15 +2,15 @@
 
 ⭐ 95 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
 
-**在 ComfyUI 中接入 LightX2V 推理的自定义节点**
+**在 ComfyUI 中运行 LightX2V 视频/音频生成模型的封装节点**
 
-为 ComfyUI 提供的一组 custom nodes，将 LightX2V 的模块化配置与 runner API 封装为 ComfyUI 节点，支持 Wan 2.2 文生/图生视频、SekoTalk、SeedVR2/SwiftVR 视频修复、DA3 MONO 深度估计等工作流。安装方式为 git clone（含 lightx2v 子模块）到 custom_nodes 目录并 pip 安装依赖，模型文件从 Hugging Face 下载放到 ComfyUI/models/lightx2v/。节点管理 GPU runner 常驻与显存卸载，与 ComfyUI 的 model_management 钩子联动。
+为 ComfyUI 提供接入 LightX2V 模块化配置与 runner API 的自定义节点集合，以文件输入与输出预览衔接 ComfyUI 工作流。支持 Wan 2.2 文/图生视频、SekoTalk 单人/多人说话视频、MiniMax-H3 因果 FP8 音视频生成、SeedVR2/SwiftVR 视频修复与 DA3 MONO 深度估计等示例工作流。安装需 git clone 仓库及 LightX2V 子模块并 pip 安装两组依赖，模型文件需从 Hugging Face 下载放到 ComfyUI 模型目录；切换模型会释放并重建 GPU runner。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 暴露 LightX2V 模块化配置与 runner API 为 ComfyUI 节点
-- 附带可运行工作流示例（Wan 2.2、SekoTalk、SeedVR2、SwiftVR、DA3 MONO）
-- GPU runner 常驻与 ComfyUI model_management.free_memory 联动的显存管理
-- 支持 LoRA 加载与模型类列表（Wan 2.1/2.2、SekoTalk、Qwen Image、SeedVR2）
+- 封装 LightX2V 的模块化配置与 runner API 为 ComfyUI 节点
+- 支持 Wan 2.1/2.2、MiniMax-H3 Causal、SekoTalk、Qwen Image、SeedVR2 等模型类
+- 节点组覆盖配置组合、推理、说话输入、视频修复、深度估计与 LoRA 加载
+- 与 ComfyUI 显存管理联动，避免驻留模型内存累积
 
 ## 适用场景
 
-- 在 ComfyUI 中用 Wan 2.2 做文本/图像生成视频
-- 视频修复与图像/视频深度估计工作流
-- 加载 LoRA 与量化/显存优化配置进行推理
+- 在 ComfyUI 中做文本/图片到视频生成
+- 基于音频参考生成说话视频
+- 视频修复与相对深度估计流程
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L8: ComfyUI custom nodes for LightX2V. The
-> L14: ## Supported workflows
-> L34: Clone the repository with its LightX2V submodule into ComfyUI's
+> L9: wrapper exposes LightX2V's modular configuration and runner APIs, together
+> L107: The inference node currently accepts the model classes exposed by
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ModelTC/ComfyUI-Lightx2vWrapper 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-11-08 95 → 2026-12-08 95（+0）
+2026-11-10 95 → 2026-12-09 95（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `44806923b679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `03e8bca5982c` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlpacaInTheNight/PromptsBrowser 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-08 47 → 2026-12-08 47（+0）
+2026-11-10 47 → 2026-12-09 47（+0）
 
 
 ---

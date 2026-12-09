@@ -44,13 +44,13 @@ Google 仓库下的四个组件：nsjail 沙箱（以容器边界为安全模型
 
 ```mermaid
 xychart-beta
-    title "google/agent-shell-tools 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "google/agent-shell-tools 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-07 17 → 2026-12-08 18（+1）
+2026-11-08 18 → 2026-12-09 18（+0）
 
 
 ---

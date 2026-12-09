@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexrichi/screener-v2 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-08"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-25", "2026-12-09"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-11-25 8 → 2026-12-08 8（+0）
+2026-11-25 8 → 2026-12-09 9（+1）
 
 
 ---

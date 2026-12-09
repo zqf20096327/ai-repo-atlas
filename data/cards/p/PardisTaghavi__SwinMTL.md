@@ -45,12 +45,12 @@ IROS 2024 论文的官方代码库：基于 Swin Transformer 的共享架构多�
 ```mermaid
 xychart-beta
     title "PardisTaghavi/SwinMTL 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-08 50 → 2026-12-08 50（+0）
+2026-11-10 50 → 2026-12-09 50（+0）
 
 
 ---

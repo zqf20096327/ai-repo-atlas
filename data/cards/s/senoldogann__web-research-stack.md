@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "senoldogann/web-research-stack 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 11（-1）
 
 
 ---

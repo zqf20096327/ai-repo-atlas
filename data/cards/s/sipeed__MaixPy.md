@@ -2,15 +2,15 @@
 
 ⭐ 881 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/sipeed/MaixPy) · [官网](https://wiki.sipeed.com/maixpy/) · 组织维护 · 中文 README
 
-**边缘设备上用 Python 开发 AI 视觉项目的 SDK，配 MaixCAM 硬件**
+**让开发者在边缘设备上用 Python 构建 AI 项目的 SDK**
 
-Sipeed 维护的边缘 AI Python SDK（v4），运行于 MaixCAM / MaixCAM2 / MaixCAM-Pro 硬件平台：提供摄像头、串口等外设操作、AI 视觉算法（分类/检测，MobileNet、YOLO 系列）、音频算法、二维码识别及 MaixCAM2 上的 LLM/VLM 运行能力；配套 MaixVision 桌面开发工具、MaixHub 在线训练平台与同 API 的 C/C++ SDK。面向 AI 算法工程师、STEM 教师、创客、学生与企业用户，可从源码编译固件，仓库采用 Apache 2.0 许可。
+MaixPy v4 是面向 MaixCAM/MaixCAM2/MaixCAM-Pro 硬件平台的 Python SDK，集成外设操作、视频流、AI 视觉与音频算法、LLM/VLM 推理，并提供配套的 MaixVision IDE、MaixHub 在线模型训练平台与 API 相同的 C/C++ SDK。用户需配合官方硬件使用；源码编译固件的指引在单独文档页。README 给出 10 行代码的视觉分类示例与性能对比表。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Sipeed 维护的边缘 AI Python SDK（v4），运行于 MaixCAM / MaixCAM2 / Ma
 
 ## 能力要点
 
-- 10 行 Python 代码实现 AI 视觉分类/检测，NPU 加速
-- MaixCAM2 支持 Qwen/DeepSeek 0.5B-1.5B LLM 与 InternVL 1B VLM 端侧运行
-- 配套 MaixVision IDE、MaixHub 在线训练平台与同 API 的 C/C++ SDK
-- README 提供三款硬件平台的算力/内存/帧率对比表
+- Python API 覆盖 NPU 推理、摄像头/串口外设、音视频处理
+- 配套 MaixVision 工作站软件与 MaixHub 在线训练平台
+- 提供 API 一致的 C/C++ SDK 便于生产部署
+- MaixCAM2 支持 Qwen/DeepSeek 0.5B/1.5B 与 InternVL 1B 端侧运行
 
 ## 适用场景
 
-- 把训练好的视觉模型部署到嵌入式设备做实时检测
-- 教学场景中讲授 AI 与嵌入式开发
-- 企业快速搭建产线质检或安防监控等 AI 视觉原型
+- 把训练好的 AI 模型部署到嵌入式设备
+- STEM 教学中教学生 AI 与嵌入式开发
+- 快速原型化 AI 视觉产品（如产线问答、安防监控）
+- 参加竞赛时快速搭建 AI 项目
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ Sipeed 维护的边缘 AI Python SDK（v4），运行于 MaixCAM / MaixCAM2 / Ma
 ## 证据(README 行号)
 
 > L28: MaixPy offers simple Python programming combined with powerful edge computing hardware. Integrated hardware periphe
-> L43: classifier = nn.Classifier(model="/root/models/mobilenetv2.mud")
-> L113: |LLM|❌|❌|Qwen/DeepSeek 0.5B(fftf: 640ms, 9 tokens/s) Qwen/DeepSeek 1.5B(fftf: 1610ms, 4 tokens/s) VLM(InterVL 1B) 
+> L30: Additionally, MaixPy provides the MaixVision IDE, MaixHub online training platform, detailed documentation, and eve
+> L133: > MaixPy provide easy-to-use API to access NPU, and docs to help you develop your AI model.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sipeed/MaixPy 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 871 --> 881
-    line [872, 874, 876, 877, 878, 877, 878, 879, 880, 879, 879]
+    title "sipeed/MaixPy 星数(近 10 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 873 --> 882
+    line [874, 876, 877, 878, 877, 878, 879, 880, 879, 881]
 ```
 
-2026-11-08 872 → 2026-12-08 879（+7）
+2026-11-10 874 → 2026-12-09 881（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `fb2e78ec6549` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7b71151ef32b` · [字段定义](../../DATASET.md)*

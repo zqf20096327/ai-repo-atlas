@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tauffer-Consulting/domino 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    title "Tauffer-Consulting/domino 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 211 --> 213
+    line [212, 212]
 ```
 
-2026-11-08 211 → 2026-12-08 212（+1）
+2026-11-10 212 → 2026-12-09 212（+0）
 
 
 ---

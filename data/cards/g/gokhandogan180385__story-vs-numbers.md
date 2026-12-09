@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gokhandogan180385/story-vs-numbers 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-06", "2026-12-09"]
+    y-axis "stars" 6 --> 20
+    line [7, 19]
 ```
 
-2026-12-06 7 → 2026-12-08 7（+0）
+2026-12-06 7 → 2026-12-09 19（+12）
 
 
 ---

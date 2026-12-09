@@ -1,17 +1,17 @@
 # hjxwz123/Aivory
 
-⭐ 117 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护
+⭐ 117 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
 
-**自托管 AI 工作区：对话、研究、知识库与团队协作一站管理**
+**自托管 AI 工作区：个人与团队的对话、研究、知识库与协作平台**
 
-面向个人与团队的自托管 AI 工作区，将对话、研究、创作与共享知识整合在一起：支持按任务选用不同模型、按项目组织讨论、基于团队文档构建知识库并在对话中引用带出处的段落，提供个人/团队双工作区与管理面板（模型服务配置、成员权限、用量限制、活动与成本查看、备份迁移）。部署需 Docker 24 及以上与 Docker Compose 插件，提供个人版（单 SQLite）与团队版两种 profile，Apache 2.0 许可。
+以 Docker 部署的自托管 AI 工作区，将多模型对话、引用来源的深度研究、知识库、文件与团队协作集中在一处，数据存于用户自己的服务器。服务器为 Go 单容器，客户端含 React 19 Web（PWA）与 Electron 桌面应用；桌面 Work mode 基于 Pi SDK 构建编码代理，支持计划审批、Git、终端与检查点。部署分个人档（SQLite）与完整档（PostgreSQL+Redis+Qdrant），多通道按优先级与权重路由并在失败时转移。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 多步工具调用、持久化 Python 沙箱、RAG 与 Deep Research 能力
-- 个人与团队工作区分离，支持成员邀请与共享协作
-- 管理面板集中配置模型服务、成员权限、用量限制与成本查看
-- 个人版使用单一 SQLite 数据库，数据存于 DATA_DIR
+- 多模型接入与多通道路由：按优先级与权重排序，输出前失败自动转移到下一通道
+- 深度研究结论交叉核验并标注 confirmed/disputed/unverified，知识库回答引用所用片段
+- 桌面 Work mode 代理：计划先行、逐工具审批、可展开工具调用与 Git diff
+- 团队管理台：计划、积分、兑换码、支付、配额、用量分析与审计日志
 
 ## 适用场景
 
-- 自建一个数据和模型选择可控的 AI 对话与研究平台
-- 团队共享文档知识库并在对话中引用来源
-- 在同一工作流内完成信息检索并生成报告/表格/演示文稿
-- 个人服务器单实例部署，与团队部署区分配置
+- 个人或团队在自己的服务器上部署多模型对话与研究平台
+- 为团队搭建带知识库引用与权限管理的 AI 工作区
+- 在桌面上用代理模式读写项目文件并查看 Git diff
 
 ## 场景标签
 
-`RAG` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `RAG` `知识库管理` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: Aivory is a self-hosted AI workspace for individuals and teams. It brings conversations, research, creation, and sha
-> L16: - **Research and creation:** Search for information, review web pages and documents, and ask follow-up questions in
-> L55: The OpenAI-compatible endpoint A2Agent was tested with `deepseek-v4-flash` using Chat Completions, including stream
+> L19: **A self-hosted AI workspace for individuals and teams.** Conversations, research, knowledge bases, files, and team
+> L31:  Connect OpenAI Chat and Responses, Anthropic, Gemini, DeepSeek, or any OpenAI-compatible endpoint. Channels are or
+> L77: - Deep research: several rounds of searching, reading, and reflecting. Conclusions are cross-checked and labeled co
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hjxwz123/Aivory 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-28", "2026-12-06", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-28", "2026-12-06", "2026-12-09"]
     y-axis "stars" 116 --> 120
     line [119, 118, 117, 117]
 ```
 
-2026-11-08 119 → 2026-12-08 117（-2）
+2026-11-10 119 → 2026-12-09 117（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9a8d4abe7f89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `db6866b0ed2e` · [字段定义](../../DATASET.md)*

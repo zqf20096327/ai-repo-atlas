@@ -45,12 +45,12 @@ HuggingFace 维护的 LeRobot Humanoid 双足平台硬件仓库：提供机械�
 ```mermaid
 xychart-beta
     title "huggingface/lerobot-humanoid-hardware 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-23", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-23", "2026-12-09"]
     y-axis "stars" 42 --> 46
     line [43, 44, 45, 45]
 ```
 
-2026-11-08 43 → 2026-12-08 45（+2）
+2026-11-10 43 → 2026-12-09 45（+2）
 
 
 ---

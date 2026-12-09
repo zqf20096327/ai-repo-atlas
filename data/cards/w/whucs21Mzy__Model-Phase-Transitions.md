@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whucs21Mzy/Model-Phase-Transitions 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 72 --> 76
+    line [75, 73]
 ```
 
-2026-11-08 75 → 2026-12-08 75（+0）
+2026-11-10 75 → 2026-12-09 73（-2）
 
 
 ---

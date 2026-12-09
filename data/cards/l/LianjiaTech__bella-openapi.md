@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LianjiaTech/bella-openapi 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 239 --> 242
-    line [240, 241, 241]
+    title "LianjiaTech/bella-openapi 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 240 --> 242
+    line [241, 241]
 ```
 
-2026-11-08 240 → 2026-12-08 241（+1）
+2026-11-10 241 → 2026-12-09 241（+0）
 
 
 ---

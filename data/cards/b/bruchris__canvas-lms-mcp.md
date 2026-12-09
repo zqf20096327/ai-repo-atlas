@@ -47,12 +47,12 @@ TypeScript 实现的 Canvas LMS MCP 服务器，注册 187 个工具，覆盖课
 ```mermaid
 xychart-beta
     title "bruchris/canvas-lms-mcp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-08 10（+0）
+2026-11-10 10 → 2026-12-09 10（+0）
 
 
 ---

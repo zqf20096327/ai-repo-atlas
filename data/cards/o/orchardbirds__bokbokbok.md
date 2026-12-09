@@ -45,12 +45,12 @@ bokbokbok 是一个 Python 包，为 XGBoost 和 LightGBM 提供自定义损失�
 ```mermaid
 xychart-beta
     title "orchardbirds/bokbokbok 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-08 39 → 2026-12-08 39（+0）
+2026-11-10 39 → 2026-12-09 39（+0）
 
 
 ---

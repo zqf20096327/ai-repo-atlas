@@ -47,12 +47,12 @@ Microblink 提供的 BlinkID Flutter 插件，封装 Android/iOS 原生 SDK，�
 ```mermaid
 xychart-beta
     title "microblink/blinkid-flutter 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-11-08 84 → 2026-12-08 84（+0）
+2026-11-10 84 → 2026-12-09 85（+1）
 
 
 ---

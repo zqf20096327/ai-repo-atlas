@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "genlayerlabs/subzeroclaw 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 138 --> 141
-    line [139, 140, 140]
+    title "genlayerlabs/subzeroclaw 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 139 --> 141
+    line [140, 140]
 ```
 
-2026-11-08 139 → 2026-12-08 140（+1）
+2026-11-10 140 → 2026-12-09 140（+0）
 
 
 ---

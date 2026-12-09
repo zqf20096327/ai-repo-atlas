@@ -2,9 +2,9 @@
 
 ⭐ 451 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
 
-**面向 ML 研究者的纯 PyTorch JEPA 与潜在世界模型实现库**
+**面向 ML 研究者的纯 PyTorch JEPA 与潜在世界模型库**
 
-以纯 PyTorch 实现 JEPA 与潜在世界模型系列（LeWM、LpWM、I-JEPA、V-JEPA、DINO-WM 等），每个训练配方对应单文件脚本，训练循环完整可见；模块化的编码器、预测器、正则器、规划器可独立复用并标注张量形状。在 Grid9 六个关卡基准上训练并评估规划成功率。库部分发布于 PyPI，仅依赖 torch；配方脚本通过 git clone 仓库并以 pip 可编辑安装。
+以可读、模块化为目标的纯 PyTorch 框架，实现图像、视频与多模态 JEPA 及动作条件潜在世界模型（I-JEPA、V-JEPA、LeWM、DINO-WM 等）。各组件（编码器、掩码器、预测器、目标函数、优化器 Muon/WSD）经注册表与扁平 YAML 预设组合，recipes/ 中的训练脚本显式展示完整循环，无隐藏 Trainer 类。支持 from_pretrained 加载官方权重（含 Meta I-JEPA/V-JEPA）、torch.compile、BF16、DDP/FSDP2 及可选 Triton 内核。要求 Python 3.10+、PyTorch 2.1+，可 pip 安装或从源码安装。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 每个方法一个配方文件，训练循环完整可见
-- 模块化组件（编码器/预测器/正则器/规划器）可独立复用
-- 支持 SDPA flash attention、torch.compile、混合精度与 torchrun 多卡
-- 在单张消费级 GPU（RTX 3060）上可在数分钟级完成一个关卡的训练
+- 实现图像、视频、多模态 JEPA 与动作条件潜在世界模型（LeWM、LpWM、DINO-WM、V-JEPA 2-AC 等）
+- 编码器/掩码器/预测器/目标函数经注册表与扁平 YAML 预设正交组合
+- 一行 from_pretrained 加载官方权重，包括 Meta I-JEPA 与 V-JEPA
+- 显式训练循环脚本与快速 CPU 测试
 
 ## 适用场景
 
-- 复现或研究 JEPA / 潜在世界模型算法
-- 在自己的环境中训练世界模型并评估规划能力
-- 把编码器、正则器或规划器作为库组件单独调用
+- 复现或研究 JEPA 系列自监督表征学习方法
+- 训练动作条件潜在世界模型并配合 CEM/MPPI 等规划器做规划实验
+- 在冻结特征上运行线性/kNN/attentive 探针与检索评估
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5:  Readable, hackable JEPAs and latent world models in plain PyTorch.
-> L22: CleanJepa builds both:
-> L19: A JEPA learns by predicting the representation of what it cannot see, instead of reconstructing
+> L5:  Readable, modular PyTorch framework for general representation JEPAs and latent world models.
+> L19: CleanJepa builds **image, video, and multimodal JEPAs** alongside **action-conditioned latent world models**:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HappyFox001/CleanJepa 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 33 --> 479
-    line [70, 162, 280, 393, 442, 442]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 32 --> 489
+    line [70, 162, 280, 393, 442, 451]
 ```
 
-2026-12-03 70 → 2026-12-08 442（+372）
+2026-12-03 70 → 2026-12-09 451（+381）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7c1a890d7001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e67604edae1a` · [字段定义](../../DATASET.md)*

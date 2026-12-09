@@ -45,12 +45,12 @@ Fastn 平台的 Model Context Protocol（MCP）服务器：通过单一多租户
 ```mermaid
 xychart-beta
     title "fastn-ai/fastn-mcp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-08 23 → 2026-12-08 23（+0）
+2026-11-10 23 → 2026-12-09 23（+0）
 
 
 ---

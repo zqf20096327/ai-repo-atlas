@@ -43,13 +43,13 @@ ModelPack 维护的 CLI 工具 modctl，将按 Model Spec 打包的 AI 模型转
 
 ```mermaid
 xychart-beta
-    title "modelpack/modctl 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "modelpack/modctl 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-11-08 84 → 2026-12-08 86（+2）
+2026-11-10 85 → 2026-12-09 86（+1）
 
 
 ---

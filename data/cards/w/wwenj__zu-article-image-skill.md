@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wwenj/zu-article-image-skill 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-08"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    title "wwenj/zu-article-image-skill 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    y-axis "stars" 57 --> 60
+    line [58, 59, 59]
 ```
 
-2026-11-08 57 → 2026-12-08 59（+2）
+2026-11-10 58 → 2026-12-09 59（+1）
 
 
 ---

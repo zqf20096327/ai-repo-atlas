@@ -45,12 +45,12 @@ Telegram 原生 AI 金融助手：以 Gemini 为模型层，接入 Finnhub、yfi
 ```mermaid
 xychart-beta
     title "Skull-boy/Finley 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-08 24 → 2026-12-08 24（+0）
+2026-11-10 24 → 2026-12-09 24（+0）
 
 
 ---

@@ -45,13 +45,13 @@ MLView 由三部分组成：面向 GitHub Copilot、Codex 和 Claude Code 的 ag
 
 ```mermaid
 xychart-beta
-    title "realmyang/MLView 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-27", "2026-12-08"]
+    title "realmyang/MLView 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
     y-axis "stars" 463 --> 467
-    line [465, 466, 464, 464]
+    line [466, 464, 464]
 ```
 
-2026-11-08 465 → 2026-12-08 464（-1）
+2026-11-10 466 → 2026-12-09 464（-2）
 
 
 ---

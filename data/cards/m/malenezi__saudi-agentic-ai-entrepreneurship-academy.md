@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "malenezi/saudi-agentic-ai-entrepreneurship-academy 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-08 4（+0）
+2026-12-04 4 → 2026-12-09 4（+0）
 
 
 ---

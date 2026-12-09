@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EdouardRichard/EzTest 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 3 --> 11
+    line [4, 10]
 ```
 
-2026-12-07 4 → 2026-12-08 4（+0）
+2026-12-07 4 → 2026-12-09 10（+6）
 
 
 ---

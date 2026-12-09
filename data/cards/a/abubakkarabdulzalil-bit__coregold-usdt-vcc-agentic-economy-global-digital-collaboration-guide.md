@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 4 --> 89
-    line [11, 27, 58, 73, 82, 82]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 3 --> 100
+    line [11, 27, 58, 73, 82, 92]
 ```
 
-2026-11-29 11 → 2026-12-08 82（+71）
+2026-11-29 11 → 2026-12-09 92（+81）
 
 
 ---

@@ -45,12 +45,12 @@ MS²PIP 基于 XGBoost 机器学习算法（Python 编写，Rust 辅助函数）
 ```mermaid
 xychart-beta
     title "CompOmics/ms2pip 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-08 51 → 2026-12-08 51（+0）
+2026-11-10 51 → 2026-12-09 51（+0）
 
 
 ---

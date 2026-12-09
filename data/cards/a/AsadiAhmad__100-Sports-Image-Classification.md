@@ -45,12 +45,12 @@ Jupyter Notebook 形式提供的深度学习图像分类项目：使用 torchvis
 ```mermaid
 xychart-beta
     title "AsadiAhmad/100-Sports-Image-Classification 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-08 17 → 2026-12-08 17（+0）
+2026-11-10 17 → 2026-12-09 17（+0）
 
 
 ---

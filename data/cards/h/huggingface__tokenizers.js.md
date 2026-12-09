@@ -45,13 +45,13 @@ Hugging Face 官方维护的轻量分词器库，用纯 JavaScript/TypeScript �
 
 ```mermaid
 xychart-beta
-    title "huggingface/tokenizers.js 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 63]
+    title "huggingface/tokenizers.js 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63, 63]
 ```
 
-2026-11-08 60 → 2026-12-08 63（+3）
+2026-11-10 61 → 2026-12-09 63（+2）
 
 
 ---

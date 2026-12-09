@@ -46,13 +46,13 @@ Oracle Graph 的官方示例仓库：收录属性图、RDF 图与知识图谱示
 
 ```mermaid
 xychart-beta
-    title "oracle-samples/oracle-graph 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-08"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    title "oracle-samples/oracle-graph 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-08 57 → 2026-12-08 59（+2）
+2026-11-10 58 → 2026-12-09 60（+2）
 
 
 ---

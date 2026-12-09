@@ -47,12 +47,12 @@ DeepSeek Harness（DSH）的 Bilibili 账号运营插件：绑定 B 站账号后
 ```mermaid
 xychart-beta
     title "XiaoZheBrother/dsh-bilibili-dafeiyu 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-29", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-08 3（+0）
+2026-11-29 3 → 2026-12-09 3（+0）
 
 
 ---

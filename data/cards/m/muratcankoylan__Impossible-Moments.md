@@ -45,12 +45,12 @@ Impossible Moments（IM）是面向 AI 系统的创造性约束满足与推理�
 ```mermaid
 xychart-beta
     title "muratcankoylan/Impossible-Moments 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 12（+0）
 
 
 ---

@@ -44,12 +44,12 @@ nessai 是一个将正规化流（normalising flows）引入嵌套采样的 Pyth
 ```mermaid
 xychart-beta
     title "mj-will/nessai 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-08 50 → 2026-12-08 50（+0）
+2026-11-10 50 → 2026-12-09 50（+0）
 
 
 ---

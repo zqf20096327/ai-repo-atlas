@@ -44,13 +44,13 @@ Microsoft 365 Agent SDK 的 Python 开发仓库，提供 PyPI 包用于构建面
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agents-for-python 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 215 --> 220
-    line [216, 217, 218, 219, 219]
+    title "microsoft/Agents-for-python 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 216 --> 220
+    line [217, 218, 219, 219]
 ```
 
-2026-11-07 216 → 2026-12-08 219（+3）
+2026-11-08 217 → 2026-12-09 219（+2）
 
 
 ---

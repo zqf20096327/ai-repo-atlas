@@ -45,13 +45,13 @@ Lean API Platform 提供 lapsh 命令行工具与注册表：将 OpenAPI、Graph
 
 ```mermaid
 xychart-beta
-    title "Lap-Platform/LAP 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-08"]
+    title "Lap-Platform/LAP 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
     y-axis "stars" 346 --> 350
-    line [347, 349, 347, 347]
+    line [349, 347, 347]
 ```
 
-2026-11-08 347 → 2026-12-08 347（+0）
+2026-11-10 349 → 2026-12-09 347（-2）
 
 
 ---

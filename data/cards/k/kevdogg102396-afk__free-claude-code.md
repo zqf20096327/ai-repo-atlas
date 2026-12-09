@@ -46,12 +46,12 @@ Nemo Code 以 Claude Code CLI 为运行时依赖，通过本地 LiteLLM 代理�
 ```mermaid
 xychart-beta
     title "kevdogg102396-afk/free-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
     y-axis "stars" 21 --> 25
     line [24, 22, 22]
 ```
 
-2026-11-08 24 → 2026-12-08 22（-2）
+2026-11-10 24 → 2026-12-09 22（-2）
 
 
 ---

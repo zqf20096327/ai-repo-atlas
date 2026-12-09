@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Qiuner/ai-application-roadmap 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 281 --> 284
-    line [282, 283, 283]
+    title "Qiuner/ai-application-roadmap 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 282 --> 284
+    line [283, 283]
 ```
 
-2026-11-08 282 → 2026-12-08 283（+1）
+2026-11-10 283 → 2026-12-09 283（+0）
 
 
 ---

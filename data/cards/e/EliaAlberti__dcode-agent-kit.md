@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EliaAlberti/dcode-agent-kit 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 55 --> 59
-    line [56, 58, 58]
+    title "EliaAlberti/dcode-agent-kit 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-08 56 → 2026-12-08 58（+2）
+2026-11-10 58 → 2026-12-09 58（+0）
 
 
 ---

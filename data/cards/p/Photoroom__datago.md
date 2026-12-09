@@ -2,9 +2,9 @@
 
 ⭐ 129 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
-**给 Python 图像 ML 训练提供 GB/s 并行数据加载的 Rust 库**
+**给 Python 图像 ML 工作负载提供 GB/s 数据加载的 Rust dataloader**
 
-用 Rust 编写、可作 Python 模块使用的数据加载器，在 Python GIL 之外完成逐样本 IO、jpg/png 解压、可选视觉处理与序列化，覆盖本地文件、WebDataset、数据库（HTTP）与 Zarr（本地/S3）四类来源，面向图像 ML 工作负载，支持宽高比分桶、裁剪缩放、有界缓冲、取消与分布式 rank/world-size 加载。图像以 PIL 对象或共享 Rust 存储的只读 NumPy 视图返回，可直接获得 torch 兼容的 IterableDataset。通过 pip 安装。
+以 Python 模块形式使用的 Rust 数据加载器，覆盖本地文件、WebDataset、HTTP/DB（dataroom）与 Zarr（alpha，本地或 S3）四类数据源。在 Python GIL 之外完成逐样本 IO、jpg/png 解压缩、可选视觉处理（图像对齐、裁剪缩放、宽高比分桶）与可选序列化；图像以 PIL 对象或共享 Rust 存储上的只读 NumPy 视图返回，支持有界缓冲、取消、分布式 rank/world-size 加载及远程读取磁盘缓存。当前聚焦图像数据，暂不支持其他数据形态。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- Rust 多 worker 并行加载，GIL 之外完成 IO 与图像解码
-- 四类数据源（文件/WebDataset/DB/Zarr）均支持有界缓冲、取消与分布式加载
-- 图像输出为 PIL 或共享存储的只读 NumPy 视图，附带缓存与错误传播机制
+- 四类数据源（文件/WebDataset/HTTP DB/Zarr）统一有界队列与多 Rust worker 并发加载
+- PIL 或只读 NumPy 零拷贝视图输出，dtype 保留 uint8/uint16/float32
+- rank/world-size 分布式加载、磁盘 LRU 缓存与取消/超时生命周期管理
+- 提供 torch 兼容的 IterableDataset（DatagoIterDataset）
 
 ## 适用场景
 
-- 图像模型训练时构建高吞吐 dataloader
-- 从 WebDataset tar 分片或 S3 上的 Zarr 数组读取训练样本
-- 多 rank 分布式训练中做切片加载与远程下载缓存
+- 为图像训练流水线提供高吞吐数据加载
+- 从 WebDataset tar 分片或 S3 上的 Zarr 数组读取样本
+- 多 rank 分布式训练时做均衡分片与本地缓存
 
 ## 场景标签
 
@@ -38,19 +39,20 @@
 
 > L6: A Rust-written data loader which can be used as a python module. Handles several data sources, from local files to w
 > L20: The selected source feeds a bounded queue. Multiple Rust workers load samples concurrently into a shared buffer. Py
+> L24: You can simply install datago with `[uv] pip install datago`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Photoroom/datago 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
     y-axis "stars" 127 --> 130
     line [128, 129, 129]
 ```
 
-2026-11-08 128 → 2026-12-08 129（+1）
+2026-11-10 128 → 2026-12-09 129（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1da9f1442c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ca5294d751f8` · [字段定义](../../DATASET.md)*

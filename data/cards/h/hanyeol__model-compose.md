@@ -1,10 +1,10 @@
 # hanyeol/model-compose
 
-⭐ 125 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hanyeol/model-compose) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hanyeol/model-compose) · 个人维护
 
-**用单个 YAML 声明式编排 AI 管线与应用的开源框架**
+**用单个 YAML 声明式编排 AI 管线、Agent 与 MCP 服务的工具**
 
-面向开发者的声明式 AI 编排工具：在一份 model-compose.yml 中组合模型、agent、工作流、工具与协议组件，以 model-compose up 命令运行，同一文件可在本地、Docker 或生产环境部署。支持混用本地模型（HuggingFace/vLLM/llama.cpp）与云端 API，内置 100+ 组件，覆盖 RAG、媒体处理、流式多模态、MCP 服务器等场景，自动生成 Gradio Web UI，可通过 Redis 队列横向扩展。MIT 许可，经 PyPI 提供。
+受 docker-compose 启发的 AI 编排工具：以一个 YAML 文件定义模型、Agent、工作流、工具与记忆等组件，通过协议适配器（HTTP/WebSocket/MCP）、组合引擎与运行时执行器构建聊天 API、RAG 管线、自主 Agent 和 MCP 服务器，无需编写编排代码。支持本地模型（PyTorch/vLLM/llama.cpp）与云端 API 混用，令牌、音频块与视频帧作为一等值在隔离组件间流式传输；内置 Gradio Web UI 自动生成、Redis 队列横向扩展、Docker 等多种运行时与人工审批暂停恢复机制。以 Python 包发布，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 声明式 YAML 定义 chat API、RAG、agent、MCP 服务器，无需编排代码
-- 混用本地模型（HuggingFace/vLLM/llama.cpp）与 OpenAI/Anthropic/Google/xAI 云 API
-- token/音频块/视频帧流式跨阶段传递，SSE/WebSocket/任务间流为一等公民
-- 两行 YAML 生成 Gradio Web UI；Redis 队列支持分布式横向扩展
+- 单 YAML 文件声明式定义 100+ 组件的 AI 工作流
+- 同一 YAML 可在本地、Docker、virtualenv、进程等运行时运行
+- 任意工作流一行配置即可转为 MCP 服务器
+- 令牌/音频块/视频帧端到端流式传输为一等值
 
 ## 适用场景
 
-- 不写代码快速搭建带 Web UI 的模型服务或 chat API
-- 把 RAG 检索、媒体处理、实时 TTS 等多阶段管线组合为一个工作流
-- 将既有工作流一键转为 Claude/Cursor/ChatGPT 可调用的 MCP 服务器
-- 本地开发与容器化、多机部署使用同一份定义文件
+- 不写代码快速搭建带 Web UI 的聊天 API 或 RAG 管线
+- 声明式构建使用工具的多步自主 Agent
+- 把已有工作流以 MCP 形式接入 Claude、ChatGPT、Cursor
+- 编排本地开源模型与云 API 混合的多模态处理管线
 
 ## 场景标签
 
-`工作流自动化` `RAG` `语音合成` `多模态` · 领域:效率与自动化
+`工作流自动化` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Build chat APIs, RAG pipelines, autonomous agents, and MCP servers without writing orchestration code — then run th
-> L92: Run open-weight models on your own hardware with PyTorch, vLLM, or llama.cpp — same YAML surface as cloud APIs, no 
-> L209: - **Any model, anywhere** — HuggingFace, vLLM, llama.cpp locally, or OpenAI/Anthropic/Google/xAI via HTTP
+> L212: - **100+ components** — models, agents, HTTP/WebSocket clients, vector/graph stores, shell, browsers, and more
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hanyeol/model-compose 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09"]
     y-axis "stars" 117 --> 126
     line [119, 118, 119, 121, 124, 123, 125, 125]
 ```
 
-2026-11-08 119 → 2026-12-08 125（+6）
+2026-11-10 119 → 2026-12-09 125（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `be046267cafd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `624c2ebfc76d` · [字段定义](../../DATASET.md)*

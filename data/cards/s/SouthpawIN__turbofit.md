@@ -2,9 +2,9 @@
 
 ⭐ 137 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SouthpawIN/turbofit) · 个人维护
 
-**Hermes Agent 的本地推理插件：按硬件自动选模型并让出 GPU**
+**Hermes Agent 的本地推理插件：按硬件自动选型并驻留模型**
 
-TurboFit 是 Hermes Agent 的本地推理 provider 插件：扫描主机硬件，从目录中下载可容纳的模型并保持驻留，经网关 :8091 提供服务；当游戏、渲染等任务占用 GPU 时按 fallback 链逐级降级——先收缩上下文，再换小模型，再释放驻留，压力解除后恢复。自称多引擎协调器而非 llama.cpp 包装，按模型 recipe 分派 llama.cpp、Strata、vLLM、Basalt 或媒体运行时。目录含 87 个模型、302 行配置，条目固定 Hugging Face revision 与 sha256。默认经 Tailscale Serve 发布端点，可用 publish_tailnet: false 关闭。
+TurboFit 是 Hermes Agent 的本地推理 provider：扫描机器硬件，从目录中挑选能放下的模型下载并驻留，在游戏、渲染等程序需要 GPU 时按 context→模型类→整模型的顺序逐级让出，压力消失后自动恢复。本体是多引擎协调层，实际服务可落在 llama.cpp、vLLM、Strata 等运行时；支持自定义 fallback chain 文件、通过 Tailscale Serve 向 tailnet 发布端点，并提供三表盘仪表盘与 shell/会话命令。含 4 GB 到 48 GB 及纯 RAM 各档实测数据。
 
 ## 筛选速览
 
@@ -14,26 +14,26 @@ TurboFit 是 Hermes Agent 的本地推理 provider 插件：扫描主机硬件�
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- /turbofit setup 探测硬件、选模型、下载、启动运行时并接入 Hermes
-- fallback 链降级顺序：上下文→模型类→整体释放，压力清除后自恢复
-- 多引擎分派：llama.cpp、Strata、vLLM、Basalt 及图像/视频/语音媒体运行时
-- fallback 链可经 ~/.config/turbofit/fallback-chain.json 自定义，可指向其他节点端点
+- 扫描硬件自动挑选、下载并驻留本地模型，GPU 被占用时分级让出
+- 多引擎协调：llama.cpp / vLLM / Strata / MLX / ROCm 平台映射
+- fallback chain 可自定义文件，支持指向其他 TurboFit 节点 endpoint
+- 经 Tailscale Serve 默认向 tailnet 发布，可 publish_tailnet: false 关闭
 
 ## 适用场景
 
-- 让 Hermes Agent 在不同配置的机器上自动获得可运行的本地模型
-- GPU 需要同时跑游戏或渲染时自动让出显存并在空闲后恢复
-- 多台机器通过 Tailscale 互相调用对方节点上的模型
+- 在本地硬件上为 Hermes Agent 自动配置可运行的模型推理
+- 多台机器通过 tailnet 共享彼此的本地模型端点
+- 按显存/内存档位选择模型与上下文窗口档（64K–1M 阶梯）
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ TurboFit 是 Hermes Agent 的本地推理 provider 插件：扫描主机硬件�
 ```mermaid
 xychart-beta
     title "SouthpawIN/turbofit 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 118 --> 137
-    line [119, 120, 121, 122, 124, 125, 126, 130, 133, 134, 135, 136, 136]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 118 --> 138
+    line [119, 120, 121, 122, 124, 125, 126, 130, 133, 134, 135, 136, 137]
 ```
 
-2026-11-08 119 → 2026-12-08 136（+17）
+2026-11-10 119 → 2026-12-09 137（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `042d7feedb46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c9e07f09e8bc` · [字段定义](../../DATASET.md)*

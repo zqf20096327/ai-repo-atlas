@@ -45,12 +45,12 @@ NX-AI 出品（Pöppel、Beck、Hochreiter）的 PyTorch 扩展库，以 CUDA �
 ```mermaid
 xychart-beta
     title "NX-AI/flashrnn 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 189 --> 191
-    line [190, 190]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 189 --> 192
+    line [190, 191]
 ```
 
-2026-11-08 190 → 2026-12-08 190（+0）
+2026-11-10 190 → 2026-12-09 191（+1）
 
 
 ---

@@ -46,12 +46,12 @@ SCFS 是 2020 年发表于 Engineering Applications of Artificial Intelligence �
 ```mermaid
 xychart-beta
     title "mohsengh/SCFS 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

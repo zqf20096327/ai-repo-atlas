@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KwanWaiPang/Awesome-Learning-based-VO-VIO 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 218 --> 224
-    line [219, 221, 222, 223, 223]
+    title "KwanWaiPang/Awesome-Learning-based-VO-VIO 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 220 --> 224
+    line [221, 222, 223, 223]
 ```
 
-2026-11-08 219 → 2026-12-08 223（+4）
+2026-11-10 221 → 2026-12-09 223（+2）
 
 
 ---

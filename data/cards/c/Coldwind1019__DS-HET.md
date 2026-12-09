@@ -46,12 +46,12 @@ Android 应用，内置 proot Ubuntu 容器与 Node.js 运行时，在本机运�
 ```mermaid
 xychart-beta
     title "Coldwind1019/DS-HET 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-29", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-08 3（+0）
+2026-11-29 3 → 2026-12-09 3（+0）
 
 
 ---

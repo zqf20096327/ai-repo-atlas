@@ -44,13 +44,13 @@ NeurIPS'25 论文 RiverMamba 的复现代码，由波恩大学计算机视觉组
 
 ```mermaid
 xychart-beta
-    title "HakamShams/RiverMamba_code 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    title "HakamShams/RiverMamba_code 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-08 21 → 2026-12-08 22（+1）
+2026-11-10 22 → 2026-12-09 22（+0）
 
 
 ---

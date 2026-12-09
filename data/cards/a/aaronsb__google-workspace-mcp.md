@@ -2,9 +2,9 @@
 
 ⭐ 206 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
 
-**MCP 服务器：让 AI 代理访问 Gmail/日历/Drive 等 Google Workspace**
+**让 AI agent 通过 MCP 访问 Google Workspace 的服务器**
 
-基于 Model Context Protocol 的服务器，以 Node.js 运行，向 AI 代理（如 Claude Desktop、Claude Code）提供 Google Workspace 的认证访问：12 个工具覆盖 Gmail、Calendar、Drive、Sheets、Docs、Tasks、Meet、Contacts 共 8 项服务，暴露 95 个操作，支持多账号路由、按账号只读权限、批量操作链式调用与文件沙盒。OAuth 凭据由用户自行创建并保存在本地磁盘，无中间服务。面向需要让 AI 代理在对话中代为操作个人/工作 Google 账号的用户。
+以 MCP 服务器形式向 AI 客户端（Claude Desktop、Claude Code 及其他 MCP 客户端）提供 Google Workspace 的认证访问，覆盖 Gmail、Calendar、Drive、Docs、Sheets、Tasks、Meet、Contacts 八个服务，共 12 个工具、95 个操作。OAuth 凭据保存在本机，每个账户持有独立 token，支持多账户路由、每账户只读模式、bulk_operations 批量/链式调用。每个响应附 next-steps 指引；刻意只暴露 Google 257 个方法中的 79 个。Apache 2.0 单一许可，无付费层。需自行创建 Google OAuth Client ID/Secret。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 12 个工具覆盖 8 项 Google 服务，共 95 个操作
-- 多账号管理与按账号只读权限
-- bulk_operations 支持批量与链式操作
-- 凭据留存本地磁盘，无中间服务
+- 12 个工具覆盖 8 个 Google 服务、95 个操作
+- 多账户管理与每账户只读权限
+- bulk_operations 支持链式引用与 Google 批量接口
+- 凭据与 token 全部保存在本机，无中间服务
 
 ## 适用场景
 
-- 在对话中搜索邮件、查日程、写文档、建任务
-- 让 AI 代理把收件箱中的发票自动归档
-- 同时管理个人与工作多个 Google 账号
+- 在对话中让 agent 搜索邮件、安排日程、写文档
+- 用一条指令让 agent 串联多个 Google API 调用完成任务
+- 个人与工作账户并存，按请求路由到对应账户
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:AI 基础设施/MCP 工具服务
 
 ## 证据(README 行号)
 
 > L8: **Give your AI agent real access to Google Workspace** — Gmail, Calendar, Drive, Docs, Sheets, Tasks, Meet and Conta
-> L86: **12 tools across 8 Google services**, plus multi-account handling, per-account read-only access, bulk execution, c
-> L82: **Your credentials never leave your machine.** The server holds an OAuth token per account, on your own disk, and c
+> L85: **Your credentials never leave your machine.** The server holds an OAuth token per account, on your own disk, and c
+> L89: **12 tools across 8 Google services**, plus multi-account handling, per-account read-only access, bulk execution, c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aaronsb/google-workspace-mcp 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 193 --> 202
-    line [194, 195, 196, 197, 198, 199, 200, 201, 201]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 193 --> 207
+    line [194, 195, 196, 197, 198, 199, 200, 201, 206]
 ```
 
-2026-11-08 194 → 2026-12-08 201（+7）
+2026-11-10 194 → 2026-12-09 206（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7a63ed1dfcec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `54efad8164d8` · [字段定义](../../DATASET.md)*

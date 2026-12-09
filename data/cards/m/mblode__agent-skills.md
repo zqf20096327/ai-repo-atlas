@@ -2,9 +2,9 @@
 
 ⭐ 242 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
 
-**给编码 agent 的按需技能包：UI 审计、写作、PR 审查与发布**
+**给编码 agent 用的按需技能集，覆盖设计、写作与交付审查**
 
-面向编码 agent 的技能集合，按架构、设计、写作、质量、发布、创作六类组织，共 20 余个技能：如 ui-design 提供截图转标记与 UX 审计、typography-audit 含 78 条排版规则、tidy 做 diff/PR 审查、autoship 处理 changesets 发布。通过 npx skills 命令安装，可指定注入到 codex、claude-code 等 agent；另附面向人类的 Taste Training 课程（首单元免费）。MIT 许可。
+一组面向编码 agent 的按需技能（skills），通过 npx skills 命令安装到 codex、claude-code 等 agent。技能按 Architecture、Design、Writing、Quality、Shipping、Authoring 六类组织，含代码库架构设计、UI 设计与验证、去 AI 痕迹写作、排版审计、PR 审查、发布自动化等；另面向人类提供 Taste Training 课程，首个单元免费。MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 六个类别共 20+ 技能，覆盖架构、设计、写作、质量、发布、创作
-- npx skills add 一条命令安装并指定目标 agent（codex/claude-code）
-- 量化审计规则：typography-audit 78 条、dx-audit 38 条、ax-audit 24 条
-- tidy 审查按 confirmed/plausible 分级，默认仅报告、可选 apply 落地修复
+- 六类约 28 个技能：架构、设计、写作、质量、交付、创作
+- ui-verification 运行九项浏览器探针并做前后截图比对
+- typography-audit 含 78 条排版规则，dx-audit 含 38 条规则
+- npx skills add 一条命令安装到多个 agent
 
 ## 适用场景
 
-- 让编码 agent 按规则审计 UI、排版与可访问性
-- 为 PR/代码差异生成结构化审查报告
-- 自动化 changesets 发布与 CI 流程加速
-- 为 Claude Code/Codex/Cursor 统一仓库级 AGENTS.md 指令
+- 让 Claude Code/Codex 在开发流程中调用 UI 审计与 PR 审查技能
+- 为团队产出去 AI 痕迹的文档、帖子与 README
+- 审计仓库对 agent 的友好程度并生成 AGENTS.md
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: UI audits, typography, docs, PR review, and releases. On-demand skills for coding agents.
-> L17: npx skills add mblode/agent-skills -g --agent codex claude-code -y
+> L12: npx skills add mblode/agent-skills -g --agent codex claude-code -y
+> L19: ## Skills
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mblode/agent-skills 星数(近 22 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 184 --> 245
-    line [189, 193, 194, 198, 201, 202, 203, 209, 210, 211, 215, 216, 220, 223, 226, 227, 229, 231, 236, 239, 240, 240]
+    title "mblode/agent-skills 星数(近 21 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 189 --> 246
+    line [193, 194, 198, 201, 202, 203, 209, 210, 211, 215, 216, 220, 223, 226, 227, 229, 231, 236, 239, 240, 242]
 ```
 
-2026-11-08 189 → 2026-12-08 240（+51）
+2026-11-10 193 → 2026-12-09 242（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c78356e9fea8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ab0602e5f648` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ AWS Neuron 团队维护的示例代码仓库：Neuron SDK 用于在 AWS 自研�
 ```mermaid
 xychart-beta
     title "aws-neuron/aws-neuron-samples 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-08 163 → 2026-12-08 163（+0）
+2026-11-10 163 → 2026-12-09 163（+0）
 
 
 ---

@@ -45,12 +45,12 @@ ModelQ 是由 ModelsLab 团队维护的 Python 库，用 Redis 与线程实现�
 ```mermaid
 xychart-beta
     title "ModelsLab/modelq 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-08 21 → 2026-12-08 21（+0）
+2026-11-10 21 → 2026-12-09 21（+0）
 
 
 ---

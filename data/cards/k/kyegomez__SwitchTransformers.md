@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "kyegomez/SwitchTransformers 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-08"]
-    y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    title "kyegomez/SwitchTransformers 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    y-axis "stars" 148 --> 151
+    line [149, 150, 150]
 ```
 
-2026-11-08 148 → 2026-12-08 150（+2）
+2026-11-10 149 → 2026-12-09 150（+1）
 
 
 ---

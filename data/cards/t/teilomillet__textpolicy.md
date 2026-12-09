@@ -45,12 +45,12 @@ TextPolicy 是面向 Apple Silicon MLX 框架的文本生成强化学习工具�
 ```mermaid
 xychart-beta
     title "teilomillet/textpolicy 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

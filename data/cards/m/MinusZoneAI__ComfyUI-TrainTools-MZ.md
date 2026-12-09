@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，将 kohya-ss/sd-scripts 训练流程封装为节
 ```mermaid
 xychart-beta
     title "MinusZoneAI/ComfyUI-TrainTools-MZ 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-08 66 → 2026-12-08 66（+0）
+2026-11-10 66 → 2026-12-09 66（+0）
 
 
 ---

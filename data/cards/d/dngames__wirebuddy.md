@@ -46,13 +46,13 @@ WireBuddy 在浏览器中提供 Wireshark 风格的包查看界面，通过 MCP 
 
 ```mermaid
 xychart-beta
-    title "dngames/wirebuddy 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "dngames/wirebuddy 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-08 4 → 2026-12-08 5（+1）
+2026-11-10 5 → 2026-12-09 5（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 224 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
 
-**开源安全扫描器：SAST/SCA/密钥检测/IaC 分析并给出 AI 修复建议**
+**面向开发者与 CI/CD 的开源安全扫描器，附 AI 修复建议**
 
-用 Go 编写的 CLI 安全扫描器，面向开发者与 CI/CD 流水线，集成四类引擎：SAST（20+ 语言）、SCA（读取锁文件与已安装依赖树的全量传递依赖，覆盖 8 个生态）、50+ 模式的密钥泄露检测、IaC 错误配置检测（Terraform/Kubernetes），并按 OWASP Top 10:2025 分类规则。AI 用于对检出漏洞生成上下文感知的修复建议，推荐本地 Ollama+DeepSeek Coder，也支持 Anthropic 等 API 及任意 OpenAI 兼容端点。输出 Text/JSON/SARIF/CycloneDX SBOM，支持 Docker 运行，Apache 2.0 许可。
+Go 编写的命令行安全扫描器，整合 SAST（20+ 语言）、SCA（读取 lockfile 与安装树的全量传递依赖）、密钥检测（50+ 模式）与 IaC 配置检查（Terraform/Kubernetes），对齐 OWASP Top 10:2025 并映射 CWE/CVSS，输出文本、JSON、SARIF 与 CycloneDX SBOM。可选 AI 修复模块：默认推荐本地 Ollama + DeepSeek Coder，也支持云 API 与任意 OpenAI 兼容端点；AI 客户端含 HTTPS 强制、缓存 HMAC 校验等防护。无网络也可运行依赖解析。安装支持 go install、源码 make 与 Docker。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 四引擎扫描：SAST/SCA/密钥检测/IaC，覆盖 OWASP Top 10:2025 全部 10 类
-- SCA 读取锁文件与已安装依赖树，输出依赖引入路径与 CycloneDX SBOM
-- AI 修复建议支持 Ollama 本地运行或云端 API（含任意 OpenAI 兼容端点）
-- AI 客户端含安全加固：拒绝 HTTP 重定向、强制 HTTPS、HMAC 缓存完整性校验
+- SAST/SCA/密钥检测/IaC 四引擎，覆盖 OWASP Top 10:2025 全部 10 类
+- SCA 读取 lockfile 与安装树，输出完整传递依赖路径
+- 输出 SARIF 2.1 与 CycloneDX 1.5 SBOM，供 GitHub、Grype、Trivy 等消费
+- AI 修复支持本地 Ollama、云 API 与任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 在 CI/CD 流水线中扫描代码并输出 SARIF 到 GitHub
-- 排查第三方依赖的传递性漏洞与引入路径
-- 检测仓库中泄露的云密钥、令牌与私钥
-- 对检出漏洞获取 AI 生成的修复建议
+- 在 CI/CD 流水线中对代码库做安全扫描并上报 SARIF
+- 扫描依赖的完整传递树，定位需修复的依赖包
+- 离线/隔离环境下解析 Maven、Go、Dart 依赖并生成 SBOM
+- 用本地模型为检测到的漏洞生成修复建议
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L44: |**SAST**|Static Application Security Testing for 20+ languages|
-> L48: |**AI**|AI-powered remediation — Ollama (local/free) or cloud providers|
-> L199: DrogonSec includes AI-powered remediation, providing intelligent, context-aware fixes for detected vulnerabilities
+> L12: > An open-source, comprehensive security scanner combining SAST, SCA, and secret detection aligned with OWASP Top 1
+> L57: |**AI**|AI-powered remediation — Ollama (local/free) or cloud providers|
+> L206: ## AI-Powered Remediation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "filipi86/drogonsec 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 213 --> 225
-    line [214, 219, 220, 221, 222, 223, 224, 223, 224, 224]
+    title "filipi86/drogonsec 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 218 --> 225
+    line [219, 220, 221, 222, 223, 224, 223, 224, 224]
 ```
 
-2026-11-08 214 → 2026-12-08 224（+10）
+2026-11-10 219 → 2026-12-09 224（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d220f92beafe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cfda41352c40` · [字段定义](../../DATASET.md)*

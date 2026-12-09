@@ -2,9 +2,9 @@
 
 ⭐ 351 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 个人维护 · 中文 README
 
-**面向工地安全的 YOLO 视频危险行为检测系统**
+**工地视频安全隐患检测：识别未戴安全帽/背心及危险接近**
 
-从 RTSP/HTTP/本地视频实时检测工人未戴安全帽、未穿反光背心、进入锥桶圈定禁区和靠近机械/车辆等违规，输出标注画面、证据图片与通知，支持八种语言标签。由 Python 服务（FastAPI、多进程摄像头与共享 YOLO worker、outbox 通知分发）、独立 Rust 推理管线（TensorRT/ONNX Runtime）、Flutter 应用与违规记录等服务器组成；权重从 Hugging Face 下载，数据集来自 Roboflow。
+用 YOLO 分析工地实时视频的系统：检测未戴安全帽、未穿安全背心、进入限制区、靠近机械或车辆等违规行为；用 HDBSCAN 对安全锥坐标聚类生成监控区域，后处理算法提升检测精度。站点团队可查看标注画面、回看事件图像并接收告警。提供 Python 摄像头服务（依赖 PostgreSQL、Redis、MediaMTX）与独立 Rust 管线（TensorRT/CUDA/OpenCV）两种运行时，覆盖数据训练、Flutter/Web 客户端及 MCP 推理接口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YOLO 检测安全帽/背心缺失与机械邻近等违规
-- HDBSCAN 对安全锥坐标聚类生成监控区域
-- 多进程架构：摄像头进程共享 YOLO worker 与 outbox 分发
-- 独立 Rust 管线支持 TensorRT 推理与无 GPU 的规则示例
+- YOLO 检测安全帽/背心缺失与机械车辆接近等隐患
+- HDBSCAN 聚类安全锥坐标生成监控区域
+- Python 与 Rust（TensorRT/CUDA）双运行时管线
+- 告警与画面标注支持中/英/法/泰/越/印尼/日多语言
 
 ## 适用场景
 
-- 接入工地摄像头实时识别未戴安全帽/背心
-- 用锥桶划定禁区并在人员进入时告警
-- 回看违规录像与证据图片
+- 工地摄像头实时监测工人安全装备佩戴情况
+- 对靠近机械或进入限制区的工人自动告警
+- 回看违规事件图像并存档证据记录
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L27: From a live camera feed, the system flags missing protective equipment, workers entering restricted areas, and work
-> L41: `main.py` loads PostgreSQL or JSON configuration, supervises camera processes
+> L5: **Construction Hazard Detection** analyses live construction-site video with YOLO. Site teams can watch annotated fe
+> L11: ## What It Detects
+> L76: |Call the detector from another tool|YOLO inference API · Model Context Protocol (MCP) server|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yihong1120/Construction-Hazard-Detection 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 349 --> 355
-    line [350, 352, 353, 354, 352, 353, 352, 351, 351]
+    title "yihong1120/Construction-Hazard-Detection 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 350 --> 355
+    line [352, 353, 354, 352, 353, 352, 351, 351]
 ```
 
-2026-11-08 350 → 2026-12-08 351（+1）
+2026-11-10 352 → 2026-12-09 351（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4c357d1f017d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d30dfeb040f0` · [字段定义](../../DATASET.md)*

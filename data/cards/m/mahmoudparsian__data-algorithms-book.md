@@ -45,12 +45,12 @@ O'Reilly 图书《Data Algorithms》的配套源码仓库，覆盖 31 章加 14 
 ```mermaid
 xychart-beta
     title "mahmoudparsian/data-algorithms-book 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
+    x-axis ["2026-12-07", "2026-12-09"]
     y-axis "stars" 1081 --> 1083
     line [1082, 1082]
 ```
 
-2026-12-07 1,082 → 2026-12-08 1,082（+0）
+2026-12-07 1,082 → 2026-12-09 1,082（+0）
 
 
 ---

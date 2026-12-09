@@ -4,7 +4,7 @@
 
 **为 agent 的模型与工具调用提供观测、控制与中间件的运行时库**
 
-NVIDIA NeMo Relay 是一个多语言库与运行时，包裹 agent 的模型与工具调用以实现观测、控制与调优，无需重写既有 agent 栈。核心机制包括 Scopes 层级执行历史、生命周期事件、middleware/guardrail、插件配置，以及通过 ATOF/ATIF/OpenTelemetry/OpenInference 导出事件。支持通过 CLI 接入 Codex 与 Claude Code 等编码 agent，提供 Python/Node.js/Rust SDK 与 LangChain/LangGraph/Deep Agents/Google ADK 集成，并可部署为本地或远程 daemon 共享服务。
+NVIDIA NeMo Relay 包装 agent 的模型与工具调用，不重写现有 agent 技术栈即可观测、控制和调优。核心机制包括 Scopes 层级执行历史、生命周期事件、中间件（拦截/清洗/路由/重试）、插件系统与统一事件流，可导出 ATOF、ATIF、OpenTelemetry、OpenInference 格式。提供 Python/Node.js/Rust SDK 与 CLI，可附加到 Claude Code、Codex、Hermes Agent、OpenClaw，或通过网关路由 provider 流量；另有本地/远程 daemon 部署模式。限制：CLI 集成的模型捕获需流量经过 Relay 网关，绕过的云任务部分或无法捕获。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ NVIDIA NeMo Relay 是一个多语言库与运行时，包裹 agent 的模型与�
 
 ## 能力要点
 
-- Python、Node.js、Rust 三个官方 SDK，Rust 为运行时行为基准
-- 单一事件流导出 ATOF/ATIF/OpenTelemetry/OpenInference
-- 中间件在调用点执行 guardrail、PII 脱敏与策略控制
-- CLI 网关捕获编码 agent 的 provider 流量，无需改应用代码
+- Python、Node.js、Rust 三种 SDK（Rust 为运行时行为的 source of truth）
+- 统一事件流导出 ATOF/ATIF/OpenTelemetry/OpenInference 四种格式
+- 中间件在调用点执行 guardrails 与导出前 PII 脱敏
+- CLI 可直接附加 Claude Code/Codex 的 hooks 与 provider 流量，无需改应用代码
 
 ## 适用场景
 
-- 在本机观测 Codex 或 Claude Code 的模型与工具调用轨迹
-- 用 trace 证据评估 agent harness 的改动效果
-- 为自有应用的 LLM/工具调用加入策略与脱敏
-- 以 daemon 形式为多用户提供统一受管入口
+- 记录本地 coding agent 会话并检查模型与工具调用轨迹
+- 为自研应用的 LLM/工具调用加入生命周期与中间件管理
+- 将 agent 事件导出到 OpenTelemetry 兼容后端做追踪
+- 在团队内以共享 daemon 方式统一管理多个用户与 agent 的接入
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ NVIDIA NeMo Relay 是一个多语言库与运行时，包裹 agent 的模型与�
 ## 证据(README 行号)
 
 > L14: NVIDIA NeMo Relay is a library that wraps your agents' model and
-> L216: **Relay is not a dashboard.** Arize Phoenix, CoreWeave Weights & Biases, Langfuse, LangSmith, and other observabil
-> L257: Python, Node.js, and Rust are supported SDKs; Rust is the source of truth for
+> L177: Relay connects agent activity through one shared runtime model for observation,
+> L164: |Instrument LLM or tool calls your application owns|Python, Node.js, or Rust quick start|Direct SDK instrumentatio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/NeMo-Relay 星数(近 24 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 234 --> 284
-    line [238, 241, 243, 245, 247, 249, 252, 253, 254, 255, 256, 257, 260, 261, 262, 264, 266, 268, 273, 276, 279, 280, 279, 279]
+    title "NVIDIA/NeMo-Relay 星数(近 23 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 237 --> 285
+    line [241, 243, 245, 247, 249, 252, 253, 254, 255, 256, 257, 260, 261, 262, 264, 266, 268, 273, 276, 279, 280, 279, 281]
 ```
 
-2026-11-08 238 → 2026-12-08 279（+41）
+2026-11-10 241 → 2026-12-09 281（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `384b3501ccd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `b71f5960dd25` · [字段定义](../../DATASET.md)*

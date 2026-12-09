@@ -45,13 +45,13 @@ VRAM Lend 提供 HTTP API（/vram/lend、/vram/return、/vram/state）与同名 
 
 ```mermaid
 xychart-beta
-    title "TacoTakumi/vram-lend 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "TacoTakumi/vram-lend 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-08 6（+2）
+2026-11-10 5 → 2026-12-09 6（+1）
 
 
 ---

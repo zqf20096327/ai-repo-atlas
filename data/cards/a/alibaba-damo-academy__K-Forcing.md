@@ -46,12 +46,12 @@ K-Forcing 论文的官方代码库：将自回归语言模型蒸馏为 push-forw
 ```mermaid
 xychart-beta
     title "alibaba-damo-academy/K-Forcing 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-08 19 → 2026-12-08 19（+0）
+2026-11-10 19 → 2026-12-09 19（+0）
 
 
 ---

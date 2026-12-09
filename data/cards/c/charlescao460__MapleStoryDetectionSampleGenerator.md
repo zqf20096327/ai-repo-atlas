@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "charlescao460/MapleStoryDetectionSampleGenerator 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 51 --> 57
-    line [52, 53, 54, 55, 56, 56]
+    title "charlescao460/MapleStoryDetectionSampleGenerator 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 55, 56, 56]
 ```
 
-2026-11-08 52 → 2026-12-08 56（+4）
+2026-11-10 53 → 2026-12-09 56（+3）
 
 
 ---

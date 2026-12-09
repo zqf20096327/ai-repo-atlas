@@ -45,13 +45,13 @@ SALT-NLP 维护的 Python 框架，用于构建和评测能与人类协作的 LL
 
 ```mermaid
 xychart-beta
-    title "SALT-NLP/collaborative-gym 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
-    y-axis "stars" 170 --> 174
-    line [171, 172, 173, 173]
+    title "SALT-NLP/collaborative-gym 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    y-axis "stars" 171 --> 174
+    line [172, 173, 173]
 ```
 
-2026-11-08 171 → 2026-12-08 173（+2）
+2026-11-10 172 → 2026-12-09 173（+1）
 
 
 ---

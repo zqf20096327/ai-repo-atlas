@@ -45,12 +45,12 @@ Olostep 的官方 MCP 服务器实现，将 Olostep 网页数据基础设施接�
 ```mermaid
 xychart-beta
     title "olostep/olostep-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-08 25 → 2026-12-08 25（+0）
+2026-11-10 25 → 2026-12-09 25（+0）
 
 
 ---

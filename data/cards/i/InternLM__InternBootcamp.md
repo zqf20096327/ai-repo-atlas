@@ -2,9 +2,9 @@
 
 ⭐ 353 · Python · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/InternBootcamp) · 组织维护 · 中文 README
 
-**面向 LLM 智能体训练与评测的可扩展合成任务环境框架**
+**面向研究者的 LLM 智能体可验证任务训练与评测环境框架**
 
-InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行、可交互、可验证的环境实例，每个任务由任务提示生成、工具执行、交互控制、奖励计算四部分组成，覆盖电池设计、路径规划、金融推理、游戏决策等场景。深度绑定 verl 的 multi-round toolcall 流程与 SGLANG rollout 状态控制，支持批量轨迹采集、微调数据过滤、RL rollout 与测试评测，并提供 Master-Worker 分布式工具服务器与 Web 监控面板。面向构建智能体训练环境、评测工具使用能力的研究者与开发者；基于统一基类（InstructionGenerator/Tool/Interaction）扩展自定义任务，经 git clone + pip install -e 安装。技术报告被 WAICA 2026 接收。
+InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行、可交互、可验证的环境实例，每类任务由任务提示生成、工具执行、交互控制、奖励计算四部分组成，覆盖工具调用、路径规划、金融推理、游戏决策等场景。通过 verl 的 multi-round toolcall 流程与 SGLANG rollout 的状态控制实现多轮工具调用与强化学习训练，并提供 BootCampCLI 支持本地调试后扩展到批量轨迹采集、SFT 数据过滤、RL rollout 与评测。安装方式为 git clone 后 pip install。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行
 
 ## 能力要点
 
-- 任务统一封装为提示生成/工具执行/交互控制/奖励计算四部分的可验证环境
-- 绑定 verl multi-round toolcall 与 SGLANG rollout 状态控制的 RL 流程
-- Master-Worker 分布式工具服务器：动态注册、负载均衡、健康监控、Web 可视化
-- 批量并行数据生成（jsonl/parquet 输出）与完整交互轨迹记录
+- 统一封装任务为提示生成/工具执行/交互控制/奖励计算四组件
+- 绑定 verl multi-round toolcall 与 SGLANG rollout 状态控制实现 agentic RL
+- BootCampCLI 支持单任务调试到批量轨迹采集、RL rollout、评测的闭环
+- 分布式 Master-Worker 工具服务器支持多机部署、负载均衡与 Web 监控
 
 ## 适用场景
 
-- 构建和扩展 LLM 智能体的可验证训练环境
-- 批量采集多轮工具调用轨迹用于微调或 RL rollout
-- 评测模型的规划、工具使用与长程决策能力
+- 构建可验证的智能体训练环境用于强化学习
+- 批量采集多轮工具调用轨迹并做失败样例分析
+- 评测模型的工具使用与长程决策能力
+- 扩展自定义任务接入统一训练评测流程
 
 ## 场景标签
 
@@ -37,22 +38,21 @@ InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行
 
 ## 证据(README 行号)
 
-> L13: **InternAgentHarness** (InternBootcamp) 是一个面向大语言模型智能体训练与评测的可扩展合成环境框架。
-> L17: 在 InternAgentHarness 中，不同类型的智能体任务会被统一封装为可训练的环境实例。每个任务由四个核心部分组成：
-> L50: 它将“评测、数据生成、训练、再评测”连接成一个闭环，帮助用户更高效地提升大语言模型在复杂任务中的规划、工具使用、反馈修正和决策能力。
+> L15: **InternAgentHarness** (InternBootcamp) 是一个面向大语言模型智能体训练与评测的可扩展合成环境框架。
+> L80: InternAgentHarness 深入绑定了verl的multi-round toolcall的流程，通过SGLANG-rollout的state control，实现对专业场景的toolcall调用、reward计算、模型训
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "InternLM/InternBootcamp 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
     y-axis "stars" 351 --> 354
     line [352, 353, 353]
 ```
 
-2026-11-08 352 → 2026-12-08 353（+1）
+2026-11-10 352 → 2026-12-09 353（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2166884f2c1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b32bd2248ae2` · [字段定义](../../DATASET.md)*

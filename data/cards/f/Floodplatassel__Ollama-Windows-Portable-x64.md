@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Floodplatassel/Ollama-Windows-Portable-x64 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 94 --> 113
+    line [95, 112]
 ```
 
-2026-12-07 95 → 2026-12-08 95（+0）
+2026-12-07 95 → 2026-12-09 112（+17）
 
 
 ---

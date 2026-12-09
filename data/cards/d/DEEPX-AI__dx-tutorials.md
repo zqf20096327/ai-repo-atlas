@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DEEPX-AI/dx-tutorials 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 29 --> 33
-    line [30, 32, 32]
+    title "DEEPX-AI/dx-tutorials 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-08 30 → 2026-12-08 32（+2）
+2026-11-10 32 → 2026-12-09 32（+0）
 
 
 ---

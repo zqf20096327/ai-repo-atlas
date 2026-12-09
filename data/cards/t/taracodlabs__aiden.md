@@ -2,9 +2,9 @@
 
 ⭐ 916 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/taracodlabs/aiden) · [官网](https://aiden.taracod.com) · 个人维护
 
-**自主 AI 工作引擎：给目标，跨文件/终端/浏览器执行并验证结果**
+**面向个人用户的自主 AI 代理引擎，跨浏览器/终端/文件执行多步任务**
 
-以 TypeScript/Node.js 实现的自主 AI agent 运行时：接收目标后规划多步骤任务，操作本地文件、终端命令、浏览器（Playwright/Chromium）、应用、API、MCP 服务器与消息渠道（Discord/Slack/Telegram/Email/Webhook）。以 Job/Attempt/Evidence/Verification/Proof 分离跟踪执行，支持风险分级审批、子代理、守护进程触发器（文件/定时/邮件/Webhook）与记忆图。模型接入 Groq/Anthropic/OpenAI/Gemini/Ollama 及自定义端点（BYOK）。通过 npm 安装，支持 Windows/Linux/WSL/macOS API 模式，需 Node 20/22。个人独立开发，AGPL-3.0。
+以 npm 运行时形式发布的自主 AI 代理：给定目标后可规划多步作业，操作文件、终端、浏览器、受支持应用、API、仓库与消息通道，并通过 Jobs/Attempts/Effects/Evidence/Verification 等结构追踪执行与结果校验，支持中断恢复。提供 TUI 与浏览器 Workbench 两种界面，支持文件/定时/邮件/Webhook 触发的 daemon 模式与子代理委派。当前公开 npm 发行版仅覆盖 Windows x64 与 Node.js 20/22，桌面安装包、Linux/macOS 原生发行与云版本属独立发布轨道。AGPL-3.0 许可，由个人独立开发。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 目标→计划→执行→证据→验证的作业跟踪模型
-- 操作文件/终端/浏览器/API/MCP/仓库与多个消息渠道
-- 风险分级审批、预算、租约与守护进程自动化触发
-- 多 provider 选择含 Ollama 本地与 BYOK 自定义端点
+- 目标→作业→计划→执行→校验的完整任务追踪机制
+- 风险分级审批、信任级别、预算与权限范围控制
+- 支持 Ollama、自定义端点与订阅登录等多种模型接入方式
+- 文件/定时/邮件/Webhook 触发的 daemon 自主模式与子代理委派
 
 ## 适用场景
 
-- 让 agent 全程完成代码库分析、修复并跑测试验证
-- 浏览器表单填写、网站操作与结果捕获的自动化
-- 监控文件夹/邮件/Webhook 触发后台自动化任务
-- 研究多来源并产出结构化 Markdown 报告
+- 让代理审查仓库结构、定位高风险区域并给出证据
+- 定位失败测试的根因、修复并重跑相关测试
+- 收集资料生成结构化 Markdown 研究报告
+- 监控目录新文件并自动执行处理流程
 
 ## 场景标签
 
-`浏览器自动化` `编码 Agent` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `编码 Agent` `代码审查` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: **Autonomous Work Engine — plans, acts, recovers, and proves the result**
-> L87: > **Aiden is an autonomous AI engine for real computer work.** It can plan multi-step jobs, use your files, termina
-> L136: - **Use the models you prefer.** Choose among multiple providers, subscription-backed sign-in where supported, cus
+> L84: > **Aiden is an autonomous AI engine for real computer work.** It can plan multi-step jobs, use your files, termina
+> L133: - **Use the models you prefer.** Choose among multiple providers, subscription-backed sign-in where supported, cus
+> L175: npm install -g aiden-runtime
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "taracodlabs/aiden 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 872 --> 920
-    line [876, 880, 881, 882, 883, 884, 885, 886, 887, 899, 909, 910, 912, 913, 915, 916, 916]
+    title "taracodlabs/aiden 星数(近 16 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 877 --> 919
+    line [880, 881, 882, 883, 884, 885, 886, 887, 899, 909, 910, 912, 913, 915, 916, 916]
 ```
 
-2026-11-08 876 → 2026-12-08 916（+40）
+2026-11-10 880 → 2026-12-09 916（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `eb758090c6fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2d5dab497f9c` · [字段定义](../../DATASET.md)*

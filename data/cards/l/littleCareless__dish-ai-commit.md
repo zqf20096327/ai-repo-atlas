@@ -45,12 +45,12 @@ VSCode 扩展，读取代码变更生成符合 Conventional Commits 规范的 Gi
 ```mermaid
 xychart-beta
     title "littleCareless/dish-ai-commit 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-08 163 → 2026-12-08 163（+0）
+2026-11-10 163 → 2026-12-09 163（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ironbee-ai/ironbee-gamer 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-08"]
-    y-axis "stars" 6 --> 9
-    line [7, 8]
+    title "ironbee-ai/ironbee-gamer 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-11-08", "2026-12-09"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 10]
 ```
 
-2026-10-18 7 → 2026-11-08 8（+1）
+2026-10-18 7 → 2026-12-09 10（+3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 34,253 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/BaaRai/ARTEX) · 组织维护
 
-**自托管的多 Agent 自主渗透测试平台，附证据链**
+**自托管的 LLM 多智能体自动化渗透测试平台**
 
-ARTEX 是一个自托管、LLM 驱动的渗透测试平台：规划器将目标拆分为意图，Worker 使用真实工具执行，结果写回资产图与探索图两张关联图。每条发现可绑定捕获的 HTTP 请求/响应作为证据，所有自主动作经过范围规则、人工审批门与预算控制。以 Go 单二进制（内嵌 Next.js UI）加 PostgreSQL 部署，支持 Anthropic/OpenAI 兼容端点或本地 Ollama，提供 Docker 三命令安装，另有脚本、二进制与源码安装路径。
+面向安全测试场景的自托管平台：planner 将目标拆解为意图，worker 调用真实工具执行，结果写回资产图与探索图两张关联图谱。每个发现绑定捕获的 HTTP 请求/响应作为证据，所有自主行动经过范围规则、审批门与预算控制。单 Go 二进制内嵌 Next.js UI，需 PostgreSQL，通过 Docker Compose 三命令部署，支持配置 Anthropic/OpenAI 兼容端点或本地 Ollama。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ ARTEX 是一个自托管、LLM 驱动的渗透测试平台：规划器将目标�
 
 ## 能力要点
 
-- 双图架构：共享资产图 + 每任务探索图，锚点关联
-- MITM 录制代理与浏览器扩展捕获真实流量作为证据
-- 人工审批门、范围/拒绝规则、token 与回合预算等制动机制
-- 多 LLM Worker 轮换与故障切换配置
+- planner/worker 双图架构：资产图与探索图由锚点关联，支撑资产测试覆盖率计算
+- 录制式 MITM 代理与浏览器扩展捕获真实流量，发现绑定到具体请求/响应证据
+- 多 LLM worker 轮换：意图按配置链在多个提供商间分配并支持故障转移
+- 人在环审批、argv 前缀规则、范围/拒绝门与 token 预算等自主性约束机制
 
 ## 适用场景
 
-- 对授权范围内的目标执行自动化渗透测试并留存证据
-- 漏洞复测：retester agent 重跑发现并记录可复现性
-- 以人工审批模式控制 Agent 的每次工具调用
-- 自托管环境下接本地 Ollama 等自有模型端点
+- 对授权目标执行自动化渗透测试并留存可核查证据
+- 管理 bug bounty 资产图谱并跟踪测试覆盖情况
+- 对漏洞发现执行自动复测，确认是否已修复
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ ARTEX 是一个自托管、LLM 驱动的渗透测试平台：规划器将目标�
 
 ## 证据(README 行号)
 
-> L7: Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
-> L20: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-> L34: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
+> L21: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
+> L27: - **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and
+> L35: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BaaRai/ARTEX 星数(近 16 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 11576 --> 35372
-    line [13559, 14911, 16082, 17763, 20672, 22190, 23469, 24536, 25654, 27159, 29252, 30746, 32172, 32803, 33389, 33389]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 11490 --> 36322
+    line [13559, 14911, 16082, 17763, 20672, 22190, 23469, 24536, 25654, 27159, 29252, 30746, 32172, 32803, 33389, 34253]
 ```
 
-2026-11-21 13,559 → 2026-12-08 33,389（+19,830）
+2026-11-21 13,559 → 2026-12-09 34,253（+20,694）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c2d1a9af7854` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bb001b702542` · [字段定义](../../DATASET.md)*

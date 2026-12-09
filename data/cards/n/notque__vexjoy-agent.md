@@ -2,9 +2,9 @@
 
 ⭐ 452 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
 
-**给 AI 编程 CLI 加统一技能路由与安全门控的工具包**
+**给 AI 编码 CLI 加路由与安全门控的开发者工具包**
 
-一套安装到 Claude Code、Codex、Antigravity CLI 等 AI 编程运行时中的技能/管线/hook 工具包，含 45 个技能、26 条管线、48 个 hook、172 个脚本。`/do` 路由器读取技能清单并按意图加载领域技能与执行模式，`/d` 借助 TypeSafe 的 Jev 做意图对齐校验后再派发；安装脚本向多个运行时目录写入技能与 hook，并在 git 工作流上启用阻断式安全门（禁止 main 直推、PR 审查与 CI 通过前禁止合并）。需要 Python 3.10+、git、bash，通过 install.sh 从源码安装。
+面向 Claude Code、Antigravity、Codex 等 AI 编码 CLI 的技能与流程工具包：/do 命令将自然语言请求路由到匹配的领域技能与流水线，按任务规模选择执行模式；/d 借助 TypeSafe Jev 做意图对齐校验；附 42 个技能、26 条流水线、48 个钩子，并以硬性钩子阻止直推 main、CI 未过合并等操作。安装脚本向多个运行时目录部署技能与钩子，需 Python 3.10+、git、bash。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- `/do` 路由器按意图分类并加载技能、验证门与执行模式
-- `/d` 用 Jev 做独立意图对齐检查，凭 receipt 门控派发
-- 阻断式安全 hook：main 直推、未经审查的 push/PR、CI 未过即合并均被拦截
-- 跨 6 个 AI 编程 CLI（Claude Code/Codex/Antigravity/Factory/Reasonix/Hermes）分发技能与 hook
+- /do 路由器读取技能清单并按任务规模选择执行模式
+- /d 用 TypeSafe Jev 做独立意图对齐校验并生成回执
+- 硬性钩子阻止直推 main、未审 PR、CI 未过合并
+- 同一套技能同步部署到 6+ 个 AI 编码 CLI 的运行时目录
 
 ## 适用场景
 
-- 让 AI 编程 CLI 在多步开发任务中稳定加载领域技能与验证流程
-- 为团队仓库强制 PR 审查与 CI 门禁的安全工作流
-- 在多个 AI 编程运行时间同步同一套技能与 hook 配置
-- 用意图对齐检查防止模型偏离原始请求范围
+- 让 AI 编码 CLI 按既定流程执行调试、测试、PR 审查
+- 防止模型静默扩大或缩小任务范围
+- 为多套 AI 编码 CLI 统一部署技能与安全门控
+- 用预设约束编译模糊需求为任务契约
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 ## 证据(README 行号)
 
 > L7: AI coding CLIs fail in three predictable ways when left on autopilot: they ignore passive skill catalogs, cut verifi
-> L9: 45 skills, 26 pipelines, 48 hooks, 172 scripts. Works across Claude Code (`/do`), Antigravity CLI (`/do`), Codex (`$
+> L9: 42 skills, 26 pipelines, 48 hooks, 177 scripts. Works across Claude Code (`/do`), Antigravity CLI (`/do`), Codex (`$
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "notque/vexjoy-agent 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 447 --> 453
-    line [448, 449, 450, 451, 452, 452]
+    title "notque/vexjoy-agent 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 448 --> 453
+    line [449, 450, 451, 452, 452]
 ```
 
-2026-11-08 448 → 2026-12-08 452（+4）
+2026-11-10 449 → 2026-12-09 452（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5fd6c325ddf4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3256a5a29d7d` · [字段定义](../../DATASET.md)*

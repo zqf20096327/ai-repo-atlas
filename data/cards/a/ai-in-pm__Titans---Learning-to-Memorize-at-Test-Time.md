@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-08"]
-    y-axis "stars" 249 --> 268
-    line [267, 263, 251, 250, 250]
+    title "ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-12-09"]
+    y-axis "stars" 249 --> 264
+    line [263, 251, 250, 250]
 ```
 
-2026-11-08 267 → 2026-12-08 250（-17）
+2026-11-10 263 → 2026-12-09 250（-13）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pairlens/trading-terminal 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 22 --> 27
-    line [23, 25, 26, 26]
+    title "Pairlens/trading-terminal 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 24 --> 27
+    line [25, 26, 26]
 ```
 
-2026-11-08 23 → 2026-12-08 26（+3）
+2026-11-10 25 → 2026-12-09 26（+1）
 
 
 ---

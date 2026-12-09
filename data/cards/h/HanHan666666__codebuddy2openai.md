@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HanHan666666/codebuddy2openai 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 88 --> 92
-    line [89, 91, 91]
+    title "HanHan666666/codebuddy2openai 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 89 --> 92
+    line [91, 90]
 ```
 
-2026-11-08 89 → 2026-12-08 91（+2）
+2026-11-10 91 → 2026-12-09 90（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZENGJingqi/GraphAI-for-TCM 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 47, 47]
+    title "ZENGJingqi/GraphAI-for-TCM 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 44 --> 48
+    line [45, 47, 47]
 ```
 
-2026-11-08 44 → 2026-12-08 47（+3）
+2026-11-10 45 → 2026-12-09 47（+2）
 
 
 ---

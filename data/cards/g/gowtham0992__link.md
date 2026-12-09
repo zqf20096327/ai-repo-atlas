@@ -2,9 +2,9 @@
 
 ⭐ 231 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gowtham0992/link) · [官网](https://gowtham0992.github.io/link/) · 个人维护
 
-**给本地 AI agent 提供基于 Markdown 的本地持久记忆层**
+**为多个本地 AI agent 提供统一本地记忆层**
 
-Link 是面向本地 AI agent 的开源记忆层：把原始来源整理为可检视的 Markdown wiki，将用户明确要求记住的偏好、决策与项目上下文存为可审核的记忆，agent 通过 CLI、MCP、官方技能或本地查看器检索带出处的紧凑上下文。通过 hook 与规则文件接入 Claude Code、Cursor、Codex 等十余种 agent，写入需用户批准；记忆层本身不含 LLM，保存、去重、矛盾检查与召回均为确定性操作，并提供规则阻断、过期检查与 session receipt 机制。
+Link 是面向本地 AI agent 的开源记忆层：将笔记、转录、截图等原始素材整理为可查阅的 Markdown wiki，显式记忆需用户审批后才持久化。通过 CLI、MCP、官方 skills 或本地查看器向 agent 返回带来源的紧凑上下文。记忆层本身不使用 LLM，保存、去重、矛盾检查与召回均为确定性流程；支持记忆携带规则并在工具调用前检查，提供回执查看每个会话收到的记忆。支持 Claude Code、Cursor、Codex 等多 agent 共享同一份记忆。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Link 是面向本地 AI agent 的开源记忆层：把原始来源整理为可�
 
 ## 能力要点
 
-- 记忆以纯 Markdown 文件存储，可 grep、git-diff、跨多个 agent 共享
-- review-gated 写入：agent 只能提议，用户批准后才落盘
-- 记忆层无 LLM，写入路径确定性运行
-- 记忆可携带规则，在工具调用前执行检查（约 0.2ms/次）
+- 多 agent（Claude Code/Cursor/Codex 等 11 种）共享一份本地 Markdown 记忆
+- 审批门控写入：agent 只能提议，用户批准后才持久化
+- 记忆层无 LLM 参与写路径，保存/去重/召回为确定性流程
+- 记忆可携带规则，在 agent 工具调用前进行检查
 
 ## 适用场景
 
-- 让多个 agent 共享同一份已审核的个人偏好与项目决策
-- 避免每个新会话重复解释项目上下文
-- 在 agent 执行敏感命令前插入用户确认规则
-- 以本地纯文件方式保存私有记忆
+- 让多个编码 agent 之间共享偏好与项目决策记忆
+- 防止 agent 在会话中执行已否决的操作（如 git push --force）
+- 将私有笔记整理为 agent 可检索的本地 wiki
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Local memory for AI agents.
-> L89: Link is an open-source memory layer for local AI agents. Raw sources become an
-> L91: memories. Agents retrieve compact, source-backed context through the CLI, MCP,
+> L91: Link is an open-source memory layer for local AI agents. Raw sources become an
+> L93: memories. Agents retrieve compact, source-backed context through the CLI, MCP,
+> L109: 1. **Capture** notes, transcripts, docs, screenshots, and project context in `raw/`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gowtham0992/link 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 217 --> 230
-    line [218, 219, 220, 221, 223, 227, 228, 229, 229]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 217 --> 232
+    line [218, 219, 220, 221, 223, 227, 228, 229, 231]
 ```
 
-2026-11-08 218 → 2026-12-08 229（+11）
+2026-11-10 218 → 2026-12-09 231（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `187457d56545` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16da32a4339e` · [字段定义](../../DATASET.md)*

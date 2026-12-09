@@ -2,9 +2,9 @@
 
 ⭐ 110 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI) · 组织维护
 
-**为 NeMo Agent Toolkit 工作流提供网页聊天界面的前端应用**
+**为 NeMo Agent Toolkit 工作流提供 Web 聊天界面**
 
-NVIDIA NeMo Agent Toolkit 的官方前端 UI 组件，以 Web 应用形式连接并交互 NeMo Agent Toolkit 工作流。基于 chatbot-ui 与 chatbot-ollama 的代码构建，提供流式响应、Human-in-the-Loop 工作流支持、中间推理步骤展示、聊天历史持久化与可定制欢迎语/提示建议。通过 HTTP/REST 或 WebSocket 两种协议与后端通信，后端地址、工作流名称等功能均经环境变量配置，支持本地 npm 运行与 Docker 部署。需先行安装并配置 NeMo Agent Toolkit 后端方可使用。
+NVIDIA NeMo Agent Toolkit 的官方前端 UI，以 Web 应用形式与 NeMo Agent Toolkit 的 agent 工作流交互。功能包括流式响应、Human-in-the-Loop 工作流支持、WebSocket 与 HTTP 双通道通信、聊天记录持久化、中间推理步骤可视化、欢迎消息与提示建议自定义。基于 chatbot-ui 与 chatbot-ollama 的成果构建，通过环境变量统一配置代理架构。要求后端已安装 NeMo Agent Toolkit，Node.js v22+ 或 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA NeMo Agent Toolkit 的官方前端 UI 组件，以 Web 应用形式连接
 
 ## 能力要点
 
-- 支持 HTTP/REST 与 WebSocket 双通信模式，WebSocket 为 HITL 工作流必需
-- 展示 agent 中间推理步骤，支持流式与非流式端点（OpenAI Chat Completions 兼容）
-- 环境变量统一配置：欢迎语、提示建议、功能开关、OAuth 登录模式等
-- 提供 Docker 镜像构建与部署路径
+- HTTP/REST 与 WebSocket 双通信模式，支持流式与非流式响应
+- Human-in-the-Loop 工作流支持（WebSocket 模式必需）
+- 中间推理步骤与实时数据流的可视化
+- 统一代理架构，全部通过环境变量配置
 
 ## 适用场景
 
-- 为已部署的 NeMo Agent Toolkit 工作流提供网页聊天入口
-- 调试并可视化 agent 的分步推理与工具调用过程
-- 运行需要人工介入确认的 HITL 交互式工作流
+- 为 NeMo Agent Toolkit 的 agent 工作流搭建聊天界面
+- 在对话中人工介入 agent 执行过程（HITL）
+- 查看 agent 的中间推理步骤与多流实时数据
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ NVIDIA NeMo Agent Toolkit 的官方前端 UI 组件，以 Web 应用形式连接
 
 ## 证据(README 行号)
 
-> L6: This is the official frontend user interface component for NeMo Agent Toolkit, an open-source library for building A
-> L20: - 🔌 WebSocket and HTTP API integration
+> L12: This is the official frontend user interface component for NeMo Agent Toolkit, an open-source library for building 
+> L33: - NeMo Agent Toolkit installed and configured
+> L26: - 🔌 WebSocket and HTTP API integration
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/NeMo-Agent-Toolkit-UI 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-08"]
+    title "NVIDIA/NeMo-Agent-Toolkit-UI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-09"]
     y-axis "stars" 108 --> 111
-    line [110, 109, 110, 110]
+    line [109, 110, 110]
 ```
 
-2026-11-07 110 → 2026-12-08 110（+0）
+2026-11-08 109 → 2026-12-09 110（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0ec1ae92a2c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `509f95317a6c` · [字段定义](../../DATASET.md)*

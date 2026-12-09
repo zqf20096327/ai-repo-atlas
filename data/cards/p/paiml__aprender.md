@@ -2,9 +2,9 @@
 
 ⭐ 150 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
 
-**纯 Rust 的机器学习框架与 CLI：运行/训练/量化/检查模型**
+**Rust 单二进制 ML 运行时：运行/训练/量化/检查模型**
 
-以 `cargo install aprender` 安装后得到单一二进制 `apr`，可运行、推理服务、微调、量化、合并、导出与检查 GGUF、SafeTensors 及自有 .apr 格式模型，同一代码也可作为 Rust 库使用。命令覆盖推理、训练（LoRA/QLoRA、蒸馏）、模型操作、性能分析、GPU 状态、注册表与可观测性等阶段；`apr serve` 暴露 OpenAI 风格的 chat completions 端点。默认构建仅 CPU，GPU 后端为 feature flag；README 注明部分命令尚未在当前版本可用。
+纯 Rust 实现的机器学习框架，cargo install 后得到单一二进制 `apr`，可对 GGUF、SafeTensors 及自有 .apr 格式的模型执行推理、服务、微调、量化、合并、导出与检查，同一代码亦以 Rust 库形式提供。默认仅 CPU 构建，GPU、训练与可视化作为 feature flag。命令面覆盖推理、训练（LoRA/QLoRA、蒸馏、剪枝）、模型运维、profile、MCP server 与 OpenAI 风格推理端点；README 注明部分首跑命令在当前版本尚未实现。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单一二进制覆盖推理、训练、量化、转换、检查与基准测试等约百个子命令
-- 支持 GGUF、SafeTensors 与自有 .apr 格式的读取与互转
-- 从 Hugging Face 拉取模型自动下载并缓存
-- OpenAI 风格的本地推理服务端点与 MCP 服务器
+- 单二进制 `apr` 覆盖运行/训练/量化/合并/导出/检查等 1800+ contract 对应的子命令
+- 支持 GGUF、SafeTensors 与自有 .apr 三种模型格式互转
+- 内置 MCP server 与 OpenAI 风格 chat completions 推理端点
+- 默认 CPU 构建，GPU（cuda/ptx）为可选 feature flag
 
 ## 适用场景
 
-- 在本地以命令行运行和对话 Hugging Face 上的开源模型
-- 对模型做量化、剪枝、蒸馏等训练后处理
-- 搭建本地 OpenAI 风格推理端点
-- 检查、验证与对比模型文件
+- 本地命令行拉取并运行 Hugging Face 上的模型
+- 对模型做量化、蒸馏、LoRA 微调与质量检查
+- 搭建 OpenAI 兼容的本地推理服务端点
 
 ## 场景标签
 
-`微调` `模型量化` · 领域:训练与推理
+`微调` `模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L17: A machine-learning framework in pure Rust. One `cargo install` gives you `apr`, a single binary that runs, serves, 
 > L53: |Inference|`apr run`, `apr chat`, `apr serve`|
-> L102: |`apr code`|Sovereign AI coding assistant — all inference local via realizar (PMAT-182)|
+> L189: `apr serve` exposes an OpenAI-style chat completions endpoint:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "paiml/aprender 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 139 --> 151
-    line [140, 141, 142, 143, 144, 145, 146, 149, 150, 150]
+    title "paiml/aprender 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 140 --> 151
+    line [141, 142, 143, 144, 145, 146, 149, 150, 150]
 ```
 
-2026-11-08 140 → 2026-12-08 150（+10）
+2026-11-10 141 → 2026-12-09 150（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d88babe59732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `68d1a2cfba0a` · [字段定义](../../DATASET.md)*

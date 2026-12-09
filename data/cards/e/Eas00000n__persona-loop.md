@@ -2,9 +2,9 @@
 
 ⭐ 138 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eas00000n/persona-loop) · 个人维护 · 中文 README
 
-**给 AI 角色运营者迭代人设的 agent skill：生成样本、盲审、改写循环**
+**给 AI 角色调人设的 agent skill：盲审循环改到像人说话**
 
-以 agent skill 形式提供的角色人设迭代流程：用上线同款模型批量生成场景回复，由看不到人设的 reviewer agent 盲审，定位人设中引发问题的句子并改写，循环至过线或无进步。支持标准/轻量两种模式（240 或 120 条场景/轮），通过环境变量接入任意 OpenAI 兼容接口；脚本仅依赖 Python 标准库可独立运行。README 附带两次完整实测数据并明确标注 reviewer 为模型非真人、未测多模型多角色等限制。
+一个可安装在 Claude Code、Codex 等 agent 中的 skill，用于迭代调试 AI 角色人设：用上线模型生成数百条回复，由看不到人设的 reviewer agent 盲审，定位人设中引发问题的句子并修改后循环；流程中插入真人盲测环节，支持标准/轻量两种模式，并内置新场景防过拟合检测。仓库附带完整实测数据、六个仅依赖 Python 标准库的独立脚本，以及人设写作经验文档。使用需提供角色模型的 OpenAI 兼容 API 环境变量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 盲审机制：reviewer agent 不看人设，只判「像人吗、像她吗」
-- 每轮含未见过的全新场景，防止只在调过的场景上变好
-- 支持任意 OpenAI 兼容接口（DeepSeek/OpenAI/OpenRouter/本地 Ollama）
-- 五个脚本仅依赖 Python 标准库，可脱离 agent 单独运行
+- 生成样本→盲审→改人设的循环流程，含防过拟合的新场景集
+- 内置真人盲测环节（二选一与单条判断共 40 题），支持离线网页作答
+- 六个脚本仅依赖 Python 标准库，可不通过 agent 单独运行
+- 附带一次完整实测数据（examples/ali-catcafe）与结果解读文档
 
 ## 适用场景
 
-- 给跑在社交平台上的 AI 角色账号迭代人设
-- 诊断现有人设「太 AI 味」的具体病句
-- 为聊天机器人人设改动提供可复算的评审报告
+- 给聊天机器人/角色扮演账号写或改人设，减少 AI 腔
+- 检查现有人设在大量回复中暴露的口癖与套路
+- 对比人设新旧版本，判断改动是否真的有效
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L3: **把 AI 角色的人设调到「像个人在说话」的 agent skill，Claude Code、Codex 等都能用。** 中文 | English
-> L7: 这个 skill 不帮你「写」人设。它用真正上线的那个模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再告诉你是人设里的哪一句话惹的祸。
-> L57: 它会用到扮演角色的那个模型的 API（任何 OpenAI 兼容接口都行，DeepSeek、OpenAI、OpenRouter、本地 Ollama），用三个环境变量给它：`PERSONA_BASE_URL`、`PERSONA_MOD
+> L71: 它会用到扮演角色的那个模型的 API（任何 OpenAI 兼容接口都行，DeepSeek、OpenAI、OpenRouter、本地 Ollama），用三个环境变量给它：`PERSONA_BASE_URL`、`PERSONA_MOD
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Eas00000n/persona-loop 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 75 --> 143
+    line [80, 138]
 ```
 
-2026-12-07 80 → 2026-12-08 80（+0）
+2026-12-07 80 → 2026-12-09 138（+58）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `232cc5b8d02a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0050050a9849` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Ruby 生态的文本分类 Gem，提供 Naive Bayes、LSI、k-NN、Logistic Regr
 ```mermaid
 xychart-beta
     title "cardmagic/classifier 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
     y-axis "stars" 739 --> 742
     line [741, 740, 740]
 ```
 
-2026-11-08 741 → 2026-12-08 740（-1）
+2026-11-10 741 → 2026-12-09 740（-1）
 
 
 ---

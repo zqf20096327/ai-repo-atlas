@@ -2,9 +2,9 @@
 
 ⭐ 665 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
 
-**自托管 LLM 路由器：将简单提示路由到低价模型以降低 API 成本**
+**自托管 LLM 路由器：简单提示走便宜模型以降低成本**
 
-以 OpenAI/Anthropic 兼容代理形式运行的 LLM 路由器：每次请求先由约 10ms 的嵌入分类器预测能回答该提示的最小模型，便宜模型的回答经规则启发式校验器（拒答/截断/JSON 格式失败）打分，低于 τ=0.80 阈值时自动升级到更强模型，并对每条请求对照基线计价。支持三级/N 级 YAML 路由配置、声明式级联规则热重载、agentic/推理/视觉请求检测、上下文压缩与回退链。通过 pip 安装，本地运行，API key 不离开本机；采用 PolyForm Noncommercial 许可，商用需向官方获取许可。
+本地运行的 OpenAI 兼容代理，把每个提示先路由到能可靠回答的最便宜模型，用规则启发式验证器对回答打分，低于阈值（τ=0.80）时自动升级到更强模型，并按基线记录每次请求的节省额。功能含三级路由、N 级 YAML 配置、回退链、上下文压缩、成本跟踪与流式支持。以 pip 包提供，PolyForm Noncommercial 1.0.0 许可，商用途径为同团队的托管版 Nadir。面向希望降低 API 成本的个人开发者与自托管用户。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 分类-校验-升级三段式路由，每请求约 10ms 分类开销
-- OpenAI 与 Anthropic 兼容端点，适配 Claude Code/Cursor 等 OpenAI 兼容客户端
-- 可插拔分类器与 N 级 YAML 配置，规则热重载
-- 内置成本跟踪（savings CLI）、预算告警与回退链
+- Route-Verify-Escalate 三步级联：~10ms 嵌入分类器选最小可用模型，验证不达标自动升级
+- OpenAI 兼容 drop-in 代理，兼容 Claude Code/Cursor/Codex 等客户端
+- 可插拔分类器（centroid/DistilBERT/Laya）与声明式 YAML 级联规则热加载
+- 上下文压缩、回退链、模型别名、会话持久化与成本节省 CLI
 
 ## 适用场景
 
-- 在编码会话中把简单提示交给低价模型降低 API 开销
-- 为 Claude Code/Codex 等工具提供本地 drop-in 代理
-- 需要模型故障时自动回退链保证可用性
-- 跟踪并报告每个请求相对基线的节省金额
+- 在 Claude Code/Cursor 等编码工具前接入代理，把简单提示分流到便宜模型以降低 API 开销
+- 自托管部署，API key 不离开本机，直接路由到各提供商
+- 为多模型配置设置简单/中间/复杂三级与回退链
+- 通过 savings CLI 跟踪路由节省额与预算告警
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L8:  NadirClaw routes every prompt to the cheapest model that can reliably answer, verifies the
-> L39: - **Drop-in proxy** — works with any OpenAI-compatible tool
-> L182: - **OpenAI-compatible API** — drop-in replacement for any tool that speaks the OpenAI chat completions API (`/v1/c
+> L12:  NadirClaw is the source-available, self-hosted core of Nadir (getnadir.com), the hosted LLM router built by the sa
+> L44: > **Your keys. Your models. No middleman.** NadirClaw runs locally and routes directly to providers. No third-party
+> L52: 1. **Route** — a ~10ms embedding classifier predicts the *smallest* model likely to answer and sends the prompt the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NadirRouter/NadirClaw 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 662 --> 668
-    line [663, 665, 666, 667, 666, 667, 666, 665, 665]
+    title "NadirRouter/NadirClaw 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 664 --> 668
+    line [665, 666, 667, 666, 667, 666, 665, 665]
 ```
 
-2026-11-08 663 → 2026-12-08 665（+2）
+2026-11-10 665 → 2026-12-09 665（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `4d5c3c28d9c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7041df9849b2` · [字段定义](../../DATASET.md)*

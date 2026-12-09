@@ -45,13 +45,13 @@ Chrome 扩展，在侧边栏中与 Gemini、本地 Ollama 或 OpenRouter 模型�
 
 ```mermaid
 xychart-beta
-    title "google/llm-sidebar-with-context 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-08"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    title "google/llm-sidebar-with-context 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-13", "2026-12-09"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 36]
 ```
 
-2026-11-07 33 → 2026-12-08 36（+3）
+2026-11-08 34 → 2026-12-09 36（+2）
 
 
 ---

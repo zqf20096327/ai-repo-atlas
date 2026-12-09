@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiongQvQ/-b2b-lead-hunter-skill 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-08"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    title "xiongQvQ/-b2b-lead-hunter-skill 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-08 41 → 2026-12-08 43（+2）
+2026-11-10 42 → 2026-12-09 44（+2）
 
 
 ---

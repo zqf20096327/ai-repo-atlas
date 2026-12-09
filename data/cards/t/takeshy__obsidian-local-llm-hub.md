@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
-**Obsidian 本地 AI 插件：聊天、RAG、MCP 与工作流全离线**
+**全本地 Obsidian AI 插件：本地 LLM 聊天、RAG、工作流自动化**
 
-一个 Obsidian 插件，把 LLM 聊天、RAG 索引、MCP 服务器、工作流自动化、加密与编辑历史整合进本地环境，所有请求仅指向 localhost，聊天记录与索引保存在仓库内。核心是工作流自动化：用自然语言由 AI 生成工作流计划（plan→generate→review，YAML 解析失败自动重试），并提供 23 种节点的可视化编辑器、事件触发器与快捷键。通过 Ollama/LM Studio/vLLM/AnythingLLM 等本地服务接入模型；支持 function calling 的模型可直接读写笔记。
+面向无法使用云端 API 的 Obsidian 用户的本地 AI 插件：所有 LLM 请求仅发往 localhost（Ollama/LM Studio/vLLM/AnythingLLM），聊天记录存为 vault 内 Markdown，RAG 索引为本地嵌入。核心是自然语言生成工作流（plan→generate→review 流程，无效 YAML 自动重试）、23 类节点的可视化编辑器、事件触发与快捷键。另提供流式聊天、`@` 笔记引用、Vault 工具函数调用、语音输入/朗读、MCP（stdio 子进程）与本地加密，支持与其他插件的 Dashboard/Discussion 集成。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 自然语言生成工作流，plan→review 流程带自动重试
-- 23 种节点 / 12 类别的可视化工作流编辑器
-- Vault Tools：function calling 模型直接执行 12 种笔记操作
-- RAG 索引本地保存，支持 rag-sync 节点开机同步
+- 自然语言生成/修改工作流与 agent 技能，含 plan→generate→review 与 YAML 解析错误自动重试
+- 23 种节点类型的可视化工作流编辑器，支持事件触发、快捷键与执行历史
+- 本地 RAG（rag-sync 节点、启动时同步索引）与流式聊天、`@` 笔记引用
+- Vault 工具函数调用（read_note/create_note 等 13 个）与本地语音输入/朗读
 
 ## 适用场景
 
-- 在公司禁止云端 API 的环境里用本地模型做笔记自动化
-- 用事件触发器在启动时自动同步笔记到 RAG 索引
-- 通过语音输入和朗读与本地 LLM 对话
+- 公司安全策略禁止云端 API 时在笔记中继续使用 AI 自动化
+- 用自然语言把重复笔记操作固化为可触发的工作流
+- 对整个 vault 笔记做本地 RAG 检索问答
+- 通过 function calling 让本地模型直接读写和管理笔记
 
 ## 场景标签
 
-`聊天机器人` `知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `知识库管理` `RAG` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Local LLM Hub brings the full power of Gemini Helper's workflow automation, RAG, MCP integration, and agent skills t
-> L11: Every byte stays on your machine. No API keys sent to the cloud. No vault contents uploaded anywhere. This isn't a 
+> L17: |LLM requests|`localhost` only (Ollama / LM Studio / vLLM / AnythingLLM)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "takeshy/obsidian-local-llm-hub 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09"]
     y-axis "stars" 91 --> 103
     line [92, 94, 95, 96, 97, 98, 100, 101, 102, 102]
 ```
 
-2026-11-08 92 → 2026-12-08 102（+10）
+2026-11-10 92 → 2026-12-09 102（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `28183639afc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3f555a8689b3` · [字段定义](../../DATASET.md)*

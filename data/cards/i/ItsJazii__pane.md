@@ -2,9 +2,9 @@
 
 ⭐ 97 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
 
-**Windows 托盘应用：聚合跟踪 20+ AI 订阅的用量与花费**
+**把 24 个 AI 订阅用量聚合到 Windows 托盘的追踪器**
 
-基于 Tauri v2（Rust 核心 + TypeScript UI）的 Windows 系统托盘应用，为 OpenUsage 的 Windows 移植。它读取本机各 AI CLI/编辑器已有的登录凭据文件，定期调用各厂商自己的用量接口，把 Claude、Codex、Copilot、Grok 等订阅的会话额度、周窗口、余额与重置时间汇总为一张张用量卡片；并扫描本地请求日志按模型计价，生成今日/30 天花费环形图与按消耗速率的额度预警。全部数据留在本机，无账号。安装方式为 winget、PowerShell 脚本或 .exe 安装包，另可从源码构建。
+OpenUsage 的 Windows 移植版，用 Tauri v2（Rust 核心 + TypeScript UI）实现的系统托盘应用。它读取本机已有的 CLI 登录凭据文件（如 Claude Code、Codex CLI 的 token 文件）或用户粘贴的 API key，定期调用各家厂商的用量 API，展示会话余量、周窗口重置、额度余额与消耗节奏投影，并扫描本地请求日志按实时模型价格折算今日/30 天花费。数据全部本地处理，无账号；自动更新带签名校验。安装提供 winget、PowerShell 脚本、.exe 安装包与源码构建（Node.js 20+、Rust、VS C++ Build Tools）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 支持 24 个 provider：读取各 CLI 凭据文件并调用厂商用量 API
-- 本地日志按实时模型价格计价，生成花费环形图与按模型分解
-- 多账号支持（CLAUDE_CONFIG_DIR / CODEX_HOME 分目录）
-- 基于消耗速率的额度投影预警与 Windows 通知
+- 读取本机 CLI 凭据文件自动发现已登录的 AI 工具账户，支持多账户分卡
+- 定期调用各厂商官方用量端点，带重置窗口消耗速率投影与 Windows 通知
+- 扫描本地请求日志并按实时价格表（LiteLLM / models.dev / OpenRouter 等）折算美元/token 花费
+- 提供英文/中文/俄文界面与签名自动更新
 
 ## 适用场景
 
-- 同时订阅多个 AI 编码工具时在一个托盘里查看剩余额度
-- 重置窗口结束前收到"将耗尽"预警，避免任务中断
-- 按模型统计本地 CLI 请求折算的 API 花费
+- 同时订阅多个 AI 编码工具时统一查看剩余额度与重置时间
+- 追踪各模型今日/30 天的 token 与美元消耗
+- 在额度耗尽前收到节奏告警，避免任务中断
 
 ## 场景标签
 
- · 领域:开发者工具/AI 用量监控
+ · 领域:开发者工具/AI 用量管理
 
 ## 证据(README 行号)
 
+> L5: **Pane tracker: all your AI plans and subscriptions in one Windows tray.**
 > L11: Pane is the OpenUsage port for Windows: a free
-> L154: ## Providers (24 and counting)
-> L156: |Provider|How Pane connects|
+> L112: **2. Asking the vendors.** Every few minutes, each provider's token is sent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ItsJazii/pane 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 86 --> 98
-    line [87, 88, 89, 91, 93, 92, 93, 94, 96, 97, 97]
+    title "ItsJazii/pane 星数(近 10 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 87 --> 98
+    line [88, 89, 91, 93, 92, 93, 94, 96, 97, 97]
 ```
 
-2026-11-08 87 → 2026-12-08 97（+10）
+2026-11-10 88 → 2026-12-09 97（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `25ee37802643` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ce014bff274b` · [字段定义](../../DATASET.md)*

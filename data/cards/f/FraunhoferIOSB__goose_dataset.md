@@ -45,12 +45,12 @@ GOOSE（German Outdoor and Offroad Dataset）是面向非结构化越野环境�
 ```mermaid
 xychart-beta
     title "FraunhoferIOSB/goose_dataset 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-12-02", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-26", "2026-12-02", "2026-12-09"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-11-08 24 → 2026-12-08 26（+2）
+2026-11-10 24 → 2026-12-09 26（+2）
 
 
 ---

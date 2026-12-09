@@ -45,13 +45,13 @@ NVIDIA AI Workbench 的示例项目：在 RAG 上叠加 agent 层，先判断上
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/workbench-example-agentic-rag 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 173 --> 179
-    line [174, 177, 178, 178]
+    title "NVIDIA/workbench-example-agentic-rag 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 176 --> 179
+    line [177, 178, 178]
 ```
 
-2026-11-07 174 → 2026-12-08 178（+4）
+2026-11-08 177 → 2026-12-09 178（+1）
 
 
 ---

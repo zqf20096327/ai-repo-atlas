@@ -47,12 +47,12 @@ Tauri 2 + Vue 3 构建的 macOS/Windows 桌面应用，覆盖语音→文字与�
 ```mermaid
 xychart-beta
     title "xuyungit/VoiceX 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 20 --> 25
+    line [21, 24]
 ```
 
-2026-11-08 21 → 2026-12-08 21（+0）
+2026-11-10 21 → 2026-12-09 24（+3）
 
 
 ---

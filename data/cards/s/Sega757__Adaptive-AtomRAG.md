@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sega757/Adaptive-AtomRAG 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    title "Sega757/Adaptive-AtomRAG 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-11-08 85 → 2026-12-08 86（+1）
+2026-11-10 86 → 2026-12-09 86（+0）
 
 
 ---

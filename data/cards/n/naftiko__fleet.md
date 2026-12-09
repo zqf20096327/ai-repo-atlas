@@ -46,12 +46,12 @@ Naftiko Fleet 是面向开发者、团队和企业的 Spec-Driven Integration �
 ```mermaid
 xychart-beta
     title "naftiko/fleet 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

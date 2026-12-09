@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tensorflow/tfjs-wechat 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 576 --> 579
-    line [578, 577, 577]
+    title "tensorflow/tfjs-wechat 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 576 --> 578
+    line [577, 577]
 ```
 
-2026-11-08 578 → 2026-12-08 577（-1）
+2026-11-10 577 → 2026-12-09 577（+0）
 
 
 ---

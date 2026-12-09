@@ -1,10 +1,10 @@
 # AppitStudio/awesome-jev
 
-⭐ 118 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护 · 中文 README
+⭐ 118 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
 
-**Jev 类型化决策模型的开源资源与示例目录**
+**Jev 类型化决策模型的资源目录与可运行示例清单**
 
-独立社区目录，收录使用 TypeSafe 的 Jev（System One）决策模型的应用、开发者资源与可运行示例。提供 awesome-jev-guide 编码代理技能（npx 安装），用自然语言引导选择示例、适配项目或搭建入门工程；含离线示例（无需账号/API key）。列出官方 SDK（JavaScript/Python）、HTTP API 参考及按字母排序的社区项目清单，每项标注开源状态、许可与 BYOK 信息。
+由社区维护的 Jev 资源聚合目录。Jev 是 TypeSafe 的 System One 决策模型：输入状态与带类型的问题，返回选项、分数与概率。目录收录使用 Jev 的应用、开发者资源与离线示例工作流，提供 npx 安装的 coding agent 引导技能（无需 API key 即可跑离线示例），并列出官方 SDK（JavaScript/Python）、HTTP API 文档与社区项目页面，每个项目页含用例、安装、限制与验证范围说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- npx skills add 安装 awesome-jev-guide 编码代理技能（Node.js 22+）
-- 提供离线示例运行路径，无需账号或 API key
-- 官方 JavaScript/Python SDK 与 HTTP API 参考链接
-- 社区项目清单逐项标注开源状态、许可与 BYOK
+- 收集使用 Jev 的社区应用并附项目页与验证范围说明
+- 提供 npx skills add 安装的 coding agent 引导技能
+- 离线示例使用合成 mock 响应，无需账号与 API key
+- 列出官方 JavaScript/Python SDK 与 HTTP API 参考
 
 ## 适用场景
 
-- 查找基于 Jev 决策模型构建的应用与工具参考
-- 让编码代理引导我选示例并搭一个 Jev 入门工程
-- 离线跑通示例后再配置 API key 接入线上
+- 为我的工作流找基于 Jev 的决策模式与入门示例
+- 在不注册账号的情况下先跑通离线示例理解 Jev
+- 浏览社区里哪些应用用 Jev 做分类/打分/路由
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
+> L61: - Introduction - Understand Jev's state-and-questions interface and its three decision primitives.
 > L79: The community knowledge base turns credited articles into original implementation guides with source links, project
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AppitStudio/awesome-jev 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-12-02", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 111 --> 119
-    line [112, 113, 114, 115, 116, 117, 118, 118]
+    title "AppitStudio/awesome-jev 星数(近 7 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-12-02", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 112 --> 119
+    line [113, 114, 115, 116, 117, 118, 118]
 ```
 
-2026-11-08 112 → 2026-12-08 118（+6）
+2026-11-10 113 → 2026-12-09 118（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b80c2164a133` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7bbbe48ce771` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HemantKArya/Melodfy) · [官网](https://melodfy.bloomeex.org) · 个人维护
 
-**给音乐制作者的本地钢琴录音转 MIDI 桌面应用**
+**本地运行的 AI 钢琴录音转 MIDI 桌面工具**
 
-基于自研 melodfy_v2 ONNX 引擎（HCQT 前端 + PhaseConformerRoPE + 偏移精修头）的跨平台桌面应用，用 PySide6/Qt 构建，将独奏钢琴录音转录为 MIDI 文件，全程本地推理，无需 PyTorch 与外部 FFmpeg。音频解码经 libsndfile 与 pedalboard 支持多种格式；提供拖放批量队列、三个声学预设、Onset/Sustain 阈值调节与 CC64 踏板导出。发布版捆绑 25MB INT8 模型，FP32 模型从 Hugging Face 自动下载。
+跨平台桌面应用，使用自研 melodfy_v3 ONNX 引擎（纯 NumPy 前端 + ONNX Runtime，可选 CUDA/DirectML/CoreML/ROCm/WebGPU/CPU 执行），将独奏与真实环境钢琴录音转录为 MIDI 文件，全程本地推理、不依赖 PyTorch 与外部 FFmpeg。支持拖放批量转录、ONset/Sustain 阈值调节、CC64 踏板导出，内置 36MB INT8 模型并可从 Hugging Face 自动下载 89MB FP32 模型。提供各平台安装包与源码运行方式，GPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 自研 melodfy_v2 ONNX 引擎本地推理，零 PyTorch、无外部 FFmpeg
-- 支持 CUDA/DirectML/CoreML/ROCm/WebGPU/多核 CPU 执行后端
-- 并行批量队列转录，实时进度与可取消
-- INT8（25MB 默认）与 FP32（61MB）模型可切换
+- 自研 melodfy_v3 ONNX 引擎，零 PyTorch、无外部 FFmpeg，完全本地推理
+- 支持 .wav/.mp3/.flac/.ogg/.opus/.m4a/.aac/.aiff 输入解码
+- 并行批量队列转录，含进度显示与取消
+- INT8（36MB）与 FP32（89MB）双模型可选
 
 ## 适用场景
 
 - 把钢琴录音转成可在 DAW 中编辑的 MIDI
-- 批量转录整个文件夹的钢琴音频
-- 离线环境下使用捆绑 INT8 模型进行转录
+- 批量转录多首钢琴曲目
+- 无 GPU 环境下用 CPU 本地做钢琴转录
 
 ## 场景标签
 
- · 领域:音频/音乐工具
+ · 领域:音乐/音频工具
 
 ## 证据(README 行号)
 
-> L5: **Free AI Piano-to-MIDI Converter — On-Device & Cross-Platform**
-> L15: **Melodfy✨** is a lightweight, cross-platform desktop application powered by the custom **`melodfy_v2`** ONNX engin
-> L21: - **Custom `melodfy_v2` ONNX Engine:** Runs natively on ONNX Runtime (`CUDA`, `DirectML`, `CoreML`, `ROCm`, `WebGPU
+> L15: **Melodfy✨** is a lightweight, cross-platform desktop application powered by the custom **`melodfy_v3`** ONNX engin
+> L21: - **Custom `melodfy_v3` ONNX Engine:** Pure-NumPy `24 kHz` Log-Mel dB frontend (`~493x` RTF) paired with ONNX Runti
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HemantKArya/Melodfy 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 133 --> 136
-    line [134, 135, 135]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 133 --> 137
+    line [134, 135, 136]
 ```
 
-2026-12-02 134 → 2026-12-08 135（+1）
+2026-12-02 134 → 2026-12-09 136（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2a7bacd8ceb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `18446ec9c0cc` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ VideoDB 官方 Cookbook 仓库，收录以 Python 为主的示例代码与快速
 ```mermaid
 xychart-beta
     title "video-db/videodb-cookbook 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 37（+0）
 
 
 ---

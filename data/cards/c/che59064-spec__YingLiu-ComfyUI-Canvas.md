@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "che59064-spec/YingLiu-ComfyUI-Canvas 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-05", "2026-12-09"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-08 4（+0）
+2026-12-05 4 → 2026-12-09 4（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smartlegionlab/melody-generator-neural-network 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-08"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-09"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-30 3 → 2026-12-08 4（+1）
+2026-11-30 3 → 2026-12-09 4（+1）
 
 
 ---

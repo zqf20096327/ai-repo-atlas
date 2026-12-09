@@ -45,12 +45,12 @@ OpenLLM Europe 社区维护的欧洲开源 LLM 项目目录，覆盖基金会模
 ```mermaid
 xychart-beta
     title "OpenLLM-Europe/European-OpenLLM-Projects 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-08 74 → 2026-12-08 74（+0）
+2026-11-10 74 → 2026-12-09 74（+0）
 
 
 ---

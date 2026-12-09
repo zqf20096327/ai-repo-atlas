@@ -44,13 +44,13 @@ Session Relay 通过 /share 与 /pickup 命令在 Claude Code、Codex、OpenCode
 
 ```mermaid
 xychart-beta
-    title "Ryrahul/session-relay 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 9, 10, 11, 11]
+    title "Ryrahul/session-relay 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-12-02", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11, 11]
 ```
 
-2026-11-08 7 → 2026-12-08 11（+4）
+2026-11-10 8 → 2026-12-09 11（+3）
 
 
 ---

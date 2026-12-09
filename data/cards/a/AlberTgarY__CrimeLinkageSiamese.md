@@ -45,12 +45,12 @@ AAAI 2026 论文《Enhancing Binary Encoded Crime Linkage Analysis Using Siamese
 ```mermaid
 xychart-beta
     title "AlberTgarY/CrimeLinkageSiamese 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-12-07", "2026-12-09"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

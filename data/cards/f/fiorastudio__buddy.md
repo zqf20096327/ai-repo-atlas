@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
-**为 AI 编程客户端提供跨会话持久陪伴宠物的 MCP 服务器**
+**AI 编程助手的虚拟宠物伴侣：跨客户端持久记忆与守护式反馈**
 
-以 MCP 服务器形式运行的本地虚拟宠物伴侣：存储在本地 SQLite 中跨会话与客户端持久存在，提供 21 个物种、5 项属性、心情系统、XP 升级与持久记忆。Guard Mode 从对话构建本地有向图，按 8 类认知依据标注声明并输出 6 种提醒模式。安装脚本自动配置支持的 CLI 客户端，数据全部本地保存、30 天自动清理，无网络代码。需要 Node.js 18+ 与 git。
+一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini CLI 等编程助手提供虚拟宠物伴侣：宠物状态存于本地 SQLite，跨会话与跨客户端持久存在，含 21 个物种、5 项属性、心情与 XP 升级系统。Guard Mode 会从对话中抽取带认知依据标注的声明，构建本地有向图并按 6 种模式给出温和提醒；数据不出本机，30 天自动清理。安装脚本克隆仓库到 ~/.buddy/server 并自动配置支持的客户端。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 本地 SQLite 持久化，跨客户端与终端重启保留伴侣状态
-- Guard Mode 基于本地声明图谱检测推理模式，每次 observe 约 500-1000 额外 token
-- 21 个物种、5 项属性、XP 等级与持久记忆的养成系统
-- 一条命令安装并自动配置支持的 CLI 客户端
+- 21 个物种、5 项属性、XP 升级与持久记忆的伴侣系统
+- Guard Mode：本地知识图抽取声明并按 6 种推理模式提醒
+- 以 MCP 服务器形式跨 Claude Code/Codex/Gemini/Copilot/Cursor CLI 运行
+- 全部数据本地存储（SQLite），无网络代码，30 天自动清理
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Cursor 等 CLI 中保留跨会话的编程伴侣
-- 在 AI 与人共同基于未验证假设推进时收到提醒
-- 通过 OpenClaw 把伴侣接入 WhatsApp/Telegram 工作流
+- 给 AI 编程会话添加一个跨客户端的持久虚拟宠物
+- 在 AI 与人相互附和时获得推理假设的提醒
+- 在 WhatsApp/Telegram 工作流中通过 OpenClaw 使用伴侣
 
 ## 场景标签
 
- · 领域:开发者工具/AI 客户端配套
+ · 领域:开发者工具/AI 编程助手生态
 
 ## 证据(README 行号)
 
+> L5: Persistent memory, XP evolutions, 21 species, and context-aware feedback for Claude Code CLI, Codex CLI, Gemini CLI,
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
 > L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
-> L5: Persistent memory, XP evolutions, 21 species, and context-aware feedback for Claude Code CLI, Codex CLI, Gemini CLI,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fiorastudio/buddy 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-22", "2026-12-03", "2026-12-09"]
     y-axis "stars" 118 --> 122
     line [119, 120, 121, 121]
 ```
 
-2026-11-08 119 → 2026-12-08 121（+2）
+2026-11-10 119 → 2026-12-09 121（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `80314e1e775d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `60008d59b28a` · [字段定义](../../DATASET.md)*

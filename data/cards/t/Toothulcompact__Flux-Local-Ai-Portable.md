@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Toothulcompact/Flux-Local-Ai-Portable 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 92 --> 113
+    line [93, 112]
 ```
 
-2026-12-07 93 → 2026-12-08 93（+0）
+2026-12-07 93 → 2026-12-09 112（+19）
 
 
 ---

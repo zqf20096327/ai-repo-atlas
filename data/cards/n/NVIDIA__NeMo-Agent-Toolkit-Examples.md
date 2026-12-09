@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/NeMo-Agent-Toolkit-Examples 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    title "NVIDIA/NeMo-Agent-Toolkit-Examples 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-11-07 32 → 2026-12-08 35（+3）
+2026-11-08 33 → 2026-12-09 35（+2）
 
 
 ---

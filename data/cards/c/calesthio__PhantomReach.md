@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "calesthio/PhantomReach 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    title "calesthio/PhantomReach 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
 ```
 
-2026-11-08 76 → 2026-12-08 77（+1）
+2026-11-10 77 → 2026-12-09 77（+0）
 
 
 ---

@@ -1,16 +1,16 @@
 # DearVa/LiveMarkdown.Avalonia
 
-⭐ 189 · C# · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
+⭐ 189 · C# · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护
 
-**给 Avalonia 应用提供 Markdown 实时流式渲染的 UI 组件库**
+**面向 LLM 流式输出的 Avalonia 实时 Markdown 渲染控件库**
 
-面向 Avalonia 桌面应用的 Markdown 渲染库，以 NuGet 包分发，核心是可嵌入 XAML 的 MarkdownRenderer 控件与 ObservableStringBuilder 流式构建 API——内容变更触发增量更新可视树而非整篇重渲染，并提供流式文本渐入动画选项。支持表格、代码高亮（TextMateSharp）、可选中文本、搜索高亮、异步图片加载与缓存；LaTeX、SVG、Mermaid 图表通过可选子包启用。定位场景是显示大模型流式输出的应用界面，安装需 .NET 8/10/11 与 Avalonia 12。
+为 Avalonia 应用提供 Markdown 渲染控件，通过 ObservableStringBuilder 的变更事件增量更新可视化树，面向需要动态更新文本的场景，尤其是流式接收大模型输出的应用。基于 Markdig 解析，通过可选 NuGet 包扩展 LaTeX（RaTeX）、SVG 与 Mermaid 图表渲染；支持代码高亮（TextMateSharp）、表格、图片异步加载与缓存、文本搜索高亮及流式文字淡入动画。库本身不含模型调用，AI 相关性体现在其目标用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 基于 Markdig 的增量式实时渲染，针对流式输出场景设计
-- LaTeX（RaTeX）、SVG、Mermaid 图表渲染以可选 NuGet 子包提供
-- 支持 TextMateSharp 代码高亮、跨元素文本选择与搜索高亮
-- 图片异步加载，带内存/文件缓存及 HTTP 新鲜度头校验
+- 增量式实时渲染，适配流式接收大模型输出的场景
+- 可选扩展包支持 LaTeX 数学公式与 Mermaid 图表（流程图/时序图/类图等）
+- 图片异步加载，支持内存/文件缓存与 HTTP 新鲜度头
+- 可扩展的 Markdown 管线：注册自定义节点与生命周期钩子
 
 ## 适用场景
 
-- 开发 AI 聊天客户端时渲染大模型流式返回的 Markdown 回复
-- 桌面应用内实时展示动态更新的 Markdown 文档
-- 在 Avalonia 应用中渲染含数学公式与 Mermaid 图的内容
+- 在聊天应用中实时渲染 AI 流式返回的 Markdown 回复
+- 桌面应用中展示含公式、图表、代码高亮的技术文档
+- 需要文本可选、可搜索的 Markdown 查看界面
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:开发工具/UI 组件
 
 ## 证据(README 行号)
 
-> L5: **High performance, real-time Markdown renderer for AI/LLM**
 > L18: `LiveMarkdown.Avalonia` is a High-performance Markdown viewer for Avalonia applications.
+> L19: It supports **real-time rendering** of Markdown content, so it's ideal for applications that require dynamic text
 > L20: updating, **especially when streaming large model outputs**.
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "DearVa/LiveMarkdown.Avalonia 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09"]
     y-axis "stars" 182 --> 190
     line [183, 185, 186, 187, 188, 189, 189]
 ```
 
-2026-11-08 183 → 2026-12-08 189（+6）
+2026-11-10 183 → 2026-12-09 189（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `0616aa815146` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `27ce5d9d23bb` · [字段定义](../../DATASET.md)*

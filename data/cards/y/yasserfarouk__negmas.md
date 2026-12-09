@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yasserfarouk/negmas 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    title "yasserfarouk/negmas 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
 ```
 
-2026-11-08 103 → 2026-12-08 104（+1）
+2026-11-10 104 → 2026-12-09 104（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 1,321 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Capsize-Games/airunner) · 组织维护
 
-**面向应用的离线推理服务：LLM对话、绘图、语音与工作流**
+**面向其他应用的无头离线推理服务：模型运行时与 HTTP/WebSocket API**
 
-本仓库是无头（headless）推理服务，提供模型 worker、运行时编排、持久化与 HTTP/WebSocket API，供其他应用接入；Qt 桌面应用与付费桌面商店已退役。仓库内含 services（FastAPI 路由与守护进程）、native（llama.cpp 与 whisper.cpp sidecar 构建发布）等包。安装依赖 Python 3.13+，Linux CUDA profile 固定 CUDA 12.9 PyTorch；部分 extras 因 PyPI 发布暂停需从 GitHub release wheel 或 Docker Compose 获取。
+由 Capsize LLC 维护的 Apache-2.0 无头推理服务，为其他应用提供模型 worker、运行时编排、持久化与 HTTP/WebSocket API，覆盖 LLM 聊天、语音转写/合成与图像生成负载；原先的 Qt 桌面应用与付费桌面商店已退役。通过 llama.cpp 与 whisper.cpp 原生 sidecar 运行本地模型，以 Python extras（core/llm-native/stt-native/art-python/tts-python 等）划分服务组件，提供 uv 可编辑安装与 Docker Compose 发布镜像，绑定 127.0.0.1:8080 并默认要求 API key。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供 LLM、STT、art、TTS 的 headless 运行时 extras 聚合
-- llama.cpp 与 whisper.cpp 以原生 sidecar 形式构建发布
-- Docker Compose 提供开发与发布镜像两种构建方式
-- 非回环地址绑定默认要求 AIRUNNER_API_KEY 认证
+- 无头服务形态：FastAPI 路由、运行时编排、下载与持久化
+- llama.cpp 与 whisper.cpp 原生 sidecar 的构建与发布
+- Python 3.13+，ML extras 固定 CUDA 12.9 PyTorch 轮子
+- Docker Compose 提供 ghcr.io 发布镜像，默认仅绑定回环地址
 
 ## 适用场景
 
-- 为本地应用提供离线的 LLM 对话与语音服务后端
-- 在内网隔离环境中部署推理 API 服务
-- 通过 sidecar 运行本地语音识别与 TTS 能力
+- 为本地桌面或 Web 应用提供自托管的 LLM/语音/图像推理后端
+- 在离线或隐私敏感环境中部署模型推理服务
+- 通过 systemd 与 Docker Compose 做服务化部署
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `语音合成` `语音识别` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "Capsize-Games/airunner 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-08"]
+    title "Capsize-Games/airunner 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
     y-axis "stars" 1316 --> 1322
-    line [1318, 1317, 1318, 1319, 1318, 1317, 1318, 1320, 1321, 1321]
+    line [1317, 1318, 1319, 1318, 1317, 1318, 1320, 1321, 1321]
 ```
 
-2026-11-08 1,318 → 2026-12-08 1,321（+3）
+2026-11-10 1,317 → 2026-12-09 1,321（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `88db96cf73fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `05285c063583` · [字段定义](../../DATASET.md)*

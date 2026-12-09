@@ -44,12 +44,12 @@ ICCV 2025 论文 Consistency Trajectory Matching for One-Step Generative Super-R
 ```mermaid
 xychart-beta
     title "CVL-UESTC/CTMSR 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-08 60 → 2026-12-08 60（+0）
+2026-11-10 60 → 2026-12-09 60（+0）
 
 
 ---

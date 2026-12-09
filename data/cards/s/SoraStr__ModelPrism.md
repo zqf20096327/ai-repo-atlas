@@ -47,12 +47,12 @@ ModelPrism 是构建在 HuePrint 方法之上的无状态 Web 应用：通过 RG
 ```mermaid
 xychart-beta
     title "SoraStr/ModelPrism 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
 ```
 
-2026-12-07 4 → 2026-12-08 4（+0）
+2026-12-07 4 → 2026-12-09 7（+3）
 
 
 ---

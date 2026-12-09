@@ -46,12 +46,12 @@ DSHD 是一个独立的打包与分发项目，将 DeepSeek Harness Desktop 以 
 ```mermaid
 xychart-beta
     title "openviewmobile/dshd-linux 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-08 3（+0）
+2026-12-04 3 → 2026-12-09 3（+0）
 
 
 ---

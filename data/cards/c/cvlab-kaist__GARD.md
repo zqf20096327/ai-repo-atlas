@@ -45,12 +45,12 @@ KAIST AI 与 Samsung Electronics 合作的论文官方实现：GARD 在前馈 3D
 ```mermaid
 xychart-beta
     title "cvlab-kaist/GARD 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-08 56 → 2026-12-08 56（+0）
+2026-11-10 56 → 2026-12-09 56（+0）
 
 
 ---

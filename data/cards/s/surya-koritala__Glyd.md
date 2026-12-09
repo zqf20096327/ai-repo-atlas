@@ -2,9 +2,9 @@
 
 ⭐ 186 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
-**面向开发者的高效开源 LLM 推理引擎，支持无损 GPU 压缩**
+**单程序推理引擎：压缩后运行开放权重 LLM，兼容多 API**
 
-使用 Rust 和自研 CUDA kernels 构建的 LLM 开源推理引擎。其特点是对模型权重进行无损（或可控的有损）压缩，将模型规划至可用的 GPU、RAM 和磁盘上，并提供兼容 OpenAI、Anthropic 和 Ollama 的 API 服务。支持单程序运行，无需 Python 环境。提供从笔记本 GPU 到多 GPU 服务器等多种硬件支持。开发者可以通过 shell 脚本在 Linux 和 Windows 上安装。适用于需要服务开源 LLM 的开发者。支持多种模型系列和结构化输出。
+用 Rust 编写、自带 CUDA kernel 的开放权重 LLM 推理引擎：对模型权重做无损或有损压缩（5 个级别），按本机 GPU/RAM/磁盘规划模型部署，通过 OpenAI/Anthropic/Ollama 兼容 API 提供服务，终端聊天或 HTTP 访问。支持多 GPU 分层与多机组网（Beta），识别模型家族而非单个模型，可读取 Hub 与 GGUF/AWQ/GPTQ 等格式。核心安装走脚本安装器；从源码构建需 CUDA toolkit 12.8+。Windows 版为预览，AMD 与纯 CPU 后端为开发/慢速状态。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 Rust 的自研 CUDA kernels，无需 Python 依赖
-- 支持无损及可调有损压缩（5 个等级），自动规划模型至可用硬件
-- 提供 OpenAI、Anthropic 及 Ollama 兼容 API
-- 支持多 GPU 及多机器分布式部署（Beta）
+- 5 个压缩级别（penguin 无损至 hummingbird 2-3 bit MoE 专家压缩），planner 自动选择适配级别
+- 提供 OpenAI、Anthropic、Ollama 三种兼容 API 与结构化输出（GPU 端约束解码）
+- 按模型家族支持：识别 config.json，支持 Gemma/Qwen/Llama/Mistral/DeepSeek 等 40+ 家族
+- 单机多 GPU 分层部署、Starlings 多机运行（Beta）、Prometheus 指标与 OpenTelemetry 追踪
 
 ## 适用场景
 
-- 在显存受限的本地 GPU 上运行压缩后的开源 LLM
-- 构建兼容 OpenAI/Anthropic/Ollama 的推理服务端点
-- 跨多 GPU 和多机器部署大模型推理集群
+- 在笔记本 GPU 上压缩运行大模型而不写 Python
+- 为 LangChain/Open WebUI/Continue 等工具提供本地 OpenAI 兼容 API
+- 多 GPU 或多机服务器上部署同一模型并监控运行状态
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L20: Glyd is an open-source inference engine for large language models, written in Rust with its own CUDA kernels. It
 > L22: and disk you have, and serves it with OpenAI-, Anthropic- and Ollama-compatible APIs. One program, no Python.
-> L136: |APIs|OpenAI (Chat Completions, Responses), Anthropic Messages, Ollama|
+> L138: |APIs|OpenAI (Chat Completions, Responses), Anthropic Messages, Ollama|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "surya-koritala/Glyd 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 184 --> 213
-    line [211, 200, 190, 187, 186, 187, 187]
+    title "surya-koritala/Glyd 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 185 --> 201
+    line [200, 190, 187, 186, 187, 186]
 ```
 
-2026-11-08 211 → 2026-12-08 187（-24）
+2026-11-10 200 → 2026-12-09 186（-14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d9f13539ebec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `757ad0c6d748` · [字段定义](../../DATASET.md)*

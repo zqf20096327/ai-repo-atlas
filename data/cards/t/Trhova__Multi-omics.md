@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Trhova/Multi-omics 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    title "Trhova/Multi-omics 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 96 --> 98
+    line [97, 97]
 ```
 
-2026-11-08 96 → 2026-12-08 97（+1）
+2026-11-10 97 → 2026-12-09 97（+0）
 
 
 ---

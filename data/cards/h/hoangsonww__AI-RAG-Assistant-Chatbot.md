@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hoangsonww/AI-RAG-Assistant-Chatbot 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 50 --> 56
-    line [51, 52, 53, 55, 55]
+    title "hoangsonww/AI-RAG-Assistant-Chatbot 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 55, 55]
 ```
 
-2026-11-08 51 → 2026-12-08 55（+4）
+2026-11-10 52 → 2026-12-09 55（+3）
 
 
 ---

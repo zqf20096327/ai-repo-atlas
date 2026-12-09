@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TokenHungryMash/personalized-travel-guide-skill 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 79 --> 85
-    line [80, 81, 82, 83, 84, 84]
+    title "TokenHungryMash/personalized-travel-guide-skill 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84, 84]
 ```
 
-2026-11-08 80 → 2026-12-08 84（+4）
+2026-11-10 81 → 2026-12-09 84（+3）
 
 
 ---

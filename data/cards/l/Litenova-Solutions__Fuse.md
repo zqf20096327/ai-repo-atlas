@@ -46,12 +46,12 @@ Fuse 面向使用 AI 编码 agent 的 .NET 开发者：它把解决方案常驻�
 ```mermaid
 xychart-beta
     title "Litenova-Solutions/Fuse 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 38（+1）
 
 
 ---

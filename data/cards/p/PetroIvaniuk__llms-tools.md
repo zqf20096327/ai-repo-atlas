@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PetroIvaniuk/llms-tools 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 329 --> 332
-    line [330, 331, 331]
+    title "PetroIvaniuk/llms-tools 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 330 --> 332
+    line [331, 331]
 ```
 
-2026-11-08 330 → 2026-12-08 331（+1）
+2026-11-10 331 → 2026-12-09 331（+0）
 
 
 ---

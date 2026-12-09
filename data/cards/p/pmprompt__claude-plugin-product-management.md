@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "pmprompt/claude-plugin-product-management 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-30", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 56 --> 62
-    line [57, 58, 59, 60, 61, 61]
+    title "pmprompt/claude-plugin-product-management 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-30", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 60, 61, 61]
 ```
 
-2026-11-08 57 → 2026-12-08 61（+4）
+2026-11-10 58 → 2026-12-09 61（+3）
 
 
 ---

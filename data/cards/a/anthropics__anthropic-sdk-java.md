@@ -4,7 +4,7 @@
 
 **Java 应用接入 Claude API 的官方 SDK**
 
-Anthropic 官方发布的 Java SDK，通过 Maven Central 分发，使 Java 应用可调用 Claude API。提供 AnthropicClient 与基于 OkHttp 的客户端实现，消息通过 Message 模型表示。支持 Gradle 与 Maven 两种依赖引入方式，运行要求 Java 8 及以上。完整文档位于 platform.claude.com。项目采用 Apache License 2.0 许可，变更前的旧版本及此前的第三方贡献保留 MIT 许可。
+Anthropic 官方的 Java SDK，通过 Maven Central 分发，提供从 Java 应用调用 Claude API 的客户端。提供同步与异步客户端（含基于 OkHttp 的 AnthropicOkHttpClient）、消息模型类等 API 封装。要求 Java 8 及以上。文档位于 platform.claude.com。许可证为 Apache 2.0，早期版本及此前合并的第三方贡献保留 MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Anthropic 官方发布的 Java SDK，通过 Maven Central 分发，使 Java 应�
 
 ## 能力要点
 
-- 官方 Java SDK，经 Maven Central 分发
-- 提供同步与 OkHttp 客户端接入 Claude API
-- Gradle 与 Maven 两种安装方式
-- Apache 2.0 许可，旧版本保留 MIT
+- 通过 Gradle 或 Maven 依赖引入（com.anthropic:anthropic-java）
+- 提供 AnthropicClient 与基于 OkHttp 的客户端实现
+- 要求 Java 8+，发布于 Maven Central
+- Apache 2.0 许可，历史版本保留 MIT 许可
 
 ## 适用场景
 
-- 在 Java 后端服务中调用 Claude API
-- 将 Claude 消息能力集成到现有 Java 应用
-- 以类型化 Message 模型处理 API 响应
+- 在 Java 后端服务中调用 Claude API 生成文本
+- 为现有 Java 应用添加大模型消息交互能力
 
 ## 场景标签
 
@@ -38,20 +37,20 @@ Anthropic 官方发布的 Java SDK，通过 Maven Central 分发，使 Java 应�
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Java provides access to the Claude API from Java applications.
-> L40: Java 8+
+> L31: ```java
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-java 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 390 --> 397
-    line [391, 392, 394, 393, 392, 393, 391, 392, 394, 396, 396]
+    title "anthropics/anthropic-sdk-java 星数(近 10 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 390 --> 398
+    line [392, 394, 393, 392, 393, 391, 392, 394, 396, 397]
 ```
 
-2026-11-08 391 → 2026-12-08 396（+5）
+2026-11-10 392 → 2026-12-09 397（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `63f0c828748b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `aa8909823dbc` · [字段定义](../../DATASET.md)*

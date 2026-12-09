@@ -45,12 +45,12 @@ Esri 维护的 Cookiecutter 模板，用于生成结合地理学与数据科学�
 ```mermaid
 xychart-beta
     title "Esri/cookiecutter-spatial-data-science 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-08 42 → 2026-12-08 42（+0）
+2026-11-10 42 → 2026-12-09 42（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shinshin86/comfy-agent 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    title "shinshin86/comfy-agent 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-08 21 → 2026-12-08 23（+2）
+2026-11-10 23 → 2026-12-09 24（+1）
 
 
 ---

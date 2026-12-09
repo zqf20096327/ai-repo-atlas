@@ -2,9 +2,9 @@
 
 ⭐ 140 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kaist-ina/BWA-MEME) · [官网](https://ina.kaist.ac.kr/projects/bwa-meme/) · 组织维护
 
-**用学习索引加速的 BWA-MEM2 等价 DNA 序列比对工具**
+**面向 NGS 测序用户的 CPU 端 DNA 短读比对加速工具**
 
-KAIST 团队开发的短读段序列比对工具：以学习索引（P-RMI）替代 FM-index 实现种子定位，端到端比对吞吐量较 BWA-MEM2 提升最高 1.4 倍，输出与 BWA-MEM2/bwa mem 0.7.17 相同的 SAM 文件，仅需在命令中加 -7 选项即可替换使用。面向 CPU-only 环境，无需专用硬件；索引内存 38GB 起步（全加速人类基因组 WGS 建议 140-192GB），提供 hg37/hg38 预训练模型下载。安装支持 Bioconda 或源码编译（需 libz、cmake）。
+用学习型索引（Learned-index/P-RMI）替换 BWA-MEM2 的 FM-index 播种模块的比对工具，生成与 BWA-MEM2 及 bwa mem 0.7.17 相同的 SAM 输出。面向在 CPU-only 机器上使用 BWA-MEM/BWA-MEM2 的用户，通过添加 -7 单个选项即可部署，播种吞吐量最高 3.32 倍、端到端比对吞吐量最高 1.4 倍，无需 GPU/FPGA 等专用硬件。限制：索引至少需 38GB 内存（完整加速建议 140-192GB RAM），高吞吐流水线中瓶颈可能转移到 samtools 排序，需配合 mbuffer 等做流水线调整。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ KAIST 团队开发的短读段序列比对工具：以学习索引（P-RMI）替
 
 ## 能力要点
 
-- 学习索引（P-RMI）种子定位，吞吐量较 BWA-MEM2 最高提升 3.32 倍
-- 生成与 BWA-MEM2/bwa mem 0.7.17 相同的 SAM 输出，加 -7 选项即可替换
-- CPU-only 运行，无需 GPU/FPGA 等专用硬件
-- 提供 hg37/hg38 预训练 P-RMI 模型与索引下载
+- 生成与 BWA-MEM2 及 bwa mem 0.7.17 相同的 SAM 输出
+- 播种模块采用 Learned-index（P-RMI），无需专用硬件
+- 提供 Bioconda 安装与源码编译两种方式，并提供预训练模型与索引下载
+- 支持 38GB 至 128GB 内存规模的索引模式切换
 
 ## 适用场景
 
-- 在 CPU-only 服务器上运行人类基因组 WGS 比对
-- 以低成本搭建高吞吐 NGS 比对集群
-- 替换现有 BWA-MEM2 流程且保持 SAM 输出一致
+- 在 CPU-only 服务器上对人类参考基因组做全基因组测序比对
+- 搭建低成本高吞吐的 NGS 比对集群
+- 以替换选项方式接入现有 BWA-MEM2 流水线而不改变比对结果
 
 ## 场景标签
 
- · 领域:生物信息学/基因组学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # BWA-MEME: BWA-MEM emulated with a machine learning approach
 > L32: #### The seeding module of BWA-MEME uses Learned-index. This results in 3.32x higher seeding throughput compared to
+> L150: > **Youngmok Jung, Dongsu Han, BWA-MEME: BWA-MEM emulated with a machine learning approach, Bioinformatics, Volume
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kaist-ina/BWA-MEME 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-26", "2026-12-04", "2026-12-09"]
     y-axis "stars" 137 --> 141
     line [138, 139, 140, 140]
 ```
 
-2026-11-08 138 → 2026-12-08 140（+2）
+2026-11-10 138 → 2026-12-09 140（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `1d5a671c4eaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6614e77bf76b` · [字段定义](../../DATASET.md)*

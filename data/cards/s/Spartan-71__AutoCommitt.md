@@ -46,12 +46,12 @@ AutoCommitt 是一个 FOSS 的命令行工具：读取用户已暂存（git add�
 ```mermaid
 xychart-beta
     title "Spartan-71/AutoCommitt 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-04 43 → 2026-12-08 43（+0）
+2026-12-04 43 → 2026-12-09 43（+0）
 
 
 ---

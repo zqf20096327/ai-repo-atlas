@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SimpleOpenSoftware/chronicle 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    title "SimpleOpenSoftware/chronicle 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 77 --> 80
+    line [78, 79, 79]
 ```
 
-2026-11-08 77 → 2026-12-08 79（+2）
+2026-11-10 78 → 2026-12-09 79（+1）
 
 
 ---

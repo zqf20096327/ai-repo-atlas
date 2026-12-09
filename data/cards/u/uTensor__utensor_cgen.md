@@ -45,12 +45,12 @@ uTensor 生态的 Python 命令行工具：读取 TensorFlow pb 文件或 Keras 
 ```mermaid
 xychart-beta
     title "uTensor/utensor_cgen 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-08 53 → 2026-12-08 53（+0）
+2026-11-10 53 → 2026-12-09 53（+0）
 
 
 ---

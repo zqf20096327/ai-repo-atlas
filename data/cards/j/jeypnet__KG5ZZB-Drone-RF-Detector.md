@@ -46,12 +46,12 @@ Windows 上的被动无人机射频探测应用：用 RTL-SDR 扫描 902-928 MHz
 ```mermaid
 xychart-beta
     title "jeypnet/KG5ZZB-Drone-RF-Detector 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-08"]
+    x-axis ["2026-12-02", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-08 3（+0）
+2026-12-02 3 → 2026-12-09 3（+0）
 
 
 ---

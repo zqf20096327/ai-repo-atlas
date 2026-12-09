@@ -45,12 +45,12 @@ AAAR 是专为 Abaqus 有限元分析设计的自主式 AI Agent：以 ReAct 循
 ```mermaid
 xychart-beta
     title "zhou-changjian/Auto-Abaqus-Agent-Research 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-08 17 → 2026-12-08 17（+0）
+2026-11-10 17 → 2026-12-09 17（+0）
 
 
 ---

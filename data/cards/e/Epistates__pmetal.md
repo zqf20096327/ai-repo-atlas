@@ -2,9 +2,9 @@
 
 ⭐ 340 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Epistates/pmetal) · [官网](https://pmetal.io) · 个人维护
 
-**为 Mac 用户在 Apple Silicon 上本地微调、推理与服务 LLM 的 Rust 框架**
+**Apple Silicon 上的本地 LLM 训练、推理与服务框架**
 
-用 Rust 编写的 Apple Silicon LLM 训练与推理框架，绕开 Python/CUDA，运行在 Mac GPU 与 Neural Engine 上（底层为 MLX 加自研 Metal kernel）。提供 LoRA 家族微调、GRPO/DPO 等偏好与推理训练、蒸馏、预训练、量化（GGUF/NVFP4/FP8/MXFP4）、投机解码、多 Mac 集群与 SSD 层流。同一套 job spec 生成 CLI、TUI、桌面应用、MCP server（61 工具）、Python 绑定与 Rust SDK；服务器暴露 OpenAI/Anthropic/Ollama 三族 API。桌面应用可从 Releases 下载，亦可源码构建。
+用 Rust 编写的 Apple Silicon 框架，在 Mac GPU 与神经引擎上运行大语言模型的微调、推理与服务，不依赖 Python 或 CUDA。单一任务规格生成 CLI、TUI、桌面应用、MCP 服务器（62 工具）、Python 绑定与 Rust SDK 六种界面。支持 LoRA 家族微调、GGUF/MLX 量化、OpenAI/Anthropic/Ollama 兼容服务器、推测解码与多 Mac 集群。硬件限定 Apple Silicon，`serve`/`mcp` 需从源码构建时开启 feature。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- LoRA/QLoRA/DoRA 等全家族微调，adapter 兼容 PEFT 布局
-- 单服务器提供 OpenAI、Anthropic、Ollama 三族 API 与热插拔多 LoRA
-- Neural Engine 全模型推理（int8/LUT4/LUT6）与动态 ANE 训练路径
-- 多 Mac 集群（Thunderbolt 5 RDMA/JACCL）与 MoE 专家 SSD 卸载
+- LoRA/QLoRA/DoRA 等全家桶微调，适配器与 PEFT 布局互通
+- 一个服务器同时提供 OpenAI、Anthropic Messages 与 Ollama 原生三套 API，支持多 LoRA 热切换
+- 整模型跑在神经引擎（ANE），支持 int8/LUT 量化权重与动态训练路径
+- Thunderbolt 5 RDMA 多 Mac 集群与 SSD 层流式推理
 
 ## 适用场景
 
-- 在 Mac 上微调并本地运行开源模型，无需云 GPU
-- 本地起 OpenAI/Ollama 兼容 API 供应用调用
-- 通过 Claude Desktop/Code 的 MCP 工具控制训练与推理
-- 桌面应用图形化管理训练任务与模型下载
+- 在 Mac 上本地微调开源模型并直接部署服务
+- 通过 OpenAI 兼容 API 在局域网内提供本地推理
+- 用桌面应用或 TUI 管理训练与推理任务
+- 多台 Mac 组建集群跑超大 MoE 模型
 
 ## 场景标签
 
-`微调` `模型训练` `模型量化` `强化学习` · 领域:训练与推理
+`微调` `推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: **Powdered Metal**: fine-tuning, inference and serving for Apple Silicon, written in Rust.
 > L11: PMetal trains and runs large language models on the Mac's GPU and Neural Engine, with no Python or CUDA in the loop
-> L20: - **One server, three API families.** OpenAI (`chat/completions`, `completions`, `responses`, `embeddings`, `audio/
+> L78: |`serve`|OpenAI-, Anthropic-, and Ollama-compatible server with live multi-LoRA adapters and cluster endpoints|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Epistates/pmetal 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
     y-axis "stars" 331 --> 341
     line [332, 333, 334, 333, 334, 336, 337, 338, 339, 340, 340]
 ```
 
-2026-11-08 332 → 2026-12-08 340（+8）
+2026-11-10 332 → 2026-12-09 340（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c3f2c4f81df3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `78ef9eab1a61` · [字段定义](../../DATASET.md)*

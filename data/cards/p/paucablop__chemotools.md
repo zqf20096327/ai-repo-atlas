@@ -45,12 +45,12 @@ Python 库 chemotools，将化学计量学预处理工具引入 scikit-learn 生
 ```mermaid
 xychart-beta
     title "paucablop/chemotools 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-08 87 → 2026-12-08 87（+0）
+2026-11-10 87 → 2026-12-09 87（+0）
 
 
 ---

@@ -44,13 +44,13 @@ ComfyUI 内置 ReferenceLatent 节点的替代节点，面向使用参考图做�
 
 ```mermaid
 xychart-beta
-    title "shootthesound/comfyui-ReferenceLatentPlus 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    title "shootthesound/comfyui-ReferenceLatentPlus 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38, 38]
 ```
 
-2026-11-08 35 → 2026-12-08 38（+3）
+2026-11-10 36 → 2026-12-09 38（+2）
 
 
 ---

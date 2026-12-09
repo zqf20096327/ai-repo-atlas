@@ -1,10 +1,10 @@
 # fangvv/UAV-DDPG
 
-⭐ 731 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 个人维护 · 中文 README
+⭐ 731 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 组织维护 · 中文 README
 
-**研究者复现无人机辅助边缘计算卸载的 DDPG 算法**
+**UAV 辅助移动边缘计算卸载优化的 DDPG 算法论文源码**
 
-论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing》的源码，实现基于 DDPG 的计算卸载策略：联合优化用户调度、任务卸载比例、无人机飞行角度与速度，以最小化最大处理延迟。仓库包含 UAV 环境仿真器（信道/能耗模型）、DDPG agent、状态归一化模块、DQN 基线及两组消融变体。面向移动边缘计算与无人机通信方向的科研人员，需 TensorFlow 1.x，README 提供依赖安装与运行方式，并附 Wireless Networks 论文引用信息。
+论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing》的配套源码：模拟无人机为用户设备提供任务卸载服务的 MEC 环境，用 DDPG 联合优化用户调度、卸载比例、无人机飞行角度与速度以最小化最大处理延迟。含环境仿真器（信道/能耗模型）、DDPG 智能体（经验回放、软目标更新）、状态归一化模块、DQN 基线及两组消融实验变体。依赖 TensorFlow 1.x，面向复现该研究的科研人员。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- DDPG agent 含经验回放与软目标更新
-- UAV 环境仿真器建模信道、能耗与 LOS/NLOS 阻挡
-- 提供 DQN 基线与行为噪声/状态归一化消融变体
-- 状态归一化模块按最大值归一到 [0,1]
+- UAV-MEC 环境仿真器：信道模型、能耗模型、LOS/NLOS 标记
+- DDPG 智能体：经验回放、软目标更新、连续动作空间
+- 附带 DQN 基线与去探索噪声/去状态归一化两个消融变体
+- 提供状态空间、动作空间与超参数的完整文档
 
 ## 适用场景
 
-- 复现无人机辅助 MEC 计算卸载优化的论文实验
-- 作为 DDPG 在连续动作空间资源调度问题上的参考实现
-- 对比 DDPG 与 DQN 基线在处理延迟上的差异
+- 复现论文中的 UAV 计算卸载 DDPG 实验
+- 在此基础上研究移动边缘计算卸载策略
+- 作为强化学习连续控制问题的参考实现
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing:
-> L13: ## Required software
-> L71: ### DDPG (`ddpg_algo.py`)
+> L7: This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing:
+> L25: ├── DDPG/                              # DDPG algorithm (main algorithm)
+> L132: # Install dependencies (TensorFlow 1.x required)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fangvv/UAV-DDPG 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-08"]
-    y-axis "stars" 726 --> 733
-    line [727, 728, 730, 731, 732, 731, 731]
+    title "fangvv/UAV-DDPG 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-09"]
+    y-axis "stars" 727 --> 733
+    line [728, 730, 731, 732, 731, 731]
 ```
 
-2026-11-08 727 → 2026-12-08 731（+4）
+2026-11-10 728 → 2026-12-09 731（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `59b3a68b4861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f7e90a03932e` · [字段定义](../../DATASET.md)*

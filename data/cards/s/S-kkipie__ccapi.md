@@ -45,12 +45,12 @@ ccapi 通过在 tmux 中运行带两个 mod 的 Claude Code 会话，在 127.0.0
 ```mermaid
 xychart-beta
     title "S-kkipie/ccapi 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-08 4 → 2026-12-08 4（+0）
+2026-11-10 4 → 2026-12-09 5（+1）
 
 
 ---

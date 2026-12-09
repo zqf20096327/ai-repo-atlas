@@ -45,13 +45,13 @@ OpenClaw 插件，在网关内运行 HTTP 服务器，将 Twilio 媒体流的音
 
 ```mermaid
 xychart-beta
-    title "TristanBrotherton/openclaw-voice-call-realtime 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 105 --> 111
-    line [106, 107, 109, 110, 110]
+    title "TristanBrotherton/openclaw-voice-call-realtime 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 106 --> 111
+    line [107, 109, 110, 110]
 ```
 
-2026-11-08 106 → 2026-12-08 110（+4）
+2026-11-10 107 → 2026-12-09 110（+3）
 
 
 ---

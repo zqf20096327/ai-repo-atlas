@@ -2,9 +2,9 @@
 
 ⭐ 134 · Python · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
-**多 agent 协作编排工具：在容器中运行 agent 团队执行任务**
+**在容器中运行协作 agent 团队，执行 Harbor 任务并汇报进度**
 
-Legion 用于运行协作 agent 团队：每个 agent 运行在独立容器中，通过消息板共享发现并使用共享服务；控制器负责启动 agent、维持会话、跟踪状态与健康度，并报告进度与模型用量。可在本地笔记本、Hugging Face Jobs 或 Slurm 上运行，模型接入 Hugging Face Inference Providers 或自备 OpenAI 兼容端点，工具以 Python 函数添加，角色运行 Pi、Codex、Claude Code 等 harness。需 Python 3.12+ 与 uv；README 自述处于早期阶段，API 可能以破坏性方式变更。
+Legion 是一个多 agent 协作编排 CLI：在 Harbor 任务上运行多角色 agent 团队，每个 agent 在各自容器中工作，通过消息板共享发现并使用共享服务；控制器负责启动 agent、维持会话、跟踪状态与健康度，并汇报进度与模型用量。可在笔记本、Hugging Face Jobs 或 Slurm 上运行；模型接入支持 Hugging Face Inference Providers 或自备 OpenAI 兼容端点；每个角色可运行 Pi、Codex、Claude Code 或 Antigravity 等 harness；工具以 Python 函数形式添加。项目处于早期阶段，CLI、spec 格式与 API 可能无弃用期直接破坏性变更，建议固定 commit。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Legion 用于运行协作 agent 团队：每个 agent 运行在独立容器中�
 
 ## 能力要点
 
-- 每个 agent 运行独立容器，通过消息板与共享服务协作
-- 支持本地、Hugging Face Jobs、Slurm 三种执行环境
-- 模型接入 HF Inference Providers 或自备 OpenAI 兼容端点
-- 以 Python 函数定义工具，通过 spec 配置团队规模与角色
+- 多 agent 容器化协作，含消息板与共享服务机制
+- 支持本地、Hugging Face Jobs 与 Slurm 三种执行方式
+- 通过 spec 配置模型端点、任务、agent 数量与指令
+- 以 Python 函数添加自定义工具并打包注入 agent
 
 ## 适用场景
 
-- 让多个 agent 分工协作完成 Harbor 任务环境中的任务
-- 在 Slurm 集群上批量调度 agent 试验并跟踪用量
-- 通过共享消息板让分布式 agent 交换发现结果
-- 配置自定义任务数据集与工具扩展 agent 能力
+- 在 45 个 AgentEscapeBench 房间上做串行/并行/团队评估
+- 多 agent 通过共享仓库协作构建 Python 聊天机器人
+- 将 Harbor 任务发布为 HF 数据集并直接编入团队 spec
+- 用 Slurm 集群 profile 批量执行带矩阵覆盖的 sweep
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Run collaborating teams of agents on Harbor tasks. Each agent works in its own
-> L10: Run from a laptop, on Hugging Face Jobs, or through Slurm. Use Hugging Face
-> L12: as Python functions. Each role runs Pi, Codex, Claude Code or Antigravity
+> L21: Legion coordinates Harbor agent trials, task environments, inference, and shared resources; the controller tracks s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huggingface/legion 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 14 --> 142
-    line [24, 79, 98, 103, 107, 112, 118, 124, 126, 129, 132, 132]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 13 --> 145
+    line [24, 79, 98, 103, 107, 112, 118, 124, 126, 129, 132, 134]
 ```
 
-2026-11-26 24 → 2026-12-08 132（+108）
+2026-11-26 24 → 2026-12-09 134（+110）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fa55f824ba26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `89102247ed57` · [字段定义](../../DATASET.md)*

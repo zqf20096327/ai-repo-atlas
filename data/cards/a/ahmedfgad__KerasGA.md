@@ -45,12 +45,12 @@ PyGAD 库的 Keras 适配模块，仅含单一模块 kerasga.py 与 KerasGA 类�
 ```mermaid
 xychart-beta
     title "ahmedfgad/KerasGA 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-08 38 → 2026-12-08 38（+0）
+2026-11-10 38 → 2026-12-09 38（+0）
 
 
 ---

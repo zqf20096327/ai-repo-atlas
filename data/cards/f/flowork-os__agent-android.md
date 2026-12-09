@@ -46,12 +46,12 @@ FlowOS Mobile 将标准 Android 设备改造成自主 AI 工作站：以透明�
 ```mermaid
 xychart-beta
     title "flowork-os/agent-android 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-08 3（+0）
+2026-12-07 3 → 2026-12-09 4（+1）
 
 
 ---

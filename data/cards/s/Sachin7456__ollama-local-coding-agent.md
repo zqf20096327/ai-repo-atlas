@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sachin7456/ollama-local-coding-agent 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    title "Sachin7456/ollama-local-coding-agent 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-08 18 → 2026-12-08 19（+1）
+2026-11-10 19 → 2026-12-09 20（+1）
 
 
 ---

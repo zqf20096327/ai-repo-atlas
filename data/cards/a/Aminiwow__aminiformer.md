@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aminiwow/aminiformer 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-06", "2026-12-09"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-06 6 → 2026-12-08 6（+0）
+2026-12-06 6 → 2026-12-09 7（+1）
 
 
 ---

@@ -45,13 +45,13 @@ SAM 是在自有云 VM 上运行多个编码 agent 的自托管协调平台：�
 
 ```mermaid
 xychart-beta
-    title "raphaeltm/simple-agent-manager 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-08"]
-    y-axis "stars" 68 --> 74
-    line [69, 72, 73, 73]
+    title "raphaeltm/simple-agent-manager 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    y-axis "stars" 71 --> 74
+    line [72, 73, 73]
 ```
 
-2026-11-08 69 → 2026-12-08 73（+4）
+2026-11-10 72 → 2026-12-09 73（+1）
 
 
 ---

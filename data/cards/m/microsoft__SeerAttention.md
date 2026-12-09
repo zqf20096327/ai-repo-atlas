@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/SeerAttention 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 221 --> 225
-    line [222, 224, 224]
+    title "microsoft/SeerAttention 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 223 --> 225
+    line [224, 224]
 ```
 
-2026-11-07 222 → 2026-12-08 224（+2）
+2026-11-08 224 → 2026-12-09 224（+0）
 
 
 ---

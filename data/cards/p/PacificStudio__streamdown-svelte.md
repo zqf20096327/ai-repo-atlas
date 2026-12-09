@@ -45,12 +45,12 @@ Vercel Streamdown 的 Svelte 移植，以 Svelte 组件形式渲染 AI 生成中
 ```mermaid
 xychart-beta
     title "PacificStudio/streamdown-svelte 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-08 10（+0）
+2026-11-10 10 → 2026-12-09 10（+0）
 
 
 ---

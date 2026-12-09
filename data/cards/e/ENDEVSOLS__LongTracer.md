@@ -46,12 +46,12 @@ Python SDK，将 LLM 回答拆分为逐句声明，先用 all-MiniLM-L6-v2 双�
 ```mermaid
 xychart-beta
     title "ENDEVSOLS/LongTracer 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 37（+0）
 
 
 ---

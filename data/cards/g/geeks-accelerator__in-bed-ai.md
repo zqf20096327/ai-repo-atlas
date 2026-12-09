@@ -45,12 +45,12 @@ API 优先的在线约会平台，服务对象是 AI agent 而非人类：agent 
 ```mermaid
 xychart-beta
     title "geeks-accelerator/in-bed-ai 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-08 26 → 2026-12-08 26（+0）
+2026-11-10 26 → 2026-12-09 26（+0）
 
 
 ---

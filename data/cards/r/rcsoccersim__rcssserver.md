@@ -44,13 +44,13 @@ RoboCup 足球仿真服务器：用 C++14 实现，模拟 11 名自主机器人�
 
 ```mermaid
 xychart-beta
-    title "rcsoccersim/rcssserver 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 166 --> 169
-    line [167, 168, 168]
+    title "rcsoccersim/rcssserver 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 167 --> 169
+    line [168, 168]
 ```
 
-2026-11-08 167 → 2026-12-08 168（+1）
+2026-11-10 168 → 2026-12-09 168（+0）
 
 
 ---

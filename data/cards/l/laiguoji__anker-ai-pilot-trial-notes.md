@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "laiguoji/anker-ai-pilot-trial-notes 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-23", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 19 --> 25
-    line [20, 22, 23, 24, 24]
+    title "laiguoji/anker-ai-pilot-trial-notes 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-23", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-08 20 → 2026-12-08 24（+4）
+2026-11-10 22 → 2026-12-09 24（+2）
 
 
 ---

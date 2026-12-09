@@ -46,12 +46,12 @@ Game-Anything 是面向 AI 编码助手（Codex、Claude Code 等）的游戏生
 ```mermaid
 xychart-beta
     title "HKUDS/Game-Anything 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 538 --> 540
-    line [539, 539]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 334 --> 2798
+    line [539, 2593]
 ```
 
-2026-12-07 539 → 2026-12-08 539（+0）
+2026-12-07 539 → 2026-12-09 2,593（+2,054）
 
 
 ---

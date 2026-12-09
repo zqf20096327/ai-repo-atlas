@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "opencode-dotnet/opencode-sdk-dotnet 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-12-08"]
-    y-axis "stars" 40 --> 47
-    line [41, 45, 46, 46]
+    title "opencode-dotnet/opencode-sdk-dotnet 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-11-08 41 → 2026-12-08 46（+5）
+2026-11-10 45 → 2026-12-09 46（+1）
 
 
 ---

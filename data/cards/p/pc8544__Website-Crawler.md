@@ -45,12 +45,12 @@ websitecrawler.org 提供的网站爬取 REST API 及多语言 SDK：通过六�
 ```mermaid
 xychart-beta
     title "pc8544/Website-Crawler 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-08 76 → 2026-12-08 76（+0）
+2026-11-10 76 → 2026-12-09 76（+0）
 
 
 ---

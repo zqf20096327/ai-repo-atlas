@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qifan777/dive-into-spring-ai 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 424 --> 427
-    line [426, 425, 425]
+    title "qifan777/dive-into-spring-ai 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 424 --> 426
+    line [425, 425]
 ```
 
-2026-11-08 426 → 2026-12-08 425（-1）
+2026-11-10 425 → 2026-12-09 425（+0）
 
 
 ---

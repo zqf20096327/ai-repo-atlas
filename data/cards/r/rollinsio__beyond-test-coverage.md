@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rollinsio/beyond-test-coverage 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    title "rollinsio/beyond-test-coverage 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-08 53 → 2026-12-08 54（+1）
+2026-11-10 54 → 2026-12-09 54（+0）
 
 
 ---

@@ -47,12 +47,12 @@ libracoder/kiri 的社区扩展分叉：在保留上游单 Rust 二进制、流�
 ```mermaid
 xychart-beta
     title "scarletdonorhovel/kiri-agent-extended 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 207 --> 211
-    line [210, 208, 208]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 205 --> 211
+    line [210, 208, 206]
 ```
 
-2026-12-05 210 → 2026-12-08 208（-2）
+2026-12-05 210 → 2026-12-09 206（-4）
 
 
 ---

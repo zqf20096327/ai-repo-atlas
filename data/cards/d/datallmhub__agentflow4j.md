@@ -2,9 +2,9 @@
 
 ⭐ 146 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
 
-**Java 多智能体工作流框架：编排、治理与人审一体化**
+**Java 多 Agent 工作流框架：构建 AI agents 并治理其运行**
 
-基于 Spring AI 的 Java 框架，运行在用户自己的 Spring Boot 应用内，无需独立部署服务端。开发者将 Agent 连接成图，运行时提供崩溃后从检查点恢复、敏感节点暂停等待人工审批、按 Agent 限制工具调用、按成本预算中止运行等能力。提供 Squad 与 Graph 两级 API 编排工作流，检查点支持 JDBC 与 Redis，观测通过 Micrometer 与结构化运行日志实现。需要 Java 17+，1.0 起核心模块 API 承诺稳定。
+基于 Spring AI 的 Java 框架，用于构建 AI agent 并以多 agent 工作流方式在 Spring Boot 应用内运行，无需单独部署服务。运行时内置：JDBC/Redis 检查点支持崩溃后恢复、敏感节点的人工审批暂停、按 agent 的工具调用策略、按成本预算中止执行。提供 Squad 与 Graph 两级 API，支持并行分支、失败重试路由、MCP 工具、Micrometer 可观测性与流式事件，另含 OpenHands 编码任务节点与 11 个可本地运行的 Cookbook 示例。要求 Java 17+，1.0 起 core 公共 API 稳定。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 检查点（JDBC/Redis）支持崩溃后从上次节点恢复运行
-- ToolPolicy/StatePolicy/BudgetPolicy 三类治理策略内建
-- ApprovalGate 在敏感节点暂停运行，审批后可跨重启恢复
-- MCP 服务器暴露的工具同样受 ToolPolicy 约束
+- 检查点（JDBC/Redis）支持运行在重启后恢复
+- ToolPolicy/StatePolicy/BudgetPolicy 治理工具、状态与花费
+- ApprovalGate 在敏感节点前暂停等待人工审批
+- Squad 与 Graph 两级工作流 API，支持并行分支与循环
 
 ## 适用场景
 
-- 为客服工单分诊构建多 Agent 协作流程并加人工审批
-- 对 Agent 可调用的工具与花费预算做治理限制
-- 需要长时任务在进程重启后继续执行的场景
+- 在 Spring Boot 应用中构建多 agent 工作流
+- 对 agent 可调用的工具和预算设置治理规则
+- 在敏感步骤（如退款）前加入人工审批环节
+- 需要崩溃后从检查点恢复的长时运行工作流
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "datallmhub/agentflow4j 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-06", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-06", "2026-12-07", "2026-12-09"]
     y-axis "stars" 41 --> 155
     line [50, 51, 145, 146, 146]
 ```
 
-2026-11-22 50 → 2026-12-08 146（+96）
+2026-11-22 50 → 2026-12-09 146（+96）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4134c4805fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `419bf5bae515` · [字段定义](../../DATASET.md)*

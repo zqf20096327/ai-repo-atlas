@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**OpenClaw 的 X (Twitter) 插件：搜索推文、导出粉丝、代发帖**
+**OpenClaw 的 X (Twitter) 插件：搜索推文、导出关注者、发布内容**
 
-TweetClaw 是 OpenClaw 的 Twitter 插件，把 Xquik 的 REST API 接入 OpenClaw agent，提供两个工具：免费本地目录搜索 `explore` 和调用 API 端点的 `tweetclaw`，覆盖搜索、时间线、粉丝/关注导出、监控、发帖与 DM 等 192 个操作。写入与付费调用需经 OpenClaw 工具暴露开关和逐次审批两道门禁。依赖 Xquik 付费 API（预付积分或 MPP），非官方 X API，与 X Corp 无关联。
+TweetClaw 是面向 OpenClaw agent 的 X (Twitter) 插件，将 Xquik 付费抓取 API 接入 agent 工具体系：通过 `explore` 本地目录查询 224 个 API 操作中的 192 个，`tweetclaw` 工具调用搜索、时间线、导出关注者、监控、发帖等端点。写入类调用须逐次审批，工具默认关闭需加入 tools.alsoAllow。计费走 Xquik API key 或 MPP 单次支付，不使用官方 X API。提供 ClawHub/npm/Skills.sh 安装途径。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ TweetClaw 是 OpenClaw 的 Twitter 插件，把 Xquik 的 REST API 接入 OpenCl
 
 ## 能力要点
 
-- 通过 OpenClaw agent 以自然语言搜索推文、导出粉丝与关注列表
-- 两道安全门禁：工具需加入 alsoAllow，写入/付费/私有读取逐次审批
-- 支持预付积分与 MPP（无账户按次支付）两种计费接入
-- 轮询监控每 60 秒推送新推文/回复/转推事件，并提供 /xstatus、/xtrends 命令
+- 接入 Xquik API：搜索、时间线读取、关注者/正在关注导出、监控、发帖回复
+- 写入/私读/付费调用逐次审批，未授权工具默认不加载
+- 免费本地目录 `explore` 无网络请求，标注每条 MPP 路由单价
+- 支持 ClawHub、npm 版本锁定、Skills.sh SKILL.md 与 Nix 源安装
 
 ## 适用场景
 
-- 用 agent 批量搜索和抓取推文、导出账号粉丝列表
-- 让 agent 代管 X 账号发帖回复（每步人工审批）
-- 监控指定账号或关键词并接收事件通知
-- 抽奖活动（giveaway）抽取与数据导出
+- 让 OpenClaw agent 用自然语言搜索推文和监控账号/关键词
+- 批量导出某账号的关注者列表（如抽奖/ giveaway 场景）
+- 经审批后由 agent 代为发帖和回复
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ TweetClaw 是 OpenClaw 的 Twitter 插件，把 Xquik 的 REST API 接入 OpenCl
 
 ## 证据(README 行号)
 
-> L1: # TweetClaw, the OpenClaw X (Twitter) Bot Plugin
 > L5: TweetClaw brings the Xquik API to OpenClaw.
-> L125: TweetClaw is an OpenClaw plugin, not an MCP server.
+> L7: Use this OpenClaw Twitter plugin by Xquik to search tweets, export followers & post.
+> L20: openclaw plugins install clawhub:@xquik/tweetclaw
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Xquik-dev/tweetclaw 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
-    y-axis "stars" 94 --> 98
-    line [95, 96, 97, 97]
+    title "Xquik-dev/tweetclaw 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    y-axis "stars" 95 --> 98
+    line [96, 97, 97]
 ```
 
-2026-11-08 95 → 2026-12-08 97（+2）
+2026-11-10 96 → 2026-12-09 97（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `aabcc59a8deb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f41e26290963` · [字段定义](../../DATASET.md)*

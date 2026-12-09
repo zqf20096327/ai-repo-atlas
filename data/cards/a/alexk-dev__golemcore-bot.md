@@ -45,12 +45,12 @@ GolemCore Bot 是运行渠道连接型 AI Agent 的平台：通过仪表盘、Te
 ```mermaid
 xychart-beta
     title "alexk-dev/golemcore-bot 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-08 42 → 2026-12-08 42（+0）
+2026-11-10 42 → 2026-12-09 42（+0）
 
 
 ---

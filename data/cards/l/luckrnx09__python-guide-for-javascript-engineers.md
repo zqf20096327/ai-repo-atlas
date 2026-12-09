@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "luckrnx09/python-guide-for-javascript-engineers 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04", "2026-12-08"]
+    title "luckrnx09/python-guide-for-javascript-engineers 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-12-04", "2026-12-09"]
     y-axis "stars" 362 --> 366
-    line [364, 365, 364, 363, 363]
+    line [365, 364, 363, 363]
 ```
 
-2026-11-08 364 → 2026-12-08 363（-1）
+2026-11-10 365 → 2026-12-09 363（-2）
 
 
 ---

@@ -47,12 +47,12 @@ SerpApi 官方 Go 语言客户端，将 Google、Google Maps、Google Shopping�
 ```mermaid
 xychart-beta
     title "serpapi/serpapi-golang 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-08 31 → 2026-12-08 32（+1）
+2026-11-10 31 → 2026-12-09 33（+2）
 
 
 ---

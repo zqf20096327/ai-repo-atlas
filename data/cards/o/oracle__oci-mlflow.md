@@ -45,12 +45,12 @@ Oracle 官方提供的 MLflow 插件，将 MLflow 各功能映射到 OCI 资源�
 ```mermaid
 xychart-beta
     title "oracle/oci-mlflow 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-08 29 → 2026-12-08 29（+0）
+2026-11-10 29 → 2026-12-09 29（+0）
 
 
 ---

@@ -43,12 +43,12 @@ aliahmed.si 网站的源码，基于 Astro、React 与 Fumadocs 构建，改编�
 ```mermaid
 xychart-beta
     title "QuantumBreakz/Ali-Ahmed 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-05", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-08 3（+0）
+2026-12-05 3 → 2026-12-09 3（+0）
 
 
 ---

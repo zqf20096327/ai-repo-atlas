@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "cloudstreet-dev/React-is-Awful 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 336 --> 339
-    line [337, 338, 338]
+    title "cloudstreet-dev/React-is-Awful 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 337 --> 339
+    line [338, 338]
 ```
 
-2026-11-08 337 → 2026-12-08 338（+1）
+2026-11-10 338 → 2026-12-09 338（+0）
 
 
 ---

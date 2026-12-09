@@ -45,12 +45,12 @@ README 是一篇中文推广性质的说明文章，主题为海外办公、写�
 ```mermaid
 xychart-beta
     title "geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 10 --> 37
-    line [12, 28, 35, 35]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 9 --> 45
+    line [12, 28, 35, 42]
 ```
 
-2026-12-03 12 → 2026-12-08 35（+23）
+2026-12-03 12 → 2026-12-09 42（+30）
 
 
 ---

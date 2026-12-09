@@ -46,12 +46,12 @@ continuous-eval 是用于 LLM 应用数据驱动评测的 Python 包：提供模
 ```mermaid
 xychart-beta
     title "relari-ai/continuous-eval 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 518 --> 520
     line [519, 519]
 ```
 
-2026-11-08 519 → 2026-12-08 519（+0）
+2026-11-10 519 → 2026-12-09 519（+0）
 
 
 ---

@@ -45,13 +45,13 @@ DSen2-CR 是发表于 ISPRS Journal 2020 的论文配套仓库：用深度残差
 
 ```mermaid
 xychart-beta
-    title "ameraner/dsen2-cr 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 182 --> 185
-    line [184, 183, 183]
+    title "ameraner/dsen2-cr 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 182 --> 184
+    line [183, 183]
 ```
 
-2026-11-08 184 → 2026-12-08 183（-1）
+2026-11-10 183 → 2026-12-09 183（+0）
 
 
 ---

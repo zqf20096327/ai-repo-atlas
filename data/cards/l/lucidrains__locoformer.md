@@ -2,9 +2,9 @@
 
 ⭐ 131 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
 
-**基于 Transformer-XL 的跨形态机器人运动模型库（wip）**
+**机器人跨本体运动控制研究库：Transformer-XL 上下文自适应**
 
-LocoFormer 的研究代码实现：在仿真中对多种机器人本体（cross-embodiment）施加极端域随机化训练 Transformer-XL，XL 记忆跨越多次试验使机器人在迁移到真实环境时具备上下文内适应能力。以 Python 库形式发布（pip install locoformer），并提供用 PPO 从零训练 Microduck 双足机器人自适应步态的训练脚本，约 2M 步内出现双足行走步态。README 自标注 wip，属进行中项目。
+复现 LocoFormer 论文的 PyTorch 实现：在仿真中用 Transformer-XL 对多种机器人本体进行跨 embodiment 训练，配合极端域随机化，XL 记忆跨多次试验延续，使机器人在迁移到真实环境时获得上下文内自适应能力。README 提供 pip 安装、Python 用法示例，以及 Microduck 双足机器人 sim-to-real 步态的 PPO 训练脚本（支持周期性评估视频渲染与最佳检查点恢复训练）。
 
 ## 筛选速览
 
@@ -16,19 +16,19 @@ LocoFormer 的研究代码实现：在仿真中对多种机器人本体（cross-
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Transformer-XL 跨多次试验的长上下文记忆实现上下文内适应
-- cross-embodiment 多本体仿真训练与极端域随机化
-- 提供 Microduck 双足 sim-to-real 训练脚本（PPO），支持评估视频与断点续训
+- 跨本体（cross-embodiment）Transformer-XL 训练与上下文内自适应
+- Microduck 双足 sim-to-real 步态训练脚本（PPO）
+- 支持渲染周期性评估视频与从最佳检查点恢复训练
 
 ## 适用场景
 
-- 研究机器人运动的跨本体泛化与 sim-to-real 迁移
-- 复现/训练 Microduck 双足自适应行走步态
-- 基于长上下文 Transformer 研究具身适应机制
+- 训练双足机器人的自适应行走步态
+- 研究跨机器人本体的通用运动控制策略
+- 复现论文中的域随机化 sim-to-real 实验设置
 
 ## 场景标签
 
@@ -44,13 +44,13 @@ LocoFormer 的研究代码实现：在仿真中对多种机器人本体（cross-
 ```mermaid
 xychart-beta
     title "lucidrains/locoformer 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
     y-axis "stars" 129 --> 132
     line [130, 131, 131]
 ```
 
-2026-11-08 130 → 2026-12-08 131（+1）
+2026-11-10 130 → 2026-12-09 131（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a17bf73b02ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a1fdb46b6d88` · [字段定义](../../DATASET.md)*

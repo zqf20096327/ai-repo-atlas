@@ -46,12 +46,12 @@ pi-agent 的扩展插件，订阅其生命周期事件，将 message 导向的 s
 ```mermaid
 xychart-beta
     title "npxcnency-ux/pi-trace-extension 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-08 22 → 2026-12-08 22（+0）
+2026-11-10 22 → 2026-12-09 22（+0）
 
 
 ---

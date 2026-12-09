@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "DresdenGman/DresdenGman 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 24 --> 29
-    line [28, 25, 25]
+    title "DresdenGman/DresdenGman 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-08 28 → 2026-12-08 25（-3）
+2026-11-10 25 → 2026-12-09 25（+0）
 
 
 ---

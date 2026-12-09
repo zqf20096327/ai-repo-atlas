@@ -43,13 +43,13 @@ jint 用 Treesitter 从源码构造文件/函数/类等词法单元，再通过 
 
 ```mermaid
 xychart-beta
-    title "sedulustech/jint 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 21 --> 25
-    line [22, 24, 24]
+    title "sedulustech/jint 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-08 22 → 2026-12-08 24（+2）
+2026-11-10 24 → 2026-12-09 24（+0）
 
 
 ---

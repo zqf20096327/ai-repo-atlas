@@ -2,9 +2,9 @@
 
 ⭐ 94 · Dart · MIT · 推送 2026-12-08 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**Dart/Flutter 端侧 LLM 推理包：统一 API 跑 GGUF 与 LiteRT-LM**
+**给 Flutter/Dart 开发者的端侧 LLM 推理库**
 
-一个 Dart 包，通过 llama.cpp 运行 GGUF 模型、通过 LiteRT-LM 运行 .litertlm 捆绑包，覆盖 Android/iOS/macOS/Linux/Windows/Web 六端，对外暴露同一 Dart API。功能包括流式生成、结构化 JSON 输出、工具调用、嵌入与重排、多模态输入、语音转写与文生图（原生平台预览）、运行时 LoRA 适配器。Web 支持为实验性，依赖 WebGPU 桥接与 COOP/COEP 头。模型加载到设备后原生推理无需网络。
+llamadart 是一个 Dart/Flutter 包，将 GGUF 模型路由到 llama.cpp、.litertlm 包路由到 LiteRT-LM，统一为一个 API，覆盖 Android/iOS/macOS/Linux/Windows/Web。功能包括流式聊天、JSON 结构化输出、工具调用、多模态输入、嵌入与重排序、语音识别与合成、图像生成及 LoRA 适配器加载。提示词留在设备上，无推理服务器与 API key，原生目标下载模型后无需网络；Web 支持为实验性，各平台能力取决于运行时组合。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 单一 Dart API 封装 llama.cpp（GGUF）与 LiteRT-LM（.litertlm）两套运行时
-- 流式聊天、结构化 JSON 输出、基于聊天模板的工具调用
-- 嵌入/重排、多模态输入、语音转写、文生图（原生平台，预览）
-- 五种引擎实现共享的能力检查接口，按模型文件类型自动路由后端
+- 一个 API 路由两种运行时：GGUF→llama.cpp、.litertlm→LiteRT-LM
+- 支持流式聊天、结构化 JSON、工具调用、多模态、嵌入/RAG、语音与图像生成
+- 构建钩子自动下载预编译原生运行时，无需 C++ 工具链
+- 能力查询 API：不支持的组合抛出 LlamaUnsupportedException
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行本地大模型
-- 为跨平台应用添加端侧语音识别与文本生成
-- 在浏览器中通过 WebGPU 桥接加载 GGUF 模型
+- 在 Flutter 移动/桌面应用中离线运行本地大模型
+- 为应用添加多轮对话、语音输入输出等端侧 AI 功能
+- 构建端侧 RAG 检索与嵌入服务
+- 通过 WebGPU 在浏览器中运行 GGUF 模型
 
 ## 场景标签
 
-`推理引擎` `语音识别` `图像生成` `多模态` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7: `llamadart` is a Dart package for on-device inference. It runs GGUF models
-> L60: All five engine types implement `LlamadartEngine<C extends EngineCapabilities>`
+> L9: **Run LLMs on the user's device from Flutter and Dart, with one API.**
+> L16:  Your Flutter or Dart app calls one llamadart API. llamadart routes GGUF models to llama.cpp and .litertlm bundles 
+> L30: |LoRA adapters|Load and switch adapters at runtime on llama.cpp|LoRA adapters|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "leehack/llamadart 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-09"]
     y-axis "stars" 87 --> 95
     line [88, 91, 92, 93, 94, 94]
 ```
 
-2026-11-08 88 → 2026-12-08 94（+6）
+2026-11-10 88 → 2026-12-09 94（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `77d276a1a618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a1d58dd7c098` · [字段定义](../../DATASET.md)*

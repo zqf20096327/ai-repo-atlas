@@ -46,12 +46,12 @@ Python 应用，整合 Crawl4AI 爬取网站与 sitemap、Supabase(pgvector/Post
 ```mermaid
 xychart-beta
     title "bigsk1/supa-crawl-chat 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-08 31 → 2026-12-08 31（+0）
+2026-11-10 31 → 2026-12-09 31（+0）
 
 
 ---

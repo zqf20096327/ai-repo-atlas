@@ -2,9 +2,9 @@
 
 ⭐ 720 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
 
-**把 Gemini 网页版转为 OpenAI/Claude/Gemini 兼容 API 的本地服务器**
+**把 Gemini 网页版转为本地 REST API 服务器，免 API key**
 
-用 Go/Fiber 编写的本地 API 服务器：读取用户浏览器中的 Gemini 网页 Cookie，连接 Gemini Web 接口，对外暴露 OpenAI、Claude、Gemini 三种兼容的 REST 端点，可与现有 SDK 直接配合使用；自动轮换 Cookie 维持会话，支持图像/视频/音乐生成、Canvas 模型、JSON 响应与 token 用量估算（非计费级）。安装方式为 Docker 运行或源码构建（Go 1.21+）。README 声明仅供研究与教育用途，禁止商业使用，且未与 Google 关联，可能违反其服务条款。
+用浏览器 Cookie 连接 Gemini 网页界面，在本地启动一个 API 服务器，暴露 OpenAI / Claude / Gemini 三种兼容端点，现有 SDK 可直接对接。支持会话与 Cookie 自动轮换、流式输出、图像/视频/音乐生成、Canvas、工具调用与 JSON 响应格式。通过环境变量配置并发上限、请求间隔与速率限制以降低被上游拦截的概率。项目声明仅供研究与教育用途，非 Google 官方，可能违反其服务条款。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一服务器暴露 OpenAI/Claude/Gemini 三种兼容 API 端点
-- 自动轮换 Cookie 与会话管理，无需 API key
-- 支持图像生成、图像输入、文生视频、音乐生成与 Canvas 模型
-- 支持 Docker Compose、Scalar UI、健康检查与速率限制配置
+- 一个服务器同时提供 OpenAI、Claude、Gemini 三种协议端点
+- 基于浏览器 Cookie 认证，自动轮换会话
+- 支持图像/视频/音乐生成、Canvas 模型与工具调用桥接
+- 提供 Docker、Docker Compose、Go 源码三种运行方式
 
 ## 适用场景
 
-- 本地测试基于 Gemini 模型的应用集成
-- 没有 API key 时通过浏览器 Cookie 使用 Gemini
-- 用 OpenAI/Claude/Gemini SDK 调用 Gemini 最新模型
+- 本地测试 Gemini 集成而无需 API key
+- 让现有 OpenAI/Claude SDK 应用接入 Gemini 模型
+- 通过 cookie 认证方式开发调用 Gemini 的应用
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L16:  Transforms Google Gemini web interface into a standardized REST API.
 > L34: - ✅ Exposes OpenAI / Claude / Gemini-compatible API endpoints
-> L137: - 🌉 **Universal AI Bridge**: One server, three protocols (OpenAI, Claude, Gemini)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ntthanh2603/gemini-web-to-api 星数(近 26 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 633 --> 725
-    line [640, 647, 648, 650, 656, 658, 660, 667, 669, 671, 673, 677, 681, 685, 689, 695, 696, 700, 703, 708, 711, 712, 716, 717, 718, 718]
+    title "ntthanh2603/gemini-web-to-api 星数(近 25 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 640 --> 727
+    line [647, 648, 650, 656, 658, 660, 667, 669, 671, 673, 677, 681, 685, 689, 695, 696, 700, 703, 708, 711, 712, 716, 717, 718, 720]
 ```
 
-2026-11-08 640 → 2026-12-08 718（+78）
+2026-11-10 647 → 2026-12-09 720（+73）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `404f78cc0404` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `48b75b33a7d9` · [字段定义](../../DATASET.md)*

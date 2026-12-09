@@ -45,12 +45,12 @@ langchain-ai 维护的仓库，包含五个 Python 包：langchain-nvidia-ai-end
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-nvidia 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
     y-axis "stars" 215 --> 218
     line [216, 217, 217]
 ```
 
-2026-11-08 216 → 2026-12-08 217（+1）
+2026-11-10 216 → 2026-12-09 217（+1）
 
 
 ---

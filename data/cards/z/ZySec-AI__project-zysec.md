@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZySec-AI/project-zysec 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    title "ZySec-AI/project-zysec 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
 ```
 
-2026-11-08 80 → 2026-12-08 81（+1）
+2026-11-10 81 → 2026-12-09 81（+0）
 
 
 ---

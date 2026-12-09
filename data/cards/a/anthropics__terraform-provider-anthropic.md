@@ -45,12 +45,12 @@ Anthropic 官方维护的 Terraform Provider，当前为公开 beta 版，用于
 ```mermaid
 xychart-beta
     title "anthropics/terraform-provider-anthropic 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 31 --> 59
-    line [33, 52, 57, 57]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 31 --> 62
+    line [33, 52, 57, 60]
 ```
 
-2026-12-05 33 → 2026-12-08 57（+24）
+2026-12-05 33 → 2026-12-09 60（+27）
 
 
 ---

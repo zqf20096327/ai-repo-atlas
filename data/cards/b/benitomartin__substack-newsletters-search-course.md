@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "benitomartin/substack-newsletters-search-course 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-11-08 93 → 2026-12-08 94（+1）
+2026-11-10 93 → 2026-12-09 94（+1）
 
 
 ---

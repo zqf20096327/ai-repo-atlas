@@ -2,57 +2,58 @@
 
 ⭐ 122 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管开源社交监听工具，用本地 LLM 筛选相关帖子**
+**自托管社交监听工具：本地 LLM 过滤社媒相关讨论**
 
-自托管的社交监听系统：将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用户用自然语言描述关注标准，由任意 OpenAI 兼容端点运行的 LLM 对每条新帖评分，通过阈值者推送至 webhook、OpenBower 或日志。核心机制为 Feed/Watch 动作链（semantic_filter 门控 + 交付动作），配套 magpie CLI、后台调度器、YAML 配置与 make 升级流程。要求 Docker 与 uv，LLM 端点自备。
+开源、可自托管的社交监听系统。用户从 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展 Feed，用自然语言描述相关性标准，由通过 OpenAI 兼容端点运行的 LLM 对每条新帖打分，匹配项经 webhook、OpenBower 信号或日志交付。架构基于 Feed/Watch/动作链：semantic_filter 门控，webhook/log/bower 投递，支持即时与摘要两种模式。通过 magpie CLI 与 make 管理运行、调度与升级；需要 Docker、uv 与自带 LLM 端点。UI 尚未发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言定义关注标准，本地 LLM 对帖子做语义评分过滤
-- 支持 Ollama、vLLM、llama.cpp、LM Studio 及托管 API 等 OpenAI 兼容端点
-- Feed/Watch 动作链：semantic_filter 门控，webhook/OpenBower/日志交付
-- magpie CLI 支持设备流、个人访问 token 与 CI 环境变量登录
+- 自然语言相关性标准 + LLM 对新帖打分的语义过滤
+- 支持 Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点，默认 Ollama 本地运行
+- Feed/Watch 动作链架构，webhook/OpenBower/日志多路投递
+- magpie CLI 支持设备流与个人访问 token 认证，含后台调度与原地升级
 
 ## 适用场景
 
-- 监控社交平台上关于我产品的讨论和提问，及时回复
-- 在 Reddit/HN 上寻找遇到我的产品能解决的问题的用户
-- 把匹配到的帖子自动推送到 webhook 或 OpenBower 数据表
-- 在公司自己的服务器上用自有模型做品牌舆情监控
+- 监控社媒上关于自己产品的讨论并及时回复
+- 用自然语言规则过滤 Reddit/HN 等社区的相关帖子
+- 自托管场景下用本地模型做内容筛选
+- 把匹配的帖子推送到 webhook 或 OpenBower 信号做后续处理
 
 ## 场景标签
 
- · 领域:社交监听/舆情监控
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
 > L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
+> L130: A `Feed` is a reusable, curated stream (a set of sources plus an item log). A `Watch` subscribes to one or more fe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "obris-dev/openmagpie 星数(近 18 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 83 --> 123
-    line [86, 94, 98, 100, 102, 103, 104, 106, 107, 108, 110, 111, 113, 117, 118, 119, 120, 120]
+    title "obris-dev/openmagpie 星数(近 17 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 92 --> 124
+    line [94, 98, 100, 102, 103, 104, 106, 107, 108, 110, 111, 113, 117, 118, 119, 120, 122]
 ```
 
-2026-11-08 86 → 2026-12-08 120（+34）
+2026-11-10 94 → 2026-12-09 122（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bf41c3bf2831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bafca5c5a377` · [字段定义](../../DATASET.md)*

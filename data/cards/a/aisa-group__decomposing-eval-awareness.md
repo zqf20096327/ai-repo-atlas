@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aisa-group/decomposing-eval-awareness 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 18 --> 22
-    line [21, 20, 19, 20, 20]
+    title "aisa-group/decomposing-eval-awareness 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 18 --> 21
+    line [20, 19, 20, 20]
 ```
 
-2026-11-08 21 → 2026-12-08 20（-1）
+2026-11-10 20 → 2026-12-09 20（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/FlashVDM 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 338 --> 341
-    line [339, 340, 340]
+    title "Tencent-Hunyuan/FlashVDM 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 339 --> 341
+    line [340, 340]
 ```
 
-2026-11-08 339 → 2026-12-08 340（+1）
+2026-11-10 340 → 2026-12-09 340（+0）
 
 
 ---

@@ -46,12 +46,12 @@ CertiSwap 将 PDF、图片等文档计算 Merkle 哈希并写入 Ethereum/Polygo
 ```mermaid
 xychart-beta
     title "Sujal-142/ai-image-clean-eraser 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-08 119 → 2026-12-08 119（+0）
+2026-11-10 119 → 2026-12-09 119（+0）
 
 
 ---

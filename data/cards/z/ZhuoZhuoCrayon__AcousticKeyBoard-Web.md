@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ZhuoZhuoCrayon/AcousticKeyBoard-Web 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-08 88 → 2026-12-08 88（+0）
+2026-11-10 88 → 2026-12-09 88（+0）
 
 
 ---

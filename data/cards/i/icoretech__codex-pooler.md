@@ -2,9 +2,9 @@
 
 ⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
 
-**自托管 Codex 网关：给团队与 agent 提供稳定池化 API 密钥**
+**自托管 Codex 网关：为团队聚合多账号 Codex 访问**
 
-Codex Pooler 是面向 Codex 兼容 agent 与 OpenAI 兼容客户端的自托管网关，用单一稳定的 Pool API 密钥替代上游 Codex 账号凭证。网关按模型支持、配额、会话连续性、路由策略与健康状态选择上游账号，提供账号隔离、客户端归一化、请求记账、审计日志、用量限额与保存的重置额度等运维能力。以 Docker Compose 或 Kubernetes 部署，不存储提示词、文件、音频或原始凭证。
+Codex Pooler 是一个自托管网关，供团队与 agent 通过稳定的 Pool API key 访问 Codex 兼容服务。客户端发送 Codex 后端或 OpenAI 兼容请求，网关根据模型支持、配额、会话连续性与健康状态选择上游账号，上游账号增减时 Pool key 保持不变。运维侧提供 Pool/账号/API key 管理、请求计费、审计日志、告警与个人用量面板；声明不存储 prompt、文件、音频或原始凭据。支持 Docker Compose 与 Kubernetes 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Codex Pooler 是面向 Codex 兼容 agent 与 OpenAI 兼容客户端的自托管
 
 ## 能力要点
 
-- 单一 Pool API 密钥在增删上游账号时保持不变
-- 缓存感知路由与连接复用，支持 HTTP/SSE 与 WebSockets
-- 按模型支持、配额与健康自动选择上游账号
-- 支持图像生成/编辑与语音转录经由同一 Pool 密钥
+- 稳定 Pool API key，替换上游 Codex 账号无需改客户端配置
+- 基于模型支持、配额与健康的自动账号选择路由
+- 覆盖 Codex CLI/Desktop、OpenCode、OpenClaw、Hermes、Pi、OMP、OMO、Cursor 等多种客户端接入配置
+- 声明不存储 prompt、回复、文件、音频、图片或原始凭据
 
 ## 适用场景
 
-- 团队共享多个 Codex 账号并统一发放 API 密钥
-- 为多个编码 agent 与 IDE 工具提供统一接入点
-- 管理密钥用量限额、审计日志与账号容量告警
+- 团队共享多个 Codex 账号并提供统一的 API key 访问入口
+- 为多个编码 agent 与 IDE 插件统一配置上游接入
+- 按 key 设置请求限额与每日/每周用量配额
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Codex Pooler 是面向 Codex 兼容 agent 与 OpenAI 兼容客户端的自托管
 
 ## 证据(README 行号)
 
-> L71: Codex Pooler is a self-hosted gateway for running Codex-compatible agents,
-> L77: Clients send familiar Codex backend or OpenAI-compatible requests; Codex Pooler
-> L127: - 🐳 **Run it on your own infrastructure:** start with Docker Compose or deploy
+> L72: Codex Pooler is a self-hosted gateway for running Codex-compatible agents,
+> L78: Clients send familiar Codex backend or OpenAI-compatible requests; Codex Pooler
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "icoretech/codex-pooler 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 236 --> 248
-    line [237, 240, 242, 243, 245, 244, 245, 246, 247, 247]
+    title "icoretech/codex-pooler 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 239 --> 249
+    line [240, 242, 243, 245, 244, 245, 246, 247, 248]
 ```
 
-2026-11-08 237 → 2026-12-08 247（+10）
+2026-11-10 240 → 2026-12-09 248（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b9daf150f9fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `66d428a37709` · [字段定义](../../DATASET.md)*

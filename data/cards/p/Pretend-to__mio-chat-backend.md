@@ -47,12 +47,12 @@ MioChat 是一个 Node.js 后端形式的 Agent 运行时，提供 Agent/Session
 ```mermaid
 xychart-beta
     title "Pretend-to/mio-chat-backend 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-08 38 → 2026-12-08 38（+0）
+2026-11-10 38 → 2026-12-09 38（+0）
 
 
 ---

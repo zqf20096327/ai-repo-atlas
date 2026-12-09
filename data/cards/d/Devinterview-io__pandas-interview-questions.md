@@ -42,13 +42,13 @@ Devinterview.io 维护的 Pandas 面试问答集合，收录 45 道基础问题�
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/pandas-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    title "Devinterview-io/pandas-interview-questions 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-11-08 74 → 2026-12-08 75（+1）
+2026-11-10 75 → 2026-12-09 75（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # he-yufeng/RepoWiki
 
-⭐ 320 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
+⭐ 320 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护
 
-**从命令行或浏览器为任意代码库生成 wiki 文档的工具**
+**从终端为任意代码库生成 wiki 文档的开源工具**
 
-以 pip 包形式分发的 CLI 工具：对代码库做静态扫描（导入解析、PageRank 排序），调用 LLM 生成结构化 wiki——项目概览、模块文档、Mermaid 架构图、符号索引、测试映射与知识卡片，可导出 Markdown/JSON/HTML 或发布为 docsify 静态站。增量重扫依赖内容键控的 SQLite 缓存跳过未变更模块的 LLM 调用。另提供 repowiki chat 终端问答（带行级来源引用）及纯静态分析命令 trace/impact/cycles/check-imports/graph/diff。依赖 Python 与 SQLite，无需 Docker 或数据库服务器。
+以 pip 包形式分发的 CLI 工具：扫描代码库后生成结构化 wiki（项目概览、模块文档、Mermaid 架构图、基于 PageRank 的阅读路径），支持 Markdown/JSON/HTML 三种导出与 docsify 静态站点发布到 GitHub Pages。分析依赖 LLM（需自备 API key），但 trace/impact/cycles/testmap/graph 等子命令为无 LLM 调用的本地静态导入图分析。带内容键控 SQLite 缓存实现增量重扫，跳过 .gitignore 与本地密钥文件。定位为 DeepWiki 的开源替代，面向想在本地或 CI 中生成与维护代码库文档的开发者。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- LLM 生成结构化 wiki，支持 Markdown/JSON/HTML 三种导出
-- 增量重扫：SQLite 缓存使未变更模块不重复调用 LLM
-- 纯本地静态分析命令：trace 导入链、impact 影响面、cycles 循环检测、架构边界检查
-- 终端 chat 多轮问答，回答附带 file:start-end 行级来源
+- CLI-first：pip 安装，Python + SQLite，无 Docker/数据库服务器依赖
+- PageRank 排序的阅读路径与 repowiki chat 终端问答（答案带 file:start-end 行级出处）
+- 增量重扫：未变更页面跳过 LLM 调用，分析结果存 SQLite 缓存
+- trace/impact/cycles/testmap 等零 LLM 的静态导入图分析与 CI exit code
 
 ## 适用场景
 
-- 为不熟悉的代码库生成入门 wiki 和阅读路径
-- 提交前按重要性排序查看 diff 涉及的文件
-- 在 CI 中检查循环导入与架构分层规则
-- 发布项目文档站到 GitHub Pages
+- 为接手的陌生仓库生成带阅读路径的 wiki 文档
+- 在 CI 中检查循环导入与架构边界违规
+- 代码评审时按影响范围对 diff 文件排序
+- 本地多轮问答并引用到具体代码行
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:开发者工具/代码文档
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L45: - **Incremental re-runs**: the output directory keeps a `.repowiki-state.json` mapping each page to the inputs that
+> L40: - **Structured wiki** — project overview, per-module docs, auto-detected architecture with Mermaid diagrams, and a 
 > L53: - **Web viewer + terminal chat**: a three-column browser UI, or `repowiki chat .` for grounded Q&A in the terminal.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "he-yufeng/RepoWiki 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 300 --> 320
-    line [301, 306, 305, 306, 307, 306, 307, 308, 310, 312, 314, 315, 318, 319, 318, 319, 319]
+    title "he-yufeng/RepoWiki 星数(近 16 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 304 --> 321
+    line [306, 305, 306, 307, 306, 307, 308, 310, 312, 314, 315, 318, 319, 318, 319, 320]
 ```
 
-2026-11-08 301 → 2026-12-08 319（+18）
+2026-11-10 306 → 2026-12-09 320（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `784b54018929` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `890dc708c1b5` · [字段定义](../../DATASET.md)*

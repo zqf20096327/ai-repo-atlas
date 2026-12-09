@@ -41,12 +41,12 @@ langchain-ai 机构维护的仓库，包含一个 Python 包 langchain-ai21，�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-ai21 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 12（+0）
 
 
 ---

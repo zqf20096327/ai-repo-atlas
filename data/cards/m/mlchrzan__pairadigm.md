@@ -46,12 +46,12 @@ pairadigm 是一个 Python 库，实现 Concept-Guided Chain-of-Thought（CGCoT�
 ```mermaid
 xychart-beta
     title "mlchrzan/pairadigm 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-08 10 → 2026-12-08 11（+1）
+2026-11-10 10 → 2026-12-09 11（+1）
 
 
 ---

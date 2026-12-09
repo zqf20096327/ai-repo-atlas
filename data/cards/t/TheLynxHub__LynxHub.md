@@ -2,9 +2,9 @@
 
 ⭐ 428 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 个人维护
 
-**给 AI 高级用户的一站式本地 AI 接口管理桌面环境**
+**给 AI 管理者的可扩展终端/浏览器统一工作台**
 
-基于 Electron 的跨平台桌面环境，面向本地 AI 工具用户，将多个 AI WebUI 的安装、定位、配置与启动整合到统一工作区。核心机制：模块化架构允许开发者编写模块添加新 AI WebUI；参数管理器可视化组织启动参数；内置终端与浏览器多标签并行运行多个实例；提供 Git 分支切换、仓库重置、扩展批量更新等管理功能。支持 X64/ARM64 及 Portable 版本；macOS 为未签名应用，首次启动需手动绕过安全警告。
+面向本地 AI 界面管理者的开源桌面环境（Electron + React + TypeScript）：安装、定位、配置、更新 AI WebUI，提供可视化参数管理、自定义启动命令、启动前自动化、内置终端与浏览器、多标签 multitasking、Git 分支/重置/stash 控制。模块化设计支持开发者编写模块扩展新 AI WebUI，扩展支持运行时动态注入；提供 X64/ARM64 与 Portable 版本。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 模块化架构：开发者可创建并分享模块，为工作区添加新 AI WebUI
-- 参数管理器：可视化添加/编辑启动参数并保存预设
-- 内置终端与浏览器，多标签同时运行多个 AI 实例
-- 扩展管理：查找、安装、批量更新 AI 扩展
+- 统一管理多个 AI WebUI：安装、分支切换、更新、参数预设与自定义启动命令
+- 模块化架构：开发者可编写模块新增 AI WebUI，扩展通过 Module Federation 运行时注入
+- 内置终端（PTY）与浏览器，多实例标签并行，自动检测并启动 WebUI URL
+- 跨平台：X64/ARM64（Windows/Linux/macOS）及 Portable 版本
 
 ## 适用场景
 
-- 在一处统一安装、配置并启动多个本地 AI WebUI
-- 通过内置终端和浏览器在多标签间切换管理 AI 实例
-- 自定义 AI 接口的启动命令和启动前自动化操作
+- 把多个本地 AI WebUI 的安装、启动、参数配置集中到一个工作台
+- 在管理 AI 界面的同时切换到内置终端和浏览器操作
+- 为团队或社区分发可定制的 AI 界面模块与扩展
 
 ## 场景标签
 
- · 领域:AI 工具管理/开发工具
+ · 领域:AI 开发管理工具
 
 ## 证据(README 行号)
 
-> L17: _An open-source, highly modular environment built for AI power users to configure, manage, and run local AI interfa
-> L33: - **Modular Design:** Developers can create and share modules that
-> L36: 🚀 **Manage Your AI Interfaces:** Handle your AI WebUIs easily from one place.
+> L16: _An open-source, highly modular environment built for AI power users to configure, manage, and run local AI interfa
+> L33:  add new AI WebUIs, complete with pre-set arguments, extensions, commands, etc.
+> L37: - **Install, Locate & Configure:** Set up new AI interfaces with options for specific branches, clone depth, and qu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TheLynxHub/LynxHub 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
     y-axis "stars" 425 --> 430
     line [426, 427, 426, 427, 429, 428, 428]
 ```
 
-2026-11-08 426 → 2026-12-08 428（+2）
+2026-11-10 426 → 2026-12-09 428（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f1db7bffcec6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `13280451e84b` · [字段定义](../../DATASET.md)*

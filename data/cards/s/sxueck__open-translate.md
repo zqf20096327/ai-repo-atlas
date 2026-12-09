@@ -43,13 +43,13 @@ Chrome 浏览器扩展：通过用户配置的 OpenAI 兼容 API 端点（GPT、
 
 ```mermaid
 xychart-beta
-    title "sxueck/open-translate 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "sxueck/open-translate 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-08 25 → 2026-12-08 26（+1）
+2026-11-10 26 → 2026-12-09 26（+0）
 
 
 ---

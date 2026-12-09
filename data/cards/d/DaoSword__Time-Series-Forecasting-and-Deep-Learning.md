@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaoSword/Time-Series-Forecasting-and-Deep-Learning 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-12-08"]
-    y-axis "stars" 809 --> 815
-    line [810, 811, 812, 813, 814, 814]
+    title "DaoSword/Time-Series-Forecasting-and-Deep-Learning 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-12-09"]
+    y-axis "stars" 810 --> 815
+    line [811, 812, 813, 814, 814]
 ```
 
-2026-11-08 810 → 2026-12-08 814（+4）
+2026-11-10 811 → 2026-12-09 814（+3）
 
 
 ---

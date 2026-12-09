@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "maitbayev/the-elements-of-statistical-learning 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05", "2026-12-08"]
+    title "maitbayev/the-elements-of-statistical-learning 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-05", "2026-12-09"]
     y-axis "stars" 430 --> 434
-    line [432, 433, 432, 431, 431]
+    line [433, 432, 431, 431]
 ```
 
-2026-11-08 432 → 2026-12-08 431（-1）
+2026-11-10 433 → 2026-12-09 431（-2）
 
 
 ---

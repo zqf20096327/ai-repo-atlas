@@ -45,12 +45,12 @@ Ragstar 连接 dbt 项目（dbt Cloud、GitHub 或 zip 上传），从模型与�
 ```mermaid
 xychart-beta
     title "pragunbhutani/dbt-llm-agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 179 --> 181
     line [180, 180]
 ```
 
-2026-11-08 180 → 2026-12-08 180（+0）
+2026-11-10 180 → 2026-12-09 180（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # ldbumble/taskuary
 
-⭐ 157 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
-**本地运行的工作收件箱：代理代劳邮件与工单，发出前你审批**
+**把邮件/聊天/工单聚成一列、由 agent 处理且需人工批准的本地工作台**
 
-将邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram）、GitHub、告警与定时报告汇入一条待办列表，由代理逐项处理——查资料、起草回复、生成表格、填表单——每项产出以卡片等待用户按下 Send/Pay/Post 才发出。AI 可自选：Claude Code、Codex、Gemini、API key 或本地模型。内置提示注入防护（分诊无工具、陌生人不能触发代理、凭证不进提示词），数据保存在本地单文件，支持手机经 WhatsApp/Telegram 操作，Windows 安装包或 pip/Docker 安装。
+本地运行的开源工作台：将 Gmail/Outlook、Slack/Teams/WhatsApp/Telegram、GitHub、告警与定时报告汇入同一列表并分拣为 Tasks/Reports/FYI；agent 对每条任务读取线索、查询系统、使用真实浏览器，产出回复、带附件的帖子、代填的支付页等成品，每项外发动作以卡片形式等待用户点击 Send/Pay/Post 批准。通过 LEARNED.md 记忆用户偏好；针对提示注入采取分级防护（triage 无工具、陌生人不触发 agent、凭据不进入托管模型提示）。Windows 安装包或 pip/Docker 运行，需 Python 3.10+，自带浏览器 Demo；早期版本 v0.4.8.3，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 邮件/聊天/工单/报告汇入单一待办列表并自动分诊
-- 代理产出（回复、表格、发帖、支付）以卡片等待用户逐一审批
-- 自带提示注入缓解措施：分诊只标记、不可逆操作需人工按下
-- LEARNED.md 记忆用户偏好与授权信息
+- 邮件/聊天/工单/报告汇入单一列表并自动分拣为 Tasks、Reports、FYI
+- agent 产出成品（回复、帖子、填好的支付页），外发全部需人工按钮批准
+- 提示注入防护：triage 无工具、陌生发件人需 Trust、凭据从提示中剥离
+- 本地文件存储；配本地模型时数据不出本机
 
 ## 适用场景
 
-- 让代理起草邮件回复并逐一审批后发出
-- 从手机经 WhatsApp/Telegram 处理工作清单
-- 用本地模型在数据不出本机的前提下跑代理工作流
+- 把多个收件箱和群聊统一到一个待办列表处理
+- 让 agent 起草回复/帖子/表格，人工确认后再发出
+- 用本地模型处理邮件以保持数据不出本机
+- 通过 WhatsApp 或 Telegram 在手机上处理任务列表
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L11: **AI agents that work your inbox. You approve what leaves.**
+> L13: Taskuary pulls mail, chats, tickets and reports into one list. An agent works each item - researches, drafts the
+> L14: reply, builds the spreadsheet, fills the form - and hands you one button: **Send**, **Pay**, **Post**. Nothing goes
 > L17: Runs on your computer. Free, open source, bring your own AI (Claude Code, Codex, Gemini, an API key, or a local
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ldbumble/taskuary 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 147 --> 158
-    line [148, 149, 150, 151, 152, 154, 155, 156, 157, 157]
+    title "ldbumble/taskuary 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 148 --> 158
+    line [149, 150, 151, 152, 154, 155, 156, 157, 157]
 ```
 
-2026-11-08 148 → 2026-12-08 157（+9）
+2026-11-10 149 → 2026-12-09 157（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7733b126f1a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `610cc146ddef` · [字段定义](../../DATASET.md)*

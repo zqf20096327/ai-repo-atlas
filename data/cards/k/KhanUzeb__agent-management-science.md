@@ -45,12 +45,12 @@ AMS 是一个以 SKILL.md 与参考文档形式安装的 Agent Skill，不含可
 ```mermaid
 xychart-beta
     title "KhanUzeb/agent-management-science 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-08 3（+0）
+2026-12-04 3 → 2026-12-09 3（+0）
 
 
 ---

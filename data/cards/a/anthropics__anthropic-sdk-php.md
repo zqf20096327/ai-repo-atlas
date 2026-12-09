@@ -2,9 +2,9 @@
 
 ⭐ 203 · PHP · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/anthropic-sdk-php) · 组织维护
 
-**PHP 开发者接入 Claude API 的官方 SDK**
+**在 PHP 应用中接入 Claude API 的官方 SDK**
 
-Anthropic 官方 PHP SDK，封装 Claude API 供 PHP 应用调用。通过 Composer 安装，依赖 PSR-18 HTTP 客户端（如 Guzzle），要求 PHP 8.1.0+。README 提供快速上手示例（创建 Client 并调用 API），完整文档托管在 platform.claude.com。许可为 Apache 2.0，早期版本及先前合并的第三方贡献保留 MIT 许可。
+Anthropic 官方 PHP SDK，通过 composer 安装后在 PHP 应用中调用 Claude API。SDK 依赖 PSR-18 HTTP 客户端，未安装时可添加 Guzzle 作为依赖。要求 PHP 8.1.0 及以上，完整文档位于 platform.claude.com，采用 Apache 2.0 许可，早于许可变更的版本及合并的第三方贡献保留 MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,14 @@ Anthropic 官方 PHP SDK，封装 Claude API 供 PHP 应用调用。通过 Compo
 
 ## 能力要点
 
-- Composer 一行安装（anthropic-ai/sdk:^1.17.0）
-- 基于 PSR-18 HTTP 客户端抽象，可搭配 Guzzle
-- 官方文档站点提供完整 API 参考
-- Apache 2.0 与历史 MIT 双许可说明
+- composer require 一行安装（anthropic-ai/sdk:^1.18.0）
+- 基于 PSR-18 HTTP 客户端标准，可搭配 Guzzle
+- 要求 PHP 8.1.0+，Apache 2.0 许可
 
 ## 适用场景
 
-- 在 PHP Web 应用中调用 Claude 模型
-- 为 Laravel/Symfony 项目集成 Anthropic API
-- 服务端 PHP 脚本访问语言模型能力
+- 在 PHP 项目中调用 Claude API
+- 为 Laravel/Symfony 等 PHP 应用接入模型能力
 
 ## 场景标签
 
@@ -38,20 +36,20 @@ Anthropic 官方 PHP SDK，封装 Claude API 供 PHP 应用调用。通过 Compo
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for PHP provides access to the Claude API from PHP applications.
-> L14: composer require "anthropic-ai/sdk:^1.17.0"
+> L14: composer require "anthropic-ai/sdk:^1.18.0"
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-php 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 197 --> 204
-    line [198, 201, 202, 201, 202, 201, 200, 201, 203, 203]
+    title "anthropics/anthropic-sdk-php 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 199 --> 204
+    line [201, 202, 201, 202, 201, 200, 201, 203, 203]
 ```
 
-2026-11-08 198 → 2026-12-08 203（+5）
+2026-11-10 201 → 2026-12-09 203（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a99fe39b76c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b3c0c992f77e` · [字段定义](../../DATASET.md)*

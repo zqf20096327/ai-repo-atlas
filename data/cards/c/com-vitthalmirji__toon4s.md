@@ -47,12 +47,12 @@ toon4s 是 Token-Oriented Object Notation（TOON）在 JVM 上的 Scala 实现�
 ```mermaid
 xychart-beta
     title "com-vitthalmirji/toon4s 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-08 32 → 2026-12-08 32（+0）
+2026-11-10 32 → 2026-12-09 32（+0）
 
 
 ---

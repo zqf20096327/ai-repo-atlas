@@ -46,13 +46,13 @@ Smart Compact 是 Pi Coding Agent 的上下文管理扩展：归档可恢复的�
 
 ```mermaid
 xychart-beta
-    title "alpertarhan/pi-smart-compact 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-08"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    title "alpertarhan/pi-smart-compact 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    y-axis "stars" 38 --> 41
+    line [39, 40, 40]
 ```
 
-2026-11-08 38 → 2026-12-08 40（+2）
+2026-11-10 39 → 2026-12-09 40（+1）
 
 
 ---

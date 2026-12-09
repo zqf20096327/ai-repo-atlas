@@ -44,13 +44,13 @@ AutoGluon Assistant（又名 MLZero）是由多智能体驱动的自动化机器
 
 ```mermaid
 xychart-beta
-    title "autogluon/autogluon-assistant 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-12-08"]
-    y-axis "stars" 310 --> 315
-    line [311, 312, 313, 314, 314]
+    title "autogluon/autogluon-assistant 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-12-09"]
+    y-axis "stars" 311 --> 315
+    line [312, 313, 314, 314]
 ```
 
-2026-11-08 311 → 2026-12-08 314（+3）
+2026-11-10 312 → 2026-12-09 314（+2）
 
 
 ---

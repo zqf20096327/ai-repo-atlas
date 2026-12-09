@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chushixixin/dsh-harness-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "chushixixin/dsh-harness-mcp-server 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17, 17]
 ```
 
-2026-11-08 14 → 2026-12-08 17（+3）
+2026-11-10 15 → 2026-12-09 17（+2）
 
 
 ---

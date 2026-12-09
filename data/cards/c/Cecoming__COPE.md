@@ -45,13 +45,13 @@ CVPR 2026 论文 COPE 的官方 PyTorch 仓库，针对遮挡行人重识别（O
 
 ```mermaid
 xychart-beta
-    title "Cecoming/COPE 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "Cecoming/COPE 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-08 17 → 2026-12-08 18（+1）
+2026-11-10 18 → 2026-12-09 18（+0）
 
 
 ---

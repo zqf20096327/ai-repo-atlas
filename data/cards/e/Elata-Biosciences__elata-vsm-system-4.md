@@ -49,12 +49,12 @@ Elata Biosciences（DAO 组织）维护的 VSM System 4 实现：作为组织的
 ```mermaid
 xychart-beta
     title "Elata-Biosciences/elata-vsm-system-4 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-08 25 → 2026-12-08 25（+0）
+2026-11-10 25 → 2026-12-09 25（+0）
 
 
 ---

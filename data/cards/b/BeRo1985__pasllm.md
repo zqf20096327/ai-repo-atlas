@@ -2,9 +2,9 @@
 
 ⭐ 110 · Pascal · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/BeRo1985/pasllm) · 个人维护
 
-**面向本地运行 LLM 的纯 Object Pascal 推理引擎**
+**Pascal 原生本地 LLM/图像/音乐推理引擎，开发者本地运行模型**
 
-以纯 Object Pascal 实现的本地 LLM 推理引擎，无需 Python 与外部依赖，兼容 Delphi ≥11.2 与 FreePascal ≥3.3.1。支持 Llama、Qwen、Phi、Gemma、Mixtral 等多种架构，提供自研 Q4*NL 等 4/8 位量化格式；推理可在 CPU、Vulkan 设备或 Apple Metal 上运行，并支持将部分 transformer 层放在 GPU、其余放在 CPU 的分层放置。提供 CLI 与 FMX/VCL/LCL 桌面聊天应用，可直接读取 Hugging Face SafeTensors 目录与 GGUF 文件，部分模型无需转换直接加载。预量化模型托管在外部网盘，需放入 bin/models/ 目录。
+以 Object Pascal 实现的本地推理引擎，无 Python 及外部依赖，覆盖语言模型推理、文生图/图像编辑与音乐生成。支持 Llama、Qwen、Phi、Gemma、Mixtral 等多种架构与自研 Q4*NL 等 4/8 位量化格式；可在 CPU、Vulkan 或 Metal 上运行，并支持将 transformer 层后缀放在 GPU 的混合放置。CLI 直接读取 Hugging Face SafeTensors 目录与 GGUF 文件（部分直接加载、部分转换缓存），提供 CLI 与 FMX/VCL/LCL 桌面 GUI，含工具调用、聊天记录与上下文自动压缩机制。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,38 +21,38 @@
 ## 能力要点
 
 - 纯 Object Pascal 实现，推理无 Python 与外部依赖
-- CPU / Vulkan / Metal 三种后端，支持 GPU-CPU 分层放置
-- 自研 Q40NL/Q41NL/Q42NL/Q43NL 4 位量化格式
-- CLI 与桌面 GUI（FMX/VCL/LCL）双形态，支持文本、图像与音频输入
+- CPU/Vulkan/Metal 三种后端，支持 GPU-CPU 层混合放置
+- CLI 可直接读取 HF SafeTensors 目录与 GGUF，部分模型免转换加载
+- 自研 Q40NL–Q43NL 4 位量化格式与文本/图像/音乐多模态生成
 
 ## 适用场景
 
-- 在无 Python 环境的 Pascal/Delphi 项目中嵌入本地 LLM 推理
-- 用 CLI 对本地 GGUF 或 SafeTensors 模型做文本/图像/音频生成
-- 在桌面端通过 Vulkan 或 Metal 后端运行聊天对话
+- 在本地离线运行语言模型进行文本对话与工具调用
+- 用 Pascal/Delphi 应用内嵌 LLM 推理能力
+- 本地生成与编辑图像、生成音乐并分离音轨
 
 ## 场景标签
 
-`聊天机器人` `推理引擎` `模型量化` · 领域:对话与助手
+`推理引擎` `图像生成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: A high-performance Large Language Model inference engine written in pure Object Pascal.
+> L7: A local inference engine for language models, music and image generation, written in Object Pascal.
 > L11: PasLLM is a native Pascal implementation for running LLMs locally with optimized quantization and inference capabil
-> L13: Inference runs on the CPU, on a Vulkan compute device, or on an Apple GPU through Metal. The graph planner can plac
+> L25: - **CLI and GUI** - Both command-line interface and visual applications (FMX, VCL, LCL)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BeRo1985/pasllm 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
     y-axis "stars" 108 --> 111
     line [109, 110, 110]
 ```
 
-2026-11-08 109 → 2026-12-08 110（+1）
+2026-11-10 109 → 2026-12-09 110（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f40e4f07da69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e5e1698a0f7a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # lgalabru/axel
 
-⭐ 352 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 个人维护
+⭐ 352 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 组织维护
 
-**终端里的多 Agent 编排工具：线程化驱动编码 Agent**
+**为 Rex 终端编排多个编码 agent 的线程与命名代理管理器**
 
-面向在终端使用编码 Agent 的开发者：以「线程」为单位组织任务意图与执行记录，线程独立于进程、窗口与机器存在，以签名事件在其他机器间合并。可创建多个具名 Agent，各自拥有 Ed25519 密钥、权限、预算与技能集，在线程中互相移交 diff 协作。通过 ACP 协议以内置适配器驱动 Claude Code 与 Codex，其余 harness 经各自 ACP 模式接入；默认自动执行但拦截不可逆命令并按预算封顶。安装脚本、Homebrew、Nix 三种途径，需搭配 Rex 终端与至少一个 harness 使用。
+运行于 Rex 终端的 agent 编排程序：以线程组织任务，线程以签名事件记录，可在多台机器间合并续接；支持创建多个命名 agent，各自拥有 Ed25519 密钥、权限、预算与技能集。通过 Agent Client Protocol 内置适配器驱动 Claude Code 与 Codex，并经 ACP 模式接入 Antigravity、Hermes、OpenCode、Goose 等多个 harness；提供 Nous Portal 代理密钥转发、token 用量仪表盘、远程主机托管与 AXEL.md 统一技能配置。需安装 Rex 且依赖一个编码 agent harness。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 线程跨进程、跨机器持久存在，以签名事件合并
-- 具名 Agent 各有独立密钥、权限、预算与技能加载
-- 经 ACP 协议驱动 Claude Code/Codex，状态来自 hooks 与协议而非屏幕抓取
-- AXEL.md 单文件统一下发给所有 harness 的上下文与技能
+- 线程以签名事件持久化，跨机器合并并可远程续接
+- 经 ACP 内置适配器（无 Node）驱动 Claude Code 与 Codex
+- 每 agent 独立 Ed25519 密钥、权限、预算与技能集
+- axel usage 用量仪表盘按 agent/模型/线程统计 token 与成本
 
 ## 适用场景
 
-- 让一个 Agent 写代码、另一个用不同模型审查 diff
-- 在笔记本合盖后于其他机器继续未完成的 Agent 任务
-- 将 Agent 分配到 tailnet 中的远程主机运行且密钥不出本机
+- 在终端里用多个 agent 分工完成构建与代码评审
+- 合上笔记本后继续运行并从其他机器接续任务
+- 用统一密钥代理管理 Claude Code/Codex/Antigravity 的登录
+- 统计与解读多 agent 的 token 消耗与费用去向
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L8:  Agent orchestration, designed for Rex.
-> L57: `codex`, `goose`, `cursor/sonnet`. Axel drives Claude Code and Codex over the Agent Client
-> L114: You'll need Rex and a harness:
+> L57: `codex`, `antigravity`, `cursor/sonnet`. Axel drives Claude Code and Codex over the Agent
+> L194: An agent runs on a harness: a coding agent's own CLI, which Axel drives over ACP. Install the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lgalabru/axel 星数(近 22 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 211 --> 350
-    line [222, 233, 248, 266, 282, 286, 305, 313, 316, 318, 322, 325, 327, 328, 329, 330, 331, 334, 335, 337, 339, 339]
+    title "lgalabru/axel 星数(近 21 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 222 --> 363
+    line [233, 248, 266, 282, 286, 305, 313, 316, 318, 322, 325, 327, 328, 329, 330, 331, 334, 335, 337, 339, 352]
 ```
 
-2026-11-08 222 → 2026-12-08 339（+117）
+2026-11-10 233 → 2026-12-09 352（+119）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `cfc5a53f3b4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `b8802daf9eb9` · [字段定义](../../DATASET.md)*

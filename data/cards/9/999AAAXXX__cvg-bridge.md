@@ -45,12 +45,12 @@ Node.js 编写的本地反向代理，将 Converge/enter.pro 上游网关转换�
 ```mermaid
 xychart-beta
     title "999AAAXXX/cvg-bridge 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-08 4 → 2026-12-08 4（+0）
+2026-11-10 4 → 2026-12-09 4（+0）
 
 
 ---

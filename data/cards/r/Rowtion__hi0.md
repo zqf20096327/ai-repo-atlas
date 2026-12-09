@@ -46,12 +46,12 @@ Hi0 在本地 micro-VM 中运行一个隔离的 Linux 桌面，供 Claude Code�
 ```mermaid
 xychart-beta
     title "Rowtion/hi0 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-07 4 → 2026-12-08 4（+0）
+2026-12-07 4 → 2026-12-09 5（+1）
 
 
 ---

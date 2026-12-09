@@ -46,13 +46,13 @@ ABI（Agentic Brain Infrastructure）将 LLM 接入组织自身的本体，提�
 
 ```mermaid
 xychart-beta
-    title "jupyter-naas/abi 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 174 --> 178
-    line [177, 176, 175, 175]
+    title "jupyter-naas/abi 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 174 --> 177
+    line [176, 175, 175]
 ```
 
-2026-11-08 177 → 2026-12-08 175（-2）
+2026-11-10 176 → 2026-12-09 175（-1）
 
 
 ---

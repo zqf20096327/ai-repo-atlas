@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0bserver07/Study-Reinforcement-Learning 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 167 --> 169
-    line [168, 168]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 167 --> 170
+    line [168, 169]
 ```
 
-2026-11-08 168 → 2026-12-08 168（+0）
+2026-11-10 168 → 2026-12-09 169（+1）
 
 
 ---

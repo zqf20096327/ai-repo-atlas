@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "robtacconelli/Nacrith-GPU 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    title "robtacconelli/Nacrith-GPU 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 25]
 ```
 
-2026-11-08 23 → 2026-12-08 25（+2）
+2026-11-10 24 → 2026-12-09 25（+1）
 
 
 ---

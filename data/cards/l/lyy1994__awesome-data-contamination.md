@@ -44,12 +44,12 @@ Awesome Data Contamination 维护大语言模型评测中数据污染问题的�
 ```mermaid
 xychart-beta
     title "lyy1994/awesome-data-contamination 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 117 --> 119
     line [118, 118]
 ```
 
-2026-11-08 118 → 2026-12-08 118（+0）
+2026-11-10 118 → 2026-12-09 118（+0）
 
 
 ---

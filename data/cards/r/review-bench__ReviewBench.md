@@ -2,9 +2,9 @@
 
 ⭐ 127 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/review-bench/ReviewBench) · [官网](https://review-bench.ai) · 组织维护
 
-**评测 AI 代码审查系统的可复现基准（25+219 个真实 PR）**
+**评估 AI 代码审查系统的可复现基准（219 个真实 PR）**
 
-GitHub 开发的开源基准，用于在真实 pull request 上评测 AI 代码审查系统。每个 PR 配有人工审核的 golden findings 作为 ground truth，通过比对 agent 产出与参考集衡量其识别有效问题并避免误报的能力，结果可按严重度与类别维度查看。仓库包含 25 任务测试集、219 任务全集、仓库镜像、标注分类器脚本、本地判定 CLI 与公开 Harbor 基准；上榜需经自助门户提交，本地结果仅用于开发调优。
+GitHub 开发的代码审查系统基准：提供经人工审核的 golden findings 集作为标准答案，将 agent 的审查发现与参照集对比，衡量识别有效问题的可靠性并统计误报；结果可按严重度与类别维度查看。语料含 25 个测试任务与 219 个完整任务，来自 25/187 个仓库并配有镜像仓库以保证可复现；提供本地评审脚本、judging CLI、Codex CLI 示例适配器与自服务提交流程，榜单结果须通过官方 portal 提交。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitHub 开发的开源基准，用于在真实 pull request 上评测 AI 代码�
 
 ## 能力要点
 
-- 25 个测试集任务与 219 个全集任务，覆盖多语言与变更规模
-- 人工审核的 golden findings 作为 ground truth（共 2,565 条）
-- 源仓库镜像保证基准在原仓库被删/改写后仍可运行
-- 本地离线评测 CLI 支持自选 LLM judge
+- 25 个测试任务与 219 个完整任务，附带人工审核的 golden findings
+- 每个源仓库配有镜像，上游被删仍可复现运行
+- 提供 judging CLI，可自选 LLM judge 私下评分调优
+- 通过自服务门户提交评审 agent，凭据经 Azure Key Vault 注入容器
 
 ## 适用场景
 
-- 上线前在标准 PR 集上离线评测自家代码审查 agent
-- 通过自助门户将审查器提交到公开排行榜
-- 用公开 judge prompt 在本地对全集打分调优
+- 在本地对自家代码审查 agent 做离线基准测试与调优
+- 将代码审查产品提交到公开排行榜获得官方评分
+- 按严重度和类别分析审查 agent 的误报情况
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ GitHub 开发的开源基准，用于在真实 pull request 上评测 AI 代码�
 ## 证据(README 行号)
 
 > L4: ReviewBench, developed by GitHub, is an open, reproducible benchmark for evaluating AI code review systems on real-w
+> L6: For each pull request, the benchmark provides a human-reviewed golden set of code review findings that serves as the
 > L34:  Privately score findings for tuning with an LLM judge you choose.
-> L157: runs and locally generated metrics are for development only and cannot be
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "review-bench/ReviewBench 星数(近 20 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 95 --> 128
-    line [97, 98, 100, 102, 106, 108, 111, 112, 114, 116, 118, 119, 120, 122, 123, 124, 125, 126, 125, 125]
+    title "review-bench/ReviewBench 星数(近 19 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 96 --> 129
+    line [98, 100, 102, 106, 108, 111, 112, 114, 116, 118, 119, 120, 122, 123, 124, 125, 126, 125, 127]
 ```
 
-2026-11-08 97 → 2026-12-08 125（+28）
+2026-11-10 98 → 2026-12-09 127（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7eca21c56a10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d0575add9a10` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Laravel 的 Composer 包，通过 artisan 命令读取 lang 目录下源语言�
 ```mermaid
 xychart-beta
     title "kargnas/laravel-ai-translator 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
     y-axis "stars" 248 --> 251
     line [249, 250, 250]
 ```
 
-2026-11-08 249 → 2026-12-08 250（+1）
+2026-11-10 249 → 2026-12-09 250（+1）
 
 
 ---

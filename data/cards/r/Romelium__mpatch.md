@@ -46,12 +46,12 @@ mpatch 是用 Rust 编写的补丁应用工具，提供 CLI、Rust 库与 Python
 ```mermaid
 xychart-beta
     title "Romelium/mpatch 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-08 24 → 2026-12-08 24（+0）
+2026-11-10 24 → 2026-12-09 24（+0）
 
 
 ---

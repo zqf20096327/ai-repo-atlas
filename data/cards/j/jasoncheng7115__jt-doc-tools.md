@@ -2,9 +2,9 @@
 
 ⭐ 253 · HTML · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
 
-**自架式 PDF/Office 文件处理平台，54 个工具整合文档工作流**
+**给企业/机关的自架 PDF 与 Office 文件处理平台，54 个工具**
 
-自架、开源（AGPL v3）的整合式 PDF/Office 文件处理平台，覆盖填单用印、水印、合并拆分、转档、扫描拼合、去识别化、差异比对、逐句翻译、电子发票处理、OCR 等工具。企业功能含本机/LDAP/AD 认证、SSO（OIDC/SAML）、RBAC、稽核记录、SIEM 转送、REST API 与 MCP 接口。数据不上云，Linux/macOS/Windows 可单机或内网架站。部分工具需 OxOffice/LibreOffice 引擎，AI 相关功能（公文撰拟、会议摘要等）为可选项，多数工具不依赖 LLM。
+自架式、开源（AGPL v3）的整合式 PDF / Office 文件处理平台，整合 54 个工具，覆盖填单用印、浮水印、合并拆分、转档、OCR 文字辨识、去识别化、差异比对、逐句与整档翻译、电子发票处理、公文撰拟、名片辨识等。企业提供本机/LDAP/AD 认证、SSO（OIDC+SAML）、RBAC、稽核记录、SIEM 转送、用印申请流程与 REST API、MCP 接口。数据不出内网，Linux/macOS/Windows 均可单机或内网站点部署。部分工具标注需 OxOffice/LibreOffice 引擎。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 54 个工具整合 PDF/Office 处理流程，28 个工具无需 Office 引擎
-- 本机/LDAP/AD 认证、SSO、RBAC、稽核记录与 SIEM 转送
-- OCR 双引擎（EasyOCR 预设/Tesseract 备援），支持外部 GPU 识别服务器
-- MCP 接口供 Claude Code/Codex/OpenCode 调用工具，AI 用印逐颗章核准
+- 54 个工具整合：用印、OCR、转档、去识别化、翻译、发票处理、公文撰拟等
+- 企业功能：LDAP/AD 认证、SSO、RBAC、稽核记录、SIEM 转送、用印核准流程
+- OCR 双引擎（EasyOCR 预设 + Tesseract），支持外部 GPU 识别服务器部署
+- MCP 接口可让 Claude Code / Codex / OpenCode 呼叫非 LLM 工具
 
 ## 适用场景
 
-- 企业内网自架文档处理平台，数据不出内网
-- 公文/标书场景的用印申请、骑缝章与页面尺寸统一
-- 扫描件批量 OCR 并转为可搜索 PDF
-- 台湾电子发票 QR Code 批量解出并导出报帐表格
+- 机关/企业内部自架文件处理平台，替代将文件上传云端服务
+- 公文撰拟与逐条溯源的会议纪要整理
+- 发票、名片、乘车证明的批量辨识与报账整理
+- 敏感文件去识别化与加密纸本备份
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `文档解析` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L28: > 整合式 PDF / Office 文件處理平台，54 個工具整合解決：**填單用印**、**浮水印**、**多頁合併 / 拆分 / 旋轉 / 整理**、**轉檔**、**掃描拼合**、**去識別化**、**字數統計**、**註
 > L30: > 企業功能：**本機 / LDAP / AD 多領域認證**、**SSO 單一登入**(OIDC + SAML，可接 M365 / Google / Keycloak)、**RBAC 角色權限**、**稽核記錄**、**SIEM
-> L123: - **名片辨識**（Beta）— 名片照片或掃描檔一次匯入（手機可以連拍），一張照片放好幾張名片也能自動切卡（可拖四角修正），辨識姓名 / 公司 / 職稱 / 電話 / 分機 / Email / 統編 / 地址（繁中＋英文，也
+> L119: - **OCR 文字辨識** — 掃描 PDF / 圖片跑 OCR 後變可搜尋、可滑鼠選取複製（同 macOS 預覽程式 Live Text 概念）；雙引擎（**EasyOCR** 預設，中日韓辨識準確度高；**Tesserac
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jasoncheng7115/jt-doc-tools 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 245 --> 254
-    line [246, 247, 248, 250, 251, 253, 253]
+    title "jasoncheng7115/jt-doc-tools 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 246 --> 254
+    line [247, 248, 250, 251, 253, 253]
 ```
 
-2026-11-08 246 → 2026-12-08 253（+7）
+2026-11-10 247 → 2026-12-09 253（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `81c8494c8015` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f7ac6dacbded` · [字段定义](../../DATASET.md)*

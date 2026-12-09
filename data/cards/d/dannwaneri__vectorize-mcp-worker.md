@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dannwaneri/vectorize-mcp-worker 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "dannwaneri/vectorize-mcp-worker 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-08 27 → 2026-12-08 29（+2）
+2026-11-10 28 → 2026-12-09 30（+2）
 
 
 ---

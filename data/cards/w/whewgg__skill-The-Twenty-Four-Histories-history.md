@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "whewgg/skill-The-Twenty-Four-Histories-history 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-12", "2026-12-08"]
+    title "whewgg/skill-The-Twenty-Four-Histories-history 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-12", "2026-12-09"]
     y-axis "stars" 5 --> 12
-    line [7, 6, 11, 11]
+    line [6, 11, 11]
 ```
 
-2026-11-02 7 → 2026-12-08 11（+4）
+2026-11-06 6 → 2026-12-09 11（+5）
 
 
 ---

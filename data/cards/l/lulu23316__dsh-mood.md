@@ -46,12 +46,12 @@ dsh-mood 是 DeepSeek Harness 的插件：以六维状态机（valence/arousal/d
 ```mermaid
 xychart-beta
     title "lulu23316/dsh-mood 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-08 4 → 2026-12-08 4（+0）
+2026-11-10 4 → 2026-12-09 4（+0）
 
 
 ---

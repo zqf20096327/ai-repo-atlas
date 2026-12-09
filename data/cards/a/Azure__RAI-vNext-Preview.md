@@ -46,12 +46,12 @@ Azure Machine Learning 负责任 AI 仪表板的公开预览仓库，通过 SDK 
 ```mermaid
 xychart-beta
     title "Azure/RAI-vNext-Preview 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

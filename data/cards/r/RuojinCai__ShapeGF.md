@@ -45,12 +45,12 @@ ECCV 2020 论文 Learning Gradient Fields for Shape Generation 的 PyTorch 官�
 ```mermaid
 xychart-beta
     title "RuojinCai/ShapeGF 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 203 --> 205
     line [204, 204]
 ```
 
-2026-11-08 204 → 2026-12-08 204（+0）
+2026-11-10 204 → 2026-12-09 204（+0）
 
 
 ---

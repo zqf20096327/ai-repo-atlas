@@ -1,10 +1,10 @@
 # jieyefriic/rp-engine
 
-⭐ 1,207 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 组织维护 · 中文 README
+⭐ 1,207 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 个人维护 · 中文 README
 
-**Rust 编写的 YAML 原生 agent 工作流执行引擎，供开发者编排 LLM 任务**
+**Rust 编写的 YAML agent 工作流执行引擎**
 
-以 YAML 声明式文件描述 agent 工作流（节点、边、提示词、数据源、MCP 工具），引擎解析文件、解析依赖并执行图：发起 LLM 调用、运行 Rhai 脚本、查询数据库、调用 MCP 工具、迭代数据与编排多 agent 计划。面向构建 agent 应用的开发者，以 Rust crate 形式提供。它是 RicePrompt 可视化 agent IDE 的底层引擎。当前处于 0.1.x 阶段，API 可能在次版本间变化，需稳定性时应锁定精确版本。
+用户用单个 YAML 声明式文件描述 agent 工作流（节点、边、提示词、数据源、MCP 工具），引擎解析、解析依赖并按图执行：发起 LLM 调用、运行 Rhai 脚本、查询数据库、调用 MCP 工具、迭代数据、编排多 agent 计划。面向希望在代码中运行 agent 工作流的 Rust 开发者。附带 rp-eval CLI，在标注数据集上对比基线与候选工作流版本，支持 CI 门槛判定；提供 checkpoint/resume 支持长任务暂停恢复。API 处于 0.1.x，版本间可能变动。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单文件 YAML 描述完整工作流（图、提示词、数据源、provider）
-- 多 provider LLM 支持：OpenAI、Anthropic、Gemini、DeepSeek、Qwen 等及 OpenAI 兼容端点
-- 节点类型含 generate、transform（Rhai）、supervisor（多 agent 路由）、mcp/mcp_tools 等
-- 内置数据连接器：PostgreSQL、MySQL、MongoDB、Redis、Qdrant、S3 兼容存储、REST API
-- 长时任务的 checkpoint / resume 暂停恢复
+- 单个 YAML 文件声明完整工作流（图、提示词、数据源、provider）
+- 多 provider LLM 支持：OpenAI、Anthropic、Gemini、DeepSeek 等 11 家及 OpenAI 兼容端点
+- 节点类型含 supervisor 多 agent 路由、subgraph、iterator、Rhai 脚本、MCP 工具
+- rp-eval CLI 在标注数据集上做基线/候选工作流对比评估，支持 CI 集成
 
 ## 适用场景
 
-- 用声明式 YAML 定义并执行多步骤 LLM agent 工作流
-- 编排多 agent 计划并路由任务（supervisor 节点）
-- 在 Rust 应用中嵌入工作流执行能力
+- 用 YAML 定义并执行多 agent 工作流
+- 在 CI 中对比新旧工作流版本后决定是否升级
+- 对接数据库与 REST API 构建数据驱动的 LLM 流水线
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: YAML-native agent workflow execution engine, written in Rust.
-> L6: sources, MCP tools — and the engine parses it, resolves dependencies, and
 > L7: executes the graph: making LLM calls, running scripts, querying databases,
+> L8: calling MCP tools, iterating over data, and orchestrating multi-agent plans.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jieyefriic/rp-engine 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-07", "2026-12-09"]
     y-axis "stars" 1205 --> 1208
     line [1207, 1206, 1207, 1207]
 ```
 
-2026-11-08 1,207 → 2026-12-08 1,207（+0）
+2026-11-10 1,207 → 2026-12-09 1,207（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `274dc78e3f4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bbd228933232` · [字段定义](../../DATASET.md)*

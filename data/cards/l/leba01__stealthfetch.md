@@ -45,12 +45,12 @@ Python 网页抓取与清洗库，同时可作为 MCP server 供 Claude Desktop�
 ```mermaid
 xychart-beta
     title "leba01/stealthfetch 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-08 13 → 2026-12-08 13（+0）
+2026-11-10 13 → 2026-12-09 12（-1）
 
 
 ---

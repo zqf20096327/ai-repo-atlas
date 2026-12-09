@@ -44,13 +44,13 @@ CMU 团队提出的端到端 transformer 模型 UFM，直接回归像素位移�
 
 ```mermaid
 xychart-beta
-    title "UniFlowMatch/UFM 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 361 --> 364
-    line [362, 363, 363]
+    title "UniFlowMatch/UFM 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 362 --> 364
+    line [363, 363]
 ```
 
-2026-11-08 362 → 2026-12-08 363（+1）
+2026-11-10 363 → 2026-12-09 363（+0）
 
 
 ---

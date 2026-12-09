@@ -2,9 +2,9 @@
 
 ⭐ 114 · JavaScript · CC0-1.0 · 推送 2026-12-08 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
-**按金融职能组织的开源金融 AI Agent 双语清单**
+**开源金融 Agent 策展清单：按金融职能组织的双语目录**
 
-按研究、交易、运营、风险合规、个人理财、评测、回测等金融职能组织的开源 LLM 金融 Agent 目录，中英双语。每章说明所解决的问题、可研究的开源项目与一条避坑提示；条目按地区标记（如中国 A 股）与交易模式（模拟/实盘/模拟盘代码）。每日审阅新增提交，每周检查既有条目链接与维护状态，CI 运行 awesome-lint 与每周链接检查。
+按金融职能（数据与工具、投研、多智能体决策、交易与组合、量化自动化、会计、风控合规、个人理财、评估、回测）组织的开源金融 Agent 精选清单，提供英文/简体中文双语。每个章节说明所解决的问题、收录的开源项目与一条避坑提示；以地区旗帜标注中国 A 股等项目，以 (sim)/(live)/(paper) 标注交易模式。每日评审新提交并每周检查既有条目链接，CI 运行 awesome-lint 与每周链接检查。声明为短名单而非全目录，不构成投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 个金融职能章节覆盖数据、研究、交易、会计、合规、评测、回测
-- 收录 MCP server、经纪商官方 Agent 工具包与技能包等类别
-- 双语条目并以旗帜标记地区性数据源、(sim)/(live)/(paper) 标记交易模式
-- 每日维护新增提交，每周链接与维护状态检查
+- 按 10 个金融职能章节组织，每章含问题说明与避坑提示
+- 英文/简体中文双语，每日维护并每周链接检查
+- 以 🇨🇳 等地区旗帜与 (sim)/(live)/(paper) 标注项目属性
+- 附 Mermaid 地图与按使用目的（研究/交易/合规）的阅读路径
 
 ## 适用场景
 
-- 为构建金融研究或交易 Agent 查找开源数据与工具项目
-- 按章节路线（如 1→2→9）规划研究类 Agent 的技术选型
-- 用各章避坑提示作为面试或设计评审的失败模式清单
+- 为构建金融研究 Agent 挑选数据与工具项目
+- 为交易 Agent 找官方券商/交易所 MCP 与技能包
+- 用各章避坑提示做面试或设计评审的失败模式清单
+- 查找中国 A 股等地区化金融数据源
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Finance Agents Awesome
 > L3: > Open-source LLM agents for finance, organized by job: research, trading, operations, risk & compliance, personal f
 > L7: This list is organized by **financial function**. Trading is one chapter; for a deeper trading-only catalog, see LLM
-> L11: **Daily maintenance.** We review new submissions and look for finance-agent projects worth listing every day; proje
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aowang-ai/awesome-finance-agents 星数(近 15 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 18 --> 121
-    line [26, 44, 60, 72, 78, 88, 96, 109, 110, 111, 110, 111, 112, 113, 113]
+    title "aowang-ai/awesome-finance-agents 星数(近 14 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 37 --> 121
+    line [44, 60, 72, 78, 88, 96, 109, 110, 111, 110, 111, 112, 113, 114]
 ```
 
-2026-11-08 26 → 2026-12-08 113（+87）
+2026-11-10 44 → 2026-12-09 114（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a7fbc917b1c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5ce00b4f73df` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Camunda 维护的 AI coding skills 仓库，遵循 Agent Skills 开放标准（S
 ```mermaid
 xychart-beta
     title "camunda/skills 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-08 26 → 2026-12-08 27（+1）
+2026-11-10 26 → 2026-12-09 27（+1）
 
 
 ---

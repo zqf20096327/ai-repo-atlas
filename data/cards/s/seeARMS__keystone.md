@@ -2,9 +2,9 @@
 
 ⭐ 1,333 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
 
-**UniFi Protect 的虚拟 AI Key/AI Port：本地模型实现搜索与事件识别**
+**为 UniFi Protect 提供免费虚拟 AI Key/AI Port 的软件**
 
-以软件形式替代 Ubiquiti AI Key/AI Port 硬件，在自有主机上运行开源模型，接入 UniFi Protect 后提供自然语言与照片检索、事件文字描述、人脸与车牌识别，并可通过可选的虚拟 AI Port 为第三方 ONVIF 摄像头提供智能检测与音频告警。安装方式包括 Home Assistant OS 应用、Docker Compose、Proxmox LXC 与 Debian/Ubuntu 脚本；事件描述需额外配置 Ollama 或 API 视觉端点；声明为非官方社区项目，与 Ubiquiti 无关联。
+以软件形式替代 Ubiquiti 硬件 AI Key/AI Port：在自有电脑上运行开源模型，为 UniFi Protect 提供自然语言/照片搜索、事件描述、人脸与车牌识别，并通过可选虚拟 AI Port 让第三方 ONVIF 相机获得原生智能检测。采用 Home Assistant OS 应用、Docker Compose 或 Proxmox/Debian 安装脚本部署，以虚拟设备方式被 Protect 采纳。事件描述需另配 Ollama 或 API 视觉模型；不隶属 Ubiquiti，不含厂商固件与模型权重。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 自然语言与参考照片检索，本地 CPU 运行无需额外配置
-- 事件描述需配置 Ollama 或 API 视觉模型端点
-- 虚拟 AI Port 支持最多 10 路 HD ONVIF 第三方摄像头智能检测
-- 事件描述自动映射 Protect 内置标签，支持 webhook/MQTT 输出到 Home Assistant
+- 自然语言与照片搜索，本地 CPU 运行无需额外配置
+- 事件描述生成与多相机上下文共享（需 Ollama 或 API 视觉模型）
+- 虚拟 AI Port 支持最多 10 路 ONVIF 相机接入 Protect 智能检测
+- 人脸识别、车牌识别与语音转写均为本地处理，可选择性开启
 
 ## 适用场景
 
-- 用自有硬件给 UniFi Protect 增加语义搜索和事件描述
-- 给 Reolink/Amcrest 等第三方摄像头接入 Protect 智能检测
-- 本地识别人脸与车牌并归档到 Protect 的 Faces/Known Vehicles
+- 不想购买 Ubiquiti AI Key/Port 硬件，在自有主机上获得 Protect AI 功能
+- 让 Reolink/Amcrest 等 ONVIF 相机在 Protect 中获得智能检测
+- 在 Protect 原生搜索栏用一句话或参考照片查找录像
+- 通过 Home Assistant/MQTT 接收事件描述做自动化
 
 ## 场景标签
 
-`语义搜索` `目标检测` · 领域:知识与检索
+`人脸识别` `语义搜索` `语音识别` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L3: **A free, virtual AI Key and AI Port for UniFi Protect.**
 > L12: UniFi Protect's best AI features — plain-English search, detailed event descriptions, face and license plate recogn
-> L26: - **Plain-English & photo search (Find Anything)** — *on by default*
-> L29: - **Event descriptions** — *needs a vision model (Ollama or API)*
+> L16: **Works with both UniFi and third-party cameras.** UniFi cameras with smart detections (G4 and newer) get plain-Eng
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "seeARMS/keystone 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 503 --> 1249
-    line [565, 1066, 1187, 1187]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 489 --> 1409
+    line [565, 1066, 1187, 1333]
 ```
 
-2026-12-05 565 → 2026-12-08 1,187（+622）
+2026-12-05 565 → 2026-12-09 1,333（+768）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `df9f659abe58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `853cb30087de` · [字段定义](../../DATASET.md)*

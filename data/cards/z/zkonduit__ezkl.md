@@ -2,15 +2,15 @@
 
 ⭐ 1,239 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/zkonduit/ezkl) · [官网](https://docs.ezkl.xyz/) · 组织维护
 
-**在 zk-SNARK 中执行深度学习模型推理的证明引擎（ZKML）**
+**面向开发者的深度学习模型 zk-SNARK 推理与证明库**
 
-面向开发者的 ZKML 库与命令行工具：读取 ONNX 计算图与 JSON 样例输入，基于 Halo2 证明系统生成 ZK-SNARK 电路，可证明『在私有/公开数据上正确运行某模型并得到该输出』等语句；生成的证明可在链上（EVM）、浏览器或设备上低成本验证。提供 pip 安装的 Python 绑定、curl 脚本安装的 CLI 与 cargo 源码构建，支持 NVIDIA GPU 加速（Icicle）。限制：电路量化导致输出与 Python 略有差异。
+ezkl 是一个库和命令行工具，将 PyTorch/TensorFlow 等导出的 .onnx 计算图转换为 ZK-SNARK 电路，用于生成可验证的推理证明，例如证明在私有数据上运行了公开神经网络并得到某输出。后端采用 Halo2 证明系统，证明可在链上（EVM）、浏览器或设备上以较少计算资源验证。提供 Python 绑定、CLI 与源码构建三种方式；注意 BN254 弃用导致本仓库公开版本被弃用，不应用于安全关键场景。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 读取 ONNX 图生成 ZK-SNARK 电路（后端 Halo2）
-- 证明可在 EVM 链上、浏览器或设备上验证
-- 支持三种使用方式：Python、JavaScript、命令行
-- NVIDIA GPU 加速（Icicle feature），v21.0.0 经 Trail of Bits 审计
+- 将 .onnx 模型转换为 ZK-SNARK 电路并生成推理证明
+- 证明可在链上（EVM）、浏览器或设备上验证
+- 提供 Python 绑定（pip install ezkl / ezkl-gpu）与 CLI
+- NVIDIA GPU 可通过 Icicle 特性加速证明生成
 
 ## 适用场景
 
-- 证明我在私有数据上运行了公开模型并得到该输出
-- 把模型推理验证器部署到链上供智能合约使用
-- 证明私有模型的推理结果正确而不泄露模型
+- 在链上智能合约中验证机器学习推理结果
+- 在不泄露输入数据的前提下证明模型推理输出
+- 构建需要可验证 AI 输出的去中心化应用
 
 ## 场景标签
 
- · 领域:密码学/AI 可验证推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L9: `ezkl` is a library and command-line tool for doing inference for deep learning models and other computational graph
-> L29: The generated proofs can then be verified with much less computational resources, including on-chain (with the Ethe
+> L11: `ezkl` is a library and command-line tool for doing inference for deep learning models and other computational grap
+> L13: 1. Define a computational graph, for instance a neural network (but really any arbitrary set of operations), as you
+> L31: The generated proofs can then be verified with much less computational resources, including on-chain (with the Ethe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zkonduit/ezkl 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 1235 --> 1240
-    line [1236, 1237, 1238, 1239, 1239]
+    title "zkonduit/ezkl 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 1236 --> 1240
+    line [1237, 1238, 1239, 1239]
 ```
 
-2026-11-08 1,236 → 2026-12-08 1,239（+3）
+2026-11-10 1,237 → 2026-12-09 1,239（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a371929c1531` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `28f607ec1777` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Towards AI 的 'From Beginner to LLM Developer' 课程仓库，内容为一组 J
 ```mermaid
 xychart-beta
     title "towardsai/ai-tutor-rag-system 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 243 --> 245
     line [244, 244]
 ```
 
-2026-11-08 244 → 2026-12-08 244（+0）
+2026-11-10 244 → 2026-12-09 244（+0）
 
 
 ---

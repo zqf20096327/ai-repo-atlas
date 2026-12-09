@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrankChen021/datastoria 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 326 --> 329
-    line [327, 328, 328]
+    title "FrankChen021/datastoria 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 327 --> 329
+    line [328, 328]
 ```
 
-2026-11-08 327 → 2026-12-08 328（+1）
+2026-11-10 328 → 2026-12-09 328（+0）
 
 
 ---

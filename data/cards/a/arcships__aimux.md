@@ -2,9 +2,9 @@
 
 ⭐ 300 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/arcships/aimux) · 个人维护 · 中文 README
 
-**给开发者提供 Rust 编写的统一 LLM 接入层，一套 API 接入 330 家服务商**
+**Rust 统一 LLM 接入层：一套 API 接入 330 家服务商**
 
-aimux 是用 Rust 实现的统一 LLM 服务商接入层，将各 AI 服务商的 HTTP API 收敛到单一 `dyn LanguageModel` 接口，覆盖 330 个 provider 名称（283 个 OpenAI 兼容预设 + 47 个 vendor 包），支持文本、流式、工具调用、嵌入、图像、语音、转写、视频、重排等多模态操作。它不构建 agent 循环、RAG 或编排（README 明确与 rig/langchain 的区别），只做服务接入统一。内置请求/响应 JSONL 录制与离线重放、会话分组、缓存命中检测、路由回退与 MoA 组合模型，通过一个 Rust 核心提供 Node/Python/Swift/Kotlin/Flutter/Go/Java/C 八种语言绑定及浏览器控制台。0.7 为破坏性版本，迁移需查阅升级指南。
+用 Rust 实现的统一 LLM 服务接入层，将各 AI 服务商的 HTTP API 收敛为单一 LanguageModel trait，上游调用点无需改动即可替换服务商。覆盖 330 个服务商名称（283 个 OpenAI-compatible 预设 + 47 个厂商包），支持文本、流式、工具调用、嵌入、图像、语音、转录、视频等操作。通过 C ABI 提供 Node/Python/Swift/Kotlin/Flutter/Go/Java/C 八种绑定。不构建 agent 循环、RAG 或编排，仅聚焦服务接入统一；0.8.0 对 Rust crate 结构为破坏性版本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ aimux 是用 Rust 实现的统一 LLM 服务商接入层，将各 AI 服务商�
 
 ## 能力要点
 
-- 330 个 provider 名称统一接入，含 283 个 OpenAI 兼容预设与 47 个 vendor 包
-- 8 种语言绑定共享同一 Rust 核心（Node/Python/Swift/Kotlin/Flutter/Go/Java/C）
-- 请求/响应 JSONL 录制与离线重放，测试无需网络与 API key（2,800+ cassettes）
-- RouterModel 回退路由与 MoaModel 并行聚合组合模型
+- 330 个服务商名称：283 个 registry 预设 + 47 个厂商包
+- 8 种语言绑定（Node/Python/Swift/Kotlin/Flutter/Go/Java/C）
+- 请求/响应可记录为 JSONL 并离线回放，无需网络与 API key
+- RouterModel（fallback 路由）与 MoaModel（mixture-of-agents）组合模型
 
 ## 适用场景
 
-- 在 Rust 项目中用一套接口调用多家 LLM 服务商并按名称切换 provider
-- 对 LLM 请求/响应做录制回放用于回归测试与事故取证
-- 需要路由回退或多参考模型聚合时使用组合模型
-- 在 Node/Python/Flutter 等多语言项目中复用同一接入核心
+- 为多语言应用提供统一的 LLM 服务商接入接口
+- 在调用点不变的情况下切换底层 AI 服务商
+- 用录制回放做无网络的回归测试与 CI
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ aimux 是用 Rust 实现的统一 LLM 服务商接入层，将各 AI 服务商�
 
 ## 证据(README 行号)
 
-> L24: aimux is a Rust implementation of a unified LLM provider access layer. It
-> L28: Unlike **rig** or **langchain**, aimux does **not** build agent loops, RAG, or
-> L61: - **8 language bindings** from one core: Node, Python, Swift, Kotlin, Flutter,
+> L26: aimux is a Rust implementation of a unified LLM provider access layer. It
+> L31: orchestration — it focuses exclusively on unifying service access. That is the
+> L63: - **8 language bindings** from one core: Node, Python, Swift, Kotlin, Flutter,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arcships/aimux 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 238 --> 304
-    line [243, 268, 295, 296, 297, 298, 299, 299]
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 238 --> 305
+    line [243, 268, 295, 296, 297, 298, 299, 300]
 ```
 
-2026-11-08 243 → 2026-12-08 299（+56）
+2026-11-10 243 → 2026-12-09 300（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `06edb86ba474` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a00fabeb31b5` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Prompture 是一个 API 优先的 Python 库，核心是把 LLM 响应转为按 
 ```mermaid
 xychart-beta
     title "jhd3197/Prompture 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-08 16 → 2026-12-08 16（+0）
+2026-11-10 16 → 2026-12-09 17（+1）
 
 
 ---

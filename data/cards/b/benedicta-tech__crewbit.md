@@ -45,12 +45,12 @@ crewbit 是一个守护进程：按 YAML 工作流定义轮询 issue 跟踪器�
 ```mermaid
 xychart-beta
     title "benedicta-tech/crewbit 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-08 17 → 2026-12-08 17（+0）
+2026-11-10 17 → 2026-12-09 17（+0）
 
 
 ---

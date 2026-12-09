@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hajdu-patrik/trirouter) · [官网](https://trirouter.vercel.app) · 个人维护
 
-**为 Claude Code、Codex、Antigravity 提供提示词路由与 agent 编排**
+**为 Claude Code、Codex、Antigravity 提供逐请求提示路由与多智能体编排**
 
-安装在每个提示词发送前的路由层：对单次请求决定使用哪个模型与推理力度、可并行多少 agent（带 token 预算）、匹配哪个共享技能、是否不可逆操作需先询问、以及回复语言。通过各工具的 hooks 或 MCP 工具接入，以按（模型，力度）生成的 worker agent 实现模型强制切换；无 API key 时用内置本地分类器兜底。Python 3.10+ 仅用标准库，git clone 后运行 install.py 交互安装，配置变更保留 .bak 备份。
+一个运行在每次提示发出之前的路由层：对单个请求决定使用哪个模型与推理档位、允许多少个并行辅助智能体（严格 token 预算）、匹配哪个技能（三方共享的 ~/.skills 目录）、回答语言，并在请求不可逆时要求先确认，同时保护进行中的工作不被中断。模型与档位通过生成的 worker agent 强制执行而非建议。决策可由 JEV（配置 TypeSafe token 或 OpenRouter key）驱动，无 key 时回退到内置本地分类器开箱即用。纯 Python 标准库实现，提供 CLI 与 pytest 评测套件。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 每次请求决定模型、推理力度、并行 agent 数与技能匹配
-- 通过 hooks/MCP 覆盖 Claude Code、Codex、Antigravity 的 CLI/桌面/远程界面
-- 无 key 时本地分类器兜底，trirouter learn 可训练本地蒸馏模型
-- 共享 ~/.skills 技能文件夹，接入前可用 SkillSpector 扫描并隔离
+- 对每个请求路由模型、推理档位、并行智能体数与回答语言
+- 通过 hooks 与 MCP 工具接入 Claude Code、Codex、Antigravity 的 CLI/桌面/远程表面
+- ~/.skills 共享技能目录，SkillSpector 扫描第三方技能并隔离可疑项
+- 无 JEV key 时内置本地分类器，开箱即用
 
 ## 适用场景
 
-- 在多个 coding agent 工具间统一路由策略与成本控制
-- 让三个工具共享同一份技能文件夹并互相移交技能
-- 限制不可逆操作的执行并保护进行中的工作不被覆盖
+- 在 Claude Code、Codex、Antigravity 三个工具间统一控制模型选择与成本
+- 限制并行智能体数量以守住 token 预算
+- 在多个工具间共享同一份技能目录
+- 从脚本获取单个提示的路由决策（trirouter route --json）
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: **trirouter** runs before every prompt you send to Claude Code, OpenAI Codex or Google Antigravity –
-> L61: prompt ─► hook / MCP tool ─► trirouter/core.route()
-> L76: **Model and effort are enforced, not suggested.** No tool lets a hook switch the running model, so trirouter
+> L10: **trirouter** runs before every prompt you send to Claude Code, OpenAI Codex or Google Antigravity –
+> L21: TypeSafe token or an OpenRouter key; without one a built-in local classifier decides, so everything works out
+> L78: **Model and effort are enforced, not suggested.** No tool lets a hook switch the running model, so trirouter
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hajdu-patrik/trirouter 星数(近 22 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 41 --> 109
-    line [46, 67, 71, 77, 78, 82, 84, 83, 85, 83, 84, 88, 87, 89, 91, 93, 95, 97, 98, 102, 104, 104]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 40 --> 112
+    line [46, 67, 71, 77, 78, 82, 84, 83, 85, 83, 84, 88, 87, 89, 91, 93, 95, 97, 98, 102, 104, 106]
 ```
 
-2026-11-08 46 → 2026-12-08 104（+58）
+2026-11-10 46 → 2026-12-09 106（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b85e14958eee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `47ec56d22cf6` · [字段定义](../../DATASET.md)*

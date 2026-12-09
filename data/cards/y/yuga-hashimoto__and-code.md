@@ -2,9 +2,9 @@
 
 ⭐ 450 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yuga-hashimoto/and-code) · [官网](https://yuga-hashimoto.github.io/and-code/) · 个人维护
 
-**Android 原生 GUI，在手机上本地运行 AI 编程 agent**
+**在 Android 手机上以原生 GUI 本地运行 AI 编程 agent 的客户端**
 
-AndCode 是一个 Android 原生 GUI 应用，用于在手机上运行 AI 编程 agent，支持 OpenCode、Claude Code、Google Antigravity、OpenAI Codex 四种。on-device 模式通过 PRoot 在本机安装 Alpine Linux 环境并自动下载 agent 二进制（SHA-256 校验），Antigravity 额外使用 Debian rootfs 兼容 glibc；也可远程连接 PC/Mac/Linux 上的 OpenCode 服务器，支持会话中途在本地与远程运行时间切换。提供 diff 审阅、工具审批、定时任务、语音输入、TTS、嵌入式终端等功能。安装途径为 F-Droid、Releases APK 或源码构建。
+原生 Android 应用，通过触摸界面在手机上运行 OpenCode、Claude Code、Google Antigravity、OpenAI Codex 四种命令行编程 agent：设备端经 PRoot 运行 Alpine Linux（Antigravity 另装 Debian rootfs），也可远程连接 PC/Mac/Linux 上的 OpenCode 服务器（LAN/Tailscale/QR/mDNS 发现）。提供仓库浏览、diff 审查、嵌入式终端、工具审批、定时任务、语音输入/TTS、SSE 流式输出与会话管理；本身不提供模型或账号，认证与推理由各官方 CLI 处理。安装途径为 F-Droid、Releases APK 或源码构建。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ AndCode 是一个 Android 原生 GUI 应用，用于在手机上运行 AI 编程
 
 ## 能力要点
 
-- PRoot 本机运行时：自动安装 Alpine Linux、Git 等依赖与 agent 二进制并校验 SHA-256
-- 四种 agent 支持，含 OpenCode 远程连接与 QR/mDNS 发现
-- 会话中途本地/远程运行时切换（handoff）
-- 定时 cron 提示、语音输入与唤醒词、agent 控制的 Guest Browser
+- 四种编程 agent 支持本机 PRoot 运行，OpenCode 另支持远程连接与中途切换（handoff）
+- 嵌入式 PTY 终端、dev server 内嵌实时预览与 agent 可控的 Guest Browser
+- 一次性/cron 定时任务、工具审批、会话管理与语音输入+唤醒词
+- 支持 8 种语言的本地化界面，凭据经 Android Keystore 加密存储
 
 ## 适用场景
 
-- 在无 PC 时于手机上与编程 agent 对话修改仓库代码
-- 远程连接 PC 上的 OpenCode 继续或开始会话
-- 定时自动执行提示并查看运行历史
+- 不用电脑，直接在手机上与编程 agent 对话修改代码仓库
+- 在局域网/Tailscale 下远程连接 PC 上的 OpenCode 并在移动中继续会话
+- 定时在手机上自动运行提示词并查看运行历史
 
 ## 场景标签
 
-`编码 Agent` `语音合成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: AndCode is a native Android GUI app that brings AI coding agents to your phone. Chat with OpenCode, Claude Code, Go
 > L19: > AndCode is an independent, local-first graphical interface that installs or launches supported third-party comman
+> L65: - **Dynamic models** — Models, providers, and agents fetched live from your connected agent instance
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yuga-hashimoto/and-code 星数(近 27 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 198 --> 466
-    line [220, 228, 229, 230, 234, 237, 241, 242, 247, 259, 277, 286, 305, 320, 331, 357, 367, 380, 389, 403, 412, 422, 427, 433, 441, 444, 444]
+    title "yuga-hashimoto/and-code 星数(近 26 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 206 --> 472
+    line [228, 229, 230, 234, 237, 241, 242, 247, 259, 277, 286, 305, 320, 331, 357, 367, 380, 389, 403, 412, 422, 427, 433, 441, 444, 450]
 ```
 
-2026-11-08 220 → 2026-12-08 444（+224）
+2026-11-10 228 → 2026-12-09 450（+222）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `260dac70dbb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f0723a30edf5` · [字段定义](../../DATASET.md)*

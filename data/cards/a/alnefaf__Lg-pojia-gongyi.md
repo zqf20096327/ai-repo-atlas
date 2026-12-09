@@ -46,12 +46,12 @@ Windows 单文件 GUI 工具，面向 DSH / Codex CLI / WorkBuddy 三个 AI 编�
 ```mermaid
 xychart-beta
     title "alnefaf/Lg-pojia-gongyi 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
     y-axis "stars" 4 --> 8
     line [5, 7, 7]
 ```
 
-2026-12-06 5 → 2026-12-08 7（+2）
+2026-12-06 5 → 2026-12-09 7（+2）
 
 
 ---

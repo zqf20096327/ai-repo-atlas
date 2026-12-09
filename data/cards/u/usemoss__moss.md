@@ -2,9 +2,9 @@
 
 ⭐ 1,197 · Python · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/usemoss/moss) · [官网](https://moss.dev) · 组织维护
 
-**给实时 AI agent 用的亚 10ms 进程内语义检索运行时**
+**面向语音与长时 agent 的低延迟推理 API（含内置检索）**
 
-Moss 是面向对话式 AI agent 的语义搜索运行时：混合检索（语义+关键词）、内置嵌入模型、元数据过滤，SDK 嵌入应用进程内运行，查询不经网络跳转。索引托管在 Moss Cloud（需注册 project_id/project_key），运行时通过 HTTPS 拉取索引并在本地内存中响应查询。提供 Python/TypeScript/Elixir/C SDK 与浏览器端 WebAssembly 构建、CLI、数据库连接器及大量框架集成示例。SDK 部分采用 PolyForm Shield 许可，其余为 BSD 2-Clause。
+Moss Inference 是托管式 LLM 推理服务：平台侧将模型与检索、动作工具、嵌入/SLM 同机共置以降低延迟，支持在请求中命名索引使网关先检索再回答；提供 Python/TypeScript/Elixir/Swift SDK 及 OpenAI 兼容端点，已有 OpenAI 客户端可改 base URL 与 key 直接迁移。本仓库包含客户端 SDK、示例与集成（agent 框架、语音、浏览器任务、评测 recipe），不含网关与模型本体。调用按项目积分计费，需注册获取 project id/key。
 
 ## 筛选速览
 
@@ -12,47 +12,47 @@ Moss 是面向对话式 AI agent 的语义搜索运行时：混合检索（语�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-2-Clause |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 查询在进程内完成，亚 10ms 延迟（基准测试 P50 3.1ms）
-- 内置嵌入模型，无需外部 embedding 服务或 API key
-- WebAssembly 版本可在浏览器客户端离线运行检索
-- 与 LangChain/LlamaIndex/Pipecat/LiveKit/Vapi 等框架有集成示例
+- 托管推理 API，LLM 与检索、工具、嵌入同机共置以保持低延迟
+- OpenAI 兼容端点，现有 OpenAI SDK 改 base URL 与 key 即可使用
+- 内置索引检索：请求指定索引后网关先检索再生成回答
+- Python/JavaScript/Elixir/Swift SDK 源码随仓库提供
 
 ## 适用场景
 
-- 为语音对话 agent 提供低延迟 RAG 检索
-- 在静态网站或浏览器扩展中做纯客户端语义搜索
-- 从 SQLite/MongoDB/MySQL/Supabase 直接摄取文档建索引
+- 构建实时语音对话 agent 并接入 LiveKit/Pipecat 等框架
+- 用自己的 FAQ 索引做有据回答（无法回答时明确拒答）
+- 从 OpenAI SDK 迁移到带内置检索的推理服务
+- 在自有问题上评测回答质量、延迟与成本
 
 ## 场景标签
 
-`语义搜索` `向量数据库` · 领域:知识与检索
+`RAG` `推理引擎` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: Moss is a sub-10 ms semantic search runtime built for Conversational AI agents. Hybrid retrieval (semantic + Keywor
-> L176: - **Runtime** - embedded in your application. It pulls indexes over HTTPS, holds them in memory, and serves querie
-> L182: - **Server-side** - `moss` (Python) and `@moss-js/moss` (Node.js 20+) embed the runtime in your backend. Use this 
+> L111: Moss Inference is a hosted API. This repo has the clients, examples and integrations, not the gateway or models.
+> L113: Your query goes to one platform, where Moss Inference runs a co-located LLM with retrieval, action tools, and embe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "usemoss/moss 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 767 --> 1231
-    line [806, 805, 807, 889, 924, 941, 989, 1013, 1015, 1014, 1128, 1169, 1179, 1187, 1191, 1193, 1193]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 766 --> 1236
+    line [806, 805, 807, 889, 924, 941, 989, 1013, 1015, 1014, 1128, 1169, 1179, 1187, 1191, 1193, 1197]
 ```
 
-2026-11-08 806 → 2026-12-08 1,193（+387）
+2026-11-10 806 → 2026-12-09 1,197（+391）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `28743180c577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `acb8dc9f0dc0` · [字段定义](../../DATASET.md)*

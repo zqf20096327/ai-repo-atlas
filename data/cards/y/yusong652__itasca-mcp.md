@@ -1,10 +1,10 @@
 # yusong652/itasca-mcp
 
-⭐ 247 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yusong652/itasca-mcp) · [官网](https://pypi.org/project/itasca-mcp/) · 组织维护 · 中文 README
+⭐ 247 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yusong652/itasca-mcp) · [官网](https://pypi.org/project/itasca-mcp/) · 个人维护 · 中文 README
 
-**通过 MCP 让 AI 代理对话式操作 ITASCA 岩土仿真软件**
+**让 AI agent 通过对话运行 ITASCA 岩土仿真软件的 MCP 服务器**
 
-一个 MCP server，将 AI 代理连接到 ITASCA 的岩土力学仿真软件（PFC、FLAC、3DEC、MPoint、MassFlow），提供 7 个工具：2 个文档浏览/检索工具（无需引擎运行）与 5 个执行工具（交互 REPL、任务提交、进度监控、中断、历史）。引擎与代理以独立进程运行，保留引擎 GUI，代理可读取运行中任务的中间状态并调整继续。执行工具需在引擎内置 Python 中安装 bridge 包。
+通过 Model Context Protocol 将 AI agent 接入 ITASCA 的岩土/地质力学仿真引擎（PFC、FLAC、3DEC、MPoint、MassFlow）。提供 7 个工具：2 个文档浏览与检索工具（无需引擎运行）、5 个执行工具（交互式 REPL、任务提交、进度监控、中断、历史），执行工具依赖安装在引擎 Python 环境内的 bridge 包。架构上 agent 与引擎分进程运行，引擎保留完整 GUI，人在 GUI 中可实时观察 agent 操作；长仿真可作为后台任务运行并被中断续做。使用前提是已安装 ITASCA 引擎及 uv，通过 Claude Code 等 MCP 客户端注册使用。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 代理与引擎分离进程，仿真跨会话/跨代理可达且保留 GUI
-- 7 个 MCP 工具：文档检索 + REPL/任务提交/监控/中断
-- 提供各引擎各版本的可检索文档（命令、Python API、FISH）
-- 兼容 Claude Code、Codex CLI、GitHub Copilot CLI 等多种 MCP 客户端
+- 7 个工具：2 个文档检索工具 + 5 个执行工具（REPL/任务/监控/中断/历史）
+- agent 与引擎分进程，引擎保留 GUI，人机可在同一引擎并行操作
+- 内置各引擎各版本的命令/Python API/FISH 文档检索，减少 agent 写出无效命令
+- 后台任务模式下引擎状态保留，可中断后调整续跑
 
 ## 适用场景
 
-- 用自然语言对话驱动 PFC/FLAC/3DEC 岩土仿真
-- 让 AI 代理提交长时仿真为后台任务并跟踪进度
-- 代理在写代码前检索引擎文档以确认可用命令
-- 研究者按论文引用此 MCP 方案
+- 在 Claude Code 里用自然语言下发并跟踪 PFC/FLAC 仿真任务
+- 让 agent 先查引擎文档再写 FISH/Python 代码
+- 长时运行的离散元仿真交给 agent 后台托管，随时查看中间结果
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **itasca-mcp** connects AI agents to ITASCA's geomechanics simulation software — PFC, FLAC, 3DEC, MPoint, and MassF
 > L29: - **Multi-client compatible** — works with Claude Code, Codex CLI, Antigravity CLI, GitHub Copilot CLI, OpenCode, t
-> L31: ## Tools (7)
+> L41: - **An ITASCA engine installed** — PFC, FLAC, 3DEC, MPoint, or MassFlow. The Subscription release (9.0+) is recomme
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yusong652/itasca-mcp 星数(近 16 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 226 --> 245
-    line [227, 228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 242, 243, 244, 244]
+    title "yusong652/itasca-mcp 星数(近 15 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 227 --> 248
+    line [228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 242, 243, 244, 247]
 ```
 
-2026-11-08 227 → 2026-12-08 244（+17）
+2026-11-10 228 → 2026-12-09 247（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `037a7b419577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fc91178bf41a` · [字段定义](../../DATASET.md)*

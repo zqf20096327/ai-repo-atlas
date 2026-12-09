@@ -45,13 +45,13 @@ MochiToon 是一款面向 Blender 4.2+（EEVEE 渲染器）的免费开源插件
 
 ```mermaid
 xychart-beta
-    title "kanaworksai-hue/mochitoon 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-08"]
-    y-axis "stars" 6 --> 13
-    line [7, 10, 11, 12, 12]
+    title "kanaworksai-hue/mochitoon 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-08 7 → 2026-12-08 12（+5）
+2026-11-10 10 → 2026-12-09 13（+3）
 
 
 ---

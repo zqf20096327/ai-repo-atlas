@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
 
-**自托管 Hermes agents 的统一聊天界面客户端**
+**Hermes agent 的多端聊天界面客户端**
 
-Murmur 是开源 agent Hermes Agent 的前端应用：将 Hermes 的 profiles 与 sessions 呈现为带彩色角色（Buddy）的聊天界面，支持单独或群聊多个 agent、流式回复、计划打勾、语音通话朗读、WhatsApp/Telegram/Matrix 收发消息，并可为每个 agent 连接 Notion、Linear 等外部应用。它内置 Hermes，也可发现网络中已有的 Hermes 实例；通过 Umbrel App Store、桌面安装包（macOS/Windows/Linux）或 Docker 运行，数据留在用户自有硬件上。
+面向 Hermes Agent 的界面应用：让用户在浏览器、macOS/Windows/Linux 桌面端或手机上与自托管硬件上的 agent 单聊或群聊，支持为每个 agent 设定模板与配色、连接 Notion 等应用、通过 WhatsApp/Telegram/Matrix 收发消息，并提供计划展示、语音对话、例行任务与记忆管理。Hermes 可内置运行或连接已有实例，agent 数据保留在 Hermes 侧。需 Hermes Agent 0.21.4 或更新版本。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Murmur 是开源 agent Hermes Agent 的前端应用：将 Hermes 的 profiles �
 
 ## 能力要点
 
-- 多端同一体验：浏览器、macOS/Windows/Linux 桌面应用、手机主屏添加
-- 支持 WhatsApp、Telegram、Matrix 等渠道与 agent 文字交互
-- 每个 agent 可连接 Notion、Linear、Todoist、Figma、Canva 等应用
-- 敏感操作前以明文询问并等待 Allow/Don't allow 确认
+- 同一实例覆盖浏览器、桌面应用与手机，聊天跨设备接续
+- 内置或外接 Hermes Agent，读取已有记忆与聊天记录
+- 接入 Ollama、OpenRouter、OpenAI、Anthropic 等模型来源，可随时切换
+- 通过 WhatsApp/Telegram/Matrix 与 agent 文字对话，agent 变更操作前需确认
 
 ## 适用场景
 
-- 在手机和电脑上随时与自己的 Hermes agents 对话和派活
-- 把多个 agent 放进群聊协作完成一个计划
-- 通过 WhatsApp/Telegram 随时向 agent 发消息并远程审批操作
+- 在自己服务器或 Umbrel 上运行 agent 并从多设备访问
+- 把多个 agent 拉进群聊协作完成任务
+- 在 WhatsApp 或 Telegram 里直接给 agent 发消息
+- 让 agent 定时执行晨报等例行任务并管理其记忆
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L22: Murmur is the app for Hermes Agent, the open-source agent that runs on your own hardware, remembers what matters, u
+> L135: - **Hermes does the work.** Agents are Hermes profiles and chats are Hermes sessions. Murmur reads and writes the 
 > L137: - **Murmur is the experience.** A mobile-first React app and a tiny Node server with no dependencies. The browser 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "getumbrel/murmur 星数(近 21 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 70 --> 108
-    line [73, 77, 79, 80, 81, 83, 84, 85, 87, 89, 90, 91, 94, 95, 97, 98, 99, 101, 103, 105, 105]
+    title "getumbrel/murmur 星数(近 20 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 74 --> 111
+    line [77, 79, 80, 81, 83, 84, 85, 87, 89, 90, 91, 94, 95, 97, 98, 99, 101, 103, 105, 108]
 ```
 
-2026-11-08 73 → 2026-12-08 105（+32）
+2026-11-10 77 → 2026-12-09 108（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `db291c64ebe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `85b1a4cb9b98` · [字段定义](../../DATASET.md)*

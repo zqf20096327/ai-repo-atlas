@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "khlaifiabilel/awesome-geospatial-super-resolution 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-08 13 → 2026-12-08 14（+1）
+2026-11-10 13 → 2026-12-09 14（+1）
 
 
 ---

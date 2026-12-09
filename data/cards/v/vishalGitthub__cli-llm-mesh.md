@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vishalGitthub/cli-llm-mesh 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 115 --> 118
-    line [116, 117, 117]
+    title "vishalGitthub/cli-llm-mesh 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 116 --> 118
+    line [117, 117]
 ```
 
-2026-11-08 116 → 2026-12-08 117（+1）
+2026-11-10 117 → 2026-12-09 117（+0）
 
 
 ---

@@ -46,12 +46,12 @@ BunkerWeb 官方 MCP 服务器：将 BunkerWeb 的 REST API 以 36 个工具、1
 ```mermaid
 xychart-beta
     title "bunkerity/bunkerweb-mcp 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-08 10 → 2026-12-08 11（+1）
+2026-11-10 10 → 2026-12-09 11（+1）
 
 
 ---

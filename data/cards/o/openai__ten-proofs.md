@@ -44,13 +44,13 @@ OpenAI 发布的论文《Ten advances in mathematics and theoretical computer sc
 
 ```mermaid
 xychart-beta
-    title "openai/ten-proofs 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 216 --> 222
-    line [217, 218, 219, 220, 221, 221]
+    title "openai/ten-proofs 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 217 --> 222
+    line [218, 219, 220, 221, 221]
 ```
 
-2026-11-08 217 → 2026-12-08 221（+4）
+2026-11-10 218 → 2026-12-09 221（+3）
 
 
 ---

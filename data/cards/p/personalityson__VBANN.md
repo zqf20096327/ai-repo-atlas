@@ -47,12 +47,12 @@ VBANN 是一个用纯 VBA 实现的 PyTorch 风格机器学习框架，可在 Ex
 ```mermaid
 xychart-beta
     title "personalityson/VBANN 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-08"]
+    x-axis ["2026-11-21", "2026-12-09"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-08 10（+0）
+2026-11-21 10 → 2026-12-09 10（+0）
 
 
 ---

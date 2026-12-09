@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jutsuhq/swapjutsu-seedance-character-swap 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-11", "2026-11-18", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 2 --> 13
-    line [3, 7, 10, 11, 12, 12]
+    title "jutsuhq/swapjutsu-seedance-character-swap 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 6 --> 13
+    line [7, 10, 11, 12, 12]
 ```
 
-2026-11-07 3 → 2026-12-08 12（+9）
+2026-11-10 7 → 2026-12-09 12（+5）
 
 
 ---

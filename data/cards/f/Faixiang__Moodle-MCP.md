@@ -1,10 +1,10 @@
 # Faixiang/Moodle-MCP
 
-⭐ 210 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护 · 中文 README
+⭐ 210 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护
 
-**连接 Moodle API 的零依赖只读 MCP 服务器，供 AI 客户端调用**
+**给 MCP 客户端接入 Moodle 课程/作业/截止日期的只读 MCP 服务器**
 
-单文件 Python 实现的 MCP 服务器，封装 Moodle Web Service REST API，向 Claude Desktop、Cursor、Marvis 等 MCP 客户端暴露 10 个只读工具：课程列表、作业与截止日期（按临期/逾期分类）、测验状态与成绩、文件元数据与按周下载、每周摘要等。仅用 Python 标准库，通过 stdio JSON-RPC 2.0 通信，串行调用并以 150ms 间隔规避 WAF 限流；代码中不存在提交、选课、编辑或删除端点。需 Moodle 3.x/4.x 开启 Web Services 及有效令牌，Turnitin 截止日期不可读。
+单文件 Python 实现的 Moodle Web Service API MCP 服务器，提供 10 个只读工具：读取课程列表、近期更新、待交作业（按紧迫度分组）、测验状态、课程文件清单与周文件下载、周汇总摘要，并内置站点诊断工具。面向使用 Moodle 的学生/教师，通过 stdio JSON-RPC 2.0 接入 Claude Desktop、Cursor 等 MCP 客户端。零必需依赖，仅用 Python 标准库；站点在 Cloudflare 等 TLS 指纹 WAF 后时可选安装 curl_cffi。设计上无提交/选课/删除类端点。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 零依赖单文件：仅 Python 标准库，python server.py 即可运行
-- 10 个只读工具覆盖课程、作业截止日期、测验状态与文件下载
-- moodle_download_week 按周下载课件与作业附件并校验大小
-- token 免装自检与配置引导工具（moodle_config_status / moodle_setup_guide）
+- 10 个只读工具覆盖课程、作业、测验、截止日期与文件下载
+- 零必需依赖，单文件 server.py 直接以 python server.py 运行
+- 可选 curl_cffi 实现 browser TLS impersonation 以通过 Cloudflare WAF
+- 文档提供 10 种语言版本
 
 ## 适用场景
 
-- 让学生用 Claude 或 Cursor 直接问本周还有哪些作业没交
-- 通过 AI 客户端批量下载某周课程文件与作业附件
-- 获取每周课程更新、截止日期与逾期情况的汇总简报
+- 通过 Claude Desktop 询问本周还有哪些作业未交
+- 让 AI 代理汇总多门课的新增材料与截止日期
+- 按周批量下载课程课件到本地文件夹
 
 ## 场景标签
 
- · 领域:教育/LMS 工具接入
+ · 领域:教育/MCP 工具
 
 ## 证据(README 行号)
 
-> L5: ### Your Moodle, as tools an AI agent can actually use
-> L63: - **stdio JSON-RPC 2.0** — drops into Claude Desktop, Cursor, Marvis or any MCP-compatible client
+> L7: Read assignments, deadlines and course files straight out of the Moodle Web Service API — no browser, no scraping, n
+> L68: - **stdio JSON-RPC 2.0** — drops into Claude Desktop, Cursor, Marvis or any MCP-compatible client
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Faixiang/Moodle-MCP 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 203 --> 211
-    line [204, 205, 206, 208, 209, 210, 210]
+    title "Faixiang/Moodle-MCP 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 204 --> 211
+    line [205, 206, 208, 209, 210, 210]
 ```
 
-2026-11-08 204 → 2026-12-08 210（+6）
+2026-11-10 205 → 2026-12-09 210（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `ee365f2f710c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8f6622e59bc4` · [字段定义](../../DATASET.md)*

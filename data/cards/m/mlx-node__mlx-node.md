@@ -2,9 +2,9 @@
 
 ⭐ 173 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
-**让 Node.js 在 Mac 上本地运行 MLX 模型的引擎与库**
+**在 Mac 上从 Node.js 运行本地 MLX 模型的引擎与工具集**
 
-mlx-node 是从 Node.js 运行 MLX 模型的原生引擎与 TypeScript 库集合，提供 CLI、HTTP 服务器和十个 @mlx-node 包，覆盖聊天、图像、OCR、语音识别、语音合成、重排序、PII 脱敏与 GRPO/SFT 训练。原生层为 Rust 和 C++，运行时不需要 Python。主目标为 Apple Silicon + Metal；Linux arm64 与 Windows ARM64 的 NVIDIA CUDA 为仅推理预览版。当前版本 0.0.x，API 可能在版本间变更。仓库同页提供基于它的菜单栏应用 Portato。
+mlx-node 是一个原生引擎与 TypeScript 包集合，用于在 Node.js 中运行 MLX 模型：提供 CLI、OpenAI/Anthropic 兼容的 HTTP 服务器，以及聊天/工具调用、OCR、语音识别、语音合成、重排序、PII 脱敏、GRPO/SFT 训练等十个公开包。原生层为 Rust/C++，运行时不依赖 Python。主要面向 Apple Silicon（Metal），Linux/Windows arm64 的 CUDA 为推理预览；版本 0.0.x，API 可能在版本间变化。配套 Portato 菜单栏桌面应用捆绑引擎与编码 agent。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ mlx-node 是从 Node.js 运行 MLX 模型的原生引擎与 TypeScript 库集合
 
 ## 能力要点
 
-- CLI 提供 download/serve/agent/convert/tts/rerank 等命令，HTTP 服务器支持 OpenAI Responses API 与 Anthropic Messages API
-- 十个 npm 包覆盖聊天、多模态、OCR、ASR、TTS、重排序、PII 脱敏与 GRPO/SFT 训练
-- 支持加载 GGUF 文件与超出内存的大模型（专家权重从 SSD 读取），部分模型支持推测解码
-- 不依赖 Python；macOS 主路径提供预编译 npm 二进制与自更新的 Portato 桌面应用
+- CLI 提供 download/serve/agent/launch/convert/tts/rerank/redact 等命令
+- HTTP 服务器支持 OpenAI Responses API 与 Anthropic Messages API，无 /v1/chat/completions
+- 支持大于内存的模型（专家权重从 SSD 读取）与并发推理、磁盘缓存
+- 包含 GRPO（四种 loss 类型）与 SFT 训练包 @mlx-node/trl
 
 ## 适用场景
 
-- 在 Mac 上通过 Node.js 或 HTTP 服务本地运行 Qwen、Gemma 等模型
-- 本地跑 OCR、语音识别、语音合成与文档重排序任务
-- 用 GRPO/SFT 在 Apple Silicon 上训练 Qwen3 系列
-- 通过 Portato 在菜单栏进行本地聊天与文件夹内编码代理工作
+- 在 Apple Silicon Mac 上本地运行 Qwen 等模型做聊天与文档问答
+- 为本地编码 agent 提供模型目录与 HTTP 推理服务
+- 本地做语音转文字、语音合成与文档 OCR
+- 在 Mac 上对 Qwen 系列模型做 GRPO/SFT 训练
 
 ## 场景标签
 
-`语音合成` `语音识别` `OCR` `强化学习` · 领域:内容生成
+`语音合成` `语音识别` `OCR` `文档问答` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@ mlx-node 是从 Node.js 运行 MLX 模型的原生引擎与 TypeScript 库集合
 ```mermaid
 xychart-beta
     title "mlx-node/mlx-node 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
     y-axis "stars" 166 --> 174
     line [167, 168, 170, 171, 173, 173]
 ```
 
-2026-11-08 167 → 2026-12-08 173（+6）
+2026-11-10 167 → 2026-12-09 173（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a3fc7cf45f0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dfc7bf283c21` · [字段定义](../../DATASET.md)*

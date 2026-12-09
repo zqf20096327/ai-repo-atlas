@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prevalentWare/opencode-loop-plugin 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-12-08"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "prevalentWare/opencode-loop-plugin 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-12-09"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-08 11 → 2026-12-08 14（+3）
+2026-11-10 12 → 2026-12-09 14（+2）
 
 
 ---

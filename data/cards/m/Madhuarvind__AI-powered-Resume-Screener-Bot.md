@@ -45,12 +45,12 @@ Flask 后端加 React 前端的简历筛选 Web 应用：上传 PDF/DOCX 简历�
 ```mermaid
 xychart-beta
     title "Madhuarvind/AI-powered-Resume-Screener-Bot 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-08 29 → 2026-12-08 30（+1）
+2026-11-10 29 → 2026-12-09 30（+1）
 
 
 ---

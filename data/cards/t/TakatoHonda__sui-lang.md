@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TakatoHonda/sui-lang 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 370 --> 373
-    line [371, 372, 372]
+    title "TakatoHonda/sui-lang 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 371 --> 373
+    line [372, 372]
 ```
 
-2026-11-08 371 → 2026-12-08 372（+1）
+2026-11-10 372 → 2026-12-09 372（+0）
 
 
 ---

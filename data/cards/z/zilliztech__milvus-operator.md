@@ -2,9 +2,9 @@
 
 ⭐ 139 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/zilliztech/milvus-operator) · [官网](https://milvus.io) · 组织维护
 
-**在 Kubernetes 上部署和管理 Milvus 向量数据库的 Operator**
+**面向 Kubernetes 运维者的 Milvus 向量数据库部署管理器**
 
-面向 Kubernetes 集群的 Milvus 部署管理工具：通过定义 Milvus 自定义资源（CRD），以声明式方式管理 Milvus 组件及其依赖（etcd、pulsar、minio）的完整服务栈。README 提供与 Helm 部署方式的对比表，列出生产环境推荐、滚动升级、动态配置重载、健康检查指标、HPA 自动伸缩等特性差异；通过 helm 或 kubectl 安装，支持指定版本安装与升级。
+通过 Kubernetes 自定义资源（CRD）声明式管理 Milvus 全栈部署，包括 Milvus 组件及 etcd、pulsar/minio 等依赖，保障可扩展性与高可用。README 对比了与 Helm 安装方式的适用差异：Operator 提供滚动升级、动态配置重载、健康检查指标、HPA 自动伸缩等面向生产的功能。安装支持 Helm chart 与 kubectl raw manifests 两种途径，需已有 Kubernetes 集群。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 以 Kubernetes CRD 声明式管理 Milvus 部署栈
-- 管理 etcd、pulsar、minio 等依赖组件
-- 支持滚动升级、动态配置重载、HPA 自动伸缩
-- 提供 helm 与 kubectl raw manifests 两种安装方式
+- 以 Milvus CRD 声明式管理部署栈与依赖（etcd/pulsar/minio）
+- 支持滚动升级、动态配置重载、健康检查与 HPA 自动伸缩
+- 提供 Helm 与 kubectl manifests 两种安装方式
 
 ## 适用场景
 
-- 在生产 Kubernetes 集群中部署和管理 Milvus 集群
-- 对 Milvus 实例做滚动升级与资源配置管理
-- 需要自动伸缩与健康检查的向量数据库运维场景
+- 在 Kubernetes 集群中声明式部署 Milvus 向量数据库
+- 生产环境的 Milvus 升级、扩缩容与运维管理
+- 统一管理 Milvus 及其消息/元数据/对象存储依赖
 
 ## 场景标签
 
- · 领域:数据库/云原生基础设施
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -45,13 +44,13 @@
 ```mermaid
 xychart-beta
     title "zilliztech/milvus-operator 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09"]
     y-axis "stars" 134 --> 140
     line [135, 136, 137, 138, 139, 138, 139, 139]
 ```
 
-2026-11-08 135 → 2026-12-08 139（+4）
+2026-11-10 135 → 2026-12-09 139（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `311684a93256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `764621354901` · [字段定义](../../DATASET.md)*

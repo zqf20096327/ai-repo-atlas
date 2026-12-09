@@ -2,9 +2,9 @@
 
 ⭐ 756 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Haohao-end/openagent) · [官网](https://openllm.cloud) · 个人维护 · 中文 README
 
-**全栈 AI 应用平台：构建、编排、发布智能体应用**
+**给团队用的 AI 应用构建与编排平台**
 
-全栈 AI agent 平台，供团队构建、编排、发布和运营 AI 应用。后端为 Flask + Celery + LangChain/LangGraph，前端为 Vue 3，提供可视化工作流编辑（LLM、工具、检索、代码、HTTP、分支等节点）、数据集与文档管理及 RAG 检索、Deep Research 多步推理执行、A2A 委托路由，发布应用可经 REST/SSE 的 OpenAPI 接口交付。安装以 Docker Compose 全栈启动，也支持本地开发方式分别运行 API、Celery 与前端；默认沙箱运行在百度 CFC。
+全栈 AI 应用平台：Flask + Celery 后端、Vue 3 前端，提供可视化工作流编排、数据集与文档管理、应用草稿/发布/版本对比、A2A 委派与 Deep Research 多步推理执行。已发布应用可通过 REST/SSE OpenAPI 交付。支持 7 种界面语言，要求 Docker Compose 部署与至少一个模型服务商 API key，升级需备份 PostgreSQL 与 Weaviate 数据。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 可视化工作流编辑器：LLM、工具、数据集检索、代码执行、HTTP、参数提取等节点
-- Deep Research 多步任务分解与能力协调（enable_deep_thinking）
-- A2A 委托：主页助手将请求路由到已发布的公共 agent
-- 数据集管理、混合检索（语义/全文），经 OpenAPI REST/SSE 发布应用
+- 可视化工作流编辑器（LLM、工具、检索、代码、HTTP、分支等节点）
+- Deep Research 多步任务分解与能力协调
+- 数据集管理：上传文档、分段查看、接入检索
+- OpenAPI 交付：REST 与 SSE 流式接口
 
 ## 适用场景
 
-- 团队一站式构建、调试并发布垂直领域 AI 应用
-- 用可视化工作流编排 LLM、工具与知识库检索
-- 通过 A2A 将用户请求分发到多个已发布 agent
-- 为已发布应用提供 OpenAPI 接口供外部系统集成
+- 为团队搭建并发布垂直领域 AI 应用
+- 用可视化工作流编排 LLM、工具与知识检索
+- 将已发布的 AI 应用通过 OpenAPI 接入业务系统
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  An end-to-end AI agent platform for building, orchestrating, publishing, and operating AI applications.
+> L5:  Flask + LangChain/LangGraph backend, Vue 3 workspace, visual workflows, datasets, tools, and OpenAPI delivery.
 > L29: OpenAgent is a full-stack platform for teams building AI applications rather than a single chat demo. The repositor
-> L57: - AI framework and orchestration: LangChain, LangGraph, workflow orchestration, tool calling, A2A delegation, skill
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Haohao-end/openagent 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 747 --> 758
-    line [748, 754, 755, 754, 755, 756, 755, 756, 757, 755, 756, 755, 756, 757, 756, 757, 757]
+    title "Haohao-end/openagent 星数(近 16 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 753 --> 758
+    line [754, 755, 754, 755, 756, 755, 756, 757, 755, 756, 755, 756, 757, 756, 757, 756]
 ```
 
-2026-11-08 748 → 2026-12-08 757（+9）
+2026-11-10 754 → 2026-12-09 756（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c73839f4920c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `370f52ed1adf` · [字段定义](../../DATASET.md)*

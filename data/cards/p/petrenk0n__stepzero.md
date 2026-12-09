@@ -47,12 +47,12 @@ PyTorch 小型代码库（decoder-only Transformer、预训练脚本、AdamW 与
 ```mermaid
 xychart-beta
     title "petrenk0n/stepzero 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 7 --> 26
+    line [8, 25]
 ```
 
-2026-12-07 8 → 2026-12-08 8（+0）
+2026-12-07 8 → 2026-12-09 25（+17）
 
 
 ---

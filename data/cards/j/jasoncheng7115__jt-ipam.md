@@ -2,9 +2,9 @@
 
 ⭐ 140 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
-**自托管 IPAM：管理 IP 地址并深度集成 DNS/防火墙/监控与本地 LLM**
+**自托管 IPAM：深度集成网络设备并带本地 LLM 查询**
 
-以 Python/FastAPI 与 Vue 构建的自托管 IP 地址管理（IPAM）系统，操作流程参照 phpIPAM 但独立开发。核心机制是对 DNS、DHCP、LibreNMS、Zabbix/Checkmk、Kubernetes、Proxmox/VMware/Hyper-V/OpenStack、OPNsense/pfSense/FortiGate/Palo Alto 等设施的大量只读集成，用于地址盘点、IP 变更评估与监控覆盖缺口检测；扫描代理通过 SNMP 采集 ARP/MAC/拓扑。AI 部分：本地 LLM 提供自然语言查询与语义搜索（默认自托管 LLM Server，数据不出主机），并附带 MCP 服务器供外部 LLM 客户端驱动 IPAM，另有防火墙规则变更哨兵与 IP 取证对话。
+由 Jason Tools 公司开发的 IPAM（IP 地址管理）系统，操作流程兼容 phpIPAM 用户习惯，但基于 Python/FastAPI、Vue、PostgreSQL 从零实现。功能覆盖 DNS 同步、DHCP 租约读取、SNMP 扫描代理、监控对账（LibreNMS/Zabbix/Checkmk）、虚拟化与防火墙集成、IP 变更评估报告，以及安全侧 AI（防火墙规则变更哨兵、IP 取证问答、未授权 IP 分诊卡）。AI 部分默认使用自托管 LLM Server，数据不出本机，另提供 MCP server 供外部 LLM 客户端调用 IPAM。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 对 DNS、DHCP、防火墙、监控、虚拟化、Kubernetes 等设施的只读深度集成
-- 本地 LLM 自然语言查询与语义搜索（默认自托管，可选 OpenAI 兼容端点）
-- 内置 MCP 服务器，外部 LLM 客户端可驱动 IPAM
-- IP 变更评估：列出地址引用位置并输出 PDF/Word/ODF 报告
+- 本地 LLM 自然语言查询与语义搜索，默认自托管不外传数据
+- 提供 MCP server（stdio 与 Streamable HTTP）供外部 LLM 客户端驱动 IPAM
+- 只读集成 DNS/DHCP/防火墙/监控/虚拟化/Kubernetes 等多类系统
+- IP 变更评估：列出变更影响的引用位置并生成 PDF/Word/ODF 报告
 
 ## 适用场景
 
-- 集中管理企业内网 IP 地址与子网
-- 变更前评估某 IP/设备在各集成系统中的引用与影响
-- 通过自然语言查询与 AI 分流卡片定位可疑 IP
+- 为多防火墙、多虚拟化环境统一管理 IP 地址与子网
+- 在更换或下线地址前评估影响的 DNS/DHCP/防火墙引用
+- 通过对话查询某 IP 的历史归属与变更证据时间线
+- 发现 Zabbix/Checkmk 未覆盖但 IPAM 已有主机名的地址
 
 ## 场景标签
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "jasoncheng7115/jt-ipam 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 130 --> 141
-    line [131, 133, 134, 136, 137, 138, 139, 140, 140]
+    title "jasoncheng7115/jt-ipam 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 132 --> 141
+    line [133, 134, 136, 137, 138, 139, 140, 140]
 ```
 
-2026-11-08 131 → 2026-12-08 140（+9）
+2026-11-10 133 → 2026-12-09 140（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `722a4069bf3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `a8d62a3ed1d5` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ C++ 编写的 PostgreSQL 扩展，提供 generate_query 与 explain_query 函数
 ```mermaid
 xychart-beta
     title "benodiwal/pg_ai_query 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 249 --> 251
     line [250, 250]
 ```
 
-2026-11-08 250 → 2026-12-08 250（+0）
+2026-11-10 250 → 2026-12-09 250（+0）
 
 
 ---

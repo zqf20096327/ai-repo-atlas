@@ -46,12 +46,12 @@ Windows 上运行 Meta Muse 个人 AI agent 的非官方桌面应用（WebView2 
 ```mermaid
 xychart-beta
     title "JackalZheng/deskbridge-windows 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 8 --> 18
-    line [9, 10, 17, 17]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 8 --> 21
+    line [9, 10, 17, 20]
 ```
 
-2026-12-05 9 → 2026-12-08 17（+8）
+2026-12-05 9 → 2026-12-09 20（+11）
 
 
 ---

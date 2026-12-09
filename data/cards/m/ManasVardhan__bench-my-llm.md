@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ManasVardhan/bench-my-llm 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 44 --> 48
-    line [47, 45, 45]
+    title "ManasVardhan/bench-my-llm 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-08 47 → 2026-12-08 45（-2）
+2026-11-10 45 → 2026-12-09 45（+0）
 
 
 ---

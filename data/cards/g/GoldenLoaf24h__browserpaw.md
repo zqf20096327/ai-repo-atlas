@@ -46,12 +46,12 @@ BrowserPaw 由 Chrome Web Store 扩展与 npm CLI 组成，通过 Native Messagi
 ```mermaid
 xychart-beta
     title "GoldenLoaf24h/browserpaw 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-08"]
-    y-axis "stars" 40 --> 44
-    line [41, 43, 43]
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    y-axis "stars" 40 --> 45
+    line [41, 43, 44]
 ```
 
-2026-11-08 41 → 2026-12-08 43（+2）
+2026-11-10 41 → 2026-12-09 44（+3）
 
 
 ---

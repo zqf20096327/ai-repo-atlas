@@ -2,9 +2,9 @@
 
 ⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
-**为 AI agent 工具调用设访问控制与审计的安全网关**
+**AI agent 工具调用的访问控制与安全审计网关**
 
-node9 是面向 AI 编码代理的安全控制工具，提供三种使用方式：通过 GitHub Action 在每次 PR 上扫描仓库中的 agent 配置、workflow、MCP 服务器与指令文件风险；以守卫模式拦截 agent 的每次工具调用（放行、阻止或暂扣待审）；以及在团队仪表盘上生成 OWASP Agentic Top 10 报告。核心机制包括凭据监狱（默认拦截 ~/.ssh、.env 等读取）、shell AST 解析、MCP 工具钉定、网络出站白名单。经 brew/npm 安装，需 Node.js 22+，本地保护无需账号。
+以 CLI、GitHub Action 与团队仪表盘三种形态提供 AI agent 安全控制：CLI 通过 agent hook 拦截每次工具调用，按规则放行、拦截或等待人工审批；Action 扫描仓库中的 agent 配置（workflows、MCP 服务器、指令文件）报告可被利用的风险点；团队模式汇总多机审计记录与 OWASP Agentic Top 10 报告。命令经 shell AST 解析判定，默认拦截 ~/.ssh、~/.aws、.env 读取，本地模式离线运行，需 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ node9 是面向 AI 编码代理的安全控制工具，提供三种使用方式�
 
 ## 能力要点
 
-- 凭据监狱默认拦截 ~/.ssh、~/.aws、.env 等敏感路径读取
-- 命令按 shell AST 解析而非文本匹配，防止包装绕过
-- 支持 Claude Code、Codex CLI、Gemini CLI 等十二种 agent 及任意 MCP 服务器
-- GitHub Action 在 PR 上扫描 agent 配置风险并输出注释与标注
+- 以 hook 方式拦截 agent 工具调用：放行/拦截/人工审批三态判定
+- shell AST 解析命令语义，防止包装绕过凭据读取规则
+- GitHub Action 扫描 PR 中可被利用的 agent 配置
+- 可作为 MCP server 运行，供 agent 查询状态、审计记录与策略
 
 ## 适用场景
 
-- 为团队里所有开发者的 AI agent 建立统一的工具调用审批与审计记录
-- 在 CI 中扫描 pull request 是否引入可被利用的 agent workflow 配置
-- 阻止 agent 读取 SSH 密钥、云凭据等敏感文件
-- 生成覆盖全团队的 OWASP Agentic Top 10 合规报告
+- 阻止 AI 编程助手读取 SSH 密钥与云凭据等敏感文件
+- 删除文件、破坏性 git 操作等高风险动作先人工审批
+- 团队集中查看各机器 agent 行为记录与安全态势
+- CI 中扫描 PR 引入的可被劫持的 agent workflow
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2:  Access control for AI agents
-> L117: node9 sits between an agent and every tool it calls: files, commands, the network and every
-> L24: |**Guard**|Put node9 in front of every tool call your agents make: allowed, blocked, or held for you.|Guard your ag
+> L20: |**On your machine**|The `node9` CLI sits in front of every tool call your agents make: allowed, blocked, or held f
+> L149: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "node9-ai/node9-proxy 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-28", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
     y-axis "stars" 224 --> 227
     line [225, 226, 226]
 ```
 
-2026-11-08 225 → 2026-12-08 226（+1）
+2026-11-10 225 → 2026-12-09 226（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5cf1b525f0f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `20256bc3b3e0` · [字段定义](../../DATASET.md)*

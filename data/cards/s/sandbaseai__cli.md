@@ -2,9 +2,9 @@
 
 ⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
-**把 25 种 AI 客户端接入 2900+ 模型与数据 API 的 CLI/MCP 桥**
+**把 25 个 AI 客户端接入 2900+ 模型与数据 API 的 CLI/MCP 桥**
 
-SandBase CLI 是一个本地 MCP 桥与命令行工具：运行 connect 完成浏览器 OAuth 授权后，将 Claude Code、Cursor、Codex 等客户端配置到统一的 SandBase API，可调用 LLM、图像、视频、音频模型及搜索、社交、爬取、电商、金融类数据 API。提供 discover/inspect/run 等工具与 doctor、catalog、unregister 命令；数据 API 每组织每日 100 次免费调用，之后按次计费。需要 Node.js 20+；无后台进程。
+SandBase CLI 通过本地 MCP 桥把 Claude Code、Cursor、Codex 等客户端连接到 SandBase 的 2,900+ 模型与数据 API（搜索、社交、抓取、图像/视频/音频生成、电商、金融）。运行 connect 完成浏览器 OAuth 授权，密钥以 0600 权限存本地；sandbase_discover/inspect/run 工作流提供调用前的模式与价格检查。数据 API 每组织每日 100 次免费额度，模型按调用或 token 计费；无后台守护进程。需 Node.js 20+。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ SandBase CLI 是一个本地 MCP 桥与命令行工具：运行 connect 完成�
 
 ## 能力要点
 
-- 一条命令为 25 个客户端自动配置本地 MCP 桥，支持回滚（unregister）
-- 统一账户调用 2900+ 模型/API，无需分别管理各家密钥
-- discover/inspect 先行确认模式与价格后再计费执行，运行记录可查
-- GitHub 发布附带 SHA-256 校验，支持 npm/Homebrew 安装
+- 通过本地 MCP 桥一次授权接入 25 个 AI 客户端
+- discover→inspect→run 的调用前模式与价格核验流程
+- doctor/catalog 等只读诊断命令，无需账号即可审计兼容性
+- 每个 GitHub release 附 SHA-256 校验值支持固定版本
 
 ## 适用场景
 
-- 在多个 AI 编码工具间共享同一套模型与数据 API 接入
-- 让 agent 通过 sandbase_* 工具搜索数据并调用图像/视频模型
-- 无本地客户端时直接在终端用 API key 调用模型与数据 API
+- 让编码代理统一调用多个模型与数据 API 而不分别管理密钥
+- 在终端直接搜索并调用社交媒体、电商、金融类数据 API
+- 团队通过一个余额与每日免费额度控制 API 调用成本
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14:  SandBase CLI connects AI clients to 2,900+ AI models and APIs
-> L24: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
 > L52: inspect, and run available SandBase models and APIs through the local MCP bridge.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sandbaseai/cli 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-05", "2026-12-08"]
+    title "sandbaseai/cli 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-05", "2026-12-09"]
     y-axis "stars" 183 --> 187
-    line [185, 186, 185, 184, 184]
+    line [186, 185, 184, 184]
 ```
 
-2026-11-08 185 → 2026-12-08 184（-1）
+2026-11-10 186 → 2026-12-09 184（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `45be8ac00a29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f8f19ea6eaa4` · [字段定义](../../DATASET.md)*

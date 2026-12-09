@@ -44,13 +44,13 @@ Routstr Core 是一个基于 FastAPI 的反向代理，部署在 OpenAI 兼容 A
 
 ```mermaid
 xychart-beta
-    title "Routstr/routstr-core 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-08"]
+    title "Routstr/routstr-core 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
     y-axis "stars" 84 --> 87
-    line [86, 85, 86, 86]
+    line [85, 86, 86]
 ```
 
-2026-11-08 86 → 2026-12-08 86（+0）
+2026-11-10 85 → 2026-12-09 86（+1）
 
 
 ---

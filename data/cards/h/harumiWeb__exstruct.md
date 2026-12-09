@@ -2,9 +2,9 @@
 
 ⭐ 207 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
 
-**为 LLM/RAG 与 AI agent 提供 Excel 结构化提取与补丁式编辑**
+**为 LLM/RAG 管线提供 Excel→结构化 JSON 提取的 Python 库**
 
-ExStruct 将 Excel 工作簿读取为结构化 JSON/YAML/TOON，输出单元格、形状、图表、SmartArt、表格候选、合并单元格与打印区域，并提供 JSON 补丁式编辑 CLI（patch/make/validate）与 stdio MCP 服务器供宿主托管集成。Windows COM 环境做完整提取；Linux/macOS 走 OOXML 直接解析或 LibreOffice 桥接的尽力提取。附带面向 agent 的 CLI Skill，定位为 LLM/RAG 预处理与本地自动化工具。
+ExStruct 将 Excel 工作簿读取为结构化数据，输出单元格、形状、图表、SmartArt、表格候选、合并单元格、打印区域等，支持 JSON/YAML/TOON 输出与四种模式（light/libreoffice/standard/verbose）。Windows COM 环境可富提取，Linux/macOS 走 OOXML 直接解析或 LibreOffice 桥接。提供提取 API、基于补丁合同的编辑 CLI（patch/make/validate/ops）以及带路径限制与审批控制的 MCP 服务器，面向 LLM/RAG 预处理与本地自动化场景。需 Python ≥3.11.5。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ExStruct 将 Excel 工作簿读取为结构化 JSON/YAML/TOON，输出单元格�
 
 ## 能力要点
 
-- Excel 转结构化 JSON/YAML/TOON，覆盖形状、图表、公式映射、超链接与表格候选
-- light/standard/verbose 多种输出模式，非 COM 环境自动降级为 OOXML 解析
-- JSON 补丁式编辑 CLI，支持 dry-run→检查→应用的安全编辑流程
-- 提供 stdio MCP 服务器与 npx 安装的 agent Skill
+- Excel→结构化 JSON，含单元格、形状、图表、SmartArt、表格候选与公式映射
+- 四种输出模式：light 直读 OOXML，libreoffice/standard/verbose 覆盖不同环境
+- 编辑 CLI 提供 dry-run 审查流程与 validate→dry-run→inspect→apply 工作流
+- 提供 stdio MCP 服务器与面向 agent 的 exstruct-cli Skill
 
 ## 适用场景
 
-- 为 LLM/RAG 管线把 Excel 预处理成结构化文本
-- 让 AI agent 通过 MCP 安全读取和修改工作簿
-- 在无 Excel 的 Linux/macOS 环境批量解析 xlsx/xlsm
+- 把 Excel 表格、图表、形状转为结构化 JSON 供 RAG 检索使用
+- 让 AI agent 通过 MCP 服务器在受控路径下读写工作簿
+- 按补丁操作批量编辑工作簿并先做 dry-run 审查
+- 非 Windows 环境下用 OOXML 解析或 LibreOffice 提取 Excel 内容
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ ExStruct 将 Excel 工作簿读取为结构化 JSON/YAML/TOON，输出单元格�
 ## 证据(README 行号)
 
 > L27: ExStruct reads Excel workbooks into structured data and applies patch-based
-> L30: options tuned for LLM/RAG preprocessing, reviewable edit flows, and local
-> L141: ## MCP Server (stdio)
+> L29: JSON-first editing CLI, and an MCP server for host-managed integrations, with
+> L147: MCP is the integration / compatibility layer around the same editing core. Use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "harumiWeb/exstruct 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 201 --> 205
-    line [203, 202, 203, 204, 204]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 201 --> 208
+    line [203, 202, 203, 204, 207]
 ```
 
-2026-11-08 203 → 2026-12-08 204（+1）
+2026-11-10 203 → 2026-12-09 207（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `677f2a929039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `406ff4572fb9` · [字段定义](../../DATASET.md)*

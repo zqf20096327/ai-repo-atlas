@@ -47,12 +47,12 @@ Go 编写的命令行 DevOps/云 SI 助手，依赖同厂 taraengine 本地推�
 ```mermaid
 xychart-beta
     title "tara-vision/taracode 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-08 51 → 2026-12-08 51（+0）
+2026-11-10 51 → 2026-12-09 51（+0）
 
 
 ---

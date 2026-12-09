@@ -46,12 +46,12 @@ Neural Jacobian Fields 论文（Nature 2025）的官方实现：用深度网络�
 ```mermaid
 xychart-beta
     title "sizhe-li/neural-jacobian-field 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 242 --> 244
     line [243, 243]
 ```
 
-2026-11-08 243 → 2026-12-08 243（+0）
+2026-11-10 243 → 2026-12-09 243（+0）
 
 
 ---

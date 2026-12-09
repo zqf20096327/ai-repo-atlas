@@ -46,12 +46,12 @@ ImgLingo 是浏览器扩展（Chrome/Edge/Firefox，Manifest V3），对网页�
 ```mermaid
 xychart-beta
     title "caTTo1in/imglingo 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-06", "2026-12-09"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-06 4 → 2026-12-08 4（+0）
+2026-12-06 4 → 2026-12-09 5（+1）
 
 
 ---

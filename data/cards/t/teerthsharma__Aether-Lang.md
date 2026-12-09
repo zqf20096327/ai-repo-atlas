@@ -45,12 +45,12 @@ Rust 实现的领域编程语言 Aether，将持久同调（Betti 数）作为�
 ```mermaid
 xychart-beta
     title "teerthsharma/Aether-Lang 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

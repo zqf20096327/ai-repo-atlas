@@ -2,9 +2,9 @@
 
 ⭐ 318 · Kotlin · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Ayuilos/Miffan) · [官网](https://miffan.ayuilos.me) · 个人维护 · 中文 README
 
-**Android AI 聊天客户端，支持多伙伴协作与远程电脑控制**
+**Android AI 聊天客户端：IM 式对话伙伴并可远程操控电脑**
 
-Fork 自 RikkaHub 的 Android AI 客户端（Kotlin/Jetpack Compose 编写，AGPL-3.0），以类即时消息界面与 AI 伙伴对话：一人一长期会话、并行提问、群聊与 @ 提及、记忆管理、绘图与翻译。不带模型，用户接入 OpenAI 兼容 API、Gemini、Claude、ChatGPT 订阅（Codex 登录）、OpenRouter 或自建 Magpie 网关。伙伴经 SSH/Tailscale/中继连接 Mac/Windows/Linux 电脑执行操作，含 Sunshine 高性能低延迟串流模式与定时任务。关键机制：操作需卡片式审批、权限历史可撤销；数据可 WebDAV/S3 备份，可导入 RikkaHub、Chatbox、Cherry Studio 数据。发布 arm64-v8a APK，源码构建需 JDK 17、NDK、Node.js 等。
+由 RikkaHub fork 而来的开源 Android LLM 客户端，不内置模型，用户自带 OpenAI 兼容 API、Gemini、Claude、ChatGPT 订阅（Codex 登录）、OpenRouter 或自建 Magpie 网关。以消息应用形态组织对话：一个伙伴一条持续时间线、多问题并行提问、群聊与 @提及协作、记忆可查看可删除。伙伴经 SSH/Tailscale/官方中继连接 Mac/Windows/Linux 电脑，可查看与控制桌面、执行定时任务，支持 Sunshine 高性能低延迟串流与 P2P 直连。重要操作需卡片式审批，可撤销。APK 提供 arm64-v8a 官方构建；源码构建需 JDK 17、Android SDK/NDK、CMake、Node.js、Python。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Fork 自 RikkaHub 的 Android AI 客户端（Kotlin/Jetpack Compose 编写，AGP
 
 ## 能力要点
 
-- 类消息界面：一人一会话、并行提问、群聊与 @ 提及协作
-- 伙伴经 SSH/中继操控 Mac/Windows/Linux 电脑，Sunshine 串流降低延迟
-- 操作审批卡片、权限历史与可撤销的变更记录
-- 接入 OpenAI 兼容/Gemini/Claude/ChatGPT 订阅/OpenRouter/Magpie，本地存储
+- IM 式对话：持续时间线、并行提问、群聊与 @提及多伙伴协作
+- 伙伴可经 SSH 连接电脑进行桌面控制与定时任务，支持 Sunshine 硬件编码串流与 P2P 直连
+- 卡片式权限审批与操作历史撤销，记忆来源可见可删
+- 支持 WebDAV/S3 备份，可从 RikkaHub、Chatbox、Cherry Studio 导入数据
 
 ## 适用场景
 
-- 在手机上以聊天方式使用自有的各家 AI API 与订阅
-- 让 AI 伙伴远程操作自己的电脑或无屏服务器执行任务
-- 多伙伴群聊分工处理问题并管理各自记忆
-- 从 RikkaHub、Chatbox、Cherry Studio 迁移聊天数据
+- 在手机上以聊天应用的方式使用自有 API 的多个 AI 伙伴
+- 让 AI 伙伴远程操作家里或服务器上的电脑并执行定时任务
+- 跨应用划词翻译与浏览器端聊天
 
 ## 场景标签
 
@@ -45,14 +44,14 @@ Fork 自 RikkaHub 的 Android AI 客户端（Kotlin/Jetpack Compose 编写，AGP
 
 ```mermaid
 xychart-beta
-    title "Ayuilos/Miffan 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 307 --> 319
-    line [308, 309, 310, 311, 313, 314, 316, 317, 316, 317, 318, 318]
+    title "Ayuilos/Miffan 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 308 --> 319
+    line [309, 310, 311, 313, 314, 316, 317, 316, 317, 318, 318]
 ```
 
-2026-11-08 308 → 2026-12-08 318（+10）
+2026-11-10 309 → 2026-12-09 318（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `e075f2fd84e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c9e7a2a3fa61` · [字段定义](../../DATASET.md)*

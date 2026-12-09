@@ -45,12 +45,12 @@ README 以 Snowflake 与微软扩大战略合作为引子，介绍 CoreGold 虚�
 ```mermaid
 xychart-beta
     title "kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-09"]
+    y-axis "stars" 2 --> 14
+    line [3, 13]
 ```
 
-2026-12-05 3 → 2026-12-08 3（+0）
+2026-12-05 3 → 2026-12-09 13（+10）
 
 
 ---

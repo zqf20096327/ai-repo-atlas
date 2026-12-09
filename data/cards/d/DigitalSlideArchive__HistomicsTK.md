@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DigitalSlideArchive/HistomicsTK 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
+    title "DigitalSlideArchive/HistomicsTK 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
     y-axis "stars" 491 --> 494
-    line [492, 493, 492, 492]
+    line [493, 492, 492]
 ```
 
-2026-11-08 492 → 2026-12-08 492（+0）
+2026-11-10 493 → 2026-12-09 492（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 119 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护
 
-**AI agent 框架、工具、平台与论文的策展清单**
+**AI Agent 框架、工具、平台与论文的资源清单**
 
-一个以 awesome-list 形式维护的 AI agent 生态资源目录，收录 agent 框架与库（多智能体编排、单智能体、代码智能体等分类）、工具、平台、研究论文与相关资源。条目为一行式简介，附开源协议信息；提供可搜索的网页目录版本，社区通过 issue 建议或直接提交 PR 贡献新条目。清单本身不提供软件安装或运行方式，采用 CC0-1.0 许可并有 DOI 标识。
+以 CC0-1.0 许可发布的 awesome 类清单，收录 AI agent 生态的框架、工具、平台、研究论文与资源，按多智能体编排、单智能体、代码智能体等类别组织条目，每条附一句话说明与仓库/官网信息。配套可搜索目录站点（aloth.github.io/awesome-ai-agents），接受社区通过 issue 建议或 PR 提交新条目。局限在于本体不提供软件功能，仅为链接与简介的聚合。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按多智能体编排/单智能体/代码智能体等类别组织条目
-- 提供可搜索的网页目录版本
-- 社区可通过 issue 或 PR 贡献条目
-- 以 CC0-1.0 许可发布并带 DOI
+- 按 Multi-Agent Orchestration、Single Agent、Code Agents 等类别组织条目
+- 配套可搜索目录网站 aloth.github.io/awesome-ai-agents
+- 收录各厂商官方 SDK 与开源框架条目（含许可证标注）
+- 接受 issue 建议 or PR 直接贡献条目
 
 ## 适用场景
 
-- 查找可用于构建多智能体系统的开源框架
-- 调研 AI coding agent 生态的现有项目
-- 为 agent 相关项目寻找收录渠道
+- 为项目选型时查找可用的 agent 框架与工具
+- 了解 AI agent 生态各类别下有哪些活跃项目
+- 想把自己维护的 agent 项目提交进目录曝光
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI Agents Awesome
 > L6: > A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
 > L8: AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolv
+> L12: ## Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aloth/awesome-ai-agents 星数(近 15 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 92 --> 121
-    line [94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 114, 119, 119]
+    title "aloth/awesome-ai-agents 星数(近 14 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 94 --> 121
+    line [96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 114, 119, 119]
 ```
 
-2026-11-08 94 → 2026-12-08 119（+25）
+2026-11-10 96 → 2026-12-09 119（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `fa8b521f080f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f72fe6806027` · [字段定义](../../DATASET.md)*

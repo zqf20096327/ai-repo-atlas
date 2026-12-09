@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hao-ai-lab/rsipod-to-be-archived 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-04", "2026-12-09"]
+    y-axis "stars" 14 --> 19
+    line [15, 18]
 ```
 
-2026-12-04 15 → 2026-12-08 15（+0）
+2026-12-04 15 → 2026-12-09 18（+3）
 
 
 ---

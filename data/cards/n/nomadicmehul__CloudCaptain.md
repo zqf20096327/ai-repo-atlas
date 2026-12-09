@@ -1,10 +1,10 @@
 # nomadicmehul/CloudCaptain
 
-⭐ 313 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护
+⭐ 313 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护 · 中文 README
 
-**从零构建云/DevOps/AIOps 工具的实操课程，含 AI 导师**
+**从零构建云/DevOps/AIOps 工具的实操课程（113 课，附 AI 导师）**
 
-开源课程仓库，17 个阶段共 113 课、196 小时，覆盖 Linux、网络、容器、Kubernetes、IaC、CI/CD、云、可观测性、安全、平台工程、AI 基础设施、AIOps、MLOps 等主题。每课先让学生用 Python/Bash 手写机制（如调度器、代理、监控 TSDB），再对照真实工具运行，并配单元测试、测验与 smoke.sh CI 验证。通过 npx skills add 安装四个 agent 技能，可在 Claude Code、Cursor 等读取 SKILL.md 的 agent 中提供导师功能（定位测验、逐课学习、答疑、苏格拉底式复习）。本地运行需 Node.js 22+，git clone 后 npm install/npm start 启动站点。MIT 许可。
+一个开源课程项目：113 课、17 个阶段，覆盖 Linux、网络、Git、容器、编排、IaC、CI/CD、云、可观测性、安全、平台工程、AI 基础设施、AIOps、MLOps 等。每课先用 Python/Bash 从零实现某机制（含单元测试），再用真实工具完成同样任务；每课附带 agent 技能、prompt 或 MCP server。通过 npx 安装四个导师技能（入门测验、单课学习、路径指引、苏格拉底式复习）到支持 SKILL.md 的 agent 中。本地运行需 Node.js 22+，git clone 后 npm 安装启动网站。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 113 课每课含可运行代码、单元测试与 CI 验证的 smoke.sh
-- npx skills add 安装四个导师技能（captain-start/learn/guide/check）
-- 每课产出 skill、prompt 或 MCP server 至 outputs/
-- 五种学习路径（DevOps/SRE/DevSecOps/AI 平台/AIOps 工程师）
+- 113 课每课先从零构建工具再对照真实工具，附单元测试与 smoke.sh
+- npx skills add 安装四个导师技能到 Claude Code/Cursor 等 agent
+- 五条学习路径：DevOps/SRE/DevSecOps/AI 平台/AIOps 工程师
+- 课程交付技能、prompt 与 MCP server 至 outputs/ 目录
 
 ## 适用场景
 
-- 从零手写容器运行时、调度器等机制再对照真实工具学习
-- 在 Claude Code/Cursor 中用 AI 导师进行逐课学习与阶段复习
-- 备考 CKA/CKAD/CKS、Terraform、AWS/Azure/GCP 认证
+- 我想从底层原理入手系统学习 DevOps 和云基础设施
+- 我在准备 CKA/CKAD 或云厂商认证，需要面试题与备考资料
+- 作为 AI 平台工程师，我想学习 GPU 调度、模型服务和 LLM 网关的搭建
+- 我希望把 agent 接入课程，按我的水平和时间定制学习路径
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L3:  Cloud, DevOps &amp; AIOps from scratch. Build the tool. Use the tool. Ship an artifact.
 > L84: `npx skills add nomadicmehul/CloudCaptain` installs four skills: `captain-start` (placement quiz and a plan in `LEA
+> L113: npm start                                  # http://localhost:3000, lessons at /learn
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nomadicmehul/CloudCaptain 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 254 --> 316
-    line [259, 287, 309, 311, 311]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 254 --> 318
+    line [259, 287, 309, 311, 313]
 ```
 
-2026-12-02 259 → 2026-12-08 311（+52）
+2026-12-02 259 → 2026-12-09 313（+54）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `3a6e2df13b86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `a2d3a48633cf` · [字段定义](../../DATASET.md)*

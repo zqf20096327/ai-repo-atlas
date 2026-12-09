@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "humanrouter/ddtree-mlx 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 146]
+    title "humanrouter/ddtree-mlx 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 145 --> 147
+    line [146, 146]
 ```
 
-2026-11-08 145 → 2026-12-08 146（+1）
+2026-11-10 146 → 2026-12-09 146（+0）
 
 
 ---

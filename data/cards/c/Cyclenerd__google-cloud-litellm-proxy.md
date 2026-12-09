@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cyclenerd/google-cloud-litellm-proxy 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-08 65 → 2026-12-08 65（+0）
+2026-11-10 65 → 2026-12-09 66（+1）
 
 
 ---

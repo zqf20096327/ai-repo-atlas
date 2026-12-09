@@ -47,12 +47,12 @@ SourceBridge 是一个需求感知的代码库理解平台：用 tree-sitter 解
 ```mermaid
 xychart-beta
     title "sourcebridge-ai/sourcebridge 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

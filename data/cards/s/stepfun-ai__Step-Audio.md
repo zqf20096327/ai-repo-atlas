@@ -44,13 +44,13 @@ Step-Audio 是面向智能语音交互的模型框架，基于 130B 参数 LLM�
 
 ```mermaid
 xychart-beta
-    title "stepfun-ai/Step-Audio 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    title "stepfun-ai/Step-Audio 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-08 48 → 2026-12-08 49（+1）
+2026-11-10 49 → 2026-12-09 49（+0）
 
 
 ---

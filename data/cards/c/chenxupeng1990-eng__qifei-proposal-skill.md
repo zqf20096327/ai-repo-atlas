@@ -2,9 +2,9 @@
 
 ⭐ 121 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/chenxupeng1990-eng/qifei-proposal-skill) · 个人维护 · 中文 README
 
-**给 AI Agent 用的提案生产与演播 Skill 套件**
+**给 AI Agent 用的商业提案生产与离线 HTML 演播 skill**
 
-一套安装在 Codex/Claude 类 Agent 上的提案生产技能：从碎片资料出发，经决策访谈、母稿工作台、视觉方向校准、逐页生产、框选评论评审与硬门禁校验，交付 PNG/矢量 PDF/PPTX 及可选的单文件离线 HTML 讲解台（分层动效、双语、双屏投屏）。含 Lite 路线对已有 PPTX/PDF 做升维改造。依赖 Owner 逐阶段拍板批准，脚本拦截 Agent 自批；默认 PolyForm Noncommercial 许可，商业使用需书面授权。
+一套安装在 Agent（如 Codex/Claude Code）技能目录中的提案生产系统：从碎片资料出发，经决策访谈、母稿工作台、视觉方向校准、逐页生产、框选评审、硬门禁校验，导出 PDF/PPTX 或编译为单文件离线 HTML 讲解台（分层动效、双屏提词）。由多个脚本在关键关口把关，批准只认 Owner。含从已有 PPTX/PDF 升维的 Lite 路线。安装到 ~/.codex/skills，需 Python3，分 codex_full/api_full/local_production/content_only 四个能力档位运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 受控生产链：母稿→视觉校准→逐页生产→评审→导出，关键节点由 Owner 批准
-- 单文件离线 HTML 讲解台：分层动效、中英双语、双屏提词与 3D 展厅
-- Lite 路线：从已有 PPTX/PDF 拆包诊断并升维，三条硬护栏防改坏
-- 机器硬门禁：批准人校验、上屏文字逐行比对、版面实测与独立视觉对抗审查
+- 母稿工作台与渲染页面框选评审，批准绑定版本与截图哈希
+- 脚本硬门禁：上屏文字逐行比对、版面实测、配色审美审计
+- 可选编译单文件 100% 离线 HTML 讲解台，含双屏投屏与分层动效
+- Lite 路线从已有 .pptx/.pdf 拆包升维，三条硬护栏防改坏
 
 ## 适用场景
 
-- 从零产出可上台演示的商业提案
-- 把已有的丑 PPT/PDF 升维重制
-- 做带双屏提词的现场演讲与投屏
-- 沉淀个人提案偏好与判断供后续项目复用
+- 从零制作一份可上台演示的商业提案
+- 把已有丑 PPT/PDF 升维成带视觉系统的演示稿
+- 导出离线 HTML 讲解台用于双屏投屏演讲
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L8:  一套给 AI Agent 用的提案生产与演播系统：策略、母稿、视觉、评审、交付与离线 HTML 讲解台，每一步都有人拍板、有脚本把关。
 > L86: **Proposal Skill V2 管的是整条链路**：理解资料、建立观点、写成母稿、锁定视觉语言、逐页生产、吸收评论、核对交付，以及在定稿之后把方案编译成可直接上台投屏的**离线 HTML 讲解台**。Agent 负责推进，
-> L279: |`api_full`|任意支持文件、命令、图像 API 与视觉理解的 Agent，同样支持完整生产|
+> L250: 默认安装到 `~/.codex/skills`（已有同名目录会安全中止，确认覆盖加 `--force`）。重启 Agent 后调用 `$qifei-proposal-v2`（或 `/qifei-proposal-v2`）。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "chenxupeng1990-eng/qifei-proposal-skill 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 117 --> 121
-    line [118, 120, 120]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 117 --> 122
+    line [118, 120, 121]
 ```
 
-2026-12-06 118 → 2026-12-08 120（+2）
+2026-12-06 118 → 2026-12-09 121（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6d159b383ffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8b2ec71357bc` · [字段定义](../../DATASET.md)*

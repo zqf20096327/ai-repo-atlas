@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 29 --> 54
-    line [31, 44, 52, 52]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 28 --> 66
+    line [31, 44, 52, 63]
 ```
 
-2026-12-03 31 → 2026-12-08 52（+21）
+2026-12-03 31 → 2026-12-09 63（+32）
 
 
 ---

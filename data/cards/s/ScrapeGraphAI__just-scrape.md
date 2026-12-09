@@ -45,13 +45,13 @@ ScrapeGraphAI 官方命令行工具，封装 ScrapeGraph AI API 工作流：将�
 
 ```mermaid
 xychart-beta
-    title "ScrapeGraphAI/just-scrape 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 74 --> 79
-    line [75, 76, 77, 78, 78]
+    title "ScrapeGraphAI/just-scrape 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 75 --> 79
+    line [76, 77, 78, 78]
 ```
 
-2026-11-08 75 → 2026-12-08 78（+3）
+2026-11-10 76 → 2026-12-09 78（+2）
 
 
 ---

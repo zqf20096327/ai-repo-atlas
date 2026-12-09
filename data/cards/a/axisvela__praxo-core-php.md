@@ -46,12 +46,12 @@ PRAXO-CORE 的原生 PHP 实现，为已有 PHP 应用提供受治理的模型/�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-php 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-29", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-08 3（+0）
+2026-11-29 3 → 2026-12-09 3（+0）
 
 
 ---

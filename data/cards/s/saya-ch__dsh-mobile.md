@@ -2,9 +2,9 @@
 
 ⭐ 1,069 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
-**在手机上安全使用电脑端 DeepSeek Harness 的插件与 App**
+**给 DeepSeek Harness 用户提供手机远程访问的插件与 Android App**
 
-DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android App 通过局域网或多种远程通道（Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、实验性 iroh、托管 Caddy）访问电脑上的 DSH 会话、工作区、消息和工具。采用独立 HTTPS 与设备配对授权机制，局域网固定私有 CA，凭据存 Keystore；支持扫码/链接配对、设备管理与一键诊断。提供 Android App、Windows 客户端（alpha）与 iOS 主屏幕 Web App 三种客户端形态，插件不修改 DSH 源码。
+以 DeepSeek Harness 社区插件形式提供的远程访问组件：手机通过局域网或 Tailscale Funnel、cpolar、cloudflared、自建 FRP、反向代理、实验性 iroh 等通道连接电脑，继续使用电脑端的会话、工作区、消息和工具，不修改 Harness 源码。客户端形态包括 Android 10+ 原生 App、iOS/iPadOS 主屏幕 PWA 与 Windows alpha 预览客户端（WebView2 外壳）。安全机制含独立 HTTPS、设备配对授权、固定私有 CA 与凭据 Keystore 存储；支持扫码/链接配对、设备管理、诊断报告与网页推送，可用 `/mobile <需求>` 在 DSH 对话中定制手机端界面。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 
 ## 能力要点
 
-- 支持局域网与六种远程通道，电脑端分别启停与管理配对授权
-- 独立 HTTPS 与设备配对机制，局域网固定私有 CA，凭据存 Keystore
-- iOS/iPadOS 主屏幕 Web App 与网页推送（六类提醒，锁屏可接收）
-- 可在 DSH 对话中用 /mobile 定制手机端布局与功能
+- 六种远程通道与局域网访问，插件托管通道组件下载与配置
+- 扫码/链接/密钥配对、多设备列表与电脑端授权撤销
+- 移动界面适配：触屏布局、多语言（8 种）、平板宽屏常驻侧栏
+- iOS/iPadOS 主屏幕 PWA 网页推送与 Android 原生任务通知
 
 ## 适用场景
 
-- 在手机上继续操作电脑端的 DSH 会话与工作区
-- 离开电脑所在网络时经远程通道访问 DSH
-- iPhone/iPad 上以主屏幕 Web App 方式使用并接收任务提醒
+- 离开电脑时用手机继续查看和操作电脑端的 DeepSeek Harness 会话
+- 同一 Wi-Fi 下手机低延迟访问电脑工作区
+- iPhone/iPad 免装原生 App 以主屏幕 Web App 方式使用并接收推送
+- 无域名或无公网入站条件下选配远程通道（iroh/cloudflared 等）
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 ## 证据(README 行号)
 
 > L49: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
-> L84: - **移动访问 skill**：可选文档组件向 agent 提供六种远程通道与局域网各自的配置字段、状态位置、错误码含义和管理接口，使配置和排障可在对话中完成。说明。
+> L94: 先在电脑安装插件，再用 Android App 或手机浏览器配对。按你使用的 DSH 选择安装方式。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "saya-ch/dsh-mobile 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 999 --> 1071
-    line [1005, 1010, 1015, 1017, 1021, 1029, 1039, 1047, 1052, 1060, 1065, 1065]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 999 --> 1075
+    line [1005, 1010, 1015, 1017, 1021, 1029, 1039, 1047, 1052, 1060, 1065, 1069]
 ```
 
-2026-11-26 1,005 → 2026-12-08 1,065（+60）
+2026-11-26 1,005 → 2026-12-09 1,069（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `72e32c8e72d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bf3dd5eb0c98` · [字段定义](../../DATASET.md)*

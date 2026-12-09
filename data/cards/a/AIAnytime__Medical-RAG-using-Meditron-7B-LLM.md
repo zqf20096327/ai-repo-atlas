@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "AIAnytime/Medical-RAG-using-Meditron-7B-LLM 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-08"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-12-03", "2026-12-09"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
 ```
 
-2026-12-03 62 → 2026-12-08 62（+0）
+2026-12-03 62 → 2026-12-09 63（+1）
 
 
 ---

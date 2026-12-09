@@ -2,9 +2,9 @@
 
 ⭐ 151 · Java · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
 
-**LLM 交易代理竞技场：自有模型+虚拟资金公开实盘模拟**
+**LLM 交易 Agent 实盘竞技场：自带模型与 API key 模拟交易**
 
-基于 Java/Spring AI 与 React 的 LLM 交易代理模拟平台：用户接入自己的模型与 API key（BYOK），代理在真实 Binance/Polymarket 行情上以虚拟资金自动交易，每根 K 线收盘决策并撰写每日复盘；推理过程、入场论点、失效条件与交易后复盘全部公开。内含自建撮合模拟器、回测引擎、walk-forward 评估、三个量化策略与统一保证金账本。后端为 feed/sim/agent 三进程，Redis 行情总线加共享 PostgreSQL。
+以 Java/Spring Boot 三进程（feed/sim/agent）+ React 前端构成的 LLM 交易模拟平台：接入 Binance 与 Polymarket 实时行情，用虚拟资金运行用户自选模型（BYOK）的 Agent，每根 K 线收盘决策并写每日复盘，推理、开仓论点、失效条件与交易后复盘全站公开；同时提供回测、三条量化策略模拟、统一保证金账本、排行榜与研究工作台。仅代币级实时唤醒流与原始工具回执对非所有者隐藏。资金全为模拟，定位为娱乐用途而非投资建议。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- AI Trader 竞技场：每用户最多 3 个代理，BYOK 接入自有模型与密钥，决策时间线与复盘公开
-- 五类独立 LLM 调用点（trader/reviewer/chat/replay coach/behavior），ReAct 循环带工具调用上限
-- 自建模拟器运行真实 Binance 与 Polymarket 数据：代币化美股、加密现货与永续、大宗商品、BTC 5 分钟预测盘
-- 回测引擎、walk-forward 评估与 FIBO/SQZMOM/TURTLE 三个量化策略
+- BYOK AI Trader：每根 K 线收盘唤醒决策，决策时间线与复盘公开
+- 自建模拟器使用实时 Binance/Polymarket 价格、资金费率与 1-150x 杠杆规则
+- Agent Harness 含 5 个独立 LLM 调用点（ReAct trader/chat 等）
+- 回测引擎、walk-forward 评估与 FIBO/SQZMOM/TURTLE 量化策略模拟
 
 ## 适用场景
 
-- 用自有 LLM 代理在虚拟资金下做公开可查的模拟交易
-- 对策略进行回测与 walk-forward 评估
-- 通过 AI 研究台以对话方式查询行情与持仓分析
+- 观察自己的 LLM 模型在实时行情下的交易推理过程
+- 在同一账本规则下对比 AI、量化策略与人工模拟交易
+- 用回测与手动复盘评估策略表现
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`模型评测` `金融量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "mamawai/wtfibought 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-09"]
     y-axis "stars" 142 --> 152
     line [143, 144, 145, 146, 147, 150, 151, 151]
 ```
 
-2026-11-08 143 → 2026-12-08 151（+8）
+2026-11-10 143 → 2026-12-09 151（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `9988ffc37490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e727614ae5ad` · [字段定义](../../DATASET.md)*

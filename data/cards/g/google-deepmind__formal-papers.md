@@ -2,9 +2,9 @@
 
 ⭐ 1,296 · Lean · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
 
-**面向数学与计算机科学研究者的 Lean 4 论文形式化集合与共享库**
+**为数学与计算机科学研究者提供机器校验的论文形式化集合**
 
-由 DeepMind 维护的开源集合：将数学与计算机科学论文形式化为经 Lean 4 内核机器检验的证明，按发表年份分库（formal-papers-1500 至 2026），共享定义与定理收录在 PaperLib 库中，后者构建于 Mathlib、TauCeti、cslib 之上。AI 生成的形式化通过 megatheorem 标签与私有公理记录未证明声明，依赖关系可用 lake exe axioms 审计。README 明确说明内容为 AI 自主生成、属实验性研究产物，可能存在错误，需自行核验。仅收录宽松许可的原始论文。
+基于 Lean 4 的开放集合，收录机器校验的数学与计算机科学形式化，由共享库 PaperLib 支撑（含可复用定义、结构与定理）。形式化由 AI 自主生成，README 明确声明预期存在错误：定理陈述可能偏离原文，megatheorem 仅作未证明声明、依赖私有公理并通过 `lake exe axioms` 追踪。仓库按发表年份分片存放各论文的独立 Lake 包，提供稀疏检出构建单篇论文、搜索 PaperLib 与贡献流程。所有内容标注为实验性研究产物，仅收录宽松许可的作品。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Lean 4 内核机器检验的形式化证明（无 sorry）
-- PaperLib 共享库，含 megatheorem 公理依赖追踪机制
-- 按论文发表年份分片的 40 余个下游仓库
-- 提供 PaperLib 搜索脚本与预构建缓存获取工具
+- Lean 4 内核机器校验的形式化论文集合，按发表年份分片组织
+- 共享库 PaperLib 提供 megatheorem 机制并以公理追踪依赖
+- 提供稀疏检出单篇论文、预构建缓存下载与搜索脚本
+- 形式化与文档由 AI 生成，README 列明错误类型与核实要求
 
 ## 适用场景
 
-- 查找某篇 arXiv 论文对应的机器检验形式化
-- 基于 PaperLib 复用共享定义开展新的形式化
-- 审计某论文证明依赖了哪些未证明的 megatheorem 公理
+- 查找某篇 arXiv 论文已有的 Lean 4 形式化版本
+- 复用 PaperLib 中的定义与定理开展自己的形式化
+- 检索某定理依赖了哪些未证明的 megatheorem 公理
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Formal Papers & PaperLib
 > L3: **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lea
+> L5: Formalizing a research paper often requires developing background theory not yet available in Mathlib or other share
 > L11: The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI syste
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/formal-papers 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 105 --> 893
-    line [170, 828, 828]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 58 --> 1408
+    line [170, 828, 1296]
 ```
 
-2026-12-06 170 → 2026-12-08 828（+658）
+2026-12-06 170 → 2026-12-09 1,296（+1,126）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f2ee58e4497d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `40740dd229c2` · [字段定义](../../DATASET.md)*

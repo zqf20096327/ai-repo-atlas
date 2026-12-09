@@ -44,13 +44,13 @@ dsh-imessage 是 DeepSeek Harness（DSH）的 web profile 插件：用户通过 
 
 ```mermaid
 xychart-beta
-    title "photon-hq/dsh-imessage 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 26, 27, 27]
+    title "photon-hq/dsh-imessage 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 26, 27, 27]
 ```
 
-2026-11-08 25 → 2026-12-08 27（+2）
+2026-11-10 26 → 2026-12-09 27（+1）
 
 
 ---

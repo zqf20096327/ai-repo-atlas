@@ -43,13 +43,13 @@ OWASP 孵化项目，目标是给出机器学习系统的十大安全风险概�
 
 ```mermaid
 xychart-beta
-    title "OWASP/www-project-machine-learning-security-top-10 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-08"]
-    y-axis "stars" 109 --> 113
-    line [110, 111, 112, 112]
+    title "OWASP/www-project-machine-learning-security-top-10 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    y-axis "stars" 110 --> 114
+    line [111, 112, 113]
 ```
 
-2026-11-08 110 → 2026-12-08 112（+2）
+2026-11-10 111 → 2026-12-09 113（+2）
 
 
 ---

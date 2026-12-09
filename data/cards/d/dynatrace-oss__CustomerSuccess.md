@@ -46,12 +46,12 @@ Dynatrace 维护的开源解决方案集合，面向平台管理员，包含三�
 ```mermaid
 xychart-beta
     title "dynatrace-oss/CustomerSuccess 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 38（+1）
 
 
 ---

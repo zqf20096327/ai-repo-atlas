@@ -2,9 +2,9 @@
 
 ⭐ 234 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Hkshoonya/nvidia-broadcast-linux) · [官网](https://nvbroadcast.com) · 个人维护
 
-**Linux/macOS 开源虚拟摄像头与音频 AI 效果工具（NVIDIA Broadcast 替代）**
+**Linux/macOS 开源虚拟摄像头与麦克风 AI 效果工具（NVIDIA Broadcast 类）**
 
-非官方的 NVIDIA Broadcast 开源替代，面向 Linux 与 macOS 用户。功能包括 AI 背景模糊/替换、绿幕、自动构图、眼神接触校正、麦克风降噪、本地 Whisper 会议转录与 AI 会议摘要。提供 9 种处理模式，从融合 CUDA 内核到 CPU 回退；分割模型 RVM/IS-Net/BiRefNet 自动下载。虚拟摄像头经 v4l2loopback 输出到浏览器与会议软件。GPU 模式需 NVIDIA GPU 与 ONNX Runtime CUDA provider，CPU 模式无需 CUDA。
+面向 Linux 与 macOS 用户的虚拟摄像头和音频效果应用：提供背景模糊/替换、绿幕、人脸自动构图、眼睛注视校正、面部补光、麦克风降噪、语音效果，以及本地 Whisper 会议转录与摘要。视频处理提供 9 种 CPU/CUDA 推理与合成模式，支持 RVM/IS-Net/BiRefNet 多模型自动下载，NVENC 硬件编码录制 MP4。Linux 走 git clone 加 install.sh 安装，macOS 为 Homebrew 源码安装；需 NVIDIA GTX 1060+ 或 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 背景模糊/替换、自动构图、眼神接触校正、面部补光等视频效果
-- 本地 Whisper 转录与完全本地的会议 AI 摘要
-- 9 种处理模式，含无 CUDA 的 CPU 回退路径
-- 多模型分割：RVM（人物）、IS-Net（物体）、BiRefNet（边缘）
+- 背景效果三模型可选（RVM/IS-Net/BiRefNet）且自动下载
+- 本地 Whisper 会议转录与 AI 会议摘要，无需云端
+- 9 种处理模式覆盖从 fused CUDA 内核到纯 CPU 回退
+- 虚拟摄像头集成 Chrome/Firefox/Zoom/Discord/OBS
 
 ## 适用场景
 
-- Linux 视频会议中实现背景模糊、虚拟背景与自动构图
-- 录制会议并生成本地转录与要点摘要
-- OBS 直播时进行绿幕抠像与麦克风降噪
+- 视频会议中做背景模糊或虚拟背景
+- 录制时消除键盘风扇等麦克风噪音
+- 本地转录并总结会议内容
+- OBS 直播中使用 AI 背景效果
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L14:  Open-source, unofficial NVIDIA Broadcast alternative for Linux and macOS. AI-powered virtual camera and audio tool
-> L42: - **Background Blur** — AI-powered, person stays crystal sharp
 > L65: - **AI Meeting Transcription** — Local Whisper speech-to-text (GPU-accelerated)
+> L97: > CUDA modes require the CUDA mode runtime: CuPy for compositing plus ONNX Runtime with `CUDAExecutionProvider` for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Hkshoonya/nvidia-broadcast-linux 星数(近 18 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 210 --> 235
-    line [212, 213, 214, 215, 216, 218, 219, 221, 222, 223, 224, 225, 227, 228, 230, 231, 233, 233]
+    title "Hkshoonya/nvidia-broadcast-linux 星数(近 17 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 211 --> 236
+    line [213, 214, 215, 216, 218, 219, 221, 222, 223, 224, 225, 227, 228, 230, 231, 233, 234]
 ```
 
-2026-11-08 212 → 2026-12-08 233（+21）
+2026-11-10 213 → 2026-12-09 234（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `333ccf5e74dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3c5b656ce04d` · [字段定义](../../DATASET.md)*

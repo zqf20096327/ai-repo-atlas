@@ -45,13 +45,13 @@ ComfyUI 自定义节点（ZIP 解压至 custom_nodes），为 MiniMax H3 在 CUD
 
 ```mermaid
 xychart-beta
-    title "Icbears/minimax-h3-v100-patch 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    title "Icbears/minimax-h3-v100-patch 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 39 --> 42
+    line [40, 41, 41]
 ```
 
-2026-11-08 39 → 2026-12-08 41（+2）
+2026-11-10 40 → 2026-12-09 41（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Project Osmos 是一个数据工程 agent 技能，使用自然语言在 Microso
 
 ```mermaid
 xychart-beta
-    title "microsoft/project-osmos 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 16 --> 26
-    line [17, 22, 24, 25, 25]
+    title "microsoft/project-osmos 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 21 --> 26
+    line [22, 24, 25, 25]
 ```
 
-2026-11-07 17 → 2026-12-08 25（+8）
+2026-11-08 22 → 2026-12-09 25（+3）
 
 
 ---

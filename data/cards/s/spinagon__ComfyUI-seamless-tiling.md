@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "spinagon/ComfyUI-seamless-tiling 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 295 --> 298
-    line [296, 297, 297]
+    title "spinagon/ComfyUI-seamless-tiling 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 296 --> 298
+    line [297, 297]
 ```
 
-2026-11-08 296 → 2026-12-08 297（+1）
+2026-11-10 297 → 2026-12-09 297（+0）
 
 
 ---

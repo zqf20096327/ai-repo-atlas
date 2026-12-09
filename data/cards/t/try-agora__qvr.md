@@ -44,13 +44,13 @@ Quiver（qvr）是用 Go 编写的单一二进制 CLI，把 agent 技能（指�
 
 ```mermaid
 xychart-beta
-    title "try-agora/qvr 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "try-agora/qvr 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-08 25 → 2026-12-08 26（+1）
+2026-11-10 26 → 2026-12-09 26（+0）
 
 
 ---

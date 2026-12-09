@@ -45,12 +45,12 @@ Chrome/Edge 的 MV3 浏览器扩展：用户在 claude.ai 页面授权一个本�
 ```mermaid
 xychart-beta
     title "vincentping/claudeFS 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-08 19 → 2026-12-08 19（+0）
+2026-11-10 19 → 2026-12-09 19（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
 
-**面向 TinyML 研究者的论文/库/教程资源清单**
+**TinyML 研究者与工程师的资源清单：论文、库与教程聚合**
 
-聚焦 TinyML（机器学习与超低功耗嵌入式系统交叉领域）的策展清单，收录论文 83 篇、库与教程资源。清单通过 arXiv 自动更新最新 TinyML 研究论文，条目按论文、库（TensorFlow Lite Micro、CMSIS-NN、Edge Impulse 等）、书面与视频教程分类组织。面向在算力、内存与功耗受限的边缘设备上部署模型的研究者、工程师与开发者。维护者同时发布了发表于 ACM Computing Surveys 的 TinyML 综述论文，仓库不含自身安装与运行流程。
+面向在算力、内存与功耗受限的边缘设备上部署智能模型的研究者、工程师与开发者，聚合 TinyML 相关资源：83 篇论文按领域罗列（量化、神经架构搜索、异常检测、关键词唤醒等），收录 TensorFlow Lite Micro、CMSIS-NN、uTensor、Edge Impulse、ONNX Runtime Mobile 等库与框架链接，附文字与视频教程。仓库声明自动同步 arXiv 最新论文；本体不提供安装命令，仅含贡献流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 83 篇 TinyML 相关论文，来自 arXiv 自动更新
-- 整理 TensorFlow Lite Micro、CMSIS-NN、Edge Impulse 等库与框架链接
-- 包含 HarvardX 课程、官方示例等书面与视频教程
-- 维护团队发表 ACM Computing Surveys 综述
+- 83 篇 TinyML 相关 arXiv 论文条目
+- 声明自动更新收录最新 TinyML 论文
+- 收录 TFLM、CMSIS-NN、Edge Impulse 等框架与平台链接
+- 附 HarvardX 课程与多套文字/视频教程
 
 ## 适用场景
 
-- 为微控制器部署 ML 模型查找论文与框架
-- 按主题浏览 TinyML 研究进展
-- 寻找 TinyML 入门教程与课程
+- 为微控制器部署模型时查找相关论文与基线
+- 选型嵌入式推理框架时浏览库清单
+- 入门 TinyML 时跟随课程与教程学习
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L11: A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential
 > L44: ## Papers (83)
-> L131: * TensorFlow Lite for Microcontrollers — Google's official framework for TinyML deployment
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AI-in-Transportation-Lab/awesome-tinyml 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 154 --> 158
-    line [155, 156, 157, 157]
+    x-axis ["2026-11-10", "2026-11-23", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 154 --> 159
+    line [155, 156, 157, 158]
 ```
 
-2026-11-08 155 → 2026-12-08 157（+2）
+2026-11-10 155 → 2026-12-09 158（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bd2b93e91d77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4d47ae837fa0` · [字段定义](../../DATASET.md)*

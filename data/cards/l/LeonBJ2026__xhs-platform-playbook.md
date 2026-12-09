@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeonBJ2026/xhs-platform-playbook 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-08 4 → 2026-12-08 4（+0）
+2026-11-10 4 → 2026-12-09 5（+1）
 
 
 ---

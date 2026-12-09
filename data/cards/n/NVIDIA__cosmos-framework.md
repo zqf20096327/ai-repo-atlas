@@ -2,9 +2,9 @@
 
 ⭐ 687 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/cosmos-framework) · [官网](https://nvidia.github.io/cosmos-framework/) · 组织维护
 
-**NVIDIA Cosmos 世界模型的训练与推理部署框架**
+**NVIDIA Cosmos 世界模型的训练与推理服务框架**
 
-NVIDIA Cosmos 项目家族中的训练与服务框架，以单一 Python 包 cosmos_framework/ 组织：训练侧提供 FSDP/TP/CP/PP 分布式训练器、DCP 检查点与 JSONL/WebDataset/LeRobot 数据集适配器；推理侧支持 Diffusers/Transformers/vLLM 后端的离线批量生成与在线服务（Ray + Gradio）；另含策略服务（server-client 管线）与后训练/强化学习运行时（DPO/GRPO/PPO/OPD/SFT 等算法）。以 uv 安装，依赖 CUDA 环境，示例配方为 8×H100 配置。
+面向 Cosmos3 模型家族的端到端 Python 框架，统一在 cosmos_framework/ 包内提供四类能力：分布式训练（FSDP/TP/CP/PP、DCP 检查点、JSONL/WebDataset/LeRobot 数据适配器）、推理（Diffusers/Transformers/vLLM 后端，支持离线批量生成与 Ray+Gradio 在线服务）、策略服务（server-client 部署 Cosmos3 策略）以及后训练与强化学习（SFT/DPO/GRPO/PPO/蒸馏等算法运行时）。示例配方为 8 GPU（8×H100 80GB）配置，通过 uv 安装并区分 CUDA 12.8/13.0 依赖组。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ NVIDIA Cosmos 项目家族中的训练与服务框架，以单一 Python 包 cos
 
 ## 能力要点
 
-- 训练与推理统一于单一 cosmos_framework/ Python 包
-- Diffusers/Transformers/vLLM 三种推理后端，支持离线批量与在线服务
-- 后训练/RL 运行时覆盖 DPO、GRPO、PPO、蒸馏等算法
-- 内置面向编码 agent 的 AgentSkills（SKILL.md）与 AGENTS.md 仓库地图
+- 训练、推理、策略服务、后训练/RL 四合一的单一 Python 包
+- Diffusers / Transformers / vLLM 三种推理后端，含 Ray+Gradio 在线服务
+- DPO/GRPO/PPO/OPD/DiffusionNFT/SFT 后训练算法支持矩阵
+- 内置 Agent Skills 与 AGENTS.md，供编码 agent 自动加载任务指令
 
 ## 适用场景
 
-- 在多 GPU 集群上对 Cosmos3 系列世界模型做微调与后训练
-- 将训练好的 Cosmos3 检查点部署为推理服务或策略服务器
-- 为机器人具身策略做强化学习优化
+- 微调 Cosmos3-Nano 的 Transfer-Auto / Sim-Auto 检查点以适配自有数据
+- 多 GPU 分布式训练世界模型并做混合精度与断点续训
+- 部署 Cosmos3 策略的 server-client 推理服务
+- 用离线/在线推理脚本从训练检查点生成视频等多模态输出
 
 ## 场景标签
 
-`微调` `推理引擎` `强化学习` · 领域:训练与推理
+`多模态` `微调` `推理引擎` `强化学习` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L6:  Part of the NVIDIA Cosmos project family — the training and serving framework repository.
 > L10: **Cosmos-Framework** is an end-to-end framework for training and serving world models, including the **Cosmos3** mo
 > L13: - **Inference** — Diffusers / Transformers / vLLM backends with offline batch generation and online serving (Ray + 
 
@@ -45,14 +45,14 @@ NVIDIA Cosmos 项目家族中的训练与服务框架，以单一 Python 包 cos
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/cosmos-framework 星数(近 23 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 567 --> 695
-    line [577, 622, 632, 637, 640, 642, 644, 645, 649, 656, 658, 660, 662, 666, 667, 669, 672, 676, 682, 683, 684, 685, 685]
+    title "NVIDIA/cosmos-framework 星数(近 22 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 616 --> 693
+    line [622, 632, 637, 640, 642, 644, 645, 649, 656, 658, 660, 662, 666, 667, 669, 672, 676, 682, 683, 684, 685, 687]
 ```
 
-2026-11-07 577 → 2026-12-08 685（+108）
+2026-11-08 622 → 2026-12-09 687（+65）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `0623696b0963` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a1b100d30a8c` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SherylHYX/pytorch_geometric_signed_directed 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 148 --> 150
-    line [149, 149]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 147 --> 150
+    line [149, 148]
 ```
 
-2026-11-08 149 → 2026-12-08 149（+0）
+2026-11-10 149 → 2026-12-09 148（-1）
 
 
 ---

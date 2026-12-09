@@ -2,9 +2,9 @@
 
 ⭐ 505 · HTML · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向普通用户的 AI 工具发现清单：收录 500+ 工具按 40+ 类组织**
+**面向普通用户的 AI 工具策展清单（500+ 条，40+ 类）**
 
-一份人工浏览互联网收集维护的 AI 工具、平台与资源清单，收录 500+ 条目并按 40+ 类别组织，覆盖创意生成、助手与聊天、LLM、内容写作、教育、商业生产力、娱乐与实验性项目等。每条目附免费/付费/免费增值等标签，另有可搜索、可筛选的在线站点版本。维护者接受 PR 贡献，并声明更新依赖其个人浏览节奏，可能滞后。
+以 awesome-list 形式维护的 AI 工具与模型编目仓库，收录 500+ 条目、覆盖 40+ 类别（文生图、多模态助手、LLM、写作/摘要、开发工具、教育等），每条附免费/付费/免费增值标签，并提供可搜索、可过滤的 GitHub Pages 在线浏览页。作者自述手动收集、更新周期不定；无安装与运行内容，本质是链接清单与分类目录。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 500+ 工具条目按 40+ 类别组织
-- 免费/付费/免费增值/新收录/热门标签体系
-- 提供可搜索、可筛选的 GitHub Pages 在线版本
-- 附 GitHub 徽章、Star 历史与 Discussions 社区渠道
+- 每条带 Free/Paid/Freemium 等标签图例
+- 提供在线可搜索、可过滤的目录站点
+- 包含 Self-Hosted 与 Open Source 专类
 
 ## 适用场景
 
-- 按类别查找某一领域的 AI 工具
-- 寻找本地自托管 LLM 推理方案
-- 浏览免费或开源的 AI 生成工具
+- 按类别查找某类 AI 工具的候选
+- 浏览开源/自托管 LLM 相关项目
+- 了解各领域 AI 工具的收录概况
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
-> L217: - **Ollama** 🆓 - Run LLMs locally with ease
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mehmetkahya0/AI-Catalog 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 501 --> 506
-    line [502, 503, 504, 505, 504, 505, 504, 505, 505]
+    title "mehmetkahya0/AI-Catalog 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 502 --> 506
+    line [503, 504, 505, 504, 505, 504, 505, 505]
 ```
 
-2026-11-08 502 → 2026-12-08 505（+3）
+2026-11-10 503 → 2026-12-09 505（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0e16e1b146e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d98e0335e5fb` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Rust 编写的 split-path 数据流引擎，基于 Apache Arrow 与 DataFusion�
 ```mermaid
 xychart-beta
     title "volga-project/volga 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
     y-axis "stars" 162 --> 165
     line [163, 164, 164]
 ```
 
-2026-11-08 163 → 2026-12-08 164（+1）
+2026-11-10 163 → 2026-12-09 164（+1）
 
 
 ---

@@ -2,57 +2,58 @@
 
 ⭐ 135 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
 
-**在运行中的 Blender 内工作的 AI 助手：437 个带类型检查的 MCP 工具**
+**让 AI 助手在运行中的 Blender 里建模渲染的 MCP 服务器与插件**
 
-以 Blender 插件与 MCP 服务器形式提供，将建模、材质与 UV、绑定动画、物理模拟、几何节点、渲染等 437 个类型化工具暴露给 AI 客户端；每个工具检查参数、在 Blender 主线程执行并回读结果。提供 uvx 一行式安装，自动检测 Blender 与 AI 应用并完成配置。默认精简模式仅加载 3 个工具按需查找，支持环境变量配置端口、令牌与超时；本地运行，run_python 与生成式工具可在偏好中关闭。
+由 MCP 服务器与 Blender 插件两部分组成：向 Claude Code、Claude Desktop、Cursor 等 MCP 客户端暴露 737 个以 bl_ 开头的类型化工具，覆盖建模、材质与 UV、绑定动画、模拟、渲染合成与网格检查。机制上每次调用先做参数校验、执行后回读场景结果，一次调用对应一步 undo；默认 lean 模式按需加载工具包，可经环境变量加载全部 33 个工具包。支持 Blender 3.6–5.3，Windows 测试覆盖，macOS 为贡献者验证，Linux 未测试；生成式 bl_gen_* 工具需自建 ComfyUI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 437 个类型化 MCP 工具覆盖建模/材质/UV/绑定/动画/物理/几何节点/渲染
-- 每个工具检查参数、在 Blender 主线程执行并回读结果
-- 精简默认仅暴露 find_tools/mif_call/run_python，按需加载其余工具，共 14 个工具包
-- setup 命令自动安装插件并接入 Claude Code、Claude Desktop、Cursor、Windsurf、VS Code、Codex
+- 737 个类型化工具覆盖建模/材质/绑定/动画/模拟/渲染
+- 执行前参数校验、执行后回读场景，单次调用对应一步 undo
+- 本地运行：插件仅监听 127.0.0.1，附带私有 token 认证
+- 生成式 bl_gen_* 工具可接入自建 ComfyUI，其余工具基于显式参数
 
 ## 适用场景
 
-- 用自然语言驱动 Blender 完成建模、材质烘焙、绑定与渲染
-- 让 AI 会话中迭代生成游戏资产与场景道具
-- 将渲染结果与参考图对比做自动化检查
+- 用对话让 AI 在运行中的 Blender 里建模、调材质并渲染预览
+- 游戏资产整理：高模减面并烘焙贴图（如 248,728 面降至 34,000 面）
+- 通过 Claude Code 插件市场一键接入工具集
+- 对渲染结果与参考图自动比对评分
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:3D 创作/AI 工具链
 
 ## 证据(README 行号)
 
-> L5:  Your AI assistant, working inside a running Blender.
-> L7: Each one checks its parameters, does the work on Blender's main thread and reads the result back.
-> L202: `setup` knows Claude Code, Claude Desktop, Cursor, Windsurf, VS Code and Codex. For any other MCP client, start th
+> L39: **MifBlender lets your AI assistant work inside a running Blender**, through 737 typed, checked tools. Free for any
+> L111: **Anything else:** `setup` also knows Windsurf, VS Code and Codex. For other MCP clients, run `uvx mifblender-mcp`
+> L122: Modeling, materials and UVs, rigging and animation, simulation, rendering and compositing, and mesh quality checks
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mifsopo1/MifBlender 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-08"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-18", "2026-12-09"]
+    y-axis "stars" 0 --> 148
+    line [3, 135]
 ```
 
-2026-11-18 3 → 2026-12-08 3（+0）
+2026-11-18 3 → 2026-12-09 135（+132）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `66dd4b1ce0b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `11bc3f45dcc4` · [字段定义](../../DATASET.md)*

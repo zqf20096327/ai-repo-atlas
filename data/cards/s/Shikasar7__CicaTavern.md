@@ -1,10 +1,10 @@
 # Shikasar7/CicaTavern
 
-⭐ 142 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护 · 中文 README
+⭐ 142 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护
 
-**Agent 式 SillyTavern 角色卡酒馆，用自有 API 跑剧情**
+**为角色扮演玩家运行酒馆角色卡的本地客户端，自带配图与朗读**
 
-导入 SillyTavern 的角色卡、世界书和预设，通过用户自己的模型 API（DeepSeek、OpenRouter、Anthropic、OpenAI、Gemini、本机 Ollama 等）运行角色扮演对话。角色卡与预设置于固定前缀、每轮只追加以获得高缓存命中；旧剧情人物与约定记入记忆簿供后续唤回。提供视觉小说模式、掷骰与回合制战斗规则、一键配图与朗读，以及逐步引导生成角色卡并导出 PNG。支持 Windows/Mac/Android/iPhone，数据存于本地设备。
+CicaTavern 是一个导入并运行 SillyTavern 角色卡的播放器类客户端：用户提供自己的模型 API（DeepSeek、OpenRouter、Anthropic、OpenAI、Gemini、本机 Ollama 等），程序把角色卡、世界书和预设放进固定前缀、每轮只追加，以获得九成以上的缓存命中；压缩掉的旧剧情记入记忆簿并在再次提及时召回。提供视觉小说画面、掷骰与回合制规则、一键配图（OpenAI 兼容接口/Gemini/NovelAI/ComfyUI/SD WebUI）、分角色朗读、引导式角色卡创作（导出 PNG 兼容 SillyTavern）。Windows 提供 zip 免安装运行，Mac/Android/iPhone 见使用说明；游戏规则模式标注为开发中。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 固定前缀+逐轮追加，长对话缓存命中九成以上
-- 兼容 SillyTavern 角色卡、世界书、预设、正则、MVU 变量与状态栏
-- 长期记忆簿召回被压缩的旧剧情，不破坏缓存、不需额外接口
-- 引导式角色卡创作，导出 PNG 可在 SillyTavern 使用
+- 固定前缀+逐轮追加的提示结构，长对话缓存命中超 90%
+- 兼容 SillyTavern 角色卡、世界书、预设、正则、MVU 变量与状态栏，对话记录可直接导入
+- 记忆簿保存旧剧情的人物、约定与伏笔，不破坏缓存且无需额外接口
+- 引导式角色卡创作，导出 PNG 可在 SillyTavern 中使用
 
 ## 适用场景
 
-- 用已有的 SillyTavern 角色卡在手机上跑剧情
-- 为长对话控制 API token 费用
-- 一步步引导生成可导出的角色卡
-- 把文字剧情变成带配图、朗读和掷骰战斗的游戏画面
+- 导入已有的 SillyTavern 角色卡，用自己的 API 继续跑长剧情
+- 在手机上通过安卓版或浏览器链接进行角色扮演对话
+- 逐步引导生成一张带世界书、开场白和状态栏的完整角色卡
+- 为剧情生成风格一致的插图并分角色朗读对白与旁白
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 ## 证据(README 行号)
 
 > L7: **An agent-style player for SillyTavern character cards.** Import the character cards, world books and presets you a
-> L99: **Agent 式的 SillyTavern 角色卡酒馆。** 导入酒馆的角色卡、世界书和预设，用**你自己的模型 API**（DeepSeek、OpenRouter、Anthropic、OpenAI、Gemini、本机 Olla
+> L11: - **SillyTavern-compatible**: cards, world books, presets, regex, MVU variables and status bars work as imported.
+> L16: Runs on Windows, Mac, Android and iPhone, in English or Simplified Chinese, and everything stays on your own device
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Shikasar7/CicaTavern 星数(近 26 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 56 --> 145
-    line [63, 70, 77, 80, 83, 88, 89, 95, 98, 101, 102, 104, 105, 106, 107, 109, 111, 112, 116, 119, 121, 125, 128, 129, 138, 138]
+    title "Shikasar7/CicaTavern 星数(近 25 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 63 --> 149
+    line [70, 77, 80, 83, 88, 89, 95, 98, 101, 102, 104, 105, 106, 107, 109, 111, 112, 116, 119, 121, 125, 128, 129, 138, 142]
 ```
 
-2026-11-08 63 → 2026-12-08 138（+75）
+2026-11-10 70 → 2026-12-09 142（+72）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `98c33bdb2fca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c4870aa20181` · [字段定义](../../DATASET.md)*

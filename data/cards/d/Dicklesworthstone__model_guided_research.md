@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dicklesworthstone/model_guided_research 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-08"]
-    y-axis "stars" 117 --> 121
-    line [118, 119, 120, 120]
+    title "Dicklesworthstone/model_guided_research 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    y-axis "stars" 118 --> 121
+    line [119, 120, 120]
 ```
 
-2026-11-08 118 → 2026-12-08 120（+2）
+2026-11-10 119 → 2026-12-09 120（+1）
 
 
 ---

@@ -45,12 +45,12 @@ facebookresearch/fastText 的分叉仓库，README 内容为上游 fastText 文�
 ```mermaid
 xychart-beta
     title "tshev/faster-FastText 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-08 16 → 2026-12-08 16（+0）
+2026-11-10 16 → 2026-12-09 16（+0）
 
 
 ---

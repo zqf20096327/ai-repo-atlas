@@ -1,10 +1,10 @@
 # btsouth/toolport
 
-⭐ 249 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 个人维护
+⭐ 249 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 组织维护
 
-**为编码 agent 统一检查配置、密钥、skills 与 token 用量的 CLI/网关**
+**为多编码 agent 用户提供统一的配置检查与 MCP 网关**
 
-面向同时使用多个编码 agent 的开发者：一条 npx 命令扫描各 agent 的 MCP 服务器配置差异、明文密钥、失效 skills/规则链接及首轮 token 占用，密钥可迁入系统钥匙串。桌面应用（Windows/macOS/Linux）额外提供本地 MCP 网关——一次添加服务器供所有 agent 共用，支持工具定义固定、变更告警、Ask/Strict 调用审批与访问集控制。可提交 toolport.toml 使仓库配置可复现，支持 CI 中 scan --check。
+面向同时使用多个编码 agent（Claude Code、Codex、Cursor、OpenCode 等）的开发者：一条 npx 命令扫描各 agent 的 MCP 配置差异、明文密钥、skills/rules 链接失效与首回合 token 占用；配套桌面应用与本地 MCP 网关提供密钥入系统钥匙串、工具定义 pin 与注入检测、统一服务器入口及 token 削减（搜索工具与 Code Mode）。支持 40+ 客户端，CLI 可在 CI 中以退出码 2 标记需处理项。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单命令检查 40+ agent 的密钥泄露、MCP 漂移、skills 健康与 turn-0 token 预算
-- 本地 MCP 网关：一次配置多 agent 共用，含工具固定与注入检测
-- 离线读取本地 agent 转录，分析 token 消耗与缓存中断
-- toolport.toml 清单实现仓库级 agent 配置复现与导出/导入
+- npx @toolport/cli 一条命令检查多个 agent 的密钥、MCP 漂移与 skills 链接
+- 本地 MCP 网关：一次添加服务器，多个 agent 经单一入口访问
+- 工具定义 pin、变更标记与 Ask/Strict 安全级别，密钥存入 OS 钥匙串
+- toolport usage 离线读取本地 transcript，输出 token 构成与 cache 中断
 
 ## 适用场景
 
-- 检查多个编码 agent 配置中的明文 API 密钥并迁入钥匙串
-- 统一管理各 agent 的 MCP 服务器与 skills 加载
-- 分析各 agent 的 token 消耗与上下文占用
-- 团队仓库内共享一致的 agent 配置
+- 检查多个编码 agent 配置里的明文 API key 并移入钥匙串
+- 统一管理各 agent 的 MCP 服务器配置，避免漂移
+- 分析 agent 每回合 token 去向并削减上下文占用
+- 在 CI 中用 scan --check 拦截需要处理的配置问题
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+ · 领域:开发者工具/agent 基础设施
 
 ## 证据(README 行号)
 
 > L10: **One setup for every coding agent.**
-> L122: - **A local gateway for MCP.** Add a server once and every agent reaches it through
-> L50: |`npx @toolport/cli`|Check every agent: secrets on disk, MCP drift, skills and rules health, turn-0 token budget|
+> L124: - **A local gateway for MCP.** Add a server once and every agent reaches it through
+> L105: Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot CLI, VS Code, Zed, Cline,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "btsouth/toolport 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-09"]
     y-axis "stars" 237 --> 250
     line [238, 239, 240, 241, 242, 243, 245, 246, 247, 248, 249, 249]
 ```
 
-2026-11-08 238 → 2026-12-08 249（+11）
+2026-11-10 238 → 2026-12-09 249（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6059adf08ef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3836740529dc` · [字段定义](../../DATASET.md)*

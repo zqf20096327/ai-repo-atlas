@@ -2,9 +2,9 @@
 
 ⭐ 446 · 推送 2026-12-07 · [GitHub](https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP) · [官网](http://gourav.is-a.dev/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP/) · 个人维护
 
-**给学习者收录 218 个 AI/ML/DL/CV/NLP 项目链接清单**
+**AI/ML/DL/CV/NLP 项目清单合集，供学习者检索代码资源**
 
-以表格形式收录 218 条 AI、机器学习、深度学习、计算机视觉与 NLP 相关项目/资源链接，覆盖传统算法、CNN/RNN/Transformer、目标检测、文本分类、LLM 集成与 RAG 应用等主题；条目多为外链合集、教程笔记与独立项目代码。README 声明列表持续更新并接受 pull request 贡献，链接标注为已测试可用。本体为链接清单，不含自身安装与运行说明。
+以表格形式罗列 200+ 条外部链接，覆盖传统机器学习、深度学习、计算机视觉、NLP、LLM 集成等方向，每条目为一行名称与外链（均指向外部资源，README 本身不含代码）。维护者声明清单持续更新、接受 PR 贡献。条目类型混杂项目集、课程笔记、数据集列表与论文合集，无安装或运行说明。
 
 ## 筛选速览
 
@@ -20,15 +20,14 @@
 
 ## 能力要点
 
-- 表格收录 218 条项目与资源链接
-- 主题覆盖 ML、DL、CV、NLP、LLM/RAG 与数据科学
-- 声明持续更新并接受社区 pull request 贡献
+- 200+ 条目按序号表格组织，含名称与外链
+- 覆盖 ML/DL/CV/NLP/LLM/RAG 等方向
+- 声明链接经过测试且持续更新，接受社区贡献
 
 ## 适用场景
 
-- 查找课程设计或毕业设计项目选题
-- 按主题浏览 AI/ML/DL 的开源项目合集与学习资料
-- 收集数据集、教程与论文资源线索
+- 为课程项目或毕业设计查找可参考的 AI 项目代码
+- 按方向浏览机器学习/深度学习项目合集与数据集
 
 ## 场景标签
 
@@ -37,21 +36,20 @@
 ## 证据(README 行号)
 
 > L1: ***100 + AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
-> L19: ***This list is continuously updated.*** - You can take pull requests and contribute. All Links are tested and work
 > L21: |Sr No|Name|Link|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 432 --> 447
-    line [433, 434, 435, 436, 437, 438, 439, 440, 442, 444, 446, 446]
+    title "darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 433 --> 447
+    line [434, 435, 436, 437, 438, 439, 440, 442, 444, 446, 446]
 ```
 
-2026-11-08 433 → 2026-12-08 446（+13）
+2026-11-10 434 → 2026-12-09 446（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f6a4a0910e58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cd43612c1678` · [字段定义](../../DATASET.md)*

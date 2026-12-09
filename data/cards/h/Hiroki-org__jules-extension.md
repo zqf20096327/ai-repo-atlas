@@ -45,12 +45,12 @@ VSCode 扩展，通过 Jules API 连接 Google 的 AI 编程代理 Jules：设�
 ```mermaid
 xychart-beta
     title "Hiroki-org/jules-extension 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-08 22 → 2026-12-08 22（+0）
+2026-11-10 22 → 2026-12-09 22（+0）
 
 
 ---

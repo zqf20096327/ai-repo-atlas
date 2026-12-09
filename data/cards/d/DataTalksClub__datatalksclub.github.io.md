@@ -2,9 +2,9 @@
 
 ⭐ 427 · Python · 推送 2026-12-07 · [GitHub](https://github.com/DataTalksClub/datatalksclub.github.io) · [官网](https://datatalks.club) · 组织维护
 
-**数据科学社区 DataTalks.Club 的静态网站源码仓库**
+**数据从业者的全球在线社区 DataTalks.Club 的静态网站源码**
 
-datatalks.club 社区网站的静态站点源码与内容仓库：以 markdown 集合（_posts、_podcast、_books、_people 等）组织文章、播客、书籍、人物、课程与活动，用 Liquid 模板和 _data YAML 管理导航、活动、赞助商，由 Rustkyll 生成静态页面，make serve 本地运行，附带 uv/npm 脚本从模板创建内容、从 DOCX 生成文章草稿。面向数据科学与机器学习从业者的社区贡献者。仓库声明新内容已迁至新站点，此处仅保留旧静态站。
+该仓库是 datatalks.club 社区网站的源码与内容，为数据科学、机器学习、AI 与数据工程从业者提供文章、播客、图书、活动、人物目录与开源工具展示等页面。站点为内容优先的静态架构：markdown 页面加 YAML 数据文件与可复用模板，主要实体以集合组织，本地用 make install 安装 Rustkyll 二进制、make serve 启动开发服务器，另提供 Python/npm 辅助脚本从模板创建人物、图书、活动等内容。注意 README 声明新内容已迁移至新站点。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ datatalks.club 社区网站的静态站点源码与内容仓库：以 markdown �
 
 ## 能力要点
 
-- 集合化内容模型：文章、播客、书籍、人物、活动各设独立集合与 permalink
-- 导航、活动、赞助商由 _data YAML 数据驱动
-- make install/make serve 本地构建与开发服务器
-- 辅助脚本支持模板化创建内容与 DOCX 转文章草稿
+- 静态站点：markdown 内容 + YAML 数据 + Liquid 模板，集合化组织播客/图书/人物/课程等实体
+- make install 安装 Rustkyll 二进制，make serve 启动本地开发服务器
+- uv 辅助脚本支持从模板创建内容、从 DOCX 生成文章草稿
+- 导航、活动、公告、赞助商由 _data YAML 文件驱动
 
 ## 适用场景
 
-- 为社区网站投稿文章或播客节目页
-- 维护社区活动日历与人物档案
-- 本地构建预览站点页面改动
+- 向社区网站投稿文章、播客或活动信息
+- 在本地运行和修改 datatalks.club 站点
+- 维护社区的人物目录与课程页面
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:社区/内容网站
 
 ## 证据(README 行号)
 
 > L9: This repository contains the source code and content for datatalks.club, a Rustkyll-built community website for data
 > L13: - Static website built with Rustkyll
+> L15: - Main entities are modeled as collections (`_posts`, `_podcast`, `_books`, `_people`, etc.)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DataTalksClub/datatalksclub.github.io 星数(近 15 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
     y-axis "stars" 409 --> 428
     line [410, 411, 412, 413, 414, 415, 416, 418, 420, 421, 422, 425, 426, 427, 427]
 ```
 
-2026-11-08 410 → 2026-12-08 427（+17）
+2026-11-10 410 → 2026-12-09 427（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `edbf473a797b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `94e1c947230c` · [字段定义](../../DATASET.md)*

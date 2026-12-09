@@ -47,12 +47,12 @@ Context.dev 的官方 Cursor 插件，通过 MCP 服务器以 OAuth 连接生产
 ```mermaid
 xychart-beta
     title "context-dot-dev/cursor-plugin 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-08 11 → 2026-12-08 11（+0）
+2026-11-10 11 → 2026-12-09 11（+0）
 
 
 ---

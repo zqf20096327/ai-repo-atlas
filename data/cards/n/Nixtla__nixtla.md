@@ -2,9 +2,9 @@
 
 ⭐ 4,059 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Nixtla/nixtla) · [官网](https://www.nixtla.io/docs) · 组织维护
 
-**面向开发者的时间序列预测与异常检测基础模型 TimeGPT 的 Python SDK**
+**面向开发者的时序预测与异常检测预训练模型 SDK 客户端**
 
-Nixtla 官方仓库提供 TimeGPT-2.1 的 SDK（Apache 2.0）：通过 NixtlaClient 调用云端 TimeGPT 模型，实现零样本时序预测与异常检测，支持微调、外生变量、多序列预测、交叉验证、预测区间与不规则时间戳。模型本身闭源，需 API key 才能运行示例；也可自部署或通过 Snowflake 存储过程在自有环境内调用。文档覆盖 Spark/Dask/Ray 分布式扩展教程，API 另支持 JavaScript、Go 等语言。
+TimeGPT 是用于时间序列预测与异常检测的预训练基础模型，本仓库为访问该模型的 Python SDK 客户端。开发者通过 NixtlaClient 调用 API 完成 forecast、cross_validation、finetune、异常检测等操作，支持外生变量、多序列、预测区间与不规则时间戳；长耗时任务可走异步 Job 提交。SDK 以 Apache 2.0 开源，但模型本身闭源，所有调用在服务端执行，需要 API key；另提供 Snowflake 环境内部署脚本与自有基础设施部署选项。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Nixtla 官方仓库提供 TimeGPT-2.1 的 SDK（Apache 2.0）：通过 NixtlaCli
 
 ## 能力要点
 
-- 零样本时序预测与异常检测（含在线检测 detect_anomalies_online）
-- 支持微调、自定义损失函数、外生变量与预测区间
-- Snowflake 部署脚本：在自有数据环境内创建存储过程与 UDTF
-- 100B+ 数据点训练，SDK 以 Apache 2.0 开源，模型闭源需 API key
+- 零样本推理：无需训练数据即可生成预测与检测异常
+- 支持微调、自定义损失函数与外生变量
+- 同步调用与异步 Job（jobs.cross_validation 等）两种执行方式
+- Snowflake 环境内部署脚本，数据不出基础设施
 
 ## 适用场景
 
-- 零售、电力、金融、IoT 等领域的时间序列预测
-- 时序异常检测与在线监测
-- 在 Snowflake 内不迁出数据完成预测任务
+- 对零售、电力、金融、IoT 时序数据做零样本预测
+- 对接入的时序数据流做在线异常检测
+- 通过 cross_validation 与预测区间评估模型不确定性
 
 ## 场景标签
 
- · 领域:时间序列分析/预测
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: **TimeGPT** is a production ready, generative pretrained transformer for time series. It's capable of accurately pr
-> L30: from nixtla import NixtlaClient
-> L178: TimeGPT itself is closed source. The SDK is a client: every forecasting and anomaly detection call is executed by 
+> L217: TimeGPT itself is closed source. The SDK is a client: every forecasting and anomaly detection call is executed by 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Nixtla/nixtla 星数(近 16 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 4043 --> 4060
-    line [4044, 4046, 4048, 4049, 4050, 4049, 4050, 4052, 4053, 4054, 4053, 4055, 4056, 4058, 4059, 4059]
+    title "Nixtla/nixtla 星数(近 15 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 4045 --> 4060
+    line [4046, 4048, 4049, 4050, 4049, 4050, 4052, 4053, 4054, 4053, 4055, 4056, 4058, 4059, 4059]
 ```
 
-2026-11-08 4,044 → 2026-12-08 4,059（+15）
+2026-11-10 4,046 → 2026-12-09 4,059（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `2a71370b8c80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `284ec9d6b4a0` · [字段定义](../../DATASET.md)*

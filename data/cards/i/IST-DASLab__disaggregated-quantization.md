@@ -46,13 +46,13 @@ IST-DASLab 发布的论文官方代码库：提出 disaggregated quantization，
 
 ```mermaid
 xychart-beta
-    title "IST-DASLab/disaggregated-quantization 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-08"]
-    y-axis "stars" 32 --> 42
-    line [33, 34, 35, 36, 40, 41, 41]
+    title "IST-DASLab/disaggregated-quantization 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-09"]
+    y-axis "stars" 33 --> 43
+    line [34, 35, 36, 40, 41, 42]
 ```
 
-2026-11-08 33 → 2026-12-08 41（+8）
+2026-11-10 34 → 2026-12-09 42（+8）
 
 
 ---

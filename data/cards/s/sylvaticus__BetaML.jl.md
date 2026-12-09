@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sylvaticus/BetaML.jl 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    title "sylvaticus/BetaML.jl 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 107 --> 109
+    line [108, 108]
 ```
 
-2026-11-08 107 → 2026-12-08 108（+1）
+2026-11-10 108 → 2026-12-09 108（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Flask 构建的个人理财应用，用 TensorFlow/Keras 的 LSTM 按类别预�
 ```mermaid
 xychart-beta
     title "Rugvedrc/Smart-Finance-LSTM 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-04 15 → 2026-12-08 15（+0）
+2026-12-04 15 → 2026-12-09 15（+0）
 
 
 ---

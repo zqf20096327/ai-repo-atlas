@@ -46,12 +46,12 @@ CPersona 是一个 MCP 服务器，供 Claude Code、Codex、Claude Desktop、Cu
 ```mermaid
 xychart-beta
     title "Cloto-dev/CPersona 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-08 12（+2）
+2026-11-26 10 → 2026-12-09 12（+2）
 
 
 ---

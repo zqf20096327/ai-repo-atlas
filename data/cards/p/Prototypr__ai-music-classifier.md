@@ -46,12 +46,12 @@ soullessmusic.com 背后的开源 AI 音乐检测器：输入音频 URL（30 秒
 ```mermaid
 xychart-beta
     title "Prototypr/ai-music-classifier 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-08 12 → 2026-12-08 13（+1）
+2026-11-10 12 → 2026-12-09 14（+2）
 
 
 ---

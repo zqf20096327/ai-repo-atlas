@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GigaDuckAI/conduck 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 37 --> 41
-    line [38, 40, 40]
+    title "GigaDuckAI/conduck 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-08 38 → 2026-12-08 40（+2）
+2026-11-10 40 → 2026-12-09 40（+0）
 
 
 ---

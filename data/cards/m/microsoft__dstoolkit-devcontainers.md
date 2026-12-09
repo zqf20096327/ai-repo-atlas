@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/dstoolkit-devcontainers 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 49 --> 52
-    line [51, 50, 50]
+    title "microsoft/dstoolkit-devcontainers 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-07 51 → 2026-12-08 50（-1）
+2026-11-08 50 → 2026-12-09 50（+0）
 
 
 ---

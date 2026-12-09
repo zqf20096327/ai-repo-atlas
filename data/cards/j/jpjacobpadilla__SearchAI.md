@@ -46,12 +46,12 @@ Python 库 search-ai-core，提供带高级过滤器的网页搜索：支持按�
 ```mermaid
 xychart-beta
     title "jpjacobpadilla/SearchAI 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
+    x-axis ["2026-12-06", "2026-12-09"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-12-06 59 → 2026-12-08 59（+0）
+2026-12-06 59 → 2026-12-09 59（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 8,131 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Osmantic/ODS) · [官网](https://osmantic.com) · 组织维护
 
-**把 PC/Mac/Linux 变成私有 AI 服务器的一键部署栈**
+**一条命令在自己硬件上部署本地 AI 服务栈**
 
-ODS 通过安装脚本把本地 AI 运行所需的多个服务组合装好：本地模型推理、Open WebUI 聊天界面、控制仪表盘、语音/agent/工作流（n8n）、RAG 与搜索、图像生成（ComfyUI）及隐私运维工具。默认本地推理、不收集遥测，云端/混合 API 模式可选。Linux/macOS 用 curl 脚本安装（需 Docker），Windows 走 PowerShell 引导的 Ubuntu/WSL2 流程，磁盘需求 40 GB。
+ODS 是一个部署脚本系统：安装时检测 GPU、按硬件从模型目录挑选匹配模型并生成凭据，启动已互联的服务（推理、聊天、工作流、搜索），提供 Dashboard 管理模型、服务、GPU 状态。Core 默认含本地推理与聊天（Portal 或 Open WebUI），可选扩展语音/Agent/n8n 工作流、RAG 搜索、ComfyUI 图像生成。支持 Linux、Apple Silicon macOS 与 Windows/WSL2；无本地 GPU 时可通过 LiteLLM 切换云推理。安装源为 main 开发分支，历史 v3.0.0 标签受安全公告影响不被建议部署。
 
 ## 筛选速览
 
@@ -16,44 +16,43 @@ ODS 通过安装脚本把本地 AI 运行所需的多个服务组合装好：本
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一键安装器组合 Ollama/llama.cpp、Open WebUI、n8n、ComfyUI 等服务
-- 控制仪表盘管理模型、服务、GPU 状态与扩展
-- 支持本地推理与可选云端 API 模式（--cloud）
-- 数据与推理留在本机，不收集遥测
+- 一条命令部署：检测 GPU、按内存选模型、生成凭据并互联各服务
+- 可选扩展：语音/Agent/n8n 工作流、RAG 搜索、ComfyUI 图像生成
+- Dashboard 管理模型下载、激活与失败回滚
+- Bootstrap 模式先下小模型可聊天，完整模型后台下载
 
 ## 适用场景
 
-- 在家用/实验室/工作站搭建私有 AI 服务器
-- 不联网使用本地模型聊天、语音和工作流自动化
-- 本地文档 RAG 检索与本地图像生成
-- 统一管理本地 AI 服务的端口、密钥与可观测性
+- 在自有 GPU 机器上搭建不依赖云账号的本地 AI 服务
+- 本地运行语音、Agent 自动化与图像生成等扩展功能
+- 通过 LiteLLM 网关在无本地 GPU 时使用云推理
 
 ## 场景标签
 
-`工作流自动化` `RAG` `图像生成` `语音合成` · 领域:效率与自动化
+`RAG` `图像生成` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: ODS installs and wires together everything you need to run AI locally, so you do not have to assemble Ollama, Open 
-> L135: |**What is it?**|A local AI server stack for your own hardware, with a one-command Linux/macOS installer and a Pow
-> L143: |**Ollama / llama.cpp**|The surrounding server stack: chat, dashboard, voice, RAG, workflows, agents, privacy, and
+> L17: ODS (Osmantic Deployment System) sets up a local AI stack with one command. The installer detects your GPU, picks a
+> L164: Core supplies inference, model routing, the Dashboard and its API, and the chat interface your host supports. Ever
+> L168: |Inference and chat|llama-server (llama.cpp), model-router, LiteLLM, Open WebUI, and vLLM as an alternative engine
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Osmantic/ODS 星数(近 27 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 7763 --> 8141
-    line [7794, 7809, 7813, 7818, 7825, 7830, 7832, 7837, 7843, 7852, 7855, 7860, 7890, 7903, 7911, 7919, 7918, 7920, 7930, 7937, 7971, 7991, 8008, 8053, 8089, 8110, 8110]
+    title "Osmantic/ODS 星数(近 26 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 7777 --> 8163
+    line [7809, 7813, 7818, 7825, 7830, 7832, 7837, 7843, 7852, 7855, 7860, 7890, 7903, 7911, 7919, 7918, 7920, 7930, 7937, 7971, 7991, 8008, 8053, 8089, 8110, 8131]
 ```
 
-2026-11-08 7,794 → 2026-12-08 8,110（+316）
+2026-11-10 7,809 → 2026-12-09 8,131（+322）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f8c4a8e32874` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `76099fb6807f` · [字段定义](../../DATASET.md)*

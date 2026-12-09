@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/multi-modal-rag-with-colpali 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 23 --> 28
-    line [24, 27, 27]
+    title "microsoft/multi-modal-rag-with-colpali 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-07 24 → 2026-12-08 27（+3）
+2026-11-08 27 → 2026-12-09 27（+0）
 
 
 ---

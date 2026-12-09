@@ -44,12 +44,12 @@ PACE（PArameter-efficient fine-tuning with Consistency rEgularization）的官�
 ```mermaid
 xychart-beta
     title "MaxwellYaoNi/PACE 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-08 18 → 2026-12-08 18（+0）
+2026-11-10 18 → 2026-12-09 18（+0）
 
 
 ---

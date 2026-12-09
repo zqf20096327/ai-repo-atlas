@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dylanhogg/gptauthor 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 117 --> 120
-    line [119, 118, 118]
+    title "dylanhogg/gptauthor 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 117 --> 119
+    line [118, 118]
 ```
 
-2026-11-08 119 → 2026-12-08 118（-1）
+2026-11-10 118 → 2026-12-09 118（+0）
 
 
 ---

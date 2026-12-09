@@ -47,12 +47,12 @@ Apache-2.0 许可的模块化实时交互数字人引擎，解耦低延迟 WebRT
 ```mermaid
 xychart-beta
     title "dingguoliang8-eng/TalkAlive 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-05", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-08 3（+0）
+2026-12-05 3 → 2026-12-09 3（+0）
 
 
 ---

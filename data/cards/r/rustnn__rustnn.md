@@ -44,13 +44,13 @@ rustnn 将 W3C WebNN JavaScript API（MLContext/MLGraphBuilder/MLGraph/MLTensor�
 
 ```mermaid
 xychart-beta
-    title "rustnn/rustnn 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    title "rustnn/rustnn 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 34 --> 37
+    line [35, 36, 36]
 ```
 
-2026-11-08 34 → 2026-12-08 36（+2）
+2026-11-10 35 → 2026-12-09 36（+1）
 
 
 ---

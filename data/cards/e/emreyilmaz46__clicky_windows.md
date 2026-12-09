@@ -45,12 +45,12 @@ Farzaa macOS 版 Clicky 的 Windows 移植，用 .NET 8 + WPF 从零重实现。
 ```mermaid
 xychart-beta
     title "emreyilmaz46/clicky_windows 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-02", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-08 25 → 2026-12-08 24（-1）
+2026-11-10 25 → 2026-12-09 24（-1）
 
 
 ---

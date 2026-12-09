@@ -44,13 +44,13 @@ DR Pixel 是论文配套仓库，包含三部分：DRPixelBench 评测 harness�
 
 ```mermaid
 xychart-beta
-    title "StarTrail-org/DRPixel 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 40 --> 45
-    line [41, 43, 44, 44]
+    title "StarTrail-org/DRPixel 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-08 41 → 2026-12-08 44（+3）
+2026-11-10 43 → 2026-12-09 44（+1）
 
 
 ---

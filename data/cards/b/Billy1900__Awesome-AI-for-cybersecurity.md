@@ -2,9 +2,9 @@
 
 ⭐ 278 · 推送 2026-12-07 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
 
-**面向安全从业者的 AI 网络安全研究资源清单**
+**面向安全从业者与研究者的人工智能网络安全论文与资源清单**
 
-一份按 PPDR 任务维度与安全技术层级组织的论文/书籍/工具清单，覆盖网络流量分析与入侵检测、终端反恶意软件、应用层 WAF、用户行为分析（UBA）、流程行为反欺诈等方向，并收录 AI 安全 Agent、LLM 应用防火墙等新兴条目。面向安全领域初学者与开发者，提供 ML 博客、安全知识清单入口及各层级的代表性研究论文与书籍。
+按 PPDR 五类任务（预测/预防/检测/响应/监控）与五个技术层（网络、终端、应用、用户、流程行为）组织的精选清单，收录网络流量分析、入侵检测、反恶意软件、WAF、UBA、反欺诈等方向的研究论文、书籍与综述，并包含 AI 安全 Agent（渗透测试、MCP 扫描、AI 生成应用审计）条目。清单形式，无安装运行要求；入门者可先读作者提供的机器学习博客与安全工具清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 network/endpoint/application/user/process 五个技术层级组织内容
-- 收录入侵检测、恶意软件分类等方向的论文、书籍与综述
-- 含 AI Security Agents 与 LLM Application Firewalls 等条目板块
-- 附机器学习入门博客与安全工具知识清单入口
+- 按 PPDR 五类任务 × 五个技术层的双维度组织条目
+- 覆盖 NTA、反恶意软件、WAF、UBA、反欺诈方向的研究论文与综述
+- 收录 AI 安全 Agent 生态条目（pentest、MCP 扫描、AI 生成应用审计）
+- 附相关书籍与综述论文清单
 
 ## 适用场景
 
-- 入门 AI 在网络安全中的应用时按层级查找研究论文
-- 为入侵检测或反欺诈研究寻找综述与书籍
-- 调研 AI 安全 Agent 与 LLM 防火墙类工具生态
+- 查找入侵检测与网络异常检测方向的研究论文
+- 了解反恶意软件与终端防护的机器学习方法
+- 调研 AI 安全 Agent 与 LLM 应用防火墙项目
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L1: # Awesome AI for cybersecurity
 > L2: This is a list of AI for cybersecurity, including **network** (network traffic analysis and intrusion detection), **
-> L33: And here are some research papers:
+> L11: The first dimension is a goal or a task. According to Gartner’s PPDR model, all security tasks can be divided into 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Billy1900/Awesome-AI-for-cybersecurity 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-09"]
     y-axis "stars" 276 --> 280
     line [277, 278, 279, 278, 279, 278, 278]
 ```
 
-2026-11-08 277 → 2026-12-08 278（+1）
+2026-11-10 277 → 2026-12-09 278（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7fab67b5a483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2ccb1831b6c3` · [字段定义](../../DATASET.md)*

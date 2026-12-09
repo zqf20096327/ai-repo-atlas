@@ -2,9 +2,9 @@
 
 ⭐ 297 · Dart · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Telosnex/fonnx) · [官网](https://telosnex.github.io/fonnx/) · 组织维护
 
-**在 Flutter 全平台本地运行 ONNX 模型的库**
+**Flutter 库：在六大平台本地运行 ONNX 模型推理**
 
-面向 Flutter 开发者的 ONNX 推理库，通过 Dart FFI 与 Native Assets 在 iOS、Android、Linux、macOS、Windows 及 Web（WASM SIMD）上运行 ONNX 模型，无需 Kotlin/Swift 平台通道或 CocoaPods/Gradle 依赖。内置多种模型能力：Whisper 语音转写、Silero VAD 语音活动检测、开放词汇关键词唤醒、MiniLM 文本嵌入、提示注入检测、FUTO 滑行输入解码。发布包附带 SHA-256 校验的预编译原生资产，源码构建需 CMake 与目标平台编译器。
+FONNX 是一个 Flutter 库，用于在 iOS、Android、Web、Linux、Windows、macOS 上运行 ONNX 模型。通过 Dart FFI 与 Native Assets 加载 ONNX Runtime，分别调用 iOS CoreML、Android NNAPI、Web WASM SIMD 等平台加速；内置分词器与解码均在 Dart 实现。附带 Whisper 语音识别、Silero VAD、文本嵌入、提示注入检测、关键词唤醒、FUTO 滑行输入解码等示例模型与示例应用。发布包无需 C 编译器；Intel macOS 已被移除。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单套 Dart FFI 实现覆盖六大平台，Web 走 ONNX Runtime worker
-- 内置 Whisper 转写、Silero VAD、关键词唤醒、文本嵌入、提示注入检测等模型封装
-- 发布包经 SHA-256 校验下载预编译原生代码资产，无需 C 编译器
-- iOS 走 CoreML、Android 走 Neural Networks API、Web 走 WASM SIMD 的平台加速
+- 单一 Dart FFI 实现覆盖 Android/iOS/Linux/macOS/Windows 原生平台，Web 走 ONNX Runtime worker
+- 按平台接入 CoreML / Android NNAPI / WASM SIMD 加速
+- 内置多种任务的 ONNX 模型集成：语音转写、VAD、文本嵌入、关键词唤醒、提示注入检测
+- 发布包经 SHA-256 校验下载预编译代码资产，无需 C 编译器
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行语音识别与语音活动检测
-- 端侧生成文本嵌入支撑本地语义搜索与 RAG
-- 在移动端检测邮件或网页文本的提示注入风险
-- 在 Flutter 键盘应用中实现离线滑行输入与下一词预测
+- 在 Flutter 应用中离线运行 Whisper 或 Cohere Transcribe 做语音转文字
+- 在端侧本地生成文本嵌入，避免数据上传服务器
+- 在移动或桌面应用中实现可运行时配置的英文关键词唤醒
+- 在设备端检测邮件或网页文本的提示注入概率
 
 ## 场景标签
 
-`语音识别` `语义搜索` `推理引擎` · 领域:知识与检索
+`语音识别` `推理引擎` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L68: Run ML models natively on any platform. ONNX models can be run on iOS, Android, Web, Linux, Windows, and macOS.
 > L72: FONNX is a Flutter library for running ONNX models.
 > L74: FONNX leverages ONNX to provide native acceleration capabilities, from CoreML on iOS, to Android Neural Networks AP
-> L226: ## Native platforms via Dart FFI and code assets
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Telosnex/fonnx 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 296 --> 298
     line [297, 297]
 ```
 
-2026-11-08 297 → 2026-12-08 297（+0）
+2026-11-10 297 → 2026-12-09 297（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b963914e9817` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3a5c8983ebe8` · [字段定义](../../DATASET.md)*

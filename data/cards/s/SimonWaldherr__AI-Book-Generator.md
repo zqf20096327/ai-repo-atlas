@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SimonWaldherr/AI-Book-Generator 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-05", "2026-12-08"]
+    title "SimonWaldherr/AI-Book-Generator 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
     y-axis "stars" 63 --> 66
-    line [64, 65, 64, 64]
+    line [65, 64, 64]
 ```
 
-2026-11-08 64 → 2026-12-08 64（+0）
+2026-11-10 65 → 2026-12-09 64（-1）
 
 
 ---

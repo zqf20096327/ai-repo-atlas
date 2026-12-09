@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "raphael-seo/Versatile-OCR-Program 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-27", "2026-12-08"]
+    title "raphael-seo/Versatile-OCR-Program 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
     y-axis "stars" 675 --> 678
-    line [676, 677, 676, 676]
+    line [677, 676, 676]
 ```
 
-2026-11-08 676 → 2026-12-08 676（+0）
+2026-11-10 677 → 2026-12-09 676（-1）
 
 
 ---

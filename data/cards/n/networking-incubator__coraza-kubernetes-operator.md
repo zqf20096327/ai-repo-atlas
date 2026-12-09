@@ -44,13 +44,13 @@ Coraza Kubernetes Operator（CKO）在 Kubernetes 集群上以声明式方式管
 
 ```mermaid
 xychart-beta
-    title "networking-incubator/coraza-kubernetes-operator 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 18 --> 26
-    line [19, 20, 21, 22, 23, 24, 25, 24, 24]
+    title "networking-incubator/coraza-kubernetes-operator 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 23, 24, 25, 24, 24]
 ```
 
-2026-11-08 19 → 2026-12-08 24（+5）
+2026-11-10 20 → 2026-12-09 24（+4）
 
 
 ---

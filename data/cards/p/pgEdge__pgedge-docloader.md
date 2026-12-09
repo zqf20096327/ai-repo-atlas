@@ -45,12 +45,12 @@ pgEdge 维护的 Go 命令行工具，把 HTML、Markdown、reStructuredText 与
 ```mermaid
 xychart-beta
     title "pgEdge/pgedge-docloader 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 12（+0）
 
 
 ---

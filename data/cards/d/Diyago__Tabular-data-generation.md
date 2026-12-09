@@ -46,13 +46,13 @@ Python 库 tabgan，提供统一接口用多种生成方法合成表格数据：
 
 ```mermaid
 xychart-beta
-    title "Diyago/Tabular-data-generation 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
+    title "Diyago/Tabular-data-generation 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
     y-axis "stars" 569 --> 572
-    line [570, 571, 570, 570]
+    line [571, 570, 570]
 ```
 
-2026-11-08 570 → 2026-12-08 570（+0）
+2026-11-10 571 → 2026-12-09 570（-1）
 
 
 ---

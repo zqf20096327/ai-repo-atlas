@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
-**面向工程师的 280+ AI 网关选型清单、手册与可复现基准**
+**为开发者筛选 AI 网关的策展清单：280+ 网关决策树与手册**
 
-以 awesome-list 形式组织的 AI 网关选型资料：提供 280+ 网关的决策树、按需求分类的快速推荐表、9 章讲解网关工作原理与失效模式的手册，以及由单元测试脚本计算的成本基准和独立延迟测量。声明 CC0 许可、无厂商赞助、无联盟链接，每项数字附日期与证据来源，含中英双语版本，stars 数据经 CI 每日刷新。
+一个 awesome 类清单仓库，覆盖 280+ 个 AI 网关（LiteLLM、OpenRouter、Bifrost、new-api、Kong、Higress 等），提供按需求（路由、成本、可观测性、合规、K8s、MCP/agents）选择的决策树、解释网关工作与失效机制的 9 章手册、可用脚本复现的成本基准，并为每条主张附日期化证据。提供英文/简体中文双语，CC0 许可，stars 数据经每日 CI 刷新，并列出已归档/停滞项目。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 280+ 网关的决策树与按需求推荐表（成本/合规/K8s/MCP 等）
-- 9 章手册讲解网关路由、缓存、计量、故障转移等机制
-- 可复现成本基准与独立测量的网关延迟数据
-- CC0 许可，声明无厂商赞助与联盟链接，证据附日期
+- 280+ 网关的需求决策树与五轴评分
+- 9 章手册解释网关工作机制与失效模式
+- 单元测试脚本计算的可复现成本基准
+- 双语（English/简体中文），CC0 许可，无赞助链接
 
 ## 适用场景
 
-- 为我的项目选一个自托管或托管的 AI 网关
-- 了解网关转发 Claude Code / Cursor 请求时的兼容性问题
-- 估算不同模型下同一任务的成本差异
-- 按合规要求（HIPAA/FedRAMP）筛选网关
+- 为项目按成本、合规或自托管需求挑选一个 AI 网关
+- 了解网关在路由、缓存、计费上的常见失效点
+- 自行复现并核验各模型与网关的成本与延迟数据
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 280+ gateways, 
-> L20:  How this list works, in four steps: pick by requirement (routing, cost, observability, compliance, supply-chain, c
-> L101: _The list tells you **which** gateway; these chapters teach you **how they work and why they fail** — same evidenc
+> L59: > **Why this matters:** the same task can cost **up to ~55× more** depending on the model behind your gateway (2026
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cuihuan/awesome-ai-gateway 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-08"]
-    y-axis "stars" 147 --> 165
-    line [148, 154, 156, 157, 158, 157, 158, 160, 161, 162, 163, 164, 164]
+    title "cuihuan/awesome-ai-gateway 星数(近 12 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09"]
+    y-axis "stars" 153 --> 166
+    line [154, 156, 157, 158, 157, 158, 160, 161, 162, 163, 164, 165]
 ```
 
-2026-11-08 148 → 2026-12-08 164（+16）
+2026-11-10 154 → 2026-12-09 165（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `b506fec75671` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f6ab3c27bbae` · [字段定义](../../DATASET.md)*

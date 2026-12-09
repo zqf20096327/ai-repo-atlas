@@ -45,12 +45,12 @@ AlphaHebe 面向 LLM agent 开发者提供反馈驱动的迭代优化流程：�
 ```mermaid
 xychart-beta
     title "tmlr-group/AlphaHebe 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 4 --> 28
+    line [6, 26]
 ```
 
-2026-12-07 6 → 2026-12-08 6（+0）
+2026-12-07 6 → 2026-12-09 26（+20）
 
 
 ---

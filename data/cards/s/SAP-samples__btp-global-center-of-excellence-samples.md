@@ -44,12 +44,12 @@ SAP 全球卓越中心（BTP 方向）维护的示例代码仓库：按博客或
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-global-center-of-excellence-samples 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-08 34 → 2026-12-08 34（+0）
+2026-11-10 34 → 2026-12-09 34（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Humphrey4data/tableau-to-hex-skill 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-08 91 → 2026-12-08 91（+0）
+2026-11-10 91 → 2026-12-09 91（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
-**离线优先的 Python AI agent，模拟自融资研究业务的报价与支出管控**
+**离线优先的 Python agent：模拟经营一个研究业务，亏损单自动拒接**
 
-SOLVENT 以 CLI 形式运行一个模拟的研究业务闭环：对每个任务先做利润门控报价（低于利润率下限则拒绝并给出反向报价），通过 Stripe（测试模式）收款、按支出策略支付供应商账单，并记录 P&L 与资产负债。默认无 API key 时以确定性 stub 离线运行；可选 extras 启用 Stripe 测试支付、FastAPI webhook、Telegram 机器人与 QR 配对。运行数据写入 ~/.solvent，SQLite 记账。附带基于其支出策略的 SpendAudit 基准研究。
+以 CLI 交付的自主 agent，模拟一个小型研究业务的完整经营闭环：对每个任务先核算成本再报价，低于利润底线或最小订单额即拒绝并给出还价；收款走 Stripe test-mode Payment Links/Checkout，付款用 Stripe Issuing 虚拟卡，所有支付经供应商白名单、单笔上限、24 小时滚动预算与现金储备等策略筛查。核心仅用 Python 标准库，无密钥时以确定性 stub 离线运行；Nemotron 推理与 Stripe 测试模式为可选启用。附 SQLite 财务报表、HTML 仪表盘及 SpendAudit 基准。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ SOLVENT 以 CLI 形式运行一个模拟的研究业务闭环：对每个任务�
 
 ## 能力要点
 
-- 利润门控：报价前计算单位成本，低于利润率下限的任务不进入支付环节
-- 支出策略沙箱：供应商白名单、单笔上限、24 小时滚动预算、最低现金储备
-- 离线优先：无 key 时全部以确定性 stub 运行，Stripe 测试模式与 Nemotron 为可选
-- 完整 CLI：报价、财务报表、漏斗统计、任务管理与诊断等十余个子命令
+- 利润门槛前置：报价前核算成本，亏损单拒绝并附还价
+- 支出策略护栏：白名单、单笔上限、24h 滚动预算、现金储备、负 ROI 规则
+- 离线零依赖：核心仅标准库，无 API key 时整循环以 stub 运行
+- SQLite 金库输出利润表、单位经济、runway 与 HTML 仪表盘
 
 ## 适用场景
 
-- 在浏览器或终端离线体验完整 agent 业务闭环
-- 研究如何给 agent 加上支出安全策略
-- 基于其策略标注做 LLM 审计器评测（SpendAudit 基准）
+- 无真实资金下模拟 agent 的完整收付款经营流程
+- 研究/复现 SpendAudit 支出审计基准
+- 演示支出护栏策略与利润门控机制
+- 接入 Stripe 测试模式与本地 OpenAI 兼容模型做实验
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`工作流自动化` `模型评测` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L28: > **Demo by default.** With no keys set, `solvent` runs an **offline, zero-key simulation** of the whole loop. Doll
-> L104: Every job is **profit-gated before it starts**. Unprofitable work is declined without touching Stripe. Vendor paym
-> L147: |**Analyst / reasoning**|NVIDIA Nemotron (Llama-3.1-Nemotron-Ultra)|`solvent/nemotron.py`|
+> L38: - **Offline first.** The core uses only the standard library. With no keys, the whole loop runs on deterministic st
+> L157: |**Analyst / reasoning**|NVIDIA Nemotron (Llama-3.1-Nemotron-Ultra)|`solvent/nemotron.py`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ianalloway/solvent-agent 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
     y-axis "stars" 113 --> 116
     line [114, 115, 115]
 ```
 
-2026-11-08 114 → 2026-12-08 115（+1）
+2026-11-10 114 → 2026-12-09 115（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bfda41b0adab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e73019869565` · [字段定义](../../DATASET.md)*

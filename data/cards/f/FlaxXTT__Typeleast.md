@@ -2,15 +2,15 @@
 
 ⭐ 125 · Swift · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
-**免安装账号的桌面语音听写工具：按快捷键说话，本机识别后写入光标处**
+**按快捷键语音输入、本机识别并写入光标处的桌面听写工具**
 
-TypeLeast 是 macOS 与 Windows 11 的桌面应用：按下听写快捷键说话、再按一次，转写文本经大模型 API Key 整理后粘贴到光标处。识别走本机 SenseVoice（MLX）或云端，文本清理与翻译可选本地 Ollama 或云模型，另支持快捷键翻译与 Skill/MCP 条目管理（Harness EQ）。无需账号与订阅，不设听写配额；使用云端服务时相关内容会发送至对应服务商。GPL-3.0 协议，提供安装包下载。
+TypeLeast 是 macOS 与 Windows 11 的开源听写应用：按听写快捷键说话后再按一次，经语音识别与文本整理后的文字直接插入光标处。识别支持本机 MLX/sherpa-onnx 路径，也可选用云端识别；整理与翻译环节由用户自配的大模型 API Key 或本地 Ollama 完成。另提供选中文本快捷翻译（Quick Translate）与 Skill/MCP 条目管理（Harness EQ），支持多界面语言。免账号、无听写配额，GPL-3.0 许可，提供 macOS 与 Windows 安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ TypeLeast 是 macOS 与 Windows 11 的桌面应用：按下听写快捷键说话
 
 ## 能力要点
 
-- 快捷键听写：本地 SenseVoice 识别，结果直接粘贴到光标处
-- 文本清理与翻译可选本地 Ollama 或云端模型
-- Quick Translate 划词翻译与语音翻译快捷键
-- Harness EQ 导入并管理 Skill 与 MCP 条目
+- 按键说话、再按写入光标的全局听写流程
+- 本机语音识别，可搭配本地 Ollama 避免按次 API 计费
+- 选中文本快捷翻译，输出语言可配置
+- Harness EQ 支持导入 Skill 与 MCP 条目并按需调用
 
 ## 适用场景
 
-- 在任意输入框按快捷键语音输入并自动整理成通顺文字
-- 划词调用快捷翻译并指定输出语言
-- 用本机识别与本地 Ollama 避免按次 API 计费
+- 在任何应用的光标处用语音快速输入文字
+- 选中一段文本后快捷翻译成指定语言
+- 离线场景下用本机识别加本地模型完成语音输入
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ TypeLeast 是 macOS 与 Windows 11 的桌面应用：按下听写快捷键说话
 
 ```mermaid
 xychart-beta
-    title "FlaxXTT/Typeleast 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 120 --> 126
-    line [121, 122, 123, 124, 125, 125]
+    title "FlaxXTT/Typeleast 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 121 --> 126
+    line [122, 123, 124, 125, 125]
 ```
 
-2026-11-08 121 → 2026-12-08 125（+4）
+2026-11-10 122 → 2026-12-09 125（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b33b693ac799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eba619454245` · [字段定义](../../DATASET.md)*

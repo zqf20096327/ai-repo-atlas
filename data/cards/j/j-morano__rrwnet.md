@@ -46,12 +46,12 @@ RRWNet 论文（Expert Systems with Applications, 2024）的官方 PyTorch 实�
 ```mermaid
 xychart-beta
     title "j-morano/rrwnet 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-08 53 → 2026-12-08 54（+1）
+2026-11-10 53 → 2026-12-09 54（+1）
 
 
 ---

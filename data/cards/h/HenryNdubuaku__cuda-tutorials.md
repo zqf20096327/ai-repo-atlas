@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HenryNdubuaku/cuda-tutorials 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-12-08"]
-    y-axis "stars" 238 --> 242
-    line [239, 240, 241, 241]
+    title "HenryNdubuaku/cuda-tutorials 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    y-axis "stars" 239 --> 242
+    line [240, 241, 241]
 ```
 
-2026-11-08 239 → 2026-12-08 241（+2）
+2026-11-10 240 → 2026-12-09 241（+1）
 
 
 ---

@@ -46,12 +46,12 @@ tapet 是一个供 AI agent 驱动的桌面窗口：agent 通过 MCP 工具创�
 ```mermaid
 xychart-beta
     title "deepcortexlabs/tapet 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
+    x-axis ["2026-12-06", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-08 3（+0）
+2026-12-06 3 → 2026-12-09 3（+0）
 
 
 ---

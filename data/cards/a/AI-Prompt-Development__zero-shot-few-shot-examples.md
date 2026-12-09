@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/zero-shot-few-shot-examples 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-04 11 → 2026-12-08 11（+0）
+2026-12-04 11 → 2026-12-09 11（+0）
 
 
 ---

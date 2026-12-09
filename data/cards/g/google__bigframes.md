@@ -46,13 +46,13 @@ Google 开源的 Python DataFrame 库，将 pandas 风格代码转译为 SQL 在
 
 ```mermaid
 xychart-beta
-    title "google/bigframes 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 297 --> 300
-    line [298, 299, 299]
+    title "google/bigframes 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 298 --> 300
+    line [299, 299]
 ```
 
-2026-11-08 298 → 2026-12-08 299（+1）
+2026-11-10 299 → 2026-12-09 299（+0）
 
 
 ---

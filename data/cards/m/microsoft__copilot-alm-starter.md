@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/copilot-alm-starter 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    title "microsoft/copilot-alm-starter 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-07 70 → 2026-12-08 71（+1）
+2026-11-08 71 → 2026-12-09 71（+0）
 
 
 ---

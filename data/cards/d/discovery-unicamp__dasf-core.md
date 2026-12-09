@@ -44,13 +44,13 @@ DASF 是面向机器学习算法加速与扩展的 Python 通用框架：通过 
 
 ```mermaid
 xychart-beta
-    title "discovery-unicamp/dasf-core 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "discovery-unicamp/dasf-core 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-08 12 → 2026-12-08 13（+1）
+2026-11-10 13 → 2026-12-09 13（+0）
 
 
 ---

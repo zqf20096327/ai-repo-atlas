@@ -45,13 +45,13 @@ Kanvis Video 是 Kanvis System 的开源视频能力层，以 Codex Skill（kanv
 
 ```mermaid
 xychart-beta
-    title "Kanvis-chen/kanvis-video 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 51 --> 58
-    line [52, 54, 55, 56, 57, 57]
+    title "Kanvis-chen/kanvis-video 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 53 --> 61
+    line [54, 55, 56, 57, 60]
 ```
 
-2026-11-08 52 → 2026-12-08 57（+5）
+2026-11-10 54 → 2026-12-09 60（+6）
 
 
 ---

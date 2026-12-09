@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coinluu/xhs-topic-strategist-skill 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
+    title "coinluu/xhs-topic-strategist-skill 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
     y-axis "stars" 27 --> 30
-    line [29, 28, 29, 29]
+    line [28, 29, 29]
 ```
 
-2026-11-08 29 → 2026-12-08 29（+0）
+2026-11-10 28 → 2026-12-09 29（+1）
 
 
 ---

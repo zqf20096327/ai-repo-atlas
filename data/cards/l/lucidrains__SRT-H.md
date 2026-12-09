@@ -43,12 +43,12 @@ lucidrains 对 Stanford / Johns Hopkins 提出的 SRT-H（A Hierarchical Framewo
 ```mermaid
 xychart-beta
     title "lucidrains/SRT-H 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-08 30 → 2026-12-08 30（+0）
+2026-11-10 30 → 2026-12-09 30（+0）
 
 
 ---

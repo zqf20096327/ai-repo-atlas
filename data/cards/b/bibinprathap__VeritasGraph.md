@@ -2,9 +2,9 @@
 
 ⭐ 326 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
-**本地运行的知识图谱 GraphRAG 框架：带本体治理与答案溯源**
+**本地运行的知识图谱 GraphRAG 框架，回答带出处引用**
 
-开源 GraphRAG 框架：将文档/结构化数据构建为知识图谱，写入时保存来源 chunk 实现可验证引用，无证据时显式拒答。核心机制包括本体（proposed→certified→deprecated）治理词汇并约束抽取、本体编译器（类型/谓词归一、重复实体建议、孤儿检测）、governed 模式、SHA-256 哈希链审计日志、PII 策略（tag/redact/reject）与角色鉴权。提供 Studio Web 界面、MCP 服务器、CLI 与 REST API，三者共享同一 SQLite 存储；可通过 Docker Compose 搭配 Ollama 本地运行。
+将文档摄取为带溯源的知识图谱（实体与关系在写入时记录来源 chunk），通过图遍历做确定性检索，答案附严格引用校验，证据不足时明确拒答。核心机制包括本体治理流程（proposed→certified→deprecated）、本体编译器、SHA-256 链式审计日志、PII 策略、角色鉴权，以及 Studio / CLI / MCP 三端共享的 SQLite 存储。可只读连接 Postgres、ClickHouse 等结构化数据源生成 SQL 回答。Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 答案写入时保存出处，引用与实际检索源比对，不匹配则标记 grounded:false 或拒答
-- 本体编译器将原始实体类型/谓词归一到 certified 词汇，非明确映射仅生成可审阅建议
-- SHA-256 哈希链审计日志、快照/恢复与实体合并治理机制
-- MCP 服务器可接入 IDE agent，Studio/MCP/CLI 共享同一存储
+- 溯源写入数据模型，答案引用与检索来源逐条比对，不匹配时置 grounded:false
+- 本体编译器执行类型/谓词归一、重复合并建议与孤立实体检测
+- SHA-256 哈希链审计日志、快照/恢复与实体合并治理能力
+- Studio、CLI 与 MCP server 共享同一事务存储，支持 docker compose 一键起栈
 
 ## 适用场景
 
-- 在本地私有数据上搭建带引用与拒答机制的 GraphRAG 问答
-- 为 IDE 中的 agent 提供图谱检索与记忆召回的 MCP 后端
-- 对医疗等敏感文本按 PII 策略做脱敏与治理
-- 治理企业数据库语义层并用自然语言生成受控 SQL
+- 在我自己的文档上构建带出处引用的多跳问答
+- 给 IDE 里的 agent 接入可审计的知识图谱记忆
+- 在本地或私有环境处理含敏感信息的数据并配置 PII 脱敏
+- 对数据库自然语言查询做语义层治理与收据留痕
 
 ## 场景标签
 
-`知识图谱` `RAG` `数据分析` · 领域:效率与自动化
+`知识图谱` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L1: # VeritasGraph — The Governed, On-Prem GraphRAG & Agent Framework
-> L3: **A knowledge graph your agents can trust: every answer cites its sources, the vocabulary is governed by a certified
-> L50: |🧰 **`veritasgraph` CLI**|`serve`, `mcp`, `migrate`, `compile`, `export`, `import --dry-run`, `structured …`.|
+> L51: |🧰 **`veritasgraph` CLI**|`serve`, `mcp`, `migrate`, `compile`, `export`, `import --dry-run`, `structured …`.|
+> L52: |🐳 **Docker**|`docker compose up` for Studio + Ollama, an on-prem stack with pgvector, and a hardened MCP container
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bibinprathap/VeritasGraph 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-08"]
+    title "bibinprathap/VeritasGraph 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09"]
     y-axis "stars" 325 --> 329
-    line [326, 327, 326, 327, 328, 328]
+    line [327, 326, 327, 328, 326]
 ```
 
-2026-11-08 326 → 2026-12-08 328（+2）
+2026-11-10 327 → 2026-12-09 326（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b962d1572416` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b0ade06af89d` · [字段定义](../../DATASET.md)*

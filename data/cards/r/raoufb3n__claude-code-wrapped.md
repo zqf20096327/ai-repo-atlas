@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raoufb3n/claude-code-wrapped 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 5 --> 13
+    line [6, 12]
 ```
 
-2026-12-07 6 → 2026-12-08 6（+0）
+2026-12-07 6 → 2026-12-09 12（+6）
 
 
 ---

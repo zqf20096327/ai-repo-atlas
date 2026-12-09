@@ -2,9 +2,9 @@
 
 ⭐ 463 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 组织维护 · 中文 README
 
-**AI 生成的网站模板库：421 套带提示词的 vibe coding 模板**
+**开发者可复用的 AI 生成网站模板库，含原始提示词与设计文档**
 
-开源的 vibe coding 网站模板库，收录 421 个原创模板与 1,014 个可在线预览的 demo，由 15 个 AI 模型（MiniMax、GLM、GPT、Gemini、Claude、Kimi、Grok、DeepSeek 系列）生成。每个模板附带构建该 demo 的完整提示词与 DESIGN.md，用户替换其中的变量后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具即可复现同类站点。按站点类型分为落地页、SaaS、作品集、电商、仪表盘、3D/游戏等类别，并提供同一提示词由两个模型生成的对比展示。许可为 CC BY-NC 4.0。
+一个开放目录（awesome list），收录 654 个由 15 个 AI 模型生成的原创网站模板和 1,458 个在线演示，每个条目附带生成该 demo 的原始提示词和 DESIGN.md。用户替换模板中的 [VARIABLES] 后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具中复现同类网站。覆盖落地页、SaaS 站点、作品集、电商、仪表盘等 10 类，前端使用 React、Tailwind CSS、Vite、Three.js 等真实技术栈，许可为 CC BY-NC 4.0。面向用 AI 建站的开发者、设计师与独立开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 421 个模板均附带构建所用的精确提示词与 DESIGN.md
-- 1,014 个 demo 在线可预览，桌面与移动端均已核验
-- 54 组同提示词双模型对比展示
-- 模板使用 React、Tailwind CSS、Three.js、Vite 等真实前端技术栈
+- 654 个模板、1,458 个在线演示，均附原始提示词与 DESIGN.md
+- 15 个 AI 模型生成，支持同提示词双模型对比查看
+- 按站点类型/风格/模型浏览，共 10 个分类
+- 模板基于 React、Tailwind CSS、Vite、Three.js 等技术栈
 
 ## 适用场景
 
-- 找一套已测试过的提示词作为新网站项目的起点
-- 对比不同 AI 模型在同一前端提示词下的输出差异
-- 快速搭建落地页、SaaS 官网、作品集或仪表盘原型
+- 从已验证的提示词开始搭建落地页或 SaaS 站点
+- 对比不同 AI 模型处理同一前端提示词的效果
+- 为自己的作品集、商店或仪表盘项目找模板起点
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Awesome Vibe Coding Websites
-> L20: **Awesome Vibe Coding Websites** is a free, open library of 421 original vibe coding website templates and 1,014 li
+> L9:  654 original website templates and 1,458 live demos built by AI coding agents — each with the exact prompt and a DE
+> L20: **Awesome Vibe Coding Websites** is a free, open library of 654 original vibe coding website templates and 1,458 li
 > L22: It's made for developers, designers, indie hackers and anyone who builds websites with AI. Browse by site type, sty
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "liyupi/awesome-vibe-coding-websites 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 0 --> 499
-    line [10, 16, 17, 18, 19, 83, 96, 104, 141, 303, 340, 370, 383, 385, 404, 418, 436, 441, 446, 455, 455]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 0 --> 508
+    line [10, 16, 17, 18, 19, 83, 96, 104, 141, 303, 340, 370, 383, 385, 404, 418, 436, 441, 446, 455, 463]
 ```
 
-2026-11-13 10 → 2026-12-08 455（+445）
+2026-11-13 10 → 2026-12-09 463（+453）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4783549e6d4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bb9b5eb3b773` · [字段定义](../../DATASET.md)*

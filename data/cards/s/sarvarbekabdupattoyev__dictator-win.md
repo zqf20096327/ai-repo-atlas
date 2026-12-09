@@ -2,9 +2,9 @@
 
 ⭐ 819 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz/) · 个人维护
 
-**Windows 上的 AI 代理：语音听写、代管 Telegram、控制电脑**
+**Windows 开源 AI agent：桌面/Chrome/文件控制与 Telegram 任务**
 
-Telegram macOS 版 Dictator 的 Windows 移植。内置 Hermes Agent 在本机运行：按授权代用户读写 Telegram 消息、通过 UI Automation/PowerShell 控制 Windows，并把语音听写输入任意应用。支持原生与 Docker 隔离两种运行模式，所有模型请求经本地代理转发；Telegram 操作遵循 Allow/Ask/Never 规则，对陌生人消息触发的风险操作有注入防护。提供 Inno Setup 安装包（约 4 MB，后续自行下载组件）、静默安装参数与 MCP 服务器（供 Claude Code/Desktop 调用）。支持乌兹别克语、英语、俄语界面。
+面向 Windows 用户的免费开源 AI agent，可操作桌面应用、文件与 Chrome，通过 Windows UI Automation 控制应用，并支持 Telegram 账号与自建 bot 下发任务。运行方式分原生模式与 Docker Desktop 内 Debian 容器隔离模式，所有模型请求经内置代理转发。可选云端或本地模型，支持 MCP 工具、技能包、Deep Memory（Hindsight + PostgreSQL 存本机）与本地 Whisper 语音输入。通过 Releases 的安装器分发，支持静默安装。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Telegram macOS 版 Dictator 的 Windows 移植。内置 Hermes Agent 在本机�
 
 ## 能力要点
 
-- 语音听写可输入任意应用，Whisper 模型按 GPU 自动选择 large-v3-turbo 或 small
-- Telegram 账号代管，操作遵循 Allow/Ask/Never 权限规则与注入防护
-- 原生/Docker 双运行模式，Docker 模式支持离线（--network none）
-- 安装包自动下载并校验（SHA-256/pinned）uv、Python、Hermes Agent 等组件
+- Windows UI Automation 控制 app/文件，Chrome 网页操作
+- 原生或 Docker Debian 容器两种运行模式，容器可禁网络
+- Telegram 账号与 bot 双通道任务下发，Allow/Ask/Never 权限规则
+- 本地 Whisper 听写与 Hindsight+PostgreSQL 的 Deep Memory 图
 
 ## 适用场景
 
-- 在任何 Windows 应用里用语音输入文字
-- 用自己的 Telegram bot 远程指挥电脑上的代理
-- 以受限权限让代理代为处理 Telegram 消息
-- 向 Claude Code/Desktop 暴露 dictator MCP 工具
+- 用自然语言让 agent 操作电脑里的应用和文件
+- 出门时通过 Telegram bot 给家里的 PC 派任务
+- 定时/后台执行重复任务并在活动日志里审查
+- 在隔离容器里运行 agent 降低对系统的直接访问
 
 ## 场景标签
 
-`语音识别` `AI 助手` · 领域:对话与助手
+`Agent 记忆` `GUI 自动化` `语音识别` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: A Windows port of Telegram's Dictator for macOS. An AI agent
-> L13: behalf (within the permissions you give it), controls Windows, and types your voice dictation into any app. You tal
-> L26:  agent controls the computer: full control (native) or isolation (Docker).
+> L7: Dictator is a free, open-source AI agent for Windows. Ask it to work with desktop apps, Chrome and files, summarize 
+> L16: |**Isolated execution**|Run Hermes in a Debian container through Docker Desktop, with a separate workspace and conf
+> L20: |**Models and extensions**|Use cloud or local models, add MCP tools and enable individual items from scanned skill 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sarvarbekabdupattoyev/dictator-win 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 750 --> 759
-    line [751, 758, 755, 755]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 745 --> 825
+    line [751, 758, 755, 819]
 ```
 
-2026-12-05 751 → 2026-12-08 755（+4）
+2026-12-05 751 → 2026-12-09 819（+68）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6d663b61571f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e6ed20f8f1f0` · [字段定义](../../DATASET.md)*

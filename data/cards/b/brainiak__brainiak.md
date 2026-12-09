@@ -45,12 +45,12 @@ BrainIAK（Brain Imaging Analysis Kit）是用于神经科学、以功能磁共�
 ```mermaid
 xychart-beta
     title "brainiak/brainiak 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 371 --> 373
     line [372, 372]
 ```
 
-2026-11-08 372 → 2026-12-08 372（+0）
+2026-11-10 372 → 2026-12-09 372（+0）
 
 
 ---

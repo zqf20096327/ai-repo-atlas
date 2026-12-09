@@ -45,12 +45,12 @@ spatie 出品的 Laravel 扩展包：读取 OpenAPI spec（YAML），为每个�
 ```mermaid
 xychart-beta
     title "spatie/laravel-openapi-cli 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-08 42 → 2026-12-08 43（+1）
+2026-11-10 42 → 2026-12-09 43（+1）
 
 
 ---

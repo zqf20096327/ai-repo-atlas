@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nameforjt-afk/session-knowledge 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-06", "2026-12-08"]
+    title "nameforjt-afk/session-knowledge 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
     y-axis "stars" 234 --> 313
-    line [306, 307, 240, 240]
+    line [307, 240, 240]
 ```
 
-2026-11-08 306 → 2026-12-08 240（-66）
+2026-11-10 307 → 2026-12-09 240（-67）
 
 
 ---

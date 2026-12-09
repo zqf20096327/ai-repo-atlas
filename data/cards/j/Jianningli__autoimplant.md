@@ -44,12 +44,12 @@ MICCAI 2020 AutoImplant 颅内植入体设计挑战赛的基线方法代码库�
 ```mermaid
 xychart-beta
     title "Jianningli/autoimplant 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-08 28 → 2026-12-08 28（+0）
+2026-11-10 28 → 2026-12-09 28（+0）
 
 
 ---

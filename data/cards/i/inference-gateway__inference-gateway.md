@@ -2,9 +2,9 @@
 
 ⭐ 211 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
-**开发者用统一 OpenAI 兼容网关接入多家 LLM 提供商**
+**统一多家 LLM 提供商的云原生 API 网关**
 
-以 Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、llama.cpp、DeepSeek 等 18 家 LLM 提供商统一到一个 OpenAI 兼容端点之后。支持函数调用、流式输出、视觉/多模态、MCP 工具集成与 A2A 中继，提供 OPA/Rego 守护策略、OIDC 认证、OpenTelemetry 指标、Kubernetes Operator 部署与环境变量配置。内置本地引擎（whisper-tiny、qwen3-tts、musetalk）可通过开关启用，附带 Agent CLI 工具，Apache 2.0 许可。
+用 Go 编写的代理服务器，将多家语言模型 API 统一到一个 OpenAI 兼容端点之后，覆盖 OpenAI、Anthropic、Groq、Cohere、Ollama、DeepSeek 等 18 家提供商。支持函数调用、MCP 工具聚合、A2A 转发、OPA/Rego 守护策略与 PII 检测、流式输出、多模态请求，以及图像/语音/转录/视频等兼容端点。配置通过环境变量完成，提供 OIDC 认证、TLS、Prometheus 指标与 Kubernetes Operator 部署，Apache 2.0 许可、自托管、~10MB 下载体积。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个 OpenAI 兼容端点统一 18 家 LLM 提供商，按 model 前缀或 ?provider= 路由
-- MCP 集成：自动发现 MCP 服务器工具并暴露给 LLM，网关自身可作 MCP 服务器
-- A2A 服务器端点与注册表、OPA/Rego 守护策略、PII/密钥检测
-- Kubernetes Operator 部署、HPA 水平扩展、Prometheus 指标与 OTLP 推送
+- 一个 OpenAI 兼容端点统一 18 家 LLM 提供商
+- MCP 中间件自动发现工具并可在 POST /mcp 作为 MCP 服务器
+- OPA/Rego 策略、密钥与 PII 检测的守护层
+- Kubernetes Operator 部署与 HPA 横向扩展
 
 ## 适用场景
 
-- 用一个端点和一套 API key 管理多个 LLM 提供商
-- 在 K8s 上自托管部署并水平扩展推理接入层
-- 为 agent 应用统一暴露 MCP 工具与 A2A 中继
-- 本地 Ollama/llama.cpp 与云端提供商混合使用
+- 为多个 LLM 提供商维护单一统一 API 入口
+- 在企业内网自托管网关并启用 OIDC 认证与守护策略
+- 聚合多个 MCP 服务器的工具供 LLM 调用
+- 通过模型别名池做轮询路由分发请求
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L5:  An open-source, cloud-native, high-performance gateway unifying multiple LLM providers behind one OpenAI-compatible
 > L27: The Inference Gateway is a proxy server designed to facilitate access to various
-> L39: |🔀 **Unified API**|One OpenAI-compatible endpoint for OpenAI, Anthropic, Groq, Cohere, Ollama, Ollama Cloud, llama.
-> L48: |☸️ **Kubernetes Ready**|Deploy with the Inference Gateway Operator and scale horizontally with HPA|
+> L41: |🌐 **MCP Support**|Full Model Context Protocol integration - tools from MCP servers are discovered and exposed to L
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "inference-gateway/inference-gateway 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 207 --> 215
-    line [214, 212, 213, 212, 208, 210, 211, 212, 211, 211]
+    title "inference-gateway/inference-gateway 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 207 --> 214
+    line [212, 213, 212, 208, 210, 211, 212, 211, 211]
 ```
 
-2026-11-08 214 → 2026-12-08 211（-3）
+2026-11-10 212 → 2026-12-09 211（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0cc13126be31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b4b02d5783c5` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Tampermonkey 用户脚本形式的网课辅助工具，覆盖智慧树/知到、
 ```mermaid
 xychart-beta
     title "huanweide/zhihuishu-yuketang-xuexitong-helper 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-08"]
+    x-axis ["2026-12-06", "2026-12-09"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-06 21 → 2026-12-08 21（+0）
+2026-12-06 21 → 2026-12-09 21（+0）
 
 
 ---

@@ -45,12 +45,12 @@ sQUlearn 是量子机器学习（QML）Python 库，提供与 scikit-learn 兼�
 ```mermaid
 xychart-beta
     title "sQUlearn/squlearn 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-08 107 → 2026-12-08 107（+0）
+2026-11-10 107 → 2026-12-09 107（+0）
 
 
 ---

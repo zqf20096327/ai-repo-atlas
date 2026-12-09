@@ -45,13 +45,13 @@ functai 把带类型签名的函数转换为对语言模型的调用：函数名
 
 ```mermaid
 xychart-beta
-    title "MaximeRivest/functai 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 87 --> 92
-    line [88, 91, 91]
+    title "MaximeRivest/functai 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-08 88 → 2026-12-08 91（+3）
+2026-11-10 91 → 2026-12-09 91（+0）
 
 
 ---

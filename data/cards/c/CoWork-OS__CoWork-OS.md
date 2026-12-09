@@ -2,9 +2,9 @@
 
 ⭐ 568 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**本地优先的桌面 AI agent 应用，可视化审批执行步骤**
+**本地优先的开源 AI agent 桌面应用，可视审批执行任务**
 
-面向 macOS 与 Windows 的开源 AI agent 桌面应用，可操作文件、文档、浏览器、收件箱与定时任务；支持通过 API key、OpenRouter 登录或 Ollama 本地模型接入多家模型服务，并可通过 WhatsApp/Telegram/Slack/Discord 与之交互。核心机制是时间线可视化与访问配置档（默认 Ask for approval），agent 在工作区内自由运行、离开工作区的动作（发送、联网、凭据、导出）均需人工审批。工作区、记忆与历史保存在本机。安装提供脚本、npm 包与 GitHub Releases 安装包。
+面向 macOS 与 Windows 的开源 AI agent 桌面应用，可操作文件、文档、浏览器、收件箱与定时任务，自带终端、工作台与聊天界面。核心机制是任务时间线与访问配置（Ask for approval / Approve for me / Full access / Custom），默认配置下工作区内自主执行，外发、联网、凭证等操作须人工审批；内存以本地 git 中的 markdown 存储，支持 BYOK 多模型与本地模型。安装依赖 Node.js 24 或官方安装脚本；发布安装包未经 Apple 公证/Windows 签名。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 时间线展示每个文件读取、命令与编辑，访问配置档决定哪些动作需审批
-- 多模型接入：API key、OpenRouter 免 key 免费模型、本地 Ollama/LM Studio
-- 本地 git 文件夹存储的可读写记忆（markdown）
-- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
+- 每步操作在时间线可见，风险步骤须审批卡确认，带硬性限制
+- BYOK 接入多家模型供应商，或经 Ollama/LM Studio 跑本地模型
+- 内存、工作区、技能与历史保留在本机 markdown/git 文件夹
+- 支持从 Hermes Agent、OpenClaw、Claude Code、Cursor 导入配置
 
 ## 适用场景
 
-- 让 agent 把文件夹里的发票整理成可编辑的电子表格
-- 收件箱自动分拣、摘要并起草回复，发送前人工确认
-- 定时 bot 向 Telegram/Slack/Discord 推送晨报
-- 在可见浏览器窗口中让 agent 做调研并返回带来源的报告
+- 让 agent 把文件夹整理成可编辑的表格/文档/报告
+- 自动分诊收件箱并起草回复，发送前人工确认
+- 搭建定时运行、接入 Telegram/Slack/Discord 的机器人
+- 在本地模型上离线运行桌面 agent 任务
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L17: CoWork OS is a free, open-source AI agent desktop app for macOS and Windows that does real work for you: files, doc
 > L43: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
+> L62: ## Install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CoWork-OS/CoWork-OS 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 537 --> 567
-    line [539, 544, 546, 547, 549, 550, 551, 553, 554, 555, 557, 559, 561, 562, 563, 565, 565]
+    title "CoWork-OS/CoWork-OS 星数(近 16 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 542 --> 570
+    line [544, 546, 547, 549, 550, 551, 553, 554, 555, 557, 559, 561, 562, 563, 565, 568]
 ```
 
-2026-11-08 539 → 2026-12-08 565（+26）
+2026-11-10 544 → 2026-12-09 568（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4e17430e1e65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fa7e625d9747` · [字段定义](../../DATASET.md)*

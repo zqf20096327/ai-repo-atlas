@@ -45,13 +45,13 @@ AgentSmith 是一个面向编码 agent 的开源 harness：在 Claude Code、Cod
 
 ```mermaid
 xychart-beta
-    title "PromptPartner/agentsmith 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 143 --> 155
-    line [154, 152, 144, 145, 145]
+    title "PromptPartner/agentsmith 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 143 --> 153
+    line [152, 144, 145, 145]
 ```
 
-2026-11-08 154 → 2026-12-08 145（-9）
+2026-11-10 152 → 2026-12-09 145（-7）
 
 
 ---

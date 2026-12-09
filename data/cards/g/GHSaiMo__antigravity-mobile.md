@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
-**Google Antigravity AI Agent 的原生 iOS/Android 移动伴侣客户端**
+**Google Antigravity AI Agent 的开源移动伴侣与远程管控客户端**
 
-为桌面端 Google Antigravity AI Agent 提供移动伴侣客户端与本地 Go 网关（mgy）：手机端实时对话、审批高危命令、调度多智能体工作流，并展示上下文水位与 5h/7d 配额。网关经官方本地 ConnectRPC 直连本机 Antigravity，远程链路强制零知识端到端加密；支持 APNs/灵动岛审批推送、多账号额度切换与离线演示模式。提供 iOS App Store/TestFlight 安装包、Android APK、浏览器 PWA/桌面工作台与脚本安装的网关。
+为 Google Antigravity AI Agent 提供的移动端伴侣应用（品牌名 Multigravity）：通过本地 Go 网关 mgy 以官方 ConnectRPC 协议直连桌面端 Antigravity，用户可在 iOS/Android/PWA 上实时对话、审批高危命令、调度多智能体工作流、监控上下文水位与 5h/7d 配额。支持灵动岛/锁屏审批、APNs 推送、零知识 E2EE 中继远程接入与多账号切换。iOS 已上架 App Store，Android 提供 APK，网关为 Go 单一二进制。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地 Go 网关 mgy 经官方 ConnectRPC 直连本机 Antigravity，零凭据提取
-- 远程链路强制 mgy-e2ee-v1 零知识端到端加密与多地域中继池
-- iOS 灵动岛/锁屏实时活动一键审批，Android/APNs/FCM 推送
-- 5h/7d 配额小组件、Token 历史热力图与多账号热切换
+- 本地 Go 网关 mgy 经官方 ConnectRPC 直连，零凭据提取，远程链路强制 mgy-e2ee-v1 端到端加密
+- 灵动岛/锁屏实时活动与 APNs 推送审批，支持离席一键允许/拒绝高危命令
+- 上下文水位拆解、Token 历史三视图与 5h/7d 配额仪表盘，支持多账号热切换
+- Swarm 蜂群看板、动态多智能体工作流与 PTY 实时终端
 
 ## 适用场景
 
-- 离开电脑时在手机上审批 Agent 的高危命令与决策
-- 远程查看和调度多智能体工作流与终端日志
-- 监控 Antigravity 的上下文占用与配额消耗
+- 在手机上远程查看并审批电脑上 Antigravity Agent 的执行决策
+- 离席时通过灵动岛/锁屏快捷批准或拒绝高危命令
+- 实时监控 Agent 的配额消耗与上下文占用
+- 移动端调度并追踪多智能体工作流进度
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
 > L11: > 🔒 **本机官方直连 · 零凭据提取**：本地 Go 网关通过官方本地 **ConnectRPC** 协议直连你电脑上运行的正版 Antigravity，**绝不提取 Google OAuth 凭据、非第三方 API 转发**
-> L163: |**本地网关 (`mgy`)**|Go 单一二进制 (`cmd/gateway` / `internal/`)|实例自愈发现、E2EE 中继/WS/ConnectRPC 代理、FTS5 检索、配额与通知引擎|
+> L159: 手机端 (iOS / Android / PWA) ──[LAN / Tailscale / Zero-Knowledge E2EE Relay / Cloudflare HTTPS]──▶ mgy Go 网关 ──▶ Anti
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GHSaiMo/antigravity-mobile 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 26 --> 127
-    line [34, 40, 47, 53, 55, 59, 73, 85, 96, 107, 119, 119]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 22 --> 166
+    line [34, 40, 47, 53, 55, 59, 73, 85, 96, 107, 119, 154]
 ```
 
-2026-11-26 34 → 2026-12-08 119（+85）
+2026-11-26 34 → 2026-12-09 154（+120）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f92831b03022` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `86bf1c961a1e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 190 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
 
-**在 Intel 硬件上为 ROS 2 集成 OpenVINO 推理工具集**
+**在 Intel 硬件上为 ROS 2 部署 OpenVINO 视觉推理的工具集**
 
-该仓库提供一组工具与库，将 Intel OpenVINO Toolkit 集成到 ROS 2，面向在 Intel CPU/GPU/NPU 上部署计算机视觉深度学习模型的机器人开发者。核心机制是 YAML 配置驱动的推理流水线：参数管理器解析配置，pipeline 管理器做生命周期控制；输入支持 USB 相机、RealSense 话题、ROS 图像话题、图片/视频文件、RTSP 流；推理结果以 ROS topic/service、RViz 或 OpenCV 窗口输出。模型来自 OpenVINO IR，可由 PyTorch/TensorFlow/ONNX/PaddlePaddle 转换，支持 FP16 压缩与 INT8 量化。按 ROS 2 发行版分维护分支，提供 Debian 包与 Docker 途径。
+将 Intel OpenVINO Toolkit 集成到 ROS 2 的工具与库集合，用于在 Intel CPU、GPU 和 NPU 上部署深度学习模型做计算机视觉推理。核心机制：YAML 配置文件定义推理管线（pipeline），由参数管理器与管线管理器负责生命周期与资源配置；输入支持 USB 相机、ROS 图像话题、图像/视频文件、RTSP 流等；推理结果以 ROS Topic、service、RViz 等形式发布。提供 Debian 包、Docker 与多 ROS 2 发行版分支；仅测试 Ubuntu，需 Intel 处理器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 支持目标/人脸检测、年龄性别与情绪识别、姿态与关键点估计、语义/实例分割、深度估计等 14 类感知任务
-- YAML 配置驱动的流水线框架，支持多流水线生命周期与资源共享管理
-- 支持多种输入源（USB 相机、RealSense、ROS 图像话题、视频文件、RTSP）
-- 针对 Intel Core Ultra 提供 NPU 硬件加速，模型支持 FP16/INT8 量化
+- 支持目标/人脸检测、年龄性别与情绪识别、分割、关键点、深度估计、行人重识别等 15 类感知任务
+- 同一模型经通用 API 运行于 Intel CPU、集成/独立 Arc GPU 与 Core Ultra NPU，AUTO/HETERO 虚拟设备可自动分配
+- YAML 配置驱动的管线机制，多输入源（USB 相机/ROS 话题/文件/RTSP）
+- 提供 Debian 包发布与多 ROS 2 发行版（Humble/Jazzy/Lyrical）维护分支
 
 ## 适用场景
 
-- 在 Intel 硬件的机器人上部署视觉感知推理流水线
-- 用 ROS 2 话题接入相机流并发布检测/分割结果
-- 在边缘设备上做目标检测与行人重识别
+- 在 Intel 边缘设备上为机器人部署视觉感知推理
+- 通过 ROS 2 话题获取人脸、车辆、行人等检测结果
+- 用 YAML 配置快速搭建多模型串联的视觉推理管线
 
 ## 场景标签
 
-`推理引擎` `目标检测` `人脸识别` `图像视频处理` · 领域:感知与多模态
+`人脸识别` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L10: ROS 2 OpenVINO Toolkit: camera inputs, a YAML pipeline and OpenVINO on Intel CPU, GPU or NPU, published as ROS 2 to
-> L81: - **ROS OpenVINO Runtime Framework** is the main body of this repo. It provides key logic implementation for pipeli
+> L3: **Deep learning inference for ROS 2 with Intel® OpenVINO™ on Intel CPU, GPU and NPU**
 > L73: - **Intel® OpenVINO™ toolkit** provides a ROS-adapted runtime framework of neural network which quickly deploys app
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "intel/ros2_openvino_toolkit 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 186 --> 191
-    line [187, 188, 189, 190, 190]
+    title "intel/ros2_openvino_toolkit 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 187 --> 191
+    line [188, 189, 190, 190]
 ```
 
-2026-11-07 187 → 2026-12-08 190（+3）
+2026-11-08 188 → 2026-12-09 190（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `46f016ee3f95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8f1076818df7` · [字段定义](../../DATASET.md)*

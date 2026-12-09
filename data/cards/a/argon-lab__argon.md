@@ -2,9 +2,9 @@
 
 ⭐ 182 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
 
-**给 AI agent 提供可合并/回滚的 MongoDB 沙箱数据库**
+**为 AI agent 提供可分支、可合并的 MongoDB 沙盒数据库**
 
-为每次 agent 运行提供一个从源数据 fork 出的真实 MongoDB 数据库沙箱，agent 通过任意驱动或 MCP 服务器写入，产生可审查的 diff；用户可将变更作为数据 pull request 合并、丢弃或撤销。底层实现类 Git 的分支、diff、合并、时间旅行与 pin 机制，支持从 MongoDB Atlas（含免费 M0）或自有副本集导入数据并在线跟随变更、写回审查后的修改。通过 Homebrew/npm/PyPI 分发，提供 CLI、本地 Web 控制台、REST API、Python SDK 与 LangGraph 适配器。不支持分片集群。
+以 Go 编写的 MongoDB 沙盒工具：每次 agent 运行可从本地副本集或 MongoDB Atlas（含免费 M0）fork 出真实数据库沙盒，agent 通过任意驱动读写，产生的写入以 diff 形式记录为历史，可按数据 pull request 评审、合并、撤销或丢弃。底层实现类似 Git 的分支/diff/merge/time travel/pin 机制。提供 CLI、本地 Web console、MCP server（14 个工具）、REST API 及 Python SDK 与 LangGraph adapter；不支持 sharded 集群。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 每次 agent 运行获得一个真实的 MongoDB 沙箱数据库（支持 pymongo/mongoose/mongosh/事务）
-- 变更以 diff 形式捕获，可审查、合并、撤销或丢弃，合并前校验唯一索引冲突与前后镜像
-- MCP 服务器提供 14 个工具，支持 --disable-tools/--read-only 的 human-in-the-loop 配置
-- 底层实现类 Git 机制：branch/diff/merge/time-travel/pin
+- 每次 agent 运行 fork 出真实 MongoDB 沙盒，支持 pymongo/mongoose/mongosh/事务
+- agent 写入转为 diff，可评审、合并、撤销或丢弃，源数据合并前不变
+- MCP server 暴露 14 个工具，可禁用工具或只读以保留人工审核
+- 类 Git 机制：branch/diff/merge/time-travel/undo/pin
 
 ## 适用场景
 
-- 让 agent 在隔离沙箱中写数据库，合并前人工审查变更
-- 从 MongoDB Atlas 数据 fork 出测试沙箱供 agent 使用
-- 需要撤销或回溯 agent 数据库写入的场景
+- 让 agent 在沙盒数据库中试写，合并前人工评审变更
+- 对 MongoDB Atlas 上的数据做安全实验与回滚
+- 通过 MCP 把数据库沙盒接入 Claude 等 agent 工作流
+- 用 time-travel 查询和 pin 保护历史数据状态
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+ · 领域:开发工具/AI agent 基础设施
 
 ## 证据(README 行号)
 
 > L15: **Give every agent run its own real MongoDB database, forked from your data.
-> L184: ## For AI agents
 > L187: claude mcp add argon -- argon mcp        # 14 tools: sandbox, diff, merge, undo, pins
+> L189: python3 -m pip install 'argon-agents[langgraph]==0.4.1'
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "argon-lab/argon 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09"]
     y-axis "stars" 176 --> 183
     line [177, 178, 179, 180, 181, 182, 182]
 ```
 
-2026-11-08 177 → 2026-12-08 182（+5）
+2026-11-10 177 → 2026-12-09 182（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `55b0e93815a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6d1788e39567` · [字段定义](../../DATASET.md)*

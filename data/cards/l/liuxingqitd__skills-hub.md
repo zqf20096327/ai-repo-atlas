@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liuxingqitd/skills-hub 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 80 --> 84
-    line [81, 83, 83]
+    title "liuxingqitd/skills-hub 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 82 --> 84
+    line [83, 83]
 ```
 
-2026-11-08 81 → 2026-12-08 83（+2）
+2026-11-10 83 → 2026-12-09 83（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Oracle 维护的官方集成仓库，提供 5 个包：langchain-oci（OCI Gener
 ```mermaid
 xychart-beta
     title "oracle/langchain-oracle 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-08 65 → 2026-12-08 65（+0）
+2026-11-10 65 → 2026-12-09 65（+0）
 
 
 ---

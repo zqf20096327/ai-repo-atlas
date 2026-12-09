@@ -2,9 +2,9 @@
 
 ⭐ 304 · 推送 2026-12-07 · [GitHub](https://github.com/rtora/munorai) · [官网](https://munorai.com) · 个人维护
 
-**增强现有 AI 编程工具的接入层工具**
+**为已有 AI 编码工具统一接入服务的连接层工具**
 
-README 仅含营销式简述：宣称让用户已使用的 AI 工具『更省、更快、更便宜』，一次接入后照常工作，并列出兼容 Cursor、Codex、Claude Code 与 Gemini CLI。文档未说明具体机制、安装方式、运行要求或定价模式，未给出代码结构或部署细节，无法从可见内容核实其实现路径，需要跳转外部链接获取更多信息。
+README 信息有限：定位为对用户已在使用的 AI 工具做增强的连接层，宣传语为"连接一次，照常工作"，声明与 Cursor、Codex、Claude Code、Gemini CLI 等工具协同。具体机制、安装命令、许可证在可见 README 中未展开，仅提供 Get started 入口链接与 Results、Setup、Feedback 导航项。面向使用 AI 编码工具的开发者。
 
 ## 筛选速览
 
@@ -20,34 +20,36 @@ README 仅含营销式简述：宣称让用户已使用的 AI 工具『更省、
 
 ## 能力要点
 
-- 宣称兼容 Cursor、Codex、Claude Code、Gemini CLI
-- 宣称一次接入、保持原有工作流不变
+- 声明与 Cursor、Codex、Claude Code、Gemini CLI 协同工作
+- "Connect once. Keep working as usual." 的单次接入模式
+- 提供 Setup 与 Results 导航入口
 
 ## 适用场景
 
-- 为已在使用的 AI 编程 CLI 寻求成本或性能优化
-- 了解面向 AI 编程工具的增强类产品
+- 在多个 AI 编码工具间使用统一接入方式
+- 保持现有 AI 工具工作流不变的情况下接入新服务
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编程
+ · 领域:开发者工具/AI 编码工具生态
 
 ## 证据(README 行号)
 
-> L12: Works with Cursor, Codex, Claude Code, and Gemini CLI.
+> L10: Connect once. Keep working as usual.
+> L14: Works with Cursor, Codex, Claude Code, and Gemini CLI.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rtora/munorai 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 282 --> 311
-    line [284, 305, 306, 307, 309, 308, 307, 308, 307, 306, 305, 304, 304]
+    title "rtora/munorai 星数(近 12 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 303 --> 310
+    line [305, 306, 307, 309, 308, 307, 308, 307, 306, 305, 304, 304]
 ```
 
-2026-11-08 284 → 2026-12-08 304（+20）
+2026-11-10 305 → 2026-12-09 304（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 low · 依据 README sha `49b7969e030f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `4443eaddb924` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Axon 以单一二进制通过各 harness 自身的 hooks 接入，读取 Claude 
 ```mermaid
 xychart-beta
     title "danieltamas/axon 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-08 49 → 2026-12-08 49（+0）
+2026-11-10 49 → 2026-12-09 50（+1）
 
 
 ---

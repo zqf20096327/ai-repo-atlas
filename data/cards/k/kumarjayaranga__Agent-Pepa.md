@@ -47,12 +47,12 @@ fan-made 的个人项目，把 Linux（Windows 下经 WSL2）机器变成动画�
 ```mermaid
 xychart-beta
     title "kumarjayaranga/Agent-Pepa 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-05 10 → 2026-12-08 11（+1）
+2026-12-05 10 → 2026-12-09 12（+2）
 
 
 ---

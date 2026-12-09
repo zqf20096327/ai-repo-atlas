@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，向 Claude Desktop、Cursor、VS Code Copil
 ```mermaid
 xychart-beta
     title "Olanetsoft/midnight-mcp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 37（+0）
 
 
 ---

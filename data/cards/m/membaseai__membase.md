@@ -2,9 +2,9 @@
 
 ⭐ 176 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
 
-**为 AI agent 提供统一记忆层的 SDK、CLI 与 MCP 服务器**
+**给 AI agent 提供统一记忆层的 SDK/CLI/MCP 服务**
 
-Membase 面向 AI agent 场景提供记忆层：用户和 agent 写入一次事实、文档、网页或聊天导出，所有接入的 AI 通过 SDK 或 MCP 读取同一份记忆，避免每次更换模型或工具时重复说明背景。本仓库为开发者侧组件，包含 Python 与 TypeScript 客户端、membase 命令行和 MCP 服务器；记忆可存放在托管账户，也可通过 membase-ai[local] 本地存储。写入即时受理并在后台学习，另给出 LoCoMo/LongMemEval_S/DMR 基准数值。
+Membase 为 AI agent 提供记忆层：用户与 agent 的事实、文档、网页、聊天导出写入一份统一记忆，各模型与工具经 SDK 或 MCP 读取，避免每次切换工具重新说明背景。本仓库为开发者侧：Python/TypeScript 客户端、membase 命令行与 MCP server；记忆可托管于 Membase 账户，或经 membase-ai[local] 本地运行。写入即时受理、后台学习，搜索在学成后可命中；本地模式需要 OPENAI_API_KEY，托管模式需要 MEMBASE_API_KEY。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Membase 面向 AI agent 场景提供记忆层：用户和 agent 写入一次事�
 
 ## 能力要点
 
-- 提供 Python/TypeScript SDK、membase CLI 与 MCP 服务器
-- 支持托管、进程内本地与 HTTP 本地三种存储方式
-- 通过 MCP 接入 Claude Code、Cursor、Codex、Gemini CLI、Cline 等客户端
-- 自述 LoCoMo 93.1%、LongMemEval_S 92.6%、DMR 92.2% 基准结果
+- 提供 Python 与 TypeScript SDK、membase CLI 及 MCP server
+- 本地模式 membase-ai[local] 与托管 API 使用相同的路由与数据形状
+- 支持媒体（照片/视频/音频）记忆的本地 add/ask
+- 给出 LoCoMo/LongMemEval_S/DMR 基准结果与 token 用量对比
 
 ## 适用场景
 
-- 为 AI agent 添加可跨工具共享的长期记忆
-- 把 Claude/ChatGPT 聊天导出汇入统一记忆库
-- 让不同模型和客户端读写同一份项目记忆
+- 让 Claude Code、Cursor 等工具通过 MCP 共享同一份记忆
+- 在应用中写入事实、文档，供任意 AI 检索提问
+- 导入 Claude/ChatGPT 聊天记录形成可查询记忆
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ Membase 面向 AI agent 场景提供记忆层：用户和 agent 写入一次事�
 ```mermaid
 xychart-beta
     title "membaseai/membase 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 141 --> 166
-    line [143, 144, 146, 154, 164, 164]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 140 --> 179
+    line [143, 144, 146, 154, 164, 176]
 ```
 
-2026-11-22 143 → 2026-12-08 164（+21）
+2026-11-22 143 → 2026-12-09 176（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8a04ee713063` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `165cceef9c7d` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 433 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://astraquant.top) · 个人维护 · 中文 README
 
-**自托管的 OKX 永续合约 AI 量化决策与执行系统**
+**自托管 OKX 永续合约的多模型量化决策与执行系统**
 
-面向 OKX USDT 本位永续（V5 API）的自托管算法交易与运营系统：Python 微观结构分析与 32 项确定性风控闸门执行硬性约束，LLM 多席位议事（Macro/Tech/Risk/CIO）提供可配置、可旁路的推理层；配备实时行情工作站（K 线、持仓遥测、AI 决策时间线、CoT 审计、交易台账）与管理控制台（配置 diff 提案、策略快照、一键回滚）。提供 Docker Compose 部署与本地开发两种运行方式，DEMO/LIVE 账户加密隔离。
+自托管的 OKX USDT 永续合约算法交易与运维系统：确定性 Python 微观结构分析与硬性风控闸门（32 项参数）配合可配置的多席位 LLM 议事会（Macro/Tech/Risk/CIO），每个席位可绑定不同模型并可回退到单一主模型。前端为 Vue 3 工作站，后端为 FastAPI 控制面；含 AI 助手（只读工具+配置 Diff 提案+一键回滚）、交易后归因引擎与经验规则回注。DEMO/LIVE 账户强制隔离。Docker Compose 部署，首次访问初始化管理员账户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 多席位 LLM 议事（Model Council）支持逐席位绑定模型并可回落单模型
-- 32 项确定性物理风控闸门与 DEMO/LIVE 加密隔离
-- 配置变更以 Diff 提案卡片呈现，含应用前策略快照与一键回滚
-- 交易后自动归因并将经验规则注入后续 prompt
+- 多席位 LLM 议事会，支持逐席位模型绑定与单模型回退
+- 32 项确定性风控闸门与 DEMO/LIVE 加密密钥隔离
+- AI 助手产出配置 Diff 提案卡，附带策略快照与一键回滚
+- 交易后自动归因，经验规则可回注提示词
 
 ## 适用场景
 
-- 自托管运行 OKX 永续合约的量化交易与风控
-- 通过对话式 AI 助手查询持仓、漏斗与运行日志
-- 在模拟 DEMO 账户先行验证策略再切换实盘
+- 自托管运行 OKX 永续合约的量化交易决策与执行
+- 通过对话式 AI 助手查看仓位、风控冲突与运行日志
+- 在模拟 DEMO 账户先行验证策略再接入实盘
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`金融量化` `多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
 > L62:  - **Model Council**: Enable or bypass multi-seat deliberation (`Macro`, `Tech`, `Risk`, `CIO`) with per-seat model
-> L99: - Configure an LLM provider in `/admin/llm` and OKX V5 DEMO API credentials in `/admin/security`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "0xethanq/astra-quant-agent 星数(近 16 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 410 --> 434
-    line [412, 415, 416, 417, 421, 422, 423, 424, 425, 426, 427, 429, 430, 431, 432, 432]
+    title "0xethanq/astra-quant-agent 星数(近 15 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 414 --> 434
+    line [415, 416, 417, 421, 422, 423, 424, 425, 426, 427, 429, 430, 431, 432, 433]
 ```
 
-2026-11-08 412 → 2026-12-08 432（+20）
+2026-11-10 415 → 2026-12-09 433（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4c86eea17113` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `396000c2eae2` · [字段定义](../../DATASET.md)*

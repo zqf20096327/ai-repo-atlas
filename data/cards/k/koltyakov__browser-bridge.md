@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "koltyakov/browser-bridge 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 28 --> 33
-    line [29, 31, 32, 32]
+    title "koltyakov/browser-bridge 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 30 --> 33
+    line [31, 32, 32]
 ```
 
-2026-11-08 29 → 2026-12-08 32（+3）
+2026-11-10 31 → 2026-12-09 32（+1）
 
 
 ---

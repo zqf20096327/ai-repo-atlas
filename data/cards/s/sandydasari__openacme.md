@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandydasari/openacme 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    title "sandydasari/openacme 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
 ```
 
-2026-11-08 89 → 2026-12-08 90（+1）
+2026-11-10 90 → 2026-12-09 90（+0）
 
 
 ---

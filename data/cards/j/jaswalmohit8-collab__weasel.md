@@ -44,12 +44,12 @@ MIT 许可的公共 CLAUDE.md 模式文件，针对长时间 agent 会话中的�
 ```mermaid
 xychart-beta
     title "jaswalmohit8-collab/weasel 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-08 29 → 2026-12-08 29（+0）
+2026-11-10 29 → 2026-12-09 29（+0）
 
 
 ---

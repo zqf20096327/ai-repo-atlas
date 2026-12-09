@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arthurpanhku/DocSentinel 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 89 --> 93
+    line [90, 92]
 ```
 
-2026-11-08 90 → 2026-12-08 90（+0）
+2026-11-10 90 → 2026-12-09 92（+2）
 
 
 ---

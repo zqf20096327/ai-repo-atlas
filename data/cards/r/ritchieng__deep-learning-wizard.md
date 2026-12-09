@@ -44,13 +44,13 @@ Deep Learning Wizard 网站的开源教程材料仓库，收录 notebooks 与 mk
 
 ```mermaid
 xychart-beta
-    title "ritchieng/deep-learning-wizard 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-04", "2026-12-08"]
-    y-axis "stars" 877 --> 882
-    line [878, 881, 880, 881, 881]
+    title "ritchieng/deep-learning-wizard 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-04", "2026-12-09"]
+    y-axis "stars" 879 --> 882
+    line [881, 880, 881, 881]
 ```
 
-2026-11-08 878 → 2026-12-08 881（+3）
+2026-11-10 881 → 2026-12-09 881（+0）
 
 
 ---

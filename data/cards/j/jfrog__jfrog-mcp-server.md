@@ -46,12 +46,12 @@ JFrog 官方的 Model Context Protocol 服务器，将 JFrog 平台能力接入 
 ```mermaid
 xychart-beta
     title "jfrog/jfrog-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-08 15 → 2026-12-08 15（+0）
+2026-11-10 15 → 2026-12-09 15（+0）
 
 
 ---

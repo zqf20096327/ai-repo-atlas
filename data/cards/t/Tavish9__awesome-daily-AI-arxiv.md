@@ -2,9 +2,9 @@
 
 ⭐ 127 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
 
-**每日 AI 论文摘要档案：按类别归档 arXiv 论文与摘要导航**
+**每日更新的 AI arXiv 论文摘要清单：追踪 AI/NLP/CV/机器人研究**
 
-以每日定时更新（UTC 02:00）的形式从 arXiv API 抓取 AI/NLP/CV/ML/Robotics 等类别的论文，按人工指定的热门主题（Benchmark、LLM、3D 重建、Diffusion、具身智能等）列出当日精选，并在存档区按六大类别累计归档（总计约 795 篇）。每条条目含标题、作者列表、arXiv 编号与完整摘要，支持折叠浏览。README 未描述论文推荐算法或本地工具，主体为自动更新的清单页面。
+以仓库形式维护的每日 AI 研究论文摘要清单，按 arXiv 分类（人工智能、计算语言学、计算机视觉、机器学习、多智能体系统、机器人学）归档论文并统计数量，每日按 UTC 02:00 定时更新。每条条目包含标题、arXiv 编号、作者、摘要及代码链接，首页另设 Hot Topic（Benchmark/LLM/MLLM/3D 等）与 Active Platform 板块。数据通过 arXiv API 获取，面向需要追踪 AI 研究动态的读者。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 每日定时更新，基于 arXiv API 抓取
-- 按 6 个类别归档论文（AI/NLP/CV/ML/多智能体/机器人），累计约 795 篇
-- 每条论文含作者、arXiv 编号与完整摘要，可折叠浏览
-- 每日精选热门主题标签（LLM、Diffusion、Embodied_AI 等）
+- 按 arXiv 分类组织论文归档并统计各分类数量
+- 每日 UTC 02:00 通过 arXiv API 定时更新
+- 条目含标题、arXiv 编号、作者、摘要与代码链接
+- 首页设有 Hot Topic 与 Active Platform 板块
 
 ## 适用场景
 
-- 每日快速浏览 AI 领域新论文标题与摘要
-- 按 CV/Robotics 等类别查找感兴趣的 arXiv 论文
-- 跟踪 Benchmark、Diffusion 等特定主题的近期论文
+- 每天快速浏览 AI 领域新发布的 arXiv 论文
+- 按 CV/LLM/机器人等主题查找相关研究条目
+- 通过条目中的 arXiv 编号导航到论文原文
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # 🚀 Daily AI arXiv Digest
-> L8: 📌 ​**Tracking Breakthroughs in**: `AI` • `NLP` • `CV` • `ML` • `Robotics`
-> L31: |Category|Count|
+> L29: ## 📌 Full Archive
+> L44: - **UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization** `arXiv:2612.07926`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Tavish9/awesome-daily-AI-arxiv 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-03", "2026-12-09"]
     y-axis "stars" 124 --> 128
     line [125, 126, 127, 127]
 ```
 
-2026-11-08 125 → 2026-12-08 127（+2）
+2026-11-10 125 → 2026-12-09 127（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `93f7441b48e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8da817566372` · [字段定义](../../DATASET.md)*

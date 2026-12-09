@@ -46,12 +46,12 @@ TypeScript 编写的 MCP 服务器，接入 Claude Code 后可通过 API Key、�
 ```mermaid
 xychart-beta
     title "Pickle-Pixel/HydraMCP 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-08 15 → 2026-12-08 15（+0）
+2026-11-10 15 → 2026-12-09 15（+0）
 
 
 ---

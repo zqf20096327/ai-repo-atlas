@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 195 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
+⭐ 195 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
-**在终端统一编排多个编码 agent 的工作区工具**
+**终端里统一管理多个编码 Agent 的工作区**
 
-Rove 是一个运行于终端的 agentic 开发环境：一个 agent 可将任务拆分并交给 Claude Code、Codex、Gemini 等多个编码 agent CLI，每个任务运行在独立的 git worktree 与分支上。任务可切换引擎（如配额用尽时改用另一 agent）、通过 Agent API 互相派活、断线后会话继续运行。同一会话可在终端 TUI、浏览器、桌面应用和手机上查看，支持定时任务、SSH 远程机器、插件与看板。安装途径包括 curl 脚本与 npm/bun/npx。
+Rove 是一个运行于终端的 Agentic 开发环境：在一个界面中并排运行 Claude Code、Codex、Copilot 等多个编码 Agent CLI，每个任务分配独立 git worktree 与分支，断开后会话继续运行。提供任务切换（额度用尽换引擎）、Agent 间通过 `rove api` 互相派发与回报、TUI/浏览器/桌面应用/手机多端访问同一会话、Kanban、定时任务（Routines）、SSH 远程机器接入以及 mod 扩展机制。需要 git 与至少一个 Agent CLI 在 PATH 上。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Rove 是一个运行于终端的 agentic 开发环境：一个 agent 可将任�
 
 ## 能力要点
 
-- 多 agent 并行，每任务独立 git worktree 与分支
-- 任务中途切换引擎，新 agent 读取前序进度续跑
-- rove api 提供 shell 脚本与 agent 的编程接口
-- TUI/浏览器/桌面/手机/微信与飞书多端访问同一会话
+- 一个任务界面并排运行多个编码 Agent CLI，各任务独立 git worktree 与分支
+- Agent 间通过 `rove api add` 派发任务并回收报告
+- 会话持久化：退出 TUI 或断开 SSH 后 Agent 继续运行，可重新接管
+- 终端/浏览器/桌面/手机访问同一会话，支持 mod 扩展引擎与面板
 
 ## 适用场景
 
-- 同时跑重构、修 bug、代码审查等多个任务而不互相覆盖
-- Claude Code 配额用尽时把任务切给 Codex 继续
-- 通过定时或 CI 触发让 agent 无人值守工作
+- 在多个编码 Agent CLI 之间切换任务而不丢上下文
+- 让一个 Agent 拆分任务并协调其他 Agent 并行完成
+- 从手机或浏览器查看和回复正在远程运行的编码任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Gemin
 > L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
-> L40: - **The real CLIs.** Each task picks its engine; Rove runs that CLI with its own auth, permissions and models (Engi
+> L37:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sma1lboy/rove 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 183 --> 195
-    line [184, 185, 186, 187, 188, 189, 190, 192, 193, 194, 194]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 183 --> 196
+    line [184, 185, 186, 187, 188, 189, 190, 192, 193, 194, 195]
 ```
 
-2026-11-08 184 → 2026-12-08 194（+10）
+2026-11-10 184 → 2026-12-09 195（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `891e40e4eb3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `047486921972` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ deepset-ai 维护的 Haystack（开源 LLM 框架）官方网站的内容仓库�
 ```mermaid
 xychart-beta
     title "deepset-ai/haystack-home 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-08 24 → 2026-12-08 24（+0）
+2026-11-10 24 → 2026-12-09 24（+0）
 
 
 ---

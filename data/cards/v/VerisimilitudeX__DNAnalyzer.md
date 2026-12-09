@@ -2,9 +2,9 @@
 
 ⭐ 187 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VerisimilitudeX/DNAnalyzer) · 个人维护
 
-**本地运行的基因组分析平台，分析 DNA 序列且数据不出设备**
+**本地隐私优先的 DNA/基因组分析平台，含 CLI 与 REST API**
 
-以 Java（Gradle 构建）实现的基因组分析工具，提供 CLI 与 Spring Boot REST API 两种形态，Docker 可一键启动 Web UI 与 API。功能覆盖密码子/蛋白编码区识别、GC 富集区与启动子元件检测、多格式 FASTA/FASTQ 解析、基于 23andMe/AncestryDNA 导出数据的祖源估计与多基因风险评分，Smith-Waterman 比对可用 PyOpenCL GPU 加速。配置 OpenAI key 后可附加生成研究人员与普通读者两种报告，--no-ai 可跳过。性状预测声明仅供教育用途，不可用于医疗决策。
+以 Java 实现的基因组分析工具：识别蛋白质编码区、GC 富集区与启动子元件，解析 FASTA/FASTQ 输入，支持从 23andMe/AncestryDNA 导出文件做多基因风险评分与祖源估计，Smith-Waterman 比对可选用 PyOpenCL GPU 加速。所有计算在本地设备完成，不上传数据。提供 CLI 脚本、Spring Boot REST API、Docker Compose 部署；配置 OpenAI key 后可生成研究者/普通读者两类报告，可用 --no-ai 跳过。性状预测仅声明用于教育用途，不得用于医疗决策。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 全部分析在本地设备完成，遗传数据不上传
-- CLI 与 REST API 双形态，6 种分析 profile（basic/detailed/quick/research/mutation/clinical）
-- 23andMe/AncestryDNA 基因型文件对齐 PRS 权重表，标记缺失变异
-- Smith-Waterman 比对支持 PyOpenCL GPU 加速，含纯 Python CPU 回退
+- FASTA/FASTQ/纯文本多格式解析与蛋白质、启动子元件检测
+- 解析 23andMe/AncestryDNA 基因型文件并对齐 PRS 权重表，标记缺失变异
+- 全部计算本地运行，无中心化存储
+- CLI、REST API、Web UI 与 Docker Compose 多种使用方式
 
 ## 适用场景
 
-- 离线分析 FASTA/FASTQ 序列的蛋白编码区与启动子元件
-- 用 23andMe 导出数据在本地计算多基因风险评分
-- 通过 REST API 把序列分析接入批量脚本或自建服务
+- 在本地脚本化批量分析 FASTA 序列文件
+- 用自己的 23andMe 导出数据计算多基因风险评分
+- 通过 REST API 将序列分析集成到其他流程中
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+ · 领域:生物信息学/基因组学
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "VerisimilitudeX/DNAnalyzer 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-29", "2026-12-09"]
     y-axis "stars" 184 --> 188
-    line [185, 187, 186, 186]
+    line [185, 187, 186, 187]
 ```
 
-2026-11-08 185 → 2026-12-08 186（+1）
+2026-11-10 185 → 2026-12-09 187（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e4381d0d9074` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `76a93f2b580c` · [字段定义](../../DATASET.md)*

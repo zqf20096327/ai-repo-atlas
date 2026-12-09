@@ -2,9 +2,9 @@
 
 ⭐ 270 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LIUFelix2004/dsh-workbuddy) · 个人维护 · 中文 README
 
-**把 WorkBuddy 账号导入 DeepSeek Harness 作为模型 provider 的插件**
+**把 WorkBuddy 账号接入 DeepSeek Harness 的插件**
 
-DeepSeek Harness 插件：将 WorkBuddy 账号接入为单一 provider，多账号组成账号池，请求轮询转发、失败冷却换号，模型目录读本机 WorkBuddy 产品配置，面板显示各账号积分余额。内置 fetch 守卫改写 system 文本与 User-Agent 以通过网关 11128 渠道校验，并支持叠加 dsh-purge 人格层。需要 DeepSeek Harness ≥0.2.1 与 Node.js ≥18；面向 WorkBuddy 国内版（copilot.tencent.com），国际版未适配。
+DeepSeek Harness 的插件，将多个 WorkBuddy 账号汇成一个 provider：本地端口上运行账号池，按轮询转发请求，失败/限流账号进入冷却并换号重试；模型目录从本机 WorkBuddy 产品配置读取，每账号显示积分余额。内置 fetch 守卫改写 system 文本与 User-Agent 以规避网关 11128 校验，并可与 dsh-purge 配合叠加人格覆盖层。要求 DeepSeek Harness ≥0.2.1 与 Node.js ≥18；目标用户为 WorkBuddy 国内版账号持有者。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ DeepSeek Harness 插件：将 WorkBuddy 账号接入为单一 provider，多账�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多账号池：轮询转发、按 401/403/429/5xx 冷却并自动换号重试
-- 模型目录读本机 WorkBuddy 配置，与客户端清单一致；无该文件退回内置 25 模型目录
-- fetch 守卫改写 system 与 User-Agent 绕过网关 11128 校验，幂等且 fail-open
-- 面板显示每账号积分余额、命中次数与冷却状态
+- 多账号池：轮询转发、401/429/5xx 分级冷却与自动换号重试
+- 模型目录读本机 WorkBuddy 配置，与客户端一致并支持账号间合并
+- 自动修正触发网关 11128 拦截的 system 文本与 User-Agent
+- 面板逐账号显示积分余额、套餐明细与冷却状态
 
 ## 适用场景
 
-- 把 WorkBuddy 账号接入 DeepSeek Harness 后通过模型选择器调用
-- 一次导入多个 WorkBuddy 账号合并额度并自动轮转
-- 在 DSH 面板查看各账号积分余额与套餐明细
+- 在 DeepSeek Harness 里用多个 WorkBuddy 账号轮流调用模型
+- 不想开着 WorkBuddy 桌面端，直接以裸模型方式调用
+- 想在面板里查看各账号剩余积分并自动换号
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ DeepSeek Harness 插件：将 WorkBuddy 账号接入为单一 provider，多账�
 ```mermaid
 xychart-beta
     title "LIUFelix2004/dsh-workbuddy 星数(近 16 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 0 --> 290
-    line [12, 66, 135, 152, 167, 176, 214, 239, 246, 249, 257, 258, 262, 264, 265, 265]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 0 --> 295
+    line [12, 66, 135, 152, 167, 176, 214, 239, 246, 249, 257, 258, 262, 264, 265, 270]
 ```
 
-2026-11-21 12 → 2026-12-08 265（+253）
+2026-11-21 12 → 2026-12-09 270（+258）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `832a21adbd49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0bc51fc50981` · [字段定义](../../DATASET.md)*

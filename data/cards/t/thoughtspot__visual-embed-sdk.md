@@ -44,12 +44,12 @@ ThoughtSpot 官方的 Visual Embed SDK，TypeScript 编写，以 ESM/UMD 模块�
 ```mermaid
 xychart-beta
     title "thoughtspot/visual-embed-sdk 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-08 13 → 2026-12-08 13（+0）
+2026-11-10 13 → 2026-12-09 13（+0）
 
 
 ---

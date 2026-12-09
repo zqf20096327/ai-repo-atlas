@@ -2,9 +2,9 @@
 
 ⭐ 150 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
 
-**生成完整 FastAPI 应用的项目脚手架与控制平面工具**
+**生成带 AI 服务与控制平面的 FastAPI 全栈应用的脚手架**
 
-基于 Copier 模板的 Python 全栈项目生成器：一条命令产出带 API、worker、调度器、数据库、认证的可运行 FastAPI 应用，组件（数据库/缓存/MCP/可观测性等）与业务服务（AI/支付/会议等）可后加后删并自动合并用户修改。生成后配套 Twin 控制平面：Overseer 展示实时系统状态，Illiana 以对话与图表解读系统，CI 校验变更，部署走自有 VPS 的 rsync+Docker。CLI 支持 9 种语言。
+基于 Copier 模板的 Python 项目生成器：一条 `uvx aegis-stack init` 命令产出完整运行的 FastAPI 应用，可按需组合数据库、worker、调度器、缓存、认证、支付等组件与服务，其中 AI 服务提供对话 agent、RAG、TTS/STT（PydanticAI/LangChain，7 家模型提供商），推理组件支持 Ollama/llama.cpp 本地模型。附带 Overseer 控制面板展示系统实时状态，支持部署到自有 Hetzner/DigitalOcean 账户的 VPS，组件增删采用合并而非覆盖的演进机制，面向 Python 开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- uvx 一条命令生成可运行的 FastAPI 全栈应用（API/worker/scheduler/数据库/auth/AI）
-- 组件与服务可选可增删，用户修改被合并不覆盖
-- Overseer 控制平面展示系统实时状态，同一数据经 MCP 暴露给 agent
-- 可选 Inference 组件接 Ollama/llama.cpp 本地模型，AI 服务覆盖 PydanticAI/LangChain 7 家提供商
+- 一条命令生成可运行的全栈 FastAPI 应用，组件可后续增删并自动合并改动
+- 可选 AI 服务：对话 agent、RAG、模型目录、TTS/STT，跨 7 家提供商
+- Inference 组件支持 Ollama、llama.cpp 等本地模型运行
+- 内置 Overseer 控制面板与 MCP 接口，应用工具可暴露给 Claude Desktop/Claude Code
 
 ## 适用场景
 
-- 快速生成带认证、支付、数据库的 SaaS MVP
-- 生成接 Ollama 本地模型的 AI 应用
-- 在自己的 Hetzner/DigitalOcean VPS 上一键部署并备份回滚
+- 快速生成带认证与计费的 SaaS MVP 项目骨架
+- 搭建接入本地 Ollama 模型的 AI 应用
+- 生成带 MCP server 的应用并把工具暴露给 agent 使用
+- 生成后部署到自己的 Hetzner/DigitalOcean VPS
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L28: Aegis Stack gives you a complete FastAPI app, wired and running: API, workers, scheduler, database, auth and AI, wi
 > L103: **Components** are infrastructure pieces (database, workers, scheduler, cache). **Services** are business capabili
+> L126: |**Inference**|Local AI models via Ollama, llama.cpp or Splash, speech via Kokoro, hearing via speaches, embedding
 > L144: |**AI**|Conversational agents, RAG, model catalog, TTS and STT (PydanticAI / LangChain across 7 providers)|Optiona
 
 ## 星数曲线
@@ -46,13 +48,13 @@
 ```mermaid
 xychart-beta
     title "lbedner/aegis-stack 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-09"]
     y-axis "stars" 145 --> 151
     line [146, 148, 149, 150, 150]
 ```
 
-2026-11-08 146 → 2026-12-08 150（+4）
+2026-11-10 146 → 2026-12-09 150（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `3a6c057d3b0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2c258a817dc1` · [字段定义](../../DATASET.md)*

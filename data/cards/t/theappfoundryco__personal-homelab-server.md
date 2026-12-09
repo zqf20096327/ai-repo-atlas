@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "theappfoundryco/personal-homelab-server 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-23", "2026-12-08"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "theappfoundryco/personal-homelab-server 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-08 8 → 2026-12-08 10（+2）
+2026-11-10 9 → 2026-12-09 10（+1）
 
 
 ---

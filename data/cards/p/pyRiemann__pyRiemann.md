@@ -2,9 +2,9 @@
 
 ⭐ 788 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/pyRiemann/pyRiemann) · [官网](https://pyriemann.readthedocs.io) · 组织维护
 
-**基于黎曼几何的多变量数据（EEG/BCI/遥感）机器学习库**
+**基于黎曼几何处理多元数据的 scikit-learn 风格 Python 机器学习库**
 
-基于 scikit-learn API 的 Python 机器学习包，通过对称（Hermitian）正定矩阵的黎曼几何处理实/复值多变量数据的分类。面向生物信号（EEG/MEG/EMG）与脑机接口（BCI）设计，支持运动想象、ERP、SSVEP 范式及跨会话/跨被试迁移学习；另支持遥感应用（高光谱图像用 SPD 矩阵、SAR 图像用 HPD 矩阵）。核心函数经 Python Array API 透明支持 NumPy 与 PyTorch 后端，传入 PyTorch 张量可获得可选 GPU 加速与自动微分。BSD 3 条款许可，经 PyPI、conda-forge 分发。
+基于 scikit-learn API 的 Python 机器学习包，通过对称正定（SPD）/Hermitian 正定（HPD）矩阵的黎曼几何处理与分类实值/复值多元数据。围绕生物电信号（EEG/MEG/EMG）设计，用于脑机接口中的运动想象、ERP、SSVEP 范式分类，支持基于扩展标签的跨会话/跨被试迁移学习；也适用于遥感雷达图像的协方差估计。核心函数经 Python Array API 透明支持 NumPy 与 PyTorch 后端，PyTorch 张量传入时可启用 GPU 加速与自动微分；SPD Learn 在此之上用 PyTorch 构建黎曼神经网络（SPDNet、TSMNet 等）。通过 PyPI、conda-forge 或源码安装。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- SPD/HPD 矩阵黎曼几何下的协方差估计与分类
-- 支持 BCI 范式：运动想象、ERP、SSVEP 及迁移学习
+- scikit-learn 兼容 API，可直接接入 sklearn 交叉验证与 pipeline
+- 支持运动想象、ERP、SSVEP 等 BCI 范式与多源迁移学习
 - NumPy/PyTorch 双后端，可选 GPU 加速与 autograd
-- 遵循 scikit-learn API，可直接用于 sklearn 流水线
+- 覆盖高光谱与 SAR 图像的协方差矩阵处理
 
 ## 适用场景
 
-- 对 EEG 等生物信号做协方差估计与分类
-- 构建 BCI 解码流水线（MDM、切空间+SVM 等）
-- 对高光谱/SAR 雷达图像做遥感分析
+- 对 EEG 信号做黎曼几何分类构建脑机接口
+- 跨会话或跨被试的 BCI 迁移学习实验
+- 雷达/高光谱图像的滑窗协方差估计与处理
+- 在 sklearn pipeline 中组合协方差估计与分类器
 
 ## 场景标签
 
- · 领域:神经工程/脑机接口/遥感
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L11: pyRiemann is a Python machine learning package based on scikit-learn API.
-> L23: but has been designed around biosignals (like EEG, MEG or EMG)
+> L26: and classifying them using the Riemannian geometry of SPD matrices [[1]](#1).
 > L39: pyRiemann's core utility functions support both NumPy and PyTorch backends
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pyRiemann/pyRiemann 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 783 --> 789
-    line [784, 785, 786, 785, 786, 788, 788]
+    title "pyRiemann/pyRiemann 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 784 --> 789
+    line [785, 786, 785, 786, 788, 788]
 ```
 
-2026-11-08 784 → 2026-12-08 788（+4）
+2026-11-10 785 → 2026-12-09 788（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3eed37c43f7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fe1d36470db2` · [字段定义](../../DATASET.md)*

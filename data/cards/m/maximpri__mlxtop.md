@@ -2,9 +2,9 @@
 
 ⭐ 162 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理引擎的跨平台监控 TUI：看内存/GPU/吞吐瓶颈**
+**本地 LLM 推理监控工具：定位模型变慢的机器侧原因**
 
-一个面向本地 LLM 推理的系统监控工具，通过进程发现并读取引擎本地 API，同时采集机器侧指标（内存压力、压缩、换页、GPU 负载与功耗）与引擎侧指标（tokens/s、prefill 进度、队列、缓存复用），给出单行健康判定与按耗时排序的瓶颈清单。以 Rust 编写，单二进制运行无需 sudo，支持 brew/脚本安装与 cargo 源码构建；提供 JSON 快照、stream、/metrics 等导出方式接入 Prometheus/Grafana。
+mlxtop 是一个终端仪表盘类监控工具，读取本地推理引擎进程与本地 API，把内存、分页、压缩、GPU 负载/功耗/时钟等机器读数与引擎自身的 tokens/s、队列、缓存复用并排展示，并输出一条判定行指明模型变慢时哪个资源发生了变化。支持 macOS、Linux、Windows，单二进制、无需 sudo、不发数据。限制：一次只监控一个服务器，GPU 活动为整机读数，会话由 prompt 增长推断而非引擎上报。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 读取 17 个推理引擎（Ollama、llama.cpp、vLLM、LM Studio、oMLX 等）的本地 API
-- 单二进制覆盖 macOS/Linux/Windows，支持 Apple、NVIDIA、AMD GPU，无需 sudo
-- 引擎速度从引擎本身读取，非由 CPU/GPU 使用率估算
-- mlxtop serve 暴露 /metrics 等端点，可对接 Prometheus/Grafana/OpenTelemetry
+- 并排展示机器读数（内存/分页/GPU）与引擎 tokens/s、队列、缓存
+- 判定行命名瓶颈：重分页、首 token 等待、模型部分落 CPU、GPU 满/降频
+- 支持 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个引擎
+- JSON 导出、stream 输出与 Prometheus/Grafana 集成端点
 
 ## 适用场景
 
-- 本地跑模型变慢时，判断是内存不足、换页还是 GPU 打满
-- 同时多个客户端会话使用模型时观察各自速度与队列堆积
-- 把推理指标导出 JSON 或 Prometheus 做脚本与仪表盘监控
+- 排查本地模型推理变慢是内存压力、交换还是 GPU 所限
+- 判断一个模型能否装进本机内存、何时开始交换
+- 观察多个 agent 会话共享同一模型时的排队与首 token 延迟
+- 把推理指标接入 Prometheus/Grafana 或脚本
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L16: mlxtop is one monitor for local inference wherever you run it: Apple Silicon
-> L183: mlxtop finds a running engine by its process and reads its local API. The
+> L5: The `top` for local inference: memory, paging and the GPU next to the engine's
+> L181: mlxtop finds a running engine by its process and reads its local API. The
+> L246: Hardware monitors show the machine. mlxtop also reads the inference engine,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "maximpri/mlxtop 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 146 --> 161
-    line [147, 149, 150, 151, 152, 153, 155, 156, 157, 159, 160, 160]
+    title "maximpri/mlxtop 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 148 --> 163
+    line [149, 150, 151, 152, 153, 155, 156, 157, 159, 160, 162]
 ```
 
-2026-11-08 147 → 2026-12-08 160（+13）
+2026-11-10 149 → 2026-12-09 162（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a1eeb12f1d85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6eb1b9d63588` · [字段定义](../../DATASET.md)*

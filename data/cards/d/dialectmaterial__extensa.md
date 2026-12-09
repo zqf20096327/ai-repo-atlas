@@ -47,12 +47,12 @@ C++20 与 CUDA 从零构建的 LLM 推理引擎，面向 8 GB 以上消费级 NV
 ```mermaid
 xychart-beta
     title "dialectmaterial/extensa 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 4 --> 148
+    line [16, 136]
 ```
 
-2026-12-07 16 → 2026-12-08 16（+0）
+2026-12-07 16 → 2026-12-09 136（+120）
 
 
 ---

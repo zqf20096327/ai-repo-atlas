@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator 星数(近 6 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-08"]
+    title "microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-09"]
     y-axis "stars" 18 --> 23
-    line [20, 19, 20, 21, 22, 22]
+    line [19, 20, 21, 22, 22]
 ```
 
-2026-11-07 20 → 2026-12-08 22（+2）
+2026-11-08 19 → 2026-12-09 22（+3）
 
 
 ---

@@ -44,13 +44,13 @@ IBA 数据科学课程的教学材料仓库，包含课程讲义 Jupyter noteboo
 
 ```mermaid
 xychart-beta
-    title "NadirAliOfficial/Data-Science-Course-IBA 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-12-08"]
+    title "NadirAliOfficial/Data-Science-Course-IBA 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-08 10 → 2026-12-08 10（+0）
+2026-11-10 11 → 2026-12-09 10（-1）
 
 
 ---

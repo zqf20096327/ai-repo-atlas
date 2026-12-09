@@ -2,9 +2,9 @@
 
 ⭐ 206 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
-**给编程 AI agent 用户聚合精选 MCP/Skills/Rules/Prompts 资源并一键安装**
+**面向 AI 编程用户的资源索引：检索安装 MCP/Skills/Rules/Prompts**
 
-以知识库形式持续从 9+ 上游来源收集、去重、评分 MCP Server（5254 条）、Skills（31198 条）、Rules（243 条）、Prompts（1035 条）、Plugins（3357 条）五类资源。每条目带 LLM 六维评分与新鲜度、星标等健康信号，复合分 `LLM×0.85 + health×0.15`，周更流水线经同步、合并、评估、下载、打包、发布六步维护。另以 CLI（Coding Hub）形式安装在 Claude Code、Costrict、Opencode、VSCode Costrict 四个平台内，提供 search/browse/install 等斜杠命令，install.sh/install.ps1 一键安装。插件机制主要面向 Claude Code，opencode 部分兼容。
+持续从 9+ 上游来源（官方 registry、awesome 清单、prompts.chat 等）同步、去重并评分的编程 AI 资源知识库，覆盖 MCP Servers（5220 条）、Skills（31433 条）、Rules（243 条）、Prompts（1035 条）、Plugins（3354 条）。每条包含 LLM 六维编码相关性评分与新鲜度/星标等健康信号，周更索引。通过 GitHub 目录、网页目录浏览，或经 install.sh/install.ps1 安装的 Coding Hub 命令在四种 AI 编码平台内搜索与安装资源。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 聚合 5 类共 5 万余条编程 AI 资源，9+ 上游来源去重后带质量评分
-- 评分公式 final_score = LLM×0.85 + health×0.15，含新鲜度与星标健康信号
-- 以 CLI 形式嵌入 Claude Code/Costrict/Opencode/VSCode Costrict 四平台，支持 search/install/uninstall/evo 命令
-- install.sh/install.ps1 自动检测宿主平台，支持 agent 自动安装流程
+- 聚合 50300+ 条资源，来自 9+ 上游来源并去重评分
+- 0-100 综合评分（LLM×0.85 + 健康信号×0.15）与 accept/review/reject 决策
+- 提供脚本流水线：周更同步、合并、LLM 评估、打包发布
+- Coding Hub CLI 支持四种平台内 /eac 搜索、安装、卸载命令
 
 ## 适用场景
 
-- 在 AI 编码工具里用一条命令搜索并安装可用的 MCP server 或 skill
-- 安装前查看条目的评分、新鲜度与社区热度再决定是否采用
-- 搭建自研 agent 时寻找可复用的规则集与提示词模板
+- 为 AI 编码代理查找可靠的 MCP server 或可复用 skill
+- 按评分与新鲜度筛选编程规则与提示词模板
+- 气隙网络环境下通过私有部署镜像分发插件目录
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L24: Everything AI Coding is a **curated knowledge base** that continuously collects, deduplicates, enriches, and scores
-> L193: Everything AI Coding supports four AI coding platforms. The resource catalog is shared, while command names and in
 > L108: |MCP|awesome-mcp-servers · Awesome-MCP-ZH · mcp.so · registry.modelcontextprotocol.io (official registry, `active`
+> L193: Everything AI Coding supports four AI coding platforms. The resource catalog is shared, while command names and in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zgsm-ai/everything-ai-coding 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
     y-axis "stars" 205 --> 208
     line [207, 206, 206]
 ```
 
-2026-11-08 207 → 2026-12-08 206（-1）
+2026-11-10 207 → 2026-12-09 206（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0fa1b564996d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8057489b8863` · [字段定义](../../DATASET.md)*

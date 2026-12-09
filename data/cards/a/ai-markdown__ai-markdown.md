@@ -1,10 +1,10 @@
 # ai-markdown/ai-markdown
 
-⭐ 170 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 组织维护 · 中文 README
+⭐ 170 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 组织维护
 
-**为 AI 应用提供流式 Markdown 渲染的 React/Vue 组件库**
+**面向 AI 应用的流式 Markdown 渲染库（React/Vue）**
 
-面向 AI 响应场景的前端渲染库：将流式到达的 Markdown 增量渲染到 React 与 Vue 界面，支持 GFM、KaTeX 数学公式、CJK 感知解析与 pangu 间距，块级记忆化复用未变更渲染结果，多个渲染器可通过 documentId 共享脚注与链接定义。架构上拆为 core/engine 共享包加框架适配器，另提供 Mantine 集成（代码高亮、Mermaid）。给构建 AI 聊天界面的前端开发者使用；限制包括不支持 React 18 与 React Native。
+用于渲染 AI 生成回复的 Markdown 组件库，覆盖增量流式输入、KaTeX 数学公式、GFM 语法与 CJK 排版（中日韩感知解析、盘古混排间距）。核心架构分为框架无关的 @ai-markdown/core 与 @ai-markdown/engine，上层提供 React、Vue 3.5 适配器及 React+Mantine 集成（代码高亮、Mermaid 图表）。支持跨 chunk 文档协调共享脚注与链接定义，块级 memoization 复用未变更渲染结果。要求 React 19，不支持 React 18。MIT 许可，npm 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 增量流式解析：追加输入时复用已验证前缀，块级记忆化复用未变更 React 元素
-- KaTeX 数学与模型常见定界符（\[…\]、货币 $）的规范化预处理
-- CJK 感知强调/删除线解析与可选 pangu 中西文间距
-- 跨 chunk 协调：documentId 共享脚注与链接/图片引用定义
+- 增量流式解析：追加输入时复用已验证前缀，避免全量重解析
+- 跨 chunk 文档协调：多个渲染器通过 documentId 共享脚注与链接/图片定义
+- CJK 感知解析与可选 pangu 混排间距，数学定界符智能预处理
+- 块级 memoization 复用 React 元素，流式期间子组件状态仍可更新
 
 ## 适用场景
 
-- 聊天界面流式渲染大模型的 Markdown 回答
-- 渲染含 LaTeX 公式与 Mermaid 图的模型输出
-- 面向中文用户的 CJK 排版与中西文间距处理
+- 为 AI 聊天界面渲染逐 token 流式输出的 Markdown 回复
+- 渲染含 LaTeX 公式与化学式的模型输出
+- 处理含中文排版与中英混排的 LLM 回复展示
 
 ## 场景标签
 
- · 领域:前端开发/AI 应用 UI 组件
+ · 领域:前端组件库/AI 应用开发
 
 ## 证据(README 行号)
 
 > L17: > React and Vue Markdown rendering for AI responses: GFM, KaTeX math, CJK-aware parsing, incremental streaming, and
-> L27: - **Accumulated streaming input.** Pass the complete current Markdown string to one component. The engine reuses a 
-> L79: ## Installation
+> L5: Render streaming Markdown in React and Vue, with shared parsing and document coordination. Start with the package RE
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ai-markdown/ai-markdown 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 169 --> 171
     line [170, 170]
 ```
 
-2026-11-08 170 → 2026-12-08 170（+0）
+2026-11-10 170 → 2026-12-09 170（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `24f0e9a10137` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0cf5b0a210e7` · [字段定义](../../DATASET.md)*

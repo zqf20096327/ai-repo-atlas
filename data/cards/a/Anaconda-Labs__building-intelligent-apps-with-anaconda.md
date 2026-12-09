@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anaconda-Labs/building-intelligent-apps-with-anaconda 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
     y-axis "stars" 226 --> 229
     line [228, 227, 227]
 ```
 
-2026-11-08 228 → 2026-12-08 227（-1）
+2026-11-10 228 → 2026-12-09 227（-1）
 
 
 ---

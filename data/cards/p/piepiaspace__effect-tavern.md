@@ -46,12 +46,12 @@ Effect Tavern 是面向 AI 角色扮演与交互式小说的应用与全栈运�
 ```mermaid
 xychart-beta
     title "piepiaspace/effect-tavern 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-08 4（+0）
+2026-12-04 4 → 2026-12-09 4（+0）
 
 
 ---

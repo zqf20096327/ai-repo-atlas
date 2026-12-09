@@ -46,12 +46,12 @@ OMCBench 是一个评测恶意代码检测能力的基准套件：包含 800 个
 ```mermaid
 xychart-beta
     title "False-Positive-Community/open-malicious-code-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-08 19 → 2026-12-08 19（+0）
+2026-11-10 19 → 2026-12-09 19（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/multi-modal-customer-service-agent 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-08"]
+    x-axis ["2026-11-08", "2026-12-09"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-07 79 → 2026-12-08 79（+0）
+2026-11-08 79 → 2026-12-09 79（+0）
 
 
 ---

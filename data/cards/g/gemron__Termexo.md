@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**用一个 AI 通过 MCP 操控本地多个编码 Agent 的桌面工作台**
+**本地优先的 AI coding agent 管理工作台：让 AI 通过 MCP 操作其他 agent 终端**
 
-基于 Tauri 2 与 Angular 22 的本地优先桌面工作台，运行在 Windows/macOS/Linux 的真实 PTY 终端中管理 Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity 六种编码 Agent。通过本地 MCP 服务器让已连接的 AI 查找终端、发送提示、提交并读取回复；提供工作区组织、悬浮 HUD 状态视图、原生会话恢复、任务看板，以及经自托管 relay/局域网/VPN 的手机重连。MCP 与远程访问默认关闭；不含模型订阅，需自行安装 Agent CLI 与模型访问。
+基于 Tauri 2 + Angular 的桌面应用（Windows/macOS/Linux），将 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity 六类 coding agent 的真实终端汇聚在同一工作台中：通过本地 MCP 服务器让一个 AI 查找其他 agent 的终端、发送提示、提交并读取回复；提供工作区组织、任务板、浮动 HUD 状态提醒、原生会话恢复与交接包。远程访问需自建 relay 或可信 LAN/VPN，默认关闭；MCP 默认关闭且仅限主机使用。模型订阅需自行配置，产品本身不含。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器让 AI 查找终端、发送提示、提交并读取实际回复
-- 六种 Agent 真实终端并排运行，按项目分组为工作区
-- 悬浮 HUD 显示运行中的 Agent、token 用量与通知
-- 自托管 relay/可信局域网/VPN 从手机重连，会话帧使用 AES-256-GCM 加密
+- 本地 MCP 服务器：让接入的 AI 操作六个 agent 终端（查找/发送/提交/读回复）
+- 浮动 HUD 显示运行中的 agent、token 用量与等待批准通知
+- 工作区、任务板与状态提醒，支持原生会话搜索恢复与交接包
+- 自托管 relay/LAN/VPN 实现手机续连，AES-256-GCM 加密会话
 
 ## 适用场景
 
-- 同时跑多个编码 Agent 任务时集中查看谁在等待输入或审批
-- 让一个 AI 自动向另一个 Agent 的终端发送指令并读取结果
-- 离开工位时用手机检查进度、答复审批、继续下达指令
+- 同时运行多个 coding agent 时在一个界面跟进进度与批准请求
+- 让一个 AI 代为向 Claude Code/Codex 等终端下发指令并读取结果
+- 离开工位后从手机回复批准请求或继续任务
+- 按项目分组管理终端、布局与模型配置
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L34: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
 > L60: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
-> L97: Install and configure your chosen agent CLI and model access; Termexo does not include a model subscription.
+> L75: **Available today and planned:** These scenarios center on individuals and team members operating their own workben
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gemron/Termexo 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 49 --> 130
-    line [55, 56, 58, 59, 61, 116, 123, 124, 124]
+    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 48 --> 132
+    line [55, 56, 58, 59, 61, 116, 123, 124, 125]
 ```
 
-2026-11-08 55 → 2026-12-08 124（+69）
+2026-11-10 55 → 2026-12-09 125（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1ade1c31391a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `69d3d6e7f763` · [字段定义](../../DATASET.md)*

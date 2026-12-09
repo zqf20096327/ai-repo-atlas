@@ -45,12 +45,12 @@ GANILLA 论文的官方 PyTorch 实现，基于生成对抗网络（CycleGAN 结
 ```mermaid
 xychart-beta
     title "giddyyupp/ganilla 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 481 --> 483
     line [482, 482]
 ```
 
-2026-11-08 482 → 2026-12-08 482（+0）
+2026-11-10 482 → 2026-12-09 482（+0）
 
 
 ---

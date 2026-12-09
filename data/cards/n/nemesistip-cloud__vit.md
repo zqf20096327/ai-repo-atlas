@@ -46,12 +46,12 @@ VIT Network 是一个生产级 monorepo，整合实时数据摄取、证据感�
 ```mermaid
 xychart-beta
     title "nemesistip-cloud/vit 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-08 13 → 2026-12-08 13（+0）
+2026-11-10 13 → 2026-12-09 13（+0）
 
 
 ---

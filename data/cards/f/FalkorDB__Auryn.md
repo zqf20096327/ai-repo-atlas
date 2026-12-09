@@ -2,9 +2,9 @@
 
 ⭐ 463 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
-**把代码库构建为 FalkorDB 代码图谱供编码代理经 MCP 查询**
+**把代码库构建为可查询代码图，供编码 agent 经 MCP 引用查询**
 
-Auryn 将本地代码库解析为存放在 FalkorDB 中的代码图谱（函数、类型、表、端点及 CALLS/EXTENDS 等边），编码代理通过 MCP 工具遍历查询并引用文件行号。支持 16 种语言加 SQL/Oracle schema 自动检测，Python（Jedi）与 C#（Roslyn）提供深层语义分析，提交时增量重同步；搜索侧默认构建向量索引做语义检索。本地解析、无托管服务、无遥测；Windows/Intel macOS 需指向远程 FalkorDB 后端。
+将任意代码库解析为存入 FalkorDB 的代码图（函数、类型、表、端点及 CALLS/EXTENDS/DEPENDS_ON 等边），编码 agent 通过 MCP 工具遍历图回答结构问题，每条结论附文件与行号引用；支持 16 种语言加 SQL/Oracle schema，提交时增量重同步，语义搜索默认开启。本地运行，支持嵌入式 FalkorDB 或远程后端；C# 深度分析需 .NET SDK，否则回退 tree-sitter。提供 CLI 与图形查看器。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Auryn 将本地代码库解析为存放在 FalkorDB 中的代码图谱（函数�
 
 ## 能力要点
 
-- MCP 服务器注册到检测到的代理，提供 locate/related/path_between 等查询工具
+- agent 经 MCP 获得多个图查询工具（locate/related/path_between/run_cypher 等），只读查询
 - 16 种语言统一节点/边模型，支持跨仓库与跨语言调用链追踪
-- 提交/切分支时仅重解析变更文件的增量同步
-- 读写工具仅发出只读 GRAPH.RO_QUERY，图谱保存在本地
+- 增量重同步仅重解析变更文件，语义向量索引后台自动构建
+- 解析在本地运行，无托管服务与遥测，读工具仅发只读查询
 
 ## 适用场景
 
-- 让编码代理回答谁调用这个函数、改动会影响哪些代码
-- 追踪一个请求从 UI 到数据库的跨语言路径
-- 在提交时增量刷新代码图谱保持答案时效
+- 让编码 agent 回答'谁调用这个函数/改签名影响什么'这类结构问题
+- 追踪一个请求从 UI 组件到数据库表的全链路
+- 在提交时增量更新代码图保持答案最新
 
 ## 场景标签
 
-`语义搜索` `知识图谱` · 领域:知识与检索
+`语义搜索` `知识图谱` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Auryn turns any codebase into a queryable codegraph in FalkorDB.
 > L37:     A -- MCP tools --> M[Auryn]
-> L81: This asks for a FalkorDB backend, **local** (bundled server, starts on demand) or **remote** (host, port, credentia
+> L43: 2. **Store.** The codegraph lives in FalkorDB, on your machine or a server you run.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FalkorDB/Auryn 星数(近 14 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 343 --> 465
-    line [353, 354, 385, 389, 396, 397, 400, 402, 403, 406, 445, 453, 455, 455]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 342 --> 474
+    line [353, 354, 385, 389, 396, 397, 400, 402, 403, 406, 445, 453, 455, 463]
 ```
 
-2026-11-15 353 → 2026-12-08 455（+102）
+2026-11-15 353 → 2026-12-09 463（+110）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6a45a76406b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b04c2f613487` · [字段定义](../../DATASET.md)*

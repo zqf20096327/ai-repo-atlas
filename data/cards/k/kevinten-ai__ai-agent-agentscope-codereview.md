@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kevinten-ai/ai-agent-agentscope-codereview 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 72 --> 79
-    line [73, 75, 76, 77, 78, 78]
+    title "kevinten-ai/ai-agent-agentscope-codereview 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 74 --> 80
+    line [75, 76, 77, 78, 79]
 ```
 
-2026-11-08 73 → 2026-12-08 78（+5）
+2026-11-10 75 → 2026-12-09 79（+4）
 
 
 ---

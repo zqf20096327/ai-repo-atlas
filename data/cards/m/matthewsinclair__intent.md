@@ -46,12 +46,12 @@ Rust 编写的 CLI，在仓库内管理"钢线"（steel thread）等持久对象
 ```mermaid
 xychart-beta
     title "matthewsinclair/intent 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-08"]
+    x-axis ["2026-12-03", "2026-12-09"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-03 26 → 2026-12-08 26（+0）
+2026-12-03 26 → 2026-12-09 26（+0）
 
 
 ---

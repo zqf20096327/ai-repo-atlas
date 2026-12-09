@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/LSTM-Time-Series-Forecasting 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-08 28 → 2026-12-08 28（+0）
+2026-11-10 28 → 2026-12-09 29（+1）
 
 
 ---

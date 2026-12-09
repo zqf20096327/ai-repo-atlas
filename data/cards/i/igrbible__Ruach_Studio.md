@@ -1,10 +1,10 @@
 # igrbible/Ruach_Studio
 
-⭐ 128 · C++ · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
+⭐ 128 · C++ · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护 · 中文 README
 
-**本地运行的 AI 音乐生成工作站，从歌词与风格生成完整歌曲**
+**本地运行的开源 AI 音乐生成工作站，围绕 YuE2 模型提供创作到成片全流程**
 
-围绕开源歌曲模型 YuE2 构建的本地音乐工作站，在自有 NVIDIA GPU 上完成写词、作曲、演唱与渲染，歌曲最高约八分钟。包含八个功能房间：Musician 作曲、Writer 用聊天模型写词、Refiner 提供三十多个节点（人声分离、去噪、响度母带、音转 MIDI）与 DAW、Artist 生成封面、Videographer 生成 MV、Narrator 语音朗读、Librarian 管理每次成品、LoRA Trainer 用自己的歌曲训练模型。乐谱以 ABC 先行生成并可在钢琴卷帘中编辑。需 Linux（Windows 11 与 Apple Silicon Mac 为 beta）、24 GB 显存跑全部功能，不支持 Colab/Kaggle 免费云 GPU。
+在自有 NVIDIA GPU 上本地运行的 AI 音乐生成套件，以 YuE2-RS-FTW-4.6B 为默认模型，通过 yue2.cpp 引擎合成歌曲。八个功能房间覆盖歌词写作（可接云端聊天模型）、乐谱先行与钢琴卷帘编辑、30+ 节点的精修画布与 DAW、封面/视频生成、十二语种朗读、作品库管理与 LoRA 训练。提供安装包与浏览器界面，数据默认不出本机。模型权重为 CC BY-NC 4.0，公司使用需另行取得许可。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- YuE2 先生成 ABC 乐谱再渲染，支持钢琴卷帘编辑与导入 MIDI
-- 30+ 节点的 Refiner 画布与内置 DAW（EQ、压缩、自动化）
-- 用自己的歌曲在站内做 bf16 LoRA 训练，支持多卡
-- OpenAPI 3.1 API 与 MCP server，可接 Claude Code/Claude Desktop
+- 乐谱先行：以 ABC 写出旋律与和弦，可在钢琴卷帘编辑后生成
+- Refiner 提供 30+ 精修节点（分轨、去噪、响度、转 MIDI）与 DAW
+- 支持 LoRA 训练自有歌曲，多卡并行
+- 提供 OpenAPI 3.1 接口与 MCP 服务器接入 Claude Code 等客户端
 
 ## 适用场景
 
-- 在本地 GPU 上从风格和歌词生成完整歌曲
-- 用自己的歌曲训练 LoRA 定制模型音色
-- 生成 stems 后导入 REAPER 等外部 DAW 继续混音
-- 为歌曲生成封面图和 MV
+- 在自己的 GPU 上从歌词生成完整歌曲而不上云
+- 用 LoRA 教模型演唱自己的风格与乐器
+- 对生成结果做分轨精修并导出到 REAPER/DAW 工程
+- 为歌曲生成封面与节拍剪辑的音乐视频
 
 ## 场景标签
 
-`图像生成` `微调` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Ruach Studio — a free, open-source, local AI music generator (an open alternative to SUNO), powered by YuE2-RS-FTW
 > L17: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
-> L13: > **⚠ Not on free cloud GPUs.** Ruach Studio does not run on Google Colab, Kaggle or any free notebook GPU, so don'
+> L62: Around the model there is a whole studio of eight rooms: the **Musician** makes the song, the **Writer** writes it 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "igrbible/Ruach_Studio 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 111 --> 126
-    line [112, 122, 125, 125]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 111 --> 129
+    line [112, 122, 125, 128]
 ```
 
-2026-12-05 112 → 2026-12-08 125（+13）
+2026-12-05 112 → 2026-12-09 128（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `0d1edb1f7324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2f26a0bc036c` · [字段定义](../../DATASET.md)*

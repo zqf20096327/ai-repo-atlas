@@ -47,12 +47,12 @@ SandBase 提供统一 API key 的模型与数据 API 聚合平台：内置 disco
 ```mermaid
 xychart-beta
     title "sandbaseai/sandbase 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-08 6 → 2026-12-08 6（+0）
+2026-11-10 6 → 2026-12-09 6（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ziqipang/LM4VisualEncoding 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 245 --> 248
-    line [246, 247, 247]
+    title "ziqipang/LM4VisualEncoding 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 246 --> 248
+    line [247, 247]
 ```
 
-2026-11-08 246 → 2026-12-08 247（+1）
+2026-11-10 247 → 2026-12-09 247（+0）
 
 
 ---

@@ -44,12 +44,12 @@ coze-dev 维护的 Coze API 官方 JavaScript SDK monorepo，包含四个 npm �
 ```mermaid
 xychart-beta
     title "coze-dev/coze-js 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 293 --> 295
     line [294, 294]
 ```
 
-2026-11-08 294 → 2026-12-08 294（+0）
+2026-11-10 294 → 2026-12-09 294（+0）
 
 
 ---

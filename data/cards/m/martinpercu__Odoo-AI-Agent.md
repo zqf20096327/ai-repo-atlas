@@ -46,12 +46,12 @@ The Odoo Agent 的前端仓库：基于 Next.js 16/React 19/TypeScript/Supabase 
 ```mermaid
 xychart-beta
     title "martinpercu/Odoo-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-08 12 → 2026-12-08 12（+0）
+2026-11-10 12 → 2026-12-09 12（+0）
 
 
 ---

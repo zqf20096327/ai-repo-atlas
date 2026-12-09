@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "georg-jung/FaceAiSharp 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 134 --> 137
-    line [135, 136, 136]
+    title "georg-jung/FaceAiSharp 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 135 --> 137
+    line [136, 136]
 ```
 
-2026-11-08 135 → 2026-12-08 136（+1）
+2026-11-10 136 → 2026-12-09 136（+0）
 
 
 ---

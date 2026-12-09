@@ -2,9 +2,9 @@
 
 ⭐ 246 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dotnet/maui-labs) · [官网](https://dot.net/maui) · 组织维护
 
-**.NET MAUI 实验性工具与包集合，含设备端 AI API**
+**面向 .NET MAUI 开发者的实验性工具与扩展包集合**
 
-dotnet/maui-labs 托管 .NET MAUI 的预发布实验项目，以多个独立 NuGet 包交付：maui CLI（环境诊断、模拟器与设备管理、应用自动化）、Comet MVU UI 框架、DevFlow 测试调试工具（含 MCP server）、AI Extensions 源生成工具绑定、Linux GTK4/macOS AppKit/WPF 三个平台后端、Essentials.AI 设备端聊天与嵌入 API、测试与构建辅助包。官方声明这些包不受 .NET MAUI 支持策略覆盖，API 可能随版本变化。
+微软维护的 .NET MAUI 实验性预发布项目仓库，托管多个可独立发布的产品：maui CLI（环境诊断、设备管理、应用自动化）、Comet MVU UI 框架、DevFlow 测试自动化调试工具包、AI Extensions 源生成工具绑定、Linux GTK4/macOS AppKit/WPF 三个平台后端、Essentials.AI 端侧 AI API、AppProjectReference 构建包与 MAUI Testing 测试框架。仓库同时作为 .NET MAUI 开发 agent skills 的市场。所有包均声明为实验性质，API 可能在版本间变更，不在 .NET MAUI 支持政策覆盖范围内。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ dotnet/maui-labs 托管 .NET MAUI 的预发布实验项目，以多个独立 NuG
 
 ## 能力要点
 
-- maui CLI 提供 maui doctor 诊断、Android SDK/JDK 与模拟器管理
-- DevFlow 提供 UI 检查、自动化、网络监控及供 AI agent 调用的 MCP server
-- Essentials.AI 支持设备端聊天、嵌入与工具调用（Apple Intelligence/Windows AI/Gemini Nano）
-- 提供 Linux GTK4、macOS AppKit、WPF 平台后端
+- maui CLI 提供环境诊断、Android SDK/JDK 管理、模拟器管理与应用自动化
+- DevFlow 提供 UI 检查、截图、网络监控、性能分析及面向 AI agent 的 MCP server
+- Essentials.AI 通过 Microsoft.Extensions.AI 提供 Apple Intelligence/Windows AI/Gemini Nano 端侧聊天、嵌入与工具调用
+- 提供 Linux GTK4、macOS AppKit、WPF 三个额外平台后端
 
 ## 适用场景
 
-- 为 MAUI 应用启用设备端聊天补全与嵌入
-- 通过 CLI 自动化搭建与诊断 MAUI 开发环境
-- 为 .NET Android/iOS 应用做 UI 自动化调试
-- 在 Linux 或原生 AppKit/WPF 桌面运行 MAUI 应用
+- 为 MAUI 应用搭建与管理开发环境（SDK、模拟器、Xcode）
+- 对 MAUI 或纯 .NET 移动/桌面应用做 UI 自动化测试与调试
+- 在 MAUI 应用中接入端侧 AI 聊天与嵌入能力
+- 在 Linux 或非 Catalyst 路径上运行 MAUI 应用
 
 ## 场景标签
 
- · 领域:移动与桌面应用开发工具
+ · 领域:移动/桌面应用开发工具
 
 ## 证据(README 行号)
 
-> L3: Experimental packages and tooling for .NET MAUI. This repository hosts pre-release projects that are in active devel
+> L1: # .NET MAUI Labs
 > L21: |Essentials.AI|On-device AI APIs for chat completion, embeddings, and tool calling in MAUI apps.|
-> L78: - **MCP server** for AI agent integration (via `maui devflow mcp`)
+> L34: - **DevFlow app automation** (`maui devflow`) — visual tree inspection, element interaction, screenshots, WebView/C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dotnet/maui-labs 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 234 --> 246
-    line [235, 236, 237, 238, 239, 240, 242, 243, 244, 243, 244, 245, 245]
+    title "dotnet/maui-labs 星数(近 12 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 235 --> 247
+    line [236, 237, 238, 239, 240, 242, 243, 244, 243, 244, 245, 246]
 ```
 
-2026-11-08 235 → 2026-12-08 245（+10）
+2026-11-10 236 → 2026-12-09 246（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5ac7b708b49d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `261ce2119d3a` · [字段定义](../../DATASET.md)*

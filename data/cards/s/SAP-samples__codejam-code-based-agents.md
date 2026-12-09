@@ -46,12 +46,12 @@ SAP Developer Advocates 维护的 CodeJam 培训材料仓库：指导学员用 P
 ```mermaid
 xychart-beta
     title "SAP-samples/codejam-code-based-agents 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-12-02", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-19", "2026-12-02", "2026-12-09"]
     y-axis "stars" 68 --> 72
     line [69, 70, 71, 71]
 ```
 
-2026-11-08 69 → 2026-12-08 71（+2）
+2026-11-10 69 → 2026-12-09 71（+2）
 
 
 ---

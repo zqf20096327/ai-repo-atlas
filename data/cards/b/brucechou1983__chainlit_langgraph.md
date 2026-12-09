@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brucechou1983/chainlit_langgraph 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 96 --> 98
-    line [97, 97]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 96 --> 99
+    line [97, 98]
 ```
 
-2026-11-08 97 → 2026-12-08 97（+0）
+2026-11-10 97 → 2026-12-09 98（+1）
 
 
 ---

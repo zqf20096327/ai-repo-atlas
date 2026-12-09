@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rpita623/Movie-Recommendation-System-using-R_Project 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-08 45 → 2026-12-08 45（+0）
+2026-11-10 45 → 2026-12-09 45（+0）
 
 
 ---

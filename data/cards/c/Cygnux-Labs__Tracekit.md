@@ -2,9 +2,9 @@
 
 ⭐ 1,014 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Cygnux-Labs/Tracekit) · [官网](https://cygnuxlabs.com/tracekit) · 组织维护
 
-**为 AI agent 提供工具调用前审计与防篡改签名记录的安全层**
+**给 AI agent 工具调用做防篡改审计与策略拦截的记录器**
 
-Tracekit 嵌入 agent 的工具调用路径，在每次调用执行前做允许/拒绝/人工审批判定，并由 agent 无法触及的 signer 进程将调用、决策与结果签名进 append-only 哈希链。每次运行导出为 .tkb 文件，任何人在离线或浏览器中即可验证，篡改会在具体记录处标记 TAMPERED。设计参照 Certificate Transparency，含独立 witness 联签。以 Python/TypeScript/Go 验证器与 SDK 提供，MIT 许可，可自托管；集成覆盖 43 个 agent 与框架，其中部分标注为实验性。
+Tracekit 以工具调用路径中的旁路进程工作：每次工具调用前按策略允许、拒绝或转人工审批，调用、决策与结果由 agent 触不到的签名进程写入哈希链式只追加日志，每次运行导出为一个 .tkb 文件供任何人离线（含浏览器）验证，篡改会定位到具体事件记录。机制参照 Certificate Transparency，由独立 witness 联签；内置 shell、文件、SQL、HTTP、邮件、支付等策略包，映射 EU AI Act、ISO/IEC 42001 等合规框架。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Tracekit 嵌入 agent 的工具调用路径，在每次调用执行前做允许/
 
 ## 能力要点
 
-- 工具调用前策略门控：allow/deny/人工审批，审批绑定精确参数
-- agent 不可触及的 signer 生成防篡改哈希链日志，丢失事件成为签名间隙
-- .tkb 导出文件支持离线与浏览器内验证，定位到被篡改的具体记录
-- 兼容 LangChain/LangGraph、OpenAI Agents SDK、MCP、Claude Code 等多框架
+- 每次工具调用运行前拦截：允许、拒绝或绑定精确参数的人工审批
+- 签名进程与 agent 隔离，丢失事件以签名缺口形式呈现
+- .tkb 文件支持离线验证，输出 VERIFIED 或定位篡改事件
+- 支持 43 种 agent 与框架接入，Python/TypeScript/Go 验证器
 
 ## 适用场景
 
-- 把 agent 接入生产数据库、邮件、支付前设策略门与人工审批
-- 向企业客户交付每次运行的离线可验证记录
-- 审计编码 agent 过去一周执行过哪些危险命令
+- 开发者在自动运行编码 agent 后核对其改动过哪些文件与命令
+- 将 agent 上线到数据库、邮件、支付等真实系统前拦截危险调用
+- 向企业客户交付可由客户自行离线核验的 agent 行为凭证
+- 审计/安全团队建立统一控制点与事故复盘证据链
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ Tracekit 嵌入 agent 的工具调用路径，在每次调用执行前做允许/
 ## 证据(README 行号)
 
 > L36: Tracekit sits in the tool-call path, the way a flight recorder sits in a plane:
-> L40: |**Stop**|Checks every tool call *before it runs*: allow, deny, or hold it for a person. An approval covers exactly
-> L135:  Works with Claude Code, Codex CLI, Cursor and Gemini CLI; the Python and TypeScript SDKs; the OpenAI Agents SDK, 
+> L150: `tracekit.instrument()` starts a dev signer (or reuses the running one) and gates and records every tool and model
+> L155:  Works with Claude Code, Codex CLI, Cursor and Gemini CLI; the Python and TypeScript SDKs; the OpenAI Agents SDK, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Cygnux-Labs/Tracekit 星数(近 25 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 561 --> 1065
-    line [603, 605, 646, 687, 726, 727, 728, 772, 734, 760, 799, 841, 837, 914, 917, 921, 932, 977, 983, 1020, 1023, 1022, 1019, 1018, 1018]
+    title "Cygnux-Labs/Tracekit 星数(近 24 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 564 --> 1064
+    line [605, 646, 687, 726, 727, 728, 772, 734, 760, 799, 841, 837, 914, 917, 921, 932, 977, 983, 1020, 1023, 1022, 1019, 1018, 1014]
 ```
 
-2026-11-08 603 → 2026-12-08 1,018（+415）
+2026-11-10 605 → 2026-12-09 1,014（+409）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `da3f39a436ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `b6ed2b975c9f` · [字段定义](../../DATASET.md)*

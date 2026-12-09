@@ -46,12 +46,12 @@ Microsoft 维护的 VS Code 预览扩展（Copilot Vision Preview），在聊天
 ```mermaid
 xychart-beta
     title "microsoft/vscode-copilot-vision 星数(近 2 点)"
-    x-axis ["2026-11-07", "2026-12-08"]
+    x-axis ["2026-11-08", "2026-12-09"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-07 78 → 2026-12-08 78（+0）
+2026-11-08 78 → 2026-12-09 78（+0）
 
 
 ---

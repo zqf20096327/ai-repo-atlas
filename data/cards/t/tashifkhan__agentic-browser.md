@@ -45,12 +45,12 @@ WXT 浏览器扩展客户端加 Python FastAPI MCP 服务器后端的 monorepo�
 ```mermaid
 xychart-beta
     title "tashifkhan/agentic-browser 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

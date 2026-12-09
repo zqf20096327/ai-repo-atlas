@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vvkmnn/claude-historian-mcp 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 178 --> 181
-    line [179, 180, 180]
+    title "Vvkmnn/claude-historian-mcp 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 179 --> 181
+    line [180, 180]
 ```
 
-2026-11-08 179 → 2026-12-08 180（+1）
+2026-11-10 180 → 2026-12-09 180（+0）
 
 
 ---

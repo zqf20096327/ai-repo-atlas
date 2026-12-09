@@ -46,12 +46,12 @@ pi-prompt-suggester 是 pi coding agent 的扩展：在每次 assistant 回答�
 ```mermaid
 xychart-beta
     title "guwidoe/pi-prompt-suggester 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-08 54 → 2026-12-08 54（+0）
+2026-11-10 54 → 2026-12-09 54（+0）
 
 
 ---

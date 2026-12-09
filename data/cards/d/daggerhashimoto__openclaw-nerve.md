@@ -2,9 +2,9 @@
 
 ⭐ 871 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**OpenClaw 的实时 Web 驾驶舱：语音、看板与多 Agent 控制**
+**为 OpenClaw 提供浏览器端控制台：语音、看板、会话与用量管理**
 
-Nerve 是部署在 OpenClaw 网关之前的浏览器端控制面，提供多 Agent 管理（每 Agent 独立工作区、记忆与技能）、推到谈话/唤醒词语音输入、本地 Whisper 转写、多种 TTS、看板任务委派、cron 会话化运行、文件浏览与在线编辑、token 用量与成本观测。默认绑定 127.0.0.1，需 Node.js 22+ 与 OpenClaw 网关，支持本地/混合/云/Tailscale 四种部署模式，以 install.sh 一键脚本或 git clone 手动安装。
+面向 OpenClaw 用户的 Web 控制台，部署于网关之前（默认端口 3080），将多个 agent 的操作集中到一个界面：Desk 待办视图、会话树与子 agent、kanban 任务板与审批流、cron 调度、工作区文件浏览与编辑、本地 Whisper 语音转录与多 TTS、图表/diff/地图等富输出渲染，以及 token 用量与成本跟踪。支持本地/混合/云/Tailscale 四种部署模式，默认绑定 127.0.0.1，可开启密码认证。依赖 Node.js 22+、git 与 OpenClaw 网关。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Nerve 是部署在 OpenClaw 网关之前的浏览器端控制面，提供多 Age
 
 ## 能力要点
 
-- 多 Agent 舰队控制：统一控制面切换工作区、会话树与子 Agent
-- 语音内置：推到谈话、唤醒词、本地 Whisper 转写、四种 TTS
-- 看板工作流与提案收件箱，Agent 建议任务待人工审批
-- 用量可观测：按 provider 统计花费、计划限额与上下文压力
+- 多 agent 集群控制面：工作区、记忆、身份、技能按 agent 隔离
+- 本地 Whisper 转录与四个 TTS 提供商的语音交互
+- kanban 任务板、子 agent 会话树与审批/提案收件箱
+- token 用量、成本与上下文压力跟踪
 
 ## 适用场景
 
-- 从手机或浏览器集中操控多个 OpenClaw Agent
-- 用看板给 Agent 派活并审批其提交的结果
-- 通过语音与 Agent 对话并追踪 token 成本
+- 在一个界面管理并监督多个 OpenClaw agent 的运行
+- 通过看板把任务派发给 agent 并审批产出
+- 用语音与 agent 对话并查看富媒体回复
+- 跟踪长任务的 token 花费与上下文压力
 
 ## 场景标签
 
-`多智能体` `LLM 可观测性` `语音 Agent` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 运维界面
 
 ## 证据(README 行号)
 
-> L164: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
-> L174: OpenClaw remains the engine. Nerve gives it a cockpit.
+> L167: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L177: OpenClaw remains the engine. Nerve gives it a cockpit.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "daggerhashimoto/openclaw-nerve 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-08"]
+    title "daggerhashimoto/openclaw-nerve 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
     y-axis "stars" 870 --> 875
-    line [873, 874, 873, 872, 871, 872, 871, 872, 872]
+    line [874, 873, 872, 871, 872, 871, 872, 871]
 ```
 
-2026-11-08 873 → 2026-12-08 872（-1）
+2026-11-10 874 → 2026-12-09 871（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ba6b526c6df9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8f3a79537ca8` · [字段定义](../../DATASET.md)*

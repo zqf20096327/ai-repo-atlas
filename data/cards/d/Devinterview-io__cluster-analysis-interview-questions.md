@@ -45,12 +45,12 @@ Devinterview.io 维护的机器学习面试准备知识库中的一个专题：�
 ```mermaid
 xychart-beta
     title "Devinterview-io/cluster-analysis-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-08 14 → 2026-12-08 14（+0）
+2026-11-10 14 → 2026-12-09 14（+0）
 
 
 ---

@@ -46,12 +46,12 @@ KiCad 的 Model Context Protocol 服务器：提供 109 个工具覆盖原理图
 ```mermaid
 xychart-beta
     title "ProductOfAmerica/mcp-server-kicad 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-29", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-08 16 → 2026-12-08 15（-1）
+2026-11-10 16 → 2026-12-09 15（-1）
 
 
 ---

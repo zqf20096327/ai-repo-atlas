@@ -2,9 +2,9 @@
 
 ⭐ 223 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/WildlifeDatasets/wildlife-datasets) · [官网](https://wildlifedatasets.github.io/wildlife-datasets/) · 组织维护
 
-**野生动物个体重识别数据集工具包：63 个数据集聚合与处理**
+**野生动物个体重识别数据集工具包：63 个数据集统一格式**
 
-面向野生动物个体重识别（Re-ID）研究的开源工具包，核心功能包括：收录 63 个公开数据集与 3 个元数据集的概览、批量下载与统一格式转换工具、标签修正，并可与 WildlifeTools 协同训练 MegaDescriptor/WildFusion 等重识别模型。支持对有标签数据库做图像分类、对无标签数据库做个体聚类。以 Python 包形式提供（pip 安装），附带 Jupyter notebook 示例。许可为 AGPL-3.0，另提供商业许可联系方式。
+面向野生动物个体重识别（Re-ID）的开源工具包，核心是数据集 zoo：汇总 63 个公开数据集与 3 个元数据集，提供批量下载与统一格式转换、标签修正、数据集划分与评估指标等工具。与姊妹项目 WildlifeTools 配合训练重识别模型（如 MegaDescriptor）。以 Python 包发布，pip 一行安装，含 Jupyter 示例；AGPL-3.0 许可，商业闭源使用需另行联系获取商业许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 63 个野生动物 Re-ID 公开数据集与 3 个元数据集的统一概览
-- 批量下载、统一格式转换与错误标签修正工具
-- 与 WildlifeTools 协同，用于训练 MegaDescriptor/WildFusion 模型
-- 支持数据集划分、批量加载与评估指标等附加功能
+- 汇总 63 个公开野生动物重识别数据集与 3 个元数据集
+- 批量下载并转换为统一格式，可修正错误标签
+- 提供数据集划分、评估指标等附加功能
+- 与 WildlifeTools 协同训练重识别模型
 
 ## 适用场景
 
-- 查找和比较野生动物个体重识别数据集
-- 批量下载并将数据集转换为统一格式用于训练
-- 对有标签图像库做个体分类、无标签库做个体聚类
+- 为野生动物个体识别方法开发获取和准备基准数据集
+- 在已标注数据库中对新图片分类个体
+- 在未标注数据库中对个体做聚类
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9:  Pipeline for wildlife re-identification including dataset zoo, training tools and trained models. Usage includes cl
+> L24: The aim of the project is to provide a comprehensive overview of datasets for wildlife individual re-identification
 > L26: - overview of 63 publicly available wildlife re-identification datasets and 3 metadatasets.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "WildlifeDatasets/wildlife-datasets 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-08"]
-    y-axis "stars" 215 --> 224
-    line [216, 217, 218, 219, 220, 221, 222, 223, 223]
+    title "WildlifeDatasets/wildlife-datasets 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09"]
+    y-axis "stars" 216 --> 224
+    line [217, 218, 219, 220, 221, 222, 223, 223]
 ```
 
-2026-11-08 216 → 2026-12-08 223（+7）
+2026-11-10 217 → 2026-12-09 223（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `5cc60b1e5f35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c6b4931c0760` · [字段定义](../../DATASET.md)*

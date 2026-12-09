@@ -43,13 +43,13 @@ OpenVoiceOS 项目维护的 64 位精简 Linux 发行版构建工程：以 Linux
 
 ```mermaid
 xychart-beta
-    title "OpenVoiceOS/ovos-buildroot 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-08"]
+    title "OpenVoiceOS/ovos-buildroot 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
     y-axis "stars" 282 --> 285
-    line [283, 284, 283, 283]
+    line [284, 283, 283]
 ```
 
-2026-11-08 283 → 2026-12-08 283（+0）
+2026-11-10 284 → 2026-12-09 283（-1）
 
 
 ---

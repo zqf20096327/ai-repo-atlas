@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shootthesound/comfyUI-LongLook 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 166 --> 169
-    line [168, 167, 167]
+    title "shootthesound/comfyUI-LongLook 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 166 --> 168
+    line [167, 167]
 ```
 
-2026-11-08 168 → 2026-12-08 167（-1）
+2026-11-10 167 → 2026-12-09 167（+0）
 
 
 ---

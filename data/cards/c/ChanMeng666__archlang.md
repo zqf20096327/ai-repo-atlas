@@ -2,9 +2,9 @@
 
 ⭐ 323 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
-**把户型图当代码写的 DSL，AI 生成源码并编译出图纸**
+**让 AI 编写 DSL 源码并编译出带尺寸户型图的开源工具**
 
-ArchLang 是一个 MIT 开源的户型领域专用语言（DSL），将 `.arch` 文本源码编译为带尺寸标注的 SVG/DXF/PDF/PNG 图纸，并做 lint 与几何校验（如房间可达性、开洞是否落墙），错误带代码与修复建议；同文本逐字节可复现，`impact` 可显示改动影响范围。设计为 LLM 可写：提供给编码 agent 的 skills、MCP 服务器（本地与托管）、ChatGPT 应用与浏览器 Playground。限制：不做 BIM/IFFC、不输出报建图、不读图像。
+ArchLang 是一个开源（MIT）的户型图 DSL，编译器把 .arch 文本源码编译为 SVG/DXF/PDF/PNG，并做 lint 与几何校验：房间面积与可达性为计算结果，错误以错误码与修复建议形式返回，同一文本输出逐字节一致的图纸。提供 playground、npm 包、VS Code 扩展、MCP 服务器与 ChatGPT 应用等入口；文档面向 agent 提供 context 命令。限制：核心仅平面图，不含 BIM/IFC、非报批图纸，不读取图像。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ArchLang 是一个 MIT 开源的户型领域专用语言（DSL），将 `.arch` 
 
 ## 能力要点
 
-- `.arch` 文本编译为 SVG/DXF/PDF/PNG，逐字节可复现
-- 几何校验与 lint：不可达房间、脱墙开洞报错并给修复建议
-- 提供 MCP 服务器、agent skills 与 `context` 命令供 AI 写源码
-- 独立 archlang-3d 包从同一源文件挤出 3D 预览并做一致性检查
+- .arch 源码编译为 SVG/DXF/PDF/PNG 图纸
+- lint 与几何校验：可达性、面积计算，错误带错误码与修复建议
+- impact --lock 显示修改影响范围，输出可 diff 可复现
+- 提供 MCP 服务器、skills 安装与同源 3D 预览包 archlang-3d
 
 ## 适用场景
 
-- 让编码 agent 根据文字需求生成带尺寸的户型图
-- 改动一个数字后精确重绘并验证其余部分未变
-- 在浏览器 Playground 中浏览示例户型并即时编辑
+- 用编码 agent 从文字需求生成带尺寸的户型平面图
+- 以文本管理户型设计并纳入版本控制与 diff
+- 在浏览器 playground 中修改数字即时重绘平面图
+- 校验户型图纸中房间连通性与开门位置错误
 
 ## 场景标签
 
@@ -39,19 +40,20 @@ ArchLang 是一个 MIT 开源的户型领域专用语言（DSL），将 `.arch` 
 
 > L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
 > L24: Or add the MCP server: `claude mcp add --transport http archlang https://mcp.archlang.uk/mcp` (locally, `claude mcp
+> L82:  ArchCanvas is a hosted app built on ArchLang. Maintained by Chan Meng, a single maintainer; written with AI coding
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ChanMeng666/archlang 星数(近 23 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 6 --> 339
-    line [33, 34, 35, 36, 38, 64, 81, 83, 86, 88, 89, 90, 91, 92, 95, 96, 101, 116, 154, 286, 302, 312, 312]
+    title "ChanMeng666/archlang 星数(近 22 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 6 --> 351
+    line [34, 35, 36, 38, 64, 81, 83, 86, 88, 89, 90, 91, 92, 95, 96, 101, 116, 154, 286, 302, 312, 323]
 ```
 
-2026-11-08 33 → 2026-12-08 312（+279）
+2026-11-10 34 → 2026-12-09 323（+289）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d0adcf71da35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `61ddb9c6282f` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Second State 维护的 EchoKit 语音设备固件，面向 ESP32-S3（xtensa-esp
 ```mermaid
 xychart-beta
     title "second-state/echokit_box 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
     y-axis "stars" 217 --> 220
     line [218, 219, 219]
 ```
 
-2026-11-08 218 → 2026-12-08 219（+1）
+2026-11-10 218 → 2026-12-09 219（+1）
 
 
 ---

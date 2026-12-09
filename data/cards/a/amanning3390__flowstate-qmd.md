@@ -46,12 +46,12 @@ Hermes 2026 黑客松作品，基于 QMD：把本地 markdown 知识（文档/AD
 ```mermaid
 xychart-beta
     title "amanning3390/flowstate-qmd 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-08 52 → 2026-12-08 52（+0）
+2026-11-10 52 → 2026-12-09 52（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohammad-ghaderi/cat-dog-asm-cnn 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-27", "2026-12-08"]
-    y-axis "stars" 178 --> 182
-    line [179, 180, 181, 181]
+    title "mohammad-ghaderi/cat-dog-asm-cnn 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    y-axis "stars" 179 --> 182
+    line [180, 181, 181]
 ```
 
-2026-11-08 179 → 2026-12-08 181（+2）
+2026-11-10 180 → 2026-12-09 181（+1）
 
 
 ---

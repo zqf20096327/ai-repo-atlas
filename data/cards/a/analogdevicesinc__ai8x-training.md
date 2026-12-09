@@ -45,12 +45,12 @@ Analog Devices 维护的深度学习模型训练仓库，面向 MAX78000/MAX7800
 ```mermaid
 xychart-beta
     title "analogdevicesinc/ai8x-training 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-08 117 → 2026-12-08 117（+0）
+2026-11-10 117 → 2026-12-09 117（+0）
 
 
 ---

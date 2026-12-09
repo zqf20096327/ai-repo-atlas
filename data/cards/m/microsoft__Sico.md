@@ -2,9 +2,9 @@
 
 ⭐ 308 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
 
-**企业 Digital Worker 平台：构建、管理与持续演进 AI 劳动单元**
+**企业数字员工平台：构建、管理并与人协同演进 AI 劳动单元**
 
-微软开源的平台，用于构建、管理和演进 Digital Worker——与人类操作员在生产任务中共同演进的 AI 执行单元。采用 Cortex（推理）/ Action（执行）/ Memory（记忆）架构，通过执行、演进、评估三个循环组织工作：执行循环产生带追踪的沙箱运行轨迹，演进循环以 Reflector→Curator 管道蒸馏为 Playbook 注入后续运行。支持多租户、RBAC、经验学习与沙箱（Android 模拟器/Linux 工作站）。技术栈为 Go 后端 + Python 核心 + React 前端，提供 Docker Compose 与 Kubernetes 部署方式。面向 BPO 服务商、企业与领域开发者。
+微软开源的 Digital Worker 平台，将 AI 劳动单元定义为 Cortex（LLM 推理）/Action（技能、工作流、沙箱工具）/Memory（经验与知识）三层结构，通过执行、演进、评估三环与人类 Operator 形成 Co-Evolution 循环：任务轨迹经 Reflector→Curator 蒸馏为 Playbook 注入下次运行，亦可回灌模型训练。面向 BPO、企业流程自动化与领域 AI worker 开发者，角色分为 Employer/Operator/Developer/Digital Worker。部署依赖 Docker，支持 Compose 与 Kind+Helm。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Cortex/Action/Memory 三层架构的 Digital Worker 能力单元
-- Reflector→Curator 经验学习管道，Playbook 免训练注入下次运行
-- LLM Hub 统一接入 OpenAI/Azure/Anthropic/Gemini/OpenRouter 等
-- 沙箱系统（Android 模拟器与 Linux 工作站）带实时视图与操作轨迹
+- Cortex/Action/Memory 结构化架构与三层执行-演进-评估循环
+- Experience Learning：任务轨迹蒸馏为 Playbook 无需重训即可注入运行
+- LLM Hub 适配 OpenAI/Azure/Anthropic/Gemini/OpenRouter 等多种后端
+- Android 模拟器与 Linux 工作站沙箱，带步骤级轨迹与可回放运行
 
 ## 适用场景
 
-- 为 BPO 客户构建并运营 AI 工作团队
-- 将客户支持、内容审核等流程交给 Digital Worker 持续执行
-- 在操作员监督下让 agent 从真实任务中积累经验
+- 为 BPO 客户搭建可长期运行的 AI 工作队伍
+- 企业用 Digital Worker 承接黑盒测试、数据处理、客服等流程
+- 开发者基于沙箱与技能体系构建领域 AI worker
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L29: Sico — Symbiotic Intelligence for CO-evolution— is an open-source platform for building, managing, and evolving **D
-> L122: - **LLM Hub**: unified model runtime with adapters for OpenAI, Azure OpenAI, Anthropic, Gemini, OpenRouter, OpenAI
-> L129: - **Deployable everywhere**: Docker Compose for local dev, Kind + Helm for local Kubernetes, Helm charts for produ
+> L110: - **Core**: agent reasoning, tool execution, LLM orchestration, experience accumulation.
+> L121: - **Multi-service platform**: Go backend, Python core, React frontend, communicating over gRPC and a bidirectional
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/Sico 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 283 --> 298
-    line [284, 287, 291, 297, 297]
+    x-axis ["2026-11-10", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 282 --> 310
+    line [284, 287, 291, 297, 308]
 ```
 
-2026-11-08 284 → 2026-12-08 297（+13）
+2026-11-10 284 → 2026-12-09 308（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e15cf59e5a88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ae8f4fef7312` · [字段定义](../../DATASET.md)*

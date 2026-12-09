@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "boykopovar/aiodeepseek 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 17 --> 21
-    line [18, 20, 20]
+    title "boykopovar/aiodeepseek 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-08 18 → 2026-12-08 20（+2）
+2026-11-10 20 → 2026-12-09 20（+0）
 
 
 ---

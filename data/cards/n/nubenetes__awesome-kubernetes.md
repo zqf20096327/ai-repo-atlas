@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**云原生与 Kubernetes 资源策展档案（21,000+ 链接）**
+**自 2018 年维护的 Kubernetes 与云原生/AI 资源策展档案**
 
-自 2018 年起持续维护的 Kubernetes、云原生与 Agentic AI 生态参考资源策展清单。V1 档案按 162 个类别收录 18,600+ 链接；V2 门户使用 Python agentic 引擎（Google Gemini、MCP）做 AI 打分、去重、健康检查与链接抢救，由 GitHub Actions 定时编排，输出 MkDocs Material 静态站点并配 YouTube 短视频系列。面向工程师做技术资料检索与选型参考，本身不安装运行。
+一个覆盖 Kubernetes、云原生与 Agentic AI 生态的策展型清单仓库，收录 21,786+ 技术链接，分布于 193 个 Markdown 页面与 162+ 个专题分类。采用双版本结构：V1 详尽档案与 V2 经 AI 评分（Impact ≥ 3.5）筛选的精选门户；自 2026 年起由 Python 3.11 编写的 agentic 引擎（基于 Google Gemini 与 MCP）通过 GitHub Actions 自动抓取、评分、分类与链接健康检查。内容以英文为主，另含西班牙语等翻译资源与 YouTube 系列短视频。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- V1 档案 18,600+ 链接覆盖 162 个专项类别
-- V2 agentic 引擎自动打分（Impact ≥ 3.5）、去重并监测链接健康度
-- 基于 Google Gemini 与 MCP 的自动化策展管线（GitHub Actions 编排）
-- 附 Gemini NotebookLM 合成的技术短视频系列与多语言字幕
+- 21,786+ 条技术链接，覆盖 162+ 专题分类，Kubernetes 相关占 2,000+ 条
+- V1 详尽档案与 V2 AI 评分精选门户的双版本结构
+- 基于 Google Gemini 与 MCP 的自动策展引擎，由 GitHub Actions 调度运行
+- 自动化的链接健康检查、许可合规监控与失效资源抢救流程
 
 ## 适用场景
 
-- 查找 Kubernetes、GitOps、DevSecOps 等云原生主题的参考资料
-- 按 AI 评分浏览经筛选的云原生工具清单
-- 了解云原生生态各主题的资源分布与历史脉络
+- 查找 Kubernetes 与云原生领域各专题的学习与参考资料
+- 按类别浏览 AWS/Azure/GCP 等云平台的工具与实践资源
+- 跟踪 AI Agents、MCP 等新兴方向的生态资源
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|18,600+ links across 162 specialized ca
+> L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
 > L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nubenetes/awesome-kubernetes 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-08"]
+    title "nubenetes/awesome-kubernetes 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-09"]
     y-axis "stars" 674 --> 678
-    line [675, 676, 675, 676, 677, 677]
+    line [676, 675, 676, 677, 677]
 ```
 
-2026-11-08 675 → 2026-12-08 677（+2）
+2026-11-10 676 → 2026-12-09 677（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b7e8b6efeb5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `9f538020d611` · [字段定义](../../DATASET.md)*

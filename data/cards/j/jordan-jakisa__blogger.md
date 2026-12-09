@@ -45,12 +45,12 @@ Python 脚本加 Streamlit 界面的博客写作 agent：按关键词调用 Duck
 ```mermaid
 xychart-beta
     title "jordan-jakisa/blogger 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-08 84 → 2026-12-08 84（+0）
+2026-11-10 84 → 2026-12-09 84（+0）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 124 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pddamq/ReelFlow) · 个人维护 · 中文 README
 
-**给短视频创作者的本地化 AI 视频解析、切片与多平台发布工具**
+**给内容创作者的抖音官方 CLI 可视化工作台与本地 AI 短视频工厂**
 
-自托管的本地 WebUI 应用，覆盖从视频链接/本地文件解析、字幕提取（faster-whisper，自动 CUDA/CPU 回退）、爆款钩子分析与脚本改写、直播录制与 9:16 竖屏切片，到多平台定时发布的完整流程；同时内置 8 个 MCP 工具供 Claude Desktop/Cursor 等 agent 客户端编排调用。无付费 API key 也可用 FFmpeg 与启发式分析运行演示流水线；平台账号经浏览器扫码或抖音官方 OpenAPI v2 发布。
+将字节跳动官方 douyin-open-cli 封装为 Vue 3 本地图形工作台，提供扫码登录、逐字稿提取、评论管理、写操作 --dry-run 安全预览等 CLI 增强功能；结合 LLM 做爆款脚本拆解与重写，用 FFmpeg 做直播 9:16 高光切片，并经 OpenAPI 或 Playwright 向 6 个平台分发。数据、凭据与 SQLite 均留在本地。提供 11 个 MCP 工具供 Claude Desktop、Cursor 等 agent 客户端调用。需 Python 3.10+、Node.js 20+、FFmpeg，用户需自行遵守平台条款。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 视频字幕提取与爆款度 5 轴评分、3 个改写脚本、SRT 编辑器
-- 直播录制后按弹幕峰值切出 9:16 竖屏片段（可烧录字幕）
-- 内置 MCP Server，8 个工具供 Claude Desktop/Cursor/Dify/n8n 调用
-- 浏览器扫码 + 抖音官方 OpenAPI v2 双通道发布与定时队列
+- 封装官方 douyin-open-cli：扫码登录、逐字稿提取、写操作默认 --dry-run 安全模式
+- 逐字稿接 LLM（DeepSeek/Qwen/OpenAI/本地 Ollama）生成爆款拆解与 3 个改写脚本
+- FFmpeg 工作室：直播捕获、弹幕峰值检测、9:16 竖屏切片
+- 11 个原生 MCP 工具，可接入 Claude Desktop / Cursor / Windsurf / Dify / n8n
 
 ## 适用场景
 
-- 粘贴爆款视频链接，拆解开头 3 秒钩子并生成改写脚本
-- 录制直播并自动切出竖屏高光片段发布到多个平台
-- 通过 AI agent 一句话完成解析—转录—切片—排期全流程
-- 一个人管理 6 个平台的账号绑定与定时发布
+- 为抖音个人号做零终端操作的扫码发布与内容管理
+- 把直播录像自动切成 9:16 高光竖屏短片
+- 用逐字稿驱动 AI 拆解爆款脚本并生成改写版本
+- 通过 MCP 把抖音 CLI 能力接入 Claude/Cursor 工作流
 
 ## 场景标签
 
-`语音识别` `视频生成` · 领域:内容生成
+`浏览器自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L19: In plain English: **ReelFlow is a free, self-hosted AI short-video factory that runs directly on your PC or home NA
-> L23: **ReelFlow unifies the entire pipeline into one sleek local WebUI — plus a native MCP Server for AI Agents:**
-> L67: 1. **Viral Breakdown & Script Rewriting**: Paste a video link or upload an MP4 → extract timestamped subtitles (edi
+> L23: **ReelFlow wraps the official `douyin-open-cli` inside a modern dark Vue 3 studio + FFmpeg/LLM pipeline + 11-tool M
+> L25: - **Full Content Creation Loop**: Official transcript → DeepSeek / Qwen / OpenAI / local Ollama **Golden 3s Viral D
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pddamq/ReelFlow 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 31 --> 111
-    line [37, 64, 105, 105]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 29 --> 132
+    line [37, 64, 105, 124]
 ```
 
-2026-12-05 37 → 2026-12-08 105（+68）
+2026-12-05 37 → 2026-12-09 124（+87）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `fdb801228828` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e41b5119be19` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ BXMax 社区维护的 AI agent 基准评测：给各参赛的"应用+模型+技�
 ```mermaid
 xychart-beta
     title "bxmaximum/bitrix_ai_challenge 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-08 37 → 2026-12-08 37（+0）
+2026-11-10 37 → 2026-12-09 37（+0）
 
 
 ---

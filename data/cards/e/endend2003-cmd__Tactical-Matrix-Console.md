@@ -45,12 +45,12 @@ Sovereign Core 是分布式决策仿真的指挥控制平台：提供后端仿�
 ```mermaid
 xychart-beta
     title "endend2003-cmd/Tactical-Matrix-Console 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 117 --> 119
     line [118, 118]
 ```
 
-2026-11-08 118 → 2026-12-08 118（+0）
+2026-11-10 118 → 2026-12-09 118（+0）
 
 
 ---

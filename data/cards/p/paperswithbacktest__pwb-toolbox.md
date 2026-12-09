@@ -45,13 +45,13 @@ paperswithbacktest Python 包，为系统性交易策略开发提供数据加载
 
 ```mermaid
 xychart-beta
-    title "paperswithbacktest/pwb-toolbox 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02", "2026-12-07", "2026-12-08"]
-    y-axis "stars" 81 --> 87
-    line [82, 83, 84, 83, 86, 86]
+    title "paperswithbacktest/pwb-toolbox 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-12-02", "2026-12-07", "2026-12-09"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 83, 86, 86]
 ```
 
-2026-11-08 82 → 2026-12-08 86（+4）
+2026-11-10 83 → 2026-12-09 86（+3）
 
 
 ---

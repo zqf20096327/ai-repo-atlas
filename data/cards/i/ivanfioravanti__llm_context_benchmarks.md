@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivanfioravanti/llm_context_benchmarks 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 105 --> 109
-    line [106, 107, 108, 108]
+    title "ivanfioravanti/llm_context_benchmarks 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 106 --> 109
+    line [107, 108, 108]
 ```
 
-2026-11-08 106 → 2026-12-08 108（+2）
+2026-11-10 107 → 2026-12-09 108（+1）
 
 
 ---

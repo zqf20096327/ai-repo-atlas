@@ -2,9 +2,9 @@
 
 ⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
 
-**面向开发团队的 GitHub issue 自动转 PR 的 AI 编码流水线**
+**用 Claude Code 把 GitHub issue 自主变成已合并 PR 的流水线**
 
-ForgeDock 把 GitHub issue 交给编码 agent 处理并产出可合并的 PR，每条 issue 一条 lane，可并行编排；构建-检查-评审-合并四阶段由引擎而非模型决策，脚本做确定性检查，模型只做判断。所有状态、决策与遥测以结构化评论和标签记录在 GitHub 上，可用 forgedock audit 只读审计任意仓库的 agent 行为，报告自我生成比率 m 与成本指标。运行依赖 Claude Code 订阅或 API key、GitHub CLI 与 Node.js ≥ 18。核心为 AGPL-3.0，商业许可另行提供。
+ForgeDock 是一个编排层：每条 GitHub issue 进入一个 lane，由 builder 写改动、确定性检查（测试/lint/CI）、独立 review、最后合并，多个 lane 可并行；全部状态以结构化评论和标签记录在 GitHub 上，作为共享记忆支持事后审计与断点恢复。运行时基于 Claude Code，OpenCode 有对等支持但有限制；需 GitHub CLI 与 Node.js ≥18，费用走用户自己的 Claude 账户。另提供只读的 `forgedock audit`，可在任意仓库统计 agent 自生成比率 m 等指标。核心为 AGPL-3.0，专有使用需商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ForgeDock 把 GitHub issue 交给编码 agent 处理并产出可合并的 PR，�
 
 ## 能力要点
 
-- issue 进、PR 出的多 lane 并行流水线，状态以 GitHub 为唯一记录
-- forgedock audit 只读审计任意仓库：自我生成比率 m、issue 来源、AI 评审足迹
-- 确定性检查先于模型判断执行，PR 自身 diff 的缺陷在同 PR 内修复
-- orchestrate 按 issue 的 Depends-on 依赖调度 lane 并可在重启后恢复
+- issue 进、PR 出：一条 lane 覆盖 build/check/review/merge 四步
+- GitHub 作为唯一记录：状态、遥测可在 GitHub 上事后审计并恢复运行
+- audit 命令只读审计任意仓库的自生成比率 m 与 issue 来源
+- 按 issue 的 Depends-on 行调度 batch，lane 进程可在重启后被守护进程重新接管
 
 ## 适用场景
 
-- 把积压的 GitHub issue 批量交给 agent 处理到合并
-- 审计团队/agent 在仓库上产生的实际工作与成本
-- 用流水线自身的遥测监控 agent 是否在自造工作量
+- 让 agent 并行处理一批 GitHub issue 直到合并
+- 审计已有 agent 流水线是否在给自己制造工作量
+- 在 CI 中以 headless 方式运行 agent 流水线
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ ForgeDock 把 GitHub issue 交给编码 agent 处理并产出可合并的 PR，�
 ## 证据(README 行号)
 
 > L9:  ForgeDock turns GitHub issues into merged pull requests with AI coding agents, one issue per lane, many lanes in pa
-> L87: **Needs:** Claude Code (subscription or `ANTHROPIC_API_KEY`) · GitHub CLI, authenticated · Node.js ≥ 18.
-> L125: |Runtime|Built for Claude Code (CLI or subscription). OpenCode is supported with documented parity limits. Other a
+> L128: |Runtime|Built for Claude Code (CLI or subscription). OpenCode is supported with documented parity limits. Other a
+> L150: The core is AGPL-3.0 and stays that way. A commercial license is available for proprietary use. See ForgeDock for 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RapierCraftStudios/ForgeDock 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-09"]
     y-axis "stars" 115 --> 120
     line [119, 117, 118, 117, 116, 116]
 ```
 
-2026-11-08 119 → 2026-12-08 116（-3）
+2026-11-10 119 → 2026-12-09 116（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8f08984bd259` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `40a09846a4cb` · [字段定义](../../DATASET.md)*

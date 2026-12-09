@@ -46,12 +46,12 @@ BOLeRo（Behavior Learning and Optimization for Robots）提供学习机器人�
 ```mermaid
 xychart-beta
     title "rock-learning/bolero 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-08 68 → 2026-12-08 68（+0）
+2026-11-10 68 → 2026-12-09 68（+0）
 
 
 ---

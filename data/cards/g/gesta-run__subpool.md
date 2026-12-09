@@ -1,10 +1,10 @@
 # gesta-run/subpool
 
-⭐ 118 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护 · 中文 README
+⭐ 118 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护
 
-**团队自托管的 AI 订阅额度分配与治理网关**
+**团队自托管的 AI 订阅额度池化与治理控制面**
 
-以单个 Go 服务实现的订阅容量控制平面，内嵌 React 管理控制台，使用 PostgreSQL 持久化。管理员将订阅账号与 API 账号组合为池，向员工发放专属密钥，监控账户健康与剩余额度，并通过 OpenAI 兼容的 Responses 与 Chat Completions API 统一暴露。上游凭据加密存储，不保存对话内容。部署要求 Docker Engine 与 Docker Compose，从 ECR Public 拉取镜像，无需本地构建。
+Subpool 是一个自托管控制平面：管理员将订阅账号与 API 账号组合成池，向员工分发专属 API key，监控账号健康与剩余额度，并以统一的 OpenAI 兼容接口（Responses/Chat Completions/图像端点）对外提供，不持久化对话内容，上游凭证加密存储。技术栈为 Go 单服务 + 内嵌 React 控制台 + PostgreSQL，通过 Docker Compose 部署。支持 Codex、GitHub Copilot、Google Antigravity 或 OpenAI 兼容账号接入，包含计费额度估算与 Copilot 场景下的 V2 远程压缩适配。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将多个订阅与 API 账号聚合成单一受管端点
-- OpenAI 兼容 Responses / Chat Completions API 与按密钥限流、过期、吊销
-- 追踪每密钥 token 遥测与提供商原生额度的剩余量
-- 加密上游凭据且不持久化 prompt 与响应
+- 将订阅与 API 容量池化为单一受管端点，员工 key 独立限流/过期/吊销
+- 暴露 OpenAI 兼容的 Responses 与 Chat Completions API
+- 订阅额度优先、付费 API 账号回退的同 key 路由
+- 加密上游凭证，不存储 prompt/响应内容
 
 ## 适用场景
 
-- 团队内部统一分配 AI 订阅额度给成员
-- 订阅容量优先、付费 API 账号兜底的调度管理
-- 审计成员密钥与上游账号的分配关系
+- 团队内集中分配和审计各成员的 AI 订阅额度
+- 用统一的员工 key 在 Codex 等客户端路由多个上游账号
+- 监控上游账号健康与剩余订阅容量
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "gesta-run/subpool 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-13", "2026-11-22", "2026-11-25", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-22", "2026-11-25", "2026-12-09"]
     y-axis "stars" 114 --> 119
     line [116, 115, 116, 117, 118, 118]
 ```
 
-2026-11-08 116 → 2026-12-08 118（+2）
+2026-11-10 116 → 2026-12-09 118（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `26758b572f01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eb3cb0fcce56` · [字段定义](../../DATASET.md)*

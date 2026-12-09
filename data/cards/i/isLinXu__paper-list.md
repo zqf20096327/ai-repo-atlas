@@ -1,10 +1,10 @@
 # isLinXu/paper-list
 
-⭐ 173 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
+⭐ 173 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护
 
-**自动追踪并按主题整理 arXiv 最新论文的每日更新清单**
+**每日自动追踪并分类 arXiv 论文的清单站点**
 
-基于 GitHub Actions 每 8 小时自动运行的 arXiv 论文追踪系统：从 Papers with Code API 拉取论文，补充 arXiv 链接、翻译入口与代码仓库链接，按 20+ 计算机视觉与 AI 主题（检测、分割、扩散模型、LLM、具身智能等）分类，生成 README 与 GitHub Pages 双格式输出。附带趋势图表、主题排名、作者排名与代码覆盖率的分析面板；搜索关键词可通过 config.yaml 自定义，支持 fork 后自建流水线。Apache-2.0 许可。
+一个自动化的 arXiv 论文追踪系统：GitHub Actions 每 8 小时调用 Papers with Code API 拉取论文，补充 arXiv 链接、翻译链接与代码仓库链接，按 20+ 个计算机视觉与 AI 主题生成 Markdown 列表，同时输出到 GitHub README 和 Jekyll 驱动的 GitHub Pages。附带趋势图表、主题排名、作者排名、开源代码覆盖率等分析面板，提供 `?view=agent` 紧凑阅读模式与 `config.yaml` 自定义关键词过滤，可按月归档浏览。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- GitHub Actions 每 8 小时自动抓取并分类论文，无需人工干预
-- 20+ CV/AI 主题分类与按月归档浏览
-- 自动附加 arXiv PDF、翻译、alphaXiv 讨论与代码链接
-- 趋势图表、主题排名、Top 作者与代码覆盖率分析面板
+- GitHub Actions 每 8 小时自动拉取、分类论文，无需人工干预
+- 覆盖 20+ 个 CV/AI 主题并按月归档
+- 自动附加 arXiv PDF、翻译、讨论与代码链接
+- 提供趋势图表、主题排名与代码覆盖率分析面板
 
 ## 适用场景
 
-- 每日追踪计算机视觉与 AI 各方向的最新 arXiv 论文
-- 按主题月度归档回顾某领域研究进展
-- 查看某领域的高产作者与开源代码覆盖情况
+- 按主题每日浏览最新的计算机视觉与 AI 论文
+- 为特定研究方向配置关键词过滤自动追踪
+- 查看某领域的活跃作者与开源代码覆盖率趋势
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "isLinXu/paper-list 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 169 --> 173
-    line [170, 171, 172, 172]
+    x-axis ["2026-11-10", "2026-11-27", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 169 --> 174
+    line [170, 171, 172, 173]
 ```
 
-2026-11-08 170 → 2026-12-08 172（+2）
+2026-11-10 170 → 2026-12-09 173（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `dbb649083f4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cb3267fff28c` · [字段定义](../../DATASET.md)*

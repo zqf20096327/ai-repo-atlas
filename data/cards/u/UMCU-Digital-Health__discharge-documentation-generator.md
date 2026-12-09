@@ -44,12 +44,12 @@ UMC Utrecht 数字健康团队开发的工具：读取患者电子病历中的�
 ```mermaid
 xychart-beta
     title "UMCU-Digital-Health/discharge-documentation-generator 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-08 29 → 2026-12-08 29（+0）
+2026-11-10 29 → 2026-12-09 29（+0）
 
 
 ---

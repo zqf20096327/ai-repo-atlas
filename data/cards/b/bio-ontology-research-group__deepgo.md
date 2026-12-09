@@ -44,13 +44,13 @@ DeepGO 通过深度神经网络从蛋白质序列和蛋白质-蛋白质交互（
 
 ```mermaid
 xychart-beta
-    title "bio-ontology-research-group/deepgo 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "bio-ontology-research-group/deepgo 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-08 88 → 2026-12-08 89（+1）
+2026-11-10 89 → 2026-12-09 89（+0）
 
 
 ---

@@ -46,13 +46,13 @@ Rust 编写的沙箱执行框架：以 Firecracker microVM（宣称低于 125ms 
 
 ```mermaid
 xychart-beta
-    title "thrashr888/agentkernel 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 60 --> 64
-    line [61, 62, 63, 63]
+    title "thrashr888/agentkernel 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 61 --> 64
+    line [62, 63, 63]
 ```
 
-2026-11-08 61 → 2026-12-08 63（+2）
+2026-11-10 62 → 2026-12-09 63（+1）
 
 
 ---

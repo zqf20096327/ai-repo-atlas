@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lukehollis/rl-llm-urban-simulations 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-08 47 → 2026-12-08 47（+0）
+2026-11-10 47 → 2026-12-09 48（+1）
 
 
 ---

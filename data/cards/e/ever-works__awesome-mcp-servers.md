@@ -2,9 +2,9 @@
 
 ⭐ 142 · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
 
-**MCP 服务器策展目录：4,245 条收录，按 184 类组织**
+**面向开发者的 MCP 服务器目录：4,301 条分 184 类收录**
 
-由 Ever Works Directory Builder 平台构建与维护的 MCP 服务器目录清单，收录 4,245 个条目并划分为 184 个类别，覆盖云与 DevOps、开发者工具、AI 集成、数据库、消息、区块链、搜索、知识管理等方向。因完整列表超出单页 GitHub 容量，每个类别有独立页面，并在 mcpserver.ever.works 提供全量浏览与搜索；README 内列出全部类别及条目数，并附 Featured 精选条目（含 AWS、Azure、Cloudflare、Google Cloud、GitHub、HashiCorp 等官方 MCP 服务器简介）。
+一个 MCP Server 目录项目，使用 Ever Works Directory Builder 平台维护，网页版基于开源 Directory Website Template。GitHub 页面因条目过多仅展示 184 个分类页索引，收录 4,301 条条目，覆盖云与 DevOps、开发者工具、数据库、AI Agent 编排、区块链、金融行情等领域；另设 Featured 精选区，列出 AWS、Azure、Cloudflare、Google Cloud、GitHub 等官方 MCP Server 的条目描述与标签。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 4,245 个 MCP 服务器条目，分为 184 个类别
-- 提供配套网站 mcpserver.ever.works 支持全量浏览与搜索
-- Featured 板块收录 AWS/Azure/Google Cloud/Cloudflare/GitHub/HashiCorp 等官方 MCP 服务器条目
-- 基于开源 Directory Website Template 搭建
+- 收录 4,301 条 MCP Server 条目，分 184 个分类页组织
+- Featured 区列出 AWS、Azure、Cloudflare、GCP、GitHub、HashiCorp 等官方 MCP Server
+- 提供 mcpserver.ever.works 网站支持浏览与搜索
+- 目录由 Ever Works Directory Builder 平台构建与维护
 
 ## 适用场景
 
-- 按类别查找特定领域可接入的 MCP 服务器
-- 为 AI 客户端寻找官方或社区维护的 MCP 集成方案
-- 在配套网站上按关键词搜索 MCP 服务器目录
+- 按类别查找特定领域可用的 MCP Server
+- 了解 AWS、Google Cloud 等厂商官方 MCP Server 的功能范围
+- 在网站上搜索和浏览全部 MCP 服务器目录
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L3: A curated list of the best MCP Servers, featuring top solutions, libraries, tools, and more.
-> L10: > **4,245 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own p
+> L10: > **4,301 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own p
+> L12: ## 📑 Categories
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ever-works/awesome-mcp-servers 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
     y-axis "stars" 131 --> 143
     line [132, 134, 135, 137, 138, 139, 140, 141, 142, 142]
 ```
 
-2026-11-08 132 → 2026-12-08 142（+10）
+2026-11-10 132 → 2026-12-09 142（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f14ec5dc6c26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3a22f2c439ac` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kishormorol/cli-faq-shortcuts 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
-    y-axis "stars" 132 --> 136
-    line [133, 134, 135, 135]
+    title "kishormorol/cli-faq-shortcuts 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    y-axis "stars" 133 --> 136
+    line [134, 135, 134]
 ```
 
-2026-11-08 133 → 2026-12-08 135（+2）
+2026-11-10 134 → 2026-12-09 134（+0）
 
 
 ---

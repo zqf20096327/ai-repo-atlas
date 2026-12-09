@@ -46,12 +46,12 @@ PKBoost（Performance-Based Knowledge Booster）是从零用 Rust 实现的梯�
 ```mermaid
 xychart-beta
     title "Pushp-Kharat1/PkBoost 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-08 73 → 2026-12-08 73（+0）
+2026-11-10 73 → 2026-12-09 73（+0）
 
 
 ---

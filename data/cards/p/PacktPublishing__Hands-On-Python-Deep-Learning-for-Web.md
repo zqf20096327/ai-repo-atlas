@@ -44,12 +44,12 @@ Packt 出版书籍的代码仓库，内容按章节组织为文件夹（如 Chap
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Python-Deep-Learning-for-Web 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-08 79 → 2026-12-08 79（+0）
+2026-11-10 79 → 2026-12-09 79（+0）
 
 
 ---

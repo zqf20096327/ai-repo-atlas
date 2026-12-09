@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SJTU-DENG-Lab/Discrete-Diffusion-Forcing 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 262 --> 265
-    line [263, 264, 264]
+    title "SJTU-DENG-Lab/Discrete-Diffusion-Forcing 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 263 --> 265
+    line [264, 264]
 ```
 
-2026-11-08 263 → 2026-12-08 264（+1）
+2026-11-10 264 → 2026-12-09 264（+0）
 
 
 ---

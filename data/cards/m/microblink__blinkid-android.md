@@ -44,13 +44,13 @@ Microblink 公司提供的 Android 证件扫描 SDK：通过相机扫描各类�
 
 ```mermaid
 xychart-beta
-    title "microblink/blinkid-android 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-08"]
+    title "microblink/blinkid-android 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
     y-axis "stars" 467 --> 470
-    line [468, 469, 468, 468]
+    line [469, 468, 469]
 ```
 
-2026-11-08 468 → 2026-12-08 468（+0）
+2026-11-10 469 → 2026-12-09 469（+0）
 
 
 ---

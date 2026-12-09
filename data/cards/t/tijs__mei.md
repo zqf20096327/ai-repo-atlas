@@ -41,6 +41,18 @@
 > L9: inference runs on your Mac; Mei serves one model per process.
 > L99: Mei supports chat completions, streaming, native tool calls, and structured
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tijs/mei 星数(近 2 点)"
+    x-axis ["2026-10-18", "2026-12-09"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-10-18 3 → 2026-12-09 10（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4ae8c8b33dd6` · [字段定义](../../DATASET.md)*

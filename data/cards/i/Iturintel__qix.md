@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
 
-**按 GPU 逐层自调优的 LLM 推理服务引擎**
+**为开发者提供的自动按 GPU 调优的 LLM 推理服务引擎**
 
-qix 是一个本地 LLM 推理服务引擎：`qix-serve` 启动时读取 GPU（NVML）与 checkpoint，自动选择并行布局、KV 缓存大小、CUDA graph 尺寸，并按 GPU 代际从 FlashInfer、FlashMLA、CUTLASS、DeepGEMM 及自研 CUDA/Triton 内核中逐层选择内核。调度器、分页 KV 管理与 HTTP 服务器以 C++ 实现，Python 仅运行模型前向。对外提供 OpenAI 兼容 API（流式、工具调用、结构化输出、/metrics）。限制：仅支持 Linux x86_64 与 NVIDIA GPU（Ampere 至 Blackwell Ultra），需 CUDA toolkit，服务器无认证与 TLS，README 自述为早期开源版本。
+qix 是一个 LLM 推理引擎与服务命令行工具：`qix-serve` 启动时读取 GPU（NVML）与 checkpoint，自动选择并行布局、KV cache 尺寸、CUDA graph 与逐层内核（FlashInfer、FlashMLA、CUTLASS、DeepGEMM 及自有 CUDA/Triton 内核）。调度器、分页 KV 管理与 HTTP 服务器以 C++ 实现，Python 仅执行模型前向。对外提供 OpenAI 兼容 API，支持流式、工具调用与结构化输出，无认证与 TLS，需置于可信网络。当前为早期开源版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ qix 是一个本地 LLM 推理服务引擎：`qix-serve` 启动时读取 GPU（N
 
 ## 能力要点
 
-- 启动时探测 GPU 与 checkpoint，自动生成 serving 配置，支持 --dry-run 打印方案
-- 按 GPU 代际逐层选择内核：FlashInfer/FlashMLA/CUTLASS/DeepGEMM/自研 CUDA/Triton
-- OpenAI 兼容 HTTP API：chat/completions、流式、工具调用、结构化输出、/metrics
-- step loop（调度、分页 KV、批处理、HTTP、tokenizer）以 C++ 实现
+- 启动时自动探测 GPU 与 checkpoint，生成服务配置，`--dry-run` 可仅打印方案
+- 逐 GPU 架构选择内核：FlashInfer、FlashMLA、CUTLASS、DeepGEMM 及自有 CUDA/Triton 内核
+- OpenAI 兼容 HTTP API，支持流式、工具调用、结构化输出与 `/metrics`
+- 支持 Llama、Qwen、DeepSeek、gpt-oss、Kimi 等模型家族及 bf16/FP8/FP4 等格式
 
 ## 适用场景
 
-- 在 NVIDIA GPU 服务器上不经手工调参直接部署大模型推理服务
-- 为编码 agent 场景提供高并发多轮对话的推理后端
-- 运行 DeepSeek MLA、Qwen MoE、gpt-oss 等已支持架构的模型
+- 在自有 NVIDIA GPU 节点上不手工调参地部署大模型推理服务
+- 用现有 OpenAI 客户端接入本地推理服务器
+- 在不同 GPU 代际（Ampere 到 Blackwell）间复用同一部署命令
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ qix 是一个本地 LLM 推理服务引擎：`qix-serve` 启动时读取 GPU（N
 ```mermaid
 xychart-beta
     title "Iturintel/qix 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 94 --> 106
-    line [95, 101, 105, 105]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
+    y-axis "stars" 94 --> 108
+    line [95, 101, 105, 107]
 ```
 
-2026-12-03 95 → 2026-12-08 105（+10）
+2026-12-03 95 → 2026-12-09 107（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `931a84997263` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `12c30e23b490` · [字段定义](../../DATASET.md)*

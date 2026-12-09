@@ -45,12 +45,12 @@ NVIDIA Triton 生态的命令行工具，面向在 Triton Inference Server 上�
 ```mermaid
 xychart-beta
     title "triton-inference-server/model_analyzer 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-20", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-12-09"]
     y-axis "stars" 530 --> 533
     line [531, 532, 531, 531]
 ```
 
-2026-11-08 531 → 2026-12-08 531（+0）
+2026-11-10 531 → 2026-12-09 531（+0）
 
 
 ---

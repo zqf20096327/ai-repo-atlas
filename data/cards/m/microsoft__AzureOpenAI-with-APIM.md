@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/AzureOpenAI-with-APIM 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 114 --> 118
-    line [115, 116, 117, 117]
+    title "microsoft/AzureOpenAI-with-APIM 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-28", "2026-12-09"]
+    y-axis "stars" 115 --> 118
+    line [116, 117, 117]
 ```
 
-2026-11-07 115 → 2026-12-08 117（+2）
+2026-11-08 116 → 2026-12-09 117（+1）
 
 
 ---

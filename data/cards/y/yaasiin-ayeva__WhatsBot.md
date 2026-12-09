@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yaasiin-ayeva/WhatsBot 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "yaasiin-ayeva/WhatsBot 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-08 52 → 2026-12-08 53（+1）
+2026-11-10 53 → 2026-12-09 53（+0）
 
 
 ---

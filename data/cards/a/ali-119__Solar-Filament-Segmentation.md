@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ali-119/Solar-Filament-Segmentation 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-08"]
-    y-axis "stars" 5 --> 11
-    line [6, 9, 10, 10]
+    title "ali-119/Solar-Filament-Segmentation 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-08 6 → 2026-12-08 10（+4）
+2026-11-10 9 → 2026-12-09 10（+1）
 
 
 ---

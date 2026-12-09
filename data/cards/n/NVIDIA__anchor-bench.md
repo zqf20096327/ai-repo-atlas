@@ -45,13 +45,13 @@ Anchor Bench 是 NVIDIA DevTech 的配置驱动工具库，面向机器人执行
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/anchor-bench 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-12-08"]
-    y-axis "stars" 9 --> 14
-    line [10, 12, 13, 13]
+    title "NVIDIA/anchor-bench 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-09"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-02 10 → 2026-12-08 13（+3）
+2026-11-08 12 → 2026-12-09 13（+1）
 
 
 ---

@@ -46,12 +46,12 @@ vexdom 提供一个 Rust 单二进制，充当浏览器扩展的 Bridge、命令
 ```mermaid
 xychart-beta
     title "bitbytelabio/vexdom 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-08"]
+    x-axis ["2026-11-30", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-08 3（+0）
+2026-11-30 3 → 2026-12-09 3（+0）
 
 
 ---

@@ -46,12 +46,12 @@ StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 集群（FE 服务�
 ```mermaid
 xychart-beta
     title "StarRocks/mcp-server-starrocks 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
     y-axis "stars" 195 --> 198
     line [196, 197, 197]
 ```
 
-2026-11-08 196 → 2026-12-08 197（+1）
+2026-11-10 196 → 2026-12-09 197（+1）
 
 
 ---

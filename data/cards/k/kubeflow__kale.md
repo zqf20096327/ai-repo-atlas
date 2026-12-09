@@ -45,12 +45,12 @@ KALE（Kubeflow Automated pipeLines Engine）简化 Kubeflow Pipelines 工作流
 ```mermaid
 xychart-beta
     title "kubeflow/kale 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-28", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-09"]
     y-axis "stars" 705 --> 709
     line [706, 707, 708, 708]
 ```
 
-2026-11-08 706 → 2026-12-08 708（+2）
+2026-11-10 706 → 2026-12-09 708（+2）
 
 
 ---

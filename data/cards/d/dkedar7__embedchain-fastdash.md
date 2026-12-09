@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dkedar7/embedchain-fastdash 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-08 66 → 2026-12-08 66（+0）
+2026-11-10 66 → 2026-12-09 67（+1）
 
 
 ---

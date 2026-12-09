@@ -2,9 +2,9 @@
 
 ⭐ 283 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
 
-**AI 事件数据库：收录、定义并编目人工智能相关事件**
+**人工智能事故数据库：收录与编目 AI 事故事件**
 
-由 Responsible AI Collaborative 维护的开源项目，目标是识别、定义并编目人工智能引发的负面事件（AI incidents）。数据库以 MongoDB 存储，通过 Gatsby 静态站点与只读 GraphQL 端点对外提供数据访问，搜索由 Algolia 索引，内容管理使用 Prismic CMS。README 面向贡献者，说明贡献流程（事件摘要、分类法、代码变更、新应用）与工程流程。GraphQL 端点要求登录账户，网页浏览则无需登录；分类法细节见 arXiv 论文。
+AI Incident Database 是一个开源的 AI 事故数据库项目，目标是识别、定义并编目人工智能事故，面向希望贡献数据、摘要、分类法（taxonomy）或应用社区的全球贡献者。README 主要内容为贡献流程：通过 GitHub issue 与 PR 协作（Create Issue→Assign→Review and Publish），采用 do-ocracy 开发模式。站点架构为 Gatsby 前端托管在 Netlify，Algolia 搜索，Prismic CMS，MongoDB 存储，并提供需登录的只读 GraphQL API 端点。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 编目 AI 事件并支持程序化生成的数据库摘要（summary）
-- 提供只读 GraphQL 端点（/api/graphql），需登录账户访问
-- 站点采用 Gatsby + Netlify + Algolia + MongoDB 的无服务器架构
-- 支持贡献新分类法（taxonomy），详见 arXiv 论文
+- 接受四类贡献：数据变更、程序化生成摘要、分类法、数据库应用
+- GitHub issue/PR 工作流，do-ocracy 开发模式
+- Gatsby+Netlify 服务器架构，MongoDB 与 Algolia 同步
+- 提供需登录账号的只读 GraphQL 端点
 
 ## 适用场景
 
-- 查询历史上 AI 系统造成的负面事件以做研究或风险评估
-- 通过 GraphQL 端点构建基于事件数据的应用
-- 为数据库贡献事件摘要、分类法或代码
+- 查询已收录的 AI 事故记录与报告
+- 向数据库提交新事故数据或分类法
+- 基于数据库构建研究或产品集成（通过 GraphQL API）
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+ · 领域:AI 安全/可信 AI 数据库
 
 ## 证据(README 行号)
 
-> L8:  Artificial Intelligence Incident Database
-> L20: Information about the goals and organization of the AI Incident Database can be found on the production website. Th
-> L24: 3. Contribute a **new taxonomy** to the AI Incident Database. Details on taxonomies are available in the arXiv pape
+> L18: Information about the goals and organization of the AI Incident Database can be found on the production website. Th
+> L22: 3. Contribute a **new taxonomy** to the AI Incident Database. Details on taxonomies are available in the arXiv pape
+> L83: The site architecture consists of these main components:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "responsible-ai-collaborative/aiid 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09"]
     y-axis "stars" 277 --> 284
     line [278, 279, 280, 281, 282, 283, 283]
 ```
 
-2026-11-08 278 → 2026-12-08 283（+5）
+2026-11-10 278 → 2026-12-09 283（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `5580f19f24cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9fc1b6e30f29` · [字段定义](../../DATASET.md)*

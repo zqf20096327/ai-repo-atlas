@@ -45,12 +45,12 @@ Orange Innovation 的 Khiops 团队开发的 Python 库，封装 Khiops AutoML �
 ```mermaid
 xychart-beta
     title "KhiopsML/khiops-python 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-08 19 → 2026-12-08 19（+0）
+2026-11-10 19 → 2026-12-09 19（+0）
 
 
 ---

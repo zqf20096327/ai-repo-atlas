@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yrobot/cloudflare-search 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-12-08"]
-    y-axis "stars" 41 --> 45
-    line [44, 43, 42, 42]
+    title "Yrobot/cloudflare-search 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    y-axis "stars" 41 --> 44
+    line [43, 42, 42]
 ```
 
-2026-11-08 44 → 2026-12-08 42（-2）
+2026-11-10 43 → 2026-12-09 42（-1）
 
 
 ---

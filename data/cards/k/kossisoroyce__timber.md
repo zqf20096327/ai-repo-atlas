@@ -45,13 +45,13 @@ Timber 读取 XGBoost、LightGBM、scikit-learn、CatBoost、ONNX 模型或 URDF
 
 ```mermaid
 xychart-beta
-    title "kossisoroyce/timber 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-08"]
-    y-axis "stars" 689 --> 693
-    line [690, 691, 692, 691, 692, 692]
+    title "kossisoroyce/timber 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-09"]
+    y-axis "stars" 690 --> 693
+    line [691, 692, 691, 692, 692]
 ```
 
-2026-11-08 690 → 2026-12-08 692（+2）
+2026-11-10 691 → 2026-12-09 692（+1）
 
 
 ---

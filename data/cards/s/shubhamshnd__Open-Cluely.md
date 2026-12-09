@@ -2,9 +2,9 @@
 
 ⭐ 206 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shubhamshnd/Open-Cluely) · [官网](https://github.com/shubhamshnd/Open-Cluely) · 个人维护
 
-**实时 AI 面试助手桌面应用：转录+截屏+Gemini 生成回答**
+**面试与会议用的实时 AI 助手桌面应用：转录+截屏+生成回答**
 
-基于 Electron 的 Windows 桌面应用，面向技术面试与在线会议场景：通过 AssemblyAI 流式转录对主机/麦克风双路音频，截取屏幕截图，调用 Gemini 生成回答；提供 Ask AI（全上下文回答）、Screen AI（截图解读）、Suggest（口语开场建议）、Notes（会议纪要整理）四种操作。支持多 Gemini API key 自动故障切换、每条消息的上下文开关，并内置移动端伴侣界面（端口 7823 的 Web 服务）。限制：需自备 Gemini 与 AssemblyAI API key，依赖原生模块（可能需 C++ 构建工具），README 提示仅在允许录制与 AI 协助的环境使用。
+Electron 桌面应用，将 AssemblyAI 流式转录、屏幕截图与 Gemini 生成组合在一个置顶小窗中。四个 AI 按钮（Ask AI / Screen AI / Suggest / Notes）分别发送不同上下文切片，产出完整答案、口头建议或结构化会议纪要；支持多 Gemini API key 故障切换、双路音频源转录、手机端聊天界面（端口 7823）。Windows 为主要目标平台，Linux 提供 .deb/AppImage；README 明确要求仅在允许录音与 AI 辅助的环境使用。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 双路音频实时转录（主机/麦克风，可分别开关）
-- 四种 AI 操作：Ask AI / Screen AI / Suggest / Notes
-- 多 Gemini API key 列表与配额错误自动切换
-- 内置移动端伴侣界面（局域网端口 7823，无需装 App）
+- 双路实时转录（系统/主机音频与麦克风），逐源开关与实时监听
+- 四个 AI 按钮按场景发送不同上下文，输出含代码解答、口头建议与五段式会议纪要
+- 多 Gemini API key 逗号分隔配置，配额/认证错误自动切换
+- 内置 Web 服务器提供手机端聊天界面（端口 7823）
 
 ## 适用场景
 
-- 技术面试中实时获取问题解答与开场应答建议
-- 对屏幕上的题目或报错截图让 AI 给出解法
-- 会议结束后生成结构化纪要与行动项
+- 技术面试中根据转录与屏幕内容获得解答与口头建议
+- 会议中生成结构化纪要（要点、决定、行动项）
+- 通过手机在同网络下与助手交互
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Open-Cluely is an Electron desktop copilot for technical interviews and live meetings. It combines AssemblyAI stream
 > L7: Open source alternative for Cluely and Parakeetai. Your Real-Time AI Interview Assistant 😉
-> L34: **What it does:** reads the entire context as one unified thread, silently corrects speech-to-text recognition erro
+> L16: - Dual-source live transcription for host/system audio and microphone input, with per-source toggles and a live mon
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shubhamshnd/Open-Cluely 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-08"]
-    y-axis "stars" 194 --> 206
-    line [195, 196, 197, 198, 203, 205, 205]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09"]
+    y-axis "stars" 194 --> 207
+    line [195, 196, 197, 198, 203, 205, 206]
 ```
 
-2026-11-08 195 → 2026-12-08 205（+10）
+2026-11-10 195 → 2026-12-09 206（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `118e279c2a82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `64c86aecaf5b` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FahadiF/Edge-Voice-Assistant 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 7 --> 55
+    line [11, 51]
 ```
 
-2026-12-07 11 → 2026-12-08 11（+0）
+2026-12-07 11 → 2026-12-09 51（+40）
 
 
 ---

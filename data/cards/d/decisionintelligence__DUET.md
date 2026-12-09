@@ -45,12 +45,12 @@ DUET 是 KDD 2025 论文《Dual Clustering Enhanced Multivariate Time Series For
 ```mermaid
 xychart-beta
     title "decisionintelligence/DUET 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-20", "2026-12-04", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-04", "2026-12-09"]
     y-axis "stars" 299 --> 305
     line [300, 301, 304, 303, 303]
 ```
 
-2026-11-08 300 → 2026-12-08 303（+3）
+2026-11-10 300 → 2026-12-09 303（+3）
 
 
 ---

@@ -44,13 +44,13 @@ YDF（Yggdrasil Decision Forests）是 Google 开发的决策森林机器学习�
 
 ```mermaid
 xychart-beta
-    title "google/yggdrasil-decision-forests 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 677 --> 683
-    line [678, 680, 681, 682, 682]
+    title "google/yggdrasil-decision-forests 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-25", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 679 --> 683
+    line [680, 681, 682, 682]
 ```
 
-2026-11-08 678 → 2026-12-08 682（+4）
+2026-11-10 680 → 2026-12-09 682（+2）
 
 
 ---

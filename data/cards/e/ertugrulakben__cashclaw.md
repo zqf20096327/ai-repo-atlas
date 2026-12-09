@@ -44,13 +44,13 @@ CashClaw 是一套 13 个 OpenClaw 兼容技能包，插入任意 OpenClaw 型 a
 
 ```mermaid
 xychart-beta
-    title "ertugrulakben/cashclaw 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 307 --> 311
-    line [308, 310, 310]
+    title "ertugrulakben/cashclaw 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 309 --> 311
+    line [310, 310]
 ```
 
-2026-11-08 308 → 2026-12-08 310（+2）
+2026-11-10 310 → 2026-12-09 310（+0）
 
 
 ---

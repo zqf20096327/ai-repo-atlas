@@ -45,12 +45,12 @@ boqo 官方为 Claude Code 提供的插件与插件市场，将 Claude Code 连�
 ```mermaid
 xychart-beta
     title "boqo-ai/boqo-plugins 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-09"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-08 3（+0）
+2026-12-04 3 → 2026-12-09 3（+0）
 
 
 ---

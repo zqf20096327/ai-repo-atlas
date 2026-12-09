@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
     y-axis "stars" 70 --> 74
     line [71, 73, 73]
 ```
 
-2026-12-04 71 → 2026-12-08 73（+2）
+2026-12-04 71 → 2026-12-09 73（+2）
 
 
 ---

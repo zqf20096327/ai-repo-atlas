@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jackvial/lerobot-data-studio 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 56 --> 59
+    line [58, 57]
 ```
 
-2026-11-08 58 → 2026-12-08 58（+0）
+2026-11-10 58 → 2026-12-09 57（-1）
 
 
 ---

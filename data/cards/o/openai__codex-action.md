@@ -2,9 +2,9 @@
 
 ⭐ 1,319 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openai/codex-action) · 组织维护
 
-**在 GitHub Actions 中以受限权限运行 Codex CLI 的官方 Action**
+**在 GitHub Actions 中安全运行 Codex CLI 的官方 Action**
 
-OpenAI 维护的 GitHub Action：在 Actions 工作流中安装 Codex CLI 并通过安全代理接入 Responses API，让 Codex 在 CI 内执行代码审查、PR 处理等任务。提供 prompt/prompt-file、输出 schema、permission profile（workspace/read-only，beta）与 codex-args 等输入；安全策略含 drop-sudo（默认）、unprivileged-user、read-only、unsafe 四档，Linux/macOS 全支持，Windows 仅 unsafe。支持 Azure OpenAI 端点覆盖，需以 GitHub Secrets 提供 API key。
+一个 GitHub Action，用于在工作流中安装 Codex CLI 并通过安全代理配置 Responses API 访问。支持 API key（存为 GitHub Actions secret）或 GitHub Actions OIDC 两种认证方式；提供 prompt/prompt-file 输入、模型与推理努力选择、输出 schema、权限配置文件（permission profile）与四种 safety-strategy（drop-sudo/unprivileged-user/read-only/unsafe）控制 Codex 在 runner 上的权限。README 给出 PR 代码评审 bot 的完整示例。Windows runner 仅支持 unsafe 策略。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@ OpenAI 维护的 GitHub Action：在 Actions 工作流中安装 Codex CLI 并通
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自动安装 Codex CLI 并经安全代理接入 Responses API
-- 四档 safety-strategy（drop-sudo/unprivileged-user/read-only/unsafe）与 permission profile 权限控制
-- 支持 Azure OpenAI 自定义 Responses 端点
-- final-message 输出可回传工作流，供 PR 评论等用途
+- 安装 Codex CLI 并配置 Responses API 安全代理
+- 支持 API key 与 GitHub Actions OIDC 两种认证（v1.14 后）
+- 四种 safety-strategy 限制 Codex 在 runner 上的权限
+- permission profile 控制文件系统与网络访问
 
 ## 适用场景
 
-- 自建 PR 代码审查机器人并把结果评论到 PR
-- 在 CI 中以受控权限让 Codex 执行仓库内任务
-- 用 Azure OpenAI 托管模型运行 Codex 工作流
+- PR 创建时自动触发 Codex 代码评审并回帖
+- 在 CI 工作流中以受限权限运行 Codex 任务
+- 自建 PR bot 替代使用 Codex cloud 的评审工具
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Run Codex from a GitHub Actions workflow while keeping tight control over the privileges available to Codex. This ac
-> L5: Users must provide an API key for their chosen provider (for example, `OPENAI_API_KEY` or `AZURE_OPENAI_API_KEY` if 
+> L5: Authenticate with an API key for your chosen provider (for example, `OPENAI_API_KEY` or `AZURE_OPENAI_API_KEY` if us
+> L83: |`safety-strategy`|Controls how the action restricts Codex privileges. See Safety strategy.|`drop-sudo`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openai/codex-action 星数(近 18 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-08"]
-    y-axis "stars" 1295 --> 1319
-    line [1297, 1298, 1299, 1302, 1303, 1304, 1306, 1307, 1308, 1310, 1312, 1313, 1314, 1315, 1314, 1315, 1317, 1317]
+    title "openai/codex-action 星数(近 17 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
+    y-axis "stars" 1296 --> 1321
+    line [1298, 1299, 1302, 1303, 1304, 1306, 1307, 1308, 1310, 1312, 1313, 1314, 1315, 1314, 1315, 1317, 1319]
 ```
 
-2026-11-08 1,297 → 2026-12-08 1,317（+20）
+2026-11-10 1,298 → 2026-12-09 1,319（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `fde8e059894d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `67d4ccecefcd` · [字段定义](../../DATASET.md)*

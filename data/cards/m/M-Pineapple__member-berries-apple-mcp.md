@@ -46,12 +46,12 @@ apple-mcp 的个性化分支，以 TypeScript 编写的 MCP 服务器，通过 m
 ```mermaid
 xychart-beta
     title "M-Pineapple/member-berries-apple-mcp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-08 13 → 2026-12-08 13（+0）
+2026-11-10 13 → 2026-12-09 13（+0）
 
 
 ---

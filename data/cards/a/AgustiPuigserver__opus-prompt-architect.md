@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgustiPuigserver/opus-prompt-architect 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-12-08"]
-    y-axis "stars" 126 --> 130
-    line [127, 128, 129, 129]
+    title "AgustiPuigserver/opus-prompt-architect 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    y-axis "stars" 127 --> 130
+    line [128, 129, 129]
 ```
 
-2026-11-08 127 → 2026-12-08 129（+2）
+2026-11-10 128 → 2026-12-09 129（+1）
 
 
 ---

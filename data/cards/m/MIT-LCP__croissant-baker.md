@@ -45,13 +45,13 @@ MIT-LCP 维护的 Python CLI 工具：扫描本地数据集目录，读取 20 �
 
 ```mermaid
 xychart-beta
-    title "MIT-LCP/croissant-baker 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "MIT-LCP/croissant-baker 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-08 24 → 2026-12-08 25（+1）
+2026-11-10 25 → 2026-12-09 25（+0）
 
 
 ---

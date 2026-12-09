@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
-**医学影像 Agent 研究的论文与资源策展清单**
+**医学影像 agent 论文/基准/工具策展清单**
 
-按分类学组织的医学影像智能体资源清单：收录放射、病理、超声、内镜、眼科等领域的 agent 论文、基准、数据集、开源系统与综述，并提供四轴分类体系（应用与输入、临床任务、agent 机制、评估与资源）、可搜索的论文目录、20 篇对比研究与证据台账。附姐妹清单覆盖更广泛的医学 AI 论文，接受带来源依据的贡献。
+策展型清单：收录医学影像领域 agent 相关研究论文、基准、数据集、开源系统与工具，覆盖放射、病理、超声、内镜、眼科等影像域与 CT/MRI/PET 等模态，按应用、临床任务、agent 机制、评估四个独立轴分类组织。面向研究者提供可检索目录、20 篇对比与证据账本、研究简报等入口，并附带姊妹清单 Awesome Medical AI Papers。限制：仅整理资源链接，不含可运行软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四轴独立分类体系：应用领域、临床任务、agent 机制、评估与资源
-- 可搜索论文目录，支持按领域、年份、模态、任务与主题过滤
-- 含 20 篇对比研究与证据台账，记录机制、训练、评估控制与代码可用性
-- 覆盖 CT/MRI/X 光/超声/病理/内镜/PET 等多种成像模态
+- 按四轴（应用/临床任务/agent 机制/评估）组织的分类体系
+- 提供可检索论文目录，按领域/年份/模态/任务过滤
+- 收录基准、数据集、工具与代码可用性核查信息
+- 附带姊妹清单 Awesome Medical AI Papers
 
 ## 适用场景
 
-- 调研医学影像 agent 的研究现状与代表工作
-- 为放射或病理 agent 研究寻找基准与数据集
-- 按 agent 机制（工具使用、多智能体协作、自我进化）浏览相关工作
+- 查找医学影像 agent 相关论文与基准
+- 按模态或临床任务浏览 agent 系统
+- 做研究规划时参考对比与证据账本
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L5: This repository curates research papers, agent benchmarks, and open-source systems for medical imaging agents. It fo
 > L9: Browse the searchable paper catalog to filter by domain, year, modality, task, and theme.
+> L17: Classify each work along four independent axes: **where it is used**, **what it does**, **how the agent operates**,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Nanboy-Ronan/awesome-medical-imaging-agents 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-08"]
-    y-axis "stars" 82 --> 93
-    line [83, 86, 87, 89, 90, 91, 92, 92]
+    title "Nanboy-Ronan/awesome-medical-imaging-agents 星数(近 7 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-09"]
+    y-axis "stars" 85 --> 93
+    line [86, 87, 89, 90, 91, 92, 92]
 ```
 
-2026-11-08 83 → 2026-12-08 92（+9）
+2026-11-10 86 → 2026-12-09 92（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8ee6a980f23e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9050c6ef999a` · [字段定义](../../DATASET.md)*

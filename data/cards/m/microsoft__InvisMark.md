@@ -43,13 +43,13 @@ WACV2025 论文 InvisMark 的源码仓库，为 AI 生成图像添加不可见�
 
 ```mermaid
 xychart-beta
-    title "microsoft/InvisMark 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-08"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "microsoft/InvisMark 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-09"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-07 66 → 2026-12-08 67（+1）
+2026-11-08 67 → 2026-12-09 67（+0）
 
 
 ---

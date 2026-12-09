@@ -45,12 +45,12 @@ scikit-uplift (sklift) 是用于 uplift 建模的 Python 包，围绕 scikit-lea
 ```mermaid
 xychart-beta
     title "maks-sh/scikit-uplift 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-08"]
+    x-axis ["2026-12-05", "2026-12-09"]
     y-axis "stars" 820 --> 822
     line [821, 821]
 ```
 
-2026-12-05 821 → 2026-12-08 821（+0）
+2026-12-05 821 → 2026-12-09 821（+0）
 
 
 ---

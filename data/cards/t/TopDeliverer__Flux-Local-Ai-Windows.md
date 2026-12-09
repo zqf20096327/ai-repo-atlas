@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TopDeliverer/Flux-Local-Ai-Windows 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-08"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-12-07", "2026-12-09"]
+    y-axis "stars" 90 --> 114
+    line [92, 112]
 ```
 
-2026-12-07 92 → 2026-12-08 92（+0）
+2026-12-07 92 → 2026-12-09 112（+20）
 
 
 ---

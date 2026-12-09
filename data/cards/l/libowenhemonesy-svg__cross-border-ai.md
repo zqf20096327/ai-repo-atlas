@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "libowenhemonesy-svg/cross-border-ai 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-11-30", "2026-12-08"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 32, 32]
+    title "libowenhemonesy-svg/cross-border-ai 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-11-30", "2026-12-09"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 32, 32]
 ```
 
-2026-11-08 31 → 2026-12-08 32（+1）
+2026-11-10 32 → 2026-12-09 32（+0）
 
 
 ---

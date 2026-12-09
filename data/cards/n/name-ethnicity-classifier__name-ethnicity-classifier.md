@@ -46,12 +46,12 @@ name-ethnicity 研究项目提供的 Python 包 n2e，通过分析姓名的语�
 ```mermaid
 xychart-beta
     title "name-ethnicity-classifier/name-ethnicity-classifier 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-08"]
+    x-axis ["2026-11-10", "2026-12-09"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-08 33 → 2026-12-08 33（+0）
+2026-11-10 33 → 2026-12-09 33（+0）
 
 
 ---

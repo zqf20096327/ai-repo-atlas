@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nirholas/lstm-bitcoin-prediction.ipynb 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-08"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    title "nirholas/lstm-bitcoin-prediction.ipynb 星数(近 2 点)"
+    x-axis ["2026-11-10", "2026-12-09"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-08 29 → 2026-12-08 28（-1）
+2026-11-10 28 → 2026-12-09 28（+0）
 
 
 ---
