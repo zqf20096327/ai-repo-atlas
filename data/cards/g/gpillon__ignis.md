@@ -2,9 +2,9 @@
 
 ⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**面向编码 agent 的单卡 RTX Qwen 系列推理引擎**
+**面向编码 agent 的单卡 NVIDIA RTX 推理引擎，提供 OpenAI 兼容 API**
 
-Ignis 是一个专门化的单 GPU 推理引擎，服务 Qwen3.8 27B（NVFP4/16GB 量化）与 Flash-Next 125B MoE 及 Qwen-Image-2.1-Turbo 图像生成，目标负载是一个主 agent 加若干 subagent 同时请求一张 RTX 卡。Rust 核心 + C++/CUDA 内核，八条解码 lane 按批宽一轮执行，分页 KV 按字节预算，支持 1M 上下文（YaRN）、DFlash2 投机解码、流式输出与图像输入。以 Windows/Linux 预编译包或容器镜像发布，内置 Playground、Monitor 与 Prometheus 指标。仅支持 RTX 30 系起、算力 8.6/12.0 的卡；NVFP4 与图像模型仅限 Blackwell。
+Ignis 是一个针对单一模型家族与 NVIDIA RTX 显卡专门化的推理引擎：加载 NVFP4/量化格式的 Qwen3.8-27B、Qwen3.8-Flash-Next 125B MoE 与 Qwen-Image-2.1-Turbo，通过 OpenAI 兼容 HTTP API 提供流式补全与图像生成/编辑路由，二进制内附带 Playground、Monitor 与 Prometheus 指标。架构上 Rust 负责调度与 KV 记账，C++/CUDA 实现前向计算；8 条常驻解码 lane 按 batch-wide round 运行，支持模型间不重启切换、空闲自动卸载、对话状态保留与推测解码。发布物为 Windows/Linux 预编译包与容器镜像，权重托管在 Hugging Face（图像模型权重仅限非商用）。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Ignis 是一个专门化的单 GPU 推理引擎，服务 Qwen3.8 27B（NVFP4/16G
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 v1 API 与 Playground、Monitor、Prometheus 指标打包在单一二进制
-- 热切换模型无需重启，空闲五分钟自动卸载释放显存
-- NVFP4/trellis 量化使 27B 可在 12-16GB 卡运行、125B MoE 在 32GB 卡运行
-- 内置 rtX5090/rtx-16gb/rtxpro6000 配置档自动适配卡片
+- OpenAI 兼容 v1 API、Playground、Monitor 与 Prometheus 指标集成在单一二进制
+- 8 条常驻解码 lane 的 batch-wide round 与逐字节预算的 paged KV cache
+- 服务器不重启切换模型，空闲 5 分钟自动卸载释放显存
+- 支持 NVFP4、trellis 重量化与 DFlash2 推测解码等量化/加速路径
 
 ## 适用场景
 
-- 为编码 agent 和 subagent 在单张 RTX 卡上本地服务 Qwen 模型
-- 在 RTX 5090/PRO 6000 上本地生成与编辑图像
-- 无需编译，从 Releases 或容器镜像直接部署推理服务
+- 为编码 agent 及其 subagents 提供本地 LLM 后端
+- 在单张 RTX 卡上同时运行文本、图像生成与图像编辑路由
+- 在 12-32 GB 显存的消费级卡上运行量化版大模型
 
 ## 场景标签
 
@@ -37,9 +37,10 @@ Ignis 是一个专门化的单 GPU 推理引擎，服务 Qwen3.8 27B（NVFP4/16G
 
 ## 证据(README 行号)
 
-> L7:  OpenAI-compatible HTTP API &nbsp;·&nbsp; Rust core &nbsp;·&nbsp; C++/CUDA kernel leaf &nbsp;·&nbsp; one RTX card
 > L56: Ignis is a deliberately specialized engine: **one model family, NVIDIA RTX
 > L60: completions over the OpenAI v1 API, and is shaped around the workload a
+> L118: Rust owns everything above the *step* — scheduling, admission, KV accounting,
+> L126: Take a build from **Releases** — a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `93cdd7eb5014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0468d0414061` · [字段定义](../../DATASET.md)*

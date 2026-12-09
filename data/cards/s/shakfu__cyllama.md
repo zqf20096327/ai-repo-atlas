@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shakfu/cyllama) · [官网](https://shakfu.github.io/cyllama/) · 个人维护
 
-**封装 llama.cpp/whisper.cpp/stable-diffusion.cpp 的本地跨模态推理 Python 库**
+**本地 AI 推理 Python 库：封装 llama/whisper/stable-diffusion.cpp**
 
-无硬依赖的 Python 本地推理库，以 Cython 封装 llama.cpp（文本生成、chat、嵌入、TTS）、whisper.cpp（语音转写与翻译）和 stable-diffusion.cpp（图像/视频生成）。提供高层 API、流式输出、批处理、投机解码、零依赖 Agent 框架（ReAct/Constrained/Contract 三种架构与多 Agent 组合）、RAG（含 sqlite-vector）及 OpenAI 兼容服务器。GPU 支持 Metal/CUDA/ROCm/Vulkan/SYCL，经 PyPI 分平台 wheel 安装，sycl 变体需 Intel oneAPI 运行时且无 CPU 回退。
+基于 .cpp 推理栈的无依赖 Cython 绑定库，提供高级 Python API 与统一 CLI。文本生成、嵌入、TTS 走 llama.cpp，语音识别走 whisper.cpp，图像/视频生成走 stable-diffusion.cpp；另含 RAG 管线（多向量存储、混合检索、重排）与 Agent 模块（工具、工作流、MCP 客户端）。默认 pip 安装即含 CPU/Metal 后端，GPU 变体为独立 PyPI 包，需 Python 3.12+；源码构建须先编译三个上游 .cpp 库。
 
 ## 筛选速览
 
@@ -14,34 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Cython 封装三大 .cpp 推理栈，零硬依赖
-- 三种 Agent 架构与多 Agent 组合（agent_as_tool / TieredAgentTeam），工具参数支持 JSON-Schema 约束
-- 内置 RAG，支持四种可插拔 PDF 解析后端与多种向量库
-- OpenAI 兼容嵌入式服务器与 LangChain 集成
+- 单包封装三个 .cpp 推理引擎，跨模态：文本/语音/图像视频
+- 内置 RAG 管线与 Agent 运行时（ReAct、DAG 工作流、MCP 客户端）
+- 提供 Metal/CUDA/ROCm/Vulkan/SYCL 多后端 PyPI 轮子
+- 零运行时依赖，可选集成（向量库、PDF 解析、LangChain）懒加载
 
 ## 适用场景
 
-- 在 Python 中本地运行文本生成、转写与文生图/视频
-- 搭建带工具调用的本地 Agent 或多 Agent 团队
-- 以本地嵌入与 sqlite-vector 构建离线 RAG 文档问答
-- 快速起一个 OpenAI 兼容的本地推理服务
+- 本地运行文本生成、语音转录、图像生成的 Python 应用
+- 构建端到端本地 RAG 问答流程
+- 通过 OpenAI 兼容接口在进程内提供模型服务
+- 训练后部署 GGUF 模型并估算 GPU 层数
 
 ## 场景标签
 
-`推理引擎` `Agent 框架` `RAG` `图像生成` · 领域:Agent 开发
+`推理引擎` `RAG` `语音识别` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: cyllama is a no-dependencies Python library for local AI inference built on the `.cpp` inference stack:
 > L5: - **llama.cpp** - Text generation, chat, embeddings, and text-to-speech
-> L7: - **whisper.cpp** - Speech-to-text transcription and translation
-> L9: - **stable-diffusion.cpp** - Image and video generation
+> L129: pip install cyllama
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fc0f4316a776` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0585b15fe6cf` · [字段定义](../../DATASET.md)*

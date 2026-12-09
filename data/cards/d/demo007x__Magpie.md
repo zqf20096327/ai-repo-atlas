@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/demo007x/Magpie) · [官网](https://demo007x.github.io/Magpie/) · 个人维护 · 中文 README
 
-**macOS/Windows 划词浮条工具：选中文本即得 AI 翻译/解释/摘要**
+**macOS/Windows 划词即取 AI 翻译/解释/总结的悬浮条工具**
 
-基于 Tauri 2 + Rust + React 的划词工具：在任意应用中选中或截取文本，就地弹出浮条，提供翻译、解释、摘要（流式）等 16 个动作；支持截屏 OCR、离线词典、实体识别（链接/电话/日期），并可将结果写入 Obsidian 或 Anki。模型侧采用 BYOK：预置多个服务的一键配置，也支持任意 OpenAI 兼容端点。开发需 Rust 1.80+、Node 20+、pnpm；macOS 需辅助功能等权限，Windows 无需授权。API key 以明文存于本地 settings.json。
+面向日常大量阅读与处理文本的用户：在任意应用中划词或截屏，就地弹出悬浮条，流式返回翻译、解释、总结结果，并自动识别链接、电话、日期等实体一键处置。采用 BYOK 模式接入模型服务（DeepSeek、Kimi、Qwen、OpenAI 等预设及任意 OpenAI 兼容端点），另配九种机器翻译通道、离线词典、本地 OCR、结果写入 Obsidian/Anki。技术栈为 Tauri 2 + Rust + React；macOS 需辅助功能等权限，API key 目前明文存于本地 settings.json。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 任意应用划词/截屏触发浮条，16 个可配置动作
-- BYOK 接入 DeepSeek、OpenRouter 等预置服务及任意 OpenAI 兼容端点
-- 10 条翻译通道：LLM + 9 个机器翻译引擎
-- OCR 结果一键写入 Obsidian / Anki，无需插件
+- 任意应用划词触发悬浮条，十六种动作流式返回结果
+- BYOK 接入 DeepSeek/Kimi/Qwen/OpenAI 等及任意 OpenAI 兼容端点
+- 屏幕区域截取配合端侧 OCR，一步完成识别后翻译/解释/总结
+- 结果一键写入 Obsidian 日记/任务/知识卡，或经 AnkiConnect 存入 Anki
 
 ## 适用场景
 
-- 阅读英文资料时划词即得翻译和解释
-- 识别图片视频中的文字并直接翻译或保存
-- 把选中的内容一键存入 Obsidian 日记或 Anki 卡片
+- 阅读英文资料时划词即时翻译和解释，不用切换应用
+- 把图片、视频、扫描件里的文字截取出来直接识别处理
+- 剪藏网页片段到 Obsidian 或制作 Anki 单词卡
+- 从一段文字中一键提取链接、电话、日期并生成日历事件
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L23: **Magpie (拾趣)** is a text-selection AI tool: select text in *any* app on macOS or Windows, or capture a region of t
 > L72: - **BYOK model services** — bring your own API key; one-click presets for DeepSeek, Volcengine (Doubao), Zhipu, Kim
+> L165: Released under the MIT license.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dbc07cf3bb3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3826d05f67d2` · [字段定义](../../DATASET.md)*

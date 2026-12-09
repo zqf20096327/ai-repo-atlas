@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · 推送 2026-12-08 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
 
-**让 AI 助手经 MCP 控制 Blender 的服务器与插件（127 工具）**
+**让 Claude/Cursor 等 AI 助手通过 MCP 操控 Blender 的付费工具**
 
-由 Blender 插件与 Python MCP 服务器组成的工具，将 Blender 的场景、材质、灯光、修改器、动画、几何节点等操作暴露为 127 个 MCP 工具，供 Claude Code、Claude Desktop、Cursor、Windsurf 等客户端以自然语言驱动 Blender。默认 stdio 传输，可选 Streamable HTTP 远程连接；采用懒加载（初始 15 个工具）并针对不支持的客户端提供 eager 模式。付费分发：itch.io 一次性 $15 或 Gumroad 订阅 $5/月（含 7 天试用，订阅版需 license key），插件部分 MIT。
+由 Blender 插件与 Python MCP 服务器组成的工具包，需在 itch.io 或 Gumroad 付费购买后下载 ZIP 安装。提供 129 个工具、覆盖 17 类 Blender 操作（场景、材质、着色器节点、灯光、修改器、动画、几何节点、渲染、导入导出、绑骨等）。默认 stdio 传输，可选 Streamable HTTP 远程连接；默认惰性加载 18 个核心工具；附带的 MCP Pro Gate 可对 execute_python 代码做静态检查、审计日志与 lean 模式，另含 12 个 Agent Skills。要求 Blender 4.0+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 127 个工具覆盖 17 类 Blender 操作（材质、几何节点、绑定、渲染、导入导出等）
-- 支持 stdio 与 Streamable HTTP 两种 MCP 传输
-- 懒加载机制：初始加载 15 个工具，按类别按需启用
-- 集成 Poly Haven、Sketchfab 资产
+- 129 个工具覆盖 17 类 Blender 操作
+- 惰性加载：初始仅注册 18 个核心工具，按类别启用
+- MCP Pro Gate：代码静态检查、审计日志与 lean 模式
+- 附 12 个 Agent Skills（SKILL.md），含无需连接时的 bpy 配方
 
 ## 适用场景
 
-- 用自然语言让 Claude/Cursor 操作 Blender 建模、布光、渲染
-- 批量多机位渲染与转台动画生成
-- 通过对话设置 PBR 材质与三点布光工作流
+- 用自然语言在 Blender 里建模、打光、做动画
+- 远程通过 HTTP 连接控制 Blender 场景
+- 限制 AI 生成代码的文件/网络访问并留下审计记录
 
 ## 场景标签
 
- · 领域:3D 创作/AI 工具集成
+ · 领域:3D 制作/创意工具
 
 ## 证据(README 行号)
 
 > L3: Control Blender entirely from AI assistants (Claude Code, Claude Desktop, Cursor, Windsurf) via MCP.
-> L5: **127 tools across 17 categories** — Scene management, materials, shader nodes, lights, modifiers, animation, geomet
-> L141:     │ MCP Protocol (stdio)
+> L5: **129 tools across 17 categories** — Scene management, materials, shader nodes, lights, modifiers, animation, geomet
+> L7: ## Pricing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e420e95bc892` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `199b7fbeec66` · [字段定义](../../DATASET.md)*

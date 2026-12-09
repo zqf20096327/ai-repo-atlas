@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 编码 agent 提供本地跨会话长期记忆的插件**
+**DeepSeek Harness 编码 agent 的本地跨会话长期记忆插件**
 
-以 SQLite 为存储的 DeepSeek Harness 插件，为编码 agent 提供跨会话长期记忆：23 个窄参数工具覆盖保存、混合检索（FTS5 + 本地向量 RRF）、证据门判定、来源审计、SM-2 间隔重复复习与蒸馏。全部推理与嵌入本地完成，零外部服务、零 API Key，一条 npm/dsh 命令安装即用；配套 Web 管理面板（中/英/俄），数据可导出 Markdown/JSON 及 Obsidian/Logseq 镜像。依赖宿主 DeepSeek Harness 运行。
+面向 DeepSeek Harness 的纯本地 SQLite 长期记忆插件，一条 dsh plugin 命令安装即用，零外部服务、零 API Key、零 Docker。提供 23 个窄参数 engram_* 工具覆盖保存/检索/事实链/时间线/审计/导出/蒸馏/复习；混合检索由 FTS5 与本地 WASM 嵌入模型 RRF 融合，嵌入下载失败自动降级纯关键词。包含证据门（engram_assess 代码强制三条件）、来源三级溯源审计、SM-2 间隔重复复习、摄取脱敏与提示注入防护，配九视图 Web 管理面板（中英俄文）。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 混合检索：FTS5 + 本地向量 RRF 融合，嵌入离线运行、失败降级纯关键词
-- 证据门：代码强制检索充足性判定，判定写入审计日志
-- SM-2 间隔重复复习：只给坐标与门牌线索，先回忆后揭示
-- 零外部服务零 API Key，入库脱敏与提示注入防护
+- 23 个窄参数工具覆盖记忆保存/检索/审计/复习全生命周期
+- FTS5 + 本地向量 RRF 混合检索，嵌入离线运行、失败降级纯关键词
+- 证据门：代码强制「声称充足+有效证据+nextStrategy=answer」三条件
+- SM-2 间隔重复复习与来源会话/轮次/seq 三级溯源审计
 
 ## 适用场景
 
-- 让编码 agent 在新会话记住我的偏好与项目约定
-- 把历史会话回填成结构化记忆库供检索
-- 需要本地部署、不依赖云服务的 agent 记忆方案
+- 让编码 agent 跨会话记住我的项目约定和个人偏好
+- 本地离线环境下为 agent 提供长期记忆，不依赖外部服务
+- 入库前自动脱敏 API key 和身份证号等敏感信息
+- 用管理面板审计、导出和维护 agent 的记忆库
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L1: dsh-engram · 记忆宫殿 — DeepSeek Harness 跨会话长期记忆插件（位置当索引 · 固定路线定顺序 · 骨架长期复用 · 标记独一无二）
-> L5:  Local-first long-term memory for your coding agent.
 > L6: 纯本地 SQLite 的跨会话长期记忆： 零外部服务 · 零 API Key · 零 Docker ，一条命令装完即用。
+> L7: 23 个窄参数工具 · 混合检索（FTS5 + 本地向量 RRF）· 证据门 · 全链路审计 · SM-2 间隔重复复习 · 面板中英俄文。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `536066ee001a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7672d428f5d8` · [字段定义](../../DATASET.md)*

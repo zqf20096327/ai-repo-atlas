@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
-**构建可验证奖励的 RL 环境库并记录 agent 轨迹**
+**给 RL 训练团队与研究者的可验证奖励环境库**
 
-Python 库，面向构建 gym 与轨迹数据集的团队和在其上训练模型的研究者。核心机制：QA 门在训练前用空答案、桩答案、奖励劫持答案攻击环境；验证器与答案进程隔离、无网络；基础设施故障不给判定而非计 0 分。内置 38 个环境与基准导入（SWE-bench Pro、Terminal-Bench 2.0 等），支持 TRL/verl/OpenRLHF/Axolotl 训练集成，逐步记录 agent 轨迹（token 用量与成本）并导出 JSONL/Parquet/ATIF，附带本地 Web UI 与 HTTP API。许可证为 PolyForm Noncommercial，本地 Linux 运行需 bubblewrap。
+DeepGym 是一个 Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹：内置 QA 门用捷径答案（空答案、作弊答案）攻击环境，验证器与答案分进程隔离运行（无网络、只回传纯数据），基础设施故障时返回无裁决而非 0 分，避免污染训练基线。提供 38 个内置环境、基准导入（SWE-bench Pro、BigCodeBench 等）、轨迹导出（JSONL/Parquet/ATIF）、本地 Web UI 与 REST API，并与 TRL、verl、OpenRLHF、Axolotl 等训练框架集成。训练者与研究 RL 环境构建者是目标用户。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Python 库，面向构建 gym 与轨迹数据集的团队和在其上训练模�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- QA 门用奖励劫持答案攻击环境，未通过即判失败
-- 答案与验证器进程隔离运行，基础设施故障返回无判定
-- 轨迹逐步记录出处、token 用量与成本，导出 JSONL/Parquet/ATIF
-- 38 个内置环境、5 个 computer-use 桌面与多基准导入
+- QA 门：用空答案/作弊答案攻击环境，任何环境作弊得奖励即判失败
+- 答案与验证器分进程隔离运行，基础设施故障返回无裁决而非 0 分
+- 轨迹逐步记录含出处、token 用量与成本，支持 JSONL/Parquet/ATIF 导出
+- 38 个内置环境，兼容 verl/TRL/OpenRLHF/Axolotl 训练框架
 
 ## 适用场景
 
-- 为 RLHF/GRPO 训练构建带可信奖励的代码与 agent 环境
+- 为 GRPO 等强化学习训练构建防奖励作弊的环境
 - 记录并导出 agent 轨迹作为训练数据集
-- 对比两个模型或 agent 在同一任务集上的通过率与显著性
-- 组织专家盲评队列并校准 LLM 判分
+- 对比 base 模型与 checkpoint 在同一任务上的 pass@k 表现
+- 组织专家盲评队列并校准 LLM judge
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Python 库，面向构建 gym 与轨迹数据集的团队和在其上训练模�
 ## 证据(README 行号)
 
 > L11: DeepGym is a Python library for teams that build gyms and trace datasets, and for
-> L65: |A QA gate|Before you train, `deepgym qa` attacks each environment with answers that should earn nothing: empty, st
+> L67: |Traces|Agent episodes are recorded step by step with their provenance, token usage and cost, and exported as JSONL
 > L216: |Training and eval|[verl][verl] (reward function and agent loops), [TRL][trl], [OpenRLHF][openrlhf], [Axolotl][axo
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a27ed773971d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c13cf8eb4acb` · [字段定义](../../DATASET.md)*

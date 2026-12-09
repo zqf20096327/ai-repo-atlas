@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sehoon787/my-codex) · [官网](https://sehoon787.github.io/my-codex/) · 个人维护
 
-**面向 Codex CLI 的一体化 agent 装配套件：17 个 agent 与技能即装即用**
+**为 Codex CLI 装配多代理编排、技能与 MCP 服务器的 harness**
 
-为 OpenAI Codex CLI 提供的一键安装 agent harness：通过 install.sh 安装 17 个核心 agent、110+ 技能条目与 3 个 MCP 服务器（Serena 语言符号服务、Headroom 上下文压缩、codeburn 成本统计）。核心机制是 Boss 元编排层——不写代码，而是在会话启动时构建能力注册表，对请求分类并按优先链（技能→专家 agent→多 agent→通用兜底）经 spawn_agent 委派，完成后独立读文件、跑测试验证。另提供 my-claude 姊妹项目适配 Claude Code。
+面向 OpenAI Codex CLI 的一键安装代理装配器（harness）：安装脚本部署 Boss 元编排器、19 个核心代理（另有 17 个可选 AI 专家代理包）与 110 条技能条目（默认 core 配置仅向 Codex 暴露 30 条，可按 lane/profile 扩展），并注册 3 类 MCP 服务器（Serena、Headroom、托管型 context7/exa/grep.app）。Boss 在会话启动时通过 hook 构建能力注册表，经意图分类→能力匹配→spawn_agent 委派→独立验证四阶段路由任务。通过 curl 安装脚本或 git clone 安装，提供 AI 代理自行安装的指引文档。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Boss 元编排：运行时发现全部 agent/技能/MCP 工具并路由任务，无需配置文件
-- 一键安装 17 个核心 agent 与可选 data-ai/llmops 扩展包（各含 13/4 个 agent）
-- 技能档案机制：默认 core 档案仅暴露 30 项技能，规避 Codex 技能预算截断
-- 整合 16 个开源项目（含 ast-grep、context7、exa 等工具链），来源与到达方式逐项记录
+- Boss 元编排器：发现→意图分类→能力匹配→spawn_agent 委派→失败重试验证
+- 会话启动时自动构建能力注册表（含本仓库未安装的代理与技能）
+- 123 技能按 profile/lane 管理，默认 core 仅暴露 30 条以规避 Codex 技能描述截断
+- 可选安装 Serena、Headroom、codeburn 三个伴生工具，Windows 下修补 npm shim
 
 ## 适用场景
 
-- 为 Codex CLI 一次性配置好专家 agent 与技能库
-- 让 Boss 编排器把编码任务自动委派给合适的专家 agent
-- 在 Codex 与 Claude Code 两种 harness 间保持一致的技能暴露面
+- 为 Codex CLI 快速装配一套多代理编排与专家代理
+- 让主会话按任务类型自动委派给 executor/planner/security-reviewer 等专家
+- 用 MCP 集成符号级代码检索、上下文压缩与文档/网页检索
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `0c174ff7fa50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f1ea871ed912` · [字段定义](../../DATASET.md)*

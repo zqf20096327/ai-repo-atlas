@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gmpetrov/brigade) · [官网](https://www.brigade.lol) · 个人维护
 
-**自托管 AI 队友平台：复用 Claude/ChatGPT 订阅跑公司任务**
+**自托管 AI 队友平台：复用你的 Claude/ChatGPT 订阅跑代理团队**
 
-开源自托管的 AI 团队协调平台（MIT）：每个"队友"即一个以用户本人账号登录的 Claude Code 或 Codex CLI 实例，配独立云端/本地计算机、App 权限、记忆与技能。支持多账号额度接力、触发器与定时任务、写操作审批队列、手机端推送、操作全量日志与每日用量上限。本地运行需 Node.js 24、pnpm 与 Docker；免费版跑在自己电脑上，另提供按工作区订阅的 Brigade Cloud。
+MIT 许可的自托管平台，将多个以用户自己账号登录的 Claude Code / Codex CLI 实例组织为各司其职的 AI 队友：每个队友拥有独立线程、App 权限、浏览器、记忆与技能库，通过触发器/定时例程自动启动任务，写操作可配置为等待人工审批。支持多个同供应商账号额度接力、云端/本地计算机间迁移线程、手机审批面板，并可接入任意 MCP 服务器。本地运行需 Node.js 24、pnpm 与 Docker（或嵌入式 PostgreSQL 预览脚本），另提供每月 $99 的 Brigade Cloud 托管版。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 队友即官方 Claude Code/Codex CLI，用用户自有订阅运行，不产生额外 AI 计费
-- 多账号额度接力：同供应商账号用尽自动切换
-- 触发器/定时任务自动启动线程，写操作可设为等待人工批准
-- 凭据存于 vault，队友不接触密码；每步操作记录为事件可回放
+- 队友运行官方 Claude Code / Codex CLI，使用用户自己的订阅账号
+- 多账号额度接力：同一供应商账号达限后任务中切换
+- 触发器/例程自动启动线程，写操作可配置人工审批
+- 支持任意 MCP 服务器接入及 Gmail/GitHub/Stripe 等 App
 
 ## 适用场景
 
-- 同时管理多个 Claude Code/Codex 会话并追踪各自状态
-- 让 AI 队友自动处理客服邮件、营销与销售跟进
-- 笔记本关机后让任务在云端计算机继续运行
-- 需要审批机制控制 AI 对 Stripe/邮件等的写操作
+- 用已订阅的 Claude Max/ChatGPT Pro 运行多个编码与运营代理
+- 统一管理散落在多个终端里的 agent 会话并在手机上审批
+- 让代理自动响应支付失败、新 issue、客户邮件等事件
 
 ## 场景标签
 
@@ -38,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L24: Each teammate is the real **Claude Code** or **Codex**, signed in with your own account, with a job, its own
 > L170: - **The runner** links a computer to the workspace and runs each thread with the real Claude Code or Codex CLI,
 > L179: Brigade is open source under the MIT license. The whole product is in this repository: we don't gate features.
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `6d8ddf9a5291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2d408403db61` · [字段定义](../../DATASET.md)*

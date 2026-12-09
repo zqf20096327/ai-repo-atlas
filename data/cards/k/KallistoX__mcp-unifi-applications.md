@@ -2,44 +2,44 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
 
-**供 AI agent 查询 UniFi 官方 API 文档的 MCP server**
+**为 AI agent 提供可查询 UniFi API 文档的 MCP server**
 
-将 Ubiquiti 官方 UniFi API 文档（Network、Protect、Site Manager、InnerSpace、Mobility、Carrier Fabric 六个应用）打包进 Python 包，通过 MCP 协议向 AI agent 提供 10 个工具：模糊检索端点、查看端点 schema、按字段下钻 schema 子树、获取 5 种语言的代码示例与响应样例等。只读、无需控制器凭据，文档随包内置，另有每周自动抓取新版本的工作流。安装依赖 uv，支持 Claude Code、Claude Desktop 及任意支持 mcpServers 配置的客户端。
+将 Ubiquiti 官方 UniFi API 文档（Network、Protect、Site Manager、InnerSpace、Mobility 及已下线的 Carrier Fabric 的最后版本）打包为 MCP server 供 agent 查询。提供端点模糊搜索、按字段的 schema 子树下钻、五种语言（curl/Go/Node.js/Python/Ansible）示例与响应样例共 10 个工具。只读且无需控制器凭据，不接触真实网络；抓取的文档随包内置，自动工作流每周检查上游更新并发布新版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 个 MCP 工具：端点模糊搜索、schema 按字段子树下钻、5 种语言代码示例
-- 只读且免凭据，不连接控制器，文档随包内置无需 API key
-- 覆盖 Ubiquiti 发布 API 文档的全部 6 个应用，每周自动更新抓取
-- get_field_schema 只返回回答问题的 schema 子树而非完整 70 KB schema
+- search_endpoints/get_field_schema 支持端点搜索与字段级 schema 子树返回，避免整份 schema 进入上下文
+- get_example 提供 curl、Go、Node.js、Python、Ansible 五种语言的请求示例与响应样例
+- 覆盖 6 个 UniFi 应用 API，含 Ubiquiti 已下线的 Carrier Fabric 文档存档
+- 每周自动检查 developer.ui.com 并自动发布新 API 版本
 
 ## 适用场景
 
-- 让 AI agent 在不加载全部文档的情况下查询 UniFi API 用法
-- 为 UniFi API 生成指定语言（Go/Node/Python/curl/Ansible）的请求示例
-- 与控制网络的 control-plane 类 MCP server 配合使用
+- 让 Claude 等 agent 查询 UniFi API 端点、字段与示例来编写集成代码
+- 在 agent 上下文受限时按需获取小粒度的 API schema 片段
+- 查阅已从官方站点下线的 Carrier Fabric API 文档
 
 ## 场景标签
 
- · 领域:开发者工具/API 文档基础设施
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: An MCP server that makes the official UniFi API documentation
-> L13: It is **read-only and credential-free**. It serves documentation and never talks to
-> L107: |`search_endpoints`|Fuzzy search by name, path, method or description|
+> L133: or change live state. This one is a **knowledge plane** and never sees your network.
+> L15: It is **read-only and credential-free**. It serves documentation and never talks to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `114d3d4f7358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8ed12e71274d` · [字段定义](../../DATASET.md)*

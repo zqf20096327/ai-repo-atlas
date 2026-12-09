@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/pocket-agent) · [官网](https://www.kenkais.com) · 个人维护
 
-**常驻菜单栏的个人 AI 助手，带持久记忆与自动化例程**
+**驻留菜单栏的个人 AI 助手：持久记忆+定时自动化+Telegram**
 
-基于 Electron + Claude Agent SDK + SQLite + TypeScript 构建的 macOS 菜单栏个人 AI 助手：持续抽取并组织用户事实（项目、人物、偏好）供语义检索，提供定时执行的 Routines 自动化、隐藏窗口/接管 Chrome 两种浏览器自动化模式、最多 5 个隔离会话、Telegram 接入、内置任务与日历管理，以及 40+ 技能集成（Notion/GitHub/Slack 等）与 MCP 服务器支持。数据本地 SQLite 存储，对话经 Anthropic API 处理。安装方式为下载 macOS 安装包（Apple Silicon/Intel）或源码运行，需自备 Anthropic API key，仅支持 macOS。
+运行于 macOS 菜单栏的个人 AI 助手，面向终端用户。核心机制包括：主动抽取并组织用户事实与偏好的持久记忆（SQLite 本地存储，语义检索）、可定时执行的 routine（带工具与浏览器自动化权限的完整 agent 执行）、学习用户协作偏好的 soul 系统、最多 5 个记忆隔离会话、带登录态的浏览器自动化（隐藏窗口/Chrome 调试两种模式）、40+ 技能集成与 MCP 扩展。依赖 Anthropic API key；提供 Mac 安装包与源码开发方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 持久记忆系统：抽取并组织用户事实，支持语义检索历史信息
-- 定时 Routines：带工具与浏览器自动化的完整 agent 执行
-- 浏览器自动化两模式：隐藏 Electron 窗口 / 接管已登录 Chrome 会话
-- 40+ 技能集成与 MCP 服务器支持，最多 5 个隔离会话
+- 主动抽取事实的持久记忆，SQLite 本地存储+语义检索
+- 定时 routine 执行完整 agent 任务（工具+浏览器自动化）
+- 40+ 技能集成与 MCP server 扩展，含终端访问
+- Telegram 接入，群聊可绑定独立会话
 
 ## 适用场景
 
-- 让桌面常驻助手记住我的偏好与项目上下文，随时对话
-- 设置每日例程自动汇总日历、Slack 并生成简报
-- 通过 Telegram 在手机端继续使用同一记忆与工具
-- 自动化需要登录态的网页操作（表单填写、数据抓取）
+- 让助手每天早上汇总日历和 Slack 简报
+- 自动化需要登录态的网页操作与数据抓取
+- 工作/个人事务用隔离会话分开始终记忆
+- 通过手机 Telegram 随时与同一助手对话
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: **Pocket Agent** is a personal AI that lives in your menu bar 24/7. It remembers everything, learns who you are, an
-> L137: Stack: Electron + Claude Agent SDK + SQLite + TypeScript
+> L13: **Pocket Agent** is a personal AI that lives in your menu bar 24/7. It remembers everything, learns who you are, an
+> L41: These aren't just reminders. They're full agent executions with access to tools, browser automation, and your conve
+> L143: Stack: Electron + Claude Agent SDK + SQLite + TypeScript
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `df2c4534927e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `da95f7e24ee2` · [字段定义](../../DATASET.md)*

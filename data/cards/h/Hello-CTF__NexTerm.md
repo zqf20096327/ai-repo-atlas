@@ -2,9 +2,9 @@
 
 ⭐ 67 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
 
-**面向服务器运维者的自托管一体化终端工作台**
+**面向运维开发者的自托管一体化终端工作台，集成 SSH 与 AI 助手**
 
-一个可自托管的终端工作台，覆盖 SSH、WinRM、Telnet、SFTP、Docker、MySQL/PostgreSQL/Redis 管理与端口转发、主机监控等运维功能。AI 部分：助手可读取终端、文件和容器排查问题，写操作需用户确认；模型可在设置中接入任意 OpenAI 兼容接口或 Anthropic Messages API 的 Claude。支持多用户、双因素认证、审计日志与加密同步。桌面端提供 Windows/macOS/Linux/Android/iOS 安装包，服务端通过脚本部署。
+可自托管的终端工作台：提供持久终端、命令块、历史回放、分屏与命令广播，覆盖 SSH/WinRM/Telnet/RDP/VNC 等连接方式，集成远程文件管理、Docker、MySQL/PostgreSQL/Redis、端口转发与主机监控；AI 助手可读取终端、文件和容器排查问题，写操作需用户确认。桌面端提供 Windows/macOS/Linux/Android/iOS 安装包，服务端支持多用户、双因素认证与加密同步。同步非端到端加密，需使用受信服务端。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- AI 助手读取终端、文件和容器排查问题，写操作需确认
-- 持久终端：断网或关闭后回来接管并补回输出
-- 支持 OpenSSH、Termius、PuTTY 等多种来源导入主机
-- 多平台安装包与服务端自托管（多用户、2FA、审计日志）
+- AI 助手读取终端、文件和容器排查问题，写操作经确认
+- 支持 SSH/WinRM/Telnet/RDP/VNC 等多种连接与终端回放分享链接
+- 可从 OpenSSH、Termius、PuTTY、MobaXterm 等导入主机配置
+- 自托管服务端提供多用户、双因素认证与审计日志
 
 ## 适用场景
 
-- 集中管理多台服务器的 SSH/WinRM 终端会话
-- 让 AI 助手帮忙排查服务器与容器问题
-- 用服务端在多设备间同步主机配置与凭据
+- 统一管理大量服务器的 SSH 与 WinRM 终端会话
+- 让 AI 助手协助排查服务器与容器问题
+- 通过限时回放链接分享终端操作记录给他人查看
 
 ## 场景标签
 
- · 领域:开发运维/终端工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L19: - **AI 助手**：读取终端、文件和容器排查问题，写操作经你确认
-> L54: 3. （可选）在「设置 → 模型」接入任意 OpenAI 兼容模型，或通过 Anthropic Messages API 接入 Claude 模型。
+> L5: **一个可自托管的工作台，管好每一台服务器。**
+> L20: - **AI 助手**：读取终端、文件和容器排查问题，写操作经你确认
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `746c5c68d524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7e5538251065` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/obra/edition) · 个人维护
 
-**自托管 RSS/Atom 阅读器：聚合同一事件为中性简报**
+**自托管单用户 RSS 阅读器，提供 AI 聚合简报**
 
-面向重度订阅用户的单用户自托管 RSS/Atom 阅读器，将多个来源对同一事件的报道聚类为带引用的中性故事简报，按早/午/晚生成日期化 Front Page，支持自定义提示词驱动的主题流、More/Less 亲和排序、内置稍后读、Readability 全文提取与离线 PWA 同步。技术上是单个静态 Go 二进制加内嵌 React 前端，数据存于单文件 SQLite（WAL + FTS5 + 进程内向量索引）。AI 功能需配置 LunaRoute 网关 API key，未设置时 AI 任务暂停、订阅阅读仍可用。
+单静态 Go 二进制、内嵌 React/TypeScript 前端、纯 Go SQLite（WAL+FTS5+进程内向量索引）的自托管 RSS/Atom 阅读器。核心功能：多源重复报道聚合为一条带引用的中立简报、按早/午/晚生成的日期化 Front Page、可自定义聚类 prompt 的主题流、Read It Later、Readability 全文提取、离线 PWA、OPML 导入导出与 FreshRSS 历史迁移。AI 部分经 LunaRoute 网关调用嵌入、判定与生成模型，未配置 API key 时 AI 功能暂停，基础阅读与稍后读不依赖 key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多来源报道聚合成带引用的中性故事简报，支持语义检索 Previous Coverage
-- 自定义主题流：用名称加聚类提示词创建，保存前可预览匹配帖子
-- 单个静态 Go 二进制 + 单文件 SQLite，无外部数据库服务器
-- 支持 OPML 导入导出与 FreshRSS SQLite 历史完整迁移
+- 多源重叠报道聚合成带内联引用的故事简报
+- 自定义名称与聚类 prompt 的主题流，保存前可预览匹配
+- OPML 2.0 导入导出与 FreshRSS SQLite 历史迁移
+- 纯 Go SQLite 单文件存储，无外部数据库服务器
 
 ## 适用场景
 
-- 聚合大量订阅源，把重复报道压成一条简报来读
-- 按自定义主题（如某公司/产品）追踪跨源报道
-- 在手机离线阅读订阅内容
-- 从 FreshRSS 迁移现有订阅与已读状态
+- 订阅列表过多时把重复报道合并为一条简报阅读
+- 自托管一个支持全文搜索与离线同步的 RSS 阅读器
+- 从 FreshRSS 迁移现有订阅与已读历史
+- 用自定义 prompt 建立特定主题的追踪流
 
 ## 场景标签
 
-`语义搜索` `文档解析` · 领域:知识与检索
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Edition is a fast, self-hosted, single-user RSS and Atom feed reader built to make heavy subscription lists calm and
-> L55: - **AI pipeline:** Uses LunaRoute (`https://gw.lunaroute.com/v1`) for embeddings (`/v1/embeddings`), fast calibrate
-> L61: An agent can follow `llms.txt` on your behalf. Feed reading and Read It Later work without a LunaRoute key. Add one
+> L56: - **AI pipeline:** Uses LunaRoute (`https://gw.lunaroute.com/v1`) for embeddings (`/v1/embeddings`), fast calibrate
+> L62: An agent can follow `llms.txt` on your behalf. Feed reading and Read It Later work without a LunaRoute key. Add one
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0d7f477185ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `195008b34eac` · [字段定义](../../DATASET.md)*

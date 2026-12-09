@@ -1,16 +1,16 @@
 # arrase/ollama-agent
 
-⭐ 31 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护
 
-**本地优先的通用 AI agent CLI/REPL，经 Ollama 运行本地模型**
+**基于 Ollama 本地模型的通用命令行 AI Agent**
 
-基于 Ollama 原生 API 的命令行 agent：提供 CLI 与 Textual/Rich 构建的交互式 REPL，通过可编辑的 Jinja2 系统提示模板把 agent 定义为通用助手而非仅编码助手。直接读取 GGUF 元数据动态设置 num_ctx、按 Modelfile 自动发现采样参数、按服务器指标精确计数 token，85% 容量时自动压缩上下文。支持 HITL/YOLO/Stealth 模式、@文件注入、MEMORY.md 持久记忆、本地 Qdrant RAG、MCP 外部工具与专用子 agent。需 Python 3.11+ 与本地 Ollama 及工具调用模型。
+运行于本地硬件的通用型 AI 助手，通过 Ollama 原生 API 与本地模型交互，提供 CLI 与基于 Textual/Rich 的交互式 REPL。机制包括：系统提示词为可编辑的 Jinja2 模板、自动检测模型上下文容量与采样参数、上下文自动压缩、工具操作人工确认（含 YOLO/Stealth 模式）、@-mention 文件注入、跨会话记忆、本地 RAG（Qdrant）、MCP 扩展与子代理。要求 Python 3.11+ 与本地运行的 Ollama，通过 pipx 或 pip 从源码仓库安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 直连 Ollama 原生 API：动态 num_ctx、Modelfile 采样参数自动发现、精确 token 计数
-- 85% 容量自动上下文压缩（摘要旧轮次、修剪工具输出、历史落盘）
-- 本地 RAG（Qdrant + Ollama embeddings）、MCP 扩展与专用子 agent
-- 可编辑系统提示模板 + 15 种内置界面语言
+- 系统提示词为可编辑 Jinja2 模板，支持运行时重置
+- 读取 GGUF 元数据与 Modelfile 自动配置上下文与采样参数
+- 支持 MCP 工具扩展、子代理与本地 RAG（Qdrant）
+- 15 种内置界面语言并自动检测系统 locale
 
 ## 适用场景
 
-- 在本地机器上跑一个可自定义行为的通用 AI 助手
-- 通过 @-mention 注入文件做文档分析或日志排查
-- 用本地模型搭建带本地知识库（RAG）的个人问答助手
+- 在本地与 Ollama 模型进行命令行 agent 对话与任务自动化
+- 自定义系统提示词打造研究分析/系统管理/写作等专属 agent
+- 为本地文档构建 RAG 知识库并检索问答
+- 通过 MCP 接入外部工具并配置子代理
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L30: **Ollama Agent** is an autonomous, local-first AI assistant that runs entirely on your hardware through Ollama. It'
 > L65: Most agents treat Ollama as a dumb OpenAI-compatible proxy. They send requests to `/v1/chat/completions`, cross the
+> L80: - **Ollama** running locally (or reachable via network)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b03d1b65291d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `868bc746e094` · [字段定义](../../DATASET.md)*

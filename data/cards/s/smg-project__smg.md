@@ -2,9 +2,9 @@
 
 ⭐ 768 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/smg-project/smg) · [官网](https://lightseek.org/smg) · 组织维护
 
-**面向大规模 LLM 部署的引擎无关模型路由网关**
+**面向大规模 LLM 部署的 Rust 模型路由网关**
 
-用 Rust 编写的 LLM 网关，集中管理推理 worker 生命周期，在自托管引擎与云服务商之间做流量负载均衡，统一暴露单一端点。核心机制包括基于 KV-cache 状态的 radix tree 缓存感知路由、原生 gRPC 流水线、prefill/decode 分离、10 种路由策略、Kubernetes pod 发现、多租户控制、OIDC/API-key 认证、WASM 中间件插件、MCP 工具执行，以及 90+ Prometheus 指标与 OpenTelemetry 追踪。聊天历史存储支持 PostgreSQL、Oracle、Redis 或内存，数据留在用户自有基础设施内。
+SMG（Shepherd Model Gateway）是一个引擎无关的 LLM 网关，集中管理推理 worker 生命周期，在自托管引擎与云厂商之间做流量均衡与负载分配，提供统一 API 端点。关键机制包括基于 KV-cache 状态的 radix tree 前缀感知路由、原生流式 gRPC 管线、tokenization 缓存、prefill/decode 分离、10 种路由策略、WASM 中间件插件与 MCP 工具执行。企业侧特性涵盖多租户控制、API-key 认证与 OIDC、90+ Prometheus 指标与 OpenTelemetry 追踪，聊天历史存储可在自有基础设施内。提供 Docker 镜像与 Python 启动器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 缓存感知路由：以 radix tree 跟踪各 worker 的 KV-cache 状态复用前缀
-- OpenAI Chat Completions/Responses/Embeddings 与 Anthropic Messages、Gemini Interactions 等多套 API 覆盖
-- 10 种路由策略与 21 个 tool-call 解析器、16 个 reasoning 解析器
-- SWIM gossip 与 CRDT 复制状态的多节点高可用部署
+- Cache-aware routing 用 radix tree 追踪各 worker KV-cache 以复用前缀
+- 统一 OpenAI/Anthropic/Gemini API 兼容，覆盖 HTTP 与 gRPC 后端
+- 10 种路由策略与 Kubernetes 原生 pod 发现
+- WASM 插件扩展与 MCP 工具执行（含审批策略与审计日志）
 
 ## 适用场景
 
-- 统一接入 vLLM/SGLang 等自托管引擎与 OpenAI/Anthropic 等云服务商
-- 大规模部署中最大化 GPU 利用率并均衡多个推理 worker 的负载
-- 多租户场景下按租户做优先级调度、限流与可观测性监控
+- 把多个 vLLM/SGLang/TensorRT-LLM worker 收敛到一个统一端点做负载均衡
+- 同时接入自托管引擎与 OpenAI/Anthropic/Gemini 等云厂商 API
+- 多租户场景下需要按租户做优先级调度、认证与可观测性
+- 生产部署中需要聊天历史与数据不出自有基础设施
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Engine-agnostic, high-performance model-routing gateway for large-scale LLM deployments. SMG centralizes worker lif
-> L24: |**🔌 One API, Any Backend**|Route to self-hosted engines over HTTP or gRPC, or to OpenAI, Anthropic, Gemini, and xA
-> L65: |**Self-Hosted Engines**|vLLM · SGLang · TokenSpeed · TensorRT-LLM · MLX (Apple Silicon) · any OpenAI-compatible se
+> L29: **API Coverage:** OpenAI Chat Completions, Completions, Embeddings, Rerank, and Classify; Responses and Conversatio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `571ff2ee8105` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b3d266f6cd2` · [字段定义](../../DATASET.md)*

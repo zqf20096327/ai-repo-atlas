@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
 
-**在 Intel GPU 上运行/基准/剖析 HF 模型的 Agent 技能集**
+**在 Intel GPU 上部署、测试、分析 HF 模型的 Agent 技能集**
 
-Intel 维护的一组 Agent Skills，遵循 Agent Skills 规范，面向 Intel Arc/Battlemage（XPU）GPU，覆盖主机准备、VRAM 容量估算、部署配置推荐、模型运行（PyTorch+Transformers、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL）、基准测试、性能剖析及 CUDA 到 XPU 的代码迁移。技能不直接翻译 CUDA C++ 内核到 SYCL。通过 git clone 脚本、Claude Code 插件市场或 Gemini CLI 扩展安装到各类支持该规范的 agent。
+Intel 维护的一组遵循 Agent Skills 规范的技能包，面向使用 Intel Arc/Battlemage 独显（XPU）的开发者：通过自然语言提示驱动 AI 助手完成主机准备、VRAM 适配估算、模型部署、基准测量与性能剖析。覆盖 PyTorch+Transformers、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL 四条运行栈，并含 CUDA→XPU 代码迁移评估与改写。通过 git clone 加 install.sh、Claude Code 插件市场或 Gemini CLI 扩展安装，可分发到多个 agent 的 skills 目录。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Intel 维护的一组 Agent Skills，遵循 Agent Skills 规范，面向 Intel A
 
 ## 能力要点
 
-- 覆盖 24+ 技能：setup/plan/run/benchmark/profile/migrate 五阶段
-- 支持 PyTorch-XPU、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL 四条运行栈
-- 提供 CUDA 到 XPU 的代码评估与 PyTorch 移植技能
-- 兼容 Claude Code、Cursor、Gemini CLI、OpenAI Codex 等多种 agent
+- 覆盖部署全流程的 20+ 技能：系统准备、适配估算、运行、基准、剖析、迁移
+- model-can-it-fit 从 HF config.json 估算 VRAM（拒绝 diffusion 模型）
+- 支持 Claude Code、Cursor、Gemini CLI、OpenAI Codex 等 Agent Skills 标准兼容 agent
+- 集成 Intel VTune、Prometheus+Grafana 监控与 unitrace 内核级剖析
 
 ## 适用场景
 
-- 在 Intel Arc/Battlemage GPU 上部署和启动 Hugging Face 模型服务
-- 对运行中的 vLLM/SGLang 服务做吞吐与延迟基准测试
-- 用 VTune/unitrace 定位 GPU 推理慢的原因
-- 把现有 CUDA PyTorch 项目评估并移植到 Intel GPU
+- 在 Intel Arc GPU 上部署并服务 Hugging Face 模型
+- 测量 vLLM/SGLang 服务的 TTFT、吞吐与 prefix-cache 命中率
+- 定位模型推理慢的原因（host/CPU-GPU 拷贝/GPU 内核）
+- 评估并迁移现有 CUDA PyTorch 项目到 Intel GPU
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L17: A collection of Agent Skills for setting up, running, benchmarking, and profiling arbitrary Hugging Face safetensor
 > L19: Format follows the Agent Skills specification.
-> L86: ## Installing
+> L87: ## Installing
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d23ad1bd863b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `d4c4e09998f9` · [字段定义](../../DATASET.md)*

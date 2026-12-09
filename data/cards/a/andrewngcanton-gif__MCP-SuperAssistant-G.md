@@ -2,9 +2,9 @@
 
 ⭐ 617 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
-**把 Gemini 网页版与 AI Studio 接入本地 MCP 工具的 Chrome 扩展**
+**把 Gemini 网页版/AI Studio 接到本地 MCP 工具的 Chrome 扩展**
 
-基于原版 MCP SuperAssistant v0.7.3 的社区增强 Chrome 扩展，通过 MCP 协议把 Google AI Studio 与 Gemini 网页版订阅连接到本地项目：读码/搜码、编辑文件、运行终端命令，并自动完成多轮工具调用闭环。内置 Compact 精简工具说明、可选 RTK 压缩冗长命令输出，适配 WebCodex 桌面端，提供 Windows/macOS 一键启动脚本。免构建 .zip 安装，需 Node.js 启动本地 Proxy；暂不支持 Linux 与 Firefox。
+基于原版 MCP SuperAssistant v0.7.3 的社区增强 Chrome 扩展，在 Gemini 网页版与 Google AI Studio 页面注入 MCP 侧栏，将模型输出转为工具调用并自动回传结果，形成读码/改文件/跑构建测试的多轮闭环。复用已有网页订阅额度，不经 API 计费。通过 SSE 连接本地 Proxy 汇聚 stdio 服务器，深度适配 WebCodex 提供文件读写与终端命令工具；含 Compact 精简指令、RTK 输出压缩、中英双语界面。仅支持 Windows 与 macOS Chrome，不支持 Linux 与 Firefox。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多轮工具调用自动闭环：合批并发调用、拦截历史回放、跨会话隔离
-- Compact 精简工具说明与可选 RTK 输出压缩以控制上下文占用
-- 深度适配 WebCodex（v0.5.0/v0.5.1），提供 Windows/macOS 一键接入脚本
-- 免构建 .zip 安装，兼容任意标准 MCP 服务器
+- 免构建 .zip 加载，兼容标准 MCP 服务器与 WebCodex
+- 多工具并发合批与自动发送，含 60 秒以上慢工具等待
+- Compact 精简工具说明与可选 RTK 冗长输出压缩
+- 工具报错与裸 JSON 简写块的自动补发完整指令自愈机制
 
 ## 适用场景
 
-- 用已有的 Gemini 网页版订阅驱动本地编程助手，不额外购买 API
-- 让网页端 AI 直接读写本地项目文件并运行构建与测试
-- 同时管理多个 MCP 服务器的工具接入与自动执行
+- 用已有 Gemini 网页订阅驱动本地项目的读写与命令执行
+- 在 AI Studio 页面里跑多轮自动工具调用闭环
+- 通过 WebCodex 让网页模型像本地编程助手一样操作代码目录
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L7:  把 Google AI Studio 与 Gemini 网页版订阅变成一个免 API 账单焦虑的本地 AI 编程助手——自动完成「多轮读码 / 搜码 → 改文件 → 跑构建与测试 → 回传结果」的完整闭环。
 > L21: **MCP SuperAssistant G** 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），把已有的大模型订阅直接接到本地项目上。三条核心价值：
-> L23: 1. **零 API 账单焦虑，直连顶级长上下文模型。** 复用 Google AI Studio 免费额度，或直接使用你已订阅的 Gemini 网页版额度，无需另行购买 API。内置 **Compact** 精简工具说明控制上下
 > L25: 3. **零构建 `.zip` 安装，兼容任意 MCP 服务器。** 解压 `.zip` 后在 Chrome 直接加载，无需 Git 或 pnpm 源码构建；内置 Windows / macOS 一键启动脚本打通 WebCodex
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `df2dd206325f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8fa4c338d38a` · [字段定义](../../DATASET.md)*

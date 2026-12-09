@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brycewang-stanford/AER-Skills) · 个人维护 · 中文 README
 
-**面向经济学研究者的 AER 投稿全流程 agent skill 栈**
+**面向 AER/AEJ 稿件的经济学 agent skill 栈**
 
-供 Claude Code / Codex 等编码 agent 使用的 15 个 skill 包，覆盖经济学稿件从选题、文献定位、识别策略、正文与引言写作、表图规范，到投稿前一致性审计、模拟审稿、AEA 复现包与 R&R 回复信的流程。关键机制包括 12 步带门工作流、Crossref 引用核验的 groundedness 硬门、47 条数值断言的可运行 demo，以及由 CI 强制的质量校验（make preflight 等）。以 Claude Code 插件或 git clone 脚本安装。
+为《美国经济评论》系列期刊投稿流程构建的 agent skill 包，含 15 个 skill，覆盖选题、文献定位、识别策略、正文与引言写作、表图规范、AEA 复现包、模拟审稿与 R&R 回复。机制上提供 12 步带门工作流、Crossref 引用核验、47 条数值断言 demo 与 272 个单元测试，v1.5 起 skill 安装后自包含捆绑参考文档。通过 Claude Code 插件或脚本安装，不适用于金融三大刊与纯理论栈。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 15 个 skill 覆盖选题到 R&R 全生命周期，安装后自包含
-- 引用 groundedness 门：每条引用解析到 Crossref 验证的 bib 条目
-- 20 个可运行数值 demo，47 条 NUMERIC-CHECK 断言钉到真值容差
-- 对抗性模拟审稿与全稿一致性审计作为投稿前硬门槛
+- 15 个 skill 覆盖从选题到 R&R 回复的全生命周期
+- 引用 groundedness 门：每条引用须解析到 Crossref 验证的 bib 条目
+- 11 个可运行数值 demo 共 47 条 NUMERIC-CHECK 断言
+- 对抗性模拟审稿（aer-referee-sim）与全稿一致性审计作为投稿前硬门
 
 ## 适用场景
 
-- 准备向 AER/AER:Insights/AEJ 投稿前自查识别策略与格式合规
-- 在 agent 辅助下起草引言、正文与 R&R 回复信
-- 构建符合 AEA 数据与代码可用性政策的复现包
-- 投稿前跑一致性审计与模拟审稿抓问题
+- 准备向 AER/AER: Insights/AEJ 投稿的实证经济学论文
+- 构建 AEA 政策合规的复现包
+- 投稿前做内部模拟审稿与一致性审计
+- 撰写 R&R 回复信
 
 ## 场景标签
 
-`科研工具` `AI 写作` · 领域:内容生成
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0dc86036f040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d5bb4a77609b` · [字段定义](../../DATASET.md)*

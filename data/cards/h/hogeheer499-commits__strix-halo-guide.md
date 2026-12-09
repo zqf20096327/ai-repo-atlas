@@ -2,9 +2,9 @@
 
 ⭐ 376 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**AMD Strix Halo 本地大模型搭建指南与基准数据集**
+**AMD Strix Halo 本地大模型部署教程与实测基准**
 
-面向 AMD Ryzen AI MAX+ 395（Strix Halo）硬件的本地 LLM 搭建指南与基准数据集：提供 128GB 内存机型的 Ubuntu 24.04 安装脚本（GRUB 参数、Mesa/RADV 升级、Ollama Vulkan 配置）、启动与答案自检脚本，并汇总单机与 13 台社区系统的 llama-bench 实测数据。脚本限定 128GB 级 Ubuntu 24.04 系统运行，无自动回滚，全量硬件验证尚未完成。指南代码 MIT、文本与数据 CC BY 4.0 许可。
+面向 AMD Ryzen AI MAX+ 395（Strix Halo）设备所有者的部署指南仓库：提供 128GB 内存机型上以 Ubuntu 24.04 + Ollama + Vulkan/RADV 运行 Qwen 系列模型的安装脚本、启动向导、自检脚本，并附一台 Beelink GTR9 Pro 与 13 台社区设备的 llama-bench 吞吐实测数据。指南代码为 MIT 许可，文本与数据为 CC BY 4.0；脚本仅限 128GB 机型 Ubuntu 24.04，无自动回滚。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键 setup.sh 配置 Vulkan/RADV + Ollama 本地推理环境
-- 附 boot/answer 自检脚本验证模型是否 100% GPU 运行
-- 收录 13 台 Strix Halo 系统的跨 OEM 实测基准与原始日志
-- 维护者向上游 13 个开源项目合并了 19 个 PR
+- 一键设置脚本配置内核参数、Mesa/RADV 与 Ollama Vulkan 环境变量
+- Qwen4 启动向导（Python 脚本）检查环境并引导下载与启动
+- 包含单机 55 项测试与 13 台社区设备的吞吐量实测及原始日志
+- boot/answer 自检脚本验证 GPU 运行状态
 
 ## 适用场景
 
-- 在 Strix Halo 小主机上按步骤跑通本地大模型
-- 购机前按 RAM 大小与任务选择合适型号与配置
-- 复现或提交跨 OEM 的性能基准数据
+- 在 Strix Halo 迷你主机上从零配置本地 LLM 运行环境
+- 选购前查阅不同内存容量机型的实测吞吐数据
+- 按内存大小挑选可运行的模型与量化档位
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Strix Halo Guide: AMD Ryzen AI MAX+ 395 Local LLM Setup & Benchmarks
-> L12: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
-> L32: Run a local LLM on the GPU of a 128GB AMD Strix Halo / Ryzen AI MAX+ 395 (Radeon 8060S) with Ubuntu 24.04, Ollama a
+> L54: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
+> L63: ## Quick Start (6 Steps)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4b6b7897aa61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `665b02cb2eea` · [字段定义](../../DATASET.md)*

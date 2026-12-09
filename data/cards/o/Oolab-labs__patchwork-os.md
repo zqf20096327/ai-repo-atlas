@@ -1,10 +1,10 @@
 # Oolab-labs/patchwork-os
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 个人维护
 
-**本地优先的个人 AI 决策层：审批高风险 agent 动作并留痕**
+**本地优先的 agent 决策层：风险动作先经审批再执行**
 
-运行在终端与编辑器之间的自动化运行时与决策层：YAML recipe 由触发器（cron/webhook/git 等）驱动 agent 跨 GitHub、Slack、Gmail 等 45+ 服务执行任务。核心机制是审批闸门：按爆炸半径对动作分级，高风险动作进入审批队列等待人工确认；worker（具名 agent）从受监督起步、按行动类型逐步赢得自主权；每个决策留下可回放的记录。运行时、凭据、日志全部存于本机 ~/.patchwork。另含 180 个 MCP 工具的 IDE bridge，支持 VS Code 系扩展与 JetBrains 插件。新装默认 governed 档位开启闸门，旧配置保持 compat 档不拦截。需要 Node 22.5+ 与终端环境，模型驱动依赖 Claude CLI 或 API key。
+一个本地优先的运行时，定位在 agent 冲动与动作之间：按影响半径对动作分级，可逆动作直接执行，高风险动作进入审批队列并附证据；worker（具名 agent）按履历逐步获得自主权，每次决策生成可回放的 receipt。提供 YAML recipes、cron/webhook/git 等触发器、45+ 服务连接器，以及 180 个 MCP 工具的 IDE 桥。面向已让 agent 操作真实系统（仓库、邮箱、生产服务）的开发者与技术运维。需 Node 22.5+，支持 macOS/Linux/原生 Windows；安全特性是否启用取决于安装方式（governed/compat 配置档案）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按爆炸半径分级的审批队列，高风险动作暂停等待人工确认
-- worker 从受监督起步、按行动类型的信任递升机制，可被一键降级
-- 每个决策留下持久、可回放、可解释的记录（judgments/traces）
-- 180 个 MCP 工具的 IDE bridge，支持 VS Code/Cursor/Windsurf/JetBrains
+- 按影响半径分级的审批队列与 `patchwork panic` 全局写阻断开关
+- worker 依行动类型按履历获得自主权，可一行 YAML 设上限
+- 180 个 MCP 工具的 IDE 桥，支持 VS Code/Cursor/Windsurf 及 JetBrains 插件
+- 多模型驱动：Claude、GPT、Gemini、Grok、Ollama
 
 ## 适用场景
 
-- 让 agent 自动化真实工作（收件箱、repo、生产服务）同时拦截高风险操作
-- 追踪 agent 被允许做了什么、为什么以及结果如何
-- 作为 Claude Code 等编码 agent 的 IDE 工具桥接层使用
+- 让 agent 自动处理 GitHub issue、邮件分诊时对高风险写操作先行人工审批
+- 在编辑器里给 Claude Code 接入诊断、LSP、调试器等 180 个 MCP 工具
+- 用 YAML recipes 把 cron/webhook/git 事件串成自动化工作流
+- 审计 agent 曾经执行过什么、为何被允许执行
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: Every AI-agent horror story ends the same way: an action nobody stopped to question. Patchwork OS is the layer betw
 > L118: **As an automation runtime** — recipes, workers, connectors, the decision layer. Needs `~/.patchwork` and a model 
-> L128: **As a standalone IDE bridge** — 180 MCP tools giving Claude Code eyes and hands in your editor: diagnostics, LSP 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2dbd9ca96756` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `14621abdae6b` · [字段定义](../../DATASET.md)*

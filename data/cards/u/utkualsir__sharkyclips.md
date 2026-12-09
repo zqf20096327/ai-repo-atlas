@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
 
-**主播本地自动剪辑工具：从直播 VOD 找高光并发布短视频**
+**给主播的本地 AI 切片工具：从 VOD 自动剪出短视频并发布**
 
-面向主播的本地桌面应用：读取 Twitch、YouTube、Kick 的 VOD 或本地视频文件，用本地 Whisper 转写、信号分析与游戏 HUD 识别检测高光时刻，剪出 9:16 竖版片段，对 11 种语言的脏话消音，用本地语言模型（经 Ollama 运行 Qwen）打分并生成标题、描述与字幕，一键发布到 YouTube Shorts、TikTok 与 Instagram Reels。全部计算在本机 GPU/CPU 运行，支持 Easy/Pro 两种模式、渲染队列与 Telegram 审批。提供 Windows 安装包与 macOS 安装脚本。
+SharkyClips 在本地处理 Twitch/YouTube/Kick VOD 或任意视频文件：用 faster-whisper 转录、分析音量/笑声/聊天弹幕/游戏 HUD 找出高光时刻，自动剪成 9:16 竖版切片，做脏话消音、生成标题与描述，一键发布到 YouTube Shorts、TikTok 和 Instagram Reels。React Web UI 配本地 FastAPI 服务，任务队列分 GPU/CPU/IO 通道运行，语言模型经 Ollama 本地运行（Qwen 3.5）。MIT 许可，Windows/macOS 一键安装脚本，无需 GPU（Windows 10/11 64 位 8GB RAM 即可）。
 
 ## 筛选速览
 
@@ -14,26 +14,26 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Whisper 转写 + Ollama 运行 Qwen 生成标题/评分/描述，全流程离线
-- 读取 Delta Force 与 League of Legends 的游戏 HUD 事件定位高光
-- 一次发布到 YouTube Shorts、TikTok、Instagram Reels，含各平台字数限制与定时
-- 11 种语言界面与字幕，渲染后二次听检脏话并拦截不合格片段
+- 转录、高光检测、语言模型与渲染全部本地运行，无遥测
+- 12 种语言界面、语音识别与字幕（含右到左阿拉伯语）
+- 发布时按平台限制生成各平台标题，支持定时与重试
+- 读取 Delta Force 和 League of Legends 的 HUD 事件保证击杀片段完整
 
 ## 适用场景
 
-- 直播结束后自动从 VOD 剪出可发布的 Shorts
-- 剪辑时自动消音并做本地字幕翻译
-- 通过 Telegram 在手机上审批并排期上传片段
+- 直播结束后自动从 VOD 剪出高光切片
+- 一键把竖版切片发布到 YouTube/TikTok/Reels
+- 自动给切片消音脏话并生成标题描述
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `图像视频处理` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `be83069dff29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `119b481482e3` · [字段定义](../../DATASET.md)*

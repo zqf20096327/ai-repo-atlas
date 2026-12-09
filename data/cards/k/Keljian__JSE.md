@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Keljian/JSE) · [官网](https://ko-fi.com/keljian) · 个人维护
 
-**本地优先的求职全流程桌面助手：抓取、匹配、生成材料、看板跟踪**
+**本地优先的求职全流程桌面助手：抓取职位、本地 LLM 匹配并生成申请材料**
 
-在本地运行的桌面求职助手：通过插件抓取多个招聘网站的职位，用本地 LLM（LM Studio/Ollama）或多车道并行进行分层匹配评分，把求职者的历史申请与文档碎片化索引为候选人知识库，据此生成个人风格的自荐材料；同时提供看板式申请管线、雇主调研、漏斗转化统计与市场分析。数据全部存本地，云端 AI 凭据为可选。打包版目前为未签名 beta，需另装本地 AI 运行时与 Chrome。
+Electron+React 桌面应用，底层为 Python worker 与 SQLite 存储。功能覆盖职位抓取（插件化爬虫，可由本地 LLM 自修复）、分级 LLM 职位评估、将用户历史申请挖成证据片段的 RAG 知识库、个人风格申请文档生成、Kanban 申请流水线、面试反馈跟踪与市场分析。默认通过 LM Studio/Ollama 等本地 OpenAI 兼容服务运行，也可接托管模型（文档生成需云端凭据）。当前打包版为未签名 beta，提供 Windows/macOS/Ubuntu 安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 插件驱动的职位抓取与自修复爬虫机制
-- 候选人知识库（Fragment/RAG）基于历史申请持续积累个人语料
-- 分层匹配：先廉价初筛后深度评估，可并行 2-8 个分析
-- 看板式申请管线、面试追踪与转化率学习
+- 本地优先：匹配/评估可完全离线运行，数据全部存储在本机
+- 片段引擎：从历史简历与求职信挖掘带证据锚定的片段，按面试结果加权
+- 三级分级 LLM 评估管线，围绕单槽位本地模型限量调度
+- 爬虫自修复：本地模型提出修复方案，试运行通过后才应用，可回滚
 
 ## 适用场景
 
-- 管理多个求职方向，自动抓取并按匹配度评分职位
-- 基于自己的历史文档生成个人风格的求职材料
-- 在本地 LLM 上完成职位匹配，数据不出本机
-- 用看板跟踪申请进度、面试反馈与跟进计划
+- 在本地管理多个求职方向的职位搜索与打分
+- 用自己的文风批量生成定制申请材料
+- 跟踪申请转化率并据此校准匹配分数
+- 分析本地招聘市场与简历缺口
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: A local-first desktop assistant for the whole job hunt: find listings, score them against one or more career lanes, 
-> L36: - **Choose who does the matching.** Triage and scoring default to your local model, but the **Job matching** workfl
-> L49: - **Documents in your own voice.** Application material is generated through the cloud LLM of your choice (e.g. Gem
+> L17: JSE is an Electron and React desktop app over a Python worker, with SQLite for storage and a provider layer that ta
+> L88: - **Local-first.** Settings, documents, database, browser profiles, and backups all live on your machine, and match
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c197e5d080bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `97c022bc4668` · [字段定义](../../DATASET.md)*

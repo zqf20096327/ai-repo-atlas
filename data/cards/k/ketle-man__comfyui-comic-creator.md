@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
 
-**基于 ComfyUI 的漫画页面制作工具：分格排版+图像编辑+AI 生成**
+**基于 ComfyUI 的漫画页面制作 SPA：分格排版到导出一体化**
 
-以 ComfyUI 自定义节点形式运行的漫画页面制作单页应用：支持作品/页面管理、模板分格（SVG 导入或画线分割向导）、图层式图像编辑、气泡与文字排版、字体管理、脚本管理与 3D 姿态摆 pose；AI 部分通过 ComfyUI Workflow 串联实现 I2I/T2I 生成、Inpaint/Outpaint 与基于 SAM3 的分割抠图。可输出 JPEG/PNG/WebP/SVG/PDF/EPUB。运行依赖 ComfyUI 本体，面向漫画创作者。
+运行在 ComfyUI 之上的漫画页面制作单页应用，以自定义节点形式分发。按作品（页面组）管理页面，支持从模板创建分格、在格内放置图像/对话框/文本/图形/3D 姿态，导出 JPEG/PNG/WebP/SVG/PDF/EPUB（离线可用，jsPDF/JSZip 随附）。关键机制包括基于图层的 Canvas 图像编辑器、SVG 模板导入向导、PSD 读写、VRM/GLB 3D 姿态编辑器（连携 comfyui-vrm-pose-editor）、字体管理、脚本管理与 Generate（I2I/T2I）生成连携。限制：需在 ComfyUI 环境中运行；部分功能标注为实验性。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 图层式编辑器：分格分割/变形、气泡、竖排文字、矢量绘图、笔压响应画笔与蒙版
-- Generate 联动按页面/单格分别设定 Positive/Negative 提示词执行 I2I/T2I 生成
-- PSD 读写保留图层结构，输出 JPEG/PNG/WebP/SVG/PDF/EPUB 并嵌入元数据
-- VRM/GLB 3D 姿态编辑与 SAM3D 人物姿态估计、SAM3 分割抠图
+- 图层图像编辑器支持 SVG 模板导入、分格分割/变形与 PSD 读写
+- 导出 JPEG/PNG/WebP/SVG/PDF/EPUB，jsPDF/JSZip 随附可离线输出
+- 3D 姿态编辑器支持 VRM/GLB/GLTF 模型、SAM3D 姿态估计与关键帧时间线
+- Generate 连携支持按页面/单格配置 Positive/Negative 的 I2I/T2I 生成
 
 ## 适用场景
 
-- 从分格模板到成稿一条龙制作漫画页面并导出 EPUB/PDF
-- 在编辑器内对单格图片做 I2I 生成或 Outpaint 扩图
-- 把 VRM 模型摆 pose 后烧录进漫画格
-- 导入 PSD/分格 SVG 模板继续排版编辑
+- 用模板快速分格排版，制作可导出 EPUB/PDF 的漫画页面
+- 在分格中生成 AI 图像后用图层工具编辑并加对话框文字
+- 用 VRM 模型摆姿态渲染成漫画插图素材
+- 管理作品脚本并将台词一键填入分格文本
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: ComfyUI 上で動作するマンガページ作成 SPA（シングルページアプリケーション）です。作品（ページグループ）単位でページを管理し、テンプレートからページを作成してコマに画像・フキダシ・テキスト・図形・3D ポーズを配置し、JP
-> L38: - **Generate 連携**（旧 I2I 連携） — 「Generate」ボタンから、選択画像・ページ全体・コマ単位（プロンプトタブで選択）の3対象を切り替えられるモーダルを開き、その場で Workflow Studio 経
+> L39: - **Generate 連携**（旧 I2I 連携） — 「Generate」ボタンから、選択画像・ページ全体・コマ単位（プロンプトタブで選択）の3対象を切り替えられるモーダルを開き、その場で Workflow Studio 経
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `debe83046d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `939e109c9156` · [字段定义](../../DATASET.md)*

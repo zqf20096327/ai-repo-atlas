@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
-**面向开发者的 AI 可感知模块框架：统一校验与治理 Agent/API 调用**
+**供 agent 与代码调用的应用能力治理微框架**
 
-可嵌入的微框架，用于封装应用能力模块，使 agent 与普通代码能以同一套接口调用。每个模块声明 JSON Schema 描述的输入输出契约，执行前由标准策略校验；运行时提供 ACL 规则、审批门、调用深度与循环防护等治理机制，并产出审计轨迹、W3C trace、指标与敏感字段脱敏。通过适配器（MCP、A2A、CLI）与 HTTP 框架集成（FastAPI/Django/Flask 等）跨调用面复用同一能力。提供 Python/TypeScript/Rust 三套 SDK 及协议规范。
+面向应用开发者与 agent 开发者的可嵌入微框架：应用能力以带 description、input/output_schema（JSON Schema Draft 2020-12）的模块形式声明，调用前经标准策略校验，运行时执行 ACL 规则、审批门、调用深度与循环守卫，并产出 W3C trace、指标、敏感字段脱敏与审计轨迹等证据。协议规范、JSON Schema、跨语言一致性测试与三个 SDK（Python/TypeScript/Rust）分开发布；apcore-kit 附带 MCP、A2A、CLI 适配器及 FastAPI/Django/Flask 等框架集成。单一无治理需求的脚本场景 README 明确建议直接用协议 SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- JSON Schema 机器可读契约，执行前后中间件前校验
-- 运行时治理：ACL、审批门、调用深度与循环防护
-- 审计轨迹、W3C trace、x-sensitive 脱敏与可重试结构化错误
-- 多调用面复用：apcore-mcp/apcore-a2a/apcore-cli 及 7 个 HTTP 框架集成
+- 模块契约：description + JSON Schema 输入输出校验，执行前检查
+- 运行时治理：ACL、审批门、调用深度/循环守卫
+- 证据与恢复：W3C trace、指标、x-sensitive 脱敏、审计轨迹、含 retryable/ai_guidance 的结构化错误
+- apcore-kit 提供 MCP/A2A/CLI 适配器与 7 个 Web 框架集成
 
 ## 适用场景
 
-- agent、HTTP 与 CLI 调用同一应用操作时保持一致的权限与审计规则
-- 为 agent 可调用的应用能力配置审批门与 ACL
-- 对 agent 调用留存可审计证据并脱敏敏感字段
+- 同一业务能力被代码、HTTP、CLI、MCP、A2A 多处调用时保持一致的校验与审批
+- 为 agent 调用应用操作配置权限与审批流
+- 为 AI 调用留存可追溯的审计记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L7: > An embeddable microframework for application capabilities that agents and code can call.
 > L14: **MCP tells an agent what it *can* call. apcore decides whether *this* call — with these arguments, by this identit
-> L46: |**Runtime governance**|Behavioral flags, configured ACL rules, approval gates, and call-depth and cycle guards.|AC
+> L48: |**Runtime governance**|Behavioral flags, configured ACL rules, approval gates, and call-depth and cycle guards.|AC
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `78b7d7fd6b24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1fb849823c66` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lancedb/lerobot-lancedb) · [官网](https://lancedb.github.io/lerobot-lancedb/) · 组织维护
 
-**把 LeRobot 机器人数据集转为 Lance 格式并直接训练的加载器**
+**把 LeRobot v3 数据集转成 Lance 格式的机器人训练数据工具**
 
-提供三个组件：lerobot-lance-convert 将 LeRobot v3.0 数据集（本地目录或 Hub id）转为三表 Lance 布局；LanceDBDataset 是 map-style 训练加载器，支持本地磁盘或 s3://gs://hf:// 对象存储按字节范围随机读取，无需先下载整个数据集；lerobot-lance-doctor 对上游格式数据集做五项只读审计（元数据、episode 边界、parquet 与视频完整性）。面向使用 LeRobot 做机器人学习训练的开发者。限制：依赖 beta 版 lancedb>=0.37.1b0（发布于 fury.io 而非 PyPI）；lerobot-train CLI 直接识别 Lance 根目录需等待上游 PR 合并。0.3.0 之前的旧插件已废弃。
+面向 LeRobot v3.0 机器人数据集的存储与加载工具链：`lerobot-lance-convert` 将数据集（本地目录或 Hub id）转换为三表 Lance 布局，`lerobot-lance-doctor` 在转换或训练前用五项只读检查审计上游数据集的隐性缺陷，`LanceDBDataset` 提供 map-style 的 PyTorch 训练加载器。支持混合训练：表格数据留在本地，视频按字节范围从对象存储远程读取；全局 shuffle 时 worker 可直接 seek 到批次样本。加载器返回与 LeRobotDataset 位一致的数据项。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- map-style 随机访问：从 S3 按批次精确取字节区间，实现真全局 shuffle
-- 转换器 + 审计器 + 训练加载器三件套，一个包内完成往返
-- doctor 工具运行五项只读检查，退出码即失败数，可直接接入 CI
-- 视频以 blob v2 列存储并建字节索引，8 帧窗口仅传输约 100 KB
+- 三条 CLI/Python 入口：转换、数据体检、训练加载器一站式完成
+- 零拷贝 External Blob v2：远程源只读 MP4 头建索引，8 帧窗口约 100 KB 传输
+- doctor 五项只读检查，退出码即失败检查数，可直接进 CI
+- 加载结果与 LeRobotDataset 位一致，LeRobot 0.7.0 原生也可读该布局
 
 ## 适用场景
 
-- 把大型 LeRobot 数据集（如 386 GB 的 droid）放 S3 上直接训练，不先下载
-- 训练前检查公开机器人数据集的静默缺陷（孤儿 parquet、缺帧视频等）
-- 在本地磁盘用更快的格式训练已有的 LeRobot 数据
+- 把 Hub 或 S3 上的 LeRobot 数据集转成支持全局 shuffle 的训练格式
+- 训练前审计公开数据集的隐性缺陷（聚合视频缺帧、孤儿行、零字节视频）
+- 表格本地、视频远程的混合训练读取
+- 在有限 episode 池内做 exactly-once 迭代训练
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: - **`lerobot-lance-convert`** - turns a LeRobot v3.0 dataset (local dir or Hub id)
 > L14: - **`LanceDBDataset`** - the map-style training loader for the Lance layout, so
-> L19: The Lance layout is map-style random access over object storage: a training
+> L56: `select_anchors` pushes a frame predicate into Lance and returns a map-style view for PyTorch.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `52b3b8c98689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0b7d60fc1c86` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
-**Windows/macOS 桌面工具，一键在 Google Colab 部署视频模型与 LLM 代理**
+**Google Colab 桌面管理工具：跑 ComfyUI、省 CU、LLM 代理**
 
-面向使用 Google Colab 租用 GPU 的用户，通过官方 colab-cli 在云端部署 H3 视频模型与 ComfyUI：内置部署脚本下发、Drive 权重复制与输出备份、SSH 本地隧道访问 ComfyUI、GPU 排队与空闲自动关机以节省算力。另提供 LLM 代理模式，内置 llama.cpp 代理启动器与 Qwen 系列预设，可为本地编码工具生成配置。Windows 需 WSL 2 与 Ubuntu 24.04 运行官方 CLI；提供预编译包与源码构建（Go）。
+基于 google-colab-cli 的 Windows/macOS Go 桌面应用，面向在 Google Colab 上跑视频模型与 LLM 的用户。内置部署脚本一键在 ComfyUI 运行 MiniMax H3/H3 Flash 工作流，按优先级排队 GPU 并自动回退，检测空闲 10 分钟后关停运行时以节省 Compute Units，成品片段写入 Google Drive，并通过 SSH 隧道在浏览器打开 ComfyUI。LLM 代理模式可将 Colab 上的模型接入本地编码工具。依赖官方 Colab CLI 与 Google 账号。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键部署 H3 Original/Flash、GGUF、通用 ComfyUI、LLM Proxy 等任务预设
-- 空闲自动关机并回查 Colab 服务器确认计费停止
-- 本地加密 SSH 隧道访问 ComfyUI，仅监听 127.0.0.1
-- 内置 llama.cpp 代理与 Claude Code/OpenCode/Codex CLI 配置写入
+- 一键部署 MiniMax H3/H3 Flash 到 ComfyUI，含 GPU 队列与自动回退
+- 空闲检测后自动关停运行时以节省 Compute Units
+- H3 权重经 rsync 复制到 VM 本地 NVMe，成品片段直接写入 Drive
+- LLM 代理模式内置 llama.cpp 代理启动器与多种编码工具配置写入
 
 ## 适用场景
 
-- 在 Colab 上跑 H3 视频生成而不用手动传脚本和装 ComfyUI
-- 避免闲置 GPU 空烧 Compute Units
-- 用 Colab 云端 GPU 给本地 AI 编码工具当推理后端
+- 在 Colab 上批量渲染 H3 视频并自动备份到 Drive
+- 夜间空闲运行时自动关停以省 Compute Units
+- 把 Colab 云端 GPU 上的模型接入 Claude Code 等本地编码工具
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`视频生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **One-click H3 video model deployment, polite GPU queueing, and auto-shutdown money saver for Google Colab on Window
-> L42:  - **How Colab Tools helps**: Deployment scripts are built straight into the app and sent to the cloud VM automatic
-> L50: Need a cloud GPU to power your local AI coding tools? Switch the recipe to **大模型代理 (LLM Proxy)** right inside the H
+> L5: **Colab Tools is a free, MIT-licensed Google Colab desktop app for Windows 11 x64 (WSL 2 with Ubuntu 24.04) and macO
+> L41:  - **How Colab Tools helps**. It uses deployment status, the ComfyUI queue, and available GPU and CPU load signals 
+> L62: Need a cloud GPU to power your local AI coding tools? Switch the recipe to **大模型代理 (LLM Proxy)** right inside the H
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f7e26bfbecfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5815238b4bd5` · [字段定义](../../DATASET.md)*

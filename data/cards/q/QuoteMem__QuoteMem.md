@@ -1,10 +1,10 @@
 # QuoteMem/QuoteMem
 
-⭐ 31 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 个人维护
 
-**为 AI agent 提供保留原文引用的长期记忆服务**
+**为 AI agent 提供保留原文引用的可审计长期记忆服务**
 
-一个本地运行的长期记忆服务：以短句形式存储记忆，每条记忆通过字节区间绑定到原文引用；更新时旧版本保留并标记为 past，遗忘请求通过墓碑机制执行且后续写入会被检查。提供提取、审查（含 judge 模型复核）、带版本的记忆、召回与遗忘流水线，检索结合向量相似度与 BM25。数据存于 SQLite，支持按用户隔离，可通过 MCP 或 HTTP 与多个编程工具共用。npm/PyPI 提供，MIT 许可。
+一个本地运行的长期记忆服务：每个记忆条目绑定原文的字节区间引用，更新时保留旧版本并标记 past；遗忘请求会从读取中隐去相关内容、写入墓碑并对后续新增事实做校验，防止被遗忘的事实重新写入。写入流程包括模型提取事实、程序校验引用与时间、按向量相似度与 BM25 检索待比较记忆、评审模型裁决更新。数据存于两个 SQLite 文件，支持 HTTP API 与 MCP 访问，多个用户的数据相互隔离。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条记忆绑定字节区间的原文引用
-- 更新保留旧版本并链接新版（past 状态）
-- 遗忘写入墓碑并拦截后续同类写入，决策可审计重放
-- 单一本地服务供 MCP 客户端与多个编程工具共用
+- 每条记忆绑定字节区间的原文引用，可回溯出处
+- 更新保留旧版本（past 状态）并建立版本链接
+- 遗忘机制：隐去原文、写墓碑、拦截后续重写
+- 检索采用向量相似度与 BM25 双重排序
 
 ## 适用场景
 
-- 给 Claude Code、Cursor 等工具接入共享的长期记忆
-- 需要记忆可追溯原文出处的 agent 应用
-- 要求可真正遗忘并防止复写的合规场景
+- 为多个 AI 编码助手共享同一份本地长期记忆
+- 需要记忆变更历史可审计可回放的 agent 应用
+- 要求用户请求遗忘后事实确实不再出现的使用场景
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: QuoteMem is a long-term memory service for AI agents that keeps the exact words behind every memory.
-> L23: QuoteMem is one local service with one data folder. Every tool and every
+> L7: QuoteMem is a long-term memory service for AI agents that keeps the exact words behind every memory.
+> L25: QuoteMem is one local service with one data folder. Every tool and every
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `fa7082a5ddd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `72b4ff0356a8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 110 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ekoouu/kojoomail) · [官网](https://mail.songxxai.com/kojoomail/) · 个人维护 · 中文 README
 
-**多邮箱聚合+AI 批注的桌面邮件客户端（Win/mac/Linux）**
+**多邮箱合一的桌面邮件客户端，AI 读信批注起草**
 
-基于 Tauri 2 + Rust + React 的桌面邮件客户端，将 QQ、163/126、Gmail、Outlook、iCloud 及任意 IMAP 邮箱合到一个收件箱。AI 功能包括：逐封邮件生成批注（摘要、分类、要点卡片、待办、建议回复、翻译）、每日简报、写信润色、从邮件中提取待办、自然语言搜邮箱。邮件与数据仅存本地，AI 使用用户自配密钥（兼容 OpenAI 接口），可按账号关闭 AI，不配 AI 也可作为纯邮件客户端使用。提供 MCP 接口供外部 Agent 只读访问。
+基于 Tauri 2 + Rust + React 的桌面邮件客户端，支持 QQ、163/126、Gmail、Outlook、iCloud 及任意 IMAP 邮箱，全部邮件本地存储。AI 功能包括每封新邮件的批注（摘要分类、要点卡片、待办、建议回复、翻译）、每日简报、写信改写润色、发票台账、问邮箱检索；用户自填兼容 OpenAI 接口的服务密钥，可按账号关闭 AI，不配 AI 也可作为纯邮件客户端使用。提供 Windows/macOS/Linux 安装包，并支持源码编译。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多账号聚合收件箱，回信自动用对应身份发送
-- AI 批注：摘要、分类、要点卡片、待办与建议回复，通知类邮件走本地规则不调用模型
-- 发票附件自动台账归集与项目导出
-- MCP 接口供 Claude Desktop、Cursor 等外部 Agent 只读搜索已同步邮件
+- 支持 QQ/163/Gmail/Outlook/iCloud 及任意 IMAP 邮箱合并收件
+- AI 批注：摘要、分类、要点卡片、待办、建议回复与邮件翻译
+- 通过 MCP 供外部 Agent 只读检索邮件，可选开放草稿写入
+- 邮件本地存储，AI 使用用户自配密钥，可整体关闭 AI 功能
 
 ## 适用场景
 
-- 同时管理公司邮箱、Gmail、QQ 邮箱等多个账号
+- 把多个个人和工作邮箱合到一个窗口管理
 - 外贸场景下让 AI 先读英文询盘并起草回复
-- 从邮件附件里自动整理发票台账
-- 让自己的 AI Agent 读取本机邮件并写草稿
+- 从邮件自动整理发票台账并导出
+- 用 Claude Desktop/Cursor 等 Agent 检索本机邮件
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a97c22b469a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `02f30c2ae81f` · [字段定义](../../DATASET.md)*

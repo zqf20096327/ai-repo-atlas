@@ -2,9 +2,9 @@
 
 ⭐ 736 · Lean · 推送 2026-12-07 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
 
-**统一管理 AI 提供商、机器与 agent 运行环境的客户端**
+**统一管理 AI 提供商、机器与 agent 编排的客户端+后端**
 
-Orb 是桌面（macOS/Linux）与 Android 客户端，配合后端 Core（原 sandboxed.sh）使用：用户连接订阅账号、API key 与本地硬件，从本机、私有服务器或云代理三种执行模式中选择，运行 Claude Code、Codex、OpenCode、Grok 等 agent 运行环境。提供项目与任务组织、对话接力、/btw 侧栏副 agent、中断恢复与跨机工作区迁移。后端用 Lean 4 实现决策内核并附形式化证明，客户端不打包 Chromium，依赖 SQLite 水合。
+Orb 是多 agent 编排客户端，Core（前 sandboxed.sh）为其后端；支持将订阅账号、API key 与本地硬件接入，从桌面与 Android 端编排 Claude Code、Codex、OpenCode、Grok 等 agent harness。运行位置可选本机、自有服务器/隔离容器工作区或云 agent（Hermes、Grok Bot、Cursor Cloud）。桌面端以 SolidJS+原生 WebKit shell 与 Lean 4 后端构建，官方给出与 Electron 类 IDE 的体积/内存/CPU 对比数据；iOS 版已停用，通过 CLIProxyAPI Plus 做多账号推理路由与轮换。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@ Orb 是桌面（macOS/Linux）与 Android 客户端，配合后端 Core（原 sa
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种执行模式：本机、私有云服务器、云代理（Hermes/Grok Bot/Cursor Cloud）
-- 接入 Claude Code/Codex/OpenCode/Grok 等运行环境并可切换模型与配置
-- 订阅账号接入经 OAuth 认证，由 CLIProxyAPI Plus 代理路由与轮换
-- 桌面端不打包 Chromium/Node.js，用 Lean 4 决策内核与 WebKit 原生壳
+- 三种执行模式：本机、自有云机器、云 agent（Hermes/Grok Bot/Cursor Cloud）
+- 订阅账号 OAuth 登录、令牌续期、配额查看与多账号路由轮换（CLIProxyAPI Plus）
+- 桌面端不打包 Chromium/Node.js，Lean 4 后端含形式化决策内核
+- 长任务支持：定时唤醒、中断自动恢复、跨机器工作区迁移
 
 ## 适用场景
 
-- 把本地订阅与 API key 统一接入多个 coding agent 运行环境
-- 在桌面或 Android 上远程编排私有服务器上的 agent 任务
-- 长任务跨机器迁移与中断后自动恢复
+- 从桌面或 Android 统一编排多个 coding agent harness
+- 把自有服务器注册为 agent 执行机器并用隔离容器工作区
+- 用订阅账号池为 coding agent 做推理路由与轮换
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  All your AI providers, machines, and agent harnesses in one place.
-> L6:  Connect your subscriptions, API keys, and local hardware to your machines, and orchestrate every agent harness from
 > L84: **Orb is the client; Core is its backend.**
+> L133: |`Th0rgal/orb` *(this repo)*|100% Lean 4 multi-agent orchestration server & node runtime (`OrbCore`, `OrbNode`, `O
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ec52256f080d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `484ce0f03684` · [字段定义](../../DATASET.md)*

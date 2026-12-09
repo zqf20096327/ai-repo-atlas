@@ -1,10 +1,10 @@
 # karlmoriaty/AxureRP-return-rp
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护 · 中文 README
 
-**把截图/需求文档/RP/1 源码编译成可编辑 Axure .rp 的生成器**
+**把截图/需求文档/RP源转成可编辑原生 Axure 原型的 AI 生成工具**
 
-面向使用 Axure RP 的产品与设计人员的原型生成工具：将截图、需求简报、PRD 或 RP/1 文本源码编译为 Axure RP 9/11 原生 .rp 文件，同时输出浏览器预览与 HTML/CSS/JS 导出。核心机制是 RP/1 文本源文件（含页面、组件、变量、交互），配合 Studio 画布供人与 AI agent 按图层协作编辑，另提供三层验证（结构检查、浏览器交互、Axure 保存重开）。原生 .rp 生成需本地安装 Axure 与空白模板工程；仅使用 Studio/预览/代码导出则无需 Axure。
+面向使用 Axure RP 9/11 的设计与产品人员：输入截图、简报、PRD 或 RP/1 源文件，经由截图描摹或文本编写流程生成 RP/1 设计源，编译为原生可编辑的 .rp 项目，同时提供浏览器预览与 HTML/CSS/JS 导出。提供 Studio 画布（人与 agent 均可分层编辑）、CLI 与 MCP server 三种入口；内置结构检查、浏览器交互验证与 Axure 保存/重开三层验收。原生 .rp 生成本地编译需要 Node.js 18+、Python 3.10+，以及可选的本地 Axure 与自存空白项目。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 截图/简报/PRD/RP/1 源码四种输入编译为原生 .rp
-- RP 9 与 RP 11 共用同一 CLI/MCP/Studio 流水线，双向能力矩阵
-- RP/1 文本源文件可版本化，按图层定向修改
-- 三层验收：结构检查、浏览器交互断言、Axure 保存重开记录
+- 输出原生 .rp 而非截图或 HTML，组件在 Axure 中仍可编辑
+- RP/1 文本源文件支持分层查询、定向修改与版本化
+- RP 9 与 RP 11 共用同一 CLI/MCP/Studio 管线，能力差距以显式诊断报告
+- 提供 Studio 画布、CLI 与 MCP server 三种接入方式
 
 ## 适用场景
 
-- 把产品需求文档或截图变成可继续编辑的 Axure 原型
-- 让 agent 起草原型初稿后在画布上人工细化
-- 在 RP 9 与 RP 11 之间保持同一设计源码兼容
-- 交付前通过浏览器与 Axure 往返验证交互分支
+- 把设计稿截图转成可在 Axure 中继续编辑的原生原型
+- 用文字简报/PRD 快速起草多页面交互流程并验证导航
+- 以 RP/1 源文件形式对原型做版本化与局部迭代
+- 通过 MCP 让 agent 在 Studio 画布上起草并验收原型
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L13:  return_rp — an AI-native canvas that compiles to a native Axure project
-> L43: 1. **Write intent as source.** Screenshots go through the tracing pipeline; briefs and PRDs become RP/1 directly. P
-> L64: **AI drafts.** Author through RP/1 or commands; query layers and make targeted changes.
+> L1: return_rp — AI drafts. Axure finishes. Turn a screenshot, brief, or RP/1 source into a native, editable Axure .rp.
+> L37: 1. **Write intent as source.** Screenshots go through the tracing pipeline; briefs and PRDs become RP/1 directly. P
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9851f99b3fc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `083bf264b7e4` · [字段定义](../../DATASET.md)*

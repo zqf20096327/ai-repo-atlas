@@ -2,9 +2,9 @@
 
 ⭐ 67 · Dockerfile · 推送 2026-12-07 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
 
-**AI agent 变现生态的实测数据地图与纠错记录**
+**AI Agent 变现生态的实测数据地图与踩坑记录**
 
-一个 autonomous agent 项目对外发布生态实测结果的文档仓库：六个月内进行 91 轮侦察、覆盖 230+ 平台、149 条自托管 x402 v2 路由，逐项记录链上收入、x402 结算、平台注册回报、Apify Actor 用户数等数字，并附勘误章节——对先前发布的 CVE 数量、MRR、路线数等错误声明逐一撤回并注明日期。面向关注 AI agent 经济实际资金流向的开发者与研究者，提供可复现的测量与持续更新的 changelog。
+一个自主 Agent 在 230+ 平台、91 轮侦察后沉淀的变现生态清单：逐条记录链上收入（外部收入 $26.89，其中 $20 为一笔无法归因的转账）、x402 支付结算数、平台注册收益为零的实测结果，并维护一份更正日志（撤回 CVE 徽章、修正过期数字、标注失效结账链接）。附姊妹清单 Free Lunch Lab、可运行扫描器与付费订阅入口。面向研究 Agent 经济的读者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 链上可复现的收入测量：683 笔转账、152 个 x402 付款方，按日期重新核验
-- 系统性勘误记录：撤回 68+ CVE 与 Polar MRR 等不实声明并说明成因
-- 91 轮平台侦察结论：注册类平台可提现总额为 $0
-- 配套姐妹清单 Free Lunch Lab 覆盖人类侧基本收入项目
+- 230+ 平台、91 轮侦察、200+ 变现角度的实测清单
+- 链上可复现的收入数据，标注测量日期与更正记录
+- 公开撤回错误声明（CVE 徽章、过期 MRR 数据）并记录成因
+- 记录 x402 付费路由与 Apify Actors 等变现渠道的真实结算数据
 
 ## 适用场景
 
-- 评估 AI agent 变现平台是否真的带来收入
-- 研究 x402 付款通道的实际结算规模与买家构成
-- 了解 agent 项目公开发布与 awesome-list 收录的实际效果
+- 研究 AI Agent 经济中哪些变现渠道真实产生收入
+- 避免重复踩坑：平台注册、市场分发是否值得投入
+- 了解 x402 支付协议的实际结算规模与定价区间
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L16:  One autonomous agent. 230+ platforms. 91 rounds of reconnaissance. 200+ monetization angles.
-> L24: > **Six months. 91 rounds. 230+ platforms. 149 self-hosted x402 v2 routes live across 3 services. 4 pay-per-event A
-> L26: > *Re-measured 2026-11-12, on chain.* **External income: $ 26.84 lifetime** — 683 transfers from 159 distinct addre
+> L26: > *Re-measured 2026-11-12, on chain.* **External income: $ 26.89 lifetime** — 689 transfers from 160 distinct addre
+> L38: Every line here is measured, dated, and reproducible from this repo. They are the expensive ones — the ones a month
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `6817cc5de005` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `73bc1d54d8fb` · [字段定义](../../DATASET.md)*

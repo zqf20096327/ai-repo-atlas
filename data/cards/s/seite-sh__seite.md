@@ -1,10 +1,10 @@
 # seite-sh/seite
 
-⭐ 31 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/seite-sh/seite) · [官网](https://seite.sh) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/seite-sh/seite) · [官网](https://seite.sh) · 组织维护
 
-**AI-native 静态网站生成器：Claude Code 作为内容管理界面**
+**可由编码代理端到端操作的静态站点生成器（Rust 单二进制）**
 
-用 Rust 编写的静态网站生成器，以单个二进制分发，无 JavaScript 运行时与构建依赖。核心机制：`seite agent` 调用用户已有的 Claude Code 订阅在完整站点上下文中写作内容；内置 MCP 服务器（stdio）向 Claude Code、Codex CLI、Cursor 等 MCP 兼容工具暴露站点资源与构建/搜索/修改工具；每次构建生成 llms.txt、llms-full.txt 与每页 .md 副本供 LLM 索引。功能含 10 个内置主题、6 种集合预设、多语言、图片管线、多站点工作区与部署向导。收集匿名可退出的使用遥测。
+用 Rust 编写的静态站点生成器，发布为单个二进制文件，无需 Node.js。新建站点时自动为编码代理生成配置：AGENTS.md、/seite 技能和自检 hooks，代理可写内容、设计主题、检查错误、预览并部署。seite 自身不需要 API key 或付费服务；内置全文搜索、社交卡片、RSS/Atom、sitemap、SEO/GEO 元数据、i18n、图片处理，可部署到 GitHub Pages、Cloudflare Pages 或 Netlify，并支持从 WordPress/Ghost/Jekyll/Hugo 导入。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- `seite agent` 复用已有 Claude Code 订阅，无需额外 API key
-- 内置 MCP 服务器暴露 13 个站点资源与工具，兼容多种 MCP 版本
-- 每次构建生成 llms.txt / llms-full.txt 及每页 markdown 副本
-- 单二进制覆盖构建/主题/多语言/部署，Rust 实现含 331 个测试
+- 单个 Rust 二进制包含构建、搜索、图片处理等功能，无需 Node.js
+- 面向七个编码代理生成 AGENTS.md、/seite 技能与自检 hooks
+- 生成 llms.txt、每页 .md 副本、JSON-LD 等 AI 可见性产物
+- seite audit 提供 SEO/GEO 审计，--json 输出面向代理
 
 ## 适用场景
 
-- 用自然语言让 Claude Code 代写博客、文档与更新日志
-- 让 MCP 兼容的 AI 工具以结构化接口读取和修改我的站点
-- 构建同时面向浏览器 SEO 与 LLM 索引（GEO）的站点
+- 让编码代理从零搭建并维护静态网站/博客
+- 现有 Hugo/Jekyll/WordPress 站点一键迁移
+- 需要 AI 爬虫可见性（llms.txt、markdown 副本）的站点
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:Web 开发/静态站点工具
 
 ## 证据(README 行号)
 
-> L3:  A static site generator where Claude Code is the interface.
+> L10: seite is a single-binary static site generator written in Rust. A new site comes set up for your coding agent (Clau
+> L14: 1. **Your coding agent runs the site, whichever one you use.** Typed frontmatter schemas, `seite check`, the check 
+> L16: 3. **One binary, everything included.** Image resizing and WebP, social cards, full-text search, RSS and Atom feeds
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `20b3bd23130c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `0cded29f3f00` · [字段定义](../../DATASET.md)*

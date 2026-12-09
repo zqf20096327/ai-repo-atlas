@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zwaetschge/plum-code-webui) · 个人维护
 
-**自托管的多 CLI 编码 agent Web 控制台（含原生 Android 客户端）**
+**自托管的 Codex/Claude Code 等 CLI 网页与 Android 控制端**
 
-面向使用 Codex、OpenCode、Pi、Kimi Code 与 Claude Code CLI 的开发者的自托管控制中心：单个 Docker 部署内提供流式聊天、工具审批与执行追踪、多会话管理、文件浏览与 Monaco 编辑器、Git/GitHub 集成、按 provider 的 token 用量与分析账本，以及 ComfyUI 图像生成等内置 MCP 服务器（android-builder、godot、blender）。另提供 Kotlin/Jetpack Compose 原生 Android 客户端（支持平板与 Wear OS，可从手表审批工具调用）。默认 provider 为 Codex，Claude Code 保留为 legacy 选项。
+以单个 Docker 容器部署的自托管 Web 界面，为 Codex、Pi、Mistral Vibe、Kimi Code 与 Claude Code 等 CLI 代理提供统一控制端：浏览器与原生 Android（含 Wear OS）两个客户端连接同一后端，提供 WebSocket 流式输出、工具执行审批与时间线、多会话管理、token/费用分析、文件浏览与编辑、Git/GitHub 集成，并内置 ComfyUI 图像生成、Godot、Blender 等 MCP 服务器。后端 Express+Postgres，前端 React；安装走 install.sh 脚本与 docker compose。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一接入 5 种编码 CLI（Codex/OpenCode/Pi/Kimi Code/Claude Code），按会话切换 provider
-- 工具执行时间线、context 用量指示、token/spend 分析账本
-- 内置 MCP 服务器：ComfyUI 图像生成、Android 构建、Godot、Blender
-- 原生 Android 客户端（手机/平板/Wear OS），离线消息队列与手表端审批
+- 浏览器 + 原生 Android/Wear OS 双客户端连接同一后端
+- 多 Provider 会话管理：Codex 默认，Claude Code 为 legacy 选项
+- 内置 comfyui-images、android-builder、godot、blender 等 MCP 服务器
+- token 用量、费用与缓存效率分析面板
 
 ## 适用场景
 
-- 在浏览器或手机上统一管理多个编码 agent 的会话与审批
-- 自托管一个带用量分析与 git/GitHub 集成的编码工作台
-- 团队通过邮箱白名单和角色管理共享一个编码 agent 界面
+- 在浏览器或手机上远程管理本机运行的 CLI 编码代理
+- 多会话并行开发时统一查看工具执行与审批
+- 按 Provider 统计 token 消耗与 API 等价开销
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Self-hosted control center for Codex, OpenCode, Pi, Kimi Code, and Claude Code — with **two first-class clients**: a
-> L72: - **Codex** (OpenAI) - **default provider**, per-turn `codex exec` process model with auto-respawn, chunk-level str
+> L3: Self-hosted control center for Codex, Pi, Mistral Vibe, and Claude Code — with **two first-class clients**: a browse
+> L50: - Provider-aware streaming responses over WebSocket
+> L75: - **Claude Code** (Anthropic) - legacy persistent stream-json provider with a configurable Anthropic-compatible API
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `aadb6878e19c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `930bd00443e1` · [字段定义](../../DATASET.md)*

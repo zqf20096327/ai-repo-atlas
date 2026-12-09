@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
-**驱动多个 agent CLI 的元编排层：自动应答与监督协调**
+**驱动 Claude Code/Codex 等 agent CLI 的元级监督协调工具**
 
-以 `ay <harness>` 命令包装 Claude Code、Codex 等已安装的 agent CLI：底层 harness 提供模型与工具，agent-yes 补充进程监督、提示词自动应答、会话查看、消息投递、崩溃恢复与多 harness 协调。各实例为独立进程，通过文件（pids.jsonl、FIFO、日志）协调；支持 `ay ls/send` 跨进程查看与发消息、`ay serve` Web 控制台、`ay share` 经 WebRTC/Tailscale 等共享机器。需先自行安装各 harness 并配置认证；README 提示自动应答存在提示注入风险。
+agent-yes 是一个元级包装器：在 Claude Code、Codex、Copilot、Cursor、Qwen、Grok 等 agent CLI 之上增加进程监督、提示词自动应答（auto-yes）、会话检查、消息投递、崩溃重启与多 harness 协调。底层 harness 提供模型访问与编码工作流，本工具通过 `ay <harness>` 统一驱动，支持终端、脚本、fleet 管理器与 web 控制台四种入口。本地 web 控制台需另装 Portless；每个 agent 是独立进程，通过文件（pids 索引、FIFO、日志）协调。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令驱动 Claude Code、Codex、Copilot、Cursor 等多个 agent CLI
-- 自动应答常见确认提示并支持崩溃进程自动重启
-- ay ls / ay send 对运行中 agent 的列表、过滤与消息投递
-- Web 控制台与经 WebRTC/Tailscale/LAN 的多机共享与协调
+- 一条命令驱动多种 agent CLI（ay claude / ay codex / ay qwen）
+- 自动应答常见权限/确认提示，任务结束前保持 agent 运行
+- ay ls / ay send / ay tail 检查与消息投递运行中的 agent
+- 崩溃自动重启、空闲检测退出、跨机器 WebRTC 主机列表
 
 ## 适用场景
 
-- 脚本化长时间运行 agent 任务，无需逐条确认提示
-- 在多台机器间共享与协调多个 agent 会话
-- 批量监督多个 CLI agent 的运行状态并远程下发指令
+- 脚本中无人值守地批量运行编码 agent 任务
+- 同时管理多个 agent CLI 会话并跨进程发消息
+- 多台机器上通过 fleet 与 web 控制台集中监督 agent
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L1: # agent-yes — a meta-harness for agent harnesses
+> L7: Drive Claude Code, Codex, Copilot, Cursor, Qwen, and other agent harnesses through one command: **`ay <harness>`**.
 > L9: The underlying harness provides model access, tools, and its coding workflow. agent-yes adds process supervision, pr
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9f0bde7f425d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `00f456018f41` · [字段定义](../../DATASET.md)*

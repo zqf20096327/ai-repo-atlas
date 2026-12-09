@@ -2,9 +2,9 @@
 
 ⭐ 31 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/XueyanZhang/awesome-ai-model-api) · 个人维护
 
-**为开发者汇总 AI 模型 API 提供商与平台的清单**
+**AI 模型 API 提供商与平台的中立收录清单**
 
-按四类组织的外部资源清单：API Providers（Anthropic、Azure OpenAI、OpenAI、Replicate 等）、API Platform（多款 OpenAI 兼容网关与模型路由服务）、Open Source Projects（Llama 2 Chat、Ollama 等）以及 DIY 云平台（AWS、Google Cloud、Azure）。每个条目附官网、模型与定价链接，并给出一句服务描述。清单接收 issue 与 pull request 贡献，新增条目需先 star 仓库；个别条目标注为厂商提交、需自行验证。
+以 awesome 清单形式编目 AI 模型 API 生态：分 API Providers、API Platform、Open Source Projects、DIY 四类收录数十个服务条目，每条附 Home/Models/Pricing 链接与一句话说明。覆盖官方提供商（Anthropic、Azure OpenAI、OpenAI、Replicate 等）、第三方 OpenAI 兼容网关、聚合比价平台与自建云方案。纯目录形式，不含安装与运行内容，条目可持续经 issue/PR 补充，个别条目标注需独立核实。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类组织：提供商、API 平台、开源项目、云平台 DIY
-- 每条目含官网、模型列表与定价三个链接
-- 收录多家 OpenAI 兼容网关及模型比价平台 TokenScope
-- 通过 issue/PR 接收社区贡献
+- 按 Provider/Platform/开源项目/自建四类组织的 API 目录
+- 每条目含主页、模型与定价链接
+- 收录多个 OpenAI/Anthropic 兼容第三方网关
+- 含 159+ 渠道比价平台与免费额度数据集条目
 
 ## 适用场景
 
-- 为应用接入挑选一家模型 API 提供商
-- 比较多家 OpenAI 兼容网关的价格与功能
-- 查找提供免费额度的 LLM API 服务
+- 为项目选型时查找和比较模型 API 提供商
+- 寻找提供免费额度或试用金的 API 渠道
+- 了解第三方 OpenAI 兼容网关的定价与协议支持
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Maintenance
+> L5: A list of awesome AI Model API providers, platforms, projects
 > L10: ## API Providers
-> L225: ## Open Source Projects
+> L8: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8629ac74d3b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cea6d8313377` · [字段定义](../../DATASET.md)*

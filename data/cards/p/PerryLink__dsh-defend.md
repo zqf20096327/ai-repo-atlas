@@ -1,10 +1,10 @@
 # PerryLink/dsh-defend
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
-**DeepSeek Harness 的提示注入/越狱/密钥泄露防御插件**
+**DeepSeek Harness 的提示注入/越狱/密钥泄露防护插件**
 
-面向 DeepSeek Harness（DSH）的 cordis 插件，在用户消息、工具参数、工具结果三个拦截点做检测：纯 TypeScript Aho-Corasick 自动机运行 25 条注入规则、25 条越狱模式与 12 种密钥语法，配 allow/ask/block 三档决策与 fail-closed 默认；另有递归删除命令防护。检测确定性执行、不调用模型、不联网，审计事件脱敏（仅记录规则 id 与判定，不记命中文本）。维护状态为 2026-10-05 起 FROZEN，不再新增功能，仅修复真实故障。
+以 DSH 插件形式为 DeepSeek Harness 提供确定性安全防护：Aho-Corasick 模式引擎移植自四个上游资产（62 条注入/越狱规则、12 条密钥语法），在 agent/pre-step、tools/pre-execute、tools/post-execute 三处拦截点对消息、工具参数、工具结果做 allow/ask/block 三档裁决，并输出脱敏的 defend/* 审计事件（不含匹配文本）。另有危险递归删除命令门禁。检测在本地完成、不调用模型、无网络请求；无审批应答者时失败关闭。2026-10-05 起冻结，不再新增功能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三拦截点（入站消息/工具参数/工具结果）allow/ask/block 检测
-- Aho-Corasick 引擎：25 注入规则+25 越狱模式+12 密钥语法
-- 递归删除命令防护（要求显式绝对路径，白名单前缀保护）
-- 确定性本地扫描，不调用模型，审计事件脱敏，fail-closed
+- 三个拦截点（入站消息/工具参数/工具结果）统一 allow/ask/block 裁决模型
+- 纯 TypeScript Aho-Corasick 检测引擎，62 条注入/越狱规则 + 12 条密钥语法
+- 脱敏审计事件：仅规则 id/family/严重度/决策，不含匹配文本
+- 失败关闭设计，无网络、无落盘、有界内存
 
 ## 适用场景
 
-- 给 DeepSeek Harness agent 加提示注入与越狱输入拦截
-- 阻止工具调用中的递归删除命令与密钥泄露
-- 留存脱敏的检测审计记录供事后核查
+- 给运行 DeepSeek Harness 的编程 agent 加提示注入与越狱拦截
+- 防止 agent 会话中的密钥泄露并留存脱敏审计记录
+- 拦截危险递归删除命令，强制先 dry-run 核对目标
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L44: Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness.
-> L90: `dsh-defend` puts two independent layers in front of the agent:
+> L6: **DeepSeek Harness 的提示注入、越狱与密钥泄露防护。**
+> L34: DeepSeek Harness 的提示注入、越狱与密钥泄露防护。
+> L86: `dsh-defend` 在 agent 面前放了两层相互独立的防线：
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `529f72995b23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `441a43799bb2` · [字段定义](../../DATASET.md)*

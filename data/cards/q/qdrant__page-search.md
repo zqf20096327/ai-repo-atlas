@@ -2,9 +2,9 @@
 
 ⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
 
-**驱动 qdrant.tech 文档站的语义搜索服务与索引器**
+**为文档站点提供语义搜索服务与 MCP/Markdown 接口**
 
-Qdrant 官网背后运行的开源搜索系统（https://search.qdrant.tech），提供文档搜索框、面向 agent 的 Markdown 页面接口 /md、技能与代码示例搜索，以及 /mcp 的 docs MCP server。分为两部分：Rust 编写的 service 从 Qdrant collections 应答请求；Python/Rust 混合的 indexer 每晚抓取 qdrant.tech 与 skills.qdrant.tech 并填充多个 collection。通过按日期新建 collection 再切换 -live 别名的方式完成夜间重建，避免搜索期间读到未完成的索引。
+Qdrant 官网背后运行的语义搜索系统，由两部分组成：Rust 编写的查询服务（从 Qdrant 集合回答搜索请求）与 Python/Rust 索引器（每晚爬取 qdrant.tech 与 skills.qdrant.tech 并编码入库）。索引按夜间任务重建为新集合并通过别名切换，避免重建期间影响查询。对外提供 /api/search、面向 agent 的 Markdown 页面 /md、技能与代码示例搜索，以及 /mcp 文档 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Qdrant 官网背后运行的开源搜索系统（https://search.qdrant.tech）�
 
 ## 能力要点
 
-- Rust service + Python 索引器的两段式架构，读取 Qdrant collections
-- 提供 /md Markdown 接口、/skills 技能搜索与 /mcp docs MCP server
-- 夜间重建新 collection 并切换 -live 别名，搜索不感知重建过程
-- GitHub Actions 工作流每晚跑索引、每次 push 到 master 部署
+- Rust 查询服务基于 Qdrant 集合响应搜索请求
+- 索引器每晚爬取并重建集合，经别名原子切换
+- 提供 /md Markdown 页面与 /mcp MCP 服务器接口
+- 覆盖文档、页面章节、技能与代码片段四类搜索
 
 ## 适用场景
 
-- 为 qdrant.tech 的文档和技能站点提供站内语义搜索
-- 让 agent 通过 /md 和 MCP server 读取 Qdrant 文档内容
-- 参考 collection 别名切换方案实现零感知的索引夜间重建
+- 为文档站点接入语义搜索框
+- 让 agent 通过 /md 或 MCP 服务器读取文档
+- 搜索 Qdrant 技能与代码示例
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Qdrant 官网背后运行的开源搜索系统（https://search.qdrant.tech）�
 
 ## 证据(README 行号)
 
-> L3: The search behind qdrant.tech: the search box of the
+> L1: # Speedy Semantic Search
 > L9: - **The service**, in Rust, in `service`. It answers every
-> L12: - **The indexers**, which crawl qdrant.tech and skills.qdrant.tech every night and
+> L5: search, and a docs MCP server at `/mcp`. It runs at `https://search.qdrant.tech`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c994e3c23a01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `069ff360ec86` · [字段定义](../../DATASET.md)*

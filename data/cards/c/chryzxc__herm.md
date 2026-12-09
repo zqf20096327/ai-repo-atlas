@@ -2,9 +2,9 @@
 
 ⭐ 62 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**macOS 原生 Hermes Agent 客户端与 agent 开发环境前端**
+**给 Hermes Agent 用的原生 macOS 客户端与 agent 开发环境**
 
-面向 macOS 的 SwiftUI/AppKit 原生应用，作为 Hermes Agent 的前端：在刘海/侧边 notch 显示会话状态、审批请求与提供商额度，支持从 notch 快速发消息与回复指定会话。提供连续语音模式、共享 Chromium 浏览器中观看/接管 agent 浏览、iOS 模拟器与 Android 模拟器标签页、Kanban 任务板、生成式 UI（表格/图表/表单/沙盒 HTML）与文件 diff 审查。Agent 执行与会话历史保留在 Hermes 运行时，Herm 仅提供原生界面，为非官方社区项目。
+Herm 是 Hermes Agent 的原生 macOS 前端（SwiftUI/AppKit，Swift 6，需 macOS 14+），属非官方社区项目。它连接本机已安装的 Hermes 运行时，提供刘海屏入口查看会话状态、提供商配额、审批请求；支持连续语音模式、共享 Chromium 浏览器观察 agent 操作、iOS/Android 模拟器标签页、Kanban 任务看板、Git diff 审阅与生成式 UI 渲染。仅覆盖 Hermes 功能子集，特性随已装 Hermes 版本启用；agent 执行与会话历史保留在 Hermes 侧。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 刘海/侧边 notch 常驻显示会话活动、审批请求与提供商额度
-- 连续语音模式：语音回复、可打断、字幕与语音舞台
-- 与 Hermes 共享的 agentic Chromium 浏览器，含实时光标与元素标注
-- 生成式 UI：原生表格、图表、表单及沙盒离线 HTML 应用
+- 刘海屏（notch）显示 agent 状态、审批请求与提供商配额
+- 共享 Chromium 浏览器带实时光标与元素标注，可观察 agent 浏览
+- 连续语音模式支持口语回复、打断与字幕
+- 原生 Kanban 看板与 iOS Simulator/Android Emulator 标签页
 
 ## 适用场景
 
-- 在 macOS 上查看和审批 Hermes Agent 的运行请求
-- 与 agent 共享浏览器并实时点评、接回页面继续研究
-- 通过 Kanban 板和 bot 列表管理多 agent 任务团队
+- 在 macOS 上通过原生界面管理和查看 Hermes agent 的运行
+- 从屏幕刘海快速回复或审批 agent 的请求
+- 通过语音模式与 agent 持续对话
+- 审阅 agent 的文件改动与仓库检查结果
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `语音 Agent` · 领域:Agent 开发
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: **Herm is a native macOS companion for Hermes Agent and an agent development environment (ADE).**
 > L48: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
+> L57: > **Herm doesn't yet do everything Hermes Agent can.** It includes a subset of Hermes features, and each one only t
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5d8ef0d6a8c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cc161ebcd0fd` · [字段定义](../../DATASET.md)*

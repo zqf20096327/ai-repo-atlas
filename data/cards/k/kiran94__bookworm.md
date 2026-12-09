@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kiran94/bookworm) · [官网](https://pypi.org/project/bookworm_genai/) · 个人维护
 
-**用自然语言搜索本地浏览器书签的 LLM 命令行工具**
+**用自然语言搜索本地浏览器书签的 LLM 工具**
 
-Python CLI 工具，通过 OpenAI 嵌入将本地浏览器书签向量化存入本机向量库，支持自然语言语义搜索（如搜 Japan 命中 Osaka 相关结果）。提供 sync/ask/export 三个子命令：同步各浏览器书签、语义搜索、导出为 CSV 等格式。支持 Linux/macOS 上的 Chrome、Firefox、Brave（不支持 Windows 与 Edge），向量库存储在用户本机。以 PyPI 包分发，需设置 OPENAI_API_KEY。
+bookworm 是一个 CLI 工具，读取本地浏览器的书签数据，通过 OpenAI embeddings 将其向量化存入本地向量数据库，支持自然语言查询（如搜索'Japan'可命中含'Osaka'的书签）。提供 sync（向量化书签）、ask（语义搜索）、export（导出 CSV）三个子命令。书签同步支持 Linux/macOS 上的 Chrome、Firefox、Brave，Windows 暂不支持；开发者可通过 integrations.py 添加新的浏览器集成。需配置 OPENAI_API_KEY。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python CLI 工具，通过 OpenAI 嵌入将本地浏览器书签向量化存入�
 
 ## 能力要点
 
-- OpenAI 嵌入驱动的书签语义搜索
-- sync/ask/export 三个子命令，支持导出 CSV
-- 向量数据库存储于本机用户数据目录
-- 支持 Linux/macOS 上的 Chrome/Firefox/Brave 书签同步
+- 基于 OpenAI embeddings 的书签语义搜索，向量库存储在本地
+- sync/ask/export 三个子命令：向量化、查询、导出
+- 支持 Linux/macOS 的 Chrome、Firefox、Brave 书签读取
+- 通过 integrations.py 可扩展新浏览器集成
 
 ## 适用场景
 
-- 书签量大又记不清位置时用自然语言找网站
-- 把多个浏览器的书签统一导出为 CSV
-- 定期同步后在终端里直接查询书签
+- 书签量大、记不清网址时用自然语言查找书签
+- 跨多个浏览器的书签统一语义检索
+- 将书签导出为 CSV 等格式
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Python CLI 工具，通过 OpenAI 嵌入将本地浏览器书签向量化存入�
 
 ## 证据(README 行号)
 
-> L5: > LLM-powered bookmark search engine
+> L7: `bookworm` allows you to search from your local browser bookmarks using natural language. For times when you have a 
 > L11: *In the example above, we search for the term “Japan.” While some results don’t explicitly mention the word, terms 
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `7fab34f2b43b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `d245ff489e2c` · [字段定义](../../DATASET.md)*

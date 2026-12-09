@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/github/spec-kit-copilot) · [官网](https://github.com/github/spec-kit) · 组织维护
 
-**面向 GitHub Copilot 的 Spec Kit 集成插件集**
+**为 Copilot CLI/App/VS Code 提供 Spec Kit 规范驱动开发集成插件**
 
-GitHub 官方维护的配套仓库，为 Spec Kit（规格驱动开发工具链）提供 Copilot 原生集成：一个核心技能插件（以 SKILL.md 形式教 Copilot 何时、如何调用 specify CLI 的各子命令）、四个 Copilot App 侧面板画布插件（assess/bugfix/SDD/Wizard 的可视化流程面板），以及四个由 specify CLI 消费的 Spec Kit 预设。插件通过 copilot plugin 市场命令独立安装，要求 Copilot CLI 与 PATH 上的 specify CLI（最低版本门槛随技能不同）。部分预设与 Designer 画布尚在开发中、未发布。
+托管 Spec Kit 在 GitHub Copilot 生态中的专属集成：一个核心技能插件（每个 specify 命令组对应一个 SKILL.md，使 Copilot agent 能自动选择并执行 specify 子命令），四个 Copilot App 画布插件（assess 漏斗、bug 修复管线、SDD 工作流、向导），以及由 specify CLI 消费的五个预设。插件可独立安装、独立版本化，通过 marketplace 清单注册安装，或以 --plugin-dir 本地加载。依赖 Copilot CLI 与 PATH 上的 specify CLI；画布基于实验性 canvas SDK，其中 Designer shell 明示未完成不可用。由 GitHub staff 维护，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitHub 官方维护的配套仓库，为 Spec Kit（规格驱动开发工具链�
 
 ## 能力要点
 
-- 核心技能插件以 SKILL.md 包装 specify 各命令组，Copilot 按自然语言自动选用
-- 四个 Copilot App 画布插件提供 SDD/评估/修复等流程的可视化面板
-- 四个 Copilot 定制 Spec Kit 预设由 specify preset add 消费
-- 插件经 copilot plugin marketplace 独立安装与版本化
+- 核心插件含 10 个 SKILL.md 技能，覆盖 specify 的安装/初始化/扩展/预设/工件/包/工作流等命令组
+- 4 个 Copilot App 画布插件以侧边面板渲染 SDD/评估/修复/向导仪表板
+- 5 个由 specify CLI 消费的 Copilot 预设（lean/full SDD 基线、子代理、交互问答、扩展钩子）
+- 插件独立版本化，不固定绑定 specify CLI 版本
 
 ## 适用场景
 
-- 在 Copilot CLI/App 中用自然语言驱动 Spec Kit 的规格驱动开发流程
-- 通过侧面板画布可视化跟踪评估、修复与 SDD 流水线
-- 为 Copilot 环境定制 Spec Kit 预设基线
+- 在 Copilot CLI 中用自然语言驱动 spec-kit 项目的初始化与工作流
+- 在 Copilot App 侧面板可视化查看 SDD 生命周期各阶段仪表板
+- 通过 assess 扩展把原始 GitHub issue 转为打分的 go/no-go 决策再进入实现
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ GitHub 官方维护的配套仓库，为 Spec Kit（规格驱动开发工具链�
 
 ## 证据(README 行号)
 
-> L6: This repository hosts Copilot-specific integrations and Spec Kit components tailored
-> L75: `spec-kit-copilot` gives Copilot focused skills—one per `specify` command group—so
-> L194: Just talk to Copilot in natural language; it selects the matching skill and runs the
+> L8: Spec Kit remains agent-agnostic; this companion repository provides the first-class
+> L76: `spec-kit-copilot` gives Copilot focused skills—one per `specify` command group—so
+> L195: Just talk to Copilot in natural language; it selects the matching skill and runs the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `78569e9cb30e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `078db580672b` · [字段定义](../../DATASET.md)*

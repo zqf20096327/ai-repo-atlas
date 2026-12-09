@@ -2,9 +2,9 @@
 
 ⭐ 53 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AcidGr/Acid-Browser) · 个人维护 · 中文 README
 
-**内置 AI Agent 的轻量 Android 浏览器**
+**内置 AI Agent 的轻量 Android 浏览器，网页自动化**
 
-基于 Android 原生 WebView 的浏览器，不依赖 AndroidX 与大型第三方 SDK。浏览器侧提供多标签页管理、书签/历史、ABP 广告拦截、用户脚本引擎、多线程下载、WebDAV 备份同步。AI 侧内置 Agent 对话循环，通过注入页面的语义句柄 `[e1..eN]` 与原生 MotionEvent 实现网页感知与操控闭环，支持截图观测、本地看图、前台防误触锁定与人工接管。另提供遵循 MCP 协议的本地服务网关（默认 127.0.0.1:3090，Bearer Token 鉴权）供外部客户端调用同一套工具。安装方式为构建产物 APK，模型需自行配置厂商 API Key 或 OpenAI 兼容端点。
+基于 Android 原生 WebView 的轻量浏览器，无 AndroidX 依赖，内置自主 AI Agent 对话循环、应用私有工作区、用户脚本、ABP 子集广告拦截、WebDAV 备份与本地 MCP 服务网关。Agent 通过页内语义句柄表操控网页（点击/填表/滚动/截图），支持人工接管处理登录验证等操作，多模型接入包括 OpenAI 兼容端点与本地服务。README 明示 bash 工具无内核级隔离、无痕模式无多进程隔离等安全边界。安装 APK 或从源码构建（需 JDK 与 Android SDK）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Agent 通过语义句柄表与原生触摸事件实现网页操控闭环
-- 内置 MCP 本地网关，与 Agent 共用 5 个工具注册表
-- 多模型接入：内置厂商目录与自定义 OpenAI 兼容端点
-- ABP 广告拦截引擎与用户脚本引擎
+- Agent 页内操控闭环：语义句柄表、原生触摸派发、状态快照回传
+- 本地 MCP 服务网关（JSON-RPC 2.0，127.0.0.1:3090，Bearer Token 鉴权）
+- 支持自定义 OpenAI 兼容端点（含 Ollama/vLLM 本地服务）
+- 用户脚本支持与轻量 ABP 子集广告拦截
 
 ## 适用场景
 
-- 在手机上让 AI Agent 代为完成网页操作任务
-- 遇到登录验证码或支付时人工接管后继续自动化
-- 通过本地 MCP 网关让桌面客户端调用浏览器工具
-- 需要轻量无 AndroidX 依赖的安卓浏览器
+- 在手机上通过对话让 Agent 代为浏览、填表、下载文件
+- 通过本地 MCP 网关让外部客户端控制浏览器自动化
+- 需要用户脚本与广告拦截的轻量 Android 浏览
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Acid Browser** 是一款基于 Android 系统原生 `WebView` 构建的浏览器，无 AndroidX 或第三方大型 SDK 依赖，内置自主 AI Agent 对话循环、本地沙盒工作区、用户脚本引擎、ABP 
+> L3: **Acid Browser** 是一款基于 Android 系统原生 `WebView` 构建的轻量浏览器，无 AndroidX 或第三方大型 SDK 依赖，内置自主 AI Agent 对话循环、应用私有工作区（`acid_wor
 > L51: - **多模型接入**：内置主流模型厂商目录并支持自定义 OpenAI 兼容端点（含 Ollama / vLLM 等本地无鉴权服务），支持 `/models` 列表拉取与连通性测试。
-> L65: |`bash`|在沙盒工作区目录运行 Android `/system/bin/sh -c` 命令（内置 toybox、`curl`、`grep`、`sed`、`awk`、`file`；仅应用内 Agent 可用，MCP 网关禁用
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4bc3da6aa44a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `296d7c09d4a9` · [字段定义](../../DATASET.md)*

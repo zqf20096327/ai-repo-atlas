@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
-**本地开源模型桌面应用：聊天、编码代理、图像/音乐生成、文档问答与语音**
+**本地开源模型桌面应用：聊天、代码代理、图像音乐生成与文档问答**
 
-面向 macOS（Apple Silicon）、Windows、Linux 的桌面应用，把运行在本机的开源模型组织进一个窗口：聊天界面（推理流式渲染、KaTeX/Mermaid、画布、免密钥网页搜索）、针对小模型设计的编码代理（按模型训练格式解析工具调用、编辑写入时校验、五档权限模式、MCP 服务器扩展）、文生图与文生音乐工作室（stable-diffusion.cpp 与 audio.cpp 独立辅助进程）、本地文档索引与引用式问答、Whisper 语音对话。模型支持 GGUF（llama.cpp，Metal/Vulkan）与 Apple Silicon 上的 MLX，应用内搜索并下载 Hugging Face 模型。无账号、无云端、无遥测，数据存于本地文件夹。提供安装包下载。
+面向 macOS（Apple Silicon）、Windows 与 Linux 的桌面应用，将本地运行的开源模型整合在一个窗口中：聊天界面（代码高亮、KaTeX、Mermaid、Canvas、网页搜索、历史导出）、针对小模型设计的编码代理（按模型训练格式解析工具调用、边写边校验编辑、五级权限模式、MCP 扩展、SWE-bench 子集自评 15/45）、文生图（stable-diffusion.cpp 与 MLX）、文生音乐（audio.cpp）、本地文档索引与引用式问答、以及 Whisper 语音的实时对话。模型从 Hugging Face 内置商店搜索下载，数据全部留在本地文件夹。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一个应用集成聊天、编码代理、图像、音乐、文档问答与语音六种功能
-- 针对小模型的编码代理：按各模型聊天模板读取工具调用、编辑实时校验、五档权限模式
-- GGUF 走 llama.cpp（Metal/Vulkan），Apple Silicon 原生跑 MLX，文生图/音乐走独立辅助进程
-- 本地文档索引引用式问答，Whisper 语音在 CPU 运行；无账号无遥测
+- GGUF（llama.cpp，Metal/Vulkan）与 Apple Silicon 原生 MLX 双引擎
+- 针对小模型的编码代理：按模型方言解析工具调用、编辑实时校验、失败即验证门控
+- 文生图（stable-diffusion.cpp/MLX）与文生音乐（audio.cpp）工作室
+- 本地文档索引、引用式回答、双主播播客生成与 Whisper 语音对话
 
 ## 适用场景
 
-- 在不联网、不注册账号的前提下本地运行开源模型对话
-- 用本地小模型在项目里执行读代码、改代码、跑测试的编码任务
-- 本地生成图像与音乐并保留生成参数
-- 对本地 PDF/Word/表格文档做检索问答与深度研究报告
+- 在没有网络和云服务的情况下本地使用开源模型聊天与写代码
+- 在笔记本上运行文生图和文生音乐模型
+- 让模型问答自己磁盘上的 PDF、Word、幻灯片等文档
+- 通过语音与本地模型免手操作对话
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
+`编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Chat, a coding agent, image and music studios, answers from your own documents, and a voice to talk to —
 > L27: - **One app, six jobs.** Chat, a coding agent, an image studio, a music studio, answers from your own documents, an
-> L49: A coding agent for the model you can actually run. Switch to **Code**, open a folder, describe the task. The agent 
+> L29: - **GGUF and MLX, both native.** llama.cpp on Metal or Vulkan on every platform, MLX on Apple Silicon, and a model 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `edef878f049a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e6ab8aee452d` · [字段定义](../../DATASET.md)*

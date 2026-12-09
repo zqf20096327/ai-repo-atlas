@@ -1,10 +1,10 @@
 # kongweiguang/Kerminal
 
-⭐ 35 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护 · 中文 README
+⭐ 35 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护
 
-**Rust+GPUI 原生桌面终端与远程运维工作台，内置 AI Agent**
+**给开发者和运维的原生终端工作台，集成 SSH/容器与 AI Agent 面板**
 
-用 Rust、GPUI 与 GPUI Kit 构建的原生桌面工作台：在本机、SSH、SFTP、嵌入式 RDP、Telnet 与串口会话中提供分屏、标签组与多窗口操作，并集成文件传输、容器（Docker/Podman/Compose）、tmux、端口转发与服务器监控等运维工具。AI 相关机制包括内置 Agent 侧栏（启动 Codex、Claude Code、PI Agent 等 CLI）、stdio/HTTP 双模 MCP 服务供外部 AI 客户端调用运行态工具族，以及零 WebView 的纯 GPUI 插件系统。提供 Windows/Linux/macOS 安装包，macOS 包未签名公证，需手动清除隔离属性。
+基于 Rust + GPUI 的零 WebView 桌面终端与远程工作台：支持本地 shell、SSH、SFTP、内嵌 RDP、Telnet 与串口会话的分屏、标签分组与多窗口；提供双栏 SFTP 传输、Docker/Podman/Compose 与 tmux 远程运维、服务器监控及内置编辑器。AI 相关机制为 Agent 面板（可在终端旁启动 Codex、Claude Code、PI Agent 或自定义 CLI）与双模式 MCP 服务（headless stdio 与桌面 HTTP），使外部 AI 客户端可调用终端、SSH、SFTP、容器等运行时工具；插件系统通过纯 GPUI 视图与隔离子进程运行时扩展主机类型、UI 与 MCP 工具。Windows/Linux/macOS 提供安装包，亦可从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多协议会话：本机 Shell、SSH、SFTP、嵌入式原生 RDP（IronRDP）、Telnet、串口
-- 双模 MCP：无窗口 stdio（kerminal-mcp）与本地 Streamable HTTP 服务
-- 零 WebView 纯 GPUI 插件系统，Sidecar/Oneshot 子进程隔离运行
-- 六区自定义工具栏、TOML 配置与 XChaCha20-Poly1305 加密凭据 Vault
+- 多协议会话工作台：SSH、SFTP、内嵌 RDP（IronRDP）、Telnet、串口
+- 内置 AI Agent 面板与双模式 MCP 服务器（stdio/HTTP）
+- Docker/Podman/Compose/tmux 远程运维与双栏 SFTP
+- 零 WebView 纯 GPUI 插件系统与 Rust SDK
 
 ## 适用场景
 
-- 在单一桌面应用中并行管理本机与多台远程服务器的终端会话
-- 通过 SSH 管理服务器容器、tmux 会话与端口转发
-- 让外部 AI 客户端经 MCP 调用终端、SFTP 与容器操作工具
-- 用 Rust SDK 开发原生插件扩展连接类型与 MCP 工具
+- 在分屏终端中管理 SSH 主机、容器与端口转发
+- 让 Claude Code/Codex 等 agent 通过 MCP 操作本地与远程运行时
+- 通过 SFTP 工作台与 ZMODEM 在端点间传输文件
+- 用 Rust 编写原生插件扩展主机类型与 MCP 工具
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/终端与远程运维
 
 ## 证据(README 行号)
 
-> L14: Kerminal 是用 Rust、GPUI 和 GPUI Kit 构建的原生桌面工作台。你可以在彩色标签组、多级分屏与多窗口中并行操作本机、SSH、SFTP、嵌入式 RDP、Telnet 与串口会话；从自定义工具栏随时唤出文件传输
-> L73: ## AI Agent 与双模 MCP
-> L45: 4. **启用 AI 与扩展。** 在右侧 Agent 面板直接启动 Codex / Claude Code / PI Agent；在「设置 → MCP」复制无窗口 `kerminal-mcp` 配置给外部 AI 宿主，或在「设置
+> L14: Kerminal is a native desktop terminal workbench built with Rust, GPUI, and GPUI Kit. Run local shells, SSH, SFTP, e
+> L79: - Launch **Codex**, **Claude Code**, **PI Agent**, or any custom CLI launcher right beside your active terminal.
+> L85: - **Headless stdio (`kerminal-mcp`).** Bundled with the installer and launched directly by external MCP clients (Cl
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a972f93f8c64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c9e9778c8cc6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
 
-**Jev 模型生态的置信度分级追踪注册表：3807 条带出处的条目**
+**面向开发者的 Jev 生态追踪器：3,844 条分级验证条目**
 
-由 EveryInfra 维护的 Jev（TypeSafe AI 的 System One 决策模型）生态追踪仓库：自动化扫描 GitHub、X 及多个社区目录站收集候选，每条案例核对一手出处后按 A/B/C 三级置信度定级，形成 3,807 条注册表（projects.json，含 verification 块）与 14 章节的 CASEBOOK.md 案例集。附带 API 接入攻略文档和一个可装进 SKILL.md 兼容 agent 的每日简报 skill。维护方披露为 EveryInfra，声明与 TypeSafe AI 无关联。
+由 EveryInfra 维护的 Jev（TypeSafe AI 2026-09-15 发布的 System One 模型）生态独立追踪仓库。自 2026-09-19 起通过自动化巡检（GitHub、X、五个社区目录站）收集候选项目，逐条核对一手出处并按证据深度分级 A/B/C（含 verification 块），截至 2026-12-07 共 3,844 条。内容包括按密度排序的应用类别、实战教训、机器可读注册表 data/projects.json、API 接入指南与 agent 简报 Skill。明确声明与 TypeSafe AI 无关联，指标均为作者自报。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,807 条置信度分级条目（A 2888 · B 919），每条溯源到一手出处
-- 每日扫描提交机制，数据以 projects.json 机器可读 schema 发布
-- 文档记录已知失效场景：置信度与正确性不一致、输入顺序敏感性、加速假 demo 识别
-- 提供 SKILL.md 格式的每日简报 skill 与纯脚本版本
+- 3,844 条生态条目，每条带 A/B/C 置信分级与 verification 块
+- 每日提交的扫描日历与最近扫描日期（2026-12-07）
+- 机器可读注册表 data/projects.json（统一 schema）
+- 双语（英文/简体中文）内容与 CC BY 4.0 / CC0 许可
 
 ## 适用场景
 
-- 调研 Jev 生态里有哪些项目及其可信度分级
-- 为 agent 定时拉取生态动态简报
-- 查找 Jev API 的接入与免排队渠道
+- 了解 Jev 生态中大家在构建哪些类型的应用
+- 为生态项目寻找带置信分级的一手来源记录
+- 通过注册表 JSON 做程序化分析
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L34: Every case here was verified against a primary source — a repository we opened, a live demo we hit, or the author's
+> L1: Jev Radar — A confidence-graded tracker of the Jev ecosystem, every entry traced to its source
 > L85: |`data/projects.json`|Machine-readable registry: uniform schema incl. `verification {tier, method, confidence}`|
+> L95: Content: **CC BY 4.0** · Data: **CC0**. Independent community research — **not affiliated with TypeSafe AI**. Metri
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2435a6dc3e6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e04cc6d14620` · [字段定义](../../DATASET.md)*

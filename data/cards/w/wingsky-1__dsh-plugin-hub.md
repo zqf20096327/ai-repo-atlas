@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/wingsky-1/dsh-plugin-hub) · 个人维护 · 中文 README
 
-**DeepSeek Harness Web GUI 插件集：通知/用量/局域网代理/MCP 管理/隔离验证**
+**DSH (DeepSeek Harness) Web GUI 的插件集：通知/用量/MCP管理**
 
-面向 DSH（DeepSeek Harness）0.2.1-rc.2 的 Web GUI 插件集合，经 npm 分发，可一键安装聚合包或按需单装。包含五个在维护插件：任务事件通知（Bark/Webhook/浏览器/toast）、多 provider 用量统计框架（内置 DeepSeek 与 OpenCode 适配器）、局域网 HTTP/HTTPS/WebSocket 转发（TLS/压缩/免 token）、MCP 服务器两级配置管理（中间层收敛为 4 个原子工具）、插件开发隔离浏览器验证。仓库当前处于有限维护阶段，只适配 rc 版本，另有 7 个历史插件已停止维护并标记 deprecated。
+面向 DeepSeek Harness（DSH）CLI 的 Web GUI 插件集合，经 npm 分发，含 1 个聚合包与 4 个功能包：任务事件通知（浏览器/系统 toast/Bark/Webhook）、多 provider 用量统计（内置 DeepSeek 官方与 OpenCode Go 适配器）、按工作空间管理 MCP 服务器的管理器、以及插件开发的隔离环境浏览器验证。仅适配 DSH `0.2.2-rc.5`（Cordis 4.1.0），需 Node >=24.9，安装/卸载/更新后需重启 dsh web；当前处于有限维护阶段。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 5 个在维护插件经 npm 分发，支持聚合包或单包安装
-- MCP 中间层将全部 MCP 工具收敛为 4 个原子工具，控制上下文规模
-- 多 provider 用量统计框架支持自定义适配器，密钥仅留在宿主端
-- lan-proxy 默认 0.0.0.0 开放并自动注入令牌，README 给出逐插件安全边界说明
+- 6 类任务事件双通道通知，经 Bark/Webhook 推送到手机
+- 多 provider 用量统计框架，支持自定义 mjs 适配器热插拔
+- MCP 经中间层收敛为 4 个原子工具，项目级/全局两级配置按工作目录隔离
+- 隔离环境浏览器验证：临时 DSH_HOME/profile/端口/浏览器四重隔离
 
 ## 适用场景
 
-- 为 DSH Web GUI 添加任务通知与手机推送
-- 从手机/平板经局域网访问 dsh web UI
-- 分工作空间管理 MCP 配置并控制工具上下文规模
-- 在隔离环境中对 DSH 插件做浏览器验证
+- 任务执行完成或出错时在手机接收提醒
+- 统计每日/每周/每月的模型用量与成本趋势
+- 为多个项目分别维护各自的 MCP 服务器配置
+- 开发 DSH 插件时在隔离环境中做浏览器验证
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发工具/AI agent 工具链插件
 
 ## 证据(README 行号)
 
 > L19: DSH（DeepSeek Harness）Web GUI 插件集，npm 分发：一键装全家桶，或按需单装。
-> L79: ## 插件列表
-> L164: MCP 服务器管理器（stdio / streamable-http）：项目级/全局两级配置分工作目录维护；全部 MCP 经中间层收敛为 4 个原子工具（模型不可见 `mcp__` 直呼工具）；工作空间隔离防串台；配置只存 `$
+> L88: |`@wingsky-1/dsh-notifier`|浏览器、宿主 toast、Bark 与 Webhook 任务事件通知。|README · 架构图解|已发布|
+> L90: |`@wingsky-1/dsh-mcp-manager`|按工作空间管理 MCP 配置与中间层工具接入。|README · 架构图解 · 升级修复|已发布|
+> L160: 多 provider 用量统计框架（v2 适配器契约）：常驻胶囊 + 详情面板；内置 DeepSeek 官方（区间记账法推算每日用量 + 峰谷倒计时徽标，官方无用量接口也能算）与 OpenCode Go 开箱即用；自写一个 mj
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f97990d12160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f6c39c9a77ff` · [字段定义](../../DATASET.md)*

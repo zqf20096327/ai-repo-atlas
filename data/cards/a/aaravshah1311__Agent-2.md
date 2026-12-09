@@ -2,16 +2,16 @@
 
 ⭐ 204 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/aaravshah1311/Agent-2) · 个人维护
 
-**本地运行自主编码/终端/安全任务 AI Agent 工具**
+**本地运行的自主 AI agent 工具：写代码、跑终端、做安全任务**
 
-运行在用户本机的自主 AI Agent 工具，使用用户自己的 Gemini API key，状态存于单个 SQLite 文件（agent2.db），无账号、无遥测。提供 CLI、Web UI、Dual 三种入口，共享同一系统提示词、工具分发器、模型路由与数据库。内置 18 个工具（命令执行、文件读写、目录扫描、web 搜索等），支持 MCP 桥接（Burp Suite/OWASP ZAP）、DAG 工作流、任务检查点恢复，以及全离线的 Personal Intelligence 层（trie/n-gram 预测，不调用 LLM）。要求 Python 3.9+。
+在用户机器上运行的自主 agent harness，通过自备的 Gemini API key 调用模型，把提示转化为自主执行：写与调试代码、执行终端命令、管理文件、编排工具与多步工作流（DAG/Workflow/UltraCode 循环），并面向安全研究集成 Burp Suite 与 OWASP ZAP 的 MCP 桥接。提供 CLI、Web UI、Dual 三种入口，共享同一套工具分发器、记忆/规则表、diff 引擎与 SQLite 状态库（agent2.db），无账号、无遥测、无构建步骤。需 Python 3.9+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- CLI/Web/Dual 三入口共享同一工具分发器、记忆与数据库
-- 18 个 agent 工具含命令执行、文件智能与 web 搜索
-- 支持 OpenAI/Anthropic 兼容自定义端点与模型路由（opt-in）
-- DAG 工作流与检查点恢复，全离线 Personal Intelligence 层
+- CLI/Web/Dual 三种入口共享同一工具分发器、记忆与 SQLite 状态
+- 18 个 agent 工具，含命令执行、文件操作、web 搜索与文件格式转换
+- 多步工作流以 DAG 任务图组织，含检查点恢复与五档验证判定
+- MCP 桥接 Burp Suite 与 OWASP ZAP，支持 OpenAI/Anthropic 兼容自定义端点
 
 ## 适用场景
 
-- 让 Agent 自主编写和调试代码并管理项目文件
-- 自动化终端命令执行与文件格式处理
-- 安全研究场景下接入 Burp/ZAP 工具执行任务
-- 将目标语句转成多步骤工作流图自动执行
+- 用自然语言驱动 agent 写代码、改代码并查看 diff
+- 在终端里自动化执行命令与文件管理
+- 安全研究中让 agent 配合 Burp/ZAP 执行任务
+- 把目标句子转成多步工作流图并自动执行
 
 ## 场景标签
 
-`编码 Agent` `网络安全` `浏览器自动化` · 领域:效率与自动化
+`编码 Agent` `AI 助手` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  An autonomous AI agentic harness built to code anything, automate terminals, perform cybersecurity tasks, and execu
 > L36: Agent-2 runs on your machine, talks to Google Gemini with your own API keys, and keeps
-> L102: **Core (13)** — `run_command`, `read_file`, `write_file`, `multi_edit_files`, `list_dir`,
+> L48: |🌐 **Web UI**|`agent2web.py`|Flask + Socket.IO at `http://localhost:1311` — streaming tool calls, multi-tab termina
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `689b6d5fd610` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `66ec1abcbdda` · [字段定义](../../DATASET.md)*

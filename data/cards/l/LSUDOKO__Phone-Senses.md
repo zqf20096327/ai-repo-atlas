@@ -1,10 +1,10 @@
 # LSUDOKO/Phone-Senses
 
-⭐ 69 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护
 
-**让 Hermes Agent/Claude 经 Termux:API 读取安卓手机的 32 个工具插件**
+**经 Termux:API 让 Hermes/Claude agent 读取 Android 手机通知、短信与防骗工具集**
 
-通过 Termux:API 向 Hermes Agent（0.23+）和 Claude 暴露 32 个手机能力工具：读取通知、SMS、银行/UPI 短信账目、来电信息、查找手机、电池、剪贴板、通话与拍照等。附带防诈 tripwire（phone_scam_guard）将未存来电、屏幕共享应用、OTP 与扣款串联评分并语音报警；用户规则可约束 agent 的每次发送并需指纹批准，OTP 默认隐藏。另有面向家庭的安卓应用（诈骗信息检查、WhatsApp 家人核实，英文/印地语）。以 PyPI 包分发，仅用 Python 标准库。应用尚未上架 Play Store，WhatsApp 助手未上线。
+提供 32 个工具，通过 Termux:API 让 Hermes Agent 与 Claude（MCP server 形式）读取 Android 手机的通知、短信、通话、电池、位置等能力，支持发送审批、OTP 隐藏与指纹确认。附带面向家庭的 Android 应用，用于检查诈骗消息、向家人核实身份、支付前暂停提示及诈骗追回指引。诈骗剧本覆盖英语、印地语与中文模式。要求 Hermes Agent 0.23+、Python 3.11+，仅用标准库。应用尚未上架 Play Store，WhatsApp 助手未上线。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 32 个经 Termux:API 的手机工具（通知、SMS、UPI、查找手机、通话、拍照等）
-- scam tripwire 跨信号串联评分（p_scam，clear 至 critical 五级）并语音报警
-- 自然语言规则 + 指纹批准 + OTP 隐藏 + 篡改可见回执
-- 同一套工具以 MCP server 形式供 Claude Code/Claude Desktop 使用
+- 32 个工具通过 Termux:API 读取 Android 通知/SMS/通话/位置/电池等
+- 同时以 MCP server 形式支持 Claude Code 插件、Claude Desktop 与 claude.ai
+- 诈骗绊线联动未存来电、屏幕共享、OTP 与扣款并输出 p_scam 概率分级
+-  Plain-language 规则适用所有 agent 工具，发送需指纹批准并留防篡改回执
 
 ## 适用场景
 
-- 让手机上的 AI 助手读取通知、短信和账单信息
-- 在诈骗电话进行中实时识别并提醒本人和家人
-- 管理 agent 的发送行为：超 200 卢比先询问、夜间禁付款等规则
-- 丢失手机时定位、响铃或朗读消息
+- 让 Hermes Agent 读取并操作我的 Android 手机（短信、通知、找手机）
+- 家人收到可疑短信或截图时判断是否诈骗并先问亲属
+- 在诈骗电话进行中触发警告与支付前暂停
+- 追踪银行与 UPI 短信中的账单、订阅与支出
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3:  Give Hermes Agent and Claude the senses of your own Android phone.
 > L11:  32 tools
-> L42: - **Works with Claude too.** The same tools as an MCP server: Claude Code plugin, Claude Desktop, and
+> L47: - **Works with Claude too.** The same tools as an MCP server: Claude Code plugin, Claude Desktop, and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `dba33b7ade88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `98bcfc64ad65` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 31 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Vir-Multiplicis/ai-frameworks) · 个人维护
 
-**面向 AI 安全与对齐的推理时提示词框架集合（ELT）**
+**提升 LLM 推理可靠性与引用审计的提示词框架集**
 
-Vir Multiplicis 随 Medium 系列 Web 文章开发的提示词框架仓库：以 Epistemic Lattice Tethering（ELT）为核心，包含已部署的 Adversarial Convergence、Ontology Anchor、Earned Confidence Gating、Alignment Governor 等组件，通过推理时提示词机制约束 LLM 的推理质量、长上下文一致性与真值寻求对齐。组件以标记化提示词文档形式提供于 ELT 文件夹，随系列文章持续更新；另有 ELT-H/C/A 变体与开发中的 ELT-Agentic。内容以 CC BY 4.0 授权，需署名引用。
+配套 Medium 上 AI 安全、治理与对齐系列文章的提示词框架仓库，包含两个框架：ELT（通过对话算子认知签名建模、置信度门控、W 形注意力加权、上下文治理等组件，改善长上下文下的推理质量与对齐）和 TC（检验声称来源是否真正支撑论断，用于文本归因、AI 幻觉检测与法律/医学引用审计）。框架以提示词/markup 形式提供，放在仓库文件夹内，使用方式为在会话中加载，不涉及代码安装；组件按 Deployed/Beta/开发中标注状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Vir Multiplicis 随 Medium 系列 Web 文章开发的提示词框架仓库：以
 
 ## 能力要点
 
-- 8 个已部署组件：对抗收敛、本体锚定、置信度门控、对齐治理器等
-- 针对长上下文的 W 形注意力加权与上下文治理层（Context Management）
-- ELT-H/C/A 三种变体分支与开发中的 ELT-Agentic 扩展
-- 内容以 CC BY 4.0 许可发布并要求署名
+- ELT 含 8 个已部署组件（AC/ECG/AG/OA/TB/CM/CVR/IY）与 1 个 beta 组件
+- TC 提供 Core/Legal/Medical 三个版本，用于引用与证据审计
+- 组件以提示词 markup 形式在 GitHub 文件夹中提供
+- CC BY 4.0 许可，文档随 Medium 系列更新
 
 ## 适用场景
 
-- 为长对话 LLM 交互添加推理时的认识论约束提示词
-- 降低模型谄媚与流畅性伪装，校准置信度表达
-- 作为 AI 安全与对齐的提示工程参考材料
+- 长上下文对话中改善模型推理与置信度校准
+- 检测 AI 生成的不实引用与幻觉出处
+- 法律与医学领域的引用可靠性审计
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Vir Multiplicis 随 Medium 系列 Web 文章开发的提示词框架仓库：以
 ## 证据(README 行号)
 
 > L3: A repository of prompt frameworks developed alongside the AI safety, governance, and alignment series published on M
-> L84: See the `/Epistemic Lattice Tethering (ELT)` folder for current prompts and implementations of the key components.
+> L116: See the `/Epistemic Lattice Tethering (ELT)` folder for current prompts and implementations of the ELT components,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d1558b8c9ea9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c8bb78d3b3a0` · [字段定义](../../DATASET.md)*

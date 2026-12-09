@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/danalec/rgx) · 个人维护
 
-**能读进文件内部全文检索的 ripgrep 兼容搜索 CLI**
+**开发者CLI：深入文档、归档和模型文件内部进行兼容 ripgrep 的全文搜索**
 
-Rust 编写的命令行搜索工具，兼容 ripgrep 的参数、path:line:text 输出与退出码，可深入 PDF、Office 文档、压缩包、邮件、媒体元数据及 GGUF/safetensors 等 LLM 模型文件内部检索，所有适配器在进程内运行、零外部依赖。支持基于文件事实的 --filter 查询语法与 JSONL 事实索引，并可经 --mcp 以 MCP 服务器形式向 AI 客户端暴露 search 与 facts 两个工具。面向开发者，通过 cargo、安装脚本、各平台包管理器分发。
+以 ripgrep 兼容的命令行形式提供的全文搜索工具：读取 PDF、Office 文档、ZIP/RAR/7z 等归档、电子邮件、媒体元数据以及 GGUF/safetensors 模型文件内部文本，输出与 `rg` 相同的 `path:line:text` 格式与退出码，可直接替换进现有管道。所有格式适配器在进程内运行，无外部依赖；引擎为 `no_std` Rust crate，各格式通过 Cargo feature 按需裁剪构建。提供 `--filter` 谓词语法按文件元数据（作者、发件人、EXIF GPS、张量名）过滤，支持 JSONL 格式的 facts 索引；跨平台提供安装包与多指令集构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 编写的命令行搜索工具，兼容 ripgrep 的参数、path:line:text 
 
 ## 能力要点
 
-- ripgrep 兼容的参数、输出与退出码，可直接替换进现有管线
-- 十八族格式的进程内解析适配器，零外部依赖
-- --filter 事实查询语法与 JSONL 事实索引（rg/jq 可读）
-- --mcp 提供 MCP 服务器（search/facts 两工具）
+- 读取 PDF/Office/归档/邮件/媒体元数据/GGUF 等十八个格式家族的内部文本
+- ripgrep 兼容：相同 flag、输出与退出码，可无缝替换进现有管道
+- 适配器全部进程内运行，零外部依赖，单一二进制
+- 引擎 no_std，可按格式 feature 裁剪构建，支持 AVX2/Zen 4 等 SIMD 分层
 
 ## 适用场景
 
-- 在 PDF、Office 文档和压缩包内直接 grep 文本
-- 检查 GGUF/safetensors 模型文件内的张量名与元数据
-- 作为 MCP 工具接入 AI agent 做本地文件检索
+- 在大量 PDF 和 .docx 中全文检索关键词
+- 在归档压缩包内搜索文件内容而不解压
+- 在 GGUF/safetensors 模型文件里查找张量名或配置文本
+- 脚本与管道中原先调用 rg 的位置替换使用
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Rust 编写的命令行搜索工具，兼容 ripgrep 的参数、path:line:text 
 
 ## 证据(README 行号)
 
+> L163: rgx "hidden_dim" model.gguf            # inside an LLM checkpoint
+> L196: $ rgx 'layer.*weight' --filter 'tensor:name AND mime:safetensors'
 > L3: `rg` that reads **inside** files — PDFs, Office documents, archives, 3D models,
-> L256: `--mcp` puts rgx behind a **Model Context Protocol** server: JSON-RPC 2.0
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `66ed944ee0c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dc7695f67232` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **自托管 AI 代理知识库：笔记、看板与代理记忆经 MCP 读写**
 
-基于 FastAPI、PostgreSQL 与 pgvector 的自托管知识库，面向使用 AI 代理的团队。团队成员在 Web 工作区写笔记（嵌套文件夹、wikilinks、版本历史、PDF/Word/OCR 导入），保存时自动分块嵌入索引；代理经 MCP 或 REST API 查询、插入、更新知识，带重复检测与外部 id upsert。代理拥有配置、持久记忆与会话摘要，load_agent 可在新会话恢复上下文。嵌入提供方可在 Voyage/OpenAI/HuggingFace/本地模型间切换，reindex 重算向量。需 Python 3.11+、uv、PostgreSQL 16 与 pgvector 扩展。
+基于 FastAPI、PostgreSQL 与 pgvector 的自托管知识库，为团队提供嵌套文件夹、Markdown 编辑器、wikilinks/反向链接的笔记工作区，以及按项目的 Kanban 看板。每次保存笔记即分块、嵌入并索引，代理通过 MCP 或 REST API 执行混合检索（语义+全文）与带版本控制、重复检测的写入。代理注册表提供系统提示词、持久记忆、会话摘要与任务，load_agent 在新会话恢复上下文；代理的档案变更默认需人工批准。支持 Obsidian vault 导入、PDF/docx/OCR 文件导入、审计日志与三种界面语言。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- PostgreSQL + pgvector 上的语义+全文混合搜索，保存即分块嵌入
-- 代理注册表：系统提示、作用域、持久记忆与会话任务，经 MCP 读写
-- 代理提议配置变更、人工批准的治理机制
-- 文件夹级 Kanban 看板，代理以 2 小时租约认领卡片协作
+- PostgreSQL+pgvector 上的混合检索（语义+全文），写入带版本控制与重复告警
+- 代理持久记忆、会话摘要与任务，新会话通过 load_agent 恢复
+- Kanban 看板支持多代理并行：卡片认领租约、worktree/分支/MR/CI 状态记录
+- 可插拔嵌入（Voyage AI、OpenAI、Hugging Face 或本地模型），reindex 命令切换
 
 ## 适用场景
 
-- 团队与 Claude/Codex 等代理共享同一份可读写知识库
-- 给代理配置跨会话延续的记忆与项目简报
-- 多个代理并行开发时用看板认领和交接任务
-- 导入 Obsidian vault 或 PDF/Word 文档供代理语义检索
+- 为 Claude Code 等编码代理提供项目决策、流程与历史笔记的检索
+- 团队在网页工作区写文档，代理经 MCP 读写同一知识库
+- 多个代理并行开发时通过看板卡片认领避免会话冲突
+- 将 Obsidian vault 迁移为可被代理语义检索的知识库
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The open-source, self-hosted knowledge base for AI agents.
 > L23: **Concilium is a real RAG backend, not an Obsidian vault with `.md` files.** Your team writes notes in a clean web 
-> L25: Agents also get a home: a profile (system prompt), persistent memory, session summaries and tasks, all stored in th
+> L44: **🤖 Agent registry with memory**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `720471f67e61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `269f0dbca502` · [字段定义](../../DATASET.md)*

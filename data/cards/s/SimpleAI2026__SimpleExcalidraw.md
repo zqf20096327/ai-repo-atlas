@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/SimpleAI2026/SimpleExcalidraw) · [官网](https://excalidraw-phi-woad.vercel.app) · 个人维护 · 中文 README
 
-**Excalidraw 中文 fork：加 AI 生成、多画布与绘图动画回放**
+**面向中文用户的 Excalidraw 定制版，加 AI 生成与动画回放**
 
-基于 Excalidraw 的定制 fork，面向需要中文手写体体验的画图用户：提供多画布切换、更多颜色选项、Mermaid 转换为 Excalidraw 元素、选中线段拖中点折弯等功能。AI 部分为画布内容生成：用户在面板填写 API 地址与模型，生成结果可替换/插入当前画布或新建画布，支持上传 md/txt/csv/pdf 灌入 Prompt（单文件 ≤2MB、Prompt 约 9000 字上限），密钥仅存 sessionStorage，生产建议走自有 BFF。动画回放模块将画布导出 SVG，用 WAAPI 按 stroke-dashoffset 回放笔迹。本地需 Node 与 Yarn Classic v1，也提供 Docker Compose。
+基于 Excalidraw 的定制 fork，在原白板绘图之上增加：中文手写字体回退栈、多画布管理、AI 生成图形（替换/插入/新建画布，支持上传 PDF/md/txt/csv 作为 Prompt）、Mermaid 转图、右侧 SimpleChat 聊天面板（工具调用读写画布）以及基于 SVG+ WAAPI 的笔迹动画回放。Web 应用，本地以 Node/Yarn 启动或 Docker Compose 运行；实时协作需自行部署 excalidraw-room。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- AI 生成结果可替换/插入/新建画布，支持上传 md/txt/csv/pdf 灌入 Prompt
-- 中文手写体（Zhushiti 回退栈）与多画布应用内切换
+- AI 生成图形：替换/插入/新建画布，可上传 PDF/md/txt/csv 作 Prompt
+- SimpleChat 聊天面板提供 get_selection/insert_elements 等画布工具调用
 - Mermaid → Excalidraw 转换
-- 绘图动画回放（SVG + WAAPI 笔迹回放，可暂停/取消/循环）
+- SVG + WAAPI 的绘图笔迹动画回放（播放/暂停/取消/循环）
 
 ## 适用场景
 
-- 用中文手写体绘制白板图并生成绘图过程动画
-- 让 AI 根据文档或描述生成画布内容
-- 把 Mermaid 图转换为可编辑的 Excalidraw 元素
+- 在中文环境下使用白板绘图并多画布管理
+- 把文档或 Mermaid 代码转成图表画布
+- 录讲/演示时回放绘图笔迹过程
 
 ## 场景标签
 
- · 领域:绘图/白板工具
+`聊天机器人` `文档解析` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L4: SimpleExcalidraw 是 Excalidraw 的定制 fork：中文手写体、多画布、AI 生成、Mermaid 转换、绘图动画回放。
 > L15: - [x] AI 生成（替换 / 插入 / 新建画布；可取消；PDF/md/txt/csv 灌入 Prompt）
-> L27: 1. 打开 AI 助手，填写 **API 地址**、**模型**；**密钥**在面板中粘贴（仅存当前标签页的 `sessionStorage`，关页即清）。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `f2002cd94a24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `0a5b9df8f061` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
-**面向社区的自托管 AI 客服系统：来源支撑回答+双 Agent 审核**
+**把社区知识库变成 AI 自动回答的支持系统**
 
-为 Discord、Slack、Discourse、GitHub、Telegram 等社区渠道提供 AI 支持的自托管系统：从文档、文件、GitHub 仓库与 Notion 导入知识，生成带来源的回答草稿，由第二个 AI Agent 对照来源审核并给出置信度，经团队批准或开启自动回复后发出；有用结论可沉淀为知识文章。附带统一工单收件箱（分诊、SLA、人工升级、CSAT）。支持 OpenAI、Anthropic、Gemini、Groq、Mistral、Ollama 等 AI 提供商，提供 MCP、REST、OpenAPI 与 TypeScript SDK。以 Docker Compose 栈自托管，AGPL-3.0 许可，也有托管版。
+answerLoops 是面向社区与客服场景的开源问答系统：接入 Discord、Slack、Discourse、GitHub 等渠道，从用户维护的指南/文档生成回复草稿，并由独立的 AI 审核步骤对照来源校验；符合置信阈值的回复可自动发布（默认关闭），其余进入人工队列。同一知识库可通过聊天组件嵌入网站，还提供工单队列、知识库文章沉淀、MCP 服务器与 REST/TypeScript SDK。自托管需 Node.js 18+、Git、Docker Compose、Google OAuth 凭据与 AI provider key。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 双 Agent 流水线：草稿生成+来源审核+置信度评分，自动回复默认关闭
-- 9 类社区渠道接入共享同一知识库与工单队列
-- 支持 OpenAI/Anthropic/Gemini/Groq/Mistral/Ollama 及任意 OpenAI 兼容端点（含本地模型）
-- 提供 MCP server、REST/OpenAPI、TypeScript SDK 与 Claude Code skills
+- 双 agent 流水线：草稿生成与独立 AI 来源审核
+- 支持 Discord/Slack/Discourse/GitHub 等多渠道共享一个知识库与工单队列
+- 提供 MCP 服务器、REST API 与 TypeScript SDK 供外部 agent 调用
+- 一条命令自托管，内置 PostgreSQL 或外接数据库
 
 ## 适用场景
 
-- 社区/客服团队用自有文档自动回答重复提问
-- 在自有基础设施上运行带审核流程的 AI 客服
-- 通过 MCP/API 将自有 agent 接入知识库与工单系统
+- 让社区成员从已有指南中获得自动回答
+- 开源项目维护者减轻重复答疑负担
+- 在官网嵌入基于文档的访客问答聊天
+- 把团队解答沉淀为知识库文章复用
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9:  Self-hostable AI support for your community. Source-backed replies, checked by a second AI Agent, and approved by y
-> L30: - **Review.** A second AI Agent checks each draft against its sources. Your team approves it, or you turn on auto-r
+> L26: People join a community to learn something, solve a problem, or connect with others. A useful answer helps them do 
+> L101: answerLoops uses one knowledge base to help members in your community and visitors on your website. For connected 
+> L133: Yes. It's AGPL-3.0 and ships as a Docker Compose stack. Connect OpenAI, Anthropic, Google Gemini, Groq, Mistral, O
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `3bfc58e2ca9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9ed56a762249` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
-**Go 单二进制 AI 聊天 agent：接入任意 OpenAI 兼容 LLM，带工具与 RAG**
+**开发者的 AI 智能终端 CLI：聊天、执行命令并支持 RAG**
 
-以单个自包含 Go 二进制分发的命令行 AI 聊天 agent（harness）：多轮对话 REPL、自动上下文压缩，agent 可自动调用内置工具（文件读写、shell 执行、ripgrep 搜索、SSH、OSV CVE 查询、GitHub/Confluence/JIRA/GitLab 集成、web 抓取）。支持可选 RAG：将文档与网页索引到内置 Chromem 向量库（内存或持久化）或外部 Qdrant，回答前先检索知识库。通过技能文件（SKILL.md）定制行为。支持 Chromem + 本地 LLM（Ollama 等）实现完全本地处理；拒绝以 root 运行，含危险命令安全防护。
+以单一独立二进制分发的智能终端（智能 shell），提供交互式 REPL 聊天、上下文自动压缩、技能文件定制、子 agent 派生及本地向量库 RAG 索引。支持任意 OpenAI 兼容 LLM（含本地 Ollama/lm-studio），内置文件读写、shell 执行（含安全防护）、网页抓取、web 搜索、SSH、CVE 查询等工具，以及 Confluence/JIRA/GitHub/GitLab 可选集成；可作为 MCP 服务器运行。Windows 需 WSL 或 Cygwin。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单二进制分发，无外部依赖（默认 Chromem 向量库内置）
-- agent 自动选用工具：文件/shell/SSH/CVE/GitHub/Confluence/JIRA/GitLab 等
-- 可选 RAG：索引 11 种文件格式与网页到本地向量库
-- 技能文件定制行为；含安全防护、只读模式、会话保存与非交互模式
+- 单一自包含二进制，无外部依赖，下载即用
+- RAG 知识库：内置 Chromem 或可选 Qdrant 持久化存储
+- SKILL.md 技能文件与 AGENTS.md/CLAUDE.md 项目上下文
+- 安全机制：危险命令拦截、只读模式、敏感数据掩码
 
 ## 适用场景
 
-- 命令行与任意 OpenAI 兼容 LLM 对话并让 agent 自动调用工具
-- 把自己的文档和网页建成本地知识库做有据问答
-- 配合 Ollama 等本地模型实现数据不出本机的处理
+- 在同一终端中混合使用聊天与 shell 命令
+- 将本地文档或网页索引进知识库进行问答
+- 接入 Confluence/JIRA 抓取内容供 agent 使用
+- 以 MCP 服务器形式对外提供文件读取与知识库操作能力
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`AI 助手` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: An AI chat agent with an integrated knowledge base and customizable skills. A single standalone binary with everythi
-> L7: - **Chat** — interactive REPL with multi-turn conversation and automatic context compaction
-> L104: Beyond answering questions, the agent has access to tools it can call automatically:
+> L3: An AI smart shell with an integrated knowledge base and customizable skills. A single standalone binary with everyth
+> L9: - **Index** — `/index <file|url>` adds documents to your RAG knowledge base; documents become immediately available 
+> L14: - **MCP mode** — run as an MCP (Model Context Protocol) server for advanced file reading, URL context fetching, kno
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `33fa5bb83c05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3fce89d53e5d` · [字段定义](../../DATASET.md)*

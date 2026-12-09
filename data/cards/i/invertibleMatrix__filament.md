@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/invertibleMatrix/filament) · [官网](https://filamentdev.com) · 个人维护
 
-**开发者的 agent 编排桌面应用：多模型多编码 agent 共享一份记忆**
+**开发者的 agent 桌面运行环境：任意模型/编码代理共享一份记忆**
 
-开源的 agent harness，提供 Windows/macOS/Linux 桌面应用与 Linux 服务器形态。自带编码 agent 可接任意模型，Claude Code、Codex、Cursor 等 coding agent 也可在其内部以已有订阅运行；所有 agent 共享一份本地加密记忆，任务以 task graph 拆分并在各自 git worktree 并行执行。另提供本地 Anthropic/OpenAI 格式 API 端点（127.0.0.1:20300/20301），供其他工具接入已连接的全部模型。记忆引擎约 500 MB，首次启动离线自带安装。
+面向开发者的开源 agent harness：Windows/macOS/Linux 桌面应用与 Linux 服务器版。自带编码 agent 可接任意有 key 或订阅的模型，Claude Code、Codex、Cursor 等在用户已有套餐下运行其中；任务图拆解工作，各片段在独立 git worktree 中并行完成；所有模型与代理共享一份本地加密记忆；并暴露 Anthropic/OpenAI 格式的本地 API 供其他工具接入。支持故障转移、mid-turn 纠正、变更 diff 与 Undo。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自带编码 agent 支持 task graph 拆分与多 agent 在独立 git worktree 并行
-- 所有模型与 agent 共享一份本地加密记忆，可在界面中确认/修正/删除
-- 本地 API 网关以 Anthropic/OpenAI 格式暴露所有已连接 provider 与 agent
-- Agent loop 保持请求前缀逐字节一致以命中 provider prompt cache，Overview 页实时显示 cache 与上下文窗口
+- 多编码代理（Claude Code/Codex/Cursor/ACP）同项目并行，各自 git worktree 隔离
+- 全模型/代理共享一份本地加密记忆，可确认/更正/退役条目
+- 本地 API 一个端口以 Anthropic/OpenAI 格式接入已连接的全部模型与代理
+- 故障转移：provider 忙或拒答时自动切换列表中的下一个模型
 
 ## 适用场景
 
-- 把一个大任务拆给 Claude Code、Codex 等多个 agent 并行完成且互不冲突
-- 让多个会话和模型之间延续项目上下文，不重复交代规则
-- 给其他 SDK 工具一个统一本地端点访问全部已连接模型
-- 导入既有 Claude Code/Codex/Cursor 聊天记录继续工作
+- 把一个大任务拆成任务图，多个编码代理并行完成
+- 在本地给任意 SDK/客户端提供统一的多模型入口
+- 跨会话保留项目规则与既往发现，避免重复交代
+- 导入 Claude Code/Codex/Cursor 历史会话并换模型继续
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Filament is an open-source agent harness for developers: a desktop app for Windows, macOS and Linux, and a server f
-> L31: 3. **A local API for your other tools**: one address on your computer for any Anthropic- or OpenAI-format client, w
-> L102: - **One address for your other tools**: Claude Code, Codex or any SDK pointed at Filament reaches every model you 
+> L12: Filament is an open-source agent harness for developers: a desktop app for Windows, macOS and Linux, and a server f
+> L26: Filament is three things, in the order you will meet them:
+> L33: 3. **A local API for your other tools**: one address on your computer for any Anthropic- or OpenAI-format client, w
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `632f1615775c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9e44b48d7eec` · [字段定义](../../DATASET.md)*

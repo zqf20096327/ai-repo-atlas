@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jatoran/swe-mux) · [官网](https://swemux.dev) · 个人维护 · 中文 README
 
-**在手机上统一操控各类 coding agent 会话的终端复用器**
+**移动优先的多 Agent 会话终端复用器**
 
-swe-mux 在本机真实终端中运行 Claude Code、Codex、pi、opencode 等多种 agent CLI，为所有已识别 agent 提供统一的按键与控制方式，并通过 Tailscale 让手机以 Web 应用形式访问同一工作区。机制上依赖 agent 的 hooks、transcript 与进程树来判定会话状态；本产品不安装、管理或代理这些 agent CLI，要求用户已自行安装并登录至少一个 agent CLI。语音识别在本机运行，无云端语音路径。Apache-2.0 协议，无账号、中继或遥测。
+在本地机器的真实终端中运行 Claude Code、Codex、pi、oh-my-pi、opencode 等任意 agent CLI 或 shell，为各 agent 提供统一按键与控制，并将整个工作区（终端、审批、diff 审查、项目笔记、语音）通过自有 Tailscale 网络推送到手机上的 Web 应用。附带会话状态侧栏、账户配额窗口追踪、进程归属与终止树、dev server 预览代理等。Apache-2.0，无账号、中继或遥测；agent CLI 需自行安装登录，swe-mux 不代理它们。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ swe-mux 在本机真实终端中运行 Claude Code、Codex、pi、opencode 等�
 
 ## 能力要点
 
-- 统一控制多种 agent CLI（Claude Code/Codex/pi/opencode 等），会话在原终端原地升级为被跟踪会话
-- 手机经自有 Tailscale 网络访问完整工作区：终端、审批、git diff、笔记、通知
-- 免提交语音对话模式：唤醒词+命令短语，语音转写在本机解码（faster-whisper 或 Windows Speech Recognition）
-- 会话状态从 hooks/transcript/终端/进程树读取，能区分空闲但后台任务仍在运行的情况
+- 手机以 Web 应用形式运行与桌面一致的工作区，经自有 Tailscale 网络连接，无中继
+- 各被识别 agent 共享统一按键与控制，会话可恢复、分支、重启
+- 本地语音对话模式（faster-whisper 或 Windows Speech Recognition，无云语音路径）
+- 账户 5 小时/每周配额窗口追踪与一键切换登录
 
 ## 适用场景
 
-- 在手机上审批 agent 请求、查看 git diff 并继续开发
-- 在多个项目里同时跑多个 Claude Code/Codex 会话并统一管理
-- 通过语音口述指令控制 agent 而不占用手
-- 查看各账号的 5 小时/每周配额窗口并在账号间切换
+- 在手机上审批、回复或继续桌面上的 agent 会话
+- 多个项目并行开多个 Claude Code/Codex 会话时统一管理
+- 免手操作：用唤醒词加口令驱使 agent 启动、打断或朗读回复
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ swe-mux 在本机真实终端中运行 Claude Code、Codex、pi、opencode 等�
 
 ## 证据(README 行号)
 
-> L5: **A terminal multiplexer for all your agent sessions, highly optimized for mobile use.**
 > L7: swe-mux runs Claude Code, Codex, pi, oh-my-pi, opencode or any shell in real terminals on your own machine, with the
 > L102: - At least one agent CLI, already installed and logged in. swe-mux does not install, manage, or proxy them.
+> L5: **A terminal multiplexer for all your agent sessions, highly optimized for mobile use.**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ba997f881b73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `40d91af43d89` · [字段定义](../../DATASET.md)*

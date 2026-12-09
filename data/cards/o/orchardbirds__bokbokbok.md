@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/orchardbirds/bokbokbok) · [官网](https://orchardbirds.github.io/bokbokbok/) · 个人维护
 
-**为 XGBoost/LightGBM 提供自定义损失函数与评估指标的 Python 库**
+**为 XGBoost 与 LightGBM 提供自定义损失函数与评估指标的 Python 库**
 
-bokbokbok 是一个 Python 包，为 XGBoost 和 LightGBM 提供自定义损失函数与评估指标，可直接接入梯度提升训练流程。内置加权交叉熵、加权 Focal Loss、多分类 Focal Loss、Log Cosh、Huber、Expectile Loss、LINEX、RMSPE、F1、二次加权 Kappa 等实现，发布于 PyPI。适合在二分类、多分类与回归任务中需要非标准损失或指标的建模者使用，文档另行提供。
+一个 Python 包，为 XGBoost 与 LightGBM 提供可用的自定义损失函数与评估指标，涵盖加权交叉熵、加权/多类 Focal Loss、Huber 系列、Quantile、LINEX 等损失，以及 RMSPE、F1、Quadratic Weighted Kappa 等指标。通过 pip 安装，以库形式集成到现有梯度提升建模流程中，配有在线文档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ bokbokbok 是一个 Python 包，为 XGBoost 和 LightGBM 提供自定义损失�
 
 ## 能力要点
 
-- 提供 Weighted Cross Entropy 与 Weighted Focal Loss
-- 提供多分类 Focal Loss 与多分类加权交叉熵
-- 提供 Expectile Loss、LINEX、RMSPE 等回归损失
-- 提供 F1 score 与 Quadratic Weighted Kappa 指标
+- 提供 14 种损失函数（Weighted Cross Entropy、Focal Loss 系列、Huber 系列、Quantile 等）
+- 提供 RMSPE、RMSLE、F1 score、Quadratic Weighted Kappa 评估指标
+- 兼容 XGBoost 与 LightGBM 两个框架
+- 通过 pip 安装并有在线文档
 
 ## 适用场景
 
-- 训练 XGBoost 时使用加权 Focal Loss 处理不平衡分类
-- 为 LightGBM 回归任务接入 Expectile Loss
-- 在梯度提升模型评估中使用二次加权 Kappa
+- 在不平衡二分类任务中使用加权交叉熵或 Focal Loss
+- 回归任务中采用非对称 Huber 或 Quantile Loss
+- 以 F1 或 Quadratic Weighted Kappa 作为训练评估指标
 
 ## 场景标签
 
- · 领域:机器学习工具库
+ · 领域:机器学习/梯度提升工具库
 
 ## 证据(README 行号)
 
 > L10: **bokbokbok** is a python package that enables you to use Custom Loss Functions and Evaluation Metrics for XGBoost 
-> L30: pip install bokbokbok
+> L33: pip install bokbokbok
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a8abb3110c70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `817974ff3035` · [字段定义](../../DATASET.md)*

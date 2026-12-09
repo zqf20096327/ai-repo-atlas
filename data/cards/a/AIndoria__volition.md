@@ -2,15 +2,15 @@
 
 ⭐ 70 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
 
-**自托管多 agent 系统：在 Proxmox LXC 中运行持久自克隆的 LLM agent 管理家庭实验室**
+**自托管多智能体系统：持久自治 Agent 管理你的 homelab**
 
-面向家庭实验室（homelab）运维者的自托管多 agent 系统：将称为 Abe 的持久 LLM agent 部署在隔离的 Proxmox LXC 容器中，每个 Abe 具备三层可溯源长期记忆（日志/摘要/RAG）、可推理、行动并生成子 agent，通过 Redis 通信，受人类定义的 SSH/sudo 控制边界约束。架构含 GPU Worker（嵌入与摘要）、Ear（上下文恢复）、Logger 与 Heartbeat。推理默认经 OpenRouter，本地任务可用 Ollama。强制要求 Proxmox VE、Redis、Python 3.10+ 与 OpenRouter API key；处于 Public Alpha，作者声明需授予 agent 免密 SSH+sudo，误配置存在风险，且需通读 docs/ 方可运行。
+自托管的基于 LLM 的多智能体系统，在隔离的 Proxmox LXC 容器中运行持久、可自我克隆的自治代理（Abes）。每个 Abe 拥有三层可追溯长期记忆（日志→摘要→RAG）、通过 Redis 通信、可在人类定义的控制边界内推理、执行操作并派生子代理。架构含 GPU Worker（嵌入/摘要）、Ear（社交感知）、Logger（审计）、Heartbeat（存活监控）与 Dashboard。README 明确声明非即插即用，需 Proxmox VE 主机，且要求授予 SSH+sudo 访问权限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Agent 运行于隔离 Proxmox LXC 容器，持久化且可生成子 agent
-- 三层可溯源长期记忆：日志→摘要→RAG 嵌入闭环
-- Genesis 引导脚本强制人类声明控制边界（SSH 白名单、sudo 规则）
-- 推理支持 OpenRouter 或任意 OpenAI 兼容端点（如 Ollama/llama.cpp）
+- 持久化代理：三层记忆（日志/摘要/RAG）与跨会话恢复
+- 代理可在权限内自我派生后代并协同分工（steward 机制）
+- Redis 事件总线 + 审计日志 + 心跳监控的架构
+- Genesis 流程强制人类声明控制边界与 SSH 范围
 
 ## 适用场景
 
-- 让持久 agent 协助管理家庭实验室的服务器与服务
-- 运维场景中多 agent 互相协作、排查故障并自愈（受限边界内）
-- 需要全程可审计（Logger 不可变日志）的自治 agent 实验
+- 让自治代理持续监控和运维家庭实验室的服务器/虚拟机
+- 在自设权限边界内尝试多代理协作与自我复制实验
+- 搭建带审计与告警的个人代理基础设施
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Volition (fondly referred to me as the Abiverse) is a self-hosted, multi-agent system designed to run persistent, se
-> L56: * **Abe Containers (LXC)** – cognitive agents (GUPPI, memory, reasoning)
+> L65: ## Requirements
 > L74:  * As of 8.0 (Public 0.8) guppi.py uses either Openrouter or any OpenAI compatible endpoing (eg llama.cpp/ollama et
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `27c2db57c28c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d6b14fcf8620` · [字段定义](../../DATASET.md)*

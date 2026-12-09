@@ -2,9 +2,9 @@
 
 ⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
 
-**开源 Rust 图形编辑器：复刻 Fireworks 矢量+位图工作流**
+**面向设计师的开源 Rust 矢量/位图图形编辑器**
 
-以 Rust 编写的矢量与位图混合图形编辑器，围绕共享文档引擎与命令注册表组织，覆盖桌面应用、WebAssembly 构建、CLI、脚本宿主与 MCP 服务器多种前端。支持 Fireworks PNG 原生格式读写、PNG/JPEG/SVG/PSD 等多格式导入导出、路径编辑、位图修饰、文本与符号系统。提供 GitHub 发布二进制（DEB/AppImage/Flatpak 等）与 Web 版，亦可从源码构建；文档注明尚未达到全部 Fireworks CS6 工作流的功能完备。
+以 Rust 编写的 Adobe Fireworks CS6 净室重实现，提供矢量与位图编辑、网页导出等功能，原生运行于 Windows/Linux/macOS，也可通过 WASM 以 PWA 形式在浏览器运行。采用 17-crate L0–L7 架构，提供 CLI、脚本与 MCP 接口，附快捷键、教程与 CS6 对齐审计文档。需匹配 rust-version 的 Rust 工具链从源码构建，预编译包通过 Release 下载。与 Adobe 无隶属关系。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一引擎驱动桌面、WebAssembly、CLI、脚本与 MCP 多种前端
-- Fireworks PNG（.fw.png）格式读写并保留未知文档节点
-- 257 个注册命令，CS6 DOM 对齐矩阵 268 项已承接
-- 动画 GIF 导入导出与面向 Web 的导出工作流
+- 纯 Rust 净室重实现，原生与 WASM/PWA 双运行形态
+- CLI、脚本与 MCP 就绪（MCP Ready）
+- 17-crate 分层引擎架构，含 CS6 对齐审计
+- 提供 Web 应用、Release 安装包与源码构建三种获取途径
 
 ## 适用场景
 
-- 在 Linux/macOS/Windows 上进行矢量与位图混合编辑
-- 读写与转换 Fireworks PNG 格式的历史设计文件
-- 通过 CLI 或脚本批量检查与转换图形文档
+- 在浏览器或桌面进行矢量与位图图形编辑
+- 处理 Fireworks PNG 格式文档
+- 通过 CLI/脚本自动化检查与操作图形文档
 
 ## 场景标签
 
- · 领域:设计/图形编辑工具
+ · 领域:图形/创意工具
 
 ## 证据(README 行号)
 
-> L22: FireCraft is an independent, clean-room reimplementation of the hybrid vector-and-bitmap graphics editor workflow a
-> L24: The goal is not to reproduce Adobe's code or redistribute its assets. The goal is to preserve the productive Firewo
-> L45: - **Automation:** a shared command registry, journal/replay, ExtendScript-compatible `.jsf` execution, headless CLI
+> L3:  Open Source Raster, Vector &amp; Web Graphics Editor
+> L24:  <code>rust</code> · <code>egui</code> · <code>wasm</code> · <code>vector-graphics</code> · <code>bitmap-editor</co
+> L35: |**Architecture**|Architecture · Toolchains|17-crate L0–L7 engine, `app/` shell, WASM &amp; native packaging|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4f70753d7fd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9939577c4cd1` · [字段定义](../../DATASET.md)*

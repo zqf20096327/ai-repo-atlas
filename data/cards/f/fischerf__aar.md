@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
-**开源编码代理框架：本地/多提供商运行 CLI/TUI/IDE 中的 agent**
+**开源命令行编码代理框架，支持多提供商与 IDE 集成**
 
-AAR 是一个自称 provider-agnostic 的 Python agent 框架，采用细核心循环、类型化事件模型、沙箱化工具执行与可插拔传输。提供 CLI、TUI、HTTP/SSE web API 与 ACP 模式，可接入 Zed、VSCode 等编辑器；支持会话持久化（JSONL）、上下文压缩、子代理、扩展系统与 MCP 工具桥接。可在本地通过 Ollama 全本地运行、无遥测，面向需要在终端或 IDE 中运行编码/自动化 agent 的开发者。
+AAR 是一个 provider 无关的 agent 框架，含精简核心循环、类型化事件模型、沙箱化工具执行、可插拔传输与扩展 API。同一 agent 可运行于 CLI、TUI、HTTP/SSE web API，或通过 ACP 集成到 Zed、VSCode 等编辑器。支持会话持久化（JSONL）、上下文压缩、运行中切换提供商（/model）、推理力度调节（/effort）、子代理与三级自动发现的扩展系统。全本地运行、无遥测，配合 Ollama 本地模型时数据不离开本机。需 Python 3.12.2+，未发布到 PyPI，从 GitHub release 或源码安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ AAR 是一个自称 provider-agnostic 的 Python agent 框架，采用细核心�
 
 ## 能力要点
 
-- 多种运行模式：aar run/chat/tui/serve/acp（CLI、TUI、web API、IDE 集成）
-- 运行时切换提供商（Anthropic/OpenAI/Ollama/Gemini/OpenAI 兼容端点）与推理力度调节
-- 子代理机制：嵌套 agent 继承父级沙箱且能力受限
-- 可插拔扩展系统（三级自动发现）与 MCP 服务器工具桥接
+- CLI/TUI/ACP/web API 多种运行模式，会话可保存为 JSONL 并恢复
+- Provider 无关：Anthropic、OpenAI、Ollama、Gemini 或任意 OpenAI 兼容端点可互换
+- 沙箱化工具执行、审批门控、命令拒绝列表等安全机制
+- 子代理机制：嵌套代理继承父级沙箱且能力不超过父级
 
 ## 适用场景
 
-- 在终端或 Zed/VSCode 中以对话方式让 agent 执行编码任务
-- 通过 Ollama 本地模型在离线/隐私敏感环境运行 agent
-- 在 CI 中以一次性命令运行自动化 agent 任务
-- 编写 Python 扩展为 agent 添加自定义工具与斜杠命令
+- 在终端中通过对话方式完成编码任务
+- 将 agent 接入 Zed 或 VSCode 编辑器使用
+- 在 CI 中以 one-shot 方式运行自动化任务
+- 使用本地 Ollama 模型保持数据不出本机
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ AAR 是一个自称 provider-agnostic 的 Python agent 框架，采用细核心�
 ## 证据(README 行号)
 
 > L28: A lean, provider-agnostic agent framework with a thin core loop, typed event model, sandboxed tool execution, plugg
-> L57: - **Provider-agnostic** — swap between Anthropic, OpenAI, Ollama, Gemini, or any OpenAI-compatible endpoint without
-> L60: - **Modular transports** — the same agent runs from CLI, TUI, web API, or embedded in your code
+> L47: - **Provider-agnostic** — swap between Anthropic, OpenAI, Ollama, Gemini, or any OpenAI-compatible endpoint without
+> L50: - **Modular transports** — the same agent runs from CLI, TUI, web API, or embedded in your code
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `107f2897ea6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c44a5263a447` · [字段定义](../../DATASET.md)*

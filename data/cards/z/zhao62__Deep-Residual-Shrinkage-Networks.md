@@ -1,10 +1,10 @@
 # zhao62/Deep-Residual-Shrinkage-Networks
 
-⭐ 505 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 个人维护 · 中文 README
+⭐ 505 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 组织维护 · 中文 README
 
-**故障诊断用 DRSN 论文的官方代码实现与全文链接**
+**面向故障诊断的噪声鲁棒残差收缩网络（DRSN）论文与实现**
 
-论文《Deep Residual Shrinkage Networks for Fault Diagnosis》（IEEE TII 2020）的官方代码仓库：提供 2D 与 1D DRSN 的 TFLearn 实现及 Keras 实现，网络在残差单元中嵌入可训练软阈值与注意力子网络，面向含噪振动信号的旋转机械故障诊断。README 附论文免费 PDF、DOI、机制视频讲解、引用条目，以及该网络被应用/扩展的 26 篇文献列表。代码基于 TensorFlow 1.0.1 / TFLearn 0.3.2 / Keras 2.2.1，未给出安装脚本。
+DRSN 论文（IEEE TII 2020）的官方代码与免费作者手稿仓库：在 ResNet 残差单元中嵌入可训练软阈值与注意力子网络，自动为每个样本学习去噪阈值，面向含强噪声的旋转机械振动信号故障诊断。提供 TFLearn 2D/1D 实现与 Keras 实现，附机制讲解视频；README 另列出课题组后续研究与 24 篇应用文献。代码基于 TensorFlow 1.x/TFLearn 0.3.2，Keras 版本注明可能有兼容性问题。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- DRSN_TFLearn.py：2D DRSN 的 TensorFlow/TFLearn 实现
-- DRSN_1D_TFLearn.rar：1D 振动与时序信号实现
-- DRSN_Keras.py：Keras 2.2.1 实现（README 注明可能存在兼容问题）
-- 提供论文免费作者稿 PDF、机制讲解视频与引用 BibTeX
+- 可训练软阈值与注意力子网络嵌入残差单元，自动学习样本特定阈值
+- 提供 TFLearn 2D/1D 与 Keras 三套实现文件
+- 1D 版本支持振动信号与时序信号输入
+- 附 DRSN 机制讲解视频与免费作者手稿
 
 ## 适用场景
 
-- 复现论文中振动信号故障诊断的实验
-- 为含噪一维时序/振动信号搭建诊断模型
-- 查阅 DRSN 在图像、语音、雷达等领域的后续应用文献
+- 旋转机械振动信号的故障诊断分类
+- 含强噪声背景的时序信号特征学习
+- 复现论文并在此基础上开发改进网络
 
 ## 场景标签
 
- · 领域:工业智能/信号处理
+ · 领域:工业诊断/机器学习模型
 
 ## 证据(README 行号)
 
-> L22: The **Deep Residual Shrinkage Network (DRSN)** is a noise-robust variant of ResNet that embeds trainable soft thres
-> L24: * `DRSN_TFLearn.py`: TensorFlow 1.0.1 / TFLearn 0.3.2 implementation of 2D DRSN *(recommended for usage)*.
+> L23: The **Deep Residual Shrinkage Network (DRSN)** is a noise-robust variant of ResNet that embeds trainable soft thres
+> L25: * `DRSN_TFLearn.py`: TensorFlow 1.0.1 / TFLearn 0.3.2 implementation of 2D DRSN *(recommended for usage)*.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2b7429472f79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `33d1ebdb6e5c` · [字段定义](../../DATASET.md)*

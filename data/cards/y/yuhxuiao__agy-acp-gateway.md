@@ -1,10 +1,10 @@
 # yuhxuiao/agy-acp-gateway
 
-⭐ 31 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
-**为开发者把 Antigravity CLI 变成多协议 API 网关**
+**将 Google Antigravity CLI 转为多协议 API 的 Go 网关**
 
-单二进制纯 Go（CGO_ENABLED=0）实现，构建于 Google 官方 Antigravity CLI（agy acp，stdio 上的 JSON-RPC 2.0）之上，提供四协议端点转换（/v1/messages、/v1/chat/completions、/v1/responses、/v1beta generateContent）及实时可观测套件。机制包括每轨迹 sessionID 二进制补丁、预填充软分离与 Singleflight、MCP 工具桥与兄弟调用批处理、三段式语义洁净室与 HMAC 编解码、SQLite 遥测读取与 Prometheus 指标、隔离端口的仪表盘。要求 Go 1.26+，依赖本地 agy 二进制。
+单二进制 Go 网关，把官方 Google Antigravity CLI（agy）的上游流量转换为 Anthropic、OpenAI、Gemini 三种标准 API 端点，并在 ：18891 提供 Web 管理台做多 Google 账号池管理：支持逐账号 HTTP/SOCKS5 代理、模型白名单、受限 API key 与备用故障转移，提供 round-robin/fill-first/weighted-rr 等 5 种路由模式。9 个模型含 8 个对话模型与 1 个图像生成模型。面向需要把 agy 接入 Claude Code、Codex、Cursor 等客户端的开发者。要求 Go 1.26+（源码构建）与已安装的官方 agy CLI；Python 3.10+ 用于 900K 上下文补丁。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四协议端点（Anthropic/OpenAI Responses/OAI Chat/Gemini v1beta）统一转换
-- 5 层 KV 缓存防御：per-trajectory sessionID 补丁与前缀冻结
-- 3 段式语义洁净室 + 可逆 HMAC 编解码 + WAF 自动二分隔离
-- SQLite 遥测读取、Prometheus /metrics 与独立端口仪表盘
+- 同时暴露 Anthropic /v1/messages、OpenAI chat/responses/images 与 Gemini /v1beta 端点
+- Web 控制台多账号池：逐账号代理、白名单、受限 key、Standby 备用转移
+- 多轮对话粘滞路由：Turn 2 起固定账号以保持 prompt cache
+- 单静态二进制内置 Web UI，空闲 worker 自动休眠
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编码 agent 通过本地网关使用 agy acp
-- 生产环境下监控配额窗口、缓存命中与模型路由变化
-- 需要结构化输出与 tool_choice 控制的多客户端接入
+- 让 Claude Code / Codex / Cursor 通过本地网关调用 agy 上游
+- 集中管理多个 Google 账号并按策略路由请求
+- 为客户端提供兼容 OpenAI 格式的图像生成/编辑接口
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: **agy-acp-gateway** is a single-binary, pure-Go (`CGO_ENABLED=0`) multi-protocol API gateway and real-time observab
-> L82: |**`:18890`** (`AGY_GW_PORT`)|**Inference API & Liveness**|`POST /v1/messages`, `POST /v1/messages/count_tokens`, `
+> L3:  Turn the Google Antigravity CLI (<code>agy</code>) into standard Anthropic, OpenAI, and Gemini APIs, with a web con
+> L20: The gateway serves AI APIs on `:18890` and a web admin console on `:18891`. All upstream traffic goes directly thro
+> L24: - **Multi-Account Pool (`:18891`)**: Manage multiple Google accounts in one place, with per-account HTTP/SOCKS5 pro
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `beafc715248d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f2c1031e6d83` · [字段定义](../../DATASET.md)*

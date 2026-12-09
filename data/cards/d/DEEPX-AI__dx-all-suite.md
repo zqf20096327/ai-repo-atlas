@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/DEEPX-AI/dx-all-suite) · [官网](https://developer.deepx.ai/) · 组织维护
 
-**DEEPX NPU 官方 SDK：编译、量化并在 DEEPX NPU 上部署 ONNX 模型**
+**DEEPX NPU 边缘 AI 工具链套件：编译量化 ONNX 并部署到 NPU**
 
-面向 DEEPX NPU（如 DX-M1）的全流程 SDK：DX-COM 编译器将 ONNX 模型编译、INT8 量化并生成 .dxnn 二进制，DX-STREAM 提供基于 GStreamer 的视频分析管线插件，ModelZoo 收录 300+ 优化模型，并提供 Python/C++ API。支持本机安装、APT 仓库、Docker 镜像与 Kubernetes（Helm chart + 设备插件）调度 NPU。编译环境需 x86_64 Linux 主机，运行环境需实际配备 DEEPX NPU 的设备并安装驱动后重启。另含 Beta 阶段的 Agent 驱动开发工具与浏览器工作台。
+DX-AllSuite 将 DXNN SDK 各组件整合为版本对齐的环境，覆盖模型优化、应用开发与边缘部署流程：ONNX 模型经 DX-COM 编译并 INT8 量化为 .dxnn（Q-Lite/Q-Pro/Q-Master 三档），由 DX-RT 在目标端通过 C++/Python API 运行，DX-STREAM 提供 GStreamer 视觉管线组件，DX-APP 提供现成应用，另含驱动/固件、预编译模型库 DX-ModelZoo 与 Kubernetes 设备插件。主机 x86_64 编译，目标端支持 x86_64/aarch64，需安装 DEEPX NPU 硬件；软件本体为专有许可，提供给 DEEPX NPU 客户使用。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- DX-COM 编译器：ONNX 编译、INT8 智能量化、生成 .dxnn 二进制
-- DX-STREAM 基于 GStreamer 的视频分析管线插件
-- ModelZoo 提供 300+ 优化模型，支持 Python/C++ API
-- 支持 Docker 镜像与 Kubernetes（dx-npu Helm chart、设备插件、CDI）调度
+- DX-COM 编译 ONNX 并三档量化生成 .dxnn 文件
+- 同一 .dxnn 可在 x86_64 PC 或 Arm NPU 板上运行
+- 提供 Python/C++ API、Docker 镜像与 Kubernetes 设备插件
+- Ultralytics YOLO 支持 format=deepx 直接导出
 
 ## 适用场景
 
-- 把训练好的 ONNX 模型编译量化后部署到 DEEPX NPU 边缘设备
-- 在 DX-M1 上搭建实时视频分析（检测/OCR）管线
-- 在 Kubernetes 集群中以资源方式调度多节点 NPU
+- 把 ONNX 模型量化编译后在 DEEPX NPU 上部署推理
+- 用 GStreamer 搭建多路视频流 AI 管线
+- 在 Kubernetes 集群中按资源请求方式调度 NPU
+- 从 DX-ModelZoo 下载带精度/性能数据的预编译模型
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` `推理引擎` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: **DX-AllSuite** is an all-in-one software platform designed to streamline the entire process of compiling, optimizin
-> L9: - **High Efficiency**: Equipped with the proprietary **DX-COM** compiler that extracts 100% of NPU performance. It u
-> L50: - **Key Tasks**: AI model (`.onnx`) compilation, Quantization, `.dxnn` generation
+> L12: DX-AllSuite combines the **DXNN® SDK** into one version-aligned environment for model optimization,
+> L15: **Model** (ONNX from PyTorch, TensorFlow, … or DX-ModelZoo) → **Optimize** (DX-COM) → **Build & Run** (DX-RT, DX-ST
+> L157: |**DX-Compiler** (DX-COM)|Compiles ONNX models into NPU-ready `.dxnn` files (`dxcom`, INT8 quantization)|Host|`dx-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1301b04999e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1841b370c5e6` · [字段定义](../../DATASET.md)*

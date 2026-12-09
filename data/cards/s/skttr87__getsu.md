@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
 
-**Windows 实时 AI 降噪工具：CPU 上过滤麦克风噪声**
+**给 Windows 用户替代 Krisp 的本地 AI 降噪工具**
 
-面向 Windows 10/11（64 位）用户的实时麦克风降噪桌面应用：组合 80Hz Butterworth 高通滤波器、Mozilla RNNoise 神经网络与自适应 S-Curve 噪声门，抑制风扇声、机械键盘、背景人声等，处理延迟 <1.2ms、约 1.5% CPU 占用，100% 离线零遥测。通过 VB-Audio 虚拟音频线缆把干净音频路由到 Discord/Steam/Zoom/OBS 等应用。附带 getsu-cli 命令行工具，支持单文件/目录批量音频清洗、音乐模式、增益与 JSON 遥测报告。安装包约 35MB，无签名证书会触发 SmartScreen 警告。
+运行于麦克风与应用之间的实时噪声抑制工具：通过 80 Hz 低通滤波、RNNoise 神经网络与噪声门生成干净人声，经 VB-CABLE 虚拟声卡供 Discord、Steam、Zoom、OBS、游戏等应用读取，无需逐应用配置。提供 GUI 与独立的 getsu-cli 文件批处理降噪命令行。100% 离线运行、仅用 CPU、无遥测，Windows 10/11 专用，无 macOS/Linux 构建。安装器未签名，降噪延迟约 110 ms。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 80Hz 高通 + RNNoise 神经网络 + S-Curve 噪声门三段式流水线，纯 CPU 运行
-- getsu-cli 支持批量音频清洗、立体声联动门控、音乐模式与 JSON 遥测导出
-- 自动路由到默认麦克风设备，停止时安全恢复原麦克风
-- 100% 离线、零遥测、无账户要求，源码公开并发布 SHA-256 校验
+- 基于 RNNoise 的实时 CPU 降噪，实测约占用单核 2%
+- 一个虚拟声卡让所有应用同时使用降噪后的人声
+- getsu-cli 支持文件降噪、--music-mode、--auto-level 等选项
+- 源码内含无网络连接的自检，音频不离开本机
 
 ## 适用场景
 
-- 游戏语音和 Discord/Zoom 通话中过滤机械键盘与风扇噪声
-- 播客与录音的批量后期降噪（CLI 处理 wav/mp3/flac/ogg）
-- 无独显的笔记本上做系统级麦克风降噪
+- 在没有独立显卡的工作或游戏电脑上开启语音降噪
+- 同时为 Discord、Zoom、OBS 等多个应用提供降噪麦克风
+- 离线批处理录音文件并导出清理后的 WAV
 
 ## 场景标签
 
- · 领域:音频处理/桌面工具
+ · 领域:音频/桌面工具
 
 ## 证据(README 行号)
 
-> L31: Getsu combines an **80Hz Butterworth rumble filter**, the **Mozilla RNNoise neural network**, and an **Adaptive S-C
-> L35: |**Stationary Background Noise**|Laptop cooling pads, GPU/CPU fan roar, air conditioning|**RNNoise Neural Spectral 
+> L1: # Getsu - Real-Time AI Noise Cancellation
+> L6:  Getsu removes keyboard clicks, fan hum, room noise and background voices from your microphone, for Discord, Steam, 
+> L168: Microphone > 80 Hz rumble filter > RNNoise (CPU) > noise gate > CABLE Output
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e9b5f4f56370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bc6046ab070d` · [字段定义](../../DATASET.md)*

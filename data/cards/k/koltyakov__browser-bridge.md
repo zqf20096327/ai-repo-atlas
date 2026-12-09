@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
 
-**连接 AI 编码 Agent 与真实 Chrome 标签页的本地桥接工具**
+**让编码 Agent 访问真实 Chrome 标签页的本地桥接工具**
 
-由 Chrome 扩展、原生 CLI 和 MCP 服务组成的本地桥接层：让编码 Agent 以结构化方式读取已打开标签页的 DOM、样式、布局、控制台、网络与无障碍数据，并执行输入、对话框处理和可回滚页面补丁。与从空白上下文启动的无头自动化不同，它保留登录会话、存储与 SPA 状态。通过 Chrome Web Store 或解包安装扩展，CLI 提供平台安装脚本或 npm 引导，支持二十多种主流编码 Agent 的托管配置，覆盖 macOS/Linux/Windows。
+由 Chrome 扩展、原生 CLI 守护进程与 MCP/CLI 接口组成的本地桥接层：把当前已打开的真实浏览器标签页（含登录态、存储、SPA 状态）以结构化数据暴露给编码 Agent，提供 DOM/样式/布局/控制台/网络/可访问性读取、原生输入与对话框处理、可回滚页面补丁、HAR 导出与录制。按窗口显式授权、本地运行、不依赖云服务。通过 Chrome 商店安装扩展，脚本安装原生 CLI，接入 MCP 客户端使用。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 结构化读取 DOM、样式、布局、console 与网络状态，不依赖截图
-- 实时页面补丁与按文档回滚历史，验证修复后再落回源码
-- MCP 模式自包含，支持旧版与现代无状态 MCP 客户端
-- 范围限定于显式启用的单个浏览器窗口，无全局浏览器访问
+- 从真实标签页出发的检查：保留登录态、feature flag、SPA 状态
+- 结构化 DOM/样式/布局/网络/可访问性读取，截图为后备
+- 可回滚的页面补丁机制与按文档回滚历史
+- MCP 模式自包含，支持旧版与 2026-07-28 无状态修订
 
 ## 适用场景
 
-- 调试 localhost UI 时让 Agent 读取真实页面状态而非截图
-- 验证代码改动在 Chrome 中实际渲染结果
-- 在已登录会话和已播种存储的页面中原地测试补丁
+- 调试 localhost UI 时让 Agent 读取 DOM、控制台与网络状态
+- 在真实页面上打补丁验证修复后再改源码
+- 导出脱敏的 metadata-only HAR 1.2 证据
 - 从任意本地 Agent 或 IDE 运行结构化浏览器检查
 
 ## 场景标签
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: Browser Bridge (BBX): Connect AI Agent and Browsers
 > L7: A local bridge between your coding agent and a real Chrome tab. Browser Bridge gives the agent structured access to 
-> L15: Managed installs support Codex (OpenAI), Claude Code, OpenCode, GitHub Copilot, Cursor, Devin Desktop (formerly Win
+> L118: MCP mode is self-contained: the dual-era stdio server supports legacy MCP clients and modern stateless MCP revisio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2ee1c8a053db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `28bd9702c214` · [字段定义](../../DATASET.md)*

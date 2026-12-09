@@ -1,10 +1,10 @@
 # product-on-purpose/thinking-framework-skills
 
-⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 组织维护
+⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 个人维护
 
-**面向 AI agent 的结构化思维方法技能库（63 个框架，按证据分级）**
+**面向 AI agent 的思维方法技能库：66 个框架分级产出工件**
 
-将结构化思维传统（决策科学、创造力研究、系统思维、前瞻、批判性思维）拆解为可组合的 agent 技能：每个框架提炼出机制、按七档证据等级（S/M/P/V/A/C/X）诚实标注、并产出具体工件（风险登记表、选项矩阵、论证图等）。共 63 个框架、4 个工具、9 个配方，提供 Framework Advisor 按情境推荐技能组合。技能均可脱离 agent 人工执行；每项标注适用边界与误用场景。可经 Claude Code 插件市场、开放 skills CLI（npx）或源码安装。
+将结构化思维传统（决策科学、系统思维、前瞻、批判性思维）打包为 66 个框架、4 个工具、9 个配方的 agent 技能库，面向 Claude Code、Codex 等编程 agent。每个技能标注 S/M/P/V/A/C/X 七级证据分级，输出风险登记册、选项矩阵、论证图等具体工件而非散文；技能可按配方串联，Framework Advisor 按用户情境推荐执行顺序。另提供在线站点浏览全部框架页面。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 63 个框架按 12 个认知操作族组织，附 4 个工具与 9 个配方链
-- 七档证据分级（S/M/P/V/A/C/X），含人类研究迁移到 agent 的显式标注
-- 每个技能产出具体工件（风险登记表、选项矩阵等）而非文字建议
-- 七个'争议透镜'（SWOT、Five Whys 等）以警示优先方式收录，仅限显式请求使用
+- 66 个框架按 12 个认知操作家族组织，7 个争议方法明确标注且需显式请求
+- 每个技能带七级证据分级并说明研究未覆盖之处
+- 技能产出具体工件（风险登记册、Thinking Plan 等）而非提示词
+- 通过 /plugin marketplace 或 npx skills CLI 安装
 
 ## 适用场景
 
-- 在 Claude Code 等 agent 中按名称调用结构化思维技能（如 /think-premortem）
-- 决策前生成风险登记表、选项矩阵等可复用工件
-- 通过 Framework Advisor 用自然语言描述情境，获得技能执行计划
-- 作为人类手工执行的思维流程模板
+- 在重大决策前用 /think-premortem 生成带缓解措施的风险登记册
+- 让 Framework Advisor 根据情境推荐应运行的思维框架顺序
+- 为 agent 配置按证据分级筛选过的思考方法工具箱
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L3: **An evidence-graded library of agent-executable thinking-method skills.**
 > L31: `thinking-framework-skills` packages the durable core of the structured-thinking tradition (decision science, creat
+> L143: All 66 frameworks, by family. **Seven are contested lenses** (SWOT, ACH, Five Whys, Eisenhower/MoSCoW/Pareto, Comp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `02315b8e6d81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `630edad8a8e0` · [字段定义](../../DATASET.md)*

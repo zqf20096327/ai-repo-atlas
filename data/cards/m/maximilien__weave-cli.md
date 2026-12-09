@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maximilien/weave-cli) · [官网](https://github.com/maximilien/weave-cli) · 个人维护
 
-**管理多种向量数据库的通用 CLI：查看/建删/搜索集合与文档**
+**统一管理 11 种向量数据库集合与文档的 Go CLI，含 AI Agent 模式**
 
-用 Go 编写的单二进制命令行工具，面向开发、测试与调试场景，通过统一抽象层管理 11 种向量数据库（Weaviate、Qdrant、Milvus、Chroma、Supabase、Neo4j、MongoDB、Redis、Pinecone、OpenSearch、Elasticsearch）的集合与文档。支持三种嵌入提供方（OpenAI、sentence-transformers、Ollama），提供 AI Agent REPL 模式（GPT-4o 多代理）、语义搜索、PDF 摄取、并行批处理、备份恢复（.weavebak，可上传 S3/MinIO）、大图外部存储与 Prometheus 监控。各 VDB 后端分 Stable/Beta/Experimental 状态。
+面向开发与调试场景的向量数据库命令行工具，用 Go 编写为单一二进制。提供集合与文档的查看、列表、创建、删除、语义搜索，支持 Weaviate、Qdrant、Milvus、Chroma 等 11 个后端及抽象层。嵌入支持 OpenAI、sentence-transformers、Ollama 三种 provider，含本地免费选项。附带自然语言 REPL 的 AI Agent 模式、schema 与分块建议、PDF 处理、S3/MinIO 外部存储与备份恢复、Prometheus 监控。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 CLI 管理 11 种向量数据库的集合与文档
-- AI Agent REPL 模式：自然语言查询、schema 与分块建议
-- 备份恢复为 .weavebak 便携文件，支持 S3/MinIO 远程存储与跨 VDB 迁移
-- 三种嵌入提供方（OpenAI/sentence-transformers/Ollama），含免费本地方案
+- 支持 11 个向量数据库后端的统一 CLI 与抽象层
+- 3 种嵌入 provider，含本地免费方案（sentence-transformers/Ollama）
+- AI Agent REPL 模式提供 schema 与分块建议
+- S3/MinIO 外部存储处理大图与 PDF，支持远程备份恢复
 
 ## 适用场景
 
-- 开发调试时快速查看、创建、删除多个向量数据库的集合
-- 在不同向量数据库之间做备份与数据迁移
-- 批量摄取 PDF 并执行语义搜索，由 AI 建议 schema 与分块策略
+- 在开发调试中跨多个向量数据库查看、增删集合与文档
+- 为 RAG 应用生成文档嵌入与分块策略建议
+- 向量数据库备份、恢复与跨库迁移
+- 用自然语言 REPL 查询与管理向量数据
 
 ## 场景标签
 
@@ -38,8 +39,9 @@
 ## 证据(README 行号)
 
 > L3: A fast, AI-powered command-line (CLI) tool for managing your vector database (VDBs).
+> L20: Weave CLI supports **11 vector databases**. Choose the one that
 > L256: - 🔌 **Extensible** - Vector database abstraction layer supporting multiple
-> L266: - 📊 **Embeddings** - Multiple providers (OpenAI, sentence-transformers, Ollama)
+> L294: - **🤖 AI Agents** - REPL mode with natural
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `578368deccac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `b847da932804` · [字段定义](../../DATASET.md)*

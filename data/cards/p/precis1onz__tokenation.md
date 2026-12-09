@@ -2,9 +2,9 @@
 
 ⭐ 55 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/precis1onz/tokenation) · 个人维护
 
-**每日更新的免费 LLM API 优惠清单与评分**
+**免费 LLM API 优惠清单：每日核验更新并打分**
 
-Tokenation 汇总各服务商提供的免费 LLM API 额度，逐条核对服务商官方页面，分为长期免费层与限时免费两类，已过期的限时条目会被移除。每条记录服务商、模型 ID、免费额度、截止时间与 0-100 的分数；分数由模型智能指数（40%）与可用免费额度（60%）加权构成，每日复查。清单覆盖 91 条已评分的模型行，并列出评分最高的 9 条。
+Tokenation 汇总免费 LLM API 优惠，将条目分为常青免费额度（无公布截止日或新账户试用额度）与限时免费两类，每条记录提供商、模型 ID、免费额度、截止日期与 0-100 分数。分数由模型智能指数（40%）与免费可用推理量（60%）加权得出，每条依据回溯到提供商自己的页面并每日复查，已过截止期的条目会被移除。20B 参数以下模型、路由端点与决策类模型不在评分范围内。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tokenation 汇总各服务商提供的免费 LLM API 额度，逐条核对服务
 
 ## 能力要点
 
-- 免费 LLM API 优惠聚合，每日逐条核对服务商官方页面
-- 0-100 评分：智能指数占 40%、免费额度占 60%
-- 区分长期免费层与限时免费两类条目，过期条目移除
-- 覆盖 91 条已评分模型行
+- 常青免费层与限时优惠两类条目，含额度与截止日期
+- 0-100 分数：智能指数 40% + 免费额度 60%
+- 每条依据回溯到提供商官方页面并每日复查
+- 当前收录 91 条已评分的模型条目
 
 ## 适用场景
 
-- 寻找可免费调用的 LLM API 服务商
-- 按分数比较不同免费额度 offers
-- 跟踪限时免费模型优惠的截止时间
+- 寻找可白嫖的免费 LLM API 额度
+- 对比各家免费层能跑多少推理量再注册
+- 跟踪限时免费 offer 的截止日期
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Tokenation 汇总各服务商提供的免费 LLM API 额度，逐条核对服务
 ## 证据(README 行号)
 
 > L5: Tokenation collects free LLM API offers and checks every entry against the provider's own pages. Offers are split in
-> L33: Every offer here carries one number from 0 to 100, so an offer you have never touched can be compared against one y
+> L34: Every offer here carries one number from 0 to 100, so an offer you have never touched can be compared against one y
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ae1d31e1672c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `d6846ced1329` · [字段定义](../../DATASET.md)*

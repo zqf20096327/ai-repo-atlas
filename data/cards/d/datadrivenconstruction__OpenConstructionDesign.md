@@ -2,9 +2,9 @@
 
 ⭐ 168 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**开源 CAD-BIM 编辑器：人与 AI 用同一套 144 工具建模**
+**人机共用 144 工具的开源 CAD-BIM 编辑器**
 
-用 Rust 编写的 CAD-BIM 编辑器，自带几何内核与文件读取器，项目为含完整变更历史的单个 SQLite 文件。支持桌面、浏览器（WebAssembly）与命令行三种形态，IFC 2X3/4/4.3 读写，与同团队的开源施工 ERP 通过文件包衔接。AI 部分：编辑器内置助手、经 MCP 接入的外部 agent 与 CLI 调用同一份 144 工具目录（65 读、79 写），所有写入先以草稿预览、按 Apply 才生效。AI provider 由用户自配（本地模型服务器或 chat completions 兼容服务），未配置则不发出请求。桌面版可离线使用，无需账号。
+用 Rust 编写、自带几何内核的 CAD-BIM 编辑器，项目为单个 SQLite 文件并记录完整修改历史。桌面、浏览器（WebAssembly）与命令行三种形态，支持 IFC 2X3/4/4.3 读写及 DWG/DXF 等格式导入。用户可手动编辑，或通过内置助手、MCP 服务器接入外部 agent、`ddc tool` CLI 调用同一套 144 个目录工具；所有写入先进入预览草稿，按 Apply 才生效为一步可撤销操作。编辑器自身不运行 AI 服务，需自配本地模型服务器或 chat-completions 兼容提供商，未配置时不发任何 AI 请求。当前格式与 API 仍可能变更，下载包未代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 人、AI 助手与 MCP agent 共用同一 144 工具目录（65 读 79 写）
-- 写入先以草稿预览，Apply 才生成一步可撤销的变更
-- IFC 2X3/4/4.3 读写，支持 DWG/DXF、STEP、BCF 等多种格式
-- 内置 MCP 服务器（127.0.0.1:47621，token 鉴权）供外部 agent 接入
+- 人手与 AI 调用同一套 144 个工具，无隐藏的第二通道
+- 写入先预览后 Apply，每步修改可撤销并记录作者
+- MCP 服务器仅监听 127.0.0.1:47621，带令牌签发与一键撤销
+- IFC 2X3/4/4.3 读写，DWG/DXF 自研解码，支持 BCF/STEP/GLB 等格式
 
 ## 适用场景
 
-- 用 AI 起草建筑模型后人工检查并应用变更
-- 无网络离线环境下的 CAD-BIM 建模与出图
-- 通过 MCP 让外部 agent 操作 BIM 模型
-- 将模型修订包交给施工 ERP 生成估价与采购
+- 建筑与机电设计在同一模型中建模并出图纸
+- 通过 MCP 让外部 agent 按项目简报生成模型
+- 从 ERP 项目简报生成模型并输出工程量估算包
+- 离线环境下编辑 IFC/BIM 项目文件
 
 ## 场景标签
 
- · 领域:建筑/工程/CAD-BIM
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5:  An open-source CAD-BIM editor where you and your AI build the same model with the same tools.
 > L27: OpenConstructionDesign is a CAD-BIM editor written in Rust, with its own geometry kernel and file
-> L136: - **Your provider or none.** The editor runs no AI service of its own. Use a local model server
+> L128: Every element is editable by hand and by AI through the same tools. The assistant in the editor,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `897f00952e4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `79e166607da5` · [字段定义](../../DATASET.md)*

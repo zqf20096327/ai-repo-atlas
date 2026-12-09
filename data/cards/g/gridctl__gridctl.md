@@ -1,10 +1,10 @@
 # gridctl/gridctl
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
+⭐ 47 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
 
-**给开发者用版本管理文件声明并统一网关化 MCP 服务器的工具**
+**把 MCP 服务器栈声明为文件并通过单一网关运行的工具**
 
-Gridctl 用 YAML 定义 MCP 服务器栈，启动它们并通过单一网关暴露；同时维护技能库与 agent 定义的注册表，并将这些资源、agents.md 全局规则与网关接线投射到所选客户端，用锁文件跟踪归属。支持栈校验、部署变更预览与漂移检测、生成式 Python 容器构建（非 root、锁定基础镜像）、硬化执行模式、用量观测与 optimize 建议输出，以及 JSON/TOON/CSV 输出格式转换与工具面白名单控制。不运行 agent 的规划或模型循环，需自行选择 agent 运行时。
+Gridctl 用 YAML 声明一组 MCP 服务器，启动后经统一网关暴露工具，并维护 Agent Skills 与 agent 定义注册表；通过 projection 将技能、规则和网关接线写入所选客户端，支持 lockfile 追踪与 git pack 导入。提供 Stack as Code 校验/plan/漂移检测、生成的 Python 容器、hardened 执行模式、用量观测（gridctl optimize）与输出格式转换（JSON/TOON/CSV）。它不运行 agent 的规划或模型循环；运行需要 Docker 或 Podman。安装方式包括安装脚本、Homebrew、预编译二进制与源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Gridctl 用 YAML 定义 MCP 服务器栈，启动它们并通过单一网关暴�
 
 ## 能力要点
 
-- 单一网关统一运行 YAML 声明的 MCP 服务器栈
-- 将技能、agent 定义与规则投射到多个客户端并锁文件跟踪
-- 支持硬化容器执行模式、漂移检测与用量观测/optimize
-- 输出格式转换（TOON/CSV）降低 token 消耗
+- YAML 声明 MCP 服务器栈，apply/status/destroy 生命周期管理
+- gridctl link/import 自动检测并接入 17 种客户端
+- gridctl optimize 输出用量发现与 token 影响估算
+- output_format 支持 TOON/CSV 转换以降低 token 消耗
 
 ## 适用场景
 
-- 把团队的 MCP 服务器与 agent 配置放进 git 版本管理
-- 一台机器上集中运行多个 MCP 服务器并接入多个 LLM 客户端
-- 审计与优化 agent 工具调用的用量与 token 开销
+- 把团队共享的 MCP 服务器配置纳入版本控制
+- 为多个 LLM 客户端统一注入网关与技能配置
+- 大规模工具栈下做白名单、分组与调用策略控制
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 基础设施/MCP 工具链
 
 ## 证据(README 行号)
 
 > L18: Gridctl defines a stack of MCP servers in YAML, starts them, and exposes them through one gateway. Alongside the ga
 > L34: Gridctl does not run the agent's planning or model loop. Use an agent runtime of your choice over the gateway, and 
+> L112: Supported clients: Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, Gemini, Antigravity, OpenCode, Grok Bui
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c2968fc13b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `a3ab3731bb91` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/AI-sandbox/iLTM) · [官网](https://arxiv.org/abs/2511.15941) · 组织维护
 
-**表格数据基础模型：开箱即用的分类与回归预测**
+**表格数据基础模型：直接对表格分类回归任务生成预测**
 
-面向表格数据的预训练基础模型，集成树模型嵌入（XGBoost/CatBoost）、维度无关表示、元训练超网络、MLP 与检索机制，自动处理特征缩放、类别特征与缺失值。提供 scikit-learn 风格的 Regressor/Classifier API，首次使用时自动从 Hugging Face 下载开源权重，支持 CPU 与 GPU 运行。提供 8 个内置 checkpoint、25 配置超参数组合与端到端微调选项，以 pip 包形式分发，附论文引用条目。
+面向表格数据的基础模型 Python 库，融合树模型嵌入、维度无关表示、元训练超网络、MLP 网络与检索机制，自动处理特征缩放、类别特征与缺失值。提供 scikit-learn 风格 API（iLTMRegressor/iLTMClassifier），预训练权重首次使用时自动从 Hugging Face 下载并缓存，可用环境变量指定缓存目录。支持 CPU/GPU 执行（GPU 推荐），提供多个可选 checkpoint 与 25 配置超参数组合，含回归器专属的预测裁剪与输出校准。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 预训练开源权重，自动从 Hugging Face 下载并缓存
-- 自动处理特征缩放、类别特征与缺失值
-- scikit-learn 风格 API，含 Regressor 与 Classifier
-- 8 个内置 checkpoint 与 25 配置超参数组合、端到端微调
+- scikit-learn 风格 API，自动处理缩放、类别特征与缺失值
+- 预训练 checkpoint 自动从 Hugging Face 下载与缓存
+- 8 种可选 checkpoint：XGBoost/CatBoost 嵌入、检索、瓶颈表示
+- 内置超参数优化接口（25-config 组合、随机搜索、fit_max_time 限时）
 
 ## 适用场景
 
-- 在中小到高维表格任务上直接做分类或回归预测
-- 通过超参数组合搜索进一步提升表格任务效果
-- 研究场景中复现与引用该表格基础模型
+- 表格数据的分类与回归建模
+- 小样本/高维表格任务上直接使用预训练权重
+- 需要可限时中断的超参数搜索流程
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: iLTM is a foundation model for tabular data that integrates tree-derived embeddings, dimensionality-agnostic represe
-> L11: We release open weights of pre-trained model checkpoints that consistently achieve superior performance across tabu
+> L44: iLTM is designed to be easy to use, with an API similar to scikit-learn.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `33d0489b27f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `85ffe0af9de6` · [字段定义](../../DATASET.md)*

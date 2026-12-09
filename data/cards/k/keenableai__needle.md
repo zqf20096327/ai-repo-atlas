@@ -2,15 +2,15 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
-**给开发者用的网络搜索/检索引擎在线评测基准套件**
+**面向开发者的网络搜索与检索引擎基准评测 CLI**
 
-Keenable.ai 发布的搜索与检索基准集合，每个基准是查询集加评分方法，统一提供 generate 与 run 两个子命令：前者从公开来源按需生成 gold 查询（RSS、Google Trends、Wikidata、SEC、arXiv、Europe PMC 等），后者对多个搜索/检索引擎统一采样、评分并输出 JSON 报告。覆盖 news（LLM 判分 nDCG@5）、finance（确定性答案召回+可选 LLM 兜底）、scholar、legal、agentic_rare 五个场景，含延迟计时、限速重试与账号/服务错误区分。
+来自 Keenable.ai 的实时搜索检索基准工具，以 Python CLI 形式提供，含 news、finance、scholar、legal、agentic_rare 五个基准模块，统一提供 generate（生成查询集）与 run（评测引擎并输出 JSON 报告）两个子命令。金标答案按需从 RSS、Google Trends、Wikidata、SEC 等公开来源实时生成，仓库不提交任何金标；评分混合确定性匹配（nDCG、recall/MRR、答案召回）与 LLM 相关性裁判。通过 OpenRouter 调用 LLM，支持约二十余家搜索引擎逐一配置 API key 接入评测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ Keenable.ai 发布的搜索与检索基准集合，每个基准是查询集加�
 
 ## 能力要点
 
-- 五个基准模块，统一 generate/run CLI 接口，gold 按需生成、仓库不提交
-- 多引擎统一评分：snippet 预算统一、限速重试、延迟计时剔除连接预热
-- finance 基准使用确定性匹配器（金额带宽数、人名昵称、域名匹配）+可选 LLM 兜底
-- 支持数十个引擎，各自通过环境变量配置 API key
+- 五个基准模块统一 generate/run 子命令接口，输出 JSON 报告
+- 金标按需从公开来源生成，仓库不提交金标数据
+- 确定性评分为主，news/agentic_rare 用 LLM 裁判打 nDCG@5
+- 统一 snippet 长度上限与单并发请求，保证引擎间延迟可比
 
 ## 适用场景
 
-- 横向评测多个网络搜索 API 在时事查询上的排序质量
-- 评估引擎对财报数字、注册信息等事实型查询的答案召回
-- 比较引擎在全文检索与语义检索（tip-of-the-tongue 查询）上的差异
+- 对比多个搜索 API 在时效性新闻查询上的排序质量
+- 评测检索引擎对 SEC 财报事实型查询的答案召回
+- 测试引擎对全文级论文检索与语义检索的能力差异
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Keenable.ai 发布的搜索与检索基准集合，每个基准是查询集加�
 ## 证据(README 行号)
 
 > L6: Search and retrieval benchmarks from Keenable.ai. A
+> L11: needle <benchmark> generate ... --out queries.jsonl   # produce query rows (JSONL)
 > L12: needle <benchmark> run --queries queries.jsonl ...    # evaluate engines on them (JSON report)
-> L17: |`news`|fresh, time-sensitive queries from live RSS + Google Trends|LLM relevance judge → nDCG@5|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2000471c2200` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bc0b089c0879` · [字段定义](../../DATASET.md)*

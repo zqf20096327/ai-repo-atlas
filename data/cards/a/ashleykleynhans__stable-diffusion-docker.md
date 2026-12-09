@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
-**给 Stable Diffusion 用户：预装多套 WebUI 与扩展的 Docker 镜像**
+**打包 Stable Diffusion 多款 WebUI 与训练工具的 Docker 镜像**
 
-打包 Stable Diffusion 运行环境的 Docker 镜像，内含 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 四套工具，预装 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展，基础环境为 Ubuntu 22.04/CUDA 12.4/Python 3.11/Torch 2.6。面向在 RunPod 或本地 NVIDIA GPU 上运行图像生成与训练工具的用户。镜像需自行 git clone 后构建，本地运行需安装 NVIDIA CUDA 驱动，缓存模型需至少 32GB 系统内存。
+一个预装多套 Stable Diffusion 工具的 Docker 镜像：包含 A1111 WebUI（含 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展）、Kohya_ss 训练工具、ComfyUI（含 Manager）与 InvokeAI，支持 SDXL。镜像基于 Ubuntu 22.04 与 CUDA 12.8，附带 Jupyter Lab、code-server、Tensorboard 等辅助组件，可通过 RunPod 模板部署或本地 docker run 运行，README 还给出模型下载方法、端口映射、环境变量与日志查看方式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 一个镜像预装 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 及十余个扩展
-- 提供 RunPod 模板一键启动，并内置 runpodctl、Jupyter Lab、code-server、Tensorboard
-- 支持 SDXL，README 提供模型下载命令
-- 各服务日志独立落盘，可 tail 查看
+- 单镜像预装 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 四套工具及多款扩展
+- 支持 SDXL 模型，README 提供模型下载步骤
+- 提供 RunPod 模板一键部署与网络卷同步
+- 各 WebUI 提供独立端口映射与日志文件
 
 ## 适用场景
 
-- 在 RunPod GPU 实例上一键启动预配置的 Stable Diffusion 环境
-- 本地 NVIDIA GPU 上通过 Docker 运行 WebUI/ComfyUI/Kohya_ss
-- 使用 ControlNet、ADetailer、Dreambooth 等扩展进行生成与训练
+- 在 RunPod 等 GPU 云上一键启动 Stable Diffusion 图像生成环境
+- 本地用 Docker 运行多套 SD WebUI 进行对比使用
+- 使用 Kohya_ss 进行模型训练
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6875882c279f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fbecae14f538` · [字段定义](../../DATASET.md)*

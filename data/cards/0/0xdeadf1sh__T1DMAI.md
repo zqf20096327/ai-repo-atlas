@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/0xdeadf1sh/T1DMAI) · 个人维护
 
-**1 型糖尿病血糖预测模型库：自训模型与 30 余模型对比评测**
+**1 型糖尿病血糖预测模型的模型动物园与基准评测**
 
-个人维护的血糖预测模型库（model zoo）：作者自研 31k 参数的 encoder-only transformer（T1DMAI D16，DILATE/MSE 两种损失），预测未来 2 小时逐 5 分钟的血糖分位数，在合成数据上训练后可用 3771 参数的 LoRA 适配器微调；同时在其个人数据（115 天）与公开 MetaboNet 数据上训练并评测基线、经典方法、深度模型与基础模型（XGBoost、PatchTST、Chronos、TimesFM、Timestral 等）30 余个，按 RMSE、Wilcoxon 检验、误差网格与低血糖捕捉率对比。模型可通过 ExecuTorch/LiteRT 在手机上运行。README 明确声明仅供研究与教育用途，非医疗器械、无临床验证与监管审批。
+作者在自身 115 天 CGM 数据与公开 MetaboNet 数据集上训练并测试多种血糖预测模型，包括 35 个模型清单（基线、经典方法、深度模型、时序基础模型）与自研 31k 参数 encoder-only transformer D16（DILATE/MSE 两种损失，可加 3771 参数 LoRA 适配器微调）。评测按 30-120 分钟预测窗口输出 RMSE、Wilcoxon 显著性、低血糖检出率与 DTS/Clarke/CG-EGA 临床误差网格。声明仅供研究与教学，非医疗器械、未经临床验证，不得用于医疗决策或胰岛素剂量调整。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自研 31k 参数 transformer 输出未来 2 小时 7 档分位数预测（5%-95%）
-- 在个人数据与 MetaboNet 上系统对比 30 余种基线/经典/深度/基础模型
-- 合成数据预训练 + 3771 参数 rank-1 LoRA 轻量微调
-- 支持 ExecuTorch / LiteRT 在手机端运行（配套 T1DMDROID）
+- 35 个模型的统一基准：基线、经典 ML、深度模型、时序基础模型（zero-shot 与微调）
+- 自研 D16 transformer（31k 参数）合成数据训练 + LoRA 微调，输出未来 2 小时 7 分位预测
+- 在自有手机应用 T1DMDROID 上以 ExecuTorch/LiteRT 运行
+- 评测含 RMSE、Wilcoxon 检验、低血糖检出 MCC 与三种临床误差网格
 
 ## 适用场景
 
-- 了解各血糖预测方法在统一评测协议下的表现
-- 复用作者的个人数据训练/评测流程做血糖预测研究
-- 在手机端以小模型做血糖分位数预测实验
+- 研究血糖预测模型在不同数据集上的横向比较
+- 复现或扩展时序基础模型在血糖预测上的 zero-shot 与微调评测
+- 参考 LoRA 适配器在小型时序模型上的训练做法
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `微调` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L6: This repo is a zoo. Here I train & test many blood glucose forecasting models (including my own)
-> L9: My model is a small transformer that forecasts blood glucose 2 hours ahead. I've made two variants: D16 DILATE and D
+> L103: |T1DMAI D16 DILATE and D16 MSE|T1DMAI|31k parameters. Glucose, carbs and insulin.|
+> L118: |Output|7 quantiles (5% to 95%) for every 5 minute step of the next 2 hours|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `dce03b2062a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `b1e044493c4d` · [字段定义](../../DATASET.md)*

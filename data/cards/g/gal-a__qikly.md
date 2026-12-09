@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
 
-**从验收标准生成测试套件并驱动代码收敛的测试工具**
+**从验收标准生成测试套件、再收敛代码的开发者测试工具**
 
-qikly 是一个 Python 测试工具：先对代码副本植入故障评估现有测试盲区（--score，免费无 key），再从验收标准生成任务文件（--scaffold），由看不到验收标准的测试 agent 写 pytest 套件、由看不到标准的独立编码 agent 修复代码副本直至收敛（--tasks），可产出测试与完整审计记录。通过 MCP server 接入 VS Code 与 Claude Code，也可作为 CLI 运行。限定自包含 Python 数据变换模块，不支持大型仓库，收敛失败是正常结果；需要 GNU patch，未收敛会退出非零。
+面向自包含 Python 模块的测试工具：先把代码副本逐点植入故障，报告现有测试未察觉的缺口，再从验收标准生成测试套件；标准只交给测试编写 agent，编码 agent 看不到标准，只能通过 pytest 失败输出来修复代码直至测试通过。提供 --score/--scaffold/--tasks 等命令、MCP server 接入与 Claude Skill。需 LLM API key（部分步骤免费），不适用于大型仓库，需 GNU patch。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ qikly 是一个 Python 测试工具：先对代码副本植入故障评估现有
 
 ## 能力要点
 
-- 故障植入评分（--score）免费无 key，找出测试未覆盖的行为缺口
-- 测试与编码双 agent 信息隔离：编码 agent 永远看不到验收标准，并有 withheld 测试防止泄露
-- 三阶段流程：先从规范生成集成/系统测试，再写实现，最后生成单元测试
-- 以 MCP server 运行并提供 Claude Skill 安装
+- 从验收标准生成测试，编码 agent 不接触标准（tests/test_withholding.py 校验泄漏）
+- --score 免费无 key 地报告测试未捕获的植入故障
+- integration→system→unit 三阶段流程，阶段通过后重跑前序阶段
+- 可作为 MCP server 或 Skill 接入 VS Code 与 Claude Code
 
 ## 适用场景
 
-- 评估他人或 AI 写的 Python 模块的测试盲区
-- 从验收标准独立生成测试后再驱动实现收敛
-- CI 中只对 pull request 变更行做测试评分
+- 检查自己或他人（含 AI）写的 Python 模块有哪些行为无测试覆盖
+- 为 ETL、计算、校验类模块从验收标准补生成测试
+- 在 PR 中只对改动行评估测试缺口
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L130: ## Use it from your coding agent
+> L87: 3. **`--tasks` runs it.** A test agent writes tests from your criteria before any code is shown
+> L109: Built for **self-contained Python modules that transform data**: ETL, merges, calculations,
 > L150: qikly takes the answer key away from the student. It writes a test suite from
-> L220: Gemini by default; OpenAI and Anthropic are supported. One provider per run.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `767752b478d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `289f0d5d5e26` · [字段定义](../../DATASET.md)*

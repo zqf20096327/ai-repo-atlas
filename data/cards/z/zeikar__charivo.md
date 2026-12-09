@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
 
-**构建 Live2D AI 虚拟角色的模块化 TypeScript 框架**
+**给开发者构建可对话 Live2D AI 角色的模块化 TypeScript 框架**
 
-面向开发者的 Live2D AI 角色构建框架，覆盖 LLM 对话、TTS、STT 与实时语音会话，并让模型通过工具调用驱动角色表情、动作、注视与口型。架构分为编排层、有状态 manager、浏览器端客户端与服务器端 provider 包，可在不重写整体的情况下替换组件。支持 OpenAI、Gemini、OpenClaw 作为 LLM/TTS/STT/实时语音的 provider；浏览器直连客户端仅限开发测试，生产路径经由服务器中转。以多个 @charivo/* npm 包分发，@charivo/render-live2d 捆绑 Live2D Cubism SDK，不采用 MIT 许可。
+Charivo 将 Live2D 角色拆分为 body（core 的 perform/react/interrupt 与发言权仲裁）、brain（文本聊天或实时语音管理器）和模态包（LLM/TTS/STT/realtime/render），各部分可独立替换。浏览器直连客户端仅限开发调试（密钥会暴露），生产路径经由 @charivo/server/* 的服务端路由中转。README 明确说明它不负责规划、持久记忆与发言决策，这些归应用或外部 agent 运行时。以 npm 包与示例工程（web、vtuber）分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- LLM/TTS/STT/Realtime 四类模态均有独立 manager 与可替换 provider 包
-- 模型可通过 setExpression/playMotion/lookAt 工具驱动角色表情动作与注视
-- 支持 OpenAI Realtime 与 Gemini Live 两种实时语音，服务端中转路径不暴露密钥
-- 提供 Web Speech API 浏览器原生 TTS/STT 与无服务器依赖方案
+- core/brain/模态包分层，各环节可替换而无需重写整栈
+- LLM 通过工具调用 setExpression/playMotion/lookAt 驱动表情与动作，含唇形同步
+- 实时语音支持 OpenAI Realtime 与 Gemini Live 两种提供方，切换仅改客户端与 startSession 调用
+- 无需 LLM 与 API key 的浏览器 Playground demo
 
 ## 适用场景
 
-- 开发带实时语音对话的 Live2D 虚拟角色应用
-- 搭建桌面伴侣类 AI 角色（官方示例 LiveClaw 基于 Electron 与 OpenClaw agent）
-- 在浏览器中快速体验完整 Live2D 角色后再接入自有后端
+- 在网页应用中嵌入能与用户语音对话的 Live2D 角色
+- 让 LLM 回复同时驱动角色的表情、动作与视线
+- 搭建自主播报的虚拟主播节目（examples/vtuber）
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11: Charivo is a modular TypeScript framework for voice, expression, motion, gaze,
-> L14: rewriting the whole stack.
+> L165: - LLM: `@charivo/llm/remote` + a server route using a provider package such as `@charivo/server/openai`, `@charivo
+> L226: Charivo is the character's embodiment, not an agent framework. Planning,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5fe22bf85f32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `791d1a67e57a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) · [官网](https://www.goodfire.com/research/building-stronger-biological-reasoning-models) · 组织维护
 
-**给科研人员做蛋白质功能预测的多模态推理 LLM**
+**预测蛋白质功能的推理 LLM：输入 ESM3 嵌入与注释输出 GO terms**
 
-仓库提供 BioReason-Pro 2 的推理、评分与训练代码（SFT 后接 GRPO 强化学习）：将蛋白质的 ESM3 嵌入与生物学上下文（物种、GO-GPT 的 GO 项预测、已知互作伙伴、可选 InterPro 特征）输入同一语言模型，输出蛋白质功能与 GO 项。附 GO-GPT 预测器、CAFA 基准评测、LLM judge 与 grounding 评分流程。代码 MIT 许可，模型权重为 OpenMDW-1.1；SFT 所用 Kimi K3 推理轨迹未发布，故监督微调不可由公开数据复现。
+BioReason-Pro 2 是蛋白质功能预测模型及配套代码仓库：模型读取冻结 ESM3（layer 37）嵌入与生物上下文（物种、GO-GPT 预测、互作伙伴、可选 InterPro 特征），推理后输出功能描述与 GO terms。仓库提供推理脚本（predict.py）、评分（Fmax/IA 加权 Fmax/LLM judge/grounding 等指标）与训练流程（SFT 后 GRPO 强化学习，LLM-judge 奖励）。代码 MIT 许可，权重 OpenMDW-1.1。推理需一张 CUDA GPU（约 80 GB 显存）；SFT 训练数据未公开，无法完整复现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多模态输入：ESM3 嵌入、GO 图编码器、互作伙伴与可选 InterPro 特征
-- 提供 RL（GRPO+LLM judge 奖励）与 SFT 两个 9B 模型权重（HuggingFace）
-- 内置评测套件：Fmax、IA 加权指标、LLM judge、残基/InterPro/跨度 grounding 校验
-- GO-GPT 与 InterPro 结果缓存，支持 --resume 断点续跑
+- 多模态输入：ESM3 嵌入、GO 图编码器、可选结构文件与 InterPro 特征
+- RL 模型（9B）与 SFT 模型（9B）均提供 HuggingFace 权重
+- 评估含 CAFA 6 IA 加权 Fmax、LLM judge 五轴评分、grounding 检查
+- GO-GPT GO term 预测器作为流水线组件随仓库提供
 
 ## 适用场景
 
-- 对新蛋白质序列预测 GO 功能注释
-- 在 CAFA 基准或自有标注数据上评测模型
-- 训练/复现强化学习版本的蛋白质功能推理模型
+- 对未知蛋白序列预测 GO 功能注释
+- 在 CAFA 基准或自有标注数据上评估功能预测模型
+- 复现强化学习训练流程（SFT 数据未公开）
 
 ## 场景标签
 
-`科研工具` `多模态` `强化学习` `模型评测` · 领域:评测与运维
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: Multimodal protein function prediction. A protein's ESM3 embedding and its biological context
-> L19: This repository holds the code that predicts with the models, scores them and trains them (supervised
-> L40: python predict.py --input data/examples/proteins.tsv --output runs/example/predictions.tsv
+> L16: features) go into one language model, which reasons about the protein and answers with its function
+> L35: Prediction needs the inference environment (Setup), one CUDA GPU (inference fits one 80 GB
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `3486c150ca39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9f0f6478682f` · [字段定义](../../DATASET.md)*

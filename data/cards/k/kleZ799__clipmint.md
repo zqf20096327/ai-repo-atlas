@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://clipmint.dev) · 个人维护
 
-**本地运行的 AI 短视频切片工具：长视频自动生成带字幕 Shorts**
+**本地运行的 AI 长视频切条工具，生成带字幕的 Shorts/Reels/TikTok**
 
-桌面应用将长视频（播客、访谈、vlog、教程、游戏直播 VOD）自动切片为 9:16 的 Shorts/Reels/TikTok：先用本地 faster-whisper 转录，再按视频类型选取规则排序精彩片段，裁切画面、烧录逐词字幕、剪除停顿，并生成标题、描述与标签。切片排序通过 LLM API 完成，带多提供商回退链，转录始终在本地进行。提供 Windows/Mac/Linux 安装包，浏览器界面，无订阅、无水印。Mac 与 Linux 构建未在真实设备上测试。
+开源桌面应用，把播客、访谈、vlog、教程、游戏直播 VOD 自动切成竖版短视频：本地 faster-whisper 转录，识别视频类型后按对应规则挑选时刻并给出评分理由，裁成 9:16（支持识别 webcam 叠在游戏画面上），烧录逐词字幕，剪除停顿，生成标题、描述和标签，可直传 YouTube 或定时发布。转录在本机进行，仅转录文本发给排名用 AI。Windows 为经测试的版本，Mac 与 Linux 构建未经真机验证。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地 faster-whisper 转录，仅转录文本发送给排序 AI
-- 六家 LLM 回退链（Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude）
-- 网络摄像头叠加游戏画面裁切与逐词字幕（四种样式）
-- 直接上传 YouTube 并支持定时发布，多频道配置
+- 本地 faster-whisper 转录，仅转录文本发给云端排名 AI
+- 多类型视频分类选时刻，评分拆分为 Hook/Moment/Energy/Pace 并给出理由
+- webcam-over-gameplay 裁剪与可拖拽修正帧，仅重渲染单个片段
+- AI 提供商回退链：Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude
 
 ## 适用场景
 
-- 把游戏直播 VOD 自动剪成带字幕的 Shorts
-- 播客/访谈自动提取精彩片段并生成标题标签
-- 完全离线用本地 Ollama 模型完成切片排序
-- 一周的 Shorts 一键定时排期发布
+- 把游戏直播录像当天切成带反应画面的 Shorts
+- 播客/访谈自动挑金句片段并写好标题标签
+- 定时批量发布一周的 YouTube Shorts
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:音视频创作工具
 
 ## 证据(README 行号)
 
 > L9: A free, open-source AI clip generator for podcasts, interviews, vlogs,
 > L16: uploaded unless you press Upload — transcription runs on your PC, and only the
-> L151: **Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude**, free before paid, switching on a spent quota *or* on
+> L210: Transcribes the audio locally with faster-whisper, then ranks every moment for
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ee6cc00d69f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `52daf125053e` · [字段定义](../../DATASET.md)*

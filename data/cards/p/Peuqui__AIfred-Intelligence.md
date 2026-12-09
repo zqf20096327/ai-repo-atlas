@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
 
-**自托管多智能体个人助理：工具链、辩论模式、语音与本地推理**
+**自托管多 Agent 个人助理：语音、监控、RAG、本地推理**
 
-运行在用户自有硬件上的自托管 AI 助理，通过 Web UI、Telegram、Discord、邮件与语音终端（Echo Dot）接入。核心机制：LLM 自主决定工具调用的链式执行（邮件、Nextcloud、Google Suite、文件索引、沙盒代码执行、网络研究），多智能体系统提供六种讨论模式（含 Symposion/Tribunal 辩论与子代理委派），语音覆盖 STT、多引擎流式 TTS 与声音克隆，另有摄像头人脸识别监控与 ChromaDB 长期记忆。推理默认走 llama.cpp/vLLM/Ollama 本地后端，按 VRAM 自动校准上下文。
+运行在自己机器上的自托管 AI 助手，覆盖工具链执行、多 Agent 辩论（Symposion/Tribunal 等六种模式）、语音输入与流式 TTS（含声音克隆）、摄像头人脸识别监控、ChromaDB 长期记忆与文档检索、网络研究与插件工具调用。通过 Web UI、Telegram、Discord、邮件或 Echo Dot 语音终端接入，支持无头运行，模型推理在本地硬件完成。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 跨插件自主工具链：一个提示词完成名片识别→建联系人→查日历→订日程→Telegram 回传
-- 六种多智能体讨论模式与 delegate_task 子代理委派
-- 语音栈：STT + 七引擎流式 TTS + 声音克隆
-- 本地推理 llama.cpp/vLLM/Ollama，多 GPU VRAM 感知校准
+- 多 Agent 辩论系统：AIfred/Sokrates/Salomo 等六种讨论模式与子 Agent 委派
+- 语音全链路：STT + 七种引擎的流式 TTS、声音克隆、Echo Dot 语音终端
+- ChromaDB 文档索引（bge-m3）与按 Agent 的长期记忆
+- 跨插件自主工具链：一个提示串起视觉识别、日历、邮件、消息发送
 
 ## 适用场景
 
-- 在自有服务器上托管不依赖云端的个人助理
-- 通过 Telegram/Discord/邮件随时下达多步骤任务
-- 让多个智能体辩论或互相评审后给出结论
-- 在本地局域网内做摄像头监控与图像分析
+- 在自有硬件上搭建不依赖云端的个人 AI 助理
+- 通过 Telegram/Discord/邮件随时随地指挥 Agent 执行多步任务
+- 管理邮件、Nextcloud 日历联系人并生成每日晨报
+- 用摄像头做带人脸识别的持续监控并配合语音终端使用
 
 ## 场景标签
 
-`AI 助手` `多智能体` `Agent 记忆` `语音 Agent` · 领域:Agent 开发
+`AI 助手` `多智能体` `语音 Agent` `人脸识别` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **A self-hosted AI assistant that gets things done — tool chains, sub-agents, multi-agent debates, voice, camera sur
 > L9: AIfred runs on your own machine and works for you across every channel you use: it reads and answers e-mail, books a
-> L24: - ⚙️ **Local inference, tuned automatically** — llama.cpp, vLLM and Ollama with VRAM-aware context calibration acro
+> L20: - 🎩 **Multi-agent system** — AIfred, Sokrates, Salomo and your own agents debate, criticise, judge — or take delega
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `427097eb4e8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d6cc82fbcb0f` · [字段定义](../../DATASET.md)*

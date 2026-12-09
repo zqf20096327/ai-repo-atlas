@@ -2,9 +2,9 @@
 
 ⭐ 46 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
-**让 AI 客户端通过 MCP 在 Creo 中生成参数化模型**
+**MCP 服务：让 AI 客户端直接在 Creo 中参数化建模**
 
-运行于 Windows 本机的 stdio MCP 服务，把 Creo 官方 C/C++ Toolkit 封装为约 120 个公开工具，供 Claude Desktop、Cursor、WorkBuddy 等支持 MCP 的 AI 客户端调用，从一句需求生成带草图、尺寸、约束与特征树的 .prt/.asm 文件。每次修改后保存重载回读校验，带 revision 保护与失败回滚；需自备 Creo 9/10/12、Toolkit SDK 与 PTC 许可，几何计算在 Creo 进程内完成，不上传模型。
+运行于本机 Windows 的本地 stdio MCP 服务，将 Creo 官方 C/C++ Toolkit 封装为 120 个公开工具，供 Claude Desktop、Cursor 等支持 MCP 的 AI 客户端调用，从一句需求生成带草图、尺寸、约束与特征树的原生可编辑 .prt/.asm。每次修改后保存、重载并比对特征与尺寸；提供 revision 保护与失败回滚。要求真实 Creo 9/10/12 及 Toolkit SDK、MSVC 构建工具与 PTC 许可，不覆盖自由曲面与专业模块。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 120 个公开 MCP 工具：草图、拉伸、旋转、孔、钣金、装配、工程图、放样、翼型
-- 保存即校验：保存后重载并比对特征、尺寸、体积与参数
-- revision 保护与失败自动回滚，旧请求不改坏模型
-- 几何计算全在 Creo 进程内，不执行任意命令、不上传模型
+- 封装 Creo 官方 Toolkit 为 120 个 MCP 工具（以 creo_capabilities 返回为准）
+- 保存即校验：保存后重载比对特征、尺寸、体积与参数
+- revision 保护、失败自动回滚，几何计算全在 Creo 进程内
+- 覆盖草图、拉伸、旋转、孔、钣金、装配、工程图、放样与翼型
 
 ## 适用场景
 
-- 让 AI 客户端按一句话需求生成可编辑的原生 Creo 特征树
-- 重复性参数化建模与批量零件生成
-- 接管已有模型继续修改尺寸与参数
-- 装配与工程图等流程的 AI 驱动自动化
+- 让 Claude Desktop/Cursor 一句话生成可编辑的参数化零件
+- 批量生成与修改零件、装配等重复性建模任务
+- 接管已有 Creo 模型继续做参数化修改
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d948155b6ab6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f7042aa1e57b` · [字段定义](../../DATASET.md)*

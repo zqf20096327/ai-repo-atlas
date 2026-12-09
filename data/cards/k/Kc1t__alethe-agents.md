@@ -2,9 +2,9 @@
 
 ⭐ 1,264 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护 · 中文 README
 
-**本地优先桌面工作台：并行运行、组织与恢复多个编码 agent**
+**本地优先桌面工作区：并行运行与管理多个编码 agent 和终端**
 
-基于 Tauri/Rust/React/xterm.js 的跨平台桌面应用，为多个编码 agent 与 shell 提供统一工作区：每个 agent 运行在真实 PTY 中，支持分屏、持久布局与崩溃后恢复会话。应用集中管理各 agent 共享的 CLI、MCP 服务器与技能，提供 Claude Code→Codex 会话交接、插件系统（含目录与 SHA-256 校验）、Git/PR 面板，以及通过 alethe 技能实现的 lead-worker 编排。桌面应用免费开源，更新检查与用量轮询默认开启。
+基于 Tauri/Rust/React/xterm.js 的跨平台桌面应用，将 Claude Code、Codex、Copilot 等 agent CLI 与普通 shell 放在同一工作区并行运行：每个 agent 占据真实 PTY 的面板，拥有独立会话与历史，支持崩溃/重启后会话恢复；统一管理各 agent 共享的 CLI 安装、MCP 服务器与技能，支持对话在 agent 间交接。附带编排技能 alethe：由 lead agent 按剧本将任务分配给并行 worker，worker 只回传结果。桌面应用面向 macOS/Windows/Linux 提供下载。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 每个 agent 独立 PTY、会话与历史，Claude Code/Codex/Cursor/OpenCode 会话可恢复
-- MCP 服务器集中管理：读取多 agent 配置、跨 agent 复制、验证连通
-- alethe 编排技能：lead agent 分发任务给多个 worker，按 playbook 与成本条件调度
-- 插件目录安装带 SHA-256 校验与信任对话框
+- 多 agent 并行：每面板独立 PTY、工作目录与会话，支持恢复与交接
+- MCP/Skills 统一管理面板：跨 agent 配置读取、复制与验证
+- 内置编排技能：lead agent 按剧本分派 Claude/Codex 等 worker，只回传结果以节省上下文
+- 插件体系：插件目录带 SHA-256 校验，安装后默认关闭并经信任对话框
 
 ## 适用场景
 
-- 在多个仓库并行运行多个编码 agent 并保持会话不丢失
-- 把 Claude Code 对话上下文交接给 Codex 继续工作
-- 用 lead-worker 编排把重构任务分发给多个模型 worker
-- 集中查看和管理机器上所有 agent 的 MCP 服务器与技能
+- 在多个仓库同时运行多个编码 agent 并保持会话不丢
+- 统一管理各 agent 的 MCP 服务器与技能配置
+- 让 lead agent 把重构任务分派给多个 worker 并行执行
+- 通过 GitHub PR 面板在隔离 worktree 中发起 AI 代码评审
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  Run Claude Code, Codex, Copilot and your shells side by side — in one local-first desktop app.
 > L47: **Alethe is a desktop workspace built for that.** Every agent runs in a real PTY inside a persistent
 > L97: Agents can optionally be routed through 9router, a local proxy
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `bee99534c6e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `b2da49a376b2` · [字段定义](../../DATASET.md)*

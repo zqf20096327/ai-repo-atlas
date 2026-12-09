@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
 
-**技术书籍阅读器：查词释义、间隔复习、可自托管阅读**
+**AI 辅助阅读器：查词释义、SRS 复习并接入自有 AI 助手**
 
-面向阅读密集型技术书籍的免费阅读器，支持上传 EPUB、MOBI、AZW3、FB2、CBZ、PDF 等格式，提供主题/字体/书签/高亮/阅读统计等阅读功能，支持离线阅读与跨设备进度同步。选中短语可获得结合书籍上下文的解释或翻译，查询过的词句按间隔重复复习。另可作为 Model Context Protocol 服务器，让 Claude、ChatGPT、Cursor 等助手读取书库并讨论章节，结论可保存回书中。提供 Web、Android 与自托管三种使用方式，采用 AGPL v3 许可。
+面向读技术书籍等长文本的免费阅读器：支持上传 EPUB/MOBI/AZW3/FB2/CBZ/PDF，选中词句可获得结合书籍上下文的解释或翻译，查过的词保存原句并按间隔重复复习。产品同时作为 MCP 服务器运行，可将已有的 AI 助手（Claude、ChatGPT、Cursor）连接到自己的书库，助手可检索书库、讨论章节，并把结论以洞察、高亮、章节回顾与词汇的形式存回书中。提供 Web、Android（Google Play）与自托管三种使用方式，支持离线阅读与跨设备进度同步。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 选中短语获得结合书籍上下文的解释或翻译
-- 查询词句按间隔重复（SRS）复习
-- 作为 MCP 服务器与外部 AI 助手协作
+- 选中词句获得结合书籍上下文的解释或翻译
+- 作为 MCP 服务器，可接入 Claude/ChatGPT/Cursor 操作书库
+- 查过的词保存原句并按间隔重复复习（每周上限）
 - 支持 EPUB/MOBI/AZW3/FB2/CBZ/PDF 上传与离线阅读
 
 ## 适用场景
 
-- 阅读技术书籍时查询难懂术语并获得上下文解释
-- 将查过的生词保存为间隔重复卡片定期复习
-- 在无网环境下离线阅读并跨设备同步进度
-- 让 Claude/ChatGPT 等助手基于自己的书库讨论章节内容
+- 读密集技术书籍时随手查不懂的词句
+- 用已有的 AI 助手讨论正在读的章节
+- 把查过的生词用间隔重复方式定期复习
+- 在 Android 或网页上离线读书并同步进度
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:阅读/学习工具
 
 ## 证据(README 行号)
 
-> L22: |**Kindle-like reader**|Themes, fonts, fullscreen, keyboard shortcuts, bookmarks, highlights, reading stats.|
-> L23: |**Explain and translate**|Select a phrase and get a short explanation or translation that takes the book's context
-> L31: TextStack is a Model Context Protocol server, so an assistant you already use (Claude, ChatGPT, Cursor) can work wi
+> L33: |**AI assistant (MCP)**|Connect your own AI assistant to your library. See below.|
+> L37: TextStack is a Model Context Protocol server, so an assistant you already use (Claude, ChatGPT, Cursor) can work wi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `a868162bfea4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `98b950e819a7` · [字段定义](../../DATASET.md)*

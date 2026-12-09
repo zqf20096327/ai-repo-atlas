@@ -1,10 +1,10 @@
 # openMF/mcp-mifosx
 
-⭐ 32 · Java · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/) · 组织维护
+⭐ 32 · Java · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/)
 
-**为 Mifos X 核心银行系统提供 MCP 工具服务器，供 AI agent 调用**
+**让 AI 代理通过 MCP 访问 Mifos X/Fineract 银行数据与操作**
 
-面向 Apache Fineract/Mifos X 银行后端的 Model Context Protocol 服务器集合，把客户、贷款、存款、记账等核心银行操作封装为类型化工具供 MCP 客户端调用。提供 Go（102 工具）、Rust（89 工具，含独占批量操作）、Python（49 工具）、Java/Quarkus（38 工具）四种实现，均基于同一 Fineract REST API、无状态设计，通过共享 Smoke Tests 保持行为一致。安全上依赖 Fineract 原生 RBAC，按调用者凭证鉴权，服务器自身不外呼、不存数据。
+为 Apache Fineract/Mifos X 银行后端提供 Model Context Protocol 服务端，以四种语言实现并保持功能对齐：Go（102 工具，支持 SSE/Stdio）、Rust（89 工具，含批量操作）、Python（76 工具）、Java（38 工具）。服务端无状态、不存储用户数据，所有操作经 Fineract 原生 RBAC 权限校验。面向 Mifos 生态开发者与 AI 代理框架集成者，需连接已有的 Fineract 实例运行，提供 Docker 镜像与 MCP Inspector 调试方式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Go/Rust/Python/Java 四种实现，分别提供 102/89/49/38 个类型化工具
-- 无状态设计：不存储用户数据、PII 或 AI 记忆
-- 工具调用使用调用职员凭证，由 Fineract 原生 RBAC 校验
-- 支持 Stdio 与 SSE 两种传输模式（Go 实现）
+- 四种语言实现（Go/Rust/Java/Python）共享同一套银行工具与 REST API 对齐
+- 无状态设计：服务端不存储用户数据、PII 或 AI 记忆
+- 所有工具调用经 Apache Fineract 原生 RBAC 权限校验
+- 提供 MCP Inspector 调试命令与 Docker 镜像
 
 ## 适用场景
 
-- 让 Claude/GPT-4/Qwen 等 MCP 客户端操作 Mifos X 银行数据
-- 通过 AI 助手完成开户、贷款审批、存款取款等后台操作
-- 为 Mifos Agentic Platform 的专业 agent 提供工具层
+- 让 AI 代理代为执行开户、贷款申请、审批与存取款等银行操作
+- 为 Mifos X WebApp copilot 接入 MCP 工具层
+- 在代理框架中为 KYC、贷款审核等流程提供 Fineract 工具
 
 ## 场景标签
 
- · 领域:金融科技/核心银行 AI 工具层
+ · 领域:金融科技/银行基础设施
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `689f096521d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `4f467fa97e7b` · [字段定义](../../DATASET.md)*

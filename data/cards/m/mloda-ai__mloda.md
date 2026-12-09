@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
-**AI agent 与数据源之间的插件化数据访问层**
+**为 AI agent 提供可追溯、可审计数据访问的开源数据层**
 
-mloda 是一个开源数据层，位于 AI agent 与数据源之间：agent 按名称请求所需特征（feature），mloda 读取并转换数据，逻辑由团队预先验证，每次运行生成可审计的数据追溯，全部部署在用户自己的基础设施上。一切以插件形式组织，分三类：FeatureGroup（数据源/操作）、ComputeFramework（运行引擎）、Extender（日志、审计、访问控制等外围行为）。提供 MCP server（默认 plan 模式），并声明无法产出某特征时会停止并说明原因。
+mloda 是位于 AI agent 与数据源之间的开源数据层：agent 按名称请求所需特征，mloda 依据团队预先验证过的逻辑读取并转换数据，每次运行附带数据溯源。架构为全插件式，插件分三类——FeatureGroup（数据源或操作）、ComputeFramework（运行引擎）、Extender（日志/审计/访问门控等附加行为）。默认以 MCP 服务器形式接入编码 agent，提供 plan 模式，需切换 execute 模式才执行。Apache-2.0 许可，经 PyPI 分发，自建基础设施运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ mloda 是一个开源数据层，位于 AI agent 与数据源之间：agent 按�
 
 ## 能力要点
 
-- 插件化架构：FeatureGroup / ComputeFramework / Extender 三类插件
-- 按名称请求特征并附带数据追溯（trace），每次运行可审计
-- 提供 MCP server，默认 plan 模式、需显式切换到 execute 才运行
-- 附 Agent Skills 供编码 agent 安装使用
+- agent 按名称请求特征，mloda 规划并执行取数，附完整数据溯源
+- 全插件架构：FeatureGroup / ComputeFramework / Extender 三类扩展点
+- 通过 MCP 服务器接入 agent，默认 plan 模式、显式开启 execute 才执行
+- 数据源统一接入点，多个 agent 与应用共享同一套已验证逻辑
 
 ## 适用场景
 
-- 多个 agent 需要从多个数据源读取数据且共享同一套逻辑
-- 要求每次数据访问结果可追溯、可审计
-- 通过 Claude Code 等 MCP 客户端让 agent 查找并请求特征
+- 让 AI agent 从多个数据源按需取数而不用现写 SQL
+- 要求每次数据读取可审计、可追踪的合规场景
+- 多个 agent 或应用复用同一套数据访问与特征工程逻辑
 
 ## 场景标签
 
- · 领域:数据工程/LLM 基础设施
+ · 领域:数据工程/AI 基础设施
 
 ## 证据(README 行号)
 
+> L3:  Empower AI agents to access the data they actually need.
 > L5: mloda is an open-source, deterministic data layer between your AI agents and your data sources. Instead of writing S
-> L70: Everything in mloda is a plugin, and every plugin is one of three kinds:
-> L39: ### Connect your AI assistant via MCP
+> L72:  A plugin is a FeatureGroup (a data source or an operation), a ComputeFramework (an engine to run on) or an Extende
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `22442641b967` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3efa2a9a6104` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · 个人维护
 
-**自主检测、诊断并修复生产事故的 SRE 看门狗工具**
+**自主 SRE 代理：检测、诊断并自愈生产事故**
 
-面向生产基础设施运维的独立 watchdog：按轮询采集 CPU/内存/磁盘指标及 HTTP/TCP/进程检查， breach 触发分诊、通知与可选的自动修复，并从本地 SQLite + 全文检索的事故库中复盘。分诊默认调用 Claude API；当 API key 缺失、网络错误或限流时回退到基于规则的诊断（此时不做自动修复）。提供 Prometheus 指标与 Grafana 面板、离线 HTML 仪表盘、静默时段/风暴限流、systemd 一键安装与 Kubernetes DaemonSet 部署。默认仅观察，重启/删除类操作需通过 allow-list 显式开启。
+构建于 NousResearch 的 Hermes Agent 之上的自主 SRE 代理，周期性轮询主机指标（CPU/内存/磁盘）与 HTTP/TCP/TLS/DNS/进程检查，生成事故诊断报告并支持自动修复；另提供独立 watchdog 模式，仅需 Anthropic API key 即可在 Linux 主机运行。带通知路由（Slack/Teams/PagerDuty/webhook）、安静时段与维护窗口、抖动检测、Prometheus 指标导出、Grafana 面板、离线仪表盘、SQLite 事故索引与定期摘要。提供 PyPI 包、Docker 镜像与 systemd 一键安装脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- CPU/内存/磁盘 + HTTP/TCP/进程检查，只读探测（HTTP 仅 GET）
-- Claude 分诊，API 不可用时回退规则诊断且不做自动修复
-- Prometheus 指标、Grafana 面板与离线 HTML 仪表盘
-- 事故风暴限流、静默时段、心跳 dead-man's switch 与 P0 升级重通知
+- 检测→诊断→自愈的事故闭环，并提供事后学习机制
+- 独立 watchdog 模式仅需 Anthropic API key，无需安装 Hermes
+- 通知路由、安静时段、事故风暴限流与 P0 重提醒
+- Prometheus 指标导出、Grafana 面板与离线事故仪表盘
 
 ## 适用场景
 
-- 无人值守监控 Linux 主机的资源与关键服务并自动分诊告警
-- 通过 PagerDuty/Slack/Teams/通用 webhook 按严重度路由通知
-- 用本地事故库和周报 digest 做事后复盘与趋势分析
-- 以 DaemonSet 形式每节点部署一个 watchdog
+- 让代理自动值守生产主机并降低人工响应时间
+- 为 Kubernetes 集群按节点部署 watchdog 做指标巡检
+- 把 P0 事故路由到 PagerDuty、常规事故发到 Slack/Teams
+- 定期生成事故趋势摘要用于周会复盘
 
 ## 场景标签
 
- · 领域:DevOps/基础设施运维
+ · 领域:DevOps/运维自动化
 
 ## 证据(README 行号)
 
-> L76: - 🛟 **Claude being unavailable no longer takes the watchdog down.** A
-> L79:  rule-based diagnosis: the incident is still recorded, indexed and paged
-> L198: - 🛰️ **Standalone Watchdog** - monitor a real host's CPU/memory/disk and failed
+> L10: > **An autonomous SRE agent that detects, diagnoses, and heals production infrastructure - then learns from every i
+> L14: watchdog** that runs on any real Linux host with nothing but an Anthropic API key -
+> L49: - ☸️ **Kubernetes DaemonSet** - `deploy/kubernetes/`:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9cafde23b0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `87aef5a9b7f3` · [字段定义](../../DATASET.md)*

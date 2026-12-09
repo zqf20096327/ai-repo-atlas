@@ -1,10 +1,10 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 49 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
+⭐ 49 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
-**为编码 Agent 提供的 Atlas Cloud 技能：调用 300+ 模型生成图像/视频**
+**为编程 Agent 接入 300+ 图像/视频/LLM 模型的技能包**
 
-Atlas Cloud 官方提供的 Agent 技能集，安装后可在 Claude Code、Codex、Gemini CLI 等编码 Agent 中调用 Atlas Cloud 的 608 个模型：图像生成（157）、视频生成（264）、3D（20）、LLM 对话（91）、音频 TTS/音乐/ASR（22）。核心 skill 提供完整 API 参考、MCP 工具文档、Python/Node/cURL 代码模板与定价信息；另含 Seedance 视频专用 skill 与模型无关的跨模型 prompt spec skill。使用需在 Atlas Cloud 控制台获取 API key 并设置环境变量，按调用量计费。
+Atlas Cloud 提供的 Skills 集合，可在 Claude Code、Codex、Gemini CLI 等编程 Agent 中调用其托管的图像生成、视频生成、TTS/ASR、3D 与 LLM 对话模型。包含 API 参考文档技能、Seedance 视频分镜技能与跨模型提示词规格技能，通过 MCP 服务器或 REST/CLI 提交生成任务，采用 OpenAI 兼容接口，按 API key 计费，安装前需在控制台获取密钥。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Atlas Cloud 官方提供的 Agent 技能集，安装后可在 Claude Code、Code
 
 ## 能力要点
 
-- 一个 API key 接入 300+ 图像/视频/LLM/音频模型，OpenAI 兼容
-- atlas-cloud skill 内置 API 参考、MCP 工具文档与多语言代码模板
-- seedance-2-5-skill 提供镜头规划、参考素材分配等可控视频生成流程
-- universal-video-prompt-skill 将 prompt spec 与模型方言分离，支持跨模型迁移
+- 单一 API key 调用 612 个在线模型（视频 268、图像 157、LLM 90、音频 22、3D 20）
+- 提供 17 个文档化的 Atlas MCP 工具，含模型发现、生成、历史与资产管理
+- Seedance 技能支持分镜规划、参考素材分配与首末帧续接
+- 跨模型提示词规格技能可将同一 brief 编译为不同视频模型的方言
 
 ## 适用场景
 
-- 在编码 Agent 里直接生成产品广告短片与角色设定图
-- 为多个视频模型编写只差方言的对比测试 prompt
-- 通过 MCP Server 在 Cursor、VS Code 等编辑器中调用 Atlas Cloud 模型
+- 在编程 Agent 中直接生成产品宣传短视频
+- 用同一提示词规格在多个视频模型间做对比测试
+- 为 Agent 添加 TTS、ASR 与图像/3D 生成能力
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
-> L45: Quickly integrate Atlas Cloud API into your projects. This skill provides:
 > L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e008e284ca22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `37e35157c924` · [字段定义](../../DATASET.md)*

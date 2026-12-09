@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
 
-**开源 NotebookLM 替代品：把 PDF 和笔记生成讲解视频**
+**开源 NotebookLM 替代品：把 PDF 等资料生成讲解视频与测验**
 
-本机运行的桌面/浏览器应用：读取 PDF、幻灯片、Word、EPUB、网页、YouTube、GitHub 仓库等来源，生成逐场景绘制的讲解视频、闪卡、测验、音频指南与逐字引用核验的答案。通过接入已有的 coding agent（Claude Code、Codex 等 9 种）调用用户已有订阅计划或 API key 产出内容，文件保留在本地。提供 Mac/Windows/Linux 安装包、一行脚本安装与 opensourcebook 命令行及 agent 技能。
+本地运行的桌面应用，读取 PDF、笔记、幻灯片、网页、GitHub 仓库等来源，调用用户已有的编码 agent（Claude Code、Codex、Cursor 等九种）或粘贴 API key，生成逐场景绘制的讲解视频、抽认卡、测验、音频指南与带引用核验的回答；引用逐词对照原文。视频最长允许 30 分钟。提供 Mac（Apple Silicon）、Windows 与 Linux 下载包，终端安装为一行命令。MIT 开源，文件保留在本机。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四种风格的逐场景讲解视频，最长 30 分钟，带旁白与字幕
-- 每个引用逐字核对原文并可跳转到出处
-- 支持 9 种 agent（Claude Code/Codex/OpenCode 等），可按任务分配模型
-- 本地运行，文件不出本机，MIT 许可
+- 九种编码 agent 可任选，均支持聊天/视频/测验生成
+- 每条引用逐词对照原始来源并可跳转出处
+- 四种视频风格（白板/蓝图/扁平插画/纪录片），支持自写脚本逐词呈现
+- 免费路径：内置无 key 免费模型 + 本机 Kokoro 语音
 
 ## 适用场景
 
-- 备考：从课件和论文生成视频、闪卡和测验
-- 把论文或 runbook 变成新人上手讲解视频
-- 把手册和链接转成带引用的问答与指南
+- 备考：把教材章节变成视频、抽认卡和测验
+- 让新同事通过 runbook 视频快速上手
+- 把论文转成带引用的可核验问答与思维导图
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L34: Add your PDFs, notes, slides, papers, repos and links. Open Sourcebook turns them into a short explainer video, dra
-> L46: |**Your plan, or an API key**|Use the AI plan you already have, whether that is Claude, ChatGPT, Gemini, Cursor or 
+> L36: Free and open source. It runs on your own computer, on the AI plan you already have (Claude, ChatGPT, Gemini, Curso
 > L47: |**Nine agents, any model they offer**|Claude Code, Codex, OpenCode, Cursor, Antigravity, GitHub Copilot, Gemini CL
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6a1d2420b3d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `34e96970c0fb` · [字段定义](../../DATASET.md)*

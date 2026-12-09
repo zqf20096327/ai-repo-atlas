@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
 
-**自托管的数据栈统一控制平面，内置跨服务 AI 助手**
+**数据栈的统一控制面板：一处连接并运维多个数据工具**
 
-面向数据工程工作区的自托管控制平面：通过适配器连接 Airflow、dbt、PostgreSQL、ClickHouse、S3/MinIO、DuckDB 等工具，在一个界面里查看失败的 DAG、检查表、运行查询与服务健康状态。内置聊天式 AI 助手，可在一次对话中跨多个已连接服务排查问题，模型提供商可配置。通过 npx 本地运行或 Docker 容器部署，用 TypeScript Adapter/Plugin SDK 扩展自定义集成与页面。另有 DSUI Cloud 托管版。
+DSUI 通过适配器把 Apache Airflow、dbt、PostgreSQL、ClickHouse、S3/MinIO、DuckDB 等数据服务接入同一工作区，提供跨服务的状态检查、查询执行与故障排查操作；内置 AI 助手可在已连接服务间做跨服务调查，模型后端由用户配置。平台可用插件与 TypeScript Adapter/Plugin SDK 扩展，支持 npx 本地运行、Docker Compose 部署与官方容器自托管，另有托管版 DSUI Cloud。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 适配器连接 Airflow、dbt、PostgreSQL、ClickHouse、S3/MinIO、DuckDB
-- AI 助手可跨多个已连接服务排查问题，模型提供商可配置
-- TypeScript Adapter SDK 与 Plugin SDK 支持自定义集成与页面
-- 提供 Docker 自托管与 DSUI Cloud 托管两种部署方式
+- 适配器机制连接 Airflow/dbt/PostgreSQL/ClickHouse/S3/DuckDB
+- AI 助手基于适配器暴露的能力跨服务调查问题
+- TypeScript Adapter SDK 与 Plugin SDK 构建自定义集成
+- Agent Skills 可安装到 Claude Code/Cursor 等编码代理
 
 ## 适用场景
 
-- 在一个工作区里管理多个数据服务并查看健康状态
-- 让 AI 助手跨服务排查失败的 DAG 或 dbt 运行
-- 为内部服务构建自定义适配器和插件
+- 在一个工作区里检查失败的 DAG 与 dbt 任务
+- 跨多个数据服务查询表结构和排查服务健康状态
+- 用 Docker Compose 自托管统一数据运维面板
 
 ## 场景标签
 
- · 领域:数据工程/运维工具
+ · 领域:数据工程/基础设施运维
 
 ## 证据(README 行号)
 
-> L7: Connect your data tools and manage them from one place. Explore your infrastructure, run operations, and work across
-> L15: Connect tools through adapters, run service operations, and use the AI assistant to work across your connected stac
-> L29: The AI assistant is a chat inside the workspace.
+> L1: DSUI - The AI-native control plane for your data stack.
+> L17: Connect tools through adapters, run service operations, and use the AI assistant to work across your connected stac
+> L22: DSUI is the one workspace you keep open for the everyday operations across all of them:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `699248bf1be1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2c5af7686fa6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
-**开源 Computer Use Agent：用任意模型自主操控桌面应用**
+**Windows 电脑操作 Agent：自动操控任意桌面应用，可被 Codex/Claude Code 调用**
 
-运行在 Windows 上的桌面操控 AI agent：通过截屏捕获、YOLO 检测 UI 元素、OCR 读取文字（归一化到 [0,1000] 坐标），由 LLM 决策后执行点击/输入/等待，可操控任意 Windows 桌面应用，内置 NIKKE 与鸣潮支持。任务结束后自动复盘并抽取可复用技能存入持久记忆；通过 Web Dashboard 点选配置，无需写代码；支持 QQ 远程下发任务；数据在本机处理（除 AI API 调用外）。以 GitHub Releases 的可执行包分发，也可从源码构建。声明仅供学习研究用途。
+面向 Windows 桌面的 Computer Use Agent：通过截图捕获→YOLO 检测 UI 元素→OCR 读文本→LLM 决策→执行点击/输入的流程操控任意应用，内置 Agent 与桌面服务两种模式，后者通过 CLI 与 Skill 让 Codex / Claude Code 操作同一台 PC。每次任务后自动提取可复用技能存入持久记忆；多层感知（YOLO+OCR+VLM）减少对视觉模型的调用。提供 Windows 安装包、便携 ZIP 与源码构建，Web Dashboard 全程可视化。声明仅供学习研究，遵守法律与游戏服务条款。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多层感知（YOLO+OCR+VLM）降低视觉模型调用成本
+- 多层感知系统（YOLO + OCR + VLM）降低 AI 调用成本
 - 任务后自动提取可复用技能到持久记忆
-- Web Dashboard 全程可视化配置与观测（截屏/元素/推理/动作）
-- 通过 QQ 从手机远程下发任务在本机执行
+- 通过 QQ 聊天远程下发任务到 PC 执行
+- Web Dashboard 展示截图、检测元素、推理与动作
 
 ## 适用场景
 
-- 让 AI agent 自动操作任意 Windows 桌面应用完成任务
-- 通过手机 QQ 远程指挥家里电脑执行任务
-- 观察和学习 agent 操控桌面的完整决策过程
+- 让 Agent 自动操作 Windows 上的 GUI 应用完成重复任务
+- 让 Codex / Claude Code 通过 CLI Skill 操控我的电脑
+- 手机通过 QQ 远程给家里 PC 下发任务
+- 点选式配置模型与 IM，无需写代码
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Open-source Computer Use Agent that works for Any App (GUI or CLI) by Any Model (Vision or Text).**
+> L5: **Open-source Windows Computer Use Agent that works for Any App (GUI or CLI) by Any Model (Vision or Text).**
 > L11: Enikk is an AI agent that watches your screen, understands what it sees, and operates any desktop application — aut
-> L69: 1. **Capture** — Take a screenshot of the target application window
+> L13: Use the built-in agent from the dashboard, or keep Enikk running as a desktop service and let Codex / Claude Code o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `49710307851e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9e7d638cadd9` · [字段定义](../../DATASET.md)*

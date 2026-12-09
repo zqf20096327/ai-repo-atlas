@@ -2,9 +2,9 @@
 
 ⭐ 59 · R · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/themains/rdomains) · [官网](http://themains.github.io/rdomains/) · 组织维护
 
-**R 包：抓取网页内容并对域名进行分类与类别查询**
+**给科研用户提供网站域名内容分类与域名类别查询的 R 包**
 
-以 R 包形式提供域名分类工具集：抓取静态 HTML 后用 piedomains 模型（默认 44 类、基于 mmBERT-base 的 checkpoint）分类当前或存档页面；提供 UT1、Steven Black、Shalla、DMOZ、大学域名等多个域名清单查询与 VirusTotal 厂商标签查询；另可通过 OpenAI/Anthropic 仅凭域名名称推断类别，回复经结构化输出约束到类别词表。统一 18 列结果结构，保留来源与失败原因。模型权重首次使用时从 Hugging Face 下载；面向科研用户做域名内容分类。README 提醒应对标签做独立核验。
+R 包 rdomains 抓取网页静态 HTML 并通过 piedomains 模型对网站内容分类，同时提供多类域名清单查询（UT1、Steven Black、Shalla、DMOZ、大学名录）、VirusTotal 厂商标签查询，以及仅凭域名的 LLM 推断（经 ellmer 接 OpenAI、Anthropic 等）。默认模型为固定的 44 类 checkpoint，基于 mmBERT-base，权重首次使用时从 Hugging Face 下载。所有分类器返回统一的 18 列结果结构，保留原始标签分类体系，支持批量任务中断续跑与缓存。内容分类路径需 Python 环境（reticulate + piedomains≥0.15.0），清单查询与 API 路径无需 Python。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 内容分类基于 44 标签的 piedomains 文本 checkpoint，权重从 Hugging Face 下载并支持离线缓存
-- 多来源域名清单查询（UT1/Steven Black/Shalla/DMOZ/大学名录）保留各自分类体系
-- OpenAI/Anthropic 名称推断经结构化输出约束，支持 batch/parallel/sequential 三种调用模式
-- 所有分类器返回同一 18 列结果结构，保留失败原因与模型标识
+- 内容分类与名单查询、安全厂商报告、LLM 名称推断多源可组合
+- 44 类固定 checkpoint 基于 mmBERT-base，权重可离线缓存
+- 统一 18 列结果结构，保留各来源标签体系并记录失败原因
+- 批量 API 任务可中断后重跑同一调用收集结果，不重复计费
 
 ## 适用场景
 
-- 为一批域名批量获取内容类别标签
-- 查询某域名是否出现在安全或历史分类清单中
-- 获取某日期网页存档的历史类别
-- 用 API 凭域名名称推断类别，不抓取页面
+- 为研究项目批量分类网站内容并留存证据
+- 查询某域名是否出现在广告拦截或大学域名清单中
+- 仅凭域名名称用 LLM 批量推断类别
 
 ## 场景标签
 
-`科研工具` `网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: `rdomains` collects website content and classifies it with
-> L16: |What does this page contain now?|`collect_content()` then `pie_cat()`|Fetched static HTML|
-> L74: The default model is the pinned 44-label
+> L17: |What does this page contain now?|`collect_content()` then `pie_cat()`|Fetched static HTML|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6e9d77ba2838` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `215e47d921c4` · [字段定义](../../DATASET.md)*

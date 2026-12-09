@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · UPL-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
 
-**Oracle AI 数据平台 Workbench 的示例笔记本集合**
+**Oracle AI 数据平台 Workbench 的示例笔记本集：示范数据管道、ML 与 AI 集成**
 
-Oracle 官方维护的 AIDP Workbench 示例笔记本合集，基于 Apache Spark 覆盖数据管道构建、Delta Lake 表操作、Apache Iceberg、多源数据接入（Oracle 生态、BigQuery、Kafka、S3 等）、血缘可视化、Medallion 架构与流式处理等主题，并按教育、金融、零售等 12 个行业提供变体。面向需要在 AIDP Workbench 上构建、管理、部署数据与 AI 方案的数据工程师和数据科学团队，其中包含私有工作区网络连通性验证指南与从 Databricks 迁移的示例。
+Oracle 维护的示例笔记本集合，演示如何使用 Oracle AI Data Platform (AIDP) Workbench 构建数据管道、运行机器学习负载和集成 AI 能力。内容按入门、私有工作区网络连通性、Delta Lake、迁移、数据摄取（多数据库连接器、Kafka、Excel、多云存储）、血缘追踪、转换模式（Medallion 架构、liquid clustering、Iceberg、SCD、流式处理）等类别组织，并提供 12 个行业变体。笔记本需导入 AIDP Workbench 环境运行，依赖用户提供资源。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Oracle 官方维护的 AIDP Workbench 示例笔记本合集，基于 Apache Spar
 
 ## 能力要点
 
-- 覆盖 Delta Lake、Iceberg、UniForm 等表格式操作与 CDC、时间旅行示例
-- 多源数据接入：Oracle 生态、BigQuery、SQL Server、Kafka、S3/ADLS 等连接器示例
-- Medallion 架构与液体聚类示例提供 12 个行业变体
-- 含 V01–V04 四个私有工作区网络连通性用例笔记本
+- 覆盖入门、连通性、Delta Lake、摄取、血缘、转换等类别的笔记本目录
+- 多数据库摄取连接器：Oracle 系、SQL Server、PostgreSQL、BigQuery、Kafka 等，支持 SQL pushdown
+- Medallion 架构与 liquid clustering 提供教育、金融、医疗等 12 个行业变体
+- 通过 DataLineage API 获取并可视化表级与列级血缘，可输出 OpenLineage 事件
 
 ## 适用场景
 
-- 在 AIDP Workbench 上学习 PySpark 与 SQL 数据分析基础
-- 搭建从 Oracle 数据库或云对象存储到湖仓的数据接入管道
-- 参考行业模板实现 Bronze→Silver→Gold 数据转换流程
-- 验证 AIDP 私有工作区与 S3、ADB 等资源的网络连通性
+- 在 AIDP Workbench 上学习构建数据管道和运行 PySpark/SQL 分析
+- 从 Oracle 数据库、S3、ADLS、Kafka 等多种来源摄取数据
+- 从 Databricks 工作区迁移笔记本与文件到 AIDP
+- 排查私有工作区与云存储、数据库之间的网络连通性问题
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:数据工程/云平台示例
 
 ## 证据(README 行号)
 
 > L3: This repository contains a curated collection of sample notebooks demonstrating how to build data pipelines, run mac
-> L17: ├── getting-started/          # Foundational notebooks for new users
+> L22: ## Sample Catalog
+> L9: Oracle AI Data Platform Workbench is a unified, governed workspace for building, managing, and deploying AI and data
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `36eef976cf9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e7ebc79451ce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护
 
-**分析 ML 训练运行并产出本地确定性证据与报告的 Python 库**
+**面向 ML 训练者的训练运行本地分析与报告库**
 
-面向在 Python/Jupyter 中进行模型训练的开发者：读取 notebook 变量或保存的 run JSON，规范化指标、区分训练/验证/测试集，生成确定性的发现、报告与曲线图，不训练模型、不需要追踪服务器。提供三种模式：本地确定性分析、Agent Mode（为外部编码/研究 agent 准备带 ID 的证据并校验其引用）、以及可选的直接 LLM 报告（OpenAI 兼容端点）。附带 CLI 可比较实验与检查回归。Apache-2.0 许可。
+TrainLens 从 Python/Jupyter notebook 或已保存的训练运行中读取指标与训练状态，在本地进行归一化、训练/验证/测试区分并生成确定性发现，可输出报告、绘制训练曲线、比较运行并检查回归阈值。它不训练模型、不需要跟踪服务器。提供三种使用模式：本地确定性分析、面向外部 Agent 的证据上下文构建与引用校验、以及可选的 OpenAI 兼容端点直接 LLM 报告；本地分析与 Agent 模式无需 API key。以 PyPI 包分发，支持 Python 3.11–3.14。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 notebook 变量或 run JSON 生成本地确定性训练分析
-- Agent Mode 为外部 agent（Codex/Claude/Cursor）准备带 ID 证据并校验引用
-- 可选直连 OpenAI 兼容端点生成 LLM 报告
-- CLI 比较实验与回归检查，无需服务器
+- 本地确定性分析无需 API key，不训练模型、不需要跟踪服务器
+- Agent Mode：为外部 Agent 构建带 ID 的证据上下文并校验其引用
+- 可选通过 OpenAI 兼容端点（含 Ollama/vLLM/llama.cpp）生成 LLM 报告
+- 便携 run JSON 支持离线比较实验与回归检查（compare/check 命令）
 
 ## 适用场景
 
-- 训练后排查指标异常，弄清哪里出了问题
-- 为编码/研究 agent 提供可引用的训练证据
-- 比较两次实验并按阈值（如 f1>=0.85）检查回归
+- 在 Jupyter notebook 中直接分析当前训练的指标与曲线
+- 保存 run JSON 后离线比较两个实验或检查是否回归
+- 把训练证据交给外部编码/科研 Agent 生成下一步计划
+- 配置托管或本地 LLM 端点生成训练分析报告
 
 ## 场景标签
 
-`模型评测` `MLOps` · 领域:评测与运维
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: TrainLens analyzes metrics and training state from Python/Jupyter notebooks or saved runs. It produces local, determ
-> L39: 3. **Use the results:** read a report, plot curves, compare runs, or optionally send bounded evidence to an agent o
+> L41: There are three ways to use TrainLens:
+> L45: |**Local analysis**|TrainLens deterministic analyzers|None|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d0718d94285f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e45ced700119` · [字段定义](../../DATASET.md)*

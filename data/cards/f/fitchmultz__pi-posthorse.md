@@ -2,9 +2,9 @@
 
 ⭐ 298 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
-**Pi 编码代理的上下文滚动扩展：无摘要换新窗口**
+**为 Pi 编码 agent 提供无摘要的上下文滚动续接**
 
-为 Pi 编码代理提供不依赖模型自动摘要的上下文滚动机制：会话滚入新上下文窗口时保留任务笔记与完整会话记录，附带恢复记录替代摘要，模型须先恢复笔记再继续工作。提供 new_context、get_context_remaining、notes、history 四个工具，复用 Pi 的 compaction 配置，支持官方 Pi 1.0+ 与 fitchmultz/pi fork。通过 npm 包经 pi install 安装，无网络请求，笔记以明文存储在 .pi/notes/。
+一个 Pi 编码 agent 的扩展包，在长任务上下文窗口将满时滚动到新窗口，不做模型自动生成的工作摘要，改为通过任务笔记与有界恢复记录延续任务状态。向模型提供 new_context、get_context_remaining、notes、history 四个工具，支持检索历史会话（含图片）。依赖官方 Pi 1.0+ 或 fitchmultz/pi fork，需先更新 Pi 再通过 pi install 安装。无独立设置，复用 Pi 的 compaction 配置；过量输入或截断响应仍可能先到达 provider。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 无模型摘要的上下文滚动，保留消息尾段与有界恢复记录
-- notes/history 工具支持笔记读写检索与历史会话搜索（含图片）
-- new_context 工具可请求无保留消息的干净重置
-- 无网络请求，笔记为本地明文文件
+- 无自动摘要的上下文滚动：保留近期消息尾部加有界恢复记录
+- notes/history 工具支持笔记的读写搜索与跨会话历史检索
+- fitchmultz/pi 上 Claude 模型额外写入一行指向任务笔记的记录
+- 本地运行无网络请求，笔记为 .pi/notes/ 下的明文文件
 
 ## 适用场景
 
-- 长时间编码任务中避免自动摘要导致的信息丢失
-- 跨多个上下文窗口维持任务状态
-- 检索早前会话内容（含子代理运行）
+- 长编码任务中让 agent 在多个上下文窗口间延续工作
+- 避免自动摘要丢失细节，用笔记与历史检索恢复任务状态
+- 一次会话试用：pi -e npm:pi-posthorse 临时加载扩展
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # Posthorse
 > L3: Posthorse starts fresh context windows for long Pi tasks without an automatic model-generated summary of the work. O
-> L9: Check the Node.js and Pi requirements before installing. Posthorse supports official Pi and fitchmultz/pi.
+> L14: pi install npm:pi-posthorse
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ad7cc7aba7f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a32c227371e1` · [字段定义](../../DATASET.md)*

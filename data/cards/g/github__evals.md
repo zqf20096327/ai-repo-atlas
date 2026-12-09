@@ -2,9 +2,9 @@
 
 ⭐ 37 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/github/evals) · 组织维护
 
-**为 Copilot 技能/自定义 agent/MCP 工具创建和比较评测的插件**
+**为 Copilot 定制技能/Agent/MCP 工具创建可复现评测的插件**
 
-GitHub 官方维护的 Copilot 定制评测插件，包含六个技能（create/review/improve/run/compare/setup）、三个自动化蓝图、/eval CLI 命令与 Evals Canvas 可视化面板，另附可选的 13 工具 MCP server（默认不注册）。用户将任务转化为评测，运行本地 eval runner，保存结果并在修改后对比两次运行。运行依赖 Node.js、@microsoft/vally-cli、Copilot CLI 与 Git；运行评测会产生 token/credit 费用且需逐次审批。项目为 source available 许可，默认启用遥测，可用环境变量关闭。
+GitHub 官方的 Copilot 定制评测插件，覆盖六项技能：create（生成评测）、review（查看已保存结果）、improve（补充失败用例）、run（执行）、compare（对比两次运行）、setup（配置评测路径），通过 Copilot CLI /eval 命令、VS Code 扩展的 Evals Canvas 或自然语言调用。运行结果保存到项目内 .copilot/evals/results 以便变更后对比；提供可选的 13 工具 MCP server（默认不注册，仅支持 MCP 协议修订版 2026-07-28）。依赖 Node.js 24/22、@microsoft/vally-cli、Copilot CLI 与 Git，基于 Microsoft Vally 评测引擎。采用 GitHub Limited Use Source License 源码可用许可，预览阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitHub 官方维护的 Copilot 定制评测插件，包含六个技能（create/
 
 ## 能力要点
 
-- 六个自然语言可调用技能覆盖创建、审查、改进、运行、比较、设置
-- 可选 13 工具 MCP server（协议版本 2026-07-28）供其他应用接入
-- 保存的评测结果写入项目本地 .copilot/evals/results
-- 运行与审批分离：每次 eval 运行需确认执行效果与 token/credit 成本
+- 六项评测技能与 /eval 命令，支持自然语言跨 Plugin 主机调用
+- 保存评测结果并支持变更后对比（/eval compare）
+- 可选 13 工具 MCP server（copilot-evals），需客户端固定协议修订版 2026-07-28
+- 运行前披露执行影响与 token/credit 成本的多轮审批机制
 
 ## 适用场景
 
-- 为自定义 Copilot agent 建立可重复的评测用例
-- 修改技能后对比新旧两次运行结果
-- 通过 MCP 将 Evals 工具接入其他应用
+- 为自己的 Copilot skill 或自定义 agent 建立可重复的评测
+- 修改技能后对比新旧评测结果验证改动
+- 通过 MCP 让其他应用调用评测工具
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ GitHub 官方维护的 Copilot 定制评测插件，包含六个技能（create/
 ## 证据(README 行号)
 
 > L3: Create, run and compare tests for your GitHub Copilot skills, custom agents and
-> L4: MCP tools. Turn a task into an eval, check the output, and keep the result to
 > L11: |Six skills|`create`, `review`, `improve`, `run`, `compare` and `setup` (model-invocable in natural language across
+> L129: |GitHub Copilot CLI|1.0.85|Native custom-agent and MCP execution|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f8d0209b42ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `01a6cffa8a3f` · [字段定义](../../DATASET.md)*

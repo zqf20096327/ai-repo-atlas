@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/JamesTwallin/GridSeis) · 个人维护
 
-**用 FFT 分析电网频率数据预测碳排放强度的机器学习项目**
+**从电网频率数据预测碳强度的分析项目与 ESP32 硬件仪表**
 
-研究型项目，验证英国电网频率数据中蕴含碳排放强度信息：以 1 秒分辨率的电网频率数据为唯一输入，按 30 分钟分块做 FFT 分解提取频率特征，再用滚动窗口（1h/3h/6h）构造衍生特征，训练 XGBoost 回归模型预测碳强度，不依赖发电结构数据。数据覆盖 2023 年 7 月至 2024 年 12 月，另设 2024 年 12 月后的验证集评估泛化。提供 conda 环境创建与 pip 依赖安装方式，运行两个 Python 脚本完成绘图与建模。
+基于 NESO 公开的英国电网一秒频率记录，围绕频率与发电结构的关系构建三部分内容：频率行为入门文档、碳强度预测模型分析报告（九页 digest），以及名为 weather house 的硬件仪表——ESP32-S3 通过 20 cm 导线感应 50 Hz 市电场，每秒测频、每 5 分钟生成频谱，由 TensorFlow Lite Micro 在片上运行 13 频段输入的小型神经网络，驱动舵机指示电网清洁程度，全程离线。代码以 Python 脚本组织，固件用 PlatformIO 构建，训练环境独立，数据集全部公开。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 仅以电网频率数据为输入预测碳排放强度，无需发电结构数据
-- FFT 分解 + 滚动窗口特征 + XGBoost 回归的完整流程
-- 使用 2024 年 12 月之后的时间外验证集评估泛化能力
+- ESP32-S3 片上运行 TensorFlow Lite Micro 网络，完全离线推理
+- 基于五年 NESO 数据训练，在未见年份上匹配度 0.74
+- 数据集、入门文档与分析报告全部随仓库公开
+- 固件含 3D 打印外壳、接线与重训练工具
 
 ## 适用场景
 
-- 在缺少发电结构数据的地区估算电网碳排放强度
-- 研究电网频率特征与碳强度的关系
-- 为离线智能设备择时用电提供碳强度信号参考
+- 自制一个离线的电网碳强度指示仪表
+- 复现频率信号预测碳强度的模型实验
+- 学习电网频率与发电结构的关系分析
 
 ## 场景标签
 
@@ -36,8 +37,10 @@
 
 ## 证据(README 行号)
 
-> L5: "GridSeis" uses FFT analysis and machine learning to predict carbon intensity through 1d grid frequency data alone. 
-> L44: 5. Training an XGBoost model to predict carbon intensity
+> L13: 3. **The weather house**: a plug-in gauge that listens to the mains hum on a short wire and runs a small
+> L24: last half hour into a spectrum. A small network, trained on five years of NESO data and run on the chip
+> L25: with TensorFlow Lite Micro, reads 13 bands of that spectrum, each compared with the board's own last seven
+> L86: GridSeis began in 2025 as an XGBoost model predicting carbon intensity from 30-minute spectra of the
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4988021b9c4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `320c949d521a` · [字段定义](../../DATASET.md)*

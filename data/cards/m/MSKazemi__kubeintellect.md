@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
-**面向 Kubernetes 运维的 AI SRE：自然语言诊断与审批后修复**
+**面向 Kubernetes 运维人员的对话式 AI SRE 助手**
 
-LLM 编排的多 agent 框架，用自然语言对 Kubernetes 集群做根因分析与操作：协调器将问题分发给 pod、metrics、logs、events 子 agent，实时查询 kubectl、Prometheus（PromQL）、Loki（LogQL）并关联证据回答。所有变更操作（scale/restart/delete）暂停等待人工审批，配 RBAC（admin/operator/readonly），自动变更默认 A1 需显式 allowlist。需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+；仓库含 v1–v4 四代实现，v4 为当前支持线。
+开源的 LLM 多智能体框架，将自然语言问题分发给子代理实时查询 kubectl、Prometheus（PromQL）与 Loki（LogQL），关联证据后给出根因解释；所有变更类操作（扩缩容/重启/删除）在执行前暂停等待人工批准，并带 RBAC（admin/operator/readonly）。需 OpenAI 或 Azure OpenAI API key 及 Python 3.12+，提供 Docker 镜像、PyPI 包与 Snap 包。仓库含 v1–v4 四代架构，v4 为当前支持版本。自述为年轻项目，API 跨版本有变动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LLM 编排的多 agent 框架，用自然语言对 Kubernetes 集群做根因分
 
 ## 能力要点
 
-- 多 agent 关联 kubectl 状态、Prometheus 指标与 Loki 日志输出根因
-- 破坏性操作强制人工审批门 + RBAC 三级角色
-- Docker 镜像带 sigstore 签名证明与 SBOM，PyPI 与 Snap 可安装
-- 仓库保留 v1–v4 四代架构谱系，各代独立 README 与文档
+- 多代理协作查询 kubectl/Prometheus/Loki 并关联证据给出根因
+- 变更操作强制人工批准门 + RBAC，自治等级默认封顶 A1
+- 自托管部署，Docker 镜像带 sigstore 签名证明与 SBOM
+- init 向导可部署故障 pod 场景供练习
 
 ## 适用场景
 
-- 故障响应时用自然语言问 pod 崩溃原因并拿到关联证据
-- 以对话方式巡检集群状态、重启计数与 PromQL/LogQL 结果
-- 在审批门控制下执行扩缩容、重启、删除等集群操作
-- 用 init 向导部署故障场景练习 RCA
+- 故障响应时用自然语言排查 pod 崩溃循环的根因
+- 以对话方式探索集群状态、重启计数与资源压力
+- 在人工批准门控下执行扩缩容/重启/删除操作
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ LLM 编排的多 agent 框架，用自然语言对 Kubernetes 集群做根因分
 ## 证据(README 行号)
 
 > L32: KubeIntellect is an open-source, LLM-orchestrated multi-agent framework — **the human-governed AI SRE for Kubernete
+> L44: - **KubeIntellect is an open-source framework for conversational, natural-language Kubernetes operations** — root-c
 > L45: - **It is for** platform engineers, DevOps engineers, SREs, and Kubernetes operators who want to troubleshoot and m
-> L48: - **It is different from read-only AI diagnostics tools** because it can also *act* — scale, restart, delete — but 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `716ca74e45ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f5a942116143` · [字段定义](../../DATASET.md)*

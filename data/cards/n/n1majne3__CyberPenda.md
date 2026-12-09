@@ -2,9 +2,9 @@
 
 ⭐ 55 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/n1majne3/CyberPenda) · [官网](https://cyberpenda-demo.vercel.app) · 个人维护
 
-**本地优先的授权渗透测试 agent 工作区：红队可用**
+**自托管渗透测试 agent：本地控制面+沙箱工具执行**
 
-面向授权渗透测试场景的本地 agent 平台，由 Go 守护进程（pentestd，SQLite 存储 + Runtime Harness）、React 仪表盘和 Codex / Claude Code / Pi 三种运行时插件组成。核心机制包括项目范围控制、审批流程、Goal/Step/Fact Blackboard 状态板，以及默认在沙箱容器（Docker/Podman）中执行工具而非经守护进程代理；宿主 runner 需显式启用。数据默认留在本机。README 提供 make dev、make build、Docker Compose 三种运行路径，并列出 TSecBench v1 榜单成绩与 Hosted 评测镜像构建方式。
+面向授权渗透测试的自托管 agent 工作区，由 Go 守护进程（pentestd，SQLite 存储）、React 仪表盘和 Codex/Claude Code/Pi 三种运行时插件组成。关键机制包括项目级 scope 与审批、Goal/Step/Fact Blackboard 结构化记录、Docker/Podman 沙箱 runner（工具在沙箱内执行而非经守护进程代理）与显式 opt-in 的 host runner。数据默认留在本机，支持 macOS/Linux/Windows 源码构建与 Docker Compose 部署，附 TSecBench Hosted 评测镜像构建流程。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Go 守护进程 + React 仪表盘 + 可插拔运行时（Codex/Claude Code/Pi）的架构
-- 项目范围（scope）与审批（approvals）作为一等概念，沙箱 runner 默认隔离工具执行
-- Goal/Step/Fact Blackboard 状态板与持久化 Receipts
-- 提供 TSecBench Hosted Mode 镜像与多模型槽位（Pi 附加模型 1-3）配置
+- 支持 Codex、Claude Code、Pi 三种声明式运行时插件
+- 沙箱 runner（Docker/Podman）隔离运行时主目录、工作目录与进程环境
+- Goal/Step/Fact Blackboard 与带 Receipt 的 FGS 更新机制
+- 项目 scope 与审批作为一等产品概念，数据默认存于本地 SQLite
 
 ## 适用场景
 
-- 红队/AppSec 工程师在本机管理有范围约束的渗透测试会话
-- 团队已有 Codex/Claude Code/Pi 使用习惯，需要可审计的测试工作区
-- 不希望把目标凭据和浏览器会话发送到云端 agent 浏览器的场景
-- 以 Docker Compose 部署带鉴权的本地控制平面
+- 红队/AppSec 工程师在本机运行有 scope 约束的渗透测试会话
+- 已使用 Codex/Claude Code/Pi 的团队需要带审批的渗透 agent 会话
+- 不希望目标凭据与浏览器会话发送到云端 agent 的场景
 
 ## 场景标签
 
-`编码 Agent` `网络安全` `模型评测` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: **Local-first pentest agent** for **authorized** testing: a Go control plane, React dashboard, and Codex / Claude Co
-> L28: - Teams already using **Codex, Claude Code, or Pi** and needing scoped pentest sessions
+> L5: **Self-hosted pentest agent** for **authorized** testing: a Go control plane, React dashboard, and Codex / Claude Co
 > L44: |`pentestd`|Local HTTP daemon: SQLite store, Runtime Harness, FGS receiver, embedded UI|
+> L50: |Runtime plugins|Declarative adapters (Codex, Claude Code, Pi, fake)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `71ee174f3624` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4dd1fa44269a` · [字段定义](../../DATASET.md)*

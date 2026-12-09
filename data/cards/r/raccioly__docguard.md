@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
-**AI 辅助开发中文档漂移检测与规范校验 CLI**
+**AI 辅助开发中规范文档的校验与漂移检测 CLI**
 
-面向规范驱动开发（CDD）的文档强制层 CLI：以文档为唯一事实源，将文档声明与代码比对，检测漂移并按 mechanical/agent 两类标注修复方式——机械性修复由 `fix --write` 自动完成，需判断的重写以提示词交给编码 agent。提供 28 个命令、CDD 完整度评分、evidence 声明校验，分发形式覆盖 npm/PyPI/Docker（MCP server）/GitHub Action/Homebrew，并作为 GitHub Spec Kit 社区扩展集成。MIT 许可，核心为 Node.js 实现。
+DocGuard 实现规范驱动开发（CDD）的文档执行层：读取项目文档并与代码比对，检测漂移、校验 Spec Kit 生成的 spec/plan/tasks 结构，按机械修复与需 Agent 判断的修复两类标注问题，并为 Agent 生成修复提示。分发形态包括 npm 包、PyPI 包装器（需 Node.js 18+）、GHCR 容器镜像的 MCP 服务器、GitHub Action、pre-commit 钩子、Homebrew 与 GitLab CI 组件。检查是确定性的；未声明的语句标记为 unchecked。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- diagnose→agent 修复→guard 校验的 AI 循环，每条失败转为修复提示词
+- diagnose→Agent 修复→guard 验证的文档修复循环，失败转为修复提示
 - 机械漂移由 fix --write 确定性自动修复，无需 AI
-- MCP server 只读运行于 Docker 容器，stdio 传输
-- Spec Kit 扩展：校验 spec.md/plan.md/tasks.md 的结构与 ID 追溯
+- 作为 GitHub Spec Kit 官方社区扩展，校验 spec.md/plan.md/tasks.md 与 FR/SC/T ID
+- 提供 MCP 服务器（只读、stdio 传输）与 pre-commit/GitLab CI/Homebrew 等多种集成
 
 ## 适用场景
 
-- CI 中拦截文档与代码不一致的合并
-- 让编码 agent 按 diagnose 输出的提示词自动修文档
-- Spec Kit 项目中逐步校验规格与任务文档质量
+- CI 中强制校验规范文档质量并阻断漂移合入
+- 让编码 Agent 按 diagnose 输出的提示修复文档
+- 管理 Spec Kit 项目从 specify 到 implement 各阶段的文档结构
+- 审计 AWS AI-DLC 工作区中的可追溯性缺口
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: > **The enforcement layer for Spec-Driven Development.**
 > L38: DocGuard enforces **Canonical-Driven Development (CDD)**. In CDD, the documentation is the source of truth, not an 
 > L130: - **MCP** (Claude, Cursor, any MCP client) — `claude mcp add docguard -- npx -y docguard-cli mcp`; read-only tools
+> L146: diagnose  →  AI reads prompts  →  AI fixes docs  →  guard verifies
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cbc0a7ede4ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f7f9706ec96b` · [字段定义](../../DATASET.md)*

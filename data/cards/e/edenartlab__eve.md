@@ -2,15 +2,15 @@
 
 ⭐ 32 · Python · 推送 2026-11-12 · [GitHub](https://github.com/edenartlab/eve) · [官网](https://www.eden.art/) · 组织维护
 
-**Eden 自主数字艺术家 agent 平台的核心代码库**
+**供开发者构建自主数字艺术家式创意 AI 助手的平台**
 
-Eden.art 的核心仓库，为构建自主数字艺术家提供基础：agent 通过自然语言对话理解、生成与迭代视觉内容，底层组合 ComfyUI、Stable Diffusion 等开源 AI 工具。仓库包含 Agent Deploy Wiki、基于 Docker Compose 的本地 FalkorDB 启动方式、以及工具定价体系——工具价格仅存于其 api.yaml 的 cost_estimate 字段，CI 通过 make price-check 与 eve tool price-sync 保持仓库与生产数据库一致。当前处于活跃开发中，README 提示频繁变更。
+Eden.art 创意 AI 助手的代码库：支持构建能通过自然对话理解、生成并迭代视觉内容的自主数字艺术家。核心机制是围绕工具组织 agent 能力——工具价格集中在各工具 api.yaml 的 cost_estimate 字段，通过 make price/price-check 命令与数据库同步校验；工具分布在 eve、workflows、private_workflows 三个仓库。部署依赖 Modal，数据库使用 FalkorDB（本地可通过 Docker Compose 启动，默认关闭认证）。仓库处于活跃开发中，声明会频繁变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Eden.art 的核心仓库，为构建自主数字艺术家提供基础：agent �
 
 ## 能力要点
 
-- 构建可通过自然语言对话创作视觉内容的自主 agent
-- 与 ComfyUI 节点套件与工作流仓库配套的工具生态
-- 工具定价集中在 api.yaml 的 cost_estimate 字段，CI 校验仓库与生产库一致
-- 本地 FalkorDB 通过 docker compose 启动（默认端口 6380，含 Web UI）
+- 以自然对话驱动视觉内容生成与迭代的自主 agent 基础
+- 工具价格单点定义于 api.yaml 的 cost_estimate 字段
+- 提供 make price-check 校验仓库与数据库价格一致性
+- 本地 FalkorDB 可通过 docker compose 一键启动
 
 ## 适用场景
 
-- 基于开源 AI 工具构建自主数字艺术家
-- 向 Eden 生态贡献 ComfyUI 工作流供 agent 使用
-- 管理与同步 agent 工具的调用定价
+- 构建可定制、可部署的自主数字艺术家 agent
+- 向 Eden 生态贡献 ComfyUI 工作流与工具
+- 管理 agent 工具的定价并与生产数据库同步
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `2813b1d6a45d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `719c2d25e410` · [字段定义](../../DATASET.md)*

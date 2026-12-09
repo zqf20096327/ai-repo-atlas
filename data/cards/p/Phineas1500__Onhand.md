@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Phineas1500/Onhand) · [官网](https://useonhand.com) · 个人维护
 
-**浏览器扩展 AI 阅读助手：在当前页面上高亮定位答案**
+**浏览器 AI 阅读助手：在当前网页/PDF 上定位并高亮答案**
 
-面向学习与研究场景的浏览器扩展，以侧边栏为界面，让用户就当前打开的网页、PDF 或文件提问，答案由扩展在页面上定位、滚动、高亮并作上下文解释，会话可保存与回放。运行时完全托管在扩展内，含 30 余个浏览器工具（内容提取、PDF 检索、标注、截图、页面交互等）。认证支持免费通道（日用量上限）、OpenAI Codex 登录或自有 provider API key；语音模式需 Realtime API 权限。开发需 Node.js 22+，从 Chrome/Firefox/Edge 商店安装或以未打包方式加载。
+面向学习与研究场景的浏览器扩展：用户从侧边栏针对当前打开的网页、PDF 或论文提问，助手定位相关位置、滚动、高亮并在上下文中解释，支持保存会话并在之后重放。运行时完全位于扩展内，提供 Onhand Free 免费通道（托管 Worker 转发至 OpenAI，含每日用量上限）、OpenAI Codex OAuth 登录以及自带 API key（OpenAI/Anthropic/Gemini/OpenRouter）三种认证方式，另支持语音模式与 38 项浏览器工具（内容抽取、PDF 检索、高亮、标注、截图等）。安装方式为商店安装或 npm 构建后加载未打包扩展。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 页内定位答案：滚动到相关位置、高亮并作上下文解释
-- 30+ 浏览器工具覆盖内容提取、PDF 检索、标注与页面交互
-- 三种认证方式：Onhand Free（日限额）、OpenAI Codex 登录、provider API key
-- 会话以 IndexedDB 工件形式保存，可回放与恢复
+- 对当前页面/PDF 提问并定位、高亮、滚动到答案原文
+- 三种认证模式：Onhand Free 免费通道、OpenAI Codex 登录、Provider API key
+- 38 项浏览器运行时工具：PDF 检索、引用定位、高亮标注、状态捕获与恢复
+- 语音模式（GPT-Live 1.1）与诊断数据脱敏机制
 
 ## 适用场景
 
-- 读 PDF 或论文时提问并直接在原文看到答案高亮
-- 复习时让 AI 对正在读的材料出题测验
-- 跨标签页做多来源资料研读并保存会话
+- 阅读论文时对当前 PDF 提问并让 AI 高亮对应段落
+- 制作带页面标注的复习/重放会话
+- 不想上传文件、直接在浏览器内阅读研究资料时提问
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`文档问答` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Onhand is a contextual AI assistant for learning and research. The goal is to help users understand what is already 
+> L12: - invoke Onhand from the browser extension side panel
 > L14: - have Onhand point to the relevant place, scroll to it, highlight it, and explain it in context
-> L30: Onhand now uses the browser extension as its runtime:
+> L75: - Provider API-key mode calls the selected provider directly from the extension runtime. Supported providers includ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `84446c902430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `30028be36799` · [字段定义](../../DATASET.md)*

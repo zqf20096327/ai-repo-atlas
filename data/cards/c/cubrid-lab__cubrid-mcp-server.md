@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
 
-**让 LLM 通过 MCP 检查 CUBRID 数据库并执行只读查询的服务器**
+**面向 CUBRID 数据库的 MCP 服务器，让 LLM 检查 schema 并执行只读查询**
 
-面向 CUBRID 数据库的 MCP 服务器：向 MCP 客户端暴露 12 个工具，覆盖表名列表、模式定义、索引、执行计划、行数统计与只读 SQL 执行，另以只读 Resources 暴露模式元数据与主题指南，并提供若干 Prompt 模板。默认启用 SQL 白名单强制只读，写入需显式 opt-in 且仅限单条 DML；要求外部已运行的 CUBRID 10.2–11.4 broker。通过 PyPI（uvx/pipx）或源码运行，附 Claude Desktop、Claude Code、Cursor 配置示例。
+基于 Python/pycubrid 与 FastMCP 实现的 Model Context Protocol 服务器，为 CUBRID 数据库提供 11 个只读工具（表名列举、schema 元数据、索引、执行计划、行数统计等）与只读 MCP Resources；默认启用 SQL 白名单强制只读，写操作需通过环境变量显式开启且仅限单条 DML。支持多连接配置、审计日志与输出截断参数，可通过 uvx/pipx 从 PyPI 运行或从源码安装，并提供 Claude Desktop、Claude Code、Cursor 的 MCP 配置示例。要求 Python 3.11+ 与外部运行的 CUBRID 10.2–11.4 broker。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 12 个 MCP 工具：模式检查、执行计划、行数统计与只读 SQL
-- 只读 SQL 白名单（SELECT/SHOW/DESC/WITH），多语句与写操作默认拒绝
-- opt-in 写模式仅注册单条 DML 的 execute_write，DDL 不支持
-- 多连接支持：同一进程服务多个 CUBRID 数据库，独立只读开关
+- 11 个只读工具 + 只读 MCP Resources（schema/指南）
+- 默认只读：SQL 白名单限制 SELECT/SHOW/DESC/WITH
+- 可选写模式仅注册单条 INSERT/UPDATE/DELETE 工具
+- 支持同一进程配置多个 CUBRID 连接并独立开关只读
 
 ## 适用场景
 
-- 让 Claude Desktop / Cursor 等客户端安全探索 CUBRID 库结构
-- 以只读账号让 LLM 回答数据问题并生成 SQL
-- 从 MySQL 迁移到 CUBRID 时转换查询语法
-- LLM 会话中审计每条执行的语句
+- 让支持 MCP 的客户端检查 CUBRID 数据库 schema 并执行只读查询
+- 用执行计划工具分析 SELECT 查询的运行方式
+- 为多套 CUBRID 数据库提供统一的 LLM 接入通道
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L8: A Model Context Protocol server for CUBRID, enabling LLMs to safely inspect schemas and execute read-only queries vi
-> L26: |`all_table_names`|List every user table in the database|
-> L35: |`execute_query`|Run read-only SQL with automatic output truncation|
+> L226: The server is **read-only by default**. A code-level SQL whitelist allows only `SELECT`, `SHOW`, `DESC`, `DESCRIBE
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fce62c978a43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f6fe6d809aee` · [字段定义](../../DATASET.md)*

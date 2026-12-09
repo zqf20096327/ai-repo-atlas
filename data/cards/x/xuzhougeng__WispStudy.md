@@ -2,15 +2,15 @@
 
 ⭐ 70 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://citebox.app/) · 个人维护 · 中文 README
 
-**本地优先的文献管理与 AI 辅助阅读写作桌面应用**
+**本地优先的文献管理与阅读工具，集成 AI 筛选与问答**
 
-面向科研人员的本地优先文献工具：将文献收集、检索导入、筛选、精读与写作整合在一个 Rust + GPUI 原生桌面应用中，支持 PubMed/Europe PMC/Crossref/arXiv 查询保存与批量导入、Zotero 数据库导入、引文图谱、BibTeX/RIS/EndNote 等格式互转。AI 侧提供文献筛选建议（附原文引证）、对整个文库或单篇提问并给出可点击跳转的页码引用、翻译、以及按章节辅助或代写稿件并导出带批注/修订的 Word。需在设置中配置模型服务商，数据与 PDF 均存本地，MIT 许可，处于 Alpha 阶段。
+用 Rust + GPUI 原生绘制的本地文献库：支持从 PubMed、Europe PMC、Crossref、arXiv 保存检索并批量导入，按 DOI/PMID/标题去重，导入 Zotero 记录与 PDF；每个文献库为独立文件夹，无账号无云端。AI 部分：助手逐篇阅读并给出带原文证据的筛选建议，支持对整个库或单篇提问、引用可点击定位到 PDF 页码与高亮句子、写作页分节生成与批注式修改，并记录每段作者与 AI 使用声明。需在设置中配置模型提供商（Claude API、OpenAI 兼容端点或 OpenAI Responses）。当前为 Alpha 阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地优先：无账号无云，每个文库为独立文件夹，可整体备份或复制
-- 筛选助手给出纳入建议、理由与逐字引用的原文证据，最终由用户确认
-- 回答中的 [P3 p.5] 引用可点击，PDF 打开到对应页并高亮引文
-- 纯 Rust/GPUI 绘制界面，无 WebView/Electron，PDF 由 hayro 纯 Rust 渲染
+- 本地优先：无账号无云端，每个文献库是一个独立文件夹
+- 筛选建议附原文逐字引用证据，收录与否由用户确认
+- 回答中的 [P3 p.5] 引用可点击打开 PDF 对应页并高亮
+- 写作页支持分节写作、批注式修改、CRediT 与 AI 使用声明导出
 
 ## 适用场景
 
-- 批量导入检索结果并让 AI 协助初筛文献，自己做最终纳入决定
-- 向整个文库提问并点开引用核对原文
-- 按章节撰写论文，引用库内文献并导出带回批注的 Word 稿
-- 团队通过共享文件夹或 wisp serve 协同维护同一文库与稿件
+- 批量导入检索结果并让助手辅助筛选文献
+- 对整个文献库提问并溯源到 PDF 原文页码
+- 分节撰写论文并带引用插入文献库中的句子
+- 多人协作维护同一文献库并同步稿件修改
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  A local-first literature library: collect, screen and read papers, and ask your library questions.
+> L32: **🔒 Local-first: the papers are yours.** No account, no cloud. Each library is its own folder under the data direct
 > L34: **🐋 Import broadly first, then let the assistant help you screen.** Save search queries for PubMed, Europe PMC, Cro
 > L100: Asking, the library wizard, screening, translation and the model's sectioning on the Writing page need a model pro
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3ff456ca029e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `82db0a24cc20` · [字段定义](../../DATASET.md)*

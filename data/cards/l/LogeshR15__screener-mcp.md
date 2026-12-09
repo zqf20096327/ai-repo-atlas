@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
 
-**给 Claude 接入印度股市数据的 MCP 服务器（Screener.in/NSE/MCX）**
+**把 Claude 接入印度股票数据的 MCP 服务器**
 
-面向 Claude Code/Claude Desktop 及任意 MCP 客户端的 Model Context Protocol 服务器：抓取并标准化 Screener.in、NSE、MCX 数据，提供 30 个工具覆盖公司财务、股票筛选（含技术条件）、相对估值、护城河信号、分析师预期、NSE 公告与大宗交易、本地持仓跟踪；[ai] 扩展加入本地 RAG 管道用于年报与业绩电话会问答（依赖 pdfplumber/chromadb/sentence-transformers，约 1–2GB）。数据分析与解读由 Claude 完成，服务器只供数据。基本面筛选需免费 Screener.in 登录，其余多数工具免登录。通过 uvx/pip 安装，也支持 Docker 与 HTTP 远程部署。
+一个 MCP 服务器，连接 Claude（Claude Code、Claude Desktop 或任意 MCP 客户端）与印度股票数据源（Screener.in、NSE、MCX），提供 30 个工具：公司财务与股东结构查询、带技术条款的选股筛选、估值与分析师预期、年报与业绩电话会的本地 RAG 文档问答、NSE 公告与大宗交易、本地持仓跟踪。基础安装覆盖公司研究与筛选，[ai] extra 增加 pdfplumber/chromadb/sentence-transformers（约 1–2GB）以启用文档分析；基本面筛选需免费 Screener.in 登录。通过 uvx 或 pip 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 30 个工具：公司研究、筛选、估值、公告、组合跟踪
-- [ai] 扩展提供年报/电话会本地 RAG 问答
-- 统一响应信封，部分或降级数据显式标注
-- 支持 Claude Code、Claude Desktop 与任意 MCP 客户端，stdio/HTTP/Docker 部署
+- 30 个 MCP 工具，统一响应格式标示部分/降级数据
+- 年报与业绩电话会的本地 RAG 问答管线（[ai] extra）
+- 预置主题筛选与技术条款筛选（52 周、RSI、DMA、量能）
+- 本地私有持仓跟踪器与实时盈亏
 
 ## 适用场景
 
-- 让 Claude 用实时数据比较印度上市公司财务与估值
-- 按基本面与技术条件筛选 NSE 股票并排查红旗信号
-- 对年报和业绩电话会做问答式研究
-- 本地跟踪持仓并查看实时盈亏
+- 用自然语言对比多只印度股票的关键财务指标
+- 按低负债高 ROCE 等条件筛选印度股票
+- 对年报/电话会记录提问做个股研究
+- 本地记录持仓与保存研究笔记
 
 ## 场景标签
 
-`金融量化` `RAG` · 领域:知识与检索
+`文档问答` `金融量化` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: An MCP (Model Context Protocol) server that gives Claude live access to Screener.in, NSE, and MCX data — turning Cla
-> L12: `screener-mcp` connects Claude (Claude Code, Claude Desktop, or any MCP client) to Indian equity data: company fina
-> L100: `screener-mcp` fetches and normalizes the data; Claude does the analysis and explains it in plain language.
+> L74: Speaks MCP protocol **2026-07-28** (built on the v2 Python SDK) and still serves clients on 2025-11-25 and earlier.
+> L104: `screener-mcp` fetches and normalizes the data; Claude does the analysis and explains it in plain language.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `4dc6c7241fac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `af9b9098a2d8` · [字段定义](../../DATASET.md)*

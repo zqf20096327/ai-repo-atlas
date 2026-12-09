@@ -1,10 +1,10 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 个人维护
 
-**给开发者的本地任务助手：编排 12 个编码 agent 协作**
+**本地任务助手：编排 12 种编码 agent CLI 组队协作**
 
-一个本地运行的任务助手桌面应用（macOS/Windows/Linux，手机浏览器可开），把用户已安装的编码 agent CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code 及 OpenCode、Goose、Cline、OpenHands、Pi 五个开源 agent）组成团队。主 agent 按问题从模板挑选或设计团队；支持 roundtable/parallel/relay 对话模式、@mentions、git worktree 隔离编辑、每聊天权限分级、自动化触发（定时/事件/webhook）、项目拆分子任务、自有浏览器与邮件/日历工具（经一个 MCP server）、以及 Render/Neon 一键云发布。
+一个运行在本机的任务助手应用，将用户已有的编码 agent CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code 及 OpenCode、Goose 等 5 个开源 agent）组成团队，由 lead agent 为每个问题挑选或设计团队与轮次规则；以用户自己的登录与 API key 运行各 CLI，将消息流转给各成员并汇入单一聊天流。支持 roundtable/parallel/relay 对话模式、git worktree 隔离编辑、权限与审批、定时/事件自动化、自带浏览器/邮件/日历工具、会议转写与云端发布。提供 macOS/Windows/Linux 桌面应用及 GitHub Codespaces 免安装试用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持 12 个编码 agent CLI 混编一个团队，使用各自的登录、工具与会话
-- 主 agent 为每个问题挑选或设计团队（角色、模型、轮次顺序）
-- parallel 模式下各 agent 在独立 git worktree 工作，回复展示文件 diff
-- 支持定时/事件/webhook 触发的自动化与跨天目标跟踪
+- lead agent 按问题自动挑选/设计 agent 团队（角色、模型、轮次顺序）
+- 12 种编码 agent CLI 混编于一队，使用用户自己的登录与工具
+- parallel 模式下每个 agent 在独立 git worktree 工作，diff 呈现改动
+- 自动化支持定时、事件（邮件/PR/CI 失败/文件）与 webhook 触发
 
 ## 适用场景
 
-- 让多个 agent 并行修复同一个 bug 再挑选最佳 diff
-- 把客户访谈附件转成 PRD 或把银行对账单与现金账做三路核对
-- 为监控告警 webhook 自动开聊天并定位原因
-- 用自建 vLLM 上的模型跑合同审阅流程
+- 让多个 agent 并行修同一个 bug，比较各方案 diff 后择一采用
+- 把客户访谈、财报对账、竞品页面等材料交给 agent 团队接力处理成文档
+- 设定自动化在每天固定时间或事件发生时驱动 agent 团队执行任务
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: Harness Relay in 83 seconds: a task assistant whose members are the AI CLIs you use. The lead agent designs a team 
+> L13: A local task assistant: the real **Claude Code, Codex, Grok, Cursor, Antigravity, Copilot and Muse Code** CLIs, and
 > L15: For each question, a lead agent picks the team from your templates (or adapts one, or designs a new one); the team 
-> L38: - **Twelve coding agents, one task assistant**: the CLIs you already have, with their own tools, sessions and sign-
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `53e84b686389` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e067d47e26c5` · [字段定义](../../DATASET.md)*

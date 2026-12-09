@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/justinjjlee/NHL-Analytics) · 个人维护
 
-**NHL 冰球数据端到端分析平台与公开数据湖仓**
+**NHL 冰球数据的端到端分析平台与公开数据湖仓**
 
-端到端体育分析平台 Rinklytics：从 NHL API 采集并清洗数据，构建覆盖 2013–2026 赛季的公开数据湖仓（比分、博彩赔率、球员出场、逐事件与身体冲撞序列），在 Databricks 上做分布式处理与建模（PyTorch 状态空间模型、Kalman 滤波、生存分析），并通过 Hugging Face Spaces 上的 Streamlit 应用可视化。本地可用 uv 安装依赖运行，或以 Docker 容器在 1901 端口运行。深度文章发布于 Medium。
+围绕 NHL 数据构建的分析平台：通过 GitHub Actions 定时抓取 NHL API，清洗后以 Parquet 同步至 Hugging Face Datasets，形成 2013–2026+ 多赛季面板数据集（比分、赔率、逐回合事件等）；在 Databricks 上运行分布式 ML 管线，训练 PyTorch 状态空间模型与 Kalman 滤波，并以 Streamlit 仪表盘在 Hugging Face Spaces 上流式展示。技术栈含 Python 3.13、Julia、DuckDB；分析文章发布于 Substack。支持本地运行（uv/pip 依赖安装或 Docker 容器，端口 1901）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 2013–2026 赛季的多季面板数据集，托管于 Hugging Face Datasets
-- GitHub Actions 每日自动采集 NHL API 并同步 Parquet 数据
-- PyTorch 状态空间模型与 Kalman 滤波分析身体冲撞的动量效应
-- Streamlit 交互式仪表盘，本地原生或 Docker 两种运行方式
+- GitHub Actions 每日自动抓取 NHL API 并同步 Parquet 至 Hugging Face
+- 公开湖仓数据集覆盖比分、博彩赔率、逐回合事件与身体冲撞序列（2013–2026+）
+- PyTorch 状态空间模型与 Kalman 滤波建模 momentum 效应
+- Streamlit 仪表盘提供预编译数据集或流式数据两种运行方式
 
 ## 适用场景
 
-- 研究 NHL 球队战术、球员生涯与博彩市场效率
-- 直接复用公开清洗后的 NHL 多季面板数据集
-- 本地运行或以 Docker 部署冰球数据仪表盘
+- 研究冰球比赛战术行为与身体冲撞的 momentum 效应
+- 分析球员选秀生涯轨迹与 NCAA 新秀进展
+- 评估博彩赔率效率与 Pythagorean/Corsi/Elo 指标
+- 本地启动仪表盘浏览历史赛季数据
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: **NHL Analytics (Rinklytics)** is an end-to-end sports analytics platform and public open-data lakehouse. It collec
-> L36: |**Big Data Engineering**|**Databricks Workspaces**|Distributed compute and ML pipelines for processing multi-milli
+> L12: **NHL Analytics (Rinklytics)** is an end-to-end sports analytics platform and public open-data lakehouse. It collec
+> L33: |**Big Data Engineering**|**Databricks Workspaces**|Distributed compute and ML pipelines for processing multi-milli
+> L43: |**Machine Learning & Modeling**|PyTorch (State-Space Models & Kalman Filtering), SciPy, Scikit-learn|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `38c264256c7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2b3ec0a7612e` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # IvenKooLab/minimax-h3-turing
 
-⭐ 31 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
 
-**在 2080Ti（Turing）上本地运行 MiniMax H3 视频生成的实测手册与工作流套件**
+**在 2080Ti 22G 上本地运行 MiniMax H3 视频生成的实测手册**
 
-面向在 Turing（sm_75）显卡上本地运行 MiniMax H3 视频生成的实测手册：覆盖量化路线判定（W4A8）、启动参数与 13 条 FAQ、多条加速路线的结论表（SageAttention/TE-Speed 排除、T8 BlockCache、PDD LoRA 回移植），并提供六个可直接导入 ComfyUI 的工作流和一个零依赖的 Python 库 h3-turing（分层预设、ComfyUI 客户端、A/B 基准脚本）。所有结论来自 2080Ti 22G 改装卡上的真实生产管线；PDD/T8 分层曾因 pip 环境污染暂时下架待修复。
+面向在 Turing (sm_75) 架构显卡（2080Ti 22G/11G）上本地运行 MiniMax H3 视频生成的用户的实测手册与工作流集。提供六个可直接导入的 ComfyUI 工作流（t2v/i2v）、零依赖 Python 库 h3-turing（层级预设、ComfyUI 客户端、A/B 测评工具）、13 条 FAQ 与各加速路线的结论表（W4A8 量化、T8 BlockCache、PDD LoRA 回移植）。全部结论来自真实生产管线，附复现环境与基准数据集文档。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六个实测验证的 ComfyUI 工作流（t2v/i2v × 终稿/快稿 + PDD）
-- 零依赖 Python 库 h3-turing：分层预设、ComfyUI 客户端、A/B 基准
-- 13 条实测 FAQ 与各加速路线的成/废结论表
-- PDD LoRA 提前回移植：PDD+T8 组合 210 秒/片
+- 六个实测验证的 ComfyUI 工作流（t2v/i2v × 成片/草稿 + PDD 层级）
+- 零依赖 Python 库 h3-turing：层级预设、ComfyUI 客户端、A/B 基准工具
+- 13 条实测 FAQ 与各加速路线的可行/不可行结论表
+- 同种子 A/B 对照测量方法与基准数据集文档
 
 ## 适用场景
 
-- 在 2080Ti 等 Turing 卡上把 H3 生成从 20-30 分钟压缩到几分钟
-- 排查 ComfyUI 下 H3 的黑屏、OOM、同种子漂移等问题
-- 判断哪些加速方案在自己卡上可行、哪些已被排除
+- 在 2080Ti 等老 Turing 显卡上跑通 MiniMax H3 本地视频生成
+- 为低显存环境选择可用的量化与加速路线
+- 排查 ComfyUI 队列、量化加载、显存溢出等运行问题
+- 复现并自行开展生成速度的 A/B 对比实验
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **A field-tested handbook for running MiniMax H3 local video generation on a 2080Ti 22G mod card (Turing / sm_75).**
+> L9: Every conclusion here comes from a real production pipeline, not paper math. Applies to all Turing (sm_75) GPUs — 20
 > L19: - ✅ **Six ready-to-import workflows** (t2v/i2v, each with a final-shot tier and a T8 fast-draft tier, plus a PDD ul
-> L20: - ✅ **The Python library `h3-turing`**: all of the above codified - six tier presets, a retry-disciplined ComfyUI c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9c14c5da3a89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bd0b91ca21b8` · [字段定义](../../DATASET.md)*

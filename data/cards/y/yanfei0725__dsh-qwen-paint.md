@@ -2,9 +2,9 @@
 
 ⭐ 52 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
 
-**DSH 本机生图/视频/TTS 插件：经 ComfyUI 本地生成**
+**DSH 插件：本机 ComfyUI 生成图片/视频/语音**
 
-面向 DSH（DeepSeek Harness）宿主的插件，在对话中提供文生图、多参考图编辑、局部重绘、四向扩图、高清放大、文/图生视频、Qwen3-TTS 语音合成、图→音→视频混合与 PPTX 草稿生成等工具。生成经本机 ComfyUI 调用 Qwen-Image / Wan 2.2 / Qwen3-TTS 权重，数据仅走 127.0.0.1 回环，无需 API 密钥。支持 NVIDIA / Intel Arc / AMD 显卡与核显共享内存、8 GB 低内存档与五档 CPU 加速；生成历史用 SQLite 持久化（Node >= 22.5）。模型权重默认不自动下载。0.33.0 起许可为 BSL 1.1。
+DeepSeek Harness（DSH）的插件，经本机 ComfyUI 调用 Qwen-Image、Wan 2.2/XT-5B 与 Qwen3-TTS 权重，在对话中提供 draw_image、generate_video、generate_speech、inpaint_image、outpaint_image 等工具，产出图、视频、配音与大纲级 PPTX。数据仅走 127.0.0.1 回环、无需 API 密钥；支持 NVIDIA/Intel Arc/AMD/核显与 CPU 指令集分档加速。音频权重不自动下载；0.33.0 起许可为 BSL 1.1，0.32.1 及更早为 MIT。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- draw_image / generate_video / generate_speech 等工具在对话内完成生图、视频与配音
-- 仅本机回环通信，lib/net-guard.js 代码层强制，无需 API 密钥
-- 角色参考策略按后端 /object_info 能力协商，未启用时工作流逐字节不变
-- 自动识别 AVX2 / AVX512 指令集并给五档 CPU 加速（含 --cpu 强制纯 CPU）
+- 文生图/局部重绘/四向扩图/高清放大/文生视频等十余个对话工具
+- 数据仅走本机回环，代码层 net-guard 强制，无需 API 密钥
+- 按 AVX2/AVX512/AVX512-BF16 指令集给五档 CPU 加速，含 8 GB 低内存档
+- 生成历史存 SQLite，支持关键词/类型/日期检索与软删除
 
 ## 适用场景
 
-- 在本机离线生成图片、视频和配音短片
-- 圈选重绘、移除物体、四向扩图等图片二次编辑
-- 给老机器或核显机器找可跑的低显存生成档位
-- 检索并复用历史生成记录里的图片继续编辑
+- 在 DSH 对话里直接说需求出图或改图
+- 本机离线生成带旁白的短视频与配音
+- 同一角色跨多张图保持形象一致
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # dsh-qwen-paint · (绘图)千问（优化版）
 > L3: DSH 插件 / DeepSeek Harness：视频 / 生图 / TTS / PPT 全能 · 本机运行（QQ 交流群 454707710）。 BSL 1.1（BUSL-1.1，非 OSI 开源许可； 0.32.1 及更早仍 
-> L22: |文生图|`draw_image`|按提示词出图，成品落盘并直接显示在会话里|
-> L37: - **模型与运行**：经本机 **ComfyUI** 调用 **Qwen-Image 2.1 / 官方 Turbo**（图）、**Wan 2.2 / XT-5B 系列**（视频）与 **Qwen3-TTS**（语音），无需云端模
+> L24: - **模型与运行**：经本机 **ComfyUI** 调用 **Qwen-Image 2.1 / 官方 Turbo**（图）、**Wan 2.2 / XT-5B 系列**（视频）与 **Qwen3-TTS**（语音），无需云端模
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `a6145b24be43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `853df2b26f8b` · [字段定义](../../DATASET.md)*

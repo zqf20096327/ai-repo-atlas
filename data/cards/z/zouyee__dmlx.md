@@ -2,9 +2,9 @@
 
 ⭐ 63 · Zig · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
-**面向 Apple Silicon 的 Zig 本地 LLM 推理运行时与服务端**
+**Apple Silicon 本地推理运行时：以内存受限方式运行大模型**
 
-dmlx 用 Zig 实现本地语言模型的推理与服务栈，底层接 Apple MLX（经 mlx-c）、自定义 Metal 内核，并为 MoE 模型提供从 SSD 流式读取专家权重的原生路径。三条旗舰路径分别针对 Qwen4-35B（DFlash2 投机解码+ANE/GPU 混合预填充）、Qwen3.8-27B（MTP 投机解码）与 DeepSeek V4 Flash 284B（48GB 统一内存预算内运行）。服务端暴露 OpenAI 与 Anthropic 两类 API，支持工具调用与流式输出，面向 agent harness 场景。项目自述为实验状态；仅旗舰配置经过基准测试，其他架构为兼容路径。macOS/Apple Silicon 专用。
+dmlx 是用 Zig 编写的 Apple Silicon 本地推理运行时，底层经 mlx-c 调用 Apple MLX、配合自定义 Metal 内核，另为 SSD 流式加载 MoE 模型提供独立原生前缀路径。三条主打路径针对特定 Qwen/DeepSeek 模型做了投机解码与 ANE 分割 prefill 基准；其余注册架构为兼容路径。服务端暴露 OpenAI 与 Anthropic 两种 API，带 harness 配置生成命令。仅支持 macOS Apple Silicon；从源码构建需 Zig 与 mlx-c。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ dmlx 用 Zig 实现本地语言模型的推理与服务栈，底层接 Apple MLX
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 模型感知的投机解码：专用 MTP head、GPU 链式起草、事务性提交/回滚与自适应深度控制
-- SSD 流式专家读取：284B MoE 检查点在 48GB 统一内存预算内运行
-- 服务端同时提供 OpenAI Chat Completions 与 Anthropic Messages API，附 dmlx connect 生成 Claude Code/Codex/aider/Cline 配置
-- 服务进程不依赖 Python 运行时；发布包捆绑 libmlx 与 Metal 库
+- Zig 控制的推理/服务栈，服务进程无需 Python 运行时
+- OpenAI Chat Completions 与 Anthropic Messages 双 API（含 tools 与流式）
+- dmlx connect 输出 Claude Code/Codex/aider/Cline 等 harness 配置
+- SSD 流式专家加载，使 284B MoE 检查点在 48GB 统一内存内运行
 
 ## 适用场景
 
-- 在 Mac 上通过 OpenAI/Anthropic 兼容 API 本地服务大模型供 agent 使用
-- 在 48GB 内存预算内运行超大规模 MoE 模型
-- 研究投机解码（MTP/DFlash2）与 ANE+GPU 混合预填充
+- 在 48GB Mac 上以受限内存运行超统一内存的 MoE 模型
+- 为本地 agent harness 提供带工具与流式的推理服务端
+- 多轮会话复用共享前缀 KV 快照以降低 prefill 开销
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ dmlx 用 Zig 实现本地语言模型的推理与服务栈，底层接 Apple MLX
 
 > L5: A Zig inference runtime for Apple Silicon, built for model-specific speculative decoding and memory-bounded local ex
 > L13: `dmlx` runs local language models through a Zig-controlled serving and inference stack backed by Apple MLX, custom 
-> L21: > **Project status:** experimental. The flagship configurations below are benchmarked and exercised regularly. Othe
+> L51: - OpenAI Chat Completions **and** Anthropic Messages APIs (tools + streaming)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ef1a1ee6eea5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f12de70743b6` · [字段定义](../../DATASET.md)*

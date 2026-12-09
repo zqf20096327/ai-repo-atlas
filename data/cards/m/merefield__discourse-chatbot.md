@@ -2,9 +2,9 @@
 
 ⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
-**为 Discourse 论坛提供带 RAG 检索的 AI 聊天机器人插件**
+**Discourse 论坛的 RAG 聊天机器人插件，覆盖主题、聊天与客服**
 
-Discourse 插件，在论坛的 Topic、私信、Chat 频道与 Chat 线程中提供 AI 对话，可通过本地论坛内容（Post/标题嵌入 + 语义检索）生成有依据的客服式回答。内置可配置工具：论坛搜索、Wikipedia/新闻/Google 搜索、股市行情、数学表达式求值、图片问答与图片生成、PDF 输入。通过各家的 OpenAI 兼容端点接入模型，按信任等级配置工具白名单与配额；本地搜索需 PostgreSQL pgvector 扩展（0.5.1+），嵌入 seeding 对大型站点可能耗时数天。
+以 Discourse 插件形式安装的 AI 聊天机器人：支持在主题帖、私信、聊天频道与聊天线程中对话，可基于本地论坛内容（嵌入向量+语义搜索）生成有依据的客服回答，也可调用 Wikipedia、新闻、Google 搜索、行情数据、数学计算等工具。通过 OpenAI 兼容端点接入 OpenAI、Anthropic、Google Gemini、xAI 及 Azure/代理服务，按信任级别配置工具白名单与访问配额。本地论坛搜索依赖 PostgreSQL pgvector 扩展，嵌入种子任务在大站点上可能持续数天；语义搜索不做逐请求权限校验，隐私依赖 benchmark_user 或 categories 策略控制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Discourse 插件，在论坛的 Topic、私信、Chat 频道与 Chat 线程中�
 
 ## 能力要点
 
-- 在 Topics/私信/Chat 频道/Chat 线程中响应 @mention 或直接回复
-- 基于论坛内容的嵌入与语义搜索（RAG），支持 benchmark_user 与 categories 两种范围策略
-- 按信任等级配置内置工具白名单与访问配额
-- 支持 vision 问答、图像生成/编辑与 OpenAI PDF 输入
+- 基于论坛内容的本地语义搜索（pgvector，1536 维嵌入契约）
+- 通过 OpenAI 兼容 API 支持 OpenAI/Anthropic/Google Gemini/xAI 及 Azure、代理连接
+- 按信任级别配置工具白名单与配额系统
+- 支持视觉问答、图像生成/编辑与 OpenAI PDF 输入
 
 ## 适用场景
 
-- 为 Discourse 社区搭建基于站内内容的客服问答机器人
-- 让会员在论坛帖子和聊天频道中直接与 AI 对话
-- 按会员信任等级或付费状态控制 AI 使用额度
+- 在 Discourse 社区为用户提供基于站内内容的客服问答
+- 在聊天频道或私信中部署社区 AI 机器人
+- 按成员信任级别或付费情况分配机器人使用额度
 
 ## 场景标签
 
-`聊天机器人` `RAG` `图像生成` · 领域:对话与助手
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L16: * Can provide customer-support answers grounded in your community content; see Building a technical support chatbot
+> L33: * Uses the tool-calling capabilities of OpenAI, Anthropic, Google Gemini, and xAI models through their OpenAI-compa
 > L64: * Chatbot natively supports OpenAI, Anthropic, Google Gemini, and xAI through their OpenAI-compatible endpoints, in
-> L75: Local forum search requires PostgreSQL's `pgvector` extension, version 0.5.1 or newer. Most supported Discourse ins
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5240a4fc9d40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b4dab1d96cb` · [字段定义](../../DATASET.md)*

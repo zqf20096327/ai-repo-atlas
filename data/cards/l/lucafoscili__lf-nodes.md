@@ -2,15 +2,15 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
 
-**ComfyUI 自定义节点套件：增强交互 UX、客户端 LLM 聊天与图像编辑**
+**ComfyUI 交互体验增强自定义节点套件**
 
-面向 ComfyUI 的自定义节点套件，涵盖分析统计、CivitAI 元数据管理、图像滤镜与编辑、JSON/latent 操作、逻辑控制、seed 生成、区域选择及视觉小说叙事图等十余类节点。其中 LLM 节点（如 Messenger）连接本地运行的 LLM 端点并管理角色。前端基于 Stencil.js webcomponents 库，编译产物随包附带；另含默认关闭、需环境变量开启的 Workflow Runner 小应用。安装支持 ComfyUI Manager 或手动 ZIP/Git clone，手动方式需自行安装 Python 依赖。
+面向 ComfyUI 的自定义节点集合，覆盖分析、图像操作、JSON 处理、LLM 对话、视觉小说节点等十余类，前端基于 Stencil.js 的 webcomponents 库构建。包含流程中图像编辑节点（inpainting、饱和度/亮度/对比度调整）、带历史记录的原语节点、CivitAI 元数据管理与可选的 Workflow Runner 迷你应用（默认关闭，需环境变量启用）。通过 ComfyUI Manager 或手动安装，需自行安装 Python 依赖；LLM 节点连接本地 OpenAI 兼容端点，测试于 Koboldcpp。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 客户端 LLM 聊天节点，连接本地 OpenAI 兼容端点并管理角色
-- 交互式图像编辑节点（LF_LoadAndEditImages），支持 inpainting 与亮度/对比度等调整
-- Workflow Runner 小应用，默认关闭、通过环境变量开启并可注册自定义工作流
-- Primitive 历史记录、CivitAI 元数据抓取与保存、工作流 JSON 预检脚本
+- 客户端 LLM 对话节点（Messenger），可管理角色，连接本地 OpenAI 兼容端点
+- 图像加载与编辑节点支持 inpainting、饱和度/亮度/对比度等交互式调整
+- 原语节点提供历史记录，含 CivitAI 元数据获取与保存
+- 可选 Workflow Runner 迷你应用，支持注册外部工作流目录与结构预检脚本
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中途加载并编辑图像再传给下游节点
-- 在 ComfyUI 内与本地 LLM 进行聊天交互
+- 在 ComfyUI 工作流中途交互式编辑图像
+- 在工作流中调用本地运行的 LLM 进行对话
 - 追踪 checkpoint/LoRA 使用情况与图像直方图
-- 将 ComfyUI 工作流打包为带输入输出表单的小应用
+- 编写并预检确定性视觉小说叙事图
 
 ## 场景标签
 
-`图像生成` `聊天机器人` · 领域:对话与助手
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L11: A suite of custom nodes for ComfyUI aimed at enhancing user experience with more interactive and visually engaging 
 > L26: - **LLM nodes**: Interface with locally running LLMs, like the Messenger node, which also manages characters.
-> L168: The image editor node (`LF_LoadAndEditImages`) allows users to load images from disk and perform editing operation
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4ae496bb9934` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6ad66da6e31b` · [字段定义](../../DATASET.md)*

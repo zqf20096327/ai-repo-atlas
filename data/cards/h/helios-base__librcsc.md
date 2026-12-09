@@ -1,16 +1,16 @@
 # helios-base/librcsc
 
-⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/helios-base/librcsc) · 组织维护
+⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/helios-base/librcsc) · 个人维护
 
-**开发 RoboCup 足球仿真球队及工具的 C++ 基础库**
+**RoboCup 2D 仿真足球队开发基础 C++ 库**
 
-面向 RoboCup Soccer Simulation 的 C++ 基础库，用于开发仿真足球队及相关工具，程序兼容 rcssserver-18。构建依赖 C++17 与 Boost 1.41+，通过 bootstrap/configure/make 源码编译安装，支持 --prefix 自定义安装目录并配置 LD_LIBRARY_PATH 与 PATH；可选生成 Doxygen 文档，提供 make uninstall 卸载方式。许可证为 LGPL v3，由 HELIOS 团队维护，README 引用 RoboCup 2013 与 2007 论文。
+为 RoboCup 足球仿真（2D）开发仿真球队及相关工具的基础库，兼容 rcssserver-18。以 C++17 编写，通过 CMake 构建安装到 ~/.local，提供头文件、库文件及 rcg2txt 等工具，支持以 find_package 方式被其他 CMake 项目引用。依赖 Boost（仅头文件）、CMake 3.16+；zlib、libdeflate、CppUnit 为可选项。采用 LGPL v3 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供与 rcssserver-18 配合工作的球队开发基础库
-- 依赖 C++17 与 Boost 1.41 及以上版本
-- 支持 configure --prefix 自定义安装目录与源码编译
-- 可选用 Doxygen/Graphviz 生成文档
+- 兼容 rcssserver-18 的球队开发基础库
+- CMake 构建流程并提供 cmake-helper.sh 辅助脚本
+- 附带 rcg2txt 等工具处理比赛日志
+- 可被 CMake 项目以 CONFIG 方式引用
 
 ## 适用场景
 
-- 开发 RoboCup 2D 仿真足球参赛队伍
-- 编写与 rcssserver 配合的足球仿真相关工具
-- 作为 HELIOS Base 等上层球队代码的依赖库
+- 开发参加 RoboCup 2D 仿真组的球队程序
+- 编写读取/转换比赛日志（game log）的工具
+- 基于该库构建 RoboCup 仿真相关的教学与研究项目
 
 ## 场景标签
 
- · 领域:机器人/多智能体仿真
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `93efc4e772e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c2096da476ad` · [字段定义](../../DATASET.md)*

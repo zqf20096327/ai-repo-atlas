@@ -2,9 +2,9 @@
 
 ⭐ 31 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
 
-**个人 AI 工程师作品集：10 个 GenAI/LLMOps 项目索引**
+**个人作品集：10 个 GenAI/Agentic AI 项目展示与技能清单**
 
-个人作品集式 README：列出 10 个生产级 AI 系统条目（天气 MCP Agent、动漫/电商推荐、AI 旅行规划、学习助手、名人识别、多 Agent 系统、医疗 RAG 聊天、音乐生成、PDF RAG 聊天、Agentic BI），每条给出 GitHub 与 Live Demo 链接及技术栈标签；另附 AI/ML 库清单、云与 DevOps 技术栈图示、职业经历与刷题统计。技术栈涉及 LangChain、LangGraph、Groq、Mistral、RAG、向量数据库、GCP/AWS/Kubernetes 等。README 本身不含可运行代码或安装命令，各项目详情在链接指向的独立仓库。
+个人 AI 工程方向的作品集仓库，聚合 10 个项目（Weather MCP Agent、Anime/Flipkart 推荐、AI Travel Planner、Medical RAG Chatbot、Universal PDF RAG Chatbot 等），每个条目给出 GitHub 链接、Demo 与技术栈徽章；并罗列 Python AI/ML 库清单、云与 DevOps/LLMOps 技术栈图、MLOps/AIOps 概念区分说明及职业联系方式。README 以链接与图片徽章为主，未包含各项目的安装或运行步骤。
 
 ## 筛选速览
 
@@ -13,21 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 个 AI 项目条目，附 GitHub/Live Demo 链接与技术栈标签
-- 技术栈覆盖 Agentic AI、RAG、MCP、LangChain/LangGraph、Groq
-- 含云（GCP/AWS/K8s）与 DevOps/LLMOps 工具链展示
+- 聚合 10 个 GenAI/Agentic AI 项目条目，附 GitHub 与 Demo 链接
+- 项目覆盖 MCP、RAG、LangGraph 多智能体、计算机视觉与音乐生成
+- 罗列 Python AI/ML 库与云、DevOps/LLMOps/AIOps 技术栈
+- 含 MLOps/AIOps/LLMOps/AgentOps 概念区分图示
 
 ## 适用场景
 
-- 浏览个人 AI 项目集合并跳转到各项目源码与演示
-- 了解作者的技术栈构成（GenAI/云/LLMOps）
+- 浏览 LLM/RAG/Agent 项目的组成与技术选型参考
+- 寻找 Weather MCP Agent、PDF RAG Chatbot 等项目的入口仓库与演示
+- 了解 LLMOps/AIOps 相关工具栈的组成
 
 ## 场景标签
 
@@ -37,7 +39,7 @@
 
 > L65: # 🚀 **AGENTIC AI | Generative AI | LLMOps & AIOps Portfolio** 🚀
 > L99: |🎯 **Project**|🔗 **Quick Links**|🛠️ **Tech Stack**|
-> L101: |🌤️ Weather MCP Agent|GitHub • Demo|MCP •RAG • LangChain • Groq|
+> L113: ## 🎨 **PORTFOLIO SHOWCASE** 🎨
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `214a28d65c0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c68922c3db4a` · [字段定义](../../DATASET.md)*

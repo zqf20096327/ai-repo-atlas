@@ -1,10 +1,10 @@
 # shun-shobon/luna-chat
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/shun-shobon/luna-chat) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/shun-shobon/luna-chat) · 个人维护
 
-**常驻 Discord 的自律型个人 AI 代理，支持对话、记忆与定时执行**
+**在 Discord 常驻的自律型个人 AI 代理：会话·记忆·心跳·定时任务**
 
-TypeScript 实现的个人用 AI 代理，常驻 Discord 进行会话、执行 shell/文件/Web 搜索等工具、在语音频道用 sherpa-onnx 本地语音识别交谈，并可由 AivisSpeech 等 VOICEVOX 兼容 TTS 读出回复。模型来自 ChatGPT 订阅（设备码登录），代理运行时使用 pi。具备日次/长期记忆整理、随机心跳推进 AGENDA、cron.toml 定时任务、话题触发意图、Home Assistant 设备控制、本地 HTTP API 与只读仪表盘；Linux 主机上可部署带 Chrome 的专用桌面供其操作网页。安全限制：输入者不与宿主权限隔离，README 明确警告不可部署于不可信第三方可输入的环境。
+以 Discord Bot 形式常驻的个人 AI 代理，使用 ChatGPT 订阅账号作为模型，通过 pi 运行代理。功能包括常驻频道/DM/提及会话、工具执行（shell、文件、Web 搜索、图像生成）、对话摘要写入日次与长期记忆（MEMORY.md）、随机心跳推进 AGENDA 清单、cron 定时任务与关键词触发的意图计划、后台任务代理、本地 HTTP API、Home Assistant 设备联动、语音频道（sherpa-onnx 本地语音识别 + TTS）、Minecraft Java 版游玩与 Linux 桌面操作。README 强调其不隔离宿主执行权限，需置于可信环境。提供 Docker 镜像与 native（mise/pnpm）两种部署方式。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ TypeScript 实现的个人用 AI 代理，常驻 Discord 进行会话、执行 s
 
 ## 能力要点
 
-- 会话结束自动摘要入记忆，每日定时整理长期记忆 MEMORY.md 与工作区
-- 心跳机制随机唤醒，从 AGENDA.md 与检查清单自主推进任务
-- 语音频道内本地语音识别（sherpa-onnx）对话与 VOICEVOX 兼容 TTS 朗读
-- Home Assistant 实体监控与操作，可作为 Assist 语音会话代理
+- 会话摘要自动写入日次记忆并每日整理 MEMORY.md 与工作区
+- 心跳机制：随机唤醒并从 AGENDA.md 清单推进事项
+- 本地 HTTP API 接收事件，支持 one_shot 与会话式执行
+- 语音频道本地语音识别（sherpa-onnx）与 VOICEVOX 兼容 TTS
 
 ## 适用场景
 
-- 在 Discord 里养一个常驻的个人 AI 助手日常对话
-- 让代理按 cron 或设备状态变化自动执行任务
-- 接入 Home Assistant 做家居设备的状态监控与语音交互
+- 在 Discord 上拥有一个可对话、有长期记忆的个人助理
+- 让代理定时巡检并按关键词触发行动（如听到旅行话题后跟进）
+- 通过 Home Assistant 监控家中设备状态变化并语音交互
+- 让代理以玩家身份进入 Minecraft 服务器游玩
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `cd12315b882c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16add41fe170` · [字段定义](../../DATASET.md)*

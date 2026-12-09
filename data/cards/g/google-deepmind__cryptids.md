@@ -2,9 +2,9 @@
 
 ⭐ 79 · Lean · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
-**以 Lean 4 形式化小图灵机停机与数学猜想等价的证明库**
+**图灵机停机问题与数学猜想的 Lean 4 形式化证明库**
 
-包含两个 Lean 4 库：Cryptids 库为哥德巴赫猜想、黎曼假设、ZF 一致性、弱 Collatz 猜想等提供经核验的状态归约与端到端停机等价证明；BusyBeaver 库提供 BB(6) 与 BB(3,3) 待决图灵机的核验证明。所有证明由 Lean 内核检查且无 sorry，CI 按三个公理层级审计。通过 lake 获取 Mathlib 缓存后构建，另附独立 Python 验证脚本；由 Google LLC 版权持有。
+Google DeepMind 维护的两个 Lean 4 形式化库：Cryptids/ 为哥德巴赫猜想、黎曼假设、弱 Collatz 猜想等提供小型图灵机的状态归约证明与停机等价语义证明；BusyBeaver/ 提供 BB(6) 与 BB(3,3) holdout 机器的行为证明，部分加速来自自主 agentic 流程的发现。全部证明由 Lean kernel 检查且无 sorry，CI 按三个公理层级（零公理/构造/经典）审计。构建依赖 Lean 4 lake 与预编译 Mathlib 缓存。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Cryptids 库提供 11 个经核验的状态归约与端到端停机等价证明
-- BusyBeaver 库覆盖 BB(6) 与 BB(3,3) 待决机器的行为证明
-- 全部证明内核检查无 sorry，CI 按 3 个公理层级审计
-- 提供 artifacts/ 转移表与 verify.py 独立 Python 验证脚本
+- 11 个猜想机的认证状态归约与端到端停机等价证明（Halts M ↔ ...）
+- BB(6) 与 BB(3,3) holdout 的 kernel 验证行为证明
+- CI 按零公理/构造/经典三层公理集审计（comparator JSON）
+- verify.py 独立 Python 3 验证脚本
 
 ## 适用场景
 
-- 研究猜想与图灵机停机等价的形式化证明
-- 查阅 BB(6)/BB(3,3) 待决机器的已核验归约记录
-- 复现与审计本仓库的 Lean 4 证明构建
+- 查证特定猜想机（如 goldbach_21、weak_collatz_15）的归约链与证明
+- 研究 Busy Beaver holdout 机器的停机/不停机证明
+- 在 Lean 4 中复现或扩展图灵机形式化
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Cryptids: Formally Verified Conjecture-Checking & Busy Beaver Turing Machines
 > L3: This repository contains two Lean 4 (`v4.35.0-rc4`) formalization libraries for small Turing machines whose halting 
-> L5: 1. **Conjecture-Checking Turing Machines (`Cryptids/`)** — Certified state reductions (`goldbach_21`, `goldbach_19`,
+> L6: 2. **Busy Beaver Holdouts (`BusyBeaver/`)** — Kernel-verified behavioral proofs (`IsHalt`, `IsNotHalt`, `HasCollatzR
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5139af84698a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `117eb01ce0bb` · [字段定义](../../DATASET.md)*

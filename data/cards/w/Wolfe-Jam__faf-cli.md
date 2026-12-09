@@ -1,10 +1,10 @@
 # Wolfe-Jam/faf-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 个人维护
 
-**从代码仓库生成 AI 编码 agent 上下文文件的 CLI**
+**为 AI 编码代理生成统一项目上下文文件的 CLI**
 
-读取仓库真实技术栈，填充 IANA 注册的 .faf 格式项目上下文文件，并由此生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 与 GitHub Copilot 指令文件。提供栈检测与评分（0–100% 的 AI-readiness 分级）、交互式确认（faf go）、git 原生版本化、语义 diff、pre-commit 防回归钩子、CI Test Receipt 工作流，以及 .fafm 便携 agent 记忆格式与 Claude 记忆目录转换。通过 npm/bunx/pnpm/Homebrew 分发，需 Node 22+，可用 Bun 编译为单文件二进制。面向使用 AI 编码 agent 的开发者。
+从仓库实际技术栈检测并填充 IANA 注册的 .faf 文件（YAML 格式），再由 export/sync 命令据此生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot 指令文件。提供 0–100% 的 AI 就绪度评分（目标 Trophy 100%）、交互式确认（faf go）、语义 diff、pre-commit 防回归钩子、CI Test Receipt 工作流及 .fafm 可移植代理记忆格式。经 npm/npx、bunx、pnpm、Homebrew 分发，也可用 Bun 编译为单文件二进制。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 .faf 文件导出 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot 指令
-- 栈检测与 AI-readiness 评分（Trophy 100% 至 White 0% 共 8 级）
-- 支持 Python、Cargo、Go、Maven 等多栈从 manifest 读取项目名与描述
-- .fafm 记忆格式可转换 Claude Code 记忆目录
+- 一个 .faf 文件导出 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 等多种代理上下文文件
+- 从仓库清单检测技术栈并给出 33 槽位的就绪度评分（0–100%）
+- Git 原生：上下文文件随 clone/fork/checkout 同步，含 diff/log/hooks
+- .fafm 可移植代理记忆格式（IANA 注册），支持 Claude 记忆转换
 
 ## 适用场景
 
-- 为接入 AI 编码 agent 的仓库维护统一的项目上下文
-- 多 agent（Claude/Copilot/Cursor/Gemini）场景下避免手工重复编写各格式文件
-- 用 git diff/log 跟踪 AI 上下文的演变
+- 让不同 AI 编码代理共享同一份项目上下文，避免重复描述项目
+- 初始化新仓库时自动生成并确认项目事实与目标
+- 在 CI 中以 Test Receipt 验证代理上下文与构建命令一致
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码代理基础设施
 
 ## 证据(README 行号)
 
 > L10: The context every AI coding agent reads — authored from your repo's real stack, never guessed.
-> L12: One IANA-registered `.faf` file (`application/vnd.faf+yaml`) becomes `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.cu
 > L27: - **One file, every agent:** `npx faf-cli export` and `npx faf-cli sync` write `AGENTS.md`, `CLAUDE.md`, `GEMINI.md
+> L98: |`faf score`|Check AI-readiness (0–100%)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `08cf972e8487` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `adfd2cb07822` · [字段定义](../../DATASET.md)*

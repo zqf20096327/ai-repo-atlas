@@ -2,9 +2,9 @@
 
 ⭐ 98 · Dart · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
 
-**本地优先的角色扮演聊天桌面应用，自带 TTS 与图像生成**
+**本地优先的角色聊天与 roleplay 桌面应用，内置 Realism Engine**
 
-基于 Flutter 的开源桌面应用（Windows/macOS/Linux），面向角色聊天与 roleplay 用户，默认完全离线运行。核心机制是 Porch Life 真实感引擎：按回合为对话打分更新 bond/trust/mood，故事时钟驱动七项需求衰减，每个聊天独立日志（Journal）与长期 RAG 记忆，所有状态变化可随 regenerate 精确回退。应用自动下载并配置 KoboldCpp，按 GPU 选择构建；TTS（Kokoro/Piper）与 Whisper 语音输入在应用内运行；桌面端通过局域网/Tailscale 提供手机与网页端。
+基于 Flutter 的开源桌面应用，支持 Windows/macOS/Linux，面向角色聊天与 roleplay 用户。核心机制 Porch Life：每条消息由模型判定对好感、信任、心情的影响，故事时钟推进七项需求衰减，每个聊天维护独立 Journal 与长期变化记录，可精确回退。内置本地 RAG 记忆、世界与天气系统、群像场景、聊天转小说导出 EPUB/有声书。默认完全离线，需自行配置 KoboldCpp、oMLX、LM Studio 等后端或远程 API；The Stoop 社区功能需账号且限 18+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Porch Life 引擎：bond/trust/mood 评分、故事时钟、七项需求与可回退的状态变更
-- 本地长期记忆（RAG）与按聊天隔离的 Journal/Growth Rings
-- 自动管理 KoboldCpp 后端，按 GPU（NVIDIA/ROCm/Vulkan/Metal）选择构建
-- 内置 TTS 语音、Whisper 按键说话与 Image Studio 图像生成
+- Porch Life：bond/trust/mood 评分、故事时钟、七项需求衰减与可回退的状态变化
+- 应用自动下载并管理 KoboldCpp，按 GPU（NVIDIA/AMD ROCm/Vulkan/Metal/旧 CPU）选择构建
+- 内置本地 TTS（Kokoro/Piper）与 Whisper 按键说话，图像生成对接 A1111/Forge/ComfyUI 等
+- 支持导入 Backyard AI .byaf、SillyTavern、Chub、Risu V2 角色卡
 
 ## 适用场景
 
-- 在本地离线运行角色扮演聊天，不依赖云端服务
-- 把 Backyard AI 的 .byaf 角色档案迁移到开源替代应用
-- 用群组场景和 Director 模式编排多角色互动故事
-- 把聊天内容整理成小说并导出 EPUB 或有声书
+- 在本地离线运行角色扮演聊天，数据留在自己控制的文件夹
+- 经营带状态变化与长期成长的角色故事
+- 把聊天内容整理成小说、EPUB 或配音有声书
+- 从已停运的 Backyard AI 迁移 .byaf 角色档案
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `语音合成` · 领域:对话与助手
+`聊天机器人` `语音合成` `语音识别` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Front Porch AI is a free, open-source desktop app (Windows, macOS, Linux) for character chat and roleplay. It runs 
 > L68: The app downloads KoboldCpp, picks the right build for your GPU (NVIDIA, AMD ROCm, Vulkan, Metal, or a build for ol
-> L95: - **Backends:** KoboldCpp, oMLX (Apple Silicon), LM Studio, OpenRouter, Nano-GPT, xAI, or any OpenAI-compatible URL
+> L90: - **Chat:** streamed replies; regenerate, swipe, continue, impersonate, edit, fork; photo attach (vision models, or
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2541912466fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f280279acd81` · [字段定义](../../DATASET.md)*

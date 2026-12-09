@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dovvnloading/Cortex) · [官网](https://dovvnloading.github.io/Cortex/) · 个人维护
 
-**Windows 本地优先 AI 聊天工作区，本地跑模型不外发数据**
+**Windows 本地优先 AI 工作台：本地模型聊天与可控编码 Agent**
 
-面向 Windows 用户的本地 AI 对话工作区：通过 Ollama 或自带的托管 llama.cpp 运行时加载 GGUF 模型，对话与记忆存于本地 SQLite/JSON。界面为 pywebview/WebView2 内嵌 React/TypeScript 前端，提供模型选择、逐会话生成参数、命令面板、推理与来源披露等。特色机制：模型提出的代码需通过受限 Python 子集验证并经用户一次性批准后才在隔离 worker 中执行；模型下载仅限 https 公网地址。限制：仅 Windows，llama.cpp GPU 后端支持 Vulkan/CPU。
+面向 Windows 10/11 的本地优先 AI 桌面应用：通过 Ollama 或自带管理的 llama.cpp 运行时加载 GGUF 模型进行本地聊天，对话存于 SQLite、记忆存于本地文件。代码解释器在受限 Python 中运行，需用户逐次批准；Agent 模式默认关闭，在项目副本上工作、每次编辑前询问并输出 diff 由用户接受。模型提供方可选云端。源码方式运行，需 Git、Python 3.11+、Node.js 22/24 与 WebView2。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两种本地运行时：Ollama 或自带托管 llama.cpp（GGUF，二进制经 SHA-256 校验）
-- 审批门控的受限 Python 执行：受限子集验证、隔离 worker、时限/内存/网络限制
-- 逐会话覆盖生成参数，响应附 token 计数与 tokens/sec
-- 数据本地存储：线程存 SQLite，记忆存本地 JSON，API 绑定 loopback
+- 支持 Ollama 服务的模型与自管理 llama.cpp 运行时加载 GGUF
+- 受限 Python 代码解释器，逐次审批后才运行
+- Agent 模式在项目副本上编辑，按 diff 逐项接受
+- API 仅监听 loopback，提示与回复不写入诊断日志
 
 ## 适用场景
 
-- 在 Windows 上与本地模型对话且数据不出机器
-- 用自有 GGUF 文件或从 Hugging Face 下载模型进行本地聊天
-- 让模型在受控沙箱中执行已批准的计算任务
+- 在自己电脑上与本地模型聊天处理日常编码问题
+- 让 Agent 在副本上做日常管理任务并逐项审核修改
+- 本地加载 GGUF 模型而不依赖云端服务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Cortex is a local-first AI workspace for Windows. It runs models on the machine
-> L4: -- either through Ollama or by loading a local `.gguf` file with its own managed
-> L77: - **Local chat.** Stream responses from a local model with Markdown,
+> L3: **A local-first AI workspace for Windows.**
+> L19: - **Your models, on your machine.** Use models served by Ollama, or point
+> L31: - **An agent that works on a copy.** Agent mode is off until you turn it on.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `68c8334a9bb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `a81bbd160006` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · HTML · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/filonux/Bitacora-Dev) · [官网](https://filonux.github.io/Bitacora-Dev/) · 个人维护
 
-**单 HTML 文件的本地优先项目开发日志本，AI 可选**
+**本地单文件项目开发日志本：记录做了什么与为什么**
 
-一个记录项目演进过程的日志本应用：按项目-版本结构保存做了什么、为什么做、遗留事项与决策，支持版本树、回滚（不删历史）、任务管理与全文搜索。核心为单个 HTML 文件，浏览器本地运行，无构建与后端依赖，数据存浏览器并可导出加密 JSON 备份。AI 为可选功能：摘要、版本对比、矛盾检测、任务管理，可接本地（Ollama、LM Studio）或云端 provider；提供 window.BitacoraAPI（49 个操作）与 data-agent 属性供脚本/Agent 操作界面。
+一个运行在浏览器中的本地优先日志本工具，按项目/版本/说明与笔记/决策/待办/AI 会话组织记录，保存每次进展的缘由与过程而非仅最终状态。核心功能（历史、编辑、搜索、回退、项目管理）不依赖后端与 AI；AI 为可选功能，可接本地或云端提供方，用于摘要、版本对比、矛盾检测、待办管理与改写，并可通过 window.BitacoraAPI 的 49 个操作供 agent 操作界面。单一 HTML 文件，无需构建或安装，支持西英双语与 JSON/TXT/Markdown/DOCX/PDF 导入导出。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 HTML 文件，无构建无安装，浏览器本地运行
-- 版本树组织历史，回滚保留完整记录
-- 可选 AI：摘要/版本对比/矛盾检测，支持本地与云端 provider
-- window.BitacoraAPI 49 个操作供 Agent 与脚本调用
+- 单 HTML 文件运行于浏览器，无构建、无安装、无依赖（L78）
+- window.BitacoraAPI 提供 49 个操作供 agent 与脚本调用，控件带 data-agent 与 aria-label
+- 可选 AI：基于项目历史做摘要、版本对比、矛盾检测、待办管理与改写，支持本地/云端提供方
+- 备份导出 JSON，可 AES-256 密码加密，支持导入恢复与撤销
 
 ## 适用场景
 
-- 为软件项目记录每次决策的动机与遗留问题
-- 管理论文、文档、设计等非代码项目的演进
-- 用低资源本地模型让 AI 助手代为操作日志本
+- 为软件项目记录每个版本改动的动机与遗留问题
+- 为论文、小说、设计等非代码项目保留决策与演进过程
+- 通过 API 让 agent 自动化日志的导出、备份、搜索等操作
+- 离线环境下管理项目历史与待办任务
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: A logbook for projects that change over time: it saves what you did and why, not just the final state. It runs in th
-> L71: - **Optional, contextual AI.** It works from the recorded history — summarizing, comparing versions, detecting cont
-> L73: - **A single file.** No build, no installation and no dependencies to manage: open `script/bitacora-dev.html`.
+> L76: - **Optional, contextual AI.** It works from the recorded history — summarizing, comparing versions, detecting cont
+> L78: - **A single file.** No build, no installation and no dependencies to manage: open `script/bitacora-dev.html`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c95054067873` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `406840a72090` · [字段定义](../../DATASET.md)*

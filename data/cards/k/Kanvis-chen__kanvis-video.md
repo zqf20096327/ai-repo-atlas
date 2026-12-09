@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Kanvis-chen/kanvis-video) · [官网](https://kanvis-chen.github.io/kanvis-homepage/open/?tab=workbench) · 个人维护 · 中文 README
 
-**给内容创作者：把中文长文变成可导演、可编辑的视频项目流水线**
+**把中文长文转成可导演可质检视频项目的 Codex Skill 与本地工作台**
 
-Kanvis Video 是 Kanvis System 的开源视频能力层，以 Codex Skill（kanvis-article-to-video）为编排入口，将中文长文、公众号文章、Markdown 经过原文保真、口播改写、语义分镜、信息图、字幕与多语种配音路径，生成可编辑视频项目，交给本地 Kanvis Studio 工作台做画布编辑、多轨时间轴调整、质检与渲染。声音与数字人环节通过可替换适配器接入 HeyGen/ElevenLabs/MiniMax 或本地 CosyVoice；支持 off/confirm/auto 三种付费策略与发布门禁。不是托管服务，需自备 Codex 环境、Node.js 20+、ffmpeg。
+Kanvis Video 以 Codex Skill 形式提供文章到视频的生产流水线：对中文长文做原文保真、口播改写、发音表、风险标记，再经语义分镜生成信息图、证据、流程、人物 PIP 等视觉结构，覆盖真人增强、无人出镜、数字分身三种模式，最后经分镜校验、媒体探测与人工视觉门禁发布。声音与数字人环节通过可替换适配器接入 HeyGen、ElevenLabs、MiniMax 或本地 CosyVoice，付费动作支持 off/confirm/auto 策略与成本上限。配套 Kanvis Studio 本地工作台提供画布、多轨时间轴与本地渲染，项目数据全部保存在本地。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@ Kanvis Video 是 Kanvis System 的开源视频能力层，以 Codex Skill（kanv
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- article-to-video 流水线：原文保真、口播改写、语义分镜、信息图、人物 PIP
-- Kanvis Studio 本地工作台：可视化画布、剪映对齐多轨时间轴、AI 辅助字幕编辑、本地渲染
-- voice/avatar 适配器可替换，支持本地 CosyVoice，无付费额度时可 Mock 运行
-- 发布门禁：分辨率/FPS/音轨/授权状态检查加人工视觉审核
+- 语义分镜驱动的文章转视频流水线，支持三种出镜模式
+- 声音/数字人供应商经适配器可替换，含本地 CosyVoice 路径
+- 发布门禁：分辨率、FPS、音轨、授权状态与人工视觉审核检查
+- 默认禁用隐式触发，付费生成需用户显式批准
 
 ## 适用场景
 
-- 把公众号文章或课程稿批量制作成有画面结构的视频
-- 在本地检查和微调 Agent 生成的视频工程
-- 用本地 CosyVoice 替代云端配音以控制成本
-- 按平台要求做 AI 合成内容的授权与披露检查
+- 把公众号文章或课程稿批量转成有画面结构的视频
+- 用本地无付费额度的方式先生成 Mock 项目检查流程
+- 对医疗、法律、金融内容做事实核验后再发布视频
 
 ## 场景标签
 
-`视频生成` `语音合成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L25: Kanvis Video 是 Kanvis System 中开源的视频制作能力层：用 Codex Skill 把长文、课程稿和知识库内容变成可导演、可检查、可发布的视频项目，再交给 Kanvis Studio 本地检查和编辑。
+> L27: 当前内置的首个 workflow 是 `kanvis-article-to-video`：从原文保真、口播改写和语义分镜，到真人增强、无人出镜、数字分身、信息图、字幕、多语种配音路径、音频、渲染与发布门禁。
 > L135: 这是一个 **Codex 编排 Skill**，不是托管服务，也不捆绑 HeyGen、MiniMax 或其他平台的 SDK、账号与额度。
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c62656b298a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7fc7254a6352` · [字段定义](../../DATASET.md)*

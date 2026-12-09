@@ -2,9 +2,9 @@
 
 ⭐ 73 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
-**给本地跑 GGUF 模型的开发者提供纯 Rust 推理引擎与 OpenAI 兼容服务**
+**纯 Rust 实现的 GGUF 本地推理引擎，含 OpenAI 兼容服务器**
 
-纯 Rust 编写的 GGUF 推理引擎，不绑定 llama.cpp 或封装 ggml，加载器、量化内核、注意力与专家路由均在 Rust 中实现。支持 CPU、Apple Metal 与 CUDA 后端，加载 K-quants、IQ、MXFP4 等量化格式；提供 OpenAI 兼容服务器及 Anthropic、Responses API、投机解码、MoE 专家路由、嵌入与重排序。通过 parity 测试与 llama.cpp 对齐 logits，性能对比数据在 benchmarks/RESULTS.md 附实测依据。提供预编译二进制、crates.io 安装、库形式（frink-inference）及 Web UI（Frink Studio）。声明由 AI 辅助开发。
+以 Rust 从头实现 GGUF 加载、量化内核、注意力与专家路由，不绑定或封装 llama.cpp/ggml；提供单二进制 CLI（download/bench/quantize/imatrix 等）与兼容 OpenAI、Anthropic、Responses API 的服务器，支持连续批处理、投机解码、MoE GPU 路由、嵌入与重排序。提供 macOS arm64 与 Linux x86_64 预编译包、crates.io 安装与 Docker 镜像。README 公布与 llama.cpp 的逐项性能对比数据，CUDA 路径在部分模型上慢于对手并列为路线图事项。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 实现的 GGUF 加载、量化内核与 MoE 专家路由，不绑定 llama.cpp/ggml
-- OpenAI 兼容服务器，另支持 Anthropic 与 Responses API、分页 KV 共享与可恢复流
-- GBNF/JSON schema/强制 tool_choice 的结构化输出约束，工具调用解析 12 种格式
-- frink parity 逐 token/logit 对齐 llama.cpp，107 种架构有对比覆盖
+- 纯 Rust 实现 GGUF 推理，支持 CPU、Apple Metal、CUDA 及早期 Vulkan 后端
+- OpenAI/Anthropic/Responses API 兼容服务器，支持分页 KV 共享、模型热切换与可恢复流
+- GBNF/JSON schema 结构化输出与 12 种工具调用格式解析
+- frink parity 对照 libllama 做逐 token/logit 数值校验，覆盖 107 种架构
 
 ## 适用场景
 
-- 在 Mac/CUDA/CPU 本地运行 GGUF 模型并通过 OpenAI 客户端调用
-- 为 agent 应用提供带工具调用解析与推理流的本地推理服务
-- 需要 BGE/E5/GTE 嵌入与重排序的检索场景
-- 与 llama.cpp 做同机同模型的基准对比
+- 在本地 Mac/Linux 硬件上运行 GGUF 模型推理
+- 用兼容 OpenAI 的本地服务器替代远端 API 接入客户端
+- 作为 Rust 库（frink-inference）在应用中嵌入 GGUF 解码能力
+- 对同一 GGUF 文件做与 llama.cpp 的数值一致性与性能对比
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `339878bb2bc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8bfafc72679a` · [字段定义](../../DATASET.md)*

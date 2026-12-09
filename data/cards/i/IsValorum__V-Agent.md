@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IsValorum/V-Agent) · 个人维护
 
-**Windows 本地 AI agent：运行本地 GGUF 模型并赋予工具执行能力**
+**Windows 本地优先 AI 桌面代理：运行本地模型并赋予真实工具**
 
-面向 Windows 10/11 的本地优先 AI agent 桌面应用（Tauri 2 + Python 核心）：通过四个本地引擎（Strata、Strata Rust、llama.cpp、可选 Project Maya）运行 GGUF 模型，或接入 OpenAI/Anthropic/Azure/OpenRouter 等 API。提供 Chat/Light/Standard/Full 四档模式，工具覆盖文件、命令、网页、浏览器与 MCP 服务器，访问范围与审批策略由核心强制执行。更新经 Ed25519 签名验证，无遥测，界面支持 14 种语言。从源码构建需 Python 3.13、Node.js 20+、Rust 与 VS Build Tools。
+面向 Windows 10/11 x64 的桌面 AI 代理应用：通过 Strata、Strata Rust、llama.cpp、Project Maya 四个本地引擎运行 GGUF 模型，或接入 OpenAI/Claude/Azure/OpenRouter 等远程 API。以 Chat/Light/Standard/Full 四级模式提供文件、命令、网页、浏览器、MCP 等工具，访问范围与审批策略由核心强制执行。安装器免管理员权限安装，更新经 Ed25519 签名验证，无遥测、无账号，界面支持 14 种语言。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 四个本地引擎运行 GGUF 模型，支持自定义预编译引擎
-- 内置 7 类 MCP 服务器（网页、文件、浏览器、屏幕、管理员、Hugging Face 等）
-- per-action 审批与进程沙箱，服务仅监听 127.0.0.1
-- Models 窗口按显存/内存匹配量化下载 Hugging Face 模型
+- 四个本地 GGUF 引擎可选，并支持用户自编译引擎可执行文件
+- 分级工具模式与逐操作审批（Ask/Confirm changes/Automatic）
+- 内置 MCP 服务器：网页搜索、文件/OCR、无头浏览器、HTTP、桌面自动化、Hugging Face
+- 从 Hugging Face 浏览下载模型并按显存/内存量化匹配校验 SHA-256
 
 ## 适用场景
 
-- 在无网络的本地环境运行模型并让 agent 操作文件与命令
-- 以 per-action 审批方式限制 agent 对整机的访问范围
-- 导入已有的 GGUF 文件（LM Studio、Hugging Face 缓存等）统一管理
+- 在个人电脑上用本地 GGUF 模型做带文件与命令工具的代理任务
+- 以逐操作审批方式让代理安全地操作本机文件与控制台
+- 浏览并下载 Hugging Face 模型，导入已有的 GGUF 文件
+- 接入 OpenAI/Claude 等远程 API 使用代理功能
 
 ## 场景标签
 
-`推理引擎` `AI 助手` · 领域:对话与助手
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **A local-first AI agent for Windows.**
+> L66: |Mode|What the agent can use|
 > L68: |**Chat**|Conversation with optional web search and page reading (the globe button). No files, commands or other to
-> L74: *Automatic*) are chosen separately and enforced by the core, not only by the interface.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `94ff5a4ead43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `eb8d68f6da26` · [字段定义](../../DATASET.md)*

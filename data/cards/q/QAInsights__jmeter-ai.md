@@ -2,15 +2,15 @@
 
 ⭐ 67 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
 
-**JMeter 插件：用 AI 生成和编辑压测测试计划**
+**Apache JMeter 的 AI 插件：用自然语言构建和编辑压测计划**
 
-Feather Wand 是 Apache JMeter 的 AI 插件（jar 形式），提供聊天界面、Agent Mode（23 个工具自主编辑测试计划）、从单条提示生成负载测试、右键生成提取器/CSV 参数化、JSR223 脚本 AI 重构、Workload Designer 等功能。支持接入 Claude、OpenAI、Gemini、DeepSeek、Ollama、Bedrock 等 API 提供商，以及 Claude Code/Codex 等 CLI 账号；内置限量的 Feather Wand Free（经 jmeter.ai 转发至 DeepInfra）。需 JMeter 5.6.3+ 与 Java 17+，经 Plugins Manager 或手动放 jar 安装。
+以 JMeter 插件形式分发的 AI 助手，面向使用 JMeter 做负载测试的工程师。提供多模型聊天、Agent Mode（23 个工具自主编辑测试计划）、JSR223 脚本 AI 重构、从响应中生成提取器、参数化、Workload Designer 等功能；部分功能（Extract this、Parameterize this、Workload Designer）无需 API key 即可工作。通过 Plugins Manager 或手动放置 JAR 安装，要求 JMeter 5.6.3+ 与 Java 17+。内置免费聊天通道（限额）与匿名遥测，可关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Feather Wand 是 Apache JMeter 的 AI 插件（jar 形式），提供聊天界�
 
 ## 能力要点
 
-- Agent Mode 通过 23 个工具自主编辑测试计划，可用真实 JMeter 运行验证修复
-- 右键 Extract this / Parameterize this 在无 API key 时可用
-- 多模型聊天与流式输出，支持对话持久化与导出 Markdown/HTML
-- AI CLI Terminal 在 JMeter 内运行 Claude Code、Codex、OpenCode 等命令行
+- Agent Mode 通过 23 个工具自主编辑测试计划
+- 支持 API 与 CLI（Claude Code/Codex/OpenCode）两类提供方接入
+- Extract this/Parameterize this 等功能无需 API key
+- 在 JMeter 内直接运行 AI CLI 终端
 
 ## 适用场景
 
-- 用一句提示生成含断言和报告的 JMeter 负载测试
-- 让 AI 修复失败测试并逐轮用真实运行验证
-- 把硬编码参数批量转成 CSV 变量或响应提取器
-- 在压测工作流中切换多家模型提供商
+- 用一段提示词生成含断言和报告的负载测试计划
+- 让 AI 修复失败的测试计划并用真实 JMeter 运行验证
+- 在 JMeter 图形界面内调用 AI 重构 JSR223 脚本
+- 把生成的测试计划放入 CI 无头运行
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e4f9cbe77b84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `746a5b4fa8aa` · [字段定义](../../DATASET.md)*

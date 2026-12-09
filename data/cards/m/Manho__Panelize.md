@@ -2,15 +2,15 @@
 
 ⭐ 88 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manho/Panelize) · [官网](https://panelize.dev) · 个人维护 · 中文 README
 
-**浏览器扩展：一次提问并排对比多家 AI 聊天的回答**
+**浏览器扩展：一次向多家 AI 发同一提问并排比较回答**
 
-开源的 Chrome/Edge 浏览器扩展，将一条 prompt 同时发送到 ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi、Qwen、豆包、智谱等内置 AI 网站，并在同一窗口并排显示各家的回答。默认复用用户已有的各站点登录会话，无需 API key；可另添加自定义 AI 网站（Perplexity、Poe、HuggingChat 等）及 OpenAI 兼容 API（Ollama、LM Studio、vLLM、OpenRouter、DeepSeek API）。提供 22 种布局、提示词库、对比结果导出为图片；数据仅存本地浏览器存储。
+开源的 Chrome/Edge 扩展：用户输入一次提示词，同时发送到 ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi、Qwen、豆包、智谱等内置 AI 网站，各回答在 22 种可选布局的面板中并排展示。内置面板加载各服务商真实网站并复用用户已有登录，无需 API key；另可添加自定义 AI 网站（Perplexity、Poe 等）或 OpenAI 兼容 API（Ollama、OpenRouter 等）。附带提示词库、比较结果导出 PNG、隐私模式，数据存于本地浏览器存储。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条 prompt 同时发送到多家 AI 聊天并排显示回答
-- 内置 14 个服务商网站，复用已有登录会话，无需 API key
-- 支持添加任意 AI 网站与 OpenAI 兼容 API 面板
-- 22 种布局、提示词库、对比结果导出为图片
+- 一次输入同时发送多家 AI，并排比较回答
+- 22 种可拖拽布局（1×2 至 2×12）
+- 支持自定义 AI 网站与 OpenAI 兼容 API 混合面板
+- 比较结果可导出为图片，数据本地存储不上传
 
 ## 适用场景
 
-- 同时问多家 AI 并对比回答质量
-- 对比国内模型（豆包/Kimi/Qwen）与国际模型的表现
-- 在浏览器里并排使用网页聊天与本地 Ollama
+- 同时向多个 AI 聊天机器人问同一问题并比较答案
+- 用已有账号登录、不申请 API key 也能比较多模型
+- 把本地 Ollama 与云端 AI 网站放在同一窗口对比
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: Panelize is a free, open-source Chrome and Edge extension that sends one prompt to ChatGPT, Claude, Gemini, Grok, D
-> L53: - **OpenAI-Compatible APIs:** Connect local servers (`Ollama` works out of the box with zero CORS setup, `LM Studio
+> L28: Panelize is a free, open-source Chrome and Edge extension that sends one prompt to ChatGPT, Claude, Gemini, Grok, D
+> L42: Type your question once and send it to ChatGPT, Claude, Gemini, Grok, Doubao, DeepSeek, Kimi, Qwen, Zhipu (China), 
+> L54: - **OpenAI-Compatible APIs:** Connect local servers (`Ollama` works out of the box with zero CORS setup, `LM Studio
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `687d29b4f014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6726e01cbfa8` · [字段定义](../../DATASET.md)*

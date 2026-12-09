@@ -2,9 +2,9 @@
 
 ⭐ 37 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/omnifaces/omnihai) · [官网](https://omnihai.org) · 组织维护
 
-**统一 Java API 接入多家 AI 提供商的工具库**
+**Java 开发者的多 AI 供应商统一 API 工具库**
 
-面向 Java/Jakarta EE 与 MicroProfile 开发者的统一 AI 客户端库：通过单一一致 API 直接调用 OpenAI、Anthropic、Google AI、xAI、Mistral、Azure OpenAI、OpenRouter、Ollama 等提供商的 REST 端点。提供 CDI @AI 注入、流式/异步聊天、多轮对话记忆（默认 20 条滑窗）、文件附件、token 用量跟踪与成本计算、预算上限、结构化输出（JSON Schema 生成与解析）、Web 搜索、文本分析与分类。硬性要求仅 Java 17 与 JSON-P 实现，也可运行于纯 Java SE。
+面向 Java 生态的 AI 工具库：通过直接调用各家供应商的 REST API，为多个 AI 供应商提供单一一致的 API，提供一等 Jakarta EE 与 MicroProfile 集成。硬性要求仅 Java 17 与 JSON-P 实现，CDI/EL/MP Config 为可选，仅 @AI 注入功能需要。功能覆盖同步/异步/流式聊天、文件附件、带滑动窗口记忆的多轮对话、token 用量与成本计算及预算上限、推理力度调节、结构化输出、Web 搜索、文本分析与分类。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 API 直连 11 类提供商（含 Ollama 本地、Custom 自定义端点）
-- CDI @AI 注入与 MicroProfile 集成，@AITool 方法自动发现
-- 结构化输出：从 Java record/bean 生成 JSON Schema 并解析回类型对象
-- token 用量跟踪、三档计价与预算硬停（AIBudgetExceededException）
+- 通过统一 API 接入 10 家供应商，直接调用其 REST API 端点
+- @AI 注入 + CDI 集成，支持 Java SE 经 Weld SE 运行
+- token 用量追踪、按百万 token 计价与软性预算上限
+- 结构化输出：从类生成 JSON schema 并解析回类型化对象
 
 ## 适用场景
 
-- 在 Jakarta EE / MicroProfile 应用中接入多家 AI 提供商而不换代码
-- 对多模型回答做交叉验证或聚合以降低偏差
-- 为带预算上限的聊天功能做成本监控与止损
-- 从 AI 回答直接得到类型化的 Java 对象（如情感分析结果）
+- 在 Jakarta EE / MicroProfile 应用中接入多个 AI 供应商
+- 用 @AI 注入方式在 CDI bean 中声明式使用聊天服务
+- 对多个供应商的回答做聚合以交叉验证或汇总
+- 对 AI 调用做成本核算与预算控制
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L10: A unified Java AI utility library, with first-class Jakarta EE and MicroProfile integration.
 > L14: OmniHai provides a single, consistent API to interact with multiple AI providers. It achieves that by interacting w
+> L101: ## Supported Providers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7de374948835` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e8e1eb83b24b` · [字段定义](../../DATASET.md)*

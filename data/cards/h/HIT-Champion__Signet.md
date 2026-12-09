@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HIT-Champion/Signet) · [官网](https://signet.htechcs.com) · 组织维护
 
-**自部署电子公文核心平台，含越南 NĐ 30/2020 电子办公室**
+**为学校/机关等小机构提供可自托管的电子办公与数字底座平台**
 
-面向学校、院系及基层机关的自托管开源核心平台：以无界面的第 1 层核心（身份 Keycloak、网关 APISIX、审计链、ClamAV 检疫、OpenBao 密钥库等开源组件组装）提供四个"可信印章"，首个应用为按 Nghị định 30/2020/NĐ-CP 管理公文收发全生命周期的电子办公室，含 BPMN 流程、办文时限提醒、全文检索、单位间互联与公开验文门户。AI 为本地运行的四个建议型 agent（读来文 PDF/OCR 填表单、公文库问答、交办建议、PII 遮蔽），默认 Ollama/Qwen3 1.7B CPU 运行，可换 OpenAI API。一键 `moc app install` 插装第三方应用。数字签名为演示性质、无法律效力。
+Signet 是一个自托管的开放核心平台，将身份认证、API 网关、结构化/非结构化数据、流程引擎与信任层抽成无界面的核心（Keycloak、APISIX、Hasura、PostgreSQL、Flowable 等），其上运行的第一个应用是符合越南第 30/2020/NĐ-CP 号议定的电子办公系统，覆盖收文、发文、登记、审批流程、督办与归档。平台按 H-P-D-I 四空间组织界面，支持一条命令安装附加应用；内置本地运行的 AI 助手（表单建议、问答、任务建议、隐私遮蔽），四个功能均可在无语言模型条件下运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四层"可信印章"：SSO 身份、ClamAV 检疫、哈希链审计、QR/SHA-256 公开验文
-- 公文按 NĐ 30/2020 走接收到归档全流程，BPMN 流转与超限提醒
-- 四个本地 AI agent：来文读取填单、库内问答带出处、交办建议、PII 遮蔽，默认无需外网
-- `moc app install` 一条命令插装应用，不改核心文件
+- 无界面核心 + 电子办公应用的三层架构，一条命令安装附加应用（moc app install）
+- 信任机制：SSO 身份、ClamAV 病毒扫描、哈希链审计台账、二维码/SHA-256 验证门户
+- 本地 AI 助手四类任务，默认数据不出组织服务器，且无需语言模型也可运行
+- 支持本地 Ollama（Qwen3 1.7B CPU）与可选的 OpenAI 兼容外部 API
 
 ## 适用场景
 
-- 院系/基层机关按 NĐ 30/2020 电子化管理公文收发与督办
-- 把登录、文件、权限、审批等公共能力收敛到一个自托管核心，多应用插装
-- 数据不出内网的前提下使用本地模型辅助登记、问答与交办
+- 学校、机关小单位按议定 30/2020 管理公文收发与审批流程
+- 组织希望数据自主可控地自建办公与集成底座
+- 在扫描件上自动识别并建议登记字段
+- 在本地文档库内进行带出处的自然语言问答
 
 ## 场景标签
 
-`文档问答` `文档解析` · 领域:知识与检索
+`AI 助手` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L38: Signet tách phần dùng chung đó thành một **lõi chạy ngầm, không giao diện**, lắp hoàn toàn từ phần mềm nguồn mở để 
-> L129: AI trong Signet chỉ **gợi ý**, người quyết định; mặc định mọi thứ chạy trên máy chủ của tổ chức, dữ liệu không ra 
+> L144: (Ollama, Qwen3 1,7B, chạy trên CPU) viết trích yếu và câu trả lời: `make ai-model` rồi `make up-ai`. Riêng bước vi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `e527134f1fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `63e4af622f4d` · [字段定义](../../DATASET.md)*

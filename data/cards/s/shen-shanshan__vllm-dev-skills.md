@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
 
-**为 vLLM 开发者提供覆盖开发全生命周期的 Claude Code 技能集**
+**面向 vLLM 开发者的 Claude Code 技能集，覆盖开发全流程**
 
-一组面向 Claude Code 的 agent 技能，覆盖 vLLM 开发生命周期各环节：ROCm 开发环境准备（容器内一键初始化、可跳过已完成步骤）、贡献机会发现、中文教程生成、功能设计与 RFC 起草、ROCm 代码贡献与 PR 描述生成、测试与基准脚本生成、PR 分析与审查报告，以及知乎/公众号格式的中文技术博客写作。技能组合成完整开发闭环，用自然语言描述任务即可由 agent 匹配技能。部分技能编码作者个人环境与风格，README 建议用户 fork 定制。
+一套面向 vLLM 开发生命周期的 Claude Code agent 技能集合，按环境准备、需求发现、代码阅读、功能设计、代码贡献、性能优化、代码评审、技术写作等类别组织成约 20 个技能；技能之间可互相调用，构成从发现问题到提交 PR 再到写文章的完整工作流。主要面向 vLLM 社区开发者与贡献者，部分技能专门针对 AMD ROCm 路径的代码开发与 PR 评审，且以中文教程、博客产出为主；README 明确说明技能封装的是个人设置与风格，需 fork 修改后自用。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 19 个技能覆盖发现/学习/设计/开发/测试/提交/分享的开发闭环
-- vllm-rocm-env-prepare 在 nightly 容器内一键搭建开发环境并跳过已完成步骤
-- 生成中文技术教程与博客，含知乎与公众号适配版本
-- infx-config-alignment 在基准运行前比对本地与 CI 配置差异并等待确认
+- 约 20 个技能覆盖 vLLM 开发闭环：发现/学习/设计/开发/测试/提交/分享
+- 含 ROCm 专属技能：环境一键准备、ROCm 路径代码开发与 ROCm PR 评审
+- 自动生成中文教程、技术博客（知乎/公众号）与 vLLM 官方博客风格英文文章
+- 技能可互相调用，Agent 按描述自动匹配技能
 
 ## 适用场景
 
-- 为 vLLM 社区寻找可贡献的任务与待解决问题
-- 为 vLLM 功能或模型生成中文学习教程
-- 在 AMD ROCm 环境实现仅限 ROCm 路径的代码变更并维护 PR 描述
-- 将性能优化工作整理成中文技术博客发布
+- 为 vLLM 社区贡献寻找可参与的任务与 issue
+- 一键准备 vLLM ROCm 夜间容器内的开发环境
+- 对 vLLM 的 ROCm/ViT CUDA Graph PR 生成结构化评审报告
+- 生成 vLLM 功能与模型的中文技术教程和博客
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A curated collection of Claude Code agent skills that accelerate the entire vLLM development lifecycle — from unders
-> L39: These skills are not meant to be called one by one. Together they cover one development loop, from finding a proble
+> L40: These skills are not meant to be called one by one. Together they cover one development loop, from finding a proble
+> L68: **4. Develop** (AMD GPUs)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d3af01641a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `05b609d5cc7c` · [字段定义](../../DATASET.md)*

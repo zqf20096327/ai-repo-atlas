@@ -2,9 +2,9 @@
 
 ⭐ 82 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
 
-**在 RTX 4090 24GB 上原生推理 Qwen4-35B-A3B 的引擎**
+**RTX 4090 上原生运行 Qwen4-35B-A3B 的本地 LLM 推理引擎**
 
-NInfer-all 的独立维护分支，为 RTX 4090（SM89）提供 Qwen4-35B-A3B 的 C++/CUDA 原生推理：Heretic V2 量化制品（IQ3_S/IQ4_XS）、MTP 与 DFlash2 投机解码、视觉权重 overlay、INT8 KV cache、204,800 位置上下文，并通过 OpenAI 兼容 API 暴露 localhost 服务。支持 Windows/Linux，提供 npm/PyPI/Docker/Scoop 等安装途径，无需本地编译。附 RTX 4090 基准数据、内置监控面板，支持 Qwen3.5-4、Gemma 4、DeepSeek-V4.1-Flash 等模型。
+基于 C++/CUDA 的本地推理引擎，针对 NVIDIA RTX 4090（24 GB）提供 Qwen4-35B-A3B 的原生支持：GGUF/原生格式转换、MTP、可选 DFlash2 投机解码、视觉权重 overlay、INT8 KV 缓存与长上下文服务，并暴露 OpenAI 兼容的本地 API（默认绑定 127.0.0.1:8080）。通过 npm/PyPI/Docker/安装包分发预编译 SM89 构建，无需本地编译。README 附带锁定/解锁 GPU 与内核开关的基准数据及困惑度、代码功能测试等质量验证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NInfer-all 的独立维护分支，为 RTX 4090（SM89）提供 Qwen4-35B-A3B �
 
 ## 能力要点
 
-- RTX 4090 24GB 原生 SM89 构建，附可复现基准与数值校验
-- MTP 与 DFlash2 投机解码、INT8 KV、视觉 overlay、长上下文服务
-- OpenAI 兼容本地 API 与只读监控面板（/monitor）
-- npm/PyPI/Docker/Scoop/Chocolatey/WinGet 多渠道安装，免本地编译
+- RTX 4090（SM89）原生预编译构建，CUDA 12.9/13.4，Windows/Linux
+- 支持 MTP、DFlash2 投机解码、vision overlay 与 INT8 KV 缓存
+- OpenAI 兼容本地 API，兼容 Qwen Code 等客户端
+- npm/PyPI/Docker/Scoop/Chocolatey/WinGet 多渠道分发，无需本地编译
 
 ## 适用场景
 
-- 在单张 RTX 4090 上本地服务 Qwen4-35B-A3B
-- 通过 OpenAI 兼容 API 接入本地长上下文推理
-- 查看本地服务的 token 速率与 KV 占用遥测
+- 在单张 RTX 4090 上本地部署 Qwen4-35B-A3B 推理服务
+- 通过 OpenAI 兼容端点为本地编码助手或客户端提供模型服务
+- 需要长上下文（最高约 1M 位置）本地推理的场景
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Native C++/CUDA inference for **Qwen4-35B-A3B on NVIDIA RTX 4090 (24 GB)**.
 > L5: long-context serving and an OpenAI-compatible local API. An independently maintained
-> L47: ## Install with your package manager
+> L131: **No local compilation.** Install a lightweight launcher with npm or PyPI, then let it download the checksum-verif
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7ecbba7b1ec0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5b5fbd01bc16` · [字段定义](../../DATASET.md)*

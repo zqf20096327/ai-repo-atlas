@@ -2,34 +2,35 @@
 
 ⭐ 31 · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/trinarimmer-stack/id-skills-for-claude) · 个人维护
 
-**给教学设计者的 Claude 技能文件库，赋予领域思维框架**
+**给教学设计师的 Claude 技能文件集，覆盖 ADDIE、评估、无障碍等**
 
-面向教学设计师（ID）与 L&D 从业者的免费开源技能文件合集：以结构化知识文档（非普通 prompt）形式，向 Claude 及其他支持自定义指令的 AI 助手传授教学设计领域的框架、术语与判断标准，使其充当设计思考伙伴。内容覆盖需求分析、ADDIE/SAM 等模型、场景化学习、评估设计、无障碍、QA、AI 协作姿势等约 30 个文件。使用方式为粘贴到上下文、设为 system prompt 或作为 OpenClaw 类工具的技能文件加载。
+由教学设计师 Trina Rimmer 维护的技能文件集合，按 foundations、design_practice、craft_and_quality、tools、collaboration_and_strategy 五个目录组织约 25 个 Markdown 文件，内容覆盖需求分析、评估设计、认知负荷、情境化学习、无障碍（WCAG/UDL）、QA 测试、利益相关者管理等框架与方法。使用方式为粘贴到对话、作为 system prompt/custom instructions、配合支持技能文件的工具加载，或按章节节选引用。README 明确指出普通聊天中上传 .md 附件会报错，需粘贴原文；Claude Projects 则以上传为 Project Knowledge 为推荐方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | CC-BY-4.0 |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 约 30 个结构化技能文件，覆盖需求分析/设计模型/评估/无障碍/QA 等 ID 领域
-- 声明为技能文件而非普通 prompt，教授领域框架与判断
-- 兼容任意支持自定义指令的 AI 助手，可作为 OpenClaw 类工具的 drop-in 技能
-- 针对 Claude Projects 与普通聊天给出不同的加载规则说明
+- 约 25 个技能文件按 5 个目录组织，覆盖教学设计全流程框架（ADDIE、SAM、ARCS、COM-B 等）
+- 针对 LLM 失败模式的领域指引（AI 出题失败模式、分支情境干扰项、行业垂直失败模式）
+- 提供 4 种使用方式：粘贴上下文、system prompt、技能工具加载、按章节节选
+- 附 15 组针对具体文件加载后的示例提问
 
 ## 适用场景
 
-- 教学设计师让 Claude 以领域伙伴身份参与需求分析与课程设计
-- L&D 团队在多个项目中获得一致的 AI 辅助设计支持
-- 为 e-learning 课程的评估、无障碍与 QA 环节加载对应技能文件
+- 与 AI 讨论绩效问题是否真的需要用培训解决
+- 让 AI 审查课程分镜稿的无障碍问题
+- 为管理者培训编写分支情境练习与反馈设计
+- 生成跨情绪状态视觉一致的角色设定用于 e-learning
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: A free, open-source collection of skill files
 > L16: These are not prompts. They are **skill files** —
-> L22: Load one (or several) into your AI assistant's
+> L20: each domain.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a15133952645` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `30a259a0b416` · [字段定义](../../DATASET.md)*

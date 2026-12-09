@@ -2,9 +2,9 @@
 
 ⭐ 34 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
-**手机上的 AI Agent 客户端：离线聊天、本地 Linux 编码、硬件视频/GPU 创作引擎**
+**基于 Pi SDK 的安卓 AI Agent：离线聊天、本地 Linux 编码与硬件视频渲染**
 
-基于官方 Pi SDK（@earendil-works/pi-coding-agent 1.7.0）构建的第三方 Android 客户端，定位为手机端 AI agent。核心三块：日常聊天（离线 Markdown/MathJax/Mermaid 渲染、系统级分享入口、本地 JSONL 历史）；本地 Ubuntu 24.04 ARM64 Linux 环境（多标签 PTY 终端、文件查看器、词级 diff 代码编辑）；可选启用的 Android 原生媒体/GPU 引擎（Media3 硬件视频编辑、GPU WebView、AGSL 着色器、Shizuku Shell），默认关闭不占 prompt tokens。需自备模型账户或 API key。
+第三方安卓客户端，直接运行官方 @earendil-works/pi-coding-agent 1.8.0 SDK。核心能力分三块：自带 OpenAI/Anthropic/Gemini 兼容网关接入的聊天界面（离线渲染 Markdown/MathJax/Mermaid，本地 JSONL 历史）；内置 Ubuntu 24.04 ARM64 Linux 环境与多标签 PTY 终端供编码与文件操作；可选启用的原生媒体/GPU 引擎，通过 Media3 硬件编码、GPU WebView、AGSL 着色器与 Shizuku 执行视频合成、网页渲染与设备命令。不捆绑子代理与内建搜索，向上游 Pi 扩展、技能与 MCP 完全兼容。提供 APK 下载，要求 Android 8.0+ arm64。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 内置 Ubuntu 24.04 ARM64 Linux 环境（Node.js/Git/ripgrep）供 agent 编辑代码与运行命令
-- Media3 Transformer 硬件视频编辑与 SoC 硬件 H.264/HEVC 编码
-- GPU WebView 渲染 HTML/Three.js/Canvas 动画并编码为 CFR MP4
-- 兼容上游 Pi 扩展、skills、MCP 与 ~/.pi 布局
+- 直接运行官方 Pi SDK，兼容上游扩展、技能、主题与 MCP
+- 内置 Ubuntu 24.04 ARM64 Linux 环境 + 多标签 PTY 终端
+- Media3 Transformer 硬件视频编码与 GPU WebView/AGSL 着色器渲染（默认关闭，0 prompt tokens）
+- 支持 OAuth 订阅、自有 API key 或自托管 OpenAI/Anthropic/Gemini 兼容网关
 
 ## 适用场景
 
-- 用自己的 API key 或 OAuth 订阅在手机上进行离线 AI 聊天
-- 让 AI agent 在手机本地 Linux 环境里读写代码并执行命令
-- 用 AI 在手机上剪辑视频、做 LUT 调色、渲染代码动画
-- 通过 Shizuku 执行 ADB/root 级设备命令
+- 在手机上用自有模型账号离线阅读和渲染 AI 对话
+- 让 agent 在手机本地 Linux 环境中检查与编辑代码文件
+- 用 SoC 硬件编码在手机端合成和渲染视频
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` `视频生成` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4:  An AI agent on your phone — clean offline chat, local Linux coding, and hardware-accelerated media &amp; GPU creati
-> L24: - **For everyday chat**: A clean, vendor-neutral mobile chat app with your own model accounts or API keys, offline 
 > L26: - **When you want AI to edit videos, render code animations, or drive a real browser**: An opt-in **Android-Native 
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2cbcbdde9920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `acea5e437d94` · [字段定义](../../DATASET.md)*

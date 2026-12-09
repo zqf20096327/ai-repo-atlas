@@ -2,9 +2,9 @@
 
 ⭐ 312 · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
-**AI 分子构象与分子动力学领域的论文/数据集清单**
+**面向计算生物研究者的 AI 分子构象与分子动力学论文清单**
 
-以 awesome 清单形式汇总使用生成式 AI 与深度学习研究分子构象（小分子、RNA、肽、蛋白质、酶、抗体、PPI）与分子动力学（力场）的文献资源。按 Reviews、数据集与工具包、分子动力学、力场、神经网络势、各类生成方法（AlphaFold/VAE/GAN/Flow/Diffusion 等）与按分子类型组织的构象动力学目录分层排列，条目附论文出处、年份及数据/代码链接。面向计算生物学与计算化学研究者做文献检索用。
+以 GitHub 清单形式收录利用生成式人工智能与深度学习研究分子构象（小分子、RNA、肽、蛋白质、酶、抗体、PPI）与分子动力学（力场）的文献资源。按 Reviews、数据集与软件包、分子动力学、神经网络力场、各类生成方法（AlphaFold/VAE/GAN/Flow/Diffusion/LLM-MD 等）分类组织，并按分子类型的构象动力学细分条目；条目附论文出处及 code/data 链接。GPL 许可，标注 Updating 状态。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按生成方法分类（AlphaFold/VAE/GAN/Flow/Diffusion/LLM-MD/Agent-based-MD 等）组织条目
-- 收录数据集条目并附 data/code 链接（PED、OMol25、mdCATH、nablaDFT 等）
-- 按分子类型（小分子/RNA/肽/蛋白/酶/抗体/PPI）划分构象动力学目录
-- 含 Reviews、力场、神经网络势、MD 引擎与轨迹分析等多个栏目
+- 覆盖 8 类分子对象的构象与动力学文献目录
+- 按生成式方法分类（AlphaFold/自回归/LSTM/Transformer/VAE/GAN/Flow/Diffusion/Score 等）
+- 收录数据集与软件包条目并附 code/data 链接
+- 另含神经网络势、AI-QuantumChem、Agent-based-MD 等专题
 
 ## 适用场景
 
-- 查找分子构象生成与蛋白质动力学方向的综述文献
-- 寻找机器学习势训练用的分子/量子化学公开数据集
-- 调研 AI 与分子动力学结合的最新研究进展
+- 查找分子构象生成与分子动力学方向的 AI 论文
+- 为机器学习势/力场研究寻找公开数据集
+- 了解生成式模型在生物分子模拟中的应用脉络
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: ## awesome-AI4MolConformation-MD
 > L4: List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations** and **mol
-> L10: ## Menu
+> L16: |Reviews|Datasets and Package|Molecular dynamics|Molecular Force Fields|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8ca581c4c977` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4b36ec822e57` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
 
-**自托管健康/训练数据服务器，带可视化仪表盘与 MCP 接口**
+**自托管健康数据服务器：聚合多源数据并以 MCP 接口供 LLM 查询**
 
-自部署的 Go 单二进制服务器，收集 Apple Health（iOS 应用或 Health Auto Export）、Oura、Withings、Hevy、Alpha Progression 的健康与训练数据，持久化到 PostgreSQL+TimescaleDB，通过内嵌 React Web 仪表盘可视化：任意指标间相关性探索（含 Pearson r 与滞后重算）、睡眠分期、心率区间、GPS 路线图。同时以 MCP server 形式（stdio 与 Streamable HTTP）将数据暴露给 LLM。认证与 TLS 依赖 Tailscale，无密码/API key，支持 Docker Compose 部署。
+自托管服务器，从 Apple Health、Oura、Withings、Hevy、openGym、Alpha Progression 等来源采集健康与训练数据，持久化存储后通过 Web 仪表盘可视化，支持任意指标间相关性探索（散点图、Pearson r、滞后重算）、睡眠分期、心率区间、GPS 路线等视图。服务器以 MCP 协议对外暴露数据供 LLM 客户端读取。基于 Go 单二进制 + PostgreSQL/TimescaleDB，Docker Compose 部署，通过 Tailscale 或应用登录控制访问，另提供配套 iOS 应用同步 HealthKit 数据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单二进制 Go 服务，内嵌 Web UI，Docker Compose 部署
-- MCP 接口（stdio + Streamable HTTP）将健康数据暴露给 LLM
-- 任意指标间相关性探索与多来源查询时去重（来源优先级）
-- Tailscale 提供认证与 TLS，数据不出自有服务器
+- 作为 MCP 服务器向 LLM 暴露健康数据（stdio + Streamable HTTP）
+- 相关性浏览器：任意指标对比，含 Pearson r 与滞后分析
+- 查询时按来源优先级去重，避免多设备重复计数
+- Go 单二进制 + 内嵌前端，Docker Compose 部署
 
 ## 适用场景
 
-- 把 Apple Health、Oura、Withings 等设备数据集中到自己的服务器并可视化
-- 让 LLM 通过 MCP 读取我的健康与训练数据做解读
-- 探索睡眠、心率、训练负荷等指标间的相关性
+- 在自建服务器上集中存储 Apple Watch、Oura 戒指等多源健康数据
+- 让 Claude Desktop 等客户端通过 MCP 查询自己的健康记录
+- 分析睡眠、心率与训练指标之间的相关性
+- 替代闭源订阅制健康评分应用，保留原始数据所有权
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: A self-hosted server that collects health and training data from Apple Health,
 > L8: as an MCP server for LLMs.
-> L103: - **Data over scores** — Raw data + visualization + LLM instead of proprietary algorithms.
+> L104: - **Data over scores** — Raw data + visualization + LLM instead of proprietary algorithms.
+> L117: |MCP|mcp-go, stdio + Streamable HTTP|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `0e5f364410db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `355662b6ca33` · [字段定义](../../DATASET.md)*

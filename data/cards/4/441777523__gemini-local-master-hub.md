@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
 
-**把 Gemini 网页版/桌面端接入本机工具与 AI 智能体的 Windows MCP 中控**
+**把 Gemini 网页/桌面端接入本机 48 个工具与多智能体派活的 MCP hub**
 
-面向 Windows 用户的 MCP 服务，共 48 个工具：文件与 Git 读写、批量检索/大纲/改码、Node.js 与 Python 原生脚本执行、PowerShell 命令、双栈浏览器控制（桥接 cua-driver 与 chrome-devtools-mcp）、桌面键鼠操控、WinRT OCR 与模板找图。支持 Antigravity 插件、Cloudflare Tunnel Streamable HTTP 与 npx --stdio 三种部署方式；dispatch_agent 可将任务异步派发给本机已装的 Claude Code/Codex/Cline 等智能体并做任务管理与验收。
+一个跨平台（Windows/macOS/Linux）MCP 服务器，向 Gemini 网页版、桌面端及任意 stdio MCP 客户端提供 48 个本地工具：代码读写与 Git 操作、免 Shell 的 Node/Python 脚本执行、双栈浏览器接管（桥接 cua-driver 与 chrome-devtools-mcp）、Windows 桌面 GUI 操控、WinRT OCR/模板找图/视觉识图，以及 dispatch_agent 把任务异步派给用户自选的本机智能体。支持 Tailscale Funnel、Cloudflare Tunnel 与 --stdio 三种接入方式，鉴权提供 SecretPath 与 OAuth 2.1+PIN 两种模式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 48 个 MCP 工具覆盖文件、脚本、浏览器、桌面操控与 OCR
-- dispatch_agent 可插拔派活给本机自选 AI 智能体（扫描/勾选接入）
-- 三种接入方式：Antigravity 插件、Cloudflare Tunnel HTTP、npx --stdio
-- 零重型环境依赖，无需 Python/OpenCV/ripgrep 即可运行核心能力
+- 48 个本地工具统一接入 Gemini Custom apps 或任意 MCP 客户端
+- dispatch_agent 可插拔派活给本机 Claude Code/Codex/Cline 等智能体，支持多任务并发等待
+- Tailscale Funnel 免域名固定 HTTPS + SecretPath 一键换锁 / OAuth 2.1+PIN 二选一鉴权
+- 零重型依赖：无需 Python/OpenCV/ripgrep 即可运行核心能力（L56）
 
 ## 适用场景
 
-- 让 Gemini 网页版读写本机代码并跑脚本与校验
-- 把大工程任务派给 Claude Code/Codex 等本机智能体后台执行
-- 通过对话自动化操控 Windows 桌面软件与浏览器
-- 手机端浏览器登录 Gemini 继续带 MCP 的会话
+- 让 Gemini 网页版直接读写本地代码库并跑脚本、跑检查
+- 把大型工程任务异步派给本机已装的 AI 编程智能体并验收结果
+- 通过对话操控浏览器与 Windows 桌面软件（含 OCR 定位与找图）
+- 手机/外网经 Tailscale 或 Cloudflare Tunnel 安全访问本机 MCP
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` · 领域:Agent 开发
+`多智能体` `浏览器自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **Gemini Local Master Hub（v1.6.0）** 同时支持**永久固定公网 HTTPS 隧道（Streamable HTTP + Cloudflare Named Tunnel）**与标准 **`--stdi
+> L15: **Gemini Local Master Hub（v1.7.0）** 现已全面支持 **Windows / macOS / Linux 三端原生运行**，内置 **Tailscale Funnel（无需买域名免费固定 `*.ts
 > L17: - **多端协同 = 中控大脑**：遇到超大型多文件工程或长耗时任务，用 `dispatch_agent` 一键异步派活给**你自己选定接入**的本机智能体（Claude Code / Codex / Cline / OpenCo
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f30094f3a121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c7d2fd29540c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
-**为 AI agent/仪表盘界面提供动效 React 组件的 MIT 库**
+**面向 AI agent/仪表盘/结账界面的 React 动效组件库**
 
-面向 AI 聊天、agent 流程、仪表盘与结账界面的动效 React 组件库，TypeScript 编写，基于 Tailwind CSS 4 与 Motion。本仓库为免费集，含 72 个 MIT 组件，每个为单一 .tsx 文件，附 live demo、props 表、无障碍说明与 agent prompt。安装路径有三：复制文件、shadcn CLI（registry）、交由编码 agent（prompt/skill/MCP server）。支持 Light/Dark 与 reduced-motion 降级。另有付费 Pro 集不在本仓库。
+提供 72 个 MIT 许可的免费 React 组件（每组件一个 .tsx 文件），覆盖 AI 聊天与 agent 流程、仪表盘图表、表单与结账等界面，基于 TypeScript、Tailwind CSS 4 与 Motion 编写，含 Light/Dark 主题、键盘可访问性与 reduced-motion 回退。设计为可被编码 agent 使用：提供 shadcn registry、MCP 服务器与 Claude Code skill，组件页附带可粘贴给 agent 的提示词。另有 Pro 付费组件集（395 组件等），不在本仓库内，需许可密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 72 个免费组件，MIT 许可，每个为单一 .tsx 文件
-- 提供 shadcn registry、MCP server 与 Claude Code skill 供 agent 检索安装
-- 支持 Light/Dark 主题、键盘操作与屏幕阅读器标签、reduced-motion 降级
-- 颜色/圆角/阴影集中在 styles/tokens.css 变量中
+- 72 个免费组件，MIT 许可，每组件一个 .tsx 文件
+- 提供 shadcn registry、MCP 服务器与 Claude Code skill 供 agent 检索安装组件
+- 基于 Motion 的动效，支持 reduced-motion 回退
+- 颜色/圆角/阴影由 styles/tokens.css 中 CSS 变量统一管理
 
 ## 适用场景
 
-- 为 AI agent 应用搭建运行卡片、审批请求等界面
-- 用编码 agent 通过 prompt 或 MCP 自动添加组件
-- 搭建带动效的仪表盘、图表与结账表单
+- 为 AI 聊天或 agent 运行界面搭建前端 UI
+- 用 shadcn CLI 或编码 agent 按名安装动效组件
+- 构建带图表与计数动效的仪表盘页面
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d7d9d06416fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7a8d059e2a6f` · [字段定义](../../DATASET.md)*

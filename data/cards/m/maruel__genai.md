@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
-**Go 开发者的统一 LLM 接入库：多后端补全/工具调用/流式输出**
+**Go 语言的统一 LLM 接入库：多后端客户端与类型化工具调用**
 
-面向 Go 语言的 AI/LLM 接入库，为约 25 个 provider 提供统一客户端 API：同步与流式补全（含思维链）、基于 Go 反射的结构化工具调用、Go struct 直接序列化为 JSON schema 输出、嵌入、实时音视频会话、多模态输入输出（图像/PDF/音频/视频）、Web 搜索、批量处理、文件上传、token 用量与配额解析、HTTP 层录制回放的冒烟测试。无状态设计，依赖少，附各 provider 实际行为的 scoreboard 与可 go run 的示例集。
+面向 Go 开发者的 LLM 客户端库，统一封装 25+ 后端的同步/流式/实时/嵌入调用。关键机制：基于反射的工具调用（Go struct 直接声明）、原生 JSON struct 序列化解码回复、`Provider.SystemOne()` 类型化决策推断、HTTP 层录制回放的冒烟测试、基于各 provider 实际行为生成的 scoreboard 能力矩阵。设计为无状态、少依赖；限制为后端能力覆盖依赖各 provider 自身支持程度（见 scoreboard 中 ❌/💨 标记）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 约 25 个 provider 的统一接入，含本地运行的 llama.cpp 与 Ollama
-- 基于 Go 反射与 struct 序列化的类型安全工具调用与 JSON schema 输出
-- go 1.23 迭代器流式输出，覆盖思维链与工具调用
-- HTTP 层录制回放的冒烟测试与 provider 行为 scoreboard
+- 25+ 后端统一客户端（Anthropic/Gemini/OpenAI/DeepSeek/Ollama/llama.cpp 等），含 sync/stream/realtime/embedding 模式
+- 基于反射的工具调用：以 Go struct 描述工具，无需手写 JSON
+- HTTP 层录制回放冒烟测试，testdata 保存真实调用轨迹
+- 按 provider 实际行为生成 scoreboard 能力矩阵（工具调用/JSON/Batch/引用等）
 
 ## 适用场景
 
-- 在 Go 服务中接入多家 LLM 后端做文本补全与流式输出
-- 用 Go struct 定义工具让 LLM 调用
-- 构建需要嵌入、引用、Web 搜索的 RAG 应用
-- 对 API 调用做录制回放的可复现测试
+- 在 Go 服务中接入多家 LLM 后端并保持类型安全
+- 为 LLM 应用注册 Go 结构体形式的工具调用
+- 用录制回放做离线冒烟测试以控制 API 成本
+- 比较各 provider 对工具调用、JSON schema、引用等特性的实际支持情况
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7503a2bd9f32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `85e54daa693b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 32 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/andykear/Peer) · [官网](https://www.clockworkct.co.uk) · 个人维护
 
-**让 Claude 像独立思考同事的提示词技能，抑制附和与空话**
+**让 Claude 像独立思考同事一样讨论的 Claude Code 技能**
 
-单文件 SKILL.md 形式的 Claude Code 技能：改变 Claude 的应答习惯——先表态再回答、追问关键事实、无新论据时不因施压让步、有新信息时改变观点并说明原因、省去恭维与复述等填充内容；对已决定的事项不再重开争论。README 记录了作者在 Claude Opus/Sonnet 与 Fable 上 144 对盲测对比及复测，全部测试脚本与记录在 tests/ 目录。也支持粘贴到 ChatGPT、Cursor 的自定义指令，但作者仅在 Claude Code 中测量。许可为 CC BY 4.0。
+一个单文件 SKILL.md 形式的 Claude Code 技能，安装到 ~/.claude/skills/ 后改变 Claude 的回答行为：先做判断再回答、必要时追问关键事实、在被无理由反驳时坚持立场、在有新论据时更新观点、去掉奉承与装饰性列表。作者用 144 组对照对话及三轮复测验证效果，并说明评委为 Claude 模型、仅在 Claude Code 中测试等局限；同时在 CLAUDE.md 加一行可提高技能自动加载率。CC BY 4.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单文件 SKILL.md，放入 ~/.claude/skills/peer/ 后以 /peer 调用
-- 先决策表态、只追问改变答案的那一个事实
-- 无新论据不因推搡让步，有新论据则改变并说明原因
-- 144 对盲测对比与复测的完整记录和复跑脚本在 tests/ 目录
+- 单文件 SKILL.md 安装，另需在 CLAUDE.md 加一行触发指令
+- 行为机制：先判断、追问关键事实、无新论据不妥协、有新论据即更新
+- 附三轮 288 次对话的对照测试记录与复现脚本
+- 支持 /peer 直接调用，也可粘贴到 ChatGPT/Cursor 自定义指令
 
 ## 适用场景
 
-- 在 Claude Code 里把 AI 当作能反驳自己的讨论伙伴
-- 减少 AI 附和、恭维和列表堆砌等应答习惯
-- 把文本粘贴到 ChatGPT/Cursor 自定义指令以复用该行为设定
+- 想找个能反驳我的 AI 讨论伙伴来打磨方案
+- 减少 Claude 的迎合式回答和空洞列表输出
+- 在决策讨论前让它先指出缺失的关键信息
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Peer makes Claude work more like an experienced colleague you can use as a sounding board, so you can work through
-> L89: The skill is one file, SKILL.md. In Claude Code it goes in `~/.claude/skills/peer/`, and you can call it
-> L90: with `/peer`. For ChatGPT, Cursor and others, paste its text into the custom instructions. I have only measured it 
+> L101: The skill is one file, SKILL.md. In Claude Code it goes in `~/.claude/skills/peer/`:
+> L107: Then add this line to your `~/.claude/CLAUDE.md`. Without it, Claude loaded the skill by itself in only 12 of 34 t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e253645d3245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a75bd63b0c90` · [字段定义](../../DATASET.md)*

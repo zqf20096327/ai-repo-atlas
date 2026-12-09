@@ -2,9 +2,9 @@
 
 ⭐ 65 · R · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/SchlossLab/mikropml) · [官网](http://www.schlosslab.org/mikropml) · 组织维护
 
-**面向监督学习的 R 语言机器学习流水线工具包**
+**给研究者用的 R 监督式机器学习流水线包**
 
-R 包，为分类与回归问题构建机器学习模型，实现 Topçuoğlu 等（2020）描述的 ML 流水线，对数据预处理、超参数调优、交叉验证、测试、模型评估与解释步骤提供默认合理配置。底层依赖 caret、glmnet、randomForest、xgboost 等建模库。可从 CRAN、r-universe、GitHub 安装，亦提供含全部依赖的容器镜像与配套 Snakemake 工作流（可本地或 HPC 运行）。最初面向微生物组分类问题实现，后扩展到通用场景。
+用于分类与回归问题的 R 包，实现 Topçuoğlu 等人 2020 年描述的机器学习流水线，内置数据预处理、超参数调优、交叉验证、测试、模型评估与解释等步骤的默认配置。面向需要构建监督式机器学习模型的用户，尤其是微生物组分类研究者。支持 CRAN、r-universe、GitHub 源码、conda/mamba 多种安装方式，并提供含全部依赖的容器镜像与配套 Snakemake 工作流以便本地或 HPC 上复现运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ R 包，为分类与回归问题构建机器学习模型，实现 Topçuoğlu �
 
 ## 能力要点
 
-- 一条函数完成预处理、调参、交叉验证、评估的完整流水线
-- 支持多种模型（glmnet、randomForest、xgboost、rpart、SVM 等）
-- 提供含全部依赖的容器镜像与 Snakemake 工作流
-- 发表于 JOSS，有论文与教程视频
+- 一条 run_ml 接口覆盖预处理、调参、交叉验证、评估与解释
+- 提供含全部依赖的容器镜像（docker/podman/singularity 均可拉取）
+- 配套 Snakemake 工作流，支持本地与 HPC 运行以提升可复现性与扩展性
+- 源自微生物组分类研究，方法适用于其他领域
 
 ## 适用场景
 
-- 在 R 中快速跑通带交叉验证与调参的分类/回归分析
-- 微生物组数据的分类建模
-- 通过 Snakemake 在本地或 HPC 上做可复现的 ML 分析
+- 对微生物组数据做分类建模
+- 为分类/回归任务快速搭建带默认参数的机器学习流水线
+- 在 HPC 上用 Snakemake 工作流批量复现机器学习分析
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ R 包，为分类与回归问题构建机器学习模型，实现 Topçuoğlu �
 
 > L16: An interface to build machine learning models for classification and
 > L17: regression problems. `mikropml` implements the ML pipeline described by
+> L20: tuning, cross-validation, testing, model evaluation, and interpretation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `efcac79aeb3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eadb5ba58f28` · [字段定义](../../DATASET.md)*

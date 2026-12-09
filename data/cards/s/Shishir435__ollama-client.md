@@ -2,15 +2,15 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
 
-**浏览器侧边栏扩展：直接在浏览器中对话本地 LLM**
+**浏览器侧边栏扩展，连接本地 LLM 服务聊天**
 
-以浏览器侧边栏形式提供本地 LLM 聊天界面的扩展：内置 Ollama、LM Studio、llama.cpp 三个本地后端，支持任意 OpenAI 兼容服务器与 Anthropic 作为自定义 provider；提供流式输出、停止/重生成、分支编辑、本地 RAG（混合关键词+向量检索，离线嵌入内置）、标签页上下文附加、可选 web search，以及实验性的浏览器 agent。数据与聊天记录均存储本地。Chrome 系商店与 Firefox Add-ons 可安装，开发者可用 pnpm 从源码构建；可选 olc CLI（Node.js 22.12+）自动配置 Ollama 访问。
+以 Chrome/Firefox 侧边栏形式运行的浏览器扩展：连接本地模型服务器（Ollama、LM Studio、llama.cpp），支持流式对话、分支、标签、导出备份；内置本地 RAG（关键词+向量混合检索，离线嵌入随扩展捆绑）、标签页上下文附加、选中文本发送聊天，另有实验性浏览器 agent（仅 Chromium）。附带 olc CLI 自动配置 Ollama 跨域访问并可经 Docker 启动 SearXNG 私有搜索。聊天记录、文件与嵌入均存储本地。面向在本地运行 LLM 的用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 Ollama / LM Studio / llama.cpp 后端，支持 OpenAI 兼容服务器与 Anthropic 自定义 provider
-- 本地 RAG：混合关键词+向量检索，离线嵌入内置扩展
-- 浏览器上下文：附加标签页、选中文本、文件或图像；实验性浏览器 agent（仅 Chrome 系）
-- 隐私屏幕可查看/备份/清除全部本地存储数据
+- 内置 Ollama、LM Studio、llama.cpp 三种本地 provider，支持任意 OpenAI 兼容服务器
+- 本地 RAG：混合关键词+向量检索，离线嵌入随扩展捆绑
+- olc CLI 自动配置 Ollama 跨域访问，并可用 Docker 启动 SearXNG 私有搜索
+- 浏览器 agent（实验性）可打开网页、点击、填表，操作前需确认
 
 ## 适用场景
 
-- 在浏览器侧边栏中与本地模型对话，不依赖云端 API
-- 对自己文件做本地检索问答（RAG）
-- 让具备工具能力的模型读取当前标签页内容辅助浏览
-- 通过 SearXNG 搭建本地隐私 web search
+- 在浏览器侧边栏与本地运行的模型对话
+- 对本地文件做检索问答（RAG）
+- 把网页选中文本或标签页内容直接发给模型
+- 通过本地 SearXNG 实现不外泄查询的联网搜索
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L3: A browser side panel for chatting with local and self-hosted LLMs. Your chats, files and embeddings stay on your mac
 > L24: - **Providers:** Ollama, LM Studio and llama.cpp built in; vLLM, LocalAI, KoboldCPP or any OpenAI-compatible server
+> L51: |Ollama|`http://localhost:11434`|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7f7a654d427a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2d080bbb06b2` · [字段定义](../../DATASET.md)*

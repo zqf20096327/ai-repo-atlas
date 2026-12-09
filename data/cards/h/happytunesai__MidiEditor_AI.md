@@ -1,36 +1,37 @@
 # happytunesai/MidiEditor_AI
 
-⭐ 31 · C++ · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 个人维护
+⭐ 31 · C++ · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 组织维护
 
-**带 AI 副驾驶的 Windows MIDI 编辑器，自然语言作曲改谱**
+**给音乐创作者的自然语言 MIDI 编辑器，内置 MidiPilot AI 副驾**
 
-免费 GPL-3.0 的 Windows 桌面 MIDI 编辑器，基于 Meowchestra/MidiEditor 分支，功能包括钢琴卷帘编辑、MIDI 录制与播放、内置 FluidSynth、音频导出（WAV/FLAC/OGG/MP3）、Guitar Pro/MusicXML/MuseScore 导入、Commodore 64 SID 文件支持与 FFXIV 吟游诗人演奏约束工具。其中 AI 部分 MidiPilot 副驾驶：通过自然语言对话作曲、编辑、变换与分析 MIDI，支持 Agent 多步工具调用模式，可接入 OpenAI、OpenRouter、Gemini、Ollama 等多提供商，并内置 MCP 服务器供 Claude Desktop、Cursor 等客户端操作 MIDI。以 GitHub Releases 的 zip 包提供安装。
+基于 Meowchestra/MidiEditor 的 Windows 桌面 MIDI 编辑器，内置 MidiPilot 副驾：自然语言作曲、编辑、变换与分析，支持 Agent 多步工具调用、Creator（语言模型规划、MIDI 模型逐段谱写）、Simple（SSE 流式）三种模式。模型经内置管理器下载后本地运行，无需 Python/服务器/账号，CPU 或 NVIDIA GPU 均可。另含转录、Guitar Pro/MusicXML/MuseScore 导入、FFXIV 吟游诗人约束工具、内置 FluidSynth 与音频导出等完整编辑器功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MidiPilot AI 副驾驶：自然语言作曲/编辑/变换/分析 MIDI，Agent 多步工具调用与逐工具撤销
-- 多提供商支持：OpenAI、OpenRouter、Google Gemini、Ollama 及任意 OpenAI 兼容端点
-- 内置 MCP 服务器，Claude Desktop、VS Code Copilot、Cursor 可直接编辑 MIDI
-- FFXIV Bard 模式：演奏约束、鼓分轨、声部上限审计与可玩性检查
-- Guitar Pro/MusicXML/MuseScore 导入与 MusicXML 导出，SID 文件经 libsidplayfp 播放
+- MidiPilot：自然语言作曲/编辑/分析，Agent 模式多步工具调用与按调用粒度撤销
+- 本地模型管理器：模型在 PC 内运行，无需 Python、服务器或账号
+- 录音转 MIDI 转录（MuScriptor），每乐器一轨并检测速度/小节
+- Song Plan：语言模型规划段落，MIDI 模型逐段谱写
+- 支持 Guitar Pro GP1-GP8、MusicXML、MuseScore 导入及 C64/SID 播放
 
 ## 适用场景
 
-- 用自然语言让 AI 帮我作曲、改编和分析 MIDI 文件
-- 为 FFXIV 游戏内演奏准备符合约束的乐谱
-- 让 Claude Desktop 或 Cursor 通过 MCP 直接编辑我的 MIDI 工程
+- 用日常语言描述想要的乐段，让 AI 生成多个变体挑选
+- 把录音转成多轨 MIDI
+- 为 FFXIV 吟游诗人演奏准备符合约束的 MIDI 文件
+- 在局域网/广域网上多人实时协作编辑 MIDI
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 
 ## 证据(README 行号)
 
-> L23: MidiEditor AI is a free MIDI editor with **MidiPilot** - an integrated AI copilot that can compose, arrange, analyz
-> L50: |🤖 **MidiPilot AI Copilot**|Compose, edit, and transform MIDI via natural language chat with live Agent streaming|
+> L24: MidiEditor AI is a free MIDI editor with **MidiPilot** - an integrated AI copilot that can compose, arrange, analyz
+> L55: |📦 **Models on Your PC**|A model manager downloads the models that run inside the editor - no Python, no server, no
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `52204260f8a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d536a205923e` · [字段定义](../../DATASET.md)*

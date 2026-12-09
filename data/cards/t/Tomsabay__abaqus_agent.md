@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Tomsabay/abaqus_agent) · [官网](https://tomsabay.github.io/abaqus_agent/) · 个人维护 · 中文 README
 
-**Abaqus 仿真本地 QA 与回归框架：可复现实验胶囊与结果校验**
+**面向 Abaqus 工程师的 AI 仿真工作台：从 CAD/规格生成并校验真实求解**
 
-面向 Abaqus FEA 团队的本地仿真质量保障工具：将 .inp 或 spec 经语法检查、求解器运行、ODB KPI 提取、物理契约校验到 diff 报告组织成可复现的实验胶囊（capsule.json 含输入、哈希、环境与溯源）。核心为确定性、可审计的流程，LLM、MCP 客户端、Codex、Claude Code 或 Web UI 均为可选前端。提供 spec 方言经 getattr 通用派发调用 Abaqus API，并以 expect 块与 41 个 gate 校验；含 Solver Doctor 日志诊断（30+ 模式）、报告导出与案例记忆检索。限制：必须有 Abaqus 许可环境，无 Abaqus 时拒绝运行而非近似；CalculiX 备用后端已移除。
+围绕 Abaqus 的 AI 代理工作台：读取 .step/.stp CAD 或 YAML 规格方言，自动导入 Abaqus CAE、划分 C3D10 网格、求解并输出安全系数判定、独立交互式 3D 应力 HTML 与 Word 报告；提供多轮非收敛自愈、静默失败防火墙与自动修复、自主重量优化与 .inp 扫参；以 MCP 服务器接入 Cursor/Claude Code，使 AI 编码代理可调用求解、诊断、修复、diff 等工具。底层以 expect 校验块对几何、网格、装配、接触做拒收式检查，附带 41 项真实求解器验证门。运行依赖本机 Abaqus，另有浏览器版零安装 Playground。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- spec→语法检查→求解→ODB KPI→物理契约→diff 报告的确定性管线，产出含溯源的实验胶囊
-- 通用派发直接调用 Abaqus Part/ConstrainedSketch API，用 expect 块与 41 个 gate 做实测校验
-- Solver Doctor 从 .msg/.sta/.log/.dat 诊断 30+ 已知求解失败模式
-- MCP QA 工具、CLI、API、Web UI 多通道暴露胶囊/契约/diff/doctor 内核
+- .step CAD + 一句话描述 → 本地 Abaqus 求解 + 安全系数判定 + 3D 应力 HTML + Word 报告
+- 多轮非收敛自愈（*Cload→*Boundary→*Static, stabilize→*Controls 逐级升级）
+- 7-trap 静默失败防火墙与一键 Auto-Fix，expect 校验块对几何/网格/装配/接触做拒收式检查
+- MCP 服务器暴露 run_simulation_diff、diagnose_solver_logs 等 8 个工具供 Cursor/Claude Code 调用
 
 ## 适用场景
 
-- 把 Abaqus 运行变成可复现、可对比基线的实验胶囊
-- 在交付客户前用物理契约校验 ODB KPI 是否在合理范围
-- 团队仿真结果回归：对比两次运行的输入、KPI 与产物的结构化差异
-- 让 MCP 客户端或 LLM 前端在自己的 Abaqus 环境里执行经校验的仿真工作流
+- 把 SolidWorks/UG/CATIA 的 CAD 零件直接送入自动 FEA 求解并出报告
+- 让 AI 编码代理通过 MCP 具备运行与诊断 Abaqus 仿真的能力
+- 诊断并修复不收敛的 .msg/.sta 求解日志
+- 对已有 .inp 做参数扫掠与减重优化迭代
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` `代码生成` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Local Simulation QA & Regression Framework for Abaqus FEA.**
-> L18: Abaqus Agent runs in your own Abaqus-licensed environment. The core is deterministic and auditable; LLMs, MCP clien
+> L15: > **Drop any `.step` CAD part from SolidWorks/UG/CATIA + one sentence → get a real local Abaqus C3D10 solve, Safety
+> L51: Drop this into `.cursor/mcp.json` or Claude Desktop config to give your AI coding agent native Abaqus superpowers (
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9fadf43f3a3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `50141ca2b5b2` · [字段定义](../../DATASET.md)*

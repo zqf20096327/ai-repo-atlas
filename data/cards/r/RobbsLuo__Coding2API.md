@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
-**把多个 AI 编码订阅渠道封装成 OpenAI/Anthropic 兼容 API 的网关**
+**给开发者的多渠道编码订阅凭证池，封装为 OpenAI 兼容 API**
 
-自托管 API 网关：将 12 个内置上游渠道（CodeBuddy 国内/国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code）与可选通用 OpenAI 兼容上游统一封装为 OpenAI / Responses / Anthropic / Gemini 兼容端点。核心机制包括公共凭证池与三角色管理、按健康度与额度的凭证调度、多轮会话粘性、按渠道凭证加载模型列表、额度探测与签到、按人用量统计与审计日志。README 声明为逆向接口，仅供学习研究，未做安全审计，公网部署建议反向代理加鉴权。
+将 CodeBuddy（国内/国际）、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀等上游渠道统一封装为 OpenAI / Responses / Anthropic / Gemini 兼容 API。核心机制包括公共凭证池与健康度调度、多轮会话粘性、模型列表按凭证加载、额度探测与签到、按人用量统计与月度账单导出、三角色权限与审计日志。明确声明为逆向接口、仅供学习研究，未做安全审计；需 Python 3.12+ / uv / Node.js 24+ 运行，官方文档只写 Linux/macOS 部署（Windows 走 WSL2/Docker）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多协议出口：/v1/chat/completions、/v1/responses、/v1/messages、/v1beta/generateContent、/v1/embeddings
-- 公共凭证池：健康度调度、会话粘性、凭证权重与模型级限流
-- 管理台：三角色（admin/operator/viewer）、审计日志、脱敏统计、Prometheus /metrics
-- 模型名三字段归一（原代号/归一键/展示名）与自定义别名、按请求特征分档选模型
+- 多协议出口：OpenAI chat/completions、Responses、Anthropic /v1/messages、Gemini SDK 形状、embeddings
+- 凭证池健康度调度与权重重排、多轮对话粘同一凭证
+- 三角色（admin/operator/viewer）、一次性激活、登录与写操作审计
+- 脱敏统计、SSE 实时日志、Prometheus /metrics
 
 ## 适用场景
 
-- 团队共享多个 AI 编码订阅账号的额度，统一 API 出口
-- 用 OpenAI 兼容客户端（如 Claude Code / Codex CLI）接入这些渠道
-- 按人统计用量与成本，做内部账单与审计
+- 把多个编码订阅渠道的额度聚合成一个统一 API 供客户端调用
+- 团队共享凭证池并按人统计用量与成本
+- 需要流式、思考 token、模型别名等细节控制的自建客户端接入
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L8: 把 12 个内置渠道（CodeBuddy 国内 / 国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code）与可
+> L8: 把 13 个内置渠道（CodeBuddy 国内 / 国际、TRAE SOLO、OpenCode Zen、OpenCode Go、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、
 > L15: - **多协议出口**：`/v1/chat/completions`（流式 / 非流式）、`/v1/completions`、`/v1/responses`（Codex CLI）、`/v1/messages`（Claude Cod
-> L16: - **统一调度**：扁平名按健康度选号，`模型@渠道` 强制。顺序：免费渠道 → 在途最少 → 到期额度（36h 主窗口，打平比 7 天）→ 健康度 / 分级冷却 → 同分按 id。凭证**权重**（`-1000..1000`）
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `694cf4ccace3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8b1abcb88529` · [字段定义](../../DATASET.md)*

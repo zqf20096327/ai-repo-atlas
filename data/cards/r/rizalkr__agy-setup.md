@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
 
-**为 Antigravity CLI/IDE 提供省 token 的配置包：9 种编排预设与 42 技能库**
+**为 Google Antigravity CLI/IDE 提供分档 Token 优化配置**
 
-面向 Google Antigravity（CLI/App/IDE）的可移植配置集：通过 9 个 Orchestrator 预设（Argon/Neon/Carbon 系列）分别指定规划与执行模型及上下文压缩阈值；保持全局 mcp_config.json 为空以避免工具 schema 注入，MCP 服务器按项目配置；提供全局 skill-router 按需加载 42 个分类技能、Context Guardian 自动压缩建议器，以及读取本地 transcript.jsonl 的零依赖 token 用量统计 CLI。提供 agent 驱动、Bash 与 PowerShell 三种安装路径，非破坏式覆盖（自动备份）。
+一套面向 Google Antigravity（CLI/App/IDE）的可移植配置，覆盖 Windows/macOS/Linux。核心机制：按模型家族（Argon/Neon/Carbon）与 Token/信用预算划分 9 个编排预设，分离 Planner 与 Executor 模型；全局 mcp_config.json 保持为空以避免 MCP 工具 schema 注入；Global Skill Router 按需从 64 技能库加载技能；Context Guardian 按预设阈值监控步数与 token 并提示 /compact；附 agy-token-stats 统计本地 token 用量。限制：依赖 Antigravity CLI v1.5.15–1.5.16，技能库偏向前端/全栈栈。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 9 个预设按系列与质量档分别指定规划/执行模型与压缩阈值
-- 全局 skill-router 按需加载 42 个分类技能（8 类）
-- Context Guardian 监控步数与 token 阈值并生成 /compact 命令
-- agy-token-stats 统计 token 用量、缓存命中率与压缩前后对比
+- 9 个编排预设按模型家族与预算区分 Planner/Executor 模型
+- 全局 MCP 配置为空，项目级 MCP 服务器按项目放置
+- Skill Router + 分类技能库（64 个入门技能，10 类）
+- Context Guardian 自动压缩建议与 token 用量统计 CLI
 
 ## 适用场景
 
-- 为 Antigravity CLI/IDE 快速套用省 token 的编排配置
-- 在多台机器间同步一致的 agent 编码设置
-- 按 token/credit 预算选择不同质量档位
-- 追踪本地 CLI/IDE 的 token 消耗与压缩行为
+- 在不同任务规模下为 Antigravity 选用不同的 Token/质量档位
+- 多机器间迁移一致的 Antigravity 配置
+- 限制未用 MCP 工具 schema 与技能对上下文的占用
+- 统计每日/每周 token 用量与缓存命中率
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: # Antigravity (AGY) Token-Optimized CLI & IDE Setup
 > L3: A portable, token-disciplined configuration for **Google Antigravity (CLI, App, and IDE)** across **Windows, macOS, 
-> L23: 1. **Orchestrator Mode (Plan-Execute)**:
-> L32: 4. **Global Skill Router + Categorized Skill Library (42 Skills)**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3c091a401acc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6f1f2bce6e15` · [字段定义](../../DATASET.md)*

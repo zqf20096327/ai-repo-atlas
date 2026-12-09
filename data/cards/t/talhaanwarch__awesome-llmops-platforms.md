@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
 
-**面向 LLM 运维的开源工具清单：160 个可自托管工具按类编排**
+**开源 LLMOps 工具策展清单：追踪、评测、网关、护栏与提示管理**
 
-收录 160 个用于在生产环境运行 LLM 应用的开源工具的策展清单，按一体化平台、可观测性与追踪、OpenTelemetry 埋点、评估测试、红队安全测试、护栏六个类别组织表格。每张表按 GitHub star 排序，GitHub Action 每周刷新 star 数、许可证与最后提交日期。范围限于可自行运行的工具，排除论文、课程、模型基准与 agent 框架。
+收录 160 个用于在生产环境运行 LLM 应用的开源工具的策展清单，按追踪与可观测性、OpenTelemetry 埋点、评测与测试、红队安全测试、护栏、提示管理等类别组织表格。每张表按 GitHub stars 降序排列，GitHub Action 每周刷新星数、许可证与更新日期。清单限定可自行运行的工具，排除论文、课程、模型基准与 agent 框架，并标注 archived 与 inactive 状态条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 160 个开源工具，覆盖追踪、评估、网关、护栏与提示词管理
-- 表格按 GitHub star 排序，每周由 GitHub Action 自动刷新
-- 标注条目的许可证、是否归档与是否不活跃
-- 范围限定可自托管工具，排除论文、课程与 agent 框架
+- 160 个开源工具按 5+ 类别组织成表格
+- GitHub Action 每周自动刷新星数、许可证与更新日期
+- 标注 archived / inactive 状态以便筛选
+- 限定可自托管工具，明确排除论文、课程与 agent 框架
 
 ## 适用场景
 
-- 为 LLM 应用生产部署挑选追踪或评估工具
-- 按许可证条件筛选可商用的开源 LLMOps 工具
-- 查找针对提示注入与越狱的红队测试工具
+- 为 LLM 应用选型追踪、评测或网关类工具时查找候选
+- 按开源许可证与维护活跃度筛选 LLMOps 工具
+- 搭建 LLM 生产链路前了解各环节工具生态的覆盖情况
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A curated list of **160 open-source tools for running LLM applications in production**: tracing, evaluation, gateway
 > L5: Every table is sorted by GitHub stars, highest first. A GitHub Action refreshes the stars, licenses and dates every 
+> L7: This list covers tools you can run yourself. It leaves out papers, courses, model benchmarks and agent frameworks. O
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `da4447708376` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fb422f869e7f` · [字段定义](../../DATASET.md)*

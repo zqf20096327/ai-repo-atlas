@@ -1,10 +1,10 @@
 # besidka/besidka
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 个人维护 · 中文 README
 
-**自带 API Key 的开源 AI 聊天应用，按用量付费**
+**BYOK 自托管 AI 聊天应用：自带 API key 按量付费多模型对话**
 
-面向不想再订阅 AI 服务的日常用户的 BYOK（bring your own key）聊天应用：用户在开发者控制台创建 API Key 后接入多家 LLM 提供商（Anthropic、Google、OpenAI、xAI、DeepSeek、Moonshot、Qwen），并可经 Vercel/Cloudflare/OpenRouter 网关路由。功能含多模型切换、网页搜索、推理模式、AI 生图、深度研究、对话分支与分享、项目管理、可恢复流。基于 Nuxt + Cloudflare Workers 技术栈，提供托管站点 besidka.com，也可自托管，本地运行需 PNPM 并执行一系列 wrangler/D1 迁移步骤；设计目标环境为 Cloudflare Workers。
+开源的 BYOK（自带 key）AI 聊天应用，用户在各服务商开发者控制台创建 API key 后接入，按用量付费，每条消息显示价格，可在同一对话中切换多家模型。功能包括网页搜索、推理模式、图像生成、深度研究报告、文件附件、对话分支、分享链接、Projects 组织与记忆管理。面向每天使用 AI 做搜索、翻译、PDF、图像或代码、不愿再付订阅费的用户。设计为运行在 Cloudflare Workers 上，提供托管站点，也可自托管部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- BYOK 接入 Anthropic/Google/OpenAI/xAI/DeepSeek/Moonshot/Qwen，可经 Vercel/Cloudflare/OpenRouter 网关路由
-- 显示每条消息的价格，按用量向提供商付费、无订阅无加价
-- 深度研究、AI 生图、推理模式、网页搜索（Brave/Exa/原生）
-- 对话分支、公开链接分享、项目共享指令与记忆、可恢复流
+- BYOK：接入 Anthropic、Google、OpenAI、xAI、DeepSeek、Moonshot AI、Qwen 等 provider 的自有 key
+- 多模型同一对话切换，按消息显示价格，无订阅无加价
+- 深度研究 agent 异步生成带引用报告，按任务计费
+- 对话分支、分享链接、Projects 记忆与文件管理
 
 ## 适用场景
 
-- 用一个界面切换各家 LLM 模型聊天，只付实际用量
-- 不想要 AI 订阅、愿意自己管理 API Key 的日常用户
-- 自托管一个私有的多模型聊天与深度研究工具
+- 用各家 API key 在一个界面里管理日常 AI 对话
+- 按消息价格控制 AI 使用成本
+- 自托管私有化的多模型聊天服务
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: # Besidka: open-source BYOK AI chat
 > L3: Besidka is an open-source BYOK (bring your own key) AI chat app. Pay the AI provider only for what you use, see the 
-> L9: Besidka suits people who use AI every day for search, translation, PDFs, images or code, do not want another subscri
 > L43: - **BYOK (Bring Your Own API Key):** Use your API keys from any supported LLM provider (Anthropic, Google, OpenAI, 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `3c75bfd9fe51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2f36d7dcdb2b` · [字段定义](../../DATASET.md)*

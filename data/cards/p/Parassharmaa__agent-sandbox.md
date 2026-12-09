@@ -2,9 +2,9 @@
 
 ⭐ 36 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Parassharmaa/agent-sandbox) · 个人维护
 
-**给 AI agent 开发者的 WASM 沙箱执行环境库**
+**给 AI agent 提供 WASM 沙箱代码执行环境的库**
 
-以 WASM 为基础的可嵌入沙箱运行时，供 AI agent 在隔离环境中执行命令与代码：内置 80+ CLI 工具（cat/grep/jq/git 等）、完整 sh/bash shell 解释器、Boa 引擎的 JavaScript 运行时，以及带 SSRF 防护与域名策略的安全 HTTP 网络（默认禁用）。资源限制覆盖 fuel、超时与内存，文件系统带路径穿越防护，AOT 预编译实现 <13ms 冷启动，无需 Docker/VM。提供 Rust crate 与 Node.js（NAPI）两种接入方式，附 macOS/Linux/Windows 预编译二进制。限制：JS 运行时无 Node 内置模块、单线程、shell 不支持进程派生，不适合数据库/GPU/长驻服务。
+基于 WASM 的可嵌入沙箱库，供 AI agent 安全执行命令与代码：内置 80+ CLI 工具、完整 shell 解释器（sh/bash，支持管道、变量、函数）、Boa JavaScript 运行时（ES2023+），HTTP 网络默认禁用并带 SSRF 防护、域名策略与速率限制，提供文件系统隔离与 fuel/timeout/memory 资源限制。AOT 预编译，冷启动 <13ms，无需 Docker/VM。提供 Rust 与 Node.js 绑定及多平台预编译二进制。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 80+ 内置 CLI 工具与完整 sh/bash shell 解释器
-- 内置 Boa 引擎 JavaScript 运行时，支持 ES2023+
-- SSRF 防护、域名策略与限速的安全 HTTP 网络（默认禁用）
-- fuel/超时/内存资源限制与文件系统快照变更跟踪
+- 80+ 内置 CLI 工具与支持管道/变量/函数的 shell 解释器
+- Boa JS 运行时（ES2023+），通过 node 命令或 execJs() API 使用
+- 安全 HTTP 网络：SSRF 防护、域名黑白名单、速率限制，默认禁用
+- AOT 预编译 WASM，冷启动 <13ms，资源与文件系统隔离
 
 ## 适用场景
 
-- 让文件操作类 agent 在隔离沙箱中执行代码分析、重构与 git 操作
-- 安全地评估不受信任的 JavaScript 代码
-- 以带防护的 fetch 供 agent 发起安全 API 调用
+- 让 agent 在沙箱内做代码分析、重构与 git 操作
+- 沙箱化执行 agent 生成的 JavaScript 代码
+- 带 SSRF 防护地安全调用外部 API
+- 在隔离环境中运行多步 shell 脚本
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A secure, embeddable, WASM-based sandbox for AI agents. 80+ built-in CLI tools, a full shell interpreter, a JavaScri
-> L172: **Best for:** file-manipulation agents (code analysis, refactoring, git ops), sandboxed JS evaluation, safe API ca
+> L45: - 80+ tools: cat, grep, find, sed, awk, jq, git, tar, zip, curl, seq, md5sum, and more
+> L51: - Resource limits: fuel, timeout, memory
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `44efd6e58d33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d807f621dace` · [字段定义](../../DATASET.md)*

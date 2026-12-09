@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EndLess728/react-native-mediapipe-posedetection) · [官网](https://endless728.github.io/react-native-mediapipe-posedetection/) · 个人维护
 
-**React Native 实时人体姿态检测库：MediaPipe 33 个关键点**
+**React Native/Expo 实时人体姿态检测库（MediaPipe，33 关键点）**
 
-面向 React Native/Expo 移动开发者的姿态检测库，封装 Google MediaPipe Pose Landmarker 模型，通过 VisionCamera frame processor 实现实时摄像头姿态检测，每检测到的人输出 33 个身体关键点，也支持静态图片检测。提供 usePoseDetection 等 React hooks 与 MediapipeCamera 组件，支持 GPU 加速、FPS 节流与多人数配置。限定必须启用 React Native 0.74+ 的 New Architecture（TurboModules），iOS/Android 双端支持，附 Expo config plugin 自动复制模型文件。
+基于 Google MediaPipe 的 React Native 姿态检测库，通过 VisionCamera 帧处理器实现摄像头实时检测，输出每人 33 个身体关键点及归一化到屏幕坐标的转换；支持静态图片检测、视频文件模式、GPU/CPU 委托、FPS 节流与分割掩码输出。仅支持 React Native 新架构（TurboModules），需 RN 0.74+、Android API 24+，并提供 Expo config plugin 自动拷贝模型文件。附带可下载 APK/IPA 的演示应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时检测 33 个人体姿态关键点，支持多人检测
-- 基于 react-native-vision-camera frame processor，支持 GPU delegate 与 fpsMode 节流
-- 静态图片检测（PoseDetectionOnImage）与 KnownPoseLandmarks 关键点索引
-- Expo config plugin 在 prebuild 时自动复制模型文件到原生工程
+- 实时摄像头与静态图片姿态检测，每人 33 个关键点
+- VisionCamera 帧处理器与 GPU/CPU 委托可选
+- Expo config plugin 在 prebuild 时自动拷贝模型文件
+- iOS 端内置事件节流与可配置 FPS 限制
 
 ## 适用场景
 
-- 在健身或运动类 App 中实时追踪用户身体姿态
-- 从照片或视频帧中提取人体关键点坐标
-- 构建需要姿态数据输入的 React Native/Expo 应用
+- 在健身类 App 中实时跟踪动作并计数（深蹲/俯卧撑等）
+- 对照片中的多人姿态做离线检测
+- 在 Expo 项目中集成 MediaPipe 姿态模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: High-performance pose detection for React Native using Google's MediaPipe models with optimized frame processing for
-> L19: - ✨ Real-time pose detection via `react-native-vision-camera`
-> L20: - 🎯 33 pose landmarks per detected person
+> L22: - 🎯 33 pose landmarks per detected person
+> L17: > This library **only supports** React Native's **New Architecture** (Turbo Modules). You must enable the New Archi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `63cf1fc490e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `397c2b57c15b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 35 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/thunder-id/skills) · 组织维护
 
-**ThunderID 的 agent 技能与插件集，帮助开发者接入身份服务**
+**为开发者提供的 ThunderID 接入 Agent 技能集**
 
-为使用 ThunderID（含 Wayfinder B2C 登录、AgentID AI agent 认证）的开发者提供的 agent 技能与插件集合：包含 12 个技能，覆盖安装启动 ThunderID 服务、运行消费者登录与 AI agent 认证演示，以及 React/Next.js/Express/Vue/Nuxt/Node/iOS/Android/Flutter 等框架的 SDK 集成。通过 Claude Code 插件市场、Codex 插件市场或 npx skills CLI 安装，用户以自然语言指示 agent 调用对应技能。Apache-2.0 许可。
+面向使用 ThunderID（身份认证服务）的开发者的 Agent 技能与插件集合：将安装启动服务、运行 B2C 登录演示、AgentID AI 代理认证演示，以及 React/Next.js/Express/Vue/Nuxt/Node/iOS/Android/Flutter 等平台的 SDK 接入流程封装为技能，通过 Claude Code 插件市场、Codex 插件市场或 Open Agent Skills CLI 安装，用户用自然语言向 Agent 提出需求后由其调用对应技能完成操作。采用 Apache License 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 12 个技能覆盖 ThunderID 安装、两套演示（B2C 登录、AgentID 认证）与 10 类框架集成
-- 支持 Claude Code、Codex 插件市场与 npx skills CLI 三种安装途径
-- 自然语言触发技能的使用映射表（如 'Set up ThunderID on my machine'）
+- 覆盖安装、演示与 11 个平台的 SDK 接入技能
+- 支持 Claude Code 与 Codex 两种插件市场安装方式
+- 支持通过自然语言指令触发对应技能
 
 ## 适用场景
 
-- 让 coding agent 一句话完成 ThunderID 服务的安装与启动
-- 通过 agent 快速运行消费者登录或 AI agent 认证演示
-- 在各前端/移动框架中集成 ThunderID SDK
+- 新项目中让 Agent 自动安装并启动 ThunderID 服务
+- 让 Agent 生成演示应用体验登录与 AI 代理认证流程
+- 在 React/Next.js/Vue 等应用中让 Agent 协助接入认证 SDK
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: |Skill|Purpose|When to Use|
+> L8: /plugin marketplace add thunder-id/skills
 > L31: |`thunderid-install`|Install and start the ThunderID server|New projects, initial setup|
+> L34: |`thunderid-integrate-react`|`@thunderid/react`|React apps|
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f15c28908f80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6b6d7bf74b2e` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ClickHouse/loom
 
-⭐ 294 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护
 
-**为 AI agent 提供共享长期记忆、文档检索与代码索引的 MCP 服务器**
+**给编码 agent 提供与代码关联的共享长期记忆与文档检索**
 
-自托管的 MCP 服务器，为 coding agent 提供跨会话共享长期记忆：记忆指向代码文件与符号，agent 读取或编辑相关代码时自动浮现；附带文档检索（RAG，支持 PDF/docx/pptx）、仓库代码索引（定义/调用者/变更影响查询）与多 agent 共享上下文（任务收件箱、命名空间、角色令牌）。数据存储于 ClickHouse，可选 Postgres；提供 Docker 安装脚本、Helm chart 及 Python/TypeScript SDK，默认安装无需 API key 即可启动。
+Loom 是一个自托管 MCP 服务器，为编码 agent 提供共享长期记忆、带引用的文档搜索和代码索引；记忆指向具体的文件与符号，agent 编辑代码时自动浮现相关经验教训。数据存储在 ClickHouse，可选 Postgres 存活动记忆。提供 Claude Code、Codex、Cursor 插件与 Python/TypeScript SDK，支持多用户命名空间、角色与 token 的团队部署。默认 Docker 安装，未配置 API key 时使用本地嵌入模型与假 LLM。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 记忆与代码符号关联，重构后跟随并变更告警
-- 带引文来源的文档检索（RAG），支持 PDF/docx/pptx
-- 多用户模式：命名空间、角色令牌与访问控制
-- Python/TypeScript SDK、MCP server 及 Claude Code/Codex 插件
+- 记忆链接到代码符号，代码重构时跟随并标记变更
+- MCP server + Claude Code/Codex/Cursor 插件 + Python/TypeScript SDK 多种接入方式
+- 自托管于 ClickHouse，支持多用户命名空间与角色 token
+- 带引用的文档搜索，支持 PDF/docx/pptx
 
 ## 适用场景
 
-- 让多个 coding agent 在会话间共享决策与经验教训
-- 为多用户团队部署带权限控制的 MCP 记忆服务
-- agent 编辑代码时自动获取相关记忆上下文
-- 为 runbook 与经验文档构建带来源的问答检索
+- 让编码 agent 跨会话保留并共享项目经验教训
+- 多 agent 协作时共享任务上下文与决策记录
+- 检索策略、运维手册等文档并获得出处引用
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: Loom is an open-source, self-hosted MCP server that gives your agents long-term, shared
-> L31: Agents connect through MCP, HTTP, Python or TypeScript. Self-host with Docker or
-> L52: - **A code index of your repositories** that coding agents query for definitions,
+> L48: Loom is an open-source (Apache-2.0), self-hosted MCP server. Agents
+> L49: reach it over MCP, HTTP, Python or TypeScript, and memory and the code index are
+> L98: - **Memory shared across coding agents.** Plugins load context at session start and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0b2cb3129235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0dea699d2274` · [字段定义](../../DATASET.md)*

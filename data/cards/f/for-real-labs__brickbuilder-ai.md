@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
-**用 LLM 设计乐高模型并给出搭建指南的 Agent**
+**LEGO 积木搭建 Agent：描述或给图即生成模型与搭建说明**
 
-面向乐高爱好者的搭建 Agent：用户描述或上传参考图后，LLM 设计模型，系统校验结构后输出 3D 预览、搭建说明、零件清单和可下载的 LDraw 文件，并支持继续修改。提供 brickbuilder.ai 网页、ChatGPT 插件和本地部署（Node.js+Python）三种使用方式；可选接入自有零件库存。包含多个独立 agent（Pip、Astrology、Fable），本地运行需 OpenAI 或 Anthropic API key；README 同时给出各 agent 在同一任务下的成本与零件数对照表。
+BrickBuilder（Pip）接收文字描述或参考图片，用 LLM 设计 LEGO 模型，经结构与零件可用性检查后输出 3D 预览、搭建说明、零件清单与可下载的 LDraw 文件，并支持继续修改。提供网站、ChatGPT 插件与本地运行三种方式；本地默认无需账号，需要 OpenAI/Anthropic 等 API key。含三个构建 Agent（Pip、Astrology 图像转 LDraw、Fable 脚本式沙箱执行），支持用户自建 Python recipe 与实测连接规则。README 给出各选项在单一湖畔照片上的一次运行成本与零件数对比。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 从文字描述或参考图生成模型、搭建步骤、零件清单与 LDraw 文件
-- 可基于用户自有零件库存进行搭建
-- 三种 agent：Pip（主 agent）、Astrology（图生 LDraw）、Fable（写构建脚本并在沙箱中执行）
-- 支持用户以 Python recipe 文件扩展构建规则，启动时自动发现
+- 文字或图片输入生成模型、说明、零件清单与 LDraw 文件
+- 三个独立构建 Agent：Pip、图像转 LDraw 的 Astrology、脚本沙箱执行的 Fable
+- Fable 以受限方言、独立进程、无凭证非特权账户运行模型生成的脚本
+- 用户可添加公开 Python recipe 文件，经语义检索被 Agent 选用
 
 ## 适用场景
 
-- 描述想要的作品，获得带步骤的乐高搭建方案
-- 根据一张照片生成对应的乐高模型
-- 用自有零件库存找可搭的东西
-- 为特定连接修复问题添加自定义 recipe
+- 描述想要的模型让 Pip 生成搭建说明与零件清单
+- 用一张照片让 Astrology 设计对应的 LDraw 模型
+- 基于自己的零件库存构建模型
+- 为社区贡献新的搭建 recipe 与连接修复规则
 
 ## 场景标签
 
- · 领域:创意/玩具设计
+ · 领域:创意/3D 建模工具
 
 ## 证据(README 行号)
 
 > L5: **A LEGO® building agent.** Tell Pip what you want to build, or give it a reference image. BrickBuilder uses an LLM 
-> L67: Each option is one of two methods on one model. **Thorough** is a single long conversation in which the model looks
+> L24: `npm install` downloads the official LDraw parts library to `~/ldraw` if needed. To use a different library folder,
+> L44: Astrology is an independent image-to-LDraw agent. It designs with physical parts from the Brickwith catalog, render
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fa23e3e184c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8f0c6816d5f9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Shenchangxin/yoyo) · [官网](https://shenchangxin.github.io/yoyo/) · 个人维护 · 中文 README
 
-**本地 Agent 工作站：桌面/浏览器/CLI 多入口编辑代码与生成短视频**
+**本地桌面 AI agent 工作站：一个窗口接入多个本地 agent**
 
-开源本地 Agent 工作站，桌面端为 Go + Wails v3，同一循环提供四种入口：桌面窗口、本机浏览器 UI、CLI 与局域网手机客户端。功能包括：在用户指定文件夹内编辑代码并按 hunk 审查 diff、写/Shell 命令先请求批准、USD 预算硬停、隔离 Chrome 打开工作区页面、Create/Shorts/Drama/Canvas 四条视频流水线、按需启用的第三方技能包，以及基于 BLAKE3 内容寻址 CAS 的 harness 自我精炼（须通过 Harbor 评估后人工切换生效）。模型由用户接入 OpenAI 兼容服务，密钥存本地 vault；评估器、vault 与更新器在 Agent 可改范围之外。Apache-2.0，Windows/macOS/Linux 提供安装包，Android 提供 APK。
+用 Go 与 Wails v3 编写的开源桌面应用，运行于 Windows/macOS/Linux，将今日待办、任务、技能市场、视频制作、学习与桌面伴侣集成在同一窗口。核心机制：路由器把对话请求转为工单分发给本地 agent（Claude Code、Codex 等支持 ACP 的 14 种），写入与 shell 命令先审批、按 hunk 评审 diff，USD 预算硬停；文件、聊天与密钥保留在本机 vault。模型由用户自备，默认指向 OpenAI 兼容 API。
 
 ## 筛选速览
 
@@ -20,27 +20,24 @@
 
 ## 能力要点
 
-- 一个 Go 循环四个入口：桌面、本机浏览器、CLI、局域网手机
-- harness 内容寻址（BLAKE3 CAS），自我精炼候选须通过 Harbor 评估并由用户手动切换生效
-- 写与 Shell 命令分级审批，USD 预算硬停，diff 按 hunk 审查
-- Create/Shorts/Drama/Canvas 四条短视频生成流水线，独立文件夹与独立会话
+- 一个路由器分发工单给 Yoyo 自身或 Claude Code/Codex/Gemini CLI 等 14 种本地 agent（支持 ACP v1）
+- 写入与 shell 命令先审批，diff 按 hunk 接受，USD 预算为硬停
+- 11 个技能目录市场，安装的技能以 @ 调用，技能包默认关闭
+- Create/Shorts/Drama/Canvas 视频制作线，90+ 模型插件
 
 ## 适用场景
 
-- 在自己电脑上运行会写代码、能审查每次改动的 Agent，数据不出本机
-- 文字转短视频：选题成片、章节转剧情、分镜画布
-- 在终端用 CLI 跑单轮任务或管理技能包
-- 手机与电脑同局域网配对，手机上操作电脑上的 Agent
+- 在自己电脑上运行桌面 agent 并查看它的每一步操作
+- 给多个本地 agent 分发同一任务并比较结果
+- 把日常任务交给本地 agent，聊天不上传云端
 
 ## 场景标签
 
-`编码 Agent` `视频生成` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L19: Yoyo is an open-source local agent workstation. The desktop app is Go with a Wails v3 window. It edits code in a fo
-> L26: 2. ✨ A streaming agent. `@file`, `@folder`, `@harness`, and `@skill` name the context. One `@` injects only what yo
-> L196: Shorts, Drama, and Canvas generate. **Send to finish** hands the clip to the existing cut. On the Chinese UI that 
+> L20: Yoyo is an open-source super agent for the desktop. It is written in Go with a Wails v3 window and installs on Wind
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `2ba2adbbd937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `49844321db34` · [字段定义](../../DATASET.md)*

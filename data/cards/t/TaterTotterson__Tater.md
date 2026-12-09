@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/TaterTotterson/Tater) · [官网](https://taterassistant.com) · 个人维护
 
-**本地自托管的语音/智能家居 AI 助手平台，替代云端语音助手**
+**本地自托管的 Siri/Alexa 替代语音助手，语音/智能家居/自动化一体化**
 
-本地优先的 AI 助手平台，可通过内置 llama.cpp 引擎加载 GGUF 模型或连接 OpenAI 兼容 API。覆盖语音对话、视觉、记忆、自动化、智能家居控制等场景，支持多类语音卫星硬件（VoicePE、Satellite1、Echo 等）及 Discord/Home Assistant/HomeKit/Matrix/Telegram 等门户。提供 macOS 安装包、Unraid、Home Assistant 插件、树莓派镜像、Docker 与源码多种安装方式，按 CPU/macOS/NVIDIA/ROCm/Jetson 等配置档运行。
+本地优先的 AI 助手平台：通过内置 llama.cpp 引擎加载 GGUF 模型，或连接 OpenAI 兼容 API 与 llama.cpp 服务器；语音链路覆盖 STT/TTS/唤醒词，支持 VoicePE、Satellite1、ESP32-S3-BOX 等语音卫星硬件及解锁的 Amazon Echo 设备；提供 Discord、Home Assistant、HomeKit、IRC、Matrix、Telegram 等门户接入。安装途径包括 macOS 安装包、Unraid 应用商店、HA add-on、Docker 镜像（含 NVIDIA 镜像）与本地脚本安装，WebUI 默认监听 8501 端口。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 llama.cpp 引擎加载本地 GGUF 模型，或连接 OpenAI 兼容服务器
-- 支持 VoicePE/Satellite1/ESP32-S3-BOX/Echo 等语音卫星硬件与固件
-- 提供 macOS 应用、Docker、Home Assistant 插件、树莓派镜像等安装途径
-- 按硬件提供 CPU/NVIDIA/AMD ROCm/Jetson/Edge 等运行配置档
+- 内置 llama.cpp 引擎直接加载 GGUF 模型，或接 OpenAI 兼容本地服务器
+- 支持多款语音卫星固件（VoicePE/Satellite1/S3Box/ReSpeaker/Echo 等）
+- 提供 macOS 安装包、Docker（含 NVIDIA 镜像）、Unraid、HA add-on、树莓派镜像多种安装方式
+- 门户覆盖 Discord/Home Assistant/HomeKit/IRC/Matrix/Telegram 等
 
 ## 适用场景
 
-- 在自有硬件上运行语音助手并控制智能家居
-- 通过 Home Assistant 或 HomeKit 集成语音入口
-- 用语音卫星设备在多房间部署本地助手
+- 在自有硬件上搭建不依赖云端的语音助手
+- 通过语音控制 Home Assistant 智能家居设备
+- 在 Discord/Matrix/Telegram 群组中部署助手机器人
+- 用树莓派+Satellite1 HAT 做全屋语音终端
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `推理引擎` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: **Tater** is a local-first AI platform that can run local models through **llama.cpp**, or connect to remote OpenAI
-> L80: # Installation
-> L246: The setup menu asks which runtime fits your system, creates `.venv`, installs dependencies, and saves the selected
+> L81: > **Model note:** Tater is designed around local models and local OpenAI-compatible servers such as Ollama, LM Stud
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `bef5bd2c3271` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cd8bbeda8e5f` · [字段定义](../../DATASET.md)*

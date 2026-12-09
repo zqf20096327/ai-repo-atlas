@@ -2,9 +2,9 @@
 
 ⭐ 31 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/vinta/pangu.space) · [官网](https://pangu.space) · 个人维护 · 中文 README
 
-**CJK 与西文之间自动加空格的网站与 HTTP API 服务**
+**中日韩与西文间自动加空格的网站及 HTTP API 服务**
 
-基于 pangu.js 的文本加空格服务：在中文、日文、韩文与字母数字符号之间自动插入空格，提供网页（左贴原文、右侧显示加空格结果并高亮差异）与 HTTP API（GET/QUERY/POST）。默认用正则规则处理；对负号与分隔符等歧义符号，可加 feature=ai-spacing 参数由 LLM 判定，每日 AI 配额用尽返回 429。API 对单次请求的歧义符号数量上限为 20 个。
+pangu 系列的在线服务形态：粘贴文本或在左侧输入、右侧返回加空格结果并高亮改动，同时提供 api.pangu.space/text 的 GET/QUERY/POST 接口，底层使用 pangu-js。默认基于正则规则；正则无法区分减号与分隔符等歧义符号时，可加 feature=ai-spacing 参数让 LLM 对符号逐个判定，模型失败时回退正则间距。限制包括歧义点最多 20 个、每日 AI 配额在 UTC 00:00 重置。本地开发用 npm workspaces 同时运行网站与 API。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- GET/QUERY/POST 三种方式的 /text HTTP API
-- 可选 feature=ai-spacing 由 LLM 判定歧义符号的空格
-- 网页实时预览并高亮每个新增/删除的空格
-- 返回模型逐符号的 candidates 与 label 判定结果
+- 提供网页界面与 api.pangu.space HTTP API 两种使用方式
+- feature=ai-spacing 参数让 LLM 判定歧义符号，失败时回退正则间距
+- 错误响应带 code 字段，覆盖 8 种错误类型
+- npm workspaces 结构支持同时本地运行网站与 API
 
 ## 适用场景
 
-- 写作或发布前给中英混排文本批量加空格
-- 通过 HTTP API 集成到编辑器或发布流程
-- 用 AI 模式处理负号等正则难以判定的符号
+- 给中文文章里的英文单词与数字自动补空格排版
+- 程序化调用 API 批量处理中英混排文本
+- 处理正则规则无法判断的减号等歧义符号间距
 
 ## 场景标签
 
- · 领域:文本处理/排版工具
+ · 领域:文本处理工具
 
 ## 证据(README 行号)
 
 > L3: Opinionated paranoid text spacing: automatically inserts whitespace between CJK (Chinese, Japanese, Korean) and ANS 
 > L48: Regex rules can't tell a minus sign from a separator, so add `feature=ai-spacing` to the query string and an LLM de
+> L13: Try it at pangu.space: paste text on the left, get the spaced text on the right, with every added or removed space 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fd3b6df215ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7d8c5cd64458` · [字段定义](../../DATASET.md)*

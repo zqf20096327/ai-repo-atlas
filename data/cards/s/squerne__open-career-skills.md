@@ -2,44 +2,45 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
 
-**求职场景的 8 个 Claude 技能与提示词集合，拒绝编造个人事实**
+**求职者的 Claude Code 技能集：基于真实履历改简历、模拟面试**
 
-由 JobMentis 开源的求职提示词架构：8 个技能覆盖 CV 优化、STAR 故事库、LinkedIn 规划、求职信、模拟面试、职位搜索、git 证据挖掘与 ATS 识别，共同约束是不编造用户事实——缺数据时向用户提问而非估算。提供三种使用方式：作为 Claude Code 工作区 git clone 运行（含 /apply 端到端流水线与独立审查子代理）、复制单个技能目录、或在任意聊天模型中粘贴 prompts/ 版本。个人数据默认 git-ignore 本地存储。同时对比其托管产品 JobMentis 的功能边界。
+将 JobMentis 的提示词架构开源为 8 个可安装的 Claude 技能：CV 优化、STAR 故事库、LinkedIn 内容规划、求职信、模拟面试、职位搜索、git 成就挖掘、ATS 侦测，并可组合为 /apply 端到端流程。核心机制是拒绝编造用户事实：缺数据时向用户提问而非估计，评审 subagent 逐条核对草稿中的声明。个人数据以本地 markdown 文件存储并被 git-ignore。支持 Claude Code/Desktop 插件、Cowork zip 上传，SKILL.md 格式亦可在 Codex/Cursor/Gemini CLI 中运行（仅 Claude Code 经端到端测试）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 个求职技能，核心约束为不编造用户事实、缺失数据时提问
-- /apply 流水线含独立 reviewer 子代理审计每条声明的出处
-- 支持 Claude Code 工作区、单技能安装与任意聊天模型粘贴三种用法
-- 个人数据（简历/故事/日历）通过 .gitignore 保持在本地
+- 8 个求职技能与 /apply 流水线，含独立的声明评审 subagent
+- 反编造规则：缺数字时提问用户，缺口如实报告
+- 个人档案/故事库本地文件存储并默认 git-ignore
+- SKILL.md 格式兼容 Codex、Cursor、Gemini CLI、Antigravity
 
 ## 适用场景
 
-- 在 Claude Code 中按 JD 定制 CV 并做全流程求职管理
-- 把 git 提交历史整理为有出处的成就故事库
-- 在不依赖特定订阅的聊天模型里粘贴提示词完成求职文书写作
+- 针对具体职位描述重写简历并保留真实数据
+- 从 git 历史提取可引用的工作成就
+- 模拟面试排练并按结构/具体性/量化维度复盘
+- 探测公司使用的 ATS 系统并给出简历规则
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **The prompt architecture behind JobMentis, open-sourced as installable Claude skills.**
-> L16: |Skill|What it does|The rule that makes it different|
-> L73: The five writing skills have self-contained paste-able versions in `prompts/`. Paste one as your first message and 
+> L10: Generic AI career advice gets people rejected: polished emptiness, invented metrics, "results-driven professional" 
+> L12: Run them locally in Claude Code or Claude Desktop, on your own subscription, with your data on your machine.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6683e145e682` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0df55ab0ee18` · [字段定义](../../DATASET.md)*

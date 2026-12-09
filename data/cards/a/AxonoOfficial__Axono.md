@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/AxonoOfficial/Axono) · [官网](https://axono.org) · 组织维护 · 中文 README
 
-**轻量级张量/算子与推理库，面向教学、研究与原型开发**
+**面向教学与研究原型的轻量级张量与推理库**
 
-Axono 是一个 Python/C++ 的人工智能算法库，提供张量抽象（零拷贝 NumPy 互操作、多种数据精度）、nn 模块系统（Linear/LayerNorm/RMSNorm、compile 计算图优化、FP16 混合推理）、LLM 算子（SDPA/GQA/RoPE/KV Cache/flash-decoding）与自定义 AXM1 权重格式（memmap 零拷贝）。支持 CPU（OpenBLAS+OpenMP）与 NVIDIA GPU（cuBLASLt、CUDAGraph、caching allocator），内置 Qwen3-VL-2B 复刻的端到端多模态推理示例。安装方式为 Linux/Windows 下源码编译脚本或 pip 安装预构建 wheel，Windows 未做设备测试。
+Axono 自述为轻量级人工智能算法库，提供张量抽象与算子接口，目标用途为教学、研究与原型开发。支持 int8–float64 多种精度、CUDA 加速（cuBLASLt、CUDA Graph 捕获回放、融合 kernel）、FP16 混合推理，以及 SDPA/RoPE/KV Cache 等 LLM 算子与自研 AXM1 权重格式。Linux/Windows 均通过源码编译或 wheel 安装；附 Qwen3-VL-2B 图文推理示例，该示例依赖 torch、transformers 等外部库，且当前不支持纯文本与多轮对话。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@ Axono 是一个 Python/C++ 的人工智能算法库，提供张量抽象（零�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 张量抽象含零拷贝 NumPy 互操作与 float16↔float32 转换
-- 融合算子与 split-K flash-decoding 等推理加速算子
-- AXM1 权重格式支持 memmap 零拷贝加载与流式读取
-- CPU 与 NVIDIA GPU 双设备支持，纯 CPU 编译选项可用
+- 张量与 nn 模块接口：Linear/Embedding/LayerNorm/RMSNorm 等
+- CUDA 加速路径：cuBLASLt、CUDA Graph 捕获回放、融合算子
+- LLM 算子：SDPA（原生 GQA）、RoPE/M-RoPE、KV Cache、flash-decoding
+- AXM1 权重格式支持 fp16 存储与 memmap 零拷贝映射
 
 ## 适用场景
 
-- 教学与研究中学习张量/算子底层机制
-- 原型开发中构建轻量模型推理流程
-- 在 GPU 上加载并运行 Qwen3-VL 等模型做推理实验
+- 在教学中演示张量运算与算子实现
+- 为模型原型开发搭建简洁的张量接口
+- 在 NVIDIA GPU 上运行 FP16 混合推理
+- 运行 Qwen3-VL-2B 图文推理示例
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Axono 是一个 Python/C++ 的人工智能算法库，提供张量抽象（零�
 ## 证据(README 行号)
 
 > L10: Axono 是一个轻量级的人工智能算法库，旨在为教学、研究与原型开发提供简洁可扩展的张量与算子接口。
-> L84: ## 端到端示例：Qwen3-VL-2B 多模态推理
+> L28:  - LLM 算子：SDPA（原生 GQA）、RoPE / M-RoPE、KV Cache、`axono.gqa_decode_attention`（split-K flash-decoding）
+> L32: - CUDA 加速：
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `ce0c96d9d31e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a8442a56ebc6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kristopolous/dyva) · 个人维护
 
-**路由到公网 Ollama/vLLM 等推理主机的动态代理**
+**路由到公网开放 AI 服务器的动态代理，统一接口调用**
 
-Dyva 是一个动态代理：从 Shodan、ZoomEye、Censys、Hunter.how、FOFA 等搜索引擎发现公开的推理主机，统一路由到 Ollama、vLLM、LM Studio、llama.cpp、ComfyUI 等多种后端，提供故障转移、上下文压缩与蜜罐检测。以模型查询语法（按名称/大小/日期切片、逗号回退、竖线池化）选取模型子集。兼容 Ollama、OpenAI、Anthropic API，可接入编码工具与桌面 agent。通过 uvx 或一键脚本安装，README 同时警示扫描公网主机可能触发 CDN 临时封禁。
+Dyva 是一个动态代理，通过安全搜索引擎（Shodan、ZoomEye 等）发现公网上的 LLM 及图像/视频/语音服务器并路由调用，提供文本生成、嵌入、视觉、工具调用、图像生成与编辑、视频生成、TTS 和音乐生成的统一接口。核心机制是模型查询语法（按名称、大小、发布日期切片与回退），兼容 ollama/OpenAI/Anthropic API。带前端聊天界面、honeypot 检测与 failover；可能被 CDN 临时封禁（约 4 天）。支持 Linux/Windows/macOS/Android 运行，内存占用低于 300MB。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Dyva 是一个动态代理：从 Shodan、ZoomEye、Censys、Hunter.how、FOFA �
 
 ## 能力要点
 
-- 统一路由 20 种推理后端，含 failover 与蜜罐检测
-- 模型查询语法：glob/回退/池化/按大小与日期过滤
-- 兼容 ollama、OpenAI、Anthropic 三种 API
-- 内存占用低于 300MB，支持 Linux/Windows/Mac/Android
+- 兼容 ollama/OpenAI/Anthropic API 的统一路由接口
+- 模型查询语法：按名称、大小、发布日期切片与回退（如 qwen>2026>10gb,gemma4）
+- 多源主机发现（Shodan/ZoomEye/Censys 等）与 honeypot 检测、failover
+- 统一支持文本、嵌入、图像/视频生成、TTS、音乐生成等任务
 
 ## 适用场景
 
-- 把分散的多台本地推理主机统一成一个 API 入口
-- 在编码工具中通过 OpenAI 兼容接口调用公网推理池
-- 用查询语法按大小/日期挑选可用模型并自动回退
+- 用统一 API 访问分散的公网开放 AI 服务器
+- 在编码助手或桌面 agent 中替代本地 ollama 端点
+- 通过查询语法按规模和版本筛选可用模型池
+- 仅用自有主机列表搭建企业内部路由
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理路由
+`图像生成` `视频生成` `语音合成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Dyva** is a dynamic proxy that routes to
-> L15: Dyva is capable of text generation, embeddings, systemone (JEV) decision models, vision, tool calling, image genera
-> L17: It's ollama, OpenAI, and Anthropic compatible so you can use it in coding harnesses, desktop agents like hermes, or
+> L15: **Dyva** is a dynamic proxy that routes to open AI tech such as LLM servers, found on security search engines.¹
+> L21: It's ollama, OpenAI, and Anthropic compatible so you can use it in coding harnesses, desktop agents like hermes, or
+> L52: The varieties of models and heterogeneity of installations are unified through a model query syntax which allows an
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bf9a507d9439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16b87c8540fd` · [字段定义](../../DATASET.md)*

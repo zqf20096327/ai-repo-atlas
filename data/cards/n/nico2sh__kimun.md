@@ -2,9 +2,9 @@
 
 ⭐ 70 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
 
-**本地 Markdown 笔记应用，桌面+终端双端，可接 AI 助手**
+**本地 Markdown 笔记应用：桌面+终端双端，带可选 AI 问答**
 
-基于 Rust/Ratatui 的笔记应用，提供桌面与终端两个版本，共享同一份本地 Markdown 笔记文件夹，无账号无追踪。核心功能包括按词/名/标签/链接/属性搜索、wikilinks 与反向链接、属性、日志、多工作区、Vim 模式、67 个主题和脚本化命令行。AI 部分可选：通过 MCP server 或 skills 让助手读写笔记，Ask 功能从笔记回答问题（需自选 AI provider），并内置 Karpathy 式 AI 维护 wiki 的框架（OKF 开放格式、sources 保护）。README 提示项目处于快速开发中，更新可能破坏配置。
+Kimün 是一款本地优先的笔记应用，提供桌面端与终端端（Ratatui 构建），共享同一份纯 Markdown 文件夹，无账号无追踪。功能包括按词/标签/链接/属性搜索、wikilinks 与反链、属性、日志、多工作区、Vim 模式、67 个内置主题与命令行脚本用法。AI 为可选功能：通过 MCP 服务器或技能让助手读写笔记、以所选 provider 回答问题，并内置 Karpathy 式 AI 维护 wiki 方法，采用 Open Knowledge Format。项目处于活跃开发中，更新可能破坏配置文件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 桌面与终端双端共享本地 Markdown 笔记，兼容 Obsidian/Logseq 文件夹
-- MCP server 一条命令接入 Claude Code，另有 skills 安装方式
-- 内置 Karpathy wiki 方法框架：OKF 格式、sources 只读保护、过期页面检查
-- 语义搜索为可选构建特性（embeddings），发布版默认关闭
+- 桌面端与终端端共享同一份本地 Markdown 笔记文件夹
+- MCP 服务器/技能接入 AI 助手，编辑前自动备份旧文本
+- 内置 Karpathy 式 AI 维护 wiki 流程与 Open Knowledge Format
+- 搜索为本地执行，wiki/MCP 工具本身不调用 AI 模型
 
 ## 适用场景
 
-- 本地优先地管理 Markdown 笔记与知识库
-- 让 AI 助手通过 MCP 搜索、读取、编辑笔记
-- 用 AI 助手收集网页资料并自动维护 wiki 页面
+- 在本地管理 Markdown 笔记并与 Obsidian 等工具共用文件夹
+- 让 AI 助手通过 MCP 搜索、读取并整理笔记
+- 用 AI 助手从网页等原始来源维护可问答的 wiki
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: **Kimün** is a note-taking app with a desktop app and a terminal app. Both use the same notes. Your notes are plain
 > L65: - AI (optional): an AI assistant can read and write your notes. It uses an MCP server or a skill. Ask answers quest
-> L117: Your assistant writes and judges. Kimün saves, protects, and checks. Kimün makes no call to an AI model for the wi
+> L123: Ask answers a question from your notes. It runs in the app. Set an AI provider in Preferences, or run `kimun llm s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3d3af76ad6de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8612b32d7749` · [字段定义](../../DATASET.md)*

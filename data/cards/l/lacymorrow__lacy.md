@@ -2,9 +2,9 @@
 
 ⭐ 31 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lacymorrow/lacy) · [官网](https://lacy.sh) · 个人维护
 
-**无需前缀的智能 shell：命令进 shell，问题进 AI 编程工具**
+**把自然语言问题路由给已有 AI CLI 的 shell 提示层**
 
-嵌入 zsh、Bash 4+ 和 fish 的 shell 层：按 Enter 时通过词表和首词是否为命令的启发式判断（不经 AI），把输入行分别送往 shell 或用户已装的 AI 编程工具（claude、opencode、copilot、aider 等，或自定义命令），也可用 ! 和 @ 前缀强制指定去向。提问时携带目录、git 分支、最近命令与 tmux/iTerm2 等可见终端输出作为上下文。提供 curl 安装脚本、npx 与 brew 安装方式，配置存于 ~/.lacy/config.yaml，安装时发送匿名事件（可用 DO_NOT_TRACK=1 关闭）。
+Lacy 是一个运行在 zsh、Bash 4+ 与 fish 中的提示层：按 Enter 时用词表和首词命令判断将输入分流——命令行直接在 shell 执行（不经过模型、不耗 token），问题类输入转发给用户已安装的 AI CLI（claude、codex、gemini、opencode、aider 等），不引入新订阅。通过 `!`/`@` 前缀与 `mode` 命令强制指定去向，zsh 提供实时去向标记。问题携带目录、git 分支、最近命令、退出码及终端可见输出等上下文，可按项关闭。提供 install/curl/npx/brew 安装与 `lacy doctor` 诊断。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 启发式分流（非 AI）自动判定输入进 shell 还是 agent
-- 支持 10 种 AI 编程工具或自定义命令
-- 提问自动携带目录、git 分支、最近命令与终端可见输出上下文
-- zsh 中实时显示输入去向标记（$ / ?）
+- 非 AI 的本地分流器：词表与命令首词判断，输入行不意外送达模型
+- 复用用户已有的 AI CLI，支持 lash/claude/opencode/gemini/codex/hermes/copilot/goose/aider 或自定义命令
+- 上下文随问题携带（目录、git、最近 10 条命令、tmux/iTerm2 等终端输出），可逐项关闭
+- `!`/`@` 前缀与 mode shell|agent|auto 控制去向，失败命令可推荐改发给 agent
 
 ## 适用场景
 
-- 在同一个提示符里混用 shell 命令和 AI 问答，省去切换工具
-- 让 AI 工具感知我的终端上下文来排查问题
-- 命令失败后一键把意图改发给 agent 处理
+- 在终端里问自然语言问题而不切换应用或订阅
+- 让命令照常执行、问题交给已有 AI 编码工具处理
+- 控制哪些终端上下文信息可以发给 AI 工具
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: Talk to your shell. Commands run in your shell, and questions go to the AI coding tool you already use.
-> L29: Lacy runs in zsh, Bash 4+ and fish on macOS, Linux and WSL. It works with lash, claude, opencode, gemini, codex, he
+> L7: Talk to your shell. Commands run in your shell, and questions go to the AI CLI you already have: claude, codex, gemi
+> L33: Lacy runs in zsh, Bash 4+ and fish on macOS, Linux and WSL. It works with lash, claude, opencode, gemini, codex, he
+> L37: Lacy picks a destination when you press Enter. That step does not use AI. It checks word lists and whether the firs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `25a55a857eb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eb6ecf05f23f` · [字段定义](../../DATASET.md)*

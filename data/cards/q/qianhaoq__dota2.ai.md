@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
-**Dota 2 玩家的赛后复盘教练：解析录像给出证据化分析**
+**AI 赛后复盘教练：解析 .dem 录像给 Dota 2 玩家逐条举证的复盘**
 
-面向 Dota 2 玩家的赛后复盘工具：下载并解析 Valve/Perfect World 的 .dem 录像为紧凑 trace，由 23 个事实查询工具配合机制知识库进行调查，代码级 verifyReview 校验每条时间戳、数字与引用，未获支持的句子被修复或丢弃，最终输出本场失误、可执行 playbook、团战曲线与战术地图。提供 Web、DeepSeek Harness 桌面插件、MCP Server、CLI 与 HTTP API 四种使用面，支持英/中/俄/西四语。许可为 PolyForm Noncommercial 1.0.0（非商用）。
+面向 Dota 2 玩家的赛后复盘工具（v149），从 Valve/Perfect World 的 .dem 录像提取约 250 KB 轨迹，用 23 个检索工具配合补丁级技能/物品机制知识库由 AI 模型调查，并在代码层校验每条时间戳、数字与引用，丢弃无证据的表述。提供 Web、桌面应用、MCP Server、CLI/HTTP API 四种使用方式，支持英/中/俄/西四种语言，另含跨场次玩家教练与基准百分位对比。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 解析 .dem 录像生成约 250KB trace，23 个 lookup 工具调查并由代码强制事实校验
-- 四种使用面：Web、DeepSeek Harness 桌面插件、MCP Server、CLI/HTTP API
-- 雾中/视野类声明被拒绝，缺失数据保持 null 并标注 gaps
-- 跨补丁机制过滤（如 7.41f 场次不产生新补丁能力幻觉）
+- 解析 .dem 录像生成 1 Hz 轨迹（走位、施法、战斗日志、视野等）
+- verifyReview 代码校验所有时间戳与数字，无证据句子修复一轮后丢弃
+- 23 个事实与机制检索工具，含跨补丁过滤的机制知识库
+- Web/桌面/MCP/CLI 四种使用面，多语言输出
 
 ## 适用场景
 
-- 复盘输掉或险胜的对局，找出门误与团战转折点
-- 给五人车队跑三阶段复盘并生成对战海报 PNG
-- 把复盘能力接入 Claude Code/Cursor 等 AI 助手（MCP）
+- 复盘一场输掉或险胜的比赛，查证关键团战决策
+- 绑定 Steam 账号追踪近 30 场排位习惯
+- 在编程或 AI 助手里通过 MCP 查询复盘结果
+- 脚本流水线批量调用 HTTP API 取复盘数据
 
 ## 场景标签
 
- · 领域:电子竞技/游戏分析
+ · 领域:电竞/游戏分析
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `07787b8c970f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c3ebd7e787ad` · [字段定义](../../DATASET.md)*

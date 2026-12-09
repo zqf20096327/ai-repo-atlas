@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
 
-**面向译员的 CAT 工作台：翻译编辑器+多 LLM 翻译+术语库与翻译记忆**
+**面向译员的免费开源 CAT 工具，含多 LLM 翻译**
 
-开源 CAT 工具，提供翻译编辑、多 LLM AI 翻译（GPT/Claude/Gemini/Mistral/Ollama）、翻译记忆（模糊匹配、TMX 导入导出）、术语库高亮、跨资源检索 SuperLookup、系统级剪贴板管理与离线语音指令。支持 memoQ/Trados/CafeTran/Phrase/Déjà Vu 的 CAT 文件格式集成，通过内置 Okapi Framework 处理 DOCX/PDF/Markdown 等文档的提取与回写。提供 pip 安装、Windows/macOS 独立包及源码运行三种方式，由职业译者 Michael Beijer 维护，MIT 许可。
+独立运行的计算机辅助翻译（CAT）工作台：提供 XLIFF/DOCX/PDF 等格式的编辑器、模糊匹配翻译记忆（TMX 导入导出）、项目/背景术语库与禁用词标注，并与 memoQ、Trados、CafeTran、Phrase、Déjà Vu 等主流 CAT 工具互通。AI 部分包括多 LLM 翻译（GPT、Claude、Gemini、Mistral、本地 Ollama、OpenRouter）、全局悬浮 AI 助手 Sidekick 与离线语音命令（Vosk）。通过 PyPI、Windows/macOS 独立包或源码安装，由执业译者 Michael Beijer 维护，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多 LLM 翻译：GPT-4/5、Claude、Gemini、Mistral、本地 Ollama、OpenRouter 200+ 模型
-- 模糊匹配翻译记忆（TMX 导入导出）与禁用词术语高亮
-- CAT 工具格式集成：memoQ XLIFF、Trados SDLPPX/SDLRPX、CafeTran、Phrase、Déjà Vu
-- 内置 Okapi Framework sidecar，保留格式往返导出；Vosk 离线语音指令
+- 多 LLM AI 翻译，含本地 Ollama 与 OpenRouter 200+ 模型
+- 模糊匹配翻译记忆（TMX 导入导出）与术语库/禁用词标注
+- 与 memoQ、Trados、CafeTran、Phrase、Déjà Vu 的 CAT 工具集成
+- 离线语音命令（Vosk）与系统级悬浮 AI 助手
 
 ## 适用场景
 
-- 在独立 CAT 工具中完成翻译项目并管理翻译记忆与术语库
-- 用本地 Ollama 或多家云 LLM 做翻译初稿
-- 与 memoQ、Trados 等既有 CAT 工作流无缝交换文件
-- 依赖术语一致性的技术/专利翻译场景
+- 在 CAT 工作台中结合 LLM 做翻译并管理术语与翻译记忆
+- 在 memoQ/Trados 等工具间交换 XLIFF 双语文件
+- 本地 Ollama 模型下离线完成 AI 辅助翻译
 
 ## 场景标签
 
-`AI 写作` `文档解析` · 领域:内容生成
+ · 领域:翻译/本地化工具
 
 ## 证据(README 行号)
 
 > L7: **Professional AI-enhanced translation workbench** with multi-LLM support (GPT-4, Claude, Gemini, Mistral, Ollama), 
-> L42: - **CAT Tool Integration** - memoQ XLIFF, Trados SDLPPX/SDLRPX, CafeTran, Phrase, Déjà Vu X3
-> L67: Supervertaler Workbench has an early-stage i18n system (v1.10.208+). The menu bar, Settings tabs, and key group tit
+> L40: - **Multi-LLM AI Translation** - OpenAI GPT-4/5, Anthropic Claude, Google Gemini, Mistral AI, Local Ollama, OpenRou
+> L44: - **CAT Tool Integration** - memoQ XLIFF, Trados SDLPPX/SDLRPX, CafeTran, Phrase, Déjà Vu X3
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b42a806194c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `70f9381551c1` · [字段定义](../../DATASET.md)*

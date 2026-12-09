@@ -2,15 +2,15 @@
 
 ⭐ 45 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
 
-**Tart 虚拟机内运行的 guest agent 守护服务**
+**Tart 虚拟机的客户机代理：宿主与虚拟机通信及磁盘自动扩容**
 
-运行在 Tart VM 内部的轻量后台服务，提供主机与客户机之间的增强通信：自动磁盘扩容（以 launchd daemon 方式调用）、基于 SPICE vdagent 的 macOS 剪贴板共享（launchd agent 方式）、tart exec 命令执行 RPC 支持，以及不依赖 DHCP/ARP 表解析 VM IP 地址。Linux 提供 .deb/.rpm/.apk 预编译包，macOS 支持 Homebrew 与手动安装。支持 --exec-wrapper 为托管镜像配置固定的命令前缀。
+运行在 Tart 虚拟机内部的轻量后台服务，提供四项功能：移除恢复分区的 macOS 虚拟机自动磁盘扩容、基于自研 SPICE vdagent 的剪贴板共享、`tart exec` 命令执行支持、以及不依赖 DHCP/ARP 表的 VM IP 地址解析。RPC 服务仅接受来自宿主的连接。Linux 提供 .deb/.rpm/.apk 预编译包，macOS 提供 Homebrew 与手动安装方式，通过 launchd 以 daemon/agent 形式加载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自动磁盘扩容、剪贴板共享、tart exec、IP 解析四类功能
-- 按 --run-daemon/--run-agent 组件组启动适配上下文的特性
-- Linux 提供 .deb/.rpm/.apk 预编译包，macOS 支持 Homebrew
-- --exec-wrapper 支持托管镜像配置固定命令前缀，客户端不可禁用
+- macOS 虚拟机自动磁盘扩容（launchd daemon 方式运行）
+- 基于自研 SPICE vdagent 的剪贴板共享
+- 支持 tart exec 与 tart ip --resolver=agent，IP 解析不依赖 DHCP/ARP
+- RPC 仅接受宿主连接，处理前关闭客户机本地连接
 
 ## 适用场景
 
-- 在 macOS 虚拟机内启用主机与客户机间剪贴板共享
-- 虚拟机磁盘空间不足时自动扩容
-- 无需依赖 DHCP 租约即可解析 VM 的 IP 地址
-- 为托管镜像统一注入环境变量或命令包装
+- 为 Tart 虚拟机启用宿主与客户机间的剪贴板共享
+- 在无恢复分区的 macOS 虚拟机中自动扩展磁盘
+- 通过 tart exec 从宿主向虚拟机执行命令
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: # Guest agent for Tart VMs
 > L3: A guest agent for Tart VMS is a lightweight background service that runs inside the virtual machine and enables enha
-> L7: * Automatic disk resizing for macOS VMs with recovery partition removed (`--resize-disk`)
-> L56: brew install openai/tools/tart-guest-agent
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eeb4c443b121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `907fe4be5798` · [字段定义](../../DATASET.md)*

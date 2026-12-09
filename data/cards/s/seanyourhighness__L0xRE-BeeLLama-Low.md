@@ -2,9 +2,9 @@
 
 ⭐ 31 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
 
-**面向 RTX 30/40/50 显卡用户的本地 LLM 运行时与模型包**
+**本地运行 Inkling/Qwen 模型的推理运行时，RTX 30/40/50 适用**
 
-L0xRE 是一个在 Linux 与 Windows 上运行的本地推理运行时，捆绑 27B 量化模型（GGUF/llama.cpp 生态），面向持有 NVIDIA RTX 30/40/50 系列 12 GB 以上显存 GPU 的用户。提供 OpenAI 兼容 API（127.0.0.1:8080/v1），支持 256K 上下文、按需视觉加载、低显存模式与推测解码，附带内嵌 WebUI。通过 curl 下载脚本安装，约 20 GB 磁盘空间，提供 update 脚本回滚机制。
+面向 Linux/Windows 的本地模型运行时，启动 Inkling Low V3（1M token 上下文槽）或 Qwen3.8-27B Low（256K/262K 槽）本地服务器，通过脚本切换模型，在 127.0.0.1:8080/v1 暴露 OpenAI 兼容 API，按需加载视觉能力。提供 Very Low VRAM 模式（batch/microbatch 可调）、启动旗标（--port、--dry-run、--no-vision）与 RTX 3060/4070 Ti 实测速度表。要求 12 GB 以上显存、CUDA 13.3 兼容驱动、约 25 GB 磁盘；WSL2 仅在 RTX 5090 上测试过。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ L0xRE 是一个在 Linux 与 Windows 上运行的本地推理运行时，捆绑 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 在 127.0.0.1:8080/v1 提供 OpenAI 兼容 API，可接入任意 agent
-- 默认模型 L0xRE-V2-27b-Low，支持 256K 上下文与按需视觉（--no-mmproj-offload）
-- 12 GB 显卡提供低显存启动脚本（start-12gb-lowvram.ps1/-LowVram）
-- README 给出 RTX 3060/4090/5090 在 Linux/Windows/WSL2 下的解码与预填充基准
+- OpenAI 兼容 API（127.0.0.1:8080/v1），支持模型 ID Inkling-2-Mini / L0xRE-27b-Low
+- Inkling 支持 1,048,576-token 上下文槽，Qwen 支持 262,144-token
+- Very Low VRAM 模式与 batch/microbatch 启动旗标，实测峰值节省 436 MiB
+-  speculative decoding，v0.1.7.2 修复 RTX 30/40 卡上的解码崩溃
 
 ## 适用场景
 
-- 在单张 RTX 3060 12 GB 显卡上本地运行 27B 模型
-- 把本地 OpenAI 兼容端点接入 coding agent 工具
-- Windows/Linux 下通过安装脚本一键部署并更新
+- 在本地 RTX 显卡上运行大上下文模型并提供 API 服务
+- 低显存桌面环境下以降批次方式运行模型
+- 为 Agent/coding assistant 提供本地推理后端
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ L0xRE 是一个在 Linux 与 Windows 上运行的本地推理运行时，捆绑 
 
 ## 证据(README 行号)
 
-> L94: **Use it.** L0xRE serves an OpenAI-compatible API at **`http://127.0.0.1:8080/v1`** with the model name **`L0xRE-27
-> L75: You need an NVIDIA GPU with 12 GB or more (RTX 30, 40 or 50 series), a recent NVIDIA driver and about 20 GB of free
+> L3: Run Inkling Low V3 or Qwen3.8-27B Low locally on Linux or Windows. Inkling supports a 1M-token context slot, and Qwe
+> L39: `start.cmd` and `start.sh` open the model selected during setup. The API is OpenAI-compatible at `http://127.0.0.1:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `f790f275fb22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `424603f0f054` · [字段定义](../../DATASET.md)*

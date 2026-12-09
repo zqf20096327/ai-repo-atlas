@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
 
-**给光学工程师与 AI agent 的本地 Python 光学设计与仿真引擎**
+**给工程师与 AI 编码代理的本地 Python 光学设计与仿真引擎**
 
-MIT 许可的本地优先 Python 光学设计与物理仿真引擎：支持多元件成像镜头、折反式望远镜与百元件级自由空间量子光路的三维光线追迹、高斯光束传播、偏振/干涉/PSF/MTF/鬼像/谐振腔分析，内置 3,000+ 真实元件离线目录与自定义面型处方。核心无状态、无 I/O、无许可锁，可并行多进程或 agent 集群探索候选方案；每个输出数值带 value_basis 有效性标注，JSON 结构化结果附 SHA-256 哈希。依赖仅 numpy/scipy/pydantic/shapely，无需编译、GPU、账号或许可服务器。
+MIT 许可的本地优先光学设计与物理仿真引擎，可在 Python、CLI 或编码代理中驱动：设计多片成像镜头、折反望远镜与百元件自由空间量子光路；执行 3D 光线追迹、高斯光束传播、偏振/干涉/PSF/MTF/鬼像/腔分析。仿真核心无状态、无 I/O、无许可锁，输出结构化 JSON 并附 SHA-256 哈希，便于并行进程与多代理蜂群并发探索后合并比较。每个数值标注 value_basis（模型值/上下界/估计），超出模型范围标记 INDETERMINATE。依赖仅 numpy/scipy/pydantic/shapely，Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MIT 许可的本地优先 Python 光学设计与物理仿真引擎：支持多�
 
 ## 能力要点
 
-- 无状态引擎支持多进程与多 agent 集群并行探索，JSON 输出 + SHA-256 哈希保证可复现
-- 3,000+ 真实元件离线目录，支持非球面/自由曲面等自定义处方与 CSV 导入
-- 每个数值带 value_basis 标注（MODEL/LOWER_BOUND/UPPER_BOUND/ESTIMATE/INDETERMINATE）
-- 内置 interop 契约对接衍射、量子光子学与优化库（LightPipes/POPPY/Perceval/SciPy 等）
+- 无状态仿真核心支持多进程与多代理蜂群并行，JSON 输出+SHA-256 哈希保证可复现
+- 内置 3,000+ 真实元件离线目录，支持非球面/自由曲面/GRIN/晶体等自定义处方
+- interop 数据契约对接衍射、量子光子学与优化库（LightPipes/Perceval/SciPy 等）
+- value_basis 机制显式标注数值的模型有效性与边界
 
 ## 适用场景
 
-- 在 Python 中设计并公差分析多元件成像镜头
-- 搭建与仿真 Rb-87 冷原子自由空间量子光路
-- 让编码 agent（Claude Code/Cursor 等）驱动光学设计与评估循环
-- 与 SciPy/Optuna 组合做并行参数扫描与优化
+- 在 Python/CLI 中完成成像镜头处方设计与公差蒙特卡洛分析
+- 构建冷原子自由空间量子光路的 3D 布局与对准容差仿真
+- 让编码代理批量并行探索镜头拓扑并客观比较候选方案
+- 与衍射/量子光子学 Python 库交接光场或线性光学网络
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ MIT 许可的本地优先 Python 光学设计与物理仿真引擎：支持多�
 ## 证据(README 行号)
 
 > L27: **OS Optics** (`os-optics`) is a deterministic, local-first Python optical design and physical simulation engine re
-> L44: Most optical tools force a trade-off between closed, seat-locked commercial GUIs and lightweight scripts that lack 
+> L51: - **Ultra-light pure Python core** — Installs in seconds on Windows, macOS, and Linux (Python 3.11+) with only `num
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b049467489b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e6527f93bd54` · [字段定义](../../DATASET.md)*

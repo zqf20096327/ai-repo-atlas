@@ -1,10 +1,10 @@
 # geml-spec/geml
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 组织维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 个人维护 · 中文 README
 
-**面向人机共写的结构化纯文本标记语言与 CLI 工具**
+**为 agent 提供块级可寻址读写的轻量标记语言与 CLI**
 
-GEML 是一种轻量级标记语言，用统一的类型化块（typed block）承载代码、表格、图表、数学、元数据等内容，每块可寻址（#id），配套 CLI 提供 list/get/set/replace/history 等动词，支持对 Markdown 现有文件直接按节读写，无需转换；.gemlhistory 边车记录可回滚的修订。设计目标是让 AI agent 只把目标块载入上下文（AST 级确定性读写），而非整文件往返。代码 MIT、规范 CC BY 4.0 许可，声明 spec 1.0。给需要人与 agent 高频共写文档的开发者使用；功能声称覆盖完整格式规范与校验器。
+GEML 是一种轻量标记语言规范及配套 CLI：文档解析为带 #id 的类型化块树，通过 list/get/set/add/delete 等标准动词按块读写，写入为字节级拼接并整文档校验；配合 .gemlhistory 提供块级回滚。对已有 Markdown 可直接寻址而无需转换，也可用 .geml 作为编辑源，经 --to md|html 投影为交付产物。面向 agent 驱动的开发与知识工作场景，目标是降低长文档的上下文开销与多轮改写漂移。代码 MIT、规范 CC BY 4.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GEML 是一种轻量级标记语言，用统一的类型化块（typed block）�
 
 ## 能力要点
 
-- 类型化块统一语法，块内元素有坐标可 get/set 精确读写
-- 可直接对现有 Markdown 按节寻址读写，无需转换
-- .gemlhistory 边车支持块级原子回滚与修订历史
-- Profile 声明式扩展领域词汇，不需要新语法
+- 每个块带 #id，get/set 按块读写，未读取内容不进入上下文
+- list/get/set 等动词可直接作用于现有 Markdown 文件，不做转换
+- .gemlhistory 提供单块原子回滚
+- === embed 投影与构建期引用校验
 
 ## 适用场景
 
-- 让 AI agent 只读写文档目标块，降低上下文 token 消耗
-- 人机共写的技术文档与知识库，保持单一事实来源
-- 对文档做块级版本管理与回滚
+- 让 agent 只读改文档中的某一段而不是整个文件
+- 多 agent 协作时以单一来源替代复制粘贴的漂移副本
+- 把 .geml 编辑源投影为 .md/.html 发布
 
 ## 场景标签
 
- · 领域:开发者工具/文档基础设施
+ · 领域:LLM 基础设施/文档格式
 
 ## 证据(README 行号)
 
 > L10: GEML is **a lightweight markup language with uniform, addressable blocks and standard verbs**.
-> L14: **You can start without changing a thing.** `geml list`, `geml find` and `geml get` address the Markdown you alread
-> L138: GEML invents no heavy new runtime. Borrowing from the **REST** architectural style of Dr. Roy Fielding's dissertat
+> L20: **You can start without changing a thing.** `geml list`, `geml find` and `geml get` address the Markdown you alread
+> L23: npm i -g @geml/geml                             # Node 22+; puts geml on PATH
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `f4b0d42683b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b0b1d2dd42e5` · [字段定义](../../DATASET.md)*

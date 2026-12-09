@@ -2,9 +2,9 @@
 
 ⭐ 74 · Swift · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
 
-**macOS 输入法：任意文本框中 @ 触发 AI 润色/翻译/问答与完整拼音输入**
+**在任意文本框内调用 AI 的 macOS 输入法，兼带拼音输入**
 
-一款 macOS 输入法（macOS 14+，支持 Apple silicon 与 Intel），核心机制是任意应用任意文本框中以魔法键（默认 @）触发命令：@improve 润色改写、@translate 翻译、@question 提问、@agent 交给 Claude Code 等编码代理、@open 打开文件/应用/网址；同时是基于 Rime 与 rime-ice 的完整拼音输入法，另支持法语、韩语、印地语输入，可自定义脚本命令。AI 使用用户自己的 provider 与 API key。以 GitHub Releases 分发，经 Apple 公证，许可证为 FSL-1.1-ALv2。
+macOS 系统输入法：在任意应用的文本框中以 `@` 触发命令，`@improve` 润色文字并给出改写、`@translate` 翻译、`@question` 问答并支持多轮追问、`@agent` 交接给已安装的编码 agent（Claude Code、Gemini CLI 等）、`@open` 查找文件与应用。命令词可自定义，可运行用户脚本；使用用户自己的 AI provider 与密钥。不带 `@` 时是常规输入，同时内置基于 Rime/rime-ice 的拼音输入及法语、韩语、印地文输入。提供 GitHub Releases 下载，需 macOS 14+，支持 Apple silicon 与 Intel。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 任意文本框内 @ 触发 AI 命令：润色、翻译、提问、移交编码代理
-- 内置基于 Rime/rime-ice 的完整拼音输入法，另支持法/韩/印地语
-- 魔法键可自定义（#/%/& 等），支持自建脚本命令扩展
-- 剪贴板历史（⌃V）与 iCloud 学习词同步
+- 任意文本框内 `@` 触发润色/翻译/问答/文件查找等命令
+- `@agent` 将任务交接给 Claude Code、Gemini CLI 等编码 agent
+- 内置基于 Rime 与 rime-ice 的拼音输入，另支持法语、韩语、印地文
+- 使用用户自己的 AI provider 与密钥，魔法键可自定义
 
 ## 适用场景
 
-- 写邮件/文档时随手让 AI 润色或翻译一段话
-- 在任意应用里直接向 AI 提问并把答案插入文本框
-- 需要拼音输入法的同时获得 AI 命令能力
+- 在任意应用里直接润色或翻译正在写的文字
+- 不打断当前输入流程地向 AI 提问并插入答案
+- 用拼音输入中文同时获得 AI 命令能力
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fdb96bd1bd20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2207ffe87b80` · [字段定义](../../DATASET.md)*

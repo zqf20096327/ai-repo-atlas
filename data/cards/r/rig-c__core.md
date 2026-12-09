@@ -1,10 +1,10 @@
 # rig-c/core
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 个人维护
+⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
 
-**供 AI agent 编写并自检 2D 骨骼绑定（Spine 4.3）的编译器**
+**让 AI agent 编写并自校验 2D 骨骼绑定的 rig 编译器**
 
-rigc 是一个绑定（rig）编译器：输入绑定规格与动作规格，输出 Spine 4.3 格式的 skeleton.json 与 skeleton.atlas，可载入任何 Spine 运行时并导入 Spine 编辑器。核心机制是在写出任何字节前运行约 50 条命名断言做验证门（CI 中以 spine-core 往返测试校准），失败则不落盘。定位为 agent skill，供 AI agent 编写绑定并自检成果，再由人类在编辑器中精修。以 npm 包（rig-c）分发，运行需 Bun >=1.4.0；包本身不链接 Spine 运行时。
+rigc 是 rig-c 工具链中的编译器：输入零件 PNG、rig spec 与 motion spec，输出 Spine 4.3 格式的 skeleton.json 与 skeleton.atlas，可加载进任何 Spine 运行时并导入 Spine 编辑器。写入前运行一组具名断言（共 51 条），全部通过才落盘，失败以规则命名且不产生文件。包内自带校验器，仓库 CI 用 spine-core 往返解析对齐断言判定。以 npm 包分发并作为 agent skill 提供，配套 build/render/inspect/preview/vote 等子命令。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ rigc 是一个绑定（rig）编译器：输入绑定规格与动作规格，输
 
 ## 能力要点
 
-- 编译 rig spec 为 Spine 4.3 skeleton.json + skeleton.atlas，可导入 Spine 编辑器
-- 写出前运行命名断言验证门，失败即不落盘（CI 以 spine-core 往返测试校准）
-- 提供 build/render/inspect/preview/vote/pose 等 CLI 子命令
-- 以 agent skill 形式分发，npm 包名为 rig-c（spine-rigc、@rig-c/core 为同一包别名）
+- 编译产出 Spine 4.3 skeleton.json/atlas，可导入 Spine 编辑器
+- 51 条具名断言门控，未全绿不写任何字节
+- 提供 render/inspect/preview/vote 等子命令与深度驱动绑定、alpha 派生裁剪
+- 以 npm 包分发并作为 agent skill 提供
 
 ## 适用场景
 
-- 让 AI agent 编写 2D 角色绑定并自动验证输出正确性
-- 将散件 PNG 组装为可呼吸/眨眼/挥手的 Spine 骨骼动画
-- AI 起草绑定后交由人类在 Spine 编辑器中精修
+- 让 AI agent 编写骨骼绑定并自行校验产出
+- 把零件 PNG 编译成可导入 Spine 编辑器的骨骼动画
+- 在 CI 中对生成的 rig 规格做往返校验
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: repository's CI. Built so AI agents can author rigs and check their own work; it ships
-> L13: as an agent skill. On npm it is `rig-c` — the same package as `spine-rigc`, the name it
-> L126: The problem rigc is aimed at is narrow. An agent asked to author a rig has no way
+> L14: repository's CI. Built so AI agents can author rigs and check their own work; it ships
+> L15: as an agent skill. Its canonical npm package is `@rig-c/core`, under the toolchain's
+> L19: rigc is the compiler in the rig-c toolchain. `@rig-c/parts`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6385858a8e13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `24daaacfb2dd` · [字段定义](../../DATASET.md)*

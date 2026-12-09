@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
 
-**供 AI agent 接线的全栈可换装组件包目录（1900+ 包）**
+**供 AI 代理正确装配的可组合全栈组件包目录**
 
-一个面向 AI 编码 agent 的 TypeScript 全栈组件集：1900+ 包覆盖 150+ 类别，含后端服务、多框架前端、UI、移动端与 CI 等。核心机制是 Core+Bond 模式——能力拆为核心接口与厂商实现，换供应商只改一处 import；配套 `mlcl` CLI 与 MCP server，让 agent 搜索、读文档、安装并接线包，附源码生成的文档以降低模型接错概率。要求 Node.js >= 22，Apache-2.0 许可，可从 molecule.dev 导出项目。
+面向 B2B 产品、内部工具与新建应用的组件包集合：1,900+ 包覆盖 150+ 类别，后端基础设施、前端特性、移动端与 CI/CD 均通过 Core+Bond 模式隔离，切换任一供应商只需改一行导入。主要使用方式是将 mlcl CLI/MCP 接入 Claude Code、Cursor 等 AI 编码工具，由代理搜索、安装、装配并跑测试验证；支持 Node.js、Bun、Cloudflare Workers、Deno，另有 Python/Go/Rust 后端分支，项目以 Apache-2.0 发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Core+Bond 抽象接口：一行 import 切换供应商（如 PostgreSQL→MySQL→SQLite）
-- mlcl CLI 与 MCP server：setup/search/docs/add/swap/check/create 工作流
-- React/Vue/Svelte/Solid/Angular/React Native 共享同一核心接口
-- 源码生成文档，面向 agent 的接线约定（--inject 写入 src/bonds/）
+- Core+Bond 接口模式，一行导入切换供应商（如数据库包 -postgresql 换 -mysql）
+- 提供 mlcl CLI 与 MCP server：搜索、读文档、安装装配、swap、check 验证
+- 1,900+ 包覆盖 150+ 类别，含多供应商 LLM、向量搜索、agent workflows 包
+- 多运行时分支：Python (FastAPI)、Go、Rust (Axum) 以求跨栈对等
 
 ## 适用场景
 
-- 让 AI 编码 agent 按需为项目添加数据表、订阅支付、邮件等功能
-- 以后需要换邮件/数据库供应商时不重写应用
-- 用 npx mlcl create 从零搭建一个全栈应用
-- 为内部服务按同一契约编写私有 bond
+- 让 AI 编码代理在现有应用中加装数据表、认证、支付等功能
+- 通过改一行 bond 导入把邮件从 Mailgun 切到 AWS SES
+- 用 npx mlcl create 从选定的包组合脚手架新全栈应用
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L147: ## For AI Agents
-> L149: Fits almost any JS/TS project (existing or new, B2B SaaS, API, web, mobile, internal tools). Use `@molecule/*` pac
+> L7: Website · Catalog · CLI & MCP (`mlcl`) · For AI Agents · Apache-2.0
+> L50: Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, and more:
+> L168: ## For AI Agents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e0d2dd2c9fd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `533bfd184109` · [字段定义](../../DATASET.md)*

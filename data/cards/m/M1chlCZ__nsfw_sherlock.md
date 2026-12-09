@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
 
-**自托管 NSFW 图片/视频内容审核 API 服务**
+**自托管的 NSFW 图片审核 API，本地运行无按量费用**
 
-用 Go 编写的自托管图像审核 API：单个二进制文件通过 ONNX Runtime 运行照片/动漫分类与显式区域检测模型，对图片与采样视频帧输出 nsfw/sfw 判定、五类标签概率与区域检测结果；提供 HTTP 与 gRPC 两种接口、批量检查、缓存和可选的 Tesseract OCR 文字检测。面向需要在自己的服务器上做内容审核、避免订阅或按图计费的开发者。支持 Docker 一键启动（Linux amd64/arm64）与 CUDA/ROCm/TensorRT/OpenVINO 执行 provider（README 声明 GPU provider 未在物理硬件上测试）；源码构建默认不含 OCR。
+以 Go 编写、单二进制 + ONNX Runtime 运行模型的图片内容审核 API，部署在用户自己的服务器上，不含订阅或按图计费。支持 HTTP 与 gRPC 接口，分类照片与动漫图、检测显式区域，对 GIF 与视频按帧采样；提供 strict/balanced/lenient 决策策略与自定义阈值、带标注框的可解释输出、离线目录扫描报告，以及 Python/TypeScript/Go 三种 SDK。Docker 镜像内置模型与 OCR，二进制版不含 OCR，需自行下载模型与运行时。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Go 二进制通过 ONNX Runtime 运行照片/动漫分类与区域检测模型
-- HTTP 与 gRPC 双接口，含批量检查与相同图片缓存
-- 视频审核：按 FPS 采样帧分析并返回最差判定（需 ffmpeg）
-- 可选 Tesseract OCR 检测图片中的违规文字
+- HTTP 与 gRPC 双接口，含 OpenAPI 3.1 描述与 Prometheus 指标
+- strict/balanced/lenient 策略及按标签自定义阈值
+- 返回越限规则、分数与带检测框的标注图
+- 异步任务队列支持回调与签名校验
 
 ## 适用场景
 
-- 在自己的服务器上审核用户上传图片，避免外部 API 费用
-- 对视频采样帧做 NSFW 扫描获得整体判定
-- 通过 HTTP/gRPC 将图像审核集成进现有应用
+- 在自有服务器上对用户上传图片做 NSFW 审核
+- 对视频按帧采样并给出最严重帧定位
+- 离线批量扫描图片目录并生成审核报告
+- 审核申诉时展示带标注框的证据图
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: NSFW Sherlock is a free, open-source API that checks images for NSFW content on your own hardware.
-> L15: - **Image checks:** Classify photos and anime, and detect explicit regions.
-> L68: |`POST /pic/analyze`|Full analysis, model scores, region detections, and elapsed time|
+> L15: - **Image checks:** Classify photos and anime, and detect explicit regions. Animated GIFs and videos are sampled ac
+> L23: One Go binary runs the models with ONNX Runtime.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f9d83f710bd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `67fe6c93d9e4` · [字段定义](../../DATASET.md)*

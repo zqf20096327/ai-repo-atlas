@@ -2,15 +2,15 @@
 
 ⭐ 109 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
 
-**面向运维团队的自托管 Linux 服务器 AI 操作工作台**
+**面向 Linux 服务器运维团队的自托管 AI 运维工作台**
 
-自托管的服务器运维工作台，覆盖主机与集群管理、多主机终端与文件操作、脚本库与任务中心、风险登记与审计日志。AI 部分包括：基于实时主机上下文的 AI 对话（工具调用、子代理、会话任务）、带 AI 分析与人工审批门的版本化工作流引擎，以及定时 AI 巡检生成报告。通过一条 curl 命令安装，安装器自动准备 Docker 并启动服务栈；架构为 Java 服务端加 Go 单二进制 Agent，最低建议 2 GB 内存。
+自托管部署的 AI 运维工作区，面向管理多台 Linux 服务器的运维与 DevOps 团队。功能覆盖 AI 对话（带工具调用、子代理、人工审批门）、多主机终端与文件工作区、主机安全管理与风险登记、版本化 Runbook 工作流引擎、脚本库与任务中心、定时 AI 巡检和审计日志。执行侧提供基于风险的调度控制：命令派发前分级，高风险操作需确认，AI 上下文做敏感数据过滤。通过一行安装脚本部署在 Linux 主机上，架构为 Java 服务端加 Go 单二进制 Agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 对话集成工具调用、子代理、人工审批门与项目笔记
-- 可视化工作流引擎：版本化 runbook、条件分支、AI 分析、审批门
-- 风险登记簿区分观测事实与 AI 评估，保留证据与处置历史
-- 多主机终端与文件工作区（最多十台并排）
+- AI 对话集成主机上下文、工具调用、子代理与人工审批门
+- 风险分级调度：命令派发前分类，高风险操作需显式确认
+- 版本化 Runbook 工作流，含条件分支、AI 分析与审批节点
+- 最多十台主机并排的多主机终端与文件传输工作区
 
 ## 适用场景
 
-- 排查多台 Linux 服务器的磁盘增长等异常
-- 把常用运维流程沉淀为带审批门的版本化 runbook
-- 定时 AI 巡检生成主机报告并留存审计记录
-- 按环境或服务分组管理服务器集群状态
+- 通过 AI 对话排查多台服务器上的磁盘增长等问题
+- 将常见运维流程固化为带审批门的版本化 Runbook
+- 集中查看主机集群健康状态与安全风险登记
+- 对服务器操作保留完整审计记录便于交接复盘
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  The open-source, self-hosted AI workspace for server operations.
 > L19: EasyShell is for operators and DevOps teams managing multiple Linux servers. Start in AI chat and use host status, 
 > L70: - **AI chat as the operations workspace** — live host context, plans, scripts, and approvals in one conversation.
-> L98: Open up to ten hosts side by side. Use the terminal to work across hosts and track their output. The file workspace
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `2bc7325b385a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `64ac27025a0b` · [字段定义](../../DATASET.md)*

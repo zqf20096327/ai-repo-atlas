@@ -2,9 +2,9 @@
 
 ⭐ 34 · HCL · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
 
-**在 GCP 上一键部署 Langfuse LLM 可观测平台的 Terraform 模块**
+**在 GCP 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
-由 Langfuse 官方维护的 Terraform 模块，面向需要在 Google Cloud 上自托管 Langfuse 的运维/平台工程师。通过两阶段 terraform apply 流程部署完整技术栈：VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage、ClickHouse Operator 管理的集群、TLS 证书与 Cloud DNS，可选启用 Langfuse AI Gateway（独立 Ingress、620s 超时、Memorystore CA 证书挂载）。支持外部 ClickHouse、自定义环境变量注入，依赖 Terraform >=1.3 及 google/kubernetes/helm 等 provider；不提供从旧版模块的自动迁移。
+面向需要在 Google Cloud 上自托管 Langfuse 的团队，提供声明式 Terraform 模块：创建 VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage、由官方 operator 管理的 ClickHouse 集群，以及 TLS 证书、Cloud DNS、IAM 与防火墙等完整栈。要求两阶段 apply（先建集群再全量部署），支持接入外部 ClickHouse、注入自定义环境变量，并可开关部署 Langfuse AI Gateway。模块版本 1.0.17 起基于 Helm chart v2，部署 Langfuse v4，不提供旧版自动迁移。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 两阶段 terraform apply 部署完整 GCP 技术栈（VPC/GKE/Cloud SQL/Redis/存储/DNS/TLS）
-- ClickHouse 通过官方 Kubernetes Operator 管理，或可选外部 ClickHouse/ClickHouse Cloud
-- 可选启用 Langfuse AI Gateway（专用 Ingress 与 SSL 证书）
-- 通过 app_version 变量钉住 Langfuse 应用版本
+- 一条 terraform apply 创建完整 Langfuse 栈（VPC/GKE/SQL/Redis/存储/ClickHouse）
+- 支持外部 ClickHouse（如 ClickHouse Cloud）替换内置集群
+- 可选部署 Langfuse AI Gateway（独立 Ingress，620s 后端超时）
+- 通过 app_version 变量固定或升级 Langfuse 应用版本
 
 ## 适用场景
 
-- 在企业 GCP 上以托管服务自托管 Langfuse 可观测平台
-- 为 Langfuse 部署配置生产级数据库、缓存与对象存储
-- 需要同时部署 Langfuse AI Gateway 的场景
-- 通过外部 ClickHouse 复用已有的 ClickHouse Cloud 实例
+- 在自有 GCP 账号上生产化自托管 Langfuse 可观测平台
+- 使用已有 ClickHouse Cloud 实例作为后端数据仓库
+- 需要 AI Gateway 与 Langfuse 一同部署的场景
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/部署运维
 
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
+> L79: This module creates a complete Langfuse stack with the following components:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4247f19f3d63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `53b52b948ec9` · [字段定义](../../DATASET.md)*

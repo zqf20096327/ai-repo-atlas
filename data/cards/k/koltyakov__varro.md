@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
 
-**在 VS Code 内运行 OpenCode 的编码 agent 工作台扩展**
+**VS Code 中的 OpenCode 工作台：项目感知聊天与并行会话**
 
-VS Code/VSCodium 扩展，将 OpenCode CLI 嵌入编辑器并提供图形界面：项目感知聊天、并行会话与队列、计划与 diff 审查、按会话的权限模式、提交信息生成与跨项目用量统计。Agent、模型、provider、技能与 MCP 服务器均由 OpenCode 配置并管理，Varro 读取该配置并渲染 UI。要求 VS Code 1.107+、Node.js 22/24 指定版本与 OpenCode v2（推荐）或 v1 CLI。桌面通知与听写功能要求本地桌面环境，不适用于 SSH/WSL/容器；移动伴侣 PWA 处于邀请制实验阶段。
+一个在 VS Code 内运行 OpenCode 的扩展，提供项目感知聊天、并行 agent 会话、计划与变更审查、模型与权限控制、提交信息生成和使用量报告。OpenCode 本身负责 agents、providers、模型、skills 与 MCP 配置，Varro 读取该配置并呈现 VS Code 界面。支持 OpenCode v1/v2，支持 VS Code 与 VSCodium，其他 fork 有限支持；依赖已安装的 OpenCode CLI 并要求其在 PATH 或配置路径中。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ VS Code/VSCodium 扩展，将 OpenCode CLI 嵌入编辑器并提供图形界面�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行会话运行、队列与中途干预
-- 按会话权限模式（Default/Auto/Full access）与计划、diff 审查
-- 基于暂存变更生成提交信息，不自动提交
-- /stats 跨项目 token 与时长用量报告，含 provider 配额窗口
+- 并行会话：并排运行、排队与中途调整任务
+- 编辑器上下文直接发送（选区、诊断、终端输出），无需复制粘贴
+- 按会话的权限模式（Default/Auto/Full access）与计划/diff 审查
+- /stats 跟踪 token、provider 配额与跨项目使用量
 
 ## 适用场景
 
-- 在 VS Code 里以图形界面使用 OpenCode 的编码 agent
-- 同时跑多个 agent 会话并排队后续任务
-- 审查 agent 的计划、diff 与权限请求后再放行
+- 在 VS Code 里同时管理多个 AI 编码会话
+- 审查 AI 的计划与代码改动后再提交
+- 跟踪团队多项目的 token 与配额消耗
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `3b125e7b5b51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f40084aa950e` · [字段定义](../../DATASET.md)*

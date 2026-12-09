@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
 
-**跨加速器运行扩散 Transformer 推理的引擎：CLI、Python API 与 OpenAI 兼容服务**
+**在 GPU/Trainium/TPU 上运行扩散 Transformer 的推理引擎**
 
-统一运行 FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3 等扩散 Transformer 模型的推理引擎，覆盖模型下载、按需编译、内容寻址产物缓存与多设备执行。通过 backend-neutral 算子层（difflet.ops）适配 NVIDIA GPU、AWS Trainium（AOT 与原生 torch-neuronx 两种后端）及实验性 Cloud TPU，提供 TP/CP/SP/CFG-parallel/DP 并行、TeaCache 步跳过、JSONL 批处理与常驻 OpenAI 兼容 HTTP 服务三个入口：CLI、Python API（镜像 diffusers）与 serve。
+面向 FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3 等扩散 Transformer 的多加速器推理运行时，覆盖模型下载、按需编译、内容寻址缓存与多设备执行。模型代码基于后端中立算子面（difflet.ops）编写，各加速器提供实现。提供三个入口：CLI（一次性生成或 download→compile→generate 分阶段）、OpenAI 兼容的常驻 HTTP 服务、镜像 diffusers 的 Python API。支持 TP/CP/SP/CFG-parallel/DP 等并行方式与 TeaCache 步跳过；CPU 后端仅用于数值测试与 CI，不用于生成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一套 CLI/Python API/OpenAI 兼容服务运行 CUDA、Trainium、TPU 多后端
-- 支持 TP、CP（all-gather/ring/ulysses）、SP、CFG-parallel、DP 多种并行布局
-- Trainium AOT 编译产物缓存，编译一次后直接加载去噪
-- 支持文生图与文生视频（含 MiniMax-H3 带立体声音频的 MP4 输出）
+- 同一引擎支持 NVIDIA GPU、AWS Trainium2/3 与 Cloud TPU（实验性）三种后端
+- CLI、OpenAI 兼容服务器与镜像 diffusers 的 Python API 三入口共用引擎
+- 支持 TP/CP/SP/CFG-parallel/DP 并行与多形状编译、JSONL 批处理
+- 支持 FLUX.1-dev、Qwen-Image、Wan 2.1/2.2、HunyuanVideo、LTX-2、MiniMax-H3 等文生图/文生视频模型
 
 ## 适用场景
 
-- 在 AWS Trainium 实例上批量生成图像与视频
-- 通过 OpenAI 兼容 HTTP 服务部署扩散模型
-- 单机多卡 GPU 上并行运行 Wan/HunyuanVideo 等视频模型
+- 在 AWS Trainium 实例上批量生成图片与视频
+- 通过 OpenAI 兼容接口对外提供扩散模型服务
+- 在多卡 GPU 上用数据并行/CFG 并行提升吞吐
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4: **Run diffusion transformers on NVIDIA GPUs, AWS Trainium and (experimentally) Cloud TPU: FLUX, Qwen-Image, Wan, Hun
-> L50: - **`difflet` CLI** — `run` for one-shot generation, or `download → compile → generate` staged.
-> L56: |Backend|`DIFFLET_BACKEND`|Status|Models|Parallelism|Details|
+> L35: Difflet handles the full lifecycle of a diffusion model: model download, compilation where the
+> L48: Three entry points share one engine:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fb944cd7b332` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f356b411268a` · [字段定义](../../DATASET.md)*

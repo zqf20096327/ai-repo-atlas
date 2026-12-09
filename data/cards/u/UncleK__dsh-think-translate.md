@@ -2,15 +2,15 @@
 
 ⭐ 91 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
 
-**DeepSeek Harness Web UI 的推理链/任务卡/答案多语言翻译插件**
+**将 DeepSeek Harness 思维链与答案翻译为 8 种语言的插件**
 
-以 DSH 插件形式安装的显示层翻译工具：将 DeepSeek Harness Web UI 中的思考链、任务卡、答案及自动审核拒绝理由译为 9 种目标语言，原文保留、译文不进入模型上下文。提供多 provider 按序自动回退、术语表（内置 60 条预设+自定义）、Markdown/代码/路径保护、浏览器端译文缓存。支持本地 Ollama 模型按需加载与空闲释放；凭据经 DSH 托管。与官方翻译插件互斥，需完整重启 DSH 生效。
+DeepSeek Harness（DSH）Web UI 的显示层翻译插件：把推理思维链、任务卡片、自动审查拒绝理由和答案实时翻译为 9 种目标语言，原文保留且译文不进入模型上下文。译文通过用户配置的多 provider 链完成（Ollama、Google、Bing、OpenAI、Anthropic），支持顺序回退、冷却重试、术语表强制一致、本地模型按需加载与空闲释放，凭据由 DSH 托管。通过 dsh plugin 命令安装，需完整重启 DSH Web 生效。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 翻译思考链、任务卡、答案与审核拒绝理由，原文保留且译文不进入模型上下文
-- 多 provider 按序回退：Ollama/Google/Bing/OpenAI/Anthropic，失败冷却 30 秒后重试
-- 本地 Ollama 模型按需加载与空闲释放（默认 5 分钟，可选 1-60 分钟或关闭）
-- 内置 60 条 AI/编程术语预设词表，每语言最多 128 条自定义术语
+- 推理/任务卡/答案的显示层翻译，原文保留且译文不进入模型上下文
+- 多 provider 回退链：Ollama·Google·Bing·OpenAI·Anthropic Messages API
+- 内置 60 条技术术语表 + 每语言 128 条自定义术语，代码/路径/命令保持不变
+- 本地 Ollama 模型按需加载与空闲自动释放
 
 ## 适用场景
 
-- 非英语用户阅读 DeepSeek Harness 的推理过程与任务清单
-- 本地 Ollama 模型驱动翻译、不经外部 API
-- 团队统一 AI 术语译法（如"智能体"译为 AI agent）
+- 非英语用户阅读 DeepSeek Harness 的推理过程与任务卡
+- 用本地 Ollama 模型离线翻译思维链
+- 通过术语表让 AI 术语翻译保持一致
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发者工具/本地化翻译
 
 ## 证据(README 行号)
 
 > L3:  Display-layer translation for DeepSeek Harness.
+> L27: Enable either this plugin or the official reasoning translator. Both take over the reasoning interface. While the o
 > L77: **Ollama · Google · Bing · OpenAI · Anthropic Messages API**
-> L110: ### Local translation models: load and release on demand
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a1f6d4ece3e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `74977dbeca72` · [字段定义](../../DATASET.md)*

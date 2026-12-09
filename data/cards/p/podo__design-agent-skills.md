@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/podo/design-agent-skills) · [官网](https://www.npmjs.com/package/design-agent-skills) · 组织维护
 
-**为 AI 编码 agent 提供按需安装的设计技能索引目录**
+**面向 AI 编码 agent 的设计类技能策展目录（168 项）**
 
-面向 Claude Code、Cursor、Codex、OpenCode 等 30+ AI 编码 agent 的设计技能目录，收录 165 个技能，覆盖 UI 设计、动效、Figma 工作流、无障碍、数据可视化、演示文稿、内容设计与用户研究。采用两层结构：6 个路由目录常驻本仓库，154 个实现指针在上游仓库，agent 需要时经 npx skills add 按需拉取，并通过 symlink 一次性分发到所有已检测到的 agent 目录。安装时可选 20/~70/109 三档配置，按 18 个类别过滤；供应链方面按 official/community/experimental 分层并每周自动验证安装路径。
+为 Claude Code、Cursor、Codex、OpenCode 等 30+ AI 编码 agent 提供设计技能的策展目录，覆盖 UI 设计、动效、Figma 工作流、无障碍、数据可视化、演示、内容设计与用户研究等 18 个类别。采用两级结构：6 个路由目录常驻本仓库，154 个实现型条目为轻量指针，agent 需要时按需从上游仓库拉取完整 SKILL.md；通过 symlink 将单一存储映射到各 agent 目录。提供 Picks/Essentials/All 三档安装配置，并内置触发词重叠检查与每周安装验证脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 165 个设计技能按 18 类组织，两层路由结构（router+pointer）
-- 自动检测 30+ agent 并以 symlink 共享单一技能存储
-- 三级安装档位（Picks/Essentials/All）与按类别过滤
-- npm run verify:installs 每周验证指针声明的安装产物
+- 168 个设计技能条目，分 18 个类别组织
+- 两级架构：6 个常驻路由目录 + 154 个按需拉取的上游指针
+- 自动检测已安装的 30+ agent 并以 symlink 共享单一技能存储
+- Picks/Essentials/All 三档安装与类别过滤；每周自动验证指针安装结果
 
 ## 适用场景
 
-- 给 Claude Code 等编码 agent 补充设计与动效技能
-- 在多 agent 环境中统一管理一份技能存储
-- 按类别（如无障碍、数据可视化）为项目挑选技能
+- 给我的 AI 编码 agent 按需添加设计类技能而不做整体下载
+- 在多个 agent（Claude Code、Cursor 等）间共享同一套技能安装
+- 按类别（动效/无障碍/Figma）筛选安装所需技能
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A curated catalogue of design skills for Claude Code, Cursor, Codex, OpenCode, and 30+ other AI coding agents.
-> L83: Each skill is a `SKILL.md` file in `skills/<name>/`. The catalogue is structured in two permanent tiers:
+> L4: 168 skills covering UI craft, motion, Figma workflows, accessibility, data viz, presentations, PM tools, content des
+> L69: **Tier 2 — Implementation pointers** (168 skills): lightweight entries that tell an agent what a skill does and how
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `402ea5417373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `59efb48dff97` · [字段定义](../../DATASET.md)*

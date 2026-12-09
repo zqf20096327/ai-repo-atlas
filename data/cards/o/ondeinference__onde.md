@@ -1,10 +1,10 @@
 # ondeinference/onde
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
 
-**面向 Apple silicon 等设备的端侧 LLM 推理 SDK，支持多平台接入**
+**在 Apple silicon 等设备端运行 LLM 与图像模型的推理引擎**
 
-由 Splitfire AB 维护的端侧 LLM 推理引擎，基于 mistral.rs 构建，通过同一 ChatEngine 加载 GGUF 与 UQFF 两种量化模型格式，聊天全程在设备本地运行、无服务器往返。以 Rust 实现并通过 UniFFI 提供 Swift、Kotlin Multiplatform、Flutter、React Native 等多平台 SDK，发布于 crates.io、Maven Central、Swift Package Index、pub.dev 与 npm。配套 Onde CLI 用于测试下载、模型选择与 GGUF 导出，另有开源参考应用 Siti AI（Tauri，覆盖 macOS/iOS/Android）。各模型自带独立许可，需自行合规。
+一个本地推理引擎：在设备端加载 GGUF 与 UQFF（mistral.rs 预量化）格式模型，支持对话、流式输出与工具调用，通过 Rust feature 开启 FLUX.1 Schnell 图像生成；Apple 平台走 Metal，其他平台用 CPU，数据不离开设备。面向在 App 中嵌入端侧 AI 的移动与桌面开发者，提供 Swift、Kotlin Multiplatform、Flutter、React Native 与 Web SDK，并附 CLI 用于模型下载测试，及开源参考应用 Siti AI。图像生成仅 Rust 支持，且需桌面级内存。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同一引擎加载 GGUF 与 UQFF（mistral.rs 原生预量化格式）
-- 聊天完全在设备本地运行，无服务器往返
-- Swift / Kotlin Multiplatform / Flutter / React Native 多平台 SDK
-- 配套开源参考应用 Siti AI 与 Onde CLI
+- 支持 GGUF 与 UQFF 模型格式及原位量化（ISQ）
+- Swift/Kotlin/Flutter/React Native/Web 多端 SDK（文本）
+- feature "diffusion" 开启 FLUX.1 Schnell 图像生成（仅 Rust）
+- MIT 与 Apache 2.0 双许可，基于 mistral.rs 引擎
 
 ## 适用场景
 
-- 在 macOS/iOS/Android 应用中嵌入本地 LLM 聊天能力
-- 在接入引擎前用 CLI 测试模型下载、选择与 GGUF 导出
-- 参考 Siti AI 源码学习引擎接入方式
+- 在 iOS/Android 应用中嵌入完全离线的本地聊天能力
+- 为移动应用构建不经过服务器的 on-device agent
+- 在 Mac 桌面端本地生成 FLUX.1 Schnell 图像
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5:  Run LLMs on-device with Onde Inference, with first-class support for Apple silicon.
-> L33: Onde can load GGUF models and UQFF models through the same chat engine. UQFF is mistral.rs' native pre-quantized fo
-> L15:  Swift SDK · Kotlin Multiplatform SDK · Flutter SDK · React Native SDK · Website
+> L5:  Run LLMs and image models on-device with Onde Inference, with first-class support for Apple silicon.
+> L21: |**Text**|Chat, streaming, tool calling. GGUF and UQFF models, plus in-situ quantization (ISQ).|
+> L26: Onde runs the models. Ed, the agent layer above it, turns them into an agent your app can embed.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7e71c8a4884d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `95f19b94335c` · [字段定义](../../DATASET.md)*

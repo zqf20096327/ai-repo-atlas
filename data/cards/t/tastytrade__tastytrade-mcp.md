@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/tastytrade/tastytrade-mcp) · [官网](https://developer.tastytrade.com/) · 组织维护
 
-**给 LLM agent 接入 tastytrade 券商 API 的 MCP 服务器**
+**连接 tastytrade API 的 MCP server：为 LLM agent 提供行情与下单**
 
-基于 stdio 的 Model Context Protocol 服务器，向 LLM agent 开放 tastytrade 开放 API 的行情报价、合约与期权链、账户余额、持仓、交易记录、自选列表与订单操作（含 dry-run 门控的下单路径）。默认连接生产环境（真实账户），可通过环境变量切换 sandbox 或只读模式；三处界面（stderr 启动横幅、MCP instructions、每个订单结果的 environment 字段）声明当前环境。需 Node.js 22+ 与 tastytrade OAuth 凭据，通过 git clone 加 npm 构建安装，未发布到 npm 或容器镜像；支持 Claude Desktop、Claude Code 等 MCP 客户端。
+面向 tastytrade 开放 API 的 Model Context Protocol server，通过 stdio 向 LLM agent 暴露行情、期权链、余额、持仓、交易记录、自选清单与下单入口；下单提供 dry-run 路径，支持 sandbox/production 环境切换与只读模式（withhold 全部写入工具），并在启动 banner、MCP instructions 与订单结果中标注当前环境。要求 Node.js 22+ 与 tastytrade OAuth 凭据；未发布到 npm，仅支持 clone 构建，容器需本地用自带 Dockerfile 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 开放行情、期权链、持仓、余额与订单提交等 API 能力给 LLM agent
-- 默认生产环境，提供 sandbox 切换与 READ_ONLY 只读模式（封锁 14 个写入/破坏性工具）
-- 每个订单结果携带 environment 字段，交易记录可作环境证据
-- 仅环境变量认证，无交互式登录流；支持订单名义金额上限等安全配置
+- MCP over stdio，暴露行情/期权链/余额/持仓/交易/下单等工具
+- dry-run 门控下单与 TASTYTRADE_READ_ONLY 只读模式
+- 环境三处声明：stderr banner、MCP instructions、订单结果 environment 字段
+- 支持 Claude Desktop/Claude Code 等多种 MCP 客户端配置示例
 
 ## 适用场景
 
-- 在 Claude Desktop / Claude Code 等 MCP 客户端中查询 tastytrade 行情与持仓
-- 让 agent 在 sandbox 或只读模式下演练订单流程
-- 构建需要账户余额、交易记录访问的交易类 agent 工作流
+- 让 Claude 等 MCP 客户端查询真实账户余额与持仓
+- 以 dry-run 或只读模式让 agent 试算订单而不动真实资金
+- 接入 tastytrade sandbox 做无真实资金的测试流程
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol server for the
-> L4: tastytrade open API, giving an LLM agent
-> L5: access to quotes, instruments, option chains, balances, positions, transactions,
+> L169: The server speaks MCP over stdio: a client launches it as a subprocess, talks
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `345a3c25081a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `9b96453fee92` · [字段定义](../../DATASET.md)*

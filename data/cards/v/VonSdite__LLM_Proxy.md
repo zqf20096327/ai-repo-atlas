@@ -4,7 +4,7 @@
 
 **面向个人与团队的自托管 LLM API 网关**
 
-以 Python 3.12+ 实现的自托管 LLM API 网关，统一接入 OpenAI、Claude 与兼容上游，内置跨协议请求、响应和流式事件转换。支持 provider/model 路由、自定义模型映射、多目标优先级与故障切换；Auth Group 提供多 Key 调度与配额；提供下游 API Key、IP 白名单等访问控制及用量统计后台。管理界面基于 Vue 3，生产构建资源已随仓库提供，运行服务无需 Node.js。需自备上游 API Key。
+自托管 LLM API 网关，将 OpenAI、Claude 与兼容上游统一到一个入口，在管理后台完成路由、认证、协议转换与观测。提供多协议端点（Chat Completions、Responses、Claude Messages、图片接口）及跨协议请求/响应/流式事件转换；支持多目标优先级路由、故障切换、凭据池与 OAuth、下游 API Key 与配额控制、Token 用量与延迟统计。要求 Python 3.12+ 与 uv，通过 git clone 源码方式运行，管理界面基于 Vue 3 且构建产物已内置。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 提供 OpenAI Chat Completions、Responses、Claude Messages 与图片接口的多协议网关，内置跨协议与流式事件转换
-- Auth Group 凭据池：多 Key 调度、并发与请求配额、429 冷却，并支持 Codex OAuth 认证文件管理
-- 访问控制与用量观测：下游 API Key、IP 白名单、Token/费用统计、首字延迟与 TPS 指标
-- 通过 Hook 与页面注册表扩展管理端，可集中维护 Claude、Codex、opencode、Hermes 的本机或 SSH 配置
+- 同时提供 OpenAI Chat Completions、Responses、Claude Messages 与图片接口，内置跨协议流式转换
+- 凭据池支持多 Key 调度、并发/请求配额与 429 冷却，含 Codex OAuth 管理
+- 用量观测覆盖请求趋势、Token、缓存命中、首字延迟、TPS 与费用，支持 Excel 导出
+- 通过 Hook 与页面注册表扩展请求/响应处理与管理端
 
 ## 适用场景
 
-- 为个人或团队把多个 LLM 上游统一到一个入口做路由和认证
-- 在管理后台查看 Token 用量、上游成功率与费用等统计数据
-- 为 Claude、Codex 等 Agent 集中维护本机或 SSH 配置
+- 把多个上游模型统一到一个入口供团队调用
+- 为下游用户分发带配额与模型权限的 API Key
+- 统计各模型的 Token 用量、延迟与费用
+- 在 OpenAI 与 Claude 协议之间做请求转换
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  面向个人与团队的自托管 LLM API 网关。
-> L31: |**🔀 多协议网关**|同时提供 OpenAI Chat Completions、OpenAI Responses、Claude Messages 与图片接口；内置跨协议请求、响应和流式事件转换。|
+> L6:  统一接入 OpenAI、Claude 与兼容上游，在一个后台完成路由、认证、转换、观测与扩展。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `efb5a4ad8283` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `021858b77b69` · [字段定义](../../DATASET.md)*

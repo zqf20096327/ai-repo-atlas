@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
 
-**面向安全从业者的 AI 安全资源策展指南（双向：AI 助攻安全/AI 自身安全）**
+**面向安全从业者的 AI 安全资源策展指南**
 
-以证据为导向的 AI 安全资源清单，分两条主线组织：AI for security（代码审查、漏洞管理、检测工程、威胁情报、事件响应中的 AI 应用）与 Security for AI systems（模型、RAG、agent、MCP 服务器及软件供应链的安全）。收录 OWASP/NIST/MITRE 等治理框架、LLM 与 agent 安全测试工具、MCP 安全规范与扫描器、红队评测库等条目，并按读者目标给出导航路径。强调仅覆盖授权测试场景，明确排除未授权访问、恶意软件部署等内容。
+一份围绕「AI for security」与「Security for AI」两条主线的资源清单，按基础治理框架、LLM/RAG/Agent 安全、MCP 安全、AI 红队与评测等章节组织，每条资源附类型与说明，并给出按读者目标导航的路径表。明确面向安全从业者、AI 工程师、研究者、教育者与授权红队，要求所有实操限于授权场景，不提供未授权入侵、恶意软件部署等指引。MIT 许可，接受 PR。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 AI for security 与 Security for AI 双路径组织条目并给出读者导航表
-- 收录 OWASP、NIST、MITRE ATLAS 等威胁分类与治理框架
-- 覆盖 MCP 安全规范、最佳实践与多款扫描器条目
-- 声明仅支持授权、合规的安全测试与研究场景
+- 按两条主线组织：AI 赋能安全与 AI 系统自身安全
+- 收录 OWASP/NIST/MITRE ATLAS 等治理框架与威胁分类资源
+- LLM/RAG/Agent 与 MCP 安全资源分节列出（Promptfoo、Garak、PyRIT、MSB 等）
+- 明确授权使用边界与负责任披露指引
 
 ## 适用场景
 
-- 为 LLM/RAG/agent 应用查找安全加固与评测资源
-- 系统学习 AI 安全并按学习路径入门
-- 搭建经授权的 MCP 工作流前做安全审查
+- 为加固 LLM/RAG/Agent 应用查找安全指南与基准
+- 搭建授权范围内的 AI 红队评测流程
+- 系统学习 AI 安全并配合 CTF/练习环境实践
+- 评估 MCP 服务器的安全风险后再接入
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` `网络安全` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L11: > A curated, evidence-led guide to **AI for security** and **security for AI systems**. It brings together authoriz
-> L30: The collection follows two complementary paths. **AI for security** concerns how AI can improve code review, vulner
-> L13: This repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It i
+> L9: > A curated, evidence-led guide to **AI for security** and **security for AI systems**. It brings together authorize
+> L11: This repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d3862b265ece` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `713edbf404d7` · [字段定义](../../DATASET.md)*

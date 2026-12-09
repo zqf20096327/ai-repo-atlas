@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples) · [官网](https://github.com/NVIDIA/NeMo-Agent-Toolkit) · 组织维护
 
-**NVIDIA NeMo Agent Toolkit 的社区示例集合，面向新手与经验用户**
+**NVIDIA NeMo Agent Toolkit 的社区示例集（已停止维护）**
 
-由 NVIDIA 维护的社区示例仓库，收录基于 NeMo Agent Toolkit 构建的 agent 应用示例；每个示例为独立目录并自带 README 运行说明。与主仓库中随版本更新、聚焦工具能力的示例不同，本仓库的示例由社区用例驱动，并绑定特定工具版本、按需更新。运行示例需本地克隆仓库、安装 uv 并使用 Python 3.11+ 环境（3.11/3.12/3.13 均支持），部分示例还需通过 git LFS 拉取数据集。仓库同时开放社区贡献。
+为 NVIDIA NeMo Agent Toolkit 收录社区贡献示例的仓库：每个示例是自包含目录，附带运行说明 README，覆盖工具包特性与社区用例两类场景；示例绑定特定工具包版本，按需更新。官方仓库另有随版本同步的功能示例。运行需本地克隆仓库、uv 与 Python 3.11+ 环境，数据集经 Git LFS 拉取。仓库已发布终止维护公告，不再接收贡献或更新，官方提供迁移指南。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 由社区用例驱动的 NeMo Agent Toolkit 示例集合
-- 每个示例为自包含目录，附独立 README 运行说明
-- 示例绑定特定工具版本，与主仓库示例互补
-- 统一运行环境：uv + Python 3.11+，部分数据经 git LFS 分发
+- 每个示例为自包含目录，附运行说明 README
+- 需 uv 与 Python 3.11+（3.13/3.12/3.11 均支持）
+- 数据集通过 Git LFS 拉取
+- 项目已终止维护，提供迁移指南
 
 ## 适用场景
 
-- 初次接触 NeMo Agent Toolkit 时参考可运行的示例
-- 寻找特定场景下的 agent 构建参考实现
-- 将自己的示例分享给社区
+- 按社区用例示例学习 NeMo Agent Toolkit 的用法
+- 参考社区场景寻找 agent 构建思路
+- 向项目迁移前查阅替代方案
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`教程课程` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: This repository contains community examples for the NVIDIA NeMo Agent Toolkit. Whether you're new to using the toolk
-> L19: All examples require a local clone of this repository, uv, and a Python 3.11+ environment. Please follow the instru
+> L11: This repository contains community examples for the NVIDIA NeMo Agent Toolkit. Whether you're new to using the tool
+> L23: Each example is a self-contained directory that contains a README with instructions for running the example.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3d5af3f05b6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `744d57663dc8` · [字段定义](../../DATASET.md)*

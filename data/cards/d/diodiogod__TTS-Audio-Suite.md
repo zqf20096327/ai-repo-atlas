@@ -2,9 +2,9 @@
 
 ⭐ 1,293 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
-**给 ComfyUI 用户提供多引擎本地 TTS 与语音转换节点**
+**为 ComfyUI 提供多引擎本地 TTS/语音转换/ASR 的扩展套件**
 
-ComfyUI 自定义节点扩展，统一接入 21 个 TTS/ASR/语音转换引擎（F5-TTS、ChatterBox、Higgs Audio、IndexTTS、Qwen3-TTS、RVC 等），提供文本转语音、语音克隆、语音转换、ASR 转写、SRT 字幕同步生成、RVC 模型训练与音频后处理。采用主环境 Transformers 5 + 隔离运行时架构以容纳依赖较旧的引擎；新增引擎通过面向 LLM 引导的指南完成。DramaBox 快速模式需约 24GB 显存。
+作为 ComfyUI 自定义节点套件运行，通过 21 个引擎（含 F5-TTS、ChatterBox、VibeVoice、Higgs Audio、RVC 等）提供统一的文本转语音、语音转换、ASR 转录与音频编辑节点；支持 SRT 字幕驱动的时间轴合成与分段缓存、集成 RVC 训练工作流、语音设计器与角色/语言切换。架构上采用运行时隔离，主环境使用 Transformers 5，脆弱的旧引擎使用共享隔离运行时。引擎来自各自上游模型仓库，许可各异（如 DramaBox 为 LTX-2 社区许可）。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@ ComfyUI 自定义节点扩展，统一接入 21 个 TTS/ASR/语音转换引擎�
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一接入 21 个 TTS/VC/ASR 引擎，含多语言支持
-- SRT 字幕工作流：转写、按字幕时间轴生成、分段缓存
-- 集成 RVC 训练工作流与 LoRA 训练节点
-- 主环境 Transformers 5 与脆弱引擎隔离运行时的架构
+- 21 个引擎的统一 TTS/VC/ASR 节点与 SRT 字幕时间轴合成
+- 可选 Audio.cpp 运行时接入 105 个模型家族的本地模型
+- 集成模型训练（RVC、IC-LoRA）与分段级缓存
+- 运行时隔离架构：Transformers 5 主环境 + 旧栈隔离运行时
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中做本地文字转语音与语音克隆
-- 为视频生成与字幕时间轴同步的配音
-- 无画面素材从静默视频生成基础字幕时间轴
-- 训练自己的 RVC 声音转换模型
+- 在 ComfyUI 工作流中做多引擎语音合成与语音克隆
+- 按 SRT 字幕生成配音并对齐时间轴
+- 训练自定义 RVC/LoRA 声音模型
+- 字幕转录与语音转文字（ASR）处理
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ ComfyUI 自定义节点扩展，统一接入 21 个 TTS/ASR/语音转换引擎�
 
 > L11: *Universal multi-engine TTS extension for ComfyUI - evolved from the original ChatterBox Voice project.*
 > L15: A comprehensive ComfyUI extension providing unified Text-to-Speech, Voice Conversion, Audio Editing, and integrated
-> L84: - 🎤 **Multi-Engine TTS**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a0ffcb4eb555` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `26b2e1708d9c` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 71 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
-**开发者本地知识库：LLM 自动从代码与会话中沉淀可复用经验**
+**个人知识库 CLI：从 git/编码会话/iMessage 自动提取并由 LLM 编写 wiki**
 
-scribe 是 Go 编写的单二进制 CLI，从 git 仓库、ccrider 索引的编码 agent 会话（Claude Code、Codex CLI、Amp 等）与 iMessage 自发书签中抽取知识，编译为 markdown wiki，由 qmd 提供语义检索。通过 cron/LaunchAgents 定时执行提交、抽取、lint、去重、身份聚类与 Dream 整合等任务。`scribe init` 向 Claude Code/Codex/Amp 配置文件写入提示块，使 agent 在回答前先查询 KB。LLM 步骤经 llm: provider 块配置，默认 Anthropic Claude，可切换至本地 Ollama 离线运行；KB 为用户自有 git 仓库。
+单二进制 Go CLI，持续从 git 仓库、ccrider 索引的编码代理会话（Claude Code、Codex CLI 等）、iMessage 自发书签和本地文件中提取可复用知识，编译成带 wikilink 与 YAML frontmatter 的 markdown wiki。知识库为用户自有的私有 git 仓库，由 cron 定时自动提交与维护。LLM 步骤经统一 provider 块配置，默认 Anthropic Claude，可一行切到本地 Ollama。依赖 qmd 做语义检索，通过写入 CLAUDE.md/AGENTS.md 块让编码代理在回答前查询知识库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ scribe 是 Go 编写的单二进制 CLI，从 git 仓库、ccrider 索引的编�
 
 ## 能力要点
 
-- 从 git 仓库、ccrider 会话索引、iMessage 书签三类来源自动抽取知识
-- cron 定时任务体系：每小时提交、每日 lint/健康报告、每周 Dream 整合
-- 向 Claude Code/Codex/Amp 写入配置块，agent 回答前先查 KB
-- llm: provider 块一行切换 Claude 或本地 Ollama
+- 从 git 提交、编码代理会话（经 ccrider FTS5 索引）与 iMessage 书签自动提取知识
+- 一套 cron 任务：自动提交、会话挖掘、冲突消解、别名聚类、每周 Dream 整合
+- LLM 步骤默认 Claude，一行 yaml 切到本地 Ollama 实现 $0 API 成本离线运行
+- 知识库为纯 markdown 的自有 git 仓库，可在 Obsidian/VS Code 中直接使用
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住项目决策、已否决工具与过往解法
-- 多项目间复用研究成果，避免重复调研
-- 把发给自己 iMessage 的链接自动收进知识库
-- 构建纯 markdown、git 管理的个人 wiki 并用 Obsidian 打开
+- 让 Claude Code/Codex 会话跨项目共享既往决策与已否决工具的记录
+- 在项目 B 复用项目 A 已解决的 bug 修复与模式
+- 把发给自己的链接自动收集进可检索的资料库
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: `scribe` is a single-binary CLI that creates and maintains a personal, LLM-written knowledge base. It continuously e
 > L9: Your KB is a private git repo you own. `scribe init` scaffolds it from embedded templates; you pick the KB name, dom
-> L83: ## Install
+> L13: **1. Claude Code, Codex CLI *and* Amp become *context-aware* across sessions.** `scribe init` writes a block into `
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `86dfcd26b799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `64e962440b71` · [字段定义](../../DATASET.md)*

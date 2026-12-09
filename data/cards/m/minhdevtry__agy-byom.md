@@ -2,9 +2,9 @@
 
 ⭐ 145 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
 
-**为 Google Antigravity 接入自定义 OpenAI/Anthropic 兼容模型的本地网关**
+**向 Google Antigravity 接入自定义模型密钥的本地网关**
 
-本地回环网关与 sidecar 插件，将用户自有 API key、本地 LLM 运行时（Ollama/LM Studio/vLLM/llama.cpp）及 ChatGPT 订阅账号接入官方 Google Antigravity App 2.0/IDE/CLI，使自定义模型出现在模型选择器、Orchestrator/Executor 槽位与 /swarm 中。不修改 Antigravity 二进制，通过 shell 环境钩子与官方插件集成；流量限定在 127.0.0.1:24180，凭据存于本地 0600 文件。Go 编写的单一二进制，跨 Linux/macOS/Windows。
+以本地回环网关加 sidecar 插件形式运行，将用户自有的 API 密钥、本地 LLM 与 ChatGPT 订阅账户接入官方 Google Antigravity App 2.0/IDE/CLI，使自定义模型出现在模型选择器、Orchestrator/Executor 与 /swarm 中。支持 Anthropic Messages、OpenAI Chat Completions 与 Responses API 协议，自动探测 Ollama/LM Studio/vLLM/llama.cpp 本地服务，提供 5 页 BYOM Studio 管理面板与 CLI。不修改 Antigravity 二进制与 app.asar，流量留在 127.0.0.1:24180，不读取 Google OAuth 令牌。提供安装脚本下载二进制并以 systemd/LaunchAgent/Startup 注册后台服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三种协议
-- 多账号 ChatGPT 订阅池轮换（Fill-First/Round-Robin）与 429 冷却
-- 自动探测本地 Ollama/LM Studio/vLLM/llama.cpp 服务器
-- 5 标签 BYOM Studio 管理界面与只读 MCP 服务器
+- 单二进制网关覆盖 Antigravity App 2.0、IDE 与 CLI，零补丁接入
+- 多账户 ChatGPT OAuth 池轮换、429 冷却与实时配额条
+- 自动探测 Ollama / LM Studio / vLLM / llama.cpp 本地运行时
+- 支持 9 种 subagent 路由与 thinking efforts 的 BySubagent 配置
 
 ## 适用场景
 
-- 用自己的 API key 在 Antigravity 中运行 DeepSeek、OpenRouter 等模型
-- 将本地 GPU 上的 Ollama 模型接入 Antigravity 工作流
-- 多账号 ChatGPT 配额池轮换管理
+- 用自己的 API 密钥或本地模型在 Antigravity 中替代/补充官方模型额度
+- 把多个 ChatGPT 订阅账户组成池并查看各账户实时配额
+- 在 Antigravity 的 /swarm 中混用 BYOM 与原生模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L10: A local gateway and Antigravity sidecar plugin by minhdevtry that runs your own API keys, local LLMs (Ollama, LM St
 > L40: - **Any provider protocol:** Anthropic Messages (`/v1/messages`, sliding prompt-cache breakpoints, adaptive thinkin
+> L99:  - **Add API provider:** choose a preset (OpenAI, OpenAI Responses, Anthropic, OpenRouter, DeepSeek, Groq, Together
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6ef0de934644` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8ec6e2c3e42c` · [字段定义](../../DATASET.md)*

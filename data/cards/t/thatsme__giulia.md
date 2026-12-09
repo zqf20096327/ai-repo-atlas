@@ -2,9 +2,9 @@
 
 ⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
-**面向 Elixir 开发者的本地代码智能守护进程，为 AI 客户端提供持久上下文**
+**为 AI 编码客户端提供持久化代码情报的 Elixir 守护进程**
 
-以 Elixir/OTP 构建的常驻后台守护进程，为 Phoenix/OTP 代码库提供 AST 级代码智能、属性图、BEAM 运行时内省与语义搜索，经 88 个 REST 端点与 MCP（75 工具）对外提供只读数据；自身不调用 LLM、不修改文件，由外部客户端（如 Claude Code）作推理方。状态分三层存储（ETS/CubDB/ArcadeDB）支持跨会话热恢复；单用户单主机，pre-1.0 阶段 API 可能变动。v0.3.8 起弃用内置本地推理层。
+以 Elixir/OTP 构建的本地代码情报守护进程：常驻后台进程对 Elixir/Phoenix 项目做 AST 级静态分析、构建 Property Graph、通过分布式 Erlang 连接运行中的 BEAM 节点做运行时自省、支持语义检索，并 ingestion Credo/Dialyzer 等外部工具输出。分析结果经 92 个 REST 端点与 79 个 MCP 工具暴露给外部 LLM 客户端，自身不调用 LLM、只读不写用户文件。面向单用户单机环境，三层数据存储经 Docker Compose 双容器运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 80+ REST 端点与原生 MCP 集成（75 工具 + 5 资源模板）
-- 三层存储（ETS + CubDB + ArcadeDB）跨会话热恢复，无冷启动重扫
-- 静态分析与分布式 Erlang 运行时内省融合
-- 可插拔接入 Credo/Dialyzer 等外部工具产出并挂载到图顶点
+- 92 个 REST 端点 + MCP 服务器（79 工具）双接入面，只读数据服务
+- AST 索引/属性图/嵌入在 ETS+CubDB+ArcadeDB 三层存储中跨会话保温
+- 经分布式 Erlang 对运行中 BEAM 节点做运行时自省并与静态分析融合
+- Cytoscape.js 图可视化：依赖图、热力图、爆炸半径、枢纽图
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话保留 50k+ LOC Elixir 项目的上下文
-- 查看依赖图、爆炸半径与耦合热力图辅助重构决策
+- 让 Claude Code 等 MCP 客户端跨会话保持 50k+ 行 Elixir 项目的上下文
+- 查询模块依赖图、耦合度与爆炸半径后再做重构决策
 - 连接运行中的 BEAM 节点做性能剖析
-- 集中呈现 Credo/Dialyzer 警告与死代码信息
+- 查看 dead code 与 Credo/Dialyzer 警告叠加的分析报告
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L9: > **Giulia is the eyes, not the brain.** It analyzes your codebase and serves structured data over REST and MCP. You
 > L13: Giulia is a persistent, local-first code intelligence daemon built in Elixir/OTP. It runs as a long-lived backgroun
-> L17: Solo Elixir developers and consultants working on real-world Phoenix / OTP codebases who want their AI assistant to
+> L86: Set `GIULIA_MCP_KEY` in your env / compose before starting; the MCP server only loads if it's set. Once wired, your
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `86e4681c844d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `813771713d6f` · [字段定义](../../DATASET.md)*

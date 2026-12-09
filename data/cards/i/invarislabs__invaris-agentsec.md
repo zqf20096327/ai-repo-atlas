@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/invarislabs/invaris-agentsec) · [官网](https://pypi.org/project/invaris-agentsec/) · 组织维护
 
-**面向 AI agent 的对抗性安全测试框架，覆盖提示注入、工具滥用与 MCP 扫描**
+**面向 AI agent 的对抗性安全测试框架与 CI 回归工具**
 
-Invaris AgentSec 是一个开源的 AI agent 安全与可靠性测试框架，供开发者在生产前测试包含 LLM、检索管道、记忆、MCP 服务器与外部工具的完整 agent 工作流。它运行有状态的对抗场景（直接/间接提示注入、未授权工具调用、记忆投毒、敏感数据泄露、无限循环、危险调用组合等 13 类默认检查），观测完整执行轨迹并核验安全策略，发现项映射到 OWASP Agentic Top 10（ASI01-ASI10）。以 pip 安装的 CLI 提供，支持 CI 集成、GitHub Action 回归对比、报告生成（json/html/markdown/sarif）、本地只读 dashboard、MCP 服务器扫描（只列举不调用）与 LangChain/LangGraph 进程内适配。默认本地运行，不发送私有轨迹。
+开源测试框架，对自主 AI agent 运行有状态的对抗性场景：直接/间接 prompt injection、未授权工具调用、工具输出与 MCP 服务投毒、内存投毒、成本/循环滥用、身份与会话混淆、多 agent 委派越权等，覆盖完整执行轨迹并映射到 OWASP Agentic Top 10。被测 agent 需暴露 HTTP 端点或 MCP 工具接口；结果输出 json/html/markdown/sarif 报告，带可复现 seed、replay、dashboard 与退出码集成 CI。面向开发 agent 的工程师。
 
 ## 筛选速览
 
@@ -20,18 +20,17 @@ Invaris AgentSec 是一个开源的 AI agent 安全与可靠性测试框架，�
 
 ## 能力要点
 
-- 13 类默认对抗场景 + 可选链上攻击包，发现映射 OWASP Agentic Top 10
-- 场景结果四态判定（findings/passed/inconclusive/error），inconclusive 不计为通过
-- agentsec replay 按记录种子复现发现，agentsec compare 检出行为回归
-- MCP 服务器扫描（投毒描述、同形字工具名冒充、只读/破坏性标注欺骗等）
-- 本地只读 dashboard 与 SARIF 报告输出（GitHub Code Scanning）
+- 35+ 场景的有状态对抗测试，判定 findings/passed/inconclusive/error 且不以 inconclusive 计为通过
+- 报告映射 OWASP Agentic Top 10（ASI01–ASI10），支持 SARIF 接入 GitHub Code Scanning
+- agentsec test/replay/compare/dashboard 提供可复现回归、报告对比与本地只读看板
+- 附带漏洞演示 agent 与 --safe 加固变体，可零安装 Playground/Colab 体验
 
 ## 适用场景
 
-- 在 CI 中对 agent 做安全回归测试，PR 上自动对比新增/修复的发现
-- 上线前测试 agent 是否会被间接提示注入或投毒的工具输出操纵
-- 扫描 MCP 服务器的工具定义是否被投毒或冒充
-- 模型或提示更新后比较 agent 行为差异
+- agent 上线前对 prompt injection 与工具滥用做安全回归
+- 在 PR/CI 中自动检测 agent 行为回归与越权动作
+- 用漏洞演示 agent 学习 agent 攻击面与加固方法
+- 对 RAG、邮件、浏览器类 agent 做领域化攻击包测试
 
 ## 场景标签
 
@@ -39,9 +38,9 @@ Invaris AgentSec 是一个开源的 AI agent 安全与可靠性测试框架，�
 
 ## 证据(README 行号)
 
-> L5: Invaris AgentSec is an open-source testing framework for finding unsafe, unauthorized, and unreliable agent behaviou
-> L21: Unit tests alone cannot adequately exercise these behaviours. AgentSec runs stateful adversarial scenarios, observe
-> L60: Findings are mapped to the OWASP Top 10 for Agentic Applications (ASI01 to ASI10).
+> L33: Invaris AgentSec is an open-source testing framework for finding unsafe, unauthorized, and unreliable agent behavio
+> L97: - **Framework independence:** AgentSec works across models, agent frameworks, MCP servers, and custom APIs.
+> L98: - **CI-first:** Security regressions are detectable automatically on every pull request.
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2fc529c33cbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `43cfa3f4c149` · [字段定义](../../DATASET.md)*

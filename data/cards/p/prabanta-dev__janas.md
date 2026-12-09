@@ -2,9 +2,9 @@
 
 ⭐ 762 · C · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
 
-**纯 C 本地 LLM 推理引擎：让大于内存的 MoE 模型在个人电脑上运行**
+**纯 C 本地 LLM 推理引擎：让超内存 MoE 模型在笔记本上跑**
 
-用 C 编写、仅依赖 C 库的 AI 工具族：核心引擎 Janas-LLM 在启动模型时测量机器的内存、CPU、GPU（Vulkan）与 Intel NPU，模型放得下就整体加载，放不下的 MoE 专家从 NVMe SSD 流式读取。附带的工具有终端聊天 janas-chat、兼容 OpenAI/Ollama/Anthropic API 的 janas-server、模型下载与转换的 janas-get、基准测试 janas-bench，以及桌面应用 Brebus（本地模型目录、带文档检索的聊天、语音听写）。提供 Linux/Windows/macOS 预编译包，也可源码构建。作者说明开发机之外硬件覆盖有限，部分 GPU 驱动问题仍开放。
+由 Maurizio Cammalleri 用 C 编写、无 C 库以外依赖的 AI 工具族，核心是 Janas-LLM 推理引擎：启动时测量内存、CPU、GPU（Vulkan）、Intel NPU 与 NVMe SSD，模型装得下就整体加载，装不下的 MoE 专家按 token 需求从 NVMe 流式读取。附带的工具包括终端聊天 janas-chat（MCP 工具、草稿）、遵循 OpenAI/Ollama/Anthropic 格式的 HTTP 服务器 janas-server、模型下载转换器 janas-get、基准工具 janas-bench、桌面应用 Brebus（Linux/Windows）以及文档检索等 MCP 服务。模型文件 .jns 发布于 Hugging Face；Linux/Windows/macOS 提供预编译包，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 大于 RAM 的 MoE 模型可运行：专家按需从 NVMe 读取并缓存
-- 自动测量内存/CPU/GPU/NPU 并选择运行方式，结果跨启动保留
-- janas-server 提供 OpenAI、Ollama、Anthropic 三种兼容 API 与嵌入、语音转文字、代码补全
-- 提供 C/FreeBASIC/Node.js 库及多个 MCP 服务
+- MoE 模型大于内存时专家从 NVMe SSD 流式读取，配合专家缓存
+- 自动探测并使用 CPU、Vulkan GPU、Intel NPU，测量结果下次启动复用
+- janas-server 提供 OpenAI、Ollama、Anthropic 三种格式的 HTTP API 及代码补全、嵌入、语音转文字
+- 提供 C、FreeBASIC、Node.js/TypeScript 的库接口与 MCP 服务器/客户端支持
 
 ## 适用场景
 
-- 在 32 GB 内存的笔记本上运行 48 GB 量级的 Qwen MoE 模型
-- 为编辑器与其他程序提供本地 OpenAI/Ollama/Anthropic 兼容接口
-- 通过 janas-bench 汇报本机推理性能
-- 用 Brebus 在本地窗口内管理模型并与自有文档聊天
+- 在 32 GB 内存的笔记本上本地运行超过内存的 Qwen3-Next-80B 等 MoE 模型
+- 为编辑器和本地程序提供兼容 OpenAI/Ollama 格式的推理服务
+- 通过 Brebus 或终端聊天在本机离线对话并检索本地文档
+- 用 janas-bench 测量本机推理性能并生成可分享报告
 
 ## 场景标签
 
-`推理引擎` `文档问答` · 领域:知识与检索
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d8794490bbdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5b5fe77085cc` · [字段定义](../../DATASET.md)*

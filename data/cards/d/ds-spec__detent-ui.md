@@ -1,10 +1,10 @@
 # ds-spec/detent-ui
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 组织维护
+⭐ 142 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
 
-**面向 AI 产品的 React 组件库：提示框、模型选择器、agent 界面**
+**为 AI 产品提供 React 界面组件、区块与模板的源码库**
 
-基于 shadcn CLI 安装的 React 组件库，提供 21 个免费组件与 5 个免费块（MIT），涵盖提示输入框、模型与推理力度选择器、agent 代码变更 diff 审查、语音笔记、可解释指标卡与交互图表等；每个组件内置动效、加载/空/错误状态与 reduced-motion 支持。要求 React 19 与 Tailwind CSS v4。代码源文件落入用户项目由其自行修改。另有一次性付费的 Detent Pro，提供更多组件、整屏块与模板。通过 MCP 服务器与 llms.txt 支持编码 agent 查找与安装组件。
+Detent UI 是面向 AI 产品与 SaaS 应用的 React 组件库，覆盖 prompt 输入框、模型选择器、语音便签、agent diff 审查、运行瀑布图、预测图表以及 agent 仪表盘、支持收件箱、评测、代码审查等整屏区块和完整模板。组件通过 shadcn CLI 安装，TypeScript 源码落入用户项目并读取其主题令牌。22 个组件与 5 个区块按 MIT 许可免费，其余通过付费的 Detent Pro 提供。另提供 MCP 服务器、llms.txt 与 markdown 页面供编程 agent 检索目录与安装命令。要求 React 19 与 Tailwind CSS v4。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 21 个免费组件 + 5 个免费块，MIT 许可，经 shadcn CLI 安装后源码归用户
-- 面向 AI 场景的组件：prompt box、model picker、diff review、voice note
-- 提供远程 MCP 服务器与 llms.txt，供 Cursor/Claude Code 等编码 agent 检索与安装组件
-- 每个组件自带动效、状态（loading/empty/error）与 reduced-motion 支持
+- 22 个免费组件与 5 个免费区块以 MIT 许可发布，Pro 补足其余
+- 通过 shadcn CLI 安装，源码进入用户仓库并读取 shadcn 主题令牌
+- 提供远程 MCP 服务器与 llms.txt，供 Cursor、Claude Code 等编程 agent 检索与安装
+- 组件含动效并在 prefers-reduced-motion 下降级
 
 ## 适用场景
 
-- 为 AI 聊天或 agent 产品搭建前端界面
-- 需要展示 agent 执行步骤并让用户审批代码变更的界面
-- 用编码 agent 自动查找并安装符合需求的 UI 组件
-- 构建带置信区间与可解释指标的图表页面
+- 为 AI agent 应用搭建对话、审批与运行监控界面
+- 为 AI 产品做 diff 审查与模型选择等交互组件
+- 为 LLM 应用做带置信区间的预测图表与指标卡
+- 让编程 agent 通过 MCP 检索并安装组件
 
 ## 场景标签
 
- · 领域:前端开发/AI 应用 UI
+ · 领域:前端组件库/AI 应用开发
 
 ## 证据(README 行号)
 
-> L25: **Detent UI** is a React component library for products built on AI: prompt boxes, model pickers, diff review, voic
-> L8:  Install with the shadcn CLI. The source is yours to change.
-> L146: Detent is set up so Cursor, Claude Code, Codex, Copilot and other agents install the right piece with the right pr
+> L5:  React components, blocks and templates for AI products.
+> L37: Everything installs with the shadcn CLI. The TypeScript source lands in your project, takes your theme, and is your
+> L121: - **Readable by coding agents.** An MCP server, `llms.txt` and a markdown copy of every page tell Cursor, Claude C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `39cf88984379` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `86789743278b` · [字段定义](../../DATASET.md)*

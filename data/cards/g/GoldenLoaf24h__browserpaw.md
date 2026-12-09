@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
 
-**让 AI Agent 经本地桥接操控真实 Chrome 会话的 CLI 与扩展**
+**让 AI Agent 通过 CLI 控制本机真实 Chrome 会话的桥接工具**
 
-BrowserPaw 由 Chrome Web Store 扩展与 npm CLI 组成，通过 Native Messaging 本地回环桥（com.browserpaw.nativehost）让具备 shell 能力的 AI Agent 控制用户日常桌面 Chrome/Chromium 配置，复用已有登录、Cookie 与扩展，无需另起 headless 浏览器。Agent 读取标准 SKILL.md 后执行 browserpaw 命令，收到 JSON/文本回执或截图、trace 文件路径。支持工具栏即时暂停、最多 64 个主机名的黑白名单、默认诊断信息脱敏、21 个只读站点工作流市场与本地自学习工作流。要求 Node.js 22.6+。
+BrowserPaw 由 Chrome 扩展（Chrome Web Store 分发）加本地 CLI 组成：通过 Native Messaging 在本机回环桥接上，为具备 shell 能力的 AI Agent 提供对桌面 Chrome/Chromium 真实会话的命令行控制，复用已登录的 cookies 与扩展，输出 JSON/文本回执与截图、trace 等本地文件。限制包括要求 Node.js 22.6+、支持最多 64 个主机黑白名单、v5 用统一 CLI 取代了旧的 MCP 服务器与 REPL。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ BrowserPaw 由 Chrome Web Store 扩展与 npm CLI 组成，通过 Native Messagi
 
 ## 能力要点
 
-- 通过 Native Messaging 本地桥复用真实 Chrome 登录态、Cookie 与扩展
-- 提供标准 Agent Skill（SKILL.md）与统一 browserpaw CLI，输出紧凑 JSON 回执
-- 工具栏即时暂停、64 主机黑白名单、网络诊断默认脱敏
-- 提供 DeepSeek Harness、Hermes、Claude Code、ChatGPT/Codex 四个官方客户端插件
+- 通过 Native Messaging 回环桥接复用真实 Chrome 登录态、cookies 与扩展
+- 统一 browserpaw CLI 与标准 Agent Skill（SKILL.md），输出紧凑 JSON/文本回执
+- 64 主机黑白名单与工具栏即时暂停等本地护栏
+- 官方客户端插件覆盖 DeepSeek Harness、Hermes、Claude Code、ChatGPT/Codex 四种宿主
 
 ## 适用场景
 
-- 让 AI Agent 操作我已登录的 Chrome 完成网页任务，而不用重新登录
-- 按站点黑白名单限制 Agent 可访问的域名
-- 用 recipe record 录制站点工作流并回放
-- 在无网/离线环境下以 unpacked 扩展方式使用
+- 让 AI Agent 操作我日常登录的浏览器完成网页任务
+- 为 Agent 提供浏览器控制而不注入大量 MCP schema
+- 在本地以允许/阻止列表约束 Agent 可访问的站点
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ BrowserPaw 由 Chrome Web Store 扩展与 npm CLI 组成，通过 Native Messagi
 
 ## 证据(README 行号)
 
-> L29: BrowserPaw gives any shell-capable AI Agent fast, deterministic command-line control of your everyday desktop Chrom
-> L31: The Agent reads the standard BrowserPaw Agent Skill, runs compact `browserpaw` CLI commands over an authenticated l
+> L28: BrowserPaw gives any shell-capable AI Agent fast, deterministic command-line control of your everyday desktop Chrom
+> L30: The Agent reads the standard BrowserPaw Agent Skill, runs compact `browserpaw` CLI commands over an authenticated l
+> L113: All four official client plugins stay synchronized with the canonical `skills/browserpaw/` base skill and v5 CLI. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `36fbd723cef2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `87881cb0b167` · [字段定义](../../DATASET.md)*

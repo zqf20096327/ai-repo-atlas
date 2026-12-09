@@ -2,9 +2,9 @@
 
 ⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 AI agent 提供带遗忘与矛盾检测的认知记忆引擎**
+**为 AI agent 管理持久记忆的嵌入式 Rust 引擎**
 
-以可嵌入 Rust 库（含 Python 绑定）形式提供的记忆管理引擎，提供时间衰减、矛盾检测、自主整合、知识图谱与 HNSW 向量召回，五个索引共用一个单文件存储。默认捆绑 potion-base-8M 嵌入模型（离线时回退到内置 64 维小模型），无外部嵌入服务依赖。配套 yantrikdb-server 提供 HTTP API、MCP server 与 openraft 多节点集群。安装走 pip / crates.io；需避免同进程内第二个 SQLite 库写入同一文件。
+以嵌入式库形式（单文件存储，类似 SQLite）为 AI agent 提供记忆管理：时间衰减、矛盾检测、自主整合、知识图谱与 HNSW 向量检索五个索引组合在一个引擎内。提供 Python 绑定与 Rust crate 两种接入方式，捆绑 potion-base-2M 嵌入模型实现零下载启动，亦可选用更大的 potion 系列或 sentence-transformers 模型。内置可复现的基准评测脚本与 CI 回归门控，并用 LongMemEval-S 发布完整检索曲线。yantrikdb-server 仓库在其上提供 HTTP API、MCP server 与 openraft 集群模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 五个索引：HNSW 向量、知识图谱、时间索引、衰减堆、KV 存储
-- 内置嵌入模型，离线可回退到 64 维捆绑模型，无下载强制
-- MCP server 支持 Claude/Cursor/Windsurf/Copilot 客户端接入
-- 自带可复现评测脚本（benchmark/graph_lift/competitors）
+- 五合一索引：HNSW 向量、知识图谱、时间索引、衰减堆、KV 存储
+- MCP 接入 Claude/Cursor/Windsurf/Copilot，pip install yantrikdb-mcp 即用
+- 捆绑 potion-base-2M（64 维）实现离线零下载，默认 256 维模型首次运行下载一次
+- 基准脚本随库发布且受 CI 门控，可单命令复现
 
 ## 适用场景
 
-- 给 MCP 兼容的 AI agent 添加持久记忆与自动矛盾检测
-- 在本地单文件场景下替代纯文件式记忆（CLAUDE.md 等）
-- 用知识图谱与时间查询做实体关联和日程类回忆
-- 多节点部署时用 openraft 集群保证 read-your-writes
+- 给每次会话都从零开始的 agent 加持久记忆层
+- 在大量近似重复记忆中检索并自动发现矛盾事实
+- 替代把全部记忆塞进 context 的文件式记忆方案
+- 需要多节点部署时通过 yantrikdb-server 做集群复制
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: YantrikDB is the engine that manages memories instead of just storing them —
+> L10: knowledge graph, in an embeddable Rust library with Python bindings.
 > L22: ### For AI agents (MCP — works with Claude, Cursor, Windsurf, Copilot)
-> L18: Want a server instead of a library? yantrikdb-server wraps this engine with an HTTP API, a live demo, and multi-nod
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ab828967791b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `ecbaf19fdbbc` · [字段定义](../../DATASET.md)*

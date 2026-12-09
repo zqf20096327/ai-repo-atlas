@@ -2,9 +2,9 @@
 
 ⭐ 68 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
-**面向 agent 与不可信负载的 microVM 沙箱运行时**
+**给 AI agent 与不可信负载提供 KVM microVM 沙箱运行时**
 
-KumaBox 是一个 Linux microVM 运行时，用 KVM 隔离的 microVM（基于 Cloud Hypervisor）承载 agent 工作负载与不可信任务，通过 CLI 与 HTTP API 在单机上管理镜像、沙箱生命周期、来宾操作、网络（TAP/eBPF）、存储与快照。架构上由常驻 daemon 经 Unix socket 接收 CLI 操作并监管 VMM 进程，元数据存于 SQLite；每个沙箱有独立内核与可写 ext4 磁盘。运行需 Linux、KVM 与 root 权限，可下载 Releases 或以 Go 1.24.4+ 源码构建，提供 Python/TypeScript SDK 与实验性 E2B 适配器。
+KumaBox 在单台 Linux 主机上以 Cloud Hypervisor 驱动 KVM 隔离的 microVM 运行 agent 工作负载，通过 CLI 与 HTTP API 管理镜像、沙箱生命周期、客户机操作、网络、存储与快照。架构上由常驻守护进程经 Unix socket 接收指令并监管 VMM 进程，元数据存于 SQLite，每个沙箱有独立内核与可写磁盘。运行需 Linux、/dev/kvm 与 root 权限，提供 systemd 单元，可从 Releases 下载或以 Go 1.24.4+ 源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ KumaBox 是一个 Linux microVM 运行时，用 KVM 隔离的 microVM（基于 C
 
 ## 能力要点
 
-- KVM 隔离 microVM 沙箱，基于 Cloud Hypervisor，CLI 与认证 HTTP API 两种入口
-- 支持镜像导入（Docker archive/OCI）、快照保存/恢复/克隆/休眠与主机间迁移
-- TAP/eBPF 网络、cgroup v2 资源限制、virtio-fs 共享与 VFIO PCI 直通
-- 提供 Python/TypeScript SDK 及实验性 E2B 协议适配器
+- 镜像支持从 registry 拉取及导入 Docker/OCI 归档
+- 快照保存、恢复、克隆、休眠与跨主机迁移
+- TAP/eBPF 网络、cgroup v2 资源限制、VFIO PCI 直通
+- 提供 E2B 兼容的对外 HTTP API 与 SDK 客户端库
 
 ## 适用场景
 
-- 为 AI agent 提供隔离执行环境运行不可信代码
-- 用快照克隆批量启动短生命周期沙箱
-- 单机上管理 microVM 的网络、存储与端口转发
+- 为 AI agent 执行的代码提供 microVM 级隔离沙箱
+- 在单机上批量创建、克隆和回收自动化任务沙箱
+- 运行来源不可信的工作负载并隔离其文件与网络
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ KumaBox 是一个 Linux microVM 运行时，用 KVM 隔离的 microVM（基于 C
 
 > L3:  A Linux microVM runtime for AI agents.
 > L9: KumaBox runs agent workloads in KVM-isolated microVMs backed by Cloud Hypervisor.
-> L11: snapshots on a single host, through a CLI and HTTP API.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `859ab4a4bf35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7929e746639b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 65 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
-**规格驱动开发 CLI：证明代码符合规格并追踪失效证据**
+**给开发团队提供规格驱动开发与发布门禁的 Go CLI**
 
-开源 Go CLI，将功能从意图推进到认证发布：规格以 EARS 验收标准书写并附稳定 ID，每个叶子任务携带可执行验证证明，完成任务记录绑定规格链与代码的持久证据；文档或代码变更后以陈旧性标记暴露失效证明，`walden release check` 作为 CI 发布门。四阶段（需求→设计→任务→执行）各有审批门，人工审批不可代行。主要经编码 agent 驱动：AI skill 负责澄清、起草、规划，CLI 强制确定性部分。纯 Go 标准库，零外部依赖。
+Walden 是一个确定性 Go CLI，将功能从意图推进到认证发布：需求以 EARS 验收标准编写并带稳定 ID，设计覆盖每条标准，每个叶子任务附可执行验证证明；完成任务后记录绑定规格链与代码的证据，文档或代码变更会触发过期提示，`walden release check` 作为 CI 发布门禁。多数团队经编码代理使用：AI 技能负责提问、起草需求、设计架构，CLI 强制阶段顺序与证据新鲜度，人工审批不可代行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- EARS 验收标准与 100% 覆盖的可追溯性矩阵（walden trace）
-- 持久执行证据绑定规格与代码身份，变更后暴露陈旧证明
-- AI skill（Skills CLI 安装）与 CLI 分工：起草与强制相分离
-- 纯 Go 标准库，零外部依赖，安装脚本校验 SHA-256
+- 四阶段门禁流程：Requirements→Design→Tasks→Execute，逐阶段审批
+- EARS 验收标准 + 100% 覆盖的可追溯性与可执行验证证明
+- 变更后过期检测与 `walden release check` 发布门禁，严格模式绑定提交
+- 纯 Go 标准库实现，零外部依赖，提供 AI 技能供编码代理驱动
 
 ## 适用场景
 
-- 让编码 agent 按规格驱动流程完成功能并留发布证据
-- CI 中用 release check 拦截证明失效的发布
-- 既有仓库接入：adopt 评估已有规格并重放已完成证明
-- 长期仓库用 consolidate 保持规格组合的一致性
+- 在 CI 中对声明范围做发布前门禁检查
+- 用编码代理起草 EARS 需求并逐任务执行验证证明
+- 长期仓库中对既有规格做棕地采纳与契约整合
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L31: Most teams run Walden through a coding agent. The AI skill handles the non-deterministic half — asking clarifying q
-> L8: Walden proves that your code meets its spec, and shows what is no longer proven when either one changes. It is an op
+> L173: Prefer to drive the CLI directly? The Quickstart walks one real feature from `walden repo init` to a releasable ve
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8e83261a80da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `69b1591e4526` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/fabric-architecture-review) · 组织维护
 
-**给企业评审团队的 Microsoft Fabric 租户架构审查加速器**
+**对 Microsoft Fabric 租户做元数据级架构与治理审查的加速器**
 
-面向 Microsoft Fabric 租户的端到端架构评审工具：仅扫描元数据（不查询业务数据行），以 70 条规则覆盖架构、治理、运营、可靠性、安全五个维度并评分，产出顾问式报告、Power BI 治理模型、对话式 Data Agent 与本地 Markdown/PDF 报告。可在 Fabric 内部署流水线或本地三阶段运行，通过 Variable Library 或 .env.far/thresholds.yaml 配置。可选 FUAM/FCA 连接补充活动与容量证据；强调评审元数据仍可能敏感，需按权限指南部署。要求 Python 3.11+。
+FAR 通过仅读取元数据的扫描（不查询业务数据行）对 Microsoft Fabric 租户进行端到端审查，70 条规则覆盖架构、治理、运营、可靠性、安全五个维度，输出发现项、解释与后续行动，并以顾问报告、Power BI 治理模型、对话式 Data Agent、资产知识图谱及独立应用形式交付。可在 Fabric 内以流水线部署，也可在工作站本地运行三阶段流程；支持 FUAM/FCA 可选连接丰富证据，并提供面向工作区所有者的受限报告。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 70 条规则、五维度评分，缺失证据不计为通过
-- 仅元数据扫描，不采集业务数据行、源代码或筛选表达式
-- 支持 Fabric 内部署与本地三阶段运行两种方式
-- 可选工作区所有者分权报告与 FUAM/FCA 证据增强
+- 70 条规则覆盖架构/治理/运营/可靠性/安全五个维度，仅元数据扫描不读取业务行
+- 结果以顾问报告、Power BI 模型、Data Agent、知识图谱和独立应用多种形式交付
+- 支持 Fabric 流水线部署与本地三阶段运行两种方式
+- 可选 FUAM/FCA 连接补充活动、容量与共享证据
 
 ## 适用场景
 
-- 评审团队对 Fabric 租户做治理与安全体检
-- 按工作区范围生成带行动计划的架构评审报告
-- 通过对话式 Agent 或 Power BI 模型浏览评审结果
+- 对 Fabric 租户做端到端的治理与安全评估
+- 审查工作区边界、命名、敏感度标签等治理配置
+- 在容量与成本维度识别需调查的区域
+- 向工作区所有者分发仅限其授权范围的报告
 
 ## 场景标签
 
- · 领域:数据治理/云计算平台运维
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L6: Assess the architecture, governance and security of your Microsoft Fabric estate.
-> L10: Explore results in Power BI, the FAR app, a Data Agent or local Markdown/PDF reports.
+> L7: FAR reviews workspace design, configuration and access, then explains each finding
 > L63: - **Agents, app and ontology:** explore results conversationally or visually.
+> L10: Explore results in Power BI, the FAR app, a Data Agent or local Markdown/PDF reports.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `323bfd4d3f63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `ecd15ef4765a` · [字段定义](../../DATASET.md)*

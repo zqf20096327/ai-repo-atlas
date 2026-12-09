@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护
 
-**开源 AI 影音制作工作室：对话式生成影片/有声书/MV**
+**开源 AI 视频制作工作室：聊天式生成影片、有声书与音乐视频**
 
-将多个 AI 服务接入同一工作流的网页端内容生产工具：输入一句话或已有剧本，由左侧 copilot 读取并生成大纲、剧本与分场，每个场景以语音、图像、视频、音效、音乐卡片组织，可逐卡选择模型并按依赖顺序批量生成，带四轨时间线播放器、逐词字幕、Remotion 云端/本地渲染导出最高 4K MP4。提供在线托管版（邀请制）与本地模式（npm 运行于本机），模型接入采用自带账号密钥方式，密钥存于 Supabase Vault。
+将多个 AI 服务接入统一工作流的浏览器端制作工具：输入一句话或粘贴脚本，由左侧 copilot 读取脚本、撰写场景，并以分镜卡片（语音、图像、视频、声音、音乐）组织内容，按依赖顺序生成，编辑后标记 Stale 提示重新生成。提供播放器与四轨时间线、字幕、角色一致性、模板、版本历史，导出最高 4K MP4（Remotion Lambda 渲染）。用户自带各服务商 API key（存于 Supabase Vault）；在线版为邀请制 private beta，本地模式可在 macOS/Windows/Linux 自行运行。技术栈为 Next.js 16 + React 19 + Supabase。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 场景卡片化分镜：语音/图像/视频/音效/音乐逐卡选模型，拖拽排序
-- Generate all 按依赖图排队生成，改动提示词后标记 Stale 及原因
-- 自带密钥接入 Anthropic、OpenAI、fal.ai、Runware、Cartesia、ElevenLabs，密钥存 Supabase Vault
-- 支持通过 MCP 连接外部 agent 操作；Remotion Lambda 并行渲染导出最高 4K
+- 分镜卡片式画布：每场景含语音/图像/视频/声音/音乐五类卡片，可按卡选模型
+- Generate all 按依赖图排队生成，改动后卡片标记 Stale 及原因
+- 自带 key 接入 Anthropic/OpenAI/fal.ai/Runware/Cartesia/ElevenLabs，密钥存 Supabase Vault
+- 支持通过 MCP 接入外部 agent 制作视频
 
 ## 适用场景
 
-- 用一句话或现成剧本生成短片、有声书、音乐视频
-- 在分镜画布上逐卡调整模型与提示词后一键批量生成
-- 本地模式在自己电脑上运行，项目与视频保存在本机
+- 聊天式一句话生成短片、有声书或纪录片初稿
+- 本地模式用自有 API key 在自己电脑上制作视频
+- 维持角色与画风一致性的系列内容创作
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `AI 写作` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4:  The open-source AI production studio. Chat your way to finished films, shows, audiobooks, music videos, documentari
-> L87: Hosted models come with your account. Paste a key for Anthropic, OpenAI, fal.ai, Runware, Cartesia, or ElevenLabs a
-> L95: Run OpenSlop on your own Mac, Windows or Linux computer. Your projects and videos stay with you.
+> L31: OpenSlop wires all your favorite AI tools into one workflow so you can make good-looking video in minutes, no more 
+> L56: The copilot lives in the left panel. It reads the script, outlines the story, writes the scenes, and fits each vide
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `684373b610fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f0dd4d531f17` · [字段定义](../../DATASET.md)*

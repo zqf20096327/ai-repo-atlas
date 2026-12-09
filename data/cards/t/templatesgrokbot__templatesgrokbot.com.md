@@ -2,9 +2,9 @@
 
 ⭐ 33 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 个人维护
 
-**面向职业用户的 10,000+ Grok Bot 提示模板目录**
+**面向职场用户的 10,000+ Grok Bot 模板库，可经 MCP 接入**
 
-收录 10,944 个 Grok Bot 模板（.md 文件）的目录库，按 21 个职业领域与 27 类工作类型组织，MIT 许可。用户可按任务或职位搜索，复制模板粘贴到 Grok Bot 使用；另有付费 job plan（$29/年）提供按职位匹配模板、MCP 服务器接入（只读目录检索）与每周更新检查。4,425 个模板改编自他人开源作品，各自保留原许可并在 CREDITS.md 署名。仓库由在线目录自动生成。
+模板库仓库，收录 10,974 个可直接粘贴使用的 Grok Bot 模板（.md 文件），按 21 个职业领域与 27 类工作组织，覆盖数据分析、写作、编码、营销等。使用方式：复制模板作为 Grok Bot 首条消息，Bot 按模板的 Identity/Capabilities/Connectors/Boundaries 等段落完成自我配置。另提供 MCP 服务器（Streamable HTTP，OAuth 2.1/bearer key）供 agent 检索全目录，该功能属付费 job plan（$29/年）；模板本身全部免费。仓库由在线目录生成，4,455 个模板改编自他人作品并保留原许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10,944 个模板按 21 个职业领域、27 类工作类型分类
-- 通过 MCP 服务器以 4 个只读工具检索目录（templates_for_job/get_template/search_templates/list_categories）
-- 提供 catalog.json 与网站 API/llms.txt 供开发者与 agent 使用
-- 4,425 个模板注明 adapted_from 来源与 source_license
+- 10,974 个模板按 21 个职业领域、27 类工作分类组织
+- 模板结构化段落：Identity/Capabilities/Connectors/Boundaries/First run/Routines
+- MCP 服务器提供 templates_for_job/get_template/search_templates/list_categories 四个工具
+- 提供 catalog.json、Website API 与 llms.txt 供开发者与 agent 使用
 
 ## 适用场景
 
-- 按职业字段查找可粘贴到 Grok Bot 的现成模板
-- 通过 MCP 让自己的 agent 搜索并获取整个模板目录
-- 按职位描述批量匹配并配置一组协作 bot
+- 按我的职业领域找到可即用的 Grok Bot 模板
+- 让我的 agent 通过 MCP 自动检索并安装模板
+- 为团队成员批量配置各自岗位的 AI 机器人
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9:  A library of 10,000+ ready-made Grok Bot templates
-> L11:  TemplatesGrokBot.com is a library of 10,000+ ready-made Grok Bot templates. Search by task or job title,
-> L106: |Generative AI and LLM|Work with language models, agents and their plumbing.|687|
+> L147: Each file starts with front matter (name, job fields, kinds of work, a link to its page, and where it was adapted 
+> L178: **License.** TemplatesGrokBot's own work in this repository is under the MIT License. 4,455 templates are adapted 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `320854a49380` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8b891967f8b1` · [字段定义](../../DATASET.md)*

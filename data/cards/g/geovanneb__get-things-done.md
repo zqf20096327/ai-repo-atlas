@@ -2,15 +2,15 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
 
-**面向高管的本地 GTD 工作区：Markdown 文件加看板供 AI 代理读写**
+**给 AI 编码代理的本地优先工作记忆：Markdown 管理项目、人脉与决策**
 
-将本机一个文件夹组织为结构化高管工作区：个人画像、干系人档案与组织架构图、背景知识库、输出模板与任务，全部以 Markdown/YAML 前置元数据存储；通过 gtd 命令启动本地看板仪表盘（绑定 127.0.0.1，无账号无云端无遥测）。Claude Code、Copilot、Codex 等代理可直接读取同一批文件并按任务生成交付物，代理仅能推进到 in_review，完成状态由用户设定。上下文更新以 diff 形式供用户逐条接受或拒绝。
+面向 Claude Code、Codex 与 GitHub Copilot 的本地优先工作记忆工具：会议记录经本地转录后，由 agent 对比现有工作区提出上下文变更提案，用户逐条审核后写入纯 Markdown/YAML 文件；任务执行时 agent 通过各自指令文件读取这些记忆生成交付物，用户反馈经 Kaizen 笔记回流审核。含本地 dashboard（任务板、搜索、insights）、离线语音转录（Whisper/SenseVoice）。桌面版含 Git，CLI 需 Node.js 20.19+；本地存储非加密，云 agent 调用会将读取内容发给其提供商。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 工作区为纯 Markdown 文件，代理原生读取，无需插件或 MCP 服务器
-- 服务器绑定 127.0.0.1，无账号、无云端同步、无遥测
-- 干系人影响力分级（decision_maker/influencer/informed/executor）驱动代理写作风格
-- 代理不可将任务标记为 done，只能推进到 in_review
+- 会议→提案→人工审核→Markdown 记忆的闭环流程
+- 本地离线转录支持 Whisper 与 SenseVoice，dashboard 绑定 127.0.0.1
+- 通过 CLAUDE.md/AGENTS.md/copilot-instructions.md 集成三种 agent 工具
+- 无需数据库服务与云账号，文件为唯一事实来源
 
 ## 适用场景
 
-- 高管用看板管理任务，让 AI 代理按模板产出会议简报、周报等交付物
-- 将会议材料导入并让代理提出上下文更新建议，逐条审阅
-- 本地保存个人画像与干系人资料，供任意 AI 助手复用
+- 把会议纪要沉淀为可被 AI 代理读取的项目记忆
+- 让 AI 按我的语气和模板起草项目更新等交付物
+- 在本地管理干系人、决策与术语，无云端账号
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`知识库管理` `语音识别` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: It turns a folder on your machine into a structured executive workspace: your
-> L35: is plain Markdown in a folder you own, Claude Code, GitHub Copilot and Codex read the
+> L19: Get Things Done is an open-source, local-first **work memory** for **Claude Code, Codex and GitHub Copilot**. It ke
+> L29: 3. **The memory is the brain your agent runs on.** Your voice and preferences, output templates, stakeholders, cont
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `9f3598601780` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cfdf860a7cfe` · [字段定义](../../DATASET.md)*

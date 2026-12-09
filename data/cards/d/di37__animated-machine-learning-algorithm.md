@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · 推送 2026-11-30 · [GitHub](https://github.com/di37/animated-machine-learning-algorithm) · [官网](https://di37.github.io/animated-machine-learning-algorithm/) · 个人维护
 
-**面向 ML 学习者：动画展示 scikit-learn 模型真实训练与预测过程的教学视频集**
+**ML 学习者的算法可视化教程库：观看 scikit-learn 模型训练与预测动画**
 
-以 76 个视频可视化 21 个 scikit-learn 模型在两个经典数据集（California Housing 回归、Titanic 分类）上的完整生命周期：数据→首次猜测→训练→推理→测试。每帧为真实模型状态快照，推理讲解用模型自身参数（coef_、tree_、support_vectors_ 等）逐步演算，并须与 model.predict 结果一致才显示。含 9 秒时间-lapse 讲解课与 Manim 版本，一条命令可复现任意视频。
+以真实 scikit-learn 模型为基础的教学项目：对 California Housing（回归）、Titanic（分类）、Wholesale customers（聚类）三个数据集训练 30 个模型，逐帧录制训练与推理过程，生成 91 个视频与 108 秒旁白课程（matplotlib + 带语音的 Manim）。每帧读取拟合后模型的真实参数（coef_、tree_、support_vectors_ 等），逐步演算每个预测并与 model.predict 输出核对。一条命令可重新生成任意视频，含测试守护；播放需访问其网站，本地重建需 Python 3.10+、scikit-learn、matplotlib 与 Manim。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 76 个视频覆盖 21 个模型 × 训练与推理两阶段
-- 每帧为真实训练快照，讲解方程须与 model.predict 输出精确吻合
-- 模型内部参数直接读取自拟合后的 estimator，非事后近似
-- 开源可复现：一条命令重新生成任意视频，并有测试守护
+- 91 个视频，30 个模型，每帧为真实训练状态快照
+- 从拟合估计器读取真实参数绘制模型内部结构
+- 每个预测逐步演算并与 predict 输出核对后展示
+- 一条命令重新生成任意视频，开源可复现
 
 ## 适用场景
 
-- 学习机器学习算法时建立直观理解
-- 数据科学面试前可视化记忆 20+ 算法行为
-- 教育者使用现成的 108 秒无声可懂讲解课
-- 向利益相关者解释单个预测为何得出
+- 学习单个算法的训练过程与预测原理
+- 向利益相关者解释某个预测是怎么得出的
+- 教学中直接使用现成的单算法课程视频
+- 面试准备时回顾 20+ 算法的行为特点
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7:  76 videos
-> L20: > 🔍 **The black box, opened.** Watch scikit-learn models **learn** two classic datasets, frame by frame, then
-> L62: |🌱 **An ML enthusiast or student**|Intuition that formulas alone don't give: why a deep tree over-fits, why boostin
+> L44: Most explainers show you an *idea* of an algorithm. This shows you **the algorithm itself, running**.
+> L48: |🎨 Hand-animated or idealised curves, drawn to look right|🔁 Every frame is a snapshot of a real scikit-learn model,
+> L56: |👀 Watch-only|🛠️ Open source and reproducible: one command regenerates any video, and tests guard every rule|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `9125f9d705e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `31a6ab143bd1` · [字段定义](../../DATASET.md)*

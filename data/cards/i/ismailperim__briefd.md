@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ismailperim/briefd) · 个人维护
 
-**给 AI 编程团队的自托管上下文编译器，经 MCP 供给编码智能体**
+**自托管上下文编译器：为编码 agent 提供预算内的团队知识包**
 
-briefd 以 git 仓库中的 Markdown 为知识源，索引为 SQLite（FTS5 BM25 + multilingual-e5-small 纯 Go 嵌入，倒数排序融合），通过 MCP/REST 向编码智能体提供按 token 预算编译去重的上下文包；agents 不直接写索引，propose_update 只开分支/PR 由人合并。面向多项目同领域的团队，替代每轮全量注入 CLAUDE.md。提供单二进制、stdio/HTTP MCP、Docker 镜像与仪表盘；首次运行需下载约 470 MB 嵌入模型，也支持 BM25-only 模式。README 给出基准：样本库上较全量 CLAUDE.md 省 86% token。
+自托管的知识编译服务：团队知识以 Markdown 存于 git 仓库，briefd 索引后经 MCP 或 REST 按需返回带 token 预算的去重上下文包。检索用 SQLite FTS5（BM25）与纯 Go 嵌入模型（默认 multilingual-e5-small，支持 100+ 语言）混合融合，无需外部向量库；agent 通过 propose_update 以分支/PR 提案修改知识，人工合并后才生效。单二进制 + SQLite，支持 docker compose 部署与 stdio 模式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ briefd 以 git 仓库中的 Markdown 为知识源，索引为 SQLite（FTS5 BM25
 
 ## 能力要点
 
-- compile_bundle 返回不超预算的去重上下文包，含来源行与缓存
-- SQLite FTS5 + multilingual-e5-small 纯 Go 嵌入的混合检索，无 Postgres/向量库/CGO
-- propose_update 只开分支/PR，索引仅在人工合并后变化
-- 支持 Obsidian vault 的 wikilink 解析与链接图，列出孤儿/断链与知识缺口
+- compile_bundle 返回不超过 max_tokens 预算的去重上下文包
+- 混合检索：SQLite FTS5 (BM25) + 纯 Go 嵌入，无 Postgres/向量库/CGO
+- agent 提案经 git 分支/PR 人工合并后才写入知识源
+- 7 个 MCP 工具 + REST API，支持 Jira/Confluence 可选集成
 
 ## 适用场景
 
-- 团队把术语、规范、架构决策放进 git 仓库，按需供给编码智能体
-- 削减每轮会话中重复注入 CLAUDE.md/AGENTS.md 的 token 消耗
-- 多项目同领域团队让所有 agent 应用同一套规则并跟踪规则过时
+- 为团队多个项目维护统一的术语、业务规则与架构决策知识库
+- 让编码 agent 按任务动态拉取预算内的上下文，降低每轮 token 消耗
+- 知识修改经 PR 评审后生效，保持文档与代码同步
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6:  A self-hosted context compiler for AI coding teams: git-backed knowledge, served to coding agents
-> L74: How briefd works. Ingest: knowledge repo → chunker → SQLite → embeddings in pure Go. Serve: coding agent → MCP/REST
+> L92: Then open the dashboard, or point an agent at it: `claude mcp add --transport http briefd http://127.0.0.1:7788/mcp
 > L79: - **Hybrid retrieval, no external services.** SQLite FTS5 (BM25) + multilingual embeddings
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `697a8a829551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ced512260407` · [字段定义](../../DATASET.md)*

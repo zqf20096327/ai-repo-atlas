@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Generation) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
 
-**在 ComfyUI 中从单张或多张视图生成无纹理 3D 模型的 3 个 workflow 及安装器**
+**ComfyUI 单图/多视图生成无纹理 3D 模型的工作流合集**
 
-为 ComfyUI 平台提供的 3D 生成工作流合集：TripoSplat（单照片）、Trellis（单照片）、Pixal_MV（1-4 视图）三套 workflow，输出不带纹理的 3D 网格；配套 Windows 批处理安装器（Install.bat/Check.bat/Uninstall.bat），自动安装节点与模型（约 16 GB）、支持断点续传与卸载。仅支持 Windows、NVIDIA GPU（6 GB+ VRAM）、ComfyUI 0.45+，约需 22 GB 磁盘空间。GPL-3.0 许可，第三方模板与模型遵循各自许可。
+提供三套在 ComfyUI 中运行的 3D 生成工作流：TripoSplat（单图、结果精确但模型表面有方形痕迹）、Trellis（单图、表面平滑）、Pixal_MV（1–4 视图、支持多视角）。附 Windows 自动安装脚本 Install.bat（含诊断报告输出）及手动安装指引，要求 ComfyUI 0.45.0+ 与 6 GB VRAM 以上 NVIDIA 显卡。仓库本体为工作流文件与 s_tools 自定义节点，另提供配套的 3D 纹理生成工作流仓库。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 3 套 workflow：TripoSplat/Trellis 单照片生成，Pixal_MV 支持 1-4 视图
-- Windows 批处理安装器，支持选择性安装、断点续传与卸载
-- Check.bat 校验节点与模型是否齐备
-- 配套另一仓库提供任意 3D 模型的纹理化 workflow
+- 三套工作流：TripoSplat、Trellis（单图）与 Pixal_MV（1–4 视图）
+- Windows 提供 Install.bat 自动安装并生成 diagnostic_report.txt 诊断文件
+- 包含自研 s_tools 节点与合并 DINOv3 与 NAF 的模型权重文件
+- 配套提供任意 3D 模型的纹理生成工作流仓库
 
 ## 适用场景
 
-- 从单张照片在 ComfyUI 中生成 3D 网格模型
-- 用 1-4 个视图照片生成更完整的多视角模型
-- 在 ComfyUI 中一站式安装 3D 生成所需的节点与模型
+- 从一张照片在 ComfyUI 里生成可用的 3D 模型（无纹理）
+- 用 1–4 个视角生成多视角 3D 模型
+- 为已生成的无纹理 3D 模型补充纹理工作流
 
 ## 场景标签
 
- · 领域:3D 生成/创作工具
+ · 领域:3D 生成/内容创作工具
 
 ## 证据(README 行号)
 
-> L59: **Generate an untextured 3D model from one or several views in ComfyUI: 3 workflows + installer.**
-> L73: **Windows only, NVIDIA GPU with 6 GB VRAM or more and a current driver, ComfyUI 0.45+. Free disk space: ComfyUI — a
+> L5: **Генерация 3D-модели (без текстуры) по одному или нескольким видам в ComfyUI**
+> L61: **Generate an untextured 3D model from one or more views in ComfyUI**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `02d8694c39ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e216392382cc` · [字段定义](../../DATASET.md)*

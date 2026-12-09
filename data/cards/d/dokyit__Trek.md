@@ -1,10 +1,10 @@
 # dokyit/Trek
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 个人维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
 
-**把多个编程 agent 集中到一个收件箱管理的原生桌面客户端**
+**把多个编码 agent 收进统一收件箱的原生桌面客户端**
 
-基于 Rust 与 GPUI 的开源桌面应用，运行 Claude Code、Codex、OpenCode 等 ACP 编程 agent，以及 API 与本地模型，统一收件箱管理线程、审批、计划与子 agent。提供逐回合的文件变更查看与回滚、worktree 分支、PR 卡片、内置编辑器、终端、浏览器等工具面板，并带 iPhone 伴侣应用与手机浏览器遥控，通过 TLS 配对远程审批。macOS/Windows 提供安装包，Linux 为预览版，应用自更新。
+用 Rust + GPUI 构建的开源桌面应用，通过 ACP 协议驱动 Claude Code、Codex、OpenCode 等各厂商自带 CLI，用户沿用已有订阅登录，凭据不经中转；同时支持 API key 与本地模型（系统钥匙串保管），并为其提供 read/edit/write/run 工具。核心机制：统一收件箱与审批卡片、每回合变更审查与 git worktree、内置终端/浏览器/iOS 模拟器、iPhone 伴侣端远程审批与操控。覆盖 macOS 13+、Windows 11 x64、Linux（预览版），目前处于 0.x 阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个收件箱运行多个 ACP agent，复用用户已有的 CLI 登录凭据
-- 四档把关级别与 Plan mode，逐回合查看/撤销 agent 的文件编辑
-- iPhone 应用与任意手机浏览器遥控，支持审批、提问、语音输入与停子 agent
-- 导入 Claude Code、Codex、OpenCode 的历史记录，支持 worktree 与 PR 卡片
+- 通过 ACP 驱动十余个编码 agent CLI，另支持任意 ACP agent
+- 统一收件箱管理审批、提问与计划，iPhone 及任意手机浏览器可远程处理
+- 每回合变更可查看/撤销，支持 git worktree、PR 卡片与内置编辑器
+- API 与本地模型（Ollama/LM Studio/llama.cpp MLX）走同一审批门控
 
 ## 适用场景
 
-- 同时管理多个编程 agent 的线程并在一处审批其计划与变更
-- 离开电脑时用 iPhone 审批 agent 的提问与计划
-- 按回合审查并回滚 agent 对文件的修改
-- 用本地模型（Ollama/LM Studio/llama.cpp）配合同一套审批门槛
+- 同时运行多个编码 agent 并在统一界面审批它们的计划
+- 离开电脑时用 iPhone 审批或引导正在工作的 agent
+- 把 API 模型和本地模型接入与订阅 agent 相同的工具与审批流程
+- 回溯或撤销 agent 已执行的某一回合改动
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  A free, open-source native desktop app that runs your coding agents from one inbox.
-> L116: Trek drives each vendor's own CLI, so your subscriptions work as they do in the terminal. Trek never reads or stor
-> L152:  API and local models get Trek's own tools (read, edit, write, run) behind the same approval gates.
+> L116: Trek drives each vendor's own CLI, so your subscriptions work as they do in the terminal. Trek never copies or sen
+> L134:  + any agent that speaks ACP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c5d12a96207` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4bc463c4a476` · [字段定义](../../DATASET.md)*

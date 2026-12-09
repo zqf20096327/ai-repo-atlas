@@ -2,15 +2,15 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/davidalmeida90/quant-models) · 个人维护
 
-**量化金融模型的开源 Python 实现集合：期权定价、波动率、组合与蒙特卡洛**
+**量化金融模型的 Python 开源实现合集，配免费数据**
 
-个人维护的量化金融代码库，实现 Black-Scholes 定价与 Greeks、GEX、Heston 波动率面、深度对冲、层次风险平价、均值方差优化、蒙特卡洛与二叉树等模型，配套网站文章与视频讲解。其中神经网络仅覆盖部分条目（MLP 学习 SPY 隐含波动率面、深度对冲网络），主体为解析式与数值方法。所有模型运行于免费数据（yfinance、Cboe 链、FRED）或模拟路径；通过 git clone 源码运行，MIT 许可，声明仅供教育研究用途。
+将作者在 davidariasfinance.com 发布的量化金融模型以 Python 代码开源：覆盖 Black-Scholes 与 Greeks、波动率曲面（含神经网络拟合）、deep hedging、HRP 等组合构建、Monte Carlo 与二叉树定价等。每个模型文件夹含可独立运行的 model.py、notebook、图表与数据，全部基于免费市场数据或模拟路径运行，站点上的结果均出自本仓库代码，定位为教育与研究用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 期权定价、Greeks、二/三阶希腊字母与隐含波动率实现
-- 深度对冲网络与 numpy MLP 波动率面学习
-- HRP/风险平价/最小方差等组合构建方法
-- 全部模型基于免费数据或模拟路径，每个文件夹含可独立运行的 model.py
+- 约 20 组模型实现：定价、Greeks、波动率曲面、deep hedging、组合优化
+- 每个文件夹含可独立运行的 model.py 与配套 notebook
+- 神经网络波动率曲面用 from-scratch numpy MLP 实现
+- 数据来自 yfinance、FRED、Cboe 链等免费来源
 
 ## 适用场景
 
-- 学习并复现经典量化金融模型的教学与研究
-- 分析期权链的 GEX 与对冲行为
-- 比较多种风险配置与组合优化方法
+- 学习期权定价与 Greeks 的具体实现
+- 复现波动率曲面拟合与 deep hedging 实验
+- 研究 HRP 等组合构建方法并做回测
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L10: davidariasfinance.com: option pricing and Greeks, volatility
 > L35: |Neural network vol surface|Two from-scratch numpy MLPs learn the SPY implied vol surface|real SPY chain, included|
 > L36: |Deep hedging|A network learns to hedge a call spread, judged on tail risk|simulated paths|
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `90d7585ec63a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e58da9a13913` · [字段定义](../../DATASET.md)*

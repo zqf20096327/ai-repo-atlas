@@ -1,10 +1,10 @@
 # Project-Ptolemy/ProjectUAI
 
-⭐ 41 · Lua · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 组织维护
+⭐ 41 · Lua · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
 
-**在 Roblox 内运行的通用 AI agent 工作区**
+**在 Roblox 客户端内运行的通用 AI agent 工作区**
 
-Project UAI 是嵌入 Roblox 客户端的 AI 工作区：用户接入自选的 OpenAI 兼容 provider 或自定义端点后，可通过原生工具让 AI 检查游戏环境、编写脚本并执行操作。功能包括 Markdown 知识库（Master Vault）、目标拆解（Micro-goals）、子 agent 委派、代码工作区、本地桥接（MCP/Obsidian/浏览器 Cowork）与 UI 定制。发布形态为在 executor 中加载的客户端脚本，需用户自设主密码或选择不加密，4.1.1 起移除内置免费通道，模型服务完全由用户自行添加。
+一个嵌入 Roblox 执行器运行的开源 AI 工作区，提供对话、游戏状态检查、脚本构建与工具执行，采用 Claude Code 式 agent 循环。用户自行添加 OpenAI 兼容或自定义端点的服务（BYOK，不自动添加 provider），可配置每分钟请求限额与工具权限模式（默认 Allow everything，可选 Ask first）。附带 Master Vault 本地知识库、micro-goals 任务管理、子代理、UI mods 与可选本地桥（浏览器 Cowork、MCP、Obsidian）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Project UAI 是嵌入 Roblox 客户端的 AI 工作区：用户接入自选的 O
 
 ## 能力要点
 
-- Claude Code 风格的 agent 循环，通过原生工具检查并自动化 Roblox 环境
-- 支持任意 OpenAI 兼容 provider 或自定义端点，BYOK 模式不自动添加服务
-- 工具权限模式（Allow everything / Ask first / Read only / Full access）与子 agent 作用域继承
-- 可选本地桥接提供 MCP、CLI 路由与 Obsidian vault 支持
+- Claude Code 式 agent 循环，通过原生工具检查并操作 Roblox 环境
+- 自带 API key 接入任意 OpenAI 兼容服务或自定义端点
+- 工具权限模式与子代理权限继承（Read only / Full access）
+- 可选本地桥提供 MCP 访问、CLI 路由与 Obsidian vault 支持
 
 ## 适用场景
 
-- 在 Roblox 内与自选模型对话并自动化游戏环境操作
-- 把技术配方、修复记录存成可搜索的本地知识库
-- 让子 agent 在受控权限下代办构建或脚本任务
+- 在 Roblox 内用自选模型对话并自动执行游戏内操作
+- 沉淀可搜索的技术配方与项目笔记到本地知识库
+- 通过子代理或脚本工作区分解并推进构建目标
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `知识库管理` · 领域:编码与开发
+`编码 Agent` `知识库管理` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: An open-source AI workspace inside Roblox: chat with your chosen model, inspect
-> L7: the game, build scripts, and run tools. Use it on its own or embed it in a host script.
+> L24: **No provider is added automatically.** Choose a hosted service, an available free
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2cda893bfe60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `41f7a95c2f17` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/laude-institute/rev-engine) · 组织维护
 
-**以 GitHub Action 运行的 agentic 代码审查工具**
+**以 GitHub Action 形式运行的 AI 代码审查工具**
 
-RevEngine 是以 GitHub Action 形式部署在自有仓库中的代码审查工具：在 PR 下评论 /review 触发，审查流程分 Review、Verify、Rank 三步——强模型用只读工具理解变更，第二轮核验每个发现并剔除不成立项，最后按严重度与置信度排序合并去重，输出行内评论与含合并建议的摘要。也支持面向管理 PR 的 agent 的快速廉价模型群审查模式。模型只读不执行代码，PR 文本按不可信输入处理，项目规则从基础分支读取，仅写权限者可触发。每次审查消耗模型 token（Claude Opus 5.5 下约 3 分钟、约 $1）。作者声明为早期工作，变更频繁。
+RevEngine 是可作为 GitHub Action 部署到自己仓库的代码审查工具：在 PR 上评论 /review 触发审查，产出逐行评论与带合并建议的总结，另提供 /review agent（面向管理 PR 的 agent 的输出格式）与 /review recheck（只复查新增提交）两种模式。审查流程分 Review、Verify、Rank 三步：模型以只读工具理解变更，二次校验发现是否成立，再合并重复并按严重性与置信度排序。安全机制包括只读不执行代码、规则文件从 base 分支读取、写权限触发限制。每次审查消耗模型 token 费用。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ RevEngine 是以 GitHub Action 形式部署在自有仓库中的代码审查工�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Review/Verify/Rank 三步流程：核验发现、剔除不成立项、按严重度排序
-- 安全机制：模型只读不执行、PR 文本按不可信输入、规则从基础分支读取、仅写权限者可触发
-- 支持面向 agent 的快速廉价模型群审查模式（/review agent）
-- 作为 GitHub Action 在自有仓库运行
+- /review、/review agent、/review recheck 三种审查模式
+- Review→Verify→Rank 三步审查流水线
+- 模型只读代码、不执行代码，PR 文本按不可信输入处理
+- 提供 ReviewBench 基准与本地运行方式
 
 ## 适用场景
 
-- 在自己的仓库里通过 PR 评论触发 AI 代码审查
-- 让管理 PR 的 agent 获得单条评论汇总的审查结果
-- 在合并前获得带合并建议的审查摘要
+- 在自己仓库里对 PR 自动做 AI 代码审查
+- 让管理 PR 的 agent 消费结构化的审查发现
+- 修复后只复查新增提交以清除审查结论
+- 在不运行代码的前提下约束审查模型的行为
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `74d140a64d53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8ef6fc819aa0` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **面向 AI agent 的记忆系统与框架策展清单**
 
-一个 awesome 类型的清单，收录 AI agent 记忆领域的系统、框架、基准与研究，按条目类别组织：托管记忆 API 与服务（约 19 条）、开源框架与引擎（30+ 条）。每条为一句事实性描述，标注许可证、部署方式（托管/自托管）、接口形式（API/CLI/MCP server/SDK）与检索机制（BM25、向量、知识图谱等）。接受社区贡献，要求每 PR 一个工具、按字母排序、条目描述不带营销语言。
+以 awesome-list 形式收录 AI agent 记忆领域的工具与研究：按『托管记忆 API 与服务』『开源框架与引擎』等章节组织条目，每条给出许可证、存储方式（SQLite/Postgres/知识图谱/Markdown）、检索机制（BM25/向量/图遍历）及接入途径（CLI/SDK/MCP server）。条目要求事实性描述、按字母序排列、每次 PR 收录一个工具，并持续接受社区贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 分类覆盖托管记忆 API 服务与开源框架引擎两大板块
-- 每条注明许可证（MIT/Apache-2.0/AGPL/专有）与部署形态
-- 记录各工具的 MCP server、SDK、CLI 等接入方式
-- 条目要求事实性描述、每 PR 一个工具
+- 分章节收录托管记忆服务与开源记忆框架/引擎
+- 条目标注许可证、存储后端与检索策略（BM25/向量/图/时间推理）
+- 覆盖 MCP server、CLI、SDK 等多种接入形式
 
 ## 适用场景
 
-- 为 agent 项目选型长期记忆/上下文存储方案
+- 为 agent 项目选型合适的长期记忆方案
+- 了解 agent 记忆领域的开源框架与服务全景
 - 按许可证与部署方式筛选可自托管的记忆引擎
-- 了解 agent memory 领域的工具与研究分布
 
 ## 场景标签
 
-`精选清单` `Agent 记忆` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Awesome Agent Memory Awesome
 > L3: A curated list of memory systems, frameworks, benchmarks, and research for AI agents.
-> L5: Agents forget between sessions and between tools. "Agent memory" is the growing category of systems that decide what
+> L9: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6c0337756bc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `78c4763dd78f` · [字段定义](../../DATASET.md)*

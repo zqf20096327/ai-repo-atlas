@@ -2,15 +2,15 @@
 
 ⭐ 198 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
 
-**在魔兽世界中与 Claude Code 等编码代理对话的插件+桥接工具**
+**在魔兽世界游戏内对话本地编码代理的工具**
 
-由 WoW 插件与外部桥接程序组成的工具：玩家在游戏内聊天窗口向本机已安装的编码代理 CLI（Claude Code、Codex、Grok Build、Antigravity、Hermes）发送任务，代理在后台无头运行，回复回显到游戏聊天。机制上利用插件沙箱留下的两条通道：插件在屏幕角落绘制 4 像素色块供桥接截屏解码（出），桥接写入 200 个预生成槽位插件由游戏按定时器加载（入）。要求窗口化/无边框模式，代理需已安装并登录。
+由 WoW 插件与外部桥接进程组成：插件在屏幕角落用彩色方块编码消息，桥接进程每秒四次截屏解码后，以无头模式在指定文件夹运行 Claude Code、Codex、Grok Build、Antigravity 或 Hermes CLI，回复通过预生成的 200 个槽位插件写回游戏。支持多并行会话、角色上下文注入、地图标注绘制、宏生成，插件仅使用文档化 addon API，不注入代码或读取游戏内存。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 屏幕色块编码+截屏解码与槽位插件池的双向通信机制
-- 每个聊天独立代理会话，多代理并行并各自绑定工作目录
-- 代理可读取角色/等级/天赋/任务日志，并在世界地图绘制路线与采集点
-- Windows、Linux(Wine/X11)、macOS 原生客户端三平台运行说明
+- 通过屏幕角落色块编码与槽位插件文件实现游戏与代理的双向通信
+- 支持 5 种代理 CLI，每个会话可绑定不同代理与工作目录
+- 代理可读取角色等级、天赋、任务日志并 shift-click 传入物品/任务
+- 代理可在世界地图绘制编号路线、采集点，并提供跟随导航箭头
 
 ## 适用场景
 
-- 打副本/做任务时后台跑编码代理任务，完成后游戏内收到提醒
-- 在游戏里让代理生成宏并一键放到动作条
-- 让代理根据采集技能在地图上标注草药/矿石刷新点
+- 打副本间隙给编码代理派任务，回城收取结果
+- 在游戏内让代理根据当前任务生成宏并拖入动作条
+- 让代理在地图上标出任务路线与矿点并逐步导航
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Chat with your local coding agents from inside **World of Warcraft: Forever**: Claude Code, OpenAI Codex, xAI's Grok
-> L22: WoW addons are sandboxed: no network, no file reads at runtime. Two doors remain. **Out:** the addon draws your mes
+> L8: Chat with your local coding agents from inside **World of Warcraft: Forever**: Claude Code, OpenAI Codex, xAI's Grok
+> L28: WoW addons are sandboxed: no network, no file reads at runtime. Two doors remain. **Out:** the addon draws your mes
+> L35: The bridge drives whichever of these you have installed; each chat can use a different one.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `0a3e6e28f27e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6ff3a1cec4b1` · [字段定义](../../DATASET.md)*

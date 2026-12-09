@@ -1,10 +1,10 @@
 # meangrinch/LocalLens
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护 · 中文 README
 
-**本地图片/视频离线语义搜索引擎：自然语言查找与以图搜图**
+**本地图片/视频库的离线语义搜索与去重工具**
 
-离线视觉搜索引擎：递归索引本地目录到 ChromaDB，使用 EmbeddingGemma 2、SigLIP 2 等视觉嵌入模型，支持自然语言文本检索、上传图片的反向搜索及文本+图片组合查询，并可按相似度阈值查找重复/近似重复的图片与视频。提供 Gradio Web UI 与 CLI 两种界面，支持增量同步。Windows 提供免依赖便携包，Linux/macOS 需 Python 3.11+ 与 Git，亦可从源码安装（含 CUDA 或 CPU 版 PyTorch 可选路径）。
+LocalLens 是一个离线视觉搜索引擎，将本地图片与视频目录索引进 ChromaDB，使用视觉嵌入模型（EmbeddingGemma 2、SigLIP 2）支持自然语言文本查询、以图搜图及图文组合查询，并按相似度阈值查找重复/近重复文件。提供 Gradio Web UI 与 CLI 两种界面，支持递归索引与增量同步、数据库压缩回收磁盘空间，可通过环境变量限制可访问目录。Windows 提供便携包；Linux/macOS 或源码方式需 Python 3.11+ 与 Git。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言、图片及文本+图片组合的相似度检索
-- 按相似度阈值查找重复与近似重复的图片/视频
-- 视觉嵌入模型可选 EmbeddingGemma 2 与 SigLIP 2，EmbeddingGemma 2 可调 Image Detail（70-1120 soft tokens）
-- 递归目录索引与增量同步（ChromaDB），Gradio Web UI 与 CLI 双界面
+- 自然语言文本、图像及图文组合三种检索方式
+- 基于相似度阈值的重复与近重复图片/视频检测
+- 递归目录索引与增量同步，支持数据库压缩
+- 可选访问限制（LOCALLENS_ALLOWED_PATHS）
 
 ## 适用场景
 
-- 用一句描述在本地相册中找到对应照片或视频
-- 上传一张图找出视觉相似的其他文件
-- 清理重复或近似重复的图片/视频
+- 在本地照片库中用文字描述找图
+- 上传图片查找视觉相似的素材
+- 批量清理重复照片
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: An offline visual search engine for local image and video collections. Indexes directories into ChromaDB using visio
-> L53: - **Models**: Vision embedding backbones (EmbeddingGemma 2, SigLIP 2)
+> L50: - **Indexing**: Recursive directory indexing and incremental sync (ChromaDB)
+> L54: - **Models**: Vision embedding backbones (EmbeddingGemma 2, SigLIP 2)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `b3cad5b49cdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e1ca42771c43` · [字段定义](../../DATASET.md)*

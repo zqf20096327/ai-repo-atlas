@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://docs.lenshq.io/prism-agent/) · 组织维护
 
-**企业自托管 AI 助手：对话结束后仍持续记忆与执行任务**
+**自托管的持久 AI agent：记忆、定时任务、文件与命令操作**
 
-Mirantis 开源的自托管 AI agent，可在对话结束后继续工作：长期记忆、定时任务与心跳检查、文件编辑与命令执行。接入面覆盖 Web UI、终端 UI、Slack、Microsoft Teams 及支持 Agent Client Protocol 的编辑器。Agent 身份由 Soul/Memory/Heartbeat 等 7 份 markdown 文档定义；支持 Skills（Agent Skills 格式）与 MCP 工具插件，工具调用经策略风险门控。默认模型为 Claude Opus 5/Haiku 与 Amazon Titan v2，可配置。提供一键脚本、Docker 与 Mirantis Agent Platform 三种部署方式。
+Mirantis 构建并内部使用的自托管 AI agent，在对话结束后继续工作：维护长期记忆、按自然语言或 cron 计划运行任务与心跳检查、编辑文件并执行 shell 命令。接入面包括 Web UI、终端 UI、Slack、Microsoft Teams、编辑器（Agent Client Protocol）。代理身份由 Soul/User/Memory/Vision 等七份 markdown 文档定义，并提供工具风险门控、锁定模式、Langfuse 追踪与 OpenTelemetry 导出。默认使用 Claude 系列模型，均可配置。安装支持脚本、Docker、Helm 与 Mirantis Agent Platform。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Mirantis 开源的自托管 AI agent，可在对话结束后继续工作：长�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨会话持续工作：目标追踪、cron/自然语言定时任务、心跳检查
-- 7 份 markdown 文档定义 agent 身份（Soul/Memory/Agent guide 等）
-- 支持 Agent Skills 格式与 MCP 工具服务器插件包
-- 工具风险门控与锁定模式；Web/TUI/Slack/Teams 多接入面
+- 对话结束后持续工作：后台目标、定时任务、心跳检查与 Webhook
+- Web/Terminal/Slack/Teams/编辑器多接入面
+- 七份 markdown 文档定义代理身份与长期记忆
+- 工具风险门控与锁定模式等操作员控制
 
 ## 适用场景
 
-- 给团队配一个能定时巡检并主动汇报的 AI 助手
-- 通过 Slack/Teams 在聊天中让 agent 执行文件与命令操作
-- 把编码任务委派给 Claude Code/Codex 并跟踪到完成
+- 让团队通过 Slack/Teams 随时调用一个有记忆的助手
+- 定时巡检系统或数据并在发现异常时主动推送
+- 将编码任务交给 Claude Code 等 agent 并跟进到完成
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Prism Agent is an enterprise-ready AI agent that keeps working after the
-> L79: - **Goals** — set a background goal with `/goal` and the
-> L101: - **Coding agents** — hand coding tasks to Claude Code,
+> L8: the AI provider your company already uses, acts within the rules you set, and
+> L64: docker run -it -p 3003:3003 -v prism-data:/home/node -e AWS_BEARER_TOKEN_BEDROCK ghcr.io/mirantis/prism:latest /bin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `452884702a57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bd30b6e00461` · [字段定义](../../DATASET.md)*

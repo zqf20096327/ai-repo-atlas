@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/MotionXperts/MotionExpert) · [官网](https://motionxperts.github.io/) · 组织维护
 
-**基于运动分析生成体育教练指导语的生成式指令模型（ACL 2025）**
+**基于动作分析生成体育教学指导指令的研究模型（ACL 2025）**
 
-CoachMe 是 ACL 2025 论文的官方实现：基于 3D 骨骼坐标序列（22 关节、66 维特征）与参考动作对比，生成针对花样滑冰跳跃与拳击技术的文本教练指导指令。流程为在 HumanML3D 上预训练，再在 FS/BX 数据集上按 GT/ALIGNED/ERROR 三种设定微调，训练通过 torch.distributed.run 与 YAML 配置文件驱动，训练中断可从上次 epoch 恢复。附带数据集、注意力可视化子模块与 G-eval 评测模板，面向体育动作分析与生成模型研究者。
+CoachMe 是一篇 ACL 2025 论文的配套代码库，实现一个基于参考动作对比的体育指导指令生成模型。模型读取骨骼关节 3D 坐标序列（22 关节×3 坐标），对比用户动作与标准动作，生成指出动作缺陷与改进建议的自然语言文本。覆盖花样滑冰跳跃（4 种）与拳击（2 种）两个数据集，提供数据增强脚本、预训练（含 HumanML3D）、微调与评测流程，通过 torch.distributed.run 启动分布式训练，支持断点续训。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ CoachMe 是 ACL 2025 论文的官方实现：基于 3D 骨骼坐标序列（22 �
 
 ## 能力要点
 
-- 从 3D 骨骼序列与参考动作对比生成文本教练指导
-- 覆盖花样滑冰（4 种跳跃）与拳击（Jab/Cross）数据集
-- HumanML3D 预训练 + 多设定（GT/aligned/error）微调
-- 训练中断自动从上次 epoch 恢复
+- 读取 22 关节 3D 骨骼坐标序列，生成动作改进的自然语言指导
+- 提供花样滑冰与拳击两个数据集及数据增强脚本
+- 支持预训练、微调、断点续训与 G-eval 一致性评测
+- 使用 VideoAlignment 子模块处理动作对齐分支
 
 ## 适用场景
 
-- 复现论文的体育教练指令生成实验
-- 基于骨骼坐标数据训练或微调动作指导生成模型
-- 研究动作对齐与错误片段检测对指导语生成的影响
+- 对比用户运动动作与标准动作并生成改进指令
+- 在花样滑冰/拳击骨架数据上复现论文训练流程
+- 基于 HumanML3D 做动作-文本预训练研究
 
 ## 场景标签
 
- · 领域:体育动作分析/生成模型
+`模型评测` `微调` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model (ACL 2025)
-> L173: $ gdown 1oDwh8wWRokey6Payds3YdL3IHcCv5lUF -O ./results/skating_gt/pretrain_checkpoints/best_pretrained_weight.pth
+> L41: - `coordinates` : `<class 'torch.Tensor'>` shape : `torch.Size([number of frames, 66])`
+> L56: ['The back foot is not lifted. The rear hand is not protecting the chin. Not using the strength of the body, only t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9d9e62d430af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `30a7020ef6b3` · [字段定义](../../DATASET.md)*

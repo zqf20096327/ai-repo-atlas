@@ -2,9 +2,9 @@
 
 ⭐ 85 · Cuda · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两块二手 Tesla P100 上运行大 MoE 模型的自研推理引擎集**
+**在两块退役 Tesla P100 上跑大 MoE 模型的自研推理引擎集**
 
-在 2× Tesla P100 16 GB（无 NVLink、纯 PCIe）上服务大型 MoE 模型的推理引擎仓库：strata-split-2 移植 Strata 的分层切分引擎并配 P100 CUDA 内核；q4e 与 ink2 为从零编写的引擎（自有 CUDA 内核、GGUF 读取器），后者以 llama.cpp 作为库处理分词与图片编码。通过 MTP 草稿层与 prompt lookup 加速，默认精确路由，可选有损开关。提供 OpenAI 兼容 API、基准脚本与调参工具，MIT 许可，需 Linux 与 CUDA 12。
+针对 NVIDIA Tesla P100（Pascal, sm_60）旧卡优化的 LLM 推理工程：包含移植自 Strata 的双卡分层拆分引擎，以及从零编写的 q4e（Qwen4-35B-A3B 多会话并发）与 ink2（Inkling 2 Mini）引擎，各带自研 CUDA 内核与 GGUF 读取器。通过 MTP 草稿层与 prompt lookup 加速，专家权重从 RAM 经 PCIe 流式换入；默认逐步校验保持 bit 级一致。输出 OpenAI 兼容 API，需 Linux、双 P100 与 CUDA 12。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从零编写的 q4e 与 ink2 引擎（自有 CUDA 内核与 GGUF 读取器）
-- MTP 草稿层加 prompt lookup 双草稿加速
-- 无 NVLink/P2P，经 pinned host memory 跨卡交换计算结果
-- 提供 tune/check.py 与 tune/tune.py 机器调参工具
+- strata-split-2 / q4e / ink2 / engine-hy4 四个引擎，其中三个为自研
+- MTP 草稿层加 prompt lookup 双起草机制
+- 无 NVLink/P2P，经 pinned host memory 交换数据
+- tune/check.py 与 tune/tune.py 提供本机瓶颈检测与开关测量
 
 ## 适用场景
 
-- 让退役的 Tesla P100 显卡继续跑大参数 MoE 模型推理
-- 在旧卡上同时服务多个聊天会话
-- 为 Pascal/sm_60 这类不再被主流引擎支持的硬件做本地 LLM 推理
+- 用退役 P100 组建本地 LLM 推理服务器
+- 在 16GB 显存卡上通过专家流式换入运行 125B/145B 级 MoE 模型
+- 单机同时服务多个对话（q4e 四路并发）
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L54: |**`q4e`** (`engine-q4e/`)|**Not a Strata fork.** We wrote it from scratch for Qwen4-35B-A3B and for serving severa
-> L105: You need Linux, two Tesla P100 16 GB and CUDA 12 (requirements). Each `/data/...` below is any folder.
-> L113: bash run.sh /data/qwen4-35b                      # OpenAI-compatible API on http://127.0.0.1:8080/v1 after about a
+> L57: |**`q4e`** (`engine-q4e/`)|**Not a Strata fork.** We wrote it from scratch for Qwen4-35B-A3B and for serving severa
+> L111: - 🖼️ **Pictures, contexts of 524,288 tokens (786,432 for Qwen4-35B-A3B) and an OpenAI-compatible API** through Str
+> L116: You need Linux, two Tesla P100 16 GB and CUDA 12 (requirements). Each `/data/...` below is any folder.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1cf755e2a5c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7ffaf3ff830f` · [字段定义](../../DATASET.md)*

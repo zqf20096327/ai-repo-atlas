@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**多提供商多账号 LLM 代理轮换网关，供 AI agent 接入**
+**面向 agent 用户的多提供商多账号 LLM 代理网关**
 
-OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商（Google Antigravity、Ollama Cloud、OpenAI Codex、OpenCode Zen）聚合为单一端点：提供多账号负载均衡、按模型的额度路由、账号健康评分、Virtual Key 访问控制与成本审计。提供仪表盘、模型目录动态发现、基准分自动路由与 Playgrounds 测试。非官方工具，README 明确警告可能触发提供商 ToS 风控导致账号受限或封禁。提供非开发者路径：由 AI agent 按 docs/agent-install-prompt.md 完成安装。
+提供 OpenAI 兼容的本地网关端点，将请求路由到多个免费额度的 LLM 提供商账号：支持多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现已泛化为跨提供商轮换层（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen），声明新提供商可在不修改核心引擎逻辑的情况下接入。提供 npm 包、Docker 镜像及面向非开发者的 agent 引导安装文档。README 明确警告使用该代理可能导致账号受到提供商 ToS 处罚（限制、封禁），建议使用一次性账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商（Google Anti
 
 ## 能力要点
 
-- OpenAI 兼容单一本地端点，任意 agent 可接入
-- 多账号负载均衡与按模型额度路由、账号健康评分
-- Virtual Key 访问控制与成本审计
-- 提供 AI agent 自动安装提示词（英/西语）
+- OpenAI 兼容单一本地端点，支持 Chat Completions、Responses 与 Anthropic Messages 线格式
+- 多账号负载均衡、按模型配额路由与账号健康评分
+- Virtual Keys 访问控制与成本审计、遥测仪表盘
+- 提供 agent 引导安装文档（docs/agent-install-prompt.md）与旧版配置自动迁移
 
 ## 适用场景
 
-- 聚合多个免费额度账号轮换使用 LLM
-- 为 Claude Code/Codex 等 agent 配置统一模型端点
-- 在仪表盘查看额度、成本与路由诊断
+- 让 Codex/Claude Code 等 agent 通过单一端点使用多个免费额度账号
+- 按模型配额自动在多个提供商账号间轮换请求
+- 对 agent 产生的 token 用量与成本进行审计
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商（Google Anti
 ## 证据(README 行号)
 
 > L21: **Production-ready OpenAI-compatible gateway for multiple free-tier LLM providers.**
-> L29: Originally built as a multi-account rotator for Google Antigravity. It now generalizes that rotation layer across f
 > L27: Multi-account load balancing, per-model quota routing, account health scoring, access control with Virtual Keys, an
+> L29: Originally built as a multi-account rotator for Google Antigravity. It now generalizes that rotation layer across p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6d6e398d1164` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `986d64d5092f` · [字段定义](../../DATASET.md)*

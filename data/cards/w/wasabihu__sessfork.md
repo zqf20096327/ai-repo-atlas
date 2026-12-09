@@ -1,10 +1,10 @@
 # wasabihu/sessfork
 
-⭐ 46 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
 
-**将已登录 Chrome 会话分叉给无头 AI 代理浏览器，避免窗口被抢焦点**
+**给 AI agent 无打扰复用 Chrome 登录态的 MCP 浏览器工具**
 
-读取正在运行的 Chromium SQLite Cookies 库与 LevelDB LocalStorage，通过操作系统原生 API 在内存中解密 cookie，生成 Playwright storageState 文件，并注册后台 MCP 服务器（sessfork-browser），使 AI 编码代理（Antigravity、Claude Code、Cursor 等）以无头浏览器复用登录态，不切换或占用主 Chrome 窗口。纯 Python 标准库实现（>=3.9），零运行时依赖；另提供可选 Rust CDP MCP 服务器、Profile Vaults、本地 serve-api 与两阶段人工接管流程。
+sessfork 将本机 Chrome/Edge/Brave/Arc 的登录态（Cookies 与 LocalStorage）以无锁快照方式复制到 Playwright storageState，并在后台启动无头 MCP 浏览器（sessfork-browser），避免 AI 编码代理直接操作用户主 Chrome 窗口导致窗口抢焦点与标签切换。纯 Python 标准库实现（>=3.9），通过 macOS CommonCrypto/Linux openssl 解密 Cookie，内置 LevelDB 读取器；可选 Rust CDP MCP、Profile Vaults 与本地 serve-api。通过 install.sh 自动检测已装的 AI 工具并注册 MCP 服务器，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无锁快照 Cookies（SQLite）与 LocalStorage（LevelDB），内存中解密生成 0600 storageState
-- 自动检测并注册到 Antigravity、Claude Code、Cursor 等 AI 工具，安装 SKILL.md
-- 可选约 1.18 MiB 纯 Rust CDP MCP 服务器（20 个工具），零 Node.js/TCP 端口
-- 命名 Profile Vaults、每上下文代理与模拟配置、2 阶段人工接管（browser_handoff）
+- 一条命令将 Chrome 登录态快照为 Playwright storageState（0600 权限）
+- 后台无头 MCP 浏览器，自动注册到已安装的 AI 工具
+- 可选 ~1.6 MiB 纯 Rust CDP MCP（26 个工具，无 Node.js）
+- 支持 Cookie 与 LocalStorage 双层认证状态
 
 ## 适用场景
 
-- 让 AI 代理在后台以我的登录态检查 GitHub PR 与通知
-- 分叉 Linear/Notion/Jira 会话由代理汇总任务
-- 无需重新登录即可将已认证会话交给爬虫抓取
+- 让 AI agent 用我已登录的 GitHub 会话在后台检查 PR 与通知
+- 在不复制整个 Chrome 配置文件的情况下做登录后爬取
+- 处理存 token 在 localStorage 的 SPA 应用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: `sessfork` decouples **your UI viewport** from **browser auth state** in a single command: it takes lock-free snaps
-> L43: Auto-detects installed AI tools (**Antigravity**, **Claude Code**, **Cursor**, **OpenCode**, **Gemini CLI**, **Work
-> L160: - **One-Command Auto-Wiring**: `sessfork <domain>` and `sessfork --setup` auto-detect Antigravity, Claude Code, an
+> L3: **Fork live Chrome auth sessions (Cookies + LocalStorage) into headless AI agent browsers — zero window focus theft,
+> L22: `sessfork` decouples **your UI viewport** from **browser auth state** in a single command: it takes lock-free snaps
+> L45: Auto-detects installed AI tools (**Antigravity**, **Claude Code**, **Cursor**, **OpenCode**, **Gemini CLI**, **Work
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `55b6ed472d96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e6d35abdbb3b` · [字段定义](../../DATASET.md)*

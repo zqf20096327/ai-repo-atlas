@@ -2,9 +2,9 @@
 
 ⭐ 32 · C · 推送 2026-12-07 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
 
-**面向 RX 9070 XT 的本地 LLM 推理引擎，免装 Windows ROCm**
+**RX 9070 XT 本地 LLM 推理引擎：无需系统 ROCm 即可运行**
 
-基于 Han Wang 的 C11 引擎 hanw/amd.c 的移植分支：面向 AMD Radeon RX 9070 XT（RDNA4/gfx1201），新增 Windows 11 WDDM 支持（无需安装系统级 ROCm）并添加 310 个自定义 gfx1201 GPU 内核。读取 GGUF v3 模型量化文件，经 ie-serve 提供 OpenAI 兼容 API，支持 DSpark 短清单、最长 256K 上下文、零 VRAM WMMA ViT 图像输入，README 附 52 轮优化基准表、实时演示视频与 PowerShell 启动脚本。上游代码因无 LICENSE 文件而未另行授权。
+基于 hanw/amd.c 移植并叠加 315 个自研 gfx1201 GPU 内核的本地推理引擎，面向 AMD RX 9070 XT（RDNA4）16 GB 显卡，Windows 通过用户态 ROCm wheels 在 Adrenalin 驱动上构建，Linux 走 ROCm + AMD clang。内置 ie-serve 提供 OpenAI 兼容 API（chat/completions、流式、工具调用），支持 DSpark 投机解码、256K 上下文、视觉输入，需自备 GGUF 模型权重并从源码编译。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Windows 11 WDDM 直接运行，无需安装系统级 ROCm
-- 310 个自定义 gfx1201 内核（含 6 个 RDNA4 WMMA 视觉内核）
-- OpenAI 兼容的 ie-serve API 与 GGUF v3 模型支持
-- 16 GB 单卡支持填满 256K 上下文并内置 DSpark
+- 315 个自定义 gfx1201 内核（218 Inkling-2-Mini、81 Saluki-27B、16 vision）
+- ie-serve 提供 OpenAI 兼容 API，支持流式与工具调用
+- DSpark 投机解码下 16 GB VRAM 支持最高 256K 填充上下文
+- Windows 无需系统级 ROCm 安装，仅用用户态 ROCm wheels
 
 ## 适用场景
 
-- 在单张 RX 9070 XT 16GB 上本地运行 Inkling-2-Mini 等模型
-- Windows 环境下不想安装 ROCm 的本地推理部署
-- 通过 OpenAI 兼容 API 接入 Open WebUI 等前端聊天
+- 在 RX 9070 XT 上本地跑 Inkling-2-Mini / Saluki-27B 等 GGUF 模型
+- 通过 OpenAI 兼容接口接入 Open WebUI、Cline 等客户端
+- 16 GB 显存下运行长上下文（128K/256K）推理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # rdna4-amd-infer: RX 9070 XT LLM Engine
-> L3: **Fast local LLM inference engine for AMD Radeon RX 9070 XT (RDNA4 / `gfx1201`) built on top of Han Wang's `hanw/amd
-> L5: Base C11 engine & verified core by `hanw/amd.c` · Windows WDDM port + 310 custom `gfx1201` kernels + DSpark/shortlis
+> L17: - **Drop-in server:** `ie-serve` speaks the OpenAI API (`/v1/chat/completions`, streaming, tool calls) and works wi
+> L18: - **Windows-native:** builds with user-space ROCm wheels on the normal Adrenalin driver. Linux ROCm works too.
+> L19: - **315 custom `gfx1201` kernels** (218 Inkling-2-Mini, 81 Saluki-27B, 16 vision) on top of Han Wang's `hanw/amd.c`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `72070e8ddc2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f606b895af36` · [字段定义](../../DATASET.md)*

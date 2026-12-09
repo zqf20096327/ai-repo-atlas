@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://docs.qwedai.tech) · 组织维护
 
-**为开发者确定性核验 LLM 与 agent 输出的验证层**
+**给 LLM/Agent 输出做确定性校验的开源验证层**
 
-QWED 是 Apache-2.0 的开源验证层，用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎核验 LLM 生成的数学断言、代码、SQL、逻辑与 agent 工具调用，输出 VERIFIED/UNVERIFIABLE/BLOCKED 状态与 ADMIT/DENY 准入决定，无法核验的声明不标记为已验证（fail-closed）。可作 Python 库、CLI、自托管 API 或 Docker 镜像运行，附 TypeScript/Go/Rust SDK；自然语言与逻辑路径需配置模型做翻译，且该翻译本身不被核验。
+以 Python 库、CLI、自托管 API 与 Docker 镜像形式运行的验证基础设施：用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎核对 LLM/Agent 输出中的数学、代码、SQL、逻辑等声明，输出 status 与 admission 两级判定，失败时 fail-closed，VERIFIED 结果附带 SHA-256 证据引用并写入 Verification Context 签名文档。面向在生产前核验模型输出的开发者；README 明确不检查意图、不覆盖所有领域、自然语言/逻辑路径需配置模型做翻译且翻译本身不被校验。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ QWED 是 Apache-2.0 的开源验证层，用 SymPy、Z3、SQLGlot、Python AST �
 
 ## 能力要点
 
-- 确定性引擎（SymPy/Z3/SQLGlot/AST）核验 LLM 输出并给出 proof_ref 证据承诺
-- status 与 admission 双字段设计，fail-closed：无法核验即不通过
-- SystemGuard/MCPPoisonGuard 检查 agent shell 命令、文件路径与 MCP 工具定义
-- 以 Python 库、CLI、自托管 API、Docker 镜像提供，附 TypeScript/Go/Rust SDK
+- 用 SymPy/Z3/SQLGlot/Python AST 等确定性引擎校验 LLM 输出
+- status（VERIFIED/UNVERIFIABLE/BLOCKED）与 admission（ADMIT/BLOCKED）分离的判定机制，fail-closed 设计
+- 提供 Python/CLI/自托管 API/Docker 四种运行形态及 TypeScript/Go/Rust SDK
+- SystemGuard、MCPPoisonGuard 等策略守卫校验 Agent 工具调用与 MCP 工具定义
 
 ## 适用场景
 
-- 在执行前拦截 LLM 生成的破坏性 SQL 与注入语句
-- 限制 LLM 生成 Python 只能使用白名单标准库模块
-- 核验 agent 的工具调用与 MCP 工具定义中的注入模式
+- 在 LLM 生成的 SQL 执行前检查破坏性语句与注入模式
+- 在运行前限制 LLM 生成 Python 的标准库模块与内建调用
+- 在 Agent 调用 shell 命令或接入 MCP 工具前做安全筛查
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ QWED 是 Apache-2.0 的开源验证层，用 SymPy、Z3、SQLGlot、Python AST �
 
 > L14: QWED is an open-source (Apache-2.0) verification layer that checks claims in LLM and AI-agent output with determini
 > L50: - **Checking LLM-generated SQL (text-to-SQL) before it runs.** `SQLVerifier` parses the query with SQLGlot and chec
-> L52: - **Checking an AI agent's tool calls and MCP tool definitions.** `SystemGuard` checks a shell command or a file pa
+> L100: `qwed init` supports `--provider nvidia | openai | anthropic | gemini | custom` (any OpenAI-compatible endpoint) a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e3b14eebbab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bcbc0391a108` · [字段定义](../../DATASET.md)*

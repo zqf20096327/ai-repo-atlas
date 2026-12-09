@@ -1,10 +1,10 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 组织维护
+⭐ 65 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
 
 **让 Claude/ChatGPT/Cursor 经 OData 查询 1C 企业数据的 MCP 服务器**
 
-本机运行的 MCP 服务器，通过 1C:Enterprise 标准发布的 OData 接口把数据库暴露给 MCP 客户端（Claude Desktop、ChatGPT/Codex、Cursor、VS Code、LM Studio 等），默认只读，写入需两个独立开关且先预览再确认，数字由 1C 计算并由模型转述。内置 93 个工具（45 读/48 写）、4 个现成场景 prompt，按 Бухгалтерия 3.0、УТ 11 等配置自动识别可用功能。要求 Node.js 22+，1C 侧仅需发布 OData，无需修改配置。
+一个运行在本地电脑上的 MCP 服务器，通过 1C:Enterprise 标准发布的 OData 接口，把 Claude Desktop、ChatGPT（Codex）、Cursor、VS Code、LM Studio 等 MCP 客户端接入 1C 数据库（Бухгалтерия 3.0、УТ 11 等）。默认只读，写入需两个独立开关且带预览确认机制；数字由 1C 计算，模型负责转述。提供 95 个工具与 4 个预设场景（早报、销售分析、月结检查、对账单），1C 侧无需任何扩展或改造，只需发布 OData。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 93 个 MCP 工具（45 读/48 写），均带 outputSchema
-- 默认只读，写入经双重开关与预览确认（operationId）
-- 自动识别 1C 配置类型，无对应功能时拒绝并提示
-- 支持多数据库多组织，提供 4 个内置 prompt 场景
+- 95 个 MCP 工具（47 读 + 48 写），全部声明 outputSchema
+- 默认只读，写入经双开关与 confirm=true 预览确认，文档以未过账状态创建
+- 支持多配置自动识别：Бухгалтерия 3.0、УТ 11、КА 2、ERP 2、白俄罗斯版等
+- 一行 npx 安装，支持多数据库多组织同时连接
 
 ## 适用场景
 
-- 早晨让助手汇总账户余额、逾期应收与待付账单
-- 月末结账前让 AI 检查未过账凭证与红字余额
-- 查门店库存与销售、按经理和商品组分析毛利
-- 本地模型接入以保持数据不出内网
+- 问 AI「谁还欠我们钱」「各门店库存余额」并得到数据库里的数字
+- 结账前让 AI 检查月度结转的未过账凭证和异常科目余额
+- 为管理层生成晨间资金与应收汇总
+- 通过本地模型（Ollama/LM Studio）让数据不出内网
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: **Подключите ИИ к своей 1С без изменения конфигурации.** Это MCP-сервер: он запускается у вас на компьютере и даёт
-> L12: Claude, ChatGPT для компьютера (через Codex), Cursor или локальной модели доступ к базе 1С через стандартный OData.
+> L114: MCP-клиент (Claude, Codex, Cursor…) ⇄ stdio ⇄ 1c-odata-mcp на вашем компьютере ⇄ HTTPS, OData ⇄ ваша база 1С
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cf210a630b4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8e963d6eec69` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lopadova/claude-mem-sync) · [官网](https://doc.claude-mem-sync.padosoft.com) · 个人维护
 
-**为 claude-mem 提供团队 AI 记忆共享：经 git 同步开发者间记忆**
+**团队共享 claude-mem 记忆：经 git 在开发者间同步与蒸馏**
 
-面向使用 claude-mem 的开发团队的 Claude Code 插件与 CLI 工具：读取本地 claude-mem SQLite 数据库中的观察记录（决策、修复、发现），按类型/关键词/标签过滤后导出到私有 git 共享仓库，经 CI 合并机器人去重、按评分淘汰（上限 500 条观察），再导入各成员本地库。提供 PostToolUse 访问追踪 hook、PR 人工审查模式、9 页签 Web 仪表盘、开发者知识画像与 LLM 驱动的知识蒸馏（GitHub Copilot 或 Anthropic API）。支持 GitHub/GitLab/Bitbucket（含自托管），安装依赖 Node.js ≥ 18、git，运行时需 Bun 或 Node。
+面向使用 claude-mem（Claude 会话记忆工具）的开发团队：claude-mem 本身只支持单机单用户，本工具以 git 为传输层，把各成员的本地记忆数据库按类型/关键词/标签过滤导出到共享仓库，再做跨人去重、评分淘汰与 CI 自动合并。提供 Claude Code 插件（PostToolUse hook 追踪记忆实际访问以调整评分）、跨平台定时调度（systemd/cron/launchd/任务计划）、PR 审阅模式、Web 仪表盘，以及用 LLM 从团队观察中蒸馏 CLAUDE.md 规则与知识文档。支持 GitHub/GitLab/Bitbucket。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 过滤导出 + 复合键去重 + 评分淘汰的团队记忆共享，以 git 为传输层
-- PostToolUse hook 追踪 Claude 实际使用的记忆，纳入淘汰评分
-- CI 合并机器人模板（GitHub Actions/GitLab CI/Bitbucket Pipelines）
-- LLM 知识蒸馏：从团队观察提取 CLAUDE.md 规则与知识文档
+- 过滤导出+组合键去重+评分淘汰的团队记忆共享管道
+- PostToolUse hook 追踪 Claude 实际访问的记忆以计算淘汰分
+- GitHub Actions/GitLab CI/Bitbucket Pipelines 合并机器人模板
+- LLM 驱动的知识蒸馏与开发者知识画像、知识缺口分析
 
 ## 适用场景
 
-- 让团队成员共享各自 Claude 会话中积累的决策与修复记录
-- 避免同一 bug 被重复发现、同一决策被反复讨论
-- 通过 PR 审查模式在记忆入库前做人工把关
-- 分析团队知识覆盖、知识缺口与 bus factor 风险
+- 让团队所有成员共享彼此发现的决策与 bugfix 记忆
+- 记忆入库前走 PR 人工审阅流程
+- 从团队观察记录自动提炼 CLAUDE.md 规则文档
+- 分析团队知识覆盖与 bus-factor 风险
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > Team memory sharing for claude-mem — sync AI memories across developers via git.
-> L109: This single step installs both the **plugin** (PostToolUse hook for access tracking) and the **CLI tool** (`mem-sy
+> L24: **claude-mem-sync** bridges this gap with filtered, scored, deduplicated team memory sharing using git as the trans
+> L49: - **Knowledge distillation** — LLM-powered extraction of CLAUDE.md rules and knowledge docs from team observations
+> L127: This single step installs both the **plugin** (PostToolUse hook for access tracking) and the **CLI tool** (`mem-sy
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6376bcae505a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `859001fddef0` · [字段定义](../../DATASET.md)*

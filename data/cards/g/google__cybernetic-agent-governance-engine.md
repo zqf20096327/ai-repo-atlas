@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
-**AI agent 工具调用的运行时治理控制面：策略放行或拒绝并出凭证**
+**AI Agent 的运行时治理控制平面：拦截工具调用并出具签收回执**
 
-CAGE 是置于 AI agent 与其实际可执行动作之间的运行时控制面：每次工具调用、支出与执行动作都经过确定性策略管道，输出 ALLOW/DENY/DEFER/REQUIRE_APPROVAL，并写入哈希链签名、防篡改的凭证。核心机制包括单次使用非对称签名路由封印、状态存储中原子提交的预算与安全硬阈值（默认无模型参与）、可独立工具校验的证据流，以及对 Microsoft ACS、AAIF、OSCAL、Lula 等既有策略格式的编译接入。以 Docker Compose 部署的参考架构提供，非托管服务；finance 域为 production，healthcare/physical_ai 为 stub。
+CAGE 是一个部署在 Agent 与其可执行动作之间的运行时治理基础设施：每次工具调用、资金支出与执行动作都经过确定性策略管道裁决（ALLOW/DENY/DEFER/REQUIRE_APPROVAL），并以哈希链形式写入防篡改签收回执。预算与安全屏障为算术检查、不依赖模型；裁决痕迹可用独立工具对形式化模型做机器验证。内核与领域插件分离，内置 finance（production）、healthcare/physical_ai（stub）三个领域，策略格式可接入 Microsoft ACS、OSCAL 等。属参考架构，非托管服务，无授权执行权限。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ CAGE 是置于 AI agent 与其实际可执行动作之间的运行时控制面�
 
 ## 能力要点
 
-- 单次使用签名路由封印：仅所有治理阶段通过后才签发执行授权
-- 预算与安全硬限在状态存储中原子校验，默认路径无模型参与
-- 哈希链证据流可被独立校验工具离线复验（verifier 不依赖 src/）
-- 多种既有策略格式（ACS/AAIF/OSCAL/Lula）编译到同一执行产物
+- 单次使用、非对称签名的路由封印机制，通过全部治理阶段才发放
+- 哈希链证据流记录 ALLOW 与 DENY，独立工具可验证
+- 支持多种策略规范（Microsoft ACS、AAIF、OSCAL、Lula）编译到同一执行产物
+- 默认全部裁决层为确定性、无需模型调用
 
 ## 适用场景
 
-- 为执行高风险动作的 agent 增加强制策略审批与拒绝凭证
-- 需要外部可验证的 agent 治理审计证据流
-- 在不更换 agent 框架或模型供应商的前提下接入治理控制面
+- 为执行真实动作的 Agent 增加预算与安全硬限制
+- 对 Agent 的拒绝与放行决策留存可验证的密码学证据
+- 将现有合规策略规范接入统一的运行时执行层
 
 ## 场景标签
 
-`网络安全` `工作流自动化` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `577671e1cbee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7afadf97aa43` · [字段定义](../../DATASET.md)*

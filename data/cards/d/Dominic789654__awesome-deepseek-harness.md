@@ -1,10 +1,10 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 458 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
+⭐ 458 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 运行时策展的插件与技能清单**
+**面向 DeepSeek Harness 生态的插件与工具策展清单**
 
-面向 DeepSeek Harness（DSH，DeepSeek 官方 agent 运行时）生态的策展清单，收录插件、技能、MCP 服务器、profile/patch 层、编排器与 UI 等条目，分 Official Picks、Plugin Directories、Profiles & Patch Layers 等类目组织，每条附仓库链接与安装命令。条目由脚本自动聚合近 7 天新增，官方推荐条目与 DeepSeek Harness 团队负责人的 X 系列帖子保持同步，提供英文与简体中文双语版本。
+收录 DeepSeek Harness（DSH，官方 agent 运行时）生态的插件、技能、MCP 服务器、补丁/配置层、编排器与 UI，共 10,201 条条目，按 Profiles、Session & Memory、Coding、MCP Servers、UI/Clients 等 18 个类别组织，每类独立文件维护，并提供可搜索的双语站点（EN/中文）。条目含官方团队推荐与最近一周新增（脚本自动生成），作者可通过 #dsh GitHub topic 提交 PR 收录。本仓库本身为 CC0 许可的清单，不包含可运行的 AI 程序。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按插件、技能、MCP 服务器、profile/patch 层等类目组织条目
-- 脚本自动聚合近 7 天新增条目并附星标数据
-- 官方推荐与 DSH 团队负责人推荐帖保持同步
-- 提供中英双语版本
+- 10,201 条生态条目，按 18 个类别分文件组织
+- 提供可搜索双语站点 dominic789654.github.io/awesome-deepseek-harness
+- 官方团队负责人 X 系列推荐条目与每周新增自动生成
+- 快速上手命令：npx @deepseek-ai/dsh web 与 dsh plugin 安装插件
 
 ## 适用场景
 
-- 为 DSH 寻找可安装的社区插件与 UI
-- 了解 DeepSeek Harness 生态的插件分布
-- 查找 agent 记忆、搜索、审批等类别的现成插件
+- 为 DeepSeek Harness 查找特定类别的插件或 MCP 服务器
+- 插件作者了解生态收录规则并通过 #dsh topic 提交
+- 浏览 DSH 社区生态的分类目录与推荐
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **
-> L18: This list collects the best of that ecosystem. Contributions welcome — see Contributing.
+> L9: > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **D
+> L15: This list collects the best of that ecosystem. Contributions welcome — see Contributing.
+> L99: _Each category lives in its own file. Edit the file for your language; the catalog and the site are generated from 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `74796d677c0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c248f53d55f4` · [字段定义](../../DATASET.md)*

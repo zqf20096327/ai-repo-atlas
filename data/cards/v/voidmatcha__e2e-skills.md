@@ -1,10 +1,10 @@
 # voidmatcha/e2e-skills
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/awskrug-e2e-2026-en) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/awskrug-e2e-2026-en) · 个人维护
 
-**供 AI 编码 agent 使用的 Playwright/Cypress E2E 测试技能包**
+**为编码 agent 提供 E2E 测试假绿检测的技能集与扫描器**
 
-为 Claude Code、Codex 及其他兼容 AI 编码 agent 提供四个开源技能：playwright-test-generator 基于观察到的页面生成 Playwright 测试；e2e-reviewer 用代码扫描器先找可疑断言再读代码判定真伪，可做断言变异或注入 bug 验证测试是否会失败；playwright-debugger 与 cypress-debugger 用 F1–F15 类别标注 15 类失败原因并给出修复建议。问题按 P0/P1/P2 分级。安装方式包括 install.sh、npx CLI、skills.sh 与双平台插件市场；原生 Windows 不支持，需 WSL。
+提供三个开源 agent skills（e2e-reviewer / e2e-debugger / playwright-test-generator）和一个免费命令行扫描器，面向使用 Playwright 与 Cypress 的前端团队，识别“假绿测试”（应用行为损坏时仍通过的 E2E 测试）。reviewer 按 P0/P1/P2 输出问题与证据，debugger 对失败测试给出仅改测试的修复，generator 经 Playwright 官方 agent 与 MCP 服务器生成新测试；扫描器无需安装项目依赖即可只读扫描，含 24 种测试反模式目录。限制：review/修复支持 Playwright 与 Cypress，生成仅支持 Playwright；macOS/Linux 优先，原生 Windows 不支持，需 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四个技能覆盖 Playwright 测试生成、Playwright/Cypress 测试审查与失败调试
-- e2e-reviewer 先静态扫描再读代码判定问题真伪，可做断言变异与故障注入验证
-- P0/P1/P2 分级与 F1–F15 失败类别标注，附带无需安装目标项目依赖的 scan.sh
-- 其审查发现促成 15 个上游仓库的已合并 PR
+- 24 种假绿测试模式检测，按 P0/P1/P2 分级并附证据与修复
+- 三个 skills 在 Claude Code、Codex 等 50+ 编码 agent 中运行
+- npx 扫描器 30 秒只读扫描，无需安装项目依赖
+- 修复仅限测试代码，不修改产品代码或削弱断言
 
 ## 适用场景
 
-- 让 Claude Code/Codex 为本地 Playwright 项目生成 E2E 测试
-- 审查现有 Playwright/Cypress 测试或 PR 中可以通过但未验证行为的断言
-- 调试失败的 Playwright/Cypress 运行并定位原因
+- 上线前审查 agent 生成的 Playwright/Cypress 测试是否存在恒真断言
+- CI 中失败测试的原因定位与仅测试侧修复
+- 定期扫描开源项目 E2E 套件中的关键流程假绿
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17: `e2e-skills` provides four open-source skills for Playwright and Cypress end-to-end (E2E) testing with Claude Code,
-> L116: To include test generation, paste the prompt below into Claude Code or Codex and identify your existing local Play
-> L137: npx --yes --package=@voidmatcha/e2e-skills-scanner@3.2.1 e2e-skills install --host codex --project /path/to/playwr
+> L19: A **false-green test** is an end-to-end test that passes even when the behavior it names is broken (also called an 
+> L27: **Works with** best-practice skills and Playwright's official test agents, which help you write tests: `e2e-skills`
+> L71: For another supported agent, use the same command with `-a <agent>`. Avoid `--all` (`npx --yes skills@1.5.21 add vo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `7bdbd148e6a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9b9ff9f8cb39` · [字段定义](../../DATASET.md)*

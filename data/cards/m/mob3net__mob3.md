@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mob3net/mob3) · [官网](https://mob3.net) · 个人维护
 
-**面向 Vim 用户与 AI agent 的终端网页浏览器**
+**给 Vim 用户与 AI agent 用的终端网页浏览器**
 
-MOB3 是用 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaScript 运行时、ANSI 渲染与内联图片支持，提供 Vim 风格按键、鼠标操作和浏览器式导航。通过 `-mcp` 可启动无头模式，以 Model Context Protocol over stdin/stdout 的形式暴露 navigate、snapshot、form、evaluate 等 30 余个工具，供脚本与 AI agent 无 GUI 控制浏览器。项目定位为内容浏览器，对重 JavaScript 的现代 Web 应用支持有限；提供 GitHub Releases 静态二进制、Docker 镜像与源码构建三种获取方式。
+Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaScript 运行时、ANSI 渲染与内联图片支持，结合 Vim 风格按键、鼠标控制与浏览器式导航。可通过 -mcp 以无头模式运行 Model Context Protocol 服务器（stdio），提供 navigate/snapshot/links/form/click/screenshot 等 30 余个工具供脚本与 AI agent 驱动浏览。定位为内容浏览器，对重 JavaScript 应用支持受限，无音视频播放；以静态二进制发布，支持 Linux/macOS，Windows 需 WSL。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ MOB3 是用 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaS
 ## 能力要点
 
 - 内置 HTML 渲染引擎与 JavaScript 运行时的终端浏览器
-- `mob3 -mcp` 以 stdio MCP server 暴露 30 余个浏览器操作工具
-- 静态二进制发布，覆盖 Linux 与 macOS 多架构
-- Vim 风格交互、reader 模式、PNG 截图与 profile 管理
+- -mcp 无头模式提供 30 余个 MCP 工具供 agent 操控网页
+- Vim 风格交互、主题系统与单文件 profile（历史/cookie/书签）
+- 静态二进制发布，覆盖 Linux/macOS 多架构
 
 ## 适用场景
 
-- 在终端中以 Vim 按键习惯浏览文本为主的网页
-- 让 AI agent/脚本通过 MCP 无头读取页面文本、操作链接与表单
-- 用 `-png` 命令行批量抓取网页截图
+- 在终端里用 Vim 按键浏览文字型网页
+- 让 AI agent 通过 MCP 无头浏览、读取页面与填表单
+- 脚本化截图或转储网页内容
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ MOB3 是用 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaS
 ## 证据(README 行号)
 
 > L5: MOB3 is a lightweight terminal web browser with a built-in HTML rendering engine, JavaScript runtime, ANSI renderer 
-> L96: `mob3 -mcp` runs a headless browser as a Model Context Protocol server over stdin/stdout. It accepts an optional st
-> L105: MOB3 MCP is a compact, text-first browser over stdio for agents: navigate, read paged page text, inspect links and
+> L97: `mob3 -mcp` runs a headless browser as a Model Context Protocol server over stdin/stdout. It accepts an optional st
+> L106: MOB3 MCP is a compact, text-first browser over stdio for agents: navigate, read paged page text, inspect links and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c2a949545097` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cf35ab23d2ff` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 32 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
 
-**连接任意 OpenAI 兼容接口的原生 Android 聊天客户端**
+**原生 Android 端的 OpenAI 兼容接口聊天客户端（约 2 MB APK）**
 
-用 Kotlin/Jetpack Compose 编写的 Material 3 风格原生 Android 应用，直连任意 OpenAI 兼容 API 端点（无账号、无遥测、无广告，APK 约 2.0 MB）。功能包括流式 Markdown 聊天、分支对话树、多模态附件、LAN 端点发现、加密存储 API key、离线浏览历史、推理内容折叠、生成统计、采样控制、内置工具调用（日期/骰子/Fetch URL/沙箱 JS）、关联文件编辑、以及远程 MCP 服务器接入（Streamable HTTP，不支持 stdio/SSE/OAuth）。提供英/简中界面。从 React Native 版 Maid 移植，移植已完成。构建需 Android SDK 与 JDK 21，通过 Gradle 或 build.sh 编译。
+以 Kotlin/Jetpack Compose 编写的原生 Android 聊天客户端，连接任意 OpenAI 兼容端点（OpenAI、OpenRouter 或本地 llama.cpp 服务器）。支持流式 Markdown 输出、可分支的对话树、图片/音频/文本附件、机内工具调用（时间、骰子、抓取网页、自配搜索引擎、JS 沙箱）、远程 MCP 服务器接入、系统提示词与采样参数控制；API 密钥经 AndroidKeyStore 加密、无遥测，历史记录存 Room 可离线浏览。提供 F-Droid 下载；从源码构建需 Android SDK 与 JDK 21。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 流式 Markdown 聊天与分支对话树（编辑/重生成/兄弟切换）
-- LAN 子网扫描自动发现本地 llama.cpp / OpenAI 兼容服务器
-- 内置工具调用（沙箱 JS、Fetch URL 等，Off/Ask/Allow 三态控制）与 MCP 远程服务器接入
-- API key 用 AndroidKeyStore AES/GCM 加密，历史存 Room 可离线浏览
+- 流式 Markdown 聊天与可编辑/再生的分支对话树
+- 机内工具调用（日期、骰子、Fetch URL、Web search、JS 沙箱）与远程 MCP 服务器接入
+- API 密钥 AndroidKeyStore AES/GCM 加密，无账号/遥测/广告，离线可读历史
+- 子网扫描发现本地 llama.cpp 兼容服务器；含统计脚注与采样/惩罚参数控制
 
 ## 适用场景
 
-- 在手机上连接自建或第三方 LLM 端点聊天
-- 搭配本地 llama.cpp 服务器做局域网移动端对话
-- 让模型调用内置或 MCP 工具完成取数与文件编辑任务
+- 在 Android 手机上连接自建或云端 OpenAI 兼容端点聊天
+- 接入本地 llama.cpp 服务器实现局域网内私有对话
+- 为模型配置机内工具与 MCP 服务器完成查网页、跑代码等任务
+- 导入导出对话并以系统提示词与采样参数定制模型行为
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: A lightweight, Material 3 themed native Android client for OpenAI-compatible
-> L38:  to find a local llama.cpp / OpenAI-compatible server without typing an IP.
+> L79: - **MCP servers** — the **MCP** chip beside Tools adds remote [Model Context
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `94e43cadf14e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cb613ea9e8f0` · [字段定义](../../DATASET.md)*

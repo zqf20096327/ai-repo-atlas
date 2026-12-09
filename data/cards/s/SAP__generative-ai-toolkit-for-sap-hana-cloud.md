@@ -2,9 +2,9 @@
 
 ⭐ 31 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/SAP/generative-ai-toolkit-for-sap-hana-cloud) · 组织维护
 
-**SAP HANA Cloud 的生成式 AI 客户端扩展：集成 HANA ML 与向量引擎**
+**SAP HANA Cloud 的 GenAI Python 客户端扩展库**
 
-SAP 维护的 Python 包 hana-ai，是 HANA ML Python 客户端库面向生成式 AI 场景的扩展，提供与 HANA ML、HANA 向量引擎及 SAP GenAI Hub SDK 的集成，并捆绑多个开源 GenAI 库。内置文件驱动的 ContextAgent，支持对话式预测与数据准备流程（Markdown 记忆、工具调用、运行时技能选择），覆盖 CSV 导入、时间序列画像、单序列与大规模分组预测、异常检测等技能。python_hanaml_exec 工具默认禁用且非沙箱，需显式受信开启。
+HANA ML Python 客户端库的扩展，面向 GenAI 场景，提供与 HANA ML、HANA 向量引擎及 SAP GenAI Hub SDK 的集成。包含基于文件的 ContextAgent，支持对话式预测与数据准备流程，内置数据导入、时序画像、预测建模、离群检测、大规模分组预测、模型生命周期管理等技能与工具，并支持 tool calling 与 MCP 传输。提供 Python 执行与 SQL agent 的安全边界说明及向量库配置校验。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ SAP 维护的 Python 包 hana-ai，是 HANA ML Python 客户端库面向生成�
 
 ## 能力要点
 
-- ContextAgent：对话式预测与数据准备，Markdown 记忆与工具调用
-- 覆盖时间序列预测、分组大规模预测、异常检测等核心技能集
-- 集成 HANA ML、HANA 向量引擎与 SAP GenAI Hub SDK
-- python_hanaml_exec 默认禁用并有受信边界说明
+- ContextAgent 支持 Markdown 记忆、tool calling 与运行时可选技能
+- 内置时序预测、画像、离群检测与大规模分组预测工具集
+- python_hanaml_exec 默认禁用，需显式 opt-in 且非沙箱
+- SQL agent 需显式 schema/表白名单，默认启用 TLS 与证书校验
 
 ## 适用场景
 
-- 在 SAP HANA Cloud 上做对话式时间序列预测与数据分析
-- 通过 agent 技能完成数据导入、画像、建模与预测全流程
-- 结合 HANA 向量引擎构建生成式 AI 应用
+- 在 HANA Cloud 上做时序预测的数据准备与建模流程
+- 对话式驱动数据导入、画像与预测结果分析
+- 构建受白名单约束的 SQL agent 应用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d77c69f16045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `519decf7a10d` · [字段定义](../../DATASET.md)*

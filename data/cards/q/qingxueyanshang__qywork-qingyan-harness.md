@@ -2,15 +2,15 @@
 
 ⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 个人维护 · 中文 README
 
-**给开发者的多模型多 Agent 协作桌面工作台（Agent Harness）**
+**多模型多Agent协作的轻量化开源Agent Harness工作台**
 
-将模型推理与工具执行、上下文管理、记忆、技能、任务编排组合到本地工作台的 Agent Harness，基于 Bun 编译内核与 Tauri 2 桌面外壳。支持多模型多服务接入与会话内切换、主/子 Agent 组成 DAG 任务图跨模型分工、提示词缓存复用、MCP 工具接入与插件扩展；工作台提供画布生成图像视频、Office 文档制作、浏览器与终端面板、用量与缓存统计。桌面版约 41 MiB 安装包，安装即可运行；配置与数据保存在本机，可选登录账号使用云端模型与远程访问。
+QyWork 是一个桌面工作台形态的 Agent Harness：模型负责推理，本产品提供工具执行、上下文管理、记忆、技能与任务编排，集成到本地工作台。支持接入 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三类协议的多个服务，主/子 Agent 可用不同模型组成 DAG 协作。模块包括 Skills、Memory、MCP、Plugins、Agent Team。Windows 安装包约 41 MiB，基于 Bun 内核与 Tauri 2 外壳。本地保存数据，登录账号后可用云端模型，Office 工具需 Python 且导出 PDF 仅 Windows。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多模型接入：Anthropic Messages / OpenAI Chat Completions / OpenAI Responses 三类协议，含本地模型服务
-- 多 Agent DAG 协作：独立上下文、跨模型分工、异步执行与检查点审查
-- 模块化 Harness：Skills / Memory / MCP / Plugins / Agent Team 设置入口
-- 画布编排图像、视频与音频生成卡；读取制作 Word、PPT、Excel
+- 多模型接入：三类接口协议，主/子 Agent 跨模型跨服务分工
+- 多 Agent 组成 DAG：独立上下文、异步执行、检查点审查
+- 模块化 Harness：Skills/Memory/MCP/Plugins/Agent Team 可组合
+- 画布批量生成图像、视频与音频，支持 Office 文档制作
 
 ## 适用场景
 
-- 在同一工作台中用多个模型并行分析代码并分工实施修改
-- 在画布中批量生成角色图、场景图与分镜视频并导出成片
-- 接入行业技能、项目记忆与业务系统 MCP 运行领域任务
-- 本地保存配置与会话，按 token 用量与缓存费用做用量审查
+- 让多个模型分工完成编程任务并自动验收
+- 在画布中批量生成角色图、场景图与分镜视频
+- 让 Agent 制作和修改 Word、PPT、Excel 文档
+- 配置 MCP、技能与记忆定制领域 Agent
 
 ## 场景标签
 
-`多智能体` `提示工程` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **多模型接入、多 Agent 协作的轻量化开源 Agent Harness。**
-> L5: Agent = Model + Harness。模型负责推理，qywork 提供工具执行、上下文管理、记忆、技能与任务编排，
-> L30: - 对话模型支持 **Anthropic Messages、OpenAI Chat Completions、OpenAI Responses** 三类接口，可接入官方服务与兼容这些协议的服务，包括本地模型服务。
+> L5: Agent = Model + Harness。模型负责推理，QyWork 提供工具执行、上下文管理、记忆、技能与任务编排，
+> L100: |画布|在画布中编排图像、视频与音频生成卡及其连线，运行生成、截取视频帧、导出时间线成片；Agent 可新建、读取、修改与运行画布，也可以在会话中直接生成图像、视频与音频。生成模型可配置在自行添加的模型服务下，登录 QyWork
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4ac4ca298d02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d23c361f8ab0` · [字段定义](../../DATASET.md)*

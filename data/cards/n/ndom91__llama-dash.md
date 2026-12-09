@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
 
-**本地 LLM 推理盒的运维网关：统一代理、观测与策略控制**
+**为本地 llama-swap/llama.cpp 栈提供仪表盘与 API 网关**
 
-面向自托管本地推理机的运维层：以单一 UI 与公开入口代理 OpenAI/Anthropic 兼容客户端，承担认证、API key 管理、路由规则、请求历史与成本估算、Prometheus 指标导出等网关职能；推理后端当前实现为基于 llama.cpp 的 llama-swap，负责本地模型进程与推理。提供模型加载/卸载管理、聊天/图像/语音/转录 playground、按 key 的 RPM/TPM 限流。部署方式为 Docker Compose（AMD/ROCm 与 NVIDIA/CUDA 两套）或 Node 24+ 手动运行，MIT 许可。
+面向自托管 llama-swap + llama.cpp 组合的仪表盘与 API 网关：监控流量、token 用量、成本估算与 CPU/GPU 健康状况；支持加载/卸载模型、暂停推理（llama-swap v268+）与编辑校验后的配置；通过登录、API key、限速、模型权限与 MCP 中继白名单控制客户端访问；支持路由到本地模型、对等节点或上游，并可改写模型名、注入凭据或系统提示词；内置 playground 可测试聊天、图像、语音、转录与实时语音模型。提供 Docker Compose 与手动（Node 26+/pnpm）两种部署方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容的单一代理入口，含 Claude Code 透传
-- 请求历史、token 计数、成本估算与 Prometheus 指标导出
-- 哈希 API key、按 key RPM/TPM 限流与模型访问控制
-- 通过 llama-swap 管理 GGUF 模型加载/卸载与路由选择器
+- 流量、token 用量、成本估算与 GPU 健康监控
+- API key、限速、模型权限与 MCP 中继白名单的访问控制
+- 路由到本地模型/对等节点/上游，支持模型名改写与凭据注入
+- playground 测试聊天、图像、语音、转录与实时语音模型
 
 ## 适用场景
 
-- 给自建推理机加一层带认证和限流的统一 API 网关
-- 观测本地模型流量、成本与 GPU/CPU 状态
-- 把 Claude Code 等客户端路由到本地模型并留存请求审计
+- 为本地 llama.cpp 推理栈提供统一管理入口
+- 给多个客户端分配 API key 并设置速率与模型权限
+- 排查请求历史中的延迟、token 与路由细节
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: llama-dash turns a self-hosted local inference box into an observable, policy-controlled AI gateway: one UI for mode
-> L7: It is the single public entrypoint for OpenAI-compatible and Anthropic-compatible clients. llama-dash owns proxy pol
+> L8: llama-dash is a dashboard and API gateway for your self-hosted llama-swap + llama.cpp stack. Manage models, inspect 
+> L22: - Control access with dashboard login, API keys, rate limits, model permissions, and MCP relay allow-lists.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `677c9e6453f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `08c27369c019` · [字段定义](../../DATASET.md)*

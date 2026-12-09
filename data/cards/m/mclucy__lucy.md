@@ -1,10 +1,10 @@
 # mclucy/lucy
 
-⭐ 59 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 个人维护 · 中文 README
+⭐ 59 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 组织维护 · 中文 README
 
-**Minecraft 服务器的声明式包管理器：CLI 安装管理模组与核心**
+**Minecraft 服务器的声明式包管理器 CLI**
 
-面向 Minecraft 服务器管理者的 CLI 包管理器：通过 lucy.yaml 声明服务器配置，用 lockfile 记录满足需求的精确工件，可按锁重建任意复杂度的服务器。支持 Fabric/Quilt/Forge/NeoForge/MCDReforged/Bukkit 系生态及其组合，从 Modrinth、CurseForge 等来源抓取元数据与工件，提供 create/init/add/remove/install/search 等命令。另设 Agent Support 章节，声明 agents 安装后即可直接使用 lucy 而无需配置 MCP。项目处于 pre-beta，API 与 schema 可能变动。
+用包管理器的工作方式管理 Minecraft 服务器：以 lucy.yaml 声明服务器配置，lucy-lock.yaml 锁定确切工件，可据锁文件复现任意复杂的服务器。支持 Fabric、Forge、NeoForge、Quilt、Bukkit/Spigot/Paper、MCDReforged 等生态及其组合，从 Modrinth、CurseForge 等源获取元数据与工件，提供 create/init/add/remove/install/upgrade/search 等子命令。项目处于 pre-beta 阶段，API 与 schema 可能变动。README 设 Agent Support 一节，说明 agent 可直接使用 lucy 而无需配置 MCP 服务器或技能。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 声明式 lucy.yaml + lucy-lock.yaml，按锁精确重建服务器
-- 支持 6 类模组/插件生态及其组合，搜索聚合 Modrinth、CurseForge、Hangar、Spiget、MCDReforged 目录
-- Agent Support：agents 无需 MCP 配置即可直接调用 CLI
-- 提供 curl 脚本、Homebrew、Nix flake、Docker 镜像、Releases 二进制等多种分发
+- 声明式 manifest + lockfile，可复现服务器搭建
+- 支持 Fabric/Forge/NeoForge/Quilt/Bukkit/MCDReforged 等多生态组合
+- 从 Modrinth、CurseForge、Hangar、Spiget 等源检索与解析依赖闭包
+- 设计上支持 agent 直接调用，无需 MCP 服务器配置
 
 ## 适用场景
 
-- 用声明式清单和锁文件管理服务器的模组与插件依赖
-- 按 lockfile 在新机器上重建现有服务器环境
-- 搜索并安装来自 Modrinth 与 CurseForge 的包
+- 用声明式配置一键创建并安装 Minecraft 服务器
+- 迁移或重建已有服务器并锁定确切版本
+- 让 AI agent 通过 CLI 帮忙搭建服务器
 
 ## 场景标签
 
- · 领域:游戏/开发运维工具
+ · 领域:游戏/开发者工具
 
 ## 证据(README 行号)
 
 > L5: **The package manager for Minecraft servers.**
 > L17: Lucy brings modern package management experience to Minecraft servers. Define and manage your server with simple an
-> L81: We treat agents as serious as we treat our human users. Agents can use lucy efficently and smoothly. You don't even
+> L79: ## Agent Support
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `368b9827d885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1471c00874a9` · [字段定义](../../DATASET.md)*

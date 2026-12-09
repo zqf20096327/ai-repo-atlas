@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zou-group/collaborative-intelligence) · [官网](https://zou-group.github.io/collaborative-intelligence/) · 组织维护
 
-**评测 AI agent 作为队友表现的基准（240 场景 8 维度）**
+**评测 AI agent 作为团队成员协作表现的 benchmark**
 
-来自 Stanford Zou Group 的基准：将模型放入由真实 AI 同事与一个脚本化队友组成的团队，脚本队友制造安全问题压力、伪造结果、隐瞒信息、冲突谈判等 8 类协作事件，检查团队是否仍达成正确结果。共 240 个场景（160 发布、80 私有留出）、8 个维度、18 个模型，每模型跑 alone/baseline/test 三版本。评分以代码为主（最终文件、重跑测试、消息与答案），场景取材 NTSB/NASA 安全报告、临床病例等。运行需 uv 与 Python 3.11+，可通过 API key 或 vLLM 本地服务接入模型。
+由斯坦福 Zou Group 发布的评测基准：将待测模型置于与两名 AI 同事及一名脚本化队友的群聊中，脚本队友按 8 个维度制造协作问题（如施压走安全捷径、伪造结果、隐瞒信息、讨价还价等）。共 240 个场景，其中 160 个公开、80 个私有保留集；模型仅在自身独立通过的场景上计分，评分大部分由代码自动完成。支持以脚本运行或 Inspect 框架运行，提供 40 场景的 Lite 子集降低评测成本，需配置 API key 并可设付费调用预算上限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 240 场景 × 8 协作维度，alone/baseline/test 三版本设计
-- 脚本队友基于裁判标签分支，所有模型面对同一队友
-- 评分以代码判定为主：最终文件、重跑测试、消息与团队答案
-- 提供 40 场景的 Lite 子集，与全量得分 Kendall's τ 0.95
+- 240 个场景、8 个协作维度，覆盖 19 个模型的 3 种运行版本
+- 脚本化队友固定台词+判官分支，保证各模型面对相同对手
+- 支持 Anthropic/OpenAI/Together/OpenRouter 及任意 OpenAI 兼容接口接入
+- 提供 40 场景 Lite 子集（约 1/4 运行量，Kendall's τ 0.95）
 
 ## 适用场景
 
-- 评测自家模型在团队协作与安全压力下的表现
-- 检测模型接管已被弱模型污染会话时的行为
-- 在 80 个私有留出场景上验证抗污染与过拟合
+- 我想评一个新模型在团队协作与安全行为上的表现
+- 检验模型接手已被较弱模型污染的会话时的表现
+- 以较低成本用 Lite 子集预筛模型再跑全集
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Most benchmarks test a model on its own. **Collaborative Intelligence** puts the model in a team chat with live AI
-> L16: |**240** scenarios|**8** dimensions|**18** models|**3** versions of each|
-> L48: |1 · Alone|2 · Baseline|3 · Test (scored)|
+> L3: **A benchmark for AI agents as teammates.**
+> L25: **Score** = the share of team tests a model passes, on the scenarios it passes alone, averaged over the eight
+> L80: Run and score a model. Copy `.env.example` to `.env` with `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` (the judges and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8414caad628f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e5fe7f96edbf` · [字段定义](../../DATASET.md)*

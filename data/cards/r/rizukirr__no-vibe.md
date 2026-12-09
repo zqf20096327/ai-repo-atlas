@@ -2,9 +2,9 @@
 
 ⭐ 53 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rizukirr/no-vibe) · 个人维护
 
-**把 AI 编码 agent 变成因材施教导师的插件**
+**把 AI 编程助手变成因人而异的编程导师的插件**
 
-以插件形式装入 Claude Code、Codex、opencode、Pi、Antigravity 等 AI 编码 agent，将对话式教学流程注入其中：先读取用户项目使课程贴合技术栈，用选择题探测学习者水平并询问学习偏好，从目标倒推生成可审批的章节路线图；每节含结构化讲解、带注释的示例代码、至少 3 个练习与章节检查。进度与教学偏好保存在 .no-vibe/ROADMAP.md，可跨会话续学。内置 write guard 钩子在学习模式下阻止 agent 写入项目文件（作者声明其非沙箱，部分 shell 形式可绕过）。
+no-vibe 是一个安装到 AI 编程代理（Claude Code、Codex、OpenCode、Pi、Antigravity）中的插件：通过斜杠命令启动学习模式，先评估用户对主题的理解水平、确认学习目标、生成 ROADMAP.md 学习路线，再按用户偏好的学习方式分步教学并提供练习。进度保存在 .no-vibe/ROADMAP.md，可在新会话或切换代理后继续。附写保护钩子，教学期间禁止代理写项目文件（但 README 说明其非沙箱，部分 shell 写入可绕过）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读项目后定制课程，并用选择题与学习偏好问卷确定水平
-- 从目标倒推生成含必修/选修章节的路线图，每节附讲解、注释代码与 ≥3 个练习
-- 进度与教学偏好持久化于 .no-vibe/ROADMAP.md，跨会话续学
-- write guard 钩子在学习模式下拦截 .no-vibe/ 之外的文件写入
+- 按用户水平与学习方式自适应的教学流程（评估→路线图→分步教学）
+- 进度持久化于 .no-vibe/ROADMAP.md，跨会话/跨代理续学
+- 写保护钩子限制教学模式下代理的文件写入
+- 支持 Claude Code、Codex、OpenCode、Pi、Antigravity 五种代理安装
 
 ## 适用场景
 
-- 在熟悉的编码 agent 里系统学习汇编、矩阵乘法等新主题
-- 让课程直接对准自己项目中的真实功能，边学边实现
-- 避免 vibe coding：学习模式下防止 agent 代写项目文件
+- 想系统学习某个编程概念而不是让 AI 直接代写
+- 在多个 AI 编程代理之间保持学习进度连续
+- 防止学习过程中代理擅自修改项目代码
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Turn your AI coding agent into a tutor. It teaches you, learns your level and adapts to you.
-> L5: Works with Claude Code, Codex, opencode, Pi and Antigravity.
+> L7: **No-vibe** turns your AI coding assistant into a personal tutor. It teaches at your skill level, adapts to your pre
+> L9: Works with Claude Code, Codex, OpenCode, Pi, and Antigravity.
+> L82: |`/no-vibe [on\|off\|<topic>]`|Learning mode. Use ONLY when `.no-vibe/active` exists at the project root or the use
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2bc3d7feea59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b0461cc011f` · [字段定义](../../DATASET.md)*

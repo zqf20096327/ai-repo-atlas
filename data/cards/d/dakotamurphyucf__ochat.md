@@ -2,9 +2,9 @@
 
 ⭐ 31 · OCaml · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dakotamurphyucf/ochat) · [官网](https://ochatlabs.com) · 个人维护
 
-**用文本文件定义并运行 LLM agent 的 OCaml 工具包**
+**开发者用 OCaml 编写的文本文件定义与运行 LLM agent 工具包**
 
-Ochat 是以纯文本文件（ChatMarkdown）定义 AI agent 的工具包：在文件中声明指令、内置工具（读文件、编辑、网页摄取、文档搜索等）与模型设置，通过本地终端 TUI、脚本 headless 或后台服务运行；支持把另一个 agent 文件作为专家工具复用，并可用 ChatML 脚本控制工作流与事件协调。本体用 OCaml 编写但 agent 定义不限语言。当前仅集成 OpenAI（需 API key），可经 OpenAI 兼容代理接入其他后端。安装需 OCaml 5.1+/Dune 3.21+ 并从源码构建。
+Ochat 让用户以文本文件（ChatMD 格式）定义 AI agent——包含指令、工具声明与模型配置——并在项目中运行；文件可编辑、共享并纳入版本控制。内置文件读写、网页摄取、文档搜索、图片加载、提示词改进等工具，支持把其他 agent 声明为专家工具、用可选的 ChatML 脚本控制多轮工作流与后台任务。以本地终端 TUI、headless 脚本或后台服务方式运行。安装需从源码构建（OCaml 5.3.0/opam/Node.js/Dune），需 OpenAI API key，模型调用产生提供商费用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Ochat 是以纯文本文件（ChatMarkdown）定义 AI agent 的工具包：在�
 
 ## 能力要点
 
-- ChatMD 纯文本文件定义 agent，可版本控制并与项目共享
-- 内置文件读写、网页摄取、文档搜索等工具，无需自写实现
-- 专家 agent 作为工具复用、ChatML 脚本控制多轮工作流
-- 支持终端交互、脚本 headless 与后台服务三种运行方式
+- 以 ChatMD 文本文件定义 agent，可版本控制与共享
+- 内置 read_file/apply_patch 等工具与 MCP 集成入口
+- 可将其他 ChatMD 文件作为专家 agent 工具调用
+- 可选 ChatML 脚本控制事件、后续工作与多 agent 协调
 
 ## 适用场景
 
-- 在项目仓库里定义专属代码理解/评审/文档助手
-- 团队共享同一 agent 定义并像代码一样评审变更
-- 为长流程工作流编写脚本化的事件协调逻辑
+- 在陌生代码库中让 agent 读取文件并解释项目结构
+- 让 agent 按团队规范做代码审查与文档修改
+- 用多个专家 agent 组成可复用的开发助手工作流
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Ochat lets you define an AI agent in a text file and run it against your project.
+> L25: Ochat is written in OCaml, but you do not need to write OCaml to create and use
 > L82: You'll need an OCaml/opam installation, this repository checked out locally,
-> L142: Today Ochat integrates with OpenAI; future work is intended to support additional backends while keeping ChatMD an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d1568484d6d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f507fa18e385` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
 
-**给个人研究者的社媒舆情采集与 AI 报告 Windows 桌面工具**
+**面向个人与中小团队的社媒舆情采集 + AI 报告 Windows 桌面工具**
 
-基于 Electron + FastAPI sidecar 的 Windows 桌面舆情工具，通过运行时 patch 集成 MediaCrawler 采集引擎（不改上游源码），覆盖 7 个社媒平台的关键词内容与评论采集，提供扫码登录、多账号号池、断点续采、Excel 导出与本地 SQLite 落库。AI 报告由用户配置的模型 API（OpenAI 兼容/DeepSeek/Anthropic）生成叙述，本地渲染 HTML；AI 未配置或失败时回退本地模板。数据本地保存，不上传云端。仅支持 Windows 10/11，依赖 Node.js、uv 与系统 Edge/Chrome。
+Electron + FastAPI sidecar 桌面应用，以运行时 patch 包装 MediaCrawler 采集引擎，覆盖 7 个社媒平台：扫码登录、多账号号池、关键词采集内容与评论、断点续采、Excel 导出、本地 SQLite 落库。AI 报告部分将统计数据包交给用户配置的模型 API 生成叙述并本地渲染 HTML，未配置模型时自动降级为本地模板报告；支持自然语言修订版本、Word 导出与只读分享链接。数据本地优先，API Key 用 Windows DPAPI 加密。仅支持 Windows 10/11；采集依赖上游引擎已停止维护，现从快照仓库获取。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 7 个社媒平台的扫码登录、关键词采集与断点续采
-- 多账号号池：独立 Chromium profile、健康度与选号策略、失败自动切号
-- 模型 API 生成 AI 舆情报告，本地渲染并可自然语言指令修订版本
-- 采集完成/报告生成等事件的通知推送（邮件/企微/Bark/Webhook）
+- 7 平台扫码登录采集（内容+评论），断点续采与多账号号池
+- AI 报告生成失败/未配置时自动降级本地模板报告
+- 内置中文情感词典，情感分析可离线零成本运行
+- 数据本地优先，报告只发送统计数据包，Key 用 DPAPI 加密
 
 ## 适用场景
 
-- 按关键词采集多个社媒平台的内容与评论并导出 Excel
-- 定期生成某话题的舆情分析报告并保留历史版本
-- 维护多个社媒账号池做长时间采集任务
-- 在本机完成数据采集、存储与分析，数据不出本机
+- 按关键词监控品牌或话题在各社媒平台的声量与情感
+- 定期自动采集并生成舆情报告推送到邮件/企微/Bark
+- 导出 Excel 做二次分析同时保留原始字段供自行脱敏
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L19: **舆见 OpinionLens** 是一款面向个人研究者、品牌运营与中小团队的 Windows 桌面舆情工具：
+> L7: 扫码登录 → 关键词采集（内容 + 评论）→ Excel 数据交付 → AI 舆情报告，一站式完成。
 > L55: |AI 叙述 + 本地渲染|数据包交给用户配置的模型 API 生成叙述，桌面端本地渲染 HTML 报告并落盘|
 > L84: |多 LLM 模型 API|在应用内配置 **OpenAI 兼容（含 DeepSeek/Ollama/vLLM/中转站）、DeepSeek、Anthropic** 等模型 API，用于 AI 报告叙述；可多套配置、指定默认、测试连
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e9a2fb71e782` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `20a942bcdaeb` · [字段定义](../../DATASET.md)*

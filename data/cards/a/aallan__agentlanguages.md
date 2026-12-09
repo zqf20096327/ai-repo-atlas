@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/aallan/agentlanguages) · [官网](https://agentlanguages.dev/) · 个人维护
 
-**面向 AI agent 的编程语言策展目录（三大流派分类）**
+**面向 AI agent 编程语言的社区编目站点**
 
-社区维护的 agent 编程语言目录站点（agentlanguages.dev）：收录以 LLM 与自主 agent 为代码主要作者的语言设计项目，按 Syntactic（降低 token 级歧义）、Verification（契约可机械校验）、Orchestration（agent 协调而非语言设计）三大流派分类，另设 Adjacent/Plumbing 与 Unclassified 类别。分类法源自 Negroni Venture Studios 的文章。站点基于 Astro 构建，附带每周 GitHub Action 刷新星标数的 Python 脚本。代码 MIT、内容 CC BY 4.0 双许可。
+agentlanguages.dev 是一个社区维护的编目站点，收录专为目标是让 LLM 与自主 agent 编写代码而设计的编程语言，并按三种设计取向组织条目：句法层消歧（Syntactic）、机械可验证契约（Verification）、agent 协同编排（Orchestration），另有 Adjacent 与 Unclassified 分类。站点基于 Astro 构建，星标数据由 GitHub Action 每周离线刷新并烘焙进构建产物，接受社区贡献。代码采用 MIT 许可，内容采用 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Syntactic/Verification/Orchestration 三大流派组织语言条目
-- 社区可编辑的目录站点，线上运行于 agentlanguages.dev
-- 每周自动刷新 GitHub 星标数据（构建时烘焙，非实时调用）
-- 代码 MIT 与内容 CC BY 4.0 分离许可
+- 按 Syntactic/Verification/Orchestration 三类组织条目，另设 Adjacent 与 Unclassified
+- GitHub Action 每周从 GitHub API 刷新星标数据，构建时烘焙，无实时调用
+- 代码 MIT、内容 CC BY 4.0 双轨许可
+- 提供 Astro 本地开发流程与独立的星标刷新脚本
 
 ## 适用场景
 
-- 查找为 LLM/agent 设计代码而生的编程语言项目
-- 了解 agent 语言设计领域的流派划分与演进
-- 为 agent 语言项目寻找归属分类并提交收录
+- 查找为 LLM/agent 编写代码而设计的编程语言项目
+- 了解 agent 语言设计领域的分类框架
+- 向编目提交新的语言条目并本地构建站点
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3: agentlanguages.dev — programming languages designed for AI agents to write
 > L5: A community-edited catalogue of programming languages designed for AI agents to author code, the site is live at age
-> L7: The site catalogues an emerging field of language design that treats LLMs and autonomous agents — not humans — as th
-> L9: - **Syntactic** — Strip ambiguity at the token level. Make syntax easier for LLMs to parse and generate.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `d95018d6850d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `40cabe423737` · [字段定义](../../DATASET.md)*

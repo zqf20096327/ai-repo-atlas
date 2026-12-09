@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/philippnormann/cs-grep) · 个人维护
 
-**本地索引计算机科学文献的 CLI/TUI 检索工具**
+**给 CS 研究者：本地 DBLP 论文索引 CLI/TUI/Web 搜索工具**
 
-用 Rust 编写的命令行与终端界面论文检索工具：从 DBLP 构建本地 SQLite/FTS5 索引，支持对标题、作者、摘要、会议、年份、排名、标签和 DOI 的表达式查询（AND/OR/NOT、短语、前缀、范围年份）。按 bundle 选择领域会议目录（默认 security/ml/se，可扩展 hci），可选从 OpenAlex、Semantic Scholar、OpenReview 补充摘要（无需 API key）。结果可导出 CSV/JSON/BibTeX。面向需要快速脚本化文献检索的科研用户。
+基于 Rust 的计算机科学文献本地搜索工具：从 DBLP 构建本地 SQLite/FTS5 索引，支持在标题、作者、摘要、venue、年份、rank、tag、DOI 字段上使用带 AND/OR/NOT 与 WHERE 过滤的查询语言检索。提供 CLI、TUI 和可部署的 Web UI（含 HTTP API），可按 bundle 选择 security/ml/se/hci 等会议目录，结果可导出 CSV/JSON/BibTeX。摘要富集为可选功能，可通过 OpenAlex/Semantic Scholar/OpenReview 的 API key 提升限流与覆盖。需 Rust 1.95+，经 cargo/nix 安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 DBLP 的本地 SQLite/FTS5 索引，支持 CLI 与 TUI
-- 全文+元数据过滤的表达式查询语言（venue/year/rank/tag/doi）
-- 可配置会议目录与标签 bundle，支持自定义 venue
-- 导出 CSV/JSON/BibTeX，摘要增强无需 API key
+- 从 DBLP 构建本地 SQLite/FTS5 索引，CLI/TUI/浏览器三种检索入口
+- 表达性查询语言：短语、前缀匹配、AND/OR/NOT 与 venue/year/rank/tag/doi 过滤
+- 支持自定义 venue 目录（config.yaml 合并/覆盖），Web UI 支持共享与 HTTP API
+- 可选摘要富集，支持 OpenAlex/Semantic Scholar/OpenReview key 改善限流
 
 ## 适用场景
 
-- 本地快速检索特定会议/年份/等级的论文
-- 文献综述时按 venue 与 rank 过滤结果
-- 在脚本中用查询语言批量获取论文元数据
+- 本地快速检索计算机科学会议论文并导出 BibTeX
+- 为课题组部署一个共享的论文搜索 Web 实例
+- 在脚本中用查询语言批量筛选某方向近年高 rank venue 论文
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `a52f99925512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c156b1f12ec5` · [字段定义](../../DATASET.md)*

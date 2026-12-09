@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
 
-**Kubernetes 推理集群 GPU 浪费扫描器：一条命令找出闲置与错配**
+**扫描 Kubernetes 推理集群的 GPU 浪费的只读工具**
 
-面向 Kubernetes GPU 推理集群的只读事实采集工具：自动发现 vLLM 与 Ray Serve 推理部署，通过 nvidia-smi 与 vLLM API 采集 GPU 利用率、KV cache、token 吞吐等指标，检测闲置分配、GPU 档位错配、暗容量、碎片化与排队负载，输出含 MFU、$/1K tokens 与日/年浪费金额的成本报告；事实包可对接 Paralleliq 优化平台，也可独立运行。提供 K8s Job、pipx/PyPI、Docker、源码四种安装方式；硬件采集以插件扩展（Nvidia/AMD）。
+piqc 是一个面向 Kubernetes 集群的推理事实收集器：自动发现 vLLM 与 Ray Serve 部署，采集模型、GPU、KV 缓存与吞吐等事实，识别闲置分配、档位错配、暗容量、碎片化等浪费类型，并输出含 MFU 与每千 token 成本的成本报告。以 Kubernetes Job、pipx/Docker 本地运行或源码安装使用，只读、无常驻组件。持续监控与自动修复需配合 Paralleliq 平台。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 自动发现 vLLM/Ray Serve 部署并采集 GPU 与运行时指标（KV cache、P50/P95/P99 延迟等）
-- 检测闲置分配、档位错配、暗容量、碎片化等浪费并折算 $/天 与年化成本
-- 只读、无 agent、无 sidecar，支持 K8s Job / pipx / Docker / 源码多种运行方式
-- 硬件采集插件化，内置 NVIDIA 与 AMD Instinct（ROCm）插件
+- 自动发现跨命名空间的 vLLM 与 Ray Serve 推理部署
+- 识别闲置分配、档位错配、暗容量、碎片化与待调度 GPU pod
+- 支持 table/YAML/JSON/PIQC facts 多种输出格式
+- 硬件采集可插拔，含 AMD Instinct 社区插件
 
 ## 适用场景
 
-- 盘点 K8s 集群中 GPU 推理支出的浪费情况
-- 识别跑在过高 GPU 档位上的模型并估算成本差
-- 以定时扫描持续跟踪暗容量与闲置趋势
+- 估算 Kubernetes 集群当前浪费的 GPU 开支
+- 定期扫描以跟踪暗容量与档位错配的变化趋势
+- 审计集群中 GPU 指标与可观测性栈的覆盖情况
 
 ## 场景标签
 
-`MLOps` `LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L23: piqc is an open-source inference fact collector for Kubernetes clusters. It collects model-aware facts — what is ru
-> L29:   └── inference collector (vLLM-native)     ← collects model, GPU, KV cache, throughput facts
 > L43: It works with any Kubernetes cluster running GPU inference workloads — GKE, EKS, AKS, on-prem, or bare metal. vLLM 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `693c02ead1d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `909f81f2ec05` · [字段定义](../../DATASET.md)*

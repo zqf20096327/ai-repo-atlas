@@ -2,15 +2,15 @@
 
 ⭐ 31 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Fortemi/fortemi) · 组织维护
 
-**面向 AI 应用的自托管智能知识库，供 RAG 与 agent 记忆使用**
+**自托管 AI 知识库：混合检索+知识图谱+多模态摄取**
 
-Rust + PostgreSQL 实现的自托管知识库：将笔记、文件与多媒体数据转为可搜索、可关联、带溯源的结构。提供 BM25+稠密向量+RRF 融合的混合检索、基于 SKOS 的知识图谱、131 种文档类型的自动检测与分块、13 种提取适配器（视觉描述、Whisper 转录、说话人分离、视频场景分析等）。通过 MCP 服务器暴露 44 个 agent 工具，推理支持 Ollama、OpenAI、OpenRouter、llama.cpp 等多供应商热切换。面向团队与后端部署，配套桌面应用 HotM（另一仓库）面向单机用户；可在 8GB GPU 或纯 CPU 上运行，默认依赖宿主机 Ollama。
+以 Rust + PostgreSQL 实现的智能数据库，将组织数据转化为可检索、可关联、带出处的结构。核心机制：BM25 全文检索与稠密向量经 RRF 融合并用 MMR 重排；>70% 嵌入相似度自动建链生成知识图谱（SNN/PFNET/Louvain）；13 个提取适配器处理图像、音频（Whisper 转录+说话人分离）、视频、3D 模型等。面向需要隐私优先、边缘部署的个人与团队，提供 Docker 无头服务与 HotM 桌面安装包两种形态，支持 Ollama 等多推理后端热切换。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Rust + PostgreSQL 实现的自托管知识库：将笔记、文件与多媒体�
 
 ## 能力要点
 
-- BM25+稠密向量+RRF 融合的混合检索，支持多语言分词与搜索运算符
-- 知识图谱：>70% 嵌入相似度自动链接、SNN/PFNET/Louvain 社区检测
-- 13 种提取适配器与 131 种文档类型的自动检测与差异化处理
-- 44 个 MCP agent 工具，多供应商 LLM 推理热切换
+- 混合检索：BM25 + 稠密向量 + RRF 融合 + MMR 多样性重排
+- 知识图谱自动建链：SNN 评分、PFNET 稀疏化、Louvain 社区检测
+- 13 个多模态提取适配器（视觉、Whisper 转录、说话人分离、视频场景）
+- 44 个 MCP agent 工具，兼容 Ollama/OpenAI/OpenRouter/llama.cpp 多后端
 
 ## 适用场景
 
-- 为 AI agent 或 RAG 应用提供带溯源的知识底座与 MCP 工具集
-- 把音频、视频、邮件等非结构化资料转为可搜索知识
-- 在私有环境（边缘/纯 CPU/单 GPU）部署团队知识库
+- 在本地或边缘环境自托管团队文档与笔记知识库
+- 为 AI agent 提供 MCP 工具接入的记忆与检索后端
+- 让图片、音视频、邮件、表格中的内容变为可搜索知识
+- 构建带知识图谱与自动关联的 RAG 应用
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` `文档解析` · 领域:Agent 开发
+`知识库管理` `RAG` `知识图谱` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: A normalized data schema plus data-science and processing tooling for turning messy organizational data into searcha
-> L94: - **44 MCP agent tools** — Model Context Protocol integration for AI agent workflows
-> L107: 1. **Ingest** — Notes, files, and media enter via REST API or MCP tools
+> L34: Fortémi is an intelligent database for AI-ready applications: a normalized data schema plus data-science and proces
+> L76: - **Hybrid search** — BM25 + dense vectors + RRF fusion with MMR diversity reranking
+> L86: - **Multi-provider inference** — Ollama, OpenAI, OpenRouter, llama.cpp with hot-swap runtime configuration
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f66410917fe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5267147ff5ed` · [字段定义](../../DATASET.md)*

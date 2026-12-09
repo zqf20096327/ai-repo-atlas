@@ -2,9 +2,9 @@
 
 ⭐ 319 · Julia · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JuliaDiff/DifferentiationInterface.jl) · [官网](https://juliadiff.org/DifferentiationInterface.jl/DifferentiationInterface) · 组织维护
 
-**Julia 多后端自动微分的统一接口库**
+**给 Julia 开发者的自动微分后端统一接口**
 
-为 Julia 生态提供统一的微分语法抽象层：定义一阶与二阶算子（梯度、Jacobi 矩阵、Hessian 等）、原地/非原地微分、准备机制（预分配缓存或记录 tape）、内建稀疏处理，并配套 DifferentiationInterfaceTest 测试与基准工具。支持 ADTypes.jl 定义的约 15 个后端（Enzyme、ForwardDiff、Zygote、Mooncake 等），其中 Diffractor 标注为当前损坏。README 提示经由此接口在部分场景（尤其 Enzyme）可能比直接调用后端 API 更慢或更易出错。通过 Julia Pkg 安装，附 JMLR 论文引用信息。
+为 Julia 中多种自动微分（AD）后端提供统一调用语法的接口包：支持一阶与二阶算子（梯度、Jacobian、Hessian 等）、原地与非原地求导、预备机制（预分配缓存或记录 tape）、内置稀疏性处理，并附带测试与基准工具 DifferentiationInterfaceTest。兼容 ADTypes.jl 定义的 15 个后端；README 提示部分情况下经此接口调用可能比直接调用后端 API 更慢或出错，尤其 Enzyme.jl 未完全支持其活动性与多参数处理。通过 Julia Pkg 安装，有 JMLR 论文可引用。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 一阶/二阶算子统一语法（梯度、Jacobians、Hessians 等）
-- 支持 ADTypes.jl 定义的约 15 个 AD 后端
-- 准备机制（预分配缓存/记录 tape）与内建稀疏处理
-- 配套 DifferentiationInterfaceTest 测试与基准工具
+- 统一语法调用 15 个 AD 后端（Enzyme、ForwardDiff、Zygote 等）
+- 一阶/二阶算子、原地求导、预备机制与稀疏性处理
+- 配套 DifferentiationInterfaceTest 提供测试与基准工具
+- 提供 JMLR 论文与 Zenodo DOI 引用条目
 
 ## 适用场景
 
-- Julia 项目中编写与具体 AD 后端无关的微分代码
-- 需要切换或比较多个 AD 后端时减少改造成本
-- 科学计算与机器学习库复用统一微分入口
+- 在 Julia 项目中切换或对比不同自动微分后端
+- 对函数求梯度、Jacobian、Hessian 并处理稀疏结构
+- 用预备机制预分配缓存以提升重复求导性能
 
 ## 场景标签
 
- · 领域:科学计算/自动微分
+ · 领域:机器学习基础设施/自动微分
 
 ## 证据(README 行号)
 
 > L14: An interface to various automatic differentiation (AD) backends in Julia.
+> L18: This package provides a unified syntax to differentiate functions, including:
 > L29: We support the following backends defined by ADTypes.jl:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `504b71222500` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5eed0568fcf7` · [字段定义](../../DATASET.md)*

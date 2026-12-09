@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/spdlearn/spd_learn) · [官网](https://spdlearn.org) · 组织维护
 
-**面向神经解码研究者的 SPD 矩阵几何深度学习 PyTorch 库**
+**面向神经解码的 SPD 矩阵几何深度学习 PyTorch 库**
 
-纯 PyTorch 实现的库，针对对称正定（SPD）矩阵数据提供可微黎曼运算（指数/对数映射、测地距离、平行传输）、专用层（BiMap/ReEig/LogEig、SPD 批归一化）及已发表架构的参考实现，如 SPDNet、EEGSPDNet、TSMNet、TensorCSPNet 等，主要面向 EEG 信号分类与 BCI 神经解码研究。兼容 scikit-learn 管线（经 skorch/Braindecode 封装），要求 Python 3.11+ 与 PyTorch 2.0+，BSD-3 许可，由 Inria、CNRS 等机构支持。
+基于 PyTorch 的对称正定（SPD）矩阵几何深度学习库：提供可微黎曼操作（指数/对数映射、测地距离、平行传输）、SPD 专用层（BiMap/ReEig/LogEig）与 SPD 批归一化，并收录 SPDNet、EEGSPDNet、TSMNet、TensorCSPNet 等已发表论文架构的 PyTorch 实现。面向使用 EEG 协方差矩阵做解码的研究者，通过 skorch/Braindecode 包装器兼容 scikit-learn 流程；要求 Python 3.11+ 与 PyTorch 2.0+，BSD-3 许可，由 Inria/CNRS 等机构支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 可微黎曼运算工具包：指数/对数映射、测地距离、Log-Euclidean 均值
-- SPDNet、EEGSPDNet、TSMNet、TensorCSPNet 等已发表架构的参考实现
-- SPD 专用批归一化层与 GPU 批处理运算
-- 经 skorch/Braindecode 封装接入 scikit-learn 管线与交叉验证
+- 可微黎曼运算工具集：指数/对数映射、测地距离、Log-Euclidean 均值
+- 已发表论文模型的参考实现（SPDNet、TSMNet、GREEN 等）
+- 通过 skorch/Braindecode 包装器兼容 scikit-learn 管线
+- 纯 PyTorch 实现，支持批处理与 CUDA 加速
 
 ## 适用场景
 
-- 对 EEG 协方差矩阵特征做黎曼几何深度学习分类
-- BCI 竞赛数据集上的神经解码模型复现与基准测试
-- 在自定义 SPD 矩阵数据上构建和训练几何神经网络
+- EEG 信号分类与脑机接口解码实验
+- 复现 SPD 流形上的已发表深度学习模型
+- 把 SPD 网络层嵌入现有 scikit-learn/PyTorch 工作流
 
 ## 场景标签
 
- · 领域:科研/脑机接口与神经解码
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  SPD Learn is a pure PyTorch library for geometric deep learning on Symmetric Positive Definite (SPD) matrices.
-> L33: |**EEGSPDNet**|Specialized for EEG signal classification. Combines covariance estimation with SPD network layers fo
-> L131: SPD Learn is an open-source project contributed by researchers for researchers.
+> L36: |**EEGSPDNet**|Specialized for EEG signal classification. Combines covariance estimation with SPD network layers fo
+> L48: - **GPU Accelerated** — Full CUDA support with efficient batched operations. Leverage PyTorch's automatic different
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0e9c42345d9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `507bcd88487a` · [字段定义](../../DATASET.md)*

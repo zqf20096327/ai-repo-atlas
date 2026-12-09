@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
-**面向开发者的 AI 安全扫描工具：自动化检测代码漏洞**
+**面向开发者的形式化验证安全扫描工具**
 
-Parsentry 定位为'规模化治理'的安全工具，通过编程 agent 安装并常驻终端，以自动探索方式发现扫描候选并报告。机制上把'承诺'（promises）转化为可检验的属性，对代码资产进行追踪与发现，声明支持任意输入与任意框架，并具备自我改进能力。许可证为 AGPL-3.0，提供 setup 技能文件、扫描技能与在线演示。README 内容较简略，未给出详细安装命令。
+Parsentry 是一个结合形式化验证与静态分析的安全扫描工具，定位为规模化治理（Governance at Scale）：将承诺转化为属性、代码本身也被规范描述、每个资产对自身负责，声称支持任意输入与任意框架，并能在用户本机上以常驻编码代理方式运行、自动探索扫描候选拓展发现。README 通过 coding agent 粘贴指令安装 setup skill 来部署，采用 AGPL-3.0 许可。信息有限，以官方站点、指南与架构文档为补充。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Parsentry 定位为'规模化治理'的安全工具，通过编程 agent 安装�
 
 ## 能力要点
 
-- 通过 coding agent 粘贴 SKILL.md 即可安装并常驻运行
-- 将 promises 转化为可验证属性进行漏洞检测
-- 支持任意输入与任意框架
-- 提供在线 live demo
+- 承诺（promises）转化为可验证属性的形式化安全检查
+- 以 SKILL.md 安装到编码代理并常驻本机自动扫描
+- 声称支持任意输入与任意框架
+- AGPL-3.0 开源许可并提供在线 demo
 
 ## 适用场景
 
-- 对代码库进行自动化漏洞扫描
-- 将安全承诺转化为可检测的属性约束
-- 在本地终端常驻运行持续发现扫描目标
+- 对代码资产做形式化属性验证的安全检查
+- 在本机常驻运行自动化安全扫描与发现报告
+- 按隐私策略等要求对资产做合规性核查
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **Recursively Self-improving Security for "Governance at Scale"**
-> L13: Open your coding agent and paste:
+> L16: https://github.com/HikaruEgashira/parsentry/blob/main/skills/setup-parsentry/SKILL.md を読み、parsentry をこの端末に導入して常時起動し
 > L29: - It improves itself
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `1517c0a27fec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f470224b830a` · [字段定义](../../DATASET.md)*

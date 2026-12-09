@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**在本地机器上常驻运行的 Claude Code 智能体插件**
+**常驻本地、可定制的 Claude Code 插件化 Agent**
 
-以 Claude Code 插件形式发布，无需新外壳或独立 agent 循环，直接在 Claude Code 内运行常驻智能体。提供多项目会话编排、跨重启的持久任务状态、外部 watchdog 会话恢复、心跳例行任务、Discord/Telegram/iMessage 等聊天通道接入、自带 agent-browser、以及 raw/ 到 compiled/ 的知识库维护。运行依赖用户的 Claude 订阅，需 Claude Code 2.1.337+ 与 Bun 1.4.2+，支持 Linux/macOS/WSL2，可经 Docker Compose 部署。
+hermitd 是一个 Claude Code 插件，将 Claude Code Agent 变为常驻运行的服务：支持多项目会话编排、心跳例行任务、持久监视与重启后恢复，任务状态跨会话保留。通过 Discord、Telegram、iMessage 或自定义渠道交互，自带 agent-browser 浏览器并可接管。运行在用户自己的 Claude 订阅或 API key 上，支持自定义提示词、技能、插件、hooks 与 MCP 服务器，通过 tmux 本机运行或 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多项目编排与会话接续：可在 Claude 应用或 CLI 中接管同一会话
-- 心跳与例行任务在模型外执行预检，跳过时不消耗模型 token
-- 接入 Discord、Telegram、iMessage 或自定义通道，支持语音消息转写回复
-- 配置写入记录于脱敏审计账本，支持用量预算上限与暂停
+- 以 Claude Code 插件形式运行，不新增包装层
+- 心跳、例行任务与监视器支持主动跟进未完成工作
+- 连接 Discord/Telegram/iMessage/自定义渠道，支持 Remote Control 接管会话
+- 自带 agent-browser 浏览器，支持 Take over/Hand back
 
 ## 适用场景
 
-- 让智能体长期承担监控、例行任务和未完成工作的跟进
-- 通过聊天软件给团队内的智能体派活并接收进度
-- 本地无人值守运行需要会话恢复与看护的 agent
+- 让 Agent 长期维护研究、监控系统并跟进未完成任务
+- 通过聊天渠道给团队 Agent 分派任务并接收进度
+- 本地网络内操作数据库、SSH、LAN 设备等资源
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10: Run an **always-on Claude Code agent** on your own machine, for **you** or **your team**.
+> L8: # Always-on Claude Code agent, local, fully customizable.
 > L22: **It's Claude Code.** hermitd is a plugin for Claude Code, no new harness, no wrapper around Claude Code. You get a
+> L38: **Choose one installation method below.** Run it from the folder where you want your agent, empty or existing. Runs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d8514a88bf0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b8dae562501` · [字段定义](../../DATASET.md)*

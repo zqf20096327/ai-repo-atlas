@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HG-ha/Argusai) · [官网](https://argusai.sh) · 组织维护 · 中文 README
 
-**面向安全人员的 Agent 原生本地安全工作台**
+**给安全人员用的 Agent 原生安全工作台，覆盖审查、验证与逆向**
 
-由达瓦科技开源的跨平台安全工作台，把 AI Agent、浏览器、代理流量、扫描、逆向与证据管理放在同一本地工作区。用户把代码、HAR、JS 样本连同授权范围交给 Agent，由其组织工具推进分析、保存证据并复核修复。模型可使用自配置端点，也可经 ACP 接入本机已安装的 Codex、Cursor、Claude Code。GUI 与 CLI 共用内核，支持数十小时级单轮自主执行、持久小队、四类触发调度与 QQ/飞书/Telegram 等通讯渠道；逆向按需连接 JADX、Ghidra、Frida 等外部工具，限授权范围内使用。
+由达瓦科技开源的本地安全工作台，把 AI Agent、浏览器、代理流量、扫描任务与证据放在同一工作区，用于代码审查、Web 安全验证和逆向分析。Agent 自主组织工具推进长任务，支持数十小时级单轮执行、Cron/Webhook/文件变化触发的持续巡检、跨会话记忆检索、子 Agent 小队协作，并可通过 ACP 接入本机已安装的 Codex、Cursor、Claude Code 等外部 Agent。提供 GUI 桌面版与 CLI 版，GPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- GUI 与 CLI 共用内核，预编译包覆盖 Windows/Linux x64/ARM64 与 Apple Silicon
-- 经 ACP 接入本机 Codex、Cursor、Claude Code 等外部 Agent 并通过工具桥调用工作台能力
-- 数十小时级单轮自主执行与间隔/Cron/Webhook/文件变化四类触发调度
-- 支持 JS/WASM/APK/IPA/PE/ELF/HAR 的统一逆向工作台与证据归档
+- 支持数十小时级单轮自主执行，默认单轮紧急时限 7 天
+- 通过 ACP 接入本机已安装的 Codex、Cursor、Claude Code 等外部 Agent
+- 内置 MITM 代理、浏览器接管、JS/WASM/APK/ELF 等统一逆向工作台
+- QQ/飞书/Telegram 配对渠道，可在任意设备下达任务与接收报告
 
 ## 适用场景
 
-- 在授权范围内审查 AI 生成代码与应用中的漏洞并复核修复
-- 持续巡检资产暴露面变化并按基线主动报告
-- 通过手机 QQ/飞书/Telegram 等渠道下达任务、查看进度与接收报告
-- 在内网防护、应用验证与攻击溯源中组织证据与交付材料
+- 审查 AI 生成代码中的漏洞并复测修复结果
+- 对已授权目标做持续巡检与暴露面变化报告
+- 整合 HAR、JS 样本与代理流量做 Web 安全分析
+- 对 APK、PE、ELF 等样本进行逆向取证并归档证据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L22: ArgusAI 是由达瓦科技开源的 Agent 原生安全工作台，用于代码审查、Web 安全验证和逆向分析。它把 AI 助手、浏览器、代理流量、扫描任务和证据放在同一个本地工作区，帮助安全研究人员、开发者与防守团队检查 AI 生成代
-> L206: **模型端点与本地 Agent 都能驱动工作。** 可以使用自己配置的 AI 端点，也可以通过 ACP 接入已在本机安装、登录的 Codex、Cursor、Claude Code 等 Agent，让它们在 ArgusAI 内工作
+> L206: **模型端点与本地 Agent 都能驱动工作。** 可以使用自己配置的 AI 端点，也可以通过 ACP 接入已在本机安装、登录的 Codex、Cursor、Claude Code、Google Antigravity 等 Age
+> L220: ArgusAI 支持数十小时级的单轮自主执行。这里的“单轮”指一次用户任务内连续进行的多次模型与工具调用，不是单次 HTTP 或模型请求。运行时没有固定的模型/工具轮次上限，默认单轮紧急时限为 7 天，并保留进展检查、死循环检测
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d7b412eb0e26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `bc68670ea41d` · [字段定义](../../DATASET.md)*

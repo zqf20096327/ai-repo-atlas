@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/indigokarasu/finch) · [官网](https://github.com/indigokarasu/ocas-finch) · 个人维护
 
-**为 Hermes Agent 挖掘会话历史、自动改进技能与记忆的编排器**
+**AI agent 会话历史挖掘器：捕捉纠错与突破信号以自改进**
 
-OCAS Agent Suite 的组成部分，运行于 Hermes Agent runtime 之上：扫描会话 JSONL 记录，提取纠错、突破与行为模式等学习信号，将其转化为 MEMORY.md 更新与技能补丁；同时压缩 MEMORY.md（去重、重排、逐出、压缩）以维持字符上限。产出 OCAS Action Journals 与 DecisionRecords，低风险发现按日自动应用，其余排队供每周人工审阅。通过 hermes skills install 安装，提供 scan/work/compact/mine/dry-run 五个命令。
+OCAS 套件中的自我改进编排器：扫描会话转录以提取纠错、Always/Never 指令、突破与方法论等学习信号，并按类型分流——指令经 memory_guard.py 写入 MEMORY.md，技能补丁暂存待 ocas-fellow 审查，用户级信号写入 Chronicle。同时压缩 MEMORY.md 控制字符上限、跟踪进行中任务并扫描系统健康。仅观察与记录，不执行任务、不读取邮件/日历/Drive（3.3.0 起）。依赖 Hermes Agent 运行时。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OCAS Agent Suite 的组成部分，运行于 Hermes Agent runtime 之上：扫�
 
 ## 能力要点
 
-- 从会话 JSONL 挖掘纠错、突破与行为模式信号
-- MEMORY.md 压缩：去重、重排、逐出、压缩以维持字符上限
-- 发现按目标路由：规则入 MEMORY.md、方法生成技能补丁
-- 低风险发现每日自动应用，其余排队供每周审阅
+- 从会话转录挖掘纠错、指令、突破与方法论信号并自动分流
+- MEMORY.md 压缩以保持在字符上限内且不丢失指令
+- finch:track 记录项目/进行中任务/todos 到 tracker.json 与 tracker.md
+- finch:dry-run 全流程演练不写入任何内容
 
 ## 适用场景
 
-- 让 agent 从历史会话的纠错中自动沉淀规则与方法
-- 长期运行中防止 MEMORY.md 超出字符上限
-- 审阅系统自动产生的行为改进（dry-run 预览后再应用）
+- 让 agent 系统从历史会话中积累行为模式并减少人工记录
+- 控制 MEMORY.md 体积同时保留关键指令
+- 跟踪分散在会话、日志、看板中的进行中任务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ OCAS Agent Suite 的组成部分，运行于 Hermes Agent runtime 之上：扫�
 
 ## 证据(README 行号)
 
-> L20: - Mines session JSONL for learning signals (corrections, breakthroughs, patterns)
-> L38: Hermes Agent runtime. Reads session transcripts and MEMORY.md from the active profile.
+> L3:  Finch — OCAS self-improvement orchestrator
+> L9: Skills drift. Finch catches the drift: it scans session transcripts for corrections, directives, breakthroughs and m
+> L49: Hermes Agent runtime. Reads session transcripts, journals, logs and MEMORY.md from the active profile.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c4418d53599e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `226a27581af5` · [字段定义](../../DATASET.md)*

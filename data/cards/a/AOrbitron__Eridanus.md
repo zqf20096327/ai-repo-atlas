@@ -2,9 +2,9 @@
 
 ⭐ 226 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AOrbitron/Eridanus) · [官网](https://eridanus-doc.vercel.app) · 个人维护 · 中文 README
 
-**基于 OneBot 协议的多功能 QQ bot 兼 Python 开发框架**
+**QQ/OneBot 机器人开发者的多功能 bot Python 框架**
 
-基于 OneBot v11（并兼容 Milky 协议）的 Python bot 框架，功能调用机制以 LLM function calling 为核心构建，可接入 OpenAI API、Gemini API。支持接入 QQ（配合 LLOneBot 等 OneBot 实现），也可不接入 QQ 以纯 Live2D 桌宠模式运行；通过 Telegram Bot API 接入 Telegram，并提供 Android 悬浮窗助理 App。部署文档见项目文档站，另派生出 vits 语音合成服务端与 onebot v11 Python SDK 等子项目。
+基于 OneBot 协议（兼容 OneBot v11/Milky）的多功能 bot 与 Python 开发框架，以 LLM function calling 为核心构建功能调用机制。部署需配合协议端（签名服务），项目方提供闭源签名服务，账号需从项目群获取邀请码注册，每个签名网关账号可绑定 2 个 QQ。支持不接入 QQ 的纯 Live2d 桌宠模式。许可证为 CC BY-NC-SA 4.0，禁止商业用途。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
+- 基于 OneBot 协议的多功能 bot 兼 Python 开发框架
 - 以 LLM function calling 为核心的功能调用机制
-- 支持 OpenAI API 与 Gemini API 作为模型接入
-- OneBot v11/Milky 协议接入 QQ，另有纯 Live2D 桌宠模式
-- Telegram 接入与 Android 悬浮窗助理 App
+- 支持不接入 QQ 的纯 Live2d 桌宠模式
+- 提供配套签名服务及 Android 副驾驶、webui 等派生项目
 
 ## 适用场景
 
-- 搭建接入 QQ 的多功能聊天 bot
-- 不接入 QQ，将 bot 作为 Live2D 桌宠运行
-- 用 LLM function calling 驱动 bot 的功能调用
-- 同时管理 QQ 与 Telegram 两个平台的 bot
+- 搭建接入 QQ 的多功能聊天机器人
+- 基于 function calling 机制开发自定义 bot 功能
+- 将 Live2d 桌宠作为本地陪伴程序运行
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: _🎊 基于 OneBot 协议的多功能bot兼python开发框架 🎊_
-> L42:  │   QQ (OneBot v11)     │          │    Telegram Bot API    │
+> L25: 考虑到目前主要onebot实现(协议端)已全部停止维护，为确保项目正常使用，Eridanus提供闭源的**签名服务**。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `814276671127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `919b7138dc7e` · [字段定义](../../DATASET.md)*

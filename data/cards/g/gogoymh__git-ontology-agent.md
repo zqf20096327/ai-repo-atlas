@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
 
-**以 git 分支管理 agent 任务中途请求与合并的框架**
+**把每次请求做成 git 分支、用本体决定重做与合并的 agent 运行框架**
 
-一个 Python 实现的 agent 运行机制：把用户的每条新请求作为 git 分支（req/<n>），由决策模型判定其与进行中任务的关系（补充/更正/独立/取消/进度），本体以类型化 claim 记录工作状态并维护依赖图，从而只重做受影响的步骤；合并时按 claim 类型规则解决冲突，并依据 claim status 生成中途答案与最终答案。使用 git plumbing 提交、无 checkout。Python 3.9+，零第三方依赖，通过 MCP 与终端 UI 使用。
+面向 agent 开发者的框架：将用户请求映射为 git 分支（req/<n>），工作状态以类型化 claim 记录，配合本体追踪依赖图，判断新消息与进行中任务的关系（补充/更正/独立/取消/进度），只重做受影响的步骤；合并按 claim 类型规则解决冲突，并以状态决定中间回答措辞。用 git plumbing 操作提交，无需 checkout。Python 3.9+ 实现，声明零依赖，通过 MCP 与终端 UI 提供接口，需外接 LLM 与决策模型。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条请求一个 git 分支，claim 级三方合并替代行级冲突
-- 本体依赖图决定只重做受影响的 claim，不整体重来
-- 决策模型输出 k1-k5 中性键判定请求关系，置信度低于阈值时向用户追问
-- 中途/最终答案按 claim status 措辞，不把未定工作当作事实陈述
+- 每请求一个 git 分支，claim 级三向合并与类型化冲突规则
+- 依赖图驱动：变更只重做受影响的 claim，不从头开始
+- 中间/最终回答分离，按 claim status 决定表述
+- 声明零依赖，支持 MCP 接入与终端 UI
 
 ## 适用场景
 
-- 任务执行中追加约束或更正，希望只重做受影响的步骤
-- 任务进行中插入独立问题并即时得到回答
-- 需要追溯每个结果来自哪条请求的场景
+- 任务进行中追加约束，只重算受影响步骤而不推倒重来
+- 并行处理独立请求并各自合并返回结果
+- 需要追溯最终答案中每个结论来自哪条请求
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L22: Git lets the agent keep working on one branch while it handles a separate request on another. The ontology tracks d
 > L145: |#|Step|Engine|What happens|
-> L151: |5|Merge|git + decision model|claim-level merge into `main`; type rules first (②), anything left is asked in the f
+> L167: // what the agent sends the decision model (Typesafe Jev)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `64a92bf9c386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `284073a08347` · [字段定义](../../DATASET.md)*
