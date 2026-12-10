@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/OmniWeaving
 
-⭐ 810 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Tencent-Hunyuan/OmniWeaving) · [官网](https://omniweaving.github.io/) · 组织维护 · 中文 README
+⭐ 809 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Tencent-Hunyuan/OmniWeaving) · [官网](https://omniweaving.github.io/) · 组织维护 · 中文 README
 
 **腾讯混元开源的统一视频生成模型：多图/视频自由组合与推理生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/OmniWeaving 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-09"]
+    title "Tencent-Hunyuan/OmniWeaving 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 806 --> 811
-    line [807, 808, 807, 808, 809, 810]
+    line [807, 808, 807, 808, 809, 810, 809]
 ```
 
-2026-11-10 807 → 2026-12-09 810（+3）
+2026-11-11 807 → 2026-12-10 809（+2）
 
 
 ---

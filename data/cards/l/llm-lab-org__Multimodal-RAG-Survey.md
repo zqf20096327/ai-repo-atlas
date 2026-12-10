@@ -1,6 +1,6 @@
 # llm-lab-org/Multimodal-RAG-Survey
 
-⭐ 544 · 推送 2026-11-19 · [GitHub](https://github.com/llm-lab-org/Multimodal-RAG-Survey) · [官网](https://arxiv.org/abs/2502.08826) · 组织维护
+⭐ 543 · 推送 2026-11-19 · [GitHub](https://github.com/llm-lab-org/Multimodal-RAG-Survey) · [官网](https://arxiv.org/abs/2502.08826) · 组织维护
 
 **多模态 RAG 论文与数据集策展清单，服务研究人员**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "llm-lab-org/Multimodal-RAG-Survey 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10"]
     y-axis "stars" 542 --> 547
-    line [545, 546, 545, 544, 543, 544, 544]
+    line [545, 546, 545, 544, 543, 544, 543]
 ```
 
-2026-11-10 545 → 2026-12-09 544（-1）
+2026-11-11 545 → 2026-12-10 543（-2）
 
 
 ---

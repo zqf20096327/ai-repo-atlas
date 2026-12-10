@@ -1,6 +1,6 @@
 # Mphong-4210/VietTrans-model
 
-⭐ 7 · 推送 2026-12-03 · [GitHub](https://github.com/Mphong-4210/VietTrans-model) · [官网](https://www.viettrans.info/) · 个人维护
+⭐ 9 · 推送 2026-12-03 · [GitHub](https://github.com/Mphong-4210/VietTrans-model) · [官网](https://www.viettrans.info/) · 个人维护
 
 **黑傣语到越南语的深度学习机器翻译模型项目**
 
@@ -45,12 +45,12 @@ VietTrans 是一个面向低资源语言黑傣语（Tai Dam，泰越文字）到
 ```mermaid
 xychart-beta
     title "Mphong-4210/VietTrans-model 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-12-06 7 → 2026-12-09 7（+0）
+2026-12-06 7 → 2026-12-10 9（+2）
 
 
 ---

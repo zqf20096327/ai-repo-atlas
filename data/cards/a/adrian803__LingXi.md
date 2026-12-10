@@ -1,6 +1,6 @@
 # adrian803/LingXi
 
-⭐ 42 · Python · GPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/adrian803/LingXi) · 个人维护 · 中文 README
+⭐ 43 · Python · GPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/adrian803/LingXi) · 个人维护 · 中文 README
 
 **源自腾讯安全 Hackathon 的 LLM 多 Agent CTF/渗透测试框架**
 
@@ -45,12 +45,12 @@ LLM 驱动的自主渗透测试 Agent 框架，围绕拉题、侦察、工具执
 ```mermaid
 xychart-beta
     title "adrian803/LingXi 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 39 --> 43
-    line [41, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 39 --> 44
+    line [41, 40, 41, 42, 43]
 ```
 
-2026-11-10 41 → 2026-12-09 42（+1）
+2026-11-11 41 → 2026-12-10 43（+2）
 
 
 ---

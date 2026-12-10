@@ -1,6 +1,6 @@
 # crusoecloud/crusoe-developer-hub
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/crusoecloud/crusoe-developer-hub) · [官网](https://discord.gg/tRKs5bMyry) · 组织维护
+⭐ 37 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/crusoecloud/crusoe-developer-hub) · [官网](https://discord.gg/tRKs5bMyry) · 组织维护
 
 **在 Crusoe Cloud 上构建 AI 应用的开发者内容中心**
 
@@ -47,12 +47,12 @@ Crusoe Developer Hub 是面向在 Crusoe Cloud 上开发 AI 应用与基础设�
 ```mermaid
 xychart-beta
     title "crusoecloud/crusoe-developer-hub 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 12 --> 33
-    line [13, 18, 19, 20, 21, 22, 32, 32]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 11 --> 39
+    line [13, 18, 19, 20, 21, 22, 32, 37]
 ```
 
-2026-11-10 13 → 2026-12-09 32（+19）
+2026-11-11 13 → 2026-12-10 37（+24）
 
 
 ---

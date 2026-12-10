@@ -1,6 +1,6 @@
 # evllabs/JGAAP
 
-⭐ 289 · Java · 推送 2026-03-18 · [GitHub](https://github.com/evllabs/JGAAP) · [官网](http://www.evllabs.com) · 组织维护
+⭐ 288 · Java · 推送 2026-03-18 · [GitHub](https://github.com/evllabs/JGAAP) · [官网](http://www.evllabs.com) · 组织维护
 
 **面向非专家的文本作者归属分析工具**
 
@@ -45,12 +45,12 @@ Java 图形化作者归属（Authorship Attribution）程序，让非专家用�
 ```mermaid
 xychart-beta
     title "evllabs/JGAAP 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 287 --> 290
-    line [288, 289, 289]
+    line [288, 289, 288]
 ```
 
-2026-11-10 288 → 2026-12-09 289（+1）
+2026-11-11 288 → 2026-12-10 288（+0）
 
 
 ---

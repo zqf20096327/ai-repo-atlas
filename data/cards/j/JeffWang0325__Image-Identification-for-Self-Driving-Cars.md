@@ -1,6 +1,6 @@
 # JeffWang0325/Image-Identification-for-Self-Driving-Cars
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/JeffWang0325/Image-Identification-for-Self-Driving-Cars) · 个人维护 · 中文 README
+⭐ 51 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/JeffWang0325/Image-Identification-for-Self-Driving-Cars) · 个人维护 · 中文 README
 
 **自动驾驶影像识别桌面应用：YOLOv5 检测加红绿灯/标志分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JeffWang0325/Image-Identification-for-Self-Driving-Cars 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 50 --> 53
+    line [52, 51]
 ```
 
-2026-11-10 52 → 2026-12-09 52（+0）
+2026-11-11 52 → 2026-12-10 51（-1）
 
 
 ---

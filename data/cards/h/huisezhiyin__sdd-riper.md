@@ -1,6 +1,6 @@
 # huisezhiyin/sdd-riper
 
-⭐ 342 · Python · 推送 2026-11-29 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护 · 中文 README
+⭐ 343 · Python · 推送 2026-11-29 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护 · 中文 README
 
 **面向 agentic coding 的轻量控制框架：人掌舵、模型推进、留存证据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huisezhiyin/sdd-riper 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-30", "2026-12-10"]
     y-axis "stars" 341 --> 344
-    line [342, 343, 342, 342]
+    line [342, 343, 342, 343]
 ```
 
-2026-11-10 342 → 2026-12-09 342（+0）
+2026-11-11 342 → 2026-12-10 343（+1）
 
 
 ---

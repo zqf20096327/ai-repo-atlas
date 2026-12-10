@@ -1,6 +1,6 @@
 # MintCoderpro/mintigate-demo
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MintCoderpro/mintigate-demo) · [官网](https://mintigate.com) · 组织维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MintCoderpro/mintigate-demo) · [官网](https://mintigate.com) · 组织维护
 
 **离线 CLI 演示：展示 agent 变更范围、审批边界与审计记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MintCoderpro/mintigate-demo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 3（+0）
 
 
 ---

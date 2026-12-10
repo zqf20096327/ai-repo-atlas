@@ -1,6 +1,6 @@
 # vstorm-co/subagents-pydantic-ai
 
-⭐ 63 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vstorm-co/subagents-pydantic-ai) · [官网](https://vstorm-co.github.io/subagents-pydantic-ai/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vstorm-co/subagents-pydantic-ai) · [官网](https://vstorm-co.github.io/subagents-pydantic-ai/) · 组织维护
 
 **给开发者的 Pydantic AI 多智能体委派框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vstorm-co/subagents-pydantic-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-11-10 62 → 2026-12-09 63（+1）
+2026-11-11 62 → 2026-12-10 64（+2）
 
 
 ---

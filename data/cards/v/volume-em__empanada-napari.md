@@ -1,6 +1,6 @@
 # volume-em/empanada-napari
 
-⭐ 39 · Python · BSD-3-Clause · 推送 2026-11-06 · [GitHub](https://github.com/volume-em/empanada-napari) · [官网](https://empanada.readthedocs.io/en/latest/empanada-napari.html) · 组织维护
+⭐ 40 · Python · BSD-3-Clause · 推送 2026-11-06 · [GitHub](https://github.com/volume-em/empanada-napari) · [官网](https://empanada.readthedocs.io/en/latest/empanada-napari.html) · 组织维护
 
 **napari 插件：电镜图像 2D/3D 全景分割**
 
@@ -46,12 +46,12 @@ empanada-napari 是一个 napari 插件，用于对细胞 2D/3D 电子显微镜�
 ```mermaid
 xychart-beta
     title "volume-em/empanada-napari 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-10 38 → 2026-12-09 39（+1）
+2026-11-11 38 → 2026-12-10 40（+2）
 
 
 ---

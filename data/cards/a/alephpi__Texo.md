@@ -1,6 +1,6 @@
 # alephpi/Texo
 
-⭐ 921 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/alephpi/Texo) · [官网](https://texocr.netlify.app/) · 个人维护 · 中文 README
+⭐ 923 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/alephpi/Texo) · [官网](https://texocr.netlify.app/) · 个人维护 · 中文 README
 
 **20M 参数的 LaTeX 公式 OCR 模型，可在浏览器运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alephpi/Texo 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 918 --> 922
-    line [919, 920, 919, 920, 919, 920, 921]
+    title "alephpi/Texo 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 918 --> 924
+    line [919, 920, 919, 920, 919, 920, 921, 923]
 ```
 
-2026-11-10 919 → 2026-12-09 921（+2）
+2026-11-11 919 → 2026-12-10 923（+4）
 
 
 ---

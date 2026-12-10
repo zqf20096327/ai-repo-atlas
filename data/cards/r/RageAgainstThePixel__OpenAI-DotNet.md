@@ -1,6 +1,6 @@
 # RageAgainstThePixel/OpenAI-DotNet
 
-⭐ 755 · C# · MIT · 推送 2026-01-24 · [GitHub](https://github.com/RageAgainstThePixel/OpenAI-DotNet) · [官网](https://openai.com) · 个人维护
+⭐ 756 · C# · MIT · 推送 2026-01-24 · [GitHub](https://github.com/RageAgainstThePixel/OpenAI-DotNet) · [官网](https://openai.com) · 个人维护
 
 **面向 .NET 开发者的 OpenAI REST API 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RageAgainstThePixel/OpenAI-DotNet 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-02", "2026-12-10"]
     y-axis "stars" 754 --> 758
-    line [757, 756, 755, 755]
+    line [757, 756, 755, 756]
 ```
 
-2026-11-10 757 → 2026-12-09 755（-2）
+2026-11-11 757 → 2026-12-10 756（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hazelcaffe/sekai
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/hazelcaffe/sekai) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/hazelcaffe/sekai) · 个人维护
 
 **自托管多 AI agent 团队服务器：为个人与小组提供可管理记忆的群聊机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hazelcaffe/sekai 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-12-09 4（+1）
+2026-11-27 3 → 2026-12-10 4（+1）
 
 
 ---

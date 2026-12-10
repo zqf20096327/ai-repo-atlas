@@ -1,6 +1,6 @@
 # ptsilivis/autonomousguy
 
-⭐ 42 · HTML · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ptsilivis/autonomousguy) · [官网](https://panostsilivis.com/autonomousguy/) · 个人维护
+⭐ 43 · HTML · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ptsilivis/autonomousguy) · [官网](https://panostsilivis.com/autonomousguy/) · 个人维护
 
 **面向汽车嵌入式工程师的 AI 技能集（AUTOSAR/MISRA/ISO 26262）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ptsilivis/autonomousguy 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 37 --> 43
-    line [38, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 37 --> 44
+    line [38, 40, 41, 42, 43]
 ```
 
-2026-11-10 38 → 2026-12-09 42（+4）
+2026-11-11 38 → 2026-12-10 43（+5）
 
 
 ---

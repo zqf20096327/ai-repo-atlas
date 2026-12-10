@@ -1,6 +1,6 @@
 # metorial/metorial-platform
 
-⭐ 223 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/metorial/metorial-platform) · [官网](https://metorial.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的开源 MCP 集成平台，一次函数调用接入数千工具**
 
@@ -11,7 +11,7 @@ Metorial Platform 是基于 Model Context Protocol（MCP）的开源集成平台
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

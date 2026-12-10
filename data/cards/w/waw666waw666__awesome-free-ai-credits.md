@@ -1,6 +1,6 @@
 # waw666waw666/awesome-free-ai-credits
 
-⭐ 19 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
+⭐ 21 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
 
 **给 AI 应用接免费搜索/语音/抓取 API 的实测额度清单**
 
@@ -41,6 +41,18 @@
 > L13: ## 这是什么
 > L17: 很多 AI 和智能体本身不会联网：问它今天的新闻、最新的文档、某个报错的新解法，它都答不上来。这个清单把能给它们补上搜索能力的 API 集中到一处——搜索、抓网页正文、做嵌入/重排——每家写清免费额度、领取步骤和实测踩过的坑，全部
 > L25: **收录标准**：免费、不绑卡、亲手实测到账。没验过的传闻不收，抄来的名单不收。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waw666waw666/awesome-free-ai-credits 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
+```
+
+2026-12-09 19 → 2026-12-10 21（+2）
 
 
 ---

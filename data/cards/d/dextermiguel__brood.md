@@ -1,6 +1,6 @@
 # dextermiguel/brood
 
-⭐ 5 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
+⭐ 5 · Elixir · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
 **Elixir/OTP 守护进程上运行的多 agent 编码集群调度框架**
 
@@ -40,6 +40,18 @@
 
 > L9: **A swarm of durable coding agents on one Elixir/OTP daemon.**
 > L25: Brood is a local, code-mode coding harness. One daemon supervises a **brood** of named agent lanes — an orchestrato
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dextermiguel/brood 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
 
 
 ---

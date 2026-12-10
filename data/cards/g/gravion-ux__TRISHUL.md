@@ -1,6 +1,6 @@
 # gravion-ux/TRISHUL
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/gravion-ux/TRISHUL) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gravion-ux/TRISHUL) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向授权安全测试者的 AI 驱动漏洞扫描平台**
 
@@ -46,12 +46,12 @@ TRISHUL 是一个授权范围内的 AI 安全测试平台，按 Recon→Scan→F
 ```mermaid
 xychart-beta
     title "gravion-ux/TRISHUL 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-22 3 → 2026-12-09 4（+1）
+2026-11-22 3 → 2026-12-10 4（+1）
 
 
 ---

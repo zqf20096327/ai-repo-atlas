@@ -1,6 +1,6 @@
 # sepivip/SeekerClaw
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
+⭐ 322 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
 
 **把 Android 手机变成 24/7 个人 AI agent 的应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sepivip/SeekerClaw 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 319 --> 325
-    line [320, 321, 322, 323, 324, 322, 323, 322, 322]
+    title "sepivip/SeekerClaw 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 320 --> 325
+    line [321, 322, 323, 324, 322, 323, 322, 322]
 ```
 
-2026-11-10 320 → 2026-12-09 322（+2）
+2026-11-11 321 → 2026-12-10 322（+1）
 
 
 ---

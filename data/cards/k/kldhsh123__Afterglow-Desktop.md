@@ -1,6 +1,6 @@
 # kldhsh123/Afterglow-Desktop
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/kldhsh123/Afterglow-Desktop) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于真实聊天记录构建 RAG 记忆的本地 AI 陪伴桌面端**
 
@@ -11,7 +11,7 @@ Afterglow 的 Windows 桌面客户端，为本地托管的 AI 陪伴应用提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

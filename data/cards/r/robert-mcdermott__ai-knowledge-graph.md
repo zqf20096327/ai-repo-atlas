@@ -1,6 +1,6 @@
 # robert-mcdermott/ai-knowledge-graph
 
-⭐ 3,145 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/robert-mcdermott/ai-knowledge-graph) · [官网](https://robert-mcdermott.medium.com/from-unstructured-text-to-interactive-knowledge-graphs-using-llms-dd02a1f71cd6) · 个人维护
+⭐ 3,146 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/robert-mcdermott/ai-knowledge-graph) · [官网](https://robert-mcdermott.medium.com/from-unstructured-text-to-interactive-knowledge-graphs-using-llms-dd02a1f71cd6) · 个人维护
 
 **把文档转成可探索、问答、修订的知识图谱的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robert-mcdermott/ai-knowledge-graph 星数(近 16 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 3136 --> 3147
-    line [3137, 3138, 3137, 3138, 3139, 3141, 3142, 3143, 3144, 3146, 3145, 3144, 3145, 3144, 3145, 3145]
+    line [3137, 3138, 3137, 3138, 3139, 3141, 3142, 3143, 3144, 3146, 3145, 3144, 3145, 3144, 3145, 3146]
 ```
 
-2026-11-10 3,137 → 2026-12-09 3,145（+8）
+2026-11-11 3,137 → 2026-12-10 3,146（+9）
 
 
 ---

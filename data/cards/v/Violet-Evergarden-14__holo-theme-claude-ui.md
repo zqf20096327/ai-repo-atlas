@@ -1,6 +1,6 @@
 # Violet-Evergarden-14/holo-theme-claude-ui
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Violet-Evergarden-14/holo-theme-claude-ui) · [官网](https://github.com/Violet-Evergarden-14/holo-theme-claude-ui) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Violet-Evergarden-14/holo-theme-claude-ui) · [官网](https://github.com/Violet-Evergarden-14/holo-theme-claude-ui) · 个人维护 · 中文 README
 
 **赫萝主题的 Claude Code Windows 桌面客户端外壳**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Violet-Evergarden-14/holo-theme-claude-ui 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-10 3（+0）
 
 
 ---

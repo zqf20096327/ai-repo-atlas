@@ -1,6 +1,6 @@
 # ShawnLi-code/OfferRouter
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ShawnLi-code/OfferRouter) · [官网](https://shawnli-code.github.io/offerrouter-site/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ShawnLi-code/OfferRouter) · [官网](https://shawnli-code.github.io/offerrouter-site/) · 个人维护 · 中文 README
 
 **求职者本地优先的 AI 选岗、企业背调与多平台投递桌面工作台**
 
@@ -41,6 +41,18 @@
 > L5: **本地优先的 AI 求职选岗、真实企业背调与多平台投递协同桌面应用**
 > L69: - **8+ 大模型接口预设**：开箱内置 DeepSeek、硅基流动、智谱 BigModel、通义千问、Moonshot Kimi、OpenAI、Ollama 本地模型与自定义 OpenAI-Compatible 接口；**不填
 > L75: OfferRouter 坚持 **Local-First（本地优先）** 架构原则：所有岗位池、企业背调缓存、个人简历、聊天快照与 LLM API Key 均仅保存在你的本地 SQLite 数据库中，前端与 Rust 后端完全通过
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShawnLi-code/OfferRouter 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
 
 
 ---

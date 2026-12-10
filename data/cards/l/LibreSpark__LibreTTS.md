@@ -1,6 +1,6 @@
 # LibreSpark/LibreTTS
 
-⭐ 394 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/LibreSpark/LibreTTS) · [官网](https://LibreTTS.is-an.org) · 个人维护 · 中文 README
+⭐ 395 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/LibreSpark/LibreTTS) · [官网](https://LibreTTS.is-an.org) · 个人维护 · 中文 README
 
 **在线文本转语音 Web 前端，聚合 Edge/OpenAI 等多种 TTS 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LibreSpark/LibreTTS 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 388 --> 395
-    line [389, 390, 391, 392, 393, 394, 394]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 388 --> 396
+    line [389, 390, 391, 392, 393, 394, 395]
 ```
 
-2026-11-10 389 → 2026-12-09 394（+5）
+2026-11-11 389 → 2026-12-10 395（+6）
 
 
 ---

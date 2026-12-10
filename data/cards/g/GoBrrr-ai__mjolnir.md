@@ -1,6 +1,6 @@
 # GoBrrr-ai/mjolnir
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/GoBrrr-ai/mjolnir) · [官网](https://gobrrr-ai.github.io/mjolnir/) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/GoBrrr-ai/mjolnir) · [官网](https://gobrrr-ai.github.io/mjolnir/) · 组织维护
 
 **为边缘 GPU 提供 LLM 推理加速的解码内核与调优 vLLM 镜像**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GoBrrr-ai/mjolnir 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 11 --> 24
-    line [12, 13, 14, 16, 17, 18, 19, 20, 21, 23]
+    title "GoBrrr-ai/mjolnir 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 27
+    line [12, 13, 14, 16, 17, 18, 19, 20, 21, 23, 26]
 ```
 
-2026-11-10 12 → 2026-12-09 23（+11）
+2026-11-11 12 → 2026-12-10 26（+14）
 
 
 ---

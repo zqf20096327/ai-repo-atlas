@@ -45,12 +45,12 @@ Delft Mercurians 战队的 RoboCup SSL 框架，核心用 Rust 编写，覆盖�
 ```mermaid
 xychart-beta
     title "DelftMercurians/Dies 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

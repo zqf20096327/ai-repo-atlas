@@ -1,6 +1,6 @@
 # farshadfazeli/ai-agent-structure-guide
 
-⭐ 6 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/farshadfazeli/ai-agent-structure-guide) · [官网](https://farshadfazeli.github.io/ai-agent-structure-guide/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **FA/EN 双语 AI Agent 项目结构交互式学习指南**
 

@@ -1,6 +1,6 @@
 # datalayer/earthdata-mcp-server
 
-⭐ 27 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/datalayer/earthdata-mcp-server) · [官网](https://datalayer.earth) · 组织维护
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/datalayer/earthdata-mcp-server) · [官网](https://datalayer.earth) · 组织维护
 
 **面向 NASA Earthdata 的 MCP 服务器：为 AI 客户端提供数据检索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datalayer/earthdata-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-10 27 → 2026-12-09 27（+0）
+2026-11-11 27 → 2026-12-10 28（+1）
 
 
 ---

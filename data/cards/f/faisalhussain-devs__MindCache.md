@@ -1,6 +1,6 @@
 # faisalhussain-devs/MindCache
 
-⭐ 20 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/faisalhussain-devs/MindCache) · [官网](https://medium.com/@faisaliitian/building-mindcache-designing-an-agentic-memory-system-for-long-term-ai-7359e0cf6e2a?sharedUserId=faisaliitian) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/faisalhussain-devs/MindCache) · [官网](https://medium.com/@faisaliitian/building-mindcache-designing-an-agentic-memory-system-for-long-term-ai-7359e0cf6e2a?sharedUserId=faisaliitian) · 个人维护
 
 **面向 LLM agent 的开源长期记忆引擎**
 
@@ -45,12 +45,12 @@ MindCache 是为 LLM agent 提供长期记忆的 Python 库：将对话转化为
 ```mermaid
 xychart-beta
     title "faisalhussain-devs/MindCache 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ashfaaq98/awesome-genai-cyberhub
 
-⭐ 70 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) · 个人维护
+⭐ 70 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) · 个人维护
 
 **面向安全从业者的 LLM 网络安全资源清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ashfaaq98/awesome-genai-cyberhub 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 65 --> 71
-    line [66, 67, 68, 69, 70, 70]
+    title "Ashfaaq98/awesome-genai-cyberhub 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 66 --> 71
+    line [67, 68, 69, 70, 70]
 ```
 
-2026-11-10 66 → 2026-12-09 70（+4）
+2026-11-11 67 → 2026-12-10 70（+3）
 
 
 ---

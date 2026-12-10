@@ -1,6 +1,6 @@
 # yululiangcmr222-del/long
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yululiangcmr222-del/long) · [官网](https://yululiangcmr222-del.github.io/long/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yululiangcmr222-del/long) · [官网](https://yululiangcmr222-del.github.io/long/) · 个人维护 · 中文 README
 
 **本地优先的编程 agent，接 OpenAI 兼容模型做文件编辑与 Bash 执行**
 
@@ -46,12 +46,12 @@ Long 是一个运行在用户本机的 TypeScript 编码 agent，提供终端 CL
 ```mermaid
 xychart-beta
     title "yululiangcmr222-del/long 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-03 7 → 2026-12-09 7（+0）
+2026-12-03 7 → 2026-12-10 7（+0）
 
 
 ---

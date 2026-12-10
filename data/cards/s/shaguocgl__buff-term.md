@@ -1,6 +1,6 @@
 # shaguocgl/buff-term
 
-⭐ 24 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
+⭐ 26 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
 
 **带 AI Agent 与 MCP 服务器能力的桌面 SSH 运维工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shaguocgl/buff-term 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 19 --> 27
+    line [20, 21, 22, 23, 24, 26]
 ```
 
-2026-11-10 20 → 2026-12-09 24（+4）
+2026-11-11 20 → 2026-12-10 26（+6）
 
 
 ---

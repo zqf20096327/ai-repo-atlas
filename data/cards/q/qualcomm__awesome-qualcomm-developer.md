@@ -1,6 +1,6 @@
 # qualcomm/awesome-qualcomm-developer
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qualcomm/awesome-qualcomm-developer) · [官网](https://qualcomm.github.io/awesome-qualcomm-developer/) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/qualcomm/awesome-qualcomm-developer) · [官网](https://qualcomm.github.io/awesome-qualcomm-developer/) · 组织维护
 
 **面向开发者的 Qualcomm 平台开源项目目录清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "qualcomm/awesome-qualcomm-developer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

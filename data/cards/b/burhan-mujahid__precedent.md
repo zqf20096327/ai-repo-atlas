@@ -1,6 +1,6 @@
 # burhan-mujahid/precedent
 
-⭐ 3 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/burhan-mujahid/precedent) · [官网](https://burhan-mujahid.github.io/precedent/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/burhan-mujahid/precedent) · [官网](https://burhan-mujahid.github.io/precedent/) · 个人维护
 
 **从团队聊天记录挖掘规则供 AI agent 遵循的治理层**
 
@@ -45,12 +45,12 @@ Precedent 从团队的 WhatsApp/Slack 导出或 JSONL 中挖掘问答线索并�
 ```mermaid
 xychart-beta
     title "burhan-mujahid/precedent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 3（+0）
 
 
 ---

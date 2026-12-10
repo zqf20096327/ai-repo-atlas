@@ -1,6 +1,6 @@
 # xemantic/golem-xiv
 
-⭐ 25 · Kotlin · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/xemantic/golem-xiv) · [官网](https://xemantic.com/golem-xiv/) · 个人维护
+⭐ 26 · Kotlin · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/xemantic/golem-xiv) · [官网](https://xemantic.com/golem-xiv/) · 个人维护
 
 **自主执行知识工作的元认知 AI 系统，基于知识图谱记忆**
 
@@ -46,12 +46,12 @@ Golem XIV 是一个自主运行知识工作的元认知 AI 系统，通过持久
 ```mermaid
 xychart-beta
     title "xemantic/golem-xiv 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-26", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-26 25 → 2026-12-09 25（+0）
+2026-11-26 25 → 2026-12-10 26（+1）
 
 
 ---

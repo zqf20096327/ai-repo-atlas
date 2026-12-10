@@ -1,6 +1,6 @@
 # markl-a/My-AI-Learning-Notes
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-08-12 · [GitHub](https://github.com/markl-a/My-AI-Learning-Notes) · 个人维护 · 中文 README
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-08-12 · [GitHub](https://github.com/markl-a/My-AI-Learning-Notes) · 个人维护 · 中文 README
 
 **繁中 AI 工程師學習路徑與面試準備知識庫（22 主題）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "markl-a/My-AI-Learning-Notes 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-10 26 → 2026-12-09 27（+1）
+2026-11-11 26 → 2026-12-10 28（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # inceptionstack/lowkey
 
-⭐ 75 · Shell · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
+⭐ 76 · Shell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
 **把多种自托管 AI 编程 Agent 一键部署到 AWS 的安装器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inceptionstack/lowkey 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76]
 ```
 
-2026-11-10 74 → 2026-12-09 75（+1）
+2026-11-11 74 → 2026-12-10 76（+2）
 
 
 ---

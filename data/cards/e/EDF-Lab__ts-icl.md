@@ -1,6 +1,6 @@
 # EDF-Lab/ts-icl
 
-⭐ 132 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/EDF-Lab/ts-icl) · [官网](https://edf-lab.github.io/ts-icl/) · 组织维护
+⭐ 138 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EDF-Lab/ts-icl) · [官网](https://edf-lab.github.io/ts-icl/) · 组织维护
 
 **时间序列基础模型：零样本预测/插补/分类的 Python 库**
 
@@ -46,12 +46,12 @@ TS-ICL 是一个连续概率型时间序列基础模型库，通过上下文学�
 ```mermaid
 xychart-beta
     title "EDF-Lab/ts-icl 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 132, 132]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 129 --> 139
+    line [130, 131, 132, 138]
 ```
 
-2026-11-10 130 → 2026-12-09 132（+2）
+2026-11-11 130 → 2026-12-10 138（+8）
 
 
 ---

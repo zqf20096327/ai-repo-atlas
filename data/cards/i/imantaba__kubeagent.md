@@ -1,6 +1,6 @@
 # imantaba/kubeagent
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/imantaba/kubeagent) · [官网](https://k8sproject.top) · 个人维护
+⭐ 32 · Go · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/imantaba/kubeagent) · [官网](https://k8sproject.top) · 个人维护
 
 **只读 Kubernetes 故障诊断 CLI：解释 Pod 为什么坏及根因**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imantaba/kubeagent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-10 30 → 2026-12-09 31（+1）
+2026-11-11 30 → 2026-12-10 32（+2）
 
 
 ---

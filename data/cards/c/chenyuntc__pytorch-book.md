@@ -1,6 +1,6 @@
 # chenyuntc/pytorch-book
 
-⭐ 12,847 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
+⭐ 12,849 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
 
 **PyTorch 中文入门教程与实战项目代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chenyuntc/pytorch-book 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 12846 --> 12849
-    line [12847, 12848, 12847, 12847]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 12846 --> 12850
+    line [12847, 12848, 12847, 12849]
 ```
 
-2026-12-05 12,847 → 2026-12-09 12,847（+0）
+2026-12-05 12,847 → 2026-12-10 12,849（+2）
 
 
 ---

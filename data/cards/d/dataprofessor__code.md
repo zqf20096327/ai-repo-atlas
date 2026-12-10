@@ -1,6 +1,6 @@
 # dataprofessor/code
 
-⭐ 1,057 · Jupyter Notebook · 推送 2026-01-10 · [GitHub](https://github.com/dataprofessor/code) · [官网](http://youtube.com/dataprofessor) · 组织维护
+⭐ 1,058 · Jupyter Notebook · 推送 2026-01-10 · [GitHub](https://github.com/dataprofessor/code) · [官网](http://youtube.com/dataprofessor) · 组织维护
 
 **Data Professor 频道 R/Python 数据科学教程代码合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dataprofessor/code 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 1053 --> 1058
-    line [1054, 1055, 1056, 1055, 1056, 1057, 1057]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 1053 --> 1059
+    line [1054, 1055, 1056, 1055, 1056, 1057, 1058]
 ```
 
-2026-11-10 1,054 → 2026-12-09 1,057（+3）
+2026-11-11 1,054 → 2026-12-10 1,058（+4）
 
 
 ---

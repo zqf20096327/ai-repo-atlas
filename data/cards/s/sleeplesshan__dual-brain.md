@@ -1,6 +1,6 @@
 # sleeplesshan/dual-brain
 
-⭐ 159 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/sleeplesshan/dual-brain) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/sleeplesshan/dual-brain) · 个人维护
 
 **为 AI 编程助手提供左右脑互补审查与项目记忆的技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleeplesshan/dual-brain 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 147 --> 160
-    line [148, 154, 155, 156, 157, 158, 159, 159]
+    title "sleeplesshan/dual-brain 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 153 --> 160
+    line [154, 155, 156, 157, 158, 159, 158]
 ```
 
-2026-11-10 148 → 2026-12-09 159（+11）
+2026-11-11 154 → 2026-12-10 158（+4）
 
 
 ---

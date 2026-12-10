@@ -1,6 +1,6 @@
 # coval-ai/benchmarks
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
 
 **语音 AI 的可复现基准测试：测 TTS/STT/S2S 延迟与准确率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coval-ai/benchmarks 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 107]
 ```
 
-2026-11-10 105 → 2026-12-09 106（+1）
+2026-11-11 105 → 2026-12-10 107（+2）
 
 
 ---

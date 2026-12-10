@@ -1,6 +1,6 @@
 # TheDesignFounder/DreamLayer-Eval
 
-⭐ 412 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/TheDesignFounder/DreamLayer-Eval) · [官网](https://dreamlayer.io/opensource) · 组织维护
+⭐ 411 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/TheDesignFounder/DreamLayer-Eval) · [官网](https://dreamlayer.io/opensource) · 组织维护
 
 **图像/视频扩散模型评测工作台：可复现实验与指标审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheDesignFounder/DreamLayer-Eval 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 411 --> 414
-    line [412, 413, 412, 412]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 410 --> 414
+    line [412, 413, 412, 411]
 ```
 
-2026-11-10 412 → 2026-12-09 412（+0）
+2026-11-11 412 → 2026-12-10 411（-1）
 
 
 ---

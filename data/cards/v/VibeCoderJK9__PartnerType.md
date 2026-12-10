@@ -1,6 +1,6 @@
 # VibeCoderJK9/PartnerType
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
 
 **自托管的开源 PRM：渠道伙伴管理配本地 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VibeCoderJK9/PartnerType 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-10 4（+1）
 
 
 ---

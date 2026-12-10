@@ -1,6 +1,6 @@
 # electric-capital/quest
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
 
 **面向非工程师的自托管隐私优先 AI Agent 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "electric-capital/quest 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 83 --> 88
-    line [84, 85, 86, 87, 87]
+    title "electric-capital/quest 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87, 86]
 ```
 
-2026-11-10 84 → 2026-12-09 87（+3）
+2026-11-11 85 → 2026-12-10 86（+1）
 
 
 ---

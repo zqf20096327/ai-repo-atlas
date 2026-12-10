@@ -1,6 +1,6 @@
 # Nicolepcx/transformers-the-definitive-guide
 
-⭐ 487 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Nicolepcx/transformers-the-definitive-guide) · 个人维护
+⭐ 486 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Nicolepcx/transformers-the-definitive-guide) · 个人维护
 
 **《Transformers: The Definitive Guide》一书配套代码仓库**
 
@@ -44,13 +44,13 @@ O'Reilly 图书 Transformers - The Definitive Guide 的官方配套代码库：�
 
 ```mermaid
 xychart-beta
-    title "Nicolepcx/transformers-the-definitive-guide 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09"]
+    title "Nicolepcx/transformers-the-definitive-guide 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 478 --> 488
-    line [479, 480, 482, 483, 484, 486, 487]
+    line [479, 480, 482, 483, 484, 486, 487, 486]
 ```
 
-2026-11-10 479 → 2026-12-09 487（+8）
+2026-11-11 479 → 2026-12-10 486（+7）
 
 
 ---

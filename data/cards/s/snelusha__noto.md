@@ -1,6 +1,6 @@
 # snelusha/noto
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/snelusha/noto) · [官网](https://noto.snelusha.dev) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/snelusha/noto) · [官网](https://noto.snelusha.dev) · 个人维护
 
 **开发者 CLI：根据暂存改动生成 commit message**
 
@@ -45,12 +45,12 @@ noto 是一个命令行工具，读取 git 暂存区的改动，调用 Gemini �
 ```mermaid
 xychart-beta
     title "snelusha/noto 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-10 59 → 2026-12-09 59（+0）
+2026-11-11 59 → 2026-12-10 60（+1）
 
 
 ---

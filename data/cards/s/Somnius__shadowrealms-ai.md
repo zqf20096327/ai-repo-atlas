@@ -1,6 +1,6 @@
 # Somnius/shadowrealms-ai
 
-⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
 **自托管的黑暗世界跑团 Web 应用：AI 主持人带掷骰、语音与记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Somnius/shadowrealms-ai 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10"]
     y-axis "stars" 20 --> 24
     line [23, 22, 21, 22, 22]
 ```
 
-2026-11-10 23 → 2026-12-09 22（-1）
+2026-11-11 23 → 2026-12-10 22（-1）
 
 
 ---

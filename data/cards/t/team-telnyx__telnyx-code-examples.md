@@ -1,6 +1,6 @@
 # team-telnyx/telnyx-code-examples
 
-⭐ 170 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/team-telnyx/telnyx-code-examples) · [官网](https://developers.telnyx.com) · 组织维护
+⭐ 170 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/team-telnyx/telnyx-code-examples) · [官网](https://developers.telnyx.com) · 组织维护
 
 **面向开发者的 Telnyx 语音 AI/SMS/SIP/IoT 示例代码集**
 
@@ -45,13 +45,13 @@ Telnyx 平台的官方示例代码仓库，每个示例为自包含项目，含�
 
 ```mermaid
 xychart-beta
-    title "team-telnyx/telnyx-code-examples 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 165 --> 171
-    line [166, 167, 168, 169, 170, 170]
+    title "team-telnyx/telnyx-code-examples 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 166 --> 171
+    line [167, 168, 169, 170, 170]
 ```
 
-2026-11-10 166 → 2026-12-09 170（+4）
+2026-11-11 167 → 2026-12-10 170（+3）
 
 
 ---

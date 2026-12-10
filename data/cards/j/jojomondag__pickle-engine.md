@@ -41,6 +41,18 @@ qwengine 的研究分支（Apache-2.0），用 C++20/CUDA 实现，在单张 NVI
 > L5: A C++20 / CUDA inference engine for **Qwen4-35B-A3B** (`satellitedown/Qwen4-35B-A3B-NVFP4-Abliterated`, built on Hes
 > L18: - **OpenAI-compatible HTTP server (`qwengine-serve`)**: Streaming `/v1/chat/completions`, `/v1/models`, `/health`, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jojomondag/pickle-engine 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `22860b888abc` · [字段定义](../../DATASET.md)*

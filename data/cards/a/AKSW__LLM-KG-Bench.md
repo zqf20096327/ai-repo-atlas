@@ -1,6 +1,6 @@
 # AKSW/LLM-KG-Bench
 
-⭐ 61 · Python · MPL-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/AKSW/LLM-KG-Bench) · 组织维护
+⭐ 62 · Python · MPL-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/AKSW/LLM-KG-Bench) · 组织维护
 
 **评测 LLM 知识图谱任务能力的自动化基准框架与任务集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AKSW/LLM-KG-Bench 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-10 60 → 2026-12-09 61（+1）
+2026-11-11 60 → 2026-12-10 62（+2）
 
 
 ---

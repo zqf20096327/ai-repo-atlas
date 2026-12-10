@@ -1,6 +1,6 @@
 # raccioly/docguard
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
 **AI 辅助开发中规范文档的校验与漂移检测 CLI**
 
@@ -47,12 +47,12 @@ DocGuard 实现规范驱动开发（CDD）的文档执行层：读取项目文�
 ```mermaid
 xychart-beta
     title "raccioly/docguard 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-10 33 → 2026-12-09 34（+1）
+2026-11-11 33 → 2026-12-10 34（+1）
 
 
 ---

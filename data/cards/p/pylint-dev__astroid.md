@@ -1,6 +1,6 @@
 # pylint-dev/astroid
 
-⭐ 590 · Python · LGPL-2.1 · 推送 2026-12-07 · [GitHub](https://github.com/pylint-dev/astroid) · [官网](https://pylint.readthedocs.io/projects/astroid/en/latest/) · 组织维护
+⭐ 590 · Python · LGPL-2.1 · 推送 2026-12-09 · [GitHub](https://github.com/pylint-dev/astroid) · [官网](https://pylint.readthedocs.io/projects/astroid/en/latest/) · 组织维护
 
 **Python 源码通用 AST 表示库，pylint 的底层引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pylint-dev/astroid 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-10"]
     y-axis "stars" 587 --> 591
     line [588, 590, 589, 590, 590]
 ```
 
-2026-11-10 588 → 2026-12-09 590（+2）
+2026-11-11 588 → 2026-12-10 590（+2）
 
 
 ---

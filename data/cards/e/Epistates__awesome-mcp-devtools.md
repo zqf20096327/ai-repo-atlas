@@ -1,6 +1,6 @@
 # Epistates/awesome-mcp-devtools
 
-⭐ 13 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Epistates/awesome-mcp-devtools) · 个人维护
+⭐ 13 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Epistates/awesome-mcp-devtools) · 个人维护
 
 **MCP 开发者工具策展清单：SDK、框架、测试与网关等 100+ 条目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Epistates/awesome-mcp-devtools 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MushroomRL/mushroom-rl
 
-⭐ 948 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MushroomRL/mushroom-rl) · 组织维护
+⭐ 948 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MushroomRL/mushroom-rl) · 组织维护
 
 **面向 RL 研究者的 Python 强化学习实验库**
 
@@ -47,12 +47,12 @@ MushroomRL 是模块化设计的 Python 强化学习库，用于搭建与运行 
 ```mermaid
 xychart-beta
     title "MushroomRL/mushroom-rl 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-10"]
     y-axis "stars" 945 --> 949
     line [947, 948, 946, 948, 948]
 ```
 
-2026-11-10 947 → 2026-12-09 948（+1）
+2026-11-11 947 → 2026-12-10 948（+1）
 
 
 ---

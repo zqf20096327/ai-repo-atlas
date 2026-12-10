@@ -44,13 +44,13 @@ Achuk 是一门 fork 自 Roc 的实验性编程语言，定位为由机器编写
 
 ```mermaid
 xychart-beta
-    title "LambdaQ-Labs/achuk 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "LambdaQ-Labs/achuk 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-10 11 → 2026-12-09 10（-1）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

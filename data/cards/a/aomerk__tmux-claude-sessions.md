@@ -44,13 +44,13 @@ TPM 兼容的 tmux 插件，通过一键（Prefix + g）弹出浮窗列出所有
 
 ```mermaid
 xychart-beta
-    title "aomerk/tmux-claude-sessions 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "aomerk/tmux-claude-sessions 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

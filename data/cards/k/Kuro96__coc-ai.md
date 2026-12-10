@@ -1,6 +1,6 @@
 # Kuro96/coc-ai
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Kuro96/coc-ai) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kuro96/coc-ai) · 个人维护 · 中文 README
 
 **基于 coc.nvim 的 Vim/Neovim AI 代码助手插件**
 
@@ -47,12 +47,12 @@ vim-ai 的 fork，用 TypeScript 重写并接入 coc.nvim 扩展系统，为 Vim
 ```mermaid
 xychart-beta
     title "Kuro96/coc-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-10 11 → 2026-12-09 10（-1）
+2026-11-11 11 → 2026-12-10 10（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Wither033/ComfyUI-QwenImage21-PixelHead
 
-⭐ 8 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/ComfyUI-QwenImage21-PixelHead) · [官网](https://huggingface.co/pocis/Qwen-Image-2.1-PixelHead) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/ComfyUI-QwenImage21-PixelHead) · [官网](https://huggingface.co/pocis/Qwen-Image-2.1-PixelHead) · 个人维护 · 中文 README
 
 **ComfyUI 的 Qwen-Image 2.1 RGBA 像素直出解码头节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wither033/ComfyUI-QwenImage21-PixelHead 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-10"]
     y-axis "stars" 6 --> 10
-    line [7, 8, 9, 8, 8]
+    line [7, 8, 9, 8, 9]
 ```
 
-2026-11-26 7 → 2026-12-09 8（+1）
+2026-11-26 7 → 2026-12-10 9（+2）
 
 
 ---

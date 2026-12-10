@@ -1,6 +1,6 @@
 # ohad6k/emulo
 
-⭐ 308 · HTML · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ohad6k/emulo) · [官网](https://emulo.vercel.app) · 个人维护
+⭐ 309 · HTML · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ohad6k/emulo) · [官网](https://emulo.vercel.app) · 个人维护
 
 **从你的 AI 编程代理会话日志挖掘生成 you.md 个人画像**
 
@@ -45,12 +45,12 @@ Python 编写的本地工具，读取 Claude Code、Codex、Copilot CLI、OpenCo
 ```mermaid
 xychart-beta
     title "ohad6k/emulo 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 303 --> 309
-    line [305, 306, 304, 305, 307, 308, 308]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 303 --> 310
+    line [305, 306, 304, 305, 307, 308, 309]
 ```
 
-2026-11-10 305 → 2026-12-09 308（+3）
+2026-11-11 305 → 2026-12-10 309（+4）
 
 
 ---

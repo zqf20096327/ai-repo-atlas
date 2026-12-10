@@ -1,6 +1,6 @@
 # quantcli/liftoff-export-cli
 
-⭐ 15 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/quantcli/liftoff-export-cli) · 组织维护
+⭐ 15 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/quantcli/liftoff-export-cli) · 组织维护
 
 **从 Liftoff 健身应用导出并分析训练数据的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "quantcli/liftoff-export-cli 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-05", "2026-12-10"]
     y-axis "stars" 11 --> 16
     line [12, 14, 15, 15]
 ```
 
-2026-11-10 12 → 2026-12-09 15（+3）
+2026-11-11 12 → 2026-12-10 15（+3）
 
 
 ---

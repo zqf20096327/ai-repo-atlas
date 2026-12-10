@@ -1,6 +1,6 @@
 # li-yazhou/tau
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/li-yazhou/tau) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/li-yazhou/tau) · 个人维护 · 中文 README
 
 **极简可改造的个人 Agent Harness：理解 agent 内部机制并运行真实实验**
 
@@ -41,6 +41,18 @@
 > L14: A minimal, strictly-typed, hackable **Agent Harness** built with **1 production dependency (`zod`)** — designed for
 > L16: > No heavyweight agent frameworks, no black-box orchestration SDKs. Every layer — from OpenAI-compatible SSE parsin
 > L31: |**L1 · Model & Protocol**|Vendor-agnostic OpenAI-compatible SSE streaming (incl. `reasoning`/`reasoning_content`),
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "li-yazhou/tau 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

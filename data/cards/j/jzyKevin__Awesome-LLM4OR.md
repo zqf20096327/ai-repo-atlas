@@ -1,6 +1,6 @@
 # jzyKevin/Awesome-LLM4OR
 
-⭐ 6 · 推送 2026-11-07 · [GitHub](https://github.com/jzyKevin/Awesome-LLM4OR) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运筹优化领域 LLM 研究的论文与资源策展清单**
 

@@ -1,6 +1,6 @@
 # langchain4j/langchain4j-community
 
-⭐ 231 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/langchain4j/langchain4j-community) · [官网](https://docs.langchain4j.dev) · 组织维护 · 中文 README
+⭐ 231 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/langchain4j/langchain4j-community) · [官网](https://docs.langchain4j.dev) · 组织维护 · 中文 README
 
 **面向 Java 开发者的 LangChain4j 社区集成模块库**
 
@@ -46,12 +46,12 @@ LangChain4j 的官方配套仓库，托管由社区构建和维护的 50+ 集成
 ```mermaid
 xychart-beta
     title "langchain4j/langchain4j-community 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 230 --> 232
     line [231, 231]
 ```
 
-2026-12-03 231 → 2026-12-09 231（+0）
+2026-12-03 231 → 2026-12-10 231（+0）
 
 
 ---

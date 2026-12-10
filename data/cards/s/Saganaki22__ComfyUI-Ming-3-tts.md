@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Ming-3-tts
 
-⭐ 37 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Saganaki22/ComfyUI-Ming-3-tts) · [官网](https://huggingface.co/drbaph/Ming-3.0-tts-ComfyUI) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Saganaki22/ComfyUI-Ming-3-tts) · [官网](https://huggingface.co/drbaph/Ming-3.0-tts-ComfyUI) · 个人维护 · 中文 README
 
 **Ming-3.0-tts 的 ComfyUI 原生节点：文本转语音与声音克隆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saganaki22/ComfyUI-Ming-3-tts 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 30 --> 38
-    line [31, 32, 33, 34, 35, 37, 37]
+    title "Saganaki22/ComfyUI-Ming-3-tts 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 31 --> 38
+    line [32, 33, 34, 35, 37, 36]
 ```
 
-2026-11-10 31 → 2026-12-09 37（+6）
+2026-11-11 32 → 2026-12-10 36（+4）
 
 
 ---

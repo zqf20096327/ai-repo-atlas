@@ -1,6 +1,6 @@
 # CloudAI-X/claude-workflow-v2
 
-⭐ 1,423 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/CloudAI-X/claude-workflow-v2) · 组织维护
+⭐ 1,424 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/CloudAI-X/claude-workflow-v2) · 组织维护
 
 **通用 Claude Code 工作流插件：7 个子代理+26 命令+14 技能+14 钩子**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CloudAI-X/claude-workflow-v2 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-09"]
+    title "CloudAI-X/claude-workflow-v2 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1421 --> 1426
-    line [1423, 1424, 1425, 1424, 1423, 1422, 1423]
+    line [1423, 1424, 1425, 1424, 1423, 1422, 1423, 1424]
 ```
 
-2026-11-10 1,423 → 2026-12-09 1,423（+0）
+2026-11-11 1,423 → 2026-12-10 1,424（+1）
 
 
 ---

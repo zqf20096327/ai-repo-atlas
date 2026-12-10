@@ -44,13 +44,13 @@ RapidLLM 是一个 Python LLM 推理框架，提供连续批处理、张量/数�
 
 ```mermaid
 xychart-beta
-    title "harleyszhang/rapid_llm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 196 --> 199
-    line [197, 198, 198]
+    title "harleyszhang/rapid_llm 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 197 --> 199
+    line [198, 198]
 ```
 
-2026-11-10 197 → 2026-12-09 198（+1）
+2026-11-11 198 → 2026-12-10 198（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # basiclines/rampa-studio
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/basiclines/rampa-studio) · [官网](https://rampa.design) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/basiclines/rampa-studio) · [官网](https://rampa.design) · 个人维护
 
 **面向 AI agent 与设计者的 OKLCH 色板生成工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "basiclines/rampa-studio 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

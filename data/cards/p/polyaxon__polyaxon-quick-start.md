@@ -45,12 +45,12 @@ Polyaxon 平台的快速开始示例项目，配套文档 quick start 章节使�
 ```mermaid
 xychart-beta
     title "polyaxon/polyaxon-quick-start 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 29（+0）
 
 
 ---

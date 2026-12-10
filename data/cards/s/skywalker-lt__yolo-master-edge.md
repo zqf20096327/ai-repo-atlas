@@ -1,6 +1,6 @@
 # skywalker-lt/yolo-master-edge
 
-⭐ 11 · Swift · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
+⭐ 20 · Swift · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
 
 **YOLO 检测/分割模型的跨平台边缘推理运行时**
 
@@ -41,6 +41,18 @@
 > L5: This project provides a universal inference runtime for YOLO-Master object-detection models, leveraging, ONNX Runtim
 > L41: - **🎥 Tracking:** `--track botsort|bytetrack` on video (Kalman, two-stage IoU association, BoT-SORT camera-motion c
 > L91: - `POST /v1/infer` (JSON, YOLO txt, COCO JSON or annotated JPEG), `POST /v1/infer/batch`, `POST /v1/video` (NDJSON 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skywalker-lt/yolo-master-edge 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 21
+    line [11, 20]
+```
+
+2026-12-09 11 → 2026-12-10 20（+9）
 
 
 ---

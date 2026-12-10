@@ -1,6 +1,6 @@
 # SamurAIGPT/social-post
 
-⭐ 56 · JavaScript · 推送 2026-07-27 · [GitHub](https://github.com/SamurAIGPT/social-post) · 个人维护
+⭐ 57 · JavaScript · 推送 2026-07-27 · [GitHub](https://github.com/SamurAIGPT/social-post) · 个人维护
 
 **自托管的 AI 社媒帖子生成 SaaS 模板（Next.js）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/social-post 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 49 --> 57
-    line [50, 51, 52, 53, 54, 55, 56, 56]
+    title "SamurAIGPT/social-post 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 50 --> 58
+    line [51, 52, 53, 54, 55, 56, 57]
 ```
 
-2026-11-10 50 → 2026-12-09 56（+6）
+2026-11-11 51 → 2026-12-10 57（+6）
 
 
 ---

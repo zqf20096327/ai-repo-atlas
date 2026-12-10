@@ -1,6 +1,6 @@
 # aidreamy/morpheus
 
-⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/aidreamy/morpheus) · [官网](https://morpheus.aidreamy.com) · 个人维护
+⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/aidreamy/morpheus) · [官网](https://morpheus.aidreamy.com) · 个人维护
 
 **面向终端的 Rust 多智能体编排器：统一管理多个 coding agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aidreamy/morpheus 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-09"]
+    title "aidreamy/morpheus 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 14 --> 21
-    line [15, 16, 18, 20]
+    line [15, 16, 18, 20, 20]
 ```
 
-2026-11-21 15 → 2026-12-09 20（+5）
+2026-11-21 15 → 2026-12-10 20（+5）
 
 
 ---

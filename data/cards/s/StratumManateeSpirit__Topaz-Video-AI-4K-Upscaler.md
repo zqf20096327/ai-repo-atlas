@@ -41,6 +41,18 @@
 > L3: > Topaz AI 2026 — Photo AI and Video AI with noise removal, sharpening, face recovery, frame interpolation and 4K up
 > L13: - All AI models (denoise, sharpen, upscale, face, interpolation)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StratumManateeSpirit/Topaz-Video-AI-4K-Upscaler 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-09 11 → 2026-12-10 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `ae30f2f3ab1a` · [字段定义](../../DATASET.md)*

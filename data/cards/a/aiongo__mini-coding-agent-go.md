@@ -46,12 +46,12 @@ Sebastian Raschka mini-coding-agent 的 Go 移植，单个 main 包加 CLI。实
 ```mermaid
 xychart-beta
     title "aiongo/mini-coding-agent-go 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-10 88 → 2026-12-09 88（+0）
+2026-11-11 88 → 2026-12-10 88（+0）
 
 
 ---

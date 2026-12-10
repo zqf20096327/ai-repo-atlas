@@ -1,6 +1,6 @@
 # swgee/BurpMCP
 
-⭐ 58 · Java · MIT · 推送 2026-01-21 · [GitHub](https://github.com/swgee/BurpMCP) · 个人维护
+⭐ 56 · Java · MIT · 推送 2026-01-21 · [GitHub](https://github.com/swgee/BurpMCP) · 个人维护
 
 **Burp Suite 的 MCP Server 扩展：让 LLM 代替人工做 Web 安全测试**
 
@@ -45,12 +45,12 @@ Burp Suite 扩展，内置 MCP Server 对接 Burp 扩展 API，使 Claude Deskto
 ```mermaid
 xychart-beta
     title "swgee/BurpMCP 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 55 --> 59
+    line [57, 58, 56]
 ```
 
-2026-11-10 57 → 2026-12-09 58（+1）
+2026-11-11 57 → 2026-12-10 56（-1）
 
 
 ---

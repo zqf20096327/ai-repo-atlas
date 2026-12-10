@@ -1,6 +1,6 @@
 # airbus/scikit-decide
 
-⭐ 230 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/airbus/scikit-decide) · [官网](https://airbus.github.io/scikit-decide) · 组织维护
+⭐ 232 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/airbus/scikit-decide) · [官网](https://airbus.github.io/scikit-decide) · 组织维护
 
 **Airbus 开源的决策问题求解框架，覆盖 RL/规划/调度**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "airbus/scikit-decide 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 226 --> 231
-    line [227, 228, 229, 230, 230]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 226 --> 233
+    line [227, 228, 229, 230, 232]
 ```
 
-2026-11-10 227 → 2026-12-09 230（+3）
+2026-11-11 227 → 2026-12-10 232（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # minanyang/token2agent
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
 
 **面向 AI/LLM 工程初学者的系统化学习路线图站点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "minanyang/token2agent 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 9 --> 17
-    line [10, 11, 12, 15, 16, 16]
+    title "minanyang/token2agent 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 15, 16, 16]
 ```
 
-2026-11-10 10 → 2026-12-09 16（+6）
+2026-11-11 11 → 2026-12-10 16（+5）
 
 
 ---

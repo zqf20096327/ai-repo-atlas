@@ -1,6 +1,6 @@
 # OpenProteinAI/openprotein-python
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/OpenProteinAI/openprotein-python) · [官网](https://openprotein.ai) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OpenProteinAI/openprotein-python) · [官网](https://openprotein.ai) · 组织维护
 
 **OpenProtein.AI REST API 的 Python 客户端，用于蛋白质建模任务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "OpenProteinAI/openprotein-python 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

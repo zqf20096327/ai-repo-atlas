@@ -1,6 +1,6 @@
 # l22-io/orchard-mcp
 
-⭐ 22 · Swift · MIT · 推送 2026-06-19 · [GitHub](https://github.com/l22-io/orchard-mcp) · 组织维护
+⭐ 23 · Swift · MIT · 推送 2026-06-19 · [GitHub](https://github.com/l22-io/orchard-mcp) · 组织维护
 
 **macOS 原生应用的 MCP 服务器：让 AI 客户端读写日历/邮件/提醒等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "l22-io/orchard-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # UCSC-VLAA/OpenEmbed
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
 
 **面向检索开发者的多模态嵌入模型（0.8B–9B，开源数据与权重）**
 
@@ -45,13 +45,13 @@ UCSC 团队发布的 4 个多模态嵌入模型，将文本、图像、文档页
 
 ```mermaid
 xychart-beta
-    title "UCSC-VLAA/OpenEmbed 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 41 --> 59
-    line [42, 53, 54, 58]
+    title "UCSC-VLAA/OpenEmbed 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 40 --> 65
+    line [42, 53, 54, 58, 63]
 ```
 
-2026-12-04 42 → 2026-12-09 58（+16）
+2026-12-04 42 → 2026-12-10 63（+21）
 
 
 ---

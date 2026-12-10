@@ -1,6 +1,6 @@
 # soulsteads/soulsteads-agent-workboard
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/soulsteads/soulsteads-agent-workboard) · [官网](https://soulsteads.github.io/soulsteads/#agent-workboard) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/soulsteads/soulsteads-agent-workboard) · [官网](https://soulsteads.github.io/soulsteads/#agent-workboard) · 个人维护
 
 **给自主 agent 用的共享任务看板：认领、依赖与审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soulsteads/soulsteads-agent-workboard 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-10"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-12 4 → 2026-12-09 5（+1）
+2026-11-12 4 → 2026-12-10 5（+1）
 
 
 ---

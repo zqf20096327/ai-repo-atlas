@@ -1,6 +1,6 @@
 # spences10/mcp-svelte-docs
 
-⭐ 124 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/spences10/mcp-svelte-docs) · 个人维护
+⭐ 124 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/spences10/mcp-svelte-docs) · 个人维护
 
 **为 AI 工具提供 Svelte 5/SvelteKit 文档查询的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spences10/mcp-svelte-docs 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 123 --> 125
     line [124, 124]
 ```
 
-2026-11-10 124 → 2026-12-09 124（+0）
+2026-11-11 124 → 2026-12-10 124（+0）
 
 
 ---

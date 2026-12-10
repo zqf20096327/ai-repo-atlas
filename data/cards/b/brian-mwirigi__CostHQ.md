@@ -1,6 +1,6 @@
 # brian-mwirigi/CostHQ
 
-⭐ 12 · HTML · MIT · 推送 2026-06-10 · [GitHub](https://github.com/brian-mwirigi/CostHQ) · [官网](https://www.npmjs.com/package/costhq) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/brian-mwirigi/CostHQ) · [官网](https://www.npmjs.com/package/costhq) · 个人维护
 
 **为 AI agent 提供成本追踪与硬预算熔断的 CLI/面板/API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brian-mwirigi/CostHQ 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

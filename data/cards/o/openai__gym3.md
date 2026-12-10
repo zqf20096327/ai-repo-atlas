@@ -1,6 +1,6 @@
 # openai/gym3
 
-⭐ 157 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/openai/gym3) · 组织维护
+⭐ 158 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/openai/gym3) · 组织维护
 
 **强化学习环境向量化接口库（gym 接口的改进版）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/gym3 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 155 --> 158
-    line [156, 157, 157]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 155 --> 159
+    line [156, 157, 158]
 ```
 
-2026-11-10 156 → 2026-12-09 157（+1）
+2026-11-11 156 → 2026-12-10 158（+2）
 
 
 ---

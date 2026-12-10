@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Adityapal67/context-graph-compressor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "Adityapal67/context-graph-compressor 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-10 36 → 2026-12-09 37（+1）
+2026-11-11 37 → 2026-12-10 37（+0）
 
 
 ---

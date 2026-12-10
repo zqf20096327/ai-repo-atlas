@@ -1,6 +1,6 @@
 # ningg/Machine-Learning-Q-and-AI
 
-⭐ 64 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/ningg/Machine-Learning-Q-and-AI) · [官网](http://ningg.top/Machine-Learning-Q-and-AI/) · 个人维护 · 中文 README
+⭐ 65 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/ningg/Machine-Learning-Q-and-AI) · [官网](http://ningg.top/Machine-Learning-Q-and-AI/) · 个人维护 · 中文 README
 
 **大模型技术要点的中文批注学习教程（30讲）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ningg/Machine-Learning-Q-and-AI 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 62 --> 65
-    line [63, 64, 64]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 62 --> 66
+    line [63, 64, 65]
 ```
 
-2026-11-10 63 → 2026-12-09 64（+1）
+2026-11-11 63 → 2026-12-10 65（+2）
 
 
 ---

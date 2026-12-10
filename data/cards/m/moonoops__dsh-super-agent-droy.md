@@ -41,6 +41,18 @@
 > L20: SuperAgentDroy 基于 DeepSeek 官方开源的 `dsh-superagent-prototype` 深度改造而来。官方原型重点面向团队值守场景（接入 GitHub Webhook、飞书机器人、Source Ev
 > L137: - 已安装 **DeepSeek Harness（DSH）** 桌面客户端
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moonoops/dsh-super-agent-droy 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-09 36 → 2026-12-10 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `713bccf6cfbd` · [字段定义](../../DATASET.md)*

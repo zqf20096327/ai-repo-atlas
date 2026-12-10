@@ -1,6 +1,6 @@
 # rchrp/Blame
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
 
 **并行运行多个编码 agent 的桌面工具，每个带隔离环境与实时预览**
 
@@ -46,12 +46,12 @@ Electron 桌面应用（AGPL-3.0），为并行运行的编码 agent 提供隔�
 ```mermaid
 xychart-beta
     title "rchrp/Blame 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 10 --> 15
+    line [11, 13, 14]
 ```
 
-2026-12-03 11 → 2026-12-09 13（+2）
+2026-12-03 11 → 2026-12-10 14（+3）
 
 
 ---

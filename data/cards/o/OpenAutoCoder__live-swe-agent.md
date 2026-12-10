@@ -1,6 +1,6 @@
 # OpenAutoCoder/live-swe-agent
 
-⭐ 470 · MIT · 推送 2026-01-19 · [GitHub](https://github.com/OpenAutoCoder/live-swe-agent) · 组织维护
+⭐ 472 · MIT · 推送 2026-01-19 · [GitHub](https://github.com/OpenAutoCoder/live-swe-agent) · 组织维护
 
 **运行时自我演化的软件工程 agent 脚手架，供 LLM 评测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenAutoCoder/live-swe-agent 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 467 --> 472
-    line [468, 469, 470, 471, 470, 469, 470]
+    title "OpenAutoCoder/live-swe-agent 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 467 --> 473
+    line [468, 469, 470, 471, 470, 469, 470, 472]
 ```
 
-2026-11-10 468 → 2026-12-09 470（+2）
+2026-11-11 468 → 2026-12-10 472（+4）
 
 
 ---

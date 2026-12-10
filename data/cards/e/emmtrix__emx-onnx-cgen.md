@@ -1,6 +1,6 @@
 # emmtrix/emx-onnx-cgen
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
 
 **把 ONNX 模型编译成可审计静态 C 代码，面向嵌入式与安全关键系统**
 
@@ -46,12 +46,12 @@ emmtrix ONNX-to-C Code Generator 是一个确定性编译器，将 ONNX 模型�
 ```mermaid
 xychart-beta
     title "emmtrix/emx-onnx-cgen 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-10"]
     y-axis "stars" 41 --> 47
     line [42, 43, 44, 45, 46, 46]
 ```
 
-2026-11-10 42 → 2026-12-09 46（+4）
+2026-11-11 42 → 2026-12-10 46（+4）
 
 
 ---

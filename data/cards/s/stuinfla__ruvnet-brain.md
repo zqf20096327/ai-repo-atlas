@@ -1,6 +1,6 @@
 # stuinfla/ruvnet-brain
 
-⭐ 88 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
+⭐ 89 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
 
 **给 Claude Code 接入 RuvNet 生态源码检索的本地知识库插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stuinfla/ruvnet-brain 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 82 --> 89
-    line [83, 84, 85, 84, 85, 86, 87, 88, 88]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 82 --> 90
+    line [83, 84, 85, 84, 85, 86, 87, 88, 89]
 ```
 
-2026-11-10 83 → 2026-12-09 88（+5）
+2026-11-11 83 → 2026-12-10 89（+6）
 
 
 ---

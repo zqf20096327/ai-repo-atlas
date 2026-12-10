@@ -1,6 +1,6 @@
 # ahmad-codex/shrinkvec
 
-⭐ 3 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ahmad-codex/shrinkvec) · [官网](https://github.com/ahmad-codex/shrinkvec/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **向量压缩基准评测工具：在你的数据上量测召回并给出建索引 SQL**
 
@@ -11,7 +11,7 @@ shrinkvec 在用户自己的向量数据上逐一评测多种嵌入压缩选项�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

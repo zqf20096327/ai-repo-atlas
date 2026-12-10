@@ -1,6 +1,6 @@
 # veda-sparse/Veda-on-ComfyUI
 
-⭐ 235 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/veda-sparse/Veda-on-ComfyUI) · [官网](https://veda-sparse.github.io/) · 组织维护 · 中文 README
+⭐ 237 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/veda-sparse/Veda-on-ComfyUI) · [官网](https://veda-sparse.github.io/) · 组织维护 · 中文 README
 
 **ComfyUI 节点：用学习式稀疏注意力加速 MiniMax-H3 视频生成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "veda-sparse/Veda-on-ComfyUI 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 223 --> 236
-    line [224, 225, 226, 228, 229, 230, 231, 233, 234, 235]
+    title "veda-sparse/Veda-on-ComfyUI 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 223 --> 238
+    line [224, 225, 226, 228, 229, 230, 231, 233, 234, 235, 237]
 ```
 
-2026-11-10 224 → 2026-12-09 235（+11）
+2026-11-11 224 → 2026-12-10 237（+13）
 
 
 ---

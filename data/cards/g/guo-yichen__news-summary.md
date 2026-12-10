@@ -1,6 +1,6 @@
 # guo-yichen/news-summary
 
-⭐ 15 · Python · 推送 2026-12-07 · [GitHub](https://github.com/guo-yichen/news-summary) · 个人维护 · 中文 README
+⭐ 15 · Python · 推送 2026-12-09 · [GitHub](https://github.com/guo-yichen/news-summary) · 个人维护 · 中文 README
 
 **用 Claude 聚合个人信息源生成每日 AI 简报并投递到 Notion 与邮箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guo-yichen/news-summary 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

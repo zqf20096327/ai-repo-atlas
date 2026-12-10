@@ -1,6 +1,6 @@
 # Omni-Scientist/Awesome-AI-Scientist
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 个人维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 个人维护
 
 **面向 AI 科研系统研究者的论文/系统/基准聚合清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Omni-Scientist/Awesome-AI-Scientist 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 107]
 ```
 
-2026-11-10 105 → 2026-12-09 106（+1）
+2026-11-11 105 → 2026-12-10 107（+2）
 
 
 ---

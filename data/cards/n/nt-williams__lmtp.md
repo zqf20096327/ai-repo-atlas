@@ -1,6 +1,6 @@
 # nt-williams/lmtp
 
-⭐ 88 · R · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/nt-williams/lmtp) · [官网](http://www.beyondtheate.com) · 个人维护
+⭐ 88 · R · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nt-williams/lmtp) · [官网](http://www.beyondtheate.com) · 个人维护
 
 **R 包：估计修正治疗策略下的非参数因果效应**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nt-williams/lmtp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 86 --> 89
     line [87, 88, 88]
 ```
 
-2026-11-10 87 → 2026-12-09 88（+1）
+2026-11-11 87 → 2026-12-10 88（+1）
 
 
 ---

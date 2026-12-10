@@ -1,6 +1,6 @@
 # FarsideResearch/StateFrame
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/FarsideResearch/StateFrame) · [官网](https://farsideresearch.com) · 组织维护
+⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/FarsideResearch/StateFrame) · [官网](https://farsideresearch.com) · 组织维护
 
 **长时运行 agent 的开源引擎：固定提示预算、无历史压缩**
 
@@ -46,12 +46,12 @@ StateFrame 是面向长时运行 agent 的引擎，每轮请求不发送聊天�
 ```mermaid
 xychart-beta
     title "FarsideResearch/StateFrame 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-06", "2026-12-10"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-10 4 → 2026-12-09 6（+2）
+2026-11-11 4 → 2026-12-10 6（+2）
 
 
 ---

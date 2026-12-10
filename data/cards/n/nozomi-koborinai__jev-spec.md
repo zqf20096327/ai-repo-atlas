@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nozomi-koborinai/jev-spec 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "nozomi-koborinai/jev-spec 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaozhuangping-cpu/sanhao-wavely-crossborder 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-29 5 → 2026-12-09 5（+0）
+2026-11-29 5 → 2026-12-10 5（+0）
 
 
 ---

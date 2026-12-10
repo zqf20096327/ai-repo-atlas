@@ -1,6 +1,6 @@
 # yishu-ziyu/By-Your-Side
 
-⭐ 11 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
 
 **Chrome 侧边栏 AI agent：读网页并代你在登录浏览器中执行多步操作**
 
@@ -40,6 +40,18 @@
 
 > L3: **An AI agent that works alongside you in Chrome.**
 > L37: - **API keys**: Anthropic, OpenAI, Google Gemini, DeepSeek, OpenDesign, StepFun, OpenRouter, Moonshot AI, MiniMax, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yishu-ziyu/By-Your-Side 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-09 11 → 2026-12-10 11（+0）
 
 
 ---

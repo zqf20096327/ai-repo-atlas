@@ -1,6 +1,6 @@
 # toki-plus/ai-video-workflow
 
-⭐ 116 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-video-workflow) · 组织维护 · 中文 README
+⭐ 116 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-video-workflow) · 组织维护 · 中文 README
 
 **多模型协同的 AIGC 短视频生成桌面工作流原型**
 
@@ -45,13 +45,13 @@ PyQt5 桌面应用，将豆包提示词生成、LibLibAI 文生图、火山引�
 
 ```mermaid
 xychart-beta
-    title "toki-plus/ai-video-workflow 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-09"]
+    title "toki-plus/ai-video-workflow 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 111 --> 117
-    line [112, 113, 114, 115, 116]
+    line [112, 113, 114, 115, 116, 116]
 ```
 
-2026-11-10 112 → 2026-12-09 116（+4）
+2026-11-11 112 → 2026-12-10 116（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # tensorflow/datasets
 
-⭐ 4,610 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/tensorflow/datasets) · [官网](https://www.tensorflow.org/datasets) · 组织维护
+⭐ 4,613 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/tensorflow/datasets) · [官网](https://www.tensorflow.org/datasets) · 组织维护
 
 **面向 TensorFlow/JAX 用户的公开数据集集合库**
 
@@ -45,12 +45,12 @@ TFDS 将大量公开数据集整理为开箱即用的 tf.data.Dataset 格式，�
 ```mermaid
 xychart-beta
     title "tensorflow/datasets 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 4608 --> 4612
-    line [4611, 4610, 4609, 4610, 4611, 4610, 4610]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 4608 --> 4614
+    line [4611, 4610, 4609, 4610, 4611, 4610, 4613]
 ```
 
-2026-11-10 4,611 → 2026-12-09 4,610（-1）
+2026-11-11 4,611 → 2026-12-10 4,613（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # TkgJamuKeliling/opencode-hop
 
-⭐ 187 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
+⭐ 215 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
 **自备免费账号池的 opencode 非官方构建，无需自带 key**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TkgJamuKeliling/opencode-hop 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 102 --> 194
-    line [109, 120, 122, 123, 125, 187]
+    title "TkgJamuKeliling/opencode-hop 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 99 --> 225
+    line [109, 120, 122, 123, 125, 187, 215]
 ```
 
-2026-12-03 109 → 2026-12-09 187（+78）
+2026-12-03 109 → 2026-12-10 215（+106）
 
 
 ---

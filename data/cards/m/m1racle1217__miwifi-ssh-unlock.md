@@ -1,6 +1,6 @@
 # m1racle1217/miwifi-ssh-unlock
 
-⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/m1racle1217/miwifi-ssh-unlock) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/m1racle1217/miwifi-ssh-unlock) · 个人维护 · 中文 README
 
 **把仓库链接交给 AI Agent 即可解锁小米路由器 SSH 的工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m1racle1217/miwifi-ssh-unlock 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-06 4 → 2026-12-09 4（+0）
+2026-12-06 4 → 2026-12-10 5（+1）
 
 
 ---

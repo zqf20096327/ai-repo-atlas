@@ -1,6 +1,6 @@
 # MathewJames044/ai-api-proxy
 
-⭐ 173 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/MathewJames044/ai-api-proxy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开发者用的多模型 AI 请求统一路由代理**
 

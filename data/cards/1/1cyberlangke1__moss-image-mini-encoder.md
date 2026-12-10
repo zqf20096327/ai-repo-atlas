@@ -1,6 +1,6 @@
 # 1cyberlangke1/moss-image-mini-encoder
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/1cyberlangke1/moss-image-mini-encoder) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/1cyberlangke1/moss-image-mini-encoder) · 个人维护 · 中文 README
 
 **用小型 Qwen3.5 替换 MOSS-Image 9B 文本编码器的投影方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1cyberlangke1/moss-image-mini-encoder 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-30", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-30", "2026-12-06", "2026-12-10"]
     y-axis "stars" 11 --> 17
     line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-10 12 → 2026-12-09 16（+4）
+2026-11-11 12 → 2026-12-10 16（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ScrapeGraphAI/Scrapegraph-demo
 
-⭐ 121 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ScrapeGraphAI/Scrapegraph-demo) · [官网](https://scrapegraph-ai-demo.streamlit.app/) · 组织维护
+⭐ 121 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ScrapeGraphAI/Scrapegraph-demo) · [官网](https://scrapegraph-ai-demo.streamlit.app/) · 组织维护
 
 **ScrapeGraphAI 官方 SDK 的 Streamlit 演示应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ScrapeGraphAI/Scrapegraph-demo 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 119 --> 122
     line [120, 121, 121]
 ```
 
-2026-11-10 120 → 2026-12-09 121（+1）
+2026-11-11 120 → 2026-12-10 121（+1）
 
 
 ---

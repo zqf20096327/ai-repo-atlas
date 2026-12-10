@@ -1,6 +1,6 @@
 # lehuuchinh/labelint-rust
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
 
 **给 CV 数据集做质检的 Rust linter：查坏标签与泄露**
 
@@ -41,6 +41,18 @@
 > L3: **A fast linter for computer-vision datasets.** labelint checks YOLO, COCO and
 > L17: It is a single binary with no Python, no GPU and no setup. It works like
 > L170: Model Context Protocol server with tools to
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lehuuchinh/labelint-rust 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-09 8 → 2026-12-10 8（+0）
 
 
 ---

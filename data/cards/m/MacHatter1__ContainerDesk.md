@@ -1,6 +1,6 @@
 # MacHatter1/ContainerDesk
 
-⭐ 43 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
+⭐ 42 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
 
 **给 macOS 开发者的 Apple/Docker 容器原生图形管理台**
 
@@ -47,12 +47,12 @@ SwiftUI 编写的 macOS 原生应用，围绕 Apple container CLI 1.5.0 与 Dock
 ```mermaid
 xychart-beta
     title "MacHatter1/ContainerDesk 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-12-10"]
     y-axis "stars" 38 --> 44
-    line [39, 40, 41, 42, 43, 43]
+    line [39, 40, 41, 42, 43, 42]
 ```
 
-2026-11-10 39 → 2026-12-09 43（+4）
+2026-11-11 39 → 2026-12-10 42（+3）
 
 
 ---

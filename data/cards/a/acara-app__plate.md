@@ -1,6 +1,6 @@
 # acara-app/plate
 
-⭐ 42 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/acara-app/plate) · [官网](https://plate.acara.app) · 组织维护
+⭐ 42 · PHP · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/acara-app/plate) · [官网](https://plate.acara.app) · 组织维护
 
 **可自托管的健康 AI 问答与营养规划平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "acara-app/plate 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-03", "2026-12-09"]
+    title "acara-app/plate 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-03", "2026-12-10"]
     y-axis "stars" 37 --> 43
-    line [39, 38, 41, 42, 42]
+    line [38, 41, 42, 42]
 ```
 
-2026-11-10 39 → 2026-12-09 42（+3）
+2026-11-11 38 → 2026-12-10 42（+4）
 
 
 ---

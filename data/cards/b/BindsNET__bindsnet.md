@@ -1,6 +1,6 @@
 # BindsNET/bindsnet
 
-⭐ 1,706 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/BindsNET/bindsnet) · 组织维护
+⭐ 1,707 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/BindsNET/bindsnet) · 组织维护
 
 **基于 PyTorch 的脉冲神经网络仿真库，面向 ML/RL 研究者**
 
@@ -47,12 +47,12 @@ BindsNET 是一个 Python 包，使用 PyTorch Tensor 在 CPU 或 GPU 上模拟�
 ```mermaid
 xychart-beta
     title "BindsNET/bindsnet 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-10"]
     y-axis "stars" 1704 --> 1708
-    line [1707, 1706, 1707, 1705, 1706, 1706]
+    line [1707, 1706, 1707, 1705, 1706, 1707]
 ```
 
-2026-11-10 1,707 → 2026-12-09 1,706（-1）
+2026-11-11 1,707 → 2026-12-10 1,707（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ashikscreativemath-commits/Paldo-ALM
 
-⭐ 26 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ashikscreativemath-commits/Paldo-ALM) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ashikscreativemath-commits/Paldo-ALM) · 个人维护
 
 **面向 MetaTrader 5 的自动交易机器人：AI 分析并自动执行交易**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashikscreativemath-commits/Paldo-ALM 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    line [25, 26, 25]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xmtlzzz/dsh-any-agent
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xmtlzzz/dsh-any-agent) · [官网](https://dsh-any-agent.xmtlz.dev/) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xmtlzzz/dsh-any-agent) · [官网](https://dsh-any-agent.xmtlz.dev/) · 个人维护
 
 **MCP 服务器：让任意 MCP 客户端驱动 DSH 作为长驻编码 agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xmtlzzz/dsh-any-agent 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 3 --> 10
-    line [4, 5, 6, 7, 8, 9, 9]
+    title "xmtlzzz/dsh-any-agent 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9, 9]
 ```
 
-2026-11-10 4 → 2026-12-09 9（+5）
+2026-11-11 5 → 2026-12-10 9（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # alessioarzenton/claude-code-wp-toolkit
 
-⭐ 26 · Shell · GPL-3.0 · 推送 2026-02-23 · [GitHub](https://github.com/alessioarzenton/claude-code-wp-toolkit) · 个人维护
+⭐ 27 · Shell · GPL-3.0 · 推送 2026-02-23 · [GitHub](https://github.com/alessioarzenton/claude-code-wp-toolkit) · 个人维护
 
 **为 WordPress 项目生成 Claude Code 配置的脚手架工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alessioarzenton/claude-code-wp-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shifulegend/project-zero
 
-⭐ 59 · C · MIT · 推送 2026-11-25 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
+⭐ 61 · C · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
 
 **CPU 端 LLM 推理引擎：无 GPU 单二进制运行三值/MoE/GGUF 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shifulegend/project-zero 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59, 59]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-27", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 55 --> 62
+    line [56, 57, 58, 59, 61]
 ```
 
-2026-11-10 56 → 2026-12-09 59（+3）
+2026-11-11 56 → 2026-12-10 61（+5）
 
 
 ---

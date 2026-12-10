@@ -1,6 +1,6 @@
 # llmsyscore/llm-systems-manager
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 组织维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 组织维护
 
 **自托管面板：监控、控制与调优运行本地 LLM 的机器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "llmsyscore/llm-systems-manager 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 11 --> 16
     line [12, 14, 15, 15]
 ```
 
-2026-11-10 12 → 2026-12-09 15（+3）
+2026-11-11 12 → 2026-12-10 15（+3）
 
 
 ---

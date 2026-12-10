@@ -1,6 +1,6 @@
 # Ranrar/rustic-prompt
 
-⭐ 59 · MIT · 推送 2026-02-03 · [GitHub](https://github.com/Ranrar/rustic-prompt) · 个人维护
+⭐ 60 · MIT · 推送 2026-02-03 · [GitHub](https://github.com/Ranrar/rustic-prompt) · 个人维护
 
 **面向 Rust 开发者的 AI 指令文件集合：为编码助手提供提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ranrar/rustic-prompt 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-10 57 → 2026-12-09 59（+2）
+2026-11-11 57 → 2026-12-10 60（+3）
 
 
 ---

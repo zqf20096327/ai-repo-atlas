@@ -1,6 +1,6 @@
 # aerele/jarvis
 
-⭐ 115 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/aerele/jarvis) · [官网](jarvis.aerele.in) · 组织维护
+⭐ 116 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/aerele/jarvis) · [官网](jarvis.aerele.in) · 组织维护
 
 **嵌入 ERPNext 的 AI 队友：用自然语言问询与审核业务**
 
@@ -45,13 +45,13 @@ Frappe/ERPNext 应用（app），在企业 ERP 内提供对话式问询、单据
 
 ```mermaid
 xychart-beta
-    title "aerele/jarvis 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 108 --> 116
-    line [109, 110, 111, 112, 115, 115]
+    title "aerele/jarvis 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 109 --> 117
+    line [110, 111, 112, 115, 116]
 ```
 
-2026-11-10 109 → 2026-12-09 115（+6）
+2026-11-11 110 → 2026-12-10 116（+6）
 
 
 ---

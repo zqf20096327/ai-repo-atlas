@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gemini-4-carbon
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sandbase-lab/awesome-gemini-4-carbon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gemini-4-carbon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-carbon) · 组织维护
 
 **Gemini 4 Carbon 生成作品的策展清单：视频、提示词与教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-gemini-4-carbon 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-09 3（+0）
+2026-12-02 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # soba-labs/langchain-agent-skills
 
-⭐ 106 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/soba-labs/langchain-agent-skills) · [官网](https://sobalabs.ai/blog/langchain-agent-skills/) · 组织维护
+⭐ 107 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/soba-labs/langchain-agent-skills) · [官网](https://sobalabs.ai/blog/langchain-agent-skills/) · 组织维护
 
 **面向 AI 编程助手的 LangChain/LangGraph 技能包集合（9+1 个）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soba-labs/langchain-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-09"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 105 --> 108
+    line [106, 107]
 ```
 
-2026-11-11 106 → 2026-12-09 106（+0）
+2026-11-11 106 → 2026-12-10 107（+1）
 
 
 ---

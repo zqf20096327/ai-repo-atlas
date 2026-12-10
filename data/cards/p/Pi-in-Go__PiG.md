@@ -1,6 +1,6 @@
 # Pi-in-Go/PiG
 
-⭐ 943 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 949 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
 **Pi 终端编码代理的 Go 原生单二进制移植版**
 
@@ -44,13 +44,13 @@ PiG 将上游 TypeScript 编码代理 Pi（pin 1.8.0）按行为契约翻译为 
 
 ```mermaid
 xychart-beta
-    title "Pi-in-Go/PiG 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 939 --> 944
-    line [940, 943]
+    title "Pi-in-Go/PiG 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 939 --> 950
+    line [940, 943, 949]
 ```
 
-2026-12-07 940 → 2026-12-09 943（+3）
+2026-12-07 940 → 2026-12-10 949（+9）
 
 
 ---

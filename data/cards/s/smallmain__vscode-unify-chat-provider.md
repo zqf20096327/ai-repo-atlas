@@ -1,6 +1,6 @@
 # smallmain/vscode-unify-chat-provider
 
-⭐ 718 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/smallmain/vscode-unify-chat-provider) · 个人维护 · 中文 README
+⭐ 720 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/smallmain/vscode-unify-chat-provider) · 个人维护 · 中文 README
 
 **把多家 LLM API 接入 VS Code Copilot Chat 的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smallmain/vscode-unify-chat-provider 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10"]
     y-axis "stars" 717 --> 724
-    line [720, 721, 723, 721, 719, 718, 719, 718, 718]
+    line [720, 721, 723, 721, 719, 718, 719, 718, 720]
 ```
 
-2026-11-10 720 → 2026-12-09 718（-2）
+2026-11-11 720 → 2026-12-10 720（+0）
 
 
 ---

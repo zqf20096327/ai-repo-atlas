@@ -1,6 +1,6 @@
 # XDTrees/dsh-opencode-xdbridge
 
-⭐ 14 · JavaScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/XDTrees/dsh-opencode-xdbridge) · [官网](https://github.com/aosi526/dsh-opencode-xdbridge) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/XDTrees/dsh-opencode-xdbridge) · [官网](https://github.com/aosi526/dsh-opencode-xdbridge) · 个人维护 · 中文 README
 
 **把 OpenCode Zen 免费模型接入 DSH 模型选择器的插件**
 
@@ -46,12 +46,12 @@ DSH（DeepSeek Harness）插件：下载官方 OpenCode 二进制，在隔离环
 ```mermaid
 xychart-beta
     title "XDTrees/dsh-opencode-xdbridge 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-10"]
     y-axis "stars" 13 --> 17
-    line [16, 15, 14, 14]
+    line [16, 15, 14, 15]
 ```
 
-2026-11-10 16 → 2026-12-09 14（-2）
+2026-11-11 16 → 2026-12-10 15（-1）
 
 
 ---

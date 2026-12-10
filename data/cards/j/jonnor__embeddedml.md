@@ -1,6 +1,6 @@
 # jonnor/embeddedml
 
-⭐ 321 · Jupyter Notebook · 推送 2026-09-24 · [GitHub](https://github.com/jonnor/embeddedml) · 个人维护
+⭐ 320 · Jupyter Notebook · 推送 2026-09-24 · [GitHub](https://github.com/jonnor/embeddedml) · 个人维护
 
 **嵌入式/TinyML 笔记仓库：边缘侧机器学习知识整理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonnor/embeddedml 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 316 --> 322
-    line [317, 318, 319, 320, 321]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 317 --> 322
+    line [318, 319, 320, 321, 320]
 ```
 
-2026-11-10 317 → 2026-12-09 321（+4）
+2026-11-11 318 → 2026-12-10 320（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # termlnk/termlnk
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/termlnk/termlnk) · [官网](https://termlnk.com) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/termlnk/termlnk) · [官网](https://termlnk.com) · 组织维护 · 中文 README
 
 **带 AI 助手的跨平台智能终端与 SSH/SFTP 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "termlnk/termlnk 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

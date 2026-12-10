@@ -1,6 +1,6 @@
 # kayquer/portugues-tecnico-controlado
 
-⭐ 24 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kayquer/portugues-tecnico-controlado) · [官网](https://kayquer.github.io/portugues-tecnico-controlado/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kayquer/portugues-tecnico-controlado) · [官网](https://kayquer.github.io/portugues-tecnico-controlado/) · 个人维护
 
 **Claude Code 技能：按 9 条规则将巴西葡萄牙语技术文本改写为单义版本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kayquer/portugues-tecnico-controlado 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 17 --> 25
-    line [18, 19, 20, 21, 22, 23, 24, 24]
+    title "kayquer/portugues-tecnico-controlado 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-10 18 → 2026-12-09 24（+6）
+2026-11-11 19 → 2026-12-10 25（+6）
 
 
 ---

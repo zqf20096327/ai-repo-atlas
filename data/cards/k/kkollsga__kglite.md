@@ -1,6 +1,6 @@
 # kkollsga/kglite
 
-⭐ 82 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
+⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
 **给 LLM agent 用的嵌入式 Cypher 知识图谱库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kkollsga/kglite 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-10"]
     y-axis "stars" 76 --> 83
     line [77, 78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-10 77 → 2026-12-09 82（+5）
+2026-11-11 77 → 2026-12-10 82（+5）
 
 
 ---

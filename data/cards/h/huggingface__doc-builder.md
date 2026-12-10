@@ -1,6 +1,6 @@
 # huggingface/doc-builder
 
-⭐ 147 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
 
 **为 Hugging Face 各仓库构建文档站点的 Python 包**
 
@@ -47,12 +47,12 @@ doc-builder 是 Hugging Face 用于构建其仓库文档的工具：读取 Markd
 ```mermaid
 xychart-beta
     title "huggingface/doc-builder 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-10"]
     y-axis "stars" 144 --> 148
     line [145, 146, 147, 147]
 ```
 
-2026-11-10 145 → 2026-12-09 147（+2）
+2026-11-11 145 → 2026-12-10 147（+2）
 
 
 ---

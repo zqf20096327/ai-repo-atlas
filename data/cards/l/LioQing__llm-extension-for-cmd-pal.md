@@ -1,6 +1,6 @@
 # LioQing/llm-extension-for-cmd-pal
 
-⭐ 83 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/LioQing/llm-extension-for-cmd-pal) · [官网](http://lioqing.com/llm-extension-for-cmd-pal/) · 个人维护
+⭐ 84 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/LioQing/llm-extension-for-cmd-pal) · [官网](http://lioqing.com/llm-extension-for-cmd-pal/) · 个人维护
 
 **在 PowerToys 命令面板中直接对话 LLM 的扩展**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "LioQing/llm-extension-for-cmd-pal 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 81 --> 85
+    line [82, 83, 84]
 ```
 
-2026-11-10 82 → 2026-12-09 83（+1）
+2026-11-11 82 → 2026-12-10 84（+2）
 
 
 ---

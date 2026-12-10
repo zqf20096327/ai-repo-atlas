@@ -1,6 +1,6 @@
 # robinthibaut/skbel
 
-⭐ 30 · Python · BSD-3-Clause · 推送 2026-10-11 · [GitHub](https://github.com/robinthibaut/skbel) · [官网](https://skbel.readthedocs.io/) · 个人维护
+⭐ 31 · Python · BSD-3-Clause · 推送 2026-10-11 · [GitHub](https://github.com/robinthibaut/skbel) · [官网](https://skbel.readthedocs.io/) · 个人维护
 
 **基于 scikit-learn 的贝叶斯证据学习（BEL）框架，做后验推断与实验设计**
 
@@ -45,12 +45,12 @@ Python 库 skbel 实现 Bayesian Evidential Learning 框架：通过预测变量
 ```mermaid
 xychart-beta
     title "robinthibaut/skbel 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 31（+1）
 
 
 ---

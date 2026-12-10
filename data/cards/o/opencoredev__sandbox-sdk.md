@@ -1,6 +1,6 @@
 # opencoredev/sandbox-sdk
 
-⭐ 122 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
+⭐ 123 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
 
 **给服务端 TypeScript 与 AI agent 提供统一沙箱代码执行 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "opencoredev/sandbox-sdk 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 109 --> 123
-    line [110, 111, 113, 115, 116, 117, 118, 119, 120, 122, 122]
+    title "opencoredev/sandbox-sdk 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 110 --> 124
+    line [111, 113, 115, 116, 117, 118, 119, 120, 122, 123]
 ```
 
-2026-11-10 110 → 2026-12-09 122（+12）
+2026-11-11 111 → 2026-12-10 123（+12）
 
 
 ---

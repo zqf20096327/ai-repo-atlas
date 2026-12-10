@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "darknecrocities/Helios 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    title "darknecrocities/Helios 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-11-10 4 → 2026-12-09 7（+3）
+2026-11-11 7 → 2026-12-10 7（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # IronCoreLabs/ironcore-alloy
 
-⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/IronCoreLabs/ironcore-alloy) · [官网](https://ironcorelabs.com/) · 组织维护
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/IronCoreLabs/ironcore-alloy) · [官网](https://ironcorelabs.com/) · 组织维护
 
 **应用层加密 SDK，含面向 AI 数据的向量加密**
 
@@ -46,12 +46,12 @@ IronCore Labs 的统一加密 SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI �
 ```mermaid
 xychart-beta
     title "IronCoreLabs/ironcore-alloy 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

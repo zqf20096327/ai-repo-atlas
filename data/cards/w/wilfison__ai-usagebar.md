@@ -1,6 +1,6 @@
 # wilfison/ai-usagebar
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护
 
 **GNOME Shell 扩展：顶栏实时显示各家 AI 订阅用量与重置倒计时**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wilfison/ai-usagebar 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-09"]
+    title "wilfison/ai-usagebar 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-10"]
     y-axis "stars" 14 --> 22
-    line [15, 16, 17, 18, 19, 20, 21]
+    line [15, 16, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-10 15 → 2026-12-09 21（+6）
+2026-11-11 15 → 2026-12-10 21（+6）
 
 
 ---

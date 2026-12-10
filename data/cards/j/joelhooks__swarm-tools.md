@@ -1,6 +1,6 @@
 # joelhooks/swarm-tools
 
-⭐ 758 · TypeScript · 推送 2026-07-30 · [GitHub](https://github.com/joelhooks/swarm-tools) · [官网](https://swarmtools.ai) · 个人维护
+⭐ 758 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/joelhooks/swarm-tools) · [官网](https://swarmtools.ai) · 个人维护
 
 **面向 OpenCode/Claude Code 的多 agent 协调插件：任务分解、并行执行与经验学习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joelhooks/swarm-tools 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 750 --> 759
     line [751, 752, 753, 754, 752, 753, 756, 757, 758, 758]
 ```
 
-2026-11-10 751 → 2026-12-09 758（+7）
+2026-11-11 751 → 2026-12-10 758（+7）
 
 
 ---

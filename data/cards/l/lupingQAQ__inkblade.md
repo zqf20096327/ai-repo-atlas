@@ -1,6 +1,6 @@
 # lupingQAQ/inkblade
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/lupingQAQ/inkblade) · [官网](https://lupingqaq.github.io/inkblade/) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/lupingQAQ/inkblade) · [官网](https://lupingqaq.github.io/inkblade/) · 个人维护 · 中文 README
 
 **面向 LLM 训练/推理集群的授权渗透测试框架**
 
@@ -47,12 +47,12 @@ InkBlade 在已授权 Pod 内投放静态 Rust 探针，按十层模板（架构
 ```mermaid
 xychart-beta
     title "lupingQAQ/inkblade 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-10 5 → 2026-12-09 6（+1）
+2026-11-11 5 → 2026-12-10 7（+2）
 
 
 ---

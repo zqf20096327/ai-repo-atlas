@@ -1,6 +1,6 @@
 # metareflection/claimcheck
 
-⭐ 37 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/metareflection/claimcheck) · 个人维护
+⭐ 37 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/metareflection/claimcheck) · 个人维护
 
 **为 Dafny 引理与自然语言需求的语义一致性提供 LLM 审计的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metareflection/claimcheck 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-10"]
     y-axis "stars" 33 --> 38
     line [34, 35, 36, 37, 37]
 ```
 
-2026-11-10 34 → 2026-12-09 37（+3）
+2026-11-11 34 → 2026-12-10 37（+3）
 
 
 ---

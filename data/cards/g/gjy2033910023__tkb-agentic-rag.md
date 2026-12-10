@@ -1,6 +1,6 @@
 # gjy2033910023/tkb-agentic-rag
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gjy2033910023/tkb-agentic-rag) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gjy2033910023/tkb-agentic-rag) · 个人维护 · 中文 README
 
 **企业知识库的端到端 Agentic RAG 参考实现**
 
@@ -40,6 +40,18 @@
 > L3: TKB Agentic RAG 是一个以中望软件技术知识库（TKB）为公开示例的端到端 Agentic RAG 工程实践。项目不止于一个“向量检索 + 大模型回答”的 Demo，而是覆盖从 Confluence 页面清洗、产品标签与
 > L5: 项目同时内置 100 条模拟用户问题，分别统计首轮/末轮 Recall@K、FullHit@K、MRR 和检索轮次，让“检索是否召回、回答是否有据、系统是否可运行”都能被量化验证；后端按 `api -> services -> ag
 > L117: - 主模型 API Key（默认 DashScope / Qwen）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gjy2033910023/tkb-agentic-rag 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # luisleo526/doc2mark
 
-⭐ 53 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/luisleo526/doc2mark) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/luisleo526/doc2mark) · 个人维护
 
 **文档转 Markdown 的 Python 库：面向 RAG 保留表格与版式**
 
@@ -47,12 +47,12 @@ Python 库（3.10+），将 PDF、Word、Excel、PowerPoint、图片、HTML、�
 ```mermaid
 xychart-beta
     title "luisleo526/doc2mark 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 50 --> 54
     line [51, 53, 53]
 ```
 
-2026-11-10 51 → 2026-12-09 53（+2）
+2026-11-11 51 → 2026-12-10 53（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AncientiCe/palace-rs
 
-⭐ 14 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AncientiCe/palace-rs) · [官网](https://palacememory.com/) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AncientiCe/palace-rs) · [官网](https://palacememory.com/) · 个人维护
 
 **给编码 agent 提供本地跨会话记忆的 MCP 服务器**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "AncientiCe/palace-rs 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 14, 14]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 14, 16]
 ```
 
-2026-11-10 10 → 2026-12-09 14（+4）
+2026-11-11 10 → 2026-12-10 16（+6）
 
 
 ---

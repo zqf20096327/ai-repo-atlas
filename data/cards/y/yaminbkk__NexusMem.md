@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yaminbkk/NexusMem 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    title "yaminbkk/NexusMem 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-10 15 → 2026-12-09 14（-1）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

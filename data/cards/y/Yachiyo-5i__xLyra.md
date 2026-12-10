@@ -1,6 +1,6 @@
 # Yachiyo-5i/xLyra
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/Yachiyo-5i/xLyra) · [官网](https://xlyra.yachiyo.im) · 组织维护 · 中文 README
 
 **自托管多站点 AI 网关与控制平面：统一路由多家上游**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Yachiyo-5i/xLyra 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-11-07"]
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-10"]
     y-axis "stars" 33 --> 37
     line [34, 36, 36]
 ```
 
-2026-10-18 34 → 2026-11-07 36（+2）
+2026-10-18 34 → 2026-12-10 36（+2）
 
 
 ---

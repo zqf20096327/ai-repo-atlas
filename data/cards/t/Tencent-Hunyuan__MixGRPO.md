@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/MixGRPO
 
-⭐ 1,189 · Python · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/Tencent-Hunyuan/MixGRPO) · [官网](https://tulvgengenr.github.io/MixGRPO-Project-Page/) · 组织维护 · 中文 README
+⭐ 1,190 · Python · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/Tencent-Hunyuan/MixGRPO) · [官网](https://tulvgengenr.github.io/MixGRPO-Project-Page/) · 组织维护 · 中文 README
 
 **面向流式扩散模型的混合 ODE-SDE GRPO 强化学习后训练算法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/MixGRPO 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1184 --> 1190
-    line [1185, 1186, 1185, 1186, 1187, 1188, 1189, 1189]
+    title "Tencent-Hunyuan/MixGRPO 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 1184 --> 1191
+    line [1186, 1185, 1186, 1187, 1188, 1189, 1190]
 ```
 
-2026-11-10 1,185 → 2026-12-09 1,189（+4）
+2026-11-11 1,186 → 2026-12-10 1,190（+4）
 
 
 ---

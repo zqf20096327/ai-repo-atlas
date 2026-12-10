@@ -1,6 +1,6 @@
 # FalkorDB/falkordb-ts
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FalkorDB/falkordb-ts) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FalkorDB/falkordb-ts) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的 Node.js/TypeScript 客户端库**
 
@@ -46,12 +46,12 @@ falkordb-ts 提供 Node.js 环境下连接 FalkorDB 图数据库的 TypeScript �
 ```mermaid
 xychart-beta
     title "FalkorDB/falkordb-ts 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-10 55 → 2026-12-09 55（+0）
+2026-11-11 55 → 2026-12-10 54（-1）
 
 
 ---

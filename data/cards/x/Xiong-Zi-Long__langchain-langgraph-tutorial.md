@@ -1,6 +1,6 @@
 # Xiong-Zi-Long/langchain-langgraph-tutorial
 
-⭐ 12 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Xiong-Zi-Long/langchain-langgraph-tutorial) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Xiong-Zi-Long/langchain-langgraph-tutorial) · 个人维护 · 中文 README
 
 **面向自学者的中文 LangChain/LangGraph 教程与企业级项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xiong-Zi-Long/langchain-langgraph-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-11-27 10 → 2026-12-09 12（+2）
+2026-11-27 10 → 2026-12-10 13（+3）
 
 
 ---

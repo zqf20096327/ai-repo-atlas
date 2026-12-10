@@ -1,6 +1,6 @@
 # trustabl/trustabl-aws
 
-⭐ 52 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/trustabl-aws) · 组织维护
+⭐ 52 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/trustabl/trustabl-aws) · 组织维护
 
 **在 AWS CI/CD 中扫描 AI Agent 仓库的可靠性问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-aws 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-11-10 53 → 2026-12-09 52（-1）
+2026-11-11 53 → 2026-12-10 52（-1）
 
 
 ---

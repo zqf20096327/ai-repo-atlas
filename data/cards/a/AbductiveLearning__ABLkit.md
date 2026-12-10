@@ -45,12 +45,12 @@ ABLkit 是实现 Abductive Learning（归纳学习）范式的 Python 工具包�
 ```mermaid
 xychart-beta
     title "AbductiveLearning/ABLkit 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 101 --> 104
     line [102, 103, 103]
 ```
 
-2026-11-10 102 → 2026-12-09 103（+1）
+2026-11-11 102 → 2026-12-10 103（+1）
 
 
 ---

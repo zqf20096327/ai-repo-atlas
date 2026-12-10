@@ -1,6 +1,6 @@
 # Hmbown/Hegelion
 
-⭐ 176 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/Hmbown/Hegelion) · [官网](https://hegelion-web.pages.dev/) · 个人维护
+⭐ 178 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/Hmbown/Hegelion) · [官网](https://hegelion-web.pages.dev/) · 个人维护
 
 **让 LLM 先自我对立再综合的辩证推理与自动编码 MCP 工具**
 
@@ -45,13 +45,13 @@ Hegelion 是一个 Python 库 + MCP 服务器，向 LLM 编辑器（Claude Deskt
 
 ```mermaid
 xychart-beta
-    title "Hmbown/Hegelion 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 174 --> 177
-    line [176, 175, 176]
+    title "Hmbown/Hegelion 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 174 --> 179
+    line [176, 175, 176, 178]
 ```
 
-2026-11-10 176 → 2026-12-09 176（+0）
+2026-11-11 176 → 2026-12-10 178（+2）
 
 
 ---

@@ -41,6 +41,18 @@ macOS 桌面应用（Rust + Tauri），读取本机 Claude Code、Codex CLI、An
 > L56: Each session is condensed into a cached digest, and the model drafts the report by project: key points first, detai
 > L110: ||Option|What you need|Redacted session text goes to|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brant-ruan/lantai 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-09 8 → 2026-12-10 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5f2f0bd8015e` · [字段定义](../../DATASET.md)*

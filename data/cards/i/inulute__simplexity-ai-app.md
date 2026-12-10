@@ -1,6 +1,6 @@
 # inulute/simplexity-ai-app
 
-⭐ 635 · JavaScript · GPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/inulute/simplexity-ai-app) · 个人维护
+⭐ 636 · JavaScript · GPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/inulute/simplexity-ai-app) · 个人维护
 
 **加载 Perplexity 网页服务的非官方 Electron 桌面客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "inulute/simplexity-ai-app 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-14", "2026-11-21", "2026-11-27", "2026-12-09"]
+    title "inulute/simplexity-ai-app 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-27", "2026-12-10"]
     y-axis "stars" 634 --> 638
-    line [635, 636, 637, 636, 635, 635]
+    line [636, 637, 636, 635, 636]
 ```
 
-2026-11-08 635 → 2026-12-09 635（+0）
+2026-11-10 636 → 2026-12-10 636（+0）
 
 
 ---

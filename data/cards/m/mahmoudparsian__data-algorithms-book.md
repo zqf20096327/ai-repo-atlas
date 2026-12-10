@@ -1,6 +1,6 @@
 # mahmoudparsian/data-algorithms-book
 
-⭐ 1,082 · Java · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-book) · [官网](http://mapreduce4hackers.com) · 个人维护
+⭐ 1,083 · Java · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-book) · [官网](http://mapreduce4hackers.com) · 个人维护
 
 **《Data Algorithms》图书源码：Spark 与 MapReduce 算法示例集**
 
@@ -45,12 +45,12 @@ O'Reilly 图书《Data Algorithms》的配套源码仓库，覆盖 31 章加 14 
 ```mermaid
 xychart-beta
     title "mahmoudparsian/data-algorithms-book 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 1081 --> 1083
-    line [1082, 1082]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 1081 --> 1084
+    line [1082, 1083]
 ```
 
-2026-12-07 1,082 → 2026-12-09 1,082（+0）
+2026-12-07 1,082 → 2026-12-10 1,083（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ketthub/clawUI
 
-⭐ 20 · TypeScript · MIT · 推送 2026-04-04 · [GitHub](https://github.com/ketthub/clawUI) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-04-04 · [GitHub](https://github.com/ketthub/clawUI) · 个人维护
 
 **已归档的 OpenClaw Gateway 桌面/网页聊天客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ketthub/clawUI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 19（-1）
 
 
 ---

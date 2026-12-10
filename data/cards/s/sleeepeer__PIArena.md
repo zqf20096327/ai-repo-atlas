@@ -1,6 +1,6 @@
 # sleeepeer/PIArena
 
-⭐ 58 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/sleeepeer/PIArena) · [官网](https://piarena.vercel.app) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/sleeepeer/PIArena) · [官网](https://piarena.vercel.app) · 组织维护
 
 **提示注入攻击与防御的评测平台与基准（ACL 2026）**
 
@@ -44,13 +44,13 @@ PIArena 是面向提示注入研究的工具箱与基准平台：提供即插即
 
 ```mermaid
 xychart-beta
-    title "sleeepeer/PIArena 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 56 --> 59
-    line [57, 58]
+    title "sleeepeer/PIArena 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-10 57 → 2026-12-09 58（+1）
+2026-11-11 57 → 2026-12-10 59（+2）
 
 
 ---

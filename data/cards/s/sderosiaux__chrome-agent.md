@@ -1,6 +1,6 @@
 # sderosiaux/chrome-agent
 
-⭐ 100 · Rust · MIT · 推送 2026-10-12 · [GitHub](https://github.com/sderosiaux/chrome-agent) · 个人维护 · 中文 README
+⭐ 101 · Rust · MIT · 推送 2026-10-12 · [GitHub](https://github.com/sderosiaux/chrome-agent) · 个人维护 · 中文 README
 
 **供 AI agent 驱动 Chrome 的 Rust CLI：执行操作并回报页面真实结果**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sderosiaux/chrome-agent 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 96 --> 101
-    line [97, 98, 99, 100, 100]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 96 --> 102
+    line [97, 98, 99, 100, 101]
 ```
 
-2026-11-10 97 → 2026-12-09 100（+3）
+2026-11-11 97 → 2026-12-10 101（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangssc/ai-security-audit-skills
 
-⭐ 3 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/wangssc/ai-security-audit-skills) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/wangssc/ai-security-audit-skills) · 个人维护 · 中文 README
 
 **审计 Electron/LLM 应用攻击面的三个只读 agent 安全技能**
 
@@ -40,6 +40,18 @@
 > L3: Three agent skills that read bytes off disk and report what an attacker would use first.
 > L6: Built for Agent Skills — works in Claude Code, Claude
 > L37: Each skill is self-contained: `SKILL.md`, `scripts/`, `references/`. Python 3.8+, standard
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangssc/ai-security-audit-skills 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # navidseyedain/ALAD
 
-⭐ 45 · JavaScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/navidseyedain/ALAD) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/navidseyedain/ALAD) · 个人维护
 
 **Chrome 标签页实时 AI 语音配音扩展，支持 78 种语言**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "navidseyedain/ALAD 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 35 --> 46
-    line [36, 37, 38, 40, 41, 42, 43, 45]
+    title "navidseyedain/ALAD 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 35 --> 47
+    line [36, 37, 38, 40, 41, 42, 43, 45, 46]
 ```
 
-2026-11-10 36 → 2026-12-09 45（+9）
+2026-11-11 36 → 2026-12-10 46（+10）
 
 
 ---

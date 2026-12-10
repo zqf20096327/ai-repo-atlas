@@ -1,6 +1,6 @@
 # Jasonliu-0/gemini3-xiefang-collection
 
-⭐ 41 · TypeScript · MIT · 推送 2025-12-14 · [GitHub](https://github.com/Jasonliu-0/gemini3-xiefang-collection) · [官网](https://gemini3-xiefang-collection.netlify.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **展示与分享 Gemini 3.0 AI 作品的 Web 社区平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

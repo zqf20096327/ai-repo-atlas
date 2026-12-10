@@ -1,6 +1,6 @@
 # maxgfr/csv-ai-analyzer
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maxgfr/csv-ai-analyzer) · [官网](https://maxgfr.github.io/csv-ai-analyzer) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/maxgfr/csv-ai-analyzer) · [官网](https://maxgfr.github.io/csv-ai-analyzer) · 个人维护
 
 **自托管浏览器端工具：用多家 AI 分析 CSV/Excel 数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maxgfr/csv-ai-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-10 86 → 2026-12-09 86（+0）
+2026-11-11 86 → 2026-12-10 86（+0）
 
 
 ---

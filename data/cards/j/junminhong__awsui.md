@@ -1,6 +1,6 @@
 # junminhong/awsui
 
-⭐ 125 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/junminhong/awsui) · [官网](https://junminhong.github.io/awsui/) · 个人维护 · 中文 README
+⭐ 126 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/junminhong/awsui) · [官网](https://junminhong.github.io/awsui/) · 个人维护 · 中文 README
 
 **为 CLI 与 AI 编码代理提供经校验的 AWS 上下文启动器**
 
@@ -46,12 +46,12 @@ Python CLI 工具，解决 AWS profile 命名因机器而异的问题：将项�
 ```mermaid
 xychart-beta
     title "junminhong/awsui 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-11-10 125 → 2026-12-09 125（+0）
+2026-11-11 125 → 2026-12-10 126（+1）
 
 
 ---

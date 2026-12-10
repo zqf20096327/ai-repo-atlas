@@ -1,6 +1,6 @@
 # mingchen666/DocTranslator
 
-⭐ 287 · Python · 推送 2026-09-30 · [GitHub](https://github.com/mingchen666/DocTranslator) · [官网](https://www.doctranslator.cn) · 个人维护 · 中文 README
+⭐ 288 · Python · 推送 2026-09-30 · [GitHub](https://github.com/mingchen666/DocTranslator) · [官网](https://www.doctranslator.cn) · 个人维护 · 中文 README
 
 **面向个人与团队的文档 AI 翻译 Web 应用，支持批量与多线程**
 
@@ -46,12 +46,12 @@ DocTranslator 是基于 Vue 3 + Flask + MySQL/SQLite 的文档翻译 Web 应用�
 ```mermaid
 xychart-beta
     title "mingchen666/DocTranslator 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 284 --> 288
-    line [285, 286, 287, 287]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 284 --> 289
+    line [285, 286, 287, 288]
 ```
 
-2026-11-10 285 → 2026-12-09 287（+2）
+2026-11-11 285 → 2026-12-10 288（+3）
 
 
 ---

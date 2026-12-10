@@ -1,6 +1,6 @@
 # ScientistCrew/scientistcrew
 
-⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/scientistcrew) · [官网](https://scientistcrew.github.io/scientistcrew/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/scientistcrew) · [官网](https://scientistcrew.github.io/scientistcrew/) · 个人维护
 
 **给科研者从代码仓库自动写作并校验学术论文的多智能体管线**
 
@@ -40,6 +40,18 @@
 > L1: ScientistCrew: a multi-agent crew of AI scientists that writes, checks, and polishes your paper. Nine teams hand off
 > L16: **ScientistCrew writes a paper from your research repository, and checks it as it goes.** Numbers are recomputed fr
 > L24: over 30 agents in nine teams, like a lab would, and checks every hand-off in code before the next agent starts.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ScientistCrew/scientistcrew 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 15
+    line [4, 14]
+```
+
+2026-12-09 4 → 2026-12-10 14（+10）
 
 
 ---

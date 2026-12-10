@@ -42,6 +42,18 @@
 > L46: - **这不是我写的加速内核。** 真正的技术全部来自下面这些开源项目，本仓库只是把它们**整合**成
 > L63: **本仓库不打包任何二进制**，`install.py` 只负责从上游 release 下载并校验 SHA256。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XL233QAQ/ComfyUI-ARC-BMG-XPU-Turbo 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `66ffb0c8c5bd` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mlmed/torchxrayvision
 
-⭐ 1,221 · Jupyter Notebook · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/mlmed/torchxrayvision) · [官网](https://mlmed.org/torchxrayvision) · 组织维护
+⭐ 1,222 · Jupyter Notebook · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/mlmed/torchxrayvision) · [官网](https://mlmed.org/torchxrayvision) · 组织维护
 
 **胸部 X 光数据集与预训练模型的 PyTorch 库，服务医学影像研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlmed/torchxrayvision 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 1215 --> 1222
-    line [1217, 1218, 1216, 1217, 1220, 1221, 1221]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 1215 --> 1223
+    line [1217, 1218, 1216, 1217, 1220, 1221, 1222]
 ```
 
-2026-11-10 1,217 → 2026-12-09 1,221（+4）
+2026-11-11 1,217 → 2026-12-10 1,222（+5）
 
 
 ---

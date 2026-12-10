@@ -1,6 +1,6 @@
 # dvd90/hone
 
-⭐ 4 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dvd90/hone) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dvd90/hone) · 个人维护
 
 **macOS 应用：改进提示词并对选中文本执行 AI 文本操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dvd90/hone 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-09 4（+1）
+2026-12-03 3 → 2026-12-10 5（+2）
 
 
 ---

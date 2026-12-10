@@ -44,13 +44,13 @@ ServiceNow 维护的 Python 框架，用结构化、可回放的会话日志（T
 
 ```mermaid
 xychart-beta
-    title "ServiceNow/TapeAgents 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "ServiceNow/TapeAgents 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 318 --> 321
-    line [319, 320]
+    line [319, 320, 320]
 ```
 
-2026-11-10 319 → 2026-12-09 320（+1）
+2026-11-11 319 → 2026-12-10 320（+1）
 
 
 ---

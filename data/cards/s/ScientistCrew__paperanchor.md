@@ -1,6 +1,6 @@
 # ScientistCrew/paperanchor
 
-⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/paperanchor) · [官网](https://scientistcrew.github.io/paperanchor/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/paperanchor) · [官网](https://scientistcrew.github.io/paperanchor/) · 组织维护
 
 **为 Claude Code 写作 agent 校验论文数字可复现性的插件**
 
@@ -40,6 +40,18 @@
 > L14: Nothing in that loop checks that a typed number follows from the data. PaperAnchor does, at the moment the number i
 > L15: typed. The agent leaves a short Python recipe beside each number, and a Claude Code hook reruns it on every edit. A
 > L208: The hooks target Claude Code. Any other agent or editor is covered by `paperanchor check` in CI and by the git
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ScientistCrew/paperanchor 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-09 13 → 2026-12-10 14（+1）
 
 
 ---

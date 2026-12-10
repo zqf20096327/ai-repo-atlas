@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks
 
-⭐ 20 · Python · MIT-0 · 推送 2026-09-04 · [GitHub](https://github.com/aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks) · [官网](https://aws.amazon.com/solutions/guidance/scalable-model-inference-and-agentic-ai-on-amazon-eks/) · 组织维护
+⭐ 21 · Python · MIT-0 · 推送 2026-09-04 · [GitHub](https://github.com/aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks) · [官网](https://aws.amazon.com/solutions/guidance/scalable-model-inference-and-agentic-ai-on-amazon-eks/) · 组织维护
 
 **AWS 参考架构：在 Amazon EKS 上部署可扩展的 LLM 推理与 Agentic AI 平台**
 
@@ -45,12 +45,12 @@ AWS Solutions Library 的部署指南（Guidance），在 Amazon EKS 上构建�
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

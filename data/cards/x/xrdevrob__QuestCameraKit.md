@@ -1,6 +1,6 @@
 # xrdevrob/QuestCameraKit
 
-⭐ 587 · C# · MIT · 推送 2026-09-23 · [GitHub](https://github.com/xrdevrob/QuestCameraKit) · [官网](https://bento.me/xrdevrob) · 个人维护
+⭐ 588 · C# · MIT · 推送 2026-09-23 · [GitHub](https://github.com/xrdevrob/QuestCameraKit) · [官网](https://bento.me/xrdevrob) · 个人维护
 
 **Meta Quest 摄像头 API 的 Unity 示例集：取色/检测/QR/着色器/语音问答/串流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xrdevrob/QuestCameraKit 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 581 --> 588
-    line [582, 583, 584, 585, 586, 587, 587]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 581 --> 589
+    line [582, 583, 584, 585, 586, 587, 588]
 ```
 
-2026-11-10 582 → 2026-12-09 587（+5）
+2026-11-11 582 → 2026-12-10 588（+6）
 
 
 ---

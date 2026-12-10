@@ -1,6 +1,6 @@
 # AI-Prompt-Development/chain-of-thought-prompts
 
-⭐ 11 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/chain-of-thought-prompts) · [官网](https://AI-Prompt-Development.github.io/chain-of-thought-prompts) · 个人维护
+⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/chain-of-thought-prompts) · [官网](https://AI-Prompt-Development.github.io/chain-of-thought-prompts) · 个人维护
 
 **面向 LLM 用户的思维链类提示词集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/chain-of-thought-prompts 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-04 11 → 2026-12-09 11（+0）
+2026-12-04 11 → 2026-12-10 12（+1）
 
 
 ---

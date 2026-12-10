@@ -1,6 +1,6 @@
 # femto/minion
 
-⭐ 151 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/femto/minion) · 组织维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/femto/minion) · 组织维护 · 中文 README
 
 **Python agent 框架：通过代码执行与多模型接入处理各类查询**
 
@@ -46,12 +46,12 @@ Minion 是一个 Python agent 框架，核心组件包括 CodeAgent（支持工�
 ```mermaid
 xychart-beta
     title "femto/minion 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 150 --> 153
-    line [152, 151, 151]
+    line [152, 151, 152]
 ```
 
-2026-11-10 152 → 2026-12-09 151（-1）
+2026-11-11 152 → 2026-12-10 152（+0）
 
 
 ---

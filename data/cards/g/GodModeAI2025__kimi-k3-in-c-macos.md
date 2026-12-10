@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GodModeAI2025/kimi-k3-in-c-macos 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "GodModeAI2025/kimi-k3-in-c-macos 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

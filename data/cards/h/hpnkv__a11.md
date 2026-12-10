@@ -1,6 +1,6 @@
 # hpnkv/a11
 
-⭐ 12 · C++ · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/hpnkv/a11) · [官网](https://a11.to) · 组织维护
+⭐ 12 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/hpnkv/a11) · [官网](https://a11.to) · 组织维护
 
 **面向 AI agent 与模型应用的流式动作运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hpnkv/a11 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "hpnkv/a11 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

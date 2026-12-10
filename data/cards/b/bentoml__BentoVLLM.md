@@ -1,6 +1,6 @@
 # bentoml/BentoVLLM
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/bentoml/BentoVLLM) · 组织维护
+⭐ 175 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoVLLM) · 组织维护
 
 **用 vLLM 与 BentoML 自托管部署开源 LLM 的示例集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bentoml/BentoVLLM 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-10"]
     y-axis "stars" 174 --> 177
     line [175, 176, 175, 175]
 ```
 
-2026-11-10 175 → 2026-12-09 175（+0）
+2026-11-11 175 → 2026-12-10 175（+0）
 
 
 ---

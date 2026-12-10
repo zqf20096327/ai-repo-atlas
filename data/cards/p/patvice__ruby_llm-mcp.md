@@ -1,6 +1,6 @@
 # patvice/ruby_llm-mcp
 
-⭐ 269 · Ruby · MIT · 推送 2026-10-08 · [GitHub](https://github.com/patvice/ruby_llm-mcp) · [官网](https://www.rubyllm-mcp.com/) · 个人维护
+⭐ 270 · Ruby · MIT · 推送 2026-10-08 · [GitHub](https://github.com/patvice/ruby_llm-mcp) · [官网](https://www.rubyllm-mcp.com/) · 个人维护
 
 **Ruby/RubyLLM 的 MCP 客户端库：在 Ruby 应用中接入 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patvice/ruby_llm-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 268 --> 270
-    line [269, 269]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 268 --> 271
+    line [269, 270]
 ```
 
-2026-11-10 269 → 2026-12-09 269（+0）
+2026-11-11 269 → 2026-12-10 270（+1）
 
 
 ---

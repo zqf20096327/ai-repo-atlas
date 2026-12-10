@@ -1,6 +1,6 @@
 # JuneYaooo/open-medical
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/JuneYaooo/open-medical) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/JuneYaooo/open-medical) · 个人维护 · 中文 README
 
 **面向医生的开源本地优先桌面 Agent，管理患者、知识与任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuneYaooo/open-medical 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 14 --> 22
-    line [15, 16, 17, 18, 19, 21, 21]
+    title "JuneYaooo/open-medical 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 21, 22]
 ```
 
-2026-11-10 15 → 2026-12-09 21（+6）
+2026-11-11 16 → 2026-12-10 22（+6）
 
 
 ---

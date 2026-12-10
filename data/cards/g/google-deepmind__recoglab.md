@@ -1,6 +1,6 @@
 # google-deepmind/recoglab
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/recoglab) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/recoglab) · 组织维护
 
 **生成关系推理文字题以测试 LLM 认知能力的研究框架**
 
@@ -45,12 +45,12 @@ DeepMind 随 ICLR 2025 论文发布的代码库：面向认知科学与 NLP 研�
 ```mermaid
 xychart-beta
     title "google-deepmind/recoglab 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

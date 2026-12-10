@@ -44,13 +44,13 @@ Pragmatic AI Labs 维护的 Rust 数据工程教学仓库：编目 31 门已上�
 
 ```mermaid
 xychart-beta
-    title "paiml/rust-de-specialization 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "paiml/rust-de-specialization 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

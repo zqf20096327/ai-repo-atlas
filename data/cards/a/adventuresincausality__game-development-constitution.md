@@ -1,6 +1,6 @@
 # adventuresincausality/game-development-constitution
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/adventuresincausality/game-development-constitution) · [官网](https://adventuresincausality.com/) · 个人维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/adventuresincausality/game-development-constitution) · [官网](https://adventuresincausality.com/) · 个人维护
 
 **游戏开发原则知识库：146 条证据标注的引擎无关原则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adventuresincausality/game-development-constitution 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

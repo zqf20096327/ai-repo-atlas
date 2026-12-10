@@ -1,6 +1,6 @@
 # SimonSaysGiveMeSmile/SoA-Web
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/SimonSaysGiveMeSmile/SoA-Web) · [官网](https://soa-web-ten.vercel.app) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/SimonSaysGiveMeSmile/SoA-Web) · [官网](https://soa-web-ten.vercel.app) · 个人维护
 
 **浏览器版远程终端：WebSocket 流式承载服务器端 PTY 会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimonSaysGiveMeSmile/SoA-Web 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 14（-1）
 
 
 ---

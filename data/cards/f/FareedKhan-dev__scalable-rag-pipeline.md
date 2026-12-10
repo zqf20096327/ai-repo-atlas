@@ -1,6 +1,6 @@
 # FareedKhan-dev/scalable-rag-pipeline
 
-⭐ 171 · Python · MIT · 推送 2025-12-27 · [GitHub](https://github.com/FareedKhan-dev/scalable-rag-pipeline) · [官网](https://medium.com/@fareedkhandev/1168dcd36260) · 个人维护
+⭐ 172 · Python · MIT · 推送 2025-12-27 · [GitHub](https://github.com/FareedKhan-dev/scalable-rag-pipeline) · [官网](https://medium.com/@fareedkhandev/1168dcd36260) · 个人维护
 
 **AWS EKS 上的生产级 Agentic RAG 平台：Terraform+Ray+混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/scalable-rag-pipeline 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 166 --> 172
-    line [167, 168, 169, 170, 171, 171]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 166 --> 173
+    line [167, 168, 169, 170, 171, 172]
 ```
 
-2026-11-10 167 → 2026-12-09 171（+4）
+2026-11-11 167 → 2026-12-10 172（+5）
 
 
 ---

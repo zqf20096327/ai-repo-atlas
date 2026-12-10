@@ -1,6 +1,6 @@
 # hefgi/ecluse
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hefgi/ecluse) · [官网](https://hefgi.github.io/ecluse/) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hefgi/ecluse) · [官网](https://hefgi.github.io/ecluse/) · 个人维护
 
 **给编码 agent 的临时本地开发环境工具：并行隔离、无冲突**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI，为并行运行的编码 agent（Claude Code、Cursor、Cod
 ```mermaid
 xychart-beta
     title "hefgi/ecluse 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

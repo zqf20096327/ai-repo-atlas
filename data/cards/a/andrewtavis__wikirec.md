@@ -43,13 +43,13 @@ wikirec 是一个 Python 推荐框架：从任意语言的维基百科 dump 下�
 
 ```mermaid
 xychart-beta
-    title "andrewtavis/wikirec 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "andrewtavis/wikirec 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 20 --> 23
-    line [22, 21]
+    line [22, 21, 21]
 ```
 
-2026-11-10 22 → 2026-12-09 21（-1）
+2026-11-11 22 → 2026-12-10 21（-1）
 
 
 ---

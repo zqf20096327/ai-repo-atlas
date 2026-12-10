@@ -1,6 +1,6 @@
 # anticipate218/llm-agent-interview-bank
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anticipate218/llm-agent-interview-bank) · [官网](https://anticipate218.github.io/llm-agent-interview-bank/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anticipate218/llm-agent-interview-bank) · [官网](https://anticipate218.github.io/llm-agent-interview-bank/) · 个人维护 · 中文 README
 
 **面向求职者的大模型与 Agent 面试题库（2845 题）+ 在线刷题站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anticipate218/llm-agent-interview-bank 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-12-09 3（+0）
+2026-11-25 3 → 2026-12-10 4（+1）
 
 
 ---

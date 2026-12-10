@@ -1,6 +1,6 @@
 # Blackleets/aegis
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blackleets/aegis) · [官网](https://aegis-sage-eight.vercel.app) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blackleets/aegis) · [官网](https://aegis-sage-eight.vercel.app) · 个人维护
 
 **自托管 OSINT 态势感知平台：实时地图层+侦察工具+AI 简报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Blackleets/aegis 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-10 27 → 2026-12-09 28（+1）
+2026-11-11 27 → 2026-12-10 29（+2）
 
 
 ---

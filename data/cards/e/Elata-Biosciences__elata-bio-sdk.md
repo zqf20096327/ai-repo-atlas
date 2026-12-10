@@ -1,6 +1,6 @@
 # Elata-Biosciences/elata-bio-sdk
 
-⭐ 92 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/Elata-Biosciences/elata-bio-sdk) · [官网](https://docs.elata.bio/sdk/overview) · 组织维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Elata-Biosciences/elata-bio-sdk) · [官网](https://docs.elata.bio/sdk/overview) · 组织维护
 
 **跨平台生物信号 SDK：EEG 管线与浏览器 rPPG 处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Elata-Biosciences/elata-bio-sdk 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 90 --> 93
+    line [92, 91]
 ```
 
-2026-11-10 92 → 2026-12-09 92（+0）
+2026-11-11 92 → 2026-12-10 91（-1）
 
 
 ---

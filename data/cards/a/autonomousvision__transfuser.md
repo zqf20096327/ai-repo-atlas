@@ -1,6 +1,6 @@
 # autonomousvision/transfuser
 
-⭐ 1,616 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/autonomousvision/transfuser) · 组织维护
+⭐ 1,618 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/autonomousvision/transfuser) · 组织维护
 
 **基于 Transformer 传感器融合的端到端自动驾驶模仿学习模型**
 
@@ -45,12 +45,12 @@ PAMI 2023 论文 TransFuser 的官方代码库，为 CVPR 2021 多模态融合 T
 ```mermaid
 xychart-beta
     title "autonomousvision/transfuser 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 1611 --> 1617
-    line [1612, 1614, 1615, 1616, 1616]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 1611 --> 1619
+    line [1612, 1614, 1615, 1616, 1618]
 ```
 
-2026-11-10 1,612 → 2026-12-09 1,616（+4）
+2026-11-11 1,612 → 2026-12-10 1,618（+6）
 
 
 ---

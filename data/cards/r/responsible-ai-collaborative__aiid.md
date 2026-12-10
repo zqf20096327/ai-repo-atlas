@@ -1,6 +1,6 @@
 # responsible-ai-collaborative/aiid
 
-⭐ 283 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
+⭐ 284 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
 
 **人工智能事故数据库：收录与编目 AI 事故事件**
 
@@ -46,12 +46,12 @@ AI Incident Database 是一个开源的 AI 事故数据库项目，目标是识�
 ```mermaid
 xychart-beta
     title "responsible-ai-collaborative/aiid 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 277 --> 284
-    line [278, 279, 280, 281, 282, 283, 283]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 277 --> 285
+    line [278, 279, 280, 281, 282, 283, 284]
 ```
 
-2026-11-10 278 → 2026-12-09 283（+5）
+2026-11-11 278 → 2026-12-10 284（+6）
 
 
 ---

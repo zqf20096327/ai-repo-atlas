@@ -45,13 +45,13 @@ CoSAI（OASIS 开放项目）维护的 AI 安全框架仓库，核心为 CoSAI R
 
 ```mermaid
 xychart-beta
-    title "cosai-oasis/secure-ai-tooling 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 104 --> 109
-    line [105, 107, 108, 108]
+    title "cosai-oasis/secure-ai-tooling 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 106 --> 109
+    line [107, 108, 108]
 ```
 
-2026-11-10 105 → 2026-12-09 108（+3）
+2026-11-11 107 → 2026-12-10 108（+1）
 
 
 ---

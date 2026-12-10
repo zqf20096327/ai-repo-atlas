@@ -1,6 +1,6 @@
 # Cansiny0320/dsh-bili-whale-dashboard
 
-⭐ 6 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Cansiny0320/dsh-bili-whale-dashboard) · [官网](https://github.com/Cansiny0320/dsh-bili-whale-dashboard/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **B 站鲸鱼娘 agent 的配套管理后台：看日记、审回复、调人设**
 
@@ -11,7 +11,7 @@ dsh-bili-whale 原版插件的 DSH Web 插件形式管理后台，提供概览�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

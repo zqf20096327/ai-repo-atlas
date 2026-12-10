@@ -45,12 +45,12 @@ DingoSpeed 是可自部署的 Hugging Face 镜像服务：缓存首次下载的�
 ```mermaid
 xychart-beta
     title "dingodb/dingospeed 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-10 53 → 2026-12-09 53（+0）
+2026-11-11 53 → 2026-12-10 53（+0）
 
 
 ---

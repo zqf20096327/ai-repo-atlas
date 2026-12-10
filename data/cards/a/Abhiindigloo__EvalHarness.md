@@ -1,6 +1,6 @@
 # Abhiindigloo/EvalHarness
 
-⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
 
 **帮开发者找出通过自家测试的最便宜 AI 模型的评测与路由工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Abhiindigloo/EvalHarness 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 12
     line [3, 4, 7, 3, 7, 11, 11]
 ```
 
-2026-10-29 3 → 2026-12-09 11（+8）
+2026-10-30 3 → 2026-12-10 11（+8）
 
 
 ---

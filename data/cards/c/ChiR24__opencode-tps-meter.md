@@ -1,6 +1,6 @@
 # ChiR24/opencode-tps-meter
 
-⭐ 40 · TypeScript · 推送 2026-11-05 · [GitHub](https://github.com/ChiR24/opencode-tps-meter) · 个人维护
+⭐ 42 · TypeScript · 推送 2026-11-05 · [GitHub](https://github.com/ChiR24/opencode-tps-meter) · 个人维护
 
 **OpenCode 插件：实时显示 AI token 吞吐率（TPS）仪表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChiR24/opencode-tps-meter 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 37 --> 43
+    line [38, 39, 40, 42]
 ```
 
-2026-11-10 38 → 2026-12-09 40（+2）
+2026-11-11 38 → 2026-12-10 42（+4）
 
 
 ---

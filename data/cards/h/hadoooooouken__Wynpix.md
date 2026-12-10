@@ -1,6 +1,6 @@
 # hadoooooouken/Wynpix
 
-⭐ 16 · C++ · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护 · 中文 README
+⭐ 16 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护 · 中文 README
 
 **Windows 用户的快速 GPU 加速图片查看器，含实时 AI 放大**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hadoooooouken/Wynpix 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 10 --> 17
     line [11, 12, 14, 15, 16, 16]
 ```
 
-2026-11-10 11 → 2026-12-09 16（+5）
+2026-11-11 11 → 2026-12-10 16（+5）
 
 
 ---

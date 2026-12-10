@@ -1,6 +1,6 @@
 # AmbiqAI/sleepkit
 
-⭐ 34 · HTML · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/AmbiqAI/sleepkit) · [官网](https://ambiqai.github.io/sleepkit/) · 组织维护
+⭐ 33 · HTML · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/AmbiqAI/sleepkit) · [官网](https://ambiqai.github.io/sleepkit/) · 组织维护
 
 **超低功耗 Ambiq SoC 上的实时睡眠监测 AI 开发套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmbiqAI/sleepkit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    line [32, 33, 34, 33]
 ```
 
-2026-11-10 32 → 2026-12-09 34（+2）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

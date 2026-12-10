@@ -1,6 +1,6 @@
 # thededman/ai-plays-mario
 
-⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
 
 **在 Mac 本地用强化学习与 LLM 教练自学玩《超级马里奥兄弟》的项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thededman/ai-plays-mario 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    title "thededman/ai-plays-mario 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-04 4 → 2026-12-09 5（+1）
+2026-12-04 4 → 2026-12-10 5（+1）
 
 
 ---

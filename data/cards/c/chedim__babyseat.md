@@ -1,6 +1,6 @@
 # chedim/babyseat
 
-⭐ 22 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
 **本地运行的带实时记忆的 LLM 代理座椅，替代全量聊天历史**
 
@@ -45,13 +45,13 @@ babyseat 是一个本地优先的 AI 运行时：作为 OpenAI 兼容代理坐�
 
 ```mermaid
 xychart-beta
-    title "chedim/babyseat 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 19 --> 24
-    line [20, 22, 23, 22, 22]
+    title "chedim/babyseat 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 22, 22]
 ```
 
-2026-11-10 20 → 2026-12-09 22（+2）
+2026-11-11 22 → 2026-12-10 22（+0）
 
 
 ---

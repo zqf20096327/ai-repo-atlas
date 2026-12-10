@@ -1,6 +1,6 @@
 # Tibab222/cvMaker
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Tibab222/cvMaker) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Tibab222/cvMaker) · 个人维护
 
 **本地优先的开源简历与求职管理桌面平台，含语义匹配**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tibab222/cvMaker 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-10 22 → 2026-12-09 21（-1）
+2026-11-11 22 → 2026-12-10 21（-1）
 
 
 ---

@@ -44,13 +44,13 @@ MSc 数据科学项目的公开研究工件，对比 YOLOv5s、YOLOv7、YOLOv8s 
 
 ```mermaid
 xychart-beta
-    title "Nizarassad/Weapon-Detection 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Nizarassad/Weapon-Detection 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

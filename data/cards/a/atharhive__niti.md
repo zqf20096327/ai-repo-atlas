@@ -1,6 +1,6 @@
 # atharhive/niti
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/atharhive/niti) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/atharhive/niti) · 个人维护
 
 **面向印度会计师事务所的本地离线 AI 代理工作台**
 
@@ -40,6 +40,18 @@
 > L21: **Niti is a local AI workbench for Indian CA firms.** It turns tax documents into reviewable draft computations and
 > L25: The local model plans and chooses tools. Deterministic Python code computes rupee amounts. The CA reviews drafts an
 > L61: The browser UI and Python sidecar are the fastest way to explore the repository. A bundled Sharma synthetic workflo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atharhive/niti 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 66
+    line [3, 61]
+```
+
+2026-12-09 3 → 2026-12-10 61（+58）
 
 
 ---

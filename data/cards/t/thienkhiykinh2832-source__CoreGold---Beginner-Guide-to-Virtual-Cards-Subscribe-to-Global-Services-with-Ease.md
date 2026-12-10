@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/CoreGold---Beginner-Guide-to-Virtual-Cards-Subscribe-to-Global-Services-with-Ease
 
-⭐ 135 · 推送 2026-10-29 · [GitHub](https://github.com/thienkhiykinh2832-source/CoreGold---Beginner-Guide-to-Virtual-Cards-Subscribe-to-Global-Services-with-Ease) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 132 · 推送 2026-10-29 · [GitHub](https://github.com/thienkhiykinh2832-source/CoreGold---Beginner-Guide-to-Virtual-Cards-Subscribe-to-Global-Services-with-Ease) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **CoreGold 虚拟信用卡服务的订阅付款教程（含 AI 工具付费）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thienkhiykinh2832-source/CoreGold---Beginner-Guide-to-Virtual-Cards-Subscribe-to-Global-Services-with-Ease 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 72 --> 140
-    line [77, 90, 95, 100, 101, 99, 100, 103, 104, 118, 119, 120, 128, 135]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 86 --> 139
+    line [90, 95, 100, 101, 99, 100, 103, 104, 118, 119, 120, 128, 135, 132]
 ```
 
-2026-11-10 77 → 2026-12-09 135（+58）
+2026-11-11 90 → 2026-12-10 132（+42）
 
 
 ---

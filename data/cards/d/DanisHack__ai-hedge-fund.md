@@ -1,6 +1,6 @@
 # DanisHack/ai-hedge-fund
 
-⭐ 23 · Python · MIT · 推送 2026-02-13 · [GitHub](https://github.com/DanisHack/ai-hedge-fund) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-02-13 · [GitHub](https://github.com/DanisHack/ai-hedge-fund) · 个人维护
 
 **多 agent LLM 股票分析与纸面交易系统，供学习研究**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DanisHack/ai-hedge-fund 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 24（+1）
 
 
 ---

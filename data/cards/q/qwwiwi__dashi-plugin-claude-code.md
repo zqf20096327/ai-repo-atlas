@@ -1,6 +1,6 @@
 # qwwiwi/dashi-plugin-claude-code
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/qwwiwi/dashi-plugin-claude-code) · 个人维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/qwwiwi/dashi-plugin-claude-code) · 个人维护
 
 **把 Claude Code 会话接入 Telegram 的频道插件，单一会话免按条计费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qwwiwi/dashi-plugin-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

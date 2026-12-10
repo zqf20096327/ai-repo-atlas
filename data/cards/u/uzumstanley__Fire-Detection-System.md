@@ -1,6 +1,6 @@
 # uzumstanley/Fire-Detection-System
 
-⭐ 14 · Python · 推送 2025-12-13 · [GitHub](https://github.com/uzumstanley/Fire-Detection-System) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 YOLOv8 的火焰检测系统，识别图像和视频中的火情**
 

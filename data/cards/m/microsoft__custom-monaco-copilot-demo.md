@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/custom-monaco-copilot-demo 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-08 52 → 2026-12-09 52（+0）
+2026-11-11 52 → 2026-12-10 52（+0）
 
 
 ---

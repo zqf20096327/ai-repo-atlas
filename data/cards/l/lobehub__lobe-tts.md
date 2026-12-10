@@ -1,6 +1,6 @@
 # lobehub/lobe-tts
 
-⭐ 808 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lobehub/lobe-tts) · [官网](https://tts.lobehub.com) · 组织维护
+⭐ 808 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-tts) · [官网](https://tts.lobehub.com) · 组织维护
 
 **给应用加语音的 TTS/STT 库：服务端与浏览器均可运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lobehub/lobe-tts 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09"]
+    title "lobehub/lobe-tts 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 807 --> 813
-    line [810, 812, 811, 810, 809, 808]
+    line [810, 812, 811, 810, 809, 808, 808]
 ```
 
-2026-11-10 810 → 2026-12-09 808（-2）
+2026-11-11 810 → 2026-12-10 808（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dotnet/infer
 
-⭐ 1,611 · C# · MIT · 推送 2026-07-14 · [GitHub](https://github.com/dotnet/infer) · [官网](https://dotnet.github.io/infer/) · 组织维护
+⭐ 1,612 · C# · MIT · 推送 2026-07-14 · [GitHub](https://github.com/dotnet/infer) · [官网](https://dotnet.github.io/infer/) · 组织维护
 
 **在图模型上运行贝叶斯推断的 .NET 概率编程框架**
 
@@ -45,12 +45,12 @@ Infer.NET 是用于在图模型上运行贝叶斯推断、并可做概率编程�
 ```mermaid
 xychart-beta
     title "dotnet/infer 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-06", "2026-12-10"]
     y-axis "stars" 1610 --> 1614
-    line [1613, 1612, 1611, 1611]
+    line [1613, 1612, 1611, 1612]
 ```
 
-2026-11-10 1,613 → 2026-12-09 1,611（-2）
+2026-11-11 1,613 → 2026-12-10 1,612（-1）
 
 
 ---

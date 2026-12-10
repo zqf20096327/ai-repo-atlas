@@ -1,6 +1,6 @@
 # jee599/contextzip
 
-⭐ 26 · Rust · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/jee599/contextzip) · 个人维护 · 中文 README
+⭐ 27 · Rust · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/jee599/contextzip) · 个人维护 · 中文 README
 
 **压缩 CLI 输出以节省 AI 编程助手上下文的 Rust 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jee599/contextzip 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

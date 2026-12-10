@@ -1,6 +1,6 @@
 # samueldobbie/markup
 
-⭐ 271 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
 **面向 NLP/ML 工作者的 AI 辅助文档标注工具**
 
@@ -45,12 +45,12 @@ Web 端标注工具，把非结构化文档转换为 NLP/ML 任务所需的结�
 ```mermaid
 xychart-beta
     title "samueldobbie/markup 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-10 271 → 2026-12-09 271（+0）
+2026-11-11 271 → 2026-12-10 271（+0）
 
 
 ---

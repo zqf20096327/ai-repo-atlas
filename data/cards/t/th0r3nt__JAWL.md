@@ -1,6 +1,6 @@
 # th0r3nt/JAWL
 
-⭐ 39 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/th0r3nt/JAWL) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/th0r3nt/JAWL) · 个人维护 · 中文 README
 
 **构建持续循环自主 AI agent 的异步 Python 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "th0r3nt/JAWL 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 37 --> 41
+    line [40, 39, 38]
 ```
 
-2026-11-10 40 → 2026-12-09 39（-1）
+2026-11-11 40 → 2026-12-10 38（-2）
 
 
 ---

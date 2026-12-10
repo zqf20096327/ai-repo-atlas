@@ -1,6 +1,6 @@
 # SPREsxm/claude-pcb-designer
 
-⭐ 29 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SPREsxm/claude-pcb-designer) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SPREsxm/claude-pcb-designer) · 个人维护 · 中文 README
 
 **让 AI 编程代理执行 PCB 设计、评审与投板发布的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SPREsxm/claude-pcb-designer 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 13 --> 30
-    line [15, 14, 15, 23, 25, 26, 28, 29]
+    title "SPREsxm/claude-pcb-designer 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 31
+    line [15, 14, 15, 23, 25, 26, 28, 29, 30]
 ```
 
-2026-11-10 15 → 2026-12-09 29（+14）
+2026-11-11 15 → 2026-12-10 30（+15）
 
 
 ---

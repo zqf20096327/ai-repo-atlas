@@ -1,6 +1,6 @@
 # logjuicer/logjuicer
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/logjuicer/logjuicer) · [官网](https://logjuicer.github.io) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/logjuicer/logjuicer) · [官网](https://logjuicer.github.io) · 组织维护
 
 **基于基线对比从日志中提取异常的命令行工具**
 
@@ -45,12 +45,12 @@ Rust 编写的日志异常提取工具：基于基线日志与目标日志对比
 ```mermaid
 xychart-beta
     title "logjuicer/logjuicer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

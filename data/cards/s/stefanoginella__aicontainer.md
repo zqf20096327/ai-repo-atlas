@@ -1,6 +1,6 @@
 # stefanoginella/aicontainer
 
-⭐ 24 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
 
 **沙箱化 devcontainer：安全运行开启自动批准的 AI 编程 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stefanoginella/aicontainer 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-02", "2026-12-10"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-10 22 → 2026-12-09 24（+2）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

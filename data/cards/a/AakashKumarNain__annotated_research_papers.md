@@ -1,6 +1,6 @@
 # AakashKumarNain/annotated_research_papers
 
-⭐ 2,808 · MIT · 推送 2026-08-29 · [GitHub](https://github.com/AakashKumarNain/annotated_research_papers) · 个人维护
+⭐ 2,809 · MIT · 推送 2026-08-29 · [GitHub](https://github.com/AakashKumarNain/annotated_research_papers) · 个人维护
 
 **深度学习研究论文的批注共享库，帮助读者理解论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AakashKumarNain/annotated_research_papers 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2802 --> 2809
-    line [2803, 2804, 2803, 2804, 2803, 2805, 2807, 2808, 2808]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 2802 --> 2810
+    line [2803, 2804, 2803, 2804, 2803, 2805, 2807, 2808, 2809]
 ```
 
-2026-11-10 2,803 → 2026-12-09 2,808（+5）
+2026-11-11 2,803 → 2026-12-10 2,809（+6）
 
 
 ---

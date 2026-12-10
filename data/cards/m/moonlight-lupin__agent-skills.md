@@ -1,6 +1,6 @@
 # moonlight-lupin/agent-skills
 
-⭐ 140 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/moonlight-lupin/agent-skills) · [官网](https://hermes-agent.nousresearch.com) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/moonlight-lupin/agent-skills) · [官网](https://hermes-agent.nousresearch.com) · 个人维护
 
 **面向 Hermes Agent 的跨领域 agent 技能与插件集合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "moonlight-lupin/agent-skills 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 120 --> 141
-    line [121, 123, 128, 131, 132, 133, 135, 136, 137, 139, 140]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 122 --> 142
+    line [123, 128, 131, 132, 133, 135, 136, 137, 139, 140, 141]
 ```
 
-2026-11-10 121 → 2026-12-09 140（+19）
+2026-11-11 123 → 2026-12-10 141（+18）
 
 
 ---

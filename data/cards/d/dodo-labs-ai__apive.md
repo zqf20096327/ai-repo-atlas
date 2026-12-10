@@ -1,6 +1,6 @@
 # dodo-labs-ai/apive
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
 
 **为编码 agent 提供团队知识库检索的 MCP 记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dodo-labs-ai/apive 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-12-07 106 → 2026-12-09 106（+0）
+2026-12-07 106 → 2026-12-10 106（+0）
 
 
 ---

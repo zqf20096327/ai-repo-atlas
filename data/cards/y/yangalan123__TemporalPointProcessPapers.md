@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yangalan123/TemporalPointProcessPapers 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 123 --> 125
     line [124, 124]
 ```
 
-2026-11-10 124 → 2026-12-09 124（+0）
+2026-11-11 124 → 2026-12-10 124（+0）
 
 
 ---

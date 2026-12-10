@@ -1,6 +1,6 @@
 # maxgfr/awesome-stars
 
-⭐ 23 · 推送 2026-12-07 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
+⭐ 23 · 推送 2026-12-09 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
 
 **个人 GitHub Star 清单：按 AI 排序、可搜索、每日重建**
 
@@ -39,6 +39,18 @@
 
 > L3: > My GitHub stars, sorted and rebuilt every day by starsmith. Want the same for your stars? It takes one GitHub Acti
 > L7: **🔎 Search all 4,621 stars**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maxgfr/awesome-stars 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-09 23 → 2026-12-10 23（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Java 教学项目，演示 SpringAI 与 SpringBoot3 集成，支持 Ollama、Ope
 
 ```mermaid
 xychart-beta
-    title "java-up-up/damai-ai 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 65 --> 69
-    line [66, 67, 68, 68]
+    title "java-up-up/damai-ai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 66 --> 69
+    line [67, 68, 68]
 ```
 
-2026-11-10 66 → 2026-12-09 68（+2）
+2026-11-11 67 → 2026-12-10 68（+1）
 
 
 ---

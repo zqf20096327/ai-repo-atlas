@@ -1,6 +1,6 @@
 # BramVanroy/spacy_conll
 
-⭐ 82 · Python · BSD-2-Clause · 推送 2026-11-26 · [GitHub](https://github.com/BramVanroy/spacy_conll) · [官网](https://bramvanroy.github.io/spacy_conll/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **spaCy 管道组件：解析结果与 CoNLL-U 格式互转**
 
@@ -11,7 +11,7 @@ spacy-conll 是一个 spaCy 管道组件，将已解析文档格式化为 CoNLL-
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

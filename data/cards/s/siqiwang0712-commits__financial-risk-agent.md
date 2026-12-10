@@ -45,13 +45,13 @@ FinRisk Guardian 从 SEC 年报等企业文件中检索事实，将受限的 LLM
 
 ```mermaid
 xychart-beta
-    title "siqiwang0712-commits/financial-risk-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-29", "2026-12-09"]
+    title "siqiwang0712-commits/financial-risk-agent 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-29", "2026-12-09", "2026-12-10"]
     y-axis "stars" 70 --> 77
-    line [76, 75, 71, 72]
+    line [76, 75, 71, 72, 72]
 ```
 
-2026-11-10 76 → 2026-12-09 72（-4）
+2026-11-11 76 → 2026-12-10 72（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # MetcalfSolutions/Satori
 
-⭐ 127 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/MetcalfSolutions/Satori) · [官网](https://metcalf.solutions/satori/) · 个人维护
+⭐ 128 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/MetcalfSolutions/Satori) · [官网](https://metcalf.solutions/satori/) · 个人维护
 
 **面向成年人内省对话的 Claude Code 技能：反思式陪伴而非建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MetcalfSolutions/Satori 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 117 --> 128
-    line [118, 119, 120, 121, 123, 124, 125, 126, 127, 127]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 117 --> 129
+    line [118, 119, 120, 121, 123, 124, 125, 126, 127, 128]
 ```
 
-2026-11-10 118 → 2026-12-09 127（+9）
+2026-11-11 118 → 2026-12-10 128（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # tylerjrbuell/reactive-agents-ts
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tylerjrbuell/reactive-agents-ts) · [官网](https://docs.reactiveagents.dev) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tylerjrbuell/reactive-agents-ts) · [官网](https://docs.reactiveagents.dev) · 个人维护
 
 **TypeScript agent 开发框架：可控制、可审计、本地/云端模型同代码运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tylerjrbuell/reactive-agents-ts 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-11-10 31 → 2026-12-09 34（+3）
+2026-11-11 32 → 2026-12-10 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tacticocc/Jevbridge
 
-⭐ 52 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tacticocc/Jevbridge) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tacticocc/Jevbridge) · 个人维护
 
 **把 TypeSafe Jev 接入 LLM 的 MCP/ACP 决策适配器**
 
@@ -46,12 +46,12 @@ Node 22 零依赖库，附带 MCP 与 ACP stdio 二进制。它把 TypeSafe Jev�
 ```mermaid
 xychart-beta
     title "tacticocc/Jevbridge 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 50 --> 54
+    line [51, 52, 53]
 ```
 
-2026-11-10 51 → 2026-12-09 52（+1）
+2026-11-11 51 → 2026-12-10 53（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pixelpiano0/anima-local-studio
 
-⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
 
 **8GB+ NVIDIA 显卡本地用户的动漫生图与 LoRA 训练一体化工作台**
 
@@ -40,6 +40,18 @@
 > L3: 面向 **Anima 动漫大模型** 打造的纯本地、全链路一体化工作站：在一个统一的本地 Web 总控台中，串联 **Pixiv 素材采集归档 → 双盲视觉打标与防污染准入复核 → 8GB / 11GB+ 家用显卡友好的 LoRA 
 > L12: > | **显卡 (GPU)** | **NVIDIA CUDA 显卡，物理显存 >= 8 GB**（内置 **经济模式 · 约 6.5 GB**，适配 RTX 3060 Ti / 3070 / 4060 / 4060 Ti 8G
 > L135:  - 也可以切到总控台的 **「素材下载器 (8190)」**：输入 Pixiv 画师主页链接或数字 ID → 先点 **「预览下载量」** 查看作品张数与磁盘占用 → 再点 **「开始下载原图」**。素材会自动按 `Anima
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixelpiano0/anima-local-studio 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-09 3 → 2026-12-10 11（+8）
 
 
 ---

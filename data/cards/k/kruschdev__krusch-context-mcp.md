@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kruschdev/krusch-context-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    title "kruschdev/krusch-context-mcp 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 82 --> 84
+    line [83, 83]
 ```
 
-2026-11-10 82 → 2026-12-09 83（+1）
+2026-11-11 83 → 2026-12-10 83（+0）
 
 
 ---

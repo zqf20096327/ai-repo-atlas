@@ -1,6 +1,6 @@
 # Elflare/elbot
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Elflare/elbot) · [官网](https://elfreese.github.io/elbot-landing/) · 个人维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Elflare/elbot) · [官网](https://elfreese.github.io/elbot-landing/) · 个人维护 · 中文 README
 
 **轻量 Go 语言 Agent/Chatbot 框架**
 
@@ -46,12 +46,12 @@ Go 编写的轻量 Agent/Chatbot 框架，目标是最小化运行成本、上�
 ```mermaid
 xychart-beta
     title "Elflare/elbot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

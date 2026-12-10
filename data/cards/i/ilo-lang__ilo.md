@@ -1,6 +1,6 @@
 # ilo-lang/ilo
 
-⭐ 12 · Rust · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ilo-lang/ilo) · [官网](https://ilo-lang.ai) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ilo-lang/ilo) · [官网](https://ilo-lang.ai) · 个人维护
 
 **供 AI agent 编写的 token 精简编程语言（解释器+编译器）**
 
@@ -46,12 +46,12 @@ ilo 是一门面向 AI agent 而非人类编写的编程语言，名称来自 To
 ```mermaid
 xychart-beta
     title "ilo-lang/ilo 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [13, 12, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 12（-1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

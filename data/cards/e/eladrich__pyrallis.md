@@ -1,6 +1,6 @@
 # eladrich/pyrallis
 
-⭐ 261 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/eladrich/pyrallis) · [官网](https://eladrich.github.io/pyrallis/) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/eladrich/pyrallis) · [官网](https://eladrich.github.io/pyrallis/) · 个人维护
 
 **用 dataclass 定义配置、从命令行与文件解析的 Python 库**
 
@@ -45,12 +45,12 @@ Pyrallis 是从 simple-parsing 派生、受 Hydra 启发的 Python 配置解析�
 ```mermaid
 xychart-beta
     title "eladrich/pyrallis 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 260 --> 262
-    line [261, 261]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 260 --> 263
+    line [261, 262]
 ```
 
-2026-11-10 261 → 2026-12-09 261（+0）
+2026-11-11 261 → 2026-12-10 262（+1）
 
 
 ---

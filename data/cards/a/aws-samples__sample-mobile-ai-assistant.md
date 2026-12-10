@@ -1,6 +1,6 @@
 # aws-samples/sample-mobile-ai-assistant
 
-⭐ 870 · TypeScript · MIT-0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/sample-mobile-ai-assistant) · 组织维护
+⭐ 869 · TypeScript · MIT-0 · 推送 2026-12-08 · [GitHub](https://github.com/aws-samples/sample-mobile-ai-assistant) · 组织维护
 
 **React Native 跨平台移动 AI 聊天与创作 App（Amazon Bedrock 驱动）**
 
@@ -47,12 +47,12 @@ aws-samples 提供的示例应用，用 React Native 构建，覆盖 Android、i
 ```mermaid
 xychart-beta
     title "aws-samples/sample-mobile-ai-assistant 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 868 --> 873
-    line [869, 870, 871, 872, 871, 870, 869, 870, 870]
+    line [869, 870, 871, 872, 871, 870, 869, 870, 869]
 ```
 
-2026-11-10 869 → 2026-12-09 870（+1）
+2026-11-11 869 → 2026-12-10 869（+0）
 
 
 ---

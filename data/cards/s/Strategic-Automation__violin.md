@@ -1,6 +1,6 @@
 # Strategic-Automation/violin
 
-⭐ 170 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
+⭐ 171 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
 
 **给 Hermes Agent 用的受监督渗透测试配置档案**
 
@@ -40,6 +40,18 @@ Hermes-native 的 agentic 渗透测试 profile，覆盖从侦察到安全利用�
 > L15: Violin is a **Hermes-native agentic pentest profile** for supervised, authorised penetration tests — from reconnais
 > L50:  Routed methodology A pentest orchestrator selects focused web, identity, API, business-logic, LLM-security, miscon
 > L111: Violin does not select a model or provider. Configure those in Hermes. For a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Strategic-Automation/violin 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 169 --> 172
+    line [170, 171]
+```
+
+2026-12-09 170 → 2026-12-10 171（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zeusftk/FTK_Comfyui_Agent
 
-⭐ 188 · Python · 推送 2026-02-10 · [GitHub](https://github.com/zeusftk/FTK_Comfyui_Agent) · 个人维护 · 中文 README
+⭐ 189 · Python · 推送 2026-02-10 · [GitHub](https://github.com/zeusftk/FTK_Comfyui_Agent) · 个人维护 · 中文 README
 
 **对话调用 ComfyUI 的多媒体生成桌面工具：文/图生视频、换脸、配音**
 
@@ -45,13 +45,13 @@ Windows 桌面应用，通过自然语言对话调用并执行 ComfyUI 工作流
 
 ```mermaid
 xychart-beta
-    title "zeusftk/FTK_Comfyui_Agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 186 --> 189
-    line [187, 188]
+    title "zeusftk/FTK_Comfyui_Agent 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 186 --> 190
+    line [187, 188, 189]
 ```
 
-2026-11-10 187 → 2026-12-09 188（+1）
+2026-11-11 187 → 2026-12-10 189（+2）
 
 
 ---

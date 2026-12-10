@@ -1,6 +1,6 @@
 # anand34577/ggml-rknpu2
 
-⭐ 4 · C++ · MIT · 推送 2026-10-24 · [GitHub](https://github.com/anand34577/ggml-rknpu2) · [官网](https://github.com/anand34577/ggml-rknpu2/wiki) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Rockchip NPU 上运行 llama.cpp 的 ggml 后端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

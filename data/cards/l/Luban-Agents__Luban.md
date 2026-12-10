@@ -1,6 +1,6 @@
 # Luban-Agents/Luban
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
+⭐ 108 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
 
 **面向机器人任务的具身智能体组装框架：规划-执行-验证闭环**
 
@@ -39,6 +39,18 @@
 
 > L4:  An embodied-agent framework across tasks, environments and robot embodiments
 > L19: |Agent assembly|Compose Planner, Policy, Verifier and Memory for the robot, sensors, environment and available skil
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luban-Agents/Luban 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 116
+    line [19, 108]
+```
+
+2026-12-09 19 → 2026-12-10 108（+89）
 
 
 ---

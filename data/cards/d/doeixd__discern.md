@@ -46,12 +46,12 @@ TypeScript 库，构建在 Effect v4 的 Decision/DecisionModel 之上，提供�
 ```mermaid
 xychart-beta
     title "doeixd/discern 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 18（+1）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

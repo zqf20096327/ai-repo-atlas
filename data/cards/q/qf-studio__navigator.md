@@ -1,6 +1,6 @@
 # qf-studio/navigator
 
-⭐ 359 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/qf-studio/navigator) · [官网](https://quantflow.studio) · 组织维护
+⭐ 358 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/qf-studio/navigator) · [官网](https://quantflow.studio) · 组织维护
 
 **为 Claude Code 开发者延长会话长度的上下文工程插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qf-studio/navigator 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-25", "2026-12-09"]
+    title "qf-studio/navigator 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10"]
     y-axis "stars" 355 --> 360
-    line [356, 357, 358, 359]
+    line [356, 357, 358, 359, 358]
 ```
 
-2026-11-10 356 → 2026-12-09 359（+3）
+2026-11-11 356 → 2026-12-10 358（+2）
 
 
 ---

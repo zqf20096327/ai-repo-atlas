@@ -1,6 +1,6 @@
 # MediaMolder/mediamolder
 
-⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-07 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
+⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-09 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
 
 **以可视化图编辑替代 FFmpeg 命令行的媒体处理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MediaMolder/mediamolder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 112 --> 114
     line [113, 113]
 ```
 
-2026-11-10 113 → 2026-12-09 113（+0）
+2026-11-11 113 → 2026-12-10 113（+0）
 
 
 ---

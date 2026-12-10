@@ -1,6 +1,6 @@
 # weavon/weavon
 
-⭐ 893 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 975 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
 **单二进制文档转换器，可替代 Pandoc 并内置 PDF 引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "weavon/weavon 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 125 --> 962
-    line [194, 608, 774, 893]
+    title "weavon/weavon 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 116 --> 1053
+    line [194, 608, 774, 893, 975]
 ```
 
-2026-12-05 194 → 2026-12-09 893（+699）
+2026-12-05 194 → 2026-12-10 975（+781）
 
 
 ---

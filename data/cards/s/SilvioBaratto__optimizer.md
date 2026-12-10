@@ -1,6 +1,6 @@
 # SilvioBaratto/optimizer
 
-⭐ 177 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/SilvioBaratto/optimizer) · 个人维护
+⭐ 177 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/SilvioBaratto/optimizer) · 个人维护
 
 **给量化研究者用的组合优化工具集，含 LLM 桥接与模拟交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SilvioBaratto/optimizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 176 --> 178
     line [177, 177]
 ```
 
-2026-11-10 177 → 2026-12-09 177（+0）
+2026-11-11 177 → 2026-12-10 177（+0）
 
 
 ---

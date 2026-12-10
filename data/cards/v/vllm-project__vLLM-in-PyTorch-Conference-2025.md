@@ -1,6 +1,6 @@
 # vllm-project/vLLM-in-PyTorch-Conference-2025
 
-⭐ 11 · 推送 2025-12-14 · [GitHub](https://github.com/vllm-project/vLLM-in-PyTorch-Conference-2025) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 大会 2025 中提及 vLLM 的演讲视频清单**
 

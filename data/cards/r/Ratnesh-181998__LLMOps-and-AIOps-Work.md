@@ -1,6 +1,6 @@
 # Ratnesh-181998/LLMOps-and-AIOps-Work
 
-⭐ 31 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
+⭐ 31 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
 
 **个人作品集：10 个 GenAI/Agentic AI 项目展示与技能清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ratnesh-181998/LLMOps-and-AIOps-Work 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 26 --> 32
     line [27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 31（+4）
+2026-11-11 27 → 2026-12-10 31（+4）
 
 
 ---

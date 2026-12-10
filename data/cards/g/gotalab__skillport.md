@@ -1,6 +1,6 @@
 # gotalab/skillport
 
-⭐ 420 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/gotalab/skillport) · 组织维护
+⭐ 419 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/gotalab/skillport) · 组织维护
 
 **Agent Skills 的验证、管理与分发工具，经 CLI 或 MCP 服务于各类 AI agent**
 
@@ -46,13 +46,13 @@ SkillPort 是面向 Agent Skills 规范的 SkillOps 工具：按规范校验技�
 
 ```mermaid
 xychart-beta
-    title "gotalab/skillport 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 419 --> 424
-    line [422, 421, 422, 423, 422, 421, 420]
+    title "gotalab/skillport 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 418 --> 424
+    line [422, 421, 422, 423, 422, 421, 420, 419]
 ```
 
-2026-11-10 422 → 2026-12-09 420（-2）
+2026-11-11 422 → 2026-12-10 419（-3）
 
 
 ---

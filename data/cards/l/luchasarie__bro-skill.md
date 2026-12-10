@@ -1,6 +1,6 @@
 # luchasarie/bro-skill
 
-⭐ 497 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luchasarie/bro-skill) · 个人维护
+⭐ 500 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luchasarie/bro-skill) · 个人维护
 
 **让 agent 用大白话重讲上一条回答的 /bro 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "luchasarie/bro-skill 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 490 --> 498
-    line [491, 494, 497]
+    title "luchasarie/bro-skill 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 490 --> 501
+    line [491, 494, 497, 500]
 ```
 
-2026-12-05 491 → 2026-12-09 497（+6）
+2026-12-05 491 → 2026-12-10 500（+9）
 
 
 ---

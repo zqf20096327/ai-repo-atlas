@@ -1,6 +1,6 @@
 # proteendas/ImagineCAD
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/proteendas/ImagineCAD) · 个人维护
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/proteendas/ImagineCAD) · 个人维护
 
 **面向机械绘图者的 2D CAD，支持手绘草图照片转精确图纸**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "proteendas/ImagineCAD 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 10, 10]
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 6, 7, 10, 12]
 ```
 
-2026-11-10 3 → 2026-12-09 10（+7）
+2026-11-10 3 → 2026-12-10 12（+9）
 
 
 ---

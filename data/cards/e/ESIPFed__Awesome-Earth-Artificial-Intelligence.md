@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ESIPFed/Awesome-Earth-Artificial-Intelligence 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 254 --> 256
     line [255, 255]
 ```
 
-2026-11-10 255 → 2026-12-09 255（+0）
+2026-11-11 255 → 2026-12-10 255（+0）
 
 
 ---

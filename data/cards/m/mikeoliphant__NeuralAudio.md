@@ -1,6 +1,6 @@
 # mikeoliphant/NeuralAudio
 
-⭐ 153 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
+⭐ 152 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
 **实时音频中运行神经放大器模型的 C++ 库**
 
@@ -44,13 +44,13 @@ C++ 库，用于在实时音频应用中加载和运行神经网络音频模型�
 
 ```mermaid
 xychart-beta
-    title "mikeoliphant/NeuralAudio 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 148 --> 154
-    line [149, 150, 151, 152, 153, 153]
+    title "mikeoliphant/NeuralAudio 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 149 --> 154
+    line [150, 151, 152, 153, 152]
 ```
 
-2026-11-10 149 → 2026-12-09 153（+4）
+2026-11-11 150 → 2026-12-10 152（+2）
 
 
 ---

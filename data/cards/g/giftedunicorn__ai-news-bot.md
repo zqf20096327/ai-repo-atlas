@@ -45,13 +45,13 @@ Python 编写的自动化新闻摘要生成器：从 RSS 源（含 36Kr、机器
 
 ```mermaid
 xychart-beta
-    title "giftedunicorn/ai-news-bot 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "giftedunicorn/ai-news-bot 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-10 27 → 2026-12-09 29（+2）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

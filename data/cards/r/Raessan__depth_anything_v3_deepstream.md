@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Raessan/depth_anything_v3_deepstream 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    title "Raessan/depth_anything_v3_deepstream 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-09", "2026-12-10"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    line [23, 24, 23, 23]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

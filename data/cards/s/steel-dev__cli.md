@@ -1,6 +1,6 @@
 # steel-dev/cli
 
-⭐ 33 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/steel-dev/cli) · 组织维护
+⭐ 33 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/steel-dev/cli) · 组织维护
 
 **为终端 AI Agent 提供云/自托管浏览器基础设施的 CLI**
 
@@ -46,12 +46,12 @@ Steel CLI 是一个单二进制命令行工具，为 AI Agent（Claude、Cursor�
 ```mermaid
 xychart-beta
     title "steel-dev/cli 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 33（+0）
 
 
 ---

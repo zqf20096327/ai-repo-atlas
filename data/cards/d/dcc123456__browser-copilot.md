@@ -1,6 +1,6 @@
 # dcc123456/browser-copilot
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
+⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
 **Chrome/Firefox 浏览器 AI 侧边栏助手：读取页面并代为操作，支持工作流录制与重放**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dcc123456/browser-copilot 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 49, 51, 52, 51, 53, 53]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 46 --> 56
+    line [47, 48, 49, 51, 52, 51, 53, 55]
 ```
 
-2026-11-10 47 → 2026-12-09 53（+6）
+2026-11-11 47 → 2026-12-10 55（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # pytorch/tensordict
 
-⭐ 1,046 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
+⭐ 1,047 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
 
 **PyTorch 张量组容器库：像单个张量一样批量操作成组张量**
 
@@ -45,13 +45,13 @@ TensorDict 将成组共享批大小的 torch.Tensor（如训练批次、粒子�
 
 ```mermaid
 xychart-beta
-    title "pytorch/tensordict 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1043 --> 1047
-    line [1044, 1045, 1046, 1044, 1046, 1046]
+    title "pytorch/tensordict 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 1043 --> 1048
+    line [1045, 1046, 1044, 1046, 1047]
 ```
 
-2026-11-10 1,044 → 2026-12-09 1,046（+2）
+2026-11-11 1,045 → 2026-12-10 1,047（+2）
 
 
 ---

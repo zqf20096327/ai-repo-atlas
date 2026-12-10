@@ -1,6 +1,6 @@
 # Orva-Studio/hance
 
-⭐ 85 · TypeScript · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/Orva-Studio/hance) · [官网](https://hance.video/) · 组织维护
+⭐ 86 · TypeScript · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/Orva-Studio/hance) · [官网](https://hance.video/) · 组织维护
 
 **命令行电影感视频调色/特效工具，可被 AI agent 驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Orva-Studio/hance 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-11-10 83 → 2026-12-09 85（+2）
+2026-11-11 83 → 2026-12-10 86（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ubopod/ubo_app
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ubopod/ubo_app) · [官网](https://getubo.com) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ubopod/ubo_app) · [官网](https://getubo.com) · 组织维护
 
 **树莓派等嵌入式设备上开发运行硬件集成 AI 交互体验的应用平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ubopod/ubo_app 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-11-10 94 → 2026-12-09 95（+1）
+2026-11-11 94 → 2026-12-10 95（+1）
 
 
 ---

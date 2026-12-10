@@ -1,6 +1,6 @@
 # Heming9/agenterm
 
-⭐ 107 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Heming9/agenterm) · 个人维护 · 中文 README
+⭐ 107 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Heming9/agenterm) · 个人维护 · 中文 README
 
 **让 AI agent 经 MCP 控制任意远程电脑的终端协助工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Heming9/agenterm 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-26", "2026-12-10"]
     y-axis "stars" 101 --> 108
     line [102, 105, 106, 107, 107]
 ```
 
-2026-11-10 102 → 2026-12-09 107（+5）
+2026-11-11 102 → 2026-12-10 107（+5）
 
 
 ---

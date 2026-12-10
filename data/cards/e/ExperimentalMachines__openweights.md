@@ -1,6 +1,6 @@
 # ExperimentalMachines/openweights
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ExperimentalMachines/openweights) · [官网](https://play.google.com/store/apps/details?id=io.github.alpharomercoma.openweights) · 组织维护
+⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ExperimentalMachines/openweights) · [官网](https://play.google.com/store/apps/details?id=io.github.alpharomercoma.openweights) · 组织维护
 
 **Android 手机上本地运行 Hugging Face 开源权重模型的客户端**
 
@@ -46,12 +46,12 @@ Android 应用，用于在设备上本地运行开源权重语言模型：内置
 ```mermaid
 xychart-beta
     title "ExperimentalMachines/openweights 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-04 10 → 2026-12-09 11（+1）
+2026-12-04 10 → 2026-12-10 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # volnei/reviewly
 
-⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/volnei/reviewly) · 个人维护
+⭐ 34 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/volnei/reviewly) · 个人维护
 
 **本地优先的 GitHub PR 审查桌面应用，可在本机运行私有 AI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "volnei/reviewly 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 33, 34]
 ```
 
-2026-11-10 30 → 2026-12-09 33（+3）
+2026-11-11 30 → 2026-12-10 34（+4）
 
 
 ---

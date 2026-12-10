@@ -1,6 +1,6 @@
 # vxxqv/model-cost-replay
 
-⭐ 4 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vxxqv/model-cost-replay) · [官网](https://github.com/vxxqv/model-cost-replay/releases/latest) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vxxqv/model-cost-replay) · [官网](https://github.com/vxxqv/model-cost-replay/releases/latest) · 个人维护
 
 **在 CI 中离线复算 LLM 成本并设预算门槛的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vxxqv/model-cost-replay 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-09 4（+0）
+2026-11-30 4 → 2026-12-10 4（+0）
 
 
 ---

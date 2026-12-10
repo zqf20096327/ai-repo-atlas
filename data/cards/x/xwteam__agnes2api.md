@@ -1,6 +1,6 @@
 # xwteam/agnes2api
 
-⭐ 12 · Rust · MIT · 推送 2026-09-14 · [GitHub](https://github.com/xwteam/agnes2api) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-09-14 · [GitHub](https://github.com/xwteam/agnes2api) · 个人维护 · 中文 README
 
 **自托管多协议 AI 网关：四协议接入 Agnes 上游**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xwteam/agnes2api 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

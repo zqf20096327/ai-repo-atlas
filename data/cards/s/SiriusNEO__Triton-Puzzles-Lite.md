@@ -1,6 +1,6 @@
 # SiriusNEO/Triton-Puzzles-Lite
 
-⭐ 772 · Python · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/SiriusNEO/Triton-Puzzles-Lite) · 个人维护
+⭐ 771 · Python · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/SiriusNEO/Triton-Puzzles-Lite) · 个人维护
 
 **学习 Triton 编程的入门练习题集（CPU 解释器模式）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SiriusNEO/Triton-Puzzles-Lite 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09"]
+    title "SiriusNEO/Triton-Puzzles-Lite 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 765 --> 773
-    line [766, 768, 769, 770, 771, 772]
+    line [766, 768, 769, 770, 771, 772, 771]
 ```
 
-2026-11-10 766 → 2026-12-09 772（+6）
+2026-11-11 766 → 2026-12-10 771（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # elbruno/ElBruno.OllamaMonitor
 
-⭐ 13 · C# · MIT · 推送 2026-07-02 · [GitHub](https://github.com/elbruno/ElBruno.OllamaMonitor) · [官网](https://elbruno.github.io/ElBruno.OllamaMonitor/) · 个人维护
+⭐ 14 · C# · MIT · 推送 2026-07-02 · [GitHub](https://github.com/elbruno/ElBruno.OllamaMonitor) · [官网](https://elbruno.github.io/ElBruno.OllamaMonitor/) · 个人维护
 
 **Windows 托盘工具：监控本地 Ollama 运行状态与资源占用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elbruno/ElBruno.OllamaMonitor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

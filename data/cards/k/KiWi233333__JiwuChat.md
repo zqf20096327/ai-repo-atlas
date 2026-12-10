@@ -1,6 +1,6 @@
 # KiWi233333/JiwuChat
 
-⭐ 754 · Vue · AGPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/KiWi233333/JiwuChat) · [官网](https://blog.jiwuchat.top) · 个人维护 · 中文 README
+⭐ 753 · Vue · AGPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/KiWi233333/JiwuChat) · [官网](https://blog.jiwuchat.top) · 个人维护 · 中文 README
 
 **带 AI 助手的多平台轻量即时聊天应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KiWi233333/JiwuChat 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-09"]
+    title "KiWi233333/JiwuChat 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-09", "2026-12-10"]
     y-axis "stars" 752 --> 756
-    line [754, 755, 754, 753, 754]
+    line [754, 755, 754, 753, 754, 753]
 ```
 
-2026-11-10 754 → 2026-12-09 754（+0）
+2026-11-11 754 → 2026-12-10 753（-1）
 
 
 ---

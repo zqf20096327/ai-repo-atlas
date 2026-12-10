@@ -1,6 +1,6 @@
 # Whq02/MercuryCLI
 
-⭐ 89 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护
+⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护
 
 **终端原生的 AI 编码 agent 运行环境，含调试与多模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Whq02/MercuryCLI 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 25 --> 94
-    line [30, 31, 32, 34, 35, 36, 76, 89]
+    title "Whq02/MercuryCLI 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 24 --> 96
+    line [30, 31, 32, 34, 35, 36, 76, 89, 90]
 ```
 
-2026-11-10 30 → 2026-12-09 89（+59）
+2026-11-11 30 → 2026-12-10 90（+60）
 
 
 ---

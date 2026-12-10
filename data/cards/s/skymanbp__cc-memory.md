@@ -1,6 +1,6 @@
 # skymanbp/cc-memory
 
-⭐ 11 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/skymanbp/cc-memory) · [官网](https://github.com/skymanbp/cc-memory#readme) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/skymanbp/cc-memory) · [官网](https://github.com/skymanbp/cc-memory#readme) · 个人维护 · 中文 README
 
 **给 Claude Code 提供跨会话持久记忆的插件**
 
@@ -46,12 +46,12 @@ cc-memory 是 Claude Code 插件：六个 hooks、CLI、MCP server、桌面 dash
 ```mermaid
 xychart-beta
     title "skymanbp/cc-memory 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

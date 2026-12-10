@@ -1,6 +1,6 @@
 # lukeckprobierts/Hemmingway-1
 
-⭐ 49 · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/lukeckprobierts/Hemmingway-1) · [官网](https://hemmingway.io) · 组织维护
+⭐ 49 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/lukeckprobierts/Hemmingway-1) · [官网](https://hemmingway.io) · 组织维护
 
 **27B 开放权重写作模型：以贴近人类口吻生成日常文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lukeckprobierts/Hemmingway-1 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-12-10"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-11-10 47 → 2026-12-09 49（+2）
+2026-11-11 47 → 2026-12-10 49（+2）
 
 
 ---

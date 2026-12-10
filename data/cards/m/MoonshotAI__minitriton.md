@@ -1,6 +1,6 @@
 # MoonshotAI/minitriton
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/MoonshotAI/minitriton) · 组织维护 · 中文 README
+⭐ 87 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/MoonshotAI/minitriton) · 组织维护 · 中文 README
 
 **面向教学的 GPU tile 编译器与 eager 张量库（Python DSL→MLIR→PTX）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MoonshotAI/minitriton 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 85 --> 87
-    line [86, 86]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 85 --> 88
+    line [86, 87]
 ```
 
-2026-11-10 86 → 2026-12-09 86（+0）
+2026-11-11 86 → 2026-12-10 87（+1）
 
 
 ---

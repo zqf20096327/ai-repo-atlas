@@ -1,6 +1,6 @@
 # CatbirdBulwark/claude-mcp-gateway-server
 
-⭐ 10 · 推送 2026-06-13 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
+⭐ 10 · 推送 2026-12-09 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
 
 **把 Claude Pro 网页/桌面端接入本地文件与工具的 MCP 网关**
 
@@ -39,6 +39,18 @@
 
 > L7: 🚀 **Connect your local environment directly to Claude.** This lightweight, high-performance gateway implements Anthr
 > L17: * 🌐 **Full MCP Compliance:** Seamlessly integrates with Claude's native developer tools and desktop configurations.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CatbirdBulwark/claude-mcp-gateway-server 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

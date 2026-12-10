@@ -1,6 +1,6 @@
 # GeminiLight/awesome-ai-llm4education
 
-⭐ 225 · Jupyter Notebook · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/awesome-ai-llm4education) · [官网](https://tianfu.wang/awesome-ai-llm4education/) · 组织维护
+⭐ 226 · Jupyter Notebook · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/awesome-ai-llm4education) · [官网](https://tianfu.wang/awesome-ai-llm4education/) · 组织维护
 
 **教育领域 AI 与 LLM 论文策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GeminiLight/awesome-ai-llm4education 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 220 --> 226
-    line [221, 222, 223, 225, 225]
+    title "GeminiLight/awesome-ai-llm4education 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 221 --> 227
+    line [222, 223, 225, 226]
 ```
 
-2026-11-10 221 → 2026-12-09 225（+4）
+2026-11-11 222 → 2026-12-10 226（+4）
 
 
 ---

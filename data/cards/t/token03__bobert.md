@@ -1,6 +1,6 @@
 # token03/bobert
 
-⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert-web.pages.dev/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
 
 **将 osu! 谱面编码为向量的 Transformer 模型，用于相似检索与推荐**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "token03/bobert 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

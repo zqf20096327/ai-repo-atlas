@@ -1,6 +1,6 @@
 # STMicroelectronics/stm32-mw-isp
 
-⭐ 10 · C · NOASSERTION · 推送 2026-09-15 · [GitHub](https://github.com/STMicroelectronics/stm32-mw-isp) · 组织维护
+⭐ 10 · C · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/STMicroelectronics/stm32-mw-isp) · 组织维护
 
 **面向 STM32 相机应用的 ISP 中间件库，含 2A 算法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STMicroelectronics/stm32-mw-isp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-09 10（+0）
+2026-12-03 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tether-ai-research/qvac-visionpsy2
 
-⭐ 35 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tether-ai-research/qvac-visionpsy2) · 组织维护
+⭐ 40 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tether-ai-research/qvac-visionpsy2) · 组织维护
 
 **QVAC VisionPsy2 端侧 VLM 的官方推理与部署代码库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tether-ai-research/qvac-visionpsy2 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 5 --> 37
-    line [7, 11, 13, 31, 35]
+    title "tether-ai-research/qvac-visionpsy2 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 43
+    line [7, 11, 13, 31, 35, 40]
 ```
 
-2026-12-04 7 → 2026-12-09 35（+28）
+2026-12-04 7 → 2026-12-10 40（+33）
 
 
 ---

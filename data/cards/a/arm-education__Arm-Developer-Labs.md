@@ -1,6 +1,6 @@
 # arm-education/Arm-Developer-Labs
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/arm-education/Arm-Developer-Labs) · [官网](https://arm-education.github.io/Arm-Developer-Labs/) · 组织维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/arm-education/Arm-Developer-Labs) · [官网](https://arm-education.github.io/Arm-Developer-Labs/) · 组织维护
 
 **Arm 官方的产业相关项目清单：面向学生与开发者**
 
@@ -45,12 +45,12 @@ Arm 教育团队维护的实践社区（Community of Practice），收录来自 
 ```mermaid
 xychart-beta
     title "arm-education/Arm-Developer-Labs 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 44 --> 47
-    line [46, 45, 45]
+    line [46, 45, 46]
 ```
 
-2026-11-10 46 → 2026-12-09 45（-1）
+2026-11-11 46 → 2026-12-10 46（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "imbatony/electorn-chinese-chess 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "imbatony/electorn-chinese-chess 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-10 39 → 2026-12-09 40（+1）
+2026-11-11 40 → 2026-12-10 40（+0）
 
 
 ---

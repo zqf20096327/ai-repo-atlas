@@ -1,6 +1,6 @@
 # Touka404x/KernBox
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
+⭐ 6 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
 
 **给已 Root 安卓机提供内核级 Work Profile 零漏流隔离沙盒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Touka404x/KernBox 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-06 5 → 2026-12-09 6（+1）
+2026-12-06 5 → 2026-12-10 6（+1）
 
 
 ---

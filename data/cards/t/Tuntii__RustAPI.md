@@ -1,6 +1,6 @@
 # Tuntii/RustAPI
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Tuntii/RustAPI) · [官网](https://rustapi.cloud) · 组织维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Tuntii/RustAPI) · [官网](https://rustapi.cloud) · 组织维护
 
 **Rust Web 框架：编译期路由、自动 OpenAPI、内建 MCP/LLM 支持**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tuntii/RustAPI 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 63 --> 68
+    line [64, 65, 66, 67]
 ```
 
-2026-11-10 64 → 2026-12-09 66（+2）
+2026-11-11 64 → 2026-12-10 67（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # WAINAO-Haaper/talos-plugin
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/WAINAO-Haaper/talos-plugin) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/WAINAO-Haaper/talos-plugin) · 个人维护 · 中文 README
 
 **把 Obsidian Vault 变为可治理的个人 AI 工作台插件**
 
@@ -46,12 +46,12 @@ Obsidian 原生桌面插件，将 Vault 内任务、项目、知识、收件箱�
 ```mermaid
 xychart-beta
     title "WAINAO-Haaper/talos-plugin 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-10"]
     y-axis "stars" 24 --> 30
     line [25, 26, 29, 29]
 ```
 
-2026-11-10 25 → 2026-12-09 29（+4）
+2026-11-11 25 → 2026-12-10 29（+4）
 
 
 ---

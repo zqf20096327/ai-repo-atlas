@@ -1,6 +1,6 @@
 # ai-ng/2txt
 
-⭐ 554 · TypeScript · 推送 2026-07-30 · [GitHub](https://github.com/ai-ng/2txt) · [官网](https://2txt.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **图片转文字的 Web 应用：用 GPT 5-nano 生成图片文本描述**
 

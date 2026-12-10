@@ -1,6 +1,6 @@
 # jorgepb96/nodus-imago
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/jorgepb96/nodus-imago) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/jorgepb96/nodus-imago) · 个人维护
 
 **面向历史学者的历史图像编目、检索与 AI 分析桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jorgepb96/nodus-imago 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 3（+0）
 
 
 ---

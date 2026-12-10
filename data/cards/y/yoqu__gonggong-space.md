@@ -1,6 +1,6 @@
 # yoqu/gonggong-space
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yoqu/gonggong-space) · [官网](https://yoqu.github.io/gonggong-space/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/yoqu/gonggong-space) · [官网](https://yoqu.github.io/gonggong-space/) · 个人维护 · 中文 README
 
 **小团队自托管 AI 协作平台：群里 @ 队友机器上的 Claude Code / Codex**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yoqu/gonggong-space 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09"]
+    title "yoqu/gonggong-space 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 19 --> 31
-    line [20, 21, 22, 23, 24, 26, 27, 29, 30]
+    line [20, 21, 22, 23, 24, 26, 27, 29, 30, 30]
 ```
 
-2026-11-10 20 → 2026-12-09 30（+10）
+2026-11-11 20 → 2026-12-10 30（+10）
 
 
 ---

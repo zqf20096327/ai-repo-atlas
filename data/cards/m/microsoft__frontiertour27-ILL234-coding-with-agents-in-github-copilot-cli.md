@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli
 
-⭐ 37 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli) · 组织维护
+⭐ 38 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli) · 组织维护
 
 **GitHub Copilot CLI 编程 agent 动手实验教程（Microsoft 官方）**
 
@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的 ILL234 场次配套实验仓库：围绕 Caldov
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-08 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

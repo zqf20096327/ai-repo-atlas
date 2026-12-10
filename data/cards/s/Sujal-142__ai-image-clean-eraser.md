@@ -1,6 +1,6 @@
 # Sujal-142/ai-image-clean-eraser
 
-⭐ 119 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/Sujal-142/ai-image-clean-eraser) · 个人维护
+⭐ 119 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Sujal-142/ai-image-clean-eraser) · 个人维护
 
 **文档真伪核验平台：哈希+区块链存证+AI 篡改检测**
 
@@ -46,12 +46,12 @@ CertiSwap 将 PDF、图片等文档计算 Merkle 哈希并写入 Ethereum/Polygo
 ```mermaid
 xychart-beta
     title "Sujal-142/ai-image-clean-eraser 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-10 119 → 2026-12-09 119（+0）
+2026-11-11 119 → 2026-12-10 119（+0）
 
 
 ---

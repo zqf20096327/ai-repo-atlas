@@ -1,6 +1,6 @@
 # cocoalex00/Mamba2D
 
-⭐ 20 · Python · 推送 2026-08-27 · [GitHub](https://github.com/cocoalex00/Mamba2D) · [官网](https://arxiv.org/abs/2412.16146) · 组织维护
+⭐ 21 · Python · 推送 2026-08-27 · [GitHub](https://github.com/cocoalex00/Mamba2D) · [官网](https://arxiv.org/abs/2412.16146) · 组织维护
 
 **面向视觉任务的原生多维状态空间模型 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cocoalex00/Mamba2D 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 21（+2）
 
 
 ---

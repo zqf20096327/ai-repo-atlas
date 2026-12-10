@@ -1,6 +1,6 @@
 # ebongard/renfield
 
-⭐ 47 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ebongard/renfield) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ebongard/renfield) · 个人维护
 
 **自托管语音 AI 助手：本地运行、100+ 工具集成与 RAG 知识库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ebongard/renfield 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-10"]
     y-axis "stars" 45 --> 49
     line [46, 47, 48, 47, 47]
 ```
 
-2026-11-10 46 → 2026-12-09 47（+1）
+2026-11-11 46 → 2026-12-10 47（+1）
 
 
 ---

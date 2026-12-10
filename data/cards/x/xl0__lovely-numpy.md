@@ -1,6 +1,6 @@
 # xl0/lovely-numpy
 
-⭐ 75 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xl0/lovely-numpy) · [官网](https://xl0.github.io/lovely-numpy) · 个人维护
+⭐ 74 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xl0/lovely-numpy) · [官网](https://xl0.github.io/lovely-numpy) · 个人维护
 
 **给开发者调试 NumPy 数组的人类可读展示库**
 
@@ -45,12 +45,12 @@ Python 库，替代 NumPy 数组的原始 repr 输出：以 lo() 包装数组，
 ```mermaid
 xychart-beta
     title "xl0/lovely-numpy 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 73 --> 76
+    line [75, 74]
 ```
 
-2026-11-10 75 → 2026-12-09 75（+0）
+2026-11-11 75 → 2026-12-10 74（-1）
 
 
 ---

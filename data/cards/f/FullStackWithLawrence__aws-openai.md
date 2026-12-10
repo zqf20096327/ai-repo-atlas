@@ -1,6 +1,6 @@
 # FullStackWithLawrence/aws-openai
 
-⭐ 69 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/FullStackWithLawrence/aws-openai) · [官网](https://openai.lawrencemcdaniel.com/) · 个人维护
+⭐ 69 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/FullStackWithLawrence/aws-openai) · [官网](https://openai.lawrencemcdaniel.com/) · 个人维护
 
 **OpenAI 官方示例的全栈实现：React+AWS Serverless 聊天应用模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FullStackWithLawrence/aws-openai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-10 68 → 2026-12-09 69（+1）
+2026-11-11 68 → 2026-12-10 69（+1）
 
 
 ---

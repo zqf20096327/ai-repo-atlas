@@ -1,6 +1,6 @@
 # Google-Cloud-AI/agent-platform
 
-⭐ 347 · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/Google-Cloud-AI/agent-platform) · [官网](https://docs.cloud.google.com/gemini-enterprise-agent-platform) · 组织维护
+⭐ 348 · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/Google-Cloud-AI/agent-platform) · [官网](https://docs.cloud.google.com/gemini-enterprise-agent-platform) · 组织维护
 
 **Gemini Enterprise Agent Platform 的代码示例与教程策展清单**
 
@@ -43,13 +43,13 @@ Google Cloud AI 组织维护的策展仓库，汇集在 Gemini Enterprise Agent 
 
 ```mermaid
 xychart-beta
-    title "Google-Cloud-AI/agent-platform 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 338 --> 348
-    line [339, 340, 341, 342, 341, 342, 343, 344, 343, 345, 346, 347, 347]
+    title "Google-Cloud-AI/agent-platform 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 339 --> 349
+    line [340, 341, 342, 341, 342, 343, 344, 343, 345, 346, 347, 348]
 ```
 
-2026-11-10 339 → 2026-12-09 347（+8）
+2026-11-11 340 → 2026-12-10 348（+8）
 
 
 ---

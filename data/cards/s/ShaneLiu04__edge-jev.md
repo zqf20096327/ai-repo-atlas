@@ -1,6 +1,6 @@
 # ShaneLiu04/edge-jev
 
-⭐ 5 · Python · 推送 2026-12-07 · [GitHub](https://github.com/ShaneLiu04/edge-jev) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-09 · [GitHub](https://github.com/ShaneLiu04/edge-jev) · 个人维护 · 中文 README
 
 **端侧全本地快慢双系统级联路由推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShaneLiu04/edge-jev 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-10 4 → 2026-12-09 5（+1）
+2026-11-11 4 → 2026-12-10 5（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A graph-native code intelligence layer for Java microservice estates, surfaced through the **`jrag` CLI** — one comm
 > L49: 3. Selects agent hosts (Claude Code, Qwen Code, GigaCode)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HumanBean17/jrag 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d1c39b0113c8` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wuzhihuijin/touge-answer-helper 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    title "wuzhihuijin/touge-answer-helper 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-09 4（+1）
+2026-11-28 3 → 2026-12-10 4（+1）
 
 
 ---

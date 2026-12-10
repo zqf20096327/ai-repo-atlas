@@ -1,6 +1,6 @@
 # momenbasel/vulnhawk
 
-⭐ 91 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/momenbasel/vulnhawk) · [官网](https://github.com/marketplace/actions/vulnhawk-security-scan) · 组织维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/momenbasel/vulnhawk) · [官网](https://github.com/marketplace/actions/vulnhawk-security-scan) · 组织维护
 
 **面向开发者的 AI 代码安全扫描器，检测规则工具遗漏的逻辑漏洞**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "momenbasel/vulnhawk 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 89 --> 93
+    line [90, 91, 92]
 ```
 
-2026-11-10 90 → 2026-12-09 91（+1）
+2026-11-11 90 → 2026-12-10 92（+2）
 
 
 ---

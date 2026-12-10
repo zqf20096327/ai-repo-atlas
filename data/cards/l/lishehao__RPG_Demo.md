@@ -1,6 +1,6 @@
 # lishehao/RPG_Demo
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/lishehao/RPG_Demo) · [官网](https://lishehao.github.io/RPG_Demo/) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lishehao/RPG_Demo) · [官网](https://lishehao.github.io/RPG_Demo/) · 个人维护 · 中文 README
 
 **LLM 交互式故事系统：一个前提生成 12 回合剧情**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lishehao/RPG_Demo 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-09"]
+    x-axis ["2026-11-14", "2026-12-10"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-14 59 → 2026-12-09 59（+0）
+2026-11-14 59 → 2026-12-10 59（+0）
 
 
 ---

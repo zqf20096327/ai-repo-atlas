@@ -1,6 +1,6 @@
 # Ashish-Patnaik/kokoclone
 
-⭐ 217 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/Ashish-Patnaik/kokoclone) · [官网](https://huggingface.co/spaces/PatnaikAshish/kokoclone) · 个人维护
+⭐ 218 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/Ashish-Patnaik/kokoclone) · [官网](https://huggingface.co/spaces/PatnaikAshish/kokoclone) · 个人维护
 
 **基于 Kokoro-ONNX 的多语言零样本语音克隆与变声系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ashish-Patnaik/kokoclone 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 211 --> 218
-    line [212, 213, 214, 215, 216, 217]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 212 --> 219
+    line [213, 214, 215, 216, 217, 218]
 ```
 
-2026-11-10 212 → 2026-12-09 217（+5）
+2026-11-11 213 → 2026-12-10 218（+5）
 
 
 ---

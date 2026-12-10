@@ -1,6 +1,6 @@
 # IvanBBaev/servicenow-mcp-ai
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/)
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/)
 
 **连接 MCP 客户端与 ServiceNow 实例的 MCP 服务器，提供安全 AI 写入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IvanBBaev/servicenow-mcp-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    title "IvanBBaev/servicenow-mcp-ai 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 14（+2）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

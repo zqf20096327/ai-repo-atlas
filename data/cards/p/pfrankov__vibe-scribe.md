@@ -1,6 +1,6 @@
 # pfrankov/vibe-scribe
 
-⭐ 30 · Swift · MIT · 推送 2026-10-25 · [GitHub](https://github.com/pfrankov/vibe-scribe) · 个人维护
+⭐ 30 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pfrankov/vibe-scribe) · 个人维护
 
 **macOS 会议录音转写与 AI 摘要应用**
 
@@ -46,12 +46,12 @@ VibeScribe 是一个 macOS 菜单栏应用，录制任意应用（Zoom、Meet、
 ```mermaid
 xychart-beta
     title "pfrankov/vibe-scribe 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

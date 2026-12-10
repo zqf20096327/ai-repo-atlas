@@ -1,6 +1,6 @@
 # adityaprasad-sudo/ExploreSingapore
 
-⭐ 92 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/adityaprasad-sudo/ExploreSingapore) · [官网](https://exploresingapore.vercel.app/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/adityaprasad-sudo/ExploreSingapore) · [官网](https://exploresingapore.vercel.app/) · 个人维护
 
 **新加坡法律/历史/基础设施的 RAG 知识问答引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "adityaprasad-sudo/ExploreSingapore 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 77 --> 93
-    line [78, 79, 80, 81, 82, 85, 86, 88, 89, 91, 92]
+    title "adityaprasad-sudo/ExploreSingapore 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 77 --> 94
+    line [78, 79, 80, 81, 82, 85, 86, 88, 89, 91, 92, 93]
 ```
 
-2026-11-10 78 → 2026-12-09 92（+14）
+2026-11-11 78 → 2026-12-10 93（+15）
 
 
 ---

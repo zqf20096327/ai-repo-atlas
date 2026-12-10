@@ -1,6 +1,6 @@
 # whewgg/skill-The-Twenty-Four-Histories-history
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/whewgg/skill-The-Twenty-Four-Histories-history) · [官网](https://whewgg.github.io/skill-The-Twenty-Four-Histories-history/) · 个人维护 · 中文 README
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/whewgg/skill-The-Twenty-Four-Histories-history) · [官网](https://whewgg.github.io/skill-The-Twenty-Four-Histories-history/) · 个人维护 · 中文 README
 
 **供 LLM 使用的二十六史与资治通鉴文白对照检索技能库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "whewgg/skill-The-Twenty-Four-Histories-history 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 5 --> 12
-    line [6, 11, 11]
+    x-axis ["2026-11-07", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 5 --> 13
+    line [6, 11, 12]
 ```
 
-2026-11-06 6 → 2026-12-09 11（+5）
+2026-11-07 6 → 2026-12-10 12（+6）
 
 
 ---

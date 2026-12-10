@@ -1,6 +1,6 @@
 # aaronsb/obsidian-mcp-plugin
 
-⭐ 471 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aaronsb/obsidian-mcp-plugin) · 个人维护
+⭐ 471 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aaronsb/obsidian-mcp-plugin) · 个人维护
 
 **运行在 Obsidian 内的 MCP 服务器，让 AI 助手读写检索笔记库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aaronsb/obsidian-mcp-plugin 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-09"]
+    title "aaronsb/obsidian-mcp-plugin 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-09", "2026-12-10"]
     y-axis "stars" 467 --> 473
-    line [468, 469, 470, 471, 472, 471]
+    line [468, 469, 470, 471, 472, 471, 471]
 ```
 
-2026-11-10 468 → 2026-12-09 471（+3）
+2026-11-11 468 → 2026-12-10 471（+3）
 
 
 ---

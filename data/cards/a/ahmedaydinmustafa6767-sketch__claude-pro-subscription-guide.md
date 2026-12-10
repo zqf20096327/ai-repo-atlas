@@ -1,6 +1,6 @@
 # ahmedaydinmustafa6767-sketch/claude-pro-subscription-guide
 
-⭐ 129 · 推送 2026-11-02 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/claude-pro-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 127 · 推送 2026-11-02 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/claude-pro-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教用户用 CoreGold 虚拟卡订阅 Claude Pro 的推广指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ahmedaydinmustafa6767-sketch/claude-pro-subscription-guide 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 46 --> 136
-    line [53, 66, 70, 78, 77, 74, 75, 92, 117, 124, 129]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 60 --> 135
+    line [66, 70, 78, 77, 74, 75, 92, 117, 124, 129, 127]
 ```
 
-2026-11-10 53 → 2026-12-09 129（+76）
+2026-11-11 66 → 2026-12-10 127（+61）
 
 
 ---

@@ -1,6 +1,6 @@
 # 2389-research/claude-plugins
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/2389-research/claude-plugins) · [官网](https://2389.ai/research/products/skills-marketplace/) · 组织维护
+⭐ 111 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2389-research/claude-plugins) · [官网](https://2389.ai/research/products/skills-marketplace/) · 组织维护
 
 **为 Claude Code 等 agent 提供的插件与 MCP 服务器合集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "2389-research/claude-plugins 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 100 --> 111
-    line [101, 102, 103, 104, 106, 107, 108, 109, 110, 110]
+    title "2389-research/claude-plugins 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 101 --> 112
+    line [102, 103, 104, 106, 107, 108, 109, 110, 111]
 ```
 
-2026-11-10 101 → 2026-12-09 110（+9）
+2026-11-11 102 → 2026-12-10 111（+9）
 
 
 ---

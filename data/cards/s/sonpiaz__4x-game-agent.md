@@ -1,6 +1,6 @@
 # sonpiaz/4x-game-agent
 
-⭐ 26 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/sonpiaz/4x-game-agent) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/sonpiaz/4x-game-agent) · 个人维护
 
 **驱动 AI 机器人游玩 4X 手游策略游戏的代理框架**
 
@@ -45,13 +45,13 @@ Python 框架，用于构建自动游玩 4X 移动策略游戏（Kingshot、Rise
 
 ```mermaid
 xychart-beta
-    title "sonpiaz/4x-game-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26]
+    title "sonpiaz/4x-game-agent 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-10 23 → 2026-12-09 26（+3）
+2026-11-11 23 → 2026-12-10 27（+4）
 
 
 ---

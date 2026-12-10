@@ -1,6 +1,6 @@
 # joe1chief/awesome-llm-tech-reports
 
-⭐ 34 · Python · 推送 2026-12-08 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
+⭐ 36 · Python · 推送 2026-12-09 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
 
 **大模型与多模态模型发布与技术报告的持续维护编目清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joe1chief/awesome-llm-tech-reports 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-23", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 34]
+    title "joe1chief/awesome-llm-tech-reports 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 34, 36]
 ```
 
-2026-11-10 29 → 2026-12-09 34（+5）
+2026-11-11 29 → 2026-12-10 36（+7）
 
 
 ---

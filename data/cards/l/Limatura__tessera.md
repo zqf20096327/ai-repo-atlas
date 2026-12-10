@@ -1,6 +1,6 @@
 # Limatura/tessera
 
-⭐ 88 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
+⭐ 89 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
 
 **自托管文件/笔记分享服务：过期与限次下载后自动删除**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Limatura/tessera 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 79 --> 89
-    line [80, 81, 82, 83, 84, 85, 87, 88]
+    title "Limatura/tessera 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 79 --> 90
+    line [80, 81, 82, 83, 84, 85, 87, 88, 89]
 ```
 
-2026-11-10 80 → 2026-12-09 88（+8）
+2026-11-11 80 → 2026-12-10 89（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lethe044/hermes-incident-commander
 
-⭐ 76 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · [官网](https://lethe044.github.io/hermes-incident-commander/) · 个人维护
 
 **自主 SRE 代理：检测、诊断并自愈生产事故**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lethe044/hermes-incident-commander 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-23", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-23", "2026-12-04", "2026-12-10"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 76, 76]
 ```
 
-2026-11-10 75 → 2026-12-09 76（+1）
+2026-11-11 75 → 2026-12-10 76（+1）
 
 
 ---

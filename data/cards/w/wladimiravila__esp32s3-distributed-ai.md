@@ -1,6 +1,6 @@
 # wladimiravila/esp32s3-distributed-ai
 
-⭐ 125 · C · 推送 2026-07-30 · [GitHub](https://github.com/wladimiravila/esp32s3-distributed-ai) · 个人维护
+⭐ 126 · C · 推送 2026-07-30 · [GitHub](https://github.com/wladimiravila/esp32s3-distributed-ai) · 个人维护
 
 **在 3 块 ESP32-S3 上分布式运行 56M 参数自训练 LLM 的嵌入式项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wladimiravila/esp32s3-distributed-ai 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 116 --> 126
-    line [117, 118, 119, 120, 122, 123, 124, 125, 125]
+    title "wladimiravila/esp32s3-distributed-ai 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 117 --> 127
+    line [118, 119, 120, 122, 123, 124, 125, 126]
 ```
 
-2026-11-10 117 → 2026-12-09 125（+8）
+2026-11-11 118 → 2026-12-10 126（+8）
 
 
 ---

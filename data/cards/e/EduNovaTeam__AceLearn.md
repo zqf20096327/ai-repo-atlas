@@ -1,6 +1,6 @@
 # EduNovaTeam/AceLearn
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/EduNovaTeam/AceLearn) · 组织维护 · 中文 README
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/EduNovaTeam/AceLearn) · 组织维护 · 中文 README
 
 **本机课件速读桌面应用：逐页 AI 讲解与页面问答**
 
@@ -45,13 +45,13 @@ AceLearn 是运行在本机的单用户课件速读桌面应用（Electron/TypeS
 
 ```mermaid
 xychart-beta
-    title "EduNovaTeam/AceLearn 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "EduNovaTeam/AceLearn 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-05 4 → 2026-12-09 5（+1）
+2026-12-05 4 → 2026-12-10 6（+2）
 
 
 ---

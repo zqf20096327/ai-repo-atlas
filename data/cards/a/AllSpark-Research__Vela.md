@@ -1,6 +1,6 @@
 # AllSpark-Research/Vela
 
-⭐ 33 · 推送 2026-10-14 · [GitHub](https://github.com/AllSpark-Research/Vela) · [官网](https://allspark-research.github.io/Vela/) · 组织维护 · 中文 README
+⭐ 34 · 推送 2026-10-14 · [GitHub](https://github.com/AllSpark-Research/Vela) · [官网](https://allspark-research.github.io/Vela/) · 组织维护 · 中文 README
 
 **Vela 论文官方仓库：74 个用户行为监督任务模板与提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AllSpark-Research/Vela 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 34（+1）
 
 
 ---

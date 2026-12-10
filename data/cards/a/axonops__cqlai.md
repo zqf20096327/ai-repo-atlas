@@ -1,6 +1,6 @@
 # axonops/cqlai
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/axonops/cqlai) · [官网](https://axonops.com) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/axonops/cqlai) · [官网](https://axonops.com) · 组织维护
 
 **面向 Cassandra 的现代终端 CQL Shell，可选 AI 自然语言生成 CQL**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "axonops/cqlai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 17（-1）
 
 
 ---

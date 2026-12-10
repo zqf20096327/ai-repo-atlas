@@ -45,12 +45,12 @@ NVIDIA Isaac ROS 提供的语义分割 ROS 2 软件包集合，包含 U-NET、Se
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-10 128 → 2026-12-09 128（+0）
+2026-11-11 128 → 2026-12-10 128（+0）
 
 
 ---

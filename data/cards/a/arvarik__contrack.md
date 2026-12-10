@@ -1,6 +1,6 @@
 # arvarik/contrack
 
-⭐ 122 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/arvarik/contrack) · [官网](https://arvarik.com/contrack) · 个人维护
+⭐ 123 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/arvarik/contrack) · [官网](https://arvarik.com/contrack) · 个人维护
 
 **自托管的个人联系人管理与追踪应用，支持 AI 富化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "arvarik/contrack 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 114 --> 123
-    line [115, 116, 117, 118, 119, 120, 121, 122]
+    title "arvarik/contrack 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 114 --> 124
+    line [115, 116, 117, 118, 119, 120, 121, 122, 123]
 ```
 
-2026-11-10 115 → 2026-12-09 122（+7）
+2026-11-11 115 → 2026-12-10 123（+8）
 
 
 ---

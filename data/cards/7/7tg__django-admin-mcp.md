@@ -1,6 +1,6 @@
 # 7tg/django-admin-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/7tg/django-admin-mcp) · [官网](https://7tg.github.io/django-admin-mcp/) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/7tg/django-admin-mcp) · [官网](https://7tg.github.io/django-admin-mcp/) · 个人维护
 
 **让 AI 助手通过 MCP 安全操作 Django admin 的后端组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "7tg/django-admin-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-10 32 → 2026-12-09 33（+1）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

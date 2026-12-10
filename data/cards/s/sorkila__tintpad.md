@@ -1,6 +1,6 @@
 # sorkila/tintpad
 
-⭐ 17 · Swift · MIT · 推送 2026-11-08 · [GitHub](https://github.com/sorkila/tintpad) · [官网](https://tintpad.com) · 个人维护
+⭐ 18 · Swift · MIT · 推送 2026-11-08 · [GitHub](https://github.com/sorkila/tintpad) · [官网](https://tintpad.com) · 个人维护
 
 **从 MacBook 刘海弹出的 macOS 启动器：快捷键直达仓库并启动 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sorkila/tintpad 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

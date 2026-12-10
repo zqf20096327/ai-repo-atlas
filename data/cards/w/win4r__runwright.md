@@ -1,6 +1,6 @@
 # win4r/runwright
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/win4r/runwright) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/win4r/runwright) · 个人维护 · 中文 README
 
 **给 LLM agent 提供持久运行、审批与花费上限的自托管运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "win4r/runwright 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-09"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-23", "2026-12-10"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-23 6 → 2026-12-09 6（+0）
+2026-11-23 6 → 2026-12-10 7（+1）
 
 
 ---

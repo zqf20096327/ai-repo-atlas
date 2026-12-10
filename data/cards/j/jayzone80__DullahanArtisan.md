@@ -1,6 +1,6 @@
 # jayzone80/DullahanArtisan
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jayzone80/DullahanArtisan) · 个人维护 · 中文 README
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jayzone80/DullahanArtisan) · 个人维护 · 中文 README
 
 **为零依赖 Rust CLI 游戏资产编译器，面向 LLM 作者**
 
@@ -39,6 +39,18 @@
 
 > L3: > **A headless, single-binary (~2.3 MB) game-asset compiler written in zero-dependency Rust — built for LLMs to auth
 > L132: - **LLM-Native Plaintext DSLs (No MCP Required)**: Compact line-oriented syntax with `$var` math expressions, sema
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jayzone80/DullahanArtisan 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

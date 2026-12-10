@@ -1,6 +1,6 @@
 # tak-bro/aicommit2
 
-⭐ 531 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://www.npmjs.com/package/aicommit2) · 个人维护
+⭐ 532 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://www.npmjs.com/package/aicommit2) · 个人维护
 
 **用多家 AI 为 Git/Jujutsu 生成 commit 消息的 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tak-bro/aicommit2 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09"]
+    title "tak-bro/aicommit2 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 528 --> 534
-    line [532, 533, 532, 531, 529, 530, 531]
+    line [532, 533, 532, 531, 529, 530, 531, 532]
 ```
 
-2026-11-10 532 → 2026-12-09 531（-1）
+2026-11-11 532 → 2026-12-10 532（+0）
 
 
 ---

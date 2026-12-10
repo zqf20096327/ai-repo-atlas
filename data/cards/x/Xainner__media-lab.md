@@ -1,6 +1,6 @@
 # Xainner/media-lab
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/Xainner/media-lab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的生成式媒体工作室：图像、视频、音乐、语音与 Agent**
 
@@ -11,7 +11,7 @@ Media Lab 是一个自托管的生成式媒体工作室，通过单一 Web 应�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

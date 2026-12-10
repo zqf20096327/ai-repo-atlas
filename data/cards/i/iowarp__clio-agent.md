@@ -1,6 +1,6 @@
 # iowarp/clio-agent
 
-⭐ 13 · HTML · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/iowarp/clio-agent) · [官网](https://clio.iowarp.ai) · 组织维护
+⭐ 13 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/iowarp/clio-agent) · [官网](https://clio.iowarp.ai) · 组织维护
 
 **科研数据的 AI 工作区：管理文件、分析与可视化**
 
@@ -47,12 +47,12 @@ CLIO 是 IOWarp 下的科研数据 AI 工作区，提供 Desktop 与浏览器两
 ```mermaid
 xychart-beta
     title "iowarp/clio-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

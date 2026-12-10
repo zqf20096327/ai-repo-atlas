@@ -1,6 +1,6 @@
 # jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide
 
-⭐ 104 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 105 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 Google Cloud/Workspace MCP 计费绑卡操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 0 --> 113
-    line [7, 25, 41, 71, 84, 93, 104]
+    title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 8 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 114
+    line [7, 25, 41, 71, 84, 93, 104, 105]
 ```
 
-2026-11-28 7 → 2026-12-09 104（+97）
+2026-11-28 7 → 2026-12-10 105（+98）
 
 
 ---

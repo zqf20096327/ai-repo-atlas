@@ -1,6 +1,6 @@
 # OpenRaiser/NeurCo
 
-⭐ 5 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/OpenRaiser/NeurCo) · [官网](https://openraiser.github.io/NeurCo/) · 组织维护
+⭐ 6 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/OpenRaiser/NeurCo) · [官网](https://openraiser.github.io/NeurCo/) · 组织维护
 
 **把视频生成模型当可编程渲染器：编译请求为可执行计划**
 
@@ -45,12 +45,12 @@ NeurCo 是一个视频生成编译框架：离线对冻结的视频模型做探�
 ```mermaid
 xychart-beta
     title "OpenRaiser/NeurCo 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-11-28 3 → 2026-12-09 5（+2）
+2026-11-28 3 → 2026-12-10 6（+3）
 
 
 ---

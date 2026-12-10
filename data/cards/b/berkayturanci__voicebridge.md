@@ -1,6 +1,6 @@
 # berkayturanci/voicebridge
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
 
 **手机语音双向操控本地编程 agent 的自托管桥接应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "berkayturanci/voicebridge 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-27", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 13 --> 20
-    line [14, 16, 17, 18, 19, 19]
+    title "berkayturanci/voicebridge 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-10 14 → 2026-12-09 19（+5）
+2026-11-11 16 → 2026-12-10 20（+4）
 
 
 ---

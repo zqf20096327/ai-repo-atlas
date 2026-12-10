@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 37 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **多编码代理统一桌面客户端：一个会话中切换 Claude Code、Codex 等代理**
 
@@ -46,12 +46,12 @@ Rust 编写的原生桌面应用（eframe/egui），把 Claude Code、Codex、Cu
 ```mermaid
 xychart-beta
     title "maziluiosif/oxi 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-10"]
     y-axis "stars" 29 --> 38
     line [30, 31, 32, 33, 34, 35, 34, 36, 37, 37]
 ```
 
-2026-11-10 30 → 2026-12-09 37（+7）
+2026-11-11 30 → 2026-12-10 37（+7）
 
 
 ---

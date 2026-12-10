@@ -1,6 +1,6 @@
 # jeger2019-collab/openai-o3-deepseek-billing-proxy
 
-⭐ 132 · 推送 2026-11-02 · [GitHub](https://github.com/jeger2019-collab/openai-o3-deepseek-billing-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 129 · 推送 2026-11-02 · [GitHub](https://github.com/jeger2019-collab/openai-o3-deepseek-billing-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI API 用户的虚拟卡支付方案推广文（CoreGold）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jeger2019-collab/openai-o3-deepseek-billing-proxy 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 48 --> 139
-    line [55, 69, 74, 80, 79, 76, 77, 78, 92, 115, 116, 117, 119, 126, 132]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 63 --> 138
+    line [69, 74, 80, 79, 76, 77, 78, 92, 115, 116, 117, 119, 126, 132, 129]
 ```
 
-2026-11-10 55 → 2026-12-09 132（+77）
+2026-11-11 69 → 2026-12-10 129（+60）
 
 
 ---

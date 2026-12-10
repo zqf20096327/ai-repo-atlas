@@ -1,6 +1,6 @@
 # stjude/MyGPT
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
 
 **隐私优先的自托管 RAG 平台：对文献库提问并给出带出处的答案**
 
@@ -41,6 +41,18 @@
 > L36: ChatGPT has revolutionized creative occupations, but tasks requiring factual backing suffer from generalized models
 > L53: 3. <ins>LLM provider</ins>: Answers can be generated with the OpenAI Responses API (default: `gpt-6-luna`) or a loc
 > L73: Provider selection is automatic: a non-empty `OPENAI_API_KEY` in `.env_backend` enables only OpenAI LLM and embeddi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stjude/MyGPT 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-09 11 → 2026-12-10 12（+1）
 
 
 ---

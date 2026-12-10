@@ -1,6 +1,6 @@
 # tiwe0/GeoChat
 
-⭐ 135 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/tiwe0/GeoChat) · [官网](https://chat-with-geogebra.com) · 个人维护 · 中文 README
+⭐ 136 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tiwe0/GeoChat) · [官网](https://chat-with-geogebra.com) · 个人维护 · 中文 README
 
 **让 AI 对话融入 GeoGebra 画板的数学学习桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tiwe0/GeoChat 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 126 --> 136
-    line [127, 128, 129, 130, 131, 132, 135, 135]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 126 --> 137
+    line [127, 128, 129, 130, 131, 132, 135, 136]
 ```
 
-2026-11-10 127 → 2026-12-09 135（+8）
+2026-11-11 127 → 2026-12-10 136（+9）
 
 
 ---

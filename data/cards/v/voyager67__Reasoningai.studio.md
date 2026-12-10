@@ -1,6 +1,6 @@
 # voyager67/Reasoningai.studio
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/voyager67/Reasoningai.studio) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/voyager67/Reasoningai.studio) · 个人维护
 
 **面向 AI agent 与科研人员的循证研究技能包：64 个技能覆盖科研全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "voyager67/Reasoningai.studio 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-18", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-18 3 → 2026-12-09 5（+2）
+2026-11-18 3 → 2026-12-10 7（+4）
 
 
 ---

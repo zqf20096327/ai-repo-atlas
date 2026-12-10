@@ -1,6 +1,6 @@
 # yapengl490-cmd/order-policy-assistant
 
-⭐ 87 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yapengl490-cmd/order-policy-assistant) · 个人维护 · 中文 README
+⭐ 116 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yapengl490-cmd/order-policy-assistant) · 个人维护 · 中文 README
 
 **给电商买家与商家的只读订单售后核查助手，回答附带政策引用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yapengl490-cmd/order-policy-assistant 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 36 --> 91
-    line [40, 49, 87]
+    title "yapengl490-cmd/order-policy-assistant 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 33 --> 123
+    line [40, 49, 87, 116]
 ```
 
-2026-11-25 40 → 2026-12-09 87（+47）
+2026-11-25 40 → 2026-12-10 116（+76）
 
 
 ---

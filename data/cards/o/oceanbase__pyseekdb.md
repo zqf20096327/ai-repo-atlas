@@ -46,12 +46,12 @@ OceanBase 官方维护的 Python SDK，统一封装 seekdb 与 OceanBase AI sear
 ```mermaid
 xychart-beta
     title "oceanbase/pyseekdb 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 60 --> 63
     line [62, 61, 61]
 ```
 
-2026-11-10 62 → 2026-12-09 61（-1）
+2026-11-11 62 → 2026-12-10 61（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/nova-agent
 
-⭐ 32 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/microsoft/nova-agent) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/microsoft/nova-agent) · 组织维护
 
 **微软病理组化图像分析的 agentic 框架，动态生成代码调度 49 种工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/nova-agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-08 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

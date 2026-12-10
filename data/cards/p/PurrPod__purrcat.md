@@ -1,6 +1,6 @@
 # PurrPod/purrcat
 
-⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护 · 中文 README
 
 **面向开发者的可定制可扩展 Agent 基础框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PurrPod/purrcat 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-12-07", "2026-12-10"]
     y-axis "stars" 97 --> 102
     line [98, 99, 100, 101, 101]
 ```
 
-2026-11-10 98 → 2026-12-09 101（+3）
+2026-11-11 98 → 2026-12-10 101（+3）
 
 
 ---

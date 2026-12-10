@@ -1,6 +1,6 @@
 # markolofsen/openrouter-commit
 
-⭐ 23 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/markolofsen/openrouter-commit) · [官网](https://www.npmjs.com/package/orcommit) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/markolofsen/openrouter-commit) · [官网](https://www.npmjs.com/package/orcommit) · 组织维护
 
 **用 LLM 生成 git 提交信息的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "markolofsen/openrouter-commit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

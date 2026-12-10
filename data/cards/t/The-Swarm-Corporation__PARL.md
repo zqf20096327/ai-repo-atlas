@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/PARL
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/The-Swarm-Corporation/PARL) · [官网](https://discord.gg/EamjgSaEQf) · 组织维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/The-Swarm-Corporation/PARL) · [官网](https://discord.gg/EamjgSaEQf) · 组织维护
 
 **PARL 训练范式的社区开源实现：奖励函数与并行度指标**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/PARL 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-10 56 → 2026-12-09 56（+0）
+2026-11-11 56 → 2026-12-10 57（+1）
 
 
 ---

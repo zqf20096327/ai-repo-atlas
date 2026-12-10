@@ -1,6 +1,6 @@
 # ssaaffaakk/Project-buddy-Pb
 
-⭐ 17 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/ssaaffaakk/Project-buddy-Pb) · [官网](https://project-buddy-pb.onrender.com) · 个人维护
+⭐ 17 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ssaaffaakk/Project-buddy-Pb) · [官网](https://project-buddy-pb.onrender.com) · 个人维护
 
 **面向大学生的组队平台：语义匹配队友与项目、信誉体系、RAG 助手**
 
@@ -47,12 +47,12 @@ ProjectBuddy 是面向大学生的项目组队 Web 平台，基于 Flask + Postg
 ```mermaid
 xychart-beta
     title "ssaaffaakk/Project-buddy-Pb 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-10"]
     y-axis "stars" 16 --> 22
     line [21, 19, 20, 19, 18, 17, 17]
 ```
 
-2026-11-10 21 → 2026-12-09 17（-4）
+2026-11-11 21 → 2026-12-10 17（-4）
 
 
 ---

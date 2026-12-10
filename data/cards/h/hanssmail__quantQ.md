@@ -46,12 +46,12 @@ Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的官方代�
 ```mermaid
 xychart-beta
     title "hanssmail/quantQ 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 100 --> 103
     line [101, 102, 102]
 ```
 
-2026-11-10 101 → 2026-12-09 102（+1）
+2026-11-11 101 → 2026-12-10 102（+1）
 
 
 ---

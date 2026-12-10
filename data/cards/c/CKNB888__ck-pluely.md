@@ -1,6 +1,6 @@
 # CKNB888/ck-pluely
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/CKNB888/ck-pluely) · [官网](https://github.com/CKNB888/ck-pluely/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面试/会议场景的实时 AI 转写与自动作答桌面助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

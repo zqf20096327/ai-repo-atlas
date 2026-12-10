@@ -1,6 +1,6 @@
 # tsaijamey/frago
 
-⭐ 116 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护
 
 **在本地运行角色化 AI 数字员工团队并管理共享上下文的自动化基础设施**
 
@@ -45,12 +45,12 @@ frago 是一个多运行时的 AI agent 自动化基础设施，在用户本机�
 ```mermaid
 xychart-beta
     title "tsaijamey/frago 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 112 --> 117
     line [113, 114, 115, 116, 116]
 ```
 
-2026-11-10 113 → 2026-12-09 116（+3）
+2026-11-11 113 → 2026-12-10 116（+3）
 
 
 ---

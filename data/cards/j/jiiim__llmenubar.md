@@ -1,6 +1,6 @@
 # jiiim/llmenubar
 
-⭐ 13 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
 
 **macOS 菜单栏应用，管理本地推理引擎的启停与配置**
 
@@ -44,13 +44,13 @@ LLMenuBar 是原生 macOS 菜单栏应用，用于启动、停止和配置用户
 
 ```mermaid
 xychart-beta
-    title "jiiim/llmenubar 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 2 --> 14
-    line [3, 5, 8, 10, 11, 13]
+    title "jiiim/llmenubar 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 18
+    line [3, 5, 8, 10, 11, 13, 17]
 ```
 
-2026-11-21 3 → 2026-12-09 13（+10）
+2026-11-21 3 → 2026-12-10 17（+14）
 
 
 ---

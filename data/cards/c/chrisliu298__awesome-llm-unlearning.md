@@ -1,6 +1,6 @@
 # chrisliu298/awesome-llm-unlearning
 
-⭐ 640 · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/chrisliu298/awesome-llm-unlearning) · 个人维护
+⭐ 639 · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/chrisliu298/awesome-llm-unlearning) · 个人维护
 
 **LLM 机器遗忘论文/综述/框架的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chrisliu298/awesome-llm-unlearning 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-12-10"]
     y-axis "stars" 637 --> 641
-    line [638, 639, 640, 640]
+    line [638, 639, 640, 639]
 ```
 
-2026-11-10 638 → 2026-12-09 640（+2）
+2026-11-11 638 → 2026-12-10 639（+1）
 
 
 ---

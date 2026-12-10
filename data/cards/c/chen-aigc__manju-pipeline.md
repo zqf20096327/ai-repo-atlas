@@ -1,6 +1,6 @@
 # chen-aigc/manju-pipeline
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
 
 **给内容团队用的 AI 漫剧自动化生产管线**
 
@@ -41,6 +41,18 @@
 > L7: **做什么**：把「剧本 → 分镜 → 出图 → 出视频 → 配音 → 配乐 → 剪辑 → 素材包」串成一条自动化管线。
 > L73: **插件层**抽象了 10 类能力（剧本/图像/视频/语音/音乐/剪辑/日志/3D场景/电台/向量化），
 > L416: |**出图**|Seedream 5.5，15.2 秒/张，¥0.20/张|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chen-aigc/manju-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

@@ -43,13 +43,13 @@ FINOS 毕业项目，为 JupyterLab 提供笔记本模板功能的 server/lab �
 
 ```mermaid
 xychart-beta
-    title "finos/jupyterlab_templates 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
+    title "finos/jupyterlab_templates 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 412 --> 415
-    line [413, 414, 413, 413]
+    line [414, 413, 413]
 ```
 
-2026-11-10 413 → 2026-12-09 413（+0）
+2026-11-11 414 → 2026-12-10 413（-1）
 
 
 ---

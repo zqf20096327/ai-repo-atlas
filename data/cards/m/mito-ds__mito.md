@@ -1,6 +1,6 @@
 # mito-ds/mito
 
-⭐ 2,655 · Jupyter Notebook · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/mito-ds/mito) · [官网](https://trymito.io) · 组织维护
+⭐ 2,654 · Jupyter Notebook · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/mito-ds/mito) · [官网](https://trymito.io) · 组织维护
 
 **Jupyter 扩展套件：AI 聊天补全 + 生成代码的电子表格**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mito-ds/mito 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10"]
     y-axis "stars" 2653 --> 2657
-    line [2655, 2654, 2655, 2656, 2655, 2655]
+    line [2655, 2654, 2655, 2656, 2655, 2654]
 ```
 
-2026-11-10 2,655 → 2026-12-09 2,655（+0）
+2026-11-11 2,655 → 2026-12-10 2,654（-1）
 
 
 ---

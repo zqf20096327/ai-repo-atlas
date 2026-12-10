@@ -1,6 +1,6 @@
 # 666346/wecom-ai-exporter
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/666346/wecom-ai-exporter) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/666346/wecom-ai-exporter) · 个人维护 · 中文 README
 
 **把企业微信本地聊天记录导出为 ZIP 喂给 AI 的工具**
 
@@ -40,6 +40,18 @@ Windows 本地运行的企微聊天导出工具：从 WXWork.exe 内存提取 wx
 > L5: 纯本地运行的 Windows 企业微信聊天导出与可视化工具：把本机聊天记录、**任意层嵌套的合并转发卡片**和**任意格式的附件**整理成**单个 `.zip` 压缩包**，供 Codex / 其他 AI 直接读取；另提供浏览器界面
 > L51: - **Windows 本地解密**：从 `WXWork.exe` 内存提取 wxSQLite3 密钥，校验并解密本机 `message.db`，不依赖任何服务端。
 > L53: - **Web 可视化界面**：`http://127.0.0.1:8765`，只监听本机回环地址；账号状态、会话搜索、消息预览、导出与同步全在浏览器完成。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "666346/wecom-ai-exporter 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-09 3 → 2026-12-10 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # RINOHeinrich1/onir-cms
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 组织维护
 
 **自托管 AI 销售线索对话 CMS：公开聊天链接收集并生成线索档案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RINOHeinrich1/onir-cms 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-28", "2026-12-08"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-10", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 13]
 ```
 
-2026-11-08 4 → 2026-12-08 5（+1）
+2026-11-10 4 → 2026-12-10 13（+9）
 
 
 ---

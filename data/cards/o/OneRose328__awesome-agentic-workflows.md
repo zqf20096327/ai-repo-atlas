@@ -1,6 +1,6 @@
 # OneRose328/awesome-agentic-workflows
 
-⭐ 10 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/OneRose328/awesome-agentic-workflows) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/OneRose328/awesome-agentic-workflows) · 个人维护 · 中文 README
 
 **GitHub 仓库维护者的 56 个 Agentic Workflow 模板库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OneRose328/awesome-agentic-workflows 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-12", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-09 10（+0）
+2026-11-12 10 → 2026-12-10 11（+1）
 
 
 ---

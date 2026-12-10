@@ -1,6 +1,6 @@
 # FalkorDB/langchain-falkordb
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/FalkorDB/langchain-falkordb) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FalkorDB/langchain-falkordb) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的 LangChain 集成包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FalkorDB/langchain-falkordb 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

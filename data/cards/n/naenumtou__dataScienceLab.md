@@ -1,6 +1,6 @@
 # naenumtou/dataScienceLab
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/naenumtou/dataScienceLab) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/naenumtou/dataScienceLab) · 个人维护
 
 **数据科学教程笔记本集：统计/ML/CV/NLP 示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naenumtou/dataScienceLab 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-04 13 → 2026-12-09 13（+0）
+2026-12-04 13 → 2026-12-10 13（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L28: This tool turns that lottery into a search. It opens a batch of agent chats, replays the three fingerprint samples 
 > L34: - **Sign in once, stay signed in.** A real (headed) Chromium window opens; you log in to arena.ai as usual. The app
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LeistDev/arena-model-hunter 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8d6d8c62c7da` · [字段定义](../../DATASET.md)*

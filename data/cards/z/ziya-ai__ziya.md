@@ -1,6 +1,6 @@
 # ziya-ai/ziya
 
-⭐ 42 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 个人维护
 
 **自托管本地 AI 工作台：聊天 UI 与编码代理合一**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ziya-ai/ziya 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-10 42 → 2026-12-09 42（+0）
+2026-11-11 42 → 2026-12-10 42（+0）
 
 
 ---

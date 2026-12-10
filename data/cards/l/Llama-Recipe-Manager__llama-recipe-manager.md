@@ -1,6 +1,6 @@
 # Llama-Recipe-Manager/llama-recipe-manager
 
-⭐ 10 · Svelte · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Llama-Recipe-Manager/llama-recipe-manager) · [官网](https://llama-recipe-manager.github.io) · 个人维护
+⭐ 10 · Svelte · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Llama-Recipe-Manager/llama-recipe-manager) · [官网](https://llama-recipe-manager.github.io) · 个人维护
 
 **管理 llama-server 启动参数的本地桌面启动器**
 
@@ -45,12 +45,12 @@ Tauri 2 + Svelte 5 + Rust 构建的原生桌面应用，将 llama.cpp 的 llama-
 ```mermaid
 xychart-beta
     title "Llama-Recipe-Manager/llama-recipe-manager 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-09 10（+0）
+2026-11-30 10 → 2026-12-10 10（+0）
 
 
 ---

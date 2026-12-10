@@ -41,6 +41,18 @@
 > L28: - MP3 completo com vozes neurais, gerado pelo servidor local.
 > L68: 3. **Síntese**: no navegador via Web Speech API; no backend via edge-tts (vozes neurais, usado como ferramenta exte
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "craftlab-ai/voxcraft 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-09 6 → 2026-12-10 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a35a2b02fd9f` · [字段定义](../../DATASET.md)*

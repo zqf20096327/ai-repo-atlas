@@ -1,6 +1,6 @@
 # kyshipit/eai-rk3588
 
-⭐ 21 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kyshipit/eai-rk3588) · 个人维护 · 中文 README
+⭐ 20 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kyshipit/eai-rk3588) · 个人维护 · 中文 README
 
 **RK3588 边缘推理平台：视觉检测+本地对话+TTS 全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyshipit/eai-rk3588 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 21, 21]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 19 --> 23
+    line [21, 22, 21, 20]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 20（-1）
 
 
 ---

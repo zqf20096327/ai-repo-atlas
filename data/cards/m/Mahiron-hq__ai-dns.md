@@ -1,6 +1,6 @@
 # Mahiron-hq/ai-dns
 
-⭐ 13 · PowerShell · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护 · 中文 README
+⭐ 14 · PowerShell · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护 · 中文 README
 
 **Windows 用户一键筛选可用 smart DNS 访问 ChatGPT/Claude/Gemini**
 
@@ -45,12 +45,12 @@ Windows 平台的 PowerShell 批处理工具：从内置与远程列表合并的
 ```mermaid
 xychart-beta
     title "Mahiron-hq/ai-dns 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 8, 9, 10, 11, 13, 13]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 8, 9, 10, 11, 13, 14]
 ```
 
-2026-11-10 4 → 2026-12-09 13（+9）
+2026-11-11 4 → 2026-12-10 14（+10）
 
 
 ---

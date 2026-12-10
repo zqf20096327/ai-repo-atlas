@@ -1,6 +1,6 @@
 # philipperemy/keras-tcn
 
-⭐ 2,012 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/philipperemy/keras-tcn) · 个人维护
+⭐ 2,011 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/philipperemy/keras-tcn) · 个人维护
 
 **给开发者的 Keras 时间卷积网络（TCN）层实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "philipperemy/keras-tcn 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 2011 --> 2016
-    line [2015, 2013, 2012, 2012]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 2010 --> 2016
+    line [2015, 2013, 2012, 2011]
 ```
 
-2026-11-10 2,015 → 2026-12-09 2,012（-3）
+2026-11-11 2,015 → 2026-12-10 2,011（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # LogneBudo/llmxray
 
-⭐ 29 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护 · 中文 README
+⭐ 30 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护 · 中文 README
 
 **本地 Ollama 观测代理：让工具经它转发调用并可视化每轮细节**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LogneBudo/llmxray 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 29]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 29, 30]
 ```
 
-2026-11-10 28 → 2026-12-09 29（+1）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # victormunoz-sec/hebbmesh
 
-⭐ 20 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/hebbmesh) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/hebbmesh) · 个人维护 · 中文 README
 
 **为 AI Agent 提供零嵌入、零 LLM 调用的 Markdown 记忆引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "victormunoz-sec/hebbmesh 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 21
-    line [4, 8, 11, 12, 15, 20]
+    title "victormunoz-sec/hebbmesh 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 32
+    line [4, 8, 11, 12, 15, 20, 30]
 ```
 
-2026-11-26 4 → 2026-12-09 20（+16）
+2026-11-26 4 → 2026-12-10 30（+26）
 
 
 ---

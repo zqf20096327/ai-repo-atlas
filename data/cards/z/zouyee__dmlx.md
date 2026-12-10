@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 63 · Zig · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 63 · Zig · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
 **Apple Silicon 本地推理运行时：以内存受限方式运行大模型**
 
@@ -11,7 +11,7 @@ dmlx 是用 Zig 编写的 Apple Silicon 本地推理运行时，底层经 mlx-c 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ dmlx 是用 Zig 编写的 Apple Silicon 本地推理运行时，底层经 mlx-c 
 
 ```mermaid
 xychart-beta
-    title "zouyee/dmlx 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09"]
+    title "zouyee/dmlx 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 60 --> 64
-    line [61, 62, 61, 62, 63]
+    line [61, 62, 61, 62, 63, 63]
 ```
 
-2026-11-10 61 → 2026-12-09 63（+2）
+2026-11-11 61 → 2026-12-10 63（+2）
 
 
 ---

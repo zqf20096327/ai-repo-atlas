@@ -1,6 +1,6 @@
 # thiswillbeyourgithub/AnkiAIUtils
 
-⭐ 898 · Python · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/thiswillbeyourgithub/AnkiAIUtils) · 个人维护
+⭐ 899 · Python · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/thiswillbeyourgithub/AnkiAIUtils) · 个人维护
 
 **用 LLM 自动增强 Anki 卡片的脚本集：解释/助记/插图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thiswillbeyourgithub/AnkiAIUtils 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 893 --> 899
-    line [894, 895, 896, 894, 895, 897, 898, 898]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 893 --> 900
+    line [894, 895, 896, 894, 895, 897, 898, 899]
 ```
 
-2026-11-10 894 → 2026-12-09 898（+4）
+2026-11-11 894 → 2026-12-10 899（+5）
 
 
 ---

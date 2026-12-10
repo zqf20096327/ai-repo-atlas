@@ -45,13 +45,13 @@ R 语言包，实现 TreeSHAP 算法为树集成模型计算 SHAP 值与交互�
 
 ```mermaid
 xychart-beta
-    title "ModelOriented/treeshap 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "ModelOriented/treeshap 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 105 --> 108
-    line [106, 107]
+    line [106, 107, 107]
 ```
 
-2026-11-10 106 → 2026-12-09 107（+1）
+2026-11-11 106 → 2026-12-10 107（+1）
 
 
 ---

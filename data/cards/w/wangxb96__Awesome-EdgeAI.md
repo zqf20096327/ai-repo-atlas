@@ -1,6 +1,6 @@
 # wangxb96/Awesome-EdgeAI
 
-⭐ 123 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wangxb96/Awesome-EdgeAI) · 组织维护
+⭐ 124 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wangxb96/Awesome-EdgeAI) · 组织维护
 
 **边缘 AI 部署的论文与资源精选清单（配套综述）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangxb96/Awesome-EdgeAI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 118 --> 124
-    line [119, 120, 122, 123, 123]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 118 --> 125
+    line [119, 120, 122, 123, 124]
 ```
 
-2026-11-10 119 → 2026-12-09 123（+4）
+2026-11-11 119 → 2026-12-10 124（+5）
 
 
 ---

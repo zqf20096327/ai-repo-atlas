@@ -1,6 +1,6 @@
 # bh-rat/context-awesome
 
-⭐ 67 · TypeScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/bh-rat/context-awesome) · [官网](https://www.context-awesome.com) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/bh-rat/context-awesome) · [官网](https://www.context-awesome.com) · 个人维护
 
 **为 AI agent 提供 awesome 清单检索的 MCP 服务与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bh-rat/context-awesome 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 60 --> 68
-    line [61, 62, 63, 64, 65, 66, 67, 67]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 60 --> 69
+    line [61, 62, 63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-10 61 → 2026-12-09 67（+6）
+2026-11-11 61 → 2026-12-10 68（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Chatway-app/chatway-mcp-server
 
-⭐ 34 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
+⭐ 35 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
 
 **把 ChatGPT/Claude 等 AI agent 接入 Chatway 客服对话的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端�
 ```mermaid
 xychart-beta
     title "Chatway-app/chatway-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 35（+1）
 
 
 ---

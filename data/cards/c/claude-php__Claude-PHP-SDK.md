@@ -1,6 +1,6 @@
 # claude-php/Claude-PHP-SDK
 
-⭐ 148 · PHP · MIT · 推送 2026-05-27 · [GitHub](https://github.com/claude-php/Claude-PHP-SDK) · [官网](https://dalehurley.com) · 个人维护
+⭐ 148 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/claude-php/Claude-PHP-SDK) · [官网](https://dalehurley.com) · 个人维护
 
 **非官方 Anthropic Claude API 的 PHP 客户端 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "claude-php/Claude-PHP-SDK 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
     y-axis "stars" 145 --> 149
     line [146, 147, 148, 148]
 ```
 
-2026-11-10 146 → 2026-12-09 148（+2）
+2026-11-11 146 → 2026-12-10 148（+2）
 
 
 ---

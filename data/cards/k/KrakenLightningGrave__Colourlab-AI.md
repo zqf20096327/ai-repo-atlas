@@ -39,6 +39,18 @@
 > L5: **Colourlab AI** — paid desktop app for Windows 10 and 11. Use the installer button below for the current build.
 > L39: - Professional color grading and LUT workflows
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KrakenLightningGrave/Colourlab-AI 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `8a2b221e6650` · [字段定义](../../DATASET.md)*

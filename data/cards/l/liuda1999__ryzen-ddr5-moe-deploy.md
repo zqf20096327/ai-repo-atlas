@@ -1,6 +1,6 @@
 # liuda1999/ryzen-ddr5-moe-deploy
 
-⭐ 10 · C++ · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/liuda1999/ryzen-ddr5-moe-deploy) · 个人维护 · 中文 README
+⭐ 11 · C++ · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/liuda1999/ryzen-ddr5-moe-deploy) · 个人维护 · 中文 README
 
 **让消费级显卡在 Windows 本机跑动 30B~35B MoE 大模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liuda1999/ryzen-ddr5-moe-deploy 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 3, 4, 5, 6, 7, 8, 10]
+    title "liuda1999/ryzen-ddr5-moe-deploy 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 3, 4, 5, 6, 7, 8, 10, 11]
 ```
 
-2026-10-30 3 → 2026-12-09 10（+7）
+2026-10-31 3 → 2026-12-10 11（+8）
 
 
 ---

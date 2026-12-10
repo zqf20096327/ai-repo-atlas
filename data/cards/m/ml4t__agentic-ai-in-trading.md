@@ -1,6 +1,6 @@
 # ml4t/agentic-ai-in-trading
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ml4t/agentic-ai-in-trading) · 组织维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ml4t/agentic-ai-in-trading) · 组织维护
 
 **交易研讨会材料：编码 agent 写的预测流水线及其实证审计**
 
@@ -46,12 +46,12 @@ QuantInsti 算法交易会议 2026 开场研讨会材料。内容为：一个编
 ```mermaid
 xychart-beta
     title "ml4t/agentic-ai-in-trading 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

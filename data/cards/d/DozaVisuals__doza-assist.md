@@ -1,6 +1,6 @@
 # DozaVisuals/doza-assist
 
-⭐ 57 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/DozaVisuals/doza-assist) · [官网](https://doza.ai) · 组织维护
+⭐ 58 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/DozaVisuals/doza-assist) · [官网](https://doza.ai) · 组织维护
 
 **本地优先的 Mac AI 剪辑助手：从采访素材生成粗剪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DozaVisuals/doza-assist 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-12-10"]
     y-axis "stars" 56 --> 59
-    line [57, 58, 57, 57]
+    line [57, 58, 57, 58]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 58（+1）
 
 
 ---

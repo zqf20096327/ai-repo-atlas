@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry
 
-⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry) · 组织维护
 
 **微软 Frontier Tour 2027 动手实验：用 Foundry 构建部署 AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 22 --> 26
     line [23, 25, 25]
 ```
 
-2026-11-08 23 → 2026-12-09 25（+2）
+2026-11-11 23 → 2026-12-10 25（+2）
 
 
 ---

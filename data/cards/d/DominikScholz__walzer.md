@@ -1,6 +1,6 @@
 # DominikScholz/walzer
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DominikScholz/walzer) · [官网](https://dominikscholz.github.io/walzer/) · 个人维护
+⭐ 652 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DominikScholz/walzer) · [官网](https://dominikscholz.github.io/walzer/) · 个人维护
 
 **让开发者/agent 用几行 JavaScript 为应用写歌的音频渲染库**
 
@@ -40,6 +40,18 @@
 > L15: Walzer aims to be the three.js of audio. It has two parts:
 > L18: - **A rendering library** that plays the finished song inside your app: in the browser as WASM, or natively as a Ru
 > L22: Walzer is **AI-first**. Its design assumes an agent will write many of the tracks:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DominikScholz/walzer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 712
+    line [48, 652]
+```
+
+2026-12-09 48 → 2026-12-10 652（+604）
 
 
 ---

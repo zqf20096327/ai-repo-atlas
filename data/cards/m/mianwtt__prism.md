@@ -1,6 +1,6 @@
 # mianwtt/prism
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mianwtt/prism) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mianwtt/prism) · 个人维护 · 中文 README
 
 **给决策者一个带依据可推演 What-if 分支的多 Agent 研究工具**
 
@@ -46,12 +46,12 @@ Prism 是一个本地运行的多 Agent 研究与决策工具：协调、研究�
 ```mermaid
 xychart-beta
     title "mianwtt/prism 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-26 4 → 2026-12-09 6（+2）
+2026-11-26 4 → 2026-12-10 6（+2）
 
 
 ---

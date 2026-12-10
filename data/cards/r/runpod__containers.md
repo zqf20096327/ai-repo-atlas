@@ -1,6 +1,6 @@
 # runpod/containers
 
-⭐ 242 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/runpod/containers) · [官网](https://hub.docker.com/u/runpod) · 组织维护
+⭐ 241 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/runpod/containers) · [官网](https://hub.docker.com/u/runpod) · 组织维护
 
 **为 Runpod 平台官方容器模板提供 Dockerfile 的镜像仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "runpod/containers 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-07", "2026-12-10"]
     y-axis "stars" 239 --> 243
-    line [240, 241, 242, 242]
+    line [240, 241, 242, 241]
 ```
 
-2026-11-10 240 → 2026-12-09 242（+2）
+2026-11-11 240 → 2026-12-10 241（+1）
 
 
 ---

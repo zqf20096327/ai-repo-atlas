@@ -1,6 +1,6 @@
 # z7k3/DaFeiYu
 
-⭐ 8 · JavaScript · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/z7k3/DaFeiYu) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/z7k3/DaFeiYu) · 个人维护 · 中文 README
 
 **微信 AI 陪伴机器人：群聊回复、记忆与语音/表情消息**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "z7k3/DaFeiYu 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 8]
+    title "z7k3/DaFeiYu 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 8, 10]
 ```
 
-2026-11-26 3 → 2026-12-09 8（+5）
+2026-11-26 3 → 2026-12-10 10（+7）
 
 
 ---

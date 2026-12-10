@@ -1,6 +1,6 @@
 # ALH477/Oligarchy
 
-⭐ 51 · Nix · BSD-3-Clause · 推送 2026-10-12 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
+⭐ 51 · Nix · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
 
 **个人维护的一体化 NixOS 桌面平台：实时音频/开发/游戏/本地 AI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ALH477/Oligarchy 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-22", "2026-12-10"]
     y-axis "stars" 50 --> 53
     line [51, 52, 51, 51]
 ```
 
-2026-11-10 51 → 2026-12-09 51（+0）
+2026-11-11 51 → 2026-12-10 51（+0）
 
 
 ---

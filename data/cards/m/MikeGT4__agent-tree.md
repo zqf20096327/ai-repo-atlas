@@ -1,6 +1,6 @@
 # MikeGT4/agent-tree
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
 **Claude Code 终端侧栏：以实时树视图管理各终端中的 agents**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MikeGT4/agent-tree 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 23 --> 30
-    line [24, 25, 27, 28, 29, 29]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 23 --> 32
+    line [24, 25, 27, 28, 29, 31]
 ```
 
-2026-11-25 24 → 2026-12-09 29（+5）
+2026-11-25 24 → 2026-12-10 31（+7）
 
 
 ---

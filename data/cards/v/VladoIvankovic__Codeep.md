@@ -1,6 +1,6 @@
 # VladoIvankovic/Codeep
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护 · 中文 README
 
 **面向终端的自主 AI 编码代理：读写代码、跑命令、自我验证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VladoIvankovic/Codeep 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 21（-1）
 
 
 ---

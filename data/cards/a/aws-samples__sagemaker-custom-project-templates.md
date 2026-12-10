@@ -1,6 +1,6 @@
 # aws-samples/sagemaker-custom-project-templates
 
-⭐ 240 · Python · MIT-0 · 推送 2026-04-21 · [GitHub](https://github.com/aws-samples/sagemaker-custom-project-templates) · [官网](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects-whatis.html) · 组织维护
+⭐ 241 · Python · MIT-0 · 推送 2026-04-21 · [GitHub](https://github.com/aws-samples/sagemaker-custom-project-templates) · [官网](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects-whatis.html) · 组织维护
 
 **为 SageMaker AI Projects 提供自定义 MLOps 项目模板集合**
 
@@ -44,12 +44,12 @@ aws-samples 仓库，收录用于 Amazon SageMaker AI Projects 的自定义项�
 ```mermaid
 xychart-beta
     title "aws-samples/sagemaker-custom-project-templates 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 239 --> 242
-    line [241, 240, 240]
+    line [241, 240, 241]
 ```
 
-2026-11-10 241 → 2026-12-09 240（-1）
+2026-11-11 241 → 2026-12-10 241（+0）
 
 
 ---

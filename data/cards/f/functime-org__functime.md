@@ -1,6 +1,6 @@
 # functime-org/functime
 
-⭐ 1,195 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/functime-org/functime) · [官网](https://functime-org.github.io/functime/) · 组织维护
+⭐ 1,195 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/functime-org/functime) · [官网](https://functime-org.github.io/functime/) · 组织维护
 
 **面向面板数据的时间序列预测与特征提取 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "functime-org/functime 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-10"]
     y-axis "stars" 1193 --> 1196
     line [1194, 1195, 1194, 1195, 1195]
 ```
 
-2026-11-10 1,194 → 2026-12-09 1,195（+1）
+2026-11-11 1,194 → 2026-12-10 1,195（+1）
 
 
 ---

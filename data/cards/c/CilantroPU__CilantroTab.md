@@ -1,6 +1,6 @@
 # CilantroPU/CilantroTab
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
 
 **本地多环境指纹浏览器，供用户与 AI agent 管理隔离环境**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CilantroPU/CilantroTab 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 11]
+    title "CilantroPU/CilantroTab 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 14
+    line [5, 6, 11, 13]
 ```
 
-2026-12-05 5 → 2026-12-09 11（+6）
+2026-12-05 5 → 2026-12-10 13（+8）
 
 
 ---

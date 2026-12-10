@@ -1,6 +1,6 @@
 # khanhney/ml-mastery-guide
 
-⭐ 17 · 推送 2025-12-13 · [GitHub](https://github.com/khanhney/ml-mastery-guide) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习与深度学习从零到生产的系统学习路线图**
 

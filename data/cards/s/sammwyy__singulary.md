@@ -1,6 +1,6 @@
 # sammwyy/singulary
 
-⭐ 75 · TypeScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/sammwyy/singulary) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/sammwyy/singulary) · 个人维护
 
 **自托管的 AI 应用构建平台，自带密钥与 Docker 运行时**
 
@@ -45,12 +45,12 @@ MIT 许可的开源自托管平台，定位为 v0/Lovable/Bolt/Replit Agent 类�
 ```mermaid
 xychart-beta
     title "sammwyy/singulary 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76]
 ```
 
-2026-11-10 74 → 2026-12-09 75（+1）
+2026-11-11 74 → 2026-12-10 76（+2）
 
 
 ---

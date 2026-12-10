@@ -1,6 +1,6 @@
 # klemensgc/modular-context-obsidian-plugin
 
-⭐ 104 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/klemensgc/modular-context-obsidian-plugin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Obsidian 库变成 LLM 知识库并挂载 G-Suite MCP 服务器的插件**
 

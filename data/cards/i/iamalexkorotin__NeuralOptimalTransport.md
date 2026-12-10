@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iamalexkorotin/NeuralOptimalTransport 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 239 --> 241
     line [240, 240]
 ```
 
-2026-11-10 240 → 2026-12-09 240（+0）
+2026-11-11 240 → 2026-12-10 240（+0）
 
 
 ---

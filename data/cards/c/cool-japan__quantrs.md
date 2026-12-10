@@ -1,6 +1,6 @@
 # cool-japan/quantrs
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/cool-japan/quantrs) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/quantrs) · 组织维护
 
 **纯 Rust 量子计算框架：量子模拟、算法与硬件接入**
 
@@ -46,12 +46,12 @@ QuantRS2 是以 11 个 crate 组成的 Rust 量子计算工作区，覆盖量子
 ```mermaid
 xychart-beta
     title "cool-japan/quantrs 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

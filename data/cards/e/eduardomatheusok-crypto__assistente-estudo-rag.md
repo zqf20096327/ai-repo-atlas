@@ -1,6 +1,6 @@
 # eduardomatheusok-crypto/assistente-estudo-rag
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/eduardomatheusok-crypto/assistente-estudo-rag) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/eduardomatheusok-crypto/assistente-estudo-rag) · 个人维护
 
 **基于自有资料回答的 RAG 备考助手，带页码引用与模拟面试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eduardomatheusok-crypto/assistente-estudo-rag 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 4（+1）
 
 
 ---

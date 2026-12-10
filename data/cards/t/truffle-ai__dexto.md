@@ -1,6 +1,6 @@
 # truffle-ai/dexto
 
-⭐ 662 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/truffle-ai/dexto) · [官网](https://dexto.ai) · 组织维护
+⭐ 662 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/truffle-ai/dexto) · [官网](https://dexto.ai) · 组织维护
 
 **Agent 编排框架：帮开发者构建可持久运行、调用工具的 AI agent**
 
@@ -46,12 +46,12 @@ Dexto 提供一个 agent harness，即把 LLM 编排为有状态 agent 的中间
 ```mermaid
 xychart-beta
     title "truffle-ai/dexto 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 659 --> 664
-    line [660, 661, 663, 662]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 660 --> 664
+    line [661, 663, 662, 662]
 ```
 
-2026-11-10 660 → 2026-12-09 662（+2）
+2026-11-11 661 → 2026-12-10 662（+1）
 
 
 ---

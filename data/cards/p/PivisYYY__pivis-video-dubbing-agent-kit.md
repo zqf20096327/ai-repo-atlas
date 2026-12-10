@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PivisYYY/pivis-video-dubbing-agent-kit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 100 --> 104
-    line [103, 102, 101, 101]
+    title "PivisYYY/pivis-video-dubbing-agent-kit 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 100 --> 103
+    line [102, 101, 101]
 ```
 
-2026-11-10 103 → 2026-12-09 101（-2）
+2026-11-11 102 → 2026-12-10 101（-1）
 
 
 ---

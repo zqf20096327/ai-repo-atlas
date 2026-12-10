@@ -1,6 +1,6 @@
 # ArakunAI/arakun
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
 
 **给开发者的原生桌面应用：集中管理多个编码 agent 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArakunAI/arakun 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-06 5 → 2026-12-09 5（+0）
+2026-12-06 5 → 2026-12-10 5（+0）
 
 
 ---

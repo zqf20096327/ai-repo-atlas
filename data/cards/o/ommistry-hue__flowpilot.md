@@ -1,6 +1,6 @@
 # ommistry-hue/flowpilot
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ommistry-hue/flowpilot) · [官网](https://github.com/ommistry-hue/flowpilot) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ommistry-hue/flowpilot) · [官网](https://github.com/ommistry-hue/flowpilot) · 个人维护
 
 **面向 .NET 开发者的自托管可视化工作流自动化平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ommistry-hue/flowpilot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 3（+0）
 
 
 ---

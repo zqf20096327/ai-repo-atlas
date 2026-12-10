@@ -1,6 +1,6 @@
 # IBM/vLLM-Hook
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
+⭐ 179 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
 
 **vLLM 插件库：检视、分析与干预运行中 LLM 的内部状态**
 
@@ -46,13 +46,13 @@ IBM Research 开发的 vLLM 插件库（MIA），面向开发者与研究人员�
 
 ```mermaid
 xychart-beta
-    title "IBM/vLLM-Hook 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 170 --> 177
-    line [171, 172, 173, 175, 176]
+    title "IBM/vLLM-Hook 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 170 --> 180
+    line [171, 172, 173, 175, 176, 179]
 ```
 
-2026-11-10 171 → 2026-12-09 176（+5）
+2026-11-11 171 → 2026-12-10 179（+8）
 
 
 ---

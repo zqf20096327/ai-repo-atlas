@@ -1,6 +1,6 @@
 # blaisewf/colab-gpu-allocator
 
-⭐ 7 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blaisewf/colab-gpu-allocator) · 个人维护
+⭐ 8 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/blaisewf/colab-gpu-allocator) · 个人维护
 
 **为 colab-cli 提供按优先级排队分配 Colab GPU 运行时的 Bash 脚本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blaisewf/colab-gpu-allocator 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 8
-    line [4, 7]
+    title "blaisewf/colab-gpu-allocator 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-12-07 4 → 2026-12-09 7（+3）
+2026-12-07 4 → 2026-12-10 8（+4）
 
 
 ---

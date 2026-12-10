@@ -1,6 +1,6 @@
 # SkyNotSilent/awesome-MiniMax-H3-cases
 
-⭐ 222 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases) · [官网](https://awesome-minimax-h3-cases.zzskysilent.com) · 个人维护 · 中文 README
+⭐ 224 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases) · [官网](https://awesome-minimax-h3-cases.zzskysilent.com) · 个人维护 · 中文 README
 
 **MiniMax H3 视频案例库：案例、公开 Prompt 与教程的溯源聚合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkyNotSilent/awesome-MiniMax-H3-cases 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-10"]
     y-axis "stars" 219 --> 225
-    line [220, 222, 223, 224, 222, 222]
+    line [220, 222, 223, 224, 222, 224]
 ```
 
-2026-11-10 220 → 2026-12-09 222（+2）
+2026-11-11 220 → 2026-12-10 224（+4）
 
 
 ---

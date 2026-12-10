@@ -1,6 +1,6 @@
 # tengolabs/killbottleneck
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tengolabs/killbottleneck) · [官网](https://killbottleneck.com) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tengolabs/killbottleneck) · [官网](https://killbottleneck.com) · 组织维护
 
 **可自托管的目标/流程地图工具，含 AI 助手、REST API 与 MCP 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tengolabs/killbottleneck 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "tengolabs/killbottleneck 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-10 13 → 2026-12-09 15（+2）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

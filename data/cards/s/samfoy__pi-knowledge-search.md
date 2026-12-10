@@ -42,6 +42,18 @@ pi 编辑器的扩展：对本地文本/markdown 目录建立向量嵌入与 SQL
 > L83: 4. **Embedding provider** — OpenAI, OpenAI-compatible (local/self-hosted), AWS Bedrock, or Ollama
 > L191: 2. Registers a `knowledge_search` tool the LLM calls with natural language queries
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samfoy/pi-knowledge-search 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8f7dcdf2f0f2` · [字段定义](../../DATASET.md)*

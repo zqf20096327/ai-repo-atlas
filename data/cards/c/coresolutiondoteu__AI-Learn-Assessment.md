@@ -1,6 +1,6 @@
 # coresolutiondoteu/AI-Learn-Assessment
 
-⭐ 3 · HTML · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/coresolutiondoteu/AI-Learn-Assessment) · [官网](https://www.coresolution.eu/blog) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者与工程师的 AI 系统自学课程与测评应用**
 
@@ -11,7 +11,7 @@ AI Systems Academy 是一个在浏览器中打开的自学应用，内容涵盖�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

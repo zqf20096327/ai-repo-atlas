@@ -1,6 +1,6 @@
 # johannesbrandenburger/typst-mcp
 
-⭐ 188 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/johannesbrandenburger/typst-mcp) · 个人维护
+⭐ 189 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/johannesbrandenburger/typst-mcp) · 个人维护
 
 **让 AI 模型操作 Typst 排版的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johannesbrandenburger/typst-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 186 --> 189
-    line [187, 188, 188]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 186 --> 190
+    line [187, 188, 189]
 ```
 
-2026-11-10 187 → 2026-12-09 188（+1）
+2026-11-11 187 → 2026-12-10 189（+2）
 
 
 ---

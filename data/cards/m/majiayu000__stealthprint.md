@@ -1,6 +1,6 @@
 # majiayu000/stealthprint
 
-⭐ 33 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/majiayu000/stealthprint) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/majiayu000/stealthprint) · 个人维护 · 中文 README
 
 **对 OpenAI 兼容端点上的匿名 LLM 做多维指纹识别的 Python 工具库**
 
@@ -46,12 +46,12 @@ stealthprint 是用于对匿名/隐身模型做指纹识别的可复用库：端
 ```mermaid
 xychart-beta
     title "majiayu000/stealthprint 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 33（+0）
 
 
 ---

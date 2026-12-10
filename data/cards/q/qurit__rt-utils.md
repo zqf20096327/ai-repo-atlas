@@ -1,6 +1,6 @@
 # qurit/rt-utils
 
-⭐ 259 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/qurit/rt-utils) · 组织维护
+⭐ 261 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/qurit/rt-utils) · 组织维护
 
 **放疗科研人员读写 DICOM RTStruct 与掩膜互转的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qurit/rt-utils 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 256 --> 260
-    line [257, 258, 259, 259]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 256 --> 262
+    line [257, 258, 259, 261]
 ```
 
-2026-11-10 257 → 2026-12-09 259（+2）
+2026-11-11 257 → 2026-12-10 261（+4）
 
 
 ---

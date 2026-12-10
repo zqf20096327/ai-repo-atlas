@@ -1,6 +1,6 @@
 # NeuroSkill-com/skill
 
-⭐ 109 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
+⭐ 109 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
 
 **本地优先的 BCI/神经反馈桌面应用：接入 EEG 设备做实时分析**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeuroSkill-com/skill 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-04", "2026-12-09"]
+    title "NeuroSkill-com/skill 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 105 --> 110
-    line [106, 107, 108, 109]
+    line [106, 107, 108, 109, 109]
 ```
 
-2026-11-10 106 → 2026-12-09 109（+3）
+2026-11-11 106 → 2026-12-10 109（+3）
 
 
 ---

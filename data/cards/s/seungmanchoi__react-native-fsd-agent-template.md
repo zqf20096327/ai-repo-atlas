@@ -1,6 +1,6 @@
 # seungmanchoi/react-native-fsd-agent-template
 
-⭐ 52 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/seungmanchoi/react-native-fsd-agent-template) · 个人维护
+⭐ 53 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/seungmanchoi/react-native-fsd-agent-template) · 个人维护
 
 **配合 Claude Code 的 React Native+Expo FSD 应用开发模板**
 
@@ -45,12 +45,12 @@ React Native + Expo + Feature-Sliced Design 项目模板，内置 10 个 Claude 
 ```mermaid
 xychart-beta
     title "seungmanchoi/react-native-fsd-agent-template 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 52（+0）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

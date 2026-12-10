@@ -1,6 +1,6 @@
 # zhiyuanvision-lang/WireDag
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/zhiyuanvision-lang/WireDag) · [官网](https://zhiyuanv.com/wiredag.html) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 AI Agent 的多语言可视化实验 DAG 流水线工具**
 
@@ -11,7 +11,7 @@ WireDag 将 SQL、Python、C++、Rust、Go、TypeScript、Shell 编写的模块�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

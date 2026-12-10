@@ -1,6 +1,6 @@
 # microsoft/SwiftStreamingMarkdown
 
-⭐ 404 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/SwiftStreamingMarkdown) · 组织维护
+⭐ 405 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/SwiftStreamingMarkdown) · 组织维护
 
 **iOS/macOS 流式 Markdown 渲染库，面向 LLM 输出展示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/SwiftStreamingMarkdown 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 391 --> 405
-    line [392, 393, 394, 395, 398, 399, 401, 402, 403, 404]
+    title "microsoft/SwiftStreamingMarkdown 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 391 --> 406
+    line [392, 393, 394, 395, 398, 399, 401, 402, 403, 404, 405]
 ```
 
-2026-11-10 392 → 2026-12-09 404（+12）
+2026-11-11 392 → 2026-12-10 405（+13）
 
 
 ---

@@ -45,13 +45,13 @@ AWS 官方维护的示例仓库，围绕 Amazon SageMaker 与 Amazon Bedrock 组
 
 ```mermaid
 xychart-beta
-    title "aws-samples/generative-ai-on-amazon-sagemaker 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 113 --> 120
-    line [114, 116, 117, 119, 119]
+    title "aws-samples/generative-ai-on-amazon-sagemaker 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 115 --> 120
+    line [116, 117, 119, 119]
 ```
 
-2026-11-10 114 → 2026-12-09 119（+5）
+2026-11-11 116 → 2026-12-10 119（+3）
 
 
 ---

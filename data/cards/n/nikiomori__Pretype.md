@@ -1,6 +1,6 @@
 # nikiomori/Pretype
 
-⭐ 58 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikiomori/Pretype) · [官网](https://pretype.app) · 个人维护
+⭐ 60 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikiomori/Pretype) · [官网](https://pretype.app) · 个人维护
 
 **macOS 全系统离线 AI 自动补全：每个文本框内给出建议**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nikiomori/Pretype 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 47 --> 59
-    line [48, 50, 51, 52, 53, 55, 57, 58]
+    title "nikiomori/Pretype 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 47 --> 61
+    line [48, 50, 51, 52, 53, 55, 57, 58, 60]
 ```
 
-2026-11-10 48 → 2026-12-09 58（+10）
+2026-11-11 48 → 2026-12-10 60（+12）
 
 
 ---

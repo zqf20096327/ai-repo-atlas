@@ -1,6 +1,6 @@
 # matthewdcage/llm-swarm-router
 
-⭐ 29 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/matthewdcage/llm-swarm-router) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/matthewdcage/llm-swarm-router) · 个人维护
 
 **局域网多机本地 LLM 后端的 mesh 路由器：聚合分发推理请求**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matthewdcage/llm-swarm-router 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-10 27 → 2026-12-09 29（+2）
+2026-11-11 27 → 2026-12-10 29（+2）
 
 
 ---

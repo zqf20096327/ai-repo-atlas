@@ -1,6 +1,6 @@
 # yysun/shiqu
 
-⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yysun/shiqu) · 个人维护 · 中文 README
+⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/yysun/shiqu) · 个人维护 · 中文 README
 
 **用 AI 把中国古典故事生成连环画的本地应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yysun/shiqu 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-10 4 → 2026-12-09 5（+1）
+2026-11-11 4 → 2026-12-10 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Stability-AI/arbor
 
-⭐ 119 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Stability-AI/arbor) · [官网](https://arbor.jdihlmann.com) · 组织维护
+⭐ 120 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Stability-AI/arbor) · [官网](https://arbor.jdihlmann.com) · 组织维护
 
 **用约束网格控制文本生成 3D 资产的模型与工具**
 
@@ -44,13 +44,13 @@ Arbor 基于 TRELLIS（text-to-3D XL）构建，保持其权重冻结，新增�
 
 ```mermaid
 xychart-beta
-    title "Stability-AI/arbor 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 110 --> 120
-    line [111, 112, 113, 115, 118, 119]
+    title "Stability-AI/arbor 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 110 --> 121
+    line [111, 112, 113, 115, 118, 119, 120]
 ```
 
-2026-11-10 111 → 2026-12-09 119（+8）
+2026-11-11 111 → 2026-12-10 120（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # IbrahimSiddiqui007/moe-cache
 
-⭐ 24 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
 
 **让普通 PC 在 RAM 不足时运行超内存的 MoE 大模型的 llama.cpp 插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IbrahimSiddiqui007/moe-cache 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-09"]
+    title "IbrahimSiddiqui007/moe-cache 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 20 --> 25
-    line [21, 22, 23, 22, 23, 24]
+    line [21, 22, 23, 22, 23, 24, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 24（+3）
+2026-11-11 21 → 2026-12-10 24（+3）
 
 
 ---

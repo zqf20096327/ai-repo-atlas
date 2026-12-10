@@ -1,6 +1,6 @@
 # tsenoner/protspace
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/tsenoner/protspace) · [官网](https://protspace.app/) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tsenoner/protspace) · [官网](https://protspace.app/) · 组织维护
 
 **浏览器中探索蛋白质语言模型嵌入的交互式可视化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tsenoner/protspace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

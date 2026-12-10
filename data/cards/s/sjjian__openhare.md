@@ -1,6 +1,6 @@
 # sjjian/openhare
 
-⭐ 822 · Dart · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/sjjian/openhare) · [官网](https://sjjian.github.io/openhare/) · 个人维护 · 中文 README
+⭐ 823 · Dart · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/sjjian/openhare) · [官网](https://sjjian.github.io/openhare/) · 个人维护 · 中文 README
 
 **带 AI 辅助的跨平台开源桌面 SQL 客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sjjian/openhare 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-22", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 818 --> 824
-    line [819, 820, 821, 822, 823, 822, 822]
+    title "sjjian/openhare 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-22", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 819 --> 824
+    line [820, 821, 822, 823, 822, 823]
 ```
 
-2026-11-08 819 → 2026-12-09 822（+3）
+2026-11-10 820 → 2026-12-10 823（+3）
 
 
 ---

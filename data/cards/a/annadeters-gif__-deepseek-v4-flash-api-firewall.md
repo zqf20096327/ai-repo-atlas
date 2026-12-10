@@ -1,6 +1,6 @@
 # annadeters-gif/-deepseek-v4-flash-api-firewall
 
-⭐ 129 · 推送 2026-11-05 · [GitHub](https://github.com/annadeters-gif/-deepseek-v4-flash-api-firewall) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 128 · 推送 2026-11-05 · [GitHub](https://github.com/annadeters-gif/-deepseek-v4-flash-api-firewall) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 DeepSeek 海外 API 充值扣费风控方案文档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "annadeters-gif/-deepseek-v4-flash-api-firewall 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 29 --> 138
-    line [38, 50, 55, 60, 59, 56, 67, 89, 110, 112, 114, 116, 117, 123, 129]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 43 --> 136
+    line [50, 55, 60, 59, 56, 67, 89, 110, 112, 114, 116, 117, 123, 129, 128]
 ```
 
-2026-11-10 38 → 2026-12-09 129（+91）
+2026-11-11 50 → 2026-12-10 128（+78）
 
 
 ---

@@ -1,6 +1,6 @@
 # ythx-101/paper-reader
 
-⭐ 21 · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/paper-reader) · 个人维护 · 中文 README
+⭐ 22 · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/paper-reader) · 个人维护 · 中文 README
 
 **给 Claude Code 等 agent 的论文图解技能：出处可溯、评审把关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ythx-101/paper-reader 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-09"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-12", "2026-12-10"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-12 21 → 2026-12-09 21（+0）
+2026-11-12 21 → 2026-12-10 22（+1）
 
 
 ---

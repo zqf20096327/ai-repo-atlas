@@ -1,6 +1,6 @@
 # AppVerk/av-marketplace
 
-⭐ 12 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AppVerk/av-marketplace) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AppVerk/av-marketplace) · 组织维护
 
 **为 Claude Code 与 Oh My Pi 提供的插件化开发流程 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AppVerk/av-marketplace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anonbreak/MAHI-KIT
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anonbreak/MAHI-KIT) · [官网](https://discord.gg/an0nymous) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anonbreak/MAHI-KIT) · [官网](https://discord.gg/an0nymous) · 个人维护
 
 **OpenCode 的 persona、越狱模型与技能包安装套件**
 
@@ -39,6 +39,18 @@
 
 > L18: MAHI-KIT is a complete, free and open-source agent kit for **OpenCode v2.4+**: one persona,
 > L19: **1,400+ agent skills**, 12 jailbroken models, a five-server **MCP security toolchain**, and a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anonbreak/MAHI-KIT 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # conorbronsdon/ai-angels
 
-⭐ 10 · JavaScript · CC0-1.0 · 推送 2026-11-18 · [GitHub](https://github.com/conorbronsdon/ai-angels) · [官网](https://conorbronsdon.com/go/ai-angels) · 个人维护
+⭐ 10 · JavaScript · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/conorbronsdon/ai-angels) · [官网](https://conorbronsdon.com/go/ai-angels) · 个人维护
 
 **AI 领域活跃天使投资人清单：51 条带核实日期的编目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conorbronsdon/ai-angels 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

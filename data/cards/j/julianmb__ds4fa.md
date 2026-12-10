@@ -45,12 +45,12 @@ antirez/ds4 的 gfx1151（Strix Halo）优化分支：为 AMD APU 添加 ROCmFPX
 ```mermaid
 xychart-beta
     title "julianmb/ds4fa 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

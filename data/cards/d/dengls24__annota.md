@@ -1,6 +1,6 @@
 # dengls24/annota
 
-⭐ 20 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/dengls24/annota) · [官网](https://modelcontextprotocol.io) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/dengls24/annota) · [官网](https://modelcontextprotocol.io) · 个人维护 · 中文 README
 
 **面向 Zotero 文献库的 AI 论文批注 MCP 服务器**
 
@@ -47,12 +47,12 @@ Annota 是一个用 Python 编写的 MCP Server，供 Claude Code 调用，读�
 ```mermaid
 xychart-beta
     title "dengls24/annota 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

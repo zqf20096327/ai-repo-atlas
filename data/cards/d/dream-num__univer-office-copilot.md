@@ -1,6 +1,6 @@
 # dream-num/univer-office-copilot
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/dream-num/univer-office-copilot) · [官网](https://univer.ai) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dream-num/univer-office-copilot) · [官网](https://univer.ai) · 组织维护
 
 **开发者的可运行 Office Copilot 参考应用，接入自有模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dream-num/univer-office-copilot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-09 3（+0）
+2026-11-26 3 → 2026-12-10 3（+0）
 
 
 ---

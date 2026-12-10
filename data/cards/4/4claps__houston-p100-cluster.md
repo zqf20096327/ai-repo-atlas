@@ -1,6 +1,6 @@
 # 4claps/houston-p100-cluster
 
-⭐ 28 · Cuda · 推送 2026-10-22 · [GitHub](https://github.com/4claps/houston-p100-cluster) · 个人维护
+⭐ 29 · Cuda · 推送 2026-10-22 · [GitHub](https://github.com/4claps/houston-p100-cluster) · 个人维护
 
 **四卡 Tesla P100 本地 LLM 推理服务器的搭建与基准测试文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "4claps/houston-p100-cluster 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-10 25 → 2026-12-09 28（+3）
+2026-11-11 25 → 2026-12-10 29（+4）
 
 
 ---

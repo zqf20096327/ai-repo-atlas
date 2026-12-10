@@ -1,6 +1,6 @@
 # brycewang-stanford/AER-Skills
 
-⭐ 64 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brycewang-stanford/AER-Skills) · 个人维护 · 中文 README
+⭐ 65 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/brycewang-stanford/AER-Skills) · 个人维护 · 中文 README
 
 **面向 AER/AEJ 稿件的经济学 agent skill 栈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brycewang-stanford/AER-Skills 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 62, 63, 64]
+    title "brycewang-stanford/AER-Skills 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 62, 63, 64, 65]
 ```
 
-2026-11-10 62 → 2026-12-09 64（+2）
+2026-11-11 62 → 2026-12-10 65（+3）
 
 
 ---

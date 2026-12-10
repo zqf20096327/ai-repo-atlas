@@ -1,6 +1,6 @@
 # BakaryGibba/oss-issue-radar
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
 
 **每 6 小时扫描开源研究项目并汇总未认领 issue 的 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BakaryGibba/oss-issue-radar 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-09 3（+0）
+2026-12-04 3 → 2026-12-10 4（+1）
 
 
 ---

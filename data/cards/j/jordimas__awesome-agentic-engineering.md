@@ -1,6 +1,6 @@
 # jordimas/awesome-agentic-engineering
 
-⭐ 120 · CC0-1.0 · 推送 2026-06-27 · [GitHub](https://github.com/jordimas/awesome-agentic-engineering) · 个人维护
+⭐ 121 · CC0-1.0 · 推送 2026-06-27 · [GitHub](https://github.com/jordimas/awesome-agentic-engineering) · 个人维护
 
 **面向工程团队的 Agentic Engineering 实践资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jordimas/awesome-agentic-engineering 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 113 --> 121
-    line [114, 115, 116, 117, 118, 119, 120]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 114 --> 122
+    line [115, 116, 117, 118, 119, 120, 121]
 ```
 
-2026-11-10 114 → 2026-12-09 120（+6）
+2026-11-11 115 → 2026-12-10 121（+6）
 
 
 ---

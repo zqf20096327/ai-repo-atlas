@@ -44,13 +44,13 @@ SleepLM 是在 10,000+ 人、100K+ 小时 PSG（五个 NSRR 队列）的配对�
 
 ```mermaid
 xychart-beta
-    title "yang-ai-lab/SleepLM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "yang-ai-lab/SleepLM 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 53（+1）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

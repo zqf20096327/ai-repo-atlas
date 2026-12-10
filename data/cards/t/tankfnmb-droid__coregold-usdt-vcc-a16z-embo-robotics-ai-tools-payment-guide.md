@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide
 
-⭐ 123 · 推送 2026-11-24 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 121 · 推送 2026-11-24 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **开发者海外订阅跨境支付教程：用 CoreGold 虚拟卡付款**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 15 --> 132
-    line [24, 39, 52, 68, 85, 112, 113, 119, 123]
+    line [24, 39, 52, 68, 85, 112, 113, 119, 123, 121]
 ```
 
-2026-11-26 24 → 2026-12-09 123（+99）
+2026-11-26 24 → 2026-12-10 121（+97）
 
 
 ---

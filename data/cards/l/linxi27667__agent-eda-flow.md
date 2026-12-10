@@ -1,6 +1,6 @@
 # linxi27667/agent-eda-flow
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
 
 **面向嘉立创 EDA 用户的 AI Agent PCB 设计引擎**
 
@@ -40,6 +40,18 @@
 
 > L12: **面向嘉立创 EDA 专业版（`.eprj3` / `.epro2`）的零依赖离线硬件工程引擎（`v0.8.0`）：集成 16 套嘉立创真实叠层 SI/PI 求解器、双引擎自动布局布线编译器、10 门禁红圈 DFM + 六重量产
 > L123: |**`mcp`**（33 工具 JSON-RPC stdio）|直接挂载 Antigravity、Claude Code、Codex、Cursor 及嘉立创专用 Agent，实现多模型厂商同任务卡协同|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linxi27667/agent-eda-flow 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-09 3 → 2026-12-10 6（+3）
 
 
 ---

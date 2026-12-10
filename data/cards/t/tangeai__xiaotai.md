@@ -1,6 +1,6 @@
 # tangeai/xiaotai
 
-⭐ 22 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tangeai/xiaotai) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
+⭐ 25 · C · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tangeai/xiaotai) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
 
 **开源 AI 音视频开发板固件：浏览器烧录即得通话对讲与 AI 聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tangeai/xiaotai 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 25]
 ```
 
-2026-11-28 20 → 2026-12-09 22（+2）
+2026-11-28 20 → 2026-12-10 25（+5）
 
 
 ---

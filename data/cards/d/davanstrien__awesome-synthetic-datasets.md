@@ -1,6 +1,6 @@
 # davanstrien/awesome-synthetic-datasets
 
-⭐ 343 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-11-04 · [GitHub](https://github.com/davanstrien/awesome-synthetic-datasets) · 个人维护
+⭐ 344 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-11-04 · [GitHub](https://github.com/davanstrien/awesome-synthetic-datasets) · 个人维护
 
 **面向想构建合成数据集的人的教程、数据集与工具清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davanstrien/awesome-synthetic-datasets 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 342 --> 344
-    line [343, 343]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 342 --> 345
+    line [343, 344]
 ```
 
-2026-11-10 343 → 2026-12-09 343（+0）
+2026-11-11 343 → 2026-12-10 344（+1）
 
 
 ---

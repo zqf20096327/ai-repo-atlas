@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mozi1924/Qwen3-TTS-EasyFinetuning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "mozi1924/Qwen3-TTS-EasyFinetuning 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 129 --> 132
-    line [130, 131]
+    line [130, 131, 131]
 ```
 
-2026-11-10 130 → 2026-12-09 131（+1）
+2026-11-11 130 → 2026-12-10 131（+1）
 
 
 ---

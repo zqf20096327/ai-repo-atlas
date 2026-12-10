@@ -1,6 +1,6 @@
 # taskade/taskade
 
-⭐ 73 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
+⭐ 74 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
 **Taskade 官方文档与 App Kit 仓库：一个提示生成带 Agent 与自动化的应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "taskade/taskade 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 70 --> 74
-    line [71, 72, 71, 72, 73, 71, 72, 73]
+    title "taskade/taskade 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 70 --> 75
+    line [71, 72, 71, 72, 73, 71, 72, 73, 74]
 ```
 
-2026-11-10 71 → 2026-12-09 73（+2）
+2026-11-11 71 → 2026-12-10 74（+3）
 
 
 ---

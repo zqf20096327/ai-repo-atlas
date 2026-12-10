@@ -1,6 +1,6 @@
 # lucascaro/hive
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lucascaro/hive) · [官网](https://lucascaro.github.io/hive/) · 个人维护
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/lucascaro/hive) · [官网](https://lucascaro.github.io/hive/) · 个人维护
 
 **管理多个 AI 编码 agent 会话的原生桌面 GUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucascaro/hive 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

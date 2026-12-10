@@ -1,6 +1,6 @@
 # mnardit/beetroot-releases
 
-⭐ 205 · TypeScript · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
+⭐ 206 · TypeScript · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
 
 **Windows 剪贴板管理器：AI 文本变换、OCR 与模糊搜索**
 
@@ -46,13 +46,13 @@ Tauri/Rust 编写的 Windows 桌面剪贴板管理器：不限量且重启后保
 
 ```mermaid
 xychart-beta
-    title "mnardit/beetroot-releases 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-09"]
+    title "mnardit/beetroot-releases 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10"]
     y-axis "stars" 201 --> 210
-    line [208, 209, 203, 202, 203, 204, 205]
+    line [208, 209, 203, 202, 203, 204, 205, 206]
 ```
 
-2026-11-10 208 → 2026-12-09 205（-3）
+2026-11-11 208 → 2026-12-10 206（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Muyan806/localai-boost-starter
 
-⭐ 3 · Batchfile · 推送 2026-10-25 · [GitHub](https://github.com/Muyan806/localai-boost-starter) · [官网](https://localaiboost.gumroad.com/l/free) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为本地 7B–14B 模型提供调优系统提示与推理参数的预设包**
 

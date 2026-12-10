@@ -1,6 +1,6 @@
 # huggingface/open_asr_leaderboard
 
-⭐ 292 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
 **ASR 模型准确率公开排行榜：跨数据集对比语音识别模型**
 
@@ -45,13 +45,13 @@ Hugging Face 上的 Gradio Space，将 ASR 模型在多组公开基准上按 WER
 
 ```mermaid
 xychart-beta
-    title "huggingface/open_asr_leaderboard 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 282 --> 293
-    line [283, 284, 285, 286, 287, 288, 289, 290, 291, 292]
+    title "huggingface/open_asr_leaderboard 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 282 --> 295
+    line [283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 294]
 ```
 
-2026-11-10 283 → 2026-12-09 292（+9）
+2026-11-11 283 → 2026-12-10 294（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # yukkcat/klong-studio
 
-⭐ 21 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
 
 **面向创作者的一体化 AI 生图/生视频/多智能体工作台**
 
@@ -40,6 +40,18 @@
 > L5:  面向创作者与开发者的开源 AI 多智能体 + 全系图像生成 + 全系视频生成 + 提示词库一体化工作台 &amp; Agent Skills。
 > L22: |🤖|多智能体工作台|内置联网「小恐龙 Agent」，本地模式自动发现并桥接本机 **Codex**、**Claude Code / Claude Desktop**、**Google Antigravity**，同步模型与思考档
 > L24: |🎬|11 款视频模型|一套标准异步任务流通调 **Seedance 2.5 / 2.0 全系**（生成/编辑/续拍延长/首尾帧/图+视频+音频多模态参考）、**Grok Video 1.5**（1-15s + 14 图参考 + 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yukkcat/klong-studio 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 20 --> 27
+    line [21, 26]
+```
+
+2026-12-09 21 → 2026-12-10 26（+5）
 
 
 ---

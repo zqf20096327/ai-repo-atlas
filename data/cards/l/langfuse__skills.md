@@ -1,6 +1,6 @@
 # langfuse/skills
 
-⭐ 353 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/skills) · [官网](https://langfuse.com/docs/api-and-data-platform/features/agent-skill) · 组织维护
+⭐ 356 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/skills) · [官网](https://langfuse.com/docs/api-and-data-platform/features/agent-skill) · 组织维护
 
 **教 AI 编程助手使用 Langfuse 平台的 Agent 技能集**
 
@@ -43,13 +43,13 @@ Langfuse 官方维护的 Agent Skills 仓库：以 SKILL 文件形式教 Claude 
 
 ```mermaid
 xychart-beta
-    title "langfuse/skills 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 337 --> 354
-    line [338, 339, 340, 342, 343, 344, 346, 347, 348, 349, 350, 351, 352, 353, 353]
+    title "langfuse/skills 星数(近 14 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 338 --> 357
+    line [339, 340, 342, 343, 344, 346, 347, 348, 349, 350, 351, 352, 353, 356]
 ```
 
-2026-11-10 338 → 2026-12-09 353（+15）
+2026-11-11 339 → 2026-12-10 356（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlessioCavedal/Unsupervised-Anomaly-Detection-in-Aerial-Videos-BSc-Thesis
 
-⭐ 3 · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/AlessioCavedal/Unsupervised-Anomaly-Detection-in-Aerial-Videos-BSc-Thesis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无人机视频无监督异常检测的 BSc 学位论文（罗马第一大学）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # 2slides/mcp-2slides
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/2slides/mcp-2slides) · [官网](https://2slides.com) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/2slides/mcp-2slides) · [官网](https://2slides.com) · 组织维护
 
 **面向 MCP 客户端的 2slides 幻灯片生成服务接入包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "2slides/mcp-2slides 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-10 34 → 2026-12-09 35（+1）
+2026-11-11 34 → 2026-12-10 35（+1）
 
 
 ---

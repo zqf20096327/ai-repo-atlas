@@ -1,6 +1,6 @@
 # TakatoHonda/sui-lang
 
-⭐ 372 · Python · MIT · 推送 2025-12-16 · [GitHub](https://github.com/TakatoHonda/sui-lang) · 个人维护
+⭐ 373 · Python · MIT · 推送 2025-12-16 · [GitHub](https://github.com/TakatoHonda/sui-lang) · 个人维护
 
 **面向 LLM 代码生成的结构化伪代码语言（Isu/Sui）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TakatoHonda/sui-lang 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 371 --> 373
-    line [372, 372]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 371 --> 374
+    line [372, 373]
 ```
 
-2026-11-10 372 → 2026-12-09 372（+0）
+2026-11-11 372 → 2026-12-10 373（+1）
 
 
 ---

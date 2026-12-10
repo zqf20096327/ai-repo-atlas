@@ -1,6 +1,6 @@
 # murillous/LumaBot
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/murillous/LumaBot) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/murillous/LumaBot) · 个人维护
 
 **基于 Bridger 的 WhatsApp 个人助理机器人：多模型对话与群聊工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "murillous/LumaBot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-10 27 → 2026-12-09 28（+1）
+2026-11-11 27 → 2026-12-10 28（+1）
 
 
 ---

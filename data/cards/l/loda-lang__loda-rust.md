@@ -1,6 +1,6 @@
 # loda-lang/loda-rust
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/loda-lang/loda-rust) · [官网](https://loda-lang.org/) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/loda-lang/loda-rust) · [官网](https://loda-lang.org/) · 组织维护
 
 **LODA 语言的 Rust 实现：浏览器运行与 CLI 评估整数序列程序**
 
@@ -45,12 +45,12 @@ LODA-CPP 项目的 Rust 重实现，提供在浏览器中运行 LODA 程序的 W
 ```mermaid
 xychart-beta
     title "loda-lang/loda-rust 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 31（+1）
 
 
 ---

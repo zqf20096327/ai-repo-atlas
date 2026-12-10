@@ -1,6 +1,6 @@
 # PythonicNinja/ColabLLM
 
-⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
 
 **把 Colab GPU/TPU 上的开源 LLM 暴露为本地 OpenAI 兼容 API**
 
@@ -40,6 +40,18 @@
 > L1: # ColabLLM — Colab GPU/TPU OpenAI-Compatible LLM Workbench
 > L120: While a VM is **Ready**, the local proxy exposes a fixed endpoint (so clients never need to track rotating Cloudfl
 > L129: - **Codex / ModelDock / Open WebUI / SDKs**: point any OpenAI-compatible client at `http://127.0.0.1:3020/v1`. Bot
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PythonicNinja/ColabLLM 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 12
+    line [7, 11]
+```
+
+2026-12-09 7 → 2026-12-10 11（+4）
 
 
 ---

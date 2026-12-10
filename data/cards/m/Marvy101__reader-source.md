@@ -45,13 +45,13 @@ Swift/SwiftUI 构建的开源 macOS 原生阅读应用，导入 PDF/EPUB/TXT 后
 
 ```mermaid
 xychart-beta
-    title "Marvy101/reader-source 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-09"]
+    title "Marvy101/reader-source 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 57 --> 60
-    line [58, 59, 58, 58]
+    line [59, 58, 58]
 ```
 
-2026-11-10 58 → 2026-12-09 58（+0）
+2026-11-11 59 → 2026-12-10 58（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Labbeti/aac-datasets
 
-⭐ 130 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Labbeti/aac-datasets) · [官网](https://aac-datasets.readthedocs.io/) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Labbeti/aac-datasets) · [官网](https://aac-datasets.readthedocs.io/) · 个人维护
 
 **PyTorch 音频描述（Audio Captioning）数据集加载库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Labbeti/aac-datasets 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 129 --> 131
-    line [130, 130]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 129 --> 132
+    line [130, 131]
 ```
 
-2026-11-10 130 → 2026-12-09 130（+0）
+2026-11-11 130 → 2026-12-10 131（+1）
 
 
 ---

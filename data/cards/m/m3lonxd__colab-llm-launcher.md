@@ -1,6 +1,6 @@
 # m3lonxd/colab-llm-launcher
 
-⭐ 3 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/m3lonxd/colab-llm-launcher) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/m3lonxd/colab-llm-launcher) · 个人维护
 
 **在 Google Colab GPU 上启动多款开源大模型并暴露兼容 API 的启动脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m3lonxd/colab-llm-launcher 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 4（+1）
 
 
 ---

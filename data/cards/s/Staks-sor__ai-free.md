@@ -1,6 +1,6 @@
 # Staks-sor/ai-free
 
-⭐ 231 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Staks-sor/ai-free) · [官网](https://github.com/Staks-sor/ai-free#readme) · 个人维护
+⭐ 232 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Staks-sor/ai-free) · [官网](https://github.com/Staks-sor/ai-free#readme) · 个人维护
 
 **把 DeepSeek/Qwen/ChatGPT 网页聊天接入本地开发流程的客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Staks-sor/ai-free 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 227 --> 233
-    line [229, 228, 229, 230, 229, 230, 231, 232, 231]
+    line [228, 229, 230, 229, 230, 231, 232, 231, 232]
 ```
 
-2026-11-10 229 → 2026-12-09 231（+2）
+2026-11-11 228 → 2026-12-10 232（+4）
 
 
 ---

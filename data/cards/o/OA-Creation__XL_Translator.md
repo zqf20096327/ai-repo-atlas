@@ -1,6 +1,6 @@
 # OA-Creation/XL_Translator
 
-⭐ 41 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/KlaraGraff/XL_Translator/releases/latest) · 组织维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/KlaraGraff/XL_Translator/releases/latest) · 组织维护 · 中文 README
 
 **开源桌面文档翻译软件：保格式翻 Excel/Word/PPT/PDF/CAD/字幕**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OA-Creation/XL_Translator 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 40 --> 44
+    line [41, 43]
 ```
 
-2026-12-07 41 → 2026-12-09 41（+0）
+2026-12-07 41 → 2026-12-10 43（+2）
 
 
 ---

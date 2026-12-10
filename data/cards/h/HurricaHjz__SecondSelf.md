@@ -1,6 +1,6 @@
 # HurricaHjz/SecondSelf
 
-⭐ 157 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/HurricaHjz/SecondSelf) · [官网](https://hurricahjz.github.io/) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HurricaHjz/SecondSelf) · [官网](https://hurricahjz.github.io/) · 个人维护
 
 **为 AI 编码 agent 构建个人知识库与多 agent 协作框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HurricaHjz/SecondSelf 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 146 --> 158
-    line [147, 149, 150, 156, 157, 157]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 146 --> 159
+    line [147, 149, 150, 156, 157, 158]
 ```
 
-2026-11-10 147 → 2026-12-09 157（+10）
+2026-11-11 147 → 2026-12-10 158（+11）
 
 
 ---

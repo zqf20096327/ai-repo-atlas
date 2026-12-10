@@ -1,6 +1,6 @@
 # gergelyvagujhelyi/CalculatorM3
 
-⭐ 50 · Kotlin · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/gergelyvagujhelyi/CalculatorM3) · 个人维护
+⭐ 51 · Kotlin · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/gergelyvagujhelyi/CalculatorM3) · 个人维护
 
 **隐私优先的 Android 计算器，可选端侧 AI 数学解题**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gergelyvagujhelyi/CalculatorM3 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 36 --> 51
-    line [37, 38, 40, 39, 42, 44, 45, 47, 48, 49, 50, 50]
+    title "gergelyvagujhelyi/CalculatorM3 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 37 --> 52
+    line [38, 40, 39, 42, 44, 45, 47, 48, 49, 50, 51]
 ```
 
-2026-11-10 37 → 2026-12-09 50（+13）
+2026-11-11 38 → 2026-12-10 51（+13）
 
 
 ---

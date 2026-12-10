@@ -1,6 +1,6 @@
 # coder-hxl/x-crawl
 
-⭐ 1,886 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coder-hxl/x-crawl) · [官网](https://coder-hxl.github.io/x-crawl/) · 个人维护 · 中文 README
+⭐ 1,885 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coder-hxl/x-crawl) · [官网](https://coder-hxl.github.io/x-crawl/) · 个人维护 · 中文 README
 
 **Node.js AI 辅助爬虫库：用 AI 应对网页结构变化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coder-hxl/x-crawl 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 1885 --> 1890
-    line [1889, 1888, 1887, 1886, 1886]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 1884 --> 1890
+    line [1889, 1888, 1887, 1886, 1885]
 ```
 
-2026-11-10 1,889 → 2026-12-09 1,886（-3）
+2026-11-11 1,889 → 2026-12-10 1,885（-4）
 
 
 ---

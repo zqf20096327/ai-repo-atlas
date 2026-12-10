@@ -1,6 +1,6 @@
 # Sh1fuIs/E.A.S.Y-J.A.R.V.I.S
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Sh1fuIs/E.A.S.Y-J.A.R.V.I.S) · [官网](https://github.com/Sh1fuIs/E.A.S.Y-J.A.R.V.I.S/releases/latest) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Sh1fuIs/E.A.S.Y-J.A.R.V.I.S) · [官网](https://github.com/Sh1fuIs/urPal) · 个人维护
 
 **Windows 屏幕顶部悬浮岛式 AI 个人助理，执行用户任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sh1fuIs/E.A.S.Y-J.A.R.V.I.S 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 4（+1）
 
 
 ---

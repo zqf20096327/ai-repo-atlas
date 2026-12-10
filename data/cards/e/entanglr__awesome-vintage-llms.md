@@ -1,6 +1,6 @@
 # entanglr/awesome-vintage-llms
 
-⭐ 52 · 推送 2026-05-09 · [GitHub](https://github.com/entanglr/awesome-vintage-llms) · [官网](https://github.com/entanglr/awesome-vintage-llms) · 个人维护
+⭐ 53 · 推送 2026-05-09 · [GitHub](https://github.com/entanglr/awesome-vintage-llms) · [官网](https://github.com/entanglr/awesome-vintage-llms) · 个人维护
 
 **历史时段限定语料训练的 vintage LLM 策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "entanglr/awesome-vintage-llms 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52]
+    title "entanglr/awesome-vintage-llms 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 48 --> 54
+    line [49, 50, 51, 52, 53]
 ```
 
-2026-11-10 49 → 2026-12-09 52（+3）
+2026-11-11 49 → 2026-12-10 53（+4）
 
 
 ---

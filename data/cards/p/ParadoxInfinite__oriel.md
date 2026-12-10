@@ -1,6 +1,6 @@
 # ParadoxInfinite/oriel
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/ParadoxInfinite/oriel) · [官网](https://paradoxinfinite.github.io/oriel/) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/ParadoxInfinite/oriel) · [官网](https://paradoxinfinite.github.io/oriel/) · 个人维护
 
 **给开发者的本地 Docker/Colima 浏览器 GUI，兼作 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ParadoxInfinite/oriel 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 11 → 2026-12-10 15（+4）
 
 
 ---

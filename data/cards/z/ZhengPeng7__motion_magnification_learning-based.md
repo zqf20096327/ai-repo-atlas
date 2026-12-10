@@ -1,6 +1,6 @@
 # ZhengPeng7/motion_magnification_learning-based
 
-⭐ 120 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/ZhengPeng7/motion_magnification_learning-based) · 个人维护 · 中文 README
+⭐ 121 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/ZhengPeng7/motion_magnification_learning-based) · 个人维护 · 中文 README
 
 **PyTorch 复现《Learning-based Video Motion Magnification》：视频运动放大**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhengPeng7/motion_magnification_learning-based 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 119 --> 122
+    line [120, 121]
 ```
 
-2026-11-10 120 → 2026-12-09 120（+0）
+2026-11-11 120 → 2026-12-10 121（+1）
 
 
 ---

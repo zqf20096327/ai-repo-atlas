@@ -1,6 +1,6 @@
 # EvoLinkAI/happyhorse-1.0
 
-⭐ 11 · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/EvoLinkAI/happyhorse-1.0) · [官网](https://evolink.ai/happy-horse) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **追踪 Happy Horse 1.0 视频生成模型的信号、对比与 API 接入指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

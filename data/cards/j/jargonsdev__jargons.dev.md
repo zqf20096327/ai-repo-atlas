@@ -1,6 +1,6 @@
 # jargonsdev/jargons.dev
 
-⭐ 59 · JavaScript · GPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
+⭐ 62 · JavaScript · GPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
 
 **面向开发者的开源扫盲与教育平台，含 AI 术语助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jargonsdev/jargons.dev 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    title "jargonsdev/jargons.dev 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 62]
 ```
 
-2026-11-10 57 → 2026-12-09 59（+2）
+2026-11-11 58 → 2026-12-10 62（+4）
 
 
 ---

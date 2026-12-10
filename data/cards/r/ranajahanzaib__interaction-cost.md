@@ -1,6 +1,6 @@
 # ranajahanzaib/interaction-cost
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ranajahanzaib/interaction-cost) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ranajahanzaib/interaction-cost) · 个人维护
 
 **从初始请求预测人-AI 对话轮次与追问概率的本地研究平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/interaction-cost 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-09 3（+0）
+2026-11-28 3 → 2026-12-10 3（+0）
 
 
 ---

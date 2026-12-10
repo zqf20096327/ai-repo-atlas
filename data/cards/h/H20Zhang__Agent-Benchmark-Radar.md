@@ -1,6 +1,6 @@
 # H20Zhang/Agent-Benchmark-Radar
 
-⭐ 22 · Python · 推送 2026-12-07 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
+⭐ 23 · Python · 推送 2026-12-07 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
 
 **Agent 基准饱和度登记册：追踪 160+ 基准的进展与空白**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "H20Zhang/Agent-Benchmark-Radar 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-04 22 → 2026-12-09 22（+0）
+2026-12-04 22 → 2026-12-10 23（+1）
 
 
 ---

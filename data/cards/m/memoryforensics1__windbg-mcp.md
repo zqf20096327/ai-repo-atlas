@@ -1,6 +1,6 @@
 # memoryforensics1/windbg-mcp
 
-⭐ 47 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/memoryforensics1/windbg-mcp) · 个人维护
+⭐ 48 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/memoryforensics1/windbg-mcp) · 个人维护
 
 **给 LLM agent 的 Windows 调试 MCP 服务器（29 个工具）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "memoryforensics1/windbg-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 45 --> 48
-    line [47, 46, 47, 47]
+    title "memoryforensics1/windbg-mcp 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-10 47 → 2026-12-09 47（+0）
+2026-11-11 46 → 2026-12-10 48（+2）
 
 
 ---

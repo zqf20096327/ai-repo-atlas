@@ -1,6 +1,6 @@
 # FireFistisDead/pdf-qa-bot
 
-⭐ 16 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/FireFistisDead/pdf-qa-bot) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/FireFistisDead/pdf-qa-bot) · 个人维护
 
 **本地三服务 RAG 应用：上传 PDF 并基于其内容问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FireFistisDead/pdf-qa-bot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 15（-1）
 
 
 ---

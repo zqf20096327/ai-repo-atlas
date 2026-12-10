@@ -1,6 +1,6 @@
 # rouralberto/zim-llm
 
-⭐ 37 · Python · 推送 2026-10-16 · [GitHub](https://github.com/rouralberto/zim-llm) · [官网](https://albertoroura.com/building-an-offline-knowledge-base-with-zim-and-docker-model-runner/) · 个人维护
+⭐ 38 · Python · 推送 2026-10-16 · [GitHub](https://github.com/rouralberto/zim-llm) · [官网](https://albertoroura.com/building-an-offline-knowledge-base-with-zim-and-docker-model-runner/) · 个人维护
 
 **将 Kiwix ZIM 离线档案转为向量库并做 RAG 问答的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rouralberto/zim-llm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-10 36 → 2026-12-09 37（+1）
+2026-11-11 36 → 2026-12-10 38（+2）
 
 
 ---

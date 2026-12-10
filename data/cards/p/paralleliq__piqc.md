@@ -1,6 +1,6 @@
 # paralleliq/piqc
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
 
 **扫描 Kubernetes 推理集群的 GPU 浪费的只读工具**
 
@@ -45,12 +45,12 @@ piqc 是一个面向 Kubernetes 集群的推理事实收集器：自动发现 vL
 ```mermaid
 xychart-beta
     title "paralleliq/piqc 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 31, 31]
 ```
 
-2026-11-10 32 → 2026-12-09 31（-1）
+2026-11-11 32 → 2026-12-10 31（-1）
 
 
 ---

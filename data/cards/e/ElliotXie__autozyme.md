@@ -1,6 +1,6 @@
 # ElliotXie/autozyme
 
-⭐ 82 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 组织维护
 
 **加速科学软件的多智能体框架，CPU 提速且保持结果一致**
 
@@ -46,12 +46,12 @@ AutoZyme 提供两条路径：一是安装 AutoZyme-Library，获得 Seurat、Sc
 ```mermaid
 xychart-beta
     title "ElliotXie/autozyme 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-05", "2026-12-10"]
     y-axis "stars" 79 --> 83
     line [80, 81, 82, 82]
 ```
 
-2026-11-10 80 → 2026-12-09 82（+2）
+2026-11-11 80 → 2026-12-10 82（+2）
 
 
 ---

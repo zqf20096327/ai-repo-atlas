@@ -1,6 +1,6 @@
 # MoyuFamily/ai-relay
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.moyuday.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为个人用户提供统一的 LLM API 网关，聚合多上游、路由、密钥轮换与故障转移**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

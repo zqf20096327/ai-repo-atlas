@@ -1,6 +1,6 @@
 # Julian-dev28/pathiel
 
-⭐ 36 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Julian-dev28/pathiel) · [官网](https://julian-dev28.github.io/pathiel/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Julian-dev28/pathiel) · [官网](https://julian-dev28.github.io/pathiel/) · 个人维护
 
 **让 Claude 通过 MCP 在 Hyperliquid 交易永续合约的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Julian-dev28/pathiel 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-13", "2026-12-10"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-13 36 → 2026-12-09 36（+0）
+2026-11-13 36 → 2026-12-10 36（+0）
 
 
 ---

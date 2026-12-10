@@ -1,6 +1,6 @@
 # SalesforceAIResearch/enterprise-deep-research
 
-⭐ 1,225 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/SalesforceAIResearch/enterprise-deep-research) · 组织维护
+⭐ 1,226 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/SalesforceAIResearch/enterprise-deep-research) · 组织维护
 
 **企业级多智能体深度研究系统：自动生成研究报告**
 
@@ -46,12 +46,12 @@ Salesforce AI Research 推出的多智能体深度研究系统 EDR：主规划 A
 ```mermaid
 xychart-beta
     title "SalesforceAIResearch/enterprise-deep-research 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10"]
     y-axis "stars" 1223 --> 1228
-    line [1225, 1226, 1227, 1226, 1225, 1224, 1225, 1225]
+    line [1225, 1226, 1227, 1226, 1225, 1224, 1225, 1226]
 ```
 
-2026-11-10 1,225 → 2026-12-09 1,225（+0）
+2026-11-11 1,225 → 2026-12-10 1,226（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jina-ai/embedding-inversion-demo
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-03-07 · [GitHub](https://github.com/jina-ai/embedding-inversion-demo) · [官网](https://embedding-inversion-demo.jina.ai) · 组织维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-03-07 · [GitHub](https://github.com/jina-ai/embedding-inversion-demo) · [官网](https://embedding-inversion-demo.jina.ai) · 组织维护
 
 **从嵌入向量反推原文的条件掩码扩散模型（研究+训练+Demo）**
 
@@ -46,12 +46,12 @@ Jina AI 的嵌入反演研究项目：给定一条文本嵌入向量，用条件
 ```mermaid
 xychart-beta
     title "jina-ai/embedding-inversion-demo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 62（+1）
 
 
 ---

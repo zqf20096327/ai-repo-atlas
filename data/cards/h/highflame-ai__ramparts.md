@@ -1,6 +1,6 @@
 # highflame-ai/ramparts
 
-⭐ 99 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/highflame-ai/ramparts) · [官网](https://www.highflame.com) · 组织维护
+⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/highflame-ai/ramparts) · [官网](https://www.highflame.com) · 组织维护
 
 **扫描 MCP 服务器与 AI agent 技能文件的安全扫描器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "highflame-ai/ramparts 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 98 --> 102
-    line [99, 100, 101, 100, 101, 99, 99]
+    line [99, 100, 101, 100, 101, 99, 100]
 ```
 
-2026-11-10 99 → 2026-12-09 99（+0）
+2026-11-11 99 → 2026-12-10 100（+1）
 
 
 ---

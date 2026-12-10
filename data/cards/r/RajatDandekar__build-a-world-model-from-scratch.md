@@ -1,6 +1,6 @@
 # RajatDandekar/build-a-world-model-from-scratch
 
-⭐ 55 · Jupyter Notebook · 推送 2026-10-06 · [GitHub](https://github.com/RajatDandekar/build-a-world-model-from-scratch) · 组织维护
+⭐ 56 · Jupyter Notebook · 推送 2026-10-06 · [GitHub](https://github.com/RajatDandekar/build-a-world-model-from-scratch) · 组织维护
 
 **世界模型从零构建讲授课件、源码与 Colab 笔记本系列**
 
@@ -45,12 +45,12 @@ Vizuara AI 出品的世界模型系列课程：按 0–15 讲组织，每讲含�
 ```mermaid
 xychart-beta
     title "RajatDandekar/build-a-world-model-from-scratch 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 45 --> 56
-    line [46, 48, 49, 50, 51, 52, 55, 55]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 45 --> 57
+    line [46, 48, 49, 50, 51, 52, 55, 56]
 ```
 
-2026-11-10 46 → 2026-12-09 55（+9）
+2026-11-11 46 → 2026-12-10 56（+10）
 
 
 ---

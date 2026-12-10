@@ -1,6 +1,6 @@
 # HasnainRaz/Fast-SRGAN
 
-⭐ 696 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/HasnainRaz/Fast-SRGAN) · 个人维护
+⭐ 697 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/HasnainRaz/Fast-SRGAN) · 个人维护
 
 **面向低清视频实时超分的 SR-GAN 实现（M1 上 30fps）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HasnainRaz/Fast-SRGAN 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 694 --> 697
-    line [695, 696, 696]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 694 --> 698
+    line [695, 696, 697]
 ```
 
-2026-11-10 695 → 2026-12-09 696（+1）
+2026-11-11 695 → 2026-12-10 697（+2）
 
 
 ---

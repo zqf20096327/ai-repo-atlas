@@ -1,6 +1,6 @@
 # basionwang-bot/HermesPet
 
-⭐ 605 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/basionwang-bot/HermesPet) · [官网](https://hermespet.cc) · 个人维护 · 中文 README
+⭐ 606 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/basionwang-bot/HermesPet) · [官网](https://hermespet.cc) · 个人维护 · 中文 README
 
 **macOS 桌面 AI 伴侣：住进刘海的多引擎任务控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "basionwang-bot/HermesPet 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 601 --> 606
-    line [603, 604, 605, 604, 602, 603, 604, 605, 605]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 601 --> 607
+    line [603, 604, 605, 604, 602, 603, 604, 605, 606]
 ```
 
-2026-11-10 603 → 2026-12-09 605（+2）
+2026-11-11 603 → 2026-12-10 606（+3）
 
 
 ---

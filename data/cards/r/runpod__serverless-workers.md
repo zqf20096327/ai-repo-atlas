@@ -1,6 +1,6 @@
 # runpod/serverless-workers
 
-⭐ 63 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/runpod/serverless-workers) · [官网](https://github.com/runpod-workers) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/runpod/serverless-workers) · [官网](https://github.com/runpod-workers) · 组织维护
 
 **RunPod 官方 Serverless Worker 容器集合（已归档）**
 
@@ -44,12 +44,12 @@ RunPod 提供的官方 Serverless Worker 集合，将 Stable Diffusion v1/v2、D
 ```mermaid
 xychart-beta
     title "runpod/serverless-workers 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 61 --> 64
+    line [63, 62]
 ```
 
-2026-11-10 63 → 2026-12-09 63（+0）
+2026-11-11 63 → 2026-12-10 62（-1）
 
 
 ---

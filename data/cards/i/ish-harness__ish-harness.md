@@ -1,6 +1,6 @@
 # ish-harness/ish-harness
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ish-harness/ish-harness) · [官网](https://ish-harness.github.io/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ish-harness/ish-harness) · [官网](https://ish-harness.github.io/) · 个人维护
 
 **给开发者的 Rust agent 运行时与持久化工作流引擎（6 语言 SDK）**
 
@@ -46,12 +46,12 @@ ISH 是以 Rust 内核实现的 AI agent 运行时，供开发者构建使用工
 ```mermaid
 xychart-beta
     title "ish-harness/ish-harness 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 3（+0）
 
 
 ---

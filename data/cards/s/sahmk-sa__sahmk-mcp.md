@@ -1,6 +1,6 @@
 # sahmk-sa/sahmk-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
 
 **让 AI agent 查询沙特股市数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@ SAHMK 官方发布的 Model Context Protocol 服务器，把沙特市场（TASI/
 ```mermaid
 xychart-beta
     title "sahmk-sa/sahmk-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

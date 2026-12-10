@@ -1,6 +1,6 @@
 # cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework
 
-⭐ 177 · Python · 推送 2026-10-07 · [GitHub](https://github.com/cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework) · [官网](https://cnsdqd-dyb.github.io/VillagerAgent.github.io/2024/04/01/VillagerAgent.html) · 组织维护 · 中文 README
+⭐ 179 · Python · 推送 2026-10-07 · [GitHub](https://github.com/cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework) · [官网](https://cnsdqd-dyb.github.io/VillagerAgent.github.io/2024/04/01/VillagerAgent.html) · 组织维护 · 中文 README
 
 **Minecraft 多智能体协作框架与基准（ACL 2024 论文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 173 --> 190
-    line [189, 188, 187, 186, 174, 175, 177]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 173 --> 189
+    line [188, 187, 186, 174, 175, 177, 179]
 ```
 
-2026-11-10 189 → 2026-12-09 177（-12）
+2026-11-11 188 → 2026-12-10 179（-9）
 
 
 ---

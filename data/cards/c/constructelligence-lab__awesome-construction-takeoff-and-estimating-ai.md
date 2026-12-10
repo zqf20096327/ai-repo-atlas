@@ -1,6 +1,6 @@
 # constructelligence-lab/awesome-construction-takeoff-and-estimating-ai
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
+⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
 
 **建筑算量与造价估算开源项目清单，含许可与活跃度核验**
 
@@ -39,6 +39,18 @@
 > L5: Open source projects for **quantity takeoff, estimating and bills of quantities**, and for the AI that is now
 > L7: and agent skills and MCP servers. Each one has an honest caveat, because most of this space is new, and
 > L30: *44 projects checked against the GitHub API on 2026-11-25. Licence, language, last commit and archived status are r
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "constructelligence-lab/awesome-construction-takeoff-and-estimating-ai 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

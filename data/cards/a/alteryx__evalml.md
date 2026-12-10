@@ -1,6 +1,6 @@
 # alteryx/evalml
 
-⭐ 851 · Python · BSD-3-Clause · 推送 2026-01-14 · [GitHub](https://github.com/alteryx/evalml) · [官网](https://evalml.alteryx.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python AutoML 库：自动构建、优化与评估机器学习流水线**
 
@@ -11,7 +11,7 @@ EvalML 是 Alteryx 开源的 Python AutoML 库，面向需要自动化机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

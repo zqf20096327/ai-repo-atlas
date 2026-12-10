@@ -1,6 +1,6 @@
 # dev-toolings/superpowers-symfony
 
-⭐ 237 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/dev-toolings/superpowers-symfony) · 组织维护
+⭐ 238 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/dev-toolings/superpowers-symfony) · 组织维护
 
 **给 AI 编程 agent 的 Symfony 专家技能库（44 技能/7 agent/13 命令）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dev-toolings/superpowers-symfony 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 231 --> 238
-    line [232, 233, 234, 235, 236, 237, 237]
+    title "dev-toolings/superpowers-symfony 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 232 --> 239
+    line [233, 234, 235, 236, 237, 238]
 ```
 
-2026-11-10 232 → 2026-12-09 237（+5）
+2026-11-11 233 → 2026-12-10 238（+5）
 
 
 ---

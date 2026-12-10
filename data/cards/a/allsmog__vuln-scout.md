@@ -1,6 +1,6 @@
 # allsmog/vuln-scout
 
-⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/allsmog/vuln-scout) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/allsmog/vuln-scout) · 个人维护
 
 **Claude Code 白盒安全审计插件：本地扫描、STRIDE 建模与 CI 卡点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "allsmog/vuln-scout 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-30", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-30 26 → 2026-12-09 26（+0）
+2026-11-30 26 → 2026-12-10 27（+1）
 
 
 ---

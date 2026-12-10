@@ -1,6 +1,6 @@
 # akiselev/ghidra-cli
 
-⭐ 273 · Rust · GPL-3.0 · 推送 2026-10-18 · [GitHub](https://github.com/akiselev/ghidra-cli) · 个人维护
+⭐ 274 · Rust · GPL-3.0 · 推送 2026-10-18 · [GitHub](https://github.com/akiselev/ghidra-cli) · 个人维护
 
 **供人手或 AI 代理调用的 Ghidra 逆向工程命令行工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "akiselev/ghidra-cli 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 266 --> 274
-    line [267, 268, 270, 271, 272, 273]
+    title "akiselev/ghidra-cli 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 266 --> 275
+    line [267, 268, 270, 271, 272, 273, 274]
 ```
 
-2026-11-10 267 → 2026-12-09 273（+6）
+2026-11-11 267 → 2026-12-10 274（+7）
 
 
 ---

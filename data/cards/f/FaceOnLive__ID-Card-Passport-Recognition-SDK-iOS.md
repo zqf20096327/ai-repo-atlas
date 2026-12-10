@@ -1,6 +1,6 @@
 # FaceOnLive/ID-Card-Passport-Recognition-SDK-iOS
 
-⭐ 28 · Swift · 推送 2026-07-02 · [GitHub](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-iOS) · [官网](https://faceonlive.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **iOS 端证件识别 SDK：离线识别身份证/护照/驾照**
 

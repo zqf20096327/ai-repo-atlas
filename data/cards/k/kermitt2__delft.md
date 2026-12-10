@@ -1,6 +1,6 @@
 # kermitt2/delft
 
-⭐ 418 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kermitt2/delft) · 个人维护
+⭐ 418 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kermitt2/delft) · 个人维护
 
 **面向文本的深度学习框架：序列标注与文本分类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kermitt2/delft 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 417 --> 420
     line [419, 418, 418]
 ```
 
-2026-11-10 419 → 2026-12-09 418（-1）
+2026-11-11 419 → 2026-12-10 418（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # IronAdamant/wikifier
 
-⭐ 14 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/IronAdamant/wikifier) · [官网](https://github.com/IronAdamant/wikifier) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/IronAdamant/wikifier) · [官网](https://github.com/IronAdamant/wikifier) · 个人维护
 
 **面向 AI agent 的零依赖代码库 wiki 与变更追踪系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IronAdamant/wikifier 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

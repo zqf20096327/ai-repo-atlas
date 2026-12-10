@@ -1,6 +1,6 @@
 # kimseungdae/agent-longterm-context
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
 
 **给 AI agent 提供单文件 SQLite 长期记忆的 MCP 服务器与 CLI**
 
@@ -39,6 +39,18 @@
 
 > L7: It runs as an MCP server (stdio) or a CLI on Node 22's built-in `node:sqlite`. Raw history is stored append-only and
 > L20: - **Nothing to run.** One SQLite file per bank, Node 22's built-in `node:sqlite`, zero npm dependencies, no server 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kimseungdae/agent-longterm-context 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-09 3 → 2026-12-10 6（+3）
 
 
 ---

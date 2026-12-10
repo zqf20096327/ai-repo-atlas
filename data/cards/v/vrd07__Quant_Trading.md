@@ -1,6 +1,6 @@
 # vrd07/Quant_Trading
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vrd07/Quant_Trading) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vrd07/Quant_Trading) · 个人维护
 
 **面向个人交易者的 XAUUSD/外汇/加密算法交易系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vrd07/Quant_Trading 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-10"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    line [11, 12, 13, 12]
 ```
 
-2026-11-27 11 → 2026-12-09 13（+2）
+2026-11-27 11 → 2026-12-10 12（+1）
 
 
 ---

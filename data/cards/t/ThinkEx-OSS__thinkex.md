@@ -1,6 +1,6 @@
 # ThinkEx-OSS/thinkex
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ThinkEx-OSS/thinkex) · [官网](https://thinkex.app) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ThinkEx-OSS/thinkex) · [官网](https://thinkex.app) · 组织维护
 
 **面向研究学习的源材料工作台：文档与 AI 对话并排**
 
@@ -46,12 +46,12 @@ ThinkEx 是一个面向源材料密集型学习与研究的全栈 TypeScript 工
 ```mermaid
 xychart-beta
     title "ThinkEx-OSS/thinkex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-10 55 → 2026-12-09 55（+0）
+2026-11-11 55 → 2026-12-10 55（+0）
 
 
 ---

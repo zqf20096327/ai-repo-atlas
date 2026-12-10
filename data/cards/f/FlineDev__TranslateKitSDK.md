@@ -1,6 +1,6 @@
 # FlineDev/TranslateKitSDK
 
-⭐ 216 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FlineDev/TranslateKitSDK) · [官网](https://translatekit.app) · 个人维护
+⭐ 216 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FlineDev/TranslateKitSDK) · [官网](https://translatekit.app) · 个人维护
 
 **给 Swift 开发者的预翻译字符串库：40 种语言 2000+ 条常用文案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlineDev/TranslateKitSDK 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 215 --> 217
     line [216, 216]
 ```
 
-2026-11-10 216 → 2026-12-09 216（+0）
+2026-11-11 216 → 2026-12-10 216（+0）
 
 
 ---

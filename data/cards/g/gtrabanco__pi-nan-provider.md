@@ -1,6 +1,6 @@
 # gtrabanco/pi-nan-provider
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
 
 **为 pi agent 接入 NaN 平台模型与媒体工具的提供者插件**
 
@@ -45,12 +45,12 @@ pi 的扩展包：通过 pi.registerProvider() 以 NaN 的 OpenAI 兼容 API 注
 ```mermaid
 xychart-beta
     title "gtrabanco/pi-nan-provider 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 11 --> 20
-    line [12, 13, 14, 15, 18, 19, 19]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 11 --> 21
+    line [12, 13, 14, 15, 18, 19, 20]
 ```
 
-2026-11-10 12 → 2026-12-09 19（+7）
+2026-11-11 12 → 2026-12-10 20（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # greenlogs/aseprite-mcp-live
 
-⭐ 17 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/greenlogs/aseprite-mcp-live) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/greenlogs/aseprite-mcp-live) · 个人维护 · 中文 README
 
 **连接 AI 与 Aseprite 的 MCP 服务，实现像素画实时协作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "greenlogs/aseprite-mcp-live 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 21
+    line [17, 20]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 20（+3）
 
 
 ---

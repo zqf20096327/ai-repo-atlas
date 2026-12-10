@@ -1,6 +1,6 @@
 # anurag629/50-Days-Data-Science
 
-⭐ 73 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/anurag629/50-Days-Data-Science) · [官网](https://anurag629.github.io/50-Days-Data-Science/) · 个人维护
+⭐ 74 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/anurag629/50-Days-Data-Science) · [官网](https://anurag629.github.io/50-Days-Data-Science/) · 个人维护
 
 **50 天数据科学学习路线：Python、SQL 与机器学习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anurag629/50-Days-Data-Science 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-10 73 → 2026-12-09 73（+0）
+2026-11-11 73 → 2026-12-10 74（+1）
 
 
 ---

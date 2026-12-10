@@ -1,6 +1,6 @@
 # yatarousan0227/agent-contracts
 
-⭐ 13 · Python · MPL-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/yatarousan0227/agent-contracts) · 个人维护 · 中文 README
+⭐ 14 · Python · MPL-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/yatarousan0227/agent-contracts) · 个人维护 · 中文 README
 
 **契约驱动的 LangGraph 多智能体构建框架，自动编译图并混合路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yatarousan0227/agent-contracts 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vvm
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-02 · [GitHub](https://github.com/vllm-project/vvm) · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vllm-project/vvm) · 组织维护
 
 **vLLM 版本管理器：用隔离 venv 管理多个 vLLM 安装并即时切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/vvm 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

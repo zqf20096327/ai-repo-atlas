@@ -45,12 +45,12 @@ R 包 rdomains 抓取网页静态 HTML 并通过 piedomains 模型对网站内�
 ```mermaid
 xychart-beta
     title "themains/rdomains 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-10 59 → 2026-12-09 59（+0）
+2026-11-11 59 → 2026-12-10 59（+0）
 
 
 ---

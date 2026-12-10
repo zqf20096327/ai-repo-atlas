@@ -1,6 +1,6 @@
 # axisvela/praxo-core
 
-⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core) · [官网](https://axisvela.github.io/praxo-core/) · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/axisvela/praxo-core) · [官网](https://axisvela.github.io/praxo-core/) · 组织维护 · 中文 README
 
 **可嵌入的 MIT 协议 Agent 框架：治理式 agent 循环与策略控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

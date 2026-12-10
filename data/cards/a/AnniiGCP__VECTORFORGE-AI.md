@@ -1,6 +1,6 @@
 # AnniiGCP/VECTORFORGE-AI
 
-⭐ 14 · Java · MIT · 推送 2026-11-04 · [GitHub](https://github.com/AnniiGCP/VECTORFORGE-AI) · 个人维护
+⭐ 15 · Java · MIT · 推送 2026-11-04 · [GitHub](https://github.com/AnniiGCP/VECTORFORGE-AI) · 个人维护
 
 **Java 自研向量数据库与本地 RAG 引擎，带可视化与基准测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AnniiGCP/VECTORFORGE-AI 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-12 12 → 2026-12-09 14（+2）
+2026-11-12 12 → 2026-12-10 15（+3）
 
 
 ---

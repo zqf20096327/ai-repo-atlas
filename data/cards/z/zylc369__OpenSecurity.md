@@ -1,6 +1,6 @@
 # zylc369/OpenSecurity
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/zylc369/OpenSecurity) · 个人维护 · 中文 README
+⭐ 91 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/zylc369/OpenSecurity) · 个人维护 · 中文 README
 
 **安全分析 Agent 平台：LLM 端到端执行逆向与漏洞审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zylc369/OpenSecurity 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 84 --> 91
-    line [85, 86, 89, 90, 90]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 84 --> 92
+    line [85, 86, 89, 90, 91]
 ```
 
-2026-11-10 85 → 2026-12-09 90（+5）
+2026-11-11 85 → 2026-12-10 91（+6）
 
 
 ---

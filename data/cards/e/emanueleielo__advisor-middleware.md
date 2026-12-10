@@ -1,6 +1,6 @@
 # emanueleielo/advisor-middleware
 
-⭐ 44 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/emanueleielo/advisor-middleware) · [官网](https://pypi.org/project/advisor-middleware/) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/emanueleielo/advisor-middleware) · [官网](https://pypi.org/project/advisor-middleware/) · 个人维护
 
 **把 Anthropic Advisor 策略做成 DeepAgents 即插中间件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emanueleielo/advisor-middleware 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-10 44 → 2026-12-09 44（+0）
+2026-11-11 44 → 2026-12-10 44（+0）
 
 
 ---

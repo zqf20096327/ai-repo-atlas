@@ -1,6 +1,6 @@
 # TryMightyAI/citadel
 
-⭐ 67 · Go · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/TryMightyAI/citadel) · [官网](https://trymighty.ai) · 组织维护
+⭐ 68 · Go · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/TryMightyAI/citadel) · [官网](https://trymighty.ai) · 组织维护
 
 **本地部署的 AI 文本安全防护网关：检测提示注入与输出风险**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TryMightyAI/citadel 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-10 67 → 2026-12-09 67（+0）
+2026-11-11 67 → 2026-12-10 68（+1）
 
 
 ---

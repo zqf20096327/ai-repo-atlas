@@ -45,12 +45,12 @@ Chroma 官方提供的 Swift 包，将 Chroma 向量数据库引擎嵌入 macOS/
 ```mermaid
 xychart-beta
     title "chroma-core/chroma-swift 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-10 69 → 2026-12-09 69（+0）
+2026-11-11 69 → 2026-12-10 69（+0）
 
 
 ---

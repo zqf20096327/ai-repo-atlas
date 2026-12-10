@@ -47,12 +47,12 @@ Library-only 的 Rust crate，面向在 CLI、IDE 插件、桌面应用或服务
 ```mermaid
 xychart-beta
     title "ZSeven-W/agent-rs 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

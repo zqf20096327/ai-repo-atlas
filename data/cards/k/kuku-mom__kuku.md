@@ -1,6 +1,6 @@
 # kuku-mom/kuku
 
-⭐ 235 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/kuku-mom/kuku) · [官网](https://www.kuku.mom) · 组织维护
+⭐ 238 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/kuku-mom/kuku) · [官网](https://www.kuku.mom) · 组织维护
 
 **面向 macOS 的本地优先 Markdown 知识库应用，含 AI 编辑与加密同步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kuku-mom/kuku 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 232 --> 236
-    line [233, 234, 235, 235]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 232 --> 239
+    line [233, 234, 235, 238]
 ```
 
-2026-11-10 233 → 2026-12-09 235（+2）
+2026-11-11 233 → 2026-12-10 238（+5）
 
 
 ---

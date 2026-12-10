@@ -1,6 +1,6 @@
 # ur-grue/toptop
 
-⭐ 21 · Rust · GPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/ur-grue/toptop) · [官网](https://github.com/ur-grue/toptop#readme) · 个人维护
+⭐ 22 · Rust · GPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/ur-grue/toptop) · [官网](https://github.com/ur-grue/toptop#readme) · 个人维护
 
 **终端本地推理观测与系统监视器（htop/btop 级）**
 
@@ -46,12 +46,12 @@ Rust 编写的单二进制终端系统监视器，同时提供本地 LLM 推理�
 ```mermaid
 xychart-beta
     title "ur-grue/toptop 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-11-29", "2026-12-10"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    line [20, 21, 22, 21, 22]
 ```
 
-2026-11-10 20 → 2026-12-09 21（+1）
+2026-11-11 20 → 2026-12-10 22（+2）
 
 
 ---

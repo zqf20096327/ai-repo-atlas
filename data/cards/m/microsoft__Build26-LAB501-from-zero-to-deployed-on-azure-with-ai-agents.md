@@ -45,12 +45,12 @@ Microsoft Build 2026 的 75 分钟动手实验（LAB501）配套仓库，指导�
 ```mermaid
 xychart-beta
     title "microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-08 56 → 2026-12-09 57（+1）
+2026-11-11 56 → 2026-12-10 57（+1）
 
 
 ---

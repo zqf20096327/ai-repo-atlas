@@ -1,6 +1,6 @@
 # morriszdweck/liquid-agent
 
-⭐ 45 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
 
 **macOS/Linux 本地运行的隐私 AI 代理，模型完全离线执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "morriszdweck/liquid-agent 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-10"]
     y-axis "stars" 40 --> 46
     line [41, 42, 43, 44, 45, 45]
 ```
 
-2026-11-10 41 → 2026-12-09 45（+4）
+2026-11-11 41 → 2026-12-10 45（+4）
 
 
 ---

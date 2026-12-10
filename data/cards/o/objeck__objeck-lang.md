@@ -1,6 +1,6 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
 **内置 Agent/MCP/本地模型支持的面向对象编程语言与 JIT 运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "objeck/objeck-lang 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09"]
+    title "objeck/objeck-lang 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 165 --> 169
-    line [166, 167, 168]
+    line [166, 167, 168, 168]
 ```
 
-2026-11-22 166 → 2026-12-09 168（+2）
+2026-11-22 166 → 2026-12-10 168（+2）
 
 
 ---

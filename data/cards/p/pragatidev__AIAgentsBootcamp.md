@@ -1,6 +1,6 @@
 # pragatidev/AIAgentsBootcamp
 
-⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
 
 **Udemy AI Agent 课程配套实验室仓库：从零构建三个 agent 项目**
 
@@ -45,12 +45,12 @@ Udemy 课程《AI Agents Bootcamp》的配套代码仓库，以真实工程结�
 ```mermaid
 xychart-beta
     title "pragatidev/AIAgentsBootcamp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-10 37 → 2026-12-09 38（+1）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # chanlyccc/AutoMedia-Agent
 
-⭐ 49 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
 
 **小红书调研与内容创作的本地 AI 工作台**
 
@@ -39,6 +39,18 @@
 
 > L5:  一个在你电脑上运行的 AI 创作工作台。给它一个选题，它会在 Chrome 里搜帖、读正文，再把发现和原帖链接一起带回来。
 > L28: - **做一版** · 在同一个工作台写标题、脚本和正文，审图、生图、改图，保留素材版本。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chanlyccc/AutoMedia-Agent 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 44 --> 106
+    line [49, 101]
+```
+
+2026-12-09 49 → 2026-12-10 101（+52）
 
 
 ---

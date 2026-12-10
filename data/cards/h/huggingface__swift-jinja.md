@@ -1,6 +1,6 @@
 # huggingface/swift-jinja
 
-⭐ 139 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/swift-jinja) · 组织维护
+⭐ 140 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/swift-jinja) · 组织维护
 
 **Swift 版 Jinja 模板引擎库：解析渲染 LLM 聊天模板**
 
@@ -44,13 +44,13 @@ Hugging Face 维护的 Swift 实现，实现 Jinja2 模板引擎的一个子集�
 
 ```mermaid
 xychart-beta
-    title "huggingface/swift-jinja 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 137 --> 140
-    line [138, 139]
+    title "huggingface/swift-jinja 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 137 --> 141
+    line [138, 139, 140]
 ```
 
-2026-11-10 138 → 2026-12-09 139（+1）
+2026-11-11 138 → 2026-12-10 140（+2）
 
 
 ---

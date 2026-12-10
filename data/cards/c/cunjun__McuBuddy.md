@@ -1,6 +1,6 @@
 # cunjun/McuBuddy
 
-⭐ 17 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/cunjun/McuBuddy) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/cunjun/McuBuddy) · 个人维护 · 中文 README
 
 **面向嵌入式固件开发者的 MCP 服务器：让 AI 调试真实 MCU 硬件**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "cunjun/McuBuddy 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 16, 17]
+    title "cunjun/McuBuddy 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 23
+    line [10, 11, 12, 13, 16, 17, 22]
 ```
 
-2026-11-10 10 → 2026-12-09 17（+7）
+2026-11-11 10 → 2026-12-10 22（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xuanwo/cida
 
-⭐ 190 · Swift · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/Xuanwo/cida) · [官网](https://cida.xuanwo.io) · 个人维护 · 中文 README
+⭐ 191 · Swift · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/Xuanwo/cida) · [官网](https://cida.xuanwo.io) · 个人维护 · 中文 README
 
 **Mac 菜单栏应用：用自选大模型在系统任意处翻译与润色文字**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xuanwo/cida 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 187 --> 191
-    line [188, 189, 190, 190]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 187 --> 192
+    line [188, 189, 190, 191]
 ```
 
-2026-11-10 188 → 2026-12-09 190（+2）
+2026-11-11 188 → 2026-12-10 191（+3）
 
 
 ---

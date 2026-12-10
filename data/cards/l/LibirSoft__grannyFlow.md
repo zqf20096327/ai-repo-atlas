@@ -1,6 +1,6 @@
 # LibirSoft/grannyFlow
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/LibirSoft/grannyFlow) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/LibirSoft/grannyFlow) · 个人维护
 
 **把开发计划变成可提 PR 分支的多 agent 代码审查工作流技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LibirSoft/grannyFlow 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-10 4 → 2026-12-09 4（+0）
+2026-11-11 4 → 2026-12-10 5（+1）
 
 
 ---

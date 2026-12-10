@@ -1,6 +1,6 @@
 # jhuse25/anti-slop-design-skills
 
-⭐ 14 · PowerShell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jhuse25/anti-slop-design-skills) · 个人维护
+⭐ 15 · PowerShell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jhuse25/anti-slop-design-skills) · 个人维护
 
 **供 AI 编码工具使用的反 AI 味设计技能与 agent 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jhuse25/anti-slop-design-skills 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14, 14]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 9 --> 16
+    line [10, 12, 13, 14, 15]
 ```
 
-2026-11-27 10 → 2026-12-09 14（+4）
+2026-11-27 10 → 2026-12-10 15（+5）
 
 
 ---

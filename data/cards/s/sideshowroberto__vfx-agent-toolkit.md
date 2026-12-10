@@ -1,6 +1,6 @@
 # sideshowroberto/vfx-agent-toolkit
 
-⭐ 23 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sideshowroberto/vfx-agent-toolkit) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sideshowroberto/vfx-agent-toolkit) · 个人维护
 
 **面向 Claude Code 的 VFX 制作技能与 MCP 连接器工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sideshowroberto/vfx-agent-toolkit 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 16 --> 24
-    line [17, 18, 19, 20, 21, 22, 23]
+    title "sideshowroberto/vfx-agent-toolkit 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 25
+    line [17, 18, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-10 17 → 2026-12-09 23（+6）
+2026-11-11 17 → 2026-12-10 24（+7）
 
 
 ---

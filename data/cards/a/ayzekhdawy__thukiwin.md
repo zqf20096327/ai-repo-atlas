@@ -1,6 +1,6 @@
 # ayzekhdawy/thukiwin
 
-⭐ 25 · Rust · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/ayzekhdawy/thukiwin) · 个人维护
+⭐ 26 · Rust · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/ayzekhdawy/thukiwin) · 个人维护
 
 **Windows 本地悬浮 AI 助手：双击 Ctrl 随处唤起问答与桌面代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ayzekhdawy/thukiwin 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
     y-axis "stars" 24 --> 27
-    line [26, 25, 25]
+    line [26, 25, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 25（-1）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

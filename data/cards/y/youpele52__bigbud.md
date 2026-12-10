@@ -1,6 +1,6 @@
 # youpele52/bigbud
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/youpele52/bigbud) · [官网](https://bigbud.app) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/youpele52/bigbud) · [官网](https://bigbud.app) · 个人维护
 
 **知识工作者的开源 AI 工作区：多代理协调研究、写作与编码**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "youpele52/bigbud 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 39]
+    title "youpele52/bigbud 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39, 39]
 ```
 
-2026-11-10 36 → 2026-12-09 39（+3）
+2026-11-11 37 → 2026-12-10 39（+2）
 
 
 ---

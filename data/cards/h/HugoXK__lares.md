@@ -1,6 +1,6 @@
 # HugoXK/lares
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/HugoXK/lares) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/HugoXK/lares) · 个人维护 · 中文 README
 
 **面向个人用户的 AI 陪伴引擎：因果记忆、持久人格与主动关怀**
 
@@ -46,12 +46,12 @@ Lares 是一个 agent-native 陪伴引擎，将角色的记忆、人格、主动
 ```mermaid
 xychart-beta
     title "HugoXK/lares 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-09 4（+0）
+2026-11-30 4 → 2026-12-10 4（+0）
 
 
 ---

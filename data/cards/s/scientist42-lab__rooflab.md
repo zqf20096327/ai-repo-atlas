@@ -1,6 +1,6 @@
 # scientist42-lab/rooflab
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
 
 **GPU/CPU 推理工作负载的 roofline 测量与 A/B 基准 CLI**
 
@@ -41,6 +41,18 @@
 > L9: `rooflab` is a zero-dependency hardware-roofline, telemetry, and statistical A/B benchmarking toolkit for GPU and CP
 > L11: The core tooling (`doctor`, `probe`, `cuda-bench layer-probe`, `sass-audit`, `stats ab`, `ledger`) works for any GP
 > L17: ### 1. Engine-agnostic Python CLI (zero dependencies, Python 3.10+)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scientist42-lab/rooflab 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

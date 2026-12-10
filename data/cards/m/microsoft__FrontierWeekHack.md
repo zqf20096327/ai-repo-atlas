@@ -1,6 +1,6 @@
 # microsoft/FrontierWeekHack
 
-⭐ 84 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/microsoft/FrontierWeekHack) · [官网](https://microsoft.github.io/FrontierWeekHack/) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/microsoft/FrontierWeekHack) · [官网](https://microsoft.github.io/FrontierWeekHack/) · 组织维护
 
 **微软 Foundry 黑客松实验：开发、监控、评测、部署 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/FrontierWeekHack 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
+    title "microsoft/FrontierWeekHack 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 62 --> 86
-    line [64, 65, 66, 67, 69, 70, 71, 79, 81, 82, 84]
+    line [64, 65, 66, 67, 69, 70, 71, 79, 81, 82, 84, 83]
 ```
 
-2026-11-08 64 → 2026-12-09 84（+20）
+2026-11-11 64 → 2026-12-10 83（+19）
 
 
 ---

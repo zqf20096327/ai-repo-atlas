@@ -1,6 +1,6 @@
 # gaopengbin/geod-agent
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/gaopengbin/geod-agent) · [官网](https://geod.laogao.xyz/agent) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/gaopengbin/geod-agent) · [官网](https://geod.laogao.xyz/agent) · 个人维护 · 中文 README
 
 **给 GIS 用户：用 AI 对话下载与处理地理数据的 Windows 桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gaopengbin/geod-agent 星数(近 7 点)"
-    x-axis ["2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 7, 8, 10, 11, 11]
+    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 7, 8, 10, 11, 12]
 ```
 
-2026-10-25 7 → 2026-12-09 11（+4）
+2026-10-26 7 → 2026-12-10 12（+5）
 
 
 ---

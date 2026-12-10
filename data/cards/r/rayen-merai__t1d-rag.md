@@ -1,6 +1,6 @@
 # rayen-merai/t1d-rag
 
-⭐ 4 · Python · 推送 2026-12-03 · [GitHub](https://github.com/rayen-merai/t1d-rag) · 个人维护
+⭐ 5 · Python · 推送 2026-12-03 · [GitHub](https://github.com/rayen-merai/t1d-rag) · 个人维护
 
 **基于单篇论文的本地 1 型糖尿病 RAG 问答机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rayen-merai/t1d-rag 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-07 4 → 2026-12-09 4（+0）
+2026-12-07 4 → 2026-12-10 5（+1）
 
 
 ---

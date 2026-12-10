@@ -1,6 +1,6 @@
 # kishormorol/promptlean
 
-⭐ 15 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/kishormorol/promptlean) · [官网](https://kishormorol.github.io/promptlean/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源提示词库：120 条提示词、14 类，每条 3 个 token 档位变体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

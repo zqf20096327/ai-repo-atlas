@@ -45,12 +45,12 @@ Rust 编写的跨平台桌面 agent 应用（egui/eframe GUI），围绕 rebuilt
 ```mermaid
 xychart-beta
     title "1in0511/janus-ai 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-03 6 → 2026-12-09 6（+0）
+2026-12-03 6 → 2026-12-10 6（+0）
 
 
 ---

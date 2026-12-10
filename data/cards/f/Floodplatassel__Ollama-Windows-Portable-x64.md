@@ -1,6 +1,6 @@
 # Floodplatassel/Ollama-Windows-Portable-x64
 
-⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/Floodplatassel/Ollama-Windows-Portable-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows x64 用户的 Ollama 本地文件夹便携包**
 

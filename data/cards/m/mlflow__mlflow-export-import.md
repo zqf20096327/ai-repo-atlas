@@ -1,6 +1,6 @@
 # mlflow/mlflow-export-import
 
-⭐ 243 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/mlflow/mlflow-export-import) · 组织维护
+⭐ 244 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/mlflow/mlflow-export-import) · 组织维护
 
 **MLflow 对象跨服务器迁移工具：导出导入 runs/实验/模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlflow/mlflow-export-import 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 241 --> 244
-    line [242, 243, 243]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 241 --> 245
+    line [242, 243, 244]
 ```
 
-2026-11-10 242 → 2026-12-09 243（+1）
+2026-11-11 242 → 2026-12-10 244（+2）
 
 
 ---

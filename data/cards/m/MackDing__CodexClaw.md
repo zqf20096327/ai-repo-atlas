@@ -45,13 +45,13 @@ Node.js 实现的 Telegram bot，把 Telegram 消息接入 OpenAI Codex（SDK �
 
 ```mermaid
 xychart-beta
-    title "MackDing/CodexClaw 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    title "MackDing/CodexClaw 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 33 --> 36
-    line [34, 35, 34]
+    line [34, 35, 34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

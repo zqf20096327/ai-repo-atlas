@@ -1,6 +1,6 @@
 # freema/codeforge
 
-⭐ 15 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/freema/codeforge) · [官网](https://codeforge.tomasgrasl.cz) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/freema/codeforge) · [官网](https://codeforge.tomasgrasl.cz) · 个人维护
 
 **自托管后端编排器：在 git 仓库上运行 AI CLI 会话与自动 PR 审查**
 
@@ -46,12 +46,12 @@ CodeForge 是用 Go + React 构建的 AI 代码工作编排后端：以会话为
 ```mermaid
 xychart-beta
     title "freema/codeforge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

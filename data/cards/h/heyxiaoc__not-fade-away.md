@@ -1,6 +1,6 @@
 # heyxiaoc/not-fade-away
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/heyxiaoc/not-fade-away) · 个人维护 · 中文 README
+⭐ 105 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/heyxiaoc/not-fade-away) · 个人维护 · 中文 README
 
 **在自有 Mac 上自托管常驻 AI 伴侣的架构教程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "heyxiaoc/not-fade-away 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-09"]
+    title "heyxiaoc/not-fade-away 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 99 --> 106
-    line [100, 101, 102, 105, 104]
+    line [100, 101, 102, 105, 104, 105]
 ```
 
-2026-11-10 100 → 2026-12-09 104（+4）
+2026-11-11 100 → 2026-12-10 105（+5）
 
 
 ---

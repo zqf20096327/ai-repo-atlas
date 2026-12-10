@@ -1,6 +1,6 @@
 # memory-overflow/flowagent
 
-⭐ 11 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/memory-overflow/flowagent) · 组织维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/memory-overflow/flowagent) · 组织维护 · 中文 README
 
 **对话驱动的 Agent 工作流编排框架：聊天转并行 DAG 任务图**
 
@@ -45,13 +45,13 @@ flowagent 将自然语言对话规划为带依赖关系的 DAG 子任务图并�
 
 ```mermaid
 xychart-beta
-    title "memory-overflow/flowagent 星数(近 5 点)"
-    x-axis ["2026-10-24", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-09"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 4, 5, 11]
+    title "memory-overflow/flowagent 星数(近 6 点)"
+    x-axis ["2026-10-25", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 19
+    line [4, 5, 4, 5, 11, 18]
 ```
 
-2026-10-24 4 → 2026-12-09 11（+7）
+2026-10-25 4 → 2026-12-10 18（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # mthamil107/prompt-shield
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
 
 **面向 LLM 应用的提示注入防火墙：35 个输入检测器+9 个输出扫描器**
 
@@ -46,13 +46,13 @@ Python 库，为 LLM 应用提供提示注入防护：35 个输入检测器（10
 
 ```mermaid
 xychart-beta
-    title "mthamil107/prompt-shield 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    title "mthamil107/prompt-shield 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-30", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-11-10 19 → 2026-12-09 22（+3）
+2026-11-11 19 → 2026-12-10 23（+4）
 
 
 ---

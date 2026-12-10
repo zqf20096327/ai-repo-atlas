@@ -1,6 +1,6 @@
 # sparkj365-create/kde-digits-classifier
 
-⭐ 8 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sparkj365-create/kde-digits-classifier) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sparkj365-create/kde-digits-classifier) · 个人维护
 
 **手写数字的贝叶斯 KDE 分类器库，含调参评估**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sparkj365-create/kde-digits-classifier 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8]
+    title "sparkj365-create/kde-digits-classifier 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 8, 9]
 ```
 
-2026-11-10 3 → 2026-12-09 8（+5）
+2026-11-11 3 → 2026-12-10 9（+6）
 
 
 ---

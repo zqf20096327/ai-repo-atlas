@@ -1,6 +1,6 @@
 # Leihb/learn-agent-the-hard-way
 
-⭐ 72 · Go · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/Leihb/learn-agent-the-hard-way) · [官网](https://leihb.com/learn-agent-the-hard-way/) · 个人维护 · 中文 README
+⭐ 73 · Go · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/Leihb/learn-agent-the-hard-way) · [官网](https://leihb.com/learn-agent-the-hard-way/) · 个人维护 · 中文 README
 
 **中文教程电子书：32 个练习亲手写出一个 agent harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Leihb/learn-agent-the-hard-way 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 66 --> 73
-    line [67, 68, 69, 70, 71, 72, 72]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 66 --> 74
+    line [67, 68, 69, 70, 71, 72, 73]
 ```
 
-2026-11-10 67 → 2026-12-09 72（+5）
+2026-11-11 67 → 2026-12-10 73（+6）
 
 
 ---

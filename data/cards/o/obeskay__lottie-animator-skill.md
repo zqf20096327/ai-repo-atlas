@@ -1,6 +1,6 @@
 # obeskay/lottie-animator-skill
 
-⭐ 26 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/obeskay/lottie-animator-skill) · [官网](https://obeskay.github.io/lottie-animator-skill/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/obeskay/lottie-animator-skill) · [官网](https://obeskay.github.io/lottie-animator-skill/) · 个人维护
 
 **Claude Code 技能：从配方或 SVG 生成 Lottie 动画并自检渲染**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "obeskay/lottie-animator-skill 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 26, 28]
 ```
 
-2026-11-10 24 → 2026-12-09 26（+2）
+2026-11-11 24 → 2026-12-10 28（+4）
 
 
 ---

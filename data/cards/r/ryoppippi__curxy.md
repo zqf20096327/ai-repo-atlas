@@ -1,6 +1,6 @@
 # ryoppippi/curxy
 
-⭐ 416 · TypeScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ryoppippi/curxy) · [官网](https://jsr.io/@ryoppippi/curxy) · 个人维护
+⭐ 415 · TypeScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ryoppippi/curxy) · [官网](https://jsr.io/@ryoppippi/curxy) · 个人维护
 
 **让 Cursor 编辑器接入本地 Ollama 的代理服务器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ryoppippi/curxy 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 415 --> 419
-    line [417, 418, 417, 416, 416]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 414 --> 419
+    line [417, 418, 417, 416, 415]
 ```
 
-2026-11-10 417 → 2026-12-09 416（-1）
+2026-11-11 417 → 2026-12-10 415（-2）
 
 
 ---

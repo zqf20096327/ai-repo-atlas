@@ -41,6 +41,18 @@
 > L41: - **Three front-ends over one core:** the `mc` CLI (plain text or JSONL), a Ratatui terminal UI and the GPUI deskto
 > L43: - **Providers.** Anthropic Messages, OpenAI Responses, OpenAI-compatible endpoints and Ollama; several providers at
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Undertaker-afk/minimal-code 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `65d8065fd2a7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # xiweicheng/ai-helper
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
 
 **让 LLM 直接操作网页的开源浏览器插件：点击、填表、跑命令**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiweicheng/ai-helper 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-10 13 → 2026-12-09 16（+3）
+2026-11-11 13 → 2026-12-10 17（+4）
 
 
 ---

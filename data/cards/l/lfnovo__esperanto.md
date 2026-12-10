@@ -1,6 +1,6 @@
 # lfnovo/esperanto
 
-⭐ 226 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护 · 中文 README
+⭐ 228 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护 · 中文 README
 
 **统一多种 AI 模型服务商接口的轻量 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lfnovo/esperanto 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 222 --> 227
-    line [223, 224, 225, 226]
+    title "lfnovo/esperanto 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 222 --> 229
+    line [223, 224, 225, 226, 228]
 ```
 
-2026-11-10 223 → 2026-12-09 226（+3）
+2026-11-11 223 → 2026-12-10 228（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # benlamiro/ShipGenAI
 
-⭐ 264 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/benlamiro/ShipGenAI) · [官网](https://shipgenai.site/) · 个人维护
+⭐ 265 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/benlamiro/ShipGenAI) · [官网](https://shipgenai.site/) · 个人维护
 
 **50 个可白标商用的生成式 AI SaaS 应用模板合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benlamiro/ShipGenAI 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 257 --> 265
-    line [258, 259, 260, 259, 261, 263, 264, 264]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 257 --> 266
+    line [258, 259, 260, 259, 261, 263, 264, 265]
 ```
 
-2026-11-10 258 → 2026-12-09 264（+6）
+2026-11-11 258 → 2026-12-10 265（+7）
 
 
 ---

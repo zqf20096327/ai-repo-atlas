@@ -1,6 +1,6 @@
 # KuroNya39/boss-candidate-tool
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KuroNya39/boss-candidate-tool) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/KuroNya39/boss-candidate-tool) · 个人维护 · 中文 README
 
 **给招聘者：从 BOSS直聘提取简历并 AI 评分的桌面工具**
 
@@ -46,12 +46,12 @@ Windows 桌面应用（Electron + Node.js），通过 Chrome DevTools 协议控�
 ```mermaid
 xychart-beta
     title "KuroNya39/boss-candidate-tool 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-11 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

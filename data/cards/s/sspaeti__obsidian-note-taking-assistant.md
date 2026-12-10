@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sspaeti/obsidian-note-taking-assistant 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-06", "2026-12-09"]
+    title "sspaeti/obsidian-note-taking-assistant 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 67 --> 70
-    line [68, 69, 68, 69]
+    line [68, 69, 68, 69, 69]
 ```
 
-2026-11-10 68 → 2026-12-09 69（+1）
+2026-11-11 68 → 2026-12-10 69（+1）
 
 
 ---

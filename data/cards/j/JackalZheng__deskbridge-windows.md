@@ -1,6 +1,6 @@
 # JackalZheng/deskbridge-windows
 
-⭐ 20 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护
 
 **为 Windows 用户提供非官方 Muse 桌面应用与本地桥接，控制自己电脑**
 
@@ -45,13 +45,13 @@ Windows 上运行 Meta Muse 个人 AI agent 的非官方桌面应用（WebView2 
 
 ```mermaid
 xychart-beta
-    title "JackalZheng/deskbridge-windows 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 8 --> 21
-    line [9, 10, 17, 20]
+    title "JackalZheng/deskbridge-windows 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 29
+    line [9, 10, 17, 20, 28]
 ```
 
-2026-12-05 9 → 2026-12-09 20（+11）
+2026-12-05 9 → 2026-12-10 28（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
 **为 LLM agent 提供跨 harness 的 TCP 通信网格：房间、私信、在线状态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ExaDev/agent-comms 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 35 --> 43
-    line [36, 37, 38, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 35 --> 44
+    line [36, 37, 38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-10 36 → 2026-12-09 42（+6）
+2026-11-11 36 → 2026-12-10 43（+7）
 
 
 ---

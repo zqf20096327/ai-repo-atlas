@@ -41,6 +41,18 @@
 > L33: faces = pf.analyze("demos/ateles_000003.jpeg")
 > L37: > **Pose backend prerequisite:** `PrimateFace()` runs face detection (`RF-DETR-M`) + 68-point landmarks (`HRNetV2-W
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KordingLab/PrimateFace 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-09 17 → 2026-12-10 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4601a3e61488` · [字段定义](../../DATASET.md)*

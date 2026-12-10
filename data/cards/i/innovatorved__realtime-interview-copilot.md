@@ -1,6 +1,6 @@
 # innovatorved/realtime-interview-copilot
 
-⭐ 143 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/innovatorved/realtime-interview-copilot) · [官网](https://vedgupta.in/projects/realtime-interview-copilot-desktop/) · 个人维护
+⭐ 145 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/innovatorved/realtime-interview-copilot) · [官网](https://vedgupta.in/projects/realtime-interview-copilot-desktop/) · 个人维护
 
 **面试实时 AI 助手桌面应用：转录系统音频并自动生成回答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "innovatorved/realtime-interview-copilot 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 131 --> 144
-    line [134, 132, 137, 138, 139, 142, 143, 143]
+    title "innovatorved/realtime-interview-copilot 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 131 --> 146
+    line [132, 137, 138, 139, 142, 143, 145]
 ```
 
-2026-11-02 134 → 2026-12-09 143（+9）
+2026-11-06 132 → 2026-12-10 145（+13）
 
 
 ---

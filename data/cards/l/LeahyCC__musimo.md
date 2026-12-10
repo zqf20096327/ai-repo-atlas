@@ -1,6 +1,6 @@
 # LeahyCC/musimo
 
-⭐ 196 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
+⭐ 200 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
 
 **自托管音乐库：管理自有曲库并下载、播放**
 
@@ -39,6 +39,18 @@
 
 > L5: A music app for the collection you own. It runs on your own computer and plays in any browser, on your desktop or yo
 > L72: Octive, a small pet on the player, builds a queue from your library: "an hour of 90s rock", "songs I haven't played
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LeahyCC/musimo 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 195 --> 201
+    line [196, 200]
+```
+
+2026-12-09 196 → 2026-12-10 200（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bavarder/Bavarder
 
-⭐ 269 · Python · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Bavarder/Bavarder) · [官网](https://bavarder.github.io/) · 组织维护
+⭐ 269 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Bavarder/Bavarder) · [官网](https://bavarder.github.io/) · 组织维护
 
 **GNOME/Linux 桌面 AI 聊天应用，本地优先**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Bavarder/Bavarder 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 267 --> 270
     line [268, 269, 269]
 ```
 
-2026-11-10 268 → 2026-12-09 269（+1）
+2026-11-11 268 → 2026-12-10 269（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheEterna/api2mcp4j
 
-⭐ 114 · Java · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/TheEterna/api2mcp4j) · [官网](https://theeterna.github.io/server2mcp-docs/) · 个人维护 · 中文 README
+⭐ 115 · Java · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/TheEterna/api2mcp4j) · [官网](https://theeterna.github.io/server2mcp-docs/) · 个人维护 · 中文 README
 
 **给 Spring Boot 开发者：零改动把现有 REST 控制器暴露为 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheEterna/api2mcp4j 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 113 --> 115
-    line [114, 114]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 113 --> 116
+    line [114, 115]
 ```
 
-2026-11-10 114 → 2026-12-09 114（+0）
+2026-11-11 114 → 2026-12-10 115（+1）
 
 
 ---

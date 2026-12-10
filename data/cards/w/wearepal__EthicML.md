@@ -1,6 +1,6 @@
 # wearepal/EthicML
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/wearepal/EthicML) · [官网](https://wearepal.ai/EthicML/) · 组织维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/wearepal/EthicML) · [官网](https://wearepal.ai/EthicML/) · 组织维护
 
 **算法公平性评估与研究工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wearepal/EthicML 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

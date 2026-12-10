@@ -1,6 +1,6 @@
 # lemconn/openlynx
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护
 
 **自托管 LLM/MCP 网关：让模型客户端接入任意上游提供商**
 
@@ -39,6 +39,18 @@
 
 > L5: OpenLynx is a self-hosted LLM and MCP gateway for developers. One executable serves your model clients and tools on 
 > L30: Start with `openlynx --config gateway.yaml`. Point an LLM client at `http://127.0.0.1:19530/v1` and select `my-chat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lemconn/openlynx 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 199 --> 201
+    line [200, 200]
+```
+
+2026-12-09 200 → 2026-12-10 200（+0）
 
 
 ---

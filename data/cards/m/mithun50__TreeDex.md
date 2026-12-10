@@ -1,6 +1,6 @@
 # mithun50/TreeDex
 
-⭐ 44 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/mithun50/TreeDex) · [官网](https://mithun50.github.io/TreeDex/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/mithun50/TreeDex) · [官网](https://mithun50.github.io/TreeDex/) · 个人维护
 
 **无向量的树结构文档 RAG 框架，支持任意 LLM 接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mithun50/TreeDex 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-11-10 43 → 2026-12-09 44（+1）
+2026-11-11 43 → 2026-12-10 45（+2）
 
 
 ---

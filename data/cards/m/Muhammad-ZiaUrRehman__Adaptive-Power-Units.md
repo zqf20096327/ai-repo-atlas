@@ -1,6 +1,6 @@
 # Muhammad-ZiaUrRehman/Adaptive-Power-Units
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Muhammad-ZiaUrRehman/Adaptive-Power-Units) · 个人维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Muhammad-ZiaUrRehman/Adaptive-Power-Units) · 个人维护
 
 **为图像分类研究者提供可学习激活函数 APU 的 PyTorch 实现**
 
@@ -40,6 +40,18 @@
 > L3: Adaptive Power Units (APUs) are activation functions that learn their own shape. Each input generates its own expone
 > L11: This repository contains the full implementation, the complete experiment record and the analysis behind the paper.
 > L44: |Training runs|189 fits, 37,800 epochs, about 35 GPU hours on an NVIDIA RTX 5070; no run diverged|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Muhammad-ZiaUrRehman/Adaptive-Power-Units 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 25
+    line [22, 24]
+```
+
+2026-12-09 22 → 2026-12-10 24（+2）
 
 
 ---

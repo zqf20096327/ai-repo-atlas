@@ -1,6 +1,6 @@
 # FareedKhan-dev/all-rl-algorithms
 
-⭐ 2,008 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-rl-algorithms) · 个人维护
+⭐ 2,010 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-rl-algorithms) · 个人维护
 
 **强化学习算法的教学性 Notebook 实现集合（19 个算法）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/all-rl-algorithms 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2002 --> 2009
-    line [2003, 2004, 2005, 2004, 2006, 2005, 2006, 2008]
+    title "FareedKhan-dev/all-rl-algorithms 星数(近 9 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2002 --> 2011
+    line [2003, 2004, 2005, 2004, 2006, 2005, 2006, 2008, 2010]
 ```
 
-2026-11-16 2,003 → 2026-12-09 2,008（+5）
+2026-11-16 2,003 → 2026-12-10 2,010（+7）
 
 
 ---

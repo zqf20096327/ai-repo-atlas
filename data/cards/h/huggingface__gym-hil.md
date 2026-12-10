@@ -1,6 +1,6 @@
 # huggingface/gym-hil
 
-⭐ 241 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/gym-hil) · 组织维护
+⭐ 242 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/gym-hil) · 组织维护
 
 **人在回路强化学习的 gymnasium 环境套件，兼容 LeRobot**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/gym-hil 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 236 --> 242
-    line [237, 239, 240, 241, 241]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 236 --> 243
+    line [237, 239, 240, 241, 242]
 ```
 
-2026-11-10 237 → 2026-12-09 241（+4）
+2026-11-11 237 → 2026-12-10 242（+5）
 
 
 ---

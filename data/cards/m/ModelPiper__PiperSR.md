@@ -46,12 +46,12 @@ PiperSR 是为 Apple Neural Engine 从头设计的单图像 2x 超分辨率模�
 ```mermaid
 xychart-beta
     title "ModelPiper/PiperSR 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

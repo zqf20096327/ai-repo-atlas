@@ -1,6 +1,6 @@
 # SAP-samples/sap-rpt-1-oss
 
-⭐ 197 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/SAP-samples/sap-rpt-1-oss) · 组织维护
+⭐ 198 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/SAP-samples/sap-rpt-1-oss) · 组织维护
 
 **表格上下文学习模型 sap-rpt-1-oss 的推理实现**
 
@@ -46,12 +46,12 @@ SAP 发布的深度学习模型实现，即论文 ConTextTab: A Semantics-Aware 
 ```mermaid
 xychart-beta
     title "SAP-samples/sap-rpt-1-oss 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 192 --> 198
-    line [193, 194, 195, 196, 197, 197]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 192 --> 199
+    line [193, 194, 195, 196, 197, 198]
 ```
 
-2026-11-10 193 → 2026-12-09 197（+4）
+2026-11-11 193 → 2026-12-10 198（+5）
 
 
 ---

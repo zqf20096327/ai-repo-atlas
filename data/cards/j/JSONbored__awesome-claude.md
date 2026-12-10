@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 309 · MDX · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 309 · MDX · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 工作流资产的策展目录与注册表：收录并分发 agent/MCP/技能等资源**
 
@@ -47,12 +47,12 @@ HeyClaude 是一个文件化、人工审核的 Claude 资产目录兼注册表�
 ```mermaid
 xychart-beta
     title "JSONbored/awesome-claude 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 307 --> 311
     line [309, 310, 309, 310, 309, 308, 309, 309]
 ```
 
-2026-11-10 309 → 2026-12-09 309（+0）
+2026-11-11 309 → 2026-12-10 309（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # whoisqwerz/pocket_disasm
 
-⭐ 43 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/whoisqwerz/pocket_disasm) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/whoisqwerz/pocket_disasm) · 个人维护
 
 **多会话 IDALib MCP 路由器：编码 agent 并行逆向分析多个二进制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whoisqwerz/pocket_disasm 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 43, 43]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 41 --> 45
+    line [43, 44, 43, 42]
 ```
 
-2026-11-10 43 → 2026-12-09 43（+0）
+2026-11-11 43 → 2026-12-10 42（-1）
 
 
 ---

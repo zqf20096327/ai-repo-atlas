@@ -1,6 +1,6 @@
 # mansur54321/KSTU-AI
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/mansur54321/KSTU-AI) · 个人维护
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/mansur54321/KSTU-AI) · 个人维护
 
 **哈萨克高校在线测试的 Chrome 扩展，用 Gemini API 答题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mansur54321/KSTU-AI 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-04 10 → 2026-12-09 10（+0）
+2026-12-04 10 → 2026-12-10 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # knoxiboy/DoubtDesk
 
-⭐ 97 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/knoxiboy/DoubtDesk) · [官网](https://doubt-desk-knox.vercel.app/) · 组织维护
+⭐ 96 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/knoxiboy/DoubtDesk) · [官网](https://doubt-desk-knox.vercel.app/) · 组织维护
 
 **学生匿名提问、AI 即时解答的虚拟课堂问答平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "knoxiboy/DoubtDesk 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 96 --> 99
-    line [98, 97, 98, 97, 97]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 95 --> 99
+    line [98, 97, 98, 97, 96]
 ```
 
-2026-11-10 98 → 2026-12-09 97（-1）
+2026-11-11 98 → 2026-12-10 96（-2）
 
 
 ---

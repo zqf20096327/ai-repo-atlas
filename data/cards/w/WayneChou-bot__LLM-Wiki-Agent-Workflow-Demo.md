@@ -1,6 +1,6 @@
 # WayneChou-bot/LLM-Wiki-Agent-Workflow-Demo
 
-⭐ 18 · HTML · MIT · 推送 2026-08-13 · [GitHub](https://github.com/WayneChou-bot/LLM-Wiki-Agent-Workflow-Demo) · [官网](https://llm-wiki-agent-workflow-demo.vercel.app) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-08-13 · [GitHub](https://github.com/WayneChou-bot/LLM-Wiki-Agent-Workflow-Demo) · [官网](https://llm-wiki-agent-workflow-demo.vercel.app) · 个人维护 · 中文 README
 
 **多 Agent 编译原始资料为持久 Markdown 维基的演示应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WayneChou-bot/LLM-Wiki-Agent-Workflow-Demo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sesori-ai/sesori_apps_monorepo
 
-⭐ 147 · Dart · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
+⭐ 147 · Dart · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
 **在手机上远程监控与操控本地 AI 编码代理的应用**
 
@@ -45,13 +45,13 @@ Sesori 由两部分组成：手机端应用（iOS/Android）与运行在本机�
 
 ```mermaid
 xychart-beta
-    title "sesori-ai/sesori_apps_monorepo 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09"]
+    title "sesori-ai/sesori_apps_monorepo 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 140 --> 148
-    line [141, 142, 143, 144, 145, 146, 147]
+    line [141, 142, 143, 144, 145, 146, 147, 147]
 ```
 
-2026-11-10 141 → 2026-12-09 147（+6）
+2026-11-11 141 → 2026-12-10 147（+6）
 
 
 ---

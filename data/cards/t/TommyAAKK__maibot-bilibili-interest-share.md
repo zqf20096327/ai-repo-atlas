@@ -1,6 +1,6 @@
 # TommyAAKK/maibot-bilibili-interest-share
 
-⭐ 3 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/TommyAAKK/maibot-bilibili-interest-share) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **MaiBot 插件：定时刷B站并按群友兴趣用LLM生成人设口吻分享**
 
@@ -11,7 +11,7 @@ MaiBot 框架的插件，定时抓取 B 站视频（关键词搜索/热门/排�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

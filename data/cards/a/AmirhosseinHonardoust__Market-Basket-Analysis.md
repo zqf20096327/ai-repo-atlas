@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Market-Basket-Analysis
 
-⭐ 34 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/AmirhosseinHonardoust/Market-Basket-Analysis) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/AmirhosseinHonardoust/Market-Basket-Analysis) · 个人维护
 
 **Python 购物篮分析项目：挖掘频繁项集与关联规则**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Market-Basket-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 33（-1）
 
 
 ---

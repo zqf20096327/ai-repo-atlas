@@ -1,6 +1,6 @@
 # entropy-cloud/nop-chaos-flux
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/entropy-cloud/nop-chaos-flux) · 组织维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/entropy-cloud/nop-chaos-flux) · 组织维护 · 中文 README
 
 **Schema 驱动的低代码渲染与运行时框架，面向平台团队**
 
@@ -45,12 +45,12 @@ NOP Chaos Flux 是一个基于七原语（Template/ScopeRef/Value/Resource/React
 ```mermaid
 xychart-beta
     title "entropy-cloud/nop-chaos-flux 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 42（+1）
 
 
 ---

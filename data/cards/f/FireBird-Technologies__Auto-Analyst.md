@@ -1,6 +1,6 @@
 # FireBird-Technologies/Auto-Analyst
 
-⭐ 712 · TypeScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/FireBird-Technologies/Auto-Analyst) · [官网](https://www.autoanalyst.ai) · 组织维护
+⭐ 713 · TypeScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/FireBird-Technologies/Auto-Analyst) · [官网](https://www.autoanalyst.ai) · 组织维护
 
 **开源 AI 数据科学平台：对话式完成清洗、分析与可视化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FireBird-Technologies/Auto-Analyst 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 708 --> 713
-    line [709, 710, 711, 710, 711, 712, 712]
+    title "FireBird-Technologies/Auto-Analyst 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 709 --> 714
+    line [710, 711, 710, 711, 712, 713]
 ```
 
-2026-11-10 709 → 2026-12-09 712（+3）
+2026-11-11 710 → 2026-12-10 713（+3）
 
 
 ---

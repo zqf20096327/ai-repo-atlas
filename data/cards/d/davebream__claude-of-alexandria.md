@@ -1,6 +1,6 @@
 # davebream/claude-of-alexandria
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/davebream/claude-of-alexandria) · [官网](https://github.com/davebream/claude-of-alexandria) · 个人维护
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/davebream/claude-of-alexandria) · [官网](https://github.com/davebream/claude-of-alexandria) · 个人维护
 
 **面向圣经研究的 Claude Code 技能插件：产出严谨解经分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davebream/claude-of-alexandria 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-09 11（+1）
+2026-11-23 10 → 2026-12-10 11（+1）
 
 
 ---

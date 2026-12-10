@@ -44,12 +44,12 @@ Web 前端模板，使用 Vercel AI SDK 与 AI Elements 构建 Agent Client Prot
 ```mermaid
 xychart-beta
     title "mcpc-tech/ai-elements-remix-template 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 66 → 2026-12-10 67（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TOMOSIA-VIETNAM/open-pr
 
-⭐ 46 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TOMOSIA-VIETNAM/open-pr) · [官网](https://open-pr.vercel.app) · 组织维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/TOMOSIA-VIETNAM/open-pr) · [官网](https://open-pr.vercel.app) · 组织维护 · 中文 README
 
 **给开发者提供在 PR 上直接运行的 AI 代码审查插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TOMOSIA-VIETNAM/open-pr 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-10 45 → 2026-12-09 46（+1）
+2026-11-11 45 → 2026-12-10 46（+1）
 
 
 ---

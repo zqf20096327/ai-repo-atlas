@@ -40,6 +40,18 @@
 > L7: GEO 智能体团队使用 CrewAI 自动执行 AI 驱动的网页内容审核。输入一个 URL，系统即可访问网页、提取标题、使用搭载 Google 搜索工具的 Gemini 生成并总结相关查询、通过 Bright Data 搜索引擎 A
 > L11: `ai-content-optimization-agent` 团队由六个 AI 智能体组成，每个智能体都有独特的角色、目标和工具。这些智能体协同完成 `config/tasks.yaml` 中定义的一系列任务，利用各自的综合能力
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bright-cn/geo-ai-agent 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `aae29a4cb280` · [字段定义](../../DATASET.md)*

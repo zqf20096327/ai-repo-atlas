@@ -1,6 +1,6 @@
 # PerryLink/dsh-fast
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-fast) · [官网](https://www.npmjs.com/package/dsh-fast) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-fast) · [官网](https://www.npmjs.com/package/dsh-fast) · 个人维护 · 中文 README
 
 **DeepSeek Harness 会话性能诊断插件：拆解延迟与缓存命中**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-fast 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-10"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

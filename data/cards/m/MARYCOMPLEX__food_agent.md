@@ -1,6 +1,6 @@
 # MARYCOMPLEX/food_agent
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MARYCOMPLEX/food_agent) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MARYCOMPLEX/food_agent) · 个人维护 · 中文 README
 
 **面向餐饮决策的评论取证与商户核验调研 Agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MARYCOMPLEX/food_agent 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-02", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-12-02 12 → 2026-12-09 12（+0）
+2026-12-02 12 → 2026-12-10 11（-1）
 
 
 ---

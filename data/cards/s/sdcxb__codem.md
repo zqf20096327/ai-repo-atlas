@@ -1,6 +1,6 @@
 # sdcxb/codem
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 编程工作台，Agent 循环可视化可审查**
 
@@ -41,6 +41,18 @@
 > L5:  Windows 桌面 AI 编程工作台
 > L31: Codem 不是把终端输出套进一个聊天窗口。它把 Agent 循环做成可以看见、可以介入、可以复查的桌面工作台：
 > L108: - 模型供应商：MiMo、OpenAI、Anthropic、DeepSeek、Moonshot、Gemini、Ollama、自定义 OpenAI 兼容接口；支持多套 Provider 配置、模型下拉切换、方案面板。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sdcxb/codem 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-09 11 → 2026-12-10 11（+0）
 
 
 ---

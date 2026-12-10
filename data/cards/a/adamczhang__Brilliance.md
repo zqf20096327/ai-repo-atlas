@@ -1,6 +1,6 @@
 # adamczhang/Brilliance
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](brilliance.azhang.me) · 个人维护
+⭐ 27 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
 
 **AMD R9700 显卡的 Windows 原生 LLM 推理服务器**
 
@@ -40,6 +40,18 @@ Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向
 > L5: A native Windows 11 build of Radiance, the C++/HIP LLM
 > L109: - **Brilliance is an API server.** Start it on a model, then point an app or agent at
 > L139: |AMD Radeon AI PRO R9700 (`gfx1201`, 32 GB)|The card it is built for and tested on (Supported models)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adamczhang/Brilliance 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 28
+    line [22, 27]
+```
+
+2026-12-09 22 → 2026-12-10 27（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DoubangoTelecom/compv
 
-⭐ 214 · C++ · GPL-3.0 · 推送 2026-09-20 · [GitHub](https://github.com/DoubangoTelecom/compv) · [官网](https://doubango.org) · 组织维护
+⭐ 214 · C++ · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/DoubangoTelecom/compv) · [官网](https://doubango.org) · 组织维护
 
 **面向 ARM/x86 的高性能计算机视觉库（Doubango R&D 项目）**
 
@@ -43,12 +43,12 @@ Doubango Telecom 的研究与开发计算机视觉库，面向 ARM 与 x86 设�
 ```mermaid
 xychart-beta
     title "DoubangoTelecom/compv 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-02", "2026-12-10"]
     y-axis "stars" 211 --> 215
     line [212, 213, 214, 214]
 ```
 
-2026-11-10 212 → 2026-12-09 214（+2）
+2026-11-11 212 → 2026-12-10 214（+2）
 
 
 ---

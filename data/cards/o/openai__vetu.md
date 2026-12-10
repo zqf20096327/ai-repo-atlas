@@ -1,6 +1,6 @@
 # openai/vetu
 
-⭐ 316 · Go · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/openai/vetu) · 组织维护
+⭐ 319 · Go · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/openai/vetu) · 组织维护
 
 **Linux 主机上易用的临时 Linux 虚拟机创建与运行工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/vetu 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 311 --> 317
-    line [312, 313, 314, 315, 316]
+    title "openai/vetu 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 311 --> 320
+    line [312, 313, 314, 315, 316, 319]
 ```
 
-2026-11-10 312 → 2026-12-09 316（+4）
+2026-11-11 312 → 2026-12-10 319（+7）
 
 
 ---

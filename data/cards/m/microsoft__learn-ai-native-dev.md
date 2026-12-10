@@ -1,6 +1,6 @@
 # microsoft/learn-ai-native-dev
 
-⭐ 21 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/microsoft/learn-ai-native-dev) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/microsoft/learn-ai-native-dev) · 组织维护
 
 **微软的 agentic coding 实践课程站：学 AI 原生开发直觉**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/learn-ai-native-dev 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-09"]
+    title "microsoft/learn-ai-native-dev 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    line [21, 22]
 ```
 
-2026-11-08 22 → 2026-12-09 21（-1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

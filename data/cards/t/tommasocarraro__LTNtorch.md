@@ -45,12 +45,12 @@ LTNtorch 是逻辑张量网络（LTN）的 PyTorch 实现。LTN 是神经-符号
 ```mermaid
 xychart-beta
     title "tommasocarraro/LTNtorch 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 163 --> 165
     line [164, 164]
 ```
 
-2026-11-10 164 → 2026-12-09 164（+0）
+2026-11-11 164 → 2026-12-10 164（+0）
 
 
 ---

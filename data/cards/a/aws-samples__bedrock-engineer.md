@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/bedrock-engineer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 485 --> 488
-    line [486, 487, 487]
+    title "aws-samples/bedrock-engineer 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 486 --> 488
+    line [487, 487]
 ```
 
-2026-11-10 486 → 2026-12-09 487（+1）
+2026-11-11 487 → 2026-12-10 487（+0）
 
 
 ---

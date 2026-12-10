@@ -1,6 +1,6 @@
 # SidhuK/WardenApp
 
-⭐ 349 · Swift · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/SidhuK/WardenApp) · [官网](https://karatsidhu.gumroad.com/l/warden) · 个人维护
+⭐ 350 · Swift · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/SidhuK/WardenApp) · [官网](https://karatsidhu.gumroad.com/l/warden) · 个人维护
 
 **macOS 原生 AI 聊天客户端：多模型对话、本地模型与隐私优先**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SidhuK/WardenApp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 345 --> 350
-    line [346, 347, 348, 349]
+    title "SidhuK/WardenApp 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 345 --> 351
+    line [346, 347, 348, 349, 350]
 ```
 
-2026-11-10 346 → 2026-12-09 349（+3）
+2026-11-11 346 → 2026-12-10 350（+4）
 
 
 ---

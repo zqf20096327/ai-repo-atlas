@@ -1,6 +1,6 @@
 # Lightning-Learning-Studios/yochai-kg
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Lightning-Learning-Studios/yochai-kg) · [官网](https://yochai.lightningstudios.ai/open-kg) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lightning-Learning-Studios/yochai-kg) · [官网](https://yochai.lightningstudios.ai/open-kg) · 组织维护
 
 **犹太文本传统知识图谱的只读 MCP 网关，供 AI agent 查询**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lightning-Learning-Studios/yochai-kg 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "Lightning-Learning-Studios/yochai-kg 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 17（+2）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

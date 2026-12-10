@@ -1,6 +1,6 @@
 # Vocaler-AI/music-skills
 
-⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Vocaler-AI/music-skills) · [官网](https://skills.vocaler.ai) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vocaler-AI/music-skills) · [官网](https://skills.vocaler.ai) · 组织维护
 
 **为音乐创作者提供可在各 agent 中运行的音乐 AI 技能集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vocaler-AI/music-skills 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1 --> 25
-    line [3, 4, 8, 12, 16, 19, 21, 22, 23]
+    title "Vocaler-AI/music-skills 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 30
+    line [3, 4, 8, 12, 16, 19, 21, 22, 23, 28]
 ```
 
-2026-11-19 3 → 2026-12-09 23（+20）
+2026-11-19 3 → 2026-12-10 28（+25）
 
 
 ---

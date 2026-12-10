@@ -1,6 +1,6 @@
 # dontpayfull/AInotate
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/dontpayfull/AInotate) · [官网](https://www.dontpayfull.com/labs/ainotate/) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dontpayfull/AInotate) · [官网](https://www.dontpayfull.com/labs/ainotate/) · 组织维护
 
 **给 AI agent 用的截图标注工具：把操作步骤画在图上**
 
@@ -47,12 +47,12 @@ MCP 服务器 + CLI + Python 库三种形态，供 agent 或人直接生成带�
 ```mermaid
 xychart-beta
     title "dontpayfull/AInotate 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-07", "2026-12-10"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-11-10 9 → 2026-12-09 11（+2）
+2026-11-11 9 → 2026-12-10 11（+2）
 
 
 ---

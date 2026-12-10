@@ -1,6 +1,6 @@
 # kennethlaw325/awesome-llm-knowledge-systems
 
-⭐ 97 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) · 个人维护 · 中文 README
+⭐ 98 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) · 个人维护 · 中文 README
 
 **面向工程师的 LLM 知识工程统一指南（14 章，含 RAG/记忆/技能等）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kennethlaw325/awesome-llm-knowledge-systems 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 95 --> 99
+    line [96, 97, 98]
 ```
 
-2026-11-10 96 → 2026-12-09 97（+1）
+2026-11-11 96 → 2026-12-10 98（+2）
 
 
 ---

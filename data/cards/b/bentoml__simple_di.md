@@ -1,6 +1,6 @@
 # bentoml/simple_di
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/bentoml/simple_di) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/simple_di) · 组织维护
 
 **Python 严格类型依赖注入库，供 BentoML 等项目使用**
 
@@ -43,12 +43,12 @@ simple_di 是一个简单的、带严格类型标注（PEP 类型注解）的 Py
 ```mermaid
 xychart-beta
     title "bentoml/simple_di 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

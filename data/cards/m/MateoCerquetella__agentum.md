@@ -1,6 +1,6 @@
 # MateoCerquetella/agentum
 
-⭐ 10 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MateoCerquetella/agentum) · [官网](https://agentum.sh) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MateoCerquetella/agentum) · [官网](https://agentum.sh) · 个人维护
 
 **自托管邮件/日历/笔记与编码代理的统一管理应用**
 
@@ -41,6 +41,18 @@
 > L6: side: a private **Personal** space with an assistant that runs on your own model, and an **Agents**
 > L30: - Threads for **Claude Code, Codex, OpenCode and Cursor** on any machine running `agentd`. Watch
 > L68: - **`agentum`**, the hub: one binary with the web app embedded. It keeps your data in SQLite.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MateoCerquetella/agentum 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

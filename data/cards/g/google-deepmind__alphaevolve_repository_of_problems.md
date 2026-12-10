@@ -1,6 +1,6 @@
 # google-deepmind/alphaevolve_repository_of_problems
 
-⭐ 245 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · 组织维护
+⭐ 246 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · 组织维护
 
 **AlphaEvolve 论文配套的 67 个数学问题仓库（网页+Colab 笔记本）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/alphaevolve_repository_of_problems 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 239 --> 246
-    line [240, 241, 243, 244, 245, 245]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 239 --> 247
+    line [240, 241, 243, 244, 245, 246]
 ```
 
-2026-11-10 240 → 2026-12-09 245（+5）
+2026-11-11 240 → 2026-12-10 246（+6）
 
 
 ---

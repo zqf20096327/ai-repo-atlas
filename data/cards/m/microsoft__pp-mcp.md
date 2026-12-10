@@ -1,6 +1,6 @@
 # microsoft/pp-mcp
 
-⭐ 60 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/pp-mcp) · [官网](https://aka.ms/pp-mcp) · 组织维护
+⭐ 60 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/pp-mcp) · [官网](https://aka.ms/pp-mcp) · 组织维护
 
 **微软 Power Platform 的 MCP 实验与示例集合**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/pp-mcp 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 59 --> 62
     line [61, 60, 60]
 ```
 
-2026-11-08 61 → 2026-12-09 60（-1）
+2026-11-11 61 → 2026-12-10 60（-1）
 
 
 ---

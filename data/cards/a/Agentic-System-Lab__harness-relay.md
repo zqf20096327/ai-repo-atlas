@@ -1,6 +1,6 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 个人维护
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 个人维护
 
 **本地任务助手：编排 12 种编码 agent CLI 组队协作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agentic-System-Lab/harness-relay 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 22 --> 59
-    line [25, 27, 31, 33, 35, 38, 41, 42, 43, 47, 48, 52, 53, 56]
+    title "Agentic-System-Lab/harness-relay 星数(近 15 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 22 --> 60
+    line [25, 27, 31, 33, 35, 38, 41, 42, 43, 47, 48, 52, 53, 56, 57]
 ```
 
-2026-11-12 25 → 2026-12-09 56（+31）
+2026-11-12 25 → 2026-12-10 57（+32）
 
 
 ---

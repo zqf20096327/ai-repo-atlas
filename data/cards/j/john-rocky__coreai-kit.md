@@ -1,6 +1,6 @@
 # john-rocky/coreai-kit
 
-⭐ 126 · Swift · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护
+⭐ 127 · Swift · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护
 
 **在 iPhone/Mac 上运行 Apple Core AI 模型的 Swift SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/coreai-kit 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10"]
     y-axis "stars" 124 --> 128
-    line [126, 127, 126, 125, 126, 126]
+    line [126, 127, 126, 125, 126, 127]
 ```
 
-2026-11-10 126 → 2026-12-09 126（+0）
+2026-11-11 126 → 2026-12-10 127（+1）
 
 
 ---

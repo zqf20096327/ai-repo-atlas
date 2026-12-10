@@ -1,6 +1,6 @@
 # kristopolous/dyva
 
-⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kristopolous/dyva) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kristopolous/dyva) · [官网](https://9ol.es/11434) · 个人维护
 
 **路由到公网开放 AI 服务器的动态代理，统一接口调用**
 
@@ -47,12 +47,12 @@ Dyva 是一个动态代理，通过安全搜索引擎（Shodan、ZoomEye 等）�
 ```mermaid
 xychart-beta
     title "kristopolous/dyva 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-10"]
     y-axis "stars" 31 --> 37
     line [32, 33, 34, 36, 36]
 ```
 
-2026-11-10 32 → 2026-12-09 36（+4）
+2026-11-11 32 → 2026-12-10 36（+4）
 
 
 ---

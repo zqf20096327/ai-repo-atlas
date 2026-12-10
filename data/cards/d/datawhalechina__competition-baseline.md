@@ -1,6 +1,6 @@
 # datawhalechina/competition-baseline
 
-⭐ 4,779 · Jupyter Notebook · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/datawhalechina/competition-baseline) · [官网](http://coggle.club/) · 组织维护 · 中文 README
+⭐ 4,777 · Jupyter Notebook · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/datawhalechina/competition-baseline) · [官网](http://coggle.club/) · 组织维护 · 中文 README
 
 **数据竞赛 baseline 方案合集：面向竞赛初学者整理代码与思路**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datawhalechina/competition-baseline 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 4778 --> 4783
-    line [4780, 4782, 4781, 4782, 4779, 4780, 4781, 4782, 4780, 4779]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4776 --> 4783
+    line [4782, 4781, 4782, 4779, 4780, 4781, 4782, 4780, 4779, 4777]
 ```
 
-2026-11-10 4,780 → 2026-12-09 4,779（-1）
+2026-11-11 4,782 → 2026-12-10 4,777（-5）
 
 
 ---

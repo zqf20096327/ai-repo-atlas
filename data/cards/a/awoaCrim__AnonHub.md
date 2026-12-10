@@ -1,6 +1,6 @@
 # awoaCrim/AnonHub
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：角色扮演+群聊 Bot 一体化**
 
@@ -40,6 +40,18 @@
 > L14: AnonHub 是一个开源、可自行部署的个人 AI 助手。它有设定好的角色和长期记忆，也有一台属于自己的电脑。你在网页或手机上和它聊天，它可以替你查资料、处理文件、整理邮件和日程，或按计划执行任务；无论做什么，它说话都保持你为它设
 > L71: |QQ|通过 NapCat 接入（OneBot 11 反向 WebSocket）|
 > L102: |`core`|内核：消息准入、各会话的运行时、提示词、回复工具和模型注册|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awoaCrim/AnonHub 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-09 5 → 2026-12-10 10（+5）
 
 
 ---

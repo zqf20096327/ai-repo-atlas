@@ -45,12 +45,12 @@ Justin DuJardin 的研究项目，聚合一份报告（markdown 单文件构建�
 ```mermaid
 xychart-beta
     title "justindujardin/hillspace 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

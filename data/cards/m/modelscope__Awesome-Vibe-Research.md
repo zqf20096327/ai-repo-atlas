@@ -1,6 +1,6 @@
 # modelscope/Awesome-Vibe-Research
 
-⭐ 484 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
+⭐ 485 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
 
 **面向 AI 辅助科研的开放共建资源清单仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modelscope/Awesome-Vibe-Research 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 473 --> 485
-    line [474, 475, 476, 478, 479, 481, 482, 483, 484]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 474 --> 486
+    line [475, 476, 478, 479, 481, 482, 483, 484, 485]
 ```
 
-2026-11-10 474 → 2026-12-09 484（+10）
+2026-11-11 475 → 2026-12-10 485（+10）
 
 
 ---

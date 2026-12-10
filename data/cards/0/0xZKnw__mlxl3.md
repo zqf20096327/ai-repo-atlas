@@ -1,6 +1,6 @@
 # 0xZKnw/mlxl3
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
 
 **在 Apple Silicon 与 Windows GPU 上本地运行 EXL3 模型的桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xZKnw/mlxl3 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-09 10（+0）
+2026-12-04 10 → 2026-12-10 10（+0）
 
 
 ---

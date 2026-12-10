@@ -1,6 +1,6 @@
 # aetox-skills/senior-architect-agent
 
-⭐ 25 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/aetox-skills/senior-architect-agent) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/aetox-skills/senior-architect-agent) · 个人维护
 
 **让 AI agent 执行既有系统架构勘察的技能（skill）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aetox-skills/senior-architect-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 26（+2）
 
 
 ---

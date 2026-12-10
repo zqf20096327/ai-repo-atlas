@@ -1,6 +1,6 @@
 # Willen131/Co-op-Code
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Willen131/Co-op-Code) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Willen131/Co-op-Code) · 个人维护 · 中文 README
 
 **本地优先的编程多智能体桌面工作区，手机经 Tailscale 配对管理**
 
@@ -40,6 +40,18 @@
 > L5: Co-op Code 是一款本地优先的编程多智能体桌面应用。你可以在同一个工作区使用自己配置的 Codex、Claude Code 等智能体，查看会话、代码改动和终端输出。桌面端和 Web 界面默认使用简体中文。
 > L10: - **多智能体支持**。Code 模式统一管理项目、智能体会话、终端和 Git 改动。
 > L92: Co-op Code 基于 T3 Tools Inc. 以 MIT 许可发布的 T3 Code 改造，提供本地优先的简体中文版。项目许可见 LICENSE，上游原始版权声明和 MIT 许可全文见 THIRD-PARTY-NOTIC
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Willen131/Co-op-Code 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

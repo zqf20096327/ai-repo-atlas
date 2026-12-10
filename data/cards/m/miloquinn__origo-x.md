@@ -1,6 +1,6 @@
 # miloquinn/origo-x
 
-⭐ 283 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
+⭐ 285 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
 
 **跨平台电子书阅读器，提供本地排版阅读与 AI 阅读辅助**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "miloquinn/origo-x 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 279 --> 284
-    line [280, 281, 282, 283]
+    title "miloquinn/origo-x 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 279 --> 286
+    line [280, 281, 282, 283, 285]
 ```
 
-2026-12-05 280 → 2026-12-09 283（+3）
+2026-12-05 280 → 2026-12-10 285（+5）
 
 
 ---

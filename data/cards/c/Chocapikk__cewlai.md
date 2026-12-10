@@ -1,6 +1,6 @@
 # Chocapikk/cewlai
 
-⭐ 15 · Go · MIT · 推送 2026-10-15 · [GitHub](https://github.com/Chocapikk/cewlai) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Chocapikk/cewlai) · 个人维护
 
 **AI 增强的渗透测试字典生成与目标侦察 Go 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Chocapikk/cewlai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # fangqian616/consensus-pipeline
 
-⭐ 119 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/fangqian616/consensus-pipeline) · [官网](https://consensus-pipeline.streamlit.app/) · 个人维护 · 中文 README
+⭐ 120 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/fangqian616/consensus-pipeline) · [官网](https://consensus-pipeline.streamlit.app/) · 个人维护 · 中文 README
 
 **学术文献综述的多智能体辩论管线，逐条核验引用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fangqian616/consensus-pipeline 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09"]
+    title "fangqian616/consensus-pipeline 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-10"]
     y-axis "stars" 117 --> 122
-    line [121, 120, 121, 118, 119, 119]
+    line [120, 121, 118, 119, 120]
 ```
 
-2026-11-10 121 → 2026-12-09 119（-2）
+2026-11-11 120 → 2026-12-10 120（+0）
 
 
 ---

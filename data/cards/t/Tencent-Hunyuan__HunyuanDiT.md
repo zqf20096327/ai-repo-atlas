@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanDiT
 
-⭐ 4,292 · Jupyter Notebook · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanDiT) · [官网](https://dit.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ 4,290 · Jupyter Notebook · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanDiT) · [官网](https://dit.hunyuan.tencent.com/) · 组织维护 · 中文 README
 
 **腾讯开源的中英双语文生图扩散 Transformer 模型及训练推理代码**
 
@@ -46,12 +46,12 @@ Hunyuan-DiT 仓库提供 PyTorch 模型定义、预训练权重与推理/采样�
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HunyuanDiT 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 4288 --> 4294
-    line [4289, 4290, 4289, 4290, 4292, 4293, 4291, 4292, 4292]
+    line [4289, 4290, 4289, 4290, 4292, 4293, 4291, 4292, 4290]
 ```
 
-2026-11-10 4,289 → 2026-12-09 4,292（+3）
+2026-11-11 4,289 → 2026-12-10 4,290（+1）
 
 
 ---

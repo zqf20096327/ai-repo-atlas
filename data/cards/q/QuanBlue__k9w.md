@@ -1,6 +1,6 @@
 # QuanBlue/k9w
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
 
 **面向运维的浏览器版 k9s 风格 Kubernetes Web UI**
 
@@ -40,6 +40,18 @@
 > L31: - **Secure by default.** Read-only, shell off, Secret values masked, AI off. Every risky capability is opt-in and e
 > L39: - **AI assistant** (opt-in): investigates with your own permissions, cannot write, and proposes fixes that you conf
 > L117: |AI assistant|**Off**|`--feature-ai`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuanBlue/k9w 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

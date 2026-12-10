@@ -41,6 +41,18 @@
 > L19: - **Automatic failover across providers.** If a model fails before answering, Plan B moves to the next one on your 
 > L20: - **An agent you can trust with your files.** The model proposes, you approve. Every write, edit and command shows 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TomasArancibia1/planb-ia 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1a9615b28313` · [字段定义](../../DATASET.md)*

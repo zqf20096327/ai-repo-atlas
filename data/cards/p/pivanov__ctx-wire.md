@@ -1,6 +1,6 @@
 # pivanov/ctx-wire
 
-⭐ 95 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/pivanov/ctx-wire) · [官网](https://www.ctx-wire.dev/) · 组织维护
+⭐ 95 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pivanov/ctx-wire) · [官网](https://www.ctx-wire.dev/) · 组织维护
 
 **压缩 AI 编程 agent 命令输出的 CLI 工具：省 token、防泄密**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pivanov/ctx-wire 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-10"]
     y-axis "stars" 92 --> 96
     line [94, 93, 94, 95, 95]
 ```
 
-2026-11-10 94 → 2026-12-09 95（+1）
+2026-11-11 94 → 2026-12-10 95（+1）
 
 
 ---

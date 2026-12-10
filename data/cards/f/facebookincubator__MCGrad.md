@@ -1,6 +1,6 @@
 # facebookincubator/MCGrad
 
-⭐ 53 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/facebookincubator/MCGrad) · [官网](https://mcgrad.dev) · 组织维护
+⭐ 53 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/facebookincubator/MCGrad) · [官网](https://mcgrad.dev) · 组织维护
 
 **面向 ML 从业者的多校准库：修正模型在各子群体上的概率校准偏差**
 
@@ -45,12 +45,12 @@ Python 多校准（multicalibration）工具库：在全局校准之外，自动
 ```mermaid
 xychart-beta
     title "facebookincubator/MCGrad 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 53（+1）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

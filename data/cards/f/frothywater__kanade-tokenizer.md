@@ -1,6 +1,6 @@
 # frothywater/kanade-tokenizer
 
-⭐ 120 · Python · 推送 2026-07-18 · [GitHub](https://github.com/frothywater/kanade-tokenizer) · [官网](https://frothywater.github.io/kanade-tokenizer/) · 个人维护
+⭐ 121 · Python · 推送 2026-07-18 · [GitHub](https://github.com/frothywater/kanade-tokenizer) · [官网](https://frothywater.github.io/kanade-tokenizer/) · 个人维护
 
 **面向语音建模的解耦语音 tokenizer，提取紧凑离散 token**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frothywater/kanade-tokenizer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 118 --> 121
-    line [119, 120, 120]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 118 --> 122
+    line [119, 120, 121]
 ```
 
-2026-11-10 119 → 2026-12-09 120（+1）
+2026-11-11 119 → 2026-12-10 121（+2）
 
 
 ---

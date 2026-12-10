@@ -1,6 +1,6 @@
 # bd4sur/Nano
 
-⭐ 299 · C · 推送 2026-12-08 · [GitHub](https://github.com/bd4sur/Nano) · [官网](https://bd4sur.com/Nano/infer/web) · 个人维护 · 中文 README
+⭐ 300 · C · 推送 2026-12-10 · [GitHub](https://github.com/bd4sur/Nano) · [官网](https://bd4sur.com/Nano/infer/web) · 个人维护 · 中文 README
 
 **供个人学习与端侧部署实验的小型Transformer语言模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bd4sur/Nano 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 298 --> 300
-    line [299, 299]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 298 --> 301
+    line [299, 300]
 ```
 
-2026-11-10 299 → 2026-12-09 299（+0）
+2026-11-11 299 → 2026-12-10 300（+1）
 
 
 ---

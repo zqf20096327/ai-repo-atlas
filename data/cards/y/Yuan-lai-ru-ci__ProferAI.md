@@ -1,6 +1,6 @@
 # Yuan-lai-ru-ci/ProferAI
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Yuan-lai-ru-ci/ProferAI) · [官网](https://profer.cn/) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Yuan-lai-ru-ci/ProferAI) · [官网](https://profer.cn/) · 组织维护 · 中文 README
 
 **桌面端通用 AI Agent 应用：本地执行多步骤任务与定时自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yuan-lai-ru-ci/ProferAI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

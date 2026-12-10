@@ -45,12 +45,12 @@ Pinecone 官方发布的 Terraform Provider，使 Terraform 能够以基础设�
 ```mermaid
 xychart-beta
     title "pinecone-io/terraform-provider-pinecone 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

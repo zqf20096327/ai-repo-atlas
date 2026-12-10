@@ -41,6 +41,18 @@
 > L5: ## Can an LLM modify weights of neural network for DT log prediction? (folder)
 > L42: The full lab notebook, with every pass, rejected edit and caveat, is in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yohanesnuwara/MLGeo 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 92 --> 94
+    line [93, 93]
+```
+
+2026-12-09 93 → 2026-12-10 93（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `46ddf7291a2e` · [字段定义](../../DATASET.md)*

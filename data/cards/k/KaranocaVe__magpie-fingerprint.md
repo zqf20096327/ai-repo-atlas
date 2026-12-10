@@ -1,6 +1,6 @@
 # KaranocaVe/magpie-fingerprint
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KaranocaVe/magpie-fingerprint) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KaranocaVe/magpie-fingerprint) · 个人维护 · 中文 README
 
 **Magpie 内的模型指纹诊断插件：排查疑似模型替换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KaranocaVe/magpie-fingerprint 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 6 --> 16
-    line [7, 11, 12, 13, 14, 15, 14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 6 --> 17
+    line [7, 11, 12, 13, 14, 15, 14, 15, 16]
 ```
 
-2026-11-10 7 → 2026-12-09 15（+8）
+2026-11-11 7 → 2026-12-10 16（+9）
 
 
 ---

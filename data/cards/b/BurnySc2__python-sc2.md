@@ -1,6 +1,6 @@
 # BurnySc2/python-sc2
 
-⭐ 642 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/BurnySc2/python-sc2) · 个人维护
+⭐ 640 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/BurnySc2/python-sc2) · 个人维护
 
 **用 Python 3 编写星际争霸 II AI 机器人的客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BurnySc2/python-sc2 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-10"]
     y-axis "stars" 639 --> 643
-    line [641, 640, 641, 642, 642]
+    line [641, 640, 641, 642, 640]
 ```
 
-2026-11-10 641 → 2026-12-09 642（+1）
+2026-11-11 641 → 2026-12-10 640（-1）
 
 
 ---

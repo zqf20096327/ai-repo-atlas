@@ -1,6 +1,6 @@
 # powemetal/projet-d-etudes-milieu-de-travail-firme-a
 
-⭐ 3 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/powemetal/projet-d-etudes-milieu-de-travail-firme-a) · [官网](https://studio-pirouette.vercel.app/) · 组织维护
+⭐ 3 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/powemetal/projet-d-etudes-milieu-de-travail-firme-a) · [官网](https://studio-pirouette.vercel.app/) · 组织维护
 
 **舞蹈学校在线报名与分期支付系统（学生课程项目）**
 
@@ -40,6 +40,18 @@
 > L3: > Dépôt du projet de session du cours **420-946-MA — Projet d'étude sur le milieu de travail** (Collège de Maisonneu
 > L26: |Application web|Next.js 16 (App Router, TypeScript) + Tailwind CSS 4|
 > L28: |Paiements en ligne (versements, rabais multi-enfants)|Stripe : aucun numéro de carte n'est stocké chez nous|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "powemetal/projet-d-etudes-milieu-de-travail-firme-a 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # itouchz/awesome-deep-time-series-representations
 
-⭐ 212 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/itouchz/awesome-deep-time-series-representations) · [官网](https://itouchz.github.io/awesome-deep-time-series-representations/) · 组织维护
+⭐ 213 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/itouchz/awesome-deep-time-series-representations) · [官网](https://itouchz.github.io/awesome-deep-time-series-representations/) · 组织维护
 
 **时序表示学习论文策展清单，配套 ACM CSUR 综述**
 
@@ -45,12 +45,12 @@ KAIST 团队维护的论文清单仓库，配套论文《Universal Time-Series R
 ```mermaid
 xychart-beta
     title "itouchz/awesome-deep-time-series-representations 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 210 --> 214
+    line [211, 212, 213]
 ```
 
-2026-11-10 211 → 2026-12-09 212（+1）
+2026-11-11 211 → 2026-12-10 213（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ertis-research/kafka-ml
 
-⭐ 206 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ertis-research/kafka-ml) · 组织维护
+⭐ 207 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ertis-research/kafka-ml) · 组织维护
 
 **面向 ML 从业者的 Kafka 数据流驱动的 Kubernetes 模型训练推理流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ertis-research/kafka-ml 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 205 --> 207
-    line [206, 206]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 205 --> 208
+    line [206, 207]
 ```
 
-2026-11-10 206 → 2026-12-09 206（+0）
+2026-11-11 206 → 2026-12-10 207（+1）
 
 
 ---

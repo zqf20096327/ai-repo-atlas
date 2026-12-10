@@ -1,6 +1,6 @@
 # raye-deng/open-code-review
 
-⭐ 43 · TypeScript · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/raye-deng/open-code-review) · [官网](https://codes.evallab.ai) · 个人维护
+⭐ 44 · TypeScript · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/raye-deng/open-code-review) · [官网](https://codes.evallab.ai) · 个人维护
 
 **面向 AI 生成代码的开源 CI/CD 质量门禁与代码审查工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raye-deng/open-code-review 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-22", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-22", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 39 --> 45
+    line [40, 41, 42, 43, 44]
 ```
 
-2026-11-10 40 → 2026-12-09 43（+3）
+2026-11-11 40 → 2026-12-10 44（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # surveyjs/surveyjs-wordpress
 
-⭐ 47 · PHP · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
+⭐ 47 · PHP · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
 
 **给 WordPress 站长提供表单/问卷/测验构建，支持 AI 创建表单**
 
@@ -46,12 +46,12 @@ WordPress 插件，用于联系表单、问卷、测验与多页表单，表单�
 ```mermaid
 xychart-beta
     title "surveyjs/surveyjs-wordpress 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-04 47 → 2026-12-09 47（+0）
+2026-12-04 47 → 2026-12-10 47（+0）
 
 
 ---

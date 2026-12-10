@@ -1,6 +1,6 @@
 # linaproai/linapro
 
-⭐ 170 · Go · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/linaproai/linapro) · [官网](https://linapro.ai) · 组织维护 · 中文 README
+⭐ 169 · Go · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/linaproai/linapro) · [官网](https://linapro.ai) · 组织维护 · 中文 README
 
 **面向团队与企业的 AI 原生全栈开发框架**
 
@@ -46,12 +46,12 @@ LinaPro 是一个 AI 原生全栈框架：后端基于 Go（GoFrame），前端�
 ```mermaid
 xychart-beta
     title "linaproai/linapro 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 169 --> 171
-    line [170, 170]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 168 --> 171
+    line [170, 169]
 ```
 
-2026-11-10 170 → 2026-12-09 170（+0）
+2026-11-11 170 → 2026-12-10 169（-1）
 
 
 ---

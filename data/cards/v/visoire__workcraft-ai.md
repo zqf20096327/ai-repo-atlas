@@ -1,6 +1,6 @@
 # visoire/workcraft-ai
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/visoire/workcraft-ai) · [官网](https://github.com/visoire/workcraft-ai#readme) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/visoire/workcraft-ai) · [官网](https://github.com/visoire/workcraft-ai#readme) · 个人维护
 
 **本地优先的 AI 聊天与多 agent 桌面应用，可操作文件与 Craft 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "visoire/workcraft-ai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-12-09 4（+1）
+2026-11-23 3 → 2026-12-10 4（+1）
 
 
 ---

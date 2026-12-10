@@ -1,6 +1,6 @@
 # Clarifai/docs
 
-⭐ 22 · Python · 推送 2026-05-29 · [GitHub](https://github.com/Clarifai/docs) · 组织维护
+⭐ 21 · Python · 推送 2026-05-29 · [GitHub](https://github.com/Clarifai/docs) · 组织维护
 
 **Clarifai 文档站仓库：基于 Docusaurus 构建的静态文档网站**
 
@@ -44,12 +44,12 @@ Clarifai 官方文档仓库，使用 Docusaurus 静态网站生成器构建文�
 ```mermaid
 xychart-beta
     title "Clarifai/docs 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 21（-1）
 
 
 ---

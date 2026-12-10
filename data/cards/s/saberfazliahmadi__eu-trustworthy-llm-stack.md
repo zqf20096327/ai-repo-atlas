@@ -1,6 +1,6 @@
 # saberfazliahmadi/eu-trustworthy-llm-stack
 
-⭐ 5 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack) · [官网](https://youtu.be/aAaHqpCTtXQ) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack) · [官网](https://youtu.be/aAaHqpCTtXQ) · 个人维护
 
 **EU AI Act 高风险 HR 助手的可信 LLM 参考实现与审计工具集**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "saberfazliahmadi/eu-trustworthy-llm-stack 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-09"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-23", "2026-12-10"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-23 5 → 2026-12-09 5（+0）
+2026-11-23 5 → 2026-12-10 6（+1）
 
 
 ---

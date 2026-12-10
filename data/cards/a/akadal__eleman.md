@@ -1,6 +1,6 @@
 # akadal/eleman
 
-⭐ 13 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/akadal/eleman) · [官网](https://eleman.akadal.tr) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/akadal/eleman) · [官网](https://eleman.akadal.tr) · 个人维护
 
 **为 AI 助手提供个人长期记忆的 markdown+git 仓库模板**
 
@@ -46,12 +46,12 @@ eleman 是一个供 AI 助手读写个人长期记忆的仓库模板，而非可
 ```mermaid
 xychart-beta
     title "akadal/eleman 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-10 10 → 2026-12-09 13（+3）
+2026-11-11 10 → 2026-12-10 14（+4）
 
 
 ---

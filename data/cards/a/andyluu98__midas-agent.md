@@ -1,6 +1,6 @@
 # andyluu98/midas-agent
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/andyluu98/midas-agent) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/andyluu98/midas-agent) · 个人维护
 
 **面向 XAUUSD M15 剥头皮的多智能体 AI 交易决策框架**
 
@@ -46,12 +46,12 @@ TauricResearch/TradingAgents（MIT）的定制 fork，用 LangGraph 构建 8 个
 ```mermaid
 xychart-beta
     title "andyluu98/midas-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 19, 19]
+    line [16, 17, 19, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 19（+3）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

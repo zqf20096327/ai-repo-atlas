@@ -1,6 +1,6 @@
 # rokrokss/shizue-extension
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
 
 **浏览器侧边栏 AI 助手扩展：聊天、摘要与双语翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rokrokss/shizue-extension 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-29", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-29", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-10 21 → 2026-12-09 24（+3）
+2026-11-11 21 → 2026-12-10 25（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # AzmxAI/azmx
 
-⭐ 119 · TypeScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/AzmxAI/azmx) · [官网](https://azmx.ai) · 组织维护
+⭐ 118 · TypeScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/AzmxAI/azmx) · [官网](https://azmx.ai) · 组织维护
 
 **本地优先的 AI 终端/Agent 桌面应用，BYOK 或本地模型直连**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AzmxAI/azmx 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 118 --> 131
-    line [130, 119, 119]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 117 --> 131
+    line [130, 119, 118]
 ```
 
-2026-11-10 130 → 2026-12-09 119（-11）
+2026-11-11 130 → 2026-12-10 118（-12）
 
 
 ---

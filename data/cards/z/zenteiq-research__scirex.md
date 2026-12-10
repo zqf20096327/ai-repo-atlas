@@ -1,6 +1,6 @@
 # zenteiq-research/scirex
 
-⭐ 25 · Python · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/zenteiq-research/scirex) · [官网](https://zenteiq-research.github.io/scirex/) · 组织维护
+⭐ 25 · Python · LGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/zenteiq-research/scirex) · [官网](https://zenteiq-research.github.io/scirex/) · 组织维护
 
 **JAX/Flax 神经算子库：PDE 求解与物理系统代理建模**
 
@@ -46,12 +46,12 @@ JAX 原生的科学机器学习库，提供 FNO、WNO、GINO、Transolver 及实
 ```mermaid
 xychart-beta
     title "zenteiq-research/scirex 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-10"]
     y-axis "stars" 15 --> 26
     line [16, 18, 20, 21, 23, 24, 25, 25]
 ```
 
-2026-11-13 16 → 2026-12-09 25（+9）
+2026-11-13 16 → 2026-12-10 25（+9）
 
 
 ---

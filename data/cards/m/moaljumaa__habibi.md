@@ -1,6 +1,6 @@
 # moaljumaa/habibi
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-08-09 · [GitHub](https://github.com/moaljumaa/habibi) · [官网](https://opsily.com/hosting/habibi?utm_source=github&utm_medium=readme&utm_campaign=habibi) · 个人维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-08-09 · [GitHub](https://github.com/moaljumaa/habibi) · [官网](https://opsily.com/hosting/habibi?utm_source=github&utm_medium=readme&utm_campaign=habibi) · 个人维护
 
 **自托管的品牌 AI 可见性与引用追踪器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moaljumaa/habibi 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

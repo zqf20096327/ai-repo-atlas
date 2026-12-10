@@ -1,6 +1,6 @@
 # kozodoi/fairness
 
-⭐ 33 · R · NOASSERTION · 推送 2025-12-13 · [GitHub](https://github.com/kozodoi/fairness) · [官网](https://cran.r-project.org/package=fairness) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：计算并可视化二分类预测的算法公平性指标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

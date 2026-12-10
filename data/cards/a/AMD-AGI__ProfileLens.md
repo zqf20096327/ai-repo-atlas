@@ -1,6 +1,6 @@
 # AMD-AGI/ProfileLens
 
-⭐ 3 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AMD-AGI/ProfileLens) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AMD-AGI/ProfileLens) · 组织维护
 
 **给 AMD GPU 工作负载做内核级性能瓶颈分析的流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AMD-AGI/ProfileLens 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 4（+1）
 
 
 ---

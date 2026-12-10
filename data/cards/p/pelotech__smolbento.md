@@ -1,6 +1,6 @@
 # pelotech/smolbento
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pelotech/smolbento) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pelotech/smolbento) · 组织维护
 
 **在 smolvm microVM 中运行编码 agent 的沙箱命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pelotech/smolbento 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-10 3（+0）
 
 
 ---

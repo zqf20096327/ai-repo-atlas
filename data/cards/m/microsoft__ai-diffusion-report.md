@@ -1,6 +1,6 @@
 # microsoft/ai-diffusion-report
 
-⭐ 37 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/microsoft/ai-diffusion-report) · 组织维护
+⭐ 36 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/microsoft/ai-diffusion-report) · 组织维护
 
 **微软 AI 采用率数据集与报告：各国及美国各地区生成式 AI 使用份额**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/ai-diffusion-report 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 29 --> 38
-    line [30, 31, 32, 33, 34, 35, 36, 37, 37]
+    title "microsoft/ai-diffusion-report 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 30 --> 38
+    line [31, 32, 33, 34, 35, 36, 37, 36]
 ```
 
-2026-11-08 30 → 2026-12-09 37（+7）
+2026-11-11 31 → 2026-12-10 36（+5）
 
 
 ---

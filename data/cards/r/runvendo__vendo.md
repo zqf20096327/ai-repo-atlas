@@ -1,6 +1,6 @@
 # runvendo/vendo
 
-⭐ 644 · TypeScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/runvendo/vendo) · [官网](https://vendo.run) · 组织维护
+⭐ 643 · TypeScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/runvendo/vendo) · [官网](https://vendo.run) · 组织维护
 
 **B2B SaaS 内嵌定制层：让客户用自然语言构建功能与自动化**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "runvendo/vendo 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 637 --> 645
-    line [638, 639, 640, 641, 642, 643, 644, 644]
+    title "runvendo/vendo 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 638 --> 645
+    line [639, 640, 641, 642, 643, 644, 643]
 ```
 
-2026-11-10 638 → 2026-12-09 644（+6）
+2026-11-11 639 → 2026-12-10 643（+4）
 
 
 ---

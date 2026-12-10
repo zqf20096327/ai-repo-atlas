@@ -1,6 +1,6 @@
 # ostrium-labs/loams
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
 
 **面向 agent 开发团队的自托管 Rust 数据平台与开发环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ostrium-labs/loams 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-10 38 → 2026-12-09 39（+1）
+2026-11-11 38 → 2026-12-10 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cbratkovics/fantasy-football-ai
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cbratkovics/fantasy-football-ai) · [官网](https://fantasy-football-ai.vercel.app) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cbratkovics/fantasy-football-ai) · [官网](https://fantasy-football-ai.vercel.app) · 个人维护
 
 **面向NFL梦幻橄榄球玩家的每周得分预测与决策工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cbratkovics/fantasy-football-ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

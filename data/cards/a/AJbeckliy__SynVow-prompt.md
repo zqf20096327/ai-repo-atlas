@@ -45,13 +45,13 @@ ComfyUI 自定义节点集，围绕电商视觉生产提供多类节点：产品
 
 ```mermaid
 xychart-beta
-    title "AJbeckliy/SynVow-prompt 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    title "AJbeckliy/SynVow-prompt 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
 ```
 
-2026-11-10 76 → 2026-12-09 77（+1）
+2026-11-11 77 → 2026-12-10 77（+0）
 
 
 ---

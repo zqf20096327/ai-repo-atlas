@@ -1,6 +1,6 @@
 # kasemjeff/aipass-desktop
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kasemjeff/aipass-desktop) · [官网](https://kasemjeff.github.io/aipass-desktop/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kasemjeff/aipass-desktop) · [官网](https://kasemjeff.github.io/aipass-desktop/) · 个人维护
 
 **面向 de.aipass.net 用户的本地优先 AI 编码代理桌面端与 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kasemjeff/aipass-desktop 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-10 4 → 2026-12-09 4（+0）
+2026-11-11 4 → 2026-12-10 4（+0）
 
 
 ---

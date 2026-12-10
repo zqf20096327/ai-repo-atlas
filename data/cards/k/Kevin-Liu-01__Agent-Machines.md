@@ -1,6 +1,6 @@
 # Kevin-Liu-01/Agent-Machines
 
-⭐ 30 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Kevin-Liu-01/Agent-Machines) · [官网](https://agent-machines.dev) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kevin-Liu-01/Agent-Machines) · [官网](https://agent-machines.dev) · 个人维护
 
 **多 agent 运行时与沙箱的编排控制平面（SDK/CLI/仪表盘）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kevin-Liu-01/Agent-Machines 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 30（+1）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

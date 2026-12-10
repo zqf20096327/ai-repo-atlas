@@ -1,6 +1,6 @@
 # radicalbit/radicalbit-ai-monitoring
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/radicalbit/radicalbit-ai-monitoring) · [官网](https://docs.oss-monitoring.radicalbit.ai/) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/radicalbit/radicalbit-ai-monitoring) · [官网](https://docs.oss-monitoring.radicalbit.ai/) · 组织维护
 
 **生产环境 ML/LLM 模型监控平台：数据质量、模型质量与漂移检测**
 
@@ -46,12 +46,12 @@ Radicalbit 维护的 AI 模型监控平台，面向在生产环境中运行机�
 ```mermaid
 xychart-beta
     title "radicalbit/radicalbit-ai-monitoring 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-10 92 → 2026-12-09 92（+0）
+2026-11-11 92 → 2026-12-10 92（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xemantic/anthropic-sdk-kotlin
 
-⭐ 67 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xemantic/anthropic-sdk-kotlin) · 个人维护
+⭐ 67 · Kotlin · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/xemantic/anthropic-sdk-kotlin) · 个人维护
 
 **非官方 Kotlin 多平台 Anthropic SDK：用 Kotlin 开发 Claude 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xemantic/anthropic-sdk-kotlin 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 66 → 2026-12-10 67（+1）
 
 
 ---

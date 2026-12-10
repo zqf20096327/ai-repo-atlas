@@ -1,6 +1,6 @@
 # easonwang00/NativeBot
 
-⭐ 20 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/easonwang00/NativeBot) · [官网](https://nativebot.vercel.app) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/easonwang00/NativeBot) · [官网](https://nativebot.vercel.app) · 个人维护
 
 **本地终端 AI 移动应用开发助手：对话生成 Expo 应用并上架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "easonwang00/NativeBot 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-10 18 → 2026-12-09 20（+2）
+2026-11-11 18 → 2026-12-10 21（+3）
 
 
 ---

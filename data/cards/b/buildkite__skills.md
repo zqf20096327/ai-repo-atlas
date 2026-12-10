@@ -1,6 +1,6 @@
 # buildkite/skills
 
-⭐ 22 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/buildkite/skills) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/buildkite/skills) · 组织维护
 
 **Buildkite 官方为 AI 编程 agent 提供的技能包集合**
 
@@ -47,12 +47,12 @@ Buildkite 官方维护的技能（skills）仓库，面向 Claude Code、Cursor�
 ```mermaid
 xychart-beta
     title "buildkite/skills 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-10 19 → 2026-12-09 22（+3）
+2026-11-11 19 → 2026-12-10 22（+3）
 
 
 ---

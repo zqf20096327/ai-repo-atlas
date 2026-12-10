@@ -1,6 +1,6 @@
 # facebookresearch/prism
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/facebookresearch/prism) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/facebookresearch/prism) · 组织维护
 
 **评测 AI 研究负载下共享 POSIX 文件系统的基准套件**
 
@@ -47,12 +47,12 @@ PRISM 是面向 AI 研究集群中共享 POSIX 文件系统的供应商中立基
 ```mermaid
 xychart-beta
     title "facebookresearch/prism 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 4（+1）
 
 
 ---

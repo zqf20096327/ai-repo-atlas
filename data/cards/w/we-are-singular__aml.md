@@ -42,6 +42,18 @@ AML 是一个 TypeScript 框架，用 JSX 声明式组合 AI Agent 与多 Agent 
 > L19: Without a shared runtime, those concerns become orchestration code tied to one provider. AML keeps the workflow dec
 > L92: Claude, Codex, GitHub Copilot, GLM, OpenCode, and Pi use compatible ACP Agent executables. Their normal public fact
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "we-are-singular/aml 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-09 15 → 2026-12-10 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c15d28ba43e0` · [字段定义](../../DATASET.md)*

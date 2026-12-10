@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "baidubce/app-builder 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 586 --> 589
-    line [587, 588, 588]
+    title "baidubce/app-builder 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 587 --> 589
+    line [588, 588]
 ```
 
-2026-11-10 587 → 2026-12-09 588（+1）
+2026-11-11 588 → 2026-12-10 588（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pascalorg/lingo
 
-⭐ 27 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pascalorg/lingo) · [官网](https://lingo.pascal.app) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pascalorg/lingo) · [官网](https://lingo.pascal.app) · 组织维护
 
 **零依赖解析库：把自然语言数量/单位/日期/区间转为规范值**
 
@@ -44,13 +44,13 @@ TypeScript 单一解析器库，把 `180cm`、`next friday`、`5'11"` 一类松�
 
 ```mermaid
 xychart-beta
-    title "pascalorg/lingo 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27]
+    title "pascalorg/lingo 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 22 --> 29
+    line [23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-10 23 → 2026-12-09 27（+4）
+2026-11-11 23 → 2026-12-10 28（+5）
 
 
 ---

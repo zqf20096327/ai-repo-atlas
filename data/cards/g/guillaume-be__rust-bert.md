@@ -1,6 +1,6 @@
 # guillaume-be/rust-bert
 
-⭐ 3,094 · Rust · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/guillaume-be/rust-bert) · [官网](https://docs.rs/crate/rust-bert) · 个人维护
+⭐ 3,093 · Rust · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/guillaume-be/rust-bert) · [官网](https://docs.rs/crate/rust-bert) · 个人维护
 
 **Rust 原生 NLP 模型与即用管线库：问答/翻译/摘要/生成等**
 
@@ -45,13 +45,13 @@ Hugging Face Transformers 的 Rust 移植库，通过 tch-rs（Libtorch 绑定�
 
 ```mermaid
 xychart-beta
-    title "guillaume-be/rust-bert 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "guillaume-be/rust-bert 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3089 --> 3097
-    line [3090, 3091, 3092, 3093, 3094, 3095, 3096, 3095, 3094]
+    line [3090, 3091, 3092, 3093, 3094, 3095, 3096, 3095, 3094, 3093]
 ```
 
-2026-11-10 3,090 → 2026-12-09 3,094（+4）
+2026-11-11 3,090 → 2026-12-10 3,093（+3）
 
 
 ---

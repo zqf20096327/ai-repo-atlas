@@ -1,6 +1,6 @@
 # JNPRAutomate/fw-skills-share
 
-⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
 
 **为防火墙工程师提供 34 个 agent 技能：解析、审计、转换配置与合规映射**
 
@@ -39,6 +39,18 @@
 
 > L10: Agent skills for real firewall work: parsing, auditing, converting, running Juniper SRX, and deploying Security Dir
 > L31: **34 skills** across five families, all model-invoked. Call one explicitly with `/srx-nat` (Claude Code, Hermes) or
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JNPRAutomate/fw-skills-share 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-09 10 → 2026-12-10 13（+3）
 
 
 ---

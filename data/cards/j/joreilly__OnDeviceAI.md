@@ -1,6 +1,6 @@
 # joreilly/OnDeviceAI
 
-⭐ 51 · Kotlin · 推送 2026-12-02 · [GitHub](https://github.com/joreilly/OnDeviceAI) · 个人维护
+⭐ 51 · Kotlin · 推送 2026-12-08 · [GitHub](https://github.com/joreilly/OnDeviceAI) · 个人维护
 
 **演示 iOS/Android 端侧 AI 的 Compose Multiplatform 极简示例**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "joreilly/OnDeviceAI 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-06", "2026-12-10"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-11-10 49 → 2026-12-09 51（+2）
+2026-11-11 49 → 2026-12-10 51（+2）
 
 
 ---

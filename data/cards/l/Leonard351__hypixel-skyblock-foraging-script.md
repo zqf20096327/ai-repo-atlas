@@ -1,6 +1,6 @@
 # Leonard351/hypixel-skyblock-foraging-script
 
-⭐ 88 · Lua · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Leonard351/hypixel-skyblock-foraging-script) · [官网](https://evolvemarketinggroup.com/r/hypixel-skyblock-foraging-script) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Hypixel SkyBlock 游戏自动化套件（Windows 10/11 x64）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

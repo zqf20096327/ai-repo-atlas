@@ -1,6 +1,6 @@
 # tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide
 
-⭐ 133 · 推送 2026-10-30 · [GitHub](https://github.com/tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 130 · 推送 2026-10-30 · [GitHub](https://github.com/tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 海外虚拟卡开卡充值的三步图文指南**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 70 --> 138
-    line [75, 89, 94, 99, 96, 97, 98, 99, 118, 119, 121, 128, 133]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 85 --> 137
+    line [89, 94, 99, 96, 97, 98, 99, 118, 119, 121, 128, 133, 130]
 ```
 
-2026-11-10 75 → 2026-12-09 133（+58）
+2026-11-11 89 → 2026-12-10 130（+41）
 
 
 ---

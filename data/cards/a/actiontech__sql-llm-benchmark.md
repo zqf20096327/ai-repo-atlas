@@ -1,6 +1,6 @@
 # actiontech/sql-llm-benchmark
 
-⭐ 25 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/actiontech/sql-llm-benchmark) · [官网](https://sql-llm-leaderboard.com) · 组织维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/actiontech/sql-llm-benchmark) · [官网](https://sql-llm-leaderboard.com) · 组织维护 · 中文 README
 
 **评测 LLM SQL 能力的脚本与榜单系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "actiontech/sql-llm-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

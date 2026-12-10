@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 6 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 7 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **开源 Windows 灵动岛：AI Agent 额度监控与 AirPods 电量弹窗**
 
@@ -41,6 +41,18 @@
 > L15: Shima 常驻屏幕顶部中央，还原 iOS 原生灵动岛流体质感（iOS-style fluid Dynamic Island），平时是一颗安静的胶囊；音乐响起、AirPods 开盖、文件拖近或运行 Antigravity（`agy
 > L22: - **Antigravity (AGY) 额度与上下文监控** — 同步展示 5 小时与 7 天双池额度及见底预估，支持多账号自定义短别名；内置零插件原生上下文窗口拆解（8 类 Token 占比、触顶 ETA 与高水位提醒）及任
 > L69: 前往 Releases 下载单文件程序，双击即可运行，无需安装 .NET 运行时（Windows 10 1809+ / Windows 11 x64）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Miruku-H/Shima 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-09 6 → 2026-12-10 7（+1）
 
 
 ---

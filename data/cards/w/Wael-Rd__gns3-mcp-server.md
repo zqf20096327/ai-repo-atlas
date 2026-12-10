@@ -1,6 +1,6 @@
 # Wael-Rd/gns3-mcp-server
 
-⭐ 27 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/Wael-Rd/gns3-mcp-server) · [官网](https://github.com/Wael-Rd/gns3-mcp-server) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/Wael-Rd/gns3-mcp-server) · [官网](https://github.com/Wael-Rd/gns3-mcp-server) · 个人维护
 
 **让 AI 客户端通过 MCP 操控 GNS3 网络模拟的 42 工具服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wael-Rd/gns3-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 25 --> 29
+    line [28, 27, 26]
 ```
 
-2026-11-10 28 → 2026-12-09 27（-1）
+2026-11-11 28 → 2026-12-10 26（-2）
 
 
 ---

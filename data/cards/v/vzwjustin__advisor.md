@@ -1,6 +1,6 @@
 # vzwjustin/advisor
 
-⭐ 11 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vzwjustin/advisor) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vzwjustin/advisor) · 个人维护
 
 **给 Claude Code 用户的 Opus 领队代码审查-修复流水线 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vzwjustin/advisor 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-13 10 → 2026-12-09 11（+1）
+2026-11-13 10 → 2026-12-10 11（+1）
 
 
 ---

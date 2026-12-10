@@ -1,6 +1,6 @@
 # eugene-kamenev/Infernix-dgx-spark-gb10
 
-⭐ 60 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
+⭐ 64 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
 **面向 DGX Spark (GB10) 单卡运行 Qwen 模型的 CUDA 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eugene-kamenev/Infernix-dgx-spark-gb10 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 19 --> 63
-    line [22, 26, 28, 32, 34, 35, 45, 55, 59, 60]
+    title "eugene-kamenev/Infernix-dgx-spark-gb10 星数(近 11 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 18 --> 68
+    line [22, 26, 28, 32, 34, 35, 45, 55, 59, 60, 64]
 ```
 
-2026-11-28 22 → 2026-12-09 60（+38）
+2026-11-28 22 → 2026-12-10 64（+42）
 
 
 ---

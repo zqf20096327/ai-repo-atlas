@@ -40,6 +40,18 @@
 > L5:  面向多厂商 AI 生图与改图模型的跨协议 API 网关（2API）与自托管管理控制台 接一次上游渠道，双向打通 OpenAI Images、Google Gemini、FLUX、Seedream、即梦、Grok 等 19+ 图片协
 > L27: Media2API 专注于图片生成与图片编辑协议的统一编排、格式互转、故障转移与资产托管。即使你手头只有单一上游渠道（例如 Gemini、Seedream 或 FLUX），也能将其映射为统一的公开模型名，同时供 OpenAI SD
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yukkcat/media2api 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-09 18 → 2026-12-10 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c110f750184a` · [字段定义](../../DATASET.md)*

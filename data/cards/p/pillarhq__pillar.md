@@ -46,12 +46,12 @@ Pillar 是可嵌入的开源 AI copilot 平台，包含 Django 后端 API（RAG 
 ```mermaid
 xychart-beta
     title "pillarhq/pillar 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # feicaiclub/deepseek-harness-whitepaper
 
-⭐ 15 · HTML · MIT · 推送 2026-08-15 · [GitHub](https://github.com/feicaiclub/deepseek-harness-whitepaper) · [官网](https://feicaiclub.github.io/deepseek-harness-whitepaper/) · 组织维护 · 中文 README
+⭐ 16 · HTML · MIT · 推送 2026-08-15 · [GitHub](https://github.com/feicaiclub/deepseek-harness-whitepaper) · [官网](https://feicaiclub.github.io/deepseek-harness-whitepaper/) · 组织维护 · 中文 README
 
 **DeepSeek Harness（dsh）131 页白皮书：安装、源码解析到插件扩展教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "feicaiclub/deepseek-harness-whitepaper 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shikasar7/CicaNest
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Shikasar7/CicaNest) · 个人维护 · 中文 README
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Shikasar7/CicaNest) · 个人维护 · 中文 README
 
 **自托管的 AI 伙伴：桌宠、小窝与多平台群聊 bot**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shikasar7/CicaNest 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09"]
+    title "Shikasar7/CicaNest 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 28
-    line [4, 11, 14, 22, 24, 26]
+    line [4, 11, 14, 22, 24, 26, 26]
 ```
 
-2026-11-26 4 → 2026-12-09 26（+22）
+2026-11-26 4 → 2026-12-10 26（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # romanzdk/verifair
 
-⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/romanzdk/verifair) · [官网](https://romanzdk.github.io/verifair/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的编码 agent 变更报告人工评审平台**
 
@@ -11,7 +11,7 @@ verifair 是一个自托管 Web 服务：编码 agent 通过 JSON API 推送 mar
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

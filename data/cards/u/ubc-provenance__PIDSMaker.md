@@ -1,6 +1,6 @@
 # ubc-provenance/PIDSMaker
 
-⭐ 157 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ubc-provenance/PIDSMaker) · [官网](https://ubc-provenance.github.io/PIDSMaker/) · 组织维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ubc-provenance/PIDSMaker) · [官网](https://ubc-provenance.github.io/PIDSMaker/) · 组织维护
 
 **给安全研究者：构建与定制神经网络入侵检测系统的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ubc-provenance/PIDSMaker 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 146 --> 158
-    line [147, 148, 149, 150, 151, 152, 155, 156, 157]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 147 --> 161
+    line [148, 149, 150, 151, 152, 155, 156, 157, 160]
 ```
 
-2026-11-10 147 → 2026-12-09 157（+10）
+2026-11-11 148 → 2026-12-10 160（+12）
 
 
 ---

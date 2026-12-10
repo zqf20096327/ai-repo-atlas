@@ -1,6 +1,6 @@
 # wehhew/moonbit-corpus
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
 
 **编译器与 Wasm 沙箱校验的 MoonBit 1.0 LLM 训练语料与评测集**
 
@@ -40,6 +40,18 @@
 > L5: > Compiler- and Wasm-sandbox-verified **MoonBit 1.0** LLM training corpus (**CPT**, **SFT**, and verifiable **RLVR**
 > L19: `moonbit-corpus` constructs a reproducible, contamination-free, toolchain-verified training suite so large language
 > L89: |**`rl_verifiable`**|`train`, `validation`|**252 train + 23 val**|Strictly permissive (`64` `rl_exclusive` clusters
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wehhew/moonbit-corpus 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

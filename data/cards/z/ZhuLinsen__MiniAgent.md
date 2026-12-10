@@ -1,6 +1,6 @@
 # ZhuLinsen/MiniAgent
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/ZhuLinsen/MiniAgent) · 个人维护 · 中文 README
+⭐ 222 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/ZhuLinsen/MiniAgent) · 个人维护 · 中文 README
 
 **超轻量 Python Agent/Harness 框架：核心 591 行，多模型+MCP+插件**
 
@@ -45,13 +45,13 @@ MiniAgent 是一个可运行、可二次开发的 Python Agent 框架：核心�
 
 ```mermaid
 xychart-beta
-    title "ZhuLinsen/MiniAgent 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 216 --> 222
-    line [217, 218, 219, 220, 221, 220, 221]
+    title "ZhuLinsen/MiniAgent 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 216 --> 223
+    line [217, 218, 219, 220, 221, 220, 221, 222]
 ```
 
-2026-11-10 217 → 2026-12-09 221（+4）
+2026-11-11 217 → 2026-12-10 222（+5）
 
 
 ---

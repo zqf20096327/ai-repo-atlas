@@ -1,6 +1,6 @@
 # microsoft/DataFactory.MCP
 
-⭐ 47 · C# · MIT · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/DataFactory.MCP) · [官网](https://www.nuget.org/packages/Microsoft.DataFactory.MCP/) · 组织维护
+⭐ 47 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/DataFactory.MCP) · [官网](https://www.nuget.org/packages/Microsoft.DataFactory.MCP/) · 组织维护
 
 **让 AI 客户端通过 MCP 接口发现和管理 Microsoft Fabric 资源**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/DataFactory.MCP 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-08 47 → 2026-12-09 47（+0）
+2026-11-11 47 → 2026-12-10 47（+0）
 
 
 ---

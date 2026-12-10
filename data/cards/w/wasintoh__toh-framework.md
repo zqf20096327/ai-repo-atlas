@@ -1,6 +1,6 @@
 # wasintoh/toh-framework
 
-⭐ 100 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/wasintoh/toh-framework) · [官网](https://tohframework.dev) · 个人维护 · 中文 README
+⭐ 101 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/wasintoh/toh-framework) · [官网](https://tohframework.dev) · 个人维护 · 中文 README
 
 **向项目安装 AI 多 agent 构建体系的 npm 框架，一次批准自动完成应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wasintoh/toh-framework 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 95 --> 101
-    line [96, 97, 98, 99, 100, 100]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 95 --> 102
+    line [96, 97, 98, 99, 100, 101]
 ```
 
-2026-11-10 96 → 2026-12-09 100（+4）
+2026-11-11 96 → 2026-12-10 101（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # l-wn/ClusterChat
 
-⭐ 58 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
+⭐ 58 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
 **把一群人的 GPU 拼成浏览器里共享的一个 27B 模型**
 
@@ -45,13 +45,13 @@ ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）切分到群组成员的机�
 
 ```mermaid
 xychart-beta
-    title "l-wn/ClusterChat 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 52 --> 59
-    line [53, 54, 55, 56, 57, 58, 58]
+    title "l-wn/ClusterChat 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 53 --> 59
+    line [54, 55, 56, 57, 58, 58]
 ```
 
-2026-11-10 53 → 2026-12-09 58（+5）
+2026-11-11 54 → 2026-12-10 58（+4）
 
 
 ---

@@ -44,12 +44,12 @@ Clojure 库，将 Java 机器学习库 Tribuo 接入 scicloj.ml / metamorph 框�
 ```mermaid
 xychart-beta
     title "scicloj/scicloj.ml.tribuo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

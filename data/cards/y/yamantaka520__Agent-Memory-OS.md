@@ -1,6 +1,6 @@
 # yamantaka520/Agent-Memory-OS
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/yamantaka520/Agent-Memory-OS) · [官网](https://pypi.org/project/agent-memory-os/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/yamantaka520/Agent-Memory-OS) · [官网](https://pypi.org/project/agent-memory-os/) · 个人维护
 
 **面向 AI agent 团队的本地优先共享记忆引擎，带 ACL 与 MCP 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yamantaka520/Agent-Memory-OS 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "yamantaka520/Agent-Memory-OS 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-03 10 → 2026-12-09 11（+1）
+2026-12-03 10 → 2026-12-10 12（+2）
 
 
 ---

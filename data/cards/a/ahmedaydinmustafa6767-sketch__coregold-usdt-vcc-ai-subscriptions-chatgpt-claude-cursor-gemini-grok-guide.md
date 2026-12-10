@@ -1,6 +1,6 @@
 # ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide
 
-⭐ 56 · 推送 2026-12-01 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 58 · 推送 2026-12-01 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡订阅海外 AI 会员的操作指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 21 --> 59
-    line [24, 36, 45, 56]
+    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 61
+    line [24, 36, 45, 56, 58]
 ```
 
-2026-12-03 24 → 2026-12-09 56（+32）
+2026-12-03 24 → 2026-12-10 58（+34）
 
 
 ---

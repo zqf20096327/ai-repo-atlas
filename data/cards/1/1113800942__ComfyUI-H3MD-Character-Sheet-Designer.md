@@ -1,6 +1,6 @@
 # 1113800942/ComfyUI-H3MD-Character-Sheet-Designer
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
 **ComfyUI 角色设定图画板：从一张参考图生成多视角角色表**
 
@@ -39,6 +39,18 @@
 
 > L3: Character reference sheets with **Qwen Image 2.1**, made in one point-and-click panel inside ComfyUI: pick a layout,
 > L29: - **Eight layouts**: Single portrait, Hero + 4, Head 2×2, Full body 2×2, Turnaround, Expressions 2×3, Closeups 2×2,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1113800942/ComfyUI-H3MD-Character-Sheet-Designer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-09 11 → 2026-12-10 13（+2）
 
 
 ---

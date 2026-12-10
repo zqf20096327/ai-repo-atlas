@@ -1,6 +1,6 @@
 # psyb0t/docker-reverse-engineer-anything
 
-⭐ 11 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
+⭐ 12 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
 
 **把 APK 逆向工具打包成 Docker，供 AI agent 通过 MCP 调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "psyb0t/docker-reverse-engineer-anything 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 12
-    line [3, 6, 7, 8, 9, 10, 11]
+    title "psyb0t/docker-reverse-engineer-anything 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 13
+    line [3, 6, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-06 3 → 2026-12-09 11（+8）
+2026-11-07 3 → 2026-12-10 12（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # ymcui/MacBERT
 
-⭐ 728 · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/MacBERT) · [官网](https://www.aclweb.org/anthology/2020.findings-emnlp.58/) · 组织维护 · 中文 README
+⭐ 729 · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/MacBERT) · [官网](https://www.aclweb.org/anthology/2020.findings-emnlp.58/) · 组织维护 · 中文 README
 
 **中文预训练 BERT 改进模型，供 NLP 下游任务使用**
 
@@ -45,12 +45,12 @@ MacBERT 是 BERT 的改进版本，由哈工大讯飞联合实验室发布，引
 ```mermaid
 xychart-beta
     title "ymcui/MacBERT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 727 --> 729
-    line [728, 728]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 727 --> 730
+    line [728, 729]
 ```
 
-2026-11-10 728 → 2026-12-09 728（+0）
+2026-11-11 728 → 2026-12-10 729（+1）
 
 
 ---

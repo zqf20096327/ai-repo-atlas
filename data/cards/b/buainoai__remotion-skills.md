@@ -1,6 +1,6 @@
 # buainoai/remotion-skills
 
-⭐ 163 · TypeScript · 推送 2026-01-30 · [GitHub](https://github.com/buainoai/remotion-skills) · 个人维护 · 中文 README
+⭐ 164 · TypeScript · 推送 2026-01-30 · [GitHub](https://github.com/buainoai/remotion-skills) · 个人维护 · 中文 README
 
 **面向 AI 代理的 Remotion 视频开发技能与最佳实践库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "buainoai/remotion-skills 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 159 --> 164
-    line [161, 160, 162, 163, 162, 163, 163]
+    title "buainoai/remotion-skills 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 159 --> 165
+    line [160, 162, 163, 162, 163, 164]
 ```
 
-2026-11-10 161 → 2026-12-09 163（+2）
+2026-11-11 160 → 2026-12-10 164（+4）
 
 
 ---

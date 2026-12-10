@@ -1,6 +1,6 @@
 # aisa-group/decomposing-eval-awareness
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/aisa-group/decomposing-eval-awareness) · [官网](https://arxiv.org/abs/2605.23055) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/aisa-group/decomposing-eval-awareness) · [官网](https://arxiv.org/abs/2605.23055) · 组织维护
 
 **评测意识研究代码与 EvalAwareBench 基准：测量模型是否识别自己在被评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aisa-group/decomposing-eval-awareness 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [20, 19, 20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

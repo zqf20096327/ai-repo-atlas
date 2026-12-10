@@ -1,6 +1,6 @@
 # Projects-Developer/50-Final-Year-Projects-with-Source-Code
 
-⭐ 1,204 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/50-Final-Year-Projects-with-Source-Code) · [官网](https://www.finalproject.in) · 个人维护
+⭐ 1,206 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/50-Final-Year-Projects-with-Source-Code) · [官网](https://www.finalproject.in) · 个人维护
 
 **面向学生的 50 个毕业设计项目合集（源码+文档+视频）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Projects-Developer/50-Final-Year-Projects-with-Source-Code 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1189 --> 1206
-    line [1192, 1190, 1192, 1193, 1195, 1196, 1197, 1199, 1200, 1201, 1202, 1205, 1203, 1201, 1204]
+    title "Projects-Developer/50-Final-Year-Projects-with-Source-Code 星数(近 16 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1189 --> 1207
+    line [1192, 1190, 1192, 1193, 1195, 1196, 1197, 1199, 1200, 1201, 1202, 1205, 1203, 1201, 1204, 1206]
 ```
 
-2026-11-10 1,192 → 2026-12-09 1,204（+12）
+2026-11-11 1,192 → 2026-12-10 1,206（+14）
 
 
 ---

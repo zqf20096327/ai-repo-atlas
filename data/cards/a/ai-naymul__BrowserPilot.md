@@ -1,6 +1,6 @@
 # ai-naymul/BrowserPilot
 
-⭐ 183 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ai-naymul/BrowserPilot) · [官网](https://pilotbrowser.vercel.app/) · 个人维护
+⭐ 184 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ai-naymul/BrowserPilot) · [官网](https://pilotbrowser.vercel.app/) · 个人维护
 
 **自然语言驱动的浏览器抓取 agent，绕过反爬并输出结构化数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-naymul/BrowserPilot 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 179 --> 184
-    line [180, 181, 183, 183]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 179 --> 185
+    line [180, 181, 183, 184]
 ```
 
-2026-11-10 180 → 2026-12-09 183（+3）
+2026-11-11 180 → 2026-12-10 184（+4）
 
 
 ---

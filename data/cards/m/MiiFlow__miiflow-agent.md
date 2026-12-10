@@ -1,6 +1,6 @@
 # MiiFlow/miiflow-agent
 
-⭐ 21 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MiiFlow/miiflow-agent) · [官网](https://www.miiflow.ai) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MiiFlow/miiflow-agent) · [官网](https://www.miiflow.ai) · 组织维护
 
 **模型无关的 Python agent 框架：统一 API 接 9 家 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiiFlow/miiflow-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-28", "2026-12-10"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-10 19 → 2026-12-09 21（+2）
+2026-11-11 19 → 2026-12-10 21（+2）
 
 
 ---

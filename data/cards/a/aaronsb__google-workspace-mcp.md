@@ -1,6 +1,6 @@
 # aaronsb/google-workspace-mcp
 
-⭐ 206 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
+⭐ 210 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
 
 **让 AI agent 通过 MCP 访问 Google Workspace 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaronsb/google-workspace-mcp 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 193 --> 207
-    line [194, 195, 196, 197, 198, 199, 200, 201, 206]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 194 --> 211
+    line [195, 196, 197, 198, 199, 200, 201, 206, 210]
 ```
 
-2026-11-10 194 → 2026-12-09 206（+12）
+2026-11-11 195 → 2026-12-10 210（+15）
 
 
 ---

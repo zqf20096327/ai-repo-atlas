@@ -40,6 +40,18 @@
 > L59: The workshop includes the following modules:
 > L68: Workshop materials, including slides, datasets, and code examples, will be provided.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aradfarahani/KhUAdvanceGeoML 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-09 30 → 2026-12-10 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ec9a75c3ec60` · [字段定义](../../DATASET.md)*

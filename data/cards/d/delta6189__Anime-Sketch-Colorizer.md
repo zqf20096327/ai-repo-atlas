@@ -1,6 +1,6 @@
 # delta6189/Anime-Sketch-Colorizer
 
-⭐ 66 · Jupyter Notebook · 推送 2026-06-28 · [GitHub](https://github.com/delta6189/Anime-Sketch-Colorizer) · 个人维护
+⭐ 67 · Jupyter Notebook · 推送 2026-06-28 · [GitHub](https://github.com/delta6189/Anime-Sketch-Colorizer) · 个人维护
 
 **给开发者的动漫线稿自动上色 PyTorch 实现（参考图引导）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "delta6189/Anime-Sketch-Colorizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-10 66 → 2026-12-09 66（+0）
+2026-11-11 66 → 2026-12-10 67（+1）
 
 
 ---

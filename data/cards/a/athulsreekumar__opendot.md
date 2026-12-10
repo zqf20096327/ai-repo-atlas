@@ -1,6 +1,6 @@
 # athulsreekumar/opendot
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/athulsreekumar/opendot) · [官网](https://opendot.live) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/athulsreekumar/opendot) · [官网](https://opendot.live) · 个人维护
 
 **本地优先的桌面多 AI 助手团队应用（Mac/Windows）**
 
@@ -45,13 +45,13 @@ Mac 与 Windows 桌面应用（Electron + React），提供名为 Dots 的单职
 
 ```mermaid
 xychart-beta
-    title "athulsreekumar/opendot 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    title "athulsreekumar/opendot 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-10 16 → 2026-12-09 19（+3）
+2026-11-11 17 → 2026-12-10 20（+3）
 
 
 ---

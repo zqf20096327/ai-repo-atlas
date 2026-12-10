@@ -1,6 +1,6 @@
 # jlin816/dynalang
 
-⭐ 423 · Python · 推送 2026-01-07 · [GitHub](https://github.com/jlin816/dynalang) · [官网](https://dynalang.github.io) · 个人维护
+⭐ 424 · Python · 推送 2026-01-07 · [GitHub](https://github.com/jlin816/dynalang) · [官网](https://dynalang.github.io) · 个人维护
 
 **ICML 2024 论文 Dynalang 官方代码：用语言辅助世界模型的强化学习智能体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jlin816/dynalang 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 420 --> 424
-    line [421, 422, 421, 422, 423, 423]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 420 --> 425
+    line [421, 422, 421, 422, 423, 424]
 ```
 
-2026-11-10 421 → 2026-12-09 423（+2）
+2026-11-11 421 → 2026-12-10 424（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # doem97/ICLR26_mtLoRA
 
-⭐ 20 · Python · 推送 2026-09-12 · [GitHub](https://github.com/doem97/ICLR26_mtLoRA) · [官网](https://www.doem1997.com/mtlora/) · 组织维护
+⭐ 21 · Python · 推送 2026-09-12 · [GitHub](https://github.com/doem97/ICLR26_mtLoRA) · [官网](https://www.doem1997.com/mtlora/) · 组织维护
 
 **ICLR 2026 论文 mtLoRA 官方实现：可扩展多任务 LoRA 适配方法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "doem97/ICLR26_mtLoRA 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 21（+2）
 
 
 ---

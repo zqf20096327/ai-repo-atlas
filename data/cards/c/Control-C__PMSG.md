@@ -1,6 +1,6 @@
 # Control-C/PMSG
 
-⭐ 53 · C++ · 推送 2026-11-21 · [GitHub](https://github.com/Control-C/PMSG) · [官网](https://pmsg.online/) · 个人维护
+⭐ 53 · C++ · 推送 2026-12-09 · [GitHub](https://github.com/Control-C/PMSG) · [官网](https://pmsg.online/) · 个人维护
 
 **DIY 智能眼镜开源硬件项目：基于 XIAO 的镜腿 PCBA 与固件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Control-C/PMSG 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    title "Control-C/PMSG 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 51 --> 54
+    line [52, 53, 53]
 ```
 
-2026-11-10 51 → 2026-12-09 53（+2）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

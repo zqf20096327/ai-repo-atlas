@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Sentiment-Analysis-BERT
 
-⭐ 37 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/AmirhosseinHonardoust/Sentiment-Analysis-BERT) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/AmirhosseinHonardoust/Sentiment-Analysis-BERT) · 个人维护
 
 **基于 BERT 微调的推文情感分析端到端流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Sentiment-Analysis-BERT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 36（-1）
 
 
 ---

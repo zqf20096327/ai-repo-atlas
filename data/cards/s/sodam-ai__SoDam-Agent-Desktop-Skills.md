@@ -41,6 +41,18 @@
 > L45: `sodam-desktop`은 이 문제를 막기 위해 **안전 규칙, 이 PC에서 실제로 확인한 함정, 측정한 사실**을 5개 파일로 정리한 **스킬**(AI가 읽는 안내서 묶음)입니다. agent-deskt
 > L315: |**`sodam-desktop` 스킬**|안전 규칙, 이 PC 함정, 실측표|**이 프로젝트**|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sodam-ai/SoDam-Agent-Desktop-Skills 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `6b75506f0c00` · [字段定义](../../DATASET.md)*

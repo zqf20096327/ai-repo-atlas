@@ -1,6 +1,6 @@
 # Requo-App/requo
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Requo-App/requo) · [官网](https://requo.app) · 个人维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Requo-App/requo) · [官网](https://requo.app) · 个人维护
 
 **服务型企业的一站式询价-报价-开票 SaaS，含 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Requo-App/requo 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-11 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

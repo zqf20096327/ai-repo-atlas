@@ -1,6 +1,6 @@
 # LM-Kit/lm-kit-net-samples
 
-⭐ 56 · C# · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/LM-Kit/lm-kit-net-samples) · [官网](https://lm-kit.com/) · 组织维护
+⭐ 56 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/LM-Kit/lm-kit-net-samples) · [官网](https://lm-kit.com/) · 组织维护
 
 **LM-Kit.NET 的可运行 C# 示例集：离线模型/RAG/Agent 开发参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LM-Kit/lm-kit-net-samples 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-10 55 → 2026-12-09 56（+1）
+2026-11-11 55 → 2026-12-10 56（+1）
 
 
 ---

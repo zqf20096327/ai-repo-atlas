@@ -1,6 +1,6 @@
 # CatEacc/android-remote
 
-⭐ 17 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CatEacc/android-remote) · [官网](https://cateacc.github.io) · 个人维护 · 中文 README
+⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CatEacc/android-remote) · [官网](https://cateacc.github.io) · 个人维护 · 中文 README
 
 **给个人用户的开源全平台 60 FPS 远控与安卓 AI 操控 MCP 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CatEacc/android-remote 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 18
-    line [5, 17]
+    title "CatEacc/android-remote 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 19
+    line [5, 17, 18]
 ```
 
-2026-12-07 5 → 2026-12-09 17（+12）
+2026-12-07 5 → 2026-12-10 18（+13）
 
 
 ---

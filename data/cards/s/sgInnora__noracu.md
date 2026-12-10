@@ -1,6 +1,6 @@
 # sgInnora/noracu
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sgInnora/noracu) · [官网](https://www.npmjs.com/package/noracu) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sgInnora/noracu) · [官网](https://www.npmjs.com/package/noracu) · 个人维护 · 中文 README
 
 **本地 MCP 服务器：让 MCP 客户端操作 macOS 应用与浏览器**
 
@@ -46,12 +46,12 @@ noracu 是一个本地运行的 MCP 服务器，向 Claude Desktop、Claude Code
 ```mermaid
 xychart-beta
     title "sgInnora/noracu 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-10 4 → 2026-12-09 4（+0）
+2026-11-11 4 → 2026-12-10 3（-1）
 
 
 ---

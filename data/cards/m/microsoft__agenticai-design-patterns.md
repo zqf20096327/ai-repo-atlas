@@ -1,6 +1,6 @@
 # microsoft/agenticai-design-patterns
 
-⭐ 702 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/agenticai-design-patterns) · 组织维护
+⭐ 703 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/agenticai-design-patterns) · 组织维护
 
 **面向企业开发者的 Azure 上的 Agentic AI 设计模式目录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agenticai-design-patterns 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-15", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 693 --> 703
-    line [694, 695, 697, 698, 699, 700, 702]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 694 --> 704
+    line [695, 697, 698, 699, 700, 702, 703]
 ```
 
-2026-11-08 694 → 2026-12-09 702（+8）
+2026-11-11 695 → 2026-12-10 703（+8）
 
 
 ---

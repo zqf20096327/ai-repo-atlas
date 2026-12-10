@@ -1,6 +1,6 @@
 # lifeidle/llm-quant-benchmarks
 
-⭐ 17 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · 个人维护 · 中文 README
+⭐ 17 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · 个人维护 · 中文 README
 
 **GGUF 量化模型选型数据集与报告：保真度、保留率与帕累托前沿对比**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lifeidle/llm-quant-benchmarks 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-07 17 → 2026-12-09 17（+0）
+2026-12-07 17 → 2026-12-10 17（+0）
 
 
 ---

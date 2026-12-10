@@ -1,6 +1,6 @@
 # google-research/kauldron
 
-⭐ 366 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-research/kauldron) · [官网](https://kauldron.readthedocs.io/) · 组织维护
+⭐ 366 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-research/kauldron) · [官网](https://kauldron.readthedocs.io/) · 组织维护
 
 **面向研究迭代速度与模块化的 JAX/Flax 模型训练库**
 
@@ -45,12 +45,12 @@ Google Research 维护的机器学习模型训练库，基于 JAX/Flax 生态，
 ```mermaid
 xychart-beta
     title "google-research/kauldron 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 359 --> 367
     line [360, 361, 360, 361, 362, 363, 365, 366, 364, 365, 366, 366]
 ```
 
-2026-11-10 360 → 2026-12-09 366（+6）
+2026-11-11 360 → 2026-12-10 366（+6）
 
 
 ---

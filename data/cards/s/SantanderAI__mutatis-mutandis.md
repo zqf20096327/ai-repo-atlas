@@ -1,6 +1,6 @@
 # SantanderAI/mutatis-mutandis
 
-⭐ 25 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/mutatis-mutandis) · [官网](https://github.com/SantanderAI) · 组织维护
+⭐ 26 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/mutatis-mutandis) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **反事实情景测试的歧视审计研究代码（论文配套）**
 
@@ -46,12 +46,12 @@ Santander AI Lab 与比萨大学论文《Mutatis Mutandis: Revisiting the Compar
 ```mermaid
 xychart-beta
     title "SantanderAI/mutatis-mutandis 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

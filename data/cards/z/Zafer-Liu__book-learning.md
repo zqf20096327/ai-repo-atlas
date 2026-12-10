@@ -1,6 +1,6 @@
 # Zafer-Liu/book-learning
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/Zafer-Liu/book-learning) · 个人维护 · 中文 README
+⭐ 46 · Python · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/Zafer-Liu/book-learning) · 个人维护 · 中文 README
 
 **自托管多账户教材学习助手：AI 回答逐句附原文引用**
 
@@ -45,12 +45,12 @@ Flask 单实例自托管应用，上传 Markdown/TXT/DOCX 教材后提供问答�
 ```mermaid
 xychart-beta
     title "Zafer-Liu/book-learning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-10 45 → 2026-12-09 45（+0）
+2026-11-11 45 → 2026-12-10 46（+1）
 
 
 ---

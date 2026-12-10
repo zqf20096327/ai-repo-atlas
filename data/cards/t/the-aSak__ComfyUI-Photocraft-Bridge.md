@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-Photocraft-Bridge
 
-⭐ 23 · Python · Unlicense · 推送 2026-10-23 · [GitHub](https://github.com/the-aSak/ComfyUI-Photocraft-Bridge) · 个人维护
+⭐ 24 · Python · Unlicense · 推送 2026-10-23 · [GitHub](https://github.com/the-aSak/ComfyUI-Photocraft-Bridge) · 个人维护
 
 **连接 ComfyUI 工作流与 PhotoCraft 图像编辑器的两个节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "the-aSak/ComfyUI-Photocraft-Bridge 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-12-05 23 → 2026-12-09 23（+0）
+2026-12-05 23 → 2026-12-10 24（+1）
 
 
 ---

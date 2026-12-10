@@ -1,6 +1,6 @@
 # arsbr/Veritensor
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/arsbr/Veritensor) · [官网](https://www.veritensor.com) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/arsbr/Veritensor) · [官网](https://www.veritensor.com) · 个人维护
 
 **AI 供应链安全扫描器：静态扫描模型、数据集、RAG 文档与笔记本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "arsbr/Veritensor 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 87 --> 93
-    line [88, 89, 90, 91, 92]
+    title "arsbr/Veritensor 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 87 --> 94
+    line [88, 89, 90, 91, 92, 93]
 ```
 
-2026-11-10 88 → 2026-12-09 92（+4）
+2026-11-11 88 → 2026-12-10 93（+5）
 
 
 ---

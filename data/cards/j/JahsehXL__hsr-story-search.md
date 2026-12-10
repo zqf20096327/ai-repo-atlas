@@ -1,6 +1,6 @@
 # JahsehXL/hsr-story-search
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JahsehXL/hsr-story-search) · [官网](https://jahsehxx.dpdns.org) · 个人维护 · 中文 README
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JahsehXL/hsr-story-search) · [官网](https://jahsehxx.dpdns.org) · 个人维护 · 中文 README
 
 **星穹铁道剧情检索与上下文阅读工具，服务内容创作者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JahsehXL/hsr-story-search 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-04 7 → 2026-12-09 8（+1）
+2026-12-04 7 → 2026-12-10 9（+2）
 
 
 ---

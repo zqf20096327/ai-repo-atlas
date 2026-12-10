@@ -1,6 +1,6 @@
 # TangleML/tangle
 
-⭐ 519 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/TangleML/tangle) · [官网](https://tangleml.com/) · 组织维护
+⭐ 520 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/TangleML/tangle) · [官网](https://tangleml.com/) · 组织维护
 
 **给 ML 从业者的可视化编排工具：搭建并运行 ML pipeline**
 
@@ -45,13 +45,13 @@ Tangle 是一个用于构建和运行机器学习实验与生产 pipeline 的 We
 
 ```mermaid
 xychart-beta
-    title "TangleML/tangle 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 515 --> 520
-    line [516, 518, 519]
+    title "TangleML/tangle 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 515 --> 521
+    line [516, 518, 519, 520]
 ```
 
-2026-11-10 516 → 2026-12-09 519（+3）
+2026-11-11 516 → 2026-12-10 520（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ovshake/nano-vllm
 
-⭐ 233 · Python · Apache-2.0 · 推送 2026-01-25 · [GitHub](https://github.com/ovshake/nano-vllm) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-01-25 · [GitHub](https://github.com/ovshake/nano-vllm) · 个人维护
 
 **面向学习者的极简 LLM 推理引擎实现，讲解推理原理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ovshake/nano-vllm 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 231 --> 234
-    line [233, 232, 233, 233]
+    title "ovshake/nano-vllm 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 231 --> 235
+    line [232, 233, 234]
 ```
 
-2026-11-10 233 → 2026-12-09 233（+0）
+2026-11-11 232 → 2026-12-10 234（+2）
 
 
 ---

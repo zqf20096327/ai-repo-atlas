@@ -45,13 +45,13 @@ blader/humanizer 的 fork，作为 Claude Code/Cowork 的 skill 安装：检测�
 
 ```mermaid
 xychart-beta
-    title "pielas-activy/humanizer-pl 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-12-09"]
+    title "pielas-activy/humanizer-pl 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 16
-    line [11, 12, 14, 15]
+    line [11, 12, 14, 15, 15]
 ```
 
-2026-11-10 11 → 2026-12-09 15（+4）
+2026-11-11 11 → 2026-12-10 15（+4）
 
 
 ---

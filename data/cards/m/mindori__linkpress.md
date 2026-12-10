@@ -1,6 +1,6 @@
 # mindori/linkpress
 
-⭐ 54 · TypeScript · MIT · 推送 2026-02-01 · [GitHub](https://github.com/mindori/linkpress) · [官网](https://www.npmjs.com/package/linkpress) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-02-01 · [GitHub](https://github.com/mindori/linkpress) · [官网](https://www.npmjs.com/package/linkpress) · 个人维护
 
 **将 Slack 链接整理为带 AI 摘要的个人技术杂志**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 CLI 工具：从用户连接的 Slack 频道与 Saved Messa
 ```mermaid
 xychart-beta
     title "mindori/linkpress 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 52 --> 55
+    line [54, 53]
 ```
 
-2026-11-10 54 → 2026-12-09 54（+0）
+2026-11-11 54 → 2026-12-10 53（-1）
 
 
 ---

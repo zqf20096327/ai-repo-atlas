@@ -1,6 +1,6 @@
 # Venomalia/HDcube
 
-⭐ 85 · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/Venomalia/HDcube) · 个人维护
+⭐ 86 · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/Venomalia/HDcube) · 个人维护
 
 **面向 GameCube/Wii 纹理放大修复的 ESRGAN 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Venomalia/HDcube 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86]
 ```
 
-2026-11-10 84 → 2026-12-09 85（+1）
+2026-11-11 84 → 2026-12-10 86（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # fw-ai-external/cookbook
 
-⭐ 252 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/fw-ai-external/cookbook) · [官网](https://fireworks.ai/docs) · 组织维护
+⭐ 252 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/fw-ai-external/cookbook) · [官网](https://fireworks.ai/docs) · 组织维护
 
 **面向开发者的 Fireworks 训练配方库与 AI agent 技能集**
 
@@ -44,13 +44,13 @@ Fireworks 官方 cookbook：提供 GRPO/IGPO/PPO、DPO/ORPO、SFT、蒸馏与嵌
 
 ```mermaid
 xychart-beta
-    title "fw-ai-external/cookbook 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09"]
+    title "fw-ai-external/cookbook 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 240 --> 253
-    line [241, 242, 243, 244, 245, 247, 248, 249, 251, 252]
+    line [241, 242, 243, 244, 245, 247, 248, 249, 251, 252, 252]
 ```
 
-2026-11-10 241 → 2026-12-09 252（+11）
+2026-11-11 241 → 2026-12-10 252（+11）
 
 
 ---

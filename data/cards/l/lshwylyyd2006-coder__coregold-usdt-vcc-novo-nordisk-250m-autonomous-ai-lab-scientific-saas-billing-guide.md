@@ -1,6 +1,6 @@
 # lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide
 
-⭐ 14 · 推送 2026-12-04 · [GitHub](https://github.com/lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 36 · 推送 2026-12-04 · [GitHub](https://github.com/lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **科研团队订阅海外 SaaS 的虚拟卡支付操作指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 15
-    line [4, 14]
+    title "lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 39
+    line [4, 14, 36]
 ```
 
-2026-12-05 4 → 2026-12-09 14（+10）
+2026-12-05 4 → 2026-12-10 36（+32）
 
 
 ---

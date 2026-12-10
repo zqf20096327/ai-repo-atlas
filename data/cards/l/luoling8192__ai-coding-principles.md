@@ -1,6 +1,6 @@
 # luoling8192/ai-coding-principles
 
-⭐ 174 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/luoling8192/ai-coding-principles) · 个人维护 · 中文 README
+⭐ 175 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/luoling8192/ai-coding-principles) · 个人维护 · 中文 README
 
 **Claude Code 编码纪律与系统设计技能集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "luoling8192/ai-coding-principles 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 172 --> 175
-    line [173, 174, 174]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 172 --> 176
+    line [173, 174, 175]
 ```
 
-2026-11-10 173 → 2026-12-09 174（+1）
+2026-11-11 173 → 2026-12-10 175（+2）
 
 
 ---

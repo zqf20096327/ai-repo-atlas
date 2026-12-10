@@ -1,6 +1,6 @@
 # dimzachar/DataTalksClub-Projects
 
-⭐ 25 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/dimzachar/DataTalksClub-Projects) · [官网](https://datatalksclub-projects.streamlit.app/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/dimzachar/DataTalksClub-Projects) · [官网](https://datatalksclub-projects.streamlit.app/) · 个人维护
 
 **抓取并分析 DataTalksClub 课程项目提交的 Streamlit 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dimzachar/DataTalksClub-Projects 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

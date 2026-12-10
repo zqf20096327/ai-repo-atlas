@@ -1,6 +1,6 @@
 # russeell/jobfindsme
 
-⭐ 32 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/russeell/jobfindsme) · [官网](https://github.com/russeell/jobfindsme/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/russeell/jobfindsme) · [官网](https://github.com/russeell/jobfindsme/releases/latest) · 个人维护 · 中文 README
 
 **面向中文求职者的本地优先 AI 求职桌面助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "russeell/jobfindsme 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 31, 32, 32]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 31, 32, 33]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 33（+2）
 
 
 ---

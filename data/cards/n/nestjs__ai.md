@@ -1,6 +1,6 @@
 # nestjs/ai
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nestjs/ai) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nestjs/ai) · 组织维护
 
 **Nest 框架的 AI 模块：依赖注入方式接入语言模型与构建 agent**
 
@@ -46,12 +46,12 @@ NestJS 官方生态的 AI 集成模块，基于 Vercel AI SDK 构建：通过命
 ```mermaid
 xychart-beta
     title "nestjs/ai 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-23", "2026-12-10"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-10 19 → 2026-12-09 22（+3）
+2026-11-11 19 → 2026-12-10 22（+3）
 
 
 ---

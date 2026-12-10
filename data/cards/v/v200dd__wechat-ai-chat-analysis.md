@@ -1,6 +1,6 @@
 # v200dd/wechat-ai-chat-analysis
 
-⭐ 8 · Objective-C · MIT · 推送 2026-11-01 · [GitHub](https://github.com/v200dd/wechat-ai-chat-analysis) · 个人维护 · 中文 README
+⭐ 9 · Objective-C · MIT · 推送 2026-11-01 · [GitHub](https://github.com/v200dd/wechat-ai-chat-analysis) · 个人维护 · 中文 README
 
 **越狱 iOS 微信内嵌 AI 助手：意图分析与建议回复**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "v200dd/wechat-ai-chat-analysis 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "v200dd/wechat-ai-chat-analysis 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-11-10 5 → 2026-12-09 8（+3）
+2026-11-11 6 → 2026-12-10 9（+3）
 
 
 ---

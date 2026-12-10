@@ -1,6 +1,6 @@
 # eigenvue/eigenvue
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/eigenvue/eigenvue) · [官网](https://eigenvue.web.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/eigenvue/eigenvue) · [官网](https://eigenvue.web.app) · 个人维护
 
 **面向学习者的深度学习、生成式 AI 与量子算法交互式可视化教学平台**
 
@@ -46,12 +46,12 @@ Eigenvue 提供 27 个算法的逐步动画可视化，覆盖经典算法、深�
 ```mermaid
 xychart-beta
     title "eigenvue/eigenvue 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

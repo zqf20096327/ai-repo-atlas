@@ -1,6 +1,6 @@
 # tokayye/InterviewAssistantAndroid
 
-⭐ 6 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
+⭐ 7 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
 
 **Android 面试辅助应用：实时转写面试问题并生成可编辑建议回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tokayye/InterviewAssistantAndroid 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-05 5 → 2026-12-09 6（+1）
+2026-12-05 5 → 2026-12-10 7（+2）
 
 
 ---

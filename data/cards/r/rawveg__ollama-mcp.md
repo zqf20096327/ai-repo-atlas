@@ -1,6 +1,6 @@
 # rawveg/ollama-mcp
 
-⭐ 182 · TypeScript · AGPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/rawveg/ollama-mcp) · 个人维护
+⭐ 183 · TypeScript · AGPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/rawveg/ollama-mcp) · 个人维护
 
 **把 Ollama SDK 全量封装为 MCP 工具的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rawveg/ollama-mcp 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 177 --> 183
-    line [178, 179, 180, 181, 182, 182]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-30", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 177 --> 184
+    line [178, 179, 180, 181, 182, 183]
 ```
 
-2026-11-10 178 → 2026-12-09 182（+4）
+2026-11-11 178 → 2026-12-10 183（+5）
 
 
 ---

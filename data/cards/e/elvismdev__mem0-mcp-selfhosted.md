@@ -1,6 +1,6 @@
 # elvismdev/mem0-mcp-selfhosted
 
-⭐ 111 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/elvismdev/mem0-mcp-selfhosted) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/elvismdev/mem0-mcp-selfhosted) · 个人维护
 
 **Claude Code 的自托管 mem0 记忆 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elvismdev/mem0-mcp-selfhosted 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 110 --> 113
-    line [112, 111, 111]
+    line [112, 111, 112]
 ```
 
-2026-11-10 112 → 2026-12-09 111（-1）
+2026-11-11 112 → 2026-12-10 112（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HongZhaoHua/jstarcraft-ai
 
-⭐ 232 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/HongZhaoHua/jstarcraft-ai) · 个人维护 · 中文 README
+⭐ 232 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/HongZhaoHua/jstarcraft-ai) · 个人维护 · 中文 README
 
 **Java 机器学习框架，连接学术界与工业界的研发人员**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HongZhaoHua/jstarcraft-ai 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-10"]
     y-axis "stars" 231 --> 234
     line [233, 232, 232]
 ```
 
-2026-11-27 233 → 2026-12-09 232（-1）
+2026-11-27 233 → 2026-12-10 232（-1）
 
 
 ---

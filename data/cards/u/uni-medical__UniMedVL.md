@@ -1,6 +1,6 @@
 # uni-medical/UniMedVL
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/uni-medical/UniMedVL) · 组织维护
+⭐ 116 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/uni-medical/UniMedVL) · 组织维护
 
 **医学多模态基础模型：单一 14B 检查点统一理解与生成**
 
@@ -44,13 +44,13 @@ UniMedVL 是 ICML 2026 论文的官方实现，为统一医学视觉-语言基�
 
 ```mermaid
 xychart-beta
-    title "uni-medical/UniMedVL 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 111 --> 115
-    line [112, 113, 114]
+    title "uni-medical/UniMedVL 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 116]
 ```
 
-2026-11-10 112 → 2026-12-09 114（+2）
+2026-11-11 112 → 2026-12-10 116（+4）
 
 
 ---

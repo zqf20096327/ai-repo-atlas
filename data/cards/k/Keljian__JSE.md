@@ -46,13 +46,13 @@ Electron+React 桌面应用，底层为 Python worker 与 SQLite 存储。功能
 
 ```mermaid
 xychart-beta
-    title "Keljian/JSE 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Keljian/JSE 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-10 30 → 2026-12-09 31（+1）
+2026-11-11 30 → 2026-12-10 31（+1）
 
 
 ---

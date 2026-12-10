@@ -1,6 +1,6 @@
 # fengbintu/Neural-Networks-on-Silicon
 
-⭐ 2,135 · 推送 2026-03-30 · [GitHub](https://github.com/fengbintu/Neural-Networks-on-Silicon) · 个人维护
+⭐ 2,136 · 推送 2026-03-30 · [GitHub](https://github.com/fengbintu/Neural-Networks-on-Silicon) · 个人维护
 
 **AI 芯片与体系结构方向的研究论文收集清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fengbintu/Neural-Networks-on-Silicon 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-10"]
     y-axis "stars" 2134 --> 2138
-    line [2136, 2137, 2136, 2135, 2135]
+    line [2136, 2137, 2136, 2135, 2136]
 ```
 
-2026-11-10 2,136 → 2026-12-09 2,135（-1）
+2026-11-11 2,136 → 2026-12-10 2,136（+0）
 
 
 ---

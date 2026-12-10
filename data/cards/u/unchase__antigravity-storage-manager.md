@@ -1,6 +1,6 @@
 # unchase/antigravity-storage-manager
 
-⭐ 130 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/unchase/antigravity-storage-manager) · 个人维护
+⭐ 132 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/unchase/antigravity-storage-manager) · 个人维护
 
 **给 Antigravity 用户的 VS Code 配额监控与会话同步扩展**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "unchase/antigravity-storage-manager 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 116 --> 132
-    line [117, 118, 119, 120, 127, 126, 127, 128, 129, 131, 130, 130]
+    title "unchase/antigravity-storage-manager 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 117 --> 133
+    line [118, 119, 120, 127, 126, 127, 128, 129, 131, 130, 132]
 ```
 
-2026-11-10 117 → 2026-12-09 130（+13）
+2026-11-11 118 → 2026-12-10 132（+14）
 
 
 ---

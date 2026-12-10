@@ -41,6 +41,18 @@
 > L67: - **On-Device Transcription**: Transcribes recordings locally using macOS `Speech` (`SFSpeechRecognizer`) with Neur
 > L68: - **Dual-Track Speaker Diarization**: Uses the two-channel `.MOV` recording captured by iOS (Track 0 = local microp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "levontumanyan/callvault 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-09 6 → 2026-12-10 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a42be9785f45` · [字段定义](../../DATASET.md)*

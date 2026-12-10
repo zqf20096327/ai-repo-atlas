@@ -1,6 +1,6 @@
 # ChiefNakor/comfyui-blackwell-docker
 
-⭐ 37 · Dockerfile · MIT · 推送 2026-01-28 · [GitHub](https://github.com/ChiefNakor/comfyui-blackwell-docker) · 个人维护
+⭐ 38 · Dockerfile · MIT · 推送 2026-01-28 · [GitHub](https://github.com/ChiefNakor/comfyui-blackwell-docker) · 个人维护
 
 **为 ComfyUI 提供 NVFP4 量化的 Docker 部署方案，面向 RTX 50 系列**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChiefNakor/comfyui-blackwell-docker 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

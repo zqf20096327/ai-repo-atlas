@@ -1,6 +1,6 @@
 # SourceShift/mini-ork
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/SourceShift/mini-ork) · [官网](https://miniork.dev) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SourceShift/mini-ork) · [官网](https://miniork.dev) · 组织维护
 
 **给 AI agent 的任务操作系统：用执行证据核验每次修复**
 
@@ -46,12 +46,12 @@ mini-ork 把一个目标变成跨多模型的计划化运行：classify→plan�
 ```mermaid
 xychart-beta
     title "SourceShift/mini-ork 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-02", "2026-12-10"]
     y-axis "stars" 33 --> 36
     line [35, 34, 35, 35]
 ```
 
-2026-11-10 35 → 2026-12-09 35（+0）
+2026-11-11 35 → 2026-12-10 35（+0）
 
 
 ---

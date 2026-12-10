@@ -1,6 +1,6 @@
 # kian-irani/Jarvis-android
 
-⭐ 11 · Kotlin · NOASSERTION · 推送 2026-06-29 · [GitHub](https://github.com/kian-irani/Jarvis-android) · [官网](https://t.me/kian_irani_cdn_f) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 驱动的 Android 启动器与个人智能层**
 
@@ -11,7 +11,7 @@ Vision OS（原 Jarvis-android）是一个 Android 启动器与个人智能层�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

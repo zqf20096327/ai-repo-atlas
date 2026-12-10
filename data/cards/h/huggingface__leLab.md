@@ -1,6 +1,6 @@
 # huggingface/leLab
 
-⭐ 214 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/leLab) · [官网](https://huggingface.co/spaces/lerobot/LeLab) · 组织维护
+⭐ 214 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/leLab) · [官网](https://huggingface.co/spaces/lerobot/LeLab) · 组织维护
 
 **LeRobot 机器人学习工作流的官方 Web 图形界面**
 
@@ -44,13 +44,13 @@ Hugging Face LeRobot 团队维护的 Web 应用，把机械臂机器人学习全
 
 ```mermaid
 xychart-beta
-    title "huggingface/leLab 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
+    title "huggingface/leLab 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 207 --> 216
-    line [208, 209, 210, 211, 212, 213, 214, 215, 214]
+    line [208, 209, 210, 211, 212, 213, 214, 215, 214, 214]
 ```
 
-2026-11-10 208 → 2026-12-09 214（+6）
+2026-11-11 208 → 2026-12-10 214（+6）
 
 
 ---

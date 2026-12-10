@@ -1,6 +1,6 @@
 # Justmalhar/open-audio
 
-⭐ 96 · JavaScript · 推送 2025-12-14 · [GitHub](https://github.com/Justmalhar/open-audio) · [官网](https://tts-studio.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 OpenAI TTS 的网页文字转语音应用，可下载 MP3**
 

@@ -1,6 +1,6 @@
 # smithysw7/openreel
 
-⭐ 4 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/smithysw7/openreel) · [官网](https://github.com/smithysw7/openreel/raw/main/demo/openreel-demo.webm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的开源 AI 短片生成工作室，基于 ComfyUI**
 
@@ -11,7 +11,7 @@ OpenReel 是一个开源 AI 短片生成应用：输入一句 logline，生成 8
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # benchopt/benchmark_tsfm
 
-⭐ 17 · Python · 推送 2026-12-07 · [GitHub](https://github.com/benchopt/benchmark_tsfm) · 组织维护
+⭐ 20 · Python · 推送 2026-12-09 · [GitHub](https://github.com/benchopt/benchmark_tsfm) · 组织维护
 
 **基于 benchopt 的时间序列基础模型评测基准**
 
@@ -39,6 +39,18 @@
 
 > L4: This benchmark evaluates the performance of various time series foundation models (TSFM) on a range of datasets and 
 > L6: The goal is to provide a benchmark that evaluate the models on:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "benchopt/benchmark_tsfm 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 21
+    line [17, 20]
+```
+
+2026-12-09 17 → 2026-12-10 20（+3）
 
 
 ---

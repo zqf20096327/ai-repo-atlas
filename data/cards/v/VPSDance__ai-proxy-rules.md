@@ -1,6 +1,6 @@
 # VPSDance/ai-proxy-rules
 
-⭐ 827 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
+⭐ 834 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
 **AI 服务代理分流规则集：每日更新、多客户端适配**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VPSDance/ai-proxy-rules 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 802 --> 829
-    line [804, 807, 813, 820, 826, 827]
+    title "VPSDance/ai-proxy-rules 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 801 --> 837
+    line [804, 807, 813, 820, 826, 827, 834]
 ```
 
-2026-12-03 804 → 2026-12-09 827（+23）
+2026-12-03 804 → 2026-12-10 834（+30）
 
 
 ---

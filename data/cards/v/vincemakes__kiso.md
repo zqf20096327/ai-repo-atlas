@@ -1,6 +1,6 @@
 # vincemakes/kiso
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
 **持久化 agent 运行框架：崩溃后可恢复的编码 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vincemakes/kiso 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 90 --> 100
-    line [91, 93, 95, 96, 97, 98, 99, 99]
+    title "vincemakes/kiso 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 92 --> 100
+    line [93, 95, 96, 97, 98, 99, 99]
 ```
 
-2026-11-10 91 → 2026-12-09 99（+8）
+2026-11-11 93 → 2026-12-10 99（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # MetOffice/data_science_cop
 
-⭐ 26 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/MetOffice/data_science_cop) · 组织维护
+⭐ 26 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/MetOffice/data_science_cop) · 组织维护
 
 **Met Office 数据科学社区实践的示例与教程集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MetOffice/data_science_cop 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

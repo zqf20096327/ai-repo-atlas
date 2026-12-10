@@ -1,6 +1,6 @@
 # ahundt/ai-session-search
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ahundt/ai-session-search) · [官网](https://github.com/ahundt/ai-session-search) · 个人维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ahundt/ai-session-search) · [官网](https://github.com/ahundt/ai-session-search) · 个人维护
 
 **为 AI 编程 agent 用户索引检索本地会话历史**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahundt/ai-session-search 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 49 --> 86
-    line [52, 66, 74, 79, 81, 82, 83, 83]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 49 --> 87
+    line [52, 66, 74, 79, 81, 82, 83, 84]
 ```
 
-2026-11-10 52 → 2026-12-09 83（+31）
+2026-11-11 52 → 2026-12-10 84（+32）
 
 
 ---

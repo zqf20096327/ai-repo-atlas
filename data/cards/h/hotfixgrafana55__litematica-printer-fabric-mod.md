@@ -1,6 +1,6 @@
 # hotfixgrafana55/litematica-printer-fabric-mod
 
-⭐ 82 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hotfixgrafana55/litematica-printer-fabric-mod) · [官网](https://shuvashishdas.com/r/litematica-printer-fabric-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Minecraft 玩家的 Litematica 打印 Fabric 模组下载页**
 
@@ -11,7 +11,7 @@ README 自称提供 Litematica 1.21.4 的 Schematic Printer 与 EasyPlace Fabric
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

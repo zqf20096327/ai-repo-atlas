@@ -45,13 +45,13 @@ Intel 维护的统一安装器，用于在 Windows 与 Linux 上部署 Intel AI 
 
 ```mermaid
 xychart-beta
-    title "intel/aipc-devkit-install 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "intel/aipc-devkit-install 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 47 --> 50
-    line [48, 49]
+    line [48, 49, 49]
 ```
 
-2026-11-10 48 → 2026-12-09 49（+1）
+2026-11-11 48 → 2026-12-10 49（+1）
 
 
 ---

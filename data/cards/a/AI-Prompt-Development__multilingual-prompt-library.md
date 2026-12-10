@@ -1,6 +1,6 @@
 # AI-Prompt-Development/multilingual-prompt-library
 
-⭐ 11 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/multilingual-prompt-library) · [官网](https://AI-Prompt-Development.github.io/multilingual-prompt-library) · 个人维护
+⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/multilingual-prompt-library) · [官网](https://AI-Prompt-Development.github.io/multilingual-prompt-library) · 个人维护
 
 **面向使用 LLM 的开发者：15 种语言语义等价的提示词库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/multilingual-prompt-library 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-04 11 → 2026-12-09 11（+0）
+2026-12-04 11 → 2026-12-10 12（+1）
 
 
 ---

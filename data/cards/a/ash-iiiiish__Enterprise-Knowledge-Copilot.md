@@ -1,6 +1,6 @@
 # ash-iiiiish/Enterprise-Knowledge-Copilot
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ash-iiiiish/Enterprise-Knowledge-Copilot) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ash-iiiiish/Enterprise-Knowledge-Copilot) · 个人维护
 
 **企业知识助手：RAG + MCP 工具 + Self-RAG/CRAG 校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ash-iiiiish/Enterprise-Knowledge-Copilot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 11（-1）
 
 
 ---

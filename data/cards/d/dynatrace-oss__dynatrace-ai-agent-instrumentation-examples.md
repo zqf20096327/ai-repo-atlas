@@ -1,6 +1,6 @@
 # dynatrace-oss/dynatrace-ai-agent-instrumentation-examples
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
 **AI agent 可观测性示例集：将 agent 工作负载接入 Dynatrace 监控**
 
@@ -47,12 +47,12 @@ Dynatrace 官方维护的示例仓库，演示如何通过 OneAgent、OpenTeleme
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dynatrace-ai-agent-instrumentation-examples 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
     y-axis "stars" 90 --> 93
     line [91, 92, 92]
 ```
 
-2026-11-10 91 → 2026-12-09 92（+1）
+2026-11-11 91 → 2026-12-10 92（+1）
 
 
 ---

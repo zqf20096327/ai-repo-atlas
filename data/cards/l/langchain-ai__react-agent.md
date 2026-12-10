@@ -1,6 +1,6 @@
 # langchain-ai/react-agent
 
-⭐ 864 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/react-agent) · 组织维护
+⭐ 865 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/react-agent) · 组织维护
 
 **LangGraph 官方 ReAct agent 模板，供 Studio 中构建定制 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/react-agent 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 860 --> 865
-    line [861, 863, 862, 863, 862, 863, 864, 863, 864]
+    title "langchain-ai/react-agent 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 860 --> 866
+    line [861, 863, 862, 863, 862, 863, 864, 863, 864, 865]
 ```
 
-2026-11-10 861 → 2026-12-09 864（+3）
+2026-11-11 861 → 2026-12-10 865（+4）
 
 
 ---

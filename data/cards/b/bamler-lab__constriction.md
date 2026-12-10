@@ -1,6 +1,6 @@
 # bamler-lab/constriction
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/bamler-lab/constriction) · [官网](https://bamler-lab.github.io/constriction/) · 组织维护
+⭐ 115 · Rust · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/bamler-lab/constriction) · [官网](https://bamler-lab.github.io/constriction/) · 组织维护
 
 **面向研究与生产的可组合熵编码库（Python/Rust）**
 
@@ -45,12 +45,12 @@ constriction 提供一组可组合的熵编码算法（ANS、Range Coding、实�
 ```mermaid
 xychart-beta
     title "bamler-lab/constriction 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 110 --> 115
-    line [111, 112, 113, 114, 114]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 110 --> 116
+    line [111, 112, 113, 114, 115]
 ```
 
-2026-11-10 111 → 2026-12-09 114（+3）
+2026-11-11 111 → 2026-12-10 115（+4）
 
 
 ---

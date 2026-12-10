@@ -1,6 +1,6 @@
 # kklt92/awesome-ai-extensions
 
-⭐ 538 · CC0-1.0 · 推送 2026-04-08 · [GitHub](https://github.com/kklt92/awesome-ai-extensions) · 个人维护
+⭐ 539 · CC0-1.0 · 推送 2026-04-08 · [GitHub](https://github.com/kklt92/awesome-ai-extensions) · 个人维护
 
 **AI 浏览器扩展/插件策展清单，按用途分类收录**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "kklt92/awesome-ai-extensions 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-22", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 532 --> 539
-    line [533, 534, 535, 536, 537, 538]
+    title "kklt92/awesome-ai-extensions 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-22", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 532 --> 540
+    line [533, 534, 535, 536, 537, 538, 539]
 ```
 
-2026-11-10 533 → 2026-12-09 538（+5）
+2026-11-11 533 → 2026-12-10 539（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # kivio-app/kivio
 
-⭐ 618 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 642 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
 **桌面工作台：统一编排本机编码 CLI、Rust Agent 与屏幕 AI 工具**
 
@@ -41,6 +41,18 @@
 > L20: 不必替换本机已装好的 Claude Code、Codex 或 Antigravity——Kivio 用一个 **~33 MiB** 的原生桌面应用，把 **10+ 本地编码 CLI 调度与跨代理派工**、**纯 Rust 内置 A
 > L42: - **支持 10 款外部 CLI 代理** — 自动探测本机 `Claude Code`、`Codex CLI`、`Antigravity`、`Gemini CLI`、`OpenCode`、`Grok CLI`、`Kimi CL
 > L49: 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 `kivio-agent-sdk`。直接使用 API Key、中转服务或本地模型（Ollama / vLLM / LM Studio）时，内置运行时的工具循环与最
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kivio-app/kivio 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 616 --> 644
+    line [618, 642]
+```
+
+2026-12-09 618 → 2026-12-10 642（+24）
 
 
 ---

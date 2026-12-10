@@ -1,6 +1,6 @@
 # PerryLink/dsh-checkpoint-rewind
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-checkpoint-rewind) · [官网](https://www.npmjs.com/package/dsh-checkpoint-rewind) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-checkpoint-rewind) · [官网](https://www.npmjs.com/package/dsh-checkpoint-rewind) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供三态检查点与一键 /rewind 回退的插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-checkpoint-rewind 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-10"]
     y-axis "stars" 29 --> 36
     line [30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-10 30 → 2026-12-09 35（+5）
+2026-11-11 30 → 2026-12-10 35（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # tuvl-io/tuvl
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tuvl-io/tuvl) · [官网](https://tuvl.org) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tuvl-io/tuvl) · [官网](https://tuvl.org) · 组织维护
 
 **为 AI agent 提供 YAML 声明式工作流引擎与运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tuvl-io/tuvl 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-10 7 → 2026-12-09 7（+0）
+2026-11-11 7 → 2026-12-10 7（+0）
 
 
 ---

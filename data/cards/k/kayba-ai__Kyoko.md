@@ -1,6 +1,6 @@
 # kayba-ai/Kyoko
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/kayba-ai/Kyoko) · [官网](https://kayba-ai.com) · 组织维护
+⭐ 99 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/kayba-ai/Kyoko) · [官网](https://kayba-ai.com) · 组织维护
 
 **本地化 AI agent 遥测调试与修复系统：测量、定位并改进 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayba-ai/Kyoko 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 98 --> 101
+    line [100, 99]
 ```
 
-2026-11-10 100 → 2026-12-09 100（+0）
+2026-11-11 100 → 2026-12-10 99（-1）
 
 
 ---

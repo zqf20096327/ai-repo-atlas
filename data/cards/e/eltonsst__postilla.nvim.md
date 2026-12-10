@@ -1,6 +1,6 @@
 # eltonsst/postilla.nvim
 
-⭐ 23 · Lua · MIT · 推送 2026-12-01 · [GitHub](https://github.com/eltonsst/postilla.nvim) · 个人维护
+⭐ 23 · Lua · MIT · 推送 2026-12-08 · [GitHub](https://github.com/eltonsst/postilla.nvim) · 个人维护
 
 **Neovim 插件：逐行给 AI 代理代码写行内评审注释并导出反馈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eltonsst/postilla.nvim 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    title "eltonsst/postilla.nvim 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-09", "2026-12-10"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 23（+2）
 
 
 ---

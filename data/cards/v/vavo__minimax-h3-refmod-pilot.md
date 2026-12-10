@@ -1,6 +1,6 @@
 # vavo/minimax-h3-refmod-pilot
 
-⭐ 11 · JavaScript · 推送 2026-10-09 · [GitHub](https://github.com/vavo/minimax-h3-refmod-pilot) · [官网](https://www.lorapilot.com) · 组织维护
+⭐ 12 · JavaScript · 推送 2026-10-09 · [GitHub](https://github.com/vavo/minimax-h3-refmod-pilot) · [官网](https://www.lorapilot.com) · 组织维护
 
 **给 ComfyUI 用户的 MiniMax H3 角色参考视频生成工作流包**
 
@@ -40,6 +40,18 @@
 > L5: Simple and intuitive ComfyUI workflows for MiniMax H3 character references, by LoRA Pilot.
 > L25: **Generate a video:** choose references, edit the scene and settings, and view the output.
 > L142: Development preview. The original generation path passed live text/vision encoding with three bundles (24 independ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vavo/minimax-h3-refmod-pilot 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-09 11 → 2026-12-10 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlnjsh/ai-research-radar
 
-⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mlnjsh/ai-research-radar) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mlnjsh/ai-research-radar) · 个人维护
 
 **自更新的 arXiv AI 论文追踪器，每 6 小时自动汇总分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlnjsh/ai-research-radar 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

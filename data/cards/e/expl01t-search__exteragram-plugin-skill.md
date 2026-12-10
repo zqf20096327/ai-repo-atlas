@@ -1,6 +1,6 @@
 # expl01t-search/exteragram-plugin-skill
 
-⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/expl01t-search/exteragram-plugin-skill) · [官网](https://plugins.exteragram.app/docs) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/expl01t-search/exteragram-plugin-skill) · [官网](https://plugins.exteragram.app/docs) · 个人维护
 
 **帮 AI 编码代理编写/修复/打包 exteraGram 插件的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "expl01t-search/exteragram-plugin-skill 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-04 4 → 2026-12-09 5（+1）
+2026-12-04 4 → 2026-12-10 5（+1）
 
 
 ---

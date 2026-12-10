@@ -1,6 +1,6 @@
 # CHSZLab/AgenticAlgorithmEngineering
 
-⭐ 186 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
+⭐ 187 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
 **把自主 agent 变成算法工程师的 Claude Code/Codex 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CHSZLab/AgenticAlgorithmEngineering 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 23 --> 200
-    line [37, 67, 143, 161, 170, 176, 178, 179, 183, 184, 186, 186]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 22 --> 202
+    line [37, 67, 143, 161, 170, 176, 178, 179, 183, 184, 186, 187]
 ```
 
-2026-11-22 37 → 2026-12-09 186（+149）
+2026-11-22 37 → 2026-12-10 187（+150）
 
 
 ---

@@ -1,6 +1,6 @@
 # anefzaoui/my-ai-coding-rules
 
-⭐ 15 · 推送 2026-08-25 · [GitHub](https://github.com/anefzaoui/my-ai-coding-rules) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人积累的 AI 编码助手提示词与规则合集**
 

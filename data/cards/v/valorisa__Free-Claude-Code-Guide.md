@@ -1,6 +1,6 @@
 # valorisa/Free-Claude-Code-Guide
 
-⭐ 14 · Dockerfile · MIT · 推送 2026-05-04 · [GitHub](https://github.com/valorisa/Free-Claude-Code-Guide) · 个人维护
+⭐ 16 · Dockerfile · MIT · 推送 2026-05-04 · [GitHub](https://github.com/valorisa/Free-Claude-Code-Guide) · 个人维护
 
 **Free Claude Code 代理的安装使用指南文档（Windows/macOS/Linux）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "valorisa/Free-Claude-Code-Guide 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 16]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 11 → 2026-12-10 16（+5）
 
 
 ---

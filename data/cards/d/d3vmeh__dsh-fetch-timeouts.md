@@ -1,6 +1,6 @@
 # d3vmeh/dsh-fetch-timeouts
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/d3vmeh/dsh-fetch-timeouts) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/d3vmeh/dsh-fetch-timeouts) · 个人维护
 
 **DeepSeek Harness 插件：提高 Node HTTP 超时避免慢速本地模型被切断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d3vmeh/dsh-fetch-timeouts 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 13（+2）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

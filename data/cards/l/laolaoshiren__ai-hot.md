@@ -1,6 +1,6 @@
 # laolaoshiren/ai-hot
 
-⭐ 89 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 组织维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 组织维护 · 中文 README
 
 **中文 AI 工具/模型/Agent/新闻导航与热榜聚合站**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "laolaoshiren/ai-hot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 87 --> 91
+    line [88, 89, 90]
 ```
 
-2026-11-10 88 → 2026-12-09 89（+1）
+2026-11-11 88 → 2026-12-10 90（+2）
 
 
 ---

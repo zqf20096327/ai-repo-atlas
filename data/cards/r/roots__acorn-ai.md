@@ -43,13 +43,13 @@ Roots 维护的 Acorn 扩展包：在 WordPress 环境中引入 laravel/ai 的�
 
 ```mermaid
 xychart-beta
-    title "roots/acorn-ai 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "roots/acorn-ai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-11-10 25 → 2026-12-09 27（+2）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

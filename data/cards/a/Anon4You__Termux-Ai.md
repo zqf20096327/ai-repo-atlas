@@ -1,6 +1,6 @@
 # Anon4You/Termux-Ai
 
-⭐ 211 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Anon4You/Termux-Ai) · 个人维护
+⭐ 212 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Anon4You/Termux-Ai) · 个人维护
 
 **Termux 终端 AI 客户端：20+ 提供商聊天/代码/图像生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Anon4You/Termux-Ai 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 210 --> 212
-    line [211, 211]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 210 --> 213
+    line [211, 212]
 ```
 
-2026-12-07 211 → 2026-12-09 211（+0）
+2026-12-07 211 → 2026-12-10 212（+1）
 
 
 ---

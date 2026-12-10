@@ -1,6 +1,6 @@
 # skymanbp/CodeEraser
 
-⭐ 16 · Haskell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/skymanbp/CodeEraser) · [官网](https://codeeraser.dev) · 个人维护 · 中文 README
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/skymanbp/CodeEraser) · [官网](https://codeeraser.dev) · 个人维护 · 中文 README
 
 **拦截 agent 重复/膨胀写入的确定性写时守卫与代码质量工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "skymanbp/CodeEraser 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "skymanbp/CodeEraser 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-11-10 14 → 2026-12-09 16（+2）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

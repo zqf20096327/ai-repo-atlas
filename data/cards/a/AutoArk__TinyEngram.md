@@ -1,6 +1,6 @@
 # AutoArk/TinyEngram
 
-⭐ 1,344 · Python · 推送 2026-05-21 · [GitHub](https://github.com/AutoArk/TinyEngram) · 组织维护
+⭐ 1,343 · Python · 推送 2026-05-21 · [GitHub](https://github.com/AutoArk/TinyEngram) · 组织维护
 
 **在 Qwen 与 Stable Diffusion 上复现/扩展 Engram 记忆注入的研究代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AutoArk/TinyEngram 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-10"]
     y-axis "stars" 1341 --> 1346
-    line [1342, 1343, 1345, 1344, 1344]
+    line [1342, 1343, 1345, 1344, 1343]
 ```
 
-2026-11-10 1,342 → 2026-12-09 1,344（+2）
+2026-11-11 1,342 → 2026-12-10 1,343（+1）
 
 
 ---

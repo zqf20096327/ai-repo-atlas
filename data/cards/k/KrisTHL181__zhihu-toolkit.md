@@ -1,6 +1,6 @@
 # KrisTHL181/zhihu-toolkit
 
-⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KrisTHL181/zhihu-toolkit) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/KrisTHL181/zhihu-toolkit) · 个人维护
 
 **把终端变成知乎全功能客户端的 CLI 工具包**
 
@@ -47,12 +47,12 @@ zhihu-cli 是一个非官方的知乎命令行客户端与开发者工具包：�
 ```mermaid
 xychart-beta
     title "KrisTHL181/zhihu-toolkit 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-10 30 → 2026-12-09 33（+3）
+2026-11-11 30 → 2026-12-10 33（+3）
 
 
 ---

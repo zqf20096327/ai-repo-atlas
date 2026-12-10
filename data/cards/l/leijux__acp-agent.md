@@ -1,6 +1,6 @@
 # leijux/acp-agent
 
-⭐ 3 · Go · 推送 2026-12-04 · [GitHub](https://github.com/leijux/acp-agent) · [官网](https://github.com/leijux/acp-agent/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Go 编写的单文件终端编码 agent：内置 shell/JS 与上下文压缩**
 

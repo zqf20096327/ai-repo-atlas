@@ -1,6 +1,6 @@
 # logan0116/tableflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
 
 **面向 AI Agent 协作的研发治理看板：人只读、Agent 写**
 
@@ -39,6 +39,18 @@
 
 > L6: **面向AI Agent的研发看板：人只读，Agent写，发布闸门由计算字段算出来。**
 > L131: `skills/` 下 9 个技能把流程封装成可调用的动作（Claude Code / DSH 等 Agent 可直接加载）：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "logan0116/tableflow 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # youssefvdel/point-here
 
-⭐ 4 · 推送 2026-11-10 · [GitHub](https://github.com/youssefvdel/point-here) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编程 agent 的技能与工具指针清单**
 

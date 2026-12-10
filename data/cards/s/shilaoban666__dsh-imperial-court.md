@@ -1,6 +1,6 @@
 # shilaoban666/dsh-imperial-court
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/shilaoban666/dsh-imperial-court) · [官网](https://shilaoban666.github.io/dsh-imperial-court/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 多工具协作插件：一家 AI 工具拟方案、另一家审、批红才合并**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

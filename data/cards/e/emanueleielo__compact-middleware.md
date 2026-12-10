@@ -1,6 +1,6 @@
 # emanueleielo/compact-middleware
 
-⭐ 48 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/emanueleielo/compact-middleware) · [官网](https://pypi.org/project/compact-middleware/) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/emanueleielo/compact-middleware) · [官网](https://pypi.org/project/compact-middleware/) · 个人维护
 
 **DeepAgents 中间件：移植 Claude Code 的上下文压缩管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emanueleielo/compact-middleware 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-11-10 47 → 2026-12-09 48（+1）
+2026-11-11 47 → 2026-12-10 48（+1）
 
 
 ---

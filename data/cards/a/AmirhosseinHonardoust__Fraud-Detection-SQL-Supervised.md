@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Fraud-Detection-SQL-Supervised
 
-⭐ 33 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/Fraud-Detection-SQL-Supervised) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/Fraud-Detection-SQL-Supervised) · 个人维护
 
 **SQL+Python 欺诈交易风险排序流水线：供人工复核而非自动决策**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Fraud-Detection-SQL-Supervised 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 31 --> 34
+    line [33, 32]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 32（-1）
 
 
 ---

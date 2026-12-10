@@ -1,6 +1,6 @@
 # Suro-One/Hyena-Hierarchy
 
-⭐ 48 · Python · 推送 2026-03-30 · [GitHub](https://github.com/Suro-One/Hyena-Hierarchy) · [官网](https://www.youtube.com/watch?v=jwT__og3epg) · 个人维护
+⭐ 47 · Python · 推送 2026-03-30 · [GitHub](https://github.com/Suro-One/Hyena-Hierarchy) · [官网](https://www.youtube.com/watch?v=jwT__og3epg) · 个人维护
 
 **训练字符级语言模型的 Hyena 卷积架构实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Suro-One/Hyena-Hierarchy 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 46 --> 49
+    line [48, 47]
 ```
 
-2026-11-10 48 → 2026-12-09 48（+0）
+2026-11-11 48 → 2026-12-10 47（-1）
 
 
 ---

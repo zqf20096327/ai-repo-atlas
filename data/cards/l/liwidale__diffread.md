@@ -40,6 +40,18 @@
 > L15: Coding agents re-read the same source files across turns after running formatters, linters, tests or branch switche
 > L147: - **Support for 16 coding agents over one local binary.** Routes Anthropic Messages, OpenAI Responses, OpenAI Chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liwidale/diffread 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6ab7eca3a837` · [字段定义](../../DATASET.md)*

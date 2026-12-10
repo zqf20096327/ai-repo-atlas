@@ -1,6 +1,6 @@
 # evo-design/proto-tools
 
-⭐ 149 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/evo-design/proto-tools) · [官网](https://proto.evodesign.org/docs/tools/introduction) · 组织维护
+⭐ 149 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/evo-design/proto-tools) · [官网](https://proto.evodesign.org/docs/tools/introduction) · 组织维护
 
 **为计算生物学与生物 AI 工具提供统一接口的 Python 基础设施层**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "evo-design/proto-tools 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "evo-design/proto-tools 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 141 --> 150
-    line [143, 142, 143, 144, 145, 146, 147, 149, 149]
+    line [142, 143, 144, 145, 146, 147, 149, 149]
 ```
 
-2026-11-10 143 → 2026-12-09 149（+6）
+2026-11-11 142 → 2026-12-10 149（+7）
 
 
 ---

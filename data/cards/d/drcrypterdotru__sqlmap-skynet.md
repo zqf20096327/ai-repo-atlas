@@ -1,6 +1,6 @@
 # drcrypterdotru/sqlmap-skynet
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/drcrypterdotru/sqlmap-skynet) · 个人维护
+⭐ 110 · Python · Apache-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/drcrypterdotru/sqlmap-skynet) · 个人维护
 
 **给渗透测试者：带 AI 辅助与 MCP 工具服务的 SQLMap 编排层**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "drcrypterdotru/sqlmap-skynet 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 101 --> 110
-    line [102, 104, 106, 107, 108, 109, 109]
+    title "drcrypterdotru/sqlmap-skynet 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 103 --> 111
+    line [104, 106, 107, 108, 109, 110]
 ```
 
-2026-11-10 102 → 2026-12-09 109（+7）
+2026-11-11 104 → 2026-12-10 110（+6）
 
 
 ---

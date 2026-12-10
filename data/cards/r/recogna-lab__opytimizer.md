@@ -1,6 +1,6 @@
 # recogna-lab/opytimizer
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
 
 **面向科研实验的自然启发元启发式优化 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "recogna-lab/opytimizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

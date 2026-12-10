@@ -1,6 +1,6 @@
 # rokbenko/roboglot
 
-⭐ 302 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
+⭐ 305 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
 
 **用自然语言经 LLM 驱动机器人并让多机器人协作的通信层**
 
@@ -46,12 +46,12 @@ Roboglot 是位于人与机器人、机器人与机器人之间的通信层：�
 ```mermaid
 xychart-beta
     title "rokbenko/roboglot 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 300 --> 303
-    line [301, 302, 302]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 300 --> 306
+    line [301, 302, 305]
 ```
 
-2026-12-04 301 → 2026-12-09 302（+1）
+2026-12-04 301 → 2026-12-10 305（+4）
 
 
 ---

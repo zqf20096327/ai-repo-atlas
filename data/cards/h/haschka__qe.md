@@ -1,6 +1,6 @@
 # haschka/qe
 
-⭐ 30 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/haschka/qe) · 个人维护
+⭐ 35 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/haschka/qe) · 个人维护
 
 **针对单一 CPU 机器手工调优的 Qwen3.8-Flash-Next 推理引擎**
 
@@ -45,13 +45,13 @@ qe 是仅运行于 CPU 的 LLM 推理引擎，针对 Qwen3.8-Flash-Next 模型�
 
 ```mermaid
 xychart-beta
-    title "haschka/qe 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 31
-    line [11, 24, 30]
+    title "haschka/qe 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 37
+    line [11, 24, 30, 35]
 ```
 
-2026-12-06 11 → 2026-12-09 30（+19）
+2026-12-06 11 → 2026-12-10 35（+24）
 
 
 ---

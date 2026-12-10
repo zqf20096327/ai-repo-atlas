@@ -1,6 +1,6 @@
 # PerryLink/dsh-output-styles
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-output-styles) · [官网](https://www.npmjs.com/package/dsh-output-styles) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-output-styles) · [官网](https://www.npmjs.com/package/dsh-output-styles) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：运行时切换模型输出风格并会话级持久化**
 
@@ -45,12 +45,12 @@ Claude Code outputStyles 在 DeepSeek Harness（DSH）中的对应实现：提�
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-output-styles 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-10"]
     y-axis "stars" 12 --> 18
     line [13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-10 13 → 2026-12-09 17（+4）
+2026-11-11 13 → 2026-12-10 17（+4）
 
 
 ---

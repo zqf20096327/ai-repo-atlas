@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AXERA-TECH/axdsl-community-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-10 4 → 2026-12-09 4（+0）
+2026-11-11 4 → 2026-12-10 4（+0）
 
 
 ---

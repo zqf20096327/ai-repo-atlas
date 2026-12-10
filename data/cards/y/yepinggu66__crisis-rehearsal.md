@@ -1,6 +1,6 @@
 # yepinggu66/crisis-rehearsal
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yepinggu66/crisis-rehearsal) · [官网](https://weixiayu.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **危机推演工具：在事件前 72 小时以群体模拟演练声誉危机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

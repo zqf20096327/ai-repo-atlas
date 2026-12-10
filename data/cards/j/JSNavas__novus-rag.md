@@ -1,6 +1,6 @@
 # JSNavas/novus-rag
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JSNavas/novus-rag) · [官网](https://pypi.org/project/novus-rag/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JSNavas/novus-rag) · [官网](https://pypi.org/project/novus-rag/) · 个人维护
 
 **给 AI 编码代理提供跨仓库结构地图的 MCP 服务器**
 
@@ -41,6 +41,18 @@
 > L11: Novus Rag is an MCP server and CLI that builds a local structural map of your repositories for **OpenCode, Codex, C
 > L39: **Requirements:** `uv`, `git`, Python **3.13–3.15**, and an MCP client (macOS & Linux). **OpenCode is the recommend
 > L129: |Structural index (AST + graph)|dependencies, routes, tables, callers, literal bodies, naming patterns|No|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JSNavas/novus-rag 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

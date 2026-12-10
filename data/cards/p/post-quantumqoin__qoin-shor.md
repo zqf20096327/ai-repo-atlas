@@ -1,6 +1,6 @@
 # post-quantumqoin/qoin-shor
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/post-quantumqoin/qoin-shor) · [官网](https://PostQuantumQoin.org) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/post-quantumqoin/qoin-shor) · [官网](https://PostQuantumQoin.org) · 组织维护
 
 **去中心化抗量子 AI 算力网络（区块链节点软件 Shor）**
 
@@ -44,12 +44,12 @@ qoin-shor 是一个自称“去中心化抗量子 AI 超算网络”的区块链
 ```mermaid
 xychart-beta
     title "post-quantumqoin/qoin-shor 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

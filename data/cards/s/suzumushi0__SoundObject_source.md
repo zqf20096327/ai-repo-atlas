@@ -43,12 +43,12 @@ SoundObject 的源码分发仓库，README 主要内容为构建说明：需 Vis
 ```mermaid
 xychart-beta
     title "suzumushi0/SoundObject_source 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-09 10（+0）
+2026-12-02 10 → 2026-12-10 10（+0）
 
 
 ---

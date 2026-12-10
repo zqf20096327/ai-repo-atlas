@@ -1,6 +1,6 @@
 # mirkobozzetto/flowflow
 
-⭐ 171 · Rust · EUPL-1.2 · 推送 2026-11-29 · [GitHub](https://github.com/mirkobozzetto/flowflow) · [官网](https://apps.apple.com/us/app/flowflow/id6773033233) · 个人维护
+⭐ 172 · Rust · EUPL-1.2 · 推送 2026-11-29 · [GitHub](https://github.com/mirkobozzetto/flowflow) · [官网](https://apps.apple.com/us/app/flowflow/id6773033233) · 个人维护
 
 **iPhone/Mac 语音笔记应用：录音转写、与笔记 RAG 对话与执行动作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mirkobozzetto/flowflow 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-10"]
     y-axis "stars" 170 --> 174
-    line [172, 173, 172, 171, 171]
+    line [172, 173, 172, 171, 172]
 ```
 
-2026-11-10 172 → 2026-12-09 171（-1）
+2026-11-11 172 → 2026-12-10 172（+0）
 
 
 ---

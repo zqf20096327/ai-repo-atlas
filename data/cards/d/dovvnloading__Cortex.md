@@ -1,6 +1,6 @@
 # dovvnloading/Cortex
 
-⭐ 36 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dovvnloading/Cortex) · [官网](https://dovvnloading.github.io/Cortex/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dovvnloading/Cortex) · [官网](https://dovvnloading.github.io/Cortex/) · 个人维护
 
 **Windows 本地优先 AI 工作台：本地模型聊天与可控编码 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dovvnloading/Cortex 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 35 --> 38
-    line [37, 36, 36]
+    line [37, 36, 37]
 ```
 
-2026-11-10 37 → 2026-12-09 36（-1）
+2026-11-11 37 → 2026-12-10 37（+0）
 
 
 ---

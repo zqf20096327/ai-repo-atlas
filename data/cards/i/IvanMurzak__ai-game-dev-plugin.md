@@ -1,6 +1,6 @@
 # IvanMurzak/ai-game-dev-plugin
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
 
 **让 AI 编码代理创建并驱动 Unity/Unreal/Godot 项目开发的插件与技能集**
 
@@ -40,6 +40,18 @@
 > L1: AI Game Developer, plugins and skills: your AI coding agent creates a Unity, Unreal Engine or Godot project and conn
 > L56: 6. **Wire MCP**: `setup-mcp <agent-id>` (`claude-code`, `codex`, `cursor` or `gemini`) registers the
 > L67: - **Node.js 20.19+ or 22.12+** (the CLIs run through `npx`).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IvanMurzak/ai-game-dev-plugin 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-09 10 → 2026-12-10 11（+1）
 
 
 ---

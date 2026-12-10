@@ -1,6 +1,6 @@
 # utra-robosoccer/soccerbot
 
-⭐ 163 · C · BSD-3-Clause · 推送 2026-06-13 · [GitHub](https://github.com/utra-robosoccer/soccerbot) · [官网](https://utra-robosoccer.github.io/) · 组织维护
+⭐ 164 · C · BSD-3-Clause · 推送 2026-06-13 · [GitHub](https://github.com/utra-robosoccer/soccerbot) · [官网](https://utra-robosoccer.github.io/) · 组织维护
 
 **多伦多大学 RoboCup 人形机器人足球队的机器人软件栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "utra-robosoccer/soccerbot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 162 --> 165
-    line [164, 163, 163]
+    line [164, 163, 164]
 ```
 
-2026-11-10 164 → 2026-12-09 163（-1）
+2026-11-11 164 → 2026-12-10 164（+0）
 
 
 ---

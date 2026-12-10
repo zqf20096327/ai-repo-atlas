@@ -1,6 +1,6 @@
 # iitian-vibes/India-Tech-Internships
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 组织维护
 
 **面向印度工科学生的科技实习与竞赛每日更新清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iitian-vibes/India-Tech-Internships 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-27"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 10]
 ```
 
-2026-11-16 4 → 2026-11-27 5（+1）
+2026-11-16 4 → 2026-12-10 10（+6）
 
 
 ---

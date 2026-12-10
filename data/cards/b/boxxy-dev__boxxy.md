@@ -1,6 +1,6 @@
 # boxxy-dev/boxxy
 
-⭐ 150 · Rust · 推送 2026-12-06 · [GitHub](https://github.com/boxxy-dev/boxxy) · [官网](https://boxxy.dev) · 组织维护
+⭐ 151 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/boxxy-dev/boxxy) · [官网](https://boxxy.dev) · 组织维护
 
 **内置 AI agent 层的 Linux 终端模拟器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "boxxy-dev/boxxy 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 137 --> 151
-    line [138, 140, 147, 148, 149, 150, 150]
+    title "boxxy-dev/boxxy 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 139 --> 152
+    line [140, 147, 148, 149, 150, 151]
 ```
 
-2026-11-10 138 → 2026-12-09 150（+12）
+2026-11-11 140 → 2026-12-10 151（+11）
 
 
 ---

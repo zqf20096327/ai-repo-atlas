@@ -1,6 +1,6 @@
 # ozgrozer/ai-renamer
 
-⭐ 2,139 · JavaScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ozgrozer/ai-renamer) · [官网](https://airenamer.app) · 个人维护
+⭐ 2,140 · JavaScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ozgrozer/ai-renamer) · [官网](https://airenamer.app) · 个人维护
 
 **读取文件内容并让 AI 模型生成新文件名的 Node.js CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ozgrozer/ai-renamer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 2133 --> 2140
-    line [2134, 2135, 2137, 2139]
+    title "ozgrozer/ai-renamer 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2133 --> 2141
+    line [2134, 2135, 2137, 2139, 2140]
 ```
 
-2026-11-30 2,134 → 2026-12-09 2,139（+5）
+2026-11-30 2,134 → 2026-12-10 2,140（+6）
 
 
 ---

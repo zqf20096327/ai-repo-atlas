@@ -1,6 +1,6 @@
 # Unheat/Kites
 
-⭐ 52 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Unheat/Kites) · [官网](https://kites-translator.pages.dev/) · 个人维护
+⭐ 53 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Unheat/Kites) · [官网](https://kites-translator.pages.dev/) · 个人维护
 
 **浏览器内漫画翻译 Chrome 扩展：本地 WebGPU 全流程翻译**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Unheat/Kites 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 41 --> 53
-    line [42, 43, 47, 48, 50, 52]
+    title "Unheat/Kites 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 41 --> 54
+    line [42, 43, 47, 48, 50, 52, 53]
 ```
 
-2026-11-10 42 → 2026-12-09 52（+10）
+2026-11-11 42 → 2026-12-10 53（+11）
 
 
 ---

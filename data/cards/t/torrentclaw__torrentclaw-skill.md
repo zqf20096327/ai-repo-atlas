@@ -40,6 +40,18 @@ TorrentClaw 的官方 agent 技能：在支持 Agent Skills 规范的工具（Cl
 > L9: **torrentclaw-skill** is the official TorrentClaw skill for AI coding agents. It is for people who already use an ag
 > L66: The skill will:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "torrentclaw/torrentclaw-skill 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-09 13 → 2026-12-10 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `ae1b9b8b668a` · [字段定义](../../DATASET.md)*

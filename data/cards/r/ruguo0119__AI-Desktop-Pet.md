@@ -1,6 +1,6 @@
 # ruguo0119/AI-Desktop-Pet
 
-⭐ 21 · JavaScript · 推送 2026-01-22 · [GitHub](https://github.com/ruguo0119/AI-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · 推送 2026-01-22 · [GitHub](https://github.com/ruguo0119/AI-Desktop-Pet) · 个人维护 · 中文 README
 
 **带语音交互与长期记忆的 Live2D AI 桌面宠物**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruguo0119/AI-Desktop-Pet 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

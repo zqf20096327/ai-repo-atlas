@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 手机远程控制插件：扫码续聊、审批工具、预览文件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的远程控制插件，将电脑上运行中的 DSH �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mshr-h/onnx2fx
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/mshr-h/onnx2fx) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/mshr-h/onnx2fx) · 个人维护
 
 **把 ONNX 模型转换为 PyTorch FX GraphModule 的转换库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mshr-h/onnx2fx 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # beamonic/awesome-pickle
 
-⭐ 4 · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/beamonic/awesome-pickle) · 个人维护
+⭐ 7 · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/beamonic/awesome-pickle) · 个人维护
 
 **Pickle AI 助手的生活自动化社区配方与提示词合集**
 
@@ -41,6 +41,18 @@
 > L5:  피클(Pickle)로 해 본 생활 자동화 레시피를 모읍니다.
 > L18: **피클(Pickle)** 은 폰에서 채팅으로 심부름시키는 한국어 AI 비서입니다. 브라우저를 열고, 전화를 걸고, 서류를 뽑고, 정해진 시각에 혼자 돌아옵니다.
 > L26: > 비공식 커뮤니티 자료입니다. Pickle(pickle.com) 제작사와 제휴·검수 관계가 없습니다.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beamonic/awesome-pickle 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-09 4 → 2026-12-10 7（+3）
 
 
 ---

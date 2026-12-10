@@ -1,6 +1,6 @@
 # Ritrls/dream-arcade-demo
 
-⭐ 104 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Ritrls/dream-arcade-demo) · [官网](https://ritrls.github.io/dream-arcade-demo/) · 个人维护 · 中文 README
+⭐ 105 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Ritrls/dream-arcade-demo) · [官网](https://ritrls.github.io/dream-arcade-demo/) · 个人维护 · 中文 README
 
 **用自然语言生成单位的浏览器小游戏演示（塔防/RTS/矿场）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ritrls/dream-arcade-demo 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 52 --> 108
-    line [56, 67, 76, 79, 94, 96, 97, 99, 100, 101, 104, 104]
+    title "Ritrls/dream-arcade-demo 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 64 --> 108
+    line [67, 76, 79, 94, 96, 97, 99, 100, 101, 104, 105]
 ```
 
-2026-11-10 56 → 2026-12-09 104（+48）
+2026-11-11 67 → 2026-12-10 105（+38）
 
 
 ---

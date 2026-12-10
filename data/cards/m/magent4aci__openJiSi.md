@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "magent4aci/openJiSi 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "magent4aci/openJiSi 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

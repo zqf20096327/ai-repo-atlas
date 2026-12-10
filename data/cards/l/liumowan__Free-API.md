@@ -1,6 +1,6 @@
 # liumowan/Free-API
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/liumowan/Free-API) · [官网](https://liumowan.github.io/Free-API/) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/liumowan/Free-API) · [官网](https://liumowan.github.io/Free-API/) · 个人维护 · 中文 README
 
 **免费 AI API 中转站清单：注册送额度、签到续命的资源目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liumowan/Free-API 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 6 --> 18
-    line [7, 8, 10, 11, 13, 15, 16, 17]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 7 --> 19
+    line [8, 10, 11, 13, 15, 16, 17, 18]
 ```
 
-2026-11-10 7 → 2026-12-09 17（+10）
+2026-11-11 8 → 2026-12-10 18（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # manu69x/tts-server-proxy
 
-⭐ 3 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/manu69x/tts-server-proxy) · [官网](https://manu69x.github.io/tts-server-proxy/) · 个人维护
+⭐ 4 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/manu69x/tts-server-proxy) · [官网](https://manu69x.github.io/tts-server-proxy/) · 个人维护
 
 **把局域网自建 Qwen3-TTS 接入安卓系统 TTS 引擎的代理应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manu69x/tts-server-proxy 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aeshef/obsidian-agent
 
-⭐ 11 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aeshef/obsidian-agent) · [官网](https://github.com/aeshef/obsidian-agent#install-start-here) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aeshef/obsidian-agent) · [官网](https://github.com/aeshef/obsidian-agent#install-start-here) · 个人维护
 
 **自托管的 Obsidian 个人 AI 助手 Telegram 机器人**
 
@@ -46,12 +46,12 @@ Python 编写的 Telegram bot，在本地 Obsidian vault 之上运行：从 Tele
 ```mermaid
 xychart-beta
     title "aeshef/obsidian-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    line [12, 11, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 11（-1）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

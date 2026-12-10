@@ -1,6 +1,6 @@
 # DollhouseMCP/mcp-server
 
-⭐ 49 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/DollhouseMCP/mcp-server) · [官网](https://www.npmjs.com/package/@dollhousemcp/mcp-server) · 组织维护
+⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/DollhouseMCP/mcp-server) · [官网](https://www.npmjs.com/package/@dollhousemcp/mcp-server) · 组织维护
 
 **面向 MCP 客户端的 AI 人格/技能模块管理与权限控制服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DollhouseMCP/mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 44 --> 50
-    line [45, 46, 47, 48, 49, 49]
+    title "DollhouseMCP/mcp-server 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 49, 50]
 ```
 
-2026-11-10 45 → 2026-12-09 49（+4）
+2026-11-11 46 → 2026-12-10 50（+4）
 
 
 ---

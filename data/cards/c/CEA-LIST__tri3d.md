@@ -1,6 +1,6 @@
 # CEA-LIST/tri3d
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/CEA-LIST/tri3d) · [官网](https://cea-list.github.io/tri3d/) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/CEA-LIST/tri3d) · [官网](https://cea-list.github.io/tri3d/) · 组织维护
 
 **统一 API 操作多种 3D 自动驾驶数据集的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CEA-LIST/tri3d 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-02 19 → 2026-12-09 20（+1）
+2026-11-06 19 → 2026-12-10 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting
 
-⭐ 171 · Python · 推送 2026-02-28 · [GitHub](https://github.com/RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting) · 个人维护
+⭐ 173 · Python · 推送 2026-02-28 · [GitHub](https://github.com/RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting) · 个人维护
 
 **基于姿态估计与 BiLSTM 的实时健身动作识别与计数 Web 应用**
 
@@ -46,12 +46,12 @@ Streamlit Web 应用：通过 MediaPipe 提取人体关键点，用 LSTM/BiLSTM 
 ```mermaid
 xychart-beta
     title "RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 170 --> 172
-    line [171, 171]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 170 --> 174
+    line [171, 173]
 ```
 
-2026-11-10 171 → 2026-12-09 171（+0）
+2026-11-11 171 → 2026-12-10 173（+2）
 
 
 ---

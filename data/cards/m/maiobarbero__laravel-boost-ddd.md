@@ -1,6 +1,6 @@
 # maiobarbero/laravel-boost-ddd
 
-⭐ 11 · PHP · MIT · 推送 2026-11-24 · [GitHub](https://github.com/maiobarbero/laravel-boost-ddd) · [官网](https://packagist.org/packages/maiobarbero/laravel-boost-ddd) · 个人维护
+⭐ 11 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/maiobarbero/laravel-boost-ddd) · [官网](https://packagist.org/packages/maiobarbero/laravel-boost-ddd) · 个人维护
 
 **给 Laravel 编码 agent 的 DDD 架构规则与技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maiobarbero/laravel-boost-ddd 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

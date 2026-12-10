@@ -40,6 +40,18 @@ AutoAlbument 是基于 Faster AutoAugment 算法的 AutoML 工具，从数据中
 > L3: AutoAlbument is an AutoML tool that learns image augmentation policies from data using the Faster AutoAugment algori
 > L5: The library supports image classification and semantic segmentation tasks. You can use Albumentations to utilize pol
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "albumentations-team/autoalbument 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 205 --> 207
+    line [206, 206]
+```
+
+2026-12-09 206 → 2026-12-10 206（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `83efa2694d50` · [字段定义](../../DATASET.md)*

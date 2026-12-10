@@ -1,6 +1,6 @@
 # A3Boy/dsh-web-tools
 
-⭐ 47 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/A3Boy/dsh-web-tools) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/A3Boy/dsh-web-tools) · 个人维护 · 中文 README
 
 **给 DSH 与 MCP 客户端提供多源网页搜索与抓取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "A3Boy/dsh-web-tools 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 40 --> 48
-    line [41, 43, 44, 45, 46, 47, 47]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 40 --> 50
+    line [41, 43, 44, 45, 46, 47, 49]
 ```
 
-2026-11-10 41 → 2026-12-09 47（+6）
+2026-11-11 41 → 2026-12-10 49（+8）
 
 
 ---

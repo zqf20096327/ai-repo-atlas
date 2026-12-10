@@ -1,6 +1,6 @@
 # NVIDIA-AI-Blueprints/retail-shopping-assistant
 
-⭐ 111 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant) · 组织维护
+⭐ 110 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant) · 组织维护
 
 **给开发者的零售购物 AI 助手参考实现蓝图**
 
@@ -46,12 +46,12 @@ NVIDIA 发布的零售购物顾问参考蓝图：基于 LangChain Deep Agents（
 ```mermaid
 xychart-beta
     title "NVIDIA-AI-Blueprints/retail-shopping-assistant 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-10"]
     y-axis "stars" 108 --> 112
-    line [109, 110, 111, 111]
+    line [109, 110, 111, 110]
 ```
 
-2026-11-10 109 → 2026-12-09 111（+2）
+2026-11-11 109 → 2026-12-10 110（+1）
 
 
 ---

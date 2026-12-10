@@ -1,6 +1,6 @@
 # SAP/mdk-mcp-server
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP/mdk-mcp-server) · 组织维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SAP/mdk-mcp-server) · 组织维护
 
 **面向 SAP MDK 开发的 MCP 服务器：让 AI 代理成为 MDK 开发专家**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SAP/mdk-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-10 38 → 2026-12-09 38（+0）
+2026-11-11 38 → 2026-12-10 38（+0）
 
 
 ---

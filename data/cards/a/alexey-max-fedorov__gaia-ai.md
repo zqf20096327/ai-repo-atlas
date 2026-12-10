@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexey-max-fedorov/gaia-ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "alexey-max-fedorov/gaia-ai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 51 --> 54
-    line [53, 52]
+    line [53, 52, 52]
 ```
 
-2026-11-10 53 → 2026-12-09 52（-1）
+2026-11-11 53 → 2026-12-10 52（-1）
 
 
 ---

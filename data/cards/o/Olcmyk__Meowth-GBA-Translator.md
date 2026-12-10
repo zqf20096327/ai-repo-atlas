@@ -1,6 +1,6 @@
 # Olcmyk/Meowth-GBA-Translator
 
-⭐ 53 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Olcmyk/Meowth-GBA-Translator) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Olcmyk/Meowth-GBA-Translator) · 个人维护 · 中文 README
 
 **用 LLM 全自动翻译宝可梦 GBA ROM 的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Olcmyk/Meowth-GBA-Translator 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53, 53]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 53, 54]
 ```
 
-2026-11-10 50 → 2026-12-09 53（+3）
+2026-11-11 50 → 2026-12-10 54（+4）
 
 
 ---

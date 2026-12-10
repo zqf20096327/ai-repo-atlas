@@ -1,6 +1,6 @@
 # amiantos/ealain
 
-⭐ 77 · C# · MPL-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/amiantos/ealain) · 个人维护
+⭐ 76 · C# · MPL-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/amiantos/ealain) · 个人维护
 
 **用 Stable Diffusion 生成抽象艺术画面的 macOS/Windows 屏保**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amiantos/ealain 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    line [76, 77, 76]
 ```
 
-2026-11-10 76 → 2026-12-09 77（+1）
+2026-11-11 76 → 2026-12-10 76（+0）
 
 
 ---

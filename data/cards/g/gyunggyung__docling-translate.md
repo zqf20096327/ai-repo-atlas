@@ -1,6 +1,6 @@
 # gyunggyung/docling-translate
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/gyunggyung/docling-translate) · [官网](https://gyunggyung.github.io/docling-translate/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/gyunggyung/docling-translate) · [官网](https://gyunggyung.github.io/docling-translate/) · 个人维护
 
 **保留版式的文档翻译工具：原文与译文逐句对照输出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gyunggyung/docling-translate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

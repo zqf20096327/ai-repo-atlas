@@ -1,6 +1,6 @@
 # chapmanjacobd/how
 
-⭐ 4 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chapmanjacobd/how) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/chapmanjacobd/how) · 个人维护
 
 **本地离线终端助手：把自然语言请求转成 shell 命令**
 
@@ -42,6 +42,18 @@ how 是一个 Go 编写的命令行工具，将自然语言描述映射为 shell
 > L4: offline-first alternative to API-backed terminal helpers:
 > L83: 1. BM25 over command titles, descriptions, and command text.
 > L84: 2. Static embeddings from Model2Vec
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chapmanjacobd/how 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

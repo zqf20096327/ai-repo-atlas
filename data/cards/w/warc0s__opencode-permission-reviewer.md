@@ -1,6 +1,6 @@
 # warc0s/opencode-permission-reviewer
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/warc0s/opencode-permission-reviewer) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/warc0s/opencode-permission-reviewer) · 个人维护
 
 **OpenCode 权限请求的 AI 审查插件：自动放行/拒绝/上报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "warc0s/opencode-permission-reviewer 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 21 --> 29
+    line [22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-10 22 → 2026-12-09 27（+5）
+2026-11-11 22 → 2026-12-10 28（+6）
 
 
 ---

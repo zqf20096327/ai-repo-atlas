@@ -41,6 +41,18 @@
 > L12: **research-for-me** is an agent skill for **Claude Code** and **Codex**. Before your coding agent builds a non-triv
 > L14: Everything it learns goes into a **plain-Markdown knowledge base** that you and your agents can both read. Every cl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Amcrumbs/research-for-me 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b71990cf0cc4` · [字段定义](../../DATASET.md)*

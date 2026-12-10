@@ -1,6 +1,6 @@
 # Teamwork/mcp
 
-⭐ 29 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Teamwork/mcp) · [官网](https://mcp.ai.teamwork.com) · 组织维护
+⭐ 29 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Teamwork/mcp) · [官网](https://mcp.ai.teamwork.com) · 组织维护
 
 **Teamwork.com 的 MCP 服务器：让 LLM 操作项目管理平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Teamwork/mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 29（+1）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kaapana/kaapana
 
-⭐ 281 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kaapana/kaapana) · [官网](https://www.kaapana.ai) · 组织维护
+⭐ 282 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kaapana/kaapana) · [官网](https://www.kaapana.ai) · 组织维护
 
 **面向医疗影像分析的开放平台工具包与联邦学习框架**
 
@@ -46,12 +46,12 @@ Kaapana 是一个开源的医疗数据分析平台工具包，面向研究人员
 ```mermaid
 xychart-beta
     title "kaapana/kaapana 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 277 --> 282
-    line [278, 279, 280, 281, 281]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 277 --> 283
+    line [278, 279, 280, 281, 282]
 ```
 
-2026-11-10 278 → 2026-12-09 281（+3）
+2026-11-11 278 → 2026-12-10 282（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # antgroup/ai-vision
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
 
 **自托管的 AI Agent 可观测与诊断平台，追踪会话与工具调用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "antgroup/ai-vision 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 43
-    line [5, 7, 24, 25, 26, 27, 28, 29, 40]
+    title "antgroup/ai-vision 星数(近 10 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 60
+    line [5, 7, 24, 25, 26, 27, 28, 29, 40, 55]
 ```
 
-2026-11-25 5 → 2026-12-09 40（+35）
+2026-11-25 5 → 2026-12-10 55（+50）
 
 
 ---

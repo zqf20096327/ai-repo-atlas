@@ -1,6 +1,6 @@
 # tao12345666333/ankacloud
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
 
 **自托管编码 agent 控制平面：沙箱可弃、记忆与人格跨任务保留**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tao12345666333/ankacloud 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 13 --> 22
     line [14, 16, 19, 20, 21, 21]
 ```
 
-2026-11-29 14 → 2026-12-09 21（+7）
+2026-11-29 14 → 2026-12-10 21（+7）
 
 
 ---

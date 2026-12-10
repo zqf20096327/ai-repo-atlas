@@ -1,6 +1,6 @@
 # salmanzafar949/claude-code-handoff
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/salmanzafar949/claude-code-handoff) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/salmanzafar949/claude-code-handoff) · 个人维护
 
 **Claude Code 上下文压缩前的 handoff 接续插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salmanzafar949/claude-code-handoff 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # alibaba/InferSim
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/alibaba/InferSim) · 组织维护 · 中文 README
+⭐ 111 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/alibaba/InferSim) · 组织维护 · 中文 README
 
 **面向 LLM 推理的性能模拟器：按 FLOPs/带宽/MFU 预估 TTFT/TPOT/TGS**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alibaba/InferSim 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 103 --> 111
-    line [104, 105, 108, 109, 110]
+    title "alibaba/InferSim 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 103 --> 112
+    line [104, 105, 108, 109, 110, 111]
 ```
 
-2026-11-10 104 → 2026-12-09 110（+6）
+2026-11-11 104 → 2026-12-10 111（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # aka-kika/the-librarian
 
-⭐ 44 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/aka-kika/the-librarian) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/aka-kika/the-librarian) · 个人维护
 
 **MCP 技能图书馆员：让 agent 按需索取技能，避免全量技能占用上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aka-kika/the-librarian 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 41 --> 46
-    line [42, 43, 44, 45, 44, 44]
+    title "aka-kika/the-librarian 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45, 44, 45]
 ```
 
-2026-11-10 42 → 2026-12-09 44（+2）
+2026-11-11 43 → 2026-12-10 45（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kstevica/captain-claw
 
-⭐ 203 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
+⭐ 204 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
 
 **自托管多 agent 编排平台：团队与个人用一套面板指挥 AI agent 舰队**
 
@@ -46,13 +46,13 @@ Python 编写的自托管多 agent 平台（MIT），核心 Flight Deck 提供 7
 
 ```mermaid
 xychart-beta
-    title "kstevica/captain-claw 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 193 --> 204
-    line [194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 203]
+    title "kstevica/captain-claw 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 194 --> 205
+    line [195, 196, 197, 198, 199, 200, 201, 202, 203, 204]
 ```
 
-2026-11-10 194 → 2026-12-09 203（+9）
+2026-11-11 195 → 2026-12-10 204（+9）
 
 
 ---

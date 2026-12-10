@@ -1,6 +1,6 @@
 # Khip01/opencode-rich-presence
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Khip01/opencode-rich-presence) · [官网](https://khip01.github.io/opencode-rich-presence/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Khip01/opencode-rich-presence) · [官网](https://khip01.github.io/opencode-rich-presence/) · 个人维护
 
 **给 OpenCode 用户的 Discord Rich Presence 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Khip01/opencode-rich-presence 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-09 10（+0）
+2026-11-28 10 → 2026-12-10 10（+0）
 
 
 ---

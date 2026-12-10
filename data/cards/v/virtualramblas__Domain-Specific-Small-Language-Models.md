@@ -44,12 +44,12 @@ Manning Publications《Domain-Specific Small Language Models》书籍的配套�
 ```mermaid
 xychart-beta
     title "virtualramblas/Domain-Specific-Small-Language-Models 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-10"]
     y-axis "stars" 105 --> 112
     line [106, 107, 108, 109, 111, 111]
 ```
 
-2026-11-10 106 → 2026-12-09 111（+5）
+2026-11-11 106 → 2026-12-10 111（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # snad-space/coniferest
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
 
 **天文学数据主动异常检测 Python 包**
 
@@ -45,12 +45,12 @@ SNAD 合作组开发的主动异常检测（active anomaly detection）Python �
 ```mermaid
 xychart-beta
     title "snad-space/coniferest 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

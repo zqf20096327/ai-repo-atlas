@@ -1,6 +1,6 @@
 # danieltyukov/aispice
 
-⭐ 11 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
 
 **模拟混合信号电路 AI agent：改图、仿真、调参到通过规格**
 
@@ -41,6 +41,18 @@
 > L3:  An AI agent for analog circuits: it edits schematics, simulates them, measures the results and sizes parts until yo
 > L20: aispice works on the circuit schematics in a folder. It stores them in LTspice's `.asc` format so LTspice can open 
 > L63: aispice keys set anthropic          # paste the key; it goes into the OS keychain
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danieltyukov/aispice 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-09 11 → 2026-12-10 12（+1）
 
 
 ---

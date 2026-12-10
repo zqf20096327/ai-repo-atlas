@@ -1,6 +1,6 @@
 # ratava/videoexpress-scripting-skill
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ratava/videoexpress-scripting-skill) · 个人维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ratava/videoexpress-scripting-skill) · 个人维护
 
 **为 Agent 编写 VideoExpress 多片段 AI 视频提示包的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ratava/videoexpress-scripting-skill 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-10 11 → 2026-12-09 15（+4）
+2026-11-11 11 → 2026-12-10 16（+5）
 
 
 ---

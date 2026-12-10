@@ -1,6 +1,6 @@
 # aws-samples/generative-ai-use-cases
 
-⭐ 1,407 · TypeScript · MIT-0 · 推送 2026-12-06 · [GitHub](https://github.com/aws-samples/generative-ai-use-cases) · [官网](https://aws-samples.github.io/generative-ai-use-cases/en/) · 组织维护
+⭐ 1,408 · TypeScript · MIT-0 · 推送 2026-12-09 · [GitHub](https://github.com/aws-samples/generative-ai-use-cases) · [官网](https://aws-samples.github.io/generative-ai-use-cases/en/) · 组织维护
 
 **面向企业的生成式 AI 业务用例参考应用（部署在 AWS）**
 
@@ -47,12 +47,12 @@ aws-samples 维护的参考应用 GenU：以 AWS CDK 部署到 AWS 云端，面�
 ```mermaid
 xychart-beta
     title "aws-samples/generative-ai-use-cases 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1401 --> 1408
-    line [1403, 1402, 1403, 1404, 1403, 1404, 1405, 1406, 1407]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1401 --> 1409
+    line [1402, 1403, 1404, 1403, 1404, 1405, 1406, 1407, 1408]
 ```
 
-2026-11-10 1,403 → 2026-12-09 1,407（+4）
+2026-11-11 1,402 → 2026-12-10 1,408（+6）
 
 
 ---

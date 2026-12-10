@@ -1,6 +1,6 @@
 # aaked-app/aakd
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/aaked-app/aakd) · [官网](https://aakd.app) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/aaked-app/aakd) · [官网](https://aakd.app) · 组织维护
 
 **自托管的合同全生命周期管理平台，将已签署合同转为可追踪的义务与行动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaked-app/aakd 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

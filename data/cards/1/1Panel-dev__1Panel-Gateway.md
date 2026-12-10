@@ -1,6 +1,6 @@
 # 1Panel-dev/1Panel-Gateway
 
-⭐ 90 · 推送 2026-11-25 · [GitHub](https://github.com/1Panel-dev/1Panel-Gateway) · [官网](https://1panel.cn/ai-gateway.html) · 组织维护 · 中文 README
+⭐ 91 · 推送 2026-12-09 · [GitHub](https://github.com/1Panel-dev/1Panel-Gateway) · [官网](https://1panel.cn/ai-gateway.html) · 组织维护 · 中文 README
 
 **面向企业团队的 AI 统一接入与治理网关平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1Panel-dev/1Panel-Gateway 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 85 --> 91
-    line [86, 87, 89, 88, 89, 90]
+    title "1Panel-dev/1Panel-Gateway 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 85 --> 92
+    line [86, 87, 89, 88, 89, 90, 91]
 ```
 
-2026-11-10 86 → 2026-12-09 90（+4）
+2026-11-11 86 → 2026-12-10 91（+5）
 
 
 ---

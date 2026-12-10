@@ -1,6 +1,6 @@
 # KumarSashank/motiscope
 
-⭐ 134 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/KumarSashank/motiscope) · [官网](https://kumarsashank.github.io/motiscope/) · 个人维护
+⭐ 135 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/KumarSashank/motiscope) · [官网](https://kumarsashank.github.io/motiscope/) · 个人维护
 
 **给编码代理用的动效复刻工具：从录屏测量并重建动画代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KumarSashank/motiscope 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 127 --> 135
-    line [128, 130, 131, 132, 131, 130, 132, 134, 134]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 127 --> 136
+    line [128, 130, 131, 132, 131, 130, 132, 134, 135]
 ```
 
-2026-11-10 128 → 2026-12-09 134（+6）
+2026-11-11 128 → 2026-12-10 135（+7）
 
 
 ---

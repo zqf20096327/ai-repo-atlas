@@ -1,6 +1,6 @@
 # SchlossLab/mikropml
 
-⭐ 65 · R · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/SchlossLab/mikropml) · [官网](http://www.schlosslab.org/mikropml) · 组织维护
+⭐ 65 · R · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/SchlossLab/mikropml) · [官网](http://www.schlosslab.org/mikropml) · 组织维护
 
 **给研究者用的 R 监督式机器学习流水线包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SchlossLab/mikropml 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-10 65 → 2026-12-09 65（+0）
+2026-11-11 65 → 2026-12-10 65（+0）
 
 
 ---

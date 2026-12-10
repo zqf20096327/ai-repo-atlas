@@ -1,6 +1,6 @@
 # StochasticTree/stochtree
 
-⭐ 78 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/StochasticTree/stochtree) · [官网](https://stochtree.ai/) · 组织维护
+⭐ 78 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/StochasticTree/stochtree) · [官网](https://stochtree.ai/) · 组织维护
 
 **构建随机树集成（BART/XBART）用于监督学习与因果推断**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "StochasticTree/stochtree 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-10 77 → 2026-12-09 78（+1）
+2026-11-11 77 → 2026-12-10 78（+1）
 
 
 ---

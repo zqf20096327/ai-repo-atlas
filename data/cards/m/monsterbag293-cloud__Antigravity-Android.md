@@ -1,6 +1,6 @@
 # monsterbag293-cloud/Antigravity-Android
 
-⭐ 25 · Kotlin · 推送 2026-12-08 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · 个人维护
+⭐ 27 · Kotlin · 推送 2026-12-08 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · 个人维护
 
 **在 Android 上原生运行 Google Antigravity agent 工作区的非官方移植**
 
@@ -44,13 +44,13 @@ Google Antigravity 的非官方 Android 移植与移动兼容运行时，开发�
 
 ```mermaid
 xychart-beta
-    title "monsterbag293-cloud/Antigravity-Android 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 8 --> 26
-    line [9, 10, 13, 14, 16, 17, 24, 25]
+    title "monsterbag293-cloud/Antigravity-Android 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 28
+    line [9, 10, 13, 14, 16, 17, 24, 25, 27]
 ```
 
-2026-11-23 9 → 2026-12-09 25（+16）
+2026-11-23 9 → 2026-12-10 27（+18）
 
 
 ---

@@ -1,6 +1,6 @@
 # BuffApe/Reach
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BuffApe/Reach) · [官网](https://buffape.com) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/BuffApe/Reach) · [官网](https://buffape.com) · 组织维护
 
 **给创始人和小团队的共享收件箱邮件工具，带 AI 分拣与草稿**
 
@@ -40,6 +40,18 @@ Reach 是一款正在开发中的邮件产品，面向创始人与小团队：�
 
 > L5: **Email for founders and small teams: one shared inbox, updates to the people who signed up, and an AI that sorts an
 > L18: - **An AI that sorts and drafts.** It says what each email is and drafts the reply. You read it and send it.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BuffApe/Reach 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

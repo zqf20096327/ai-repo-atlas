@@ -46,12 +46,12 @@ lucidrains 对论文《Emergent temporal abstractions in autoregressive models e
 ```mermaid
 xychart-beta
     title "lucidrains/metacontroller 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-10 107 → 2026-12-09 107（+0）
+2026-11-11 107 → 2026-12-10 107（+0）
 
 
 ---

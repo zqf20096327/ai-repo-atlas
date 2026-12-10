@@ -1,6 +1,6 @@
 # Alexintosh/Frankengine
 
-⭐ 20 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Alexintosh/Frankengine) · 个人维护
+⭐ 20 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Alexintosh/Frankengine) · 个人维护
 
 **面向 Blackwell GPU 的 Inkling-2-Mini C++/CUDA 推理引擎**
 
@@ -45,12 +45,12 @@ C++/CUDA 编写的推理引擎，服务对象为 Inkling-2-Mini（30B-A3.6B Loop
 ```mermaid
 xychart-beta
     title "Alexintosh/Frankengine 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 14 --> 21
     line [15, 17, 19, 20, 20]
 ```
 
-2026-12-02 15 → 2026-12-09 20（+5）
+2026-12-02 15 → 2026-12-10 20（+5）
 
 
 ---

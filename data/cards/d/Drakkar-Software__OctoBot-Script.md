@@ -1,6 +1,6 @@
 # Drakkar-Software/OctoBot-Script
 
-⭐ 50 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Drakkar-Software/OctoBot-Script) · [官网](https://www.octobot.cloud/guides/octobot-script?utm_source=github&utm_medium=dk&utm_campaign=regular_open_source_content&utm_content=octobot_script_project_description_link) · 组织维护
+⭐ 50 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Drakkar-Software/OctoBot-Script) · [官网](https://www.octobot.cloud/guides/octobot-script?utm_source=github&utm_medium=dk&utm_campaign=regular_open_source_content&utm_content=octobot_script_project_description_link) · 组织维护
 
 **OctoBot 出品的 Python 量化交易回测脚本框架**
 
@@ -44,12 +44,12 @@ OctoBot 的量化框架：用 Python 编写交易策略脚本，加载任意技�
 ```mermaid
 xychart-beta
     title "Drakkar-Software/OctoBot-Script 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 50（+0）
 
 
 ---

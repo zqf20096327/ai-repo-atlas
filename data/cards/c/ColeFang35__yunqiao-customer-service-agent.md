@@ -1,6 +1,6 @@
 # ColeFang35/yunqiao-customer-service-agent
 
-⭐ 20 · Python · 推送 2026-09-15 · [GitHub](https://github.com/ColeFang35/yunqiao-customer-service-agent) · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-09-15 · [GitHub](https://github.com/ColeFang35/yunqiao-customer-service-agent) · 个人维护 · 中文 README
 
 **基于 AgentScope 的电商智能客服 Agent，17 个工具全链路**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ColeFang35/yunqiao-customer-service-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # philoking/cruxwire
 
-⭐ 19 · HTML · MIT · 推送 2026-06-28 · [GitHub](https://github.com/philoking/cruxwire) · [官网](https://cruxwire.app) · 个人维护
+⭐ 20 · HTML · MIT · 推送 2026-06-28 · [GitHub](https://github.com/philoking/cruxwire) · [官网](https://cruxwire.app) · 个人维护
 
 **自托管本地 LLM 新闻阅读器：对 RSS 源打分、去重、摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "philoking/cruxwire 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 14 --> 20
-    line [16, 17, 16, 15, 16, 18, 19]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 21
+    line [17, 16, 15, 16, 18, 19, 20]
 ```
 
-2026-11-10 16 → 2026-12-09 19（+3）
+2026-11-11 17 → 2026-12-10 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/content-processing-solution-accelerator
 
-⭐ 254 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/content-processing-solution-accelerator) · [官网](https://github.com/microsoft/solution-accelerators/) · 组织维护
+⭐ 254 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/content-processing-solution-accelerator) · [官网](https://github.com/microsoft/solution-accelerators/) · 组织维护
 
 **面向企业的多文档非结构化内容抽取与理赔处理方案加速器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/content-processing-solution-accelerator 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-18", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 251 --> 256
-    line [252, 253, 255, 254, 254]
+    title "microsoft/content-processing-solution-accelerator 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 252 --> 256
+    line [253, 255, 254, 254]
 ```
 
-2026-11-08 252 → 2026-12-09 254（+2）
+2026-11-11 253 → 2026-12-10 254（+1）
 
 
 ---

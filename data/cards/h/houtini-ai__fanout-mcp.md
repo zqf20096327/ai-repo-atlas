@@ -1,6 +1,6 @@
 # houtini-ai/fanout-mcp
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/houtini-ai/fanout-mcp) · [官网](https://houtini.com) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/houtini-ai/fanout-mcp) · [官网](https://houtini.com) · 组织维护
 
 **面向 AI 搜索时代的内容查询覆盖缺口分析 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "houtini-ai/fanout-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-10 15 → 2026-12-09 17（+2）
+2026-11-11 15 → 2026-12-10 18（+3）
 
 
 ---

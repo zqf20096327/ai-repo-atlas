@@ -1,6 +1,6 @@
 # AIGNE-io/aigne-hub
 
-⭐ 184 · TypeScript · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AIGNE-io/aigne-hub) · [官网](https://hub.aigne.io) · 组织维护 · 中文 README
+⭐ 185 · TypeScript · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AIGNE-io/aigne-hub) · [官网](https://hub.aigne.io) · 组织维护 · 中文 README
 
 **AIGNE 生态的统一 AI 网关：多 LLM 接入与 API key 管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AIGNE-io/aigne-hub 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 182 --> 185
-    line [183, 184, 184]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 182 --> 186
+    line [183, 184, 185]
 ```
 
-2026-11-10 183 → 2026-12-09 184（+1）
+2026-11-11 183 → 2026-12-10 185（+2）
 
 
 ---

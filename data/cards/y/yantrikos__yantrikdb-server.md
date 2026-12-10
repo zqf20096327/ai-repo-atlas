@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb-server
 
-⭐ 183 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 183 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
 
 **面向 AI agent 的认知记忆数据库：去重、矛盾检测与时间衰减**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yantrikos/yantrikdb-server 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-10"]
     y-axis "stars" 178 --> 184
     line [179, 180, 181, 182, 183, 183]
 ```
 
-2026-11-10 179 → 2026-12-09 183（+4）
+2026-11-11 179 → 2026-12-10 183（+4）
 
 
 ---

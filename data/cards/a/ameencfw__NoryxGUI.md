@@ -1,6 +1,6 @@
 # ameencfw/NoryxGUI
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
 
 **OpenCode 编码引擎的桌面图形客户端，无需终端**
 
@@ -39,6 +39,18 @@
 
 > L19: NoryxGUI is a native desktop client for OpenCode, the open-source AI coding engine. It doesn't
 > L5:  A lightweight, beginner-friendly desktop app for OpenCode, with no terminal required.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ameencfw/NoryxGUI 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-09 7 → 2026-12-10 10（+3）
 
 
 ---

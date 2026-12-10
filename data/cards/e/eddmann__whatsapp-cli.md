@@ -45,13 +45,13 @@ Go 编写、基于 whatsmeow 的 WhatsApp 命令行工具：以 QR 码登录后�
 
 ```mermaid
 xychart-beta
-    title "eddmann/whatsapp-cli 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "eddmann/whatsapp-cli 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 30（+1）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

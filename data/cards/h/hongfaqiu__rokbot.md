@@ -1,6 +1,6 @@
 # hongfaqiu/rokbot
 
-⭐ 301 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
+⭐ 311 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
 
 **自部署私有 AI 助手：六端接入、数据留本地的 Bot 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hongfaqiu/rokbot 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 46 --> 324
-    line [69, 132, 195, 215, 237, 252, 265, 279, 285, 301]
+    title "hongfaqiu/rokbot 星数(近 11 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 45 --> 335
+    line [69, 132, 195, 215, 237, 252, 265, 279, 285, 301, 311]
 ```
 
-2026-11-28 69 → 2026-12-09 301（+232）
+2026-11-28 69 → 2026-12-10 311（+242）
 
 
 ---

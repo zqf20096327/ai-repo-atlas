@@ -1,6 +1,6 @@
 # crewAIInc/skills
 
-⭐ 53 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/crewAIInc/skills) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/crewAIInc/skills) · 组织维护
 
 **面向 AI 编程代理的 CrewAI 开发技能集（10 项，Agent Skills 格式）**
 
@@ -45,13 +45,13 @@ CrewAI 官方维护的技能仓库，收录 10 个遵循 Agent Skills 格式的�
 
 ```mermaid
 xychart-beta
-    title "crewAIInc/skills 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 48 --> 54
-    line [49, 50, 51, 52, 53]
+    title "crewAIInc/skills 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 48 --> 55
+    line [49, 50, 51, 52, 53, 54]
 ```
 
-2026-11-10 49 → 2026-12-09 53（+4）
+2026-11-11 49 → 2026-12-10 54（+5）
 
 
 ---

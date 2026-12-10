@@ -1,6 +1,6 @@
 # bigsk1/voice-chat-ai
 
-⭐ 475 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bigsk1/voice-chat-ai) · 个人维护
+⭐ 475 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/bigsk1/voice-chat-ai) · 个人维护
 
 **本地语音对话应用：与多角色 AI 用语音聊天**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bigsk1/voice-chat-ai 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-09"]
+    title "bigsk1/voice-chat-ai 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10"]
     y-axis "stars" 469 --> 476
-    line [470, 471, 472, 474, 475]
+    line [470, 471, 472, 474, 475, 475]
 ```
 
-2026-11-10 470 → 2026-12-09 475（+5）
+2026-11-11 470 → 2026-12-10 475（+5）
 
 
 ---

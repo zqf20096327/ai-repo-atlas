@@ -1,6 +1,6 @@
 # Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction
 
-⭐ 534 · MIT · 推送 2025-12-30 · [GitHub](https://github.com/Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction) · 个人维护 · 中文 README
+⭐ 533 · MIT · 推送 2025-12-30 · [GitHub](https://github.com/Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction) · 个人维护 · 中文 README
 
 **交通智能体轨迹预测论文与代码的策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 528 --> 535
-    line [529, 530, 531, 532, 533, 534, 534]
+    title "Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 529 --> 535
+    line [530, 531, 532, 533, 534, 533]
 ```
 
-2026-11-10 529 → 2026-12-09 534（+5）
+2026-11-11 530 → 2026-12-10 533（+3）
 
 
 ---

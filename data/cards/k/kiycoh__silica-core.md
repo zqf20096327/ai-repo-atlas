@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kiycoh/silica-core 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "kiycoh/silica-core 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-10 69 → 2026-12-09 70（+1）
+2026-11-11 70 → 2026-12-10 70（+0）
 
 
 ---

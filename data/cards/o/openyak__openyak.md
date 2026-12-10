@@ -1,6 +1,6 @@
 # openyak/openyak
 
-⭐ 695 · TypeScript · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/openyak/openyak) · [官网](https://open-yak.com/) · 组织维护 · 中文 README
+⭐ 694 · TypeScript · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/openyak/openyak) · [官网](https://open-yak.com/) · 组织维护 · 中文 README
 
 **本地桌面 GUI：统一界面运行 Codex 与 Claude Code 等 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openyak/openyak 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 694 --> 698
-    line [695, 696, 697, 696, 695, 695]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 693 --> 698
+    line [695, 696, 697, 696, 695, 694]
 ```
 
-2026-11-10 695 → 2026-12-09 695（+0）
+2026-11-11 695 → 2026-12-10 694（-1）
 
 
 ---

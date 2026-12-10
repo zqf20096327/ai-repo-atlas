@@ -1,6 +1,6 @@
 # xiaowu-iot/vehicle-hub
 
-⭐ 6 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
+⭐ 8 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
 
 **给车队运营方的车辆设备接入与监控平台，含 AI 值守**
 
@@ -40,6 +40,18 @@
 
 > L3: **开源的通用车辆设备平台**
 > L58: - **AI 与 Agent**：AI 播报、AI 报警处置建议（可按级别自动处置）、主动安全报警图片复核、报文解读、接入诊断、安全日报、平台助手（查询和下发常用指令，写操作需人确认）、运维值守、MCP Server；模型自行配置
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaowu-iot/vehicle-hub 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-09 6 → 2026-12-10 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PerryLink/dsh-research-report
 
-⭐ 223 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-research-report) · [官网](https://www.npmjs.com/package/dsh-research-report) · 个人维护 · 中文 README
+⭐ 223 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-research-report) · [官网](https://www.npmjs.com/package/dsh-research-report) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户提供逐条可离线复核的封存研究报告**
 
@@ -47,12 +47,12 @@ DeepSeek Harness 的社区插件（与官方无关）：把模型给出的每条
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-research-report 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 212 --> 224
     line [213, 214, 215, 214, 218, 219, 220, 221, 222, 223, 223]
 ```
 
-2026-11-10 213 → 2026-12-09 223（+10）
+2026-11-11 213 → 2026-12-10 223（+10）
 
 
 ---

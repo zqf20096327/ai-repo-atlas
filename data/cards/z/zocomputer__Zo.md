@@ -1,6 +1,6 @@
 # zocomputer/Zo
 
-⭐ 67 · 推送 2026-12-07 · [GitHub](https://github.com/zocomputer/Zo) · [官网](https://www.zocomputer.com) · 组织维护
+⭐ 68 · 推送 2026-12-07 · [GitHub](https://github.com/zocomputer/Zo) · [官网](https://www.zocomputer.com) · 组织维护
 
 **带 AI 能力的个人云端电脑：存储文件、连接工具并构建项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zocomputer/Zo 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 67, 68]
 ```
 
-2026-11-10 65 → 2026-12-09 67（+2）
+2026-11-11 65 → 2026-12-10 68（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Surajkumar5050/zyron-assistant
 
-⭐ 122 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/Surajkumar5050/zyron-assistant) · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/Surajkumar5050/zyron-assistant) · 个人维护
 
 **Windows 本地 AI 桌面助手：语音/Telegram 远程控制电脑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Surajkumar5050/zyron-assistant 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 120 --> 123
-    line [121, 122, 122]
+    title "Surajkumar5050/zyron-assistant 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 121 --> 124
+    line [122, 123]
 ```
 
-2026-11-10 121 → 2026-12-09 122（+1）
+2026-11-11 122 → 2026-12-10 123（+1）
 
 
 ---

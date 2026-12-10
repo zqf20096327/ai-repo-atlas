@@ -1,6 +1,6 @@
 # stardustai/dataset-viewer
 
-⭐ 1,110 · TypeScript · 推送 2026-03-28 · [GitHub](https://github.com/stardustai/dataset-viewer) · [官网](https://stardustai.github.io/dataset-viewer) · 个人维护 · 中文 README
+⭐ 1,109 · TypeScript · 推送 2026-03-28 · [GitHub](https://github.com/stardustai/dataset-viewer) · [官网](https://stardustai.github.io/dataset-viewer) · 个人维护 · 中文 README
 
 **跨协议大数据集桌面查看器：流式打开 100GB+ 文件与归档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stardustai/dataset-viewer 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 1105 --> 1111
-    line [1106, 1107, 1108, 1110, 1109, 1108, 1110, 1109, 1110, 1110]
+    line [1106, 1107, 1108, 1110, 1109, 1108, 1110, 1109, 1110, 1109]
 ```
 
-2026-11-10 1,106 → 2026-12-09 1,110（+4）
+2026-11-11 1,106 → 2026-12-10 1,109（+3）
 
 
 ---

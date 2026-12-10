@@ -1,6 +1,6 @@
 # ricardosmh/adk-apigee-multiagent-demo
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/ricardosmh/adk-apigee-multiagent-demo) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/ricardosmh/adk-apigee-multiagent-demo) · 个人维护
 
 **Google Cloud 多智能体治理参考实现：Apigee 统一网关管控全部 LLM/A2A/MCP 调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ricardosmh/adk-apigee-multiagent-demo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

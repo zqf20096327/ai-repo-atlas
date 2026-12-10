@@ -46,12 +46,12 @@ MIDL 2026 论文 "Towards Effective Surgical Representation Learning with DINO M
 ```mermaid
 xychart-beta
     title "rlpddejong/SurgeNetDINO 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-28", "2026-12-10"]
     y-axis "stars" 17 --> 20
     line [18, 19, 18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

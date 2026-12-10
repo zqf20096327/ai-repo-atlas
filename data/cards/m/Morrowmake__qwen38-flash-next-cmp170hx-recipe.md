@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Morrowmake/qwen38-flash-next-cmp170hx-recipe 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    title "Morrowmake/qwen38-flash-next-cmp170hx-recipe 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-10 8 → 2026-12-09 11（+3）
+2026-11-11 9 → 2026-12-10 11（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # HarryHsing/OmniAgent
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/HarryHsing/OmniAgent) · [官网](https://huggingface.co/spaces/harryhsing/OmniAgent-Slides) · 组织维护 · 中文 README
+⭐ 91 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/HarryHsing/OmniAgent) · [官网](https://huggingface.co/spaces/harryhsing/OmniAgent-Slides) · 组织维护 · 中文 README
 
 **全模态主动感知视频理解 agent（7B），感知即推理迭代取帧/音频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HarryHsing/OmniAgent 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 85 --> 92
-    line [86, 88, 90, 91, 90, 90]
+    title "HarryHsing/OmniAgent 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 87 --> 92
+    line [88, 90, 91, 90, 91]
 ```
 
-2026-11-10 86 → 2026-12-09 90（+4）
+2026-11-11 88 → 2026-12-10 91（+3）
 
 
 ---

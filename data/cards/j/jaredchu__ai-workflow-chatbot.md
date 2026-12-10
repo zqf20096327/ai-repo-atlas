@@ -1,6 +1,6 @@
 # jaredchu/ai-workflow-chatbot
 
-⭐ 3 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/jaredchu/ai-workflow-chatbot) · [官网](https://lanterncove.jaredchu.com/) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/jaredchu/ai-workflow-chatbot) · [官网](https://lanterncove.jaredchu.com/) · 个人维护
 
 **在 Cloudflare Workers 上部署基于自有内容的 RAG 店面聊天机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jaredchu/ai-workflow-chatbot 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-09 3（+0）
+2026-12-04 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # WilsonAImaster/ai-study-club-archive
 
-⭐ 18 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/WilsonAImaster/ai-study-club-archive) · [官网](https://wilsonaimaster.github.io/ai-study-club-archive/) · 个人维护
+⭐ 21 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/WilsonAImaster/ai-study-club-archive) · [官网](https://wilsonaimaster.github.io/ai-study-club-archive/) · 个人维护
 
 **AI 讀書會筆記存檔：給沒到場的人補課看精華**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "WilsonAImaster/ai-study-club-archive 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-22", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 19
-    line [5, 7, 8, 13, 17, 18, 18]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-22", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 4 --> 22
+    line [5, 7, 8, 13, 17, 18, 21]
 ```
 
-2026-11-13 5 → 2026-12-09 18（+13）
+2026-11-13 5 → 2026-12-10 21（+16）
 
 
 ---

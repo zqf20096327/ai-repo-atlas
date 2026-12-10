@@ -1,6 +1,6 @@
 # affaan-m/Behavioral_RL
 
-⭐ 59 · HTML · 推送 2026-06-04 · [GitHub](https://github.com/affaan-m/Behavioral_RL) · 个人维护
+⭐ 61 · HTML · 推送 2026-06-04 · [GitHub](https://github.com/affaan-m/Behavioral_RL) · 个人维护
 
 **风险敏感强化学习建模 Iowa 赌博任务中的人类决策**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "affaan-m/Behavioral_RL 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 58, 59]
+    title "affaan-m/Behavioral_RL 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 56 --> 62
+    line [57, 58, 59, 58, 59, 61]
 ```
 
-2026-11-10 57 → 2026-12-09 59（+2）
+2026-11-11 57 → 2026-12-10 61（+4）
 
 
 ---

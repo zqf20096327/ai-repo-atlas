@@ -1,6 +1,6 @@
 # 1837620622/apple-watch-health
 
-⭐ 6 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/1837620622/apple-watch-health) · 个人维护 · 中文 README
+⭐ 7 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/1837620622/apple-watch-health) · 个人维护 · 中文 README
 
 **给 iPhone 用户的免越狱改定位与国行手表高血压通知解锁工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "1837620622/apple-watch-health 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-30 3 → 2026-12-09 6（+3）
+2026-11-30 3 → 2026-12-10 7（+4）
 
 
 ---

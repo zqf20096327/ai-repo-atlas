@@ -1,6 +1,6 @@
 # shuolucs/Awesome-Out-Of-Distribution-Detection
 
-⭐ 176 · 推送 2026-01-02 · [GitHub](https://github.com/shuolucs/Awesome-Out-Of-Distribution-Detection) · [官网](https://arxiv.org/abs/2409.11884) · 组织维护
+⭐ 177 · 推送 2026-01-02 · [GitHub](https://github.com/shuolucs/Awesome-Out-Of-Distribution-Detection) · [官网](https://arxiv.org/abs/2409.11884) · 组织维护
 
 **OOD 检测论文策展清单：配套 ACM CSUR 2025 综述**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "shuolucs/Awesome-Out-Of-Distribution-Detection 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 176]
+    title "shuolucs/Awesome-Out-Of-Distribution-Detection 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 176, 177]
 ```
 
-2026-11-10 174 → 2026-12-09 176（+2）
+2026-11-11 174 → 2026-12-10 177（+3）
 
 
 ---

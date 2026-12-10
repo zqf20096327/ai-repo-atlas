@@ -1,6 +1,6 @@
 # csinva/csinva.github.io
 
-⭐ 621 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/csinva/csinva.github.io) · [官网](https://csinva.io) · 个人维护
+⭐ 621 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/csinva/csinva.github.io) · [官网](https://csinva.io) · 个人维护
 
 **ML 研究者的课程讲义、论文笔记与科研综述个人站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csinva/csinva.github.io 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10"]
     y-axis "stars" 620 --> 625
     line [623, 624, 623, 622, 621, 621]
 ```
 
-2026-11-10 623 → 2026-12-09 621（-2）
+2026-11-11 623 → 2026-12-10 621（-2）
 
 
 ---

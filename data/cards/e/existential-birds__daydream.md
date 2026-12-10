@@ -1,6 +1,6 @@
 # existential-birds/daydream
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/existential-birds/daydream) · [官网](https://daydream.tools) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/existential-birds/daydream) · [官网](https://daydream.tools) · 组织维护
 
 **记录审查/修复/测试轨迹的 agentic 代码审查 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "existential-birds/daydream 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 22（+0）
 
 
 ---

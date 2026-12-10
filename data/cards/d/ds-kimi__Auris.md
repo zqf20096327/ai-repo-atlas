@@ -1,6 +1,6 @@
 # ds-kimi/Auris
 
-⭐ 43 · C++ · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
+⭐ 43 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
 
 **为 Garry's Mod 服务器提供实时语音转文字的平台模块**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ds-kimi/Auris 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-30", "2026-12-10"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-11-10 41 → 2026-12-09 43（+2）
+2026-11-11 41 → 2026-12-10 43（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Idun-Group/idun-agent-platform
 
-⭐ 208 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/Idun-Group/idun-agent-platform) · [官网](https://idun-group.github.io/idun-agent-platform/) · 组织维护
+⭐ 209 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/Idun-Group/idun-agent-platform) · [官网](https://idun-group.github.io/idun-agent-platform/) · 组织维护
 
 **将 LangGraph/ADK agent 打包为生产级 FastAPI 服务的运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Idun-Group/idun-agent-platform 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 203 --> 210
-    line [204, 205, 207, 208, 209, 208, 208]
+    title "Idun-Group/idun-agent-platform 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 204 --> 210
+    line [205, 207, 208, 209, 208, 209]
 ```
 
-2026-11-10 204 → 2026-12-09 208（+4）
+2026-11-11 205 → 2026-12-10 209（+4）
 
 
 ---

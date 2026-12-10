@@ -1,6 +1,6 @@
 # huggingface/swift-xet
 
-⭐ 32 · Swift · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/huggingface/swift-xet) · 组织维护
+⭐ 32 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/swift-xet) · 组织维护
 
 **为 Swift 应用从 HF Xet 存储下载文件的协议实现库**
 
@@ -46,12 +46,12 @@ Xet 协议的 Swift 实现，实现下载路径：通过 Hub 获取短期 CAS �
 ```mermaid
 xychart-beta
     title "huggingface/swift-xet 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

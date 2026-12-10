@@ -1,6 +1,6 @@
 # desplega-ai/ai-toolbox
 
-⭐ 38 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/desplega-ai/ai-toolbox) · [官网](https://desplega.ai) · 组织维护
+⭐ 38 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/desplega-ai/ai-toolbox) · [官网](https://desplega.ai) · 组织维护
 
 **面向 agent 开发者的 AI 开发工具与 Claude Code 插件集合**
 
@@ -47,12 +47,12 @@ desplega.ai 维护的 monorepo，含 18 个独立工具：跟踪 AI 与人类代
 ```mermaid
 xychart-beta
     title "desplega-ai/ai-toolbox 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-10 38 → 2026-12-09 38（+0）
+2026-11-11 38 → 2026-12-10 38（+0）
 
 
 ---

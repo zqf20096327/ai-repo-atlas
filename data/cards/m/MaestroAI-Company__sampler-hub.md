@@ -1,6 +1,6 @@
 # MaestroAI-Company/sampler-hub
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/MaestroAI-Company/sampler-hub) · [官网](https://maestroai.company/sampler/) · 组织维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/MaestroAI-Company/sampler-hub) · [官网](https://maestroai.company/sampler/) · 组织维护
 
 **自托管同步枢纽：多设备同步 Opera 数据并共享本地 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaestroAI-Company/sampler-hub 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 12
-    line [3, 11, 11]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 14
+    line [3, 11, 13]
 ```
 
-2026-11-27 3 → 2026-12-09 11（+8）
+2026-11-27 3 → 2026-12-10 13（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-js
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-js) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-js) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **在 JS Agent 应用中加载 MCP Toolbox 工具的 SDK**
 
@@ -43,12 +43,12 @@ Google 维护的 JavaScript/TypeScript SDK 集合，用于连接运行中的 MCP
 ```mermaid
 xychart-beta
     title "googleapis/mcp-toolbox-sdk-js 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 77 --> 80
     line [79, 78, 78]
 ```
 
-2026-11-10 79 → 2026-12-09 78（-1）
+2026-11-11 79 → 2026-12-10 78（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JoakimCarlsson/ai
 
-⭐ 51 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/JoakimCarlsson/ai) · 个人维护
+⭐ 52 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/JoakimCarlsson/ai) · 个人维护
 
 **多供应商 Go AI 库：统一 LLM 客户端与 Agent 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoakimCarlsson/ai 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 50, 51, 51]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 50, 51, 52]
 ```
 
-2026-11-10 49 → 2026-12-09 51（+2）
+2026-11-11 49 → 2026-12-10 52（+3）
 
 
 ---

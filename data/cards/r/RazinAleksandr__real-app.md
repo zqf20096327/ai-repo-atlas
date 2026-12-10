@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://razinaleksandr.github.io/real-app/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://razinaleksandr.github.io/real-app/) · 个人维护
 
 **为开发者集中管理 Claude Code/Codex 会话的 macOS 原生应用**
 
@@ -39,6 +39,18 @@
 
 > L143: - **Sessions**: regular Claude Code background sessions. Real starts, lists and attaches to them; it never runs it
 > L172: No. Real runs on top of the Claude Code or Codex you have installed. Every chat stays a regular session you can at
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RazinAleksandr/real-app 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-09 3 → 2026-12-10 5（+2）
 
 
 ---

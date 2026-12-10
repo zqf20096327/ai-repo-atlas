@@ -44,13 +44,13 @@ Speechlib 是一个 Python 库，将说话人分离（PyAnnote）、说话人识
 
 ```mermaid
 xychart-beta
-    title "NavodPeiris/speechlib 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "NavodPeiris/speechlib 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 266 --> 269
-    line [268, 267]
+    line [268, 267, 267]
 ```
 
-2026-11-10 268 → 2026-12-09 267（-1）
+2026-11-11 268 → 2026-12-10 267（-1）
 
 
 ---

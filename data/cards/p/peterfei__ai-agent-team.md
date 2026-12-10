@@ -1,6 +1,6 @@
 # peterfei/ai-agent-team
 
-⭐ 460 · JavaScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/peterfei/ai-agent-team) · 个人维护 · 中文 README
+⭐ 462 · JavaScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/peterfei/ai-agent-team) · 个人维护 · 中文 README
 
 **面向 Claude Code 的多角色 AI 开发团队技能与线程记忆套件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "peterfei/ai-agent-team 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 451 --> 461
-    line [452, 453, 454, 455, 457, 458, 459, 460]
+    title "peterfei/ai-agent-team 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 451 --> 463
+    line [452, 453, 454, 455, 457, 458, 459, 460, 462]
 ```
 
-2026-11-10 452 → 2026-12-09 460（+8）
+2026-11-11 452 → 2026-12-10 462（+10）
 
 
 ---

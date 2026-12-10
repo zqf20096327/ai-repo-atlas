@@ -1,6 +1,6 @@
 # ricardofrugoni/sentinela-lgpd
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ricardofrugoni/sentinela-lgpd) · 个人维护
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ricardofrugoni/sentinela-lgpd) · 个人维护
 
 **企业向 LLM 发送文本前匿名化巴西个人数据并回填**
 
@@ -41,6 +41,18 @@
 > L52: Pela linha de comando, `sentinela redact` protege o texto e `sentinela restore` devolve os dados. Pela aplicação, s
 > L114: **2. Modelo de NER (opcional).** Nome e endereço não têm dígito verificador: só o contexto diz que "Helena Prado" 
 > L146: **Binários prontos:** cada release traz `sentinela`, `sentinela-proxy` e o modelo treinado para Linux x86_64 (glib
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ricardofrugoni/sentinela-lgpd 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

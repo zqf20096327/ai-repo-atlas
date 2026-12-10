@@ -1,6 +1,6 @@
 # microsoft/real-time-intelligence-operations-solution-accelerator
 
-⭐ 37 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator) · 组织维护
 
 **制造业实时智能监控方案模板：仪表盘+异常检测+数据 Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/real-time-intelligence-operations-solution-accelerator 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    title "microsoft/real-time-intelligence-operations-solution-accelerator 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-08 35 → 2026-12-09 37（+2）
+2026-11-11 36 → 2026-12-10 38（+2）
 
 
 ---

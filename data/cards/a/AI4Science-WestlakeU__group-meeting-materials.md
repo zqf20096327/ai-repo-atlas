@@ -1,6 +1,6 @@
 # AI4Science-WestlakeU/group-meeting-materials
 
-⭐ 28 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AI4Science-WestlakeU/group-meeting-materials) · [官网](https://ai4s.lab.westlake.edu.cn/) · 组织维护 · 中文 README
+⭐ 29 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AI4Science-WestlakeU/group-meeting-materials) · [官网](https://ai4s.lab.westlake.edu.cn/) · 组织维护 · 中文 README
 
 **实验室组会资料汇编：生成模型与机器学习主题分享**
 
@@ -41,13 +41,13 @@ TalentLab（Tailin Wu 实验室，西湖大学）组会资料合集仓库，收�
 
 ```mermaid
 xychart-beta
-    title "AI4Science-WestlakeU/group-meeting-materials 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 17 --> 29
-    line [18, 19, 20, 22, 24, 25, 26, 27, 28]
+    title "AI4Science-WestlakeU/group-meeting-materials 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 30
+    line [18, 19, 20, 22, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-10 18 → 2026-12-09 28（+10）
+2026-11-11 18 → 2026-12-10 29（+11）
 
 
 ---

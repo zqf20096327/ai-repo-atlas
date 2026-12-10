@@ -1,6 +1,6 @@
 # vavo/LTX2.5-serverless
 
-⭐ 12 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/vavo/LTX2.5-serverless) · [官网](https://get.runpod.io/ltx25-pod-and-serverless) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/vavo/LTX2.5-serverless) · [官网](https://get.runpod.io/ltx25-pod-and-serverless) · 个人维护
 
 **在 RunPod 上以 serverless 或 Pod 方式运行 LTX 2.5 视频生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vavo/LTX2.5-serverless 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    title "vavo/LTX2.5-serverless 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 10 --> 14
+    line [12, 11, 12, 13]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

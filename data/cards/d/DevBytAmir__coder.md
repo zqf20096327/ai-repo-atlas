@@ -1,6 +1,6 @@
 # DevBytAmir/coder
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/DevBytAmir/coder) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/DevBytAmir/coder) · 个人维护
 
 **给 aider/opencode/Claude Code 提供沙箱隔离与 API 密钥保护的启动器**
 
@@ -46,12 +46,12 @@ Rust 编写的 CLI，在 rootless podman 容器内启动 AI 编码 agent（aider
 ```mermaid
 xychart-beta
     title "DevBytAmir/coder 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-09 3（+0）
+2026-11-27 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MushroomFleet/DJZ-Workflows 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "MushroomFleet/DJZ-Workflows 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 119 --> 122
-    line [120, 121]
+    line [120, 121, 121]
 ```
 
-2026-11-10 120 → 2026-12-09 121（+1）
+2026-11-11 120 → 2026-12-10 121（+1）
 
 
 ---

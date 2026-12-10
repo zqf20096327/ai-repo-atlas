@@ -1,6 +1,6 @@
 # xiaour/yolo-data
 
-⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xiaour/yolo-data) · [官网](https://xiaour.github.io/yolo-data/) · 个人维护 · 中文 README
+⭐ 79 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xiaour/yolo-data) · [官网](https://xiaour.github.io/yolo-data/) · 个人维护 · 中文 README
 
 **企业级 Data Agent：自然语言问数且每个数字可审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaour/yolo-data 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 64 --> 79
-    line [65, 66, 67, 69, 70, 73, 74, 76, 78, 78]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 64 --> 80
+    line [65, 66, 67, 69, 70, 73, 74, 76, 78, 79]
 ```
 
-2026-11-10 65 → 2026-12-09 78（+13）
+2026-11-11 65 → 2026-12-10 79（+14）
 
 
 ---

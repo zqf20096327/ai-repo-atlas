@@ -1,6 +1,6 @@
 # Mobile-Artificial-Intelligence/maise
 
-⭐ 98 · Kotlin · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Mobile-Artificial-Intelligence/maise) · 组织维护
+⭐ 100 · Kotlin · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Mobile-Artificial-Intelligence/maise) · 组织维护
 
 **Android 端侧语音引擎：系统级 TTS 与离线 ASR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mobile-Artificial-Intelligence/maise 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 87 --> 99
-    line [88, 90, 91, 92, 93, 94, 95, 96, 97, 98]
+    title "Mobile-Artificial-Intelligence/maise 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 87 --> 101
+    line [88, 90, 91, 92, 93, 94, 95, 96, 97, 98, 100]
 ```
 
-2026-11-10 88 → 2026-12-09 98（+10）
+2026-11-11 88 → 2026-12-10 100（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # migsilva89/MarkMind
 
-⭐ 106 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
+⭐ 107 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
 
 **Chrome 扩展：用 AI 自动整理浏览器书签到合适文件夹**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "migsilva89/MarkMind 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 103 --> 107
-    line [104, 105, 106, 106]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 103 --> 108
+    line [104, 105, 106, 107]
 ```
 
-2026-11-10 104 → 2026-12-09 106（+2）
+2026-11-11 104 → 2026-12-10 107（+3）
 
 
 ---

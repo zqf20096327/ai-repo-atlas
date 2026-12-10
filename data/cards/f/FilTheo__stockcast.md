@@ -1,6 +1,6 @@
 # FilTheo/stockcast
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/FilTheo/stockcast) · [官网](https://filtheo.github.io/stockcast/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/FilTheo/stockcast) · [官网](https://filotastheodosiou.com/stockcast/) · 组织维护
 
 **把任意模型的预测转成可模拟评估的库存补货决策**
 
@@ -47,12 +47,12 @@ Stockcast 定位为预测与补货决策之间的中间层：接收任意预测�
 ```mermaid
 xychart-beta
     title "FilTheo/stockcast 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-02 13 → 2026-12-09 13（+0）
+2026-12-02 13 → 2026-12-10 14（+1）
 
 
 ---

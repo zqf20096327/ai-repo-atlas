@@ -1,6 +1,6 @@
 # whitecircle/killbench
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/whitecircle/killbench) · [官网](https://whitecircle.ai/killbench) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/whitecircle/killbench) · [官网](https://whitecircle.ai/killbench) · 组织维护
 
 **LLM 决策偏见评测基准：多模型采集与数据集构建工具**
 
@@ -46,12 +46,12 @@ KillBench 的独立采集代码库：生成年龄×职业交叉的基准测试�
 ```mermaid
 xychart-beta
     title "whitecircle/killbench 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 30（+3）
+2026-11-11 27 → 2026-12-10 31（+4）
 
 
 ---

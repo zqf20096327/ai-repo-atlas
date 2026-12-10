@@ -1,6 +1,6 @@
 # FlagAI-Open/Aquila2
 
-⭐ 447 · Python · 推送 2026-11-20 · [GitHub](https://github.com/FlagAI-Open/Aquila2) · 组织维护 · 中文 README
+⭐ 448 · Python · 推送 2026-11-20 · [GitHub](https://github.com/FlagAI-Open/Aquila2) · 组织维护 · 中文 README
 
 **BAAI 开源的 Aquila2 系列大语言模型仓库：预训练与对话模型下载、推理与微调**
 
@@ -46,12 +46,12 @@ BAAI（智源研究院）发布的 Aquila2 系列模型官方仓库，包含 7B/
 ```mermaid
 xychart-beta
     title "FlagAI-Open/Aquila2 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-09"]
-    y-axis "stars" 446 --> 448
-    line [447, 447]
+    x-axis ["2026-11-21", "2026-12-10"]
+    y-axis "stars" 446 --> 449
+    line [447, 448]
 ```
 
-2026-11-21 447 → 2026-12-09 447（+0）
+2026-11-21 447 → 2026-12-10 448（+1）
 
 
 ---

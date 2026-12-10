@@ -1,6 +1,6 @@
 # NEETnina/dsh-model-master
 
-⭐ 24 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/NEETnina/dsh-model-master) · [官网](https://neetnina.github.io/dsh-model-master/) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/NEETnina/dsh-model-master) · [官网](https://neetnina.github.io/dsh-model-master/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的模型选择插件：搜索、真实测速与全球榜单**
 
@@ -45,13 +45,13 @@ DSH（DeepSeek Harness）的组合包插件，把原生模型下拉列表接管�
 
 ```mermaid
 xychart-beta
-    title "NEETnina/dsh-model-master 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 17 --> 25
-    line [19, 18, 19, 20, 21, 22, 23, 24, 24]
+    title "NEETnina/dsh-model-master 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 17 --> 26
+    line [18, 19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-10 19 → 2026-12-09 24（+5）
+2026-11-11 18 → 2026-12-10 25（+7）
 
 
 ---

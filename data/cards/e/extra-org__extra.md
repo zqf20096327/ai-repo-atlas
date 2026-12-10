@@ -1,6 +1,6 @@
 # extra-org/extra
 
-⭐ 122 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/extra-org/extra) · [官网](https://docs.extra-ai.co/docs/introduction) · 组织维护
+⭐ 123 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/extra-org/extra) · [官网](https://docs.extra-ai.co/docs/introduction) · 组织维护
 
 **把现有产品接入 AI 助手的编排引擎，无需重写后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "extra-org/extra 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 119 --> 123
-    line [120, 121, 122, 122]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 119 --> 124
+    line [120, 121, 122, 123]
 ```
 
-2026-11-10 120 → 2026-12-09 122（+2）
+2026-11-11 120 → 2026-12-10 123（+3）
 
 
 ---

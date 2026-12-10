@@ -41,6 +41,18 @@
 > L31: **Slow Brain：证据增强推理。** `slow_brain.py` 组织 Agent 的感知、情绪、意图、对话与动作；`rag.py` 将风险上下文映射到规则、案例和研究材料，再由诊断链生成带证据来源的干预参数。未配置 
 > L39: 3. **证据增强风险诊断。** 针对消防规范、事故案例与疏散研究分散的问题，构建 ChromaDB + LangChain RAG 链路，把指标、行为与检索证据共同写入诊断报告。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Leizhidong-creator/Multi-Agent-Disaster-Simulation 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `68a2d811f193` · [字段定义](../../DATASET.md)*

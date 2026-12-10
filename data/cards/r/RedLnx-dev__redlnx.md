@@ -1,6 +1,6 @@
 # RedLnx-dev/redlnx
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
+⭐ 51 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
 
 **本地优先的照片工作站：管理、RAW 显影与 AI 辅助修图**
 
@@ -41,6 +41,18 @@
 > L116: A RAW pipeline of its own, with Tone Curve, Color Mixer, Color Grading, Detail, Lens, Geometry, Effects, Calibrati
 > L147: In a few minutes RedLnx learns from your edits, understands how you post-produce and, with a few clicks, does the 
 > L188: - No account, no telemetry, no upload. Editing, style training and AI run on your hardware.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RedLnx-dev/redlnx 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 54
+    line [14, 51]
+```
+
+2026-12-09 14 → 2026-12-10 51（+37）
 
 
 ---

@@ -1,6 +1,6 @@
 # Wangjian-damon/motion-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Wangjian-damon/motion-kit) · [官网](https://wangjian-damon.github.io/motion-kit/demo/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Wangjian-damon/motion-kit) · [官网](https://wangjian-damon.github.io/motion-kit/demo/) · 个人维护 · 中文 README
 
 **给 AI 编码代理安装的跨框架 UI 动效规范与审计工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wangjian-damon/motion-kit 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 3（+0）
 
 
 ---

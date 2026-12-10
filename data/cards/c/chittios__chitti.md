@@ -1,6 +1,6 @@
 # chittios/chitti
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/chittios/chitti) · [官网](https://chittios.com) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/chittios/chitti) · [官网](https://chittios.com) · 个人维护
 
 **以 AI agent 为基本执行单元的裸金属操作系统**
 
@@ -47,12 +47,12 @@ Chitti 是一个从零构建的 x86_64/aarch64 裸金属操作系统：基本执
 ```mermaid
 xychart-beta
     title "chittios/chitti 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 14, 14]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 14, 15]
 ```
 
-2026-11-10 10 → 2026-12-09 14（+4）
+2026-11-11 10 → 2026-12-10 15（+5）
 
 
 ---

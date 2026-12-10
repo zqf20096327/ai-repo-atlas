@@ -1,6 +1,6 @@
 # Ethical-Security-Organization/Ethical-Uncensored-AI
 
-⭐ 3 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ 4 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
 
 **AI 平台、开源模型与本地 AI 工具的策展目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ethical-Security-Organization/Ethical-Uncensored-AI 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-10 4（+1）
 
 
 ---

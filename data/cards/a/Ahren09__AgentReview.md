@@ -1,6 +1,6 @@
 # Ahren09/AgentReview
 
-⭐ 717 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-10 · [GitHub](https://github.com/Ahren09/AgentReview) · [官网](https://agentreview.github.io/) · 组织维护
+⭐ 718 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-10 · [GitHub](https://github.com/Ahren09/AgentReview) · [官网](https://agentreview.github.io/) · 组织维护
 
 **用 LLM Agent 模拟学术同行评审的研究框架**
 
@@ -45,12 +45,12 @@ EMNLP 2024 论文的官方实现：将论文评审建模为五阶段流水线（
 ```mermaid
 xychart-beta
     title "Ahren09/AgentReview 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-07", "2026-12-10"]
     y-axis "stars" 716 --> 720
-    line [717, 718, 719, 718, 719, 718, 717, 717]
+    line [717, 718, 719, 718, 719, 718, 717, 718]
 ```
 
-2026-11-10 717 → 2026-12-09 717（+0）
+2026-11-11 717 → 2026-12-10 718（+1）
 
 
 ---

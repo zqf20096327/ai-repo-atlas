@@ -1,6 +1,6 @@
 # trypear/pear-landing-page
 
-⭐ 118 · TypeScript · Apache-2.0 · 推送 2025-12-27 · [GitHub](https://github.com/trypear/pear-landing-page) · [官网](https://trypear.ai) · 组织维护
+⭐ 117 · TypeScript · Apache-2.0 · 推送 2025-12-27 · [GitHub](https://github.com/trypear/pear-landing-page) · [官网](https://trypear.ai) · 组织维护
 
 **PearAI 开源 AI 代码编辑器的官网落地页**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "trypear/pear-landing-page 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 117 --> 119
-    line [118, 118]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 116 --> 119
+    line [118, 117]
 ```
 
-2026-11-10 118 → 2026-12-09 118（+0）
+2026-11-11 118 → 2026-12-10 117（-1）
 
 
 ---

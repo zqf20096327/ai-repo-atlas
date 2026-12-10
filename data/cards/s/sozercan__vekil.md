@@ -44,13 +44,13 @@ Go 编写的反向代理，在本地暴露 Anthropic Messages、Gemini 与 OpenA
 
 ```mermaid
 xychart-beta
-    title "sozercan/vekil 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    title "sozercan/vekil 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-09", "2026-12-10"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-11-10 22 → 2026-12-09 24（+2）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

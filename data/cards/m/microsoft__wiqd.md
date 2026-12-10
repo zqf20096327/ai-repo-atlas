@@ -1,6 +1,6 @@
 # microsoft/wiqd
 
-⭐ 51 · PowerShell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/wiqd) · 组织维护
+⭐ 51 · PowerShell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/wiqd) · 组织维护
 
 **为开发者提供构建与发布 Microsoft 365 Copilot 插件的命令行与引导式体验**
 
@@ -48,12 +48,12 @@ WIQD 是面向 Microsoft 365 Copilot 插件全生命周期的开发工具，覆�
 ```mermaid
 xychart-beta
     title "microsoft/wiqd 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 44 --> 52
     line [45, 46, 47, 48, 49, 51, 51]
 ```
 
-2026-11-08 45 → 2026-12-09 51（+6）
+2026-11-11 45 → 2026-12-10 51（+6）
 
 
 ---

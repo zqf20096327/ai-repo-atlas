@@ -1,6 +1,6 @@
 # optuna/optunahub-registry
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/optuna/optunahub-registry) · [官网](https://hub.optuna.org) · 组织维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/optuna/optunahub-registry) · [官网](https://hub.optuna.org) · 组织维护
 
 **Optuna 优化包的共享与发现注册表服务**
 
@@ -45,12 +45,12 @@ Optuna 官方组织的注册表仓库：为用户自定义 Optuna 包（采样�
 ```mermaid
 xychart-beta
     title "optuna/optunahub-registry 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-10 59 → 2026-12-09 60（+1）
+2026-11-11 59 → 2026-12-10 61（+2）
 
 
 ---

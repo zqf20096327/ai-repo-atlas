@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wontopos/glasshouse 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    title "wontopos/glasshouse 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

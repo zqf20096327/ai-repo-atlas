@@ -1,6 +1,6 @@
 # Ap6pack/ai-day-trader-agent
 
-⭐ 21 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Ap6pack/ai-day-trader-agent) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Ap6pack/ai-day-trader-agent) · 个人维护
 
 **构建于 Claude Code 的日内交易助手：分析行情与新闻并下单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ap6pack/ai-day-trader-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    line [20, 21, 20]
 ```
 
-2026-11-10 20 → 2026-12-09 21（+1）
+2026-11-11 20 → 2026-12-10 20（+0）
 
 
 ---

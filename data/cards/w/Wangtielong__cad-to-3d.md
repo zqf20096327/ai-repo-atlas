@@ -1,6 +1,6 @@
 # Wangtielong/cad-to-3d
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Wangtielong/cad-to-3d) · 个人维护 · 中文 README
+⭐ 88 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Wangtielong/cad-to-3d) · 个人维护 · 中文 README
 
 **装进 AI 编程工具的 Skill：CAD 平面图生成可交互 3D 建筑白模**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wangtielong/cad-to-3d 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 70
-    line [7, 23, 36, 43, 46, 57, 62, 65]
+    title "Wangtielong/cad-to-3d 星数(近 9 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 96
+    line [7, 23, 36, 43, 46, 57, 62, 65, 88]
 ```
 
-2026-11-30 7 → 2026-12-09 65（+58）
+2026-11-30 7 → 2026-12-10 88（+81）
 
 
 ---

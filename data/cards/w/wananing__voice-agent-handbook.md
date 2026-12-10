@@ -1,6 +1,6 @@
 # wananing/voice-agent-handbook
 
-⭐ 29 · Python · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/wananing/voice-agent-handbook) · 个人维护 · 中文 README
+⭐ 31 · Python · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/wananing/voice-agent-handbook) · 个人维护 · 中文 README
 
 **实时语音 agent 架构手册：四种链路形态与七个机制的选型参考**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wananing/voice-agent-handbook 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 19 --> 30
-    line [20, 21, 23, 24, 25, 27, 28, 29, 29]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 19 --> 32
+    line [20, 21, 23, 24, 25, 27, 28, 29, 31]
 ```
 
-2026-11-10 20 → 2026-12-09 29（+9）
+2026-11-11 20 → 2026-12-10 31（+11）
 
 
 ---

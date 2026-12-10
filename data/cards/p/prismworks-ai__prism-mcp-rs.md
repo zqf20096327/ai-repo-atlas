@@ -1,6 +1,6 @@
 # prismworks-ai/prism-mcp-rs
 
-⭐ 47 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/prismworks-ai/prism-mcp-rs) · [官网](https://prismworks.ai) · 组织维护
+⭐ 47 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/prismworks-ai/prism-mcp-rs) · [官网](https://prismworks.ai) · 组织维护
 
 **构建 MCP 客户端/服务端的异步 Rust SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "prismworks-ai/prism-mcp-rs 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-10 46 → 2026-12-09 47（+1）
+2026-11-11 46 → 2026-12-10 47（+1）
 
 
 ---

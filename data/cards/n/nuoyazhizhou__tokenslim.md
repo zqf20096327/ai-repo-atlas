@@ -1,6 +1,6 @@
 # nuoyazhizhou/tokenslim
 
-⭐ 26 · Rust · MIT · 推送 2026-09-11 · [GitHub](https://github.com/nuoyazhizhou/tokenslim) · [官网](https://www.npmjs.com/package/tokenslim) · 个人维护 · 中文 README
+⭐ 27 · Rust · MIT · 推送 2026-09-11 · [GitHub](https://github.com/nuoyazhizhou/tokenslim) · [官网](https://www.npmjs.com/package/tokenslim) · 个人维护 · 中文 README
 
 **面向 LLM 输入的 Rust token 压缩引擎，含 CLI/服务器/SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nuoyazhizhou/tokenslim 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 27（+2）
 
 
 ---

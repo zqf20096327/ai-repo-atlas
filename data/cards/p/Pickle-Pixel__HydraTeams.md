@@ -1,6 +1,6 @@
 # Pickle-Pixel/HydraTeams
 
-⭐ 67 · TypeScript · MIT · 推送 2026-02-08 · [GitHub](https://github.com/Pickle-Pixel/HydraTeams) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-02-08 · [GitHub](https://github.com/Pickle-Pixel/HydraTeams) · 个人维护
 
 **让 Claude Code Agent Teams 使用任意模型的翻译代理**
 
@@ -45,12 +45,12 @@ TypeScript 编写的本地翻译代理：拦截 Claude Code Agent Teams 发出�
 ```mermaid
 xychart-beta
     title "Pickle-Pixel/HydraTeams 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-11-10 67 → 2026-12-09 67（+0）
+2026-11-11 67 → 2026-12-10 66（-1）
 
 
 ---

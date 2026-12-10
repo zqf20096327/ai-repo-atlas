@@ -1,6 +1,6 @@
 # rsalmn/ExtremeRouter
 
-⭐ 68 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/rsalmn/ExtremeRouter) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/rsalmn/ExtremeRouter) · 个人维护 · 中文 README
 
 **自托管 AI 网关：统一接入 304+ 提供商并路由编码工具流量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rsalmn/ExtremeRouter 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 66, 65, 66, 67, 68]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 64 --> 71
+    line [66, 67, 66, 65, 66, 67, 68, 70]
 ```
 
-2026-11-10 65 → 2026-12-09 68（+3）
+2026-11-11 66 → 2026-12-10 70（+4）
 
 
 ---

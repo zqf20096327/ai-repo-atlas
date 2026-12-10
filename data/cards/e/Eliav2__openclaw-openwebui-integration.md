@@ -1,6 +1,6 @@
 # Eliav2/openclaw-openwebui-integration
 
-⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eliav2/openclaw-openwebui-integration) · [官网](https://eliav2.github.io/openclaw-openwebui-integration/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Eliav2/openclaw-openwebui-integration) · [官网](https://eliav2.github.io/openclaw-openwebui-integration/) · 个人维护
 
 **将 OpenClaw agent 接入 Open WebUI 的对话集成组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eliav2/openclaw-openwebui-integration 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-11-10 15 → 2026-12-09 18（+3）
+2026-11-11 15 → 2026-12-10 19（+4）
 
 
 ---

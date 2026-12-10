@@ -1,6 +1,6 @@
 # wshi83/MedAgentGym
 
-⭐ 139 · Python · 推送 2026-04-12 · [GitHub](https://github.com/wshi83/MedAgentGym) · [官网](https://wshi83.github.io/MedAgentGym-Page/) · 组织维护
+⭐ 140 · Python · 推送 2026-04-12 · [GitHub](https://github.com/wshi83/MedAgentGym) · [官网](https://wshi83.github.io/MedAgentGym-Page/) · 组织维护
 
 **训练 LLM Agent 代码式医学推理的公开环境与数据集**
 
@@ -45,12 +45,12 @@ ICLR 论文官方仓库，提供首个公开的 LLM agent 训练环境 MedAgentG
 ```mermaid
 xychart-beta
     title "wshi83/MedAgentGym 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 138 --> 141
+    line [139, 140]
 ```
 
-2026-11-10 139 → 2026-12-09 139（+0）
+2026-11-11 139 → 2026-12-10 140（+1）
 
 
 ---

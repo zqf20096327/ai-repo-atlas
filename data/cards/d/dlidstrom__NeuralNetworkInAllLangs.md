@@ -1,6 +1,6 @@
 # dlidstrom/NeuralNetworkInAllLangs
 
-⭐ 117 · Java · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
+⭐ 117 · Java · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
 
 **用各主流语言实现的入门级全连接神经网络教学仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dlidstrom/NeuralNetworkInAllLangs 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
     y-axis "stars" 115 --> 118
     line [116, 117, 117]
 ```
 
-2026-11-10 116 → 2026-12-09 117（+1）
+2026-11-11 116 → 2026-12-10 117（+1）
 
 
 ---

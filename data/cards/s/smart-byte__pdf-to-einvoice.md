@@ -1,6 +1,6 @@
 # smart-byte/pdf-to-einvoice
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/smart-byte/pdf-to-einvoice) · [官网](https://pdf-to-einvoice.app) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/smart-byte/pdf-to-einvoice) · [官网](https://pdf-to-einvoice.app) · 个人维护
 
 **把现有发票 PDF 转成 EN 16931 电子发票，本地运行不上传**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smart-byte/pdf-to-einvoice 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-25", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-13 3 → 2026-12-09 5（+2）
+2026-11-13 3 → 2026-12-10 5（+2）
 
 
 ---

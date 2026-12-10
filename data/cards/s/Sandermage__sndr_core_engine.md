@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sandermage/sndr_core_engine 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Sandermage/sndr_core_engine 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 131 --> 134
-    line [133, 132]
+    line [133, 132, 132]
 ```
 
-2026-11-10 133 → 2026-12-09 132（-1）
+2026-11-11 133 → 2026-12-10 132（-1）
 
 
 ---

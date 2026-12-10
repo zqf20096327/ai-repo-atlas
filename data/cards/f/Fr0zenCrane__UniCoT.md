@@ -1,6 +1,6 @@
 # Fr0zenCrane/UniCoT
 
-⭐ 241 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/Fr0zenCrane/UniCoT) · 组织维护
+⭐ 242 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/Fr0zenCrane/UniCoT) · 组织维护
 
 **ICLR 2026 论文项目：扩展 MLLM 的文本-视觉统一思维链推理框架**
 
@@ -44,13 +44,13 @@ Uni-CoT 将 Chain-of-Thought 推理扩展到多模态领域，基于 Bagel-7B-Mo
 
 ```mermaid
 xychart-beta
-    title "Fr0zenCrane/UniCoT 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 237 --> 242
-    line [238, 239, 240, 241]
+    title "Fr0zenCrane/UniCoT 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 237 --> 243
+    line [238, 239, 240, 241, 242]
 ```
 
-2026-11-10 238 → 2026-12-09 241（+3）
+2026-11-11 238 → 2026-12-10 242（+4）
 
 
 ---

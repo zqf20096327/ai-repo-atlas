@@ -1,6 +1,6 @@
 # HinePo/Trilha-de-Estudos-de-Data-Science
 
-⭐ 74 · 推送 2025-12-15 · [GitHub](https://github.com/HinePo/Trilha-de-Estudos-de-Data-Science) · 个人维护
+⭐ 75 · 推送 2025-12-15 · [GitHub](https://github.com/HinePo/Trilha-de-Estudos-de-Data-Science) · 个人维护
 
 **数据科学学习路径资源清单：从基础到进阶的策展链接**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HinePo/Trilha-de-Estudos-de-Data-Science 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-10"]
     y-axis "stars" 72 --> 77
-    line [75, 76, 73, 74, 74]
+    line [75, 76, 73, 74, 75]
 ```
 
-2026-11-10 75 → 2026-12-09 74（-1）
+2026-11-11 75 → 2026-12-10 75（+0）
 
 
 ---

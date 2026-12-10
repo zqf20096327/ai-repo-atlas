@@ -1,6 +1,6 @@
 # mrobinson2/AzureAgentForge
 
-⭐ 26 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/mrobinson2/AzureAgentForge) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/mrobinson2/AzureAgentForge) · 个人维护
 
 **自托管多 Agent 平台的 Azure 部署基座：编排+运行时+记忆+成本治理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrobinson2/AzureAgentForge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

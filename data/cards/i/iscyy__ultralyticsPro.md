@@ -1,6 +1,6 @@
 # iscyy/ultralyticsPro
 
-⭐ 2,957 · Python · 推送 2025-12-15 · [GitHub](https://github.com/iscyy/ultralyticsPro) · [官网](https://github.com/iscyy/ultralyticsPro) · 个人维护 · 中文 README
+⭐ 2,958 · Python · 推送 2025-12-15 · [GitHub](https://github.com/iscyy/ultralyticsPro) · [官网](https://github.com/iscyy/ultralyticsPro) · 个人维护 · 中文 README
 
 **YOLO 系列目标检测模型的改进版集合与模块库**
 
@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "iscyy/ultralyticsPro 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 2954 --> 2958
-    line [2955, 2956, 2955, 2956, 2957]
+    title "iscyy/ultralyticsPro 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2954 --> 2959
+    line [2955, 2956, 2955, 2956, 2957, 2958]
 ```
 
-2026-11-10 2,955 → 2026-12-09 2,957（+2）
+2026-11-11 2,955 → 2026-12-10 2,958（+3）
 
 
 ---

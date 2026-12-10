@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OutOfAmine/ai-voice-studio 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    title "OutOfAmine/ai-voice-studio 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-10 28 → 2026-12-09 27（-1）
+2026-11-11 27 → 2026-12-10 27（+0）
 
 
 ---

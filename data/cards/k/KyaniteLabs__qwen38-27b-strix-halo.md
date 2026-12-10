@@ -1,6 +1,6 @@
 # KyaniteLabs/qwen38-27b-strix-halo
 
-⭐ 15 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 组织维护
 
 **在 AMD Strix Halo 上运行 Qwen3.8-27B 的实测调优配置仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KyaniteLabs/qwen38-27b-strix-halo 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

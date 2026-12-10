@@ -1,6 +1,6 @@
 # MandalorianBatman/austere-axi
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MandalorianBatman/austere-axi) · [官网](https://mandalorianbatman.github.io/austere-axi/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MandalorianBatman/austere-axi) · [官网](https://mandalorianbatman.github.io/austere-axi/) · 个人维护
 
 **让编码 agent 把评审内容做成可点击页面并逐条接收批注的本地工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MandalorianBatman/austere-axi 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-06", "2026-12-07", "2026-12-09"]
+    title "MandalorianBatman/austere-axi 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 4 --> 15
-    line [5, 8, 10, 12, 13, 14]
+    line [5, 8, 10, 12, 13, 14, 14]
 ```
 
-2026-11-15 5 → 2026-12-09 14（+9）
+2026-11-15 5 → 2026-12-10 14（+9）
 
 
 ---

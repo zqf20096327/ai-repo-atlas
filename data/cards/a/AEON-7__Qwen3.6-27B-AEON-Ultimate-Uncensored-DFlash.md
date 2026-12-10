@@ -1,6 +1,6 @@
 # AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash
 
-⭐ 506 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-BF16) · 个人维护
+⭐ 507 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-BF16) · 个人维护
 
 **Qwen3.6-27B 去审查量化模型及 DGX Spark 专用 vLLM 容器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 491 --> 507
-    line [492, 493, 494, 495, 496, 497, 498, 500, 501, 502, 503, 504, 505, 506, 506]
+    title "AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash 星数(近 14 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 492 --> 508
+    line [493, 494, 495, 496, 497, 498, 500, 501, 502, 503, 504, 505, 506, 507]
 ```
 
-2026-11-10 492 → 2026-12-09 506（+14）
+2026-11-11 493 → 2026-12-10 507（+14）
 
 
 ---

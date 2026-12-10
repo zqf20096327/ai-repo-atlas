@@ -1,6 +1,6 @@
 # juniorrojas/ff-net
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/juniorrojas/ff-net) · [官网](http://juniorrojas.com/ff-net) · 个人维护
+⭐ 57 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/juniorrojas/ff-net) · [官网](http://juniorrojas.com/ff-net) · 个人维护
 
 **实时展示前馈神经网络学习过程的可视化演示**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "juniorrojas/ff-net 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-10 56 → 2026-12-09 57（+1）
+2026-11-11 56 → 2026-12-10 57（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # automagik-si/genie
 
-⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.dev/genie) · 组织维护
+⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.dev/genie) · 组织维护
 
 **面向编码 agent 的任务交付框架：一次 /wish 直达可合并 PR**
 
@@ -46,12 +46,12 @@ Genie 是围绕 Claude Code、Codex 等编码 agent 的技能与工作流框架�
 ```mermaid
 xychart-beta
     title "automagik-si/genie 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-10"]
     y-axis "stars" 351 --> 355
     line [352, 353, 354, 353, 352, 352]
 ```
 
-2026-11-10 352 → 2026-12-09 352（+0）
+2026-11-11 352 → 2026-12-10 352（+0）
 
 
 ---

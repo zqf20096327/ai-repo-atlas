@@ -1,6 +1,6 @@
 # drprojects/superpoint_transformer
 
-⭐ 1,077 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/drprojects/superpoint_transformer) · 组织维护
+⭐ 1,078 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/drprojects/superpoint_transformer) · 组织维护
 
 **大规模 3D 点云语义/全景分割的 PyTorch 官方实现（三篇论文）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "drprojects/superpoint_transformer 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 1069 --> 1078
-    line [1070, 1071, 1070, 1071, 1073, 1074, 1075, 1076, 1077]
+    title "drprojects/superpoint_transformer 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1069 --> 1079
+    line [1070, 1071, 1070, 1071, 1073, 1074, 1075, 1076, 1077, 1078]
 ```
 
-2026-11-10 1,070 → 2026-12-09 1,077（+7）
+2026-11-11 1,070 → 2026-12-10 1,078（+8）
 
 
 ---

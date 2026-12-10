@@ -1,6 +1,6 @@
 # maks-sh/scikit-uplift
 
-⭐ 821 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护
+⭐ 820 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护
 
 **面向数据科学家的 scikit-learn 风格 uplift 建模 Python 库**
 
@@ -45,12 +45,12 @@ scikit-uplift (sklift) 是用于 uplift 建模的 Python 包，围绕 scikit-lea
 ```mermaid
 xychart-beta
     title "maks-sh/scikit-uplift 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 820 --> 822
-    line [821, 821]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 819 --> 822
+    line [821, 820]
 ```
 
-2026-12-05 821 → 2026-12-09 821（+0）
+2026-12-05 821 → 2026-12-10 820（-1）
 
 
 ---

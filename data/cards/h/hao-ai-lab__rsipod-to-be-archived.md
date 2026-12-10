@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hao-ai-lab/rsipod-to-be-archived 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    title "hao-ai-lab/rsipod-to-be-archived 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 14 --> 19
-    line [15, 18]
+    line [15, 18, 18]
 ```
 
-2026-12-04 15 → 2026-12-09 18（+3）
+2026-12-04 15 → 2026-12-10 18（+3）
 
 
 ---

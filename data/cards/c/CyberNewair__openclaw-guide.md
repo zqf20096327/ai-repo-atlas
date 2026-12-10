@@ -1,6 +1,6 @@
 # CyberNewair/openclaw-guide
 
-⭐ 20 · HTML · MIT · 推送 2026-03-01 · [GitHub](https://github.com/CyberNewair/openclaw-guide) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-03-01 · [GitHub](https://github.com/CyberNewair/openclaw-guide) · 个人维护 · 中文 README
 
 **开源中文技术书：解析 OpenClaw AI Agent 平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CyberNewair/openclaw-guide 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 19（-1）
 
 
 ---

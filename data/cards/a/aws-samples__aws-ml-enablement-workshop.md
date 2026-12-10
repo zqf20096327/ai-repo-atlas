@@ -1,6 +1,6 @@
 # aws-samples/aws-ml-enablement-workshop
 
-⭐ 551 · Jupyter Notebook · MIT-0 · 推送 2026-11-18 · [GitHub](https://github.com/aws-samples/aws-ml-enablement-workshop) · 组织维护
+⭐ 550 · Jupyter Notebook · MIT-0 · 推送 2026-11-18 · [GitHub](https://github.com/aws-samples/aws-ml-enablement-workshop) · 组织维护
 
 **面向产品团队：用生成 AI 规划 ML 产品落地的工作坊资料集**
 
@@ -46,12 +46,12 @@ AWS 开发维护的工作坊资料仓库，目标是组建跨职能团队并制�
 ```mermaid
 xychart-beta
     title "aws-samples/aws-ml-enablement-workshop 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 550 --> 552
-    line [551, 551]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 549 --> 552
+    line [551, 550]
 ```
 
-2026-11-10 551 → 2026-12-09 551（+0）
+2026-11-11 551 → 2026-12-10 550（-1）
 
 
 ---

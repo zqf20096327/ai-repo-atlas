@@ -1,6 +1,6 @@
 # aixplain/koder
 
-⭐ 34 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/aixplain/koder) · [官网](https://koder.aixplain.com) · 组织维护
+⭐ 34 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/aixplain/koder) · [官网](https://koder.aixplain.com) · 组织维护
 
 **给开发者用的桌面与终端 AI 编程 agent，带权限控制**
 
@@ -47,12 +47,12 @@ aixplain 出品的 AI 编程 agent，以桌面应用（含 Koder/Design/Omni 三
 ```mermaid
 xychart-beta
     title "aixplain/koder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

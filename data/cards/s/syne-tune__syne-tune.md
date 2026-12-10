@@ -1,6 +1,6 @@
 # syne-tune/syne-tune
 
-⭐ 427 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/syne-tune/syne-tune) · [官网](https://syne-tune.readthedocs.io) · 组织维护
+⭐ 428 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/syne-tune/syne-tune) · [官网](https://syne-tune.readthedocs.io) · 组织维护
 
 **大规模超参数优化库：本地与 SLURM 集群上运行 HPO**
 
@@ -46,12 +46,12 @@ Syne Tune 是一个 Python 超参数优化（HPO）库，面向机器学习开�
 ```mermaid
 xychart-beta
     title "syne-tune/syne-tune 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 426 --> 428
-    line [427, 427]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 426 --> 429
+    line [427, 428]
 ```
 
-2026-11-10 427 → 2026-12-09 427（+0）
+2026-11-11 427 → 2026-12-10 428（+1）
 
 
 ---

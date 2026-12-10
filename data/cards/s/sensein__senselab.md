@@ -1,6 +1,6 @@
 # sensein/senselab
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sensein/senselab) · [官网](http://sensein.group/senselab/) · 组织维护
+⭐ 44 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sensein/senselab) · [官网](http://sensein.group/senselab/) · 组织维护
 
 **语音/视频等行为数据生物特征分析流水线 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sensein/senselab 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-10 44 → 2026-12-09 44（+0）
+2026-11-11 44 → 2026-12-10 44（+0）
 
 
 ---

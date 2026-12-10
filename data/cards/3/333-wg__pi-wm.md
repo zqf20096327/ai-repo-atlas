@@ -1,6 +1,6 @@
 # 333-wg/pi-wm
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/333-wg/pi-wm) · [官网](https://wuming-official.pages.dev/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/333-wg/pi-wm) · [官网](https://wuming-official.pages.dev/) · 个人维护 · 中文 README
 
 **本地优先的 AI 编程 Agent 桌面工作台（Windows/macOS）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "333-wg/pi-wm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 30（+1）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

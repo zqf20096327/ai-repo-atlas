@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/ClawSwarm
 
-⭐ 184 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/The-Swarm-Corporation/ClawSwarm) · [官网](https://swarms.ai) · 组织维护
+⭐ 185 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/The-Swarm-Corporation/ClawSwarm) · [官网](https://swarms.ai) · 组织维护
 
 **多 agent 个人助理：统一 Telegram/Discord/WhatsApp 消息接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/ClawSwarm 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-07", "2026-12-10"]
     y-axis "stars" 183 --> 187
-    line [186, 185, 184, 184]
+    line [186, 185, 184, 185]
 ```
 
-2026-11-10 186 → 2026-12-09 184（-2）
+2026-11-11 186 → 2026-12-10 185（-1）
 
 
 ---

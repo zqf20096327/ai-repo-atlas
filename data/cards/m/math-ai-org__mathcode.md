@@ -1,6 +1,6 @@
 # math-ai-org/mathcode
 
-⭐ 750 · Shell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/math-ai-org/mathcode) · [官网](https://math-ai-org.github.io/mathcode) · 组织维护 · 中文 README
+⭐ 751 · Shell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/math-ai-org/mathcode) · [官网](https://math-ai-org.github.io/mathcode) · 组织维护 · 中文 README
 
 **面向数学证明的编码 Agent：终端/WebUI 中写 Lean 4 证明**
 
@@ -44,13 +44,13 @@ MathCode 是一个运行于终端和浏览器的编码助手，内置 Lean 4 支
 
 ```mermaid
 xychart-beta
-    title "math-ai-org/mathcode 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09"]
+    title "math-ai-org/mathcode 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-10"]
     y-axis "stars" 749 --> 754
-    line [751, 752, 753, 752, 751, 750, 750]
+    line [752, 753, 752, 751, 750, 751]
 ```
 
-2026-11-10 751 → 2026-12-09 750（-1）
+2026-11-11 752 → 2026-12-10 751（-1）
 
 
 ---

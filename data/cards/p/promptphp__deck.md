@@ -1,6 +1,6 @@
 # promptphp/deck
 
-⭐ 120 · PHP · MIT · 推送 2026-12-06 · [GitHub](https://github.com/promptphp/deck) · [官网](https://deck.promptphp.com/) · 个人维护
+⭐ 121 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/promptphp/deck) · [官网](https://deck.promptphp.com/) · 个人维护
 
 **Laravel/PHP 的 AI 提示词版本管理包：模板变量、A/B 测试**
 
@@ -45,12 +45,12 @@ Deck（原 Prompt Deck）是面向 Laravel/PHP 开发者的 AI 提示词管理 C
 ```mermaid
 xychart-beta
     title "promptphp/deck 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 115 --> 121
-    line [117, 116, 117, 118, 117, 119, 120, 120]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 115 --> 122
+    line [117, 116, 117, 118, 117, 119, 120, 121]
 ```
 
-2026-11-10 117 → 2026-12-09 120（+3）
+2026-11-11 117 → 2026-12-10 121（+4）
 
 
 ---

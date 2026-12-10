@@ -1,6 +1,6 @@
 # RoninJournal/Dify-Ai-Webui-x64
 
-⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/RoninJournal/Dify-Ai-Webui-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI WebUI 用户的便携版 Windows x64 分发包**
 

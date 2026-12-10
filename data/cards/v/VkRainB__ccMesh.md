@@ -1,6 +1,6 @@
 # VkRainB/ccMesh
 
-⭐ 124 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/VkRainB/ccMesh) · [官网](https://vkrainb.github.io/ccMesh/) · 个人维护 · 中文 README
+⭐ 125 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/VkRainB/ccMesh) · [官网](https://vkrainb.github.io/ccMesh/) · 个人维护 · 中文 README
 
 **桌面端 AI 代理网关：统一接入 Claude/OpenAI/Codex 上游**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VkRainB/ccMesh 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-11-20", "2026-12-10"]
     y-axis "stars" 123 --> 128
-    line [127, 126, 125, 124, 124]
+    line [127, 126, 125, 124, 125]
 ```
 
-2026-11-10 127 → 2026-12-09 124（-3）
+2026-11-11 127 → 2026-12-10 125（-2）
 
 
 ---

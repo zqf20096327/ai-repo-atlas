@@ -1,6 +1,6 @@
 # hscspring/post-training-atlas
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hscspring/post-training-atlas) · [官网](https://yam.gift) · 个人维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hscspring/post-training-atlas) · [官网](https://post-training.yam.gift) · 个人维护 · 中文 README
 
 **模型后训练论文策展图谱：7 条主线串联 RL/奖励/蒸馏等方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hscspring/post-training-atlas 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-03", "2026-12-10"]
     y-axis "stars" 78 --> 82
     line [80, 79, 80, 81, 81]
 ```
 
-2026-11-10 80 → 2026-12-09 81（+1）
+2026-11-11 80 → 2026-12-10 81（+1）
 
 
 ---

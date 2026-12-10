@@ -1,6 +1,6 @@
 # GoatGit/super-survey
 
-⭐ 91 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/GoatGit/super-survey) · [官网]( https://github.com/GoatGit/super-survey) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/GoatGit/super-survey) · [官网]( https://github.com/GoatGit/super-survey) · 个人维护 · 中文 README
 
 **面向 agent 的多轮调研技能：把模糊问题转为循证研究报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GoatGit/super-survey 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 90 --> 93
-    line [92, 91, 91]
+    line [92, 91, 92]
 ```
 
-2026-11-10 92 → 2026-12-09 91（-1）
+2026-11-11 92 → 2026-12-10 92（+0）
 
 
 ---

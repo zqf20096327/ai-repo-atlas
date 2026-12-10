@@ -1,6 +1,6 @@
 # earayu/treadstone
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/earayu/treadstone) · [官网](https://treadstone-ai.dev/) · 个人维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/earayu/treadstone) · [官网](https://treadstone-ai.dev/) · 个人维护 · 中文 README
 
 **面向 agent 的沙箱基础设施：在 Kubernetes 上运行隔离的全能运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "earayu/treadstone 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 34, 34]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 32 --> 36
+    line [34, 35, 34, 33]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 33（-1）
 
 
 ---

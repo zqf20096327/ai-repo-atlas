@@ -1,6 +1,6 @@
 # jetify-com/ai
 
-⭐ 263 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/jetify-com/ai) · [官网](https://www.jetify.com) · 组织维护
+⭐ 264 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/jetify-com/ai) · [官网](https://www.jetify.com) · 组织维护
 
 **Go 语言的统一 AI SDK：一套接口接入多家 LLM 提供商**
 
@@ -45,12 +45,12 @@ Jetify 维护的开源 Go 库，为 OpenAI、Anthropic 等多家 AI 提供商提
 ```mermaid
 xychart-beta
     title "jetify-com/ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 262 --> 265
-    line [264, 263, 263]
+    line [264, 263, 264]
 ```
 
-2026-11-10 264 → 2026-12-09 263（-1）
+2026-11-11 264 → 2026-12-10 264（+0）
 
 
 ---

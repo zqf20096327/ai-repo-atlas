@@ -1,6 +1,6 @@
 # vladduucckk/shadow-agent
 
-⭐ 41 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
 
 **给 agent 预设做影子对比与晋升决策门禁的评测 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vladduucckk/shadow-agent 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    title "vladduucckk/shadow-agent 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 36 --> 42
-    line [37, 38, 39, 41]
+    line [37, 38, 39, 41, 40]
 ```
 
-2026-12-03 37 → 2026-12-09 41（+4）
+2026-12-03 37 → 2026-12-10 40（+3）
 
 
 ---

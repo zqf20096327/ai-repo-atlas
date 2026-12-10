@@ -1,6 +1,6 @@
 # swombat/souls-house
 
-⭐ 48 · Ruby · MIT · 推送 2026-12-08 · [GitHub](https://github.com/swombat/souls-house) · [官网](https://souls.house) · 个人维护
+⭐ 48 · Ruby · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swombat/souls-house) · [官网](https://souls.house) · 个人维护
 
 **自托管平台：承载带持久记忆与日志的 AI 居民**
 
@@ -47,12 +47,12 @@ souls.house 是一个可自托管的开源平台，用于持续运行个人 AI �
 ```mermaid
 xychart-beta
     title "swombat/souls-house 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-22", "2026-12-10"]
     y-axis "stars" 45 --> 49
     line [46, 47, 48, 48]
 ```
 
-2026-11-10 46 → 2026-12-09 48（+2）
+2026-11-11 46 → 2026-12-10 48（+2）
 
 
 ---

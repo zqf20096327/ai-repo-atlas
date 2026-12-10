@@ -1,6 +1,6 @@
 # structuredllm/syncode
 
-⭐ 344 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/structuredllm/syncode) · [官网](https://structuredllm.com) · 组织维护
+⭐ 345 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/structuredllm/syncode) · [官网](https://structuredllm.com) · 组织维护
 
 **面向开发者的 LLM 语法约束解码框架，保证输出符合给定文法**
 
@@ -45,13 +45,13 @@ SynCode 是一个上下文文法（CFG）引导的 LLM 生成框架，通过增�
 
 ```mermaid
 xychart-beta
-    title "structuredllm/syncode 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 340 --> 345
-    line [341, 343, 344]
+    title "structuredllm/syncode 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 340 --> 346
+    line [341, 343, 344, 345]
 ```
 
-2026-11-10 341 → 2026-12-09 344（+3）
+2026-11-11 341 → 2026-12-10 345（+4）
 
 
 ---

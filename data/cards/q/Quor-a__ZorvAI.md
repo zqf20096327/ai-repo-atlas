@@ -1,6 +1,6 @@
 # Quor-a/ZorvAI
 
-⭐ 117 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Quor-a/ZorvAI) · [官网](https://github.com/Quor-a/ZorvAI/releases) · 个人维护 · 中文 README
+⭐ 119 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Quor-a/ZorvAI) · [官网](https://github.com/Quor-a/ZorvAI/releases) · 个人维护 · 中文 README
 
 **安卓端开源设备端 AI Agent 助手：离线推理+手机操控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Quor-a/ZorvAI 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 103 --> 118
-    line [104, 107, 109, 110, 111, 113, 115, 116, 117]
+    title "Quor-a/ZorvAI 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 103 --> 120
+    line [104, 107, 109, 110, 111, 113, 115, 116, 117, 119]
 ```
 
-2026-11-10 104 → 2026-12-09 117（+13）
+2026-11-11 104 → 2026-12-10 119（+15）
 
 
 ---

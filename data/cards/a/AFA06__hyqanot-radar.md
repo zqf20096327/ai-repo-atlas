@@ -1,6 +1,6 @@
 # AFA06/hyqanot-radar
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
 
 **给航空公司收益与网络团队的竞争对手动向监测与决策支持平台**
 
@@ -40,6 +40,18 @@
 > L3: **Aviation competitive intelligence and commercial decision support for airline revenue and network teams.**
 > L177: - **Engine first.** Detection and scoring are deterministic and work offline. The AI layer is optional;
 > L197: The LLM is used for one job: **writing a short commercial interpretation of facts the engine has already
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AFA06/hyqanot-radar 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

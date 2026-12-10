@@ -1,6 +1,6 @@
 # OpenSource03/harnss
 
-⭐ 399 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenSource03/harnss) · [官网](https://harnss.app) · 个人维护
+⭐ 400 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OpenSource03/harnss) · [官网](https://harnss.app) · 个人维护
 
 **桌面客户端：一个界面并行运行与管理多个 AI 编程 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSource03/harnss 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09"]
+    title "OpenSource03/harnss 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 394 --> 401
-    line [395, 396, 397, 398, 399, 400, 399]
+    line [395, 396, 397, 398, 399, 400, 399, 400]
 ```
 
-2026-11-10 395 → 2026-12-09 399（+4）
+2026-11-11 395 → 2026-12-10 400（+5）
 
 
 ---

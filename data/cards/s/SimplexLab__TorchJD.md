@@ -1,6 +1,6 @@
 # SimplexLab/TorchJD
 
-⭐ 408 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/SimplexLab/TorchJD) · [官网](https://torchjd.org) · 组织维护
+⭐ 409 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/SimplexLab/TorchJD) · [官网](https://torchjd.org) · 组织维护
 
 **PyTorch 多损失训练库：用 Jacobian descent 与标量化优化神经网络**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SimplexLab/TorchJD 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 405 --> 410
-    line [406, 407, 408, 407, 408, 409, 408, 408]
+    title "SimplexLab/TorchJD 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 406 --> 410
+    line [407, 408, 407, 408, 409, 408, 409]
 ```
 
-2026-11-10 406 → 2026-12-09 408（+2）
+2026-11-11 407 → 2026-12-10 409（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Misty-Star/OpenWangShen
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Misty-Star/OpenWangShen) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Misty-Star/OpenWangShen) · 个人维护 · 中文 README
 
 **让 AI Agent 自动填写与投递校招网申表单的本地引擎**
 
@@ -41,6 +41,18 @@
 > L28: 相比传统浏览器填表插件或纯提示词脚本，OpenWangShen 采用**「本地证据数据库 + 确定性浏览器引擎 + Agent Skill」**架构：
 > L55: 通过 Skills CLI 安装 `wangshen` 技能——终端会弹出交互式菜单，供你勾选正在使用的 AI 客户端（**Claude Code、Cursor、Codex、Antigravity、Windsurf、Cline**
 > L126:  面向脚本与工具开发者的底层 CLI 说明
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Misty-Star/OpenWangShen 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-09 4 → 2026-12-10 5（+1）
 
 
 ---

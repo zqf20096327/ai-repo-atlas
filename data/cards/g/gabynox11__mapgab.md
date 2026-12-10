@@ -1,6 +1,6 @@
 # gabynox11/mapgab
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
 
 **面向 ECU 调校人员的本地 AI 发动机地图分析工作台**
 
@@ -40,6 +40,18 @@
 > L5: **Atelier de cartographie moteur local, assisté par une IA locale.** MapGab analyse les fichiers de calculateurs mot
 > L43: - **Assistant IA local** (Ollama, sur le PC ou un téléphone du réseau), dictée vocale locale (whisper.cpp), jargon 
 > L47: - Pilotage optionnel d'outils tiers installés par l'utilisateur dans une VM (WinOLS, ECM Titanium) : **leurs licenc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gabynox11/mapgab 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

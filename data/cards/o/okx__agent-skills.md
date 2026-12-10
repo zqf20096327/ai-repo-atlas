@@ -1,6 +1,6 @@
 # okx/agent-skills
 
-⭐ 207 · Shell · MIT · 推送 2026-11-25 · [GitHub](https://github.com/okx/agent-skills) · 组织维护 · 中文 README
+⭐ 209 · Shell · MIT · 推送 2026-11-25 · [GitHub](https://github.com/okx/agent-skills) · 组织维护 · 中文 README
 
 **面向 LLM agent 的 OKX 交易所操作技能集**
 
@@ -45,12 +45,12 @@ OKX 官方维护的 AI agent 技能集合：每个技能是带 YAML frontmatter 
 ```mermaid
 xychart-beta
     title "okx/agent-skills 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 199 --> 208
-    line [200, 201, 203, 204, 206, 207, 207]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 199 --> 210
+    line [200, 201, 203, 204, 206, 207, 209]
 ```
 
-2026-11-10 200 → 2026-12-09 207（+7）
+2026-11-11 200 → 2026-12-10 209（+9）
 
 
 ---

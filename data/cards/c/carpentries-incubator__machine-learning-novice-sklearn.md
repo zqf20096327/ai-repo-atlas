@@ -1,6 +1,6 @@
 # carpentries-incubator/machine-learning-novice-sklearn
 
-⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/carpentries-incubator/machine-learning-novice-sklearn) · [官网](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/) · 组织维护
+⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/carpentries-incubator/machine-learning-novice-sklearn) · [官网](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/) · 组织维护
 
 **面向新手的 scikit-learn 机器学习课程（Carpentries 教学风格）**
 
@@ -45,12 +45,12 @@ Carpentries 风格的英文机器学习入门课程，内容覆盖回归、分�
 ```mermaid
 xychart-beta
     title "carpentries-incubator/machine-learning-novice-sklearn 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 32（+1）
 
 
 ---

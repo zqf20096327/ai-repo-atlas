@@ -1,6 +1,6 @@
 # laresbernardo/lares
 
-⭐ 242 · R · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/laresbernardo/lares) · [官网](https://laresbernardo.github.io/lares/) · 个人维护
+⭐ 241 · R · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/laresbernardo/lares) · [官网](https://laresbernardo.github.io/lares/) · 个人维护
 
 **R 分析师的机器学习与日常分析自动化工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "laresbernardo/lares 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 241 --> 244
-    line [242, 243, 242, 242]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 240 --> 244
+    line [242, 243, 242, 241]
 ```
 
-2026-11-10 242 → 2026-12-09 242（+0）
+2026-11-11 242 → 2026-12-10 241（-1）
 
 
 ---

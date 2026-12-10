@@ -1,6 +1,6 @@
 # Q-shuang-dot/ai-coding-welfare
 
-⭐ 105 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Q-shuang-dot/ai-coding-welfare) · [官网](https://q-shuang-dot.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 107 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Q-shuang-dot/ai-coding-welfare) · [官网](https://q-shuang-dot.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
 **开发者找 Claude Code / Codex 免费额度的中转站导航清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Q-shuang-dot/ai-coding-welfare 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 82 --> 107
-    line [84, 85, 86, 87, 88, 90, 91, 96, 97, 99, 100, 103, 105, 105]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 82 --> 109
+    line [84, 85, 86, 87, 88, 90, 91, 96, 97, 99, 100, 103, 105, 107]
 ```
 
-2026-11-10 84 → 2026-12-09 105（+21）
+2026-11-11 84 → 2026-12-10 107（+23）
 
 
 ---

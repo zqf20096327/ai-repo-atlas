@@ -1,6 +1,6 @@
 # microsoft/BC-ALAgents
 
-⭐ 14 · PowerShell · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/BC-ALAgents) · 组织维护
+⭐ 14 · PowerShell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/BC-ALAgents) · 组织维护
 
 **Business Central (AL) PR 的 Copilot CLI 自动审查引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/BC-ALAgents 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-08 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

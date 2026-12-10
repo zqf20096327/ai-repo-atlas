@@ -1,6 +1,6 @@
 # mrgoonie/zuey-pi-setup
 
-⭐ 52 · Shell · 推送 2026-09-20 · [GitHub](https://github.com/mrgoonie/zuey-pi-setup) · [官网](https://zuey.me) · 个人维护
+⭐ 53 · Shell · 推送 2026-09-20 · [GitHub](https://github.com/mrgoonie/zuey-pi-setup) · [官网](https://zuey.me) · 个人维护
 
 **pi 编码 agent 配置的可移植快照与备份/恢复工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrgoonie/zuey-pi-setup 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 52（+0）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

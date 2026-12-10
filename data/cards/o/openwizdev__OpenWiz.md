@@ -1,6 +1,6 @@
 # openwizdev/OpenWiz
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openwizdev/OpenWiz) · [官网](https://openwiz.dev) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/openwizdev/OpenWiz) · [官网](https://openwiz.dev) · 组织维护
 
 **agent 工厂的开放内核：驱动代理编写、构建、审查并合并**
 
@@ -44,13 +44,13 @@ OpenWiz 自称 agent 工厂的开放内核，本仓库为内核本体，其他�
 
 ```mermaid
 xychart-beta
-    title "openwizdev/OpenWiz 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 16
-    line [4, 5, 6, 11, 13, 14, 15]
+    title "openwizdev/OpenWiz 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 18
+    line [4, 5, 6, 11, 13, 14, 15, 17]
 ```
 
-2026-11-21 4 → 2026-12-09 15（+11）
+2026-11-21 4 → 2026-12-10 17（+13）
 
 
 ---

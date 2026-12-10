@@ -1,6 +1,6 @@
 # pensarai/argus-validation-benchmarks
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/pensarai/argus-validation-benchmarks) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pensarai/argus-validation-benchmarks) · 组织维护
 
 **面向 AI 渗透测试 agent 的评测基准集（71 渗透 + 10 威胁建模）**
 
@@ -45,12 +45,12 @@ Pensar 开源的攻防安全评测基准套件：71 个自包含 Docker 化渗�
 ```mermaid
 xychart-beta
     title "pensarai/argus-validation-benchmarks 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 67 --> 74
-    line [68, 69, 70, 71, 72, 73, 73]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 67 --> 75
+    line [68, 69, 70, 71, 72, 73, 74]
 ```
 
-2026-11-10 68 → 2026-12-09 73（+5）
+2026-11-11 68 → 2026-12-10 74（+6）
 
 
 ---

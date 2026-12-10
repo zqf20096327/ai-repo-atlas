@@ -1,6 +1,6 @@
 # coledd/nn
 
-⭐ 38 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/coledd/nn) · 组织维护
+⭐ 38 · C · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/coledd/nn) · 组织维护
 
 **面向单片机与嵌入式系统的轻量神经网络 C 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coledd/nn 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-10 38 → 2026-12-09 38（+0）
+2026-11-11 38 → 2026-12-10 38（+0）
 
 
 ---

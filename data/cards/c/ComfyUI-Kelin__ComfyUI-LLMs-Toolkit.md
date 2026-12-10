@@ -1,6 +1,6 @@
 # ComfyUI-Kelin/ComfyUI-LLMs-Toolkit
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/ComfyUI-Kelin/ComfyUI-LLMs-Toolkit) · 组织维护 · 中文 README
+⭐ 35 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/ComfyUI-Kelin/ComfyUI-LLMs-Toolkit) · 组织维护 · 中文 README
 
 **在 ComfyUI 中调用 OpenAI 兼容 LLM API 的自定义节点包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ComfyUI-Kelin/ComfyUI-LLMs-Toolkit 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-10 33 → 2026-12-09 34（+1）
+2026-11-11 33 → 2026-12-10 35（+2）
 
 
 ---

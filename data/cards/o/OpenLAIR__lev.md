@@ -1,6 +1,6 @@
 # OpenLAIR/lev
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/OpenLAIR/lev) · [官网](https://openlair.github.io/lev/) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/OpenLAIR/lev) · [官网](https://openlair.github.io/lev/) · 组织维护
 
 **单检查点多深度的循环决策模型：对给定选项输出概率**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenLAIR/lev 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29]
+    title "OpenLAIR/lev 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-10 27 → 2026-12-09 29（+2）
+2026-11-11 27 → 2026-12-10 30（+3）
 
 
 ---

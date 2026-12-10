@@ -41,6 +41,18 @@
 > L117: Most coding agents can now run helper agents locked to one model, and that's what the router uses. Honesty matters
 > L28: agent-model-router sits inside your agent and asks one question before every task: **how hard is this, really?**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anmol26rajput/agent-model-router 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e46156afc567` · [字段定义](../../DATASET.md)*

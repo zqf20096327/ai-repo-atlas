@@ -1,6 +1,6 @@
 # maksymdonets/callback
 
-⭐ 9 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maksymdonets/callback) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maksymdonets/callback) · 个人维护
 
 **在 Claude Code 等 agent 里跑求职全流程的 Markdown 工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maksymdonets/callback 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 8, 9]
+    title "maksymdonets/callback 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 11]
 ```
 
-2026-12-03 5 → 2026-12-09 9（+4）
+2026-12-03 5 → 2026-12-10 11（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Amo-Zeng/AITerminal
 
-⭐ 61 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Amo-Zeng/AITerminal) · 个人维护 · 中文 README
+⭐ 62 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Amo-Zeng/AITerminal) · 个人维护 · 中文 README
 
 **给开发者与运维人员的 AI 接管式桌面终端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Amo-Zeng/AITerminal 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-22", "2026-12-09"]
+    title "Amo-Zeng/AITerminal 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-12-09", "2026-12-10"]
     y-axis "stars" 59 --> 63
-    line [60, 61, 62, 61]
+    line [60, 61, 62, 61, 62]
 ```
 
-2026-11-10 60 → 2026-12-09 61（+1）
+2026-11-11 60 → 2026-12-10 62（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Swizzle-AI/swizzle-runtime
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Swizzle-AI/swizzle-runtime) · [官网](https://swizzle-ten.vercel.app) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Swizzle-AI/swizzle-runtime) · [官网](https://swizzle-ten.vercel.app) · 组织维护
 
 **Rust 编写的本地 LLM 推理运行时，读取 GGUF/.ktc 模型**
 
@@ -47,12 +47,12 @@ Swizzle Runtime 是用 Rust 编写的本地推理运行时，读取 GGUF 与 .kt
 ```mermaid
 xychart-beta
     title "Swizzle-AI/swizzle-runtime 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-16", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-09 3（+0）
+2026-11-16 3 → 2026-12-10 3（+0）
 
 
 ---

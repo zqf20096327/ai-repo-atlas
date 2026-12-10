@@ -1,6 +1,6 @@
 # eduardo-de-bastiani/slideshow-skill
 
-⭐ 43 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
+⭐ 51 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
 
 **让 agent 生成可离线播放的单文件 HTML 幻灯片的技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eduardo-de-bastiani/slideshow-skill 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 17 --> 45
-    line [19, 38, 43]
+    title "eduardo-de-bastiani/slideshow-skill 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 54
+    line [19, 38, 43, 51]
 ```
 
-2026-12-06 19 → 2026-12-09 43（+24）
+2026-12-06 19 → 2026-12-10 51（+32）
 
 
 ---

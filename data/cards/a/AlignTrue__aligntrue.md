@@ -46,12 +46,12 @@ AlignTrue 定位为 AI 的 system of record，面向在生产环境运行 agent 
 ```mermaid
 xychart-beta
     title "AlignTrue/aligntrue 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 25 --> 28
     line [27, 26, 26]
 ```
 
-2026-11-10 27 → 2026-12-09 26（-1）
+2026-11-11 27 → 2026-12-10 26（-1）
 
 
 ---

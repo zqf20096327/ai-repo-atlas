@@ -1,6 +1,6 @@
 # datawhalechina/hello-claw
 
-⭐ 2,216 · Python · 推送 2026-11-05 · [GitHub](https://github.com/datawhalechina/hello-claw) · [官网](https://datawhalechina.github.io/hello-claw) · 组织维护 · 中文 README
+⭐ 2,217 · Python · 推送 2026-11-05 · [GitHub](https://github.com/datawhalechina/hello-claw) · [官网](https://datawhalechina.github.io/hello-claw) · 组织维护 · 中文 README
 
 **OpenClaw 命令行 AI 助理的中文系统教程（领养/大学/构建）**
 
@@ -46,13 +46,13 @@ Datawhale 维护的面向 OpenClaw 命令行 AI 助理系统的学习教程，�
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/hello-claw 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "datawhalechina/hello-claw 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 2215 --> 2222
-    line [2218, 2219, 2220, 2218, 2219, 2220, 2221, 2220, 2219, 2220, 2217, 2216, 2216]
+    line [2219, 2220, 2218, 2219, 2220, 2221, 2220, 2219, 2220, 2217, 2216, 2217]
 ```
 
-2026-11-10 2,218 → 2026-12-09 2,216（-2）
+2026-11-11 2,219 → 2026-12-10 2,217（-2）
 
 
 ---

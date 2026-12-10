@@ -1,6 +1,6 @@
 # lmdk321321/GPT-Rankings
 
-⭐ 502 · 推送 2026-12-08 · [GitHub](https://github.com/lmdk321321/GPT-Rankings) · [官网](https://share-codex.top) · 个人维护 · 中文 README
+⭐ 507 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/lmdk321321/GPT-Rankings) · [官网](https://share-codex.top) · 个人维护 · 中文 README
 
 **面向国内用户的 GPT/Claude API 中转站排行榜（150 站）**
 
@@ -38,6 +38,18 @@
 
 > L4:  国内 GPT API 中转站排行榜 · 更新日期:2026.12.8
 > L14: 本项目用于集中整理面向国内用户的 GPT API 中转服务信息，方便对比**站点入口、标示倍率、号池类型、智商测试通过率及官转等级**，并为后续公开、可复现的测试提供统一入口。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lmdk321321/GPT-Rankings 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 501 --> 508
+    line [502, 507]
+```
+
+2026-12-09 502 → 2026-12-10 507（+5）
 
 
 ---

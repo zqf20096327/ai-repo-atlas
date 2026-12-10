@@ -1,6 +1,6 @@
 # JFalnes/Skribify
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/JFalnes/Skribify) · [官网](https://skribify.com) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JFalnes/Skribify) · [官网](https://skribify.com) · 个人维护
 
 **调用 GPT-4 与 Whisper 的本地音视频转录摘要工具**
 
@@ -46,12 +46,12 @@ Python 命令行工具/库：读取本地视频或音频文件，经 Whisper API
 ```mermaid
 xychart-beta
     title "JFalnes/Skribify 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

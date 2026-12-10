@@ -45,12 +45,12 @@ Token-Oriented Object Notation (TOON) 规范 v1.4 的 Rust 实现，作为库提
 ```mermaid
 xychart-beta
     title "dedsecrattle/toon-rust 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

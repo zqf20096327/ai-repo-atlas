@@ -47,12 +47,12 @@ pgAssistant 是一个开源 PostgreSQL 改进平台，将数据库内省、负�
 ```mermaid
 xychart-beta
     title "beh74/pgassistant-community 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 57（+0）
 
 
 ---

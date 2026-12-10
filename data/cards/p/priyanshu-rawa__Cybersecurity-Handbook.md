@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "priyanshu-rawa/Cybersecurity-Handbook 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-10 69 → 2026-12-09 69（+0）
+2026-11-11 69 → 2026-12-10 69（+0）
 
 
 ---

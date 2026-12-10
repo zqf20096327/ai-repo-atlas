@@ -1,6 +1,6 @@
 # SignalLayerLabs/Marginal
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/SignalLayerLabs/Marginal) · [官网](https://signallayerlabs.github.io/Marginal/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SignalLayerLabs/Marginal) · [官网](https://signallayerlabs.github.io/Marginal/) · 组织维护
 
 **AI 编码 agent 的运行时治理器：检测并拦截无进展的重复操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SignalLayerLabs/Marginal 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgustiPuigserver/opus-prompt-architect
 
-⭐ 129 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/AgustiPuigserver/opus-prompt-architect) · 个人维护
+⭐ 129 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/AgustiPuigserver/opus-prompt-architect) · 个人维护
 
 **面向 LLM 的提示词架构设计工具，浏览器本地构建与导出提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgustiPuigserver/opus-prompt-architect 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 127 --> 130
     line [128, 129, 129]
 ```
 
-2026-11-10 128 → 2026-12-09 129（+1）
+2026-11-11 128 → 2026-12-10 129（+1）
 
 
 ---

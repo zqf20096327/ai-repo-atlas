@@ -1,6 +1,6 @@
 # cel-ai/celai
 
-⭐ 28 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/cel-ai/celai) · [官网](https://cel-ai.github.io/celai/) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cel-ai/celai) · [官网](https://cel-ai.github.io/celai/) · 组织维护
 
 **面向开发者的全渠道 AI 虚拟助手构建框架**
 
@@ -46,12 +46,12 @@ Cel.ai 是一个自托管的 AI 通信平台框架，用于加速构建全渠道
 ```mermaid
 xychart-beta
     title "cel-ai/celai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 28（+0）
 
 
 ---

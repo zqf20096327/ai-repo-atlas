@@ -1,6 +1,6 @@
 # Fourques/Takeboard
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Fourques/Takeboard) · [官网](https://fourques.github.io/Takeboard/) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Fourques/Takeboard) · [官网](https://fourques.github.io/Takeboard/) · 个人维护 · 中文 README
 
 **基于 ComfyUI 的开源 AI 图片/视频创作画布桌面应用**
 
@@ -47,12 +47,12 @@ TakeBoard 是连接本机或远程 ComfyUI 的桌面端创作画布：用户在�
 ```mermaid
 xychart-beta
     title "Fourques/Takeboard 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
     y-axis "stars" 17 --> 22
     line [18, 19, 21, 21]
 ```
 
-2026-11-10 18 → 2026-12-09 21（+3）
+2026-11-11 18 → 2026-12-10 21（+3）
 
 
 ---

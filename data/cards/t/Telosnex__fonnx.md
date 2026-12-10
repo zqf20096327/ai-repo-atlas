@@ -1,6 +1,6 @@
 # Telosnex/fonnx
 
-⭐ 297 · Dart · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Telosnex/fonnx) · [官网](https://telosnex.github.io/fonnx/) · 组织维护
+⭐ 297 · Dart · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Telosnex/fonnx) · [官网](https://telosnex.github.io/fonnx/) · 组织维护
 
 **Flutter 库：在六大平台本地运行 ONNX 模型推理**
 
@@ -47,12 +47,12 @@ FONNX 是一个 Flutter 库，用于在 iOS、Android、Web、Linux、Windows、
 ```mermaid
 xychart-beta
     title "Telosnex/fonnx 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 296 --> 298
     line [297, 297]
 ```
 
-2026-11-10 297 → 2026-12-09 297（+0）
+2026-11-11 297 → 2026-12-10 297（+0）
 
 
 ---

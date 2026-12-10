@@ -1,6 +1,6 @@
 # thekannen/battlemap-mcp
 
-⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/thekannen/battlemap-mcp) · [官网](https://knownframe.com/battlemap-mcp/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thekannen/battlemap-mcp) · [官网](https://knownframe.com/battlemap-mcp/) · 个人维护
 
 **本地 MCP 桥：让 AI 助手用已有素材构建 Dungeondraft 战役地图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thekannen/battlemap-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-27", "2026-12-09"]
+    title "thekannen/battlemap-mcp 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

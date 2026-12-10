@@ -1,6 +1,6 @@
 # zhengqia/PlugLink
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/zhengqia/PlugLink) · [官网](https://www.vicoco.cn) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/zhengqia/PlugLink) · [官网](https://www.vicoco.cn) · 个人维护 · 中文 README
 
 **链接脚本、API、AI大模型的全自动工作流平台，面向个人/小微企业**
 
@@ -45,12 +45,12 @@ PlugLink 是一套 Windows 桌面端自动化工作流框架：前端 layui、�
 ```mermaid
 xychart-beta
     title "zhengqia/PlugLink 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

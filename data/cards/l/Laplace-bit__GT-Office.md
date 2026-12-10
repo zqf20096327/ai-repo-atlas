@@ -1,6 +1,6 @@
 # Laplace-bit/GT-Office
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/Laplace-bit/GT-Office) · [官网](https://laplace-bit.github.io/GT-Office/) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/Laplace-bit/GT-Office) · [官网](https://laplace-bit.github.io/GT-Office/) · 个人维护 · 中文 README
 
 **管理 Claude Code / Codex CLI 的跨平台多 agent 桌面工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Laplace-bit/GT-Office 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

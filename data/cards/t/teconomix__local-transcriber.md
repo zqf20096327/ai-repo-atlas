@@ -1,6 +1,6 @@
 # teconomix/local-transcriber
 
-⭐ 12 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/teconomix/local-transcriber) · [官网](https://transcriber.teconomix.net/en/?k=gh-home) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/teconomix/local-transcriber) · [官网](https://transcriber.teconomix.net/en/?k=gh-home) · 个人维护
 
 **macOS 菜单栏本地转录工具：会议录音转写与说话人识别**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "teconomix/local-transcriber 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 13（+2）
 
 
 ---

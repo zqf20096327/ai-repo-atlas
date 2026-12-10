@@ -1,6 +1,6 @@
 # krishbuilds01/MockRoom
 
-⭐ 67 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/krishbuilds01/MockRoom) · [官网](https://beta-mockroom.vercel.app) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/krishbuilds01/MockRoom) · [官网](https://beta-mockroom.vercel.app) · 个人维护
 
 **面向 CS 学生与应届生的免费 AI 模拟面试网站**
 
@@ -45,13 +45,13 @@ MockRoom 是一个免费网页应用，用户打开即可练习技术面试，�
 
 ```mermaid
 xychart-beta
-    title "krishbuilds01/MockRoom 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 15 --> 71
-    line [19, 47, 50, 51, 54, 57, 60, 63, 64, 66, 67]
+    title "krishbuilds01/MockRoom 星数(近 12 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 15 --> 72
+    line [19, 47, 50, 51, 54, 57, 60, 63, 64, 66, 67, 68]
 ```
 
-2026-11-25 19 → 2026-12-09 67（+48）
+2026-11-25 19 → 2026-12-10 68（+49）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/dm-haiku
 
-⭐ 3,309 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/dm-haiku) · [官网](https://dm-haiku.readthedocs.io) · 组织维护
+⭐ 3,310 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/dm-haiku) · [官网](https://dm-haiku.readthedocs.io) · 组织维护
 
 **面向 JAX 的神经网络库：用面向对象模块构建可变换纯函数**
 
@@ -45,13 +45,13 @@ Google DeepMind 开发的 JAX 神经网络库，由 Sonnet 作者团队打造，
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/dm-haiku 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3298 --> 3310
-    line [3299, 3301, 3302, 3301, 3302, 3303, 3305, 3306, 3307, 3309, 3309]
+    title "google-deepmind/dm-haiku 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 3300 --> 3311
+    line [3301, 3302, 3301, 3302, 3303, 3305, 3306, 3307, 3309, 3310]
 ```
 
-2026-11-10 3,299 → 2026-12-09 3,309（+10）
+2026-11-11 3,301 → 2026-12-10 3,310（+9）
 
 
 ---

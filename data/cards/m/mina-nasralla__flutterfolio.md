@@ -1,6 +1,6 @@
 # mina-nasralla/flutterfolio
 
-⭐ 5 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mina-nasralla/flutterfolio) · [官网](https://mina-nasralla.github.io/portfolio/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mina-nasralla/flutterfolio) · [官网](https://mina-nasralla.github.io/portfolio/) · 个人维护
 
 **给 Flutter 工程师的自主 AI 技能：批量截图并生成作品集材料**
 
@@ -40,6 +40,18 @@
 > L11: > 🚀 **Autonomous AI Agent Skill for Flutter Engineers & Teams:** Point it at any Flutter codebase and it sweeps 100
 > L46: ├── SKILL.md                          # Complete 9-stage autonomous skill specification (v1.7.0)
 > L69: ### Option 3: Run via Antigravity Prompt
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mina-nasralla/flutterfolio 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-09 5 → 2026-12-10 10（+5）
 
 
 ---

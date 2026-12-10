@@ -1,6 +1,6 @@
 # haimengzhao/quantum-oracle-sketching
 
-⭐ 116 · Lean · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/haimengzhao/quantum-oracle-sketching) · 个人维护
+⭐ 117 · Lean · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/haimengzhao/quantum-oracle-sketching) · 个人维护
 
 **量子预言机草拟论文的代码仓库与教程基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haimengzhao/quantum-oracle-sketching 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 115 --> 117
-    line [116, 116]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 115 --> 118
+    line [116, 117]
 ```
 
-2026-11-10 116 → 2026-12-09 116（+0）
+2026-11-11 116 → 2026-12-10 117（+1）
 
 
 ---

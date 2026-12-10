@@ -1,6 +1,6 @@
 # lobehub/lobe-chat-agents
 
-⭐ 1,255 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-chat-agents) · [官网](https://lobechat.com/discover/assistants) · 组织维护 · 中文 README
+⭐ 1,256 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-chat-agents) · [官网](https://lobechat.com/discover/assistants) · 组织维护 · 中文 README
 
 **LobeChat 的 agent 提示词索引：聚合社区提交的聊天 agent 清单**
 
@@ -44,13 +44,13 @@ LobeHub 维护的 LobeChat 插件式 agent 索引仓库：LobeChat 通过读取�
 
 ```mermaid
 xychart-beta
-    title "lobehub/lobe-chat-agents 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1248 --> 1256
-    line [1249, 1250, 1249, 1250, 1252, 1253, 1254, 1255, 1254, 1253, 1254, 1253, 1255]
+    title "lobehub/lobe-chat-agents 星数(近 14 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1248 --> 1257
+    line [1249, 1250, 1249, 1250, 1252, 1253, 1254, 1255, 1254, 1253, 1254, 1253, 1255, 1256]
 ```
 
-2026-11-10 1,249 → 2026-12-09 1,255（+6）
+2026-11-11 1,249 → 2026-12-10 1,256（+7）
 
 
 ---

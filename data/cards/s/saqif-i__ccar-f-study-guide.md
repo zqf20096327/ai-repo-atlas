@@ -1,6 +1,6 @@
 # saqif-i/ccar-f-study-guide
 
-⭐ 11 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
+⭐ 12 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
 
 **Claude 认证架构师（CCAR-F）考试的免费学习资料集**
 
@@ -40,6 +40,18 @@
 > L3: Free study materials for the **Claude Certified Architect, Foundations (CCAR-F)** exam.
 > L14: ## The volumes
 > L63: - **These are unofficial.** The official exam guide is the authority. Where they disagree, believe the official gui
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saqif-i/ccar-f-study-guide 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-09 11 → 2026-12-10 12（+1）
 
 
 ---

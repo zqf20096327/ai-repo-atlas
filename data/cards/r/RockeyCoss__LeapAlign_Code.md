@@ -1,6 +1,6 @@
 # RockeyCoss/LeapAlign_Code
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/RockeyCoss/LeapAlign_Code) · [官网](https://arxiv.org/abs/2604.15311) · 组织维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/RockeyCoss/LeapAlign_Code) · [官网](https://arxiv.org/abs/2604.15311) · 组织维护
 
 **流匹配模型的后训练对齐方法：构建两步轨迹优化任意生成步**
 
@@ -46,12 +46,12 @@ CVPR2026 论文的官方 PyTorch 实现，来自 ANU 与 ByteDance Seed。LeapAl
 ```mermaid
 xychart-beta
     title "RockeyCoss/LeapAlign_Code 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 62（+1）
 
 
 ---

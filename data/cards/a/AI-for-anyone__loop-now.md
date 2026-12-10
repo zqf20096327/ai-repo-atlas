@@ -1,6 +1,6 @@
 # AI-for-anyone/loop-now
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
 
 **本地多 Agent 协作工作台，可插件扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-for-anyone/loop-now 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 18 --> 26
-    line [19, 20, 21, 22, 24, 25, 25]
+    title "AI-for-anyone/loop-now 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 19 --> 27
+    line [20, 21, 22, 24, 25, 26]
 ```
 
-2026-11-10 19 → 2026-12-09 25（+6）
+2026-11-11 20 → 2026-12-10 26（+6）
 
 
 ---

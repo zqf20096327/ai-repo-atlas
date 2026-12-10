@@ -1,6 +1,6 @@
 # xianshang33/llm-paper-daily
 
-⭐ 1,346 · Python · 推送 2026-12-07 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
+⭐ 1,346 · Python · 推送 2026-12-10 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
 
 **每日更新的 LLM/Agent 论文精选与分类订阅仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xianshang33/llm-paper-daily 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-09"]
+    title "xianshang33/llm-paper-daily 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1340 --> 1347
-    line [1341, 1342, 1343, 1345, 1346, 1345, 1346]
+    line [1341, 1342, 1343, 1345, 1346, 1345, 1346, 1346]
 ```
 
-2026-11-10 1,341 → 2026-12-09 1,346（+5）
+2026-11-11 1,341 → 2026-12-10 1,346（+5）
 
 
 ---

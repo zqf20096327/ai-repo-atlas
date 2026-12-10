@@ -1,6 +1,6 @@
 # OpenSparX/MasterAgent
 
-⭐ 965 · C++ · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/OpenSparX/MasterAgent) · [官网](https://www.opensparx.ai) · 组织维护 · 中文 README
+⭐ 966 · C++ · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/OpenSparX/MasterAgent) · [官网](https://www.opensparx.ai) · 组织维护 · 中文 README
 
 **面向边缘设备的本地优先 C++17 agent 运行时与 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSparX/MasterAgent 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09"]
+    title "OpenSparX/MasterAgent 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-10"]
     y-axis "stars" 964 --> 978
-    line [975, 976, 977, 967, 965, 967, 966, 965, 965]
+    line [976, 977, 967, 965, 967, 966, 965, 966]
 ```
 
-2026-11-10 975 → 2026-12-09 965（-10）
+2026-11-11 976 → 2026-12-10 966（-10）
 
 
 ---

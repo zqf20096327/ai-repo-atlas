@@ -1,6 +1,6 @@
 # toxy4ny/nikki-ai-cli-assistent
 
-⭐ 39 · Shell · MIT · 推送 2025-12-13 · [GitHub](https://github.com/toxy4ny/nikki-ai-cli-assistent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **红队/DevOps 用本地离线 AI 终端助手（fish shell）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

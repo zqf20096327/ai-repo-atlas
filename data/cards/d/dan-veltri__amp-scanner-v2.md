@@ -45,12 +45,12 @@ AMP Scanner v2 是 2018 年 Bioinformatics 论文 'Deep learning improves antimi
 ```mermaid
 xychart-beta
     title "dan-veltri/amp-scanner-v2 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

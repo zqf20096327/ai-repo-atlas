@@ -1,6 +1,6 @@
 # IIIDman/ragkit
 
-⭐ 31 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/IIIDman/ragkit) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/IIIDman/ragkit) · 个人维护
 
 **本地优先的轻量级 RAG 框架，构建文档问答应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IIIDman/ragkit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 30 --> 35
-    line [34, 32, 31, 31]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 29 --> 35
+    line [34, 32, 31, 30]
 ```
 
-2026-11-10 34 → 2026-12-09 31（-3）
+2026-11-11 34 → 2026-12-10 30（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # realZillionX/InspireSkill
 
-⭐ 589 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
+⭐ 589 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
 
 **给启智平台科研用户：把算力操作搬进本地 CLI 与 AI Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realZillionX/InspireSkill 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "realZillionX/InspireSkill 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 576 --> 590
-    line [577, 579, 582, 581, 584, 586, 587, 589]
+    line [577, 579, 582, 581, 584, 586, 587, 589, 589]
 ```
 
-2026-11-22 577 → 2026-12-09 589（+12）
+2026-11-22 577 → 2026-12-10 589（+12）
 
 
 ---

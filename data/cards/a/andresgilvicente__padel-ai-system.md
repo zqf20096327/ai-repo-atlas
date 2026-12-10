@@ -44,13 +44,13 @@ Universidad Pontificia Comillas 计算机视觉课程的双模块项目，运行
 
 ```mermaid
 xychart-beta
-    title "andresgilvicente/padel-ai-system 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    title "andresgilvicente/padel-ai-system 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 14（+2）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

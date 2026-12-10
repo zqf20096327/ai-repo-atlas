@@ -1,6 +1,6 @@
 # trustabl/trustabl-vscode
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
 
 **VS Code/Cursor 扩展：保存时扫描 AI agent 代码的可靠性问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-vscode 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 27（+1）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

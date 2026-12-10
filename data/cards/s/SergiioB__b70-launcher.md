@@ -1,6 +1,6 @@
 # SergiioB/b70-launcher
 
-⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SergiioB/b70-launcher) · [官网](https://xecores.com/match) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SergiioB/b70-launcher) · [官网](https://xecores.com/match) · 个人维护
 
 **面向 Intel Arc Pro B70 的本地 LLM 推理启动器**
 
@@ -48,12 +48,12 @@ Linux 桌面启动器，用于在 Intel Arc Pro B70 显卡上本地运行 LLM：
 ```mermaid
 xychart-beta
     title "SergiioB/b70-launcher 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-10"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 13（+3）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

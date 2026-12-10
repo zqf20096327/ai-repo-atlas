@@ -1,6 +1,6 @@
 # toki-plus/ai-highlight-clip
 
-⭐ 109 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 组织维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 组织维护 · 中文 README
 
 **AI 辅助长视频高光剪辑工具：转写评分定位候选片段**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "toki-plus/ai-highlight-clip 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 105 --> 110
-    line [106, 107, 108, 109]
+    title "toki-plus/ai-highlight-clip 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 105 --> 111
+    line [106, 107, 108, 109, 110]
 ```
 
-2026-11-10 106 → 2026-12-09 109（+3）
+2026-11-11 106 → 2026-12-10 110（+4）
 
 
 ---

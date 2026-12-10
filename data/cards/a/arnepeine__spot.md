@@ -1,6 +1,6 @@
 # arnepeine/spot
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
 
 **为开发/行业团队提供从自由文本生成有效结构化数据的微型语言模型**
 
@@ -47,12 +47,12 @@ SPOT 提出一类单一用途、输出带类型的微型语言模型（135M 参�
 ```mermaid
 xychart-beta
     title "arnepeine/spot 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 32 --> 36
-    line [33, 35, 35]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 32 --> 37
+    line [33, 35, 36]
 ```
 
-2026-12-06 33 → 2026-12-09 35（+2）
+2026-12-06 33 → 2026-12-10 36（+3）
 
 
 ---

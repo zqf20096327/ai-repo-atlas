@@ -1,6 +1,6 @@
 # fmepm/oracle-epm-mcp-server
 
-⭐ 21 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/fmepm/oracle-epm-mcp-server) · [官网](https://fmepm.com) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/fmepm/oracle-epm-mcp-server) · [官网](https://fmepm.com) · 个人维护
 
 **连接 Claude 与 Oracle EPM Cloud 的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fmepm/oracle-epm-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-10 18 → 2026-12-09 21（+3）
+2026-11-11 18 → 2026-12-10 22（+4）
 
 
 ---

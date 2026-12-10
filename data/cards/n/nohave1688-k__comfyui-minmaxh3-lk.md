@@ -1,6 +1,6 @@
 # nohave1688-k/comfyui-minmaxh3-lk
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nohave1688-k/comfyui-minmaxh3-lk) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nohave1688-k/comfyui-minmaxh3-lk) · 个人维护 · 中文 README
 
 **ComfyUI 的 MiniMax H3 视频+音频长视频一体化节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nohave1688-k/comfyui-minmaxh3-lk 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 3（+0）
 
 
 ---

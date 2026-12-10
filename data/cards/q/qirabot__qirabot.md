@@ -1,6 +1,6 @@
 # qirabot/qirabot
 
-⭐ 22 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/qirabot/qirabot) · [官网](https://qirabot.com) · 组织维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/qirabot/qirabot) · [官网](https://qirabot.com) · 组织维护 · 中文 README
 
 **用多模态 AI 视觉驱动的跨平台 GUI 自动化工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qirabot/qirabot 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-10 20 → 2026-12-09 22（+2）
+2026-11-11 20 → 2026-12-10 23（+3）
 
 
 ---

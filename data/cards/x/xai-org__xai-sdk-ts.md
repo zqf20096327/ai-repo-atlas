@@ -1,6 +1,6 @@
 # xai-org/xai-sdk-ts
 
-⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
+⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
 **TypeScript 开发者接入 xAI API 的官方 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xai-org/xai-sdk-ts 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 66 --> 93
-    line [68, 69, 70, 73, 78, 80, 85, 89, 90, 91, 91]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 66 --> 95
+    line [68, 69, 70, 73, 78, 80, 85, 89, 90, 91, 93]
 ```
 
-2026-11-10 68 → 2026-12-09 91（+23）
+2026-11-11 68 → 2026-12-10 93（+25）
 
 
 ---

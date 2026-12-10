@@ -1,6 +1,6 @@
 # ruashots/flashnext-2x3090
 
-⭐ 18 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ruashots/flashnext-2x3090) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ruashots/flashnext-2x3090) · 个人维护
 
 **个人推理服务器记录：Qwen3.8-Flash-Next 双 3090 运行与评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruashots/flashnext-2x3090 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

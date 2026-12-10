@@ -1,6 +1,6 @@
 # nullgen-inc/ai-blocklist
 
-⭐ 12 · JavaScript · CC0-1.0 · 推送 2026-10-15 · [GitHub](https://github.com/nullgen-inc/ai-blocklist) · [官网](https://nullgen.ai) · 组织维护
+⭐ 13 · JavaScript · CC0-1.0 · 推送 2026-10-15 · [GitHub](https://github.com/nullgen-inc/ai-blocklist) · [官网](https://nullgen.ai) · 组织维护
 
 **给家长/管理员屏蔽生成式 AI 站点与 API 的每日更新封锁清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nullgen-inc/ai-blocklist 星数(近 8 点)"
-    x-axis ["2026-10-23", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 3, 5, 6, 11, 12, 12]
+    x-axis ["2026-10-23", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 3, 5, 6, 11, 12, 13]
 ```
 
-2026-10-23 3 → 2026-12-09 12（+9）
+2026-10-23 3 → 2026-12-10 13（+10）
 
 
 ---

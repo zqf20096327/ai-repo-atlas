@@ -1,6 +1,6 @@
 # lucidrains/SEA-pytorch
 
-⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucidrains/SEA-pytorch) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/SEA-pytorch) · 个人维护
 
 **复现 Scaling Empowered Agents 论文的 PyTorch 实验代码（wip）**
 
@@ -43,12 +43,12 @@ lucidrains 维护的论文复现仓库，围绕 Catherine Ji 等人（Benjamin E
 ```mermaid
 xychart-beta
     title "lucidrains/SEA-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10"]
     y-axis "stars" 2 --> 7
     line [3, 5, 6, 6]
 ```
 
-2026-11-25 3 → 2026-12-09 6（+3）
+2026-11-25 3 → 2026-12-10 6（+3）
 
 
 ---

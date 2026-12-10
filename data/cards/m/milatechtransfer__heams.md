@@ -1,6 +1,6 @@
 # milatechtransfer/heams
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/milatechtransfer/heams) · [官网](https://milatechtransfer.github.io/heams/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/milatechtransfer/heams) · [官网](https://milatechtransfer.github.io/heams/) · 组织维护
 
 **面向 AI agent 记忆系统的开源评测框架**
 
@@ -45,13 +45,13 @@ HEAMS 通过五类基准（性能、隐私、安全、用户主权、效率）�
 
 ```mermaid
 xychart-beta
-    title "milatechtransfer/heams 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 6, 7, 10, 11, 12, 13]
+    title "milatechtransfer/heams 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 6, 7, 10, 11, 12, 13, 14]
 ```
 
-2026-11-01 4 → 2026-12-09 13（+9）
+2026-11-02 4 → 2026-12-10 14（+10）
 
 
 ---

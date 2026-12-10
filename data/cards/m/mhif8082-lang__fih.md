@@ -41,6 +41,18 @@ fih 是一个完全在本地通过 Ollama 运行的终端工作区与编码/研�
 > L8: machine through Ollama. It is built for 6–8 GB laptop GPUs:
 > L55: module available. Install and start Ollama
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mhif8082-lang/fih 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `05537cf01778` · [字段定义](../../DATASET.md)*

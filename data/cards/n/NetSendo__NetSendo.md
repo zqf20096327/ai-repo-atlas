@@ -1,6 +1,6 @@
 # NetSendo/NetSendo
 
-⭐ 19 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/NetSendo/NetSendo) · [官网](https://netsendo.com) · 组织维护
+⭐ 20 · PHP · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/NetSendo/NetSendo) · [官网](https://netsendo.com) · 组织维护
 
 **自托管的邮件/短信营销自动化平台，含 CRM、网络研讨会与 AI 套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NetSendo/NetSendo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

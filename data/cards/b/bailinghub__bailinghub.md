@@ -1,6 +1,6 @@
 # bailinghub/bailinghub
 
-⭐ 129 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
+⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
 **让 Agent 经治理通道操作商城/CRM/ERP 后台的自托管中枢**
 
@@ -46,12 +46,12 @@ BailingHub 是面向已有商城、SaaS、CRM、ERP 的自托管 Agent 业务执
 ```mermaid
 xychart-beta
     title "bailinghub/bailinghub 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 128 --> 131
-    line [130, 129, 129]
+    line [130, 129, 130]
 ```
 
-2026-11-10 130 → 2026-12-09 129（-1）
+2026-11-11 130 → 2026-12-10 130（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fabiofigueredo/ux-validate
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/fabiofigueredo/ux-validate) · [官网](https://fabiofigueredo.github.io/ux-validate/)
+⭐ 11 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/fabiofigueredo/ux-validate) · [官网](https://fabiofigueredo.github.io/ux-validate/)
 
 **让 AI agent 以 persona 身份测试网页 UX 与可访问性的工具**
 
@@ -47,12 +47,12 @@ ux-validate 对 web 应用（AI 生成或非 AI 生成）做内容、导航、�
 ```mermaid
 xychart-beta
     title "fabiofigueredo/ux-validate 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10, 10]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-10 5 → 2026-12-09 10（+5）
+2026-11-11 5 → 2026-12-10 11（+6）
 
 
 ---

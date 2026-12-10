@@ -41,6 +41,18 @@
 > L11: Book a table, ask about opening hours, check whether a shop has something in stock. Your AI (or any script) hands o
 > L13: It runs on top of landline-hub, which owns the phone line. Voice model: Gemini Live.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luna61ouo/landline-agent 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-09 36 → 2026-12-10 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ab0ebe47c742` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # surrealdb/docs.surrealdb.com
 
-⭐ 124 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
+⭐ 124 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
 
 **SurrealDB 官方文档站：构建、校验与贡献文档的工具链**
 
@@ -45,12 +45,12 @@ SurrealDB 与 SurrealDB Agent Memory 的官方文档站点源码，部署于 sur
 ```mermaid
 xychart-beta
     title "surrealdb/docs.surrealdb.com 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-10"]
     y-axis "stars" 120 --> 125
     line [121, 122, 123, 124, 124]
 ```
 
-2026-11-10 121 → 2026-12-09 124（+3）
+2026-11-11 121 → 2026-12-10 124（+3）
 
 
 ---

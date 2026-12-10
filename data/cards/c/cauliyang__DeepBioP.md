@@ -1,6 +1,6 @@
 # cauliyang/DeepBioP
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/cauliyang/DeepBioP) · [官网](http://yangyangli.top/DeepBioP/) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/cauliyang/DeepBioP) · [官网](http://yangyangli.top/DeepBioP/) · 个人维护
 
 **面向生物数据的深度学习预处理库（Rust/Python/CLI）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cauliyang/DeepBioP 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "cauliyang/DeepBioP 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

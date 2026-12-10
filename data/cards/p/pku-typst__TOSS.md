@@ -1,6 +1,6 @@
 # pku-typst/TOSS
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/pku-typst/TOSS) · [官网](https://pku-typst.github.io/TOSS/) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/pku-typst/TOSS) · [官网](https://pku-typst.github.io/TOSS/) · 组织维护 · 中文 README
 
 **自托管的 Typst/LaTeX 协作排版服务器，含实时编辑与 Git 集成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pku-typst/TOSS 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 15 --> 22
+    line [16, 17, 18, 19, 21]
 ```
 
-2026-11-10 16 → 2026-12-09 19（+3）
+2026-11-11 16 → 2026-12-10 21（+5）
 
 
 ---

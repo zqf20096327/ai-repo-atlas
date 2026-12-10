@@ -1,6 +1,6 @@
 # frequenz-floss/contai
 
-⭐ 61 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/frequenz-floss/contai) · 组织维护
+⭐ 61 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/frequenz-floss/contai) · 组织维护
 
 **在 Docker 沙箱中隔离运行 AI CLI 工具的容器封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frequenz-floss/contai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 61（+0）
 
 
 ---

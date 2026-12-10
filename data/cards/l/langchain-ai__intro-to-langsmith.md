@@ -44,13 +44,13 @@ LangChain Academy 的 Introduction to LangSmith 课程配套仓库，以五个�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/intro-to-langsmith 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "langchain-ai/intro-to-langsmith 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 168 --> 171
-    line [170, 169]
+    line [170, 169, 169]
 ```
 
-2026-11-10 170 → 2026-12-09 169（-1）
+2026-11-11 170 → 2026-12-10 169（-1）
 
 
 ---

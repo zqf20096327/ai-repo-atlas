@@ -1,6 +1,6 @@
 # Shannon-Tool/BreakFuser
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
 
 **运行时模型融合网关：将任意模型与无审查模型融合为单一 OpenAI 兼容端点**
 
@@ -40,6 +40,18 @@
 > L19: BreakFuser makes any model uncensored by fusing it with an uncensored model. Your **smart model** contributes reaso
 > L21: This is **runtime model fusion**, not weight merging. BreakFuser does not modify the original model or blindly rela
 > L148: breakfuser serve
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shannon-Tool/BreakFuser 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-09 3 → 2026-12-10 5（+2）
 
 
 ---

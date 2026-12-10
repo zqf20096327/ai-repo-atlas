@@ -1,6 +1,6 @@
 # Puteitous/HippoBuddy
 
-⭐ 58 · Java · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/Puteitous/HippoBuddy) · [官网](https://www.hippobuddy.cn/) · 个人维护 · 中文 README
+⭐ 58 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Puteitous/HippoBuddy) · [官网](https://www.hippobuddy.cn/) · 个人维护 · 中文 README
 
 **桌面 AI 助手：聊天、AI 编程与 Office 办公一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Puteitous/HippoBuddy 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-10 56 → 2026-12-09 58（+2）
+2026-11-11 56 → 2026-12-10 58（+2）
 
 
 ---

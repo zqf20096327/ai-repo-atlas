@@ -1,6 +1,6 @@
 # gomlx/onnx-gomlx
 
-⭐ 73 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gomlx/onnx-gomlx) · 个人维护
+⭐ 73 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gomlx/onnx-gomlx) · 个人维护
 
 **Go 开发者的 ONNX 模型转换与推理库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gomlx/onnx-gomlx 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-12-04", "2026-12-10"]
     y-axis "stars" 69 --> 74
     line [70, 71, 72, 73, 73]
 ```
 
-2026-11-10 70 → 2026-12-09 73（+3）
+2026-11-11 70 → 2026-12-10 73（+3）
 
 
 ---

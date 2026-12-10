@@ -1,6 +1,6 @@
 # CatCatUncle/ruanzhu-kit
 
-⭐ 120 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/CatCatUncle/ruanzhu-kit) · 个人维护 · 中文 README
+⭐ 121 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/CatCatUncle/ruanzhu-kit) · 个人维护 · 中文 README
 
 **给中国软著申请人：从源码生成页数精确的登记材料 PDF**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CatCatUncle/ruanzhu-kit 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 113 --> 121
-    line [114, 115, 117, 118, 119, 120]
+    title "CatCatUncle/ruanzhu-kit 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 113 --> 122
+    line [114, 115, 117, 118, 119, 120, 121]
 ```
 
-2026-11-10 114 → 2026-12-09 120（+6）
+2026-11-11 114 → 2026-12-10 121（+7）
 
 
 ---

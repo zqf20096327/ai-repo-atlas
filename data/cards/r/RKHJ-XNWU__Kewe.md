@@ -1,6 +1,6 @@
 # RKHJ-XNWU/Kewe
 
-⭐ 4 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-09 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
 
 **Android Termux 本地大模型工作台：语音通话/同传/ADB 自动化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RKHJ-XNWU/Kewe 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-06 4 → 2026-12-09 4（+0）
+2026-12-06 4 → 2026-12-10 4（+0）
 
 
 ---

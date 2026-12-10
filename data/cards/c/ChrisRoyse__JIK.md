@@ -1,6 +1,6 @@
 # ChrisRoyse/JIK
 
-⭐ 3 · Python · 推送 2026-11-21 · [GitHub](https://github.com/ChrisRoyse/JIK) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零训练的“意义原生”语言模型研究项目，预测下一含义而非下一 token**
 

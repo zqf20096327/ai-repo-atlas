@@ -1,6 +1,6 @@
 # xqbase/eleeye
 
-⭐ 412 · C++ · LGPL-2.1 · 推送 2026-10-23 · [GitHub](https://github.com/xqbase/eleeye) · [官网](http://www.xqbase.com/) · 个人维护 · 中文 README
+⭐ 413 · C++ · LGPL-2.1 · 推送 2026-10-23 · [GitHub](https://github.com/xqbase/eleeye) · [官网](http://www.xqbase.com/) · 个人维护 · 中文 README
 
 **中国象棋对弈引擎（象眼），供 UCCI 界面调用下棋与分析**
 
@@ -45,12 +45,12 @@ ElephantEye（象眼）是基于 LGPL 协议的中国象棋引擎程序，实现
 ```mermaid
 xychart-beta
     title "xqbase/eleeye 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 408 --> 413
-    line [409, 411, 412, 412]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 408 --> 414
+    line [409, 411, 412, 413]
 ```
 
-2026-11-10 409 → 2026-12-09 412（+3）
+2026-11-11 409 → 2026-12-10 413（+4）
 
 
 ---

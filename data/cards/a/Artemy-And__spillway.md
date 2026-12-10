@@ -1,6 +1,6 @@
 # Artemy-And/spillway
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/Artemy-And/spillway) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/Artemy-And/spillway) · 个人维护 · 中文 README
 
 **面向小团队的自托管 AI 网关：按人配额、超支转本地模型、PII 脱敏与免费 SSO**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Artemy-And/spillway 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26]
 ```
 
-2026-11-10 22 → 2026-12-09 25（+3）
+2026-11-11 22 → 2026-12-10 26（+4）
 
 
 ---

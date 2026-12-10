@@ -1,6 +1,6 @@
 # tryAGI/LangChain.Databases
 
-⭐ 12 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tryAGI/LangChain.Databases) · [官网](https://tryagi.github.io/LangChain.Databases/) · 组织维护
+⭐ 12 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tryAGI/LangChain.Databases) · [官网](https://tryagi.github.io/LangChain.Databases/) · 组织维护
 
 **为 LangChain.NET 提供 .NET 向量库抽象与后端包**
 
@@ -44,12 +44,12 @@ LangChain.NET 生态中的数据库抽象库：基于 Microsoft.Extensions.Vecto
 ```mermaid
 xychart-beta
     title "tryAGI/LangChain.Databases 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

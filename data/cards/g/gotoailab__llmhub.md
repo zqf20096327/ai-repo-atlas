@@ -1,6 +1,6 @@
 # gotoailab/llmhub
 
-⭐ 54 · Go · MIT · 推送 2025-12-13 · [GitHub](https://github.com/gotoailab/llmhub) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Golang 统一 LLM API 客户端库：一个接口调用 20+ 提供商**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

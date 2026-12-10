@@ -1,6 +1,6 @@
 # sbtxdy/agyrs
 
-⭐ 8 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
+⭐ 8 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的 Rust 双引擎 MCP+CLI 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sbtxdy/agyrs 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    title "sbtxdy/agyrs 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 9
-    line [4, 5, 6, 8]
+    line [4, 5, 6, 8, 8]
 ```
 
-2026-12-03 4 → 2026-12-09 8（+4）
+2026-12-03 4 → 2026-12-10 8（+4）
 
 
 ---

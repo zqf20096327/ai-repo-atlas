@@ -1,6 +1,6 @@
 # ravitemer/codecompanion-history.nvim
 
-⭐ 195 · Lua · MIT · 推送 2026-01-22 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
+⭐ 194 · Lua · MIT · 推送 2026-01-22 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
 
 **codecompanion.nvim 的会话历史管理扩展：保存、浏览、恢复 AI 聊天**
 
@@ -46,12 +46,12 @@ Neovim Lua 插件，作为 codecompanion.nvim 的扩展运行：自动或手动�
 ```mermaid
 xychart-beta
     title "ravitemer/codecompanion-history.nvim 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 194 --> 196
-    line [195, 195]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 193 --> 196
+    line [195, 194]
 ```
 
-2026-11-10 195 → 2026-12-09 195（+0）
+2026-11-11 195 → 2026-12-10 194（-1）
 
 
 ---

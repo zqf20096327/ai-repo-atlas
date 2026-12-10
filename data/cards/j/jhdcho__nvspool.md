@@ -1,6 +1,6 @@
 # jhdcho/nvspool
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
 
 **Apple Silicon 本地推理运行时：用 NVMe 换出 MoE 专家，6–10 GB 内存跑 26B–56B 模型**
 
@@ -40,6 +40,18 @@
 > L3: NVSpool is an NVMe-spooled mixture-of-experts (MoE) runtime for Apple silicon Macs — run 26B–56B
 > L9: You can use it three ways: as an OpenAI-compatible server on `127.0.0.1:11500` (for OpenCode, Cline,
 > L22: Status: 0.1, in development. Apple silicon only. Tested on an M4 Max with 36 GB; 16 GB is the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jhdcho/nvspool 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

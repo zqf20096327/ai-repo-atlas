@@ -1,6 +1,6 @@
 # Simatwa/python-tgpt
 
-⭐ 176 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Simatwa/python-tgpt) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Simatwa/python-tgpt) · 个人维护
 
 **无需 API Key 即可对话 45+ 免费 LLM 的 Python 包与 CLI**
 
@@ -49,12 +49,12 @@ tgpt（Golang 版）的 Python 适配：封装 phind、leo、koboldai、opengpt�
 ```mermaid
 xychart-beta
     title "Simatwa/python-tgpt 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 175 --> 177
-    line [176, 176]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 175 --> 178
+    line [176, 177]
 ```
 
-2026-11-10 176 → 2026-12-09 176（+0）
+2026-11-11 176 → 2026-12-10 177（+1）
 
 
 ---

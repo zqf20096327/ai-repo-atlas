@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-agent-toolkit
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/aliyun/alibabacloud-agent-toolkit) · 组织维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/aliyun/alibabacloud-agent-toolkit) · 组织维护 · 中文 README
 
 **阿里云官方 AI 编码 agent 插件与 MCP 工具集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aliyun/alibabacloud-agent-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 28 --> 34
-    line [29, 32, 33, 33]
+    title "aliyun/alibabacloud-agent-toolkit 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-10 29 → 2026-12-09 33（+4）
+2026-11-11 32 → 2026-12-10 34（+2）
 
 
 ---

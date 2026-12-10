@@ -1,6 +1,6 @@
 # sola-st/RepairAgent
 
-⭐ 111 · Python · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/sola-st/RepairAgent) · [官网](https://arxiv.org/abs/2403.17134) · 组织维护
+⭐ 113 · Python · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/sola-st/RepairAgent) · [官网](https://arxiv.org/abs/2403.17134) · 组织维护
 
 **自主修复 Java 项目缺陷的 LLM Agent 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sola-st/RepairAgent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 108 --> 112
-    line [109, 110, 111, 111]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 108 --> 114
+    line [109, 110, 111, 113]
 ```
 
-2026-11-10 109 → 2026-12-09 111（+2）
+2026-11-11 109 → 2026-12-10 113（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # 10Legs/ceo-f500-harness
 
-⭐ 10 · Shell · 推送 2026-07-22 · [GitHub](https://github.com/10Legs/ceo-f500-harness) · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/10Legs/ceo-f500-harness) · 个人维护
 
 **在 Claude Code 中模拟财富500强高管团队的治理型 agent 编排**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "10Legs/ceo-f500-harness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-09 10（+0）
+2026-11-30 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # samber/cc-caffeine
 
-⭐ 74 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/samber/cc-caffeine) · 个人维护
+⭐ 74 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/samber/cc-caffeine) · 个人维护
 
 **在 Claude Code 工作时阻止电脑休眠的插件**
 
@@ -44,13 +44,13 @@ Claude Code 插件，监测会话状态并利用 Electron 电源管理在 Claude
 
 ```mermaid
 xychart-beta
-    title "samber/cc-caffeine 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-12-09"]
+    title "samber/cc-caffeine 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 73 --> 76
-    line [74, 75, 74, 74]
+    line [75, 74, 74]
 ```
 
-2026-11-10 74 → 2026-12-09 74（+0）
+2026-11-11 75 → 2026-12-10 74（-1）
 
 
 ---

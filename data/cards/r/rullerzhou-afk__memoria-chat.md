@@ -1,6 +1,6 @@
 # rullerzhou-afk/memoria-chat
 
-⭐ 46 · JavaScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/rullerzhou-afk/memoria-chat) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/rullerzhou-afk/memoria-chat) · 个人维护 · 中文 README
 
 **自托管 AI 聊天客户端：跨模型持久化结构化记忆与人设定制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rullerzhou-afk/memoria-chat 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-11-10 45 → 2026-12-09 46（+1）
+2026-11-11 45 → 2026-12-10 47（+2）
 
 
 ---

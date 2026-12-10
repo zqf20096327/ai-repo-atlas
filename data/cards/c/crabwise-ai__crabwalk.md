@@ -1,6 +1,6 @@
 # crabwise-ai/crabwalk
 
-⭐ 870 · TypeScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/crabwise-ai/crabwalk) · [官网](https://crabwalk.app) · 个人维护
+⭐ 871 · TypeScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/crabwise-ai/crabwalk) · [官网](https://crabwalk.app) · 个人维护
 
 **OpenClaw AI agent 的实时监控面板：节点图查看活动**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "crabwise-ai/crabwalk 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 868 --> 875
-    line [874, 873, 872, 870, 869, 870, 870]
+    title "crabwise-ai/crabwalk 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 868 --> 874
+    line [873, 872, 870, 869, 870, 871]
 ```
 
-2026-11-10 874 → 2026-12-09 870（-4）
+2026-11-11 873 → 2026-12-10 871（-2）
 
 
 ---

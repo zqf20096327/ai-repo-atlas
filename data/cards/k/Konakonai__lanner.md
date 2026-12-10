@@ -1,6 +1,6 @@
 # Konakonai/lanner
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Konakonai/lanner) · 个人维护 · 中文 README
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Konakonai/lanner) · 个人维护 · 中文 README
 
 **Linux 桌面应用：统计 AI 编码代理的 token 用量与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Konakonai/lanner 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-02 4 → 2026-12-09 5（+1）
+2026-12-02 4 → 2026-12-10 6（+2）
 
 
 ---

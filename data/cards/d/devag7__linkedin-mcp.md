@@ -1,6 +1,6 @@
 # devag7/linkedin-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/devag7/linkedin-mcp) · [官网](https://devshipit.com/work/linkedin-mcp/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/devag7/linkedin-mcp) · [官网](https://devshipit.com/work/linkedin-mcp/) · 个人维护
 
 **让 AI 助手通过 LinkedIn API 结构化读写资料的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devag7/linkedin-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

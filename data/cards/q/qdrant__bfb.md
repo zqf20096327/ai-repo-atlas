@@ -1,6 +1,6 @@
 # qdrant/bfb
 
-⭐ 23 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/qdrant/bfb) · 组织维护
+⭐ 23 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/qdrant/bfb) · 组织维护
 
 **面向 Qdrant 的高负载基准测试工具**
 
@@ -45,12 +45,12 @@ Qdrant 官方维护的向量数据库压测工具：通过 YAML 配置描述集�
 ```mermaid
 xychart-beta
     title "qdrant/bfb 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 23（+1）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

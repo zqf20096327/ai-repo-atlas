@@ -1,6 +1,6 @@
 # kyaemma/Zanryo
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/kyaemma/Zanryo) · 个人维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kyaemma/Zanryo) · 个人维护
 
 **监控 AI 订阅配额余量与重置时间的桌面/自托管工具**
 
@@ -40,6 +40,18 @@ Zanryo 跟踪 Codex、Claude Code、Antigravity、Grok Build 订阅的配额窗�
 > L4:  AI subscription quota monitoring for Codex, Claude Code, Antigravity and Grok Build,
 > L17: Zanryo answers one question: **how much of your AI subscription is left, and when does it reset?**
 > L50: Zanryo asks each provider’s CLI for your subscription limits, without running a model turn. Desktop and the Hub can
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kyaemma/Zanryo 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

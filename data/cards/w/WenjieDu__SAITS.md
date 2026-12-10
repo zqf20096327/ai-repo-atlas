@@ -1,6 +1,6 @@
 # WenjieDu/SAITS
 
-⭐ 522 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/WenjieDu/SAITS) · [官网](https://doi.org/10.1016/j.eswa.2023.119619) · 个人维护
+⭐ 523 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/WenjieDu/SAITS) · [官网](https://doi.org/10.1016/j.eswa.2023.119619) · 个人维护
 
 **论文 SAITS 官方 PyTorch 实现：自注意力时间序列缺失值插补**
 
@@ -45,12 +45,12 @@ SAITS 论文（发表于 Expert Systems with Applications）的官方代码仓�
 ```mermaid
 xychart-beta
     title "WenjieDu/SAITS 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 517 --> 523
-    line [518, 520, 521, 522, 522]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 517 --> 524
+    line [518, 520, 521, 522, 523]
 ```
 
-2026-11-10 518 → 2026-12-09 522（+4）
+2026-11-11 518 → 2026-12-10 523（+5）
 
 
 ---

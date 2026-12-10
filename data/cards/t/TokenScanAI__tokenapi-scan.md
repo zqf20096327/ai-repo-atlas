@@ -1,6 +1,6 @@
 # TokenScanAI/tokenapi-scan
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/TokenScanAI/tokenapi-scan) · [官网](https://tokenscanai.com) · 组织维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/TokenScanAI/tokenapi-scan) · [官网](https://tokenscanai.com) · 组织维护 · 中文 README
 
 **AI API 中转站真伪与质量检测平台（文档+数据仓库）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TokenScanAI/tokenapi-scan 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

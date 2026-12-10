@@ -1,6 +1,6 @@
 # zhenyi4/codi
 
-⭐ 113 · Python · 推送 2025-12-15 · [GitHub](https://github.com/zhenyi4/codi) · [官网](https://arxiv.org/abs/2502.21074) · 组织维护
+⭐ 115 · Python · 推送 2025-12-15 · [GitHub](https://github.com/zhenyi4/codi) · [官网](https://arxiv.org/abs/2502.21074) · 组织维护
 
 **EMNLP 2025 论文 CODI 官方实现：自蒸馏压缩思维链为连续潜变量**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhenyi4/codi 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 110 --> 114
-    line [111, 112, 113, 113]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 110 --> 116
+    line [111, 112, 113, 115]
 ```
 
-2026-11-10 111 → 2026-12-09 113（+2）
+2026-11-11 111 → 2026-12-10 115（+4）
 
 
 ---

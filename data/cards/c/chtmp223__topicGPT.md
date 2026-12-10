@@ -1,6 +1,6 @@
 # chtmp223/topicGPT
 
-⭐ 430 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/chtmp223/topicGPT) · [官网](https://chtmp223.github.io/topicGPT) · 组织维护
+⭐ 431 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/chtmp223/topicGPT) · [官网](https://chtmp223.github.io/topicGPT) · 组织维护
 
 **基于 LLM 提示的主题建模框架，为文档生成并分配主题**
 
@@ -45,12 +45,12 @@ NAACL'24 论文 TopicGPT 的官方代码库，以 pip 包 topicgpt_python 提供
 ```mermaid
 xychart-beta
     title "chtmp223/topicGPT 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 424 --> 431
-    line [425, 426, 427, 426, 427, 429, 430, 430]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 424 --> 432
+    line [425, 426, 427, 426, 427, 429, 430, 431]
 ```
 
-2026-11-10 425 → 2026-12-09 430（+5）
+2026-11-11 425 → 2026-12-10 431（+6）
 
 
 ---

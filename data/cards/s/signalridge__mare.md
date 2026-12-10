@@ -1,6 +1,6 @@
 # signalridge/mare
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/signalridge/mare) · [官网](https://signalridge.github.io/mare/) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/signalridge/mare) · [官网](https://signalridge.github.io/mare/) · 个人维护
 
 **可扩展的 AI 编码 agent 框架：Rust 内核 + Lua 5.5 热重载插件**
 
@@ -46,12 +46,12 @@ mare 是一个以 Rust 为内核、Lua 5.5 为扩展层的编码 agent 框架：
 ```mermaid
 xychart-beta
     title "signalridge/mare 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10"]
     y-axis "stars" 4 --> 9
     line [5, 6, 7, 8, 8]
 ```
 
-2026-11-28 5 → 2026-12-09 8（+3）
+2026-11-28 5 → 2026-12-10 8（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # RupertAvery/DiffusionToolkit
 
-⭐ 1,027 · C# · MIT · 推送 2026-10-27 · [GitHub](https://github.com/RupertAvery/DiffusionToolkit) · 个人维护
+⭐ 1,025 · C# · MIT · 推送 2026-10-27 · [GitHub](https://github.com/RupertAvery/DiffusionToolkit) · 个人维护
 
 **AI 生成图像的元数据索引与查看器（Windows 桌面应用）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RupertAvery/DiffusionToolkit 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-09"]
+    title "RupertAvery/DiffusionToolkit 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1021 --> 1028
-    line [1022, 1023, 1024, 1025, 1026, 1027]
+    line [1022, 1023, 1024, 1025, 1026, 1027, 1025]
 ```
 
-2026-11-10 1,022 → 2026-12-09 1,027（+5）
+2026-11-11 1,022 → 2026-12-10 1,025（+3）
 
 
 ---

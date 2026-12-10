@@ -1,6 +1,6 @@
 # nandnijaiswal/wtfismyrepo
 
-⭐ 17 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/nandnijaiswal/wtfismyrepo) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/nandnijaiswal/wtfismyrepo) · 个人维护
 
 **帮新接手者快速摸清代码库结构的 CLI 与 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nandnijaiswal/wtfismyrepo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

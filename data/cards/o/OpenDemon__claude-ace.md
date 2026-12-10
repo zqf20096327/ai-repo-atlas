@@ -1,6 +1,6 @@
 # OpenDemon/claude-ace
 
-⭐ 40 · JavaScript · 推送 2026-04-01 · [GitHub](https://github.com/OpenDemon/claude-ace) · [官网](https://github.com/OpenDemon/claude-ace) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · 推送 2026-04-01 · [GitHub](https://github.com/OpenDemon/claude-ace) · [官网](https://github.com/OpenDemon/claude-ace) · 个人维护 · 中文 README
 
 **降低 Token 消耗的 AI 编程助手，兼容多模型 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenDemon/claude-ace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    line [39, 40, 39]
 ```
 
-2026-11-10 39 → 2026-12-09 40（+1）
+2026-11-11 39 → 2026-12-10 39（+0）
 
 
 ---

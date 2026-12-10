@@ -1,6 +1,6 @@
 # isheng-eqi/dsh-hermes-memory
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/isheng-eqi/dsh-hermes-memory) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/isheng-eqi/dsh-hermes-memory) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的双库持久记忆插件，附网页管理面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isheng-eqi/dsh-hermes-memory 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 10 --> 24
-    line [11, 14, 16, 18, 19, 20, 21, 22, 23, 22]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 24
+    line [14, 16, 18, 19, 20, 21, 22, 23, 22, 23]
 ```
 
-2026-11-10 11 → 2026-12-09 22（+11）
+2026-11-11 14 → 2026-12-10 23（+9）
 
 
 ---

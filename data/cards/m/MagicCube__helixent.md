@@ -1,6 +1,6 @@
 # MagicCube/helixent
 
-⭐ 694 · TypeScript · 推送 2026-05-21 · [GitHub](https://github.com/MagicCube/helixent) · 个人维护 · 中文 README
+⭐ 692 · TypeScript · 推送 2026-05-21 · [GitHub](https://github.com/MagicCube/helixent) · 个人维护 · 中文 README
 
 **基于 Bun 的 ReAct 式 agent 循环库与编码 agent CLI**
 
@@ -46,12 +46,12 @@ TypeScript 库，提供可复用的 ReAct 风格 agent 循环、Model/Message/To
 ```mermaid
 xychart-beta
     title "MagicCube/helixent 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 685 --> 695
-    line [686, 687, 688, 690, 691, 690, 693, 694]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 686 --> 695
+    line [687, 688, 690, 691, 690, 693, 694, 692]
 ```
 
-2026-11-10 686 → 2026-12-09 694（+8）
+2026-11-11 687 → 2026-12-10 692（+5）
 
 
 ---

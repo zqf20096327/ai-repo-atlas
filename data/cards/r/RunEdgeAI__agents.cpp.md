@@ -1,6 +1,6 @@
 # RunEdgeAI/agents.cpp
 
-⭐ 117 · C++ · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/RunEdgeAI/agents.cpp) · [官网](https://www.runedge.ai/) · 组织维护
+⭐ 118 · C++ · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/RunEdgeAI/agents.cpp) · [官网](https://www.runedge.ai/) · 组织维护
 
 **面向边缘设备的 C++ AI Agent 构建框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RunEdgeAI/agents.cpp 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 112 --> 118
-    line [113, 115, 114, 115, 116, 117, 117]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 112 --> 119
+    line [113, 115, 114, 115, 116, 117, 118]
 ```
 
-2026-11-10 113 → 2026-12-09 117（+4）
+2026-11-11 113 → 2026-12-10 118（+5）
 
 
 ---

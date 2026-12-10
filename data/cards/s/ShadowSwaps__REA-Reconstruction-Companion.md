@@ -1,6 +1,6 @@
 # ShadowSwaps/REA-Reconstruction-Companion
 
-⭐ 150 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) · 个人维护
+⭐ 151 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) · 个人维护
 
 **给 AI agent 用的 REA 软件重建技能：理解、规划、重建并验证软件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShadowSwaps/REA-Reconstruction-Companion 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 133 --> 151
-    line [134, 135, 136, 137, 138, 139, 140, 142, 144, 145, 146, 149, 150]
+    title "ShadowSwaps/REA-Reconstruction-Companion 星数(近 14 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 133 --> 152
+    line [134, 135, 136, 137, 138, 139, 140, 142, 144, 145, 146, 149, 150, 151]
 ```
 
-2026-11-10 134 → 2026-12-09 150（+16）
+2026-11-11 134 → 2026-12-10 151（+17）
 
 
 ---

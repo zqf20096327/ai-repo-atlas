@@ -42,6 +42,18 @@ Boelabs 构建的开源 AI 网关，作为部署在模型供应商之前的统�
 > L12: Boelabs AI Gateway gives a product team a single, stable, OpenAI-shaped API in front of every model vendor it
 > L13: uses. Applications keep one integration; the gateway owns authentication, routing, rate limiting,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "boelabs/ai-gateway 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1fcdd9e89e9a` · [字段定义](../../DATASET.md)*

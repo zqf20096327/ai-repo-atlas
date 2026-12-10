@@ -1,6 +1,6 @@
 # cyrusbehr/tensorrt-cpp-api
 
-⭐ 814 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/tensorrt-cpp-api) · 个人维护
+⭐ 816 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/tensorrt-cpp-api) · 个人维护
 
 **面向 C++/Python 的 TensorRT 推理封装库：ONNX 转优化引擎并运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyrusbehr/tensorrt-cpp-api 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 812 --> 815
-    line [813, 814, 814]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 812 --> 817
+    line [813, 814, 816]
 ```
 
-2026-11-10 813 → 2026-12-09 814（+1）
+2026-11-11 813 → 2026-12-10 816（+3）
 
 
 ---

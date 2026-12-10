@@ -1,6 +1,6 @@
 # LHagfoss/rustcode
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.lhagfoss.com) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.lhagfoss.com) · 个人维护
 
 **Rust 编写的终端 AI 编码 agent，多模型接入与工具沙箱**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LHagfoss/rustcode 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 18, 19, 19]
+    title "LHagfoss/rustcode 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19, 18, 19, 19]
 ```
 
-2026-11-10 15 → 2026-12-09 19（+4）
+2026-11-11 16 → 2026-12-10 19（+3）
 
 
 ---

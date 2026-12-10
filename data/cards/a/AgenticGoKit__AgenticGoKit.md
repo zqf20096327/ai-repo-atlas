@@ -1,6 +1,6 @@
 # AgenticGoKit/AgenticGoKit
 
-⭐ 182 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/AgenticGoKit/AgenticGoKit) · [官网](https://docs.agenticgokit.com/) · 组织维护
+⭐ 183 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/AgenticGoKit/AgenticGoKit) · [官网](https://docs.agenticgokit.com/) · 组织维护
 
 **Go 语言多智能体 AI 应用开发框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgenticGoKit/AgenticGoKit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-10"]
     y-axis "stars" 181 --> 184
-    line [182, 183, 182, 182]
+    line [182, 183, 182, 183]
 ```
 
-2026-11-10 182 → 2026-12-09 182（+0）
+2026-11-11 182 → 2026-12-10 183（+1）
 
 
 ---

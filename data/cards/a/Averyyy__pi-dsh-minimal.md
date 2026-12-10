@@ -1,6 +1,6 @@
 # Averyyy/pi-dsh-minimal
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/Averyyy/pi-dsh-minimal) · [官网](https://pi.dev/packages/pi-dsh-minimal) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/Averyyy/pi-dsh-minimal) · [官网](https://pi.dev/packages/pi-dsh-minimal) · 个人维护 · 中文 README
 
 **将 DeepSeek V4 模型映射到官方 Harness 最小模式的 Pi 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Averyyy/pi-dsh-minimal 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 47 --> 52
+    line [48, 49, 51]
 ```
 
-2026-11-10 48 → 2026-12-09 49（+1）
+2026-11-11 48 → 2026-12-10 51（+3）
 
 
 ---

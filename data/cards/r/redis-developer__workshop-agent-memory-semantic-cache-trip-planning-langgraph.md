@@ -1,6 +1,6 @@
 # redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph) · [官网](https://workshop-agent-memory-semantic-cache.vercel.app?user=ashwin) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph) · [官网](https://workshop-agent-memory-semantic-cache.vercel.app?user=ashwin) · 组织维护
 
 **教开发者为行程规划 Agent 加记忆与语义缓存的工作坊**
 
@@ -45,12 +45,12 @@ Redis 官方的动手教程仓库：围绕一个行程规划 Agent，通过 7 �
 ```mermaid
 xychart-beta
     title "redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-09 3（+0）
+2026-11-29 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -40,6 +40,18 @@ aware 由五个小模块组成，通过三种形式交付：可粘贴的 AWARE.m
 > L19: `aware` is a set of five small modules that fix this. They come in three forms: a prompt you paste, a set of skills
 > L116: `bin/aware` is one POSIX shell script for macOS and Linux. It has no dependencies: no `jq`, no Python, no Node.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Silvertree2010/aware 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4ad5c2f32b9e` · [字段定义](../../DATASET.md)*

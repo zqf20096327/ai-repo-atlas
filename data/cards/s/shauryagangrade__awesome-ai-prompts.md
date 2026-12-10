@@ -1,6 +1,6 @@
 # shauryagangrade/awesome-ai-prompts
 
-⭐ 82 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
+⭐ 82 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
 
 **给 AI 编程 agent 用户的可复制粘贴提示词清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shauryagangrade/awesome-ai-prompts 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-04", "2026-12-10"]
     y-axis "stars" 79 --> 83
     line [80, 81, 82, 82]
 ```
 
-2026-11-10 80 → 2026-12-09 82（+2）
+2026-11-11 80 → 2026-12-10 82（+2）
 
 
 ---

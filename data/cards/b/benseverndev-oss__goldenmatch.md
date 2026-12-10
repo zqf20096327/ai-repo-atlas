@@ -1,6 +1,6 @@
 # benseverndev-oss/goldenmatch
 
-⭐ 141 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/benseverndev-oss/goldenmatch) · [官网](https://docs.bensevern.dev/) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/benseverndev-oss/goldenmatch) · [官网](https://docs.bensevern.dev/) · 个人维护
 
 **为数据团队提供零配置实体解析，生成可审计的黄金记录**
 
@@ -46,13 +46,13 @@ Python/TypeScript/SQL 多接口的实体解析库：对 CSV 或表数据自动�
 
 ```mermaid
 xychart-beta
-    title "benseverndev-oss/goldenmatch 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 134 --> 142
-    line [135, 136, 138, 139, 140, 141, 141]
+    title "benseverndev-oss/goldenmatch 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 135 --> 142
+    line [136, 138, 139, 140, 141, 141]
 ```
 
-2026-11-10 135 → 2026-12-09 141（+6）
+2026-11-11 136 → 2026-12-10 141（+5）
 
 
 ---

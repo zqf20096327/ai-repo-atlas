@@ -1,6 +1,6 @@
 # bencz/Llama3.FSharp
 
-⭐ 4 · F# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bencz/Llama3.FSharp) · 个人维护
+⭐ 5 · F# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bencz/Llama3.FSharp) · 个人维护
 
 **给开发者的 Llama/Qwen 本地推理运行时（F#，CPU/GPU/混合）**
 
@@ -46,13 +46,13 @@ F# 编写的 Llama/Qwen 推理运行时，起源于 likejazz/llama3.cuda 的移�
 
 ```mermaid
 xychart-beta
-    title "bencz/Llama3.FSharp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "bencz/Llama3.FSharp 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-22 3 → 2026-12-09 4（+1）
+2026-11-22 3 → 2026-12-10 5（+2）
 
 
 ---

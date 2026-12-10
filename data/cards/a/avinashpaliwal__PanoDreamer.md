@@ -1,6 +1,6 @@
 # avinashpaliwal/PanoDreamer
 
-⭐ 113 · Python · 推送 2026-04-24 · [GitHub](https://github.com/avinashpaliwal/PanoDreamer) · [官网](https://people.engr.tamu.edu/nimak/Papers/PanoDreamer) · 组织维护
+⭐ 114 · Python · 推送 2026-04-24 · [GitHub](https://github.com/avinashpaliwal/PanoDreamer) · [官网](https://people.engr.tamu.edu/nimak/Papers/PanoDreamer) · 组织维护
 
 **单张图像生成 360° 全景与 3D 高斯泼溅场景的研究代码**
 
@@ -46,12 +46,12 @@ SIGGRAPH Asia 2025 论文的官方实现：从单张输入图像出发，基于�
 ```mermaid
 xychart-beta
     title "avinashpaliwal/PanoDreamer 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 110 --> 114
-    line [111, 112, 113, 113]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 110 --> 115
+    line [111, 112, 113, 114]
 ```
 
-2026-11-10 111 → 2026-12-09 113（+2）
+2026-11-11 111 → 2026-12-10 114（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # m96-chan/babiniku.rs
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/m96-chan/babiniku.rs) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/m96-chan/babiniku.rs) · 个人维护
 
 **VTuber 实时零样本变声工具箱：纯 Rust 虚拟麦克风**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m96-chan/babiniku.rs 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-13 10 → 2026-12-09 12（+2）
+2026-11-13 10 → 2026-12-10 13（+3）
 
 
 ---

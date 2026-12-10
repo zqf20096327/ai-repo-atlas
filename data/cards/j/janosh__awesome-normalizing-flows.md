@@ -1,6 +1,6 @@
 # janosh/awesome-normalizing-flows
 
-⭐ 1,646 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
+⭐ 1,647 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
 
 **归一化流学习资源清单：论文、应用、视频、软件包汇总**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "janosh/awesome-normalizing-flows 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 1641 --> 1647
-    line [1642, 1644, 1645, 1646, 1646]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 1641 --> 1648
+    line [1642, 1644, 1645, 1646, 1647]
 ```
 
-2026-11-10 1,642 → 2026-12-09 1,646（+4）
+2026-11-11 1,642 → 2026-12-10 1,647（+5）
 
 
 ---

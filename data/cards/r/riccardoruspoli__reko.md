@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "riccardoruspoli/reko 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    title "riccardoruspoli/reko 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-10 64 → 2026-12-09 65（+1）
+2026-11-11 65 → 2026-12-10 65（+0）
 
 
 ---

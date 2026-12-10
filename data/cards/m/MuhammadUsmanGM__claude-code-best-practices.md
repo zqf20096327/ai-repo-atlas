@@ -1,6 +1,6 @@
 # MuhammadUsmanGM/claude-code-best-practices
 
-⭐ 119 · Shell · MIT · 推送 2026-10-24 · [GitHub](https://github.com/MuhammadUsmanGM/claude-code-best-practices) · [官网](https://muhammadusmangm.github.io/claude-code-best-practices/) · 个人维护
+⭐ 120 · Shell · MIT · 推送 2026-10-24 · [GitHub](https://github.com/MuhammadUsmanGM/claude-code-best-practices) · [官网](https://muhammadusmangm.github.io/claude-code-best-practices/) · 个人维护
 
 **Claude Code 使用最佳实践知识库：指南、模板与启动套件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MuhammadUsmanGM/claude-code-best-practices 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 108 --> 120
-    line [109, 110, 111, 112, 113, 114, 116, 117, 118, 119, 119]
+    title "MuhammadUsmanGM/claude-code-best-practices 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 109 --> 121
+    line [110, 111, 112, 113, 114, 116, 117, 118, 119, 120]
 ```
 
-2026-11-10 109 → 2026-12-09 119（+10）
+2026-11-11 110 → 2026-12-10 120（+10）
 
 
 ---

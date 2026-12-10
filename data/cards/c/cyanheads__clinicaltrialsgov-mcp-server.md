@@ -1,6 +1,6 @@
 # cyanheads/clinicaltrialsgov-mcp-server
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
+⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
 
 **供 MCP 客户端检索 ClinicalTrials.gov 并做患者入组匹配的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyanheads/clinicaltrialsgov-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-11-28", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-11-28", "2026-12-04", "2026-12-10"]
     y-axis "stars" 99 --> 104
-    line [100, 101, 102, 103, 102, 102]
+    line [100, 101, 102, 103, 102, 103]
 ```
 
-2026-11-10 100 → 2026-12-09 102（+2）
+2026-11-11 100 → 2026-12-10 103（+3）
 
 
 ---

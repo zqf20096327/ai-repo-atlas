@@ -1,6 +1,6 @@
 # sufiaaa07/PM-Agent-Squad
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sufiaaa07/PM-Agent-Squad) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sufiaaa07/PM-Agent-Squad) · 个人维护
 
 **九个 AI 产品经理 agent，把点子从发现推进到上线**
 
@@ -40,6 +40,18 @@
 > L3: **An open source team of AI product-management agents that take an idea from discovery to launch.**
 > L5: Most AI prompt libraries give you a single "Product Manager" persona. Real product work is a team sport: someone dig
 > L66: ## ⚡ Quick start
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sufiaaa07/PM-Agent-Squad 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-09 3 → 2026-12-10 7（+4）
 
 
 ---

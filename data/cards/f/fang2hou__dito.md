@@ -1,6 +1,6 @@
 # fang2hou/dito
 
-⭐ 3 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fang2hou/dito) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fang2hou/dito) · 个人维护 · 中文 README
 
 **macOS 本地优先语音助手：听写、改写、翻译与会纪转写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fang2hou/dito 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-09 3（+0）
+2026-11-28 3 → 2026-12-10 3（+0）
 
 
 ---

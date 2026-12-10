@@ -1,6 +1,6 @@
 # mhmdsalahsebai/byrgi
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mhmdsalahsebai/byrgi) · [官网](https://byrgi.vercel.app) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mhmdsalahsebai/byrgi) · [官网](https://byrgi.vercel.app) · 个人维护
 
 **自托管 AI 基础设施：在自己服务器上部署开源模型与网关**
 
@@ -45,12 +45,12 @@ Byrgi 是一套自托管 AI 基础设施：在自有服务器上用 vLLM 部署�
 ```mermaid
 xychart-beta
     title "mhmdsalahsebai/byrgi 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 5 --> 29
-    line [7, 21, 23, 25, 27, 27]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 5 --> 31
+    line [7, 21, 23, 25, 27, 29]
 ```
 
-2026-11-30 7 → 2026-12-09 27（+20）
+2026-11-30 7 → 2026-12-10 29（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # wananing/Smart-Health-Assistant
 
-⭐ 52 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wananing/Smart-Health-Assistant) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wananing/Smart-Health-Assistant) · [官网](https://wananing.github.io/Smart-Health-Assistant/) · 个人维护 · 中文 README
 
 **面向健康问诊场景的开源多智能体语音助手全栈实现**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wananing/Smart-Health-Assistant 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 40 --> 53
-    line [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 52]
+    title "wananing/Smart-Health-Assistant 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 41 --> 54
+    line [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53]
 ```
 
-2026-11-10 41 → 2026-12-09 52（+11）
+2026-11-11 42 → 2026-12-10 53（+11）
 
 
 ---

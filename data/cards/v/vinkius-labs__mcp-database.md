@@ -1,6 +1,6 @@
 # vinkius-labs/mcp-database
 
-⭐ 21 · 推送 2026-10-09 · [GitHub](https://github.com/vinkius-labs/mcp-database) · [官网](https://vinkius.com) · 组织维护
+⭐ 20 · 推送 2026-10-09 · [GitHub](https://github.com/vinkius-labs/mcp-database) · [官网](https://vinkius.com) · 组织维护
 
 **MCP 连接器开放数据目录：11,088 个连接器元数据**
 
@@ -45,12 +45,12 @@ Vinkius 公司维护的开放数据仓库，自动同步其连接器目录：收
 ```mermaid
 xychart-beta
     title "vinkius-labs/mcp-database 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    line [16, 17, 18, 19, 20, 21, 20]
 ```
 
-2026-11-10 16 → 2026-12-09 21（+5）
+2026-11-11 16 → 2026-12-10 20（+4）
 
 
 ---

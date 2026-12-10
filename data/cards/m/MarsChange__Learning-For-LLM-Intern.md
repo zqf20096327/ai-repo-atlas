@@ -1,6 +1,6 @@
 # MarsChange/Learning-For-LLM-Intern
 
-⭐ 45 · 推送 2026-11-08 · [GitHub](https://github.com/MarsChange/Learning-For-LLM-Intern) · 个人维护 · 中文 README
+⭐ 48 · 推送 2026-11-08 · [GitHub](https://github.com/MarsChange/Learning-For-LLM-Intern) · 个人维护 · 中文 README
 
 **面向大模型算法实习面试的个人学习笔记库（Obsidian）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarsChange/Learning-For-LLM-Intern 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 32 --> 46
-    line [33, 34, 35, 37, 38, 39, 40, 41, 43, 44, 45]
+    title "MarsChange/Learning-For-LLM-Intern 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 32 --> 49
+    line [33, 34, 35, 37, 38, 39, 40, 41, 43, 44, 45, 48]
 ```
 
-2026-11-10 33 → 2026-12-09 45（+12）
+2026-11-11 33 → 2026-12-10 48（+15）
 
 
 ---

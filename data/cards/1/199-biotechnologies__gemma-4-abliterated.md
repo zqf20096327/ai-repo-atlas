@@ -1,6 +1,6 @@
 # 199-biotechnologies/gemma-4-abliterated
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/199-biotechnologies/gemma-4-abliterated) · [官网](https://paperfoot.si) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/199-biotechnologies/gemma-4-abliterated) · [官网](https://paperfoot.si) · 组织维护
 
 **Gemma 4 31B 的去拒答权重编辑模型（MLX 4-bit）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "199-biotechnologies/gemma-4-abliterated 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 24（+1）
 
 
 ---

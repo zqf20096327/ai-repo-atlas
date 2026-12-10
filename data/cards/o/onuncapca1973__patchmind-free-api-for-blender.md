@@ -1,6 +1,6 @@
 # onuncapca1973/patchmind-free-api-for-blender
 
-⭐ 329 · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/onuncapca1973/patchmind-free-api-for-blender) · 组织维护
+⭐ 714 · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/onuncapca1973/patchmind-free-api-for-blender) · 组织维护
 
 **Blender 插件：AI 只编辑选中区域的贴图与细节**
 
@@ -40,6 +40,18 @@
 
 > L5:  Free AI for Blender that edits only what you select.
 > L36: The release bundle targets Windows x64 with Blender 4.2 or later. Keep an internet connection while generating: the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "onuncapca1973/patchmind-free-api-for-blender 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 291 --> 752
+    line [329, 714]
+```
+
+2026-12-09 329 → 2026-12-10 714（+385）
 
 
 ---

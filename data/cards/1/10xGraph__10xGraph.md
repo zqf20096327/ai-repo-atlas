@@ -1,6 +1,6 @@
 # 10xGraph/10xGraph
 
-⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/10xGraph/10xGraph) · [官网](https://10xgraph.com) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/10xGraph/10xGraph) · [官网](https://10xgraph.com) · 组织维护
 
 **为团队提供自托管 AI agent 运行基础设施：状态、租户隔离与部署文件**
 
@@ -47,12 +47,12 @@ Python 编写的开源自托管基础设施核心库：以 StateGraph 构建多 
 ```mermaid
 xychart-beta
     title "10xGraph/10xGraph 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-10"]
     y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    line [29, 30, 31, 32, 31]
 ```
 
-2026-11-10 29 → 2026-12-09 32（+3）
+2026-11-11 29 → 2026-12-10 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # triton-inference-server/model_navigator
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/triton-inference-server/model_navigator) · [官网](https://triton-inference-server.github.io/model_navigator/) · 组织维护
+⭐ 227 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/triton-inference-server/model_navigator) · [官网](https://triton-inference-server.github.io/model_navigator/) · 组织维护
 
 **深度学习模型优化部署工具包：转 TensorRT 并部署 Triton**
 
@@ -46,12 +46,12 @@ NVIDIA 维护的推理工具包，将 PyTorch、TensorFlow、ONNX 模型与 Pyth
 ```mermaid
 xychart-beta
     title "triton-inference-server/model_navigator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 225 --> 227
-    line [226, 226]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 225 --> 228
+    line [226, 227]
 ```
 
-2026-11-10 226 → 2026-12-09 226（+0）
+2026-11-11 226 → 2026-12-10 227（+1）
 
 
 ---

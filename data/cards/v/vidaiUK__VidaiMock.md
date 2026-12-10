@@ -1,6 +1,6 @@
 # vidaiUK/VidaiMock
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vidaiUK/VidaiMock) · [官网](https://vidaicontrol.com/developers/mock/) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vidaiUK/VidaiMock) · [官网](https://vidaicontrol.com/developers/mock/) · 组织维护
 
 **给开发者用的 LLM API 模拟服务器：零配置测试代理与 agent 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vidaiUK/VidaiMock 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-29 46 → 2026-12-09 47（+1）
+2026-11-29 46 → 2026-12-10 48（+2）
 
 
 ---

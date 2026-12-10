@@ -1,6 +1,6 @@
 # Gubao-tian/resumepolish
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Gubao-tian/resumepolish) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向求职者的单条简历经历按 JD 改写工具**
 
@@ -11,7 +11,7 @@ Web 应用：粘贴一条简历经历与目标岗位 JD，返回改写描述、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

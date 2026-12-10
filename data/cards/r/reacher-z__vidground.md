@@ -1,6 +1,6 @@
 # reacher-z/vidground
 
-⭐ 58 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 组织维护
+⭐ 58 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 组织维护
 
 **给 VLM 研究者：筛选需视觉证据的训练/评测数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reacher-z/vidground 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-10 58 → 2026-12-09 58（+0）
+2026-11-11 58 → 2026-12-10 58（+0）
 
 
 ---

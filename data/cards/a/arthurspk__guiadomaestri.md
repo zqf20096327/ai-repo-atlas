@@ -1,6 +1,6 @@
 # arthurspk/guiadomaestri
 
-⭐ 48 · Python · 推送 2026-09-09 · [GitHub](https://github.com/arthurspk/guiadomaestri) · 个人维护 · 中文 README
+⭐ 50 · Python · 推送 2026-09-09 · [GitHub](https://github.com/arthurspk/guiadomaestri) · 个人维护 · 中文 README
 
 **Maestri 应用模板指南与生成器：257 个多 agent 编排模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arthurspk/guiadomaestri 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 36 --> 49
-    line [37, 38, 39, 41, 43, 44, 45, 47, 48, 48]
+    title "arthurspk/guiadomaestri 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 37 --> 51
+    line [38, 39, 41, 43, 44, 45, 47, 48, 50]
 ```
 
-2026-11-10 37 → 2026-12-09 48（+11）
+2026-11-11 38 → 2026-12-10 50（+12）
 
 
 ---

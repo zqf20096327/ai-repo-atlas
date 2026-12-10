@@ -1,6 +1,6 @@
 # BichengWang/ai-decision-system
 
-⭐ 359 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BichengWang/ai-decision-system) · [官网](https://bichengwang.github.io/ai-decision-system/) · 个人维护
+⭐ 271 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BichengWang/ai-decision-system) · [官网](https://bichengwang.github.io/ai-decision-system/) · 个人维护
 
 **为 AI 决策提供可重放、可离线验证记录的工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BichengWang/ai-decision-system 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 351 --> 447
-    line [439, 437, 420, 359, 361, 362, 359, 359]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 255 --> 455
+    line [439, 437, 420, 359, 361, 362, 359, 271]
 ```
 
-2026-11-10 439 → 2026-12-09 359（-80）
+2026-11-11 439 → 2026-12-10 271（-168）
 
 
 ---

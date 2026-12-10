@@ -1,6 +1,6 @@
 # GravityKit/MCP
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/GravityKit/MCP) · [官网](https://www.gravitykit.com/mcp/) · 组织维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/GravityKit/MCP) · [官网](https://www.gravitykit.com/mcp/) · 组织维护
 
 **MCP 服务器：让 AI 客户端操作 WordPress Gravity Forms 表单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GravityKit/MCP 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

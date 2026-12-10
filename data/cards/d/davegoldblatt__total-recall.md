@@ -1,6 +1,6 @@
 # davegoldblatt/total-recall
 
-⭐ 203 · Shell · 推送 2026-02-12 · [GitHub](https://github.com/davegoldblatt/total-recall) · 个人维护
+⭐ 202 · Shell · 推送 2026-02-12 · [GitHub](https://github.com/davegoldblatt/total-recall) · 个人维护
 
 **给 Claude Code 的持久记忆插件：分层存储与写入门控**
 
@@ -45,12 +45,12 @@ Claude Code 的记忆插件，解决会话间遗忘问题。采用四层存储�
 ```mermaid
 xychart-beta
     title "davegoldblatt/total-recall 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 201 --> 204
-    line [202, 203, 203]
+    line [202, 203, 202]
 ```
 
-2026-11-10 202 → 2026-12-09 203（+1）
+2026-11-11 202 → 2026-12-10 202（+0）
 
 
 ---

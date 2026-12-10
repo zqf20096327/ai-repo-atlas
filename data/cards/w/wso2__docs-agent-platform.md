@@ -1,6 +1,6 @@
 # wso2/docs-agent-platform
 
-⭐ 13 · MDX · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/wso2/docs-agent-platform) · [官网](https://wso2.com/agent-platform/docs/) · 组织维护
+⭐ 13 · MDX · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wso2/docs-agent-platform) · [官网](https://wso2.com/agent-platform/docs/) · 组织维护
 
 **WSO2 Agent Manager 平台的文档源仓库**
 
@@ -43,12 +43,12 @@ WSO2 Agent Manager Platform 文档站点的源代码仓库，以文档站形式�
 ```mermaid
 xychart-beta
     title "wso2/docs-agent-platform 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

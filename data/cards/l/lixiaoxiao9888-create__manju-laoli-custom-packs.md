@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/manju-laoli-custom-packs
 
-⭐ 5 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-custom-packs) · 个人维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-custom-packs) · 个人维护 · 中文 README
 
 **漫剧短片创作的两套提示词规则技能包，供 AI 技能目录安装取用**
 
@@ -40,6 +40,18 @@
 > L10: > 两个包都是**纯规则包**（只含 Markdown 规则、索引与判据，无脚本、无成稿示例、无凭据），互不依赖，按需安装其中一个或两个同时安装。
 > L18: |**范围**|**全流程**：剧本 → 资产 → 分镜 → 原生分块投喂词 → 机检|**零编剧层**：只做资产提示词 + 分镜投喂词|
 > L55: - 两个包均为**纯规则包**：不含可执行脚本、成稿示例、凭据与第三方素材；
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lixiaoxiao9888-create/manju-laoli-custom-packs 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 13
+    line [5, 12]
+```
+
+2026-12-09 5 → 2026-12-10 12（+7）
 
 
 ---

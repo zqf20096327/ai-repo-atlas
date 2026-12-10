@@ -1,6 +1,6 @@
 # huggingface/cadgenbench
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/cadgenbench) · [官网](https://huggingface.co/spaces/HuggingAI4Engineering/cadgenbench-leaderboard) · 组织维护
+⭐ 163 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/cadgenbench) · [官网](https://huggingface.co/spaces/HuggingAI4Engineering/cadgenbench-leaderboard) · 组织维护
 
 **评测 AI 生成与编辑 CAD 机械零件能力的基准**
 
@@ -44,13 +44,13 @@ HuggingFace 维护的 CAD 生成基准：包含从工程图生成几何正确的
 
 ```mermaid
 xychart-beta
-    title "huggingface/cadgenbench 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 151 --> 163
-    line [152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 162]
+    title "huggingface/cadgenbench 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 152 --> 164
+    line [153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163]
 ```
 
-2026-11-10 152 → 2026-12-09 162（+10）
+2026-11-11 153 → 2026-12-10 163（+10）
 
 
 ---

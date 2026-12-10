@@ -1,6 +1,6 @@
 # lizhaoliu/modelmap
 
-⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lizhaoliu/modelmap) · [官网](https://modelmap.cc) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lizhaoliu/modelmap) · [官网](https://modelmap.cc) · 个人维护
 
 **Hugging Face 模型架构可视化地图：免下载权重即看结构与显存规划**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lizhaoliu/modelmap 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 15（+2）
 
 
 ---

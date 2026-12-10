@@ -1,6 +1,6 @@
 # Atomic-Mail/atomic-mail-agentic
 
-⭐ 258 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
+⭐ 259 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
 
 **给 AI agent 用的邮箱服务：自动注册收发邮件免人工介入**
 
@@ -45,12 +45,12 @@ Atomic Mail 推出的面向自主 AI agent 的邮箱服务，agent 可通过 PoW
 ```mermaid
 xychart-beta
     title "Atomic-Mail/atomic-mail-agentic 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-02", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-02", "2026-12-07", "2026-12-10"]
     y-axis "stars" 255 --> 264
-    line [256, 257, 258, 260, 261, 263, 256, 257, 258, 258]
+    line [256, 257, 258, 260, 261, 263, 256, 257, 258, 259]
 ```
 
-2026-11-10 256 → 2026-12-09 258（+2）
+2026-11-11 256 → 2026-12-10 259（+3）
 
 
 ---

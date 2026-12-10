@@ -1,6 +1,6 @@
 # Merserk/ComfyUI-Visual-Enhancer
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Merserk/ComfyUI-Visual-Enhancer) · [官网](https://visualenhancer.merserk.com) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Merserk/ComfyUI-Visual-Enhancer) · [官网](https://visualenhancer.merserk.com) · 个人维护
 
 **ComfyUI 自定义节点：接入 Visual Enhancer 做图像视频增强**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Merserk/ComfyUI-Visual-Enhancer 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-09"]
+    title "Merserk/ComfyUI-Visual-Enhancer 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-09 5（+2）
+2026-11-26 3 → 2026-12-10 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # banbanzhige/zeqi
 
-⭐ 34 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
+⭐ 231 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
 
 **面向求职者的本地招聘信息聚合与 AI 求职决策工作台**
 
@@ -41,6 +41,18 @@ Tauri + Spring Boot 构建的 Windows 桌面应用：只读采集聚合 Boss 直
 > L63: 纯聊天 AI 像一位聪明但两手空空的顾问——你得自己跑腿找岗位、复制粘贴、记笔记，聊完关掉窗口它就忘了。择栖做的不是“再套一个聊天框”，而是**给 AI 配齐真实数据、工具、标尺与长期记忆的本地工作台（AI Harness）**：
 > L137: 不用学写 Prompt、不用来回复制粘贴 JD。接上 **DeepSeek、通义千问、智谱 GLM、Kimi / Moonshot、OpenAI 或本地 Ollama**，全套专业顾问流程点一下就能跑通：
 > L165: 1. 前往 Releases 发布页 下载 Windows 全内置便携包 **`ZeQi-Portable-Full-*.zip`**（内置 Java、Node.js 与开源 Chromium）。桌面窗口依赖 Windows 1
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "banbanzhige/zeqi 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 15 --> 250
+    line [34, 231]
+```
+
+2026-12-09 34 → 2026-12-10 231（+197）
 
 
 ---

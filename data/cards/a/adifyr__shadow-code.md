@@ -44,13 +44,13 @@ Shadow Code 是一个免费开源的 VS Code 与 Cursor 扩展，实现所谓 Sh
 
 ```mermaid
 xychart-beta
-    title "adifyr/shadow-code 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    title "adifyr/shadow-code 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-09", "2026-12-10"]
     y-axis "stars" 79 --> 82
-    line [81, 80, 81]
+    line [81, 80, 81, 81]
 ```
 
-2026-11-10 81 → 2026-12-09 81（+0）
+2026-11-11 81 → 2026-12-10 81（+0）
 
 
 ---

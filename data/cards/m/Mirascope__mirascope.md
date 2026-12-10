@@ -1,6 +1,6 @@
 # Mirascope/mirascope
 
-⭐ 1,539 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Mirascope/mirascope) · [官网](https://mirascope.com) · 组织维护
+⭐ 1,540 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Mirascope/mirascope) · [官网](https://mirascope.com) · 组织维护
 
 **统一接口调用任意前沿 LLM 的 Python/TypeScript 库**
 
@@ -45,12 +45,12 @@ Mirascope 是一个 Python 与 TypeScript 双实现的 LLM 接入库，提供统
 ```mermaid
 xychart-beta
     title "Mirascope/mirascope 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1533 --> 1540
-    line [1535, 1534, 1535, 1536, 1537, 1538, 1539, 1539]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 1533 --> 1541
+    line [1535, 1534, 1535, 1536, 1537, 1538, 1539, 1540]
 ```
 
-2026-11-10 1,535 → 2026-12-09 1,539（+4）
+2026-11-11 1,535 → 2026-12-10 1,540（+5）
 
 
 ---

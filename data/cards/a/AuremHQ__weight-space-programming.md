@@ -1,6 +1,6 @@
 # AuremHQ/weight-space-programming
 
-⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AuremHQ/weight-space-programming) · [官网](https://auremhq.github.io/weight-space-programming/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AuremHQ/weight-space-programming) · [官网](https://auremhq.github.io/weight-space-programming/) · 组织维护
 
 **小型开源权重模型的权重直编修复工具，含评估门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AuremHQ/weight-space-programming 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 24
-    line [16, 18, 19, 21, 22, 23, 23]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 15 --> 25
+    line [16, 18, 19, 21, 22, 23, 24]
 ```
 
-2026-11-10 16 → 2026-12-09 23（+7）
+2026-11-11 16 → 2026-12-10 24（+8）
 
 
 ---

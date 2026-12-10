@@ -1,6 +1,6 @@
 # sunblaze-ucb/FedAgent
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/sunblaze-ucb/FedAgent) · [官网](https://fed-agent.github.io) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/sunblaze-ucb/FedAgent) · [官网](https://fed-agent.github.io) · 组织维护
 
 **面向研究者的 LLM agent 联邦强化学习训练库（verl 之上的轻量覆盖层）**
 
@@ -46,12 +46,12 @@ FedAgent 是用于 LLM agent 联邦强化学习训练的 Python 库：在 verl 0
 ```mermaid
 xychart-beta
     title "sunblaze-ucb/FedAgent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 24（+3）
 
 
 ---

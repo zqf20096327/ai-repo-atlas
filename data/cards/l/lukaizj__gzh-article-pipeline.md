@@ -1,6 +1,6 @@
 # lukaizj/gzh-article-pipeline
 
-⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
 
 **公众号创作发布 AI 流水线：选题、写稿、配图、质检、推草稿与复盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lukaizj/gzh-article-pipeline 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 18 --> 60
-    line [21, 27, 29, 31, 36, 41, 50, 52, 57]
+    title "lukaizj/gzh-article-pipeline 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 71
+    line [21, 27, 29, 31, 36, 41, 50, 52, 57, 67]
 ```
 
-2026-11-26 21 → 2026-12-09 57（+36）
+2026-11-26 21 → 2026-12-10 67（+46）
 
 
 ---

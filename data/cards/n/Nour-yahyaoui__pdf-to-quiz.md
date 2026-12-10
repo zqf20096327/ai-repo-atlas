@@ -1,6 +1,6 @@
 # Nour-yahyaoui/pdf-to-quiz
 
-⭐ 3 · TypeScript · 推送 2026-10-25 · [GitHub](https://github.com/Nour-yahyaoui/pdf-to-quiz) · [官网](https://pdf-to-quiz-neon.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 PDF 一键转成 AI 生成的选择题测验的 Web 应用**
 

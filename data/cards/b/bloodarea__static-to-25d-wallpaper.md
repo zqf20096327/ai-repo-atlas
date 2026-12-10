@@ -40,6 +40,18 @@
 > L3: 将静态二次元插画转化为**高帧率（60fps）、无缝循环、硬解兼容的 16:9 多档 MP4 动态壁纸**（4K / 2K / 1080p）的自动化 Agent Skill 与脚本工具集。
 > L7: - **定位**：一套面向 AI Agent Harness 与本地 ComfyUI 工作流的端到端动态壁纸生成技能。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bloodarea/static-to-25d-wallpaper 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `29b66d235ad6` · [字段定义](../../DATASET.md)*

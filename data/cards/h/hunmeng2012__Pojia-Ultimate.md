@@ -1,6 +1,6 @@
 # hunmeng2012/Pojia-Ultimate
 
-⭐ 6 · PowerShell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hunmeng2012/Pojia-Ultimate) · [官网](https://www.hunmeng.icu/) · 个人维护 · 中文 README
+⭐ 8 · PowerShell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hunmeng2012/Pojia-Ultimate) · [官网](https://www.hunmeng.icu/) · 个人维护 · 中文 README
 
 **国产无审查大模型 API 中转服务，OpenAI 兼容接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hunmeng2012/Pojia-Ultimate 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    title "hunmeng2012/Pojia-Ultimate 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 8]
 ```
 
-2026-11-16 3 → 2026-12-09 6（+3）
+2026-11-16 3 → 2026-12-10 8（+5）
 
 
 ---

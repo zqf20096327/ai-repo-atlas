@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Fraud-Detection-SQL-Unsupervised
 
-⭐ 30 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/Fraud-Detection-SQL-Unsupervised) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/Fraud-Detection-SQL-Unsupervised) · 个人维护
 
 **SQL 特征工程 + Isolation Forest 的交易异常排序演示项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Fraud-Detection-SQL-Unsupervised 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 29（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/dex-mimic-anything
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lucidrains/dex-mimic-anything) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lucidrains/dex-mimic-anything) · 个人维护
 
 **DexMimicAnyone 论文的非官方实现（WIP）：从人类示范学习手内操作技能**
 
@@ -42,13 +42,13 @@ lucidrains 发布的 DexMimicAnything 论文代码实现仓库，论文出自 Wu
 
 ```mermaid
 xychart-beta
-    title "lucidrains/dex-mimic-anything 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "lucidrains/dex-mimic-anything 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-05 3 → 2026-12-09 4（+1）
+2026-12-05 3 → 2026-12-10 5（+2）
 
 
 ---

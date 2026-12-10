@@ -1,6 +1,6 @@
 # jitOffice/MedDoc
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jitOffice/MedDoc) · [官网](https://med.jitword.com) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jitOffice/MedDoc) · [官网](https://med.jitword.com) · 组织维护 · 中文 README
 
 **面向医疗机构的协同档案系统，含质控与AI证据问答**
 
@@ -41,6 +41,18 @@
 > L26: **MedDoc AI** 是一个面向医疗业务场景的智能医疗档案协同系统。项目以医疗档案和临床文书为核心，将文书编辑、多人协作、版本管理、审核归档、医疗质量控制、患者档案、医学知识检索与 AI 问答整合到统一平台。
 > L86: ### 4. AI 医学知识问答与文书辅助
 > L94: **轻量检索架构：** 使用 SQLite FTS5 全文检索、结构化条件过滤与现有排序机制；当前实现不依赖 Embedding 模型或向量数据库，也不引入 Redis、Kafka 等消息队列作为 AI 检索前置依赖。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jitOffice/MedDoc 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
+```
+
+2026-12-09 5 → 2026-12-10 11（+6）
 
 
 ---

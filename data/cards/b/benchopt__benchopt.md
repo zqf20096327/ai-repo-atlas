@@ -1,6 +1,6 @@
 # benchopt/benchopt
 
-⭐ 365 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
+⭐ 369 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
 
 **可复现 ML/优化方法基准测试框架：同数据同指标公平比较**
 
@@ -45,13 +45,13 @@ Python 编写的基准测试框架，将数据、指标与方法组织成 benchm
 
 ```mermaid
 xychart-beta
-    title "benchopt/benchopt 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 358 --> 366
-    line [359, 360, 359, 360, 361, 363, 364, 365, 365]
+    title "benchopt/benchopt 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 358 --> 370
+    line [360, 359, 360, 361, 363, 364, 365, 369]
 ```
 
-2026-11-10 359 → 2026-12-09 365（+6）
+2026-11-11 360 → 2026-12-10 369（+9）
 
 
 ---

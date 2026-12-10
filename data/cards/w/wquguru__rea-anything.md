@@ -1,6 +1,6 @@
 # wquguru/rea-anything
 
-⭐ 56 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wquguru/rea-anything) · [官网](https://rea.wqu.guru) · 个人维护 · 中文 README
+⭐ 57 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wquguru/rea-anything) · [官网](https://rea.wqu.guru) · 个人维护 · 中文 README
 
 **上传应用的静态逆向分析平台，产出带出处的架构与权限图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wquguru/rea-anything 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 50 --> 57
-    line [51, 55, 56, 56]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 50 --> 58
+    line [51, 55, 56, 57]
 ```
 
-2026-12-03 51 → 2026-12-09 56（+5）
+2026-12-03 51 → 2026-12-10 57（+6）
 
 
 ---

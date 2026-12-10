@@ -1,6 +1,6 @@
 # claroshq/claros
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
 
 **自托管的 SaaS 生命周期邮件引擎，AI 起草人工审批**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "claroshq/claros 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-12-02 49 → 2026-12-09 50（+1）
+2026-12-02 49 → 2026-12-10 50（+1）
 
 
 ---

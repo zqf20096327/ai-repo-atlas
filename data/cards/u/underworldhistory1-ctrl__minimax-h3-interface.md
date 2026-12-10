@@ -1,6 +1,6 @@
 # underworldhistory1-ctrl/minimax-h3-interface
 
-⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/underworldhistory1-ctrl/minimax-h3-interface) · [官网](https://underworldhistory1-ctrl.github.io/minimax-h3-interface/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/underworldhistory1-ctrl/minimax-h3-interface) · [官网](https://underworldhistory1-ctrl.github.io/minimax-h3-interface/) · 个人维护
 
 **自托管 ComfyUI 工作台：生成 MiniMax H3 带音频视频与 Qwen 图像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "underworldhistory1-ctrl/minimax-h3-interface 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 33 --> 40
-    line [34, 35, 36, 37, 38, 39, 39]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 33 --> 41
+    line [34, 35, 36, 37, 38, 39, 40]
 ```
 
-2026-11-10 34 → 2026-12-09 39（+5）
+2026-11-11 34 → 2026-12-10 40（+6）
 
 
 ---

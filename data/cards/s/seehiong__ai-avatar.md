@@ -1,6 +1,6 @@
 # seehiong/ai-avatar
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/seehiong/ai-avatar) · [官网](https://seehiong.github.io/ai-avatar/) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/seehiong/ai-avatar) · [官网](https://seehiong.github.io/ai-avatar/) · 个人维护
 
 **基于简历与职位描述的本地实时 3D 头像 AI 模拟面试官**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/ai-avatar 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 8]
 ```
 
-2026-11-22 3 → 2026-12-09 6（+3）
+2026-11-22 3 → 2026-12-10 8（+5）
 
 
 ---

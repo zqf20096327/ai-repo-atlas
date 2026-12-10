@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/ScholarCopilot
 
-⭐ 253 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot) · [官网](https://arxiv.org/abs/2504.00824) · 组织维护
+⭐ 253 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot) · [官网](https://arxiv.org/abs/2504.00824) · 组织维护
 
 **面向学术写作的 AI 助手：文本补全与引文推荐（COLM 2025）**
 
@@ -45,12 +45,12 @@ TIGER-Lab 开发的学术写作助手，基于统一模型架构将检索与生�
 ```mermaid
 xychart-beta
     title "TIGER-AI-Lab/ScholarCopilot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 252 --> 254
     line [253, 253]
 ```
 
-2026-11-10 253 → 2026-12-09 253（+0）
+2026-11-11 253 → 2026-12-10 253（+0）
 
 
 ---

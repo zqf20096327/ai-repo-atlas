@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **开源命令行编码代理框架，支持多提供商与 IDE 集成**
 
@@ -47,12 +47,12 @@ AAR 是一个 provider 无关的 agent 框架，含精简核心循环、类型�
 ```mermaid
 xychart-beta
     title "fischerf/aar 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 34 --> 38
     line [35, 37, 37]
 ```
 
-2026-11-10 35 → 2026-12-09 37（+2）
+2026-11-11 35 → 2026-12-10 37（+2）
 
 
 ---

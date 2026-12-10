@@ -1,6 +1,6 @@
 # jluocsa/azure-ai-playbooks
 
-⭐ 5 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jluocsa/azure-ai-playbooks) · [官网](https://jluocsa.github.io/azure-ai-playbooks/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jluocsa/azure-ai-playbooks) · [官网](https://jluocsa.github.io/azure-ai-playbooks/) · 个人维护
 
 **面向企业的 Azure OpenAI 架构手册与 PTU/缓存调优工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jluocsa/azure-ai-playbooks 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-07 5 → 2026-12-09 5（+0）
+2026-12-07 5 → 2026-12-10 5（+0）
 
 
 ---

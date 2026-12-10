@@ -1,6 +1,6 @@
 # kdd0419/work-manualizer
 
-⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kdd0419/work-manualizer) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kdd0419/work-manualizer) · 个人维护
 
 **录制业务操作，AI 生成操作手册与可重放宏**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kdd0419/work-manualizer 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 2 --> 35
+    line [4, 33]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 33（+29）
 
 
 ---

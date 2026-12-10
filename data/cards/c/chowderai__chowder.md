@@ -1,6 +1,6 @@
 # chowderai/chowder
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
 
 **面向多模态数据分析的 AI 原生 SQL 引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chowderai/chowder 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 6 --> 33
-    line [8, 24, 25, 26, 31]
+    title "chowderai/chowder 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 45
+    line [8, 24, 25, 26, 31, 42]
 ```
 
-2026-12-04 8 → 2026-12-09 31（+23）
+2026-12-04 8 → 2026-12-10 42（+34）
 
 
 ---

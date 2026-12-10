@@ -1,6 +1,6 @@
 # pnnl/neuromancer
 
-⭐ 1,401 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
+⭐ 1,403 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
 
 **面向科研的参数化约束优化与物理信息控制 PyTorch 库**
 
@@ -46,12 +46,12 @@ NeuroMANCER 是基于 PyTorch 的可微分编程库，用于求解参数化约�
 ```mermaid
 xychart-beta
     title "pnnl/neuromancer 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 1398 --> 1402
-    line [1399, 1400, 1401, 1399, 1400, 1401, 1401]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 1398 --> 1404
+    line [1399, 1400, 1401, 1399, 1400, 1401, 1403]
 ```
 
-2026-11-10 1,399 → 2026-12-09 1,401（+2）
+2026-11-11 1,399 → 2026-12-10 1,403（+4）
 
 
 ---

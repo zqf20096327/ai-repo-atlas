@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "dangiwritecode/Jackass-Interview-Questions 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "dangiwritecode/Jackass-Interview-Questions 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-10 5 → 2026-12-09 8（+3）
+2026-11-11 6 → 2026-12-10 8（+2）
 
 
 ---

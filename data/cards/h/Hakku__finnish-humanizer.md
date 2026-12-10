@@ -1,6 +1,6 @@
 # Hakku/finnish-humanizer
 
-⭐ 24 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Hakku/finnish-humanizer) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Hakku/finnish-humanizer) · 个人维护
 
 **去除芬兰语 AI 文本痕迹的技能包：27 个模式改写为自然文风**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hakku/finnish-humanizer 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-10 21 → 2026-12-09 24（+3）
+2026-11-11 21 → 2026-12-10 25（+4）
 
 
 ---

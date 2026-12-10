@@ -1,6 +1,6 @@
 # firish/claude_code_vs
 
-⭐ 111 · C# · MIT · 推送 2026-11-04 · [GitHub](https://github.com/firish/claude_code_vs) · [官网](https://marketplace.visualstudio.com/items?itemName=firish.bridgev1) · 个人维护 · 中文 README
+⭐ 112 · C# · MIT · 推送 2026-11-04 · [GitHub](https://github.com/firish/claude_code_vs) · [官网](https://marketplace.visualstudio.com/items?itemName=firish.bridgev1) · 个人维护 · 中文 README
 
 **把 Claude Code CLI 接入 Visual Studio 2026 的 IDE 集成扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "firish/claude_code_vs 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 105 --> 112
-    line [106, 107, 108, 109, 110, 111, 111]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 105 --> 113
+    line [106, 107, 108, 109, 110, 111, 112]
 ```
 
-2026-11-10 106 → 2026-12-09 111（+5）
+2026-11-11 106 → 2026-12-10 112（+6）
 
 
 ---

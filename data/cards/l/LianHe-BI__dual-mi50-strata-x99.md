@@ -1,6 +1,6 @@
 # LianHe-BI/dual-mi50-strata-x99
 
-⭐ 9 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LianHe-BI/dual-mi50-strata-x99) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **双路 MI50 + X99 约¥2800 本地推理整机复现包与部署指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

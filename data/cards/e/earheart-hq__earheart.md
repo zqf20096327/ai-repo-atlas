@@ -1,6 +1,6 @@
 # earheart-hq/earheart
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 组织维护
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 组织维护
 
 **给编程 agent 的本地语音听写工具：热键说话直接粘贴**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "earheart-hq/earheart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-10"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-09 35（+1）
+2026-11-30 34 → 2026-12-10 35（+1）
 
 
 ---

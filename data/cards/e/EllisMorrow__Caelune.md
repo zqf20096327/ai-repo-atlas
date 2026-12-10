@@ -1,6 +1,6 @@
 # EllisMorrow/Caelune
 
-⭐ 44 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EllisMorrow/Caelune) · [官网](https://ellismorrow.github.io/Caelune/) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/EllisMorrow/Caelune) · [官网](https://ellismorrow.github.io/Caelune/) · 个人维护 · 中文 README
 
 **本地优先的私人知识检索 Windows 桌面应用与只读 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EllisMorrow/Caelune 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-10 44 → 2026-12-09 44（+0）
+2026-11-11 44 → 2026-12-10 44（+0）
 
 
 ---

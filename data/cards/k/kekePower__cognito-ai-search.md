@@ -1,6 +1,6 @@
 # kekePower/cognito-ai-search
 
-⭐ 284 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kekePower/cognito-ai-search) · [官网](https://blog.kekepower.com/blog/2025/may/30/new_release_-_cognito_ai_search_120.html) · 个人维护
+⭐ 284 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kekePower/cognito-ai-search) · [官网](https://blog.kekepower.com/blog/2025/may/30/new_release_-_cognito_ai_search_120.html) · 个人维护
 
 **自托管的隐私 AI 搜索页：本地 LLM 生成答案+SearXNG 搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kekePower/cognito-ai-search 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 282 --> 285
     line [283, 284, 284]
 ```
 
-2026-11-10 283 → 2026-12-09 284（+1）
+2026-11-11 283 → 2026-12-10 284（+1）
 
 
 ---

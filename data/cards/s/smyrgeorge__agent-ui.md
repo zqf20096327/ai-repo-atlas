@@ -1,6 +1,6 @@
 # smyrgeorge/agent-ui
 
-⭐ 23 · Emacs Lisp · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
+⭐ 25 · Emacs Lisp · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
 
 **让 Emacs 里的编码 agent 以画布展示工作进度的包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "smyrgeorge/agent-ui 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 1 --> 25
-    line [3, 4, 5, 6, 7, 10, 19, 23]
+    title "smyrgeorge/agent-ui 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 27
+    line [3, 4, 5, 6, 7, 10, 19, 23, 25]
 ```
 
-2026-11-28 3 → 2026-12-09 23（+20）
+2026-11-28 3 → 2026-12-10 25（+22）
 
 
 ---

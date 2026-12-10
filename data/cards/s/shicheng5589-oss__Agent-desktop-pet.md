@@ -1,6 +1,6 @@
 # shicheng5589-oss/Agent-desktop-pet
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/shicheng5589-oss/Agent-desktop-pet) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/shicheng5589-oss/Agent-desktop-pet) · 个人维护 · 中文 README
 
 **跟随 12 个 AI Agent 实时状态换表情的 Windows Live2D 桌宠**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shicheng5589-oss/Agent-desktop-pet 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-10 30 → 2026-12-09 32（+2）
+2026-11-11 30 → 2026-12-10 33（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # nikuscs/orbs
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikuscs/orbs) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikuscs/orbs) · 个人维护
 
 **本地守护进程托管个人 AI 机器人，web/iOS/macOS 端对话**
 
@@ -46,12 +46,12 @@ Orbs 在用户自己的 Mac 上运行一个守护进程，每个机器人是一�
 ```mermaid
 xychart-beta
     title "nikuscs/orbs 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 54 --> 59
-    line [55, 56, 57, 58, 58]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 54 --> 60
+    line [55, 56, 57, 58, 59]
 ```
 
-2026-11-10 55 → 2026-12-09 58（+3）
+2026-11-11 55 → 2026-12-10 59（+4）
 
 
 ---

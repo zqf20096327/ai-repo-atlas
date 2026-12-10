@@ -1,6 +1,6 @@
 # SnapdragonGameStudios/adreno-neural-fusion
 
-⭐ 46 · C · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/SnapdragonGameStudios/adreno-neural-fusion) · [官网](https://www.qualcomm.com/developer/snapdragon-game-toolkit) · 组织维护
+⭐ 47 · C · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/SnapdragonGameStudios/adreno-neural-fusion) · [官网](https://www.qualcomm.com/developer/snapdragon-game-toolkit) · 组织维护
 
 **高通面向移动游戏的神经渲染 SDK：超分与帧生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SnapdragonGameStudios/adreno-neural-fusion 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 39 --> 47
-    line [40, 41, 42, 43, 44, 46, 46]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 39 --> 48
+    line [40, 41, 42, 43, 44, 46, 47]
 ```
 
-2026-11-10 40 → 2026-12-09 46（+6）
+2026-11-11 40 → 2026-12-10 47（+7）
 
 
 ---

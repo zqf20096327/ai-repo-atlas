@@ -1,6 +1,6 @@
 # hirotomasato/omnirushapi
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/hirotomasato/omnirushapi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 LLM 网关：多上游账号聚合为单一端点，轮询故障转移**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gruai/koifish
 
-⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gruai/koifish) · 个人维护 · 中文 README
+⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gruai/koifish) · 个人维护 · 中文 README
 
 **C++/CUDA 实现的稀疏量化 LLM 训练与推理框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gruai/koifish 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 29（+0）
 
 
 ---

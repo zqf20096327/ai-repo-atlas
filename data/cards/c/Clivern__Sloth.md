@@ -1,6 +1,6 @@
 # Clivern/Sloth
 
-⭐ 203 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Clivern/Sloth) · [官网](https://sloth.clivern.com) · 个人维护
+⭐ 203 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Clivern/Sloth) · [官网](https://sloth.clivern.com) · 个人维护
 
 **面向 AI 代理、API 与 MCP 服务器的多租户网关**
 
@@ -42,13 +42,13 @@ Sloth 是一个多租户网关与服务发现注册表，统一管理 AI 代理�
 
 ```mermaid
 xychart-beta
-    title "Clivern/Sloth 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
+    title "Clivern/Sloth 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 198 --> 204
-    line [199, 200, 203]
+    line [199, 200, 203, 203]
 ```
 
-2026-11-10 199 → 2026-12-09 203（+4）
+2026-11-11 199 → 2026-12-10 203（+4）
 
 
 ---

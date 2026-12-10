@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "carbon-design-system/Carbon-Monitor 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "carbon-design-system/Carbon-Monitor 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-10 33 → 2026-12-09 35（+2）
+2026-11-11 34 → 2026-12-10 35（+1）
 
 
 ---

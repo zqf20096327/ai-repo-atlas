@@ -1,6 +1,6 @@
 # askads/mcp-vk-ads
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/askads/mcp-vk-ads) · [官网](https://www.npmjs.com/package/mcp-vk-ads) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/askads/mcp-vk-ads) · [官网](https://www.npmjs.com/package/mcp-vk-ads) · 组织维护
 
 **把 VK Ads 广告账户接入 AI 应用的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "askads/mcp-vk-ads 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 11 --> 18
     line [12, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-10 12 → 2026-12-09 17（+5）
+2026-11-11 12 → 2026-12-10 17（+5）
 
 
 ---

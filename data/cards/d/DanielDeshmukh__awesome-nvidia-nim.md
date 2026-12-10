@@ -1,6 +1,6 @@
 # DanielDeshmukh/awesome-nvidia-nim
 
-⭐ 11 · CC0-1.0 · 推送 2026-07-22 · [GitHub](https://github.com/DanielDeshmukh/awesome-nvidia-nim) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-07-22 · [GitHub](https://github.com/DanielDeshmukh/awesome-nvidia-nim) · 个人维护
 
 **为用 NVIDIA NIM 构建推理应用的开发者聚合资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DanielDeshmukh/awesome-nvidia-nim 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # paolobietolini/gtm-mcp-server
 
-⭐ 195 · Go · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/paolobietolini/gtm-mcp-server) · 个人维护
+⭐ 196 · Go · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/paolobietolini/gtm-mcp-server) · 个人维护
 
 **将 LLM/MCP 客户端接入 Google Tag Manager API 的管理服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paolobietolini/gtm-mcp-server 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 186 --> 196
-    line [187, 188, 189, 190, 191, 192, 193, 194, 195, 195]
+    title "paolobietolini/gtm-mcp-server 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 187 --> 197
+    line [188, 189, 190, 191, 192, 193, 194, 195, 196]
 ```
 
-2026-11-10 187 → 2026-12-09 195（+8）
+2026-11-11 188 → 2026-12-10 196（+8）
 
 
 ---

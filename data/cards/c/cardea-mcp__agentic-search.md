@@ -1,6 +1,6 @@
 # cardea-mcp/agentic-search
 
-⭐ 10 · Rust · 推送 2025-12-16 · [GitHub](https://github.com/cardea-mcp/agentic-search) · [官网](https://cardea.cc/) · 组织维护
+⭐ 11 · Rust · 推送 2025-12-16 · [GitHub](https://github.com/cardea-mcp/agentic-search) · [官网](https://cardea.cc/) · 组织维护
 
 **MCP 服务器：为 agent 提供向量与全文搜索能力**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cardea-mcp/agentic-search 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

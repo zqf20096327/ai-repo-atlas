@@ -1,6 +1,6 @@
 # smaramwbc/statewave-personal-assistant
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/smaramwbc/statewave-personal-assistant) · [官网](https://statewave.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/smaramwbc/statewave-personal-assistant) · [官网](https://statewave.ai) · 组织维护
 
 **Statewave 记忆集成的 FastAPI 参考应用：跨会话持久记忆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "smaramwbc/statewave-personal-assistant 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "smaramwbc/statewave-personal-assistant 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 23 --> 29
-    line [26, 27, 28, 27, 26, 25, 24, 24]
+    line [27, 28, 27, 26, 25, 24, 25]
 ```
 
-2026-11-10 26 → 2026-12-09 24（-2）
+2026-11-11 27 → 2026-12-10 25（-2）
 
 
 ---

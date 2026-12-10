@@ -1,6 +1,6 @@
 # MaTouNB/JobPilot
 
-⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MaTouNB/JobPilot) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MaTouNB/JobPilot) · 个人维护 · 中文 README
 
 **给求职者的 BOSS 直聘自动化引擎，AI 只起草不乱发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaTouNB/JobPilot 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 27 --> 37
     line [28, 36, 36]
 ```
 
-2026-12-04 28 → 2026-12-09 36（+8）
+2026-12-04 28 → 2026-12-10 36（+8）
 
 
 ---

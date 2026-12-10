@@ -1,6 +1,6 @@
 # lotar/inkling-2-mini-rtx
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lotar/inkling-2-mini-rtx) · 个人维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lotar/inkling-2-mini-rtx) · 个人维护
 
 **在单张 RTX 5090/PRO 6000 上本地运行 Inkling-2-Mini 的完整推理配方**
 
@@ -40,6 +40,18 @@
 
 > L5: `inkling-2-mini-rtx` is a complete open-source inference recipe combining custom **TensorFold `v6h`** CUDA/Zig engin
 > L27: - **GPU:** NVIDIA Blackwell (`sm_120`) — **RTX 5090 (32 GB)** (64 GB+ system RAM recommended for 38 GiB pinned host
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lotar/inkling-2-mini-rtx 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 51 --> 64
+    line [52, 63]
+```
+
+2026-12-09 52 → 2026-12-10 63（+11）
 
 
 ---

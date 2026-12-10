@@ -1,6 +1,6 @@
 # langchain-ai/deep_research_from_scratch
 
-⭐ 815 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/langchain-ai/deep_research_from_scratch) · 组织维护
+⭐ 817 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/langchain-ai/deep_research_from_scratch) · 组织维护
 
 **从零构建深度研究 agent 的 LangGraph 教程（5 个 notebook）**
 
@@ -44,13 +44,13 @@ LangChain 官方团队的教学仓库，用 5 个递进式 Jupyter notebook 从�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/deep_research_from_scratch 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 808 --> 816
-    line [810, 809, 810, 811, 812, 813, 814, 815, 815]
+    title "langchain-ai/deep_research_from_scratch 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 808 --> 818
+    line [809, 810, 811, 812, 813, 814, 815, 817]
 ```
 
-2026-11-10 810 → 2026-12-09 815（+5）
+2026-11-11 809 → 2026-12-10 817（+8）
 
 
 ---

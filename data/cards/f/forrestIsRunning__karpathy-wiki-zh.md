@@ -1,6 +1,6 @@
 # forrestIsRunning/karpathy-wiki-zh
 
-⭐ 16 · 推送 2026-05-10 · [GitHub](https://github.com/forrestIsRunning/karpathy-wiki-zh) · [官网](https://github.com/forrestIsRunning/karpathy-wiki-zh) · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-05-10 · [GitHub](https://github.com/forrestIsRunning/karpathy-wiki-zh) · [官网](https://github.com/forrestIsRunning/karpathy-wiki-zh) · 个人维护 · 中文 README
 
 **Karpathy 全部公开内容的中文学习知识库（186 个文件）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "forrestIsRunning/karpathy-wiki-zh 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 17（+2）
 
 
 ---

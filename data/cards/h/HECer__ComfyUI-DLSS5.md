@@ -1,6 +1,6 @@
 # HECer/ComfyUI-DLSS5
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/HECer/ComfyUI-DLSS5) · [官网](https://registry.comfy.org/publishers/hecer/nodes/experimental-dlss-neural-rendering) · 个人维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/HECer/ComfyUI-DLSS5) · [官网](https://registry.comfy.org/publishers/hecer/nodes/experimental-dlss-neural-rendering) · 个人维护
 
 **Windows 版 ComfyUI 节点：NVIDIA DLSS 超分与实验性神经渲染**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HECer/ComfyUI-DLSS5 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37]
 ```
 
-2026-11-10 34 → 2026-12-09 36（+2）
+2026-11-11 34 → 2026-12-10 37（+3）
 
 
 ---

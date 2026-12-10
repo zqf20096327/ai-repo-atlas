@@ -1,6 +1,6 @@
 # ModelTC/LightCompress
 
-⭐ 756 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/ModelTC/LightCompress) · 组织维护 · 中文 README
+⭐ 757 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/ModelTC/LightCompress) · 组织维护 · 中文 README
 
 **压缩 LLM/VLM/视频生成模型的工具包，含量化、剪枝与 token 缩减算法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ModelTC/LightCompress 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 754 --> 757
-    line [756, 755, 756]
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 754 --> 758
+    line [755, 756, 757]
 ```
 
-2026-11-10 756 → 2026-12-09 756（+0）
+2026-11-11 755 → 2026-12-10 757（+2）
 
 
 ---

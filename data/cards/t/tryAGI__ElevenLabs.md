@@ -1,6 +1,6 @@
 # tryAGI/ElevenLabs
 
-⭐ 14 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tryAGI/ElevenLabs) · [官网](https://tryagi.github.io/ElevenLabs/) · 组织维护
+⭐ 14 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tryAGI/ElevenLabs) · [官网](https://tryagi.github.io/ElevenLabs/) · 组织维护
 
 **ElevenLabs API 的 .NET/C# SDK：语音生成与转录接入**
 
@@ -45,12 +45,12 @@ tryAGI 维护的 ElevenLabs 官方风格 .NET SDK，由 AutoSDK 从 OpenAPI 规�
 ```mermaid
 xychart-beta
     title "tryAGI/ElevenLabs 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

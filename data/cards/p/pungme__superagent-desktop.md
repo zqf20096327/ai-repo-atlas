@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
 
 **给 AI 编码 agent 的开源 Mac 桌面 GUI：浏览器/iOS 模拟器/多 agent 并行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pungme/superagent-desktop 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-10"]
     y-axis "stars" 35 --> 41
     line [36, 37, 38, 39, 40, 40]
 ```
 
-2026-11-10 36 → 2026-12-09 40（+4）
+2026-11-11 36 → 2026-12-10 40（+4）
 
 
 ---

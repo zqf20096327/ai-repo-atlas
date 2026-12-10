@@ -1,6 +1,6 @@
 # Nikhil-creat/agentshield-x
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Nikhil-creat/agentshield-x) · [官网](https://nikhil-creat.github.io/agentshield-x/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Nikhil-creat/agentshield-x) · [官网](https://nikhil-creat.github.io/agentshield-x/) · 个人维护
 
 **为 LLM/RAG/多 Agent 系统提供零信任安全与治理的防护层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/agentshield-x 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-09 4（+0）
+2026-12-03 4 → 2026-12-10 4（+0）
 
 
 ---

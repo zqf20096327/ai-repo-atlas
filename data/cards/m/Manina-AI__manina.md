@@ -1,6 +1,6 @@
 # Manina-AI/manina
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/llm?ref=github-manina) · 组织维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/llm?ref=github-manina) · 组织维护
 
 **终端操控真实手机执行任务的 agent CLI**
 
@@ -40,6 +40,18 @@ Manina 是一个命令行工具：用户在终端输入自然语言任务（如�
 > L5: **Use a real phone from your terminal.**
 > L77: Tasks run on Manina's own model, billed to your Manina account (prices). `manina auth` shows what is connected.
 > L97: manina skill install      # for Claude Code and Codex; `manina skill install claude` for one
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manina-AI/manina 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tteon/seocho
 
-⭐ 60 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
 
 **本体对齐的 agent 图记忆中间件：SDK+运行时+可复现实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tteon/seocho 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 58 --> 61
+    line [60, 59]
 ```
 
-2026-11-10 60 → 2026-12-09 60（+0）
+2026-11-11 60 → 2026-12-10 59（-1）
 
 
 ---

@@ -46,12 +46,12 @@ Uniqent 定义 .uniqent 开放捆绑包格式，把 agent 的 persona、MCP 栈�
 ```mermaid
 xychart-beta
     title "RiggdAI/uniqent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

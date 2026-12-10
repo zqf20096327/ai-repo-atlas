@@ -1,6 +1,6 @@
 # FareedKhan-dev/glm-5.2-in-c
 
-⭐ 82 · C · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/FareedKhan-dev/glm-5.2-in-c) · [官网](https://medium.com/@fareedkhandev/77a3df56e7b4) · 个人维护
+⭐ 83 · C · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/FareedKhan-dev/glm-5.2-in-c) · [官网](https://medium.com/@fareedkhandev/77a3df56e7b4) · 个人维护
 
 **纯 C 推理引擎：让 744B GLM-5.2 在消费级硬件上运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/glm-5.2-in-c 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 75 --> 83
-    line [76, 77, 78, 80, 81, 82, 82]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 75 --> 84
+    line [76, 77, 78, 80, 81, 82, 83]
 ```
 
-2026-11-10 76 → 2026-12-09 82（+6）
+2026-11-11 76 → 2026-12-10 83（+7）
 
 
 ---

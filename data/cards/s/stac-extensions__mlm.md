@@ -1,6 +1,6 @@
 # stac-extensions/mlm
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/stac-extensions/mlm) · [官网](https://stac-extensions.github.io/mlm/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/stac-extensions/mlm) · [官网](https://stac-extensions.github.io/mlm/) · 组织维护
 
 **为遥感 ML 模型提供 STAC 标准元数据扩展规范**
 
@@ -46,12 +46,12 @@ STAC 的机器学习模型（MLM）扩展规范，定义一组标准字段用于
 ```mermaid
 xychart-beta
     title "stac-extensions/mlm 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-12-10"]
     y-axis "stars" 70 --> 74
-    line [71, 72, 73, 73]
+    line [71, 72, 73, 72]
 ```
 
-2026-11-10 71 → 2026-12-09 73（+2）
+2026-11-11 71 → 2026-12-10 72（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L13: - **Fast local search**: Tantivy (BM25) full-text search engine
 > L15: - **Multiple registries**: Searches clawdhub, anthropic, openai, and jo skills
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jo-inc/safe-skill-search 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `07fc21eb4e1f` · [字段定义](../../DATASET.md)*

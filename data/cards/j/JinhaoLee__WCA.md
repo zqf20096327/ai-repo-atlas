@@ -1,6 +1,6 @@
 # JinhaoLee/WCA
 
-⭐ 19 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/JinhaoLee/WCA) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JinhaoLee/WCA) · 组织维护
 
 **ICML 2024 论文 WCA 官方代码：优化 VLM 相似度分数做零样本分类**
 
@@ -44,12 +44,12 @@ ICML 2024 论文 Visual-Text Cross Alignment 的官方实现。方法将输入�
 ```mermaid
 xychart-beta
     title "JinhaoLee/WCA 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Neizvestnyj/DockSight
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Neizvestnyj/DockSight) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Web 界面：结合 LLM 诊断 Docker 容器、Compose 与 Swarm 故障**
 
@@ -11,7 +11,7 @@ DockSight 提供运行在本地的 Web 界面，面向使用 Docker 的开发者
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

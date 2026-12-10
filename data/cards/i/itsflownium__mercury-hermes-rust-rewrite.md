@@ -1,6 +1,6 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 37 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
 
 **跨平台桌面 AI 助手的原生 Rust 重写版，含持久记忆**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsflownium/mercury-hermes-rust-rewrite 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 35 --> 38
-    line [36, 37]
+    title "itsflownium/mercury-hermes-rust-rewrite 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-12-06 36 → 2026-12-09 37（+1）
+2026-12-06 36 → 2026-12-10 38（+2）
 
 
 ---

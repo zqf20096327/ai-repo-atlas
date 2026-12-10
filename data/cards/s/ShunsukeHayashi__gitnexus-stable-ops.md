@@ -42,6 +42,18 @@
 > L60: ## How AI Agents Use This
 > L84: |`bin/gni`|Production CLI wrapper — readable output, cypher stderr capture, impact fallback|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShunsukeHayashi/gitnexus-stable-ops 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9f55338af878` · [字段定义](../../DATASET.md)*

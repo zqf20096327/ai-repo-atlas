@@ -1,6 +1,6 @@
 # AutomotiveAIChallenge/aichallenge-racingkart
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AutomotiveAIChallenge/aichallenge-racingkart) · [官网](https://aichallenge-board.jsae.or.jp/) · 组织维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/AutomotiveAIChallenge/aichallenge-racingkart) · [官网](https://aichallenge-board.jsae.or.jp/) · 组织维护
 
 **日本自动驾驶 AI 挑战赛（卡丁车）开发环境与脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AutomotiveAIChallenge/aichallenge-racingkart 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 57（+0）
 
 
 ---

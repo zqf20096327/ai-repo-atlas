@@ -1,6 +1,6 @@
 # kldhsh123/Afterglow
 
-⭐ 329 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kldhsh123/Afterglow) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
+⭐ 331 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kldhsh123/Afterglow) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
 
 **用真实聊天记录经 RAG 构建本地 AI 陪伴应用**
 
@@ -46,12 +46,12 @@ Afterglow 是一个本地托管的 AI 陪伴应用：从 QQ、微信、抖音、
 ```mermaid
 xychart-beta
     title "kldhsh123/Afterglow 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 326 --> 330
-    line [327, 328, 327, 329, 329]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 326 --> 332
+    line [327, 328, 327, 329, 331]
 ```
 
-2026-11-10 327 → 2026-12-09 329（+2）
+2026-11-11 327 → 2026-12-10 331（+4）
 
 
 ---

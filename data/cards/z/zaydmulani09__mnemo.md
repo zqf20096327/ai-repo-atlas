@@ -40,6 +40,18 @@
 > L3: mnemo is a local memory server for LLM apps: send it text, it pulls out people, tools, places and how they relate us
 > L65: Providers: Ollama, OpenAI, Anthropic, or any OpenAI-compatible URL (`MNEMO_LLM_PROVIDER` = `ollama`, `openai`, `ant
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zaydmulani09/mnemo 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 238 --> 240
+    line [239, 239]
+```
+
+2026-12-09 239 → 2026-12-10 239（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c615857fea57` · [字段定义](../../DATASET.md)*

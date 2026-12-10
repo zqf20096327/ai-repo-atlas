@@ -1,6 +1,6 @@
 # healthchainai/HealthChain
 
-⭐ 232 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/healthchainai/HealthChain) · [官网](https://healthchainai.github.io/HealthChain/) · 组织维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/healthchainai/HealthChain) · [官网](https://healthchainai.github.io/HealthChain/) · 组织维护
 
 **面向医疗 AI 的 Python SDK：连接真实 FHIR API 并构建校验 FHIR 输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "healthchainai/HealthChain 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 230 --> 233
-    line [231, 232, 232]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 230 --> 235
+    line [231, 232, 234]
 ```
 
-2026-11-10 231 → 2026-12-09 232（+1）
+2026-11-11 231 → 2026-12-10 234（+3）
 
 
 ---

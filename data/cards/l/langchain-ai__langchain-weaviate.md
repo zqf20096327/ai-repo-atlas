@@ -1,6 +1,6 @@
 # langchain-ai/langchain-weaviate
 
-⭐ 70 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langchain-weaviate) · [官网](https://docs.langchain.com/oss/python/integrations/providers/weaviate) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langchain-ai/langchain-weaviate) · [官网](https://docs.langchain.com/oss/python/integrations/providers/weaviate) · 组织维护
 
 **LangChain 与 Weaviate 向量数据库的集成接口包**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-weaviate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-10 70 → 2026-12-09 70（+0）
+2026-11-11 70 → 2026-12-10 70（+0）
 
 
 ---

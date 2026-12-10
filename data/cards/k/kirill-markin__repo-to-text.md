@@ -1,6 +1,6 @@
 # kirill-markin/repo-to-text
 
-⭐ 209 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kirill-markin/repo-to-text) · [官网](https://pypi.org/project/repo-to-text/) · 个人维护
+⭐ 210 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kirill-markin/repo-to-text) · [官网](https://pypi.org/project/repo-to-text/) · 个人维护
 
 **把代码仓库结构转成单个文本文件，便于与 LLM 讨论**
 
@@ -45,12 +45,12 @@ repo-to-text 是一个 Python 命令行工具，将目录结构与文件内容�
 ```mermaid
 xychart-beta
     title "kirill-markin/repo-to-text 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-12-10"]
     y-axis "stars" 208 --> 213
-    line [212, 210, 209, 209]
+    line [212, 210, 209, 210]
 ```
 
-2026-11-10 212 → 2026-12-09 209（-3）
+2026-11-11 212 → 2026-12-10 210（-2）
 
 
 ---

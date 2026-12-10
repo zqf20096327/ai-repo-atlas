@@ -1,6 +1,6 @@
 # Faixiang/Moodle-MCP
 
-⭐ 210 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护
+⭐ 210 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护
 
 **给 MCP 客户端接入 Moodle 课程/作业/截止日期的只读 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Faixiang/Moodle-MCP 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-12-07", "2026-12-10"]
     y-axis "stars" 204 --> 211
     line [205, 206, 208, 209, 210, 210]
 ```
 
-2026-11-10 205 → 2026-12-09 210（+5）
+2026-11-11 205 → 2026-12-10 210（+5）
 
 
 ---

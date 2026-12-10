@@ -1,6 +1,6 @@
 # lifeidle/qwen4-flash-next-forecast
 
-⭐ 41 · Python · 推送 2026-12-07 · [GitHub](https://github.com/lifeidle/qwen4-flash-next-forecast) · [官网](https://lifeidle.github.io/qwen4-flash-next-forecast/) · 个人维护 · 中文 README
+⭐ 42 · Python · 推送 2026-12-07 · [GitHub](https://github.com/lifeidle/qwen4-flash-next-forecast) · [官网](https://lifeidle.github.io/qwen4-flash-next-forecast/) · 个人维护 · 中文 README
 
 **追踪 Qwen4 Flash 发布线索与本地部署实测的信息账本**
 
@@ -40,6 +40,18 @@
 > L3: > 追踪 **Qwen4 Flash**（Qwen3.8-Flash-Next 的正代后继）的最新公开线索与预期表现 · 权重 / API 上线后切换为实测
 > L33: 🟢 上代规格来自 Qwen 官方博客；🟡 架构预期来自「Flash-Next 是 Qwen4 架构预览」这一官方定位与已发布型号；⚫ 参数 / 激活量 / 价格 / 日期目前**官方完全空白**，本仓库不做数字猜测。
 > L84: > **免责声明**：聚合公开信息，不对未发布型号做确定性承诺。所有「预期」均标注证据等级；官方发布前请勿据此采购硬件。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/qwen4-flash-next-forecast 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
+```
+
+2026-12-09 41 → 2026-12-10 42（+1）
 
 
 ---

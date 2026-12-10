@@ -1,6 +1,6 @@
 # turboderp-org/exllamav3
 
-⭐ 1,945 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
+⭐ 1,957 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
 
 **消费级 GPU 本地运行 LLM 的量化推理库**
 
@@ -40,6 +40,18 @@
 > L5: ExLlamaV3 is an inference library for running local LLMs on modern consumer GPUs (NVIDIA with CUDA, AMD with ROCm), 
 > L7: - **Quantization** - EXL3, based on QTIP, plus 2–8 bit cache quantization.
 > L10: - **Generation** - Continuous, dynamic batching, speculative decoding, multimodal support.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "turboderp-org/exllamav3 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 1944 --> 1958
+    line [1945, 1957]
+```
+
+2026-12-09 1,945 → 2026-12-10 1,957（+12）
 
 
 ---

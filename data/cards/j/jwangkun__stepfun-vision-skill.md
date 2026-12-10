@@ -1,6 +1,6 @@
 # jwangkun/stepfun-vision-skill
 
-⭐ 16 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/jwangkun/stepfun-vision-skill) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/jwangkun/stepfun-vision-skill) · 个人维护 · 中文 README
 
 **给 Codex 里的纯文本模型外挂看图能力的 Skill**
 
@@ -45,12 +45,12 @@ Codex Skill 脚本：当主模型（如 DeepSeek deepseek-v4-flash）不支持�
 ```mermaid
 xychart-beta
     title "jwangkun/stepfun-vision-skill 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

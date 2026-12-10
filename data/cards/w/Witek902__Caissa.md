@@ -1,6 +1,6 @@
 # Witek902/Caissa
 
-⭐ 122 · C++ · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Witek902/Caissa) · 个人维护
+⭐ 123 · C++ · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Witek902/Caissa) · 个人维护
 
 **UCI 兼容的 C++ 国际象棋引擎，NNUE 评估**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Witek902/Caissa 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 120 --> 123
-    line [121, 122, 122]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 120 --> 124
+    line [121, 122, 123]
 ```
 
-2026-11-10 121 → 2026-12-09 122（+1）
+2026-11-11 121 → 2026-12-10 123（+2）
 
 
 ---

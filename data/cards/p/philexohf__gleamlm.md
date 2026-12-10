@@ -45,13 +45,13 @@ GleamLM 是覆盖数据管道、自研 BBPE 分词器、模型架构、预训练
 
 ```mermaid
 xychart-beta
-    title "philexohf/gleamlm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "philexohf/gleamlm 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 67 → 2026-12-10 67（+0）
 
 
 ---

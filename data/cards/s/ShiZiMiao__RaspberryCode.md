@@ -1,6 +1,6 @@
 # ShiZiMiao/RaspberryCode
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ShiZiMiao/RaspberryCode) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ShiZiMiao/RaspberryCode) · 个人维护 · 中文 README
 
 **给开发者的 AI 编程工作台：桌面应用+终端 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShiZiMiao/RaspberryCode 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-02 3 → 2026-12-09 3（+0）
+2026-12-02 3 → 2026-12-10 5（+2）
 
 
 ---

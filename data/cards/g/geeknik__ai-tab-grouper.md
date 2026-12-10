@@ -1,6 +1,6 @@
 # geeknik/ai-tab-grouper
 
-⭐ 16 · JavaScript · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/geeknik/ai-tab-grouper) · [官网](https://deepforkcyber.com/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/geeknik/ai-tab-grouper) · [官网](https://deepforkcyber.com/) · 个人维护
 
 **Brave 浏览器扩展：本地文本分析算法自动分组标签页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geeknik/ai-tab-grouper 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L4: This repository is a comprehensive knowledge base for **AI-assisted software engineering**, specifically optimized f
 > L22: These handbooks are intended to be converted into project-specific `.cursorrules` or `.mdc` files to guide AI agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abhisheksinha1506/ai-efficiency-handbooks 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 201 --> 203
+    line [202, 202]
+```
+
+2026-12-09 202 → 2026-12-10 202（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `da192fee2dd6` · [字段定义](../../DATASET.md)*

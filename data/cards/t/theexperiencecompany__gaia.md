@@ -1,6 +1,6 @@
 # theexperiencecompany/gaia
 
-⭐ 337 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
+⭐ 337 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
 
 **开源个人 AI 助手：自动处理邮件、日程与待办日常事务**
 
@@ -45,13 +45,13 @@ GAIA 是一个可自托管的个人 AI 助手：连接 Gmail、日历、Slack、
 
 ```mermaid
 xychart-beta
-    title "theexperiencecompany/gaia 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 325 --> 338
-    line [326, 327, 328, 327, 328, 329, 330, 331, 335, 336, 337, 337]
+    title "theexperiencecompany/gaia 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 326 --> 338
+    line [327, 328, 327, 328, 329, 330, 331, 335, 336, 337, 337]
 ```
 
-2026-11-10 326 → 2026-12-09 337（+11）
+2026-11-11 327 → 2026-12-10 337（+10）
 
 
 ---

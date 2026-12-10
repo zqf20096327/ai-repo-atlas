@@ -1,6 +1,6 @@
 # taco-group/SparkVSR
 
-⭐ 752 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/taco-group/SparkVSR) · [官网](https://sparkvsr.github.io) · 组织维护
+⭐ 753 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/taco-group/SparkVSR) · [官网](https://sparkvsr.github.io) · 组织维护
 
 **基于稀疏关键帧传播的交互式视频超分辨率框架**
 
@@ -44,13 +44,13 @@ ECCV 2026 论文的官方实现：交互式视频超分辨率框架，用户先�
 
 ```mermaid
 xychart-beta
-    title "taco-group/SparkVSR 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 748 --> 754
-    line [749, 750, 751, 752, 753, 752, 752]
+    title "taco-group/SparkVSR 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 749 --> 754
+    line [750, 751, 752, 753, 752, 753]
 ```
 
-2026-11-10 749 → 2026-12-09 752（+3）
+2026-11-11 750 → 2026-12-10 753（+3）
 
 
 ---

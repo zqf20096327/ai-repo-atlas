@@ -1,6 +1,6 @@
 # kishormorol/nightaudit
 
-⭐ 30 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/kishormorol/nightaudit) · [官网](https://nightshift-site-production.up.railway.app/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kishormorol/nightaudit) · [官网](https://nightshift-site-production.up.railway.app/) · 个人维护
 
 **夜间定时调用 Claude Code/Codex 订阅做只读代码审查的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kishormorol/nightaudit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

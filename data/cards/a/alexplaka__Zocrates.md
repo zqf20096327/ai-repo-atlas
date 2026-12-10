@@ -1,6 +1,6 @@
 # alexplaka/Zocrates
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
 
 **Zotero 本地多 Agent 科研助手：基于个人文献库做可溯源问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexplaka/Zocrates 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-10"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 5（+1）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

@@ -45,12 +45,12 @@ POSTECH 团队发布的 CVPR 2022 论文 "A Style-Aware Discriminator for Contro
 ```mermaid
 xychart-beta
     title "kunheek/style-aware-discriminator 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-10 115 → 2026-12-09 116（+1）
+2026-11-11 115 → 2026-12-10 116（+1）
 
 
 ---

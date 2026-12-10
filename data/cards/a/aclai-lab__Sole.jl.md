@@ -1,6 +1,6 @@
 # aclai-lab/Sole.jl
 
-⭐ 50 · Julia · MIT · 推送 2026-01-07 · [GitHub](https://github.com/aclai-lab/Sole.jl) · 组织维护
+⭐ 51 · Julia · MIT · 推送 2026-01-07 · [GitHub](https://github.com/aclai-lab/Sole.jl) · 组织维护
 
 **Julia 符号机器学习框架：可解释的逻辑建模工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aclai-lab/Sole.jl 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 51（+1）
 
 
 ---

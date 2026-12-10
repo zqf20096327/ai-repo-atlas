@@ -1,6 +1,6 @@
 # Agent-Field/plandb
 
-⭐ 115 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/Agent-Field/plandb) · [官网](https://agentfield.ai/) · 组织维护
+⭐ 117 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/Agent-Field/plandb) · [官网](https://agentfield.ai/) · 组织维护
 
 **面向 AI agent 的本地优先任务/问题跟踪器（单二进制+SQLite）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agent-Field/plandb 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 110 --> 116
-    line [112, 111, 112, 113, 114, 115]
+    title "Agent-Field/plandb 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 110 --> 118
+    line [112, 111, 112, 113, 114, 115, 117]
 ```
 
-2026-11-10 112 → 2026-12-09 115（+3）
+2026-11-11 112 → 2026-12-10 117（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vllm-dashboard
 
-⭐ 21 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
+⭐ 21 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
 
 **观测 vLLM Buildkite CI 的 Next.js 仪表盘：构建、队列、成本与性能趋势**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-dashboard 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 21（+1）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

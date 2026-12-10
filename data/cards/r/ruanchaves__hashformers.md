@@ -1,6 +1,6 @@
 # ruanchaves/hashformers
 
-⭐ 79 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/ruanchaves/hashformers) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ruanchaves/hashformers) · 个人维护
 
 **给 NLP 开发者：Transformer+beam search 的本地标签/标识符分词库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruanchaves/hashformers 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 77 --> 80
     line [78, 79, 79]
 ```
 
-2026-11-10 78 → 2026-12-09 79（+1）
+2026-11-11 78 → 2026-12-10 79（+1）
 
 
 ---

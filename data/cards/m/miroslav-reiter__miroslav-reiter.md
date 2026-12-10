@@ -1,6 +1,6 @@
 # miroslav-reiter/miroslav-reiter
 
-⭐ 16 · 推送 2026-08-12 · [GitHub](https://github.com/miroslav-reiter/miroslav-reiter) · [官网](https://www.vita.sk) · 个人维护
+⭐ 16 · 推送 2026-12-09 · [GitHub](https://github.com/miroslav-reiter/miroslav-reiter) · [官网](https://www.vita.sk) · 个人维护
 
 **个人讲师的 GitHub 个人主页 README（自我介绍与技能清单）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "miroslav-reiter/miroslav-reiter 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

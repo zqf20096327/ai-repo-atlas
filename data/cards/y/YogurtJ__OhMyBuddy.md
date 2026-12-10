@@ -1,6 +1,6 @@
 # YogurtJ/OhMyBuddy
 
-⭐ 90 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
+⭐ 91 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
 
 **自托管的个人 AI 助理：跨设备访问、可记忆、可接入微信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YogurtJ/OhMyBuddy 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 80 --> 91
-    line [81, 82, 81, 82, 83, 84, 86, 87, 88, 90]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 80 --> 92
+    line [82, 81, 82, 83, 84, 86, 87, 88, 90, 91]
 ```
 
-2026-11-10 81 → 2026-12-09 90（+9）
+2026-11-11 82 → 2026-12-10 91（+9）
 
 
 ---

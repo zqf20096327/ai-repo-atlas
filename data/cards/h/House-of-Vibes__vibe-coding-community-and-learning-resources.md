@@ -1,6 +1,6 @@
 # House-of-Vibes/vibe-coding-community-and-learning-resources
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · CC0-1.0 · 推送 2026-09-20 · [GitHub](https://github.com/House-of-Vibes/vibe-coding-community-and-learning-resources) · [官网](https://houseofvibes.app/) · 个人维护
 
 **为 vibe coding 使用者整理的社区与学习资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "House-of-Vibes/vibe-coding-community-and-learning-resources 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-01 10（+0）
+2026-11-26 10 → 2026-12-10 10（+0）
 
 
 ---

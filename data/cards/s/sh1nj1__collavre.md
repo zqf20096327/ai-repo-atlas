@@ -1,6 +1,6 @@
 # sh1nj1/collavre
 
-⭐ 13 · Ruby · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sh1nj1/collavre) · [官网](https://collavre.com) · 个人维护
+⭐ 13 · Ruby · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sh1nj1/collavre) · [官网](https://collavre.com) · 个人维护
 
 **自托管的文档-任务-讨论- agent 上下文一体化工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sh1nj1/collavre 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-07 13 → 2026-12-09 13（+0）
+2026-12-07 13 → 2026-12-10 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # clips/pattern
 
-⭐ 8,857 · Python · BSD-3-Clause · 推送 2026-08-05 · [GitHub](https://github.com/clips/pattern) · [官网](https://github.com/clips/pattern/wiki) · 组织维护
+⭐ 8,856 · Python · BSD-3-Clause · 推送 2026-08-05 · [GitHub](https://github.com/clips/pattern) · [官网](https://github.com/clips/pattern/wiki) · 组织维护
 
 **Python 网络挖掘库：抓取、NLP、机器学习与网络分析工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clips/pattern 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-04", "2026-12-10"]
     y-axis "stars" 8855 --> 8858
-    line [8857, 8856, 8857, 8857]
+    line [8857, 8856, 8857, 8856]
 ```
 
-2026-11-10 8,857 → 2026-12-09 8,857（+0）
+2026-11-11 8,857 → 2026-12-10 8,856（-1）
 
 
 ---

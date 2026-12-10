@@ -1,6 +1,6 @@
 # gologinapp/gologin-mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/gologinapp/gologin-mcp) · [官网](gologin.com) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gologinapp/gologin-mcp) · [官网](gologin.com) · 组织维护
 
 **通过 AI 对话管理 GoLogin 浏览器配置文件的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gologinapp/gologin-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 24（+0）
 
 
 ---

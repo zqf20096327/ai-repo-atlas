@@ -1,6 +1,6 @@
 # pab1it0/prometheus-mcp-server
 
-⭐ 527 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · 个人维护
+⭐ 528 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · 个人维护
 
 **让 AI 助手通过 MCP 协议查询和分析 Prometheus 指标的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pab1it0/prometheus-mcp-server 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 522 --> 528
-    line [523, 525, 526, 527, 525, 526, 527, 527]
+    title "pab1it0/prometheus-mcp-server 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 524 --> 529
+    line [525, 526, 527, 525, 526, 527, 528]
 ```
 
-2026-11-10 523 → 2026-12-09 527（+4）
+2026-11-11 525 → 2026-12-10 528（+3）
 
 
 ---

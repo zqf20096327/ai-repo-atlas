@@ -1,6 +1,6 @@
 # agentailor/fullstack-langgraph-nextjs-agent
 
-⭐ 135 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/agentailor/fullstack-langgraph-nextjs-agent) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentailor/fullstack-langgraph-nextjs-agent) · 个人维护
 
 **基于 Next.js 与 LangGraph.js 的全栈 AI Agent 开发模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentailor/fullstack-langgraph-nextjs-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 133 --> 136
     line [134, 135, 135]
 ```
 
-2026-11-10 134 → 2026-12-09 135（+1）
+2026-11-11 134 → 2026-12-10 135（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luofeng-Cloud/WeChat-AI-AutoReply
 
-⭐ 308 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
+⭐ 309 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
 
 **PC 微信 AI 自动回复助手：视觉感知+白名单自动回消息**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Luofeng-Cloud/WeChat-AI-AutoReply 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 299 --> 309
-    line [300, 303, 304, 306, 308]
+    title "Luofeng-Cloud/WeChat-AI-AutoReply 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 299 --> 310
+    line [300, 303, 304, 306, 308, 309]
 ```
 
-2026-12-03 300 → 2026-12-09 308（+8）
+2026-12-03 300 → 2026-12-10 309（+9）
 
 
 ---

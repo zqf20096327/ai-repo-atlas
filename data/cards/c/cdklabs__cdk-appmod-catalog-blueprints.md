@@ -1,6 +1,6 @@
 # cdklabs/cdk-appmod-catalog-blueprints
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cdklabs/cdk-appmod-catalog-blueprints) · [官网](https://cdklabs.github.io/cdk-appmod-catalog-blueprints/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cdklabs/cdk-appmod-catalog-blueprints) · [官网](https://cdklabs.github.io/cdk-appmod-catalog-blueprints/) · 组织维护
 
 **面向 AWS 的用例驱动 CDK 蓝图库：AI 聊天/文档处理等方案快速部署**
 
@@ -45,12 +45,12 @@ cdklabs 维护的应用现代化蓝图库，以可组合的 CDK L3 construct 形
 ```mermaid
 xychart-beta
     title "cdklabs/cdk-appmod-catalog-blueprints 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

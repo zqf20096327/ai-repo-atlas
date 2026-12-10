@@ -1,6 +1,6 @@
 # Mattbusel/tokio-prompt-orchestrator
 
-⭐ 62 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
+⭐ 61 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
 
 **Rust 编写的 LLM 代理：拦截重复 prompt、控制重试预算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mattbusel/tokio-prompt-orchestrator 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-10"]
     y-axis "stars" 59 --> 63
-    line [60, 61, 62, 62]
+    line [60, 61, 62, 61]
 ```
 
-2026-11-10 60 → 2026-12-09 62（+2）
+2026-11-11 60 → 2026-12-10 61（+1）
 
 
 ---

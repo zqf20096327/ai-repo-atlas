@@ -41,6 +41,18 @@
 > L29: |Wan Text-to-Video (Wan 3.0 live, 4.0-ready)|Generates a 480p–1080p clip with synchronized audio from a text prompt
 > L36: Copy this directory into `ComfyUI/custom_nodes/wan-4-comfyui`, then install the Python dependencies in the environm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anil-matcha/wan-4-comfyui 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fcc2a8b39b72` · [字段定义](../../DATASET.md)*

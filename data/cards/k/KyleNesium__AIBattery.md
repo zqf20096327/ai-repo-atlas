@@ -1,6 +1,6 @@
 # KyleNesium/AIBattery
 
-⭐ 26 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
+⭐ 26 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
 
 **macOS 菜单栏应用：监控 Claude Code 与 Codex 的限额和用量**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KyleNesium/AIBattery 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

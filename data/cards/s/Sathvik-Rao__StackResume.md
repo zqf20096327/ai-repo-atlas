@@ -1,6 +1,6 @@
 # Sathvik-Rao/StackResume
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-06-09 · [GitHub](https://github.com/Sathvik-Rao/StackResume) · [官网](https://hub.docker.com/r/sathvikrao/stackresume) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-06-09 · [GitHub](https://github.com/Sathvik-Rao/StackResume) · [官网](https://hub.docker.com/r/sathvikrao/stackresume) · 个人维护
 
 **自托管 AI 简历生成器：一句话输入产出 ATS 优化简历**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sathvik-Rao/StackResume 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

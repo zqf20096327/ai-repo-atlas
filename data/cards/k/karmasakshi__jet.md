@@ -1,6 +1,6 @@
 # karmasakshi/jet
 
-⭐ 100 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
 
 **面向开发者的 Angular PWA 起步套件，内置 AI/MCP 样板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "karmasakshi/jet 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 98 --> 101
+    line [100, 99]
 ```
 
-2026-12-06 100 → 2026-12-09 100（+0）
+2026-12-06 100 → 2026-12-10 99（-1）
 
 
 ---

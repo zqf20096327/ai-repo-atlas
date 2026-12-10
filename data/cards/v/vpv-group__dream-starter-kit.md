@@ -1,6 +1,6 @@
 # vpv-group/dream-starter-kit
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/vpv-group/dream-starter-kit) · [官网](https://meetdream.com/) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vpv-group/dream-starter-kit) · [官网](https://meetdream.com/) · 组织维护
 
 **全栈 Web+iOS/Android 应用起步模板：认证、CMS、支付、推送、AI 助手一体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vpv-group/dream-starter-kit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

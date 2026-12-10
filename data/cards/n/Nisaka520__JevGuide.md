@@ -1,6 +1,6 @@
 # Nisaka520/JevGuide
 
-⭐ 54 · Kotlin · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Nisaka520/JevGuide) · [官网](https://nisaka520.github.io/JevGuide/) · 个人维护 · 中文 README
+⭐ 55 · Kotlin · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Nisaka520/JevGuide) · [官网](https://nisaka520.github.io/JevGuide/) · 个人维护 · 中文 README
 
 **微信聊天关系进展助手：读屏判读+攻略度+3条候选回复**
 
@@ -46,12 +46,12 @@ Android 无障碍应用，面向微信用户：通过无障碍树或截屏+视�
 ```mermaid
 xychart-beta
     title "Nisaka520/JevGuide 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 49 --> 55
-    line [50, 51, 52, 53, 54, 54]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 49 --> 56
+    line [50, 51, 52, 53, 54, 55]
 ```
 
-2026-11-10 50 → 2026-12-09 54（+4）
+2026-11-11 50 → 2026-12-10 55（+5）
 
 
 ---

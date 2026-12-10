@@ -1,6 +1,6 @@
 # Darthflute/social-calendar-skill
 
-⭐ 42 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Darthflute/social-calendar-skill) · 个人维护
+⭐ 42 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Darthflute/social-calendar-skill) · 个人维护
 
 **给营销人员的 Claude Code 社媒内容技能：一键生成月度日历与审计报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Darthflute/social-calendar-skill 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10"]
     y-axis "stars" 38 --> 43
     line [40, 39, 40, 41, 42, 42]
 ```
 
-2026-11-10 40 → 2026-12-09 42（+2）
+2026-11-11 40 → 2026-12-10 42（+2）
 
 
 ---

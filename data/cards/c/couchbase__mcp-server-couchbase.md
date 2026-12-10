@@ -1,6 +1,6 @@
 # couchbase/mcp-server-couchbase
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/couchbase/mcp-server-couchbase) · [官网](https://docs.couchbase.com/mcp-server/1.1/reference/common-overview.html) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/couchbase/mcp-server-couchbase) · [官网](https://docs.couchbase.com/mcp-server/1.1/reference/common-overview.html) · 组织维护
 
 **让 Claude、Cursor 等 MCP 客户端连接操作 Couchbase 数据库的服务器**
 
@@ -46,12 +46,12 @@ Couchbase 官方维护的自托管 MCP 服务器，以 PyPI 包与 Docker 分发
 ```mermaid
 xychart-beta
     title "couchbase/mcp-server-couchbase 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

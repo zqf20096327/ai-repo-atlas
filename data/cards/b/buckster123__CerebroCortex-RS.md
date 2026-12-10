@@ -47,12 +47,12 @@ CerebroCortex 的纯 Rust 移植版，为 AI agent 提供记忆存取：通过 M
 ```mermaid
 xychart-beta
     title "buckster123/CerebroCortex-RS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

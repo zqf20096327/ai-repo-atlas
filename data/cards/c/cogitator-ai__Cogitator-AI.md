@@ -1,6 +1,6 @@
 # cogitator-ai/Cogitator-AI
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
 **自托管 TypeScript 运行时：构建可运行于自有基础设施的 LLM agent**
 
@@ -47,12 +47,12 @@ Cogitator 是一个 TypeScript 编写的 LLM agent 运行时，跑在用户自�
 ```mermaid
 xychart-beta
     title "cogitator-ai/Cogitator-AI 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-10 43 → 2026-12-09 44（+1）
+2026-11-11 43 → 2026-12-10 44（+1）
 
 
 ---

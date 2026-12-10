@@ -1,6 +1,6 @@
 # ai-decentralized/BloomBee
 
-⭐ 139 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/ai-decentralized/BloomBee) · 组织维护
+⭐ 139 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ai-decentralized/BloomBee) · 组织维护
 
 **去中心化 P2P 网络上的 LLM 推理系统：跨多台闲置 GPU 分片运行大模型**
 
@@ -46,12 +46,12 @@ BloomBee 将模型的 transformer 层拆分到 P2P 网络中的多个 peer 节�
 ```mermaid
 xychart-beta
     title "ai-decentralized/BloomBee 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-12-04", "2026-12-10"]
     y-axis "stars" 134 --> 140
     line [135, 136, 137, 139, 139]
 ```
 
-2026-11-10 135 → 2026-12-09 139（+4）
+2026-11-11 135 → 2026-12-10 139（+4）
 
 
 ---

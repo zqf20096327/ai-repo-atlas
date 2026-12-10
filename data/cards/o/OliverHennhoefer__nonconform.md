@@ -1,6 +1,6 @@
 # OliverHennhoefer/nonconform
 
-⭐ 58 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/OliverHennhoefer/nonconform) · [官网](https://oliverhennhoefer.github.io/nonconform/) · 个人维护
+⭐ 58 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/OliverHennhoefer/nonconform) · [官网](https://oliverhennhoefer.github.io/nonconform/) · 个人维护
 
 **为异常检测器加统计保证的 Python 库：控制误报率**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OliverHennhoefer/nonconform 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-25", "2026-12-10"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-25 58 → 2026-12-09 58（+0）
+2026-11-25 58 → 2026-12-10 58（+0）
 
 
 ---

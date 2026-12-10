@@ -1,6 +1,6 @@
 # MarlBurroW/hivekeep
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MarlBurroW/hivekeep) · [官网](https://hivekeep.app) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MarlBurroW/hivekeep) · [官网](https://hivekeep.app) · 个人维护
 
 **自托管持久多 Agent 平台：常驻记忆的 AI 团队跑在自己服务器上**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarlBurroW/hivekeep 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 78 --> 90
-    line [79, 80, 81, 82, 83, 84, 87, 88, 89, 89]
+    title "MarlBurroW/hivekeep 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 79 --> 91
+    line [80, 81, 82, 83, 84, 87, 88, 89, 90]
 ```
 
-2026-11-10 79 → 2026-12-09 89（+10）
+2026-11-11 80 → 2026-12-10 90（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ufukertenli/streamdeq-code
 
-⭐ 10 · Python · 推送 2026-07-21 · [GitHub](https://github.com/ufukertenli/streamdeq-code) · [官网](https://ufukertenli.github.io/streamdeq/) · 组织维护
+⭐ 10 · Python · 推送 2026-12-08 · [GitHub](https://github.com/ufukertenli/streamdeq-code) · [官网](https://ufukertenli.github.io/streamdeq/) · 组织维护
 
 **视频流式推理的深度平衡模型官方实现（ECCV 2022）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ufukertenli/streamdeq-code 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Large language models (LLMs) encode a vast amount of world knowledge acquired from massive text datasets. Recent stu
 > L77: * PPO, VPG with ratio objective and with log likelihood objective
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZJLAB-AMMI/LLM4RL 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
+```
+
+2026-12-09 81 → 2026-12-10 81（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4979ce86b785` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # guicortei/feynman-technique
 
-⭐ 51 · Python · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/guicortei/feynman-technique) · [官网](https://dev.to/guicortei/feynman-never-wrote-basically-i-checked-all-88000-words-58bd) · 个人维护 · 中文 README
+⭐ 54 · Python · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/guicortei/feynman-technique) · [官网](https://dev.to/guicortei/feynman-never-wrote-basically-i-checked-all-88000-words-58bd) · 个人维护 · 中文 README
 
 **让 AI 用费曼式方法解释概念的 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guicortei/feynman-technique 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 15 --> 55
-    line [18, 19, 36, 38, 40, 42, 44, 45, 46, 49, 50, 51, 52, 51]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 57
+    line [19, 36, 38, 40, 42, 44, 45, 46, 49, 50, 51, 52, 51, 54]
 ```
 
-2026-11-10 18 → 2026-12-09 51（+33）
+2026-11-11 19 → 2026-12-10 54（+35）
 
 
 ---

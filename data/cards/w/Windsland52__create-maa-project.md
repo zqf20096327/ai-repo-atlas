@@ -1,6 +1,6 @@
 # Windsland52/create-maa-project
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Windsland52/create-maa-project) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Windsland52/create-maa-project) · 个人维护 · 中文 README
 
 **MaaFW 项目脚手架 CLI 与 MCP Server，生成并维护 Pipeline/Agent 项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Windsland52/create-maa-project 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

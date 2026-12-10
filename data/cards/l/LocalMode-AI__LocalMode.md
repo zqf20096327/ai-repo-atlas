@@ -1,6 +1,6 @@
 # LocalMode-AI/LocalMode
 
-⭐ 75 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/LocalMode-AI/LocalMode) · [官网](https://localmode.ai) · 组织维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LocalMode-AI/LocalMode) · [官网](https://localmode.ai) · 组织维护
 
 **面向前端的浏览器本地 AI 工具包：离线运行模型构建隐私优先应用**
 
@@ -46,13 +46,13 @@ monorepo 形式提供 16 个 npm 包与 shadcn 风格 UI 注册表（107 个组�
 
 ```mermaid
 xychart-beta
-    title "LocalMode-AI/LocalMode 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-09"]
+    title "LocalMode-AI/LocalMode 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10"]
     y-axis "stars" 68 --> 76
-    line [69, 70, 71, 73, 74, 75]
+    line [69, 70, 71, 73, 74, 75, 75]
 ```
 
-2026-11-10 69 → 2026-12-09 75（+6）
+2026-11-11 69 → 2026-12-10 75（+6）
 
 
 ---

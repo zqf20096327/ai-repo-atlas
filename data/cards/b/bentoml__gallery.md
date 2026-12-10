@@ -1,6 +1,6 @@
 # bentoml/gallery
 
-⭐ 145 · 推送 2026-07-14 · [GitHub](https://github.com/bentoml/gallery) · [官网](https://bentoml.com) · 组织维护
+⭐ 145 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/gallery) · [官网](https://bentoml.com) · 组织维护
 
 **BentoML 官方示例项目集合**
 
@@ -43,12 +43,12 @@ BentoML 组织维护的示例项目库（Gallery），提供展示 BentoML 模�
 ```mermaid
 xychart-beta
     title "bentoml/gallery 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-10 145 → 2026-12-09 145（+0）
+2026-11-11 145 → 2026-12-10 145（+0）
 
 
 ---

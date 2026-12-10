@@ -1,6 +1,6 @@
 # posit-dev/chatlas
 
-⭐ 179 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/posit-dev/chatlas) · [官网](https://posit-dev.github.io/chatlas/) · 组织维护
+⭐ 180 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/posit-dev/chatlas) · [官网](https://posit-dev.github.io/chatlas/) · 组织维护
 
 **Python LLM 聊天应用构建库，统一多模型提供商接口**
 
@@ -43,13 +43,13 @@ posit-dev 维护的 Python 库，用于构建 LLM 聊天应用：通过统一的
 
 ```mermaid
 xychart-beta
-    title "posit-dev/chatlas 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 177 --> 180
-    line [178, 179, 179]
+    title "posit-dev/chatlas 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 178 --> 181
+    line [179, 180]
 ```
 
-2026-11-10 178 → 2026-12-09 179（+1）
+2026-11-11 179 → 2026-12-10 180（+1）
 
 
 ---

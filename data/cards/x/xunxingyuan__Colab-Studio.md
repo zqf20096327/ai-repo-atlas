@@ -1,6 +1,6 @@
 # xunxingyuan/Colab-Studio
 
-⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
 
 **管理 Colab GPU 算力的 AI 视频生成工作台控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xunxingyuan/Colab-Studio 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-09 5（+2）
+2026-12-03 3 → 2026-12-10 6（+3）
 
 
 ---

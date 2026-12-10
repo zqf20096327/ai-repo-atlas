@@ -1,6 +1,6 @@
 # higekibaka/dsh-vertex-argon
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/higekibaka/dsh-vertex-argon) · [官网](https://www.npmjs.com/package/dsh-vertex-argon) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/higekibaka/dsh-vertex-argon) · [官网](https://www.npmjs.com/package/dsh-vertex-argon) · 个人维护 · 中文 README
 
 **DSH 的 Gemini 4 双通道适配插件：接入 Vertex AI 与 Gemini API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "higekibaka/dsh-vertex-argon 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 5 --> 13
-    line [6, 7, 8, 9, 11, 12, 12]
+    title "higekibaka/dsh-vertex-argon 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 9, 11, 12, 11]
 ```
 
-2026-11-10 6 → 2026-12-09 12（+6）
+2026-11-11 7 → 2026-12-10 11（+4）
 
 
 ---

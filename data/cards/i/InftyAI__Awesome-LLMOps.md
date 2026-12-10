@@ -1,6 +1,6 @@
 # InftyAI/Awesome-LLMOps
 
-⭐ 275 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
+⭐ 276 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
 **LLMOps 工具精选清单：为开发者收录推理、网关、路由等类目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InftyAI/Awesome-LLMOps 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 269 --> 276
-    line [270, 272, 273, 274, 273, 275]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 271 --> 277
+    line [272, 273, 274, 273, 275, 276]
 ```
 
-2026-11-10 270 → 2026-12-09 275（+5）
+2026-11-11 272 → 2026-12-10 276（+4）
 
 
 ---

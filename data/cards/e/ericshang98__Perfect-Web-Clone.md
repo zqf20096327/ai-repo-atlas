@@ -1,6 +1,6 @@
 # ericshang98/Perfect-Web-Clone
 
-⭐ 290 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/ericshang98/Perfect-Web-Clone) · 个人维护 · 中文 README
+⭐ 292 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/ericshang98/Perfect-Web-Clone) · 个人维护 · 中文 README
 
 **网页像素级克隆技能：输入 URL 生成带评分的 Vite+React 复刻**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ericshang98/Perfect-Web-Clone 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 280 --> 291
-    line [281, 283, 285, 286, 287, 288, 289, 290, 290]
+    title "ericshang98/Perfect-Web-Clone 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 282 --> 293
+    line [283, 285, 286, 287, 288, 289, 290, 292]
 ```
 
-2026-11-10 281 → 2026-12-09 290（+9）
+2026-11-11 283 → 2026-12-10 292（+9）
 
 
 ---

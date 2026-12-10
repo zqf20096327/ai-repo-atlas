@@ -1,6 +1,6 @@
 # KazKozDev/live-translation
 
-⭐ 50 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/KazKozDev/live-translation) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/KazKozDev/live-translation) · 个人维护
 
 **macOS 本地实时系统音频字幕+翻译应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KazKozDev/live-translation 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 43 --> 51
-    line [44, 45, 46, 47, 48, 49, 50, 50]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 43 --> 52
+    line [44, 45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-10 44 → 2026-12-09 50（+6）
+2026-11-11 44 → 2026-12-10 51（+7）
 
 
 ---

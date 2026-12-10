@@ -1,6 +1,6 @@
 # nathan237/TrustOS
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/nathan237/TrustOS) · 个人维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/nathan237/TrustOS) · 个人维护
 
 **单人开发的纯 Rust 裸机操作系统，带硬件诊断与内核音频**
 
@@ -44,12 +44,12 @@ TrustOS 是从零编写的 100% no_std Rust 裸机操作系统，约 26.4 万行
 ```mermaid
 xychart-beta
     title "nathan237/TrustOS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-10 48 → 2026-12-09 48（+0）
+2026-11-11 48 → 2026-12-10 49（+1）
 
 
 ---

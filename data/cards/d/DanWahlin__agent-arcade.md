@@ -1,6 +1,6 @@
 # DanWahlin/agent-arcade
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DanWahlin/agent-arcade) · [官网](https://danwahlin.github.io/agent-arcade/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DanWahlin/agent-arcade) · [官网](https://danwahlin.github.io/agent-arcade/) · 个人维护
 
 **桌面透明覆盖层复古街机游戏合集，供等待 AI agent 时游玩**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DanWahlin/agent-arcade 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "DanWahlin/agent-arcade 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 19]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

@@ -46,12 +46,12 @@ TrainCheck 通过追踪 PyTorch API 调用与模型状态变化，先从一次�
 ```mermaid
 xychart-beta
     title "OrderLab/TrainCheck 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-10 75 → 2026-12-09 75（+0）
+2026-11-11 75 → 2026-12-10 75（+0）
 
 
 ---

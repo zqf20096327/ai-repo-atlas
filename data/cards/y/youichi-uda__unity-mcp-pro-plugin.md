@@ -1,6 +1,6 @@
 # youichi-uda/unity-mcp-pro-plugin
 
-⭐ 81 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
+⭐ 81 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
 
 **把 Claude/Cursor 等 AI 助手接入 Unity 编辑器的 MCP 插件**
 
@@ -47,12 +47,12 @@ Unity 编辑器侧插件，通过 WebSocket 将 AI 助手（Claude、Cursor、Wi
 ```mermaid
 xychart-beta
     title "youichi-uda/unity-mcp-pro-plugin 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 80 --> 83
     line [82, 81, 81]
 ```
 
-2026-11-10 82 → 2026-12-09 81（-1）
+2026-11-11 82 → 2026-12-10 81（-1）
 
 
 ---

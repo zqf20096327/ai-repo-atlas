@@ -1,6 +1,6 @@
 # balisujohn/localwriter
 
-⭐ 187 · Python · 推送 2026-02-22 · [GitHub](https://github.com/balisujohn/localwriter) · 个人维护
+⭐ 188 · Python · 推送 2026-02-22 · [GitHub](https://github.com/balisujohn/localwriter) · 个人维护
 
 **为 LibreOffice Writer 添加本地推理生成式编辑的扩展**
 
@@ -45,12 +45,12 @@ LibreOffice Writer 的 .oxt 扩展，提供两个命令：Extend Selection（Ctr
 ```mermaid
 xychart-beta
     title "balisujohn/localwriter 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 183 --> 188
-    line [184, 185, 186, 187, 187]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 183 --> 189
+    line [184, 185, 186, 187, 188]
 ```
 
-2026-11-10 184 → 2026-12-09 187（+3）
+2026-11-11 184 → 2026-12-10 188（+4）
 
 
 ---

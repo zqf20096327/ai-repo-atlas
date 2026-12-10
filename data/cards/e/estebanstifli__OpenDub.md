@@ -1,6 +1,6 @@
 # estebanstifli/OpenDub
 
-⭐ 27 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/estebanstifli/OpenDub) · [官网](https://www.youtube.com/watch?v=iYkr_BjH9cE) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/estebanstifli/OpenDub) · [官网](https://www.youtube.com/watch?v=iYkr_BjH9cE) · 个人维护
 
 **本地 AI 视频配音工作室：分离、转写、翻译与克隆配音**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "estebanstifli/OpenDub 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 19 --> 28
-    line [20, 21, 22, 23, 24, 26, 27, 27]
+    title "estebanstifli/OpenDub 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 20 --> 29
+    line [21, 22, 23, 24, 26, 27, 28]
 ```
 
-2026-11-10 20 → 2026-12-09 27（+7）
+2026-11-11 21 → 2026-12-10 28（+7）
 
 
 ---

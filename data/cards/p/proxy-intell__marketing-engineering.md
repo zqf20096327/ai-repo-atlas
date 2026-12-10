@@ -1,6 +1,6 @@
 # proxy-intell/marketing-engineering
 
-⭐ 4 · TypeScript · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/proxy-intell/marketing-engineering) · [官网](https://marketingengineering.dev/) · 组织维护
+⭐ 4 · TypeScript · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/proxy-intell/marketing-engineering) · [官网](https://marketingengineering.dev/) · 组织维护
 
 **按 agent 实际使用投票排序的营销工具榜单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "proxy-intell/marketing-engineering 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-09 4（+0）
+2026-11-26 4 → 2026-12-10 4（+0）
 
 
 ---

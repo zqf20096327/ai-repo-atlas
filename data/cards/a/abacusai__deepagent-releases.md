@@ -1,6 +1,6 @@
 # abacusai/deepagent-releases
 
-⭐ 87 · 推送 2026-12-07 · [GitHub](https://github.com/abacusai/deepagent-releases) · [官网](https://desktop.abacus.ai) · 组织维护
+⭐ 87 · 推送 2026-12-08 · [GitHub](https://github.com/abacusai/deepagent-releases) · [官网](https://desktop.abacus.ai) · 组织维护
 
 **桌面 AI 助手：集成浏览、语音、编码 CLI 与编辑器**
 
@@ -43,13 +43,13 @@ Abacus AI 发布的桌面 AI 助手产品页，描述其具备 agentic 浏览、
 
 ```mermaid
 xychart-beta
-    title "abacusai/deepagent-releases 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-05", "2026-12-09"]
+    title "abacusai/deepagent-releases 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 86 --> 89
-    line [87, 88, 87, 87]
+    line [88, 87, 87]
 ```
 
-2026-11-10 87 → 2026-12-09 87（+0）
+2026-11-11 88 → 2026-12-10 87（-1）
 
 
 ---

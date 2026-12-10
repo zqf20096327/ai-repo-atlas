@@ -1,6 +1,6 @@
 # estelledc/langchain-langgraph-langsmith-tutorial
 
-⭐ 42 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/estelledc/langchain-langgraph-langsmith-tutorial) · 个人维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/estelledc/langchain-langgraph-langsmith-tutorial) · 个人维护 · 中文 README
 
 **Agent 工程实践课程：25 个实验，离线对比 Workflow 与 Agent 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "estelledc/langchain-langgraph-langsmith-tutorial 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 37 --> 43
-    line [38, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 37 --> 44
+    line [38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-10 38 → 2026-12-09 42（+4）
+2026-11-11 38 → 2026-12-10 43（+5）
 
 
 ---

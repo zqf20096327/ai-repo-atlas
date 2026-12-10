@@ -1,6 +1,6 @@
 # ThalesGroup/agilab
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ThalesGroup/agilab) · [官网](https://thalesgroup.github.io/agilab) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ThalesGroup/agilab) · [官网](https://thalesgroup.github.io/agilab) · 组织维护
 
 **面向 AI/ML 工程的可复现工作台：笔记本转可执行应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThalesGroup/agilab 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 23（+1）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

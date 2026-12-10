@@ -1,6 +1,6 @@
 # kodelyx/free-gemini-api
 
-⭐ 115 · Go · 推送 2026-11-19 · [GitHub](https://github.com/kodelyx/free-gemini-api) · [官网](https://github.com/kodelyx/free-gemini-api#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源 Gemini 代理：以 OpenAI 兼容 API 免费接入 Google Gemini 4 模型**
 

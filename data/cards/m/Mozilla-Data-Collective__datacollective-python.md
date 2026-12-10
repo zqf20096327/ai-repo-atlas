@@ -1,6 +1,6 @@
 # Mozilla-Data-Collective/datacollective-python
 
-⭐ 31 · Python · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Mozilla-Data-Collective/datacollective-python) · [官网](https://mozilla-data-collective.github.io/datacollective-python/) · 组织维护
+⭐ 31 · Python · MPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Mozilla-Data-Collective/datacollective-python) · [官网](https://mozilla-data-collective.github.io/datacollective-python/) · 组织维护
 
 **Mozilla Data Collective 数据集的官方 Python SDK**
 
@@ -45,12 +45,12 @@ Mozilla Data Collective 平台的官方 Python 客户端库：下载/上传数�
 ```mermaid
 xychart-beta
     title "Mozilla-Data-Collective/datacollective-python 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pkhamre/opencode-container
 
-⭐ 69 · Shell · 推送 2026-11-09 · [GitHub](https://github.com/pkhamre/opencode-container) · 个人维护
+⭐ 70 · Shell · 推送 2026-11-09 · [GitHub](https://github.com/pkhamre/opencode-container) · 个人维护
 
 **在加固容器中隔离运行 OpenCode CLI 的封装环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pkhamre/opencode-container 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 61 --> 70
-    line [62, 63, 64, 65, 66, 67, 68, 69]
+    title "pkhamre/opencode-container 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 61 --> 71
+    line [62, 63, 64, 65, 66, 67, 68, 69, 70]
 ```
 
-2026-11-10 62 → 2026-12-09 69（+7）
+2026-11-11 62 → 2026-12-10 70（+8）
 
 
 ---

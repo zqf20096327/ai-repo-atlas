@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-EnhancedLinksandNodes
 
-⭐ 87 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-EnhancedLinksandNodes) · [官网](https://aemotionstudio.org/) · 个人维护
+⭐ 88 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-EnhancedLinksandNodes) · [官网](https://aemotionstudio.org/) · 个人维护
 
 **给 ComfyUI 工作流的连线与节点加自定义动画效果的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEmotionStudio/ComfyUI-EnhancedLinksandNodes 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 88]
 ```
 
-2026-11-10 86 → 2026-12-09 87（+1）
+2026-11-11 86 → 2026-12-10 88（+2）
 
 
 ---

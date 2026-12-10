@@ -1,6 +1,6 @@
 # alegrey91/vex8s
 
-⭐ 41 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alegrey91/vex8s) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alegrey91/vex8s) · 个人维护
 
 **结合 Kubernetes 上下文判定 CVE 可利用性并生成 VEX 文档的扫描工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alegrey91/vex8s 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 40 --> 46
+    line [41, 45]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 45（+4）
 
 
 ---

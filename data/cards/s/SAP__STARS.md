@@ -1,6 +1,6 @@
 # SAP/STARS
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/SAP/STARS) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SAP/STARS) · 组织维护
 
 **对 LLM 执行漏洞测试的 AI agent（SAP AI Core/HF/本地部署）**
 
@@ -44,12 +44,12 @@ SAP 维护的安全测试 agent：对来自 SAP AI Core、本地部署或 Huggin
 ```mermaid
 xychart-beta
     title "SAP/STARS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-10 46 → 2026-12-09 46（+0）
+2026-11-11 46 → 2026-12-10 46（+0）
 
 
 ---

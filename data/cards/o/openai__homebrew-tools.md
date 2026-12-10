@@ -1,6 +1,6 @@
 # openai/homebrew-tools
 
-⭐ 34 · Ruby · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
+⭐ 36 · Ruby · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
 
 **OpenAI 官方 Homebrew tap，分发 OpenAI CLI 及 Tart 相关命令行工具**
 
@@ -42,13 +42,13 @@ OpenAI 维护的 Homebrew tap 仓库，发布 openai cask（OpenAI CLI 的 Homeb
 
 ```mermaid
 xychart-beta
-    title "openai/homebrew-tools 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 29 --> 36
-    line [30, 31, 32, 33, 34, 35, 34, 34]
+    title "openai/homebrew-tools 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 34, 36]
 ```
 
-2026-11-10 30 → 2026-12-09 34（+4）
+2026-11-11 31 → 2026-12-10 36（+5）
 
 
 ---

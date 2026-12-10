@@ -1,6 +1,6 @@
 # Resource-Hacker/obsidience
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Resource-Hacker/obsidience) · [官网](https://resource-hacker.github.io/obsidience/) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Resource-Hacker/obsidience) · [官网](https://resource-hacker.github.io/obsidience/) · 组织维护
 
 **本地优先的图原生 agent 框架与 Linux 桌面语音助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Resource-Hacker/obsidience 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hankaws/aperture
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
 
 **为 AI agent 的 PR 提供确定性检查的代码审查工具**
 
@@ -41,6 +41,18 @@
 > L3: Open-source, deterministic checks for AI agents' pull requests. Paste a
 > L71: - **Check results on every change.** Six checks, each computed from the
 > L101:  A check that could not run says why. It never shows as a pass.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hankaws/aperture 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

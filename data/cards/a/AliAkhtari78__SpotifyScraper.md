@@ -1,6 +1,6 @@
 # AliAkhtari78/SpotifyScraper
 
-⭐ 326 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AliAkhtari78/SpotifyScraper) · [官网](https://spotifyscraper.readthedocs.io/en/latest) · 个人维护
+⭐ 327 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AliAkhtari78/SpotifyScraper) · [官网](https://spotifyscraper.readthedocs.io/en/latest) · 个人维护
 
 **免 API key 抓取 Spotify 公开数据的 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AliAkhtari78/SpotifyScraper 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-09"]
+    title "AliAkhtari78/SpotifyScraper 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-10"]
     y-axis "stars" 323 --> 328
-    line [326, 325, 326, 327, 325, 324, 325, 326, 326]
+    line [325, 326, 327, 325, 324, 325, 326, 327]
 ```
 
-2026-11-10 326 → 2026-12-09 326（+0）
+2026-11-11 325 → 2026-12-10 327（+2）
 
 
 ---

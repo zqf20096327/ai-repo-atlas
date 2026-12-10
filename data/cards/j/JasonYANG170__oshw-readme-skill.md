@@ -1,6 +1,6 @@
 # JasonYANG170/oshw-readme-skill
 
-⭐ 22 · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/oshw-readme-skill) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/oshw-readme-skill) · 个人维护 · 中文 README
 
 **为立创开源硬件项目生成产品级展示页面的 AI Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JasonYANG170/oshw-readme-skill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 23（+2）
 
 
 ---

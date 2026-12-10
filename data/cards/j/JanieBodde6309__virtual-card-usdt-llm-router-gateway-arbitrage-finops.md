@@ -1,6 +1,6 @@
 # JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops
 
-⭐ 126 · 推送 2026-11-13 · [GitHub](https://github.com/JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 123 · 推送 2026-11-13 · [GitHub](https://github.com/JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向多路由 LLM 网关付费环节的虚拟卡架构指南（CoreGold 推广文档）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops 星数(近 16 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops 星数(近 17 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 137
-    line [13, 18, 29, 33, 37, 45, 59, 81, 105, 108, 110, 112, 113, 115, 120, 126]
+    line [13, 18, 29, 33, 37, 45, 59, 81, 105, 108, 110, 112, 113, 115, 120, 126, 123]
 ```
 
-2026-11-13 13 → 2026-12-09 126（+113）
+2026-11-13 13 → 2026-12-10 123（+110）
 
 
 ---

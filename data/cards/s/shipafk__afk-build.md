@@ -41,6 +41,18 @@ Claude Code 插件，提供规格访谈、里程碑计划审批与无人值守�
 > L17: You answer a short interview and approve each plan. Fresh Claude Code sessions then write failing tests, make them
 > L53: - **The runner decides, not the model.** It runs your gate commands, rejects changes outside the slice's allowed pa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shipafk/afk-build 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bc2dcd215ad9` · [字段定义](../../DATASET.md)*

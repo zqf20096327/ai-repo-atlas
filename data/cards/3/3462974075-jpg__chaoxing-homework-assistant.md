@@ -1,6 +1,6 @@
 # 3462974075-jpg/chaoxing-homework-assistant
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/3462974075-jpg/chaoxing-homework-assistant) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/3462974075-jpg/chaoxing-homework-assistant) · 个人维护 · 中文 README
 
 **学习通学生用户：AI 自动作答并提交作业**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "3462974075-jpg/chaoxing-homework-assistant 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 16 --> 31
-    line [17, 19, 23, 24, 26, 27, 30]
+    title "3462974075-jpg/chaoxing-homework-assistant 星数(近 8 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 34
+    line [17, 19, 23, 24, 26, 27, 30, 33]
 ```
 
-2026-11-30 17 → 2026-12-09 30（+13）
+2026-11-30 17 → 2026-12-10 33（+16）
 
 
 ---

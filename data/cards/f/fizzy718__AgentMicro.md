@@ -1,6 +1,6 @@
 # fizzy718/AgentMicro
 
-⭐ 13 · Swift · MIT · 推送 2026-08-19 · [GitHub](https://github.com/fizzy718/AgentMicro) · [官网](https://agentmicro.cc) · 个人维护 · 中文 README
+⭐ 14 · Swift · MIT · 推送 2026-08-19 · [GitHub](https://github.com/fizzy718/AgentMicro) · [官网](https://agentmicro.cc) · 个人维护 · 中文 README
 
 **macOS 菜单栏监控多个 Codex 任务状态的本地工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fizzy718/AgentMicro 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

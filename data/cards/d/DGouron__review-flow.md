@@ -1,6 +1,6 @@
 # DGouron/review-flow
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DGouron/review-flow) · [官网](https://dgouron.github.io/review-flow) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DGouron/review-flow) · [官网](https://dgouron.github.io/review-flow) · 个人维护
 
 **AI 代码审查服务：自动审查 GitLab MR 与 GitHub PR 并给出裁决**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DGouron/review-flow 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-10 44 → 2026-12-09 46（+2）
+2026-11-11 44 → 2026-12-10 47（+3）
 
 
 ---

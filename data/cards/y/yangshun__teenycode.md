@@ -1,6 +1,6 @@
 # yangshun/teenycode
 
-⭐ 103 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/yangshun/teenycode) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/yangshun/teenycode) · 个人维护
 
 **给开发者的约 200 行 TypeScript 教学用编码 agent CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yangshun/teenycode 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 102 --> 104
-    line [103, 103]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 102 --> 105
+    line [103, 104]
 ```
 
-2026-11-10 103 → 2026-12-09 103（+0）
+2026-11-11 103 → 2026-12-10 104（+1）
 
 
 ---

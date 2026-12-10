@@ -1,6 +1,6 @@
 # AnonymousV73X/Z.AI-COPY-CODE
 
-⭐ 5 · JavaScript · 推送 2026-10-25 · [GitHub](https://github.com/AnonymousV73X/Z.AI-COPY-CODE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 z.ai 代码块添加一键复制按钮的 Chrome/Edge 扩展**
 

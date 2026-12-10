@@ -1,6 +1,6 @@
 # X-3306/Project-Onyx
 
-⭐ 119 · C · GPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/X-3306/Project-Onyx) · 个人维护
+⭐ 118 · C · GPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/X-3306/Project-Onyx) · 个人维护
 
 **红队研究 PoC：以 ONNX 模型为载体的 EDR 行为伪装执行链**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "X-3306/Project-Onyx 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 118 --> 121
-    line [120, 119, 119]
+    title "X-3306/Project-Onyx 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 117 --> 120
+    line [119, 118]
 ```
 
-2026-11-10 120 → 2026-12-09 119（-1）
+2026-11-11 119 → 2026-12-10 118（-1）
 
 
 ---

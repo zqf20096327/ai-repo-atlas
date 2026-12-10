@@ -1,6 +1,6 @@
 # domdoss/Warden
 
-⭐ 171 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
+⭐ 171 · HTML · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
 
 **本地桌面个人 AI 助理：本地+云混合模型执行日常操作**
 
@@ -45,12 +45,12 @@ Warden 是一个运行在用户桌面上的个人 AI 助理应用，通过 Ollam
 ```mermaid
 xychart-beta
     title "domdoss/Warden 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
     y-axis "stars" 170 --> 173
     line [172, 171, 171]
 ```
 
-2026-11-10 172 → 2026-12-09 171（-1）
+2026-11-11 172 → 2026-12-10 171（-1）
 
 
 ---

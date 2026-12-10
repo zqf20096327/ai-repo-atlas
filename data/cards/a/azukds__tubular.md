@@ -1,6 +1,6 @@
 # azukds/tubular
 
-⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向 polars/pandas 数据框的 ML 特征工程与预处理库**
 
@@ -46,12 +46,12 @@ Python 库，为表格数据实现机器学习流程中常用的预处理步骤�
 ```mermaid
 xychart-beta
     title "azukds/tubular 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 108 --> 111
     line [109, 110, 110]
 ```
 
-2026-11-10 109 → 2026-12-09 110（+1）
+2026-11-11 109 → 2026-12-10 110（+1）
 
 
 ---

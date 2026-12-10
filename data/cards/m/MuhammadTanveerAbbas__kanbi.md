@@ -1,6 +1,6 @@
 # MuhammadTanveerAbbas/kanbi
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MuhammadTanveerAbbas/kanbi) · [官网](https://kanbi.vercel.app) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MuhammadTanveerAbbas/kanbi) · [官网](https://kanbi.vercel.app) · 个人维护
 
 **AI 看板工具：把笔记/PDF/网址自动抽取为任务并分组看板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MuhammadTanveerAbbas/kanbi 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

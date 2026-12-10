@@ -1,6 +1,6 @@
 # rizalkr/agy-setup
 
-⭐ 40 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
 
 **为 Google Antigravity CLI/IDE 提供分档 Token 优化配置**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rizalkr/agy-setup 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    title "rizalkr/agy-setup 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 42
-    line [13, 15, 34, 37, 38, 39, 40]
+    line [13, 15, 34, 37, 38, 39, 40, 40]
 ```
 
-2026-11-25 13 → 2026-12-09 40（+27）
+2026-11-25 13 → 2026-12-10 40（+27）
 
 
 ---

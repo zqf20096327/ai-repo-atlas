@@ -1,6 +1,6 @@
 # V0val0x/DroidPath
 
-⭐ 14 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
 
 **给 AI agent 提供亚毫秒级 Android 设备控制的基础设施与 API**
 
@@ -41,6 +41,18 @@ DroidPath 提供面向自主 AI agent 的 Android 执行层：设备端 Kotlin d
 > L42: **DroidPath is built from the ground up as an execution layer for autonomous AI agents:**
 > L44: - **Zero-Roundtrip Multi-Hop Routing (Layer 3 A\*):** Streams live incremental accessibility diffs (`Shadow DOM`) f
 > L50: - **Self-Hostable WebSocket Cloud Relay (`droidpath-relay`, `--relay`):** Outbound WebSocket NAT traversal from `an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "V0val0x/DroidPath 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-09 14 → 2026-12-10 15（+1）
 
 
 ---

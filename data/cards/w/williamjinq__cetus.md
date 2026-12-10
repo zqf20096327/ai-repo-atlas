@@ -1,6 +1,6 @@
 # williamjinq/cetus
 
-⭐ 153 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 组织维护 · 中文 README
+⭐ 153 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 组织维护 · 中文 README
 
 **macOS 桌面客户端：统一管理多个 coding agent 运行时的审查与调度**
 
@@ -41,6 +41,18 @@
 > L5:  Cetus is a desktop client for reviewing and managing the work of every agent you run — Claude Code, Codex, DeepSeek
 > L30: Cetus is built for the human side of the loop: a real desktop app where every agent's work is easy to read, easy to
 > L36: - **Every runtime in one window.** Use the CLI you already have installed and signed in to. Cetus reuses its login,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "williamjinq/cetus 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 152 --> 154
+    line [153, 153]
+```
+
+2026-12-09 153 → 2026-12-10 153（+0）
 
 
 ---

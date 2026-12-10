@@ -1,6 +1,6 @@
 # RUC-NLPIR/FinSight
 
-⭐ 280 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/RUC-NLPIR/FinSight) · 组织维护 · 中文 README
+⭐ 281 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/RUC-NLPIR/FinSight) · 组织维护 · 中文 README
 
 **输入股票代码即自动产出金融深度研究报告的多智能体系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RUC-NLPIR/FinSight 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 277 --> 281
-    line [278, 279, 280, 279, 280, 280]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 277 --> 282
+    line [278, 279, 280, 279, 280, 281]
 ```
 
-2026-11-10 278 → 2026-12-09 280（+2）
+2026-11-11 278 → 2026-12-10 281（+3）
 
 
 ---

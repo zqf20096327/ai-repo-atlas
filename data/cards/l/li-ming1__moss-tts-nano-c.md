@@ -1,6 +1,6 @@
 # li-ming1/moss-tts-nano-c
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/li-ming1/moss-tts-nano-c) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows CPU 上的 MOSS-TTS-Nano 单文件 C11 流式语音合成**
 
@@ -11,7 +11,7 @@ OpenMOSS MOSS-TTS-Nano (0.1B) 的单文件 C11 推理实现，仅依赖 onnxrunt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # heubme2020/datasinking
 
-⭐ 24 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/heubme2020/datasinking) · [官网](https://datasink.ing) · 组织维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/heubme2020/datasinking) · [官网](https://datasink.ing) · 组织维护 · 中文 README
 
 **为 LLM/RAG 提供多市场财报全文 Markdown 的 API 与 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "heubme2020/datasinking 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-10"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-10 22 → 2026-12-09 24（+2）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

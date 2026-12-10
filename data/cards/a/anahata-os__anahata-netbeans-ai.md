@@ -45,12 +45,12 @@ Apache NetBeans 的 AI 插件，接入 Google Gemini（基于 gemini-java-client
 ```mermaid
 xychart-beta
     title "anahata-os/anahata-netbeans-ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-10 40 → 2026-12-09 40（+0）
+2026-11-11 40 → 2026-12-10 40（+0）
 
 
 ---

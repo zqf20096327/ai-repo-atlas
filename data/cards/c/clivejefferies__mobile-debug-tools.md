@@ -45,12 +45,12 @@ MCP 服务器（stdio），把 MCP 客户端连接到本地移动设备工具链
 ```mermaid
 xychart-beta
     title "clivejefferies/mobile-debug-tools 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

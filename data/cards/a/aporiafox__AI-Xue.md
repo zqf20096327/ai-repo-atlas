@@ -1,6 +1,6 @@
 # aporiafox/AI-Xue
 
-⭐ 459 · Typst · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aporiafox/AI-Xue) · [官网](https://aporiafox.github.io/AI-Xue/) · 个人维护 · 中文 README
+⭐ 779 · Typst · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aporiafox/AI-Xue) · [官网](https://aporiafox.github.io/AI-Xue/) · 个人维护 · 中文 README
 
 **面向高中生的开源 AI 通识教材（上下两册，Typst 源码+PDF）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aporiafox/AI-Xue 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 0 --> 503
-    line [10, 459]
+    title "aporiafox/AI-Xue 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 855
+    line [10, 459, 779]
 ```
 
-2026-12-07 10 → 2026-12-09 459（+449）
+2026-12-07 10 → 2026-12-10 779（+769）
 
 
 ---

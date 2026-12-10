@@ -1,6 +1,6 @@
 # ID-Robots/clawbox
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
+⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
 
 **基于 NVIDIA Jetson 的私人 AI 助理一体机（OpenClaw OS）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ID-Robots/clawbox 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37, 37]
+    title "ID-Robots/clawbox 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-10 33 → 2026-12-09 37（+4）
+2026-11-11 34 → 2026-12-10 38（+4）
 
 
 ---

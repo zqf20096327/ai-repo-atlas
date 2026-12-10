@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gaoweimax/recallweaver 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    title "gaoweimax/recallweaver 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 7 --> 10
+    line [8, 9, 9]
 ```
 
-2026-11-10 7 → 2026-12-09 9（+2）
+2026-11-11 8 → 2026-12-10 9（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # feiskyer/codex-settings
 
-⭐ 246 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/feiskyer/codex-settings) · 个人维护 · 中文 README
+⭐ 246 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/codex-settings) · 个人维护 · 中文 README
 
 **为 Codex CLI 用户提供开箱即用的多模型配置与技能模板集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "feiskyer/codex-settings 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09"]
+    title "feiskyer/codex-settings 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 244 --> 251
-    line [249, 250, 249, 248, 246, 245, 246]
+    line [249, 250, 249, 248, 246, 245, 246, 246]
 ```
 
-2026-11-10 249 → 2026-12-09 246（-3）
+2026-11-11 249 → 2026-12-10 246（-3）
 
 
 ---

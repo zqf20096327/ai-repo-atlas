@@ -1,6 +1,6 @@
 # antoninoLorenzo/AI-OPS
 
-⭐ 174 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/antoninoLorenzo/AI-OPS) · [官网](https://antoninolorenzo.github.io/AI-OPS/) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/antoninoLorenzo/AI-OPS) · [官网](https://antoninolorenzo.github.io/AI-OPS/) · 个人维护
 
 **自带 LLM 的渗透测试 AI agent，API+CLI 驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antoninoLorenzo/AI-OPS 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 170 --> 176
-    line [171, 172, 171, 172, 175, 174, 174]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 170 --> 178
+    line [171, 172, 171, 172, 175, 174, 177]
 ```
 
-2026-11-10 171 → 2026-12-09 174（+3）
+2026-11-11 171 → 2026-12-10 177（+6）
 
 
 ---

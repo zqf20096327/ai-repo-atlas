@@ -1,6 +1,6 @@
 # jimmytherat33/DoomSeek
 
-⭐ 3 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/jimmytherat33/DoomSeek) · 个人维护
+⭐ 14 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/jimmytherat33/DoomSeek) · 个人维护
 
 **在浏览器中运行 Doom 并支持 AI 自动寻路导航的游戏**
 
@@ -39,6 +39,18 @@ DoomSeek 将 Doom 引擎带入浏览器运行：用户加载自有 .wad 文件�
 
 > L73: - **Click** the minimap to set a navigation target — the player will pathfind there on its own (doors, platforms, t
 > L7: Doom runs in your browser. No install, no server, no build step — just load your `.wad` and play.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jimmytherat33/DoomSeek 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 15
+    line [3, 14]
+```
+
+2026-12-09 3 → 2026-12-10 14（+11）
 
 
 ---

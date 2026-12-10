@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-BeeLLama-Low
 
-⭐ 31 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
+⭐ 33 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
 
 **本地运行 Inkling/Qwen 模型的推理运行时，RTX 30/40/50 适用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "seanyourhighness/L0xRE-BeeLLama-Low 星数(近 13 点)"
-    x-axis ["2026-10-22", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 1 --> 33
-    line [3, 4, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 31]
+    title "seanyourhighness/L0xRE-BeeLLama-Low 星数(近 14 点)"
+    x-axis ["2026-10-23", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 36
+    line [3, 4, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 31, 33]
 ```
 
-2026-10-22 3 → 2026-12-09 31（+28）
+2026-10-23 3 → 2026-12-10 33（+30）
 
 
 ---

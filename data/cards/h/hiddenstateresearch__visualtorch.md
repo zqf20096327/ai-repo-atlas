@@ -1,6 +1,6 @@
 # hiddenstateresearch/visualtorch
 
-⭐ 355 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hiddenstateresearch/visualtorch) · [官网](https://visualtorch.readthedocs.io/en) · 组织维护
+⭐ 355 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hiddenstateresearch/visualtorch) · [官网](https://visualtorch.readthedocs.io/en) · 组织维护
 
 **PyTorch 神经网络架构可视化库：生成 flow/graph/lenet 风格图**
 
@@ -45,12 +45,12 @@ Python 库，面向使用 PyTorch 的开发者和科研人员，用于将 Torch 
 ```mermaid
 xychart-beta
     title "hiddenstateresearch/visualtorch 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 349 --> 356
     line [350, 351, 352, 354, 355, 355]
 ```
 
-2026-11-10 350 → 2026-12-09 355（+5）
+2026-11-11 350 → 2026-12-10 355（+5）
 
 
 ---

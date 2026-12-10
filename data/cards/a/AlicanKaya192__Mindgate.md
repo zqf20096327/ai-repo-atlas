@@ -41,6 +41,18 @@
 > L39: Mindgate turns Claude Code and an Obsidian folder of Markdown notes into a second brain: Claude keeps the notes, re
 > L55: Claude Code gets 13 agents, 43 skills and a global instruction file that points it to the vault. The rules file has
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlicanKaya192/Mindgate 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3c35ea0f360f` · [字段定义](../../DATASET.md)*

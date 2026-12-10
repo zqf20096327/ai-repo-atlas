@@ -1,6 +1,6 @@
 # Blandskron/KronFlow
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Blandskron/KronFlow) · [官网](https://blandskron.github.io/KronFlow/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Blandskron/KronFlow) · [官网](https://blandskron.github.io/KronFlow/) · 组织维护
 
 **开源多租户智能 CRM：管理 WhatsApp 会话与 AI 代理的商业跟进**
 
@@ -45,13 +45,13 @@ BLANDSKRON 生态的开源多租户 CRM 平台，集中管理 WhatsApp 对话、
 
 ```mermaid
 xychart-beta
-    title "Blandskron/KronFlow 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "Blandskron/KronFlow 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16]
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-12-03 13 → 2026-12-09 16（+3）
+2026-12-03 13 → 2026-12-10 16（+3）
 
 
 ---

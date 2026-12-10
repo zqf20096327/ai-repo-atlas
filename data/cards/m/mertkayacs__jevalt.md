@@ -1,6 +1,6 @@
 # mertkayacs/jevalt
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mertkayacs/jevalt) · [官网](https://jevalt.mertkayacs.com) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mertkayacs/jevalt) · [官网](https://jevalt.mertkayacs.com) · 个人维护
 
 **英土德三语 4B 决策模型：输入选项返回概率**
 
@@ -45,13 +45,13 @@ JevAlt 提供三个开放权重 4B 决策模型（Deem-4B/英语、Karar-4B/土�
 
 ```mermaid
 xychart-beta
-    title "mertkayacs/jevalt 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-23", "2026-11-08", "2026-11-12", "2026-12-09"]
+    title "mertkayacs/jevalt 星数(近 7 点)"
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-23", "2026-11-08", "2026-11-12", "2026-12-09", "2026-12-10"]
     y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10]
+    line [5, 6, 7, 8, 9, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-09 10（+5）
+2026-10-18 5 → 2026-12-10 10（+5）
 
 
 ---

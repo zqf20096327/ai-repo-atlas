@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-3DGS-SLAM
 
-⭐ 301 · 推送 2026-02-18 · [GitHub](https://github.com/KwanWaiPang/Awesome-3DGS-SLAM) · [官网](https://kwanwaipang.github.io/3DGS-SLAM/) · 个人维护 · 中文 README
+⭐ 303 · 推送 2026-02-18 · [GitHub](https://github.com/KwanWaiPang/Awesome-3DGS-SLAM) · [官网](https://kwanwaipang.github.io/3DGS-SLAM/) · 个人维护 · 中文 README
 
 **3DGS SLAM 论文与资源策展清单（图像/事件/激光雷达）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KwanWaiPang/Awesome-3DGS-SLAM 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 298 --> 302
-    line [299, 300, 301, 301]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 298 --> 304
+    line [299, 300, 301, 303]
 ```
 
-2026-11-10 299 → 2026-12-09 301（+2）
+2026-11-11 299 → 2026-12-10 303（+4）
 
 
 ---

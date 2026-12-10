@@ -1,6 +1,6 @@
 # CrowdStrike/falcon-mcp
 
-⭐ 291 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
+⭐ 292 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
 
 **将 AI agent 接入 CrowdStrike Falcon 平台做安全分析的 MCP 服务器**
 
@@ -46,12 +46,12 @@ falcon-mcp 是一个 Model Context Protocol 服务器，向 AI agent 提供对 C
 ```mermaid
 xychart-beta
     title "CrowdStrike/falcon-mcp 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 278 --> 292
-    line [279, 281, 282, 284, 287, 288, 289, 290, 291, 291]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 278 --> 293
+    line [279, 281, 282, 284, 287, 288, 289, 290, 291, 292]
 ```
 
-2026-11-10 279 → 2026-12-09 291（+12）
+2026-11-11 279 → 2026-12-10 292（+13）
 
 
 ---

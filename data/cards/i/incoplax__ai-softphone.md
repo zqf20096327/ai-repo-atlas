@@ -1,6 +1,6 @@
 # incoplax/ai-softphone
 
-⭐ 10 · C++ · GPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/incoplax/ai-softphone) · 个人维护
+⭐ 11 · C++ · GPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/incoplax/ai-softphone) · 个人维护
 
 **跨平台 SIP 软电话：通话录音、转写并生成纪要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "incoplax/ai-softphone 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-11-10 9 → 2026-12-09 10（+1）
+2026-11-11 9 → 2026-12-10 11（+2）
 
 
 ---

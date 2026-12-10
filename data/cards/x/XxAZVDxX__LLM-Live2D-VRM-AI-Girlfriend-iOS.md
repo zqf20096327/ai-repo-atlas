@@ -1,6 +1,6 @@
 # XxAZVDxX/LLM-Live2D-VRM-AI-Girlfriend-iOS
 
-⭐ 10 · C++ · 推送 2026-11-23 · [GitHub](https://github.com/XxAZVDxX/LLM-Live2D-VRM-AI-Girlfriend-iOS) · [官网](https://youtu.be/waKwxTZiP9w) · 个人维护 · 中文 README
+⭐ 11 · C++ · 推送 2026-11-23 · [GitHub](https://github.com/XxAZVDxX/LLM-Live2D-VRM-AI-Girlfriend-iOS) · [官网](https://youtu.be/waKwxTZiP9w) · 个人维护 · 中文 README
 
 **iPhone 上的 Live2D/VRM AI 伴侣应用：对话、语音、桌面小组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XxAZVDxX/LLM-Live2D-VRM-AI-Girlfriend-iOS 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    line [11, 10, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 10（-1）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

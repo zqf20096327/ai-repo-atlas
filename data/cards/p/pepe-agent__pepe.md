@@ -1,6 +1,6 @@
 # pepe-agent/pepe
 
-⭐ 76 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
+⭐ 76 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
 
 **Elixir/OTP AI agent 运行时：定义 agent、接入模型并运行工具调用循环**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pepe-agent/pepe 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-25", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-25", "2026-12-07", "2026-12-10"]
     y-axis "stars" 72 --> 77
     line [73, 74, 75, 76, 76]
 ```
 
-2026-11-10 73 → 2026-12-09 76（+3）
+2026-11-11 73 → 2026-12-10 76（+3）
 
 
 ---

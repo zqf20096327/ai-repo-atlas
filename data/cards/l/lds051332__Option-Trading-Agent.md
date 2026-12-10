@@ -1,6 +1,6 @@
 # lds051332/Option-Trading-Agent
 
-⭐ 32 · Python · 推送 2026-11-30 · [GitHub](https://github.com/lds051332/Option-Trading-Agent) · [官网](https://option.xdashan.top/) · 个人维护 · 中文 README
+⭐ 32 · Python · 推送 2026-12-08 · [GitHub](https://github.com/lds051332/Option-Trading-Agent) · [官网](https://option.xdashan.top/) · 个人维护 · 中文 README
 
 **美股短周期轮式策略决策台：给建议，不报单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lds051332/Option-Trading-Agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

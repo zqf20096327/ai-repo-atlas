@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
 **Mac 本地决策模型运行时：让 agent 低延迟获取概率判定**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sqwishai/ippon 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 58 --> 74
-    line [59, 60, 63, 64, 68, 71, 73]
+    title "sqwishai/ippon 星数(近 8 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 53 --> 125
+    line [59, 60, 63, 64, 68, 71, 73, 119]
 ```
 
-2026-11-28 59 → 2026-12-09 73（+14）
+2026-11-28 59 → 2026-12-10 119（+60）
 
 
 ---

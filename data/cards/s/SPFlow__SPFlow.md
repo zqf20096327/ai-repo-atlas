@@ -1,6 +1,6 @@
 # SPFlow/SPFlow
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SPFlow/SPFlow) · [官网](https://spflow.github.io) · 组织维护
+⭐ 314 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SPFlow/SPFlow) · [官网](https://spflow.github.io) · 组织维护
 
 **构建与推理 Sum-Product Network 的 PyTorch 概率电路库**
 
@@ -46,12 +46,12 @@ SPFlow 是一个基于 PyTorch 的模块化库，用于构建 Sum-Product Networ
 ```mermaid
 xychart-beta
     title "SPFlow/SPFlow 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 313 --> 316
-    line [314, 315, 315]
+    line [314, 315, 314]
 ```
 
-2026-11-10 314 → 2026-12-09 315（+1）
+2026-11-11 314 → 2026-12-10 314（+0）
 
 
 ---

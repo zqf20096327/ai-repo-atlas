@@ -1,6 +1,6 @@
 # GurinderRawala/OmniKey-AI
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/GurinderRawala/OmniKey-AI) · [官网](https://getomnikey.com) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/GurinderRawala/OmniKey-AI) · [官网](https://getomnikey.com) · 个人维护
 
 **选中文本快捷键触发 AI 改写的桌面效率工具（macOS/Windows）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GurinderRawala/OmniKey-AI 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

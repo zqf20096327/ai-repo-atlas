@@ -1,6 +1,6 @@
 # NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment) · 组织维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment) · 组织维护
 
 **面向零售商的商品图片目录自动富化系统（NVIDIA 蓝图）**
 
@@ -46,12 +46,12 @@ NVIDIA AI Blueprints 下的零售目录富化参考实现：以商品图片为�
 ```mermaid
 xychart-beta
     title "NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 46 --> 52
+    line [47, 48, 51]
 ```
 
-2026-11-10 47 → 2026-12-09 48（+1）
+2026-11-11 47 → 2026-12-10 51（+4）
 
 
 ---

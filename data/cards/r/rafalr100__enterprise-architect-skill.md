@@ -1,6 +1,6 @@
 # rafalr100/enterprise-architect-skill
 
-⭐ 10 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
+⭐ 11 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
 
 **让 Claude 以企业架构师身份产出架构文档的 Claude Skill**
 
@@ -40,6 +40,18 @@
 
 > L9:  A reusable Claude Skill that makes Claude operate as a world-class Enterprise Architect
 > L14: > **This is a Claude Skill, not an MCP server.** It adds *expertise and behaviour* — a way of thinking and a set of
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rafalr100/enterprise-architect-skill 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-09 10 → 2026-12-10 11（+1）
 
 
 ---

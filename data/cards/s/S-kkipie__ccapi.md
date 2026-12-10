@@ -1,6 +1,6 @@
 # S-kkipie/ccapi
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/S-kkipie/ccapi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code 订阅变成本地 Anthropic 兼容 API 的代理**
 
@@ -11,7 +11,7 @@ ccapi 通过在 tmux 中运行带两个 mod 的 Claude Code 会话，在 127.0.0
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

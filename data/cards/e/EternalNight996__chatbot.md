@@ -1,6 +1,6 @@
 # EternalNight996/chatbot
 
-⭐ 5 · Python · 推送 2026-12-08 · [GitHub](https://github.com/EternalNight996/chatbot) · [官网](https://github.com/EternalNight996/chatbot) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-09 · [GitHub](https://github.com/EternalNight996/chatbot) · [官网](https://github.com/EternalNight996/chatbot) · 个人维护 · 中文 README
 
 **给个人/小团队的本地优先 QQ 多机器人桌面控制台**
 
@@ -46,12 +46,12 @@ Windows 桌面控制台（Tauri 2 + Python sidecar），把多个 QQ 机器人�
 ```mermaid
 xychart-beta
     title "EternalNight996/chatbot 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-07 5 → 2026-12-09 5（+0）
+2026-12-07 5 → 2026-12-10 5（+0）
 
 
 ---

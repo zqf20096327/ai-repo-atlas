@@ -41,6 +41,18 @@
 > L25: 1. Pulsa **Nueva reunión** y elige el idioma. Para una sesión bilingüe, descarga **Parakeet Ultra**. Para fijar esp
 > L26: 2. Elige un proveedor de asistencia. Puedes empezar con **Simulador** para probar el flujo con respuestas de ejempl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OrlandoHVProg/whisper-buddy 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `89630cc294f5` · [字段定义](../../DATASET.md)*

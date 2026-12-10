@@ -1,6 +1,6 @@
 # didarulilm/pocketgrad
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-07-22 · [GitHub](https://github.com/didarulilm/pocketgrad) · 个人维护
+⭐ 64 · Jupyter Notebook · MIT · 推送 2026-07-22 · [GitHub](https://github.com/didarulilm/pocketgrad) · 个人维护
 
 **教学用途的 Python 自动微分引擎与神经网络库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "didarulilm/pocketgrad 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 42 --> 61
-    line [43, 48, 56, 57, 58, 59, 60]
+    title "didarulilm/pocketgrad 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 41 --> 66
+    line [43, 48, 56, 57, 58, 59, 60, 64]
 ```
 
-2026-11-10 43 → 2026-12-09 60（+17）
+2026-11-11 43 → 2026-12-10 64（+21）
 
 
 ---

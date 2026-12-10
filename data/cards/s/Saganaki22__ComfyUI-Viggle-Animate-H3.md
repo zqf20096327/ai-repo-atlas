@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Viggle-Animate-H3
 
-⭐ 157 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/Saganaki22/ComfyUI-Viggle-Animate-H3) · [官网](https://huggingface.co/drbaph/Viggle-Animate-ComfyUI) · 个人维护 · 中文 README
+⭐ 158 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/Saganaki22/ComfyUI-Viggle-Animate-H3) · [官网](https://huggingface.co/drbaph/Viggle-Animate-ComfyUI) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：用参考图替换视频中角色的换装/换人视频生成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saganaki22/ComfyUI-Viggle-Animate-H3 星数(近 16 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 138 --> 158
-    line [139, 140, 144, 145, 149, 151, 152, 153, 154, 155, 154, 156, 157, 156, 157, 157]
+    title "Saganaki22/ComfyUI-Viggle-Animate-H3 星数(近 15 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 139 --> 159
+    line [140, 144, 145, 149, 151, 152, 153, 154, 155, 154, 156, 157, 156, 157, 158]
 ```
 
-2026-11-10 139 → 2026-12-09 157（+18）
+2026-11-11 140 → 2026-12-10 158（+18）
 
 
 ---

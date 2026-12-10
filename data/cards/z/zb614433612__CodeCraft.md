@@ -1,6 +1,6 @@
 # zb614433612/CodeCraft
 
-⭐ 12 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zb614433612/CodeCraft) · 个人维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zb614433612/CodeCraft) · 个人维护 · 中文 README
 
 **多 LLM 驱动的桌面/终端 AI 编程 Agent，自然语言完成开发任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zb614433612/CodeCraft 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

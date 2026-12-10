@@ -1,6 +1,6 @@
 # ihabkhaled/AI-Psychiatry
 
-⭐ 18 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/ihabkhaled/AI-Psychiatry) · [官网](https://claw-ai.co) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/ihabkhaled/AI-Psychiatry) · [官网](https://claw-ai.co) · 个人维护
 
 **为 AI 编码代理提供执行控制层的 Claude 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ihabkhaled/AI-Psychiatry 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 12 --> 19
-    line [13, 15, 16, 18, 18]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 12 --> 20
+    line [13, 15, 16, 18, 19]
 ```
 
-2026-11-10 13 → 2026-12-09 18（+5）
+2026-11-11 13 → 2026-12-10 19（+6）
 
 
 ---

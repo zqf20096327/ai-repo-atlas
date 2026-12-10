@@ -1,6 +1,6 @@
 # manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide
 
-⭐ 70 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 71 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向新手的 CoreGold 虚拟卡开卡与钱包绑定教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 76
-    line [8, 38, 55, 63, 70]
+    title "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 77
+    line [8, 38, 55, 63, 70, 71]
 ```
 
-2026-12-02 8 → 2026-12-09 70（+62）
+2026-12-02 8 → 2026-12-10 71（+63）
 
 
 ---

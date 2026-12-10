@@ -1,6 +1,6 @@
 # Vivek0712/document-ai-ontology-patterns-on-aws
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Vivek0712/document-ai-ontology-patterns-on-aws) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Vivek0712/document-ai-ontology-patterns-on-aws) · 个人维护
 
 **企业文档 RAG 的可复用模式集：答案逐条溯源到页面区域**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vivek0712/document-ai-ontology-patterns-on-aws 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 4（+0）
 
 
 ---

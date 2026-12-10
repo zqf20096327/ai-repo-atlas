@@ -1,6 +1,6 @@
 # featrs/featrs
 
-⭐ 74 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
+⭐ 76 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
 
 **Rust 特征工程库：基于 Polars 提供预处理转换器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "featrs/featrs 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 68 --> 75
-    line [69, 70, 71, 72, 73, 74, 74]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 68 --> 77
+    line [69, 70, 71, 72, 73, 74, 76]
 ```
 
-2026-11-10 69 → 2026-12-09 74（+5）
+2026-11-11 69 → 2026-12-10 76（+7）
 
 
 ---

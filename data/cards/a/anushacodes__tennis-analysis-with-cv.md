@@ -1,6 +1,6 @@
 # anushacodes/tennis-analysis-with-cv
 
-⭐ 14 · Jupyter Notebook · 推送 2025-12-14 · [GitHub](https://github.com/anushacodes/tennis-analysis-with-cv) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单相机网球视频分析流水线：检测球场、球员与球**
 

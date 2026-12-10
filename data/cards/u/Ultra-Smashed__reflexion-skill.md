@@ -1,6 +1,6 @@
 # Ultra-Smashed/reflexion-skill
 
-⭐ 9 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Ultra-Smashed/reflexion-skill) · [官网](https://thanisch.co/wissen/guides/reflexion-skill) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Ultra-Smashed/reflexion-skill) · [官网](https://thanisch.co/wissen/guides/reflexion-skill) · 个人维护 · 中文 README
 
 **给 Claude 用户的任务复盘 Skill：四问总结并把经验写入文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ultra-Smashed/reflexion-skill 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 3 --> 10
-    line [4, 6, 7, 8, 9, 9]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 3 --> 11
+    line [4, 6, 7, 8, 9, 10]
 ```
 
-2026-11-19 4 → 2026-12-09 9（+5）
+2026-11-19 4 → 2026-12-10 10（+6）
 
 
 ---

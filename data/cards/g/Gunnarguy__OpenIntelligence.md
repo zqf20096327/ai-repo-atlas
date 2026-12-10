@@ -1,6 +1,6 @@
 # Gunnarguy/OpenIntelligence
 
-⭐ 29 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
 
 **本地优先的 Apple 平台文档问答应用：引用溯源、离线运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gunnarguy/OpenIntelligence 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 29, 29]
+    title "Gunnarguy/OpenIntelligence 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 28 --> 35
+    line [30, 29, 34]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 30 → 2026-12-10 34（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vllm-project.github.io
 
-⭐ 79 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/vllm-project/vllm-project.github.io) · [官网](https://vllm.ai/blog) · 组织维护
+⭐ 79 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/vllm-project/vllm-project.github.io) · [官网](https://vllm.ai/blog) · 组织维护
 
 **vLLM 官方博客站点的 Jekyll 源码与博文写作指南**
 
@@ -44,12 +44,12 @@ vLLM 项目的 GitHub Pages 博客源码仓库，基于 Jekyll 与 Minima 主题
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-project.github.io 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-10"]
     y-axis "stars" 75 --> 80
     line [76, 78, 79, 79]
 ```
 
-2026-11-10 76 → 2026-12-09 79（+3）
+2026-11-11 76 → 2026-12-10 79（+3）
 
 
 ---

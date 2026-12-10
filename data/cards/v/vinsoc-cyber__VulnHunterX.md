@@ -1,6 +1,6 @@
 # vinsoc-cyber/VulnHunterX
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/vinsoc-cyber/VulnHunterX) · 组织维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/vinsoc-cyber/VulnHunterX) · 组织维护 · 中文 README
 
 **给安全工程师：静态分析结果配 LLM 多轮验证以甄别误报**
 
@@ -46,12 +46,12 @@ Python 框架，将 CodeQL/Semgrep/OpenGrep 的 SARIF 发现送入多轮 LLM 验
 ```mermaid
 xychart-beta
     title "vinsoc-cyber/VulnHunterX 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

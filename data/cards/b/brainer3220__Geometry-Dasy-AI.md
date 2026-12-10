@@ -1,6 +1,6 @@
 # brainer3220/Geometry-Dasy-AI
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brainer3220/Geometry-Dasy-AI) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/brainer3220/Geometry-Dasy-AI) · 个人维护
 
 **用 CNN 物体检测与 DQN 自动玩 Geometry Dash 的 AI 项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "brainer3220/Geometry-Dasy-AI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

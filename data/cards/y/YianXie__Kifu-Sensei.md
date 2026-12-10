@@ -41,6 +41,18 @@
 > L32: 4. Claude receives a structured prompt for each position — ASCII board with the played move and KataGo's top sugges
 > L44: - **Configurable reviews** — choose the Claude model, output language, number of comments, token budget, and custom
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YianXie/Kifu-Sensei 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b4c86d0cce72` · [字段定义](../../DATASET.md)*

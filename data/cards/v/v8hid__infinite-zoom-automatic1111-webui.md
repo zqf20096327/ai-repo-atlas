@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "v8hid/infinite-zoom-automatic1111-webui 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "v8hid/infinite-zoom-automatic1111-webui 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 669 --> 672
-    line [670, 671]
+    line [670, 671, 671]
 ```
 
-2026-11-10 670 → 2026-12-09 671（+1）
+2026-11-11 670 → 2026-12-10 671（+1）
 
 
 ---

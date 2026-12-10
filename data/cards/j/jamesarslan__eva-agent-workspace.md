@@ -1,6 +1,6 @@
 # jamesarslan/eva-agent-workspace
 
-⭐ 5 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
 
 **本地运行的个人 AI 工作台，托管和审批编码 agent 任务**
 
@@ -41,6 +41,18 @@ Eva 是一个运行在用户自己计算机上的私有 AI 工作空间，由后
 > L6:  Coding agents such as Claude Code and Codex do real work as checked, repeatable jobs on machines you own, and ask y
 > L19: - **Agents as checked jobs.** A *factory* turns a code folder into a repeatable recipe: a worker does the task in i
 > L104: - **Software factory.** `eva look <folder>` inspects a folder read-only and proposes how to check a change. `eva f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jamesarslan/eva-agent-workspace 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-09 5 → 2026-12-10 9（+4）
 
 
 ---

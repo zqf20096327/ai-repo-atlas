@@ -1,6 +1,6 @@
 # mibazarow/meha
 
-⭐ 4 · Kotlin · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/mibazarow/meha) · 个人维护
+⭐ 5 · Kotlin · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/mibazarow/meha) · 个人维护
 
 **面向 Android 用户的本地 AI agent 应用，执行设备操作任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mibazarow/meha 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-21 3 → 2026-12-09 4（+1）
+2026-11-21 3 → 2026-12-10 5（+2）
 
 
 ---

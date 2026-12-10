@@ -1,6 +1,6 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,254 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护 · 中文 README
+⭐ 2,255 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护 · 中文 README
 
 **面向学习者/研究者的上下文学习与提示工程论文资源清单**
 
@@ -45,12 +45,12 @@ EgoAlpha Lab 维护的 awesome 类型资源清单，收录 In-Context Learning�
 ```mermaid
 xychart-beta
     title "EgoAlpha/prompt-in-context-learning 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 2250 --> 2255
-    line [2251, 2252, 2253, 2251, 2252, 2253, 2254, 2254]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 2250 --> 2256
+    line [2251, 2252, 2253, 2251, 2252, 2253, 2254, 2255]
 ```
 
-2026-11-10 2,251 → 2026-12-09 2,254（+3）
+2026-11-11 2,251 → 2026-12-10 2,255（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # paulburgess1357/nvim-mcp
 
-⭐ 69 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/paulburgess1357/nvim-mcp) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/paulburgess1357/nvim-mcp) · 个人维护
 
 **连接 AI agent 与运行中 Neovim 会话的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paulburgess1357/nvim-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 66 --> 70
-    line [67, 68, 69, 69]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 66 --> 71
+    line [67, 68, 69, 70]
 ```
 
-2026-11-10 67 → 2026-12-09 69（+2）
+2026-11-11 67 → 2026-12-10 70（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DrVrej/VJ-Base
 
-⭐ 127 · Lua · 推送 2026-12-03 · [GitHub](https://github.com/DrVrej/VJ-Base) · [官网](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821) · 个人维护
+⭐ 127 · Lua · 推送 2026-12-09 · [GitHub](https://github.com/DrVrej/VJ-Base) · [官网](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821) · 个人维护
 
 **Garry's Mod 插件基础框架，用于开发 NPC、武器与实体插件**
 
@@ -42,12 +42,12 @@ VJ Base 于 2012 年建立，用于协助开发 Garry's Mod 插件。其以脚�
 ```mermaid
 xychart-beta
     title "DrVrej/VJ-Base 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 126 --> 128
     line [127, 127]
 ```
 
-2026-11-10 127 → 2026-12-09 127（+0）
+2026-11-11 127 → 2026-12-10 127（+0）
 
 
 ---

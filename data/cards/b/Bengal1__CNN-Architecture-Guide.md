@@ -1,6 +1,6 @@
 # Bengal1/CNN-Architecture-Guide
 
-⭐ 49 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Bengal1/CNN-Architecture-Guide) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Bengal1/CNN-Architecture-Guide) · 个人维护
 
 **面向初学者的 PyTorch CNN 构建教程（理论+代码）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Bengal1/CNN-Architecture-Guide 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-11-10 48 → 2026-12-09 49（+1）
+2026-11-11 48 → 2026-12-10 50（+2）
 
 
 ---

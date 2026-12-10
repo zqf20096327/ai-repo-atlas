@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jgouviergmail/LIA-Assistant 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 78 --> 84
-    line [79, 80, 83, 83]
+    title "jgouviergmail/LIA-Assistant 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 79 --> 84
+    line [80, 83, 83]
 ```
 
-2026-11-10 79 → 2026-12-09 83（+4）
+2026-11-11 80 → 2026-12-10 83（+3）
 
 
 ---

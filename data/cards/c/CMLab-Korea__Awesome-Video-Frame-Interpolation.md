@@ -1,6 +1,6 @@
 # CMLab-Korea/Awesome-Video-Frame-Interpolation
 
-⭐ 174 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) · 组织维护
+⭐ 175 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) · 组织维护
 
 **面向 VFI 研究者的视频帧插值论文综述清单（250+ 篇）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CMLab-Korea/Awesome-Video-Frame-Interpolation 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 170 --> 175
-    line [171, 172, 173, 174, 174]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 170 --> 176
+    line [171, 172, 173, 174, 175]
 ```
 
-2026-11-10 171 → 2026-12-09 174（+3）
+2026-11-11 171 → 2026-12-10 175（+4）
 
 
 ---

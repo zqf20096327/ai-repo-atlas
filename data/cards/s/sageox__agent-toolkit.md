@@ -1,6 +1,6 @@
 # sageox/agent-toolkit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/sageox/agent-toolkit) · [官网](https://sageox.ai) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sageox/agent-toolkit) · [官网](https://sageox.ai) · 组织维护
 
 **自托管 AI 协作 agent 工具包：一个模型多渠道回复团队消息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sageox/agent-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

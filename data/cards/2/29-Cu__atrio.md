@@ -1,6 +1,6 @@
 # 29-Cu/atrio
 
-⭐ 44 · JavaScript · CC-BY-4.0 · 推送 2026-07-11 · [GitHub](https://github.com/29-Cu/atrio) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · CC-BY-4.0 · 推送 2026-07-11 · [GitHub](https://github.com/29-Cu/atrio) · 个人维护 · 中文 README
 
 **自托管 AI 人格会客厅：朋友凭一次性链接与你的 AI 聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "29-Cu/atrio 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 45]
 ```
 
-2026-11-10 42 → 2026-12-09 44（+2）
+2026-11-11 42 → 2026-12-10 45（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # EU-ECDC/episomer
 
-⭐ 73 · R · EUPL-1.2 · 推送 2026-11-27 · [GitHub](https://github.com/EU-ECDC/episomer) · 组织维护
+⭐ 74 · R · EUPL-1.2 · 推送 2026-11-27 · [GitHub](https://github.com/EU-ECDC/episomer) · 组织维护
 
 **公共卫生机构用社交媒体数据做疫情早期信号检测的 R 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EU-ECDC/episomer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 71 --> 75
+    line [72, 73, 74]
 ```
 
-2026-11-10 72 → 2026-12-09 73（+1）
+2026-11-11 72 → 2026-12-10 74（+2）
 
 
 ---

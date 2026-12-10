@@ -1,6 +1,6 @@
 # benjamincanac/nuxt-agent-discovery
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/benjamincanac/nuxt-agent-discovery) · [官网](https://nuxt-agent-discovery.vercel.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/benjamincanac/nuxt-agent-discovery) · [官网](https://nuxt-agent-discovery.vercel.app) · 个人维护
 
 **让 Nuxt 站点对 AI agent 可读的发现模块：markdown 协商与发现文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benjamincanac/nuxt-agent-discovery 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

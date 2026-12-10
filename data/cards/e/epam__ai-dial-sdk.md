@@ -1,6 +1,6 @@
 # epam/ai-dial-sdk
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/epam/ai-dial-sdk) · [官网](https://dialx.ai) · 组织维护
+⭐ 203 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/epam/ai-dial-sdk) · [官网](https://dialx.ai) · 组织维护
 
 **为 AI DIAL 平台构建应用与模型适配器的 Python SDK**
 
@@ -44,13 +44,13 @@ EPAM 维护的 Python 框架，用于开发 AI DIAL 平台的应用与模型适�
 
 ```mermaid
 xychart-beta
-    title "epam/ai-dial-sdk 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 201 --> 204
-    line [202, 203, 203]
+    title "epam/ai-dial-sdk 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 202 --> 204
+    line [203, 203]
 ```
 
-2026-11-10 202 → 2026-12-09 203（+1）
+2026-11-11 203 → 2026-12-10 203（+0）
 
 
 ---

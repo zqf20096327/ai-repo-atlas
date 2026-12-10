@@ -1,6 +1,6 @@
 # temporalio/skill-temporal-developer
 
-⭐ 244 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/temporalio/skill-temporal-developer) · [官网](https://temporal.io) · 组织维护
+⭐ 245 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/temporalio/skill-temporal-developer) · [官网](https://temporal.io) · 组织维护
 
 **给编码 agent 用的 Temporal 开发技能包**
 
@@ -45,12 +45,12 @@ Temporal 官方发布的开发技能（skill），供开发者在构建 Temporal
 ```mermaid
 xychart-beta
     title "temporalio/skill-temporal-developer 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 236 --> 245
-    line [237, 238, 239, 240, 241, 242, 243, 244]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 237 --> 246
+    line [238, 239, 240, 241, 242, 243, 244, 245]
 ```
 
-2026-11-10 237 → 2026-12-09 244（+7）
+2026-11-11 238 → 2026-12-10 245（+7）
 
 
 ---

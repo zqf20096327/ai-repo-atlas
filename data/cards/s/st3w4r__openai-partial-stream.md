@@ -1,6 +1,6 @@
 # st3w4r/openai-partial-stream
 
-⭐ 124 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/st3w4r/openai-partial-stream) · [官网](https://partial.stream/) · 个人维护
+⭐ 123 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/st3w4r/openai-partial-stream) · [官网](https://partial.stream/) · 个人维护
 
 **将 LLM 令牌流边收边解析为可用 JSON 对象的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "st3w4r/openai-partial-stream 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 123 --> 125
-    line [124, 124]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 122 --> 125
+    line [124, 123]
 ```
 
-2026-11-10 124 → 2026-12-09 124（+0）
+2026-11-11 124 → 2026-12-10 123（-1）
 
 
 ---

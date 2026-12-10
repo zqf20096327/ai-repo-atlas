@@ -1,6 +1,6 @@
 # Stellenbosch-Technologies/rhebok
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
 
 **为 AI 编码 agent 提供本地检索与记忆的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Stellenbosch-Technologies/rhebok 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-10"]
     y-axis "stars" 3 --> 15
     line [4, 8, 12, 13, 14, 14]
 ```
 
-2026-11-26 4 → 2026-12-09 14（+10）
+2026-11-26 4 → 2026-12-10 14（+10）
 
 
 ---

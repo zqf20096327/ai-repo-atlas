@@ -1,6 +1,6 @@
 # Protovibe-Studio/protovibe-studio
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Protovibe-Studio/protovibe-studio) · [官网](https://protovibe-studio.github.io/) · 组织维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Protovibe-Studio/protovibe-studio) · [官网](https://protovibe-studio.github.io/) · 组织维护
 
 **面向 React+Tailwind 的可视化 Web 构建器，可搭配自有 AI agent**
 
@@ -45,12 +45,12 @@ Protovibe Studio 是一个可视化编辑的 Web 构建工具，用于快速创�
 ```mermaid
 xychart-beta
     title "Protovibe-Studio/protovibe-studio 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # alperenyslz/orkestra
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alperenyslz/orkestra) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alperenyslz/orkestra) · 个人维护 · 中文 README
 
 **编排多个编码 CLI 与模型端点协作完成开发任务的指挥框架**
 
@@ -39,6 +39,18 @@
 
 > L11: Give a coding task to Claude Code, Codex CLI, or Gemini CLI. That session acts as the conductor. It breaks the task
 > L63: Run `ork-setup instrument add` for an OpenAI-compatible or Anthropic-compatible endpoint. For a CLI or a Claude Cod
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alperenyslz/orkestra 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-09 5 → 2026-12-10 6（+1）
 
 
 ---

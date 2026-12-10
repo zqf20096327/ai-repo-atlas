@@ -1,6 +1,6 @@
 # Wyrcan-io/roadmap
 
-⭐ 18 · HTML · 推送 2026-09-10 · [GitHub](https://github.com/Wyrcan-io/roadmap) · [官网](https://wyrcan-io.github.io/roadmap/) · 个人维护
+⭐ 19 · HTML · 推送 2026-09-10 · [GitHub](https://github.com/Wyrcan-io/roadmap) · [官网](https://wyrcan-io.github.io/roadmap/) · 个人维护
 
 **AI/ML×云×DevOps×MLOps 12 阶段工程师学习路线图（12-24 个月）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wyrcan-io/roadmap 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

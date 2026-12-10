@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Kalit31/Drone-Detection-and-Identification-using-RF-signals 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

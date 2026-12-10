@@ -1,6 +1,6 @@
 # tocreator/tostore
 
-⭐ 67 · Dart · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tocreator/tostore) · [官网](https://pub.dev/packages/tostore) · 个人维护 · 中文 README
+⭐ 67 · Dart · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tocreator/tostore) · [官网](https://pub.dev/packages/tostore) · 个人维护 · 中文 README
 
 **面向 Flutter/Dart 的多模型数据引擎：本地+分布式，含向量与混合检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tocreator/tostore 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-10"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 67, 67]
 ```
 
-2026-11-10 67 → 2026-12-09 67（+0）
+2026-11-11 67 → 2026-12-10 67（+0）
 
 
 ---

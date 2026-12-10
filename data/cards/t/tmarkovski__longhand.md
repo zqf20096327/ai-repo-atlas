@@ -1,6 +1,6 @@
 # tmarkovski/longhand
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/tmarkovski/longhand) · [官网](http://trylonghand.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/tmarkovski/longhand) · [官网](http://trylonghand.com) · 个人维护
 
 **网页与移动端的神经网络手写生成 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tmarkovski/longhand 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-22", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-09 10（+0）
+2026-11-22 10 → 2026-12-10 11（+1）
 
 
 ---

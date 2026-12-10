@@ -1,6 +1,6 @@
 # CharlieGalvin/lexsi-labs-reflexive-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
 
 **Agent 幻觉自愈训练环：检测失败并重训模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CharlieGalvin/lexsi-labs-reflexive-agent 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-04 3 → 2026-12-09 5（+2）
+2026-12-04 3 → 2026-12-10 6（+3）
 
 
 ---

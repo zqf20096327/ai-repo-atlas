@@ -1,6 +1,6 @@
 # solvela-ai/solvela
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/solvela-ai/solvela) · [官网](https://solvela.ai) · 组织维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/solvela-ai/solvela) · [官网](https://solvela.ai) · 组织维护
 
 **面向 AI agent 的 Solana 链上 USDC 支付型 LLM API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "solvela-ai/solvela 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

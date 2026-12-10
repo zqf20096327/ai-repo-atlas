@@ -1,6 +1,6 @@
 # kibae/pg_onnx
 
-⭐ 63 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kibae/pg_onnx) · 个人维护
+⭐ 63 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kibae/pg_onnx) · 个人维护
 
 **PostgreSQL 扩展：在库内对 ONNX 模型执行 ML 推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kibae/pg_onnx 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-10 63 → 2026-12-09 63（+0）
+2026-11-11 63 → 2026-12-10 63（+0）
 
 
 ---

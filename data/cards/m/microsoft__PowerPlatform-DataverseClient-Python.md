@@ -1,6 +1,6 @@
 # microsoft/PowerPlatform-DataverseClient-Python
 
-⭐ 64 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/PowerPlatform-DataverseClient-Python) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/PowerPlatform-DataverseClient-Python) · 组织维护
 
 **微软 Dataverse 官方 Python SDK：以 Python 访问与操作业务数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/PowerPlatform-DataverseClient-Python 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-08 63 → 2026-12-09 64（+1）
+2026-11-11 63 → 2026-12-10 64（+1）
 
 
 ---

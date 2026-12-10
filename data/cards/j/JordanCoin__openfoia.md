@@ -1,6 +1,6 @@
 # JordanCoin/openfoia
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/JordanCoin/openfoia) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/JordanCoin/openfoia) · 个人维护
 
 **本地优先的 FOIA 调查工具包：文档提取、实体抽取与请求跟踪**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JordanCoin/openfoia 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

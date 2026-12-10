@@ -1,6 +1,6 @@
 # harleyszhang/llm_note
 
-⭐ 897 · Python · 推送 2026-08-19 · [GitHub](https://github.com/harleyszhang/llm_note) · 个人维护 · 中文 README
+⭐ 896 · Python · 推送 2026-08-19 · [GitHub](https://github.com/harleyszhang/llm_note) · 个人维护 · 中文 README
 
 **LLM 推理与高性能计算学习笔记库（含付费自制推理框架课程）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harleyszhang/llm_note 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-10"]
     y-axis "stars" 895 --> 899
-    line [896, 897, 898, 897, 897]
+    line [896, 897, 898, 897, 896]
 ```
 
-2026-11-10 896 → 2026-12-09 897（+1）
+2026-11-11 896 → 2026-12-10 896（+0）
 
 
 ---

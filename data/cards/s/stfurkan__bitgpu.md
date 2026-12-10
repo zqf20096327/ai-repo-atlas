@@ -1,6 +1,6 @@
 # stfurkan/bitgpu
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/stfurkan/bitgpu) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/stfurkan/bitgpu) · 个人维护
 
 **浏览器端 1-bit LLM 的 WebGPU 推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stfurkan/bitgpu 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

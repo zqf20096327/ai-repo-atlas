@@ -1,6 +1,6 @@
 # codingjoe/VoIP
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/codingjoe/VoIP) · [官网](https://codingjoe.dev/VoIP/) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/codingjoe/VoIP) · [官网](https://codingjoe.dev/VoIP/) · 个人维护
 
 **异步 Python VoIP 库，支持语音转录与 AI 语音通话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codingjoe/VoIP 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

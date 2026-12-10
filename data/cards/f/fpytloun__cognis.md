@@ -1,6 +1,6 @@
 # fpytloun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/fpytloun/cognis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 Agent OS：构建、对话、委派与安全执行 AI 代理工作**
 
@@ -11,7 +11,7 @@ Cognis 是自托管的云原生 Agent 操作系统，采用 controller/executors
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

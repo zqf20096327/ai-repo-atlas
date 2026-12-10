@@ -1,6 +1,6 @@
 # brainlife/ezbids
 
-⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
 
 **神经科学数据到 BIDS 标准的转换工具，本地去标识**
 
@@ -46,12 +46,12 @@ ezBIDS 将神经生理（EEG/MEG/iEEG/NIRS/EMG）、神经影像（MRI/PET）与
 ```mermaid
 xychart-beta
     title "brainlife/ezbids 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-09 32（+0）
+2026-11-26 32 → 2026-12-10 32（+0）
 
 
 ---

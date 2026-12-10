@@ -1,6 +1,6 @@
 # stepfun-ai/StepDeepResearch
 
-⭐ 574 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/stepfun-ai/StepDeepResearch) · 组织维护 · 中文 README
+⭐ 575 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/stepfun-ai/StepDeepResearch) · 组织维护 · 中文 README
 
 **端到端深度研究 agent 模型：自主探索信息并生成专业调研报告**
 
@@ -45,12 +45,12 @@ StepFun（阶跃星辰）发布的深度研究 agent 模型，基于 ReAct 单 a
 ```mermaid
 xychart-beta
     title "stepfun-ai/StepDeepResearch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 573 --> 577
-    line [576, 575, 574, 574]
+    line [576, 575, 574, 575]
 ```
 
-2026-11-10 576 → 2026-12-09 574（-2）
+2026-11-11 576 → 2026-12-10 575（-1）
 
 
 ---

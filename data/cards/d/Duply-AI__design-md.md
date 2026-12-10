@@ -1,6 +1,6 @@
 # Duply-AI/design-md
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/Duply-AI/design-md) · [官网](https://duply.ai) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/Duply-AI/design-md) · [官网](https://duply.ai) · 组织维护
 
 **给 AI 编码代理用的 311 份真实产品设计系统 DESIGN.md 文件集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Duply-AI/design-md 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 11（+1）
 
 
 ---

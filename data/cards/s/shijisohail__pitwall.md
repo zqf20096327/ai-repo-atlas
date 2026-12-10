@@ -1,6 +1,6 @@
 # shijisohail/pitwall
 
-⭐ 3 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/shijisohail/pitwall) · [官网](https://shijisohail.github.io/pitwall/) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shijisohail/pitwall) · [官网](https://shijisohail.github.io/pitwall/) · 个人维护
 
 **多会话管理 Claude Code 的原生 macOS 桌面 GUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shijisohail/pitwall 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 3（+0）
 
 
 ---

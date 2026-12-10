@@ -1,56 +1,56 @@
 {
- "total": 52285,
+ "total": 52838,
  "shard_key": "crc32(fn)%8",
  "sort": "fn 字典序(片内)",
- "generated_at": "2026-12-09 22:03:47",
+ "generated_at": "2026-12-10 11:20:04",
  "parts": [
   {
    "file": "part00.jsonl",
-   "cards": 6542,
-   "bytes": 17440465,
-   "sha256": "737fb10a14c171e9"
+   "cards": 6610,
+   "bytes": 17609605,
+   "sha256": "b753a7ff50c091de"
   },
   {
    "file": "part01.jsonl",
-   "cards": 6616,
-   "bytes": 17653094,
-   "sha256": "f6f98ad30443db38"
+   "cards": 6682,
+   "bytes": 17821848,
+   "sha256": "ddb42d514c7b7adf"
   },
   {
    "file": "part02.jsonl",
-   "cards": 6416,
-   "bytes": 17125693,
-   "sha256": "bb33d6103a121735"
+   "cards": 6486,
+   "bytes": 17301633,
+   "sha256": "d46fb0d261a5cb1c"
   },
   {
    "file": "part03.jsonl",
-   "cards": 6478,
-   "bytes": 17320441,
-   "sha256": "06c68afd13d1b829"
+   "cards": 6556,
+   "bytes": 17520906,
+   "sha256": "393259599dc8f061"
   },
   {
    "file": "part04.jsonl",
-   "cards": 6593,
-   "bytes": 17640576,
-   "sha256": "e3427c1481387682"
+   "cards": 6673,
+   "bytes": 17843483,
+   "sha256": "616d1dd2edfbf9dd"
   },
   {
    "file": "part05.jsonl",
-   "cards": 6620,
-   "bytes": 17670896,
-   "sha256": "924aaf49f2e37c62"
+   "cards": 6692,
+   "bytes": 17854085,
+   "sha256": "28b0291f6acda194"
   },
   {
    "file": "part06.jsonl",
-   "cards": 6557,
-   "bytes": 17525186,
-   "sha256": "28be36afb72e5066"
+   "cards": 6615,
+   "bytes": 17664426,
+   "sha256": "0fb91b81a6d5e80c"
   },
   {
    "file": "part07.jsonl",
-   "cards": 6463,
-   "bytes": 17306362,
-   "sha256": "3620604410fcc6f3"
+   "cards": 6524,
+   "bytes": 17458054,
+   "sha256": "7281f94854357a10"
   }
  ]
 }

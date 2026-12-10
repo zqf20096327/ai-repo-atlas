@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "janishar/data-analytics-project-template 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 131 --> 133
     line [132, 132]
 ```
 
-2026-11-10 132 → 2026-12-09 132（+0）
+2026-11-11 132 → 2026-12-10 132（+0）
 
 
 ---

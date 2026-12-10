@@ -1,6 +1,6 @@
 # chipmates/agoracosmica
 
-⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/chipmates/agoracosmica) · [官网](https://agoracosmica.org)
+⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/chipmates/agoracosmica) · [官网](https://agoracosmica.org)
 
 **面向学习者：可对话的30位历史人物语音故事图书馆（英/德）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chipmates/agoracosmica 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-09"]
+    title "chipmates/agoracosmica 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 149 --> 155
-    line [150, 151, 152, 153, 154]
+    line [150, 151, 152, 153, 154, 154]
 ```
 
-2026-11-10 150 → 2026-12-09 154（+4）
+2026-11-11 150 → 2026-12-10 154（+4）
 
 
 ---

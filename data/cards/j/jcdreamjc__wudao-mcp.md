@@ -1,6 +1,6 @@
 # jcdreamjc/wudao-mcp
 
-⭐ 11 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/jcdreamjc/wudao-mcp) · [官网](https://data.quicktiny.cn/) · 组织维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jcdreamjc/wudao-mcp) · [官网](https://data.quicktiny.cn/) · 组织维护 · 中文 README
 
 **面向 AI agent 的 A 股行情数据远程 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jcdreamjc/wudao-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

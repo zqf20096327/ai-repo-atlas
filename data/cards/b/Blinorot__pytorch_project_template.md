@@ -1,6 +1,6 @@
 # Blinorot/pytorch_project_template
 
-⭐ 259 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/Blinorot/pytorch_project_template) · 个人维护
+⭐ 258 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/Blinorot/pytorch_project_template) · 个人维护
 
 **面向深度学习研究者的 PyTorch 项目模板，支持多卡多机训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blinorot/pytorch_project_template 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 256 --> 260
-    line [257, 258, 259, 259]
+    title "Blinorot/pytorch_project_template 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 257 --> 260
+    line [258, 259, 258]
 ```
 
-2026-11-10 257 → 2026-12-09 259（+2）
+2026-11-11 258 → 2026-12-10 258（+0）
 
 
 ---

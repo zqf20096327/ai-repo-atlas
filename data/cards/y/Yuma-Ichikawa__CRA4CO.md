@@ -45,12 +45,12 @@ NeurIPS 2024 论文 Controlling Continuous Relaxation for Combinatorial Optimiza
 ```mermaid
 xychart-beta
     title "Yuma-Ichikawa/CRA4CO 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

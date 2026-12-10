@@ -1,6 +1,6 @@
 # zjunlp/LookAheadTuning
 
-⭐ 17 · Python · MIT · 推送 2025-12-14 · [GitHub](https://github.com/zjunlp/LookAheadTuning) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **通过部分答案预览改造训练数据以保持模型安全性的微调方法**
 
@@ -11,7 +11,7 @@ WSDM 2026 论文 LookAhead Tuning 的官方代码库，提供两种数据中心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

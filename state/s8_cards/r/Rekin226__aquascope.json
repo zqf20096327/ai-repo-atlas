@@ -1,1 +1,85 @@
-{"fn": "Rekin226/aquascope", "sha": "d5bed5e4e710", "source": "readme", "identity": {"one_liner": "面向水文研究者：浏览器内统一 38 个全球水数据源并做可复现河流分析", "review": "以 Python 库与浏览器应用形式提供：将 38 个全球水数据源统一到一个 Python schema，提供洪水频率计算、FAO-56 作物需水等 26 条分析流水线，并给出含 75,951 个站点目录的开放数据档案。核心 Explorer 工作流无需安装与 API key；可选接入 LLM 用于规划研究步骤、按自然语言操作地图与撰写报告文字，数值一律由代码计算而非模型生成，LLM 输出设有支出上限。提供 PyPI 安装、CLI、MCP 工具与浏览器内演示。", "highlights": ["统一 38 个全球水数据源的单一 Python API", "浏览器内运行，核心工作流无需安装与 API key", "AI 引擎对 27 种研究方法打分并自动执行 26 条分析流水线", "导出兼容 HEC-HMS/HEC-RAS/SWMM/MODFLOW 6 及 R、QGIS、DuckDB、Julia"], "use_cases": ["查找河流测站并下载其可用记录与图表", "复现已发布的水文研究计划到其他测站", "在浏览器中做洪水淹没与汇流计算并导出 Word/Excel 报告", "通过 MCP 客户端调用测站检索与时序分析工具"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "permissive", "deploy": "library", "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["水文/水资源", "开放数据", "地理空间分析", "科研工具", "MCP"], "domain": "环境科学/水文学", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic", "groq", "ollama"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["README 提供中文等多语言版本入口"]}, "trust": {"confidence": "high", "evidence": ["L36: AquaScope unifies **38 global water-data sources** behind one Python schema, then layers a full scientific computing sta", "L8: No installation; core Explorer workflows need no API key.", "L95: logged and can be undone, and all of it works without a key. With Chrome's built-in model or"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-09", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "Rekin226/aquascope",
+ "sha": "d5bed5e4e710",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向水文研究者：浏览器内统一 38 个全球水数据源并做可复现河流分析",
+  "review": "以 Python 库与浏览器应用形式提供：将 38 个全球水数据源统一到一个 Python schema，提供洪水频率计算、FAO-56 作物需水等 26 条分析流水线，并给出含 75,951 个站点目录的开放数据档案。核心 Explorer 工作流无需安装与 API key；可选接入 LLM 用于规划研究步骤、按自然语言操作地图与撰写报告文字，数值一律由代码计算而非模型生成，LLM 输出设有支出上限。提供 PyPI 安装、CLI、MCP 工具与浏览器内演示。",
+  "highlights": [
+   "统一 38 个全球水数据源的单一 Python API",
+   "浏览器内运行，核心工作流无需安装与 API key",
+   "AI 引擎对 27 种研究方法打分并自动执行 26 条分析流水线",
+   "导出兼容 HEC-HMS/HEC-RAS/SWMM/MODFLOW 6 及 R、QGIS、DuckDB、Julia"
+  ],
+  "use_cases": [
+   "查找河流测站并下载其可用记录与图表",
+   "复现已发布的水文研究计划到其他测站",
+   "在浏览器中做洪水淹没与汇流计算并导出 Word/Excel 报告",
+   "通过 MCP 客户端调用测站检索与时序分析工具"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "水文/水资源",
+   "开放数据",
+   "地理空间分析",
+   "科研工具",
+   "MCP"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic",
+   "groq",
+   "ollama"
+  ],
+  "scenario_tags_v2": [
+   "research-tools"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "README 提供中文等多语言版本入口"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L36: AquaScope unifies **38 global water-data sources** behind one Python schema, then layers a full scientific computing sta",
+   "L8: No installation; core Explorer workflows need no API key.",
+   "L95: logged and can be undone, and all of it works without a key. With Chrome's built-in model or"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-09",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

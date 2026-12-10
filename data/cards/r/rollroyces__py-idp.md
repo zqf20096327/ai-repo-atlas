@@ -1,6 +1,6 @@
 # rollroyces/py-idp
 
-⭐ 298 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rollroyces/py-idp) · [官网](https://pypi.org/project/py-idp/) · 个人维护 · 中文 README
+⭐ 297 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rollroyces/py-idp) · [官网](https://rollroyces.github.io/py-idp/) · 个人维护 · 中文 README
 
 **Python 智能文档处理框架：六阶段流水线完成文档解析与结构化抽取**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rollroyces/py-idp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
+    title "rollroyces/py-idp 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 296 --> 299
-    line [297, 298, 298]
+    line [298, 297]
 ```
 
-2026-11-10 297 → 2026-12-09 298（+1）
+2026-11-11 298 → 2026-12-10 297（-1）
 
 
 ---

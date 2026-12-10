@@ -1,6 +1,6 @@
 # clidey/deptrust
 
-⭐ 62 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
+⭐ 62 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
 
 **为 AI agent 检查多语言包依赖已知漏洞的本地 CLI**
 
@@ -47,12 +47,12 @@ deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、cr
 ```mermaid
 xychart-beta
     title "clidey/deptrust 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-10 62 → 2026-12-09 62（+0）
+2026-11-11 62 → 2026-12-10 62（+0）
 
 
 ---

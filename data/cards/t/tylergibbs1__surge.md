@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tylergibbs1/surge 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    title "tylergibbs1/surge 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 27（+1）
+2026-11-11 27 → 2026-12-10 27（+0）
 
 
 ---

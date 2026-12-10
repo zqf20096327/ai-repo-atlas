@@ -1,6 +1,6 @@
 # dzhioev/bro
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dzhioev/bro) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dzhioev/bro) · 个人维护
 
 **面向开发者的多 AI agent 声明式框架：一处声明、沙箱运行**
 
@@ -46,12 +46,12 @@ Python 框架，将每个 agent（bro）的提示词、工具、密钥、流程�
 ```mermaid
 xychart-beta
     title "dzhioev/bro 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

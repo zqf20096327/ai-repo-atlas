@@ -1,6 +1,6 @@
 # Cassette-Editor/oh-my-cassette
 
-⭐ 219 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Cassette-Editor/oh-my-cassette) · [官网](https://cassette-editor.github.io/oh-my-cassette/) · 组织维护 · 中文 README
+⭐ 218 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Cassette-Editor/oh-my-cassette) · [官网](https://cassette-editor.github.io/oh-my-cassette/) · 组织维护 · 中文 README
 
 **把 Claude Code 等编程代理接入 Cassette 云端视频剪辑服务的 MCP 桥**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cassette-Editor/oh-my-cassette 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
+    title "Cassette-Editor/oh-my-cassette 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 216 --> 222
-    line [217, 218, 220, 219, 220, 219, 218, 219, 220, 221, 218, 217, 219, 219]
+    line [218, 220, 219, 220, 219, 218, 219, 220, 221, 218, 217, 219, 218]
 ```
 
-2026-11-10 217 → 2026-12-09 219（+2）
+2026-11-11 218 → 2026-12-10 218（+0）
 
 
 ---

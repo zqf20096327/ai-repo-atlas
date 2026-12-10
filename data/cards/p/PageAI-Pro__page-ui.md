@@ -1,6 +1,6 @@
 # PageAI-Pro/page-ui
 
-⭐ 1,698 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/PageAI-Pro/page-ui) · [官网](https://pageai.pro) · 组织维护
+⭐ 1,700 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/PageAI-Pro/page-ui) · [官网](https://pageai.pro) · 组织维护
 
 **React/Next.js 落地页组件与模板库，复制粘贴即用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PageAI-Pro/page-ui 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 1696 --> 1700
-    line [1698, 1699, 1698, 1697, 1698, 1698]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 1696 --> 1701
+    line [1698, 1699, 1698, 1697, 1698, 1700]
 ```
 
-2026-11-10 1,698 → 2026-12-09 1,698（+0）
+2026-11-11 1,698 → 2026-12-10 1,700（+2）
 
 
 ---

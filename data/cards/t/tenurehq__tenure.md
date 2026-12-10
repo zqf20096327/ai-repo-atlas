@@ -1,6 +1,6 @@
 # tenurehq/tenure
 
-⭐ 31 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tenurehq/tenure) · [官网](https://tenureai.dev) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tenurehq/tenure) · [官网](https://tenureai.dev) · 组织维护
 
 **为 AI 客户端与 agent 提供本地共享记忆与治理代理层**
 
@@ -45,12 +45,12 @@ Tenure 以本地代理形式运行在 AI 客户端与上游模型之间：观察
 ```mermaid
 xychart-beta
     title "tenurehq/tenure 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 29 --> 33
+    line [32, 31, 30]
 ```
 
-2026-11-10 32 → 2026-12-09 31（-1）
+2026-11-11 32 → 2026-12-10 30（-2）
 
 
 ---

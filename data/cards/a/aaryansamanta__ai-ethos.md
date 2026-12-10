@@ -1,6 +1,6 @@
 # aaryansamanta/ai-ethos
 
-⭐ 496 · PHP · 推送 2026-09-20 · [GitHub](https://github.com/aaryansamanta/ai-ethos) · [官网](https://www.aiethos.org) · 组织维护
+⭐ 495 · PHP · 推送 2026-09-20 · [GitHub](https://github.com/aaryansamanta/ai-ethos) · [官网](https://www.aiethos.org) · 组织维护
 
 **非营利组织官网源码：面向弱势学习者的多语言 AI 辅导**
 
@@ -46,12 +46,12 @@ AI Ethos, Inc. 是 501(c)(3) 非营利组织，本仓库为其官网 aiethos.org
 ```mermaid
 xychart-beta
     title "aaryansamanta/ai-ethos 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 495 --> 498
-    line [497, 496, 496]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 494 --> 498
+    line [497, 496, 495]
 ```
 
-2026-11-10 497 → 2026-12-09 496（-1）
+2026-11-11 497 → 2026-12-10 495（-2）
 
 
 ---

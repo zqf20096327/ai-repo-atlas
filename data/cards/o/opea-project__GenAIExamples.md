@@ -1,6 +1,6 @@
 # opea-project/GenAIExamples
 
-⭐ 738 · Shell · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/opea-project/GenAIExamples) · [官网](https://opea.dev) · 组织维护
+⭐ 740 · Shell · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/opea-project/GenAIExamples) · [官网](https://opea.dev) · 组织维护
 
 **面向开发者的企业级 GenAI 应用示例集，展示 OPEA 流水线部署**
 
@@ -46,12 +46,12 @@ OPEA 项目旗下的生成式 AI 示例合集，收录 ChatQnA（RAG 问答）�
 ```mermaid
 xychart-beta
     title "opea-project/GenAIExamples 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-12-10"]
     y-axis "stars" 737 --> 741
-    line [740, 739, 738, 738]
+    line [740, 739, 738, 740]
 ```
 
-2026-11-10 740 → 2026-12-09 738（-2）
+2026-11-11 740 → 2026-12-10 740（+0）
 
 
 ---

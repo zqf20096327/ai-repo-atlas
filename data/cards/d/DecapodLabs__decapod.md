@@ -1,6 +1,6 @@
 # DecapodLabs/decapod
 
-⭐ 243 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DecapodLabs/decapod) · [官网](https://decapodlabs.ai) · 组织维护
+⭐ 243 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DecapodLabs/decapod) · [官网](https://decapodlabs.ai) · 组织维护
 
 **为编码 agent 提供仓库级治理内核与验证证据追踪**
 
@@ -45,12 +45,12 @@ Decapod 是一个 Rust CLI 治理内核，为编码 agent 提供持久化状态�
 ```mermaid
 xychart-beta
     title "DecapodLabs/decapod 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 237 --> 244
     line [238, 239, 240, 242, 243, 242, 243, 243]
 ```
 
-2026-11-10 238 → 2026-12-09 243（+5）
+2026-11-11 238 → 2026-12-10 243（+5）
 
 
 ---

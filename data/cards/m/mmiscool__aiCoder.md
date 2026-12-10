@@ -1,6 +1,6 @@
 # mmiscool/aiCoder
 
-⭐ 200 · JavaScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/mmiscool/aiCoder) · [官网](https://www.npmjs.com/package/aicodertool) · 个人维护
+⭐ 199 · JavaScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/mmiscool/aiCoder) · [官网](https://www.npmjs.com/package/aicodertool) · 个人维护
 
 **面向 JavaScript 的 AI 编码助手：本地 Web UI 合并 LLM 代码片段**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mmiscool/aiCoder 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 199 --> 203
-    line [202, 201, 200, 200]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 198 --> 203
+    line [202, 201, 200, 199]
 ```
 
-2026-11-10 202 → 2026-12-09 200（-2）
+2026-11-11 202 → 2026-12-10 199（-3）
 
 
 ---

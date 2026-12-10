@@ -1,6 +1,6 @@
 # ld-singh/ai-factory-ops-lab
 
-⭐ 23 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ld-singh/ai-factory-ops-lab) · [官网](https://ld-singh.github.io/ai-factory-ops-lab/) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ld-singh/ai-factory-ops-lab) · [官网](https://ld-singh.github.io/ai-factory-ops-lab/) · 个人维护
 
 **无需自购 GPU 的 AI/HPC 基础设施运维实操课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ld-singh/ai-factory-ops-lab 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 24（+3）
 
 
 ---

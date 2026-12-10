@@ -1,6 +1,6 @@
 # anupamchoudhari/enterprise-ai-evals
 
-⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anupamchoudhari/enterprise-ai-evals) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/anupamchoudhari/enterprise-ai-evals) · 个人维护
 
 **给产品经理写企业级 AI 评测的 PRD 模板与方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anupamchoudhari/enterprise-ai-evals 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-04", "2026-12-10"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-21 4 → 2026-12-09 6（+2）
+2026-11-21 4 → 2026-12-10 6（+2）
 
 
 ---

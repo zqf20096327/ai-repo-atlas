@@ -1,6 +1,6 @@
 # coders-farm-official/domovoi
 
-⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
 
 **自托管家庭服务器：本地语音助手、媒体与文件，可完全离线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "coders-farm-official/domovoi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-09 11（+0）
+2026-11-30 11 → 2026-12-10 11（+0）
 
 
 ---

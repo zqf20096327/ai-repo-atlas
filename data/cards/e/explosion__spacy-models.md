@@ -1,6 +1,6 @@
 # explosion/spacy-models
 
-⭐ 1,920 · Python · 推送 2026-03-20 · [GitHub](https://github.com/explosion/spacy-models) · [官网](https://spacy.io) · 组织维护
+⭐ 1,921 · Python · 推送 2026-03-20 · [GitHub](https://github.com/explosion/spacy-models) · [官网](https://spacy.io) · 组织维护
 
 **spaCy NLP 库的官方模型发布仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "explosion/spacy-models 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 1916 --> 1921
-    line [1917, 1918, 1920, 1919, 1920, 1919, 1920, 1920]
+    title "explosion/spacy-models 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 1917 --> 1922
+    line [1918, 1920, 1919, 1920, 1919, 1920, 1921]
 ```
 
-2026-11-10 1,917 → 2026-12-09 1,920（+3）
+2026-11-11 1,918 → 2026-12-10 1,921（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # SAP-samples/codejam-code-based-agents
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAP-samples/codejam-code-based-agents) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/SAP-samples/codejam-code-based-agents) · 组织维护
 
 **SAP BTP 上的代码式 AI Agent 开发 CodeJam 教程材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SAP-samples/codejam-code-based-agents 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-02", "2026-12-10"]
     y-axis "stars" 68 --> 72
     line [69, 70, 71, 71]
 ```
 
-2026-11-10 69 → 2026-12-09 71（+2）
+2026-11-11 69 → 2026-12-10 71（+2）
 
 
 ---

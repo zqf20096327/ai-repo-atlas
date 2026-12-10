@@ -1,6 +1,6 @@
 # aws-samples/sample-agentcore-enterprise-platform
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/sample-agentcore-enterprise-platform) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/aws-samples/sample-agentcore-enterprise-platform) · 组织维护
 
 **面向企业团队的 Amazon Bedrock AgentCore 平台部署加速器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentcore-enterprise-platform 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-21", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 24 --> 30
-    line [25, 26, 27, 28, 29, 29]
+    title "aws-samples/sample-agentcore-enterprise-platform 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29, 29]
 ```
 
-2026-11-10 25 → 2026-12-09 29（+4）
+2026-11-11 26 → 2026-12-10 29（+3）
 
 
 ---

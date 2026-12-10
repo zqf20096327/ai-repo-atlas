@@ -1,6 +1,6 @@
 # ayagmar/llm-usage-metrics
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ayagmar/llm-usage-metrics) · [官网](https://ayagmar.github.io/llm-usage-metrics/) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ayagmar/llm-usage-metrics) · [官网](https://ayagmar.github.io/llm-usage-metrics/) · 个人维护
 
 **聚合 17 个 AI 编码工具本地会话日志，生成 token 与成本报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ayagmar/llm-usage-metrics 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-05", "2026-12-10"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-11-10 35 → 2026-12-09 37（+2）
+2026-11-11 35 → 2026-12-10 37（+2）
 
 
 ---

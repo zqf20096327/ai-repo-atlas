@@ -1,6 +1,6 @@
 # RohanMuppa/brightspace-mcp-server
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
 **让学生用自然语言查询 Brightspace 课程信息的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RohanMuppa/brightspace-mcp-server 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 64 --> 73
-    line [65, 67, 68, 69, 70, 71, 72]
+    title "RohanMuppa/brightspace-mcp-server 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 64 --> 75
+    line [65, 67, 68, 69, 70, 71, 72, 74]
 ```
 
-2026-11-10 65 → 2026-12-09 72（+7）
+2026-11-11 65 → 2026-12-10 74（+9）
 
 
 ---

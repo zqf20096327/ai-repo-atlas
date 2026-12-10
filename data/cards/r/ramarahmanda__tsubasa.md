@@ -1,6 +1,6 @@
 # ramarahmanda/tsubasa
 
-⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ramarahmanda/tsubasa) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ramarahmanda/tsubasa) · 个人维护
 
 **给工程团队的仓库内 AI 记忆：用 git 中的知识图谱让 agent 引用而非猜测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ramarahmanda/tsubasa 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # call518/MCP-OpenStack-Ops
 
-⭐ 54 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 个人维护
 
 **让 AI 助手通过自然语言查询和操作单个 OpenStack 项目的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "call518/MCP-OpenStack-Ops 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10"]
     y-axis "stars" 48 --> 55
     line [49, 50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-10 49 → 2026-12-09 54（+5）
+2026-11-11 49 → 2026-12-10 54（+5）
 
 
 ---

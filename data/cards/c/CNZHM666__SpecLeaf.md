@@ -1,6 +1,6 @@
 # CNZHM666/SpecLeaf
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/) · 个人维护 · 中文 README
 
 **面向 AI 对话用户的本地项目文档整理浏览器扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CNZHM666/SpecLeaf 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 9]
+    title "CNZHM666/SpecLeaf 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 32
+    line [5, 6, 9, 30]
 ```
 
-2026-11-30 5 → 2026-12-09 9（+4）
+2026-11-30 5 → 2026-12-10 30（+25）
 
 
 ---

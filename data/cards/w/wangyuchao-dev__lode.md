@@ -1,6 +1,6 @@
 # wangyuchao-dev/lode
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wangyuchao-dev/lode) · [官网](https://wangyuchao-dev.github.io/lode/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/wangyuchao-dev/lode) · [官网](https://wangyuchao-dev.github.io/lode/) · 个人维护 · 中文 README
 
 **企业知识库问答系统：PDF 入库后答案带页码出处，含检索与评测体系**
 
@@ -39,6 +39,18 @@
 
 > L10: 把几十页制度 PDF 变成「问一句话、答案带出处」的问答系统。
 > L23: 上传 PDF，用自然语言提问，答案带原文页码和引用角标；资料里没有就明确说「未找到」，不编。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangyuchao-dev/lode 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

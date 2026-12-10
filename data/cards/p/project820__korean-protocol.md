@@ -1,6 +1,6 @@
 # project820/korean-protocol
 
-⭐ 12 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/project820/korean-protocol) · [官网](https://github.com/project820/korean-protocol/blob/main/INSTALL.md) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/project820/korean-protocol) · [官网](https://github.com/project820/korean-protocol/blob/main/INSTALL.md) · 个人维护
 
 **让 LLM 韩语回答明确传达对象·条件·期限的写作规范（Codex/Claude Code 技能）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "project820/korean-protocol 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 4 --> 13
-    line [5, 8, 9, 12, 12]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 4 --> 14
+    line [5, 8, 9, 12, 13]
 ```
 
-2026-11-13 5 → 2026-12-09 12（+7）
+2026-11-13 5 → 2026-12-10 13（+8）
 
 
 ---

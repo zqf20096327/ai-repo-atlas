@@ -1,6 +1,6 @@
 # K-Dense-AI/drug-discovery-agent-skills
 
-⭐ 80 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/K-Dense-AI/drug-discovery-agent-skills) · [官网](www.k-dense.ai) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/K-Dense-AI/drug-discovery-agent-skills) · [官网](www.k-dense.ai) · 组织维护
 
 **药物研发 agent 技能包：37 个技能教编码代理使用计算化学与生物学工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "K-Dense-AI/drug-discovery-agent-skills 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 52 --> 82
-    line [54, 55, 56, 57, 58, 59, 60, 69, 73, 77, 80]
+    title "K-Dense-AI/drug-discovery-agent-skills 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 52 --> 83
+    line [54, 55, 56, 57, 58, 59, 60, 69, 73, 77, 80, 81]
 ```
 
-2026-11-10 54 → 2026-12-09 80（+26）
+2026-11-11 54 → 2026-12-10 81（+27）
 
 
 ---

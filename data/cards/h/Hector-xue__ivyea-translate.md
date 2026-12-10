@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hector-xue/ivyea-translate 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 10 --> 15
-    line [11, 13, 14, 14]
+    title "Hector-xue/ivyea-translate 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

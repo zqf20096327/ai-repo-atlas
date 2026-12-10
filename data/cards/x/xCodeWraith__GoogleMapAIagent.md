@@ -1,6 +1,6 @@
 # xCodeWraith/GoogleMapAIagent
 
-⭐ 387 · 推送 2025-12-28 · [GitHub](https://github.com/xCodeWraith/GoogleMapAIagent) · 个人维护
+⭐ 386 · 推送 2025-12-28 · [GitHub](https://github.com/xCodeWraith/GoogleMapAIagent) · 个人维护
 
 **对话式 AI 代理：从 Google Maps 抓取并整理 B2B 销售线索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xCodeWraith/GoogleMapAIagent 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10"]
     y-axis "stars" 381 --> 388
-    line [382, 383, 384, 386, 387, 387]
+    line [382, 383, 384, 386, 387, 386]
 ```
 
-2026-11-20 382 → 2026-12-09 387（+5）
+2026-11-20 382 → 2026-12-10 386（+4）
 
 
 ---

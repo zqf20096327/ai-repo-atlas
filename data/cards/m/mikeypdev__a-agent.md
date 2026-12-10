@@ -1,6 +1,6 @@
 # mikeypdev/a-agent
 
-⭐ 15 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/mikeypdev/a-agent) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/mikeypdev/a-agent) · 个人维护
 
 **面向 iPad/iOS a-Shell 终端的单文件 AI 编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mikeypdev/a-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-10"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15, 15]
+    line [15, 16, 15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

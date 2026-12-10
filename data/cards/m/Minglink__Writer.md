@@ -1,6 +1,6 @@
 # Minglink/Writer
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Minglink/Writer) · [官网](https://github.com/Minglink/Writer/releases/latest) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Minglink/Writer) · [官网](https://github.com/Minglink/Writer/releases/latest) · 个人维护 · 中文 README
 
 **给网文作家的本地优先 AI 写作 Agent 工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Minglink/Writer 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 5 --> 14
-    line [6, 8, 9, 10, 13]
+    title "Minglink/Writer 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 18
+    line [6, 8, 9, 10, 13, 17]
 ```
 
-2026-12-02 6 → 2026-12-09 13（+7）
+2026-12-02 6 → 2026-12-10 17（+11）
 
 
 ---

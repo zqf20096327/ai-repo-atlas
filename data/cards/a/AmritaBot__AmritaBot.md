@@ -1,6 +1,6 @@
 # AmritaBot/AmritaBot
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AmritaBot/AmritaBot) · [官网](https://bot.amritabot.com/) · 组织维护 · 中文 README
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AmritaBot/AmritaBot) · [官网](https://bot.amritabot.com/) · 组织维护 · 中文 README
 
 **基于 NoneBot2 的 LLM 聊天机器人项目，面向 QQ 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmritaBot/AmritaBot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-10 23 → 2026-12-09 24（+1）
+2026-11-11 23 → 2026-12-10 24（+1）
 
 
 ---

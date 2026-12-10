@@ -1,6 +1,6 @@
 # theelderemo/ai-audio-tools
 
-⭐ 29 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/theelderemo/ai-audio-tools) · [官网](ai-audio-tools.com) · 个人维护
+⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/theelderemo/ai-audio-tools) · [官网](ai-audio-tools.com) · 个人维护
 
 **AI 音频与音乐工具社区策展清单，按任务分类导航**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "theelderemo/ai-audio-tools 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 31]
 ```
 
-2026-11-10 28 → 2026-12-09 29（+1）
+2026-11-11 28 → 2026-12-10 31（+3）
 
 
 ---

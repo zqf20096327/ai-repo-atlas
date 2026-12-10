@@ -1,6 +1,6 @@
 # agentflock/myna
 
-⭐ 11 · JavaScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/agentflock/myna) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/agentflock/myna) · 组织维护
 
 **工程管理者的本地 AI 幕僚：会议、邮件、项目知识库一体管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentflock/myna 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

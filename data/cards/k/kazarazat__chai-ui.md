@@ -1,6 +1,6 @@
 # kazarazat/chai-ui
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kazarazat/chai-ui) · [官网](https://chai-ui.com) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kazarazat/chai-ui) · [官网](https://chai-ui.com) · 个人维护
 
 **面向 AI 应用的设计系统组件库，统一界面操控多种生成模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kazarazat/chai-ui 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

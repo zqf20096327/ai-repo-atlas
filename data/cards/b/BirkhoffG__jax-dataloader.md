@@ -1,6 +1,6 @@
 # BirkhoffG/jax-dataloader
 
-⭐ 105 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/BirkhoffG/jax-dataloader) · [官网](https://birkhoffg.github.io/jax-dataloader/) · 个人维护
+⭐ 104 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/BirkhoffG/jax-dataloader) · [官网](https://birkhoffg.github.io/jax-dataloader/) · 个人维护
 
 **为 JAX 提供 PyTorch 风格数据加载器的 Python 库**
 
@@ -45,12 +45,12 @@ Python 库 jax_dataloader，将 PyTorch 风格的 DataLoader API 引入 JAX：�
 ```mermaid
 xychart-beta
     title "BirkhoffG/jax-dataloader 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 104 --> 106
-    line [105, 105]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 103 --> 106
+    line [105, 104]
 ```
 
-2026-11-10 105 → 2026-12-09 105（+0）
+2026-11-11 105 → 2026-12-10 104（-1）
 
 
 ---

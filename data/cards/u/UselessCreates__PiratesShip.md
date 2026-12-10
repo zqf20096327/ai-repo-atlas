@@ -1,6 +1,6 @@
 # UselessCreates/PiratesShip
 
-⭐ 3 · HTML · 推送 2026-11-04 · [GitHub](https://github.com/UselessCreates/PiratesShip) · [官网](https://discord.gg/WMqJhE8a2v) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让用户基于证据重建网站/应用/游戏的 Windows 桌面 AI 构建工具**
 

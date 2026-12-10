@@ -44,13 +44,13 @@ GitClaw 的 Rust 移植版，采用 agent-as-a-repo 设计：agent 的模型配�
 
 ```mermaid
 xychart-beta
-    title "open-gitagent/rusty-gitclaw 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "open-gitagent/rusty-gitclaw 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

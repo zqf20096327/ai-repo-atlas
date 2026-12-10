@@ -1,6 +1,6 @@
 # OpenVisualCloud/Video-Super-Resolution-Library
 
-⭐ 93 · C++ · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/OpenVisualCloud/Video-Super-Resolution-Library) · [官网](https://arxiv.org/pdf/1606.01299.pdf) · 组织维护
+⭐ 94 · C++ · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/OpenVisualCloud/Video-Super-Resolution-Library) · [官网](https://arxiv.org/pdf/1606.01299.pdf) · 组织维护
 
 **Intel 的 RAISR 视频超分辨率 C/C++ 库，以 FFmpeg 插件交付**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenVisualCloud/Video-Super-Resolution-Library 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-10 93 → 2026-12-09 93（+0）
+2026-11-11 93 → 2026-12-10 94（+1）
 
 
 ---

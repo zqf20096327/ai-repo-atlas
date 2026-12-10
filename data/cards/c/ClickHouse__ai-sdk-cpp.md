@@ -1,6 +1,6 @@
 # ClickHouse/ai-sdk-cpp
 
-⭐ 189 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ClickHouse/ai-sdk-cpp) · 组织维护
+⭐ 190 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ClickHouse/ai-sdk-cpp) · 组织维护
 
 **C++ 开发者接入多家 LLM 提供商的统一工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ClickHouse/ai-sdk-cpp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 188 --> 191
-    line [190, 189, 189]
+    line [190, 189, 190]
 ```
 
-2026-11-10 190 → 2026-12-09 189（-1）
+2026-11-11 190 → 2026-12-10 190（+0）
 
 
 ---

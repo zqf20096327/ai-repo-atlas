@@ -1,6 +1,6 @@
 # 2362094903-ops/study-assistant-skills
 
-⭐ 42 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/2362094903-ops/study-assistant-skills) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/2362094903-ops/study-assistant-skills) · 个人维护 · 中文 README
 
 **面向备考用户的 Claude Code 学习辅导 Skill 套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "2362094903-ops/study-assistant-skills 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 37 --> 43
-    line [38, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 37 --> 44
+    line [38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-10 38 → 2026-12-09 42（+4）
+2026-11-11 38 → 2026-12-10 43（+5）
 
 
 ---

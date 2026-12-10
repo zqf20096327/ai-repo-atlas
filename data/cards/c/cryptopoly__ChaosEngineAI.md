@@ -1,6 +1,6 @@
 # cryptopoly/ChaosEngineAI
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/cryptopoly/ChaosEngineAI) · [官网](https://chaosengineai.com) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cryptopoly/ChaosEngineAI) · [官网](https://chaosengineai.com) · 个人维护
 
 **本地开源权重模型的桌面运行台：发现/运行/对话/测速/生成图像视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cryptopoly/ChaosEngineAI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

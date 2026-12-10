@@ -1,6 +1,6 @@
 # lelandg/ImageAI
 
-⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lelandg/ImageAI) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lelandg/ImageAI) · 个人维护
 
 **多提供商 AI 图像/视频生成桌面应用与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lelandg/ImageAI 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-28", "2026-12-10"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 18（+2）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

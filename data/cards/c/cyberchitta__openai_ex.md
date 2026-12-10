@@ -1,6 +1,6 @@
 # cyberchitta/openai_ex
 
-⭐ 218 · Elixir · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/cyberchitta/openai_ex) · [官网](https://hexdocs.pm/openai_ex) · 组织维护
+⭐ 217 · Elixir · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/cyberchitta/openai_ex) · [官网](https://hexdocs.pm/openai_ex) · 组织维护
 
 **Elixir 语言的 OpenAI API 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyberchitta/openai_ex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 216 --> 219
+    line [218, 217]
 ```
 
-2026-11-10 218 → 2026-12-09 218（+0）
+2026-11-11 218 → 2026-12-10 217（-1）
 
 
 ---

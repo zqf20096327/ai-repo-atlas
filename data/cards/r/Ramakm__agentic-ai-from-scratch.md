@@ -1,6 +1,6 @@
 # Ramakm/agentic-ai-from-scratch
 
-⭐ 120 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ramakm/agentic-ai-from-scratch) · [官网](https://agentic-ai-from-scratch.vercel.app) · 个人维护
+⭐ 124 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ramakm/agentic-ai-from-scratch) · [官网](https://agentic-ai-from-scratch.vercel.app) · 个人维护
 
 **面向学习者的 16 阶段 Agent 开发教程：从零手写而非套框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ramakm/agentic-ai-from-scratch 星数(近 10 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 8 --> 130
-    line [18, 32, 43, 45, 86, 104, 112, 115, 119, 120]
+    title "Ramakm/agentic-ai-from-scratch 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 134
+    line [18, 32, 43, 45, 86, 104, 112, 115, 119, 120, 124]
 ```
 
-2026-11-27 18 → 2026-12-09 120（+102）
+2026-11-27 18 → 2026-12-10 124（+106）
 
 
 ---

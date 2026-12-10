@@ -1,6 +1,6 @@
 # dominicgisler/imap-spam-cleaner
 
-⭐ 23 · Go · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/dominicgisler/imap-spam-cleaner) · 个人维护
+⭐ 23 · Go · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dominicgisler/imap-spam-cleaner) · 个人维护
 
 **自托管工具：用 AI 判分自动清理 IMAP 收件箱垃圾邮件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "dominicgisler/imap-spam-cleaner 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-04", "2026-12-10"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 23（+2）
 
 
 ---

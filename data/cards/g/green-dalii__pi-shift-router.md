@@ -1,6 +1,6 @@
 # green-dalii/pi-shift-router
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/green-dalii/pi-shift-router) · [官网](https://shiftrouter.greenerai.top) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/green-dalii/pi-shift-router) · [官网](https://shiftrouter.greenerai.top) · 个人维护 · 中文 README
 
 **Pi 编码代理的逐轮模型路由扩展：由 judge 选便宜或强模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "green-dalii/pi-shift-router 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-10 13 → 2026-12-09 16（+3）
+2026-11-11 13 → 2026-12-10 17（+4）
 
 
 ---

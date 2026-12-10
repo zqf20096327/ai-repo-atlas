@@ -45,13 +45,13 @@ SPA 是一个 Python CLI 工具，以批处理方式驱动独立的 Aseprite 程
 
 ```mermaid
 xychart-beta
-    title "aigengame/aseprite-automation 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    title "aigengame/aseprite-automation 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29, 29]
 ```
 
-2026-11-10 26 → 2026-12-09 29（+3）
+2026-11-11 27 → 2026-12-10 29（+2）
 
 
 ---

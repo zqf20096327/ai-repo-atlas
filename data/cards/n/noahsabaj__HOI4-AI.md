@@ -1,6 +1,6 @@
 # noahsabaj/HOI4-AI
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/noahsabaj/HOI4-AI) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/noahsabaj/HOI4-AI) · 个人维护
 
 **用计算机视觉与强化学习让 AI 自学玩钢铁雄心4的研究原型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahsabaj/HOI4-AI 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 27（+2）
 
 
 ---

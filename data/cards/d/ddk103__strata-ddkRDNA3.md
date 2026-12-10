@@ -1,6 +1,6 @@
 # ddk103/strata-ddkRDNA3
 
-⭐ 9 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ddk103/strata-ddkRDNA3) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ddk103/strata-ddkRDNA3) · 个人维护
 
 **面向 AMD RX 7900 XTX 的 Strata 调优分叉与实测记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ddk103/strata-ddkRDNA3 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 8, 9, 9]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 11]
 ```
 
-2026-11-19 5 → 2026-12-09 9（+4）
+2026-11-19 5 → 2026-12-10 11（+6）
 
 
 ---

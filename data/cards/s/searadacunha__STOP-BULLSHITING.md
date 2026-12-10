@@ -1,6 +1,6 @@
 # searadacunha/STOP-BULLSHITING
 
-⭐ 16 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/searadacunha/STOP-BULLSHITING) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/searadacunha/STOP-BULLSHITING) · 个人维护
 
 **压缩编码代理终端输出的本地 CLI，保留可恢复原文**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "searadacunha/STOP-BULLSHITING 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09"]
+    title "searadacunha/STOP-BULLSHITING 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 13 --> 20
-    line [15, 16, 19, 14, 15, 16]
+    line [15, 16, 19, 14, 15, 16, 17]
 ```
 
-2026-11-13 15 → 2026-12-09 16（+1）
+2026-11-13 15 → 2026-12-10 17（+2）
 
 
 ---

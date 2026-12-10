@@ -1,6 +1,6 @@
 # MhdAljuboori/ZumiBot
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/MhdAljuboori/ZumiBot) · [官网](https://zumibot.run) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/MhdAljuboori/ZumiBot) · [官网](https://zumibot.run) · 个人维护
 
 **自托管聊天应用：与 Claude Code agent 单聊或群聊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MhdAljuboori/ZumiBot 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-29 12 → 2026-12-09 12（+0）
+2026-11-29 12 → 2026-12-10 12（+0）
 
 
 ---

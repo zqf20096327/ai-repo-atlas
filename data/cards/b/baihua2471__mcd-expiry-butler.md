@@ -1,6 +1,6 @@
 # baihua2471/mcd-expiry-butler
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/baihua2471/mcd-expiry-butler) · [官网](【WorkBuddy】当前有接入麦当劳的MCP吗 ，如果没有，配置下 ardot-design-core ardot-design-router https://workbuddy.link/p/RZciPqwzx2l3LHYKDkrjvE?ext2=copy_link) · 个人维护 · 中文 README
+⭐ 79 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/baihua2471/mcd-expiry-butler) · [官网](【WorkBuddy】当前有接入麦当劳的MCP吗 ，如果没有，配置下 ardot-design-core ardot-design-router https://workbuddy.link/p/RZciPqwzx2l3LHYKDkrjvE?ext2=copy_link) · 个人维护 · 中文 README
 
 **查询麦当劳优惠券与积分到期情况并按预算给方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baihua2471/mcd-expiry-butler 星数(近 18 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 46 --> 214
-    line [170, 174, 178, 182, 186, 192, 200, 164, 60, 61, 63, 64, 65, 69, 71, 73, 75, 77]
+    line [174, 178, 182, 186, 192, 200, 164, 60, 61, 63, 64, 65, 69, 71, 73, 75, 77, 79]
 ```
 
-2026-11-10 170 → 2026-12-09 77（-93）
+2026-11-11 174 → 2026-12-10 79（-95）
 
 
 ---

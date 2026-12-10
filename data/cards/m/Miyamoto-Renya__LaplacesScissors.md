@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Miyamoto-Renya/LaplacesScissors 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 32, 33, 33]
+    title "Miyamoto-Renya/LaplacesScissors 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 29 --> 34
+    line [30, 32, 33, 33]
 ```
 
-2026-11-10 29 → 2026-12-09 33（+4）
+2026-11-11 30 → 2026-12-10 33（+3）
 
 
 ---

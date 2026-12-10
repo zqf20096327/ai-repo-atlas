@@ -1,6 +1,6 @@
 # rizwan3d/StemCode
 
-⭐ 32 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rizwan3d/StemCode) · [官网](https://growbitlabs.com/stemcode) · 个人维护
+⭐ 32 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/rizwan3d/StemCode) · [官网](https://growbitlabs.com/stemcode) · 个人维护
 
 **本地优先的 AI 编码 agent，覆盖桌面/终端/IDE/CI 代码评审**
 
@@ -47,12 +47,12 @@ StemCode 是一个面向工程实践的本地优先 AI 编码 agent：在真实�
 ```mermaid
 xychart-beta
     title "rizwan3d/StemCode 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

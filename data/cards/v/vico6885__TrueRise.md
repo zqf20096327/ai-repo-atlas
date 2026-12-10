@@ -1,6 +1,6 @@
 # vico6885/TrueRise
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/vico6885/TrueRise) · 个人维护 · 中文 README
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vico6885/TrueRise) · 个人维护 · 中文 README
 
 **为 Agent 评估声明提供可离线复算证书的诚信审计层**
 
@@ -41,6 +41,18 @@
 > L42: **Who it is for / at a glance**: evaluation engineers (run the bench against
 > L48: In search terms: this is an **agent evaluation integrity layer** — sealed
 > L55: **Where it fits across the agent stack**: TrueRise audits the *claims* that
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vico6885/TrueRise 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

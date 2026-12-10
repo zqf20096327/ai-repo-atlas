@@ -1,6 +1,6 @@
 # Pavloffm/email-classificator
 
-⭐ 4 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Pavloffm/email-classificator) · 个人维护
+⭐ 4 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Pavloffm/email-classificator) · 个人维护
 
 **用本地 LLM 将 Gmail 未读邮件分类打标的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pavloffm/email-classificator 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-25", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-25 4 → 2026-12-09 4（+0）
+2026-11-25 4 → 2026-12-10 4（+0）
 
 
 ---

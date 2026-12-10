@@ -1,6 +1,6 @@
 # mitmath/JuliaComputation
 
-⭐ 114 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/mitmath/JuliaComputation) · [官网](https://computationalthinking.mit.edu) · 组织维护
+⭐ 114 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/mitmath/JuliaComputation) · [官网](https://computationalthinking.mit.edu) · 组织维护
 
 **MIT 2026 秋季 Julia 计算课程资料：交互式 Pluto 笔记本教学**
 
@@ -46,12 +46,12 @@ MIT 数学系 Fall 2026 课程 Common Ground C25 的仓库，讲师 Alan Edelman
 ```mermaid
 xychart-beta
     title "mitmath/JuliaComputation 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-10"]
     y-axis "stars" 110 --> 115
     line [111, 112, 113, 114, 114]
 ```
 
-2026-11-10 111 → 2026-12-09 114（+3）
+2026-11-11 111 → 2026-12-10 114（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgriciDaniel/linkedin-content-creator
 
-⭐ 109 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/linkedin-content-creator) · [官网](https://www.skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/linkedin-content-creator) · [官网](https://www.skool.com/ai-marketing-hub-pro) · 个人维护
 
 **面向营销人员的 LinkedIn 帖子 AI 生成与排期工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/linkedin-content-creator 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 103 --> 110
-    line [104, 106, 108, 109, 109]
+    title "AgriciDaniel/linkedin-content-creator 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 105 --> 111
+    line [106, 108, 109, 110]
 ```
 
-2026-11-10 104 → 2026-12-09 109（+5）
+2026-11-11 106 → 2026-12-10 110（+4）
 
 
 ---

@@ -45,12 +45,12 @@ Conch 是基于 Claude 工具调用的云端编码 agent，通过 WebSocket 接�
 ```mermaid
 xychart-beta
     title "Crustocean/conch 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

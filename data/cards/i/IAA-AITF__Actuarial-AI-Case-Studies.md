@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IAA-AITF/Actuarial-AI-Case-Studies 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-12-09"]
+    title "IAA-AITF/Actuarial-AI-Case-Studies 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 53 --> 56
-    line [54, 55, 54, 54]
+    line [55, 54, 54]
 ```
 
-2026-11-10 54 → 2026-12-09 54（+0）
+2026-11-11 55 → 2026-12-10 54（-1）
 
 
 ---

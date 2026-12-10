@@ -1,6 +1,6 @@
 # chrisryugj/korean-dart-mcp
 
-⭐ 131 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/chrisryugj/korean-dart-mcp) · [官网](https://www.npmjs.com/package/korean-dart-mcp) · 个人维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/chrisryugj/korean-dart-mcp) · [官网](https://www.npmjs.com/package/korean-dart-mcp) · 个人维护 · 中文 README
 
 **把韩国 DART 电子公示 83 个 API 封装成 15 个 MCP 工具的服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chrisryugj/korean-dart-mcp 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 120 --> 132
-    line [121, 123, 124, 125, 126, 127, 128, 129, 130, 131]
+    title "chrisryugj/korean-dart-mcp 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 120 --> 133
+    line [121, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132]
 ```
 
-2026-11-10 121 → 2026-12-09 131（+10）
+2026-11-11 121 → 2026-12-10 132（+11）
 
 
 ---

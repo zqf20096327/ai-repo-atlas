@@ -1,6 +1,6 @@
 # microsoft/agentic-agile-template
 
-⭐ 102 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/agentic-agile-template) · 组织维护
+⭐ 103 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/agentic-agile-template) · 组织维护
 
 **面向开发团队的人机协作敏捷开发模板与流程规范**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agentic-agile-template 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-11-22", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 98 --> 103
-    line [99, 100, 101, 102, 102]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-22", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 98 --> 104
+    line [99, 100, 101, 102, 103]
 ```
 
-2026-11-08 99 → 2026-12-09 102（+3）
+2026-11-11 99 → 2026-12-10 103（+4）
 
 
 ---

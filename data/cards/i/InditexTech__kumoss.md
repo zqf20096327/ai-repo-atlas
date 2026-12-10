@@ -1,6 +1,6 @@
 # InditexTech/kumoss
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/InditexTech/kumoss) · [官网](https://inditextech.github.io/kumoss) · 组织维护
+⭐ 163 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/InditexTech/kumoss) · [官网](https://inditextech.github.io/kumoss) · 组织维护
 
 **给平台/开发团队用自然语言生成合规 Terraform PR 的助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "InditexTech/kumoss 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 146 --> 163
-    line [147, 149, 154, 156, 155, 156, 161, 162, 162]
+    title "InditexTech/kumoss 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 148 --> 164
+    line [149, 154, 156, 155, 156, 161, 162, 163]
 ```
 
-2026-11-10 147 → 2026-12-09 162（+15）
+2026-11-11 149 → 2026-12-10 163（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # gr8monk3ys/blog-AI
 
-⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/gr8monk3ys/blog-AI) · [官网](https://blog-ai.vivancedata.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **按训练的品牌口吻生成长文博客与书籍的 Web 应用**
 
@@ -11,7 +11,7 @@ Next.js 前端 + FastAPI 后端 + 浏览器扩展的内容生成应用：以多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

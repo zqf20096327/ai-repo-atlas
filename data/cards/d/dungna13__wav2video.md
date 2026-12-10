@@ -1,6 +1,6 @@
 # dungna13/wav2video
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dungna13/wav2video) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dungna13/wav2video) · 个人维护
 
 **给内容创作者的纯 Python AI 纪录片/B-Roll 视频生成工作室（9:16 与 16:9）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dungna13/wav2video 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 3（+0）
 
 
 ---

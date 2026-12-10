@@ -1,6 +1,6 @@
 # nihannihu/watermark-remover-ai
 
-⭐ 43 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/nihannihu/watermark-remover-ai) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/nihannihu/watermark-remover-ai) · 个人维护 · 中文 README
 
 **离线去除图片/视频水印与标识的 AI 桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nihannihu/watermark-remover-ai 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-10 41 → 2026-12-09 43（+2）
+2026-11-11 41 → 2026-12-10 44（+3）
 
 
 ---

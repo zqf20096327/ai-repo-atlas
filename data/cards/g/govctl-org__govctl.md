@@ -1,6 +1,6 @@
 # govctl-org/govctl
 
-⭐ 281 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/govctl-org/govctl) · [官网](https://govctl-org.github.io/govctl/) · 组织维护
+⭐ 281 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/govctl-org/govctl) · [官网](https://govctl-org.github.io/govctl/) · 组织维护
 
 **为 AI 编码团队提供仓库内治理工件与验证门禁的 CLI**
 
@@ -47,12 +47,12 @@ governance-as-code 的命令行工具，将 AI 辅助开发的治理落为仓库
 ```mermaid
 xychart-beta
     title "govctl-org/govctl 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 276 --> 282
     line [277, 278, 279, 280, 281, 281]
 ```
 
-2026-11-10 277 → 2026-12-09 281（+4）
+2026-11-11 277 → 2026-12-10 281（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Starkka15/PocketTavern
 
-⭐ 40 · Kotlin · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Starkka15/PocketTavern) · 个人维护 · 中文 README
+⭐ 41 · Kotlin · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Starkka15/PocketTavern) · 个人维护 · 中文 README
 
 **Android 上的 SillyTavern 兼容 AI 聊天客户端**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Starkka15/PocketTavern 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 39, 40, 41]
 ```
 
-2026-11-10 37 → 2026-12-09 40（+3）
+2026-11-11 37 → 2026-12-10 41（+4）
 
 
 ---

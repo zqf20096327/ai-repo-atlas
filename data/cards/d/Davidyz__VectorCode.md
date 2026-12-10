@@ -1,6 +1,6 @@
 # Davidyz/VectorCode
 
-⭐ 875 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Davidyz/VectorCode) · 个人维护
+⭐ 874 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Davidyz/VectorCode) · 个人维护
 
 **为编程 LLM 提供代码仓库索引与上下文注入的工具，含 Neovim 插件**
 
@@ -45,12 +45,12 @@ VectorCode 对本地代码仓库做索引（支持分块、语义/语法级 smar
 ```mermaid
 xychart-beta
     title "Davidyz/VectorCode 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-30", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-30", "2026-12-04", "2026-12-10"]
     y-axis "stars" 872 --> 876
-    line [873, 874, 875, 874, 875, 875]
+    line [873, 874, 875, 874, 875, 874]
 ```
 
-2026-11-10 873 → 2026-12-09 875（+2）
+2026-11-11 873 → 2026-12-10 874（+1）
 
 
 ---

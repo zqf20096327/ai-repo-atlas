@@ -1,6 +1,6 @@
 # AdrianSilvadoNascimento/guider
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AdrianSilvadoNascimento/guider) · [官网](https://www.npmjs.com/package/@adrianfsf/guider) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AdrianSilvadoNascimento/guider) · [官网](https://www.npmjs.com/package/@adrianfsf/guider) · 个人维护
 
 **为 Claude/Codex 等编码 Agent 生成并强制执行工程规范的开源技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AdrianSilvadoNascimento/guider 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-09 11（+0）
+2026-12-02 11 → 2026-12-10 11（+0）
 
 
 ---

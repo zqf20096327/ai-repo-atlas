@@ -1,6 +1,6 @@
 # voidmatcha/e2e-skills
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/awskrug-e2e-2026-en) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护
 
 **为编码 agent 提供 E2E 测试假绿检测的技能集与扫描器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "voidmatcha/e2e-skills 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-09"]
+    title "voidmatcha/e2e-skills 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 25 --> 32
-    line [26, 27, 28, 29, 30, 31]
+    line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-10 26 → 2026-12-09 31（+5）
+2026-11-11 26 → 2026-12-10 31（+5）
 
 
 ---

@@ -44,13 +44,13 @@ CVPR2024 论文 SeeSR 的官方实现：基于 Stable Diffusion 2-base 的真实
 
 ```mermaid
 xychart-beta
-    title "cswry/SeeSR 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "cswry/SeeSR 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 657 --> 660
-    line [658, 659]
+    line [658, 659, 659]
 ```
 
-2026-11-10 658 → 2026-12-09 659（+1）
+2026-11-11 658 → 2026-12-10 659（+1）
 
 
 ---

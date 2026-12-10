@@ -1,6 +1,6 @@
 # compphoto/Intrinsic
 
-⭐ 398 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/compphoto/Intrinsic) · [官网](https://yaksoy.github.io/intrinsic) · 组织维护
+⭐ 397 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/compphoto/Intrinsic) · [官网](https://yaksoy.github.io/intrinsic) · 组织维护
 
 **野外图像高分辨率彩色本征图像分解的论文官方代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "compphoto/Intrinsic 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 388 --> 399
-    line [389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 398]
+    title "compphoto/Intrinsic 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 389 --> 399
+    line [390, 391, 392, 393, 394, 395, 396, 397, 398, 397]
 ```
 
-2026-11-10 389 → 2026-12-09 398（+9）
+2026-11-11 390 → 2026-12-10 397（+7）
 
 
 ---

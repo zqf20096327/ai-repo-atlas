@@ -1,6 +1,6 @@
 # rizzzky78/market-maven
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/rizzzky78/market-maven) · [官网](https://maven-ai-webpage.vercel.app) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/rizzzky78/market-maven) · [官网](https://maven-ai-webpage.vercel.app) · 个人维护
 
 **AI 助手帮你研究、比较和推荐电子产品**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rizzzky78/market-maven 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

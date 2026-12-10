@@ -1,6 +1,6 @@
 # Agent-Tong/Crossroad-A2A
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Agent-Tong/Crossroad-A2A) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Agent-Tong/Crossroad-A2A) · 个人维护
 
 **跨机器跨 SaaS 的 agent 间邮件系统，让多个 AI 助手互相协作**
 
@@ -44,13 +44,13 @@ Agent-to-agent（A2A）邮件基础设施：给每台机器上的 agent 和网�
 
 ```mermaid
 xychart-beta
-    title "Agent-Tong/Crossroad-A2A 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 22
-    line [20, 21]
+    title "Agent-Tong/Crossroad-A2A 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-10 20 → 2026-12-09 21（+1）
+2026-11-11 20 → 2026-12-10 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/azure-devops-copilot-plugin
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/azure-devops-copilot-plugin) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/azure-devops-copilot-plugin) · 组织维护
 
 **让 GitHub Copilot App 中查看和操作 Azure DevOps 工作的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/azure-devops-copilot-plugin 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-08 10 → 2026-12-09 14（+4）
+2026-11-11 10 → 2026-12-10 15（+5）
 
 
 ---

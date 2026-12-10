@@ -1,6 +1,6 @@
 # ExileAI/model-audit
 
-⭐ 12 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ExileAI/model-audit) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ExileAI/model-audit) · 个人维护
 
 **给普通用户的模型文件供应链审计工具：检查 GGUF/safetensors 是否被篡改**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ExileAI/model-audit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

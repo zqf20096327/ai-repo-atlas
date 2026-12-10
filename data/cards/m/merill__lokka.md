@@ -1,6 +1,6 @@
 # merill/lokka
 
-⭐ 317 · JavaScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/merill/lokka) · [官网](https://lokka.dev) · 个人维护
+⭐ 319 · JavaScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/merill/lokka) · [官网](https://lokka.dev) · 个人维护
 
 **让 AI 客户端用自然语言管理 Microsoft 365 与 Azure 租户的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Lokka 是一个 Model Context Protocol (MCP) 服务器，封装 Microsoft Graph 
 ```mermaid
 xychart-beta
     title "merill/lokka 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 309 --> 319
-    line [310, 312, 313, 314, 315, 317, 318, 317, 317]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 309 --> 320
+    line [310, 312, 313, 314, 315, 317, 318, 317, 319]
 ```
 
-2026-11-10 310 → 2026-12-09 317（+7）
+2026-11-11 310 → 2026-12-10 319（+9）
 
 
 ---

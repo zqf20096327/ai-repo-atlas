@@ -1,6 +1,6 @@
 # romaluev/jev-ego
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/romaluev/jev-ego) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/romaluev/jev-ego) · 个人维护
 
 **驱动 ego lite 浏览器的 TypeScript agent，供编码 agent 操控网页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "romaluev/jev-ego 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    title "romaluev/jev-ego 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 16 --> 21
-    line [17, 19, 20]
+    line [17, 19, 20, 20]
 ```
 
-2026-11-10 17 → 2026-12-09 20（+3）
+2026-11-11 17 → 2026-12-10 20（+3）
 
 
 ---

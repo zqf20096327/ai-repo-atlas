@@ -1,6 +1,6 @@
 # linkcraftstudio/feedlog
 
-⭐ 214 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/linkcraftstudio/feedlog) · [官网](https://feedlog.ai) · 组织维护 · 中文 README
+⭐ 216 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/linkcraftstudio/feedlog) · [官网](https://feedlog.ai) · 组织维护 · 中文 README
 
 **面向 SaaS 团队的开源 AI 客服平台：AI 客服+帮助中心+反馈板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "linkcraftstudio/feedlog 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 206 --> 216
-    line [207, 208, 209, 211, 212, 213, 214, 215, 214, 214]
+    title "linkcraftstudio/feedlog 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 207 --> 217
+    line [208, 209, 211, 212, 213, 214, 215, 214, 216]
 ```
 
-2026-11-10 207 → 2026-12-09 214（+7）
+2026-11-11 208 → 2026-12-10 216（+8）
 
 
 ---

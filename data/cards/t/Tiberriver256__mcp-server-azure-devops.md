@@ -1,6 +1,6 @@
 # Tiberriver256/mcp-server-azure-devops
 
-⭐ 406 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
+⭐ 406 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
 
 **连接 AI 助手与 Azure DevOps 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tiberriver256/mcp-server-azure-devops 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 398 --> 408
-    line [399, 400, 401, 403, 404, 405, 406, 407, 406]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 399 --> 408
+    line [400, 401, 403, 404, 405, 406, 407, 406, 406]
 ```
 
-2026-11-10 399 → 2026-12-09 406（+7）
+2026-11-11 400 → 2026-12-10 406（+6）
 
 
 ---

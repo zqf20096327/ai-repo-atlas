@@ -1,6 +1,6 @@
 # Visual-Code-Space/Visual-Code-Space
 
-⭐ 702 · Kotlin · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/Visual-Code-Space/Visual-Code-Space) · [官网](http://visualcodespace.com.br/) · 组织维护
+⭐ 706 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Visual-Code-Space/Visual-Code-Space) · [官网](http://visualcodespace.com.br/) · 组织维护
 
 **Android 平台的代码编辑器，支持插件与内置终端**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Visual-Code-Space/Visual-Code-Space 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 695 --> 703
-    line [696, 697, 696, 697, 698, 699, 702, 701, 702, 702]
+    title "Visual-Code-Space/Visual-Code-Space 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 695 --> 707
+    line [697, 696, 697, 698, 699, 702, 701, 702, 706]
 ```
 
-2026-11-08 696 → 2026-12-09 702（+6）
+2026-11-10 697 → 2026-12-10 706（+9）
 
 
 ---

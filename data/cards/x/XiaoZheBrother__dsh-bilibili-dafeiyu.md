@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-bilibili-dafeiyu
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) · 个人维护 · 中文 README
 
 **让 AI 角色/Agent 运营 B 站账号的 DSH 插件工作台**
 
@@ -47,12 +47,12 @@ DeepSeek Harness（DSH）的 Bilibili 账号运营插件：绑定 B 站账号后
 ```mermaid
 xychart-beta
     title "XiaoZheBrother/dsh-bilibili-dafeiyu 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-09 3（+0）
+2026-11-29 3 → 2026-12-10 4（+1）
 
 
 ---

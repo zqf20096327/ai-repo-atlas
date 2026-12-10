@@ -1,6 +1,6 @@
 # cosbidev/NAIM
 
-⭐ 15 · Python · MIT · 推送 2026-03-14 · [GitHub](https://github.com/cosbidev/NAIM) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-03-14 · [GitHub](https://github.com/cosbidev/NAIM) · 组织维护
 
 **论文官方实现：面向含缺失值表格数据的 Transformer 分类模型**
 
@@ -45,12 +45,12 @@ NAIM（Not Another Imputation Method）的 PyTorch 官方实现，面向表格�
 ```mermaid
 xychart-beta
     title "cosbidev/NAIM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

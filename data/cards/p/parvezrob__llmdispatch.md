@@ -1,6 +1,6 @@
 # parvezrob/llmdispatch
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/parvezrob/llmdispatch) · [官网](https://www.npmjs.com/package/llmdispatch) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/parvezrob/llmdispatch) · [官网](https://www.npmjs.com/package/llmdispatch) · 个人维护
 
 **模型无关的 Node.js 库：按操作路由 LLM 调用并管理回退与配额**
 
@@ -47,12 +47,12 @@ llmdispatch 是模型无关的 Node.js 库，用于定义命名 AI 操作：用 
 ```mermaid
 xychart-beta
     title "parvezrob/llmdispatch 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ameraner/dsen2-cr
 
-⭐ 183 · Python · GPL-3.0 · 推送 2026-01-26 · [GitHub](https://github.com/ameraner/dsen2-cr) · 个人维护
+⭐ 184 · Python · GPL-3.0 · 推送 2026-01-26 · [GitHub](https://github.com/ameraner/dsen2-cr) · 个人维护
 
 **去除 Sentinel-2 影像云层的深度残差网络模型代码**
 
@@ -46,12 +46,12 @@ DSen2-CR 是发表于 ISPRS Journal 2020 的论文配套仓库：用深度残差
 ```mermaid
 xychart-beta
     title "ameraner/dsen2-cr 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 182 --> 184
-    line [183, 183]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 182 --> 185
+    line [183, 184]
 ```
 
-2026-11-10 183 → 2026-12-09 183（+0）
+2026-11-11 183 → 2026-12-10 184（+1）
 
 
 ---

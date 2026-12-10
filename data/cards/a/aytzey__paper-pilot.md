@@ -1,6 +1,6 @@
 # aytzey/paper-pilot
 
-⭐ 16 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/aytzey/paper-pilot) · [官网](https://github.com/aytzey/paper-pilot) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/aytzey/paper-pilot) · [官网](https://github.com/aytzey/paper-pilot) · 个人维护
 
 **本地 MCP 服务器：让 AI agent 检索、下载并整本阅读论文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aytzey/paper-pilot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # migasahara-ship-it/coregold-usdt-vcc-apple-pay-google-pay-setup-guide
 
-⭐ 126 · 推送 2026-11-17 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-apple-pay-google-pay-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-11-17 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-apple-pay-google-pay-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **Coregold 虚拟卡申请、USDT 充值与绑定 Apple/Google Pay 的教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "migasahara-ship-it/coregold-usdt-vcc-apple-pay-google-pay-setup-guide 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "migasahara-ship-it/coregold-usdt-vcc-apple-pay-google-pay-setup-guide 星数(近 15 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 138
-    line [4, 8, 16, 32, 53, 80, 95, 108, 112, 114, 115, 116, 122, 126]
+    line [4, 8, 16, 32, 53, 80, 95, 108, 112, 114, 115, 116, 122, 126, 123]
 ```
 
-2026-11-18 4 → 2026-12-09 126（+122）
+2026-11-18 4 → 2026-12-10 123（+119）
 
 
 ---

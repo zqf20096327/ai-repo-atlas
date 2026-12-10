@@ -1,6 +1,6 @@
 # waj-1/ai-engine
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/waj-1/ai-engine) · [官网](https://engine-demo.waj.ai) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/waj-1/ai-engine) · [官网](https://engine-demo.waj.ai) · 个人维护
 
 **自托管智能体平台：AI 助手按描述构建、测试并发布 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "waj-1/ai-engine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-09 3（+0）
+2026-11-30 3 → 2026-12-10 3（+0）
 
 
 ---

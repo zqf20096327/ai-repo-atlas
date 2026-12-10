@@ -1,6 +1,6 @@
 # noname-tools/noname
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
 
 **为 Claude Code 提供的 Rust 编写终端界面客户端**
 
@@ -39,6 +39,18 @@ noname 是用 Rust 与 ratatui 构建的 Claude Code 终端界面（TUI），替
 
 > L19: noname is a terminal UI (TUI) for Claude Code, built in Rust with ratatui. It replaces the interface of Claude Code
 > L26: - Linux, macOS and Windows; optional Codex engine with `--codex`, opencode engine with `--opencode` and Antigravity
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noname-tools/noname 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
 
 
 ---

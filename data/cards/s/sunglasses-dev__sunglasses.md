@@ -1,6 +1,6 @@
 # sunglasses-dev/sunglasses
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sunglasses-dev/sunglasses) · [官网](https://sunglasses.dev) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sunglasses-dev/sunglasses) · [官网](https://sunglasses.dev) · 组织维护
 
 **面向 AI agent 的本地输入防火墙与 MCP 代理（beta）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sunglasses-dev/sunglasses 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-12-10"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

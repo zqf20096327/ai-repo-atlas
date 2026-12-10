@@ -1,6 +1,6 @@
 # badgids/pi-skill-orchestrator
 
-⭐ 22 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/badgids/pi-skill-orchestrator) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/badgids/pi-skill-orchestrator) · 个人维护
 
 **Pi 终端的 Agent 技能懒加载扩展：技能目录不占系统提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "badgids/pi-skill-orchestrator 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    title "badgids/pi-skill-orchestrator 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-10 19 → 2026-12-09 22（+3）
+2026-11-11 20 → 2026-12-10 23（+3）
 
 
 ---

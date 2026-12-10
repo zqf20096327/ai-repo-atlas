@@ -1,6 +1,6 @@
 # lhotse-speech/lhotse
 
-⭐ 1,165 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lhotse-speech/lhotse) · [官网](https://lhotse.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,165 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lhotse-speech/lhotse) · [官网](https://lhotse.readthedocs.io/en/latest/) · 组织维护
 
 **为多模态 ML 项目准备数据集与构建 PyTorch 数据管线的库**
 
@@ -46,12 +46,12 @@ Lhotse 是一个 Python 库，用于准备多模态（音频、视频、图像�
 ```mermaid
 xychart-beta
     title "lhotse-speech/lhotse 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-10"]
     y-axis "stars" 1161 --> 1168
     line [1162, 1164, 1166, 1167, 1166, 1167, 1166, 1165, 1165]
 ```
 
-2026-11-10 1,162 → 2026-12-09 1,165（+3）
+2026-11-11 1,162 → 2026-12-10 1,165（+3）
 
 
 ---

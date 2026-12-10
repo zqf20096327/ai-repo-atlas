@@ -45,12 +45,12 @@ ECCV 2022 论文 "token-Pruned Pose Transformer" 的官方开源实现，面向�
 ```mermaid
 xychart-beta
     title "HowieMa/PPT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-10 63 → 2026-12-09 63（+0）
+2026-11-11 63 → 2026-12-10 63（+0）
 
 
 ---

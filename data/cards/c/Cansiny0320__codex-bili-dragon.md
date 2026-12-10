@@ -1,6 +1,6 @@
 # Cansiny0320/codex-bili-dragon
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Cansiny0320/codex-bili-dragon) · [官网](https://github.com/Cansiny0320/codex-bili-dragon#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运行在 Codex 里的 B 站伙伴插件：逛视频、写日记、回复消息**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

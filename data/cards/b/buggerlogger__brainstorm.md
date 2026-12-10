@@ -1,6 +1,6 @@
 # buggerlogger/brainstorm
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/buggerlogger/brainstorm) · [官网](https://github.com/buggerlogger/brainstorm/releases/latest) · 个人维护
+⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/buggerlogger/brainstorm) · [官网](https://github.com/buggerlogger/brainstorm/releases/latest) · 个人维护
 
 **面向 Claude Code 用户的上下文调试与编辑器**
 
@@ -46,13 +46,13 @@ brainstorm 是 Claude Code 的上下文调试器和编辑器（beta，Windows ex
 
 ```mermaid
 xychart-beta
-    title "buggerlogger/brainstorm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "buggerlogger/brainstorm 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 9 → 2026-12-09 10（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

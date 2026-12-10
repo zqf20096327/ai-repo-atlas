@@ -1,6 +1,6 @@
 # 3li7alaki/mint
 
-⭐ 10 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/3li7alaki/mint) · [官网](https://mint.area-51.cloud) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 agent 完成声明提供独立核验与回执的 CLI**
 
@@ -11,7 +11,7 @@ mint 是一个 Go 编写的静态二进制 CLI，位于 agent 工作流之外充
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

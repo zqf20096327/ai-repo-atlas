@@ -40,6 +40,18 @@ Flask Web 应用：用户输入 22 项水质参数（pH、氯含量、浊度、�
 > L24: * Machine Learning: scikit-learn (`RandomForestClassifier`)
 > L30: To start the project, clone the repository, pull the LFS model binary, install dependencies using `pip install -r r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iwinalbert/Water-Cleanliness-Prediction-ML-Web-App 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-09 58 → 2026-12-10 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `03cc67fee3d1` · [字段定义](../../DATASET.md)*

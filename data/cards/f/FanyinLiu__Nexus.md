@@ -1,6 +1,6 @@
 # FanyinLiu/Nexus
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/FanyinLiu/Nexus) · [官网](https://github.com/FanyinLiu/Nexus/releases/latest) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/FanyinLiu/Nexus) · [官网](https://github.com/FanyinLiu/Nexus/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的 Live2D 桌面 AI 伙伴：常驻桌面、记忆、文字/语音对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FanyinLiu/Nexus 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "FanyinLiu/Nexus 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-10 20 → 2026-12-09 21（+1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

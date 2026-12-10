@@ -1,6 +1,6 @@
 # zgs225/pi2.nvim
 
-⭐ 25 · Lua · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
+⭐ 25 · Lua · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
 
 **在 Neovim 内使用 pi 编码 agent 的插件（pi.nvim 深度扩展 fork）**
 
@@ -45,12 +45,12 @@ Neovim 插件，后台运行 `pi --mode rpc`，在编辑器内提供项目感知
 ```mermaid
 xychart-beta
     title "zgs225/pi2.nvim 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # raspy135/pond
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/raspy135/pond) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/raspy135/pond) · 个人维护
 
 **自托管主动式个人 AI 助手，本地模型运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "raspy135/pond 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    title "raspy135/pond 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 5（+1）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

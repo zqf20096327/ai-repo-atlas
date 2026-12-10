@@ -1,6 +1,6 @@
 # lingluandf/chaoxing-ai
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/lingluandf/chaoxing-ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **超星学习通的 Windows 自动刷课与 AI 答题桌面客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

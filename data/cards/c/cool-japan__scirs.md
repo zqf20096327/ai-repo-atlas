@@ -1,6 +1,6 @@
 # cool-japan/scirs
 
-⭐ 313 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护
+⭐ 313 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护
 
 **纯 Rust 科学计算与 AI/ML 基础设施库，提供 SciPy 兼容 API**
 
@@ -45,12 +45,12 @@ SciRS2 是以纯 Rust 编写的科学计算与机器学习基础设施库，目�
 ```mermaid
 xychart-beta
     title "cool-japan/scirs 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-10"]
     y-axis "stars" 306 --> 314
     line [307, 308, 309, 310, 311, 312, 313, 313]
 ```
 
-2026-11-10 307 → 2026-12-09 313（+6）
+2026-11-11 307 → 2026-12-10 313（+6）
 
 
 ---

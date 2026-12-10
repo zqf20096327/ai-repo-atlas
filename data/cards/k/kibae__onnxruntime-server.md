@@ -1,6 +1,6 @@
 # kibae/onnxruntime-server
 
-⭐ 200 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kibae/onnxruntime-server) · 个人维护
+⭐ 200 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kibae/onnxruntime-server) · 个人维护
 
 **把 ONNX 模型目录发布为 TCP/HTTP 推理 API 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kibae/onnxruntime-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 199 --> 201
     line [200, 200]
 ```
 
-2026-11-10 200 → 2026-12-09 200（+0）
+2026-11-11 200 → 2026-12-10 200（+0）
 
 
 ---

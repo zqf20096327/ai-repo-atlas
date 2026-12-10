@@ -1,6 +1,6 @@
 # meta-llama/prompt-ops
 
-⭐ 980 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/meta-llama/prompt-ops) · 组织维护
+⭐ 981 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/meta-llama/prompt-ops) · 组织维护
 
 **面向 Llama 模型的 LLM 提示词自动优化 Python 工具**
 
@@ -44,13 +44,13 @@ meta-llama 维护的 Python 包 prompt-ops，将适用于其他 LLM 的系统提
 
 ```mermaid
 xychart-beta
-    title "meta-llama/prompt-ops 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09"]
+    title "meta-llama/prompt-ops 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 979 --> 994
-    line [989, 991, 992, 993, 982, 980, 981, 980, 980]
+    line [991, 992, 993, 982, 980, 981, 980, 981]
 ```
 
-2026-11-10 989 → 2026-12-09 980（-9）
+2026-11-11 991 → 2026-12-10 981（-10）
 
 
 ---

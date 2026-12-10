@@ -1,6 +1,6 @@
 # wgt19861219/godot-mcp-enhanced
 
-⭐ 108 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
+⭐ 109 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
 
 **给 Godot 开发者的 MCP 工具层：让 AI 读写运行并验证游戏项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wgt19861219/godot-mcp-enhanced 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 103 --> 109
-    line [104, 105, 106, 107, 108, 108]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 103 --> 110
+    line [104, 105, 106, 107, 108, 109]
 ```
 
-2026-11-10 104 → 2026-12-09 108（+4）
+2026-11-11 104 → 2026-12-10 109（+5）
 
 
 ---

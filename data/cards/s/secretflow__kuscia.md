@@ -1,6 +1,6 @@
 # secretflow/kuscia
 
-⭐ 147 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/secretflow/kuscia) · [官网](https://www.secretflow.org.cn/docs/kuscia/latest/zh-Hans) · 组织维护 · 中文 README
+⭐ 147 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/secretflow/kuscia) · [官网](https://www.secretflow.org.cn/docs/kuscia/latest/zh-Hans) · 组织维护 · 中文 README
 
 **K8s 隐私计算任务编排框架，统一多方安全计算基础设施**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "secretflow/kuscia 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-12-09"]
+    title "secretflow/kuscia 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 144 --> 148
-    line [146, 145, 146, 147]
+    line [146, 145, 146, 147, 147]
 ```
 
-2026-11-10 146 → 2026-12-09 147（+1）
+2026-11-11 146 → 2026-12-10 147（+1）
 
 
 ---

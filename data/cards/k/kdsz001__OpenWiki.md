@@ -1,6 +1,6 @@
 # kdsz001/OpenWiki
 
-⭐ 642 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/kdsz001/OpenWiki) · [官网](https://openwiki.pages.dev) · 个人维护 · 中文 README
+⭐ 643 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/kdsz001/OpenWiki) · [官网](https://openwiki.pages.dev) · 个人维护 · 中文 README
 
 **Mac/Windows 桌面个人知识管理工具：剪藏内容由 AI 整理成 Wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kdsz001/OpenWiki 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10"]
     y-axis "stars" 640 --> 647
-    line [645, 646, 643, 642, 641, 642, 642]
+    line [645, 646, 643, 642, 641, 642, 643]
 ```
 
-2026-11-10 645 → 2026-12-09 642（-3）
+2026-11-11 645 → 2026-12-10 643（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # clawfleet/ClawFleet
 
-⭐ 182 · Go · MIT · 推送 2026-04-27 · [GitHub](https://github.com/clawfleet/ClawFleet) · [官网](https://clawfleet.io) · 组织维护 · 中文 README
+⭐ 183 · Go · MIT · 推送 2026-04-27 · [GitHub](https://github.com/clawfleet/ClawFleet) · [官网](https://clawfleet.io) · 组织维护 · 中文 README
 
 **本机 Docker 容器中编排 OpenClaw/Hermes 多 AI agent 的机群管理器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "clawfleet/ClawFleet 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 178 --> 183
-    line [179, 180, 181, 182, 182]
+    title "clawfleet/ClawFleet 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 179 --> 184
+    line [180, 181, 182, 183]
 ```
 
-2026-11-10 179 → 2026-12-09 182（+3）
+2026-11-11 180 → 2026-12-10 183（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ensignalp/kota
 
-⭐ 89 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ensignalp/kota) · 个人维护
+⭐ 90 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ensignalp/kota) · 个人维护
 
 **GNOME 顶栏显示 Claude/Gemini/Copilot 等 AI 用量与限额**
 
@@ -45,13 +45,13 @@ Kota 是一个监控 AI 服务用量的桌面工具：通过 kota daemon（Rust�
 
 ```mermaid
 xychart-beta
-    title "ensignalp/kota 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 82 --> 90
-    line [83, 84, 87, 88, 89, 89]
+    title "ensignalp/kota 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 83 --> 91
+    line [84, 87, 88, 89, 90]
 ```
 
-2026-11-10 83 → 2026-12-09 89（+6）
+2026-11-11 84 → 2026-12-10 90（+6）
 
 
 ---

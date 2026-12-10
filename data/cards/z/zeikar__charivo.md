@@ -45,13 +45,13 @@ Charivo 将 Live2D 角色拆分为 body（core 的 perform/react/interrupt 与�
 
 ```mermaid
 xychart-beta
-    title "zeikar/charivo 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-06", "2026-12-09"]
+    title "zeikar/charivo 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31]
+    line [28, 29, 30, 31, 31]
 ```
 
-2026-11-10 28 → 2026-12-09 31（+3）
+2026-11-11 28 → 2026-12-10 31（+3）
 
 
 ---

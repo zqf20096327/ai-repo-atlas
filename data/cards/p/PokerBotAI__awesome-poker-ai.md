@@ -1,6 +1,6 @@
 # PokerBotAI/awesome-poker-ai
 
-⭐ 71 · 推送 2026-10-26 · [GitHub](https://github.com/PokerBotAI/awesome-poker-ai) · 组织维护
+⭐ 72 · 推送 2026-10-26 · [GitHub](https://github.com/PokerBotAI/awesome-poker-ai) · 组织维护
 
 **面向扑克 AI 研究者与开发者的资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PokerBotAI/awesome-poker-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 70 --> 76
-    line [75, 71, 71]
+    line [75, 71, 72]
 ```
 
-2026-11-10 75 → 2026-12-09 71（-4）
+2026-11-11 75 → 2026-12-10 72（-3）
 
 
 ---

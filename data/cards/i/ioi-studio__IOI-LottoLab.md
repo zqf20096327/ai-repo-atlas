@@ -40,6 +40,18 @@
 > L29: - **严格走期（walk-forward）**：预测目标期只允许读取此前开奖，杜绝把未来数据混入训练。
 > L95: |单注聚合|Online Logistic Ensemble|将 5 注来源组合在线压缩为 1 注；每期开奖后才更新权重|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ioi-studio/IOI-LottoLab 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `b255e26c171a` · [字段定义](../../DATASET.md)*

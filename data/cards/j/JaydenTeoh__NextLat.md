@@ -1,6 +1,6 @@
 # JaydenTeoh/NextLat
 
-⭐ 221 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JaydenTeoh/NextLat) · [官网](https://jaydenteoh.github.io/blog/2026/nextlat) · 个人维护
+⭐ 222 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JaydenTeoh/NextLat) · [官网](https://jaydenteoh.github.io/blog/2026/nextlat) · 个人维护
 
 **NextLat 论文官方代码库：复现世界模型训练实验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JaydenTeoh/NextLat 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 213 --> 222
-    line [214, 215, 216, 218, 219, 220, 219, 220, 221, 221]
+    title "JaydenTeoh/NextLat 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 214 --> 223
+    line [215, 216, 218, 219, 220, 219, 220, 221, 222]
 ```
 
-2026-11-10 214 → 2026-12-09 221（+7）
+2026-11-11 215 → 2026-12-10 222（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # CBICA/Brain2Vec
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/CBICA/Brain2Vec) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/CBICA/Brain2Vec) · 组织维护
 
 **结构脑 MRI 的自监督 3D 基础模型：嵌入提取与疾病/脑龄预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CBICA/Brain2Vec 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-28", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-28", "2026-12-03", "2026-12-10"]
     y-axis "stars" 17 --> 23
     line [18, 20, 21, 22, 22]
 ```
 
-2026-11-10 18 → 2026-12-09 22（+4）
+2026-11-11 18 → 2026-12-10 22（+4）
 
 
 ---

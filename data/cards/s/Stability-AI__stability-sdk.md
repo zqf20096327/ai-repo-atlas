@@ -1,6 +1,6 @@
 # Stability-AI/stability-sdk
 
-⭐ 2,435 · Jupyter Notebook · MIT · 推送 2026-05-14 · [GitHub](https://github.com/Stability-AI/stability-sdk) · [官网](https://platform.stability.ai/) · 组织维护
+⭐ 2,436 · Jupyter Notebook · MIT · 推送 2026-05-14 · [GitHub](https://github.com/Stability-AI/stability-sdk) · [官网](https://platform.stability.ai/) · 组织维护
 
 **Stability AI 官方 SDK：通过 gRPC API 调用文生图/放大**
 
@@ -44,12 +44,12 @@ Stability-AI 维护的 Python SDK，封装基于 gRPC 的 Stability API：设置
 ```mermaid
 xychart-beta
     title "Stability-AI/stability-sdk 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 2434 --> 2439
-    line [2438, 2437, 2436, 2435, 2436, 2435, 2435]
+    line [2438, 2437, 2436, 2435, 2436, 2435, 2436]
 ```
 
-2026-11-10 2,438 → 2026-12-09 2,435（-3）
+2026-11-11 2,438 → 2026-12-10 2,436（-2）
 
 
 ---

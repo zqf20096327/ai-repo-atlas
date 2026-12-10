@@ -1,6 +1,6 @@
 # Thecnfor/cbr-maw
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
 
 **跨境金融风险多智能体研判与学术实验桌面工作台**
 
@@ -41,6 +41,18 @@
 > L29: CBR-MAW 是本地优先的跨境金融风险研判与学术实验工作台。它围绕三个问题组织工作：今天该关注什么、结论凭什么成立、结果能否复现。每项结论都能回到证据与数据时点，重要决策由人复核。
 > L39: - 监管、投资与融资三种视角分别分析，再经过证据共享、交叉核验、分歧识别、协调处置和交付核验。
 > L55: - 产品以 Electron 桌面应用交付，不监听本地 HTTP 端口；业务调用经 oRPC `MessagePort` 在桌面进程间传递。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Thecnfor/cbr-maw 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-09 13 → 2026-12-10 13（+0）
 
 
 ---

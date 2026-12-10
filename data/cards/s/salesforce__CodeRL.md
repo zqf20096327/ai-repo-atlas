@@ -1,6 +1,6 @@
 # salesforce/CodeRL
 
-⭐ 578 · Python · BSD-3-Clause · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/CodeRL) · 组织维护
+⭐ 579 · Python · BSD-3-Clause · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/CodeRL) · 组织维护
 
 **NeurIPS22 论文官方代码：用强化学习训练代码生成模型**
 
@@ -46,12 +46,12 @@ Salesforce 发布的 CodeRL 论文官方实现：将代码生成语言模型（C
 ```mermaid
 xychart-beta
     title "salesforce/CodeRL 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-10"]
     y-axis "stars" 577 --> 580
-    line [578, 579, 578, 578]
+    line [578, 579, 578, 579]
 ```
 
-2026-11-10 578 → 2026-12-09 578（+0）
+2026-11-11 578 → 2026-12-10 579（+1）
 
 
 ---

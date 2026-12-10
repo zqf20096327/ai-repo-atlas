@@ -1,6 +1,6 @@
 # vfaraji89/tokalator
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
 
 **计量 AI 编程工具 token 消耗与成本的 VS Code 扩展及配套**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vfaraji89/tokalator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

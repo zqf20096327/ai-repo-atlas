@@ -1,6 +1,6 @@
 # ArjunFrancis/FREE-AI-RESOURCES
 
-⭐ 15 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/ArjunFrancis/FREE-AI-RESOURCES) · 个人维护
+⭐ 16 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/ArjunFrancis/FREE-AI-RESOURCES) · 个人维护
 
 **725+ 免费 AI/ML 学习资源策展清单（课程/论文/工具/数据集）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArjunFrancis/FREE-AI-RESOURCES 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "ArjunFrancis/FREE-AI-RESOURCES 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-10 13 → 2026-12-09 15（+2）
+2026-11-11 14 → 2026-12-10 16（+2）
 
 
 ---

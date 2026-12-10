@@ -1,6 +1,6 @@
 # axisvela/praxo-core-php
 
-⭐ 3 · PHP · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
+⭐ 3 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
 
 **给 PHP 应用内嵌的 AI agent 框架：策略、工具、事件与检查点**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的原生 PHP 实现，为已有 PHP 应用提供受治理的模型/�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-php 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-09 3（+0）
+2026-11-29 3 → 2026-12-10 3（+0）
 
 
 ---

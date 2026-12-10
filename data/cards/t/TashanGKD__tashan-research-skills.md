@@ -1,6 +1,6 @@
 # TashanGKD/tashan-research-skills
 
-⭐ 24 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/TashanGKD/tashan-research-skills) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/TashanGKD/tashan-research-skills) · 组织维护 · 中文 README
 
 **面向科研场景的中英双语 agent 技能库（19 个自研 skills）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TashanGKD/tashan-research-skills 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 23, 24, 25]
 ```
 
-2026-11-10 22 → 2026-12-09 24（+2）
+2026-11-11 22 → 2026-12-10 25（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sabriigsxr/RIFT
 
-⭐ 3 · Python · 推送 2026-11-16 · [GitHub](https://github.com/Sabriigsxr/RIFT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向授权攻防研究的本地 MCP 语义检索引擎**
 

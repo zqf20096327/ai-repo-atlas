@@ -1,6 +1,6 @@
 # OmYarewar110/PHANTOM
 
-⭐ 70 · JavaScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/OmYarewar110/PHANTOM) · [官网](https://phantom-pentest.vercel.app/) · 个人维护
+⭐ 71 · JavaScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/OmYarewar110/PHANTOM) · [官网](https://phantom-pentest.vercel.app/) · 个人维护
 
 **面向授权安全测试的 AI 工作台，浏览器内对话+工具流式执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OmYarewar110/PHANTOM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-10 70 → 2026-12-09 70（+0）
+2026-11-11 70 → 2026-12-10 71（+1）
 
 
 ---

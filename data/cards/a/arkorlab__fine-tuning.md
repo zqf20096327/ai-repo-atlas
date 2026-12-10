@@ -1,6 +1,6 @@
 # arkorlab/fine-tuning
 
-⭐ 146 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arkorlab/fine-tuning) · [官网](https://www.arkor.ai) · 组织维护 · 中文 README
+⭐ 147 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arkorlab/fine-tuning) · [官网](https://www.arkor.ai) · 组织维护 · 中文 README
 
 **面向 TypeScript 开发者的开源 LLM 微调框架（已停止维护）**
 
@@ -46,12 +46,12 @@ Arkor 是一个 TypeScript 微调框架，含 SDK、CLI 与本地 Studio Web UI�
 ```mermaid
 xychart-beta
     title "arkorlab/fine-tuning 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 144 --> 147
-    line [146, 145, 146, 146]
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 144 --> 148
+    line [146, 145, 146, 147]
 ```
 
-2026-11-10 146 → 2026-12-09 146（+0）
+2026-11-11 146 → 2026-12-10 147（+1）
 
 
 ---

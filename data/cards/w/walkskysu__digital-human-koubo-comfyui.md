@@ -1,6 +1,6 @@
 # walkskysu/digital-human-koubo-comfyui
 
-⭐ 50 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/walkskysu/digital-human-koubo-comfyui) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/walkskysu/digital-human-koubo-comfyui) · 个人维护 · 中文 README
 
 **一张照片本地生成 AI 数字人口播成片的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "walkskysu/digital-human-koubo-comfyui 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 53
-    line [13, 34, 35, 36, 37, 40, 42, 43, 44, 45, 46, 47, 49, 50]
+    title "walkskysu/digital-human-koubo-comfyui 星数(近 15 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 54
+    line [13, 34, 35, 36, 37, 40, 42, 43, 44, 45, 46, 47, 49, 50, 51]
 ```
 
-2026-11-14 13 → 2026-12-09 50（+37）
+2026-11-14 13 → 2026-12-10 51（+38）
 
 
 ---

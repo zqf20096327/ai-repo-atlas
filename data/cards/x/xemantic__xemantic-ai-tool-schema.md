@@ -44,13 +44,13 @@ Kotlin 多平台库，从标记 @Serializable 的 Kotlin 类（基于 kotlinx.se
 
 ```mermaid
 xychart-beta
-    title "xemantic/xemantic-ai-tool-schema 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "xemantic/xemantic-ai-tool-schema 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 53（+1）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

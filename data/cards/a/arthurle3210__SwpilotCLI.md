@@ -1,6 +1,6 @@
 # arthurle3210/SwpilotCLI
 
-⭐ 39 · C# · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/arthurle3210/SwpilotCLI) · 个人维护
+⭐ 40 · C# · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/arthurle3210/SwpilotCLI) · 个人维护
 
 **嵌入 Claude Code/Codex CLI 的 SolidWorks AI 自动化插件**
 
@@ -46,12 +46,12 @@ C# .NET 编写的 SolidWorks Add-in，将 Claude Code CLI 或 Codex CLI 嵌入�
 ```mermaid
 xychart-beta
     title "arthurle3210/SwpilotCLI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 34 --> 40
-    line [35, 37, 38, 39, 39]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 34 --> 41
+    line [35, 37, 38, 39, 40]
 ```
 
-2026-11-10 35 → 2026-12-09 39（+4）
+2026-11-11 35 → 2026-12-10 40（+5）
 
 
 ---

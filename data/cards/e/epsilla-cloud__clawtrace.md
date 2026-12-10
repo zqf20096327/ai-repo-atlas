@@ -1,6 +1,6 @@
 # epsilla-cloud/clawtrace
 
-⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/epsilla-cloud/clawtrace) · [官网](https://www.clawtrace.ai/) · 组织维护
+⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/epsilla-cloud/clawtrace) · [官网](https://www.clawtrace.ai/) · 组织维护
 
 **OpenClaw agent 的成本感知追踪与技能蒸馏平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "epsilla-cloud/clawtrace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 46 --> 50
-    line [47, 48, 49]
+    title "epsilla-cloud/clawtrace 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 46 --> 51
+    line [47, 48, 49, 50]
 ```
 
-2026-11-10 47 → 2026-12-09 49（+2）
+2026-11-11 47 → 2026-12-10 50（+3）
 
 
 ---

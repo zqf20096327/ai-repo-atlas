@@ -1,6 +1,6 @@
 # cumakurt/dede
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/cumakurt/dede) · 个人维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/cumakurt/dede) · 个人维护
 
 **离线优先的多语言静态应用安全测试（SAST）工具，可选本地 Ollama 增强**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cumakurt/dede 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

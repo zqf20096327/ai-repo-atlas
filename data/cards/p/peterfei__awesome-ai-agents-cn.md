@@ -1,6 +1,6 @@
 # peterfei/awesome-ai-agents-cn
 
-⭐ 24 · 推送 2026-06-02 · [GitHub](https://github.com/peterfei/awesome-ai-agents-cn) · [官网](https://github.com/peterfei/awesome-ai-agents-cn) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-06-02 · [GitHub](https://github.com/peterfei/awesome-ai-agents-cn) · [官网](https://github.com/peterfei/awesome-ai-agents-cn) · 个人维护 · 中文 README
 
 **中文 AI Agent 落地案例精选清单，覆盖 12 类应用场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peterfei/awesome-ai-agents-cn 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-10 21 → 2026-12-09 24（+3）
+2026-11-11 21 → 2026-12-10 25（+4）
 
 
 ---

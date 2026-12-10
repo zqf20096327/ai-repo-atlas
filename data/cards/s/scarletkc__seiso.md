@@ -1,6 +1,6 @@
 # scarletkc/seiso
 
-⭐ 194 · Rust · MIT · 推送 2026-10-13 · [GitHub](https://github.com/scarletkc/seiso) · [官网](https://seiso.fog.moe) · 个人维护
+⭐ 195 · Rust · MIT · 推送 2026-10-13 · [GitHub](https://github.com/scarletkc/seiso) · [官网](https://seiso.fog.moe) · 个人维护
 
 **面向 AI 编写文档的 Markdown 规范与 linter，供人与 agent 阅读**
 
@@ -46,12 +46,12 @@ seiso 定义一套仓库 Markdown 组织规范（每篇文档声明一种 kind�
 ```mermaid
 xychart-beta
     title "scarletkc/seiso 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 193 --> 197
-    line [195, 196, 195, 194, 194]
+    line [195, 196, 195, 194, 195]
 ```
 
-2026-11-10 195 → 2026-12-09 194（-1）
+2026-11-11 195 → 2026-12-10 195（+0）
 
 
 ---

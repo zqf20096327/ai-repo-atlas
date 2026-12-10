@@ -1,6 +1,6 @@
 # PaddleHQ/paddle-mcp-server
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/PaddleHQ/paddle-mcp-server) · [官网](https://developer.paddle.com/) · 组织维护
+⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/PaddleHQ/paddle-mcp-server) · [官网](https://developer.paddle.com/) · 组织维护
 
 **让 AI 助手通过 MCP 操作 Paddle Billing 的服务器**
 
@@ -47,12 +47,12 @@ Paddle Billing 的 Model Context Protocol 服务器，为 LLM 与 AI agent 提�
 ```mermaid
 xychart-beta
     title "PaddleHQ/paddle-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 50（+0）
 
 
 ---

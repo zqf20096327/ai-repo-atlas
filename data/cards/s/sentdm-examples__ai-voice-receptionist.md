@@ -1,6 +1,6 @@
 # sentdm-examples/ai-voice-receptionist
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
 
 **小商户的 AI 电话前台：接听来电、预约并短信确认**
 
@@ -40,6 +40,18 @@
 > L5: This repository is a phone receptionist for a small business. It answers calls to a Sent number, finds out what the 
 > L61: The app speaks the Sent voice protocol in one of two ways. Always on, it holds one WebSocket open to Sent. Serverle
 > L116: |Language model|Anthropic Messages API or any OpenAI compatible endpoint, over `httpx`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sentdm-examples/ai-voice-receptionist 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

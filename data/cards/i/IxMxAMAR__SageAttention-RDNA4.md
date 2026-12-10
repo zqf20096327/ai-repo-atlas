@@ -1,6 +1,6 @@
 # IxMxAMAR/SageAttention-RDNA4
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
 
 **面向 AMD RDNA4（RX 9070）的手写 HIP 量化注意力内核包**
 
@@ -45,13 +45,13 @@ sageattention 包的 drop-in 替换构建：底层为 SageAttention 2.2 与其 P
 
 ```mermaid
 xychart-beta
-    title "IxMxAMAR/SageAttention-RDNA4 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-05", "2026-12-09"]
+    title "IxMxAMAR/SageAttention-RDNA4 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 15, 16, 17]
+    line [15, 16, 15, 16, 17, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 17（+2）
+2026-11-11 15 → 2026-12-10 17（+2）
 
 
 ---

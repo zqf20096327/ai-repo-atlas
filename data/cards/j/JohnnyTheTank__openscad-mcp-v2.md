@@ -1,6 +1,6 @@
 # JohnnyTheTank/openscad-mcp-v2
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
 
 **面向 3D 打印用户的 MCP 服务器：AI 写参数化 OpenSCAD 并导出 3MF**
 
@@ -39,6 +39,18 @@
 
 > L19: A local MCP server for OpenSCAD. You describe a part in your MCP client and its AI writes the OpenSCAD code. This s
 > L27: - You already use an **AI assistant with MCP support** (list above, setup). The server calls no language model and 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JohnnyTheTank/openscad-mcp-v2 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

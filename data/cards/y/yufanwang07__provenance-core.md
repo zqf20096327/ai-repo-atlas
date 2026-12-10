@@ -40,6 +40,18 @@
 > L4:  free llm capacity, pooled behind one endpoint
 > L11:  a dozen providers' free tiers (google, groq, openrouter, kilo, cloudflare, nvidia, …) served as one openai-, anthr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yufanwang07/provenance-core 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `082dfc3939da` · [字段定义](../../DATASET.md)*

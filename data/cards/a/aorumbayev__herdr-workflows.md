@@ -1,6 +1,6 @@
 # aorumbayev/herdr-workflows
 
-⭐ 55 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aorumbayev/herdr-workflows) · [官网](https://aorumbayev.github.io/herdr-workflows/) · 个人维护
+⭐ 55 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/aorumbayev/herdr-workflows) · [官网](https://aorumbayev.github.io/herdr-workflows/) · 个人维护
 
 **herdr 插件：用 YAML 声明重复工作流并从热键启动**
 
@@ -45,12 +45,12 @@ herdr 终端复用器的插件，把日常重复操作序列写成简短 YAML �
 ```mermaid
 xychart-beta
     title "aorumbayev/herdr-workflows 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 39 --> 56
-    line [40, 43, 44, 47, 49, 51, 52, 53, 54, 55]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 42 --> 56
+    line [43, 44, 47, 49, 51, 52, 53, 54, 55, 55]
 ```
 
-2026-11-10 40 → 2026-12-09 55（+15）
+2026-11-11 43 → 2026-12-10 55（+12）
 
 
 ---

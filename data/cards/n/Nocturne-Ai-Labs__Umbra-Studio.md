@@ -1,6 +1,6 @@
 # Nocturne-Ai-Labs/Umbra-Studio
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nocturne-Ai-Labs/Umbra-Studio) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nocturne-Ai-Labs/Umbra-Studio) · 组织维护
 
 **便携式 AI 图像/视频创作工作台，统一管理 ComfyUI 生成工具链**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nocturne-Ai-Labs/Umbra-Studio 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

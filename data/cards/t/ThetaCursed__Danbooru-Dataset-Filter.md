@@ -1,6 +1,6 @@
 # ThetaCursed/Danbooru-Dataset-Filter
 
-⭐ 13 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/ThetaCursed/Danbooru-Dataset-Filter) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/ThetaCursed/Danbooru-Dataset-Filter) · 个人维护
 
 **面向 AI 训练的 Danbooru 图像数据集筛选与导出 GUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThetaCursed/Danbooru-Dataset-Filter 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

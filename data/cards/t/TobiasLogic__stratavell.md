@@ -1,6 +1,6 @@
 # TobiasLogic/stratavell
 
-⭐ 89 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TobiasLogic/stratavell) · 个人维护
+⭐ 88 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TobiasLogic/stratavell) · 个人维护
 
 **为长时运行 LLM agent 提供上下文管理与无损检索的引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TobiasLogic/stratavell 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 87 --> 90
+    line [89, 88]
 ```
 
-2026-12-05 89 → 2026-12-09 89（+0）
+2026-12-05 89 → 2026-12-10 88（-1）
 
 
 ---

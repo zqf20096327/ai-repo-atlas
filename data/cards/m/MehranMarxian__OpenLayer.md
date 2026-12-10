@@ -1,6 +1,6 @@
 # MehranMarxian/OpenLayer
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
 
 **本地跑 ComfyUI 的 Photoshop 插件：生成/修补/分层结果直接落回图层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MehranMarxian/OpenLayer 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 47 --> 62
-    line [48, 50, 51, 52, 54, 55, 57, 58, 59, 60, 61, 61]
+    title "MehranMarxian/OpenLayer 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 49 --> 65
+    line [50, 51, 52, 54, 55, 57, 58, 59, 60, 61, 64]
 ```
 
-2026-11-10 48 → 2026-12-09 61（+13）
+2026-11-11 50 → 2026-12-10 64（+14）
 
 
 ---

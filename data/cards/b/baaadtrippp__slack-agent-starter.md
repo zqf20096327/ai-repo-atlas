@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baaadtrippp/slack-agent-starter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-16", "2026-12-10"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-16 7 → 2026-12-09 7（+0）
+2026-11-16 7 → 2026-12-10 7（+0）
 
 
 ---

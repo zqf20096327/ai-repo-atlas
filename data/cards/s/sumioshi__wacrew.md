@@ -1,6 +1,6 @@
 # sumioshi/wacrew
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sumioshi/wacrew) · [官网](https://wacrew.com.br) · 个人维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sumioshi/wacrew) · [官网](https://wacrew.com.br) · 个人维护
 
 **用你的语气自动回复 WhatsApp 客户消息的自托管 AI 客服**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sumioshi/wacrew 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 3 --> 22
-    line [4, 9, 10, 15, 16, 17, 21]
+    title "sumioshi/wacrew 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 32
+    line [4, 9, 10, 15, 16, 17, 21, 30]
 ```
 
-2026-11-14 4 → 2026-12-09 21（+17）
+2026-11-14 4 → 2026-12-10 30（+26）
 
 
 ---

@@ -1,6 +1,6 @@
 # yempik-ai/cowork-os
 
-⭐ 55 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
+⭐ 55 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
 
 **为 Claude Cowork 搭建可治理的 Markdown 公司大脑工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yempik-ai/cowork-os 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 54, 55, 55]
+    title "yempik-ai/cowork-os 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 53 --> 56
+    line [54, 55, 54, 55, 55]
 ```
 
-2026-11-10 53 → 2026-12-09 55（+2）
+2026-11-11 54 → 2026-12-10 55（+1）
 
 
 ---

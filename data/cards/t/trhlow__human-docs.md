@@ -1,6 +1,6 @@
 # trhlow/human-docs
 
-⭐ 3 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
 
 **让 AI agent 写出人味越南语文本并按规范排 Word 文档的技能包**
 
@@ -40,6 +40,18 @@
 > L3: human-docs là bộ skill cho AI agent viết tài liệu tiếng Việt: viết văn như người viết, không mang giọng chatbot, và 
 > L7: Bạn nhờ agent viết một đoạn giới thiệu, sửa một chương đồ án hay soạn một công văn. Agent thấy việc này khớp mô tả c
 > L144: Install in Claude Code with `/plugin marketplace add trhlow/human-docs`, then `/plugin install human-docs@human-do
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "trhlow/human-docs 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

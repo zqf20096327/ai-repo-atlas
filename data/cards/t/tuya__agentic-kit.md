@@ -1,6 +1,6 @@
 # tuya/agentic-kit
 
-⭐ 56 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tuya/agentic-kit) · [官网](https://agentic-kit.tuya.com) · 组织维护 · 中文 README
+⭐ 56 · C · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tuya/agentic-kit) · [官网](https://agentic-kit.tuya.com) · 组织维护 · 中文 README
 
 **IoT 设备接入涂鸦 AI 平台的多模态端侧 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tuya/agentic-kit 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-10 55 → 2026-12-09 56（+1）
+2026-11-11 55 → 2026-12-10 56（+1）
 
 
 ---

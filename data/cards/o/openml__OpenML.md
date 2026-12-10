@@ -1,6 +1,6 @@
 # openml/OpenML
 
-⭐ 761 · PHP · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/openml/OpenML) · [官网](https://openml.org) · 组织维护
+⭐ 762 · PHP · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/openml/OpenML) · [官网](https://openml.org) · 组织维护
 
 **开放科学平台：共享机器学习数据集、算法与实验**
 
@@ -45,12 +45,12 @@ OpenML 是一个在线机器学习平台，用于共享和组织数据集、机�
 ```mermaid
 xychart-beta
     title "openml/OpenML 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 760 --> 762
-    line [761, 761]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 760 --> 763
+    line [761, 762]
 ```
 
-2026-11-10 761 → 2026-12-09 761（+0）
+2026-11-11 761 → 2026-12-10 762（+1）
 
 
 ---

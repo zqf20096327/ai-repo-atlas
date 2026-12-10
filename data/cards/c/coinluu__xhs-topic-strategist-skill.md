@@ -1,6 +1,6 @@
 # coinluu/xhs-topic-strategist-skill
 
-⭐ 29 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/coinluu/xhs-topic-strategist-skill) · 个人维护 · 中文 README
+⭐ 30 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/coinluu/xhs-topic-strategist-skill) · 个人维护 · 中文 README
 
 **面向 AI Agent 的小红书选题策划 Markdown 规则包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coinluu/xhs-topic-strategist-skill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-10 28 → 2026-12-09 29（+1）
+2026-11-11 28 → 2026-12-10 30（+2）
 
 
 ---

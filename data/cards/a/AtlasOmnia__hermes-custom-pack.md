@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-custom-pack
 
-⭐ 90 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/AtlasOmnia/hermes-custom-pack) · [官网](https://hermesagenttools.com/) · 组织维护
+⭐ 91 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/AtlasOmnia/hermes-custom-pack) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **为 Hermes Agent 提供技能、插件与脚本的非官方扩展包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/hermes-custom-pack 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 76 --> 91
-    line [77, 78, 79, 83, 84, 85, 86, 87, 88, 89, 90, 90]
+    title "AtlasOmnia/hermes-custom-pack 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 77 --> 92
+    line [78, 79, 83, 84, 85, 86, 87, 88, 89, 90, 91]
 ```
 
-2026-11-10 77 → 2026-12-09 90（+13）
+2026-11-11 78 → 2026-12-10 91（+13）
 
 
 ---

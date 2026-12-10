@@ -1,6 +1,6 @@
 # algoprog/hydor
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
 
 **统一托管多种 AI 编码代理的桌面应用，提供共享记忆与调度**
 
@@ -41,6 +41,18 @@
 > L3:  The everything app for AI agents
 > L10:  Works with: Claude Code · Codex · Gemini CLI · Antigravity CLI · Kimi CLI · Grok Build · OpenRouter · Ollama · vLL
 > L35:  Hydor's own agent takes any model: one in the cloud, or a local model that runs on your own computer with Ollama,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "algoprog/hydor 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-09 3 → 2026-12-10 10（+7）
 
 
 ---

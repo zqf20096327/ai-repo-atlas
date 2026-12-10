@@ -1,6 +1,6 @@
 # oliverames/ynab-mcp-server
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/oliverames/ynab-mcp-server) · [官网](https://www.npmjs.com/package/@oliverames/mcp-server-for-ynab) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/oliverames/ynab-mcp-server) · [官网](https://www.npmjs.com/package/@oliverames/mcp-server-for-ynab) · 个人维护
 
 **让 AI 助手安全读写 YNAB 预算的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oliverames/ynab-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-10"]
     y-axis "stars" 45 --> 54
     line [46, 49, 52, 53, 53]
 ```
 
-2026-11-10 46 → 2026-12-09 53（+7）
+2026-11-11 46 → 2026-12-10 53（+7）
 
 
 ---

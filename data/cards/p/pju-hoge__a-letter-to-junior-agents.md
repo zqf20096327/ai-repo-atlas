@@ -1,6 +1,6 @@
 # pju-hoge/a-letter-to-junior-agents
 
-⭐ 107 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/pju-hoge/a-letter-to-junior-agents) · 个人维护
+⭐ 107 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pju-hoge/a-letter-to-junior-agents) · 个人维护
 
 **给 Hermes 个人 agent 用的长期记忆/人设/共享工作区引导文档包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pju-hoge/a-letter-to-junior-agents 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10"]
     y-axis "stars" 87 --> 108
     line [88, 89, 90, 91, 106, 107, 107]
 ```
 
-2026-11-10 88 → 2026-12-09 107（+19）
+2026-11-11 88 → 2026-12-10 107（+19）
 
 
 ---

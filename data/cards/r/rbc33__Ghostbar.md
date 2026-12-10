@@ -1,6 +1,6 @@
 # rbc33/Ghostbar
 
-⭐ 113 · Swift · 推送 2026-07-31 · [GitHub](https://github.com/rbc33/Ghostbar) · [官网](https://rbc33.github.io/Ghostbar/) · 个人维护
+⭐ 114 · Swift · 推送 2026-07-31 · [GitHub](https://github.com/rbc33/Ghostbar) · [官网](https://rbc33.github.io/Ghostbar/) · 个人维护
 
 **macOS 菜单栏 AI 聊天客户端，屏幕共享/录制不可见**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rbc33/Ghostbar 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 112 --> 114
-    line [113, 113]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 112 --> 115
+    line [113, 114]
 ```
 
-2026-11-10 113 → 2026-12-09 113（+0）
+2026-11-11 113 → 2026-12-10 114（+1）
 
 
 ---

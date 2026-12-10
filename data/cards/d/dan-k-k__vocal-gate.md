@@ -1,6 +1,6 @@
 # dan-k-k/vocal-gate
 
-⭐ 70 · C++ · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/dan-k-k/vocal-gate) · 个人维护
+⭐ 71 · C++ · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/dan-k-k/vocal-gate) · 个人维护
 
 **面向创作者的 AI 噪声门 VST3/AU 插件，实时去除咳嗽喷嚏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dan-k-k/vocal-gate 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 66 --> 71
-    line [67, 69, 70, 70]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 66 --> 72
+    line [67, 69, 70, 71]
 ```
 
-2026-11-10 67 → 2026-12-09 70（+3）
+2026-11-11 67 → 2026-12-10 71（+4）
 
 
 ---

@@ -46,13 +46,13 @@ Kinloom 是面向游戏开发的 AI 集成工具：提供 decide/create/chat/act
 
 ```mermaid
 xychart-beta
-    title "KorroAi/kinloom 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "KorroAi/kinloom 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-10 5 → 2026-12-09 6（+1）
+2026-11-11 6 → 2026-12-10 6（+0）
 
 
 ---

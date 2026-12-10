@@ -1,6 +1,6 @@
 # yungSNAT/reformed-agent
 
-⭐ 364 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
+⭐ 529 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
 
 **无 Python/Node 依赖的 Hermes Agent Rust 版命令行 agent 运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yungSNAT/reformed-agent 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 0 --> 399
-    line [6, 7, 8, 241, 298, 329, 364]
+    title "yungSNAT/reformed-agent 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 581
+    line [6, 7, 8, 241, 298, 329, 364, 529]
 ```
 
-2026-11-25 6 → 2026-12-09 364（+358）
+2026-11-25 6 → 2026-12-10 529（+523）
 
 
 ---

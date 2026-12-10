@@ -1,6 +1,6 @@
 # hubooooooo/agent-workshop
 
-⭐ 39 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hubooooooo/agent-workshop) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hubooooooo/agent-workshop) · 个人维护 · 中文 README
 
 **本地 Agent 产品推导引擎：点子到 PRD、架构与骨架验收**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hubooooooo/agent-workshop 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 39]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 35 --> 41
+    line [36, 37, 38, 39, 40]
 ```
 
-2026-11-10 36 → 2026-12-09 39（+3）
+2026-11-11 36 → 2026-12-10 40（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hainrixz/claude-banana
 
-⭐ 116 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/claude-banana) · [官网](https://www.tododeia.com) · 个人维护
+⭐ 117 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/claude-banana) · [官网](https://www.tododeia.com) · 个人维护
 
 **基于 Claude Code 的图像生成提示词编写 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hainrixz/claude-banana 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 107 --> 117
-    line [108, 109, 110, 111, 112, 113, 114, 115, 116, 116]
+    title "Hainrixz/claude-banana 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 108 --> 118
+    line [109, 110, 111, 112, 113, 114, 115, 116, 117]
 ```
 
-2026-11-10 108 → 2026-12-09 116（+8）
+2026-11-11 109 → 2026-12-10 117（+8）
 
 
 ---

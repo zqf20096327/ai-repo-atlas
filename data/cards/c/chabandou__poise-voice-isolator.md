@@ -1,6 +1,6 @@
 # chabandou/poise-voice-isolator
 
-⭐ 27 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/chabandou/poise-voice-isolator) · [官网](https://chabandou.github.io/poise-voice-isolator/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/chabandou/poise-voice-isolator) · [官网](https://chabandou.github.io/poise-voice-isolator/) · 个人维护
 
 **实时分离系统音频中人声、去除音乐与噪音的本地桌面应用**
 
@@ -45,12 +45,12 @@ Poise 在系统音频输出与扬声器之间插入处理层：捕获系统混�
 ```mermaid
 xychart-beta
     title "chabandou/poise-voice-isolator 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-10 25 → 2026-12-09 27（+2）
+2026-11-11 25 → 2026-12-10 28（+3）
 
 
 ---

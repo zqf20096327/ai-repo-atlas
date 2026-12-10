@@ -1,6 +1,6 @@
 # Azure-Samples/llm-agent-ops-toolkit-sk
 
-⭐ 19 · Python · MIT · 推送 2026-04-01 · [GitHub](https://github.com/Azure-Samples/llm-agent-ops-toolkit-sk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Semantic Kernel 的 LLM Agent 应用开发与运维脚手架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

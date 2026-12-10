@@ -1,6 +1,6 @@
 # huggingface/kernels
 
-⭐ 806 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
+⭐ 808 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
 
 **让 Python 库和应用从 Hub 动态加载计算 kernel**
 
@@ -46,12 +46,12 @@ Hugging Face 的 Kernel Hub 客户端工具：通过 `kernels` Python 包从 Hub
 ```mermaid
 xychart-beta
     title "huggingface/kernels 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 783 --> 808
-    line [785, 787, 789, 790, 791, 794, 795, 796, 799, 803, 804, 806]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 785 --> 810
+    line [787, 789, 790, 791, 794, 795, 796, 799, 803, 804, 806, 808]
 ```
 
-2026-11-10 785 → 2026-12-09 806（+21）
+2026-11-11 787 → 2026-12-10 808（+21）
 
 
 ---

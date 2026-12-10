@@ -1,6 +1,6 @@
 # visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide
 
-⭐ 119 · 推送 2026-11-23 · [GitHub](https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-11-23 · [GitHub](https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向虚拟卡用户挑选稳定 VCC 平台的实战指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 128
-    line [21, 48, 60, 73, 88, 105, 108, 109, 115, 119]
+    line [21, 48, 60, 73, 88, 105, 108, 109, 115, 119, 117]
 ```
 
-2026-11-25 21 → 2026-12-09 119（+98）
+2026-11-25 21 → 2026-12-10 117（+96）
 
 
 ---

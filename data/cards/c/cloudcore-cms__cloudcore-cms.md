@@ -1,6 +1,6 @@
 # cloudcore-cms/cloudcore-cms
 
-⭐ 11 · TypeScript · MIT · 推送 2026-05-17 · [GitHub](https://github.com/cloudcore-cms/cloudcore-cms) · [官网](https://cloudcore-cms.github.io/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-05-17 · [GitHub](https://github.com/cloudcore-cms/cloudcore-cms) · [官网](https://cloudcore-cms.github.io/) · 个人维护
 
 **给开发者的 Cloudflare Workers 无头 CMS**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cloudcore-cms/cloudcore-cms 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 10, 11, 11]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 10, 11, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

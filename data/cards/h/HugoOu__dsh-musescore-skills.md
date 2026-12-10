@@ -1,6 +1,6 @@
 # HugoOu/dsh-musescore-skills
 
-⭐ 3 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/HugoOu/dsh-musescore-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI agent 作曲、制谱并数字化扫描乐谱的 MuseScore 技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

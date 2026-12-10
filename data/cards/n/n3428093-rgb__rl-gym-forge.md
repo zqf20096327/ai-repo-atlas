@@ -1,6 +1,6 @@
 # n3428093-rgb/rl-gym-forge
 
-⭐ 56 · HTML · 推送 2026-11-14 · [GitHub](https://github.com/n3428093-rgb/rl-gym-forge) · 组织维护
+⭐ 56 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/n3428093-rgb/rl-gym-forge) · 组织维护
 
 **面向研究者的 LLM RLHF 训练框架，含奖励模型与交互面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "n3428093-rgb/rl-gym-forge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-10 56 → 2026-12-09 56（+0）
+2026-11-11 56 → 2026-12-10 56（+0）
 
 
 ---

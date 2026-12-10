@@ -1,6 +1,6 @@
 # Mekopa/whisperx-blackwell
 
-⭐ 37 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Mekopa/whisperx-blackwell) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Mekopa/whisperx-blackwell) · 个人维护
 
 **让 WhisperX 在 NVIDIA Blackwell GPU 上运行的 Docker 补丁镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mekopa/whisperx-blackwell 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

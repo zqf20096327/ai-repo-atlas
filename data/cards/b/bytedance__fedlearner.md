@@ -1,6 +1,6 @@
 # bytedance/fedlearner
 
-⭐ 897 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/bytedance/fedlearner) · 组织维护
+⭐ 898 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/bytedance/fedlearner) · 组织维护
 
 **多方协作机器学习框架：跨机构联合建模**
 
@@ -42,12 +42,12 @@ Fedlearner 是字节跳动开源的多方协作机器学习框架，支持在数
 ```mermaid
 xychart-beta
     title "bytedance/fedlearner 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 896 --> 899
-    line [898, 897, 897]
+    line [898, 897, 898]
 ```
 
-2026-11-08 898 → 2026-12-09 897（-1）
+2026-11-11 898 → 2026-12-10 898（+0）
 
 
 ---

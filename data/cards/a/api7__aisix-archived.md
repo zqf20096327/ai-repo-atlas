@@ -45,12 +45,12 @@ AISIX 是 API7 维护的开源 AI Gateway 与 LLM proxy，用 Rust + Tokio 实�
 ```mermaid
 xychart-beta
     title "api7/aisix-archived 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-10 59 → 2026-12-09 59（+0）
+2026-11-11 59 → 2026-12-10 59（+0）
 
 
 ---

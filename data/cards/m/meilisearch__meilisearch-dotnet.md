@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "meilisearch/meilisearch-dotnet 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-03", "2026-12-09"]
+    title "meilisearch/meilisearch-dotnet 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 343 --> 346
-    line [345, 344, 345, 345]
+    line [344, 345, 345]
 ```
 
-2026-11-10 345 → 2026-12-09 345（+0）
+2026-11-11 344 → 2026-12-10 345（+1）
 
 
 ---

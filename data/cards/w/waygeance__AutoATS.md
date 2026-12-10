@@ -41,6 +41,18 @@
 > L7: - 🤖 **AI-Powered Optimization**: Uses Ollama (LLaMA 3) to analyze job descriptions and optimize your resume
 > L10: - 📄 **PDF Generation**: Professional PDF output via local pdflatex (no Docker required)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waygeance/AutoATS 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2026-12-09 59 → 2026-12-10 59（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c803b9a27bb6` · [字段定义](../../DATASET.md)*

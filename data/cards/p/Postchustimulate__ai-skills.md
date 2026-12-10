@@ -1,6 +1,6 @@
 # Postchustimulate/ai-skills
 
-⭐ 50 · Shell · 推送 2026-12-03 · [GitHub](https://github.com/Postchustimulate/ai-skills) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与开发者的个性化 AI 学习平台与自适应学习助手**
 

@@ -1,6 +1,6 @@
 # cindiekinzz-coder/NESTstack
 
-⭐ 31 · HTML · MIT · 推送 2026-06-15 · [GitHub](https://github.com/cindiekinzz-coder/NESTstack) · 个人维护
+⭐ 30 · HTML · MIT · 推送 2026-06-15 · [GitHub](https://github.com/cindiekinzz-coder/NESTstack) · 个人维护
 
 **给 AI 陪伴应用开发者的情感记忆与自主运行基础设施栈**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cindiekinzz-coder/NESTstack 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    line [30, 31, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 31（+1）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

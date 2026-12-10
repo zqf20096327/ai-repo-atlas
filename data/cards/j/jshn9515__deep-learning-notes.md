@@ -1,6 +1,6 @@
 # jshn9515/deep-learning-notes
 
-⭐ 80 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/jshn9515/deep-learning-notes) · [官网](https://jshn9515.github.io/deep-learning-notes/) · 个人维护 · 中文 README
+⭐ 81 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/jshn9515/deep-learning-notes) · [官网](https://jshn9515.github.io/deep-learning-notes/) · 个人维护 · 中文 README
 
 **个人深度学习学习笔记与教程，覆盖基础到 LLM 推理框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jshn9515/deep-learning-notes 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 77 --> 81
-    line [78, 79, 78, 79, 78, 79, 80, 80]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 77 --> 82
+    line [78, 79, 78, 79, 78, 79, 80, 81]
 ```
 
-2026-11-10 78 → 2026-12-09 80（+2）
+2026-11-11 78 → 2026-12-10 81（+3）
 
 
 ---

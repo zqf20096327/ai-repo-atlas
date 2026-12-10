@@ -1,6 +1,6 @@
 # Hanyuyuan6/remote-gpu-trainer
 
-⭐ 43 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Hanyuyuan6/remote-gpu-trainer) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Hanyuyuan6/remote-gpu-trainer) · 个人维护 · 中文 README
 
 **让编程 agent 在租用 GPU 上无人值守跑完并核验深度学习实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hanyuyuan6/remote-gpu-trainer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-10 42 → 2026-12-09 43（+1）
+2026-11-11 42 → 2026-12-10 43（+1）
 
 
 ---

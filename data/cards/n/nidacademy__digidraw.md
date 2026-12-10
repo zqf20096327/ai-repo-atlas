@@ -1,6 +1,6 @@
 # nidacademy/digidraw
 
-⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
 
 **面向创作者/团队的 AI 白板：提示词生成图表与思维导图**
 
@@ -41,6 +41,18 @@
 > L19: An AI-powered whiteboard that transforms ideas into diagrams, workflows, mind maps, and editable visual content.
 > L23: DigiDraw is an intelligent visual workspace that combines digital whiteboarding with AI-powered creation. Turn idea
 > L55: |🔌|**Bring your own AI**|Gemini, OpenRouter, Anthropic (Claude), OpenAI or Pollinations for the text, and Pexels, P
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nidacademy/digidraw 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
+```
+
+2026-12-09 9 → 2026-12-10 11（+2）
 
 
 ---

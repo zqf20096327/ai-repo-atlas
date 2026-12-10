@@ -1,6 +1,6 @@
 # Captain-FLAM/KaraFan
 
-⭐ 154 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Captain-FLAM/KaraFan) · 个人维护
+⭐ 155 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Captain-FLAM/KaraFan) · 个人维护
 
 **本地/Colab 运行的 AI 人声分离软件，面向卡拉 OK 制作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Captain-FLAM/KaraFan 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 154]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 152 --> 156
+    line [153, 154, 155]
 ```
 
-2026-11-10 153 → 2026-12-09 154（+1）
+2026-11-11 153 → 2026-12-10 155（+2）
 
 
 ---

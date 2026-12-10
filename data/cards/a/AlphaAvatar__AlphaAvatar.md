@@ -1,6 +1,6 @@
 # AlphaAvatar/AlphaAvatar
 
-⭐ 824 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AlphaAvatar/AlphaAvatar) · [官网](https://www.alphaavatar.ai) · 组织维护
+⭐ 824 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/AlphaAvatar/AlphaAvatar) · [官网](https://www.alphaavatar.ai) · 组织维护
 
 **可自托管的实时多模态个人 AI 助理框架**
 
@@ -47,12 +47,12 @@ AlphaAvatar 是一个可自托管的个人助理框架，围绕插件化实时 A
 ```mermaid
 xychart-beta
     title "AlphaAvatar/AlphaAvatar 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-12-07", "2026-12-10"]
     y-axis "stars" 820 --> 825
     line [821, 822, 823, 824, 824]
 ```
 
-2026-11-10 821 → 2026-12-09 824（+3）
+2026-11-11 821 → 2026-12-10 824（+3）
 
 
 ---

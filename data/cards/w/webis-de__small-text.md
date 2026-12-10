@@ -1,6 +1,6 @@
 # webis-de/small-text
 
-⭐ 648 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/webis-de/small-text) · [官网](https://small-text.readthedocs.io/) · 组织维护
+⭐ 648 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/webis-de/small-text) · [官网](https://small-text.readthedocs.io/) · 组织维护
 
 **文本分类的主动学习 Python 库：高效标注少量数据训练模型**
 
@@ -46,12 +46,12 @@ small-text 提供文本分类场景下的主动学习框架：内置 19 种查�
 ```mermaid
 xychart-beta
     title "webis-de/small-text 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 645 --> 649
     line [646, 647, 648, 648]
 ```
 
-2026-11-10 646 → 2026-12-09 648（+2）
+2026-11-11 646 → 2026-12-10 648（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # antgroup/Napaxi
 
-⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/antgroup/Napaxi) · 组织维护 · 中文 README
+⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/antgroup/Napaxi) · 组织维护 · 中文 README
 
 **移动端原生 agent SDK：在 App 内嵌入端上 AI 代理运行时**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/Napaxi 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    title "bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
     y-axis "stars" 61 --> 66
-    line [65, 62, 63]
+    line [65, 62, 63, 63]
 ```
 
-2026-11-10 65 → 2026-12-09 63（-2）
+2026-11-11 65 → 2026-12-10 63（-2）
 
 
 ---

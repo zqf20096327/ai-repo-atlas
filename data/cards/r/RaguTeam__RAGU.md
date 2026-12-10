@@ -1,6 +1,6 @@
 # RaguTeam/RAGU
 
-⭐ 151 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RaguTeam/RAGU) · [官网](https://raguteam.github.io/web) · 组织维护 · 中文 README
+⭐ 151 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RaguTeam/RAGU) · [官网](https://raguteam.github.io/web) · 组织维护 · 中文 README
 
 **模块化 GraphRAG 框架：从文本构建知识图谱并多策略检索问答**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RaguTeam/RAGU 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 143 --> 152
-    line [144, 145, 146, 147, 149, 150, 151, 151]
+    title "RaguTeam/RAGU 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 144 --> 152
+    line [145, 146, 147, 149, 150, 151, 151]
 ```
 
-2026-11-10 144 → 2026-12-09 151（+7）
+2026-11-11 145 → 2026-12-10 151（+6）
 
 
 ---

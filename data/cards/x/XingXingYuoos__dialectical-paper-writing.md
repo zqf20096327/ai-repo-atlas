@@ -1,6 +1,6 @@
 # XingXingYuoos/dialectical-paper-writing
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/XingXingYuoos/dialectical-paper-writing) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/XingXingYuoos/dialectical-paper-writing) · 个人维护 · 中文 README
 
 **科研论文写作的 Agent Skill：诊断论证漏洞并指导改写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "XingXingYuoos/dialectical-paper-writing 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-04 11 → 2026-12-09 11（+0）
+2026-12-04 11 → 2026-12-10 11（+0）
 
 
 ---

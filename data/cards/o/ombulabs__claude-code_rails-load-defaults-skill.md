@@ -1,6 +1,6 @@
 # ombulabs/claude-code_rails-load-defaults-skill
 
-⭐ 19 · Ruby · MIT · 推送 2026-08-20 · [GitHub](https://github.com/ombulabs/claude-code_rails-load-defaults-skill) · [官网](https://www.fastruby.io/blog/open-source-claude-code-skill-for-rails-upgrades.html) · 组织维护
+⭐ 19 · Ruby · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ombulabs/claude-code_rails-load-defaults-skill) · [官网](https://www.fastruby.io/blog/open-source-claude-code-skill-for-rails-upgrades.html) · 组织维护
 
 **帮助 Rails 应用逐步升级 load_defaults 的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ombulabs/claude-code_rails-load-defaults-skill 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

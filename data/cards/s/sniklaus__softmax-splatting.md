@@ -1,6 +1,6 @@
 # sniklaus/softmax-splatting
 
-⭐ 514 · Python · 推送 2026-12-05 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
+⭐ 515 · Python · 推送 2026-12-05 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
 
 **视频帧插值所需的可微前向形变 PyTorch 算子实现**
 
@@ -45,12 +45,12 @@ CVPR 2020 论文《Softmax Splatting for Video Frame Interpolation》的参考�
 ```mermaid
 xychart-beta
     title "sniklaus/softmax-splatting 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 511 --> 515
-    line [514, 513, 512, 513, 514, 514]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 511 --> 516
+    line [514, 513, 512, 513, 514, 515]
 ```
 
-2026-11-16 514 → 2026-12-09 514（+0）
+2026-11-16 514 → 2026-12-10 515（+1）
 
 
 ---

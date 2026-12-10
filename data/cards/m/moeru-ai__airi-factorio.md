@@ -1,6 +1,6 @@
 # moeru-ai/airi-factorio
 
-⭐ 107 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/moeru-ai/airi-factorio) · 组织维护
+⭐ 109 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/moeru-ai/airi-factorio) · 组织维护
 
 **让 AI 通过 CV 与 LLM 自动游玩 Factorio 的游戏智能体**
 
@@ -43,13 +43,13 @@ Project AIRI 的子项目，目标是构建由 LLM 与 AI 驱动、能实时语�
 
 ```mermaid
 xychart-beta
-    title "moeru-ai/airi-factorio 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 103 --> 108
-    line [104, 105, 106, 107, 107]
+    title "moeru-ai/airi-factorio 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 104 --> 110
+    line [105, 106, 107, 109]
 ```
 
-2026-11-10 104 → 2026-12-09 107（+3）
+2026-11-11 105 → 2026-12-10 109（+4）
 
 
 ---

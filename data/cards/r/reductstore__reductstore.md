@@ -1,6 +1,6 @@
 # reductstore/reductstore
 
-⭐ 470 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/reductstore/reductstore) · [官网](https://www.reduct.store) · 组织维护
+⭐ 471 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/reductstore/reductstore) · [官网](https://www.reduct.store) · 组织维护
 
 **面向机器人与工业 IoT 的时间索引对象存储**
 
@@ -44,13 +44,13 @@ ReductStore 是一个面向机器人与工业物联网场景的时间索引对�
 
 ```mermaid
 xychart-beta
-    title "reductstore/reductstore 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09"]
+    title "reductstore/reductstore 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 367 --> 503
-    line [378, 379, 381, 380, 492, 467, 468, 469, 470]
+    line [378, 379, 381, 380, 492, 467, 468, 469, 470, 471]
 ```
 
-2026-11-10 378 → 2026-12-09 470（+92）
+2026-11-11 378 → 2026-12-10 471（+93）
 
 
 ---

@@ -1,6 +1,6 @@
 # QwenLM/Omnilingua-Bench
 
-⭐ 14 · Python · 推送 2026-10-28 · [GitHub](https://github.com/QwenLM/Omnilingua-Bench) · 组织维护 · 中文 README
+⭐ 15 · Python · 推送 2026-10-28 · [GitHub](https://github.com/QwenLM/Omnilingua-Bench) · 组织维护 · 中文 README
 
 **面向多语言全模态模型的长音频评测基准数据集**
 
@@ -47,12 +47,12 @@ QwenLM 发布的评测基准仓库，包含 6 个子集：长音频转写（Long
 ```mermaid
 xychart-beta
     title "QwenLM/Omnilingua-Bench 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-10 12 → 2026-12-09 14（+2）
+2026-11-11 12 → 2026-12-10 15（+3）
 
 
 ---

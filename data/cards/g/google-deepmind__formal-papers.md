@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers
 
-⭐ 1,296 · Lean · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
+⭐ 1,477 · Lean · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/formal-papers) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **为数学与计算机科学研究者提供机器校验的论文形式化集合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-papers 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 58 --> 1408
-    line [170, 828, 1296]
+    title "google-deepmind/formal-papers 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 40 --> 1607
+    line [170, 828, 1296, 1477]
 ```
 
-2026-12-06 170 → 2026-12-09 1,296（+1,126）
+2026-12-06 170 → 2026-12-10 1,477（+1,307）
 
 
 ---

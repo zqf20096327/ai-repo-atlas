@@ -1,6 +1,6 @@
 # haroldadmin/fastify-mcp
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/haroldadmin/fastify-mcp) · [官网](https://www.npmjs.com/package/fastify-mcp) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/haroldadmin/fastify-mcp) · [官网](https://www.npmjs.com/package/fastify-mcp) · 个人维护
 
 **Fastify 插件：在 Fastify 应用中运行 MCP 服务器**
 
@@ -44,12 +44,12 @@ Node.js 库，以 Fastify 插件形式将 Model Context Protocol 服务器集成
 ```mermaid
 xychart-beta
     title "haroldadmin/fastify-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-10 27 → 2026-12-09 27（+0）
+2026-11-11 27 → 2026-12-10 28（+1）
 
 
 ---

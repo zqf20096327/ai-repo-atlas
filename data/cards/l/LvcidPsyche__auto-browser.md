@@ -1,6 +1,6 @@
 # LvcidPsyche/auto-browser
 
-⭐ 927 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/LvcidPsyche/auto-browser) · [官网](https://github.com/LvcidPsyche/auto-browser) · 个人维护
+⭐ 928 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LvcidPsyche/auto-browser) · [官网](https://github.com/LvcidPsyche/auto-browser) · 个人维护
 
 **给 MCP/LLM agent 提供带人工接管的真实浏览器控制面**
 
@@ -46,13 +46,13 @@ MCP 原生的浏览器控制平面：为 MCP 客户端、LLM agent 与运维人�
 
 ```mermaid
 xychart-beta
-    title "LvcidPsyche/auto-browser 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09"]
+    title "LvcidPsyche/auto-browser 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 925 --> 931
-    line [926, 927, 929, 930, 929, 927, 928, 927, 926, 927]
+    line [926, 927, 929, 930, 929, 927, 928, 927, 926, 927, 928]
 ```
 
-2026-11-10 926 → 2026-12-09 927（+1）
+2026-11-11 926 → 2026-12-10 928（+2）
 
 
 ---

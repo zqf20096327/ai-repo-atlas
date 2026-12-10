@@ -1,6 +1,6 @@
 # spideydotjs/ollama-android
 
-⭐ 28 · Kotlin · 推送 2026-05-27 · [GitHub](https://github.com/spideydotjs/ollama-android) · 个人维护
+⭐ 29 · Kotlin · 推送 2026-05-27 · [GitHub](https://github.com/spideydotjs/ollama-android) · 个人维护
 
 **Android 端个人助手 LAMI：本地 LLM 可选接入的聊天客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spideydotjs/ollama-android 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    line [29, 28, 29]
 ```
 
-2026-11-10 29 → 2026-12-09 28（-1）
+2026-11-11 29 → 2026-12-10 29（+0）
 
 
 ---

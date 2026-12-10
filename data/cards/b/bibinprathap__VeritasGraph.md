@@ -1,6 +1,6 @@
 # bibinprathap/VeritasGraph
 
-⭐ 326 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
+⭐ 327 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
 **本地运行的知识图谱 GraphRAG 框架，回答带出处引用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bibinprathap/VeritasGraph 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09"]
+    title "bibinprathap/VeritasGraph 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 325 --> 329
-    line [327, 326, 327, 328, 326]
+    line [327, 326, 327, 328, 326, 327]
 ```
 
-2026-11-10 327 → 2026-12-09 326（-1）
+2026-11-11 327 → 2026-12-10 327（+0）
 
 
 ---

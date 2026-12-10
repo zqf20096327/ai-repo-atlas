@@ -1,6 +1,6 @@
 # nguyenminhhieu19nht/Echapic-Art
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nguyenminhhieu19nht/Echapic-Art) · [官网](https://nguyenminhhieu19nht.github.io/Echapic-Art/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nguyenminhhieu19nht/Echapic-Art) · [官网](https://nguyenminhhieu19nht.github.io/Echapic-Art/) · 个人维护
 
 **Windows 本地私有图像编辑器：GPU 上跑 ComfyUI+Qwen 做图生图**
 
@@ -40,6 +40,18 @@
 > L10: **Local, private Image-to-Image photo editing for Windows.** Echapic Art runs ComfyUI + Qwen Image 2.1 on your own 
 > L24: |**What**|A private **image-to-image** editor: keep the photo's identity and detail, paint a region to inpaint, exp
 > L33: Echapic Art is built around **editing an image you already have**. The main workflow is image-to-image: keep the su
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nguyenminhhieu19nht/Echapic-Art 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

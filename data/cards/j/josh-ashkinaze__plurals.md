@@ -47,12 +47,12 @@ Python 库，用于构建由 LLM Agent 组成的模拟社会群体（ensemble）
 ```mermaid
 xychart-beta
     title "josh-ashkinaze/plurals 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-10 42 → 2026-12-09 42（+0）
+2026-11-11 42 → 2026-12-10 42（+0）
 
 
 ---

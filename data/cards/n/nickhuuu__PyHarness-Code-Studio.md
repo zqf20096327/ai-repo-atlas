@@ -1,6 +1,6 @@
 # nickhuuu/PyHarness-Code-Studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nickhuuu/PyHarness-Code-Studio) · [官网](https://nickhuuu.github.io/PyHarness-Code-Studio/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nickhuuu/PyHarness-Code-Studio) · [官网](https://nickhuuu.github.io/PyHarness-Code-Studio/) · 个人维护 · 中文 README
 
 **本地 Coding Agent 工作台：流式对话、Diff 审批与 Git 回滚**
 
@@ -40,6 +40,18 @@
 > L3:  ORION Coder 是一款本地 AI 编程工作台，支持切换工作区、管理全局与工作区的多文件 Skills、配置并委派 Subagent，让你通过思考强度可调的流式对话跟踪执行，按需审批文件 Diff 和 Shell 命令或切换
 > L107:     UI["Vue 3 · TypeScript · Vite"] <-->|"SSE 事件 / REST"| API["FastAPI"]
 > L112: - **流式执行与审批恢复**。`run_stream_events()` 把执行事件推送到前端。审批使用 `DeferredToolRequests` / `DeferredToolResults` 跨 HTTP 请求暂停和恢
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nickhuuu/PyHarness-Code-Studio 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

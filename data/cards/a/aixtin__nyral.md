@@ -1,6 +1,6 @@
 # aixtin/nyral
 
-⭐ 13 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aixtin/nyral) · [官网](https://github.com/aixtin/nyral/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aixtin/nyral) · [官网](https://github.com/aixtin/nyral/releases/latest) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的开源个人 AI Agent，本地记忆+自带模型密钥**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aixtin/nyral 星数(近 8 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-29", "2026-11-06", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 6, 5, 10, 11, 13, 13]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-29", "2026-11-06", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 6, 5, 10, 11, 13, 14]
 ```
 
-2026-10-18 4 → 2026-12-09 13（+9）
+2026-10-18 4 → 2026-12-10 14（+10）
 
 
 ---

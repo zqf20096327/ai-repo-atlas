@@ -1,6 +1,6 @@
 # Irven-Systems/AXIOM-AI
 
-⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
 
 **本地优先的 AI 模型与数据工作台：训练前检查模型、数据与硬件**
 
@@ -46,13 +46,13 @@ AXIOM 是一个本地优先的 CLI/浏览器工具，用于在训练前检查模
 
 ```mermaid
 xychart-beta
-    title "Irven-Systems/AXIOM-AI 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 21 --> 27
-    line [26, 25, 22]
+    title "Irven-Systems/AXIOM-AI 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 20 --> 27
+    line [26, 25, 22, 21]
 ```
 
-2026-12-04 26 → 2026-12-09 22（-4）
+2026-12-04 26 → 2026-12-10 21（-5）
 
 
 ---

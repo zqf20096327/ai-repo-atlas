@@ -1,6 +1,6 @@
 # Kotlin/Kotlin-AI-Examples
 
-⭐ 274 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kotlin/Kotlin-AI-Examples) · 组织维护
+⭐ 274 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Kotlin/Kotlin-AI-Examples) · 组织维护
 
 **Kotlin 集成 AI 框架的示例与交互式笔记本集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kotlin/Kotlin-AI-Examples 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-28", "2026-12-10"]
     y-axis "stars" 271 --> 275
     line [272, 273, 274, 274]
 ```
 
-2026-11-10 272 → 2026-12-09 274（+2）
+2026-11-11 272 → 2026-12-10 274（+2）
 
 
 ---

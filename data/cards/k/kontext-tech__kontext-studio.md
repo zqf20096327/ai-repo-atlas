@@ -1,6 +1,6 @@
 # kontext-tech/kontext-studio
 
-⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kontext-tech/kontext-studio) · [官网](https://kontext.tech) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kontext-tech/kontext-studio) · [官网](https://kontext.tech) · 组织维护
 
 **本地优先的对话式数据分析工作台：多 agent 查询数据并给出可复现答案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kontext-tech/kontext-studio 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-10 3 → 2026-12-09 5（+2）
+2026-11-11 3 → 2026-12-10 5（+2）
 
 
 ---

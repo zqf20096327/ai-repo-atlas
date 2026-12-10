@@ -1,6 +1,6 @@
 # zhangkaixuan01/Lumen
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/zhangkaixuan01/Lumen) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/zhangkaixuan01/Lumen) · 个人维护 · 中文 README
 
 **多模态无限画布 AI 创作工作台：一句话生成分镜并出片**
 
@@ -40,6 +40,18 @@
 
 > L4: 面向故事短片、视觉设计与多模态创意生产的 **AI-Native 智能无限画布工作台**
 > L33:  内置 文本、图像、视频、音频 四类原生创作卡片。连线即建立跨模态上下文引用；将多张卡片打组后，可按有向无环图（DAG） 同层并行、跨层串行 一键跑通整套分镜流水线。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhangkaixuan01/Lumen 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

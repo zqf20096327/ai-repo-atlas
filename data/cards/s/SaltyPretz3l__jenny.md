@@ -1,6 +1,6 @@
 # SaltyPretz3l/jenny
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
 
 **本地优先桌面 AI 编码助手：本地模型对话与代码工具**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，面向想在本地运行 AI 编码助手的用户。提�
 ```mermaid
 xychart-beta
     title "SaltyPretz3l/jenny 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-10 47 → 2026-12-09 47（+0）
+2026-11-11 47 → 2026-12-10 47（+0）
 
 
 ---

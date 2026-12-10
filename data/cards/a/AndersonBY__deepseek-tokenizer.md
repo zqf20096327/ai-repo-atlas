@@ -1,6 +1,6 @@
 # AndersonBY/deepseek-tokenizer
 
-⭐ 57 · Python · 推送 2026-06-28 · [GitHub](https://github.com/AndersonBY/deepseek-tokenizer) · 个人维护 · 中文 README
+⭐ 58 · Python · 推送 2026-06-28 · [GitHub](https://github.com/AndersonBY/deepseek-tokenizer) · 个人维护 · 中文 README
 
 **轻量 DeepSeek-V4 分词库，无第三方运行时依赖**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AndersonBY/deepseek-tokenizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 58（+1）
 
 
 ---

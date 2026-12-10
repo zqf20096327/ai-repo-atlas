@@ -1,6 +1,6 @@
 # stvlynn/OpenTrip
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/stvlynn/OpenTrip) · [官网](https://opentrip.im) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/stvlynn/OpenTrip) · [官网](https://opentrip.im) · 个人维护 · 中文 README
 
 **小组协作旅行规划 SaaS：地图行程、投票与费用分摊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stvlynn/OpenTrip 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

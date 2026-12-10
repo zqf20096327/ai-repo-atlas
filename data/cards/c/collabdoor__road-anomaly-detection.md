@@ -1,6 +1,6 @@
 # collabdoor/road-anomaly-detection
 
-⭐ 26 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/collabdoor/road-anomaly-detection) · [官网](https://road-anomaly-detection.streamlit.app/) · 组织维护
+⭐ 27 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/collabdoor/road-anomaly-detection) · [官网](https://road-anomaly-detection.streamlit.app/) · 组织维护
 
 **用自训练 YOLOv8 模型检测路面裂缝、坑洼与颠簸**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "collabdoor/road-anomaly-detection 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 27（+2）
 
 
 ---

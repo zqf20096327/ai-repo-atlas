@@ -1,6 +1,6 @@
 # MarcosNahuel/antigravity-plugin-cc
 
-⭐ 34 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/MarcosNahuel/antigravity-plugin-cc) · [官网](https://traidagency.com/labs/antigravity) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/MarcosNahuel/antigravity-plugin-cc) · [官网](https://traidagency.com/labs/antigravity) · 个人维护
 
 **Claude Code 插件：经 agy 调用 Gemini 做文档综合、转录与深度研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarcosNahuel/antigravity-plugin-cc 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-10 32 → 2026-12-09 34（+2）
+2026-11-11 32 → 2026-12-10 35（+3）
 
 
 ---

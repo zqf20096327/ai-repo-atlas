@@ -1,6 +1,6 @@
 # robbyczgw-cla/web-search-plus
 
-⭐ 25 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/robbyczgw-cla/web-search-plus) · [官网](https://websearchplus.xyz) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/robbyczgw-cla/web-search-plus) · [官网](https://websearchplus.xyz) · 个人维护
 
 **面向 OpenClaw agent 的多源网页搜索与 URL 抽取 CLI 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robbyczgw-cla/web-search-plus 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

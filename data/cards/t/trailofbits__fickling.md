@@ -1,6 +1,6 @@
 # trailofbits/fickling
 
-⭐ 680 · Python · LGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trailofbits/fickling) · 组织维护
+⭐ 680 · Python · LGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/trailofbits/fickling) · 组织维护
 
 **给 AI/ML 开发者的 pickle 反编译与恶意文件检测工具**
 
@@ -46,12 +46,12 @@ Trail of Bits 开发的 Python pickle 序列化反编译器、静态分析器与
 ```mermaid
 xychart-beta
     title "trailofbits/fickling 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 677 --> 682
-    line [678, 679, 678, 679, 680, 681, 680]
+    line [679, 678, 679, 680, 681, 680, 680]
 ```
 
-2026-11-10 678 → 2026-12-09 680（+2）
+2026-11-11 679 → 2026-12-10 680（+1）
 
 
 ---

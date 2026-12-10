@@ -1,6 +1,6 @@
 # opentiny/tiny-robot
 
-⭐ 114 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opentiny/tiny-robot) · [官网](https://opentiny.design/tiny-robot) · 组织维护 · 中文 README
+⭐ 114 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/opentiny/tiny-robot) · [官网](https://opentiny.design/tiny-robot) · 组织维护 · 中文 README
 
 **面向开发者的 Vue 3 AI 对话组件库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "opentiny/tiny-robot 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
+    title "opentiny/tiny-robot 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 102 --> 115
-    line [103, 104, 105, 108, 109, 110, 112, 113, 114]
+    line [103, 104, 105, 108, 109, 110, 112, 113, 114, 114]
 ```
 
-2026-11-10 103 → 2026-12-09 114（+11）
+2026-11-11 103 → 2026-12-10 114（+11）
 
 
 ---

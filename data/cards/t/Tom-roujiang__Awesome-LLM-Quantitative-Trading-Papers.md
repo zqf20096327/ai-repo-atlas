@@ -1,6 +1,6 @@
 # Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers
 
-⭐ 265 · NOASSERTION · 推送 2026-07-24 · [GitHub](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) · 个人维护
+⭐ 266 · NOASSERTION · 推送 2026-07-24 · [GitHub](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) · 个人维护
 
 **LLM 量化交易论文与基准的策展清单，面向量化/金融 AI 研究者**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 259 --> 266
-    line [260, 261, 260, 261, 262, 264, 265, 265]
+    title "Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 259 --> 267
+    line [261, 260, 261, 262, 264, 265, 266]
 ```
 
-2026-11-10 260 → 2026-12-09 265（+5）
+2026-11-11 261 → 2026-12-10 266（+5）
 
 
 ---

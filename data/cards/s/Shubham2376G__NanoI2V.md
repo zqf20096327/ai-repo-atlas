@@ -1,6 +1,6 @@
 # Shubham2376G/NanoI2V
 
-⭐ 31 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Shubham2376G/NanoI2V) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Shubham2376G/NanoI2V) · 个人维护
 
 **从零实现图生视频（I2V）模型的教学代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shubham2376G/NanoI2V 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # chizkidd/Karpathy-Neural-Networks-Zero-to-Hero
 
-⭐ 306 · Jupyter Notebook · MIT · 推送 2026-10-03 · [GitHub](https://github.com/chizkidd/Karpathy-Neural-Networks-Zero-to-Hero) · [官网](https://chizkidd.github.io/Karpathy-Neural-Networks-Zero-to-Hero/) · 个人维护
+⭐ 308 · Jupyter Notebook · MIT · 推送 2026-10-03 · [GitHub](https://github.com/chizkidd/Karpathy-Neural-Networks-Zero-to-Hero) · [官网](https://chizkidd.github.io/Karpathy-Neural-Networks-Zero-to-Hero/) · 个人维护
 
 **Karpathy《Neural Networks: Zero to Hero》课程的笔记与代码实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chizkidd/Karpathy-Neural-Networks-Zero-to-Hero 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 283 --> 308
-    line [285, 286, 288, 290, 292, 293, 294, 297, 298, 300, 301, 303, 304, 305, 306]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 284 --> 310
+    line [286, 288, 290, 292, 293, 294, 297, 298, 300, 301, 303, 304, 305, 306, 308]
 ```
 
-2026-11-10 285 → 2026-12-09 306（+21）
+2026-11-11 286 → 2026-12-10 308（+22）
 
 
 ---

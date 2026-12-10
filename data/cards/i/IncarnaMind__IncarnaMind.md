@@ -1,6 +1,6 @@
 # IncarnaMind/IncarnaMind
 
-⭐ 862 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
+⭐ 863 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
 **桌面文档核验应用：AI 写的每句话对照你的文件逐句核查**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IncarnaMind/IncarnaMind 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 855 --> 863
-    line [856, 857, 858, 860, 859, 860, 861, 862, 862]
+    title "IncarnaMind/IncarnaMind 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 856 --> 864
+    line [857, 858, 860, 859, 860, 861, 862, 863]
 ```
 
-2026-11-10 856 → 2026-12-09 862（+6）
+2026-11-11 857 → 2026-12-10 863（+6）
 
 
 ---

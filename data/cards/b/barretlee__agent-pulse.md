@@ -1,6 +1,6 @@
 # barretlee/agent-pulse
 
-⭐ 242 · TypeScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/barretlee/agent-pulse) · [官网](https://barretlee.github.io/agent-pulse/) · 个人维护 · 中文 README
+⭐ 243 · TypeScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/barretlee/agent-pulse) · [官网](https://barretlee.github.io/agent-pulse/) · 个人维护 · 中文 README
 
 **面向决策者的 AI 行业情报系统：信号→证据→判断→下一步信号**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "barretlee/agent-pulse 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 239 --> 243
-    line [240, 241, 242]
+    title "barretlee/agent-pulse 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 239 --> 244
+    line [240, 241, 242, 243]
 ```
 
-2026-11-10 240 → 2026-12-09 242（+2）
+2026-11-11 240 → 2026-12-10 243（+3）
 
 
 ---

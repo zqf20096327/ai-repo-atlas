@@ -1,6 +1,6 @@
 # langchain-samples/Persistent-Agent
 
-⭐ 204 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
+⭐ 221 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
 
 **面向企业团队的 Slack 常驻目标型 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-samples/Persistent-Agent 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 221
-    line [32, 141, 170, 179, 187, 192, 196, 199, 200, 202, 204]
+    title "langchain-samples/Persistent-Agent 星数(近 12 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 239
+    line [32, 141, 170, 179, 187, 192, 196, 199, 200, 202, 204, 221]
 ```
 
-2026-11-26 32 → 2026-12-09 204（+172）
+2026-11-26 32 → 2026-12-10 221（+189）
 
 
 ---

@@ -1,6 +1,6 @@
 # travisvn/chatterbox-tts-api
 
-⭐ 699 · Python · AGPL-3.0 · 推送 2025-12-23 · [GitHub](https://github.com/travisvn/chatterbox-tts-api) · [官网](https://chatterboxtts.com) · 个人维护
+⭐ 700 · Python · AGPL-3.0 · 推送 2025-12-23 · [GitHub](https://github.com/travisvn/chatterbox-tts-api) · [官网](https://chatterboxtts.com) · 个人维护
 
 **给开发者的本地 Chatterbox TTS API：OpenAI 兼容接口加语音克隆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "travisvn/chatterbox-tts-api 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 693 --> 702
-    line [694, 695, 696, 697, 699, 700, 701, 699, 700, 699, 698, 699, 699]
+    title "travisvn/chatterbox-tts-api 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 694 --> 702
+    line [695, 696, 697, 699, 700, 701, 699, 700, 699, 698, 699, 700]
 ```
 
-2026-11-10 694 → 2026-12-09 699（+5）
+2026-11-11 695 → 2026-12-10 700（+5）
 
 
 ---

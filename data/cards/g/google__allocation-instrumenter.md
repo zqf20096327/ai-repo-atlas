@@ -1,6 +1,6 @@
 # google/allocation-instrumenter
 
-⭐ 491 · Java · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
+⭐ 491 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
 
 **Java 字节码插桩库：记录程序中每次对象分配并回调**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/allocation-instrumenter 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-20", "2026-12-09"]
+    title "google/allocation-instrumenter 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 490 --> 493
-    line [491, 492, 491, 491]
+    line [492, 491, 491]
 ```
 
-2026-11-08 491 → 2026-12-09 491（+0）
+2026-11-11 492 → 2026-12-10 491（-1）
 
 
 ---

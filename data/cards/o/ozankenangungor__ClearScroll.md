@@ -1,6 +1,6 @@
 # ozankenangungor/ClearScroll
 
-⭐ 145 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
+⭐ 146 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
 
 **浏览器扩展：在本地按语义过滤网页文本，隐私优先**
 
@@ -45,13 +45,13 @@ Chrome 扩展（Manifest V3），让用户配置不希望看到的主题（如 c
 
 ```mermaid
 xychart-beta
-    title "ozankenangungor/ClearScroll 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 139 --> 146
-    line [140, 141, 145]
+    title "ozankenangungor/ClearScroll 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 139 --> 147
+    line [140, 141, 145, 146]
 ```
 
-2026-12-06 140 → 2026-12-09 145（+5）
+2026-12-06 140 → 2026-12-10 146（+6）
 
 
 ---

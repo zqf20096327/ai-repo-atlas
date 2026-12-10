@@ -1,6 +1,6 @@
 # salikhussain71-code/salikhussain71-code.github.io
 
-⭐ 48 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/salikhussain71-code/salikhussain71-code.github.io) · [官网](https://salikhussain71-code.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI/乌尔都低资源 NLP 方向的个人学术作品集主页**
 

@@ -1,6 +1,6 @@
 # birdnet-team/BirdBox
 
-⭐ 49 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
 
 **用深度学习模型检测音频中鸟鸣的声学分析系统**
 
@@ -46,12 +46,12 @@ BirdBox 是一个用于检测与评估音频录音中鸟鸣声的系统：将音
 ```mermaid
 xychart-beta
     title "birdnet-team/BirdBox 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-10"]
     y-axis "stars" 45 --> 50
     line [46, 47, 48, 49, 49]
 ```
 
-2026-11-10 46 → 2026-12-09 49（+3）
+2026-11-11 46 → 2026-12-10 49（+3）
 
 
 ---

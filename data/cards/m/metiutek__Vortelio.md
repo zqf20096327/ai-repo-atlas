@@ -1,6 +1,6 @@
 # metiutek/Vortelio
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 组织维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 组织维护
 
 **本地多模态 AI 平台：单二进制运行 LLM/图像/语音/视频/3D 模型**
 
@@ -46,12 +46,12 @@ Go 单二进制加内置 Web UI 的自托管离线 AI 平台，覆盖 GGUF LLM �
 ```mermaid
 xychart-beta
     title "metiutek/Vortelio 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pvz122/PromeFuzz
 
-⭐ 65 · C++ · MIT · 推送 2026-07-30 · [GitHub](https://github.com/pvz122/PromeFuzz) · 组织维护
+⭐ 66 · C++ · MIT · 推送 2026-07-30 · [GitHub](https://github.com/pvz122/PromeFuzz) · 组织维护
 
 **为 C/C++ 库自动生成模糊测试 harness 的知识驱动框架**
 
@@ -46,12 +46,12 @@ PromeFuzz 是利用大语言模型为 C/C++ 库自动生成模糊测试 harness�
 ```mermaid
 xychart-beta
     title "pvz122/PromeFuzz 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-10 65 → 2026-12-09 65（+0）
+2026-11-11 65 → 2026-12-10 66（+1）
 
 
 ---

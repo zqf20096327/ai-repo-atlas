@@ -1,6 +1,6 @@
 # yzfly/TokenCode
 
-⭐ 35 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
+⭐ 37 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
 
 **给终端开发者的极简 Rust 编码 Agent，单静态二进制**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzfly/TokenCode 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "yzfly/TokenCode 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 34 --> 38
+    line [35, 37]
 ```
 
-2026-11-10 34 → 2026-12-09 35（+1）
+2026-11-11 35 → 2026-12-10 37（+2）
 
 
 ---

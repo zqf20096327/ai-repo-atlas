@@ -1,6 +1,6 @@
 # polyaxon/polyaxon-examples
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/polyaxon/polyaxon-examples) · [官网](https://docs.polyaxon.com/) · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/polyaxon/polyaxon-examples) · [官网](https://docs.polyaxon.com/) · 组织维护
 
 **Polyaxon 教程与示例代码集：覆盖主流 ML/DL 库的实验示例**
 
@@ -44,12 +44,12 @@ Polyaxon 官方配套的教程代码仓库，提供在 Polyaxon 集群内调度�
 ```mermaid
 xychart-beta
     title "polyaxon/polyaxon-examples 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-10 67 → 2026-12-09 67（+0）
+2026-11-11 67 → 2026-12-10 68（+1）
 
 
 ---

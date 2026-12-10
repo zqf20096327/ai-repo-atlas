@@ -1,6 +1,6 @@
 # feroxes/pytaichenko
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/feroxes/pytaichenko) · [官网](https://feroxes.github.io/pytaichenko/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/feroxes/pytaichenko) · [官网](https://feroxes.github.io/pytaichenko/) · 个人维护
 
 **自制 ESP32-S3 AI 语音音箱：本地唤醒词+OpenAI Realtime 对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "feroxes/pytaichenko 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 2 --> 11
-    line [3, 5, 6, 7, 8, 10, 10]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 2 --> 12
+    line [3, 5, 6, 7, 8, 10, 11]
 ```
 
-2026-11-10 3 → 2026-12-09 10（+7）
+2026-11-11 3 → 2026-12-10 11（+8）
 
 
 ---

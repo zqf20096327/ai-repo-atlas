@@ -1,6 +1,6 @@
 # tjakoen/bread
 
-⭐ 177 · Shell · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tjakoen/bread) · [官网](https://tjakoen.github.io/bread/) · 个人维护
+⭐ 176 · Shell · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tjakoen/bread) · [官网](https://tjakoen.github.io/bread/) · 个人维护
 
 **无构建、AI 可操作的 Web 技术栈总览仓库（五层+控制面）**
 
@@ -45,12 +45,12 @@ BREAD 是一个伞形仓库：它本身不含框架代码，而是五层技术�
 ```mermaid
 xychart-beta
     title "tjakoen/bread 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 176 --> 178
-    line [177, 177]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 175 --> 178
+    line [177, 176]
 ```
 
-2026-11-10 177 → 2026-12-09 177（+0）
+2026-11-11 177 → 2026-12-10 176（-1）
 
 
 ---

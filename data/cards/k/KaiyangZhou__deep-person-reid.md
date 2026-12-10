@@ -1,6 +1,6 @@
 # KaiyangZhou/deep-person-reid
 
-⭐ 4,958 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/KaiyangZhou/deep-person-reid) · [官网](https://kaiyangzhou.github.io/deep-person-reid/) · 个人维护
+⭐ 4,959 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/KaiyangZhou/deep-person-reid) · [官网](https://kaiyangzhou.github.io/deep-person-reid/) · 个人维护
 
 **PyTorch 行人重识别（re-ID）深度学习库**
 
@@ -44,13 +44,13 @@ Torchreid 是用 PyTorch 编写的行人重识别库，配套作者 ICCV'19 OSNe
 
 ```mermaid
 xychart-beta
-    title "KaiyangZhou/deep-person-reid 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4941 --> 4959
-    line [4942, 4944, 4945, 4946, 4950, 4949, 4950, 4954, 4956, 4957, 4958, 4958]
+    title "KaiyangZhou/deep-person-reid 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 4943 --> 4960
+    line [4944, 4945, 4946, 4950, 4949, 4950, 4954, 4956, 4957, 4958, 4959]
 ```
 
-2026-11-10 4,942 → 2026-12-09 4,958（+16）
+2026-11-11 4,944 → 2026-12-10 4,959（+15）
 
 
 ---

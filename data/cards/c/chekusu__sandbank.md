@@ -1,6 +1,6 @@
 # chekusu/sandbank
 
-⭐ 179 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/chekusu/sandbank) · [官网](https://sandbank.dev) · 个人维护 · 中文 README
+⭐ 180 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/chekusu/sandbank) · [官网](https://sandbank.dev) · 个人维护 · 中文 README
 
 **面向 AI Agent 的统一 Workspace harness，跨多种沙盒后端调度执行**
 
@@ -45,12 +45,12 @@ Sandbank 把 Agent 身份、memory、artifact、audit log 与 checkpoint 固化�
 ```mermaid
 xychart-beta
     title "chekusu/sandbank 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 177 --> 180
-    line [178, 179, 179]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 177 --> 181
+    line [178, 179, 180]
 ```
 
-2026-11-10 178 → 2026-12-09 179（+1）
+2026-11-11 178 → 2026-12-10 180（+2）
 
 
 ---

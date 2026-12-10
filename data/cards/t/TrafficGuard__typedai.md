@@ -1,6 +1,6 @@
 # TrafficGuard/typedai
 
-⭐ 1,196 · TypeScript · MIT · 推送 2025-12-22 · [GitHub](https://github.com/TrafficGuard/typedai) · [官网](https://typedai.dev) · 组织维护
+⭐ 1,197 · TypeScript · MIT · 推送 2025-12-22 · [GitHub](https://github.com/TrafficGuard/typedai) · [官网](https://typedai.dev) · 组织维护
 
 **TypeScript 开发者的 AI agent 与 LLM 工作流平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TrafficGuard/typedai 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-10"]
     y-axis "stars" 1195 --> 1199
-    line [1198, 1197, 1196, 1197, 1196, 1196]
+    line [1198, 1197, 1196, 1197, 1196, 1197]
 ```
 
-2026-11-10 1,198 → 2026-12-09 1,196（-2）
+2026-11-11 1,198 → 2026-12-10 1,197（-1）
 
 
 ---

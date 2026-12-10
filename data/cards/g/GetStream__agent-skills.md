@@ -1,6 +1,6 @@
 # GetStream/agent-skills
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
 
 **让 AI 编码代理构建、查询、管理 Stream 产品的技能包**
 
@@ -44,13 +44,13 @@ Stream 官方发布的 agent 技能仓库：以 SKILL.md 形式提供路由技�
 
 ```mermaid
 xychart-beta
-    title "GetStream/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "GetStream/agent-skills 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

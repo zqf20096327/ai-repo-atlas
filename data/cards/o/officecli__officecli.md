@@ -1,6 +1,6 @@
 # officecli/officecli
 
-⭐ 116 · Shell · MIT · 推送 2026-08-10 · [GitHub](https://github.com/officecli/officecli) · [官网](https://officecli.io) · 组织维护 · 中文 README
+⭐ 116 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/officecli/officecli) · [官网](https://officecli.io) · 组织维护 · 中文 README
 
 **自然语言生成可编辑 Office 文件与图片的命令行工具**
 
@@ -47,12 +47,12 @@ OfficeCLI 是将自然语言 prompt 转换为可编辑 PPTX、DOCX、XLSX、工�
 ```mermaid
 xychart-beta
     title "officecli/officecli 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-10"]
     y-axis "stars" 113 --> 117
     line [114, 115, 116, 115, 116, 116]
 ```
 
-2026-11-10 114 → 2026-12-09 116（+2）
+2026-11-11 114 → 2026-12-10 116（+2）
 
 
 ---

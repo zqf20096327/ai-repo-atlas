@@ -1,6 +1,6 @@
 # whudk/EVLab-CMCD
 
-⭐ 12 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/whudk/EVLab-CMCD) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/whudk/EVLab-CMCD) · 组织维护 · 中文 README
 
 **历史土地利用图与遥感影像的跨模态变化检测**
 
@@ -45,12 +45,12 @@ EVLab-CMCD 仓库提供 CMPANet 变化检测模型的清理版单卡 PyTorch 实
 ```mermaid
 xychart-beta
     title "whudk/EVLab-CMCD 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

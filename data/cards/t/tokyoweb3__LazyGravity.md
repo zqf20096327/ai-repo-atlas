@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tokyoweb3/LazyGravity 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 242 --> 245
-    line [243, 244, 244]
+    title "tokyoweb3/LazyGravity 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 243 --> 245
+    line [244, 244]
 ```
 
-2026-11-10 243 → 2026-12-09 244（+1）
+2026-11-11 244 → 2026-12-10 244（+0）
 
 
 ---

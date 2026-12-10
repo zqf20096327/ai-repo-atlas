@@ -1,6 +1,6 @@
 # alibaba/ServeGen
 
-⭐ 197 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/alibaba/ServeGen) · 组织维护 · 中文 README
+⭐ 198 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/alibaba/ServeGen) · 组织维护 · 中文 README
 
 **面向 LLM 推理服务的真实工作负载生成框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/ServeGen 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 192 --> 198
-    line [193, 194, 195, 196, 197, 197]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 192 --> 199
+    line [193, 194, 195, 196, 197, 198]
 ```
 
-2026-11-10 193 → 2026-12-09 197（+4）
+2026-11-11 193 → 2026-12-10 198（+5）
 
 
 ---

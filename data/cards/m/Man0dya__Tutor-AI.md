@@ -45,12 +45,12 @@ FastAPI 后端 + React (Vite/TS/Chakra UI) 前端的全栈 AI 辅导应用：按
 ```mermaid
 xychart-beta
     title "Man0dya/Tutor-AI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

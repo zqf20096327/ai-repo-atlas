@@ -1,6 +1,6 @@
 # datawhalechina/llm-cookbook
 
-⭐ 24,985 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
+⭐ 24,994 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
 
 **面向国内开发者的 LLM 入门中文教程（吴恩达课程翻译复现）**
 
@@ -41,6 +41,18 @@ Datawhale 组织维护的开源教程项目，将吴恩达与 OpenAI、DeepLearn
 > L7: 本项目是一个面向开发者的大模型手册，针对国内开发者的实际需求，主打 LLM 全方位入门实践。本项目基于吴恩达老师大模型系列课程内容，对原课程内容进行筛选、翻译、复现和调优，覆盖从 Prompt Engineering 到 RAG 开
 > L44: 本教程共包括 11 门课程，分为必修类、选修类两个类别。必修类课程是我们认为最适合初学者学习以入门 LLM 的课程，包括了入门 LLM 所有方向都需要掌握的基础技能和概念，我们也针对必修类课程制作了适合阅读的在线阅读和 PDF 版
 > L29: 所有具备基础 Python 能力，想要入门 LLM 的开发者。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "datawhalechina/llm-cookbook 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 24984 --> 24995
+    line [24985, 24994]
+```
+
+2026-12-09 24,985 → 2026-12-10 24,994（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # FarhanAliRaza/django-hawkeye
 
-⭐ 79 · Python · 推送 2026-01-07 · [GitHub](https://github.com/FarhanAliRaza/django-hawkeye) · 个人维护
+⭐ 80 · Python · 推送 2026-01-07 · [GitHub](https://github.com/FarhanAliRaza/django-hawkeye) · 个人维护
 
 **Django BM25 全文检索库：基于 PostgreSQL，可作 RAG 检索层**
 
@@ -45,12 +45,12 @@ Django 库，通过 BM25Searchable Mixin 和 BM25Index 为模型提供 .search()
 ```mermaid
 xychart-beta
     title "FarhanAliRaza/django-hawkeye 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-10 79 → 2026-12-09 79（+0）
+2026-11-11 79 → 2026-12-10 80（+1）
 
 
 ---

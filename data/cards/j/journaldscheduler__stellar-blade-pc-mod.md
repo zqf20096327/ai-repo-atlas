@@ -1,6 +1,6 @@
 # journaldscheduler/stellar-blade-pc-mod
 
-⭐ 97 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/journaldscheduler/stellar-blade-pc-mod) · [官网](https://pds.gemilangteknologi.com/r/stellar-blade-pc-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Stellar Blade PC 的 UE4SS 服装解锁与战斗修改器套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

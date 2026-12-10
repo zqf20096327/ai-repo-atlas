@@ -1,6 +1,6 @@
 # WenjieDu/PyGrinder
 
-⭐ 71 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/WenjieDu/PyGrinder) · [官网](https://pypots.com/ecosystem/#PyGrinder) · 个人维护
+⭐ 72 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/WenjieDu/PyGrinder) · [官网](https://pypots.com/ecosystem/#PyGrinder) · 个人维护
 
 **向真实数据引入缺失值的 Python 缺失模式模拟工具包**
 
@@ -46,12 +46,12 @@ PyGrinder 是 PyPOTS 生态中的缺失模拟层，独立发布，用于向完�
 ```mermaid
 xychart-beta
     title "WenjieDu/PyGrinder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-11-10 71 → 2026-12-09 71（+0）
+2026-11-11 71 → 2026-12-10 72（+1）
 
 
 ---

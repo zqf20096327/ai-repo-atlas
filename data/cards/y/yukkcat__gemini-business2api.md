@@ -1,6 +1,6 @@
 # yukkcat/gemini-business2api
 
-⭐ 1,333 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/yukkcat/gemini-business2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
+⭐ 1,332 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/yukkcat/gemini-business2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
 
 **把 Gemini Business 转为 OpenAI 兼容接口的网关服务**
 
@@ -40,6 +40,18 @@
 > L4:  Gemini Business → OpenAI 兼容 API 网关
 > L18: Gemini Business2API 是一个把 Gemini Business 能力转换为 **OpenAI 兼容接口** 的网关服务，内置后台管理面板，适合统一管理账号池、系统设置、图片 / 视频能力与运行状态。
 > L26: - OpenAI 兼容接口，可直接对接常见 OpenAI SDK / 中间层
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yukkcat/gemini-business2api 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 1331 --> 1334
+    line [1333, 1332]
+```
+
+2026-12-09 1,333 → 2026-12-10 1,332（-1）
 
 
 ---

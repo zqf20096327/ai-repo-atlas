@@ -1,6 +1,6 @@
 # EtienneLescot/muse-desktop
 
-⭐ 21 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/EtienneLescot/muse-desktop) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/EtienneLescot/muse-desktop) · 个人维护
 
 **Meta Muse Code 编码代理的桌面客户端，含可选电脑操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EtienneLescot/muse-desktop 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 12 --> 22
-    line [13, 15, 16, 17, 18, 19, 20, 21, 21]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 12 --> 23
+    line [13, 15, 16, 17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-10 13 → 2026-12-09 21（+8）
+2026-11-11 13 → 2026-12-10 22（+9）
 
 
 ---

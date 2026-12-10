@@ -1,6 +1,6 @@
 # ph1p/yuhwa
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
 
 **文本生成 SVG 图表的语言工具，支持 AI agent 起草与校验**
 
@@ -41,6 +41,18 @@
 > L5: A few lines of text become a clean SVG that looks great out of the box. Make
 > L10: Write a diagram yourself or ask your AI agent to draft one. The CLI gives it
 > L84: - **Your agent can draw too.** Claude, Codex and Cursor can use `yuhwa guide`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ph1p/yuhwa 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

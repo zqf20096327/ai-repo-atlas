@@ -1,6 +1,6 @@
 # sumeshi/forensia
 
-⭐ 59 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/sumeshi/forensia) · [官网](https://pypi.org/project/forensia/) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/sumeshi/forensia) · [官网](https://pypi.org/project/forensia/) · 个人维护 · 中文 README
 
 **给取证分析师：用本地 LLM 自主调查 Windows 取证痕迹的实验性框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sumeshi/forensia 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 37 --> 61
-    line [39, 40, 50, 56, 58, 59, 59]
+    line [39, 40, 50, 56, 58, 59, 58]
 ```
 
-2026-11-10 39 → 2026-12-09 59（+20）
+2026-11-11 39 → 2026-12-10 58（+19）
 
 
 ---

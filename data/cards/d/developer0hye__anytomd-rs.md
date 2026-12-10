@@ -1,6 +1,6 @@
 # developer0hye/anytomd-rs
 
-⭐ 62 · Rust · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/developer0hye/anytomd-rs) · 个人维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/developer0hye/anytomd-rs) · 个人维护
 
 **纯 Rust 文档转 Markdown 工具/库，面向 LLM 输入场景**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "developer0hye/anytomd-rs 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-27", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-27", "2026-11-29", "2026-12-10"]
     y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 62, 62]
+    line [60, 61, 62, 63, 62, 61]
 ```
 
-2026-11-10 60 → 2026-12-09 62（+2）
+2026-11-11 60 → 2026-12-10 61（+1）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anandapurva55/nyc-taxi-forecasting 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-26 35 → 2026-12-09 35（+0）
+2026-11-26 35 → 2026-12-10 35（+0）
 
 
 ---

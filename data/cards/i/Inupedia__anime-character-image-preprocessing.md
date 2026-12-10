@@ -1,6 +1,6 @@
 # Inupedia/anime-character-image-preprocessing
 
-⭐ 37 · Python · MIT · 推送 2026-02-27 · [GitHub](https://github.com/Inupedia/anime-character-image-preprocessing) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-02-27 · [GitHub](https://github.com/Inupedia/anime-character-image-preprocessing) · 个人维护 · 中文 README
 
 **动漫角色图片预处理工具：制作 Stable Diffusion 训练数据集**
 
@@ -44,12 +44,12 @@ Python 编写的角色图片预处理工具，通过背景透明化（rembg 多�
 ```mermaid
 xychart-beta
     title "Inupedia/anime-character-image-preprocessing 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

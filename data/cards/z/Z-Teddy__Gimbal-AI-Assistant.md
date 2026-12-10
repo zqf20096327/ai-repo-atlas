@@ -1,6 +1,6 @@
 # Z-Teddy/Gimbal-AI-Assistant
 
-⭐ 33 · C · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Z-Teddy/Gimbal-AI-Assistant) · 个人维护 · 中文 README
+⭐ 34 · C · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Z-Teddy/Gimbal-AI-Assistant) · 个人维护 · 中文 README
 
 **RK3588+STM32 嵌入式桌面智能体：离线视觉/语音/LLM 对话云台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Z-Teddy/Gimbal-AI-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EricSun0218/OpenGameAgent
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/EricSun0218/OpenGameAgent) · [官网](https://opengameagent.com) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EricSun0218/OpenGameAgent) · [官网](https://opengameagent.com) · 个人维护 · 中文 README
 
 **面向 AI 原生游戏角色的 TypeScript Agent 运行时**
 
@@ -46,12 +46,12 @@ MIT 许可的 TypeScript 运行时，为游戏提供消息-或-工具的单一 A
 ```mermaid
 xychart-beta
     title "EricSun0218/OpenGameAgent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-03", "2026-12-10"]
     y-axis "stars" 59 --> 63
     line [60, 61, 62, 62]
 ```
 
-2026-11-10 60 → 2026-12-09 62（+2）
+2026-11-11 60 → 2026-12-10 62（+2）
 
 
 ---

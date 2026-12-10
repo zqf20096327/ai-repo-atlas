@@ -1,6 +1,6 @@
 # cross-entropy-ai/deck
 
-⭐ 16 · Rust · 推送 2026-09-13 · [GitHub](https://github.com/cross-entropy-ai/deck) · 组织维护
+⭐ 17 · Rust · 推送 2026-09-13 · [GitHub](https://github.com/cross-entropy-ai/deck) · 组织维护
 
 **在终端内管理 tmux 会话与 AI agent 会话的侧边栏工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cross-entropy-ai/deck 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

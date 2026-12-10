@@ -1,6 +1,6 @@
 # DeekeScript/ad-ai-chat
 
-⭐ 73 · HTML · 推送 2026-10-21 · [GitHub](https://github.com/DeekeScript/ad-ai-chat) · [官网](http://101.43.47.185:8080) · 个人维护 · 中文 README
+⭐ 74 · HTML · 推送 2026-10-21 · [GitHub](https://github.com/DeekeScript/ad-ai-chat) · [官网](http://101.43.47.185:8080) · 个人维护 · 中文 README
 
 **付费商用的 LLM 角色扮演聊天系统源码（含语音与多端）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DeekeScript/ad-ai-chat 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 71 --> 74
-    line [73, 72, 73, 73]
+    title "DeekeScript/ad-ai-chat 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 71 --> 75
+    line [72, 73, 74]
 ```
 
-2026-11-10 73 → 2026-12-09 73（+0）
+2026-11-11 72 → 2026-12-10 74（+2）
 
 
 ---

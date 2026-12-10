@@ -1,6 +1,6 @@
 # sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11
 
-⭐ 141 · Python · 推送 2026-04-25 · [GitHub](https://github.com/sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11) · [官网](https://sayedgamal99.github.io/Real-Time-Smoke-Fire-Detection-YOLO11/) · 个人维护
+⭐ 142 · Python · 推送 2026-04-25 · [GitHub](https://github.com/sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11) · [官网](https://sayedgamal99.github.io/Real-Time-Smoke-Fire-Detection-YOLO11/) · 个人维护
 
 **用 YOLO11 实时检测火焰与烟雾并经 Telegram 告警的系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 137 --> 142
-    line [138, 139, 140, 141, 141]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 137 --> 143
+    line [138, 139, 140, 141, 142]
 ```
 
-2026-11-10 138 → 2026-12-09 141（+3）
+2026-11-11 138 → 2026-12-10 142（+4）
 
 
 ---

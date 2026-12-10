@@ -1,6 +1,6 @@
 # Beziworld/laravel-ml
 
-⭐ 3 · PHP · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Beziworld/laravel-ml) · [官网](https://beziworld.eu) · 组织维护
+⭐ 3 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Beziworld/laravel-ml) · [官网](https://beziworld.eu) · 组织维护
 
 **给 Laravel 开发者的 PHP 机器学习包：训练、验证、预测一体化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Beziworld/laravel-ml 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-18", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-09 3（+0）
+2026-11-18 3 → 2026-12-10 3（+0）
 
 
 ---

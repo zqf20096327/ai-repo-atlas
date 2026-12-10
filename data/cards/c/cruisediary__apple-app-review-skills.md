@@ -1,6 +1,6 @@
 # cruisediary/apple-app-review-skills
 
-⭐ 20 · Swift · MIT · 推送 2026-05-02 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-05-02 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护 · 中文 README
 
 **面向 Claude Code 的 App Store 审核风险检查技能与 agent 集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cruisediary/apple-app-review-skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

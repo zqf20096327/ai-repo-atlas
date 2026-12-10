@@ -1,6 +1,6 @@
 # AmritaBot/AmritaGO
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AmritaBot/AmritaGO) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地运行的 Agent 工作台：对话、工具调用、MCP 与插件扩展**
 
@@ -11,7 +11,7 @@ AmritaGO 是本地运行的 Agent 工作台，前端由 React 构建，后端基
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

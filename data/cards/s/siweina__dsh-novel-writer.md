@@ -1,6 +1,6 @@
 # siweina/dsh-novel-writer
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/siweina/dsh-novel-writer) · [官网](https://siweina.github.io/dsh-novel-writer/) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/siweina/dsh-novel-writer) · [官网](https://siweina.github.io/dsh-novel-writer/) · 个人维护 · 中文 README
 
 **给中文网文作者的本地写作工作台：取材、自检、改稿、查伏笔**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "siweina/dsh-novel-writer 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 26 --> 34
-    line [27, 28, 29, 31, 32, 33, 33]
+    title "siweina/dsh-novel-writer 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 31, 32, 33, 32]
 ```
 
-2026-11-10 27 → 2026-12-09 33（+6）
+2026-11-11 28 → 2026-12-10 32（+4）
 
 
 ---

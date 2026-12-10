@@ -1,6 +1,6 @@
 # JimmyWesley/MonkeyLLM
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/JimmyWesley/MonkeyLLM) · [官网](https://monkeyllm.com) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/JimmyWesley/MonkeyLLM) · [官网](https://monkeyllm.com) · 个人维护
 
 **面向 AI agent 的知识引擎：文档变 MCP 知识图谱供导航**
 
@@ -46,12 +46,12 @@ Python 包（Apache-2.0）加 vine CLI：将文档（md/docx/pdf/表格/数据�
 ```mermaid
 xychart-beta
     title "JimmyWesley/MonkeyLLM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

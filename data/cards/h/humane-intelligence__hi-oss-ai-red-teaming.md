@@ -1,6 +1,6 @@
 # humane-intelligence/hi-oss-ai-red-teaming
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/humane-intelligence/hi-oss-ai-red-teaming) · [官网](https://humane-intelligence.org) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/humane-intelligence/hi-oss-ai-red-teaming) · [官网](https://humane-intelligence.org) · 组织维护
 
 **面向人类红队测试的 AI 模型评测平台（Web 应用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "humane-intelligence/hi-oss-ai-red-teaming 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

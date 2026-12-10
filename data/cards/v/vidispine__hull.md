@@ -1,6 +1,6 @@
 # vidispine/hull
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/vidispine/hull) · [官网](https://hull.readthedocs.io/en/latest/) · 组织维护
+⭐ 292 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vidispine/hull) · [官网](https://hull.readthedocs.io/en/latest/) · 组织维护
 
 **Helm 库图表：在 values.yaml 中直接定义 Kubernetes 对象**
 
@@ -46,12 +46,12 @@ HULL 是一个 Helm library chart，用于简化基于 Helm chart 的工作流�
 ```mermaid
 xychart-beta
     title "vidispine/hull 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 292 --> 296
-    line [295, 293, 293]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 291 --> 296
+    line [295, 293, 292]
 ```
 
-2026-11-10 295 → 2026-12-09 293（-2）
+2026-11-11 295 → 2026-12-10 292（-3）
 
 
 ---

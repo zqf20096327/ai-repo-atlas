@@ -1,6 +1,6 @@
 # memvid/claude-brain
 
-⭐ 586 · TypeScript · MIT · 推送 2026-01-19 · [GitHub](https://github.com/memvid/claude-brain) · [官网](https://memvid.com) · 组织维护
+⭐ 587 · TypeScript · MIT · 推送 2026-01-19 · [GitHub](https://github.com/memvid/claude-brain) · [官网](https://memvid.com) · 组织维护
 
 **给 Claude Code 增加单文件跨会话记忆的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "memvid/claude-brain 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 583 --> 587
-    line [585, 586, 585, 584, 585, 586, 586]
+    title "memvid/claude-brain 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 583 --> 588
+    line [586, 585, 584, 585, 586, 587]
 ```
 
-2026-11-10 585 → 2026-12-09 586（+1）
+2026-11-11 586 → 2026-12-10 587（+1）
 
 
 ---

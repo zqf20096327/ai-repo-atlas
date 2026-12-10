@@ -1,6 +1,6 @@
 # Balanov/shim
 
-⭐ 85 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
+⭐ 85 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
 **面向终端用户的本地优先自然语言 AI CLI 工具**
 
@@ -46,12 +46,12 @@ Shim 是一个 Go 编写的本地优先 AI harness，把终端、模型 API、MC
 ```mermaid
 xychart-beta
     title "Balanov/shim 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-10"]
     y-axis "stars" 75 --> 203
     line [192, 193, 94, 88, 85, 85]
 ```
 
-2026-11-14 192 → 2026-12-09 85（-107）
+2026-11-14 192 → 2026-12-10 85（-107）
 
 
 ---

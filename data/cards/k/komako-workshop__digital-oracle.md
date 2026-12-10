@@ -1,6 +1,6 @@
 # komako-workshop/digital-oracle
 
-⭐ 920 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/komako-workshop/digital-oracle) · 组织维护 · 中文 README
+⭐ 924 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 组织维护 · 中文 README
 
 **AI Agent 技能：从金融数据挖掘宏观事件的概率估计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "komako-workshop/digital-oracle 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 910 --> 921
-    line [911, 912, 913, 914, 915, 916, 917, 916, 917, 919, 920]
+    title "komako-workshop/digital-oracle 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 910 --> 925
+    line [911, 912, 913, 914, 915, 916, 917, 916, 917, 919, 920, 924]
 ```
 
-2026-11-10 911 → 2026-12-09 920（+9）
+2026-11-11 911 → 2026-12-10 924（+13）
 
 
 ---

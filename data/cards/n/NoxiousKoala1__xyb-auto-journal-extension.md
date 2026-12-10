@@ -41,6 +41,18 @@
 > L23: - **模板 AI 批量改写**：粘贴或导入一篇自己的范文模板，接入任意 OpenAI 兼容大模型 API（内置 DeepSeek / Kimi / 硅基流动 / OpenAI 快捷预设），按岗位与要求批量改写多篇不雷同文案并加入
 > L25: - **精准适配校友邦网页端表单**：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoxiousKoala1/xyb-auto-journal-extension 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `25c8f6dcbe4e` · [字段定义](../../DATASET.md)*

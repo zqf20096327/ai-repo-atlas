@@ -1,6 +1,6 @@
 # tomascupr/sandstorm
 
-⭐ 449 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/tomascupr/sandstorm) · [官网](https://duvo.ai) · 个人维护
+⭐ 450 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/tomascupr/sandstorm) · [官网](https://duvo.ai) · 个人维护
 
 **自托管沙箱化 Agent 运行时：在自有基础设施上经 Slack/API/CLI 运行 Claude 等 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tomascupr/sandstorm 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-10"]
     y-axis "stars" 448 --> 451
-    line [450, 449, 450, 449, 449]
+    line [450, 449, 450, 449, 450]
 ```
 
-2026-11-10 450 → 2026-12-09 449（-1）
+2026-11-11 450 → 2026-12-10 450（+0）
 
 
 ---

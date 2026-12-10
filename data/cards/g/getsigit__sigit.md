@@ -1,6 +1,6 @@
 # getsigit/sigit
 
-⭐ 67 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://zed.dev/acp/agent/sigit) · 组织维护
+⭐ 68 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://zed.dev/acp/agent/sigit) · 组织维护
 
 **在本地设备上运行推理的模块化编码 Agent**
 
@@ -44,13 +44,13 @@ siGit Code 是一个在本机运行的编码 Agent，默认通过 Onde Inference
 
 ```mermaid
 xychart-beta
-    title "getsigit/sigit 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 60 --> 68
-    line [61, 62, 63, 64, 65, 64, 67]
+    title "getsigit/sigit 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 60 --> 69
+    line [61, 62, 63, 64, 65, 64, 67, 68]
 ```
 
-2026-11-10 61 → 2026-12-09 67（+6）
+2026-11-11 61 → 2026-12-10 68（+7）
 
 
 ---

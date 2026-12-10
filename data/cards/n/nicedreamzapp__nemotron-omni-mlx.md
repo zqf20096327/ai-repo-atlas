@@ -1,6 +1,6 @@
 # nicedreamzapp/nemotron-omni-mlx
 
-⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nicedreamzapp/nemotron-omni-mlx) · [官网](https://nicedreamzwholesale.com/2026/07/16/nvidia-nemotron-omni-mlx-apple-silicon-vision-audio-runtime/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nicedreamzapp/nemotron-omni-mlx) · [官网](https://nicedreamzwholesale.com/2026/07/16/nvidia-nemotron-omni-mlx-apple-silicon-vision-audio-runtime/) · 个人维护
 
 **在 Apple Silicon 上纯 MLX 运行 NVIDIA 三模态 Nemotron Omni 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nicedreamzapp/nemotron-omni-mlx 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-25", "2026-12-10"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 14, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 14（+1）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

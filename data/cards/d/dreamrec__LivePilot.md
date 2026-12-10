@@ -1,6 +1,6 @@
 # dreamrec/LivePilot
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 个人维护
+⭐ 108 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 个人维护
 
 **把 MCP 兼容 AI 客户端接入 Ableton Live 12 进行音乐编辑的 MCP 服务器**
 
@@ -46,13 +46,13 @@ LivePilot 通过 Remote Script 与 MCP 服务器将 AI 客户端连接到 Ableto
 
 ```mermaid
 xychart-beta
-    title "dreamrec/LivePilot 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 95 --> 107
-    line [96, 97, 96, 98, 99, 100, 101, 103, 104, 105, 106, 106]
+    title "dreamrec/LivePilot 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 95 --> 109
+    line [97, 96, 98, 99, 100, 101, 103, 104, 105, 106, 108]
 ```
 
-2026-11-10 96 → 2026-12-09 106（+10）
+2026-11-11 97 → 2026-12-10 108（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # braedonsaunders/trawl
 
-⭐ 11 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/braedonsaunders/trawl) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/braedonsaunders/trawl) · 个人维护
 
 **给 B2B 销售者的本地线索挖掘与个性化冷邮件生成桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "braedonsaunders/trawl 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

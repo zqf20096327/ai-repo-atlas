@@ -1,6 +1,6 @@
 # hypen-lang/hypen
 
-⭐ 60 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hypen-lang/hypen) · [官网](https://hypen.space) · 组织维护
+⭐ 61 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hypen-lang/hypen) · [官网](https://hypen.space) · 组织维护
 
 **声明式 UI 语言与引擎：一次编写，流式渲染到多端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hypen-lang/hypen 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-10 59 → 2026-12-09 60（+1）
+2026-11-11 59 → 2026-12-10 61（+2）
 
 
 ---

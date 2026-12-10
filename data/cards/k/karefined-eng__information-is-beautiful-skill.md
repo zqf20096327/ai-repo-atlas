@@ -1,6 +1,6 @@
 # karefined-eng/information-is-beautiful-skill
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/karefined-eng/information-is-beautiful-skill) · [官网](https://information-is-beautiful-skill.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教 AI Agent 生成诚实数据可视化的技能包（五法则+图表匹配+审计）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

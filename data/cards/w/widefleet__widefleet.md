@@ -1,6 +1,6 @@
 # widefleet/widefleet
 
-⭐ 102 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/widefleet/widefleet) · [官网](https://widefleet.com) · 组织维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/widefleet/widefleet) · [官网](https://widefleet.com) · 组织维护
 
 **自托管平台：托管 AI 生成并部署的内部工具应用**
 
@@ -39,6 +39,18 @@
 
 > L5: **Open-source platform for internal tools your team builds with ChatGPT, Claude, Copilot or a coding agent.**
 > L7: The AI writes the tool and deploys it to Widefleet. Every tool gets company sign-in, access groups, its own database
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "widefleet/widefleet 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
+```
+
+2026-12-09 102 → 2026-12-10 102（+0）
 
 
 ---

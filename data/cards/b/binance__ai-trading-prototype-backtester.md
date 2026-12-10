@@ -1,6 +1,6 @@
 # binance/ai-trading-prototype-backtester
 
-⭐ 67 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/binance/ai-trading-prototype-backtester) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/binance/ai-trading-prototype-backtester) · 组织维护
 
 **情绪分析加密货币交易策略的回测器，配套实盘机器人**
 
@@ -46,12 +46,12 @@ Binance 维护的开源回测工具，为配套实盘项目 ai-trading-prototype
 ```mermaid
 xychart-beta
     title "binance/ai-trading-prototype-backtester 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-25", "2026-12-10"]
     y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    line [65, 66, 67, 66]
 ```
 
-2026-11-10 65 → 2026-12-09 67（+2）
+2026-11-11 65 → 2026-12-10 66（+1）
 
 
 ---

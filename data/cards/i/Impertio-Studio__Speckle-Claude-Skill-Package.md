@@ -1,6 +1,6 @@
 # Impertio-Studio/Speckle-Claude-Skill-Package
 
-⭐ 16 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Speckle-Claude-Skill-Package) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Speckle-Claude-Skill-Package) · 组织维护
 
 **面向 Speckle 数据平台的 25 个确定性 Claude 技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Impertio-Studio/Speckle-Claude-Skill-Package 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 17（+2）
 
 
 ---

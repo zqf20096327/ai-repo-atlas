@@ -1,6 +1,6 @@
 # rebaserye/ror2-aerolt-mod-menu-mod
 
-⭐ 68 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rebaserye/ror2-aerolt-mod-menu-mod) · [官网](https://theabctribe.com/r/ror2-aerolt-mod-menu-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Risk of Rain 2 的 Windows 模组菜单/物品生成工具套件**
 
@@ -11,7 +11,7 @@ README 声明这是一个面向 Risk of Rain 2 的 Windows 10/11 x64 工具套�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

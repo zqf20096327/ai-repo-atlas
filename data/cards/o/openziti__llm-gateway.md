@@ -1,6 +1,6 @@
 # openziti/llm-gateway
 
-⭐ 110 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openziti/llm-gateway) · 组织维护
+⭐ 109 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/openziti/llm-gateway) · 组织维护
 
 **零信任 LLM 网关：OpenAI 兼容代理，跨多后端语义路由与负载均衡**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openziti/llm-gateway 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 104 --> 111
-    line [105, 107, 108, 109, 110, 110]
+    title "openziti/llm-gateway 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 106 --> 111
+    line [107, 108, 109, 110, 109]
 ```
 
-2026-11-10 105 → 2026-12-09 110（+5）
+2026-11-11 107 → 2026-12-10 109（+2）
 
 
 ---

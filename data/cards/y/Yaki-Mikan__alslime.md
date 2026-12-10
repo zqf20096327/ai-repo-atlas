@@ -1,6 +1,6 @@
 # Yaki-Mikan/alslime
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Yaki-Mikan/alslime) · [官网](https://github.com/Yaki-Mikan/alslime/blob/main/docs/manual/index.md) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Yaki-Mikan/alslime) · [官网](https://github.com/Yaki-Mikan/alslime/blob/main/docs/manual/index.md) · 个人维护
 
 **本地运行的 AI 角色扮演前端：接入 Gemini CLI / Claude Code / Antigravity 与自设角色对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yaki-Mikan/alslime 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 11（-1）
 
 
 ---

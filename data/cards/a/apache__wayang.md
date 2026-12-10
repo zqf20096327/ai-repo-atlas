@@ -1,6 +1,6 @@
 # apache/wayang
 
-⭐ 286 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
+⭐ 286 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
 
 **跨平台大数据处理框架：一次编写管道，多引擎运行**
 
@@ -45,13 +45,13 @@ Apache Wayang 是一个基于 Java 的跨平台数据处理系统：用户针对
 
 ```mermaid
 xychart-beta
-    title "apache/wayang 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 282 --> 287
-    line [283, 284, 285, 284, 285, 286, 286]
+    title "apache/wayang 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 283 --> 287
+    line [284, 285, 284, 285, 286, 286]
 ```
 
-2026-11-10 283 → 2026-12-09 286（+3）
+2026-11-11 284 → 2026-12-10 286（+2）
 
 
 ---

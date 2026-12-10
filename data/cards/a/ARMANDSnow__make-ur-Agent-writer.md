@@ -1,6 +1,6 @@
 # ARMANDSnow/make-ur-Agent-writer
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ARMANDSnow/make-ur-Agent-writer) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ARMANDSnow/make-ur-Agent-writer) · 个人维护 · 中文 README
 
 **本地多 agent 长篇小说续写流水线，研究性质个人创作工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ARMANDSnow/make-ur-Agent-writer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 23（+2）
 
 
 ---

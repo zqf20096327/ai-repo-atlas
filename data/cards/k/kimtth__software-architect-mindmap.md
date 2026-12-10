@@ -1,6 +1,6 @@
 # kimtth/software-architect-mindmap
 
-⭐ 548 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kimtth/software-architect-mindmap) · 个人维护
+⭐ 549 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kimtth/software-architect-mindmap) · 个人维护
 
 **软件架构参考与学习资料策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimtth/software-architect-mindmap 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 539 --> 549
-    line [540, 541, 542, 543, 544, 545, 546, 547, 548]
+    title "kimtth/software-architect-mindmap 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 539 --> 550
+    line [540, 541, 542, 543, 544, 545, 546, 547, 548, 549]
 ```
 
-2026-11-10 540 → 2026-12-09 548（+8）
+2026-11-11 540 → 2026-12-10 549（+9）
 
 
 ---

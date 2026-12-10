@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "watchmesink/berlin_ai_startups 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    title "watchmesink/berlin_ai_startups 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-09", "2026-12-10"]
     y-axis "stars" 12 --> 15
-    line [14, 13, 14]
+    line [14, 13, 14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

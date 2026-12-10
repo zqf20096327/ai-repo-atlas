@@ -1,6 +1,6 @@
 # genlab-1c/prism
 
-⭐ 63 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
 **1C:Enterprise (BSL) 代码生成的开源可执行 LLM 评测基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "genlab-1c/prism 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 56 --> 64
-    line [57, 58, 59, 60, 61, 62, 63]
+    title "genlab-1c/prism 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 56 --> 65
+    line [57, 58, 59, 60, 61, 62, 63, 64]
 ```
 
-2026-11-10 57 → 2026-12-09 63（+6）
+2026-11-11 57 → 2026-12-10 64（+7）
 
 
 ---

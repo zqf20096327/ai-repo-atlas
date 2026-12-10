@@ -1,6 +1,6 @@
 # Shatlyk1011/my-best-resources
 
-⭐ 227 · 推送 2026-12-04 · [GitHub](https://github.com/Shatlyk1011/my-best-resources) · 个人维护
+⭐ 228 · 推送 2026-12-04 · [GitHub](https://github.com/Shatlyk1011/my-best-resources) · 个人维护
 
 **为前端开发者与设计师整理的设计资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shatlyk1011/my-best-resources 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 225 --> 228
-    line [226, 227, 227]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 225 --> 229
+    line [226, 227, 228]
 ```
 
-2026-11-10 226 → 2026-12-09 227（+1）
+2026-11-11 226 → 2026-12-10 228（+2）
 
 
 ---

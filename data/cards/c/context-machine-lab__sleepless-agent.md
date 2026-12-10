@@ -1,6 +1,6 @@
 # context-machine-lab/sleepless-agent
 
-⭐ 844 · Python · MIT · 推送 2026-03-29 · [GitHub](https://github.com/context-machine-lab/sleepless-agent) · [官网](https://context-machine-lab.github.io/sleepless-agent/) · 组织维护 · 中文 README
+⭐ 845 · Python · MIT · 推送 2026-03-29 · [GitHub](https://github.com/context-machine-lab/sleepless-agent) · [官网](https://context-machine-lab.github.io/sleepless-agent/) · 组织维护 · 中文 README
 
 **让 Claude Code Pro 24/7 后台处理任务的 Slack/CLI 守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "context-machine-lab/sleepless-agent 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 838 --> 845
-    line [840, 839, 840, 839, 841, 842, 843, 844, 843, 844, 844]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 838 --> 846
+    line [840, 839, 840, 839, 841, 842, 843, 844, 843, 844, 845]
 ```
 
-2026-11-10 840 → 2026-12-09 844（+4）
+2026-11-11 840 → 2026-12-10 845（+5）
 
 
 ---

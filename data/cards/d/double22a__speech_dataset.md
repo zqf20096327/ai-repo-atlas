@@ -1,6 +1,6 @@
 # double22a/speech_dataset
 
-⭐ 470 · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/double22a/speech_dataset) · 个人维护
+⭐ 469 · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/double22a/speech_dataset) · 个人维护
 
 **多语种语音数据集索引清单：ASR/TTS/说话人等任务分类收录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "double22a/speech_dataset 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 469 --> 471
-    line [470, 470]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 468 --> 471
+    line [470, 469]
 ```
 
-2026-11-10 470 → 2026-12-09 470（+0）
+2026-11-11 470 → 2026-12-10 469（-1）
 
 
 ---

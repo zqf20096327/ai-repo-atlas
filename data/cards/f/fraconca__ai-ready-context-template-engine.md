@@ -1,6 +1,6 @@
 # fraconca/ai-ready-context-template-engine
 
-⭐ 10 · Shell · MIT · 推送 2026-07-27 · [GitHub](https://github.com/fraconca/ai-ready-context-template-engine) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fraconca/ai-ready-context-template-engine) · 个人维护
 
 **为 AI 辅助开发生成标准化项目工作区结构的模板生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fraconca/ai-ready-context-template-engine 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

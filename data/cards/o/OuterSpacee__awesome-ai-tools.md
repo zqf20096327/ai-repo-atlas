@@ -1,6 +1,6 @@
 # OuterSpacee/awesome-ai-tools
 
-⭐ 12 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/OuterSpacee/awesome-ai-tools) · 个人维护
+⭐ 13 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/OuterSpacee/awesome-ai-tools) · 个人维护
 
 **面向开发者与普通用户的 AI 工具策展清单（290+，22 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OuterSpacee/awesome-ai-tools 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-06 12 → 2026-12-09 12（+0）
+2026-12-06 12 → 2026-12-10 13（+1）
 
 
 ---

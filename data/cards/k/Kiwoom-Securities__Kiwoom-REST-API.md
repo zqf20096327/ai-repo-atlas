@@ -1,6 +1,6 @@
 # Kiwoom-Securities/Kiwoom-REST-API
 
-⭐ 192 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kiwoom-Securities/Kiwoom-REST-API) · [官网](https://openapi.kiwoom.com) · 组织维护
+⭐ 194 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kiwoom-Securities/Kiwoom-REST-API) · [官网](https://openapi.kiwoom.com) · 组织维护
 
 **给开发者和 AI agent 用的韩国券商 REST API 官方 SDK/CLI/MCP**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kiwoom-Securities/Kiwoom-REST-API 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 76 --> 202
-    line [86, 147, 180, 184, 192]
+    title "Kiwoom-Securities/Kiwoom-REST-API 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 76 --> 204
+    line [86, 147, 180, 184, 192, 194]
 ```
 
-2026-12-04 86 → 2026-12-09 192（+106）
+2026-12-04 86 → 2026-12-10 194（+108）
 
 
 ---

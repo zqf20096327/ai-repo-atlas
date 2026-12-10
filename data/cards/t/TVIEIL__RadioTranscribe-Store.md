@@ -1,6 +1,6 @@
 # TVIEIL/RadioTranscribe-Store
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/TVIEIL/RadioTranscribe-Store) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RTL-SDR 持续收听 FM 并实时转写归档的流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

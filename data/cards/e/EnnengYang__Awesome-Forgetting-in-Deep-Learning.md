@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnnengYang/Awesome-Forgetting-in-Deep-Learning 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 368 --> 372
-    line [369, 370, 371, 371]
+    title "EnnengYang/Awesome-Forgetting-in-Deep-Learning 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 369 --> 372
+    line [370, 371, 371]
 ```
 
-2026-11-10 369 → 2026-12-09 371（+2）
+2026-11-11 370 → 2026-12-10 371（+1）
 
 
 ---

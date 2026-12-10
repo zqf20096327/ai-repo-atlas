@@ -1,6 +1,6 @@
 # shawnshekari/strixite
 
-⭐ 113 · C++ · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
+⭐ 114 · C++ · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
 
 **面向 AMD Strix Halo 单芯片的从零手写 LLM 推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shawnshekari/strixite 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 99 --> 114
-    line [100, 102, 104, 106, 107, 108, 109, 110, 111, 112, 113]
+    title "shawnshekari/strixite 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 99 --> 115
+    line [100, 102, 104, 106, 107, 108, 109, 110, 111, 112, 113, 114]
 ```
 
-2026-11-10 100 → 2026-12-09 113（+13）
+2026-11-11 100 → 2026-12-10 114（+14）
 
 
 ---

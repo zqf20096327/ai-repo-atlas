@@ -1,6 +1,6 @@
 # gegewu26-source/Onvyra-Releases
 
-⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/gegewu26-source/Onvyra-Releases) · [官网](https://github.com/gegewu26-source/Onvyra-Releases/releases/latest) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gegewu26-source/Onvyra-Releases) · [官网](https://github.com/gegewu26-source/Onvyra-Releases/releases/latest) · 个人维护 · 中文 README
 
 **Android 本地 AI 客户端：多模型对话、手机操控与文件工作区**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gegewu26-source/Onvyra-Releases 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-10"]
+    y-axis "stars" 2 --> 18
+    line [3, 17]
 ```
 
-2026-11-25 3 → 2026-12-09 3（+0）
+2026-11-25 3 → 2026-12-10 17（+14）
 
 
 ---

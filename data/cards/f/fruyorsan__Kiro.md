@@ -1,6 +1,6 @@
 # fruyorsan/Kiro
 
-⭐ 16 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
 
 **替换 Windows/Linux 任务栏的灵动岛与 Dock 桌面工具**
 
@@ -46,13 +46,13 @@ Kiro 用带弹簧动画的灵动岛刘海和 Dock 替换 Windows 10/11 及 Linux
 
 ```mermaid
 xychart-beta
-    title "fruyorsan/Kiro 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 9 --> 17
-    line [10, 11, 13, 14, 16]
+    title "fruyorsan/Kiro 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 18
+    line [10, 11, 13, 14, 16, 17]
 ```
 
-2026-11-28 10 → 2026-12-09 16（+6）
+2026-11-28 10 → 2026-12-10 17（+7）
 
 
 ---

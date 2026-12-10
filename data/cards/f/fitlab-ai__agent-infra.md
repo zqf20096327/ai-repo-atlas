@@ -1,6 +1,6 @@
 # fitlab-ai/agent-infra
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/fitlab-ai/agent-infra) · 组织维护 · 中文 README
+⭐ 89 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fitlab-ai/agent-infra) · 组织维护 · 中文 README
 
 **为 AI 编程代理提供统一任务生命周期与技能基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fitlab-ai/agent-infra 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 86 --> 90
+    line [87, 88, 89]
 ```
 
-2026-11-10 87 → 2026-12-09 88（+1）
+2026-11-11 87 → 2026-12-10 89（+2）
 
 
 ---

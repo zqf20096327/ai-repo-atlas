@@ -1,6 +1,6 @@
 # CapgeminiInventUK/langscout
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/CapgeminiInventUK/langscout) · 组织维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/CapgeminiInventUK/langscout) · 组织维护
 
 **Langchain 应用 LLM 追踪工具：存入 MongoDB 并可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CapgeminiInventUK/langscout 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

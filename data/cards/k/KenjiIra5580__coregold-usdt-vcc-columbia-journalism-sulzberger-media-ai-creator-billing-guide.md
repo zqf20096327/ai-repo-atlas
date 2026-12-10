@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide
 
-⭐ 5 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向内容创作者的 CoreGold 虚拟卡注册与绑卡操作指南**
 
@@ -39,6 +39,18 @@
 > L2: 2026 年 12 月 6 日，来自《纽约时报》《福布斯》等 9 国的 32 位媒体高管入选哥伦比亚大学新闻学院 AI 创新项目——深度解析全球内容创作者、自媒体矩阵与海外运营团队如何用 CoreGold 虚拟卡 管好全栈 AI 创
 > L8: 如今不管是海外自媒体博主、YouTube / X 内容创作者，还是跨境品牌内容团队，每天的标准化工作流都已经高度依赖海外 AI 工具栈：**文案与深度调研用 ChatGPT / Claude / Gemini，视觉配图与视频剪辑用海
 > L19: 无论是开通海外创作者会员（如 X Premium）、订阅国际剪辑与音效库，还是投放海外信息流广告，北美收单系统对发卡地要求极高。**CoreGold 提供的均为美国发行的卡 BIN**，按场景划分为 **AI 工具** 与 **海
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 31
+    line [5, 29]
+```
+
+2026-12-09 5 → 2026-12-10 29（+24）
 
 
 ---

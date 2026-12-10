@@ -1,6 +1,6 @@
 # langchain-ai/new-langgraph-project
 
-⭐ 303 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/new-langgraph-project) · 组织维护
+⭐ 302 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/new-langgraph-project) · 组织维护
 
 **LangGraph 官方项目模板：演示如何用 LangGraph Server/Studio 起步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/new-langgraph-project 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10"]
     y-axis "stars" 300 --> 304
-    line [301, 302, 301, 302, 303, 303]
+    line [301, 302, 301, 302, 303, 302]
 ```
 
-2026-11-10 301 → 2026-12-09 303（+2）
+2026-11-11 301 → 2026-12-10 302（+1）
 
 
 ---

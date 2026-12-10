@@ -46,13 +46,13 @@ sparks-baird 团队维护的自驱动实验室演示项目，覆盖三个教学�
 
 ```mermaid
 xychart-beta
-    title "sparks-baird/self-driving-lab-demo 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 92, 92]
+    title "sparks-baird/self-driving-lab-demo 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 90 --> 93
+    line [91, 92, 92]
 ```
 
-2026-11-10 90 → 2026-12-09 92（+2）
+2026-11-11 91 → 2026-12-10 92（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tardellirs/gemma3moe-builder
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/tardellirs/gemma3moe-builder) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/tardellirs/gemma3moe-builder) · 个人维护
 
 **将 Gemma-3-270m 稀疏升环为 MoE 并在 CPU 上服务的工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tardellirs/gemma3moe-builder 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 32 --> 40
-    line [39, 36, 34, 33, 33]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 31 --> 40
+    line [39, 36, 34, 33, 32]
 ```
 
-2026-11-10 39 → 2026-12-09 33（-6）
+2026-11-11 39 → 2026-12-10 32（-7）
 
 
 ---

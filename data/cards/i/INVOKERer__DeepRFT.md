@@ -1,6 +1,6 @@
 # INVOKERer/DeepRFT
 
-⭐ 274 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/INVOKERer/DeepRFT) · 组织维护 · 中文 README
+⭐ 274 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/INVOKERer/DeepRFT) · 组织维护 · 中文 README
 
 **图像去模糊研究代码：深度残差傅里叶变换网络**
 
@@ -45,12 +45,12 @@ AAAI 2023 Oral 论文《Intriguing Findings of Frequency Selection for Image Deb
 ```mermaid
 xychart-beta
     title "INVOKERer/DeepRFT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 273 --> 275
     line [274, 274]
 ```
 
-2026-11-10 274 → 2026-12-09 274（+0）
+2026-11-11 274 → 2026-12-10 274（+0）
 
 
 ---

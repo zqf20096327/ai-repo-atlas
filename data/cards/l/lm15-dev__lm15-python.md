@@ -1,6 +1,6 @@
 # lm15-dev/lm15-python
 
-⭐ 40 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lm15-dev/lm15-python) · [官网](https://lm15.dev) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lm15-dev/lm15-python) · [官网](https://lm15.dev) · 组织维护
 
 **统一请求/响应模型接入各大 LLM 提供商的 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lm15-dev/lm15-python 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    title "lm15-dev/lm15-python 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-10 37 → 2026-12-09 40（+3）
+2026-11-11 38 → 2026-12-10 41（+3）
 
 
 ---

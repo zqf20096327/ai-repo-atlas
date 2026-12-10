@@ -45,12 +45,12 @@ ClawSecure 是针对 OpenClaw 生态（AI agent 技能与工作流）的安全�
 ```mermaid
 xychart-beta
     title "ClawSecure/clawsecure-openclaw-security 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-10 40 → 2026-12-09 41（+1）
+2026-11-11 40 → 2026-12-10 41（+1）
 
 
 ---

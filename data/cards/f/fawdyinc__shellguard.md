@@ -1,6 +1,6 @@
 # fawdyinc/shellguard
 
-⭐ 28 · Go · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/fawdyinc/shellguard) · 组织维护
+⭐ 29 · Go · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/fawdyinc/shellguard) · 组织维护
 
 **给 LLM agent 提供 SSH 只读 shell 访问的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fawdyinc/shellguard 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-28", "2026-12-10"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 28, 28]
+    line [28, 29, 28, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

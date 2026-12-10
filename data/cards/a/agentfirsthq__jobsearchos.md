@@ -1,6 +1,6 @@
 # agentfirsthq/jobsearchos
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/agentfirsthq/jobsearchos) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentfirsthq/jobsearchos) · 组织维护
 
 **自托管 AI 求职助手：找工作、评分、改简历、管申请**
 
@@ -40,6 +40,18 @@
 > L5: **JobSearchOS is an open-source, self-hosted AI job search assistant and job application tracker.** It finds jobs on
 > L10: - **Match.** Hard filters from your profile, then an LLM rubric (role, seniority, stack, location, salary, company)
 > L54: The LLM is optional. Without `LLM_API_KEY`, jobs are still collected and ranked by the heuristic score, and LLM sco
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentfirsthq/jobsearchos 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

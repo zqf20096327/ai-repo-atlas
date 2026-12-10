@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI-fal-API
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/gokayfem/ComfyUI-fal-API) · 个人维护
+⭐ 233 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gokayfem/ComfyUI-fal-API) · 个人维护
 
 **将 fal.ai 全量模型接入 ComfyUI 的自定义节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gokayfem/ComfyUI-fal-API 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 226 --> 232
-    line [227, 228, 229, 230, 231]
+    title "gokayfem/ComfyUI-fal-API 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 226 --> 234
+    line [227, 228, 229, 230, 231, 233]
 ```
 
-2026-11-10 227 → 2026-12-09 231（+4）
+2026-11-11 227 → 2026-12-10 233（+6）
 
 
 ---

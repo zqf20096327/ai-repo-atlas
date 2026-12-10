@@ -1,6 +1,6 @@
 # hanzhcn/laohan-skills
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hanzhcn/laohan-skills) · [官网](https://github.com/hanzhcn/laohan-skills/releases) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hanzhcn/laohan-skills) · [官网](https://github.com/hanzhcn/laohan-skills/releases) · 个人维护 · 中文 README
 
 **内容创作者的 Agent 技能包：22+ 技能覆盖选题到发布全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanzhcn/laohan-skills 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

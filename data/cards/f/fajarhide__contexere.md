@@ -1,6 +1,6 @@
 # fajarhide/contexere
 
-⭐ 382 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fajarhide/contexere) · [官网](https://omni.weekndlabs.com/docs) · 个人维护
+⭐ 382 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/fajarhide/contexere) · [官网](https://omni.weekndlabs.com/docs) · 个人维护
 
 **为多个 AI 编码 agent 提供统一上下文压缩与密钥脱敏的 CLI**
 
@@ -45,13 +45,13 @@ Contexere（前身为 OMNI）以 CLI 形式在 Claude Code、Codex、Cursor、Ge
 
 ```mermaid
 xychart-beta
-    title "fajarhide/contexere 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09"]
+    title "fajarhide/contexere 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 376 --> 383
-    line [377, 378, 379, 380, 381, 380, 381, 382]
+    line [377, 378, 379, 380, 381, 380, 381, 382, 382]
 ```
 
-2026-11-10 377 → 2026-12-09 382（+5）
+2026-11-11 377 → 2026-12-10 382（+5）
 
 
 ---

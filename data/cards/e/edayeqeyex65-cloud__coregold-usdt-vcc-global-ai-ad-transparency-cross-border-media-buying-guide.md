@@ -1,6 +1,6 @@
 # edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide
 
-⭐ 8 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 31 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向跨境广告投放者的 USDT 充值虚拟卡使用指南**
 
@@ -40,6 +40,18 @@ README 描述 CoreGold 平台面向跨境媒体购买者与电商卖家的虚拟
 > L5: **AI Ad Standards Tighten Globally: How Cross-Border Media Buyers Isolate Ad Accounts & Budgets with CoreGold**
 > L18: **CoreGold provides US-issued card BINs** specifically categorized for **Overseas E-Commerce, Ad Platforms & Cloud 
 > L43: 1. Click **Apply for Card** in the left menu and choose an **Individual Plan** (such as Diamond Plan or AI Subscrip
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 33
+    line [8, 31]
+```
+
+2026-12-09 8 → 2026-12-10 31（+23）
 
 
 ---

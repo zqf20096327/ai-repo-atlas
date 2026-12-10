@@ -1,6 +1,6 @@
 # monarch-initiative/namo
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
 
 **新方法学（NAM）本体与 Schema：生命科学语义数据模型**
 
@@ -45,12 +45,12 @@ Monarch Initiative 维护的 New Approach Methodology Ontology and Schema 项目
 ```mermaid
 xychart-beta
     title "monarch-initiative/namo 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 18（+1）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

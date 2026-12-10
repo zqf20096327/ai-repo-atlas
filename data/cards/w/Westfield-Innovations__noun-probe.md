@@ -1,6 +1,6 @@
 # Westfield-Innovations/noun-probe
 
-⭐ 3 · Python · 推送 2026-11-20 · [GitHub](https://github.com/Westfield-Innovations/noun-probe) · [官网](https://azus.ai/tools/noun-probe/) · 组织维护
+⭐ 3 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Westfield-Innovations/noun-probe) · [官网](https://azus.ai/tools/noun-probe/) · 组织维护
 
 **从远程读取 Noun Probe 词表的 Python 读取器，供文档分析用**
 
@@ -46,12 +46,12 @@ noun-probe 是 Noun Probe 工具的读取器包：从官方地址 azus.ai 实时
 ```mermaid
 xychart-beta
     title "Westfield-Innovations/noun-probe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-09 3（+0）
+2026-11-26 3 → 2026-12-10 3（+0）
 
 
 ---

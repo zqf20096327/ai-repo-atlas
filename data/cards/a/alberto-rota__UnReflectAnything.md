@@ -1,6 +1,6 @@
 # alberto-rota/UnReflectAnything
 
-⭐ 44 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
+⭐ 44 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
 
 **RGB 图像镜面高光去除模型，输出纯漫反射图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alberto-rota/UnReflectAnything 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-09"]
+    title "alberto-rota/UnReflectAnything 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 40 --> 45
-    line [41, 42, 43, 44, 43, 44]
+    line [41, 42, 43, 44, 43, 44, 44]
 ```
 
-2026-11-10 41 → 2026-12-09 44（+3）
+2026-11-11 41 → 2026-12-10 44（+3）
 
 
 ---

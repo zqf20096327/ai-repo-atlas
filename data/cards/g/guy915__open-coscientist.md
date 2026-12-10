@@ -1,6 +1,6 @@
 # guy915/open-coscientist
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/guy915/open-coscientist) · [官网](https://open-coscientist.com) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/guy915/open-coscientist) · [官网](https://open-coscientist.com) · 个人维护
 
 **把研究目标转化为带文献依据排序假设的多智能体科研工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guy915/open-coscientist 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-07 16 → 2026-12-09 16（+0）
+2026-12-07 16 → 2026-12-10 17（+1）
 
 
 ---

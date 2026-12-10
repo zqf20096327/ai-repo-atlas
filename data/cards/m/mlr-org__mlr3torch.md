@@ -1,6 +1,6 @@
 # mlr-org/mlr3torch
 
-⭐ 57 · R · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mlr-org/mlr3torch) · [官网](https://mlr3torch.mlr-org.com) · 组织维护
+⭐ 57 · R · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/mlr-org/mlr3torch) · [官网](https://mlr3torch.mlr-org.com) · 组织维护
 
 **R 用户在 mlr3 生态中构建训练深度学习模型的框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3torch 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 57（+0）
 
 
 ---

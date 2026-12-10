@@ -1,6 +1,6 @@
 # openai/planttalk
 
-⭐ 319 · TypeScript · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/openai/planttalk) · 组织维护
+⭐ 320 · TypeScript · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/openai/planttalk) · 组织维护
 
 **可对话的盆栽项目：用 ChatGPT 让植物开口说话**
 
@@ -45,12 +45,12 @@ OpenAI 发布的 DIY 硬件项目：通过电脑摄像头与麦克风结合 Open
 ```mermaid
 xychart-beta
     title "openai/planttalk 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 315 --> 320
-    line [316, 317, 318, 319, 319]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 315 --> 321
+    line [316, 317, 318, 319, 320]
 ```
 
-2026-11-10 316 → 2026-12-09 319（+3）
+2026-11-11 316 → 2026-12-10 320（+4）
 
 
 ---

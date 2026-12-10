@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "beyondworks/castra 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "beyondworks/castra 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-10 32 → 2026-12-09 33（+1）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

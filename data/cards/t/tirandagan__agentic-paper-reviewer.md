@@ -1,6 +1,6 @@
 # tirandagan/agentic-paper-reviewer
 
-⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tirandagan/agentic-paper-reviewer) · [官网](https://github.com/tirandagan/agentic-paper-reviewer/blob/main/docs/USER_GUIDE.md) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tirandagan/agentic-paper-reviewer) · [官网](https://github.com/tirandagan/agentic-paper-reviewer/blob/main/docs/USER_GUIDE.md) · 个人维护
 
 **为论文作者在 Claude Code 中生成有据可查的审稿报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tirandagan/agentic-paper-reviewer 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-21 3 → 2026-12-09 6（+3）
+2026-11-21 3 → 2026-12-10 7（+4）
 
 
 ---

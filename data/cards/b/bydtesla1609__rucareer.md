@@ -1,6 +1,6 @@
 # bydtesla1609/rucareer
 
-⭐ 45 · Python · 推送 2026-09-09 · [GitHub](https://github.com/bydtesla1609/rucareer) · 个人维护 · 中文 README
+⭐ 47 · Python · 推送 2026-09-09 · [GitHub](https://github.com/bydtesla1609/rucareer) · 个人维护 · 中文 README
 
 **面向大学生的本地经历档案与 AI 辅助简历生成桌面工具**
 
@@ -45,12 +45,12 @@ RUCareer（鹿路录）是 Windows 本地优先的个人经历管理工具：把
 ```mermaid
 xychart-beta
     title "bydtesla1609/rucareer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 47]
 ```
 
-2026-11-10 44 → 2026-12-09 45（+1）
+2026-11-11 44 → 2026-12-10 47（+3）
 
 
 ---

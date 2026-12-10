@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/k8s-aibom
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
+⭐ 77 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
 
 **K8s 控制器：自动盘点集群内 AI 工作负载并生成 ML-BOM**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/k8s-aibom 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 67 --> 79
-    line [68, 69, 70, 73, 74, 75, 76, 77, 78, 77, 77]
+    title "GoogleCloudPlatform/k8s-aibom 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 68 --> 79
+    line [69, 70, 73, 74, 75, 76, 77, 78, 77, 77]
 ```
 
-2026-11-10 68 → 2026-12-09 77（+9）
+2026-11-11 69 → 2026-12-10 77（+8）
 
 
 ---

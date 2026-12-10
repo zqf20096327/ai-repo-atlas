@@ -1,6 +1,6 @@
 # 0xchamin/mcptube
 
-⭐ 168 · Python · 推送 2026-04-13 · [GitHub](https://github.com/0xchamin/mcptube) · [官网](https://0xchamin.github.io/mcptube/) · 个人维护
+⭐ 169 · Python · 推送 2026-04-13 · [GitHub](https://github.com/0xchamin/mcptube) · [官网](https://0xchamin.github.io/mcptube/) · 个人维护
 
 **将 YouTube 视频转为可复利积累的知识库的 MCP 服务器**
 
@@ -46,12 +46,12 @@ mcptube-vision 把 YouTube 视频转化为持久化结构化 wiki：摄取时提
 ```mermaid
 xychart-beta
     title "0xchamin/mcptube 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 164 --> 169
-    line [165, 166, 167, 166, 167, 168]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 165 --> 170
+    line [166, 167, 166, 167, 168, 169]
 ```
 
-2026-11-10 165 → 2026-12-09 168（+3）
+2026-11-11 166 → 2026-12-10 169（+3）
 
 
 ---

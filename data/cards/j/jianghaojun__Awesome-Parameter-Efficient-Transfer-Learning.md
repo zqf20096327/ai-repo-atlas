@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jianghaojun/Awesome-Parameter-Efficient-Transfer-Learning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 413 --> 415
     line [414, 414]
 ```
 
-2026-11-10 414 → 2026-12-09 414（+0）
+2026-11-11 414 → 2026-12-10 414（+0）
 
 
 ---

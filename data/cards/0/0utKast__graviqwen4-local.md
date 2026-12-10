@@ -1,6 +1,6 @@
 # 0utKast/graviqwen4-local
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0utKast/graviqwen4-local) · [官网](https://0utkast.github.io/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/0utKast/graviqwen4-local) · [官网](https://videotutoriales.com/) · 个人维护
 
 **Windows 11 本地离线编码 Agent：Qwen4 MoE 驱动，可撤销 diff**
 
@@ -40,6 +40,18 @@
 > L5: Entorno de desarrollo agéntico multimodal **100 % local y sin coste por token**, impulsado por **`Qwen4-35B-A3B` (`U
 > L35:  - Diffs unificados línea a línea (`+` verde / `-` rojo) con **`Descartar` / `Aplicar diff`** y botón **`Revertir`*
 > L82: |GPU / Memoria de vídeo|Perfil recomendado|Ejemplo de comando|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0utKast/graviqwen4-local 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

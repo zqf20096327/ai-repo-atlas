@@ -1,6 +1,6 @@
 # Naruto859/MugenRoutes
 
-⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
+⭐ 3 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
 
 **自托管 LLM API 网关：管理上游、密钥轮换与代理路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Naruto859/MugenRoutes 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-09 3（+0）
+2026-11-28 3 → 2026-12-10 3（+0）
 
 
 ---

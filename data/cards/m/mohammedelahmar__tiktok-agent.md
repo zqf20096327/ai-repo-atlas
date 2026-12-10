@@ -1,6 +1,6 @@
 # mohammedelahmar/tiktok-agent
 
-⭐ 38 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/mohammedelahmar/tiktok-agent) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/mohammedelahmar/tiktok-agent) · 个人维护
 
 **AI 自动从长视频中截取热门片段并转成竖屏短视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohammedelahmar/tiktok-agent 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 32 --> 39
-    line [33, 34, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 32 --> 40
+    line [33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-10 33 → 2026-12-09 38（+5）
+2026-11-11 33 → 2026-12-10 39（+6）
 
 
 ---

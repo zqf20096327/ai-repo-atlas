@@ -1,6 +1,6 @@
 # towardsai/ragbook-notebooks
 
-⭐ 572 · Jupyter Notebook · 推送 2026-10-09 · [GitHub](https://github.com/towardsai/ragbook-notebooks) · [官网](https://academy.towardsai.net/courses/buildingllmsforproduction) · 组织维护
+⭐ 573 · Jupyter Notebook · 推送 2026-10-09 · [GitHub](https://github.com/towardsai/ragbook-notebooks) · [官网](https://academy.towardsai.net/courses/buildingllmsforproduction) · 组织维护
 
 **Towards AI RAG 图书配套的 Jupyter notebook 代码集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "towardsai/ragbook-notebooks 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 564 --> 573
-    line [565, 566, 567, 569, 570, 571, 572, 572]
+    title "towardsai/ragbook-notebooks 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 565 --> 574
+    line [566, 567, 569, 570, 571, 572, 573]
 ```
 
-2026-11-10 565 → 2026-12-09 572（+7）
+2026-11-11 566 → 2026-12-10 573（+7）
 
 
 ---

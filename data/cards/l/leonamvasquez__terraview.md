@@ -47,12 +47,12 @@ Go 编写的单二进制 Terraform plan 安全分析工具：自动集成 Checko
 ```mermaid
 xychart-beta
     title "leonamvasquez/terraview 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

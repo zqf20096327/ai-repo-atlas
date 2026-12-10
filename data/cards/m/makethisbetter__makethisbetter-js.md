@@ -1,6 +1,6 @@
 # makethisbetter/makethisbetter-js
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 个人维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 个人维护
 
 **给 Web 应用嵌入截图标注反馈组件并生成 AI 分诊任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "makethisbetter/makethisbetter-js 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-04", "2026-12-10"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-11-10 96 → 2026-12-09 98（+2）
+2026-11-11 96 → 2026-12-10 98（+2）
 
 
 ---

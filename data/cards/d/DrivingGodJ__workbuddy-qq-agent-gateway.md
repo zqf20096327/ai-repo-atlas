@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DrivingGodJ/workbuddy-qq-agent-gateway 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-12-09"]
+    title "DrivingGodJ/workbuddy-qq-agent-gateway 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-12-09", "2026-12-10"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-11 24 → 2026-12-09 27（+3）
+2026-11-11 24 → 2026-12-10 27（+3）
 
 
 ---

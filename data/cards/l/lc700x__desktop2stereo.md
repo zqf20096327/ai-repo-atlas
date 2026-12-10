@@ -1,6 +1,6 @@
 # lc700x/desktop2stereo
 
-⭐ 173 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/lc700x/desktop2stereo) · 个人维护 · 中文 README
+⭐ 175 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/lc700x/desktop2stereo) · 个人维护 · 中文 README
 
 **实时把 2D 桌面画面转为 3D 立体显示的 AI 深度应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lc700x/desktop2stereo 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 170 --> 174
-    line [172, 171, 172, 173, 173]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 170 --> 176
+    line [172, 171, 172, 173, 175]
 ```
 
-2026-11-10 172 → 2026-12-09 173（+1）
+2026-11-11 172 → 2026-12-10 175（+3）
 
 
 ---

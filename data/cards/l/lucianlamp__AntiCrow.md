@@ -1,6 +1,6 @@
 # lucianlamp/AntiCrow
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/lucianlamp/AntiCrow) · [官网](https://anticrow.pages.dev) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/lucianlamp/AntiCrow) · [官网](https://anticrow.pages.dev) · 个人维护 · 中文 README
 
 **从 Discord 远程控制 Antigravity AI 的桥接扩展**
 
@@ -46,12 +46,12 @@ AntiCrow 是一个 Antigravity 扩展，充当 Discord 与 Antigravity AI 编辑
 ```mermaid
 xychart-beta
     title "lucianlamp/AntiCrow 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

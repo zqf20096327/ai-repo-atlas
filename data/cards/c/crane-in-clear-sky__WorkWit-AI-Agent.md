@@ -1,6 +1,6 @@
 # crane-in-clear-sky/WorkWit-AI-Agent
 
-⭐ 112 · Python · 推送 2026-08-27 · [GitHub](https://github.com/crane-in-clear-sky/WorkWit-AI-Agent) · 个人维护 · 中文 README
+⭐ 113 · Python · 推送 2026-08-27 · [GitHub](https://github.com/crane-in-clear-sky/WorkWit-AI-Agent) · 个人维护 · 中文 README
 
 **企业私有化部署的 AI Agent 办公平台，内置合同审核与简历筛选**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "crane-in-clear-sky/WorkWit-AI-Agent 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 107 --> 113
-    line [109, 108, 109, 111, 112, 112]
+    title "crane-in-clear-sky/WorkWit-AI-Agent 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 107 --> 114
+    line [108, 109, 111, 112, 113]
 ```
 
-2026-11-10 109 → 2026-12-09 112（+3）
+2026-11-11 108 → 2026-12-10 113（+5）
 
 
 ---

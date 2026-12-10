@@ -1,6 +1,6 @@
 # surfmind-space/awesome-surfmind
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/surfmind-space/awesome-surfmind) · [官网](https://surfmind.ai) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/surfmind-space/awesome-surfmind) · [官网](https://surfmind.ai) · 组织维护
 
 **为 SurfMind 浏览器 AI 助手策展技能与 MCP 资源目录**
 
@@ -40,6 +40,18 @@ SurfMind（Chrome/Edge/Firefox/Safari 的 AI 浏览器扩展）的资源目录�
 > L5:  A curated catalog of skills, MCPs, and community resources for SurfMind, the AI assistant that works where you brow
 > L40: Awesome SurfMind is the public catalog for SurfMind resources. This repo makes useful SurfMind resources easy to di
 > L44: - `awesome-mcps.md` lists community MCP servers and integrations (coming soon).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "surfmind-space/awesome-surfmind 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Red-fuchs/ncm-modular
 
-⭐ 3 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Red-fuchs/ncm-modular) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Red-fuchs/ncm-modular) · 个人维护
 
 **在 Apple Silicon/MLX 上复现与实验 Next-Concept Modeling 的研究工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Red-fuchs/ncm-modular 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-09 3（+0）
+2026-11-27 3 → 2026-12-10 3（+0）
 
 
 ---

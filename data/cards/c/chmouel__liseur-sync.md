@@ -1,6 +1,6 @@
 # chmouel/liseur-sync
 
-⭐ 30 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
 
 **自托管的电子书阅读进度同步与统计服务器**
 
@@ -46,12 +46,12 @@ Go 编写的单体二进制服务器，为 Liseur 提供配套服务，并为 KO
 ```mermaid
 xychart-beta
     title "chmouel/liseur-sync 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 21 --> 31
-    line [22, 23, 25, 26, 28, 29, 30, 30]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 21 --> 32
+    line [22, 23, 25, 26, 28, 29, 30, 31]
 ```
 
-2026-11-10 22 → 2026-12-09 30（+8）
+2026-11-11 22 → 2026-12-10 31（+9）
 
 
 ---

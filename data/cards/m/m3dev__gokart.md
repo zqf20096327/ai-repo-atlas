@@ -1,6 +1,6 @@
 # m3dev/gokart
 
-⭐ 343 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
+⭐ 343 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
 
 **面向 ML 工程的 pipeline 框架：解决可复现性与任务依赖**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "m3dev/gokart 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-12-10"]
     y-axis "stars" 342 --> 345
     line [343, 344, 343, 343]
 ```
 
-2026-11-10 343 → 2026-12-09 343（+0）
+2026-11-11 343 → 2026-12-10 343（+0）
 
 
 ---

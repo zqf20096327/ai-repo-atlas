@@ -1,6 +1,6 @@
 # dirjaker/llm_agent_interview
 
-⭐ 27 · MIT · 推送 2026-06-29 · [GitHub](https://github.com/dirjaker/llm_agent_interview) · 个人维护 · 中文 README
+⭐ 28 · MIT · 推送 2026-06-29 · [GitHub](https://github.com/dirjaker/llm_agent_interview) · 个人维护 · 中文 README
 
 **LLM 应用与 Agent 开发面试题学习知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dirjaker/llm_agent_interview 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 26, 27, 28]
 ```
 
-2026-11-10 24 → 2026-12-09 27（+3）
+2026-11-11 24 → 2026-12-10 28（+4）
 
 
 ---

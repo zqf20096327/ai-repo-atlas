@@ -1,6 +1,6 @@
 # dzakybd/pid-parser
 
-⭐ 10 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/dzakybd/pid-parser) · [官网](https://dzaky.ai.id/en/blog/pid-parser-pid-to-graph) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/dzakybd/pid-parser) · [官网](https://dzaky.ai.id/en/blog/pid-parser-pid-to-graph) · 个人维护
 
 **把 P&ID 工程图转为可查询 SQL/图数据的解析工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dzakybd/pid-parser 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-11-10 8 → 2026-12-09 10（+2）
+2026-11-11 8 → 2026-12-10 11（+3）
 
 
 ---

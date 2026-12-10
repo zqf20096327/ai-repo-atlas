@@ -1,6 +1,6 @@
 # miloswikarski/allcoderelay_mit
 
-⭐ 15 · Dart · 推送 2026-04-15 · [GitHub](https://github.com/miloswikarski/allcoderelay_mit) · [官网](https://grapph.com/allcoderelay/) · 组织维护
+⭐ 16 · Dart · 推送 2026-04-15 · [GitHub](https://github.com/miloswikarski/allcoderelay_mit) · [官网](https://grapph.com/allcoderelay/) · 组织维护
 
 **移动端二维码/条码/NFC 扫描器，扫描数据经 webhook 中继到外部系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miloswikarski/allcoderelay_mit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

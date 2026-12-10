@@ -1,6 +1,6 @@
 # BlaiseLabs/GuessWithKanji
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/BlaiseLabs/GuessWithKanji) · [官网](https://github.com/BlaiseLabs/GuessWithKanji) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **按已学汉字排序 Anki 日语生词卡的插件**
 
@@ -11,7 +11,7 @@ Anki 插件，重排日语牌组的新卡顺序，使每个生词在其汉字与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

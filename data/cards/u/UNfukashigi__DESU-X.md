@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "UNfukashigi/DESU-X 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 6 --> 11
-    line [7, 10, 10]
+    title "UNfukashigi/DESU-X 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-10 7 → 2026-12-09 10（+3）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

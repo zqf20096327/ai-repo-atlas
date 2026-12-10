@@ -1,6 +1,6 @@
 # yatish27/omakos
 
-⭐ 149 · Shell · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yatish27/omakos) · 个人维护
+⭐ 148 · Shell · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yatish27/omakos) · 个人维护
 
 **一条命令把 macOS 笔记本配置成开发环境的安装脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yatish27/omakos 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 148 --> 150
-    line [149, 149]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 147 --> 150
+    line [149, 148]
 ```
 
-2026-11-10 149 → 2026-12-09 149（+0）
+2026-11-11 149 → 2026-12-10 148（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lynote-ai/lynote-notes
 
-⭐ 15 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/lynote-ai/lynote-notes) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/lynote-ai/lynote-notes) · 组织维护 · 中文 README
 
 **本地优先的双语 AI 笔记工具：把文档音视频转成可溯源笔记**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lynote-ai/lynote-notes 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 16（+2）
 
 
 ---

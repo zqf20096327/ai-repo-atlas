@@ -1,6 +1,6 @@
 # tonydzi/sqlite-graph-memory
 
-⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · [官网](https://pypi.org/project/sqlite-graph-memory/) · 个人维护
 
 **面向编码 Agent 的持久记忆层：MCP 服务器 + SQLite 上的 Graph RAG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonydzi/sqlite-graph-memory 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 20, 20]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 18, 20, 21]
 ```
 
-2026-11-10 15 → 2026-12-09 20（+5）
+2026-11-11 15 → 2026-12-10 21（+6）
 
 
 ---

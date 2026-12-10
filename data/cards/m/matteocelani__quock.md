@@ -1,6 +1,6 @@
 # matteocelani/quock
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/matteocelani/quock) · [官网](https://www.quock.app) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/matteocelani/quock) · [官网](https://www.quock.app) · 个人维护
 
 **面向 Ollama Cloud 的 iOS 聊天客户端：云端推理、本地存对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "matteocelani/quock 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 11 --> 19
-    line [12, 13, 14, 15, 16, 18, 18]
+    title "matteocelani/quock 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 18, 18]
 ```
 
-2026-11-10 12 → 2026-12-09 18（+6）
+2026-11-11 13 → 2026-12-10 18（+5）
 
 
 ---

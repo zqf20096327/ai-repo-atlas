@@ -1,6 +1,6 @@
 # black-robe-sanfeng/pika-clean
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/black-robe-sanfeng/pika-clean) · [官网](https://pikaclean.daoly.top) · 个人维护 · 中文 README
+⭐ 7 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/black-robe-sanfeng/pika-clean) · [官网](https://pikaclean.daoly.top) · 个人维护 · 中文 README
 
 **macOS 清理工具：删除前用 AI 解释每个文件能否删**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "black-robe-sanfeng/pika-clean 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-10 6 → 2026-12-09 6（+0）
+2026-11-11 6 → 2026-12-10 7（+1）
 
 
 ---

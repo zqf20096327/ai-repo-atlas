@@ -1,6 +1,6 @@
 # laststance/git-gpt-commit
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/laststance/git-gpt-commit) · [官网](https://www.npmjs.com/package/@laststance/git-gpt-commit) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/laststance/git-gpt-commit) · [官网](https://www.npmjs.com/package/@laststance/git-gpt-commit) · 个人维护
 
 **给 Git 用户的 AI 生成 commit message 扩展**
 
@@ -46,12 +46,12 @@ npm 安装的 Git 扩展，读取暂存区改动并调用 OpenAI 模型生成 co
 ```mermaid
 xychart-beta
     title "laststance/git-gpt-commit 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-10 35 → 2026-12-09 34（-1）
+2026-11-11 35 → 2026-12-10 34（-1）
 
 
 ---

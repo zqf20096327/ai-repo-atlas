@@ -1,6 +1,6 @@
 # Essomero/soma
 
-⭐ 3 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/Essomero/soma) · [官网](https://soma.mayanja.dev/featured/why-i-built-soma) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 AI 加速个人学习与发布平台**
 

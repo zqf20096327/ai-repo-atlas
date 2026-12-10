@@ -1,6 +1,6 @@
 # maxed4you/Maxedcode
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
 
 **Windows 优先的本地模型编码 Agent：CLI、应用窗口与浏览器扩展**
 
@@ -41,6 +41,18 @@
 > L8: An open-source coding agent for local models and OpenAI-compatible APIs, including NVIDIA NIM. It reads and edits yo
 > L10: big one in the cloud. It works with LM Studio, Ollama, llama.cpp, vLLM, Jan, Strata, a server on another PC in your
 > L16: - **maxedcode app**: its own window with chats, projects, a real terminal and a browser
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maxed4you/Maxedcode 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

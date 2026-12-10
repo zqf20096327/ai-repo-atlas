@@ -1,6 +1,6 @@
 # pedroaugusto04/Specter
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/pedroaugusto04/Specter) · [官网](https://specterdev.online) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/pedroaugusto04/Specter) · [官网](https://specterdev.online) · 个人维护
 
 **自托管网站变更监控：URL+提示词建监控，例行检查不调 LLM**
 
@@ -46,12 +46,12 @@ Specter 将任意网页转为受监控的结构化数据源：用户给出 URL �
 ```mermaid
 xychart-beta
     title "pedroaugusto04/Specter 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-09 3（+0）
+2026-11-29 3 → 2026-12-10 3（+0）
 
 
 ---

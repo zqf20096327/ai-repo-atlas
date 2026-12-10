@@ -1,6 +1,6 @@
 # orico/www.mlcompendium.com
 
-⭐ 2,205 · 推送 2026-10-01 · [GitHub](https://github.com/orico/www.mlcompendium.com) · [官网](https://www.mlcompendium.com) · 个人维护
+⭐ 2,206 · 推送 2026-10-01 · [GitHub](https://github.com/orico/www.mlcompendium.com) · [官网](https://www.mlcompendium.com) · 个人维护
 
 **开源机器学习知识汇编书：502 个主题的学习资源导航**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "orico/www.mlcompendium.com 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 2202 --> 2206
-    line [2204, 2205, 2204, 2203, 2204, 2203, 2204, 2205]
+    title "orico/www.mlcompendium.com 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2202 --> 2207
+    line [2204, 2205, 2204, 2203, 2204, 2203, 2204, 2205, 2206]
 ```
 
-2026-11-10 2,204 → 2026-12-09 2,205（+1）
+2026-11-11 2,204 → 2026-12-10 2,206（+2）
 
 
 ---

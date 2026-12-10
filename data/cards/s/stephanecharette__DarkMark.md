@@ -44,13 +44,13 @@ C++ GUI 图像标注工具，面向使用 Darknet 神经网络框架的用户：
 
 ```mermaid
 xychart-beta
-    title "stephanecharette/DarkMark 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "stephanecharette/DarkMark 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 232 --> 235
-    line [234, 233]
+    line [234, 233, 233]
 ```
 
-2026-11-10 234 → 2026-12-09 233（-1）
+2026-11-11 234 → 2026-12-10 233（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Cambridge-ICCS/FTorch
 
-⭐ 213 · Fortran · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Cambridge-ICCS/FTorch) · [官网](https://cambridge-iccs.github.io/FTorch/) · 组织维护
+⭐ 213 · Fortran · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Cambridge-ICCS/FTorch) · [官网](https://cambridge-iccs.github.io/FTorch/) · 组织维护
 
 **让 Fortran 代码直接调用 PyTorch 模型的互操作库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cambridge-ICCS/FTorch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-12-09"]
+    title "Cambridge-ICCS/FTorch 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 208 --> 214
-    line [209, 210, 212, 213]
+    line [209, 210, 212, 213, 213]
 ```
 
-2026-11-10 209 → 2026-12-09 213（+4）
+2026-11-11 209 → 2026-12-10 213（+4）
 
 
 ---

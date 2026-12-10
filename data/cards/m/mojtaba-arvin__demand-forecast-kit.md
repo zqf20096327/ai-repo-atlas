@@ -1,6 +1,6 @@
 # mojtaba-arvin/demand-forecast-kit
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
 
 **面向中小企业的概率化需求预测与补货优化 Python 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mojtaba-arvin/demand-forecast-kit 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 3（+0）
 
 
 ---

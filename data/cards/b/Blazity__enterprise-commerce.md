@@ -1,6 +1,6 @@
 # Blazity/enterprise-commerce
 
-⭐ 708 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blazity/enterprise-commerce) · [官网](https://next-enterprise-commerce.vercel.app) · 组织维护
+⭐ 708 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Blazity/enterprise-commerce) · [官网](https://next-enterprise-commerce.vercel.app) · 组织维护
 
 **面向企业的 Next.js 电商店面模板：Shopify 后端 + Algolia 中间层**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blazity/enterprise-commerce 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-09"]
+    title "Blazity/enterprise-commerce 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-10"]
     y-axis "stars" 704 --> 709
-    line [705, 706, 705, 706, 707, 708, 708]
+    line [706, 705, 706, 707, 708, 708]
 ```
 
-2026-11-08 705 → 2026-12-09 708（+3）
+2026-11-10 706 → 2026-12-10 708（+2）
 
 
 ---

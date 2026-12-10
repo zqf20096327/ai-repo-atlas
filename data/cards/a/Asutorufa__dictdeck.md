@@ -1,6 +1,6 @@
 # Asutorufa/dictdeck
 
-⭐ 73 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/Asutorufa/dictdeck) · 个人维护 · 中文 README
+⭐ 73 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/Asutorufa/dictdeck) · 个人维护 · 中文 README
 
 **自托管 AI 词典与翻译应用，含生词本、记忆卡与 Telegram bot**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Asutorufa/dictdeck 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-10 73 → 2026-12-09 73（+0）
+2026-11-11 73 → 2026-12-10 73（+0）
 
 
 ---

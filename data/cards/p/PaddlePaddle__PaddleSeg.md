@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleSeg
 
-⭐ 9,419 · Python · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/PaddlePaddle/PaddleSeg) · [官网](https://arxiv.org/abs/2101.06175) · 组织维护 · 中文 README
+⭐ 9,422 · Python · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/PaddlePaddle/PaddleSeg) · [官网](https://arxiv.org/abs/2101.06175) · 组织维护 · 中文 README
 
 **飞桨图像分割开发套件：45+模型全流程训练到部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/PaddleSeg 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 9413 --> 9420
-    line [9414, 9417, 9416, 9417, 9418, 9417, 9418, 9419, 9419]
+    title "PaddlePaddle/PaddleSeg 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 9415 --> 9423
+    line [9417, 9416, 9417, 9418, 9417, 9418, 9419, 9422]
 ```
 
-2026-11-10 9,414 → 2026-12-09 9,419（+5）
+2026-11-11 9,417 → 2026-12-10 9,422（+5）
 
 
 ---

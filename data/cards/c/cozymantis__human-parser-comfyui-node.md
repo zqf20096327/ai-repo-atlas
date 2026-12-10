@@ -1,6 +1,6 @@
 # cozymantis/human-parser-comfyui-node
 
-⭐ 139 · Python · GPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/cozymantis/human-parser-comfyui-node) · [官网](https://cozymantis.gumroad.com) · 组织维护
+⭐ 140 · Python · GPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/cozymantis/human-parser-comfyui-node) · [官网](https://cozymantis.gumroad.com) · 组织维护
 
 **ComfyUI 人体解析节点：为身体部位与服装生成分割掩码**
 
@@ -44,12 +44,12 @@ CozyMantis 开发的 ComfyUI 自定义节点集，基于 Self-Correction for Hum
 ```mermaid
 xychart-beta
     title "cozymantis/human-parser-comfyui-node 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 138 --> 141
+    line [139, 140]
 ```
 
-2026-11-10 139 → 2026-12-09 139（+0）
+2026-11-11 139 → 2026-12-10 140（+1）
 
 
 ---

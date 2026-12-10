@@ -1,6 +1,6 @@
 # memcpython/no-slop
 
-⭐ 18 · MIT · 推送 2026-11-11 · [GitHub](https://github.com/memcpython/no-slop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编程 agent 的行为约束技能文件：先读码后改码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # rhesis-ai/rhesis
 
-⭐ 408 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/rhesis-ai/rhesis) · [官网](https://www.rhesis.ai/) · 组织维护
+⭐ 409 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/rhesis-ai/rhesis) · [官网](https://www.rhesis.ai/) · 组织维护
 
 **AI agent 团队协作评测层：测试、模拟、追踪与专家标注**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rhesis-ai/rhesis 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 403 --> 409
-    line [404, 405, 407, 408, 407, 408]
+    title "rhesis-ai/rhesis 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 403 --> 410
+    line [404, 405, 407, 408, 407, 408, 409]
 ```
 
-2026-11-10 404 → 2026-12-09 408（+4）
+2026-11-11 404 → 2026-12-10 409（+5）
 
 
 ---

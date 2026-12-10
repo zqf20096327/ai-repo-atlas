@@ -44,13 +44,13 @@ NeurIPS 2026 论文的 PyTorch 官方实现：提出 DeltaDirect 训练目标，
 
 ```mermaid
 xychart-beta
-    title "KHU-VLL/DeltaDirect 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "KHU-VLL/DeltaDirect 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

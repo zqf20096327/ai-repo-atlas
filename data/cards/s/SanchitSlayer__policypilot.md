@@ -1,6 +1,6 @@
 # SanchitSlayer/policypilot
 
-⭐ 3 · Python · 推送 2026-11-25 · [GitHub](https://github.com/SanchitSlayer/policypilot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **合规团队的 RAG 问答与合同审查工具，带页级引用**
 

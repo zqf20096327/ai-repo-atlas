@@ -1,6 +1,6 @@
 # Nikhil-creat/aanpe
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Nikhil-creat/aanpe) · [官网](https://nikhil-creat.github.io/aanpe/) · 个人维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Nikhil-creat/aanpe) · [官网](https://nikhil-creat.github.io/aanpe/) · 个人维护
 
 **火星车地形分割与安全评估引擎，附 AI 聊天机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/aanpe 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-09 4（+0）
+2026-12-03 4 → 2026-12-10 4（+0）
 
 
 ---

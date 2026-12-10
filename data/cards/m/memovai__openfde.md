@@ -1,6 +1,6 @@
 # memovai/openfde
 
-⭐ 68 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/memovai/openfde) · [官网](https://fde.md) · 组织维护
+⭐ 70 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/memovai/openfde) · [官网](https://fde.md) · 组织维护
 
 **面向前置部署工程师的本地优先 AI 工作台：访谈变记忆、记忆变任务、任务派给编码 agent**
 
@@ -45,13 +45,13 @@ OpenFDE 将客户访谈、聊天记录、文档、PDF 与图片编译为基于�
 
 ```mermaid
 xychart-beta
-    title "memovai/openfde 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 58 --> 69
-    line [59, 60, 61, 62, 65, 66, 68]
+    title "memovai/openfde 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 58 --> 71
+    line [59, 60, 61, 62, 65, 66, 68, 70]
 ```
 
-2026-11-10 59 → 2026-12-09 68（+9）
+2026-11-11 59 → 2026-12-10 70（+11）
 
 
 ---

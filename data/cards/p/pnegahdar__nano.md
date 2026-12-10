@@ -1,6 +1,6 @@
 # pnegahdar/nano
 
-⭐ 180 · Python · 推送 2026-05-17 · [GitHub](https://github.com/pnegahdar/nano) · 个人维护
+⭐ 181 · Python · 推送 2026-05-17 · [GitHub](https://github.com/pnegahdar/nano) · 个人维护
 
 **单文件零依赖的命令行编码 Agent：读仓库、执行命令、修复任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pnegahdar/nano 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-03", "2026-12-10"]
     y-axis "stars" 179 --> 182
-    line [180, 181, 180, 180]
+    line [180, 181, 180, 181]
 ```
 
-2026-11-10 180 → 2026-12-09 180（+0）
+2026-11-11 180 → 2026-12-10 181（+1）
 
 
 ---

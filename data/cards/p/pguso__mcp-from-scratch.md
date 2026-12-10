@@ -1,6 +1,6 @@
 # pguso/mcp-from-scratch
 
-⭐ 38 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/pguso/mcp-from-scratch) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/pguso/mcp-from-scratch) · 个人维护
 
 **零依赖 Node.js 从零实现 MCP 服务器的分步教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pguso/mcp-from-scratch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 38, 39]
 ```
 
-2026-11-10 36 → 2026-12-09 38（+2）
+2026-11-11 36 → 2026-12-10 39（+3）
 
 
 ---

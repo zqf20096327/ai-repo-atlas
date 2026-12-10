@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "theanshsonkar/carto 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    title "theanshsonkar/carto 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-11-10 79 → 2026-12-09 80（+1）
+2026-11-11 80 → 2026-12-10 80（+0）
 
 
 ---

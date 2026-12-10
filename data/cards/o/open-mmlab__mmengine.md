@@ -1,6 +1,6 @@
 # open-mmlab/mmengine
 
-⭐ 1,504 · Python · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/open-mmlab/mmengine) · [官网](https://mmengine.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 1,505 · Python · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/open-mmlab/mmengine) · [官网](https://mmengine.readthedocs.io/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的深度学习模型训练基础库**
 
@@ -45,12 +45,12 @@ OpenMMLab 各代码库的统一训练引擎，也可用于非 OpenMMLab 项目�
 ```mermaid
 xychart-beta
     title "open-mmlab/mmengine 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 1502 --> 1505
-    line [1504, 1503, 1504, 1504]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 1502 --> 1506
+    line [1504, 1503, 1504, 1505]
 ```
 
-2026-11-10 1,504 → 2026-12-09 1,504（+0）
+2026-11-11 1,504 → 2026-12-10 1,505（+1）
 
 
 ---

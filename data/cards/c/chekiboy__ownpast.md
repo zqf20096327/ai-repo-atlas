@@ -1,6 +1,6 @@
 # chekiboy/ownpast
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/chekiboy/ownpast) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chekiboy/ownpast) · [官网](https://ownpast.com) · 个人维护
 
 **本地优先的 AI agent 记忆与身份运行时**
 
@@ -45,13 +45,13 @@ Whaat 是一个本地优先的 AI Identity Runtime：为基于 CLI 的 AI agent 
 
 ```mermaid
 xychart-beta
-    title "chekiboy/ownpast 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-09"]
+    title "chekiboy/ownpast 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 7]
+    line [4, 5, 7, 7]
 ```
 
-2026-11-28 4 → 2026-12-09 7（+3）
+2026-11-28 4 → 2026-12-10 7（+3）
 
 
 ---

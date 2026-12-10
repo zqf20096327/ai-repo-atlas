@@ -1,6 +1,6 @@
 # Merziller/intel-bureau
 
-⭐ 18 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Merziller/intel-bureau) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Merziller/intel-bureau) · 个人维护 · 中文 README
 
 **只读采集群聊消息、自动生成每日情报报告的个人工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Merziller/intel-bureau 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 6 --> 19
-    line [7, 9, 10, 11, 17, 18]
+    title "Merziller/intel-bureau 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 20
+    line [7, 9, 10, 11, 17, 18, 19]
 ```
 
-2026-11-15 7 → 2026-12-09 18（+11）
+2026-11-15 7 → 2026-12-10 19（+12）
 
 
 ---

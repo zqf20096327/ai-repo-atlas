@@ -1,6 +1,6 @@
 # velteyn/OpenJyotish
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/velteyn/OpenJyotish) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/velteyn/OpenJyotish) · 个人维护
 
 **开源吠陀占星工具包，含本地 LLM 图表解读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "velteyn/OpenJyotish 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 10（+0）
 
 
 ---

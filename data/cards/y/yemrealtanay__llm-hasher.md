@@ -1,6 +1,6 @@
 # yemrealtanay/llm-hasher
 
-⭐ 23 · Go · MIT · 推送 2026-04-11 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
 
 **LLM 管线中的 PII 令牌化中间件：发送前脱敏、返回时还原**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yemrealtanay/llm-hasher 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

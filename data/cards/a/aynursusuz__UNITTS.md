@@ -1,6 +1,6 @@
 # aynursusuz/UNITTS
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/aynursusuz/UNITTS) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/aynursusuz/UNITTS) · 个人维护
 
 **统一 Python 接口封装 9 个开源 TTS 模型，换名即换引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aynursusuz/UNITTS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

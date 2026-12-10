@@ -1,6 +1,6 @@
 # KRISACHAN/ying-practice
 
-⭐ 45 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/KRISACHAN/ying-practice) · [官网](https://www.krissarea.com) · 个人维护 · 中文 README
+⭐ 45 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/KRISACHAN/ying-practice) · [官网](https://www.krissarea.com) · 个人维护 · 中文 README
 
 **个人全栈与 AI Agent 学习实践仓库，记录实验与项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "KRISACHAN/ying-practice 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-10 44 → 2026-12-09 45（+1）
+2026-11-11 44 → 2026-12-10 45（+1）
 
 
 ---

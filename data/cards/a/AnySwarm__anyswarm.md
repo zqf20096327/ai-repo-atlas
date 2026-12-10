@@ -1,6 +1,6 @@
 # AnySwarm/anyswarm
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
 **多智能体 Harness 的 TypeScript SDK 与 CLI：隔离运行可观测**
 
@@ -39,6 +39,18 @@
 
 > L7:  Build teams of isolated Agents that share findings, use host Services, and leave inspectable results. Define the wo
 > L21: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AnySwarm/anyswarm 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 24
+    line [17, 23]
+```
+
+2026-12-09 17 → 2026-12-10 23（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Echoxiawan/echobench
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
 
 **面向 QA 与开发者的本机优先移动端录制回放测试工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Echoxiawan/echobench 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 26 --> 89
-    line [31, 36, 44, 52, 64, 82, 83, 84]
+    title "Echoxiawan/echobench 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 26 --> 90
+    line [31, 36, 44, 52, 64, 82, 83, 84, 85]
 ```
 
-2026-11-20 31 → 2026-12-09 84（+53）
+2026-11-20 31 → 2026-12-10 85（+54）
 
 
 ---

@@ -1,6 +1,6 @@
 # vertz-dev/vertz
 
-⭐ 46 · TypeScript · MIT · 推送 2026-05-02 · [GitHub](https://github.com/vertz-dev/vertz) · [官网](https://vertz.dev) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vertz-dev/vertz) · [官网](https://vertz.dev) · 组织维护
 
 **全栈 TypeScript 框架：一份 schema 驱动 ORM、API、UI 与 AI agent**
 
@@ -46,12 +46,12 @@ TypeScript 全栈框架，用单一 schema 生成类型化的数据库 ORM（Pos
 ```mermaid
 xychart-beta
     title "vertz-dev/vertz 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-10 46 → 2026-12-09 46（+0）
+2026-11-11 46 → 2026-12-10 46（+0）
 
 
 ---

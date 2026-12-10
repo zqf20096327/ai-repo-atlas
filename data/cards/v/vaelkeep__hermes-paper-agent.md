@@ -1,6 +1,6 @@
 # vaelkeep/hermes-paper-agent
 
-⭐ 73 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/vaelkeep/hermes-paper-agent) · [官网](https://vaelkeep.github.io/hermes-paper-agent/) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/vaelkeep/hermes-paper-agent) · [官网](https://vaelkeep.github.io/hermes-paper-agent/) · 个人维护
 
 **自动生成个人夜间报纸的 agent：数据桌面写代码、模型写文章**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vaelkeep/hermes-paper-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 71 --> 75
+    line [72, 73, 74]
 ```
 
-2026-11-10 72 → 2026-12-09 73（+1）
+2026-11-11 72 → 2026-12-10 74（+2）
 
 
 ---

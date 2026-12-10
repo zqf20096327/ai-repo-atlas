@@ -1,6 +1,6 @@
 # abligail/narralume
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/abligail/narralume) · [官网](https://app.narralume.me) · 个人维护 · 中文 README
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/abligail/narralume) · [官网](https://app.narralume.me) · 个人维护 · 中文 README
 
 **长篇小说写作工作台：故事设定、AI 协作与审稿交付一体化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "abligail/narralume 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-11-27", "2026-12-09"]
+    title "abligail/narralume 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 126 --> 130
-    line [129, 128, 127, 128, 127]
+    line [129, 128, 127, 128, 127, 128]
 ```
 
-2026-11-10 129 → 2026-12-09 127（-2）
+2026-11-11 129 → 2026-12-10 128（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ahammadmejbah/Awesome-Datasets-Hub
 
-⭐ 150 · 推送 2026-06-20 · [GitHub](https://github.com/ahammadmejbah/Awesome-Datasets-Hub) · [官网](https://ahammadmejbah.com/datasets) · 个人维护
+⭐ 151 · 推送 2026-06-20 · [GitHub](https://github.com/ahammadmejbah/Awesome-Datasets-Hub) · [官网](https://ahammadmejbah.com/datasets) · 个人维护
 
 **面向 LLM 的多领域数据集策展清单：医学、VLSI、CS、AI/ML 等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahammadmejbah/Awesome-Datasets-Hub 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 149 --> 151
-    line [150, 150]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 149 --> 152
+    line [150, 151]
 ```
 
-2026-11-10 150 → 2026-12-09 150（+0）
+2026-11-11 150 → 2026-12-10 151（+1）
 
 
 ---

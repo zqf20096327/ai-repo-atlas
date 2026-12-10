@@ -47,12 +47,12 @@ sot-cli 是一个本地运行的 Python 终端 AI Agent。核心机制为 Source
 ```mermaid
 xychart-beta
     title "SoftwareLogico/sot-cli 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-10 40 → 2026-12-09 40（+0）
+2026-11-11 40 → 2026-12-10 40（+0）
 
 
 ---

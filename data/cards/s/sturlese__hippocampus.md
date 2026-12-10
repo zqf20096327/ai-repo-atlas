@@ -1,6 +1,6 @@
 # sturlese/hippocampus
 
-⭐ 28 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sturlese/hippocampus) · [官网](https://github.com/sturlese/hippocampus) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sturlese/hippocampus) · [官网](https://github.com/sturlese/hippocampus) · 个人维护
 
 **用编码代理把零散笔记整理成 Obsidian 知识库的轻量个人大脑模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sturlese/hippocampus 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

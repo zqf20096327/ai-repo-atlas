@@ -1,6 +1,6 @@
 # SuperDistance/basalt-rtx-spark
 
-⭐ 3 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SuperDistance/basalt-rtx-spark) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SuperDistance/basalt-rtx-spark) · 个人维护
 
 **在 RTX Spark N1X 笔记本上本地运行 Qwen 大模型的推理引擎**
 
@@ -40,6 +40,18 @@
 > L32: - **A native Windows app.** No Linux, WSL or Docker: unzip, run `setup.cmd`, run `start.cmd`.
 > L37: - **Drop-in API.** OpenAI- and Anthropic-compatible endpoints, so chat apps and coding agents connect unchanged.
 > L49: 3. Run `start.cmd`, then open `http://127.0.0.1:8080/` for the web UI, or point any OpenAI client at
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SuperDistance/basalt-rtx-spark 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

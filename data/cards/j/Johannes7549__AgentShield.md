@@ -1,6 +1,6 @@
 # Johannes7549/AgentShield
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Johannes7549/AgentShield) · [官网](https://agentshield-docs.vercel.app) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Johannes7549/AgentShield) · [官网](https://agentshield-docs.vercel.app) · 个人维护
 
 **AI agent 工具调用的外部安全网关：签名、授权、预算与审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Johannes7549/AgentShield 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-03 9 → 2026-12-09 9（+0）
+2026-12-03 9 → 2026-12-10 9（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vllm-torchtpu
 
-⭐ 152 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
 
 **vLLM 的 PyTorch 原生 TPU 后端插件：在 TPU 上运行 vLLM**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vllm-project/vllm-torchtpu 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 132 --> 153
-    line [133, 134, 136, 137, 138, 140, 142, 145, 146, 147, 148, 151, 152, 152]
+    title "vllm-project/vllm-torchtpu 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 133 --> 154
+    line [134, 136, 137, 138, 140, 142, 145, 146, 147, 148, 151, 152, 153]
 ```
 
-2026-11-10 133 → 2026-12-09 152（+19）
+2026-11-11 134 → 2026-12-10 153（+19）
 
 
 ---

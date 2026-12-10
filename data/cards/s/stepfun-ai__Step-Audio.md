@@ -1,6 +1,6 @@
 # stepfun-ai/Step-Audio
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/stepfun-ai/Step-Audio) · 组织维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/stepfun-ai/Step-Audio) · 组织维护 · 中文 README
 
 **开源语音理解与生成模型：130B 语音对话/克隆/TTS/识别**
 
@@ -45,12 +45,12 @@ Step-Audio 是面向智能语音交互的模型框架，基于 130B 参数 LLM�
 ```mermaid
 xychart-beta
     title "stepfun-ai/Step-Audio 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-10 49 → 2026-12-09 49（+0）
+2026-11-11 49 → 2026-12-10 50（+1）
 
 
 ---

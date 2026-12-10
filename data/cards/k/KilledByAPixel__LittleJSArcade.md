@@ -1,6 +1,6 @@
 # KilledByAPixel/LittleJSArcade
 
-⭐ 22 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/KilledByAPixel/LittleJSArcade) · [官网](https://killedbyapixel.github.io/LittleJSArcade/) · 个人维护
+⭐ 23 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/KilledByAPixel/LittleJSArcade) · [官网](https://killedbyapixel.github.io/LittleJSArcade/) · 个人维护
 
 **基于 LittleJS 引擎的经典街机游戏合集，浏览器即开即玩**
 
@@ -44,12 +44,12 @@ LittleJS 引擎作者维护的街机游戏集合：射击、解谜、棋牌、�
 ```mermaid
 xychart-beta
     title "KilledByAPixel/LittleJSArcade 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22, 22]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 17 --> 24
+    line [18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-10 18 → 2026-12-09 22（+4）
+2026-11-11 18 → 2026-12-10 23（+5）
 
 
 ---

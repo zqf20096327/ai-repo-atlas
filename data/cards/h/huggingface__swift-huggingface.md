@@ -1,6 +1,6 @@
 # huggingface/swift-huggingface
 
-⭐ 180 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/swift-huggingface) · [官网](https://huggingface.co/docs/hub/index) · 组织维护
+⭐ 180 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/swift-huggingface) · [官网](https://huggingface.co/docs/hub/index) · 组织维护
 
 **Hugging Face Hub 与 Inference Providers 的 Swift 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/swift-huggingface 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-04", "2026-12-10"]
     y-axis "stars" 179 --> 182
     line [180, 181, 180, 180]
 ```
 
-2026-11-10 180 → 2026-12-09 180（+0）
+2026-11-11 180 → 2026-12-10 180（+0）
 
 
 ---

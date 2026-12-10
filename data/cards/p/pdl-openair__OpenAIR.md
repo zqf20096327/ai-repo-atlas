@@ -1,6 +1,6 @@
 # pdl-openair/OpenAIR
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/pdl-openair/OpenAIR) · [官网](https://pdl-openair.github.io/OpenAIR/) · 组织维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/pdl-openair/OpenAIR) · [官网](https://pdl-openair.github.io/OpenAIR/) · 组织维护 · 中文 README
 
 **面向科研四阶段闭环的智能体编排平台，材料发现首发场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pdl-openair/OpenAIR 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # GijungKim/expo-local-llm
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/GijungKim/expo-local-llm) · [官网](https://www.npmjs.com/package/expo-local-llm) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GijungKim/expo-local-llm) · [官网](https://www.npmjs.com/package/expo-local-llm) · 个人维护
 
 **Expo 模块：在 iOS/Android 应用内调用系统自带端侧 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GijungKim/expo-local-llm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

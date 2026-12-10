@@ -1,6 +1,6 @@
 # AI-Efficiency/Awesome-Efficient-Diffusion
 
-⭐ 216 · 推送 2026-11-16 · [GitHub](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) · 个人维护
+⭐ 217 · 推送 2026-11-16 · [GitHub](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) · 个人维护
 
 **面向研究者的高效扩散模型论文与代码精选清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-Efficiency/Awesome-Efficient-Diffusion 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 211 --> 217
-    line [212, 213, 214, 216]
+    title "AI-Efficiency/Awesome-Efficient-Diffusion 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 211 --> 218
+    line [212, 213, 214, 216, 217]
 ```
 
-2026-11-10 212 → 2026-12-09 216（+4）
+2026-11-11 212 → 2026-12-10 217（+5）
 
 
 ---

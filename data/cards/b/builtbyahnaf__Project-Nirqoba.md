@@ -1,6 +1,6 @@
 # builtbyahnaf/Project-Nirqoba
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/builtbyahnaf/Project-Nirqoba) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **静态类型通用编程语言，统一系统/数值/AI 开发**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

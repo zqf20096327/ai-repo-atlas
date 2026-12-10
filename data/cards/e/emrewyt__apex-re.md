@@ -1,6 +1,6 @@
 # emrewyt/apex-re
 
-⭐ 8 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/emrewyt/apex-re) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/emrewyt/apex-re) · 个人维护
 
 **为 AI 编码 Agent 提供逆向工程技能包与分析脚本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "emrewyt/apex-re 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8]
+    title "emrewyt/apex-re 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 7, 8, 10]
 ```
 
-2026-11-19 3 → 2026-12-09 8（+5）
+2026-11-19 3 → 2026-12-10 10（+7）
 
 
 ---

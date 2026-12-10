@@ -1,6 +1,6 @@
 # microsoft/Agent365-Samples
 
-⭐ 114 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/Agent365-Samples) · 组织维护
+⭐ 114 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Agent365-Samples) · 组织维护
 
 **微软 Agent 365 SDK 的示例代理与提示词集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-Samples 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 112 --> 115
     line [113, 114, 114]
 ```
 
-2026-11-08 113 → 2026-12-09 114（+1）
+2026-11-11 113 → 2026-12-10 114（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lufox-digital/typo3-extension-upgrade-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/lufox-digital/typo3-extension-upgrade-skill) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/typo3-extension-upgrade-skill) · 组织维护
 
 **面向扩展开发者的 TYPO3 扩展升级 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/typo3-extension-upgrade-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-05 13 → 2026-12-09 13（+0）
+2026-12-05 13 → 2026-12-10 13（+0）
 
 
 ---

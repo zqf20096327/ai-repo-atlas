@@ -1,6 +1,6 @@
 # p0nymc1/cee
 
-⭐ 97 · Go · Apache-2.0 · 推送 2026-08-07 · [GitHub](https://github.com/p0nymc1/cee) · [官网](https://p0nymc1.github.io/cee/) · 个人维护
+⭐ 96 · Go · Apache-2.0 · 推送 2026-08-07 · [GitHub](https://github.com/p0nymc1/cee) · [官网](https://p0nymc1.github.io/cee/) · 个人维护
 
 **Go 编写的确定性优先 agent 工作流执行引擎库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "p0nymc1/cee 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 96 --> 98
-    line [97, 97]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 95 --> 98
+    line [97, 96]
 ```
 
-2026-11-10 97 → 2026-12-09 97（+0）
+2026-11-11 97 → 2026-12-10 96（-1）
 
 
 ---

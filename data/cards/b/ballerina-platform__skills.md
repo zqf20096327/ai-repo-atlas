@@ -1,6 +1,6 @@
 # ballerina-platform/skills
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/ballerina-platform/skills) · 组织维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ballerina-platform/skills) · 组织维护
 
 **面向 AI 编程助手的 Ballerina 语言技能与插件集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ballerina-platform/skills 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 26 --> 29
     line [28, 27, 27]
 ```
 
-2026-11-10 28 → 2026-12-09 27（-1）
+2026-11-11 28 → 2026-12-10 27（-1）
 
 
 ---

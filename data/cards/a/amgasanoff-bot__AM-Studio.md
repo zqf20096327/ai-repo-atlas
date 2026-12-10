@@ -1,6 +1,6 @@
 # amgasanoff-bot/AM-Studio
 
-⭐ 32 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · [官网](https://amgasanoff-bot.github.io/AM-Studio/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · [官网](https://amgasanoff-bot.github.io/AM-Studio/) · 个人维护
 
 **本地 AI 图像生成与照片修复的跨平台桌面 GUI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amgasanoff-bot/AM-Studio 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 34
-    line [4, 8, 9, 13, 23, 31, 32]
+    title "amgasanoff-bot/AM-Studio 星数(近 8 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 37
+    line [4, 8, 9, 13, 23, 31, 32, 34]
 ```
 
-2026-11-30 4 → 2026-12-09 32（+28）
+2026-11-30 4 → 2026-12-10 34（+30）
 
 
 ---

@@ -1,6 +1,6 @@
 # mindaxis-ai/alchemy-furnace
 
-⭐ 60 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · 个人维护 · 中文 README
+⭐ 60 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
 
 **桌面工作台：构建具人格的对话 Agent 并进行人格融合实验**
 
@@ -47,12 +47,12 @@ Wails 桌面应用，本地运行 Go 网关、Python 引擎与 Next.js UI，数�
 ```mermaid
 xychart-beta
     title "mindaxis-ai/alchemy-furnace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-10 59 → 2026-12-09 60（+1）
+2026-11-11 59 → 2026-12-10 60（+1）
 
 
 ---

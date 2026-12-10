@@ -1,6 +1,6 @@
 # pelloran-inc/tritify
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/pelloran-inc/tritify) · 组织维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/pelloran-inc/tritify) · 组织维护
 
 **以精确整数运算实现确定性可复现 LLM/SAM 推理的引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pelloran-inc/tritify 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 8, 8]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 7, 8, 9]
 ```
 
-2026-11-10 4 → 2026-12-09 8（+4）
+2026-11-11 4 → 2026-12-10 9（+5）
 
 
 ---

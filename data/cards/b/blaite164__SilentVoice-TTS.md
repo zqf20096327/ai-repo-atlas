@@ -1,6 +1,6 @@
 # blaite164/SilentVoice-TTS
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/blaite164/SilentVoice-TTS) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/blaite164/SilentVoice-TTS) · 个人维护
 
 **为失语者/主播/玩家提供打字实时转语音的桌面 TTS 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blaite164/SilentVoice-TTS 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-09 3（+0）
+2026-12-02 3 → 2026-12-10 3（+0）
 
 
 ---

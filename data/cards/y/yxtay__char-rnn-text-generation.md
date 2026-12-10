@@ -1,6 +1,6 @@
 # yxtay/char-rnn-text-generation
 
-⭐ 63 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/yxtay/char-rnn-text-generation) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/yxtay/char-rnn-text-generation) · 个人维护
 
 **多框架复刻 char-RNN 字符级文本生成模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yxtay/char-rnn-text-generation 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-10 63 → 2026-12-09 63（+0）
+2026-11-11 63 → 2026-12-10 64（+1）
 
 
 ---

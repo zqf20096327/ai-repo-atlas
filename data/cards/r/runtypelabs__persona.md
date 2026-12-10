@@ -1,6 +1,6 @@
 # runtypelabs/persona
 
-⭐ 268 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
+⭐ 270 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
 
 **网页端可嵌入 AI 聊天组件库：零框架依赖、WebMCP 原生**
 
@@ -47,12 +47,12 @@ Persona 是一个 TypeScript 编写的 AI 聊天挂件，用 Vanilla JS 渲染�
 ```mermaid
 xychart-beta
     title "runtypelabs/persona 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 263 --> 269
-    line [264, 265, 266, 265, 266, 267, 268, 268]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 263 --> 271
+    line [264, 265, 266, 265, 266, 267, 268, 270]
 ```
 
-2026-11-10 264 → 2026-12-09 268（+4）
+2026-11-11 264 → 2026-12-10 270（+6）
 
 
 ---

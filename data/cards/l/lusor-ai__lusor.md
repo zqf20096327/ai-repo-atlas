@@ -1,6 +1,6 @@
 # lusor-ai/lusor
 
-⭐ 164 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
+⭐ 297 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
 **让 AI agent 在真实手机应用上执行任务的 API 与 SDK**
 
@@ -40,6 +40,18 @@ Lusor 提供让 AI agent 操作真实 iPhone/Android 应用（自有手机或云
 > L13: **The API for AI agents to use real phone apps.** Lusor agents use real apps on a real phone: your own iPhone or An
 > L47: |Run agents **from your own code**|The Lusor API and `@lusor/sdk`|Quickstart|
 > L48: |Use your phones from **Claude, ChatGPT, Cursor, Codex** and other AI apps|The Lusor MCP server|Power your agent|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lusor-ai/lusor 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 151 --> 310
+    line [164, 297]
+```
+
+2026-12-09 164 → 2026-12-10 297（+133）
 
 
 ---

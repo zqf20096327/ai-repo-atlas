@@ -1,6 +1,6 @@
 # lobehub/chat-plugins-gateway
 
-⭐ 25 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lobehub/chat-plugins-gateway) · [官网](http://chat-plugins-gateway.lobehub.com) · 组织维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugins-gateway) · [官网](http://chat-plugins-gateway.lobehub.com) · 组织维护 · 中文 README
 
 **LobeChat 插件网关后端服务：运行插件 Function Calling**
 
@@ -44,12 +44,12 @@ LobeHub 维护的后端网关服务，为 LobeChat 插件生态提供统一的�
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugins-gateway 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 25（+0）
 
 
 ---

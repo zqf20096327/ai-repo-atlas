@@ -45,13 +45,13 @@ Preamble 公司开源的 AI 安全测试 Electron 桌面应用，面向安全研
 
 ```mermaid
 xychart-beta
-    title "preambleai/prompt-injector 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    title "preambleai/prompt-injector 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-09", "2026-12-10"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-11-10 34 → 2026-12-09 36（+2）
+2026-11-11 34 → 2026-12-10 36（+2）
 
 
 ---

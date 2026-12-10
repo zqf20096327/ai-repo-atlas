@@ -1,6 +1,6 @@
 # coredipper/operon
 
-⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/coredipper/operon) · [官网](https://pypi.org/project/operon-ai/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/coredipper/operon) · [官网](https://pypi.org/project/operon-ai/) · 个人维护
 
 **为 AI Agent 系统提供类型化接口与可验证结构保证的 Python 框架**
 
@@ -45,12 +45,12 @@ Operon 是一个受生物学结构启发的 Python 库，针对 Agent 系统的�
 ```mermaid
 xychart-beta
     title "coredipper/operon 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-10 35 → 2026-12-09 35（+0）
+2026-11-11 35 → 2026-12-10 35（+0）
 
 
 ---

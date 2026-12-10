@@ -1,6 +1,6 @@
 # chanlyccc/VibeFilming
 
-⭐ 48 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
+⭐ 100 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
 
 **面向音乐视频创作者的 AI 导演工具，生成卡点剪辑与歌词字幕**
 
@@ -39,6 +39,18 @@ VibeFilming 2.0 把音乐、素材与剧本放入同一条制作流程：分析�
 
 > L48: 在生成的 `vibefilming.config.json` 里填一次 **`ark.api_key`**，即可供已开通的方舟文本、视觉、Seedream 和 Seedance 模型共用。运行 `.venv/bin/python 
 > L52: Studio 会把音频和画面分析汇总到 `analysis.json`，再写剧本。Director Plan 为每镜选素材、视频模型或代码渲染器。你可以在画布里检查它为什么这么选，最后导出 MP4、SRT 和离线放映包。制作流程 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chanlyccc/VibeFilming 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 43 --> 105
+    line [48, 100]
+```
+
+2026-12-09 48 → 2026-12-10 100（+52）
 
 
 ---

@@ -1,6 +1,6 @@
 # sarthakrawool/shuttrr
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sarthakrawool/shuttrr) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sarthakrawool/shuttrr) · 个人维护
 
 **让 Mac 在低内存下运行大型视频/图像模型并生成视频**
 
@@ -40,6 +40,18 @@ Mac 原生引擎与应用，通过分阶段释放、从 SSD 流式读取 transfo
 > L3:  A Mac-native engine for big video and image models.
 > L18: Shuttrr runs the same model in about **14 GB** by reading the weights from your SSD a few blocks at a time,
 > L32: - **Plays well with others.** A local HTTP API, an OpenAI-compatible images endpoint and ComfyUI nodes.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sarthakrawool/shuttrr 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

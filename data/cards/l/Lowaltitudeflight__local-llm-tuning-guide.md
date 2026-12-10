@@ -1,6 +1,6 @@
 # Lowaltitudeflight/local-llm-tuning-guide
 
-⭐ 109 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Lowaltitudeflight/local-llm-tuning-guide) · [官网](https://lowaltitudeflight.github.io/local-llm-tuning-guide/) · 个人维护 · 中文 README
+⭐ 115 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Lowaltitudeflight/local-llm-tuning-guide) · [官网](https://lowaltitudeflight.github.io/local-llm-tuning-guide/) · 个人维护 · 中文 README
 
 **无 NVLink 多卡机器跑本地 LLM 的参数决策指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lowaltitudeflight/local-llm-tuning-guide 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 62 --> 124
-    line [67, 77, 87, 97, 105, 118, 119, 114, 80, 82, 97, 98, 100, 106, 109]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 73 --> 123
+    line [77, 87, 97, 105, 118, 119, 114, 80, 82, 97, 98, 100, 106, 109, 115]
 ```
 
-2026-11-10 67 → 2026-12-09 109（+42）
+2026-11-11 77 → 2026-12-10 115（+38）
 
 
 ---

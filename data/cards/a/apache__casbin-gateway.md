@@ -1,6 +1,6 @@
 # apache/casbin-gateway
 
-⭐ 655 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
+⭐ 656 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
 
 **本地代理网关：统一监控与管理 AI 编码代理的模型接入**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "apache/casbin-gateway 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 648 --> 656
-    line [649, 650, 649, 650, 652, 653, 654, 655]
+    title "apache/casbin-gateway 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 648 --> 657
+    line [649, 650, 649, 650, 652, 653, 654, 655, 656]
 ```
 
-2026-11-10 649 → 2026-12-09 655（+6）
+2026-11-11 649 → 2026-12-10 656（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # timorunge/lore
 
-⭐ 20 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/timorunge/lore) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/timorunge/lore) · 个人维护
 
 **本地知识库 CLI：索引 90+ 格式文档，经 MCP 供 AI 助手检索**
 
@@ -42,6 +42,18 @@
 > L74: lore serve                    # or serve to agents over MCP
 > L148: Serve your knowledge base to AI assistants over the
 > L254: - **10 source types** -- local files, URLs, git repos, sitemaps, RSS/Atom
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "timorunge/lore 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-09 20 → 2026-12-10 20（+0）
 
 
 ---

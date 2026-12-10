@@ -1,6 +1,6 @@
 # Mingye-Lu/AgenticCrawler
 
-⭐ 22 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Mingye-Lu/AgenticCrawler) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Mingye-Lu/AgenticCrawler) · 个人维护
 
 **给开发者的自然语言网页抓取与浏览器自动化 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mingye-Lu/AgenticCrawler 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 18, 20, 21, 22, 22]
+    title "Mingye-Lu/AgenticCrawler 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 15 --> 24
+    line [16, 18, 20, 21, 22, 23]
 ```
 
-2026-11-10 15 → 2026-12-09 22（+7）
+2026-11-11 16 → 2026-12-10 23（+7）
 
 
 ---

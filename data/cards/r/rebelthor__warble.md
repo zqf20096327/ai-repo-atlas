@@ -1,6 +1,6 @@
 # rebelthor/warble
 
-⭐ 38 · Go · MIT · 推送 2026-06-16 · [GitHub](https://github.com/rebelthor/warble) · 个人维护 · 中文 README
+⭐ 39 · Go · MIT · 推送 2026-06-16 · [GitHub](https://github.com/rebelthor/warble) · 个人维护 · 中文 README
 
 **M5Stack StackChan 机器人的全本地 AI 语音后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rebelthor/warble 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-28", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-28", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-11-10 35 → 2026-12-09 38（+3）
+2026-11-11 35 → 2026-12-10 39（+4）
 
 
 ---

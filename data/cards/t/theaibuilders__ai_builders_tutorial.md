@@ -44,12 +44,12 @@ AI Builders Tutorial 是一个教程系列平台仓库：包含 Astro+Preact 前
 ```mermaid
 xychart-beta
     title "theaibuilders/ai_builders_tutorial 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

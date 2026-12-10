@@ -1,6 +1,6 @@
 # Zhongye1/KnowAgenticRAG
 
-⭐ 126 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Zhongye1/KnowAgenticRAG) · [官网](Zhongye1.github.io/KnowAgenticRAG/index.html) · 个人维护 · 中文 README
+⭐ 128 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Zhongye1/KnowAgenticRAG) · [官网](Zhongye1.github.io/KnowAgenticRAG/index.html) · 个人维护 · 中文 README
 
 **私有部署的多租户知识智能体平台：RAG+知识图谱+多智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zhongye1/KnowAgenticRAG 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-10"]
     y-axis "stars" 125 --> 129
-    line [127, 128, 127, 128, 126, 126]
+    line [127, 128, 127, 128, 126, 128]
 ```
 
-2026-11-10 127 → 2026-12-09 126（-1）
+2026-11-11 127 → 2026-12-10 128（+1）
 
 
 ---

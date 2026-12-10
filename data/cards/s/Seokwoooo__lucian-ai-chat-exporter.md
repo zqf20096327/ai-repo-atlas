@@ -1,6 +1,6 @@
 # Seokwoooo/lucian-ai-chat-exporter
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Seokwoooo/lucian-ai-chat-exporter) · [官网](https://lucianlabs.dev/ai-chat-exporter/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Seokwoooo/lucian-ai-chat-exporter) · [官网](https://lucianlabs.dev/ai-chat-exporter/) · 个人维护
 
 **给 ChatGPT/Claude/Gemini/Grok 用户做一键对话交接与多格式导出的 Chrome 扩展**
 
@@ -44,13 +44,13 @@ Manifest V3 Chrome 扩展，支持 ChatGPT、Claude、Gemini、Grok 四个站点
 
 ```mermaid
 xychart-beta
-    title "Seokwoooo/lucian-ai-chat-exporter 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "Seokwoooo/lucian-ai-chat-exporter 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 9 → 2026-12-09 10（+1）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

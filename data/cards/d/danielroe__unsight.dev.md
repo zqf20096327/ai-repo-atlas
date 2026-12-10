@@ -1,6 +1,6 @@
 # danielroe/unsight.dev
 
-⭐ 154 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/danielroe/unsight.dev) · [官网](https://unsight.dev) · 个人维护
+⭐ 154 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/danielroe/unsight.dev) · [官网](https://unsight.dev) · 个人维护
 
 **跨仓库检测重复 GitHub issue 与问题聚集区的 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danielroe/unsight.dev 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-10 154 → 2026-12-09 154（+0）
+2026-11-11 154 → 2026-12-10 154（+0）
 
 
 ---

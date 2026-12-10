@@ -1,6 +1,6 @@
 # kvyb/opentulpa
 
-⭐ 42 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/kvyb/opentulpa) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/kvyb/opentulpa) · 个人维护
 
 **自我改写源码以适配特定用途的自托管 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kvyb/opentulpa 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 38 --> 43
-    line [39, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 38 --> 44
+    line [39, 41, 42, 43]
 ```
 
-2026-11-10 39 → 2026-12-09 42（+3）
+2026-11-11 39 → 2026-12-10 43（+4）
 
 
 ---

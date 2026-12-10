@@ -1,6 +1,6 @@
 # Luna-AI-Infra/ComfyUI-H3-2080Ti-TP
 
-⭐ 9 · Cuda · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Luna-AI-Infra/ComfyUI-H3-2080Ti-TP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让双卡 2080 Ti 在 ComfyUI 中以张量并行跑 MiniMax H3 视频生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

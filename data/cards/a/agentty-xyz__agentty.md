@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **终端中的多 Agent 编码会话管理器，隔离分支并审查 diff**
 
@@ -46,12 +46,12 @@ Agentty 是一个基于 Rust 与 Ratatui 构建的终端 ADE（Agentic Developme
 ```mermaid
 xychart-beta
     title "agentty-xyz/agentty 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-10"]
     y-axis "stars" 40 --> 48
     line [41, 42, 44, 45, 46, 47, 47]
 ```
 
-2026-11-10 41 → 2026-12-09 47（+6）
+2026-11-11 41 → 2026-12-10 47（+6）
 
 
 ---

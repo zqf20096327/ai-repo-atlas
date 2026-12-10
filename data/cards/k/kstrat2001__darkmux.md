@@ -44,13 +44,13 @@ darkmux 将一台或多台通过 tailnet 连接的 Mac 组成本地 AI 舰队：
 
 ```mermaid
 xychart-beta
-    title "kstrat2001/darkmux 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "kstrat2001/darkmux 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

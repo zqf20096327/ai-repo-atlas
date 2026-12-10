@@ -1,6 +1,6 @@
 # NVIDIA/torch-harmonics
 
-⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
+⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
 
 **PyTorch 球面信号处理库：可微 SHT 与神经算子构件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA/torch-harmonics 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 728 --> 736
     line [729, 731, 733, 734, 735, 734, 734]
 ```
 
-2026-11-10 729 → 2026-12-09 734（+5）
+2026-11-11 729 → 2026-12-10 734（+5）
 
 
 ---

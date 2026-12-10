@@ -1,6 +1,6 @@
 # LGimbel/deslop.md
 
-⭐ 15 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/LGimbel/deslop.md) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/LGimbel/deslop.md) · 个人维护
 
 **修复 LLM 生成的 ASCII 框图的 CLI 工具，对齐边框与内容**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "LGimbel/deslop.md 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # imnotdev25/Study-Quest
 
-⭐ 3 · HTML · 推送 2026-10-28 · [GitHub](https://github.com/imnotdev25/Study-Quest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 RL/LLM/系统设计书籍变成可运行课程的学习桌面应用**
 

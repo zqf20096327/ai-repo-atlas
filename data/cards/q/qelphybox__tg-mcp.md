@@ -40,6 +40,18 @@
 > L3: **Unofficial** remote MCP server that gives AI clients (Claude, ChatGPT, Gemini, Claude Code, Cursor, …) **read** ac
 > L23: **Claude (web/desktop/mobile, free plan too):** Settings → Connectors → Add custom connector → the same URL. **Chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qelphybox/tg-mcp 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2592cc775ed9` · [字段定义](../../DATASET.md)*

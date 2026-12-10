@@ -1,6 +1,6 @@
 # FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos
 
-⭐ 20 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos) · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos) · 组织维护
 
 **FIUBA 数据分析研究生课程的教学材料仓库（notebooks+数据集）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

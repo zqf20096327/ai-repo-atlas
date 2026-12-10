@@ -1,6 +1,6 @@
 # haowenGuo/AILIS
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/haowenGuo/AILIS) · [官网](https://150.109.13.189/Test/) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/haowenGuo/AILIS) · [官网](https://150.109.13.189/Test/) · 个人维护 · 中文 README
 
 **开源桌面 AI 伴侣：VRM 形象、语音、长期记忆与通用 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haowenGuo/AILIS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

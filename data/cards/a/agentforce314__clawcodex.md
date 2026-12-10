@@ -1,6 +1,6 @@
 # agentforce314/clawcodex
 
-⭐ 928 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentforce314/clawcodex) · [官网](https://clawcodex.app) · 个人维护
+⭐ 927 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentforce314/clawcodex) · [官网](https://clawcodex.app) · 个人维护
 
 **Claude Code 的 Python 重建版：面向开发者的终端编码 Agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentforce314/clawcodex 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-09"]
+    title "agentforce314/clawcodex 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 926 --> 929
-    line [927, 928, 927, 928, 927, 928]
+    line [927, 928, 927, 928, 927, 928, 927]
 ```
 
-2026-11-10 927 → 2026-12-09 928（+1）
+2026-11-11 927 → 2026-12-10 927（+0）
 
 
 ---

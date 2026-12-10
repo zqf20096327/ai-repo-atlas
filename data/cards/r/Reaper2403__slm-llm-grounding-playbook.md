@@ -1,6 +1,6 @@
 # Reaper2403/slm-llm-grounding-playbook
 
-⭐ 15 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/Reaper2403/slm-llm-grounding-playbook) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Reaper2403/slm-llm-grounding-playbook) · 个人维护
 
 **LLM+SLM 双通道事实接地架构模式与参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reaper2403/slm-llm-grounding-playbook 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

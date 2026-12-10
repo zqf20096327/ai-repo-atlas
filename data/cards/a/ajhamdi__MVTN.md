@@ -1,6 +1,6 @@
 # ajhamdi/MVTN
 
-⭐ 108 · Python · 推送 2025-12-15 · [GitHub](https://github.com/ajhamdi/MVTN) · 个人维护
+⭐ 109 · Python · 推送 2025-12-15 · [GitHub](https://github.com/ajhamdi/MVTN) · 个人维护
 
 **ICCV'21 论文 MVTN 的 PyTorch 实现：3D 形状识别多视角变换网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ajhamdi/MVTN 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-10 108 → 2026-12-09 108（+0）
+2026-11-11 108 → 2026-12-10 109（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # WaterTian/wechat-devtools-mcp
 
-⭐ 178 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/WaterTian/wechat-devtools-mcp) · [官网](https://pypi.org/project/wechat-devtools-mcp/) · 个人维护 · 中文 README
+⭐ 177 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/WaterTian/wechat-devtools-mcp) · [官网](https://pypi.org/project/wechat-devtools-mcp/) · 个人维护 · 中文 README
 
 **把微信开发者工具封装为 MCP，让编辑器内 AI 编译调试小程序**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WaterTian/wechat-devtools-mcp 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    title "WaterTian/wechat-devtools-mcp 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 165 --> 179
-    line [166, 167, 170, 171, 170, 171, 172, 173, 174, 175, 178]
+    line [166, 167, 170, 171, 170, 171, 172, 173, 174, 175, 178, 177]
 ```
 
-2026-11-10 166 → 2026-12-09 178（+12）
+2026-11-11 166 → 2026-12-10 177（+11）
 
 
 ---

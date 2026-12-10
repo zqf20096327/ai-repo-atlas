@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "intel/gprofiler-performance-studio 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 198 --> 201
-    line [199, 200, 200]
+    title "intel/gprofiler-performance-studio 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 199 --> 201
+    line [200, 200]
 ```
 
-2026-11-08 199 → 2026-12-09 200（+1）
+2026-11-11 200 → 2026-12-10 200（+0）
 
 
 ---

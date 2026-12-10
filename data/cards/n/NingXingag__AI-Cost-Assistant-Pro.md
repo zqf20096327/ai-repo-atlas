@@ -1,6 +1,6 @@
 # NingXingag/AI-Cost-Assistant-Pro
 
-⭐ 3 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
 
 **面向建筑工程造价的单文件网页工具：CAD 识图算量与 AI 辅助审查**
 
@@ -40,6 +40,18 @@
 > L11: 一个面向建筑工程造价场景的 AI 辅助工具：导入 CAD 图纸识别构件、按楼层逐层算量、套定额组价、生成工程量清单与造价分析，并通过 AI 完成构件核对、参数补全与清单异常审查。
 > L27: |**可选 AI**|配置 API Key 后启用模型能力，不配置则走本地逻辑|
 > L121: 支持任意 OpenAI 兼容接口。**不填也能用**，只是 AI 相关按钮走本地规则逻辑。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NingXingag/AI-Cost-Assistant-Pro 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-09 3 → 2026-12-10 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # IronSecCo/ironclaw
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/IronSecCo/ironclaw) · [官网](https://ironsecco.github.io/ironclaw/) · 组织维护
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/IronSecCo/ironclaw) · [官网](https://ironsecco.github.io/ironclaw/) · 组织维护
 
 **自托管安全沙箱 AI agent 运行时：可验证的隔离边界**
 
@@ -46,12 +46,12 @@ Go 编写的自托管 AI agent 平台：agent 以编译后二进制运行在 gVi
 ```mermaid
 xychart-beta
     title "IronSecCo/ironclaw 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 20（+0）
 
 
 ---

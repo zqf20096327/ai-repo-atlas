@@ -1,6 +1,6 @@
 # Avinashistoocool/Agnostos-v2
 
-⭐ 18 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Avinashistoocool/Agnostos-v2) · [官网](https://avinashistoocool.github.io/Agnostos-v2/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Avinashistoocool/Agnostos-v2) · [官网](https://avinashistoocool.github.io/Agnostos-v2/) · 个人维护
 
 **面向学生的科研实习套磁 CLI：匹配教授、代拟并分批发送邮件**
 
@@ -45,13 +45,13 @@ Python 命令行工具，面向寻找科研实习的学生。读取用户简历�
 
 ```mermaid
 xychart-beta
-    title "Avinashistoocool/Agnostos-v2 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 16 --> 29
-    line [28, 26, 27, 28, 17, 19, 20, 19, 18, 18]
+    title "Avinashistoocool/Agnostos-v2 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 15 --> 29
+    line [26, 27, 28, 17, 19, 20, 19, 18, 16]
 ```
 
-2026-10-26 28 → 2026-12-09 18（-10）
+2026-10-27 26 → 2026-12-10 16（-10）
 
 
 ---

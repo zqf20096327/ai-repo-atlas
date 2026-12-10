@@ -1,6 +1,6 @@
 # smarttechlabs-projects/strix-halo-comfyui
 
-⭐ 13 · Shell · 推送 2025-12-14 · [GitHub](https://github.com/smarttechlabs-projects/strix-halo-comfyui) · [官网](https://www.smarttechlabs.de) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AMD Ryzen AI Max 395 上 GPU 加速运行 ComfyUI 的安装脚本与文档**
 

@@ -1,6 +1,6 @@
 # csoylu/atlas
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
 
 **本地运行的 AI agent 团队看板编排引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csoylu/atlas 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 4（+0）
 
 
 ---

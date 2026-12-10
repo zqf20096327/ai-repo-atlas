@@ -45,12 +45,12 @@ ControlWorld 是 World Snapshot 生态的交互控制面板，以插件机制接
 ```mermaid
 xychart-beta
     title "World-Snapshot/ControlWorld 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-09 4（+0）
+2026-11-27 4 → 2026-12-10 4（+0）
 
 
 ---

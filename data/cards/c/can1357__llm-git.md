@@ -1,6 +1,6 @@
 # can1357/llm-git
 
-⭐ 65 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/can1357/llm-git) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/can1357/llm-git) · 个人维护
 
 **给开发者用 LLM 生成规范化 git commit 消息的 CLI 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "can1357/llm-git 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65]
+    title "can1357/llm-git 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 61 --> 67
+    line [62, 63, 64, 65, 66]
 ```
 
-2026-11-10 62 → 2026-12-09 65（+3）
+2026-11-11 62 → 2026-12-10 66（+4）
 
 
 ---

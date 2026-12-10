@@ -41,6 +41,18 @@
 > L6: Free trading tools for **MetaTrader 5** and **NinjaTrader 8**: a scalping EA with its presets and Monte Carlo report
 > L36: |`ASQ_Learn3.mq5` (folder `ASQ_Learn3/`)|ASQ Learn v3, research EA: a gradient-boosting model learned on the M5 his
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "e49nana/Algorithmic-trading 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-09 47 → 2026-12-10 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `80778fd0a0d0` · [字段定义](../../DATASET.md)*

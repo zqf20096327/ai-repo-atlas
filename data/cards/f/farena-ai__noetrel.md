@@ -1,6 +1,6 @@
 # farena-ai/noetrel
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/farena-ai/noetrel) · [官网](https://www.backstagecoding.com) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/farena-ai/noetrel) · [官网](https://www.backstagecoding.com) · 组织维护
 
 **自托管 AI 伴侣与编程代理，支持本地模型运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "farena-ai/noetrel 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-02", "2026-12-10"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-02 6 → 2026-12-09 6（+0）
+2026-12-02 6 → 2026-12-10 7（+1）
 
 
 ---

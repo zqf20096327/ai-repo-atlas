@@ -1,6 +1,6 @@
 # egeorcun/lucida
 
-⭐ 180 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/egeorcun/lucida) · [官网](https://huggingface.co/egeorcun/lucida) · 个人维护
+⭐ 181 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/egeorcun/lucida) · [官网](https://huggingface.co/egeorcun/lucida) · 个人维护
 
 **面向玻璃/迷彩/文字等难例的 BiRefNet 背景去除模型**
 
@@ -44,13 +44,13 @@ Lucida 是基于 BiRefNet_HR 微调（MIT）的图像抠图/背景去除模型�
 
 ```mermaid
 xychart-beta
-    title "egeorcun/lucida 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 175 --> 181
-    line [177, 176, 177, 178, 179, 180]
+    title "egeorcun/lucida 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 175 --> 182
+    line [177, 176, 177, 178, 179, 180, 181]
 ```
 
-2026-11-10 177 → 2026-12-09 180（+3）
+2026-11-11 177 → 2026-12-10 181（+4）
 
 
 ---

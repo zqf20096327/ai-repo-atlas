@@ -1,6 +1,6 @@
 # ROBOTIS-GIT/physical_ai_tools
 
-⭐ 149 · JavaScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/ROBOTIS-GIT/physical_ai_tools) · [官网](https://ai.robotis.com/) · 组织维护
+⭐ 148 · JavaScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/ROBOTIS-GIT/physical_ai_tools) · [官网](https://ai.robotis.com/) · 组织维护
 
 **基于 LeRobot 与 ROS 2 的物理 AI 应用开发接口**
 
@@ -45,12 +45,12 @@ ROBOTIS 维护的仓库，提供使用 LeRobot 和 ROS 2 开发物理 AI 应用�
 ```mermaid
 xychart-beta
     title "ROBOTIS-GIT/physical_ai_tools 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 147 --> 150
-    line [148, 149, 149]
+    line [148, 149, 148]
 ```
 
-2026-11-10 148 → 2026-12-09 149（+1）
+2026-11-11 148 → 2026-12-10 148（+0）
 
 
 ---

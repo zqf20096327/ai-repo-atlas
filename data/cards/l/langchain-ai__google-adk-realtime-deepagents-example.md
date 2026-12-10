@@ -1,6 +1,6 @@
 # langchain-ai/google-adk-realtime-deepagents-example
 
-⭐ 32 · Python · 推送 2026-06-29 · [GitHub](https://github.com/langchain-ai/google-adk-realtime-deepagents-example) · 组织维护
+⭐ 33 · Python · 推送 2026-06-29 · [GitHub](https://github.com/langchain-ai/google-adk-realtime-deepagents-example) · 组织维护
 
 **Google ADK + Gemini Live + deepagents 的实时语音研究 agent 示例**
 
@@ -46,12 +46,12 @@ langchain-ai 维护的演示项目：FastAPI WebSocket 桥接浏览器麦克风�
 ```mermaid
 xychart-beta
     title "langchain-ai/google-adk-realtime-deepagents-example 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

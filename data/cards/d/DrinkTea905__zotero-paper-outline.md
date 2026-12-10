@@ -1,6 +1,6 @@
 # DrinkTea905/zotero-paper-outline
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DrinkTea905/zotero-paper-outline) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DrinkTea905/zotero-paper-outline) · 个人维护 · 中文 README
 
 **Zotero 插件：自动读论文生成中文总结与可跳转层级目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DrinkTea905/zotero-paper-outline 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 18（-1）
 
 
 ---

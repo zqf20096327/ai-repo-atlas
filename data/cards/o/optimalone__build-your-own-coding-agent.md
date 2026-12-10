@@ -1,6 +1,6 @@
 # optimalone/build-your-own-coding-agent
 
-⭐ 106 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/optimalone/build-your-own-coding-agent) · [官网](https://buildyourowncodingagent.com) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/optimalone/build-your-own-coding-agent) · [官网](https://buildyourowncodingagent.com) · 个人维护
 
 **书籍配套代码库：教你用纯 Python 从零构建终端编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "optimalone/build-your-own-coding-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 107]
 ```
 
-2026-11-10 105 → 2026-12-09 106（+1）
+2026-11-11 105 → 2026-12-10 107（+2）
 
 
 ---

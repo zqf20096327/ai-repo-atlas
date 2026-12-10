@@ -1,6 +1,6 @@
 # currentslab/awesome-vector-search
 
-⭐ 1,595 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/currentslab/awesome-vector-search) · 个人维护
+⭐ 1,596 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/currentslab/awesome-vector-search) · 个人维护
 
 **向量检索引擎/库/云服务与研究论文的策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "currentslab/awesome-vector-search 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 1592 --> 1598
-    line [1593, 1595, 1596, 1597, 1596, 1595, 1595]
+    title "currentslab/awesome-vector-search 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 1594 --> 1598
+    line [1595, 1596, 1597, 1596, 1595, 1596]
 ```
 
-2026-11-10 1,593 → 2026-12-09 1,595（+2）
+2026-11-11 1,595 → 2026-12-10 1,596（+1）
 
 
 ---

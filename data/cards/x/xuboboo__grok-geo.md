@@ -1,6 +1,6 @@
 # xuboboo/grok-geo
 
-⭐ 17 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/xuboboo/grok-geo) · [官网](https://github.com/xuboboo/grok-geo) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/xuboboo/grok-geo) · [官网](https://github.com/xuboboo/grok-geo) · 个人维护 · 中文 README
 
 **面向品牌营销者的 AI 搜索（GEO）品牌可见度诊断 Agent Skill**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xuboboo/grok-geo 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-21", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 16, 17]
+    title "xuboboo/grok-geo 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-10 13 → 2026-12-09 17（+4）
+2026-11-11 13 → 2026-12-10 18（+5）
 
 
 ---

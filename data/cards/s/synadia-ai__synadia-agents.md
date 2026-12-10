@@ -1,6 +1,6 @@
 # synadia-ai/synadia-agents
 
-⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/synadia-ai/synadia-agents) · 组织维护
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/synadia-ai/synadia-agents) · 组织维护
 
 **将 AI agent 接入 NATS 的协议 SDK 与预构建通道插件集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "synadia-ai/synadia-agents 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 88 --> 96
-    line [89, 90, 91, 92, 93, 94, 95, 95]
+    line [89, 90, 91, 92, 93, 94, 95, 94]
 ```
 
-2026-11-10 89 → 2026-12-09 95（+6）
+2026-11-11 89 → 2026-12-10 94（+5）
 
 
 ---

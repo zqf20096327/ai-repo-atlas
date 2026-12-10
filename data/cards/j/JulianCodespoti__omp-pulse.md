@@ -1,6 +1,6 @@
 # JulianCodespoti/omp-pulse
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
 
 **远程操控 omp AI 编码代理的手机端/PWA 客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JulianCodespoti/omp-pulse 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "JulianCodespoti/omp-pulse 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-27 10 → 2026-12-09 13（+3）
+2026-11-27 10 → 2026-12-10 14（+4）
 
 
 ---

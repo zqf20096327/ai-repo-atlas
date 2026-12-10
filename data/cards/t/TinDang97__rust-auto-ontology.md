@@ -1,6 +1,6 @@
 # TinDang97/rust-auto-ontology
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/TinDang97/rust-auto-ontology) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/TinDang97/rust-auto-ontology) · 个人维护
 
 **用自然语言查询 Postgres 数据库的 Rust 工具，输出只读 SQL 与结果**
 
@@ -46,12 +46,12 @@ NVIDIA Auto Ontology 的 Rust 重写版：先只读摄取数据库结构（表�
 ```mermaid
 xychart-beta
     title "TinDang97/rust-auto-ontology 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-23", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-23 3 → 2026-12-09 3（+0）
+2026-11-23 3 → 2026-12-10 5（+2）
 
 
 ---

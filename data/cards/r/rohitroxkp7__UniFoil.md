@@ -1,6 +1,6 @@
 # rohitroxkp7/UniFoil
 
-⭐ 16 · Python · CC-BY-SA-4.0 · 推送 2026-04-07 · [GitHub](https://github.com/rohitroxkp7/UniFoil) · [官网](https://doi.org/10.7910/DVN/VQGWC4) · 组织维护
+⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-04-07 · [GitHub](https://github.com/rohitroxkp7/UniFoil) · [官网](https://doi.org/10.7910/DVN/VQGWC4) · 组织维护
 
 **50 万条翼型流场仿真数据集及存取接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohitroxkp7/UniFoil 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 17（+2）
 
 
 ---

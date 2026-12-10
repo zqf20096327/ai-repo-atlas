@@ -1,6 +1,6 @@
 # turantekin/Parrot
 
-⭐ 134 · Swift · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/turantekin/Parrot) · [官网](https://openparrot.app) · 个人维护
+⭐ 135 · Swift · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/turantekin/Parrot) · [官网](https://openparrot.app) · 个人维护
 
 **Mac 上的会议录音器，通话中实时给出 AI 助手回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "turantekin/Parrot 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 126 --> 135
-    line [127, 129, 130, 131, 132, 133, 134]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 128 --> 136
+    line [129, 130, 131, 132, 133, 134, 135]
 ```
 
-2026-11-10 127 → 2026-12-09 134（+7）
+2026-11-11 129 → 2026-12-10 135（+6）
 
 
 ---

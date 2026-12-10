@@ -1,6 +1,6 @@
 # awdemos/RegicideOS
 
-⭐ 15 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
 
 **基于 Gentoo/Btrfs/COSMIC 的 Rust 优先不可变 Linux 发行版**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awdemos/RegicideOS 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

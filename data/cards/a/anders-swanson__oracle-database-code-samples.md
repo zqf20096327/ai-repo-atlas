@@ -1,6 +1,6 @@
 # anders-swanson/oracle-database-code-samples
 
-⭐ 43 · Java · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/anders-swanson/oracle-database-code-samples) · [官网](https://anders-swanson.github.io/oracle-database-code-samples/#/) · 个人维护
+⭐ 43 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anders-swanson/oracle-database-code-samples) · [官网](https://anders-swanson.github.io/oracle-database-code-samples/#/) · 个人维护
 
 **Oracle AI Database 的多语言示例代码集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anders-swanson/oracle-database-code-samples 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-10 43 → 2026-12-09 43（+0）
+2026-11-11 43 → 2026-12-10 43（+0）
 
 
 ---

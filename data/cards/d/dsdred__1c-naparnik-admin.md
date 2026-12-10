@@ -1,6 +1,6 @@
 # dsdred/1c-naparnik-admin
 
-⭐ 18 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
+⭐ 18 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
 **给 1С:Напарник 提供 OpenAI/Anthropic/Gemini 兼容网关与管理面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dsdred/1c-naparnik-admin 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 8 --> 19
     line [9, 13, 14, 15, 17, 18, 18]
 ```
 
-2026-11-27 9 → 2026-12-09 18（+9）
+2026-11-27 9 → 2026-12-10 18（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # jolibrain/colette
 
-⭐ 302 · HTML · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/jolibrain/colette) · [官网](https://www.colette.chat) · 组织维护
+⭐ 301 · HTML · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/jolibrain/colette) · [官网](https://www.colette.chat) · 组织维护
 
 **自托管多模态 RAG 软件：本地检索与问答技术文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jolibrain/colette 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 301 --> 303
-    line [302, 302]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 300 --> 303
+    line [302, 301]
 ```
 
-2026-11-10 302 → 2026-12-09 302（+0）
+2026-11-11 302 → 2026-12-10 301（-1）
 
 
 ---

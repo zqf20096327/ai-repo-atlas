@@ -1,6 +1,6 @@
 # ktamas77/openborg
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ktamas77/openborg) · [官网](https://openborg.org) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ktamas77/openborg) · [官网](https://openborg.org) · 个人维护
 
 **自托管平台：为 AI agent 分配隔离的 Linux 计算机并托管其运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ktamas77/openborg 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 9]
 ```
 
-2026-12-02 4 → 2026-12-09 7（+3）
+2026-12-02 4 → 2026-12-10 9（+5）
 
 
 ---

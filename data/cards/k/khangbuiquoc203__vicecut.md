@@ -1,6 +1,6 @@
 # khangbuiquoc203/vicecut
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护
 
 **自托管工具：AI 从越南语 GTA VI 直播中剪出带字幕的短视频**
 
@@ -46,12 +46,12 @@ ViceCut 是一个自托管的开源流水线：跟踪用户关注的越南语 GT
 ```mermaid
 xychart-beta
     title "khangbuiquoc203/vicecut 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 10 --> 18
     line [11, 14, 16, 17, 17]
 ```
 
-2026-12-04 11 → 2026-12-09 17（+6）
+2026-12-04 11 → 2026-12-10 17（+6）
 
 
 ---

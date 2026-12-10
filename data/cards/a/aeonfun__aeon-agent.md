@@ -45,12 +45,12 @@ aeonfun/aeon-agent 是 Aeon 框架的公开运行实例（growth agent），驱�
 ```mermaid
 xychart-beta
     title "aeonfun/aeon-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

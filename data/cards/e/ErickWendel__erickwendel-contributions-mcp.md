@@ -1,6 +1,6 @@
 # ErickWendel/erickwendel-contributions-mcp
 
-⭐ 408 · TypeScript · MIT · 推送 2026-01-08 · [GitHub](https://github.com/ErickWendel/erickwendel-contributions-mcp) · [官网](https://www.npmjs.com/package/@erickwendel/contributions-mcp) · 个人维护
+⭐ 409 · TypeScript · MIT · 推送 2026-01-08 · [GitHub](https://github.com/ErickWendel/erickwendel-contributions-mcp) · [官网](https://www.npmjs.com/package/@erickwendel/contributions-mcp) · 个人维护
 
 **查询 Erick Wendel 内容产出的 MCP 服务器，供 AI 客户端调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErickWendel/erickwendel-contributions-mcp 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 389 --> 409
-    line [390, 391, 393, 394, 396, 397, 399, 400, 401, 402, 404, 406, 408, 408]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 389 --> 410
+    line [390, 391, 393, 394, 396, 397, 399, 400, 401, 402, 404, 406, 408, 409]
 ```
 
-2026-11-10 390 → 2026-12-09 408（+18）
+2026-11-11 390 → 2026-12-10 409（+19）
 
 
 ---

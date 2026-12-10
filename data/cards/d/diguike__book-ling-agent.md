@@ -1,6 +1,6 @@
 # diguike/book-ling-agent
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-04 · [GitHub](https://github.com/diguike/book-ling-agent) · [官网](https://inferloop.dev/ling-agent) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-08-04 · [GitHub](https://github.com/diguike/book-ling-agent) · [官网](https://inferloop.dev/ling-agent) · 个人维护 · 中文 README
 
 **教你从零实现 AI 编程助手的中文书及配套代码仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diguike/book-ling-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

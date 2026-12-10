@@ -1,6 +1,6 @@
 # rtemis-org/rtemis
 
-⭐ 150 · R · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/rtemis-org/rtemis) · [官网](https://docs.rtemis.org/r/ml) · 个人维护
+⭐ 150 · R · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/rtemis-org/rtemis) · [官网](https://docs.rtemis.org/r/ml) · 个人维护
 
 **R 语言机器学习与可视化工具包，Schema 驱动建模流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rtemis-org/rtemis 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 149 --> 151
     line [150, 150]
 ```
 
-2026-11-10 150 → 2026-12-09 150（+0）
+2026-11-11 150 → 2026-12-10 150（+0）
 
 
 ---

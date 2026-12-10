@@ -1,6 +1,6 @@
 # Popcornnnnnnnn/wechat-mcp
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
+⭐ 37 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
 
 **macOS 微信数据的 MCP 服务器：解密数据库供 AI 客户端查询**
 
@@ -40,6 +40,18 @@
 
 > L11: Unified macOS WeChat (4.0 / 4.1 / 4.2) **Model Context Protocol (MCP)** server, pure-Python **SQLCipher 4** decrypt
 > L26:     DEC -->|"TEMP VIEW UNION + zstd/zlib"| SERV["CLI · FastMCP (48 Tools + SSE) · REST (:8300)"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Popcornnnnnnnn/wechat-mcp 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 29 --> 38
+    line [30, 37]
+```
+
+2026-12-09 30 → 2026-12-10 37（+7）
 
 
 ---

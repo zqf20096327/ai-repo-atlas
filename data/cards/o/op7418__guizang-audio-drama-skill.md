@@ -1,6 +1,6 @@
 # op7418/guizang-audio-drama-skill
 
-⭐ 64 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
+⭐ 68 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
 
 **给已有 AI 广播剧配插画字幕视频的 Claude/Codex/Devin skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "op7418/guizang-audio-drama-skill 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 47 --> 65
-    line [48, 51, 56, 60, 61, 64]
+    title "op7418/guizang-audio-drama-skill 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 46 --> 70
+    line [48, 51, 56, 60, 61, 64, 68]
 ```
 
-2026-12-03 48 → 2026-12-09 64（+16）
+2026-12-03 48 → 2026-12-10 68（+20）
 
 
 ---

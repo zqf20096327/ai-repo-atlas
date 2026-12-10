@@ -1,6 +1,6 @@
 # musterhq/muster-code
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/musterhq/muster-code) · [官网](https://themuster.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/musterhq/muster-code) · [官网](https://themuster.dev) · 组织维护
 
 **带长期记忆的 AI 编码 Agent 桌面客户端，聚合多家代理与模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "musterhq/muster-code 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-04", "2026-12-10"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

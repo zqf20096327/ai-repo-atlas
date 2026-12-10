@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 5 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 5 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **单二进制本地 LLM 运行时，提供 OpenAI/Ollama 兼容服务**
 
@@ -39,6 +39,18 @@ C++20 编写的单二进制本地 LLM 推理运行时与服务器，统一两个
 
 > L3: **Phollama** (`./build/Phollama`) is a standalone, single-binary C++20 local LLM runtime and OpenAI/Ollama-compatibl
 > L22: - **Drop-In OpenAI & Ollama-Compatible Server**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuuichieguchi/Phollama 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-09 5 → 2026-12-10 5（+0）
 
 
 ---

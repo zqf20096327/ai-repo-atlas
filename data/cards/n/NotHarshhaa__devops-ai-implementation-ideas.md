@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotHarshhaa/devops-ai-implementation-ideas 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 6 --> 12
-    line [7, 9, 10, 11, 11]
+    title "NotHarshhaa/devops-ai-implementation-ideas 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-07 7 → 2026-12-09 11（+4）
+2026-11-08 9 → 2026-12-10 11（+2）
 
 
 ---

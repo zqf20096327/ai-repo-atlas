@@ -1,6 +1,6 @@
 # aircrushin/promptMinder
 
-⭐ 117 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/aircrushin/promptMinder) · [官网](https://prompt-minder.com) · 个人维护 · 中文 README
+⭐ 117 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/aircrushin/promptMinder) · [官网](https://prompt-minder.com) · 个人维护 · 中文 README
 
 **面向团队的提示词版本管理与协作平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aircrushin/promptMinder 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-02", "2026-12-10"]
     y-axis "stars" 116 --> 119
     line [117, 118, 117, 117]
 ```
 
-2026-11-10 117 → 2026-12-09 117（+0）
+2026-11-11 117 → 2026-12-10 117（+0）
 
 
 ---

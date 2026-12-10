@@ -1,6 +1,6 @@
 # open201miles/skills
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open201miles/skills) · [官网](https://github.com/ellmos-ai/skills#readme) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/open201miles/skills) · [官网](https://github.com/ellmos-ai/skills#readme) · 组织维护
 
 **面向 agent 运行时的可移植 SKILL.md 技能库与目录**
 
@@ -46,12 +46,12 @@ open201miles 生态的可复用技能目录，收录 142 个公开技能（另�
 ```mermaid
 xychart-beta
     title "open201miles/skills 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-09 10（+0）
+2026-12-07 10 → 2026-12-10 10（+0）
 
 
 ---

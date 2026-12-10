@@ -1,6 +1,6 @@
 # marcuspat/turbo-flow
 
-⭐ 186 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/marcuspat/turbo-flow) · [官网](https://www.turboflow.online/) · 个人维护
+⭐ 186 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/marcuspat/turbo-flow) · [官网](https://www.turboflow.online/) · 个人维护
 
 **给 AI 编码代理的跨模型审查门与治理规则包**
 
@@ -46,12 +46,12 @@ turbo-flow 是一个以 bash 依赖为唯一依赖的治理工具包 rig-lite，
 ```mermaid
 xychart-beta
     title "marcuspat/turbo-flow 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-07", "2026-12-10"]
     y-axis "stars" 183 --> 187
     line [185, 186, 185, 184, 185, 186, 186]
 ```
 
-2026-11-10 185 → 2026-12-09 186（+1）
+2026-11-11 185 → 2026-12-10 186（+1）
 
 
 ---

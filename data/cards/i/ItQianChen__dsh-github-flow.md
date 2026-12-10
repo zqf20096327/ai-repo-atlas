@@ -1,6 +1,6 @@
 # ItQianChen/dsh-github-flow
 
-⭐ 25 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ItQianChen/dsh-github-flow) · [官网](https://github.com/ItQianChen/dsh-github-flow/releases) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ItQianChen/dsh-github-flow) · [官网](https://github.com/ItQianChen/dsh-github-flow/releases) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness Agent 提供 GitHub 操作工具的插件**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ItQianChen/dsh-github-flow 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 18 --> 26
-    line [19, 21, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 18 --> 27
+    line [19, 21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-10 19 → 2026-12-09 25（+6）
+2026-11-11 19 → 2026-12-10 26（+7）
 
 
 ---

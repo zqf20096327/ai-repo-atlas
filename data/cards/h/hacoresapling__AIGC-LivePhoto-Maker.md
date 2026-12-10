@@ -1,6 +1,6 @@
 # hacoresapling/AIGC-LivePhoto-Maker
 
-⭐ 15 · Python · 推送 2026-03-22 · [GitHub](https://github.com/hacoresapling/AIGC-LivePhoto-Maker) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-22 · [GitHub](https://github.com/hacoresapling/AIGC-LivePhoto-Maker) · 个人维护 · 中文 README
 
 **面向普通用户的跨平台 Live/Motion Photo 生成器，可 AI 图生视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hacoresapling/AIGC-LivePhoto-Maker 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-30", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-30", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-10 12 → 2026-12-09 15（+3）
+2026-11-11 12 → 2026-12-10 16（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nuked88/ComfyUI-N-Nodes
 
-⭐ 240 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Nuked88/ComfyUI-N-Nodes) · 个人维护
+⭐ 241 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Nuked88/ComfyUI-N-Nodes) · 个人维护
 
 **ComfyUI 自定义节点套件：视频处理与图像描述生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nuked88/ComfyUI-N-Nodes 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 238 --> 241
-    line [239, 240, 240]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 238 --> 242
+    line [239, 240, 241]
 ```
 
-2026-11-10 239 → 2026-12-09 240（+1）
+2026-11-11 239 → 2026-12-10 241（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # appleboy/CodeGPT
 
-⭐ 1,503 · Go · MIT · 推送 2026-09-29 · [GitHub](https://github.com/appleboy/CodeGPT) · 个人维护 · 中文 README
+⭐ 1,504 · Go · MIT · 推送 2026-09-29 · [GitHub](https://github.com/appleboy/CodeGPT) · 个人维护 · 中文 README
 
 **为开发者用 AI 生成 git 提交信息与代码审查摘要的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "appleboy/CodeGPT 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-09"]
+    title "appleboy/CodeGPT 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-10"]
     y-axis "stars" 1501 --> 1507
-    line [1505, 1506, 1504, 1502, 1503, 1503]
+    line [1506, 1504, 1502, 1503, 1504]
 ```
 
-2026-11-10 1,505 → 2026-12-09 1,503（-2）
+2026-11-11 1,506 → 2026-12-10 1,504（-2）
 
 
 ---

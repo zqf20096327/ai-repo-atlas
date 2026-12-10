@@ -1,6 +1,6 @@
 # Izu117/Everyweeb
 
-⭐ 6 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护 · 中文 README
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护 · 中文 README
 
 **全本地漫画实时翻译工具：NVIDIA GPU 上读日中漫画**
 
@@ -40,6 +40,18 @@
 > L9: **100% Local Live Manga Translator for NVIDIA GTX & RTX GPUs** — read Japanese and Chinese manga directly in Chrome,
 > L44: - **100% Local & Private**: Every OCR, inpainting, and LLM step runs strictly on `127.0.0.1` (loopback-only). Zero 
 > L48: - **GTX & RTX Auto-Profiles**: Automatically detects your NVIDIA GPU architecture (`sm_61` Pascal through `sm_120` 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Izu117/Everyweeb 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-09 6 → 2026-12-10 9（+3）
 
 
 ---

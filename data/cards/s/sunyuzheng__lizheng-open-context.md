@@ -1,6 +1,6 @@
 # sunyuzheng/lizheng-open-context
 
-⭐ 178 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/sunyuzheng/lizheng-open-context) · [官网](https://www.superlinear.academy/community) · 个人维护 · 中文 README
+⭐ 179 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/sunyuzheng/lizheng-open-context) · [官网](https://www.superlinear.academy/community) · 个人维护 · 中文 README
 
 **「立正」公开资料的来源可溯知识库，供人与 AI 检索引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sunyuzheng/lizheng-open-context 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 168 --> 179
-    line [169, 171, 173, 174, 175, 177, 178, 178]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 168 --> 180
+    line [169, 171, 173, 174, 175, 177, 178, 179]
 ```
 
-2026-11-10 169 → 2026-12-09 178（+9）
+2026-11-11 169 → 2026-12-10 179（+10）
 
 
 ---

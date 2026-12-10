@@ -1,6 +1,6 @@
 # yandex-research/rtdl
 
-⭐ 1,168 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/yandex-research/rtdl) · 组织维护
+⭐ 1,169 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/yandex-research/rtdl) · 组织维护
 
 **表格数据深度学习的论文与软件包集合（Yandex Research）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yandex-research/rtdl 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 1167 --> 1171
-    line [1170, 1168, 1168]
+    line [1170, 1168, 1169]
 ```
 
-2026-11-10 1,170 → 2026-12-09 1,168（-2）
+2026-11-11 1,170 → 2026-12-10 1,169（-1）
 
 
 ---

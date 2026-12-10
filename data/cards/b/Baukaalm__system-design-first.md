@@ -1,6 +1,6 @@
 # Baukaalm/system-design-first
 
-⭐ 3 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Baukaalm/system-design-first) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Baukaalm/system-design-first) · 个人维护
 
 **让编码 Agent 在写代码前先做系统设计走查的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Baukaalm/system-design-first 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-14", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-14 3 → 2026-12-09 3（+0）
+2026-11-14 3 → 2026-12-10 4（+1）
 
 
 ---

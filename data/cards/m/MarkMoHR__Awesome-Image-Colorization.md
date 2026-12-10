@@ -1,6 +1,6 @@
 # MarkMoHR/Awesome-Image-Colorization
 
-⭐ 1,166 · 推送 2026-11-27 · [GitHub](https://github.com/MarkMoHR/Awesome-Image-Colorization) · 个人维护
+⭐ 1,166 · 推送 2026-12-10 · [GitHub](https://github.com/MarkMoHR/Awesome-Image-Colorization) · 个人维护
 
 **深度学习图像/视频上色论文与代码集合清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MarkMoHR/Awesome-Image-Colorization 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-07", "2026-12-10"]
     y-axis "stars" 1165 --> 1169
     line [1168, 1166, 1167, 1166, 1167, 1166, 1166]
 ```
 
-2026-11-10 1,168 → 2026-12-09 1,166（-2）
+2026-11-11 1,168 → 2026-12-10 1,166（-2）
 
 
 ---

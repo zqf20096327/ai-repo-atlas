@@ -1,6 +1,6 @@
 # NeuroDiag/PyNoetic-official
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/NeuroDiag/PyNoetic-official) · [官网](https://neurodiag.github.io/PyNoetic/) · 组织维护
+⭐ 35 · Python · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/NeuroDiag/PyNoetic-official) · [官网](https://neurodiag.github.io/PyNoetic/) · 组织维护
 
 **面向科研人员的 EEG 脑机接口无代码开发 Python 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeuroDiag/PyNoetic-official 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 35（+1）
 
 
 ---

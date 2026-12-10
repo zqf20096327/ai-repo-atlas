@@ -1,6 +1,6 @@
 # axisvela/praxo-core-cobol
 
-⭐ 3 · COBOL · MIT · 推送 2026-12-08 · [GitHub](https://github.com/axisvela/praxo-core-cobol) · [官网](https://axisvela.github.io/praxo-core/languages/cobol/) · 组织维护
+⭐ 3 · COBOL · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axisvela/praxo-core-cobol) · [官网](https://axisvela.github.io/praxo-core/languages/cobol/) · 组织维护
 
 **给需要在 COBOL 进程内跑 agent 循环的开发者提供嵌入式 agent 框架**
 
@@ -47,12 +47,12 @@ PRAXO-CORE 的 GnuCOBOL 原生实现，以 COBOL 语言实现进程内 agent 循
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-cobol 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-09 3（+0）
+2026-11-28 3 → 2026-12-10 3（+0）
 
 
 ---

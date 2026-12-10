@@ -1,6 +1,6 @@
 # jhd3197/Prompture
 
-⭐ 17 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
 
 **Python 库：从 LLM 提取经验证的 JSON 结构化输出，统一多提供商接口**
 
@@ -46,13 +46,13 @@ Prompture 是一个 API 优先的 Python 库，核心是把 LLM 响应转为按 
 
 ```mermaid
 xychart-beta
-    title "jhd3197/Prompture 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "jhd3197/Prompture 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

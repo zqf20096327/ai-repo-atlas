@@ -1,6 +1,6 @@
 # mert-kurttutan/torchview
 
-⭐ 1,094 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/mert-kurttutan/torchview) · [官网](https://mert-kurttutan.github.io/torchview/) · 个人维护
+⭐ 1,096 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/mert-kurttutan/torchview) · [官网](https://mert-kurttutan.github.io/torchview/) · 个人维护
 
 **将 PyTorch 模型可视化为计算图的 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mert-kurttutan/torchview 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 1089 --> 1095
-    line [1090, 1091, 1092, 1091, 1093, 1094, 1094]
+    title "mert-kurttutan/torchview 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 1090 --> 1097
+    line [1091, 1092, 1091, 1093, 1094, 1096]
 ```
 
-2026-11-10 1,090 → 2026-12-09 1,094（+4）
+2026-11-11 1,091 → 2026-12-10 1,096（+5）
 
 
 ---

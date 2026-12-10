@@ -1,6 +1,6 @@
 # Brekel/VisionCaptioner
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/Brekel/VisionCaptioner) · [官网](https://brekel.com) · 个人维护
+⭐ 120 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/Brekel/VisionCaptioner) · [官网](https://brekel.com) · 个人维护
 
 **本地桌面应用：批量为图像/视频数据集生成字幕与分割掩码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Brekel/VisionCaptioner 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 115 --> 120
-    line [116, 117, 118, 119, 119]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 115 --> 121
+    line [116, 117, 118, 119, 120]
 ```
 
-2026-11-10 116 → 2026-12-09 119（+3）
+2026-11-11 116 → 2026-12-10 120（+4）
 
 
 ---

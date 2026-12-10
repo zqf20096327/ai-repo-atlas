@@ -1,6 +1,6 @@
 # timbal-ai/timbal
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/timbal-ai/timbal) · [官网](https://timbal.ai) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/timbal-ai/timbal) · [官网](https://timbal.ai) · 组织维护
 
 **构建可靠 AI 应用的 Python Agent/Workflow 框架**
 
@@ -45,12 +45,12 @@ Timbal 是一个构建 AI 应用的 Python 框架，提供 Agents（自主推理
 ```mermaid
 xychart-beta
     title "timbal-ai/timbal 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-10 48 → 2026-12-09 49（+1）
+2026-11-11 48 → 2026-12-10 49（+1）
 
 
 ---

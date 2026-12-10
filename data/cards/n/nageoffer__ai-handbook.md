@@ -1,6 +1,6 @@
 # nageoffer/ai-handbook
 
-⭐ 191 · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/nageoffer/ai-handbook) · [官网](https://nageoffer.com/ai/) · 组织维护 · 中文 README
+⭐ 192 · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/nageoffer/ai-handbook) · [官网](https://nageoffer.com/ai/) · 组织维护 · 中文 README
 
 **程序员转型 AI 工程师的系统化知识手册与面试题库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nageoffer/ai-handbook 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 183 --> 192
-    line [184, 185, 186, 187, 188, 189, 190, 191]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 184 --> 193
+    line [185, 186, 187, 188, 189, 190, 191, 192]
 ```
 
-2026-11-10 184 → 2026-12-09 191（+7）
+2026-11-11 185 → 2026-12-10 192（+7）
 
 
 ---

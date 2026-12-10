@@ -1,6 +1,6 @@
 # AskRoundtable/expert-skills
 
-⭐ 55 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/AskRoundtable/expert-skills) · 组织维护 · 中文 README
+⭐ 56 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/AskRoundtable/expert-skills) · 组织维护 · 中文 README
 
 **给 Claude 类工具加载专家思维模型（Munger/Feynman 等）的技能模块集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AskRoundtable/expert-skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-11-10 55 → 2026-12-09 55（+0）
+2026-11-11 55 → 2026-12-10 56（+1）
 
 
 ---

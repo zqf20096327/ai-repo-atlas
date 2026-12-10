@@ -1,6 +1,6 @@
 # wufufu770/d2d
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/wufufu770/d2d) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/wufufu770/d2d) · 个人维护 · 中文 README
 
 **授权渗透测试的三环并行多 agent 框架（dsh 插件）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wufufu770/d2d 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 11 --> 19
-    line [12, 14, 15, 17, 18, 18]
+    title "wufufu770/d2d 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 17, 18, 19]
 ```
 
-2026-11-10 12 → 2026-12-09 18（+6）
+2026-11-11 14 → 2026-12-10 19（+5）
 
 
 ---

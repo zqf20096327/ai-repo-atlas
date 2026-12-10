@@ -1,6 +1,6 @@
 # fhiltscher/awesome-ai-coding-sandboxes
 
-⭐ 35 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
+⭐ 36 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
 
 **为运行 AI 编码代理代码的沙箱做安全分级策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fhiltscher/awesome-ai-coding-sandboxes 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 27 --> 36
-    line [28, 29, 31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 27 --> 37
+    line [28, 29, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-10 28 → 2026-12-09 35（+7）
+2026-11-11 28 → 2026-12-10 36（+8）
 
 
 ---

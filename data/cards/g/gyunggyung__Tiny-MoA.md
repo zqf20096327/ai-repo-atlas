@@ -1,6 +1,6 @@
 # gyunggyung/Tiny-MoA
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-02-07 · [GitHub](https://github.com/gyunggyung/Tiny-MoA) · 个人维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-02-07 · [GitHub](https://github.com/gyunggyung/Tiny-MoA) · 个人维护
 
 **CPU 上运行的多智能体系统：1.2B 主控 + 600M 推理 + 90M 工具调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gyunggyung/Tiny-MoA 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 39 --> 43
+    line [40, 42]
 ```
 
-2026-11-10 40 → 2026-12-09 40（+0）
+2026-11-11 40 → 2026-12-10 42（+2）
 
 
 ---

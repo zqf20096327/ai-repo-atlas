@@ -1,6 +1,6 @@
 # FMXExpress/CodeDroidAI
 
-⭐ 91 · Pascal · MIT · 推送 2026-03-11 · [GitHub](https://github.com/FMXExpress/CodeDroidAI) · [官网](https://www.fmxexpress.com/) · 个人维护
+⭐ 92 · Pascal · MIT · 推送 2026-03-11 · [GitHub](https://github.com/FMXExpress/CodeDroidAI) · [官网](https://www.fmxexpress.com/) · 个人维护
 
 **用 LLM 为 Delphi/C++Builder 生成代码与窗体的桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FMXExpress/CodeDroidAI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 90 --> 92
-    line [91, 91]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 90 --> 93
+    line [91, 92]
 ```
 
-2026-11-10 91 → 2026-12-09 91（+0）
+2026-11-11 91 → 2026-12-10 92（+1）
 
 
 ---

@@ -45,13 +45,13 @@ CNLLM 是面向开发者的 Python 工具包，为 DeepSeek、KIMI、豆包、�
 
 ```mermaid
 xychart-beta
-    title "kanchengw/cnllm 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "kanchengw/cnllm 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 158 --> 162
-    line [161, 159]
+    line [161, 159, 159]
 ```
 
-2026-11-10 161 → 2026-12-09 159（-2）
+2026-11-11 161 → 2026-12-10 159（-2）
 
 
 ---

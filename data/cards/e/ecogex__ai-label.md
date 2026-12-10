@@ -1,6 +1,6 @@
 # ecogex/ai-label
 
-⭐ 33 · HTML · 推送 2026-10-26 · [GitHub](https://github.com/ecogex/ai-label) · [官网](https://ai-label.org) · 个人维护
+⭐ 34 · HTML · 推送 2026-10-26 · [GitHub](https://github.com/ecogex/ai-label) · [官网](https://ai-label.org) · 个人维护
 
 **标注内容是否由 AI 生成的图形标签包**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ecogex/ai-label 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 34（+1）
 
 
 ---

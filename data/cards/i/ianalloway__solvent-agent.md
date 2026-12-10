@@ -1,6 +1,6 @@
 # ianalloway/solvent-agent
 
-⭐ 115 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
 **离线优先的 Python agent：模拟经营一个研究业务，亏损单自动拒接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ianalloway/solvent-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 113 --> 116
     line [114, 115, 115]
 ```
 
-2026-11-10 114 → 2026-12-09 115（+1）
+2026-11-11 114 → 2026-12-10 115（+1）
 
 
 ---

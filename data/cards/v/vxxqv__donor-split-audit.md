@@ -1,6 +1,6 @@
 # vxxqv/donor-split-audit
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vxxqv/donor-split-audit) · [官网](https://vxxqv.github.io/donor-split-audit/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vxxqv/donor-split-audit) · [官网](https://vxxqv.github.io/donor-split-audit/) · 个人维护
 
 **检查基准数据划分中供体泄漏的 CLI 审计工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vxxqv/donor-split-audit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-09 4（+1）
+2026-12-02 3 → 2026-12-10 4（+1）
 
 
 ---

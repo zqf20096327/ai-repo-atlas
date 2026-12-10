@@ -1,6 +1,6 @@
 # itallstartedwithaidea/agent-skills
 
-⭐ 46 · Shell · MIT · 推送 2026-04-12 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护 · 中文 README
+⭐ 47 · Shell · MIT · 推送 2026-04-12 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护 · 中文 README
 
 **面向 Google Ads 管理的 AI agent 技能库（73 个 SKILL.md）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-10 44 → 2026-12-09 46（+2）
+2026-11-11 44 → 2026-12-10 47（+3）
 
 
 ---

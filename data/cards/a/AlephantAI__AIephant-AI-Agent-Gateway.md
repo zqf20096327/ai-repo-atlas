@@ -1,6 +1,6 @@
 # AlephantAI/AIephant-AI-Agent-Gateway
 
-⭐ 119 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AlephantAI/AIephant-AI-Agent-Gateway) · [官网](https://openany.si) · 组织维护 · 中文 README
+⭐ 120 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AlephantAI/AIephant-AI-Agent-Gateway) · [官网](https://openany.si) · 组织维护 · 中文 README
 
 **为 AI 应用提供统一 OpenAI 兼容接口的自托管 LLM 网关**
 
@@ -45,12 +45,12 @@ Rust 编写的 OpenAI 兼容 AI 网关，覆盖 50+ 提供商、320+ 模型与�
 ```mermaid
 xychart-beta
     title "AlephantAI/AIephant-AI-Agent-Gateway 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 117 --> 120
-    line [118, 119, 119]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 117 --> 121
+    line [118, 119, 120]
 ```
 
-2026-11-10 118 → 2026-12-09 119（+1）
+2026-11-11 118 → 2026-12-10 120（+2）
 
 
 ---

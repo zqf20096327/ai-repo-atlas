@@ -1,6 +1,6 @@
 # awesomic/awesomic
 
-⭐ 113 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awesomic/awesomic) · [官网](https://awesomic.com) · 组织维护
+⭐ 114 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awesomic/awesomic) · [官网](https://awesomic.com) · 组织维护
 
 **团队自托管的 AI 工作区：把简报变成页面/应用/视频等交付物**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "awesomic/awesomic 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 75 --> 116
-    line [78, 103, 111, 112, 113, 113]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 75 --> 117
+    line [78, 103, 111, 112, 113, 114]
 ```
 
-2026-12-03 78 → 2026-12-09 113（+35）
+2026-12-03 78 → 2026-12-10 114（+36）
 
 
 ---

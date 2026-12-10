@@ -1,6 +1,6 @@
 # MarcoNasi/TRAE-Agents
 
-⭐ 147 · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/MarcoNasi/TRAE-Agents) · 个人维护 · 中文 README
+⭐ 148 · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/MarcoNasi/TRAE-Agents) · 个人维护 · 中文 README
 
 **TRAE IDE 专用专家 Agent 提示词合集（已停止维护）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarcoNasi/TRAE-Agents 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 146 --> 149
-    line [148, 147, 147]
+    line [148, 147, 148]
 ```
 
-2026-11-10 148 → 2026-12-09 147（-1）
+2026-11-11 148 → 2026-12-10 148（+0）
 
 
 ---

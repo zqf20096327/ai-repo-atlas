@@ -1,6 +1,6 @@
 # bzdvdn/speckeep
 
-⭐ 43 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
+⭐ 42 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
 **为 AI 编码 agent 提供 Proof Cards 任务化工作流的 CLI**
 
@@ -47,12 +47,12 @@ Go 编写的 CLI 工具，以「Proof Cards」方式管理编码 agent 的任务
 ```mermaid
 xychart-beta
     title "bzdvdn/speckeep 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 39 --> 44
-    line [40, 42, 43, 43]
+    line [40, 42, 43, 42]
 ```
 
-2026-12-03 40 → 2026-12-09 43（+3）
+2026-12-03 40 → 2026-12-10 42（+2）
 
 
 ---

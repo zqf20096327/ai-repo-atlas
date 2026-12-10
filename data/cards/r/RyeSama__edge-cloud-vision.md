@@ -1,6 +1,6 @@
 # RyeSama/edge-cloud-vision
 
-⭐ 19 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/RyeSama/edge-cloud-vision) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/RyeSama/edge-cloud-vision) · 个人维护 · 中文 README
 
 **边缘-云端视觉参考项目：端侧 TFLite 判断+云端 LLM 兜底**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RyeSama/edge-cloud-vision 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "StableLlama/ComfyUI-basic_data_handling 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    title "StableLlama/ComfyUI-basic_data_handling 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 50 --> 53
+    line [51, 52, 52]
 ```
 
-2026-11-10 50 → 2026-12-09 52（+2）
+2026-11-11 51 → 2026-12-10 52（+1）
 
 
 ---

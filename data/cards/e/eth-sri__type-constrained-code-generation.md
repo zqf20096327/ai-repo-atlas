@@ -1,6 +1,6 @@
 # eth-sri/type-constrained-code-generation
 
-⭐ 108 · Python · MIT · 推送 2026-03-11 · [GitHub](https://github.com/eth-sri/type-constrained-code-generation) · [官网](https://pldi25.sigplan.org/details/pldi-2025-papers/25/Type-Constrained-Code-Generation-with-Language-Models) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-03-11 · [GitHub](https://github.com/eth-sri/type-constrained-code-generation) · [官网](https://pldi25.sigplan.org/details/pldi-2025-papers/25/Type-Constrained-Code-Generation-with-Language-Models) · 组织维护
 
 **类型约束 LLM 代码生成：约束采样只产出类型安全的 TypeScript 程序**
 
@@ -46,12 +46,12 @@ PLDI 2025 论文 Type-Constrained Code Generation with Language Models 的复现
 ```mermaid
 xychart-beta
     title "eth-sri/type-constrained-code-generation 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 105 --> 109
-    line [106, 107, 108, 108]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 105 --> 110
+    line [106, 107, 108, 109]
 ```
 
-2026-11-10 106 → 2026-12-09 108（+2）
+2026-11-11 106 → 2026-12-10 109（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 87 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 144 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini 网页端接入为本地 Coding Agent 或 Claude Code 等宿主的子代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DicSeek/gemlatch 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 6 --> 94
-    line [13, 26, 42, 49, 59, 74, 87]
+    title "DicSeek/gemlatch 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 157
+    line [13, 26, 42, 49, 59, 74, 87, 144]
 ```
 
-2026-12-02 13 → 2026-12-09 87（+74）
+2026-12-02 13 → 2026-12-10 144（+131）
 
 
 ---

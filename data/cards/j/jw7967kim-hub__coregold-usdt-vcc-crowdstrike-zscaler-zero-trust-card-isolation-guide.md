@@ -1,6 +1,6 @@
 # jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide
 
-⭐ 121 · 推送 2026-11-24 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 120 · 推送 2026-11-24 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海运营团队的 CoreGold 虚拟卡开卡与多账号隔离教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 131
-    line [20, 34, 48, 65, 81, 107, 109, 116, 121]
+    line [20, 34, 48, 65, 81, 107, 109, 116, 121, 120]
 ```
 
-2026-11-26 20 → 2026-12-09 121（+101）
+2026-11-26 20 → 2026-12-10 120（+100）
 
 
 ---

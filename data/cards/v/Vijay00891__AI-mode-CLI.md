@@ -1,6 +1,6 @@
 # Vijay00891/AI-mode-CLI
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Vijay00891/AI-mode-CLI) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vijay00891/AI-mode-CLI) · 个人维护
 
 **捕获 Google AI Mode 回答并在本地 CLI/聊天界面中使用的桥接工具**
 
@@ -39,6 +39,18 @@
 
 > L3: Personal AI Mode capture: Google AI Mode answers are captured by a dedicated
 > L46: npm install -g aimode-cli
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vijay00891/AI-mode-CLI 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

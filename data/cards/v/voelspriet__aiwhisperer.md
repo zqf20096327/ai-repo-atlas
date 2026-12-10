@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "voelspriet/aiwhisperer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    title "voelspriet/aiwhisperer 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-10 57 → 2026-12-09 58（+1）
+2026-11-11 58 → 2026-12-10 58（+0）
 
 
 ---

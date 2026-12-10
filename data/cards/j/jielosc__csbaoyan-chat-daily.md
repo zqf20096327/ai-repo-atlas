@@ -1,6 +1,6 @@
 # jielosc/csbaoyan-chat-daily
 
-⭐ 84 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/jielosc/csbaoyan-chat-daily) · [官网](https://csbaoyan.icelon.top) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/jielosc/csbaoyan-chat-daily) · [官网](https://csbaoyan.icelon.top) · 个人维护 · 中文 README
 
 **CS 保研群聊 AI 日报生成工具：ChatLab 记录转结构化 Markdown 日报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jielosc/csbaoyan-chat-daily 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-06", "2026-12-10"]
     y-axis "stars" 81 --> 85
-    line [82, 83, 84, 84]
+    line [82, 83, 84, 83]
 ```
 
-2026-11-10 82 → 2026-12-09 84（+2）
+2026-11-11 82 → 2026-12-10 83（+1）
 
 
 ---

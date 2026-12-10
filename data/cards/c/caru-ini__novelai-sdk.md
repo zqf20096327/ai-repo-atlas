@@ -1,6 +1,6 @@
 # caru-ini/novelai-sdk
 
-⭐ 46 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/caru-ini/novelai-sdk) · [官网](https://caru-ini.github.io/novelai-sdk/) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/caru-ini/novelai-sdk) · [官网](https://caru-ini.github.io/novelai-sdk/) · 个人维护 · 中文 README
 
 **给 Python 开发者的 NovelAI 图像生成 API SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caru-ini/novelai-sdk 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-10 46 → 2026-12-09 46（+0）
+2026-11-11 46 → 2026-12-10 47（+1）
 
 
 ---

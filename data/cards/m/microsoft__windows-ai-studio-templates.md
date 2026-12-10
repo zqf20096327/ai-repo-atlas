@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/windows-ai-studio-templates 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-08 54 → 2026-12-09 54（+0）
+2026-11-11 54 → 2026-12-10 54（+0）
 
 
 ---

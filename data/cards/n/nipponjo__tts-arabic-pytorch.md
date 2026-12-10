@@ -1,6 +1,6 @@
 # nipponjo/tts-arabic-pytorch
 
-⭐ 147 · Jupyter Notebook · 推送 2025-12-13 · [GitHub](https://github.com/nipponjo/tts-arabic-pytorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阿拉伯语 TTS 模型库：Tacotron2/FastPitch 文本转语音**
 

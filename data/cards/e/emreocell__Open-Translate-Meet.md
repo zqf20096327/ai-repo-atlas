@@ -1,6 +1,6 @@
 # emreocell/Open-Translate-Meet
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
 
 **自托管视频会议应用，可选实时语音翻译与字幕**
 
@@ -40,6 +40,18 @@
 > L13: **Open Translate Meet** is a self-hosted video meeting application with optional real-time speech translation. It i
 > L23: - **Speech translation (optional):** Gemini Live translation, in-meeting speaking/listening language changes, recon
 > L84: No model is selected silently. Model IDs, supported languages, quota and availability change, so choose a model sup
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emreocell/Open-Translate-Meet 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

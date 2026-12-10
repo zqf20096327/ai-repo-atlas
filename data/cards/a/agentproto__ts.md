@@ -1,6 +1,6 @@
 # agentproto/ts
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/agentproto/ts) · [官网](https://agentproto.sh) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agentproto/ts) · [官网](https://agentproto.sh) · 组织维护
 
 **TypeScript 编码 agent 运行时：后台托管会话并做门禁检查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentproto/ts 星数(近 3 点)"
-    x-axis ["2026-10-23", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-10-24", "2026-11-28", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-23 10 → 2026-12-09 11（+1）
+2026-10-24 10 → 2026-12-10 11（+1）
 
 
 ---

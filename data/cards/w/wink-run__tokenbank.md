@@ -1,6 +1,6 @@
 # wink-run/tokenbank
 
-⭐ 111 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 个人维护 · 中文 README
+⭐ 111 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 个人维护 · 中文 README
 
 **本地 LLM 网关：统一接入 AI 应用与 agent，记账、路由并共享闲置额度**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wink-run/tokenbank 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 108 --> 113
     line [110, 111, 110, 109, 110, 111, 112, 111, 111]
 ```
 
-2026-11-10 110 → 2026-12-09 111（+1）
+2026-11-11 110 → 2026-12-10 111（+1）
 
 
 ---

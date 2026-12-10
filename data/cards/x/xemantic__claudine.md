@@ -1,6 +1,6 @@
 # xemantic/claudine
 
-⭐ 180 · Kotlin · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/xemantic/claudine) · 组织维护
+⭐ 181 · Kotlin · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/xemantic/claudine) · 组织维护
 
 **基于 Claude API 的自主 CLI AI 代理，用于学习 harness 工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xemantic/claudine 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 178 --> 181
-    line [179, 180, 180]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 178 --> 182
+    line [179, 180, 181]
 ```
 
-2026-11-10 179 → 2026-12-09 180（+1）
+2026-11-11 179 → 2026-12-10 181（+2）
 
 
 ---

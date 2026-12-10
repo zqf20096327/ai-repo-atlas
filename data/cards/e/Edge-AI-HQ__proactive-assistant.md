@@ -1,6 +1,6 @@
 # Edge-AI-HQ/proactive-assistant
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Edge-AI-HQ/proactive-assistant) · [官网](https://proactive-ai-web-prod.fly.dev/) · 组织维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Edge-AI-HQ/proactive-assistant) · [官网](https://proactive-ai-web-prod.fly.dev/) · 组织维护 · 中文 README
 
 **面向个人的主动式 AI 助手：后台构建记忆并主动推送建议卡片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Edge-AI-HQ/proactive-assistant 星数(近 12 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1 --> 91
-    line [8, 11, 14, 23, 33, 48, 63, 68, 77, 82, 83, 84]
+    title "Edge-AI-HQ/proactive-assistant 星数(近 13 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 92
+    line [8, 11, 14, 23, 33, 48, 63, 68, 77, 82, 83, 84, 85]
 ```
 
-2026-11-19 8 → 2026-12-09 84（+76）
+2026-11-19 8 → 2026-12-10 85（+77）
 
 
 ---

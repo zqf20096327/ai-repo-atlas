@@ -1,6 +1,6 @@
 # steipete/speaking
 
-⭐ 240 · MIT · 推送 2026-10-02 · [GitHub](https://github.com/steipete/speaking) · [官网](https://steipete.me) · 个人维护
+⭐ 239 · MIT · 推送 2026-10-02 · [GitHub](https://github.com/steipete/speaking) · [官网](https://steipete.me) · 个人维护
 
 **Peter Steinberger 的演讲日程与个人资料页（会议清单+Bio）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "steipete/speaking 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 238 --> 241
-    line [239, 240, 240]
+    line [239, 240, 239]
 ```
 
-2026-11-10 239 → 2026-12-09 240（+1）
+2026-11-11 239 → 2026-12-10 239（+0）
 
 
 ---

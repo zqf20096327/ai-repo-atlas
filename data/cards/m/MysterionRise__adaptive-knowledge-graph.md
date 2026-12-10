@@ -1,6 +1,6 @@
 # MysterionRise/adaptive-knowledge-graph
 
-⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MysterionRise/adaptive-knowledge-graph) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MysterionRise/adaptive-knowledge-graph) · 个人维护
 
 **本地优先的知识图谱 AI 导师：面向开放教材的带引用问答与自适应测验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MysterionRise/adaptive-knowledge-graph 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 19 --> 26
-    line [20, 21, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 19 --> 27
+    line [20, 21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-10 20 → 2026-12-09 25（+5）
+2026-11-11 20 → 2026-12-10 26（+6）
 
 
 ---

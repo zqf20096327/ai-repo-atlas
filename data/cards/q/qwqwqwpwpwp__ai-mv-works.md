@@ -1,6 +1,6 @@
 # qwqwqwpwpwp/ai-mv-works
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/qwqwqwpwpwp/ai-mv-works) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/qwqwqwpwpwp/ai-mv-works) · 个人维护 · 中文 README
 
 **AI 生成静帧合成二次元 MV 的作品集与工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qwqwqwpwpwp/ai-mv-works 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-09 3（+0）
+2026-12-04 3 → 2026-12-10 3（+0）
 
 
 ---

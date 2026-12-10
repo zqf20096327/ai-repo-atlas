@@ -1,6 +1,6 @@
 # RhinoDevel/poldi
 
-⭐ 4 · C# · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/RhinoDevel/poldi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **消费级硬件上运行的私有离线语音 AI 助手**
 
@@ -11,7 +11,7 @@ Poldi 是部署在自有硬件上的本地 AI 助手，通过语音（免手持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

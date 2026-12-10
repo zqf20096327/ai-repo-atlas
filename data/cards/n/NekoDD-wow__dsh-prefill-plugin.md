@@ -1,6 +1,6 @@
 # NekoDD-wow/dsh-prefill-plugin
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NekoDD-wow/dsh-prefill-plugin) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH Web 端预填装插件：管理系统提示、开场对话与每轮注入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

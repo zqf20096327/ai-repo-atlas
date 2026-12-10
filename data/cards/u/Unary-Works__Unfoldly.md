@@ -41,6 +41,18 @@
 > L96: - **Search by memory**: find files by what you remember, not just filenames or exact keywords.
 > L100: - **Run locally**: the whole search workflow is designed to run on your machine.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Unary-Works/Unfoldly 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `c644cd5f9f17` · [字段定义](../../DATASET.md)*

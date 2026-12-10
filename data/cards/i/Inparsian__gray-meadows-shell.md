@@ -1,6 +1,6 @@
 # Inparsian/gray-meadows-shell
 
-⭐ 21 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Inparsian/gray-meadows-shell) · [官网](https://gray-meadows.inpr.sn) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Inparsian/gray-meadows-shell) · [官网](https://gray-meadows.inpr.sn) · 个人维护
 
 **Hyprland 桌面 shell：含 AI 助手的 gtk4 栏/侧栏/启动器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Inparsian/gray-meadows-shell 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 20（-1）
 
 
 ---

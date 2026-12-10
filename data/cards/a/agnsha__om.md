@@ -1,6 +1,6 @@
 # agnsha/om
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/agnsha/om) · [官网](https://om-lang.pages.dev) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agnsha/om) · [官网](https://om-lang.pages.dev) · 个人维护
 
 **为 AI agent 编写代码而设计的系统级编程语言与编译器**
 
@@ -45,12 +45,12 @@ Om 是一门编译为原生代码的系统编程语言，无垃圾回收、无�
 ```mermaid
 xychart-beta
     title "agnsha/om 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-09 3（+0）
+2026-11-30 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -41,6 +41,18 @@ Tensor Trust 网页游戏的源代码与数据清洗流水线：玩家在游戏�
 > L5: This is the source code for the Tensor Trust web game and data cleaning pipeline. See the paper website for more det
 > L38: Django handles database management with `Models`, which we define in `src/promptgame/gameui/models.py`. Whenever
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HumanCompatibleAI/tensor-trust 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
+```
+
+2026-12-09 85 → 2026-12-10 85（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `03f7494294d0` · [字段定义](../../DATASET.md)*

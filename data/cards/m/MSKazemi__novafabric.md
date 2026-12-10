@@ -1,6 +1,6 @@
 # MSKazemi/novafabric
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
 
 **给 AI agent 运行做录制回放与证据存证的 CLI 基础设施**
 
@@ -47,12 +47,12 @@ NovaFabric 是自托管的开源工具，把每次 agent 执行录制为一个�
 ```mermaid
 xychart-beta
     title "MSKazemi/novafabric 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 10（+0）
 
 
 ---

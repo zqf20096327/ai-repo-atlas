@@ -1,6 +1,6 @@
 # reza-gholizade/k8s-mcp-server
 
-⭐ 191 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/reza-gholizade/k8s-mcp-server) · 个人维护
+⭐ 191 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/reza-gholizade/k8s-mcp-server) · 个人维护
 
 **供 AI agent 管理 Kubernetes 集群的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "reza-gholizade/k8s-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-12-10"]
     y-axis "stars" 188 --> 192
     line [189, 190, 191, 191]
 ```
 
-2026-11-10 189 → 2026-12-09 191（+2）
+2026-11-11 189 → 2026-12-10 191（+2）
 
 
 ---

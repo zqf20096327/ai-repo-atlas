@@ -41,6 +41,18 @@
 > L56: 1. **Audio Feature Extraction**: Wav2Vec2 transformer model (`facebook/wav2vec2-base-960h`)
 > L58: 3. **Transcription**: AssemblyAI API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ninadnaik10/speaksure 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-09 23 → 2026-12-10 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `351aae343f2d` · [字段定义](../../DATASET.md)*

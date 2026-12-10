@@ -1,6 +1,6 @@
 # flachesis/gemini-rust
 
-⭐ 79 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/flachesis/gemini-rust) · [官网](https://crates.io/crates/gemini-rust) · 个人维护
+⭐ 80 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/flachesis/gemini-rust) · [官网](https://crates.io/crates/gemini-rust) · 个人维护
 
 **面向 Rust 开发者的 Google Gemini API 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flachesis/gemini-rust 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-10 79 → 2026-12-09 79（+0）
+2026-11-11 79 → 2026-12-10 80（+1）
 
 
 ---

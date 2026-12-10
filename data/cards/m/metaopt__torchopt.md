@@ -1,6 +1,6 @@
 # metaopt/torchopt
 
-⭐ 639 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/metaopt/torchopt) · [官网](https://torchopt.readthedocs.io) · 组织维护
+⭐ 640 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/metaopt/torchopt) · [官网](https://torchopt.readthedocs.io) · 组织维护
 
 **基于 PyTorch 的可微分优化库，用于双层优化与元学习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metaopt/torchopt 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 638 --> 640
-    line [639, 639]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 638 --> 641
+    line [639, 640]
 ```
 
-2026-11-10 639 → 2026-12-09 639（+0）
+2026-11-11 639 → 2026-12-10 640（+1）
 
 
 ---

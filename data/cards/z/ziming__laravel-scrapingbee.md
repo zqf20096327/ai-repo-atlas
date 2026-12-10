@@ -1,6 +1,6 @@
 # ziming/laravel-scrapingbee
 
-⭐ 43 · PHP · MIT · 推送 2026-09-17 · [GitHub](https://github.com/ziming/laravel-scrapingbee) · [官网](https://www.scrapingbee.com/?fpr=php-laravel) · 个人维护
+⭐ 42 · PHP · MIT · 推送 2026-09-17 · [GitHub](https://github.com/ziming/laravel-scrapingbee) · [官网](https://www.scrapingbee.com/?fpr=php-laravel) · 个人维护
 
 **Laravel 的 ScrapingBee 网页抓取 API 封装库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ziming/laravel-scrapingbee 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 41 --> 44
+    line [43, 42]
 ```
 
-2026-11-10 43 → 2026-12-09 43（+0）
+2026-11-11 43 → 2026-12-10 42（-1）
 
 
 ---

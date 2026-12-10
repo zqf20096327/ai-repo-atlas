@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 194 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 204 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
 **本地 LLM 推理引擎：单张 RTX 跑 Qwen/Gemma 模型并供工具接入**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yasakani-dev/yasakani 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 164 --> 196
-    line [166, 180, 183, 194]
+    title "yasakani-dev/yasakani 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 163 --> 207
+    line [166, 180, 183, 194, 204]
 ```
 
-2026-12-05 166 → 2026-12-09 194（+28）
+2026-12-05 166 → 2026-12-10 204（+38）
 
 
 ---

@@ -1,6 +1,6 @@
 # MLGroupJLU/LLM-eval-survey
 
-⭐ 1,619 · 推送 2026-12-07 · [GitHub](https://github.com/MLGroupJLU/LLM-eval-survey) · [官网](https://arxiv.org/abs/2307.03109) · 组织维护 · 中文 README
+⭐ 1,619 · 推送 2026-12-08 · [GitHub](https://github.com/MLGroupJLU/LLM-eval-survey) · [官网](https://arxiv.org/abs/2307.03109) · 组织维护 · 中文 README
 
 **面向研究者的 LLM 评测论文与资源汇编清单**
 
@@ -46,12 +46,12 @@ survey 论文《A Survey on Evaluation of Large Language Models》的官方配�
 ```mermaid
 xychart-beta
     title "MLGroupJLU/LLM-eval-survey 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10"]
     y-axis "stars" 1614 --> 1620
     line [1615, 1616, 1615, 1616, 1617, 1618, 1619, 1619]
 ```
 
-2026-11-10 1,615 → 2026-12-09 1,619（+4）
+2026-11-11 1,615 → 2026-12-10 1,619（+4）
 
 
 ---

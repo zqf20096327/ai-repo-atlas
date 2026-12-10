@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FaureGalliard/vocal-teleprompter 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "FaureGalliard/vocal-teleprompter 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-11-10 7 → 2026-12-09 8（+1）
+2026-11-11 7 → 2026-12-10 8（+1）
 
 
 ---

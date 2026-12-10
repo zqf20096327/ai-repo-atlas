@@ -1,6 +1,6 @@
 # gongminmin/AIHoloImager
 
-⭐ 197 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gongminmin/AIHoloImager) · 个人维护
+⭐ 198 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gongminmin/AIHoloImager) · 个人维护
 
 **从少量照片或视频生成 3D 网格的重建工具（Windows）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "gongminmin/AIHoloImager 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 195 --> 198
-    line [196, 197, 197]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 195 --> 199
+    line [196, 197, 198]
 ```
 
-2026-11-10 196 → 2026-12-09 197（+1）
+2026-11-11 196 → 2026-12-10 198（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jlt-commons/lev
 
-⭐ 32 · Clojure · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jlt-commons/lev) · 组织维护
+⭐ 32 · Clojure · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jlt-commons/lev) · 组织维护
 
 **System 1 决策引擎：对状态回答带校准概率的类型化问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jlt-commons/lev 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-12-10"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-10 30 → 2026-12-09 32（+2）
+2026-11-11 30 → 2026-12-10 32（+2）
 
 
 ---

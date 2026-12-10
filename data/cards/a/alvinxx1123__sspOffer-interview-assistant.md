@@ -1,6 +1,6 @@
 # alvinxx1123/sspOffer-interview-assistant
 
-⭐ 105 · Java · MIT · 推送 2026-08-26 · [GitHub](https://github.com/alvinxx1123/sspOffer-interview-assistant) · 个人维护 · 中文 README
+⭐ 106 · Java · MIT · 推送 2026-08-26 · [GitHub](https://github.com/alvinxx1123/sspOffer-interview-assistant) · 个人维护 · 中文 README
 
 **互联网面试准备一站式平台：AI 面试模拟与面经整合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvinxx1123/sspOffer-interview-assistant 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 103 --> 107
+    line [104, 105, 106]
 ```
 
-2026-11-10 104 → 2026-12-09 105（+1）
+2026-11-11 104 → 2026-12-10 106（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kraayenjon/awesome-jev
 
-⭐ 209 · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/kraayenjon/awesome-jev) · [官网](https://madewithjev.com) · 组织维护
+⭐ 210 · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/kraayenjon/awesome-jev) · [官网](https://madewithjev.com) · 组织维护
 
 **Jev（TypeSafe AI System One 模型）用例与资源策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kraayenjon/awesome-jev 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 205 --> 210
-    line [206, 207, 208, 209, 209]
+    title "kraayenjon/awesome-jev 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 206 --> 211
+    line [207, 208, 209, 210]
 ```
 
-2026-11-10 206 → 2026-12-09 209（+3）
+2026-11-11 207 → 2026-12-10 210（+3）
 
 
 ---

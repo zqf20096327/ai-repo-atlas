@@ -1,6 +1,6 @@
 # shisa-ai/shisad
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/shisa-ai/shisad) · [官网](https://shisa.ai/) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/shisa-ai/shisad) · [官网](https://shisa.ai/) · 组织维护
 
 **安全优先的 AI agent 守护进程：模型提议动作，运行时裁决执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shisa-ai/shisad 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

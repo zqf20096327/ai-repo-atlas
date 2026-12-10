@@ -1,6 +1,6 @@
 # adeyanjufuhad/sowo
 
-⭐ 3 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/adeyanjufuhad/sowo) · [官网](https://web-one-mu-94.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **尼日利亚 WhatsApp 卖家的 AI 销售助手：自动回复与议价**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

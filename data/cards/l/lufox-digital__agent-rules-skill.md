@@ -1,6 +1,6 @@
 # lufox-digital/agent-rules-skill
 
-⭐ 94 · Shell · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
+⭐ 94 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
 
 **为开发者生成符合 agents.md 规范的 AGENTS.md 文件的 Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/agent-rules-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-12-05 94 → 2026-12-09 94（+0）
+2026-12-05 94 → 2026-12-10 94（+0）
 
 
 ---

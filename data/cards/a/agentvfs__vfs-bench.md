@@ -1,6 +1,6 @@
 # agentvfs/vfs-bench
 
-⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
 
 **评测 MCP 与虚拟文件系统两种 agent 接口的对比基准**
 
@@ -46,12 +46,12 @@ VFS-Bench 是'一任务、双接口'的评测框架：每项任务分别通过�
 ```mermaid
 xychart-beta
     title "agentvfs/vfs-bench 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-23", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 16 --> 22
-    line [18, 17, 18, 21, 21]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 16 --> 25
+    line [18, 17, 18, 21, 24]
 ```
 
-2026-11-10 18 → 2026-12-09 21（+3）
+2026-11-11 18 → 2026-12-10 24（+6）
 
 
 ---

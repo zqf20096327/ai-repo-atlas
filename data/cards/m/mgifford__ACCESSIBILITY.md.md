@@ -1,6 +1,6 @@
 # mgifford/ACCESSIBILITY.md
 
-⭐ 86 · CSS · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
+⭐ 87 · CSS · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
 
 **为项目提供可被 AI 编码代理读取的无障碍声明模板与治理框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mgifford/ACCESSIBILITY.md 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 81 --> 87
-    line [82, 83, 84, 86, 86]
+    title "mgifford/ACCESSIBILITY.md 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 82 --> 88
+    line [83, 84, 86, 87]
 ```
 
-2026-11-10 82 → 2026-12-09 86（+4）
+2026-11-11 83 → 2026-12-10 87（+4）
 
 
 ---

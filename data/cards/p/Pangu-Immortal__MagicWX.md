@@ -1,6 +1,6 @@
 # Pangu-Immortal/MagicWX
 
-⭐ 868 · Kotlin · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/Pangu-Immortal/MagicWX) · 个人维护 · 中文 README
+⭐ 869 · Kotlin · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/Pangu-Immortal/MagicWX) · 个人维护 · 中文 README
 
 **安卓端本地 LLM 与生图原型应用：离线聊天+文生图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pangu-Immortal/MagicWX 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 862 --> 869
-    line [863, 864, 866, 867, 868]
+    title "Pangu-Immortal/MagicWX 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 862 --> 870
+    line [863, 864, 866, 867, 868, 869]
 ```
 
-2026-11-10 863 → 2026-12-09 868（+5）
+2026-11-11 863 → 2026-12-10 869（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # alibaba-damo-academy/MedEvalKit
 
-⭐ 272 · Python · 推送 2026-02-24 · [GitHub](https://github.com/alibaba-damo-academy/MedEvalKit) · [官网](https://alibaba-damo-academy.github.io/lingshu/) · 组织维护 · 中文 README
+⭐ 273 · Python · 推送 2026-02-24 · [GitHub](https://github.com/alibaba-damo-academy/MedEvalKit) · [官网](https://alibaba-damo-academy.github.io/lingshu/) · 组织维护 · 中文 README
 
 **面向医疗大模型（LMM/LLM）的统一评测框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alibaba-damo-academy/MedEvalKit 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 266 --> 273
-    line [267, 268, 269, 270, 271, 272]
+    title "alibaba-damo-academy/MedEvalKit 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 266 --> 274
+    line [267, 268, 269, 270, 271, 272, 273]
 ```
 
-2026-11-10 267 → 2026-12-09 272（+5）
+2026-11-11 267 → 2026-12-10 273（+6）
 
 
 ---

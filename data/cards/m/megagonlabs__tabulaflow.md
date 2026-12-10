@@ -46,13 +46,13 @@ TabulaFlow 提供一个开源数据代理应用与 Python 库：用户用自然�
 
 ```mermaid
 xychart-beta
-    title "megagonlabs/tabulaflow 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 7 --> 12
-    line [8, 10, 11, 11]
+    title "megagonlabs/tabulaflow 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-08 8 → 2026-12-09 11（+3）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

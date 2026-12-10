@@ -1,6 +1,6 @@
 # magicrulerr-art/Nazarick-agent
 
-⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/magicrulerr-art/Nazarick-agent) · [官网](https://github.com/magicrulerr-art/Nazarick-agent/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **全离线 Android AI agent：本地 LLM 加工具调用与 NPU 生图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

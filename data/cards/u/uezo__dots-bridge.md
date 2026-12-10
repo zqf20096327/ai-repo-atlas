@@ -1,6 +1,6 @@
 # uezo/dots-bridge
 
-⭐ 12 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/uezo/dots-bridge) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/uezo/dots-bridge) · 个人维护
 
 **把 OpenAI dots 接入自己应用的 Python 桥接器，提供 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uezo/dots-bridge 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 13
-    line [5, 7, 8, 9, 10, 11, 12]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 14
+    line [7, 8, 9, 10, 11, 12, 13]
 ```
 
-2026-11-10 5 → 2026-12-09 12（+7）
+2026-11-11 7 → 2026-12-10 13（+6）
 
 
 ---

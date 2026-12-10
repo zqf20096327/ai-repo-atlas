@@ -45,13 +45,13 @@ FreeAIr 是 Visual Studio 2022/2026 的扩展，通过 OpenAI 兼容 API 或 Ant
 
 ```mermaid
 xychart-beta
-    title "lsoft/FreeAIr 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "lsoft/FreeAIr 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 32（+1）
 
 
 ---

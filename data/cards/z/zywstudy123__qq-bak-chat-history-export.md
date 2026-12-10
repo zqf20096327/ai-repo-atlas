@@ -44,13 +44,13 @@ Python 脚本工具，将 QQ 旧版 .bak 备份（经 QQ 官方导入后）或�
 
 ```mermaid
 xychart-beta
-    title "zywstudy123/qq-bak-chat-history-export 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "zywstudy123/qq-bak-chat-history-export 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 24（+3）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

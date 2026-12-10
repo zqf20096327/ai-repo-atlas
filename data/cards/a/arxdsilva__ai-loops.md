@@ -1,6 +1,6 @@
 # arxdsilva/ai-loops
 
-⭐ 3 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arxdsilva/ai-loops) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/arxdsilva/ai-loops) · 个人维护
 
 **面向开发者的多智能体编码工作流插件：工单进 PR 出**
 
@@ -46,12 +46,12 @@ loops 是安装在 Claude Code、GitHub Copilot、Codex、Cursor、Gemini CLI �
 ```mermaid
 xychart-beta
     title "arxdsilva/ai-loops 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 3（+0）
 
 
 ---

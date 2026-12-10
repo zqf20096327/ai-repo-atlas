@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moore-developers/moore-wechat-article-downloader 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-12-09"]
+    title "Moore-developers/moore-wechat-article-downloader 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-10"]
     y-axis "stars" 294 --> 298
-    line [296, 295, 296, 297, 297]
+    line [295, 296, 297, 297]
 ```
 
-2026-11-10 296 → 2026-12-09 297（+1）
+2026-11-11 295 → 2026-12-10 297（+2）
 
 
 ---

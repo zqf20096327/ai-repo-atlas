@@ -1,6 +1,6 @@
 # salikhussain71-code/MS-AI-Admission-Eligibility-Engine
 
-⭐ 116 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/salikhussain71-code/MS-AI-Admission-Eligibility-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI/CS 硕士项目的入学资格规则校验引擎**
 
@@ -11,7 +11,7 @@ Python 编写的资格评估引擎：将 MBZUAI、KAUST、LUMS 等院校硕士�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

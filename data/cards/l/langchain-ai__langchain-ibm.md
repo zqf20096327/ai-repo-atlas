@@ -1,6 +1,6 @@
 # langchain-ai/langchain-ibm
 
-⭐ 36 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/langchain-ibm) · [官网](https://python.langchain.com/docs/integrations/providers/ibm) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/langchain-ibm) · [官网](https://python.langchain.com/docs/integrations/providers/ibm) · 组织维护
 
 **LangChain 的 IBM watsonx 与 Db2 向量库集成包**
 
@@ -45,12 +45,12 @@ langchain-ai 维护的 monorepo，含两个 Python 包：langchain-ibm 将 IBM w
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-ibm 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-10 36 → 2026-12-09 36（+0）
+2026-11-11 36 → 2026-12-10 36（+0）
 
 
 ---

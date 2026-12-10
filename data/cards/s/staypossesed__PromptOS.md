@@ -1,6 +1,6 @@
 # staypossesed/PromptOS
 
-⭐ 17 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/staypossesed/PromptOS) · [官网](https://www.umprompt.com/) · 个人维护
+⭐ 17 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/staypossesed/PromptOS) · [官网](https://www.umprompt.com/) · 个人维护
 
 **面向普通用户的 AI 提示词构建工作台，把粗略想法转为可用提示词**
 
@@ -45,12 +45,12 @@ Umprompt 是一个 Next.js 15 构建的 Web 工作台，帮助不熟悉提示词
 ```mermaid
 xychart-beta
     title "staypossesed/PromptOS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ml-from-scratch-book/code
 
-⭐ 335 · Jupyter Notebook · MIT · 推送 2026-07-19 · [GitHub](https://github.com/ml-from-scratch-book/code) · [官网](https://ml-from-scratch-book.github.io/code/) · 组织维护
+⭐ 334 · Jupyter Notebook · MIT · 推送 2026-07-19 · [GitHub](https://github.com/ml-from-scratch-book/code) · [官网](https://ml-from-scratch-book.github.io/code/) · 组织维护
 
 **《Machine Learning From Scratch》书籍配套代码：从零实现10种核心ML算法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ml-from-scratch-book/code 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 326 --> 336
-    line [327, 328, 330, 329, 330, 331, 332, 333, 334, 335, 335]
+    title "ml-from-scratch-book/code 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 327 --> 336
+    line [328, 330, 329, 330, 331, 332, 333, 334, 335, 334]
 ```
 
-2026-11-10 327 → 2026-12-09 335（+8）
+2026-11-11 328 → 2026-12-10 334（+6）
 
 
 ---

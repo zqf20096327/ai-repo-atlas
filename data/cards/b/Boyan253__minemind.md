@@ -1,6 +1,6 @@
 # Boyan253/minemind
 
-⭐ 10 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Boyan253/minemind) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **玩整合包 Minecraft 的自主 AI 玩家：LLM 规划、服务端角色执行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

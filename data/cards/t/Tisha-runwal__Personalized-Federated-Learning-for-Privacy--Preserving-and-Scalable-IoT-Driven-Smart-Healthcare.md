@@ -45,12 +45,12 @@ ICICI-2025 IEEE 论文的原型实现：基于 Flower 联邦学习与 PyTorch，
 ```mermaid
 xychart-beta
     title "Tisha-runwal/Personalized-Federated-Learning-for-Privacy--Preserving-and-Scalable-IoT-Driven-Smart-Healthcare 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 265 --> 267
     line [266, 266]
 ```
 
-2026-11-10 266 → 2026-12-09 266（+0）
+2026-11-11 266 → 2026-12-10 266（+0）
 
 
 ---

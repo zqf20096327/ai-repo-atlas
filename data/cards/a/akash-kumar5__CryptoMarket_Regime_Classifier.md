@@ -1,6 +1,6 @@
 # akash-kumar5/CryptoMarket_Regime_Classifier
 
-⭐ 52 · Python · 推送 2025-12-13 · [GitHub](https://github.com/akash-kumar5/CryptoMarket_Regime_Classifier) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 HMM+LSTM 检测加密货币市场状态的机器学习管线**
 

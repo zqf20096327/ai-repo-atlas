@@ -1,6 +1,6 @@
 # vivekchand/clawmetry
 
-⭐ 441 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 组织维护 · 中文 README
+⭐ 443 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 组织维护 · 中文 README
 
 **为 AI agent 提供监控与治理：会话、工具调用、token 与成本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vivekchand/clawmetry 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 435 --> 442
-    line [437, 436, 437, 439, 437, 439, 440, 441, 441]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 435 --> 444
+    line [437, 436, 437, 439, 437, 439, 440, 441, 443]
 ```
 
-2026-11-10 437 → 2026-12-09 441（+4）
+2026-11-11 437 → 2026-12-10 443（+6）
 
 
 ---

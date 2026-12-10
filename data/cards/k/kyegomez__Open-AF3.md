@@ -1,6 +1,6 @@
 # kyegomez/Open-AF3
 
-⭐ 807 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/Open-AF3) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
+⭐ 808 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/Open-AF3) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
 
 **AlphaFold 3 论文的 PyTorch 开源复现，预测生物分子结构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/Open-AF3 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 806 --> 810
-    line [808, 809, 808, 807, 807]
+    line [808, 809, 808, 807, 808]
 ```
 
-2026-11-10 808 → 2026-12-09 807（-1）
+2026-11-11 808 → 2026-12-10 808（+0）
 
 
 ---

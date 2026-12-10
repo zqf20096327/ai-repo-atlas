@@ -1,6 +1,6 @@
 # descz/delta
 
-⭐ 4 · C · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/descz/delta) · [官网](https://descz.github.io/delta/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **终端里的 C11 单文件编码 Agent：读码改码执行命令**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

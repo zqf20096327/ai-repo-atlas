@@ -1,6 +1,6 @@
 # modelscope/modelscope_hub
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/modelscope/modelscope_hub) · 组织维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/modelscope/modelscope_hub) · 组织维护 · 中文 README
 
 **ModelScope Hub 官方 Python SDK 与 CLI，管理模型/数据集等 AI 资产**
 
@@ -45,12 +45,12 @@ ModelScope 官方的 Python 客户端：通过单一 HubApi 类或 ms-hub 命令
 ```mermaid
 xychart-beta
     title "modelscope/modelscope_hub 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

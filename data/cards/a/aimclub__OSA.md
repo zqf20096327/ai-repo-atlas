@@ -1,6 +1,6 @@
 # aimclub/OSA
 
-⭐ 153 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/aimclub/OSA) · [官网](https://aimclub.github.io/OSA/) · 组织维护 · 中文 README
+⭐ 153 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/aimclub/OSA) · [官网](https://aimclub.github.io/OSA/) · 组织维护 · 中文 README
 
 **用 LLM agent 提升科研开源项目质量的工具**
 
@@ -47,12 +47,12 @@ OSA（Open-Source-Advisor）面向科研开源项目，自动化生成 README、
 ```mermaid
 xychart-beta
     title "aimclub/OSA 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-30", "2026-12-10"]
     y-axis "stars" 150 --> 154
     line [151, 152, 153, 153]
 ```
 
-2026-11-10 151 → 2026-12-09 153（+2）
+2026-11-11 151 → 2026-12-10 153（+2）
 
 
 ---

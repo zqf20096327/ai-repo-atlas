@@ -1,6 +1,6 @@
 # Sanssssssssssssssss/ERP-agent
 
-⭐ 197 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Sanssssssssssssssss/ERP-agent) · 个人维护 · 中文 README
+⭐ 199 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Sanssssssssssssssss/ERP-agent) · 个人维护 · 中文 README
 
 **让 AI Agent 实际操作 Odoo 19 ERP 的 Windows 桌面工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sanssssssssssssssss/ERP-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-09"]
+    title "Sanssssssssssssssss/ERP-agent 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 196 --> 200
-    line [199, 198, 197, 197]
+    line [198, 197, 199]
 ```
 
-2026-11-10 199 → 2026-12-09 197（-2）
+2026-11-11 198 → 2026-12-10 199（+1）
 
 
 ---

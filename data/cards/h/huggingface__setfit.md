@@ -1,6 +1,6 @@
 # huggingface/setfit
 
-⭐ 2,876 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/setfit) · [官网](https://hf.co/docs/setfit) · 组织维护
+⭐ 2,879 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/setfit) · [官网](https://hf.co/docs/setfit) · 组织维护
 
 **Sentence Transformers 少样本微调框架，无需提示词**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的少样本微调框架：基于 Sentence Transformers 生�
 ```mermaid
 xychart-beta
     title "huggingface/setfit 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2866 --> 2877
-    line [2867, 2868, 2869, 2870, 2871, 2875, 2873, 2874, 2875, 2876]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2867 --> 2880
+    line [2868, 2869, 2870, 2871, 2875, 2873, 2874, 2875, 2876, 2879]
 ```
 
-2026-11-10 2,867 → 2026-12-09 2,876（+9）
+2026-11-11 2,868 → 2026-12-10 2,879（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mininglamp-OSS/octo-web
 
-⭐ 1,229 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Mininglamp-OSS/octo-web) · [官网](https://github.com/Mininglamp-OSS) · 组织维护 · 中文 README
+⭐ 1,229 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Mininglamp-OSS/octo-web) · [官网](https://github.com/Mininglamp-OSS) · 组织维护 · 中文 README
 
 **OCTO 人×AI agent 协作平台的 Web/桌面客户端**
 
@@ -45,13 +45,13 @@ OCTO 消息平台的 TypeScript/React 前端，同一 src/ 代码同时产出浏
 
 ```mermaid
 xychart-beta
-    title "Mininglamp-OSS/octo-web 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1212 --> 1230
-    line [1213, 1215, 1220, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1229]
+    title "Mininglamp-OSS/octo-web 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 1214 --> 1230
+    line [1215, 1220, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1229]
 ```
 
-2026-11-10 1,213 → 2026-12-09 1,229（+16）
+2026-11-11 1,215 → 2026-12-10 1,229（+14）
 
 
 ---

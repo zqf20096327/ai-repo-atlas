@@ -1,6 +1,6 @@
 # taichengguo/LLM_MultiAgents_Survey_Papers
 
-⭐ 1,342 · 推送 2026-12-06 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 个人维护
+⭐ 1,343 · 推送 2026-12-06 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 个人维护
 
 **面向研究者的 LLM 多智能体论文分类清单（IJCAI 2024 综述配套）**
 
@@ -44,13 +44,13 @@ IJCAI 2024 综述论文《LLM-based Multi-Agents: A Survey》的配套论文清�
 
 ```mermaid
 xychart-beta
-    title "taichengguo/LLM_MultiAgents_Survey_Papers 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 1333 --> 1343
-    line [1334, 1335, 1336, 1335, 1337, 1338, 1339, 1340, 1339, 1340, 1341, 1342]
+    title "taichengguo/LLM_MultiAgents_Survey_Papers 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1333 --> 1344
+    line [1334, 1335, 1336, 1335, 1337, 1338, 1339, 1340, 1339, 1340, 1341, 1342, 1343]
 ```
 
-2026-11-10 1,334 → 2026-12-09 1,342（+8）
+2026-11-11 1,334 → 2026-12-10 1,343（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # digitalfactorysn/mcp-dolibarr
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/digitalfactorysn/mcp-dolibarr) · [官网](https://digitalfactory.sn) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/digitalfactorysn/mcp-dolibarr) · [官网](https://digitalfactory.sn) · 组织维护
 
 **面向 Dolibarr ERP/CRM 的 MCP 服务器，55+ 工具接入 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "digitalfactorysn/mcp-dolibarr 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-10 15 → 2026-12-09 19（+4）
+2026-11-11 15 → 2026-12-10 20（+5）
 
 
 ---

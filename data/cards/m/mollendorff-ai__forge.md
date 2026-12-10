@@ -1,6 +1,6 @@
 # mollendorff-ai/forge
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mollendorff-ai/forge) · [官网](https://forge.mollendorff.ai) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mollendorff-ai/forge) · [官网](https://forge.mollendorff.ai) · 组织维护
 
 **面向 FP&A 与 AI agent 的纯文本财务建模引擎**
 
@@ -47,12 +47,12 @@ Rust 编写的财务建模引擎：读取 YAML 格式的模型（输入、公式
 ```mermaid
 xychart-beta
     title "mollendorff-ai/forge 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-07", "2026-12-10"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-19 10 → 2026-12-09 12（+2）
+2026-11-19 10 → 2026-12-10 12（+2）
 
 
 ---

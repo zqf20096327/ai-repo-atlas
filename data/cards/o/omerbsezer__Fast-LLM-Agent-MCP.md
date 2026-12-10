@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "omerbsezer/Fast-LLM-Agent-MCP 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "omerbsezer/Fast-LLM-Agent-MCP 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 93 --> 96
-    line [94, 95]
+    line [94, 95, 95]
 ```
 
-2026-11-10 94 → 2026-12-09 95（+1）
+2026-11-11 94 → 2026-12-10 95（+1）
 
 
 ---

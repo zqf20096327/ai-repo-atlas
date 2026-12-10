@@ -1,6 +1,6 @@
 # eddiebelaval/squire
 
-⭐ 21 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/eddiebelaval/squire) · [官网](https://id8labs.app) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/eddiebelaval/squire) · [官网](https://id8labs.app) · 个人维护
 
 **给 AI 编程用户的 Claude Code 行为规则与命令工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eddiebelaval/squire 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aimasteracc/tree-sitter-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 61（+0）
 
 
 ---

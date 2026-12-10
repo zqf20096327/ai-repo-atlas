@@ -1,6 +1,6 @@
 # talmolab/sleap
 
-⭐ 629 · Python · BSD-3-Clause-Clear · 推送 2026-11-10 · [GitHub](https://github.com/talmolab/sleap) · [官网](https://sleap.ai) · 组织维护
+⭐ 631 · Python · BSD-3-Clause-Clear · 推送 2026-11-10 · [GitHub](https://github.com/talmolab/sleap) · [官网](https://sleap.ai) · 组织维护
 
 **科研用深度学习多动物姿态追踪框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "talmolab/sleap 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 621 --> 630
-    line [622, 623, 624, 625, 626, 627, 629]
+    title "talmolab/sleap 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 621 --> 632
+    line [622, 623, 624, 625, 626, 627, 629, 631]
 ```
 
-2026-11-10 622 → 2026-12-09 629（+7）
+2026-11-11 622 → 2026-12-10 631（+9）
 
 
 ---

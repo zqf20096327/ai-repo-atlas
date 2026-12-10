@@ -1,6 +1,6 @@
 # NightSay2002/time_tavern
 
-⭐ 13 · JavaScript · WTFPL · 推送 2026-11-30 · [GitHub](https://github.com/NightSay2002/time_tavern) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · WTFPL · 推送 2026-11-30 · [GitHub](https://github.com/NightSay2002/time_tavern) · 个人维护 · 中文 README
 
 **小白可用的本地角色对话工具，支持破甲与 QQ/Discord 聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NightSay2002/time_tavern 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-12-03 13 → 2026-12-09 13（+0）
+2026-12-03 13 → 2026-12-10 12（-1）
 
 
 ---

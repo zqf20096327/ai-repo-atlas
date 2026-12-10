@@ -1,6 +1,6 @@
 # intel/agent-toolkit
 
-⭐ 59 · Shell · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/intel/agent-toolkit) · 组织维护
+⭐ 60 · Shell · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/intel/agent-toolkit) · 组织维护
 
 **在 Intel Xeon 上部署企业级 Agentic AI 基础设施的工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "intel/agent-toolkit 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 53 --> 60
-    line [54, 55, 56, 58, 59, 59]
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 53 --> 61
+    line [54, 55, 56, 58, 59, 60]
 ```
 
-2026-11-20 54 → 2026-12-09 59（+5）
+2026-11-20 54 → 2026-12-10 60（+6）
 
 
 ---

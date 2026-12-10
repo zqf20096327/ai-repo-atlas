@@ -1,6 +1,6 @@
 # team9ai/team9
 
-⭐ 1,952 · TypeScript · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/team9ai/team9) · [官网](https://team9.ai) · 组织维护
+⭐ 1,951 · TypeScript · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/team9ai/team9) · [官网](https://team9.ai) · 组织维护
 
 **给团队协作使用的 AI agent 工作区（基于 OpenClaw）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "team9ai/team9 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-10"]
     y-axis "stars" 1950 --> 1954
-    line [1953, 1952, 1951, 1952, 1952]
+    line [1953, 1952, 1951, 1952, 1951]
 ```
 
-2026-11-10 1,953 → 2026-12-09 1,952（-1）
+2026-11-11 1,953 → 2026-12-10 1,951（-2）
 
 
 ---

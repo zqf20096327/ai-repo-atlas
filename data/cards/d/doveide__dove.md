@@ -1,6 +1,6 @@
 # doveide/dove
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/doveide/dove) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
 
 **内置 agent 团队的原生 Rust 代码编辑器，面向开发者**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "doveide/dove 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 14
-    line [4, 8, 10, 11, 13]
+    title "doveide/dove 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 16
+    line [4, 8, 10, 11, 13, 15]
 ```
 
-2026-12-03 4 → 2026-12-09 13（+9）
+2026-12-03 4 → 2026-12-10 15（+11）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "FarjaalAhmad/django_bgRemoverML 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "FarjaalAhmad/django_bgRemoverML 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 196 --> 199
-    line [198, 197]
+    line [198, 197, 197]
 ```
 
-2026-11-10 198 → 2026-12-09 197（-1）
+2026-11-11 198 → 2026-12-10 197（-1）
 
 
 ---

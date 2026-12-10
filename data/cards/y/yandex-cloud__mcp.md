@@ -1,6 +1,6 @@
 # yandex-cloud/mcp
 
-⭐ 51 · Apache-2.0 · 推送 2026-04-24 · [GitHub](https://github.com/yandex-cloud/mcp) · 组织维护
+⭐ 51 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yandex-cloud/mcp) · 组织维护
 
 **让 AI 助手管理 Yandex Cloud 资源的官方 MCP 服务器集**
 
@@ -45,12 +45,12 @@ Yandex Cloud 官方维护的一组 MCP（Model Context Protocol）服务器，�
 ```mermaid
 xychart-beta
     title "yandex-cloud/mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-12-10"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-11-10 49 → 2026-12-09 51（+2）
+2026-11-11 49 → 2026-12-10 51（+2）
 
 
 ---

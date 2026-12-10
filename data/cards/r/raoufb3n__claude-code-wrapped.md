@@ -1,6 +1,6 @@
 # raoufb3n/claude-code-wrapped
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/raoufb3n/claude-code-wrapped) · [官网](https://claude-code-wrapped-beta.vercel.app) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/raoufb3n/claude-code-wrapped) · [官网](https://claude-code-wrapped-beta.vercel.app) · 个人维护
 
 **为 Claude Code 用户生成年度使用统计的 Spotify Wrapped 风格图片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "raoufb3n/claude-code-wrapped 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 5 --> 13
-    line [6, 12]
+    title "raoufb3n/claude-code-wrapped 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 15
+    line [6, 12, 14]
 ```
 
-2026-12-07 6 → 2026-12-09 12（+6）
+2026-12-07 6 → 2026-12-10 14（+8）
 
 
 ---

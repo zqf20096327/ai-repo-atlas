@@ -1,6 +1,6 @@
 # FluxML/Functors.jl
 
-⭐ 124 · Julia · MIT · 推送 2026-11-24 · [GitHub](https://github.com/FluxML/Functors.jl) · [官网](https://fluxml.ai/Functors.jl/stable/) · 组织维护
+⭐ 124 · Julia · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FluxML/Functors.jl) · [官网](https://fluxml.ai/Functors.jl/stable/) · 组织维护
 
 **Julia 库：对嵌套模型结构做参数级映射与重构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FluxML/Functors.jl 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 122 --> 125
     line [123, 124, 124]
 ```
 
-2026-11-10 123 → 2026-12-09 124（+1）
+2026-11-11 123 → 2026-12-10 124（+1）
 
 
 ---

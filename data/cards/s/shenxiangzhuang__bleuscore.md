@@ -1,6 +1,6 @@
 # shenxiangzhuang/bleuscore
 
-⭐ 13 · Rust · MIT · 推送 2026-10-01 · [GitHub](https://github.com/shenxiangzhuang/bleuscore) · [官网](http://mathewshen.me/bleuscore/) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shenxiangzhuang/bleuscore) · [官网](http://mathewshen.me/bleuscore/) · 个人维护
 
 **Rust 实现的 BLEU 分数计算库，提供 Python 绑定**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shenxiangzhuang/bleuscore 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

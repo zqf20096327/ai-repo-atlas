@@ -1,6 +1,6 @@
 # salikhussain71-code/PAKGOV-RAG-project
 
-⭐ 137 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/salikhussain71-code/PAKGOV-RAG-project) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **乌尔都-英双语 RAG 研究项目：问答巴基斯坦法律文件并给出引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

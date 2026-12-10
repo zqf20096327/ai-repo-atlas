@@ -1,6 +1,6 @@
 # coinluu/resume-jd-optimizer-cn
 
-⭐ 207 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/coinluu/resume-jd-optimizer-cn) · 个人维护 · 中文 README
+⭐ 209 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/coinluu/resume-jd-optimizer-cn) · 个人维护 · 中文 README
 
 **给中国求职者的 JD 驱动中文简历优化 Skill**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "coinluu/resume-jd-optimizer-cn 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 199 --> 209
-    line [200, 203, 204, 205, 206, 207, 208, 207]
+    title "coinluu/resume-jd-optimizer-cn 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 199 --> 210
+    line [200, 203, 204, 205, 206, 207, 208, 207, 209]
 ```
 
-2026-11-10 200 → 2026-12-09 207（+7）
+2026-11-11 200 → 2026-12-10 209（+9）
 
 
 ---

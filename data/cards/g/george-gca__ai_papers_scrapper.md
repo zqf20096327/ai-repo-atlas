@@ -1,6 +1,6 @@
 # george-gca/ai_papers_scrapper
 
-⭐ 52 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/george-gca/ai_papers_scrapper) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/george-gca/ai_papers_scrapper) · 个人维护
 
 **抓取主流 AI 会议论文 PDF 与元数据的爬虫工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "george-gca/ai_papers_scrapper 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-10 52 → 2026-12-09 52（+0）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

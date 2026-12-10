@@ -1,6 +1,6 @@
 # Kohulan/DECIMER-Image-Segmentation
 
-⭐ 157 · Jupyter Notebook · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Kohulan/DECIMER-Image-Segmentation) · [官网](https://decimer.ai) · 组织维护
+⭐ 158 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kohulan/DECIMER-Image-Segmentation) · [官网](https://decimer.ai) · 组织维护
 
 **从科学文献中自动检测并分割化学结构图的深度学习工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kohulan/DECIMER-Image-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 156 --> 158
-    line [157, 157]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 156 --> 159
+    line [157, 158]
 ```
 
-2026-11-10 157 → 2026-12-09 157（+0）
+2026-11-11 157 → 2026-12-10 158（+1）
 
 
 ---

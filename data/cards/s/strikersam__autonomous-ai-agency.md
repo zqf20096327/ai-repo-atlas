@@ -1,6 +1,6 @@
 # strikersam/autonomous-ai-agency
 
-⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/strikersam/autonomous-ai-agency) · [官网](https://autonomous-ai-agency.strikersam.workers.dev/home/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/strikersam/autonomous-ai-agency) · [官网](https://autonomous-ai-agency.strikersam.workers.dev/home/) · 个人维护
 
 **自托管多 agent 工作平台：CEO agent 调度专家 agent 全天执行任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "strikersam/autonomous-ai-agency 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "strikersam/autonomous-ai-agency 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-08 11 → 2026-12-09 14（+3）
+2026-11-10 12 → 2026-12-10 14（+2）
 
 
 ---

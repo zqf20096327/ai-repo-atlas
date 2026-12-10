@@ -46,12 +46,12 @@ Nutrient（原 PSPDFKit）官方实验室维护的 agent 技能仓库：提供�
 ```mermaid
 xychart-beta
     title "PSPDFKit-labs/nutrient-skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/azure-ai-search-foundry-iq-live-knowledge-sources 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-08 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

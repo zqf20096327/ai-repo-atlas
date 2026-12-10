@@ -1,6 +1,6 @@
 # mixedbread-ai/skills
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/mixedbread-ai/skills) · [官网](https://www.mixedbread.com/docs/skills) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/mixedbread-ai/skills) · [官网](https://www.mixedbread.com/docs/skills) · 组织维护
 
 **Mixedbread 官方 agent 技能包：搜索、RAG、文档解析五项技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mixedbread-ai/skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

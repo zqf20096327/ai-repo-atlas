@@ -1,6 +1,6 @@
 # wso2/product-agent-builder
 
-⭐ 42 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wso2/product-agent-builder) · 组织维护
+⭐ 42 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wso2/product-agent-builder) · 组织维护
 
 **构建 AI agent 的开源 IDE：可视化设计、编码与 Copilot 辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wso2/product-agent-builder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-10 42 → 2026-12-09 42（+0）
+2026-11-11 42 → 2026-12-10 42（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # WaitWut/comfyui-ultimate-lora-loader
 
-⭐ 12 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/comfyui-ultimate-lora-loader) · [官网](https://registry.comfy.org/nodes/ultimate-lora-loader) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/comfyui-ultimate-lora-loader) · [官网](https://registry.comfy.org/nodes/ultimate-lora-loader) · 个人维护
 
 **ComfyUI 堆叠式 LoRA 加载节点：文件夹浏览与逐行强度调节**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WaitWut/comfyui-ultimate-lora-loader 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

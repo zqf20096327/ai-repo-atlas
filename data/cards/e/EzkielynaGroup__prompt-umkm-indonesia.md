@@ -41,6 +41,18 @@
 > L3: Kumpulan **45 prompt AI berbahasa Indonesia** yang siap salin untuk UMKM dan developer: jualan di marketplace, memba
 > L5: Setiap prompt bisa dipakai di ChatGPT, Claude, Gemini, atau lewat API mana pun. Semua prompt ditulis asli untuk repo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EzkielynaGroup/prompt-umkm-indonesia 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-09 6 → 2026-12-10 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a6affc1813f4` · [字段定义](../../DATASET.md)*

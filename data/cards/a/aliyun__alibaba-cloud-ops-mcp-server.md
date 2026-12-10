@@ -1,6 +1,6 @@
 # aliyun/alibaba-cloud-ops-mcp-server
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) · 组织维护 · 中文 README
+⭐ 139 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) · 组织维护 · 中文 README
 
 **让 AI 助手操作阿里云资源的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/alibaba-cloud-ops-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 136 --> 140
-    line [137, 138, 139, 138, 137, 137]
+    line [137, 138, 139, 138, 137, 139]
 ```
 
-2026-11-10 137 → 2026-12-09 137（+0）
+2026-11-11 137 → 2026-12-10 139（+2）
 
 
 ---

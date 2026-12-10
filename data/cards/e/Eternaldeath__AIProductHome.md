@@ -1,6 +1,6 @@
 # Eternaldeath/AIProductHome
 
-⭐ 1,190 · 推送 2026-12-05 · [GitHub](https://github.com/Eternaldeath/AIProductHome) · [官网](https://eternaldeath.github.io/AIProductHome/) · 个人维护 · 中文 README
+⭐ 1,191 · 推送 2026-12-05 · [GitHub](https://github.com/Eternaldeath/AIProductHome) · [官网](https://eternaldeath.github.io/AIProductHome/) · 个人维护 · 中文 README
 
 **面向普通用户和开发者的 AI 产品收录索引清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eternaldeath/AIProductHome 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 1185 --> 1191
-    line [1188, 1189, 1188, 1187, 1186, 1188, 1189, 1188, 1189, 1190]
+    title "Eternaldeath/AIProductHome 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1185 --> 1192
+    line [1188, 1189, 1188, 1187, 1186, 1188, 1189, 1188, 1189, 1190, 1191]
 ```
 
-2026-11-08 1,188 → 2026-12-09 1,190（+2）
+2026-11-10 1,188 → 2026-12-10 1,191（+3）
 
 
 ---

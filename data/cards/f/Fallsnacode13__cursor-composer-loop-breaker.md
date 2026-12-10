@@ -1,6 +1,6 @@
 # Fallsnacode13/cursor-composer-loop-breaker
 
-⭐ 10 · 推送 2026-06-13 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
+⭐ 10 · 推送 2026-12-09 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
 
 **为 Cursor Agent Mode 防无限循环与省 token 的后台监控工具**
 
@@ -39,6 +39,18 @@
 
 > L9: With the recent integration of heavyweight reasoning models like **Claude Opus 4.8** and **Fable 5**, Cursor’s multi
 > L11: This background execution monitor hooks directly into your local IDE workflow, acting as an active guardrail that i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fallsnacode13/cursor-composer-loop-breaker 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

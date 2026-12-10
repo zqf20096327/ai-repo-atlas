@@ -1,6 +1,6 @@
 # OdeenChang/qwen4-local-fit
 
-⭐ 17 · Python · 推送 2026-12-06 · [GitHub](https://github.com/OdeenChang/qwen4-local-fit) · [官网](https://odeenchang.github.io/qwen4-local-fit/) · 个人维护
+⭐ 18 · Python · 推送 2026-12-06 · [GitHub](https://github.com/OdeenChang/qwen4-local-fit) · [官网](https://odeenchang.github.io/qwen4-local-fit/) · 个人维护
 
 **为本地部署者计算 Qwen4-35B-A3B 内存适配并生成 llama.cpp 命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OdeenChang/qwen4-local-fit 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 18
-    line [11, 15, 17, 17]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 10 --> 19
+    line [11, 15, 17, 18]
 ```
 
-2026-12-05 11 → 2026-12-09 17（+6）
+2026-12-05 11 → 2026-12-10 18（+7）
 
 
 ---

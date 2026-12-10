@@ -1,6 +1,6 @@
 # groundingpi/GroundAnything
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/groundingpi/GroundAnything) · [官网](https://groundingpi.github.io/groundanything/) · 组织维护 · 中文 README
+⭐ 130 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/groundingpi/GroundAnything) · [官网](https://groundingpi.github.io/groundanything/) · 组织维护 · 中文 README
 
 **4B 扩散视觉定位模型，输出框/点坐标与 OCR/GUI 定位**
 
@@ -45,13 +45,13 @@ GroundAnything 是一个 4B 参数的扩散式视觉定位模型，通过统一�
 
 ```mermaid
 xychart-beta
-    title "groundingpi/GroundAnything 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 117 --> 130
-    line [118, 120, 122, 123, 124, 126, 127, 128, 129, 129]
+    title "groundingpi/GroundAnything 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 119 --> 131
+    line [120, 122, 123, 124, 126, 127, 128, 129, 130]
 ```
 
-2026-11-10 118 → 2026-12-09 129（+11）
+2026-11-11 120 → 2026-12-10 130（+10）
 
 
 ---

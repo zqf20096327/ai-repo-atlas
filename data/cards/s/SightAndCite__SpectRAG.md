@@ -1,6 +1,6 @@
 # SightAndCite/SpectRAG
 
-⭐ 51 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/SightAndCite/SpectRAG) · [官网](https://sightandcite.github.io/SpectRAG/) · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/SightAndCite/SpectRAG) · [官网](https://sightandcite.github.io/SpectRAG/) · 组织维护
 
 **给 RAG 开发者：谱图增强的检索框架，提升多跳问答上下文选择**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SightAndCite/SpectRAG 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-10"]
     y-axis "stars" 50 --> 53
-    line [51, 52, 51, 51]
+    line [51, 52, 51, 52]
 ```
 
-2026-11-10 51 → 2026-12-09 51（+0）
+2026-11-11 51 → 2026-12-10 52（+1）
 
 
 ---

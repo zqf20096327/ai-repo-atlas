@@ -1,6 +1,6 @@
 # huifer/local-router
 
-⭐ 3 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/huifer/local-router) · [官网](https://github.com/huifer/local-router#readme) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/huifer/local-router) · [官网](https://github.com/huifer/local-router#readme) · 个人维护 · 中文 README
 
 **本地 AI 网关：为编码 agent 统一接入多个模型提供方**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huifer/local-router 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # piepiaspace/effect-tavern
 
-⭐ 4 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/piepiaspace/effect-tavern) · [官网](https://tavern.piepia.space) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI 角色扮演与交互叙事的桌面/Android 应用与全栈宿主**
 

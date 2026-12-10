@@ -1,6 +1,6 @@
 # yanfei0725/dsh-qwen-paint
 
-⭐ 52 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
 
 **DSH 插件：本机 ComfyUI 生成图片/视频/语音**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，经本机 ComfyUI 调用 Qwen-Image、Wan 2
 ```mermaid
 xychart-beta
     title "yanfei0725/dsh-qwen-paint 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 34 --> 53
-    line [35, 36, 37, 38, 40, 43, 44, 45, 46, 48, 49, 51, 52]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 35 --> 53
+    line [36, 37, 38, 40, 43, 44, 45, 46, 48, 49, 51, 52, 52]
 ```
 
-2026-11-10 35 → 2026-12-09 52（+17）
+2026-11-11 36 → 2026-12-10 52（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # ShellyDeng08/youtube-connector-mcp
 
-⭐ 69 · Python · 推送 2026-03-19 · [GitHub](https://github.com/ShellyDeng08/youtube-connector-mcp) · [官网](https://youtube-connector-mcp-website.vercel.app/) · 个人维护 · 中文 README
+⭐ 70 · Python · 推送 2026-03-19 · [GitHub](https://github.com/ShellyDeng08/youtube-connector-mcp) · [官网](https://youtube-connector-mcp-website.vercel.app/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 访问 YouTube 数据的连接器服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShellyDeng08/youtube-connector-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-11-10 68 → 2026-12-09 69（+1）
+2026-11-11 68 → 2026-12-10 70（+2）
 
 
 ---

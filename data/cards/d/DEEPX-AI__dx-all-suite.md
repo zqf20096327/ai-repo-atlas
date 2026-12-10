@@ -1,6 +1,6 @@
 # DEEPX-AI/dx-all-suite
 
-⭐ 80 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/DEEPX-AI/dx-all-suite) · [官网](https://developer.deepx.ai/) · 组织维护
+⭐ 80 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/DEEPX-AI/dx-all-suite) · [官网](https://developer.deepx.ai/) · 组织维护
 
 **DEEPX NPU 边缘 AI 工具链套件：编译量化 ONNX 并部署到 NPU**
 
@@ -47,12 +47,12 @@ DX-AllSuite 将 DXNN SDK 各组件整合为版本对齐的环境，覆盖模型�
 ```mermaid
 xychart-beta
     title "DEEPX-AI/dx-all-suite 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-20", "2026-12-10"]
     y-axis "stars" 76 --> 81
     line [77, 78, 79, 80, 80]
 ```
 
-2026-11-10 77 → 2026-12-09 80（+3）
+2026-11-11 77 → 2026-12-10 80（+3）
 
 
 ---

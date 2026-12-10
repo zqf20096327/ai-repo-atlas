@@ -1,6 +1,6 @@
 # raestrada/storycraftr
 
-⭐ 175 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/raestrada/storycraftr) · 个人维护
+⭐ 176 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/raestrada/storycraftr) · 个人维护
 
 **给小说作者的 CLI 工具：用 LLM 生成大纲、章节与世界观**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raestrada/storycraftr 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-05", "2026-12-10"]
     y-axis "stars" 174 --> 178
-    line [175, 176, 177, 176, 175, 175]
+    line [175, 176, 177, 176, 175, 176]
 ```
 
-2026-11-10 175 → 2026-12-09 175（+0）
+2026-11-11 175 → 2026-12-10 176（+1）
 
 
 ---

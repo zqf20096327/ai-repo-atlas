@@ -1,6 +1,6 @@
 # xt765/mermaid-trace
 
-⭐ 80 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/xt765/mermaid-trace) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/xt765/mermaid-trace) · 个人维护 · 中文 README
 
 **将 Python 代码执行自动转为 Mermaid 时序图的日志可视化库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xt765/mermaid-trace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 79 --> 83
-    line [82, 81, 80]
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 79 --> 82
+    line [81, 80, 81]
 ```
 
-2026-11-10 82 → 2026-12-09 80（-2）
+2026-11-11 81 → 2026-12-10 81（+0）
 
 
 ---

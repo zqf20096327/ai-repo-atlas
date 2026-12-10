@@ -1,6 +1,6 @@
 # tensorflow/compression
 
-⭐ 923 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/tensorflow/compression) · 组织维护
+⭐ 922 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/tensorflow/compression) · 组织维护
 
 **TensorFlow 的机器学习数据压缩工具库，构建端到端优化压缩模型**
 
@@ -45,13 +45,13 @@ Google TensorFlow 团队维护的 Python 库，提供 C++ 实现的 range coding
 
 ```mermaid
 xychart-beta
-    title "tensorflow/compression 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 922 --> 925
-    line [923, 924, 923, 923]
+    title "tensorflow/compression 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 921 --> 925
+    line [924, 923, 922]
 ```
 
-2026-11-10 923 → 2026-12-09 923（+0）
+2026-11-11 924 → 2026-12-10 922（-2）
 
 
 ---

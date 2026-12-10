@@ -1,6 +1,6 @@
 # NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book
 
-⭐ 69 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book) · [官网](https://nasa-earthrise.github.io/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book/) · 组织维护
+⭐ 69 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book) · [官网](https://nasa-earthrise.github.io/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book/) · 组织维护
 
 **面向从业者的遥感 AI/深度学习应用教程书（NASA EarthRISE）**
 
@@ -45,12 +45,12 @@ NASA EarthRISE 项目发布的 Quarto 在线书籍，为地球观测领域的从
 ```mermaid
 xychart-beta
     title "NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-10 68 → 2026-12-09 69（+1）
+2026-11-11 68 → 2026-12-10 69（+1）
 
 
 ---

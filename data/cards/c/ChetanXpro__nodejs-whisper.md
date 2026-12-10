@@ -1,6 +1,6 @@
 # ChetanXpro/nodejs-whisper
 
-⭐ 212 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ChetanXpro/nodejs-whisper) · [官网](https://npmjs.com/nodejs-whisper) · 个人维护
+⭐ 213 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ChetanXpro/nodejs-whisper) · [官网](https://npmjs.com/nodejs-whisper) · 个人维护
 
 **Node.js 开发者的 Whisper 语音转录绑定库**
 
@@ -46,12 +46,12 @@ whisper.cpp 的 Node.js 绑定，将音频自动转为 16 kHz WAV 后运行 Open
 ```mermaid
 xychart-beta
     title "ChetanXpro/nodejs-whisper 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 211 --> 213
-    line [212, 212]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 211 --> 214
+    line [212, 213]
 ```
 
-2026-11-10 212 → 2026-12-09 212（+0）
+2026-11-11 212 → 2026-12-10 213（+1）
 
 
 ---

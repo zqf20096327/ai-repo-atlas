@@ -1,6 +1,6 @@
 # pixeltable/pixelbot
 
-⭐ 88 · TypeScript · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/pixeltable/pixelbot) · [官网](https://docs.pixeltable.com/) · 组织维护
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/pixeltable/pixelbot) · [官网](https://docs.pixeltable.com/) · 组织维护
 
 **基于 Pixeltable 的本地多模态 AI 应用与数据工作室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pixeltable/pixelbot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 87 --> 92
+    line [88, 91]
 ```
 
-2026-11-10 88 → 2026-12-09 88（+0）
+2026-11-11 88 → 2026-12-10 91（+3）
 
 
 ---

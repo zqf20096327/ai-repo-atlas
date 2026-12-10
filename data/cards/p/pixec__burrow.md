@@ -1,6 +1,6 @@
 # pixec/burrow
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pixec/burrow) · 组织维护
+⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pixec/burrow) · 组织维护
 
 **在自有硬件上运行不可信代码的 MicroVM 沙箱**
 
@@ -43,13 +43,13 @@ Burrow 提供基于 MicroVM 的沙箱，用于在自己的硬件上隔离运行�
 
 ```mermaid
 xychart-beta
-    title "pixec/burrow 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 16, 17]
+    title "pixec/burrow 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 16, 17, 18]
 ```
 
-2026-12-05 13 → 2026-12-09 17（+4）
+2026-12-05 13 → 2026-12-10 18（+5）
 
 
 ---

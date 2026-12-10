@@ -1,6 +1,6 @@
 # ds-spec/detent-ui
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
+⭐ 145 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
 
 **为 AI 产品提供 React 界面组件、区块与模板的源码库**
 
@@ -46,13 +46,13 @@ Detent UI 是面向 AI 产品与 SaaS 应用的 React 组件库，覆盖 prompt 
 
 ```mermaid
 xychart-beta
-    title "ds-spec/detent-ui 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 125 --> 143
-    line [126, 130, 139, 142]
+    title "ds-spec/detent-ui 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 125 --> 146
+    line [126, 130, 139, 142, 145]
 ```
 
-2026-12-05 126 → 2026-12-09 142（+16）
+2026-12-05 126 → 2026-12-10 145（+19）
 
 
 ---

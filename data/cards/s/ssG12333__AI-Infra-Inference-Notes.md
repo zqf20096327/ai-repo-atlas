@@ -1,6 +1,6 @@
 # ssG12333/AI-Infra-Inference-Notes
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-07-14 · [GitHub](https://github.com/ssG12333/AI-Infra-Inference-Notes) · 个人维护 · 中文 README
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-07-14 · [GitHub](https://github.com/ssG12333/AI-Infra-Inference-Notes) · 个人维护 · 中文 README
 
 **AI Infra/LLM 推理系统的中文自学资料库，9 模块配 8 周计划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssG12333/AI-Infra-Inference-Notes 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # spaceml-org/karman
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/spaceml-org/karman) · [官网](https://spaceml-org.github.io/karman/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/spaceml-org/karman) · [官网](https://spaceml-org.github.io/karman/) · 组织维护
 
 **机器学习热层密度现报/预报建模与基准测试 Python 包**
 
@@ -45,12 +45,12 @@ NASA 太阳物理部门与 Trillium Technologies 合作的 Python 包，面向�
 ```mermaid
 xychart-beta
     title "spaceml-org/karman 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-10 12 → 2026-12-09 14（+2）
+2026-11-11 12 → 2026-12-10 15（+3）
 
 
 ---

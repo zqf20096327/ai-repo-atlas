@@ -1,6 +1,6 @@
 # invana/invana
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
 
 **人与 AI agent 共用的本体治理知识图谱操作系统**
 
@@ -46,12 +46,12 @@ Invana 在单一受治理的知识图谱上提供决策智能：接入数据源�
 ```mermaid
 xychart-beta
     title "invana/invana 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-03 183 → 2026-12-09 183（+0）
+2026-12-03 183 → 2026-12-10 183（+0）
 
 
 ---

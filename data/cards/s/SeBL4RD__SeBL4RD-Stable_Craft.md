@@ -1,6 +1,6 @@
 # SeBL4RD/SeBL4RD-Stable_Craft
 
-⭐ 15 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SeBL4RD/SeBL4RD-Stable_Craft) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SeBL4RD/SeBL4RD-Stable_Craft) · 个人维护
 
 **PhotoCraft 套索编辑伴侣：经 ComfyUI 本地生成图像到新图层**
 
@@ -45,13 +45,13 @@ StableCraft 是 PhotoCraft 的伴侣应用：在 PhotoCraft 中用套索选中�
 
 ```mermaid
 xychart-beta
-    title "SeBL4RD/SeBL4RD-Stable_Craft 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 4 --> 16
-    line [5, 6, 8, 9, 12, 13, 14, 15, 15]
+    title "SeBL4RD/SeBL4RD-Stable_Craft 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 5 --> 16
+    line [6, 8, 9, 12, 13, 14, 15, 15]
 ```
 
-2026-11-10 5 → 2026-12-09 15（+10）
+2026-11-11 6 → 2026-12-10 15（+9）
 
 
 ---

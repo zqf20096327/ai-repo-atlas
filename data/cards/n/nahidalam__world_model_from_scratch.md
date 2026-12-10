@@ -1,6 +1,6 @@
 # nahidalam/world_model_from_scratch
 
-⭐ 45 · Jupyter Notebook · 推送 2026-11-12 · [GitHub](https://github.com/nahidalam/world_model_from_scratch) · [官网](https://world-models-from-scratch.gitbook.io) · 个人维护
+⭐ 45 · Jupyter Notebook · 推送 2026-11-12 · [GitHub](https://github.com/nahidalam/world_model_from_scratch) · 个人维护
 
 **《World Model From Scratch》书籍配套代码库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nahidalam/world_model_from_scratch 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-12-03", "2026-12-10"]
     y-axis "stars" 41 --> 46
     line [42, 43, 44, 45, 45]
 ```
 
-2026-11-10 42 → 2026-12-09 45（+3）
+2026-11-11 42 → 2026-12-10 45（+3）
 
 
 ---

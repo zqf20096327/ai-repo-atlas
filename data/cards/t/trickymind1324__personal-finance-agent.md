@@ -1,6 +1,6 @@
 # trickymind1324/personal-finance-agent
 
-⭐ 15 · Python · 推送 2026-09-15 · [GitHub](https://github.com/trickymind1324/personal-finance-agent) · 个人维护
+⭐ 16 · Python · 推送 2026-09-15 · [GitHub](https://github.com/trickymind1324/personal-finance-agent) · 个人维护
 
 **个人消费决策 agent：基于90天余额预测判定支出是否安全**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "trickymind1324/personal-finance-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

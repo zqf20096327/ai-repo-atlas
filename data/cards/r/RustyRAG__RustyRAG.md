@@ -1,6 +1,6 @@
 # RustyRAG/RustyRAG
 
-⭐ 142 · Rust · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/RustyRAG/RustyRAG) · [官网](https://rustyrag.ai) · 个人维护
+⭐ 143 · Rust · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/RustyRAG/RustyRAG) · [官网](https://rustyrag.ai) · 个人维护
 
 **Rust 实现的自托管 RAG API：混合检索+重排+流式生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RustyRAG/RustyRAG 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 138 --> 143
-    line [141, 142, 139, 140, 141, 142, 142]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 138 --> 144
+    line [141, 142, 139, 140, 141, 142, 143]
 ```
 
-2026-11-10 141 → 2026-12-09 142（+1）
+2026-11-11 141 → 2026-12-10 143（+2）
 
 
 ---

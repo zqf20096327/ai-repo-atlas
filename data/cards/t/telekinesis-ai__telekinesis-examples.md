@@ -1,6 +1,6 @@
 # telekinesis-ai/telekinesis-examples
 
-⭐ 88 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/telekinesis-ai/telekinesis-examples) · [官网](https://docs.telekinesis.ai/) · 组织维护
+⭐ 88 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/telekinesis-ai/telekinesis-examples) · [官网](https://docs.telekinesis.ai/) · 组织维护
 
 **面向机器人的 Agentic OS 技能示例库：CV、机器人与物理 AI 应用**
 
@@ -44,12 +44,12 @@ Telekinesis Agentic OS 的示例仓库：Telekinesis 是面向通用机器人的
 ```mermaid
 xychart-beta
     title "telekinesis-ai/telekinesis-examples 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-10 88 → 2026-12-09 88（+0）
+2026-11-11 88 → 2026-12-10 88（+0）
 
 
 ---

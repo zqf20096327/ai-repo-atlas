@@ -1,6 +1,6 @@
 # Gen-Verse/Open-AgentRL
 
-⭐ 668 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/Gen-Verse/Open-AgentRL) · [官网](https://arxiv.org/abs/2602.02488) · 组织维护 · 中文 README
+⭐ 673 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/Gen-Verse/Open-AgentRL) · [官网](https://arxiv.org/abs/2602.02488) · 组织维护 · 中文 README
 
 **面向 LLM 与 Agent 场景的开源强化学习训练框架与研究集合**
 
@@ -46,13 +46,13 @@ Gen-Verse 维护的仓库，聚合三项研究工作并开源训练代码：RLAn
 
 ```mermaid
 xychart-beta
-    title "Gen-Verse/Open-AgentRL 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 661 --> 669
-    line [663, 662, 663, 664, 665, 664, 665, 668]
+    title "Gen-Verse/Open-AgentRL 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 661 --> 674
+    line [663, 662, 663, 664, 665, 664, 665, 668, 673]
 ```
 
-2026-11-10 663 → 2026-12-09 668（+5）
+2026-11-11 663 → 2026-12-10 673（+10）
 
 
 ---

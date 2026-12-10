@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HiThink-Research/BizFinBench 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "HiThink-Research/BizFinBench 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 170 --> 173
-    line [171, 172]
+    line [171, 172, 172]
 ```
 
-2026-11-10 171 → 2026-12-09 172（+1）
+2026-11-11 171 → 2026-12-10 172（+1）
 
 
 ---

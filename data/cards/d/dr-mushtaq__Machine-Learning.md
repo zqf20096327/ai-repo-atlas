@@ -1,6 +1,6 @@
 # dr-mushtaq/Machine-Learning
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dr-mushtaq/Machine-Learning) · [官网](https://coursesteach.com/) · 个人维护
+⭐ 62 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dr-mushtaq/Machine-Learning) · [官网](https://coursesteach.com/) · 个人维护
 
 **机器学习与数据科学入门者的 A-Z 教程笔记本合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dr-mushtaq/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 62（+1）
 
 
 ---

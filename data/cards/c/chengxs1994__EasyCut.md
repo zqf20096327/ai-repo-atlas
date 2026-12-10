@@ -1,6 +1,6 @@
 # chengxs1994/EasyCut
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/chengxs1994/EasyCut) · [官网](https://chengxs1994.github.io/EasyCut/) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/chengxs1994/EasyCut) · [官网](https://chengxs1994.github.io/EasyCut/) · 个人维护 · 中文 README
 
 **纯浏览器本地视频剪辑器，可经 AI Skill 自然语言生成草稿**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chengxs1994/EasyCut 星数(近 4 点)"
-    x-axis ["2026-10-21", "2026-10-23", "2026-11-13", "2026-12-09"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-10-22", "2026-10-23", "2026-11-13", "2026-12-10"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-10-21 8 → 2026-12-09 10（+2）
+2026-10-22 8 → 2026-12-10 11（+3）
 
 
 ---

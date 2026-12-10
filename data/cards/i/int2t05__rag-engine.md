@@ -1,6 +1,6 @@
 # int2t05/rag-engine
 
-⭐ 10 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/int2t05/rag-engine) · [官网](https://rag.int2t.com) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/int2t05/rag-engine) · [官网](https://rag.int2t.com) · 个人维护 · 中文 README
 
 **开发者的 RAG 全栈工程模板：认证到评估闭环**
 
@@ -45,12 +45,12 @@ FastAPI + LangChain LCEL + Next.js 14 的检索增强生成全栈模板，覆盖
 ```mermaid
 xychart-beta
     title "int2t05/rag-engine 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

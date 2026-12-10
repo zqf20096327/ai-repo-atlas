@@ -1,6 +1,6 @@
 # spranab/brainstorm-mcp
 
-⭐ 74 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/spranab/brainstorm-mcp) · [官网](https://www.npmjs.com/package/brainstorm-mcp) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/spranab/brainstorm-mcp) · [官网](https://www.npmjs.com/package/brainstorm-mcp) · 个人维护
 
 **多模型多轮辩论的 MCP 服务器，输出结构化综合结论**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spranab/brainstorm-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-10 73 → 2026-12-09 74（+1）
+2026-11-11 73 → 2026-12-10 75（+2）
 
 
 ---

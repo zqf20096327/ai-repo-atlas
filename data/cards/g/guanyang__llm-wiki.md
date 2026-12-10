@@ -1,6 +1,6 @@
 # guanyang/llm-wiki
 
-⭐ 29 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/guanyang/llm-wiki) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/guanyang/llm-wiki) · 个人维护 · 中文 README
 
 **用 Obsidian + LLM Agent 持续维护的个人知识库方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guanyang/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

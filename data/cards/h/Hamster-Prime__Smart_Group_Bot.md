@@ -1,6 +1,6 @@
 # Hamster-Prime/Smart_Group_Bot
 
-⭐ 120 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Hamster-Prime/Smart_Group_Bot) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Hamster-Prime/Smart_Group_Bot) · 个人维护 · 中文 README
 
 **面向 Telegram 群主的 LLM 群聊管理与对话机器人**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hamster-Prime/Smart_Group_Bot 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
+    title "Hamster-Prime/Smart_Group_Bot 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 113 --> 121
-    line [114, 115, 116, 117, 118, 119, 120]
+    line [114, 115, 116, 117, 118, 119, 120, 119]
 ```
 
-2026-11-10 114 → 2026-12-09 120（+6）
+2026-11-11 114 → 2026-12-10 119（+5）
 
 
 ---

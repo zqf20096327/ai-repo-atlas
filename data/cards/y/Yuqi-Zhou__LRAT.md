@@ -1,6 +1,6 @@
 # Yuqi-Zhou/LRAT
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/Yuqi-Zhou/LRAT) · [官网](https://yuqi-zhou.github.io/LRAT-homepage/) · 组织维护 · 中文 README
+⭐ 65 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/Yuqi-Zhou/LRAT) · [官网](https://yuqi-zhou.github.io/LRAT-homepage/) · 组织维护 · 中文 README
 
 **从多步 agent 搜索轨迹训练检索器的研究代码库**
 
@@ -46,12 +46,12 @@ SIGIR 2026 论文 Learning to Retrieve from Agent Trajectories 的实现：提�
 ```mermaid
 xychart-beta
     title "Yuqi-Zhou/LRAT 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-02", "2026-12-10"]
     y-axis "stars" 63 --> 66
-    line [64, 65, 64, 64]
+    line [64, 65, 64, 65]
 ```
 
-2026-11-10 64 → 2026-12-09 64（+0）
+2026-11-11 64 → 2026-12-10 65（+1）
 
 
 ---

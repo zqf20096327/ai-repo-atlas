@@ -1,6 +1,6 @@
 # aj-archipelago/cortex
 
-⭐ 66 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/aj-archipelago/cortex) · [官网](https://www.npmjs.com/package/@aj-archipelago/cortex) · 个人维护
+⭐ 66 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aj-archipelago/cortex) · [官网](https://www.npmjs.com/package/@aj-archipelago/cortex) · 个人维护
 
 **开源 AI 后端控制平面：多模型路由、agent 工具与私有工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aj-archipelago/cortex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-10 66 → 2026-12-09 66（+0）
+2026-11-11 66 → 2026-12-10 66（+0）
 
 
 ---

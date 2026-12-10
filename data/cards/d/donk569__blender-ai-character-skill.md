@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "donk569/blender-ai-character-skill 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    title "donk569/blender-ai-character-skill 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 19
-    line [11, 14, 18]
+    line [11, 14, 18, 18]
 ```
 
-2026-12-06 11 → 2026-12-09 18（+7）
+2026-12-06 11 → 2026-12-10 18（+7）
 
 
 ---

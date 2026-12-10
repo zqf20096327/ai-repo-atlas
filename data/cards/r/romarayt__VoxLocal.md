@@ -1,6 +1,6 @@
 # romarayt/VoxLocal
 
-⭐ 13 · Swift · MIT · 推送 2026-07-14 · [GitHub](https://github.com/romarayt/VoxLocal) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-07-14 · [GitHub](https://github.com/romarayt/VoxLocal) · 个人维护
 
 **macOS 全局语音听写应用：本地 whisper.cpp 转写，可选本地 Ollama 润色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "romarayt/VoxLocal 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 12（-1）
 
 
 ---

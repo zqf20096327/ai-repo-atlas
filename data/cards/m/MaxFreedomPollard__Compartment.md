@@ -1,6 +1,6 @@
 # MaxFreedomPollard/Compartment
 
-⭐ 472 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MaxFreedomPollard/Compartment) · [官网](https://maxfreedompollard.github.io/Compartment/) · 个人维护
+⭐ 471 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MaxFreedomPollard/Compartment) · [官网](https://maxfreedompollard.github.io/Compartment/) · 个人维护
 
 **给 AI agent 的加密离线本地记忆库，MCP 接入多客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaxFreedomPollard/Compartment 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 461 --> 578
-    line [569, 485, 473, 472, 473, 472, 473, 470, 471, 472, 472]
+    line [569, 485, 473, 472, 473, 472, 473, 470, 471, 472, 471]
 ```
 
-2026-11-10 569 → 2026-12-09 472（-97）
+2026-11-11 569 → 2026-12-10 471（-98）
 
 
 ---

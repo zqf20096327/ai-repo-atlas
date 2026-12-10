@@ -1,6 +1,6 @@
 # opencairn-ai/cairn-site
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/opencairn-ai/cairn-site) · [官网](http://opencairn.ai/) · 组织维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/opencairn-ai/cairn-site) · [官网](http://opencairn.ai/) · 组织维护
 
 **主权开源 AI 栈 Cairn 的官网源码仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "opencairn-ai/cairn-site 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 3（+0）
 
 
 ---

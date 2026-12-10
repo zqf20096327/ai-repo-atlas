@@ -1,6 +1,6 @@
 # R3dShad0w7/PromptMe
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/R3dShad0w7/PromptMe) · 个人维护
+⭐ 116 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/R3dShad0w7/PromptMe) · 个人维护
 
 **故意含漏洞的 LLM 应用：以 CTF 挑战演示 OWASP LLM Top 10**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "R3dShad0w7/PromptMe 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 111 --> 116
-    line [112, 113, 114, 115]
+    title "R3dShad0w7/PromptMe 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 115, 116]
 ```
 
-2026-11-10 112 → 2026-12-09 115（+3）
+2026-11-11 112 → 2026-12-10 116（+4）
 
 
 ---

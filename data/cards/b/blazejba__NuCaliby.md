@@ -41,6 +41,18 @@ NuCaliby 是结构条件下的核苷酸序列设计模型：给定蛋白质骨�
 > L7: NuCaliby is a structure-conditioned nucleotide sequence design model. Given a protein backbone, it directly generate
 > L9: This repository contains the released checkpoint and the complete inference, evaluation, preprocessing, and training
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blazejba/NuCaliby 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5e3dbe4ece6c` · [字段定义](../../DATASET.md)*

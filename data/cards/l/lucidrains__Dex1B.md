@@ -1,6 +1,6 @@
 # lucidrains/Dex1B
 
-⭐ 32 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/lucidrains/Dex1B) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/Dex1B) · 个人维护
 
 **Dex1B 论文 DexSimple 生成模型与数据管线的 PyTorch 实现**
 
@@ -44,12 +44,12 @@ lucidrains 对 UCSD Ye 等人 Dex1B 论文（Learning with 1B Demonstrations for
 ```mermaid
 xychart-beta
     title "lucidrains/Dex1B 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 33（+2）
 
 
 ---

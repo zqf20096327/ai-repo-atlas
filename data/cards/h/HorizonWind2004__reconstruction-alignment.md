@@ -1,6 +1,6 @@
 # HorizonWind2004/reconstruction-alignment
 
-⭐ 420 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/HorizonWind2004/reconstruction-alignment) · [官网](https://reconstruction-alignment.github.io/) · 组织维护 · 中文 README
+⭐ 421 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/HorizonWind2004/reconstruction-alignment) · [官网](https://reconstruction-alignment.github.io/) · 组织维护 · 中文 README
 
 **统一多模态模型的自监督后训练方法与训练代码（ICLR 2026）**
 
@@ -47,12 +47,12 @@ RecA 是针对预训练统一多模态模型（UMMs）的自监督后训练方�
 ```mermaid
 xychart-beta
     title "HorizonWind2004/reconstruction-alignment 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 418 --> 421
-    line [419, 420, 420]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 418 --> 422
+    line [419, 420, 421]
 ```
 
-2026-11-10 419 → 2026-12-09 420（+1）
+2026-11-11 419 → 2026-12-10 421（+2）
 
 
 ---

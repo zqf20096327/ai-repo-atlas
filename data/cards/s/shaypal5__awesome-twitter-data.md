@@ -1,6 +1,6 @@
 # shaypal5/awesome-twitter-data
 
-⭐ 1,141 · CC0-1.0 · 推送 2026-05-29 · [GitHub](https://github.com/shaypal5/awesome-twitter-data) · 个人维护
+⭐ 1,142 · CC0-1.0 · 推送 2026-05-29 · [GitHub](https://github.com/shaypal5/awesome-twitter-data) · 个人维护
 
 **Twitter 数据集与相关资源的策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "shaypal5/awesome-twitter-data 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1137 --> 1142
-    line [1139, 1138, 1139, 1140, 1141]
+    title "shaypal5/awesome-twitter-data 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1137 --> 1143
+    line [1139, 1138, 1139, 1140, 1141, 1142]
 ```
 
-2026-11-10 1,139 → 2026-12-09 1,141（+2）
+2026-11-11 1,139 → 2026-12-10 1,142（+3）
 
 
 ---

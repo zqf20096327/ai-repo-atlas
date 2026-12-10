@@ -1,6 +1,6 @@
 # modern-fortran/neural-fortran
 
-⭐ 480 · Fortran · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modern-fortran/neural-fortran) · 组织维护
+⭐ 481 · Fortran · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modern-fortran/neural-fortran) · 组织维护
 
 **Fortran 并行深度学习框架，供科研开发者训练推理神经网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modern-fortran/neural-fortran 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 477 --> 481
-    line [479, 478, 479, 480, 480]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 477 --> 482
+    line [479, 478, 479, 480, 481]
 ```
 
-2026-11-10 479 → 2026-12-09 480（+1）
+2026-11-11 479 → 2026-12-10 481（+2）
 
 
 ---

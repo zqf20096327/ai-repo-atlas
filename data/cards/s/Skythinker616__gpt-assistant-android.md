@@ -1,6 +1,6 @@
 # Skythinker616/gpt-assistant-android
 
-⭐ 910 · Java · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/Skythinker616/gpt-assistant-android) · 个人维护 · 中文 README
+⭐ 911 · Java · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/Skythinker616/gpt-assistant-android) · 个人维护 · 中文 README
 
 **安卓全场景 GPT 助手：音量键唤起语音对话，支持联网与智能体操控手机**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Skythinker616/gpt-assistant-android 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 907 --> 911
-    line [909, 908, 909, 910]
+    title "Skythinker616/gpt-assistant-android 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 907 --> 912
+    line [909, 908, 909, 910, 911]
 ```
 
-2026-11-10 909 → 2026-12-09 910（+1）
+2026-11-11 909 → 2026-12-10 911（+2）
 
 
 ---

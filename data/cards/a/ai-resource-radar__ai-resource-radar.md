@@ -1,6 +1,6 @@
 # ai-resource-radar/ai-resource-radar
 
-⭐ 18 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/ai-resource-radar/ai-resource-radar) · [官网](https://ai-resource-radar.github.io/ai-resource-radar/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/ai-resource-radar/ai-resource-radar) · [官网](https://ai-resource-radar.github.io/ai-resource-radar/) · 个人维护 · 中文 README
 
 **免费 AI API 与 GPU 资源的每日核验追踪仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-resource-radar/ai-resource-radar 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 9 --> 19
-    line [10, 11, 12, 13, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 9 --> 20
+    line [10, 11, 12, 13, 15, 16, 17, 18, 19]
 ```
 
-2026-11-10 10 → 2026-12-09 18（+8）
+2026-11-11 10 → 2026-12-10 19（+9）
 
 
 ---

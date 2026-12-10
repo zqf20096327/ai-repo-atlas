@@ -1,6 +1,6 @@
 # 2005selene2005-a11y/susu-phone-agent
 
-⭐ 41 · Java · MIT · 推送 2026-08-22 · [GitHub](https://github.com/2005selene2005-a11y/susu-phone-agent) · 个人维护
+⭐ 42 · Java · MIT · 推送 2026-08-22 · [GitHub](https://github.com/2005selene2005-a11y/susu-phone-agent) · 个人维护
 
 **通过 MCP + Shizuku 让 Claude Code 控制真实 Android 设备的桥接工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "2005selene2005-a11y/susu-phone-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 42（+1）
 
 
 ---

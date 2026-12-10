@@ -1,6 +1,6 @@
 # garylab/resumis
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/garylab/resumis) · [官网](https://resumis.com) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/garylab/resumis) · [官网](https://resumis.com) · 个人维护
 
 **浏览器内的 Markdown 简历编辑器，保存到 GitHub 仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "garylab/resumis 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-13", "2026-12-10"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-13 7 → 2026-12-09 7（+0）
+2026-11-13 7 → 2026-12-10 7（+0）
 
 
 ---

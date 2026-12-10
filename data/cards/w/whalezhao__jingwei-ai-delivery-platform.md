@@ -1,6 +1,6 @@
 # whalezhao/jingwei-ai-delivery-platform
 
-⭐ 3 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/whalezhao/jingwei-ai-delivery-platform) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/whalezhao/jingwei-ai-delivery-platform) · 个人维护 · 中文 README
 
 **AI 驱动的研发交付平台：需求到合入全流程服务化**
 
@@ -40,6 +40,18 @@
 > L14: > 「人员 → 研发组 → 项目 → 需求 → 计划 → AI 开发任务 → MR → CI → 合入 → 功能测试 → 通知」全流程服务化系统。
 > L23: - **Agent 开发**：方案一键派发为开发任务，runner 节点领任务，驱动 claude 在独立 worktree 里写代码、推送分支、建 MR；
 > L47: |LLM|人员 → 研发组 → 项目三级配置解析（`vega/llm.py`），runner 侧 claude CLI|需求/方案/评审/CI 分析共用一套解析链|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whalezhao/jingwei-ai-delivery-platform 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # OSUPCVLab/SegFormer3D
 
-⭐ 222 · Python · GPL-3.0 · 推送 2026-03-21 · [GitHub](https://github.com/OSUPCVLab/SegFormer3D) · [官网](https://osupcvlab.github.io/SegFormer3D/) · 组织维护
+⭐ 223 · Python · GPL-3.0 · 推送 2026-03-21 · [GitHub](https://github.com/OSUPCVLab/SegFormer3D) · [官网](https://osupcvlab.github.io/SegFormer3D/) · 组织维护
 
 **CVPR 2024 论文官方实现：3D 医学图像分割 Transformer 架构**
 
@@ -45,12 +45,12 @@ SegFormer3D 的官方 PyTorch 实现，发表于 CVPR 2024 DEF-AI-MIA workshop�
 ```mermaid
 xychart-beta
     title "OSUPCVLab/SegFormer3D 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 220 --> 223
-    line [222, 221, 222, 222]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 220 --> 224
+    line [222, 221, 222, 223]
 ```
 
-2026-11-10 222 → 2026-12-09 222（+0）
+2026-11-11 222 → 2026-12-10 223（+1）
 
 
 ---

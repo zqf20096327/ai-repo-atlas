@@ -46,12 +46,12 @@ hanzili/comet-mcp 的增强分支：以 MCP 服务器形式桥接 Claude Code �
 ```mermaid
 xychart-beta
     title "RapierCraft/Perplexity-Comet-MCP 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-10 53 → 2026-12-09 54（+1）
+2026-11-11 53 → 2026-12-10 54（+1）
 
 
 ---

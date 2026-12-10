@@ -1,6 +1,6 @@
 # gilsonnogueira/notebooklm-para-concursos
 
-⭐ 75 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gilsonnogueira/notebooklm-para-concursos) · 个人维护
+⭐ 76 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gilsonnogueira/notebooklm-para-concursos) · 个人维护
 
 **面向巴西公考考生的 AI 学习方法论：19 个提示词+NotebookLM/Gemini**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gilsonnogueira/notebooklm-para-concursos 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 66 --> 76
-    line [67, 68, 69, 70, 71, 72, 73, 74, 75]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 67 --> 77
+    line [68, 69, 70, 71, 72, 73, 74, 75, 76]
 ```
 
-2026-11-10 67 → 2026-12-09 75（+8）
+2026-11-11 68 → 2026-12-10 76（+8）
 
 
 ---

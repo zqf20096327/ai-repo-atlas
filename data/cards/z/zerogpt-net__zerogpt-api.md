@@ -41,6 +41,18 @@ ZeroGPT AI 文本检测 API 的使用文档与示例代码仓库：发送文本�
 > L24: |🧠 **Clear verdict**|`AI` or `Human`, with a strength score and tier.|
 > L303: No. The API needs a paid plan, starting with API Pro at $9.89 per month.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zerogpt-net/zerogpt-api 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-09 15 → 2026-12-10 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7beb2c4d4831` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # morphik-org/morphik-core
 
-⭐ 3,723 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/morphik-org/morphik-core) · [官网](https://morphik.ai/docs) · 组织维护
+⭐ 3,722 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/morphik-org/morphik-core) · [官网](https://morphik.ai/docs) · 组织维护
 
 **面向开发者的多模态检索引擎，处理图文文档的存取与检索**
 
@@ -44,13 +44,13 @@ Morphik Core 是一个开源（source-available，BSL 1.1）的多模态检索�
 
 ```mermaid
 xychart-beta
-    title "morphik-org/morphik-core 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
+    title "morphik-org/morphik-core 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3719 --> 3724
-    line [3720, 3721, 3722, 3721, 3722, 3723, 3722, 3723, 3722, 3723]
+    line [3720, 3721, 3722, 3721, 3722, 3723, 3722, 3723, 3722, 3723, 3722]
 ```
 
-2026-11-10 3,720 → 2026-12-09 3,723（+3）
+2026-11-11 3,720 → 2026-12-10 3,722（+2）
 
 
 ---

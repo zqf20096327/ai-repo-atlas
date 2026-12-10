@@ -1,6 +1,6 @@
 # AixleHQ/flow
 
-⭐ 45 · Ruby · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
+⭐ 48 · Ruby · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
 
 **团队级 AI 编码 agent 编排控制台：看板触发容器化工作流**
 
@@ -40,6 +40,18 @@
 > L29: Aixle Flow is the layer above the agent — the Kanban board, the workflow
 > L37: - **Container-isolated** agent execution (Claude Code, Cursor CLI, Codex, Gemini CLI, Antigravity CLI, Grok CLI, Ki
 > L40: - **Temporal** under the hood for durable, long-running runs
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AixleHQ/flow 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 44 --> 49
+    line [45, 48]
+```
+
+2026-12-09 45 → 2026-12-10 48（+3）
 
 
 ---

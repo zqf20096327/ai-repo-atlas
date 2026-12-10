@@ -1,6 +1,6 @@
 # vritravaibhav/a2ui_kit
 
-⭐ 3 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
+⭐ 3 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
 
 **把 AI Agent 的 A2UI JSON 渲染为 Flutter 原生组件的 UI 库**
 
@@ -39,6 +39,18 @@
 
 > L5: Generative UI for Flutter. Your AI agent sends A2UI
 > L13: `a2ui_core` (A2UI 1.0), so an agent
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vritravaibhav/a2ui_kit 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

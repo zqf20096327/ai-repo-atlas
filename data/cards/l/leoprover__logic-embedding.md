@@ -1,6 +1,6 @@
 # leoprover/logic-embedding
 
-⭐ 11 · Scala · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/leoprover/logic-embedding) · 个人维护
+⭐ 12 · Scala · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/leoprover/logic-embedding) · 个人维护
 
 **将非经典逻辑 TPTP 问题编码为经典逻辑的工具与运行时库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leoprover/logic-embedding 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    line [12, 11, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 11（-1）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

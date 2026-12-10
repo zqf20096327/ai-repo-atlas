@@ -1,6 +1,6 @@
 # AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects
 
-⭐ 111 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects) · 个人维护
 
 **面向 GenAI 工程师的 12 阶学习路线图与项目集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 103 --> 112
-    line [104, 106, 105, 106, 108, 109, 110, 111, 111]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 103 --> 113
+    line [104, 106, 105, 106, 108, 109, 110, 111, 112]
 ```
 
-2026-11-10 104 → 2026-12-09 111（+7）
+2026-11-11 104 → 2026-12-10 112（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # IMGMANISME/clipen
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/IMGMANISME/clipen) · [官网](https://www.npmjs.com/package/@clipen/clipen-cli) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/IMGMANISME/clipen) · [官网](https://www.npmjs.com/package/@clipen/clipen-cli) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 在 Mac 本机剪辑视频，支持时间线审片注记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IMGMANISME/clipen 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sjkncs/daily_stock_analysis
 
-⭐ 25 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/sjkncs/daily_stock_analysis) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/sjkncs/daily_stock_analysis) · 个人维护 · 中文 README
 
 **AI 大模型驱动的 A股/港股/美股自选股每日分析与推送系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sjkncs/daily_stock_analysis 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 29
+    line [25, 28]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 28（+3）
 
 
 ---

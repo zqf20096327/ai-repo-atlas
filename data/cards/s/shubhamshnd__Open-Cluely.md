@@ -1,6 +1,6 @@
 # shubhamshnd/Open-Cluely
 
-⭐ 206 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shubhamshnd/Open-Cluely) · [官网](https://github.com/shubhamshnd/Open-Cluely) · 个人维护
+⭐ 210 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shubhamshnd/Open-Cluely) · [官网](https://github.com/shubhamshnd/Open-Cluely) · 个人维护
 
 **面试与会议用的实时 AI 助手桌面应用：转录+截屏+生成回答**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，将 AssemblyAI 流式转录、屏幕截图与 Gemini 生
 
 ```mermaid
 xychart-beta
-    title "shubhamshnd/Open-Cluely 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 194 --> 207
-    line [195, 196, 197, 198, 203, 205, 206]
+    title "shubhamshnd/Open-Cluely 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 194 --> 211
+    line [195, 196, 197, 198, 203, 205, 206, 210]
 ```
 
-2026-11-10 195 → 2026-12-09 206（+11）
+2026-11-11 195 → 2026-12-10 210（+15）
 
 
 ---

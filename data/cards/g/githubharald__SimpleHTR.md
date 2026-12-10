@@ -1,6 +1,6 @@
 # githubharald/SimpleHTR
 
-⭐ 2,195 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/githubharald/SimpleHTR) · [官网](https://harald-scheidl.medium.com/2326a3487cd5) · 个人维护
+⭐ 2,197 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/githubharald/SimpleHTR) · [官网](https://harald-scheidl.medium.com/2326a3487cd5) · 个人维护
 
 **基于 TensorFlow 的手写文本识别系统，输入词/行图像输出文本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "githubharald/SimpleHTR 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 2189 --> 2196
-    line [2192, 2193, 2191, 2190, 2191, 2193, 2195]
+    title "githubharald/SimpleHTR 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2189 --> 2198
+    line [2192, 2193, 2191, 2190, 2191, 2193, 2195, 2197]
 ```
 
-2026-11-10 2,192 → 2026-12-09 2,195（+3）
+2026-11-11 2,192 → 2026-12-10 2,197（+5）
 
 
 ---

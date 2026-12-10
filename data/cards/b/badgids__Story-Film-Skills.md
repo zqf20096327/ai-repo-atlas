@@ -1,6 +1,6 @@
 # badgids/Story-Film-Skills
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/badgids/Story-Film-Skills) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/badgids/Story-Film-Skills) · 个人维护
 
 **面向 AI agent 的本地故事与电影全流程制作技能套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "badgids/Story-Film-Skills 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-25 10 → 2026-12-09 13（+3）
+2026-11-25 10 → 2026-12-10 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # chenxingqiang/awsome-openai-paper
 
-⭐ 20 · Python · 推送 2026-12-08 · [GitHub](https://github.com/chenxingqiang/awsome-openai-paper) · 个人维护
+⭐ 20 · 推送 2026-12-08 · [GitHub](https://github.com/chenxingqiang/awsome-openai-paper) · 个人维护
 
 **OpenAI/Anthropic/DeepSeek 论文与系统卡人工核验阅读清单**
 
@@ -39,6 +39,18 @@
 
 > L1: # Papers from OpenAI, Anthropic, and DeepSeek
 > L3: A checked reading list for three labs that publish faster than most of us can read. Every row comes from a lab resea
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenxingqiang/awsome-openai-paper 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-09 20 → 2026-12-10 20（+0）
 
 
 ---

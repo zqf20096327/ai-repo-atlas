@@ -1,6 +1,6 @@
 # yui0/catseye
 
-⭐ 33 · C · 推送 2026-12-06 · [GitHub](https://github.com/yui0/catseye) · 个人维护 · 中文 README
+⭐ 33 · C · 推送 2026-12-09 · [GitHub](https://github.com/yui0/catseye) · 个人维护 · 中文 README
 
 **C 语言单头文件神经网络库，直接训练与推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yui0/catseye 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 33（+0）
 
 
 ---

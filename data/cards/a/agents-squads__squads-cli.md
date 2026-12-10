@@ -1,6 +1,6 @@
 # agents-squads/squads-cli
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agents-squads/squads-cli) · [官网](https://agents-squads.com) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agents-squads/squads-cli) · [官网](https://agents-squads.com) · 组织维护
 
 **终端里管理 AI agent 小队的 CLI，markdown 定义、git 跟踪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agents-squads/squads-cli 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-10 56 → 2026-12-09 56（+0）
+2026-11-11 56 → 2026-12-10 56（+0）
 
 
 ---

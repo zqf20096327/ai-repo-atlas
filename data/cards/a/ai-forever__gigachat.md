@@ -1,6 +1,6 @@
 # ai-forever/gigachat
 
-⭐ 179 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ai-forever/gigachat) · 组织维护
+⭐ 180 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ai-forever/gigachat) · 组织维护
 
 **GigaChat 大模型 REST API 的 Python SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-forever/gigachat 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 172 --> 180
-    line [173, 174, 175, 176, 177, 179, 179]
+    title "ai-forever/gigachat 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 173 --> 181
+    line [174, 175, 176, 177, 179, 180]
 ```
 
-2026-11-10 173 → 2026-12-09 179（+6）
+2026-11-11 174 → 2026-12-10 180（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/cryptids
 
-⭐ 79 · Lean · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
+⭐ 79 · Lean · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
 **图灵机停机问题与数学猜想的 Lean 4 形式化证明库**
 
@@ -45,12 +45,12 @@ Google DeepMind 维护的两个 Lean 4 形式化库：Cryptids/ 为哥德巴赫�
 ```mermaid
 xychart-beta
     title "google-deepmind/cryptids 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 72 --> 80
-    line [73, 74, 75, 76, 75, 76, 75, 76, 77, 79]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 73 --> 80
+    line [74, 75, 76, 75, 76, 75, 76, 77, 79, 79]
 ```
 
-2026-11-10 73 → 2026-12-09 79（+6）
+2026-11-11 74 → 2026-12-10 79（+5）
 
 
 ---

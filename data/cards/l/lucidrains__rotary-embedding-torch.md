@@ -1,6 +1,6 @@
 # lucidrains/rotary-embedding-torch
 
-⭐ 826 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lucidrains/rotary-embedding-torch) · 个人维护
+⭐ 827 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lucidrains/rotary-embedding-torch) · 个人维护
 
 **PyTorch 开发者为 transformer 添加旋转位置编码的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/rotary-embedding-torch 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10"]
     y-axis "stars" 825 --> 830
-    line [827, 828, 829, 828, 826, 826]
+    line [827, 828, 829, 828, 826, 827]
 ```
 
-2026-11-10 827 → 2026-12-09 826（-1）
+2026-11-11 827 → 2026-12-10 827（+0）
 
 
 ---

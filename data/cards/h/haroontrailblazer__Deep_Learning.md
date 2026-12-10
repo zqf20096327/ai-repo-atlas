@@ -1,6 +1,6 @@
 # haroontrailblazer/Deep_Learning
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-14 · [GitHub](https://github.com/haroontrailblazer/Deep_Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的深度学习算法实现合集**
 

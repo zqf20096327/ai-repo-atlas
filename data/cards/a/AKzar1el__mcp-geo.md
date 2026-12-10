@@ -1,6 +1,6 @@
 # AKzar1el/mcp-geo
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://geo-mcp.digestseo.com/audit) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://geo-mcp.digestseo.com/audit) · 组织维护
 
 **自托管 MCP 服务器：追踪品牌在七个 AI 搜索面中的提及与引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AKzar1el/mcp-geo 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10"]
     y-axis "stars" 37 --> 62
     line [40, 39, 40, 51, 55, 54, 59, 60, 60]
 ```
 
-2026-11-10 40 → 2026-12-09 60（+20）
+2026-11-11 40 → 2026-12-10 60（+20）
 
 
 ---

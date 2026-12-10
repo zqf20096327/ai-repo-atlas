@@ -1,6 +1,6 @@
 # sammcj/agentic-coding
 
-⭐ 174 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sammcj/agentic-coding) · [官网](https://smcleod.net) · 个人维护
+⭐ 172 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sammcj/agentic-coding) · [官网](https://smcleod.net) · 个人维护
 
 **面向开发者的 agentic coding 规则、技能与模板集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sammcj/agentic-coding 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 169 --> 176
-    line [170, 171, 172, 173, 174, 175, 174, 174]
+    line [170, 171, 172, 173, 174, 175, 174, 172]
 ```
 
-2026-11-10 170 → 2026-12-09 174（+4）
+2026-11-11 170 → 2026-12-10 172（+2）
 
 
 ---

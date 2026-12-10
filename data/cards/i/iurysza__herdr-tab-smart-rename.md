@@ -1,6 +1,6 @@
 # iurysza/herdr-tab-smart-rename
 
-⭐ 78 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/iurysza/herdr-tab-smart-rename) · 个人维护
+⭐ 79 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/iurysza/herdr-tab-smart-rename) · 个人维护
 
 **为 Herdr 终端标签页自动生成任务语义名称的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iurysza/herdr-tab-smart-rename 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 76 --> 80
+    line [77, 78, 79]
 ```
 
-2026-11-10 77 → 2026-12-09 78（+1）
+2026-11-11 77 → 2026-12-10 79（+2）
 
 
 ---

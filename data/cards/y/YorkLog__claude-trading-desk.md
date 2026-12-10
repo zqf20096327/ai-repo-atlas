@@ -40,6 +40,18 @@
 > L24: - **Claude 做判断**：研判主线、裁决持仓、盘中决定买什么卖什么，每个判断都要带数据来源和证伪条件。
 > L51: |`mcp-servers/`|5 个 MCP Server，200 多个工具，Claude 靠它们读写系统|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YorkLog/claude-trading-desk 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c4380340045e` · [字段定义](../../DATASET.md)*

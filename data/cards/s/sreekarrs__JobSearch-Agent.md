@@ -1,6 +1,6 @@
 # sreekarrs/JobSearch-Agent
 
-⭐ 70 · Python · GPL-3.0 · 推送 2026-01-19 · [GitHub](https://github.com/sreekarrs/JobSearch-Agent) · 个人维护
+⭐ 71 · Python · GPL-3.0 · 推送 2026-01-19 · [GitHub](https://github.com/sreekarrs/JobSearch-Agent) · 个人维护
 
 **求职者自动化求职工具：LinkedIn 抓取+AI 生成简历与求职信**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sreekarrs/JobSearch-Agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-10 70 → 2026-12-09 70（+0）
+2026-11-11 70 → 2026-12-10 71（+1）
 
 
 ---

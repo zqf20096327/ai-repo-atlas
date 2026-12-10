@@ -1,6 +1,6 @@
 # NoEdgeAI/pdfdeal
 
-⭐ 287 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/NoEdgeAI/pdfdeal) · [官网](https://noedgeai.github.io/pdfdeal-docs/) · 个人维护 · 中文 README
+⭐ 288 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/NoEdgeAI/pdfdeal) · [官网](https://noedgeai.github.io/pdfdeal-docs/) · 个人维护 · 中文 README
 
 **Doc2X OCR API 的 Python 封装，附 PDF/Markdown 处理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NoEdgeAI/pdfdeal 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 286 --> 289
-    line [288, 287, 287]
+    line [288, 287, 288]
 ```
 
-2026-11-10 288 → 2026-12-09 287（-1）
+2026-11-11 288 → 2026-12-10 288（+0）
 
 
 ---

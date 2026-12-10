@@ -1,6 +1,6 @@
 # yyaadet/autosrt_page
 
-⭐ 68 · Swift · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/yyaadet/autosrt_page) · [官网](https://yyaadet.github.io/autosrt_page/) · 个人维护 · 中文 README
+⭐ 69 · Swift · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/yyaadet/autosrt_page) · [官网](https://yyaadet.github.io/autosrt_page/) · 个人维护 · 中文 README
 
 **macOS 离线双语言幕生成应用：从视频自动产出字幕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yyaadet/autosrt_page 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-11-10 68 → 2026-12-09 68（+0）
+2026-11-11 68 → 2026-12-10 69（+1）
 
 
 ---

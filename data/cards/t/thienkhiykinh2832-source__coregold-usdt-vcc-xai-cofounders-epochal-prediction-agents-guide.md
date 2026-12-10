@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 124
-    line [9, 23, 35, 52, 68, 95, 105, 111, 114]
+    line [9, 23, 35, 52, 68, 95, 105, 111, 114, 114]
 ```
 
-2026-11-26 9 → 2026-12-09 114（+105）
+2026-11-26 9 → 2026-12-10 114（+105）
 
 
 ---

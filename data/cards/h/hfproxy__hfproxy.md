@@ -1,6 +1,6 @@
 # hfproxy/hfproxy
 
-⭐ 8 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hfproxy/hfproxy) · 组织维护
+⭐ 8 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hfproxy/hfproxy) · 组织维护
 
 **面向组织的自托管 Hugging Face Hub 私有缓存代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hfproxy/hfproxy 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-10 7 → 2026-12-09 8（+1）
+2026-11-11 7 → 2026-12-10 8（+1）
 
 
 ---

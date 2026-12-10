@@ -1,6 +1,6 @@
 # GuqierMcl/NexusPilot
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/GuqierMcl/NexusPilot) · [官网](https://nexuspilot.dev) · 个人维护 · 中文 README
+⭐ 135 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/GuqierMcl/NexusPilot) · [官网](https://nexuspilot.dev) · 个人维护 · 中文 README
 
 **AI 原生跨平台数据库工作台：自然语言查询与操作多种数据库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GuqierMcl/NexusPilot 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 127 --> 135
-    line [129, 128, 130, 131, 132, 133, 134, 134]
+    title "GuqierMcl/NexusPilot 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 127 --> 136
+    line [128, 130, 131, 132, 133, 134, 135]
 ```
 
-2026-11-10 129 → 2026-12-09 134（+5）
+2026-11-11 128 → 2026-12-10 135（+7）
 
 
 ---

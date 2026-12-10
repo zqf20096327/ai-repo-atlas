@@ -1,6 +1,6 @@
 # metareflection/formal-disco
 
-⭐ 15 · Python · 推送 2026-12-05 · [GitHub](https://github.com/metareflection/formal-disco) · [官网](https://arxiv.org/abs/2607.04631) · 组织维护
+⭐ 15 · Python · 推送 2026-12-09 · [GitHub](https://github.com/metareflection/formal-disco) · [官网](https://arxiv.org/abs/2607.04631) · 组织维护
 
 **分布式 LLM 工作流框架：大规模生成并自改进形式化验证程序**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metareflection/formal-disco 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 15（+0）
 
 
 ---

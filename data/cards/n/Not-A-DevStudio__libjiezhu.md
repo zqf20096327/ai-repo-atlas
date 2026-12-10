@@ -40,6 +40,18 @@ Jiezhu 是一个跨语言、跨平台的系统提示词注入框架，通过在�
 > L13: **Jiezhu** (接住) is a cross-language, cross-platform system prompt injection framework. Its design goal is to **demo
 > L83: - **Python Version**: Monkey Patches SDK (currently OpenAI and Anthropic SDK), ensuring 100% compatibility with exi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Not-A-DevStudio/libjiezhu 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `297949d50b5e` · [字段定义](../../DATASET.md)*

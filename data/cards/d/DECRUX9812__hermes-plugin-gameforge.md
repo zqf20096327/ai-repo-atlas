@@ -1,6 +1,6 @@
 # DECRUX9812/hermes-plugin-gameforge
 
-⭐ 59 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/DECRUX9812/hermes-plugin-gameforge) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/DECRUX9812/hermes-plugin-gameforge) · 个人维护
 
 **Hermes Agent 的游戏开发插件：生成素材、多引擎构建、自动试玩**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DECRUX9812/hermes-plugin-gameforge 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 45 --> 60
-    line [46, 47, 48, 49, 50, 51, 54, 57, 58, 59, 59]
+    title "DECRUX9812/hermes-plugin-gameforge 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 46 --> 61
+    line [47, 48, 49, 50, 51, 54, 57, 58, 59, 60]
 ```
 
-2026-11-10 46 → 2026-12-09 59（+13）
+2026-11-11 47 → 2026-12-10 60（+13）
 
 
 ---

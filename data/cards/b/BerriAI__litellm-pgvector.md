@@ -44,13 +44,13 @@ FastAPI 应用，提供 OpenAI Vector Stores 兼容的 HTTP 端点：创建/列�
 
 ```mermaid
 xychart-beta
-    title "BerriAI/litellm-pgvector 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-28", "2026-12-09"]
+    title "BerriAI/litellm-pgvector 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 90 --> 95
-    line [91, 92, 93, 94]
+    line [91, 92, 93, 94, 94]
 ```
 
-2026-11-10 91 → 2026-12-09 94（+3）
+2026-11-11 91 → 2026-12-10 94（+3）
 
 
 ---

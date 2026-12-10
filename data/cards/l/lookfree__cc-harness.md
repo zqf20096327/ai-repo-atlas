@@ -1,6 +1,6 @@
 # lookfree/cc-harness
 
-⭐ 52 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/lookfree/cc-harness) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/lookfree/cc-harness) · 个人维护 · 中文 README
 
 **给 Claude Code 用户的桌面观测工作台：可视化子代理拓扑与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lookfree/cc-harness 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 50 --> 54
+    line [51, 52, 53]
 ```
 
-2026-11-10 51 → 2026-12-09 52（+1）
+2026-11-11 51 → 2026-12-10 53（+2）
 
 
 ---

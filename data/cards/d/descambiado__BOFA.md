@@ -1,6 +1,6 @@
 # descambiado/BOFA
 
-⭐ 10 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/descambiado/BOFA) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/descambiado/BOFA) · 个人维护
 
 **面向授权安全工作流的本地优先运行时，附去重与 AI 副驾**
 
@@ -46,12 +46,12 @@ BOFA 是用于授权安全工作流（漏洞赏金、授权渗透测试）的本
 ```mermaid
 xychart-beta
     title "descambiado/BOFA 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

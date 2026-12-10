@@ -1,6 +1,6 @@
 # AlexanderFabisch/gmr
 
-⭐ 200 · Python · BSD-3-Clause · 推送 2026-01-12 · [GitHub](https://github.com/AlexanderFabisch/gmr) · [官网](https://alexanderfabisch.github.io/gmr/) · 个人维护
+⭐ 201 · Python · BSD-3-Clause · 推送 2026-01-12 · [GitHub](https://github.com/AlexanderFabisch/gmr) · [官网](https://alexanderfabisch.github.io/gmr/) · 个人维护
 
 **Python 高斯混合模型库：用 GMM 做聚类与回归预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlexanderFabisch/gmr 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 199 --> 202
-    line [201, 200, 200]
+    line [201, 200, 201]
 ```
 
-2026-11-10 201 → 2026-12-09 200（-1）
+2026-11-11 201 → 2026-12-10 201（+0）
 
 
 ---

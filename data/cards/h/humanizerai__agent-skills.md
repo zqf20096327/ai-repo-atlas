@@ -1,6 +1,6 @@
 # humanizerai/agent-skills
 
-⭐ 60 · MIT · 推送 2026-02-05 · [GitHub](https://github.com/humanizerai/agent-skills) · [官网](https://humanizerai.com) · 组织维护
+⭐ 61 · MIT · 推送 2026-02-05 · [GitHub](https://github.com/humanizerai/agent-skills) · [官网](https://humanizerai.com) · 组织维护
 
 **面向 Claude Code 等 Agent 的 AI 检测与文本拟人化技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "humanizerai/agent-skills 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 54 --> 61
-    line [55, 56, 57, 58, 59, 60]
+    title "humanizerai/agent-skills 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 54 --> 62
+    line [55, 56, 57, 58, 59, 60, 61]
 ```
 
-2026-11-10 55 → 2026-12-09 60（+5）
+2026-11-11 55 → 2026-12-10 61（+6）
 
 
 ---

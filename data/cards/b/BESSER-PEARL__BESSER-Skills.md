@@ -1,6 +1,6 @@
 # BESSER-PEARL/BESSER-Skills
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/BESSER-PEARL/BESSER-Skills) · [官网](https://besser.readthedocs.io) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/BESSER-PEARL/BESSER-Skills) · [官网](https://besser.readthedocs.io) · 组织维护
 
 **给 AI 编程代理注入 BESSER 建模知识的技能包**
 
@@ -46,12 +46,12 @@ BESSER 低代码平台的 Agent Skills 集合，包含 besser-user、besser-gene
 ```mermaid
 xychart-beta
     title "BESSER-PEARL/BESSER-Skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-14", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-14 10 → 2026-12-09 10（+0）
+2026-11-14 10 → 2026-12-10 11（+1）
 
 
 ---

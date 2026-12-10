@@ -1,6 +1,6 @@
 # iktok90-design/ai-smart-contract-auditor
 
-⭐ 31 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/iktok90-design/ai-smart-contract-auditor) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/iktok90-design/ai-smart-contract-auditor) · 组织维护
 
 **面向 Claude Code 的智能合约安全审计插件**
 
@@ -46,12 +46,12 @@ AuditSentry 是运行于 Claude Code 的安全审计工具，通过 13 个 MCP �
 ```mermaid
 xychart-beta
     title "iktok90-design/ai-smart-contract-auditor 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-30", "2026-12-10"]
     y-axis "stars" 30 --> 37
     line [36, 32, 31, 31]
 ```
 
-2026-11-10 36 → 2026-12-09 31（-5）
+2026-11-11 36 → 2026-12-10 31（-5）
 
 
 ---

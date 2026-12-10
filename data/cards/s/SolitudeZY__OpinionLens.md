@@ -1,6 +1,6 @@
 # SolitudeZY/OpinionLens
 
-⭐ 55 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
 
 **面向个人与中小团队的社媒舆情采集 + AI 报告 Windows 桌面工具**
 
@@ -45,13 +45,13 @@ Electron + FastAPI sidecar 桌面应用，以运行时 patch 包装 MediaCrawler
 
 ```mermaid
 xychart-beta
-    title "SolitudeZY/OpinionLens 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 59
-    line [14, 29, 37, 38, 41, 42, 50, 51, 52, 53, 54, 55]
+    title "SolitudeZY/OpinionLens 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 61
+    line [14, 29, 37, 38, 41, 42, 50, 51, 52, 53, 54, 55, 57]
 ```
 
-2026-11-20 14 → 2026-12-09 55（+41）
+2026-11-20 14 → 2026-12-10 57（+43）
 
 
 ---

@@ -1,6 +1,6 @@
 # mahmoodlab/3DCPath-datasets
 
-⭐ 59 · 推送 2026-11-24 · [GitHub](https://github.com/mahmoodlab/3DCPath-datasets) · 组织维护
+⭐ 60 · 推送 2026-11-24 · [GitHub](https://github.com/mahmoodlab/3DCPath-datasets) · 组织维护
 
 **3D 计算病理学公开数据集汇编，服务研究者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahmoodlab/3DCPath-datasets 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 57, 58, 59]
+    x-axis ["2026-11-11", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 55 --> 61
+    line [56, 57, 58, 59, 60]
 ```
 
-2026-11-10 55 → 2026-12-09 59（+4）
+2026-11-11 56 → 2026-12-10 60（+4）
 
 
 ---

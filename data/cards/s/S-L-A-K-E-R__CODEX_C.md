@@ -1,6 +1,6 @@
 # S-L-A-K-E-R/CODEX_C
 
-⭐ 3 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/S-L-A-K-E-R/CODEX_C) · [官网](https://s-l-a-k-e-r.github.io/CODEX_C/) · 个人维护
+⭐ 4 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/S-L-A-K-E-R/CODEX_C) · [官网](https://s-l-a-k-e-r.github.io/CODEX_C/) · 个人维护
 
 **面向学生与课堂教学的浏览器端 C 语言学习平台**
 
@@ -46,12 +46,12 @@ CODEX C 是为 SLAKER 教学工作流构建的静态 Web 应用：提供 15 节�
 ```mermaid
 xychart-beta
     title "S-L-A-K-E-R/CODEX_C 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 4（+1）
 
 
 ---

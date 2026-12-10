@@ -1,6 +1,6 @@
 # YujxZJCN/HiDesign
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/YujxZJCN/HiDesign) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/YujxZJCN/HiDesign) · 个人维护 · 中文 README
 
 **给产品团队的原型工作台：从想法对齐到可交互 HTML 原型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YujxZJCN/HiDesign 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 26 --> 34
-    line [27, 33]
+    title "YujxZJCN/HiDesign 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 26 --> 35
+    line [27, 33, 34]
 ```
 
-2026-12-07 27 → 2026-12-09 33（+6）
+2026-12-07 27 → 2026-12-10 34（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # luizinhoh2o1/ntk
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-04-25 · [GitHub](https://github.com/luizinhoh2o1/ntk) · [官网](https://ntk.valraw.com) · 个人维护
 
 **为 Claude Code 压缩工具输出的语义压缩代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luizinhoh2o1/ntk 星数(近 2 点)"
-    x-axis ["2026-10-24", "2026-11-26"]
+    x-axis ["2026-10-25", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-24 10 → 2026-11-26 10（+0）
+2026-10-25 10 → 2026-12-10 10（+0）
 
 
 ---

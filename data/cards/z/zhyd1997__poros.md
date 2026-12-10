@@ -1,6 +1,6 @@
 # zhyd1997/poros
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zhyd1997/poros) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zhyd1997/poros) · 个人维护
 
 **面向 AI agent 的多来源职位搜索引擎，支持 MCP 接入**
 
@@ -39,6 +39,18 @@ Poros 是一个可扩展的多数据源职位搜索引擎（v0.3.2），提供 C
 
 > L3: Poros (πόρος, “a way forward”) is an extensible, agent-agnostic, multi-provider job search engine (`v0.3.2`). Run it
 > L27: - **External Agent Integration Guides**: `docs/agents/README.md` (Claude Code, Codex, Cursor / Cursor Cloud Agents,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhyd1997/poros 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-09 5 → 2026-12-10 7（+2）
 
 
 ---

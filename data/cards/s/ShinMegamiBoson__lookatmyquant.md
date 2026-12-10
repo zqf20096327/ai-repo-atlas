@@ -1,6 +1,6 @@
 # ShinMegamiBoson/lookatmyquant
 
-⭐ 813 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
+⭐ 837 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
 **面向 Apple Silicon/CUDA/iOS 的 LLM 量化编译器与本地推理运行时**
 
@@ -45,13 +45,13 @@ LookAtMyQuant 提供一个量化编译器与多平台运行时：按 KL 散度�
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 777 --> 816
-    line [780, 803, 813]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 775 --> 842
+    line [780, 803, 813, 837]
 ```
 
-2026-12-06 780 → 2026-12-09 813（+33）
+2026-12-06 780 → 2026-12-10 837（+57）
 
 
 ---

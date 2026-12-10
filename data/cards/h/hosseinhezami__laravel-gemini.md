@@ -1,6 +1,6 @@
 # hosseinhezami/laravel-gemini
 
-⭐ 135 · PHP · MIT · 推送 2026-06-14 · [GitHub](https://github.com/hosseinhezami/laravel-gemini) · [官网](https://hosseinhezami.github.io/laravel-gemini) · 个人维护
+⭐ 134 · PHP · MIT · 推送 2026-06-14 · [GitHub](https://github.com/hosseinhezami/laravel-gemini) · [官网](https://hosseinhezami.github.io/laravel-gemini) · 个人维护
 
 **Laravel 框架接入 Google Gemini API 的 PHP 扩展包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hosseinhezami/laravel-gemini 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 133 --> 136
-    line [134, 135, 135]
+    line [134, 135, 134]
 ```
 
-2026-11-10 134 → 2026-12-09 135（+1）
+2026-11-11 134 → 2026-12-10 134（+0）
 
 
 ---

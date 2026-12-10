@@ -45,12 +45,12 @@ Vue+Vuetify 前端与 Node/Express 后端构成的学习生产力 Web 应用，�
 ```mermaid
 xychart-beta
     title "hoangsonww/StudySync-Study-Buddy-App 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

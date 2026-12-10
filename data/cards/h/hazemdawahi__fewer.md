@@ -1,6 +1,6 @@
 # hazemdawahi/fewer
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
+⭐ 62 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
 **Claude Code 用户的 token 节省代理：同答少耗 86% tokens**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hazemdawahi/fewer 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 6 --> 61
-    line [10, 25, 33, 50, 55, 57, 57]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 5 --> 67
+    line [10, 25, 33, 50, 55, 57, 62]
 ```
 
-2026-12-02 10 → 2026-12-09 57（+47）
+2026-12-02 10 → 2026-12-10 62（+52）
 
 
 ---

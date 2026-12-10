@@ -1,6 +1,6 @@
 # dzkchen/oh-my-diff
 
-⭐ 20 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dzkchen/oh-my-diff) · [官网](https://www.ohmydiff.me) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dzkchen/oh-my-diff) · [官网](https://www.ohmydiff.me) · 个人维护
 
 **Codex CLI 的 TypeScript 模组宿主：不改习惯即可扩展命令与工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dzkchen/oh-my-diff 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 21
-    line [16, 18, 19, 20, 20]
+    title "dzkchen/oh-my-diff 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-11-10 16 → 2026-12-09 20（+4）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

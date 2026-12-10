@@ -1,6 +1,6 @@
 # a-y-ibrahim/after-effects-mcp
 
-⭐ 35 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/a-y-ibrahim/after-effects-mcp) · 个人维护
+⭐ 36 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/a-y-ibrahim/after-effects-mcp) · 个人维护
 
 **让 AI 客户端用自然语言控制 After Effects 的 MCP 服务器（57 工具）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "a-y-ibrahim/after-effects-mcp 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 28 --> 36
-    line [29, 30, 31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-10 29 → 2026-12-09 35（+6）
+2026-11-11 29 → 2026-12-10 36（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # AboveColin/HA-Jev
 
-⭐ 92 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AboveColin/HA-Jev) · [官网](https://jev.cdevries.dev/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AboveColin/HA-Jev) · [官网](https://jev.cdevries.dev/) · 个人维护
 
 **Home Assistant 集成：用决策模型回答家庭问题并转为可自动化实体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AboveColin/HA-Jev 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 88 --> 93
-    line [89, 90, 91, 92, 92]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 88 --> 94
+    line [89, 90, 91, 92, 93]
 ```
 
-2026-11-10 89 → 2026-12-09 92（+3）
+2026-11-11 89 → 2026-12-10 93（+4）
 
 
 ---

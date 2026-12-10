@@ -1,6 +1,6 @@
 # heizaheiza/Charles-mcp
 
-⭐ 335 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/heizaheiza/Charles-mcp) · [官网](https://pypi.org/project/charles-mcp/) · 个人维护 · 中文 README
+⭐ 336 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/heizaheiza/Charles-mcp) · [官网](https://pypi.org/project/charles-mcp/) · 个人维护 · 中文 README
 
 **把 Charles Proxy 抓包接入 MCP 客户端的流量分析服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "heizaheiza/Charles-mcp 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 329 --> 337
-    line [330, 332, 333, 334, 335, 334, 335, 336, 334, 335, 335]
+    title "heizaheiza/Charles-mcp 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 331 --> 337
+    line [332, 333, 334, 335, 334, 335, 336, 334, 335, 336]
 ```
 
-2026-11-10 330 → 2026-12-09 335（+5）
+2026-11-11 332 → 2026-12-10 336（+4）
 
 
 ---

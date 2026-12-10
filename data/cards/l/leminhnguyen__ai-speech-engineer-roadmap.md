@@ -1,6 +1,6 @@
 # leminhnguyen/ai-speech-engineer-roadmap
 
-⭐ 53 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/leminhnguyen/ai-speech-engineer-roadmap) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/leminhnguyen/ai-speech-engineer-roadmap) · 个人维护
 
 **AI 语音工程师学习路线：从基础到前沿的学习清单与教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leminhnguyen/ai-speech-engineer-roadmap 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 51 --> 54
-    line [52, 53]
+    title "leminhnguyen/ai-speech-engineer-roadmap 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54]
 ```
 
-2026-11-10 52 → 2026-12-09 53（+1）
+2026-11-11 52 → 2026-12-10 54（+2）
 
 
 ---

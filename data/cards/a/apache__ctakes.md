@@ -1,6 +1,6 @@
 # apache/ctakes
 
-⭐ 144 · Java · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/apache/ctakes) · [官网](https://ctakes.apache.org) · 组织维护
+⭐ 145 · Java · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/apache/ctakes) · [官网](https://ctakes.apache.org) · 组织维护
 
 **面向临床文本的 NLP 平台：从病历文本抽取医学知识与实体**
 
@@ -44,13 +44,13 @@ Apache cTAKES 是用自然语言处理技术从临床文本中抽取知识的模
 
 ```mermaid
 xychart-beta
-    title "apache/ctakes 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 140 --> 145
-    line [141, 142, 143, 144, 144]
+    title "apache/ctakes 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 141 --> 146
+    line [142, 143, 144, 145]
 ```
 
-2026-11-10 141 → 2026-12-09 144（+3）
+2026-11-11 142 → 2026-12-10 145（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # olivaresai/olivares
 
-⭐ 22 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
+⭐ 23 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
 **企业 AI 工具的自托管治理平台：会话、权限、成本与审计一体化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "olivaresai/olivares 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

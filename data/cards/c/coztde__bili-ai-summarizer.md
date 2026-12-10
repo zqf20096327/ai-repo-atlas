@@ -1,6 +1,6 @@
 # coztde/bili-ai-summarizer
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/coztde/bili-ai-summarizer) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/coztde/bili-ai-summarizer) · 个人维护 · 中文 README
 
 **面向 B站观众的 AI 视频总结浏览器插件，生成笔记与转写**
 
@@ -46,12 +46,12 @@ Microsoft Edge 浏览器扩展，把 B站视频转为结构化笔记：读取视
 ```mermaid
 xychart-beta
     title "coztde/bili-ai-summarizer 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-10-28", "2026-10-31", "2026-11-06", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 9, 6, 10, 10]
+    x-axis ["2026-10-18", "2026-10-24", "2026-10-28", "2026-10-31", "2026-11-06", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 9, 6, 10, 11]
 ```
 
-2026-10-18 5 → 2026-12-09 10（+5）
+2026-10-18 5 → 2026-12-10 11（+6）
 
 
 ---

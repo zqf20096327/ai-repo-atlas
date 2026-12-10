@@ -1,6 +1,6 @@
 # JJJJSTIYYYY/alira
 
-⭐ 316 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/JJJJSTIYYYY/alira) · 个人维护 · 中文 README
+⭐ 316 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/JJJJSTIYYYY/alira) · 个人维护 · 中文 README
 
 **面向 AI Agent 应用的 Python 模块化框架**
 
@@ -11,7 +11,7 @@ Alira 是一个面向 AI Agent 应用的 Python 模块化框架，提供模块�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Alira 是一个面向 AI Agent 应用的 Python 模块化框架，提供模块�
 ```mermaid
 xychart-beta
     title "JJJJSTIYYYY/alira 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 309 --> 317
     line [310, 311, 312, 314, 315, 316, 316]
 ```
 
-2026-11-10 310 → 2026-12-09 316（+6）
+2026-11-11 310 → 2026-12-10 316（+6）
 
 
 ---

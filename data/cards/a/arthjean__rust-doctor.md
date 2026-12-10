@@ -1,6 +1,6 @@
 # arthjean/rust-doctor
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
 
 **审查 AI 生成 Rust 代码的本地静态分析工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arthjean/rust-doctor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    title "arthjean/rust-doctor 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 22 --> 26
-    line [23, 25, 24]
+    line [23, 25, 24, 25]
 ```
 
-2026-11-10 23 → 2026-12-09 24（+1）
+2026-11-11 23 → 2026-12-10 25（+2）
 
 
 ---

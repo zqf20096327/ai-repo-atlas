@@ -1,6 +1,6 @@
 # Birkenpapier/ai-app-cloner
 
-⭐ 26 · JavaScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Birkenpapier/ai-app-cloner) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Birkenpapier/ai-app-cloner) · 个人维护
 
 **从手机应用截图重建可运行 Expo/RN 应用的 Claude Code 技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Birkenpapier/ai-app-cloner 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 16 --> 27
-    line [17, 18, 19, 20, 21, 23, 24, 25, 26]
+    title "Birkenpapier/ai-app-cloner 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 28
+    line [17, 18, 19, 20, 21, 23, 24, 25, 26, 27]
 ```
 
-2026-11-10 17 → 2026-12-09 26（+9）
+2026-11-11 17 → 2026-12-10 27（+10）
 
 
 ---

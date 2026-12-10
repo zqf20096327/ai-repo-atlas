@@ -1,6 +1,6 @@
 # BloretCrew/CrewRouter
 
-⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
+⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
 
 **团队级 AI 模型统一网关：一个端点接入多家模型供应商**
 
@@ -47,12 +47,12 @@ CrewRouter 是可自托管的 AI 模型网关，把 OpenAI、Anthropic、Gemini�
 ```mermaid
 xychart-beta
     title "BloretCrew/CrewRouter 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-10 35 → 2026-12-09 35（+0）
+2026-11-11 35 → 2026-12-10 35（+0）
 
 
 ---

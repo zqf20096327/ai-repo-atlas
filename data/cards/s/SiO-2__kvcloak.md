@@ -1,6 +1,6 @@
 # SiO-2/kvcloak
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SiO-2/kvcloak) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SiO-2/kvcloak) · 组织维护
 
 **LLM 推理 KV-cache 隐私保护的攻击与防御研究代码**
 
@@ -46,12 +46,12 @@ NDSS 2026 论文 "Shadow in the Cache" 的官方实现，面向安全研究人�
 ```mermaid
 xychart-beta
     title "SiO-2/kvcloak 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-10 22 → 2026-12-09 24（+2）
+2026-11-11 22 → 2026-12-10 25（+3）
 
 
 ---

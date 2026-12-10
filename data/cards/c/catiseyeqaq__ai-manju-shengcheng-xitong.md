@@ -1,6 +1,6 @@
 # catiseyeqaq/ai-manju-shengcheng-xitong
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/catiseyeqaq/ai-manju-shengcheng-xitong) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/catiseyeqaq/ai-manju-shengcheng-xitong) · 个人维护 · 中文 README
 
 **写实 AI 电影/短剧本地生成流水线部署工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "catiseyeqaq/ai-manju-shengcheng-xitong 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-09 10（+0）
+2026-11-26 10 → 2026-12-10 11（+1）
 
 
 ---

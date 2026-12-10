@@ -1,6 +1,6 @@
 # scottvr/wtffmpeg
 
-⭐ 333 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/scottvr/wtffmpeg) · [官网](http://scottvr.github.io/wtffmpeg/) · 个人维护
+⭐ 334 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/scottvr/wtffmpeg) · [官网](http://scottvr.github.io/wtffmpeg/) · 个人维护
 
 **用 LLM 把自然语言转成可执行 ffmpeg 命令的终端 REPL 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scottvr/wtffmpeg 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-09"]
+    title "scottvr/wtffmpeg 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 332 --> 338
-    line [336, 337, 336, 335, 333]
+    line [336, 337, 336, 335, 333, 334]
 ```
 
-2026-11-10 336 → 2026-12-09 333（-3）
+2026-11-11 336 → 2026-12-10 334（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # DENG-MIT/Arrhenius.jl
 
-⭐ 61 · Julia · MIT · 推送 2026-11-20 · [GitHub](https://github.com/DENG-MIT/Arrhenius.jl) · [官网](https://deng-mit.github.io/Arrhenius.jl/dev/) · 组织维护
+⭐ 62 · Julia · MIT · 推送 2026-11-20 · [GitHub](https://github.com/DENG-MIT/Arrhenius.jl) · [官网](https://deng-mit.github.io/Arrhenius.jl/dev/) · 组织维护
 
 **可微分反应流与燃烧模拟的 Julia 软件包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DENG-MIT/Arrhenius.jl 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-10 61 → 2026-12-09 61（+0）
+2026-11-11 61 → 2026-12-10 62（+1）
 
 
 ---

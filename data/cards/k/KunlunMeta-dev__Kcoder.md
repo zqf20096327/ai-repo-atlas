@@ -1,6 +1,6 @@
 # KunlunMeta-dev/Kcoder
 
-⭐ 31 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
+⭐ 31 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
 
 **面向开发者与团队的 agentic 编码工作台：CLI/TUI 加桌面端**
 
@@ -46,13 +46,13 @@ KCoder 是昆仑元开发的 agentic AI 编码平台，提供 Studio 桌面端�
 
 ```mermaid
 xychart-beta
-    title "KunlunMeta-dev/Kcoder 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-09"]
+    title "KunlunMeta-dev/Kcoder 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 34
-    line [11, 12, 17, 29, 31, 32, 31]
+    line [11, 12, 17, 29, 31, 32, 31, 31]
 ```
 
-2026-11-10 11 → 2026-12-09 31（+20）
+2026-11-11 11 → 2026-12-10 31（+20）
 
 
 ---

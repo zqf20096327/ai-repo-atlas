@@ -1,6 +1,6 @@
 # airiclenz/apogee
 
-⭐ 13 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
 
 **面向本地 LLM 的终端 AI 编码 agent，Go 单二进制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "airiclenz/apogee 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 13（+2）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

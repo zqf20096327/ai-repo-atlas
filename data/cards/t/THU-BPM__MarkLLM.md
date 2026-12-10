@@ -1,6 +1,6 @@
 # THU-BPM/MarkLLM
 
-⭐ 1,097 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/THU-BPM/MarkLLM) · [官网](https://aclanthology.org/2024.emnlp-demo.7/) · 组织维护 · 中文 README
+⭐ 1,098 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/THU-BPM/MarkLLM) · [官网](https://aclanthology.org/2024.emnlp-demo.7/) · 组织维护 · 中文 README
 
 **面向 LLM 水印研究者与社区的开源水印工具包**
 
@@ -46,12 +46,12 @@ MarkLLM 是一个促进 LLM 水印技术研究的开源工具包，覆盖水印�
 ```mermaid
 xychart-beta
     title "THU-BPM/MarkLLM 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 1092 --> 1098
-    line [1093, 1094, 1093, 1095, 1096, 1097, 1097]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 1092 --> 1099
+    line [1093, 1094, 1093, 1095, 1096, 1097, 1098]
 ```
 
-2026-11-10 1,093 → 2026-12-09 1,097（+4）
+2026-11-11 1,093 → 2026-12-10 1,098（+5）
 
 
 ---

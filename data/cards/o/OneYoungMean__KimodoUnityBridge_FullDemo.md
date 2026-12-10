@@ -1,6 +1,6 @@
 # OneYoungMean/KimodoUnityBridge_FullDemo
 
-⭐ 26 · C# · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge_FullDemo) · 个人维护
+⭐ 25 · C# · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge_FullDemo) · 个人维护
 
 **KimodoUnityBridge 的 Unity 演示工程**
 
@@ -41,12 +41,12 @@ Kimodo Unity Demo 主题标签含 ai、animation、unity、kimodo，README 仅�
 ```mermaid
 xychart-beta
     title "OneYoungMean/KimodoUnityBridge_FullDemo 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 25（-1）
 
 
 ---

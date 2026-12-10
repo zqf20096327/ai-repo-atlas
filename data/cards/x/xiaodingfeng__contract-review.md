@@ -1,6 +1,6 @@
 # xiaodingfeng/contract-review
 
-⭐ 171 · JavaScript · MIT · 推送 2026-08-05 · [GitHub](https://github.com/xiaodingfeng/contract-review) · [官网](https://contract.fengzhengx.cn) · 个人维护 · 中文 README
+⭐ 173 · JavaScript · MIT · 推送 2026-08-05 · [GitHub](https://github.com/xiaodingfeng/contract-review) · [官网](https://contract.fengzhengx.cn) · 个人维护 · 中文 README
 
 **中文合同审查平台：AI 风险分析+知识库问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaodingfeng/contract-review 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 169 --> 172
-    line [170, 171, 171]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 169 --> 174
+    line [170, 171, 173]
 ```
 
-2026-12-02 170 → 2026-12-09 171（+1）
+2026-12-02 170 → 2026-12-10 173（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # edgeleap/diffsense
 
-⭐ 86 · Shell · MIT · 推送 2025-12-25 · [GitHub](https://github.com/edgeleap/diffsense) · [官网](https://edgeleap.github.io/) · 个人维护
+⭐ 87 · Shell · MIT · 推送 2025-12-25 · [GitHub](https://github.com/edgeleap/diffsense) · [官网](https://edgeleap.github.io/) · 个人维护
 
 **macOS 上本地生成 git commit message 的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edgeleap/diffsense 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-10 85 → 2026-12-09 86（+1）
+2026-11-11 85 → 2026-12-10 87（+2）
 
 
 ---

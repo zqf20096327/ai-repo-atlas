@@ -1,6 +1,6 @@
 # yangchen0226/lingo-ai
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
 
 **给产品经理托管 AI 生成的 HTML 原型，并提供批注、PRD 与 MCP 接入**
 
@@ -41,6 +41,18 @@
 > L27: **Lingo AI（灵果）把整条链路做成了一个可私有化部署的轻量开源系统**，零外部依赖即可跑起来，开箱支持中 / EN 双语。
 > L44: - **双引擎 LLM 适配**：支持任意 OpenAI 兼容模型（DeepSeek / Qwen / GPT / NewAPI），流式 SSE 输出；未配置 API Key 时自动回退本地确定性规则引擎。
 > L46: ### 4. 原生远程 MCP Server & Agent Skill（`Claude Code` / `Cursor` / `Codex`）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yangchen0226/lingo-ai 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-09 4 → 2026-12-10 5（+1）
 
 
 ---

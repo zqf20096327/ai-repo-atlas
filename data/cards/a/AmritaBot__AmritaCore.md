@@ -1,6 +1,6 @@
 # AmritaBot/AmritaCore
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AmritaBot/AmritaCore) · [官网](https://core.amritabot.com/) · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/AmritaBot/AmritaCore) · [官网](https://core.amritabot.com/) · 组织维护 · 中文 README
 
 **轻量级 Python Agent 运行时框架，用于构建交互式 Agent 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmritaBot/AmritaCore 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # space-bacon/SRT
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/space-bacon/SRT) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/space-bacon/SRT) · 个人维护
 
 **读取冻结 LLM 隐状态的可移植适配器与探针架构**
 
@@ -46,12 +46,12 @@ SRT-Adapter 是一个约 12-14.6M 参数的轻量模块，附着在完全冻结�
 ```mermaid
 xychart-beta
     title "space-bacon/SRT 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-10 38 → 2026-12-09 39（+1）
+2026-11-11 38 → 2026-12-10 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # currents-dev/currents-mcp
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/currents-dev/currents-mcp) · [官网](https://currents.dev) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/currents-dev/currents-mcp) · [官网](https://currents.dev) · 组织维护
 
 **让 AI 编码 agent 读取 CI 测试结果的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Currents 官方的 MCP Server，把 Currents CI 测试平台的能力暴露给 C
 ```mermaid
 xychart-beta
     title "currents-dev/currents-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

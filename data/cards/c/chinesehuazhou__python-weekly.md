@@ -1,6 +1,6 @@
 # chinesehuazhou/python-weekly
 
-⭐ 1,908 · 推送 2026-12-07 · [GitHub](https://github.com/chinesehuazhou/python-weekly) · [官网](https://weekly.pythoncat.top) · 个人维护 · 中文 README
+⭐ 1,910 · 推送 2026-12-07 · [GitHub](https://github.com/chinesehuazhou/python-weekly) · [官网](https://weekly.pythoncat.top) · 个人维护 · 中文 README
 
 **面向 Python 开发者的中英文内容精选周刊**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chinesehuazhou/python-weekly 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09"]
+    title "chinesehuazhou/python-weekly 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1906 --> 1913
-    line [1907, 1910, 1911, 1912, 1911, 1912, 1910, 1908, 1909, 1908]
+    line [1907, 1910, 1911, 1912, 1911, 1912, 1910, 1908, 1909, 1908, 1910]
 ```
 
-2026-11-10 1,907 → 2026-12-09 1,908（+1）
+2026-11-11 1,907 → 2026-12-10 1,910（+3）
 
 
 ---

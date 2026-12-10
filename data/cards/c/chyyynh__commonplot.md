@@ -1,6 +1,6 @@
 # chyyynh/commonplot
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/chyyynh/commonplot) · [官网](https://commonplot.co) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/chyyynh/commonplot) · [官网](https://commonplot.co) · 个人维护
 
 **把链接/订阅源/PDF 摄取为可读资源的引擎，供 Claude/ChatGPT 调用**
 
@@ -45,12 +45,12 @@ commonplot.co 背后的摄取引擎（core）：以 Cloudflare Worker 形式运�
 ```mermaid
 xychart-beta
     title "chyyynh/commonplot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

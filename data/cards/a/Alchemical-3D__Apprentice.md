@@ -1,6 +1,6 @@
 # Alchemical-3D/Apprentice
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · [官网](https://pypi.org/project/apprentice-mcp/) · 个人维护
 
 **为云端 AI 编码助手降压的本地 MCP sidecar：缩减负载与配额消耗**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -40,6 +40,18 @@
 > L38: **Apprentice** sits right beside your cloud assistant on your own machine and handles that heavy lifting locally fi
 > L42: 3. **Optional Local GPU Offloading**: Run **`llama.cpp`** (`llama-server`, recommended pinned default), **LM Studio
 > L90: - **Portable Across Editors & OS**: Native targets for **Antigravity**, **Claude Code**, **Cursor**, and **generic 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alchemical-3D/Apprentice 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hooosberg/WitNote
 
-⭐ 571 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
+⭐ 572 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
 **Apple 设备上的本地优先离线 AI Markdown 编辑器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hooosberg/WitNote 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 568 --> 573
-    line [569, 570, 571, 570, 571, 570, 572, 571, 571]
+    title "hooosberg/WitNote 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 569 --> 573
+    line [570, 571, 570, 571, 570, 572, 571, 572]
 ```
 
-2026-11-10 569 → 2026-12-09 571（+2）
+2026-11-11 570 → 2026-12-10 572（+2）
 
 
 ---

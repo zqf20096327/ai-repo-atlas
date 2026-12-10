@@ -1,6 +1,6 @@
 # sandogeek/cursor-byok-next
 
-⭐ 5 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sandogeek/cursor-byok-next) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sandogeek/cursor-byok-next) · 个人维护 · 中文 README
 
 **让 Grok Build（原 Cursor）接入自选模型 API 的本地接管工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandogeek/cursor-byok-next 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "sandogeek/cursor-byok-next 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 11]
 ```
 
-2026-12-07 4 → 2026-12-09 5（+1）
+2026-12-07 4 → 2026-12-10 11（+7）
 
 
 ---

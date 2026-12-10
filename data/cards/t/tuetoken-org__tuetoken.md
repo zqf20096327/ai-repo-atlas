@@ -1,6 +1,6 @@
 # tuetoken-org/tuetoken
 
-⭐ 10 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tuetoken-org/tuetoken) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tuetoken-org/tuetoken) · 组织维护
 
 **面向 LLM 开发者的高速 BPE 分词器，兼容 transformers.AutoTokenizer**
 
@@ -40,6 +40,18 @@
 > L5: tuetoken is a BPE tokenizer with a fast, safe Rust core. It is a drop-in replacement
 > L38: tuetoken ships a `vllm.general_plugins` entry point, so vanilla upstream vLLM
 > L49: For HF `transformers`, SGLang, or custom inference servers, call `patch_transformers()`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tuetoken-org/tuetoken 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-09 10 → 2026-12-10 11（+1）
 
 
 ---

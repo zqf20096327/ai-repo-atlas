@@ -1,6 +1,6 @@
 # dshakes/distil
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/dshakes/distil) · [官网](https://dshakes.github.io/distil/) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dshakes/distil) · [官网](https://dshakes.github.io/distil/) · 个人维护
 
 **LLM 上下文压缩与成本审计工具：压缩 agent 上下文并核验各压缩器真实账单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dshakes/distil 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

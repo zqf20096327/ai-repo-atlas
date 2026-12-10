@@ -1,6 +1,6 @@
 # memex-lab/dart_agent_core
 
-⭐ 47 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/memex-lab/dart_agent_core) · [官网](https://memexlab.ai) · 组织维护 · 中文 README
+⭐ 48 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/memex-lab/dart_agent_core) · [官网](https://memexlab.ai) · 组织维护 · 中文 README
 
 **给 Flutter/Dart 开发者的有状态 AI Agent 构建库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "memex-lab/dart_agent_core 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-10 47 → 2026-12-09 47（+0）
+2026-11-11 47 → 2026-12-10 48（+1）
 
 
 ---

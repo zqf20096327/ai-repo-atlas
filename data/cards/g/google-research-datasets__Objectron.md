@@ -1,6 +1,6 @@
 # google-research-datasets/Objectron
 
-⭐ 2,363 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/google-research-datasets/Objectron) · 组织维护
+⭐ 2,362 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/google-research-datasets/Objectron) · 组织维护
 
 **面向 3D 视觉的物体中心视频数据集：含姿态标注与 AR 元数据**
 
@@ -44,13 +44,13 @@ Google Research 发布的物体中心短视频数据集：15K 视频、4M+ 标�
 
 ```mermaid
 xychart-beta
-    title "google-research-datasets/Objectron 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 2359 --> 2364
-    line [2360, 2362, 2361, 2362, 2363, 2363]
+    title "google-research-datasets/Objectron 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 2360 --> 2364
+    line [2362, 2361, 2362, 2363, 2362]
 ```
 
-2026-11-10 2,360 → 2026-12-09 2,363（+3）
+2026-11-11 2,362 → 2026-12-10 2,362（+0）
 
 
 ---

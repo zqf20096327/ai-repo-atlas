@@ -1,6 +1,6 @@
 # confluentinc/quickstart-streaming-agents
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/confluentinc/quickstart-streaming-agents) · [官网](https://confluent.io/product/streaming-agents/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/confluentinc/quickstart-streaming-agents) · [官网](https://confluent.io/product/streaming-agents/) · 组织维护
 
 **在 Confluent Cloud 上构建部署事件驱动流式 Agent 的快速上手教程**
 
@@ -45,12 +45,12 @@ Confluent 官方快速上手仓库，包含四个动手实验：MCP 工具调用
 ```mermaid
 xychart-beta
     title "confluentinc/quickstart-streaming-agents 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-10 91 → 2026-12-09 91（+0）
+2026-11-11 91 → 2026-12-10 91（+0）
 
 
 ---

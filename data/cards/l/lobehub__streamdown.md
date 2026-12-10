@@ -1,6 +1,6 @@
 # lobehub/streamdown
 
-⭐ 25 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/lobehub/streamdown) · [官网](https://streamdown.lobehub.com) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/streamdown) · [官网](https://streamdown.lobehub.com) · 组织维护
 
 **面向 LLM 流式输出的 React 无头 Markdown 渲染引擎**
 
@@ -46,12 +46,12 @@ LobeHub 维护的无头 React 组件库，用于渲染 LLM 持续流式到达的
 ```mermaid
 xychart-beta
     title "lobehub/streamdown 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 19 --> 26
     line [20, 21, 23, 24, 25, 25]
 ```
 
-2026-11-10 20 → 2026-12-09 25（+5）
+2026-11-11 20 → 2026-12-10 25（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # esrrhs/divvy
 
-⭐ 62 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
 **操控桌面 AI Agent 应用窗口的统一代理层，单 exe**
 
@@ -46,12 +46,12 @@ divvy 是一个单可执行文件的代理层：用户只与 divvy 对话，它�
 ```mermaid
 xychart-beta
     title "esrrhs/divvy 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-10 62 → 2026-12-09 62（+0）
+2026-11-11 62 → 2026-12-10 62（+0）
 
 
 ---

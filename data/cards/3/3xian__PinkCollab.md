@@ -1,6 +1,6 @@
 # 3xian/PinkCollab
 
-⭐ 18 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
+⭐ 19 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
 
 **Android 客户端：从手机远程使用电脑上的 Oh My Pi (OMP)**
 
@@ -45,12 +45,12 @@ PinkCollab 是 Oh My Pi (OMP) 编码 agent 的 Android 客户端：在电脑上�
 ```mermaid
 xychart-beta
     title "3xian/PinkCollab 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 11 --> 19
-    line [12, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 11 --> 20
+    line [12, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-10 12 → 2026-12-09 18（+6）
+2026-11-11 12 → 2026-12-10 19（+7）
 
 
 ---

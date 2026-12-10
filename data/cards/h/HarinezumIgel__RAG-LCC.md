@@ -1,6 +1,6 @@
 # HarinezumIgel/RAG-LCC
 
-⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
 
 **本地 RAG 实验实验室：定位检索与上下文组装失败原因**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HarinezumIgel/RAG-LCC 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 34 --> 38
+    line [35, 37]
 ```
 
-2026-11-10 35 → 2026-12-09 35（+0）
+2026-11-11 35 → 2026-12-10 37（+2）
 
 
 ---

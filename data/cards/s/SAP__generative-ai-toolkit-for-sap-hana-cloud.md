@@ -45,12 +45,12 @@ HANA ML Python 客户端库的扩展，面向 GenAI 场景，提供与 HANA ML�
 ```mermaid
 xychart-beta
     title "SAP/generative-ai-toolkit-for-sap-hana-cloud 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 31（+0）
 
 
 ---

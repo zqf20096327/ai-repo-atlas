@@ -1,6 +1,6 @@
 # elias-ba/ask
 
-⭐ 49 · Shell · MIT · 推送 2026-02-28 · [GitHub](https://github.com/elias-ba/ask) · [官网](https://elias-ba.github.io/ask/) · 个人维护
+⭐ 51 · Shell · MIT · 推送 2026-02-28 · [GitHub](https://github.com/elias-ba/ask) · [官网](https://elias-ba.github.io/ask/) · 个人维护
 
 **面向终端开发者的纯 bash 多供应商 LLM CLI 工具**
 
@@ -47,12 +47,12 @@ ask 是用纯 bash 编写的 AI CLI 工具，面向常驻终端的开发者：�
 ```mermaid
 xychart-beta
     title "elias-ba/ask 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 48 --> 52
+    line [49, 51]
 ```
 
-2026-11-10 49 → 2026-12-09 49（+0）
+2026-11-11 49 → 2026-12-10 51（+2）
 
 
 ---

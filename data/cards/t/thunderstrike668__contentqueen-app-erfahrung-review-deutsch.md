@@ -1,6 +1,6 @@
 # thunderstrike668/contentqueen-app-erfahrung-review-deutsch
 
-⭐ 28 · 推送 2026-09-13 · [GitHub](https://github.com/thunderstrike668/contentqueen-app-erfahrung-review-deutsch) · 个人维护
+⭐ 27 · 推送 2026-09-13 · [GitHub](https://github.com/thunderstrike668/contentqueen-app-erfahrung-review-deutsch) · 个人维护
 
 **面向德语区营销者的 KI 文案生成 App 推广页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thunderstrike668/contentqueen-app-erfahrung-review-deutsch 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 26 --> 29
+    line [28, 27]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 27（-1）
 
 
 ---

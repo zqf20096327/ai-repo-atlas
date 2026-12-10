@@ -1,6 +1,6 @@
 # RistoAle97/centered-kernel-alignment
 
-⭐ 87 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/RistoAle97/centered-kernel-alignment) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RistoAle97/centered-kernel-alignment) · 个人维护
 
 **面向研究者的 PyTorch 神经网络表征相似度 CKA 计算库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RistoAle97/centered-kernel-alignment 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-10"]
     y-axis "stars" 82 --> 88
     line [83, 85, 86, 87, 87]
 ```
 
-2026-11-10 83 → 2026-12-09 87（+4）
+2026-11-11 83 → 2026-12-10 87（+4）
 
 
 ---

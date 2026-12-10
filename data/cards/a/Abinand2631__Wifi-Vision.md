@@ -1,6 +1,6 @@
 # Abinand2631/Wifi-Vision
 
-⭐ 25 · Python · 推送 2026-07-17 · [GitHub](https://github.com/Abinand2631/Wifi-Vision) · 个人维护
+⭐ 26 · Python · 推送 2026-07-17 · [GitHub](https://github.com/Abinand2631/Wifi-Vision) · 个人维护
 
 **基于 ESP32 Wi-Fi CSI 的人体姿态与活动识别系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abinand2631/Wifi-Vision 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-10 23 → 2026-12-09 25（+2）
+2026-11-11 23 → 2026-12-10 26（+3）
 
 
 ---

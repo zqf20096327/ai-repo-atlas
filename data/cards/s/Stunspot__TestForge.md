@@ -1,6 +1,6 @@
 # Stunspot/TestForge
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Stunspot/TestForge) · [官网](https://stunspot.github.io/TestForge/) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Stunspot/TestForge) · [官网](https://stunspot.github.io/TestForge/) · 个人维护
 
 **给本地编码 Agent 的风险驱动软件验证技能与行为评测工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Stunspot/TestForge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

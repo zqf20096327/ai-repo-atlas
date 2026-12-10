@@ -1,6 +1,6 @@
 # uanu2002/TT-RSI
 
-⭐ 27 · Python · 推送 2026-11-30 · [GitHub](https://github.com/uanu2002/TT-RSI) · [官网](https://uanu2002.github.io/TT-RSI/) · 组织维护 · 中文 README
+⭐ 38 · Python · 推送 2026-11-30 · [GitHub](https://github.com/uanu2002/TT-RSI) · [官网](https://uanu2002.github.io/TT-RSI/) · 组织维护 · 中文 README
 
 **TT-RSI 论文官方代码库：测试时递归自我改进提升 LLM 推理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "uanu2002/TT-RSI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 13 --> 28
-    line [14, 27]
+    title "uanu2002/TT-RSI 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 40
+    line [14, 27, 38]
 ```
 
-2026-12-07 14 → 2026-12-09 27（+13）
+2026-12-07 14 → 2026-12-10 38（+24）
 
 
 ---

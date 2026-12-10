@@ -1,6 +1,6 @@
 # sileneer/NRP_2022_EEE12
 
-⭐ 79 · Jupyter Notebook · MIT · 推送 2026-07-17 · [GitHub](https://github.com/sileneer/NRP_2022_EEE12) · 个人维护
+⭐ 80 · Jupyter Notebook · MIT · 推送 2026-07-17 · [GitHub](https://github.com/sileneer/NRP_2022_EEE12) · 个人维护
 
 **用 LSTM/GRU 预测锂离子电池健康状态（SOH）的深度学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sileneer/NRP_2022_EEE12 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-10 79 → 2026-12-09 79（+0）
+2026-11-11 79 → 2026-12-10 80（+1）
 
 
 ---

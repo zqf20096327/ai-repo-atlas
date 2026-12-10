@@ -1,6 +1,6 @@
 # rryam/VecturaKit
 
-⭐ 329 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rryam/VecturaKit) · 个人维护
+⭐ 330 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rryam/VecturaKit) · 个人维护
 
 **为端上 RAG 应用提供的 Swift 本地向量数据库**
 
@@ -46,12 +46,12 @@ Swift 编写的向量数据库框架，提供本地向量存储、索引与混�
 ```mermaid
 xychart-beta
     title "rryam/VecturaKit 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 327 --> 330
-    line [328, 329, 328, 329, 329]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 327 --> 331
+    line [328, 329, 328, 329, 330]
 ```
 
-2026-11-10 328 → 2026-12-09 329（+1）
+2026-11-11 328 → 2026-12-10 330（+2）
 
 
 ---

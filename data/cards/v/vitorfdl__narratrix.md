@@ -1,6 +1,6 @@
 # vitorfdl/narratrix
 
-⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/vitorfdl/narratrix) · [官网](https://narratrixai.com) · 个人维护
+⭐ 97 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/vitorfdl/narratrix) · [官网](https://narratrixai.com) · 个人维护
 
 **桌面端 AI 辅助跑团与角色扮演应用：角色卡、设定集与可定制提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vitorfdl/narratrix 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 92 --> 97
-    line [93, 94, 95, 96, 96]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 92 --> 98
+    line [93, 94, 95, 96, 97]
 ```
 
-2026-11-10 93 → 2026-12-09 96（+3）
+2026-11-11 93 → 2026-12-10 97（+4）
 
 
 ---

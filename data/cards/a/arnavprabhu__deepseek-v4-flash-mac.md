@@ -1,6 +1,6 @@
 # arnavprabhu/deepseek-v4-flash-mac
 
-⭐ 4 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/arnavprabhu/deepseek-v4-flash-mac) · [官网](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让超出内存的 DeepSeek MoE 大模型在 Apple Silicon Mac 上本地运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

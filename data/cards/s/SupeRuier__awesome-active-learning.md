@@ -1,6 +1,6 @@
 # SupeRuier/awesome-active-learning
 
-⭐ 1,015 · 推送 2026-03-16 · [GitHub](https://github.com/SupeRuier/awesome-active-learning) · 个人维护 · 中文 README
+⭐ 1,017 · 推送 2026-03-16 · [GitHub](https://github.com/SupeRuier/awesome-active-learning) · 个人维护 · 中文 README
 
 **主动学习研究资料库：论文、综述、工具与学者索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SupeRuier/awesome-active-learning 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1010 --> 1016
-    line [1012, 1011, 1012, 1013, 1014, 1015, 1015]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 1010 --> 1018
+    line [1012, 1011, 1012, 1013, 1014, 1015, 1017]
 ```
 
-2026-11-10 1,012 → 2026-12-09 1,015（+3）
+2026-11-11 1,012 → 2026-12-10 1,017（+5）
 
 
 ---

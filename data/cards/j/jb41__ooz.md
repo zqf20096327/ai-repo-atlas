@@ -1,6 +1,6 @@
 # jb41/ooz
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jb41/ooz) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jb41/ooz) · 个人维护
 
 **把 AI agent 当容器运行、可分支派生的本地 CLI 编排器**
 
@@ -41,6 +41,18 @@ ooz 是一个开源 CLI，把 agent harness（Claude Code、Codex、mini-swe-age
 > L3: `ooz` is an open-source CLI that runs AI agents like Docker containers and forks them like git branches.
 > L33: An agent in ooz is a harness — Claude Code, Codex CLI, mini-swe-agent, pi, Hermes, OpenClaw or your own — running t
 > L39: - **record** every model call through one proxy: the real keys stay on your computer, every session has a budget, e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jb41/ooz 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
+```
+
+2026-12-09 3 → 2026-12-10 8（+5）
 
 
 ---

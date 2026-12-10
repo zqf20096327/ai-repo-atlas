@@ -1,6 +1,6 @@
 # Panix22/prd-writer-skill
 
-⭐ 31 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Panix22/prd-writer-skill) · 个人维护 · 中文 README
+⭐ 32 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Panix22/prd-writer-skill) · 个人维护 · 中文 README
 
 **引导式对话产出中文落地版 PRD 的通用 Agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Panix22/prd-writer-skill 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-10 29 → 2026-12-09 31（+2）
+2026-11-11 29 → 2026-12-10 32（+3）
 
 
 ---

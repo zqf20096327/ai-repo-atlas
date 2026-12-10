@@ -1,6 +1,6 @@
 # summved/log-generator
 
-⭐ 59 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/summved/log-generator) · 个人维护
+⭐ 59 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/summved/log-generator) · 个人维护
 
 **面向 SIEM 测试的本地合成日志生成 CLI（含 ML 分析）**
 
@@ -45,13 +45,13 @@ TypeScript/Node.js 命令行工具，本地生成 12 类来源的高流量合成
 
 ```mermaid
 xychart-beta
-    title "summved/log-generator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "summved/log-generator 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 57 --> 60
-    line [58, 59]
+    line [58, 59, 59]
 ```
 
-2026-11-10 58 → 2026-12-09 59（+1）
+2026-11-11 58 → 2026-12-10 59（+1）
 
 
 ---

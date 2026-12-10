@@ -1,6 +1,6 @@
 # AlirezaMehrara/CodeXpert
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AlirezaMehrara/CodeXpert) · 个人维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/AlirezaMehrara/CodeXpert) · 个人维护
 
 **开源免费的类 GitHub Copilot 代码补全 VS Code 扩展**
 
@@ -40,6 +40,18 @@ CodeXpert 是一个 VS Code 扩展，通过语言模型提供代码补全（Ctrl
 > L8: CodeXpert is your coding companion, providing advanced language models and a privacy-centric, open-source environmen
 > L16: - **Offline Mode**: Seamlessly work offline by running `server.py` locally and configuring the address in the exten
 > L38: - **Code Completion**: Press Ctrl+D to trigger CodeXpert's code completion feature.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlirezaMehrara/CodeXpert 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-09 38 → 2026-12-10 38（+0）
 
 
 ---

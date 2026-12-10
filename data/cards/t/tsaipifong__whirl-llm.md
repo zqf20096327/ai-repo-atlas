@@ -1,6 +1,6 @@
 # tsaipifong/whirl-llm
 
-⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tsaipifong/whirl-llm) · 个人维护 · 中文 README
+⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tsaipifong/whirl-llm) · 个人维护 · 中文 README
 
 **面向 AMD RDNA GPU 的 Windows 原生 LLM 推理引擎**
 
@@ -45,12 +45,12 @@ WHIRL 是一个开源（Apache-2.0）的 Windows 平台 LLM 推理引擎，使�
 ```mermaid
 xychart-beta
     title "tsaipifong/whirl-llm 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-10"]
     y-axis "stars" 38 --> 47
     line [39, 40, 41, 42, 43, 44, 45, 46, 46]
 ```
 
-2026-11-10 39 → 2026-12-09 46（+7）
+2026-11-11 39 → 2026-12-10 46（+7）
 
 
 ---

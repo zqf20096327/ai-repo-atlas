@@ -1,6 +1,6 @@
 # rafagomes/ai-workflow
 
-⭐ 10 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rafagomes/ai-workflow) · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rafagomes/ai-workflow) · 个人维护
 
 **给 Claude Code 用的规范驱动开发工作流插件：agent 按规范实现并由独立 agent 审查 PR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rafagomes/ai-workflow 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-09 10（+0）
+2026-12-03 10 → 2026-12-10 10（+0）
 
 
 ---

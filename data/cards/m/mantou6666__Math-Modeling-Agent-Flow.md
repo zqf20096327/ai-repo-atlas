@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mantou6666/Math-Modeling-Agent-Flow 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "mantou6666/Math-Modeling-Agent-Flow 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-10 27 → 2026-12-09 28（+1）
+2026-11-11 28 → 2026-12-10 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tencent/AICGSecEval
 
-⭐ 668 · Python · NOASSERTION · 推送 2026-05-25 · [GitHub](https://github.com/Tencent/AICGSecEval) · [官网](https://aicgseceval.tencent.com) · 组织维护 · 中文 README
+⭐ 667 · Python · NOASSERTION · 推送 2026-05-25 · [GitHub](https://github.com/Tencent/AICGSecEval) · [官网](https://aicgseceval.tencent.com) · 组织维护 · 中文 README
 
 **腾讯团队维护的仓库级 AI 生成代码安全评测基准**
 
@@ -46,12 +46,12 @@ A.S.E (AICGSecEval) 提供项目级评测基准与框架，评估 AI 辅助编�
 ```mermaid
 xychart-beta
     title "Tencent/AICGSecEval 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10"]
     y-axis "stars" 665 --> 670
-    line [666, 667, 666, 668, 669, 668, 668]
+    line [666, 667, 666, 668, 669, 668, 667]
 ```
 
-2026-11-10 666 → 2026-12-09 668（+2）
+2026-11-11 666 → 2026-12-10 667（+1）
 
 
 ---

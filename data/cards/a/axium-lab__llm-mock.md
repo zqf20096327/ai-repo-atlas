@@ -1,6 +1,6 @@
 # axium-lab/llm-mock
 
-⭐ 32 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/axium-lab/llm-mock) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/axium-lab/llm-mock) · 组织维护
 
 **自托管的多厂商 LLM API mock 服务器：无需真实 key 做集成测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "axium-lab/llm-mock 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-10 29 → 2026-12-09 32（+3）
+2026-11-11 29 → 2026-12-10 33（+4）
 
 
 ---

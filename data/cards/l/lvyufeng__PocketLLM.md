@@ -1,6 +1,6 @@
 # lvyufeng/PocketLLM
 
-⭐ 55 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/lvyufeng/PocketLLM) · [官网](https://lvyufeng.github.io/PocketLLM/) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/lvyufeng/PocketLLM) · [官网](https://lvyufeng.github.io/PocketLLM/) · 个人维护 · 中文 README
 
 **单设备运行 LLM 的推理引擎，面向消费级与边缘硬件**
 
@@ -46,12 +46,12 @@ C++ 核（libpocketllm.so）在单块 CPU/GPU/边缘板/手机上运行大模型
 ```mermaid
 xychart-beta
     title "lvyufeng/PocketLLM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-10 55 → 2026-12-09 55（+0）
+2026-11-11 55 → 2026-12-10 54（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Febrianggi/CNN-Implementer
 
-⭐ 3 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
+⭐ 3 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
 
 **浏览器内逐层可视化小型 CNN 的交互式教学面板**
 
@@ -40,6 +40,18 @@
 > L15: A CNN is often explained with diagrams of boxes and arrows. This page shows the real thing: actual feature maps and
 > L9: There is no server: the CNN runs in your browser, and nothing you upload leaves your computer. The other models' tes
 > L78: - **The browser does the CNN math.** The forward pass is re-implemented in about 40 lines of JavaScript. Its probab
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Febrianggi/CNN-Implementer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

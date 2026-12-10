@@ -1,6 +1,6 @@
 # plastic-labs/openclaw-honcho
 
-⭐ 96 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
+⭐ 96 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
 
 **为 OpenClaw 代理提供用户/代理双模型记忆的插件**
 
@@ -46,12 +46,12 @@ OpenClaw 的记忆插件，接入 Honcho 的 peer 范式：分别为用户与代
 ```mermaid
 xychart-beta
     title "plastic-labs/openclaw-honcho 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-11-10 95 → 2026-12-09 96（+1）
+2026-11-11 95 → 2026-12-10 96（+1）
 
 
 ---

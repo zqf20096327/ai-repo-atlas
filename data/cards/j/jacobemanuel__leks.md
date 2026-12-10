@@ -1,6 +1,6 @@
 # jacobemanuel/leks
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jacobemanuel/leks) · [官网](https://majewski.studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给编码 agent 的本地搜索服务器：带出处与时效状态检索笔记**
 
@@ -11,7 +11,7 @@ LEKS 是运行在本机的 MCP 搜索服务器：索引项目里的笔记、决�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

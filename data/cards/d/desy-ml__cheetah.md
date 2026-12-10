@@ -1,6 +1,6 @@
 # desy-ml/cheetah
 
-⭐ 75 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
 
 **为加速器 ML 应用提供的可微粒子加速器光学仿真库**
 
@@ -45,13 +45,13 @@ Cheetah 是一个面向粒子加速器机器学习应用的高速可微束动力
 
 ```mermaid
 xychart-beta
-    title "desy-ml/cheetah 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-04", "2026-12-09"]
+    title "desy-ml/cheetah 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75]
+    line [72, 73, 74, 75, 75]
 ```
 
-2026-11-10 72 → 2026-12-09 75（+3）
+2026-11-11 72 → 2026-12-10 75（+3）
 
 
 ---

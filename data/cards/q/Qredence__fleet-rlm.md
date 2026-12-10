@@ -1,6 +1,6 @@
 # Qredence/fleet-rlm
 
-⭐ 54 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
 **在沙箱中运行递归语言模型处理文件与代码的工作区**
 
@@ -45,12 +45,12 @@ Fleet-RLM 是运行递归语言模型（RLM）的开源工作区：agent 在 Day
 ```mermaid
 xychart-beta
     title "Qredence/fleet-rlm 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-10 54 → 2026-12-09 54（+0）
+2026-11-11 54 → 2026-12-10 55（+1）
 
 
 ---

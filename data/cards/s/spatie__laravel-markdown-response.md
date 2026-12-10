@@ -1,6 +1,6 @@
 # spatie/laravel-markdown-response
 
-⭐ 86 · PHP · MIT · 推送 2026-11-13 · [GitHub](https://github.com/spatie/laravel-markdown-response) · [官网](https://spatie.be/docs/laravel-markdown-response) · 组织维护
+⭐ 85 · PHP · MIT · 推送 2026-11-13 · [GitHub](https://github.com/spatie/laravel-markdown-response) · [官网](https://spatie.be/docs/laravel-markdown-response) · 组织维护
 
 **Laravel 包：向 AI 代理与爬虫输出页面的 Markdown 版本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spatie/laravel-markdown-response 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-22", "2026-12-10"]
     y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    line [84, 85, 86, 85]
 ```
 
-2026-11-10 84 → 2026-12-09 86（+2）
+2026-11-11 84 → 2026-12-10 85（+1）
 
 
 ---

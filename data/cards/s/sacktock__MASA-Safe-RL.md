@@ -1,6 +1,6 @@
 # sacktock/MASA-Safe-RL
 
-⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 组织维护
+⭐ 18 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 组织维护
 
 **安全强化学习研究库：统一约束与环境接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sacktock/MASA-Safe-RL 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-10 15 → 2026-12-09 17（+2）
+2026-11-11 15 → 2026-12-10 18（+3）
 
 
 ---

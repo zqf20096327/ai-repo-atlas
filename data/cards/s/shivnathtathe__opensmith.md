@@ -1,6 +1,6 @@
 # shivnathtathe/opensmith
 
-⭐ 30 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/shivnathtathe/opensmith) · [官网](https://shivnathtathe.com) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/shivnathtathe/opensmith) · [官网](https://shivnathtathe.com) · 个人维护
 
 **本地优先的 LLM 追踪观测工具：LangSmith 的开源替代**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shivnathtathe/opensmith 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 31（+1）
 
 
 ---

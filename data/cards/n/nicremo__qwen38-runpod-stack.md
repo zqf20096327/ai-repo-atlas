@@ -1,6 +1,6 @@
 # nicremo/qwen38-runpod-stack
 
-⭐ 14 · Shell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/nicremo/qwen38-runpod-stack) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/nicremo/qwen38-runpod-stack) · 个人维护
 
 **一条命令在 RunPod 租用 GPU 上部署 Qwen3.8-27B 并接入本地编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nicremo/qwen38-runpod-stack 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

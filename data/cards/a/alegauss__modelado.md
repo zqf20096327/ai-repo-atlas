@@ -1,6 +1,6 @@
 # alegauss/modelado
 
-⭐ 5 · C# · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/alegauss/modelado) · [官网](https://alegauss.com/modelado/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 用户在本地把照片转成 3D 模型的 AI 应用**
 
@@ -11,7 +11,7 @@ Windows 桌面应用，把物体照片转成 3D 模型并编辑已有模型：3D
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

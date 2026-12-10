@@ -1,6 +1,6 @@
 # iMerica/kubeclaw
 
-⭐ 41 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iMerica/kubeclaw) · [官网](https://kubeclaw.ai) · 个人维护
+⭐ 41 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/iMerica/kubeclaw) · [官网](https://kubeclaw.ai) · 个人维护
 
 **在 Kubernetes 上生产化部署 OpenClaw 的 Helm chart**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iMerica/kubeclaw 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 41（+0）
 
 
 ---

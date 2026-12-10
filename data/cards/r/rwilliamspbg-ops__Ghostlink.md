@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rwilliamspbg-ops/Ghostlink 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "rwilliamspbg-ops/Ghostlink 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-11-10 84 → 2026-12-09 86（+2）
+2026-11-11 85 → 2026-12-10 86（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # furkiak/visualStudioLocalLLMPlugin
 
-⭐ 20 · C# · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/furkiak/visualStudioLocalLLMPlugin) · [官网](https://marketplace.visualstudio.com/publishers/VisualStudioLocalLLMPlugin-WithOllama-ExtraTool) · 个人维护 · 中文 README
+⭐ 21 · C# · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/furkiak/visualStudioLocalLLMPlugin) · [官网](https://marketplace.visualstudio.com/publishers/VisualStudioLocalLLMPlugin-WithOllama-ExtraTool) · 个人维护 · 中文 README
 
 **Visual Studio 内的 AI 编程助手，支持本地与云端模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "furkiak/visualStudioLocalLLMPlugin 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

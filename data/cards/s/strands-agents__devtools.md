@@ -1,6 +1,6 @@
 # strands-agents/devtools
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/strands-agents/devtools) · [官网](https://strandsagents.com) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/devtools) · [官网](https://strandsagents.com) · 组织维护
 
 **为 Strands Agents 组织提供复用 CI/CD 工作流与共享工具**
 
@@ -45,13 +45,13 @@ Strands Agents 组织内部的共享仓库，集中放置跨项目复用的 GitH
 
 ```mermaid
 xychart-beta
-    title "strands-agents/devtools 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 14 --> 71
-    line [18, 19, 44, 58, 63, 65, 67]
+    title "strands-agents/devtools 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 78
+    line [18, 19, 44, 58, 63, 65, 67, 73]
 ```
 
-2026-11-10 18 → 2026-12-09 67（+49）
+2026-11-11 18 → 2026-12-10 73（+55）
 
 
 ---

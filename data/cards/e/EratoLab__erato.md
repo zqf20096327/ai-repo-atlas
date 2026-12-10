@@ -1,6 +1,6 @@
 # EratoLab/erato
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
 
 **开源自托管 AI 聊天平台，面向私有化部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EratoLab/erato 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 21（+2）
 
 
 ---

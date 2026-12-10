@@ -1,6 +1,6 @@
 # iurykrieger/claude-bedrock
 
-⭐ 113 · HTML · MIT · 推送 2026-05-05 · [GitHub](https://github.com/iurykrieger/claude-bedrock) · [官网](https://claude-bedrock.vercel.app) · 个人维护
+⭐ 114 · HTML · MIT · 推送 2026-05-05 · [GitHub](https://github.com/iurykrieger/claude-bedrock) · [官网](https://claude-bedrock.vercel.app) · 个人维护
 
 **把 Obsidian 仓库变成 AI 管理的 Second Brain 的 Claude Code 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iurykrieger/claude-bedrock 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 109 --> 114
-    line [110, 111, 112, 113, 112, 113, 113]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 109 --> 115
+    line [110, 111, 112, 113, 112, 113, 114]
 ```
 
-2026-11-10 110 → 2026-12-09 113（+3）
+2026-11-11 110 → 2026-12-10 114（+4）
 
 
 ---

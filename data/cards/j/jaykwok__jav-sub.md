@@ -1,6 +1,6 @@
 # jaykwok/jav-sub
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
 **为日语视频本地一键生成日/中/双语 SRT 字幕**
 
@@ -45,13 +45,13 @@ Windows 桌面工具：选择视频后自动完成日语语音识别与说话人
 
 ```mermaid
 xychart-beta
-    title "jaykwok/jav-sub 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 58 --> 68
-    line [59, 60, 62, 63, 64, 65, 66, 67]
+    title "jaykwok/jav-sub 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 58 --> 70
+    line [59, 60, 62, 63, 64, 65, 66, 67, 69]
 ```
 
-2026-11-27 59 → 2026-12-09 67（+8）
+2026-11-27 59 → 2026-12-10 69（+10）
 
 
 ---

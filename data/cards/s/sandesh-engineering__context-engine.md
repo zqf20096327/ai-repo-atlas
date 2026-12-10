@@ -41,6 +41,18 @@
 > L10: - **What:** A self-hosted RAG system. It streams PDFs into S3, splits them into chunks, embeds them with a local mo
 > L63: - **Answer:** The best chunks go to a local LLM with instructions to answer only from them. The reply streams to th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sandesh-engineering/context-engine 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-09 16 → 2026-12-10 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4b1560d426c8` · [字段定义](../../DATASET.md)*

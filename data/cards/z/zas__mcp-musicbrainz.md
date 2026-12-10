@@ -1,6 +1,6 @@
 # zas/mcp-musicbrainz
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/zas/mcp-musicbrainz) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/zas/mcp-musicbrainz) · 个人维护
 
 **为 AI 助手提供 MusicBrainz 音乐数据库查询工具的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zas/mcp-musicbrainz 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

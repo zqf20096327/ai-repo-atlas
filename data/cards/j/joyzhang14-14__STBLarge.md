@@ -1,6 +1,6 @@
 # joyzhang14-14/STBLarge
 
-⭐ 6 · Cuda · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
+⭐ 27 · Cuda · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
 
 **面向 DGX Spark 的 SSD 流式本地大模型推理引擎**
 
@@ -40,6 +40,18 @@
 > L3:  SSD-streaming inference engine that eliminates waiting on the disk and pushes the machine to its limit.
 > L13: It needs an NVIDIA DGX Spark (CUDA 13) and Python 3.12 or later.
 > L57: `stblarge serve MODEL` serves an HTTP API (`/v1/chat/completions`, `/v1/completions`, `/v1/messages`), with streami
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joyzhang14-14/STBLarge 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 29
+    line [6, 27]
+```
+
+2026-12-09 6 → 2026-12-10 27（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # oscarbol09/jvm-mcp
 
-⭐ 10 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oscarbol09/jvm-mcp) · [官网](https://oscarbol09.github.io/jvm-mcp/) · 个人维护
+⭐ 10 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oscarbol09/jvm-mcp) · [官网](https://oscarbol09.github.io/jvm-mcp/) · 个人维护
 
 **给 Claude/Cursor 等 AI 助手提供 JVM 运行时诊断数据的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oscarbol09/jvm-mcp 星数(近 6 点)"
-    x-axis ["2026-10-19", "2026-10-22", "2026-10-24", "2026-12-02", "2026-12-04", "2026-12-09"]
+    title "oscarbol09/jvm-mcp 星数(近 7 点)"
+    x-axis ["2026-10-20", "2026-10-22", "2026-10-24", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 12
-    line [3, 5, 6, 10, 11, 10]
+    line [3, 5, 6, 10, 11, 10, 10]
 ```
 
-2026-10-19 3 → 2026-12-09 10（+7）
+2026-10-20 3 → 2026-12-10 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # peng-gao-lab/ctinexus
 
-⭐ 91 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/peng-gao-lab/ctinexus) · [官网](https://CTINexus.github.io) · 组织维护
+⭐ 92 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/peng-gao-lab/ctinexus) · [官网](https://CTINexus.github.io) · 组织维护
 
 **用 LLM 上下文学习从威胁情报文本自动构建网络安全知识图谱的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "peng-gao-lab/ctinexus 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 89 --> 93
+    line [90, 91, 92]
 ```
 
-2026-11-10 90 → 2026-12-09 91（+1）
+2026-11-11 90 → 2026-12-10 92（+2）
 
 
 ---

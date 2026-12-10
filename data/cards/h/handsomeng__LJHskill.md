@@ -1,6 +1,6 @@
 # handsomeng/LJHskill
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/handsomeng/LJHskill) · 组织维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/handsomeng/LJHskill) · 组织维护 · 中文 README
 
 **内容电商增长 AI 工具箱：25 个业务 skill 帮电商团队诊断经营问题**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "handsomeng/LJHskill 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 20
+    line [17, 19]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 19（+2）
 
 
 ---

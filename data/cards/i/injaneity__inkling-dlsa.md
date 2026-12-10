@@ -1,6 +1,6 @@
 # injaneity/inkling-dlsa
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/injaneity/inkling-dlsa) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/injaneity/inkling-dlsa) · 个人维护
 
 **为 Inkling-2-Mini 提供免微调的亚二次稀疏注意力补丁与蒸馏路由器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "injaneity/inkling-dlsa 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "injaneity/inkling-dlsa 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 8]
 ```
 
-2026-12-07 3 → 2026-12-09 6（+3）
+2026-12-07 3 → 2026-12-10 8（+5）
 
 
 ---

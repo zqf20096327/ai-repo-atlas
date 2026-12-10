@@ -1,6 +1,6 @@
 # FlorianBruniaux/youtube-video-insights
 
-⭐ 25 · Python · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/youtube-video-insights) · 个人维护
+⭐ 26 · Python · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/youtube-video-insights) · 个人维护
 
 **把 YouTube 字幕变成本地可检索研究库并产出带引用档案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlorianBruniaux/youtube-video-insights 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    title "FlorianBruniaux/youtube-video-insights 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-10 23 → 2026-12-09 25（+2）
+2026-11-11 24 → 2026-12-10 26（+2）
 
 
 ---

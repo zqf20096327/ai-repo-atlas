@@ -1,6 +1,6 @@
 # tr4m0ryp/shor
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/tr4m0ryp/shor) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/tr4m0ryp/shor) · 个人维护
 
 **自主 Web 应用渗透测试引擎：多 agent 流水线产出经验证的漏洞**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tr4m0ryp/shor 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

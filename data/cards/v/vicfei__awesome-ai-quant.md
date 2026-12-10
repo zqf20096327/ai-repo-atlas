@@ -1,6 +1,6 @@
 # vicfei/awesome-ai-quant
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/vicfei/awesome-ai-quant) · 个人维护 · 中文 README
+⭐ 3 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/vicfei/awesome-ai-quant) · 个人维护 · 中文 README
 
 **为 AI 工程师进入量化金融整理的资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vicfei/awesome-ai-quant 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 3（+0）
 
 
 ---

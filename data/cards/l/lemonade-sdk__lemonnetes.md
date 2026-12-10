@@ -1,6 +1,6 @@
 # lemonade-sdk/lemonnetes
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lemonade-sdk/lemonnetes) · 组织维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lemonade-sdk/lemonnetes) · 组织维护
 
 **给团队在 Kubernetes 上编排本地 Lemonade AI 服务的原型工具**
 
@@ -46,12 +46,12 @@ Lemonnetes（简称 l8s）是一个实验性原型项目，目标是让团队通
 ```mermaid
 xychart-beta
     title "lemonade-sdk/lemonnetes 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

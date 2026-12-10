@@ -1,6 +1,6 @@
 # sindufha/transformers-the-game-recomp
 
-⭐ 6 · C · 推送 2026-11-04 · [GitHub](https://github.com/sindufha/transformers-the-game-recomp) · [官网](https://github.com/sindufha/transformers-the-game-recomp/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《变形金刚》PC 版静态重编译移植到 Android 的实验性 APK**
 

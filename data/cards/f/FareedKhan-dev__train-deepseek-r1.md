@@ -1,6 +1,6 @@
 # FareedKhan-dev/train-deepseek-r1
 
-⭐ 811 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/train-deepseek-r1) · [官网](https://medium.com/@fareedkhandev/building-deepseek-r1-from-scratch-using-python-a967fbfdaac4) · 个人维护
+⭐ 812 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/train-deepseek-r1) · [官网](https://medium.com/@fareedkhandev/building-deepseek-r1-from-scratch-using-python-a967fbfdaac4) · 个人维护
 
 **从零复现 DeepSeek R1 训练流程的教程与代码仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/train-deepseek-r1 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 806 --> 812
-    line [807, 808, 809, 810, 811, 811]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 806 --> 813
+    line [807, 808, 809, 810, 811, 812]
 ```
 
-2026-11-16 807 → 2026-12-09 811（+4）
+2026-11-16 807 → 2026-12-10 812（+5）
 
 
 ---

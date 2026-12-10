@@ -1,6 +1,6 @@
 # Zylcyl/gaokao-advisor
 
-⭐ 20 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Zylcyl/gaokao-advisor) · 个人维护 · 中文 README
+⭐ 21 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Zylcyl/gaokao-advisor) · 个人维护 · 中文 README
 
 **高考志愿填报 AI 顾问：多 Skill 协调的志愿决策辅助系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zylcyl/gaokao-advisor 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 18 --> 22
+    line [20, 19, 20, 21]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 21（+1）
 
 
 ---

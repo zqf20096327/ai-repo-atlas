@@ -1,6 +1,6 @@
 # AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills
 
-⭐ 38 · JavaScript · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills) · 个人维护
+⭐ 39 · JavaScript · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills) · 个人维护
 
 **面向 Codex/Claude Code 的视频提示词技能包（2 个 SKILL）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-10 37 → 2026-12-09 38（+1）
+2026-11-11 37 → 2026-12-10 39（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/survival-rl
 
-⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
 
 **生存分析用于强化学习的探索库：预测事件到达时间并提取策略**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/survival-rl 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-11-10 15 → 2026-12-09 14（-1）
+2026-11-11 15 → 2026-12-10 14（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shuijing725/CrowdNav_HEIGHT
 
-⭐ 123 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/Shuijing725/CrowdNav_HEIGHT) · [官网](https://sites.google.com/view/crowdnav-height/home) · 组织维护
+⭐ 124 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/Shuijing725/CrowdNav_HEIGHT) · [官网](https://sites.google.com/view/crowdnav-height/home) · 组织维护
 
 **拥挤受限环境中机器人导航的深度强化学习策略代码**
 
@@ -45,12 +45,12 @@ T-ASE 论文 HEIGHT 的官方代码：用异构时空图建模人-机器人-障�
 ```mermaid
 xychart-beta
     title "Shuijing725/CrowdNav_HEIGHT 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 120 --> 124
-    line [121, 122, 123, 123]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 120 --> 125
+    line [121, 122, 123, 124]
 ```
 
-2026-11-10 121 → 2026-12-09 123（+2）
+2026-11-11 121 → 2026-12-10 124（+3）
 
 
 ---

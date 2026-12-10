@@ -1,6 +1,6 @@
 # l4k3q/application-writing
 
-⭐ 3 · 推送 2026-10-25 · [GitHub](https://github.com/l4k3q/application-writing) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **留学申请文书写作的 Codex skill：调研、起草与修订五类文书**
 

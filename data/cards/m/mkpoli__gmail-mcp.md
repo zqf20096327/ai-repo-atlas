@@ -1,6 +1,6 @@
 # mkpoli/gmail-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mkpoli/gmail-mcp) · [官网](https://gmail-mcp.mkpo.li) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mkpoli/gmail-mcp) · [官网](https://gmail-mcp.mkpo.li) · 个人维护
 
 **部署在 Cloudflare Workers 上的多账号 Gmail MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mkpoli/gmail-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-09 10（+0）
+2026-12-03 10 → 2026-12-10 11（+1）
 
 
 ---

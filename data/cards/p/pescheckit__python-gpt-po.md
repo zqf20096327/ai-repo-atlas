@@ -45,12 +45,12 @@ Python 包与 CLI 工具，读取 gettext .po 本地化文件并调用 LLM 生�
 ```mermaid
 xychart-beta
     title "pescheckit/python-gpt-po 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 50（+0）
 
 
 ---

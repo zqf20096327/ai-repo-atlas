@@ -1,6 +1,6 @@
 # johannfaouzi/pyts
 
-⭐ 1,880 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/johannfaouzi/pyts) · [官网](https://pyts.readthedocs.io) · 个人维护
+⭐ 1,881 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/johannfaouzi/pyts) · [官网](https://pyts.readthedocs.io) · 个人维护
 
 **时间序列分类的 Python 机器学习库**
 
@@ -44,13 +44,13 @@ pyts 是面向时间序列分类的 Python 包，提供预处理与实用工具�
 
 ```mermaid
 xychart-beta
-    title "johannfaouzi/pyts 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-12-09"]
+    title "johannfaouzi/pyts 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-12-10"]
     y-axis "stars" 1879 --> 1883
-    line [1880, 1881, 1882, 1880, 1880]
+    line [1881, 1882, 1880, 1881]
 ```
 
-2026-11-10 1,880 → 2026-12-09 1,880（+0）
+2026-11-11 1,881 → 2026-12-10 1,881（+0）
 
 
 ---

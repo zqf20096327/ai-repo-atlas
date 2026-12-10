@@ -1,6 +1,6 @@
 # jeremynahim99/ai-trading-bot-starter
 
-⭐ 4 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jeremynahim99/ai-trading-bot-starter) · [官网](https://bot-builder.whop.site/?utm_source=github&utm_medium=repo&utm_campaign=starter) · 个人维护
+⭐ 3 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jeremynahim99/ai-trading-bot-starter) · [官网](https://bot-builder.whop.site/?utm_source=github&utm_medium=repo&utm_campaign=starter) · 个人维护
 
 **给无编码经验交易者用 AI 生成交易机器人的入门套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jeremynahim99/ai-trading-bot-starter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-30", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-30 4 → 2026-12-09 4（+0）
+2026-11-30 4 → 2026-12-10 3（-1）
 
 
 ---

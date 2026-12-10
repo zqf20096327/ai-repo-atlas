@@ -1,6 +1,6 @@
 # tegridydev/abstract-agent
 
-⭐ 32 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tegridydev/abstract-agent) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tegridydev/abstract-agent) · 个人维护
 
 **用本地模型生成并评审科研假设、标题与摘要的 Agent 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tegridydev/abstract-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

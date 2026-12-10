@@ -1,6 +1,6 @@
 # fujc683/qwen4-max-alternatives
 
-⭐ 17 · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/fujc683/qwen4-max-alternatives) · [官网](https://gola.apimart.ai/k-IF3cwI) · 个人维护
+⭐ 18 · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/fujc683/qwen4-max-alternatives) · [官网](https://gola.apimart.ai/k-IF3cwI) · 个人维护
 
 **面向开发者的 Qwen4/DeepSeek 模型选型对比清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fujc683/qwen4-max-alternatives 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-19", "2026-11-25", "2026-12-05", "2026-12-10"]
     y-axis "stars" 10 --> 19
-    line [11, 18, 17, 17]
+    line [11, 18, 17, 18]
 ```
 
-2026-11-19 11 → 2026-12-09 17（+6）
+2026-11-19 11 → 2026-12-10 18（+7）
 
 
 ---

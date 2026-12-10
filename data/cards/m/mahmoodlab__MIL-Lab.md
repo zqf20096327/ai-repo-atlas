@@ -1,6 +1,6 @@
 # mahmoodlab/MIL-Lab
 
-⭐ 159 · Python · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/mahmoodlab/MIL-Lab) · 组织维护
+⭐ 160 · Python · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/mahmoodlab/MIL-Lab) · 组织维护
 
 **病理全切片图像多示例学习模型库：9 种 MIL 架构与 FEATHER 预训练权重**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mahmoodlab/MIL-Lab 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 157 --> 160
-    line [158, 159, 159]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160]
 ```
 
-2026-11-10 158 → 2026-12-09 159（+1）
+2026-11-11 158 → 2026-12-10 160（+2）
 
 
 ---

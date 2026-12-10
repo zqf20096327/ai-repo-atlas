@@ -1,6 +1,6 @@
 # huggingface/dataset-viewer
 
-⭐ 914 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/dataset-viewer) · [官网](https://huggingface.co/docs/dataset-viewer) · 组织维护
+⭐ 914 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/dataset-viewer) · [官网](https://huggingface.co/docs/dataset-viewer) · 组织维护
 
 **支撑 Hugging Face 数据集页面的数据集查看器后端 API**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/dataset-viewer 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 907 --> 915
     line [908, 909, 910, 911, 910, 911, 912, 913, 912, 914, 914]
 ```
 
-2026-11-10 908 → 2026-12-09 914（+6）
+2026-11-11 908 → 2026-12-10 914（+6）
 
 
 ---

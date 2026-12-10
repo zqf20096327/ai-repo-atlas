@@ -1,6 +1,6 @@
 # sangshy-go/AgentOne
 
-⭐ 12 · Java · MIT · 推送 2026-09-01 · [GitHub](https://github.com/sangshy-go/AgentOne) · 组织维护 · 中文 README
+⭐ 13 · Java · MIT · 推送 2026-09-01 · [GitHub](https://github.com/sangshy-go/AgentOne) · 组织维护 · 中文 README
 
 **企业私有部署 AI Agent 中台：模型接入/RAG/Agent 一站式搭建**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sangshy-go/AgentOne 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    title "sangshy-go/AgentOne 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-09 12（+2）
+2026-11-26 10 → 2026-12-10 13（+3）
 
 
 ---

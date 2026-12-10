@@ -1,6 +1,6 @@
 # alkaline-ml/pmdarima
 
-⭐ 1,742 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/alkaline-ml/pmdarima) · [官网](https://www.alkaline-ml.com/pmdarima) · 组织维护
+⭐ 1,743 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/alkaline-ml/pmdarima) · [官网](https://www.alkaline-ml.com/pmdarima) · 组织维护
 
 **Python 时间序列统计库：提供 R auto.arima 等价功能与 ARIMA 建模**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alkaline-ml/pmdarima 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 1740 --> 1743
-    line [1742, 1741, 1742]
+    title "alkaline-ml/pmdarima 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1740 --> 1744
+    line [1742, 1741, 1742, 1743]
 ```
 
-2026-11-10 1,742 → 2026-12-09 1,742（+0）
+2026-11-11 1,742 → 2026-12-10 1,743（+1）
 
 
 ---

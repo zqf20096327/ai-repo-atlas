@@ -1,6 +1,6 @@
 # Chanzi-keji/aisast
 
-⭐ 3 · 推送 2026-12-05 · [GitHub](https://github.com/Chanzi-keji/aisast) · [官网](https://www.chanzikeji.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向开发者的 AI 多智能体代码安全审计桌面工具**
 

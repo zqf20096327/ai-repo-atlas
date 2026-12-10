@@ -44,12 +44,12 @@ lucidrains 维护的 PyTorch 库，对 Berkeley 的 Zheng 等人提出的目标�
 ```mermaid
 xychart-beta
     title "lucidrains/multistep-quasimetric-estimation 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # geoblocks/etter
 
-⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
+⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
 
 **用 LLM 把自然语言位置查询解析为结构化地理过滤器**
 
@@ -46,12 +46,12 @@ Python 库 etter（geoblocks 维护，Camptocamp 赞助）：借助 LLM 解析�
 ```mermaid
 xychart-beta
     title "geoblocks/etter 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

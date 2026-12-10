@@ -1,6 +1,6 @@
 # 1173591564/memory-manage
 
-⭐ 184 · TypeScript · 推送 2026-10-14 · [GitHub](https://github.com/1173591564/memory-manage) · 个人维护 · 中文 README
+⭐ 185 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/1173591564/memory-manage) · 个人维护 · 中文 README
 
 **LLM/coding agent 的长期记忆层：任务日志存储与检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1173591564/memory-manage 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 182 --> 186
-    line [183, 184, 185, 184, 184]
+    title "1173591564/memory-manage 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 183 --> 186
+    line [184, 185, 184, 185]
 ```
 
-2026-11-10 183 → 2026-12-09 184（+1）
+2026-11-11 184 → 2026-12-10 185（+1）
 
 
 ---

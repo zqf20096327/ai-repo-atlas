@@ -1,6 +1,6 @@
 # anesriad/interview-gym
 
-⭐ 22 · Python · 推送 2026-07-16 · [GitHub](https://github.com/anesriad/interview-gym) · 个人维护
+⭐ 23 · Python · 推送 2026-07-16 · [GitHub](https://github.com/anesriad/interview-gym) · 个人维护
 
 **本地离线的数据科学/ML 面试刷题应用，配本地 LLM 导师**
 
@@ -46,12 +46,12 @@ LeetCode 风格的本地练习应用，覆盖 SQL、Python/DSA、应用 ML、系
 ```mermaid
 xychart-beta
     title "anesriad/interview-gym 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 17 --> 23
-    line [18, 22, 22]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 17 --> 24
+    line [18, 22, 23]
 ```
 
-2026-11-10 18 → 2026-12-09 22（+4）
+2026-11-11 18 → 2026-12-10 23（+5）
 
 
 ---

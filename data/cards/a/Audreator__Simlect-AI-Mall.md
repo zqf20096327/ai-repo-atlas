@@ -1,6 +1,6 @@
 # Audreator/Simlect-AI-Mall
 
-⭐ 70 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Audreator/Simlect-AI-Mall) · [官网](https://www.simlect.com) · 个人维护 · 中文 README
+⭐ 71 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Audreator/Simlect-AI-Mall) · [官网](https://www.simlect.com) · 个人维护 · 中文 README
 
 **为开发者提供融入对话导购与智能客服的电商微服务系统**
 
@@ -45,13 +45,13 @@ B2C 单商家电商平台的完整实现：Java 侧按商品、订单、支付�
 
 ```mermaid
 xychart-beta
-    title "Audreator/Simlect-AI-Mall 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 60 --> 71
-    line [61, 62, 64, 65, 66, 67, 68, 70]
+    title "Audreator/Simlect-AI-Mall 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 60 --> 72
+    line [61, 62, 64, 65, 66, 67, 68, 70, 71]
 ```
 
-2026-11-10 61 → 2026-12-09 70（+9）
+2026-11-11 61 → 2026-12-10 71（+10）
 
 
 ---

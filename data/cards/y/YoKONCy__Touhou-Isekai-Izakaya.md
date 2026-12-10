@@ -1,6 +1,6 @@
 # YoKONCy/Touhou-Isekai-Izakaya
 
-⭐ 54 · HTML · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/YoKONCy/Touhou-Isekai-Izakaya) · [官网](https://touhouisk.cn) · 个人维护 · 中文 README
+⭐ 52 · HTML · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/YoKONCy/Touhou-Isekai-Izakaya) · [官网](https://touhouisk.cn) · 个人维护 · 中文 README
 
 **东方二次创作 Web 游戏：LLM 叙事+居酒屋经营+弹幕战斗**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YoKONCy/Touhou-Isekai-Izakaya 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 49 --> 55
-    line [50, 51, 52, 53, 54, 54]
+    title "YoKONCy/Touhou-Isekai-Izakaya 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 53, 54, 52]
 ```
 
-2026-11-10 50 → 2026-12-09 54（+4）
+2026-11-11 51 → 2026-12-10 52（+1）
 
 
 ---

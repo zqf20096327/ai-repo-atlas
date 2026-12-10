@@ -1,6 +1,6 @@
 # appboypov/pew-pew-plaza-packs
 
-⭐ 87 · Shell · MIT · 推送 2026-01-12 · [GitHub](https://github.com/appboypov/pew-pew-plaza-packs) · [官网](https://pewpewprompts.com) · 组织维护
+⭐ 88 · Shell · MIT · 推送 2026-01-12 · [GitHub](https://github.com/appboypov/pew-pew-plaza-packs) · [官网](https://pewpewprompts.com) · 组织维护
 
 **面向 Claude Code 的模块化 AI 项目管理/提示词工程框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "appboypov/pew-pew-plaza-packs 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 86 --> 89
+    line [87, 88]
 ```
 
-2026-11-10 87 → 2026-12-09 87（+0）
+2026-11-11 87 → 2026-12-10 88（+1）
 
 
 ---

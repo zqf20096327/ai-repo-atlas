@@ -1,6 +1,6 @@
 # 0voice/awesome-2026-AI-Machine-Learning-1000Projects
 
-⭐ 272 · 推送 2026-03-23 · [GitHub](https://github.com/0voice/awesome-2026-AI-Machine-Learning-1000Projects) · 组织维护 · 中文 README
+⭐ 280 · 推送 2026-03-23 · [GitHub](https://github.com/0voice/awesome-2026-AI-Machine-Learning-1000Projects) · 组织维护 · 中文 README
 
 **1000+ 机器学习开源项目策展清单，覆盖入门到面试全场景**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "0voice/awesome-2026-AI-Machine-Learning-1000Projects 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 267 --> 273
-    line [269, 270, 269, 268, 270, 271, 272, 272]
+    title "0voice/awesome-2026-AI-Machine-Learning-1000Projects 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 267 --> 281
+    line [270, 269, 268, 270, 271, 272, 280]
 ```
 
-2026-11-10 269 → 2026-12-09 272（+3）
+2026-11-11 270 → 2026-12-10 280（+10）
 
 
 ---

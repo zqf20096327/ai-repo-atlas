@@ -1,6 +1,6 @@
 # gregyuzik/AskKit
 
-⭐ 3 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gregyuzik/AskKit) · [官网](https://swiftpackageindex.com/gregyuzik/AskKit) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gregyuzik/AskKit) · [官网](https://swiftpackageindex.com/gregyuzik/AskKit) · 个人维护
 
 **SwiftUI 应用的 AI 问答界面库，基于 Apple 基础模型回答应用数据问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gregyuzik/AskKit 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 3（+0）
 
 
 ---

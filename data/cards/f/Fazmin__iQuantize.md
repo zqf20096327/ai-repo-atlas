@@ -1,6 +1,6 @@
 # Fazmin/iQuantize
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/Fazmin/iQuantize) · 个人维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/Fazmin/iQuantize) · 个人维护
 
 **桌面工作台：把 LLM 量化为 GGUF/MLX/ONNX 并发布到 Hugging Face**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fazmin/iQuantize 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-10 15 → 2026-12-09 16（+1）
+2026-11-11 15 → 2026-12-10 17（+2）
 
 
 ---

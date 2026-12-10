@@ -1,6 +1,6 @@
 # JamshidS/aiset
 
-⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
 
 **把仓库变成带持久记忆的 Claude Code 多 agent 团队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JamshidS/aiset 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-10 15 → 2026-12-09 17（+2）
+2026-11-11 15 → 2026-12-10 18（+3）
 
 
 ---

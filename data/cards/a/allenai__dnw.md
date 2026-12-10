@@ -1,6 +1,6 @@
 # allenai/dnw
 
-⭐ 138 · Python · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/allenai/dnw) · 组织维护
+⭐ 139 · Python · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/allenai/dnw) · 组织维护
 
 **论文官方代码：训练中同时学习网络结构与参数（DNW）**
 
@@ -45,12 +45,12 @@ Discovering Neural Wirings 的官方实现：放宽传统层结构，允许通�
 ```mermaid
 xychart-beta
     title "allenai/dnw 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 137 --> 139
-    line [138, 138]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 137 --> 140
+    line [138, 139]
 ```
 
-2026-11-10 138 → 2026-12-09 138（+0）
+2026-11-11 138 → 2026-12-10 139（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangjjayu001/ontodataworks
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wangjjayu001/ontodataworks) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/wangjjayu001/ontodataworks) · 个人维护 · 中文 README
 
 **面向数据工程团队的数据平台与本体语义 NL2SQL 取数 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wangjjayu001/ontodataworks 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-09 5（+0）
+2026-12-05 5 → 2026-12-10 5（+0）
 
 
 ---

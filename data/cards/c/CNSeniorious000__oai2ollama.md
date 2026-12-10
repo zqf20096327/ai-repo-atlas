@@ -1,6 +1,6 @@
 # CNSeniorious000/oai2ollama
 
-⭐ 79 · Python · 推送 2026-10-14 · [GitHub](https://github.com/CNSeniorious000/oai2ollama) · [官网](https://oai2ollama.vercel.app) · 个人维护
+⭐ 80 · Python · 推送 2026-10-14 · [GitHub](https://github.com/CNSeniorious000/oai2ollama) · [官网](https://oai2ollama.vercel.app) · 个人维护
 
 **把 OpenAI 兼容 API 包装成 Ollama 兼容 API 的 CLI 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CNSeniorious000/oai2ollama 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 77 --> 80
-    line [78, 79, 79]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 77 --> 81
+    line [78, 79, 80]
 ```
 
-2026-11-10 78 → 2026-12-09 79（+1）
+2026-11-11 78 → 2026-12-10 80（+2）
 
 
 ---

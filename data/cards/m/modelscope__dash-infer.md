@@ -42,6 +42,18 @@ C++ 运行时实现的 LLM 推理引擎，为开发者提供模型服务能力�
 > L17: DashInfer is a highly optimized LLM inference engine with the following core features:
 > L48: - **CUDA GPUs**: Support CUDA Version from 11.4 - 12.4, and supports various CUDA compute architectures like SM70 -
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "modelscope/dash-infer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 271 --> 273
+    line [272, 272]
+```
+
+2026-12-09 272 → 2026-12-10 272（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `364533a935da` · [字段定义](../../DATASET.md)*

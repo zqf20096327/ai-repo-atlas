@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "howdeploy/OpenANImates 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    title "howdeploy/OpenANImates 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-07 5 → 2026-12-09 7（+2）
+2026-12-07 5 → 2026-12-10 7（+2）
 
 
 ---

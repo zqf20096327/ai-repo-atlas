@@ -1,6 +1,6 @@
 # intel/inference-toolkit
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/intel/inference-toolkit) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/intel/inference-toolkit) · 组织维护
 
 **面向 Intel CPU/GPU 的企业级 Kubernetes LLM 服务部署工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "intel/inference-toolkit 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-09 11（+1）
+2026-12-03 10 → 2026-12-10 11（+1）
 
 
 ---

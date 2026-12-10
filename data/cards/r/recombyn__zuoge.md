@@ -1,6 +1,6 @@
 # recombyn/zuoge
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/recombyn/zuoge) · [官网](https://recombyn.com) · 组织维护 · 中文 README
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/recombyn/zuoge) · [官网](https://recombyn.com) · 组织维护 · 中文 README
 
 **自托管的开源 AI 设计工作台：无限画布+设计 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "recombyn/zuoge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-10 57 → 2026-12-09 57（+0）
+2026-11-11 57 → 2026-12-10 58（+1）
 
 
 ---

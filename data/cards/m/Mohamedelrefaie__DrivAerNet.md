@@ -1,6 +1,6 @@
 # Mohamedelrefaie/DrivAerNet
 
-⭐ 567 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/Mohamedelrefaie/DrivAerNet) · 组织维护
+⭐ 568 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/Mohamedelrefaie/DrivAerNet) · 组织维护
 
 **8,150 个汽车设计的 CFD 仿真多模态数据集与深度学习基准**
 
@@ -46,13 +46,13 @@ DrivAerNet++ 提供涵盖 fastback、notchback、estateback 等构型的 8,150 �
 
 ```mermaid
 xychart-beta
-    title "Mohamedelrefaie/DrivAerNet 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 557 --> 568
-    line [558, 559, 560, 562, 564, 565, 566, 567, 567]
+    title "Mohamedelrefaie/DrivAerNet 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 558 --> 569
+    line [559, 560, 562, 564, 565, 566, 567, 568]
 ```
 
-2026-11-10 558 → 2026-12-09 567（+9）
+2026-11-11 559 → 2026-12-10 568（+9）
 
 
 ---

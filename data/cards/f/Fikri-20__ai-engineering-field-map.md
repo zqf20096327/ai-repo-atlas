@@ -1,6 +1,6 @@
 # Fikri-20/ai-engineering-field-map
 
-⭐ 3 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Fikri-20/ai-engineering-field-map) · [官网](https://fikri-20.github.io/ai-engineering-field-map/) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Fikri-20/ai-engineering-field-map) · [官网](https://ai-field-atlas.pages.dev/) · 个人维护
 
 **面向 AI 工程师与独立创始人的交互式 AI 工程领域地图集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fikri-20/ai-engineering-field-map 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-09"]
+    x-axis ["2026-12-02", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-09 3（+0）
+2026-12-02 3 → 2026-12-10 3（+0）
 
 
 ---

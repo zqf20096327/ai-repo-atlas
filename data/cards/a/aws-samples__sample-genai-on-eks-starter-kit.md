@@ -1,6 +1,6 @@
 # aws-samples/sample-genai-on-eks-starter-kit
 
-⭐ 107 · JavaScript · MIT-0 · 推送 2026-12-06 · [GitHub](https://github.com/aws-samples/sample-genai-on-eks-starter-kit) · [官网](https://aws-samples.github.io/sample-genai-on-eks-starter-kit/) · 组织维护
+⭐ 107 · JavaScript · MIT-0 · 推送 2026-12-09 · [GitHub](https://github.com/aws-samples/sample-genai-on-eks-starter-kit) · [官网](https://aws-samples.github.io/sample-genai-on-eks-starter-kit/) · 组织维护
 
 **在 Amazon EKS 上一键部署生成式 AI 基础设施的启动套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/sample-genai-on-eks-starter-kit 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 100 --> 108
     line [102, 101, 102, 103, 105, 106, 107, 107]
 ```
 
-2026-11-10 102 → 2026-12-09 107（+5）
+2026-11-11 102 → 2026-12-10 107（+5）
 
 
 ---

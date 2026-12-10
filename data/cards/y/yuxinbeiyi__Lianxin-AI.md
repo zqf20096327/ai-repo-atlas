@@ -1,6 +1,6 @@
 # yuxinbeiyi/Lianxin-AI
 
-⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yuxinbeiyi/Lianxin-AI) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yuxinbeiyi/Lianxin-AI) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 陪伴助手：带持久记忆与情绪连续性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuxinbeiyi/Lianxin-AI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

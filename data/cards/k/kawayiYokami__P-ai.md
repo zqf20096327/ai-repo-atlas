@@ -1,6 +1,6 @@
 # kawayiYokami/P-ai
 
-⭐ 110 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kawayiYokami/P-ai) · [官网](https://github.com/kawayiYokami/P-ai) · 个人维护 · 中文 README
+⭐ 112 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kawayiYokami/P-ai) · [官网](https://github.com/kawayiYokami/P-ai) · 个人维护 · 中文 README
 
 **开箱即用的自我成长型桌面 AI 助理，面向长期任务与记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kawayiYokami/P-ai 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 107 --> 111
-    line [108, 109, 110, 110]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 107 --> 113
+    line [108, 109, 110, 112]
 ```
 
-2026-11-10 108 → 2026-12-09 110（+2）
+2026-11-11 108 → 2026-12-10 112（+4）
 
 
 ---

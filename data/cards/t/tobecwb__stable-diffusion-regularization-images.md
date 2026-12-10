@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tobecwb/stable-diffusion-regularization-images 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-10 162 → 2026-12-09 162（+0）
+2026-11-11 162 → 2026-12-10 162（+0）
 
 
 ---

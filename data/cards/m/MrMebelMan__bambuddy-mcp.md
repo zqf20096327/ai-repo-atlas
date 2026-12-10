@@ -1,6 +1,6 @@
 # MrMebelMan/bambuddy-mcp
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/MrMebelMan/bambuddy-mcp) · 个人维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/MrMebelMan/bambuddy-mcp) · 个人维护
 
 **将 Bambuddy API 暴露给 AI 助手的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrMebelMan/bambuddy-mcp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-04 10 → 2026-12-09 10（+0）
+2026-12-04 10 → 2026-12-10 11（+1）
 
 
 ---

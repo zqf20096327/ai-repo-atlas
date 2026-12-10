@@ -1,6 +1,6 @@
 # MIDA-group/CytoBrowser
 
-⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MIDA-group/CytoBrowser) · 组织维护
+⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MIDA-group/CytoBrowser) · 组织维护
 
 **供科研人员协同查看与标注超大型显微图像的 Web 平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MIDA-group/CytoBrowser 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 22（+0）
 
 
 ---

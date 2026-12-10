@@ -41,6 +41,18 @@
 > L12: `p-layer` (`pip install p-layers`) is a **zero-dependency** local-first memory store, MCP server, and read-only 2D/
 > L50: `p-layer serve` runs a zero-dependency newline-delimited JSON-RPC 2.0 MCP server over `stdio`. Call `context` at th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "humanerd-drew/p-layer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-09 13 → 2026-12-10 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `909e39fda4be` · [字段定义](../../DATASET.md)*

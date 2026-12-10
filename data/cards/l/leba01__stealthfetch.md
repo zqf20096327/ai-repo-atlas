@@ -1,6 +1,6 @@
 # leba01/stealthfetch
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/leba01/stealthfetch) · [官网](https://pypi.org/project/stealthfetch/) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/leba01/stealthfetch) · [官网](https://pypi.org/project/stealthfetch/) · 个人维护
 
 **给 LLM/Agent 用的网页抓取库：URL 进，干净 markdown 出**
 
@@ -44,13 +44,13 @@ Python 网页抓取与清洗库，同时可作为 MCP server 供 Claude Desktop�
 
 ```mermaid
 xychart-beta
-    title "leba01/stealthfetch 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "leba01/stealthfetch 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 14
-    line [13, 12]
+    line [13, 12, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 12（-1）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

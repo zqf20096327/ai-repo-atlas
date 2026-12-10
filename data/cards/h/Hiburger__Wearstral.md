@@ -1,6 +1,6 @@
 # Hiburger/Wearstral
 
-⭐ 10 · Kotlin · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/Hiburger/Wearstral) · 个人维护
+⭐ 11 · Kotlin · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/Hiburger/Wearstral) · 个人维护
 
 **Wear OS 手表上直接对话 Mistral AI 的原生客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hiburger/Wearstral 星数(近 6 点)"
-    x-axis ["2026-10-23", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 4 --> 11
-    line [5, 8, 9, 5, 10, 10]
+    x-axis ["2026-10-24", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 8, 9, 5, 10, 11]
 ```
 
-2026-10-23 5 → 2026-12-09 10（+5）
+2026-10-24 5 → 2026-12-10 11（+6）
 
 
 ---

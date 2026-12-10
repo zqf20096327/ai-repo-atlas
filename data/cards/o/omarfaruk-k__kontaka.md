@@ -1,6 +1,6 @@
 # omarfaruk-k/kontaka
 
-⭐ 13 · C++ · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/omarfaruk-k/kontaka) · 个人维护
+⭐ 12 · C++ · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/omarfaruk-k/kontaka) · 个人维护
 
 **视障用户用的孟加拉纸币识别 App，语音播报面额**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "omarfaruk-k/kontaka 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 12（-1）
 
 
 ---

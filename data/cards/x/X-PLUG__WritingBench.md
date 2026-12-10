@@ -1,6 +1,6 @@
 # X-PLUG/WritingBench
 
-⭐ 208 · Python · Apache-2.0 · 推送 2025-12-19 · [GitHub](https://github.com/X-PLUG/WritingBench) · [官网](https://arxiv.org/pdf/2503.05244) · 组织维护 · 中文 README
+⭐ 209 · Python · Apache-2.0 · 推送 2025-12-19 · [GitHub](https://github.com/X-PLUG/WritingBench) · [官网](https://arxiv.org/pdf/2503.05244) · 组织维护 · 中文 README
 
 **面向 LLM 生成写作能力的评测基准（1,000 条真实查询）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "X-PLUG/WritingBench 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 206 --> 209
-    line [207, 208, 208]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 206 --> 210
+    line [207, 208, 209]
 ```
 
-2026-11-10 207 → 2026-12-09 208（+1）
+2026-11-11 207 → 2026-12-10 209（+2）
 
 
 ---

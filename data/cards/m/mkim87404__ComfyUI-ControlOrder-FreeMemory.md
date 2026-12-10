@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkim87404/ComfyUI-ControlOrder-FreeMemory 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "mkim87404/ComfyUI-ControlOrder-FreeMemory 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-10 23 → 2026-12-09 24（+1）
+2026-11-11 24 → 2026-12-10 24（+0）
 
 
 ---

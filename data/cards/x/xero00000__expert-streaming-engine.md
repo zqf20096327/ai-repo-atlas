@@ -1,6 +1,6 @@
 # xero00000/expert-streaming-engine
 
-⭐ 21 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
+⭐ 22 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
 **桌面本地 LLM 运行引擎：跨 SSD/RAM/GPU 运行 MoE 大模型**
 
@@ -47,12 +47,12 @@ Expert Streaming Engine (ESE) 提供桌面应用 ESE Studio 与命令行工具�
 ```mermaid
 xychart-beta
     title "xero00000/expert-streaming-engine 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    line [22, 21, 22]
 ```
 
-2026-11-10 22 → 2026-12-09 21（-1）
+2026-11-11 22 → 2026-12-10 22（+0）
 
 
 ---

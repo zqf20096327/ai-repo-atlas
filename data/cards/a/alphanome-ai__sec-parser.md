@@ -1,6 +1,6 @@
 # alphanome-ai/sec-parser
 
-⭐ 300 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/alphanome-ai/sec-parser) · 组织维护
+⭐ 301 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/alphanome-ai/sec-parser) · 组织维护
 
 **SEC EDGAR 财报 HTML 解析库：产出语义元素树**
 
@@ -45,12 +45,12 @@ Python 库 sec-parser，将 SEC EDGAR 的 10-Q、10-K 等 HTML 财报文档解�
 ```mermaid
 xychart-beta
     title "alphanome-ai/sec-parser 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-10"]
     y-axis "stars" 297 --> 302
-    line [298, 299, 300, 301, 300, 300]
+    line [298, 299, 300, 301, 300, 301]
 ```
 
-2026-11-10 298 → 2026-12-09 300（+2）
+2026-11-11 298 → 2026-12-10 301（+3）
 
 
 ---

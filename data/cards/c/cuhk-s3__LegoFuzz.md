@@ -1,6 +1,6 @@
 # cuhk-s3/LegoFuzz
 
-⭐ 26 · C · Apache-2.0 · 推送 2025-12-14 · [GitHub](https://github.com/cuhk-s3/LegoFuzz) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 生成 C 函数块对 GCC/LLVM 编译器做模糊测试的框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

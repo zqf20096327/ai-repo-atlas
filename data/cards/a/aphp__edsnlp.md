@@ -1,6 +1,6 @@
 # aphp/edsnlp
 
-⭐ 168 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/aphp/edsnlp) · [官网](https://aphp.github.io/edsnlp/) · 组织维护
+⭐ 168 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/aphp/edsnlp) · [官网](https://aphp.github.io/edsnlp/) · 组织维护
 
 **面向法语临床笔记的信息抽取 NLP 框架**
 
@@ -45,12 +45,12 @@ EDS-NLP 是一个 NLP 框架，主要用于从法语临床笔记中抽取信息�
 ```mermaid
 xychart-beta
     title "aphp/edsnlp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 166 --> 169
     line [167, 168, 168]
 ```
 
-2026-11-10 167 → 2026-12-09 168（+1）
+2026-11-11 167 → 2026-12-10 168（+1）
 
 
 ---

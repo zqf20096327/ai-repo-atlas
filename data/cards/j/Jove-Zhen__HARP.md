@@ -1,6 +1,6 @@
 # Jove-Zhen/HARP
 
-⭐ 3 · Python · 推送 2026-11-07 · [GitHub](https://github.com/Jove-Zhen/HARP) · 个人维护
+⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Jove-Zhen/HARP) · 个人维护
 
 **面向研究者的免训练 LLM 多 Agent 推荐框架实现**
 
@@ -39,6 +39,18 @@ HARP（NeurIPS 2026 论文）的代码实现：将 LLM 推荐建模为用户 Age
 
 > L7: HARP views LLM-based recommendation as a communication process between a user agent and item agents, in four stages:
 > L26: We use the four InstructRec benchmarks released with iAgent: **Yelp** (local businesses), **Books**, **Goodreads** 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jove-Zhen/HARP 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

@@ -40,6 +40,18 @@ Windows/macOS 桌面应用（Tauri 2）：加载棋谱或手动摆棋，由本�
 > L9: 打开棋谱或者自己摆棋，KataGo 在你的电脑上推演每一手，本机的讲解模型再把推演出来的事实写成棋手听得懂的话。讲解不报坐标，只说棋理，写完先核对事实，再拿给你看。
 > L41: |`src-tauri/`|桌面外壳（Tauri 2）：启动 KataGo 和 llama.cpp、读写文件、下载讲解模型并核对 SHA-256、加载前检查显存|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yiqiu-go/yiqiu-go.github.io 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4492b4ab40ab` · [字段定义](../../DATASET.md)*

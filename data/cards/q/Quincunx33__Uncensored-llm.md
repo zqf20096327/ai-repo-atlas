@@ -1,6 +1,6 @@
 # Quincunx33/Uncensored-llm
 
-⭐ 38 · 推送 2026-11-27 · [GitHub](https://github.com/Quincunx33/Uncensored-llm) · [官网](https://quincunx33.github.io/Ai-jailbreak) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向多家 LLM 的越狱提示词存档，用于行为与指令研究**
 

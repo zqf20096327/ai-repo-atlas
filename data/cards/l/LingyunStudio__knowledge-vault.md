@@ -1,6 +1,6 @@
 # LingyunStudio/knowledge-vault
 
-⭐ 19 · TypeScript · 推送 2026-10-04 · [GitHub](https://github.com/LingyunStudio/knowledge-vault) · 组织维护 · 中文 README
+⭐ 20 · TypeScript · 推送 2026-10-04 · [GitHub](https://github.com/LingyunStudio/knowledge-vault) · 组织维护 · 中文 README
 
 **本地优先的所见即所得 Markdown 知识库与学习工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LingyunStudio/knowledge-vault 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

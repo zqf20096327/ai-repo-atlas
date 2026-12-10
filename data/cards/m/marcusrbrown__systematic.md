@@ -1,6 +1,6 @@
 # marcusrbrown/systematic
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
 
 **为 OpenCode/Pi/Claude Code 提供工程化 AI 工作流的技能与 agent 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marcusrbrown/systematic 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 27 --> 34
-    line [28, 29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 27 --> 35
+    line [28, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-10 28 → 2026-12-09 33（+5）
+2026-11-11 28 → 2026-12-10 34（+6）
 
 
 ---

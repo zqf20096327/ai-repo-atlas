@@ -1,6 +1,6 @@
 # whoamins/ai-inf-scan
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/whoamins/ai-inf-scan) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/whoamins/ai-inf-scan) · 个人维护
 
 **扫描自有网络中 AI 服务并盘点模型、向量库、笔记本的清单工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whoamins/ai-inf-scan 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-09 3（+0）
+2026-12-07 3 → 2026-12-10 4（+1）
 
 
 ---

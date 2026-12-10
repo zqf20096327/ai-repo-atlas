@@ -1,6 +1,6 @@
 # qze1ov/rdna3-local-llm-notes
 
-⭐ 4 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
+⭐ 3 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
 
 **在 2×RX 7900 XTX 上运行本地 LLM 的基准与配置笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qze1ov/rdna3-local-llm-notes 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-04", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-12-04 4 → 2026-12-09 4（+0）
+2026-12-04 4 → 2026-12-10 3（-1）
 
 
 ---

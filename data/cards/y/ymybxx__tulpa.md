@@ -1,6 +1,6 @@
 # ymybxx/tulpa
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
 
 **桌面 AI 陪伴应用：看屏、听声、长期记忆、Live2D 形象**
 
@@ -39,6 +39,18 @@
 
 > L3:  住在你桌面上的 AI 伙伴：记得你、看得懂你在做什么、随时陪你聊
 > L45: **由 Jev 决策模型驱动。** TA 能看到你的屏幕、听到电脑里正在播放的声音，有自己的内心想法；Jev 持续判断此刻该不该开口、说什么，所以 TA 不是在等你提问，而是真的在陪着你。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ymybxx/tulpa 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 17
+    line [11, 16]
+```
+
+2026-12-09 11 → 2026-12-10 16（+5）
 
 
 ---

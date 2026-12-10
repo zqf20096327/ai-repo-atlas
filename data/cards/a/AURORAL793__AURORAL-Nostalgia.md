@@ -1,6 +1,6 @@
 # AURORAL793/AURORAL-Nostalgia
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
 
 **Krea 2 电影感光影 LoRA：不改构图只改光照**
 
@@ -40,6 +40,18 @@
 > L3: > **Krea 2 光影增强 LoRA** ｜ 电影感光照 + 复古胶片调 ｜ 无需触发词 ｜ 保留人物与构图
 > L66: 1. 把 `.safetensors` 放进 `ComfyUI/models/loras/`（可建子目录，如 `Krea 2专属模型/`），刷新列表。
 > L68: 3. 用 **LoraLoaderModelOnly** 一个节点即可（本 LoRA 只含 DiT 权重），`strength_model = 1.0`。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AURORAL793/AURORAL-Nostalgia 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-09 3 → 2026-12-10 5（+2）
 
 
 ---

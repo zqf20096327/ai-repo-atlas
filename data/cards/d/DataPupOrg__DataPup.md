@@ -1,6 +1,6 @@
 # DataPupOrg/DataPup
 
-⭐ 312 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DataPupOrg/DataPup) · 组织维护
+⭐ 311 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DataPupOrg/DataPup) · 组织维护
 
 **带 AI 查询辅助的跨平台开源数据库客户端**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DataPupOrg/DataPup 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-10"]
     y-axis "stars" 308 --> 313
-    line [309, 310, 311, 312, 312]
+    line [309, 310, 311, 312, 311]
 ```
 
-2026-11-10 309 → 2026-12-09 312（+3）
+2026-11-11 309 → 2026-12-10 311（+2）
 
 
 ---

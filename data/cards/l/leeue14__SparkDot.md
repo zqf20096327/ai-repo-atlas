@@ -1,6 +1,6 @@
 # leeue14/SparkDot
 
-⭐ 3 · Swift · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/leeue14/SparkDot) · [官网](https://leeue14.github.io/SparkDot/) · 个人维护 · 中文 README
+⭐ 3 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/leeue14/SparkDot) · [官网](https://leeue14.github.io/SparkDot/) · 个人维护 · 中文 README
 
 **macOS 效率工具：访达右键增强、冻结截图 OCR 覆译与窗口平铺**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leeue14/SparkDot 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-10 3（+0）
 
 
 ---

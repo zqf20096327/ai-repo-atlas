@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 230 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 716 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
 **用编码 Agent 将仓库重写为 token 减半的 nano 版本**
 
@@ -39,6 +39,18 @@
 
 > L20: Agents write more of our code every day, and codebases bloat. Bloat is cognitive load. Agents pay for it in tokens,
 > L46: 2. Add the plugin to your agent (or start the MCP server directly with `nanolize serve` in any other MCP client):
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NVlabs/nanolize 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 182 --> 764
+    line [230, 716]
+```
+
+2026-12-09 230 → 2026-12-10 716（+486）
 
 
 ---

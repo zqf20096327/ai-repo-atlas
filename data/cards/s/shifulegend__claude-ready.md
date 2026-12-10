@@ -1,6 +1,6 @@
 # shifulegend/claude-ready
 
-⭐ 172 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shifulegend/claude-ready) · 个人维护
+⭐ 175 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shifulegend/claude-ready) · 个人维护
 
 **一键审计仓库并生成 Claude Code 配置的技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shifulegend/claude-ready 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 78 --> 180
-    line [86, 115, 137, 149, 161, 165, 170, 172]
+    title "shifulegend/claude-ready 星数(近 9 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 78 --> 183
+    line [86, 115, 137, 149, 161, 165, 170, 172, 175]
 ```
 
-2026-11-30 86 → 2026-12-09 172（+86）
+2026-11-30 86 → 2026-12-10 175（+89）
 
 
 ---

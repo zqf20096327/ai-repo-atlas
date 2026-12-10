@@ -1,6 +1,6 @@
 # freeman42x/awesome-artificial-general-intelligence
 
-⭐ 334 · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/freeman42x/awesome-artificial-general-intelligence) · 个人维护
+⭐ 334 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/freeman42x/awesome-artificial-general-intelligence) · 个人维护
 
 **AGI（通用人工智能）主题的资源导航清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "freeman42x/awesome-artificial-general-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-10"]
     y-axis "stars" 332 --> 336
     line [333, 334, 335, 334, 334]
 ```
 
-2026-11-10 333 → 2026-12-09 334（+1）
+2026-11-11 333 → 2026-12-10 334（+1）
 
 
 ---

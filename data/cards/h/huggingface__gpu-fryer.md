@@ -1,6 +1,6 @@
 # huggingface/gpu-fryer
 
-⭐ 419 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/gpu-fryer) · 组织维护
+⭐ 420 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/gpu-fryer) · 组织维护
 
 **GPU 压力测试工具：检测热降频与性能劣化**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 GPU 压力测试工具：通过 CUBLAS 执行 8192x8192 �
 ```mermaid
 xychart-beta
     title "huggingface/gpu-fryer 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 413 --> 420
-    line [414, 416, 417, 419, 419]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 413 --> 421
+    line [414, 416, 417, 419, 420]
 ```
 
-2026-11-10 414 → 2026-12-09 419（+5）
+2026-11-11 414 → 2026-12-10 420（+6）
 
 
 ---

@@ -44,13 +44,13 @@ NeurIPS 2025 Dataset & Benchmark Track 论文 3EED 的官方仓库：发布首�
 
 ```mermaid
 xychart-beta
-    title "worldbench/3EED 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 213 --> 216
-    line [214, 215, 215]
+    title "worldbench/3EED 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 214 --> 216
+    line [215, 215]
 ```
 
-2026-11-10 214 → 2026-12-09 215（+1）
+2026-11-11 215 → 2026-12-10 215（+0）
 
 
 ---

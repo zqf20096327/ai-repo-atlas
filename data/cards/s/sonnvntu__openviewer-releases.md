@@ -1,6 +1,6 @@
 # sonnvntu/openviewer-releases
 
-⭐ 41 · 推送 2026-09-14 · [GitHub](https://github.com/sonnvntu/openviewer-releases) · [官网](https://aiopenviewer.com/) · 组织维护 · 中文 README
+⭐ 43 · 推送 2026-09-14 · [GitHub](https://github.com/sonnvntu/openviewer-releases) · [官网](https://aiopenviewer.com/) · 组织维护 · 中文 README
 
 **带 AI 视觉检测的跨平台远程桌面与摄像头监控工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sonnvntu/openviewer-releases 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41, 41]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 37 --> 44
+    line [38, 39, 40, 41, 43]
 ```
 
-2026-11-10 38 → 2026-12-09 41（+3）
+2026-11-11 38 → 2026-12-10 43（+5）
 
 
 ---

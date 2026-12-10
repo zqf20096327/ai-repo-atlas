@@ -1,6 +1,6 @@
 # CalebLiu/job-hunt-skill
 
-⭐ 10 · Shell · MIT · 推送 2026-05-07 · [GitHub](https://github.com/CalebLiu/job-hunt-skill) · 个人维护 · 中文 README
+⭐ 11 · Shell · MIT · 推送 2026-05-07 · [GitHub](https://github.com/CalebLiu/job-hunt-skill) · 个人维护 · 中文 README
 
 **求职者的 Claude Code 技能：从主 CV 生成整套定制求职材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CalebLiu/job-hunt-skill 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-09 10（+0）
+2026-11-28 10 → 2026-12-10 11（+1）
 
 
 ---

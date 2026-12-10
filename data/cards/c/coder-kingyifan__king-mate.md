@@ -1,6 +1,6 @@
 # coder-kingyifan/king-mate
 
-⭐ 14 · Vue · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/coder-kingyifan/king-mate) · [官网](https://coder-kingyifan.github.io/king-about-mate/) · 个人维护 · 中文 README
+⭐ 15 · Vue · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/coder-kingyifan/king-mate) · [官网](https://coder-kingyifan.github.io/king-about-mate/) · 个人维护 · 中文 README
 
 **本地桌面效率助手：日历/待办/会议 + AI 对话与多渠道通知**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "coder-kingyifan/king-mate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

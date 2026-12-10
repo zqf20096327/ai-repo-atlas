@@ -1,6 +1,6 @@
 # Wolfe-Jam/claude-faf-mcp
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wolfe-Jam/claude-faf-mcp) · [官网](https://faf.one) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wolfe-Jam/claude-faf-mcp) · [官网](https://faf.one) · 个人维护
 
 **为 Claude 维护项目持久上下文的 MCP 服务器（.faf 格式）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wolfe-Jam/claude-faf-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 24（+1）
 
 
 ---

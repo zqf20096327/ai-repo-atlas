@@ -1,6 +1,6 @@
 # AmbiqAI/heartkit
 
-⭐ 60 · HTML · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/AmbiqAI/heartkit) · [官网](https://ambiqai.github.io/heartkit/) · 组织维护
+⭐ 59 · HTML · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/AmbiqAI/heartkit) · [官网](https://ambiqai.github.io/heartkit/) · 组织维护
 
 **面向 Ambiq 超低功耗 SoC 的实时心脏监测 AI 开发套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmbiqAI/heartkit 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    line [59, 60, 59]
 ```
 
-2026-11-10 59 → 2026-12-09 60（+1）
+2026-11-11 59 → 2026-12-10 59（+0）
 
 
 ---

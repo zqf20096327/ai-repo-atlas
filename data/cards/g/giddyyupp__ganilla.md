@@ -1,6 +1,6 @@
 # giddyyupp/ganilla
 
-⭐ 482 · Python · NOASSERTION · 推送 2026-08-21 · [GitHub](https://github.com/giddyyupp/ganilla) · 个人维护
+⭐ 483 · Python · NOASSERTION · 推送 2026-08-21 · [GitHub](https://github.com/giddyyupp/ganilla) · 个人维护
 
 **GANILLA 官方 PyTorch 实现：照片到插画风格图像翻译**
 
@@ -45,12 +45,12 @@ GANILLA 论文的官方 PyTorch 实现，基于生成对抗网络（CycleGAN 结
 ```mermaid
 xychart-beta
     title "giddyyupp/ganilla 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 481 --> 483
-    line [482, 482]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 481 --> 484
+    line [482, 483]
 ```
 
-2026-11-10 482 → 2026-12-09 482（+0）
+2026-11-11 482 → 2026-12-10 483（+1）
 
 
 ---

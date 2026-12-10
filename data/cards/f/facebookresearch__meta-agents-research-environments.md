@@ -1,6 +1,6 @@
 # facebookresearch/meta-agents-research-environments
 
-⭐ 590 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/facebookresearch/meta-agents-research-environments) · [官网](https://facebookresearch.github.io/meta-agents-research-environments/) · 组织维护
+⭐ 593 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/facebookresearch/meta-agents-research-environments) · [官网](https://facebookresearch.github.io/meta-agents-research-environments/) · 组织维护
 
 **面向 AI agent 的动态环境评测平台，运行 Gaia2 基准**
 
@@ -45,13 +45,13 @@ Meta Agents Research Environments（ARE）是用于在动态、演化场景中�
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/meta-agents-research-environments 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 578 --> 591
-    line [579, 580, 581, 582, 585, 587, 586, 588, 590]
+    title "facebookresearch/meta-agents-research-environments 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 578 --> 594
+    line [579, 580, 581, 582, 585, 587, 586, 588, 590, 593]
 ```
 
-2026-11-10 579 → 2026-12-09 590（+11）
+2026-11-11 579 → 2026-12-10 593（+14）
 
 
 ---

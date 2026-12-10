@@ -1,6 +1,6 @@
 # ankane/lightgbm-ruby
 
-⭐ 85 · Ruby · MIT · 推送 2026-07-18 · [GitHub](https://github.com/ankane/lightgbm-ruby) · 个人维护
+⭐ 85 · Ruby · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ankane/lightgbm-ruby) · 个人维护
 
 **Ruby 版 LightGBM 绑定：训练与预测梯度提升模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankane/lightgbm-ruby 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-10 85 → 2026-12-09 85（+0）
+2026-11-11 85 → 2026-12-10 85（+0）
 
 
 ---

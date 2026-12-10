@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "januspluto/ComfyUI-Krea2-Regional 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 14 --> 20
-    line [15, 17, 19, 19]
+    title "januspluto/ComfyUI-Krea2-Regional 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 16 --> 20
+    line [17, 19, 19]
 ```
 
-2026-11-10 15 → 2026-12-09 19（+4）
+2026-11-11 17 → 2026-12-10 19（+2）
 
 
 ---

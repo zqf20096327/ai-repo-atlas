@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M4
 
-⭐ 1,196 · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · 组织维护 · 中文 README
+⭐ 1,262 · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · 组织维护 · 中文 README
 
 **MiniMax 开放权重多模态 MoE 大模型（权重即将发布）**
 
@@ -43,13 +43,13 @@ MiniMax-M4 是一款开放权重的原生多模态 MoE 模型，总参数 2.74T�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-M4 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 39 --> 1301
-    line [144, 876, 1016, 1102, 1196]
+    title "MiniMax-AI/MiniMax-M4 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 33 --> 1373
+    line [144, 876, 1016, 1102, 1196, 1262]
 ```
 
-2026-12-04 144 → 2026-12-09 1,196（+1,052）
+2026-12-04 144 → 2026-12-10 1,262（+1,118）
 
 
 ---

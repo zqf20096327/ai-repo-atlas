@@ -1,6 +1,6 @@
 # adand-91/gpt-6-astra-skill
 
-⭐ 126 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/adand-91/gpt-6-astra-skill) · 个人维护 · 中文 README
+⭐ 127 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/adand-91/gpt-6-astra-skill) · 个人维护 · 中文 README
 
 **面向 Codex 的项目接管与 Skill 适配插件工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "adand-91/gpt-6-astra-skill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 124 --> 128
+    line [125, 126, 127]
 ```
 
-2026-11-10 125 → 2026-12-09 126（+1）
+2026-11-11 125 → 2026-12-10 127（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # amonzoda-m/chinese-intent-bench
 
-⭐ 16 · Python · 推送 2026-11-28 · [GitHub](https://github.com/amonzoda-m/chinese-intent-bench) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-11-28 · [GitHub](https://github.com/amonzoda-m/chinese-intent-bench) · 个人维护 · 中文 README
 
 **中文语音助手意图分类基准：SVM 对比零样本 Qwen3**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amonzoda-m/chinese-intent-bench 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 7 --> 17
-    line [8, 16, 16]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 7 --> 18
+    line [8, 16, 17]
 ```
 
-2026-11-29 8 → 2026-12-09 16（+8）
+2026-11-29 8 → 2026-12-10 17（+9）
 
 
 ---

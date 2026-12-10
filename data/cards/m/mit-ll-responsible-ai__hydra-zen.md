@@ -1,6 +1,6 @@
 # mit-ll-responsible-ai/hydra-zen
 
-⭐ 479 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mit-ll-responsible-ai/hydra-zen) · [官网](https://mit-ll-responsible-ai.github.io/hydra-zen/) · 组织维护
+⭐ 480 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mit-ll-responsible-ai/hydra-zen) · [官网](https://mit-ll-responsible-ai.github.io/hydra-zen/) · 组织维护
 
 **面向可复现工作流的 Hydra 配置库，免写 YAML 与样板代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mit-ll-responsible-ai/hydra-zen 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-10"]
     y-axis "stars" 478 --> 481
-    line [479, 480, 479, 479]
+    line [479, 480, 479, 480]
 ```
 
-2026-11-10 479 → 2026-12-09 479（+0）
+2026-11-11 479 → 2026-12-10 480（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nylas/cli
 
-⭐ 84 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nylas/cli) · [官网](https://cli.nylas.com/) · 组织维护
+⭐ 85 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nylas/cli) · [官网](https://cli.nylas.com/) · 组织维护
 
 **Nylas 官方 CLI：终端统一管理邮件、日历、联系人**
 
@@ -46,12 +46,12 @@ Go 编写的统一命令行工具，通过 Nylas API 对接 Google、Microsoft �
 ```mermaid
 xychart-beta
     title "nylas/cli 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 81 --> 85
-    line [82, 83, 84, 84]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 81 --> 86
+    line [82, 83, 84, 85]
 ```
 
-2026-11-10 82 → 2026-12-09 84（+2）
+2026-11-11 82 → 2026-12-10 85（+3）
 
 
 ---

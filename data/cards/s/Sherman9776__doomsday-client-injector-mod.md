@@ -1,6 +1,6 @@
 # Sherman9776/doomsday-client-injector-mod
 
-⭐ 73 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Sherman9776/doomsday-client-injector-mod) · [官网](https://jkhealth.in/r/doomsday-client-injector-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Minecraft 1.21.4 的 Windows 注入器与 PvP 功能包发布页**
 
@@ -11,7 +11,7 @@ README 将本仓库描述为 Minecraft 1.21.4 的注入器与 Crystal PvP 功能
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

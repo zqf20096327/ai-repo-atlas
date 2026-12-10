@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio
 
-⭐ 13 · PowerShell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio) · 组织维护
+⭐ 13 · PowerShell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio) · 组织维护
 
 **Copilot Studio 构建 Supplier Assurance Agent 的动手实验课程材料**
 
@@ -45,13 +45,13 @@ Microsoft Frontier Tour 2027 的 ILL224 课程配套仓库，面向课程学员�
 
 ```mermaid
 xychart-beta
-    title "microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-09"]
+    title "microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-09", "2026-12-10"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-08 11 → 2026-12-09 13（+2）
+2026-11-11 11 → 2026-12-10 13（+2）
 
 
 ---

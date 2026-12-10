@@ -1,6 +1,6 @@
 # DroBov1Tya/dusk_code
 
-⭐ 8 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DroBov1Tya/dusk_code) · [官网](https://drobov1tya.github.io/dusk_code/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 开源编程 agent：桌面/终端/浏览器多客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-parallel
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mindspore-ai/hyper-parallel) · 组织维护 · 中文 README
+⭐ 222 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mindspore-ai/hyper-parallel) · 组织维护 · 中文 README
 
 **面向 Ascend SuperPoD 的分布式训练加速框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mindspore-ai/hyper-parallel 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 188 --> 224
-    line [191, 204, 212, 214, 215, 216, 217, 216, 219, 221, 221]
+    title "mindspore-ai/hyper-parallel 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 203 --> 223
+    line [204, 212, 214, 215, 216, 217, 216, 219, 221, 222]
 ```
 
-2026-11-10 191 → 2026-12-09 221（+30）
+2026-11-11 204 → 2026-12-10 222（+18）
 
 
 ---

@@ -44,12 +44,12 @@ modelscope_studio 是基于 Gradio 的第三方组件库，将 Ant Design、Ant 
 ```mermaid
 xychart-beta
     title "modelscope/modelscope-studio 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 151 --> 153
     line [152, 152]
 ```
 
-2026-11-10 152 → 2026-12-09 152（+0）
+2026-11-11 152 → 2026-12-10 152（+0）
 
 
 ---

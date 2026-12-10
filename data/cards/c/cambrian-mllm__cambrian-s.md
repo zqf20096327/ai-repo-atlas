@@ -1,6 +1,6 @@
 # cambrian-mllm/cambrian-s
 
-⭐ 575 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/cambrian-mllm/cambrian-s) · [官网](https://cambrian-mllm.github.io/) · 组织维护
+⭐ 574 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/cambrian-mllm/cambrian-s) · [官网](https://cambrian-mllm.github.io/) · 组织维护
 
 **面向视频空间理解的多模态大模型，含数据集与训练评测代码**
 
@@ -45,12 +45,12 @@ Cambrian-S 是以视频空间感知（spatial supersensing）为目标的多模�
 ```mermaid
 xychart-beta
     title "cambrian-mllm/cambrian-s 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 572 --> 577
-    line [573, 574, 575, 576, 575, 575]
+    line [573, 574, 575, 576, 575, 574]
 ```
 
-2026-11-10 573 → 2026-12-09 575（+2）
+2026-11-11 573 → 2026-12-10 574（+1）
 
 
 ---

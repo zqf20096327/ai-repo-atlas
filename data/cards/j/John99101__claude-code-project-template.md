@@ -1,6 +1,6 @@
 # John99101/claude-code-project-template
 
-⭐ 6 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
 
 **给 Claude Code 用户一键生成项目配置与安全钩子的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "John99101/claude-code-project-template 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-28 4 → 2026-12-09 6（+2）
+2026-11-28 4 → 2026-12-10 7（+3）
 
 
 ---

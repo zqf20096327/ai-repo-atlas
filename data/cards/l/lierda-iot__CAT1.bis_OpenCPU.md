@@ -1,6 +1,6 @@
 # lierda-iot/CAT1.bis_OpenCPU
 
-⭐ 10 · C · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/lierda-iot/CAT1.bis_OpenCPU) · [官网](https://opendocs.lierda.com) · 组织维护 · 中文 README
+⭐ 10 · C · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lierda-iot/CAT1.bis_OpenCPU) · [官网](https://opendocs.lierda.com) · 组织维护 · 中文 README
 
 **Cat.1 模组 OpenCPU SDK：开发者直接在模组上开发应用**
 
@@ -40,6 +40,18 @@
 > L7: OPENSDK is an open SDK development system developed by Lierda for Cat.1 users. The kernel is based on a base package
 > L15: | [User Layer]   app        demo        ai        ...            |
 > L42: |F6D_A|EC718PM D Series|812 KB|1 MB|780 KB|NT26F6D0 (all series) / NT26F7D0|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lierda-iot/CAT1.bis_OpenCPU 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
 
 
 ---

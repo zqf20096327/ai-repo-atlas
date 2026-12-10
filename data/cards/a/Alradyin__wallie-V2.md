@@ -1,6 +1,6 @@
 # Alradyin/wallie-V2
 
-⭐ 50 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Alradyin/wallie-V2) · [官网](https://spontaneous-dodol-cabb7d.netlify.app/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Alradyin/wallie-V2) · [官网](https://spontaneous-dodol-cabb7d.netlify.app/) · 个人维护
 
 **开源 AI 虚拟主播：看屏听声、实时反应并可自主玩 Minecraft**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Alradyin/wallie-V2 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 42 --> 51
-    line [43, 44, 45, 46, 47, 49, 50, 50]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 42 --> 52
+    line [43, 44, 45, 46, 47, 49, 50, 51]
 ```
 
-2026-11-10 43 → 2026-12-09 50（+7）
+2026-11-11 43 → 2026-12-10 51（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhiyuanvision-lang/BothPage
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/zhiyuanvision-lang/BothPage) · [官网](https://zhiyuanv.com/bothpage.html) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/zhiyuanvision-lang/BothPage) · [官网](https://zhiyuanv.com/bothpage.html) · 组织维护 · 中文 README
 
 **开发者与 ML 研究者的本地 Markdown+Git 笔记，与 AI agent 共同维护**
 
@@ -45,13 +45,13 @@ BothPage 是一个本地优先的 Markdown + Git 笔记库（~/Bothpage），供
 
 ```mermaid
 xychart-beta
-    title "zhiyuanvision-lang/BothPage 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    title "zhiyuanvision-lang/BothPage 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 5（+1）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

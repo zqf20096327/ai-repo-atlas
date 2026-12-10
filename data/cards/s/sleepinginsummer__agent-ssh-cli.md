@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-ssh-cli
 
-⭐ 90 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
+⭐ 90 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
 
 **把 SSH 远程操作封装为 Agent 可调用 CLI 命令的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sleepinginsummer/agent-ssh-cli 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-10"]
     y-axis "stars" 86 --> 91
     line [87, 88, 87, 88, 89, 90, 90]
 ```
 
-2026-11-10 87 → 2026-12-09 90（+3）
+2026-11-11 87 → 2026-12-10 90（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # yangyanli/PointCNN
 
-⭐ 1,437 · Python · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/yangyanli/PointCNN) · [官网](https://arxiv.org/abs/1801.07791) · 组织维护
+⭐ 1,438 · Python · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/yangyanli/PointCNN) · [官网](https://arxiv.org/abs/1801.07791) · 组织维护
 
 **点云特征学习的通用卷积框架（NeurIPS 2018）**
 
@@ -45,13 +45,13 @@ PointCNN 提出对点云先做 X-变换再用卷积（X-Conv/X-DeConv）的通�
 
 ```mermaid
 xychart-beta
-    title "yangyanli/PointCNN 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 1435 --> 1438
-    line [1436, 1437]
+    title "yangyanli/PointCNN 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1435 --> 1439
+    line [1436, 1437, 1438]
 ```
 
-2026-11-10 1,436 → 2026-12-09 1,437（+1）
+2026-11-11 1,436 → 2026-12-10 1,438（+2）
 
 
 ---

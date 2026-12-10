@@ -1,6 +1,6 @@
 # TusharTechs/platelock
 
-⭐ 6 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TusharTechs/platelock) · [官网](https://tushartechs.github.io/platelock/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TusharTechs/platelock) · [官网](https://tushartechs.github.io/platelock/) · 个人维护
 
 **ComfyUI 节点包：生成式 VFX 合成时保持原始镜头像素不变**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TusharTechs/platelock 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-10 6 → 2026-12-09 6（+0）
+2026-11-11 6 → 2026-12-10 7（+1）
 
 
 ---

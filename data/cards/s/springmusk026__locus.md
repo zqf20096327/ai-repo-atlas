@@ -1,6 +1,6 @@
 # springmusk026/locus
 
-⭐ 15 · Kotlin · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/springmusk026/locus) · 个人维护
+⭐ 17 · Kotlin · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/springmusk026/locus) · 个人维护
 
 **本地优先的 Android AI Agent，自带模型与工具执行环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "springmusk026/locus 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 8 --> 16
-    line [9, 10, 11, 13, 14, 15]
+    title "springmusk026/locus 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 18
+    line [9, 10, 11, 13, 14, 15, 17]
 ```
 
-2026-11-10 9 → 2026-12-09 15（+6）
+2026-11-11 9 → 2026-12-10 17（+8）
 
 
 ---

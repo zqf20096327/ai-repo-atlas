@@ -1,6 +1,6 @@
 # pxl-pshr/GlitchNodes
 
-⭐ 76 · Python · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/pxl-pshr/GlitchNodes) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/pxl-pshr/GlitchNodes) · 个人维护
 
 **ComfyUI 图像故障艺术与复古效果节点集（16 个节点）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pxl-pshr/GlitchNodes 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-10 76 → 2026-12-09 76（+0）
+2026-11-11 76 → 2026-12-10 77（+1）
 
 
 ---

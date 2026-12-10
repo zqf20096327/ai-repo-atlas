@@ -1,6 +1,6 @@
 # Marssssss/OneAI
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/Marssssss/OneAI) · 个人维护 · 中文 README
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/Marssssss/OneAI) · 个人维护 · 中文 README
 
 **Rust 跨平台 AI Agent 框架，一套引擎驱动六类官方前端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Marssssss/OneAI 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 45]
 ```
 
-2026-11-10 42 → 2026-12-09 44（+2）
+2026-11-11 42 → 2026-12-10 45（+3）
 
 
 ---

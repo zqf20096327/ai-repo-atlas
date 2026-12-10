@@ -1,6 +1,6 @@
 # FunctionLab/selene
 
-⭐ 400 · Jupyter Notebook · BSD-3-Clause-Clear · 推送 2026-11-16 · [GitHub](https://github.com/FunctionLab/selene) · 组织维护
+⭐ 401 · Jupyter Notebook · BSD-3-Clause-Clear · 推送 2026-11-16 · [GitHub](https://github.com/FunctionLab/selene) · 组织维护
 
 **训练基因组序列深度学习网络的 Python 框架**
 
@@ -45,12 +45,12 @@ Selene 是面向生物序列数据（如基因组）的深度神经网络训练�
 ```mermaid
 xychart-beta
     title "FunctionLab/selene 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-09"]
-    y-axis "stars" 399 --> 401
-    line [400, 400]
+    x-axis ["2026-11-16", "2026-12-10"]
+    y-axis "stars" 399 --> 402
+    line [400, 401]
 ```
 
-2026-11-16 400 → 2026-12-09 400（+0）
+2026-11-16 400 → 2026-12-10 401（+1）
 
 
 ---

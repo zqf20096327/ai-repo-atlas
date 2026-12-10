@@ -1,6 +1,6 @@
 # Gusion1017/WeChat-ChatBot-Mac
 
-⭐ 13 · Swift · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Gusion1017/WeChat-ChatBot-Mac) · [官网](https://github.com/Gusion1017/WeChat-ChatBot-Mac/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · Swift · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Gusion1017/WeChat-ChatBot-Mac) · [官网](https://github.com/Gusion1017/WeChat-ChatBot-Mac/releases/latest) · 个人维护 · 中文 README
 
 **给 macOS 微信用户的本地 AI 聊天机器人：接入大模型自动回复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gusion1017/WeChat-ChatBot-Mac 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 7, 8, 9, 11, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 7, 8, 9, 11, 12, 13, 14]
 ```
 
-2026-11-10 5 → 2026-12-09 13（+8）
+2026-11-11 5 → 2026-12-10 14（+9）
 
 
 ---

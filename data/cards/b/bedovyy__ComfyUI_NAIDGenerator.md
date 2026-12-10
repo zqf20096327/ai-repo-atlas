@@ -1,6 +1,6 @@
 # bedovyy/ComfyUI_NAIDGenerator
 
-⭐ 121 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/bedovyy/ComfyUI_NAIDGenerator) · 个人维护
+⭐ 122 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/bedovyy/ComfyUI_NAIDGenerator) · 个人维护
 
 **ComfyUI 扩展：通过 NovelAI API 节点生成图像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bedovyy/ComfyUI_NAIDGenerator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 120 --> 123
+    line [121, 122]
 ```
 
-2026-11-10 121 → 2026-12-09 121（+0）
+2026-11-11 121 → 2026-12-10 122（+1）
 
 
 ---

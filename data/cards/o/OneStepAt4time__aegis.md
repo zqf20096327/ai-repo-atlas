@@ -1,6 +1,6 @@
 # OneStepAt4time/aegis
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OneStepAt4time/aegis) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OneStepAt4time/aegis) · 个人维护
 
 **通过 API 编排 Claude Code 会话的中间层服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OneStepAt4time/aegis 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

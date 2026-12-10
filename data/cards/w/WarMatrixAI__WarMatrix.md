@@ -1,6 +1,6 @@
 # WarMatrixAI/WarMatrix
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/WarMatrixAI/WarMatrix) · [官网](https://war-matrix.vercel.app) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/WarMatrixAI/WarMatrix) · [官网](https://war-matrix.vercel.app) · 组织维护 · 中文 README
 
 **面向指挥官的 3D 战术仿真与指挥控制台，AI 生成简报与场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WarMatrixAI/WarMatrix 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-10 15 → 2026-12-09 15（+0）
+2026-11-11 15 → 2026-12-10 16（+1）
 
 
 ---

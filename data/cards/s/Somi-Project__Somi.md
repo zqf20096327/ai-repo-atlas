@@ -1,6 +1,6 @@
 # Somi-Project/Somi
 
-⭐ 30 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Somi-Project/Somi) · [官网](https://x.com/SomiProject) · 组织维护
+⭐ 29 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Somi-Project/Somi) · [官网](https://x.com/SomiProject) · 组织维护
 
 **本地自托管的桌面 AI agent 工作站：聊天/记忆/编码/语音/OCR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Somi-Project/Somi 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Somi-Project/Somi 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 29]
 ```
 
-2026-11-10 29 → 2026-12-09 30（+1）
+2026-11-11 29 → 2026-12-10 29（+0）
 
 
 ---

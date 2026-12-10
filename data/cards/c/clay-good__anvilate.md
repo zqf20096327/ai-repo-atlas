@@ -1,6 +1,6 @@
 # clay-good/anvilate
 
-⭐ 12 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
 
 **本地优先的机械零件工程校核工具：生成参数化 CAD 文件与逐条引用规范的校核记分卡**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clay-good/anvilate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

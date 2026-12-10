@@ -45,12 +45,12 @@ MetaClaw Setup Architect 是一个 OpenClaw 技能（skill），充当多智能�
 ```mermaid
 xychart-beta
     title "mverab/metaclaw 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

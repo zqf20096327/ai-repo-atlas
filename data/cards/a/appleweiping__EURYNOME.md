@@ -41,6 +41,18 @@
 > L23: EURYNOME couples three synergistic static-and-dynamic verification modules inside a strict iso-budget loop (`src/sc
 > L60: Requires **Node.js ≥ 22.18** and **Git**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "appleweiping/EURYNOME 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
+```
+
+2026-12-09 131 → 2026-12-10 131（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b4719b28e9b5` · [字段定义](../../DATASET.md)*

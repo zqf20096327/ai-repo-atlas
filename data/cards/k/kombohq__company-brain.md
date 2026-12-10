@@ -1,6 +1,6 @@
 # kombohq/company-brain
 
-⭐ 29 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/kombohq/company-brain) · [官网](https://github.com/kombohq/company-brain/blob/main/docs/getting-started.md) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/kombohq/company-brain) · [官网](https://github.com/kombohq/company-brain/blob/main/docs/getting-started.md) · 组织维护
 
 **将公司数据源同步为 Markdown 存入 Git 的模板，供 AI 编程代理检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kombohq/company-brain 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 29（+2）
+2026-11-11 27 → 2026-12-10 31（+4）
 
 
 ---

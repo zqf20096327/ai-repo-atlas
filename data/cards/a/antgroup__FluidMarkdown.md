@@ -1,6 +1,6 @@
 # antgroup/FluidMarkdown
 
-⭐ 648 · JavaScript · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/antgroup/FluidMarkdown) · 组织维护 · 中文 README
+⭐ 649 · JavaScript · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/antgroup/FluidMarkdown) · 组织维护 · 中文 README
 
 **面向 Android/iOS/HarmonyOS 的流式 Markdown 渲染库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/FluidMarkdown 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 643 --> 649
-    line [645, 644, 645, 646, 647, 648, 648]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 643 --> 650
+    line [645, 644, 645, 646, 647, 648, 649]
 ```
 
-2026-11-10 645 → 2026-12-09 648（+3）
+2026-11-11 645 → 2026-12-10 649（+4）
 
 
 ---

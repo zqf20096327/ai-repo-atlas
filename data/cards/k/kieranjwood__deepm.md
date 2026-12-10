@@ -1,6 +1,6 @@
 # kieranjwood/deepm
 
-⭐ 25 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/deepm) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/deepm) · 组织维护
 
 **复现论文的宏观期货组合管理深度学习模型代码**
 
@@ -45,12 +45,12 @@ DeePM 论文的官方代码库，提供端到端训练的深度学习宏观组�
 ```mermaid
 xychart-beta
     title "kieranjwood/deepm 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

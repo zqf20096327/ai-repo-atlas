@@ -1,6 +1,6 @@
 # egesabanci/gsq-rco-mlx
 
-⭐ 4 · Python · 推送 2026-10-24 · [GitHub](https://github.com/egesabanci/gsq-rco-mlx) · [官网](https://konic.io/research/gsq-rco-mixed-precision-mlx) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Apple Silicon 上用 MLX 做低比特 LLM 量化的论文复现库**
 

@@ -1,6 +1,6 @@
 # kirkchinese/DSH-Recollect
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/kirkchinese/DSH-Recollect) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 DSH 提供兼容 Claude Code 约定的持久记忆插件**
 
@@ -11,7 +11,7 @@ Recollect 是 DeepSeek Harness（DSH）的插件，提供一套兼容 Claude Cod
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

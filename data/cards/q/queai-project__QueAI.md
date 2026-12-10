@@ -1,6 +1,6 @@
 # queai-project/QueAI
 
-⭐ 18 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/queai-project/QueAI) · [官网](https://queai.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/queai-project/QueAI) · [官网](https://queai.dev) · 个人维护
 
 **模块化 AI 编排运行时：以 Docker 插件统一管理本地模型与云端 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "queai-project/QueAI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

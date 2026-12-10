@@ -1,6 +1,6 @@
 # HoneyMeta/ccfingerprint
 
-⭐ 84 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
+⭐ 86 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
 
 **给 AI 用户检测模型被降智/偷换的身份指纹工具**
 
@@ -44,13 +44,13 @@ CCFingerprint 是一个 AI 模型身份指纹识别 CLI：让模型作答四类�
 
 ```mermaid
 xychart-beta
-    title "HoneyMeta/ccfingerprint 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 55 --> 86
-    line [57, 58, 59, 63, 65, 66, 67, 68, 70, 74, 76, 77, 81, 84]
+    title "HoneyMeta/ccfingerprint 星数(近 15 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 55 --> 88
+    line [57, 58, 59, 63, 65, 66, 67, 68, 70, 74, 76, 77, 81, 84, 86]
 ```
 
-2026-11-10 57 → 2026-12-09 84（+27）
+2026-11-11 57 → 2026-12-10 86（+29）
 
 
 ---

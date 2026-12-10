@@ -1,6 +1,6 @@
 # opus-pro/reelmakeeasy
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/opus-pro/reelmakeeasy) · [官网](https://open.opus.pro/reelmakeeasy/) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/opus-pro/reelmakeeasy) · [官网](https://open.opus.pro/reelmakeeasy/) · 组织维护
 
 **自托管的 AI 竖屏短视频生成器，由你的编程 Agent 指挥在本机生成**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "opus-pro/reelmakeeasy 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 2 --> 11
-    line [3, 5, 6, 7, 8, 10, 10]
+    title "opus-pro/reelmakeeasy 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 7, 8, 10, 12]
 ```
 
-2026-11-07 3 → 2026-12-09 10（+7）
+2026-11-08 5 → 2026-12-10 12（+7）
 
 
 ---

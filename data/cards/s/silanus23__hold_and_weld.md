@@ -1,6 +1,6 @@
 # silanus23/hold_and_weld
 
-⭐ 31 · C++ · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/silanus23/hold_and_weld) · 个人维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/silanus23/hold_and_weld) · 个人维护
 
 **双臂机器人同时夹持与焊接的 ROS 2 框架（PoC）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "silanus23/hold_and_weld 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [31, 30]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 30（-1）
 
 
 ---

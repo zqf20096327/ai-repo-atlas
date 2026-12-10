@@ -1,6 +1,6 @@
 # gabeohp91/antigravity-outbox
 
-⭐ 4 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/gabeohp91/antigravity-outbox) · 个人维护
+⭐ 7 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gabeohp91/antigravity-outbox) · 个人维护
 
 **让 Antigravity AI 代理的命令逃出 exebox 在真实 Windows 桌面运行**
 
@@ -40,6 +40,18 @@
 > L5: Run the commands of Google Antigravity's AI agent **outside exebox**, on your real Windows desktop: GUI apps actuall
 > L11: - One small tray app plus one command-line client. Pure C#, compiled with the `csc.exe` that ships with Windows: no
 > L19: Every `run_command` of Antigravity (App, IDE and the `agy` CLI) runs inside **exebox**: a hidden desktop `WinSta0\e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gabeohp91/antigravity-outbox 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-09 4 → 2026-12-10 7（+3）
 
 
 ---

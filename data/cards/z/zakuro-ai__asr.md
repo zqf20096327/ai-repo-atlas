@@ -1,6 +1,6 @@
 # zakuro-ai/asr
 
-⭐ 73 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/zakuro-ai/asr) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/zakuro-ai/asr) · 组织维护
 
 **PyTorch DeepSpeech2 英日语音识别训练框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zakuro-ai/asr 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
     y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    line [72, 73, 72]
 ```
 
-2026-11-10 72 → 2026-12-09 73（+1）
+2026-11-11 72 → 2026-12-10 72（+0）
 
 
 ---

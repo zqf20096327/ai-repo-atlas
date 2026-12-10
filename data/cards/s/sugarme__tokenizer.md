@@ -1,6 +1,6 @@
 # sugarme/tokenizer
 
-⭐ 340 · Go · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sugarme/tokenizer) · 个人维护
+⭐ 341 · Go · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sugarme/tokenizer) · 个人维护
 
 **Go 语言 NLP 分词库：加载/训练 Word、WordPiece、BPE 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sugarme/tokenizer 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-10"]
     y-axis "stars" 339 --> 343
-    line [342, 341, 340, 340]
+    line [342, 341, 340, 341]
 ```
 
-2026-11-10 342 → 2026-12-09 340（-2）
+2026-11-11 342 → 2026-12-10 341（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # remete618/widemem-ai
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/remete618/widemem-ai) · [官网](https://widemem.ai) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/remete618/widemem-ai) · [官网](https://widemem.ai) · 个人维护
 
 **本地优先的 LLM 应用/agent 记忆层：抽取事实并管理长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "remete618/widemem-ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 51（+1）
 
 
 ---

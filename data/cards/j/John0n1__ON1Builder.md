@@ -1,6 +1,6 @@
 # John0n1/ON1Builder
 
-⭐ 37 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/John0n1/ON1Builder) · [官网](https://github.com/John0n1/ON1Builder) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/John0n1/ON1Builder) · [官网](https://github.com/John0n1/ON1Builder) · 个人维护
 
 **面向开发者的多链 EVM MEV/套利交易框架**
 
@@ -45,12 +45,12 @@ Python 编写的模块化 MEV searcher 框架，用于在多个 EVM 兼容链上
 ```mermaid
 xychart-beta
     title "John0n1/ON1Builder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 38（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tzivaeris/eidoloom-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/tzivaeris/eidoloom-studio) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/tzivaeris/eidoloom-studio) · 个人维护
 
 **浏览器中的 AI agent 运行框架：接本地模型、先问后做**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tzivaeris/eidoloom-studio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-30 3 → 2026-12-09 4（+1）
+2026-11-30 3 → 2026-12-10 4（+1）
 
 
 ---

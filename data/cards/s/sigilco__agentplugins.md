@@ -1,6 +1,6 @@
 # sigilco/agentplugins
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/sigilco/agentplugins) · [官网](https://agentplugins.pages.dev/) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/sigilco/agentplugins) · [官网](https://agentplugins.pages.dev/) · 组织维护
 
 **一次编写 AI agent 插件，编译适配多种 agent 框架的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sigilco/agentplugins 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # calesthio/OpenFusion
 
-⭐ 19 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/calesthio/OpenFusion) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/calesthio/OpenFusion) · 个人维护
 
 **给 AI 编程 agent 的多模型路由：子任务派给够用的低价模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "calesthio/OpenFusion 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-10 17 → 2026-12-09 19（+2）
+2026-11-11 17 → 2026-12-10 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # iFurySt/DESIGN.md
 
-⭐ 12 · HTML · MIT · 推送 2026-07-14 · [GitHub](https://github.com/iFurySt/DESIGN.md) · [官网](https://www.ifuryst.com/DESIGN.md/) · 个人维护 · 中文 README
+⭐ 13 · HTML · MIT · 推送 2026-07-14 · [GitHub](https://github.com/iFurySt/DESIGN.md) · [官网](https://www.ifuryst.com/DESIGN.md/) · 个人维护 · 中文 README
 
 **为 AI 编码代理生成一致 UI 的设计系统文件合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iFurySt/DESIGN.md 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-13 10 → 2026-12-09 12（+2）
+2026-11-13 10 → 2026-12-10 13（+3）
 
 
 ---

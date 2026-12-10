@@ -1,6 +1,6 @@
 # Flux159/mcp-chat
 
-⭐ 139 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Flux159/mcp-chat) · [官网](https://www.npmjs.com/package/mcp-chat) · 个人维护 · 中文 README
+⭐ 138 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Flux159/mcp-chat) · [官网](https://www.npmjs.com/package/mcp-chat) · 个人维护 · 中文 README
 
 **测试与评估 MCP 服务器和 agent 的开源通用客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Flux159/mcp-chat 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 137 --> 140
+    line [139, 138]
 ```
 
-2026-11-10 139 → 2026-12-09 139（+0）
+2026-11-11 139 → 2026-12-10 138（-1）
 
 
 ---

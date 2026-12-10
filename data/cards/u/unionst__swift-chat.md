@@ -1,6 +1,6 @@
 # unionst/swift-chat
 
-⭐ 56 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/unionst/swift-chat) · [官网](https://unionst.com/swiftchat) · 组织维护
+⭐ 58 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/unionst/swift-chat) · [官网](https://unionst.com/swiftchat) · 组织维护
 
 **iOS SwiftUI 聊天界面组件：用于消息应用与 AI 助手界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unionst/swift-chat 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 46 --> 57
-    line [47, 48, 49, 50, 52, 53, 54, 55, 56, 56]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 46 --> 59
+    line [47, 48, 49, 50, 52, 53, 54, 55, 56, 58]
 ```
 
-2026-11-10 47 → 2026-12-09 56（+9）
+2026-11-11 47 → 2026-12-10 58（+11）
 
 
 ---

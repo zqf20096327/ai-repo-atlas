@@ -1,6 +1,6 @@
 # FuelLabs/fuel-agent-kit
 
-⭐ 36 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/FuelLabs/fuel-agent-kit) · [官网](https://dhaiwatpandya.gitbook.io/fuel-agent-kit/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者在 Fuel 区块链上构建 AI agent 的 TypeScript 工具包**
 
@@ -11,7 +11,7 @@ FuelLabs 维护的 alpha 阶段 npm 库，提供 FuelAgent 类与 transferTool �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

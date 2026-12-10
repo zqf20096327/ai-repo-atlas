@@ -1,6 +1,6 @@
 # rickiepark/hg-mldl2
 
-⭐ 59 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/rickiepark/hg-mldl2) · [官网](https://tensorflow.blog/hg-mldl2) · 个人维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/rickiepark/hg-mldl2) · [官网](https://tensorflow.blog/hg-mldl2) · 个人维护
 
 **韩文机器学习/深度学习入门书的配套示例代码库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rickiepark/hg-mldl2 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-10 57 → 2026-12-09 59（+2）
+2026-11-11 57 → 2026-12-10 60（+3）
 
 
 ---

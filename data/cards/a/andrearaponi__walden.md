@@ -1,6 +1,6 @@
 # andrearaponi/walden
 
-⭐ 65 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
+⭐ 65 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
 **给开发团队提供规格驱动开发与发布门禁的 Go CLI**
 
@@ -44,13 +44,13 @@ Walden 是一个确定性 Go CLI，将功能从意图推进到认证发布：需
 
 ```mermaid
 xychart-beta
-    title "andrearaponi/walden 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 58 --> 66
-    line [59, 60, 61, 62, 63, 65, 65]
+    title "andrearaponi/walden 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 59 --> 66
+    line [60, 61, 62, 63, 65, 65]
 ```
 
-2026-11-10 59 → 2026-12-09 65（+6）
+2026-11-11 60 → 2026-12-10 65（+5）
 
 
 ---

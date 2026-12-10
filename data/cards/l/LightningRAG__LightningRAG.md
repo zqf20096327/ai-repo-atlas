@@ -1,6 +1,6 @@
 # LightningRAG/LightningRAG
 
-⭐ 456 · Go · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LightningRAG/LightningRAG) · [官网](https://LightningRAG.com) · 组织维护 · 中文 README
+⭐ 455 · Go · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LightningRAG/LightningRAG) · [官网](https://LightningRAG.com) · 组织维护 · 中文 README
 
 **Vue+Gin 全栈 RAG 起始框架：知识库、检索与 Agent 编排**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LightningRAG/LightningRAG 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-12-10"]
     y-axis "stars" 454 --> 457
-    line [456, 455, 456, 456]
+    line [456, 455, 456, 455]
 ```
 
-2026-11-10 456 → 2026-12-09 456（+0）
+2026-11-11 456 → 2026-12-10 455（-1）
 
 
 ---

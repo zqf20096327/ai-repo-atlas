@@ -1,6 +1,6 @@
 # hoangsonww/Customizable-AI-Chatbot
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/Customizable-AI-Chatbot) · [官网](https://customizable-ai-chatbot.vercel.app) · 个人维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/Customizable-AI-Chatbot) · [官网](https://customizable-ai-chatbot.vercel.app) · 个人维护
 
 **可定制的 RAG 聊天机器人模板，基于 Next.js 快速搭建**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/Customizable-AI-Chatbot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 26（+0）
+2026-11-11 26 → 2026-12-10 27（+1）
 
 
 ---

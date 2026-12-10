@@ -45,13 +45,13 @@ Windows 平台的 C++ 游戏瞄准辅助程序：通过 DirectX Duplication/WCRT
 
 ```mermaid
 xychart-beta
-    title "ReksarGames/RN_AI_cpp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    title "ReksarGames/RN_AI_cpp 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 35 --> 39
-    line [36, 37, 38]
+    line [36, 37, 38, 38]
 ```
 
-2026-11-10 36 → 2026-12-09 38（+2）
+2026-11-11 36 → 2026-12-10 38（+2）
 
 
 ---

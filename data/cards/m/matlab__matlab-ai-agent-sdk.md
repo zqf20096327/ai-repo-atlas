@@ -1,6 +1,6 @@
 # matlab/matlab-ai-agent-sdk
 
-⭐ 64 · MATLAB · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/matlab/matlab-ai-agent-sdk) · [官网](https://www.mathworks.com/matlabcentral/discussions/ai/) · 组织维护
+⭐ 65 · MATLAB · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/matlab/matlab-ai-agent-sdk) · [官网](https://www.mathworks.com/matlabcentral/discussions/ai/) · 组织维护
 
 **在 MATLAB 中构建并运行 AI agent 的 SDK**
 
@@ -46,13 +46,13 @@ MATLAB AI Agent SDK 提供在 MATLAB 环境中创建与运行 AI agent 的函数
 
 ```mermaid
 xychart-beta
-    title "matlab/matlab-ai-agent-sdk 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 59 --> 65
-    line [60, 61, 60, 61, 62, 63, 64, 64]
+    title "matlab/matlab-ai-agent-sdk 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 59 --> 66
+    line [61, 60, 61, 62, 63, 64, 65]
 ```
 
-2026-11-10 60 → 2026-12-09 64（+4）
+2026-11-11 61 → 2026-12-10 65（+4）
 
 
 ---

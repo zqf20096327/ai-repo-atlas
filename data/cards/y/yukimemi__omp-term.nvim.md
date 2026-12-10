@@ -1,6 +1,6 @@
 # yukimemi/omp-term.nvim
 
-⭐ 3 · Lua · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
+⭐ 3 · Lua · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
 
 **在 Neovim 终端缓冲区中运行 omp 编码代理的插件**
 
@@ -40,6 +40,18 @@
 > L9: Run omp in a Neovim terminal buffer and write your prompts in a real Neovim buffer. Pure Lua: no
 > L21: - Neovim >= 0.11
 > L22: - `omp` on `PATH` (on Windows `omp.exe` is preferred over the `omp.cmd` wrapper; set `exe` to override)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yukimemi/omp-term.nvim 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

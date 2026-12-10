@@ -1,6 +1,6 @@
 # gameguild-gg/mobagen
 
-⭐ 80 · C++ · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/gameguild-gg/mobagen) · 组织维护
+⭐ 79 · C++ · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/gameguild-gg/mobagen) · 组织维护
 
 **模块化 C++ 游戏引擎教学工具：跨平台、WebAssembly 优先**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gameguild-gg/mobagen 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 78 --> 81
+    line [80, 79]
 ```
 
-2026-11-10 80 → 2026-12-09 80（+0）
+2026-11-11 80 → 2026-12-10 79（-1）
 
 
 ---

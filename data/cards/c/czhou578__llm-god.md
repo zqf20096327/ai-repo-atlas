@@ -1,6 +1,6 @@
 # czhou578/llm-god
 
-⭐ 284 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/czhou578/llm-god) · 个人维护
+⭐ 284 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/czhou578/llm-god) · 个人维护
 
 **同时向多个 LLM 网页界面发送同一提示的 Windows 桌面客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "czhou578/llm-god 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-10"]
     y-axis "stars" 282 --> 285
     line [284, 283, 284, 284]
 ```
 
-2026-11-10 284 → 2026-12-09 284（+0）
+2026-11-11 284 → 2026-12-10 284（+0）
 
 
 ---

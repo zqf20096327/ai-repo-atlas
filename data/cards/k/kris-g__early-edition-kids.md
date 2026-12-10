@@ -1,6 +1,6 @@
 # kris-g/early-edition-kids
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/kris-g/early-edition-kids) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kris-g/early-edition-kids) · 个人维护
 
 **为越狱 Kindle 生成每日儿童新闻简报的自托管服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kris-g/early-edition-kids 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 3（+0）
 
 
 ---

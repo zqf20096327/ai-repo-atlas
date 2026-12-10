@@ -1,6 +1,6 @@
 # mrsingh111/branchwise
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mrsingh111/branchwise) · [官网](https://mrsingh111.github.io/branchwise/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mrsingh111/branchwise) · [官网](https://mrsingh111.github.io/branchwise/) · 个人维护
 
 **本地优先图表工作台：可视化编辑、Mermaid 代码与 AI 思维导图**
 
@@ -41,6 +41,18 @@
 > L3: A local-first, developer-focused **diagramming workspace** combining visual editing, Mermaid diagram-as-code, local 
 > L22: - **Bring Your Own Key (11 Providers + Demo Mode):** Supports OpenRouter, Groq, OpenAI, OpenCode Zen, DeepSeek, Tog
 > L115: - **100% Client-Side:** No backend server or account is required.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrsingh111/branchwise 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

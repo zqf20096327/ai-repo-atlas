@@ -1,6 +1,6 @@
 # landing-ai/ade-document-processing-skills
 
-⭐ 74 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/landing-ai/ade-document-processing-skills) · 组织维护
+⭐ 74 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/landing-ai/ade-document-processing-skills) · 组织维护
 
 **教编程 Agent 调用 LandingAI ADE 做文档解析抽取的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "landing-ai/ade-document-processing-skills 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 68 --> 75
     line [69, 70, 71, 74, 74]
 ```
 
-2026-11-10 69 → 2026-12-09 74（+5）
+2026-11-11 69 → 2026-12-10 74（+5）
 
 
 ---

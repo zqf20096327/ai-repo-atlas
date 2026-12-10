@@ -1,6 +1,6 @@
 # manobhisriram/Ratchet
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/manobhisriram/Ratchet) · [官网](https://manobhisriram.github.io/Ratchet/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/manobhisriram/Ratchet) · [官网](https://manobhisriram.github.io/Ratchet/) · 个人维护
 
 **给执行真实操作的 AI agent 提供崩溃安全运行时与自我改进闭环**
 
@@ -39,6 +39,18 @@
 
 > L3: **A crash-safe runtime for tool-using AI agents that improves its own harness from failures, safely.**
 > L17: Ratchet fixes the first with a **durable journal and an effect ledger**. Every model and tool call is journaled bef
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manobhisriram/Ratchet 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-09 12 → 2026-12-10 13（+1）
 
 
 ---

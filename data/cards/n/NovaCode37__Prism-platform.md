@@ -1,6 +1,6 @@
 # NovaCode37/Prism-platform
 
-⭐ 242 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
 
 **自托管 OSINT 平台：26 模块并行扫描生成报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NovaCode37/Prism-platform 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 240 --> 243
     line [241, 242, 242]
 ```
 
-2026-12-05 241 → 2026-12-09 242（+1）
+2026-12-05 241 → 2026-12-10 242（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # axon-rl/gem
 
-⭐ 520 · Python · Apache-2.0 · 推送 2026-01-21 · [GitHub](https://github.com/axon-rl/gem) · [官网](https://arxiv.org/pdf/2510.01051) · 组织维护
+⭐ 519 · Python · Apache-2.0 · 推送 2026-01-21 · [GitHub](https://github.com/axon-rl/gem) · [官网](https://arxiv.org/pdf/2510.01051) · 组织维护
 
 **面向 Agentic LLM 的强化学习环境套件（Gym 式）**
 
@@ -45,12 +45,12 @@ GEM（General Experience Maker）是开源的 LLM 智能体环境套件，采用
 ```mermaid
 xychart-beta
     title "axon-rl/gem 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-02", "2026-12-10"]
     y-axis "stars" 516 --> 521
-    line [517, 518, 519, 520, 520]
+    line [517, 518, 519, 520, 519]
 ```
 
-2026-11-10 517 → 2026-12-09 520（+3）
+2026-11-11 517 → 2026-12-10 519（+2）
 
 
 ---

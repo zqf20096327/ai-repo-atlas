@@ -1,6 +1,6 @@
 # alvintnw/news-intelligence-digest
 
-⭐ 10 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
+⭐ 11 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
 
 **n8n 新闻聚合工作流：去重聚类+主题评分+每日 Telegram 摘要**
 
@@ -40,6 +40,18 @@
 > L3: > Follow dozens of RSS and Atom feeds, see each story **once** even when five sites cover it, rank it against the to
 > L21: |**Summarize**|Only the first article of each relevant cluster is summarized by a small Claude model: at most 15 pe
 > L75: - n8n 1.x
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alvintnw/news-intelligence-digest 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-09 10 → 2026-12-10 11（+1）
 
 
 ---

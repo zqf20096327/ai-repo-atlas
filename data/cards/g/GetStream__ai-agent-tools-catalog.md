@@ -1,6 +1,6 @@
 # GetStream/ai-agent-tools-catalog
 
-⭐ 252 · 推送 2026-12-06 · [GitHub](https://github.com/GetStream/ai-agent-tools-catalog) · 组织维护
+⭐ 256 · 推送 2026-12-06 · [GitHub](https://github.com/GetStream/ai-agent-tools-catalog) · 组织维护
 
 **给 AI agent 开发者的现成工具目录（搜索/代码/生产力等分类）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GetStream/ai-agent-tools-catalog 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 250 --> 253
-    line [251, 252]
+    title "GetStream/ai-agent-tools-catalog 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 250 --> 257
+    line [251, 252, 256]
 ```
 
-2026-12-07 251 → 2026-12-09 252（+1）
+2026-12-07 251 → 2026-12-10 256（+5）
 
 
 ---

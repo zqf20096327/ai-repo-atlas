@@ -1,6 +1,6 @@
 # Nikhil-creat/synthetic-data-pipeline
 
-⭐ 4 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Nikhil-creat/synthetic-data-pipeline) · [官网](https://nikhil-creat.github.io/synthetic-data-pipeline/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nikhil-creat/synthetic-data-pipeline) · [官网](https://nikhil-creat.github.io/synthetic-data-pipeline/) · 个人维护
 
 **面向严重不平衡数据集的 agentic 合成数据流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/synthetic-data-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-09 4（+0）
+2026-12-03 4 → 2026-12-10 4（+0）
 
 
 ---

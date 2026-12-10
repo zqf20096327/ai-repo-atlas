@@ -1,6 +1,6 @@
 # KohakuBlueleaf/LyCORIS
 
-⭐ 2,543 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/KohakuBlueleaf/LyCORIS) · 个人维护
+⭐ 2,544 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/KohakuBlueleaf/LyCORIS) · 个人维护
 
 **Stable Diffusion 参数高效微调算法库（LoRA/LoHa/LoKr 等）**
 
@@ -45,13 +45,13 @@ ICLR'24 论文配套的 Python 库，为 Stable Diffusion 及任意 PyTorch 模�
 
 ```mermaid
 xychart-beta
-    title "KohakuBlueleaf/LyCORIS 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 2537 --> 2544
-    line [2539, 2540, 2539, 2538, 2539, 2541, 2542, 2543, 2543]
+    title "KohakuBlueleaf/LyCORIS 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 2537 --> 2545
+    line [2540, 2539, 2538, 2539, 2541, 2542, 2543, 2544]
 ```
 
-2026-11-10 2,539 → 2026-12-09 2,543（+4）
+2026-11-11 2,540 → 2026-12-10 2,544（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # nuclia/nucliadb
 
-⭐ 723 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/nuclia/nucliadb) · [官网](https://docs.nuclia.dev/docs/management/nucliadb/intro) · 组织维护
+⭐ 723 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nuclia/nucliadb) · [官网](https://docs.nuclia.dev/docs/management/nucliadb/intro) · 组织维护
 
 **面向 RAG 的 AI 搜索数据库：存储并检索非结构化数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuclia/nucliadb 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-10"]
     y-axis "stars" 720 --> 724
     line [722, 723, 722, 721, 722, 723, 723]
 ```
 
-2026-11-10 722 → 2026-12-09 723（+1）
+2026-11-11 722 → 2026-12-10 723（+1）
 
 
 ---

@@ -47,12 +47,12 @@ Percolate 是一个 Postgres 扩展（SQL + Rust pgrx 解析器）及配套的 p
 ```mermaid
 xychart-beta
     title "Percolation-Labs/percolate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-10 60 → 2026-12-09 60（+0）
+2026-11-11 60 → 2026-12-10 60（+0）
 
 
 ---

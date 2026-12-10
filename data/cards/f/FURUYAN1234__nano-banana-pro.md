@@ -1,6 +1,6 @@
 # FURUYAN1234/nano-banana-pro
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护 · 中文 README
 
 **调用 OpenAI/Gemini API 自动生成 4~8 格漫画的 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FURUYAN1234/nano-banana-pro 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 19 --> 27
     line [20, 22, 23, 24, 26, 26]
 ```
 
-2026-11-10 20 → 2026-12-09 26（+6）
+2026-11-11 20 → 2026-12-10 26（+6）
 
 
 ---

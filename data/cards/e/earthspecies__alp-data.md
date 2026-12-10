@@ -1,6 +1,6 @@
 # earthspecies/alp-data
 
-⭐ 57 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/earthspecies/alp-data) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/earthspecies/alp-data) · 组织维护
 
 **生物声学研究者访问 35+ 数据集的统一 Python 接口**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "earthspecies/alp-data 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09"]
+    title "earthspecies/alp-data 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10"]
     y-axis "stars" 49 --> 58
-    line [50, 51, 53, 54, 55, 56, 57]
+    line [50, 51, 53, 54, 55, 56, 57, 57]
 ```
 
-2026-11-10 50 → 2026-12-09 57（+7）
+2026-11-11 50 → 2026-12-10 57（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # C-Loftus/talon-ai-tools
 
-⭐ 93 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/C-Loftus/talon-ai-tools) · [官网](http://colton.place/talon-ai-tools/) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/C-Loftus/talon-ai-tools) · [官网](http://colton.place/talon-ai-tools/) · 个人维护
 
 **用 Talon 语音命令操作 LLM 与 AI 工具的口部输入工具集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "C-Loftus/talon-ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 91 --> 94
-    line [92, 93, 93]
+    title "C-Loftus/talon-ai-tools 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-10 92 → 2026-12-09 93（+1）
+2026-11-11 93 → 2026-12-10 94（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # prompt2app/100mail
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
 
 **开源本地优先的 Mac/Windows 邮件客户端，附带供 AI 智能体调用的命令行**
 
@@ -40,6 +40,18 @@
 > L7:  开源、本地优先的 Mac / Windows 邮件客户端 · 统一收件箱 · 秒级收信 · 黑名单与收件规则 · 给 AI 用的命令行
 > L20: 百邮（100mail）是一个开源的桌面邮箱客户端，支持 macOS 和 Windows，用 Tauri 2 + Rust + React 构建，体积小、启动快。支持 QQ 邮箱、163/126、腾讯企业邮、Gmail、iCloud
 > L72: - 自带命令行工具 `100mail`（设置 → AI 智能体 中安装并选择可访问的账号），供 Claude Code、Codex 等 AI 智能体和终端查看、搜索、发送邮件：`accounts`、`list`、`search`、
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prompt2app/100mail 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 11
+    line [4, 10]
+```
+
+2026-12-09 4 → 2026-12-10 10（+6）
 
 
 ---

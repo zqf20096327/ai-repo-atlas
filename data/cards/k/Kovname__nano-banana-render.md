@@ -1,6 +1,6 @@
 # Kovname/nano-banana-render
 
-⭐ 101 · Python · GPL-3.0 · 推送 2026-07-24 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
+⭐ 101 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
 
 **Blender 插件：用 Gemini 图像/视频模型渲染场景与编辑素材**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kovname/nano-banana-render 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    title "Kovname/nano-banana-render 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
     y-axis "stars" 98 --> 102
-    line [99, 100, 101]
+    line [99, 100, 101, 101]
 ```
 
-2026-11-10 99 → 2026-12-09 101（+2）
+2026-11-11 99 → 2026-12-10 101（+2）
 
 
 ---

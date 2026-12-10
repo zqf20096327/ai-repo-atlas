@@ -1,6 +1,6 @@
 # anthropics/code-migration-kit-with-claude-code
 
-⭐ 811 · Python · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/anthropics/code-migration-kit-with-claude-code) · 组织维护
+⭐ 817 · Python · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/anthropics/code-migration-kit-with-claude-code) · 组织维护
 
 **用 Claude Code 执行大规模语言迁移的提示词/模板/脚本套件**
 
@@ -44,13 +44,13 @@ Anthropic 发布的配套代码库，提供用 Claude Code 做跨语言整体迁
 
 ```mermaid
 xychart-beta
-    title "anthropics/code-migration-kit-with-claude-code 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 788 --> 813
-    line [790, 791, 790, 792, 794, 797, 799, 801, 803, 804, 806, 808, 809, 810, 811]
+    title "anthropics/code-migration-kit-with-claude-code 星数(近 16 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 788 --> 819
+    line [790, 791, 790, 792, 794, 797, 799, 801, 803, 804, 806, 808, 809, 810, 811, 817]
 ```
 
-2026-11-10 790 → 2026-12-09 811（+21）
+2026-11-11 790 → 2026-12-10 817（+27）
 
 
 ---

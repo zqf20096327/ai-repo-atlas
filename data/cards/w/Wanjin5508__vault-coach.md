@@ -42,6 +42,18 @@ Obsidian 插件，把用户已有的 Markdown 笔记与文本 PDF 变成学习�
 > L45: - **Evidence before confidence.** Answers link back to headings, excerpts, and PDF pages so you can inspect the sou
 > L9: **Cited Q&A · Practice exams · Built-in local embeddings · Learning Map · Mastery tracking · Local or cloud chat mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wanjin5508/vault-coach 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3a7d654e5f5f` · [字段定义](../../DATASET.md)*

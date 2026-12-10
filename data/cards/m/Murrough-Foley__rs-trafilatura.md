@@ -1,6 +1,6 @@
 # Murrough-Foley/rs-trafilatura
 
-⭐ 72 · Rust · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/Murrough-Foley/rs-trafilatura) · 个人维护
+⭐ 73 · Rust · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/Murrough-Foley/rs-trafilatura) · 个人维护
 
 **Rust 网页正文抽取库：分类页面类型并输出净内容与置信度**
 
@@ -45,12 +45,12 @@ trafilatura 的 Rust 移植，从网页 HTML 中去除样板、导航与广告�
 ```mermaid
 xychart-beta
     title "Murrough-Foley/rs-trafilatura 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 72]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 73]
 ```
 
-2026-11-10 69 → 2026-12-09 72（+3）
+2026-11-11 69 → 2026-12-10 73（+4）
 
 
 ---

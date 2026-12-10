@@ -1,6 +1,6 @@
 # wangyuchen5110/opencodeplugginprogram
 
-⭐ 70 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/wangyuchen5110/opencodeplugginprogram) · [官网](https://github.com/marketplace/actions/skills-doctor) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wangyuchen5110/opencodeplugginprogram) · [官网](https://github.com/marketplace/actions/skills-doctor) · 个人维护 · 中文 README
 
 **审计 agent skills 隐藏 token 成本的本地 CLI 工具**
 
@@ -46,12 +46,12 @@ skills-doctor 测量每个 agent skill 在每步注入系统提示的 token 开�
 ```mermaid
 xychart-beta
     title "wangyuchen5110/opencodeplugginprogram 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-28", "2026-12-10"]
     y-axis "stars" 0 --> 76
     line [3, 67, 70, 70]
 ```
 
-2026-11-10 3 → 2026-12-09 70（+67）
+2026-11-11 3 → 2026-12-10 70（+67）
 
 
 ---

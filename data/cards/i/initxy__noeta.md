@@ -1,6 +1,6 @@
 # initxy/noeta
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/initxy/noeta) · [官网](https://initxy.github.io/noeta/) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/initxy/noeta) · [官网](https://initxy.github.io/noeta/) · 个人维护 · 中文 README
 
 **自托管的 Claude Code 兼容编码 agent，多 worker 运行**
 
@@ -47,12 +47,12 @@ noeta 是一个可自托管的编码 agent：对模型呈现 Claude Code 的工�
 ```mermaid
 xychart-beta
     title "initxy/noeta 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # haymon-ai/dbmcp
 
-⭐ 34 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
 
 **面向 SQL 数据库的隐私优先 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haymon-ai/dbmcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "haymon-ai/dbmcp 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 32 --> 35
-    line [33, 34]
+    line [33, 34, 34]
 ```
 
-2026-11-10 33 → 2026-12-09 34（+1）
+2026-11-11 33 → 2026-12-10 34（+1）
 
 
 ---

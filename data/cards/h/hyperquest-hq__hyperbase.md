@@ -1,6 +1,6 @@
 # hyperquest-hq/hyperbase
 
-⭐ 652 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperquest-hq/hyperbase) · [官网](https://hyperquest.ai/hyperbase) · 组织维护
+⭐ 652 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hyperquest-hq/hyperbase) · [官网](https://hyperquest.ai/hyperbase) · 组织维护
 
 **语义超图基础库：将自然语言句子表示为有序递归超链接**
 
@@ -45,12 +45,12 @@ Python 编写的基础库，用于构建和处理语义超图（Semantic Hypergr
 ```mermaid
 xychart-beta
     title "hyperquest-hq/hyperbase 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-12-10"]
     y-axis "stars" 651 --> 654
     line [652, 653, 652, 652]
 ```
 
-2026-11-10 652 → 2026-12-09 652（+0）
+2026-11-11 652 → 2026-12-10 652（+0）
 
 
 ---

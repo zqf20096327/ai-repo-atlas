@@ -1,6 +1,6 @@
 # dimssrmdn01/gold-price-forecast-ml
 
-⭐ 19 · Python · 推送 2026-11-24 · [GitHub](https://github.com/dimssrmdn01/gold-price-forecast-ml) · [官网](https://dimas-xauusd-engine.streamlit.app) · 个人维护
+⭐ 19 · Python · 推送 2026-12-09 · [GitHub](https://github.com/dimssrmdn01/gold-price-forecast-ml) · [官网](https://dimas-xauusd-engine.streamlit.app) · 个人维护
 
 **金融预测与回测仪表盘：LSTM/Lasso 预测价格并自带 LLM 分析代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dimssrmdn01/gold-price-forecast-ml 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    title "dimssrmdn01/gold-price-forecast-ml 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

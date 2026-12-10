@@ -43,6 +43,18 @@
 > L35: - **MOUTH** builds a kit of the singer's 13 mouth shapes, then dubs the close-ups and mediums. The rest stays untou
 > L36: - **QA** grades every shot, measures the sync, and hands you a fix-it list.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HumanjavaEnterprises/comfyui-lsdub 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `67d16326774f` · [字段定义](../../DATASET.md)*

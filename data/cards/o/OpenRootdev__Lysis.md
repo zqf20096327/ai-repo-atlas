@@ -1,6 +1,6 @@
 # OpenRootdev/Lysis
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/OpenRootdev/Lysis) · [官网](https://trylysis.me) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OpenRootdev/Lysis) · [官网](https://trylysis.me) · 个人维护
 
 **为新手贡献者排序 GitHub issue：找出真正容易完成的问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenRootdev/Lysis 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_OpenMontage
 
-⭐ 83 · Python · 推送 2026-06-22 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenMontage) · [官网](https://youtu.be/FyM-0sJYIR8) · 个人维护
+⭐ 85 · Python · 推送 2026-06-22 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenMontage) · [官网](https://youtu.be/FyM-0sJYIR8) · 个人维护
 
 **本地 AI 视频生成系统：用 Ollama 与 FFmpeg 自动剪辑成片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "47thtechcorner/RayCodes_OpenMontage 星数(近 15 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 64 --> 84
-    line [65, 66, 67, 69, 70, 73, 74, 75, 76, 77, 78, 80, 81, 83, 83]
+    title "47thtechcorner/RayCodes_OpenMontage 星数(近 14 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 65 --> 86
+    line [66, 67, 69, 70, 73, 74, 75, 76, 77, 78, 80, 81, 83, 85]
 ```
 
-2026-11-10 65 → 2026-12-09 83（+18）
+2026-11-11 66 → 2026-12-10 85（+19）
 
 
 ---

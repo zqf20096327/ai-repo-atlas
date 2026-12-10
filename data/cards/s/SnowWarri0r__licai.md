@@ -1,6 +1,6 @@
 # SnowWarri0r/licai
 
-⭐ 68 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/SnowWarri0r/licai) · 个人维护 · 中文 README
+⭐ 68 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/SnowWarri0r/licai) · 个人维护 · 中文 README
 
 **本地运行的个人资产看板与市场分析工具，附市场问答 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SnowWarri0r/licai 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-12-10"]
     y-axis "stars" 63 --> 69
     line [64, 65, 66, 67, 68, 68]
 ```
 
-2026-11-10 64 → 2026-12-09 68（+4）
+2026-11-11 64 → 2026-12-10 68（+4）
 
 
 ---

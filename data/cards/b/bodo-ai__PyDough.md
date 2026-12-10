@@ -1,6 +1,6 @@
 # bodo-ai/PyDough
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bodo-ai/PyDough) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bodo-ai/PyDough) · 组织维护
 
 **Python 分析型 DSL：以逻辑文档模型表达问题并翻译为 SQL 执行**
 
@@ -44,13 +44,13 @@ PyDough 是一种嵌入 Python 的分析 DSL，基于知识图谱语义层（含
 
 ```mermaid
 xychart-beta
-    title "bodo-ai/PyDough 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    title "bodo-ai/PyDough 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-09", "2026-12-10"]
     y-axis "stars" 43 --> 47
-    line [44, 45, 46]
+    line [44, 45, 46, 46]
 ```
 
-2026-11-10 44 → 2026-12-09 46（+2）
+2026-11-11 44 → 2026-12-10 46（+2）
 
 
 ---

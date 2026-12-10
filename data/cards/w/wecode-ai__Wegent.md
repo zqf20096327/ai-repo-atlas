@@ -1,6 +1,6 @@
 # wecode-ai/Wegent
 
-⭐ 898 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
+⭐ 904 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
 
 **人机协作的开源自托管 AI 工作空间：围绕 Issue 分派与交付任务**
 
@@ -46,12 +46,12 @@ Wegent 将团队成员、AI agent 与个人分身组织在同一 Issue 周围：
 ```mermaid
 xychart-beta
     title "wecode-ai/Wegent 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 885 --> 899
-    line [886, 887, 888, 889, 890, 891, 893, 894, 897, 898]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 886 --> 905
+    line [887, 888, 889, 890, 891, 893, 894, 897, 898, 904]
 ```
 
-2026-11-10 886 → 2026-12-09 898（+12）
+2026-11-11 887 → 2026-12-10 904（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # liangdabiao/perler-beads-ai
 
-⭐ 356 · TypeScript · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/liangdabiao/perler-beads-ai) · [官网](https://pindou.348349.xyz/) · 个人维护 · 中文 README
+⭐ 359 · TypeScript · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/liangdabiao/perler-beads-ai) · [官网](https://pindou.348349.xyz/) · 个人维护 · 中文 README
 
 **拼豆图纸生成网站：AI 辅助优化图片并一键生成拼豆底稿**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liangdabiao/perler-beads-ai 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 348 --> 357
-    line [349, 350, 351, 353, 354, 356, 355, 356, 356]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 348 --> 360
+    line [349, 350, 351, 353, 354, 356, 355, 356, 359]
 ```
 
-2026-11-10 349 → 2026-12-09 356（+7）
+2026-11-11 349 → 2026-12-10 359（+10）
 
 
 ---

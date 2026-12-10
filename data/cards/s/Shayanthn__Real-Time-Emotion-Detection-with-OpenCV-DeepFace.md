@@ -1,6 +1,6 @@
 # Shayanthn/Real-Time-Emotion-Detection-with-OpenCV-DeepFace
 
-⭐ 12 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Shayanthn/Real-Time-Emotion-Detection-with-OpenCV-DeepFace) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Shayanthn/Real-Time-Emotion-Detection-with-OpenCV-DeepFace) · 个人维护
 
 **实时摄像头人脸表情识别系统，输出7类表情**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shayanthn/Real-Time-Emotion-Detection-with-OpenCV-DeepFace 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-10 11 → 2026-12-09 12（+1）
+2026-11-11 11 → 2026-12-10 13（+2）
 
 
 ---

@@ -46,12 +46,12 @@ ICRA 2025 论文的代码发布：用双 Swin Transformer 分支分别提取 RGB
 ```mermaid
 xychart-beta
     title "teamROBI/DA-Fusion 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 10（+0）
 
 
 ---

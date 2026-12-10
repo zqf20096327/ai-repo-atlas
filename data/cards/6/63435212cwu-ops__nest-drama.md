@@ -1,6 +1,6 @@
 # 63435212cwu-ops/nest-drama
 
-⭐ 71 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/63435212cwu-ops/nest-drama) · [官网](https://github.com/63435212cwu-ops/nest-drama/releases/latest) · 个人维护 · 中文 README
+⭐ 70 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/63435212cwu-ops/nest-drama) · [官网](https://github.com/63435212cwu-ops/nest-drama/releases/latest) · 个人维护 · 中文 README
 
 **给小说作者的单元故事引擎：独立角色模拟体驱动剧情**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "63435212cwu-ops/nest-drama 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 67 --> 72
-    line [68, 69, 70, 71]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71, 70]
 ```
 
-2026-11-10 68 → 2026-12-09 71（+3）
+2026-11-11 69 → 2026-12-10 70（+1）
 
 
 ---

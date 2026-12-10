@@ -1,6 +1,6 @@
 # ahmedsakri/youtube-agent-pro
 
-⭐ 15 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ahmedsakri/youtube-agent-pro) · [官网](https://github.com/ahmedsakri/youtube-agent-pro) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ahmedsakri/youtube-agent-pro) · [官网](https://github.com/ahmedsakri/youtube-agent-pro) · 个人维护
 
 **给 YouTube 创作者的 Claude Code/ChatGPT/Codex 技能与子代理工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmedsakri/youtube-agent-pro 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 5, 6, 7, 10, 11, 14, 15]
+    title "ahmedsakri/youtube-agent-pro 星数(近 10 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 5, 6, 7, 10, 11, 14, 15, 16]
 ```
 
-2026-11-10 3 → 2026-12-09 15（+12）
+2026-11-10 3 → 2026-12-10 16（+13）
 
 
 ---

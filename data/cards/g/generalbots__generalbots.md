@@ -1,6 +1,6 @@
 # generalbots/generalbots
 
-⭐ 102 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护
+⭐ 102 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护
 
 **自托管多智能体平台：企业在其基础设施上运行 80 个 AI 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "generalbots/generalbots 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10"]
     y-axis "stars" 97 --> 103
     line [98, 99, 100, 102, 102]
 ```
 
-2026-11-10 98 → 2026-12-09 102（+4）
+2026-11-11 98 → 2026-12-10 102（+4）
 
 
 ---

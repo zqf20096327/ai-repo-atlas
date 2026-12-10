@@ -1,6 +1,6 @@
 # ben-vargas/ai-sdk-provider-claude-code
 
-⭐ 374 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ben-vargas/ai-sdk-provider-claude-code) · 个人维护
+⭐ 375 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ben-vargas/ai-sdk-provider-claude-code) · 个人维护
 
 **让 Vercel AI SDK 通过 Claude Agent SDK 使用 Claude 的社区 provider**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ben-vargas/ai-sdk-provider-claude-code 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 372 --> 375
-    line [373, 374, 373, 374, 374]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 372 --> 376
+    line [373, 374, 373, 374, 375]
 ```
 
-2026-11-10 373 → 2026-12-09 374（+1）
+2026-11-11 373 → 2026-12-10 375（+2）
 
 
 ---

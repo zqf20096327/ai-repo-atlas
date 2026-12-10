@@ -1,6 +1,6 @@
 # filipi86/drogonsec
 
-⭐ 224 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
+⭐ 225 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
 
 **面向开发者与 CI/CD 的开源安全扫描器，附 AI 修复建议**
 
@@ -47,12 +47,12 @@ Go 编写的命令行安全扫描器，整合 SAST（20+ 语言）、SCA（读�
 ```mermaid
 xychart-beta
     title "filipi86/drogonsec 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 218 --> 225
-    line [219, 220, 221, 222, 223, 224, 223, 224, 224]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 218 --> 226
+    line [219, 220, 221, 222, 223, 224, 223, 224, 225]
 ```
 
-2026-11-10 219 → 2026-12-09 224（+5）
+2026-11-11 219 → 2026-12-10 225（+6）
 
 
 ---

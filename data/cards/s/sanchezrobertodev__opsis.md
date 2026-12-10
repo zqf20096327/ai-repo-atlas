@@ -1,6 +1,6 @@
 # sanchezrobertodev/opsis
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sanchezrobertodev/opsis) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sanchezrobertodev/opsis) · 个人维护
 
 **自托管 AI 视频工作室：ComfyUI 工作流化为表单生成视频**
 
@@ -47,12 +47,12 @@ Opsis 是基于 ComfyUI 的自托管视频生成工作台：用户选择模型�
 ```mermaid
 xychart-beta
     title "sanchezrobertodev/opsis 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 10, 10]
+    x-axis ["2026-11-12", "2026-11-16", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 10, 11]
 ```
 
-2026-11-12 3 → 2026-12-09 10（+7）
+2026-11-12 3 → 2026-12-10 11（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # hyunwoongko/nanoRLHF
 
-⭐ 207 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/hyunwoongko/nanoRLHF) · 个人维护
+⭐ 209 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/hyunwoongko/nanoRLHF) · 个人维护
 
 **面向学习者的从零实现 RLHF 训练全流程框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hyunwoongko/nanoRLHF 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 203 --> 208
-    line [204, 205, 206, 207]
+    title "hyunwoongko/nanoRLHF 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 203 --> 210
+    line [204, 205, 206, 207, 209]
 ```
 
-2026-11-10 204 → 2026-12-09 207（+3）
+2026-11-11 204 → 2026-12-10 209（+5）
 
 
 ---

@@ -46,12 +46,12 @@ Apache 2.0 开源的 Python 库 perforatedai：在已有 PyTorch 网络中自动
 ```mermaid
 xychart-beta
     title "PerforatedAI/PerforatedAI 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 240 --> 243
     line [241, 242, 242]
 ```
 
-2026-11-10 241 → 2026-12-09 242（+1）
+2026-11-11 241 → 2026-12-10 242（+1）
 
 
 ---

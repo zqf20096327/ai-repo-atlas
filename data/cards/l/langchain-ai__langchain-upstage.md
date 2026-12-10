@@ -43,12 +43,12 @@ langchain-ai 组织下的集成仓库，包含单一 Python 包 langchain-upstag
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-upstage 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

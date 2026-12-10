@@ -1,6 +1,6 @@
 # Caistro-Labs/poros
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
 
 **流式 LoRA 微调引擎：在超显存模型上训练适配器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Caistro-Labs/poros 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 32
-    line [6, 15, 23, 25, 30]
+    title "Caistro-Labs/poros 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 33
+    line [6, 15, 23, 25, 30, 31]
 ```
 
-2026-11-26 6 → 2026-12-09 30（+24）
+2026-11-26 6 → 2026-12-10 31（+25）
 
 
 ---

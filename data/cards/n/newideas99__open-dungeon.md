@@ -1,6 +1,6 @@
 # newideas99/open-dungeon
 
-⭐ 244 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/newideas99/open-dungeon) · 个人维护
+⭐ 245 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/newideas99/open-dungeon) · 个人维护
 
 **给互动小说玩家的全本地 AI 角色扮演写作应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "newideas99/open-dungeon 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 240 --> 245
-    line [241, 243, 244, 244]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 240 --> 246
+    line [241, 243, 244, 245]
 ```
 
-2026-11-10 241 → 2026-12-09 244（+3）
+2026-11-11 241 → 2026-12-10 245（+4）
 
 
 ---

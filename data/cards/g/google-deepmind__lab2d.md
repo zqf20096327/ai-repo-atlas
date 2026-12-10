@@ -1,6 +1,6 @@
 # google-deepmind/lab2d
 
-⭐ 449 · C++ · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/google-deepmind/lab2d) · 组织维护
+⭐ 449 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/lab2d) · 组织维护
 
 **供强化学习/多智能体研究的 2D 网格世界环境构建系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/lab2d 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-22", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-22", "2026-12-05", "2026-12-10"]
     y-axis "stars" 445 --> 450
     line [446, 447, 448, 449, 449]
 ```
 
-2026-11-10 446 → 2026-12-09 449（+3）
+2026-11-11 446 → 2026-12-10 449（+3）
 
 
 ---

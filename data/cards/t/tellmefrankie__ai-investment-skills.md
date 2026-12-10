@@ -1,6 +1,6 @@
 # tellmefrankie/ai-investment-skills
 
-⭐ 31 · HTML · MIT · 推送 2026-05-24 · [GitHub](https://github.com/tellmefrankie/ai-investment-skills) · [官网](https://jaehyunpark.gumroad.com/l/tcyahy) · 个人维护
+⭐ 32 · HTML · MIT · 推送 2026-05-24 · [GitHub](https://github.com/tellmefrankie/ai-investment-skills) · [官网](https://jaehyunpark.gumroad.com/l/tcyahy) · 个人维护
 
 **面向个人投资者的 Claude Code 技能集：期权流扫描、止损监控等**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tellmefrankie/ai-investment-skills 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 24 --> 32
-    line [25, 26, 28, 29, 30, 31, 31]
+    title "tellmefrankie/ai-investment-skills 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 25 --> 33
+    line [26, 28, 29, 30, 31, 32]
 ```
 
-2026-11-10 25 → 2026-12-09 31（+6）
+2026-11-11 26 → 2026-12-10 32（+6）
 
 
 ---

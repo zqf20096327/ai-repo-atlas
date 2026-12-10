@@ -1,6 +1,6 @@
 # samchen08/vtj.pro
 
-⭐ 81 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/samchen08/vtj.pro) · [官网](https://vtj.pro) · 组织维护 · 中文 README
+⭐ 80 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/samchen08/vtj.pro) · [官网](https://vtj.pro) · 组织维护 · 中文 README
 
 **面向专业开发者的 AI 低代码引擎，产出标准 Vue3 代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samchen08/vtj.pro 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 79 --> 82
+    line [81, 80]
 ```
 
-2026-11-10 81 → 2026-12-09 81（+0）
+2026-11-11 81 → 2026-12-10 80（-1）
 
 
 ---

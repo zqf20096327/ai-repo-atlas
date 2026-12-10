@@ -44,13 +44,13 @@ QuestBench 将欠定任务形式化为缺失变量赋值的约束满足问题，
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/questbench 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    title "google-deepmind/questbench 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-10 46 → 2026-12-09 47（+1）
+2026-11-11 47 → 2026-12-10 47（+0）
 
 
 ---

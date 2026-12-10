@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xianyu110/openclaw-feishu 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "xianyu110/openclaw-feishu 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 38 --> 41
-    line [40, 39]
+    line [40, 39, 39]
 ```
 
-2026-11-10 40 → 2026-12-09 39（-1）
+2026-11-11 40 → 2026-12-10 39（-1）
 
 
 ---

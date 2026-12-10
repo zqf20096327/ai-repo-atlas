@@ -1,6 +1,6 @@
 # mario-andreschak/FLUJO
 
-⭐ 678 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
+⭐ 678 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
 **本地优先的可视化多 Agent 构建与自动化工作台**
 
@@ -44,13 +44,13 @@ FLUJO 是开源（MIT）本地优先的 AI 工作区：保存模型与应用连�
 
 ```mermaid
 xychart-beta
-    title "mario-andreschak/FLUJO 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09"]
+    title "mario-andreschak/FLUJO 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 673 --> 679
-    line [675, 676, 675, 674, 676, 677, 678, 677, 678]
+    line [675, 676, 675, 674, 676, 677, 678, 677, 678, 678]
 ```
 
-2026-11-10 675 → 2026-12-09 678（+3）
+2026-11-11 675 → 2026-12-10 678（+3）
 
 
 ---

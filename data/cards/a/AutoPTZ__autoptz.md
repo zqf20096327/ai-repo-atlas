@@ -1,6 +1,6 @@
 # AutoPTZ/autoptz
 
-⭐ 123 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/AutoPTZ/autoptz) · 组织维护
+⭐ 124 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/AutoPTZ/autoptz) · 组织维护
 
 **AI 驱动的 PTZ 摄像头自动跟踪桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AutoPTZ/autoptz 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 119 --> 124
-    line [120, 121, 122, 123, 123]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 119 --> 125
+    line [120, 121, 122, 123, 124]
 ```
 
-2026-11-10 120 → 2026-12-09 123（+3）
+2026-11-11 120 → 2026-12-10 124（+4）
 
 
 ---

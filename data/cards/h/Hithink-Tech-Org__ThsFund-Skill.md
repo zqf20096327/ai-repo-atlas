@@ -1,6 +1,6 @@
 # Hithink-Tech-Org/ThsFund-Skill
 
-⭐ 10 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
 
 **给 AI 工具接入同花顺爱基金查持仓与交易**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@
 
 > L15: `thsfund` 是同花顺爱基金官方交易 Skill（仓库自带 Python SDK）。装进支持 Skills 的 AI 工具后，查持仓、买卖基金、撤单都能直接打字搞定，不用来回切 App。
 > L3:  别只让 AI 帮你分析基金了，现在可以直接让它查持仓、下单、跑定投。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hithink-Tech-Org/ThsFund-Skill 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 35
+    line [10, 33]
+```
+
+2026-12-09 10 → 2026-12-10 33（+23）
 
 
 ---

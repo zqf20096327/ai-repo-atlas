@@ -1,6 +1,6 @@
 # icyaaaww/fathom
 
-⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/icyaaaww/fathom) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/icyaaaww/fathom) · 个人维护 · 中文 README
 
 **为编码 Agent 提供确定性代码上下文编译与爆炸半径门禁**
 
@@ -39,6 +39,18 @@
 
 > L10: **Deterministic Codebase Context Compiler & Blast-Radius Gatekeeper for Coding Agents.**
 > L66: ### Claude Code / Cursor MCP (`mcpServers`)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "icyaaaww/fathom 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

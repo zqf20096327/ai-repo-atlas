@@ -1,6 +1,6 @@
 # AgaMiko/pixel_character_generator
 
-⭐ 153 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/AgaMiko/pixel_character_generator) · 个人维护
+⭐ 154 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/AgaMiko/pixel_character_generator) · 个人维护
 
 **用 GAN 与自编码器生成 64×64 复古像素游戏角色，含 TinyHero 数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgaMiko/pixel_character_generator 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 139 --> 154
-    line [140, 141, 151, 152, 153, 153]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 139 --> 155
+    line [140, 141, 151, 152, 153, 154]
 ```
 
-2026-11-10 140 → 2026-12-09 153（+13）
+2026-11-11 140 → 2026-12-10 154（+14）
 
 
 ---

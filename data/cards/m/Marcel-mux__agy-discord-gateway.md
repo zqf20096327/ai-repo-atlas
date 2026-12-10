@@ -1,6 +1,6 @@
 # Marcel-mux/agy-discord-gateway
 
-⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Marcel-mux/agy-discord-gateway) · 个人维护
+⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Marcel-mux/agy-discord-gateway) · 个人维护
 
 **从 Discord 远程控制 Antigravity CLI 的 Python 网关**
 
@@ -39,6 +39,18 @@
 
 > L3: Gateway Discord bergaya **Hermes Agent** untuk mengontrol **Google Antigravity CLI (`agy`)** langsung dari Discord (
 > L12: - **Share Hermes `SOUL.md`, `MEMORY.md`, & `USER.md` + `AGY_MEMORY.md`**: Bisa langsung pakai persona dan memori He
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Marcel-mux/agy-discord-gateway 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

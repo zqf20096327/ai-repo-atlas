@@ -1,6 +1,6 @@
 # mojolearn/mojolearn
 
-⭐ 12 · Mojo · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mojolearn/mojolearn) · [官网](https://mojolearn.org) · 个人维护
+⭐ 12 · Mojo · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mojolearn/mojolearn) · [官网](https://mojolearn.org) · 个人维护
 
 **跨 Apple/NVIDIA/AMD GPU 逐位一致推理与训练的 ML 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mojolearn/mojolearn 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

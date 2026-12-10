@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Beledarian/Beledarians_LM_Studio_Toolbox 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-26", "2026-12-09"]
+    title "Beledarian/Beledarians_LM_Studio_Toolbox 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 128 --> 131
-    line [129, 130, 129, 130]
+    line [129, 130, 129, 130, 130]
 ```
 
-2026-11-10 129 → 2026-12-09 130（+1）
+2026-11-11 129 → 2026-12-10 130（+1）
 
 
 ---

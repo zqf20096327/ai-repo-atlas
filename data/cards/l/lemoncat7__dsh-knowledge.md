@@ -1,6 +1,6 @@
 # lemoncat7/dsh-knowledge
 
-⭐ 31 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lemoncat7/dsh-knowledge) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lemoncat7/dsh-knowledge) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的知识库、笔记与工作日报插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lemoncat7/dsh-knowledge 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 21 --> 32
-    line [22, 24, 25, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 21 --> 33
+    line [22, 24, 25, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-10 22 → 2026-12-09 31（+9）
+2026-11-11 22 → 2026-12-10 32（+10）
 
 
 ---

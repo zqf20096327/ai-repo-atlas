@@ -1,6 +1,6 @@
 # JaJum/agentic-rag-ecommerce
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
 
 **电商智能客服 Agent 原型：工具编排 RAG 问答与轨迹回放**
 
@@ -40,6 +40,18 @@
 > L3:  基于 LangGraph + LangChain 的电商知识库智能客服：把「RAG 问答」升级成「会选工具、会多步查询、可回放轨迹」的 Agent 应用。
 > L15: An Agentic RAG customer-service prototype for e-commerce. A LangGraph state machine routes each question to chit-ch
 > L25: - **三层模型可插拔**：LLM / Embedding / Rerank 各自独立选 provider——LLM 支持任意 OpenAI 兼容接口（DeepSeek / OpenAI / Kimi / 智谱 / Ollama）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JaJum/agentic-rag-ecommerce 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
+```
+
+2026-12-09 4 → 2026-12-10 3（-1）
 
 
 ---

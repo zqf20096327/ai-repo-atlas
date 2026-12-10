@@ -1,6 +1,6 @@
 # amitshekhariitbhu/llm-internals
 
-⭐ 1,788 · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,788 · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向开发者的 LLM 原理博客与视频系列：从分词到注意力到推理优化**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/llm-internals 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 1770 --> 1789
-    line [1771, 1772, 1773, 1774, 1773, 1774, 1775, 1778, 1779, 1781, 1784, 1787, 1788, 1788]
+    title "amitshekhariitbhu/llm-internals 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 1771 --> 1789
+    line [1772, 1773, 1774, 1773, 1774, 1775, 1778, 1779, 1781, 1784, 1787, 1788, 1788]
 ```
 
-2026-11-10 1,771 → 2026-12-09 1,788（+17）
+2026-11-11 1,772 → 2026-12-10 1,788（+16）
 
 
 ---

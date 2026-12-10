@@ -1,6 +1,6 @@
 # lufox-digital/t3x-cowriter
 
-⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
+⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
 
 **为 TYPO3 编辑者提供 CKEditor 内 AI 写作辅助的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/t3x-cowriter 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-09 10（+0）
+2026-12-05 10 → 2026-12-10 10（+0）
 
 
 ---

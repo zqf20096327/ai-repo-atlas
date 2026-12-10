@@ -1,6 +1,6 @@
 # DamaizLabs/lanternist
 
-⭐ 25 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DamaizLabs/lanternist) · [官网](https://www.damaizlabs.com/portfolio/automatizar-videos-con-ia/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DamaizLabs/lanternist) · [官网](https://www.damaizlabs.com/portfolio/automatizar-videos-con-ia/) · 组织维护
 
 **在本地 GPU 上制作无真人出镜 YouTube 视频的生产引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DamaizLabs/lanternist 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 26（+2）
 
 
 ---

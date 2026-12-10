@@ -1,6 +1,6 @@
 # yastman/rag
 
-⭐ 13 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yastman/rag) · [官网](https://github.com/yastman/rag/blob/dev/docs/portfolio/resume-case-study.md) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yastman/rag) · [官网](https://github.com/yastman/rag/blob/dev/docs/portfolio/resume-case-study.md) · 个人维护
 
 **自托管 Telegram 问答助手：私有文档 RAG 与房产搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yastman/rag 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

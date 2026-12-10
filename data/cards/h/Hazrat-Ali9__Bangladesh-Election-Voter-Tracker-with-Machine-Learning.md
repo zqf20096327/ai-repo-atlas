@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning
 
-⭐ 62 · 推送 2026-03-11 · [GitHub](https://github.com/Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning) · 个人维护
+⭐ 64 · 推送 2026-03-11 · [GitHub](https://github.com/Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning) · 个人维护
 
 **分析孟加拉国选民与选举数据的机器学习数据科学项目**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 25 --> 65
-    line [28, 32, 34, 36, 37, 41, 42, 43, 44, 45, 54, 56, 61, 62]
+    title "Hazrat-Ali9/Bangladesh-Election-Voter-Tracker-with-Machine-Learning 星数(近 15 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 25 --> 67
+    line [28, 32, 34, 36, 37, 41, 42, 43, 44, 45, 54, 56, 61, 62, 64]
 ```
 
-2026-11-10 28 → 2026-12-09 62（+34）
+2026-11-11 28 → 2026-12-10 64（+36）
 
 
 ---

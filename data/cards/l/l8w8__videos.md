@@ -40,6 +40,18 @@
 > L5: Reproducible local-AI benchmarks, exact runtime flags, pinned checksums, and raw per-task CSV/JSON datasets backing 
 > L38: |001|2026-11|Local AI - Apple Silicon|512GB Mac Studio M5 Ultra: My 22-Setup Local AI Test Run|Watch (12:24)|`2026/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l8w8/videos 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2ad7a3fbea7a` · [字段定义](../../DATASET.md)*

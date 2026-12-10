@@ -1,6 +1,6 @@
 # Data-Centric-AI-Community/awesome-data-centric-ai
 
-⭐ 361 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai) · 组织维护
+⭐ 362 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai) · 组织维护
 
 **以数据为中心的 AI 资源策展清单：库/教程/课程/基准**
 
@@ -45,12 +45,12 @@ Data-Centric AI Community 维护的 awesome 清单，收录以训练数据（而
 ```mermaid
 xychart-beta
     title "Data-Centric-AI-Community/awesome-data-centric-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 359 --> 362
-    line [360, 361, 361]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 359 --> 363
+    line [360, 361, 362]
 ```
 
-2026-11-10 360 → 2026-12-09 361（+1）
+2026-11-11 360 → 2026-12-10 362（+2）
 
 
 ---

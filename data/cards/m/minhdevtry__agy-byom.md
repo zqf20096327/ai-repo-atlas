@@ -1,6 +1,6 @@
 # minhdevtry/agy-byom
 
-⭐ 145 · Go · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
+⭐ 152 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
 
 **向 Google Antigravity 接入自定义模型密钥的本地网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "minhdevtry/agy-byom 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 0 --> 158
-    line [12, 89, 120, 128, 137, 141, 145]
+    title "minhdevtry/agy-byom 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 166
+    line [12, 89, 120, 128, 137, 141, 145, 152]
 ```
 
-2026-12-02 12 → 2026-12-09 145（+133）
+2026-12-02 12 → 2026-12-10 152（+140）
 
 
 ---

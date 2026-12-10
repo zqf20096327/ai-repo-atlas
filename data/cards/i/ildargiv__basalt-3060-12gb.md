@@ -1,6 +1,6 @@
 # ildargiv/basalt-3060-12gb
 
-⭐ 10 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
+⭐ 16 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
 
 **在单张 RTX 3060 12GB 上本地运行 35B MoE 模型的 Basalt 分支**
 
@@ -45,13 +45,13 @@ Basalt 推理引擎的 MIT 许可分叉，针对单张 RTX 3060 12GB（sm_86）�
 
 ```mermaid
 xychart-beta
-    title "ildargiv/basalt-3060-12gb 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 11
-    line [4, 9, 10]
+    title "ildargiv/basalt-3060-12gb 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 17
+    line [4, 9, 10, 16]
 ```
 
-2026-12-06 4 → 2026-12-09 10（+6）
+2026-12-06 4 → 2026-12-10 16（+12）
 
 
 ---

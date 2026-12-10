@@ -1,6 +1,6 @@
 # shiguanggougouo/Time-image
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
 
 **ComfyUI 的八个实用节点：提示词/尺寸、对齐、缓存、合成等**
 
@@ -46,13 +46,13 @@ Time image 是一组面向 ComfyUI 的八个自定义节点：提示词+参考�
 
 ```mermaid
 xychart-beta
-    title "shiguanggougouo/Time-image 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 17
-    line [3, 4, 7, 10, 11, 12, 13, 14, 16]
+    title "shiguanggougouo/Time-image 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 18
+    line [3, 4, 7, 10, 11, 12, 13, 14, 16, 17]
 ```
 
-2026-11-18 3 → 2026-12-09 16（+13）
+2026-11-18 3 → 2026-12-10 17（+14）
 
 
 ---

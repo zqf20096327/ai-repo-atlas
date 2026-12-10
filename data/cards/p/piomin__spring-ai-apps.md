@@ -1,6 +1,6 @@
 # piomin/spring-ai-apps
 
-⭐ 39 · Java · 推送 2026-11-20 · [GitHub](https://github.com/piomin/spring-ai-apps) · [官网](https://piotrminkowski.com) · 个人维护
+⭐ 39 · Java · 推送 2026-12-09 · [GitHub](https://github.com/piomin/spring-ai-apps) · [官网](https://piotrminkowski.com) · 个人维护
 
 **演示 Spring AI 框架集成的 Spring Boot 示例应用集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "piomin/spring-ai-apps 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-10 39 → 2026-12-09 39（+0）
+2026-11-11 39 → 2026-12-10 39（+0）
 
 
 ---

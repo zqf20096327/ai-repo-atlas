@@ -1,6 +1,6 @@
 # jiayuww/SkillOrchestra
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/jiayuww/SkillOrchestra) · [官网](https://arxiv.org/abs/2602.19672) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/jiayuww/SkillOrchestra) · [官网](https://arxiv.org/abs/2602.19672) · 组织维护
 
 **从执行经验学习技能并按技能路由/编排 agent 的框架**
 
@@ -45,12 +45,12 @@ NeurIPS'26 论文 SkillOrchestra 的官方代码库。框架不端到端学习�
 ```mermaid
 xychart-beta
     title "jiayuww/SkillOrchestra 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 79 --> 84
-    line [80, 82, 83, 83]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 79 --> 85
+    line [80, 82, 83, 84]
 ```
 
-2026-11-10 80 → 2026-12-09 83（+3）
+2026-11-11 80 → 2026-12-10 84（+4）
 
 
 ---

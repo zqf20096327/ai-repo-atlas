@@ -1,6 +1,6 @@
 # cohere-ai/rcp
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cohere-ai/rcp) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cohere-ai/rcp) · 组织维护
 
 **面向科研的 LLM 评判评测指标与流水线：RCP-nDCG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cohere-ai/rcp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-12 14 → 2026-12-09 17（+3）
+2026-11-12 14 → 2026-12-10 18（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # jpmorgan-payments/ai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jpmorgan-payments/ai) · [官网](https://developer.payments.jpmorgan.com/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jpmorgan-payments/ai) · [官网](https://developer.payments.jpmorgan.com/) · 组织维护
 
 **摩根大通支付 API 的 agent 技能与 MCP 文档服务工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jpmorgan-payments/ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

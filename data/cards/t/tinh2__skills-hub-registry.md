@@ -1,6 +1,6 @@
 # tinh2/skills-hub-registry
 
-⭐ 27 · Python · 推送 2026-12-02 · [GitHub](https://github.com/tinh2/skills-hub-registry) · [官网](https://skills-hub.ai) · 组织维护
+⭐ 28 · Python · 推送 2026-12-10 · [GitHub](https://github.com/tinh2/skills-hub-registry) · [官网](https://skills-hub.ai) · 组织维护
 
 **面向 AI 编程工具的社区技能注册表：430 个 SKILL.md 技能分类收录**
 
@@ -44,13 +44,13 @@ skills-hub.ai 的官方技能集合仓库：收录 430 个以 SKILL.md 格式交
 
 ```mermaid
 xychart-beta
-    title "tinh2/skills-hub-registry 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 25, 26, 27]
+    title "tinh2/skills-hub-registry 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 29
+    line [22, 23, 25, 26, 27, 28]
 ```
 
-2026-11-10 22 → 2026-12-09 27（+5）
+2026-11-11 22 → 2026-12-10 28（+6）
 
 
 ---

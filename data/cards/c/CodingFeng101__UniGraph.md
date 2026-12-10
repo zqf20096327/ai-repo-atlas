@@ -1,6 +1,6 @@
 # CodingFeng101/UniGraph
 
-⭐ 53 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/CodingFeng101/UniGraph) · [官网](https://unigraph.codingfgd.asia) · 组织维护 · 中文 README
+⭐ 54 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/CodingFeng101/UniGraph) · [官网](https://unigraph.codingfgd.asia) · 组织维护 · 中文 README
 
 **给企业从领域文档构建可追溯知识图谱与 GraphRAG 问答**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CodingFeng101/UniGraph 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 11 --> 56
-    line [14, 15, 17, 18, 20, 21, 22, 53]
+    title "CodingFeng101/UniGraph 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 58
+    line [14, 15, 17, 18, 20, 21, 22, 53, 54]
 ```
 
-2026-11-10 14 → 2026-12-09 53（+39）
+2026-11-11 14 → 2026-12-10 54（+40）
 
 
 ---

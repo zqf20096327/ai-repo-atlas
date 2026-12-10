@@ -1,6 +1,6 @@
 # Thecsiz/tastemaker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · HTML · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/Thecsiz/tastemaker) · [官网](https://thecsiz.github.io/tastemaker/) · 个人维护
 
 **给 Claude Code/Codex 用的设计评审 skill：批判工艺与品味**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Thecsiz/tastemaker 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-11-22"]
+    x-axis ["2026-10-30", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-11-22 10（+0）
+2026-10-30 10 → 2026-12-10 10（+0）
 
 
 ---

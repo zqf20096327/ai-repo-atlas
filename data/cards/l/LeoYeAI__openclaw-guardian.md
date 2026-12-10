@@ -1,6 +1,6 @@
 # LeoYeAI/openclaw-guardian
 
-⭐ 570 · Shell · MIT · 推送 2026-07-14 · [GitHub](https://github.com/LeoYeAI/openclaw-guardian) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 571 · Shell · MIT · 推送 2026-07-14 · [GitHub](https://github.com/LeoYeAI/openclaw-guardian) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
 **OpenClaw Gateway 的看护脚本：监控健康并自愈回滚**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LeoYeAI/openclaw-guardian 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10"]
     y-axis "stars" 568 --> 572
-    line [570, 571, 570, 569, 570, 570]
+    line [570, 571, 570, 569, 570, 571]
 ```
 
-2026-11-10 570 → 2026-12-09 570（+0）
+2026-11-11 570 → 2026-12-10 571（+1）
 
 
 ---

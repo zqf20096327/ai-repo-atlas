@@ -1,6 +1,6 @@
 # andrewtab4-commits/LSLM
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/andrewtab4-commits/LSLM) · [官网](https://huggingface.co/NoMusic/LSLM-1) · 个人维护
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/andrewtab4-commits/LSLM) · [官网](https://huggingface.co/NoMusic/LSLM-1) · 个人维护
 
 **本地运行的小型语言模型应用：从可换知识包检索事实并引用出处作答**
 
@@ -46,12 +46,12 @@ LSLM 是一个本地运行的问答应用：小模型只负责理解问题、推
 ```mermaid
 xychart-beta
     title "andrewtab4-commits/LSLM 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 4 --> 24
     line [5, 7, 23, 23]
 ```
 
-2026-12-05 5 → 2026-12-09 23（+18）
+2026-12-05 5 → 2026-12-10 23（+18）
 
 
 ---

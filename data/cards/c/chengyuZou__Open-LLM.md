@@ -1,6 +1,6 @@
 # chengyuZou/Open-LLM
 
-⭐ 103 · 推送 2026-03-18 · [GitHub](https://github.com/chengyuZou/Open-LLM) · 个人维护 · 中文 README
+⭐ 104 · 推送 2026-03-18 · [GitHub](https://github.com/chengyuZou/Open-LLM) · 个人维护 · 中文 README
 
 **LLM/Agent/RAG 学习与开源项目中文导航清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chengyuZou/Open-LLM 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104]
 ```
 
-2026-11-10 102 → 2026-12-09 103（+1）
+2026-11-11 102 → 2026-12-10 104（+2）
 
 
 ---

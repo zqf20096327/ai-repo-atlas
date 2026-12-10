@@ -1,6 +1,6 @@
 # hyunsooseol/snowCluster
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/hyunsooseol/snowCluster) · [官网](http://www.sthda.com/english/wiki/factoextra-r-package-easy-multivariate-data-analyses-and-elegant-visualization) · 组织维护
+⭐ 10 · R · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/hyunsooseol/snowCluster) · [官网](http://www.sthda.com/english/wiki/factoextra-r-package-easy-multivariate-data-analyses-and-elegant-visualization) · 组织维护
 
 **面向 jamovi 用户的聚类与多元统计分析模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyunsooseol/snowCluster 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

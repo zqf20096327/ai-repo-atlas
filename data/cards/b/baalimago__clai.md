@@ -1,6 +1,6 @@
 # baalimago/clai
 
-⭐ 154 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/baalimago/clai) · 个人维护
+⭐ 154 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/baalimago/clai) · 个人维护
 
 **终端用户的命令行 AI 代理工具，接入多模型**
 
@@ -44,13 +44,13 @@ clai 是一个 unix 风格的命令行 agentic harness：通过 curl 脚本、go
 
 ```mermaid
 xychart-beta
-    title "baalimago/clai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "baalimago/clai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 152 --> 155
-    line [153, 154]
+    line [153, 154, 154]
 ```
 
-2026-11-10 153 → 2026-12-09 154（+1）
+2026-11-11 153 → 2026-12-10 154（+1）
 
 
 ---

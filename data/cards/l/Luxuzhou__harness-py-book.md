@@ -1,6 +1,6 @@
 # Luxuzhou/harness-py-book
 
-⭐ 23 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Luxuzhou/harness-py-book) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Luxuzhou/harness-py-book) · 个人维护 · 中文 README
 
 **AI Agent 可靠性工程书籍的配套代码仓库（12 章双层实现）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Luxuzhou/harness-py-book 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-10 21 → 2026-12-09 23（+2）
+2026-11-11 21 → 2026-12-10 24（+3）
 
 
 ---

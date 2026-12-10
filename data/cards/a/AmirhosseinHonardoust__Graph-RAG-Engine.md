@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Graph-RAG-Engine
 
-⭐ 27 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/AmirhosseinHonardoust/Graph-RAG-Engine) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/AmirhosseinHonardoust/Graph-RAG-Engine) · 个人维护
 
 **可解释的图+向量混合检索 RAG 系统：答案带引用与推理路径**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Graph-RAG-Engine 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-11-10 27 → 2026-12-09 27（+0）
+2026-11-11 27 → 2026-12-10 26（-1）
 
 
 ---

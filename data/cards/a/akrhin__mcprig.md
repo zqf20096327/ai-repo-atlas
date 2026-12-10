@@ -1,6 +1,6 @@
 # akrhin/mcprig
 
-⭐ 6 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/akrhin/mcprig) · [官网](https://akrhin.github.io/mcprig/) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/akrhin/mcprig) · [官网](https://akrhin.github.io/mcprig/) · 个人维护
 
 **自托管 MCP 网关：单 Go 二进制把多 MCP 服务器收敛为十个元工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "akrhin/mcprig 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-04 6 → 2026-12-09 6（+0）
+2026-12-04 6 → 2026-12-10 6（+0）
 
 
 ---

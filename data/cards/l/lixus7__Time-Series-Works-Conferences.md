@@ -1,6 +1,6 @@
 # lixus7/Time-Series-Works-Conferences
 
-⭐ 1,033 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
+⭐ 1,033 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
 
 **面向时序研究者的 CS 顶会论文分类清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lixus7/Time-Series-Works-Conferences 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10"]
     y-axis "stars" 1031 --> 1048
     line [1044, 1045, 1044, 1045, 1047, 1032, 1033, 1033]
 ```
 
-2026-11-10 1,044 → 2026-12-09 1,033（-11）
+2026-11-11 1,044 → 2026-12-10 1,033（-11）
 
 
 ---

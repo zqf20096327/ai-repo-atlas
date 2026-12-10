@@ -45,12 +45,12 @@ ESANN 论文配套仓库：提供基于 AUTSL 数据集构建的大规模手部�
 ```mermaid
 xychart-beta
     title "AlvaroCavalcante/hand-face-detector 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

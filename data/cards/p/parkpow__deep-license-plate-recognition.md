@@ -45,13 +45,13 @@ ParkPow/Plate Recognizer 官方维护的示例与工具仓库：围绕 Snapshot�
 
 ```mermaid
 xychart-beta
-    title "parkpow/deep-license-plate-recognition 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-09"]
+    title "parkpow/deep-license-plate-recognition 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10"]
     y-axis "stars" 670 --> 674
-    line [672, 671, 672, 673]
+    line [672, 671, 672, 673, 673]
 ```
 
-2026-11-10 672 → 2026-12-09 673（+1）
+2026-11-11 672 → 2026-12-10 673（+1）
 
 
 ---

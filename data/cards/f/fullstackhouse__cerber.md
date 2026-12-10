@@ -1,6 +1,6 @@
 # fullstackhouse/cerber
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fullstackhouse/cerber) · [官网](https://fullstack.house/blog/cerber) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/fullstackhouse/cerber) · [官网](https://fullstack.house/blog/cerber) · 组织维护
 
 **本地优先的 AI 代码评审驾驶舱：Claude 起草，人来决定发送**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fullstackhouse/cerber 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-10 14 → 2026-12-09 13（-1）
+2026-11-11 14 → 2026-12-10 13（-1）
 
 
 ---

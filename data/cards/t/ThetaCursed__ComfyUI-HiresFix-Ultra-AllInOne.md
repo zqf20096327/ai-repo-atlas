@@ -1,6 +1,6 @@
 # ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne
 
-⭐ 29 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne) · 个人维护
 
 **ComfyUI 高清修复一体化节点：放大+采样+色彩校正合一**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 28 --> 31
-    line [30, 29, 29]
+    line [30, 29, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 29（-1）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

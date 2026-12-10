@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Anonymizer
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA-NeMo/Anonymizer) · [官网](https://nvidia-nemo.github.io/Anonymizer/latest/) · 组织维护
+⭐ 144 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA-NeMo/Anonymizer) · [官网](https://nvidia-nemo.github.io/Anonymizer/latest/) · 组织维护
 
 **文本 PII 匿名化工具库：检测并用 LLM 改写敏感信息**
 
@@ -46,12 +46,12 @@ NeMo Framework 下的 Python 库与 CLI，用 GLiNER-PII 本地端点检测实�
 ```mermaid
 xychart-beta
     title "NVIDIA-NeMo/Anonymizer 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 136 --> 144
-    line [137, 138, 139, 140, 141, 142, 143, 143]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 136 --> 145
+    line [137, 138, 139, 140, 141, 142, 143, 144]
 ```
 
-2026-11-10 137 → 2026-12-09 143（+6）
+2026-11-11 137 → 2026-12-10 144（+7）
 
 
 ---

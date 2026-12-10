@@ -1,6 +1,6 @@
 # VSC-NeuroPilot/neuropilot
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VSC-NeuroPilot/neuropilot) · [官网](https://vsc-neuropilot.github.io/neuropilot/) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VSC-NeuroPilot/neuropilot) · [官网](https://vsc-neuropilot.github.io/neuropilot/) · 组织维护
 
 **通过 Neuro API 控制 VS Code 的扩展**
 
@@ -42,12 +42,12 @@ VS Code 扩展 NeuroPilot 的主仓库，允许通过 Neuro API 对 VS Code 进�
 ```mermaid
 xychart-beta
     title "VSC-NeuroPilot/neuropilot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-10 42 → 2026-12-09 43（+1）
+2026-11-11 42 → 2026-12-10 44（+2）
 
 
 ---

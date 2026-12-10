@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qianlima-lab/awesome-lifelong-llm-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 338 --> 340
     line [339, 339]
 ```
 
-2026-11-10 339 → 2026-12-09 339（+0）
+2026-11-11 339 → 2026-12-10 339（+0）
 
 
 ---

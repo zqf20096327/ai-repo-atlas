@@ -46,12 +46,12 @@ IJCAI 2026 综述论文《deep learning and foundation models for weather predic
 ```mermaid
 xychart-beta
     title "JimengShi/DL-Foundation-Models-Weather 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
     y-axis "stars" 90 --> 93
     line [91, 92, 92]
 ```
 
-2026-11-10 91 → 2026-12-09 92（+1）
+2026-11-11 91 → 2026-12-10 92（+1）
 
 
 ---

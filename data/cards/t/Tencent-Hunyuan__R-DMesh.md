@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/R-DMesh
 
-⭐ 66 · Python · 推送 2026-08-11 · [GitHub](https://github.com/Tencent-Hunyuan/R-DMesh) · [官网](https://r-dmesh.github.io/) · 组织维护 · 中文 README
+⭐ 65 · Python · 推送 2026-08-11 · [GitHub](https://github.com/Tencent-Hunyuan/R-DMesh) · [官网](https://r-dmesh.github.io/) · 组织维护 · 中文 README
 
 **视频驱动的 4D 网格动画生成框架（SIGGRAPH 2026 论文官方代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/R-DMesh 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
     y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    line [65, 66, 65]
 ```
 
-2026-11-10 65 → 2026-12-09 66（+1）
+2026-11-11 65 → 2026-12-10 65（+0）
 
 
 ---

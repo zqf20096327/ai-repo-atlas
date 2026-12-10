@@ -1,6 +1,6 @@
 # RunWield/mnemoteca
 
-⭐ 32 · Go · MIT · 推送 2026-10-21 · [GitHub](https://github.com/RunWield/mnemoteca) · 个人维护
+⭐ 34 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RunWield/mnemoteca) · 个人维护
 
 **本地优先的 agent 记忆存储检索 CLI，混合搜索无云端依赖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RunWield/mnemoteca 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 34]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 34（+3）
 
 
 ---

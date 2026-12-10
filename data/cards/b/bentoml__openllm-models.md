@@ -1,6 +1,6 @@
 # bentoml/openllm-models
 
-⭐ 68 · Python · 推送 2026-07-14 · [GitHub](https://github.com/bentoml/openllm-models) · 组织维护
+⭐ 68 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/openllm-models) · 组织维护
 
 **openllm 默认模型仓库：提供可运行模型定义集合**
 
@@ -45,12 +45,12 @@ BentoML 维护的 openllm 默认模型仓库，main 分支随 openllm 默认内�
 ```mermaid
 xychart-beta
     title "bentoml/openllm-models 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 67 --> 70
     line [69, 68, 68]
 ```
 
-2026-11-10 69 → 2026-12-09 68（-1）
+2026-11-11 69 → 2026-12-10 68（-1）
 
 
 ---

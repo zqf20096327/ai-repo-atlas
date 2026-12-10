@@ -1,6 +1,6 @@
 # however-yir/knowledgeops-agent
 
-⭐ 167 · Java · MIT · 推送 2026-09-21 · [GitHub](https://github.com/however-yir/knowledgeops-agent) · [官网](https://github.com/however-yir/knowledgeops-agent/tree/main/docs) · 个人维护 · 中文 README
+⭐ 168 · Java · MIT · 推送 2026-09-21 · [GitHub](https://github.com/however-yir/knowledgeops-agent) · [官网](https://github.com/however-yir/knowledgeops-agent/tree/main/docs) · 个人维护 · 中文 README
 
 **企业 Spring AI RAG 平台原型：多 Agent、混合检索、租户隔离与可观测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "however-yir/knowledgeops-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 165 --> 168
-    line [166, 167, 167]
+    title "however-yir/knowledgeops-agent 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 166 --> 169
+    line [167, 168]
 ```
 
-2026-11-10 166 → 2026-12-09 167（+1）
+2026-11-11 167 → 2026-12-10 168（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Miguelgbastos/Kommo-MCP
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Miguelgbastos/Kommo-MCP) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Miguelgbastos/Kommo-MCP) · 个人维护
 
 **将 Cursor、Claude 等 MCP 客户端接入 Kommo CRM 的服务器**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 MCP (Model Context Protocol) 服务器，通过 23 个 tool
 ```mermaid
 xychart-beta
     title "Miguelgbastos/Kommo-MCP 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 16（+0）
 
 
 ---

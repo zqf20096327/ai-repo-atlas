@@ -1,6 +1,6 @@
 # gaopengbin/openlayers-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gaopengbin/openlayers-mcp) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gaopengbin/openlayers-mcp) · 个人维护 · 中文 README
 
 **通过 MCP 让 AI Agent 用自然语言控制 OpenLayers 地图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gaopengbin/openlayers-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # usehelix/helix
 
-⭐ 817 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/usehelix/helix) · [官网](https://tryhelix.dev/) · 个人维护
+⭐ 816 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/usehelix/helix) · [官网](https://tryhelix.dev/) · 个人维护
 
 **自主 agent 的自愈运行时：支付/API 调用失败自动诊断修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "usehelix/helix 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 816 --> 818
-    line [817, 817]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 815 --> 818
+    line [817, 816]
 ```
 
-2026-11-10 817 → 2026-12-09 817（+0）
+2026-11-11 817 → 2026-12-10 816（-1）
 
 
 ---

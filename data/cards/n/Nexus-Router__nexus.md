@@ -1,6 +1,6 @@
 # Nexus-Router/nexus
 
-⭐ 441 · Rust · MPL-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/Nexus-Router/nexus) · [官网](https://nexusrouter.com) · 组织维护
+⭐ 440 · Rust · MPL-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/Nexus-Router/nexus) · [官网](https://nexusrouter.com) · 组织维护
 
 **统一接入层：聚合 MCP 服务器与多家 LLM 供应商并治理 AI 调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nexus-Router/nexus 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 437 --> 443
-    line [438, 439, 440, 441, 442, 441, 441]
+    title "Nexus-Router/nexus 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 438 --> 443
+    line [439, 440, 441, 442, 441, 440]
 ```
 
-2026-11-10 438 → 2026-12-09 441（+3）
+2026-11-11 439 → 2026-12-10 440（+1）
 
 
 ---

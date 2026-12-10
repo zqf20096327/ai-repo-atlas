@@ -1,6 +1,6 @@
 # wolfinch/wolfinch
 
-⭐ 271 · Python · GPL-3.0 · 推送 2026-05-04 · [GitHub](https://github.com/wolfinch/wolfinch) · [官网](https://www.wolfinch.com) · 个人维护
+⭐ 270 · Python · GPL-3.0 · 推送 2026-05-04 · [GitHub](https://github.com/wolfinch/wolfinch) · [官网](https://www.wolfinch.com) · 个人维护
 
 **Python 算法交易机器人：支持股票与加密货币交易所**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wolfinch/wolfinch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 269 --> 272
-    line [271, 270, 271, 271]
+    line [271, 270, 271, 270]
 ```
 
-2026-11-10 271 → 2026-12-09 271（+0）
+2026-11-11 271 → 2026-12-10 270（-1）
 
 
 ---

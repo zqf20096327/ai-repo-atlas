@@ -1,6 +1,6 @@
 # HuyLe82US/awesome-seedance-prompts
 
-⭐ 74 · MIT · 推送 2026-02-26 · [GitHub](https://github.com/HuyLe82US/awesome-seedance-prompts) · 个人维护 · 中文 README
+⭐ 75 · MIT · 推送 2026-02-26 · [GitHub](https://github.com/HuyLe82US/awesome-seedance-prompts) · 个人维护 · 中文 README
 
 **Seedance 2.0 AI 视频生成提示词策展库，含效果片段与来源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HuyLe82US/awesome-seedance-prompts 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 70 --> 75
-    line [71, 72, 73, 74, 74]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 70 --> 76
+    line [71, 72, 73, 74, 75]
 ```
 
-2026-11-10 71 → 2026-12-09 74（+3）
+2026-11-11 71 → 2026-12-10 75（+4）
 
 
 ---

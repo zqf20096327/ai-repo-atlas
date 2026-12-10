@@ -1,6 +1,6 @@
 # Agent-Field/reels-af
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-06-05 · [GitHub](https://github.com/Agent-Field/reels-af) · 组织维护
+⭐ 132 · Python · Apache-2.0 · 推送 2026-06-05 · [GitHub](https://github.com/Agent-Field/reels-af) · 组织维护
 
 **面向内容创作者的 AI 多智能体短视频生成器：URL/主题→竖版 reel**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agent-Field/reels-af 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 123 --> 132
-    line [124, 125, 127, 128, 129, 131]
+    title "Agent-Field/reels-af 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 123 --> 133
+    line [124, 125, 127, 128, 129, 131, 132]
 ```
 
-2026-11-10 124 → 2026-12-09 131（+7）
+2026-11-11 124 → 2026-12-10 132（+8）
 
 
 ---

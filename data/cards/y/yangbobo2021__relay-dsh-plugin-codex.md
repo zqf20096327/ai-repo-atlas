@@ -1,6 +1,6 @@
 # yangbobo2021/relay-dsh-plugin-codex
 
-⭐ 23 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/yangbobo2021/relay-dsh-plugin-codex) · [官网](https://www.npmjs.com/package/relay-dsh-plugin-codex) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/yangbobo2021/relay-dsh-plugin-codex) · [官网](https://www.npmjs.com/package/relay-dsh-plugin-codex) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 接入 Codex 对话后端的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yangbobo2021/relay-dsh-plugin-codex 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-10 22 → 2026-12-09 23（+1）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

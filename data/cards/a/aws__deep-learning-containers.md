@@ -1,6 +1,6 @@
 # aws/deep-learning-containers
 
-⭐ 1,213 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
+⭐ 1,213 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
 
 **为在 AWS 上运行 AI/ML 工作负载提供预构建 Docker 镜像**
 
@@ -45,12 +45,12 @@ AWS Deep Learning Containers（DLCs）是针对 AWS 平台预构建的 Docker �
 ```mermaid
 xychart-beta
     title "aws/deep-learning-containers 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10"]
     y-axis "stars" 1200 --> 1214
     line [1201, 1202, 1201, 1202, 1203, 1210, 1211, 1212, 1211, 1210, 1212, 1213, 1213]
 ```
 
-2026-11-10 1,201 → 2026-12-09 1,213（+12）
+2026-11-11 1,201 → 2026-12-10 1,213（+12）
 
 
 ---

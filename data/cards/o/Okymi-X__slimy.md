@@ -42,6 +42,18 @@
 > L38: - Brain: 9 providers (Groq, OpenAI, Anthropic, DeepSeek, OpenRouter, xAI, Amazon Bedrock, Ollama, and a custom Open
 > L96: 3. Right click the slime and open the Brain panel. Pick a provider and paste an API key. Groq is the default; Ollam
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Okymi-X/slimy 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fed96f43a806` · [字段定义](../../DATASET.md)*

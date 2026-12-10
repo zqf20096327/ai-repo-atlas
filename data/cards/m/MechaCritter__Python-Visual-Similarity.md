@@ -1,6 +1,6 @@
 # MechaCritter/Python-Visual-Similarity
 
-⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MechaCritter/Python-Visual-Similarity) · [官网](https://mechacritter.github.io/Python-Visual-Similarity/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MechaCritter/Python-Visual-Similarity) · [官网](https://mechacritter.github.io/Python-Visual-Similarity/) · 个人维护
 
 **面向图像检索与聚类的图像相似度计算库（传统+深度方法）**
 
@@ -46,12 +46,12 @@ pyvisim 是一个计算机视觉库，提供从 PSNR、SSIM、Fisher Vectors、V
 ```mermaid
 xychart-beta
     title "MechaCritter/Python-Visual-Similarity 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hajimides/SD-Anima-Prompt-Studio
 
-⭐ 121 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/Hajimides/SD-Anima-Prompt-Studio) · [官网](https://hajimides.github.io/SD-Anima-Prompt-Studio/) · 个人维护 · 中文 README
+⭐ 120 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/Hajimides/SD-Anima-Prompt-Studio) · [官网](https://hajimides.github.io/SD-Anima-Prompt-Studio/) · 个人维护 · 中文 README
 
 **Stable Diffusion / Anima 提示词构建器：浏览器内直接使用的纯前端工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hajimides/SD-Anima-Prompt-Studio 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-12-10"]
     y-axis "stars" 117 --> 122
-    line [118, 119, 121, 121]
+    line [118, 119, 121, 120]
 ```
 
-2026-11-10 118 → 2026-12-09 121（+3）
+2026-11-11 118 → 2026-12-10 120（+2）
 
 
 ---

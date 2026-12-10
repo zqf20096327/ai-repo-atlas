@@ -1,6 +1,6 @@
 # marimo-team/modernaicourse
 
-⭐ 124 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/modernaicourse) · [官网](https://modernaicourse.org) · 组织维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/modernaicourse) · [官网](https://modernaicourse.org) · 组织维护
 
 **CMU 现代 AI 导论课程配套 notebook 仓库：从零训练 LLM**
 
@@ -44,12 +44,12 @@ CMU 教授 Zico Kolter 的 Intro to Modern AI 课程配套仓库，面向无机�
 ```mermaid
 xychart-beta
     title "marimo-team/modernaicourse 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 117 --> 125
-    line [118, 119, 120, 123, 124, 124]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 117 --> 126
+    line [118, 119, 120, 123, 124, 125]
 ```
 
-2026-11-10 118 → 2026-12-09 124（+6）
+2026-11-11 118 → 2026-12-10 125（+7）
 
 
 ---

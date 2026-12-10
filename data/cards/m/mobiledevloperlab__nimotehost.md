@@ -41,6 +41,18 @@ NimoteHost 是 NimoteCode 的主机端配套程序，以独立 Go CLI 和 Fyne �
 > L25: providing the task, terminal and coding agent backend for its Host workspace. It is
 > L76: task processes. Install and configure SSH and Agent CLIs such as Codex, Claude Code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mobiledevloperlab/nimotehost 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9e18f51cb47a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Dewaldnel11/LightLX
 
-⭐ 18 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/Dewaldnel11/LightLX) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/Dewaldnel11/LightLX) · 个人维护
 
 **Apple Silicon 上从磁盘流式运行超出内存的模型的 MLX 运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dewaldnel11/LightLX 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 17（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ofermend/hands-on-rag
 
-⭐ 55 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/ofermend/hands-on-rag) · 个人维护
+⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/ofermend/hands-on-rag) · 个人维护
 
 **O'Reilly RAG 书籍配套代码仓库：35 个可运行笔记本**
 
@@ -45,13 +45,13 @@ O'Reilly 书籍 Hands-On RAG for Production 的官方代码仓库，含 35 个 J
 
 ```mermaid
 xychart-beta
-    title "ofermend/hands-on-rag 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 48 --> 56
-    line [49, 50, 51, 52, 53, 54, 55, 55]
+    title "ofermend/hands-on-rag 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 49 --> 57
+    line [50, 51, 52, 53, 54, 55, 56]
 ```
 
-2026-11-10 49 → 2026-12-09 55（+6）
+2026-11-11 50 → 2026-12-10 56（+6）
 
 
 ---

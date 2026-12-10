@@ -45,13 +45,13 @@ Manifest V3 浏览器扩展，嵌入 overleaf.com 编辑器：Citations 标签�
 
 ```mermaid
 xychart-beta
-    title "Demfier/openleaf 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Demfier/openleaf 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 128 --> 131
-    line [129, 130]
+    line [129, 130, 130]
 ```
 
-2026-11-10 129 → 2026-12-09 130（+1）
+2026-11-11 129 → 2026-12-10 130（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Living Brain 是一个面向 AI 工具的互操作持久记忆层：用户创建
 
 ```mermaid
 xychart-beta
-    title "ChatAndBuild/livingbrain 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    title "ChatAndBuild/livingbrain 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 5 --> 9
-    line [6, 7, 8]
+    line [6, 7, 8, 8]
 ```
 
-2026-11-10 6 → 2026-12-09 8（+2）
+2026-11-11 6 → 2026-12-10 8（+2）
 
 
 ---

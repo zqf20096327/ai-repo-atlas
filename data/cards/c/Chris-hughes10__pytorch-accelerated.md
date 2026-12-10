@@ -1,6 +1,6 @@
 # Chris-hughes10/pytorch-accelerated
 
-⭐ 193 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/Chris-hughes10/pytorch-accelerated) · 个人维护
+⭐ 191 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/Chris-hughes10/pytorch-accelerated) · 个人维护
 
 **轻量 PyTorch 训练循环库：免写样板代码，多硬件无需改代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Chris-hughes10/pytorch-accelerated 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 192 --> 194
-    line [193, 193]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 190 --> 194
+    line [193, 191]
 ```
 
-2026-11-10 193 → 2026-12-09 193（+0）
+2026-11-11 193 → 2026-12-10 191（-2）
 
 
 ---

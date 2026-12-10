@@ -1,6 +1,6 @@
 # blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide
 
-⭐ 37 · 推送 2026-12-02 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 43 · 推送 2026-12-02 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向全球团队：用 USDT 充值的虚拟卡支付 AWS 与 AI API 账单的指南**
 
@@ -45,13 +45,13 @@ CoreGold 的使用指南类文档：背景为 OpenAI 与 AWS 扩大合作，内�
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 18 --> 38
-    line [19, 28, 37]
+    title "blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 45
+    line [19, 28, 37, 43]
 ```
 
-2026-12-04 19 → 2026-12-09 37（+18）
+2026-12-04 19 → 2026-12-10 43（+24）
 
 
 ---

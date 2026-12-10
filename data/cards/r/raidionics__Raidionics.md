@@ -1,6 +1,6 @@
 # raidionics/Raidionics
 
-⭐ 48 · Python · BSD-2-Clause · 推送 2026-01-15 · [GitHub](https://github.com/raidionics/Raidionics) · [官网](https://raidionics.github.io/) · 组织维护
+⭐ 48 · Python · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/raidionics/Raidionics) · [官网](https://raidionics.github.io/) · 组织维护
 
 **脑肿瘤 MRI 自动分割与标准化报告的软件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raidionics/Raidionics 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-10 48 → 2026-12-09 48（+0）
+2026-11-11 48 → 2026-12-10 48（+0）
 
 
 ---

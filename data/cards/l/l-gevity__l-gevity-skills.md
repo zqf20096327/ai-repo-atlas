@@ -1,6 +1,6 @@
 # l-gevity/l-gevity-skills
 
-⭐ 93 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/l-gevity/l-gevity-skills) · [官网](https://l-gevity.nl) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/l-gevity/l-gevity-skills) · [官网](https://l-gevity.nl) · 个人维护
 
 **给编码 agent 用的软件工程技能库：自编排多 agent 完成目标**
 
@@ -46,12 +46,12 @@ ALCHEMY 是一套 25 个可组合技能的软件工程方法库，安装到 Clau
 ```mermaid
 xychart-beta
     title "l-gevity/l-gevity-skills 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 80 --> 94
-    line [81, 88, 89, 90, 92, 93, 93]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 80 --> 95
+    line [81, 88, 89, 90, 92, 93, 94]
 ```
 
-2026-11-10 81 → 2026-12-09 93（+12）
+2026-11-11 81 → 2026-12-10 94（+13）
 
 
 ---

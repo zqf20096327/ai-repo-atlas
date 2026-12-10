@@ -1,6 +1,6 @@
 # hotosm/fAIr
 
-⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hotosm/fAIr) · [官网](https://hotosm.github.io/fAIr/) · 组织维护
+⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/hotosm/fAIr) · [官网](https://hotosm.github.io/fAIr/) · 组织维护
 
 **人道主义制图者运行并微调地理 AI 模型的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hotosm/fAIr 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 161 --> 164
     line [162, 163, 163]
 ```
 
-2026-11-10 162 → 2026-12-09 163（+1）
+2026-11-11 162 → 2026-12-10 163（+1）
 
 
 ---

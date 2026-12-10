@@ -1,6 +1,6 @@
 # AsfandyarKhan72/PINNStudio
 
-⭐ 52 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AsfandyarKhan72/PINNStudio) · [官网](https://asfandyarkhan72.github.io/PINNStudio/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AsfandyarKhan72/PINNStudio) · [官网](https://asfandyarkhan72.github.io/PINNStudio/) · 个人维护
 
 **PINN 图形化桌面平台：无需写脚本配置训练物理信息神经网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AsfandyarKhan72/PINNStudio 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-10"]
     y-axis "stars" 17 --> 55
     line [20, 31, 35, 37, 40, 48, 51, 52, 52]
 ```
 
-2026-11-10 20 → 2026-12-09 52（+32）
+2026-11-11 20 → 2026-12-10 52（+32）
 
 
 ---

@@ -1,6 +1,6 @@
 # yueliu1999/FlipAttack
 
-⭐ 183 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/yueliu1999/FlipAttack) · 组织维护
+⭐ 184 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/yueliu1999/FlipAttack) · 组织维护
 
 **ICML 2025 论文官方代码：通过文本翻转对黑盒 LLM 实施越狱攻击**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yueliu1999/FlipAttack 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 181 --> 184
-    line [182, 183, 183]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 181 --> 185
+    line [182, 183, 184]
 ```
 
-2026-11-10 182 → 2026-12-09 183（+1）
+2026-11-11 182 → 2026-12-10 184（+2）
 
 
 ---

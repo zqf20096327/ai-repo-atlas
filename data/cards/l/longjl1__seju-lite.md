@@ -46,12 +46,12 @@ seju-lite 是一个 Python 3.11+ 的轻量级多 agent 运行时，以 seju.neo 
 ```mermaid
 xychart-beta
     title "longjl1/seju-lite 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

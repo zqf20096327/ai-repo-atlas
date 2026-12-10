@@ -1,6 +1,6 @@
 # oso95/domain-suite-mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-03-12 · [GitHub](https://github.com/oso95/domain-suite-mcp) · [官网](https://www.npmjs.com/package/domain-suite-mcp) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-03-12 · [GitHub](https://github.com/oso95/domain-suite-mcp) · [官网](https://www.npmjs.com/package/domain-suite-mcp) · 个人维护
 
 **让 AI agent 自主管理域名与 DNS 的 MCP 服务器**
 
@@ -45,12 +45,12 @@ TypeScript 编写的开源 MCP 服务器，作为统一抽象层对接 Porkbun�
 ```mermaid
 xychart-beta
     title "oso95/domain-suite-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

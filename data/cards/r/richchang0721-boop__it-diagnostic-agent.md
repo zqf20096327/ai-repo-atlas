@@ -1,6 +1,6 @@
 # richchang0721-boop/it-diagnostic-agent
 
-⭐ 29 · HTML · MIT · 推送 2026-08-01 · [GitHub](https://github.com/richchang0721-boop/it-diagnostic-agent) · 个人维护 · 中文 README
+⭐ 30 · HTML · MIT · 推送 2026-08-01 · [GitHub](https://github.com/richchang0721-boop/it-diagnostic-agent) · 个人维护 · 中文 README
 
 **给 IT 支持团队的互动式故障排除 Runbook，可接入 AI 診斷**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "richchang0721-boop/it-diagnostic-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

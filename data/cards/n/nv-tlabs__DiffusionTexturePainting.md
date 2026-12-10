@@ -46,12 +46,12 @@ NVIDIA Research 的研究代码（SIGGRAPH 2024）：基于 2D 生成扩散模�
 ```mermaid
 xychart-beta
     title "nv-tlabs/DiffusionTexturePainting 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 125 --> 128
     line [126, 127, 127]
 ```
 
-2026-11-10 126 → 2026-12-09 127（+1）
+2026-11-11 126 → 2026-12-10 127（+1）
 
 
 ---

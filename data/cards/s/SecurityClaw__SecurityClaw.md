@@ -1,6 +1,6 @@
 # SecurityClaw/SecurityClaw
 
-⭐ 281 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/SecurityClaw/SecurityClaw) · 组织维护
+⭐ 280 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/SecurityClaw/SecurityClaw) · 组织维护
 
 **自主 SOC Agent：监控 OpenSearch/ES 日志并用 LLM 验证异常**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SecurityClaw/SecurityClaw 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-03", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-03", "2026-12-04", "2026-12-10"]
     y-axis "stars" 278 --> 282
-    line [280, 279, 280, 281, 281]
+    line [280, 279, 280, 281, 280]
 ```
 
-2026-11-10 280 → 2026-12-09 281（+1）
+2026-11-11 280 → 2026-12-10 280（+0）
 
 
 ---

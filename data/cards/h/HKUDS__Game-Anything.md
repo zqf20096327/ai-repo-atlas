@@ -1,6 +1,6 @@
 # HKUDS/Game-Anything
 
-⭐ 2,593 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 5,008 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
 **把学习目标变成浏览器游戏的 AI 编码工具 harness**
 
@@ -45,13 +45,13 @@ Game-Anything 是面向 AI 编码助手（Codex、Claude Code 等）的游戏生
 
 ```mermaid
 xychart-beta
-    title "HKUDS/Game-Anything 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 334 --> 2798
-    line [539, 2593]
+    title "HKUDS/Game-Anything 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 93 --> 5454
+    line [539, 2593, 5008]
 ```
 
-2026-12-07 539 → 2026-12-09 2,593（+2,054）
+2026-12-07 539 → 2026-12-10 5,008（+4,469）
 
 
 ---

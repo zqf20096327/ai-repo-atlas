@@ -1,6 +1,6 @@
 # GramosoftAI/GcrawlAI
 
-⭐ 60 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/GramosoftAI/GcrawlAI) · [官网](https://gcrawlai.com) · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GramosoftAI/GcrawlAI) · [官网](https://gcrawlai.com) · 组织维护
 
 **把任意网站抓取为 LLM 可用 Markdown/JSON 的爬虫引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GramosoftAI/GcrawlAI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-10 60 → 2026-12-09 60（+0）
+2026-11-11 60 → 2026-12-10 60（+0）
 
 
 ---

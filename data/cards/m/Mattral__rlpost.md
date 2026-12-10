@@ -1,6 +1,6 @@
 # Mattral/rlpost
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
 
 **LLM 后训练代码集：SFT、奖励模型、PPO、DPO 的训练实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/rlpost 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-07", "2026-12-10"]
     y-axis "stars" 25 --> 29
-    line [28, 26, 27, 27]
+    line [28, 26, 27, 28]
 ```
 
-2026-11-10 28 → 2026-12-09 27（-1）
+2026-11-11 28 → 2026-12-10 28（+0）
 
 
 ---

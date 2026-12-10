@@ -1,6 +1,6 @@
 # ArkanDash/Advanced-RVC-Inference
 
-⭐ 91 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ArkanDash/Advanced-RVC-Inference) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ArkanDash/Advanced-RVC-Inference) · 个人维护
 
 **面向开发者的 RVC 语音转换推理 Web UI 与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArkanDash/Advanced-RVC-Inference 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
     y-axis "stars" 89 --> 92
     line [90, 91, 91]
 ```
 
-2026-11-10 90 → 2026-12-09 91（+1）
+2026-11-11 90 → 2026-12-10 91（+1）
 
 
 ---

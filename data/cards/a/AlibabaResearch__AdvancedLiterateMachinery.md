@@ -1,6 +1,6 @@
 # AlibabaResearch/AdvancedLiterateMachinery
 
-⭐ 1,836 · C++ · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/AlibabaResearch/AdvancedLiterateMachinery) · 组织维护 · 中文 README
+⭐ 1,837 · C++ · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/AlibabaResearch/AdvancedLiterateMachinery) · 组织维护 · 中文 README
 
 **阿里读光OCR团队的文档智能研究论文与算法集合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlibabaResearch/AdvancedLiterateMachinery 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 1831 --> 1837
-    line [1833, 1832, 1833, 1832, 1833, 1834, 1835, 1836]
+    title "AlibabaResearch/AdvancedLiterateMachinery 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1831 --> 1838
+    line [1833, 1832, 1833, 1832, 1833, 1834, 1835, 1836, 1837]
 ```
 
-2026-11-10 1,833 → 2026-12-09 1,836（+3）
+2026-11-11 1,833 → 2026-12-10 1,837（+4）
 
 
 ---

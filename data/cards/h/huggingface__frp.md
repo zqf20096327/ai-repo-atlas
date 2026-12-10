@@ -1,6 +1,6 @@
 # huggingface/frp
 
-⭐ 183 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/frp) · 组织维护
+⭐ 183 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/frp) · 组织维护
 
 **Gradio 分享链接的自建 FRP 分享服务器（FRP fork）**
 
@@ -46,12 +46,12 @@ Fast Reverse Proxy（FRP）的 fork，运行在 Gradio Share Server 上以生成
 ```mermaid
 xychart-beta
     title "huggingface/frp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-04 183 → 2026-12-09 183（+0）
+2026-12-04 183 → 2026-12-10 183（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/robotics-course
 
-⭐ 184 · MDX · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/robotics-course) · 组织维护
+⭐ 185 · MDX · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/robotics-course) · 组织维护
 
 **Hugging Face 机器人学课程：从经典方法到学习方法的实践教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/robotics-course 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 173 --> 185
-    line [174, 175, 176, 177, 179, 181, 182, 184]
+    title "huggingface/robotics-course 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 173 --> 186
+    line [174, 175, 176, 177, 179, 181, 182, 184, 185]
 ```
 
-2026-11-10 174 → 2026-12-09 184（+10）
+2026-11-11 174 → 2026-12-10 185（+11）
 
 
 ---

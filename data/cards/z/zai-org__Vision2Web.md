@@ -1,6 +1,6 @@
 # zai-org/Vision2Web
 
-⭐ 88 · Python · 推送 2026-10-01 · [GitHub](https://github.com/zai-org/Vision2Web) · 组织维护 · 中文 README
+⭐ 89 · Python · 推送 2026-10-01 · [GitHub](https://github.com/zai-org/Vision2Web) · 组织维护 · 中文 README
 
 **评测多模态编码 agent 视觉网站开发的分层基准（193 任务）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zai-org/Vision2Web 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 85 --> 90
-    line [86, 87, 89, 88, 88]
+    line [86, 87, 89, 88, 89]
 ```
 
-2026-11-10 86 → 2026-12-09 88（+2）
+2026-11-11 86 → 2026-12-10 89（+3）
 
 
 ---

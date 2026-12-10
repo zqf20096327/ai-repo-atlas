@@ -1,6 +1,6 @@
 # SlashSci/slashsci-library
 
-⭐ 4 · 推送 2026-12-07 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-10 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
 
 **给科研人员的本地文献管理工具：块级解析、译读批注、Agent 可检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SlashSci/slashsci-library 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 4（+0）
 
 
 ---

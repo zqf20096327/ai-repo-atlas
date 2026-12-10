@@ -1,6 +1,6 @@
 # awahids/monli
 
-⭐ 10 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/awahids/monli) · [官网](https://monli.fun) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/awahids/monli) · [官网](https://monli.fun) · 个人维护
 
 **面向个人用户的记账与财务目标管理应用**
 
@@ -46,12 +46,12 @@ Qala Saku（前身 Monli）是一个个人财务管理应用，功能包括收�
 ```mermaid
 xychart-beta
     title "awahids/monli 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-09 10（+0）
+2026-12-03 10 → 2026-12-10 10（+0）
 
 
 ---

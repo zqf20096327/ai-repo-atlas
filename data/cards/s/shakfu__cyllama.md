@@ -1,6 +1,6 @@
 # shakfu/cyllama
 
-⭐ 35 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shakfu/cyllama) · [官网](https://shakfu.github.io/cyllama/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shakfu/cyllama) · [官网](https://shakfu.github.io/cyllama/) · 个人维护
 
 **本地 AI 推理 Python 库：封装 llama/whisper/stable-diffusion.cpp**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shakfu/cyllama 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-10 35 → 2026-12-09 35（+0）
+2026-11-11 35 → 2026-12-10 36（+1）
 
 
 ---

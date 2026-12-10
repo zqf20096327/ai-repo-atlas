@@ -1,6 +1,6 @@
 # larelgit/shards-engine
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
 
 **可被编码 Agent 从终端游玩与测试的确定性 Rust 游戏引擎**
 
@@ -40,6 +40,18 @@
 > L1: Shards: a deterministic game engine in Rust that coding agents can play, test and debug from the terminal
 > L25: - **No AI inside.** The engine has no LLM, built-in agent, model call or API key. The game is an environment; an ag
 > L16: Shards is built on Bevy 0.20. A game depends on one crate, `shards`, and gets a fixed-tick simulation, physics, a c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "larelgit/shards-engine 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-09 18 → 2026-12-10 18（+0）
 
 
 ---

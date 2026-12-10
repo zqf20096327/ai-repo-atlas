@@ -1,6 +1,6 @@
 # bastien-muraccioli/svlr
 
-⭐ 17 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/bastien-muraccioli/svlr) · [官网](https://scalable-visual-language-robotics.github.io/) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/bastien-muraccioli/svlr) · [官网](https://scalable-visual-language-robotics.github.io/) · 组织维护
 
 **免训练的多模型视觉-语言机器人控制框架，消费级 GPU 可运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bastien-muraccioli/svlr 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 16（-1）
 
 
 ---

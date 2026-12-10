@@ -1,6 +1,6 @@
 # Vasyanator/ManhwaStudio
 
-⭐ 15 · Rust · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Vasyanator/ManhwaStudio) · 个人维护 · 中文 README
+⭐ 16 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Vasyanator/ManhwaStudio) · 个人维护 · 中文 README
 
 **面向人工翻译流程的漫画/webtoon 一体化翻译排版桌面程序**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Vasyanator/ManhwaStudio 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-10 13 → 2026-12-09 15（+2）
+2026-11-11 13 → 2026-12-10 16（+3）
 
 
 ---

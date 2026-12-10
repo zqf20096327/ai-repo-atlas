@@ -1,6 +1,6 @@
 # NeoTheCapt/RedteamAgent
 
-⭐ 171 · Python · 推送 2026-08-02 · [GitHub](https://github.com/NeoTheCapt/RedteamAgent) · [官网](https://github.com/NeoTheCapt/RedteamAgent#quick-start) · 个人维护 · 中文 README
+⭐ 176 · Python · 推送 2026-08-02 · [GitHub](https://github.com/NeoTheCapt/RedteamAgent) · [官网](https://github.com/NeoTheCapt/RedteamAgent#quick-start) · 个人维护 · 中文 README
 
 **面向授权实验环境的自动化 AI 红队渗透测试 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeoTheCapt/RedteamAgent 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 161 --> 172
-    line [162, 163, 164, 165, 168, 169, 170, 171, 170, 171]
+    title "NeoTheCapt/RedteamAgent 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 161 --> 177
+    line [162, 163, 164, 165, 168, 169, 170, 171, 170, 171, 176]
 ```
 
-2026-11-10 162 → 2026-12-09 171（+9）
+2026-11-11 162 → 2026-12-10 176（+14）
 
 
 ---

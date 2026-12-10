@@ -1,6 +1,6 @@
 # wlfogle/nexus-os
 
-⭐ 10 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/wlfogle/nexus-os) · 个人维护
+⭐ 14 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/wlfogle/nexus-os) · 个人维护
 
 **面向 AI/ML 工作负载的自研 Rust 微内核操作系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wlfogle/nexus-os 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [11, 10]
+    title "wlfogle/nexus-os 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 15
+    line [11, 10, 14]
 ```
 
-2026-12-06 11 → 2026-12-09 10（-1）
+2026-12-06 11 → 2026-12-10 14（+3）
 
 
 ---

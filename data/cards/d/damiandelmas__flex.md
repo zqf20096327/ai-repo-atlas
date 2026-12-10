@@ -1,6 +1,6 @@
 # damiandelmas/flex
 
-⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
 
 **面向 AI agent 的本地检索工具：把会话/仓库编译成可查询的 SQLite 知识单元**
 
@@ -46,12 +46,12 @@ flex 将 Claude Code/Codex 会话历史、文件夹、GitHub/Reddit/HN/arXiv 等
 ```mermaid
 xychart-beta
     title "damiandelmas/flex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

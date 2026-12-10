@@ -1,6 +1,6 @@
 # haydenbleasel/pikku
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/haydenbleasel/pikku) · [官网](https://pikku.world/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/haydenbleasel/pikku) · [官网](https://pikku.world/) · 个人维护
 
 **面向旁观者的常驻自主 AI 水豚模拟世界**
 
@@ -39,6 +39,18 @@ Pikku 是一个运行在模拟小岛上的自主 AI 生物项目：世界为确�
 
 > L5: Pikku is an autonomous capybara: an always-on AI creature living on a small simulated island. The world keeps runnin
 > L25: - **A mind.** A language model that is shown the world every so often and picks one thing to do. Nothing Pikku says
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haydenbleasel/pikku 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 12
+    line [4, 11]
+```
+
+2026-12-09 4 → 2026-12-10 11（+7）
 
 
 ---

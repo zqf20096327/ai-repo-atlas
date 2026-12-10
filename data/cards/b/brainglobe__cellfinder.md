@@ -1,6 +1,6 @@
 # brainglobe/cellfinder
 
-⭐ 233 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/brainglobe/cellfinder) · [官网](https://brainglobe.info/documentation/cellfinder/index.html) · 组织维护
+⭐ 233 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/brainglobe/cellfinder) · [官网](https://brainglobe.info/documentation/cellfinder/index.html) · 组织维护
 
 **科研用户在大体积 3D 显微图像中自动检测细胞**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brainglobe/cellfinder 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 232 --> 234
     line [233, 233]
 ```
 
-2026-11-10 233 → 2026-12-09 233（+0）
+2026-11-11 233 → 2026-12-10 233（+0）
 
 
 ---

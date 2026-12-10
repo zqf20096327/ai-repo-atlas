@@ -1,6 +1,6 @@
 # oliver-kriska/scribe
 
-⭐ 71 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
+⭐ 72 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
 **个人知识库 CLI：从 git/编码会话/iMessage 自动提取并由 LLM 编写 wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oliver-kriska/scribe 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 68 --> 72
-    line [69, 70, 71, 71]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 68 --> 73
+    line [69, 70, 71, 72]
 ```
 
-2026-11-10 69 → 2026-12-09 71（+2）
+2026-11-11 69 → 2026-12-10 72（+3）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FiammettaC/AI-for-Chemical-Engineers 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 95 --> 99
-    line [96, 97, 98, 98]
+    title "FiammettaC/AI-for-Chemical-Engineers 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 96 --> 99
+    line [97, 98, 98]
 ```
 
-2026-11-10 96 → 2026-12-09 98（+2）
+2026-11-11 97 → 2026-12-10 98（+1）
 
 
 ---

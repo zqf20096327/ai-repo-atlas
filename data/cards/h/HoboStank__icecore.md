@@ -1,6 +1,6 @@
 # HoboStank/icecore
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
 
 **本地查看 GGUF 模型文件内部的逐层可视化工具**
 
@@ -41,6 +41,18 @@
 > L13: It works with GGUF files: the format used by llama.cpp, Ollama and LM Studio. Llama, Qwen 2 / 2.5 / 3 (and the Qwen
 > L37: - the official llama.cpp build for your graphics card: NVIDIA (CUDA), other cards through Vulkan, or the CPU if the
 > L98: |Start|your machine (measured) and the models on it, and whether each fits, from llama.cpp's own fit calculator|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HoboStank/icecore 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
+```
+
+2026-12-09 3 → 2026-12-10 8（+5）
 
 
 ---

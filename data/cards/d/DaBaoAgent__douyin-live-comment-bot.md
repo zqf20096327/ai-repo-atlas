@@ -1,6 +1,6 @@
 # DaBaoAgent/douyin-live-comment-bot
 
-⭐ 11 · JavaScript · 推送 2026-08-02 · [GitHub](https://github.com/DaBaoAgent/douyin-live-comment-bot) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · 推送 2026-08-02 · [GitHub](https://github.com/DaBaoAgent/douyin-live-comment-bot) · 个人维护 · 中文 README
 
 **给抖音主播/运营在直播间自动点赞和生成评论的 Chrome 扩展**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaBaoAgent/douyin-live-comment-bot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "DaBaoAgent/douyin-live-comment-bot 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

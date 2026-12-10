@@ -1,6 +1,6 @@
 # lobehub/lobe-readme-wizard
 
-⭐ 32 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-readme-wizard) · [官网](https://readme-wizard.lobehub.com/) · 组织维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-readme-wizard) · [官网](https://readme-wizard.lobehub.com/) · 组织维护 · 中文 README
 
 **生成 lobe 风格产品 README 与 shields 徽章的 Web 工具**
 
@@ -45,12 +45,12 @@ LobeHub 维护的 README 生成器：按 Hero、Features、Installation、Develo
 ```mermaid
 xychart-beta
     title "lobehub/lobe-readme-wizard 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

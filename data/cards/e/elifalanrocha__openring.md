@@ -1,6 +1,6 @@
 # elifalanrocha/openring
 
-⭐ 30 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 个人维护
 
 **自托管的 Vapi 兼容语音 AI 电话代理服务器，无平台费**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elifalanrocha/openring 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 17 --> 31
-    line [18, 24, 25, 26, 27, 28, 29, 30, 30]
+    title "elifalanrocha/openring 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 23 --> 32
+    line [24, 25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-10 18 → 2026-12-09 30（+12）
+2026-11-11 24 → 2026-12-10 31（+7）
 
 
 ---

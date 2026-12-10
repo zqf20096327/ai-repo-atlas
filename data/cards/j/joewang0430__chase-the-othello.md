@@ -41,6 +41,18 @@
 > L4: endgame solver. The networks are trained by supervised learning on engine-labelled positions.
 > L41: **Networks.** The game is split by disc count, and each stage has its own network: a residual
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joewang0430/chase-the-othello 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-09 15 → 2026-12-10 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0991acfa25c5` · [字段定义](../../DATASET.md)*

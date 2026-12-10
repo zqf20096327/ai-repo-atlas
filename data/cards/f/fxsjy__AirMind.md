@@ -1,6 +1,6 @@
 # fxsjy/AirMind
 
-⭐ 5 · Zig · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fxsjy/AirMind) · 个人维护
+⭐ 8 · Zig · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fxsjy/AirMind) · 个人维护
 
 **在 16GB Apple Silicon 上零依赖运行 Qwen 本地编码代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fxsjy/AirMind 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "fxsjy/AirMind 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 8]
 ```
 
-2026-12-07 4 → 2026-12-09 5（+1）
+2026-12-07 4 → 2026-12-10 8（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # thoughtbot/rails-audit-thoughtbot
 
-⭐ 267 · MIT · 推送 2026-10-30 · [GitHub](https://github.com/thoughtbot/rails-audit-thoughtbot) · [官网](https://thoughtbot.com) · 组织维护
+⭐ 268 · MIT · 推送 2026-10-30 · [GitHub](https://github.com/thoughtbot/rails-audit-thoughtbot) · [官网](https://thoughtbot.com) · 组织维护
 
 **Rails 代码审计的 Claude Code 技能：按 thoughtbot 实践生成审计报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thoughtbot/rails-audit-thoughtbot 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 263 --> 268
-    line [264, 265, 266, 267, 267]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 263 --> 269
+    line [264, 265, 266, 267, 268]
 ```
 
-2026-11-10 264 → 2026-12-09 267（+3）
+2026-11-11 264 → 2026-12-10 268（+4）
 
 
 ---

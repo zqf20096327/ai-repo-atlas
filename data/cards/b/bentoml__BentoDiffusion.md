@@ -1,6 +1,6 @@
 # bentoml/BentoDiffusion
 
-⭐ 391 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/bentoml/BentoDiffusion) · [官网](https://bentoml.com) · 组织维护
+⭐ 391 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoDiffusion) · [官网](https://bentoml.com) · 组织维护
 
 **开发者：用 BentoML 部署 Diffusion 图像生成模型服务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bentoml/BentoDiffusion 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 389 --> 392
     line [390, 391, 391]
 ```
 
-2026-11-10 390 → 2026-12-09 391（+1）
+2026-11-11 390 → 2026-12-10 391（+1）
 
 
 ---

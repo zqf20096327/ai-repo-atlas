@@ -1,6 +1,6 @@
 # mixocreative/ecommerce-cia
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mixocreative/ecommerce-cia) · [官网](https://github.com/mixocreative/ecommerce-cia#readme) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mixocreative/ecommerce-cia) · [官网](https://github.com/mixocreative/ecommerce-cia#readme) · 组织维护 · 中文 README
 
 **台湾电商金流串接与完整性稽核的 AI Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mixocreative/ecommerce-cia 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xposed-Modules-Repo/com.niki914.zafiro
 
-⭐ 174 · 推送 2026-11-22 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
+⭐ 175 · 推送 2026-11-22 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
 
 **Android 原生 Agent：读屏控机、跨应用完成任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xposed-Modules-Repo/com.niki914.zafiro 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 168 --> 175
-    line [169, 170, 171, 173, 172, 173, 174, 174]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 168 --> 176
+    line [169, 170, 171, 173, 172, 173, 174, 175]
 ```
 
-2026-11-10 169 → 2026-12-09 174（+5）
+2026-11-11 169 → 2026-12-10 175（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/EnvOpt
 
-⭐ 28 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
 
 **为 agent 策略自动构建训练环境的自进化训练框架**
 
@@ -44,13 +44,13 @@ EnvOpt 通过闭环迭代改进 agent 策略模型：数据 agent 将策略的�
 
 ```mermaid
 xychart-beta
-    title "microsoft/EnvOpt 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 12 --> 29
-    line [13, 17, 18, 23, 28]
+    title "microsoft/EnvOpt 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 42
+    line [13, 17, 18, 23, 28, 40]
 ```
 
-2026-12-04 13 → 2026-12-09 28（+15）
+2026-12-04 13 → 2026-12-10 40（+27）
 
 
 ---

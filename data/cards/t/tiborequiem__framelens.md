@@ -1,6 +1,6 @@
 # tiborequiem/framelens
 
-⭐ 46 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
+⭐ 50 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
 
 **逐句检测新闻媒体偏见的可解释机器学习工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tiborequiem/framelens 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 50
-    line [6, 36, 46]
+    title "tiborequiem/framelens 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 54
+    line [6, 36, 46, 50]
 ```
 
-2026-12-06 6 → 2026-12-09 46（+40）
+2026-12-06 6 → 2026-12-10 50（+44）
 
 
 ---

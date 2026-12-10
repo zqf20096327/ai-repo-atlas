@@ -1,6 +1,6 @@
 # NetCore-Technologies/FORGE
 
-⭐ 3 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向小型团队的本地代码验证与 agent 工具策略 CLI 工作台**
 

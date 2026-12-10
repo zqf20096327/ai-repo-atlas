@@ -1,6 +1,6 @@
 # Minglink/BabelTele-Whitepaper
 
-⭐ 8 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Minglink/BabelTele-Whitepaper) · [官网](https://minglink.github.io/BabelTele-Whitepaper/) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Minglink/BabelTele-Whitepaper) · [官网](https://minglink.github.io/BabelTele-Whitepaper/) · 个人维护 · 中文 README
 
 **面向 LLM 间通信与记忆的高密度语义编码规范白皮书**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Minglink/BabelTele-Whitepaper 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 8]
+    title "Minglink/BabelTele-Whitepaper 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 8, 9]
 ```
 
-2026-12-03 3 → 2026-12-09 8（+5）
+2026-12-03 3 → 2026-12-10 9（+6）
 
 
 ---

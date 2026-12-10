@@ -1,6 +1,6 @@
 # lobehub/chat-plugin-realtime-weather
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/chat-plugin-realtime-weather) · [官网](https://realtime-weather.chat-plugin.lobehub.com) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugin-realtime-weather) · [官网](https://realtime-weather.chat-plugin.lobehub.com) · 组织维护 · 中文 README
 
 **LobeChat 的实时天气函数调用插件**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-realtime-weather 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

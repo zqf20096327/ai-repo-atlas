@@ -1,6 +1,6 @@
 # ForgeAILab/forge
 
-⭐ 29 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ForgeAILab/forge) · [官网](https://forgeailab.github.io/) · 组织维护
+⭐ 30 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ForgeAILab/forge) · [官网](https://forgeailab.github.io/) · 组织维护
 
 **自托管控制平面：多 coding agent 在同一仓库协作与任务治理**
 
@@ -45,12 +45,12 @@ Rust 编写的本地优先自托管控制平面，用于编排多个 AI coding a
 ```mermaid
 xychart-beta
     title "ForgeAILab/forge 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 29（+0）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

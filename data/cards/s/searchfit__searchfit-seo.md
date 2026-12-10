@@ -1,6 +1,6 @@
 # searchfit/searchfit-seo
 
-⭐ 18 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
+⭐ 19 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
 
 **Claude Code 的 SEO 技能包：审计、内容规划与 AI 可见性追踪**
 
@@ -45,12 +45,12 @@ SearchFit.ai 发布的免费 SEO 工具集，以 Claude Code 插件形式安装�
 ```mermaid
 xychart-beta
     title "searchfit/searchfit-seo 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-11-10 15 → 2026-12-09 18（+3）
+2026-11-11 15 → 2026-12-10 19（+4）
 
 
 ---

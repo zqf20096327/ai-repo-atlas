@@ -1,6 +1,6 @@
 # robocode-dev/tank-royale
 
-⭐ 278 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/robocode-dev/tank-royale) · [官网](https://robocode.dev/) · 个人维护
+⭐ 279 · Kotlin · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/robocode-dev/tank-royale) · [官网](https://robocode.dev/) · 个人维护
 
 **编程对战游戏：写程序控制虚拟坦克在竞技场对战**
 
@@ -44,13 +44,13 @@ Robocode Tank Royale 是一个编程游戏：玩家编写程序控制虚拟坦�
 
 ```mermaid
 xychart-beta
-    title "robocode-dev/tank-royale 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 272 --> 279
-    line [273, 274, 275, 276, 275, 276, 277, 278]
+    title "robocode-dev/tank-royale 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 272 --> 280
+    line [273, 274, 275, 276, 275, 276, 277, 278, 279]
 ```
 
-2026-11-10 273 → 2026-12-09 278（+5）
+2026-11-11 273 → 2026-12-10 279（+6）
 
 
 ---

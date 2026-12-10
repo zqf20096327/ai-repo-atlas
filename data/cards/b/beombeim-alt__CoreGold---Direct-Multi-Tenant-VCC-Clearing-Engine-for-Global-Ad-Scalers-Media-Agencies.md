@@ -1,6 +1,6 @@
 # beombeim-alt/CoreGold---Direct-Multi-Tenant-VCC-Clearing-Engine-for-Global-Ad-Scalers-Media-Agencies
 
-⭐ 134 · 推送 2026-10-28 · [GitHub](https://github.com/beombeim-alt/CoreGold---Direct-Multi-Tenant-VCC-Clearing-Engine-for-Global-Ad-Scalers-Media-Agencies) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 131 · 推送 2026-10-28 · [GitHub](https://github.com/beombeim-alt/CoreGold---Direct-Multi-Tenant-VCC-Clearing-Engine-for-Global-Ad-Scalers-Media-Agencies) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海团队的虚拟信用卡（VCC）发卡与风控商业服务**
 
@@ -44,12 +44,12 @@ CoreGold 是一项虚拟信用卡发行服务，通过线上控制台提供批�
 ```mermaid
 xychart-beta
     title "beombeim-alt/CoreGold---Direct-Multi-Tenant-VCC-Clearing-Engine-for-Global-Ad-Scalers-Media-Agencies 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 86 --> 138
-    line [90, 104, 109, 113, 112, 109, 111, 113, 119, 120, 121, 128, 134]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 101 --> 137
+    line [104, 109, 113, 112, 109, 111, 113, 119, 120, 121, 128, 134, 131]
 ```
 
-2026-11-10 90 → 2026-12-09 134（+44）
+2026-11-11 104 → 2026-12-10 131（+27）
 
 
 ---

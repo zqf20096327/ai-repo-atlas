@@ -1,6 +1,6 @@
 # uxuiprinciples/agent-skills
 
-⭐ 36 · 推送 2026-11-13 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
+⭐ 36 · 推送 2026-12-08 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
 
 **给 AI 编码代理注入 UX 专业能力的 5 个 SKILL.md 技能文件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uxuiprinciples/agent-skills 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07", "2026-12-10"]
     y-axis "stars" 29 --> 37
     line [30, 31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-10 30 → 2026-12-09 36（+6）
+2026-11-11 30 → 2026-12-10 36（+6）
 
 
 ---

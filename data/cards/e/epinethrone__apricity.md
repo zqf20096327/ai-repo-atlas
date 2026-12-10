@@ -1,6 +1,6 @@
 # epinethrone/apricity
 
-⭐ 22 · CSS · MIT · 推送 2026-08-18 · [GitHub](https://github.com/epinethrone/apricity) · 个人维护
+⭐ 22 · CSS · MIT · 推送 2026-12-09 · [GitHub](https://github.com/epinethrone/apricity) · 个人维护
 
 **本地 Web 前端：浏览、编辑与治理 AI agent 的 MemPalace 记忆库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "epinethrone/apricity 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "epinethrone/apricity 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-11-10 21 → 2026-12-09 22（+1）
+2026-11-11 21 → 2026-12-10 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HolobiomicsLab/asb-skill-collections
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/HolobiomicsLab/asb-skill-collections) · [官网](https://holobiomicslab.github.io/asb-skill-collections/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/HolobiomicsLab/asb-skill-collections) · [官网](https://holobiomicslab.github.io/asb-skill-collections/) · 组织维护
 
 **面向科学 AI agent 的证据锚定技能与工具集合（代谢组学 5,859 技能）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HolobiomicsLab/asb-skill-collections 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "HolobiomicsLab/asb-skill-collections 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 17（+1）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

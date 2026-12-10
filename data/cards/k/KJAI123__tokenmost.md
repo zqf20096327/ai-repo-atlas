@@ -1,6 +1,6 @@
 # KJAI123/tokenmost
 
-⭐ 3 · HTML · 推送 2026-12-08 · [GitHub](https://github.com/KJAI123/tokenmost) · [官网](https://tokenmost.com) · 个人维护 · 中文 README
+⭐ 4 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/KJAI123/tokenmost) · [官网](https://tokenmost.com) · 个人维护 · 中文 README
 
 **为开发者聚合各平台大模型免费额度与折扣码情报**
 
@@ -40,6 +40,18 @@
 > L1: # TokenMost — AI 大模型免费额度与折扣码情报站
 > L5: > 聚合智谱、DeepSeek、Kimi、通义、豆包、OpenAI、Gemini、Groq 等平台的免费额度、折扣码与试用活动。每条情报标注来源链接与核实日期，过期自动下架。站点提供一键接入代码生成、额度比价计算器与本地账号托管。
 > L16: ## 三层信息结构
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KJAI123/tokenmost 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

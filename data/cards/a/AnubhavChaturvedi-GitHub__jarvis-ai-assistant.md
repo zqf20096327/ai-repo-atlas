@@ -1,6 +1,6 @@
 # AnubhavChaturvedi-GitHub/jarvis-ai-assistant
 
-⭐ 406 · Python · GPL-3.0 · 推送 2026-08-12 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant) · [官网](https://www.youtube.com/@NetHyTech) · 个人维护
+⭐ 408 · Python · GPL-3.0 · 推送 2026-08-12 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant) · [官网](https://www.youtube.com/@NetHyTech) · 个人维护
 
 **语音控制的 Python 桌面 AI 助手：听说、联网、控电脑**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnubhavChaturvedi-GitHub/jarvis-ai-assistant 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 393 --> 407
-    line [394, 396, 397, 398, 401, 402, 401, 402, 403, 404, 405, 406, 406]
+    title "AnubhavChaturvedi-GitHub/jarvis-ai-assistant 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 395 --> 409
+    line [396, 397, 398, 401, 402, 401, 402, 403, 404, 405, 406, 408]
 ```
 
-2026-11-10 394 → 2026-12-09 406（+12）
+2026-11-11 396 → 2026-12-10 408（+12）
 
 
 ---

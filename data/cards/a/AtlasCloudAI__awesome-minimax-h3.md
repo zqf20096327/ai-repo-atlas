@@ -1,6 +1,6 @@
 # AtlasCloudAI/awesome-minimax-h3
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AtlasCloudAI/awesome-minimax-h3) · 组织维护 · 中文 README
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AtlasCloudAI/awesome-minimax-h3) · 组织维护 · 中文 README
 
 **MiniMax H3 开源生态策展清单：权重、量化、LoRA 与工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/awesome-minimax-h3 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 23, 24, 25, 25]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 23, 24, 25, 27]
 ```
 
-2026-11-10 23 → 2026-12-09 25（+2）
+2026-11-11 23 → 2026-12-10 27（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # taherchhabra/pi-managed-agents-api
 
-⭐ 5 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/taherchhabra/pi-managed-agents-api) · 个人维护
+⭐ 4 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/taherchhabra/pi-managed-agents-api) · 个人维护
 
 **自托管托管 agent API：给自己的应用提供可持久会话的 agent 运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taherchhabra/pi-managed-agents-api 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-10"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    line [4, 5, 4]
 ```
 
-2026-11-15 4 → 2026-12-09 5（+1）
+2026-11-15 4 → 2026-12-10 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # quangdang46/openproxy
 
-⭐ 32 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/quangdang46/openproxy) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/quangdang46/openproxy) · 个人维护
 
 **本地单二进制 AI 代理路由：把编码工具接入 40+ 供应商并自动降级**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quangdang46/openproxy 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-10 30 → 2026-12-09 32（+2）
+2026-11-11 30 → 2026-12-10 33（+3）
 
 
 ---

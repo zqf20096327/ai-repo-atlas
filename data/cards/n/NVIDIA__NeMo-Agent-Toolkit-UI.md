@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Agent-Toolkit-UI
 
-⭐ 110 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 NeMo Agent Toolkit 工作流提供 Web 聊天界面**
 
@@ -11,7 +11,7 @@ NVIDIA NeMo Agent Toolkit 的官方前端 UI，以 Web 应用形式与 NeMo Agen
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

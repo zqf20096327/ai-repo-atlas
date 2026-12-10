@@ -1,6 +1,6 @@
 # hydropix/AutoDescribe-Images
 
-⭐ 37 · Python · 推送 2025-12-14 · [GitHub](https://github.com/hydropix/AutoDescribe-Images) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Ollama 视觉模型批量为图片生成描述文本的工具**
 

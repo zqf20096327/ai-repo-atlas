@@ -1,6 +1,6 @@
 # eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide
 
-⭐ 125 · 推送 2026-11-20 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 122 · 推送 2026-11-20 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 工具栈用户的 CoreGold 虚拟卡开户与绑卡指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide 星数(近 12 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 137
-    line [4, 27, 53, 68, 82, 99, 114, 115, 116, 122, 125]
+    line [4, 27, 53, 68, 82, 99, 114, 115, 116, 122, 125, 122]
 ```
 
-2026-11-21 4 → 2026-12-09 125（+121）
+2026-11-21 4 → 2026-12-10 122（+118）
 
 
 ---

@@ -1,6 +1,6 @@
 # ig-shadow-walker/BlenderXAlpha-3DGenSkill
 
-⭐ 34 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill) · 个人维护
 
 **让 AI 编码 agent 在 Blender 中按英文描述生成并布置 3D 场景**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ig-shadow-walker/BlenderXAlpha-3DGenSkill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 34]
+    title "ig-shadow-walker/BlenderXAlpha-3DGenSkill 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 34, 35]
 ```
 
-2026-11-10 31 → 2026-12-09 34（+3）
+2026-11-11 31 → 2026-12-10 35（+4）
 
 
 ---

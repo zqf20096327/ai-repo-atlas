@@ -1,6 +1,6 @@
 # BCS1037/codian
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/BCS1037/codian) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/BCS1037/codian) · 个人维护 · 中文 README
 
 **Obsidian 多本地编码 Agent 工作区插件**
 
@@ -45,12 +45,12 @@ Obsidian 插件，将笔记库与本地 CLI 编码 agent（claude/codex/kimi/gro
 ```mermaid
 xychart-beta
     title "BCS1037/codian 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-10"]
     y-axis "stars" 26 --> 32
     line [27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 31（+4）
+2026-11-11 27 → 2026-12-10 31（+4）
 
 
 ---

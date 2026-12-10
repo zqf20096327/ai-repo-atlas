@@ -1,6 +1,6 @@
 # robotology/yarp
 
-⭐ 607 · C++ · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/robotology/yarp) · [官网](http://www.yarp.it) · 组织维护
+⭐ 607 · C++ · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/robotology/yarp) · [官网](http://www.yarp.it) · 组织维护
 
 **机器人进程间通信与设备接口的中间件库和工具集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "robotology/yarp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-23", "2026-12-10"]
     y-axis "stars" 604 --> 608
     line [605, 606, 607, 607]
 ```
 
-2026-11-10 605 → 2026-12-09 607（+2）
+2026-11-11 605 → 2026-12-10 607（+2）
 
 
 ---

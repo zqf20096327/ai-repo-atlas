@@ -40,6 +40,18 @@
 > L3: 给 Codex / AI agent 使用的 115 网盘 skill，支持 115 App 扫码登录、cookies 保存与验证、目录浏览、文件搜索、添加离线下载任务和查看任务状态。
 > L85: 扫码登录需要兼容 Codex、OpenClaw、Hermes 和普通 CLI 类 agent。脚本和 release 二进制会同时输出这些二维码标记，agent 应监听 stdout 并选择自己支持的方式展示给用户：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chongchong59699/115-netdisk-skill 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-09 31 → 2026-12-10 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `96fb7ce0628b` · [字段定义](../../DATASET.md)*

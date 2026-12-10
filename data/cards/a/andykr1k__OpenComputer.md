@@ -1,6 +1,6 @@
 # andykr1k/OpenComputer
 
-⭐ 35 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/andykr1k/OpenComputer) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/andykr1k/OpenComputer) · 个人维护
 
 **本地优先的开源 computer-use 桌面操作 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "andykr1k/OpenComputer 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 29 --> 36
-    line [30, 31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 29 --> 37
+    line [30, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-10 30 → 2026-12-09 35（+5）
+2026-11-11 30 → 2026-12-10 36（+6）
 
 
 ---

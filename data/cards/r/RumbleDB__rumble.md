@@ -1,6 +1,6 @@
 # RumbleDB/rumble
 
-⭐ 252 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RumbleDB/rumble) · [官网](http://rumbledb.org/) · 组织维护
+⭐ 253 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/RumbleDB/rumble) · [官网](http://rumbledb.org/) · 组织维护
 
 **基于 Apache Spark 的 JSONiq 查询引擎，查询大规模嵌套异构数据**
 
@@ -46,12 +46,12 @@ RumbleDB 是构建在 Apache Spark 之上的查询引擎，以 JSONiq 查询语�
 ```mermaid
 xychart-beta
     title "RumbleDB/rumble 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 249 --> 253
-    line [250, 251, 252, 252]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 249 --> 254
+    line [250, 251, 252, 253]
 ```
 
-2026-11-10 250 → 2026-12-09 252（+2）
+2026-11-11 250 → 2026-12-10 253（+3）
 
 
 ---

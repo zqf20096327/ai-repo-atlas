@@ -41,6 +41,18 @@
 > L31: **Pipeline**：Python 3.12 + Whisper ASR + PySceneDetect + 多模态大模型标注 + LLM 成稿
 > L41: 本仓库包含 kimidance.com 官网源码（Astro）与公开介绍文档。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rusomacdalena-coder/kimi-dance-intro 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9df8660af586` · [字段定义](../../DATASET.md)*

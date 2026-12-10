@@ -1,6 +1,6 @@
 # ProjectArgus-cc/libargus.cc
 
-⭐ 20 · Java · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ProjectArgus-cc/libargus.cc) · [官网](https://projectargus.cc) · 组织维护
+⭐ 20 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ProjectArgus-cc/libargus.cc) · [官网](https://projectargus.cc) · 组织维护
 
 **Java/Android/C++ 进程内本地多模态 AI 推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ProjectArgus-cc/libargus.cc 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 20（+0）
 
 
 ---

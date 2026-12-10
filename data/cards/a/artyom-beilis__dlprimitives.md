@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "artyom-beilis/dlprimitives 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "artyom-beilis/dlprimitives 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 212 --> 215
-    line [213, 214]
+    line [213, 214, 214]
 ```
 
-2026-11-10 213 → 2026-12-09 214（+1）
+2026-11-11 213 → 2026-12-10 214（+1）
 
 
 ---

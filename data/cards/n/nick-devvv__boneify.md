@@ -40,6 +40,18 @@ Boneify 接收一份原始文档与 AI 生成的总结文本，逐句判定为 C
 > L5: **Fossil or fiction?** Boneify checks every sentence an AI writes against the original document, and shows you the p
 > L15: Add the original document, paste what an AI wrote about it and press **Check**. Every sentence comes back **Correct
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nick-devvv/boneify 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1109d34fa5cd` · [字段定义](../../DATASET.md)*

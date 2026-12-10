@@ -1,6 +1,6 @@
 # Hanhan758/talos-superbrain-releases
 
-⭐ 4 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Hanhan758/talos-superbrain-releases) · [官网](https://github.com/Hanhan758/talos-framework) · 个人维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Hanhan758/talos-superbrain-releases) · [官网](https://github.com/Hanhan758/talos-framework) · 个人维护 · 中文 README
 
 **基于 Obsidian 的个人知识管理资料库框架与部署包**
 
@@ -46,12 +46,12 @@ TALOS 超级大脑是面向个人知识管理的资料库框架，包含 Obsidia
 ```mermaid
 xychart-beta
     title "Hanhan758/talos-superbrain-releases 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-06 4 → 2026-12-09 4（+0）
+2026-12-06 4 → 2026-12-10 4（+0）
 
 
 ---

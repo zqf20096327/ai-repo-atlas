@@ -1,6 +1,6 @@
 # ChiakoRh/cui-skills
 
-⭐ 6 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ChiakoRh/cui-skills) · [官网](https://skills.sh/ChiakoRh/cui-skills) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ChiakoRh/cui-skills) · [官网](https://skills.sh/ChiakoRh/cui-skills) · 个人维护
 
 **面向 AI agent 的 CUI 界面开发技能集（4 个）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChiakoRh/cui-skills 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-11-22 3 → 2026-12-09 6（+3）
+2026-11-22 3 → 2026-12-10 6（+3）
 
 
 ---

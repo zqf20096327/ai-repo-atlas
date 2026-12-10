@@ -1,6 +1,6 @@
 # huahaizo/tia-portal-openness-ai
 
-⭐ 91 · PowerShell · 推送 2026-05-24 · [GitHub](https://github.com/huahaizo/tia-portal-openness-ai) · 个人维护 · 中文 README
+⭐ 92 · PowerShell · 推送 2026-05-24 · [GitHub](https://github.com/huahaizo/tia-portal-openness-ai) · 个人维护 · 中文 README
 
 **让 AI 通过 Openness API 自动化操作西门子博途项目的 skill 与 C# 脚手架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huahaizo/tia-portal-openness-ai 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 82 --> 92
-    line [83, 85, 86, 87, 88, 89, 90, 91, 91]
+    title "huahaizo/tia-portal-openness-ai 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 84 --> 93
+    line [85, 86, 87, 88, 89, 90, 91, 92]
 ```
 
-2026-11-10 83 → 2026-12-09 91（+8）
+2026-11-11 85 → 2026-12-10 92（+7）
 
 
 ---

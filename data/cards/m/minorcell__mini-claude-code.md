@@ -1,6 +1,6 @@
 # minorcell/mini-claude-code
 
-⭐ 72 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://www.bilibili.com/video/BV1eiwRzPE4n) · 个人维护 · 中文 README
+⭐ 72 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://minorcell.dev/projects/mini-claude-code) · 个人维护 · 中文 README
 
 **Go 实现的教学向终端 Code Agent（Mini Claude Code）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "minorcell/mini-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    title "minorcell/mini-claude-code 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-09", "2026-12-10"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 72]
+    line [72, 71, 72, 72]
 ```
 
-2026-11-10 72 → 2026-12-09 72（+0）
+2026-11-11 72 → 2026-12-10 72（+0）
 
 
 ---

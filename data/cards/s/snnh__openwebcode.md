@@ -1,6 +1,6 @@
 # snnh/openwebcode
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/snnh/openwebcode) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/snnh/openwebcode) · 个人维护 · 中文 README
 
 **浏览器即用的 AI 编码工作台，agent 读写代码、跑命令、管沙盒**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "snnh/openwebcode 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

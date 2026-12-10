@@ -1,6 +1,6 @@
 # TencentCloud/aigate
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TencentCloud/aigate) · 组织维护 · 中文 README
+⭐ 6 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/TencentCloud/aigate) · 组织维护 · 中文 README
 
 **面向企业团队的自托管单二进制 LLM 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TencentCloud/aigate 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-10 5 → 2026-12-09 6（+1）
+2026-11-11 5 → 2026-12-10 6（+1）
 
 
 ---

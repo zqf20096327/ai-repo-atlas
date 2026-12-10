@@ -1,6 +1,6 @@
 # cardleforall/cardlake-hermes
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/cardleforall/cardlake-hermes) · [官网](https://cardlake.app) · 组织维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/cardleforall/cardlake-hermes) · [官网](https://cardlake.app) · 组织维护
 
 **Cardlake 用户的 Telegram 待办卡片插件：在 Hermes 中收发与勾办**
 
@@ -39,6 +39,18 @@ Hermes Agent 的插件，把 Cardlake 的每日卡片流（提醒、待学、链
 
 > L5: Cardlake keeps what you mean to get back to (reminders, articles and videos to learn from, links, work) in one daily
 > L65: |`/cardlake save <text>`|Saves your text as a card; your model picks the kind|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cardleforall/cardlake-hermes 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

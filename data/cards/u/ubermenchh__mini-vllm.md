@@ -1,6 +1,6 @@
 # ubermenchh/mini-vllm
 
-⭐ 23 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ubermenchh/mini-vllm) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ubermenchh/mini-vllm) · 个人维护
 
 **教学用迷你 vLLM：约 900 行实现 PagedAttention 等推理机制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ubermenchh/mini-vllm 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-11 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 24（+1）
 
 
 ---

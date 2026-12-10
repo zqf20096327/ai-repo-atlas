@@ -1,6 +1,6 @@
 # iam-xiaofeng/SlotFlow
 
-⭐ 24 · Python · 推送 2026-08-15 · [GitHub](https://github.com/iam-xiaofeng/SlotFlow) · 个人维护 · 中文 README
+⭐ 23 · Python · 推送 2026-08-15 · [GitHub](https://github.com/iam-xiaofeng/SlotFlow) · 个人维护 · 中文 README
 
 **本地优先的可扩展 AI agent 工作台：研究/编码/分析/报告**
 
@@ -45,12 +45,12 @@ FastAPI + LangGraph 后端与 Next.js 聊天界面构成的本地 agent 工作�
 ```mermaid
 xychart-beta
     title "iam-xiaofeng/SlotFlow 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 23（-1）
 
 
 ---

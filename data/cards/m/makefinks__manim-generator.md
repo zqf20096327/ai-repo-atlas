@@ -1,6 +1,6 @@
 # makefinks/manim-generator
 
-⭐ 123 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/makefinks/manim-generator) · 个人维护
+⭐ 124 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/makefinks/manim-generator) · 个人维护
 
 **LLM 自动生成 Manim 数学动画视频的命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "makefinks/manim-generator 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 119 --> 124
-    line [120, 122, 123, 123]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 119 --> 125
+    line [120, 122, 123, 124]
 ```
 
-2026-11-10 120 → 2026-12-09 123（+3）
+2026-11-11 120 → 2026-12-10 124（+4）
 
 
 ---

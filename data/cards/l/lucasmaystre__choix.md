@@ -39,6 +39,18 @@ choix 是一个 Python 库，提供基于 Luce 选择公理的概率模型推断
 > L7: `choix` is a Python library that provides inference algorithms for models based on Luce\'s choice axiom. These proba
 > L14: `choix` makes it easy to infer model parameters from these different types of data, using a variety of algorithms:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucasmaystre/choix 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 206 --> 208
+    line [207, 207]
+```
+
+2026-12-09 207 → 2026-12-10 207（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `827ace485747` · [字段定义](../../DATASET.md)*

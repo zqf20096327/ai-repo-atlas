@@ -1,6 +1,6 @@
 # jacobgil/confidenceinterval
 
-⭐ 146 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jacobgil/confidenceinterval) · 个人维护
+⭐ 147 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jacobgil/confidenceinterval) · 个人维护
 
 **为机器学习指标计算置信区间的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jacobgil/confidenceinterval 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 145 --> 147
-    line [146, 146]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 145 --> 148
+    line [146, 147]
 ```
 
-2026-11-10 146 → 2026-12-09 146（+0）
+2026-11-11 146 → 2026-12-10 147（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # fuzzylite/fuzzylite
 
-⭐ 330 · C++ · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/fuzzylite/fuzzylite) · [官网](https://fuzzylite.com) · 组织维护
+⭐ 329 · C++ · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/fuzzylite/fuzzylite) · [官网](https://fuzzylite.com) · 组织维护
 
 **C++ 模糊逻辑控制库：设计并运行模糊控制器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fuzzylite/fuzzylite 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 328 --> 331
-    line [329, 330, 330]
+    line [329, 330, 329]
 ```
 
-2026-11-10 329 → 2026-12-09 330（+1）
+2026-11-11 329 → 2026-12-10 329（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide
 
-⭐ 128 · 推送 2026-11-19 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide) · 个人维护 · 中文 README
+⭐ 125 · 推送 2026-11-19 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide) · 个人维护 · 中文 README
 
 **面向新手的 USDT 买币与 CoreGold 充值操作教程**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 139
-    line [10, 26, 46, 73, 88, 101, 113, 114, 116, 117, 123, 128]
+    line [10, 26, 46, 73, 88, 101, 113, 114, 116, 117, 123, 128, 125]
 ```
 
-2026-11-20 10 → 2026-12-09 128（+118）
+2026-11-20 10 → 2026-12-10 125（+115）
 
 
 ---

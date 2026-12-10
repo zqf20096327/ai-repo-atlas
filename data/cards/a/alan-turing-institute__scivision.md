@@ -1,6 +1,6 @@
 # alan-turing-institute/scivision
 
-⭐ 110 · JavaScript · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/alan-turing-institute/scivision) · [官网](https://alan-turing-institute.github.io/scivision/) · 组织维护
+⭐ 110 · JavaScript · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/alan-turing-institute/scivision) · [官网](https://alan-turing-institute.github.io/scivision/) · 组织维护
 
 **科研图像计算机视觉模型与数据集目录及 Python 加载框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alan-turing-institute/scivision 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-10 110 → 2026-12-09 110（+0）
+2026-11-11 110 → 2026-12-10 110（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/CL-bench
 
-⭐ 597 · Python · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/Tencent-Hunyuan/CL-bench) · 组织维护 · 中文 README
+⭐ 598 · Python · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/Tencent-Hunyuan/CL-bench) · 组织维护 · 中文 README
 
 **腾讯混元团队的语言模型上下文学习能力评测基准集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/CL-bench 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 593 --> 598
-    line [594, 595, 596, 597, 597]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 593 --> 599
+    line [594, 595, 596, 597, 598]
 ```
 
-2026-11-10 594 → 2026-12-09 597（+3）
+2026-11-11 594 → 2026-12-10 598（+4）
 
 
 ---

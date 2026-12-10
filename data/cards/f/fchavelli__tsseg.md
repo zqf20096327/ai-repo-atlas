@@ -1,6 +1,6 @@
 # fchavelli/tsseg
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
 
 **Python 时间序列分割库：30+ 变点/状态检测算法统一 API**
 
@@ -44,13 +44,13 @@ tsseg 将变点检测（22 个检测器）与状态检测（9 个检测器）的
 
 ```mermaid
 xychart-beta
-    title "fchavelli/tsseg 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21]
+    title "fchavelli/tsseg 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 24
+    line [18, 19, 20, 21, 23]
 ```
 
-2026-11-10 18 → 2026-12-09 21（+3）
+2026-11-11 18 → 2026-12-10 23（+5）
 
 
 ---

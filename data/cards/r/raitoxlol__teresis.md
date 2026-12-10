@@ -1,6 +1,6 @@
 # raitoxlol/teresis
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
 
 **给 AI agent 提供共享本地长期记忆的 MCP 服务器**
 
@@ -40,6 +40,18 @@ Teresis 将多个 AI agent（Claude Code、Codex、Cursor、Hermes 等）的记�
 > L3: *τήρησις* ("faithful keeping") — shared local memory for your AI agents. Tell Claude Code, Codex,
 > L5: keeps it safely on your machine in one SQLite file.
 > L10: search for paraphrased questions? Point `TERESIS_EMBED` at Ollama or any OpenAI-compatible server
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raitoxlol/teresis 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-09 3 → 2026-12-10 9（+6）
 
 
 ---

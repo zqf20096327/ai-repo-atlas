@@ -1,6 +1,6 @@
 # azavea/raster-vision
 
-⭐ 2,250 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/azavea/raster-vision) · [官网](https://docs.rastervision.io) · 组织维护
+⭐ 2,251 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/azavea/raster-vision) · [官网](https://docs.rastervision.io) · 组织维护
 
 **面向开发者与遥感分析者的卫星/航拍影像深度学习库与框架**
 
@@ -46,13 +46,13 @@ Raster Vision 是一个开源 Python 库与框架，用于在卫星、航拍及�
 
 ```mermaid
 xychart-beta
-    title "azavea/raster-vision 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 2245 --> 2251
-    line [2247, 2248, 2247, 2246, 2247, 2248, 2250]
+    title "azavea/raster-vision 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2245 --> 2252
+    line [2247, 2248, 2247, 2246, 2247, 2248, 2250, 2251]
 ```
 
-2026-11-10 2,247 → 2026-12-09 2,250（+3）
+2026-11-11 2,247 → 2026-12-10 2,251（+4）
 
 
 ---

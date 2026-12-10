@@ -1,6 +1,6 @@
 # felipebossolani/roadmap-engenharia-ia
 
-⭐ 61 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
+⭐ 92 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
 
 **面向 AI 工程学习者的 11 阶段葡语学习路线图**
 
@@ -39,6 +39,18 @@
 
 > L7: São 11 etapas, da base de backend até arquitetura de produto. Cada etapa tem os tópicos e pelo menos três fontes par
 > L9: Fontes marcadas com 🇧🇷 têm versão em português.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "felipebossolani/roadmap-engenharia-ia 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 58 --> 95
+    line [61, 92]
+```
+
+2026-12-09 61 → 2026-12-10 92（+31）
 
 
 ---

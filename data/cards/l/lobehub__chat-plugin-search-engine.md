@@ -1,6 +1,6 @@
 # lobehub/chat-plugin-search-engine
 
-⭐ 47 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/chat-plugin-search-engine) · [官网](https://search-engine.chat-plugin.lobehub.com) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugin-search-engine) · [官网](https://search-engine.chat-plugin.lobehub.com) · 组织维护
 
 **LobeChat 插件：接入 SerpApi 搜索引擎供对话调用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-search-engine 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-10 47 → 2026-12-09 47（+0）
+2026-11-11 47 → 2026-12-10 47（+0）
 
 
 ---

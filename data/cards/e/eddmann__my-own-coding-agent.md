@@ -1,6 +1,6 @@
 # eddmann/my-own-coding-agent
 
-⭐ 19 · Python · 推送 2026-04-22 · [GitHub](https://github.com/eddmann/my-own-coding-agent) · 个人维护
+⭐ 20 · Python · 推送 2026-04-22 · [GitHub](https://github.com/eddmann/my-own-coding-agent) · 个人维护
 
 **教学用可扩展 Python 编码 Agent 框架，支持多 LLM 提供方**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eddmann/my-own-coding-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

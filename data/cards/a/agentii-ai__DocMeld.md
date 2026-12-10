@@ -46,12 +46,12 @@ Python 库与 CLI，将 PDF、Word、PowerPoint 文档经 Bronze→Silver→Gold
 ```mermaid
 xychart-beta
     title "agentii-ai/DocMeld 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-10 101 → 2026-12-09 101（+0）
+2026-11-11 101 → 2026-12-10 101（+0）
 
 
 ---

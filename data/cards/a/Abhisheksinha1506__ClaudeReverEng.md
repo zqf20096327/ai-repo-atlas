@@ -39,6 +39,18 @@
 > L4: > This repository contains **research documentation** reconstructed from the public npm package and source map analy
 > L16: - **Documentation Files**: 33 comprehensive analysis documents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abhisheksinha1506/ClaudeReverEng 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-09 11 → 2026-12-10 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cc2d7c53e2ff` · [字段定义](../../DATASET.md)*

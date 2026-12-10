@@ -1,6 +1,6 @@
 # alibaba/pipcook
 
-⭐ 2,591 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/alibaba/pipcook) · [官网](https://alibaba.github.io/pipcook/) · 组织维护 · 中文 README
+⭐ 2,591 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/alibaba/pipcook) · [官网](https://alibaba.github.io/pipcook/) · 组织维护 · 中文 README
 
 **面向 Web 工程师的 JavaScript 机器学习应用框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/pipcook 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 2587 --> 2592
     line [2591, 2590, 2589, 2588, 2589, 2591, 2591]
 ```
 
-2026-11-10 2,591 → 2026-12-09 2,591（+0）
+2026-11-11 2,591 → 2026-12-10 2,591（+0）
 
 
 ---

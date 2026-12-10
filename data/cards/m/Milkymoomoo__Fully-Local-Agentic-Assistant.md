@@ -1,6 +1,6 @@
 # Milkymoomoo/Fully-Local-Agentic-Assistant
 
-⭐ 3 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
+⭐ 3 · Kotlin · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
 
 **无 Google 服务的全离线 Android 语音 AI 助手**
 
@@ -41,6 +41,18 @@
 > L7: **A private, offline Android voice assistant with no Google services.** Wake word, local AI chat, natural voices,
 > L74: llama.cpp GGUF models (Qwen 2.5, Llama 3.2, Dolphin; 0.5B–4B) with a JSON tool grammar (23 tools), KV-prefix reuse,
 > L11: Everything runs on your phone. No account, no cloud, no API keys, no analytics, no Google Play Services.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Milkymoomoo/Fully-Local-Agentic-Assistant 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

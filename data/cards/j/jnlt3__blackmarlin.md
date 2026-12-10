@@ -1,6 +1,6 @@
 # jnlt3/blackmarlin
 
-⭐ 106 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jnlt3/blackmarlin) · 个人维护
+⭐ 106 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/jnlt3/blackmarlin) · 个人维护
 
 **Rust 编写的 UCI 国际象棋引擎，NNUE 评估与 alpha-beta 搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jnlt3/blackmarlin 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 104 --> 107
     line [105, 106, 106]
 ```
 
-2026-11-10 105 → 2026-12-09 106（+1）
+2026-11-11 105 → 2026-12-10 106（+1）
 
 
 ---

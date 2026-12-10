@@ -1,6 +1,6 @@
 # igo9go/laravel-ai-saas
 
-⭐ 19 · PHP · 推送 2025-12-13 · [GitHub](https://github.com/igo9go/laravel-ai-saas) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发者的 Laravel AI SaaS 全功能起步模板**
 

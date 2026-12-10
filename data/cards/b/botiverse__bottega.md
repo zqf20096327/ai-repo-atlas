@@ -1,6 +1,6 @@
 # botiverse/bottega
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/botiverse/bottega) · [官网](https://www.npmjs.com/package/@botiverse/bottega) · 组织维护
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/botiverse/bottega) · [官网](https://www.npmjs.com/package/@botiverse/bottega) · 组织维护
 
 **让 agent 状态存于应用而非上下文的 AI 编码/任务 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "botiverse/bottega 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
+    title "botiverse/bottega 星数(近 9 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 254
-    line [21, 165, 216, 221, 228, 229, 230, 233]
+    line [21, 165, 216, 221, 228, 229, 230, 233, 233]
 ```
 
-2026-11-30 21 → 2026-12-09 233（+212）
+2026-11-30 21 → 2026-12-10 233（+212）
 
 
 ---

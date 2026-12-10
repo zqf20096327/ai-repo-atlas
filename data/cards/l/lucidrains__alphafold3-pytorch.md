@@ -1,6 +1,6 @@
 # lucidrains/alphafold3-pytorch
 
-⭐ 1,699 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
+⭐ 1,701 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
 
 **PyTorch 实现的 AlphaFold 3 蛋白质结构预测模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucidrains/alphafold3-pytorch 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-09"]
+    title "lucidrains/alphafold3-pytorch 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1697 --> 1703
-    line [1700, 1702, 1700, 1699, 1698, 1699, 1700, 1699]
+    line [1700, 1702, 1700, 1699, 1698, 1699, 1700, 1699, 1701]
 ```
 
-2026-11-10 1,700 → 2026-12-09 1,699（-1）
+2026-11-11 1,700 → 2026-12-10 1,701（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SonderSaid/ComfyUI-Sonder-Editor
 
-⭐ 59 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
+⭐ 58 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
 
 **ComfyUI 时间线视频编辑器：管理场景并迭代生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SonderSaid/ComfyUI-Sonder-Editor 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 28 --> 61
-    line [30, 41, 45, 48, 49, 51, 53, 55, 56, 57, 59, 59]
+    title "SonderSaid/ComfyUI-Sonder-Editor 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 40 --> 60
+    line [41, 45, 48, 49, 51, 53, 55, 56, 57, 59, 58]
 ```
 
-2026-11-10 30 → 2026-12-09 59（+29）
+2026-11-11 41 → 2026-12-10 58（+17）
 
 
 ---

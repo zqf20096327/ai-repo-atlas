@@ -1,6 +1,6 @@
 # Cognipeer/to-markdown
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cognipeer/to-markdown) · [官网](https://docs.cognipeer.com/to-markdown/) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cognipeer/to-markdown) · [官网](https://docs.cognipeer.com/to-markdown/) · 组织维护
 
 **面向 LLM/RAG 摄取的多格式文件转 Markdown 的 TypeScript 库**
 
@@ -46,12 +46,12 @@ TypeScript 工具库，将 PDF、DOC/DOCX、Excel、PowerPoint、HTML、EPUB、n
 ```mermaid
 xychart-beta
     title "Cognipeer/to-markdown 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

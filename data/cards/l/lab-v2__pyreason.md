@@ -1,6 +1,6 @@
 # lab-v2/pyreason
 
-⭐ 357 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/lab-v2/pyreason) · [官网](https://pyreason.syracuse.edu/) · 组织维护
+⭐ 359 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/lab-v2/pyreason) · [官网](https://pyreason.syracuse.edu/) · 组织维护
 
 **面向研究者的可解释图逻辑推理库**
 
@@ -44,13 +44,13 @@ PyReason 是一个可解释的推理软件包：用户定义逻辑规则与事�
 
 ```mermaid
 xychart-beta
-    title "lab-v2/pyreason 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 354 --> 358
-    line [355, 356, 355, 356, 355, 356, 357]
+    title "lab-v2/pyreason 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 354 --> 360
+    line [355, 356, 355, 356, 355, 356, 357, 359]
 ```
 
-2026-11-10 355 → 2026-12-09 357（+2）
+2026-11-11 355 → 2026-12-10 359（+4）
 
 
 ---

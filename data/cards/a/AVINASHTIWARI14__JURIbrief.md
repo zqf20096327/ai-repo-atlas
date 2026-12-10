@@ -1,6 +1,6 @@
 # AVINASHTIWARI14/JURIbrief
 
-⭐ 18 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/AVINASHTIWARI14/JURIbrief) · [官网](https://legal-ease-ai-sand.vercel.app) · 个人维护
+⭐ 17 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/AVINASHTIWARI14/JURIbrief) · [官网](https://legal-ease-ai-sand.vercel.app) · 个人维护
 
 **面向消费者的法律文档 AI 助手：摘要、风险识别与问答**
 
@@ -45,12 +45,12 @@ React + Node.js 的 Web 应用，用户上传 PDF/DOCX/TXT 法律文档或粘贴
 ```mermaid
 xychart-beta
     title "AVINASHTIWARI14/JURIbrief 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 17（-1）
 
 
 ---

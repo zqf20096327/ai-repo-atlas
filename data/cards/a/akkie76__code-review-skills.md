@@ -1,6 +1,6 @@
 # akkie76/code-review-skills
 
-⭐ 94 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/akkie76/code-review-skills) · [官网](https://gihyo.jp/book/2026/978-4-297-15768-5) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/akkie76/code-review-skills) · [官网](https://gihyo.jp/book/2026/978-4-297-15768-5) · 个人维护
 
 **面向 Codex 与 Claude Code 的证据驱动代码审查 Skill**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "akkie76/code-review-skills 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 87 --> 95
-    line [88, 89, 90, 91, 92, 93, 94, 94]
+    title "akkie76/code-review-skills 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 88 --> 96
+    line [89, 90, 91, 92, 93, 94, 95]
 ```
 
-2026-11-10 88 → 2026-12-09 94（+6）
+2026-11-11 89 → 2026-12-10 95（+6）
 
 
 ---

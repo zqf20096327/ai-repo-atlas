@@ -1,6 +1,6 @@
 # NanoNets/nanoindex
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/NanoNets/nanoindex) · [官网](https://nanoindex.nanonets.com) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NanoNets/nanoindex) · [官网](https://nanoindex.nanonets.com) · 组织维护
 
 **长文档 Agentic RAG 框架：树与实体图导航，答案精确到像素级引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NanoNets/nanoindex 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-12-10"]
     y-axis "stars" 70 --> 74
     line [71, 72, 73, 73]
 ```
 
-2026-11-10 71 → 2026-12-09 73（+2）
+2026-11-11 71 → 2026-12-10 73（+2）
 
 
 ---

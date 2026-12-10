@@ -1,6 +1,6 @@
 # ViviQuan/agnescode
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ViviQuan/agnescode) · [官网](https://github.com/ViviQuan/agnescode) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ViviQuan/agnescode) · [官网](https://github.com/ViviQuan/agnescode) · 个人维护 · 中文 README
 
 **内置免费 Agnes AI 的终端 AI 编程 Agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ViviQuan/agnescode 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    title "ViviQuan/agnescode 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-04 10 → 2026-12-09 11（+1）
+2026-12-04 10 → 2026-12-10 11（+1）
 
 
 ---

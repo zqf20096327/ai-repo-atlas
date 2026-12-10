@@ -1,6 +1,6 @@
 # atlas-bear/osint-ai-guide
 
-⭐ 102 · Python · CC-BY-4.0 · 推送 2026-10-14 · [GitHub](https://github.com/atlas-bear/osint-ai-guide) · [官网](https://library.ab-labs.io/osint-ai-guide/) · 组织维护
+⭐ 103 · Python · CC-BY-4.0 · 推送 2026-10-14 · [GitHub](https://github.com/atlas-bear/osint-ai-guide) · [官网](https://library.ab-labs.io/osint-ai-guide/) · 组织维护
 
 **AI 应用于 OSINT 情报工作的实践指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atlas-bear/osint-ai-guide 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 98 --> 103
-    line [99, 100, 101, 102, 102]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 98 --> 104
+    line [99, 100, 101, 102, 103]
 ```
 
-2026-11-10 99 → 2026-12-09 102（+3）
+2026-11-11 99 → 2026-12-10 103（+4）
 
 
 ---

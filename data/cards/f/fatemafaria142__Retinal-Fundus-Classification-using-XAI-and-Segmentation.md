@@ -1,6 +1,6 @@
 # fatemafaria142/Retinal-Fundus-Classification-using-XAI-and-Segmentation
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-08-29 · [GitHub](https://github.com/fatemafaria142/Retinal-Fundus-Classification-using-XAI-and-Segmentation) · 组织维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-08-29 · [GitHub](https://github.com/fatemafaria142/Retinal-Fundus-Classification-using-XAI-and-Segmentation) · 组织维护
 
 **眼底图像分类与视网膜血管分割研究：CNN+XAI 对比实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fatemafaria142/Retinal-Fundus-Classification-using-XAI-and-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 11（-1）
 
 
 ---

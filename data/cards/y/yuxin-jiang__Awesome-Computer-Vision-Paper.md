@@ -1,6 +1,6 @@
 # yuxin-jiang/Awesome-Computer-Vision-Paper
 
-⭐ 14 · 推送 2025-12-14 · [GitHub](https://github.com/yuxin-jiang/Awesome-Computer-Vision-Paper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算机视觉论文分层分类清单：异常检测/生成/3D 等方向**
 

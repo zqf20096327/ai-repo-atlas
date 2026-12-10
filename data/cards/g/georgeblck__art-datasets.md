@@ -1,6 +1,6 @@
 # georgeblck/art-datasets
 
-⭐ 36 · 推送 2026-06-23 · [GitHub](https://github.com/georgeblck/art-datasets) · 个人维护
+⭐ 37 · 推送 2026-06-23 · [GitHub](https://github.com/georgeblck/art-datasets) · 个人维护
 
 **机器学习艺术数据集策展清单：90+ 研究数据集与博物馆馆藏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeblck/art-datasets 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-10 36 → 2026-12-09 36（+0）
+2026-11-11 36 → 2026-12-10 37（+1）
 
 
 ---

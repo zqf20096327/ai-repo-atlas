@@ -1,6 +1,6 @@
 # Ignitic-AI/ignitic
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Ignitic-AI/ignitic) · [官网](https://igniticai.hinterbuild.com/) · 组织维护
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Ignitic-AI/ignitic) · [官网](https://igniticai.hinterbuild.com/) · 组织维护
 
 **自托管的电商运营 AI 代理平台：一个聊天入口驱动 14 个专家代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ignitic-AI/ignitic 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18]
+    title "Ignitic-AI/ignitic 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-10 13 → 2026-12-09 18（+5）
+2026-11-11 13 → 2026-12-10 19（+6）
 
 
 ---

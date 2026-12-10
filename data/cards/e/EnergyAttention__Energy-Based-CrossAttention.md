@@ -46,12 +46,12 @@ NeurIPS 2023 论文 Energy-Based Cross Attention 的官方实现：在 UNet2DCon
 ```mermaid
 xychart-beta
     title "EnergyAttention/Energy-Based-CrossAttention 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-12-03 51 → 2026-12-09 51（+0）
+2026-12-03 51 → 2026-12-10 51（+0）
 
 
 ---

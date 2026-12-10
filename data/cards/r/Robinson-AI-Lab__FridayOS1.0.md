@@ -1,6 +1,6 @@
 # Robinson-AI-Lab/FridayOS1.0
 
-⭐ 902 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Robinson-AI-Lab/FridayOS1.0) · [官网](https://github.com/Robinson-AI-Lab/FridayOS1.0/blob/main/docs/DEPLOYMENT.md) · 组织维护 · 中文 README
+⭐ 903 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Robinson-AI-Lab/FridayOS1.0) · [官网](https://github.com/Robinson-AI-Lab/FridayOS1.0/blob/main/docs/DEPLOYMENT.md) · 组织维护 · 中文 README
 
 **本地优先的 AI 第二大脑方法论与 Markdown 知识管理蓝图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Robinson-AI-Lab/FridayOS1.0 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 896 --> 903
-    line [897, 898, 899, 900, 902, 902]
+    title "Robinson-AI-Lab/FridayOS1.0 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 897 --> 904
+    line [898, 899, 900, 902, 903]
 ```
 
-2026-11-10 897 → 2026-12-09 902（+5）
+2026-11-11 898 → 2026-12-10 903（+5）
 
 
 ---

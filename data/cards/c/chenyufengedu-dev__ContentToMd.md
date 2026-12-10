@@ -1,6 +1,6 @@
 # chenyufengedu-dev/ContentToMd
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chenyufengedu-dev/ContentToMd) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chenyufengedu-dev/ContentToMd) · 个人维护 · 中文 README
 
 **把视频、音频、截图、PDF 整理成 Markdown 笔记存入 Obsidian 的 Windows 工具**
 
@@ -45,12 +45,12 @@ Tauri + Vue 构建的 Windows 桌面应用：将本地视频、音频、截图�
 ```mermaid
 xychart-beta
     title "chenyufengedu-dev/ContentToMd 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-11-10 4 → 2026-12-09 6（+2）
+2026-11-11 4 → 2026-12-10 6（+2）
 
 
 ---

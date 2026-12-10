@@ -1,6 +1,6 @@
 # ayeshakhalid13/LoopEngineering-CrashCourse
 
-⭐ 16 · JavaScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/ayeshakhalid13/LoopEngineering-CrashCourse) · [官网](https://ayeshakhalid192007-dev.github.io/loop-lab/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/ayeshakhalid13/LoopEngineering-CrashCourse) · [官网](https://ayeshakhalid192007-dev.github.io/loop-lab/) · 个人维护
 
 **AI agent 循环工程免费课程：14 步、20 个循环套件与认证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ayeshakhalid13/LoopEngineering-CrashCourse 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

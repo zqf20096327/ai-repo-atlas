@@ -1,6 +1,6 @@
 # BioMedIA-MBZUAI/FetalCLIP
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/BioMedIA-MBZUAI/FetalCLIP) · [官网](https://biomedia-mbzuai.github.io/FetalCLIP/) · 组织维护
+⭐ 82 · Python · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/BioMedIA-MBZUAI/FetalCLIP) · [官网](https://biomedia-mbzuai.github.io/FetalCLIP/) · 组织维护
 
 **面向胎儿超声图像分析的视觉-语言基础模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BioMedIA-MBZUAI/FetalCLIP 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 80, 81]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 80, 81, 82]
 ```
 
-2026-11-10 79 → 2026-12-09 81（+2）
+2026-11-11 80 → 2026-12-10 82（+2）
 
 
 ---

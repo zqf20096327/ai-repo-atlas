@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pioneer666-user/aftertaste-reader 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-09"]
+    title "pioneer666-user/aftertaste-reader 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 15
-    line [10, 13, 14]
+    line [10, 13, 14, 14]
 ```
 
-2026-11-27 10 → 2026-12-09 14（+4）
+2026-11-27 10 → 2026-12-10 14（+4）
 
 
 ---

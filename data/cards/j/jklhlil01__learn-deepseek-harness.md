@@ -1,6 +1,6 @@
 # jklhlil01/learn-deepseek-harness
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
 
 **从零手写 Agent 内核的 DeepSeek Harness 10 章中文实战教程**
 
@@ -39,6 +39,18 @@
 
 > L17:  10 章渐进式 TypeScript 教程 · 每章仅 15～85 行核心代码 · 100% 严格对照 DeepSeek 官方开源项目 <code>deepseek-ai/deepseek-harness</code> 真实源码
 > L65:  - 每一章都严格对应 `deepseek-ai/deepseek-harness` 官方仓库里的真实包目录（`packages/...`）、核心服务（`ctx.*`）与官方架构文档（`docs/subsystems/*.zh.m
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jklhlil01/learn-deepseek-harness 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-09 4 → 2026-12-10 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fergana-Labs/stash
 
-⭐ 348 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Fergana-Labs/stash) · [官网](https://www.joinstash.ai) · 组织维护
+⭐ 348 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Fergana-Labs/stash) · [官网](https://www.joinstash.ai) · 组织维护
 
 **为 agent 捕捉经验轨迹并沉淀为可复用知识与技能的基础设施**
 
@@ -45,12 +45,12 @@ Stash 提供开源基础设施：通过 hooks 或 API 采集 agent 运行记录�
 ```mermaid
 xychart-beta
     title "Fergana-Labs/stash 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10"]
     y-axis "stars" 342 --> 349
     line [343, 344, 345, 346, 347, 348, 348]
 ```
 
-2026-11-10 343 → 2026-12-09 348（+5）
+2026-11-11 343 → 2026-12-10 348（+5）
 
 
 ---

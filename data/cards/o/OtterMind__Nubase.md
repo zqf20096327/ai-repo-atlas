@@ -1,6 +1,6 @@
 # OtterMind/Nubase
 
-⭐ 621 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OtterMind/Nubase) · [官网](https://nubase.ai) · 组织维护 · 中文 README
+⭐ 600 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OtterMind/Nubase) · [官网](https://nubase.ai) · 组织维护 · 中文 README
 
 **面向 AI 编码 agent 的自托管后端平台，八模块一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OtterMind/Nubase 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 619 --> 624
-    line [621, 622, 623, 621, 620, 621, 621]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 598 --> 625
+    line [621, 622, 623, 621, 620, 621, 600]
 ```
 
-2026-11-10 621 → 2026-12-09 621（+0）
+2026-11-11 621 → 2026-12-10 600（-21）
 
 
 ---

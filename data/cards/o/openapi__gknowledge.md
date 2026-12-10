@@ -1,6 +1,6 @@
 # openapi/gknowledge
 
-⭐ 31 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
 
 **GNOME 原生知识工作站：把文档变成 LLM 维护的知识库**
 
@@ -46,13 +46,13 @@ GTK 4/Libadwaita 桌面应用，实现 Karpathy 的 LLM Wiki 模式：用户放�
 
 ```mermaid
 xychart-beta
-    title "openapi/gknowledge 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    title "openapi/gknowledge 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-10 28 → 2026-12-09 31（+3）
+2026-11-11 29 → 2026-12-10 32（+3）
 
 
 ---

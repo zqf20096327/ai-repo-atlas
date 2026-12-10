@@ -1,6 +1,6 @@
 # sb-ai-lab/RePlay
 
-⭐ 417 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sb-ai-lab/RePlay) · [官网](https://sb-ai-lab.github.io/RePlay/) · 组织维护
+⭐ 416 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sb-ai-lab/RePlay) · [官网](https://sb-ai-lab.github.io/RePlay/) · 组织维护
 
 **推荐系统全流程开发与评估框架：数据处理到上线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sb-ai-lab/RePlay 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 416 --> 418
-    line [417, 417]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 415 --> 418
+    line [417, 416]
 ```
 
-2026-11-10 417 → 2026-12-09 417（+0）
+2026-11-11 417 → 2026-12-10 416（-1）
 
 
 ---

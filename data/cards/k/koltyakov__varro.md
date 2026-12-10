@@ -1,6 +1,6 @@
 # koltyakov/varro
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
 
 **VS Code 中的 OpenCode 工作台：项目感知聊天与并行会话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "koltyakov/varro 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 26 --> 32
-    line [27, 28, 29, 30, 31, 31]
+    title "koltyakov/varro 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-27", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 31（+4）
+2026-11-11 28 → 2026-12-10 31（+3）
 
 
 ---

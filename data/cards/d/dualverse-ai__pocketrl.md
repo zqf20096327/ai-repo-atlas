@@ -1,6 +1,6 @@
 # dualverse-ai/pocketrl
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
+⭐ 142 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
 
 **面向 LLM 调优者的低成本 RLVR 训练库：7B 单卡 RTX 5090 可训**
 
@@ -45,13 +45,13 @@ PocketRL 是一个内存高效、面向 RLVR（可验证奖励强化学习）训
 
 ```mermaid
 xychart-beta
-    title "dualverse-ai/pocketrl 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 38 --> 146
-    line [47, 102, 115, 121, 124, 132, 137]
+    title "dualverse-ai/pocketrl 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 38 --> 151
+    line [47, 102, 115, 121, 124, 132, 137, 142]
 ```
 
-2026-12-02 47 → 2026-12-09 137（+90）
+2026-12-02 47 → 2026-12-10 142（+95）
 
 
 ---

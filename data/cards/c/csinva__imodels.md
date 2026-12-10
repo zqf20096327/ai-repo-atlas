@@ -1,6 +1,6 @@
 # csinva/imodels
 
-⭐ 1,631 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 个人维护
+⭐ 1,631 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 个人维护
 
 **给数据科学者的可解释预测建模 Python 库，兼容 sklearn**
 
@@ -45,12 +45,12 @@ imodels 提供 20 余种可解释模型的统一接口，涵盖规则集（RuleF
 ```mermaid
 xychart-beta
     title "csinva/imodels 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-10"]
     y-axis "stars" 1629 --> 1633
     line [1630, 1631, 1632, 1631, 1630, 1631, 1631]
 ```
 
-2026-11-10 1,630 → 2026-12-09 1,631（+1）
+2026-11-11 1,630 → 2026-12-10 1,631（+1）
 
 
 ---

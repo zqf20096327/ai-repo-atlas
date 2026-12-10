@@ -1,6 +1,6 @@
 # aceHubert/newapi-ai-check-in
 
-⭐ 275 · Python · BSD-2-Clause · 推送 2026-12-01 · [GitHub](https://github.com/aceHubert/newapi-ai-check-in) · [官网](https://anyrouter.top/register?aff=ZXtq) · 个人维护 · 中文 README
+⭐ 276 · Python · BSD-2-Clause · 推送 2026-12-01 · [GitHub](https://github.com/aceHubert/newapi-ai-check-in) · [官网](https://anyrouter.top/register?aff=ZXtq) · 个人维护 · 中文 README
 
 **newapi.ai 站点多账号自动签到脚本，跑在 GitHub Actions**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aceHubert/newapi-ai-check-in 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 272 --> 276
-    line [274, 273, 274, 275, 274, 275, 274, 275, 275]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 272 --> 277
+    line [274, 273, 274, 275, 274, 275, 274, 275, 276]
 ```
 
-2026-11-10 274 → 2026-12-09 275（+1）
+2026-11-11 274 → 2026-12-10 276（+2）
 
 
 ---

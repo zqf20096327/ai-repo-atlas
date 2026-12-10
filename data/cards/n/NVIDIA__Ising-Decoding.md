@@ -1,6 +1,6 @@
 # NVIDIA/Ising-Decoding
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/Ising-Decoding) · [官网](https://developer.nvidia.com/ising) · 组织维护
+⭐ 126 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/Ising-Decoding) · [官网](https://developer.nvidia.com/ising) · 组织维护
 
 **为量子纠错解码器提供 AI 训练配方与预训练模型**
 
@@ -46,12 +46,12 @@ NVIDIA 发布的量子纠错（QEC）解码器训练配方库：神经网络读�
 ```mermaid
 xychart-beta
     title "NVIDIA/Ising-Decoding 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 121 --> 126
-    line [122, 124, 125, 125]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 121 --> 127
+    line [122, 124, 125, 126]
 ```
 
-2026-11-08 122 → 2026-12-09 125（+3）
+2026-11-11 122 → 2026-12-10 126（+4）
 
 
 ---

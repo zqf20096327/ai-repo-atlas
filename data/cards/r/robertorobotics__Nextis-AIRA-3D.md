@@ -1,6 +1,6 @@
 # robertorobotics/Nextis-AIRA-3D
 
-⭐ 268 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/robertorobotics/Nextis-AIRA-3D) · [官网](https://www.nextis.tech/hardware) · 组织维护
+⭐ 269 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/robertorobotics/Nextis-AIRA-3D) · [官网](https://www.nextis.tech/hardware) · 组织维护
 
 **3D 打印 7 自由度机械臂，原生接入 LeRobot 做模仿学习**
 
@@ -45,12 +45,12 @@ Nextis 开发的可 3D 打印 7 自由度（6+夹爪）机械臂，作为 LeRobo
 ```mermaid
 xychart-beta
     title "robertorobotics/Nextis-AIRA-3D 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 265 --> 269
-    line [266, 267, 268, 268]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 265 --> 270
+    line [266, 267, 268, 269]
 ```
 
-2026-11-10 266 → 2026-12-09 268（+2）
+2026-11-11 266 → 2026-12-10 269（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Albatany/ship-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-09"]
+    title "Albatany/ship-skill 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-10"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-11-30 6 → 2026-12-09 7（+1）
+2026-11-30 6 → 2026-12-10 7（+1）
 
 
 ---

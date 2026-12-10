@@ -1,6 +1,6 @@
 # myroster-ai/roster
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/myroster-ai/roster) · [官网](https://myroster.ai) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/myroster-ai/roster) · [官网](https://myroster.ai) · 组织维护
 
 **自托管 MCP 服务器：让 AI 助手管理多个应用的多个账号**
 
@@ -45,13 +45,13 @@ Roster 是一个自托管的 MCP 服务器，解决同一应用内多账号（�
 
 ```mermaid
 xychart-beta
-    title "myroster-ai/roster 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "myroster-ai/roster 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7]
+    line [3, 5, 6, 7, 7]
 ```
 
-2026-12-03 3 → 2026-12-09 7（+4）
+2026-12-03 3 → 2026-12-10 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # chatvia/chatvia
 
-⭐ 53 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/chatvia/chatvia) · [官网](https://chatvia.ai) · 组织维护
+⭐ 53 · PHP · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chatvia/chatvia) · [官网](https://chatvia.ai) · 组织维护
 
 **自托管 AI 聊天 agent 平台：基于自有知识库回答，多渠道部署**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chatvia/chatvia 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-09"]
+    title "chatvia/chatvia 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-10"]
     y-axis "stars" 51 --> 55
-    line [53, 54, 53, 52, 53, 53]
+    line [54, 53, 52, 53, 53]
 ```
 
-2026-11-10 53 → 2026-12-09 53（+0）
+2026-11-11 54 → 2026-12-10 53（-1）
 
 
 ---

@@ -37,6 +37,18 @@
 
 > L1: # [This repo has been deprecated, the latest version of ForexGPT is closed-sourced, visit (https://forex-gpt.ai) to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hatgit/forex-gpt 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-09 18 → 2026-12-10 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `8b181f59b552` · [字段定义](../../DATASET.md)*

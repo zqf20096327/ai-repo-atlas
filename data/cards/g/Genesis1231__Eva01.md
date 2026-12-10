@@ -1,6 +1,6 @@
 # Genesis1231/Eva01
 
-⭐ 24 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/Genesis1231/Eva01) · [官网](https://genesis1231.github.io/Eva01/journal) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/Genesis1231/Eva01) · [官网](https://genesis1231.github.io/Eva01/journal) · 个人维护
 
 **拥有自主内在状态的多模态 AI 存在体实验项目**
 
@@ -45,12 +45,12 @@ Eva01 是一个持续运行的自主 agent 实验项目，定位为非助手型 
 ```mermaid
 xychart-beta
     title "Genesis1231/Eva01 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-10 23 → 2026-12-09 24（+1）
+2026-11-11 23 → 2026-12-10 25（+2）
 
 
 ---

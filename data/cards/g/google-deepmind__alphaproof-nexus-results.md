@@ -1,6 +1,6 @@
 # google-deepmind/alphaproof-nexus-results
 
-⭐ 337 · Lean · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/google-deepmind/alphaproof-nexus-results) · 组织维护
+⭐ 338 · Lean · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/google-deepmind/alphaproof-nexus-results) · 组织维护
 
 **AlphaProof Nexus 论文产出的 Lean 形式化证明与自然语言证明结果集**
 
@@ -45,12 +45,12 @@ Google DeepMind 发布的证明数据仓库：收录 AlphaProof Nexus 成功发�
 ```mermaid
 xychart-beta
     title "google-deepmind/alphaproof-nexus-results 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 323 --> 338
-    line [324, 325, 326, 327, 328, 329, 332, 334, 335, 337, 337]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 323 --> 339
+    line [324, 325, 326, 327, 328, 329, 332, 334, 335, 337, 338]
 ```
 
-2026-11-10 324 → 2026-12-09 337（+13）
+2026-11-11 324 → 2026-12-10 338（+14）
 
 
 ---

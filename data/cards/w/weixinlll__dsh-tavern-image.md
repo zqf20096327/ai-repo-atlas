@@ -1,6 +1,6 @@
 # weixinlll/dsh-tavern-image
 
-⭐ 22 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/weixinlll/dsh-tavern-image) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/weixinlll/dsh-tavern-image) · 个人维护 · 中文 README
 
 **DSH Tavern 的剧情配图插件：读取正文选场景并接生图服务出图**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "weixinlll/dsh-tavern-image 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 20, 21, 22]
+    title "weixinlll/dsh-tavern-image 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 24
+    line [17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-10 17 → 2026-12-09 22（+5）
+2026-11-11 17 → 2026-12-10 23（+6）
 
 
 ---

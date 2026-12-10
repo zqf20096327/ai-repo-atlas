@@ -47,12 +47,12 @@ MCP 服务器，向 Claude Desktop、Claude Code 等 AI 客户端暴露 58 个�
 ```mermaid
 xychart-beta
     title "exileum/meta-mcp 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

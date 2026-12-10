@@ -1,6 +1,6 @@
 # bytedance/AnewOmni
 
-⭐ 114 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/bytedance/AnewOmni) · [官网](https://www.biorxiv.org/content/10.64898/2026.03.12.711044) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/bytedance/AnewOmni) · [官网](https://www.biorxiv.org/content/10.64898/2026.03.12.711044) · 组织维护
 
 **全原子生成模型：面向靶蛋白设计与生成分子/多肽/抗体结合物**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/AnewOmni 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 110 --> 115
-    line [111, 112, 113, 114, 114]
+    title "bytedance/AnewOmni 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 111 --> 116
+    line [112, 113, 114, 115]
 ```
 
-2026-11-08 111 → 2026-12-09 114（+3）
+2026-11-11 112 → 2026-12-10 115（+3）
 
 
 ---

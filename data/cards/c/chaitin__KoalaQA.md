@@ -1,6 +1,6 @@
 # chaitin/KoalaQA
 
-⭐ 568 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/chaitin/KoalaQA) · [官网](https://koalaqa.docs.baizhi.cloud) · 组织维护 · 中文 README
+⭐ 567 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/chaitin/KoalaQA) · [官网](https://koalaqa.docs.baizhi.cloud) · 组织维护 · 中文 README
 
 **AI 大模型驱动的开源售后服务社区与智能客服产品**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chaitin/KoalaQA 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-09"]
+    title "chaitin/KoalaQA 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 561 --> 569
-    line [562, 563, 564, 565, 566, 567, 568]
+    line [562, 563, 564, 565, 566, 567, 568, 567]
 ```
 
-2026-11-10 562 → 2026-12-09 568（+6）
+2026-11-11 562 → 2026-12-10 567（+5）
 
 
 ---

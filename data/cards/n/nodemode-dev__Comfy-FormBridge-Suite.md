@@ -40,6 +40,18 @@ ComfyUI 自定义节点包，为应用提供稳定版本化的方式使用用户
 > L3: A ComfyUI custom node pack that gives apps a stable, versioned way to use your own ComfyUI server. An app sends a pi
 > L12: The pack adds its own routes under `/formbridge/v1` on the ComfyUI server you already run. It adds no sign-in, open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nodemode-dev/Comfy-FormBridge-Suite 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `691d2566b47d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kabmo-labs/kabmo
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kabmo-labs/kabmo) · [官网](https://kabmo-labs.github.io/kabmo) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kabmo-labs/kabmo) · [官网](https://kabmo-labs.github.io/kabmo) · 组织维护
 
 **AI 编码 agent 的 Web 控制台与诊断工作台，默认接 omp**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kabmo-labs/kabmo 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-09"]
+    title "kabmo-labs/kabmo 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10"]
     y-axis "stars" 7 --> 16
-    line [8, 9, 10, 11, 12, 13, 14, 15]
+    line [8, 9, 10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-10 8 → 2026-12-09 15（+7）
+2026-11-11 8 → 2026-12-10 15（+7）
 
 
 ---

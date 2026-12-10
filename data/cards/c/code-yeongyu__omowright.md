@@ -1,6 +1,6 @@
 # code-yeongyu/omowright
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/code-yeongyu/omowright) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/code-yeongyu/omowright) · 个人维护
 
 **给 AI agent 用的 Playwright 形态浏览器自动化库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "code-yeongyu/omowright 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-23", "2026-11-26", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    title "code-yeongyu/omowright 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-23", "2026-11-26", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-10 16 → 2026-12-09 21（+5）
+2026-11-11 17 → 2026-12-10 22（+5）
 
 
 ---

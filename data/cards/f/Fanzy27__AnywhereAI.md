@@ -1,6 +1,6 @@
 # Fanzy27/AnywhereAI
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
 
 **自托管的个人 AI 工作区：统一调度多台设备上的编码 agent**
 
@@ -46,13 +46,13 @@ AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，�
 
 ```mermaid
 xychart-beta
-    title "Fanzy27/AnywhereAI 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 55
-    line [7, 22, 51]
+    title "Fanzy27/AnywhereAI 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 79
+    line [7, 22, 51, 73]
 ```
 
-2026-12-06 7 → 2026-12-09 51（+44）
+2026-12-06 7 → 2026-12-10 73（+66）
 
 
 ---

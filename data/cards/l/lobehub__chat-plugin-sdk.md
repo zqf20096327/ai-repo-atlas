@@ -1,6 +1,6 @@
 # lobehub/chat-plugin-sdk
 
-⭐ 76 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lobehub/chat-plugin-sdk) · [官网](https://chat-plugin-sdk.lobehub.com) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugin-sdk) · [官网](https://chat-plugin-sdk.lobehub.com) · 组织维护
 
 **帮助开发者构建 LobeChat Function Calling 插件的 SDK**
 
@@ -45,12 +45,12 @@ LobeHub 维护的 TypeScript SDK，用于创建 LobeChat 的 Function Calling �
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-sdk 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-10 76 → 2026-12-09 76（+0）
+2026-11-11 76 → 2026-12-10 77（+1）
 
 
 ---

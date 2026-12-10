@@ -1,6 +1,6 @@
 # sm-th/oh-my-lisp
 
-⭐ 17 · Clojure · 推送 2026-10-06 · [GitHub](https://github.com/sm-th/oh-my-lisp) · [官网](https://oml.sh) · 个人维护
+⭐ 19 · Clojure · 推送 2026-10-06 · [GitHub](https://github.com/sm-th/oh-my-lisp) · [官网](https://oml.sh) · 个人维护
 
 **Clojure 编写、可运行中修改的最小化编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sm-th/oh-my-lisp 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 17, 19]
 ```
 
-2026-11-10 14 → 2026-12-09 17（+3）
+2026-11-11 14 → 2026-12-10 19（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # synapseorch-ai/synapse-ai
 
-⭐ 344 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/synapseorch-ai/synapse-ai) · [官网](https://synapseorch.com) · 组织维护
+⭐ 344 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/synapseorch-ai/synapse-ai) · [官网](https://synapseorch.com) · 组织维护
 
 **面向企业的可审批 AI 工作流编排与运行平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "synapseorch-ai/synapse-ai 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 337 --> 345
-    line [338, 339, 340, 341, 342, 343, 342, 344, 344]
+    title "synapseorch-ai/synapse-ai 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 338 --> 345
+    line [339, 340, 341, 342, 343, 342, 344, 344]
 ```
 
-2026-11-10 338 → 2026-12-09 344（+6）
+2026-11-11 339 → 2026-12-10 344（+5）
 
 
 ---

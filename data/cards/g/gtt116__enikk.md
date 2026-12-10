@@ -1,6 +1,6 @@
 # gtt116/enikk
 
-⭐ 79 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
 **Windows 电脑操作 Agent：自动操控任意桌面应用，可被 Codex/Claude Code 调用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gtt116/enikk 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    title "gtt116/enikk 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-09", "2026-12-10"]
     y-axis "stars" 76 --> 80
-    line [77, 78, 79]
+    line [77, 78, 79, 79]
 ```
 
-2026-11-10 77 → 2026-12-09 79（+2）
+2026-11-11 77 → 2026-12-10 79（+2）
 
 
 ---

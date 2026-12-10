@@ -1,6 +1,6 @@
 # kinka/mindwire
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
 
 **让 AI 智能体调用网页函数而非点击像素的前端 SDK**
 
@@ -40,6 +40,18 @@
 > L13: 业务页声明几个「页面技能」，智能体就能读页面上的数据、在页面上办事，用的是用户在那个页面的登录态。同一套技能规范有两条传输：
 > L44: packages/mindwire/        @kinka/mindwire：技能规范（core）、页面 SDK、浏览器智能体运行时、对话面板与控制台
 > L58: |`@kinka/mindwire/runtime`|智能体运行时 `AgentRuntime`：模型直连（Anthropic Messages / OpenAI Responses / Chat Completions，或经宿主
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kinka/mindwire 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-09 3 → 2026-12-10 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # duort-project/duort
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/duort-project/duort) · [官网](https://doi.org/10.5281/zenodo.24944506) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/duort-project/duort) · [官网](https://doi.org/10.5281/zenodo.24944506) · 个人维护
 
 **为双系统 VLA/WAM 策略提供实时低延迟推理的服务引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "duort-project/duort 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 10 --> 35
-    line [12, 19, 28, 31, 33]
+    title "duort-project/duort 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 37
+    line [12, 19, 28, 31, 33, 35]
 ```
 
-2026-12-03 12 → 2026-12-09 33（+21）
+2026-12-03 12 → 2026-12-10 35（+23）
 
 
 ---

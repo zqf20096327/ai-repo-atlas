@@ -1,6 +1,6 @@
 # dl-cv/labelme-ai
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/dl-cv/labelme-ai) · 组织维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dl-cv/labelme-ai) · 组织维护 · 中文 README
 
 **基于 LabelMe 深度重开发的图像标注工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dl-cv/labelme-ai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-10 43 → 2026-12-09 43（+0）
+2026-11-11 43 → 2026-12-10 43（+0）
 
 
 ---

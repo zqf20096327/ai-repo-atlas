@@ -1,6 +1,6 @@
 # corticalstack/awesome-foundry-nextgen
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/corticalstack/awesome-foundry-nextgen) · 组织维护
+⭐ 32 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/corticalstack/awesome-foundry-nextgen) · 组织维护
 
 **面向企业 AI 开发者的 Azure Foundry 实操实验手册（16 个 Notebook 实验）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "corticalstack/awesome-foundry-nextgen 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-07", "2026-12-10"]
     y-axis "stars" 28 --> 33
     line [29, 30, 31, 32, 32]
 ```
 
-2026-11-10 29 → 2026-12-09 32（+3）
+2026-11-11 29 → 2026-12-10 32（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Krocean/XLHTML-BD
 
-⭐ 13 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
+⭐ 15 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
 
 **AI 技能：把 HTML 嵌入 Excel 工作表并与单元格双向绑定**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Krocean/XLHTML-BD 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 14
-    line [5, 12, 13]
+    title "Krocean/XLHTML-BD 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 16
+    line [5, 12, 13, 15]
 ```
 
-2026-12-06 5 → 2026-12-09 13（+8）
+2026-12-06 5 → 2026-12-10 15（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # siropkin/robinhood-ai-trading-bot
 
-⭐ 138 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/siropkin/robinhood-ai-trading-bot) · [官网](https://goodbotty.bsky.social) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/siropkin/robinhood-ai-trading-bot) · [官网](https://goodbotty.bsky.social) · 个人维护
 
 **用 OpenAI 分析 RSI/VWAP 等指标并自动执行 Robinhood 交易的脚本**
 
@@ -44,13 +44,13 @@ Python 脚本：从 Robinhood 账户读取自选股与持仓数据，计算 RSI�
 
 ```mermaid
 xychart-beta
-    title "siropkin/robinhood-ai-trading-bot 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-12-05", "2026-12-07", "2026-12-09"]
+    title "siropkin/robinhood-ai-trading-bot 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 132 --> 139
-    line [133, 134, 135, 136, 137, 138]
+    line [133, 134, 135, 136, 137, 138, 137]
 ```
 
-2026-11-10 133 → 2026-12-09 138（+5）
+2026-11-11 133 → 2026-12-10 137（+4）
 
 
 ---

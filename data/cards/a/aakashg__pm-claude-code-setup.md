@@ -1,6 +1,6 @@
 # aakashg/pm-claude-code-setup
 
-⭐ 167 · MIT · 推送 2026-03-04 · [GitHub](https://github.com/aakashg/pm-claude-code-setup) · [官网](https://www.news.aakashg.com/p/pm-os) · 个人维护
+⭐ 166 · MIT · 推送 2026-03-04 · [GitHub](https://github.com/aakashg/pm-claude-code-setup) · [官网](https://www.news.aakashg.com/p/pm-os) · 个人维护
 
 **产品经理的 Claude Code 配置包：CLAUDE.md + 6 技能 + 4 模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aakashg/pm-claude-code-setup 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-10"]
     y-axis "stars" 162 --> 168
-    line [163, 164, 165, 166, 167, 167]
+    line [163, 164, 165, 166, 167, 166]
 ```
 
-2026-11-10 163 → 2026-12-09 167（+4）
+2026-11-11 163 → 2026-12-10 166（+3）
 
 
 ---

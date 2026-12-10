@@ -1,6 +1,6 @@
 # onmyway133/awesome-machine-learning
 
-⭐ 814 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/onmyway133/awesome-machine-learning) · [官网](https://onmyway133.com) · 个人维护
+⭐ 814 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/onmyway133/awesome-machine-learning) · [官网](https://onmyway133.com) · 个人维护
 
 **面向 Swift/iOS 开发者的 CoreML 机器学习资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "onmyway133/awesome-machine-learning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 813 --> 815
     line [814, 814]
 ```
 
-2026-11-10 814 → 2026-12-09 814（+0）
+2026-11-11 814 → 2026-12-10 814（+0）
 
 
 ---

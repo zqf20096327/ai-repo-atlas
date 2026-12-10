@@ -1,6 +1,6 @@
 # rasbt/mlxtend
 
-⭐ 5,195 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/rasbt/mlxtend) · [官网](https://rasbt.github.io/mlxtend/) · 个人维护
+⭐ 5,196 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/rasbt/mlxtend) · [官网](https://rasbt.github.io/mlxtend/) · 个人维护
 
 **Python 数据科学与机器学习任务的扩展工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rasbt/mlxtend 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 5192 --> 5196
-    line [5193, 5195, 5194, 5195, 5194, 5195, 5195]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 5192 --> 5197
+    line [5193, 5195, 5194, 5195, 5194, 5195, 5196]
 ```
 
-2026-11-10 5,193 → 2026-12-09 5,195（+2）
+2026-11-11 5,193 → 2026-12-10 5,196（+3）
 
 
 ---

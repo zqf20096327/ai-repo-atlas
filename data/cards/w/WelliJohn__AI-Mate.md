@@ -1,6 +1,6 @@
 # WelliJohn/AI-Mate
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
 
 **本地优先桌面 AI 工作台：对话、Agent 与办公文档生成**
 
@@ -40,6 +40,18 @@
 
 > L7: 把大模型对话、AI Agent、办公文档生产、工作流自动化装进一个本地优先（local-first）的桌面应用。
 > L129: 不只是聊天。内置 Agent 编排引擎，可自主拆解任务、调用工具、读写工作区文件、生成办公文档，
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WelliJohn/AI-Mate 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

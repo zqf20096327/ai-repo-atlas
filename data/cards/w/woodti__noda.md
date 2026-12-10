@@ -1,6 +1,6 @@
 # woodti/noda
 
-⭐ 4 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/woodti/noda) · 个人维护 · 中文 README
+⭐ 16 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
 
 **macOS 原生无限白板，AI 生成架构图与思维导图**
 
@@ -41,6 +41,18 @@
 > L40: > **拒绝笨重的网页套壳。** 诺达画板（Noda）完全基于 **Swift + SwiftUI + AppKit** 原生构建，遵循 macOS 26 Liquid Glass 设计语言，零 Electron、秒开即用、120
 > L78: - **AI & Skills 架构工作室（`⇧⌘A`）**
 > L135: 不配置任何密钥即可离线使用全部画布、思维导图、表格、画廊与搜索功能。如需启用云端 AI 架构生成：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "woodti/noda 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 17
+    line [4, 16]
+```
+
+2026-12-09 4 → 2026-12-10 16（+12）
 
 
 ---

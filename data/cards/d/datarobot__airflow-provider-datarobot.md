@@ -1,6 +1,6 @@
 # datarobot/airflow-provider-datarobot
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/datarobot/airflow-provider-datarobot) · [官网](https://pypi.org/project/airflow-provider-datarobot/) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/datarobot/airflow-provider-datarobot) · [官网](https://pypi.org/project/airflow-provider-datarobot/) · 组织维护
 
 **将 DataRobot 接入 Apache Airflow 的算子与传感器集成包**
 
@@ -45,12 +45,12 @@ DataRobot 官方维护的 Apache Airflow provider 包，提供 operators、senso
 ```mermaid
 xychart-beta
     title "datarobot/airflow-provider-datarobot 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-10 29 → 2026-12-09 30（+1）
+2026-11-11 29 → 2026-12-10 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hassancs91/SimplerLLM
 
-⭐ 236 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/hassancs91/SimplerLLM) · [官网](https://simplerllm.com) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/hassancs91/SimplerLLM) · [官网](https://simplerllm.com) · 个人维护
 
 **统一接口接入 11 家 LLM 的 Python 库，含故障转移与结构化输出**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hassancs91/SimplerLLM 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 230 --> 237
-    line [231, 232, 233, 234, 235, 236]
+    title "hassancs91/SimplerLLM 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 230 --> 238
+    line [231, 232, 233, 234, 235, 236, 237]
 ```
 
-2026-11-10 231 → 2026-12-09 236（+5）
+2026-11-11 231 → 2026-12-10 237（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # s0rlie/research-grant-mentors
 
-⭐ 26 · CC-BY-4.0 · 推送 2026-11-09 · [GitHub](https://github.com/s0rlie/research-grant-mentors) · 个人维护
+⭐ 26 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/s0rlie/research-grant-mentors) · 个人维护
 
 **三套科研基金申请辅导系统提示词（FRIPRO/ERC/MSCA DN）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "s0rlie/research-grant-mentors 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 26（+1）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

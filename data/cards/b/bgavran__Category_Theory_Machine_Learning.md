@@ -1,6 +1,6 @@
 # bgavran/Category_Theory_Machine_Learning
 
-⭐ 1,558 · Python · 推送 2026-10-02 · [GitHub](https://github.com/bgavran/Category_Theory_Machine_Learning) · 个人维护
+⭐ 1,559 · Python · 推送 2026-12-09 · [GitHub](https://github.com/bgavran/Category_Theory_Machine_Learning) · 个人维护
 
 **范畴论视角研究机器学习的论文清单，按领域分组**
 
@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "bgavran/Category_Theory_Machine_Learning 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 1553 --> 1559
-    line [1554, 1556, 1557, 1558, 1555, 1554, 1555, 1556, 1557, 1558, 1558]
+    title "bgavran/Category_Theory_Machine_Learning 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 1553 --> 1560
+    line [1556, 1557, 1558, 1555, 1554, 1555, 1556, 1557, 1558, 1559]
 ```
 
-2026-11-10 1,554 → 2026-12-09 1,558（+4）
+2026-11-11 1,556 → 2026-12-10 1,559（+3）
 
 
 ---

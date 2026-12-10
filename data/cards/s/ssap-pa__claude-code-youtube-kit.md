@@ -1,6 +1,6 @@
 # ssap-pa/claude-code-youtube-kit
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/ssap-pa/claude-code-youtube-kit) · [官网](https://ssapable.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude Code 学习你的反馈来自动化制作 YouTube 视频的免费工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # trustabl/agent-reliability-skills
 
-⭐ 68 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/trustabl/agent-reliability-skills) · 组织维护
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/trustabl/agent-reliability-skills) · 组织维护
 
 **为仓库生成编程前可靠性技能的 MCP 服务器，供 Claude 类编码 agent 使用**
 
@@ -46,12 +46,12 @@ Trustabl Forge 的 MCP 服务器：读取仓库的依赖清单（package.json、
 ```mermaid
 xychart-beta
     title "trustabl/agent-reliability-skills 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 61 --> 69
-    line [62, 68, 67, 68, 68]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 61 --> 70
+    line [62, 68, 67, 68, 69]
 ```
 
-2026-11-21 62 → 2026-12-09 68（+6）
+2026-11-21 62 → 2026-12-10 69（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # wzhlearning/fNIRSNet
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-05-23 · [GitHub](https://github.com/wzhlearning/fNIRSNet) · [官网](https://ieeexplore.ieee.org/document/10311392) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-05-23 · [GitHub](https://github.com/wzhlearning/fNIRSNet) · [官网](https://ieeexplore.ieee.org/document/10311392) · 个人维护
 
 **面向 fNIRS 脑机接口分类的 CNN 模型 PyTorch 代码库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "wzhlearning/fNIRSNet 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-21", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 37, 38, 38]
+    title "wzhlearning/fNIRSNet 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 36 --> 40
+    line [38, 37, 38, 39]
 ```
 
-2026-11-10 37 → 2026-12-09 38（+1）
+2026-11-11 38 → 2026-12-10 39（+1）
 
 
 ---

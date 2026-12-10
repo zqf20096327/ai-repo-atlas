@@ -1,6 +1,6 @@
 # gemron/Termexo
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 127 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
 **本地优先的 AI coding agent 管理工作台：让 AI 通过 MCP 操作其他 agent 终端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gemron/Termexo 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 48 --> 132
-    line [55, 56, 58, 59, 61, 116, 123, 124, 125]
+    title "gemron/Termexo 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 48 --> 134
+    line [55, 56, 58, 59, 61, 116, 123, 124, 125, 127]
 ```
 
-2026-11-10 55 → 2026-12-09 125（+70）
+2026-11-11 55 → 2026-12-10 127（+72）
 
 
 ---

@@ -1,6 +1,6 @@
 # blacsheep/agt
 
-⭐ 19 · Rust · MIT · 推送 2026-10-27 · [GitHub](https://github.com/blacsheep/agt) · [官网](https://blacsheep.github.io/agt/) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blacsheep/agt) · [官网](https://blacsheep.github.io/agt/) · 个人维护 · 中文 README
 
 **本地多智能体编排框架：由主导 agent 自建团队协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blacsheep/agt 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29", "2026-12-05", "2026-12-10"]
     y-axis "stars" 11 --> 20
     line [12, 13, 14, 15, 16, 18, 19, 19]
 ```
 
-2026-11-10 12 → 2026-12-09 19（+7）
+2026-11-11 12 → 2026-12-10 19（+7）
 
 
 ---

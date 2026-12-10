@@ -1,6 +1,6 @@
 # Mattral/filing-qa
 
-⭐ 93 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
 
 **财报问答的多模态 RAG 研究原型，带数值校验与引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/filing-qa 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 90 --> 94
-    line [91, 92, 93, 93]
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 90 --> 99
+    line [91, 92, 93, 98]
 ```
 
-2026-11-10 91 → 2026-12-09 93（+2）
+2026-11-11 91 → 2026-12-10 98（+7）
 
 
 ---

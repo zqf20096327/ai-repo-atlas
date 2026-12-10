@@ -1,6 +1,6 @@
 # Overusedhydra/reels-vault
 
-⭐ 20 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Overusedhydra/reels-vault) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Overusedhydra/reels-vault) · 个人维护
 
 **把 Instagram Reels 转成可检索的本地内容研究库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Overusedhydra/reels-vault 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-10 18 → 2026-12-09 20（+2）
+2026-11-11 18 → 2026-12-10 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # LopezGroup-ICIQ/care
 
-⭐ 101 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/LopezGroup-ICIQ/care) · [官网](https://doi.org/10.1038/s44286-026-00361-8) · 组织维护
+⭐ 102 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/LopezGroup-ICIQ/care) · [官网](https://doi.org/10.1038/s44286-026-00361-8) · 组织维护
 
 **多相催化反应网络自动构建与微动力学模拟框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LopezGroup-ICIQ/care 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 97 --> 102
-    line [98, 99, 100, 101, 101]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 97 --> 103
+    line [98, 99, 100, 101, 102]
 ```
 
-2026-11-10 98 → 2026-12-09 101（+3）
+2026-11-11 98 → 2026-12-10 102（+4）
 
 
 ---

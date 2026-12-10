@@ -1,6 +1,6 @@
 # Rayyan9477/linkedin_mcp
 
-⭐ 30 · Python · 推送 2026-03-15 · [GitHub](https://github.com/Rayyan9477/linkedin_mcp) · 个人维护
+⭐ 31 · Python · 推送 2026-03-15 · [GitHub](https://github.com/Rayyan9477/linkedin_mcp) · 个人维护
 
 **让 AI 助手操作 LinkedIn 的 MCP 服务器：求职搜索与文档生成**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rayyan9477/linkedin_mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30]
+    title "Rayyan9477/linkedin_mcp 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-10 28 → 2026-12-09 30（+2）
+2026-11-11 28 → 2026-12-10 31（+3）
 
 
 ---

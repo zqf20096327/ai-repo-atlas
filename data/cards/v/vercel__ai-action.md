@@ -1,6 +1,6 @@
 # vercel/ai-action
 
-⭐ 142 · JavaScript · ISC · 推送 2026-10-06 · [GitHub](https://github.com/vercel/ai-action) · 组织维护
+⭐ 143 · JavaScript · ISC · 推送 2026-10-06 · [GitHub](https://github.com/vercel/ai-action) · 组织维护
 
 **在 GitHub Actions 工作流中调用 AI 模型的 Action**
 
@@ -44,13 +44,13 @@ Vercel 维护的 GitHub Action，通过 AI SDK 向 AI Gateway 发送请求：输
 
 ```mermaid
 xychart-beta
-    title "vercel/ai-action 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 133 --> 143
-    line [134, 135, 136, 137, 138, 140, 141, 142, 142]
+    title "vercel/ai-action 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 134 --> 144
+    line [135, 136, 137, 138, 140, 141, 142, 143]
 ```
 
-2026-11-10 134 → 2026-12-09 142（+8）
+2026-11-11 135 → 2026-12-10 143（+8）
 
 
 ---

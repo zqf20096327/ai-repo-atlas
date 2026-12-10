@@ -1,6 +1,6 @@
 # LyoSU/capka
 
-⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/LyoSU/capka) · [官网](https://capka.app) · 个人维护
+⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/LyoSU/capka) · [官网](https://capka.app) · 个人维护
 
 **自托管的 AI 协作者：把任务和文件交给它，取回成品文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LyoSU/capka 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-10 54 → 2026-12-09 54（+0）
+2026-11-11 54 → 2026-12-10 54（+0）
 
 
 ---

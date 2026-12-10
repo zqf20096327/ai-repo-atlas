@@ -1,6 +1,6 @@
 # reacher-z/HarnessBench
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/reacher-z/HarnessBench) · [官网](https://pypi.org/project/harness-bench/) · 组织维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/HarnessBench) · [官网](https://pypi.org/project/harness-bench/) · 组织维护 · 中文 README
 
 **固定基座模型、对比 6 种 agent harness 的评测基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reacher-z/HarnessBench 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-10"]
     y-axis "stars" 63 --> 68
     line [64, 65, 66, 67, 67]
 ```
 
-2026-11-10 64 → 2026-12-09 67（+3）
+2026-11-11 64 → 2026-12-10 67（+3）
 
 
 ---

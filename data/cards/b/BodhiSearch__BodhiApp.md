@@ -1,6 +1,6 @@
 # BodhiSearch/BodhiApp
 
-⭐ 140 · TypeScript · 推送 2026-09-20 · [GitHub](https://github.com/BodhiSearch/BodhiApp) · [官网](https://getbodhi.app/) · 组织维护
+⭐ 141 · TypeScript · 推送 2026-09-20 · [GitHub](https://github.com/BodhiSearch/BodhiApp) · [官网](https://getbodhi.app/) · 组织维护
 
 **本地运行开源 LLM 的应用：OpenAI 兼容 API 与内置聊天界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BodhiSearch/BodhiApp 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-20", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 137 --> 141
-    line [139, 138, 139, 140, 140]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 137 --> 142
+    line [139, 138, 139, 140, 141]
 ```
 
-2026-11-10 139 → 2026-12-09 140（+1）
+2026-11-11 139 → 2026-12-10 141（+2）
 
 
 ---

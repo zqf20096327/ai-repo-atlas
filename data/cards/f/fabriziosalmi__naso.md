@@ -1,6 +1,6 @@
 # fabriziosalmi/naso
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fabriziosalmi/naso) · [官网](https://fabriziosalmi.github.io/naso/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/fabriziosalmi/naso) · [官网](https://fabriziosalmi.github.io/naso/) · 个人维护
 
 **自托管的数据泄露与暗网暴露监控平台，本地 LLM 协助分诊**
 
@@ -46,13 +46,13 @@ NASO 监控泄露语料、Paste 站点、公开 GitHub、Telegram 频道与 onio
 
 ```mermaid
 xychart-beta
-    title "fabriziosalmi/naso 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-05", "2026-12-09"]
+    title "fabriziosalmi/naso 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 13（+3）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shreyasdbz/threat-forge
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shreyasdbz/threat-forge) · [官网](https://www.threatforge.dev) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Shreyasdbz/threat-forge) · [官网](https://www.threatforge.dev) · 个人维护
 
 **为开发者提供画布式威胁建模与 AI 辅助 STRIDE 分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shreyasdbz/threat-forge 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 18（+1）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

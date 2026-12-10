@@ -46,12 +46,12 @@ Flask + Vue 3 的 Web 应用：读取 TXT/DOC/PDF/Markdown 等需求文档，自
 ```mermaid
 xychart-beta
     title "zhoujun94511/TestPilot-vue 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

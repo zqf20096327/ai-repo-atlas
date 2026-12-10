@@ -1,6 +1,6 @@
 # OpenMined/SyMPC
 
-⭐ 109 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/OpenMined/SyMPC) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/OpenMined/SyMPC) · 组织维护
 
 **扩展 PySyft 的安全多方计算库：密文上训练与评估神经网络**
 
@@ -46,12 +46,12 @@ OpenMined 维护的 Python 库，为 PySyft（≥0.3）扩展 SMPC（安全多�
 ```mermaid
 xychart-beta
     title "OpenMined/SyMPC 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 108 --> 110
-    line [109, 109]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 108 --> 111
+    line [109, 110]
 ```
 
-2026-11-10 109 → 2026-12-09 109（+0）
+2026-11-11 109 → 2026-12-10 110（+1）
 
 
 ---

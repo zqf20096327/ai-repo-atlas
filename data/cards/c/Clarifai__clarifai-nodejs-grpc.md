@@ -1,6 +1,6 @@
 # Clarifai/clarifai-nodejs-grpc
 
-⭐ 50 · JavaScript · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/Clarifai/clarifai-nodejs-grpc) · [官网](https://docs.clarifai.com) · 组织维护
+⭐ 49 · JavaScript · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/Clarifai/clarifai-nodejs-grpc) · [官网](https://docs.clarifai.com) · 组织维护
 
 **Clarifai 平台官方 Node.js gRPC 客户端，调用其识别 API**
 
@@ -44,12 +44,12 @@ Clarifai 官方维护的 Node.js gRPC 客户端库，用于访问 Clarifai 平�
 ```mermaid
 xychart-beta
     title "Clarifai/clarifai-nodejs-grpc 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-11-10 50 → 2026-12-09 50（+0）
+2026-11-11 50 → 2026-12-10 49（-1）
 
 
 ---

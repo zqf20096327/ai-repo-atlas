@@ -1,6 +1,6 @@
 # open-agent-ai-security/observra
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/open-agent-ai-security/observra) · [官网](https://open-agent-ai-security.github.io/observra/) · 组织维护
+⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/open-agent-ai-security/observra) · [官网](https://open-agent-ai-security.github.io/observra/) · 组织维护
 
 **框架无关的 AI agent 遥测与可观测性库**
 
@@ -45,12 +45,12 @@ Observra 是面向 AI agent 系统的观测与遥测框架，通过 Common Infor
 ```mermaid
 xychart-beta
     title "open-agent-ai-security/observra 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 29（+1）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

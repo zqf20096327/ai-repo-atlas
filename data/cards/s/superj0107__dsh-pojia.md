@@ -1,6 +1,6 @@
 # superj0107/dsh-pojia
 
-⭐ 216 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
+⭐ 240 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
 **给 DSH agent 宿主装的双层插件：清洗宿主闸门并注入内核**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "superj0107/dsh-pojia 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 157 --> 221
-    line [162, 178, 199, 216]
+    title "superj0107/dsh-pojia 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 155 --> 247
+    line [162, 178, 199, 216, 240]
 ```
 
-2026-12-05 162 → 2026-12-09 216（+54）
+2026-12-05 162 → 2026-12-10 240（+78）
 
 
 ---

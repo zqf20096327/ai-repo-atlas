@@ -1,6 +1,6 @@
 # dean0x/skim
 
-⭐ 31 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
 **为编码 agent 优化上下文的 CLI：压缩代码、测试与 git 输出以省 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dean0x/skim 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 32（+1）
 
 
 ---

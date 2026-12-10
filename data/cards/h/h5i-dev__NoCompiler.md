@@ -1,6 +1,6 @@
 # h5i-dev/NoCompiler
 
-⭐ 137 · Lean · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 174 · Lean · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **面向开发者的机器码类型化汇编框架，在 Lean 4 中形式化验证内存安全与等价性**
 
@@ -46,13 +46,13 @@ NoCompiler 提供带函数签名、内存权限与循环不变式的类型化汇
 
 ```mermaid
 xychart-beta
-    title "h5i-dev/NoCompiler 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 111 --> 139
-    line [113, 124, 132, 134, 137]
+    title "h5i-dev/NoCompiler 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 107 --> 180
+    line [113, 124, 132, 134, 137, 174]
 ```
 
-2026-12-04 113 → 2026-12-09 137（+24）
+2026-12-04 113 → 2026-12-10 174（+61）
 
 
 ---

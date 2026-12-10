@@ -41,6 +41,18 @@ ACL 2026 论文 ThinkPersona 的官方代码与数据集仓库：从真实访谈
 > L25: pip install -r requirements.txt
 > L54: Both models are fine-tuned using LLaMA-Factory with LoRA.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hualeez/ThinkPersona 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3351673731d1` · [字段定义](../../DATASET.md)*

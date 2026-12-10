@@ -1,6 +1,6 @@
 # guard-spec/guard-spec
 
-⭐ 21 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
 
 **自托管提示注入防火墙：LLM 应用前的 OpenAI 兼容网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "guard-spec/guard-spec 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 14 --> 22
-    line [15, 16, 18, 21]
+    title "guard-spec/guard-spec 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 23
+    line [15, 16, 18, 21, 22]
 ```
 
-2026-11-10 15 → 2026-12-09 21（+6）
+2026-11-11 15 → 2026-12-10 22（+7）
 
 
 ---

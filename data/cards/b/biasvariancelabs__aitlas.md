@@ -1,6 +1,6 @@
 # biasvariancelabs/aitlas
 
-⭐ 232 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/biasvariancelabs/aitlas) · [官网](https://aitlas.readthedocs.io/) · 组织维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/biasvariancelabs/aitlas) · [官网](https://aitlas.readthedocs.io/) · 组织维护
 
 **面向地球观测专家的卫星影像 AI 分析工具箱**
 
@@ -46,12 +46,12 @@ AiTLAS（Artificial Intelligence Toolbox for Earth Observation）提供用于卫
 ```mermaid
 xychart-beta
     title "biasvariancelabs/aitlas 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 231 --> 233
-    line [232, 232]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 231 --> 235
+    line [232, 234]
 ```
 
-2026-11-10 232 → 2026-12-09 232（+0）
+2026-11-11 232 → 2026-12-10 234（+2）
 
 
 ---

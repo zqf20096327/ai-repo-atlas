@@ -1,6 +1,6 @@
 # caeser-org/caeser
 
-⭐ 40 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/caeser-org/caeser) · [官网](caeser.yaxh.tech) · 组织维护
+⭐ 41 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/caeser-org/caeser) · [官网](caeser.yaxh.tech) · 组织维护
 
 **为 Go 开发者将 CI 失败转为结构化代码调查报告**
 
@@ -47,12 +47,12 @@ Caeser 是 Go CI 失败调查引擎：读取失败运行的日志与工件，关
 ```mermaid
 xychart-beta
     title "caeser-org/caeser 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 27 --> 41
-    line [28, 32, 38, 39, 40, 40]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 27 --> 42
+    line [28, 32, 38, 39, 40, 41]
 ```
 
-2026-11-26 28 → 2026-12-09 40（+12）
+2026-11-26 28 → 2026-12-10 41（+13）
 
 
 ---

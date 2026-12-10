@@ -45,13 +45,13 @@ Python 库，输入 Facebook 主页 URL，返回名称、类别、邮箱、电�
 
 ```mermaid
 xychart-beta
-    title "wael-sudo2/facebook-page-info-scraper 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-22", "2026-12-09"]
+    title "wael-sudo2/facebook-page-info-scraper 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-22", "2026-12-09", "2026-12-10"]
     y-axis "stars" 69 --> 74
-    line [70, 71, 72, 73]
+    line [70, 71, 72, 73, 73]
 ```
 
-2026-11-10 70 → 2026-12-09 73（+3）
+2026-11-11 70 → 2026-12-10 73（+3）
 
 
 ---

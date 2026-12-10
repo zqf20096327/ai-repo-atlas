@@ -1,6 +1,6 @@
 # DavidBelicza/semantic-search
 
-⭐ 11 · Go · MIT · 推送 2026-08-18 · [GitHub](https://github.com/DavidBelicza/semantic-search) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-08-18 · [GitHub](https://github.com/DavidBelicza/semantic-search) · 个人维护
 
 **Go 语义搜索库：把 PDF/Markdown/代码切块嵌入向量库供含义检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DavidBelicza/semantic-search 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

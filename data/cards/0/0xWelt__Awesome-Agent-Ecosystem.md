@@ -1,6 +1,6 @@
 # 0xWelt/Awesome-Agent-Ecosystem
 
-⭐ 126 · 推送 2026-12-07 · [GitHub](https://github.com/0xWelt/Awesome-Agent-Ecosystem) · [官网](https://0xwelt.github.io/Awesome-Agent-Ecosystem/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI Agent 生态策展清单：终端产品、服务、模型与标准**
 

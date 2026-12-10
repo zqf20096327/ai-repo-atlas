@@ -1,6 +1,6 @@
 # potamides/DeTikZify
 
-⭐ 1,835 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/potamides/DeTikZify) · [官网](https://nllg-detikzify.hf.space) · 组织维护
+⭐ 1,834 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/potamides/DeTikZify) · [官网](https://nllg-detikzify.hf.space) · 组织维护
 
 **把草图/已有图形合成为 TikZ 程序的多模态模型**
 
@@ -45,13 +45,13 @@ DeTikZify 是一个多模态语言模型及相关 Python 包，根据手绘草�
 
 ```mermaid
 xychart-beta
-    title "potamides/DeTikZify 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09"]
+    title "potamides/DeTikZify 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1829 --> 1836
-    line [1830, 1831, 1832, 1831, 1833, 1834, 1835]
+    line [1830, 1831, 1832, 1831, 1833, 1834, 1835, 1834]
 ```
 
-2026-11-10 1,830 → 2026-12-09 1,835（+5）
+2026-11-11 1,830 → 2026-12-10 1,834（+4）
 
 
 ---

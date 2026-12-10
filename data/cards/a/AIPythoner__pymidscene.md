@@ -1,6 +1,6 @@
 # AIPythoner/pymidscene
 
-⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AIPythoner/pymidscene) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AIPythoner/pymidscene) · 个人维护 · 中文 README
 
 **AI 驱动的自然语言 UI 自动化 Python SDK，用中文描述即可操作浏览器与手机**
 
@@ -46,12 +46,12 @@ Midscene.js 的 Python 实现：以自然语言描述代替 CSS 选择器/XPath 
 ```mermaid
 xychart-beta
     title "AIPythoner/pymidscene 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/optimum-intel
 
-⭐ 637 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/optimum-intel) · [官网](https://huggingface.co/docs/optimum-intel/en/index) · 组织维护
+⭐ 639 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/optimum-intel) · [官网](https://huggingface.co/docs/optimum-intel/en/index) · 组织维护
 
 **Hugging Face 库接入 OpenVINO：在 Intel 硬件上加速模型推理**
 
@@ -45,12 +45,12 @@ Transformers、Diffusers、Sentence Transformers 与 timm 库和 OpenVINO 工具
 ```mermaid
 xychart-beta
     title "huggingface/optimum-intel 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 626 --> 638
-    line [627, 628, 629, 630, 631, 633, 634, 635, 637, 637]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 626 --> 640
+    line [627, 628, 629, 630, 631, 633, 634, 635, 637, 639]
 ```
 
-2026-11-10 627 → 2026-12-09 637（+10）
+2026-11-11 627 → 2026-12-10 639（+12）
 
 
 ---

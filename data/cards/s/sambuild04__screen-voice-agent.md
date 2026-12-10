@@ -1,6 +1,6 @@
 # sambuild04/screen-voice-agent
 
-⭐ 41 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sambuild04/screen-voice-agent) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sambuild04/screen-voice-agent) · 个人维护
 
 **macOS 语音优先 AI 桌面助手：看屏幕听音频并实时对话操控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sambuild04/screen-voice-agent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 41, 42]
 ```
 
-2026-11-10 39 → 2026-12-09 41（+2）
+2026-11-11 39 → 2026-12-10 42（+3）
 
 
 ---

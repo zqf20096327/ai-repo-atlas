@@ -1,6 +1,6 @@
 # VectorInstitute/odyssey
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/VectorInstitute/odyssey) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/VectorInstitute/odyssey) · 组织维护
 
 **可解释临床时间线 EHR 基础模型：事件预测与预警评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VectorInstitute/odyssey 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 63 --> 67
+    line [64, 66]
 ```
 
-2026-11-10 64 → 2026-12-09 64（+0）
+2026-11-11 64 → 2026-12-10 66（+2）
 
 
 ---

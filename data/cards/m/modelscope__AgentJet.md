@@ -1,6 +1,6 @@
 # modelscope/AgentJet
 
-⭐ 245 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/modelscope/AgentJet) · [官网](https://modelscope.github.io/AgentJet/) · 组织维护 · 中文 README
+⭐ 246 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/modelscope/AgentJet) · [官网](https://modelscope.github.io/AgentJet/) · 组织维护 · 中文 README
 
 **面向 LLM agent 的强化学习微调训练框架，支持分布式 Swarm 训练**
 
@@ -46,12 +46,12 @@ AgentJet 是一个 agent RL 训练框架：用户提交可训练工作流（继�
 ```mermaid
 xychart-beta
     title "modelscope/AgentJet 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 242 --> 246
-    line [243, 244, 245, 245]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 242 --> 247
+    line [243, 244, 245, 246]
 ```
 
-2026-11-10 243 → 2026-12-09 245（+2）
+2026-11-11 243 → 2026-12-10 246（+3）
 
 
 ---

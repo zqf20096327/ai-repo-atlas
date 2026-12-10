@@ -1,6 +1,6 @@
 # uTensor/utensor_cgen
 
-⭐ 53 · Python · Apache-2.0 · 推送 2025-12-13 · [GitHub](https://github.com/uTensor/utensor_cgen) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 uTensor 生成 C++ 代码的工具：把训练模型转成嵌入式可编译源码**
 
@@ -11,7 +11,7 @@ uTensor 生态的 Python 命令行工具：读取 TensorFlow pb 文件或 Keras 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # capawesome-team/skills
 
-⭐ 59 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/capawesome-team/skills) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/capawesome-team/skills) · 组织维护
 
 **为 AI Agent 提供的 Capacitor/Ionic/Capawesome 开发技能包**
 
@@ -46,13 +46,13 @@ Capawesome 团队发布的面向 AI Agent 的技能集合，覆盖 Capacitor 应
 
 ```mermaid
 xychart-beta
-    title "capawesome-team/skills 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-04", "2026-12-09"]
+    title "capawesome-team/skills 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 53 --> 60
-    line [54, 56, 58, 59]
+    line [54, 56, 58, 59, 59]
 ```
 
-2026-11-10 54 → 2026-12-09 59（+5）
+2026-11-11 54 → 2026-12-10 59（+5）
 
 
 ---

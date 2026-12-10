@@ -1,6 +1,6 @@
 # tuff-app/TUFF
 
-⭐ 83 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
+⭐ 83 · Swift · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
 
 **面向 Mac 的本地 LLM 聊天应用，支持从 SSD 流式加载超内存 MoE 模型**
 
@@ -45,13 +45,13 @@ SwiftUI 桌面应用，自带 Swift/Metal 编写的推理引擎，在 Apple Sili
 
 ```mermaid
 xychart-beta
-    title "tuff-app/TUFF 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 72 --> 84
-    line [73, 74, 76, 77, 78, 80, 81, 83, 83]
+    title "tuff-app/TUFF 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 73 --> 84
+    line [74, 76, 77, 78, 80, 81, 83, 83]
 ```
 
-2026-11-10 73 → 2026-12-09 83（+10）
+2026-11-11 74 → 2026-12-10 83（+9）
 
 
 ---

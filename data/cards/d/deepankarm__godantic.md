@@ -46,12 +46,12 @@ Go 语言库，用 `Field{Name}()` 类型化方法（而非 struct tag）在一�
 ```mermaid
 xychart-beta
     title "deepankarm/godantic 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Osilly/Awesome-Interleaving-Reasoning
 
-⭐ 283 · 推送 2026-06-05 · [GitHub](https://github.com/Osilly/Awesome-Interleaving-Reasoning) · 组织维护 · 中文 README
+⭐ 284 · 推送 2026-06-05 · [GitHub](https://github.com/Osilly/Awesome-Interleaving-Reasoning) · 组织维护 · 中文 README
 
 **交错推理论文策展清单：分类汇集多模态/多轮/多智能体推理研究**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Osilly/Awesome-Interleaving-Reasoning 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 282 --> 284
-    line [283, 283]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 282 --> 285
+    line [283, 284]
 ```
 
-2026-11-10 283 → 2026-12-09 283（+0）
+2026-11-11 283 → 2026-12-10 284（+1）
 
 
 ---

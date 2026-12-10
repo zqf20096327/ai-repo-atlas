@@ -1,6 +1,6 @@
 # ugurboz/openchef
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ugurboz/openchef) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ugurboz/openchef) · 组织维护
 
 **把已付费的 AI 编码订阅编排成协作团队的本地调度器**
 
@@ -40,6 +40,18 @@ Rust 编写的本地 AI 编码代理编排器：用户向常驻的 lead（Chef�
 > L28: You talk to one lead, **Chef**. Chef plans the work with you, hands each step to the CLI
 > L29: and model that fits it best and still has quota, runs several of them at once within the
 > L30: limits you set, has every result **verified by real commands** and **reviewed by an agent
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ugurboz/openchef 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
 
 
 ---

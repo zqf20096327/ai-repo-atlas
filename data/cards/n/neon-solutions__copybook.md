@@ -1,6 +1,6 @@
 # neon-solutions/copybook
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/neon-solutions/copybook) · [官网](https://copybook.dev) · 组织维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/neon-solutions/copybook) · [官网](https://copybook.dev) · 组织维护
 
 **供开发团队定义、测试与追踪用户复制的代码片段和 agent 提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neon-solutions/copybook 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 56 --> 74
-    line [57, 62, 65, 66, 67, 68, 69, 70, 73]
+    title "neon-solutions/copybook 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 56 --> 75
+    line [57, 62, 65, 66, 67, 68, 69, 70, 73, 74]
 ```
 
-2026-11-26 57 → 2026-12-09 73（+16）
+2026-11-26 57 → 2026-12-10 74（+17）
 
 
 ---

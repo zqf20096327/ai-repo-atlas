@@ -1,6 +1,6 @@
 # moonoops/Droy
 
-⭐ 357 · Java · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/moonoops/Droy) · 个人维护 · 中文 README
+⭐ 359 · Java · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/moonoops/Droy) · 个人维护 · 中文 README
 
 **安卓手机上的 AI 助手：陪伴对话与自动操作手机任务**
 
@@ -39,6 +39,18 @@
 
 > L9: Droy is an open-source Android AI assistant for conversation, research and phone tasks.
 > L38: Describe what you want to do in Tasks. The agent plans the steps, uses Android Use to inspect pages, tap, swipe and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moonoops/Droy 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 356 --> 360
+    line [357, 359]
+```
+
+2026-12-09 357 → 2026-12-10 359（+2）
 
 
 ---

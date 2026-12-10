@@ -46,12 +46,12 @@ InternLM 维护的挑战杯人工智能赛道初赛 baseline 仓库：围绕 Int
 ```mermaid
 xychart-beta
     title "InternLM/Challenge-Cup-2026 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 25（+0）
 
 
 ---

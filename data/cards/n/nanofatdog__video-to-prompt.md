@@ -47,12 +47,12 @@ Gradio Web 应用 + CLI：从上传视频中抽帧，发送到 llama.cpp 视觉�
 ```mermaid
 xychart-beta
     title "nanofatdog/video-to-prompt 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

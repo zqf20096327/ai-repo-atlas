@@ -1,6 +1,6 @@
 # praneethreddyganta/Multilingual_News_Classifier
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-07-13 · [GitHub](https://github.com/praneethreddyganta/Multilingual_News_Classifier) · [官网](https://huggingface.co/spaces/Jaykumardas/Multilingual_News_Classifier) · 组织维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/praneethreddyganta/Multilingual_News_Classifier) · [官网](https://huggingface.co/spaces/Jaykumardas/Multilingual_News_Classifier) · 组织维护
 
 **对印度语言新闻标题直接分类的 XLM-RoBERTa 系统（10 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "praneethreddyganta/Multilingual_News_Classifier 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

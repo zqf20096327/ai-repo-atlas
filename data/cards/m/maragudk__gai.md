@@ -1,6 +1,6 @@
 # maragudk/gai
 
-⭐ 55 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 组织维护
+⭐ 55 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 组织维护
 
 **帮助 Go 开发者接入和使用 LLM 与其他 AI 模型的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maragudk/gai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-10 55 → 2026-12-09 55（+0）
+2026-11-11 55 → 2026-12-10 55（+0）
 
 
 ---

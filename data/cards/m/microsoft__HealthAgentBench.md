@@ -1,6 +1,6 @@
 # microsoft/HealthAgentBench
 
-⭐ 74 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/HealthAgentBench) · 组织维护
+⭐ 75 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/HealthAgentBench) · 组织维护
 
 **面向研究者的健康任务 agent 终端基准套件（75 任务）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/HealthAgentBench 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 63 --> 75
-    line [64, 67, 69, 71, 72, 74, 74]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 63 --> 76
+    line [64, 67, 69, 71, 72, 74, 75]
 ```
 
-2026-11-08 64 → 2026-12-09 74（+10）
+2026-11-11 64 → 2026-12-10 75（+11）
 
 
 ---

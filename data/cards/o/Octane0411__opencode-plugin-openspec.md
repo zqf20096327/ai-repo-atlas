@@ -1,6 +1,6 @@
 # Octane0411/opencode-plugin-openspec
 
-⭐ 169 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Octane0411/opencode-plugin-openspec) · 个人维护
+⭐ 170 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Octane0411/opencode-plugin-openspec) · 个人维护
 
 **OpenCode 插件：新增 openspec-plan 模式专用于规格规划**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Octane0411/opencode-plugin-openspec 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 166 --> 170
-    line [167, 168, 169, 169]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 166 --> 171
+    line [167, 168, 169, 170]
 ```
 
-2026-11-10 167 → 2026-12-09 169（+2）
+2026-11-11 167 → 2026-12-10 170（+3）
 
 
 ---

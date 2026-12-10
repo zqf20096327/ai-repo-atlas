@@ -1,6 +1,6 @@
 # Under-Research-Labs/SNAGLINE
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
 
 **AI agent 运行流的实时故障检测库：识别循环与错误级联**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Under-Research-Labs/SNAGLINE 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "Under-Research-Labs/SNAGLINE 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-06 14 → 2026-12-09 15（+1）
+2026-12-06 14 → 2026-12-10 16（+2）
 
 
 ---

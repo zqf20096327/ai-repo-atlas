@@ -1,6 +1,6 @@
 # l2l2l4/entry-offline-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/l2l2l4/entry-offline-mcp) · [官网](https://playentry.org/community/tips/6af7308dbac7cbb7eed4fd0f) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/l2l2l4/entry-offline-mcp) · [官网](https://playentry.org/community/tips/6af7308dbac7cbb7eed4fd0f) · 个人维护
 
 **让 Claude/Codex 等 AI 代理操控 Entry 离线版制作作品的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "l2l2l4/entry-offline-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-09"]
+    x-axis ["2026-11-23", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-09 3（+0）
+2026-11-23 3 → 2026-12-10 3（+0）
 
 
 ---

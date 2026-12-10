@@ -1,6 +1,6 @@
 # speedyrulz/RulZ-AI-Tools-Suite
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/speedyrulz/RulZ-AI-Tools-Suite) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统一安装、更新和启动整套 RulZ AI 桌面工具的 Windows 启动器**
 
@@ -11,7 +11,7 @@ Electron 桌面启动器，集中管理 13 个 RulZ 应用（LoRA 训练器、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

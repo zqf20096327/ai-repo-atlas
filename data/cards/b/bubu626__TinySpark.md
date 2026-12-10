@@ -1,6 +1,6 @@
 # bubu626/TinySpark
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
 
 **给初学者逐行注释 DeepSeek-V3 并从零训练 100M 小模型的教学项目**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bubu626/TinySpark 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15]
+    title "bubu626/TinySpark 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 28
+    line [12, 13, 14, 15, 27]
 ```
 
-2026-12-05 12 → 2026-12-09 15（+3）
+2026-12-05 12 → 2026-12-10 27（+15）
 
 
 ---

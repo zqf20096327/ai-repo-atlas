@@ -1,6 +1,6 @@
 # AI-sandbox/ADAMIXTURE
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
 
 **为生物银行级基因数据做快速群体遗传聚类推断的工具**
 
@@ -45,13 +45,13 @@ ADAMIXTURE 是 ADMIXTURE 的 CPU/GPU 快速实现，面向生物银行规模的�
 
 ```mermaid
 xychart-beta
-    title "AI-sandbox/ADAMIXTURE 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
+    title "AI-sandbox/ADAMIXTURE 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 37 --> 48
-    line [38, 40, 43, 44, 45, 46, 47]
+    line [38, 40, 43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-10 38 → 2026-12-09 47（+9）
+2026-11-11 38 → 2026-12-10 47（+9）
 
 
 ---

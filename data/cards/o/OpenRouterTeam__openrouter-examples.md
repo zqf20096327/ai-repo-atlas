@@ -1,6 +1,6 @@
 # OpenRouterTeam/openrouter-examples
 
-⭐ 394 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/OpenRouterTeam/openrouter-examples) · [官网](https://openrouter.ai/docs) · 组织维护
+⭐ 395 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/OpenRouterTeam/openrouter-examples) · [官网](https://openrouter.ai/docs) · 组织维护
 
 **OpenRouter API 集成的可执行示例代码集，覆盖多技术栈**
 
@@ -44,12 +44,12 @@ OpenRouter 官方团队维护的示例仓库：以可运行、经过验证的代
 ```mermaid
 xychart-beta
     title "OpenRouterTeam/openrouter-examples 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 393 --> 396
-    line [394, 395, 394, 395, 394, 394]
+    line [394, 395, 394, 395, 394, 395]
 ```
 
-2026-11-10 394 → 2026-12-09 394（+0）
+2026-11-11 394 → 2026-12-10 395（+1）
 
 
 ---

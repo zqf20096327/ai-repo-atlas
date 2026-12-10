@@ -1,6 +1,6 @@
 # lnyuqian/comfyui-pose-gallery
 
-⭐ 22 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/lnyuqian/comfyui-pose-gallery) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/lnyuqian/comfyui-pose-gallery) · 个人维护 · 中文 README
 
 **ComfyUI 姿态素材库浏览节点：可视化选线稿并接入生图流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lnyuqian/comfyui-pose-gallery 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22, 22]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 17 --> 27
+    line [18, 20, 21, 22, 26]
 ```
 
-2026-11-10 18 → 2026-12-09 22（+4）
+2026-11-11 18 → 2026-12-10 26（+8）
 
 
 ---

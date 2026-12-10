@@ -1,6 +1,6 @@
 # gke-labs/kubectl-ai
 
-⭐ 7,612 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gke-labs/kubectl-ai) · 组织维护
+⭐ 7,614 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gke-labs/kubectl-ai) · 组织维护
 
 **面向 Kubernetes 用户的 AI CLI 助手，将自然语言转为 K8s 操作**
 
@@ -45,13 +45,13 @@ kubectl-ai 是一个 CLI 工具，充当用户意图与 Kubernetes 操作之间�
 
 ```mermaid
 xychart-beta
-    title "gke-labs/kubectl-ai 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 7608 --> 7613
-    line [7609, 7611, 7610, 7611, 7612]
+    title "gke-labs/kubectl-ai 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 7608 --> 7615
+    line [7609, 7611, 7610, 7611, 7612, 7614]
 ```
 
-2026-12-04 7,609 → 2026-12-09 7,612（+3）
+2026-12-04 7,609 → 2026-12-10 7,614（+5）
 
 
 ---

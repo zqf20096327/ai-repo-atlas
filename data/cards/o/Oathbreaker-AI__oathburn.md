@@ -1,6 +1,6 @@
 # Oathbreaker-AI/oathburn
 
-⭐ 356 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
+⭐ 394 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
 **给本地跑得动的开源 LLM 自动去拒答、改行为，免训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Oathbreaker-AI/oathburn 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 58 --> 383
-    line [85, 120, 161, 183, 205, 213, 302, 356]
+    title "Oathbreaker-AI/oathburn 星数(近 9 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 55 --> 424
+    line [85, 120, 161, 183, 205, 213, 302, 356, 394]
 ```
 
-2026-11-30 85 → 2026-12-09 356（+271）
+2026-11-30 85 → 2026-12-10 394（+309）
 
 
 ---

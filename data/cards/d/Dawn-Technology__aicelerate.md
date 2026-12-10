@@ -1,6 +1,6 @@
 # Dawn-Technology/aicelerate
 
-⭐ 13 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Dawn-Technology/aicelerate) · 组织维护
+⭐ 13 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Dawn-Technology/aicelerate) · 组织维护
 
 **Dawn Technology 的 agent 插件市场，含 aimate 技能插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dawn-Technology/aicelerate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "Dawn-Technology/aicelerate 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

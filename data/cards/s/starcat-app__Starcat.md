@@ -1,6 +1,6 @@
 # starcat-app/Starcat
 
-⭐ 231 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/starcat-app/Starcat) · [官网](https://starcat.ink) · 个人维护 · 中文 README
+⭐ 233 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/starcat-app/Starcat) · [官网](https://starcat.ink) · 个人维护 · 中文 README
 
 **macOS 原生 GitHub Stars 管理器与本地 RAG 知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "starcat-app/Starcat 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 224 --> 232
-    line [225, 226, 227, 229, 230, 231, 231]
+    title "starcat-app/Starcat 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 225 --> 234
+    line [226, 227, 229, 230, 231, 233]
 ```
 
-2026-11-10 225 → 2026-12-09 231（+6）
+2026-11-11 226 → 2026-12-10 233（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # eko24ive/pi-ask
 
-⭐ 61 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/eko24ive/pi-ask) · [官网](https://www.npmjs.com/package/@eko24ive/pi-ask) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/eko24ive/pi-ask) · [官网](https://www.npmjs.com/package/@eko24ive/pi-ask) · 个人维护
 
 **Pi 编码代理的澄清提问扩展：终端 UI 中提问并回传规范化答案**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eko24ive/pi-ask 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 61]
+    title "eko24ive/pi-ask 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 61, 63]
 ```
 
-2026-11-10 58 → 2026-12-09 61（+3）
+2026-11-11 59 → 2026-12-10 63（+4）
 
 
 ---

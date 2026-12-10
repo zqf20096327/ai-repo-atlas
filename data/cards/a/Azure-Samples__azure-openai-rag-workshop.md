@@ -1,6 +1,6 @@
 # Azure-Samples/azure-openai-rag-workshop
 
-⭐ 153 · Bicep · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Azure-Samples/azure-openai-rag-workshop) · [官网](https://aka.ms/ws/openai-rag) · 组织维护
+⭐ 153 · Bicep · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Azure-Samples/azure-openai-rag-workshop) · [官网](https://aka.ms/ws/openai-rag) · 组织维护
 
 **Azure OpenAI RAG 工作坊示例：Node.js 搭建文档问答聊天应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/azure-openai-rag-workshop 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-10"]
     y-axis "stars" 151 --> 155
     line [154, 153, 152, 153, 153]
 ```
 
-2026-11-10 154 → 2026-12-09 153（-1）
+2026-11-11 154 → 2026-12-10 153（-1）
 
 
 ---

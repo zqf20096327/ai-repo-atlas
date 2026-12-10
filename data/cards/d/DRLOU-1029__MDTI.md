@@ -1,6 +1,6 @@
 # DRLOU-1029/MDTI
 
-⭐ 8 · Python · 推送 2026-10-24 · [GitHub](https://github.com/DRLOU-1029/MDTI) · [官网](http://49.234.44.131:1145/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于麦当劳 MCP 的点餐人格测试与点餐 agent**
 

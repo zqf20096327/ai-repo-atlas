@@ -1,6 +1,6 @@
 # google/sec-gemini
 
-⭐ 674 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/google/sec-gemini) · [官网](https://secgemini.google/) · 组织维护
+⭐ 675 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/google/sec-gemini) · [官网](https://secgemini.google/) · 组织维护
 
 **Google 的网络安全专注 AI agent 及其 Python SDK**
 
@@ -45,12 +45,12 @@ Sec-Gemini 是 Google 推出的实验性网络安全方向 agent，目前处于�
 ```mermaid
 xychart-beta
     title "google/sec-gemini 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 661 --> 675
-    line [662, 664, 667, 669, 670, 671, 672, 673, 674, 674]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 661 --> 676
+    line [662, 664, 667, 669, 670, 671, 672, 673, 674, 675]
 ```
 
-2026-11-10 662 → 2026-12-09 674（+12）
+2026-11-11 662 → 2026-12-10 675（+13）
 
 
 ---

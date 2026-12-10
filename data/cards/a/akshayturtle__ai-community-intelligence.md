@@ -1,6 +1,6 @@
 # akshayturtle/ai-community-intelligence
 
-⭐ 31 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/akshayturtle/ai-community-intelligence) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/akshayturtle/ai-community-intelligence) · 个人维护
 
 **面向投资人/创始人的社区情报平台：监控25+数据源并用LLM agent产出市场洞察**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "akshayturtle/ai-community-intelligence 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [31, 30]
 ```
 
-2026-11-10 31 → 2026-12-09 31（+0）
+2026-11-11 31 → 2026-12-10 30（-1）
 
 
 ---

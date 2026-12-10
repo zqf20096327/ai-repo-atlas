@@ -1,6 +1,6 @@
 # lumingye/glintcore
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
 
 **自托管安卓桌面小组件系统：让 AI 在桌面放置可交互卡片**
 
@@ -40,6 +40,18 @@
 > L9: GlintCore 是一套**自托管**的桌面小组件系统：
 > L246: ## 让 AI 来放卡片
 > L53: |支持 HTTP 或 MCP 的 AI|可选。手动放卡、校准和点击都可以先独立试。MCP 是 AI 客户端调用 Core 工具的一种接口。|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lumingye/glintcore 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-09 9 → 2026-12-10 9（+0）
 
 
 ---

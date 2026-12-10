@@ -1,6 +1,6 @@
 # microsoft/vscode-websearchforcopilot
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/vscode-websearchforcopilot) · 组织维护
+⭐ 66 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/vscode-websearchforcopilot) · 组织维护
 
 **为 GitHub Copilot 提供网页搜索能力的 VS Code 扩展示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vscode-websearchforcopilot 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-08 64 → 2026-12-09 65（+1）
+2026-11-11 64 → 2026-12-10 66（+2）
 
 
 ---

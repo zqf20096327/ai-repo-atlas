@@ -1,6 +1,6 @@
 # timeance/Astrbot_plugin_bond
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/timeance/Astrbot_plugin_bond) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/timeance/Astrbot_plugin_bond) · 个人维护 · 中文 README
 
 **为 AstrBot 群聊提供三维关系好感度与记忆管理**
 
@@ -45,12 +45,12 @@ Bond 是 AstrBot 的关系记忆插件，面向长期多人群聊。对每位成
 ```mermaid
 xychart-beta
     title "timeance/Astrbot_plugin_bond 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-10 5 → 2026-12-09 5（+0）
+2026-11-11 5 → 2026-12-10 5（+0）
 
 
 ---

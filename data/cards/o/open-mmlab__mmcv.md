@@ -1,6 +1,6 @@
 # open-mmlab/mmcv
 
-⭐ 6,487 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/open-mmlab/mmcv) · [官网](https://mmcv.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 6,489 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/open-mmlab/mmcv) · [官网](https://mmcv.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **面向计算机视觉研究的基础库：图像处理、变换与 CPU/CUDA 算子**
 
@@ -45,13 +45,13 @@ OpenMMLab 团队维护的计算机视觉基础库，为 CV 研究与上层工具
 
 ```mermaid
 xychart-beta
-    title "open-mmlab/mmcv 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09"]
+    title "open-mmlab/mmcv 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-10"]
     y-axis "stars" 6486 --> 6491
-    line [6487, 6488, 6490, 6489, 6490, 6489, 6488, 6487, 6487]
+    line [6488, 6490, 6489, 6490, 6489, 6488, 6487, 6489]
 ```
 
-2026-11-10 6,487 → 2026-12-09 6,487（+0）
+2026-11-11 6,488 → 2026-12-10 6,489（+1）
 
 
 ---

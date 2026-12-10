@@ -1,6 +1,6 @@
 # kashif-se/resolvr
 
-⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kashif-se/resolvr) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kashif-se/resolvr) · 个人维护
 
 **用 LLM 与网页搜索做机构/人员实体消歧去重**
 
@@ -46,12 +46,12 @@ resolvr 处理成批传入记录（名称+文本）：判定其是数据库已�
 ```mermaid
 xychart-beta
     title "kashif-se/resolvr 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

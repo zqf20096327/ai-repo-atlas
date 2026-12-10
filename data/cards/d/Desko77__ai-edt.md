@@ -1,6 +1,6 @@
 # Desko77/ai-edt
 
-⭐ 31 · Java · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Desko77/ai-edt) · [官网](https://desko77.github.io/ai-edt/) · 个人维护
+⭐ 31 · Java · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Desko77/ai-edt) · [官网](https://desko77.github.io/ai-edt/) · 个人维护
 
 **1C:EDT 内运行的 MCP 服务器，让 AI 代理语义化访问 1C 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Desko77/ai-edt 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-22", "2026-12-10"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-10 29 → 2026-12-09 31（+2）
+2026-11-11 29 → 2026-12-10 31（+2）
 
 
 ---

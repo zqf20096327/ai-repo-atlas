@@ -1,6 +1,6 @@
 # pndh/rundoc
 
-⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
 
 **监控 ML 训练进程，由 LLM 诊断故障并自动止损**
 
@@ -40,6 +40,18 @@
 > L3: A doctor for your fine-tuning and training runs. rundoc reads the training log as it is written, and
 > L4: an LLM tells you when something goes wrong (loss blowing up, overfitting, NaNs, a stalled job), why,
 > L5: and what to do. It can stop a bad run for you after saving a checkpoint. Works locally, with the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pndh/rundoc 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-09 4 → 2026-12-10 4（+0）
 
 
 ---

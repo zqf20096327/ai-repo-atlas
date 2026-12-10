@@ -1,6 +1,6 @@
 # RioShiina47/comfy-webui
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/RioShiina47/comfy-webui) · [官网](https://huggingface.co/spaces/RioShiina/ImageGen) · 个人维护
+⭐ 118 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/RioShiina47/comfy-webui) · [官网](https://huggingface.co/spaces/RioShiina/ImageGen) · 个人维护
 
 **将 ComfyUI 工作流封装为 Gradio UI、语义 API 与 MCP 工具的生成平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RioShiina47/comfy-webui 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 116 --> 119
+    line [117, 118]
 ```
 
-2026-11-10 117 → 2026-12-09 117（+0）
+2026-11-11 117 → 2026-12-10 118（+1）
 
 
 ---

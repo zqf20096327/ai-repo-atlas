@@ -1,6 +1,6 @@
 # cotletdev/joist-api-mcp-server
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/cotletdev/joist-api-mcp-server) · [官网](https://cotlet.dev/integrations/joist-api-mcp-server) · 组织维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/cotletdev/joist-api-mcp-server) · [官网](https://cotlet.dev/integrations/joist-api-mcp-server) · 组织维护
 
 **把 Joist 接入 ChatGPT/Claude 等 AI 代理的 MCP 服务器与 REST API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cotletdev/joist-api-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-10 5 → 2026-12-09 5（+0）
+2026-11-11 5 → 2026-12-10 5（+0）
 
 
 ---

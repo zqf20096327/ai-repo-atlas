@@ -1,6 +1,6 @@
 # benedekrozemberczki/awesome-fraud-detection-papers
 
-⭐ 1,847 · Python · CC0-1.0 · 推送 2026-01-05 · [GitHub](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) · 个人维护
+⭐ 1,848 · Python · CC0-1.0 · 推送 2026-01-05 · [GitHub](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) · 个人维护
 
 **欺诈检测研究论文策展清单（2022–2025，多会议）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/awesome-fraud-detection-papers 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 1841 --> 1848
-    line [1842, 1843, 1842, 1843, 1844, 1845, 1846, 1847]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1841 --> 1849
+    line [1843, 1842, 1843, 1844, 1845, 1846, 1847, 1848]
 ```
 
-2026-11-10 1,842 → 2026-12-09 1,847（+5）
+2026-11-11 1,843 → 2026-12-10 1,848（+5）
 
 
 ---

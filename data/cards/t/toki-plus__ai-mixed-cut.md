@@ -1,6 +1,6 @@
 # toki-plus/ai-mixed-cut
 
-⭐ 94 · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-mixed-cut) · 个人维护 · 中文 README
+⭐ 94 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-mixed-cut) · 个人维护 · 中文 README
 
 **AI 辅助短视频再创作工作流的技术案例仓库（无实现代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toki-plus/ai-mixed-cut 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-10 94 → 2026-12-09 94（+0）
+2026-11-11 94 → 2026-12-10 94（+0）
 
 
 ---

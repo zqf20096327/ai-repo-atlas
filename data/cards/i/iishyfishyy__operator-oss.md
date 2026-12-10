@@ -1,6 +1,6 @@
 # iishyfishyy/operator-oss
 
-⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/iishyfishyy/operator-oss) · [官网](https://getoperator.dev) · 个人维护
+⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/iishyfishyy/operator-oss) · [官网](https://getoperator.dev) · 个人维护
 
 **一个网页控制台，并行管理多项目 Claude Code/Codex 会话**
 
@@ -46,12 +46,12 @@ Operator 是基于 Web 的编码 agent 编排工作台：每个任务在隔离�
 ```mermaid
 xychart-beta
     title "iishyfishyy/operator-oss 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
     y-axis "stars" 209 --> 212
     line [210, 211, 211]
 ```
 
-2026-11-10 210 → 2026-12-09 211（+1）
+2026-11-11 210 → 2026-12-10 211（+1）
 
 
 ---

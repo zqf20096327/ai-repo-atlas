@@ -1,6 +1,6 @@
 # 3dneweraai/3d-new-era-ai
 
-⭐ 310 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
+⭐ 358 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
 
 **Rust 开源家装与户型编辑器，内置 MCP 服务器供 AI 智能体操作设计**
 
@@ -40,6 +40,18 @@
 > L11: An open-source **home design, floor plan and interior design editor** written in Rust,
 > L12: built so that **your AI can design with you**. It ships with a
 > L102: **With the desktop app.** The editor serves MCP at `http://127.0.0.1:7878/mcp` while it is
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3dneweraai/3d-new-era-ai 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 306 --> 362
+    line [310, 358]
+```
+
+2026-12-09 310 → 2026-12-10 358（+48）
 
 
 ---

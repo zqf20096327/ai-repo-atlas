@@ -1,6 +1,6 @@
 # redbase-app/redb-route
 
-⭐ 45 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/redbase-app/redb-route) · [官网](https://redbase.app) · 组织维护
+⭐ 45 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/redbase-app/redb-route) · [官网](https://redbase.app) · 组织维护
 
 **给 .NET 开发者的企业集成框架：用 C# DSL 连接任意系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "redbase-app/redb-route 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-10"]
     y-axis "stars" 40 --> 46
     line [41, 42, 44, 45, 45]
 ```
 
-2026-11-10 41 → 2026-12-09 45（+4）
+2026-11-11 41 → 2026-12-10 45（+4）
 
 
 ---

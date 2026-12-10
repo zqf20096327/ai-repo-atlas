@@ -1,6 +1,6 @@
 # Jenniferf591/koalageddon-smokeapi-steam-mod
 
-⭐ 88 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Jenniferf591/koalageddon-smokeapi-steam-mod) · [官网](https://gemilangteknologi.com/r/koalageddon-smokeapi-steam-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 用户的 Steam DLC 解锁与家庭共享解锁工具包**
 
@@ -11,7 +11,7 @@ README 将仓库定位为 Koalageddon v2 与 SmokeAPI 通用 Steam DLC 及家庭
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

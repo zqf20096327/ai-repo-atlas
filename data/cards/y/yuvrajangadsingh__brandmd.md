@@ -1,6 +1,6 @@
 # yuvrajangadsingh/brandmd
 
-⭐ 74 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuvrajangadsingh/brandmd) · [官网](https://www.npmjs.com/package/brandmd) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuvrajangadsingh/brandmd) · [官网](https://www.npmjs.com/package/brandmd) · 个人维护
 
 **CLI 工具：为 AI 编码代理提取网站设计系统生成 DESIGN.md**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuvrajangadsingh/brandmd 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 72, 73, 74, 74]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 72, 73, 74, 75]
 ```
 
-2026-11-10 72 → 2026-12-09 74（+2）
+2026-11-11 72 → 2026-12-10 75（+3）
 
 
 ---

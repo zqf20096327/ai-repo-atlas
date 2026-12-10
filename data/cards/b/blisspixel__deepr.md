@@ -1,6 +1,6 @@
 # blisspixel/deepr
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/blisspixel/deepr) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/blisspixel/deepr) · 个人维护
 
 **从有界可审计研究构建持久领域专家的 CLI 工具**
 
@@ -46,12 +46,12 @@ Deepr 通过保留研究、概念、立场、推理与时间关系，构建可�
 ```mermaid
 xychart-beta
     title "blisspixel/deepr 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lobehub/lobe-chat-plugins
 
-⭐ 301 · TypeScript · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-chat-plugins) · [官网](https://lobechat.com/discover/plugin) · 组织维护 · 中文 README
+⭐ 302 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-chat-plugins) · [官网](https://lobechat.com/discover/plugin) · 组织维护 · 中文 README
 
 **LobeChat 官方插件索引：聚合 Function Calling 插件供用户浏览安装**
 
@@ -45,12 +45,12 @@ LobeHub 维护的插件索引仓库：LobeChat 通过读取本仓库的 index.js
 ```mermaid
 xychart-beta
     title "lobehub/lobe-chat-plugins 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-26", "2026-12-10"]
     y-axis "stars" 300 --> 304
-    line [303, 302, 301, 301]
+    line [303, 302, 301, 302]
 ```
 
-2026-11-10 303 → 2026-12-09 301（-2）
+2026-11-11 303 → 2026-12-10 302（-1）
 
 
 ---

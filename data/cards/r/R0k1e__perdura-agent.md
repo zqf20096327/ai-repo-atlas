@@ -1,6 +1,6 @@
 # R0k1e/perdura-agent
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
 
 **自托管个人 agent：等待文件/时间/决策后交付带回执的结果**
 
@@ -41,6 +41,18 @@ Perdura 是一个在本地运行的 CodeAct agent harness：用户下达一次�
 > L9: Perdura is an open-source agent that stays responsible for the work you hand
 > L86: Perdura is a CodeAct harness: the model decides, and the runtime keeps the
 > L101: The design and its evaluation are in the paper [*Perdura: The Model Decides,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "R0k1e/perdura-agent 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-09 5 → 2026-12-10 7（+2）
 
 
 ---

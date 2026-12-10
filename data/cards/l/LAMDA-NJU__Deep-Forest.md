@@ -1,6 +1,6 @@
 # LAMDA-NJU/Deep-Forest
 
-⭐ 961 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/LAMDA-NJU/Deep-Forest) · [官网](https://deep-forest.readthedocs.io) · 组织维护 · 中文 README
+⭐ 962 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/LAMDA-NJU/Deep-Forest) · [官网](https://deep-forest.readthedocs.io) · 组织维护 · 中文 README
 
 **Deep Forest 2021.2.1 的 Python 框架实现，面向表格数据建模**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "LAMDA-NJU/Deep-Forest 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-10"]
     y-axis "stars" 960 --> 963
-    line [961, 962, 961, 961]
+    line [961, 962, 961, 962]
 ```
 
-2026-11-10 961 → 2026-12-09 961（+0）
+2026-11-11 961 → 2026-12-10 962（+1）
 
 
 ---

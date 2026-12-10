@@ -1,6 +1,6 @@
 # mauripsale/doc-adk-training
 
-⭐ 88 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
+⭐ 88 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
 
 **开发者学 Google ADK 构建 AI Agent 的实战训练课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mauripsale/doc-adk-training 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-10"]
     y-axis "stars" 83 --> 89
     line [84, 85, 86, 87, 88, 88]
 ```
 
-2026-11-10 84 → 2026-12-09 88（+4）
+2026-11-11 84 → 2026-12-10 88（+4）
 
 
 ---

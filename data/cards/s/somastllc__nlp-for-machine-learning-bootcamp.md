@@ -1,6 +1,6 @@
 # somastllc/nlp-for-machine-learning-bootcamp
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/somastllc/nlp-for-machine-learning-bootcamp) · [官网](https://www.somast.so) · 组织维护
+⭐ 121 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/somastllc/nlp-for-machine-learning-bootcamp) · [官网](https://www.somast.so) · 组织维护
 
 **面向有 ML 基础学员的 NLP 训练营课程仓库**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "somastllc/nlp-for-machine-learning-bootcamp 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 91 --> 122
-    line [93, 101, 103, 106, 109, 111, 113, 118, 119, 120, 120]
+    title "somastllc/nlp-for-machine-learning-bootcamp 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 99 --> 123
+    line [101, 103, 106, 109, 111, 113, 118, 119, 120, 121]
 ```
 
-2026-11-10 93 → 2026-12-09 120（+27）
+2026-11-11 101 → 2026-12-10 121（+20）
 
 
 ---

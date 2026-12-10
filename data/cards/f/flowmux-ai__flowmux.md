@@ -1,6 +1,6 @@
 # flowmux-ai/flowmux
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
 
 **面向 AI 编程 Agent 的终端复用器：并排运行多个 Agent 并提供通知与浏览器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "flowmux-ai/flowmux 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    title "flowmux-ai/flowmux 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 23（+1）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

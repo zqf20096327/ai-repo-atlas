@@ -1,6 +1,6 @@
 # cool-japan/trustformers
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/trustformers) · [官网](https://github.com/cool-japan/trustformers) · 组织维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/trustformers) · [官网](https://github.com/cool-japan/trustformers) · 组织维护
 
 **Rust 实现的 Transformers 库：加载 HF 模型做推理与训练**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cool-japan/trustformers 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-10"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-11-10 15 → 2026-12-09 18（+3）
+2026-11-11 15 → 2026-12-10 18（+3）
 
 
 ---

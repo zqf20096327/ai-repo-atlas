@@ -1,6 +1,6 @@
 # matthewsinclair/intent
 
-⭐ 26 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
 
 **给开发团队在仓库中记录代码意图并供编码 agent 读取的 CLI**
 
@@ -46,12 +46,12 @@ Rust 编写的 CLI，在仓库内管理"钢线"（steel thread）等持久对象
 ```mermaid
 xychart-beta
     title "matthewsinclair/intent 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-10"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-03 26 → 2026-12-09 26（+0）
+2026-12-03 26 → 2026-12-10 26（+0）
 
 
 ---

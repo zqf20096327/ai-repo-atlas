@@ -1,6 +1,6 @@
 # instructa/ai-prompts
 
-⭐ 1,106 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/instructa/ai-prompts) · [官网](http://instructa.ai/ai-prompts) · 组织维护
+⭐ 1,104 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/instructa/ai-prompts) · [官网](http://instructa.ai/ai-prompts) · 组织维护
 
 **面向开发者的 AI 编码提示词与规则策展仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "instructa/ai-prompts 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10"]
     y-axis "stars" 1101 --> 1107
-    line [1103, 1102, 1103, 1104, 1105, 1106, 1106]
+    line [1103, 1102, 1103, 1104, 1105, 1106, 1104]
 ```
 
-2026-11-10 1,103 → 2026-12-09 1,106（+3）
+2026-11-11 1,103 → 2026-12-10 1,104（+1）
 
 
 ---

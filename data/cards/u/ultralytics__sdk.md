@@ -1,6 +1,6 @@
 # ultralytics/sdk
 
-⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/sdk) · [官网](https://platform.ultralytics.com/api/docs) · 组织维护 · 中文 README
+⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ultralytics/sdk) · [官网](https://platform.ultralytics.com/api/docs) · 组织维护 · 中文 README
 
 **Ultralytics 平台 API 的类型化官方 Python SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ultralytics/sdk 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09"]
+    title "ultralytics/sdk 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 16 --> 30
-    line [17, 19, 21, 24, 25, 29]
+    line [17, 19, 21, 24, 25, 29, 29]
 ```
 
-2026-11-10 17 → 2026-12-09 29（+12）
+2026-11-11 17 → 2026-12-10 29（+12）
 
 
 ---

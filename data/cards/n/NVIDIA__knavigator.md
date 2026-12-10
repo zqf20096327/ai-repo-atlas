@@ -1,6 +1,6 @@
 # NVIDIA/knavigator
 
-⭐ 91 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
+⭐ 92 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
 
 **面向 AI/ML 负载调度系统的 Kubernetes 测试与优化工具包**
 
@@ -45,13 +45,13 @@ Knavigator 用于在 Kubernetes 集群上分析、测试、对比和优化调度
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/knavigator 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 85 --> 92
-    line [86, 87, 88, 90, 91, 91]
+    title "NVIDIA/knavigator 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 86 --> 93
+    line [87, 88, 90, 91, 92]
 ```
 
-2026-11-08 86 → 2026-12-09 91（+5）
+2026-11-11 87 → 2026-12-10 92（+5）
 
 
 ---

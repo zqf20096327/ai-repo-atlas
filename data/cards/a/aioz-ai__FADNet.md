@@ -45,12 +45,12 @@ AIOZ AI 发布的 Deep Federated Learning for Autonomous Driving（IEEE IV 2022�
 ```mermaid
 xychart-beta
     title "aioz-ai/FADNet 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-10 38 → 2026-12-09 38（+0）
+2026-11-11 38 → 2026-12-10 38（+0）
 
 
 ---

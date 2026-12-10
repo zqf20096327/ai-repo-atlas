@@ -1,6 +1,6 @@
 # Hiberius/whatsapp-receptionist
 
-⭐ 38 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://github.com/Hiberius/whatsapp-receptionist) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://github.com/Hiberius/whatsapp-receptionist) · 组织维护
 
 **给欧洲中小商户的开源 WhatsApp AI 前台：自动预约与转人工**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hiberius/whatsapp-receptionist 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 31 --> 39
-    line [32, 33, 34, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 31 --> 40
+    line [32, 33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-10 32 → 2026-12-09 38（+6）
+2026-11-11 32 → 2026-12-10 39（+7）
 
 
 ---

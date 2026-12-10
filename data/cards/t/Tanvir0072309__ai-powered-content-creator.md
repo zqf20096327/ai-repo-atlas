@@ -46,12 +46,12 @@ PsychClips 是面向印地语/乌尔都语内容创作者的本地 Flask Web 应
 ```mermaid
 xychart-beta
     title "Tanvir0072309/ai-powered-content-creator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

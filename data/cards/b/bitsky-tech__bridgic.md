@@ -1,6 +1,6 @@
 # bitsky-tech/bridgic
 
-⭐ 156 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/bitsky-tech/bridgic) · [官网](https://docs.bridgic.ai/latest/) · 组织维护
+⭐ 157 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/bitsky-tech/bridgic) · [官网](https://docs.bridgic.ai/latest/) · 组织维护
 
 **Python agent 开发框架：统一编排确定性工作流与自主 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bitsky-tech/bridgic 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 155 --> 157
-    line [156, 156]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 155 --> 158
+    line [156, 157]
 ```
 
-2026-11-10 156 → 2026-12-09 156（+0）
+2026-11-11 156 → 2026-12-10 157（+1）
 
 
 ---

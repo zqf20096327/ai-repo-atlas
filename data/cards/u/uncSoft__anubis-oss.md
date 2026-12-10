@@ -1,6 +1,6 @@
 # uncSoft/anubis-oss
 
-⭐ 222 · Swift · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/uncSoft/anubis-oss) · [官网](https://devpadapp.com/leaderboard.html) · 组织维护
+⭐ 223 · Swift · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/uncSoft/anubis-oss) · [官网](https://devpadapp.com/leaderboard.html) · 组织维护
 
 **macOS 本地 LLM 基准测试与模型管理应用（Apple Silicon）**
 
@@ -45,12 +45,12 @@ SwiftUI 编写的 macOS 原生应用，面向 Apple Silicon 用户，通过任�
 ```mermaid
 xychart-beta
     title "uncSoft/anubis-oss 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 216 --> 223
-    line [217, 218, 219, 220, 221, 222, 222]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 216 --> 224
+    line [217, 218, 219, 220, 221, 222, 223]
 ```
 
-2026-11-10 217 → 2026-12-09 222（+5）
+2026-11-11 217 → 2026-12-10 223（+6）
 
 
 ---

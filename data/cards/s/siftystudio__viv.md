@@ -1,6 +1,6 @@
 # siftystudio/viv
 
-⭐ 41 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/siftystudio/viv) · [官网](https://viv.sifty.studio) · 组织维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/siftystudio/viv) · [官网](https://viv.sifty.studio) · 组织维护
 
 **面向叙事设计师的涌现叙事引擎与 DSL**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "siftystudio/viv 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-10 41 → 2026-12-09 41（+0）
+2026-11-11 41 → 2026-12-10 42（+1）
 
 
 ---

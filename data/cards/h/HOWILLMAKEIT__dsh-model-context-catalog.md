@@ -1,6 +1,6 @@
 # HOWILLMAKEIT/dsh-model-context-catalog
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
 
 **DSH 插件：一键匹配模型上下文窗口并批量配置**
 
@@ -45,12 +45,12 @@ dsh-model-context-catalog 是 DSH 的模型上下文配置插件：扫描 DSH �
 ```mermaid
 xychart-beta
     title "HOWILLMAKEIT/dsh-model-context-catalog 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 30（+0）
 
 
 ---

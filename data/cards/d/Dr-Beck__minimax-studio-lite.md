@@ -1,6 +1,6 @@
 # Dr-Beck/minimax-studio-lite
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
+⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
 
 **NVIDIA 显卡上本地生成与剪辑 AI 视频，无需搭节点图**
 
@@ -40,6 +40,18 @@
 > L1: MiniMax Studio Lite. Создавайте фильмы на своей видеокарте без графов, субграфов, нод и сложных воркфлоу.
 > L3: Превратите фотографию в фильм на своей видеокарте NVIDIA. Опишите идею, разбейте историю на сцены со встроенным сцен
 > L150: - **Встроенная модель GGUF.** В режиме «Авто» Studio сначала пробует CUDA с патчами MTP, при ошибке запуска перехо
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dr-Beck/minimax-studio-lite 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-09 4 → 2026-12-10 7（+3）
 
 
 ---

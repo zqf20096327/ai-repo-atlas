@@ -1,6 +1,6 @@
 # endorhq/rover
 
-⭐ 274 · TypeScript · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/endorhq/rover) · [官网](https://endor.dev/rover) · 组织维护
+⭐ 275 · TypeScript · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/endorhq/rover) · [官网](https://endor.dev/rover) · 组织维护
 
 **AI 编码 agent 管理器：让多个 agent 并行隔离地处理编码任务**
 
@@ -46,12 +46,12 @@ Endor 团队开发的 AI 编码 agent 管理工具，支持 Claude Code、Codex�
 ```mermaid
 xychart-beta
     title "endorhq/rover 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 273 --> 275
-    line [274, 274]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 273 --> 276
+    line [274, 275]
 ```
 
-2026-11-10 274 → 2026-12-09 274（+0）
+2026-11-11 274 → 2026-12-10 275（+1）
 
 
 ---

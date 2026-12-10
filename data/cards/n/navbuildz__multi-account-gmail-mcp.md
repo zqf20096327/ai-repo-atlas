@@ -1,6 +1,6 @@
 # navbuildz/multi-account-gmail-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/navbuildz/multi-account-gmail-mcp) · [官网](https://multi-account-gmail-mcp.vercel.app) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/navbuildz/multi-account-gmail-mcp) · [官网](https://multi-account-gmail-mcp.vercel.app) · 组织维护
 
 **多账号 Gmail MCP 服务器：让 AI 客户端统一读写管理多个邮箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "navbuildz/multi-account-gmail-mcp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-10"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-04 16 → 2026-12-09 16（+0）
+2026-12-04 16 → 2026-12-10 16（+0）
 
 
 ---

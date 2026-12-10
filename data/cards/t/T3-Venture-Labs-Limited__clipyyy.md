@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "T3-Venture-Labs-Limited/clipyyy 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-09"]
+    title "T3-Venture-Labs-Limited/clipyyy 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-19 3 → 2026-12-09 5（+2）
+2026-11-19 3 → 2026-12-10 5（+2）
 
 
 ---

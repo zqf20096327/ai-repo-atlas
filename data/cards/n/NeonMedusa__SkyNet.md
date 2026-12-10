@@ -1,6 +1,6 @@
 # NeonMedusa/SkyNet
 
-⭐ 13 · Zig · MIT · 推送 2026-11-10 · [GitHub](https://github.com/NeonMedusa/SkyNet) · 个人维护 · 中文 README
+⭐ 14 · Zig · MIT · 推送 2026-11-10 · [GitHub](https://github.com/NeonMedusa/SkyNet) · 个人维护 · 中文 README
 
 **Zig 编写的终端 AI 编码助手，单静态二进制无运行时**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeonMedusa/SkyNet 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13]
+    title "NeonMedusa/SkyNet 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ComeOnOliver/skillshub
 
-⭐ 67 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/ComeOnOliver/skillshub) · [官网](https://skillshub.wtf) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/ComeOnOliver/skillshub) · [官网](https://skillshub.wtf) · 个人维护 · 中文 README
 
 **面向 AI agent 的技能注册与检索 API 服务（10,000+ 技能）**
 
@@ -46,12 +46,12 @@ AI agent 技能（SKILL.md）开放注册平台：聚合来自 Microsoft、OpenA
 ```mermaid
 xychart-beta
     title "ComeOnOliver/skillshub 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 65 --> 69
+    line [66, 67, 68]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 66 → 2026-12-10 68（+2）
 
 
 ---

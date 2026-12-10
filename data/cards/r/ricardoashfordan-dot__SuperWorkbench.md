@@ -1,6 +1,6 @@
 # ricardoashfordan-dot/SuperWorkbench
 
-⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ricardoashfordan-dot/SuperWorkbench) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ricardoashfordan-dot/SuperWorkbench) · 个人维护 · 中文 README
 
 **本地多智能体编排工作室：统一调度本地 AI CLI 与 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ricardoashfordan-dot/SuperWorkbench 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-09 3（+0）
+2026-11-26 3 → 2026-12-10 4（+1）
 
 
 ---

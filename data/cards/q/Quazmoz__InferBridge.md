@@ -1,6 +1,6 @@
 # Quazmoz/InferBridge
 
-⭐ 59 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Quazmoz/InferBridge) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Quazmoz/InferBridge) · 个人维护
 
 **面向 Intel 硬件的 OpenAI 兼容本地 LLM 服务器**
 
@@ -46,13 +46,13 @@ Windows 优先的本地推理服务器，基于 OpenVINO GenAI 运行时，将 I
 
 ```mermaid
 xychart-beta
-    title "Quazmoz/InferBridge 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59]
+    title "Quazmoz/InferBridge 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 55 --> 61
+    line [56, 57, 58, 59, 60]
 ```
 
-2026-11-10 56 → 2026-12-09 59（+3）
+2026-11-11 56 → 2026-12-10 60（+4）
 
 
 ---

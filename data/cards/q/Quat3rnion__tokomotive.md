@@ -1,6 +1,6 @@
 # Quat3rnion/tokomotive
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Quat3rnion/tokomotive) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Quat3rnion/tokomotive) · 个人维护
 
 **LLM 路由代理：多部署转发、故障回退与按用户成本记账**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Quat3rnion/tokomotive 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "Quat3rnion/tokomotive 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-14 3 → 2026-12-09 4（+1）
+2026-11-14 3 → 2026-12-10 5（+2）
 
 
 ---

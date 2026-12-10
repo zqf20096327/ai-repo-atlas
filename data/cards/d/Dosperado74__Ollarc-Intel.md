@@ -1,6 +1,6 @@
 # Dosperado74/Ollarc-Intel
 
-⭐ 4 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Dosperado74/Ollarc-Intel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Intel Arc/Xe iGPU 上经 SYCL 加速运行 Ollama 的 Docker 镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

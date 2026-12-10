@@ -1,6 +1,6 @@
 # google-deepmind/ferminet
 
-⭐ 861 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-deepmind/ferminet) · 组织维护
+⭐ 862 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-deepmind/ferminet) · 组织维护
 
 **用神经网络计算原子分子基态波函数的从头算电子结构代码**
 
@@ -44,13 +44,13 @@ FermiNet 的 JAX 实现，通过变分蒙特卡洛方法学习原子与分子的
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/ferminet 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-23", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 855 --> 862
-    line [856, 857, 858, 859, 860, 861]
+    title "google-deepmind/ferminet 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 855 --> 863
+    line [856, 857, 858, 859, 860, 861, 862]
 ```
 
-2026-11-10 856 → 2026-12-09 861（+5）
+2026-11-11 856 → 2026-12-10 862（+6）
 
 
 ---

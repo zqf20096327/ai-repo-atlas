@@ -44,13 +44,13 @@ KunRouter 站点的 Magpie/OpenCode 供应商插件：提供浏览器 PKCE 一�
 
 ```mermaid
 xychart-beta
-    title "MY-Final/opencode-kunrouter-auth 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    title "MY-Final/opencode-kunrouter-auth 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-10 4 → 2026-12-09 6（+2）
+2026-11-11 6 → 2026-12-10 6（+0）
 
 
 ---

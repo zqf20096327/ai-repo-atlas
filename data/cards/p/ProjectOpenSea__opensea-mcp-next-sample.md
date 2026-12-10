@@ -1,6 +1,6 @@
 # ProjectOpenSea/opensea-mcp-next-sample
 
-⭐ 13 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/ProjectOpenSea/opensea-mcp-next-sample) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/ProjectOpenSea/opensea-mcp-next-sample) · 组织维护
 
 **连接 OpenSea MCP 服务构建 NFT 市场问答应用的 Next.js 示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ProjectOpenSea/opensea-mcp-next-sample 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 13（+2）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

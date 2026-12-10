@@ -1,6 +1,6 @@
 # evangelosmeklis/deepdrone
 
-⭐ 198 · Python · GPL-3.0 · 推送 2026-01-23 · [GitHub](https://github.com/evangelosmeklis/deepdrone) · 个人维护
+⭐ 199 · Python · GPL-3.0 · 推送 2026-01-23 · [GitHub](https://github.com/evangelosmeklis/deepdrone) · 个人维护
 
 **用自然语言控制无人机的 AI 应用（含模拟器）**
 
@@ -46,12 +46,12 @@ DeepDrone 是一个通过自然语言对话控制无人机的应用：Web 聊天
 ```mermaid
 xychart-beta
     title "evangelosmeklis/deepdrone 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 197 --> 199
-    line [198, 198]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 197 --> 200
+    line [198, 199]
 ```
 
-2026-11-10 198 → 2026-12-09 198（+0）
+2026-11-11 198 → 2026-12-10 199（+1）
 
 
 ---

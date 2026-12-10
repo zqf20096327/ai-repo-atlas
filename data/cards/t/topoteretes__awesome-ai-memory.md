@@ -1,6 +1,6 @@
 # topoteretes/awesome-ai-memory
 
-⭐ 906 · HTML · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/topoteretes/awesome-ai-memory) · [官网](https://github.com/topoteretes/cognee) · 组织维护
+⭐ 908 · HTML · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/topoteretes/awesome-ai-memory) · [官网](https://github.com/topoteretes/cognee) · 组织维护
 
 **为 AI 应用与 agent 挑选记忆工具的策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "topoteretes/awesome-ai-memory 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 896 --> 907
-    line [897, 898, 899, 900, 899, 900, 901, 900, 901, 903, 905, 906, 906]
+    title "topoteretes/awesome-ai-memory 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 897 --> 909
+    line [898, 899, 900, 899, 900, 901, 900, 901, 903, 905, 906, 908]
 ```
 
-2026-11-10 897 → 2026-12-09 906（+9）
+2026-11-11 898 → 2026-12-10 908（+10）
 
 
 ---

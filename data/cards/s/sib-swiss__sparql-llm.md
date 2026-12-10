@@ -1,6 +1,6 @@
 # sib-swiss/sparql-llm
 
-⭐ 136 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sib-swiss/sparql-llm) · [官网](https://chat.expasy.org) · 组织维护
+⭐ 137 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sib-swiss/sparql-llm) · [官网](https://chat.expasy.org) · 组织维护
 
 **为开发者提升 LLM 生成 SPARQL 查询能力的工具包与 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sib-swiss/sparql-llm 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 132 --> 137
-    line [133, 134, 135, 134, 135, 136, 136]
+    title "sib-swiss/sparql-llm 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 133 --> 138
+    line [134, 135, 134, 135, 136, 137]
 ```
 
-2026-11-10 133 → 2026-12-09 136（+3）
+2026-11-11 134 → 2026-12-10 137（+3）
 
 
 ---

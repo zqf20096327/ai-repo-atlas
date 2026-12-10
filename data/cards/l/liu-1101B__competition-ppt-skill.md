@@ -1,6 +1,6 @@
 # liu-1101B/competition-ppt-skill
 
-⭐ 20 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/liu-1101B/competition-ppt-skill) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/liu-1101B/competition-ppt-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 的国赛路演 PPT 生成方法论与脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liu-1101B/competition-ppt-skill 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-10 18 → 2026-12-09 20（+2）
+2026-11-11 18 → 2026-12-10 21（+3）
 
 
 ---

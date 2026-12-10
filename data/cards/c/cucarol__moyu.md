@@ -45,13 +45,13 @@ moyu（意为"摸鱼"）是 Claude Code / DeepSeek Harness 的插件：用户说
 
 ```mermaid
 xychart-beta
-    title "cucarol/moyu 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "cucarol/moyu 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-10 3 → 2026-12-09 4（+1）
+2026-11-11 3 → 2026-12-10 4（+1）
 
 
 ---

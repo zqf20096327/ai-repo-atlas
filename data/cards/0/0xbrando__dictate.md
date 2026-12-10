@@ -1,6 +1,6 @@
 # 0xbrando/dictate
 
-⭐ 20 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/0xbrando/dictate) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/0xbrando/dictate) · 个人维护
 
 **macOS 本地按键说话听写工具：Apple Silicon 离线语音转文字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xbrando/dictate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 20（+0）
 
 
 ---

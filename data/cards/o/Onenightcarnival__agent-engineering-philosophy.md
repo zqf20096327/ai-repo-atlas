@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Onenightcarnival/agent-engineering-philosophy 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 127 --> 133
-    line [128, 129, 130, 131, 132, 132]
+    title "Onenightcarnival/agent-engineering-philosophy 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 128 --> 133
+    line [129, 130, 131, 132, 132]
 ```
 
-2026-11-10 128 → 2026-12-09 132（+4）
+2026-11-11 129 → 2026-12-10 132（+3）
 
 
 ---

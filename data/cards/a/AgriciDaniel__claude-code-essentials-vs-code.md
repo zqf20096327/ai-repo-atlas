@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-code-essentials-vs-code
 
-⭐ 67 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/AgriciDaniel/claude-code-essentials-vs-code) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/AgriciDaniel/claude-code-essentials-vs-code) · [官网](https://agricidaniel.com) · 个人维护
 
 **Claude Code 与 VS Code 扩展的选择性安装脚本助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-code-essentials-vs-code 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "AgriciDaniel/claude-code-essentials-vs-code 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 67 → 2026-12-10 68（+1）
 
 
 ---

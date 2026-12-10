@@ -1,6 +1,6 @@
 # kubestellar/console
 
-⭐ 158 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
+⭐ 158 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
 
 **Kubernetes 多集群管理控制台，为开发者提供引导式安装任务与 AI 辅助**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kubestellar/console 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    title "kubestellar/console 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 155 --> 159
-    line [156, 158]
+    line [156, 158, 158]
 ```
 
-2026-12-05 156 → 2026-12-09 158（+2）
+2026-12-05 156 → 2026-12-10 158（+2）
 
 
 ---

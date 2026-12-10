@@ -1,6 +1,6 @@
 # steven2358/awesome-blockchain-ai
 
-⭐ 1,162 · 推送 2026-02-06 · [GitHub](https://github.com/steven2358/awesome-blockchain-ai) · 个人维护
+⭐ 1,163 · 推送 2026-02-06 · [GitHub](https://github.com/steven2358/awesome-blockchain-ai) · 个人维护
 
 **区块链×AI 项目策展清单：收录去中心化 AI 相关项目与论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "steven2358/awesome-blockchain-ai 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 1159 --> 1163
-    line [1161, 1160, 1161, 1162, 1162]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 1159 --> 1164
+    line [1161, 1160, 1161, 1162, 1163]
 ```
 
-2026-11-10 1,161 → 2026-12-09 1,162（+1）
+2026-11-11 1,161 → 2026-12-10 1,163（+2）
 
 
 ---

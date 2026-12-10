@@ -1,6 +1,6 @@
 # nirbhay41120003/EchoMind
 
-⭐ 28 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/nirbhay41120003/EchoMind) · [官网](https://echomemory-ui-demo.vercel.app/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/nirbhay41120003/EchoMind) · [官网](https://echomemory-ui-demo.vercel.app/) · 个人维护
 
 **本地优先的语音记忆助手：转写语音并可检索对话问答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nirbhay41120003/EchoMind 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 25 --> 32
-    line [26, 27, 28, 29, 31, 30, 29, 28, 28]
+    title "nirbhay41120003/EchoMind 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 31, 30, 29, 28, 27]
 ```
 
-2026-11-10 26 → 2026-12-09 28（+2）
+2026-11-11 27 → 2026-12-10 27（+0）
 
 
 ---

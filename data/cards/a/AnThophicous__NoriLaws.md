@@ -42,6 +42,18 @@
 > L22: A skill is a folder an agent loads when a task matches. NoriLaws is Markdown prompts and example pages, with nothin
 > L43: ## Install the skill for Claude Code, Codex and opencode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AnThophicous/NoriLaws 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-09 7 → 2026-12-10 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2ee1c23e4618` · [字段定义](../../DATASET.md)*

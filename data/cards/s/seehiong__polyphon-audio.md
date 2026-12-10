@@ -1,6 +1,6 @@
 # seehiong/polyphon-audio
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/seehiong/polyphon-audio) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/seehiong/polyphon-audio) · 个人维护
 
 **本地离线 TTS 与语音克隆工具：多声音朗读、声音设计、音效生成与实时语音对话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/polyphon-audio 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

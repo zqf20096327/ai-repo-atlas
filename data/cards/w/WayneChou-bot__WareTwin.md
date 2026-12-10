@@ -1,6 +1,6 @@
 # WayneChou-bot/WareTwin
 
-⭐ 172 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/WayneChou-bot/WareTwin) · [官网](https://ware-twin.vercel.app) · 个人维护 · 中文 README
+⭐ 173 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/WayneChou-bot/WareTwin) · [官网](https://ware-twin.vercel.app) · 个人维护 · 中文 README
 
 **面向仓库机器人车队的浏览器端 3D 数字孪生仿真平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WayneChou-bot/WareTwin 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 160 --> 173
-    line [161, 162, 164, 165, 166, 167, 168, 170, 171, 172]
+    title "WayneChou-bot/WareTwin 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 160 --> 174
+    line [161, 162, 164, 165, 166, 167, 168, 170, 171, 172, 173]
 ```
 
-2026-11-10 161 → 2026-12-09 172（+11）
+2026-11-11 161 → 2026-12-10 173（+12）
 
 
 ---

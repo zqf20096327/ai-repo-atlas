@@ -1,6 +1,6 @@
 # nuwa-skills/wangyangming-skill
 
-⭐ 33 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/wangyangming-skill) · 组织维护 · 中文 README
+⭐ 34 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/wangyangming-skill) · 组织维护 · 中文 README
 
 **王阳明人格的 Agent Skill：以心学框架进行对话分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuwa-skills/wangyangming-skill 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 28 --> 34
-    line [30, 29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 28 --> 35
+    line [30, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-10 30 → 2026-12-09 33（+3）
+2026-11-11 30 → 2026-12-10 34（+4）
 
 
 ---

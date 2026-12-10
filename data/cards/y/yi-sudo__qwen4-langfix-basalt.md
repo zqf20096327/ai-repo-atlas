@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix-basalt
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
 
 **修复 Qwen4-35B-A3B 语言混杂问题的 Basalt 推理引擎补丁**
 
@@ -40,6 +40,18 @@
 > L5: The correction from the main page is ported from SGLang to the Qwen4 engine (`qwen4exp`) of Basalt v0.7.0. The metho
 > L75: - **Switch:** the environment variable `BASALT_LANGFIX=<file>`. When it is unset, nothing is loaded, no kernel runs
 > L148: - **Qwen4 only.** Only the `qwen4exp` model code is patched. Other models' code paths in Basalt are untouched.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yi-sudo/qwen4-langfix-basalt 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-09 5 → 2026-12-10 7（+2）
 
 
 ---

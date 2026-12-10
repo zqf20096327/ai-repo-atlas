@@ -1,6 +1,6 @@
 # metarank/metarank
 
-⭐ 2,462 · Scala · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/metarank/metarank) · [官网](https://metarank.ai) · 组织维护
+⭐ 2,463 · Scala · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/metarank/metarank) · [官网](https://metarank.ai) · 组织维护
 
 **开源实时个性化排序服务：为搜索与推荐做 Learning-to-Rank 重排**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metarank/metarank 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 2458 --> 2463
-    line [2459, 2460, 2461, 2462, 2461, 2460, 2462, 2462]
+    title "metarank/metarank 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 2459 --> 2464
+    line [2460, 2461, 2462, 2461, 2460, 2462, 2463]
 ```
 
-2026-11-10 2,459 → 2026-12-09 2,462（+3）
+2026-11-11 2,460 → 2026-12-10 2,463（+3）
 
 
 ---

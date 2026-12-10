@@ -1,6 +1,6 @@
 # edgett/PalmHill.BlazorChat
 
-⭐ 71 · C# · 推送 2026-02-07 · [GitHub](https://github.com/edgett/PalmHill.BlazorChat) · [官网](https://palmhillai.com/) · 个人维护
+⭐ 72 · C# · 推送 2026-02-07 · [GitHub](https://github.com/edgett/PalmHill.BlazorChat) · [官网](https://palmhillai.com/) · 个人维护
 
 **面向用户的本地 LLM 聊天 Web 应用（C# Blazor）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edgett/PalmHill.BlazorChat 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    line [72, 71, 72]
 ```
 
-2026-11-10 72 → 2026-12-09 71（-1）
+2026-11-11 72 → 2026-12-10 72（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PsycherosAI/Psycheros
 
-⭐ 60 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
+⭐ 61 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
 
 **开源 AI 陪伴实体 harness：持久身份与记忆、多界面接入**
 
@@ -46,12 +46,12 @@ Psycheros 是一个运行 AI 陪伴实体的 harness：实体以第一人称身�
 ```mermaid
 xychart-beta
     title "PsycherosAI/Psycheros 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 43 --> 61
-    line [44, 46, 47, 48, 59, 60, 60]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 43 --> 62
+    line [44, 46, 47, 48, 59, 60, 61]
 ```
 
-2026-11-10 44 → 2026-12-09 60（+16）
+2026-11-11 44 → 2026-12-10 61（+17）
 
 
 ---

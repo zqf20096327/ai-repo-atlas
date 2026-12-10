@@ -1,6 +1,6 @@
 # wgcyeo/WorldMM
 
-⭐ 139 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/wgcyeo/WorldMM) · [官网](https://worldmm.github.io) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/wgcyeo/WorldMM) · [官网](https://worldmm.github.io) · 组织维护
 
 **长视频推理的动态多模态记忆 agent 研究框架**
 
@@ -44,13 +44,13 @@ CVPR 2026 论文配套代码：构建情景、语义、视觉三类多尺度多�
 
 ```mermaid
 xychart-beta
-    title "wgcyeo/WorldMM 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 132 --> 140
-    line [133, 134, 136, 137, 138, 139, 139]
+    title "wgcyeo/WorldMM 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 133 --> 141
+    line [134, 136, 137, 138, 139, 140]
 ```
 
-2026-11-10 133 → 2026-12-09 139（+6）
+2026-11-11 134 → 2026-12-10 140（+6）
 
 
 ---

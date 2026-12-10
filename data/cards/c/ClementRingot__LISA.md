@@ -40,6 +40,18 @@ LISA 是一个 Model Context Protocol 服务器，让 Claude、Cursor、VS Code 
 > L17: **LISA** (Localization & Internationalization Service for ABAP) is a Model Context Protocol (MCP) server that lets 
 > L19: For authentication and SAP BTP connectivity it builds on the **same stack as ARC-1** — in fact it **depends on** th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ClementRingot/LISA 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `70a31b74165a` · [字段定义](../../DATASET.md)*

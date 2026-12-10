@@ -1,6 +1,6 @@
 # sclass53/TIOL-Image-Manager
 
-⭐ 17 · Rust · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/sclass53/TIOL-Image-Manager) · [官网](https://tiol.netlify.app) · 个人维护 · 中文 README
+⭐ 18 · Rust · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/sclass53/TIOL-Image-Manager) · [官网](https://tiol.netlify.app) · 个人维护 · 中文 README
 
 **本地离线 AI 照片管理器：自动打标并按语义描述搜图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sclass53/TIOL-Image-Manager 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

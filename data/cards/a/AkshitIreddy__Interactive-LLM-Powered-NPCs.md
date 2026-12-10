@@ -1,6 +1,6 @@
 # AkshitIreddy/Interactive-LLM-Powered-NPCs
 
-⭐ 742 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs) · [官网](https://www.linkedin.com/company/alystria-ai) · 个人维护
+⭐ 743 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs) · [官网](https://www.linkedin.com/company/alystria-ai) · 个人维护
 
 **给已发售游戏加可语音对话的 LLM NPC 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkshitIreddy/Interactive-LLM-Powered-NPCs 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 736 --> 743
-    line [737, 738, 739, 740, 739, 740, 741, 742, 742]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 736 --> 744
+    line [737, 738, 739, 740, 739, 740, 741, 742, 743]
 ```
 
-2026-11-10 737 → 2026-12-09 742（+5）
+2026-11-11 737 → 2026-12-10 743（+6）
 
 
 ---

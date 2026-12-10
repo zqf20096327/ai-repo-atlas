@@ -1,6 +1,6 @@
 # teddiesloco/vibe-design-harness
 
-⭐ 18 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/teddiesloco/vibe-design-harness) · [官网](https://www.npmjs.com/package/vibe-design-harness) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI Agent 的 UI/UX 设计系统引擎与反模板化检查工具**
 

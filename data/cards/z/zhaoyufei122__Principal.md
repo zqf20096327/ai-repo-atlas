@@ -1,6 +1,6 @@
 # zhaoyufei122/Principal
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
+⭐ 45 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
 
 **Linux 桌面应用：把已登录的 AI CLI 组成多 agent 实验室分工协作**
 
@@ -41,6 +41,18 @@ Principal 是一个 Linux 桌面应用（Electron + Python 后台），把本机
 > L25: Principal 是一个 Linux 桌面应用。它把你电脑上已经登录的 AI 命令行工具（Claude Code、Codex、Gemini、Kimi、DeepSeek）组织成一个有分工的团队：**秘书**替你接话、汇报、转达，每
 > L45: |**按岗位分工**|每个项目文件夹是一个实验室：PI 定方案、拆任务、验收，执行岗位干活，复核岗位只读、只给意见。每个岗位各自选厂商、模型和思考强度。|
 > L108: **需要**：Linux 桌面（在 Ubuntu 24.04 上开发），uv（`curl -LsSf https://astral.sh/uv/install.sh | sh`），以及至少一个装好并登录的 AI 命令行工具。有一
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhaoyufei122/Principal 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 18 --> 47
+    line [20, 45]
+```
+
+2026-12-09 20 → 2026-12-10 45（+25）
 
 
 ---

@@ -1,6 +1,6 @@
 # XBigRoad/prompt-optimizer-studio
 
-⭐ 214 · TypeScript · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/XBigRoad/prompt-optimizer-studio) · [官网](https://github.com/XBigRoad/prompt-optimizer-studio/blob/main/docs/deployment/docker-self-hosted.md) · 个人维护 · 中文 README
+⭐ 215 · TypeScript · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/XBigRoad/prompt-optimizer-studio) · [官网](https://github.com/XBigRoad/prompt-optimizer-studio/blob/main/docs/deployment/docker-self-hosted.md) · 个人维护 · 中文 README
 
 **提示词优化工作台：多轮自动优化评分，支持人工接管**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XBigRoad/prompt-optimizer-studio 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-22", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-22", "2026-12-02", "2026-12-10"]
     y-axis "stars" 213 --> 217
-    line [215, 216, 215, 214, 214]
+    line [215, 216, 215, 214, 215]
 ```
 
-2026-11-10 215 → 2026-12-09 214（-1）
+2026-11-11 215 → 2026-12-10 215（+0）
 
 
 ---

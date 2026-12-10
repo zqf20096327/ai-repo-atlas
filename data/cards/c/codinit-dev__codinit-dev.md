@@ -1,6 +1,6 @@
 # codinit-dev/codinit-dev
 
-⭐ 276 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/codinit-dev/codinit-dev) · [官网](https://codinit.dev/download) · 组织维护
+⭐ 277 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/codinit-dev/codinit-dev) · [官网](https://codinit.dev/download) · 组织维护
 
 **开源本地优先的 AI 全栈应用构建平台，面向开发者**
 
@@ -46,12 +46,12 @@ CodinIT.dev 是开源的 AI 全栈开发平台，帮助开发者从浏览器或�
 ```mermaid
 xychart-beta
     title "codinit-dev/codinit-dev 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 272 --> 277
-    line [273, 274, 275, 276, 276]
+    x-axis ["2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 272 --> 278
+    line [273, 274, 275, 276, 277]
 ```
 
-2026-11-10 273 → 2026-12-09 276（+3）
+2026-11-11 273 → 2026-12-10 277（+4）
 
 
 ---

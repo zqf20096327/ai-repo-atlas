@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 46 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
 
 **给 AI agent 无打扰复用 Chrome 登录态的 MCP 浏览器工具**
 
@@ -45,13 +45,13 @@ sessfork 将本机 Chrome/Edge/Brave/Arc 的登录态（Cookies 与 LocalStorage
 
 ```mermaid
 xychart-beta
-    title "wasabihu/sessfork 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 1 --> 50
-    line [5, 8, 27, 29, 34, 35, 36, 37, 38, 39, 46]
+    title "wasabihu/sessfork 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1 --> 51
+    line [5, 8, 27, 29, 34, 35, 36, 37, 38, 39, 46, 47]
 ```
 
-2026-11-22 5 → 2026-12-09 46（+41）
+2026-11-22 5 → 2026-12-10 47（+42）
 
 
 ---

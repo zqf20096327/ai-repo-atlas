@@ -1,6 +1,6 @@
 # Fagan1024/smart-video-editor
 
-⭐ 11 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/Fagan1024/smart-video-editor) · [官网](https://github.com/Fagan1024/smart-video-editor#readme) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/Fagan1024/smart-video-editor) · [官网](https://github.com/Fagan1024/smart-video-editor#readme) · 个人维护 · 中文 README
 
 **给 Agent 用户的视频自动剪辑 Skill：先逐帧看懂素材再剪**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fagan1024/smart-video-editor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

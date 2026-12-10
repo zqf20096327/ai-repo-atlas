@@ -1,6 +1,6 @@
 # DLR-RM/shape-completion
 
-⭐ 28 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/DLR-RM/shape-completion) · [官网](https://dlr-rm.github.io/shape-completion) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/DLR-RM/shape-completion) · [官网](https://dlr-rm.github.io/shape-completion) · 组织维护
 
 **面向研究者的 3D 形状补全研究平台，实现 30+ 种深度学习架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DLR-RM/shape-completion 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-10 28 → 2026-12-09 28（+0）
+2026-11-11 28 → 2026-12-10 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # alanchenchen/suna
 
-⭐ 20 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alanchenchen/suna) · 个人维护 · 中文 README
+⭐ 20 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alanchenchen/suna) · 个人维护 · 中文 README
 
 **本地优先的终端 AI Agent 运行时，支持任务委派与安全审查**
 
@@ -46,12 +46,12 @@ Go 编写的本地 Agent Runtime，在用户机器上运行会话、工具、Gua
 ```mermaid
 xychart-beta
     title "alanchenchen/suna 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-10 20 → 2026-12-09 20（+0）
+2026-11-11 20 → 2026-12-10 20（+0）
 
 
 ---

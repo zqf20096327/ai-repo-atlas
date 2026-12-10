@@ -1,6 +1,6 @@
 # PIYUSH-KUMAR1809/prehello
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/PIYUSH-KUMAR1809/prehello) · [官网](https://www.npmjs.com/package/prehello) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 CLI：审计 coding agent 启动前加载的上下文 token 占用**
 
@@ -11,7 +11,7 @@ prehello 扫描仓库与用户级 agent 配置，统计 Claude Code、Cursor、C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

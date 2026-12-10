@@ -1,6 +1,6 @@
 # MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe
 
-⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
 
 **在 DGX Spark 上本地运行 Qwen4-35B-A3B 的实测调优配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-06 6 → 2026-12-09 7（+1）
+2026-12-06 6 → 2026-12-10 8（+2）
 
 
 ---

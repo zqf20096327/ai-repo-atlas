@@ -1,6 +1,6 @@
 # openai/chatkit-js
 
-⭐ 1,971 · TypeScript · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/openai/chatkit-js) · [官网](https://openai.github.io/chatkit-js/) · 组织维护
+⭐ 1,972 · TypeScript · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/openai/chatkit-js) · [官网](https://openai.github.io/chatkit-js/) · 组织维护
 
 **OpenAI 的 React 聊天界面框架：快速嵌入 AI 对话体验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/chatkit-js 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09"]
+    title "openai/chatkit-js 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 1967 --> 1973
-    line [1968, 1969, 1970, 1971, 1972, 1971, 1970, 1971]
+    line [1968, 1969, 1970, 1971, 1972, 1971, 1970, 1971, 1972]
 ```
 
-2026-11-10 1,968 → 2026-12-09 1,971（+3）
+2026-11-11 1,968 → 2026-12-10 1,972（+4）
 
 
 ---

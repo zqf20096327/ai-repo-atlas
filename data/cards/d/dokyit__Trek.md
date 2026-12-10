@@ -1,6 +1,6 @@
 # dokyit/Trek
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
 
 **把多个编码 agent 收进统一收件箱的原生桌面客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dokyit/Trek 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10"]
     y-axis "stars" 18 --> 32
     line [19, 28, 29, 31, 31]
 ```
 
-2026-11-30 19 → 2026-12-09 31（+12）
+2026-11-30 19 → 2026-12-10 31（+12）
 
 
 ---

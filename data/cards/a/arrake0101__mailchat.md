@@ -41,6 +41,18 @@
 > L61: - **本地确定性规则前置短路**：白名单发件人、屏蔽发件人/域名/关键词、归档折叠发件人/关键词在本地毫秒级立即判定，零 Token 消耗。
 > L84: - **一键复用 Magpie (`usemagpie.ai`) 本地 AI 路由网关**：自动探测 `~/.config/magpie/settings.json`（默认 `http://127.0.0.1:3425/v1`），
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arrake0101/mailchat 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f2309e97ec03` · [字段定义](../../DATASET.md)*

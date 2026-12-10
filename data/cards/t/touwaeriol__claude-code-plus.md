@@ -1,6 +1,6 @@
 # touwaeriol/claude-code-plus
 
-⭐ 141 · JavaScript · MIT · 推送 2026-04-15 · [GitHub](https://github.com/touwaeriol/claude-code-plus) · [官网](https://plugins.jetbrains.com/plugin/28343-claude-code-plus) · 个人维护 · 中文 README
+⭐ 142 · JavaScript · MIT · 推送 2026-04-15 · [GitHub](https://github.com/touwaeriol/claude-code-plus) · [官网](https://plugins.jetbrains.com/plugin/28343-claude-code-plus) · 个人维护 · 中文 README
 
 **JetBrains IDE 中运行 Claude Code 的 GUI 插件**
 
@@ -45,12 +45,12 @@ IntelliJ IDEA 插件，将 Claude Code CLI 以图形界面嵌入 IDE：提供聊
 ```mermaid
 xychart-beta
     title "touwaeriol/claude-code-plus 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 140 --> 143
-    line [142, 141, 141]
+    line [142, 141, 142]
 ```
 
-2026-11-10 142 → 2026-12-09 141（-1）
+2026-11-11 142 → 2026-12-10 142（+0）
 
 
 ---

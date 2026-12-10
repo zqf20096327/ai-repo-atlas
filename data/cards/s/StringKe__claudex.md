@@ -1,6 +1,6 @@
 # StringKe/claudex
 
-⭐ 74 · MDX · MIT · 推送 2026-11-11 · [GitHub](https://github.com/StringKe/claudex) · [官网](https://claudex.space) · 个人维护 · 中文 README
+⭐ 75 · MDX · MIT · 推送 2026-11-11 · [GitHub](https://github.com/StringKe/claudex) · [官网](https://claudex.space) · 个人维护 · 中文 README
 
 **多实例 Claude Code 管理器：协议翻译代理接入 20+ 模型服务商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StringKe/claudex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-10 74 → 2026-12-09 74（+0）
+2026-11-11 74 → 2026-12-10 75（+1）
 
 
 ---

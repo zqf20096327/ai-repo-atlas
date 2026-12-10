@@ -1,6 +1,6 @@
 # RandyNorthrup/muse-spark-code
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/RandyNorthrup/muse-spark-code) · [官网](https://github.com/RandyNorthrup/muse-spark-code#install-in-your-editor) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/RandyNorthrup/muse-spark-code) · [官网](https://github.com/RandyNorthrup/muse-spark-code#install-in-your-editor) · 个人维护
 
 **把 Meta Muse Spark 模型接入编辑器的编码 agent 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RandyNorthrup/muse-spark-code 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-10 18 → 2026-12-09 22（+4）
+2026-11-11 18 → 2026-12-10 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Future-Proof-DS/mlops-for-data-scientists
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
+⭐ 118 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
 
 **面向数据科学家的免费 5 部分 MLOps 动手课程**
 
@@ -40,6 +40,18 @@
 
 > L2:  A free, hands-on MLOps mini course for data scientists. Five parts with working code: project structure with uv, mo
 > L12:  MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop log
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Future-Proof-DS/mlops-for-data-scientists 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 129
+    line [4, 118]
+```
+
+2026-12-09 4 → 2026-12-10 118（+114）
 
 
 ---

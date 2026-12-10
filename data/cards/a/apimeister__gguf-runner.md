@@ -1,6 +1,6 @@
 # apimeister/gguf-runner
 
-⭐ 18 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/apimeister/gguf-runner) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/apimeister/gguf-runner) · 个人维护
 
 **本地 GGUF 模型运行器：CPU 推理，终端问答/视觉/转录**
 
@@ -47,12 +47,12 @@ Rust 编写的命令行工具，加载本地 .gguf 模型文件在终端生成�
 ```mermaid
 xychart-beta
     title "apimeister/gguf-runner 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-12-10"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-10 16 → 2026-12-09 18（+2）
+2026-11-11 16 → 2026-12-10 18（+2）
 
 
 ---

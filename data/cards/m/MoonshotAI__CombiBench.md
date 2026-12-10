@@ -1,6 +1,6 @@
 # MoonshotAI/CombiBench
 
-⭐ 58 · Lean · MIT · 推送 2026-06-15 · [GitHub](https://github.com/MoonshotAI/CombiBench) · 组织维护
+⭐ 57 · Lean · MIT · 推送 2026-06-15 · [GitHub](https://github.com/MoonshotAI/CombiBench) · 组织维护
 
 **组合数学自动定理证明基准：100 道 Lean 4 形式化题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MoonshotAI/CombiBench 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-10"]
     y-axis "stars" 55 --> 59
-    line [56, 57, 58, 58]
+    line [56, 57, 58, 57]
 ```
 
-2026-11-10 56 → 2026-12-09 58（+2）
+2026-11-11 56 → 2026-12-10 57（+1）
 
 
 ---

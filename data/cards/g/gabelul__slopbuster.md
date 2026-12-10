@@ -1,6 +1,6 @@
 # gabelul/slopbuster
 
-⭐ 48 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/gabelul/slopbuster) · 个人维护
+⭐ 49 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/gabelul/slopbuster) · 个人维护
 
 **移除文本/代码/学术写作中 AI 特征的 markdown agent 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gabelul/slopbuster 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-10 47 → 2026-12-09 48（+1）
+2026-11-11 47 → 2026-12-10 49（+2）
 
 
 ---

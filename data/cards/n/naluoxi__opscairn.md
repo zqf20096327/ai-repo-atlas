@@ -1,6 +1,6 @@
 # naluoxi/opscairn
 
-⭐ 5 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/naluoxi/opscairn) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/naluoxi/opscairn) · [官网](https://opscairn.dev) · 个人维护 · 中文 README
 
 **自托管运维控制台：服务器、数据库管理与 AI 协助排障**
 
@@ -46,12 +46,12 @@ OpsCairn 是一个自托管（self-hosted）的运维控制台，将服务器管
 ```mermaid
 xychart-beta
     title "naluoxi/opscairn 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-06 3 → 2026-12-09 5（+2）
+2026-12-06 3 → 2026-12-10 5（+2）
 
 
 ---

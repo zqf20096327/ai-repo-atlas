@@ -1,6 +1,6 @@
 # Kareem-Rashed/rubric-eval
 
-⭐ 14 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Kareem-Rashed/rubric-eval) · [官网](https://rubriceval.vercel.app) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Kareem-Rashed/rubric-eval) · [官网](https://rubriceval.vercel.app) · 个人维护
 
 **面向 LLM 应用与 agent 的本地行为评测框架**
 
@@ -46,12 +46,12 @@ Python 编写的 LLM 与 AI agent 评测框架，以 agent 运行行为（工具
 ```mermaid
 xychart-beta
     title "Kareem-Rashed/rubric-eval 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

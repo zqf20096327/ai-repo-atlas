@@ -1,6 +1,6 @@
 # zjunlp/MobileMem
 
-⭐ 34 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
 
 **移动端记忆系统评测基准与数据集（文本/多模态/结构三轨）**
 
@@ -46,12 +46,12 @@ MobileMem 是面向移动设备端记忆系统的基准评测框架，由浙江�
 ```mermaid
 xychart-beta
     title "zjunlp/MobileMem 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-10 32 → 2026-12-09 34（+2）
+2026-11-11 32 → 2026-12-10 35（+3）
 
 
 ---

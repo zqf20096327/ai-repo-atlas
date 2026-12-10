@@ -1,6 +1,6 @@
 # aramis-lab/clinica
 
-⭐ 299 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/aramis-lab/clinica) · [官网](https://aramislab.paris.inria.fr/clinica/docs/public/latest) · 组织维护
+⭐ 300 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/aramis-lab/clinica) · [官网](https://aramislab.paris.inria.fr/clinica/docs/public/latest) · 组织维护
 
 **临床神经影像研究软件平台：BIDS 转换与处理流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aramis-lab/clinica 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 294 --> 300
-    line [295, 296, 297, 299, 299]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 294 --> 301
+    line [295, 296, 297, 299, 300]
 ```
 
-2026-11-10 295 → 2026-12-09 299（+4）
+2026-11-11 295 → 2026-12-10 300（+5）
 
 
 ---

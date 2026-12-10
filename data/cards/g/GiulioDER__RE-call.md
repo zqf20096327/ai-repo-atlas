@@ -1,6 +1,6 @@
 # GiulioDER/RE-call
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/GiulioDER/RE-call) · [官网](https://re-call.dev/) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/GiulioDER/RE-call) · [官网](https://re-call.dev/) · 个人维护
 
 **给 Claude Code/Codex 等 AI 编码代理提供本地持久记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@ RE-call 是面向 AI 编码代理的开源持久化记忆 MCP 服务器，支持
 ```mermaid
 xychart-beta
     title "GiulioDER/RE-call 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-09 10（+0）
+2026-12-07 10 → 2026-12-10 10（+0）
 
 
 ---

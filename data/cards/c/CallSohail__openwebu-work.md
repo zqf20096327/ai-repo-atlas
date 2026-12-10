@@ -1,6 +1,6 @@
 # CallSohail/openwebu-work
 
-⭐ 40 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CallSohail/openwebu-work) · [官网](https://openwebui.com/u/callsohail_) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CallSohail/openwebu-work) · [官网](https://openwebui.com/u/callsohail_) · 个人维护
 
 **为 Open WebUI 提供的 15 个插件扩展集合**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CallSohail/openwebu-work 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 33 --> 41
-    line [35, 34, 36, 37, 38, 39, 40, 40]
+    title "CallSohail/openwebu-work 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 33 --> 42
+    line [34, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-10 35 → 2026-12-09 40（+5）
+2026-11-11 34 → 2026-12-10 41（+7）
 
 
 ---

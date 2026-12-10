@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gtesei/agentic_design_patterns 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-09"]
+    title "gtesei/agentic_design_patterns 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-09", "2026-12-10"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-10 20 → 2026-12-09 22（+2）
+2026-11-11 20 → 2026-12-10 22（+2）
 
 
 ---

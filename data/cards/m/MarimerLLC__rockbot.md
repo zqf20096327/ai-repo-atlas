@@ -1,6 +1,6 @@
 # MarimerLLC/rockbot
 
-⭐ 40 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
+⭐ 40 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
 
 **面向开发者的云原生事件驱动多智能体 AI 系统框架**
 
@@ -46,13 +46,13 @@ RockBot 是构建多智能体 AI 系统的框架，agent 之间仅通过基于�
 
 ```mermaid
 xychart-beta
-    title "MarimerLLC/rockbot 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-27", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    title "MarimerLLC/rockbot 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-27", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40, 40]
 ```
 
-2026-11-10 37 → 2026-12-09 40（+3）
+2026-11-11 38 → 2026-12-10 40（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # liaokongVFX/LangChain-Chinese-Getting-Started-Guide
 
-⭐ 9,144 · 推送 2026-04-22 · [GitHub](https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide) · 个人维护 · 中文 README
+⭐ 9,145 · 推送 2026-04-22 · [GitHub](https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide) · 个人维护 · 中文 README
 
 **LangChain 中文入门教程：带实战代码的 LLM 应用开发指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liaokongVFX/LangChain-Chinese-Getting-Started-Guide 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-09"]
+    title "liaokongVFX/LangChain-Chinese-Getting-Started-Guide 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-10"]
     y-axis "stars" 9143 --> 9150
-    line [9148, 9149, 9147, 9148, 9149, 9147, 9146, 9148, 9146, 9145, 9144, 9144]
+    line [9149, 9147, 9148, 9149, 9147, 9146, 9148, 9146, 9145, 9144, 9145]
 ```
 
-2026-11-10 9,148 → 2026-12-09 9,144（-4）
+2026-11-11 9,149 → 2026-12-10 9,145（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # yafeiaa/piskel-mcp-server
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 创建和操作像素画的工具服务器**
 
@@ -45,12 +45,12 @@ Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，供 AI �
 ```mermaid
 xychart-beta
     title "yafeiaa/piskel-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

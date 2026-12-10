@@ -1,6 +1,6 @@
 # DotHarness/dotcraft-unity
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/DotHarness/dotcraft-unity) · 组织维护 · 中文 README
+⭐ 24 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/DotHarness/dotcraft-unity) · 组织维护 · 中文 README
 
 **让 AI agent 在 Unity Editor 内运行 C# 与自动化的集成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DotHarness/dotcraft-unity 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-11-10 24 → 2026-12-09 23（-1）
+2026-11-11 24 → 2026-12-10 24（+0）
 
 
 ---

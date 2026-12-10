@@ -1,6 +1,6 @@
 # openai/openai-codemod
 
-⭐ 72 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
+⭐ 79 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
 
 **让 Codex 按可审计流程执行技术迁移的技能插件**
 
@@ -45,13 +45,13 @@ CodeMod 是一个 skills-only 的 Codex 插件，用于规划并执行迁移到�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-codemod 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 5 --> 78
-    line [11, 62, 68, 72]
+    title "openai/openai-codemod 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 5 --> 85
+    line [11, 62, 68, 72, 79]
 ```
 
-2026-12-04 11 → 2026-12-09 72（+61）
+2026-12-04 11 → 2026-12-10 79（+68）
 
 
 ---

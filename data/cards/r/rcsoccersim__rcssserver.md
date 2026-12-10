@@ -1,6 +1,6 @@
 # rcsoccersim/rcssserver
 
-⭐ 168 · C++ · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rcsoccersim/rcssserver) · 组织维护
+⭐ 168 · C++ · LGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/rcsoccersim/rcssserver) · 组织维护
 
 **多智能体与 AI 研究用的机器人足球仿真服务器**
 
@@ -45,12 +45,12 @@ RoboCup 足球仿真服务器：用 C++14 实现，模拟 11 名自主机器人�
 ```mermaid
 xychart-beta
     title "rcsoccersim/rcssserver 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 167 --> 169
     line [168, 168]
 ```
 
-2026-11-10 168 → 2026-12-09 168（+0）
+2026-11-11 168 → 2026-12-10 168（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ausboss/ComfyUI-AusBoss-LoRA-Previews
 
-⭐ 3 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss-LoRA-Previews) · [官网](https://github.com/ausboss/ComfyUI-AusBoss) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 ComfyUI LoRA 加载器显示 Civitai 预览图的插件**
 
@@ -11,7 +11,7 @@ ComfyUI-AusBoss LoRA 加载器的附加组件：点击 Fetch Civitai info 时，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

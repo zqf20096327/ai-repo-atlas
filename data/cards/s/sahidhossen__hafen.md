@@ -1,6 +1,6 @@
 # sahidhossen/hafen
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sahidhossen/hafen) · [官网](https://sahidhossen.github.io/hafen/) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/sahidhossen/hafen) · [官网](https://sahidhossen.github.io/hafen/) · 个人维护
 
 **Kubernetes operator：在自有集群上部署与扩缩开源 LLM 服务**
 
@@ -45,12 +45,12 @@ Hafen 是一个用于在自有 Kubernetes 集群上服务开源 LLM 的 operator
 ```mermaid
 xychart-beta
     title "sahidhossen/hafen 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-09 4（+1）
+2026-12-04 3 → 2026-12-10 4（+1）
 
 
 ---

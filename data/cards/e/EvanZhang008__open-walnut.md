@@ -1,6 +1,6 @@
 # EvanZhang008/open-walnut
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护
+⭐ 143 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护
 
 **自托管网页应用：集中管理本地与远程 Claude Code 会话**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EvanZhang008/open-walnut 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 131 --> 144
-    line [132, 140, 142, 143, 143]
+    title "EvanZhang008/open-walnut 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 139 --> 144
+    line [140, 142, 143, 143]
 ```
 
-2026-11-10 132 → 2026-12-09 143（+11）
+2026-11-11 140 → 2026-12-10 143（+3）
 
 
 ---

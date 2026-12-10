@@ -1,6 +1,6 @@
 # deemo0666/pallas-agent
 
-⭐ 265 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/deemo0666/pallas-agent) · [官网](https://pallas-agent.pages.dev/) · 个人维护 · 中文 README
+⭐ 409 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/deemo0666/pallas-agent) · [官网](https://pallas-agent.pages.dev/) · 个人维护 · 中文 README
 
 **跨 iPhone/iPad/Mac 的个人 AI 助手：代打电话、控屏、跑代码**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "deemo0666/pallas-agent 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 87 --> 281
-    line [103, 104, 144, 265]
+    title "deemo0666/pallas-agent 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 73 --> 439
+    line [103, 104, 144, 265, 409]
 ```
 
-2026-12-03 103 → 2026-12-09 265（+162）
+2026-12-03 103 → 2026-12-10 409（+306）
 
 
 ---

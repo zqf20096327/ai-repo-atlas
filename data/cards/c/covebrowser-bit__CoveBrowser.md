@@ -1,6 +1,6 @@
 # covebrowser-bit/CoveBrowser
 
-⭐ 3 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/covebrowser-bit/CoveBrowser) · [官网](https://covebrowser.com/) · 组织维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/covebrowser-bit/CoveBrowser) · [官网](https://covebrowser.com/) · 组织维护 · 中文 README
 
 **面向跨境卖家的免费指纹浏览器：多店铺独立环境防关联**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "covebrowser-bit/CoveBrowser 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-09 3（+0）
+2026-12-03 3 → 2026-12-10 4（+1）
 
 
 ---

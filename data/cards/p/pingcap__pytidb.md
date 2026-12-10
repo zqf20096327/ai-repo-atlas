@@ -1,6 +1,6 @@
 # pingcap/pytidb
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/pingcap/pytidb) · [官网](https://docs.pingcap.com/ai) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pingcap/pytidb) · [官网](https://docs.pingcap.com/ai) · 组织维护
 
 **面向 AI 应用的 TiDB Python SDK：统一向量/全文/混合检索数据层**
 
@@ -45,12 +45,12 @@ PingCAP 维护的 Python SDK，封装 TiDB 作为 AI 应用与 Agent 的统一�
 ```mermaid
 xychart-beta
     title "pingcap/pytidb 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

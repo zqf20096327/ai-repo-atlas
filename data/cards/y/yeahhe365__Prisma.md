@@ -1,6 +1,6 @@
 # yeahhe365/Prisma
 
-⭐ 334 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Prisma) · [官网](https://prisma-8yz.pages.dev/) · 个人维护 · 中文 README
+⭐ 335 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Prisma) · [官网](https://prisma-8yz.pages.dev/) · 个人维护 · 中文 README
 
 **面向 Gemini 的可视化多智能体深度推理 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yeahhe365/Prisma 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-10"]
     y-axis "stars" 332 --> 338
-    line [337, 336, 335, 333, 334, 334]
+    line [337, 336, 335, 333, 334, 335]
 ```
 
-2026-11-10 337 → 2026-12-09 334（-3）
+2026-11-11 337 → 2026-12-10 335（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/origami-design
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
 
 **把 3D 树状骨架转为可平折折纸折痕图与 3D 模型的 Python 管线**
 
@@ -46,12 +46,12 @@ COrigami 论文的配套 Python 库与 CLI：将度量 3D 树骨架经 prepare/p
 ```mermaid
 xychart-beta
     title "google-deepmind/origami-design 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 9 --> 25
+    line [10, 11, 12, 13, 14, 24]
 ```
 
-2026-11-26 10 → 2026-12-09 14（+4）
+2026-11-26 10 → 2026-12-10 24（+14）
 
 
 ---

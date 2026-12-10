@@ -1,6 +1,6 @@
 # HealthRex/SimEHR
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HealthRex/SimEHR) · [官网](https://healthrex.github.io/SimEHR/) · 组织维护
+⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HealthRex/SimEHR) · [官网](https://healthrex.github.io/SimEHR/) · 组织维护
 
 **为计算机操作 agent 提供高保真电子病历模拟评测环境**
 
@@ -41,6 +41,18 @@ SimEHR 构建一个模拟医生日常使用的电子病历（EHR）交互界面�
 > L4: physicians use every day. It exists so that computer-use agents can be evaluated under the conditions
 > L85: scrolling; they never see the DOM, the data files or the rubrics. The harness that drove the recorded
 > L90: PhysicianBench-UI, a benchmark of realistic, long-horizon, physician-authored clinical workflows in this
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HealthRex/SimEHR 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
+```
+
+2026-12-09 73 → 2026-12-10 74（+1）
 
 
 ---

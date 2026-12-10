@@ -1,6 +1,6 @@
 # rinshadkk/selfbrowse
 
-⭐ 9 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rinshadkk/selfbrowse) · [官网](https://selfbrowse.ai/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rinshadkk/selfbrowse) · [官网](https://selfbrowse.ai/) · 个人维护
 
 **给开发者的低 token 浏览器 agent：以编号清单代替 DOM/截图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rinshadkk/selfbrowse 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 8, 9]
+    title "rinshadkk/selfbrowse 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 9, 10]
 ```
 
-2026-11-25 5 → 2026-12-09 9（+4）
+2026-11-25 5 → 2026-12-10 10（+5）
 
 
 ---

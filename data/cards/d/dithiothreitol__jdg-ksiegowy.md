@@ -1,6 +1,6 @@
 # dithiothreitol/jdg-ksiegowy
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dithiothreitol/jdg-ksiegowy) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dithiothreitol/jdg-ksiegowy) · 个人维护
 
 **面向波兰个体户（JDG）的开源 AI 记账助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dithiothreitol/jdg-ksiegowy 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-10 12 → 2026-12-09 15（+3）
+2026-11-11 12 → 2026-12-10 16（+4）
 
 
 ---

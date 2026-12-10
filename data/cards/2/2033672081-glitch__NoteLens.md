@@ -1,6 +1,6 @@
 # 2033672081-glitch/NoteLens
 
-⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/2033672081-glitch/NoteLens) · 个人维护 · 中文 README
+⭐ 35 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/2033672081-glitch/NoteLens) · 个人维护 · 中文 README
 
 **乐谱图片转可编辑 MusicXML/MIDI 的桌面 OMR 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "2033672081-glitch/NoteLens 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3 --> 31
-    line [5, 13, 15, 18, 24, 29]
+    title "2033672081-glitch/NoteLens 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 38
+    line [5, 13, 15, 18, 24, 29, 35]
 ```
 
-2026-12-03 5 → 2026-12-09 29（+24）
+2026-12-03 5 → 2026-12-10 35（+30）
 
 
 ---

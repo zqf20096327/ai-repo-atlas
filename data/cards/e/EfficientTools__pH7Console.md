@@ -1,6 +1,6 @@
 # EfficientTools/pH7Console
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/EfficientTools/pH7Console) · [官网](https://PierreHenry.dev) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/EfficientTools/pH7Console) · [官网](https://PierreHenry.dev) · 个人维护
 
 **隐私优先的 macOS AI 终端：本地模型将自然语言转为 shell 命令**
 
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "EfficientTools/pH7Console 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 13（-1）
 
 
 ---

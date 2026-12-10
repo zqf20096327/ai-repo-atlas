@@ -1,6 +1,6 @@
 # antgroup/agent-aegis
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 202 · TypeScript · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/antgroup/agent-aegis) · 组织维护 · 中文 README
 
 **OpenClaw agent 的五层纵深运行时安全防护插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/agent-aegis 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 199 --> 202
-    line [201, 200, 201, 201]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-10"]
+    y-axis "stars" 199 --> 203
+    line [201, 200, 201, 202]
 ```
 
-2026-10-30 201 → 2026-12-02 201（+0）
+2026-10-31 201 → 2026-12-10 202（+1）
 
 
 ---

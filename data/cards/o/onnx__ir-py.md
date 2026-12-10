@@ -1,6 +1,6 @@
 # onnx/ir-py
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/onnx/ir-py) · [官网](http://onnx.ai/ir-py/) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/onnx/ir-py) · [官网](http://onnx.ai/ir-py/) · 组织维护
 
 **Python 内存 IR 库：完整支持 ONNX 规范的图构建与变换**
 
@@ -45,12 +45,12 @@ onnx/ir-py 提供 ONNX 模型的内存中间表示（IR），覆盖完整 ONNX �
 ```mermaid
 xychart-beta
     title "onnx/ir-py 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 51 --> 55
     line [52, 54, 54]
 ```
 
-2026-11-10 52 → 2026-12-09 54（+2）
+2026-11-11 52 → 2026-12-10 54（+2）
 
 
 ---

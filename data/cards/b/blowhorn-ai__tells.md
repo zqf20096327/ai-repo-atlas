@@ -1,6 +1,6 @@
 # blowhorn-ai/tells
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/blowhorn-ai/tells) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/blowhorn-ai/tells) · 组织维护
 
 **免费的浏览器机器人检测与指纹检查工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blowhorn-ai/tells 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
+    title "blowhorn-ai/tells 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 7 --> 16
-    line [8, 9, 12, 13, 14, 15]
+    line [8, 9, 12, 13, 14, 15, 15]
 ```
 
-2026-11-22 8 → 2026-12-09 15（+7）
+2026-11-22 8 → 2026-12-10 15（+7）
 
 
 ---

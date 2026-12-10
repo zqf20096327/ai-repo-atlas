@@ -1,6 +1,6 @@
 # InterDigitalInc/CompressAI
 
-⭐ 1,670 · Python · BSD-3-Clause-Clear · 推送 2026-10-29 · [GitHub](https://github.com/InterDigitalInc/CompressAI) · [官网](https://interdigitalinc.github.io/CompressAI/) · 组织维护
+⭐ 1,669 · Python · BSD-3-Clause-Clear · 推送 2026-10-29 · [GitHub](https://github.com/InterDigitalInc/CompressAI) · [官网](https://interdigitalinc.github.io/CompressAI/) · 组织维护
 
 **基于 PyTorch 的端到端压缩研究库与评测平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "InterDigitalInc/CompressAI 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 1656 --> 1671
-    line [1657, 1659, 1660, 1661, 1662, 1661, 1662, 1663, 1664, 1666, 1667, 1669, 1670, 1670]
+    title "InterDigitalInc/CompressAI 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 1658 --> 1671
+    line [1659, 1660, 1661, 1662, 1661, 1662, 1663, 1664, 1666, 1667, 1669, 1670, 1669]
 ```
 
-2026-11-10 1,657 → 2026-12-09 1,670（+13）
+2026-11-11 1,659 → 2026-12-10 1,669（+10）
 
 
 ---

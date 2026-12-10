@@ -1,6 +1,6 @@
 # jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide
 
-⭐ 6 · 推送 2026-12-07 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 30 · 推送 2026-12-07 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向企业的海外虚拟卡开卡充值操作指南**
 
@@ -39,6 +39,18 @@
 
 > L8: 当企业开始搭建统一的 AI 模型管理平台（MaaS）时，技术架构可以实现统一调度，但**财务与采购端往往还停留在“原始阶段”**：研发部要买海外算力与开发工具、市场部要订海外生成式设计软件与投放广告、海外业务部要采购国际 SaaS 
 > L13: 在 **CoreGold「申请开卡」** 中选择 **团队计划**（具体套餐价格、支持场景及费用以页面实时显示为准），财务或负责人只需通过 **USDT（TRC20）** 统一向主钱包入金，即可按研发、市场、运营等不同业务线快速开
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 32
+    line [6, 30]
+```
+
+2026-12-09 6 → 2026-12-10 30（+24）
 
 
 ---

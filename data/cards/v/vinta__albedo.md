@@ -1,6 +1,6 @@
 # vinta/albedo
 
-⭐ 191 · Scala · MIT · 推送 2025-12-18 · [GitHub](https://github.com/vinta/albedo) · 个人维护 · 中文 README
+⭐ 192 · Scala · MIT · 推送 2025-12-18 · [GitHub](https://github.com/vinta/albedo) · 个人维护 · 中文 README
 
 **用 Apache Spark 构建的 GitHub 仓库推荐系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vinta/albedo 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 189 --> 192
-    line [190, 191, 191]
+    title "vinta/albedo 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 190 --> 193
+    line [191, 192]
 ```
 
-2026-11-10 190 → 2026-12-09 191（+1）
+2026-11-11 191 → 2026-12-10 192（+1）
 
 
 ---

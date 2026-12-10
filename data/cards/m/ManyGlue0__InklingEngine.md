@@ -1,6 +1,6 @@
 # ManyGlue0/InklingEngine
 
-⭐ 5 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ManyGlue0/InklingEngine) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ManyGlue0/InklingEngine) · 个人维护
 
 **为 Inkling 2 Mini 单模型打造的 Rust+CUDA 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ManyGlue0/InklingEngine 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-29 3 → 2026-12-09 5（+2）
+2026-11-29 3 → 2026-12-10 5（+2）
 
 
 ---

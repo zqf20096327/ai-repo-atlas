@@ -1,6 +1,6 @@
 # isaacus-dev/text2markdown
 
-⭐ 19 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/isaacus-dev/text2markdown) · [官网](https://isaacus.com/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/isaacus-dev/text2markdown) · [官网](https://isaacus.com/) · 组织维护
 
 **Python 库：调用 Isaacus API 将纯文本智能转换为 Markdown**
 
@@ -43,12 +43,12 @@ text2markdown 是一个 Python 库，通过 Isaacus enrichment API 将非结构�
 ```mermaid
 xychart-beta
     title "isaacus-dev/text2markdown 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

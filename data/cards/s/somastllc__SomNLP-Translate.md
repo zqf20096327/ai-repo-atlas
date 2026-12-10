@@ -45,12 +45,12 @@ SomNLP-Translate 是面向英语–索马里语机器翻译的平行数据项目
 ```mermaid
 xychart-beta
     title "somastllc/SomNLP-Translate 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-10 33 → 2026-12-09 33（+0）
+2026-11-11 33 → 2026-12-10 33（+0）
 
 
 ---

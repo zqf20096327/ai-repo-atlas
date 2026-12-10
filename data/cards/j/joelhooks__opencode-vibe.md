@@ -1,6 +1,6 @@
 # joelhooks/opencode-vibe
 
-⭐ 179 · TypeScript · 推送 2026-07-27 · [GitHub](https://github.com/joelhooks/opencode-vibe) · [官网](https://opencode.ai) · 个人维护
+⭐ 179 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/joelhooks/opencode-vibe) · [官网](https://opencode.ai) · 个人维护
 
 **OpenCode 的 Next.js 16 Web 聊天界面，流式显示与多进程发现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joelhooks/opencode-vibe 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 178 --> 181
     line [180, 179, 179]
 ```
 
-2026-11-10 180 → 2026-12-09 179（-1）
+2026-11-11 180 → 2026-12-10 179（-1）
 
 
 ---

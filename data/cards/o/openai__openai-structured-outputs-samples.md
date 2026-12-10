@@ -1,6 +1,6 @@
 # openai/openai-structured-outputs-samples
 
-⭐ 690 · TypeScript · MIT · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-structured-outputs-samples) · 组织维护
+⭐ 689 · TypeScript · MIT · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-structured-outputs-samples) · 组织维护
 
 **OpenAI 结构化输出官方示例应用集（NextJS，3 个示例）**
 
@@ -44,12 +44,12 @@ OpenAI 维护的示例代码仓库，演示 Structured Outputs API 特性：通�
 ```mermaid
 xychart-beta
     title "openai/openai-structured-outputs-samples 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 688 --> 691
-    line [689, 690, 690]
+    line [689, 690, 689]
 ```
 
-2026-11-10 689 → 2026-12-09 690（+1）
+2026-11-11 689 → 2026-12-10 689（+0）
 
 
 ---

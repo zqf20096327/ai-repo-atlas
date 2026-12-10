@@ -1,6 +1,6 @@
 # xi029/Qwen3-VL-MoeLORA
 
-⭐ 61 · Python · Apache-2.0 · 推送 2025-12-14 · [GitHub](https://github.com/xi029/Qwen3-VL-MoeLORA) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Qwen3-VL 多模态模型 LoRA/MoeLoRA 微调与多智能体部署工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Coretech001/Aurum-AI
 
-⭐ 7 · Python · 推送 2026-10-30 · [GitHub](https://github.com/Coretech001/Aurum-AI) · 个人维护
+⭐ 6 · Python · 推送 2026-10-30 · [GitHub](https://github.com/Coretech001/Aurum-AI) · 个人维护
 
 **面向交易者的黄金市场分析与算法交易平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Coretech001/Aurum-AI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-12-06", "2026-12-10"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7, 7]
+    line [3, 4, 6, 7, 6]
 ```
 
-2026-11-10 3 → 2026-12-09 7（+4）
+2026-11-11 3 → 2026-12-10 6（+3）
 
 
 ---

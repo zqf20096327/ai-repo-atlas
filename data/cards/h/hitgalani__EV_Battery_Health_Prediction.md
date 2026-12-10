@@ -1,6 +1,6 @@
 # hitgalani/EV_Battery_Health_Prediction
 
-⭐ 4 · HTML · 推送 2026-11-25 · [GitHub](https://github.com/hitgalani/EV_Battery_Health_Prediction) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **学生学习项目：用线性回归预测电动汽车电池健康度（SoH）**
 

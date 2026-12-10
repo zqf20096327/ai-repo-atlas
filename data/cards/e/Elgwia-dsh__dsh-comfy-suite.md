@@ -1,6 +1,6 @@
 # Elgwia-dsh/dsh-comfy-suite
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Elgwia-dsh/dsh-comfy-suite) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Elgwia-dsh/dsh-comfy-suite) · 个人维护 · 中文 README
 
 **把 ComfyUI 接入 DSH 的整合插件：工作流出图与配置面板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Elgwia-dsh/dsh-comfy-suite 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-09"]
+    title "Elgwia-dsh/dsh-comfy-suite 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 4]
 ```
 
-2026-11-16 3 → 2026-12-09 3（+0）
+2026-11-16 3 → 2026-12-10 4（+1）
 
 
 ---

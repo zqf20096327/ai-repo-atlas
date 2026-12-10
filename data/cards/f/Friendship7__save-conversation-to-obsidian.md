@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Friendship7/save-conversation-to-obsidian 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 8 --> 14
-    line [9, 10, 11, 12, 13, 13]
+    title "Friendship7/save-conversation-to-obsidian 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-10 9 → 2026-12-09 13（+4）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

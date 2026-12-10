@@ -1,6 +1,6 @@
 # 19PINE-AI/user-as-engram
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/19PINE-AI/user-as-engram) · [官网](https://01.me/research/user-as-engram/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/19PINE-AI/user-as-engram) · [官网](https://01.me/research/user-as-engram/) · 个人维护
 
 **将用户事实写入内容寻址记忆表的单用户记忆方法（论文+代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "19PINE-AI/user-as-engram 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

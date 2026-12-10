@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-26", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 23 --> 30
-    line [24, 26, 27, 28, 29, 29]
+    title "JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29, 29]
 ```
 
-2026-11-10 24 → 2026-12-09 29（+5）
+2026-11-11 26 → 2026-12-10 29（+3）
 
 
 ---

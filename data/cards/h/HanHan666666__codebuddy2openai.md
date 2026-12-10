@@ -1,6 +1,6 @@
 # HanHan666666/codebuddy2openai
 
-⭐ 90 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/HanHan666666/codebuddy2openai) · [官网](https://github.com/HanHan666666/codebuddy2openai) · 个人维护 · 中文 README
+⭐ 89 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/HanHan666666/codebuddy2openai) · [官网](https://github.com/HanHan666666/codebuddy2openai) · 个人维护 · 中文 README
 
 **把 CodeBuddy 订阅转成 OpenAI 兼容 API 的本地转换器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HanHan666666/codebuddy2openai 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 89 --> 92
-    line [91, 90]
+    title "HanHan666666/codebuddy2openai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 88 --> 92
+    line [91, 90, 89]
 ```
 
-2026-11-10 91 → 2026-12-09 90（-1）
+2026-11-11 91 → 2026-12-10 89（-2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/CopilotHackathon 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 234 --> 237
-    line [235, 236, 236]
+    title "microsoft/CopilotHackathon 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 235 --> 237
+    line [236, 236]
 ```
 
-2026-11-08 235 → 2026-12-09 236（+1）
+2026-11-11 236 → 2026-12-10 236（+0）
 
 
 ---

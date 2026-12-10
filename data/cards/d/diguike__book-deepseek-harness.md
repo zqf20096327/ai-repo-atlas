@@ -1,6 +1,6 @@
 # diguike/book-deepseek-harness
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/diguike/book-deepseek-harness) · [官网](https://inferloop.dev) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/diguike/book-deepseek-harness) · [官网](https://inferloop.dev) · 个人维护 · 中文 README
 
 **面向工程师的 DeepSeek Harness（dsh）源码精读与插件开发书籍**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diguike/book-deepseek-harness 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-10 11 → 2026-12-09 11（+0）
+2026-11-11 11 → 2026-12-10 12（+1）
 
 
 ---

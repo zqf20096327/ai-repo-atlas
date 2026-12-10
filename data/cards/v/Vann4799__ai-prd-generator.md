@@ -1,6 +1,6 @@
 # Vann4799/ai-prd-generator
 
-⭐ 24 · JavaScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Vann4799/ai-prd-generator) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Vann4799/ai-prd-generator) · 个人维护
 
 **通过对话式访谈生成产品需求文档的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vann4799/ai-prd-generator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 23（-1）
 
 
 ---

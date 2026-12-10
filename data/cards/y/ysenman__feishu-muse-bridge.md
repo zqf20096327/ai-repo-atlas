@@ -1,6 +1,6 @@
 # ysenman/feishu-muse-bridge
 
-⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
 
 **把 Muse AI 助手接入飞书机器人的桥接网关**
 
@@ -41,6 +41,18 @@
 > L3: 把飞书机器人接到 Muse 上，在飞书里私聊或 @ 机器人，由 Muse 回复
 > L40: 1. `gateway.py` 通过飞书长连接收到消息，存进本地 SQLite。
 > L41: 2. Muse 的 hook 每 5 秒查一次队列，有新消息就唤醒一个 worker。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ysenman/feishu-muse-bridge 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
+```
+
+2026-12-09 20 → 2026-12-10 21（+1）
 
 
 ---

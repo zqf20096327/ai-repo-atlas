@@ -1,6 +1,6 @@
 # Metixpro/Macron-Agent
 
-⭐ 28 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Metixpro/Macron-Agent) · 个人维护 · 中文 README
+⭐ 35 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Metixpro/Macron-Agent) · 个人维护 · 中文 README
 
 **自托管的个人 AI 代理，桌面/终端/Telegram 三端执行真实任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Metixpro/Macron-Agent 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 11 --> 29
-    line [12, 13, 15, 16, 17, 18, 22, 28]
+    title "Metixpro/Macron-Agent 星数(近 9 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 37
+    line [12, 13, 15, 16, 17, 18, 22, 28, 35]
 ```
 
-2026-11-14 12 → 2026-12-09 28（+16）
+2026-11-14 12 → 2026-12-10 35（+23）
 
 
 ---

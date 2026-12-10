@@ -1,6 +1,6 @@
 # QuinnDamerell/OctoPrint-OctoEverywhere
 
-⭐ 313 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere) · [官网](https://octoeverywhere.com) · 组织维护
+⭐ 313 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere) · [官网](https://octoeverywhere.com) · 组织维护
 
 **3D 打印机远程访问云插件，含 AI 打印失败检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QuinnDamerell/OctoPrint-OctoEverywhere 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-10"]
     y-axis "stars" 305 --> 314
     line [306, 308, 307, 308, 309, 311, 312, 313, 313]
 ```
 
-2026-11-10 306 → 2026-12-09 313（+7）
+2026-11-11 306 → 2026-12-10 313（+7）
 
 
 ---

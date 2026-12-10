@@ -1,6 +1,6 @@
 # Realistic-Farming/FS25_NPCFavor
 
-⭐ 39 · Lua · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Realistic-Farming/FS25_NPCFavor) · [官网](https://discord.gg/sJyKJCJh) · 组织维护
+⭐ 39 · Lua · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Realistic-Farming/FS25_NPCFavor) · [官网](https://discord.gg/sJyKJCJh) · 组织维护
 
 **Farming Simulator 25 生活化 NPC 邻居模组：AI 日程与好感系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Realistic-Farming/FS25_NPCFavor 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-06", "2026-12-10"]
     y-axis "stars" 35 --> 40
     line [36, 37, 39, 39]
 ```
 
-2026-11-10 36 → 2026-12-09 39（+3）
+2026-11-11 36 → 2026-12-10 39（+3）
 
 
 ---

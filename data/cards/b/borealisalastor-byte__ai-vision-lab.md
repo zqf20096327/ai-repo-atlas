@@ -1,6 +1,6 @@
 # borealisalastor-byte/ai-vision-lab
 
-⭐ 91 · Python · 推送 2026-12-08 · [GitHub](https://github.com/borealisalastor-byte/ai-vision-lab) · [官网](https://borealisalastor-byte.github.io/ai-vision-lab/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **浏览器端服装图像分类 demo 与 Fashion-MNIST 基准复现工程**
 

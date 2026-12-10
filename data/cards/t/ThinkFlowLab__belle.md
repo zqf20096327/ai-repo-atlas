@@ -45,13 +45,13 @@ Belle 部署在团队聊天平台（Slack、Discord、Mattermost、Matrix）与�
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/belle 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-12-09"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    title "ThinkFlowLab/belle 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
+    y-axis "stars" 6 --> 9
+    line [7, 8, 8]
 ```
 
-2026-11-10 6 → 2026-12-09 8（+2）
+2026-11-11 7 → 2026-12-10 8（+1）
 
 
 ---

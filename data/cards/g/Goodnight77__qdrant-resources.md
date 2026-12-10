@@ -1,6 +1,6 @@
 # Goodnight77/qdrant-resources
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Goodnight77/qdrant-resources)
+⭐ 23 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Goodnight77/qdrant-resources)
 
 **为 Qdrant 使用者聚合社区教程、项目、基准与集成资源**
 
@@ -40,6 +40,18 @@
 > L1: Awesome Qdrant Resources
 > L12:  ✨ A community-curated collection of tutorials, projects, integrations, benchmarks, articles, and practical resourc
 > L14:  Unofficial and community-maintained, not affiliated with Qdrant.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Goodnight77/qdrant-resources 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
+```
+
+2026-12-09 22 → 2026-12-10 23（+1）
 
 
 ---

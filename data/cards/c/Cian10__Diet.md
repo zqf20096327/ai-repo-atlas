@@ -1,6 +1,6 @@
 # Cian10/Diet
 
-⭐ 3 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Cian10/Diet) · 个人维护 · 中文 README
+⭐ 3 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Cian10/Diet) · 个人维护 · 中文 README
 
 **面向健身人群的本地优先 macOS 饮食记录应用**
 
@@ -46,12 +46,12 @@ macOS 原生 SwiftUI 应用，覆盖增肌、减脂、维持与恢复阶段的�
 ```mermaid
 xychart-beta
     title "Cian10/Diet 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-29", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-09 3（+0）
+2026-11-29 3 → 2026-12-10 3（+0）
 
 
 ---

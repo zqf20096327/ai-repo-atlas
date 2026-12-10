@@ -1,6 +1,6 @@
 # Sealjay/mcp-whatsapp
 
-⭐ 28 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Sealjay/mcp-whatsapp) · [官网](https://sealjay.com) · 个人维护
+⭐ 29 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Sealjay/mcp-whatsapp) · [官网](https://sealjay.com) · 个人维护
 
 **把个人 WhatsApp 账号以 42 个 MCP 工具暴露给 LLM 的 Go 单二进制服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sealjay/mcp-whatsapp 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 21 --> 29
-    line [22, 23, 24, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 21 --> 30
+    line [22, 23, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-10 22 → 2026-12-09 28（+6）
+2026-11-11 22 → 2026-12-10 29（+7）
 
 
 ---

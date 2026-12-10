@@ -1,6 +1,6 @@
 # jeffrey-nz/browser-ai-bridge
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jeffrey-nz/browser-ai-bridge) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jeffrey-nz/browser-ai-bridge) · 个人维护
 
 **本地 REST API 网关：驱动已登录浏览器标签调用多家 AI 网页服务**
 
@@ -45,12 +45,12 @@ Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protoco
 ```mermaid
 xychart-beta
     title "jeffrey-nz/browser-ai-bridge 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-07", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-07 12 → 2026-12-09 12（+0）
+2026-12-07 12 → 2026-12-10 13（+1）
 
 
 ---

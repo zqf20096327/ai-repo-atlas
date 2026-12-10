@@ -1,6 +1,6 @@
 # abrahamperz/ByteCrawl
 
-⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/abrahamperz/ByteCrawl) · [官网](https://bytecrawl.vercel.app) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/abrahamperz/ByteCrawl) · [官网](https://bytecrawl.vercel.app) · 个人维护
 
 **给 AI agent 用的聚焦爬虫 MCP 服务器与 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abrahamperz/ByteCrawl 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 11（-1）
 
 
 ---

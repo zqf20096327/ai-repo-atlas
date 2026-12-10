@@ -1,6 +1,6 @@
 # Toothulcompact/Flux-Local-Ai-Portable
 
-⭐ 112 · 推送 2026-12-06 · [GitHub](https://github.com/Toothulcompact/Flux-Local-Ai-Portable) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Flux Local Ai 的 Windows x64 便携版分发包**
 

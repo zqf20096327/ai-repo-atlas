@@ -1,6 +1,6 @@
 # kalenmike/clara
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/kalenmike/clara) · [官网](https://clara.kalenmichael.com) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/kalenmike/clara) · [官网](https://clara.kalenmichael.com) · 个人维护
 
 **多编码 Agent 的工作区聚合：统一接入、远程访问与自托管**
 
@@ -46,12 +46,12 @@ Clara 是面向多 harness 编码 Agent 的模块化工作区：把 OpenCode、C
 ```mermaid
 xychart-beta
     title "kalenmike/clara 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-07 4 → 2026-12-09 4（+0）
+2026-12-07 4 → 2026-12-10 4（+0）
 
 
 ---

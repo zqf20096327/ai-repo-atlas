@@ -1,6 +1,6 @@
 # chabaihe/vehicle-model-recognition-K230D-Agent
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/chabaihe/vehicle-model-recognition-K230D-Agent) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/chabaihe/vehicle-model-recognition-K230D-Agent) · 个人维护 · 中文 README
 
 **面向开发者的 1000 类中国车辆型号识别训练与 K230D 端侧部署系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chabaihe/vehicle-model-recognition-K230D-Agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-10 5 → 2026-12-09 5（+0）
+2026-11-11 5 → 2026-12-10 6（+1）
 
 
 ---

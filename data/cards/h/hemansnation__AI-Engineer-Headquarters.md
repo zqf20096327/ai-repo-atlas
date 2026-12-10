@@ -1,6 +1,6 @@
 # hemansnation/AI-Engineer-Headquarters
 
-⭐ 3,780 · Jupyter Notebook · 推送 2026-10-28 · [GitHub](https://github.com/hemansnation/AI-Engineer-Headquarters) · [官网](https://www.masterdexter.io/ai-engineer-hq) · 个人维护
+⭐ 3,781 · Jupyter Notebook · 推送 2026-10-28 · [GitHub](https://github.com/hemansnation/AI-Engineer-Headquarters) · [官网](https://www.masterdexter.io/ai-engineer-hq) · 个人维护
 
 **面向数据与 AI 工程师的学习路线与训练资源库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hemansnation/AI-Engineer-Headquarters 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 3778 --> 3784
-    line [3779, 3780, 3781, 3782, 3783, 3782, 3781, 3780, 3781, 3780]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3779 --> 3784
+    line [3780, 3781, 3782, 3783, 3782, 3781, 3780, 3781, 3780, 3781]
 ```
 
-2026-11-10 3,779 → 2026-12-09 3,780（+1）
+2026-11-11 3,780 → 2026-12-10 3,781（+1）
 
 
 ---

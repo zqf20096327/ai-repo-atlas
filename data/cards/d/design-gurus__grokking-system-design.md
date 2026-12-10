@@ -1,6 +1,6 @@
 # design-gurus/grokking-system-design
 
-⭐ 466 · CC-BY-4.0 · 推送 2026-11-22 · [GitHub](https://github.com/design-gurus/grokking-system-design) · [官网](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=repo-homepage) · 组织维护
+⭐ 467 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/design-gurus/grokking-system-design) · [官网](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=repo-homepage) · 组织维护
 
 **面向系统设计面试者的免费学习资料库**
 
@@ -47,12 +47,12 @@ DesignGurus.io 课程 Grokking the System Design Interview 的免费开源配套
 ```mermaid
 xychart-beta
     title "design-gurus/grokking-system-design 星数(近 25 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 372 --> 474
-    line [380, 385, 387, 389, 391, 394, 396, 398, 397, 400, 401, 410, 423, 425, 436, 439, 447, 448, 449, 452, 455, 456, 459, 465, 466]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 377 --> 475
+    line [385, 387, 389, 391, 394, 396, 398, 397, 400, 401, 410, 423, 425, 436, 439, 447, 448, 449, 452, 455, 456, 459, 465, 466, 467]
 ```
 
-2026-11-10 380 → 2026-12-09 466（+86）
+2026-11-11 385 → 2026-12-10 467（+82）
 
 
 ---

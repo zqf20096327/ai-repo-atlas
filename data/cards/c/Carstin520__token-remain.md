@@ -1,6 +1,6 @@
 # Carstin520/token-remain
 
-⭐ 71 · Swift · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Carstin520/token-remain) · [官网](https://tokenremain.com) · 个人维护 · 中文 README
+⭐ 72 · Swift · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Carstin520/token-remain) · [官网](https://tokenremain.com) · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：追踪 27+ AI 编码工具的额度、重置时间与成本**
 
@@ -46,12 +46,12 @@ TokenRemain 是一款 Apache-2.0 的 macOS 菜单栏应用（macOS 14+，Apple �
 ```mermaid
 xychart-beta
     title "Carstin520/token-remain 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 70, 71, 70, 71, 71]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 70, 71, 70, 71, 72]
 ```
 
-2026-11-10 70 → 2026-12-09 71（+1）
+2026-11-11 70 → 2026-12-10 72（+2）
 
 
 ---

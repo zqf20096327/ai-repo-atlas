@@ -1,6 +1,6 @@
 # maioio/genesis-architect
 
-⭐ 50 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/maioio/genesis-architect) · [官网](https://maioio.github.io/genesis-architect/) · 个人维护
+⭐ 51 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/maioio/genesis-architect) · [官网](https://maioio.github.io/genesis-architect/) · 个人维护
 
 **证据驱动的软件架构分析与脚手架工具，含可选 LLM 集成**
 
@@ -45,12 +45,12 @@ Python CLI 工具，覆盖新项目脚手架与既有代码库诊断两条流程
 ```mermaid
 xychart-beta
     title "maioio/genesis-architect 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-10 49 → 2026-12-09 50（+1）
+2026-11-11 49 → 2026-12-10 51（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 4 --> 80
-    line [10, 40, 54, 63, 74]
+    line [10, 40, 54, 63, 74, 74]
 ```
 
-2026-12-02 10 → 2026-12-09 74（+64）
+2026-12-02 10 → 2026-12-10 74（+64）
 
 
 ---

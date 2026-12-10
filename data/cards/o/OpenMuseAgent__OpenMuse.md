@@ -1,6 +1,6 @@
 # OpenMuseAgent/OpenMuse
 
-⭐ 26 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OpenMuseAgent/OpenMuse) · [官网](https://github.com/nano-muse/nanoMuse) · 组织维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OpenMuseAgent/OpenMuse) · [官网](https://github.com/nano-muse/nanoMuse) · 组织维护 · 中文 README
 
 **自托管个人 AI agent：手机上的助手，执行任务而非问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenMuseAgent/OpenMuse 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 20 --> 27
-    line [21, 22, 23, 24, 26, 26]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 20 --> 28
+    line [21, 22, 23, 24, 26, 27]
 ```
 
-2026-11-10 21 → 2026-12-09 26（+5）
+2026-11-11 21 → 2026-12-10 27（+6）
 
 
 ---

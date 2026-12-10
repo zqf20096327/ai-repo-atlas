@@ -1,6 +1,6 @@
 # sudolulo/winnow
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/sudolulo/winnow) · [官网](https://github.com/sudolulo/winnow/wiki) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 Immich 照片库筛选多样化人脸训练数据供 Frigate 使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

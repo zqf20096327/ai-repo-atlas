@@ -1,6 +1,6 @@
 # xuorig/orbital
 
-⭐ 5 · Rust · 推送 2026-12-08 · [GitHub](https://github.com/xuorig/orbital) · 个人维护
+⭐ 20 · Rust · 推送 2026-12-08 · [GitHub](https://github.com/xuorig/orbital) · [官网](https://xuorig.github.io/orbital/) · 个人维护
 
 **Rex 终端的 AI agent 代码评审侧栏：读 diff、写行内评论、回传给 agent**
 
@@ -40,6 +40,18 @@
 > L3: A review pane for the Rex terminal. It opens beside
 > L130: Orbital can review with Claude Code's `claude`, with Codex's
 > L224: - `src/providers.rs` lists the agents Orbital knows, and finds the ones that are
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuorig/orbital 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 21
+    line [5, 20]
+```
+
+2026-12-09 5 → 2026-12-10 20（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # FrankS-IntelLab/agentic-kaggle-skill
 
-⭐ 193 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/FrankS-IntelLab/agentic-kaggle-skill) · [官网](https://github.com/FrankS-IntelLab/agentic-kaggle-skill) · 个人维护 · 中文 README
+⭐ 192 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/FrankS-IntelLab/agentic-kaggle-skill) · [官网](https://github.com/FrankS-IntelLab/agentic-kaggle-skill) · 个人维护 · 中文 README
 
 **供 AI 智能体使用的 Kaggle 竞赛工作流 Skill 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FrankS-IntelLab/agentic-kaggle-skill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 191 --> 194
-    line [192, 193, 193]
+    line [192, 193, 192]
 ```
 
-2026-11-10 192 → 2026-12-09 193（+1）
+2026-11-11 192 → 2026-12-10 192（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Furox-Art/deterministic-media-enhancer
 
-⭐ 3 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Furox-Art/deterministic-media-enhancer) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Furox-Art/deterministic-media-enhancer) · 个人维护
 
 **面向 AI agent 的本地离线图像/视频增强技能，无训练模型**
 
@@ -40,6 +40,18 @@
 > L5: An AI agent skill for local, offline image and video enhancement without trained models, cloud services, telemetry o
 > L17: The Rust CLI uses FFmpeg CPU filters and has no third-party Rust crate dependencies. Supported scales: 1x, 2x, 4x, 
 > L112: The published 1.0.0rc5 artifacts are launcher-only and broken: the PyPI wheel ships `dme_package/launcher.py` plus
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Furox-Art/deterministic-media-enhancer 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-09 3 → 2026-12-10 4（+1）
 
 
 ---

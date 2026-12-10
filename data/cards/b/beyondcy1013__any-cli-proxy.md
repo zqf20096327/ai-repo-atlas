@@ -1,6 +1,6 @@
 # beyondcy1013/any-cli-proxy
 
-⭐ 4 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/beyondcy1013/any-cli-proxy) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/beyondcy1013/any-cli-proxy) · 个人维护 · 中文 README
 
 **将 CLI AI 代理封装为 OpenAI 兼容 API 的 PTY 网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beyondcy1013/any-cli-proxy 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-05 4 → 2026-12-09 4（+0）
+2026-12-05 4 → 2026-12-10 5（+1）
 
 
 ---

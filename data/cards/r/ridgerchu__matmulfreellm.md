@@ -1,6 +1,6 @@
 # ridgerchu/matmulfreellm
 
-⭐ 3,107 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/ridgerchu/matmulfreellm) · 个人维护
+⭐ 3,109 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/ridgerchu/matmulfreellm) · 个人维护
 
 **给研究者的免矩阵乘语言模型实现库：基于 HuggingFace 兼容接口**
 
@@ -45,13 +45,13 @@ MatMul-Free LM 论文（Nature Computational Science）的官方实现，从 fla
 
 ```mermaid
 xychart-beta
-    title "ridgerchu/matmulfreellm 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 3099 --> 3108
-    line [3102, 3101, 3100, 3101, 3102, 3103, 3102, 3104, 3105, 3107, 3107]
+    title "ridgerchu/matmulfreellm 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 3099 --> 3110
+    line [3101, 3100, 3101, 3102, 3103, 3102, 3104, 3105, 3107, 3109]
 ```
 
-2026-11-10 3,102 → 2026-12-09 3,107（+5）
+2026-11-11 3,101 → 2026-12-10 3,109（+8）
 
 
 ---

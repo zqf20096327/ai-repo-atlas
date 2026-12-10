@@ -1,6 +1,6 @@
 # pooyaphoenix/CortexKG
 
-⭐ 23 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/pooyaphoenix/CortexKG) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pooyaphoenix/CortexKG) · 个人维护 · 中文 README
 
 **把对话转为知识图谱的 LLM 长期记忆工具，用户自主掌控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pooyaphoenix/CortexKG 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 24
-    line [22, 23]
+    title "pooyaphoenix/CortexKG 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-10 22 → 2026-12-09 23（+1）
+2026-11-11 22 → 2026-12-10 24（+2）
 
 
 ---

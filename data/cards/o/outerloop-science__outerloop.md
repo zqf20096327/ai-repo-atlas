@@ -1,6 +1,6 @@
 # outerloop-science/outerloop
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/outerloop-science/outerloop) · [官网](https://outerloop.science) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/outerloop-science/outerloop) · [官网](https://outerloop.science) · 组织维护
 
 **在自有代码库上运行自动科研 agent，以 PR 形式交付基准改进**
 
@@ -45,13 +45,13 @@ Outerloop 在用户自己的研究代码上运行 AI agent：agent 提出假设�
 
 ```mermaid
 xychart-beta
-    title "outerloop-science/outerloop 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 40 --> 49
-    line [41, 42, 43, 44, 45, 46, 47, 48, 48]
+    title "outerloop-science/outerloop 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 41 --> 50
+    line [42, 43, 44, 45, 46, 47, 48, 49]
 ```
 
-2026-11-10 41 → 2026-12-09 48（+7）
+2026-11-11 42 → 2026-12-10 49（+7）
 
 
 ---

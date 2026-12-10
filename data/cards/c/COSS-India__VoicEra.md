@@ -1,6 +1,6 @@
 # COSS-India/VoicEra
 
-⭐ 323 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/COSS-India/VoicEra) · [官网](https://voicera.mintlify.app/docs/guides) · 组织维护
+⭐ 324 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/COSS-India/VoicEra) · [官网](https://voicera.mintlify.app/docs/guides) · 组织维护
 
 **自托管语音 AI 平台：组合 STT/TTS/LLM 与电话构建语音代理**
 
@@ -45,13 +45,13 @@ VoicEra 是一个开源的自托管实时语音 AI 基础设施层，面向需�
 
 ```mermaid
 xychart-beta
-    title "COSS-India/VoicEra 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 317 --> 324
-    line [318, 319, 318, 319, 322, 323]
+    title "COSS-India/VoicEra 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 317 --> 325
+    line [318, 319, 318, 319, 322, 323, 324]
 ```
 
-2026-11-10 318 → 2026-12-09 323（+5）
+2026-11-11 318 → 2026-12-10 324（+6）
 
 
 ---

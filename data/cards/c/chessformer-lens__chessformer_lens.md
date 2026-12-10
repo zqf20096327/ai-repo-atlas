@@ -1,6 +1,6 @@
 # chessformer-lens/chessformer_lens
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/chessformer-lens/chessformer_lens) · [官网](https://pypi.org/project/chessformer_lens/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chessformer-lens/chessformer_lens) · [官网](https://pypi.org/project/chessformer_lens/) · 个人维护
 
 **面向机制可解释性研究者的国际象棋 transformer 分析与可视化库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chessformer-lens/chessformer_lens 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

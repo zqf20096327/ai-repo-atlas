@@ -1,6 +1,6 @@
 # yogeshhk/FrugalAI
 
-⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yogeshhk/FrugalAI) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yogeshhk/FrugalAI) · 个人维护
 
 **在旧笔记本与树莓派上运行的低成本本地 AI 应用与配方集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yogeshhk/FrugalAI 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-22", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-22", "2026-12-10"]
     y-axis "stars" 7 --> 13
     line [8, 9, 10, 11, 12, 12]
 ```
 
-2026-11-10 8 → 2026-12-09 12（+4）
+2026-11-11 8 → 2026-12-10 12（+4）
 
 
 ---

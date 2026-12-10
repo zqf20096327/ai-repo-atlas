@@ -1,6 +1,6 @@
 # xinity-ai/xinity-ai
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xinity-ai/xinity-ai) · [官网](https://xinity.ai) · 组织维护
+⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/xinity-ai/xinity-ai) · [官网](https://xinity.ai) · 组织维护
 
 **面向无法上云企业的自托管 AI 平台：编排模型并提供 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xinity-ai/xinity-ai 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 63 --> 69
-    line [64, 65, 66, 67, 68, 68]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 63 --> 70
+    line [64, 65, 66, 67, 68, 69]
 ```
 
-2026-11-10 64 → 2026-12-09 68（+4）
+2026-11-11 64 → 2026-12-10 69（+5）
 
 
 ---

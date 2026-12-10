@@ -1,6 +1,6 @@
 # ryasrk/llm.asm
 
-⭐ 8 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
+⭐ 9 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
 
 **给底层/嵌入式开发者用汇编实现的大模型推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ryasrk/llm.asm 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 2 --> 9
-    line [3, 6, 7, 8]
+    title "ryasrk/llm.asm 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 10
+    line [3, 6, 7, 8, 9]
 ```
 
-2026-12-03 3 → 2026-12-09 8（+5）
+2026-12-03 3 → 2026-12-10 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # inkog-io/inkog
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/inkog-io/inkog) · [官网](https://inkog.io) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/inkog-io/inkog) · [官网](https://inkog.io) · 组织维护
 
 **AI Agent 代码的静态安全扫描器：上线前查注入与失控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inkog-io/inkog 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 30 --> 33
-    line [31, 32]
+    title "inkog-io/inkog 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-10 31 → 2026-12-09 32（+1）
+2026-11-11 31 → 2026-12-10 33（+2）
 
 
 ---

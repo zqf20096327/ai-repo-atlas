@@ -1,6 +1,6 @@
 # lennartschoch/opencode-cache-compact
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/lennartschoch/opencode-cache-compact) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/lennartschoch/opencode-cache-compact) · 个人维护
 
 **OpenCode 插件：追加式摘要压缩上下文以保留提示缓存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lennartschoch/opencode-cache-compact 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

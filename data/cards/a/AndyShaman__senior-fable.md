@@ -1,6 +1,6 @@
 # AndyShaman/senior-fable
 
-⭐ 29 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AndyShaman/senior-fable) · [官网](https://ai-handler.com/#senior-fable) · 个人维护
+⭐ 30 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AndyShaman/senior-fable) · [官网](https://ai-handler.com/#senior-fable) · 个人维护
 
 **Claude Code 插件：让顶级模型当技术主管，廉价子代理干活**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AndyShaman/senior-fable 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-10 27 → 2026-12-09 29（+2）
+2026-11-11 27 → 2026-12-10 30（+3）
 
 
 ---

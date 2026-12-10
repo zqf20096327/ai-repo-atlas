@@ -1,6 +1,6 @@
 # erickluna015kmparaviaje374-crypto/CoreGold---Anti-Link-Virtual-Card-Engine-for-Bulk-Account-Scaling
 
-⭐ 133 · 推送 2026-10-28 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/CoreGold---Anti-Link-Virtual-Card-Engine-for-Bulk-Account-Scaling) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 130 · 推送 2026-10-28 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/CoreGold---Anti-Link-Virtual-Card-Engine-for-Bulk-Account-Scaling) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向多账号矩阵团队的虚拟卡发卡平台（非软件仓库）**
 
@@ -44,12 +44,12 @@ README 为商业虚拟卡服务的推广页面，无代码内容：宣称提供�
 ```mermaid
 xychart-beta
     title "erickluna015kmparaviaje374-crypto/CoreGold---Anti-Link-Virtual-Card-Engine-for-Bulk-Account-Scaling 星数(近 17 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 77 --> 138
-    line [82, 94, 97, 102, 101, 98, 99, 100, 101, 111, 115, 117, 118, 120, 121, 128, 133]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 91 --> 136
+    line [94, 97, 102, 101, 98, 99, 100, 101, 111, 115, 117, 118, 120, 121, 128, 133, 130]
 ```
 
-2026-11-10 82 → 2026-12-09 133（+51）
+2026-11-11 94 → 2026-12-10 130（+36）
 
 
 ---

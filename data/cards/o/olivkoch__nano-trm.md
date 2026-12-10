@@ -1,6 +1,6 @@
 # olivkoch/nano-trm
 
-⭐ 130 · Python · MIT · 推送 2026-03-30 · [GitHub](https://github.com/olivkoch/nano-trm) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-03-30 · [GitHub](https://github.com/olivkoch/nano-trm) · 个人维护
 
 **Tiny Recursive Models (TRM) 的精简 PyTorch 训练实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olivkoch/nano-trm 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 128 --> 131
-    line [129, 130, 130]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
+    y-axis "stars" 128 --> 132
+    line [129, 130, 131]
 ```
 
-2026-11-10 129 → 2026-12-09 130（+1）
+2026-11-11 129 → 2026-12-10 131（+2）
 
 
 ---

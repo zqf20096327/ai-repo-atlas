@@ -1,6 +1,6 @@
 # github/spec-kit-copilot
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/github/spec-kit-copilot) · [官网](https://github.com/github/spec-kit) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/github/spec-kit-copilot) · [官网](https://github.com/github/spec-kit) · 组织维护
 
 **为 Copilot CLI/App/VS Code 提供 Spec Kit 规范驱动开发集成插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "github/spec-kit-copilot 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-09"]
+    title "github/spec-kit-copilot 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-09", "2026-12-10"]
     y-axis "stars" 26 --> 32
-    line [27, 28, 29, 30, 31]
+    line [27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-10 27 → 2026-12-09 31（+4）
+2026-11-11 27 → 2026-12-10 31（+4）
 
 
 ---

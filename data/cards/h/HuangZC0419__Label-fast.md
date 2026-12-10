@@ -1,6 +1,6 @@
 # HuangZC0419/Label-fast
 
-⭐ 695 · Python · 推送 2026-12-07 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
+⭐ 717 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
 
 **离线多模态数据标注平台：文本/图像/PDF 与 LLM 语料标注**
 
@@ -41,6 +41,18 @@
 > L14: > **Label-Fast（数据标注与分类工具）** 是一套可完全离线运行的**开源数据标注平台**，覆盖
 > L61: |模型标注|NER 训练与推理|`chinese-roberta-wwm-ext` + CRF，支持训练、继续训练、评估、模型管理与多模型切换|
 > L44: - **模型标注**：文档解析 + 基于 RoBERTa-CRF 的 NER 训练、推理、评估与结果标注。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HuangZC0419/Label-fast 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 693 --> 719
+    line [695, 717]
+```
+
+2026-12-09 695 → 2026-12-10 717（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # synaptixs/spine
 
-⭐ 13 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/synaptixs/spine) · [官网](https://test.pypi.org/project/agent-orchestrator/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自主软件交付编排器：需求经人审门控生成已测试的 PR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

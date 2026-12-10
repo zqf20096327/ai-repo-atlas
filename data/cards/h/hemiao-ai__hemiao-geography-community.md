@@ -1,6 +1,6 @@
 # hemiao-ai/hemiao-geography-community
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/hemiao-ai/hemiao-geography-community) · [官网](https://geography.hemiaoji.com/) · 组织维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/hemiao-ai/hemiao-geography-community) · [官网](https://geography.hemiaoji.com/) · 组织维护 · 中文 README
 
 **K12 地理学习工作台：互动探究、地图练习与 AI 问答，可自托管**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hemiao-ai/hemiao-geography-community 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 4（+1）
 
 
 ---

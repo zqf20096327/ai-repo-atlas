@@ -1,6 +1,6 @@
 # photon-hq/dsh-imessage
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/photon-hq/dsh-imessage) · [官网](https://photon.codes) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/photon-hq/dsh-imessage) · [官网](https://photon.codes) · 组织维护
 
 **给 DeepSeek Harness 加 iMessage 通道的 Photon 托管插件**
 
@@ -45,12 +45,12 @@ dsh-imessage 是 DeepSeek Harness（DSH）的 web profile 插件：用户通过 
 ```mermaid
 xychart-beta
     title "photon-hq/dsh-imessage 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-10"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 26, 27, 27]
+    line [26, 27, 26, 27, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 27（+1）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

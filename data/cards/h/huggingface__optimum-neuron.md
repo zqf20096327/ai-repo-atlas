@@ -1,6 +1,6 @@
 # huggingface/optimum-neuron
 
-⭐ 271 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/optimum-neuron) · 组织维护
+⭐ 271 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/optimum-neuron) · 组织维护
 
 **让 Transformers 模型在 AWS Trainium/Inferentia 上训练与推理的接口库**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 Transformers 与 AWS 加速器（Trainium/Inferentia）�
 ```mermaid
 xychart-beta
     title "huggingface/optimum-neuron 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-10 271 → 2026-12-09 271（+0）
+2026-11-11 271 → 2026-12-10 271（+0）
 
 
 ---

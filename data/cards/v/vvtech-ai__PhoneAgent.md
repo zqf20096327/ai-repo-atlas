@@ -1,6 +1,6 @@
 # vvtech-ai/PhoneAgent
 
-⭐ 35 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/vvtech-ai/PhoneAgent) · 组织维护 · 中文 README
+⭐ 35 · Dart · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vvtech-ai/PhoneAgent) · 组织维护 · 中文 README
 
 **面向消费者：用语音或文本下发任务，AI 代理真实打电话并回传结果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vvtech-ai/PhoneAgent 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-04", "2026-12-10"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-10 33 → 2026-12-09 35（+2）
+2026-11-11 33 → 2026-12-10 35（+2）
 
 
 ---

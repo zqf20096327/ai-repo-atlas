@@ -1,6 +1,6 @@
 # dirmacs/ares
 
-⭐ 19 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dirmacs/ares) · [官网](https://dirmacs.github.io/ares/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dirmacs/ares) · [官网](https://dirmacs.github.io/ares/) · 个人维护
 
 **Rust 编写的可组合 AI agent 运行时服务器与嵌入库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dirmacs/ares 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 19（+1）
 
 
 ---

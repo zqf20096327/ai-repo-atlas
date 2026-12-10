@@ -1,6 +1,6 @@
 # rentruewang/aioway
 
-⭐ 1,820 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/rentruewang/aioway) · [官网](https://aioway.rentruewang.com/) · 个人维护
+⭐ 1,821 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/rentruewang/aioway) · [官网](https://aioway.rentruewang.com/) · 个人维护
 
 **白盒深度学习管线库：用优化编译器方式构建透明模型**
 
@@ -44,12 +44,12 @@ aioway 定位为白盒深度学习工具，目标是让深度学习模型透明�
 ```mermaid
 xychart-beta
     title "rentruewang/aioway 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10"]
     y-axis "stars" 1819 --> 1822
-    line [1821, 1820, 1820]
+    line [1821, 1820, 1821]
 ```
 
-2026-11-25 1,821 → 2026-12-09 1,820（-1）
+2026-11-25 1,821 → 2026-12-10 1,821（+0）
 
 
 ---

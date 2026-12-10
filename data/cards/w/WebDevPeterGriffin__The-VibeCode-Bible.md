@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WebDevPeterGriffin/The-VibeCode-Bible 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "WebDevPeterGriffin/The-VibeCode-Bible 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-11-10 42 → 2026-12-09 43（+1）
+2026-11-11 42 → 2026-12-10 43（+1）
 
 
 ---

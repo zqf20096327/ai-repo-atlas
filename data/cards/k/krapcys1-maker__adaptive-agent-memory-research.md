@@ -1,6 +1,6 @@
 # krapcys1-maker/adaptive-agent-memory-research
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research) · 个人维护
 
 **LLM agent 经验记忆的对照实验研究项目与结果登记库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "krapcys1-maker/adaptive-agent-memory-research 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-09"]
+    title "krapcys1-maker/adaptive-agent-memory-research 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10]
+    line [10, 11, 10, 10]
 ```
 
-2026-11-21 10 → 2026-12-09 10（+0）
+2026-11-21 10 → 2026-12-10 10（+0）
 
 
 ---

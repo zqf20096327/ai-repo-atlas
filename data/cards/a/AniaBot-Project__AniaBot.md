@@ -1,6 +1,6 @@
 # AniaBot-Project/AniaBot
 
-⭐ 20 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AniaBot-Project/AniaBot) · [官网](https://aniabot-project.github.io/AniaBot/) · 组织维护 · 中文 README
+⭐ 20 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AniaBot-Project/AniaBot) · [官网](https://aniabot-project.github.io/AniaBot/) · 组织维护 · 中文 README
 
 **Go 语言插件驱动型多平台聊天机器人框架，内置 AI 对话插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AniaBot-Project/AniaBot 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-05", "2026-12-10"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-10 18 → 2026-12-09 20（+2）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

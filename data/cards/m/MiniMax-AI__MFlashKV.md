@@ -1,6 +1,6 @@
 # MiniMax-AI/MFlashKV
 
-⭐ 1,775 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
+⭐ 2,697 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
 
 **让 GPU/NPU 内核直接读写 NVMe SSD 4 KiB 块的库**
 
@@ -45,13 +45,13 @@ C++17/CUDA 编写的加速器存储访问库：在 SSD 宿主机上通过内核�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MFlashKV 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 59 --> 1931
-    line [215, 1775]
+    title "MiniMax-AI/MFlashKV 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 0 --> 2945
+    line [215, 1775, 2697]
 ```
 
-2026-12-07 215 → 2026-12-09 1,775（+1,560）
+2026-12-07 215 → 2026-12-10 2,697（+2,482）
 
 
 ---

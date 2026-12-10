@@ -1,6 +1,6 @@
 # mhahsler/Introduction_to_Artificial_Intelligence
 
-⭐ 106 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/mhahsler/Introduction_to_Artificial_Intelligence) · [官网](https://mhahsler.github.io/Introduction_to_Artificial_Intelligence/) · 组织维护
+⭐ 106 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/mhahsler/Introduction_to_Artificial_Intelligence) · [官网](https://mhahsler.github.io/Introduction_to_Artificial_Intelligence/) · 组织维护
 
 **AI 课程教学材料：AIMA 教材各章讲义与 Python 示例**
 
@@ -44,12 +44,12 @@ SMU 计算机 CS 5/7320 人工智能课程配套仓库，由 Michael Hahsler 维
 ```mermaid
 xychart-beta
     title "mhahsler/Introduction_to_Artificial_Intelligence 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-10 106 → 2026-12-09 106（+0）
+2026-11-11 106 → 2026-12-10 106（+0）
 
 
 ---

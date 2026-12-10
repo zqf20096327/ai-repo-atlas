@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 8 --> 100
-    line [15, 30, 61, 75, 82, 93]
+    line [15, 30, 61, 75, 82, 93, 93]
 ```
 
-2026-11-29 15 → 2026-12-09 93（+78）
+2026-11-29 15 → 2026-12-10 93（+78）
 
 
 ---

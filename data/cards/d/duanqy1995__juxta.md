@@ -1,6 +1,6 @@
 # duanqy1995/juxta
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
 
 **BYOK 双语网页/字幕/PDF 翻译阅读 Chrome 扩展**
 
@@ -45,12 +45,12 @@ Chrome Manifest V3 浏览器扩展，提供三类翻译阅读能力：网页双�
 ```mermaid
 xychart-beta
     title "duanqy1995/juxta 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 11]
 ```
 
-2026-12-05 5 → 2026-12-09 6（+1）
+2026-12-05 5 → 2026-12-10 11（+6）
 
 
 ---

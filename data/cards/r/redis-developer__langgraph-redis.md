@@ -1,6 +1,6 @@
 # redis-developer/langgraph-redis
 
-⭐ 247 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
+⭐ 247 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
 
 **为 LangGraph Agent 提供基于 Redis 的记忆与检查点存储库**
 
@@ -45,13 +45,13 @@ redis-developer 维护的 Python 库，为 LangGraph 提供 Redis 实现，含�
 
 ```mermaid
 xychart-beta
-    title "redis-developer/langgraph-redis 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    title "redis-developer/langgraph-redis 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-09", "2026-12-10"]
     y-axis "stars" 243 --> 248
-    line [244, 246, 247]
+    line [244, 246, 247, 247]
 ```
 
-2026-11-10 244 → 2026-12-09 247（+3）
+2026-11-11 244 → 2026-12-10 247（+3）
 
 
 ---

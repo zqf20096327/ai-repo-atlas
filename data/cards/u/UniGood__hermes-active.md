@@ -1,6 +1,6 @@
 # UniGood/hermes-active
 
-⭐ 44 · Python · 推送 2026-12-06 · [GitHub](https://github.com/UniGood/hermes-active) · 组织维护 · 中文 README
+⭐ 61 · Python · 推送 2026-12-06 · [GitHub](https://github.com/UniGood/hermes-active) · 组织维护 · 中文 README
 
 **给 Hermes Agent 加主动消息与持续意识层的伴生服务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "UniGood/hermes-active 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 13 --> 46
-    line [15, 16, 18, 28, 36, 44]
+    title "UniGood/hermes-active 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 11 --> 65
+    line [15, 16, 18, 28, 36, 44, 61]
 ```
 
-2026-11-10 15 → 2026-12-09 44（+29）
+2026-11-11 15 → 2026-12-10 61（+46）
 
 
 ---

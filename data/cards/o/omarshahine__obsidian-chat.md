@@ -1,6 +1,6 @@
 # omarshahine/obsidian-chat
 
-⭐ 13 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/omarshahine/obsidian-chat) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/omarshahine/obsidian-chat) · 个人维护
 
 **Obsidian 的极简 AI 聊天插件：双供应商，支持移动端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omarshahine/obsidian-chat 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

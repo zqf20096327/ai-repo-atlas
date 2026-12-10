@@ -1,6 +1,6 @@
 # NVIDIA/nvshmem
 
-⭐ 608 · Cuda · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/nvshmem) · [官网](https://docs.nvidia.com/nvshmem/api/index.html) · 组织维护
+⭐ 612 · Cuda · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/nvshmem) · [官网](https://docs.nvidia.com/nvshmem/api/index.html) · 组织维护
 
 **面向 NVIDIA GPU 集群的一侧通信并行编程库（OpenSHMEM 风格）**
 
@@ -46,12 +46,12 @@ NVSHMEM 是基于 OpenSHMEM 的并行编程接口，在多块 NVIDIA GPU 之间�
 ```mermaid
 xychart-beta
     title "NVIDIA/nvshmem 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 603 --> 610
-    line [604, 605, 606, 607, 606, 607, 608, 609, 608]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 604 --> 613
+    line [605, 606, 607, 606, 607, 608, 609, 608, 612]
 ```
 
-2026-11-10 604 → 2026-12-09 608（+4）
+2026-11-11 605 → 2026-12-10 612（+7）
 
 
 ---

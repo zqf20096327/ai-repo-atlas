@@ -1,6 +1,6 @@
 # evalshift/evalshift-cli
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/evalshift/evalshift-cli) · [官网](https://www.evalshift.dev) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/evalshift/evalshift-cli) · [官网](https://www.evalshift.dev) · 组织维护
 
 **为 AI agent 提供 LLM 迁移与回归测试的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "evalshift/evalshift-cli 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 11 --> 19
+    line [12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-10 12 → 2026-12-09 17（+5）
+2026-11-11 12 → 2026-12-10 18（+6）
 
 
 ---

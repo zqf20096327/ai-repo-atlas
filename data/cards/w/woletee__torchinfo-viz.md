@@ -41,6 +41,18 @@
 > L68: Built on torchinfo by Tyler Yep (MIT).
 > L69: It installs the same `torchinfo` import, so uninstall the original `torchinfo` first.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "woletee/torchinfo-viz 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8a17c766044a` · [字段定义](../../DATASET.md)*

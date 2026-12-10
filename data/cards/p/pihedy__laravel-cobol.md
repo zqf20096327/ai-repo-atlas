@@ -1,6 +1,6 @@
 # pihedy/laravel-cobol
 
-⭐ 244 · COBOL · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pihedy/laravel-cobol) · [官网](https://pihedy.github.io/laravel-cobol/) · 个人维护 · 中文 README
+⭐ 266 · COBOL · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pihedy/laravel-cobol) · [官网](https://pihedy.github.io/laravel-cobol/) · 个人维护 · 中文 README
 
 **把 Laravel 开发体验移植到 COBOL 的恶搞性 Web 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pihedy/laravel-cobol 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 207 --> 247
-    line [210, 220, 225, 244]
+    title "pihedy/laravel-cobol 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 205 --> 271
+    line [210, 220, 225, 244, 266]
 ```
 
-2026-12-05 210 → 2026-12-09 244（+34）
+2026-12-05 210 → 2026-12-10 266（+56）
 
 
 ---

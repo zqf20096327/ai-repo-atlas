@@ -1,6 +1,6 @@
 # sharknice/Sharky
 
-⭐ 46 · C# · 推送 2026-12-01 · [GitHub](https://github.com/sharknice/Sharky) · 个人维护
+⭐ 45 · C# · 推送 2026-12-09 · [GitHub](https://github.com/sharknice/Sharky) · 个人维护
 
 **C# 编写的星际争霸2 AI 机器人开发框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sharknice/Sharky 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 44 --> 47
+    line [46, 45]
 ```
 
-2026-11-10 46 → 2026-12-09 46（+0）
+2026-11-11 46 → 2026-12-10 45（-1）
 
 
 ---

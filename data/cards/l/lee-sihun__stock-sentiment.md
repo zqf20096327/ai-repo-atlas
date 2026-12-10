@@ -1,6 +1,6 @@
 # lee-sihun/stock-sentiment
 
-⭐ 29 · TypeScript · 推送 2025-12-13 · [GitHub](https://github.com/lee-sihun/stock-sentiment) · [官网](https://deepeye.pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 LLM 分析股票新闻情绪、提供实时股价的投资洞察服务**
 

@@ -1,6 +1,6 @@
 # MikkoParkkola/trvl
 
-⭐ 99 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
+⭐ 100 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
 **给 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MikkoParkkola/trvl 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 92 --> 100
-    line [93, 94, 95, 96, 97, 98, 99, 99]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 92 --> 101
+    line [93, 94, 95, 96, 97, 98, 99, 100]
 ```
 
-2026-11-10 93 → 2026-12-09 99（+6）
+2026-11-11 93 → 2026-12-10 100（+7）
 
 
 ---

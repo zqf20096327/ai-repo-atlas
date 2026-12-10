@@ -1,6 +1,6 @@
 # cihadkocasahan/Awesome-Delphi-AI
 
-⭐ 8 · 推送 2026-12-08 · [GitHub](https://github.com/cihadkocasahan/Awesome-Delphi-AI) · [官网](https://github.com/cihadkocasahan/Awesome-Delphi-AI) · 个人维护 · 中文 README
+⭐ 8 · 推送 2026-12-10 · [GitHub](https://github.com/cihadkocasahan/Awesome-Delphi-AI) · [官网](https://github.com/cihadkocasahan/Awesome-Delphi-AI) · 个人维护 · 中文 README
 
 **面向 Delphi 开发者的 AI 工具与 MCP 服务器目录清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cihadkocasahan/Awesome-Delphi-AI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-10"]
     y-axis "stars" 4 --> 9
     line [5, 6, 7, 8, 8]
 ```
 
-2026-11-10 5 → 2026-12-09 8（+3）
+2026-11-11 5 → 2026-12-10 8（+3）
 
 
 ---

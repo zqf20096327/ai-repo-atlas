@@ -1,6 +1,6 @@
 # revo2wheels/intervalsicugptcoach-public
 
-⭐ 53 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/revo2wheels/intervalsicugptcoach-public) · [官网](https://www.montis.icu) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/revo2wheels/intervalsicugptcoach-public) · [官网](https://www.montis.icu) · 个人维护
 
 **基于 Intervals.icu 数据的确定性耐力训练教练引擎**
 
@@ -45,13 +45,13 @@ Montis.icu 围绕 Intervals.icu 运动员数据构建确定性耐力训练引擎
 
 ```mermaid
 xychart-beta
-    title "revo2wheels/intervalsicugptcoach-public 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    title "revo2wheels/intervalsicugptcoach-public 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 51 --> 54
+    line [52, 53, 53]
 ```
 
-2026-11-10 51 → 2026-12-09 53（+2）
+2026-11-11 52 → 2026-12-10 53（+1）
 
 
 ---

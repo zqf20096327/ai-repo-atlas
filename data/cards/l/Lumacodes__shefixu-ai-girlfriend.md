@@ -1,6 +1,6 @@
 # Lumacodes/shefixu-ai-girlfriend
 
-⭐ 13 · TypeScript · 推送 2026-07-19 · [GitHub](https://github.com/Lumacodes/shefixu-ai-girlfriend) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-07-19 · [GitHub](https://github.com/Lumacodes/shefixu-ai-girlfriend) · 个人维护
 
 **浏览器中运行的本地 3D AI 虚拟伴侣，语音对话带口型同步**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lumacodes/shefixu-ai-girlfriend 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-12-09"]
+    title "Lumacodes/shefixu-ai-girlfriend 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-12-09", "2026-12-10"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 13（+3）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

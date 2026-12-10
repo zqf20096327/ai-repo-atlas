@@ -1,6 +1,6 @@
 # kishormorol/cli-faq-shortcuts
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · 个人维护
+⭐ 134 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · 个人维护
 
 **把重复的编码 agent 提示词提炼成可复用斜杠命令的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kishormorol/cli-faq-shortcuts 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    title "kishormorol/cli-faq-shortcuts 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
     y-axis "stars" 133 --> 136
-    line [134, 135, 134]
+    line [134, 135, 134, 134]
 ```
 
-2026-11-10 134 → 2026-12-09 134（+0）
+2026-11-11 134 → 2026-12-10 134（+0）
 
 
 ---

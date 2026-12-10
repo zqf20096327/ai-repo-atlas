@@ -1,6 +1,6 @@
 # nyxtron/paperless-aissist
 
-⭐ 85 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nyxtron/paperless-aissist) · [官网](https://nyxtron.github.io/paperless-aissist/) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nyxtron/paperless-aissist) · [官网](https://nyxtron.github.io/paperless-aissist/) · 个人维护
 
 **为 Paperless-ngx 提供 AI 元数据处理与视觉 OCR 的自托管工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nyxtron/paperless-aissist 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-22", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-12-02", "2026-12-10"]
     y-axis "stars" 81 --> 86
     line [82, 83, 84, 85, 85]
 ```
 
-2026-11-10 82 → 2026-12-09 85（+3）
+2026-11-11 82 → 2026-12-10 85（+3）
 
 
 ---

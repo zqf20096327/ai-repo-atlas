@@ -1,6 +1,6 @@
 # MufidJK/jalanku
 
-⭐ 6 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/MufidJK/jalanku) · [官网](https://jalanku-id.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视障行人手机实时障碍检测与语音警示 web 应用**
 

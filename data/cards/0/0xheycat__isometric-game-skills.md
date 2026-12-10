@@ -1,6 +1,6 @@
 # 0xheycat/isometric-game-skills
 
-⭐ 65 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/0xheycat/isometric-game-skills) · [官网](https://0xheycat.github.io/isometric-game-skills/demo/) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/0xheycat/isometric-game-skills) · [官网](https://0xheycat.github.io/isometric-game-skills/demo/) · 个人维护
 
 **为 AI 编码 agent 编写等距游戏技能的知识库（21 个 SKILL.md）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xheycat/isometric-game-skills 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 45 --> 66
-    line [46, 47, 48, 49, 51, 53, 54, 55, 56, 57, 58, 59, 62, 65]
+    title "0xheycat/isometric-game-skills 星数(近 15 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 44 --> 68
+    line [46, 47, 48, 49, 51, 53, 54, 55, 56, 57, 58, 59, 62, 65, 66]
 ```
 
-2026-11-10 46 → 2026-12-09 65（+19）
+2026-11-11 46 → 2026-12-10 66（+20）
 
 
 ---

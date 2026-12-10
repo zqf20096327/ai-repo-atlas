@@ -1,6 +1,6 @@
 # Ayushpanditmoto/Trading-Bot
 
-⭐ 90 · TypeScript · 推送 2026-08-27 · [GitHub](https://github.com/Ayushpanditmoto/Trading-Bot) · [官网](https://tradingbot69.vercel.app/) · 个人维护
+⭐ 91 · TypeScript · 推送 2026-08-27 · [GitHub](https://github.com/Ayushpanditmoto/Trading-Bot) · [官网](https://tradingbot69.vercel.app/) · 个人维护
 
 **二元期权交易 AI 机器人的项目构想，预测下一根 K 线方向**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Ayushpanditmoto/Trading-Bot 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 87 --> 91
-    line [88, 89, 90, 89, 90]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-30", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 88 --> 92
+    line [89, 90, 89, 90, 91]
 ```
 
-2026-11-10 88 → 2026-12-09 90（+2）
+2026-11-11 89 → 2026-12-10 91（+2）
 
 
 ---

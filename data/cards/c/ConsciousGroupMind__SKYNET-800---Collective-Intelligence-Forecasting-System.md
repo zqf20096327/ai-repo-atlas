@@ -1,6 +1,6 @@
 # ConsciousGroupMind/SKYNET-800---Collective-Intelligence-Forecasting-System
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/ConsciousGroupMind/SKYNET-800---Collective-Intelligence-Forecasting-System) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ConsciousGroupMind/SKYNET-800---Collective-Intelligence-Forecasting-System) · 个人维护
 
 **给交易分析者的加密货币价格时间点与曲线预测代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ConsciousGroupMind/SKYNET-800---Collective-Intelligence-Forecasting-System 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

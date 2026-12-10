@@ -1,6 +1,6 @@
 # ducks/claux
 
-⭐ 21 · Rust · 推送 2026-11-13 · [GitHub](https://github.com/ducks/claux) · 个人维护
+⭐ 21 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/ducks/claux) · 个人维护
 
 **Rust 终端 AI 编程助手：多提供商、工具执行与会话管理**
 
@@ -46,12 +46,12 @@ Rust 编写的终端 AI 编程助手（CLI/REPL/TUI）。功能包括流式对�
 ```mermaid
 xychart-beta
     title "ducks/claux 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-10 21 → 2026-12-09 21（+0）
+2026-11-11 21 → 2026-12-10 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # msmahdinejad/SourceLens
 
-⭐ 40 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/msmahdinejad/SourceLens) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/msmahdinejad/SourceLens) · 个人维护
 
 **自托管多语言循证研究工作台：文献转对话、播客、幻灯片与视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "msmahdinejad/SourceLens 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "msmahdinejad/SourceLens 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 38 --> 41
-    line [39, 40]
+    line [39, 40, 40]
 ```
 
-2026-11-10 39 → 2026-12-09 40（+1）
+2026-11-11 39 → 2026-12-10 40（+1）
 
 
 ---

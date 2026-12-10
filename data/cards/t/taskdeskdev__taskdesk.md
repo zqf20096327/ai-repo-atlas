@@ -1,6 +1,6 @@
 # taskdeskdev/taskdesk
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
 
 **自托管的后台 AI agent 编排平台：任务跑完才来找你**
 
@@ -40,6 +40,18 @@
 > L24: laptop. Taskdesk runs each task as a real agent session in the background (Claude Code, Codex, Antigravity or a mod
 > L99: **Any engine, no lock-in.** Claude Code, OpenAI Codex, Google Antigravity, OpenRouter (any model), Ollama, LM Studi
 > L133: apps (web, desktop, phone) ──► service (Node) ──► Claude Agent SDK / Codex SDK / ACP ──► agent sessions
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "taskdeskdev/taskdesk 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-09 11 → 2026-12-10 14（+3）
 
 
 ---

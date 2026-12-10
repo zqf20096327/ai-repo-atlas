@@ -1,6 +1,6 @@
 # gitstore-dev/GitStore
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/gitstore-dev/GitStore) · [官网](https://gitstore.dev) · 组织维护
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gitstore-dev/GitStore) · [官网](https://gitstore.dev) · 组织维护
 
 **面向 AI agent 的 Git 驱动无头电商目录引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gitstore-dev/GitStore 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 20（+1）
+2026-11-11 19 → 2026-12-10 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # oneo-me/nsgo-agio
 
-⭐ 14 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oneo-me/nsgo-agio) · [官网](https://oneo-me.github.io/nsgo-agio/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **NSGo 应用的 agent 核心：在手机与桌面运行并展示编码 agent**
 
@@ -11,7 +11,7 @@ Go 编写的库与应用两部分：库内含各编码 agent CLI 的驱动、可
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

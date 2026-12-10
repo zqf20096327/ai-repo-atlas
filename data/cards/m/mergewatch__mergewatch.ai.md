@@ -1,6 +1,6 @@
 # mergewatch/mergewatch.ai
 
-⭐ 27 · TypeScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/mergewatch/mergewatch.ai) · [官网](https://mergewatch.ai) · 组织维护
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/mergewatch/mergewatch.ai) · [官网](https://mergewatch.ai) · 组织维护
 
 **自托管的 GitHub App：多 AI agent 并行评审每个 PR**
 
@@ -45,12 +45,12 @@ MergeWatch 是一个可自托管（Docker 三服务）或使用 SaaS 的 GitHub 
 ```mermaid
 xychart-beta
     title "mergewatch/mergewatch.ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    line [26, 27, 26]
 ```
 
-2026-11-10 26 → 2026-12-09 27（+1）
+2026-11-11 26 → 2026-12-10 26（+0）
 
 
 ---

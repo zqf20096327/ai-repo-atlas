@@ -1,6 +1,6 @@
 # ashrafic/laravel-ai-orbit
 
-⭐ 37 · PHP · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ashrafic/laravel-ai-orbit) · [官网](https://ashrafic.github.io/laravel-ai-orbit/) · 个人维护
+⭐ 37 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ashrafic/laravel-ai-orbit) · [官网](https://ashrafic.github.io/laravel-ai-orbit/) · 个人维护
 
 **Laravel AI SDK 的可观测性面板与开发者试验场**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ashrafic/laravel-ai-orbit 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-10 37 → 2026-12-09 37（+0）
+2026-11-11 37 → 2026-12-10 37（+0）
 
 
 ---

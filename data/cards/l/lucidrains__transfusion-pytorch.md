@@ -1,6 +1,6 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,413 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,413 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
 **Transfusion 多模态模型（文本+图像/视频）的 PyTorch 实现**
 
@@ -45,12 +45,12 @@ PyTorch 实现的 Transfusion 论文（MetaAI，"Predict the Next Token and Diff
 ```mermaid
 xychart-beta
     title "lucidrains/transfusion-pytorch 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-10"]
     y-axis "stars" 1411 --> 1415
     line [1412, 1413, 1414, 1412, 1413, 1413]
 ```
 
-2026-11-10 1,412 → 2026-12-09 1,413（+1）
+2026-11-11 1,412 → 2026-12-10 1,413（+1）
 
 
 ---

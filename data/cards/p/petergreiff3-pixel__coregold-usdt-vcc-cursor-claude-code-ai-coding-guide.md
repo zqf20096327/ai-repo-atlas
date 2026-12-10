@@ -1,6 +1,6 @@
 # petergreiff3-pixel/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide
 
-⭐ 123 · 推送 2026-11-19 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 120 · 推送 2026-11-19 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向程序员的 AI 编码订阅续费支付指南（CoreGold VCC）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "petergreiff3-pixel/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09"]
+    title "petergreiff3-pixel/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 0 --> 134
-    line [6, 21, 42, 67, 80, 92, 107, 108, 110, 111, 117, 123]
+    line [6, 21, 42, 67, 80, 92, 107, 108, 110, 111, 117, 123, 120]
 ```
 
-2026-11-20 6 → 2026-12-09 123（+117）
+2026-11-20 6 → 2026-12-10 120（+114）
 
 
 ---

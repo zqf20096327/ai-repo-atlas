@@ -1,6 +1,6 @@
 # antryu2b/_y
 
-⭐ 24 · TypeScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/antryu2b/_y) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/antryu2b/_y) · 个人维护 · 中文 README
 
 **可视化多 AI Agent 编排看板：30 个部门 Agent 独立分析后综合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "antryu2b/_y 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    line [23, 24, 23]
 ```
 
-2026-11-10 23 → 2026-12-09 24（+1）
+2026-11-11 23 → 2026-12-10 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yatsyk/awesome-byok-apps
 
-⭐ 49 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/yatsyk/awesome-byok-apps) · 个人维护
+⭐ 50 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/yatsyk/awesome-byok-apps) · 个人维护
 
 **BYOK（自带 API key）应用与 key 提供方策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yatsyk/awesome-byok-apps 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 44 --> 50
-    line [45, 46, 47, 48, 49, 48, 49, 49]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 44 --> 51
+    line [45, 46, 47, 48, 49, 48, 49, 50]
 ```
 
-2026-11-10 45 → 2026-12-09 49（+4）
+2026-11-11 45 → 2026-12-10 50（+5）
 
 
 ---

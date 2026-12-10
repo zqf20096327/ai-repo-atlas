@@ -1,6 +1,6 @@
 # MaximeRivest/sciencemadereadable
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/MaximeRivest/sciencemadereadable) · [官网](https://sciencemadereadable.com) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/MaximeRivest/sciencemadereadable) · [官网](https://sciencemadereadable.com) · 个人维护
 
 **用自训练小模型把论文改写成平实语言的网站与流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaximeRivest/sciencemadereadable 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-10-31", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-10-30 9 → 2026-12-09 10（+1）
+2026-10-31 9 → 2026-12-10 11（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # TouHouQing/alicization
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/TouHouQing/alicization) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/TouHouQing/alicization) · 个人维护 · 中文 README
 
 **本地优先的桌面数字生命体：带记忆、人格与可控执行的 AI 伴侣**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TouHouQing/alicization 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-10 18 → 2026-12-09 19（+1）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

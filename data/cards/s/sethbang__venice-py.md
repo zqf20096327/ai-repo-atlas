@@ -1,6 +1,6 @@
 # sethbang/venice-py
 
-⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sethbang/venice-py) · [官网](https://venice-docs.sbang.dev/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sethbang/venice-py) · [官网](https://venice-docs.sbang.dev/) · 个人维护
 
 **Venice.ai 非官方 async Python SDK：聊天/图像/视频/音频一站式接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sethbang/venice-py 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 12 --> 18
     line [13, 15, 16, 17, 17]
 ```
 
-2026-11-10 13 → 2026-12-09 17（+4）
+2026-11-11 13 → 2026-12-10 17（+4）
 
 
 ---

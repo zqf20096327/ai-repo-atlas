@@ -1,6 +1,6 @@
 # scheduler410/7dtd-undead-hud-mod
 
-⭐ 97 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/scheduler410/7dtd-undead-hud-mod) · [官网](https://pds.gemilangteknologi.com/r/7dtd-undead-hud-mod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **7 Days to Die 游戏的容器合成、HUD 与 XML 模组包（Win x64）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

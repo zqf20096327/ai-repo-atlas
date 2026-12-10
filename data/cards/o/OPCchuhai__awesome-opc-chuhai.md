@@ -1,6 +1,6 @@
 # OPCchuhai/awesome-opc-chuhai
 
-⭐ 22 · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/OPCchuhai/awesome-opc-chuhai) · [官网](https://opcchuhai.com) · 个人维护 · 中文 README
+⭐ 25 · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/OPCchuhai/awesome-opc-chuhai) · [官网](https://opcchuhai.com) · 个人维护 · 中文 README
 
 **华人一人公司/独立开发者的 AI 出海资源清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OPCchuhai/awesome-opc-chuhai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 3 --> 23
-    line [4, 20, 22]
+    title "OPCchuhai/awesome-opc-chuhai 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 27
+    line [4, 20, 22, 25]
 ```
 
-2026-11-26 4 → 2026-12-09 22（+18）
+2026-11-26 4 → 2026-12-10 25（+21）
 
 
 ---

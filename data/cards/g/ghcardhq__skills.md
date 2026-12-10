@@ -46,12 +46,12 @@ GitHubCard 发布的 Claude Code 插件市场包，内含 Skill（SKILL.md 指�
 ```mermaid
 xychart-beta
     title "ghcardhq/skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 3（+0）
 
 
 ---

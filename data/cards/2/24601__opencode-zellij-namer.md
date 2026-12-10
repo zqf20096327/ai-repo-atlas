@@ -1,6 +1,6 @@
 # 24601/opencode-zellij-namer
 
-⭐ 67 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/24601/opencode-zellij-namer) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/24601/opencode-zellij-namer) · 个人维护
 
 **给终端用户/开发者：按工作内容自动命名 Zellij 会话的 OpenCode 插件**
 
@@ -46,12 +46,12 @@ OpenCode 插件，监听 session.idle、file.edited、command.executed、todo.up
 ```mermaid
 xychart-beta
     title "24601/opencode-zellij-namer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
     y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    line [66, 67, 66]
 ```
 
-2026-11-10 66 → 2026-12-09 67（+1）
+2026-11-11 66 → 2026-12-10 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yeahhe365/Dual-AI-Chat
 
-⭐ 348 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Dual-AI-Chat) · [官网](https://c3d98006.dual-ai-chat-dvb.pages.dev/) · 个人维护 · 中文 README
+⭐ 346 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Dual-AI-Chat) · [官网](https://c3d98006.dual-ai-chat-dvb.pages.dev/) · 个人维护 · 中文 README
 
 **双 AI 角色辩论后综合作答的 React 聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yeahhe365/Dual-AI-Chat 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 347 --> 350
-    line [348, 349, 348, 348]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 345 --> 350
+    line [348, 349, 348, 346]
 ```
 
-2026-11-10 348 → 2026-12-09 348（+0）
+2026-11-11 348 → 2026-12-10 346（-2）
 
 
 ---

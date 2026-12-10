@@ -1,6 +1,6 @@
 # zoli333/Center-Loss
 
-⭐ 14 · Python · 推送 2026-12-07 · [GitHub](https://github.com/zoli333/Center-Loss) · 个人维护
+⭐ 14 · Python · 推送 2026-12-09 · [GitHub](https://github.com/zoli333/Center-Loss) · 个人维护
 
 **Center Loss 论文的 PyTorch 实现，供深度学习研究者使用**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "zoli333/Center-Loss 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-07", "2026-12-10"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-07 14 → 2026-12-09 14（+0）
+2026-12-07 14 → 2026-12-10 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0xyg3n/VirtualPerson
 
-⭐ 14 · Shell · AGPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/0xyg3n/VirtualPerson) · [官网](https://github.com/0xyg3n/VirtualPerson) · 个人维护
+⭐ 15 · Shell · AGPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/0xyg3n/VirtualPerson) · [官网](https://github.com/0xyg3n/VirtualPerson) · 个人维护
 
 **为 AI agent 提供经 Mullvad VPN 路由的 Chrome 运行环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xyg3n/VirtualPerson 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

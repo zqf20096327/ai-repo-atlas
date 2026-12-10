@@ -1,6 +1,6 @@
 # baihui-ai/agent-tech-diagram
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/baihui-ai/agent-tech-diagram) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/baihui-ai/agent-tech-diagram) · 组织维护 · 中文 README
 
 **为 AI Agent 提供确定性技术图表生成的 Skill 与 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "baihui-ai/agent-tech-diagram 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
+    title "baihui-ai/agent-tech-diagram 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-09 4（+1）
+2026-12-07 3 → 2026-12-10 4（+1）
 
 
 ---

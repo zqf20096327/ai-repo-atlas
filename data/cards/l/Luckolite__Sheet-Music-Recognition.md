@@ -1,6 +1,6 @@
 # Luckolite/Sheet-Music-Recognition
 
-⭐ 13 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
 
 **离线乐谱识别工具：将乐谱图像/PDF转为 MusicXML、MIDI 等格式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Luckolite/Sheet-Music-Recognition 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09"]
+    title "Luckolite/Sheet-Music-Recognition 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14, 13]
+    line [12, 13, 14, 13, 14]
 ```
 
-2026-12-03 12 → 2026-12-09 13（+1）
+2026-12-03 12 → 2026-12-10 14（+2）
 
 
 ---

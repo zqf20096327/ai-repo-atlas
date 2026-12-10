@@ -1,6 +1,6 @@
 # Wennington123/omni-token-optimizer
 
-⭐ 18 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
 
 **给 AI agent 用的本地 token 优化套件：hooks+行为 skill 降消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wennington123/omni-token-optimizer 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10"]
     y-axis "stars" 14 --> 19
     line [15, 17, 18, 18]
 ```
 
-2026-11-26 15 → 2026-12-09 18（+3）
+2026-11-26 15 → 2026-12-10 18（+3）
 
 
 ---

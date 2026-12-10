@@ -1,6 +1,6 @@
 # PerryLink/dsh-plugin-guide
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
+⭐ 75 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
 **DSH 插件质量指南层：解释检查什么并路由到检查工具**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）插件的指南层包：提供 ENTRY（可识别/安装
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-plugin-guide 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 65 --> 75
-    line [66, 67, 69, 70, 71, 72, 73, 74, 74]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 65 --> 76
+    line [66, 67, 69, 70, 71, 72, 73, 74, 75]
 ```
 
-2026-11-10 66 → 2026-12-09 74（+8）
+2026-11-11 66 → 2026-12-10 75（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # inssist/mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/inssist/mcp) · [官网](https://inssist.com/feature-guides/inssist-mcp-server-for-ai-agents) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/inssist/mcp) · [官网](https://inssist.com/feature-guides/inssist-mcp-server-for-ai-agents) · 组织维护
 
 **让 AI agent 操作本人 Instagram 会话的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "inssist/mcp 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-10"]
     y-axis "stars" 11 --> 16
-    line [14, 15, 13, 12, 13, 13]
+    line [14, 15, 13, 12, 13, 14]
 ```
 
-2026-11-10 14 → 2026-12-09 13（-1）
+2026-11-11 14 → 2026-12-10 14（+0）
 
 
 ---

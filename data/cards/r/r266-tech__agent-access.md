@@ -1,6 +1,6 @@
 # r266-tech/agent-access
 
-⭐ 13 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/r266-tech/agent-access) · 组织维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/r266-tech/agent-access) · 组织维护 · 中文 README
 
 **给中文 agent 的访问层：把网站/App/API 沉淀为 agent-native CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "r266-tech/agent-access 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [13, 12, 13, 14]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 14（+1）
 
 
 ---

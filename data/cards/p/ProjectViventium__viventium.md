@@ -41,6 +41,18 @@
 > L49: - the main `Viventium` agent plus built-in background agents
 > L52: - encrypted browser-entered API keys for OpenAI and Anthropic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProjectViventium/viventium 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-09 11 → 2026-12-10 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b6363bebb390` · [字段定义](../../DATASET.md)*

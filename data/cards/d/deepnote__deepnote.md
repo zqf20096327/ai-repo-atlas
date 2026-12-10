@@ -1,6 +1,6 @@
 # deepnote/deepnote
 
-⭐ 3,040 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/deepnote/deepnote) · [官网](https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main) · 组织维护
+⭐ 3,041 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/deepnote/deepnote) · [官网](https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main) · 组织维护
 
 **面向数据专业人员的 AI 时代开源数据笔记本，替代 Jupyter**
 
@@ -46,12 +46,12 @@ Deepnote 开源版提供 .deepnote 笔记本格式（YAML 代替 .ipynb JSON）�
 ```mermaid
 xychart-beta
     title "deepnote/deepnote 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 3032 --> 3041
-    line [3034, 3033, 3034, 3037, 3038, 3037, 3038, 3039, 3038, 3039, 3038, 3040]
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 3032 --> 3042
+    line [3033, 3034, 3037, 3038, 3037, 3038, 3039, 3038, 3039, 3038, 3040, 3041]
 ```
 
-2026-11-10 3,034 → 2026-12-09 3,040（+6）
+2026-11-11 3,033 → 2026-12-10 3,041（+8）
 
 
 ---

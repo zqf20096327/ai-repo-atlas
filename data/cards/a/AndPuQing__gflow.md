@@ -1,6 +1,6 @@
 # AndPuQing/gflow
 
-⭐ 108 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndPuQing/gflow) · [官网](https://runqd.com) · 个人维护 · 中文 README
+⭐ 109 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndPuQing/gflow) · [官网](https://runqd.com) · 个人维护 · 中文 README
 
 **单机 GPU 作业调度器：给共享工作站带来类 Slurm 工作流**
 
@@ -45,12 +45,12 @@ Rust 实现的轻量级单 Linux 机器作业调度器，面向共享 GPU 工作
 ```mermaid
 xychart-beta
     title "AndPuQing/gflow 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 104 --> 109
-    line [105, 106, 107, 108, 108]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 104 --> 110
+    line [105, 106, 107, 108, 109]
 ```
 
-2026-11-10 105 → 2026-12-09 108（+3）
+2026-11-11 105 → 2026-12-10 109（+4）
 
 
 ---

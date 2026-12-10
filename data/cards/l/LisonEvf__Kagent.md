@@ -1,6 +1,6 @@
 # LisonEvf/Kagent
 
-⭐ 3 · Python · 推送 2026-12-07 · [GitHub](https://github.com/LisonEvf/Kagent) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-09 · [GitHub](https://github.com/LisonEvf/Kagent) · 个人维护 · 中文 README
 
 **给 A 股短线交易者的可证伪决策工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LisonEvf/Kagent 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-06", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-09 3（+0）
+2026-12-06 3 → 2026-12-10 3（+0）
 
 
 ---

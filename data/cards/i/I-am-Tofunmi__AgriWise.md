@@ -1,6 +1,6 @@
 # I-am-Tofunmi/AgriWise
 
-⭐ 14 · CSS · 推送 2026-04-15 · [GitHub](https://github.com/I-am-Tofunmi/AgriWise) · [官网](https://agri-wise-dusky.vercel.app) · 个人维护
+⭐ 15 · CSS · 推送 2026-04-15 · [GitHub](https://github.com/I-am-Tofunmi/AgriWise) · [官网](https://agri-wise-dusky.vercel.app) · 个人维护
 
 **面向非洲小农户的智慧农业平台：AI 病害识别+天气市场数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "I-am-Tofunmi/AgriWise 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 14（+0）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # oripress/AlgoTune
 
-⭐ 121 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/oripress/AlgoTune) · [官网](https://AlgoTune.io) · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/oripress/AlgoTune) · [官网](https://AlgoTune.io) · 个人维护
 
 **NeurIPS 2025 基准：让 LLM 写出更快求解 154 个数理/CS 问题的代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oripress/AlgoTune 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 118 --> 122
-    line [119, 120, 121, 121]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 118 --> 123
+    line [119, 120, 121, 122]
 ```
 
-2026-11-10 119 → 2026-12-09 121（+2）
+2026-11-11 119 → 2026-12-10 122（+3）
 
 
 ---

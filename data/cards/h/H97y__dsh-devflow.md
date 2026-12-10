@@ -41,6 +41,18 @@
 > L125: playwright、git）。默认由「会话泵」执行：在任意会话里让模型循环调用 `devflow`
 > L183: （`next` / `report`）由会话泵调用以执行 implement / fix-code / verify / merge
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "H97y/dsh-devflow 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-09 10 → 2026-12-10 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1cc109df1143` · [字段定义](../../DATASET.md)*

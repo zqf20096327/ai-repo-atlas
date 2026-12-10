@@ -1,6 +1,6 @@
 # glauberxyz/modulato
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/glauberxyz/modulato) · [官网](https://modulato.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/glauberxyz/modulato) · [官网](https://modulato.dev) · 个人维护
 
 **面向网站制作的动效优先 React 框架，人和 LLM 皆可用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "glauberxyz/modulato 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-27", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-09 10（+0）
+2026-11-27 10 → 2026-12-10 10（+0）
 
 
 ---

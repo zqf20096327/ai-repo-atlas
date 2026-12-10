@@ -1,6 +1,6 @@
 # nekyialabs/resonant
 
-⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 个人维护
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
 
 **自托管的常驻 Web UI：在浏览器/手机上继续 Claude Code 会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nekyialabs/resonant 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-25", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 61 --> 68
-    line [62, 63, 64, 65, 66, 67]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 67, 67]
 ```
 
-2026-11-10 62 → 2026-12-09 67（+5）
+2026-11-11 63 → 2026-12-10 67（+4）
 
 
 ---

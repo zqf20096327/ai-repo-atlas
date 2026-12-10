@@ -1,6 +1,6 @@
 # Jenniferf591/dead-rails-auto-bond-script
 
-⭐ 97 · Lua · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Jenniferf591/dead-rails-auto-bond-script) · [官网](https://ozaldarya.com/r/dead-rails-auto-bond-script) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Roblox 游戏 Dead Rails 的 Luau 脚本/执行器下载页**
 
@@ -11,7 +11,7 @@ README 描述一个运行于 Roblox 游戏 Dead Rails 的 Luau 脚本包（v3.2.
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

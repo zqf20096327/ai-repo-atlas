@@ -46,13 +46,13 @@ FacePlugin 人脸识别 SDK 的产品入口仓库，覆盖人脸检测（边界�
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/Face-Recognition-SDK 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-09"]
+    title "Faceplugin-ltd/Face-Recognition-SDK 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-09", "2026-12-10"]
     y-axis "stars" 57 --> 61
-    line [58, 59, 60]
+    line [58, 59, 60, 60]
 ```
 
-2026-11-10 58 → 2026-12-09 60（+2）
+2026-11-11 58 → 2026-12-10 60（+2）
 
 
 ---

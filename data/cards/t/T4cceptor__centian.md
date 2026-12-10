@@ -1,6 +1,6 @@
 # T4cceptor/centian
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/T4cceptor/centian) · [官网](https://centian.ai) · 个人维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/T4cceptor/centian) · [官网](https://centian.ai) · 个人维护
 
 **面向生产 AI agent 的 MCP 控制平面：审计、防护与执行验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "T4cceptor/centian 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-10 16 → 2026-12-09 16（+0）
+2026-11-11 16 → 2026-12-10 17（+1）
 
 
 ---

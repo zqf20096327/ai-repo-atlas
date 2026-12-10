@@ -1,6 +1,6 @@
 # semlith/semlith
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/semlith/semlith) · [官网](https://semlith.com) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/semlith/semlith) · [官网](https://semlith.com) · 个人维护
 
 **为 AI agent 提供本地代码与文档搜索的 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "semlith/semlith 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-27", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-27", "2026-12-02", "2026-12-10"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-10 11 → 2026-12-09 14（+3）
+2026-11-11 11 → 2026-12-10 14（+3）
 
 
 ---

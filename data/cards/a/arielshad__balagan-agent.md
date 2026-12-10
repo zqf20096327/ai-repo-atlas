@@ -1,6 +1,6 @@
 # arielshad/balagan-agent
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/arielshad/balagan-agent) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/arielshad/balagan-agent) · 个人维护
 
 **对 AI agent 做混沌工程测试的可靠性框架**
 
@@ -46,12 +46,12 @@ Python 可靠性测试框架，通过受控故障注入压测 AI agent：注入�
 ```mermaid
 xychart-beta
     title "arielshad/balagan-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 12（+0）
 
 
 ---

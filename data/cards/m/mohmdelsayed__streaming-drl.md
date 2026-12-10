@@ -1,6 +1,6 @@
 # mohmdelsayed/streaming-drl
 
-⭐ 308 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/mohmdelsayed/streaming-drl) · 个人维护
+⭐ 311 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/mohmdelsayed/streaming-drl) · 个人维护
 
 **流式深度强化学习算法 Stream-X 的官方论文实现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohmdelsayed/streaming-drl 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 302 --> 309
-    line [303, 304, 305, 306, 308, 307, 308, 307, 308]
+    title "mohmdelsayed/streaming-drl 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 302 --> 312
+    line [303, 304, 305, 306, 308, 307, 308, 307, 308, 311]
 ```
 
-2026-11-10 303 → 2026-12-09 308（+5）
+2026-11-11 303 → 2026-12-10 311（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # SuperdeMan/cockpit-agent
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/SuperdeMan/cockpit-agent) · 个人维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/SuperdeMan/cockpit-agent) · 个人维护 · 中文 README
 
 **面向智能座舱的云边协同 Multi-Agent 语音助手系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SuperdeMan/cockpit-agent 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 26 --> 34
-    line [28, 27, 29, 30, 31, 32, 33]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 26 --> 35
+    line [27, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-10 28 → 2026-12-09 33（+5）
+2026-11-11 27 → 2026-12-10 34（+7）
 
 
 ---

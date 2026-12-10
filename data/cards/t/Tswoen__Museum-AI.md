@@ -1,6 +1,6 @@
 # Tswoen/Museum-AI
 
-⭐ 25 · Vue · 推送 2026-05-23 · [GitHub](https://github.com/Tswoen/Museum-AI) · 个人维护 · 中文 README
+⭐ 26 · Vue · 推送 2026-05-23 · [GitHub](https://github.com/Tswoen/Museum-AI) · 个人维护 · 中文 README
 
 **面向博物馆文物领域的多模态知识库与智能问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tswoen/Museum-AI 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 26（+1）
 
 
 ---

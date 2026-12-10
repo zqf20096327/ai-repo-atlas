@@ -1,6 +1,6 @@
 # Xquik-dev/hermes-tweet
 
-⭐ 42 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
 **给 Hermes Agent 接入 X (Twitter) 搜索、监控与自动化操作的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xquik-dev/hermes-tweet 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 36 --> 43
-    line [37, 38, 39, 40, 41, 42, 42]
+    title "Xquik-dev/hermes-tweet 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-20", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 37 --> 43
+    line [38, 39, 40, 41, 42, 42]
 ```
 
-2026-11-10 37 → 2026-12-09 42（+5）
+2026-11-11 38 → 2026-12-10 42（+4）
 
 
 ---

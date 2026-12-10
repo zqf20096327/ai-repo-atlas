@@ -1,6 +1,6 @@
 # Jabir-A-H/antigravity-move-chat-to-projects
 
-⭐ 12 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/Jabir-A-H/antigravity-move-chat-to-projects) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/Jabir-A-H/antigravity-move-chat-to-projects) · 个人维护
 
 **为 Google Antigravity 用户迁移/备份跨工作区对话的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Jabir-A-H/antigravity-move-chat-to-projects 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 13（+3）
 
 
 ---

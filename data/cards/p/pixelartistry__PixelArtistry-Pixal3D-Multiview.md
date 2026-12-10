@@ -1,6 +1,6 @@
 # pixelartistry/PixelArtistry-Pixal3D-Multiview
 
-⭐ 47 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
+⭐ 48 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
 
 **本地 ComfyUI 工作流：一句话生成四视图转三 part3D 网格**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelartistry/PixelArtistry-Pixal3D-Multiview 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 30 --> 48
-    line [31, 32, 33, 34, 35, 41, 45, 47]
+    title "pixelartistry/PixelArtistry-Pixal3D-Multiview 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 30 --> 49
+    line [31, 32, 33, 34, 35, 41, 45, 47, 48]
 ```
 
-2026-11-10 31 → 2026-12-09 47（+16）
+2026-11-11 31 → 2026-12-10 48（+17）
 
 
 ---

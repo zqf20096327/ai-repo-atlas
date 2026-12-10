@@ -1,6 +1,6 @@
 # kristofers322/LLMPeek
 
-⭐ 12 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/kristofers322/LLMPeek) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/kristofers322/LLMPeek) · 个人维护
 
 **本地 LLM 调用观测工具：在 localhost 面板实时查看全部请求**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kristofers322/LLMPeek 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-10 12 → 2026-12-09 12（+0）
+2026-11-11 12 → 2026-12-10 11（-1）
 
 
 ---

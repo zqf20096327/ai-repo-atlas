@@ -1,6 +1,6 @@
 # baryhuang/llm-in-mac
 
-⭐ 29 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/baryhuang/llm-in-mac) · 个人维护
+⭐ 30 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/baryhuang/llm-in-mac) · 个人维护
 
 **在 Apple Silicon Mac 上以纯 C/Metal 原生运行文本、语音、视频模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baryhuang/llm-in-mac 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-09"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-06", "2026-12-10"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-12-06 29 → 2026-12-09 29（+0）
+2026-12-06 29 → 2026-12-10 30（+1）
 
 
 ---

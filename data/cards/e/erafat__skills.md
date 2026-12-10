@@ -1,6 +1,6 @@
 # erafat/skills
 
-⭐ 17 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/erafat/skills) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/erafat/skills) · 个人维护 · 中文 README
 
 **供 Codex 与 Claude 复用的技能集合：文献引用、小红书卡片、CV 审查等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "erafat/skills 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 18（+1）
 
 
 ---

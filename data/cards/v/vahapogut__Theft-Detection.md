@@ -1,6 +1,6 @@
 # vahapogut/Theft-Detection
 
-⭐ 36 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/vahapogut/Theft-Detection) · [官网](https://theft-detection-dusky.vercel.app) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/vahapogut/Theft-Detection) · [官网](https://theft-detection-dusky.vercel.app) · 个人维护
 
 **面向零售的 AI 盗窃检测与安防事件审查系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vahapogut/Theft-Detection 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37]
 ```
 
-2026-11-10 34 → 2026-12-09 36（+2）
+2026-11-11 34 → 2026-12-10 37（+3）
 
 
 ---

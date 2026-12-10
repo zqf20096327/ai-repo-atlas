@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 205 --> 212
-    line [206, 207, 208, 209, 210, 211, 211]
+    title "Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 206 --> 212
+    line [207, 208, 209, 210, 211, 211]
 ```
 
-2026-11-10 206 → 2026-12-09 211（+5）
+2026-11-11 207 → 2026-12-10 211（+4）
 
 
 ---

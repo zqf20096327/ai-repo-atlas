@@ -1,6 +1,6 @@
 # sukamenev/booktrans
 
-⭐ 59 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
 
 **整本书翻译流水线 CLI： scout→翻译→编辑→校验一次完成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sukamenev/booktrans 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 57, 58, 59, 59]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 54 --> 61
+    line [55, 56, 57, 58, 59, 60]
 ```
 
-2026-11-10 55 → 2026-12-09 59（+4）
+2026-11-11 55 → 2026-12-10 60（+5）
 
 
 ---

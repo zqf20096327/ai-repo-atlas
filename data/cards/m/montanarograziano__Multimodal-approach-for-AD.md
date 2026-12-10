@@ -46,12 +46,12 @@ Scientific Reports 2024 论文的代码仓库：在 OASIS-3 的 3D 结构 MRI �
 ```mermaid
 xychart-beta
     title "montanarograziano/Multimodal-approach-for-AD 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 19 → 2026-12-10 19（+0）
 
 
 ---

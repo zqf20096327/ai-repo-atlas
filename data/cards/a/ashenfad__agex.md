@@ -1,6 +1,6 @@
 # ashenfad/agex
 
-⭐ 45 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ashenfad/agex) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ashenfad/agex) · 个人维护
 
 **在版本化工作区上运行的 Python agent 框架**
 
@@ -44,13 +44,13 @@ agex 是构建在 nontainer 工作区（文件系统、shell、沙箱 Python）�
 
 ```mermaid
 xychart-beta
-    title "ashenfad/agex 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    title "ashenfad/agex 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-11-10 44 → 2026-12-09 45（+1）
+2026-11-11 44 → 2026-12-10 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentcathq/webmcp-react
 
-⭐ 92 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/agentcathq/webmcp-react) · 组织维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agentcathq/webmcp-react) · 组织维护
 
 **把 React 应用功能暴露为 WebMCP 工具的 hooks 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentcathq/webmcp-react 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-10 92 → 2026-12-09 92（+0）
+2026-11-11 92 → 2026-12-10 92（+0）
 
 
 ---

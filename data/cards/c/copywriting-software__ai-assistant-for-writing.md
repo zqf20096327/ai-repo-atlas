@@ -1,6 +1,6 @@
 # copywriting-software/ai-assistant-for-writing
 
-⭐ 10 · Rust · 推送 2026-11-19 · [GitHub](https://github.com/copywriting-software/ai-assistant-for-writing) · [官网](https://copywriting-software.github.io/ai-assistant-for-writing/) · 个人维护
+⭐ 8 · Rust · 推送 2026-11-19 · [GitHub](https://github.com/copywriting-software/ai-assistant-for-writing) · [官网](https://copywriting-software.github.io/ai-assistant-for-writing/) · 个人维护
 
 **macOS 系统级 AI 写作助手：ghost text 补全、语法/布局修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "copywriting-software/ai-assistant-for-writing 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-10"]
     y-axis "stars" 2 --> 13
-    line [3, 7, 9, 11, 12, 11, 10, 10]
+    line [3, 7, 9, 11, 12, 11, 10, 8]
 ```
 
-2026-11-22 3 → 2026-12-09 10（+7）
+2026-11-22 3 → 2026-12-10 8（+5）
 
 
 ---

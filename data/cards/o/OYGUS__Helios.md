@@ -1,6 +1,6 @@
 # OYGUS/Helios
 
-⭐ 3 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/OYGUS/Helios) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/OYGUS/Helios) · 个人维护
 
 **把本地代码库与 AI 编码会话可视化为交互式知识图谱的桌面应用**
 
@@ -47,12 +47,12 @@ PySide6 桌面应用：扫描本地文件夹，基于真实 import 关系绘制�
 ```mermaid
 xychart-beta
     title "OYGUS/Helios 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-10"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-15 3 → 2026-12-09 3（+0）
+2026-11-15 3 → 2026-12-10 5（+2）
 
 
 ---

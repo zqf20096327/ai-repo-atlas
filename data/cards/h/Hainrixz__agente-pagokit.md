@@ -1,6 +1,6 @@
 # Hainrixz/agente-pagokit
 
-⭐ 72 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/agente-pagokit) · [官网](https://tododeia.com) · 个人维护
+⭐ 74 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/agente-pagokit) · [官网](https://tododeia.com) · 个人维护
 
 **为开发者挑选并生成支付集成的 Claude Code 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hainrixz/agente-pagokit 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 69 --> 73
-    line [70, 71, 72, 72]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 69 --> 75
+    line [70, 71, 72, 74]
 ```
 
-2026-11-10 70 → 2026-12-09 72（+2）
+2026-11-11 70 → 2026-12-10 74（+4）
 
 
 ---

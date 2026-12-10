@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "riverscn/intro-agentic-ai 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 128 --> 131
-    line [130, 129, 129]
+    title "riverscn/intro-agentic-ai 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 128 --> 130
+    line [129, 129]
 ```
 
-2026-11-10 130 → 2026-12-09 129（-1）
+2026-11-11 129 → 2026-12-10 129（+0）
 
 
 ---

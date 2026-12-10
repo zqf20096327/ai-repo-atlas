@@ -1,6 +1,6 @@
 # TWO-ICE/Awesome-NAS-Docker
 
-⭐ 4,458 · 推送 2026-12-03 · [GitHub](https://github.com/TWO-ICE/Awesome-NAS-Docker) · [官网](https://canvas.luoshu.wavesbig.cn) · 个人维护 · 中文 README
+⭐ 4,463 · 推送 2026-12-03 · [GitHub](https://github.com/TWO-ICE/Awesome-NAS-Docker) · [官网](https://canvas.luoshu.wavesbig.cn) · 个人维护 · 中文 README
 
 **NAS/Docker 自部署开源项目合集：506 个项目一键部署教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TWO-ICE/Awesome-NAS-Docker 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 4454 --> 4459
-    line [4455, 4458]
+    title "TWO-ICE/Awesome-NAS-Docker 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4454 --> 4464
+    line [4455, 4458, 4463]
 ```
 
-2026-12-04 4,455 → 2026-12-09 4,458（+3）
+2026-12-04 4,455 → 2026-12-10 4,463（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # Emily2040/gravitas
 
-⭐ 30 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Emily2040/gravitas) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Emily2040/gravitas) · 个人维护 · 中文 README
 
 **Google Antigravity 的免费插件：让 AI agent 核查答案依据并指出错误假设**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emily2040/gravitas 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-10 30 → 2026-12-09 30（+0）
+2026-11-11 30 → 2026-12-10 31（+1）
 
 
 ---

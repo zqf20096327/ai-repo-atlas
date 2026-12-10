@@ -1,6 +1,6 @@
 # gurudin/anycoding
 
-⭐ 19 · Java · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/gurudin/anycoding) · [官网](https://gurudin.github.io/anycoding/) · 个人维护 · 中文 README
+⭐ 20 · Java · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/gurudin/anycoding) · [官网](https://gurudin.github.io/anycoding/) · 个人维护 · 中文 README
 
 **用 Android 手机远程接管电脑上 AI 编程代理会话的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gurudin/anycoding 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    title "gurudin/anycoding 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-10 19 → 2026-12-09 19（+0）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

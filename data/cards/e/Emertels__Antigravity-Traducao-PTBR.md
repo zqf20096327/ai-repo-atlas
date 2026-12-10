@@ -1,6 +1,6 @@
 # Emertels/Antigravity-Traducao-PTBR
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Emertels/Antigravity-Traducao-PTBR) · [官网](https://www.youtube.com/watch?v=jZhrmjrK5p4) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Emertels/Antigravity-Traducao-PTBR) · [官网](https://www.youtube.com/watch?v=jZhrmjrK5p4) · 个人维护
 
 **巴西葡萄牙语用户：Google Antigravity Desktop 的本地化补丁包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Emertels/Antigravity-Traducao-PTBR 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
+    title "Emertels/Antigravity-Traducao-PTBR 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 8 --> 20
-    line [9, 10, 11, 12, 14, 15, 16, 17, 18, 19]
+    line [9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-10 9 → 2026-12-09 19（+10）
+2026-11-11 9 → 2026-12-10 19（+10）
 
 
 ---

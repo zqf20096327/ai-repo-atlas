@@ -1,6 +1,6 @@
 # Exception-H/dsh-speak-plain
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Exception-H/dsh-speak-plain) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Exception-H/dsh-speak-plain) · 个人维护 · 中文 README
 
 **DSH 插件：把你选模型的最终回答润色成大白话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Exception-H/dsh-speak-plain 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 11 --> 17
-    line [12, 14, 15, 16, 15]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16, 15, 16]
 ```
 
-2026-11-10 12 → 2026-12-09 15（+3）
+2026-11-11 14 → 2026-12-10 16（+2）
 
 
 ---

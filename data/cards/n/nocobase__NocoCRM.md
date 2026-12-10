@@ -1,6 +1,6 @@
 # nocobase/NocoCRM
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/nocobase/NocoCRM) · [官网](https://www.nocobase.com/solution-crm) · 组织维护 · 中文 README
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nocobase/NocoCRM) · [官网](https://www.nocobase.com/solution-crm) · 组织维护 · 中文 README
 
 **基于 NocoBase 的开源 B2B 销售 CRM，内置 6 个销售 Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nocobase/NocoCRM 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 10 --> 24
-    line [11, 12, 13, 14, 15, 16, 18, 19, 23]
+    title "nocobase/NocoCRM 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 10 --> 27
+    line [11, 12, 13, 14, 15, 16, 18, 19, 23, 26]
 ```
 
-2026-11-10 11 → 2026-12-09 23（+12）
+2026-11-11 11 → 2026-12-10 26（+15）
 
 
 ---

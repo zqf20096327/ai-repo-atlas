@@ -42,6 +42,18 @@
 > L13: When a coding agent tries to stop, Chalko runs authorized project checks and inspects configured evidence, such as 
 > L15: - **Runs inside the agent you already use.** Claude Code, Codex and Antigravity call Chalko through their Stop hook
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ardacankyaa/chalko 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ef1c6142de07` · [字段定义](../../DATASET.md)*

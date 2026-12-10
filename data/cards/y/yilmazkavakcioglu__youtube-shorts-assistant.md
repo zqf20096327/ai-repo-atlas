@@ -40,6 +40,18 @@
 > L5: A **YouTube Shorts team lead for Claude**: 4 Claude skills that run your Shorts channels from ideas and scripts to p
 > L13: |`shorts-script`|3 hook options, second-by-second scripts, titles, descriptions, Reels/TikTok versions.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yilmazkavakcioglu/youtube-shorts-assistant 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a506691985ce` · [字段定义](../../DATASET.md)*

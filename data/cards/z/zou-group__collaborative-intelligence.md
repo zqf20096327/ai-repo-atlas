@@ -1,6 +1,6 @@
 # zou-group/collaborative-intelligence
 
-⭐ 31 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zou-group/collaborative-intelligence) · [官网](https://zou-group.github.io/collaborative-intelligence/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zou-group/collaborative-intelligence) · [官网](https://zou-group.github.io/collaborative-intelligence/) · 组织维护
 
 **评测 AI agent 作为团队成员协作表现的 benchmark**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zou-group/collaborative-intelligence 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 24 --> 32
-    line [25, 26, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 24 --> 33
+    line [25, 26, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-10 25 → 2026-12-09 31（+6）
+2026-11-11 25 → 2026-12-10 32（+7）
 
 
 ---

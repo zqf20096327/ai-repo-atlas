@@ -1,6 +1,6 @@
 # scverse/anndata
 
-⭐ 790 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/scverse/anndata) · [官网](http://anndata.scverse.org) · 组织维护
+⭐ 791 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/scverse/anndata) · [官网](http://anndata.scverse.org) · 组织维护
 
 **单细胞组学带注释数据矩阵的 Python 存储与操作包**
 
@@ -46,12 +46,12 @@ Python 包，用于在内存和磁盘上处理带注释的数据矩阵，定位�
 ```mermaid
 xychart-beta
     title "scverse/anndata 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 784 --> 791
-    line [785, 786, 788, 787, 789, 790, 790]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 784 --> 792
+    line [785, 786, 788, 787, 789, 790, 791]
 ```
 
-2026-11-10 785 → 2026-12-09 790（+5）
+2026-11-11 785 → 2026-12-10 791（+6）
 
 
 ---

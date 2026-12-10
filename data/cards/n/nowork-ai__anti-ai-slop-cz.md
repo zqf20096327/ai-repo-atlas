@@ -1,6 +1,6 @@
 # nowork-ai/anti-ai-slop-cz
 
-⭐ 45 · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/nowork-ai/anti-ai-slop-cz) · 个人维护
+⭐ 46 · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/nowork-ai/anti-ai-slop-cz) · 个人维护
 
 **让 AI 用捷克语写出像人写的文本的规则包与 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nowork-ai/anti-ai-slop-cz 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 39 --> 46
-    line [40, 41, 42, 44, 45, 45]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 39 --> 47
+    line [40, 41, 42, 44, 45, 46]
 ```
 
-2026-11-10 40 → 2026-12-09 45（+5）
+2026-11-11 40 → 2026-12-10 46（+6）
 
 
 ---

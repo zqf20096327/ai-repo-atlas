@@ -1,6 +1,6 @@
 # msgi/nlp-journey
 
-⭐ 1,629 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/msgi/nlp-journey) · [官网](https://github.com/msgi/nlp-journey) · 个人维护
+⭐ 1,628 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/msgi/nlp-journey) · [官网](https://github.com/msgi/nlp-journey) · 个人维护
 
 **NLP 论文与学习资源清单：覆盖 12 类研究主题**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "msgi/nlp-journey 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-10"]
     y-axis "stars" 1627 --> 1631
-    line [1630, 1628, 1629, 1629]
+    line [1630, 1628, 1629, 1628]
 ```
 
-2026-11-10 1,630 → 2026-12-09 1,629（-1）
+2026-11-11 1,630 → 2026-12-10 1,628（-2）
 
 
 ---

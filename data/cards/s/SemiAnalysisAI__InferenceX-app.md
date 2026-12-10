@@ -1,6 +1,6 @@
 # SemiAnalysisAI/InferenceX-app
 
-⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/SemiAnalysisAI/InferenceX-app) · [官网](https://inferencex.com) · 组织维护 · 中文 README
+⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/SemiAnalysisAI/InferenceX-app) · [官网](https://inferencex.com) · 组织维护 · 中文 README
 
 **为 InferenceX 基准数据提供可视化的 Next.js 仪表板**
 
@@ -46,12 +46,12 @@ InferenceX™ 的配套仪表板，用于可视化 LLM 推理基准数据。Infe
 ```mermaid
 xychart-beta
     title "SemiAnalysisAI/InferenceX-app 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-18", "2026-12-04", "2026-12-10"]
     y-axis "stars" 49 --> 52
     line [51, 50, 51, 51]
 ```
 
-2026-11-10 51 → 2026-12-09 51（+0）
+2026-11-11 51 → 2026-12-10 51（+0）
 
 
 ---

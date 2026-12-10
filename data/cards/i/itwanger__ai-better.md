@@ -1,6 +1,6 @@
 # itwanger/ai-better
 
-⭐ 29 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/itwanger/ai-better) · [官网](https://javabetter.cn/ai/video/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/itwanger/ai-better) · [官网](https://javabetter.cn/ai/video/) · 个人维护 · 中文 README
 
 **面向求职者的 AI Agent 面试题库：369 题图文+视频讲解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itwanger/ai-better 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 18 --> 30
-    line [19, 20, 21, 23, 24, 26, 27, 29, 29]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 18 --> 31
+    line [19, 20, 21, 23, 24, 26, 27, 29, 30]
 ```
 
-2026-11-10 19 → 2026-12-09 29（+10）
+2026-11-11 19 → 2026-12-10 30（+11）
 
 
 ---

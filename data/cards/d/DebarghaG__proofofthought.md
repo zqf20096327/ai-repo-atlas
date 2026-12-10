@@ -1,6 +1,6 @@
 # DebarghaG/proofofthought
 
-⭐ 379 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/DebarghaG/proofofthought) · [官网](https://debarghag.github.io/proofofthought/) · 组织维护
+⭐ 380 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/DebarghaG/proofofthought) · [官网](https://debarghag.github.io/proofofthought/) · 组织维护
 
 **用 Z3 定理证明为 LLM 推理提供可验证输出的 Python 库**
 
@@ -46,12 +46,12 @@ Python 库，将 LLM 推理任务编码为 SMT 程序并交由 Z3 求解，输�
 ```mermaid
 xychart-beta
     title "DebarghaG/proofofthought 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 376 --> 380
-    line [377, 378, 379, 379]
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 376 --> 381
+    line [377, 378, 379, 380]
 ```
 
-2026-11-10 377 → 2026-12-09 379（+2）
+2026-11-11 377 → 2026-12-10 380（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kz-Aven/esp32-to-iphone
 
-⭐ 12 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Kz-Aven/esp32-to-iphone) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Kz-Aven/esp32-to-iphone) · 个人维护 · 中文 README
 
 **用 ESP32-S3 硬件让 AI Agent 通过 MCP 控制真实 iPhone**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kz-Aven/esp32-to-iphone 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 6 --> 13
-    line [7, 8, 9, 10, 11, 12]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 7 --> 14
+    line [8, 9, 10, 11, 12, 13]
 ```
 
-2026-11-10 7 → 2026-12-09 12（+5）
+2026-11-11 8 → 2026-12-10 13（+5）
 
 
 ---

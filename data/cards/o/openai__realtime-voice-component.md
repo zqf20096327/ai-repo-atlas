@@ -1,6 +1,6 @@
 # openai/realtime-voice-component
 
-⭐ 891 · TypeScript · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/openai/realtime-voice-component) · 组织维护
+⭐ 893 · TypeScript · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/openai/realtime-voice-component) · 组织维护
 
 **基于 OpenAI Realtime 的 React 语音控制 UI 组件，给浏览器应用加语音操作**
 
@@ -46,12 +46,12 @@ OpenAI 维护的 React/浏览器层组件，用于在应用中嵌入基于 Realt
 ```mermaid
 xychart-beta
     title "openai/realtime-voice-component 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 889 --> 893
-    line [892, 891, 890, 891, 891]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 889 --> 894
+    line [892, 891, 890, 891, 893]
 ```
 
-2026-11-10 892 → 2026-12-09 891（-1）
+2026-11-11 892 → 2026-12-10 893（+1）
 
 
 ---

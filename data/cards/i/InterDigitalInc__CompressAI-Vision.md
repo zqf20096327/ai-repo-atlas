@@ -1,6 +1,6 @@
 # InterDigitalInc/CompressAI-Vision
 
-⭐ 133 · Python · BSD-3-Clause-Clear · 推送 2026-11-17 · [GitHub](https://github.com/InterDigitalInc/CompressAI-Vision) · [官网](https://interdigitalinc.github.io/CompressAI-Vision/) · 组织维护
+⭐ 134 · Python · BSD-3-Clause-Clear · 推送 2026-11-17 · [GitHub](https://github.com/InterDigitalInc/CompressAI-Vision) · [官网](https://interdigitalinc.github.io/CompressAI-Vision/) · 组织维护
 
 **面向机器视觉任务的压缩评测框架：设计、测试与比较 VCM/FCM 管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InterDigitalInc/CompressAI-Vision 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 130 --> 134
-    line [131, 132, 133, 133]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 130 --> 135
+    line [131, 132, 133, 134]
 ```
 
-2026-11-10 131 → 2026-12-09 133（+2）
+2026-11-11 131 → 2026-12-10 134（+3）
 
 
 ---

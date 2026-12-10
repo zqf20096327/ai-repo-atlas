@@ -1,6 +1,6 @@
 # MoonshotAI/nano-kpu
 
-⭐ 145 · Verilog · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MoonshotAI/nano-kpu) · 组织维护 · 中文 README
+⭐ 146 · Verilog · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MoonshotAI/nano-kpu) · 组织维护 · 中文 README
 
 **由 Kimi-K3 设计的纳米级混合架构推理芯片 RTL 及仿真测试流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MoonshotAI/nano-kpu 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 143 --> 146
-    line [144, 145, 145]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 143 --> 147
+    line [144, 145, 146]
 ```
 
-2026-11-10 144 → 2026-12-09 145（+1）
+2026-11-11 144 → 2026-12-10 146（+2）
 
 
 ---

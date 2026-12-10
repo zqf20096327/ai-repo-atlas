@@ -1,6 +1,6 @@
 # strands-agents/extension-template
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/strands-agents/extension-template) · [官网](https://strandsagents.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/extension-template) · [官网](https://strandsagents.com) · 组织维护
 
 **为 Strands Agents 开发者生成扩展组件项目骨架的模板仓库**
 
@@ -45,12 +45,12 @@ Strands Agents 官方的扩展开发模板 monorepo，提供 Python 与 TypeScri
 ```mermaid
 xychart-beta
     title "strands-agents/extension-template 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-05", "2026-12-10"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 12（+2）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

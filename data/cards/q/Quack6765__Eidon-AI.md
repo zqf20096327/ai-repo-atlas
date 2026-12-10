@@ -1,6 +1,6 @@
 # Quack6765/Eidon-AI
 
-⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/Quack6765/Eidon-AI) · [官网](https://eidonai.app) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/Quack6765/Eidon-AI) · [官网](https://eidonai.app) · 个人维护 · 中文 README
 
 **自托管 BYOK 多 agent 协作与日常对话 AI 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Quack6765/Eidon-AI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-12-06", "2026-12-10"]
     y-axis "stars" 48 --> 52
-    line [49, 50, 51, 50, 50]
+    line [49, 50, 51, 50, 51]
 ```
 
-2026-11-10 49 → 2026-12-09 50（+1）
+2026-11-11 49 → 2026-12-10 51（+2）
 
 
 ---

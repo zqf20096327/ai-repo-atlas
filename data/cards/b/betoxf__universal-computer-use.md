@@ -45,12 +45,12 @@ UCU 是一个 MCP 服务器，供 Claude Code、opencode 及其他 MCP 客户端
 ```mermaid
 xychart-beta
     title "betoxf/universal-computer-use 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-09"]
+    x-axis ["2026-11-21", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-21 3 → 2026-12-09 3（+0）
+2026-11-21 3 → 2026-12-10 3（+0）
 
 
 ---

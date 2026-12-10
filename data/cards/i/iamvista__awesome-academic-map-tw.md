@@ -1,6 +1,6 @@
 # iamvista/awesome-academic-map-tw
 
-⭐ 93 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
+⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
 
 **给台湾研究生的十站 AI 辅助研究资源地图**
 
@@ -41,6 +41,18 @@
 > L9: 給臺灣研究生、博士後與大學教師的開源資源地圖：照研究實際推進的順序，一站一站整理**該讀什麼、能用什麼工具、AI 的界線在哪裡**。
 > L54: 每一站的結構都一樣：**這一站解決什麼 → 你可能正卡在這裡 → 先讀（免費）→ 用得上的工具 → AI 紅線 → 動手試一次 → 自我檢查**。部分站末附作者自製的延伸手冊，不買也能走完。
 > L71: - 🧰 **學術研究工具總表**：依研究流程分成八類的工具清單（這是工具分類，和上面的十站路線不同），每項寫明做什麼、什麼時候用與價格。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iamvista/awesome-academic-map-tw 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 92 --> 110
+    line [93, 109]
+```
+
+2026-12-09 93 → 2026-12-10 109（+16）
 
 
 ---

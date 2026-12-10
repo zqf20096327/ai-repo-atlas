@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_NVIDIA_Nemotron_3.5_Bolt
 
-⭐ 4 · Python · 推送 2026-10-24 · [GitHub](https://github.com/47thtechcorner/RayCodes_NVIDIA_Nemotron_3.5_Bolt) · [官网](https://youtu.be/nFHkXVVup5Y) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **4GB 显存本地运行的桌面 AI Agent 流水线（NVIDIA Nemotron 3.5 Bolt）**
 

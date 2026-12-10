@@ -1,6 +1,6 @@
 # lingfish/ollama-deb
 
-⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lingfish/ollama-deb) · 个人维护
+⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lingfish/ollama-deb) · 个人维护
 
 **为 ollama 构建 Debian 软件包的 APT 仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lingfish/ollama-deb 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 22（+0）
 
 
 ---

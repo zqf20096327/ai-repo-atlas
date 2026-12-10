@@ -1,6 +1,6 @@
 # lucialuka/OpenAssembler
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
 
 **面向 ML 仓库的 GPU 编译器：生成 NVIDIA SASS 与 cubin**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucialuka/OpenAssembler 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-04", "2026-12-10"]
     y-axis "stars" 220 --> 235
     line [221, 233, 234, 234]
 ```
 
-2026-11-14 221 → 2026-12-09 234（+13）
+2026-11-14 221 → 2026-12-10 234（+13）
 
 
 ---

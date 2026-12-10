@@ -1,6 +1,6 @@
 # sacriphanius/Zhilly
 
-⭐ 72 · C++ · MIT · 推送 2026-07-19 · [GitHub](https://github.com/sacriphanius/Zhilly) · 个人维护 · 中文 README
+⭐ 73 · C++ · MIT · 推送 2026-07-19 · [GitHub](https://github.com/sacriphanius/Zhilly) · 个人维护 · 中文 README
 
 **基于小智框架的 ESP32 语音渗透测试硬件固件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sacriphanius/Zhilly 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
-    y-axis "stars" 70 --> 73
-    line [71, 72]
+    title "sacriphanius/Zhilly 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 70 --> 74
+    line [71, 72, 73]
 ```
 
-2026-12-04 71 → 2026-12-09 72（+1）
+2026-12-04 71 → 2026-12-10 73（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # SomeoneUnlicensed/anal
 
-⭐ 15 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/SomeoneUnlicensed/anal) · [官网](https://pkg.go.dev/github.com/SomeoneUnlicensed/anal) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 agent 数据流的省 token 序列化格式与 Go 库**
 
@@ -11,7 +11,7 @@ ANAL 是一种紧凑的序列化格式，用于 agent 与模型之间传输的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

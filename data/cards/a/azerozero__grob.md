@@ -1,6 +1,6 @@
 # azerozero/grob
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/azerozero/grob) · 组织维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/azerozero/grob) · 组织维护
 
 **面向编码代理的 LLM 代理网关：DLP 脱敏、多供应商故障转移与合规审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "azerozero/grob 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-10 25 → 2026-12-09 25（+0）
+2026-11-11 25 → 2026-12-10 25（+0）
 
 
 ---

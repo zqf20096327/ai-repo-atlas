@@ -1,6 +1,6 @@
 # Devinterview-io/recommendation-systems-interview-questions
 
-⭐ 70 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/recommendation-systems-interview-questions) · 组织维护
+⭐ 71 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/recommendation-systems-interview-questions) · 组织维护
 
 **推荐系统面试题与答案合集（50 题），面向机器学习求职者**
 
@@ -45,12 +45,12 @@ Devinterview.io 维护的推荐系统面试准备资料库：以问答形式覆�
 ```mermaid
 xychart-beta
     title "Devinterview-io/recommendation-systems-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-30", "2026-12-10"]
     y-axis "stars" 69 --> 72
-    line [70, 71, 70, 70]
+    line [70, 71, 70, 71]
 ```
 
-2026-11-10 70 → 2026-12-09 70（+0）
+2026-11-11 70 → 2026-12-10 71（+1）
 
 
 ---

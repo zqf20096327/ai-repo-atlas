@@ -1,6 +1,6 @@
 # aqiu817/magpie-amd-cloud
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/aqiu817/magpie-amd-cloud) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/aqiu817/magpie-amd-cloud) · 个人维护 · 中文 README
 
 **把 AMD 两个免费模型 API 站点接入 magpie 的零依赖供应商插件**
 
@@ -45,13 +45,13 @@ OpenCode v1 形式的 magpie 供应商插件，接入 AMD Radeon Cloud（develop
 
 ```mermaid
 xychart-beta
-    title "aqiu817/magpie-amd-cloud 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "aqiu817/magpie-amd-cloud 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-10 3 → 2026-12-09 4（+1）
+2026-11-11 4 → 2026-12-10 5（+1）
 
 
 ---

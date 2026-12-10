@@ -1,6 +1,6 @@
 # Membrizard/ml_conformer_generator
 
-⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Membrizard/ml_conformer_generator) · 组织维护
+⭐ 65 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Membrizard/ml_conformer_generator) · 组织维护
 
 **给药物/化学研究者：按目标形状生成3D分子构象的扩散模型工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Membrizard/ml_conformer_generator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-11-10 64 → 2026-12-09 64（+0）
+2026-11-11 64 → 2026-12-10 65（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheAlejo160/orchestra
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/TheAlejo160/orchestra) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TheAlejo160/orchestra) · 个人维护
 
 **Claude Code 插件：多 CLI agent 任务分派与协调**
 
@@ -46,12 +46,12 @@ orchestra 是 Claude Code 的插件（mod），按任务类型、难度、上下
 ```mermaid
 xychart-beta
     title "TheAlejo160/orchestra 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 6 --> 13
-    line [7, 8, 10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 6 --> 14
+    line [7, 8, 10, 11, 12, 13]
 ```
 
-2026-11-10 7 → 2026-12-09 12（+5）
+2026-11-11 7 → 2026-12-10 13（+6）
 
 
 ---

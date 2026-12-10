@@ -1,6 +1,6 @@
 # 0xlau/openbroca
 
-⭐ 10 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/0xlau/openbroca) · [官网](https://openbroca.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/0xlau/openbroca) · [官网](https://openbroca.com) · 个人维护
 
 **跨平台桌面语音输入工具：对任意应用语音听写并转写改写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xlau/openbroca 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 11（+1）
 
 
 ---

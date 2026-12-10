@@ -1,6 +1,6 @@
 # fitguyfitguy/Chompass
 
-⭐ 17 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/fitguyfitguy/Chompass) · [官网](https://chompass.app/) · 个人维护
+⭐ 18 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/fitguyfitguy/Chompass) · [官网](https://chompass.app/) · 个人维护
 
 **带 AI 食物识别的私有热量追踪应用（PWA/Android）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fitguyfitguy/Chompass 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    title "fitguyfitguy/Chompass 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-23", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-10 14 → 2026-12-09 17（+3）
+2026-11-11 14 → 2026-12-10 18（+4）
 
 
 ---

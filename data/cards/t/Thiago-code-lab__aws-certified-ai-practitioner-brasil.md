@@ -1,6 +1,6 @@
 # Thiago-code-lab/aws-certified-ai-practitioner-brasil
 
-⭐ 467 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Thiago-code-lab/aws-certified-ai-practitioner-brasil) · [官网](https://www.cloudstudy.com.br/) · 个人维护
+⭐ 468 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Thiago-code-lab/aws-certified-ai-practitioner-brasil) · [官网](https://www.cloudstudy.com.br/) · 个人维护
 
 **备考 AWS AI Practitioner (AIF-C01) 的葡语开源学习资源库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Thiago-code-lab/aws-certified-ai-practitioner-brasil 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 461 --> 468
-    line [464, 462, 463, 464, 465, 466, 467, 467]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 461 --> 469
+    line [464, 462, 463, 464, 465, 466, 467, 468]
 ```
 
-2026-11-10 464 → 2026-12-09 467（+3）
+2026-11-11 464 → 2026-12-10 468（+4）
 
 
 ---

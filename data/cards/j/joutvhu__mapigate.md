@@ -1,6 +1,6 @@
 # joutvhu/mapigate
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
 
 **面向 AI 编程助手的本地模型网关与 Token 优化器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "joutvhu/mapigate 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-09"]
+    title "joutvhu/mapigate 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 9
-    line [4, 5, 8]
+    line [4, 5, 8, 8]
 ```
 
-2026-11-29 4 → 2026-12-09 8（+4）
+2026-11-29 4 → 2026-12-10 8（+4）
 
 
 ---

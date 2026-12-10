@@ -1,6 +1,6 @@
 # Mahdi-Ai-Agent/synapse-os
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Mahdi-Ai-Agent/synapse-os) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Mahdi-Ai-Agent/synapse-os) · 个人维护
 
 **本地 Markdown 知识库：AI 代你整理、链接并规划笔记**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mahdi-Ai-Agent/synapse-os 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    title "Mahdi-Ai-Agent/synapse-os 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-10 9 → 2026-12-09 11（+2）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vincentqyw/image-matching-webui
 
-⭐ 1,317 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Vincentqyw/image-matching-webui) · [官网](https://huggingface.co/spaces/Realcat/image-matching-webui) · 个人维护
+⭐ 1,319 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Vincentqyw/image-matching-webui) · [官网](https://huggingface.co/spaces/Realcat/image-matching-webui) · 个人维护
 
 **给研究者的多算法图像关键点匹配 WebUI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vincentqyw/image-matching-webui 星数(近 12 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 1311 --> 1318
-    line [1313, 1312, 1314, 1313, 1312, 1313, 1314, 1315, 1316, 1317, 1316, 1317]
+    title "Vincentqyw/image-matching-webui 星数(近 13 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 1311 --> 1320
+    line [1313, 1312, 1314, 1313, 1312, 1313, 1314, 1315, 1316, 1317, 1316, 1317, 1319]
 ```
 
-2026-11-10 1,313 → 2026-12-09 1,317（+4）
+2026-11-11 1,313 → 2026-12-10 1,319（+6）
 
 
 ---

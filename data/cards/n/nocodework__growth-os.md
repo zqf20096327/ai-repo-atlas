@@ -1,6 +1,6 @@
 # nocodework/growth-os
 
-⭐ 10 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/nocodework/growth-os) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/nocodework/growth-os) · 组织维护
 
 **开源增长审计系统：让 AI agent 基于真实数据做增长审计与营销任务**
 
@@ -46,12 +46,12 @@ NoCodeWork 出的增长操作系统：将业务 URL 的定位（USP/UVP/ICP）�
 ```mermaid
 xychart-beta
     title "nocodework/growth-os 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-09"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-16", "2026-12-10"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-09 10（+0）
+2026-11-16 10 → 2026-12-10 11（+1）
 
 
 ---

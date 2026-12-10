@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mawady/awesome-computer-vision-resources 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 177 --> 182
-    line [178, 179, 180, 181, 181]
+    title "mawady/awesome-computer-vision-resources 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 178 --> 182
+    line [179, 180, 181, 181]
 ```
 
-2026-11-10 178 → 2026-12-09 181（+3）
+2026-11-11 179 → 2026-12-10 181（+2）
 
 
 ---

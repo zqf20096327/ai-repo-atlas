@@ -1,6 +1,6 @@
 # 350624/TwinFile
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/350624/TwinFile) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Windows 用户的双栏文件管理器与 Android 工具箱**
 
@@ -11,7 +11,7 @@ C++20/Qt6 编写的 Windows 双栏文件管理器，功能覆盖本地/手机/ZI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

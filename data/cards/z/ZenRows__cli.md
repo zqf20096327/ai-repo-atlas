@@ -1,6 +1,6 @@
 # ZenRows/cli
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ZenRows/cli) · [官网](https://docs.zenrows.com/cli/introduction) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ZenRows/cli) · [官网](https://docs.zenrows.com/cli/introduction) · 组织维护
 
 **让 AI agent 经 Zenrows 云可靠抓取受保护网页的 CLI/MCP 工具**
 
@@ -46,12 +46,12 @@ ZenRows 官方开源的命令行工具：将 Fetch、Extract、Batch、Crawl、B
 ```mermaid
 xychart-beta
     title "ZenRows/cli 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-10"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-10 16 → 2026-12-09 19（+3）
+2026-11-11 16 → 2026-12-10 19（+3）
 
 
 ---

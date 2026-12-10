@@ -1,6 +1,6 @@
 # voyager67/kinoquence
 
-⭐ 5 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/voyager67/kinoquence) · [官网](https://voyager67.github.io/kinoquence/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/voyager67/kinoquence) · [官网](https://voyager67.github.io/kinoquence/) · 个人维护
 
 **面向创作者的本地优先 AI 动画短片制作工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voyager67/kinoquence 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-27", "2026-11-28", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-18", "2026-11-27", "2026-11-28", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-18 3 → 2026-12-09 5（+2）
+2026-11-18 3 → 2026-12-10 7（+4）
 
 
 ---

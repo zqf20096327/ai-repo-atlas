@@ -45,12 +45,12 @@ Google DeepMind 发布的 CALM（Composition to Augment Language Models）框架
 ```mermaid
 xychart-beta
     title "google-deepmind/calm 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-10 62 → 2026-12-09 62（+0）
+2026-11-11 62 → 2026-12-10 62（+0）
 
 
 ---

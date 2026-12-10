@@ -1,6 +1,6 @@
 # Hokken/mod-llm-chatter
 
-⭐ 99 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Hokken/mod-llm-chatter) · 个人维护
+⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Hokken/mod-llm-chatter) · 个人维护
 
 **给 AzerothCore 服务器机器人生成角色扮演对话的 LLM 模块**
 
@@ -46,12 +46,12 @@ AzerothCore（WotLK 3.3.5a）的 C++ 模块，为 mod-playerbots 机器人提供
 ```mermaid
 xychart-beta
     title "Hokken/mod-llm-chatter 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 96 --> 100
-    line [97, 98, 99, 97, 98, 99, 99]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 96 --> 102
+    line [97, 98, 99, 97, 98, 99, 101]
 ```
 
-2026-11-10 97 → 2026-12-09 99（+2）
+2026-11-11 97 → 2026-12-10 101（+4）
 
 
 ---

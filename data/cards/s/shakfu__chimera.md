@@ -1,6 +1,6 @@
 # shakfu/chimera
 
-⭐ 15 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/shakfu/chimera) · 个人维护
+⭐ 15 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shakfu/chimera) · 个人维护
 
 **单二进制本地推理多工具：集成 llama/whisper/sd.cpp 三引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shakfu/chimera 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-10 14 → 2026-12-09 15（+1）
+2026-11-11 14 → 2026-12-10 15（+1）
 
 
 ---

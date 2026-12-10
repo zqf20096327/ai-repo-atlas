@@ -1,6 +1,6 @@
 # AgentBull/open-ankole
 
-⭐ 233 · Elixir · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
+⭐ 234 · Elixir · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
 
 **自托管企业 Agent Harness：在 Slack/Teams/飞书等渠道运行持久化 AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgentBull/open-ankole 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09"]
-    y-axis "stars" 213 --> 234
-    line [214, 219, 222, 223, 224, 229, 230, 231, 232, 233, 233]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-10"]
+    y-axis "stars" 212 --> 236
+    line [214, 219, 222, 223, 224, 229, 230, 231, 232, 233, 234]
 ```
 
-2026-11-19 214 → 2026-12-09 233（+19）
+2026-11-19 214 → 2026-12-10 234（+20）
 
 
 ---

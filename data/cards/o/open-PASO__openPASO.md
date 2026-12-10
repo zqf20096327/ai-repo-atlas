@@ -1,6 +1,6 @@
 # open-PASO/openPASO
 
-⭐ 33 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
 
 **MCP 服务器：让 AI 模型调用并运行 9 个有限元/多物理求解器**
 
@@ -45,12 +45,12 @@ open Platform for Agentic Simulation and Optimization：一个 MCP server，把 
 ```mermaid
 xychart-beta
     title "open-PASO/openPASO 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10"]
     y-axis "stars" 28 --> 34
     line [29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-10 29 → 2026-12-09 33（+4）
+2026-11-11 29 → 2026-12-10 33（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # alibaba/open-agent-auth
 
-⭐ 93 · Java · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/alibaba/open-agent-auth) · [官网](https://alibaba.github.io/open-agent-auth/) · 组织维护 · 中文 README
+⭐ 94 · Java · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/alibaba/open-agent-auth) · [官网](https://alibaba.github.io/open-agent-auth/) · 组织维护 · 中文 README
 
 **企业级 AI Agent 操作授权框架，实现身份绑定与细粒度鉴权**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/open-agent-auth 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 88 --> 94
-    line [89, 90, 91, 92, 93, 93]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 88 --> 95
+    line [89, 90, 91, 92, 93, 94]
 ```
 
-2026-11-10 89 → 2026-12-09 93（+4）
+2026-11-11 89 → 2026-12-10 94（+5）
 
 
 ---

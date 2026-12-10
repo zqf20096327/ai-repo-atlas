@@ -1,6 +1,6 @@
 # Tangruwo/RuwoScan
 
-⭐ 42 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Tangruwo/RuwoScan) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Tangruwo/RuwoScan) · 个人维护 · 中文 README
 
 **多智能体自动化 AI 漏洞扫描工具：自然语言驱动完整渗透测试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tangruwo/RuwoScan 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 34 --> 43
-    line [35, 36, 39, 40, 41, 42, 42]
+    title "Tangruwo/RuwoScan 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 35 --> 44
+    line [36, 39, 40, 41, 42, 43]
 ```
 
-2026-11-10 35 → 2026-12-09 42（+7）
+2026-11-11 36 → 2026-12-10 43（+7）
 
 
 ---

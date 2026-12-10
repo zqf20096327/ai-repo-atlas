@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mattral/ML-AI-Algorithms-from-scratch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-28", "2026-12-09"]
+    title "Mattral/ML-AI-Algorithms-from-scratch 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
     y-axis "stars" 39 --> 43
-    line [40, 42, 40, 40]
+    line [42, 40, 40]
 ```
 
-2026-11-10 40 → 2026-12-09 40（+0）
+2026-11-11 42 → 2026-12-10 40（-2）
 
 
 ---

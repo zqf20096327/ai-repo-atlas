@@ -1,6 +1,6 @@
 # gitkalenyuk/yt-cartell-studio-source
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-10-12 · [GitHub](https://github.com/gitkalenyuk/yt-cartell-studio-source) · [官网](https://gitkalenyuk.github.io/yt-cartell-studio/) · 个人维护
 
 **开源桌面 AI 视频工作室：故事到成片一条龙**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gitkalenyuk/yt-cartell-studio-source 星数(近 6 点)"
-    x-axis ["2026-10-25", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 7, 8, 9, 9]
+    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-10"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 7, 8, 9, 10]
 ```
 
-2026-10-25 7 → 2026-11-27 9（+2）
+2026-10-26 7 → 2026-12-10 10（+3）
 
 
 ---

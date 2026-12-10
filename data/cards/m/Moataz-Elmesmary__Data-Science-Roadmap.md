@@ -1,6 +1,6 @@
 # Moataz-Elmesmary/Data-Science-Roadmap
 
-⭐ 4,440 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Moataz-Elmesmary/Data-Science-Roadmap) · [官网](https://www.linkedin.com/posts/moatazelmesmary_github-moataz-elmesmarydata-science-roadmap-activity-6974293994960769024-yCdi?utm_source=share&utm_medium=member_desktop) · 个人维护
+⭐ 4,443 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Moataz-Elmesmary/Data-Science-Roadmap) · [官网](https://www.linkedin.com/posts/moatazelmesmary_github-moataz-elmesmarydata-science-roadmap-activity-6974293994960769024-yCdi?utm_source=share&utm_medium=member_desktop) · 个人维护
 
 **数据科学自学路线图：分阶段整理免费学习资源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moataz-Elmesmary/Data-Science-Roadmap 星数(近 18 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 4399 --> 4443
-    line [4404, 4402, 4415, 4417, 4420, 4422, 4423, 4422, 4425, 4426, 4428, 4429, 4430, 4429, 4432, 4435, 4436, 4440]
+    title "Moataz-Elmesmary/Data-Science-Roadmap 星数(近 19 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4398 --> 4447
+    line [4404, 4402, 4415, 4417, 4420, 4422, 4423, 4422, 4425, 4426, 4428, 4429, 4430, 4429, 4432, 4435, 4436, 4440, 4443]
 ```
 
-2026-10-31 4,404 → 2026-12-09 4,440（+36）
+2026-11-01 4,404 → 2026-12-10 4,443（+39）
 
 
 ---

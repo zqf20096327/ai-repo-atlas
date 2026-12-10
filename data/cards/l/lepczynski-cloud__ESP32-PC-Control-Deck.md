@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lepczynski-cloud/ESP32-PC-Control-Deck 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 39 --> 45
-    line [40, 42, 43, 44, 44]
+    title "lepczynski-cloud/ESP32-PC-Control-Deck 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44, 44]
 ```
 
-2026-11-10 40 → 2026-12-09 44（+4）
+2026-11-11 42 → 2026-12-10 44（+2）
 
 
 ---

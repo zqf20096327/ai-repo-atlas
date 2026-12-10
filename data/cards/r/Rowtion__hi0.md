@@ -1,6 +1,6 @@
 # Rowtion/hi0
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Rowtion/hi0) · [官网](https://hi0.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 MCP agent 提供隔离 Linux 桌面沙箱并按窗口流式呈现**
 
@@ -11,7 +11,7 @@ Hi0 在本地 micro-VM 中运行一个隔离的 Linux 桌面，供 Claude Code�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

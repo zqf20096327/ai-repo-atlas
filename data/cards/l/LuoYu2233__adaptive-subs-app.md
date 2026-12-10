@@ -1,6 +1,6 @@
 # LuoYu2233/adaptive-subs-app
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/LuoYu2233/adaptive-subs-app) · [官网](https://luoyu2233.github.io/adaptive-subs/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/LuoYu2233/adaptive-subs-app) · [官网](https://luoyu2233.github.io/adaptive-subs/) · 个人维护 · 中文 README
 
 **英语视频学习工具：只给不认识的词标中文注释**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LuoYu2233/adaptive-subs-app 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-09"]
+    x-axis ["2026-11-26", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-09 3（+0）
+2026-11-26 3 → 2026-12-10 3（+0）
 
 
 ---

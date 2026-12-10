@@ -1,6 +1,6 @@
 # dorokuma/wechatbridge
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
 
 **把个人微信消息桥接到终端编码 agent，回复与文件双向回传**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dorokuma/wechatbridge 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-10"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-12-03 11 → 2026-12-09 10（-1）
+2026-12-03 11 → 2026-12-10 10（-1）
 
 
 ---

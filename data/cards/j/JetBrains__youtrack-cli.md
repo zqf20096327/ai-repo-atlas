@@ -1,6 +1,6 @@
 # JetBrains/youtrack-cli
 
-⭐ 19 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/JetBrains/youtrack-cli) · 组织维护
+⭐ 20 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/JetBrains/youtrack-cli) · 组织维护
 
 **YouTrack 官方命令行客户端，供终端用户与 AI agent 驱动项目管理**
 
@@ -46,12 +46,12 @@ JetBrains 官方维护的 YouTrack 命令行客户端，用 Go 编写，覆盖 i
 ```mermaid
 xychart-beta
     title "JetBrains/youtrack-cli 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 10 --> 20
-    line [11, 12, 14, 15, 16, 17, 19, 19]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-10"]
+    y-axis "stars" 10 --> 21
+    line [11, 12, 14, 15, 16, 17, 19, 20]
 ```
 
-2026-11-11 11 → 2026-12-09 19（+8）
+2026-11-11 11 → 2026-12-10 20（+9）
 
 
 ---

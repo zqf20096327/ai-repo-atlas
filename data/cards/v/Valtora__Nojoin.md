@@ -1,6 +1,6 @@
 # Valtora/Nojoin
 
-⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
+⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
 
 **自托管会议记录服务：浏览器录制、本地转录、无机器人入会**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Valtora/Nojoin 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-10"]
     y-axis "stars" 85 --> 91
     line [86, 87, 89, 90, 90]
 ```
 
-2026-11-10 86 → 2026-12-09 90（+4）
+2026-11-11 86 → 2026-12-10 90（+4）
 
 
 ---

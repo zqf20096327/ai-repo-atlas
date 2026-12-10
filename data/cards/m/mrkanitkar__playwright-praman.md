@@ -1,6 +1,6 @@
 # mrkanitkar/playwright-praman
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mrkanitkar/playwright-praman) · [官网](http://praman.dev/) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mrkanitkar/playwright-praman) · [官网](http://praman.dev/) · 个人维护
 
 **面向 SAP 测试工程师的 UI5 Playwright 测试自动化插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mrkanitkar/playwright-praman 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-09 10（+0）
+2026-11-11 10 → 2026-12-10 10（+0）
 
 
 ---

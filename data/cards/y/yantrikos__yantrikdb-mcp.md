@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb-mcp
 
-⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 组织维护
 
 **给 AI agent 的持久认知记忆 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yantrikos/yantrikdb-mcp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-10 24 → 2026-12-09 25（+1）
+2026-11-11 24 → 2026-12-10 25（+1）
 
 
 ---

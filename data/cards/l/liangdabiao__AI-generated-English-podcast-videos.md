@@ -1,6 +1,6 @@
 # liangdabiao/AI-generated-English-podcast-videos
 
-⭐ 190 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/liangdabiao/AI-generated-English-podcast-videos) · [官网](https://skillhub.cn/skills/user_8bb4b4f5/story-handdrawn-remotion) · 个人维护 · 中文 README
+⭐ 192 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/liangdabiao/AI-generated-English-podcast-videos) · [官网](https://skillhub.cn/skills/user_8bb4b4f5/story-handdrawn-remotion) · 个人维护 · 中文 README
 
 **把文章一键生成英语双人播客教学短视频的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liangdabiao/AI-generated-English-podcast-videos 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-21", "2026-12-09"]
-    y-axis "stars" 187 --> 191
-    line [188, 189, 190, 190]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-21", "2026-12-10"]
+    y-axis "stars" 187 --> 193
+    line [188, 189, 190, 192]
 ```
 
-2026-11-10 188 → 2026-12-09 190（+2）
+2026-11-11 188 → 2026-12-10 192（+4）
 
 
 ---

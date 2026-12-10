@@ -41,6 +41,18 @@ Python 包，安装 8 个 OpenCode agent（1 个编排器 + 7 个子 agent）、
 > L14: Lemoria. Instala ocho agentes, ocho skills y un MCP remoto; no guarda memoria por
 > L25: |**MCP**|Puente entre los agentes y la memoria|`mcp.lemoria.org/mcp`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "devcristianlopez/lemoria-agents 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-09 17 → 2026-12-10 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6279b9f71fdc` · [字段定义](../../DATASET.md)*

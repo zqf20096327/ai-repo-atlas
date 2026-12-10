@@ -1,6 +1,6 @@
 # NVIDIA/OSMO
 
-⭐ 296 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/OSMO) · [官网](https://nvidia.github.io/OSMO) · 组织维护
+⭐ 296 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA/OSMO) · [官网](https://nvidia.github.io/OSMO) · 组织维护
 
 **面向 Physical AI 的跨异构计算工作流编排平台**
 
@@ -45,13 +45,13 @@ NVIDIA 开源的 Physical AI 工作流编排平台：以 YAML 声明工作流，
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/OSMO 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 283 --> 297
-    line [284, 286, 288, 291, 292, 293, 295, 296, 296]
+    title "NVIDIA/OSMO 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 285 --> 297
+    line [286, 288, 291, 292, 293, 295, 296, 296]
 ```
 
-2026-11-08 284 → 2026-12-09 296（+12）
+2026-11-11 286 → 2026-12-10 296（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # juliantanx/aiusage
 
-⭐ 146 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/juliantanx/aiusage) · [官网](https://www.npmjs.com/package/@juliantanx/aiusage) · 个人维护 · 中文 README
+⭐ 145 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/juliantanx/aiusage) · [官网](https://www.npmjs.com/package/@juliantanx/aiusage) · 个人维护 · 中文 README
 
 **本地优先的 AI 编码助手用量追踪面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "juliantanx/aiusage 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 140 --> 149
-    line [141, 142, 143, 144, 146, 147, 148, 147, 146, 146]
+    line [141, 142, 143, 144, 146, 147, 148, 147, 146, 145]
 ```
 
-2026-11-10 141 → 2026-12-09 146（+5）
+2026-11-11 141 → 2026-12-10 145（+4）
 
 
 ---

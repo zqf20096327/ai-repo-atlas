@@ -1,6 +1,6 @@
 # TokenHungryMash/personalized-travel-guide-skill
 
-⭐ 84 · HTML · MIT · 推送 2026-11-13 · [GitHub](https://github.com/TokenHungryMash/personalized-travel-guide-skill) · 个人维护 · 中文 README
+⭐ 85 · HTML · MIT · 推送 2026-11-13 · [GitHub](https://github.com/TokenHungryMash/personalized-travel-guide-skill) · 个人维护 · 中文 README
 
 **Codex Agent 技能：生成可离线打开的个性化旅行手册网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TokenHungryMash/personalized-travel-guide-skill 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 80 --> 85
-    line [81, 82, 83, 84, 84]
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 80 --> 86
+    line [81, 82, 83, 84, 85]
 ```
 
-2026-11-10 81 → 2026-12-09 84（+3）
+2026-11-11 81 → 2026-12-10 85（+4）
 
 
 ---

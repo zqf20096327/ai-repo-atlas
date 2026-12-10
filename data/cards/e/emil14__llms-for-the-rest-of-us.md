@@ -1,6 +1,6 @@
 # emil14/llms-for-the-rest-of-us
 
-⭐ 5 · Astro · 推送 2026-12-07 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
+⭐ 5 · Astro · 推送 2026-12-08 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
 
 **面向无 ML 背景开发者的 LLM 原理交互式教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "emil14/llms-for-the-rest-of-us 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-10"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-05 3 → 2026-12-09 5（+2）
+2026-12-05 3 → 2026-12-10 5（+2）
 
 
 ---

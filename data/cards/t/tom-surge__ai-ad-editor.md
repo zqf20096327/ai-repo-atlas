@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tom-surge/ai-ad-editor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    title "tom-surge/ai-ad-editor 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
 ```
 
-2026-11-10 8 → 2026-12-09 9（+1）
+2026-11-11 9 → 2026-12-10 9（+0）
 
 
 ---

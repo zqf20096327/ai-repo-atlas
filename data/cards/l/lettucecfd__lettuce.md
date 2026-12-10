@@ -1,6 +1,6 @@
 # lettucecfd/lettuce
 
-⭐ 298 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/lettucecfd/lettuce) · 组织维护
+⭐ 299 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/lettucecfd/lettuce) · 组织维护
 
 **基于 PyTorch 与格子玻尔兹曼方法的 CFD 仿真框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lettucecfd/lettuce 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 297 --> 299
-    line [298, 298]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 297 --> 300
+    line [298, 299]
 ```
 
-2026-11-10 298 → 2026-12-09 298（+0）
+2026-11-11 298 → 2026-12-10 299（+1）
 
 
 ---

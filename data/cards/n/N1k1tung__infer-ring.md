@@ -1,6 +1,6 @@
 # N1k1tung/infer-ring
 
-⭐ 33 · Swift · MIT · 推送 2026-05-19 · [GitHub](https://github.com/N1k1tung/infer-ring) · 个人维护
+⭐ 32 · Swift · MIT · 推送 2026-05-19 · [GitHub](https://github.com/N1k1tung/infer-ring) · 个人维护
 
 **跨 iOS/macOS 设备组合内存做本地 LLM 推理的应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "N1k1tung/infer-ring 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-25", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-11-29", "2026-12-10"]
     y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    line [30, 31, 32, 33, 32]
 ```
 
-2026-11-10 30 → 2026-12-09 33（+3）
+2026-11-11 30 → 2026-12-10 32（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L34: |体检报告|上传电子版 PDF 自动解析（PDFBox + DeepSeek 结构化），也可手动录入/粘贴|
 > L50: |AI|DeepSeek API（deepseek-chat，OpenAI 兼容格式）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sqyCoder/health-assistant 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `10672e7b8856` · [字段定义](../../DATASET.md)*

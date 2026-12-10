@@ -1,6 +1,6 @@
 # Wlaeg/antigravity-pet
 
-⭐ 28 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护 · 中文 README
+⭐ 29 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护 · 中文 README
 
 **Google Antigravity 桌面像素宠物插件，实时显示 agent 任务状态**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wlaeg/antigravity-pet 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 4 --> 30
-    line [6, 11, 12, 17, 21, 22, 23, 27, 28]
+    title "Wlaeg/antigravity-pet 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 4 --> 31
+    line [6, 11, 12, 17, 21, 22, 23, 27, 28, 29]
 ```
 
-2026-11-26 6 → 2026-12-09 28（+22）
+2026-11-26 6 → 2026-12-10 29（+23）
 
 
 ---

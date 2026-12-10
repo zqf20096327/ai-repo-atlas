@@ -46,13 +46,13 @@ Aissist 是一个 npm 安装的 CLI 个人助理，以本地 Markdown 文件存�
 
 ```mermaid
 xychart-beta
-    title "albertnahas/aissist 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "albertnahas/aissist 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-10 17 → 2026-12-09 18（+1）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

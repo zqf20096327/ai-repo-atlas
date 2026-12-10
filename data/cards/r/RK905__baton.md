@@ -1,6 +1,6 @@
 # RK905/baton
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/RK905/baton) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RK905/baton) · 个人维护
 
 **为 AI agent 与团队提供可签名可验证的上下文交接**
 
@@ -44,13 +44,13 @@ Baton 将 Claude Code、Cursor、Copilot 等各种 agent 会话转换为带有�
 
 ```mermaid
 xychart-beta
-    title "RK905/baton 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09"]
+    title "RK905/baton 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-12-06 34 → 2026-12-09 36（+2）
+2026-12-06 34 → 2026-12-10 36（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NexusGPU/tensor-fusion
 
-⭐ 170 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NexusGPU/tensor-fusion) · [官网](https://tensor-fusion.ai) · 组织维护 · 中文 README
+⭐ 169 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NexusGPU/tensor-fusion) · [官网](https://tensor-fusion.ai) · 组织维护 · 中文 README
 
 **面向 Kubernetes 的 GPU 虚拟化与池化调度方案，给运维 GPU 集群的团队**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NexusGPU/tensor-fusion 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-09"]
-    y-axis "stars" 169 --> 172
-    line [171, 170, 170]
+    title "NexusGPU/tensor-fusion 星数(近 2 点)"
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 168 --> 171
+    line [170, 169]
 ```
 
-2026-11-10 171 → 2026-12-09 170（-1）
+2026-11-11 170 → 2026-12-10 169（-1）
 
 
 ---

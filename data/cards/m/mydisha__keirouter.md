@@ -1,6 +1,6 @@
 # mydisha/keirouter
 
-⭐ 169 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mydisha/keirouter) · [官网](https://keirouter.app) · 个人维护
+⭐ 170 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mydisha/keirouter) · [官网](https://keirouter.app) · 个人维护
 
 **自托管 AI 网关：为编码工具统一接入多模型并控制成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mydisha/keirouter 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 163 --> 170
-    line [164, 165, 164, 167, 168, 167, 169, 169]
+    title "mydisha/keirouter 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10"]
+    y-axis "stars" 163 --> 171
+    line [165, 164, 167, 168, 167, 169, 170]
 ```
 
-2026-11-10 164 → 2026-12-09 169（+5）
+2026-11-11 165 → 2026-12-10 170（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # AndyShaman/gemini-webapi-mcp
 
-⭐ 71 · Python · AGPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/AndyShaman/gemini-webapi-mcp) · [官网](https://ai-handler.com/#gemini-webapi-mcp) · 个人维护
+⭐ 73 · Python · AGPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/AndyShaman/gemini-webapi-mcp) · [官网](https://ai-handler.com/#gemini-webapi-mcp) · 个人维护
 
 **通过浏览器 cookies 接入 Gemini 的 MCP 服务器：图像生成、编辑与聊天**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AndyShaman/gemini-webapi-mcp 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-09"]
-    y-axis "stars" 65 --> 72
-    line [66, 67, 68, 69, 70, 69, 71]
+    title "AndyShaman/gemini-webapi-mcp 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 65 --> 74
+    line [66, 67, 68, 69, 70, 69, 71, 73]
 ```
 
-2026-11-10 66 → 2026-12-09 71（+5）
+2026-11-11 66 → 2026-12-10 73（+7）
 
 
 ---

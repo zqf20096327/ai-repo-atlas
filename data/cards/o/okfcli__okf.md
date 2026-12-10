@@ -1,6 +1,6 @@
 # okfcli/okf
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
+⭐ 34 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
 
 **面向 AI Agent 的 OKF 知识目录 CLI：创建、校验、检索与图分析**
 
@@ -46,12 +46,12 @@ okf 是 Open Knowledge Format（OKF）的 Go 实现命令行工具，覆盖 bund
 ```mermaid
 xychart-beta
     title "okfcli/okf 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 29 --> 34
-    line [31, 30, 31, 33, 33]
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 29 --> 35
+    line [31, 30, 31, 33, 34]
 ```
 
-2026-11-10 31 → 2026-12-09 33（+2）
+2026-11-11 31 → 2026-12-10 34（+3）
 
 
 ---

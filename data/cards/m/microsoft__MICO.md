@@ -45,12 +45,12 @@ Microsoft Membership Inference Competition（与 IEEE SaTML 2023 共同举办）
 ```mermaid
 xychart-beta
     title "microsoft/MICO 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-08 34 → 2026-12-09 34（+0）
+2026-11-11 34 → 2026-12-10 34（+0）
 
 
 ---

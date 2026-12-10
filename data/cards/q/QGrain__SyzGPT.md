@@ -1,6 +1,6 @@
 # QGrain/SyzGPT
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/QGrain/SyzGPT) · [官网](https://zhiyu.netlify.app/syzgpt-demo/) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/QGrain/SyzGPT) · [官网](https://zhiyu.netlify.app/syzgpt-demo/) · 组织维护
 
 **面向内核模糊测试的 LLM 种子生成框架，覆盖低频系统调用**
 
@@ -45,12 +45,12 @@ ISSTA 2025 论文实现：LLM 辅助的内核模糊测试框架，通过基于�
 ```mermaid
 xychart-beta
     title "QGrain/SyzGPT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-11-10 68 → 2026-12-09 68（+0）
+2026-11-11 68 → 2026-12-10 69（+1）
 
 
 ---

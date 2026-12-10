@@ -1,6 +1,6 @@
 # edouard-claude/snip
 
-⭐ 490 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/edouard-claude/snip) · [官网](https://edouard-claude.github.io/snip/) · 个人维护
+⭐ 491 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/edouard-claude/snip) · [官网](https://edouard-claude.github.io/snip/) · 个人维护
 
 **为 AI 编码助手过滤 shell 输出的 CLI 代理，降低 token 消耗**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edouard-claude/snip 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 483 --> 491
-    line [484, 485, 484, 485, 486, 487, 488, 490, 490]
+    title "edouard-claude/snip 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 483 --> 492
+    line [485, 484, 485, 486, 487, 488, 490, 491]
 ```
 
-2026-11-10 484 → 2026-12-09 490（+6）
+2026-11-11 485 → 2026-12-10 491（+6）
 
 
 ---

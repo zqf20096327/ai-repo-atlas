@@ -1,6 +1,6 @@
 # goat-sdk/goat
 
-⭐ 1,018 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/goat-sdk/goat) · 组织维护
+⭐ 1,017 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/goat-sdk/goat) · 组织维护
 
 **面向 AI agent 的链上金融工具包：200+ 区块链支付/交易/投资工具**
 
@@ -46,12 +46,12 @@ GOAT 是一个 TypeScript 与 Python 工具包，用于让 AI agent 具备链上
 ```mermaid
 xychart-beta
     title "goat-sdk/goat 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 1016 --> 1019
-    line [1017, 1018, 1018]
+    line [1017, 1018, 1017]
 ```
 
-2026-11-10 1,017 → 2026-12-09 1,018（+1）
+2026-11-11 1,017 → 2026-12-10 1,017（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TKY-27/Mackani
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/TKY-27/Mackani) · [官网](https://github.com/TKY-27/Mackani/releases/latest) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/TKY-27/Mackani) · [官网](https://github.com/TKY-27/Mackani/releases/latest) · 个人维护
 
 **macOS 本地 LLM 推理引擎：运行 YASAKANI 模型并附带聊天应用**
 
@@ -46,12 +46,12 @@ YASAKANI 的非官方 Apple Silicon 移植，用 Rust 从零实现，通过 Meta
 ```mermaid
 xychart-beta
     title "TKY-27/Mackani 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-16", "2026-12-03", "2026-12-10"]
     y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    line [4, 3, 4]
 ```
 
-2026-11-16 4 → 2026-12-09 3（-1）
+2026-11-16 4 → 2026-12-10 4（+0）
 
 
 ---

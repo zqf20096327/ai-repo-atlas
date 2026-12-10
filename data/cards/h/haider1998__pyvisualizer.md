@@ -1,6 +1,6 @@
 # haider1998/pyvisualizer
 
-⭐ 13 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/haider1998/pyvisualizer) · [官网](https://haider1998.github.io/pyvisualizer/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/haider1998/pyvisualizer) · [官网](https://haider1998.github.io/pyvisualizer/) · 个人维护
 
 **Python 项目调用图的静态分析与可视化工具（AST 确定性）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "haider1998/pyvisualizer 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-23", "2026-12-09"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-10 12 → 2026-12-09 13（+1）
+2026-11-11 12 → 2026-12-10 14（+2）
 
 
 ---

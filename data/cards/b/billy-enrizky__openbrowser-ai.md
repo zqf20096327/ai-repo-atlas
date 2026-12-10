@@ -1,6 +1,6 @@
 # billy-enrizky/openbrowser-ai
 
-⭐ 334 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
+⭐ 379 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
 **面向开发者的 LLM 驱动浏览器自动化框架：生成代码操作网页**
 
@@ -47,12 +47,12 @@ OpenBrowser 是一个浏览器自动化框架，将 CDP（Chrome DevTools Protoc
 ```mermaid
 xychart-beta
     title "billy-enrizky/openbrowser-ai 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-12-05", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 274 --> 339
-    line [279, 280, 279, 280, 290, 334]
+    x-axis ["2026-11-11", "2026-11-14", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 269 --> 389
+    line [280, 279, 280, 290, 334, 379]
 ```
 
-2026-11-10 279 → 2026-12-09 334（+55）
+2026-11-11 280 → 2026-12-10 379（+99）
 
 
 ---

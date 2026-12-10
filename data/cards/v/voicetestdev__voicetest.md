@@ -1,6 +1,6 @@
 # voicetestdev/voicetest
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/voicetestdev/voicetest) · [官网](https://voicetest.dev) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/voicetestdev/voicetest) · [官网](https://voicetest.dev) · 组织维护
 
 **语音 agent 工作流的开源测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voicetestdev/voicetest 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42]
 ```
 
-2026-11-10 40 → 2026-12-09 41（+1）
+2026-11-11 40 → 2026-12-10 42（+2）
 
 
 ---

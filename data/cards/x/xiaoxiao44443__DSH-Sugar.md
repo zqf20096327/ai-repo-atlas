@@ -1,6 +1,6 @@
 # xiaoxiao44443/DSH-Sugar
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xiaoxiao44443/DSH-Sugar) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xiaoxiao44443/DSH-Sugar) · 个人维护 · 中文 README
 
 **在 Android 手机上运行 DeepSeek Harness 的 AI Agent 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaoxiao44443/DSH-Sugar 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-12-09 4（+1）
+2026-11-23 3 → 2026-12-10 4（+1）
 
 
 ---

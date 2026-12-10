@@ -1,6 +1,6 @@
 # Pro-GenAI/Agent-RT
 
-⭐ 17 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pro-GenAI/Agent-RT) · [官网](https://agent-rt.pro-genai.com) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pro-GenAI/Agent-RT) · [官网](https://agent-rt.pro-genai.com) · 组织维护
 
 **Python/TypeScript 的轻量 AI agent 运行时，内置安全与生产控制**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pro-GenAI/Agent-RT 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 16 --> 26
-    line [25, 23, 22, 21, 18, 17]
+    title "Pro-GenAI/Agent-RT 星数(近 7 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 26
+    line [25, 23, 22, 21, 18, 17, 15]
 ```
 
-2026-11-10 25 → 2026-12-09 17（-8）
+2026-11-11 25 → 2026-12-10 15（-10）
 
 
 ---

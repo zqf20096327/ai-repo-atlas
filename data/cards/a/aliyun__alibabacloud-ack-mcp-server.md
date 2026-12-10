@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-ack-mcp-server
 
-⭐ 121 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/aliyun/alibabacloud-ack-mcp-server) · 组织维护 · 中文 README
+⭐ 121 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/aliyun/alibabacloud-ack-mcp-server) · 组织维护 · 中文 README
 
 **面向 AI Agent 的阿里云 ACK/K8s 容器运维 MCP 工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/alibabacloud-ack-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-11-30", "2026-12-10"]
     y-axis "stars" 119 --> 122
     line [121, 120, 121, 121]
 ```
 
-2026-11-10 121 → 2026-12-09 121（+0）
+2026-11-11 121 → 2026-12-10 121（+0）
 
 
 ---

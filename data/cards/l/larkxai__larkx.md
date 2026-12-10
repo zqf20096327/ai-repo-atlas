@@ -1,6 +1,6 @@
 # larkxai/larkx
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/larkxai/larkx) · [官网](https://larkx.ai) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/larkxai/larkx) · [官网](https://larkx.ai) · 组织维护
 
 **移动端持久化 AI Agent 执行运行时 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "larkxai/larkx 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-28", "2026-12-10"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-09 3（+0）
+2026-11-28 3 → 2026-12-10 3（+0）
 
 
 ---

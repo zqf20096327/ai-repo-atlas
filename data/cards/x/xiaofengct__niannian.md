@@ -1,6 +1,6 @@
 # xiaofengct/niannian
 
-⭐ 14 · HTML · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/xiaofengct/niannian) · [官网](https://xiaofengct.github.io/niannian/) · 个人维护 · 中文 README
+⭐ 15 · HTML · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/xiaofengct/niannian) · [官网](https://xiaofengct.github.io/niannian/) · 个人维护 · 中文 README
 
 **安卓 AI 聊天 App「念念」的更新源与分发仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaofengct/niannian 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-12-09"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 14, 14]
+    title "xiaofengct/niannian 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-10"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 14, 15]
 ```
 
-2026-11-10 10 → 2026-12-09 14（+4）
+2026-11-11 11 → 2026-12-10 15（+4）
 
 
 ---

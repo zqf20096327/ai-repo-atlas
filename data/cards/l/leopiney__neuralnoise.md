@@ -1,6 +1,6 @@
 # leopiney/neuralnoise
 
-⭐ 228 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
+⭐ 229 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
 
 **多 AI Agent 协作的播客生成工作室：从内容到音频**
 
@@ -46,12 +46,12 @@ Python 包，多个 AG2 Agent 分工协作完成播客制作：Content curator �
 ```mermaid
 xychart-beta
     title "leopiney/neuralnoise 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-09"]
-    y-axis "stars" 227 --> 229
-    line [228, 228]
+    x-axis ["2026-12-03", "2026-12-10"]
+    y-axis "stars" 227 --> 230
+    line [228, 229]
 ```
 
-2026-12-03 228 → 2026-12-09 228（+0）
+2026-12-03 228 → 2026-12-10 229（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ataturhan21/Delta-ChatBot
 
-⭐ 24 · Python · 推送 2026-11-14 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
+⭐ 24 · Python · 推送 2026-12-10 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
 
 **基于 Streamlit 的本地 PDF/文本文档问答聊天机器人**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ataturhan21/Delta-ChatBot 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-10 24 → 2026-12-09 24（+0）
+2026-11-11 24 → 2026-12-10 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # blessonism/github-explorer-skill
 
-⭐ 79 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/blessonism/github-explorer-skill) · 个人维护 · 中文 README
+⭐ 80 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/blessonism/github-explorer-skill) · 个人维护 · 中文 README
 
 **OpenClaw 技能：对任意 GitHub 项目做多源深度分析并输出研判报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blessonism/github-explorer-skill 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-10 79 → 2026-12-09 79（+0）
+2026-11-11 79 → 2026-12-10 80（+1）
 
 
 ---

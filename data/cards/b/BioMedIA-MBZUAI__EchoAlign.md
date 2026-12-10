@@ -1,6 +1,6 @@
 # BioMedIA-MBZUAI/EchoAlign
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/BioMedIA-MBZUAI/EchoAlign) · [官网](https://biomedia-mbzuai.github.io/EchoAlign/) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/BioMedIA-MBZUAI/EchoAlign) · [官网](https://biomedia-mbzuai.github.io/EchoAlign/) · 组织维护
 
 **超声心动图视觉-语言基础模型：检测、分级、测量与分割**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BioMedIA-MBZUAI/EchoAlign 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-09 12（+2）
+2026-11-26 10 → 2026-12-10 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # vinthuy/reqmango
 
-⭐ 13 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vinthuy/reqmango) · [官网](https://vinthuy.github.io/reqmango/) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vinthuy/reqmango) · [官网](https://vinthuy.github.io/reqmango/) · 个人维护 · 中文 README
 
 **自托管项目管理工具：请求先分诊再入积压，AI 辅助处理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vinthuy/reqmango 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-12-09"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "vinthuy/reqmango 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-10 11 → 2026-12-09 13（+2）
+2026-11-11 12 → 2026-12-10 13（+1）
 
 
 ---

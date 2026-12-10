@@ -45,12 +45,12 @@ O'Reilly Live Online Training《Designing and Deploying LLM Pipelines》课程�
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-ai-pipelines 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-10 44 → 2026-12-09 44（+0）
+2026-11-11 44 → 2026-12-10 44（+0）
 
 
 ---

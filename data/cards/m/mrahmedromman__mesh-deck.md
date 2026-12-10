@@ -1,6 +1,6 @@
 # mrahmedromman/mesh-deck
 
-⭐ 5 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mrahmedromman/mesh-deck) · [官网](https://pypi.org/project/mesh-deck/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mrahmedromman/mesh-deck) · [官网](https://pypi.org/project/mesh-deck/) · 个人维护
 
 **为 NVIDIA GPU 本地 AI 服务栈做内存预检、排序启动的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrahmedromman/mesh-deck 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-10 4 → 2026-12-09 5（+1）
+2026-11-11 4 → 2026-12-10 6（+2）
 
 
 ---

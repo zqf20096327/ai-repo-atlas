@@ -1,6 +1,6 @@
 # OSCC-Project/AiEDA
 
-⭐ 92 · Python · MulanPSL-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/OSCC-Project/AiEDA) · 组织维护
+⭐ 93 · Python · MulanPSL-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/OSCC-Project/AiEDA) · 组织维护
 
 **面向芯片设计者的 AI 原生 EDA 库：设计流程执行与设计数据向量化**
 
@@ -44,13 +44,13 @@ Python 库，把工作区管理、EDA 流程编排、工具封装（当前以 iE
 
 ```mermaid
 xychart-beta
-    title "OSCC-Project/AiEDA 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-30", "2026-12-09"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 92, 92]
+    title "OSCC-Project/AiEDA 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    y-axis "stars" 90 --> 94
+    line [91, 92, 93]
 ```
 
-2026-11-10 90 → 2026-12-09 92（+2）
+2026-11-11 91 → 2026-12-10 93（+2）
 
 
 ---

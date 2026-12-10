@@ -1,6 +1,6 @@
 # block/model-ledger
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/block/model-ledger) · [官网](https://block.github.io/model-ledger/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/block/model-ledger) · [官网](https://block.github.io/model-ledger/) · 组织维护
 
 **组织级模型资产清单与治理账本：跨平台盘点模型并记录变更**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "block/model-ledger 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-09 17（+0）
+2026-11-11 17 → 2026-12-10 17（+0）
 
 
 ---

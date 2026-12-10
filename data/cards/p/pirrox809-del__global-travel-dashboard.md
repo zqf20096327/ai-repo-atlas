@@ -1,6 +1,6 @@
 # pirrox809-del/global-travel-dashboard
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pirrox809-del/global-travel-dashboard) · [官网](https://global-travel-dashboard.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向旅行者的 250 国数据仪表盘，附 AI 生成国家指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

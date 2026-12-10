@@ -1,6 +1,6 @@
 # ginuim/skill-base
 
-⭐ 123 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/ginuim/skill-base) · [官网](https://skillbase.reaidea.com/) · 个人维护 · 中文 README
+⭐ 122 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/ginuim/skill-base) · [官网](https://skillbase.reaidea.com/) · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的私有 Skill 分发平台：发布/安装/更新/回滚**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ginuim/skill-base 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-12-09"]
-    y-axis "stars" 120 --> 124
-    line [121, 122, 123, 123]
+    title "ginuim/skill-base 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    y-axis "stars" 121 --> 124
+    line [122, 123, 122]
 ```
 
-2026-11-10 121 → 2026-12-09 123（+2）
+2026-11-11 122 → 2026-12-10 122（+0）
 
 
 ---

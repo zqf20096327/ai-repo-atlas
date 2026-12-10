@@ -1,6 +1,6 @@
 # alheekmahlib/alquranalkareem
 
-⭐ 159 · Dart · 推送 2026-11-28 · [GitHub](https://github.com/alheekmahlib/alquranalkareem) · [官网](https://alhikmah.vexaltech.dev/download/quran) · 组织维护
+⭐ 159 · Dart · 推送 2026-12-10 · [GitHub](https://github.com/alheekmahlib/alquranalkareem) · [官网](https://alhikmah.vexaltech.dev/download/quran) · 组织维护
 
 **Flutter 跨平台古兰经阅读与背诵应用，含 AI 背诵核验与助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alheekmahlib/alquranalkareem 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-10"]
     y-axis "stars" 154 --> 161
     line [155, 156, 157, 158, 159, 160, 159, 159]
 ```
 
-2026-11-10 155 → 2026-12-09 159（+4）
+2026-11-11 155 → 2026-12-10 159（+4）
 
 
 ---

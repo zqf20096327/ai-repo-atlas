@@ -1,6 +1,6 @@
 # Charlie85270/Dorothy
 
-⭐ 358 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Charlie85270/Dorothy) · [官网](https://dorothyai.app) · 个人维护
+⭐ 359 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Charlie85270/Dorothy) · [官网](https://dorothyai.app) · 个人维护
 
 **编排 Claude Code/Codex/Gemini/Grok 等 AI CLI 代理的桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Charlie85270/Dorothy 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-28", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-28", "2026-12-02", "2026-12-10"]
     y-axis "stars" 356 --> 360
-    line [357, 359, 358, 358]
+    line [357, 359, 358, 359]
 ```
 
-2026-11-10 357 → 2026-12-09 358（+1）
+2026-11-11 357 → 2026-12-10 359（+2）
 
 
 ---

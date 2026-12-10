@@ -1,6 +1,6 @@
 # braxtonROSE4/zorro-agent
 
-⭐ 11 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/braxtonROSE4/zorro-agent) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/braxtonROSE4/zorro-agent) · 个人维护
 
 **自进化 CLI agent：将使用经验转化为领域知识与可执行技能**
 
@@ -46,12 +46,12 @@ Python CLI agent 框架，核心是经验进化循环：每轮对话用正则引
 ```mermaid
 xychart-beta
     title "braxtonROSE4/zorro-agent 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-10 10 → 2026-12-09 11（+1）
+2026-11-11 10 → 2026-12-10 12（+2）
 
 
 ---

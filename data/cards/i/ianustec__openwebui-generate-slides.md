@@ -1,6 +1,6 @@
 # ianustec/openwebui-generate-slides
 
-⭐ 81 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ianustec/openwebui-generate-slides) · [官网](https://ianustec.com) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ianustec/openwebui-generate-slides) · [官网](https://ianustec.com) · 组织维护
 
 **Open WebUI 工具：模型输出 JSON 生成原生可编辑 PPTX**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ianustec/openwebui-generate-slides 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 73 --> 82
-    line [74, 76, 77, 78, 79, 80, 81, 81]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10"]
+    y-axis "stars" 73 --> 83
+    line [74, 76, 77, 78, 79, 80, 81, 82]
 ```
 
-2026-11-10 74 → 2026-12-09 81（+7）
+2026-11-11 74 → 2026-12-10 82（+8）
 
 
 ---

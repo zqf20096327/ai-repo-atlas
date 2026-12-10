@@ -1,6 +1,6 @@
 # Manideep-Ai-ai/artemis-job-agent
 
-⭐ 3 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Manideep-Ai-ai/artemis-job-agent) · [官网](https://manideep-ai-ai.github.io/artemis-job-agent/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Manideep-Ai-ai/artemis-job-agent) · [官网](https://manideep-ai-ai.github.io/artemis-job-agent/) · 个人维护
 
 **本地运行的求职/接单 Agent：找职位、找招聘人、写并发送跟进邮件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Manideep-Ai-ai/artemis-job-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-09 3（+0）
+2026-11-11 3 → 2026-12-10 4（+1）
 
 
 ---

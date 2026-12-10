@@ -1,6 +1,6 @@
 # snomiao/agent-yes
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
 **驱动 Claude Code/Codex 等 agent CLI 的元级监督协调工具**
 
@@ -46,12 +46,12 @@ agent-yes 是一个元级包装器：在 Claude Code、Codex、Copilot、Cursor�
 ```mermaid
 xychart-beta
     title "snomiao/agent-yes 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-10 32 → 2026-12-09 33（+1）
+2026-11-11 32 → 2026-12-10 33（+1）
 
 
 ---

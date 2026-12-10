@@ -1,6 +1,6 @@
 # facebookresearch/BenchMARL
 
-⭐ 694 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/facebookresearch/BenchMARL) · [官网](https://benchmarl.readthedocs.io) · 组织维护
+⭐ 696 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/facebookresearch/BenchMARL) · [官网](https://benchmarl.readthedocs.io) · 组织维护
 
 **多智能体强化学习（MARL）训练与基准测试库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/BenchMARL 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09"]
-    y-axis "stars" 684 --> 695
-    line [686, 685, 686, 687, 688, 687, 688, 690, 692, 693, 694]
+    title "facebookresearch/BenchMARL 星数(近 12 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 684 --> 697
+    line [686, 685, 686, 687, 688, 687, 688, 690, 692, 693, 694, 696]
 ```
 
-2026-11-10 686 → 2026-12-09 694（+8）
+2026-11-11 686 → 2026-12-10 696（+10）
 
 
 ---

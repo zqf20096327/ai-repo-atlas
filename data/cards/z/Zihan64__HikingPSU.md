@@ -1,6 +1,6 @@
 # Zihan64/HikingPSU
 
-⭐ 3 · Python · 推送 2026-10-28 · [GitHub](https://github.com/Zihan64/HikingPSU) · [官网](https://hikingpsu.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **宾州州立大学城地区的 AI 徒步路线规划向导**
 

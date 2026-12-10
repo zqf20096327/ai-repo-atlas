@@ -1,6 +1,6 @@
 # NightFrost42/dsh-compaction-weave
 
-⭐ 109 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
+⭐ 118 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的上下文压缩插件：长对话保留要求延续工作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NightFrost42/dsh-compaction-weave 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 15 --> 117
-    line [23, 56, 63, 72, 73, 77, 80, 79, 81, 83, 86, 99, 109]
+    title "NightFrost42/dsh-compaction-weave 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 14 --> 127
+    line [23, 56, 63, 72, 73, 77, 80, 79, 81, 83, 86, 99, 109, 118]
 ```
 
-2026-11-22 23 → 2026-12-09 109（+86）
+2026-11-22 23 → 2026-12-10 118（+95）
 
 
 ---

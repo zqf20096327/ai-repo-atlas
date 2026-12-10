@@ -1,6 +1,6 @@
 # chase-manning/ai-hedge-fund
 
-⭐ 98 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chase-manning/ai-hedge-fund) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chase-manning/ai-hedge-fund) · 个人维护
 
 **公开运行的 AI 交易实验：Claude 提案，代码执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chase-manning/ai-hedge-fund 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
     y-axis "stars" 96 --> 99
-    line [97, 98, 98]
+    line [97, 98, 97]
 ```
 
-2026-11-10 97 → 2026-12-09 98（+1）
+2026-11-11 97 → 2026-12-10 97（+0）
 
 
 ---

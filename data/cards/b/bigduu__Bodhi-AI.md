@@ -1,6 +1,6 @@
 # bigduu/Bodhi-AI
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI agent 窗口：管理 Bamboo 运行时执行任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bigduu/Bodhi-AI 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-12-09"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "bigduu/Bodhi-AI 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-20", "2026-12-10"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-11-10 17 → 2026-12-09 20（+3）
+2026-11-11 18 → 2026-12-10 20（+2）
 
 
 ---

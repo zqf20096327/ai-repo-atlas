@@ -41,6 +41,18 @@
 > L20: - **Connects straight to your server.** Uses the dashboard API that `hermes dashboard` already serves — nothing to 
 > L69: |`data/net`|`HermesAuth` (native PKCE sign-in), `HermesApi` (REST), `HermesSocket` (`/api/ws` JSON-RPC 2.0)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeiel85/caduceus-android 星数(近 2 点)"
+    x-axis ["2026-12-09", "2026-12-10"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-09 3 → 2026-12-10 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `b86791349af9` · [字段定义](../../DATASET.md)*

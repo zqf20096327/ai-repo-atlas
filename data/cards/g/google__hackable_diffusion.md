@@ -1,6 +1,6 @@
 # google/hackable_diffusion
 
-⭐ 173 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google/hackable_diffusion) · 组织维护
+⭐ 173 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/hackable_diffusion) · 组织维护
 
 **JAX 扩散模型实验与教学模块化工具箱**
 
@@ -46,12 +46,12 @@ Google 开发者维护的 JAX 扩散建模工具箱，面向扩散模型研究�
 ```mermaid
 xychart-beta
     title "google/hackable_diffusion 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-29", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
     y-axis "stars" 171 --> 174
     line [172, 173, 173]
 ```
 
-2026-11-08 172 → 2026-12-09 173（+1）
+2026-11-11 172 → 2026-12-10 173（+1）
 
 
 ---

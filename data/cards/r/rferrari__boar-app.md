@@ -1,6 +1,6 @@
 # rferrari/boar-app
 
-⭐ 46 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
+⭐ 47 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
 **离线手机研究助手：断网时回答问题并展示出处**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rferrari/boar-app 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-29", "2026-12-09"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-29", "2026-12-10"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-10 44 → 2026-12-09 46（+2）
+2026-11-11 44 → 2026-12-10 47（+3）
 
 
 ---

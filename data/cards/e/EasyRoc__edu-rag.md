@@ -1,6 +1,6 @@
 # EasyRoc/edu-rag
 
-⭐ 74 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 个人维护 · 中文 README
+⭐ 75 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 个人维护 · 中文 README
 
 **面向 K12 教育场景的本地 RAG 知识库问答框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EasyRoc/edu-rag 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 64 --> 75
-    line [65, 66, 67, 68, 69, 70, 71, 72, 74]
+    title "EasyRoc/edu-rag 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 64 --> 76
+    line [65, 66, 67, 68, 69, 70, 71, 72, 74, 75]
 ```
 
-2026-11-10 65 → 2026-12-09 74（+9）
+2026-11-11 65 → 2026-12-10 75（+10）
 
 
 ---

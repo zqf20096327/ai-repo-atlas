@@ -1,6 +1,6 @@
 # dotoridot/korean-humanizer
 
-⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dotoridot/korean-humanizer) · [官网](https://github.com/dotoridot/korean-humanizer/wiki) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dotoridot/korean-humanizer) · [官网](https://github.com/dotoridot/korean-humanizer/wiki) · 个人维护
 
 **去除韩语 AI 文本痕迹的提示词/技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dotoridot/korean-humanizer 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-12-10"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-10 18 → 2026-12-09 20（+2）
+2026-11-11 18 → 2026-12-10 21（+3）
 
 
 ---

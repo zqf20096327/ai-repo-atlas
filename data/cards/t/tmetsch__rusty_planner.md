@@ -1,6 +1,6 @@
 # tmetsch/rusty_planner
 
-⭐ 22 · Rust · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tmetsch/rusty_planner) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-09-21 · [GitHub](https://github.com/tmetsch/rusty_planner) · 个人维护
 
 **Rust 编写的 AI 规划与推理算法库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tmetsch/rusty_planner 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-10 22 → 2026-12-09 22（+0）
+2026-11-11 22 → 2026-12-10 23（+1）
 
 
 ---

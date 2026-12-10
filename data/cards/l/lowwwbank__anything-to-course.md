@@ -1,6 +1,6 @@
 # lowwwbank/anything-to-course
 
-⭐ 42 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/lowwwbank/anything-to-course) · 个人维护
+⭐ 45 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/lowwwbank/anything-to-course) · 个人维护
 
 **把任意材料变成学习科学式自学课程的 AI agent 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lowwwbank/anything-to-course 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 36 --> 44
-    line [37, 38, 39, 40, 41, 42, 43, 42]
+    title "lowwwbank/anything-to-course 星数(近 9 点)"
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 36 --> 46
+    line [37, 38, 39, 40, 41, 42, 43, 42, 45]
 ```
 
-2026-11-10 37 → 2026-12-09 42（+5）
+2026-11-11 37 → 2026-12-10 45（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # bon5co/bermuda
 
-⭐ 13 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/bon5co/bermuda) · [官网](https://github.com/bon5co/bermuda#readme) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/bon5co/bermuda) · [官网](https://github.com/bon5co/bermuda#readme) · 个人维护
 
 **herdr 上的 agent 编排插件：流程、定时任务、资源租约与共享记录**
 
@@ -47,12 +47,12 @@ Bermuda 是运行在 herdr 上的调度与编排层，非 agent 本体。提供 
 ```mermaid
 xychart-beta
     title "bon5co/bermuda 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

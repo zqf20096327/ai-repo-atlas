@@ -1,6 +1,6 @@
 # The-Flash-7/open-note
 
-⭐ 62 · Dart · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/The-Flash-7/open-note) · [官网](https://opennote.zsdn.net) · 个人维护 · 中文 README
+⭐ 62 · Dart · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/The-Flash-7/open-note) · [官网](https://opennote.zsdn.net) · 个人维护 · 中文 README
 
 **给个人用户的本地优先智能笔记 Agent 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "The-Flash-7/open-note 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-10 62 → 2026-12-09 62（+0）
+2026-11-11 62 → 2026-12-10 62（+0）
 
 
 ---

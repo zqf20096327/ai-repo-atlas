@@ -1,6 +1,6 @@
 # robutlerai/webagents
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/robutlerai/webagents) · [官网](https://robutler.ai/webagents) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/robutlerai/webagents) · [官网](https://robutler.ai/webagents) · 组织维护
 
 **构建、运行与互联 AI agent 的 Python/TypeScript 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robutlerai/webagents 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-10 13 → 2026-12-09 13（+0）
+2026-11-11 13 → 2026-12-10 13（+0）
 
 
 ---

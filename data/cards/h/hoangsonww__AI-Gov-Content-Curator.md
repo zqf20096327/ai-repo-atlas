@@ -46,12 +46,12 @@ monorepo 多服务系统：爬虫定时抓取政府网站与公共 API 的文章
 ```mermaid
 xychart-beta
     title "hoangsonww/AI-Gov-Content-Curator 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-10 32 → 2026-12-09 32（+0）
+2026-11-11 32 → 2026-12-10 32（+0）
 
 
 ---

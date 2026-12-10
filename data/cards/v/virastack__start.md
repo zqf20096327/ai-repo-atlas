@@ -1,6 +1,6 @@
 # virastack/start
 
-⭐ 102 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/virastack/start) · [官网](https://virastack.com/start) · 个人维护
+⭐ 103 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/virastack/start) · [官网](https://virastack.com/start) · 个人维护
 
 **为 Next.js/TanStack Start 项目生成脚手架并配置 AI 编码规则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "virastack/start 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
     y-axis "stars" 101 --> 104
-    line [103, 102, 102]
+    line [103, 102, 103]
 ```
 
-2026-11-10 103 → 2026-12-09 102（-1）
+2026-11-11 103 → 2026-12-10 103（+0）
 
 
 ---

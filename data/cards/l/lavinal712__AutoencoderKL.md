@@ -1,6 +1,6 @@
 # lavinal712/AutoencoderKL
 
-⭐ 93 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
 **面向研究者的 AutoencoderKL（VAE）训练与评测工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lavinal712/AutoencoderKL 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-03", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-11-10 92 → 2026-12-09 93（+1）
+2026-11-11 92 → 2026-12-10 93（+1）
 
 
 ---

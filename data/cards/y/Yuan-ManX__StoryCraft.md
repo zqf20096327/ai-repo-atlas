@@ -1,6 +1,6 @@
 # Yuan-ManX/StoryCraft
 
-⭐ 16 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/Yuan-ManX/StoryCraft) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/Yuan-ManX/StoryCraft) · 个人维护
 
 **AI 视频代理系统：按主题意图生成完整剪辑的成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yuan-ManX/StoryCraft 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-07", "2026-12-09"]
-    y-axis "stars" 13 --> 17
-    line [14, 16, 16]
+    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    y-axis "stars" 13 --> 18
+    line [14, 16, 17]
 ```
 
-2026-11-10 14 → 2026-12-09 16（+2）
+2026-11-11 14 → 2026-12-10 17（+3）
 
 
 ---

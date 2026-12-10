@@ -1,6 +1,6 @@
 # xiaofengShi/paper-reading-skill
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
 **让 Agent 生成带溯源的论文精读离线 HTML 的技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaofengShi/paper-reading-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
-    y-axis "stars" 16 --> 19
-    line [17, 18]
+    title "xiaofengShi/paper-reading-skill 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-12-05 17 → 2026-12-09 18（+1）
+2026-12-05 17 → 2026-12-10 19（+2）
 
 
 ---

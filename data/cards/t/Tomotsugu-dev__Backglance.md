@@ -1,6 +1,6 @@
 # Tomotsugu-dev/Backglance
 
-⭐ 303 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Tomotsugu-dev/Backglance) · [官网](https://backglance.kyosweb.com/) · 个人维护 · 中文 README
+⭐ 307 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Tomotsugu-dev/Backglance) · [官网](https://backglance.kyosweb.com/) · 个人维护 · 中文 README
 
 **本地优先的桌面活动追踪器，设备端 AI 生成每日总结**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tomotsugu-dev/Backglance 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-09"]
-    y-axis "stars" 301 --> 304
-    line [302, 303]
+    title "Tomotsugu-dev/Backglance 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    y-axis "stars" 301 --> 308
+    line [302, 303, 307]
 ```
 
-2026-12-07 302 → 2026-12-09 303（+1）
+2026-12-07 302 → 2026-12-10 307（+5）
 
 
 ---

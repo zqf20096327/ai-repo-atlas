@@ -1,6 +1,6 @@
 # agentjido/jidoka-legacy
 
-⭐ 45 · Elixir · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/agentjido/jidoka-legacy) · [官网](https://jido.run/ecosystem/jidoka) · 组织维护
+⭐ 45 · Elixir · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agentjido/jidoka-legacy) · [官网](https://jido.run/ecosystem/jidoka) · 组织维护
 
 **面向应用开发的 Elixir LLM agent 框架，构建可暂停审查的 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentjido/jidoka-legacy 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-10 45 → 2026-12-09 45（+0）
+2026-11-11 45 → 2026-12-10 45（+0）
 
 
 ---

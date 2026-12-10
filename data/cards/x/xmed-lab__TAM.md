@@ -1,6 +1,6 @@
 # xmed-lab/TAM
 
-⭐ 193 · Python · 推送 2025-12-14 · [GitHub](https://github.com/xmed-lab/TAM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICCV25 论文方法：可视化解释多模态 LLM 的 Token 激活图**
 

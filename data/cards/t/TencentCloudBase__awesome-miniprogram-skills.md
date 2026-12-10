@@ -1,6 +1,6 @@
 # TencentCloudBase/awesome-miniprogram-skills
 
-⭐ 50 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/TencentCloudBase/awesome-miniprogram-skills) · 组织维护 · 中文 README
+⭐ 49 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/TencentCloudBase/awesome-miniprogram-skills) · 组织维护 · 中文 README
 
 **微信小程序 AI Skill 示例集合，覆盖 14 个开箱即用场景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TencentCloudBase/awesome-miniprogram-skills 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 50, 50]
+    line [49, 50, 49, 50, 49]
 ```
 
-2026-11-10 49 → 2026-12-09 50（+1）
+2026-11-11 49 → 2026-12-10 49（+0）
 
 
 ---

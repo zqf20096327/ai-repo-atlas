@@ -1,6 +1,6 @@
 # BSC-AppliedIntelligence/aplec-notetaker
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/BSC-AppliedIntelligence/aplec-notetaker) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/BSC-AppliedIntelligence/aplec-notetaker) · 组织维护
 
 **团队自托管会议记录：录制会议并用本地 GPU 转写生成纪要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BSC-AppliedIntelligence/aplec-notetaker 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-10"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-11-26 3 → 2026-12-09 6（+3）
+2026-11-26 3 → 2026-12-10 7（+4）
 
 
 ---

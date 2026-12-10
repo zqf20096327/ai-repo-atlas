@@ -1,6 +1,6 @@
 # alessandrolattao/FastFlowLM
 
-⭐ 18 · Makefile · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/alessandrolattao/FastFlowLM) · [官网](https://copr.fedorainfracloud.org/coprs/alessandrolattao/fastflowlm) · 个人维护
+⭐ 18 · Makefile · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/alessandrolattao/FastFlowLM) · [官网](https://copr.fedorainfracloud.org/coprs/alessandrolattao/fastflowlm) · 个人维护
 
 **为 Fedora/RHEL 系发行版打包 FastFlowLM，在 AMD NPU 上跑 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alessandrolattao/FastFlowLM 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-12-10"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-10 18 → 2026-12-09 18（+0）
+2026-11-11 18 → 2026-12-10 18（+0）
 
 
 ---

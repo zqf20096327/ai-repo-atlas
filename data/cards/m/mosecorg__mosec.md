@@ -1,6 +1,6 @@
 # mosecorg/mosec
 
-⭐ 905 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/mosecorg/mosec) · [官网](https://mosecorg.github.io/mosec/) · 组织维护
+⭐ 905 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mosecorg/mosec) · [官网](https://mosecorg.github.io/mosec/) · 组织维护
 
 **面向开发者的 ML 模型服务化框架，支持动态批处理与流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mosecorg/mosec 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-06", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-06", "2026-12-10"]
     y-axis "stars" 903 --> 907
     line [904, 905, 906, 905, 906, 905, 905]
 ```
 
-2026-11-10 904 → 2026-12-09 905（+1）
+2026-11-11 904 → 2026-12-10 905（+1）
 
 
 ---

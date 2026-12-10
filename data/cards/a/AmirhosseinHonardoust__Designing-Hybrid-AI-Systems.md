@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Designing-Hybrid-AI-Systems
 
-⭐ 23 · MIT · 推送 2026-07-03 · [GitHub](https://github.com/AmirhosseinHonardoust/Designing-Hybrid-AI-Systems) · 个人维护
+⭐ 22 · MIT · 推送 2026-07-03 · [GitHub](https://github.com/AmirhosseinHonardoust/Designing-Hybrid-AI-Systems) · 个人维护
 
 **Graph-Powered RAG 引擎的设计蓝图与工程经验文章**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Designing-Hybrid-AI-Systems 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-11", "2026-12-10"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-10 23 → 2026-12-09 23（+0）
+2026-11-11 23 → 2026-12-10 22（-1）
 
 
 ---

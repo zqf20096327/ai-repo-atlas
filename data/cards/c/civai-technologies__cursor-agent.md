@@ -1,6 +1,6 @@
 # civai-technologies/cursor-agent
 
-⭐ 136 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/civai-technologies/cursor-agent) · [官网](https://civai.co) · 组织维护
+⭐ 135 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/civai-technologies/cursor-agent) · [官网](https://civai.co) · 组织维护
 
 **Python 编码助手 Agent 框架：复刻 Cursor 式代码代理能力**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "civai-technologies/cursor-agent 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-09"]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-10"]
     y-axis "stars" 134 --> 138
-    line [137, 136, 135, 136, 136]
+    line [137, 136, 135, 136, 135]
 ```
 
-2026-11-10 137 → 2026-12-09 136（-1）
+2026-11-11 137 → 2026-12-10 135（-2）
 
 
 ---

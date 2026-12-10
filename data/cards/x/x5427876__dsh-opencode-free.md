@@ -1,6 +1,6 @@
 # x5427876/dsh-opencode-free
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护
 
 **DSH 插件：匿名或带密钥使用 OpenCode Zen 免费模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "x5427876/dsh-opencode-free 星数(近 9 点)"
-    x-axis ["2026-10-19", "2026-10-22", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-12", "2026-12-03", "2026-12-04", "2026-12-09"]
+    title "x5427876/dsh-opencode-free 星数(近 10 点)"
+    x-axis ["2026-10-20", "2026-10-22", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-12", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
     y-axis "stars" 3 --> 14
-    line [4, 5, 6, 7, 5, 10, 11, 12, 13]
+    line [4, 5, 6, 7, 5, 10, 11, 12, 13, 12]
 ```
 
-2026-10-19 4 → 2026-12-09 13（+9）
+2026-10-20 4 → 2026-12-10 12（+8）
 
 
 ---
