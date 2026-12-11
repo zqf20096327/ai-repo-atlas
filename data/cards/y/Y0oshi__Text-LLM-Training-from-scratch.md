@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Y0oshi/Text-LLM-Training-from-scratch 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-12-10"]
-    y-axis "stars" 10 --> 15
-    line [11, 13, 14, 13, 13]
+    title "Y0oshi/Text-LLM-Training-from-scratch 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-12-11"]
+    y-axis "stars" 12 --> 15
+    line [13, 14, 13, 13]
 ```
 
-2026-11-11 11 → 2026-12-10 13（+2）
+2026-11-12 13 → 2026-12-11 13（+0）
 
 
 ---

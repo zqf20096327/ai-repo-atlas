@@ -46,12 +46,12 @@ IIT Madras 海洋工程系 MAV 实验室发布的科研代码：以 KRISO 集装
 ```mermaid
 xychart-beta
     title "Shaadalam9/rl_ship_controller 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-10"]
+    x-axis ["2026-12-05", "2026-12-11"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-10 15（+0）
+2026-12-05 15 → 2026-12-11 15（+0）
 
 
 ---

@@ -46,12 +46,12 @@ TAESD 家族的纯 MLX 移植，覆盖 TAESD/TAESDXL/TAEF1/TAEF2/Z-Image/Qwen-Im
 ```mermaid
 xychart-beta
     title "IonDen/mlx-taef 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-11 13 → 2026-12-10 13（+0）
+2026-11-12 13 → 2026-12-11 13（+0）
 
 
 ---

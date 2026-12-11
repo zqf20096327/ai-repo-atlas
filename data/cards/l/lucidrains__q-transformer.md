@@ -45,12 +45,12 @@ Google DeepMind 论文《Q-Transformer: Scalable Offline Reinforcement Learning 
 ```mermaid
 xychart-beta
     title "lucidrains/q-transformer 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 405 --> 407
     line [406, 406]
 ```
 
-2026-11-11 406 → 2026-12-10 406（+0）
+2026-11-12 406 → 2026-12-11 406（+0）
 
 
 ---

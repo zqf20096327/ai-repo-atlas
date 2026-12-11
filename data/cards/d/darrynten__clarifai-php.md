@@ -41,6 +41,18 @@
 > L11: This is a 100% fully unit tested and (mostly) fully featured unofficial PHP
 > L82: Access is handled via oauth2.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darrynten/clarifai-php 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-10 25 → 2026-12-11 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `39abc7f7f8b6` · [字段定义](../../DATASET.md)*

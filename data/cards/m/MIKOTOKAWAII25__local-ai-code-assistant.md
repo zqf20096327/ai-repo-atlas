@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MIKOTOKAWAII25/local-ai-code-assistant 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-12-10"]
-    y-axis "stars" 123 --> 127
-    line [124, 125, 126, 126]
+    title "MIKOTOKAWAII25/local-ai-code-assistant 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
+    y-axis "stars" 124 --> 127
+    line [125, 126, 126]
 ```
 
-2026-11-11 124 → 2026-12-10 126（+2）
+2026-11-12 125 → 2026-12-11 126（+1）
 
 
 ---

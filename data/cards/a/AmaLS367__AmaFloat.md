@@ -40,6 +40,18 @@
 > L33: **AmaFloat** is a lossless compression codec and CUDA inference runtime for BF16 LLM weights written in pure Rust a
 > L40: - 🧩 **Drop-in `mistral.rs` ISQ codec (`--isq amaf`).** Integrated as `QuantMethod` / `IsqType::AmaFloat` so every `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmaLS367/AmaFloat 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-10 17 → 2026-12-11 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8ca9be1a1ecc` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Django/DRF 后端，提供规范化的业务数据管理、确定性身份解析
 
 ```mermaid
 xychart-beta
-    title "hamzahossainX/Bizora 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-10"]
+    title "hamzahossainX/Bizora 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-05 3 → 2026-12-10 4（+1）
+2026-12-05 3 → 2026-12-11 4（+1）
 
 
 ---

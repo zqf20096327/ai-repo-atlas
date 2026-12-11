@@ -45,12 +45,12 @@ Flutter 移动端 + Spring Boot 后端的营养分析平台：用户用相机拍
 ```mermaid
 xychart-beta
     title "nikhileshmeher0204/ScanMyFood 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-11 39 → 2026-12-10 39（+0）
+2026-11-12 39 → 2026-12-11 39（+0）
 
 
 ---

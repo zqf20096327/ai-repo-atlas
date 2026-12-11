@@ -42,6 +42,18 @@ ORCA 是面向射频集成电路（RFIC）元件的开源 EDA 工具链：从参
 > L31: 3. trains a PyTorch model to predict S-parameters from the geometry and frequency, with hyperparameters tuned by Op
 > L34: The whole flow is built on open-source tools, from layout to trained model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DI-PASSIONATE/ORCA 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `05abccaec65f` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L26: your main model a team of subagents, each pinned to the right model. It routes OpenCode's built-in
 > L196: |Roles|Registers `scout`, `builder`, `architect`, `reviewer` as subagents via `ctx.agent.transform`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuseferi/opencode-model-orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `233de222dabe` · [字段定义](../../DATASET.md)*

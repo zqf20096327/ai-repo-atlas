@@ -41,6 +41,18 @@ SkillsAllYouNeed 是一个可搜索、可过滤的参考目录，收录 Claude�
 > L18: **SkillsAllYouNeed** is a searchable, filterable reference directory of every first-party skill, capability, tool, 
 > L3: > The open registry of AI skills — ready-to-use capability definitions for Claude, Claude Code, ChatGPT, Codex, Open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frontsteplabs/SkillsAllYouNeed 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-10 26 → 2026-12-11 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `69c45946d9c2` · [字段定义](../../DATASET.md)*

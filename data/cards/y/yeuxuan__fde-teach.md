@@ -40,6 +40,18 @@
 > L7: > 一套面向零基础人群的 **Forward Deployed Engineer(前沿部署工程师)** 中文实战课。
 > L10: ## 📖 课程内容(9 模块 + 3 板块,41 页面)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yeuxuan/fde-teach 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2f6f58c8a381` · [字段定义](../../DATASET.md)*

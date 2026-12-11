@@ -41,6 +41,18 @@ AutoSci 将文献阅读、想法探索、实验执行与论文写作整合进一
 > L16: - **From understanding a field to publishing a paper** — Literature search, close reading, ideation, experiment des
 > L24: |**AutoSci Web Platform** *(New)*|**Active**|Cloud Personal Research Agent with persistent research space, Research
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PKU-DAIR/AutoSci 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 1745 --> 1747
+    line [1746, 1746]
+```
+
+2026-12-10 1,746 → 2026-12-11 1,746（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b92545b8fade` · [字段定义](../../DATASET.md)*

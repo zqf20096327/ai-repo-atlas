@@ -45,13 +45,13 @@ DeepDrone 是一个通过自然语言对话控制无人机的应用：Web 聊天
 
 ```mermaid
 xychart-beta
-    title "evangelosmeklis/deepdrone 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "evangelosmeklis/deepdrone 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 197 --> 200
-    line [198, 199]
+    line [198, 199, 199]
 ```
 
-2026-11-11 198 → 2026-12-10 199（+1）
+2026-11-12 198 → 2026-12-11 199（+1）
 
 
 ---

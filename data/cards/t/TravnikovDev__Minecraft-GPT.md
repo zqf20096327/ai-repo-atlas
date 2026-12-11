@@ -41,6 +41,18 @@
 > L36: Any other message goes to the model. The model picks one of the bot's commands and fills in its arguments. The comm
 > L70: - OpenAI is the one AI provider (see AI model and providers).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TravnikovDev/Minecraft-GPT 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-10 12 → 2026-12-11 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b6ef99b74bed` · [字段定义](../../DATASET.md)*

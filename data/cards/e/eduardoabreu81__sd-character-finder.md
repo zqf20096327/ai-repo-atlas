@@ -45,12 +45,12 @@ Stable Diffusion WebUI（A1111 与 Forge，含 Forge Neo）的扩展，内置离
 ```mermaid
 xychart-beta
     title "eduardoabreu81/sd-character-finder 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-10"]
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-11"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-10 19（+1）
+2026-11-16 18 → 2026-12-11 19（+1）
 
 
 ---

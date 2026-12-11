@@ -2,9 +2,9 @@
 
 ⭐ 6,696 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**清除自生成图像/视频/音频中 AI 水印与溯源元数据的 CLI**
+**为自生成内容移除可见/隐形 AI 水印与溯源元数据的工具**
 
-面向用户自生成内容的 Python 库与 CLI，处理可见 AI 标记（如 Gemini 星标、各厂商文字标）、不可见像素水印（本地格式扰动或扩散重生成）、兼容的公开音频水印，以及 C2PA/EXIF/XMP/IPTC 元数据。支持逐目录批量处理、视频选择性 GOP 流拷贝、文本溯源清理。按功能划分 extras 安装；不可见图像去除需 CUDA。作者声明仅限自有内容的合法使用，并提示部分地区（含中国）限制去除 AI 标签。另有 raiw.cc 托管服务。
+以 Python 库、CLI 与 agent skill 形式发布，针对用户自生成的图像、视频、音频与文本：识别并移除已知可见 AI 标记（Gemini sparkle、Sora/Veo/Kling 等十余种视频标记）、剥离 C2PA/EXIF/XMP/IPTC 与 TC260 AIGC 元数据、通过扩散重生成或局部修补干扰隐形像素水印（需 CUDA）、检测与清理兼容的公开音频水印，并提供基于像素的 10 提供商来源分类。安装采用 uv tool 的 extras 按需组合；官方另有托管服务提供免费与付费档位。声明仅限对自有内容的合法使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖图像/视频/音频/文本四类介质的溯源识别与清理
-- 可见标记去除（Gemini、Sora、Veo、可灵等注册标记）与 C2PA/EXIF/XMP 元数据剥离
-- 不可见水印去除经扩散重生成，需 CUDA；音频支持 AudioSeal/wavmark 等方案检测
-- 可作为 agent skill 安装（Claude Code/Codex/Cursor 等）
+- 图像/视频/音频/文本四类内容的 AI 水印与 C2PA 等元数据处理
+- 兼容公开音频水印检测（AudioSeal、wavmark、perth、silentcipher）
+- 像素来源分类器独立发行于 Hugging Face（67 MB，CPU 运行）
+- 可作 agent skill 安装到 Claude Code、Codex、Cursor 等 agent
 
 ## 适用场景
 
-- 清理我自己生成的图片上残留的 Gemini 可见水印
-- 批量剥离导出视频里的 AIGC 元数据标签
-- 检查音频文件是否带可检测的公开水印并清理
+- 清理我自己用 AI 生成的图片上的可见水印和元数据
+- 批量检测并移除视频里的 AI 标记与 AIGC 标签
+- 检查音频文件是否带公开模型的水印并清理
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: Remove AI provenance marks from images, video, and audio you generated yourself:
-> L16: npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents
-> L73: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
+> L6: - invisible pixel watermarks through direct local-format disruption or diffusion regeneration;
+> L60: |Classify likely AI provider and model version from pixels (opt-in, not provenance)|`classify-source`|No|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wiltodelta/remove-ai-watermarks 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 6319 --> 6730
-    line [6353, 6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6601, 6618, 6633, 6650, 6655, 6665, 6671, 6696]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 6328 --> 6729
+    line [6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6601, 6618, 6633, 6650, 6655, 6665, 6671, 6696, 6696]
 ```
 
-2026-11-11 6,353 → 2026-12-10 6,696（+343）
+2026-11-12 6,361 → 2026-12-11 6,696（+335）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `87663d4190a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `56c0c276b6c1` · [字段定义](../../DATASET.md)*

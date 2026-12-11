@@ -46,13 +46,13 @@ Tauri + Spring Boot 构建的 Windows 桌面应用：只读采集聚合 Boss 直
 
 ```mermaid
 xychart-beta
-    title "banbanzhige/zeqi 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "banbanzhige/zeqi 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 15 --> 250
-    line [34, 231]
+    line [34, 231, 231]
 ```
 
-2026-12-09 34 → 2026-12-10 231（+197）
+2026-12-09 34 → 2026-12-11 231（+197）
 
 
 ---

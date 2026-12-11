@@ -45,13 +45,13 @@ Conifer 是一个 LLM API 网关，提供单一 API key 与 base URL，背后聚
 
 ```mermaid
 xychart-beta
-    title "ConiferKit/use-conifer 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "ConiferKit/use-conifer 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-11 49 → 2026-12-10 50（+1）
+2026-11-12 50 → 2026-12-11 50（+0）
 
 
 ---

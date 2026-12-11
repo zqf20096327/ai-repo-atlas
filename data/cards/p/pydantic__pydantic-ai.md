@@ -2,9 +2,9 @@
 
 ⭐ 21,623 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
 
-**Python AI Agent SDK：为开发者提供类型安全的模型接入与 Agent 构建**
+**Python 类型安全的 AI Agent SDK：构建、运行与评测 AI 应用**
 
-Pydantic AI 定位为 Python AI SDK，提供类型化的 Agent 循环，模型通过字符串切换并支持失败回退。同一 Agent 可运行于 Web 前端、终端、语音通话、后台队列或 GitHub Actions。核心机制包括结构化输出、类型化依赖注入与工具、capability 组合单元，以及 Harness 能力库（记忆、护栏、子 Agent、持久化）。配套 Pydantic Evals 评测、Pydantic Graph 类型化控制流、Logfire 可观测与 Gateway 统一密钥。通过 uv 安装，内置 'test' 模型可无 API key 起步。
+Pydantic AI 是一个 Python AI SDK，提供带类型约束的 agent 循环，模型可通过字符串切换并支持失败回退。同一 agent 可部署于 Web 前端、终端、语音通话、后台队列等场景，覆盖结构化数据抽取、实时语音、图像生成与嵌入。配套 Pydantic AI Harness 提供记忆、guardrails、子 agent、持久化等能力，另有 Evals 评测、Graph 控制流、Logfire 可观测性与 Gateway 统一接入等独立包。安装基于 uv/pip，无需 API key 即可用内置 test 模型起步。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ Pydantic AI 定位为 Python AI SDK，提供类型化的 Agent 循环，模型�
 
 ## 能力要点
 
-- 任意模型一套 Python API，字符串切换并内置回退
-- 端到端类型化：结构化输出、依赖注入与工具参数校验
-- capability 单元组合工具、指令、钩子与模型设置
-- 十种持久化执行引擎支持长时间运行的 Agent
+- 类型端到端：结构化输出、类型化依赖注入与工具签名校验
+- 模型以字符串切换，支持多 provider 与失败回退
+- 十种持久化引擎（Temporal/DBOS/Prefect 等）支持 durable execution
+- OpenTelemetry 原生埋点，配合 Logfire/Evals 做追踪与评测
 
 ## 适用场景
 
-- 构建需要类型校验的结构化数据提取 Agent
-- 在终端运行完整的编码 Agent（Pax TUI）
-- 将同一 Agent 接入实时语音会话
-- 在 Temporal 等引擎上运行可恢复的后台 Agent 工作流
+- 构建带类型校验的结构化数据抽取 agent
+- 在终端或 Web 前端部署编码 agent
+- 将 agent 运行于持久化工作流以处理长任务
+- 对 agent 输出与工具调用轨迹做数据集/线上评测
 
 ## 场景标签
 
@@ -45,21 +45,21 @@ Pydantic AI 定位为 Python AI SDK，提供类型化的 Agent 循环，模型�
 ## 证据(README 行号)
 
 > L18: **Pydantic AI** is the Python AI SDK: a typed, extensible agent loop with every model a string swap away, and anoth
-> L158: - **Any model, one Python API.** Virtually every model and provider (OpenAI, Anthropic, Google, Bedrock, Azure AI 
-> L164: - **Batteries, composably.** One primitive, the capability, bundles tools, instructions, hooks, and model settings
+> L20: **Pydantic AI Harness** has everything an agent needs for complex, long-running work, snapped on as capabilities, f
+> L164: - **Any model, one Python API.** Virtually every model and provider (OpenAI, Anthropic, Google, Bedrock, Azure AI 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pydantic/pydantic-ai 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 21098 --> 21670
-    line [21145, 21173, 21194, 21209, 21224, 21247, 21261, 21278, 21295, 21316, 21328, 21337, 21357, 21388, 21415, 21431, 21436, 21452, 21476, 21503, 21521, 21545, 21548, 21556, 21591, 21623]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 21128 --> 21668
+    line [21173, 21194, 21209, 21224, 21247, 21261, 21278, 21295, 21316, 21328, 21337, 21357, 21388, 21415, 21431, 21436, 21452, 21476, 21503, 21521, 21545, 21548, 21556, 21591, 21623, 21623]
 ```
 
-2026-11-11 21,145 → 2026-12-10 21,623（+478）
+2026-11-12 21,173 → 2026-12-11 21,623（+450）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8c6a88431ee2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `92461d57f938` · [字段定义](../../DATASET.md)*

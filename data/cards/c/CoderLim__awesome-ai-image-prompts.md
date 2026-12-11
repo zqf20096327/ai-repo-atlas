@@ -41,6 +41,18 @@
 > L53: ## Browse by category
 > L96: 1. Browse a category and choose a prompt that matches your creative goal.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoderLim/awesome-ai-image-prompts 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-10 30 → 2026-12-11 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9a5ecc46a5cc` · [字段定义](../../DATASET.md)*

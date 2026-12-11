@@ -46,12 +46,12 @@ Claude Code 插件，由两部分组成：agy-bridge 脚本包装 Google Antigra
 ```mermaid
 xychart-beta
     title "davdittrich/delegate-agy 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-11 20 → 2026-12-10 21（+1）
+2026-11-12 20 → 2026-12-11 21（+1）
 
 
 ---

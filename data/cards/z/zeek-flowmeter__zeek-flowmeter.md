@@ -40,6 +40,18 @@
 > L3: FlowMeter computes flow features for every connection Zeek tracks and writes them to `flowmeter.log`. It started as 
 > L5: The features cover layer 3 and 4: packet counts and sizes, header and payload sizes, inter-arrival times, TCP flags,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeek-flowmeter/zeek-flowmeter 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
+```
+
+2026-12-10 62 → 2026-12-11 62（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c13cbf42f342` · [字段定义](../../DATASET.md)*

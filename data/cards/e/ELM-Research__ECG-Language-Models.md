@@ -46,12 +46,12 @@ ECG-语言模型（ELM）的训练与评测研究框架：支持 Llava 式投影
 ```mermaid
 xychart-beta
     title "ELM-Research/ECG-Language-Models 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-11 20 → 2026-12-10 20（+0）
+2026-11-12 20 → 2026-12-11 20（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saratbanik/Hand-Gesture-Recognition-Model 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-11 5 → 2026-12-10 6（+1）
+2026-11-12 5 → 2026-12-11 6（+1）
 
 
 ---

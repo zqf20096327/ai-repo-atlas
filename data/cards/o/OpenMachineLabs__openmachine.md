@@ -41,6 +41,18 @@ OpenMachine 是面向 AI 编码/ML agent 的跨机器记忆与技能共享基础
 > L20:  Works with Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode and 9 more.
 > L27: |**Memory**|Every job is remembered. What any agent learns on any machine, all your agents can use.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenMachineLabs/openmachine 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-10 52 → 2026-12-11 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9804d26a918c` · [字段定义](../../DATASET.md)*

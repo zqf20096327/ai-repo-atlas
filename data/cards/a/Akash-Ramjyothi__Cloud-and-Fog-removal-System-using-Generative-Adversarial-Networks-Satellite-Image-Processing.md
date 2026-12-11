@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Akash-Ramjyothi/Cloud-and-Fog-removal-System-using-Generative-Adversarial-Networks-Satellite-Image-Processing 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-11 14 → 2026-12-10 13（-1）
+2026-11-12 14 → 2026-12-11 13（-1）
 
 
 ---

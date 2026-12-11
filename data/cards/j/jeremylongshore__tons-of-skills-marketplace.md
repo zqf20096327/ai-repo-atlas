@@ -2,15 +2,15 @@
 
 ⭐ 2,989 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**模型无关的 agent 技能市场，含 ccpi 包管理器**
+**面向 agent 的技能插件市场：428 插件、2716 技能与 ccpi CLI**
 
-由 Intent Solutions 运营的 agent 技能平台：以 harness-free 的规范技能层为源，通过经验证的适配器投影到 Claude Code 等运行环境；收录 428 个目录插件、2,716 个技能、19 个分类。提供 ccpi CLI（pnpm/npm 分发）与 Claude Code 内一条命令安装整个市场。外部插件默认镜像托管，源仓库保持权威，内容锁定文件固定上游作者、许可与 commit。仓库脚手架为 MIT 许可，各插件保留自身许可。
+由 intentsolutions.io LLC 运营的模型无关 agent 技能市场，收录 428 个目录插件、2,716 个去重技能、355 个 agent 定义，按 19 个类别组织。核心机制包括：无 harness 依赖的规范技能层（canonical layer）、机器生成的适配器（Claude Code 为当前唯一经验证的原生 harness）、镜像默认的外部插件托管（记录上游作者/许可/锁定 commit）。安装方式为 Claude Code 内一条 marketplace 命令，或通过 npm 发布的 ccpi CLI 安装技能包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- harness-free 规范技能层，Claude Code 为当前经原生验证的运行环境
-- ccpi CLI 与 Claude Code 内 /plugin marketplace add 一条命令安装
-- 428 插件 / 2,716 技能 / 19 分类，每个数字附可复现命令
-- 镜像默认托管：上游源锁定、贡献回传上游而非改镜像
+- 428 个目录插件、2,716 个去重技能、19 个类别，每项计数附可复现命令
+- ccpi CLI 通过 npm 全局安装，可一键安装技能包（如 devops-automation-pack）
+- 规范技能层 harness-free，生成适配器与上游镜像分离为四类工件
+- 镜像默认托管：上游作者、许可与锁定 commit 记录在镜像内
 
 ## 适用场景
 
-- 为 Claude Code agent 批量安装 DevOps、安全等类别的技能包
-- 按类别或按任务浏览与检索 agent 技能目录
-- 将自己的技能插件提交到市场并获得来源归档
+- 在 Claude Code 中一键接入插件市场并安装技能包
+- 按类别或按任务浏览和下载 agent 技能合集
+- 为自研 agent harness 评估接入规范技能层的路径
 
 ## 场景标签
 
- · 领域:LLM 生态/agent 技能市场
+ · 领域:开发者工具/LLM 生态
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
-> L54: |428|catalog plugins (catalog-entry cohort)|`node scripts/generate-readme-toc.mjs` over `marketplace.extended.json`
-> L100: The 19 categories below link into the live marketplace. Plugin counts are the catalog-entry cohort — regenerated f
+> L55: |2,716|marketplace-visible skills (distinct)|`node -e "import('./scripts/corpus-resolver.mjs').then(m=>console.log(
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jeremylongshore/tons-of-skills-marketplace 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2908 --> 2996
-    line [2915, 2916, 2918, 2922, 2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974, 2976, 2980, 2989]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2909 --> 2996
+    line [2916, 2918, 2922, 2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974, 2976, 2980, 2989, 2989]
 ```
 
-2026-11-11 2,915 → 2026-12-10 2,989（+74）
+2026-11-12 2,916 → 2026-12-11 2,989（+73）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1efd4aab13c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a4a18eebc21f` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: - **过街意图（Intention）**：`crossing` / `not-crossing`
 > L28: 3. **帧级空间图（GATv2）**：每帧包含行人、邻近车辆与人行横道节点，并用自车归一化车速通过 EgoFiLM 调制全部节点特征，再经过两层 GATv2 聚合空间关系。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ryshcyn/pie-pedestrian-intention 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `7b762cab4845` · [字段定义](../../DATASET.md)*

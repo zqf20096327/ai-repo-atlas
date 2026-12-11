@@ -45,13 +45,13 @@ CoordClaw 是运行于 OpenClaw 运行时之上的多智能体协作系统：团
 
 ```mermaid
 xychart-beta
-    title "CoordClaw/CoordClaw 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 160 --> 163
-    line [161, 162, 162]
+    title "CoordClaw/CoordClaw 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 161 --> 163
+    line [162, 162]
 ```
 
-2026-11-11 161 → 2026-12-10 162（+1）
+2026-11-12 162 → 2026-12-11 162（+0）
 
 
 ---

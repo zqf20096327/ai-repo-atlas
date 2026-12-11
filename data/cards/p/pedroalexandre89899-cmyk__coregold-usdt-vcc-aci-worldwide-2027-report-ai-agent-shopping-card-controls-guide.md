@@ -41,6 +41,18 @@
 > L10: Whether you are using AI shopping assistants to track international deals, ordering overseas goods across global st
 > L37: Visit the **CoreGold Official Platform**: https://app.coregold.io/signup?invite_code=ADvlj9b, register using your r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-10 20 → 2026-12-11 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `639dcc449137` · [字段定义](../../DATASET.md)*

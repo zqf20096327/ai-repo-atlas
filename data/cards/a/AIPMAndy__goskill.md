@@ -46,12 +46,12 @@ GoSkill 是一个轻量 Python 库/OpenClaw Skill，把任务从一次性调用�
 ```mermaid
 xychart-beta
     title "AIPMAndy/goskill 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-11 63 → 2026-12-10 63（+0）
+2026-11-12 63 → 2026-12-11 63（+0）
 
 
 ---

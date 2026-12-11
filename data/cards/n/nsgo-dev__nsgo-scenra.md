@@ -40,6 +40,18 @@
 > L11:  A desktop app and flow designer where you design an app's screens and flow charts by talking with an AI assistant 
 > L23: - Talk to a coding agent you already use, such as Claude Code, Codex, pi or CodeBuddy Code; it asks what it needs, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nsgo-dev/nsgo-scenra 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-10 35 → 2026-12-11 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `61b580e36a9c` · [字段定义](../../DATASET.md)*

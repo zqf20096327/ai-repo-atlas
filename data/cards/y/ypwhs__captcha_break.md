@@ -41,6 +41,18 @@
 > L3: 本项目会通过 Keras 搭建一个深度卷积神经网络来识别 captcha 验证码，建议使用显卡来运行该项目。
 > L5: 下面的可视化代码都是在 `jupyter notebook` 中完成的，如果你希望写成 python 脚本，稍加修改即可正常运行，当然也可以去掉这些可视化代码。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ypwhs/captcha_break 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2817 --> 2819
+    line [2818, 2818]
+```
+
+2026-12-10 2,818 → 2026-12-11 2,818（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `fba8fc91730d` · [字段定义](../../DATASET.md)*

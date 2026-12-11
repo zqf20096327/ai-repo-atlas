@@ -45,12 +45,12 @@ Flask Web 应用：用 youtube-transcript-api 抓取视频字幕，调用 OpenAI
 ```mermaid
 xychart-beta
     title "nicktill/YTRecap 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-11 43 → 2026-12-10 43（+0）
+2026-11-12 43 → 2026-12-11 43（+0）
 
 
 ---

@@ -4,7 +4,7 @@
 
 **自托管 LLM 工具调用的可靠性层与代理服务**
 
-面向自托管模型的工具调用可靠性框架：以代理服务器、WorkflowRunner 循环运行器、可组合中间件三种方式使用，提供响应校验、畸形工具调用抢救解析（支持 Mistral/Qwen 格式）、带纠错提示的重试循环等护栏。代理兼容 OpenAI chat-completions 与 Anthropic Messages 两种 API，可接入现有客户端；另提供 SlotWorker 共享推理槽队列。自述非多 agent 编排器、非编码 harness，代理模式不做会话压缩与调用方鉴权。
+面向自托管 LLM 的工具调用可靠性框架：提供三种使用方式——作为通用代理服务器（同时支持 OpenAI chat-completions 与 Anthropic Messages API，可插入任意客户端与本地模型服务器之间）、作为 Python 库的 WorkflowRunner 结构化 agent 循环（管理提示、工具执行、上下文压缩），以及可在自建循环中组合的中间件。核心机制包括响应校验、错误格式救援解析（JSON 代码块、Mistral/Qwen 格式）、带错误跟踪的重试循环。支持 llama-server、Ollama、Llamafile、vLLM、Anthropic 等后端；提供独立分发的 Proxy 安装包，主机无需 Python。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 独立代理进程（forge-proxy）无需宿主 Python，兼容 OpenAI/Anthropic 两种 API
-- 畸形工具调用抢救解析（JSON code fence、Mistral [TOOL_CALLS]、Qwen XML）
-- 支持 llama.cpp/llama-server、Ollama、Llamafile、vLLM、Anthropic 多后端
-- SlotWorker 提供优先级队列与自动抢占的共享推理槽
+- Drop-in 代理同时兼容 OpenAI 与 Anthropic Messages API，客户端无需改写
+- 救援解析支持 Mistral [TOOL_CALLS]、Qwen <tool_call> 等非标准工具调用格式
+- 校验失败时带错误关联的重试机制（默认 3 次）
+- SlotWorker 提供共享推理槽的优先队列与自动抢占
 
 ## 适用场景
 
-- 为本地 8B 模型的工具调用增加校验与重试护栏
-- 不改代码地给 opencode/aider/Continue 等现有编码代理套上护栏
-- 构建多步结构化 agent 工作流并管理上下文压缩
-- 多 agent 场景下多个工作流共享一个 GPU 推理槽
+- 为 opencode/aider/Cline 等现有编码工具的本地模型调用加一层可靠性防护
+- 用 8B 本地模型跑多步 agent 工作流并约束步骤顺序
+- 多 agent 架构中让多个工作流共享单个 GPU 推理槽
+- 在不改 Python 代码的情况下给现有客户端套上工具调用校验
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "antoinezambelli/forge 星数(近 12 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
     y-axis "stars" 2267 --> 2273
     line [2269, 2270, 2268, 2269, 2268, 2271, 2272, 2271, 2272, 2270, 2271, 2271]
 ```
 
-2026-11-11 2,269 → 2026-12-10 2,271（+2）
+2026-11-12 2,269 → 2026-12-11 2,271（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `066d451d4eee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `01cb1b0ccd2d` · [字段定义](../../DATASET.md)*

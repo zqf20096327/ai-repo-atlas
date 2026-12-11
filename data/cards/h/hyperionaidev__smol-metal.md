@@ -41,6 +41,18 @@
 > L5: `smol-metal` runs massive Mixture-of-Experts language models on constrained Apple Silicon Macs (starting at **8 GB u
 > L37: Requires macOS on Apple Silicon (M1/M2/M3/M4), Xcode Command Line Tools, CMake ≥ 3.20, and a built `llama.cpp` chec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hyperionaidev/smol-metal 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-10 37 → 2026-12-11 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e1f63ed2420a` · [字段定义](../../DATASET.md)*

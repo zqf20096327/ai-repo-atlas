@@ -40,6 +40,18 @@
 > L21: …plus an **Executive Pulse Summary** that captures the momentum of your project in two sentences.
 > L62:   my-project · main · 20 commits · gemini:gemini-2.5-flash
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azzammohammadalazzam4-maker/git-pulse 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `301d25afbe4a` · [字段定义](../../DATASET.md)*

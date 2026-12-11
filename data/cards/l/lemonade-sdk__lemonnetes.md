@@ -45,13 +45,13 @@ Lemonnetes（简称 l8s）是一个实验性原型项目，目标是让团队通
 
 ```mermaid
 xychart-beta
-    title "lemonade-sdk/lemonnetes 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-10"]
+    title "lemonade-sdk/lemonnetes 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-10 5（+1）
+2026-12-05 4 → 2026-12-11 5（+1）
 
 
 ---

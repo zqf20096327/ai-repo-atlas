@@ -45,12 +45,12 @@ FacePlugin 的 Flutter 插件，在设备本地运行人脸检测、被动活体
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-11"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-25 25 → 2026-12-10 26（+1）
+2026-11-25 25 → 2026-12-11 26（+1）
 
 
 ---

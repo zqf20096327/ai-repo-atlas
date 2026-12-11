@@ -2,9 +2,9 @@
 
 ⭐ 5,301 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manavarya09/design-extract) · [官网](https://www.designlang.app) · 个人维护
 
-**一条命令提取任意网站设计系统，输出 tokens 供 AI 编辑器使用**
+**一行命令提取任意网站设计系统，供 Tailwind/Figma/AI 编辑器使用**
 
-开源设计系统提取器：用 headless 浏览器读取任意在线网站的 colours、type、spacing、radii、shadows、motion 与组件结构，输出 W3C DTCG tokens、Tailwind config、shadcn 主题、CSS/Figma variables、DESIGN.md 文件与提示词包等 17+ 文件。附带 MCP server 与 Claude Code 插件（11 个斜杠命令），使 Cursor、Claude Code 等 agent 按品牌风格生成 UI；另提供整站爬取、克隆保真度评分、WCAG 对比度检查与设计 DNA 排序等子命令。需 Node.js 20+，无需账号与 API key。
+开源设计系统提取 CLI（npm 包 designlang）：用无头浏览器读取目标 URL 的实时 DOM，输出 17+ 文件——W3C DTCG tokens、Tailwind 配置、shadcn 主题、Figma 变量、动效 tokens、DESIGN.md 与提示词包。附 MCP server 供 Claude Code/Cursor 等编辑器调用，另提供整站爬取去重、克隆保真度测量、设计空间定位（dna）、generic 评分与 UI 品牌校验（可接 CI）等子命令。需 Node 20+，无需账号或 API key。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 一条 npx 命令输出 DTCG tokens、Tailwind、shadcn、Figma variables 等 17+ 文件
-- 内置 MCP server 与 Claude Code 插件（11 个斜杠命令）供 agent 调用
-- slop/verify-ui/fidelity/dna 等子命令提供通用度评分、品牌一致性校验与克隆保真度度量
-- 可注册为 agent skill（40+ agents）
+- npx 一条命令输出 DTCG tokens、Tailwind、shadcn、Figma 变量与提示词包
+- 内置 MCP server 与 11 个 Claude Code 插件斜杠命令
+- 整站爬取按覆盖率选出站点级 token，OKLab 合并近似色
+- 克隆保真度评分（视觉像素差 + 动效对比）与修正计划
 
 ## 适用场景
 
-- 提取竞品或参考网站的设计 tokens 用于自己的前端项目
-- 让 Cursor/Claude Code 生成符合目标品牌风格的 UI
-- 在 CI 中校验界面与品牌规范的一致性（drift 时退出码 1）
-- 度量克隆站点与原站的视觉与动效保真度
+- 把竞品或参考站的设计规范转成自己项目的 token 体系
+- 让 Cursor/Claude Code 等 agent 基于提取的品牌 token 生成 UI
+- 用 verify-ui/slop 在 CI 中校验页面是否符合品牌规范
+- 测量克隆站与原站的视觉与动效保真度
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: **designlang is an open-source design system extractor.** It reads any live website's design system (colours, type,
 > L27: **designlang** points a headless browser at any URL and reads the design system off the live DOM. One command emits
-> L42: Needs Node.js 20 or later. No account, no API key.
+> L232: > Prefer raw MCP tools? The CLI ships an MCP server that extracts live URLs:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Manavarya09/design-extract 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 5020 --> 5326
-    line [5045, 5060, 5078, 5088, 5100, 5119, 5137, 5153, 5161, 5173, 5183, 5187, 5195, 5209, 5222, 5224, 5230, 5236, 5242, 5253, 5264, 5273, 5274, 5279, 5289, 5301]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 5036 --> 5325
+    line [5060, 5078, 5088, 5100, 5119, 5137, 5153, 5161, 5173, 5183, 5187, 5195, 5209, 5222, 5224, 5230, 5236, 5242, 5253, 5264, 5273, 5274, 5279, 5289, 5301, 5301]
 ```
 
-2026-11-11 5,045 → 2026-12-10 5,301（+256）
+2026-11-12 5,060 → 2026-12-11 5,301（+241）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `761ad40fd44f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `5714cdb1c448` · [字段定义](../../DATASET.md)*

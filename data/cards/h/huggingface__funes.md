@@ -2,9 +2,9 @@
 
 ⭐ 813 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/funes) · 组织维护
 
-**为 AI 编码 agent 索引并检索历史会话的可持久化记忆工具**
+**AI 编码代理的持久化会话记忆库：索引并召回历史会话**
 
-funes 将多个编码 agent 的历史会话解析为统一的 turns 格式，分块后写入本地 Lance 数据集，用本地嵌入模型做向量检索并与 BM25 融合、以 cross-encoder 重排，供 agent 在任务中通过 recall 工具调取过往决策与依据。记忆可作为数据集发布到 Hugging Face Hub，支持跨 agent、跨机器共享；推送前有凭证脱敏门控。安装脚本覆盖 Linux/macOS/Windows，通过 `funes add` 接入支持的 agent。
+跨多个 AI 编码代理索引过去的会话记录，写入本地 Lance 数据集并用固定本地嵌入模型向量化；召回时融合向量与 BM25 检索、经交叉编码器重排。记忆可发布为 Hugging Face 数据集供他人或其他机器召回，发布时有凭据脱敏门控。支持 Claude Code、Codex 等代理集成，提供 recall/get/ask/push 等 CLI 命令与 MCP 模式；自身不含生成模型，回答需借用代理完成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ funes 将多个编码 agent 的历史会话解析为统一的 turns 格式，分
 
 ## 能力要点
 
-- 一次索引、多 agent 共享：每个命中标注来源 agent
-- 本地嵌入+BM25 融合检索，cross-encoder 重排
-- 记忆以数据集形式发布/读取 Hugging Face Hub，默认私有
-- 发布门控自动脱敏凭证，无法脱敏的内容被扣留
+- 多代理共享单一记忆库，每次命中标注来源代理
+- 向量+BM25 融合检索并经交叉编码器重排
+- 记忆发布为 Hugging Face 数据集，私有默认，带凭据脱敏门控
+- 会话边界自动索引，代理可自发调用 recall
 
 ## 适用场景
 
-- 让编码 agent 在任务中自动调取此前会话的决策与理由
-- 团队把决策过程作为数据集共享，供他人 recall
-- 在 Claude Code 与 Codex 等不同 agent 间切换而不丢失历史
+- 让编码代理在任务中回忆此前的决策与理由
+- 在不同代理（Claude Code/Codex）之间延续工作上下文
+- 将团队工作过程作为数据集发布共享并供他人检索
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ funes 将多个编码 agent 的历史会话解析为统一的 turns 格式，分
 ## 证据(README 行号)
 
 > L5: **Durable memory for your AI coding agents.** `funes` indexes your past sessions across all of them
-> L149: `funes add` runs one loop: **index** what you've done, **recall** it when it matters — and index what
-> L152: with a pinned local model; recall fuses vector + BM25 search, and reranks the pool with a cross-encoder.
+> L88: Models work the same way. funes runs pinned local embedding and reranking models, but no generative
+> L152: is parsed into a generic turn/block shape, chunked, written to a local Lance dataset, and embedded
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huggingface/funes 星数(近 22 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 569 --> 835
-    line [591, 592, 593, 594, 595, 597, 598, 600, 601, 602, 603, 602, 606, 604, 608, 610, 652, 766, 790, 803, 807, 813]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 570 --> 835
+    line [592, 593, 594, 595, 597, 598, 600, 601, 602, 603, 602, 606, 604, 608, 610, 652, 766, 790, 803, 807, 813, 813]
 ```
 
-2026-11-11 591 → 2026-12-10 813（+222）
+2026-11-12 592 → 2026-12-11 813（+221）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3d9c33c0fbce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8d20a9abe632` · [字段定义](../../DATASET.md)*

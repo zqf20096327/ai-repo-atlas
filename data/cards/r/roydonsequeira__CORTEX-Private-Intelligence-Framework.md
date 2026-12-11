@@ -40,6 +40,18 @@
 > L3: Quietpost is a local AI agent designed around the limits of 7B models. A FastAPI server plans each request, calls sa
 > L20: So the rules that matter don't live in the prompt. Which tools a turn may use, whether a file may be written, which
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roydonsequeira/CORTEX-Private-Intelligence-Framework 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `fa282e590e9d` · [字段定义](../../DATASET.md)*

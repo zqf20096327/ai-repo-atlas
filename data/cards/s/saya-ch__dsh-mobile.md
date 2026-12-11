@@ -2,9 +2,9 @@
 
 ⭐ 1,075 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 用户提供手机远程访问的插件与 Android App**
+**让手机远程使用电脑上 DeepSeek Harness 的插件与 Android App**
 
-以 DeepSeek Harness 社区插件形式提供的远程访问组件：手机通过局域网或 Tailscale Funnel、cpolar、cloudflared、自建 FRP、反向代理、实验性 iroh 等通道连接电脑，继续使用电脑端的会话、工作区、消息和工具，不修改 Harness 源码。客户端形态包括 Android 10+ 原生 App、iOS/iPadOS 主屏幕 PWA 与 Windows alpha 预览客户端（WebView2 外壳）。安全机制含独立 HTTPS、设备配对授权、固定私有 CA 与凭据 Keystore 存储；支持扫码/链接配对、设备管理、诊断报告与网页推送，可用 `/mobile <需求>` 在 DSH 对话中定制手机端界面。
+DSH Mobile 是 DeepSeek Harness 的社区插件，提供独立的移动 HTTPS 入口与设备配对机制，使手机浏览器或 Android App 能继续使用电脑上的会话、工作区、消息和工具。连接支持局域网，以及 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、托管 Caddy 和实验性 iroh 等远程通道。原生 App 正式支持 Android 10+，iOS/iPadOS 走主屏幕 Web App（PWA），另有 Windows 客户端 alpha 预览。插件不修改 DeepSeek Harness 源码，支持网页推送、任务通知、一键诊断与多设备管理。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 六种远程通道与局域网访问，插件托管通道组件下载与配置
-- 扫码/链接/密钥配对、多设备列表与电脑端授权撤销
-- 移动界面适配：触屏布局、多语言（8 种）、平板宽屏常驻侧栏
-- iOS/iPadOS 主屏幕 PWA 网页推送与 Android 原生任务通知
+- 六种远程通道加局域网，配对二维码/链接/密钥一次配对
+- 独立 HTTPS 与设备配对，凭据存 Keystore，支持远程撤销设备
+- iPhone/iPad 主屏幕 Web App 支持网页推送（iOS 18.4+）
+- DSH 对话内用 /mobile 定制手机端界面
 
 ## 适用场景
 
-- 离开电脑时用手机继续查看和操作电脑端的 DeepSeek Harness 会话
-- 同一 Wi-Fi 下手机低延迟访问电脑工作区
-- iPhone/iPad 免装原生 App 以主屏幕 Web App 方式使用并接收推送
-- 无域名或无公网入站条件下选配远程通道（iroh/cloudflared 等）
+- 在手机上继续操作电脑里的 DSH 会话和工作区
+- 手机离开电脑所在网络时通过隧道远程访问
+- 接收任务完成与待输入提醒的通知
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/AI agent 移动访问
 
 ## 证据(README 行号)
 
 > L49: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
-> L94: 先在电脑安装插件，再用 Android App 或手机浏览器配对。按你使用的 DSH 选择安装方式。
+> L29: > DSH Mobile 是 DeepSeek Harness 社区插件，原生 App 目前正式支持 Android；另有 **Windows 客户端（alpha 预览）**，支持 Windows 10 / 11 x64：下载安装
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "saya-ch/dsh-mobile 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "saya-ch/dsh-mobile 星数(近 14 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 998 --> 1082
-    line [1005, 1010, 1015, 1017, 1021, 1029, 1039, 1047, 1052, 1060, 1065, 1069, 1075]
+    line [1005, 1010, 1015, 1017, 1021, 1029, 1039, 1047, 1052, 1060, 1065, 1069, 1075, 1075]
 ```
 
-2026-11-26 1,005 → 2026-12-10 1,075（+70）
+2026-11-26 1,005 → 2026-12-11 1,075（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bf3dd5eb0c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3d5f1bfc0364` · [字段定义](../../DATASET.md)*

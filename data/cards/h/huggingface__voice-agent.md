@@ -41,6 +41,18 @@
 > L6: Talk to a small pixel mascot on your desktop: it launches coding jobs in the background, answers *"how is it going?"
 > L72: |`src/voice_agent/realtime.py`|Client for the OpenAI-Realtime-compatible HF-voice endpoint (24 kHz PCM16 mono).|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/voice-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-10 26 → 2026-12-11 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `82f51446384a` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ WithHuman 是面向自主编码 agent 的运行时安全层：在工具调用执
 > L4:  Enforce user intent at the execution boundary, preventing untrusted instructions from turning into unauthorized act
 > L29: - **Works with the agent you use** — Claude Code, Codex, Cursor, Hermes, OpenClaw, Copilot CLI,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BobWithHuman/withhuman-core 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2fb929220e21` · [字段定义](../../DATASET.md)*

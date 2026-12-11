@@ -41,6 +41,18 @@
 > L20: the gateway serves logins of the Anthropic Messages API, by OAuth token or API key, and of the
 > L7: A small pre-flight scheduler for people who run coding agents on their own subscriptions.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pasekahq/quota-balancer 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `025f4c1b6d04` · [字段定义](../../DATASET.md)*

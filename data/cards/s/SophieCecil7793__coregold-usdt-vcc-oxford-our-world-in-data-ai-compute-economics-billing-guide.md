@@ -40,6 +40,18 @@ README 为一篇运营性指南，围绕 CoreGold 虚拟卡（以 USDT/TRON TRC2
 > L10: While frontier labs debate public compute disclosures, individual ML engineers, fine-tuning startups, and SaaS foun
 > L34: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-10 27 → 2026-12-11 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `636413bff930` · [字段定义](../../DATASET.md)*

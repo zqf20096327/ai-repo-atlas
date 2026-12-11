@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,255 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护 · 中文 README
+⭐ 2,255 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向学习者/研究者的上下文学习与提示工程论文资源清单**
+**面向学习者的提示工程与上下文学习论文资源清单**
 
-EgoAlpha Lab 维护的 awesome 类型资源清单，收录 In-Context Learning、Prompt Engineering、Agent 与基础模型方向的论文，按 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation、Agent、Multimodal Prompt 等类别组织，每日更新并提供完整论文列表的跳转链接。还包含 Prompt Playground、ChatGPT Prompt 示例与基于 LangChain 的大模型使用入门指南。清单本身不提供模型运行能力，使用方式为阅读论文与查看提示词示例。
+由 EgoAlpha Lab 维护的 awesome 类资源清单：持续更新关于 In-Context Learning、Prompt Engineering、Agent 与基础模型的论文列表，按综述、提示设计、思维链、检索增强生成、评测可靠性、多模态提示等类别组织；同时收录可用于提示实验的 Playground、提示工程技巧、可应用于工作与日常的 ChatGPT 提示示例，以及基于 LangChain 的大语言模型入门使用指南。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ EgoAlpha Lab 维护的 awesome 类型资源清单，收录 In-Context Learning�
 
 ## 能力要点
 
-- 按 Survey/Prompt Design/CoT/ICL/RAG/Evaluation/Agent 等类别组织的论文列表
-- 每日更新的 Trending Research Papers 板块
-- 提供 Prompt Playground、ChatGPT Prompt 示例与 LangChain 使用入门指南
-- 论文条目附 arXiv PDF 链接可直接跳转
+- 按 Survey/Prompt Design/Chain of Thought/In-context Learning/RAG/Evaluation/Agent/Multimodal 等类别组织论文列表
+- 收录 ChatGPT 提示示例与提示工程技巧
+- 提供 LangChain 的 LLM 使用入门指南与 Playground 链接
 
 ## 适用场景
 
-- 系统性查找上下文学习与提示工程相关论文
-- 为大语言模型课程或研究准备阅读材料
-- 查找可在工作中直接使用的 ChatGPT 提示词示例
+- 查找提示工程与上下文学习方向的最新论文
+- 收集可复用的 ChatGPT 提示示例
+- 按 LangChain 入门使用大语言模型
 
 ## 场景标签
 
-`提示工程` `精选清单` `教程课程` · 领域:Agent 开发
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
-> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
+> L14: > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context learning and prompt engineering. As Arti
+> L76: # 📜 Papers
+> L26: *🎉LLMs Usage Guide🎉*: The method for quickly getting started with large language models by using LangChain.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EgoAlpha/prompt-in-context-learning 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2250 --> 2256
-    line [2251, 2252, 2253, 2251, 2252, 2253, 2254, 2255]
+    line [2252, 2253, 2251, 2252, 2253, 2254, 2255, 2255]
 ```
 
-2026-11-11 2,251 → 2026-12-10 2,255（+4）
+2026-11-12 2,252 → 2026-12-11 2,255（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `235d0d6dc792` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9a3d52b87bc3` · [字段定义](../../DATASET.md)*

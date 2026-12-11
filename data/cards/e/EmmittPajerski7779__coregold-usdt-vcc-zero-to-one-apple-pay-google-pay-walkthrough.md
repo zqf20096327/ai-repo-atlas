@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 115
-    line [11, 28, 44, 74, 87, 95, 105, 106]
+    line [11, 28, 44, 74, 87, 95, 105, 106, 106]
 ```
 
-2026-11-28 11 → 2026-12-10 106（+95）
+2026-11-28 11 → 2026-12-11 106（+95）
 
 
 ---

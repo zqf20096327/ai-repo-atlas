@@ -42,6 +42,18 @@
 > L85: Anthropic, OpenAI, Google, OpenRouter, xAI, DeepSeek, Mistral, Together, NVIDIA, MiniMax, Ollama, LM Studio and any
 > L93: - **MCP, plugins, skills and hooks**, compatible with Claude Code and Codex packages
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lorenzo-Danilov/gobid-talos 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `33dc4619f3be` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Rust 编写的命令行工具：读取视频，用 Whisper（whisper.cpp 模型�
 
 ```mermaid
 xychart-beta
-    title "Inokinoki/ai-no-jimaku-gumi 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "Inokinoki/ai-no-jimaku-gumi 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 193 --> 196
-    line [194, 195, 194]
+    line [194, 195, 194, 194]
 ```
 
-2026-11-11 194 → 2026-12-10 194（+0）
+2026-11-12 194 → 2026-12-11 194（+0）
 
 
 ---

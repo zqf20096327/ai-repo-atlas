@@ -45,13 +45,13 @@ SCAO 是用于稠密张量的 PyTorch 优化器，结合 Adam 式动量与分块
 
 ```mermaid
 xychart-beta
-    title "whispering3/SCAO 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "whispering3/SCAO 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-11 10 → 2026-12-10 11（+1）
+2026-11-12 11 → 2026-12-11 11（+0）
 
 
 ---

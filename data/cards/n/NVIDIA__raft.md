@@ -2,9 +2,9 @@
 
 ⭐ 1,059 · Cuda · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA/raft) · [官网](https://docs.nvidia.com/raft/) · 组织维护
 
-**面向开发者与数据源提供方的 CUDA 加速机器学习基础算法原语库**
+**给开发者提供 CUDA 加速的机器学习与信息检索基础算法库**
 
-RAFT 是 NVIDIA 维护的 C++ header-only 模板库（含可选共享库），提供机器学习与数据挖掘领域的基础算法与原语，覆盖线性代数、稀疏运算、聚类、统计、求解器与最近邻搜索等类别。另提供 pylibraft 与 raft-dask 两个 Python 库，后者支持基于 Dask 的多机多 GPU 分布式部署；输出数组通过 __cuda_array_interface__ 与 CuPy、PyTorch、cuDF 等库互操作。README 明确说明其定位为底层原语库，不面向数据科学家的直接探索使用。
+RAFT 是 NVIDIA 出品的 C++ 头文件模板库（含可选共享库），提供机器学习、数据挖掘与信息检索中常用的基础算法与原语：稠密/稀疏线性代数、矩阵分解、聚类、距离计算、采样统计、组合优化求解器及多节点多 GPU 基础设施。另提供 pylibraft 与 raft-dask 两个 Python 包，输出数组与 CuPy/Numba/PyTorch/cuDF 等库零拷贝互操作。定位为底层积木，面向数据源提供者与应用开发者，官方说明不面向数据科学家做探索分析。通过 conda/pip 安装，依赖 CUDA。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ RAFT 是 NVIDIA 维护的 C++ header-only 模板库（含可选共享库），�
 
 ## 能力要点
 
-- C++ header-only 模板库加可选共享库，提供免 CUDA 编译器的 host-accessible runtime API
-- pylibraft 轻量 Python 封装，支持 __cuda_array_interface__ 与 CuPy/Numba/PyTorch/cuDF 互操作
-- raft-dask 提供多机多 GPU 通信基础设施
-- 可通过 conda 或 pip 安装，按 CUDA 12/13 版本提供包
+- CUDA 加速的稠密/稀疏线性代数、距离计算、聚类与统计原语
+- C++ header-only 模板库加可选共享库，另有 pylibraft 与 raft-dask Python 包
+- 输出数组支持 __cuda_array_interface__ 与 DLPack，可与 CuPy/PyTorch/JAX 互操作
+- 支持多节点多 GPU 分布式通信基础设施
 
 ## 适用场景
 
-- 为 GPU 应用提供距离计算、线性代数等加速原语
-- 在 Dask 集群上构建多机多 GPU 分布式算法
-- 作为下游项目的可复用计算基础组件
+- 为 GPU 应用提供最近邻搜索与向量距离计算积木
+- 在 C++ 或 Python 项目中复用高性能线性代数与统计原语
+- 基于 Dask 构建多节点多 GPU 分布式算法
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ RAFT 是 NVIDIA 维护的 C++ header-only 模板库（含可选共享库），�
 
 > L17: RAFT contains fundamental widely-used algorithms and primitives for machine learning and data mining. The algorithm
 > L35: RAFT is a C++ header-only template library with an optional shared library that
-> L39: In addition being a C++ library, RAFT also provides 2 Python libraries:
+> L47: RAFT contains low-level primitives for accelerating applications and workflows. Data source providers and applicati
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/raft 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10"]
-    y-axis "stars" 1051 --> 1060
-    line [1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1052 --> 1060
+    line [1053, 1054, 1055, 1056, 1057, 1058, 1059, 1059]
 ```
 
-2026-11-11 1,052 → 2026-12-10 1,059（+7）
+2026-11-12 1,053 → 2026-12-11 1,059（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `a5a2ecd6feec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `dc687703c899` · [字段定义](../../DATASET.md)*

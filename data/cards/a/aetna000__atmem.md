@@ -44,13 +44,13 @@ AtMem 是给 agent 运行时（OpenClaw、Pydantic AI、LangChain/LangGraph）�
 
 ```mermaid
 xychart-beta
-    title "aetna000/atmem 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-29", "2026-12-10"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    title "aetna000/atmem 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-29", "2026-12-11"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16, 16]
 ```
 
-2026-11-11 13 → 2026-12-10 16（+3）
+2026-11-12 14 → 2026-12-11 16（+2）
 
 
 ---

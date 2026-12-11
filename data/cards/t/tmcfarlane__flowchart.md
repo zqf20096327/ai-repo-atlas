@@ -45,13 +45,13 @@ MIT 许可的图表编辑器，含 Flowchart、Architecture、Draw 三种模式�
 
 ```mermaid
 xychart-beta
-    title "tmcfarlane/flowchart 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-10"]
+    title "tmcfarlane/flowchart 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-10 11（+1）
+2026-11-27 10 → 2026-12-11 11（+1）
 
 
 ---

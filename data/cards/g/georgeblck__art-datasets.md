@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgeblck/art-datasets 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "georgeblck/art-datasets 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 35 --> 38
-    line [36, 37]
+    line [36, 37, 37]
 ```
 
-2026-11-11 36 → 2026-12-10 37（+1）
+2026-11-12 36 → 2026-12-11 37（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L15: Codex Delegate is the MCP bridge to the **OpenAI Codex CLI**. From Claude Code, Cursor, Copilot or any MCP client, 
 > L49: - 🤝 **One-command install** — Claude Code, Google Antigravity, GitHub Copilot CLI, Cursor and VS Code take it as a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andreilungeanu/codex-delegate-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e148693f0807` · [字段定义](../../DATASET.md)*

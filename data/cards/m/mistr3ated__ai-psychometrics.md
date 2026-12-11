@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mistr3ated/ai-psychometrics 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    title "mistr3ated/ai-psychometrics 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 11 --> 22
-    line [12, 21]
+    line [12, 21, 21]
 ```
 
-2026-12-07 12 → 2026-12-10 21（+9）
+2026-12-07 12 → 2026-12-11 21（+9）
 
 
 ---

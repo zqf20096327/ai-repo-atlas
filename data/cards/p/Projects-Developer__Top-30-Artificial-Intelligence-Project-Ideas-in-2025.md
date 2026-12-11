@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-11-11 51 → 2026-12-10 50（-1）
+2026-11-12 51 → 2026-12-11 50（-1）
 
 
 ---

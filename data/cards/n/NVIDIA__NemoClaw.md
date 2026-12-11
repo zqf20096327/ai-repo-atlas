@@ -2,9 +2,9 @@
 
 ⭐ 23,182 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
 
-**在 OpenShell 沙箱中安全配置与部署 AI agent 的工具**
+**在 NVIDIA OpenShell 沙箱中安全运行和管理 AI agent 的部署工具**
 
-NemoClaw Agent Configs 通过一份 YAML 声明式配置沙箱化 AI agent：选择 agent（OpenClaw/Hermes）、模型、工具与网络访问策略，经 nemoclaw plan 预览变更后 nemoclaw apply 应用部署。支持将 agent 沙箱作为 pod 运行在 Kubernetes/OpenShift，托管文件持久化到挂载存储，并提供 CLI 与 Rust SDK。支持托管 vLLM、Ollama、llama.cpp 推理服务或托管端点。Windows ARM64 无原生包，需从 WSL2 源码构建。
+NemoClaw 通过 YAML Agent Configs 描述 agent 部署：选择 agent（OpenClaw/Hermes）、模型、工具与网络访问策略，经 CLI 或 Rust SDK 执行 plan/apply 的 desired-state 工作流，将 agent 运行在 NVIDIA OpenShell 沙箱中。支持托管 vLLM、Ollama、llama.cpp 推理服务或托管端点，加载技能文件夹与 MCP 服务器，通过挂载存储持久化文件，并可将 agent 沙箱以 pod 形式部署到 Kubernetes 或 OpenShift 集群。
 
 ## 筛选速览
 
@@ -26,39 +26,38 @@ NemoClaw Agent Configs 通过一份 YAML 声明式配置沙箱化 AI agent：选
 
 ## 能力要点
 
-- YAML desired-state 工作流：plan 预览、apply 应用部署变更
-- 在 NVIDIA OpenShell 沙箱中运行 OpenClaw 或 Hermes agent
-- 支持托管 vLLM/Ollama/llama.cpp 推理或托管端点
-- 可将 agent 沙箱部署为 Kubernetes/OpenShift pod
+- YAML 声明式配置 + plan/apply 预览再应用的工作流
+- 在 OpenShell 沙箱中部署 OpenClaw、Hermes 等 agent
+- 托管 vLLM、Ollama、llama.cpp 推理服务或使用托管端点
+- agent 沙箱可作为 pod 运行于 Kubernetes/OpenShift
 
 ## 适用场景
 
-- 为 agent 沙箱声明网络策略并集中路由 API 凭据
-- 在自有 K8s 集群上以 pod 形式部署多个隔离 agent
-- 编辑同一 YAML 修改端口等设置后原地更新运行中的沙箱
+- 用 YAML 统一声明并管理多个带独立网络策略的 agent 部署
+- 在沙箱中受控运行 OpenClaw 类 agent 并托管本地推理服务
+- 在现有 Kubernetes/OpenShift 集群上以 pod 方式运行 agent 沙箱
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 运行管理
+ · 领域:LLM 基础设施/Agent 运行管理
 
 ## 证据(README 行号)
 
-> L9: Configure and deploy sandboxed AI agents from a YAML file.
-> L33: |Run sandboxed agents|Deploy OpenClaw or Hermes in an NVIDIA OpenShell sandbox and connect through its native inter
-> L34: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
+> L10: Configure and deploy sandboxed AI agents from a YAML file.
+> L35: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/NemoClaw 星数(近 25 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 22986 --> 23199
-    line [23003, 23012, 23018, 23025, 23029, 23042, 23049, 23050, 23054, 23058, 23063, 23069, 23079, 23097, 23108, 23110, 23112, 23121, 23137, 23143, 23150, 23156, 23163, 23165, 23182]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 22995 --> 23199
+    line [23012, 23018, 23025, 23029, 23042, 23049, 23050, 23054, 23058, 23063, 23069, 23079, 23097, 23108, 23110, 23112, 23121, 23137, 23143, 23150, 23156, 23163, 23165, 23182, 23182]
 ```
 
-2026-11-11 23,003 → 2026-12-10 23,182（+179）
+2026-11-12 23,012 → 2026-12-11 23,182（+170）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2fc8e12dd904` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b0ee5d0d4586` · [字段定义](../../DATASET.md)*

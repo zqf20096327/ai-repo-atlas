@@ -40,6 +40,18 @@
 > L46: **Self-paced Ensemble (SPE) is an ensemble learning framework for massive highly imbalanced classification. It is a
 > L92: SPE performs strictly balanced under-sampling in each iteration and is therefore very *computationally efficient*. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZhiningLiu1998/self-paced-ensemble 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 260 --> 262
+    line [261, 261]
+```
+
+2026-12-10 261 → 2026-12-11 261（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `53718ac60ac9` · [字段定义](../../DATASET.md)*

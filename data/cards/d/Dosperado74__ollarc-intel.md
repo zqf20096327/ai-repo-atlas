@@ -41,6 +41,18 @@
 > L8: Ollama officially supports NVIDIA, AMD and (slower) Vulkan. `ipex-llm` is no longer developed, Vulkan leaves a lot o
 > L54: ## Quick start (Docker + Open WebUI)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dosperado74/ollarc-intel 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `39060fb76263` · [字段定义](../../DATASET.md)*

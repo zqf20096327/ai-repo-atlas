@@ -41,6 +41,18 @@ Oxrail 是面向 agent 的浏览器控制层，通过 MCP stdio 提供四十个�
 > L17: dsh plugin --profile web add oxrail-dsh     # the same thing as one DeepSeek Harness plugin
 > L20: Forty tools over MCP stdio. The tab lives in a visible group named `Oxrail`; a request
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "regrevia/Oxrail 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 86 --> 88
+    line [87, 87]
+```
+
+2026-12-10 87 → 2026-12-11 87（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1c2241002914` · [字段定义](../../DATASET.md)*

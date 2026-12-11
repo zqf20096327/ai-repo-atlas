@@ -45,12 +45,12 @@ IIT Bhilai Meraz 7.0 黑客松的入门套件，提供 12 只匿名化印度股�
 ```mermaid
 xychart-beta
     title "0770-Lakshya/ALPHA-ARENA-Agents-War- 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-11 5 → 2026-12-10 5（+0）
+2026-11-12 5 → 2026-12-11 5（+0）
 
 
 ---

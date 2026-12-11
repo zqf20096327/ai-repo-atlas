@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meta-llama/llama-api-typescript 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-12-10"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    title "meta-llama/llama-api-typescript 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    y-axis "stars" 38 --> 41
+    line [39, 40, 40]
 ```
 
-2026-11-11 38 → 2026-12-10 40（+2）
+2026-11-12 39 → 2026-12-11 40（+1）
 
 
 ---

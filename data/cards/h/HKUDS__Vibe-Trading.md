@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 39,895 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 39,895 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护
 
-**个人量化交易 Agent：回测、研究与模拟交易一体化平台**
+**面向个人投资者的量化交易 Agent：回测、分析与交易工具集成**
 
-以 Python 包形式发布的个人交易 Agent 平台：内置 87 个可加载的分析技能（财报、SEC 文件、宏观、衍生品等），提供回测、Shadow Account、Research Lab 走前验证、Options Lab 与 Paper-trade 模拟交易；Agent 会话以可重放的 thread.jsonl 持久化，Swarm 任务在 OS 级沙箱（Seatbelt/bwrap/Landlock）下运行生成代码。支持 Web UI、CLI、REST API 与 MCP 接入，覆盖美股、A股、港股、台股、加密货币与 NIFTY 100 等市场，带 20 个券商只读连接器。
+以 Python 包发布的个人交易 Agent，提供回测（支持多市场股票、期权、加密货币永续）、因子研究（Alpha Zoo）、期权波动率曲面、跨会话文件式记忆（用户规则与投资论点只读）与本地市场数据网关。通过 MCP 与 API 暴露工具，支持 Swarm 多子 Agent 与 OS 级沙箱隔离生成代码执行；数据源覆盖 Yahoo、Sina、Tushare、CCXT、Futu 等，并对接 20 个券商连接器。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 87 个可加载交易分析技能，小上下文时按描述裁剪提示词
-- 会话为可重放/可分叉/可压缩的 thread.jsonl，支持排队输入
-- Swarm 与回测在 Seatbelt/bwrap/Landlock 沙箱中运行
-- REST API、CLI、Web UI 与 MCP 多种接入方式，20 个券商只读连接器
+- 可回放的 thread.jsonl 会话内核，支持分叉、压缩与队列输入
+- 87 个交易/研究技能，工具按需加载以降低上下文消耗
+- 文件式跨会话记忆：用户规则、投资论点与 90/30/14 天过期标注
+- 回测与 Swarm 生成代码在 Seatbelt/bwrap/Landlock 沙箱中运行
 
 ## 适用场景
 
-- 对股票与加密货币策略做历史回测与走前验证
-- 让 Agent 读取财报与 SEC 文件并产出分析报告
-- 用 Paper-trade 模拟复盘交易执行
-- 通过 MCP 把交易能力接入自己的 Agent 工作流
+- 对股票、期权与加密货币策略进行历史回测与因子对比
+- 让 Agent 按我的投资论点做跨会话的市场分析
+- 通过 MCP 把交易工具接入我自己的 Agent 客户端
+- 导入券商成交流水生成交易日志
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`多智能体` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L65: - **2026-12-02** 🚀 **v0.1.20 released** (Release notes, `pip install -U vibe-trading-ai`): a rebuilt agent kernel —
-> L79: - **2026-11-28** 🛠️ **A rebuilt agent kernel and safer replayable sessions** — Vibe-Trading now separates a generic
+> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
+> L51: - **2026-12-09** 🧠 **Memory rebuilt around your rules and investment theses** — Cross-session memory is now plain f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/Vibe-Trading 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 37873 --> 40078
-    line [38056, 38110, 38164, 38227, 38314, 38387, 38442, 38489, 38542, 38612, 38648, 38699, 38740, 38924, 38992, 39077, 39182, 39310, 39397, 39486, 39564, 39620, 39707, 39751, 39796, 39895]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 37932 --> 40073
+    line [38110, 38164, 38227, 38314, 38387, 38442, 38489, 38542, 38612, 38648, 38699, 38740, 38924, 38992, 39077, 39182, 39310, 39397, 39486, 39564, 39620, 39707, 39751, 39796, 39895, 39895]
 ```
 
-2026-11-11 38,056 → 2026-12-10 39,895（+1,839）
+2026-11-12 38,110 → 2026-12-11 39,895（+1,785）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `f3d56c67d386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 low · 依据 README sha `407ea7c9f21f` · [字段定义](../../DATASET.md)*

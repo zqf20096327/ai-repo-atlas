@@ -40,6 +40,18 @@
 > L43: - Host 半边（`index.js`）注册一条同源路由 `POST /kezhou/ask`，用 `ctx.llm.stream()` 做一次**一次性生成**，把文本回给浮层。
 > L49: 这是一个 DSH bundle（`dsh.bundle.patch` + `dsh.client`），两种装法任选：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nazharmooduto37-hue/dsh-kezhou 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ed79c7957649` · [字段定义](../../DATASET.md)*

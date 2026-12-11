@@ -41,6 +41,18 @@
 > L82: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
 > L95: Where a budget is readable, sleepytoken plans with it: an agent already at its limit waits for its
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erkamyaman/sleepytoken 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 575 --> 577
+    line [576, 576]
+```
+
+2026-12-10 576 → 2026-12-11 576（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d2c195849b7` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L22: Jump into a two-hour call in another language with smooth live captions, scroll back anytime you miss a sentence, a
 > L24: **The entire stack can run 100% offline and free!** Pair **Apple Speech** or **MLX GPU transcription** with **nativ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zonghang-FU/Meeting-Me 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `067dd81c9c98` · [字段定义](../../DATASET.md)*

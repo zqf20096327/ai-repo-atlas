@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cindiekinzz-coder/NESTstack 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    title "cindiekinzz-coder/NESTstack 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 30]
+    line [30, 31, 30, 30]
 ```
 
-2026-11-11 30 → 2026-12-10 30（+0）
+2026-11-12 30 → 2026-12-11 30（+0）
 
 
 ---

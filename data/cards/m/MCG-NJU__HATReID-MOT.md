@@ -44,12 +44,12 @@ ECCV 2026 论文 History-Aware Transformation of ReID Features for Multiple Obje
 ```mermaid
 xychart-beta
     title "MCG-NJU/HATReID-MOT 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-21", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-12-11"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-11-11 39 → 2026-12-10 41（+2）
+2026-11-12 39 → 2026-12-11 41（+2）
 
 
 ---

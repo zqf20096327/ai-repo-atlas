@@ -41,6 +41,18 @@ TS-ANPR 是基于深度学习的车辆牌照识别引擎，以通用库接口（
 > L95: |Model|Recognition Speed|Application Examples|
 > L178: - General-purpose library interface not dependent on a specific programming language
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bobhyun/TS-ANPR 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-10 47 → 2026-12-11 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `571ce7da1453` · [字段定义](../../DATASET.md)*

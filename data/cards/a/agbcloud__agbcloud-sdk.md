@@ -44,13 +44,13 @@ AGB Cloud 的客户端 SDK，提供 Python 与 TypeScript 库，用于接入 AGB
 
 ```mermaid
 xychart-beta
-    title "agbcloud/agbcloud-sdk 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-03", "2026-12-10"]
-    y-axis "stars" 203 --> 207
-    line [206, 205, 204, 204]
+    title "agbcloud/agbcloud-sdk 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    y-axis "stars" 203 --> 206
+    line [205, 204, 204]
 ```
 
-2026-11-11 206 → 2026-12-10 204（-2）
+2026-11-12 205 → 2026-12-11 204（-1）
 
 
 ---

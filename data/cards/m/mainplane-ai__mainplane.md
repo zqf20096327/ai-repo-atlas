@@ -42,6 +42,18 @@ Mainplane 是开源的 agent harness 与多机工作区：用户接入自己的 
 > L45: - Use Mainplane in the terminal for fine-grained control over agent sessions, like in Claude Code, Codex, or OpenCo
 > L77: Claude Code and Codex are coding agents in one terminal on one machine. Mainplane is a harness for many agents acro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mainplane-ai/mainplane 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 1040 --> 1042
+    line [1041, 1041]
+```
+
+2026-12-10 1,041 → 2026-12-11 1,041（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a95f4230c7d6` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Python 编写的模块化 MEV searcher 框架，用于在多个 EVM 兼容链上
 
 ```mermaid
 xychart-beta
-    title "John0n1/ON1Builder 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "John0n1/ON1Builder 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 36 --> 39
-    line [37, 38]
+    line [37, 38, 38]
 ```
 
-2026-11-11 37 → 2026-12-10 38（+1）
+2026-11-12 37 → 2026-12-11 38（+1）
 
 
 ---

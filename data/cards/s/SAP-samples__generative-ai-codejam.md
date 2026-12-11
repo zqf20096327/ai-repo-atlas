@@ -45,12 +45,12 @@ SAP 开发者布道团队维护的 CodeJam 课程仓库，内容为在 SAP AI Co
 ```mermaid
 xychart-beta
     title "SAP-samples/generative-ai-codejam 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-11 60 → 2026-12-10 60（+0）
+2026-11-12 60 → 2026-12-11 60（+0）
 
 
 ---

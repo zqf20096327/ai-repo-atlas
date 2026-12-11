@@ -40,6 +40,18 @@
 > L3: This repository adapts the RWKV World vocabulary to the Hugging Face tokenizer interface. It also preserves checkpoi
 > L19: 2. Set the custom model class mappings in the exported `config.json` as shown in the conversion walkthrough. The CP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BBuf/RWKV-World-HF-Tokenizer 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-10 34 → 2026-12-11 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `ba109fe6aaa8` · [字段定义](../../DATASET.md)*

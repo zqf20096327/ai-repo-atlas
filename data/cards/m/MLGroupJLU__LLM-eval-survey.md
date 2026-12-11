@@ -1,10 +1,10 @@
 # MLGroupJLU/LLM-eval-survey
 
-⭐ 1,619 · 推送 2026-12-08 · [GitHub](https://github.com/MLGroupJLU/LLM-eval-survey) · [官网](https://arxiv.org/abs/2307.03109) · 组织维护 · 中文 README
+⭐ 1,619 · 推送 2026-12-08 · [GitHub](https://github.com/MLGroupJLU/LLM-eval-survey) · [官网](https://arxiv.org/abs/2307.03109) · 组织维护
 
 **面向研究者的 LLM 评测论文与资源汇编清单**
 
-survey 论文《A Survey on Evaluation of Large Language Models》的官方配套仓库，维护一份按论文章节组织的 LLM 评测论文与资源清单，覆盖 NLP 任务（情感分析、文本分类、推理、文本生成、问答、多语言、事实性）、鲁棒性/伦理/可信度、社会科学、自然科学、医疗与 Agent 应用等评测方向，并按 what to evaluate 与 where to evaluate 两条线索组织条目。作者来自吉林大学、微软研究院等机构，接受社区 pull request 更新条目。仓库本身不含代码，以文献集合形式提供。
+综述论文《A Survey on Evaluation of Large Language Models》的官方配套仓库，按“评什么/在哪评”组织论文清单：覆盖自然语言理解、推理、文本生成（摘要/对话/翻译/问答）、多语言、事实性，以及鲁棒性/伦理、社会科学、自然科学、医疗、Agent 等应用领域，并持续通过 pull request 更新。仓库本身不提供工具或代码，仅收集论文条目与相关项目链接， arXiv 论文无法实时更新时以本仓库为最新来源。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ survey 论文《A Survey on Evaluation of Large Language Models》的官方配�
 
 ## 能力要点
 
-- 按 survey 论文章节组织的 LLM 评测论文清单
-- 覆盖评测对象（what to evaluate）与评测基准（where to evaluate）两类资源
-- 接受社区 PR/issue 贡献并纳入致谢
-- 随仓库持续更新论文条目
+- 按评什么（NLU/推理/生成/多语言/事实性）与在哪评（应用领域）两级分类组织论文
+- 配套 arXiv 综述论文，注明共同一作与通讯作者及 8 个机构
+- 接受社区 pull request 与 issue 更新条目
+- 列出相关项目（PromptBench、LLM-eval）
 
 ## 适用场景
 
-- 查找某类 NLP 任务上 LLM 评测的相关论文
-- 调研 LLM 评测基准的整体分类体系
-- 准备 LLM 评测方向的文献综述
+- 为 LLM 评测课题查找某任务方向的已有评测论文
+- 综述写作时快速定位基准与评估方法文献
+- 跟踪 LLM 评测领域的最新收录论文
 
 ## 场景标签
 
-`模型评测` `精选清单` `科研工具` · 领域:评测与运维
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: LLM evaluation
 > L2:  A collection of papers and resources related to evaluations on large language models.
+> L31: # Papers and resources for LLMs evaluation
 > L33: The papers are organized according to our survey: A Survey on Evaluation of Large Language Models.
 
 ## 星数曲线
@@ -46,13 +46,13 @@ survey 论文《A Survey on Evaluation of Large Language Models》的官方配�
 ```mermaid
 xychart-beta
     title "MLGroupJLU/LLM-eval-survey 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-11"]
     y-axis "stars" 1614 --> 1620
     line [1615, 1616, 1615, 1616, 1617, 1618, 1619, 1619]
 ```
 
-2026-11-11 1,615 → 2026-12-10 1,619（+4）
+2026-11-12 1,615 → 2026-12-11 1,619（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e29c8efe6f8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `78d7ffc3e46a` · [字段定义](../../DATASET.md)*

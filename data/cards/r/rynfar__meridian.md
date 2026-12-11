@@ -2,9 +2,9 @@
 
 ⭐ 2,230 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rynfar/meridian) · [官网](https://www.npmjs.com/package/@rynfar/meridian) · 个人维护
 
-**让编码客户端用订阅账号接入 Claude 与 Antigravity 的本地 API 网桥**
+**把 Claude/Antigravity 订阅接入 Pi、OpenCode 等编程客户端的本地 API 桥**
 
-Meridian 是一个本地 API 桥接服务：将 Pi、OpenCode 等编码客户端连接到 Claude 与 Antigravity，使用用户自己的订阅账号。Claude 请求经 Anthropic Agent SDK 转发，Antigravity 请求经 Google 官方 agy CLI 处理；提供浏览器或可选 Mac 桌面应用管理 provider、请求历史与用量统计。支持 Anthropic Messages、OpenAI Chat Completions 等客户端 API。限制：不暴露部分原生参数，Linux/Windows 的认证验证未完成。
+Meridian 是一个本地 API 桥接服务：让 Pi、OpenCode 等编程客户端使用用户的 Claude 订阅与 Antigravity 账户。Claude 请求经 Anthropic Agent SDK，Antigravity 经 Google 官方 agy CLI。提供浏览器用量面板与可选 macOS 应用管理服务、版本、插件与诊断，兼容 Anthropic Messages、OpenAI Chat Completions 等客户端 API。Node.js 22+ 运行，npm 全局安装，支持 Docker/Nix/Homebrew 部署；Antigravity 后端当前为预览状态，Linux/Windows 验证未完成。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Meridian 是一个本地 API 桥接服务：将 Pi、OpenCode 等编码客户端
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 API 桥接编码客户端到 Claude（Agent SDK）与 Antigravity（官方 agy CLI）
-- 用量面板：请求历史、配额状态、缓存活动
-- 可选 macOS 桌面应用（Apple Silicon，签名 DMG/ZIP）
-- 兼容 Anthropic Messages 与 OpenAI Chat Completions 客户端 API
+- 本地 API 桥接：用订阅账号将 Claude/Antigravity 接入编程客户端
+- 兼容 Anthropic Messages、OpenAI Chat Completions 与 Responses 子集客户端 API
+- 浏览器用量面板与可选 macOS 桌面应用（Apple Silicon DMG/ZIP）
+- 支持 Docker、Nix、Homebrew 与 headless 部署，npm 包不装 Electron
 
 ## 适用场景
 
-- 在 Pi/OpenCode 等客户端中用 Claude 订阅账号编写代码
-- 通过浏览器面板查看各账号配额与请求用量
-- 在无头服务器上以 Docker/Nix 运行桥接服务
+- 在 OpenCode/Pi 等客户端中直接使用 Claude 订阅额度
+- 多账号配置与配额状态分开管理
+- 本地查看请求历史、失败诊断与 prompt 缓存活动
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ Meridian 是一个本地 API 桥接服务：将 Pi、OpenCode 等编码客户端
 ## 证据(README 行号)
 
 > L13: Meridian connects coding clients to **Claude and Antigravity using your subscription**.
+> L14: Run Pi, OpenCode or another supported client against a local API, and manage
 > L121: Meridian translates supported client requests at the provider boundary. It keeps
 
 ## 星数曲线
@@ -45,13 +46,13 @@ Meridian 是一个本地 API 桥接服务：将 Pi、OpenCode 等编码客户端
 ```mermaid
 xychart-beta
     title "rynfar/meridian 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 2194 --> 2233
-    line [2197, 2203, 2205, 2204, 2205, 2207, 2208, 2212, 2213, 2215, 2219, 2220, 2221, 2222, 2224, 2223, 2224, 2227, 2230]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2201 --> 2232
+    line [2203, 2205, 2204, 2205, 2207, 2208, 2212, 2213, 2215, 2219, 2220, 2221, 2222, 2224, 2223, 2224, 2227, 2230, 2230]
 ```
 
-2026-11-11 2,197 → 2026-12-10 2,230（+33）
+2026-11-12 2,203 → 2026-12-11 2,230（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7742986e3198` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `afa730169590` · [字段定义](../../DATASET.md)*

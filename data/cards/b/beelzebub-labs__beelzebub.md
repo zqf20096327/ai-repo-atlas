@@ -1,10 +1,10 @@
 # beelzebub-labs/beelzebub
 
-⭐ 2,291 · Go · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/beelzebub-labs/beelzebub) · [官网](https://docs.beelzebub.ai) · 组织维护
+⭐ 2,291 · Go · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/beelzebub-labs/beelzebub) · [官网](https://docs.beelzebub.ai) · 组织维护 · 中文 README
 
-**给安全团队用的开源蜜罐欺骗框架，LLM 驱动诱饵响应**
+**给安全团队提供可配置欺骗诱饵框架，可用 LLM 生成诱饵响应**
 
-Beelzebub 是一个开源欺骗框架：在 YAML 中定义 SSH、HTTP、TCP、TELNET、MCP 等协议的诱饵服务、路由与响应规则，捕获攻击者的命令、HTTP 请求与会话上下文作为调查证据。响应可走静态处理器，也可配置 LLM 提供商生成自适应回复以延长交互；支持 Go 插件扩展。事件输出到本地日志、RabbitMQ 或可选的 Beelzebub Platform，并支持 Prometheus 指标。部署方式包括本地 Go 二进制、Docker Compose 与 Kubernetes Helm。
+Go 编写的开源欺骗框架：通过 YAML 定义诱饵服务、路由与响应规则，支持静态处理器或 LLM 驱动的自适应响应，并以可信 Go 插件扩展运行时。协议覆盖 SSH、HTTP、TCP、TELNET 与 MCP（含面向 agent 的诱饵工具）。事件输出到日志、RabbitMQ 或 Prometheus 指标，可独立运行或接入 Beelzebub Platform。部署方式为本地二进制、Docker Compose 或 Kubernetes/Helm；LLM 响应需另行配置 provider。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Beelzebub 是一个开源欺骗框架：在 YAML 中定义 SSH、HTTP、TCP、TE
 
 ## 能力要点
 
-- 支持 SSH/HTTP/TCP/TELNET/MCP 协议的诱饵服务，附 18 个示例配置
-- LLM 驱动的诱饵可生成自适应响应，静态处理器无需配置提供商
-- MCP 诱饵暴露 bait 工具，可在 agent 测试中记录 prompt-injection 尝试
-- 事件输出支持日志、RabbitMQ、Platform 报告与 Prometheus 指标
+- YAML 定义 18 个示例诱饵配置，覆盖远程访问、Web、数据库、IoT 等类别
+- LLM 驱动的响应可在固定命令集之外维持交互（需配置 provider）
+- MCP 诱饵工具可暴露可疑调用并提供 prompt-injection 证据
+- 事件输出支持日志、RabbitMQ、Platform 上报与 Prometheus 指标
 
 ## 适用场景
 
-- 在企业网络中部署诱饵服务并记录攻击者行为
-- 配置 LLM 诱饵与攻击者进行持续交互以收集证据
-- 对 agent 环境做受控测试，观察可疑的 MCP 工具调用
+- 在隔离实验主机上部署诱饵服务观察攻击行为
+- 为 agent 测试提供 MCP 诱饵工具以收集 prompt-injection 证据
+- 将诱饵交互事件接入 RabbitMQ 或 Prometheus 的安全工作流
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Beelzebub 是一个开源欺骗框架：在 YAML 中定义 SSH、HTTP、TCP、TE
 
 ## 证据(README 行号)
 
-> L1: Beelzebub — open-source deception framework
-> L35: Define services and rules in YAML, validate the configuration, and start the runtime. Trusted Go plugins are compil
-> L37: The framework supports **SSH, HTTP, TCP, TELNET, and MCP**. MCP decoys expose bait tools that make suspicious invoc
+> L23: - **Deploy decoys that fit your environment.** Define services, routes, and response rules in YAML. Use static hand
+> L39: The framework supports **SSH, HTTP, TCP, TELNET, and MCP**. MCP decoys expose bait tools that make suspicious invoc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "beelzebub-labs/beelzebub 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2230 --> 2296
-    line [2235, 2236, 2237, 2238, 2242, 2243, 2248, 2254, 2253, 2254, 2253, 2255, 2259, 2262, 2263, 2265, 2268, 2272, 2281, 2284, 2286, 2287, 2291]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2231 --> 2296
+    line [2236, 2237, 2238, 2242, 2243, 2248, 2254, 2253, 2254, 2253, 2255, 2259, 2262, 2263, 2265, 2268, 2272, 2281, 2284, 2286, 2287, 2291, 2291]
 ```
 
-2026-11-11 2,235 → 2026-12-10 2,291（+56）
+2026-11-12 2,236 → 2026-12-11 2,291（+55）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `44d603fdf482` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f54838194594` · [字段定义](../../DATASET.md)*

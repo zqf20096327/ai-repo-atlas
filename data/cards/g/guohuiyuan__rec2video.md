@@ -41,6 +41,18 @@
 > L19: |配音|交给 latent-media 的 `latent.py tts` 做：社区音色（165 个），台词里能嵌 `[笑]` `[轻笑]` 这类气声。本仓库不内置 TTS|
 > L46: 中间只差一件事：**文案**。写 `narration.txt`（**先把发布标题写进 `project.json` 的 `title`**，第一段就是标题的口语版；一行一段，8–12 行 / 60–80 秒）后 `script`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guohuiyuan/rec2video 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `482175662d20` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ TODO for AI 的本地 Web 连接器：将用户机器接入 TODO for AI 服务�
 
 ```mermaid
 xychart-beta
-    title "todoforai/edge 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "todoforai/edge 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 85 --> 88
-    line [87, 86]
+    line [87, 86, 86]
 ```
 
-2026-11-11 87 → 2026-12-10 86（-1）
+2026-11-12 87 → 2026-12-11 86（-1）
 
 
 ---

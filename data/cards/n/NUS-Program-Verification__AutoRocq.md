@@ -45,12 +45,12 @@ AutoRocq 是运行于 Rocq（原 Coq）9.0.0 之上的 agent 定理证明器：L
 ```mermaid
 xychart-beta
     title "NUS-Program-Verification/AutoRocq 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-11 39 → 2026-12-10 40（+1）
+2026-11-12 39 → 2026-12-11 40（+1）
 
 
 ---

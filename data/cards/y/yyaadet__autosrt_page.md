@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yyaadet/autosrt_page 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "yyaadet/autosrt_page 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-11-11 68 → 2026-12-10 69（+1）
+2026-11-12 68 → 2026-12-11 69（+1）
 
 
 ---

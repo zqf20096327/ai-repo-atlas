@@ -45,12 +45,12 @@ Paragents 是一个基于 asyncio 的多会话并行 agent 运行时，以 TUI �
 ```mermaid
 xychart-beta
     title "FrankHui/paragents 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 232 --> 234
     line [233, 233]
 ```
 
-2026-11-11 233 → 2026-12-10 233（+0）
+2026-11-12 233 → 2026-12-11 233（+0）
 
 
 ---

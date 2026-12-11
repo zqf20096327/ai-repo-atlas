@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amonzoda-m/chinese-intent-bench 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10"]
+    title "amonzoda-m/chinese-intent-bench 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-11"]
     y-axis "stars" 7 --> 18
-    line [8, 16, 17]
+    line [8, 16, 17, 17]
 ```
 
-2026-11-29 8 → 2026-12-10 17（+9）
+2026-11-29 8 → 2026-12-11 17（+9）
 
 
 ---

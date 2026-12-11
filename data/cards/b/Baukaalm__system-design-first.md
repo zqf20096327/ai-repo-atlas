@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Baukaalm/system-design-first 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-10"]
+    title "Baukaalm/system-design-first 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-14 3 → 2026-12-10 4（+1）
+2026-11-14 3 → 2026-12-11 4（+1）
 
 
 ---

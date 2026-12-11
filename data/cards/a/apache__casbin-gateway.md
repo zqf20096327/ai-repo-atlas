@@ -2,9 +2,9 @@
 
 ⭐ 656 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
 
-**本地代理网关：统一监控与管理 AI 编码代理的模型接入**
+**统一监控本机 AI 编程 Agent 并聚合 44 家模型厂商的网关**
 
-面向个人机器的 AI 编码代理管理网关：将本机的 Claude Code、Codex、Cursor、Gemini CLI 等编码代理指向统一的 44 家模型厂商端点，提供 A–F 等级的 API 真实性探测、按代理的权限策略（编译为 Casbin 规则并逐请求执行）、用量与提示词记录（从代理自身转录读取，含未经过网关的流量），以及代理自身的安装/升级/回滚与 MCP、技能、提示词的跨代理复制。单命令安装，无数据库依赖，数据存于本地 SQLite。
+本地运行的 AI 编程 Agent 管理网关：汇总本机安装的 Claude Code、Codex、Cursor、Gemini CLI 等 30 余个 Agent 的运行状态、账号、用量与提示记录，从 Agent 自身 transcript 读取花费，对上游 API 提供方做 A–F 真实性分级，并经 Casbin 策略对每个 Agent 的工具、模型与提供方施加约四十项权限开关。支持故障时切换到其他厂商、多订阅配额池化、Agent 的安装/升级/回滚，以及 MCP 服务器、技能与指令文件在 Agent 间比对复制。单命令安装，数据存于本地 SQLite，无数据库/Go/Node 依赖，带桌面窗口与托盘，也可无界面运行于 localhost:17000。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 44 家模型厂商预设端点与故障切换、模型路由规则
-- A–F 分级的 API 真实性探测，可单端点探测无需安装
-- 按代理约 40 项工具/模型/厂商开关，Casbin 策略逐请求执行
-- 从代理自身转录读取用量与提示记录，含未走代理的流量；Windows 可见代理进程上传行为
+- 对每个 API 提供方独立探测并给出 A–F 真实性分级
+- 44 个厂商预设与任意 OpenAI/Anthropic 兼容 base URL，单端点接入
+- 基于 Casbin 策略的每 Agent 权限控制与请求中继
+- 从 Agent 自身 transcript 读取提示与花费，含未经网关的流量
 
 ## 适用场景
 
-- 核验转售商提供的 API key 背后是否为宣传的模型
-- 多家编码代理统一管理 API key、订阅配额与权限
-- 某厂商配额用尽或宕机时自动切换到下一供应商
-- 审计本机各编码代理发送的提示词与工具调用
+- 核查 API key 背后的服务是否与宣传一致（模型替换、伪造缓存命中）
+- 统一管理本机多个编程 Agent 的提供方配置、权限与版本
+- 某个提供方欠费或限流时自动切换到下一家继续工作
+- 审计每个 Agent 发送的完整请求内容与开销
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L2:  See what every AI coding agent on your machine is doing, and whether the API behind it is the one you paid for.
 > L96: - **Is that API key what it was sold as?** A reseller can serve a cheaper model, fake a cache hit, or quietly drop 
+> L98: - **One place for all of them.** Point Claude Code, Codex, Cursor, Gemini CLI and the rest at any of 44 model vendo
 > L201: - **Say what each agent may do** — around forty switches per agent, in groups, over its tools, models and provider
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "apache/casbin-gateway 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10"]
+    title "apache/casbin-gateway 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 648 --> 657
-    line [649, 650, 649, 650, 652, 653, 654, 655, 656]
+    line [649, 650, 649, 650, 652, 653, 654, 655, 656, 656]
 ```
 
-2026-11-11 649 → 2026-12-10 656（+7）
+2026-11-12 649 → 2026-12-11 656（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d600ceef06af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `efdd4d63db98` · [字段定义](../../DATASET.md)*

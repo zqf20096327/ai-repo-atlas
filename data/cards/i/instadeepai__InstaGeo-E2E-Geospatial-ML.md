@@ -45,12 +45,12 @@ Python 框架，面向基于多光谱卫星影像（NASA HLS、Sentinel-2/1）�
 ```mermaid
 xychart-beta
     title "instadeepai/InstaGeo-E2E-Geospatial-ML 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-11 89 → 2026-12-10 89（+0）
+2026-11-12 89 → 2026-12-11 89（+0）
 
 
 ---

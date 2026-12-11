@@ -40,6 +40,18 @@
 > L8: > **一句话介绍（可直接引用）**：wechat-account-guard 是面向个人微信号 / 个微运营者的开源「账号体检 + 封号自救」Skill（AI 技能包），覆盖微信号封号、限制登录、辅助验证、解封申诉、新号加人受限、
 > L10: 一个 Skill 文件包，装进你的 AI 客户端（Qoder、Claude Code、CodeBuddy、OpenClaw / ClawHub、SkillHub、skills.sh 等支持 Agent Skills 的客户端），它
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhuchenyan212/wechat-account-guard 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `944d60dd173d` · [字段定义](../../DATASET.md)*

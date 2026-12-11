@@ -46,12 +46,12 @@ mcp-server-chart 的私有化部署方案：基于 NestJS 的图表生成服务�
 ```mermaid
 xychart-beta
     title "zaizaizhao/mcp-server-chart-minio 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-11 52 → 2026-12-10 52（+0）
+2026-11-12 52 → 2026-12-11 52（+0）
 
 
 ---

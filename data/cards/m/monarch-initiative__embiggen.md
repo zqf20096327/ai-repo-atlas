@@ -45,12 +45,12 @@ Embiggen 是 GRAPE 图处理与嵌入库的图机器学习子模块，提供图�
 ```mermaid
 xychart-beta
     title "monarch-initiative/embiggen 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-11 44 → 2026-12-10 44（+0）
+2026-11-12 44 → 2026-12-11 44（+0）
 
 
 ---

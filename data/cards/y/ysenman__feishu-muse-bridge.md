@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ysenman/feishu-muse-bridge 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "ysenman/feishu-muse-bridge 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-12-09 20 → 2026-12-10 21（+1）
+2026-12-09 20 → 2026-12-11 21（+1）
 
 
 ---

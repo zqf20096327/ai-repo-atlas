@@ -47,12 +47,12 @@ Flutter 构建的 Android/iOS/Web 应用：拍照或导入课件照片，经 ML 
 ```mermaid
 xychart-beta
     title "thisissaditya/Class-Snap 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    x-axis ["2026-12-06", "2026-12-11"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-06 5 → 2026-12-10 5（+0）
+2026-12-06 5 → 2026-12-11 5（+0）
 
 
 ---

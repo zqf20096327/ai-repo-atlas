@@ -42,6 +42,18 @@
 > L17: Verilog 工程（RTL + testbench + qsf），自动调用 Quartus 编译、ModelSim 仿真，
 > L36: |**全自动流水线**|生成 → 编译 → 确定性修复/模型修复 → 仿真 → 波形，一条命令完成|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rexingz/shudian-agent-platform 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2577bf05cb67` · [字段定义](../../DATASET.md)*

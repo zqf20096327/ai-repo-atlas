@@ -1,10 +1,10 @@
 # MiniMax-AI/MFlashKV
 
-⭐ 2,697 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
+⭐ 2,697 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护
 
-**让 GPU/NPU 内核直接读写 NVMe SSD 4 KiB 块的库**
+**GPU/NPU 直读直写 NVMe SSD 4KiB 块的加速 I/O 库**
 
-C++17/CUDA 编写的加速器存储访问库：在 SSD 宿主机上通过内核模块独占 NVMe 控制器并导出 I/O 队列、数据槽与 doorbell，发起端以 GPU warp 经 DOCA GPUNetIO 走 RoCEv2，或以 Ascend 950 AIV 经 UDMA 队列访问段；两个后端共用同一描述符布局，应用程序按 link 分组请求并在原生流上提交两阶段操作。面向需要绕过文件系统、直接块级访问 NVMe 的高性能存储/系统开发者；README 明确 write 示例会覆写块数据，要求使用可覆写的专用离线 SSD。
+MFlashKV 提供加速器内核直接读写 NVMe SSD 上 4 KiB 块的能力：每个 IoLink 独占一对 NVMe I/O 队列，应用按链路分组请求并在原生 stream 上入队两阶段操作。支持 NVIDIA CUDA（本地队列或经 DOCA GPUNetIO 的 RoCEv2）与 Ascend 950 AIV（UDMA 队列）两种后端，共享同一描述符数组布局。SSD 侧由内核模块 mflashkv_target.ko 独占接管控制器；写操作会覆写块内容，需使用专用离线 SSD。以源码 make 构建，附 read/write 示例。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ C++17/CUDA 编写的加速器存储访问库：在 SSD 宿主机上通过内核�
 
 ## 能力要点
 
-- 双后端（NVIDIA CUDA / Ascend 950 AIV）接受相同描述符数组与状态布局
-- mflashkv_target.ko 内核模块独占 NVMe 控制器并导出队列与数据槽
-- 提供 read/write 示例与 4 KiB 块级读写，队列深度可选 256–2048
-- 接管控制器保留 SSD 数据，支持卸载模块后重新绑定原生驱动恢复
+- CUDA 与 Ascend 双后端共享同一描述符数组与状态布局
+- 支持本地 NVMe 与 RoCEv2 远程（DOCA GPUNetIO verbs）两种数据路径
+- 内核模块接管 NVMe 控制器，接管保留盘上数据
+- 队列深度可选 256/512/1024/2048，默认构建 sm_90
 
 ## 适用场景
 
-- 让 GPU 内核直接读写远端/本地 NVMe SSD 上的 4 KiB 块
-- 为 KV 缓存等数据构建绕过文件系统的块级存取路径
-- 在 Ascend 950 AIV 环境验证 UDMA/URMA 传输链路
+- 让 GPU/NPU 直接访问 NVMe 上的数据块而不经文件系统
+- 跨机通过 RoCEv2 远程读写 SSD 上的块
+- 在专用离线 SSD 上做块级读写实验
 
 ## 场景标签
 
- · 领域:系统软件/加速器存储 I/O
+ · 领域:系统基础设施/加速器存储 I/O
 
 ## 证据(README 行号)
 
+> L1: # MFlashKV
+> L6: CUDA: SM90+
 > L12: MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue p
-> L16: |NVIDIA CUDA|A GPU warp drives a RoCEv2 RC queue pair through DOCA GPUNetIO.|Batch descriptors, CUDA API|
-> L17: |Ascend 950 AIV|An AIV drives a dedicated UDMA queue to segments exported by a local CPU URMA endpoint.|Batch descr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MFlashKV 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "MiniMax-AI/MFlashKV 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 0 --> 2945
-    line [215, 1775, 2697]
+    line [215, 1775, 2697, 2697]
 ```
 
-2026-12-07 215 → 2026-12-10 2,697（+2,482）
+2026-12-07 215 → 2026-12-11 2,697（+2,482）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `67f2e9650b5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `c4d73256c6af` · [字段定义](../../DATASET.md)*

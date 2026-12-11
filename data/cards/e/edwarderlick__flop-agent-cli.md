@@ -41,6 +41,18 @@
 > L5: It runs on **your own PC** (Windows with WSL2, or Linux). No hosted bot, no subscription, and your keys never leave 
 > L90: ## Run it with an AI agent 🤖
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edwarderlick/flop-agent-cli 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `b61793c70e12` · [字段定义](../../DATASET.md)*

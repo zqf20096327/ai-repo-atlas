@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tanzania-AI-Community/twiga 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Tanzania-AI-Community/twiga 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-11 54 → 2026-12-10 55（+1）
+2026-11-12 54 → 2026-12-11 55（+1）
 
 
 ---

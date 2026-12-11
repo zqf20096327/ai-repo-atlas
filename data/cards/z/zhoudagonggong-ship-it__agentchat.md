@@ -46,12 +46,12 @@ AgentChat 是一个连接手机与电脑的消息应用：把运行在多台电�
 ```mermaid
 xychart-beta
     title "zhoudagonggong-ship-it/agentchat 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-11 3 → 2026-12-10 3（+0）
+2026-11-12 3 → 2026-12-11 3（+0）
 
 
 ---

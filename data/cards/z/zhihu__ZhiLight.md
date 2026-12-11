@@ -2,9 +2,9 @@
 
 ⭐ 905 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/zhihu/ZhiLight) · 组织维护 · 中文 README
 
-**知乎与面壁开发的 LLM 推理加速引擎，面向 PCIe GPU**
+**面向开发者的 Llama 系模型 GPU 推理加速引擎**
 
-由知乎与 ModelBest 开发的 LLM 推理引擎，支持 Llama/Llama2、Llama3 系列、Mixtral、Qwen2 系列、DeepSeek-V3/R1 及 DeepSeek-VL2 多模态模型的推理加速。特性包括 OpenAI 兼容接口（改编自 vllm）、TP/PP 并行、动态批处理、chunked prefill、prefix cache、INT8/SmoothQuant/FP8/AWQ/GPTQ 量化与 MoE/MLA 支持。依赖 CUDA 运行时、cuBLAS 与 NCCL，提供源码编译 wheel 与 Docker 镜像两种方式，README 含与 vLLM、SGLang 的性能对比数据。
+知乎与面壁智能开发的 LLM 推理引擎，通过自研张量与显存管理、融合内核、双流 all-reduce 重叠、INT8/FP8/AWQ/GPTQ 量化内核等方式加速 Llama 及其变体模型的推理，官方说明针对 PCIe 接口 GPU 场景。支持 TP/PP、动态批处理、prefix cache、MoE 与 DeepSeek MLA，提供改编自 vllm 的 OpenAI 兼容异步接口。需编译 wheel 或使用 Docker 镜像运行，依赖 CUDA 运行时、cuBLAS、NCCL，亦支持通过 ROCm 在 AMD GPU 构建。README 自称较主流开源引擎有性能优势（其基准测试含部分场景中不占优的结果）。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容异步接口（改编自 vllm）
-- INT8/SmoothQuant/FP8/AWQ/GPTQ 量化与 Marlin 内核
-- TP/PP 并行、动态批处理、chunked prefill、prefix cache
-- 支持 DeepSeek-V3/R1、Llama3、Qwen2、MoE 与 MLA
+- 支持 Llama/DeepSeek/Qwen2/Mixtral 等模型与 MoE、DeepSeek MLA
+- 原生 INT8/SmoothQuant/FP8/AWQ/GPTQ 量化与 Marlin GPTQ 内核
+- 异步 OpenAI 兼容接口，支持 TP/PP、动态批、prefix cache、chunked prefill
+- 提供 CUDA 与 AMD ROCm/HIP 两种构建路径及官方 Docker 镜像
 
 ## 适用场景
 
-- 在 PCIe GPU 服务器上部署 Llama/Qwen/DeepSeek 系列模型推理
-- 多卡（TP/PP）环境部署大规模模型服务
-- 对推理延迟和吞吐有要求的 LLM serving 场景
+- 在 PCIe GPU 环境部署 Llama/DeepSeek/Qwen 系列模型推理服务
+- 通过 OpenAI 兼容接口为下游应用提供模型服务
+- 在 AMD ROCm 平台构建运行 LLM 推理
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: ✨ __ZhiLight__ ✨is a highly optimized LLM inference engine developed by Zhihu and ModelBest Inc. The "Zhi" in its na
 > L15: * Asynchronous OpenAI compatible interface adapted from vllm
+> L48: ZhiLight only depends on the CUDA runtime, cuBLAS, NCCL, and a few Python packages in requirements.txt. You can use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zhihu/ZhiLight 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
     y-axis "stars" 904 --> 907
     line [906, 905, 905]
 ```
 
-2026-11-11 906 → 2026-12-10 905（-1）
+2026-11-12 906 → 2026-12-11 905（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `56ce2b6dd0fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d9d49572d002` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L13: You can leverage local AI models (Ollama), hosted AI services (Claude), local code agents (**Claude Code**), and sp
 > L99: * 📂 **Project Management:** Keep your research content, artifacts, and history in one place as **human-readable Mar
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIResearchFactory/productOS 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b78e86d12ee5` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ Android 应用，通过自研 NPU 引擎 Kengine 在骁龙手机上以 fp16 或 
 > L5: Kroma is an Android app that runs image generation models on the NPU of Snapdragon phones. It can run the image mode
 > L20: * txt2img, img2img, inpainting, outpainting, ×2 upscale, and FLUX.2 Klein editing with up to 3 reference images.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pixfanthav/Kroma 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b1d33a838740` · [字段定义](../../DATASET.md)*

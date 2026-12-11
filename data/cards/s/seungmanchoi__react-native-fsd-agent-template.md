@@ -44,13 +44,13 @@ React Native + Expo + Feature-Sliced Design 项目模板，内置 10 个 Claude 
 
 ```mermaid
 xychart-beta
-    title "seungmanchoi/react-native-fsd-agent-template 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "seungmanchoi/react-native-fsd-agent-template 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-11-11 52 → 2026-12-10 53（+1）
+2026-11-12 52 → 2026-12-11 53（+1）
 
 
 ---

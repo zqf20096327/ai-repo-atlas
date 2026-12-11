@@ -41,6 +41,18 @@
 > L3: > 一个AI Agent产品经理的完整学习输出：84篇笔记 + 6个项目代码 + 全套考试系统 + 面试策略。
 > L8: 2026年，AI Agent PM是最稀缺的产品经理方向。这个项目是我12周系统学习的全部产出物：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stwilliam503388-creator/ai-agent-pm-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d263671fee23` · [字段定义](../../DATASET.md)*

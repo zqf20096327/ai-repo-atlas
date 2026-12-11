@@ -40,6 +40,18 @@ Yandex 数据分析学院 2026 春季学期推荐系统课程的公开材料库�
 > L3: This repository contains materials for the Recommender Systems course taught at the Yandex School of Data Analysis (
 > L49: Weeks 1–3 build an end-to-end recommender service inside `minirec`; weeks 4–13 are standalone PyTorch notebooks wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yandexdataschool/recsys_course 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 173 --> 175
+    line [174, 174]
+```
+
+2026-12-10 174 → 2026-12-11 174（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `81752354349f` · [字段定义](../../DATASET.md)*

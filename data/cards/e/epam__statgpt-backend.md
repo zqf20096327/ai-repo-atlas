@@ -45,12 +45,12 @@ EPAM 维护的 StatGPT 应用后端，用 Python 3.11 编写，实现 API 与主
 ```mermaid
 xychart-beta
     title "epam/statgpt-backend 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-11 26 → 2026-12-10 26（+0）
+2026-11-12 26 → 2026-12-11 26（+0）
 
 
 ---

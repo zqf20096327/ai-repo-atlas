@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 75
-    line [9, 39, 53, 60, 68, 69]
+    line [9, 39, 53, 60, 68, 69, 69]
 ```
 
-2026-12-02 9 → 2026-12-10 69（+60）
+2026-12-02 9 → 2026-12-11 69（+60）
 
 
 ---

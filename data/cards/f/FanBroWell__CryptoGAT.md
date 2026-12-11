@@ -40,6 +40,18 @@
 > L11: **Official implementation of CryptoGAT, a lightweight Graph Attention Network for cryptocurrency forecasting.**
 > L15: We introduce a set of simple yet effective models named CryptoGAT as a new baseline for comparison. CryptoGAT uses 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FanBroWell/CryptoGAT 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `4cf03667bca4` · [字段定义](../../DATASET.md)*

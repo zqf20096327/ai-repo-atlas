@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zyeonheenim/kaomoji-picker-mcp 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-10"]
+    title "zyeonheenim/kaomoji-picker-mcp 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 10
-    line [4, 5, 9]
+    line [4, 5, 9, 9]
 ```
 
-2026-12-03 4 → 2026-12-10 9（+5）
+2026-12-03 4 → 2026-12-11 9（+5）
 
 
 ---

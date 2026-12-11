@@ -1,10 +1,10 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,140 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 个人维护
+⭐ 2,140 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
 
-**Java 生态的多智能体有状态图编排库**
+**Java 生态构建有状态多 Agent 图应用的框架库**
 
-面向 Java 开发者的 LLM 多智能体应用构建库：通过 StateGraph 定义有状态、支持环路的图结构，节点执行计算并经 reducer 更新共享 AgentState，条件边决定动态控制流。提供检查点持久化（内存/MySQL/PostgreSQL/Redis/MongoDB/文件）、PlantUML/Mermaid 图可视化、异步与流式执行，以及可嵌入的 Studio Web UI 调试图。与 Langchain4j 和 Spring AI 集成，经 Maven Central 分发，要求 Java 17+。
+受 Python LangGraph 启发的 Java 库，用于构建有状态的 LLM 多 Agent 应用。核心机制：StateGraph 定义节点与边（支持条件边与循环）、AgentState 共享状态与 reducer 更新策略、编译为可运行的 CompiledGraph，支持 stream/invoke 执行、检查点持久化（提供 MySQL/PostgreSQL/Redis/MongoDB/文件系统等 saver 模块）、PlantUML/Mermaid 图可视化及可嵌入的 Studio Web UI。要求 Java 17+，通过 Maven 依赖引入，与 Langchain4j 和 Spring AI 集成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持环路与条件边的有状态图执行模型
-- Checkpoint 持久化含 MySQL/PostgreSQL/Redis/MongoDB 等后端 saver 模块
-- PlantUML/Mermaid 图可视化与 Studio Web UI 调试
-- 内置 Langchain4j 与 Spring AI 集成
+- 支持循环图与条件边的 StateGraph 执行模型
+- Checkpoint 持久化，提供 MySQL/Postgres/Redis/MongoDB 等 saver 模块
+- 与 Langchain4j 和 Spring AI 内置集成
+- Studio Web UI 可视化检查、运行与调试图
 
 ## 适用场景
 
-- 在 Java 项目中构建需要记忆与任务交接的多智能体应用
-- 为长时间运行的可恢复 agent 工作流接入检查点持久化
-- 用 Studio 可视化运行和调试 agent 图结构
+- 在 Java 项目中构建需要记忆与上下文的多 Agent 工作流
+- 构建需要长时运行、可暂停恢复的 Agent 流程（配合 checkpoint）
+- 用可视化 Studio 调试和迭代 Agent 图结构
+- 在 Spring AI 或 Langchain4j 项目中接入图编排能力
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L7: LangGraph for Java is a library for Graph Engineering, designed to build sophisticated AI agentic architectures with
 > L33: LangGraph4j is a Java library for building stateful, multi-agent applications with Large Language Models (LLMs). It
+> L45: * **Flexibility:** Integrate with various LLM providers and custom Java logic.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langgraph4j/langgraph4j 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2106 --> 2143
-    line [2109, 2110, 2112, 2113, 2117, 2118, 2119, 2123, 2125, 2127, 2129, 2130, 2132, 2133, 2136, 2135, 2136, 2138, 2140]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2107 --> 2143
+    line [2110, 2112, 2113, 2117, 2118, 2119, 2123, 2125, 2127, 2129, 2130, 2132, 2133, 2136, 2135, 2136, 2138, 2140, 2140]
 ```
 
-2026-11-11 2,109 → 2026-12-10 2,140（+31）
+2026-11-12 2,110 → 2026-12-11 2,140（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1db8d81a9c52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6570950ca4ee` · [字段定义](../../DATASET.md)*

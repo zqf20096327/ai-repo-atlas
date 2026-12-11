@@ -41,6 +41,18 @@
 > L107: ## Quick Start (Windows + NVIDIA CUDA)
 > L113: - **Tools:** Windows 11, Visual Studio 2022 (C++ Desktop workload), CUDA Toolkit, CMake ≥ 3.28, Ninja, Python 3.10
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "A-z-i-z-z/qwen4-strata-studio 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `899c95759445` · [字段定义](../../DATASET.md)*

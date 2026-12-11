@@ -41,6 +41,18 @@
 > L65: That starts an OpenAI-compatible server on `http://127.0.0.1:8344/v1` (pass `--port <port>` to change it; default p
 > L33: Models and architectures will be built out as the frontier expands. DankAttn currently supports the following model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dankpaws/DankAttn 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d6e5a9e85a9` · [字段定义](../../DATASET.md)*

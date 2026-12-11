@@ -40,6 +40,18 @@
 > L12: AI Video Agent is a modular Python pipeline that bridges computer vision, audio analysis, and professional NLE soft
 > L37: - **Speech transcription** — OpenAI Whisper with word-level timestamps → `captions.srt`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NSK-394/ai-video-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `52e0790b5892` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gegewu26-source/Onvyra-Releases 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-10"]
+    title "gegewu26-source/Onvyra-Releases 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 18
-    line [3, 17]
+    line [3, 17, 17]
 ```
 
-2026-11-25 3 → 2026-12-10 17（+14）
+2026-11-25 3 → 2026-12-11 17（+14）
 
 
 ---

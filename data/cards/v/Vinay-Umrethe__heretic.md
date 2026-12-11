@@ -2,9 +2,9 @@
 
 ⭐ 953 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
 
-**面向本地模型用户的免训练 LLM 行为修改工具**
+**本地对开源 LLM 做免训练行为修改的工具**
 
-对可在本地硬件运行的 LLM 做免训练修改：默认移除审查/拒绝行为，另支持降低 slop、讨好、幽默、改变情感对齐、缩短回答等，通过 TOML 配置文件选择目标行为。机制上组合可插拔 modifier（默认任意秩消融 ARA，另提供 abliteration）与基于 Optuna 的 TPE 超参优化器，用对比示例提示词和 scorer 插件驱动。支持多数稠密模型、部分多模态、MoE 与混合架构，运行前自动基准测试选批次大小，处理后可保存、上传 Hugging Face 或做基准测试。依赖 Python 3.10+ 与 PyTorch 2.6+。
+Heretic 是一个免训练的语言模型修改工具，用数学技术与对比示例提示、评分器（scorer）组合来调整模型行为，默认执行拒绝抑制/审查移除，另带去 slop、去谄媚、缩短回复等配置。它基于 PyTorch 实现，内含 Optuna 驱动的 TPE 超参优化器与可插拔 modifier（默认 ARA，可选 abliteration）。支持 dense、多模态、MoE 与混合架构模型；处理前自动基准测 batch size，处理后可保存、上传 Hugging Face、对话测试或跑基准。支持可复现模型清单（Grimoire）。1.x 与 2.x 配置文件不兼容。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 免训练行为修改：默认移除拒绝/审查，另附 noslop/nosyco/terse 等配置
-- 可插拔 scorer 与 modifier，支持自定义插件路径加载
-- 可复现模型：reproduce.json 清单支持自动重建并校验权重哈希
-- 支持 bnb_4bit 量化处理以降低处理时 VRAM 占用
+- 免训练修改：以评分器+TPE 优化器引导模型行为，默认移除审查/抑制拒绝
+- 可插拔 scorer 与 modifier 插件机制，支持自定义评分器
+- 可复现模型清单（reproduce.json）与本地化的 Grimoire 清单收集
+- 支持量化（bnb_4bit）以降低处理模型所需 VRAM
 
 ## 适用场景
 
-- 在本地显卡上对自己的模型做审查移除处理
-- 调整模型的回答风格（更简短/更少讨好）
-- 上传带复现清单的修改后模型到 Hugging Face
+- 在本地显卡上移除开源模型的拒绝行为
+- 调整模型回复风格（去谄媚、去 slop、缩短回复等）
+- 研究 abliteration 类模型修改技术并复现他人模型
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:LLM 工具/模型修改
 
 ## 证据(README 行号)
 
-> L7: ### Training-free language model modification
-> L30: language models. It does not perform expensive training; rather, it uses
-> L136: `modifier.py`) with a TPE-based hyperparameter optimizer
+> L29: language models. It does not perform expensive training; rather, it uses
+> L100: Heretic steers model behavior by optimizing one or multiple scores. Scores are
+> L134: Heretic combines a pluggable modifier (interface in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Vinay-Umrethe/heretic 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "Vinay-Umrethe/heretic 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 608 --> 984
-    line [639, 678, 821, 885, 953]
+    line [639, 678, 821, 885, 953, 953]
 ```
 
-2026-12-05 639 → 2026-12-10 953（+314）
+2026-12-05 639 → 2026-12-11 953（+314）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `74d9846c2c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `effa774d094d` · [字段定义](../../DATASET.md)*

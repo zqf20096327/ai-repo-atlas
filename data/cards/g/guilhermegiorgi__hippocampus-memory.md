@@ -33,13 +33,25 @@ Hippocampus 以服务器形式为多个 AI 代理提供共享记忆：笔记为�
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 记忆
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Hippocampus gives AI agents a shared Markdown memory with sourced notes, task handoffs, and a Git audit trail.
 > L44: - **Agents** read and write through REST or MCP. Bearer credentials identify
 > L50: - **Git** records note and task changes under the authenticated agent's name
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guilhermegiorgi/hippocampus-memory 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
 
 
 ---

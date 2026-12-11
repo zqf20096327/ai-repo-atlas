@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 13 --> 53
-    line [16, 29, 38, 49, 50]
+    line [16, 29, 38, 49, 50, 50]
 ```
 
-2026-12-03 16 → 2026-12-10 50（+34）
+2026-12-03 16 → 2026-12-11 50（+34）
 
 
 ---

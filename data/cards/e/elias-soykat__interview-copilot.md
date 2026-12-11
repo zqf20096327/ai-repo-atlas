@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elias-soykat/interview-copilot 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    title "elias-soykat/interview-copilot 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34]
+    line [32, 33, 34, 34]
 ```
 
-2026-11-11 32 → 2026-12-10 34（+2）
+2026-11-12 32 → 2026-12-11 34（+2）
 
 
 ---

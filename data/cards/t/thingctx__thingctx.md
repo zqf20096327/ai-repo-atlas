@@ -46,12 +46,12 @@ thingctx 读取 W3C WoT Thing Description（JSON 文件，可从 OpenAPI 3.x 编
 ```mermaid
 xychart-beta
     title "thingctx/thingctx 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-11 16 → 2026-12-10 16（+0）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

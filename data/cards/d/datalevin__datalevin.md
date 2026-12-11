@@ -2,9 +2,9 @@
 
 ⭐ 1,503 · Clojure · EPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/datalevin/datalevin) · [官网](https://datalevin.org) · 组织维护
 
-**面向开发者的多范式 Datalog 数据库，支持向量与全文检索**
+**给开发者的多模 Datalog 数据库，含向量与 AI 能力**
 
-Datalevin 是一个持久化 Datalog 数据库，支持 Datomic 风格查询语言、ACID 事务（基于 LMDB 的 fork），并可作为文档库、键值存储、图数据库、向量数据库与全文搜索引擎使用。可嵌入应用（类 SQLite）或以客户端/服务器模式运行（默认端口 8898），支持 Raft 高可用集群与 RBAC。内置 MCP 服务器与 llama.cpp，支持库内嵌入和文本生成。提供 Java/Python/Node.js/Clojure 客户端，并已在 Juji、Roam Research 等公司生产使用。
+基于自维护 LMDB 分支的 Durable Datalog 数据库，提供 Datalog 查询、ACID 事务、成本优化器，并覆盖文档、KV、图、向量、全文检索多种范式。可作为库嵌入应用（类似 SQLite 的用法），也可运行客户端/服务器模式（默认端口 8898），支持 Raft 共识高可用与 RBAC。内置 MCP 服务器与 llama.cpp，支持库内嵌入和文本生成。Java、Python、Node.js、Clojure 客户端已发布到 Maven/npm/PyPI/Clojars。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Datalevin 是一个持久化 Datalog 数据库，支持 Datomic 风格查询语�
 
 ## 能力要点
 
-- 支持 Datalog、键值、文档、图、向量、全文搜索多种数据范式
-- 内置 MCP 服务器与 llama.cpp，支持库内嵌入与文本生成
-- 支持嵌入运行、客户端/服务器模式与 Raft 高可用集群
-- 提供 Java、Python、Node.js、Clojure 及 babashka pod 多种使用方式
+- 多范式存储：Datalog/文档/KV/图/向量/全文检索
+- 内置 MCP 服务器与 llama.cpp，支持库内嵌入和文本生成
+- 嵌入式与客户端/服务器两种部署模式，支持 Raft 高可用与 RBAC
+- Java、Python、Node.js、Clojure 多语言客户端
 
 ## 适用场景
 
-- 为 Clojure/Java/Python 应用提供嵌入式持久化存储
-- 作为向量数据库与全文搜索引擎支撑检索场景
-- 运行需要 ACID 事务与高可用的客户端/服务器数据库集群
+- 在 Clojure 或 Python 应用中嵌入管理状态
+- 需要图查询与递归规则推理的数据场景
+- 为 AI 应用提供带向量检索和全文检索的存储层
 
 ## 场景标签
 
@@ -37,22 +37,23 @@ Datalevin 是一个持久化 Datalog 数据库，支持 Datomic 风格查询语�
 
 ## 证据(README 行号)
 
-> L91: Datalevin is also AI-native. It ships with a built-in local [MCP
-> L92: server](doc/mcp.md). Datalevin supports in-DB embedding and text generation with
+> L33: **Datalevin** (/ˈdadə ˈlevən/, "levin" means "lightning") is a simple durable
 > L85: Datalevin supports vector database features by integrating an
+> L91: Datalevin is also AI-native. It ships with a built-in local [MCP
+> L99: Datalevin can be used as a library, embedded in applications to manage state,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "datalevin/datalevin 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11"]
     y-axis "stars" 1493 --> 1504
     line [1495, 1494, 1496, 1498, 1499, 1500, 1501, 1502, 1503, 1503]
 ```
 
-2026-11-11 1,495 → 2026-12-10 1,503（+8）
+2026-11-12 1,495 → 2026-12-11 1,503（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `95ff027086fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d119143dc6ca` · [字段定义](../../DATASET.md)*

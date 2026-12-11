@@ -41,6 +41,18 @@
 > L8: 当消费者不再逐个点开网页、而是让 AI 智能体直接抓取商品结构化数据与全网评价时，跨境电商卖家、独立站站长与海外买手团队面临双重实战需求：**一方面，要在 Google、Facebook、TikTok、X 等海外渠道持续投放精准广告
 > L35: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-10 24 → 2026-12-11 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `66a28f8c2148` · [字段定义](../../DATASET.md)*

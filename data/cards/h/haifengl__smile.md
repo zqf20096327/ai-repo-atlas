@@ -2,9 +2,9 @@
 
 ⭐ 6,444 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/haifengl/smile) · [官网](https://haifengl.github.io) · 组织维护
 
-**JVM 平台的机器学习与 LLM 推理引擎及推理服务器**
+**JVM 机器学习与 AI 平台：本地训练、推理与 LLM 服务**
 
-面向 JVM 的机器学习与 AI 平台，提供数百种经典 ML 算法（分类、回归、聚类、流形学习、时间序列、NLP 等）、LibTorch/ONNX 深度学习后端与 DeepSeek/Qwen/Llama 等模型的本地 LLM 推理。包含三大组成部分：进程内嵌入的核心引擎、基于 Quarkus 的 SMILE Serve 推理服务器（含 OpenAI 兼容接口与 Prometheus 指标）、带多 Agent 团队与 IDE 的 Agent Studio。支持 SHAP 可解释性、agentic AutoML 与模型热替换。商业许可由 HALO.AI 提供。
+面向 JVM 的机器学习与 AI 平台，基于 Java 25，提供 Java/Kotlin/Scala API。覆盖分类、回归、聚类、流形学习、时间序列、NLP、深度学习等数百种算法，并内置 Qwen、DeepSeek、LLaMA 等模型的本地推理引擎。三大组成：嵌入应用的 Core Engine、基于 Quarkus 的统一推理服务器 SMILE Serve（Classic ML/ONNX/LLM Chat 三类接口，OpenAI 兼容）、含 9 个 AI agent 与多语言笔记本的 Agent Studio。默认自托管，可选 OpenBLAS/LAPACK、ONNX Runtime、LibTorch/CUDA 原生加速；商业许可由 HALO.AI 提供。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 覆盖经典 ML、深度学习与本地 LLM 推理的统一引擎
-- SMILE Serve 提供 OpenAI 兼容 chat 接口、ONNX 推理与 Prometheus 指标
-- TreeSHAP 与 KernelSHAP 进程内可解释性
-- 可在边缘设备上训练与更新模型（Random Forests、GBDT、K-Means 等）
+- 数百种经典 ML 算法与深度学习、NLP、时间序列覆盖
+- Qwen/DeepSeek/GLM/LLaMA 等模型的本地 LLM 推理（KV cache、投机解码、量化）
+- SMILE Serve 提供 OpenAI 兼容聊天接口与 ONNX 运行时
+- TreeSHAP 与 KernelSHAP 的进程内可解释性计算
 
 ## 适用场景
 
-- 在 JVM 微服务或边缘节点内嵌机器学习推理，避免云端往返
-- 自托管部署 LLM chat 服务（OpenAI 兼容 API）
-- 用 Java/Scala/Kotlin 直接调用经典机器学习算法库
-- 通过 Agent Studio 的桌面工作区运行多 Agent 协作任务
+- 在 JVM 微服务或边缘设备上直接嵌入模型训练与推理
+- 自托管 LLM 聊天服务与模型热更新
+- 对高风险决策做 SHAP 特征归因解释
 
 ## 场景标签
 
-`推理引擎` `多智能体` · 领域:Agent 开发
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L6: SMILE (**Statistical Machine Intelligence & Learning Engine**) is a comprehensive,
+> L7: high-performance machine learning and AI platform for the JVM. Built on **Java 25**
 > L11: application, and serving classical ML, ONNX graphs, and LLMs on your own machines.
-> L41: #### 2. SMILE Serve: Unified Inference Runtime
+> L48: |**LLM Chat**|`/v1/chat`|OpenAI-compatible chat completions, tool calling, and SSE streaming|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "haifengl/smile 星数(近 13 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "haifengl/smile 星数(近 14 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 6429 --> 6445
-    line [6430, 6434, 6436, 6438, 6439, 6438, 6437, 6439, 6440, 6439, 6441, 6442, 6444]
+    line [6430, 6434, 6436, 6438, 6439, 6438, 6437, 6439, 6440, 6439, 6441, 6442, 6444, 6444]
 ```
 
-2026-11-11 6,430 → 2026-12-10 6,444（+14）
+2026-11-12 6,430 → 2026-12-11 6,444（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `76cc8ac4b1d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9ac198ba844a` · [字段定义](../../DATASET.md)*

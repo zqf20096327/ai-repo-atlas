@@ -40,6 +40,18 @@
 > L7: **Declarative AI short-film production pipeline** built around **hard visual QA gates**, **pluggable xAI Grok Imagin
 > L22: 2. **Burning video credits on flawed keyframes** — solved by a **0-VLM Contact-Sheet Hard Gate** (`contact_sheet_re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ezragoodluck/movie-as-code 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ec770134c23f` · [字段定义](../../DATASET.md)*

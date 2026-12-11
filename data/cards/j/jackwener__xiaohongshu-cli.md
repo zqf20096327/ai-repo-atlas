@@ -42,6 +42,18 @@
 > L139: ## Use as AI Agent Skill
 > L141: xiaohongshu-cli ships with a `SKILL.md` that teaches AI agents how to use it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jackwener/xiaohongshu-cli 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2768 --> 2770
+    line [2769, 2769]
+```
+
+2026-12-10 2,769 → 2026-12-11 2,769（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `234b22b22285` · [字段定义](../../DATASET.md)*

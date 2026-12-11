@@ -42,6 +42,18 @@
 > L28: 3. **Recall from 3 complementary paths:** Full-text BM25 (`FTS5`), local dense embeddings (`EmbeddingGemma 2` via O
 > L98: |**Coding Agent Integration**|Multi-harness MCP server + CLI + hooks (Antigravity, Codex, Cursor, OpenCode) + `AGEN
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "withabdul/eling 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
+```
+
+2026-12-10 68 → 2026-12-11 68（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ae9f2044257b` · [字段定义](../../DATASET.md)*

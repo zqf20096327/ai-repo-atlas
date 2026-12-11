@@ -46,12 +46,12 @@ Python 营销技能库：提供 hook、caption、hashtags、repurpose、SEO 大�
 ```mermaid
 xychart-beta
     title "hogan-tech/brand-loom 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-11 25 → 2026-12-10 25（+0）
+2026-11-12 25 → 2026-12-11 25（+0）
 
 
 ---

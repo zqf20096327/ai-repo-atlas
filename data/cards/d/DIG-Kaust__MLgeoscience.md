@@ -43,12 +43,12 @@ KAUST ErSE 222《Machine Learning in Geoscience》课程的教学材料仓库，
 ```mermaid
 xychart-beta
     title "DIG-Kaust/MLgeoscience 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-11 100 → 2026-12-10 100（+0）
+2026-11-12 100 → 2026-12-11 100（+0）
 
 
 ---

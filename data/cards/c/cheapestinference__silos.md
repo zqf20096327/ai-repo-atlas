@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cheapestinference/silos 星数(近 2 点)"
-    x-axis ["2026-10-24", "2026-12-10"]
+    title "cheapestinference/silos 星数(近 3 点)"
+    x-axis ["2026-10-25", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 18
-    line [17, 3]
+    line [17, 3, 3]
 ```
 
-2026-10-24 17 → 2026-12-10 3（-14）
+2026-10-25 17 → 2026-12-11 3（-14）
 
 
 ---

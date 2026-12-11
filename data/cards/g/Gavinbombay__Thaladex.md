@@ -42,6 +42,18 @@
 > L13: **Thaladex is a portable, single-binary, `#![forbid(unsafe_code)]` Rust memory engine for AI agents (`v0.4.0`) that
 > L70: - **Dual MCP + HTTP Surfaces & Embedded Zero-CDN UI**: 18 MCP stdio tools (`search`, `read_page`, `backlinks`, `rec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gavinbombay/Thaladex 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `588c4b89b694` · [字段定义](../../DATASET.md)*

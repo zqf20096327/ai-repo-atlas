@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TencentCloudBase/awesome-miniprogram-skills 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "TencentCloudBase/awesome-miniprogram-skills 星数(近 6 点)"
+    x-axis ["2026-11-12", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 50, 49]
+    line [49, 50, 49, 50, 49, 49]
 ```
 
-2026-11-11 49 → 2026-12-10 49（+0）
+2026-11-12 49 → 2026-12-11 49（+0）
 
 
 ---

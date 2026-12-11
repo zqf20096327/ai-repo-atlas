@@ -41,6 +41,18 @@
 > L40: |🎤|**AI 인터뷰**|업무별로 6가지 주제(왜·언제·함정·관행·사람·자료)를 최대 12개 질문으로 물어요. "조심해야 해요"처럼 막연하게 답하면 **"어떤 상황에서요?"** 하고 꼬리 질문을 해요.|
 > L87: |AI 연결|Anthropic Claude API (OpenAI, 로컬 Ollama도 지원)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yerimlee12-jpg/HUAI 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `7b4ba0a6271b` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Raj-glitch-max/AI-DRIVEN-self-healing-CICD 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Raj-glitch-max/AI-DRIVEN-self-healing-CICD 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 37 --> 40
-    line [39, 38]
+    line [39, 38, 38]
 ```
 
-2026-11-11 39 → 2026-12-10 38（-1）
+2026-11-12 39 → 2026-12-11 38（-1）
 
 
 ---

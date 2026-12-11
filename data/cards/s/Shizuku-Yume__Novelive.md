@@ -41,6 +41,18 @@ Novelive 是基于 Electron 的桌面应用，提供两种模式：导入 TXT/EP
 > L29: - **Create**: Import a novel and let Novelive Agent build out character sprites, backgrounds, CGs, scripts, and sta
 > L69: - **Multiple AI providers**: Connect OpenAI-compatible, OpenAI Responses, and Anthropic providers, fetch and test m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shizuku-Yume/Novelive 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `b3a889b26eb1` · [字段定义](../../DATASET.md)*

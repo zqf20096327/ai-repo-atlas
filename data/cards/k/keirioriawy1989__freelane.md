@@ -44,13 +44,13 @@ Freelane 将 13 个模型放在同一个 OpenAI 兼容端点之后，无需注�
 
 ```mermaid
 xychart-beta
-    title "keirioriawy1989/freelane 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "keirioriawy1989/freelane 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 56 --> 188
-    line [67, 177]
+    line [67, 177, 177]
 ```
 
-2026-12-09 67 → 2026-12-10 177（+110）
+2026-12-09 67 → 2026-12-11 177（+110）
 
 
 ---

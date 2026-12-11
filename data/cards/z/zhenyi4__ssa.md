@@ -44,13 +44,13 @@ ICML 2026 论文 SSA（Sparse Sparse Attention）的官方代码库：一个混�
 
 ```mermaid
 xychart-beta
-    title "zhenyi4/ssa 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "zhenyi4/ssa 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-11 32 → 2026-12-10 33（+1）
+2026-11-12 33 → 2026-12-11 33（+0）
 
 
 ---

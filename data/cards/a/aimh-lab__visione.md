@@ -45,13 +45,13 @@ VISIONE 是一个基于 AI 的交互式视频检索系统：用户通过 Web UI 
 
 ```mermaid
 xychart-beta
-    title "aimh-lab/visione 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 64 --> 67
-    line [66, 65, 65]
+    title "aimh-lab/visione 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-11 66 → 2026-12-10 65（-1）
+2026-11-12 65 → 2026-12-11 65（+0）
 
 
 ---

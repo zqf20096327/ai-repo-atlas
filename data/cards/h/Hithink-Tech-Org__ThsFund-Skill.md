@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hithink-Tech-Org/ThsFund-Skill 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Hithink-Tech-Org/ThsFund-Skill 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 8 --> 35
-    line [10, 33]
+    line [10, 33, 33]
 ```
 
-2026-12-09 10 → 2026-12-10 33（+23）
+2026-12-09 10 → 2026-12-11 33（+23）
 
 
 ---

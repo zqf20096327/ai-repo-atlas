@@ -41,6 +41,18 @@ aanio.org / AI Talent Hub 主办的 2025 年公开硕士课程，主题为通过
 > L13: This is the **first public master's course** taught **with an AI co-lecturer**:
 > L56: ### Schedule (every Wednesday)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aanio-org/masters-course-vibe-coding 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
+```
+
+2026-12-10 56 → 2026-12-11 56（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3949430224fc` · [字段定义](../../DATASET.md)*

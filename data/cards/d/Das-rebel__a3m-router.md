@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Das-rebel/a3m-router 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "Das-rebel/a3m-router 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-11 17 → 2026-12-10 18（+1）
+2026-11-12 18 → 2026-12-11 18（+0）
 
 
 ---

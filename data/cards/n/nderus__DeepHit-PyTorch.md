@@ -45,12 +45,12 @@ Lee 等人 DeepHit 模型的 PyTorch 移植版：深度神经网络处理带竞�
 ```mermaid
 xychart-beta
     title "nderus/DeepHit-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-11 17 → 2026-12-10 17（+0）
+2026-11-12 17 → 2026-12-11 17（+0）
 
 
 ---

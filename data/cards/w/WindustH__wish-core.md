@@ -44,13 +44,13 @@ Wish 是一个以单个 Rust 程序交付的 AI agent harness，内嵌数据库�
 
 ```mermaid
 xychart-beta
-    title "WindustH/wish-core 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-12-10"]
-    y-axis "stars" 17 --> 21
-    line [20, 19, 18, 18]
+    title "WindustH/wish-core 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    y-axis "stars" 17 --> 20
+    line [19, 18, 18]
 ```
 
-2026-11-11 20 → 2026-12-10 18（-2）
+2026-11-12 19 → 2026-12-11 18（-1）
 
 
 ---

@@ -45,13 +45,13 @@ whisper.cpp 的 Node.js 绑定，将音频自动转为 16 kHz WAV 后运行 Open
 
 ```mermaid
 xychart-beta
-    title "ChetanXpro/nodejs-whisper 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "ChetanXpro/nodejs-whisper 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 211 --> 214
-    line [212, 213]
+    line [212, 213, 213]
 ```
 
-2026-11-11 212 → 2026-12-10 213（+1）
+2026-11-12 212 → 2026-12-11 213（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L9: - **Optimization:** spend fewer tokens on every run, with patterns such as prompt caching,
 > L29: AgentCore and the Strands SDK already provide (prompt caching, hooks, execution limits, memory),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awslabs/agent-tokenomics-framework 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2a2e95d4f151` · [字段定义](../../DATASET.md)*

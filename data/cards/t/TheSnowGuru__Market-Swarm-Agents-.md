@@ -41,6 +41,18 @@
 > L16: - **Hierarchical Agent Management**: The Master Agent supervises individual agents, dynamically tracks their perfor
 > L12: The **Master Agent** oversees all these agents, ranks their performance, allocates resources, and ensures optimal o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheSnowGuru/Market-Swarm-Agents- 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `9aba83d311e9` · [字段定义](../../DATASET.md)*

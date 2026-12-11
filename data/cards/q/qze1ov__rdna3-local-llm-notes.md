@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qze1ov/rdna3-local-llm-notes 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    title "qze1ov/rdna3-local-llm-notes 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [4, 3]
+    line [4, 3, 3]
 ```
 
-2026-12-04 4 → 2026-12-10 3（-1）
+2026-12-04 4 → 2026-12-11 3（-1）
 
 
 ---

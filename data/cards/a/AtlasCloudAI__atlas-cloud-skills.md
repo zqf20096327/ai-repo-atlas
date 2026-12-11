@@ -44,13 +44,13 @@ Atlas Cloud 提供的 Skills 集合，可在 Claude Code、Codex、Gemini CLI �
 
 ```mermaid
 xychart-beta
-    title "AtlasCloudAI/atlas-cloud-skills 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "AtlasCloudAI/atlas-cloud-skills 星数(近 7 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 44 --> 51
-    line [45, 46, 47, 48, 49, 50]
+    line [45, 46, 47, 48, 49, 50, 50]
 ```
 
-2026-11-11 45 → 2026-12-10 50（+5）
+2026-11-12 45 → 2026-12-11 50（+5）
 
 
 ---

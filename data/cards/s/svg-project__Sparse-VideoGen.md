@@ -44,13 +44,13 @@ Sparse VideoGen 1/2/EAR 是三个 training-free 框架，利用 3D 全注意力�
 
 ```mermaid
 xychart-beta
-    title "svg-project/Sparse-VideoGen 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-11-28", "2026-12-10"]
+    title "svg-project/Sparse-VideoGen 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 711 --> 714
-    line [712, 713, 712, 713]
+    line [712, 713, 712, 713, 713]
 ```
 
-2026-11-11 712 → 2026-12-10 713（+1）
+2026-11-12 712 → 2026-12-11 713（+1）
 
 
 ---

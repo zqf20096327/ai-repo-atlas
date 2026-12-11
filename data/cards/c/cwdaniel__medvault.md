@@ -42,6 +42,18 @@
 > L11: - **TotalSegmentator** maps ~117 organs, bones and vessels on CT, measures their
 > L17: Nothing leaves your PC. The dashboard only listens on `127.0.0.1`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cwdaniel/medvault 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-10 34 → 2026-12-11 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dcbeafa48b3a` · [字段定义](../../DATASET.md)*

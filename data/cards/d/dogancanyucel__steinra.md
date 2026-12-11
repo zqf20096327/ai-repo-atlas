@@ -40,6 +40,18 @@
 > L63: - **The gate:** agents queue heavy jobs with `steinra run` or the MCP server (below).
 > L116: `steinra mcp` is an MCP server (stdio) with four tools: `gpu_status`, `run_job`, `job_status` and `cancel_job`. It
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dogancanyucel/steinra 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a9b1383cf62b` · [字段定义](../../DATASET.md)*

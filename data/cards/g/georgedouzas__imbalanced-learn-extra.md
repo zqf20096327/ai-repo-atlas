@@ -40,6 +40,18 @@ imbalanced-learn-extra 是一个扩展 imbalanced-learn 的 Python 包，收录�
 > L17: `imbalanced-learn-extra` is a Python package that extends [imbalanced-learn]. It implements algorithms that are not
 > L22: - The Geometric SMOTE algorithm. It is a geometrically enhanced drop-in replacement for SMOTE, that handles numeric
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "georgedouzas/imbalanced-learn-extra 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-10 34 → 2026-12-11 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `fb11efa68bac` · [字段定义](../../DATASET.md)*

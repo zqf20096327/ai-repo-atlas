@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DrCoffey/DeepSqueak 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 435 --> 438
-    line [436, 437, 437]
+    title "DrCoffey/DeepSqueak 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 436 --> 438
+    line [437, 437]
 ```
 
-2026-11-11 436 → 2026-12-10 437（+1）
+2026-11-12 437 → 2026-12-11 437（+0）
 
 
 ---

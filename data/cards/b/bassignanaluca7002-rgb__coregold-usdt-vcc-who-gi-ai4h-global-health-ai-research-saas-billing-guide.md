@@ -40,6 +40,18 @@ README 以 GI-AI4H 会议资讯为引子，主体是 CoreGold 虚拟卡平台的
 > L10: Building or evaluating domain-specific AI applications across health tech, bioinformatics, and scientific research 
 > L37: Visit the **CoreGold Official Platform**: https://app.coregold.io/signup?invite_code=ADvlj9b, register using your r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-10 19 → 2026-12-11 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `2d94e3c676e4` · [字段定义](../../DATASET.md)*

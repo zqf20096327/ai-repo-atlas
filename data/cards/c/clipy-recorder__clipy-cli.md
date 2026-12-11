@@ -42,6 +42,18 @@ Clipy（AI 屏幕录制服务）的终端客户端：列出、搜索、读取录
 > L17: The canonical agent operating contract is
 > L82: Wiring up a coding agent? One command signs you in, installs the Clipy skill, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clipy-recorder/clipy-cli 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `97668046c123` · [字段定义](../../DATASET.md)*

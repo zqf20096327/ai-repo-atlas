@@ -41,6 +41,18 @@
 > L26: - **内置 17 家主流模型预设**：DeepSeek、OpenAI、Google Gemini、Anthropic Claude、阿里百炼（通义千问）、智谱 GLM、月之暗面 Kimi、字节火山方舟（豆包）、腾讯混元 / To
 > L42: 4. 打开学习通 App 进入单题作答页，点击浮窗 **「逐题填写 → 下一题」**（过程中随时可点「停止」，绝不自动交卷）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yalbedt/StarAnswer-Chaoxing 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e3d316959e3f` · [字段定义](../../DATASET.md)*

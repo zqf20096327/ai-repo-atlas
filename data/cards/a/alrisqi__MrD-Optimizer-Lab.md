@@ -45,12 +45,12 @@ README 描述了一个名为 NeuroForge Canvas 的可视化深度学习训练环
 ```mermaid
 xychart-beta
     title "alrisqi/MrD-Optimizer-Lab 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-11 55 → 2026-12-10 55（+0）
+2026-11-12 55 → 2026-12-11 55（+0）
 
 
 ---

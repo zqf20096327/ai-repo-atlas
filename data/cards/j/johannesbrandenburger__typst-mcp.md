@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "johannesbrandenburger/typst-mcp 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    title "johannesbrandenburger/typst-mcp 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-27", "2026-12-10", "2026-12-11"]
     y-axis "stars" 186 --> 190
-    line [187, 188, 189]
+    line [187, 188, 189, 189]
 ```
 
-2026-11-11 187 → 2026-12-10 189（+2）
+2026-11-12 187 → 2026-12-11 189（+2）
 
 
 ---

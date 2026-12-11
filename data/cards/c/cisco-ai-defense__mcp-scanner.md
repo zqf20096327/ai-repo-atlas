@@ -2,9 +2,9 @@
 
 ⭐ 1,140 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cisco-ai-defense/mcp-scanner) · [官网](https://blogs.cisco.com/ai/securing-the-ai-agent-supply-chain-with-ciscos-open-source-mcp-scanner) · 组织维护
 
-**扫描 MCP 服务器与工具的安全隐患，供 MCP 使用者排查威胁**
+**扫描 MCP 服务器与工具的安全风险检测工具**
 
-Cisco AI Defense 开源的 Python 工具，通过三套引擎（YARA 规则、LLM 分析、Cisco AI Defense inspect API）扫描 MCP 服务器的工具、提示词、资源与服务器指令，检测恶意 MCP 工具；另支持 pip-audit 漏洞扫描、源码行为分析、VirusTotal 二进制查毒、Docker 沙箱内的 PyPI/npm 包行为扫描及离线静态 JSON 扫描。可作为 CLI 或 REST API 服务运行，三引擎可组合或独立使用，AI Defense API Key、LLM Key、VirusTotal Key 均为可选项。
+面向 MCP（Model Context Protocol）生态的 Python 安全扫描工具，提供 CLI、REST API 服务和 SDK 三种使用形态。通过三个可组合的扫描引擎（YARA 规则、LLM 分析、Cisco AI Defense inspect API）检测恶意 MCP 工具，覆盖工具、提示词、资源与服务器指令；另支持 pip-audit 漏洞依赖扫描、VirusTotal 二进制恶意软件检测、Docker 沙箱内 PyPI/npm 包行为分析及源码行为扫描。LLM 与 API 分析器需可选 API key，支持 OAuth 与本地 LLM 端点。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Cisco AI Defense 开源的 Python 工具，通过三套引擎（YARA 规则、LL
 
 ## 能力要点
 
-- 三引擎扫描：YARA 规则、LLM 分析、Cisco AI Defense inspect API，可组合或独立使用
-- 支持扫描 MCP 工具、提示词、资源、服务器指令及源码行为
-- Docker 沙箱内扫描 PyPI/npm 包，VirusTotal 哈希查毒
-- MCP 协议版本自动协商，兼容新旧服务器（HTTP/SSE 与 stdio）
+- YARA / LLM / Cisco AI Defense 三引擎可独立或组合使用
+- CLI、REST API 服务与 Python SDK 三种运行形态
+- 支持 MCP 2.0 协议协商并自动回退 legacy initialize()
+- PyPI/npm 包 Docker 沙箱行为分析与 VirusTotal 二进制扫描
 
 ## 适用场景
 
-- 接入 MCP 服务器前扫描其工具是否存在安全隐患
-- 在 CI/CD 或隔离环境中离线扫描 MCP 配置 JSON
-- 审计本机 Windsurf/Cursor/Claude/VS Code 等客户端配置中的 MCP 服务器
-- 下载 PyPI/npm 包前在沙箱中做行为安全分析
+- 扫描本地或远程 MCP 服务器上已注册的工具是否存在恶意行为
+- 在 CI/CD 或离线环境中对预生成的 MCP JSON 配置做静态扫描
+- 审计机器上 Windsurf/Cursor/Claude/VS Code 等客户端配置里的 MCP 服务器
+- 下载 PyPI/npm 包前先在沙箱中做供应链安全检查
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Cisco AI Defense 开源的 Python 工具，通过三套引擎（YARA 规则、LL
 ## 证据(README 行号)
 
 > L10: A Python tool for scanning MCP (Model Context Protocol) servers and tools for potential security findings. The MCP 
-> L14: The MCP Scanner provides a comprehensive solution for scanning MCP servers and tools for security findings. It leve
 > L22: - **Multiple Modes:** Run scanner as a stand-alone CLI tool or REST API server
 
 ## 星数曲线
@@ -47,13 +46,13 @@ Cisco AI Defense 开源的 Python 工具，通过三套引擎（YARA 规则、LL
 ```mermaid
 xychart-beta
     title "cisco-ai-defense/mcp-scanner 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1114 --> 1142
-    line [1116, 1117, 1118, 1119, 1120, 1122, 1123, 1124, 1125, 1124, 1127, 1128, 1130, 1132, 1131, 1135, 1137, 1136, 1137, 1139, 1140]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1115 --> 1142
+    line [1117, 1118, 1119, 1120, 1122, 1123, 1124, 1125, 1124, 1127, 1128, 1130, 1132, 1131, 1135, 1137, 1136, 1137, 1139, 1140, 1140]
 ```
 
-2026-11-11 1,116 → 2026-12-10 1,140（+24）
+2026-11-12 1,117 → 2026-12-11 1,140（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `2c15f5568dab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `297894ff98b2` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L27: I spend most of my day in VS Code, and Claude Code quickly became part of how I work. What I did not like was being
 > L89: - The `omp` CLI, 19.4.9 recommended, with a model and provider already configured.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pasquale95/oh-my-pi-code 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3c9730fa5203` · [字段定义](../../DATASET.md)*

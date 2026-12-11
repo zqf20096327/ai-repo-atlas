@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NJU-SOARLAB/soar-devflow 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-10"]
+    title "NJU-SOARLAB/soar-devflow 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-12-02 3 → 2026-12-10 10（+7）
+2026-12-02 3 → 2026-12-11 10（+7）
 
 
 ---

@@ -46,13 +46,13 @@ MCP 服务器 + CLI + Python 库三种形态，供 agent 或人直接生成带�
 
 ```mermaid
 xychart-beta
-    title "dontpayfull/AInotate 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    title "dontpayfull/AInotate 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-11 9 → 2026-12-10 11（+2）
+2026-11-12 10 → 2026-12-11 11（+1）
 
 
 ---

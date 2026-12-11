@@ -46,12 +46,12 @@ thott.bot 提供一个远程 MCP 服务器（https://mcp.thott.bot/mcp），向�
 ```mermaid
 xychart-beta
     title "thott-bot/wow-forever-ai-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-10"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-11"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-10 4（+1）
+2026-11-26 3 → 2026-12-11 4（+1）
 
 
 ---

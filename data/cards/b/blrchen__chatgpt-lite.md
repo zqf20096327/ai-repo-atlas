@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blrchen/chatgpt-lite 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 270 --> 273
-    line [272, 271, 271]
+    title "blrchen/chatgpt-lite 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 270 --> 272
+    line [271, 271]
 ```
 
-2026-11-11 272 → 2026-12-10 271（-1）
+2026-11-12 271 → 2026-12-11 271（+0）
 
 
 ---

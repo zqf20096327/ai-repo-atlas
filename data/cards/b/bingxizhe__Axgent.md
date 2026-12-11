@@ -41,6 +41,18 @@
 > L14: - **自然语言任务**：直接描述目标，Agent 自行规划、观察、操作并给出结果
 > L17: - **三级权限**：无障碍 → Shizuku → Root 逐级降级；全局与 Agent 双层开关，工具层硬拦截
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bingxizhe/Axgent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a9e558219e19` · [字段定义](../../DATASET.md)*

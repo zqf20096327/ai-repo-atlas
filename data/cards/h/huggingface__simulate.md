@@ -43,13 +43,13 @@ Hugging Face 维护的 Python 库，用于创建、保存和共享面向智能�
 
 ```mermaid
 xychart-beta
-    title "huggingface/simulate 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "huggingface/simulate 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 196 --> 199
-    line [197, 198]
+    line [197, 198, 198]
 ```
 
-2026-11-11 197 → 2026-12-10 198（+1）
+2026-11-12 197 → 2026-12-11 198（+1）
 
 
 ---

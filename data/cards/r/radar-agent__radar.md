@@ -40,6 +40,18 @@
 > L9: Radar is a place to organize what you're working on, and a team of AI agents that moves it forward.
 > L13: For developers: Radar drives **Claude Code**, **Codex**, **pi** and **Grok Build** on a subscription, an API key or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "radar-agent/radar 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0abf86cb9952` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L27: - **原生 AI Agent 与 CLI**：一键装 Skill，让 Claude Code、Codex 直接跨设备跑命令、传文件、截屏并操作 Windows 桌面软件，装后台服务后锁屏或无显示器也能运行。
 > L56: - **平台覆盖窄**：桌面端目前只有 **Windows 10/11（x86_64）**，不支持 macOS、Linux 桌面端、Windows ARM64 与网页端；移动端正式版只有 **Android 10+（arm64）且
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Peteroooooooo/remote-control 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 170 --> 172
+    line [171, 171]
+```
+
+2026-12-10 171 → 2026-12-11 171（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5d1bcf60aa6e` · [字段定义](../../DATASET.md)*

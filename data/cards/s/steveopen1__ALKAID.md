@@ -41,6 +41,18 @@
 > L190: ||planner ×1 + worker ×N 事件驱动；去抖唤醒、门禁、冷热图压缩、预算与截止时间|`server/engine.go`、`agent/planner.go`、`agent/worker.go`|上游 + 二
 > L159: 2. **系统 → LLM** 配置模型。支持 Anthropic、OpenAI Chat Completions、OpenAI Responses，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "steveopen1/ALKAID 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-10 22 → 2026-12-11 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `8eb41f631d7a` · [字段定义](../../DATASET.md)*

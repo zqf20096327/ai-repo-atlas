@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bhavik-Jikadara/ai-ml-roadmap 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-12-10"]
-    y-axis "stars" 87 --> 91
-    line [90, 89, 88, 88]
+    title "Bhavik-Jikadara/ai-ml-roadmap 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
+    y-axis "stars" 87 --> 90
+    line [89, 88, 88]
 ```
 
-2026-11-11 90 → 2026-12-10 88（-2）
+2026-11-12 89 → 2026-12-11 88（-1）
 
 
 ---

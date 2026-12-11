@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ultimate-Multisite/superdav-ai-agent 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-06", "2026-12-10"]
+    title "Ultimate-Multisite/superdav-ai-agent 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-11-20 31 → 2026-12-10 33（+2）
+2026-11-20 31 → 2026-12-11 33（+2）
 
 
 ---

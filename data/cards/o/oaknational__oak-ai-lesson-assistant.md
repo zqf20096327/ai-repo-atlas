@@ -46,12 +46,12 @@ Oak National Academy 的 AI 项目集合，核心为 AI 备课助手 Aila，采�
 ```mermaid
 xychart-beta
     title "oaknational/oak-ai-lesson-assistant 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-11 35 → 2026-12-10 35（+0）
+2026-11-12 35 → 2026-12-11 35（+0）
 
 
 ---

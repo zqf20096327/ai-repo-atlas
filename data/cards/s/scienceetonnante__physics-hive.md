@@ -40,6 +40,18 @@ PhysicsHive 组织科学家以领队/贡献者角色驱动编码代理（Claude 
 > L5: PhysicsHive lets a small team of scientists steer AI coding agents (Claude Code, Codex CLI, OpenCode, Pi) on one pro
 > L18: 2. A contributor runs `/session-run` in a terminal. The session proposes a brief, by default the first next step; o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scienceetonnante/physics-hive 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-10 12 → 2026-12-11 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `50f81be0d8b9` · [字段定义](../../DATASET.md)*

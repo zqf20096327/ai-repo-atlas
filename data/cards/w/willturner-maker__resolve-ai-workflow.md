@@ -42,6 +42,18 @@
 > L12: fully local LLM**, operating **DaVinci Resolve Studio** through three MCP
 > L36: |**Community `davinci-resolve` MCP** (samuelgursky/davinci-resolve-mcp, pinned 5.14.36)|The hands: 37 action-dispat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "willturner-maker/resolve-ai-workflow 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-10 38 → 2026-12-11 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `8f9a00c68bd3` · [字段定义](../../DATASET.md)*

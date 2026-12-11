@@ -40,6 +40,18 @@ Rust 编写的终端 AI 代理，以单一原生二进制发布，无需 Node.js
 > L15: TARS is a fast, lightweight AI agent written in Rust and shipped as a single native binary—no Node.js, Python, or B
 > L23: - **Multi-protocol, multimodal & multi-agent:** OpenAI, Anthropic, and custom endpoints, image inputs, MCP servers,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pref2rence/tars 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `25165beec444` · [字段定义](../../DATASET.md)*

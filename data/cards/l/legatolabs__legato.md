@@ -45,13 +45,13 @@ Legato 是一个 computer-use 运行时/框架，驱动有视觉能力的模型�
 
 ```mermaid
 xychart-beta
-    title "legatolabs/legato 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-10"]
+    title "legatolabs/legato 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-10 4（+1）
+2026-12-02 3 → 2026-12-11 4（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L23:  The project attempts to recognize different bird calls by continuously listening to the audio through the on board
 > L37: Edge Impulse fully supports the Arduino Nano 33 BLE Sense, a compact development board containing a Cortex-M4 micro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tiny-Prism-Labs/bird-sound-classifier-on-the-edge 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `45a16893876b` · [字段定义](../../DATASET.md)*

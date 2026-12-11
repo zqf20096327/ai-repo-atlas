@@ -42,6 +42,18 @@ DeepSeek Harness（dsh）的 Cordis 动态插件，包含两部分能力：一�
 > L14: - 提供一个 `orchestrate` 工具，模型遇到适合的任务会自己调用它，把工作拆给多个子智能体并行执行（`fanout`）、分阶段执行（`pipeline`），或进行评审/归约（`supervisor`、`map-redu
 > L44: `orchestrate` 工具在所有会话中可用；工具说明和系统提示词里的引导会让模型在任务可并行、分阶段或需要评审时自己调用：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Saktawdi/dsh-ha-orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3646d39ae44e` · [字段定义](../../DATASET.md)*

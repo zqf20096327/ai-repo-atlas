@@ -42,6 +42,18 @@ RuoJi6/ARTEX v0.3.25 的二次开发版本，保留原提交历史与 AGPL-3.0 �
 > L5: 本仓库为二次开发版本 nu11b1ade/ARTEX，基于 RuoJi6/ARTEX 的 v0.3.25 正式版本迁移，并保留 https://github.com/Autumn-27/ARTEX 的原始提交历史与 AGPL-3.0
 > L64: > 依赖数据库 **PostgreSQL**；探索需配置 **LLM**（`ANTHROPIC_API_KEY` 或 `OPENAI_API_KEY`，也可在 UI 里配）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nu11b1ade/ARTEX 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `7970e38e9c8f` · [字段定义](../../DATASET.md)*

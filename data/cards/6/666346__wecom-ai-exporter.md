@@ -45,13 +45,13 @@ Windows 本地运行的企微聊天导出工具：从 WXWork.exe 内存提取 wx
 
 ```mermaid
 xychart-beta
-    title "666346/wecom-ai-exporter 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "666346/wecom-ai-exporter 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-09 3 → 2026-12-10 6（+3）
+2026-12-09 3 → 2026-12-11 6（+3）
 
 
 ---

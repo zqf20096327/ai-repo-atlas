@@ -46,12 +46,12 @@ H.E.R.E.T.I.C. 定位为 AI agent 的"身体"：一个本地运行时宿主，�
 ```mermaid
 xychart-beta
     title "hrabanazviking/Heathen-Emergent-Reality-Engine-Thoughtform-Intelligence-Companion 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-09", "2026-12-11"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-11 11 → 2026-12-10 13（+2）
+2026-11-12 11 → 2026-12-11 13（+2）
 
 
 ---

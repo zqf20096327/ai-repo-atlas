@@ -46,12 +46,12 @@ GeminiDotnet 是一个 C#/.NET 库，用于调用 Google 的 Gemini API，通过
 ```mermaid
 xychart-beta
     title "rabuckley/GeminiDotnet 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-11-11 39 → 2026-12-10 38（-1）
+2026-11-12 39 → 2026-12-11 38（-1）
 
 
 ---

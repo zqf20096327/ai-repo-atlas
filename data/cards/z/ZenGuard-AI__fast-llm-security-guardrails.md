@@ -45,12 +45,12 @@ ZenGuard 提供面向 AI Agent 运行时的信任层 SDK，通过检测器在运
 ```mermaid
 xychart-beta
     title "ZenGuard-AI/fast-llm-security-guardrails 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
     y-axis "stars" 153 --> 156
     line [155, 154, 154]
 ```
 
-2026-11-11 155 → 2026-12-10 154（-1）
+2026-11-12 155 → 2026-12-11 154（-1）
 
 
 ---

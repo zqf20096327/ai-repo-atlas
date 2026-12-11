@@ -43,12 +43,12 @@ React Native 编写的多人拍照寻宝游戏：系统给出拍摄任务（如�
 ```mermaid
 xychart-beta
     title "two-trick-pony-NL/PhotoScavenger 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-11 15 → 2026-12-10 15（+0）
+2026-11-12 15 → 2026-12-11 15（+0）
 
 
 ---

@@ -45,12 +45,12 @@ OCaml Jupyter 是一个 Jupyter notebook 内核，将 OCaml REPL 接入 Jupyter 
 ```mermaid
 xychart-beta
     title "akabe/ocaml-jupyter 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 317 --> 319
     line [318, 318]
 ```
 
-2026-11-11 318 → 2026-12-10 318（+0）
+2026-11-12 318 → 2026-12-11 318（+0）
 
 
 ---

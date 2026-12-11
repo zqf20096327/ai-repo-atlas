@@ -40,6 +40,18 @@
 > L3: A starter kit for AI writing tools. Three files for the three moments where AI writing goes wrong: before you prompt
 > L14: |While it writes|`anti-ai-slop.md`|The standard. A standing instruction, three patterns, banned formulas, banned wo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "storied-inc/anti-ai-slop 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9f227e9c61db` · [字段定义](../../DATASET.md)*

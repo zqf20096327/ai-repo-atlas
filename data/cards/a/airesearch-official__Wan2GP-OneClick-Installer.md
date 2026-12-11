@@ -45,12 +45,12 @@ Windows 平台的 .bat 安装脚本，用于自动化 Wan2GP AI 平台的完整�
 ```mermaid
 xychart-beta
     title "airesearch-official/Wan2GP-OneClick-Installer 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-11 22 → 2026-12-10 22（+0）
+2026-11-12 22 → 2026-12-11 22（+0）
 
 
 ---

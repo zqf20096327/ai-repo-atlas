@@ -41,6 +41,18 @@
 > L34: - AI 功能需要用户自行配置模型服务和 API Key；普通阅读不需要。
 > L44: - 支持 Piper、Kokoro 和 Supertonic 本地朗读；短词和短句可回退到 macOS 系统语音。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dowellhz/LeafReader 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `7165d561f67c` · [字段定义](../../DATASET.md)*

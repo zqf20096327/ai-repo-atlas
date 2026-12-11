@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Muhammad-ZiaUrRehman/Adaptive-Power-Units 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Muhammad-ZiaUrRehman/Adaptive-Power-Units 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 21 --> 25
-    line [22, 24]
+    line [22, 24, 24]
 ```
 
-2026-12-09 22 → 2026-12-10 24（+2）
+2026-12-09 22 → 2026-12-11 24（+2）
 
 
 ---

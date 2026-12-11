@@ -45,12 +45,12 @@ Hugging Face 维护的 🤗 Transformers 与 Graphcore IPU 之间的接口库：
 ```mermaid
 xychart-beta
     title "huggingface/optimum-graphcore 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-11 87 → 2026-12-10 87（+0）
+2026-11-12 87 → 2026-12-11 87（+0）
 
 
 ---

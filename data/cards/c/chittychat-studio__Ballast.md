@@ -45,13 +45,13 @@ Ballast 本体是一组 Markdown 指令文件，由用户自己的 AI 编码代�
 
 ```mermaid
 xychart-beta
-    title "chittychat-studio/Ballast 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-12-10"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    title "chittychat-studio/Ballast 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-11"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6, 6]
 ```
 
-2026-11-11 3 → 2026-12-10 6（+3）
+2026-11-12 4 → 2026-12-11 6（+2）
 
 
 ---

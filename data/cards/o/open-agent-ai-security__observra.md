@@ -45,12 +45,12 @@ Observra 是面向 AI agent 系统的观测与遥测框架，通过 Common Infor
 ```mermaid
 xychart-beta
     title "open-agent-ai-security/observra 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-11 28 → 2026-12-10 29（+1）
+2026-11-12 28 → 2026-12-11 29（+1）
 
 
 ---

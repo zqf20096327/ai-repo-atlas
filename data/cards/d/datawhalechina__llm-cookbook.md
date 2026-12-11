@@ -46,13 +46,13 @@ Datawhale 组织维护的开源教程项目，将吴恩达与 OpenAI、DeepLearn
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/llm-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "datawhalechina/llm-cookbook 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 24984 --> 24995
-    line [24985, 24994]
+    line [24985, 24994, 24994]
 ```
 
-2026-12-09 24,985 → 2026-12-10 24,994（+9）
+2026-12-09 24,985 → 2026-12-11 24,994（+9）
 
 
 ---

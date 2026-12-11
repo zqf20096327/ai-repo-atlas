@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-infra-curriculum/ai-infra-performance-learning 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-12-03", "2026-12-05", "2026-12-10"]
+    title "ai-infra-curriculum/ai-infra-performance-learning 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 81 --> 87
-    line [82, 83, 84, 86]
+    line [82, 83, 84, 86, 86]
 ```
 
-2026-11-11 82 → 2026-12-10 86（+4）
+2026-11-12 82 → 2026-12-11 86（+4）
 
 
 ---

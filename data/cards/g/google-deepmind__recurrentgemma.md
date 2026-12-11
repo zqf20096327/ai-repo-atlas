@@ -45,12 +45,12 @@ Google DeepMind 发布的开放权重语言模型系列 RecurrentGemma，基于 
 ```mermaid
 xychart-beta
     title "google-deepmind/recurrentgemma 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 685 --> 687
     line [686, 686]
 ```
 
-2026-11-11 686 → 2026-12-10 686（+0）
+2026-11-12 686 → 2026-12-11 686（+0）
 
 
 ---

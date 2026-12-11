@@ -46,12 +46,12 @@ Dawem 是一个学习规划平台：上传 PDF/TXT/MD 或粘贴笔记，生成�
 ```mermaid
 xychart-beta
     title "MohamedElmengah/dawem-app 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    x-axis ["2026-12-04", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-10 3（+0）
+2026-12-04 3 → 2026-12-11 3（+0）
 
 
 ---

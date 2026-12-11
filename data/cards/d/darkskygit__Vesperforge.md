@@ -42,6 +42,18 @@
 > L8: `vesperforge-serve` OpenAI-compatible daemon on your `PATH`, with no Python
 > L15: Apple MLX with select Metal kernels adapted
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darkskygit/Vesperforge 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `46624e54e887` · [字段定义](../../DATASET.md)*

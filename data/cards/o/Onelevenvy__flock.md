@@ -2,38 +2,39 @@
 
 ⭐ 1,130 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Onelevenvy/flock) · 个人维护 · 中文 README
 
-**桌面端多 agent 编排工具：可视化工作流+沙箱运行 AI agent**
+**给开发者/用户的桌面多 Agent 编排器：可视化工作流与沙箱执行**
 
-基于 Rust/Tauri/React 的桌面多 agent harness，核心由作者自研的 langgraph-rust 驱动。提供 ReactFlow 可视化工作流编辑器（10 种节点类型）、内置零配置 agent、文件读写与 bash 执行、Playwright 浏览器自动化、隔离沙箱与 VNC 桌面接管、人工审批（HITL）、MCP 接入与 cron 定时任务。粘贴 OpenAI/Gemini/Claude/Bedrock/Ollama 等 API key 即可用。安装需从源码构建：Rust 1.77.2+ 与 Node.js 18+ 为前置条件，克隆仓库后 npm install 并以 npm run tauri dev 启动；早期 Python 版代码保留在 legacy 分支。
+基于 Rust、Tauri 与 React 构建的桌面多 Agent harness，底层使用作者自研的 langgraph-rust（LangGraph 的 Rust 实现）。提供 ReactFlow 可视化工作流编辑器（10 种节点类型）、内置 Agent（粘贴 API Key 即用）、沙箱容器与 VNC 桌面流、浏览器自动化（Playwright）、MCP 服务器接入、Cron 定时任务与工具调用人工审批机制。由 Python 后端完全重写为 Rust 原生桌面应用，旧 Python 代码保留在 legacy/python 分支。安装需 Rust 1.77.2+ 与 Node.js 18+，通过源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ReactFlow 可视化工作流编辑器，含 10 种节点类型与流式执行
-- 隔离沙箱执行命令/代码，VNC 流式查看并可人工接管桌面
-- 工具调用审批（HITL）与 human 节点断点
-- MCP 服务器接入，所有助手与工作流自动继承其工具
+- ReactFlow 可视化工作流编辑器，含 10 种节点类型与执行历史
+- 沙箱容器执行与 VNC 桌面流式查看，支持人工接管
+- 接入 MCP 服务器，所有助手与工作流自动继承工具 schema
+- Cron 定时任务与 HITL 工具审批机制
 
 ## 适用场景
 
-- 在桌面端可视化搭建并运行多 agent 工作流
-- 让 agent 在沙箱内安全地执行文件操作、bash 命令与浏览器自动化
-- 通过 cron 定时让 agent 无人值守执行例行任务
+- 用可视化画布编排多步骤 Agent 流水线
+- 让 Agent 在沙箱中执行文件操作、bash 命令和网页浏览
+- 用 Cron 定时自动执行日常报告或文件汇总任务
+- 连接第三方 MCP 服务器扩展 Agent 工具能力
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `浏览器自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `浏览器自动化` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "Onelevenvy/flock 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "Onelevenvy/flock 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1128 --> 1132
-    line [1129, 1130, 1131, 1130, 1131, 1130, 1131, 1129, 1130]
+    line [1129, 1130, 1131, 1130, 1131, 1130, 1131, 1129, 1130, 1130]
 ```
 
-2026-11-11 1,129 → 2026-12-10 1,130（+1）
+2026-11-12 1,129 → 2026-12-11 1,130（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2b003e3a48dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f95c652672eb` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Internetware 2022 论文《Represent Code as Action Sequence for Predicting Next
 ```mermaid
 xychart-beta
     title "JY0284/code_completion_as_human_action_prediction 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-11 56 → 2026-12-10 56（+0）
+2026-11-12 56 → 2026-12-11 56（+0）
 
 
 ---

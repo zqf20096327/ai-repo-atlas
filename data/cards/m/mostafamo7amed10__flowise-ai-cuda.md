@@ -41,6 +41,18 @@
 > L19: - **Visual agent canvas** — Connect LLM, tool, memory, and branching nodes into chatflows and agents without writin
 > L20: - **Local API server** — Expose the visual studio and an OpenAI-compatible endpoint for testing applications agains
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mostafamo7amed10/flowise-ai-cuda 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
+```
+
+2026-12-10 80 → 2026-12-11 80（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `80345bd3c172` · [字段定义](../../DATASET.md)*

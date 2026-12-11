@@ -2,9 +2,9 @@
 
 ⭐ 1,242 · C · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/openairymax/agentrt) · [官网](https://atomgit.com/openairymax) · 组织维护 · 中文 README
 
-**AI Agent 运行时平台的自动化构建与发布工程目录**
+**AgentRT 仓库的 CI/CD 与多平台发布工程文档**
 
-该仓库是 AgentRT 项目的 `.github/` 自动化工程目录，承载跨平台构建测试、静态质量门禁、sanitizer 检测、契约生成校验、发布流水线与镜像同步。AgentRT 本体是一个 AI Agent 运行时平台，将多智能体认知循环、记忆演进、安全隔离与协议互操作收敛为统一运行时，以 git 子模块聚合 7 个叶子源码仓库，交付微内核原语、内存分层、网关服务与守护进程等 OS 级机制。面向使用者和参与开发者分别提供安装与贡献入口。
+该 README 描述 AgentRT 仓库 `.github/` 目录承载的自动化工程：覆盖 Linux/macOS/Windows 三平台构建与门禁测试、ASan/UBSan 检测、ABI 冻结等质量门禁，以及九平台（Linux 5/macOS 2/Windows 2）的发布流水线。发布采用自包含安装包、干净环境离线安装核验、cosign+GPG 签名，并三段式分发到 GitHub/Gitee/AtomGit，以 AtomGit 为权威源。四个协作仓（agentrt/sdk/ecosystem/products）按语言归属划分编译与测试边界。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 提供 9 个平台的自包含安装包（Linux 5 架构、macOS 2、Windows 2）
-- push/PR 触发三平台构建、静态质量门禁与 ASan/UBSan 检测
-- 发布前在干净环境做离线安装与 daemon 启动核验，fail-closed
-- 发布资产含 SHA256 校验、cosign 签名与清单，GitHub/Gitee/AtomGit 三端分发
+- 九平台发布矩阵：Linux x86-64/32、arm、riscv-64，macOS、Windows
+- fail-closed 发布：任一平台失败或干净环境核验不通过即阻断
+- cosign 制品签名 + GPG，三段式幂等发布流程
+- GitHub/Gitee/AtomGit 三端镜像同步，AtomGit 为权威源
 
 ## 适用场景
 
-- 为 Agent 运行时平台获取多平台自包含安装包
-- 按签名与清单校验发布资产完整性后离线安装
-- 参与贡献时依赖流水线自动完成跨平台验证
+- 了解 AgentRT 的构建、测试与发布流程如何运作
+- 为多平台 C 项目设计 CI/CD 与跨仓流水线时参考
+- 参与 AgentRT 开发前了解门禁与贡献要求
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/工程化
+ · 领域:AI 基础设施/Agent 运行时工程
 
 ## 证据(README 行号)
 
-> L15: AgentRT（AirymaxAgentRT）是 AI Agent 运行时平台工程——定位类似于 Kubernetes
-> L17: 与协议互操作收敛为一套统一运行时，定义 AI Agent 团队如何运行。
+> L1: # AgentRT `.github/` — 自动化与发布工程
+> L67: - **机制核与产品件的真实编译、跨平台测试与发行**只在 `agentrt`：C 构建系统
+> L103: 发布面以 AtomGit 为权威源
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openairymax/agentrt 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10"]
+    title "openairymax/agentrt 星数(近 8 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1240 --> 1245
-    line [1241, 1242, 1243, 1242, 1243, 1244, 1242]
+    line [1241, 1242, 1243, 1242, 1243, 1244, 1242, 1242]
 ```
 
-2026-11-11 1,241 → 2026-12-10 1,242（+1）
+2026-11-12 1,241 → 2026-12-11 1,242（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `061cdf0ccf12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2014df285e2a` · [字段定义](../../DATASET.md)*

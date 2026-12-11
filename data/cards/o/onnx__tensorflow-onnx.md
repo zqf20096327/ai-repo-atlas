@@ -2,9 +2,9 @@
 
 ⭐ 2,564 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/onnx/tensorflow-onnx) · 组织维护
 
-**给开发者：将 TensorFlow/Keras/tfjs/tflite 模型转换为 ONNX 格式**
+**开发者用的 TensorFlow 系模型转 ONNX 格式转换工具**
 
-tf2onnx 通过命令行或 Python API 将 tf-2.x、keras、tensorflow.js 与 tflite 模型转换为 ONNX 格式。支持 saved_model、checkpoint、graphdef 等输入格式，可指定目标 opset；转换流程包括 protobuf 格式转换、类型映射、子图重写、逐 op 处理与图优化。支持 Python 3.10-3.12 与 tf-2.13+，tensorflow.js 支持为实验性。提供 CLI 参考、单元测试与预训练模型验证脚本，工具图解转换原理的六个步骤。
+tf2onnx 将 TensorFlow 2.x、Keras、TensorFlow.js（实验性）与 TFLite 模型转换为 ONNX 格式，提供命令行与 Python API 两种方式。转换过程包括 protobuf 格式转换、类型映射、子图重写（如 transpose/lstm）、逐算子处理与图优化（去除冗余算子、融合算子等）。支持 saved model、checkpoint、graphdef 等输入格式，可用 --opset 指定 ONNX opset，支持 --large_model 大模型与自定义算子映射。tfjs 支持为实验性，非所有模型都能成功转换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ tf2onnx 通过命令行或 Python API 将 tf-2.x、keras、tensorflow.js 与 tfl
 
 ## 能力要点
 
-- 命令行与 Python API 双入口（tf2onnx.convert、from_keras/from_function/from_graph_def/from_tflite）
-- 支持 saved_model、checkpoint、graphdef、tflite、tfjs 多种输入格式
-- 可用 --opset 指定目标 ONNX opset，默认 opset-15
-- 提供自定义 op 映射的 Python 接口与预训练模型验证脚本
+- 支持 saved model/checkpoint/graphdef/tflite/tfjs 多种输入格式
+- 提供 CLI（tf2onnx 命令）与 Python API（from_keras/from_function/from_graph_def/from_tflite）
+- 图优化步骤：移除冗余算子、消除 transpose、去重常量、算子融合
+- 支持自定义算子映射与 --large_model 外部张量存储
 
 ## 适用场景
 
-- 把 TensorFlow 训练的模型转成 ONNX 以便在其他推理运行时部署
-- 将 Keras/tflite 模型迁移到 ONNX 生态
-- 在转换后用 run_pretrained_models.py 对比各后端推理结果
+- 把 TensorFlow/Keras 训练好的模型转成 ONNX 供其他运行时推理
+- 将移动端 TFLite 模型转回 ONNX 格式
+- 验证转换后模型与原 TensorFlow 模型输出一致性（run_pretrained_models.py）
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ tf2onnx 通过命令行或 Python API 将 tf-2.x、keras、tensorflow.js 与 tfl
 
 ## 证据(README 行号)
 
+> L1: # tf2onnx - Convert TensorFlow, Keras, Tensorflow.js and Tflite models to ONNX.
 > L5: tf2onnx converts TensorFlow (tf-2.x), keras, tensorflow.js and tflite models to ONNX via command
 > L6: line or python api.
-> L94: ## Getting started
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "onnx/tensorflow-onnx 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-11"]
     y-axis "stars" 2560 --> 2565
     line [2561, 2562, 2561, 2562, 2563, 2564, 2564]
 ```
 
-2026-11-11 2,561 → 2026-12-10 2,564（+3）
+2026-11-12 2,561 → 2026-12-11 2,564（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7b9f98e4b409` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `55b70ce471ab` · [字段定义](../../DATASET.md)*

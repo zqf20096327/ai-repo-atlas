@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WeihongLi-ac/Awesome-Multi-Task-Learning 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 378 --> 380
     line [379, 379]
 ```
 
-2026-11-11 379 → 2026-12-10 379（+0）
+2026-11-12 379 → 2026-12-11 379（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bitget-wallet-ai-lab/bitget-wallet-mcp 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "bitget-wallet-ai-lab/bitget-wallet-mcp 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-11 18 → 2026-12-10 19（+1）
+2026-11-12 18 → 2026-12-11 19（+1）
 
 
 ---

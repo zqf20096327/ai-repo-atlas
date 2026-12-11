@@ -2,9 +2,9 @@
 
 ⭐ 2,145 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
-**给 AI 客户端接入 GitLab 的 MCP 服务器（291 个工具）**
+**为 AI agent 提供 GitLab 操作工具的 MCP 服务器（291 个工具）**
 
-基于 GitLab REST/GraphQL API 的 MCP 服务器，提供项目、合并请求、issue、流水线、wiki、发布等 291 个工具。默认仅加载 40 个核心工具以控制 token 开销，通过 discover_tools 按会话激活更多分类。支持 stdio、SSE 与 Streamable HTTP 三种传输，PAT/本地 OAuth2/MCP OAuth/远程授权四种认证，内置 CLI 路径可不注册 MCP 直接使用，提供 jmespath 结果过滤与压缩输出。MIT 许可，需 Node.js >=20。
+基于 Node.js 的 GitLab MCP 服务器，通过 GitLab REST/GraphQL API 提供项目、合并请求、issue、流水线、wiki、发布等 291 个工具，供 Claude Code、Cursor、Copilot 等 MCP 客户端调用。默认仅启用约 40 个 core 工具以控制发送给模型的 schema token 开销，可通过 discover_tools 按需激活类别。支持 PAT、本地 OAuth2、MCP OAuth 代理与远程授权四种认证，提供 stdio、SSE、Streamable HTTP 三种传输，也可不用 MCP 直接以 CLI 方式运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 291 个工具覆盖 GitLab 项目/MR/issue/流水线/wiki 等操作
-- 默认 40 个核心工具控制 token 预算，discover_tools 按需激活
-- stdio/SSE/Streamable HTTP 三种传输与四种认证方式
-- 等价的 Skill + CLI 路径，无需 MCP 注册即可在终端执行
+- 291 个工具（默认 40 个 core 工具，按需激活），覆盖项目/MR/issue/流水线/wiki 等
+- 四种认证方式：PAT、本地 OAuth2、MCP OAuth 代理、远程授权
+- stdio/SSE/Streamable HTTP 三种传输与自托管 GitLab 支持
+- JMESPath 结果过滤与 CLI 全量输出的双路径设计
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端直接操作 GitLab 合并请求与流水线
-- 团队部署共享的远程 GitLab MCP 服务（多用户各自携带 token）
-- 在终端用 CLI 查看完整 diff 与 job 日志，配合 AI 工作流使用
+- 在 Claude Code 或 Cursor 中用自然语言审查合并请求的变更文件与 diff
+- 通过 agent 查询和分页读取流水线作业日志
+- 团队托管部署时让每个用户使用自己的 GitLab token 访问共享 MCP 服务
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工具集成
+`代码审查` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L139: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
 > L141: Supports PAT, OAuth, read-only mode, dynamic API URLs, and remote authorization for VS Code, Claude, Cursor, Copil
-> L145: - **Default 40 tools (38 `core` + `discover_tools` + `help`); 291 total** — start lean; call `discover_tools` to a
+> L20: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 291 tools exist in total (288 in toolsets + `execute
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zereight/gitlab-mcp 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2096 --> 2149
-    line [2100, 2102, 2104, 2105, 2106, 2110, 2112, 2114, 2115, 2120, 2126, 2128, 2129, 2130, 2131, 2132, 2133, 2134, 2137, 2140, 2145]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2098 --> 2149
+    line [2102, 2104, 2105, 2106, 2110, 2112, 2114, 2115, 2120, 2126, 2128, 2129, 2130, 2131, 2132, 2133, 2134, 2137, 2140, 2145, 2145]
 ```
 
-2026-11-11 2,100 → 2026-12-10 2,145（+45）
+2026-11-12 2,102 → 2026-12-11 2,145（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `c27d3f99fb37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `9130f5a3554c` · [字段定义](../../DATASET.md)*

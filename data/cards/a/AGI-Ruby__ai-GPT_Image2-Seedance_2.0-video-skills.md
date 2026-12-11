@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "AGI-Ruby/ai-GPT_Image2-Seedance_2.0-video-skills 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 36 --> 40
-    line [37, 38, 39]
+    line [37, 38, 39, 39]
 ```
 
-2026-11-11 37 → 2026-12-10 39（+2）
+2026-11-12 37 → 2026-12-11 39（+2）
 
 
 ---

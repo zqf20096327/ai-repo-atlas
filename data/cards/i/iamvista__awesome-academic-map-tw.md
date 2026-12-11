@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamvista/awesome-academic-map-tw 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "iamvista/awesome-academic-map-tw 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 92 --> 110
-    line [93, 109]
+    line [93, 109, 109]
 ```
 
-2026-12-09 93 → 2026-12-10 109（+16）
+2026-12-09 93 → 2026-12-11 109（+16）
 
 
 ---

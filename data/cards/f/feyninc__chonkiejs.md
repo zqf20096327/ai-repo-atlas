@@ -45,13 +45,13 @@ Python 库 chonkie 的 TypeScript 移植（非 binding），面向开发 TypeScr
 
 ```mermaid
 xychart-beta
-    title "feyninc/chonkiejs 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-12-10"]
+    title "feyninc/chonkiejs 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
     y-axis "stars" 368 --> 371
-    line [369, 370, 369, 369]
+    line [370, 369, 369]
 ```
 
-2026-11-11 369 → 2026-12-10 369（+0）
+2026-11-12 370 → 2026-12-11 369（-1）
 
 
 ---

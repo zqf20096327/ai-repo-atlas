@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alvinxx1123/sspOffer-interview-assistant 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    title "alvinxx1123/sspOffer-interview-assistant 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-10", "2026-12-11"]
     y-axis "stars" 103 --> 107
-    line [104, 105, 106]
+    line [104, 105, 106, 106]
 ```
 
-2026-11-11 104 → 2026-12-10 106（+2）
+2026-11-12 104 → 2026-12-11 106（+2）
 
 
 ---

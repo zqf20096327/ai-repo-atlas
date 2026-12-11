@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "talkpython/python-web-owasp-top-10-with-agentic-ai-course 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-10"]
+    title "talkpython/python-web-owasp-top-10-with-agentic-ai-course 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-10 11（+1）
+2026-11-23 10 → 2026-12-11 11（+1）
 
 
 ---

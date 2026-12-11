@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fbgallet/roam-extension-live-ai-assistant 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    title "fbgallet/roam-extension-live-ai-assistant 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
 ```
 
-2026-11-11 62 → 2026-12-10 63（+1）
+2026-11-12 63 → 2026-12-11 63（+0）
 
 
 ---

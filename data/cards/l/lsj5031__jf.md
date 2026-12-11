@@ -41,6 +41,18 @@ Rust 编写的命令行工具：在 URL 前加 jf 即可调用 jina.ai Reader AP
 > L130: `jf` uses the jina.ai Reader API which:
 > L135: 4. Converts to clean Markdown
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lsj5031/jf 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `222a2a03c762` · [字段定义](../../DATASET.md)*

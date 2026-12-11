@@ -41,6 +41,18 @@
 > L37: - **Recognition scope**: 1,000+ real extensions, codec names and container formats (including ffmpeg demuxer names)
 > L198: - No speech synthesis or recognition models are included; archive extraction rejects path traversal and never exec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "justjavac/convert-anything 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2bbd98d90caf` · [字段定义](../../DATASET.md)*

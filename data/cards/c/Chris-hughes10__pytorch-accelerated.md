@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chris-hughes10/pytorch-accelerated 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Chris-hughes10/pytorch-accelerated 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 190 --> 194
-    line [193, 191]
+    line [193, 191, 191]
 ```
 
-2026-11-11 193 → 2026-12-10 191（-2）
+2026-11-12 193 → 2026-12-11 191（-2）
 
 
 ---

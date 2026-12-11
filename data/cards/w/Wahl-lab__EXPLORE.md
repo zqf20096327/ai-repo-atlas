@@ -41,6 +41,18 @@ EXPLORE 是针对物体识别/位置测试的啮齿类探索行为自动分析�
 > L13: EXPLORE analyzes rodent object exploration from overhead video recordings.
 > L126: > Ibañez, V., Bohlen, L., Manuella, F. et al. EXPLORE: a novel deep learning-based analysis method for exploration
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wahl-lab/EXPLORE 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1a26a4e7f662` · [字段定义](../../DATASET.md)*

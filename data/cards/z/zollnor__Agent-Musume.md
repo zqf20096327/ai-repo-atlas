@@ -41,6 +41,18 @@
 > L35: - **本机运行**：不额外调用模型，不需要 API Key；没有兼容的 AI 工具也能看日常动作，或从托盘菜单演示互动。
 > L37: 桌宠根据 Agent 的状态作出反应；实际 AI 任务由你原来使用的工具执行。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zollnor/Agent-Musume 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8bceb67ee90e` · [字段定义](../../DATASET.md)*

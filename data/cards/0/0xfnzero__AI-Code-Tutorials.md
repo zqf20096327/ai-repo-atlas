@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xfnzero/AI-Code-Tutorials 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    title "0xfnzero/AI-Code-Tutorials 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
 ```
 
-2026-11-11 80 → 2026-12-10 81（+1）
+2026-11-12 81 → 2026-12-11 81（+0）
 
 
 ---

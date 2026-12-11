@@ -46,12 +46,12 @@ Python 编写的 Discord 机器人，连接 KoboldAI 或 Oobabooga 的 text-gene
 ```mermaid
 xychart-beta
     title "ausboss/PygDiscordBot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-11 68 → 2026-12-10 68（+0）
+2026-11-12 68 → 2026-12-11 68（+0）
 
 
 ---

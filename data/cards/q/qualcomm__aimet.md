@@ -2,9 +2,9 @@
 
 ⭐ 2,758 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/qualcomm/aimet) · [官网](https://qualcomm.github.io/aimet-pages/releases/latest/index.html) · 组织维护
 
-**给开发者量化压缩已训练神经网络的模型优化工具库**
+**为开发者提供训练后模型量化与压缩的工具库**
 
-Qualcomm Innovation Center 维护的模型量化与压缩工具库：对已训练的 PyTorch/ONNX 模型做训练后量化（Calibration、AdaRound、SeqMSE、OmniQuant、SpinQuant 等）、量化感知训练（QAT）以及空间 SVD 与通道剪枝等压缩，目标是降低内存占用与计算量、便于在手机/笔记本等边缘设备部署，并以 API 形式嵌入 PyTorch 流水线；README 给出 MobileNet-v2、ResNet-50、DeepLabv3、DeepSpeech2 等模型的量化前后精度数据。aimet-onnx 与 aimet-torch 通过 PyPI 分发，也可从源码构建。
+面向已训练神经网络的量化工具包，支持 ONNX 与 PyTorch 框架的模型。提供训练后量化（PTQ）与量化感知训练（QAT）两条路径，PTQ 覆盖 Calibration、AdaRound、SeqMSE、OmniQuant、SpinQuant 等技术表，并支持 RNN/LSTM/GRU 等循环模型的量化仿真。通过降低计算量与内存占用，便于模型部署到手机、笔记本等边缘设备。aimet-onnx 与 aimet-torch 发布于 PyPI，也可从源码构建；由 Qualcomm Innovation Center 维护，BSD 3-clause 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Qualcomm Innovation Center 维护的模型量化与压缩工具库：对已训�
 
 ## 能力要点
 
-- 支持 ONNX 与 PyTorch 模型的训练后量化（PTQ）与量化感知训练（QAT）
-- 提供空间 SVD、通道剪枝与逐层压缩率自动选择等压缩技术
-- 支持 RNN/LSTM/GRU 等循环模型的量化仿真与 QAT
-- aimet-onnx 与 aimet-torch 包可在 PyPI 获取
+- 支持 ONNX 与 PyTorch 模型的后训练量化与量化感知训练
+- PTQ 技术表覆盖 Calibration、AdaRound、SeqMSE、OmniQuant、SpinQuant 等 9 种技术
+- 支持 RNN/LSTM/GRU 循环模型的量化仿真与 QAT
+- 无需微调即可将 32-bit 浮点模型量化为 8-bit 定点模型
 
 ## 适用场景
 
-- 把 32 位浮点模型量化为 8 位定点模型用于边缘设备部署
-- 在压缩模型时把精度损失控制在可接受范围内
-- 在 PyTorch 训练流水线中调用量化感知训练 API
+- 把训练好的模型量化到 INT8 以便部署到手机等边缘设备
+- 在 PyTorch 训练管线中直接调用量化 API 做 QAT
+- 对难以量化的模型用 AdaRound 恢复量化后的精度
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Qualcomm Innovation Center 维护的模型量化与压缩工具库：对已训�
 
 > L5: AIMET is a software toolkit for quantizing trained ML models.
 > L11: AIMET supports models from the ONNX and PyTorch frameworks.
-> L23: * **Advanced quantization techniques**: Inference using integer runtimes is significantly faster than using floatin
+> L15: AIMET is designed to work with PyTorch and ONNX models.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qualcomm/aimet 星数(近 16 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    title "qualcomm/aimet 星数(近 17 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2746 --> 2759
-    line [2747, 2749, 2750, 2747, 2749, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2754, 2755, 2758]
+    line [2747, 2749, 2750, 2747, 2749, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2754, 2755, 2758, 2758]
 ```
 
-2026-11-11 2,747 → 2026-12-10 2,758（+11）
+2026-11-12 2,747 → 2026-12-11 2,758（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `606f54f0ddfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `811be62486c0` · [字段定义](../../DATASET.md)*

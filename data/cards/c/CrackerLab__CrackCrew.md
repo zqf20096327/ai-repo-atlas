@@ -42,6 +42,18 @@
 > L23: **CrackCrew** 是一个 **100% 本地运行、零第三方后端** 的多模型 AI 群聊工作台（原生 macOS SwiftUI 编译）：
 > L31: **CrackCrew** is an open-source, **local-first multi-agent group chat app** (native macOS). Instead of juggling sep
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CrackerLab/CrackCrew 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `c776a80fe1f1` · [字段定义](../../DATASET.md)*

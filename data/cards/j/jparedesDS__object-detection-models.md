@@ -42,6 +42,18 @@
 > L20: - **YOLOv9, YOLOv10, YOLO11 and YOLO12** architectures, fully compatible with Ultralytics.
 > L98: model = YOLO("weights/cs2_yolov10s.pt")
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jparedesDS/object-detection-models 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `aa2189e1175a` · [字段定义](../../DATASET.md)*

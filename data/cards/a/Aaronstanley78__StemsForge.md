@@ -41,6 +41,18 @@
 > L22: |**5 AI models**|HTDemucs 4 & 6 stems, BS-Roformer vocals/instrumental, BS-Roformer male/female, MVSep Mega 53 stem
 > L29: |**Acceleration**|NVIDIA CUDA (Windows / Linux) and Apple Metal (M1 → M4 Macs)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aaronstanley78/StemsForge 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f6ac19f825cf` · [字段定义](../../DATASET.md)*

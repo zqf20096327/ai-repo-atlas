@@ -44,13 +44,13 @@ SWE-ATLAS 是一个开源 Claude Code 模板与配置工具：通过 skills、su
 
 ```mermaid
 xychart-beta
-    title "syahiidkamil/Software-Engineer-AI-Agent-Atlas 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-04", "2026-12-07", "2026-12-10"]
+    title "syahiidkamil/Software-Engineer-AI-Agent-Atlas 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-04", "2026-12-07", "2026-12-11"]
     y-axis "stars" 404 --> 409
-    line [406, 405, 406, 407, 408, 408]
+    line [405, 406, 407, 408, 408]
 ```
 
-2026-11-11 406 → 2026-12-10 408（+2）
+2026-11-12 405 → 2026-12-11 408（+3）
 
 
 ---

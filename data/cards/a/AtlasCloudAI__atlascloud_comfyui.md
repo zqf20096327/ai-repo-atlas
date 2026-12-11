@@ -46,12 +46,12 @@ Atlas Cloud 官方维护的 ComfyUI 自定义节点包：通过 AtlasCloud Clien
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/atlascloud_comfyui 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-11 30 → 2026-12-10 30（+0）
+2026-11-12 30 → 2026-12-11 30（+0）
 
 
 ---

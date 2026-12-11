@@ -41,6 +41,18 @@ ScamShield for Parents（爸妈求证）是一个中英双语 Web 应用，帮�
 > L37: *floor* that AI can raise but never lower, and a Gemini **tool-calling agent**
 > L119: The pipeline is a **LangGraph** `StateGraph` with three nodes and a conditional
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olivia0401/parent-check 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `1c69f61e3958` · [字段定义](../../DATASET.md)*

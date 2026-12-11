@@ -41,6 +41,18 @@
 > L8: 如今，越来越多高校研究生、独立研究员和量化/工程学者都在日常工作中使用海外高阶推理会员（如 ChatGPT Pro / Plus、Claude Pro、Gemini 高阶版）、LaTeX 云端协作平台（Overleaf）以及按小时计
 > L32: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f89b08ecbfc3` · [字段定义](../../DATASET.md)*

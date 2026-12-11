@@ -41,6 +41,18 @@
 > L19: 1. **Portable WebUI workspace** — Opens a browser-based studio from a self-contained folder without global Python e
 > L22: 4. **OpenAI-compatible API server** — Serves a local API endpoint alongside the browser studio for programmatic mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harsh0704H/unsloth-windows-local-ai-dalelor 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
+```
+
+2026-12-10 80 → 2026-12-11 80（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `fc876a3e6624` · [字段定义](../../DATASET.md)*

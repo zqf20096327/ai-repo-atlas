@@ -41,6 +41,18 @@
 > L40: 3. **GCN training** -- 3-layer GCN with batch normalization, dropout (0.5), and inverse-frequency class weighting
 > L178: **Prerequisites:** Python 3.9+, CUDA-capable GPU (recommended)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Osman-Geomatics93/GCN-Crop-Classification 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b50169427bd2` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: Prefer to be guided? Study with an AI assistant using the prompts in this wiki.
 > L71: These are unofficial community notes, not affiliated with Stanford. Lecture guides link to the course material, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bohr109/cs329z-learning-notes 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 251 --> 253
+    line [252, 252]
+```
+
+2026-12-10 252 → 2026-12-11 252（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b3886eeb5c91` · [字段定义](../../DATASET.md)*

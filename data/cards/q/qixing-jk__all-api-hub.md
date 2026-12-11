@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,124 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 组织维护 · 中文 README
+⭐ 5,124 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**AI 中转站账号管理浏览器扩展：余额、签到、密钥一站式**
+**给 AI 中转站多账号用户的浏览器扩展：集中管理余额、签到与密钥**
 
-面向使用多个 AI 中转站账号的用户，此浏览器扩展（Chrome/Edge/Firefox 商店上架）将分散在各站点的余额、用量、公告汇总到统一看板；支持定时自动签到、跨站点同模型价格对比、页面捕获 Base URL/API Key 入库、一键连通性与模型可用性测试。密钥可一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端，也可直接管理 OmniRoute、New API、Sub2API 等自托管网关的渠道与模型同步。数据默认存本地，可选 WebDAV 加密同步；Safari 构建需 Xcode 编译。
+一款浏览器扩展（Chrome/Edge/Firefox 及部分移动浏览器可用），面向使用 New API、Sub2API 等 AI 中转站的用户，解决多账号资产分散问题：汇总各站点余额、用量与账号状态，跨站对比同模型价格，按计划自动签到领取奖励，页面抓取 Base URL 与 API Key 存入本地凭据库并一键导出到 CC Switch、Cherry Studio 等客户端；另可管理 OmniRoute、CLIProxyAPI、New API 等自托管网关的渠道、模型同步与重定向。数据默认本地存储，支持加密 WebDAV 同步。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 多中转站账号余额/用量统一看板与趋势图表
-- 多站点一键/定时自动签到与任务结果通知
-- 跨站点模型价格对比与 API/模型可用性一键测试
-- 凭证一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端，并支持自托管网关渠道管理与模型同步/重定向
+- 多中转站账号统一看板：余额、用量、状态与趋势图表
+- 跨站模型价格对比与多站点自动签到
+- 页面快速抓取 API Key 并一键导出到 CC Switch、Cherry Studio 等客户端
+- 管理 OmniRoute、CLIProxyAPI、New API 等自托管网关的渠道与模型同步/重定向
 
 ## 适用场景
 
-- 同时持有多个中转站账号时集中查看余额与用量
-- 自动完成各站点每日签到领取奖励
-- 对比同一模型在不同站点的实际价格后再选用
-- 把收集到的 API Key 快速配置进本地 AI 客户端
+- 同时使用多个 AI 中转站账号，想在一个面板查看余额和用量
+- 忘记每日签到，希望定时自动领取站点奖励
+- 对比同一模型在不同中转站的实际价格后选择调用端点
+- 管理自建 New API 网关的渠道配置与上游模型列表同步
 
 ## 场景标签
 
- · 领域:AI 基础设施/账号与网关管理工具
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
 > L78: - **Manage Popular AI Gateways in One Place**: Manage OmniRoute, CLIProxyAPI, New API, Sub2API, Magpie, gpt-load, A
-> L64: - **One-Click Client Export**: Send credentials to CC Switch, Cherry Studio, Claude Code Router, Kilo Code, Roo Cod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qixing-jk/all-api-hub 星数(近 24 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "qixing-jk/all-api-hub 星数(近 25 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 5054 --> 5130
-    line [5060, 5061, 5065, 5067, 5069, 5072, 5077, 5074, 5076, 5078, 5085, 5084, 5086, 5087, 5090, 5094, 5097, 5101, 5102, 5105, 5108, 5112, 5118, 5124]
+    line [5060, 5061, 5065, 5067, 5069, 5072, 5077, 5074, 5076, 5078, 5085, 5084, 5086, 5087, 5090, 5094, 5097, 5101, 5102, 5105, 5108, 5112, 5118, 5124, 5124]
 ```
 
-2026-11-11 5,060 → 2026-12-10 5,124（+64）
+2026-11-12 5,060 → 2026-12-11 5,124（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `3fa88fa938c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fe1d3e8c7d22` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ ISH 是以 Rust 内核实现的 AI agent 运行时，供开发者构建使用工
 ```mermaid
 xychart-beta
     title "ish-harness/ish-harness 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    x-axis ["2026-12-07", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-10 3（+0）
+2026-12-07 3 → 2026-12-11 3（+0）
 
 
 ---

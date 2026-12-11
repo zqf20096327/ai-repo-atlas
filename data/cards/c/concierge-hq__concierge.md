@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "concierge-hq/concierge 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 525 --> 528
-    line [527, 526, 526]
+    title "concierge-hq/concierge 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 525 --> 527
+    line [526, 526]
 ```
 
-2026-11-11 527 → 2026-12-10 526（-1）
+2026-11-12 526 → 2026-12-11 526（+0）
 
 
 ---

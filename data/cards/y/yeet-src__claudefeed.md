@@ -46,12 +46,12 @@ claudefeed 是基于 eBPF 的 Linux 会话审计工具：在内核中按进程�
 ```mermaid
 xychart-beta
     title "yeet-src/claudefeed 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-11 16 → 2026-12-10 16（+0）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L10: AI productivity tools have enabled small, agile teams and independent creators to operate globally from day one—sel
 > L34: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-10 27 → 2026-12-11 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `9a38914766c9` · [字段定义](../../DATASET.md)*

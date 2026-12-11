@@ -2,15 +2,15 @@
 
 ⭐ 1,983 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
 
-**面向 AI 应用的分布式对象存储集群**
+**为 AI 应用提供的可弹性伸缩的分布式对象存储**
 
-AIStore（AIS）是为 AI 应用设计的轻量级分布式存储栈，可在单台 Linux 机器到任意规模裸金属集群上部署，支持有无 Kubernetes 两种方式。提供多云后端接入（S3/GCS/Azure/OCI）、S3 兼容 API、Go/Python SDK、CLI、Prometheus/Grafana 监控、JWT 认证、纠删码与 n-way 镜像等高可用机制。面向 ML/AI 流水线提供 Get-Batch 批量取数、ETL 卸载、TAR 等归档格式原生支持，并带有 PyTorch 数据集/采样器/dataloader 集成与 Boto3 支持。
+AIStore 是面向 AI 应用负载的轻量级分布式存储栈，以弹性集群形式运行，可在运行时增减节点，部署范围覆盖单台 Linux 机器到任意规模的裸金属集群，支持有或没有 Kubernetes 的部署方式。它原生操作集群内与远端（多云）数据，提供 S3 兼容 API 与 Go/Python SDK、集成 CLI、Prometheus/Grafana 监控、n-way 镜像与纠删码的高可用机制，并包含 30 多种批处理作业（复制、预取、ETL、Get-Batch 等）。针对 ML 训练场景提供 PyTorch 数据集/采样器/dataloader 集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,40 @@ AIStore（AIS）是为 AI 应用设计的轻量级分布式存储栈，可在单
 
 ## 能力要点
 
-- 多云后端统一接入与 S3 兼容 API
-- Get-Batch 单次调用取回整个训练批次并组装 TAR
-- ETL 卸载：在数据近端执行 inline/offline 数据转换（需 etl 构建）
-- 30+ 异步批量作业（copy/prefetch/archive/EC/rebalance 等）
+- 多云后端访问（AWS S3、GCS、Azure、OCI）与统一命名空间
+- S3 兼容 API 加原生 HTTP API（Go/Python SDK 与 CLI）
+- ETL Offload 与 Get-Batch：在数据近端执行转换、单次调用取回整个训练批次
+- 支持 TAR/TGZ/TAR.LZ4/ZIP 归档的分片序列化与 PyTorch 数据加载集成
 
 ## 适用场景
 
-- 为模型训练提供高吞吐训练数据读取
-- 统一管理分布在多个云上的数据桶
-- 在存储近端执行批量数据转换
-- 以 S3 兼容接口替换现有 S3 工具链的后端
+- 为 ML 训练流水线提供高吞吐的数据读取与批次获取
+- 在本地或 K8s 集群上部署分布式对象存储并挂接多云桶
+- 对数据集执行近数据端的批量转换（ETL）
+- 用 PyTorch dataloader 直接读取 AIS 中的训练数据
 
 ## 场景标签
 
- · 领域:存储基础设施/AI 数据管道
+ · 领域:AI 基础设施/存储
 
 ## 证据(README 行号)
 
 > L6: AIStore (AIS) is a lightweight distributed storage stack tailored for AI applications. It's an elastic cluster that 
-> L26: * ✅ **ETL Offload:** Execute I/O intensive data transformations close to the data, either inline (on-the-fly as par
+> L27: * ✅ **Get-Batch:** Retrieve multiple objects and/or archived files with a single call. Designed for ML/AI pipelines
 > L79: * PyTorch integration and usage examples
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/aistore 星数(近 13 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1965 --> 1984
-    line [1966, 1970, 1969, 1971, 1972, 1974, 1975, 1976, 1977, 1981, 1982, 1983, 1983]
+    title "NVIDIA/aistore 星数(近 12 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    y-axis "stars" 1968 --> 1984
+    line [1970, 1969, 1971, 1972, 1974, 1975, 1976, 1977, 1981, 1982, 1983, 1983]
 ```
 
-2026-11-11 1,966 → 2026-12-10 1,983（+17）
+2026-11-12 1,970 → 2026-12-11 1,983（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `43386b54f65a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f640c20e3b13` · [字段定义](../../DATASET.md)*

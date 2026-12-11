@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ellivien/ellivien-memfrags 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-10"]
+    title "ellivien/ellivien-memfrags 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 19
-    line [3, 18]
+    line [3, 18, 18]
 ```
 
-2026-11-30 3 → 2026-12-10 18（+15）
+2026-11-30 3 → 2026-12-11 18（+15）
 
 
 ---

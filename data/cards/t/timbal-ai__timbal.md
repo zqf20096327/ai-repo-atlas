@@ -44,13 +44,13 @@ Timbal 是一个构建 AI 应用的 Python 框架，提供 Agents（自主推理
 
 ```mermaid
 xychart-beta
-    title "timbal-ai/timbal 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    title "timbal-ai/timbal 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-11 48 → 2026-12-10 49（+1）
+2026-11-12 49 → 2026-12-11 49（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L46:  - **7 Orthogonal CLI & Default MCP Verbs** (`inspect`, `query`, `measure`, `render`, `audit`, `diff`, `annotate`) 
 > L59: - **AI Agent Ready**: Native **MCP Server** (`stdio` / `streamable-http`) and process-isolated **FastAPI** microser
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daugf2527/maiyulao-cad 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dbdd0026ccd6` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lionheart005/FluidForge 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    title "Lionheart005/FluidForge 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 19
-    line [10, 18]
+    line [10, 18, 18]
 ```
 
-2026-12-07 10 → 2026-12-10 18（+8）
+2026-12-07 10 → 2026-12-11 18（+8）
 
 
 ---

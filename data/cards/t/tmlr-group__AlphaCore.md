@@ -45,13 +45,13 @@ AlphaCore 是 Alpha 生态四个 Python 包中的基础层，为 AlphaApollo、A
 
 ```mermaid
 xychart-beta
-    title "tmlr-group/AlphaCore 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "tmlr-group/AlphaCore 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 29
-    line [5, 24, 27]
+    line [5, 24, 27, 27]
 ```
 
-2026-12-07 5 → 2026-12-10 27（+22）
+2026-12-07 5 → 2026-12-11 27（+22）
 
 
 ---

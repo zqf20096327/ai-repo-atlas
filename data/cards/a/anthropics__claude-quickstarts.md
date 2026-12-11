@@ -2,15 +2,15 @@
 
 ⭐ 22,288 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anthropics/claude-quickstarts) · 组织维护
 
-**帮开发者用 Claude API 快速搭建可部署应用的示例集合**
+**帮开发者快速上手 Claude API 构建应用的示例项目集**
 
-Anthropic 官方的 Claude 快速入门项目集合，每个子目录提供可直接运行、可定制的基础实现：客服 Agent、金融数据分析、桌面/浏览器计算机使用、编码 Agent，以及多个基于 Claude Managed Agents 的集成示例（Slack/Linear/Sentry/MCP Server 等）。各项目自带 README 与配置说明，统一流程为克隆仓库、装依赖、设 API key 后运行。所有项目均需 Claude API key，依赖 Anthropic 服务方可使用。
+Anthropic 官方维护的 quickstart 项目集合，包含约 20 个可运行的示例：客服 Agent、金融数据分析、桌面/浏览器自动化（Computer Use 与 Browser Use）、基于 Claude Agent SDK 的自主编码 Agent 与 PR 审查 Agent、以及多个 Managed Agents 示例（Slack 机器人、每日简报、知识 Wiki、Linear/Sentry 集成、聊天 SDK 桥接等）。每个子项目自带 README 与安装说明，需 Claude API key，按 clone 仓库→进入目录→装依赖→配 key→运行的通用步骤启动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -27,39 +27,39 @@ Anthropic 官方的 Claude 快速入门项目集合，每个子目录提供可�
 
 ## 能力要点
 
-- 覆盖客服、金融分析、计算机使用、浏览器自动化等多类示例项目
-- 包含容器化与原生 macOS 两种计算机使用参考实现
-- Managed Agents 系列演示 Slack/Linear/Sentry/MCP Server 等多种接入方式
-- Browser/Computer Toolset 提供 Python 与 TypeScript 最小示例
+- 约 20 个覆盖客服、数据分析、计算机/浏览器操作、代码审查等方向的示例项目
+- 多个 Managed Agents 示例演示会话持久化、vault 凭据、cron 调度、多 agent 协调
+- Computer Use Best Practices 演示工具定义、图像裁剪、prompt 缓存等工程模式
+- 每个子项目独立提供 README 与设置说明
 
 ## 适用场景
 
-- 作为起点搭建接入 Claude API 的客服或分析类应用
-- 学习计算机使用与浏览器自动化 agent 的实现模式
-- 为工作区中的 Claude Managed Agents 接入 Slack、Linear 或 Sentry
+- 以官方示例为起点搭建基于 Claude API 的客服或数据分析应用
+- 学习如何让 Claude 控制桌面或浏览器完成自动化任务
+- 参考 Managed Agents 示例为 Slack/Linear/Sentry 接入定时或事件驱动的 agent
 
 ## 场景标签
 
-`浏览器自动化` `数据分析` `编码 Agent` · 领域:效率与自动化
+`浏览器自动化` `数据分析` `GUI 自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Claude Quickstarts is a collection of projects designed to help developers quickly get started with building applica
-> L13: A customer support agent powered by Claude. This project demonstrates how to leverage Claude's natural language und
-> L121: Each quickstart project comes with its own README and setup instructions. Generally, you'll follow these steps:
+> L9: ## Available Quickstarts
+> L127: Each quickstart project comes with its own README and setup instructions. Generally, you'll follow these steps:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/claude-quickstarts 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 20603 --> 22441
-    line [20756, 20810, 20857, 20959, 21040, 21071, 21083, 21099, 21110, 21122, 21127, 21136, 21155, 21236, 21313, 21383, 21416, 21497, 21743, 21970, 22024, 22066, 22095, 22136, 22189, 22288]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 20663 --> 22435
+    line [20810, 20857, 20959, 21040, 21071, 21083, 21099, 21110, 21122, 21127, 21136, 21155, 21236, 21313, 21383, 21416, 21497, 21743, 21970, 22024, 22066, 22095, 22136, 22189, 22288, 22288]
 ```
 
-2026-11-11 20,756 → 2026-12-10 22,288（+1,532）
+2026-11-12 20,810 → 2026-12-11 22,288（+1,478）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c67627304b58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ba8c71e90709` · [字段定义](../../DATASET.md)*

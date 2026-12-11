@@ -45,12 +45,12 @@ Bourbon 是 POPCORN（Bag-Of-Popcorn）模型的轻量蒸馏版本，仅用 Sent
 ```mermaid
 xychart-beta
     title "nandometzger/bourbon 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-10"]
+    x-axis ["2026-12-03", "2026-12-11"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-10 13（+0）
+2026-12-03 13 → 2026-12-11 13（+0）
 
 
 ---

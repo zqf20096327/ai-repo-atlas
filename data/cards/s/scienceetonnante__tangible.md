@@ -41,6 +41,18 @@ Tangible 是一个开源课程制作工具包，课程由 TypeScript 交互场�
 > L5: Each lesson combines a scene that learners can manipulate with spoken explanation and synchronized visual changes. L
 > L42: This requires no FFmpeg, speech model, or API key.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scienceetonnante/tangible 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-10 37 → 2026-12-11 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ada9b3400ff9` · [字段定义](../../DATASET.md)*

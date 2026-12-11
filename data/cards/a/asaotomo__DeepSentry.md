@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "asaotomo/DeepSentry 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "asaotomo/DeepSentry 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-11-11 42 → 2026-12-10 43（+1）
+2026-11-12 42 → 2026-12-11 43（+1）
 
 
 ---

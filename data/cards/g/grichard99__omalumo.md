@@ -40,6 +40,18 @@ OmaLumo 是一个 Omarchy 原生插件，将 Proton 官方 Lumo 桌面应用集�
 > L17: OmaLumo is a native Omarchy plugin. One command adds it, a cat appears in your bar, and one click installs Proton's
 > L90: OmaLumo doesn't host, rebuild or modify Lumo. It installs **Proton's official Lumo desktop app**, the exact file Pr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "grichard99/omalumo 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `26cb91b50a8f` · [字段定义](../../DATASET.md)*

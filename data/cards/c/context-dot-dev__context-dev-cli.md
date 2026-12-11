@@ -44,13 +44,13 @@ Context Dev REST API 的官方命令行客户端，由 Stainless 生成。终端
 
 ```mermaid
 xychart-beta
-    title "context-dot-dev/context-dev-cli 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-10"]
+    title "context-dot-dev/context-dev-cli 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-20 10 → 2026-12-10 11（+1）
+2026-11-20 10 → 2026-12-11 11（+1）
 
 
 ---

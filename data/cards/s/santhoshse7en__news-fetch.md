@@ -42,6 +42,18 @@ Python 库与 CLI，从任意新闻 URL 提取标题、正文、Markdown、作�
 > L34: **Good for:** feeding articles into RAG and LLM pipelines, media monitoring, news datasets and research
 > L52: - **Confidence scores and provenance** for every field, plus a `strict=True` mode that rejects weak extractions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "santhoshse7en/news-fetch 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 230 --> 232
+    line [231, 231]
+```
+
+2026-12-10 231 → 2026-12-11 231（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3b766584c7ba` · [字段定义](../../DATASET.md)*

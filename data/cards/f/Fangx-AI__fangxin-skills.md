@@ -41,6 +41,18 @@
 > L11: 支持 Claude Code、Codex、Antigravity 等兼容 `skills` 规范的 Agent：
 > L78: ## 四、一人公司纪实板块（224 期完整公开记录）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fangx-AI/fangxin-skills 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 1142 --> 1144
+    line [1143, 1143]
+```
+
+2026-12-10 1,143 → 2026-12-11 1,143（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `407f3b0cb2d5` · [字段定义](../../DATASET.md)*

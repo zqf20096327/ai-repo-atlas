@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adenaufal/anti-slop-writing 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-10"]
+    title "adenaufal/anti-slop-writing 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-10", "2026-12-11"]
     y-axis "stars" 150 --> 154
-    line [151, 153]
+    line [151, 153, 153]
 ```
 
-2026-10-18 151 → 2026-12-10 153（+2）
+2026-10-18 151 → 2026-12-11 153（+2）
 
 
 ---

@@ -41,6 +41,18 @@
 > L9: > **一句话简介**：面向 **AI 编程智能体（Agent Skills）** 与云端 GPU 的全题材低额度 2K 音视频制片流水线：内置**本地 0 GPU 参考视频量化拆解引擎 + 分层外挂导演技法记忆库**（同步赋能 M
 > L27: - **低额度云端批跑引擎（v1.1+）**：通过声明式 `shots.json` + scripts/batch_produce.py 在云端后台无人值守跑完全集分镜、自动抽连戏帧并拼成 1 张清晰总览质检图（默认 `<= 70
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "niubiman7/colab-comfyui-minimax-h3 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `26290ee10e61` · [字段定义](../../DATASET.md)*

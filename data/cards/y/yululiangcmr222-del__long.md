@@ -46,12 +46,12 @@ Long 是一个运行在用户本机的 TypeScript 编码 agent，提供终端 CL
 ```mermaid
 xychart-beta
     title "yululiangcmr222-del/long 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-10"]
+    x-axis ["2026-12-03", "2026-12-11"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-03 7 → 2026-12-10 7（+0）
+2026-12-03 7 → 2026-12-11 7（+0）
 
 
 ---

@@ -42,6 +42,18 @@ PANAME 聚合并标准化针对 AI 模型的数据抽取技术，用于评估模
 > L33: - **Membership Inference Attacks (MIA)**: guess whether a sample was present in the training data (binary classific
 > L112: There are 4 implementations for LLM inference in PANAME:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paname-lib/paname 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-10 39 → 2026-12-11 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d855cc12cf51` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ CodeSeeker 是一个 TypeScript 编写的 MCP 服务器，面向 Claude Code、G
 ```mermaid
 xychart-beta
     title "jghiringhelli/codeseeker 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-11 21 → 2026-12-10 22（+1）
+2026-11-12 21 → 2026-12-11 22（+1）
 
 
 ---

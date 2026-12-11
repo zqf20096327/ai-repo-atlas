@@ -46,13 +46,13 @@ FAR 通过仅读取元数据的扫描（不查询业务数据行）对 Microsoft
 
 ```mermaid
 xychart-beta
-    title "microsoft/fabric-architecture-review 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-12-09", "2026-12-10"]
+    title "microsoft/fabric-architecture-review 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 27 --> 35
-    line [28, 29, 31, 34]
+    line [28, 29, 31, 34, 34]
 ```
 
-2026-11-11 28 → 2026-12-10 34（+6）
+2026-11-12 28 → 2026-12-11 34（+6）
 
 
 ---

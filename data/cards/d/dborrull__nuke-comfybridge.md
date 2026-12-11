@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dborrull/nuke-comfybridge 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-12-10"]
-    y-axis "stars" 6 --> 12
-    line [7, 10, 11, 11]
+    title "dborrull/nuke-comfybridge 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-11 7 → 2026-12-10 11（+4）
+2026-11-12 10 → 2026-12-11 11（+1）
 
 
 ---

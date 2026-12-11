@@ -46,12 +46,12 @@ TALOS 超级大脑是面向个人知识管理的资料库框架，包含 Obsidia
 ```mermaid
 xychart-beta
     title "Hanhan758/talos-superbrain-releases 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    x-axis ["2026-12-06", "2026-12-11"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-06 4 → 2026-12-10 4（+0）
+2026-12-06 4 → 2026-12-11 4（+0）
 
 
 ---

@@ -47,12 +47,12 @@ FONNX 是一个 Flutter 库，用于在 iOS、Android、Web、Linux、Windows、
 ```mermaid
 xychart-beta
     title "Telosnex/fonnx 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 296 --> 298
     line [297, 297]
 ```
 
-2026-11-11 297 → 2026-12-10 297（+0）
+2026-11-12 297 → 2026-12-11 297（+0）
 
 
 ---

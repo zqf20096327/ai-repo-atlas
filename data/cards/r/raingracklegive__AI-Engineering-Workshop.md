@@ -40,6 +40,18 @@
 > L9: AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications 
 > L24: The source describes more than 93 projects, organized by difficulty. The examples linked below are a selection rath
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raingracklegive/AI-Engineering-Workshop 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-10 116 → 2026-12-11 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `63a954a7dee3` · [字段定义](../../DATASET.md)*

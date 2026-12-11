@@ -45,13 +45,13 @@ NVIDIA 维护的推理工具包，将 PyTorch、TensorFlow、ONNX 模型与 Pyth
 
 ```mermaid
 xychart-beta
-    title "triton-inference-server/model_navigator 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "triton-inference-server/model_navigator 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 225 --> 228
-    line [226, 227]
+    line [226, 227, 227]
 ```
 
-2026-11-11 226 → 2026-12-10 227（+1）
+2026-11-12 226 → 2026-12-11 227（+1）
 
 
 ---

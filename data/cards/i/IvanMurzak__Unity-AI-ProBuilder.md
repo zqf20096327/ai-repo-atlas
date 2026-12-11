@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IvanMurzak/Unity-AI-ProBuilder 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    title "IvanMurzak/Unity-AI-ProBuilder 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 56 --> 59
-    line [58, 57, 58]
+    line [58, 57, 58, 58]
 ```
 
-2026-11-11 58 → 2026-12-10 58（+0）
+2026-11-12 58 → 2026-12-11 58（+0）
 
 
 ---

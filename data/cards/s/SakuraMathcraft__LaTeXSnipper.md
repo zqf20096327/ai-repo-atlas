@@ -2,9 +2,9 @@
 
 ⭐ 1,163 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/SakuraMathcraft/LaTeXSnipper) · [官网](https://latexsnipper.interknot.dpdns.org/) · 个人维护 · 中文 README
 
-**面向科研写作者的截图/手写/PDF 公式识别桌面工具**
+**把截图/图片/PDF/手写公式识别为可编辑 LaTeX/Markdown 的桌面工具**
 
-桌面端公式与文本识别工具：支持截图区域、图片、PDF 页面与手写输入，输出可编辑的 LaTeX/文本，带公式编辑器、MathJax 实时预览与识别历史。内置 MathCraft OCR 模型本地运行，也可配置本地/在线外部模型；结果可导出 LaTeX、MathML、Word 等 20 种格式。提供 Windows/macOS/Linux 安装包、Office 插件（Word 公式编号、PowerPoint 渲染）与默认关闭的 Automation API（token 认证，远程访问需 HTTPS 并显式开启）。文档导出依赖外部 Pandoc，PDF 导出另需 LaTeX 引擎。
+桌面应用，提供区域截图、图片、PDF 页面与手写输入的公式/文字/混合内容识别，内置 MathCraft OCR 模型（CPU INT8 与 NVIDIA CUDA FP16 权重），也可配置本地或在线外部模型。支持 MathJax 实时预览编辑，导出 LaTeX、MathML、Word OMML 等 20 种格式，附 Windows/macOS 的 Word/PowerPoint 插件与默认关闭的 Automation API。Windows/Linux 提供 CPU 与 NVIDIA GPU 安装包，macOS 需 Apple Silicon（CPU）。3.5.0 LTS 为最终稳定版本，后续开发转向 TeXBrains。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 截图/图片/PDF/手写四种识别入口，输出可编辑公式与文本
-- 内置 MathCraft v2 权重（CPU INT8 / NVIDIA CUDA FP16），安装包自带依赖无需首run下载
-- 导出 20 种格式（LaTeX、MathML、Word、PDF、Typst 等）
-- Word/PowerPoint 插件与 Automation API 集成（默认禁用、token 保护）
+- 截图/图片/PDF/手写四类输入的公式与文字识别
+- 内置 MathCraft OCR 模型，安装包自带依赖与权重，无需首次下载
+- 20 种导出格式（LaTeX、MathML、Word OMML、Typst 等）
+- Office 插件支持 Word 公式编号/交叉引用与 Automation API 集成
 
 ## 适用场景
 
-- 把论文截图里的公式转成可编辑 LaTeX
-- 将手写公式数字化并复制进文档
-- 从 PDF 批量提取公式和文本导出为 Markdown/Word
-- 在 Word/PPT 里直接编辑识别出的公式
+- 把论文/教材截图转成可编辑的 LaTeX 公式
+- 将整本 PDF 中的公式批量转为 Markdown/MathML
+- 在 Word/PowerPoint 中直接插入和编辑识别出的公式
+- 通过快捷键工具（Snipaste/AutoHotkey 等）调用识别流程
 
 ## 场景标签
 
-`OCR` `科研工具` `文档解析` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: **Turn screenshots, images, PDFs, and handwriting into editable formulas and text.**
-> L21: |📸 **Recognize**|Capture a region, open an image, select PDF pages, or write by hand; recognize formulas, text, and
-> L25: |🧠 **Choose your model**|Run the bundled MathCraft OCR locally, or configure a local/online external model|
+> L26: |📸 **Recognize**|Capture a region, open an image, select PDF pages, or write by hand; recognize formulas, text, and
+> L30: |🧠 **Choose your model**|Run the bundled MathCraft OCR locally, or configure a local/online external model|
+> L41: Windows/Linux installers provide CPU and NVIDIA GPU editions. macOS 14.0 or later on Apple Silicon uses CPU. Instal
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SakuraMathcraft/LaTeXSnipper 星数(近 22 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1090 --> 1169
-    line [1096, 1103, 1106, 1110, 1114, 1115, 1118, 1120, 1121, 1126, 1128, 1130, 1133, 1138, 1140, 1144, 1151, 1152, 1157, 1158, 1160, 1163]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1097 --> 1169
+    line [1103, 1106, 1110, 1114, 1115, 1118, 1120, 1121, 1126, 1128, 1130, 1133, 1138, 1140, 1144, 1151, 1152, 1157, 1158, 1160, 1163, 1163]
 ```
 
-2026-11-11 1,096 → 2026-12-10 1,163（+67）
+2026-11-12 1,103 → 2026-12-11 1,163（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `3412957cb28a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `48d22170923f` · [字段定义](../../DATASET.md)*

@@ -38,6 +38,18 @@ Google DeepMind 发布的 Python 库，用于计算图像分割任务的表面�
 > L9: This library computes the following performance metrics for segmentation:
 > L18: First clone the repo, then install the dependencies and `surface-distance`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "google-deepmind/surface-distance 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 604 --> 606
+    line [605, 605]
+```
+
+2026-12-10 605 → 2026-12-11 605（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c8975151fd64` · [字段定义](../../DATASET.md)*

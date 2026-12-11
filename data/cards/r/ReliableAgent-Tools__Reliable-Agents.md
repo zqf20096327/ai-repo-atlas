@@ -40,6 +40,18 @@
 > L3: A curated list of open-source tools for improving the reliability of AI agents.
 > L67: Contributions are welcome. Suggest open-source tools that help code, test, contain, or observe AI agents. Include a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ReliableAgent-Tools/Reliable-Agents 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3b873bbc3ce1` · [字段定义](../../DATASET.md)*

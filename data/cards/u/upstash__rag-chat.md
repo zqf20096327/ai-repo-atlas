@@ -45,12 +45,12 @@ Upstash 社区维护的 TypeScript SDK（@upstash/rag-chat），用于以少量�
 ```mermaid
 xychart-beta
     title "upstash/rag-chat 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 255 --> 257
     line [256, 256]
 ```
 
-2026-11-11 256 → 2026-12-10 256（+0）
+2026-11-12 256 → 2026-12-11 256（+0）
 
 
 ---

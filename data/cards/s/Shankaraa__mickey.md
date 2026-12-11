@@ -42,6 +42,18 @@
 > L102: |**Stays safe**|One gate allows, asks or blocks every action. Delete, send, pay and submit always ask|
 > L85: |**vLLM** (your GPU)|`mickey use vllm --model Qwen/Qwen3-8B-Instruct`|Start the server first: `vllm serve Qwen/Qwen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shankaraa/mickey 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `4df60261de38` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L19: - **Script mode.** With `tools.mode: script` the model's tools are called from a
 > L36: - **Crate layout.** The core knows items, providers, tools, events and a session
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "birdayz/bruh 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8b52920eddad` · [字段定义](../../DATASET.md)*

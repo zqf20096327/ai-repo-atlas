@@ -41,6 +41,18 @@
 > L79: 1. **Detect** — reads the config files for OpenCode, Claude Code, and Codex. It sees the names of key-related envir
 > L80: 2. **Recommend** — scores models on price, capability, and family, then proposes a model for each role. For SUPERVI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CallMeDiegoJr/xrad-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8ed70130b7df` · [字段定义](../../DATASET.md)*

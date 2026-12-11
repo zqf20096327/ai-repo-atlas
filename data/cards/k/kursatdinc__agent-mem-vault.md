@@ -45,13 +45,13 @@ agent-mem-vault 是一个 MCP 服务器，把 Obsidian vault 作为编码 agent 
 
 ```mermaid
 xychart-beta
-    title "kursatdinc/agent-mem-vault 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "kursatdinc/agent-mem-vault 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-11 4 → 2026-12-10 6（+2）
+2026-11-12 5 → 2026-12-11 6（+1）
 
 
 ---

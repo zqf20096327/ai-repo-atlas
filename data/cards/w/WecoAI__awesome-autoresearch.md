@@ -2,9 +2,9 @@
 
 ⭐ 1,082 · CC0-1.0 · 推送 2026-12-08 · [GitHub](https://github.com/WecoAI/awesome-autoresearch) · 组织维护
 
-**AutoResearch 应用案例与优化轨迹的开源实现策展清单**
+**AutoResearch 用例与开源实现的策展清单**
 
-由 Weco AI 维护的策展清单，收录 AutoResearch（源自 Karpathy 的 program.md 优化工作流：编码代理迭代编辑 train.py、按评估指标保留或回滚修改）的应用案例 19 项，每条附优化轨迹链接；另收录 3 个基准评测（ResearchClawBench、FML-bench、SciΠvot）和 16 个实现与分叉项目，涵盖 LLM 训练、GPU 内核、符号回归、量化 Alpha 等方向。README 本身不含安装与运行说明，License 为 CC0 1.0。
+收录 AutoResearch（一种驱动编码代理循环优化代码的 markdown 提示词工作流）的应用用例，每条附优化轨迹链接与开源实现，覆盖 LLM 训练优化、GPU 核优化、模板引擎加速、表格 ML、蛋白质结构搜索等方向，并设基准评测、实现与分叉、递归自我改进三个章节。面向想了解或复用该循环工作流的研究者与开发者，本体为清单（CC0 1.0），本身不提供可运行的软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 19 个带优化轨迹链接的应用案例
-- 收录 3 个 AI 研究代理基准评测
-- 16 个实现/分叉项目（MLX、Windows RTX、分布式等移植）
-- 由 Weco AI 维护，License 为 CC0 1.0
+- 收录约 20 个带优化轨迹的 AutoResearch 用例
+- 整理 3 个相关基准（ResearchClawBench、FML-bench、SciΠvot）
+- 汇总多种移植与分叉实现（MLX、Windows RTX、分布式等）
+- 单列递归自我改进项目章节（AIDE²、Darwin Gödel Machine 等）
 
 ## 适用场景
 
-- 查找 AutoResearch 在不同领域（GPU 内核、蛋白折叠、量化等）的落地案例与优化轨迹
-- 为 AI 研究代理选择合适的基准评测
-- 对比社区各种 AutoResearch 实现与分叉方案
+- 查找 AutoResearch 循环在具体任务上的实际优化轨迹作参考
+- 为特定优化目标选择合适的移植实现
+- 了解 AI 研究代理基准与自我改进方向的研究进展
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AutoResearch use cases **with optimization traces** and open source implementations. Every entry i
-> L42: ## Implementations & Forks
+> L34: ## Benchmarks & Evaluation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "WecoAI/awesome-autoresearch 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-10"]
+    title "WecoAI/awesome-autoresearch 星数(近 9 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1076 --> 1083
-    line [1077, 1078, 1079, 1078, 1079, 1080, 1081, 1082]
+    line [1077, 1078, 1079, 1078, 1079, 1080, 1081, 1082, 1082]
 ```
 
-2026-11-11 1,077 → 2026-12-10 1,082（+5）
+2026-11-12 1,077 → 2026-12-11 1,082（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `3e299cc8a3e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b45d59211e9a` · [字段定义](../../DATASET.md)*

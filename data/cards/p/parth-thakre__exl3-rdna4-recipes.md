@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "parth-thakre/exl3-rdna4-recipes 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    title "parth-thakre/exl3-rdna4-recipes 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 14 --> 18
-    line [15, 17]
+    line [15, 17, 17]
 ```
 
-2026-12-04 15 → 2026-12-10 17（+2）
+2026-12-04 15 → 2026-12-11 17（+2）
 
 
 ---

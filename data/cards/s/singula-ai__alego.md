@@ -44,13 +44,13 @@ Singula AI 开源的 agent harness，为构建 AI agent 应用提供基础底座
 
 ```mermaid
 xychart-beta
-    title "singula-ai/alego 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "singula-ai/alego 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 109 --> 112
-    line [110, 111]
+    line [110, 111, 111]
 ```
 
-2026-11-11 110 → 2026-12-10 111（+1）
+2026-11-12 110 → 2026-12-11 111（+1）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "LioQing/llm-extension-for-cmd-pal 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    title "LioQing/llm-extension-for-cmd-pal 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-10", "2026-12-11"]
     y-axis "stars" 81 --> 85
-    line [82, 83, 84]
+    line [82, 83, 84, 84]
 ```
 
-2026-11-11 82 → 2026-12-10 84（+2）
+2026-11-12 82 → 2026-12-11 84（+2）
 
 
 ---

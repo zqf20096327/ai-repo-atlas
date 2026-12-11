@@ -46,12 +46,12 @@ MindSpore Lite 为不同硬件设备提供轻量级推理加速：将 MindSpore/
 ```mermaid
 xychart-beta
     title "mindspore-ai/mindspore-lite 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-11 14 → 2026-12-10 14（+0）
+2026-11-12 14 → 2026-12-11 14（+0）
 
 
 ---

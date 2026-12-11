@@ -41,6 +41,18 @@
 > L182: xhs-cli 自带 `SKILL.md`，让 AI Agent 能自动学习并使用本工具。
 > L203: 添加后，支持 `.agents/skills/` 的 AI Agent 会自动发现并使用 xhs-cli 命令。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jackwener/xhs-cli 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 712 --> 714
+    line [713, 713]
+```
+
+2026-12-10 713 → 2026-12-11 713（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f229f1a15de6` · [字段定义](../../DATASET.md)*

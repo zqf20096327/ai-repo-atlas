@@ -45,12 +45,12 @@ MiniMax 发布的 OctoBench 基准框架：通过在宿主机运行 LiteLLM Prox
 ```mermaid
 xychart-beta
     title "MiniMax-AI/mini-vela 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44]
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-11 42 → 2026-12-10 44（+2）
+2026-11-12 43 → 2026-12-11 44（+1）
 
 
 ---

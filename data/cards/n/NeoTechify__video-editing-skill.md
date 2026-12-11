@@ -41,6 +41,18 @@
 > L7: This repository is a **skill**: instructions, editing knowledge, scripts, templates and sound effects that turn
 > L10: with FFmpeg, Whisper, HyperFrames and Remotion, all running locally on your machine.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NeoTechify/video-editing-skill 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `af9ff8a27b05` · [字段定义](../../DATASET.md)*

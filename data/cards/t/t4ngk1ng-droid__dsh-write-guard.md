@@ -40,6 +40,18 @@
 > L13: **dsh-write-guard**（别名 **dsh防护**）是面向 DeepSeek Harness 的 DSH 文件写入防护插件：在 Agent 写入前检查拟写入内容与可识别的 Shell 写入目标，写入后读回校验并记录审
 > L55: tools/pre-execute
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "t4ngk1ng-droid/dsh-write-guard 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a0335f7b0ca5` · [字段定义](../../DATASET.md)*

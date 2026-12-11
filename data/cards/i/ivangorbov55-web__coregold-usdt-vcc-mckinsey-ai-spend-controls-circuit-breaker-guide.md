@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide 星数(近 8 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 101
-    line [16, 33, 61, 74, 83, 93, 94]
+    line [16, 33, 61, 74, 83, 93, 94, 94]
 ```
 
-2026-11-29 16 → 2026-12-10 94（+78）
+2026-11-29 16 → 2026-12-11 94（+78）
 
 
 ---

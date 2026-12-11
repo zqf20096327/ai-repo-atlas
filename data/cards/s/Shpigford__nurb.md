@@ -2,9 +2,9 @@
 
 ⭐ 705 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**面向 3D 打印用户的对话式 CAD 应用：AI 按描述生成可打印零件**
+**面向3D打印用户的对话式CAD：AI建模并校验可打印性**
 
-桌面应用，用户用自然语言描述零件，接入的自有 AI 订阅（Claude Code、Codex、Gemini、Cursor、Grok）生成 Python 函数形式的 B-rep 实体模型；每次改动在实时视图中呈现，并经 15 条可打印性规则检查（悬垂、薄壁、悬空岛等）。支持参数滑块、零件文字、多色 3MF、装配体、版本历史、分享链接，导出嵌入打印设置的 3MF/STL/STEP/GLB。本地运行无需账号，设计需联网调用云端 AI。提供 Mac（Apple silicon）与 Windows 安装包，无 Linux 版。
+一款桌面应用，用户用自然语言描述零件，接入的 AI agent（Claude Code、Codex CLI、Cursor 等用户自有订阅）生成 Python 参数化函数建模，本地 OCCT 内核构建 B-rep 实体；每次修改经 15 条可打印性规则检查后在实时查看器中呈现，支持滑块调参、点选标注、装配、多色与文字刻印，导出内嵌打印设置的 3MF，并可直连 Bambu Studio/OrcaSlicer/PrusaSlicer。提供 Mac/Windows/Linux 安装包与 iOS/iPadOS 配套应用，1.0 起弃用命令行与 PyPI 包。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- AI 生成 B-rep 实体模型，基于 OCCT 内核
-- 15 条可打印性规则检查，findings 定位到具体面
-- 27 个打印机配置（Bambu Lab/Prusa/Voron/Creality/Anycubic）
-- iPhone/iPad 配套应用可发照片/语音下单
+- 自然语言描述零件，AI 写 Python 参数函数建模，参数自动映射为滑块
+- 15 条可打印性规则对精确实体检查，发现定位到具体面
+- 超过 1 小时长打印前自动生成小尺寸适配测试件并回收结果
+- 27 个打印机档案，3MF 内嵌切片设置，一键发送到主流切片器
 
 ## 适用场景
 
-- 用自然语言生成 3D 打印零件并直接导出 3MF
-- 打印前做小件配合测试并回传结果让 AI 调整
-- 给零件加文字标签并做多色打印
+- 为台锯集尘口等日常物件快速生成可打印适配件
+- 打印前自动检查悬垂、薄壁、倾倒等可打印性问题
+- 管理多零件项目、装配体与打印排版
+- 与 Bambu Studio/OrcaSlicer/PrusaSlicer 工作流衔接
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:3D打印/CAD 工具
 
 ## 证据(README 行号)
 
 > L3: Tell your AI what you need printed. Watch the part take shape live. Print it.
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
-> L27: The chat inside the app runs the agent you already have: Claude Code, Codex, Gemini, Cursor or Grok, on your own su
+> L96: You never have to read this, but for the curious: a part is a small Python function the AI writes, and its keyword 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Shpigford/nurb 星数(近 20 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 627 --> 712
-    line [634, 635, 636, 637, 639, 645, 647, 650, 651, 654, 656, 657, 659, 665, 671, 675, 691, 695, 697, 705]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 628 --> 712
+    line [635, 636, 637, 639, 645, 647, 650, 651, 654, 656, 657, 659, 665, 671, 675, 691, 695, 697, 705, 705]
 ```
 
-2026-11-11 634 → 2026-12-10 705（+71）
+2026-11-12 635 → 2026-12-11 705（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `922ecacfb9d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1985337a3cc0` · [字段定义](../../DATASET.md)*

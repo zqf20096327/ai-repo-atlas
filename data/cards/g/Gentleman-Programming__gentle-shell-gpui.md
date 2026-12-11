@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gentleman-Programming/gentle-shell-gpui 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "Gentleman-Programming/gentle-shell-gpui 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 132 --> 639
-    line [174, 408, 597]
+    line [174, 408, 597, 597]
 ```
 
-2026-12-07 174 → 2026-12-10 597（+423）
+2026-12-07 174 → 2026-12-11 597（+423）
 
 
 ---

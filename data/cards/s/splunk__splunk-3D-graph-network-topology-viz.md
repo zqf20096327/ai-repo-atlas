@@ -46,12 +46,12 @@ Splunk 平台的自定义可视化应用，基于 ThreeJS/WebGL 以力导向图�
 ```mermaid
 xychart-beta
     title "splunk/splunk-3D-graph-network-topology-viz 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-11 28 → 2026-12-10 28（+0）
+2026-11-12 28 → 2026-12-11 28（+0）
 
 
 ---

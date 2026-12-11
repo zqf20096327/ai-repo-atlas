@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrankS-IntelLab/agentic-kaggle-skill 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    title "FrankS-IntelLab/agentic-kaggle-skill 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-10", "2026-12-11"]
     y-axis "stars" 191 --> 194
-    line [192, 193, 192]
+    line [192, 193, 192, 192]
 ```
 
-2026-11-11 192 → 2026-12-10 192（+0）
+2026-11-12 192 → 2026-12-11 192（+0）
 
 
 ---

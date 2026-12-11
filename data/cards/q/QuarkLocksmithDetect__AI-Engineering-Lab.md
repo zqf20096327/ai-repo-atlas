@@ -39,6 +39,18 @@
 > L9: AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers l
 > L24: The source collection describes more than 93 projects across three levels. The links below are a selection of its e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuarkLocksmithDetect/AI-Engineering-Lab 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 118 --> 120
+    line [119, 119]
+```
+
+2026-12-10 119 → 2026-12-11 119（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `45acbc6eee67` · [字段定义](../../DATASET.md)*

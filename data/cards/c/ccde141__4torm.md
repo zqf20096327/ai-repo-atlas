@@ -42,6 +42,18 @@
 > L34: ## Tools, Skills, and MCP
 > L96: 1. Add a model provider, choose its actual provider type, and enable one or more models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ccde141/4torm 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `df45127a64ea` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 837 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chenxiachan/thoughtdag) · [官网](https://chenxiachan.github.io/thoughtdag/) · 个人维护 · 中文 README
 
-**将 LLM 对话生长为可编辑思维图的无限画布**
+**给 LLM 用户的无限画布：对话长成可编辑的思维图**
 
-ThoughtDAG 把每次模型交互记录为画布节点，用连线（wires）决定哪些对话路径进入下一次请求的上下文：断开路径即可在不删除内容的情况下排除其影响，发送前可预览请求。支持从答案段落、PDF、图像或网页发起分支提问，可打开本地 Claude Code、Codex、DeepSeek Harness 等会话为图，并提供 CLI 与只读 MCP。画布与索引保存在本地，远程模型调用按所配置的 provider 计费，也支持本地 Ollama 与 OpenAI 兼容端点。
+桌面/插件/CLI 三种形态的开源 AI 画布：每次对话交换成为节点，连线决定哪些对话路径进入下一轮的模型上下文，可断开路径、预览请求后发送。支持从答案段落、PDF、图片或网页发起提问并裁剪为独立节点；可打开本地 Claude Code、Codex、DeepSeek Harness 与 Pi 的会话并转为图；提供 recall 召回历史讨论。画布、文档与历史索引留在本地，远程模型调用发送相关内容到所配置的 provider。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ ThoughtDAG 把每次模型交互记录为画布节点，用连线（wires）决�
 
 ## 能力要点
 
-- 节点-连线结构：连线决定下一问的模型上下文，发送前可预览请求
-- 从文档/PDF/图像/网页片段分支提问并保留来源
-- 打开本地 Claude Code、Codex、DeepSeek Harness、Pi 会话为图，recall 检索相关历史讨论
-- 提供桌面应用、DeepSeek Harness 插件、CLI 与只读 MCP 多种形态
+- 连线即上下文：编辑/断开连线即改变发给模型的输入，发送前可预览请求
+- 从答案、PDF、图片或网页发起提问并裁剪为带来源的节点
+- 打开本地 Claude Code/Codex/DeepSeek Harness/Pi 会话并转为图，recall 召回历史讨论
+- 附公开方法/数据/脚本的研究报告（token 去向、上下文修复）
 
 ## 适用场景
 
-- 在多线索探索中挑选哪些对话路径延续到下一问
-- 从 PDF 或网页内容发起追问并把片段固定为独立节点
-- 把本地 agent 会话记录可视化为图并编辑上下文
-- 本地运行 Ollama 或 OpenAI 兼容端点进行对话探索
+- 在同一次探索中保留多条提问线索并自选延续哪些
+- 发现模型上下文被污染时，通过删边修复后续回答
+- 把此前的 agent 会话转为图继续工作
 
 ## 场景标签
 
-`知识库管理` `知识图谱` · 领域:知识与检索
+`知识图谱` `知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **An open-source AI canvas that makes model context visible, editable and testable.**
-> L7: Each exchange becomes a node. **Wires are the context.**
-> L22: - **Edit the context.** Wires decide which conversation paths reach the next question. Disconnect a path and its no
+> L49: > **Wires are the context.** Connect conversation paths to use them in the next question. Disconnect a path without
+> L64: Canvases, documents and the history index stay on your machine. Remote model calls send the relevant content to the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "chenxiachan/thoughtdag 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 769 --> 843
-    line [775, 777, 781, 785, 789, 793, 797, 798, 800, 802, 806, 807, 809, 814, 816, 819, 821, 822, 826, 828, 831, 834, 837]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 771 --> 843
+    line [777, 781, 785, 789, 793, 797, 798, 800, 802, 806, 807, 809, 814, 816, 819, 821, 822, 826, 828, 831, 834, 837, 837]
 ```
 
-2026-11-11 775 → 2026-12-10 837（+62）
+2026-11-12 777 → 2026-12-11 837（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f6994c834f1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `151fbc07a3b9` · [字段定义](../../DATASET.md)*

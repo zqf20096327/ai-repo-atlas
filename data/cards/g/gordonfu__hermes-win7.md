@@ -41,6 +41,18 @@ Hermes Agent（NousResearch，MIT 许可）的非官方便携移植版，面向�
 > L13: as one portable folder: unzip, double-click `Start-Hermes.bat`, and you're
 > L30: Based on Hermes Agent v2026.9.24 (upstream v0.21.5, commit f97608f); see
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gordonfu/hermes-win7 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `7b888f3af074` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ slop-check 是一个零依赖、无需 API key 的 Linter，只读取 git diff �
 > L20: Run it as a command line tool, a GitHub Action or a pre-commit hook. It works the
 > L277: ESLint checks JavaScript and TypeScript files for style and correctness.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tisankanj/slop-check 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `6c6441c5941a` · [字段定义](../../DATASET.md)*

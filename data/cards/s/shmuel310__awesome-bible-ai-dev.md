@@ -42,6 +42,18 @@
 > L44: ## AI Agents, MCP Servers & RAG Pipelines
 > L86: 1. **Deterministic Tooling First, LLM Synthesis Second**: Never ask an LLM to recall Greek/Hebrew parsing or verse 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shmuel310/awesome-bible-ai-dev 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `51fb4bc35802` · [字段定义](../../DATASET.md)*

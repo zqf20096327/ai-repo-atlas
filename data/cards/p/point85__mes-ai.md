@@ -41,6 +41,18 @@
 > L23: MES AI is built around a FastAPI server, multiple Vite-based web clients, and a plugin-oriented extension model. Th
 > L163: MES AI was developed as an experiment in AI-assisted software delivery for industrial applications. The goal was t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "point85/mes-ai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `55315d4869af` · [字段定义](../../DATASET.md)*

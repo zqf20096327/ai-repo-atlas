@@ -2,9 +2,9 @@
 
 ⭐ 3,631 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/any4ai/AnyCrawl) · [官网](https://anycrawl.dev) · 组织维护
 
-**把网站转成 LLM 就绪数据的 Node.js 爬虫与 SERP 提取工具**
+**把网站抓取为 LLM 就绪数据的 Node.js 爬虫工具**
 
-Node.js/TypeScript 编写的爬取与抓取工具包，提供四类能力：SERP 抓取、单页内容提取、整站遍历、批量抓取任务，并支持用 LLM 从页面提取结构化 JSON 数据。通过 HTTP API 调用，可自托管，支持 Docker Compose 与单容器运行，需 Redis 作为组件。抓取引擎可选 cheerio（静态解析）、playwright、puppeteer（JS 渲染），自托管浏览器引擎默认经 CloakBrowser 启动，需 Node.js 20+；支持 HTTP/SOCKS 代理与缓存控制。MIT 许可。
+Node.js/TypeScript 编写的抓取工具包，提供四类接口：单页抓取（/v1/scrape）、全站爬取（/v1/crawl）、批量抓取（/v1/batch/scrape）与搜索结果抓取（/v1/search），支持 cheerio/playwright/puppeteer 多种引擎并经 CloakBrowser 运行浏览器实例，具备多线程/多进程与任务队列（Redis）。可自托管并开启 API key 认证，也提供托管 API；LLM 抽取功能经 OpenAI 兼容接口调用模型，从页面生成结构化 JSON。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Node.js/TypeScript 编写的爬取与抓取工具包，提供四类能力：SERP
 
 ## 能力要点
 
-- 单页抓取、整站爬取、批量抓取、SERP 结果提取四类任务
-- LLM 驱动的页面结构化 JSON 提取，支持 OpenAI 兼容 provider 配置
-- cheerio/playwright/puppeteer 多引擎，多线程/多进程批处理
-- Docker Compose 与单容器自托管，内置 API key 认证机制
+- 四类 API：单页抓取、全站爬取、批量抓取、SERP 搜索结果
+- cheerio/playwright/puppeteer 三种引擎，浏览器经 CloakBrowser 运行并带指纹管理
+- LLM 抽取：经 OpenAI 兼容接口将页面内容转为结构化 JSON
+- 自托管支持 Docker Compose、API key 认证与缓存/S3 存储配置
 
 ## 适用场景
 
-- 为 RAG 或 LLM 训练准备网页语料数据
-- 批量抓取搜索引擎结果页做结构化提取
-- 整站遍历采集并转成 Markdown 等友好格式
-- 通过代理与浏览器引擎抓取 JS 渲染页面
+- 为 RAG 检索库批量抓取网页并转为 LLM 可用格式
+- 批量获取搜索引擎结果页的结构化数据
+- 对已知 URL 列表做异步批量抓取并轮询取回结果
+- 自托管爬虫服务并配置代理与认证
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Node.js/TypeScript 编写的爬取与抓取工具包，提供四类能力：SERP
 
 > L31: AnyCrawl is a high‑performance crawling and scraping toolkit:
 > L38: - **AI extraction**: LLM‑powered structured data (JSON) extraction from pages
-> L244: We build simple, reliable, and scalable tools for the AI ecosystem.
+> L40: LLM‑friendly. Easy to integrate and use.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "any4ai/AnyCrawl 星数(近 24 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "any4ai/AnyCrawl 星数(近 25 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3518 --> 3641
-    line [3528, 3532, 3537, 3547, 3553, 3560, 3566, 3571, 3578, 3582, 3583, 3588, 3599, 3602, 3603, 3604, 3608, 3609, 3615, 3617, 3619, 3624, 3625, 3631]
+    line [3528, 3532, 3537, 3547, 3553, 3560, 3566, 3571, 3578, 3582, 3583, 3588, 3599, 3602, 3603, 3604, 3608, 3609, 3615, 3617, 3619, 3624, 3625, 3631, 3631]
 ```
 
-2026-11-11 3,528 → 2026-12-10 3,631（+103）
+2026-11-12 3,528 → 2026-12-11 3,631（+103）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f22760cb2e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a6bc5f05d9fd` · [字段定义](../../DATASET.md)*

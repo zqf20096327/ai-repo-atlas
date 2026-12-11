@@ -2,15 +2,15 @@
 
 ⭐ 27,194 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/deepset-ai/haystack) · [官网](https://haystack.deepset.ai) · 组织维护
 
-**面向 Python 开发者的 LLM 应用编排框架**
+**面向开发者的 LLM 应用编排框架，构建模块化 pipeline 与 agent**
 
-Haystack 是一个 Python 开源编排框架，用于构建生产级 LLM 应用。提供模块化 Pipeline 与 Agent 工作流，对检索、路由、记忆、生成环节做显式控制；同一 Pipeline 支持同步/异步运行与逐 token 流式输出，Agent 可并发调用工具并暴露生命周期钩子与 token/工具调用计数。模型与厂商无关，内置组件可自建扩展，可通过 pip 或 Docker 安装，另有 Hayhooks 将流水线封装为 REST API 或 MCP 服务。
+Python 编写的开源 AI 编排框架，用于构建生产级 LLM 应用。核心机制是模块化 Pipeline/Agent 工作流，对检索、路由、记忆、生成提供显式控制，支持同步/异步运行与逐 token 流式输出。通过 pip 安装，也提供 Docker 镜像。模型与厂商无关，可集成多家服务与本地模型。提供企业支持产品线（Starter/Platform），默认收集匿名组件使用遥测，可在文档中了解退出方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -28,38 +28,38 @@ Haystack 是一个 Python 开源编排框架，用于构建生产级 LLM 应用�
 ## 能力要点
 
 - 模块化 Pipeline 与 Agent 工作流，显式控制检索/路由/记忆/生成
-- 同一 Pipeline 支持同步、异步与逐 token 流式输出，Agent 可并发工具调用
-- 模型与厂商无关，可替换模型或基础设施组件
-- 匿名组件级遥测，可按文档说明关闭
+- 原生异步支持，Pipeline 可同步或异步运行并流式输出
+- 模型与厂商无关：集成 OpenAI、Mistral、Anthropic、AWS Bedrock、本地模型等
+- Hayhooks 可将 pipeline 部署为 REST API 或 MCP server
 
 ## 适用场景
 
-- 构建带检索、排序、路由控制的 RAG 应用
-- 搭建需要显式上下文控制的 agent 工作流
-- 构建多模态应用与语义搜索/问答系统
-- 通过 Hayhooks 把流水线部署为 REST API 或 MCP 服务
+- 构建可扩展的 RAG 系统与语义搜索
+- 搭建带工具调用与记忆的自主 agent
+- 构建多模态应用与问答系统
+- 把 pipeline 封装成 REST API 或 MCP server 部署
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Haystack is an open-source AI orchestration framework for building production-ready LLM applications in Python.
-> L57: Integrate with OpenAI, Mistral, Anthropic, Cohere, Hugging Face, Google, Azure OpenAI, AWS Bedrock, local models, a
+> L12: Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "deepset-ai/haystack 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 26971 --> 27214
-    line [26991, 26997, 27003, 27006, 27010, 27020, 27034, 27044, 27053, 27063, 27072, 27077, 27086, 27111, 27118, 27122, 27127, 27131, 27140, 27152, 27161, 27172, 27168, 27176, 27182, 27194]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 26978 --> 27213
+    line [26997, 27003, 27006, 27010, 27020, 27034, 27044, 27053, 27063, 27072, 27077, 27086, 27111, 27118, 27122, 27127, 27131, 27140, 27152, 27161, 27172, 27168, 27176, 27182, 27194, 27194]
 ```
 
-2026-11-11 26,991 → 2026-12-10 27,194（+203）
+2026-11-12 26,997 → 2026-12-11 27,194（+197）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `cf5414c7cef5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `15251d47810d` · [字段定义](../../DATASET.md)*

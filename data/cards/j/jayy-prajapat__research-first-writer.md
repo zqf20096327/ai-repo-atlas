@@ -41,6 +41,18 @@
 > L5: Works as a Claude Code plugin, a Claude skill, or a plain-Markdown playbook for any agent or human writer.
 > L85: `SKILL.md` is plain Markdown. Paste it into your agent's instructions, or print it and follow it by hand.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jayy-prajapat/research-first-writer 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c7fc4e7acad0` · [字段定义](../../DATASET.md)*

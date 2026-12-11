@@ -45,12 +45,12 @@ Pixeltable 团队开源的 agent 工程框架：把 agent 视为 LLM、存储与
 ```mermaid
 xychart-beta
     title "pixeltable/pixelagent 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 261 --> 263
     line [262, 262]
 ```
 
-2026-11-11 262 → 2026-12-10 262（+0）
+2026-11-12 262 → 2026-12-11 262（+0）
 
 
 ---

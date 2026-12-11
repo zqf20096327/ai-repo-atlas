@@ -45,13 +45,13 @@ AWS 开发维护的工作坊资料仓库，目标是组建跨职能团队并制�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/aws-ml-enablement-workshop 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "aws-samples/aws-ml-enablement-workshop 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 549 --> 552
-    line [551, 550]
+    line [551, 550, 550]
 ```
 
-2026-11-11 551 → 2026-12-10 550（-1）
+2026-11-12 551 → 2026-12-11 550（-1）
 
 
 ---

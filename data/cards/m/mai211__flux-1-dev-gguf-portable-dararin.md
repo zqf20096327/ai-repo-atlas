@@ -40,6 +40,18 @@
 > L15: Generating images on a local machine starts by loading a quantized FLUX.1 dev checkpoint, which trades a little num
 > L21: |GGUF quantized weights|Stores the 12B transformer at reduced precision so it fits smaller VRAM budgets.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mai211/flux-1-dev-gguf-portable-dararin 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 108 --> 110
+    line [109, 109]
+```
+
+2026-12-10 109 → 2026-12-11 109（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `8c307d95ff62` · [字段定义](../../DATASET.md)*

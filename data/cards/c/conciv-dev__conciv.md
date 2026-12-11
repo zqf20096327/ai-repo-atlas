@@ -40,6 +40,18 @@
 > L31: **conciv** puts an AI dev agent inside the app you are already running. Add conciv to your Vite, Next.js, webpack o
 > L36: It's **dev-only** (never shipped to production) and **harness-agnostic**: it drives a real coding CLI under the hoo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "conciv-dev/conciv 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5c75729d6f58` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ React + FastAPI 架构的交互式深度学习可视化 Web 应用：支持搭�
 
 ```mermaid
 xychart-beta
-    title "PeakScripter/Neural-Visualizer 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-30", "2026-12-10"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "PeakScripter/Neural-Visualizer 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-11-11 15 → 2026-12-10 17（+2）
+2026-11-12 16 → 2026-12-11 17（+1）
 
 
 ---

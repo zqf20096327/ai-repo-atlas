@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/SharePoint-Embedded-Samples 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    title "microsoft/SharePoint-Embedded-Samples 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 107 --> 111
-    line [108, 109, 110]
+    line [108, 109, 110, 110]
 ```
 
-2026-11-11 108 → 2026-12-10 110（+2）
+2026-11-12 108 → 2026-12-11 110（+2）
 
 
 ---

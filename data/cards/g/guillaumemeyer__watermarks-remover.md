@@ -2,9 +2,9 @@
 
 ⭐ 30,108 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
 
-**剥离自有内容中多厂商 AI 水印/溯源标记的 Agent 技能与本地服务**
+**供 AI agent 调用的技能与服务，清除自有内容的 AI 水印**
 
-由 agent skill 与 stdlib Python HTTP 服务两层组成，清除用户自有文本与文件中的多厂商 AI 溯源标记：Layer A 用确定性 Python 脚本处理不可见 Unicode、bidi、tag 字符；Layer B 借助 agent 重写处理统计型文本水印；文件层清理 C2PA/EXIF/XMP 等元数据，支持 PNG/PDF/DOCX/MP4 等多种格式。技能是纯 markdown 薄客户端，通过 HTTP 调用服务，宿主无需 Python；提供 Claude Code 插件市场、多 agent 宿主安装器及 PostToolUse hook 自动清理。
+提供 agent skill 与纯标准库 Python HTTP 服务两部分：Layer A 用确定性脚本清除不可见 Unicode、双向字符、tag 字符；Layer B 通过 agent 改写处理统计型文本水印；文件层清除 C2PA/EXIF/XMP/文档属性，覆盖 PNG、PDF、DOCX、MP4 等格式。技能是 HTTP 薄客户端，安装到 Claude Code、Codex、Cursor、Grok 等 host，支持插件市场安装与 PostToolUse hook 自动检查/清理。局限：聊天消息本身无法在发送前过滤，文本清理依赖模型指令属尽力而为。
 
 ## 筛选速览
 
@@ -27,40 +27,38 @@
 
 ## 能力要点
 
-- 三层清理：不可见字符（确定性脚本）、统计文本水印（agent 重写）、文件元数据（C2PA/EXIF/XMP）
-- 支持 Claude Code、Codex、Cursor、Grok、Cowork 等多个 agent 宿主的技能安装
-- PostToolUse hook 在 agent 写文件时自动检测/清理（check/clean 两种模式）
-- 核心服务仅依赖 Python 3.10+ 标准库，无第三方依赖
+- 三层清除机制：确定性脚本、agent 改写、文件元数据剥离
+- 支持 C2PA/EXIF/XMP 与 20 余种文件格式
+- PostToolUse hook 提供 check/clean 两种确定性模式
+- skill 为 HTTP 薄客户端，agent host 无需 Python
 
 ## 适用场景
 
-- 清理自己生成文档中的不可见 AI 溯源字符
-- 在 git 提交前用 pre-commit 门禁检查文件水印
-- 为 claude.ai/Cowork 会话上传打包好的清理技能
+- 清除自己生成文档中的不可见水印与 C2PA 元数据
+- 在 Claude Code 中通过 hook 自动检查 agent 写出的文件
+- 为 claude.ai/Cowork 云会话上传清洁技能包
 
 ## 场景标签
 
- · 领域:内容工具/隐私
+ · 领域:隐私/内容处理工具
 
 ## 证据(README 行号)
 
 > L14: Agent skill + stdlib Python service to strip **multi-vendor AI provenance marks** from text and files — for privacy
-> L18: |**A**|Invisible Unicode, exotic spaces, bidi, tag chars|Deterministic Python scripts|
-> L26: Skill path: `skills/remove-ai-marks/`
-> L27: Service path: `service/`
+> L17: |---|---|---|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "guillaumemeyer/watermarks-remover 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 26837 --> 30405
-    line [27134, 27260, 27354, 27419, 27488, 27614, 27687, 27764, 27840, 27894, 28030, 28139, 28258, 28670, 28861, 28977, 29068, 29180, 29306, 29456, 29566, 29695, 29744, 29799, 29898, 30108]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 26976 --> 30392
+    line [27260, 27354, 27419, 27488, 27614, 27687, 27764, 27840, 27894, 28030, 28139, 28258, 28670, 28861, 28977, 29068, 29180, 29306, 29456, 29566, 29695, 29744, 29799, 29898, 30108, 30108]
 ```
 
-2026-11-11 27,134 → 2026-12-10 30,108（+2,974）
+2026-11-12 27,260 → 2026-12-11 30,108（+2,848）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `aee13532541a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 low · 依据 README sha `ff1ca8c15fb0` · [字段定义](../../DATASET.md)*

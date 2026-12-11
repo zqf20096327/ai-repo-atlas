@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 0 --> 114
-    line [7, 25, 41, 71, 84, 93, 104, 105]
+    line [7, 25, 41, 71, 84, 93, 104, 105, 105]
 ```
 
-2026-11-28 7 → 2026-12-10 105（+98）
+2026-11-28 7 → 2026-12-11 105（+98）
 
 
 ---

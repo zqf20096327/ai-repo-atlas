@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1 --> 45
-    line [4, 21, 30, 38, 42]
+    line [4, 21, 30, 38, 42, 42]
 ```
 
-2026-12-03 4 → 2026-12-10 42（+38）
+2026-12-03 4 → 2026-12-11 42（+38）
 
 
 ---

@@ -38,6 +38,18 @@
 > L3: Jarvis AI is a voice-activated assistant programmed in Python that responds to human voice commands. The program ana
 > L6: - **Voice Recognition:** Jarvis can understand and process voice commands from the user.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mehmoodulhaq570/Jarvis-Voice-Assistant 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-10 19 → 2026-12-11 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `25107dfe22f7` · [字段定义](../../DATASET.md)*

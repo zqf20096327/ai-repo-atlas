@@ -41,6 +41,18 @@
 > L97: |**T3 Code**|every provider T3 connects: Claude, Codex, Cursor, OpenCode, Antigravity|`delegate_task` (`--env t3`, 
 > L107: git clone https://github.com/subhi229/self-updating-model-router.git ~/.agents/skills/model-router
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "subhi229/self-updating-model-router 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `465aec92bc76` · [字段定义](../../DATASET.md)*

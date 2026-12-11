@@ -41,6 +41,18 @@
 > L6: 雷神是基于开源项目 ARTEX 的二次开发版：保留其 Planner / Worker / Guard /
 > L16: - **多 Agent**：Planner 编排，Worker 并行侦察 / 验证 / 报告
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ldfw-cmd/leishen-ctf-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `c7aa48e1700b` · [字段定义](../../DATASET.md)*

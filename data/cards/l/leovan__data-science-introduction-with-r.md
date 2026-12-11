@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "leovan/data-science-introduction-with-r 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-11-11 136 → 2026-12-10 136（+0）
+2026-11-12 136 → 2026-12-11 136（+0）
 
 
 ---

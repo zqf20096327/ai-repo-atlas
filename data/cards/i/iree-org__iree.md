@@ -2,9 +2,9 @@
 
 ⭐ 4,047 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
 
-**MLIR 编译器与运行时：将 ML 模型编译到多类硬件部署**
+**面向 ML 模型的 MLIR 编译器与运行时工具链**
 
-基于 MLIR 的端到端机器学习编译器和运行时工具包：将 ML 模型降低到统一 IR，支持从数据中心到移动和边缘设备的部署。项目已加入 LF AI & Data Foundation（sandbox 阶段），通过 PyPI 发布 iree-base-compiler 与 iree-base-runtime 包，提供 GitHub stable/nightly 发布及 Linux/macOS 的 CI 构建，源码构建指引见官方网站。采用 Apache 2.0（含 LLVM Exceptions）许可。
+基于 MLIR 的端到端编译器和运行时，将机器学习模型 lowering 到统一 IR，可部署于数据中心也可满足移动/边缘设备的约束。以 PyPI 包（iree-base-compiler、iree-base-runtime、iree-base-core）与 GitHub 稳定版/nightly 版发布；项目为 LF AI & Data Foundation sandbox 项目，社区提供 Discord、邮件列表等沟通渠道，代码以 Apache 2.0（含 LLVM 例外）许可发布。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- MLIR 端到端编译与运行时，模型降低到统一 IR
-- 覆盖数据中心到移动/边缘的部署范围
-- PyPI 发布 compiler 与 runtime 包，另有 stable/nightly 发布渠道
+- 基于 MLIR 的端到端编译器与运行时，模型 lowering 到统一 IR
+- 覆盖数据中心到移动/边缘的部署尺度
+- 提供 PyPI 包与 GitHub 稳定/nightly 发布渠道
+- LF AI & Data Foundation sandbox 项目
 
 ## 适用场景
 
-- 把训练好的 ML 模型编译部署到 GPU/移动/边缘等多种目标硬件
-- 通过 Python 包使用编译器与运行时组件
-- 参与或跟踪 MLIR 生态的编译器开发
+- 将训练好的 ML 模型编译部署到移动或边缘设备
+- 为数据中心场景编译运行机器学习模型
+- 参与 MLIR/编译器生态的研究与开发
 
 ## 场景标签
 
@@ -38,19 +39,20 @@
 
 > L4: pronounced as "eerie") is an MLIR-based end-to-end
 > L5: compiler and runtime that lowers Machine Learning (ML) models to a unified IR
+> L6: that scales up to meet the needs of the datacenter and down to satisfy the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iree-org/iree 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "iree-org/iree 星数(近 22 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 4008 --> 4050
-    line [4011, 4013, 4014, 4015, 4017, 4019, 4021, 4023, 4025, 4027, 4030, 4032, 4034, 4035, 4036, 4041, 4043, 4044, 4043, 4044, 4047]
+    line [4011, 4013, 4014, 4015, 4017, 4019, 4021, 4023, 4025, 4027, 4030, 4032, 4034, 4035, 4036, 4041, 4043, 4044, 4043, 4044, 4047, 4047]
 ```
 
-2026-11-11 4,011 → 2026-12-10 4,047（+36）
+2026-11-12 4,011 → 2026-12-11 4,047（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `a2f6693985c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1022e4ee0ee1` · [字段定义](../../DATASET.md)*

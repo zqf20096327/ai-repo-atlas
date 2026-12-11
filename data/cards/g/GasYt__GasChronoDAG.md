@@ -42,6 +42,18 @@
 > L39: ChronoDAG v0.2.0 exposes a **native 8-tool MCP stdio server (`chronodag mcp-serve`)**, an **idempotent cross-host a
 > L150: |Capability|**ChronoDAG**|LangSmith / Arize Phoenix|Promptfoo / Eval Suites|Raw Git + Logs|vLLM / SGLang APC|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GasYt/GasChronoDAG 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ffb5f5eeea96` · [字段定义](../../DATASET.md)*

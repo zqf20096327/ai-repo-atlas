@@ -41,6 +41,18 @@
 > L7: and supported local models. The workspace combines conversation, persistent
 > L29: 6. Select a cached reasoner in **AI Agent**, then click **Activate** in the main
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "willmakes1/Pandora-Station 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a3a03347175a` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ ICLR 2025 论文 PhysBench 的官方仓库：提供 10,002 条测试条目与 20
 
 ```mermaid
 xychart-beta
-    title "physical-superintelligence-lab/PhysBench 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "physical-superintelligence-lab/PhysBench 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 92 --> 96
-    line [93, 94, 95]
+    line [93, 94, 95, 95]
 ```
 
-2026-11-11 93 → 2026-12-10 95（+2）
+2026-11-12 93 → 2026-12-11 95（+2）
 
 
 ---

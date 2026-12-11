@@ -45,12 +45,12 @@ langchain-ai 维护的 Azure 集成仓库，包含 langchain-azure-ai、cosmosdb
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-azure 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-11 148 → 2026-12-10 148（+0）
+2026-11-12 148 → 2026-12-11 148（+0）
 
 
 ---

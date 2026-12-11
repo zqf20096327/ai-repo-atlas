@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HITsz-TMG/last-mile-of-retrieval 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    title "HITsz-TMG/last-mile-of-retrieval 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-10 11（+1）
+2026-12-07 10 → 2026-12-11 11（+1）
 
 
 ---

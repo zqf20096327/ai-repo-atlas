@@ -45,13 +45,13 @@ strom 是一个 CLI 工具，把用户已有的编程 agent（Claude Code、Open
 
 ```mermaid
 xychart-beta
-    title "ACiDekCZ/strom-research 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-29", "2026-12-10"]
-    y-axis "stars" 18 --> 24
-    line [19, 21, 22, 23, 23]
+    title "ACiDekCZ/strom-research 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-29", "2026-12-11"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23, 23]
 ```
 
-2026-11-11 19 → 2026-12-10 23（+4）
+2026-11-12 21 → 2026-12-11 23（+2）
 
 
 ---

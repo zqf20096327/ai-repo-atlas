@@ -40,6 +40,18 @@
 > L14: lightroom-agent is an MCP server and a Lightroom Classic plug-in. It gives Claude Code, Codex or any other MCP clie
 > L27: > **Needs:** Lightroom Classic 15.0 or later on macOS (Windows is untested) and Node.js 20 or later.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fadedDexofan/lightroom-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e0dca3fc15b8` · [字段定义](../../DATASET.md)*

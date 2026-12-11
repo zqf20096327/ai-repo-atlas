@@ -40,6 +40,18 @@
 > L3: 基于 **Google Gemini Decision 1（`gemini-decision-1`）** 的纯前端 Chrome Manifest V3 浏览器插件。**无需下载视频、无需部署后端**，直接在 YouTube 首页瀑
 > L27: - **零下载、10 秒读完长视频**：通过 MV3 Service Worker 直连 Google `v1beta/decisions` 接口传入公开 YouTube 链接，跳过本地下载与转码，输出端收费 `$0`。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Return7-T/yt-decision-scout 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-10 12 → 2026-12-11 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c0470ee76a23` · [字段定义](../../DATASET.md)*

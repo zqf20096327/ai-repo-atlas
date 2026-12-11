@@ -40,6 +40,18 @@
 > L3: A memory bake-off for the Hermes agent, and the plugin that came
 > L9:  session, searched with a local full-text index (SQLite FTS5/BM25). Across eight rounds and about 22 systems, no
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roborick/hermes-vault-memory 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-10 21 → 2026-12-11 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `378a29bd11c5` · [字段定义](../../DATASET.md)*

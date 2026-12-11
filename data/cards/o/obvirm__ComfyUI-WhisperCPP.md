@@ -45,12 +45,12 @@ ComfyUI 自定义节点，通过 ctypes 绑定 whisper.cpp C API 实现语音转
 ```mermaid
 xychart-beta
     title "obvirm/ComfyUI-WhisperCPP 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-11 14 → 2026-12-10 14（+0）
+2026-11-12 14 → 2026-12-11 14（+0）
 
 
 ---

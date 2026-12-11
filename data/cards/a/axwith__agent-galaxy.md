@@ -40,6 +40,18 @@ Rust 编写的 CLI 与 MCP 服务器，让 Claude Code、Codex 等 AI agent 经 
 > L3: AI 에이전트(Claude Code·Codex 등)가 **실제 안드로이드 폰**을 보고, 찾고, 누르고, 입력하게 해 주는 Rust CLI·MCP 서버입니다. 맥에서 ADB(USB 또는 무선)로 폰을 조작하고
 > L26: |에이전트 연동|`setup claude\|codex\|antigravity\|all`|스킬·MCP·코드 모드 훅 설치|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axwith/agent-galaxy 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-10 29 → 2026-12-11 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6366ede9caea` · [字段定义](../../DATASET.md)*

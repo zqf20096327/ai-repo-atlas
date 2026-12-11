@@ -46,12 +46,12 @@ OreoLook（lixSearch）是可自托管的 agentic 搜索引擎：多搜索代理
 ```mermaid
 xychart-beta
     title "pollinations/search.elixpo 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-30", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-11 24 → 2026-12-10 25（+1）
+2026-11-12 24 → 2026-12-11 25（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openfoodfacts/openfoodfacts-ai 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    title "openfoodfacts/openfoodfacts-ai 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-10", "2026-12-11"]
     y-axis "stars" 276 --> 280
-    line [277, 278, 279]
+    line [277, 278, 279, 279]
 ```
 
-2026-11-11 277 → 2026-12-10 279（+2）
+2026-11-12 277 → 2026-12-11 279（+2）
 
 
 ---

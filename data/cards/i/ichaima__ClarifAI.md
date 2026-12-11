@@ -41,6 +41,18 @@
 > L53: |LLM|Groq API, LLaMA 3.3 70B Versatile|
 > L158: - ClarifAI est un projet pédagogique, **sans lien avec une administration** et sans valeur officielle.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ichaima/ClarifAI 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `dba82d131cc1` · [字段定义](../../DATASET.md)*

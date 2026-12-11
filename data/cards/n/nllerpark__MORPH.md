@@ -41,6 +41,18 @@
 > L61: - **Reverse compilation** extracts actual elaborated `Lean.Expr` types, compiled proof terms, dependencies, and axi
 > L31: MORPH is developed by **locally hosted language models** under explicit human
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nllerpark/MORPH 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `3d79e0d9bfa2` · [字段定义](../../DATASET.md)*

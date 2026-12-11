@@ -46,12 +46,12 @@ Python 3.13 编写的全自动加密货币现货交易机器人，通过 CCXT �
 ```mermaid
 xychart-beta
     title "FunnyRabbitIsAHabbit/CryptoAutotrader 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-11 20 → 2026-12-10 20（+0）
+2026-11-12 20 → 2026-12-11 20（+0）
 
 
 ---

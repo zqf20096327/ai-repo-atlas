@@ -44,13 +44,13 @@ DevSwarm 是一个 macOS/Windows 桌面应用：以 Git worktree 为每个工作
 
 ```mermaid
 xychart-beta
-    title "devswarm-ai/devswarm 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-12-10"]
-    y-axis "stars" 146 --> 150
-    line [147, 148, 149, 149]
+    title "devswarm-ai/devswarm 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    y-axis "stars" 147 --> 150
+    line [148, 149, 149]
 ```
 
-2026-11-11 147 → 2026-12-10 149（+2）
+2026-11-12 148 → 2026-12-11 149（+1）
 
 
 ---

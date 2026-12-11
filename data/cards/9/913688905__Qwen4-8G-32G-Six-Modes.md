@@ -42,6 +42,18 @@
 > L31: Everything is reproducible: `REPRODUCE.md` covers model acquisition, exact CLI flags, and the benchmark harness. Pr
 > L149: ## 🚀 快速上手（切换器 & 路径配置）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "913688905/Qwen4-8G-32G-Six-Modes 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a06df50e340b` · [字段定义](../../DATASET.md)*

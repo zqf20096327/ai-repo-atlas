@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NexusGPU/tensor-fusion 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "NexusGPU/tensor-fusion 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 168 --> 171
-    line [170, 169]
+    line [170, 169, 169]
 ```
 
-2026-11-11 170 → 2026-12-10 169（-1）
+2026-11-12 170 → 2026-12-11 169（-1）
 
 
 ---

@@ -45,13 +45,13 @@ AstraFlow 是一个以数据流（dataflow）为核心设计的 LLM 强化学习
 
 ```mermaid
 xychart-beta
-    title "Infini-AI-Lab/astraflow 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-27", "2026-12-10"]
-    y-axis "stars" 112 --> 116
-    line [113, 114, 115, 115]
+    title "Infini-AI-Lab/astraflow 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    y-axis "stars" 113 --> 116
+    line [114, 115, 115]
 ```
 
-2026-11-11 113 → 2026-12-10 115（+2）
+2026-11-12 114 → 2026-12-11 115（+1）
 
 
 ---

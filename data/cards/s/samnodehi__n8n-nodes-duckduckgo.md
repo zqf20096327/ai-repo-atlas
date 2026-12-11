@@ -46,12 +46,12 @@ TypeScript 编写的 n8n 社区节点，通过 DuckDuckGo 公共搜索端点提�
 ```mermaid
 xychart-beta
     title "samnodehi/n8n-nodes-duckduckgo 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-11 19 → 2026-12-10 19（+0）
+2026-11-12 19 → 2026-12-11 19（+0）
 
 
 ---

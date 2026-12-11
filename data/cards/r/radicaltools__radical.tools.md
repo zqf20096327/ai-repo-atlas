@@ -42,6 +42,18 @@
 > L25: Architecture diagrams go stale because they are pictures. In radical.tools they are **views of one model**. Every e
 > L51: - **AI assistant**: chat with OpenAI / Anthropic / Gemini / Ollama to generate and modify diagrams
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "radicaltools/radical.tools 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `b8493ef5aaa5` · [字段定义](../../DATASET.md)*

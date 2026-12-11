@@ -45,12 +45,12 @@ MNRAS Letters 论文的官方 PyTorch 实现，提出展开的 Plug-and-Play ADM
 ```mermaid
 xychart-beta
     title "Lukeli0425/Galaxy-Deconv 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-11 63 → 2026-12-10 63（+0）
+2026-11-12 63 → 2026-12-11 63（+0）
 
 
 ---

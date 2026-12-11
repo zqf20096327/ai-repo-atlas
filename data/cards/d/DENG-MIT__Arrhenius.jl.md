@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DENG-MIT/Arrhenius.jl 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "DENG-MIT/Arrhenius.jl 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 60 --> 63
-    line [61, 62]
+    line [61, 62, 62]
 ```
 
-2026-11-11 61 → 2026-12-10 62（+1）
+2026-11-12 61 → 2026-12-11 62（+1）
 
 
 ---

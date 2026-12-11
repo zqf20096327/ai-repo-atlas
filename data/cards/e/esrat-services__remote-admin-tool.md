@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "esrat-services/remote-admin-tool 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10"]
+    title "esrat-services/remote-admin-tool 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-16 10 → 2026-12-10 12（+2）
+2026-11-16 10 → 2026-12-11 12（+2）
 
 
 ---

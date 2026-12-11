@@ -41,6 +41,18 @@
 > L40: The output surface is the CLI (`run`, `logits`, `bench`, `diagnostics`, …) or the
 > L83: |`aether-api`|OpenAI-compatible HTTP server (std only, loopback default)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azzammohammadalazzam4-maker/aether-engine 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f97653597bf3` · [字段定义](../../DATASET.md)*

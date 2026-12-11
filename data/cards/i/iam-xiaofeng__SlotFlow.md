@@ -44,13 +44,13 @@ FastAPI + LangGraph 后端与 Next.js 聊天界面构成的本地 agent 工作�
 
 ```mermaid
 xychart-beta
-    title "iam-xiaofeng/SlotFlow 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "iam-xiaofeng/SlotFlow 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 22 --> 25
-    line [24, 23]
+    line [24, 23, 23]
 ```
 
-2026-11-11 24 → 2026-12-10 23（-1）
+2026-11-12 24 → 2026-12-11 23（-1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Welcome to the Historical Computer Science articles repository! This curated assortment of articles represents a jou
 > L37: ## AI 🤖
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "francoatmega/historical-computer-science-articles 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-10 21 → 2026-12-11 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b9d51be5f509` · [字段定义](../../DATASET.md)*

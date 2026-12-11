@@ -41,6 +41,18 @@
 > L22: |**GPT / 兼容模型接入**|配置服务地址、API Key 和模型；引擎支持时可使用订阅授权。工具能力取决于模型与服务。|
 > L23: |**手机端 Agent**|授权后读取屏幕、点击、输入和执行操作；敏感步骤通过手机确认框由你决定。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "realme-realme/codex-mobile-and-mobile-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `94b4b6ac780e` · [字段定义](../../DATASET.md)*

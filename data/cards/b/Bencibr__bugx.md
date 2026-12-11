@@ -46,13 +46,13 @@ BugX 是通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿�
 
 ```mermaid
 xychart-beta
-    title "Bencibr/bugx 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10"]
+    title "Bencibr/bugx 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 9
-    line [3, 6, 7, 8]
+    line [3, 6, 7, 8, 8]
 ```
 
-2026-11-22 3 → 2026-12-10 8（+5）
+2026-11-22 3 → 2026-12-11 8（+5）
 
 
 ---

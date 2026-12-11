@@ -47,12 +47,12 @@ DeepSeek Harness 的插件，通过安装包接入 DSH 桌面版。任务由模�
 ```mermaid
 xychart-beta
     title "copylee711/dsh-computer-use 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    x-axis ["2026-12-04", "2026-12-11"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-12-04 53 → 2026-12-10 53（+0）
+2026-12-04 53 → 2026-12-11 53（+0）
 
 
 ---

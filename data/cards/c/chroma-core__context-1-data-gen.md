@@ -44,13 +44,13 @@ Chroma Context-1 技术报告的配套数据生成代码：按 explore → verif
 
 ```mermaid
 xychart-beta
-    title "chroma-core/context-1-data-gen 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "chroma-core/context-1-data-gen 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 438 --> 441
-    line [440, 439, 440]
+    line [440, 439, 440, 440]
 ```
 
-2026-11-11 440 → 2026-12-10 440（+0）
+2026-11-12 440 → 2026-12-11 440（+0）
 
 
 ---

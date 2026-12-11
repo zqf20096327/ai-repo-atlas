@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metatensor/metatrain 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    title "metatensor/metatrain 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
 ```
 
-2026-11-11 84 → 2026-12-10 85（+1）
+2026-11-12 85 → 2026-12-11 85（+0）
 
 
 ---

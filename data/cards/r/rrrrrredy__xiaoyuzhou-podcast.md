@@ -41,6 +41,18 @@
 > L5: > OpenClaw Skill — works with OpenClaw AI agents
 > L9: Fetches public podcast metadata from Xiaoyuzhou (xiaoyuzhoufm.com) via the iTunes API → RSS feed pipeline, temporari
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rrrrrredy/xiaoyuzhou-podcast 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `103f3f1e1567` · [字段定义](../../DATASET.md)*

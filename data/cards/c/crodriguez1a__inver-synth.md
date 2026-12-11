@@ -45,13 +45,13 @@ InverSynth 论文（arXiv:1812.06349）的 Python 实现：给定音频片段，
 
 ```mermaid
 xychart-beta
-    title "crodriguez1a/inver-synth 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "crodriguez1a/inver-synth 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 32 --> 35
-    line [33, 34]
+    line [33, 34, 34]
 ```
 
-2026-11-11 33 → 2026-12-10 34（+1）
+2026-11-12 33 → 2026-12-11 34（+1）
 
 
 ---

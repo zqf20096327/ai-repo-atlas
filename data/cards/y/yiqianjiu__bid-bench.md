@@ -42,6 +42,18 @@
 > L18: 适合：中小企业投标专员、做标书的外包/代写、需要经常投政府采购或工程服务类项目的团队。
 > L36: - **模型可以自己选（v1.2.3）**：设置页从「一个 DeepSeek Key」变成**模型服务列表**，可以加任意 OpenAI 兼容的服务——DeepSeek、通义千问、Kimi、智谱、OpenAI，或者本机跑的 Oll
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yiqianjiu/bid-bench 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `4b59a0fab445` · [字段定义](../../DATASET.md)*

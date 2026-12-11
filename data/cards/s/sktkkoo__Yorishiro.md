@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sktkkoo/Yorishiro 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 85 --> 89
-    line [86, 88, 88]
+    title "sktkkoo/Yorishiro 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-11-11 86 → 2026-12-10 88（+2）
+2026-11-12 88 → 2026-12-11 88（+0）
 
 
 ---

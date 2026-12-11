@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nuwa-skills/montessori-skill 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    title "nuwa-skills/montessori-skill 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 80 --> 84
-    line [81, 82, 83]
+    line [81, 82, 83, 83]
 ```
 
-2026-11-11 81 → 2026-12-10 83（+2）
+2026-11-12 81 → 2026-12-11 83（+2）
 
 
 ---

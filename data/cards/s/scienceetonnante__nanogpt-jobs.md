@@ -40,6 +40,18 @@
 > L3: `train.py` trains a GPT-style language model with 51M parameters on TinyStories, a collection of 2 million short sto
 > L5: `run_on_hf.sh` runs the same file, unchanged, on an A100 GPU on Hugging Face Jobs. Your computer stays free, and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scienceetonnante/nanogpt-jobs 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-10 20 → 2026-12-11 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `282c13077837` · [字段定义](../../DATASET.md)*

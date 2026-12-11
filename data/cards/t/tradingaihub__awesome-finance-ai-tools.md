@@ -45,13 +45,13 @@ TradingAIHub 的 markdown 镜像清单，收录 100+ 条面向金融与交易的
 
 ```mermaid
 xychart-beta
-    title "tradingaihub/awesome-finance-ai-tools 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-10"]
+    title "tradingaihub/awesome-finance-ai-tools 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-10 4（+1）
+2026-11-28 3 → 2026-12-11 4（+1）
 
 
 ---

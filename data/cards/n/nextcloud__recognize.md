@@ -2,9 +2,9 @@
 
 ⭐ 701 · PHP · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nextcloud/recognize) · [官网](https://apps.nextcloud.com/apps/recognize) · 组织维护
 
-**Nextcloud 媒体自动打标应用：识别人脸、物体、地标、音乐与视频动作**
+**为 Nextcloud 媒体库自动识别人脸、物体、地标、音乐流派并打标签**
 
-Nextcloud 服务端应用，扫描用户媒体库并通过预训练模型自动生成标签：人脸识别与按人脸分组照片（GUI 在 memories 应用）、物体/动物/风景/食物/车辆识别、地标识别、音乐流派分类、视频人体动作识别。标签通过 Nextcloud 协作标签机制落地。推理在本地 Node.js 中以 TensorFlow.js 完成，不向云端发送数据；模型体积从 50MB 到 1GB 不等。需 php 8.0+ 与约 4GB 空闲内存，x86 64 位（带 AVX）为原生速度，其他架构走 WASM 模式。端到端加密文件无法处理。
+以 Nextcloud 应用形式安装的媒体自动打标工具：遍历媒体库，基于 EfficientNet v2 识别物体、Landmarks 数据集模型识别地标、face-api.js 提取比对面部特征、Musicnn 分类音乐流派、MoViNet 识别视频中的人类动作，并通过 Nextcloud 协作标签输出结果，可配合 memories 与 audioplayer 应用查看。图像处理在本机通过 Node.js 中的 Tensorflow.js 运行，不向云服务发送数据。要求 PHP 8.0+ 与 collaborative tags 应用；不支持处理端到端加密文件；维护处于有限投入状态。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Nextcloud 服务端应用，扫描用户媒体库并通过预训练模型自动�
 
 ## 能力要点
 
-- 人脸识别与按人脸分组照片，物体、地标、音乐流派、视频动作多类识别
-- 全部推理在本地 Node.js/ TensorFlow.js 完成，不发送数据到云服务商
-- 通过 Nextcloud 协作标签写入结果，memories 与 audioplayer 应用可消费标签
-- 提供 Ethical AI Rating：多数模型训练数据开放，音乐流派模型训练数据不开放
+- 人脸聚类、物体/地标识别、音乐流派分类、视频动作识别五类模型
+- 处理全部在本机 Node.js + Tensorflow.js 完成，不发送数据到云服务
+- 识别结果通过 Nextcloud 协作标签输出，可被 memories/audioplayer 等应用使用
+- 提供 Ethical AI Rating 说明各模型训练数据与推理软件的开放性
 
 ## 适用场景
 
-- 我想让自托管 Nextcloud 网盘里的照片自动按人脸和物体分类
-- 给音乐库自动标注流派并用 audioplayer 播放
-- 对视频进行人体动作识别并自动打标
+- 自动给 Nextcloud 相册按人脸和物体分类打标
+- 给音乐库按流派自动归类并在 audioplayer 中浏览
+- 识别视频中的人物动作并按标签检索
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ Nextcloud 服务端应用，扫描用户媒体库并通过预训练模型自动�
 
 ```mermaid
 xychart-beta
-    title "nextcloud/recognize 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-10"]
-    y-axis "stars" 698 --> 702
-    line [699, 700, 701, 700, 701, 701]
+    title "nextcloud/recognize 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-11"]
+    y-axis "stars" 699 --> 702
+    line [700, 701, 700, 701, 701]
 ```
 
-2026-11-11 699 → 2026-12-10 701（+2）
+2026-11-12 700 → 2026-12-11 701（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `cc7e0ea0b527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `95f67d820e9b` · [字段定义](../../DATASET.md)*

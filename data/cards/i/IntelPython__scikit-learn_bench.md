@@ -45,12 +45,12 @@ IntelPython 维护的基准测试工具，对实现 Scikit-learn 类 API 及其�
 ```mermaid
 xychart-beta
     title "IntelPython/scikit-learn_bench 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-29", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-29", "2026-12-11"]
     y-axis "stars" 123 --> 126
     line [124, 125, 125]
 ```
 
-2026-11-11 124 → 2026-12-10 125（+1）
+2026-11-12 124 → 2026-12-11 125（+1）
 
 
 ---

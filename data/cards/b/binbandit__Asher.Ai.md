@@ -41,6 +41,18 @@ Asher 个人助理的语言处理 API 后端，目标是对齐 Google Home 类�
 > L14: Asher is modular allowing for the community to add their part to his ever increasing module base.
 > L26: Asher allows for any language that can either use sockets or send get requests to interact with him. We just need t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binbandit/Asher.Ai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-10 22 → 2026-12-11 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0dca2ba44732` · [字段定义](../../DATASET.md)*

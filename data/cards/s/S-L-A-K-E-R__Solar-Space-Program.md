@@ -40,6 +40,18 @@ Solar Space Program 是一款浏览器运行的太空飞行模拟与管理沙盒
 > L19: Solar Space Program is a spaceflight simulation and management sandbox where you design spacecraft, plan interplane
 > L64: Built around simplified orbital physics, with scientific data and imagery from NASA/JPL, ESA/Hubble, JAXA, USGS and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "S-L-A-K-E-R/Solar-Space-Program 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c35e4e8fb115` · [字段定义](../../DATASET.md)*

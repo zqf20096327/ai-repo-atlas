@@ -44,13 +44,13 @@ DoomSeek 将 Doom 引擎带入浏览器运行：用户加载自有 .wad 文件�
 
 ```mermaid
 xychart-beta
-    title "jimmytherat33/DoomSeek 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "jimmytherat33/DoomSeek 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 15
-    line [3, 14]
+    line [3, 14, 14]
 ```
 
-2026-12-09 3 → 2026-12-10 14（+11）
+2026-12-09 3 → 2026-12-11 14（+11）
 
 
 ---

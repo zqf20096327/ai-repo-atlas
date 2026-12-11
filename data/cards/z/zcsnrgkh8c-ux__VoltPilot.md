@@ -40,6 +40,18 @@
 > L17: VoltPilot is an open-source **Model Context Protocol (MCP) server** backed by OpenDSS (`dss-python`). It gives Clau
 > L115: - **Opt-in Packs:** `--cn` adds `estimate_bess_economics` (China provincial 10 kV TOU + QSTS-coupled opportunity c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zcsnrgkh8c-ux/VoltPilot 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e010a59e0597` · [字段定义](../../DATASET.md)*

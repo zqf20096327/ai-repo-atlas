@@ -40,6 +40,18 @@
 > L3: One ComfyUI node that makes long MiniMax H3 videos by rendering short parts, saving each, and joining them.
 > L12: - A recent ComfyUI with the MiniMax H3 nodes (`MiniMaxH3ReferenceToVideo`, `MiniMaxH3AddGuide`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "official-imvoiid/ComfyUI-H3-LongVideo 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `df62e4b7399b` · [字段定义](../../DATASET.md)*

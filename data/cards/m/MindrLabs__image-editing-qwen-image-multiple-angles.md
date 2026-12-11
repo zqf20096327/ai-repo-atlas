@@ -41,6 +41,18 @@
 > L42: The API is at http://localhost:8080/api and the Gradio UI at http://localhost:8081. It takes one source photo and a
 > L66: LoRA strength is set by the server environment variable `ANGLE_LORA_WEIGHT` (default 0.9; 0 turns the LoRA off). Wi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MindrLabs/image-editing-qwen-image-multiple-angles 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c9aa4949f868` · [字段定义](../../DATASET.md)*

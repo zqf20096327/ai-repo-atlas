@@ -41,6 +41,18 @@
 > L21: `popup-3d-paperbook` 是一套遵循 `SKILL.md` 规范的 **开箱即用 AI Agent Skill + 固定 3D 翻页引擎模板**。
 > L67: 兼容所有遵循 `SKILL.md` 规范的 AI Agent 与桌面智能体工作台，任选一种方式即可导入：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chiefcapitalhu/popup-3d-paperbook 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `b4fa0f4849cd` · [字段定义](../../DATASET.md)*

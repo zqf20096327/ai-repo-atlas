@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xiong-Zi-Long/langchain-langgraph-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-10"]
+    title "Xiong-Zi-Long/langchain-langgraph-tutorial 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 14
-    line [10, 12, 13]
+    line [10, 12, 13, 13]
 ```
 
-2026-11-27 10 → 2026-12-10 13（+3）
+2026-11-27 10 → 2026-12-11 13（+3）
 
 
 ---

@@ -40,6 +40,18 @@ SumUp 提供的官方集成包，包含 agent skills 和托管 MCP 服务器（m
 > L57: Both installs bundle SumUp skills and connect to `https://mcp.sumup.com/mcp` through OAuth. To verify the connectio
 > L93: Connect your Model Context Protocol (MCP) client to the hosted SumUp server at `https://mcp.sumup.com/mcp` and sign
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sumup/sumup-ai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b55843012836` · [字段定义](../../DATASET.md)*

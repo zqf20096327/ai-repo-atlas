@@ -2,9 +2,9 @@
 
 ⭐ 918 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
-**用 TOML 定义并在 CLI 运行单一用途 AI agent 的工具**
+**用 TOML 定义并从命令行运行单一职责 LLM agent 的 CLI 工具**
 
-以二进制形式运行由 TOML 文件定义的 LLM agent，每个 agent 有独立的系统提示、模型选择、技能文件、工作目录与持久记忆，可通过 LLM tool use 委派子 agent。不自带调度器，设计为与 cron、git hooks、管道等 Unix 工具组合使用；支持 stdin 输入、JSON 结构化输出、token 预算、MCP 外部工具接入。安装提供预编译二进制（Linux/macOS/Windows）、go install 与源码构建，需 Go 1.26.11+。
+Axe 是一个运行 LLM agent 的 Go 编写的 CLI 执行器：每个 agent 在 TOML 文件中声明系统提示、模型选择、技能文件、上下文、工作目录、持久记忆与子 agent 委托，通过终端、管道、git hooks、cron 或 CI 触发。定位为执行器而非调度器，可与 cron、git hooks、管道等 Unix 工具组合。支持 stdin 管道输入、JSON 结构化输出、token 预算、MCP 外部工具、重试与 dry-run。提供预编译二进制、go install、源码构建与 Docker 镜像（含 compose 与 Ollama sidecar）。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- TOML 声明式 agent 配置，可版本控制
-- 多 provider 支持：Anthropic、OpenAI、Ollama、OpenCode、AWS Bedrock
-- 子 agent 委派与持久记忆（带 LLM 辅助的 GC）
-- 支持 MCP 工具、stdin 管道与 token 预算
+- TOML 声明式定义 agent，含持久记忆与记忆 GC（`axe gc`）
+- 子 agent 委托（带深度限制与并行执行）与 stdin 管道输入
+- 多 provider：Anthropic、OpenAI、Ollama（本地模型）、OpenCode、AWS Bedrock
+- Docker 容器加固运行：非 root、只读根文件系统、SSRF 输出白名单
 
 ## 适用场景
 
-- 在 git hooks 或 cron 中触发代码审查/提交信息生成等单一任务 agent
-- 用管道把 git diff、日志文件直接喂给 agent 处理
-- 将多个小型 agent 组合成处理链
-- 在 Docker 隔离容器中运行 agent
+- 在 git hook 或 CI 中对 git diff 自动执行代码审查
+- 把日志或错误输出通过管道交给专职 agent 分析
+- 用 cron 定时触发带持久记忆的单用途 agent 任务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "jrswab/axe 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10"]
+    title "jrswab/axe 星数(近 8 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 909 --> 919
-    line [910, 911, 912, 913, 914, 915, 918]
+    line [910, 911, 912, 913, 914, 915, 918, 918]
 ```
 
-2026-11-11 910 → 2026-12-10 918（+8）
+2026-11-12 910 → 2026-12-11 918（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `087a43df9ee2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6033bc1d66e0` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L15: - **一个入口，多 Agent 协作**：Manager 负责理解意图、拆解任务并派发给受限业务 Agent。
 > L19: - **插件化装配**：所有能力都以 DSH 插件包形式组合，而非堆进单一聊天上下文。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LetheChen/AgentOps-DSH 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `ba1591ad3439` · [字段定义](../../DATASET.md)*

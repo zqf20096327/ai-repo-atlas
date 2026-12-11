@@ -45,13 +45,13 @@ TauricResearch/TradingAgents（MIT）的定制 fork，用 LangGraph 构建 8 个
 
 ```mermaid
 xychart-beta
-    title "andyluu98/midas-agent 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "andyluu98/midas-agent 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 19, 18]
+    line [16, 17, 19, 18, 18]
 ```
 
-2026-11-11 16 → 2026-12-10 18（+2）
+2026-11-12 16 → 2026-12-11 18（+2）
 
 
 ---

@@ -46,13 +46,13 @@ PandaDock 是一个分子对接套件，将柔性配体构象搜索（逐键采�
 
 ```mermaid
 xychart-beta
-    title "pritampanda15/PandaDock 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    title "pritampanda15/PandaDock 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 106 --> 108
+    line [107, 107]
 ```
 
-2026-11-11 106 → 2026-12-10 107（+1）
+2026-11-12 107 → 2026-12-11 107（+0）
 
 
 ---

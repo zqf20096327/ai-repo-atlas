@@ -42,6 +42,18 @@ TideLink（仓库 plumb-core）是一个面向嵌入式 Linux 的事件驱动 AI
 > L41: Skills can be authored in C, Lua, Python (MicroPython for constrained devices), or even pure shell — without any ru
 > L105: > No pip, no npm, no curl-based installation rituals. TideLink ships as a single static Arm64 binary + a YAML conf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rhythmvopyre/plumb-core 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 86 --> 88
+    line [87, 87]
+```
+
+2026-12-10 87 → 2026-12-11 87（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `4d57ebff0e49` · [字段定义](../../DATASET.md)*

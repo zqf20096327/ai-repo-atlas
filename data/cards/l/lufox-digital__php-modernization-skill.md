@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lufox-digital/php-modernization-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-10"]
+    title "lufox-digital/php-modernization-skill 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 70 --> 73
-    line [72, 71]
+    line [72, 71, 71]
 ```
 
-2026-12-05 72 → 2026-12-10 71（-1）
+2026-12-05 72 → 2026-12-11 71（-1）
 
 
 ---

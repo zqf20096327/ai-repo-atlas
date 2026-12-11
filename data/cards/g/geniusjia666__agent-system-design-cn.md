@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "geniusjia666/agent-system-design-cn 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
-    y-axis "stars" 36 --> 55
-    line [37, 53, 54, 54]
+    title "geniusjia666/agent-system-design-cn 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    y-axis "stars" 52 --> 55
+    line [53, 54, 54]
 ```
 
-2026-11-11 37 → 2026-12-10 54（+17）
+2026-11-12 53 → 2026-12-11 54（+1）
 
 
 ---

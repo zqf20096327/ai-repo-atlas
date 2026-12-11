@@ -41,6 +41,18 @@ hostside 在用户自管的 Linux 宿主机上为每个 agent 分配独立 Firec
 > L17: 1. **Control.** Your tooling calls the broker's HTTP API to create a sandbox,
 > L34: **Status: alpha.** It is self-hosted and runs on Linux with KVM only (x86-64).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "storkme/hostside 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1f25e888e5fe` · [字段定义](../../DATASET.md)*

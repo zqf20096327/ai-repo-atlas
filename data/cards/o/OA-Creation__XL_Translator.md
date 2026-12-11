@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OA-Creation/XL_Translator 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    title "OA-Creation/XL_Translator 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 40 --> 44
-    line [41, 43]
+    line [41, 43, 43]
 ```
 
-2026-12-07 41 → 2026-12-10 43（+2）
+2026-12-07 41 → 2026-12-11 43（+2）
 
 
 ---

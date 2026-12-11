@@ -2,9 +2,9 @@
 
 ⭐ 1,199 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
 
-**开发者用的 OpenAI API 官方命令行工具**
+**OpenAI 官方命令行工具：在终端调用 OpenAI REST API**
 
-OpenAI REST API 的官方 CLI，命令结构与 API 资源一一对应，覆盖 responses/chat、图像生成、文件上传下载、批处理、向量库、音频、admin 用量查询等操作。支持 Homebrew、预编译二进制、Linux 发行版包与 go install 四种安装途径。无需 API key 即可离线浏览命令帮助；凭据通过环境变量或 profile 管理。输出格式可选 json/jsonl/raw/yaml，支持 GJSON 字段提取与流式诊断调试，另提供供编码 agent 使用的 CLI skill 安装机制。
+面向需要在终端/脚本中调用 OpenAI REST API 的用户，命令按 API 资源组织，覆盖 responses、images、files、batches、vector stores、audio、admin 等。支持 Homebrew、预编译二进制（Linux/Windows/macOS）与 Go 安装，升级默认手动。提供离线命令探索（无需 API key）、多格式输出（json/jsonl/yaml/raw）、GJSON 字段提取、本地 token 计数、批处理任务提交与结果下载，并可安装 CLI skill 供编码 agent 使用。
 
 ## 筛选速览
 
@@ -21,38 +21,39 @@ OpenAI REST API 的官方 CLI，命令结构与 API 资源一一对应，覆盖 
 ## 能力要点
 
 - 命令按 API 资源组织，覆盖 responses/images/files/batches/vector stores/audio/admin
-- 四种安装途径：Homebrew、预编译二进制、Linux 发行版包、go install
-- 离线命令探索（openai explore）与本地 tokenize 计数，无需 API key
-- 提供 CLI skill 供 Codex/Claude Code/Cursor 等 agent 调用
+- 离线 explore 命令搜索与 --format json/jsonl/yaml/raw 输出及 GJSON 字段提取
+- 本地 tokenize 命令计数文本，无需 API 请求
+- 提供 CLI skill 供 Codex/Claude Code/Cursor 等 agent 安装使用
 
 ## 适用场景
 
-- 在终端/脚本中直接调用 OpenAI API 完成文本与图像生成
-- 提交批量请求并在完成后下载结果
-- 通过 admin 命令查询组织用量与项目管理
-- 为编码 agent 安装 skill 使其选择并解读 API 命令
+- 在 shell 脚本中调用 OpenAI API 并解析 JSON 结果
+- 提交批量请求文件并等待下载结果
+- 管理员预览和创建项目、查看组织用量
+- 让编码 agent 借助 CLI skill 调用 OpenAI API
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:开发者工具/API 客户端
 
 ## 证据(README 行号)
 
 > L3:  The official command-line tool for the OpenAI REST API.
-> L168: openai <resource> [subresource...] <command> [flags...]
+> L15: > Looking for the coding agent? Use Codex CLI.
+> L17: ## Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-cli 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1155 --> 1203
-    line [1159, 1163, 1164, 1166, 1168, 1169, 1170, 1177, 1179, 1182, 1183, 1184, 1186, 1188, 1190, 1191, 1193, 1195, 1194, 1198, 1199]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1160 --> 1202
+    line [1163, 1164, 1166, 1168, 1169, 1170, 1177, 1179, 1182, 1183, 1184, 1186, 1188, 1190, 1191, 1193, 1195, 1194, 1198, 1199, 1199]
 ```
 
-2026-11-11 1,159 → 2026-12-10 1,199（+40）
+2026-11-12 1,163 → 2026-12-11 1,199（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cd46dbef7852` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e6cdd4291eda` · [字段定义](../../DATASET.md)*

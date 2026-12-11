@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "waterpare833/Novel-Assistant 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 57 --> 60
-    line [59, 58, 58]
+    title "waterpare833/Novel-Assistant 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-11 59 → 2026-12-10 58（-1）
+2026-11-12 58 → 2026-12-11 58（+0）
 
 
 ---

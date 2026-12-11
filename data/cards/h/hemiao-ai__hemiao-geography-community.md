@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hemiao-ai/hemiao-geography-community 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    title "hemiao-ai/hemiao-geography-community 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-06 3 → 2026-12-10 4（+1）
+2026-12-06 3 → 2026-12-11 4（+1）
 
 
 ---

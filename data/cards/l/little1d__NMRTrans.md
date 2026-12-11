@@ -44,13 +44,13 @@ KDD 2026 论文官方代码：基于 Set Transformer（ISAB/PMA）将无序 NMR 
 
 ```mermaid
 xychart-beta
-    title "little1d/NMRTrans 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "little1d/NMRTrans 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-11 18 → 2026-12-10 19（+1）
+2026-11-12 18 → 2026-12-11 19（+1）
 
 
 ---

@@ -45,13 +45,13 @@ FleetQ 是一个基于 Laravel/Livewire 的开源自托管 Agent 编排平台，
 
 ```mermaid
 xychart-beta
-    title "escapeboy/agent-fleet-o 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-25", "2026-12-10"]
-    y-axis "stars" 79 --> 85
-    line [80, 81, 83, 84, 84]
+    title "escapeboy/agent-fleet-o 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-25", "2026-12-11"]
+    y-axis "stars" 80 --> 85
+    line [81, 83, 84, 84]
 ```
 
-2026-11-11 80 → 2026-12-10 84（+4）
+2026-11-12 81 → 2026-12-11 84（+3）
 
 
 ---

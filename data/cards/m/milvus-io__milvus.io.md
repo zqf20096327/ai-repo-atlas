@@ -45,12 +45,12 @@ milvus-io/milvus.io 是 Milvus 向量数据库官方网站的源码仓库，基�
 ```mermaid
 xychart-beta
     title "milvus-io/milvus.io 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-11 51 → 2026-12-10 51（+0）
+2026-11-12 51 → 2026-12-11 51（+0）
 
 
 ---

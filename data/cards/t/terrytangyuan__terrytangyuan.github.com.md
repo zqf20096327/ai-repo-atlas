@@ -44,12 +44,12 @@ Yuan Tang 的个人网站源码仓库，基于 Jekyll 4.3.4+ 的静态站点，�
 ```mermaid
 xychart-beta
     title "terrytangyuan/terrytangyuan.github.com 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-11 12 → 2026-12-10 12（+0）
+2026-11-12 12 → 2026-12-11 12（+0）
 
 
 ---

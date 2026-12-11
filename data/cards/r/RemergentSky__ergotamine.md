@@ -41,6 +41,18 @@ Remergent Sky 发布的开源权重编码模型（26.4B 总参数/3.4B 激活 Mo
 > L21: Distilled from **`Amazon-FMR/Ergo`** (`1.1T` total / `55B` active MoE) into Apache-2.0 **`thinkingmachines/Inkling-
 > L88: Published on Hugging Face at **`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RemergentSky/ergotamine 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `23ee9f06803c` · [字段定义](../../DATASET.md)*

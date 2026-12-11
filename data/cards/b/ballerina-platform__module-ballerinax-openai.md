@@ -45,12 +45,12 @@ Ballerina 语言的 OpenAI 连接器包（ballerinax/openai），封装 OpenAI A
 ```mermaid
 xychart-beta
     title "ballerina-platform/module-ballerinax-openai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-10"]
+    x-axis ["2026-11-26", "2026-12-11"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-10 13（+0）
+2026-11-26 13 → 2026-12-11 13（+0）
 
 
 ---

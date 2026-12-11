@@ -39,6 +39,18 @@
 > L8: Bayesian Optimisation with Gaussian Processes for molecular generative models.
 > L26: In the `examples` directory is an example script example.py that makes use of `paccmann_gp` for a combined optimisa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PaccMann/paccmann_gp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0ba9ce7a8149` · [字段定义](../../DATASET.md)*

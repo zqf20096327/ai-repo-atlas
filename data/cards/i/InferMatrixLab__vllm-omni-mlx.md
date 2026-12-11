@@ -45,13 +45,13 @@ vLLM-Omni 的 Apple Silicon 轻量版本：基于 MLX 引擎栈，以单进程�
 
 ```mermaid
 xychart-beta
-    title "InferMatrixLab/vllm-omni-mlx 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "InferMatrixLab/vllm-omni-mlx 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27]
+    line [27, 26, 27, 27]
 ```
 
-2026-11-11 27 → 2026-12-10 27（+0）
+2026-11-12 27 → 2026-12-11 27（+0）
 
 
 ---

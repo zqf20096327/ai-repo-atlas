@@ -45,13 +45,13 @@ Nook 是一个自托管的 Telegram 助手，运行于 Linux 服务器上，用�
 
 ```mermaid
 xychart-beta
-    title "Sppqq/nook 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "Sppqq/nook 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-11 3 → 2026-12-10 4（+1）
+2026-11-12 4 → 2026-12-11 4（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L19: `SKILL.md`（唯一必需文件）把"授权安全开发模式"写成明确协议，核心条款：
 > L31: ## 安装
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zephyr236/offsec-skill 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d07c4416227e` · [字段定义](../../DATASET.md)*

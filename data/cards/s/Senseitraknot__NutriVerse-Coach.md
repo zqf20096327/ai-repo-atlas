@@ -40,6 +40,18 @@ CogniPlate 是一款饮食管理应用，根据用户的作息时间、情绪打
 > L56: |AI Engine|Python, scikit‑learn, custom LSTM for meal‑sequence prediction|
 > L74: For the database schema, a `schema.sql` file is provided in `services/db/`. Apply it to your local Postgres instanc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Senseitraknot/NutriVerse-Coach 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 86 --> 88
+    line [87, 87]
+```
+
+2026-12-10 87 → 2026-12-11 87（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `bab253f1cb39` · [字段定义](../../DATASET.md)*

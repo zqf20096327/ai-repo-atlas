@@ -2,15 +2,15 @@
 
 ⭐ 1,689 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
 
-**面向机器人研究的 GPU 加速 MuJoCo 物理仿真器**
+**面向 NVIDIA GPU 的 MuJoCo 物理仿真加速版本**
 
-MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 Newton 项目下维护，面向机器人研究提供高吞吐仿真。支持刚体接触、软体、布料、符号距离场等物理系统；提供 GPU 批量渲染器，支持网格、纹理、高度场、高斯泼溅与多相机并行渲染，可选 Optix 硬件光线追踪。可作为 MuJoCo 的替代接入使用，但有特性差异：不支持 IMPLICITFAST 积分器、PGS 求解器、PLUGIN 执行器/传感器，可微性尚未提供。快速仿真需 NVIDIA GPU，CPU 仅用于开发调试。
+由 Google DeepMind 与 NVIDIA 维护的 Newton 项目组成部分，将 MuJoCo 物理仿真器移植到 NVIDIA GPU 上运行，面向机器人学研究提供高吞吐仿真。支持刚体接触、软体、布料、符号距离场等系统；包含 GPU 批量渲染器，支持网格、高度场、鱼眼相机、高斯泼溅等渲染能力，可选 OptiX 硬件光线追踪。CPU 仅用于开发调试；相对 MuJoCo 存在积分器、求解器、部分传感器等特性差异，可微性尚未提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 
 
 ## 能力要点
 
-- 面向 NVIDIA GPU 的高吞吐物理仿真，CPU 支持开发调试
-- GPU 批量渲染器支持多相机异构配置与可选 Optix 光线追踪
-- 与 MuJoCo API 基本兼容，可作 drop-in 替换，差异点明确列出
-- 提供 PyTorch（Playground/Isaac Lab/mjlab）与 JAX（MJX）生态集成路径
+- 可作 MuJoCo 的 drop-in 替代（存在少量特性差异）
+- GPU 批量渲染器支持每秒数百万帧的多世界相机渲染
+- 可选 OptiX 硬件光线追踪后端
+- 与 PyTorch（Playground/reaf-sim/Isaac Lab）及 JAX（MJX）生态集成
 
 ## 适用场景
 
-- 机器人研究中的大规模并行物理仿真
-- GPU 上并行渲染多个仿真世界的相机画面
-- 与 Isaac Lab 等框架配合做 GPU 加速 RL 训练
+- 机器人研究中的 GPU 并行物理仿真
+- 强化学习训练环境的加速仿真
+- 多世界并行相机渲染数据生成
 
 ## 场景标签
 
- · 领域:机器人/物理仿真
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: MJWarp is a GPU-accelerated version of the MuJoCo physics simulator, designed for NVIDIA hardware. MJWarp delivers h
+> L14: MuJoCo Warp requires an NVIDIA GPU for fast simulation but supports CPU for development and debugging.
 > L95: There are many ways to use MuJoCo Warp in your projects. In many cases, you can directly install and use MJWarp as 
 
 ## 星数曲线
@@ -45,13 +46,13 @@ MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 
 ```mermaid
 xychart-beta
     title "google-deepmind/mujoco_warp 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1619 --> 1695
-    line [1625, 1631, 1633, 1634, 1637, 1638, 1640, 1643, 1646, 1649, 1653, 1658, 1662, 1664, 1667, 1673, 1677, 1680, 1681, 1685, 1689]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1626 --> 1694
+    line [1631, 1633, 1634, 1637, 1638, 1640, 1643, 1646, 1649, 1653, 1658, 1662, 1664, 1667, 1673, 1677, 1680, 1681, 1685, 1689, 1689]
 ```
 
-2026-11-11 1,625 → 2026-12-10 1,689（+64）
+2026-11-12 1,631 → 2026-12-11 1,689（+58）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `30f8f7a531d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `ce51053bd574` · [字段定义](../../DATASET.md)*

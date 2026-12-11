@@ -40,6 +40,18 @@
 > L5: A Claude Code team dev kit that sets up the same development workflow in any repository and any business domain. It 
 > L26: |Setup|`/devkit:setup`|Lays down the shared rules skeleton `docs/rules/` (common, Git, environments, an empty gloss
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JQ-WCoding/devkit 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `769d365b6ec3` · [字段定义](../../DATASET.md)*

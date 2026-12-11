@@ -45,12 +45,12 @@ TMLR 2026 论文 FoD（State-Dependent Forward Diffusion）的官方 PyTorch 实
 ```mermaid
 xychart-beta
     title "Algolzw/FoD 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-11 32 → 2026-12-10 33（+1）
+2026-11-12 32 → 2026-12-11 33（+1）
 
 
 ---

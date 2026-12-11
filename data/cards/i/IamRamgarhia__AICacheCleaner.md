@@ -42,6 +42,18 @@
 > L40: AICacheCleaner scans every drive, classifies each cache by safety (🟢 100% Safe / 🟡 Review / 🔴 Protected), and lets 
 > L7: Platform: Windows
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IamRamgarhia/AICacheCleaner 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `f8320ac9da12` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kvncampos/nautobot-ai-ops 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "kvncampos/nautobot-ai-ops 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-11 11 → 2026-12-10 10（-1）
+2026-11-12 10 → 2026-12-11 10（+0）
 
 
 ---

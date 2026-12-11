@@ -44,13 +44,13 @@ HELIOS Base 是面向 RoboCup Soccer 2D Simulator（兼容 rcssserver-16）的�
 
 ```mermaid
 xychart-beta
-    title "helios-base/helios-base 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-12-10"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    title "helios-base/helios-base 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-18", "2026-11-27", "2026-12-11"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51, 51]
 ```
 
-2026-11-11 48 → 2026-12-10 51（+3）
+2026-11-12 49 → 2026-12-11 51（+2）
 
 
 ---

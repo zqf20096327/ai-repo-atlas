@@ -2,9 +2,9 @@
 
 ⭐ 1,316 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sgl-project/SpecForge) · [官网](https://docs.sglang.ai/SpecForge/) · 组织维护
 
-**为 SGLang 训练投机解码模型的开源框架**
+**训练投机解码模型的框架，可移植到 SGLang 推理加速**
 
-SGLang 团队推出的生态项目：通过统一命令行入口 specforge train 训练投机解码（speculative decoding）草稿模型，训练后可直接迁移到 SGLang 推理框架。支持 EAGLE3、P-EAGLE、DFlash、Domino 等 9 种方法，覆盖在线/离线、聚合/分离式训练拓扑（数据、张量、序列并行）。面向需要加速 LLM 推理的工程团队，配套提供 SpecBundle 生产级草稿模型集合，训练配置不支持的组合会在校验阶段被拒绝。
+SGLang 团队生态项目，用于训练投机解码（speculative decoding）草稿模型，训练产物无需额外移植即可在 SGLang 服务框架中使用。支持 EAGLE3、P-EAGLE、DFlash、DMTP、Domino、DSpark 等多种方法，统一 `specforge train --config` 入口，支持在线/离线、聚合/非聚合训练拓扑及数据、张量、序列并行。附带 SpecBundle 预训练草稿模型集合（Hugging Face 发布）与性能仪表盘。README 未给出依赖安装步骤，入口为配置驱动的训练命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SGLang 团队推出的生态项目：通过统一命令行入口 specforge train
 
 ## 能力要点
 
-- 9 种投机解码方法统一训练入口（EAGLE3/P-EAGLE/DFlash/DMTP/Domino 等）
-- 支持在线与离线、聚合与分离式训练，含数据/张量/序列并行拓扑
-- 训练产物直接兼容 SGLang，无需额外移植
-- SpecBundle 提供生产级草稿模型集合
+- 统一 typed 训练入口，配置文件指定方法/拓扑/在线归属
+- 支持 EAGLE3、DFlash、DMTP、Domino、DSpark 等多种草稿模型训练方法
+- 支持在线/离线 disaggregated 训练与数据/张量/序列并行拓扑
+- SpecBundle 提供预训练草稿模型集合与性能仪表盘
 
 ## 适用场景
 
-- 为 SGLang 服务训练加速推理的草稿模型
-- 以分离式拓扑在线训练草稿模型
-- 获取并部署社区发布的投机解码检查点
+- 为 SGLang 推理服务训练并部署 EAGLE3 草稿模型
+- 在多节点并行拓扑下进行非聚合投机解码模型训练
+- 直接下载 SpecBundle 草稿模型配合 SGLang 加速推理
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ SGLang 团队推出的生态项目：通过统一命令行入口 specforge train
 ## 证据(README 行号)
 
 > L13: SpecForge is an ecosystem project developed by the SGLang team. It is a framework for training speculative decoding
-> L17: - regularly maintained by the SpecForge team: the code is runnable out-of-the-box
-> L30: specforge train --config examples/configs/online/disaggregated/external/qwen3-8b-eagle3.yaml
+> L41: |Method|Description|Example config|Optimization|
+> L43: |**EAGLE3**|Feature-based autoregressive drafting|Online external / Offline colocated / Offline disaggregated|LK lo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sgl-project/SpecForge 星数(近 20 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    title "sgl-project/SpecForge 星数(近 21 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1278 --> 1319
-    line [1281, 1282, 1283, 1285, 1288, 1289, 1290, 1291, 1290, 1295, 1299, 1300, 1301, 1302, 1304, 1305, 1307, 1308, 1312, 1316]
+    line [1281, 1282, 1283, 1285, 1288, 1289, 1290, 1291, 1290, 1295, 1299, 1300, 1301, 1302, 1304, 1305, 1307, 1308, 1312, 1316, 1316]
 ```
 
-2026-11-11 1,281 → 2026-12-10 1,316（+35）
+2026-11-12 1,281 → 2026-12-11 1,316（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `65254cf582e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `66fad736e29d` · [字段定义](../../DATASET.md)*

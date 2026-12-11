@@ -45,13 +45,13 @@ Android 应用，用于在设备上本地运行开源权重语言模型：内置
 
 ```mermaid
 xychart-beta
-    title "ExperimentalMachines/openweights 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-10"]
+    title "ExperimentalMachines/openweights 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-04 10 → 2026-12-10 12（+2）
+2026-12-04 10 → 2026-12-11 12（+2）
 
 
 ---

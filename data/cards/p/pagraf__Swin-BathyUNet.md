@@ -45,12 +45,12 @@ ISPRS Journal 2025 论文的官方代码：Swin-BathyUNet 将 U-Net 与 Swin Tra
 ```mermaid
 xychart-beta
     title "pagraf/Swin-BathyUNet 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-11 21 → 2026-12-10 21（+0）
+2026-11-12 21 → 2026-12-11 21（+0）
 
 
 ---

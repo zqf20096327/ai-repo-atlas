@@ -44,12 +44,12 @@ JavaScript/Canvas 编写的浏览器射击游戏与神经进化实验：每个�
 ```mermaid
 xychart-beta
     title "victorqribeiro/aimAndShoot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 234 --> 236
     line [235, 235]
 ```
 
-2026-11-11 235 → 2026-12-10 235（+0）
+2026-11-12 235 → 2026-12-11 235（+0）
 
 
 ---

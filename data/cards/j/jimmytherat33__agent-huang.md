@@ -40,6 +40,18 @@
 > L5: Agent Huang brings AI intelligence into the Chrome browser — a powerful AI agent that lives in your sidebar and can 
 > L18: You're not locked to NVIDIA. Agent Huang speaks the OpenAI-compatible API, so you can point it at Claude, OpenAI, G
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jimmytherat33/agent-huang 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-10 14 → 2026-12-11 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `cdeab5732909` · [字段定义](../../DATASET.md)*

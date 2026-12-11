@@ -45,12 +45,12 @@ TypeScript 库，为 12 家 LLM 提供商（Anthropic、Azure AI、Cerebras、De
 ```mermaid
 xychart-beta
     title "nbonamy/multi-llm-ts 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-11 85 → 2026-12-10 85（+0）
+2026-11-12 85 → 2026-12-11 85（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L16: A knowledge base stores facts. OpenAristotle also **reasons** over them with a logic engine (SWI-Prolog), so it ans
 > L55: - **For agents too.** Through the MCP server, an AI assistant can look things up and reason over facts it can cite.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SergiuDeveloper/OpenAristotle 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8a74e32c94a9` · [字段定义](../../DATASET.md)*

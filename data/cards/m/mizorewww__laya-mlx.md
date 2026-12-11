@@ -1,10 +1,10 @@
 # mizorewww/laya-mlx
 
-⭐ 7,151 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护
+⭐ 7,151 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护 · 中文 README
 
-**给 Apple Silicon 用户的本地类型化决策推理运行时，输出校准概率**
+**在 Apple Silicon 上本地运行 Laya 类型化决策模型**
 
-Laya 类型化决策模型的 MLX 原生移植与运行包：通过一次双向前向传播回答受约束问题（选项挑选、量规打分、真伪判断），返回带校准概率与置信度字段的结果，不生成 token、无需解析 JSON，不依赖 PyTorch/Transformers/云 API。提供 choice/score/noul 三种问题类型、语言路由、批量预测、置信度门控、大选项集短名单与锦标赛模式，附 CLI、HTTP 服务、MCP 服务及框架集成 extras。要求 Apple Silicon、macOS 14+、Python 3.11+；为独立移植，CUDA/ONNX/训练不在范围内。
+将 Convai Innovations 的 Laya 权重移植到 MLX 的独立运行时：通过一次双向前向传播，对受限问题（选项选择、量表评分、真伪判定）输出带校准概率的答案，不生成文本 token、无需 PyTorch/Transformers 或云端 API。提供语言路由、批量预测、置信度门控、大选项集（嵌入预筛/锦标赛）等能力，并附 CLI、HTTP 服务、MCP 服务器与 LangChain 等框架集成（extras 安装）。要求 Apple Silicon、macOS 14+ 与 Python 3.11+；不覆盖训练与微调。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Laya 类型化决策模型的 MLX 原生移植与运行包：通过一次双向�
 
 ## 能力要点
 
-- choice/score/noul 三类约束问题，单次前向返回校准概率
-- M3 Max FP16 下短问题 13.4 ms 中位延迟，多语 checkpoint 7.4 ms
-- 语言路由自动选 checkpoint，最多驻留两个
-- CLI、HTTP、MCP 服务与 LangChain/LlamaIndex/CrewAI/Agno 集成（extras）
+- 单次前向传播输出校准概率，无 token 生成、无 JSON 解析
+- 三个预转换 MLX 检查点（英文/多语言/typed-decisions），含校验与校验和
+- CLI、HTTP 服务、MCP 服务器及 LangChain/LlamaIndex/CrewAI/Agno 集成
+- 提供 Snake 演示与基准数据（M3 Max 上短决策约 7–13 ms）
 
 ## 适用场景
 
-- 本地低延迟地为 agent 流程做选项决策与打分
-- 对游戏或控制循环做高频真伪/选项判断
-- 离线环境下对文本命题输出带置信度的概率判断
+- 在 Mac 本地对候选选项做快速打分或真伪判定
+- 为自动化流程（如游戏决策）提供低延迟本地判断
+- 集成到 LangChain 等 agent 流程中作为结构化决策组件
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Laya 类型化决策模型的 MLX 原生移植与运行包：通过一次双向�
 ## 证据(README 行号)
 
 > L7: Laya answers constrained questions (pick an option, score against a rubric, judge true or
-> L13: **13.4 ms** median for a short English decision, **7.4 ms** with the multilingual checkpoint (M3 Max, FP16).
+> L10: Laya weights in MLX,
 > L19: Requires Apple Silicon, macOS 14+ and Python 3.11+.
 
 ## 星数曲线
@@ -46,13 +46,13 @@ Laya 类型化决策模型的 MLX 原生移植与运行包：通过一次双向�
 ```mermaid
 xychart-beta
     title "mizorewww/laya-mlx 星数(近 24 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 7087 --> 7156
-    line [7092, 7093, 7102, 7101, 7103, 7108, 7110, 7111, 7113, 7115, 7117, 7120, 7126, 7130, 7133, 7136, 7138, 7139, 7140, 7143, 7142, 7145, 7146, 7151]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 7088 --> 7156
+    line [7093, 7102, 7101, 7103, 7108, 7110, 7111, 7113, 7115, 7117, 7120, 7126, 7130, 7133, 7136, 7138, 7139, 7140, 7143, 7142, 7145, 7146, 7151, 7151]
 ```
 
-2026-11-11 7,092 → 2026-12-10 7,151（+59）
+2026-11-12 7,093 → 2026-12-11 7,151（+58）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b90261f1d44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0eb6b9fad2c2` · [字段定义](../../DATASET.md)*

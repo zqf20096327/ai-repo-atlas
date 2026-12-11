@@ -44,13 +44,13 @@ Santander AI Lab 开源的 Python 工具，生成大规模合成金融交易图�
 
 ```mermaid
 xychart-beta
-    title "SantanderAI/gen-fraud-graph 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-12-10"]
+    title "SantanderAI/gen-fraud-graph 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-12-10", "2026-12-11"]
     y-axis "stars" 294 --> 298
-    line [295, 296, 297]
+    line [295, 296, 297, 297]
 ```
 
-2026-11-11 295 → 2026-12-10 297（+2）
+2026-11-12 295 → 2026-12-11 297（+2）
 
 
 ---

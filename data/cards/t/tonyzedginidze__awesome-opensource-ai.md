@@ -1,10 +1,10 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,113 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
+⭐ 5,113 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
-**开源 AI 项目精选清单：帮助开发者查找模型、库与基础设施**
+**开源 AI 项目精选清单：帮助 AI 开发者查找模型、库与工具**
 
-一份持续更新的开源 AI 项目目录，按深度学习框架、高性能计算库、Rust/Julia ML 框架、NLP 与 Transformers、数据处理等类别组织条目。每条附一句话功能描述与许可证信息，收录 PyTorch、JAX、Transformers、Pandas 等项目，并声称软件条目需满足许可证、公开可得性、采用度与可用性方面的收录标准。README 本身不提供安装步骤或教程，定位为供读者检索与发现资源的索引。
+面向使用 AI 进行构建的开发者的开源项目策展清单，按深度学习框架、高性能计算库、Rust/Julia ML 框架、NLP 与 Transformers、数据处理等类别组织条目，并标注许可证信息。软件条目需满足许可、公开可得性、采用度与可用性方面的收录要求。README 自述每日更新，条目以一句话描述加 GitHub 链接形式呈现，本清单自身不提供可安装的软件。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按框架、计算库、NLP、数据处理等类别组织的策展清单
-- 条目附许可证信息（Apache-2.0/MIT/AGPL 等）
-- 声明收录需满足许可证、公开性、采用度与可用性标准
-- 覆盖 Python、Rust、Julia 多语言 ML 生态
+- 按 Core Frameworks、Compute Libraries、NLP、Data Processing 等类别组织的条目结构
+- 条目覆盖 PyTorch、JAX、Hugging Face Transformers、Pandas 等开源项目并附一句话说明
+- 声明收录标准涵盖许可证、公开可得性、采用度与可用性
 
 ## 适用场景
 
-- 为项目选型查找开源深度学习框架或库
-- 了解某类工具（如图神经网络、GPU 数据处理）的开源选项
-- 寻找带明确许可证的开源 ML 基础设施项目
+- 为 AI 项目选型时查找相应类别的开源模型、库或工具
+- 了解某一类别（如 Rust ML 框架、GPU 数据处理库）的开源选项
+- 查找带许可证标注的开源 AI 项目列表
 
 ## 场景标签
 
@@ -38,20 +37,20 @@
 ## 证据(README 行号)
 
 > L19: Awesome Open Source AI is a curated list of open-source projects for people building with AI.
-> L27: ## 1. Core Frameworks & Libraries
+> L25: Good entries should have a clear reason to exist. They should help people build, study, run, evaluate, or understan
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tonyzedginidze/awesome-opensource-ai 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "tonyzedginidze/awesome-opensource-ai 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 5094 --> 5114
-    line [5095, 5100, 5104, 5107, 5113]
+    line [5095, 5100, 5104, 5107, 5113, 5113]
 ```
 
-2026-12-05 5,095 → 2026-12-10 5,113（+18）
+2026-12-05 5,095 → 2026-12-11 5,113（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `035589eacd23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `0eaed2f3d103` · [字段定义](../../DATASET.md)*

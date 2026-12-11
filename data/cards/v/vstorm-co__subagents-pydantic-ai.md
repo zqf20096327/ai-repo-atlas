@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vstorm-co/subagents-pydantic-ai 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-23", "2026-12-10"]
+    title "vstorm-co/subagents-pydantic-ai 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-23", "2026-12-10", "2026-12-11"]
     y-axis "stars" 61 --> 65
-    line [62, 63, 64]
+    line [62, 63, 64, 64]
 ```
 
-2026-11-11 62 → 2026-12-10 64（+2）
+2026-11-12 62 → 2026-12-11 64（+2）
 
 
 ---

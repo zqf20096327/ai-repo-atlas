@@ -41,6 +41,18 @@ ollamar 是连接 R 与 Ollama 的 R 语言库，通过 Ollama REST API（httr2 
 > L27: information. This library uses the [Ollama REST API (see documentation
 > L84: `ollamar` uses the `httr2` library
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hauselin/ollama-r 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 129 --> 131
+    line [130, 130]
+```
+
+2026-12-10 130 → 2026-12-11 130（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `88ab4d69b0a1` · [字段定义](../../DATASET.md)*

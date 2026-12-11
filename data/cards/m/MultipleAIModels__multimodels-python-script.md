@@ -40,6 +40,18 @@ ablitmodels 平台的 Python 示例集合：通过 OpenAI 兼容接口以一个 
 > L15: ablitmodels is OpenAI-compatible, so you reuse the `openai` package and change
 > L149: AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MultipleAIModels/multimodels-python-script 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ec69aebbf9a4` · [字段定义](../../DATASET.md)*

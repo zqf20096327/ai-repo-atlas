@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mgorshkov/tinycoder-inference 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "mgorshkov/tinycoder-inference 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 60 --> 65
-    line [61, 62, 64]
+    line [61, 62, 64, 64]
 ```
 
-2026-12-07 61 → 2026-12-10 64（+3）
+2026-12-07 61 → 2026-12-11 64（+3）
 
 
 ---

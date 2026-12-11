@@ -41,6 +41,18 @@ CloudGPU 以本地 stdio 与远程 Streamable HTTP 两种方式提供 MCP 服务
 > L5: CloudGPU is a GPU rental MCP server and CLI. In a local MCP client, use `list_regional_offers` to compare GPUs and `
 > L11: It is a local (stdio) MCP server. It works with any MCP client that can start one: Codex, Claude Code, Cursor, Clin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cloudgpu-app/cloudgpu-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `eba24776c97c` · [字段定义](../../DATASET.md)*

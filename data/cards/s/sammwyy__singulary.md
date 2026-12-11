@@ -44,13 +44,13 @@ MIT 许可的开源自托管平台，定位为 v0/Lovable/Bolt/Replit Agent 类�
 
 ```mermaid
 xychart-beta
-    title "sammwyy/singulary 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    title "sammwyy/singulary 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 73 --> 77
-    line [74, 75, 76]
+    line [74, 75, 76, 76]
 ```
 
-2026-11-11 74 → 2026-12-10 76（+2）
+2026-11-12 74 → 2026-12-11 76（+2）
 
 
 ---

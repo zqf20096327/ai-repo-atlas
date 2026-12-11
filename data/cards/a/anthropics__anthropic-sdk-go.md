@@ -2,9 +2,9 @@
 
 ⭐ 1,266 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
 
-**供 Go 应用接入 Claude API 的官方 SDK**
+**供 Go 开发者接入 Claude API 的官方 SDK**
 
-Anthropic 官方 Go SDK，提供从 Go 应用调用 Claude API 的途径。通过 go get 安装依赖，import 路径为 github.com/anthropics/anthropic-sdk-go/v2，README 给出最小调用示例，要求 Go 1.25 及以上版本，完整文档位于 platform.claude.com。许可证为 Apache 2.0，此前以 MIT 发布的旧版本仍保留 MIT 许可，合并于切换前的第三方贡献同样适用 MIT。
+Anthropic 官方提供的 Go 语言 SDK，通过导入 github.com/anthropics/anthropic-sdk-go/v2 模块在 Go 应用中访问 Claude API。README 提供 go get 依赖安装命令、入门示例代码，要求 Go 1.25 及以上版本，完整文档托管于 platform.claude.com。许可为 Apache 2.0，更早发布的版本保留 MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,14 @@ Anthropic 官方 Go SDK，提供从 Go 应用调用 Claude API 的途径。通�
 
 ## 能力要点
 
-- 官方提供的 Claude API Go 语言 SDK
-- go get 安装，v2 模块路径
+- 官方 Go SDK，模块路径 anthropic-sdk-go/v2
+- go get 安装并附入门示例代码
 - 要求 Go 1.25+，文档在 platform.claude.com
-- Apache 2.0 许可，旧版本保留 MIT
 
 ## 适用场景
 
-- 在 Go 后端服务中调用 Claude 模型 API
-- 为 Go 工具链集成大模型能力
+- 在 Go 后端服务中调用 Claude API
+- 为 Go 应用添加模型接入层
 
 ## 场景标签
 
@@ -37,20 +36,20 @@ Anthropic 官方 Go SDK，提供从 Go 应用调用 Claude API 的途径。通�
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Go provides access to the Claude API from Go applications.
-> L11: ## Installation
+> L22: go get -u 'github.com/anthropics/anthropic-sdk-go/v2@v2.20.0'
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-go 星数(近 16 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 1242 --> 1268
-    line [1244, 1246, 1245, 1247, 1246, 1247, 1252, 1253, 1252, 1253, 1254, 1258, 1259, 1263, 1264, 1266]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1243 --> 1268
+    line [1246, 1245, 1247, 1246, 1247, 1252, 1253, 1252, 1253, 1254, 1258, 1259, 1263, 1264, 1266, 1266]
 ```
 
-2026-11-11 1,244 → 2026-12-10 1,266（+22）
+2026-11-12 1,246 → 2026-12-11 1,266（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0659875bcc85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ff4e79ce1256` · [字段定义](../../DATASET.md)*

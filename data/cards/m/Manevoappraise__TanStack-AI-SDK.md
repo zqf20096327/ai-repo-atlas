@@ -41,6 +41,18 @@
 > L9: TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling ag
 > L84: ## Providers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manevoappraise/TanStack-AI-SDK 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-10 116 → 2026-12-11 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9e2f4bb88fe3` · [字段定义](../../DATASET.md)*

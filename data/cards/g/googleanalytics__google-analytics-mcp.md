@@ -42,6 +42,18 @@ Google 官方提供的 MCP 服务器：通过 Google Analytics Admin API 与 Dat
 > L25: to provide several
 > L189: To host `analytics-mcp` as a shared multi-tenant HTTP service (where each end
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "googleanalytics/google-analytics-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3949 --> 3951
+    line [3950, 3950]
+```
+
+2026-12-10 3,950 → 2026-12-11 3,950（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `192dee5a5942` · [字段定义](../../DATASET.md)*

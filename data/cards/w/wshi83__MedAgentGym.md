@@ -44,13 +44,13 @@ ICLR 论文官方仓库，提供首个公开的 LLM agent 训练环境 MedAgentG
 
 ```mermaid
 xychart-beta
-    title "wshi83/MedAgentGym 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "wshi83/MedAgentGym 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 138 --> 141
-    line [139, 140]
+    line [139, 140, 140]
 ```
 
-2026-11-11 139 → 2026-12-10 140（+1）
+2026-11-12 139 → 2026-12-11 140（+1）
 
 
 ---

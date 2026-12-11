@@ -42,6 +42,18 @@
 > L114: |**OpenAI / Anthropic / Vision / MCP 网关**|在设置页开启 `openaiGatewayEnabled` 或独立跑 `npm run gateway` / `npm run mcp`；支持 
 > L121: - **Cherry Studio / Cursor / Cline / Toonflow（OpenAI 协议）**：Base URL `http://127.0.0.1:8793/v1`，Key 填任意非空值（如 `local
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shuanglongdujian/dsh-doubao-signin 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `722f34bc144b` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ GoBuildWP（前身为 WPPilot）是一个自托管的 WordPress 插件，将站�
 
 ```mermaid
 xychart-beta
-    title "gobuildwp/wordpress-mcp-ai-gobuildwp 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-22", "2026-12-10"]
+    title "gobuildwp/wordpress-mcp-ai-gobuildwp 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-10", "2026-12-11"]
     y-axis "stars" 63 --> 68
-    line [64, 65, 66, 67]
+    line [64, 65, 66, 67, 67]
 ```
 
-2026-11-11 64 → 2026-12-10 67（+3）
+2026-11-12 64 → 2026-12-11 67（+3）
 
 
 ---

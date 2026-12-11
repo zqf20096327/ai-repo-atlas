@@ -40,6 +40,18 @@
 > L25: **Finance Last Exam (FLE)** evaluates whether frontier AI agents can produce decision-grade financial deliverables 
 > L68: We release **5 open-source scenarios × 2 paired prompt tracks (`short` / `long`) = 10 standalone Harbor (`schema_ve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MiniMax-AI/Finance-Last-Exam 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-10 15 → 2026-12-11 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2810fb2ad5b7` · [字段定义](../../DATASET.md)*

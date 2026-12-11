@@ -43,13 +43,13 @@ qoin-shor 是一个自称“去中心化抗量子 AI 超算网络”的区块链
 
 ```mermaid
 xychart-beta
-    title "post-quantumqoin/qoin-shor 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "post-quantumqoin/qoin-shor 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-11 16 → 2026-12-10 17（+1）
+2026-11-12 16 → 2026-12-11 17（+1）
 
 
 ---

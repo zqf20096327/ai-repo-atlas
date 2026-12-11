@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adamandama/Strata-Model-Importer 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-07", "2026-12-10"]
+    title "adamandama/Strata-Model-Importer 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-11 4 → 2026-12-10 7（+3）
+2026-11-12 4 → 2026-12-11 7（+3）
 
 
 ---

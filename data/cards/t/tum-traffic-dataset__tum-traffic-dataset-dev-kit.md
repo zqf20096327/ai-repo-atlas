@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tum-traffic-dataset/tum-traffic-dataset-dev-kit 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    title "tum-traffic-dataset/tum-traffic-dataset-dev-kit 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
 ```
 
-2026-11-11 103 → 2026-12-10 104（+1）
+2026-11-12 104 → 2026-12-11 104（+0）
 
 
 ---

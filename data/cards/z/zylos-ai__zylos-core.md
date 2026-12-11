@@ -1,10 +1,10 @@
 # zylos-ai/zylos-core
 
-⭐ 1,171 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护 · 中文 README
+⭐ 1,171 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护
 
-**在自有服务器上全天候运行 AI agent 的基础设施**
+**让 AI Agent 在自有服务器上长期运行的托管基础设施**
 
-在用户自己的 Linux 服务器或 Mac 上以 tmux/PM2 后台服务方式运行 Claude Code、Codex 或 Antigravity，并补充聊天窗口所缺的能力：以可读写的 Markdown 文件形式保存持久记忆、支持定时任务与多会话并行、上下文将满时保存笔记并续接新会话、故障后自动重启恢复。通过 Dashboard 及 Telegram、Slack、微信等渠道交互，agent 可自行编写新技能与接入新服务。提供脚本一键安装、npm 手动安装与 Docker 部署。
+在用户自己的 Linux 服务器或 Mac 上以 tmux/PM2 托管 Claude Code、Codex 或 Antigravity 运行时，围绕会话补充聊天窗口缺失的能力：Markdown 文件形式的持久记忆、定时任务调度、多会话并行、上下文满前保存笔记并续接新会话、故障自恢复，并通过 Telegram、Lark、WeChat、Slack、浏览器 Dashboard 等渠道接入。依赖用户已有的 Claude/ChatGPT 订阅或 API key，MIT 协议开源，提供 curl 安装脚本、npm 与 Docker 部署方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Markdown 文件形式的持久记忆，用户可读可编辑
-- 多会话模式：DM、群组、论坛话题并行推进，共享同一记忆
-- 支持 Claude Code / Codex / Antigravity 三种运行时一键切换
-- 定时任务调度、活动监控与自动重启恢复
+- 单 Agent 多会话并行，共享同一份本地 Markdown 记忆
+- 定时任务与提醒在无人对话时按计划执行
+- 支持在 Claude Code / Codex / Antigravity 三种运行时间切换并保留记忆与技能
+- 上下文耗尽前保存工作笔记并在新会话续接任务
 
 ## 适用场景
 
-- 在自有服务器上 7×24 运行个人/团队 AI agent
-- 让 agent 执行定时提醒与每日简报等无人值守任务
-- 通过 Telegram、Slack、微信等已有聊天工具与 agent 协作
+- 在自有服务器上部署一个可全天候运行的 AI Agent
+- 让 Agent 通过 Telegram/Slack/微信等渠道与团队协作
+- 为 Agent 安排定时日报、提醒与周期性检查
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L17: **Zylos** (/ˈzaɪ.lɒs/) gives your AI a life. It runs Claude Code, Codex or Antigravity on your own Linux server or 
-> L43: The script installs what is missing (git, tmux, Node.js, the zylos CLI) and runs `zylos init`, which signs in your 
-> L64: `zylos init` is idempotent and supports both interactive and non-interactive modes. It will:
+> L65: 1. Install missing tools (tmux, git, PM2, Claude Code or Codex; the Antigravity CLI when you choose `agy`)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zylos-ai/zylos-core 星数(近 8 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10"]
+    title "zylos-ai/zylos-core 星数(近 9 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1160 --> 1172
-    line [1161, 1162, 1164, 1166, 1167, 1169, 1170, 1171]
+    line [1161, 1162, 1164, 1166, 1167, 1169, 1170, 1171, 1171]
 ```
 
-2026-11-11 1,161 → 2026-12-10 1,171（+10）
+2026-11-12 1,161 → 2026-12-11 1,171（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a34ce49e9a42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5583670f2c06` · [字段定义](../../DATASET.md)*

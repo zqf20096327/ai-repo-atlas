@@ -42,6 +42,18 @@
 > L16: A theme development & export toolkit for ColaMD — the Agent-native Markdown editor. Extract visual formatting from 
 > L35: Or install it as a DSH plugin so agents can generate, validate and export themes in place:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byteuser1977/ColaMD-themes 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-10 51 → 2026-12-11 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `5df963ae5556` · [字段定义](../../DATASET.md)*

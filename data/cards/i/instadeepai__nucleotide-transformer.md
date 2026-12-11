@@ -45,13 +45,13 @@ InstaDeep 维护的基因组语言模型仓库，收录 Nucleotide Transformer �
 
 ```mermaid
 xychart-beta
-    title "instadeepai/nucleotide-transformer 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-10"]
+    title "instadeepai/nucleotide-transformer 星数(近 6 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 941 --> 949
-    line [942, 943, 945, 947, 948]
+    line [942, 943, 945, 947, 948, 948]
 ```
 
-2026-11-11 942 → 2026-12-10 948（+6）
+2026-11-12 942 → 2026-12-11 948（+6）
 
 
 ---

@@ -45,13 +45,13 @@ kaiLLM 是一个面向 NVIDIA GPU 的实验性推理引擎，运行 GGUF 与 kai
 
 ```mermaid
 xychart-beta
-    title "the-kaitchup/kaiLLM 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10"]
+    title "the-kaitchup/kaiLLM 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 22 --> 28
-    line [23, 24, 27]
+    line [23, 24, 27, 27]
 ```
 
-2026-12-05 23 → 2026-12-10 27（+4）
+2026-12-05 23 → 2026-12-11 27（+4）
 
 
 ---

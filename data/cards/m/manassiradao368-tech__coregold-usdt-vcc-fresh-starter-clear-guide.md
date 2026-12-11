@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 77
-    line [8, 38, 55, 63, 70, 71]
+    line [8, 38, 55, 63, 70, 71, 71]
 ```
 
-2026-12-02 8 → 2026-12-10 71（+63）
+2026-12-02 8 → 2026-12-11 71（+63）
 
 
 ---

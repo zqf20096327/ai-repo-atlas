@@ -45,12 +45,12 @@ WACV 2025 论文 "Enhancing Novel Object Detection via Cooperative Foundational 
 ```mermaid
 xychart-beta
     title "rohit901/cooperative-foundational-models 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-11 84 → 2026-12-10 84（+0）
+2026-11-12 84 → 2026-12-11 84（+0）
 
 
 ---

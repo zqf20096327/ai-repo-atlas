@@ -40,6 +40,18 @@ memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 
 > L16:  memhole saves every chat by itself, on your machine, and lets every agent search all of it.
 > L66:  it in Codex, ask in Claude Code. Any other agent that speaks MCP can search it too. Agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nanafy/memhole 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f12d279347f2` · [字段定义](../../DATASET.md)*

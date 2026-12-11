@@ -2,9 +2,9 @@
 
 ⭐ 19,432 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/browser-use/browser-harness) · [官网](https://browser-harness.com) · 组织维护
 
-**让编码 Agent 接管你已登录的真实 Chrome 浏览器**
+**让编码 Agent 以你的登录态操控真实 Chrome 浏览器**
 
-Browser Harness 通过 Chrome DevTools Protocol（CDP）让 Claude Code、Codex 或 Cursor 等编码 Agent 操作用户本人已登录的 Chrome：打开页面、点击、输入、读取和下载文件。安装方式为向编码 Agent 粘贴一段 setup prompt，Agent 自动完成连接配置；工作过程中 Agent 在本地 workspace 编写可复用 helper，SKILL.md 提供浏览器工作流说明。现作为 Browser Use 的引擎，提供 `browser-use --cli-mcp` 的 MCP 服务器供任意 MCP 客户端使用；也提供 Browser Use Cloud 用于多浏览器并行场景。
+Browser Harness 通过 Chrome DevTools Protocol (CDP) 将 Claude Code、Codex、Cursor 等 Agent 连接到用户本机已登录的 Chrome，支持打开页面、点击、输入、读取和下载。安装方式为向 Agent 粘贴一段 setup prompt，Agent 据此完成 remote debugging 配置；Agent 在本地工作区按需编写可复用 helper，src 目录保持受保护。现已作为引擎并入 Browser Use CLI（uv tool install browser-use），并提供 MCP server（browser-use --cli-mcp / browser-harness-mcp）供任意 MCP 客户端驱动浏览器。README 含与其他浏览器工具的同条件评测对比。
 
 ## 筛选速览
 
@@ -27,39 +27,38 @@ Browser Harness 通过 Chrome DevTools Protocol（CDP）让 Claude Code、Codex 
 
 ## 能力要点
 
-- 通过 CDP 驱动用户已登录的真实 Chrome，保留登录态
-- 粘贴 setup prompt 即可由编码 Agent 自动完成配置
-- Agent 运行时自动编写可复用 helper，源码目录受保护
-- 提供 MCP 服务器（browser-use --cli-mcp）供任意 MCP 客户端接入
+- 通过 CDP 驱动用户真实 Chrome，保留登录态
+- Agent 在本地工作区自动编写可复用 helper
+- 提供 MCP server，支持任意 MCP 客户端接入
+- 提供 SKILL.md 教学浏览器工作流
 
 ## 适用场景
 
-- 让编码 Agent 以我的登录身份操作网页（如下载我账号下的视频）
-- 在 Cursor 中通过 MCP 配置接入浏览器控制
-- 需要多浏览器并行、代理与验证码处理时使用配套云服务
+- 让编码 Agent 用我的登录账号抓取、下载网页内容
+- 为任意 MCP 客户端接入本机浏览器能力
+- 个人已登录网站的自动化浏览操作
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L4: > **Browser Harness is now the engine inside Browser Use.** Use the `browser-use` CLI: same helpers and daemon, plus
-> L18: Browser Harness lets Claude Code, Codex or Cursor use your real Chrome browser: open pages, click, type, read and d
-> L105: `browser-use --cli-mcp` exposes the browser control helpers as MCP tools over
+> L20: Browser Harness lets Claude Code, Codex or Cursor use your real Chrome browser: open pages, click, type, read and d
+> L107: `browser-use --cli-mcp` exposes the browser control helpers as MCP tools over
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "browser-use/browser-harness 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 18990 --> 19472
-    line [19030, 19049, 19067, 19081, 19091, 19099, 19128, 19149, 19160, 19169, 19185, 19195, 19216, 19244, 19262, 19275, 19278, 19301, 19312, 19341, 19364, 19383, 19390, 19398, 19413, 19432]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 19011 --> 19470
+    line [19049, 19067, 19081, 19091, 19099, 19128, 19149, 19160, 19169, 19185, 19195, 19216, 19244, 19262, 19275, 19278, 19301, 19312, 19341, 19364, 19383, 19390, 19398, 19413, 19432, 19432]
 ```
 
-2026-11-11 19,030 → 2026-12-10 19,432（+402）
+2026-11-12 19,049 → 2026-12-11 19,432（+383）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `ab0f9bfe895e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `33d8c6440b7f` · [字段定义](../../DATASET.md)*

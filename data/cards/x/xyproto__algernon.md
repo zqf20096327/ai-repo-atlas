@@ -2,9 +2,9 @@
 
 ⭐ 3,031 · JavaScript · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
 
-**给开发者的免配置一体化 Go Web 服务器，含 LLM 页面生成**
+**给开发者的单文件 Web 服务器：零配置支持 Lua/Markdown/React 等多栈**
 
-用 Go 编写的单可执行文件 Web 服务器，默认无需配置即可启动：支持 HTTP/2 与 HTTP/3(QUIC)、以 Lua/Teal 作为请求处理器，内置 Markdown、Pongo2、Amber、Sass、GCSS、JSX/TSX 等文件类型的即时渲染，数据库后端可选 Redis、内置 BoltDB、PostgreSQL、SQLite、MariaDB/MySQL、MSSQL、Valkey。特殊文件 index.prompt 可指定 Ollama 模型与提示词生成内容。带自动刷新预览、REPL、插件、用户权限与限速；Go 1.26+ 编译，亦提供多平台预编译包与 Docker 镜像。
+以单个可执行文件分发的纯 Go Web 服务器：内置 HTTP/2 与 HTTP/3(QUIC)、Lua/Teal 脚本处理、Markdown/Pongo2/Amber/Sass/JSX/TypeScript 渲染、npm-less React 19 打包（esbuild），以及 BoltDB（内置）/Redis/PostgreSQL/SQLite/MariaDB/MySQL/MSSQL 数据后端。带用户权限系统、限流、插件（JSON-RPC）、自动刷新预览与 REPL。可经 go install、系统包管理器、预编译发布或 Docker 镜像（<17MB）获取；auto-refresh 仅限 Linux/macOS。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单文件自包含、免配置即可启动，内置 Lua 解释器与 BoltDB
-- index.prompt 文件通过 Ollama 模型生成页面内容
-- 支持 HTTP/2/HTTP/3(QUIC)、IPv6、限速、插件与用户权限
-- 自动刷新实时预览（Server Sent Events）
+- 单可执行文件，无外部依赖，支持 Linux/macOS/64-bit Windows 与 Raspberry Pi 等平台
+- 内置 index.prompt 文件机制：指定 content-type 与 Ollama 模型生成内容
+- 支持 HTTP/2、HTTP/3(QUIC)、IPv6、限流、插件与多线程缓存
+- 支持 BoltDB 内置数据库，无 Redis 时自动回退
 
 ## 适用场景
 
-- 本地快速预览 Markdown 或前端页面
-- 用 Lua 脚本快速搭建小型 Web 服务与 API 处理器
-- 免搭建数据库环境的一体化 Web 应用部署
-- 通过 index.prompt 结合 Ollama 生成页面内容
+- 用 Lua/Teal 编写服务端逻辑的轻量网站
+- 本地预览 Markdown、React JSX/TSX 页面并自动刷新
+- 无需先部署数据库主机即可启动的应用（内置 Bolt）
+- 通过 index.prompt 让网页调用本地 LLM 生成内容
 
 ## 场景标签
 
- · 领域:Web 开发/服务器
+ · 领域:Web 基础设施/服务器
 
 ## 证据(README 行号)
 
 > L9: Web server with built-in support for HTTP/2, HTTP/3 (QUIC), Lua, Teal, Markdown, Pongo2, HyperApp, Amber, Sass(SCSS)
 > L73:  * index.prompt is a content-type, an Ollama model, a blank line and a prompt, for generating content with LLMs.
-> L54: Written in Go. Uses Bolt (built-in), MySQL, PostgreSQL, SQLite or Valkey/Redis (recommended) for the database backe
+> L91: * The server can be configured by command line flags or with a lua script, but no configuration should be needed fo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xyproto/algernon 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
+    title "xyproto/algernon 星数(近 11 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3026 --> 3033
-    line [3032, 3031, 3030, 3028, 3027, 3028, 3029, 3030, 3029, 3031]
+    line [3032, 3031, 3030, 3028, 3027, 3028, 3029, 3030, 3029, 3031, 3031]
 ```
 
-2026-11-11 3,032 → 2026-12-10 3,031（-1）
+2026-11-12 3,032 → 2026-12-11 3,031（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d8d8d8a5b59f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3d8ab9a3fbc3` · [字段定义](../../DATASET.md)*

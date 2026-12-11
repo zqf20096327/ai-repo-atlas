@@ -40,6 +40,18 @@
 > L7: **SIMD-accelerated multi-vector late-interaction (MaxSim), 1-bit Hamming filtering, weighted spherical noise-floor s
 > L9: `pg_maxsim` is a zero-dependency, pure-C (PGXS) companion to `pgvector`. It reuses `pgvector`'s battle-tested HNSW i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arminkhayyer/pg_maxsim 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9da099ccd623` · [字段定义](../../DATASET.md)*

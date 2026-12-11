@@ -41,6 +41,18 @@
 > L41: - `/qa` 页面：选群 → 直接提问，先从本地消息检索，再交给大模型作答；未配置大模型时走规则摘要。
 > L78: |可扩展|提供 HTTP API、机器人问答接口与 MCP Server，可接入 CowAgent、飞书、自建系统|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RepomanWu/WeChatInsight 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `398ec50b453e` · [字段定义](../../DATASET.md)*

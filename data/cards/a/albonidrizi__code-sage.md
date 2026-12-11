@@ -46,12 +46,12 @@ GitHub Pull Request 异步审查服务的参考实现：校验 GitHub webhook（
 ```mermaid
 xychart-beta
     title "albonidrizi/code-sage 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-11 22 → 2026-12-10 22（+0）
+2026-11-12 22 → 2026-12-11 22（+0）
 
 
 ---

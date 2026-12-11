@@ -40,6 +40,18 @@
 > L11: > **全案种（刑事 · 民商事 · 行政 · 非诉）本地脱敏与 L0–L2 全量数据化蒸馏法律 AI 办案引擎**
 > L12: > **「零信任本地 MCP Server + Agent Skill + Python CLI」三栖一体**：既支持不懂命令行的执业律师在 Cherry Studio / Claude Desktop / Cursor / He
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jiansnow/OpenLawyer 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ea240a868d33` · [字段定义](../../DATASET.md)*

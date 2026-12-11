@@ -46,12 +46,12 @@ Imperial College London 脑科学系 2023 春季 Machine Learning for Neuroscien
 ```mermaid
 xychart-beta
     title "PBarnaghi/ML4NS 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-11 35 → 2026-12-10 35（+0）
+2026-11-12 35 → 2026-12-11 35（+0）
 
 
 ---

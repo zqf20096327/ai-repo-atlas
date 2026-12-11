@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 14 --> 45
-    line [16, 25, 36, 43]
+    line [16, 25, 36, 43, 43]
 ```
 
-2026-12-04 16 → 2026-12-10 43（+27）
+2026-12-04 16 → 2026-12-11 43（+27）
 
 
 ---

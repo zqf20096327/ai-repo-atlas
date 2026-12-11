@@ -39,6 +39,18 @@
 > L28: **ChatGPT Exporter** is an unofficial utility designed to help users save and organize their ChatGPT conversations 
 > L101: - Available functionality can change between releases; implementation and format support have not been verified he
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BarbCabbieConform/ChatGPT-Ultimate-Tools 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-10 34 → 2026-12-11 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `c063847b28f8` · [字段定义](../../DATASET.md)*

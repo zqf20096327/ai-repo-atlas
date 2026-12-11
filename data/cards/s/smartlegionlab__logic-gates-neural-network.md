@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smartlegionlab/logic-gates-neural-network 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-10"]
+    x-axis ["2026-11-30", "2026-12-11"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-10 4（+0）
+2026-11-30 4 → 2026-12-11 4（+0）
 
 
 ---

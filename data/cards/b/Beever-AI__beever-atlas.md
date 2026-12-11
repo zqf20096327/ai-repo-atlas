@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Beever-AI/beever-atlas 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 452 --> 455
-    line [453, 454, 454]
+    title "Beever-AI/beever-atlas 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 453 --> 455
+    line [454, 454]
 ```
 
-2026-11-11 453 → 2026-12-10 454（+1）
+2026-11-12 454 → 2026-12-11 454（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L26: 2. **Trains anomaly detectors.** The model pipeline trains an Isolation Forest, LSTM forecaster, LSTM autoencoder, 
 > L27: 3. **Scores telemetry.** The inference service returns historical telemetry, optional model scores, and predictions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DDharm007/Orbital-Sentinel 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2956efc4381c` · [字段定义](../../DATASET.md)*

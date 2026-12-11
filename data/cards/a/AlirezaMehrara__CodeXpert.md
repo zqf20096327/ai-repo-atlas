@@ -46,12 +46,12 @@ CodeXpert 是一个 VS Code 扩展，通过语言模型提供代码补全（Ctrl
 ```mermaid
 xychart-beta
     title "AlirezaMehrara/CodeXpert 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    x-axis ["2026-12-09", "2026-12-11"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-12-09 38 → 2026-12-10 38（+0）
+2026-12-09 38 → 2026-12-11 38（+0）
 
 
 ---

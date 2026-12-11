@@ -45,13 +45,13 @@ WebFront 是一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，�
 
 ```mermaid
 xychart-beta
-    title "BareNative/WebFront 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10"]
+    title "BareNative/WebFront 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 48 --> 54
-    line [49, 50, 53]
+    line [49, 50, 53, 53]
 ```
 
-2026-12-02 49 → 2026-12-10 53（+4）
+2026-12-02 49 → 2026-12-11 53（+4）
 
 
 ---

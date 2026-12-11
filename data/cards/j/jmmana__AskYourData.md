@@ -41,6 +41,18 @@ AskYourData 是一个面向数据库自然语言问答的 AI 聊天应用：用�
 > L32: 2. **La IA propone, el motor dispone.** El modelo de IA entiende la intención y devuelve un plan estructurado. Las 
 > L55: **🛡️ SQL seguro por diseño**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jmmana/AskYourData 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b83aa56a72c5` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L17: - **离线优先**：GGUF 模型直接在本机推理，断网可用
 > L20: - **可选在线**：预设 DeepSeek / OpenAI / Kimi / 硅基流动，只填 key 就能用；`online.presets` 可自己增删
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fyzsd/LocalMind 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `92b03ba2719b` · [字段定义](../../DATASET.md)*

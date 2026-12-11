@@ -4,7 +4,7 @@
 
 **面向超大规模 MoE 模型的 LLM 训练引擎**
 
-XTuner V1 是 InternLM 团队开源的 LLM 训练引擎，面向超大稠密与 MoE 模型的预训练、指令微调与强化学习。关键机制：Dropless 训练可在无专家并行下训练 200B MoE、600B 仅需节点内专家并行；通过内存优化支持 64k 长序列；宣称支持最高 1T 参数规模训练。支持 Intern S1/InternVL/Qwen3/GPT-OSS/DeepSeek V3/Kimi K2 等模型，覆盖 GPU(FP8/BF16)与 NPU(BF16)，推理集成支持 LMDeploy，vLLM/SGLang 在路线图。已实现 GRPO 与多模态预训练/微调，Apache 2.0 许可。
+XTuner V1 是一个面向超大规模 MoE 模型的 LLM 训练引擎，针对预训练、指令微调与强化学习场景，采用区别于传统 3D 并行的 Dropless 训练策略。支持长序列训练、DeepSpeed Ulysses 序列并行，覆盖 Intern S1、InternVL、Qwen3、GPT OSS、DeepSeek V3、Kimi K2 等模型，支持 GPU 与 Ascend NPU。算法组件已实现多模态预训练、SFT 与 GRPO，推理侧集成 LMDeploy。以 PyPI 包发布，Apache 2.0 许可。README 未给出具体安装命令步骤。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ XTuner V1 是 InternLM 团队开源的 LLM 训练引擎，面向超大稠密与 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Dropless 训练：200B MoE 无需专家并行，支持至 1T 参数规模
-- 无需序列并行即可在 200B MoE 上训练 64k 长序列
-- 支持 Intern S1/InternVL/Qwen3 MoE/GPT-OSS/DeepSeek V3/Kimi K2
-- 已实现 GRPO 强化学习与多模态预训练/微调
+- Dropless 训练：200B 级 MoE 无需专家并行，600B 仅需节点内专家并行
+- 64k 序列长度训练 200B MoE 模型，支持 DeepSpeed Ulysses 序列并行
+- 支持多模态预训练、SFT 与 GRPO 强化学习算法
+- 训练后端与 LMDeploy 等推理框架集成
 
 ## 适用场景
 
-- 对超大规模 MoE 模型做预训练或指令微调
-- 在 GPU 或 Ascend NPU 上做大规模 RLHF/GRPO 训练
-- 训练视觉-语言多模态模型
+- 训练或微调大规模 MoE 语言模型
+- 多模态视觉语言模型的预训练与指令微调
+- 用 GRPO 等算法对大模型做强化学习对齐
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ XTuner V1 是 InternLM 团队开源的 LLM 训练引擎，面向超大稠密与 
 
 ## 证据(README 行号)
 
-> L28: XTuner V1 is a next-generation LLM training engine specifically designed for ultra-large-scale MoE models. Unlike t
-> L50: XTuner V1 is committed to continuously improving training efficiency for pre-training, instruction fine-tuning, and
+> L30: XTuner V1 is a next-generation LLM training engine specifically designed for ultra-large-scale MoE models. Unlike t
+> L56: Our vision is to establish XTuner V1 as a versatile training backend that seamlessly integrates with the broader op
+> L74: - ✅ **Multimodal Pre-training** - Full support for vision-language model training
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "InternLM/xtuner 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-11"]
     y-axis "stars" 5220 --> 5225
     line [5221, 5223, 5224, 5223, 5224, 5222, 5223, 5222, 5223, 5223]
 ```
 
-2026-11-11 5,221 → 2026-12-10 5,223（+2）
+2026-11-12 5,221 → 2026-12-11 5,223（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `ebea8397bed4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `76015613230b` · [字段定义](../../DATASET.md)*

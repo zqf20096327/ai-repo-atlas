@@ -41,6 +41,18 @@ PSHE Studio 是一个实验性的磁盘支撑推理原型：直接加载器在 P
 > L42: > Q6_K, Q8_0, and IQ4_XS. Optional GGUF text generation uses the upstream
 > L153: starts when the first chat message is sent. GGUF generation is provided by
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azzammohammadalazzam4-maker/PSHE-Studio 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1e7f55919b31` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kennethlaw325/awesome-llm-knowledge-systems 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-12-10"]
+    title "kennethlaw325/awesome-llm-knowledge-systems 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-10", "2026-12-11"]
     y-axis "stars" 95 --> 99
-    line [96, 97, 98]
+    line [96, 97, 98, 98]
 ```
 
-2026-11-11 96 → 2026-12-10 98（+2）
+2026-11-12 96 → 2026-12-11 98（+2）
 
 
 ---

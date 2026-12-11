@@ -41,6 +41,18 @@
 > L5: Ask your own archive questions and get answers that cite their sources.
 > L104:  `/ask` that returns cited passages. Plug in Ollama or any OpenAI-compatible API to get
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abolfazlrwm/ganjeh 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `be24e387cc44` · [字段定义](../../DATASET.md)*

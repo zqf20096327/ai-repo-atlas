@@ -41,6 +41,18 @@
 > L37: > This repository does not provide harmful prompts or instructions for
 > L99: The companion website introduces the topic through short explanations,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blackurd/gemini-jailbreak 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-10 41 → 2026-12-11 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ec4836be4f85` · [字段定义](../../DATASET.md)*

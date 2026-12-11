@@ -44,13 +44,13 @@ TypeScript 编写的开源 MCP 服务器，作为统一抽象层对接 Porkbun�
 
 ```mermaid
 xychart-beta
-    title "oso95/domain-suite-mcp 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "oso95/domain-suite-mcp 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-11 24 → 2026-12-10 25（+1）
+2026-11-12 24 → 2026-12-11 25（+1）
 
 
 ---

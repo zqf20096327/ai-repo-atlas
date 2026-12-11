@@ -42,6 +42,18 @@
 > L36: recorder (Apache-2.0). This repo is the setup kit: installers, docs and tests. The `/watch` plugin itself lives
 > L60: Then **restart Claude Code**. The installer checks for Node.js 18.17+ and Claude Code, adds the Clipy plugin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clipy-recorder/claude-watch-video 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `65796efa7135` · [字段定义](../../DATASET.md)*

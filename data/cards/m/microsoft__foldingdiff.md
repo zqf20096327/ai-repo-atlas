@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/foldingdiff 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "microsoft/foldingdiff 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 566 --> 569
-    line [568, 567]
+    line [568, 567, 567]
 ```
 
-2026-11-11 568 → 2026-12-10 567（-1）
+2026-11-12 568 → 2026-12-11 567（-1）
 
 
 ---

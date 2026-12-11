@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KubeRocketCI/kuberocketai 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    title "KubeRocketCI/kuberocketai 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-10", "2026-12-11"]
     y-axis "stars" 31 --> 35
-    line [34, 33, 32]
+    line [34, 33, 32, 32]
 ```
 
-2026-11-11 34 → 2026-12-10 32（-2）
+2026-11-12 34 → 2026-12-11 32（-2）
 
 
 ---

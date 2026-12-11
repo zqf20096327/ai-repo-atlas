@@ -41,6 +41,18 @@ Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读
 > L26: - **Versioned files.** Agents write files and conversations over REST or MCP; every change is a version you can dif
 > L146: To do it by hand: the engine serves an MCP endpoint at `$MIRABASE_API_URL/mcp`. Never put the root key in a long-l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mirabase/mirabase 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
+```
+
+2026-12-10 78 → 2026-12-11 78（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `734c6ba1d69d` · [字段定义](../../DATASET.md)*

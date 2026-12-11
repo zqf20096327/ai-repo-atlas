@@ -46,12 +46,12 @@ VS Code 扩展，将 LM Studio 模型加入 Copilot Chat 模型选择器，支�
 ```mermaid
 xychart-beta
     title "yoy123/lmstudio-copilot-provider 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-11 44 → 2026-12-10 45（+1）
+2026-11-12 44 → 2026-12-11 45（+1）
 
 
 ---

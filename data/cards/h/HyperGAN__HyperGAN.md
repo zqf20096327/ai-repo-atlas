@@ -2,9 +2,9 @@
 
 ⭐ 1,182 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
-**基于 TOML 配方训练生成式 GAN 模型的 Python 框架**
+**面向开发者的 GAN 训练框架：TOML 配方训练并导出生成器**
 
-HyperGAN 以声明式 hypergan-model/1 TOML 配方定义生成模型，通过 CLI 或带类型的 Python API 训练 GAN，支持从图像文件夹自动推断分辨率与颜色模式并生成配置。训练过程可在本地 Web Observatory 实时查看学习曲线与指标，运行记录以全局注册表管理（Docker 风格的运行命名与控制命令）。支持多 GPU NCCL 训练，可导出 EMA 生成器为 .pt/pt2/onnx/safetensors 四种格式用于部署。CPU 可运行轻量命令与 toy 模板，图像训练需 GPU。
+基于 PyTorch 的 GAN 训练框架，从 hypergan-model/1 TOML 声明式配方训练生成模型，提供 Docker 风格 CLI 与惰性加载的 Python API（129 个公开符号）。内置运行注册表（Run ID/Slug/Tag）、运行对比、多 GPU NCCL 队列、垃圾回收与 Web Observatory 实时观测界面。支持将 EMA 生成器导出为 bundle/pt2/onnx/safetensors 四种独立格式供部署。CPU 与 NVIDIA GPU（CUDA 13.0）两条安装路径均有说明，多主机训练标注为实验性。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ HyperGAN 以声明式 hypergan-model/1 TOML 配方定义生成模型，通过 CL
 
 ## 能力要点
 
-- 声明式 TOML 配方与 hypergan new 自动 scaffold/校验流程
-- CLI 与 Python API 双入口，运行全局注册表管理（ps/tag/compare/gc）
-- EMA 生成器导出为 bundle/.pt/.pt2/onnx/safetensors 四种格式
-- 单主机多 GPU NCCL 训练与 Web 实时观测面板
+- 5 个打包配方（gaussian-grid、image-folder-128、colorization-128、cifar10 等）随 wheel 分发
+- Docker 风格 CLI 管理训练运行：ps/tag/compare/gc/rm 等子命令与全局注册表
+- EMA 生成器导出为 bundle(.pt)/pt2/onnx/safetensors 四种独立格式
+- 本地 Web Observatory 实时展示学习曲线、吞吐量与 GPU VRAM
 
 ## 适用场景
 
-- 从自己的图像文件夹训练生成模型并导出部署
-- 用 CLI 管理多次训练运行的对比、标记与恢复
-- 在本地浏览器实时监控训练曲线与 GPU 占用
+- 用 TOML 配方在本地训练图像 GAN 并在线查看训练曲线
+- 将训练好的生成器导出为 ONNX 等格式部署到服务环境
+- 在多 GPU 环境下排队与对比多组训练运行
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`模型训练` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: **Train generative models. Follow their progress. Export the result.**
-> L18: HyperGAN 2.3.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
+> L18: HyperGAN 2.4.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
+> L201: ## Python Developer API (`import hypergan as hg`)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HyperGAN/HyperGAN 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-09", "2026-12-11"]
     y-axis "stars" 1180 --> 1184
     line [1183, 1181, 1182, 1182]
 ```
 
-2026-11-11 1,183 → 2026-12-10 1,182（-1）
+2026-11-12 1,183 → 2026-12-11 1,182（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `326f3f78938d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4ef23d97f3a1` · [字段定义](../../DATASET.md)*

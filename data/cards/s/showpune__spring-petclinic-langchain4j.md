@@ -45,12 +45,12 @@ Spring PetClinic 示例应用的 Langchain4j 版本，展示在 Spring Boot 中�
 ```mermaid
 xychart-beta
     title "showpune/spring-petclinic-langchain4j 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-11 15 → 2026-12-10 15（+0）
+2026-11-12 15 → 2026-12-11 15（+0）
 
 
 ---

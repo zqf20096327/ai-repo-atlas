@@ -40,6 +40,18 @@ LMMs-Lab 开源的两层产品：The Harness 是一个本地最小运行时，�
 > L25: Most agents wait for a prompt, run on a fixed cron script, or drown you in approval dialogs. **The Harness** is a m
 > L30: - **Any model, any coding agent.** Use hosted model APIs (OpenRouter, OpenAI, Anthropic, DeepSeek, Qwen), local mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EvolvingLMMs-Lab/the-harness 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 192 --> 194
+    line [193, 193]
+```
+
+2026-12-10 193 → 2026-12-11 193（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5d166deff741` · [字段定义](../../DATASET.md)*

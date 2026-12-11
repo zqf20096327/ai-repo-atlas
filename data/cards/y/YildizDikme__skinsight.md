@@ -41,6 +41,18 @@
 > L5: This is a complete Next.js app. You add a YouCam API key, upload a selfie, and get skin scores, skin age, heatmaps, 
 > L35: Every score and visual on screen comes directly from the API response. Nothing is calculated or invented in the app
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YildizDikme/skinsight 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `aa5008e66b9f` · [字段定义](../../DATASET.md)*

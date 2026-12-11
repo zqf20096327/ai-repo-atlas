@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VilovietaSEO/iphone-ai-agent 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-10"]
+    title "VilovietaSEO/iphone-ai-agent 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 7 --> 11
-    line [8, 9, 10]
+    line [8, 9, 10, 10]
 ```
 
-2026-12-05 8 → 2026-12-10 10（+2）
+2026-12-05 8 → 2026-12-11 10（+2）
 
 
 ---

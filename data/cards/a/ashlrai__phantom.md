@@ -41,6 +41,18 @@
 > L5: Bring signed-in coding CLIs, supported cloud and API resources, and tool-capable local models into one workbench. Co
 > L25: Agents run the factory; the human owner acts as a passive board member. Agents pick work, open pull requests, merge
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashlrai/phantom 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `bcc0c418a9a9` · [字段定义](../../DATASET.md)*

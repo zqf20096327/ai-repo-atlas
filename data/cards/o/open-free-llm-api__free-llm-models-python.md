@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "open-free-llm-api/free-llm-models-python 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-23", "2026-11-28", "2026-12-10"]
+    title "open-free-llm-api/free-llm-models-python 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-23", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 8 --> 15
-    line [9, 10, 13, 14]
+    line [9, 10, 13, 14, 14]
 ```
 
-2026-11-11 9 → 2026-12-10 14（+5）
+2026-11-12 9 → 2026-12-11 14（+5）
 
 
 ---

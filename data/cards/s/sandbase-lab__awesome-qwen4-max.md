@@ -41,6 +41,18 @@
 > L9: A curated list of **Qwen 4 Max examples**: videos, prompts and demos made with Qwen4-Max, Alibaba's Qwen 4 Max model
 > L11: **151 videos** from **111 creators** · **36** with the creator's prompt · synced daily from SandBase Lab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sandbase-lab/awesome-qwen4-max 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ebcc6cbf2b5b` · [字段定义](../../DATASET.md)*

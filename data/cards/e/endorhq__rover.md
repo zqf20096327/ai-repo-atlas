@@ -45,13 +45,13 @@ Endor 团队开发的 AI 编码 agent 管理工具，支持 Claude Code、Codex�
 
 ```mermaid
 xychart-beta
-    title "endorhq/rover 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "endorhq/rover 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 273 --> 276
-    line [274, 275]
+    line [274, 275, 275]
 ```
 
-2026-11-11 274 → 2026-12-10 275（+1）
+2026-11-12 274 → 2026-12-11 275（+1）
 
 
 ---

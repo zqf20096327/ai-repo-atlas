@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Asif-Iqbal-Bhatti/High-Entropy-Alloys 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 71 --> 75
-    line [72, 74, 74]
+    title "Asif-Iqbal-Bhatti/High-Entropy-Alloys 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-11 72 → 2026-12-10 74（+2）
+2026-11-12 74 → 2026-12-11 74（+0）
 
 
 ---

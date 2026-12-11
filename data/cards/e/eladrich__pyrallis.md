@@ -44,13 +44,13 @@ Pyrallis 是从 simple-parsing 派生、受 Hydra 启发的 Python 配置解析�
 
 ```mermaid
 xychart-beta
-    title "eladrich/pyrallis 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "eladrich/pyrallis 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 260 --> 263
-    line [261, 262]
+    line [261, 262, 262]
 ```
 
-2026-11-11 261 → 2026-12-10 262（+1）
+2026-11-12 261 → 2026-12-11 262（+1）
 
 
 ---

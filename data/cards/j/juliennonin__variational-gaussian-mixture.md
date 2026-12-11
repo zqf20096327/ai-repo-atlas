@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "juliennonin/variational-gaussian-mixture 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    x-axis ["2026-12-06", "2026-12-11"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-06 16 → 2026-12-10 16（+0）
+2026-12-06 16 → 2026-12-11 16（+0）
 
 
 ---

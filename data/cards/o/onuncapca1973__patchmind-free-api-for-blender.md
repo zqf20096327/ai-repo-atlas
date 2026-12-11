@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "onuncapca1973/patchmind-free-api-for-blender 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "onuncapca1973/patchmind-free-api-for-blender 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 291 --> 752
-    line [329, 714]
+    line [329, 714, 714]
 ```
 
-2026-12-09 329 → 2026-12-10 714（+385）
+2026-12-09 329 → 2026-12-11 714（+385）
 
 
 ---

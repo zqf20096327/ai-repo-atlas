@@ -44,13 +44,13 @@ RTEC 是开源的 Event Calculus 方言，使用 Prolog 编写，针对数据流
 
 ```mermaid
 xychart-beta
-    title "aartikis/RTEC 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "aartikis/RTEC 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 107 --> 110
-    line [109, 108]
+    line [109, 108, 108]
 ```
 
-2026-11-11 109 → 2026-12-10 108（-1）
+2026-11-12 109 → 2026-12-11 108（-1）
 
 
 ---

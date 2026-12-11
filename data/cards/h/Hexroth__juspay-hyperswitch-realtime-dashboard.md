@@ -40,6 +40,18 @@ README 提供两块内容：其一是 HyperSwitch Plugins——可跨回测、�
 > L13: ## Why HyperSwitch Plugins?
 > L28: Hyperswitch offers a modular, open-source payments infrastructure designed for flexibility and control. Apart from 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hexroth/juspay-hyperswitch-realtime-dashboard 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `63ce25e87b35` · [字段定义](../../DATASET.md)*

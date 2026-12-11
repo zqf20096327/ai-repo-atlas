@@ -2,9 +2,9 @@
 
 ⭐ 25,868 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google/skills) · 组织维护
 
-**Google 产品与 Google Cloud 的官方 Agent Skills 集合**
+**面向 Google 产品与技术的 Agent 技能集合仓库**
 
-Google 官方维护的 Agent Skills 仓库，收录面向 Google 产品与 Google Cloud 的技能条目，按 Google Cloud 入门、AI/ML、基础设施、数据库与分析、开发者工具、安全与身份、广告等十余个类别组织，涵盖 GKE、BigQuery、Gemini、Genkit、SecOps 等产品线。通过 skills.sh 提供 npx 安装与更新命令，安装时可选择具体技能、目标 agent 与作用范围（项目或全局）；仓库还捆绑面向 agent harness 的产品插件（Skills + MCP 服务器）。
+Google 官方维护的 Agent Skills 仓库，收录适用于 Google 产品与 Google Cloud 的技能，按入门、多产品方案、AI/ML、基础设施、数据库与分析、开发工具、应用开发、管理工具、安全等十余个类别组织条目，覆盖 BigQuery、GKE、TPU、IAM、SecOps、Ads 等。通过 npx skills add 安装，可选装单个技能或全部，并指定目标 agent 与安装范围（项目或全局），支持 npx skills update 升级并移除过期技能。
 
 ## 筛选速览
 
@@ -27,39 +27,37 @@ Google 官方维护的 Agent Skills 仓库，收录面向 Google 产品与 Googl
 
 ## 能力要点
 
-- 按 10+ 类别组织的 Google 产品/Google Cloud Agent Skills 目录
-- npx skills add/update 一条命令安装与更新，可选项目级或全局作用范围
-- 捆绑 Skills + MCP 服务器形式的 agent harness 插件
-- 覆盖 Gemini/Agent Platform、GKE、BigQuery、SecOps 等产品线技能
+- npx skills add 一行命令安装技能，可选择技能、目标 agent 与安装范围
+- npx skills update 支持升级并移除过期技能
+- 技能覆盖 Google Cloud、AI/ML、基础设施、数据库、安全、广告等多个领域
 
 ## 适用场景
 
-- 为支持的 agent 配置 Google Cloud 操作相关技能
-- 让 AI agent 具备 BigQuery/GKE 等产品的使用与排障知识
-- 通过插件形式给 agent harness 接入 Google 产品 MCP 服务器
+- 为 AI agent 配置操作 Google Cloud 的技能
+- 按类别查找 BigQuery、GKE、TPU 等产品的使用技能
+- 统一管理已安装技能的更新与清理
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: This repository contains Agent Skills for Google
-> L31: ## Available Skills
-> L286: This repo also bundles Google product plugins (Skills + MCP servers) for agent harnesses.
+> L33: - **Getting started with Google Cloud**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "google/skills 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 23730 --> 26062
-    line [23924, 24053, 24125, 24242, 24328, 24368, 24393, 24432, 24453, 24479, 24516, 24548, 24587, 24678, 24709, 24772, 25140, 25276, 25351, 25447, 25528, 25576, 25625, 25689, 25774, 25868]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 23872 --> 26049
+    line [24053, 24125, 24242, 24328, 24368, 24393, 24432, 24453, 24479, 24516, 24548, 24587, 24678, 24709, 24772, 25140, 25276, 25351, 25447, 25528, 25576, 25625, 25689, 25774, 25868, 25868]
 ```
 
-2026-11-11 23,924 → 2026-12-10 25,868（+1,944）
+2026-11-12 24,053 → 2026-12-11 25,868（+1,815）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `91d095346292` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `de65ca64f90c` · [字段定义](../../DATASET.md)*

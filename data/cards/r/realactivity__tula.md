@@ -45,13 +45,13 @@ RealActivity 维护的开源（Apache-2.0）项目，基于 OpenClaw 构建：�
 
 ```mermaid
 xychart-beta
-    title "realactivity/tula 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-05", "2026-12-10"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 51]
+    title "realactivity/tula 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    y-axis "stars" 49 --> 52
+    line [50, 51, 51]
 ```
 
-2026-11-11 49 → 2026-12-10 51（+2）
+2026-11-12 50 → 2026-12-11 51（+1）
 
 
 ---

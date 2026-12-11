@@ -41,6 +41,18 @@
 > L3: 逐目录讲解开源终端 AI 编程助手 OpenCode 的 `src` 源码：会话、工具、Provider、Agent、权限、MCP、ACP、LSP 等模块各有一份中文 README，适合想读懂或二次开发 AI coding agen
 > L5: > **English summary:** A Chinese walkthrough of the OpenCode source code (`packages/opencode/src`). Each of the 36 m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ubik42/OpencodeSrcChineseDoc 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-10 26 → 2026-12-11 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ffc68d9c435b` · [字段定义](../../DATASET.md)*

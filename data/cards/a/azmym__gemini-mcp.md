@@ -41,6 +41,18 @@
 > L53: `gemini-mcp` wraps the Google AI Studio API as a set of MCP tools, making Gemini, Imagen, and Veo models directly c
 > L22: claude mcp add gemini -s user -e GEMINI_API_KEY=<your-key> -- uvx --from git+https://github.com/azmym/gemini-mcp ge
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azmym/gemini-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `960e537754ec` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L11: > 100% local & self-hosted · Reuses your existing subscriptions (no API keys) · Zero-install mobile PWA via QR scan
 > L25: - **Multi-Agent & SSH Hub**: Manage **Antigravity**, **Codex**, and **Claude Code** sessions across your local mach
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "junnova/DeskPilot 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `99d7762e7e51` · [字段定义](../../DATASET.md)*

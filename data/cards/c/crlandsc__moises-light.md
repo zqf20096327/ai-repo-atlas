@@ -44,13 +44,13 @@ Moises-Light 论文（WASPAA 2025）的非官方 PyTorch 实现，论文未公�
 
 ```mermaid
 xychart-beta
-    title "crlandsc/moises-light 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-28", "2026-12-10"]
+    title "crlandsc/moises-light 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 36 --> 40
-    line [37, 38, 39]
+    line [37, 38, 39, 39]
 ```
 
-2026-11-11 37 → 2026-12-10 39（+2）
+2026-11-12 37 → 2026-12-11 39（+2）
 
 
 ---

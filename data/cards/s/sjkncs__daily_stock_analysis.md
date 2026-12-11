@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sjkncs/daily_stock_analysis 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "sjkncs/daily_stock_analysis 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 24 --> 29
-    line [25, 28]
+    line [25, 28, 28]
 ```
 
-2026-11-11 25 → 2026-12-10 28（+3）
+2026-11-12 25 → 2026-12-11 28（+3）
 
 
 ---

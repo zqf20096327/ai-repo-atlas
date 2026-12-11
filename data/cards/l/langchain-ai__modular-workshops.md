@@ -44,13 +44,13 @@ LangChain 官方团队维护的动手教程仓库，是 LangChain Academy 的精
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/modular-workshops 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "langchain-ai/modular-workshops 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 13 --> 19
-    line [14, 15, 18]
+    line [14, 15, 18, 18]
 ```
 
-2026-11-11 14 → 2026-12-10 18（+4）
+2026-11-12 14 → 2026-12-11 18（+4）
 
 
 ---

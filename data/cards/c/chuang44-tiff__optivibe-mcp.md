@@ -42,6 +42,18 @@
 > L16: |**Typed tools**|96 OpticStudio operations as MCP tools, each returning read-backs rather than raising|
 > L77: - **96 typed tools** drive OpticStudio over the ZOS-API: load and edit lenses, analyse, optimize, trial glass swaps
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chuang44-tiff/optivibe-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-10 23 → 2026-12-11 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6da5eb3bf984` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L10: **ProvenanceHub** is a self-hosted, air-gapped enterprise AI governance platform for managing models, training runs
 > L20: - **Model Context Protocol (MCP):** Built-in Streamable HTTP MCP server (`/api/v1/mcp`) and local `stdio` SDK bridg
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mostafaSataki/ProvenanceHub 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `90b879023a7d` · [字段定义](../../DATASET.md)*

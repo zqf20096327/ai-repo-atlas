@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ig-shadow-walker/BlenderXAlpha-3DGenSkill 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-12-09", "2026-12-10"]
+    title "ig-shadow-walker/BlenderXAlpha-3DGenSkill 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 30 --> 36
-    line [31, 32, 34, 35]
+    line [31, 32, 34, 35, 35]
 ```
 
-2026-11-11 31 → 2026-12-10 35（+4）
+2026-11-12 31 → 2026-12-11 35（+4）
 
 
 ---

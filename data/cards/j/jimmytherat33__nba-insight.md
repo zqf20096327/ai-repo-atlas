@@ -41,6 +41,18 @@
 > L53: - 🎯 **AI model picks** — spread, total, confidence, win probability, edge
 > L120: # **GET THE EDGE → nbainsight.vercel.app**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jimmytherat33/nba-insight 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `452acab045a8` · [字段定义](../../DATASET.md)*

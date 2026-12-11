@@ -44,13 +44,13 @@ TESTME.md 是一种以纯 Markdown 书写测试规范的约定：用自然语言
 
 ```mermaid
 xychart-beta
-    title "evilsocket/testme.md 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    title "evilsocket/testme.md 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-11 23 → 2026-12-10 22（-1）
+2026-11-12 22 → 2026-12-11 22（+0）
 
 
 ---

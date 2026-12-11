@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "topmindspace/awesome-ai-recreations 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 6 --> 10
-    line [7, 9, 9]
+    title "topmindspace/awesome-ai-recreations 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
 ```
 
-2026-11-11 7 → 2026-12-10 9（+2）
+2026-11-12 9 → 2026-12-11 9（+0）
 
 
 ---

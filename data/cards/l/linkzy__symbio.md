@@ -46,12 +46,12 @@ Symbio 是本地运行的 Node.js 服务器加 React UI：用户与一个 lead a
 ```mermaid
 xychart-beta
     title "linkzy/symbio 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-10"]
+    x-axis ["2026-11-27", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-10 3（+0）
+2026-11-27 3 → 2026-12-11 3（+0）
 
 
 ---

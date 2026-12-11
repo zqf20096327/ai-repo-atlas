@@ -46,12 +46,12 @@ ACN 是一个 Rust 编写的终端 AI 助手（TUI）：单人用自然语言执
 ```mermaid
 xychart-beta
     title "nonconvex-tech/agent-claim-network 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    x-axis ["2026-12-06", "2026-12-11"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-06 44 → 2026-12-10 44（+0）
+2026-12-06 44 → 2026-12-11 44（+0）
 
 
 ---

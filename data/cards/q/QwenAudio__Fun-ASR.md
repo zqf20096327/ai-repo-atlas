@@ -2,9 +2,9 @@
 
 ⭐ 1,628 · C · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
-**面向开发者/企业的端到端语音识别模型家族 Fun-ASR**
+**端到端语音识别模型家族：中文方言/31语种转录**
 
-通义实验室的端到端语音识别模型集合：Fun-ASR-Nano-2512（800M）支持中英日及 7 种方言、26 种地区口音；Fun-ASR-MLT-Nano-2512（800M）支持 31 种语言。提供四条推理路径：Hugging Face Transformers 原生加载、FunASR Python 推理、vLLM 批量/流式/WebSocket 服务、llama.cpp/GGUF 单二进制 CPU 运行。自带 CTC 字符时间戳（特定 checkpoint），说话人分离需与 fsmn-vad、cam++ 组合实现。支持微调，文档指向 docs/finetune.md。
+Tongyi Lab 发布的端到端语音识别模型家族：Fun-ASR-Nano 支持中英日及 7 大方言、26 种地区口音，800M 参数，训练数据达数千万小时；Fun-ASR-MLT-Nano 支持 31 种语言。提供四条推理路径：Transformers 原生加载、FunASR 工具包、vLLM 高吞吐批处理/流式/WebSocket 服务、llama.cpp/GGUF 单二进制 CPU 运行。可组合 FSMN-VAD 与 CAM++ 实现说话人分离；模型本身不输出说话人标签，CTC 时间戳在 HF 检查点尚不可用需用 ModelScope 版本。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 两个 800M checkpoint：中英日+方言口音、31 语种
-- Transformers 原生支持，无需额外工具包或远程代码
-- llama.cpp/GGUF 路径无需 GPU 与 Python，运行时内置 FSMN-VAD
-- vLLM 批量/流式/WebSocket 三种部署模式
+- 四条部署路径：Transformers、FunASR、vLLM、llama.cpp/GGUF（无 GPU/无 Python）
+- 中文 7 大方言与 26 种地区口音；MLT 检查点覆盖 31 种语言
+- vLLM 批处理较 PyTorch 快 16 倍，提供实时 WebSocket 服务与流式 SDK
+- 音乐背景歌词识别与远场高噪声场景优化
 
 ## 适用场景
 
-- 会议、车载、工业现场等远场高噪声场景转写
-- 中文方言与地区口音语音识别
-- 31 语种多语言音频转写
-- 实时字幕与 WebSocket 流式识别服务
+- 会议录音、车载、工业现场等远场高噪声场景转录
+- 中文方言与地区口音语音的识别
+- 31 种语言的多语种音频转写
+- 本地设备离线运行识别服务（GGUF 二进制）
 
 ## 场景标签
 
-`语音识别` `微调` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Fun-ASR is a family of end-to-end speech recognition models from Tongyi Lab. Checkpoint capabilities are distinct: F
-> L24: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
-> L154: Fun-ASR natively integrates the vLLM engine for high-throughput batch inference and production-grade real-time str
+> L83: ### Run on CPU / edge — llama.cpp / GGUF (no GPU, no Python)
+> L155: Fun-ASR natively integrates the vLLM engine for high-throughput batch inference and production-grade real-time str
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QwenAudio/Fun-ASR 星数(近 18 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1601 --> 1630
-    line [1603, 1606, 1609, 1610, 1612, 1611, 1612, 1613, 1614, 1617, 1616, 1617, 1620, 1622, 1623, 1625, 1626, 1628]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1604 --> 1630
+    line [1606, 1609, 1610, 1612, 1611, 1612, 1613, 1614, 1617, 1616, 1617, 1620, 1622, 1623, 1625, 1626, 1628, 1628]
 ```
 
-2026-11-11 1,603 → 2026-12-10 1,628（+25）
+2026-11-12 1,606 → 2026-12-11 1,628（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f3dba6e9d902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `13f48700ecb3` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ SwiftUI 编写的 macOS 桌面应用，调用捆绑的 whisper-cli（whisper.cpp
 ```mermaid
 xychart-beta
     title "aarush67/Vocal-Prism 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-11 37 → 2026-12-10 37（+0）
+2026-11-12 37 → 2026-12-11 37（+0）
 
 
 ---

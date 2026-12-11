@@ -41,6 +41,18 @@
 > L55: This repository ships a complete, production-tested **Agent Skill** at `.agents/skills/nb3-live2d-studio/SKILL.md` 
 > L69: npm install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Misakago/langcore-live2d-studio 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 665 --> 667
+    line [666, 666]
+```
+
+2026-12-10 666 → 2026-12-11 666（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `1e2d1ec5db37` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TusharTechs/platelock 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "TusharTechs/platelock 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-11-11 6 → 2026-12-10 7（+1）
+2026-11-12 6 → 2026-12-11 7（+1）
 
 
 ---

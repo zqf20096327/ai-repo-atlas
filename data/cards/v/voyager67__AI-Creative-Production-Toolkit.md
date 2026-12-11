@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "voyager67/AI-Creative-Production-Toolkit 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10"]
+    title "voyager67/AI-Creative-Production-Toolkit 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7]
+    line [3, 4, 5, 7, 7]
 ```
 
-2026-11-26 3 → 2026-12-10 7（+4）
+2026-11-26 3 → 2026-12-11 7（+4）
 
 
 ---

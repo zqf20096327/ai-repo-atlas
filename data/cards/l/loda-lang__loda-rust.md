@@ -44,13 +44,13 @@ LODA-CPP 项目的 Rust 重实现，提供在浏览器中运行 LODA 程序的 W
 
 ```mermaid
 xychart-beta
-    title "loda-lang/loda-rust 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "loda-lang/loda-rust 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-11 30 → 2026-12-10 31（+1）
+2026-11-12 30 → 2026-12-11 31（+1）
 
 
 ---

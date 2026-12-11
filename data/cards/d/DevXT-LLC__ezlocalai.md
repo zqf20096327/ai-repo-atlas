@@ -45,13 +45,13 @@ ezlocalai 是一个本地 AI 推理服务器，通过 OpenAI 兼容的 HTTP API 
 
 ```mermaid
 xychart-beta
-    title "DevXT-LLC/ezlocalai 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    title "DevXT-LLC/ezlocalai 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
 ```
 
-2026-11-11 99 → 2026-12-10 100（+1）
+2026-11-12 100 → 2026-12-11 100（+0）
 
 
 ---

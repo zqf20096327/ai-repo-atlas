@@ -40,6 +40,18 @@
 > L3: *Crusader Kings–style nested hover explanations for any Windows app — powered by a built-in offline Local AI or your
 > L13: - **Built-in Local AI (offline)**: One-click download (`Fast ~1.1 GB`, `Balanced ~2.4 GB`, `Quality ~4.5 GB`, or cu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LorenzoSchavinski/unfold 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d7986202c7bb` · [字段定义](../../DATASET.md)*

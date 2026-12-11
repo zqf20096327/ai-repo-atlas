@@ -46,13 +46,13 @@ agentsync 是一个零依赖的 npm CLI 工具，解决多个 AI 编码代理规
 
 ```mermaid
 xychart-beta
-    title "PanisHandsome/ai-rules-sync 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "PanisHandsome/ai-rules-sync 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 99 --> 102
-    line [101, 100, 101]
+    line [101, 100, 101, 101]
 ```
 
-2026-11-11 101 → 2026-12-10 101（+0）
+2026-11-12 101 → 2026-12-11 101（+0）
 
 
 ---

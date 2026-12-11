@@ -45,13 +45,13 @@ Vercel AI SDK v7 的社区 provider 包，通过 spawn OpenAI Codex CLI 使开�
 
 ```mermaid
 xychart-beta
-    title "ben-vargas/ai-sdk-provider-codex-cli 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    title "ben-vargas/ai-sdk-provider-codex-cli 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 71 --> 75
-    line [72, 73, 74]
+    line [72, 73, 74, 74]
 ```
 
-2026-11-11 72 → 2026-12-10 74（+2）
+2026-11-12 72 → 2026-12-11 74（+2）
 
 
 ---

@@ -46,13 +46,13 @@ TypeScript/npm 包，提供面向应用安全（AppSec）任务的 AI agent：�
 
 ```mermaid
 xychart-beta
-    title "OWASP/appsec-agent 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "OWASP/appsec-agent 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-11 20 → 2026-12-10 22（+2）
+2026-11-12 20 → 2026-12-11 22（+2）
 
 
 ---

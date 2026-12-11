@@ -42,6 +42,18 @@
 > L48: Nuxiva turns a Linux machine, or a small group of machines, into a private assistant for the household and the work
 > L94: A single priority list that mixes local Ollama models with optional cloud providers (OpenAI-compatible endpoints in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AprileNunzio/Nuxiva 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-10 38 → 2026-12-11 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `7c6e9351e138` · [字段定义](../../DATASET.md)*

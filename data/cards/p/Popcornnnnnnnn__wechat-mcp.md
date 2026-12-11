@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Popcornnnnnnnn/wechat-mcp 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Popcornnnnnnnn/wechat-mcp 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 29 --> 38
-    line [30, 37]
+    line [30, 37, 37]
 ```
 
-2026-12-09 30 → 2026-12-10 37（+7）
+2026-12-09 30 → 2026-12-11 37（+7）
 
 
 ---

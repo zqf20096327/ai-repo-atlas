@@ -41,6 +41,18 @@ StackSmith 是 docubot（自托管文档聊天平台）的生产部署套件：�
 > L36: > **StackSmith** is the production deployment kit for docubot: a single
 > L93: - **RAG over pgvector** — semantic search of your corpus using
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abolfazlrwm/stacksmith 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0cc3975652ba` · [字段定义](../../DATASET.md)*

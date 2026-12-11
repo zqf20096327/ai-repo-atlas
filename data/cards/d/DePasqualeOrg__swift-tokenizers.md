@@ -40,6 +40,18 @@
 > L1: Swift Tokenizers is a high-performance Swift wrapper around Hugging Face's Rust `tokenizers` crate. Unlike Swift Tra
 > L7: Swift Tokenizers requires Swift 6.2 or newer (Xcode 26 on Apple platforms) and supports macOS 14+, iOS 17+, and Linu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DePasqualeOrg/swift-tokenizers 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f2ad958034de` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "FishCodeTech/ctf-agent-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-11 23 → 2026-12-10 23（+0）
+2026-11-12 23 → 2026-12-11 23（+0）
 
 
 ---

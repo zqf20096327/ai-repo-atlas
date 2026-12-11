@@ -45,13 +45,13 @@ CloakBot 是运行在用户本地的隐私代理层：调用 Claude/GPT/Gemini �
 
 ```mermaid
 xychart-beta
-    title "spire-studio/cloakbot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "spire-studio/cloakbot 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 204 --> 207
-    line [205, 206]
+    line [205, 206, 206]
 ```
 
-2026-11-11 205 → 2026-12-10 206（+1）
+2026-11-12 205 → 2026-12-11 206（+1）
 
 
 ---

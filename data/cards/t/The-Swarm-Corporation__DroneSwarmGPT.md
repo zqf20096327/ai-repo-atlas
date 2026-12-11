@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Swarm-Corporation/DroneSwarmGPT 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-10"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "The-Swarm-Corporation/DroneSwarmGPT 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-11"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-11 22 → 2026-12-10 25（+3）
+2026-11-12 23 → 2026-12-11 25（+2）
 
 
 ---

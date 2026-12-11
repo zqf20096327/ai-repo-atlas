@@ -40,6 +40,18 @@
 > L9: **An OTP-style actor runtime for Rust: supervision, lifecycle and crash semantics traced to Erlang/OTP, with the kno
 > L11: Beamless is an actor framework for Rust developers who want Erlang/OTP-style failure handling without the ceremony.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uwejan/beamless 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-10 30 → 2026-12-11 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `2edfb2166e5b` · [字段定义](../../DATASET.md)*

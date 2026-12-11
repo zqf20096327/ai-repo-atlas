@@ -41,6 +41,18 @@
 > L9: llama-mc targets **Intel macOS 14 or later (x86_64)** (tested on MacOS 15). Apple Silicon is NOT supported.
 > L16: - **Run as ToshLLM's inference engine.** On an Intel Mac, point ToshLLM at the `llama-server-mc` launcher.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "buyddy/llama-mc 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8916d8c630b5` · [字段定义](../../DATASET.md)*

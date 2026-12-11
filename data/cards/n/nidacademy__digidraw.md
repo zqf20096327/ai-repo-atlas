@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nidacademy/digidraw 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "nidacademy/digidraw 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 8 --> 12
-    line [9, 11]
+    line [9, 11, 11]
 ```
 
-2026-12-09 9 → 2026-12-10 11（+2）
+2026-12-09 9 → 2026-12-11 11（+2）
 
 
 ---

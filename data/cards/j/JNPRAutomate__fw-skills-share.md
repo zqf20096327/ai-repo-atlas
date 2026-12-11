@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JNPRAutomate/fw-skills-share 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "JNPRAutomate/fw-skills-share 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 14
-    line [10, 13]
+    line [10, 13, 13]
 ```
 
-2026-12-09 10 → 2026-12-10 13（+3）
+2026-12-09 10 → 2026-12-11 13（+3）
 
 
 ---

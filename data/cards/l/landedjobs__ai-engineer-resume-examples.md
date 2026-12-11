@@ -41,6 +41,18 @@
 > L29: This repo shows how to say so. Every example person is fictional, and so are the companies they worked at. The bull
 > L102: |Role|Level|File|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "landedjobs/ai-engineer-resume-examples 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `4ff1a1001215` · [字段定义](../../DATASET.md)*

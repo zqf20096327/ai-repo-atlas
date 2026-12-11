@@ -45,13 +45,13 @@ EchoPact 监听用户经授权的通讯消息（邮件、聊天、任务板）�
 
 ```mermaid
 xychart-beta
-    title "muhammadalicusit56-glitch/otto-cognitive-nudge 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-12-10"]
-    y-axis "stars" 139 --> 143
-    line [140, 141, 142, 142]
+    title "muhammadalicusit56-glitch/otto-cognitive-nudge 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
+    y-axis "stars" 140 --> 143
+    line [141, 142, 142]
 ```
 
-2026-11-11 140 → 2026-12-10 142（+2）
+2026-11-12 141 → 2026-12-11 142（+1）
 
 
 ---

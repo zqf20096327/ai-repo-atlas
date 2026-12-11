@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hansololz/autowright 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "hansololz/autowright 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-11 27 → 2026-12-10 28（+1）
+2026-11-12 28 → 2026-12-11 28（+0）
 
 
 ---

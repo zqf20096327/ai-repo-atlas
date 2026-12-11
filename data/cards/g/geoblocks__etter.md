@@ -46,12 +46,12 @@ Python 库 etter（geoblocks 维护，Camptocamp 赞助）：借助 LLM 解析�
 ```mermaid
 xychart-beta
     title "geoblocks/etter 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-11 19 → 2026-12-10 19（+0）
+2026-11-12 19 → 2026-12-11 19（+0）
 
 
 ---

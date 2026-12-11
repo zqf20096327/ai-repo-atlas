@@ -39,6 +39,18 @@
 > L9: High-throughput Windows 10/11 (x64) local inference runtime, JSON-RPC 2.0 stdio/SSE dispatcher, and pre-configured w
 > L25: |`Compute Precision`|`fp8_e4m3fn / bf16 / fp16`|`CUDA 12.x / TensorRT`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "walnutpacket59/flux-1-schnell-comfyui 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `7b5c63253cec` · [字段定义](../../DATASET.md)*

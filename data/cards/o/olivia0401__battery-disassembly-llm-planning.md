@@ -41,6 +41,18 @@ Gradio 应用将自然语言拆解指令转为经校验的 Kinova Gen3 机械臂
 > L10: - Simulated MoveIt execution succeeded for 17 of 18 achievable commands. No physical-robot validation is claimed.
 > L21: The full robot system requires ROS 2, MoveIt 2 and the Kinova/Robotiq setup; see `README` sections in `src/` and `e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olivia0401/battery-disassembly-llm-planning 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5c3d2b3c811a` · [字段定义](../../DATASET.md)*

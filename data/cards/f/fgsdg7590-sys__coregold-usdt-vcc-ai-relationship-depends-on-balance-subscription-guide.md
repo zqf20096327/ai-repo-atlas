@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 7 --> 48
-    line [10, 20, 31, 45]
+    line [10, 20, 31, 45, 45]
 ```
 
-2026-12-04 10 → 2026-12-10 45（+35）
+2026-12-04 10 → 2026-12-11 45（+35）
 
 
 ---

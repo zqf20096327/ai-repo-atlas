@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mlwithme/BertWithPretrained 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 600 --> 603
-    line [602, 601, 601]
+    title "mlwithme/BertWithPretrained 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 600 --> 602
+    line [601, 601]
 ```
 
-2026-11-11 602 → 2026-12-10 601（-1）
+2026-11-12 601 → 2026-12-11 601（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L39: |감독|Claude Code + 이 플러그인|무엇을 바꾸고 무엇을 지킬지 **작업지시서**를 쓰고, 일이 끝나면 결과를 검사합니다. 그림은 직접 그리지 않습니다.|
 > L40: |화가|사용자가 고른 도구(Codex, Antigravity, ComfyUI)|지시서를 보고 그림을 그립니다.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sodam-ai/SoDam-RenderBoss 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `334617cf70f1` · [字段定义](../../DATASET.md)*

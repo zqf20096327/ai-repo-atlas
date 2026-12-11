@@ -44,12 +44,12 @@ Python 实现的脑卒中早期预测项目：基于 Pandas/NumPy/Scikit-learn �
 ```mermaid
 xychart-beta
     title "Agent-A345/AxionCura 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-11 14 → 2026-12-10 14（+0）
+2026-11-12 14 → 2026-12-11 14（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 675 · JavaScript · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
 
-**AI 编程工具 Agent Skills 精选目录，按用例分类检索**
+**AI 编程工具可用的 Agent Skills 精选目录**
 
-面向使用 AI 编程工具的开发者的 Agent Skills 目录：将数百个技能与技能合集按开发测试、任务生产力、部署运维、数据处理、写作、设计等用例分组，每条列出类型（单技能/合集）、描述、兼容工具与源码链接。配套在线目录支持按关键词、兼容工具、用例与类型筛选。目录不安装本产品，仅提供链接，使用者需按上游仓库的 SKILL.md 安装说明自行部署，并自行核查依赖与权限。提供英文与简体中文双语 README。
+以 awesome-list 形式收录面向 AI 编程工具的 Agent Skills 与技能集合，按用途分为开发测试、任务效率、部署运维、数据处理、写作、设计等分类，逐条列出名称、类型、描述、兼容工具与来源链接。提供在线目录支持按关键词、兼容工具、用例与技能类型筛选，并提示使用者阅读上游 SKILL.md 检查安装方式、依赖与权限。面向使用 Cursor、Claude Code、GitHub Copilot 等工具的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按用例分组的技能目录：开发测试、生产力、部署运维、数据处理、写作、设计
-- 每条标注单技能/合集类型与兼容工具（Claude Code/Copilot/Cursor 等）
-- 在线目录支持按关键词、工具、用例与类型筛选
-- 提供英文与简体中文双语版本
+- 按用例分类组织 Skills 与 Skills Collection 两种类型
+- 在线目录支持按关键词、兼容工具、用例筛选
+- 每条标注兼容工具（Claude Code/Copilot/Cursor 等）与上游来源
+- 提供英文与简体中文双语 README
 
 ## 适用场景
 
-- 为 Claude Code 查找代码审查、调试、TDD 等开发流程技能
-- 按兼容工具筛选适用于 Cursor 或 Copilot 的技能
-- 寻找文档处理、写作、设计类生产力技能
-- 收录中面向中国开发者的中文技能合集（如 438+ 技能的 claude-code-skills-zh）
+- 为 Claude Code 查找可安装的技能集合
+- 为 Cursor 或 Copilot 挑选代码审查、测试类技能
+- 浏览 Agent Skills 生态的收录情况
 
 ## 场景标签
 
@@ -39,21 +38,20 @@
 ## 证据(README 行号)
 
 > L10: > A directory of Agent Skills and collections for code review, data analysis, writing, and more.
-> L12: 🌐 **Browse the online directory** — Search by keyword or compatible tool, or filter by use case and skill type.
 > L24: Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tool
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JackyST0/awesome-agent-skills 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10"]
+    title "JackyST0/awesome-agent-skills 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 667 --> 676
-    line [668, 669, 670, 671, 673, 672, 673, 674, 675]
+    line [668, 669, 670, 671, 673, 672, 673, 674, 675, 675]
 ```
 
-2026-11-11 668 → 2026-12-10 675（+7）
+2026-11-12 668 → 2026-12-11 675（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `de8571a682e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `80935fb9d4cb` · [字段定义](../../DATASET.md)*

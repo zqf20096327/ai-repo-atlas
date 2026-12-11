@@ -45,13 +45,13 @@ Mac 与 Windows 桌面应用（Electron + React），提供名为 Dots 的单职
 
 ```mermaid
 xychart-beta
-    title "athulsreekumar/opendot 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-11-22", "2026-12-10"]
+    title "athulsreekumar/opendot 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-18", "2026-11-22", "2026-12-10", "2026-12-11"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20]
+    line [17, 18, 19, 20, 20]
 ```
 
-2026-11-11 17 → 2026-12-10 20（+3）
+2026-11-12 17 → 2026-12-11 20（+3）
 
 
 ---

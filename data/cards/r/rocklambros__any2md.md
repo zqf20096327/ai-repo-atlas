@@ -45,12 +45,12 @@ Python CLI 工具，读取 PDF、DOCX、HTML、URL 与纯文本，输出带固�
 ```mermaid
 xychart-beta
     title "rocklambros/any2md 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-11 24 → 2026-12-10 24（+0）
+2026-11-12 24 → 2026-12-11 24（+0）
 
 
 ---

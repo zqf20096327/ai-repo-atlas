@@ -1,10 +1,10 @@
 # OpenDataBox/awesome-data-llm
 
-⭐ 842 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/awesome-data-llm) · [官网](https://arxiv.org/pdf/2505.18458) · 组织维护 · 中文 README
+⭐ 842 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/awesome-data-llm) · [官网](https://arxiv.org/pdf/2505.18458)
 
-**LLM 与数据方法论相关的论文与项目集合清单**
+**LLM 与数据方法论文与项目清单：研究选读目录**
 
-《A Survey of LLM × DATA》论文的官方配套仓库，汇集 LLM 及数据中心方法的论文与项目链接。内容按 LLM 各阶段的数据需求组织：预训练、持续预训练、SFT、RLHF/RoRL、RAG、评测与 Agent 数据；另含数据获取、爬取工具（Beautiful Soup/Selenium/Playwright）、数据集列表（CommonCrawl、The Stack、RedPajama 等）。提出 IaaS 式数据四维特征框架（Inclusiveness/Abundance/Articulation/Sanitization）。仓库本身为文献索引，不含可运行代码，提供中英双语入口与引用条目。
+论文 "A Survey of LLM × DATA" 的官方配套仓库，收录与 LLM 及数据中心化方法相关的论文和项目。内容按 LLM 训练各阶段的数据（预训练、SFT、RLHF、RAG、评测、Agent）、数据处理流程（获取、爬取、清洗等）组织成分类条目，每个条目附论文或数据集链接；另提出数据质量的四维度 IaaS 概念框架，并提供幻灯片与引用信息，含中英文版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 配套 arXiv 综述论文与引用 BibTeX 条目
-- 按 LLM 训练各阶段（预训练/SFT/RL/RAG/评测/Agent）组织数据文献
-- 列出 CommonCrawl、RedPajama、CCI 3.0 等数据集及来源链接
-- 含网站爬取工具与数据获取资源章节
+- 按 LLM 生命周期各阶段组织的数据相关论文与项目条目
+- 提出数据质量四维度概念框架（Inclusiveness/Abundance/Articulation/Sanitization）
+- 覆盖数据获取、去重、过滤、配比、合成等处理环节的资源链接
+- 提供中英文双语版本与配套幻灯片
 
 ## 适用场景
 
-- 为 LLM 预训练或微调寻找公开数据集
-- 调研数据中心方法（清洗/去重/过滤/合成）相关论文
-- 查找网页爬取与文本提取工具
+- 为 LLM 预训练或微调寻找可用的公开数据集
+- 调研数据处理（去重/过滤/配比）相关方法论文
+- 了解 RAG 与 Agent 数据方向的已有研究
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: > A collection of papers and projects related to LLMs and corresponding data-centric methods. arXiv
+> L41: ## Table of Contents
 > L43: ## Datasets
-> L81: ## 0 Data Characteristics across LLM Stages
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OpenDataBox/awesome-data-llm 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10"]
+    title "OpenDataBox/awesome-data-llm 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 833 --> 843
-    line [834, 835, 836, 837, 839, 840, 839, 840, 842]
+    line [834, 835, 836, 837, 839, 840, 839, 840, 842, 842]
 ```
 
-2026-11-11 834 → 2026-12-10 842（+8）
+2026-11-12 834 → 2026-12-11 842（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `67bae78219ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `274ef6dad892` · [字段定义](../../DATASET.md)*

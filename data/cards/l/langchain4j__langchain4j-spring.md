@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain4j/langchain4j-spring 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-10"]
+    title "langchain4j/langchain4j-spring 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 390 --> 393
-    line [391, 392]
+    line [391, 392, 392]
 ```
 
-2026-12-03 391 → 2026-12-10 392（+1）
+2026-12-03 391 → 2026-12-11 392（+1）
 
 
 ---

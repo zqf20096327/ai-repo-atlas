@@ -44,13 +44,13 @@ TypeScript/Node.js 实现的 Jenkins MCP 服务器：向 Claude 等 MCP 客户�
 
 ```mermaid
 xychart-beta
-    title "kud/mcp-jenkins 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "kud/mcp-jenkins 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-11 19 → 2026-12-10 20（+1）
+2026-11-12 19 → 2026-12-11 20（+1）
 
 
 ---

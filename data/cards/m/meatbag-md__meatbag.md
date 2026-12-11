@@ -38,6 +38,18 @@ meatbag 是一个提示词文件：把 MEATBAG.md 放入项目并在 CLAUDE.md/A
 > L8: This repo goes the other way: one prompt that turns your agent into a human coworker.
 > L37: |Claude Code|`CLAUDE.md`|`Think like a human: @MEATBAG.md`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "meatbag-md/meatbag 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a812991deaf7` · [字段定义](../../DATASET.md)*

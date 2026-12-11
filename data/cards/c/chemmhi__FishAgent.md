@@ -42,6 +42,18 @@
 > L7:  Self-hosted Xianyu (Goofish / IdleFish) AI Agent for automated customer service, auto-reply, AI product publishing,
 > L35:  按买家问题按需调用工具，实时检索 历史对话、关联商品、店铺目录与订单事实 ，避免脱离上下文的泛化回复。支持在线聊天一键人工接管、系统用户 ID 池防误触，并在「Agent 动态」全程追踪 网关接收 → 意图识别 → 上下文读取 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chemmhi/FishAgent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 491 --> 493
+    line [492, 492]
+```
+
+2026-12-10 492 → 2026-12-11 492（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8f4fffe66d19` · [字段定义](../../DATASET.md)*

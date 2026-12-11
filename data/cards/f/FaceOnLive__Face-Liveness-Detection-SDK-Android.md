@@ -41,6 +41,18 @@
 > L35: |**1:N identification** against the on-device gallery|`FaceGallery.identify`|
 > L37: |Passive liveness (anti-spoofing)|`face.liveness` · `FaceLimits.isLive`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FaceOnLive/Face-Liveness-Detection-SDK-Android 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 220 --> 222
+    line [221, 221]
+```
+
+2026-12-10 221 → 2026-12-11 221（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `db6a7d274bf4` · [字段定义](../../DATASET.md)*

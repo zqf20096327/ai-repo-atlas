@@ -41,6 +41,18 @@ Django REST 实现的 RAG 知识库后端：上传 PDF/TXT 后经 Celery 异步�
 > L8: asynchronously (extract, chunk, embed, page-aware) into PostgreSQL with
 > L67: - **Provider-agnostic AI layer.** Embeddings and LLMs sit behind small
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abolfazlrwm/docubot 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `571eaac83dc5` · [字段定义](../../DATASET.md)*

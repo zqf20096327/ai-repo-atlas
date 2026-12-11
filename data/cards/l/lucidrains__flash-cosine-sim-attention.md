@@ -46,12 +46,12 @@ lucidrains 维护的 PyTorch 库，以 Flash Attention 风格实现融合的余�
 ```mermaid
 xychart-beta
     title "lucidrains/flash-cosine-sim-attention 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 220 --> 222
     line [221, 221]
 ```
 
-2026-11-11 221 → 2026-12-10 221（+0）
+2026-11-12 221 → 2026-12-11 221（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 10,013 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
 
-**NVIDIA 的高效图像/视频生成模型库与训练推理管线**
+**面向开发者的高效图像/视频生成模型训练与推理代码库**
 
-SANA 是面向高分辨率图像与视频生成的效率导向代码库，提供完整训练与推理管线，覆盖 SANA、SANA-1.5、SANA-Sprint（一步/少步生成）、SANA-Video 系列、世界模型 SANA-WM、流式编辑 SANA-Streaming、SANA-Robot 及 Sol-RL 后训练配方等子项目。README 列出各版本模型权重、HuggingFace Demo、ComfyUI 节点、SGLang 服务支持、diffusers 集成，代码库采用 Apache 2.0 许可。面向生成模型研究者与开发者。
+NVIDIA Labs 维护的生成模型代码库，包含 SANA 系列图像与视频生成模型的完整训练和推理流水线，覆盖 SANA、SANA-1.5、SANA-Sprint、SANA-Video 多个版本，以及世界模型（SANA-WM）、流式编辑（SANA-Streaming）、机器人（SANA-Robot）分支和 Sol 推理引擎、Sol-RL 后训练配方。提供多尺度训练代码（DDP/FSDP、WebDataset）、模型权重发布、量化推理路径，并被 diffusers、ComfyUI、SGLang 生态接入。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ SANA 是面向高分辨率图像与视频生成的效率导向代码库，提供
 
 ## 能力要点
 
-- 提供图像与视频生成的完整训练与推理管线
-- 包含一步/少步生成（SANA-Sprint）与 4K 分辨率推理支持
-- 8bit/4bit 量化推理可在 8GB GPU 显存内运行
-- 模型已集成到 diffusers、ComfyUI 与 SGLang
+- 提供 SANA 系列图像与视频模型的训练与推理完整代码
+- 发布从 600M 到 5B 的多档模型权重与 2K/4K 分辨率模型
+- 支持 8bit/4bit 量化推理路径（如 8GB VRAM 运行 Sana）
+- Sol Engine 推理加速与 Sol-RL NVFP4 后训练配方
 
 ## 适用场景
 
-- 文本生成高分辨率图像与视频
-- 在消费级 GPU 上运行量化后的生成模型
-- 对生成模型进行 LoRA 微调或 RL 后训练
-- 通过 ComfyUI 工作流或 SGLang API 部署生成服务
+- 训练或微调自己的文生图/文生视频模型
+- 在消费级 GPU 上运行量化版 Sana 生成图像
+- 基于 SANA-WM 做世界模型与具身智能研究
+- 通过 SGLang 部署 OpenAI 兼容 API 服务
 
 ## 场景标签
 
-`图像生成` `视频生成` `微调` `模型量化` · 领域:内容生成
+`图像生成` `视频生成` `模型训练` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L29: **SANA** is an efficiency-oriented codebase for high-resolution image and video generation, providing complete trai
-> L3:  📚 Docs | SANA | SANA-1.5 | SANA-Sprint | SANA-Video | SANA-Video 2.0 | SANA-Video 2.5 | SANA-WM | SANA-Streaming | 
+> L30: **SANA** is an efficiency-oriented codebase for high-resolution image and video generation, providing complete trai
+> L53: - 🔥 [2026/02] 🚀 **SANA is now supported in SGLang!** High-performance serving with OpenAI-compatible API. [[Guidanc
+> L61: - ✅ [2025/11/6] 📺**SANA-Video** is merged into diffusers. How to use.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVlabs/Sana 星数(近 25 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 9795 --> 10032
-    line [9814, 9826, 9827, 9826, 9839, 9842, 9846, 9856, 9860, 9862, 9863, 9866, 9872, 9897, 9908, 9915, 9916, 9919, 9936, 9949, 9958, 9957, 9969, 9986, 10013]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 9808 --> 10031
+    line [9826, 9827, 9826, 9839, 9842, 9846, 9856, 9860, 9862, 9863, 9866, 9872, 9897, 9908, 9915, 9916, 9919, 9936, 9949, 9958, 9957, 9969, 9986, 10013, 10013]
 ```
 
-2026-11-11 9,814 → 2026-12-10 10,013（+199）
+2026-11-12 9,826 → 2026-12-11 10,013（+187）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a821e205a4b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `480a3289ebf5` · [字段定义](../../DATASET.md)*

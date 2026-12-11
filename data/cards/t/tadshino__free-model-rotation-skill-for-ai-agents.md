@@ -40,6 +40,18 @@
 > L3: **無料モデルを使い続けると必ずぶつかる3つの困りごとを、仕組みで楽にするAIエージェント向けスキル（SKILL.md）です。**
 > L42: - お使いのAIエージェント（Claude Code、Hermes Agent、Muse 等）のスキル置き場に `SKILL.md` を置くだけで、手順書として読み込まれます
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tadshino/free-model-rotation-skill-for-ai-agents 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-10 52 → 2026-12-11 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `10f08c822ea2` · [字段定义](../../DATASET.md)*

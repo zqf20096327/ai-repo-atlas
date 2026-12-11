@@ -41,6 +41,18 @@
 > L3: **A free Obsidian vault that teaches Claude Code (and other AI coding tools like Codex and Cursor) how to make Roblo
 > L45: |19 Resources|15|whats new in Roblox AI tools, AI skills and MCP servers, Studio plugins, Luau libraries, free asse
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adamdoesrobloxx/adam-does-roblox-vault 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6150715f593e` · [字段定义](../../DATASET.md)*

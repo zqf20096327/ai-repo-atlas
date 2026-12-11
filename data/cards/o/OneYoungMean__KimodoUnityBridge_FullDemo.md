@@ -40,13 +40,13 @@ Kimodo Unity Demo 主题标签含 ai、animation、unity、kimodo，README 仅�
 
 ```mermaid
 xychart-beta
-    title "OneYoungMean/KimodoUnityBridge_FullDemo 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "OneYoungMean/KimodoUnityBridge_FullDemo 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 24 --> 27
-    line [26, 25]
+    line [26, 25, 25]
 ```
 
-2026-11-11 26 → 2026-12-10 25（-1）
+2026-11-12 26 → 2026-12-11 25（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelpiano0/anima-local-studio 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "pixelpiano0/anima-local-studio 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 12
-    line [3, 11]
+    line [3, 11, 11]
 ```
 
-2026-12-09 3 → 2026-12-10 11（+8）
+2026-12-09 3 → 2026-12-11 11（+8）
 
 
 ---

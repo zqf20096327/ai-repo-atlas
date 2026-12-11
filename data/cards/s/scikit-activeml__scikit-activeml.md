@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "scikit-activeml/scikit-activeml 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    title "scikit-activeml/scikit-activeml 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-18", "2026-12-10", "2026-12-11"]
     y-axis "stars" 207 --> 211
-    line [208, 209, 210]
+    line [208, 209, 210, 210]
 ```
 
-2026-11-11 208 → 2026-12-10 210（+2）
+2026-11-12 208 → 2026-12-11 210（+2）
 
 
 ---

@@ -45,13 +45,13 @@ OpenMined 维护的 Python 库，为 PySyft（≥0.3）扩展 SMPC（安全多�
 
 ```mermaid
 xychart-beta
-    title "OpenMined/SyMPC 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "OpenMined/SyMPC 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 108 --> 111
-    line [109, 110]
+    line [109, 110, 110]
 ```
 
-2026-11-11 109 → 2026-12-10 110（+1）
+2026-11-12 109 → 2026-12-11 110（+1）
 
 
 ---

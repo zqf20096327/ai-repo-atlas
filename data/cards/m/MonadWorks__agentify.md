@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MonadWorks/agentify 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 40 --> 43
-    line [42, 41, 41]
+    title "MonadWorks/agentify 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-11 42 → 2026-12-10 41（-1）
+2026-11-12 41 → 2026-12-11 41（+0）
 
 
 ---

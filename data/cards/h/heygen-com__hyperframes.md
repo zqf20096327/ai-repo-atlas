@@ -2,15 +2,15 @@
 
 ⭐ 98,046 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
 
-**开源 AI 视频编辑框架：写 HTML 渲染 MP4，供人与 agent 使用**
+**开源 AI 视频编辑器：写 HTML 渲染 MP4，供人与 agent 使用**
 
-HeyGen 开源的 HTML 转 MP4 视频框架（Apache 2.0）：将 HTML、CSS、JavaScript、媒体与可寻址动画确定性渲染为视频，无需 React。提供三种使用方式：面向普通用户的 Studio 桌面应用（免费计划+Pro 订阅）、供 Claude Code/Codex 等编码 agent 安装的 9 个 skills（含约 450 个组件注册表、逐帧视频重建、五种风格模板），以及本地 CLI（init/preview/render）。要求 Node.js 22.19+ 与 FFmpeg，支持云端渲染与 AWS Lambda。
+HeyGen 出品的视频创作工具：底层是以 Apache 2.0 许可的开源框架，把 HTML、CSS、JavaScript、媒体与可 seek 的动画确定性渲染为 MP4，无需 React。提供四种使用方式：浏览器版 Studio、Mac/Windows/Linux 桌面 Studio（含内置 agent）、供 Claude Code/Codex/Cursor/Gemini CLI 等编码 agent 使用的 9 个 skills、以及可手动的 hyperframes CLI。Studio 免费计划含 agent 与一次性 20,000 积分，Pro 订阅（$25/月）增加视频/图像/语音/音乐模型与月度积分。运行要求 Node.js 22.19+ 与 FFmpeg，支持云端渲染或 AWS Lambda。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,17 +27,17 @@ HeyGen 开源的 HTML 转 MP4 视频框架（Apache 2.0）：将 HTML、CSS、Ja
 
 ## 能力要点
 
-- HTML/CSS/JS 确定性渲染为 MP4，支持可寻址动画
-- 9 个 agent skills：含 450 个组件注册表与逐帧视频重建
-- Studio 桌面应用支持 Mac/Windows/Linux
-- 支持云端渲染与 AWS Lambda
+- HTML/CSS/JS 到 MP4 的确定性渲染框架，Apache 2.0 许可
+- 9 个 agent skills 覆盖制作、CLI、组件库、媒体、逆向视频等环节
+- 提供浏览器版与桌面版 Studio，内置编辑 agent
+- 约 450 个可编辑的 blocks/components 注册表
 
 ## 适用场景
 
-- 用自然语言描述生成产品介绍或解说视频
-- 把已拍素材剪成带字幕配乐的社交媒体视频
-- 让编码 agent 重建任意视频为可编辑项目
-- 用代码做动效图表动画并接入自动化流水线
+- 把手机素材做成带字幕、音乐、文字钩子的社媒视频
+- 用自然语言让编码 agent 生成产品介绍或解说视频
+- 把任意已有视频重建为可逐帧编辑的 HyperFrames 项目
+- 用代码替代 After Effects 做可进入自动化流水线的动效
 
 ## 场景标签
 
@@ -45,22 +45,21 @@ HeyGen 开源的 HTML 转 MP4 视频框架（Apache 2.0）：将 HTML、CSS、Ja
 
 ## 证据(README 行号)
 
-> L26: HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake 
-> L28: Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and 
-> L127: The skills teach agents the HyperFrames production loop: plan the video, write valid HTML, wire seekable animation
+> L30: Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and 
+> L38: |**Your coding agent or the CLI**|Claude Code, Codex, Cursor, Gemini CLI and other agents, or the `hyperframes` CLI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "heygen-com/hyperframes 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 81271 --> 99571
-    line [82796, 83363, 83874, 84272, 84671, 85219, 85929, 86488, 86995, 87422, 87795, 88218, 88955, 90116, 90804, 91479, 92021, 92628, 93489, 94439, 95204, 95829, 96209, 96651, 97144, 98046]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 81895 --> 99514
+    line [83363, 83874, 84272, 84671, 85219, 85929, 86488, 86995, 87422, 87795, 88218, 88955, 90116, 90804, 91479, 92021, 92628, 93489, 94439, 95204, 95829, 96209, 96651, 97144, 98046, 98046]
 ```
 
-2026-11-11 82,796 → 2026-12-10 98,046（+15,250）
+2026-11-12 83,363 → 2026-12-11 98,046（+14,683）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `e9e015318027` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d6624047a803` · [字段定义](../../DATASET.md)*

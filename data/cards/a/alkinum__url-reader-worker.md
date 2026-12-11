@@ -40,6 +40,18 @@
 > L3: An URL reader like `jina-ai/reader` for AI Agents which can be deployed very easily as a Cloudflare Worker.
 > L15: This deploys the private `url-reader-parser` Worker first, then the public reader Worker. Wrangler also provisions 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alkinum/url-reader-worker 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-10 28 → 2026-12-11 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `38f4d7bdb9a4` · [字段定义](../../DATASET.md)*

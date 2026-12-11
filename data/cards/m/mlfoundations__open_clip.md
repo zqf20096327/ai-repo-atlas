@@ -2,9 +2,9 @@
 
 ⭐ 14,323 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
-**CLIP 对比学习模型的开源 PyTorch 实现，供训练与零样本推理**
+**CLIP 对比图文预训练模型的开源实现与训练库**
 
-OpenAI CLIP（对比语言-图像预训练）的开源 PyTorch 实现，另包含 CLAP 语言-音频模型与相关生成模型。提供预训练模型实例化接口（create_model_and_transforms、list_pretrained），支持加载本地路径与 Hugging Face Hub 权重，内置零样本评估、多标签零样本与线性探针辅助脚本，以及多进程训练栈（webdataset 数据、FSDP2、torch.compile）。要求 Python 3.9+ 与 PyTorch 2.6+；下游分类微调指向另一仓库 WiSE-FT。
+OpenAI CLIP 的开源 PyTorch 实现，除图文对比模型外还包含语言-音频（CLAP 2）模型及生成式变体，附带在 LAION-2B、DataComp-1B 等数据集上训练的多个预训练权重。提供模型实例化接口、zero-shot 评测与线性探针脚本、训练栈（FSDP2、torch.compile 策略、长度分桶）与回归测试。要求 Python 3.9+ 与 PyTorch 2.6+，通过 PyPI 安装，训练额外安装 training 依赖组；训练脚本对下游集成有迁移注意事项。
 
 ## 筛选速览
 
@@ -26,26 +26,24 @@ OpenAI CLIP（对比语言-图像预训练）的开源 PyTorch 实现，另包�
 
 ## 能力要点
 
-- 提供 CLIP/CLAP 等预训练模型的加载与零样本推理接口
-- 支持 LAION-2B、DataComp-1B 等数据源训练的多组预训练权重
-- 训练栈支持 webdataset、FSDP2、torch.compile 与长度分桶
-- 可选 audio 依赖组（open_clip_torch[audio]）支持旧 CLAP 模型
+- 提供多组预训练权重（LAION-2B/DataComp-1B 等）及 zero-shot 结果表
+- 包含 CLAP 2 变长音频-文本模型与生成式 GenLIP/GenLAP 训练配置
+- 支持变分辨率 NaFlex 图像塔与现代文本塔（RoPE/SwiGLU/RMSNorm）
+- zero-shot 多标签评测与 linear probe 辅助脚本
 
 ## 适用场景
 
-- 用预训练 CLIP 模型做图像-文本嵌入与零样本分类
-- 在自建图文对数据上训练对比学习模型
-- 加载本地或 Hugging Face 上的 open_clip 权重做推理
-- 用 CLAP 模型计算音频-文本共享嵌入
+- 加载预训练 CLIP/CLAP 模型做图文或音频-文本嵌入与 zero-shot 分类
+- 在大规模 webdataset 上自行训练对比语言-图像模型
+- 在下游分类任务上微调零样本模型（配合 WiSE-FT）
 
 ## 场景标签
 
-`模型训练` `多模态` · 领域:感知与多模态
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also 
-> L18: Experimental helper scripts for multilabel zero-shot evaluation (`scripts/multilabel_zeroshot.py`) and linear probe
 > L71: OpenCLIP requires Python 3.9+ and PyTorch 2.6+. Python 3.14 and 3.15 have been validated with PyTorch 2.15 for infe
 
 ## 星数曲线
@@ -53,13 +51,13 @@ OpenAI CLIP（对比语言-图像预训练）的开源 PyTorch 实现，另包�
 ```mermaid
 xychart-beta
     title "mlfoundations/open_clip 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 14251 --> 14329
-    line [14257, 14261, 14263, 14265, 14266, 14268, 14271, 14276, 14279, 14278, 14281, 14284, 14288, 14293, 14295, 14296, 14299, 14305, 14304, 14307, 14309, 14313, 14323]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 14255 --> 14329
+    line [14261, 14263, 14265, 14266, 14268, 14271, 14276, 14279, 14278, 14281, 14284, 14288, 14293, 14295, 14296, 14299, 14305, 14304, 14307, 14309, 14313, 14323, 14323]
 ```
 
-2026-11-11 14,257 → 2026-12-10 14,323（+66）
+2026-11-12 14,261 → 2026-12-11 14,323（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `38ae9a76e451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `abc7c02e96ce` · [字段定义](../../DATASET.md)*

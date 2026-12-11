@@ -46,12 +46,12 @@ Gatecreep 是一个由模型执行的审计 Skill，用于检查 Python AI Agent
 ```mermaid
 xychart-beta
     title "sinyookkkk/Gatecreep 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-11 3 → 2026-12-10 3（+0）
+2026-11-12 3 → 2026-12-11 3（+0）
 
 
 ---

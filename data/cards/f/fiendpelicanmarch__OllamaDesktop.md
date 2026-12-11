@@ -42,6 +42,18 @@ OllamaDesktop 是一个 Windows 原生桌面应用，为 Ollama 提供图形界�
 > L11: OllamaDesktop is a native Windows application that gives Ollama a modern graphical interface. Instead of relying on
 > L48: |Ollama|Must be installed and available on the PATH or in the default location|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fiendpelicanmarch/OllamaDesktop 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 591 --> 593
+    line [592, 592]
+```
+
+2026-12-10 592 → 2026-12-11 592（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `482e7d62f569` · [字段定义](../../DATASET.md)*

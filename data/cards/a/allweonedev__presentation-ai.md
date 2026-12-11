@@ -2,9 +2,9 @@
 
 ⭐ 3,091 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/allweonedev/presentation-ai) · [官网](https://presentation.allweone.com) · 组织维护
 
-**开源自托管 AI 演示文稿生成器，Gamma 替代**
+**开源 AI 演示文稿生成器：输入主题生成可编辑幻灯片**
 
-基于 Next.js/React/TypeScript 的 Web 应用，用户输入主题后先生成大纲、经确认再生成幻灯片，支持选择文本模型（OpenAI、Ollama、LM Studio）、语言、页数与联网搜索。提供 38 个内置主题、自定义主题、PPTX 主题导入、AI 配图、图表与媒体嵌入，可演示、录制、公开分享并导出 .pptx。部署需 Node.js 18+、PostgreSQL 与 Google 登录凭据，通过 pnpm 安装运行，属 ALLWEONE 平台组件，MIT 许可。
+基于 Next.js 的 Web 应用，用户提供主题后先生成大纲、审阅修改再生成幻灯片，支持选择文本模型、页数、语言、网页搜索开关与专业/休闲风格。提供 38 个内置主题与自定义主题创建、PPTX 主题导入、AI 图片生成、实时生成与自动保存；支持应用内演示、公开分享链接、录制与 .pptx 导出。部署需 Node.js 18+、PostgreSQL 数据库及 Google OAuth 凭据，图片幻灯片生成需 FAL API key，PPTX/PDF 导出等功能在 Roadmap 中标注为部分完成或未开始。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 大纲优先工作流：先生成可编辑大纲再生成幻灯片
-- 支持 OpenAI/Together AI/Ollama/LM Studio 等多种文本与图像模型
-- 38 个内置主题，支持自定义主题与 PPTX 主题导入
-- 演示模式、录制、公开分享与 .pptx 导出
+- Outline-First 工作流：生成大纲、审阅编辑后再生成幻灯片
+- 支持 Ollama 与 LM Studio 本地模型作为文本生成后端
+- 38 个内置主题，支持创建保存自定义主题与 PPTX 主题导入
+- 实时生成、自动保存、应用内演示与录制、.pptx 导出
 
 ## 适用场景
 
-- 自托管一个可自选模型的 AI 幻灯片生成服务
-- 用本地 Ollama/LM Studio 模型离线生成演示内容
-- 按品牌自定义主题并导出 PowerPoint 文件
+- 快速从主题生成可编辑的演示文稿初稿
+- 用本地模型离线生成幻灯片文本内容
+- 为品牌制作并复用自定义主题的演示模板
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L10: An open-source, AI-powered presentation generator alternative to Gamma.app that creates beautiful, customizable sli
-> L29: - **AI-Powered Content Generation**: Create complete presentations on any topic with AI
 > L63: |**AI Integration**|OpenAI API, Together AI, Ollama, LM Studio|
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "allweonedev/presentation-ai 星数(近 17 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3072 --> 3092
-    line [3074, 3073, 3074, 3075, 3077, 3079, 3078, 3081, 3082, 3081, 3082, 3085, 3086, 3087, 3086, 3089, 3091]
+    line [3073, 3074, 3075, 3077, 3079, 3078, 3081, 3082, 3081, 3082, 3085, 3086, 3087, 3086, 3089, 3091, 3091]
 ```
 
-2026-11-11 3,074 → 2026-12-10 3,091（+17）
+2026-11-12 3,073 → 2026-12-11 3,091（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `89d1747b0b23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f861a3dc3bbb` · [字段定义](../../DATASET.md)*

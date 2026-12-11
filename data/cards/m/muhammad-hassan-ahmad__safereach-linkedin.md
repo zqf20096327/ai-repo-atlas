@@ -41,6 +41,18 @@
 > L14: SafeReach is a Claude Code skill (an Agent Skill, `SKILL.md`). You tell your agent who you sell to, and it runs you
 > L8: **Grow on LinkedIn on autopilot without getting your account banned. Your AI agent runs your outreach at a human pac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhammad-hassan-ahmad/safereach-linkedin 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `005c621b3df5` · [字段定义](../../DATASET.md)*

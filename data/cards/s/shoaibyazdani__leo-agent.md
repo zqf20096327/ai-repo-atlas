@@ -41,6 +41,18 @@ LEO 是一个模块化、与供应商无关的个人自主智能体平台，提�
 > L3: A modular, provider-independent personal AI platform: durable tasks, layered
 > L207: The default server binds to `127.0.0.1`. High-risk actions require explicit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shoaibyazdani/leo-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0093858e221a` · [字段定义](../../DATASET.md)*

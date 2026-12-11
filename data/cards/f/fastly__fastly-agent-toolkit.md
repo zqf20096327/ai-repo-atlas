@@ -46,12 +46,12 @@ Fastly 官方发布的 Agent Skills 集合，以可移植 Agent Plugin 形式打
 ```mermaid
 xychart-beta
     title "fastly/fastly-agent-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-03", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-11 37 → 2026-12-10 38（+1）
+2026-11-12 37 → 2026-12-11 38（+1）
 
 
 ---

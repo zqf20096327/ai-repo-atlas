@@ -46,12 +46,12 @@ EkkoJS 是一个 ESM 优先的 JavaScript/TypeScript 运行时，由 Rust 宿主
 ```mermaid
 xychart-beta
     title "e-mc2-dev/ekkojs 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-11 10 → 2026-12-10 10（+0）
+2026-11-12 10 → 2026-12-11 10（+0）
 
 
 ---

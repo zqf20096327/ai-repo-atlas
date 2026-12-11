@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "trypear/pear-landing-page 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "trypear/pear-landing-page 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 116 --> 119
-    line [118, 117]
+    line [118, 117, 117]
 ```
 
-2026-11-11 118 → 2026-12-10 117（-1）
+2026-11-12 118 → 2026-12-11 117（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L9: The exporter downloads your messages directly from Kindroid, saves them locally, supports automatic resume after int
 > L23: The exporter uses Kindroid's documented API and accesses only conversations associated with your own account.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomsegura2/Kindroid-Chat-Exporter 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `88bd7a581500` · [字段定义](../../DATASET.md)*

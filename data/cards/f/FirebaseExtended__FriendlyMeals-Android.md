@@ -45,13 +45,13 @@ Firebase 官方 quickstart 示例应用（配合 Firebase Fundamentals 视频系
 
 ```mermaid
 xychart-beta
-    title "FirebaseExtended/FriendlyMeals-Android 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-10"]
-    y-axis "stars" 22 --> 29
-    line [23, 25, 26, 27, 28, 28]
+    title "FirebaseExtended/FriendlyMeals-Android 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-11"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28, 28]
 ```
 
-2026-11-11 23 → 2026-12-10 28（+5）
+2026-11-12 25 → 2026-12-11 28（+3）
 
 
 ---

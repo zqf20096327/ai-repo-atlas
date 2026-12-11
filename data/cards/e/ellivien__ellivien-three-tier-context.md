@@ -40,6 +40,18 @@ JavaScript 参考实现：将伴侣对话线程组织为三层——近 8 条消
 > L23: This repository is a self-supported reference implementation. It supplies pure
 > L24: context-selection and prompt-building functions plus a server-side OpenAI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ellivien/ellivien-three-tier-context 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-10 18 → 2026-12-11 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `125f895684a6` · [字段定义](../../DATASET.md)*

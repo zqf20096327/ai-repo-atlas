@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "csy-csy123/pr-review-agent-council 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-12-10"]
-    y-axis "stars" 87 --> 91
-    line [88, 89, 90, 90]
+    title "csy-csy123/pr-review-agent-council 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    y-axis "stars" 88 --> 91
+    line [89, 90, 90]
 ```
 
-2026-11-11 88 → 2026-12-10 90（+2）
+2026-11-12 89 → 2026-12-11 90（+1）
 
 
 ---

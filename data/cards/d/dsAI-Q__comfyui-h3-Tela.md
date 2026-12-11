@@ -41,6 +41,18 @@ ComfyUI 自定义节点插件，封装 sfumato-ai/tela 引擎以运行 MiniMax-H
 > L34: |**dsai H3 Tela 采样器 🐒**|一个节点覆盖 文生视频（T2VA）/ 首尾帧（FL2VA）/ 多模态参考（Ref2VA），参数全部中文|
 > L36: 采样节点输出 `images`（24 fps 的 IMAGE 批次）、`audio`（AUDIO）、`mp4`（成片路径）和 `video_latent`（H3 视频潜空间）。接 ComfyUI 自带的 **Create Vide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dsAI-Q/comfyui-h3-Tela 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c1738e10edda` · [字段定义](../../DATASET.md)*

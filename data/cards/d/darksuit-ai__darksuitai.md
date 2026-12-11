@@ -46,12 +46,12 @@ DarkSuitAI 是一个以 Go 编写的 agent 框架，作为单一依赖编译为�
 ```mermaid
 xychart-beta
     title "darksuit-ai/darksuitai 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-11 10 → 2026-12-10 10（+0）
+2026-11-12 10 → 2026-12-11 10（+0）
 
 
 ---

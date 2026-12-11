@@ -46,12 +46,12 @@ vibops-mcp 是连接 AI 助手与 VibOps 平台的 MCP 服务器，通过 pip �
 ```mermaid
 xychart-beta
     title "VibOpsai/vibops-mcp 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-11 20 → 2026-12-10 20（+0）
+2026-11-12 20 → 2026-12-11 20（+0）
 
 
 ---

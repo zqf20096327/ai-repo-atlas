@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FireFistisDead/pdf-qa-bot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "FireFistisDead/pdf-qa-bot 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 14 --> 17
-    line [16, 15]
+    line [16, 15, 15]
 ```
 
-2026-11-11 16 → 2026-12-10 15（-1）
+2026-11-12 16 → 2026-12-11 15（-1）
 
 
 ---

@@ -43,12 +43,12 @@ FIAP 高校 'Disruptive Architectures: IA e IoT' 课程的教学仓库，存放�
 ```mermaid
 xychart-beta
     title "arnaldojr/DisruptiveArchitectures 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-11 26 → 2026-12-10 26（+0）
+2026-11-12 26 → 2026-12-11 26（+0）
 
 
 ---

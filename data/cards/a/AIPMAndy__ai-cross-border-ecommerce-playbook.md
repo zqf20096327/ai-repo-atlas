@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/ai-cross-border-ecommerce-playbook 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-11-27", "2026-12-10"]
+    title "AIPMAndy/ai-cross-border-ecommerce-playbook 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-11 4 → 2026-12-10 7（+3）
+2026-11-12 4 → 2026-12-11 7（+3）
 
 
 ---

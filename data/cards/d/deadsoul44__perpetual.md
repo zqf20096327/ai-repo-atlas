@@ -41,6 +41,18 @@ PerpetualBooster 是一个梯度提升机（GBM）实现，通过 `budget` 参�
 > L19: PerpetualBooster is a gradient boosting machine (GBM) that doesn't need hyperparameter optimization unlike other GB
 > L25: - **Comprehensive Objectives:** Fully supports Classification (Binary & Multi-class), Regression, and Ranking tasks
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deadsoul44/perpetual 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 720 --> 722
+    line [721, 721]
+```
+
+2026-12-10 721 → 2026-12-11 721（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `81b54c1a7307` · [字段定义](../../DATASET.md)*

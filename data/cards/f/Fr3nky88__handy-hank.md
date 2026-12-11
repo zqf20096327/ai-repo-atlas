@@ -45,13 +45,13 @@ Handy Hank 是一个 Python CLI：编码代理（Claude Code、Codex CLI 等）�
 
 ```mermaid
 xychart-beta
-    title "Fr3nky88/handy-hank 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "Fr3nky88/handy-hank 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 9
-    line [3, 4, 7, 8]
+    line [3, 4, 7, 8, 8]
 ```
 
-2026-12-06 3 → 2026-12-10 8（+5）
+2026-12-06 3 → 2026-12-11 8（+5）
 
 
 ---

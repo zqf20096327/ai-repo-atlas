@@ -41,6 +41,18 @@ CoreGold 平台的使用教程：用户以 USDT（TRON/TRC20）充值，申请�
 > L5: **AI Compute & Robotics Supply Chains Surge: How Hardware Builders & Sourcing Teams Manage Cross-Border Spend with C
 > L12: ## Deep Dive: 6 Practical Habits for Hardware Startups & Sourcing Teams
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-10 26 → 2026-12-11 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `e49fb7bb3083` · [字段定义](../../DATASET.md)*

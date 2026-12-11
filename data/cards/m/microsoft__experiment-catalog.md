@@ -42,6 +42,18 @@
 > L35: |**catalog**|ASP.NET Core API that stores experiment data in Azure Blob Storage|
 > L36: |**MCP interface**|MCP tools hosted by the catalog API for project, experiment, and analysis actions|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/experiment-catalog 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `04c1ec8eec1d` · [字段定义](../../DATASET.md)*

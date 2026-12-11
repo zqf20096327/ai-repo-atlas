@@ -41,6 +41,18 @@
 > L46: You describe a task once. Your planner hands it to whole sessions: Gemini Deep Research writes evidence.md, Claude 
 > L48: 1. **You give a task**, a folder and the products the planner may use.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hejiaz/native-ai-coordinator 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f4ca767d8b5a` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/serverless-chat-langchainjs 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 867 --> 871
-    line [868, 870, 869, 870, 870]
+    title "Azure-Samples/serverless-chat-langchainjs 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-21", "2026-12-07", "2026-12-11"]
+    y-axis "stars" 868 --> 871
+    line [870, 869, 870, 870]
 ```
 
-2026-11-11 868 → 2026-12-10 870（+2）
+2026-11-12 870 → 2026-12-11 870（+0）
 
 
 ---

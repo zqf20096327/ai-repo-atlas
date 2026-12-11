@@ -46,12 +46,12 @@ MathWorks 教学资源库的课程模块，含 4 个交互式 MATLAB live script
 ```mermaid
 xychart-beta
     title "MathWorks-Teaching-Resources/Machine-Learning-for-Regression 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-11 24 → 2026-12-10 24（+0）
+2026-11-12 24 → 2026-12-11 24（+0）
 
 
 ---

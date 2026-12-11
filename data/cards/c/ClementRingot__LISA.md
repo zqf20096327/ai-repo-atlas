@@ -45,12 +45,12 @@ LISA 是一个 Model Context Protocol 服务器，让 Claude、Cursor、VS Code 
 ```mermaid
 xychart-beta
     title "ClementRingot/LISA 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    x-axis ["2026-12-09", "2026-12-11"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-10 10（+0）
+2026-12-09 10 → 2026-12-11 10（+0）
 
 
 ---

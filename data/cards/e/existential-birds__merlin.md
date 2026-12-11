@@ -41,6 +41,18 @@
 > L5: Native Rust + Metal text-only LLM inference engine for Apple Silicon. Loads Hugging Face BF16 and MLX quantized safe
 > L63: - **Server (`merlin serve`):** OpenAI-compatible `POST /v1/chat/completions` (sync + SSE, `enable_thinking`), `POST
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "existential-birds/merlin 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5563dd17157d` · [字段定义](../../DATASET.md)*

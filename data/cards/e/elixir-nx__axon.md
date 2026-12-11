@@ -2,9 +2,9 @@
 
 ⭐ 1,697 · Elixir · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/elixir-nx/axon) · 组织维护
 
-**Elixir 语言神经网络库：基于 Nx 构建与训练深度学习模型**
+**Elixir 开发者用 Nx 构建和训练神经网络**
 
-面向 Elixir 开发者的神经网络库，构建于 Nx 之上，提供三层 API：底层函数式 API（激活、初始化、层、损失、指标的 defn 实现）、高层模型创建 API（模型即 Elixir 结构，可初始化与预测）以及受 PyTorch Ignite 启发的训练 API（Axon.Loop）。优化由 Polaris 提供且不依赖 Axon 模型本身。所有方法基于 Nx 张量，可用任意 Nx 编译器/后端 JIT 或 AOT 编译，并可导出为 ONNX、TensorFlow Lite 格式。通过 mix 依赖安装，实际负载建议搭配 EXLA 等 Nx 编译器。分布式训练循环为计划中功能。
+基于 Nx 的 Elixir 神经网络库，由三部分组成：Functional API（defn 形式的激活、初始化、层、损失、指标等基础实现）、Model Creation API（模型初始化与应用）、Training API（受 PyTorch Ignite 启发的训练循环）。所有 API 解耦，可独立使用；优化 API 由 Polaris 提供。网络可经任意 Nx 编译器/后端做 JIT/AOT 编译，并可转换为 TensorFlow Lite 与 ONNX 格式。安装需 Elixir 环境，通过 mix 依赖引入，实用负载建议搭配 EXLA 编译器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 函数式/模型创建/训练三层解耦 API
-- 全部实现为 defn，可由任意 Nx 编译器或后端加速
-- 支持导出 ONNX 与 TensorFlow Lite 格式
-- 训练 API 受 PyTorch Ignite 启发，可挂载指标与事件处理器
+- 三层解耦 API：Functional / Model Creation / Training，可独立使用
+- 基于 defn 实现，可用任意 Nx 编译器或后端加速
+- 支持导出为 TensorFlow Lite 与 ONNX 格式
+- 优化 API 依赖 Polaris，可优化任意可微目标函数
 
 ## 适用场景
 
-- 在 Elixir 项目中定义与训练神经网络
-- 将 Axon 模型编译为 ONNX/TFLite 以便部署
-- 优化任意可微分目标函数（经 Polaris）
+- 在 Elixir 项目中定义、训练和运行神经网络
+- 将模型转换为 ONNX/TensorFlow Lite 供其他平台使用
+- 用 Training API 搭建带指标与事件处理的训练循环
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: Nx-powered Neural Networks for Elixir.
-> L21: At the lowest-level, Axon consists of a number of modules with functional implementations of common methods in deep
+> L13: Axon provides abstractions that enable easy integration while maintaining a level of separation between each compon
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "elixir-nx/axon 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-11"]
     y-axis "stars" 1696 --> 1700
     line [1699, 1697, 1698, 1697, 1697]
 ```
 
-2026-11-11 1,699 → 2026-12-10 1,697（-2）
+2026-11-12 1,699 → 2026-12-11 1,697（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b92e5a6336f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `abe9eb5e86c1` · [字段定义](../../DATASET.md)*

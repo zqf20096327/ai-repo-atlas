@@ -46,13 +46,13 @@ RecA 是针对预训练统一多模态模型（UMMs）的自监督后训练方�
 
 ```mermaid
 xychart-beta
-    title "HorizonWind2004/reconstruction-alignment 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-12-10"]
+    title "HorizonWind2004/reconstruction-alignment 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-18", "2026-12-10", "2026-12-11"]
     y-axis "stars" 418 --> 422
-    line [419, 420, 421]
+    line [419, 420, 421, 421]
 ```
 
-2026-11-11 419 → 2026-12-10 421（+2）
+2026-11-12 419 → 2026-12-11 421（+2）
 
 
 ---

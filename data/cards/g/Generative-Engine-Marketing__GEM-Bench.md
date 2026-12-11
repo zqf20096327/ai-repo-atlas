@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Generative-Engine-Marketing/GEM-Bench 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-22", "2026-12-10"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    title "Generative-Engine-Marketing/GEM-Bench 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-12-11"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23, 23]
 ```
 
-2026-11-11 20 → 2026-12-10 23（+3）
+2026-11-12 21 → 2026-12-11 23（+2）
 
 
 ---

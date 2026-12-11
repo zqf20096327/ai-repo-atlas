@@ -40,6 +40,18 @@
 > L8: 随着头部大厂将大模型直接嵌入短视频、短剧与内容创作中枢，海外内容创作者、TikTok 跨境团队与短剧出海工作室的竞争也全面升级：一方面要订阅海外一线 AI 剧本、配音、视频生成与多语种本地化 SaaS；另一方面要在 **TikTok
 > L32: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `3d361e25167b` · [字段定义](../../DATASET.md)*

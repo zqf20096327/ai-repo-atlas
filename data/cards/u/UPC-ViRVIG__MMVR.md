@@ -44,12 +44,12 @@ SCA 2022 论文《Combining Motion Matching and Orientation Prediction to Animat
 ```mermaid
 xychart-beta
     title "UPC-ViRVIG/MMVR 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-11 76 → 2026-12-10 76（+0）
+2026-11-12 76 → 2026-12-11 76（+0）
 
 
 ---

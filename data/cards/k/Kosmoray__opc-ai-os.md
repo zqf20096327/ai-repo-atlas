@@ -41,6 +41,18 @@
 > L83: Compatible out of the box with **Claude Code**, **Gemini CLI / Antigravity**, **OpenAI Codex CLI**, **Cursor**, **W
 > L58: |`scripts/dayan_skill_finder.py`|Catalog CLI|Offline full-text search across all 180 bundled domain skills|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kosmoray/opc-ai-os 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `35e67d7fc5a9` · [字段定义](../../DATASET.md)*

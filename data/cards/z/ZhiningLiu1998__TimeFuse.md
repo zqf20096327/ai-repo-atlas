@@ -40,6 +40,18 @@
 > L3: **TimeFuse is an ensemble time series forecasting framework that adaptively fuses multiple models at the sample leve
 > L4: We extract the meta-features of the input time series and use them to learn a fusion model that dynamically combines
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZhiningLiu1998/TimeFuse 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-10 34 → 2026-12-11 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ff3c1fe077bb` · [字段定义](../../DATASET.md)*

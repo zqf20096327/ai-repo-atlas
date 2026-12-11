@@ -44,12 +44,12 @@ Sendbird 公司的 Delight AI agent 产品配套仓库：提供 JavaScript（Rea
 ```mermaid
 xychart-beta
     title "sendbird/delight-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-11 22 → 2026-12-10 22（+0）
+2026-11-12 22 → 2026-12-11 22（+0）
 
 
 ---

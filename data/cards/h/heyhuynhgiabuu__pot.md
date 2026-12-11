@@ -42,6 +42,18 @@
 > L5: Every bot has its own role, memory, conversation, workspace, and isolated Gondolin Linux VM. You run Pot on your own
 > L69: - **Bots & team.** Create bots from scratch, from a template file, or from **5 starter presets**; rename, pin, hide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heyhuynhgiabuu/pot 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d33422413fe` · [字段定义](../../DATASET.md)*

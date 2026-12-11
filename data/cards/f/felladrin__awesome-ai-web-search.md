@@ -2,9 +2,9 @@
 
 ⭐ 1,542 · HTML · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
 
-**AI 联网搜索软件清单：开源/闭源/Agent 搜索 API 三表收录**
+**AI 网页搜索软件的策展清单：按时间线收录开源/闭源产品**
 
-一份以时间线组织的策展清单，收录结合 LLM 与网络搜索能力的软件，分三个板块：开源软件（含 Demo/截图/主页预览链接）、闭源产品、以及可接入自建 AI Agent 的网页搜索 API/构建块（部分提供 MCP server）。每条目按首次提交日期排列，覆盖三类用例：LLM 摘要式搜索、带 function calling 联网功能的聊天、Agent 驱动的深度研究报告生成。清单托管于 Hugging Face Space，限定通用网页搜索，不含学术论文、代码仓库等垂直领域搜索 API。
+聚焦 LLM 与网页搜索结合的软件清单，按时间线组织为三个板块：开源软件（约 80 项，附 Demo/截图链接）、闭源产品（约 45 项）、可接入自建 agent 的网页搜索 API/MCP 工具（约 47 项），覆盖 LLM 摘要搜索、带 function calling 的对话搜索、agent 驱动的研究报告生成三类用途，并注明领域专用搜索 API 不在收录范围。清单托管于 Hugging Face Spaces。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 开源/闭源/Agent 搜索 API 三个板块的时间线列表
-- 每条开源条目附 Demo、截图或主页预览链接
-- 区分端用户应用与面向 Agent 的搜索 API 构建块
-- 限定通用网页搜索，声明垂直领域搜索不在范围内
+- 按时间线收录开源与闭源 AI 网页搜索软件
+- 单列面向 AI Agent 的网页搜索 API/抓取工具板块
+- 三类用途分类：LLM 摘要搜索、function calling 对话搜索、agent 研究报告
+- 托管于 Hugging Face Spaces 提供在线浏览
 
 ## 适用场景
 
-- 想找能联网搜索并生成摘要答案的开源软件时按时间线浏览
-- 为自建 AI Agent 挑选可接入的网页搜索 API 或 MCP 工具
-- 了解 LLM 联网搜索产品的发布时间脉络
+- 为搭建 AI 搜索应用挑选可参考的开源项目
+- 为自建 agent 挑选网页搜索 API 或 MCP 工具
+- 了解 AI 搜索产品的发展脉络与生态分布
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AI-powered web search software, focusing on the intersection of Large Language Models (LLMs) and w
-> L150: Web-search APIs you can wire into your own AI agents by pointing the agent at the API docs, or via an MCP server w
-> L152: Focused on general-purpose web search; domain-specific search APIs (academic papers, code repos, jobs, etc.) are o
+> L5: The list is organized as a timeline, containing software that support the following use cases:
+> L148: ## Tools for AI Agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "felladrin/awesome-ai-web-search 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1513 --> 1544
-    line [1515, 1516, 1518, 1519, 1520, 1522, 1521, 1524, 1525, 1526, 1528, 1529, 1531, 1533, 1535, 1536, 1537, 1540, 1542]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1514 --> 1544
+    line [1516, 1518, 1519, 1520, 1522, 1521, 1524, 1525, 1526, 1528, 1529, 1531, 1533, 1535, 1536, 1537, 1540, 1542, 1542]
 ```
 
-2026-11-11 1,515 → 2026-12-10 1,542（+27）
+2026-11-12 1,516 → 2026-12-11 1,542（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a01810ef34a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a25fd9ca6e39` · [字段定义](../../DATASET.md)*

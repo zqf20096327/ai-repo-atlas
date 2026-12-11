@@ -40,6 +40,18 @@ Android 应用，在手机本地运行 Qwen4-35B-A3B（NVFP4）离线语音与�
 > L7:  Offline voice and text chat for Android running Qwen4-35B-A3B (NVFP4) completely on device
 > L33: No server and no cloud calls: the 35B language model, speech recognition and spoken replies all run on the phone.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThinkOffApp/tensorfold-android 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `bd2cf7bfd1e8` · [字段定义](../../DATASET.md)*

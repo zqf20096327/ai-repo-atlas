@@ -42,6 +42,18 @@
 > L46: - **A task queue on GitHub issues** (`scripts/task.sh`): statuses as labels, race-safe claims as commits on `claim/
 > L81: You don't need a custom orchestrator, database, or always-on server to run autonomous agents. Everything an agent n
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rawmahn/brain-core 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-10 15 → 2026-12-11 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8acfd33e8ac4` · [字段定义](../../DATASET.md)*

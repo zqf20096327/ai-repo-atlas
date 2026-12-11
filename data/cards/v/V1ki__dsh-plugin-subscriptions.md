@@ -2,9 +2,9 @@
 
 ⭐ 669 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护
 
-**将 ChatGPT/Claude/Grok 等订阅转为 DeepSeek Harness 模型接入源的插件**
+**把 ChatGPT/Claude/Grok 等订阅转为 DeepSeek Harness 的 LLM 供应商插件**
 
-面向 DeepSeek Harness（DSH）的 web 插件：让用户以 ChatGPT (Codex)、Claude、Grok (X Premium)、GitHub Copilot、Google Antigravity 五类订阅账号登录，无需 API key 即可把这些模型接入 DSH 会话。支持浏览器 OAuth / GitHub 设备码 / Claude Code 凭据导入三种登录方式，令牌本地存储并自动刷新；提供多账号池与配额感知的故障切换、实时配额显示、26 周用量热力图仪表盘，以及 web_search、x_search、image_generate、video_generate 内置工具。
+DeepSeek Harness 的插件，将 ChatGPT (Codex)、Claude、Grok (X Premium)、GitHub Copilot 与 Google AI Ultra 五种订阅账号接入为 LLM 供应商，无需 API key：浏览器 OAuth 或设备码登录，Claude 可从 Claude Code 会话导入凭据。提供多账号池与按供应商故障切换（quota_aware/priority）、订阅内置工具（Codex web_search、Grok X 搜索、GPT/Grok 图像生成与 Grok 视频生成）、实时配额状态栏与 26 周用量仪表盘。凭据以 0600 权限存于本地并自动刷新；需 DSH >=0.2.0-rc.2。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五种订阅源接入，零 API key，浏览器 OAuth 登录
-- 多账号池与按 provider 的配额感知故障切换
-- 内置 Codex web_search、Grok x_search、图像生成与视频生成工具
-- 用量仪表盘：26 周 UTC 热力图、按模型/账号筛选
+- 五种订阅账号 OAuth 登录即可作为 LLM 供应商，无需 API key
+- 多账号池与按供应商自动故障切换、429 限流等待
+- 订阅内置工具：web_search、x_search、image_generate、video_generate
+- 实时配额显示与用量仪表盘（26 周热力图、配额周期图表）
 
 ## 适用场景
 
-- 把已订阅的 ChatGPT/Claude/Grok 账号接入 DSH 会话使用
-- 多账号轮换以应对单账号配额限制
-- 追踪各订阅账号的 token 用量与配额周期
+- 已有 ChatGPT/Claude/Grok 订阅，想在 DeepSeek Harness 会话中直接调用
+- 为多个订阅账号配置配额感知的自动切换
+- 查看各订阅账号的 token 用量与配额周期
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L5: Use your **ChatGPT (Codex)**, **Claude**, **Grok (X Premium)**, **GitHub Copilot**, and **Google Antigravity** subsc
-> L68: ## Providers
-> L95: > **DSH compatibility:** Requires DSH `>=0.2.0-rc.2` (DSH `0.1.x` is no longer supported). See Development & DSH co
+> L5: Use your **ChatGPT (Codex)**, **Claude**, **Grok (X Premium)**, **GitHub Copilot**, and **Google AI Ultra** subscrip
+> L10: - **Multi-account pools & rate-limit resilience** — automatic per-provider failover (`quota_aware`, `quota_normaliz
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "V1ki/dsh-plugin-subscriptions 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 587 --> 676
-    line [594, 599, 603, 605, 608, 618, 620, 622, 628, 629, 630, 632, 633, 640, 642, 644, 646, 656, 658, 659, 661, 665, 669]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 592 --> 676
+    line [599, 603, 605, 608, 618, 620, 622, 628, 629, 630, 632, 633, 640, 642, 644, 646, 656, 658, 659, 661, 665, 669, 669]
 ```
 
-2026-11-11 594 → 2026-12-10 669（+75）
+2026-11-12 599 → 2026-12-11 669（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e97a3da61002` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `377ff0f03538` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "funAgent/build-claude-code-cli 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "funAgent/build-claude-code-cli 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 62 --> 65
-    line [64, 63, 64]
+    line [64, 63, 64, 64]
 ```
 
-2026-11-11 64 → 2026-12-10 64（+0）
+2026-11-12 64 → 2026-12-11 64（+0）
 
 
 ---

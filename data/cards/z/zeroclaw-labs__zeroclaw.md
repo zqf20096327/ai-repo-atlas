@@ -2,9 +2,9 @@
 
 ⭐ 33,725 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zeroclaw-labs/zeroclaw) · [官网](https://www.zeroclaw.com/) · 组织维护
 
-**单二进制 Rust agent 运行时：自托管多渠道个人 AI 助手**
+**自托管个人 AI 助手运行时：单 Rust 二进制部署**
 
-ZeroClaw 是以单个 Rust 二进制发布的 agent 运行时：配置后在本机运行，接入约 20 余家 LLM 提供商（Anthropic、OpenAI、本地 Ollama 及任意 OpenAI 兼容端点，支持回退链），通过 30+ 渠道（Discord、Telegram、Matrix、邮件、webhook、CLI）收发消息，并以工具（shell、浏览器、HTTP、GPIO 硬件、自定义 MCP 服务器）执行动作。默认自治级别为 supervised：中风险操作需审批、高风险被阻止，配合 Landlock/Bubblewrap/Seatbelt/Docker 沙箱与加密工具凭据。TOML 单文件配置，可注册为 systemd/launchctl/Windows 服务常驻。
+ZeroClaw 是一个 agent 运行时，以单个 Rust 二进制形式配置运行。它接入 LLM 提供商（Anthropic、OpenAI、本地 Ollama 等约 20 个），通过 30+ 通道（Discord、Telegram、Matrix、邮件、语音、webhook、CLI）收发消息，经工具（shell、浏览器、HTTP、GPIO 硬件、MCP 服务器）执行动作。默认自主级别为 supervised，中风险操作需批准，支持工作区边界、OS 级沙箱与工具收据；提供 TOML 配置、systemd 服务注册与 Web dashboard。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ ZeroClaw 是以单个 Rust 二进制发布的 agent 运行时：配置后在本�
 
 ## 能力要点
 
-- 单一 Rust 二进制运行时，密钥与数据留在本机
-- Provider 可插拔（Anthropic/OpenAI/Ollama/OpenAI 兼容端点）并带回退链路由
-- 30+ 消息渠道与工具体系（shell/浏览器/HTTP/GPIO/MCP）
-- supervised 默认自治、OS 级沙箱与加密工具凭据
+- 单 Rust 二进制的 agent 运行时，本地持有密钥与数据
+- 30+ 消息通道与 20 个左右可插拔模型提供商，含 fallback 路由
+- supervised 自主级别、OS 级沙箱（Landlock/Bubblewrap/Seatbelt/Docker）与工具收据
+- GPIO/I2C/SPI/USB 硬件外设支持（Raspberry Pi、STM32、Arduino、ESP32）
 
 ## 适用场景
 
-- 在自己机器上部署跨 Discord/Telegram/邮件等渠道的 AI 助手
-- 以 CLI 交互对话并让 agent 执行 shell/浏览器工具操作
-- 在树莓派/ESP32 等设备上通过 GPIO/I2C/SPI 驱动硬件
+- 在自有机器上部署跨 Discord/Telegram/邮件的私人助手
+- 通过 TOML 配置切换本地 Ollama 或云端提供商并设置 fallback
+- 在树莓派/ESP32 上驱动 GPIO/I2C/SPI 外设的 agent 项目
 
 ## 场景标签
 
@@ -44,21 +44,20 @@ ZeroClaw 是以单个 Rust 二进制发布的 agent 运行时：配置后在本�
 ## 证据(README 行号)
 
 > L21: ZeroClaw is an agent runtime — a single Rust binary you configure and run. It talks to LLM providers (Anthropic, Op
-> L67: - **Provider-agnostic** — model providers are pluggable. Configure Anthropic, OpenAI, local Ollama, or any OpenAI-c
-> L68: - **Security-first, with escape hatches** — default autonomy is `supervised`: medium-risk ops require approval, hig
+> L69: - **Provider-agnostic** — model providers are pluggable. Configure Anthropic, OpenAI, local Ollama, or any OpenAI-c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zeroclaw-labs/zeroclaw 星数(近 25 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 33285 --> 33765
-    line [33325, 33341, 33354, 33364, 33378, 33377, 33394, 33413, 33508, 33535, 33556, 33573, 33590, 33615, 33635, 33643, 33650, 33657, 33669, 33673, 33681, 33688, 33697, 33707, 33725]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 33303 --> 33763
+    line [33341, 33354, 33364, 33378, 33377, 33394, 33413, 33508, 33535, 33556, 33573, 33590, 33615, 33635, 33643, 33650, 33657, 33669, 33673, 33681, 33688, 33697, 33707, 33725, 33725]
 ```
 
-2026-11-11 33,325 → 2026-12-10 33,725（+400）
+2026-11-12 33,341 → 2026-12-11 33,725（+384）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `13bcd9743c6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7d3973f21af7` · [字段定义](../../DATASET.md)*

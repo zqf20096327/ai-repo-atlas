@@ -41,6 +41,18 @@
 > L9: - **People who train or test models on drawings** and need to know which sets are labelled, which
 > L11: - **People who need real sheets to try a tool on**: full multi-trade building sets, standard
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AimadLakSD/construction-drawing-datasets 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `ddbd90079fad` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Hugging Face 维护的 Swift 实现，实现 Jinja2 模板引擎的一个子集�
 
 ```mermaid
 xychart-beta
-    title "huggingface/swift-jinja 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    title "huggingface/swift-jinja 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 137 --> 141
-    line [138, 139, 140]
+    line [138, 139, 140, 140]
 ```
 
-2026-11-11 138 → 2026-12-10 140（+2）
+2026-11-12 138 → 2026-12-11 140（+2）
 
 
 ---

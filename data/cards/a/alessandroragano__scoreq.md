@@ -41,6 +41,18 @@ SCOREQ 是基于预训练编码器（SCOREQ 损失）的语音质量评估框架
 > L5: This repo provides four speech quality metrics trained with the SCOREQ framework.
 > L35: SCOREQ is hosted on PyPi and uses ONNX Runtime inference by default. This removes the need for heavy dependencies l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alessandroragano/scoreq 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
+```
+
+2026-12-10 125 → 2026-12-11 125（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c621979ac717` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: Community-maintained AI skills for Three.js. Help coding agents build scenes and games, load models, write shaders a
 > L7: Uses the Agent Skills format. Install with the skills CLI for Claude Code, Cursor, Codex, and other supported agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cesartevisual/threejs-skills 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-10 33 → 2026-12-11 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0bfcbc8ac859` · [字段定义](../../DATASET.md)*

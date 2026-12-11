@@ -41,6 +41,18 @@
 > L28: 构建本地 AI 记忆与企业私有知识检索时，开发者往往被迫在两个极端间妥协：传统 HNSW 向量集群在千万级规模下吃掉 **128–256 GB 内存与高额 GPU 显存**；而明文 JSON/SQLite 无法防篡改、做不到合规级
 > L30: **CrystalStore（晶体存储引擎 `v0.5.0`）** 由 **东营昕睿信息科技有限公司（Xinrui InfoTech Co., Ltd.）** 开源，以 **0 第三方 crate、仅 `473 KiB` Pyth
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xinruixinxi/crystal-store 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ff763a9c2531` · [字段定义](../../DATASET.md)*

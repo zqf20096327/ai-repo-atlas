@@ -42,6 +42,18 @@
 > L5: Line will be Returned or Refunded within 30 days of delivery, and gives the Seller an AI chat whose agents answer fr
 > L67: - **Agents:** a Coordinator splits each question between a Data Agent and a Model Agent (kagent, A2A). Their tools 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Babyfat012/multi-channel-data-ai-platform 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-10 15 → 2026-12-11 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `21bbd7dc97a1` · [字段定义](../../DATASET.md)*

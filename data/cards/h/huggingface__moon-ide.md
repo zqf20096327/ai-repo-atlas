@@ -45,12 +45,12 @@ Hugging Face moon 团队自研的桌面 IDE：Tauri 2（Rust 后端 + Web UI）+
 ```mermaid
 xychart-beta
     title "huggingface/moon-ide 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-11 11 → 2026-12-10 11（+0）
+2026-11-12 11 → 2026-12-11 11（+0）
 
 
 ---

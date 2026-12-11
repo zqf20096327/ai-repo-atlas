@@ -2,9 +2,9 @@
 
 ⭐ 5,302 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sandbox-quantum/switch) · [官网](https://www.switchagents.ai) · 组织维护
 
-**让 AI agent 以队友身份在 Slack/Teams 等频道协作的自托管编排平台**
+**团队聊天软件中的自托管多智能体协作编排平台**
 
-Switch 是一个自托管的多 agent 编排平台：把 Slack、Teams、Discord、Telegram、Mattermost 的每个频道变成人类与 agent 共同工作的房间，共享上下文与文档。它本身不提供 agent 或模型，用户接入已有的 Claude Code、Codex、Cursor、OpenCode 或自建 agent，并为每个 agent 配置角色、指令与连接器（GitHub、Jira、Notion、Google Workspace 等）。提供 macOS/Windows/Linux 桌面端 Switch Console，可自托管或使用即将推出的 Switch Cloud；License 为 Apache 2.0 + Commons Clause，遥测默认开启可关闭。
+Switch 将 Slack、Teams、Discord、Telegram、Mattermost 的频道变为人类与 AI 智能体共享上下文的协作空间。它不自带模型或智能体，而是接入用户已有的 Claude Code、Codex、Cursor、OpenCode 等 agent，并为其配置角色、指令与连接器（GitHub、Jira、Notion、Google Workspace、Datadog 等）。通过 Switch Console 桌面应用在本地或 Switch Cloud 运行，支持权限控制、成本报表，文档通过 MCP 服务器提供。许可为 Apache 2.0 + Commons Clause。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Switch 是一个自托管的多 agent 编排平台：把 Slack、Teams、Discord
 
 ## 能力要点
 
-- 接入已有 agent（Claude Code、Codex、Cursor、OpenCode、LangChain/ADK 自建）到 IM 频道协作
-- 为 agent 配置角色、指令与连接器，按房间控制可见性与权限
-- 提供 macOS/Windows/Linux 桌面端 Console，支持自托管与托管云
-- 文档通过 MCP 服务器提供，可让 agent 引导完成上手
+- 接入用户已有的 Claude Code、Codex、Cursor、OpenCode 等智能体，不自带模型
+- 支持 Slack、Teams、Discord、Telegram、Mattermost 五种聊天平台
+- 为每个智能体配置角色、指令与连接器（GitHub、Jira、Notion 等）
+- 自托管或使用 Switch Cloud，文档经 MCP 服务器提供
 
 ## 适用场景
 
-- 让团队在现有 Slack/Teams 频道里与 AI agent 共同处理 bug 分诊与修复
-- 用 manager agent 自动创建频道、拉入合适的人与 agent 并附上上下文
-- 通过 chatops 在告警频道内由 agent 收集日志、回滚部署或写复盘
+- 在团队频道中与编程智能体协作完成功能开发
+- 让分诊智能体处理 bug 报告并自动归档到 Jira/Notion
+- 值班告警由智能体按流程复现、修复并写入知识库
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost. Self-host
-> L23: - 🌍 **Any agent, any model, any provider**. Your Claude Code agent on your laptop, a teammate's Codex agent on thei
-> L101: - ❌ **Not an agent provider**. Switch ships no agents and no models. You keep Claude Code, Codex, Antigravity, Cur
+> L20: More than a single AI bot you ask questions to: Switch turns each channel into a room where your team and everyone'
+> L110: - ❌ **Not an agent provider**. Switch ships no agents and no models. You keep Claude Code, Codex, Antigravity, Cur
+> L3: **Open-source AI teammates, with any agent and any model, working alongside your team in Slack, Teams, Discord, Tele
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sandbox-quantum/switch 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 4283 --> 5394
-    line [4375, 4461, 4508, 4524, 4537, 4541, 4543, 4550, 4638, 4675, 4681, 4693, 4702, 4797, 4821, 4865, 4895, 4908, 4958, 5041, 5093, 5128, 5161, 5213, 5243, 5302]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 4377 --> 5386
+    line [4461, 4508, 4524, 4537, 4541, 4543, 4550, 4638, 4675, 4681, 4693, 4702, 4797, 4821, 4865, 4895, 4908, 4958, 5041, 5093, 5128, 5161, 5213, 5243, 5302, 5302]
 ```
 
-2026-11-11 4,375 → 2026-12-10 5,302（+927）
+2026-11-12 4,461 → 2026-12-11 5,302（+841）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `32fc17e50c94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `762b3ad47da4` · [字段定义](../../DATASET.md)*

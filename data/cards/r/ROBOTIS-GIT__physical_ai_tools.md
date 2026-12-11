@@ -44,13 +44,13 @@ ROBOTIS 维护的仓库，提供使用 LeRobot 和 ROS 2 开发物理 AI 应用�
 
 ```mermaid
 xychart-beta
-    title "ROBOTIS-GIT/physical_ai_tools 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-12-10"]
+    title "ROBOTIS-GIT/physical_ai_tools 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-10", "2026-12-11"]
     y-axis "stars" 147 --> 150
-    line [148, 149, 148]
+    line [148, 149, 148, 148]
 ```
 
-2026-11-11 148 → 2026-12-10 148（+0）
+2026-11-12 148 → 2026-12-11 148（+0）
 
 
 ---

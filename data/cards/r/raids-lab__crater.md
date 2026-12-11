@@ -2,9 +2,9 @@
 
 ⭐ 585 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/raids-lab/crater) · [官网](https://raids-lab.github.io/crater/en/) · 组织维护 · 中文 README
 
-**给共享 GPU 集群团队提供 Kubernetes 原生 AI 训练推理管控平台**
+**面向共享 GPU 集群的 Kubernetes 原生 AI 训练与推理平台**
 
-Crater 是构建在 Kubernetes 与 Volcano 之上的共享 AI 集群控制平面，通过 Web 控制台、CLI、HTTP API 与 agent 命令技能管理用户/账户/队列/配额/审批，提交训练与服务工作负载，提供 Jupyter/WebIDE 交互环境、可复用作业模板、数据集/模型/镜像资产管理、Grafana 监控日志与 GPU 分析。面向高校、科研院所、企业 AI 团队等共享 GPU 场景，支持 NVIDIA GPU、国产加速卡与 vGPU 类资源，经 Helm 以 OCI chart 部署，前置要求为运行中的 Kubernetes 集群、kubectl 与 Helm v3。
+基于 Kubernetes 与 Volcano 构建的控制平面，用于运营多人共享的 GPU 集群：管理用户、账户、队列、配额与审批，提交和治理训练/推理等 AI 工作负载，提供 Jupyter/WebIDE 交互开发环境、作业模板、数据集/模型/镜像资产管理以及 Grafana 指标与日志观测。通过 Web 控制台、CLI、HTTP API 与面向 agent 的命令技能操作，支持 NVIDIA GPU、国产加速卡与 vGPU 类资源的异构调度。部署依赖运行中的 Kubernetes 集群、kubectl 与 Helm v3，以 Apache 2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Crater 是构建在 Kubernetes 与 Volcano 之上的共享 AI 集群控制平面
 
 ## 能力要点
 
-- 多租户治理：账户、队列、配额、审批与成本可见性
-- 基于 Kubernetes/Volcano 的队列准入与优先级调度
-- LLM 快速部署模板、推理网关与模型服务集成
-- Web/CLI/HTTP API/agent 命令技能四种操作界面
+- 多租户治理：用户、账户、队列、配额、审批与资源可见性
+- 基于 Kubernetes 与 Volcano 的队列准入与优先级调度
+- LLM 快速部署模板、推理网关与训练/推理资源治理
+- Web、CLI、HTTP API 与 agent 命令技能多种操作接口
 
 ## 适用场景
 
-- 高校与科研院所多团队共享 GPU 集群的配额与调度管理
-- LLM 微调与推理服务的快速部署与资源治理
-- 课程实验与教学工作负载的 Web 端提交与公平访问
-- 数据集准备与离线批处理流水线的托管运行
+- 高校与科研院所共享 GPU 集群的多团队配额管理
+- 课程教学场景的作业模板与网页端任务提交
+- 企业内部 LLM 微调与推理服务的统一部署运维
 
 ## 场景标签
 
-`微调` `推理引擎` `MLOps` · 领域:训练与推理
+`科研工具` `教程课程` `微调` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L37: **Crater** is a Kubernetes-native platform for operating shared AI computing clusters. It helps organizations manag
 > L39: Crater is designed for environments where different teams and workloads share the same GPU cluster: long-running tr
-> L93:  ⌨️ Web, CLI &amp; Agent Interfaces
+> L99:  ☸️ Kubernetes-Native Deployment
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "raids-lab/crater 星数(近 12 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 574 --> 586
-    line [575, 576, 578, 579, 578, 580, 581, 582, 583, 584, 585, 585]
+    title "raids-lab/crater 星数(近 11 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-11"]
+    y-axis "stars" 575 --> 586
+    line [576, 578, 579, 578, 580, 581, 582, 583, 584, 585, 585]
 ```
 
-2026-11-11 575 → 2026-12-10 585（+10）
+2026-11-12 576 → 2026-12-11 585（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `403ac001c8dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f7e340a90752` · [字段定义](../../DATASET.md)*

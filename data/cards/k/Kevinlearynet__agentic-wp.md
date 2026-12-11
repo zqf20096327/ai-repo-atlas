@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kevinlearynet/agentic-wp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    title "Kevinlearynet/agentic-wp 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-12-04 45 → 2026-12-10 46（+1）
+2026-12-04 45 → 2026-12-11 46（+1）
 
 
 ---

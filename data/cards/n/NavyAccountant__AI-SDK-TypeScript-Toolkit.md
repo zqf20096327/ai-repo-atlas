@@ -41,6 +41,18 @@ Vercel 维护的 provider-agnostic TypeScript 工具包，提供统一 API 生�
 > L9: AI SDK is a free, open-source, provider-agnostic TypeScript toolkit for developers building AI-powered applications 
 > L29: ## Unified provider architecture
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-10 116 → 2026-12-11 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b9fc3d84e967` · [字段定义](../../DATASET.md)*

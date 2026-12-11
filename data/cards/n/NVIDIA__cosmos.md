@@ -2,9 +2,9 @@
 
 ⭐ 12,582 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
 
-**为机器人/自动驾驶等 Physical AI 开发者提供世界模型、数据与工具的平台**
+**物理 AI 开发者的世界模型平台：生成、推理、仿真与策略**
 
-NVIDIA Cosmos 是面向 Physical AI 应用构建的开源平台，覆盖机器人、自动驾驶、智能基础设施、制造等行业。当前模型族 Cosmos 3 为基于 Mixture-of-Transformers 的全模态世界模型，分 Reasoner（文本输出）与 Generator（视觉/音频/动作输出）两塔，提供 Super 64B / Nano 16B / Edge 4B 三档基模型及 FP8 静态检查点。仓库内含 cookbook 配方，配套 Cosmos Framework（SFT/LoRA/RL/蒸馏）、Curator 数据策展与 Evaluator 评估。首次运行需向 Hugging Face 门控仓库申请访问权限，扩散推理计算量大。
+NVIDIA Cosmos 是一个面向物理 AI 的开放平台，包含 Cosmos 3 全模态世界模型家族（Reasoner 与 Generator 两个塔）、配套数据集与工具，面向机器人、自动驾驶、智能基础设施等行业的开发者。模型基于统一 Mixture-of-Transformers 架构，提供 64B/16B/4B 三档部署规格，支持视频生成、世界仿真、合成数据与策略学习。配套 Cosmos Framework（SFT/LoRA/RL/蒸馏训练）、Cosmos Curator（数据治理）与 Cosmos Evaluator（输出评估），通过 diffusers pipeline 与多种 serving 后端运行。需向 Hugging Face gated 仓库申请访问权限。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ NVIDIA Cosmos 是面向 Physical AI 应用构建的开源平台，覆盖机器�
 
 ## 能力要点
 
-- Reasoner/Generator 双塔全模态世界模型，输出视觉、音频与动作
-- Super/Nano/Edge 三档基模型，覆盖 H200/B200 到 Jetson 边缘部署
-- 配套训练（SFT/LoRA/RL/蒸馏）、数据策展与评估工具链
-- 多种推理后端：Diffusers、vLLM、vLLM-Omni、SGLang、TensorRT-LLM、NIM
+- Cosmos 3 全模态世界模型家族，Reasoner（理解/规划）与 Generator（生成/仿真）双塔
+- 三档基础模型：Super 64B、Nano 16B、Edge 4B，覆盖数据中心到 Jetson 边缘部署
+- 平台组件：Cosmos Framework 训练、Curator 数据治理、Evaluator 自动评估
+- 发布 FP8 静态检查点及驾驶仿真、机器人策略等后训练示例检查点
 
 ## 适用场景
 
-- 为机器人策略学习生成合成数据与仿真环境
+- 为机器人生成合成训练数据与闭环策略仿真
 - 自动驾驶多视角视频与 LiDAR 场景生成
-- 对自有数据做 SFT/LoRA/蒸馏后训练
-- 通过 OpenAI 兼容 API 部署世界模型推理服务
+- 在后训练中让模型适配特定行业任务
+- 在边缘设备上运行实时机器人策略与视觉推理
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+`视频生成` `微调` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L37: NVIDIA Cosmos is an open platform for building physical AI applications, supporting industry verticals such as robo
 > L39: **Cosmos 3**, the current model family, is a suite of omnimodal world models built on a unified Mixture-of-Transfor
-> L46: |**Generator**|text, vision, audio, action|vision, audio, action|world simulation, future prediction, synthetic dat
+> L92: |Cosmos3-Super|64B|H200 / B200 / GB200|Highest quality; synthetic data generation; teacher for distillation|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/cosmos 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 12320 --> 12605
-    line [12343, 12358, 12361, 12366, 12369, 12382, 12387, 12401, 12413, 12424, 12429, 12432, 12440, 12463, 12473, 12483, 12484, 12491, 12500, 12520, 12532, 12531, 12537, 12547, 12562, 12582]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 12336 --> 12604
+    line [12358, 12361, 12366, 12369, 12382, 12387, 12401, 12413, 12424, 12429, 12432, 12440, 12463, 12473, 12483, 12484, 12491, 12500, 12520, 12532, 12531, 12537, 12547, 12562, 12582, 12582]
 ```
 
-2026-11-11 12,343 → 2026-12-10 12,582（+239）
+2026-11-12 12,358 → 2026-12-11 12,582（+224）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `151f7ccfa7ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `654149411c9c` · [字段定义](../../DATASET.md)*

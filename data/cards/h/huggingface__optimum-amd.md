@@ -45,12 +45,12 @@ Hugging Face Optimum 的 AMD 扩展：为 AMD GPU（ROCm）与 Ryzen AI NPU 提�
 ```mermaid
 xychart-beta
     title "huggingface/optimum-amd 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-11 102 → 2026-12-10 102（+0）
+2026-11-12 102 → 2026-12-11 102（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chenxuan-Xie/antigravity-enhancement-suite 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "Chenxuan-Xie/antigravity-enhancement-suite 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 19 --> 30
-    line [20, 21, 23, 29]
+    line [20, 21, 23, 29, 29]
 ```
 
-2026-12-04 20 → 2026-12-10 29（+9）
+2026-12-04 20 → 2026-12-11 29（+9）
 
 
 ---

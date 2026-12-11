@@ -44,13 +44,13 @@ PyTorch 官方维护的 Requests for Comments 仓库，存放向 PyTorch 提议�
 
 ```mermaid
 xychart-beta
-    title "pytorch/rfcs 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-12-10"]
-    y-axis "stars" 154 --> 158
-    line [155, 156, 157, 157]
+    title "pytorch/rfcs 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    y-axis "stars" 155 --> 158
+    line [156, 157, 157]
 ```
 
-2026-11-11 155 → 2026-12-10 157（+2）
+2026-11-12 156 → 2026-12-11 157（+1）
 
 
 ---

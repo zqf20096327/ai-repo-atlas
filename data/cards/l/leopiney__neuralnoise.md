@@ -45,13 +45,13 @@ Python 包，多个 AG2 Agent 分工协作完成播客制作：Content curator �
 
 ```mermaid
 xychart-beta
-    title "leopiney/neuralnoise 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-10"]
+    title "leopiney/neuralnoise 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 227 --> 230
-    line [228, 229]
+    line [228, 229, 229]
 ```
 
-2026-12-03 228 → 2026-12-10 229（+1）
+2026-12-03 228 → 2026-12-11 229（+1）
 
 
 ---

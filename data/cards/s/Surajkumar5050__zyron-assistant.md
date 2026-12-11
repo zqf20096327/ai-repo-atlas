@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Surajkumar5050/zyron-assistant 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Surajkumar5050/zyron-assistant 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 121 --> 124
-    line [122, 123]
+    line [122, 123, 123]
 ```
 
-2026-11-11 122 → 2026-12-10 123（+1）
+2026-11-12 122 → 2026-12-11 123（+1）
 
 
 ---

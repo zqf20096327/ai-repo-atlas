@@ -42,6 +42,18 @@
 > L8: 50-series and DGX Spark.** One binary, `memra-server`, serves the OpenAI and Anthropic APIs from
 > L51: Four steps from a Linux x86_64 host to a streamed reply, with no CUDA toolkit, `nvcc` or Python.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "avifenesh/memra 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d8688994636c` · [字段定义](../../DATASET.md)*

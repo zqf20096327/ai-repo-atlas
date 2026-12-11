@@ -2,9 +2,9 @@
 
 ⭐ 1,361 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Arize-ai/openinference) · [官网](http://openinf.dev/) · 组织维护
 
-**为 AI 应用提供 OpenTelemetry 追踪的插桩规范与库集合**
+**基于 OpenTelemetry 追踪 AI 应用 LLM 调用与 Agent 步骤的埋点库**
 
-基于 OpenTelemetry 构建的 AI 可观测性项目：定义规范（specification）规定 LLM 调用、agent、工具、检索与嵌入在 trace 中的 span 类型与属性，并生成机器可读的 schema registry。按规范提供 Python、JavaScript、Java、Go 四种语言的插桩库，自动追踪主流模型 SDK 与 agent 框架的调用过程；另提供 Span Processor 统一 OpenLIT、OpenLLMetry 等其他插桩库的数据。轨迹可被 Arize Phoenix、Arize AX 及任意兼容 OpenTelemetry 的后端读取。
+OpenInference 是一套构建在 OpenTelemetry 之上的 AI 可观测性规范与埋点库，定义了 LLM 调用、工具使用、检索与推理步骤如何记录为 trace（span 类型与属性约定），并提供语义约定包与机器可读 schema。提供 Python、JavaScript、Java、Go 四种语言的埋点库，覆盖多家模型提供方与 Agent 框架；trace 可接入 Arize Phoenix、Arize AX 或任何兼容 OpenTelemetry 的后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenInference 规范定义 LLM/agent/工具/检索 span 与属性约定，并以 schema registry 形式版本化发布
-- 提供 Python、JavaScript、Java、Go 四语言的插桩库，覆盖数十个模型 SDK 与 agent 框架
-- 原生支持 Arize Phoenix 与 Arize AX，兼容任意 OpenTelemetry 后端
-- 提供 Span Processor 归一 OpenLIT 与 OpenLLMetry (Traceloop) 的 trace 数据
+- 规范定义 LLM/Agent/工具/检索的 span 类型与输入输出、token 计数属性
+- 提供 Python/JavaScript/Java/Go 四语言的自动埋点库
+- 兼容任何 OpenTelemetry 后端，原生支持 Arize Phoenix 与 Arize AX
+- 约定以版本化 schema registry 发布，语义约定包由其生成
 
 ## 适用场景
 
-- 为 LLM 应用加入分布式追踪，记录每次模型调用、工具使用与检索步骤
-- 统一不同框架产生的 trace 格式，便于跨框架对比分析
-- 将 agent 应用的调用链路接入现有 OpenTelemetry 观测后端
+- 为 LLM 应用与 Agent 框架接入统一格式的调用链追踪
+- 在 OpenTelemetry 兼容的可观测后端中记录 LLM 调用、工具与检索步骤
+- 跨框架、跨语言的 AI 应用追踪数据需要格式一致时
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L9: OpenInference builds on OpenTelemetry to trace AI agents: their LLM calls, tool use,
 > L27: Instrumentation libraries trace popular model providers and agent frameworks automatically, following the
-> L28: specification. They are available for Python, JavaScript, Java and Go.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Arize-ai/openinference 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1312 --> 1365
-    line [1316, 1318, 1321, 1322, 1323, 1325, 1330, 1332, 1333, 1332, 1335, 1337, 1339, 1342, 1343, 1346, 1347, 1351, 1352, 1353, 1356, 1360, 1361]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1314 --> 1365
+    line [1318, 1321, 1322, 1323, 1325, 1330, 1332, 1333, 1332, 1335, 1337, 1339, 1342, 1343, 1346, 1347, 1351, 1352, 1353, 1356, 1360, 1361, 1361]
 ```
 
-2026-11-11 1,316 → 2026-12-10 1,361（+45）
+2026-11-12 1,318 → 2026-12-11 1,361（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `35c4c67c19cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `dda548da00ca` · [字段定义](../../DATASET.md)*

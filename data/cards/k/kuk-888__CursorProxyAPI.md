@@ -41,6 +41,18 @@
 > L9: 将 Cursor Pro / Ultra 官方 API Key (`crsr_...`) 转换为标准的 **OpenAI** 与 **Anthropic Claude** 接口，单进程运行、无数据库依赖，开箱接入主流 AI 编程助手
 > L13: |**双协议接口**|OpenAI (`/v1/chat/completions`, `/v1/responses`, `/v1/models`) · Anthropic (`/v1/messages`, `/v1/message
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kuk-888/CursorProxyAPI 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `8b5dcf48f15b` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L9: Photo Agent 是一个面向摄影爱好者和专业摄影师的 AI 诊断技能。基于多 Agent 协作架构，当你在 TRAE/Claude Code 等 AI IDE 中上传一张照片并请求分析时，系统会自动执行：
 > L89: |GPT-4o / 通义千问|语义分析、诊断生成|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shuhaolin63-hash/photo_agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `afa115230f6b` · [字段定义](../../DATASET.md)*

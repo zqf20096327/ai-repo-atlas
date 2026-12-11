@@ -38,6 +38,18 @@ README 描述为一个面向 Windows 10/11 x64 的本地推理运行时与工作
 > L9: High-throughput Windows 10/11 (x64) local inference runtime, JSON-RPC 2.0 stdio/SSE dispatcher, and pre-configured w
 > L67: `ltx-2.5-22b-ic-lora-refine-details cheat` · `ltx-2.5-22b-ic-lora-refine-details cheats` · `ltx-2.5-22b-ic-lora-ref
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "windmillsystemd23546/ltx-2-5-comfyui-v4 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-10 33 → 2026-12-11 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `5722c6fc8b5f` · [字段定义](../../DATASET.md)*

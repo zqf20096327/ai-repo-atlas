@@ -2,9 +2,9 @@
 
 ⭐ 1,577 · Kotlin · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**Java 应用访问 OpenAI REST API 的官方 SDK**
+**Java 开发者接入 OpenAI REST API 的官方 SDK**
 
-OpenAI 官方提供的 Java SDK，通过 Maven Central 发布，供 Java 应用调用 OpenAI REST API。以 Responses API 为主要接口，支持文本生成、流式响应、结构化输出（JSON schema 到 Java 类的映射）、同步与异步客户端、本地会话历史管理等。客户端可经系统属性或环境变量配置，支持 Kubernetes/Azure/GCP 的工作负载身份认证与 X.509 证书交换。SDK 构件需 Java 8 或更高版本；另提供仅含 Responses API 的独立构件和可选的 Amazon Bedrock 构件。
+OpenAI 官方 Java SDK，从 Java 应用访问 OpenAI REST API。通过 Gradle/Maven 安装，提供同步与异步客户端、流式响应处理、结构化输出（JSON Schema 映射到 Java 类）、Responses 历史归一化等能力。客户端支持系统属性/环境变量/手动三种配置方式，并提供云环境工作负载身份认证（Kubernetes/Azure/GCP/X.509 证书）。另有可选 openai-java-bedrock 模块调用 Amazon Bedrock 上的 OpenAI 兼容 API。要求 Java 8 或更高版本。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ OpenAI 官方提供的 Java SDK，通过 Maven Central 发布，供 Java 应用�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 Maven/Gradle 依赖安装，发布于 Maven Central
-- 支持流式响应（SSE/JSONL）与异步客户端
-- 结构化输出可将 JSON schema 映射为 Java 类实例
-- 支持工作负载身份认证（Kubernetes/Azure/GCP）与 X.509 证书
+- 同步/异步客户端与 SSE/JSONL 流式响应处理（StreamResponse、ResponseAccumulator）
+- 结构化输出：从 Java 类派生 JSON Schema 并反序列化响应
+- 云环境工作负载身份认证（K8s 服务账号、Azure Managed Identity、GCP、X.509）
+- 可选 Bedrock 模块，以 AWS 凭证签名调用 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在 Java 后端应用中集成 OpenAI 模型生成文本
-- 在云环境（K8s/Azure/GCP）中用短期凭证替代长期 API key 调用 OpenAI
-- 需要结构化 JSON 输出并直接反序列化为 Java 类的场景
-- 在 Amazon Bedrock 上调用 OpenAI 兼容 API
+- 在 Java 后端服务中调用 OpenAI 模型生成文本
+- 在 Kubernetes/Azure/GCP 云环境中用短时令牌替代长期 API key 认证
+- 需要流式输出或结构化 JSON 响应的 Java 应用
+- 通过 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容接口
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ OpenAI 官方提供的 Java SDK，通过 Maven Central 发布，供 Java 应用�
 ```mermaid
 xychart-beta
     title "openai/openai-java 星数(近 14 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1564 --> 1578
-    line [1567, 1565, 1566, 1569, 1570, 1571, 1573, 1571, 1570, 1573, 1574, 1575, 1574, 1577]
+    line [1565, 1566, 1569, 1570, 1571, 1573, 1571, 1570, 1573, 1574, 1575, 1574, 1577, 1577]
 ```
 
-2026-11-11 1,567 → 2026-12-10 1,577（+10）
+2026-11-12 1,565 → 2026-12-11 1,577（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `06b04c3f8298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e6f75f3f9809` · [字段定义](../../DATASET.md)*

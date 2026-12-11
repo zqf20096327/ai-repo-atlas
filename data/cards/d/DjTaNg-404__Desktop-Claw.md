@@ -45,12 +45,12 @@ Electron + React + TypeScript 构建的桌面 AI Companion，以悬浮球形态�
 ```mermaid
 xychart-beta
     title "DjTaNg-404/Desktop-Claw 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-11 34 → 2026-12-10 34（+0）
+2026-11-12 34 → 2026-12-11 34（+0）
 
 
 ---

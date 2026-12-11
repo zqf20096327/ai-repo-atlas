@@ -45,12 +45,12 @@ Electron 桌面应用，定位为 Claude Code 与 Codex CLI 的交互与管理�
 ```mermaid
 xychart-beta
     title "heyallencao/OpenTailor 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-11 16 → 2026-12-10 16（+0）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

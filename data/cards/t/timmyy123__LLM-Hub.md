@@ -2,9 +2,9 @@
 
 ⭐ 685 · Swift · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
 
-**面向手机与桌面的本地 LLM 聊天与图像/视频/音乐生成应用**
+**手机与桌面上本地运行 LLM 聊天、图像/视频/音乐生成的应用**
 
-开源应用，在 Android/iOS 及 Windows/macOS/Linux 桌面端本地运行 LLM，提供多轮对话（RAG 记忆、网络搜索、TTS）、自主 Agent（设备函数调用、MCP 工具、Termux 命令生成）、图像/视频/音乐/语音生成、转录、翻译、媒体搜索等工具集。模型在设备端 CPU/GPU/NPU 上运行，宣称无需账号与云服务；桌面端提供 OpenAI 与 Anthropic 兼容 API 供其他应用调用。平台支持范围与芯片（Snapdragon/MediaTek/Tensor 各代）有具体限制。
+LLM Hub 是一个开源应用，在 Android、iOS 及 Windows/macOS/Linux 桌面端提供本地推理功能：多轮对话（带 RAG 记忆、网页搜索、TTS）、自主 AI Agent（函数调用、MCP 工具、Android 上经 Termux 生成并执行 shell 命令）、Stable Diffusion 图像生成、LTX-Video 与 SANA-Video 视频生成、本地音乐生成、离线转写（Whisper/Parakeet 等模型）、语音克隆与翻译。针对移动端 CPU/GPU/NPU 加速优化，支持多种模型格式，提供 OpenAI 与 Anthropic 兼容 API 供其他应用调用，无需账号与云端。桌面端提供安装包，Windows 安装包尚未签名。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地运行 LLM 聊天、图像、视频与音乐生成，覆盖 Android/iOS 与三桌面平台
-- AI Agent 支持设备函数调用、MCP 工具与 Termux shell 命令生成及错误自动修正循环
-- 桌面端对外提供 OpenAI/Anthropic 兼容 API，可在本地模型上运行 Claude Code 与 Codex
-- 离线转录支持 Whisper/Moonshine/Parakeet 等多模型，NPU 加速视频生成按芯片分版本构建
+- 本地运行聊天、图像、视频、音乐生成四类任务，无账号无云端
+- AI Agent 支持设备函数调用、MCP 工具与 Termux 命令生成及错误自纠循环
+- 离线转写支持 Whisper、Parakeet、Moonshine 等多模型，含实时转录
+- 桌面端可对外提供 OpenAI 与 Anthropic 兼容 API
 
 ## 适用场景
 
-- 在无网络/注重隐私的环境下本地聊天与内容生成
-- 让设备端 Agent 执行日历、短信、终端等手机操作
-- 离线语音转录、翻译与照片/视频语义搜索
+- 在手机上离线运行本地大模型进行聊天与转写
+- 让设备端 Agent 自动执行日历、短信、终端命令等操作
+- 在 Snapdragon NPU 设备上本地生成短视频
+- 给其他本地应用提供 OpenAI/Anthropic 兼容接口
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `视频生成` `语音识别` · 领域:对话与助手
+`聊天机器人` `图像生成` `视频生成` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **LLM Hub** is an open-source app for on-device LLM chat, image generation, video generation, and music generation, 
-> L52: |**AI Agent**|Autonomous device agent with function calling, interactive maps, device tools, MCP tools, and Termux 
-> L54: |**Vibe Coder**|Build apps with live HTML/JS preview; Android also runs Codex and Claude Code through Termux using 
+> L51: |**Chat**|Multi-turn conversations with RAG memory, web search, TTS auto-readout, and multimodal input|
+> L107: The Android Video Generator runs two video models fully on-device: Lightricks LTX-Video 2B 0.9.8 distilled in 8 de
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "timmyy123/LLM-Hub 星数(近 22 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 639 --> 689
-    line [643, 646, 647, 651, 654, 656, 658, 659, 661, 663, 665, 667, 669, 672, 673, 676, 677, 678, 681, 682, 683, 685]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 643 --> 688
+    line [646, 647, 651, 654, 656, 658, 659, 661, 663, 665, 667, 669, 672, 673, 676, 677, 678, 681, 682, 683, 685, 685]
 ```
 
-2026-11-11 643 → 2026-12-10 685（+42）
+2026-11-12 646 → 2026-12-11 685（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `56e61a17212d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `13e1cb49e6dc` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ NVIDIA AI Blueprints 下的零售目录富化参考实现：以商品图片为�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-27", "2026-12-10"]
+    title "NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-27", "2026-12-10", "2026-12-11"]
     y-axis "stars" 46 --> 52
-    line [47, 48, 51]
+    line [47, 48, 51, 51]
 ```
 
-2026-11-11 47 → 2026-12-10 51（+4）
+2026-11-12 47 → 2026-12-11 51（+4）
 
 
 ---

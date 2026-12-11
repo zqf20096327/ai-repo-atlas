@@ -2,9 +2,9 @@
 
 ⭐ 179,716 · MDX · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/f/prompts.chat) · [官网](https://prompts.chat) · 个人维护
 
-**面向 AI 用户的开源提示词库：浏览、分享与自托管提示词**
+**开源提示词库与自托管平台：分享/发现/收集社区提示词**
 
-原 Awesome ChatGPT Prompts，现为一套提示词集合与配套站点：以 prompts.csv、PROMPTS.md、Hugging Face Dataset 等格式分发社区贡献的提示词，并托管 bots 与 bot teams 目录、MCP Server、CLI 与 Claude Code 插件入口。支持通过 npx 脚手架或 git clone 自托管私有提示词库，向导配置品牌、主题与 GitHub/Google/Azure AD 认证，依赖 PostgreSQL。附免费交互式提示工程教程（31+ 章、17 种语言）及儿童提示游戏。
+自称最大开源提示词库（前身为 Awesome ChatGPT Prompts），提供面向 AI 聊天模型的提示词集合，数据以 prompts.csv、PROMPTS.md 与 Hugging Face Dataset 形式发布。站点还托管常驻 AI agent（Bots）与 Bot Teams 的分享发现、交互式提示工程教程（31+ 章、17 种语言）、儿童提示游戏。支持自托管：npx 脚手架或 git clone + npm 安装，配置品牌、主题与 GitHub/Google/Azure AD 认证，数据库用 PostgreSQL，并提供 CLI 与 MCP server 集成。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,39 +27,38 @@
 
 ## 能力要点
 
-- 以 CSV、Markdown、Hugging Face Dataset 多格式分发提示词数据
-- 可作为 MCP Server 接入 AI 工具，覆盖 prompts/skills/bots/teams 工具
-- npx prompts.chat 自托管，配置自定义品牌与认证
-- 社区贡献通过 prompts.chat/prompts/new 自动同步
+- 提示词以 CSV/MARKDOWN/Hugging Face Dataset 多格式发布
+- 自托管私有提示词库，支持自定义品牌、主题与 GitHub/Google/Azure AD 登录
+- 提供 CLI（npx prompts.chat）与 MCP server 集成，工具覆盖 prompts、bots、teams
+- 交互式提示工程教程 31+ 章、17 种语言
 
 ## 适用场景
 
-- 为 ChatGPT/Claude/Gemini 等助手查找可用提示词
-- 为组织自托管私有提示词库并保留数据隐私
-- 在 Claude Code 等工具中通过插件/MCP 调用提示词
-- 查阅提示工程入门到进阶的交互式教程
+- 为团队或组织自托管私有提示词库
+- 查找适配 ChatGPT/Claude/Gemini 等助手的提示词
+- 通过 MCP server 在自己的 AI 工具中检索提示词与 bot
 
 ## 场景标签
 
-`提示工程` `教程课程` `精选清单` · 领域:Agent 开发
+`提示工程` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8:  The world's largest open-source prompt library for AI
-> L40: A curated collection of **prompts** for AI chat models. Originally created for ChatGPT, these prompts work great wi
+> L42: A curated collection of **prompts** for AI chat models. Originally created for ChatGPT, these prompts work great wi
+> L46: |prompts.chat|prompts.csv|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "f/prompts.chat 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 176640 --> 179995
-    line [176919, 177005, 177085, 177335, 177537, 177674, 177755, 177807, 177896, 178013, 178179, 178274, 178327, 178516, 178594, 178699, 178774, 178867, 178975, 179105, 179180, 179273, 179320, 179361, 179443, 179716]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 176734 --> 179987
+    line [177005, 177085, 177335, 177537, 177674, 177755, 177807, 177896, 178013, 178179, 178274, 178327, 178516, 178594, 178699, 178774, 178867, 178975, 179105, 179180, 179273, 179320, 179361, 179443, 179716, 179716]
 ```
 
-2026-11-11 176,919 → 2026-12-10 179,716（+2,797）
+2026-11-12 177,005 → 2026-12-11 179,716（+2,711）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `4ca2b1cdc953` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4227f3143f9e` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ iOS 应用，将 Qwen4-35B-A3B（NVFP4）完全在设备端运行：语音经 Ap
 > L37: No server and no cloud calls: the 35B language model, speech recognition, and spoken replies all run locally on you
 > L39: - **On-device voice chat (`Sources/Voice/`):** `SpeechCapture` streams microphone input through Apple's on-device `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThinkOffApp/tensorfold-iphone 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
+```
+
+2026-12-10 112 → 2026-12-11 112（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f03f07e38959` · [字段定义](../../DATASET.md)*

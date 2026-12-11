@@ -40,6 +40,18 @@ Hugging Face 出品的免费课程，讲解语言模型后训练技术（SFT、�
 > L5: The Training Agents course teaches how language models are post-trained (supervised fine-tuning, distillation and re
 > L9: - **Read the course:** hf.co/learn/training-agents-course
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/training-agents-course 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-10 32 → 2026-12-11 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a84f12fded25` · [字段定义](../../DATASET.md)*

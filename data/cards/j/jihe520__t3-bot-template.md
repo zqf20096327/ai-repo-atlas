@@ -41,6 +41,18 @@
 > L24: The agent asks you a few questions (name, job, tone, the Never list, dream time) and does the rest. You need T3 Cod
 > L29: - **Remember**: say "remember …" and it saves a line with `node bot/cli.mjs remember`. Rules you set yourself are t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jihe520/t3-bot-template 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d5cee0ce33d9` · [字段定义](../../DATASET.md)*

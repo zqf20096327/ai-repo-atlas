@@ -1,10 +1,10 @@
 # agentscope-ai/ReMe
 
-⭐ 3,908 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
+⭐ 3,908 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护
 
-**面向 AI Agent 的本地优先自演化记忆库与管理套件**
+**给 AI agent 提供本地文件化长期记忆与主动任务调度的管理套件**
 
-ReMe 将对话与外部资源逐步整理为可读、可编辑、可搜索的 Markdown 记忆文件（frontmatter + wikilink），索引与生成元数据可重建。提供 capture→index→consolidate→recall 的记忆生命周期，检索基于 BM25、可选嵌入与 wikilink 扩展。可通过 CLI、HTTP API、MCP、SKILL.md 或 Python API 接入各类 Agent 运行时，并提供 Proactive Runtime 按事件或 cron 调度任务。需 Python 3.11+；基础文件操作与 BM25 检索无需 LLM 凭据，嵌入检索与记忆演化需另行配置。
+ReMe 是面向 AI agent 的本地优先记忆管理工具包：将对话与资源逐步沉淀为带 frontmatter 和 wikilink 的 Markdown 记忆文件，工作区下 session/daily/digest 目录承载记忆生命周期（capture→index→consolidate→recall），metadata 索引可重建。检索默认使用 BM25 与 wikilink 扩展，嵌入检索默认关闭、需显式启用并配置 API key。服务通过 CLI、HTTP、MCP 或 Python API 暴露，并提供插件接入 DeepSeek Harness、OpenClaw、Claude Code、Codex 等多种 agent 运行时；Proactive Runtime 支持事件与 cron 触发的任务调度。
 
 ## 筛选速览
 
@@ -21,37 +21,38 @@ ReMe 将对话与外部资源逐步整理为可读、可编辑、可搜索的 Ma
 ## 能力要点
 
 - 记忆以普通 Markdown 文件存储，用户可直接查看、编辑、备份
-- BM25 + 可选嵌入 + wikilink 扩展的行级检索
-- 通过插件接入 DeepSeek Harness、OpenClaw、Claude Code、Codex、Hermes 等多种 Agent 运行时
-- Proactive Runtime 支持事件触发与 cron 时间触发并记录提醒
+- BM25、可选嵌入与 wikilink 扩展的行级检索
+- 通过 CLI/HTTP/MCP/Python API 及插件接入多种 agent 运行时
+- Proactive Runtime 按事件或 cron 调度任务并记录结果
 
 ## 适用场景
 
-- 为个人助理或编码 Agent 提供跨运行时共享的本地长期记忆
-- 让 Agent 自动沉淀对话中的事实、偏好与流程知识
-- 按事件或定时计划让 Agent 跟进任务并提醒用户
+- 为个人助手或编码 agent 添加可本地掌控的长期记忆
+- 多个 agent 共享同一份本地知识工作区
+- 按定时或事件触发让 agent 跟踪任务进展并提醒
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L16:  A local-first, self-evolving personal knowledge base for AI agents.
 > L207: ReMe can run as a local memory service accessed through the CLI, HTTP API, or MCP server, or it can be embedded in
-> L37: - **One memory workspace works across agents.** Personal assistants, coding agents, and other agent runtimes can sh
+> L213: |**DeepSeek Harness**|Install `@agentscope-ai/reme-dsh-plugin` with `dsh plugin --profile web add @agentscope-ai/r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentscope-ai/ReMe 星数(近 25 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 3781 --> 3919
-    line [3792, 3796, 3798, 3802, 3807, 3812, 3813, 3820, 3827, 3829, 3828, 3832, 3842, 3849, 3860, 3862, 3866, 3873, 3883, 3887, 3891, 3892, 3893, 3899, 3908]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 3785 --> 3919
+    line [3796, 3798, 3802, 3807, 3812, 3813, 3820, 3827, 3829, 3828, 3832, 3842, 3849, 3860, 3862, 3866, 3873, 3883, 3887, 3891, 3892, 3893, 3899, 3908, 3908]
 ```
 
-2026-11-11 3,792 → 2026-12-10 3,908（+116）
+2026-11-12 3,796 → 2026-12-11 3,908（+112）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a12cd5e5f766` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e6c414754260` · [字段定义](../../DATASET.md)*

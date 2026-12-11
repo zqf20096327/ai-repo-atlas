@@ -44,13 +44,13 @@ VietTrans 是一个面向低资源语言黑傣语（Tai Dam，泰越文字）到
 
 ```mermaid
 xychart-beta
-    title "Mphong-4210/VietTrans-model 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    title "Mphong-4210/VietTrans-model 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 6 --> 10
-    line [7, 9]
+    line [7, 9, 9]
 ```
 
-2026-12-06 7 → 2026-12-10 9（+2）
+2026-12-06 7 → 2026-12-11 9（+2）
 
 
 ---

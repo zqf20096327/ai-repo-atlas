@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 45
-    line [6, 15, 26, 42]
+    line [6, 15, 26, 42, 42]
 ```
 
-2026-12-04 6 → 2026-12-10 42（+36）
+2026-12-04 6 → 2026-12-11 42（+36）
 
 
 ---

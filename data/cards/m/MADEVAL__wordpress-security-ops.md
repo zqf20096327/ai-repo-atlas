@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MADEVAL/wordpress-security-ops 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
-    y-axis "stars" 3 --> 18
-    line [4, 8, 17, 17]
+    title "MADEVAL/wordpress-security-ops 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    y-axis "stars" 7 --> 18
+    line [8, 17, 17]
 ```
 
-2026-11-11 4 → 2026-12-10 17（+13）
+2026-11-12 8 → 2026-12-11 17（+9）
 
 
 ---

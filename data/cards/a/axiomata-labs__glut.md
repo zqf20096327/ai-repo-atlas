@@ -42,6 +42,18 @@
 > L30: what it can *do* instead of trying to detect it. It is a lean tool-calling loop over any OpenAI-compatible, Anthrop
 > L41: - **Every command in an OS sandbox.** macOS Seatbelt, Linux bubblewrap with Glut's own seccomp filter. Commands
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axiomata-labs/glut 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `bb1c2c159a59` · [字段定义](../../DATASET.md)*

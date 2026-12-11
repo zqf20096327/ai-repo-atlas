@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThetaCursed/Danbooru-Dataset-Filter 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-12-10"]
+    title "ThetaCursed/Danbooru-Dataset-Filter 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-15", "2026-12-10", "2026-12-11"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-11 12 → 2026-12-10 14（+2）
+2026-11-12 12 → 2026-12-11 14（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L20: ResearchScope is an **open research intelligence platform** for computer science and AI. A daily GitHub Actions pip
 > L88: |🤗 **LLM training data**|`papers.jsonl` + `instruct.jsonl` on HuggingFace Hub|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frontsteplabs/ResearchScope 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 112 --> 114
+    line [113, 113]
+```
+
+2026-12-10 113 → 2026-12-11 113（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `87133bf22fed` · [字段定义](../../DATASET.md)*

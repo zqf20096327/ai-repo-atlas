@@ -45,13 +45,13 @@ Wiley 图书《Agentic Finance》的官方配套仓库：140 个可运行示例�
 
 ```mermaid
 xychart-beta
-    title "Davidpazn/agentic-finance-distributional-shield 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "Davidpazn/agentic-finance-distributional-shield 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 17
-    line [10, 13, 14, 16]
+    line [10, 13, 14, 16, 16]
 ```
 
-2026-12-06 10 → 2026-12-10 16（+6）
+2026-12-06 10 → 2026-12-11 16（+6）
 
 
 ---

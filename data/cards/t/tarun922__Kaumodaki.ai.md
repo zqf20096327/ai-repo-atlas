@@ -47,12 +47,12 @@ Kaumodaki.ai 是一个 AI 编码 agent 与编辑器一体的桌面应用（Elect
 ```mermaid
 xychart-beta
     title "tarun922/Kaumodaki.ai 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    x-axis ["2026-12-09", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-10 3（+0）
+2026-12-09 3 → 2026-12-11 3（+0）
 
 
 ---

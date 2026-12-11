@@ -42,13 +42,13 @@ AstrBot 机器人框架的插件合集仓库，原用于聚合社区插件。REA
 
 ```mermaid
 xychart-beta
-    title "AstrBotDevs/AstrBot_Plugins_Collection 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-26", "2026-11-30", "2026-12-10"]
-    y-axis "stars" 125 --> 130
-    line [126, 127, 128, 129, 129]
+    title "AstrBotDevs/AstrBot_Plugins_Collection 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-11-30", "2026-12-11"]
+    y-axis "stars" 126 --> 130
+    line [127, 128, 129, 129]
 ```
 
-2026-11-11 126 → 2026-12-10 129（+3）
+2026-11-12 127 → 2026-12-11 129（+2）
 
 
 ---

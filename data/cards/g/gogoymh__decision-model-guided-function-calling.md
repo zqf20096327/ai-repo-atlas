@@ -41,6 +41,18 @@ DM-Call 是一个 function calling 验证 SDK，提供 Python/TypeScript/Go/Rust
 > L50: > Already have an agent? Keep it. `dmcall.verify(messages, tool_calls, tools)` checks calls from the OpenAI, Anthro
 > L140: |Python|`src/dmcall`|`pip install "git+https://github.com/gogoymh/decision-model-guided-function-calling.git"`|Pyt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gogoymh/decision-model-guided-function-calling 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `f7017fc73bf0` · [字段定义](../../DATASET.md)*

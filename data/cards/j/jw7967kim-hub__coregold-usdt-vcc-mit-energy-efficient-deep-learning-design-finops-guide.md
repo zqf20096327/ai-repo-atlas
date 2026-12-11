@@ -41,6 +41,18 @@ README 以 MIT 深度学习节能设计研究的新闻叙述为引子，正文�
 > L8: 追求极致效率的独立开发者与精益创业团队，不仅在模型架构上精打细算，在研发工具链与云账单管理上同样拒绝浪费。现实中，许多团队每年在账单上的“隐形失血”往往来自三个地方：**① 遗忘在角落的自动续费 SaaS（僵尸订阅）；② 测试环境云
 > L35: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `2f3ff84e48aa` · [字段定义](../../DATASET.md)*

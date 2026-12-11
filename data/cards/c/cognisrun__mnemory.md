@@ -40,6 +40,18 @@
 > L15: Give your AI agents persistent memory. mnemory is a self-hosted MCP server that adds personalization and long-term 
 > L35: - **REST API + MCP** — Dual interface with the same backend. 16 MCP tools + full REST API with OpenAPI spec. Build 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cognisrun/mnemory 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 287 --> 289
+    line [288, 288]
+```
+
+2026-12-10 288 → 2026-12-11 288（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0df1b42ec70f` · [字段定义](../../DATASET.md)*

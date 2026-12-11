@@ -40,6 +40,18 @@
 > L20: **The Agent Trio: AI Event Planner.** The user gives the event type, date, budget and number of guests (by chatting
 > L33: 4. **Right-sized models with fallback.** Gemini 3.5 Flash thinks (Mastermind, review), Flash-Lite drafts (Workhorse
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tharunkumardeveloper/amberox 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-10 9 → 2026-12-11 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `876aeacd6297` · [字段定义](../../DATASET.md)*

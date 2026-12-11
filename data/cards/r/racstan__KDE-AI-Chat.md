@@ -41,6 +41,18 @@
 > L26: - **Many AI providers.** OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, Mistral and more, plus local programs 
 > L28: - **Ways to chat.** Directly to a provider, through the OpenCode coding agent, or through the Pi coding agent, each
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "racstan/KDE-AI-Chat 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `43ee1c0177dd` · [字段定义](../../DATASET.md)*

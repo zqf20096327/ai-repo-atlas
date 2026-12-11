@@ -42,6 +42,18 @@
 > L59: |`nasim-mcp`|Model Context Protocol server with 18 tools for AI assistants|`uvx nasim-mcp`|PyPI|
 > L23: |Run real AI without a cloud key|Local Ollama demonstration. The first run downloads model weights. Gemini and Open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abolfazlrwm/Nasim 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `48c2c1a5cdea` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习面试准备资料仓库，收录 70 道 SV
 ```mermaid
 xychart-beta
     title "Devinterview-io/svm-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-11 20 → 2026-12-10 20（+0）
+2026-11-12 20 → 2026-12-11 20（+0）
 
 
 ---

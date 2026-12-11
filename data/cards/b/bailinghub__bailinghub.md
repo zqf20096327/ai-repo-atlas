@@ -45,13 +45,13 @@ BailingHub 是面向已有商城、SaaS、CRM、ERP 的自托管 Agent 业务执
 
 ```mermaid
 xychart-beta
-    title "bailinghub/bailinghub 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    title "bailinghub/bailinghub 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 128 --> 131
-    line [130, 129, 130]
+    line [130, 129, 130, 130]
 ```
 
-2026-11-11 130 → 2026-12-10 130（+0）
+2026-11-12 130 → 2026-12-11 130（+0）
 
 
 ---

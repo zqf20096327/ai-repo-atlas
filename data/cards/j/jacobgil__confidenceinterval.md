@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jacobgil/confidenceinterval 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "jacobgil/confidenceinterval 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 145 --> 148
-    line [146, 147]
+    line [146, 147, 147]
 ```
 
-2026-11-11 146 → 2026-12-10 147（+1）
+2026-11-12 146 → 2026-12-11 147（+1）
 
 
 ---

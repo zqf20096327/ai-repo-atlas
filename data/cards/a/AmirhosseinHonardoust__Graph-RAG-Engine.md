@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmirhosseinHonardoust/Graph-RAG-Engine 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "AmirhosseinHonardoust/Graph-RAG-Engine 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 25 --> 28
-    line [27, 26]
+    line [27, 26, 26]
 ```
 
-2026-11-11 27 → 2026-12-10 26（-1）
+2026-11-12 27 → 2026-12-11 26（-1）
 
 
 ---

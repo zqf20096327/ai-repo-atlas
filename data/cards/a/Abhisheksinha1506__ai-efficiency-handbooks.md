@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abhisheksinha1506/ai-efficiency-handbooks 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    x-axis ["2026-12-09", "2026-12-11"]
     y-axis "stars" 201 --> 203
     line [202, 202]
 ```
 
-2026-12-09 202 → 2026-12-10 202（+0）
+2026-12-09 202 → 2026-12-11 202（+0）
 
 
 ---

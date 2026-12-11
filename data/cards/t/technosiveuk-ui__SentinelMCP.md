@@ -44,13 +44,13 @@ MCP（Model Context Protocol）安全执行引擎，部署在 AI Agent 与其调
 
 ```mermaid
 xychart-beta
-    title "technosiveuk-ui/SentinelMCP 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-12-10"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 13, 13]
+    title "technosiveuk-ui/SentinelMCP 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-12-11"]
+    y-axis "stars" 12 --> 15
+    line [13, 14, 13, 13]
 ```
 
-2026-11-11 12 → 2026-12-10 13（+1）
+2026-11-12 13 → 2026-12-11 13（+0）
 
 
 ---

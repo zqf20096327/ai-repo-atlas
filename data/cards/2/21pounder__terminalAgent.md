@@ -42,6 +42,18 @@
 > L23: - **Choose your model.** Use a built-in provider or an OpenAI-compatible gateway. Review account and model selectio
 > L110: The terminal UI streams model responses from the agent loop. When a model requests a tool, the runtime checks perm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "21pounder/terminalAgent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 121 --> 123
+    line [122, 122]
+```
+
+2026-12-10 122 → 2026-12-11 122（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6b4ed30b6b60` · [字段定义](../../DATASET.md)*

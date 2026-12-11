@@ -2,15 +2,15 @@
 
 ⭐ 978 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hex/claude-council) · 个人维护
 
-**Claude Code 插件：并行向多个 AI 编码代理提问并排对比答案**
+**Claude Code 插件：并行询问多个 AI 编码代理并排比较答案**
 
-作为 Claude Code 插件运行，将同一问题并行发送给多个 AI 编码代理/模型（即"席位"），各席位独立作答后由 Claude 汇总一致性、分歧与建议的综述。运行环境分三类：Claude Code 终端、Claude Desktop Code 标签页、以及普通聊天用的 Desktop 扩展（MCP 工具 + 答案面板，仅 macOS/Linux，因依赖 bash 脚本）。接入方式包括 API key（OpenAI/Gemini/xAI/Perplexity/Kimi/OpenRouter）、订阅授权的 CLI（codex/agy/grok/kimi/cursor-agent 等）与本地 ollama。安装依赖 curl 与 jq；支持辩论、角色分工、自动上下文、图像输入、后台任务、导出等功能。
+以 Claude Code 插件和 Claude Desktop 扩展（MCPB）两种形态运行：将同一问题并行发给多个 AI 编码代理（API 形式的 Gemini/OpenAI/xAI/Perplexity/Kimi/OpenRouter，订阅授权的 codex/agy/grok/kimi/cursor-agent CLI，本地 ollama，或 Claude subagents），各座位独立作答后由 Claude 汇总一致点、分歧与建议。支持角色分配、辩论模式、截图输入、后台任务、结果导出；可通过配置或插件内面板存储 API key。Desktop 扩展仅限 macOS/Linux，依赖 bash 脚本，需 curl 与 jq。claude.ai 沙箱环境下不可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 并行询问多个 AI 代理并展示各自答案，Claude 生成分歧综述
-- 三种接入：API key、订阅授权 CLI、本地 ollama；无外部席位时可退回 Claude subagents
-- 支持辩论、专家角色、自动上下文收集、图像输入、后台任务与答案导出
-- 发送前需确认，答案面板逐席位展示状态并可重试
+- 同一问题并行发给多个代理，Claude 生成综合意见
+- API key、CLI 订阅授权、本地 ollama 三类座位来源
+- 辩论模式、角色分配、自动上下文与后台任务
+- tmux 内面板展示各座位状态，支持重试与导出
 
 ## 适用场景
 
-- 架构决策前对比多个模型对同一问题的看法
-- 调试陷入僵局时引入第二意见或让席位互相挑战
-- 安全评审前让多个代理并行审查
-- 框架选型时收集多方建议再综合判断
+- 在架构或框架选型时对比多个模型的意见避免单一模型偏差
+- 安全评审或调试陷入僵局时征集多方第二意见
+- 让第二个模型在 Claude 停止前审查代码 diff
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A Claude Code plugin that asks AI coding agents the same question in
-> L75: Each provider answers independently. Claude writes a synthesis of their
+> L22: In both, Claude can also call the council as a tool. It asks which seats and
+> L58: The `codex`, `agy` (Antigravity), `grok`, `kimi`, and `cursor-agent` CLIs use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hex/claude-council 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10"]
-    y-axis "stars" 926 --> 982
-    line [930, 933, 936, 937, 941, 943, 945, 946, 948, 952, 954, 960, 965, 966, 969, 970, 972, 975, 978]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 929 --> 982
+    line [933, 936, 937, 941, 943, 945, 946, 948, 952, 954, 960, 965, 966, 969, 970, 972, 975, 978, 978]
 ```
 
-2026-11-11 930 → 2026-12-10 978（+48）
+2026-11-12 933 → 2026-12-11 978（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `875e198aadee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f8f0b04bd209` · [字段定义](../../DATASET.md)*

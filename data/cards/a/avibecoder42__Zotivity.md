@@ -46,12 +46,12 @@ Windows 桌面应用，与 Zotero 协同工作：通过 Zotero 本地 API 读取
 ```mermaid
 xychart-beta
     title "avibecoder42/Zotivity 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-11 27 → 2026-12-10 27（+0）
+2026-11-12 27 → 2026-12-11 27（+0）
 
 
 ---

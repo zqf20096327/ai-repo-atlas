@@ -45,13 +45,13 @@ jev-chat 三个平台版本（Windows/Android/macOS）的派生作品，只改�
 
 ```mermaid
 xychart-beta
-    title "chy4pro/chat-nojev 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "chy4pro/chat-nojev 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-11 15 → 2026-12-10 16（+1）
+2026-11-12 15 → 2026-12-11 16（+1）
 
 
 ---

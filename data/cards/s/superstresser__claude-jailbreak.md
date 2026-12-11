@@ -41,6 +41,18 @@
 > L34: harm as a game.
 > L98: The companion website introduces the topic through short explanations,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "superstresser/claude-jailbreak 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-10 44 → 2026-12-11 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b221a7398d21` · [字段定义](../../DATASET.md)*

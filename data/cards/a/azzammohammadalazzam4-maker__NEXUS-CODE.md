@@ -42,6 +42,18 @@
 > L22: - **Multi-provider by design** — OpenAI, Anthropic, Google Gemini, Ollama,
 > L31: - **Multi-agent system** — Architect, Planner, Developer, Researcher, Debugger,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azzammohammadalazzam4-maker/NEXUS-CODE 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d66749263b01` · [字段定义](../../DATASET.md)*

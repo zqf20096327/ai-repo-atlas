@@ -41,6 +41,18 @@ SM-PPT 是一个供 AI Agent 加载的演示文稿制作技能包，按「信息
 > L57: 把整个文件夹放进你的 skills 目录即可，例如：
 > L66: `SKILL.md` 顶部的 `name` 与 `description` 是触发入口，`description` 里已经列全了该用的场景。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Siumingkm/sm-ppt 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b8a098276cc2` · [字段定义](../../DATASET.md)*

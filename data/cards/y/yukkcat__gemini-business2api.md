@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yukkcat/gemini-business2api 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "yukkcat/gemini-business2api 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1331 --> 1334
-    line [1333, 1332]
+    line [1333, 1332, 1332]
 ```
 
-2026-12-09 1,333 → 2026-12-10 1,332（-1）
+2026-12-09 1,333 → 2026-12-11 1,332（-1）
 
 
 ---

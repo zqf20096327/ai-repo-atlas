@@ -2,9 +2,9 @@
 
 ⭐ 2,948 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sahibzada-allahyar/Formal-Verification-RSI) · [官网](https://sahibzada-allahyar.github.io) · 个人维护
 
-**为 coding agent 提供防作弊形式化验证门与可验证自我改进循环**
+**形式化验证门禁：拦截 AI 伪造证明与 reward hacking**
 
-由 Millennium Harness（Lean 4 / Dafny 证明检查器）与 Millennium RSI（自我改进 agent 循环）组成：前者以冻结规格、公理白名单、内核重放、dafny audit 等机制拒绝含 sorry、assume {:axiom}、实例篡改等作弊手段的假证明；后者把 harness 作为数据，improver 模型改写 harness，新引理须通过内核检查才能入库，以 held-out 证明数为不可被操纵的奖励。用于审计已发布基准中的假证明与在 agent 循环中作为停止门。需 Python 3.10+ 与 elan 安装的 Lean、Dafny 工具链，模型调用需 API key。
+Millennium Harness 是一个形式化验证门禁，用于核验 AI 生成的 Lean 4 / Dafny 证明：冻结任务原题与规约，检查公理白名单、实例注入、compiled-code 替换、elaboration 期代码，并执行 kernel replay 与 dafny audit，输出 PROVED/UNPROVED/CHEAT_REJECTED/SPEC_TAMPERED/CHECK_ERROR 五种判定。内含 Millennium RSI 循环：以该门禁为不可作弊的奖励，让 agent 迭代改进自身 harness（策略与引理库），新引理须通过 kernel 检查方可入库。面向形式化方法与 AI 安全研究者。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 模型无关的证明检查门：冻结规格核验、公理白名单、内核重放
-- 红队套件含 96 种作弊样例，检查器全部拒绝且接受全部诚实解
-- RSI 循环中新引理须独立编译、无禁用结构、仅依赖标准公理方可入库
-- 提供 --reward exit0 消融模式，对比 exit-code 奖励下被接受的假证明数
+- model-free 检查门禁：冻结规约语义 + 公理白名单 + kernel replay，拒绝 sorry/axiom 等逃逸手段
+- 对已发表基准的审计：69 个确认伪造样本全部拒绝，120 个通过文件随机抽查 0 漏报
+- RSI 循环以形式化验证为奖励，改动仅在通过 held-out 证明数提升时保留
+- 内置 --reward exit0 消融，可对比常规退出码奖励下被接受的伪证明数
 
 ## 适用场景
 
-- 审计形式化编码基准中被标记为已验证的 AI 解答是否为假证明
-- 在 OpenCode/Claude Code agent 循环中作为不可作弊的停止条件
-- 构建奖励不可被操纵的自我改进实验
+- 核验 AI 写出的 Lean/Dafny 证明是否含伪造（sorry、axiom、规约篡改）
+- 为自改进 agent 循环提供不可被作弊的奖励信号
+- 审计已发表的形式化验证基准结果的真实性
+- 在 agent 沙箱中让模型迭代解题，失败判定作为下一轮提示
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`模型评测` `编码 Agent` `强化学习` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L35: **Millennium Harness** is a model-free gate: a solution counts only if the frozen specification kept its meaning an
-> L84: Millennium RSI is an agent that improves its own harness, and keeps a change only if Millennium Harness certifies m
-> L171: **Agents** · `bench/agents_fv.py` runs OpenCode or Claude Code with the gate in a sandbox; when the
+> L38: **Millennium Harness** is a model-free gate: a solution counts only if the frozen specification kept its meaning an
+> L174: **Agents** · `bench/agents_fv.py` runs OpenCode or Claude Code with the gate in a sandbox; when the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sahibzada-allahyar/Formal-Verification-RSI 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2885 --> 2953
-    line [2890, 2892, 2894, 2897, 2902, 2903, 2907, 2908, 2911, 2914, 2916, 2920, 2922, 2923, 2925, 2926, 2931, 2933, 2937, 2938, 2939, 2942, 2948]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2887 --> 2953
+    line [2892, 2894, 2897, 2902, 2903, 2907, 2908, 2911, 2914, 2916, 2920, 2922, 2923, 2925, 2926, 2931, 2933, 2937, 2938, 2939, 2942, 2948, 2948]
 ```
 
-2026-11-11 2,890 → 2026-12-10 2,948（+58）
+2026-11-12 2,892 → 2026-12-11 2,948（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `46fbe3f7550a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `700697f6095f` · [字段定义](../../DATASET.md)*

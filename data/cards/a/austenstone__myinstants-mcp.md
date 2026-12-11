@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "austenstone/myinstants-mcp 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 19 --> 22
-    line [21, 20, 20]
+    title "austenstone/myinstants-mcp 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-11 21 → 2026-12-10 20（-1）
+2026-11-12 20 → 2026-12-11 20（+0）
 
 
 ---

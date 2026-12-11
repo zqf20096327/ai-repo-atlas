@@ -2,9 +2,9 @@
 
 ⭐ 837 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
-**面向 Apple Silicon/CUDA/iOS 的 LLM 量化编译器与本地推理运行时**
+**面向 Apple Silicon/CUDA/iOS 的 LLM 量化编译器与多平台运行时**
 
-LookAtMyQuant 提供一个量化编译器与多平台运行时：按 KL 散度度量逐块压缩对输出的损害，在给定体积预算下分配编码，产出可打包模型，运行于 Apple Silicon 的 MLX/Metal、NVIDIA CUDA 与 iOS/macOS 的 Swift。仓库发布多组量化模型：Inkling-2-Mini 的 6 种内存构建与闪存拆分方案、Sovereign 宪法微调检查点、Qwen3.5-4B Turbo4 与 Qwen3.8-27B 量化包，以及 Sentinel 本地欺骗监控器。MIT 许可，论文与结果在 lookatmyquant.com，检查点发布于 Hugging Face。
+提供量化编译器与多平台运行时：按 KL 散度度量逐块压缩对输出的影响，在给定体积预算内选择编码，使模型装入目标内存；支持 Apple Silicon（MLX）、NVIDIA GPU（CUDA）与 iOS/macOS（Swift），并包含磁盘流式 MoE 分片、4-bit 投机解码与本地监视器。已发布多个量化模型检查点于 Hugging Face，代码采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ LookAtMyQuant 提供一个量化编译器与多平台运行时：按 KL 散度�
 
 ## 能力要点
 
-- 按 KL 散度最小化的 trellis 量化编译器，生成 lamq 命令行工具
-- 26.4B MoE 模型打包至 3.9 GB 手机内存，含闪存拆分（RAM 3.9 GB + 闪存 5.6 GB）
-- Turbo4 无损投机解码：Apple M5 Max 368.9 tok/s、H100 1,175.7 tok/s（median）
-- Sentinel 0.39–4.5 GB 本地欺骗/后门监控器（0.8B–9B）
+- 基于 KL 散度逐块选择的量化编译器，支持体积预算约束
+- 提供 MLX/CUDA/Swift 三类运行时
+- 支持磁盘流式 MoE 分片（Compact/FullTable 双版本）
+- Turbo4 4-bit 投机解码保持与稠密 4-bit 解码 bit-exact
 
 ## 适用场景
 
-- 在 iPhone/Mac 上以低内存本地运行大 MoE 模型
-- 在 NVIDIA GPU 上做高吞吐 4-bit 推理
-- 本地监控其他 LLM 的欺骗与后门行为
+- 把大参数量 MoE 模型压缩到手机内存可运行的体积
+- 在 Apple Silicon 与 NVIDIA GPU 上本地运行量化模型
+- 发布按内存分级的多档量化模型检查点
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: LookAtMyQuant is a quantization compiler and multi-platform runtime for Apple Silicon (MLX), NVIDIA GPUs (CUDA), and
-> L80: ### Apple Silicon (MLX)
-> L85: pip install git+https://github.com/ShinMegamiBoson/lookatmyquant.git
+> L5: The papers, methods, and full results live at lookatmyquant.com: LookAtMyQuant compiler, LookAtMyQuant 2, Encycloped
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 775 --> 842
-    line [780, 803, 813, 837]
+    line [780, 803, 813, 837, 837]
 ```
 
-2026-12-06 780 → 2026-12-10 837（+57）
+2026-12-06 780 → 2026-12-11 837（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `2f9ad689158b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `efd2058010fd` · [字段定义](../../DATASET.md)*

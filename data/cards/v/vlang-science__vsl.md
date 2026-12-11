@@ -42,6 +42,18 @@ VSL 是 V 语言的 AI 与高性能科学计算库，MIT 许可。核心能力�
 > L105: VSL is a comprehensive Scientific Computing Library offering a rich ecosystem of
 > L167: For neural networks, use VTL: VSL owns the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vlang-science/vsl 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 409 --> 411
+    line [410, 410]
+```
+
+2026-12-10 410 → 2026-12-11 410（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ec054f8def5d` · [字段定义](../../DATASET.md)*

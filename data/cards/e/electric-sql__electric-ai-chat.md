@@ -45,13 +45,13 @@ ElectricSQL 团队发布的演示应用：展示如何在 Postgres 同步引擎 
 
 ```mermaid
 xychart-beta
-    title "electric-sql/electric-ai-chat 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    title "electric-sql/electric-ai-chat 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 73 --> 76
-    line [75, 74, 75]
+    line [75, 74, 75, 75]
 ```
 
-2026-11-11 75 → 2026-12-10 75（+0）
+2026-11-12 75 → 2026-12-11 75（+0）
 
 
 ---

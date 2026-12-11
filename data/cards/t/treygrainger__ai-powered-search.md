@@ -44,13 +44,13 @@ Manning 出版书籍《AI-Powered Search》(Trey Grainger、Doug Turnbull、Max 
 
 ```mermaid
 xychart-beta
-    title "treygrainger/ai-powered-search 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "treygrainger/ai-powered-search 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 420 --> 424
-    line [423, 421]
+    line [423, 421, 421]
 ```
 
-2026-11-11 423 → 2026-12-10 421（-2）
+2026-11-12 423 → 2026-12-11 421（-2）
 
 
 ---

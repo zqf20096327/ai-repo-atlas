@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Keyvanhardani/mythos-research 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Keyvanhardani/mythos-research 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-11-11 46 → 2026-12-10 47（+1）
+2026-11-12 46 → 2026-12-11 47（+1）
 
 
 ---

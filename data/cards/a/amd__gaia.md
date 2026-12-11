@@ -2,9 +2,9 @@
 
 ⭐ 1,677 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
 
-**AMD 开源本地 AI agent 框架，供开发者在自有 PC 上构建运行 agent**
+**AMD 开源本地 AI agent 框架与 SDK，可嵌入应用**
 
-GAIA 是 AMD 以 MIT 许可开源的 agent 框架与 SDK，提供 Python 与 C++ 两套 SDK，用于构建、运行和嵌入本地 AI agent。默认在本机运行模型，支持 Windows、macOS（Apple Silicon）与 Linux，针对 AMD Ryzen AI PC（NPU+iGPU）做硬件加速，亦可选择性接入云端模型。核心组件包括旗舰 GAIA agent（对话、文档、数据、网页、记忆与技能）、原生 C++ 程序 gaiacpp（11-19 MB 单二进制）、桌面应用与终端 UI，并具备 RAG 检索、Whisper 语音、MCP 工具集成与 Agent Factory 评测自动修复循环。
+AMD 以 MIT 许可开源的 agent 框架与 SDK，提供 Python 和 C++ 两套接口，用于构建、运行和嵌入本地 AI agent。本地推理默认在本机运行模型，支持 Windows、macOS（Apple Silicon）与 Linux，针对 AMD Ryzen AI PC 调优，可选用云端模型。原生 agent gaiacpp 是 11–19 MB 的免 Python 运行时二进制，亦可作为 OpenAI 兼容服务器或 MCP 服务暴露。桌面应用与终端 UI 提供聊天、文档索引、RAG、语音与视觉能力。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ GAIA 是 AMD 以 MIT 许可开源的 agent 框架与 SDK，提供 Python 与 C++
 
 ## 能力要点
 
-- Python 与 C++ 双 SDK，gaiacpp 为 11-19 MB 无 Python 依赖的单二进制
-- 默认本地推理，支持 air-gapped 部署与 local_ai_only 网络策略
-- RAG 系统支持 50+ 文件格式的索引与语义检索
-- Agent Factory 提供 eval 基准与 --fix 自动修复循环，支持 MCP 集成
+- Python/C++ 双 SDK，gaiacpp 单二进制 11–19 MB、中位内存约 17 MB
+- 本地默认推理，支持 air-gapped 部署与 local_ai_only 网络策略
+- RAG 系统支持 50+ 文件格式索引与语义检索
+- Agent Factory：技能、eval 基准与自动修复循环
 
 ## 适用场景
 
-- 在本地 PC 上构建和运行 AI agent 处理文档与数据
-- 把 gaiacpp 嵌入自己的应用或作为 OpenAI 兼容服务提供
-- 面向医疗、金融等场景做隐私敏感的本地 agent 部署
-- 用技能文件（SKILL.md）扩展 agent 而无需写代码
+- 在企业内网或离线环境运行本地 AI agent
+- 把 gaiacpp 作为 OpenAI 兼容服务或 MCP 工具嵌入自己的应用
+- 在 AMD Ryzen AI PC 上用 NPU+iGPU 做硬件加速推理
+- 用技能与 eval 流程构建和改进自己的 agent harness
 
 ## 场景标签
 
-`Agent 框架` `RAG` `模型评测` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # GAIA Logo AMD GAIA: open-source agent framework and SDK for local AI agents
 > L14: **GAIA** is AMD's open-source (MIT) agent framework and harness, with Python and C++ SDKs, for building, running an
 > L69: - **Agent SDK** — Base class with tool orchestration, state management, and error recovery
+> L117: pip install amd-gaia
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amd/gaia 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 1615 --> 1682
-    line [1620, 1621, 1623, 1624, 1625, 1626, 1628, 1632, 1633, 1632, 1633, 1639, 1661, 1666, 1668, 1671, 1670, 1672, 1677]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1616 --> 1682
+    line [1621, 1623, 1624, 1625, 1626, 1628, 1632, 1633, 1632, 1633, 1639, 1661, 1666, 1668, 1671, 1670, 1672, 1677, 1677]
 ```
 
-2026-11-11 1,620 → 2026-12-10 1,677（+57）
+2026-11-12 1,621 → 2026-12-11 1,677（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8ecf010a0723` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `04e133262667` · [字段定义](../../DATASET.md)*

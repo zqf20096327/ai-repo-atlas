@@ -46,13 +46,13 @@ Annota 是一个用 Python 编写的 MCP Server，供 Claude Code 调用，读�
 
 ```mermaid
 xychart-beta
-    title "dengls24/annota 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "dengls24/annota 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-11 20 → 2026-12-10 21（+1）
+2026-11-12 20 → 2026-12-11 21（+1）
 
 
 ---

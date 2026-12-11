@@ -41,6 +41,18 @@
 > L19: - **15 家供应商** —— 统一 `Provider` 接口，模型名用 `provider/model` 前缀路由。
 > L13: - **OpenAI 兼容网关** —— `GET /v1/models`、`POST /v1/chat/completions`，流式与非流式，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XuexGao/free-llm-router 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
+```
+
+2026-12-10 81 → 2026-12-11 81（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0a9903a9ad9a` · [字段定义](../../DATASET.md)*

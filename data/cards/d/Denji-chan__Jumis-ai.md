@@ -37,6 +37,18 @@ README 仅包含一行标题，可验证信息有限。据仓库描述：该项�
 
 > L1: # Jumis-ai
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Denji-chan/Jumis-ai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `9d54e8b7272f` · [字段定义](../../DATASET.md)*

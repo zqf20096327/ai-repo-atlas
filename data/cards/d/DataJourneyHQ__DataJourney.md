@@ -44,13 +44,13 @@ DataJourney 是一个 design-first 的开源工具包，用于学习如何将数
 
 ```mermaid
 xychart-beta
-    title "DataJourneyHQ/DataJourney 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-09", "2026-12-10"]
+    title "DataJourneyHQ/DataJourney 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 90 --> 95
-    line [91, 92, 94]
+    line [91, 92, 94, 94]
 ```
 
-2026-11-11 91 → 2026-12-10 94（+3）
+2026-11-12 91 → 2026-12-11 94（+3）
 
 
 ---

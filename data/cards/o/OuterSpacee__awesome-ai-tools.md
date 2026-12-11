@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OuterSpacee/awesome-ai-tools 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    title "OuterSpacee/awesome-ai-tools 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-12-06 12 → 2026-12-10 13（+1）
+2026-12-06 12 → 2026-12-11 13（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gameguild-gg/mobagen 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "gameguild-gg/mobagen 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 78 --> 81
-    line [80, 79]
+    line [80, 79, 79]
 ```
 
-2026-11-11 80 → 2026-12-10 79（-1）
+2026-11-12 80 → 2026-12-11 79（-1）
 
 
 ---

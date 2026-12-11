@@ -42,6 +42,18 @@
 > L11: - **Bring your own API:** Connect a service that uses the OpenAI or Anthropic API format. No PaperButterfly server 
 > L27: For custom Base URLs, choose OpenAI Chat Completions or Anthropic Messages to match your provider. Presets are avai
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CyberPunk-2022/PaperButterfly 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ad12754c546a` · [字段定义](../../DATASET.md)*

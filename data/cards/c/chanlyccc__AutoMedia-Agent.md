@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chanlyccc/AutoMedia-Agent 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "chanlyccc/AutoMedia-Agent 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 44 --> 106
-    line [49, 101]
+    line [49, 101, 101]
 ```
 
-2026-12-09 49 → 2026-12-10 101（+52）
+2026-12-09 49 → 2026-12-11 101（+52）
 
 
 ---

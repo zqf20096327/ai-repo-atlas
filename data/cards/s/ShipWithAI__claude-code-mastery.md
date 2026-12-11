@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShipWithAI/claude-code-mastery 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "ShipWithAI/claude-code-mastery 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 101 --> 105
-    line [102, 104]
+    line [102, 104, 104]
 ```
 
-2026-11-11 102 → 2026-12-10 104（+2）
+2026-11-12 102 → 2026-12-11 104（+2）
 
 
 ---

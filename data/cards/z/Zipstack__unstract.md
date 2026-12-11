@@ -2,9 +2,9 @@
 
 ⭐ 7,506 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Zipstack/unstract) · [官网](https://unstract.com) · 组织维护
 
-**面向企业与 ETL 场景的 LLM 文档结构化抽取平台**
+**用 LLM 把非结构化文档抽取为 JSON 的平台，供 API 与 ETL 使用**
 
-Unstract Document Studio 是一个以 LLM 驱动非结构化数据抽取的平台：用自然语言提示定义抽取 schema（Prompt Studio），输入 PDF/图片/Office 文档等，输出结构化 JSON，可部署为 REST API 或 ETL 管道。支持多家 LLM 提供商、多种向量库与文本抽取器，内置 MCP Server 与 n8n 节点。面向金融、保险、医疗、KYC/合规等团队。以 Docker Compose 部署为主，另提供托管云与企业版（LLMChallenge 双模型校验、HITL 审核界面、SSO/RBAC、SOC 2 等认证）。
+Unstract Document Studio 是一个文档数据抽取平台：用户用自然语言 prompt 定义抽取 schema，对 PDF、图片、扫描件等多类文件生成结构化 JSON，可部署为 REST API 或 ETL 管道。内置 Prompt Studio 定义 schema、文件连接器（S3/GCS/SFTP 等）与数仓目标（Snowflake/Redshift/BigQuery 等），并提供 MCP Server 与 n8n 节点接入。需 Docker Compose 与 8 GB 内存本地运行；LLMChallenge 双 LLM 校验、Human-in-the-Loop 审阅等为企业云版功能；采用 AGPL-3.0 许可，默认集成 Posthog 可关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Unstract Document Studio 是一个以 LLM 驱动非结构化数据抽取的平�
 
 ## 能力要点
 
-- Prompt Studio 用自然语言定义文档抽取 schema
-- REST API 与 ETL 管道两种交付方式，输出结构化 JSON
-- 多 LLM 提供商适配表（OpenAI/Anthropic/Bedrock/Ollama/Gemini 等）
-- MCP Server 可连接 Claude 等 AI agent
+- 自然语言 prompt 定义抽取 schema（Prompt Studio）
+- REST API 与 ETL 管道两种交付方式
+- 支持 PDF/DOCX/XLSX/PPTX/图片等多类文件格式
+- MCP Server 接入 AI agent，提供 n8n 节点
 
 ## 适用场景
 
-- 把发票、保单、KYC 文档批量抽取为结构化数据入仓
-- 将文档抽取封装为 API 给业务系统调用
-- 用 n8n 自动化工作流中嵌入文档抽取节点
-- 从 S3/GCS/Google Drive 拉取文件写入 Snowflake/BigQuery 等数仓
+- 把发票、报表等文档批量抽取为结构化 JSON 入库
+- 把文档抽取能力作为 REST API 集成到业务系统
+- 从对象存储/SFTP 拉取文档并装载到数据仓库
+- 通过 MCP 让 AI agent 调用文档抽取能力
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ Unstract Document Studio 是一个以 LLM 驱动非结构化数据抽取的平�
 ## 证据(README 行号)
 
 > L27: Unstract Document Studio uses LLMs to extract structured JSON from documents — PDFs, images, scans, you name it. De
+> L37: |LLM integration|Build your own pipeline|Plug in any provider (OpenAI, Anthropic, Bedrock, Ollama)|
 > L55: **ETL Pipeline** — Pull documents from a folder, process them, load to your warehouse. Docs →
-> L125: ### LLM Providers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Zipstack/unstract 星数(近 21 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 7437 --> 7512
-    line [7443, 7445, 7448, 7450, 7455, 7457, 7459, 7461, 7463, 7465, 7467, 7474, 7480, 7483, 7485, 7488, 7493, 7494, 7499, 7504, 7506]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 7439 --> 7512
+    line [7445, 7448, 7450, 7455, 7457, 7459, 7461, 7463, 7465, 7467, 7474, 7480, 7483, 7485, 7488, 7493, 7494, 7499, 7504, 7506, 7506]
 ```
 
-2026-11-11 7,443 → 2026-12-10 7,506（+63）
+2026-11-12 7,445 → 2026-12-11 7,506（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b529e34e2add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `dcab9cdcabf4` · [字段定义](../../DATASET.md)*

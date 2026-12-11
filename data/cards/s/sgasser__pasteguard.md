@@ -2,9 +2,9 @@
 
 ⭐ 857 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sgasser/pasteguard) · [官网](https://pasteguard.com) · 个人维护
 
-**本地隐私代理：发往 AI 前脱敏 PII 与密钥**
+**本地优先隐私代理：发送给 AI 前掩码 PII 与密钥**
 
-面向无法将客户数据、日志、凭证直接发给模型供应商的团队，PasteGuard 在请求到达 AI 供应商前对姓名、邮箱、API 密钥等做脱敏替换，响应中的占位符再还原，用户保留原文。可在浏览器聊天、应用 API（改一个 base URL 接入）与编程 Agent 三个场景工作。提供 Mask 与 Route 两种模式：前者统一脱敏，后者将含敏感数据的请求路由到本地 LLM。检测结合格式校验与 GLiNER 语义后端，支持多语言并处理流式响应，另有记录脱敏详情的仪表盘。
+PasteGuard 是部署在应用与 AI 提供商之间的本地代理，在请求离开本机前将姓名、邮箱、电话、信用卡号、API 密钥等 PII 与敏感值替换为占位符，并在响应中将支持的占位符还原，原始数据保留在本地。覆盖三个入口：浏览器聊天（实验性扩展）、应用与 API（改一个 base URL 即可接入）、编码代理（Codex/Claude Code 等）。提供 Mask 与 Route 两种模式，Route 模式可将含敏感数据的请求转给本地 LLM。仪表盘默认关闭，需在 config.yaml 中开启。以 Docker 镜像分发，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 三类场景：浏览器聊天、应用 API 代理、编程 Agent 上下文脱敏
-- Route Mode 将含敏感数据的请求路由到 Ollama/vLLM/llama.cpp 本地 LLM
-- 检测覆盖姓名/位置/银行卡/中国身份证等多语言 PII 与多家供应商 API 密钥
-- 每个请求记录脱敏详情的仪表盘
+- 三种接入位置：浏览器聊天、应用 API、编码代理
+- Mask 模式实时掩码 PII 与密钥，含流式响应
+- Route 模式将含敏感数据的请求路由到 Ollama/vLLM/llama.cpp 等本地 LLM
+- OpenTelemetry 遥测属性同样掩码；仪表盘记录每次请求的掩码详情
 
 ## 适用场景
 
-- 把客户工单或合同粘贴给 ChatGPT 前自动脱敏
-- 内部 AI 产品只需改 base URL 即可接入隐私管道
-- 编程 Agent 提交日志与堆栈前拦截其中的密钥与 PII
-- 合规要求下对敏感请求改走本地模型
+- 团队需把客户记录或日志交给云 AI 但不能发送原始数据
+- 应用改一个 base URL 即对发往提供商的请求做掩码
+- 敏感请求走本地模型、普通请求走云提供商的分流
+- 编码代理的日志、堆栈、配置出机前清理密钥
 
 ## 场景标签
 
- · 领域:LLM 基础设施/数据隐私
+ · 领域:AI 基础设施/隐私代理
 
 ## 证据(README 行号)
 
-> L22: PasteGuard is a local-first privacy layer for teams that cannot send raw client data, customer records, logs, crede
 > L36: **Apps, SDKs, and internal AI products.** Point your application to PasteGuard instead of the provider directly.
-> L103: Route Mode sends requests containing sensitive data to a local LLM such as Ollama, vLLM, or llama.cpp. Requests wi
+> L63: Run PasteGuard as a local proxy:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sgasser/pasteguard 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
-    y-axis "stars" 824 --> 860
-    line [827, 829, 831, 834, 833, 836, 837, 836, 837, 838, 839, 844, 845, 848, 851, 852, 853, 854, 857]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 827 --> 859
+    line [829, 831, 834, 833, 836, 837, 836, 837, 838, 839, 844, 845, 848, 851, 852, 853, 854, 857, 857]
 ```
 
-2026-11-11 827 → 2026-12-10 857（+30）
+2026-11-12 829 → 2026-12-11 857（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `782704bcc2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ec1369da6782` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L10:  Upload a scanned document, photo or PDF page and get a verdict and a pixel map of the edited regions.
 > L22: |**Model**|ResNet-34 U-Net with a 5-channel input (RGB + two JPEG recompression-error maps) and a patch verdict hea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tanmay-madan/DocTamper-AI 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1e6849c04406` · [字段定义](../../DATASET.md)*

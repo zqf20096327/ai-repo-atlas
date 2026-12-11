@@ -42,6 +42,18 @@
 > L66: 本项目最酷的用法，是**把它克隆到本地后，用你喜欢的 AI Coding Agent（如 Antigravity、Claude Code、Cursor、Codex 等）打开这个文件夹**，直接用自然语言对话，让 Agent 为你定
 > L127: - **纯原生 ES Modules + HTML5 + CSS3**（无需打包构建、无需 `npm install`）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yenava/wayfarer-3d 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `eff2db8b0c3d` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Framewright 是运行于 Windows 工作站的本地优先分镜与前期制作�
 > L35: Everything runs on your machine. Projects, media, approvals, and credentials stay local, and every core creative ac
 > L33: It is not another prompt box, and it is not a ComfyUI graph editor. You describe the shot; Framewright freezes the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raydeStar/framewright 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `10c1e72a1513` · [字段定义](../../DATASET.md)*

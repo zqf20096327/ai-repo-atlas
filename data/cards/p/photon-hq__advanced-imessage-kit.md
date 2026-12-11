@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "photon-hq/advanced-imessage-kit 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-22", "2026-12-10"]
-    y-axis "stars" 182 --> 186
-    line [185, 184, 183, 183]
+    title "photon-hq/advanced-imessage-kit 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    y-axis "stars" 182 --> 185
+    line [184, 183, 183]
 ```
 
-2026-11-11 185 → 2026-12-10 183（-2）
+2026-11-12 184 → 2026-12-11 183（-1）
 
 
 ---

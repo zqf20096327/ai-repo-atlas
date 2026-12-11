@@ -47,12 +47,12 @@ agent-memory 将 LLM 工具输出压缩为结构化观察（observation），通
 ```mermaid
 xychart-beta
     title "Keshab0310/agent-memory 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    x-axis ["2026-12-06", "2026-12-11"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-10 10（+0）
+2026-12-06 10 → 2026-12-11 10（+0）
 
 
 ---

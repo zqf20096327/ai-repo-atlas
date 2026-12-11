@@ -41,6 +41,18 @@
 > L30: The Python CLI does not contain a language model or an OCR service. Image interpretation and specification authorin
 > L45: - Windows 10/11 with an interactive desktop session.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LY2260879/scientific-illustrator-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 298 --> 300
+    line [299, 299]
+```
+
+2026-12-10 299 → 2026-12-11 299（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `50811c3915c1` · [字段定义](../../DATASET.md)*

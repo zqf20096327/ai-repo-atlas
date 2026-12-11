@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "victormunoz-sec/tokenscalpel 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "victormunoz-sec/tokenscalpel 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 5 --> 12
-    line [6, 11]
+    line [6, 11, 11]
 ```
 
-2026-12-09 6 → 2026-12-10 11（+5）
+2026-12-09 6 → 2026-12-11 11（+5）
 
 
 ---

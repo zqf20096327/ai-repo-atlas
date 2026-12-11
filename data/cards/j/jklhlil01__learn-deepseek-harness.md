@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jklhlil01/learn-deepseek-harness 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "jklhlil01/learn-deepseek-harness 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 10
-    line [4, 9]
+    line [4, 9, 9]
 ```
 
-2026-12-09 4 → 2026-12-10 9（+5）
+2026-12-09 4 → 2026-12-11 9（+5）
 
 
 ---

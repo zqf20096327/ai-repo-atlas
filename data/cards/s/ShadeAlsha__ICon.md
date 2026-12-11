@@ -46,12 +46,12 @@ ICLR 2025 论文 "I-Con: A Unifying Framework for Representation Learning" 的�
 ```mermaid
 xychart-beta
     title "ShadeAlsha/ICon 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
     y-axis "stars" 136 --> 139
     line [138, 137, 137]
 ```
 
-2026-11-11 138 → 2026-12-10 137（-1）
+2026-11-12 138 → 2026-12-11 137（-1）
 
 
 ---

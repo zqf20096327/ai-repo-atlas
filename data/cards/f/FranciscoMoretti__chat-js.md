@@ -2,9 +2,9 @@
 
 ⭐ 1,207 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
 
-**AI 聊天应用的脚手架工具包：生成可拥有的聊天应用代码**
+**AI 聊天应用脚手架：生成可自有的聊天代码与 Agent 运行时**
 
-ChatJS 提供一套用于构建 AI 应用的基础组件，通过 npx CLI 交互式生成基于 Next.js、TypeScript 与 shadcn/ui 的完整聊天应用，包含流式响应、会话持久化、Better Auth 认证，以及名为 EVE 的持久化 agent 运行时（执行工具、保存状态、处理审批、断线重连）。用户可选择 Vercel AI Gateway、OpenRouter、OpenAI、LiteLLM 或 OpenAI 兼容端点作为模型接入方式，可选上传、项目、分享、网页搜索、代码执行、图像生成与 MCP 连接器等能力。当前 1.0 处于 beta，API 与生成代码可能变动。
+ChatJS 提供 CLI 脚手架（npx chat-js@beta create），生成基于 Next.js/TypeScript/shadcn/ui 的聊天应用，含流式响应、会话保存与 Better Auth 认证；内置 EVE 持久化 Agent 运行时，负责运行对话与工具、保存执行状态、处理审批并支持客户端重连进行中的响应。可选能力包括上传、项目、分享、网页搜索、代码执行、图像生成与 MCP 连接器，工具与插件以可编辑源文件形式安装。要求 Node.js 24+，配置 PostgreSQL，可部署至 Vercel 或自托管，当前处于 1.0 beta，API 与生成代码可能变动。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ ChatJS 提供一套用于构建 AI 应用的基础组件，通过 npx CLI 交互
 
 ## 能力要点
 
-- npx CLI 交互式生成完整 Next.js 聊天应用源码，用户拥有代码
-- EVE agent 运行时：持久化执行状态、工具审批、断线重连
-- 多模型网关接入：Vercel AI Gateway/OpenRouter/OpenAI/LiteLLM/OpenAI 兼容端点
-- 可选 MCP 连接器、网页搜索、代码执行、图像生成等插件
+- CLI 脚手架生成可编辑、可提交到仓库的完整聊天应用源码
+- EVE Agent 运行时持久化执行状态、处理审批、支持重连进行中的响应
+- 多模型网关选择：Vercel AI Gateway、OpenRouter、OpenAI、LiteLLM 或 OpenAI 兼容端点
+- 通过 npx chat-js@beta add mcp 添加 MCP 连接器
 
 ## 适用场景
 
-- 快速生成一个自己维护的 AI 聊天应用起点
-- 搭建带工具调用与审批流的 agent 应用
-- 自托管或部署到 Vercel 的多模型聊天服务
+- 快速生成一个自己掌握源码的 AI 聊天应用
+- 搭建需要工具调用与人工审批的 Agent 应用
+- 部署到 Vercel 或自托管的对话产品原型
 
 ## 场景标签
 
-`代码生成` `聊天机器人` · 领域:编码与开发
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **The building blocks for your AI app.**
-> L35: - **A durable agent runtime.** EVE runs conversations and tools, persists execution state, handles approvals, and l
-> L36: - **Your choice of models.** Use Vercel AI Gateway, OpenRouter, OpenAI, LiteLLM, or an OpenAI-compatible endpoint. 
+> L1: ChatJS — The building blocks for your AI app
+> L36: - **A working chat app.** Next.js, TypeScript, and shadcn/ui with streaming responses, saved conversations, and Bet
+> L37: - **A durable agent runtime.** EVE runs conversations and tools, persists execution state, handles approvals, and l
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FranciscoMoretti/chat-js 星数(近 12 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1201 --> 1209
-    line [1203, 1202, 1203, 1204, 1205, 1206, 1208, 1207, 1206, 1205, 1206, 1207]
+    line [1202, 1203, 1204, 1205, 1206, 1208, 1207, 1206, 1205, 1206, 1207, 1207]
 ```
 
-2026-11-11 1,203 → 2026-12-10 1,207（+4）
+2026-11-12 1,202 → 2026-12-11 1,207（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `79c3f8a0b4c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cd810c748e28` · [字段定义](../../DATASET.md)*

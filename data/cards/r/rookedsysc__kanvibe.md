@@ -44,13 +44,13 @@ macOS 桌面看板应用，将 Claude Code、Codex、Gemini CLI、OpenCode 等 A
 
 ```mermaid
 xychart-beta
-    title "rookedsysc/kanvibe 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "rookedsysc/kanvibe 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 150 --> 157
-    line [151, 152, 156]
+    line [151, 152, 156, 156]
 ```
 
-2026-11-11 151 → 2026-12-10 156（+5）
+2026-11-12 151 → 2026-12-11 156（+5）
 
 
 ---

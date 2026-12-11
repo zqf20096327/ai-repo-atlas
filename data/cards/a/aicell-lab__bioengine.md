@@ -41,6 +41,18 @@ BioEngine 是连接精选生物图像 AI 模型与可扩展算力的执行层：
 > L5:  **The execution and adaptation layer between curated bioimage AI and scalable compute**
 > L48: BioEngine exposes all capabilities through a **SKILL.md contract** — a plain-text file designed for general-purpose
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aicell-lab/bioengine 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2e4a62f831b6` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L7: **Features:** graph canvas · 15 entity types with automatic de-duplication · built-in lookups (DNS, certificates, do
 > L11: Requires Node.js 22+, Rust and Python 3.9+ (on Windows, add Python to PATH). Windows also needs the Visual Studio C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nullkristaps/libreOSINT 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a8cc44def42e` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "VasanthakumarV/einops 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "VasanthakumarV/einops 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 34 --> 38
-    line [37, 35]
+    line [37, 35, 35]
 ```
 
-2026-11-11 37 → 2026-12-10 35（-2）
+2026-11-12 37 → 2026-12-11 35（-2）
 
 
 ---

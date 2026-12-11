@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nahidalam/world_model_from_scratch 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-14", "2026-12-03", "2026-12-10"]
-    y-axis "stars" 41 --> 46
-    line [42, 43, 44, 45, 45]
+    title "nahidalam/world_model_from_scratch 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-12-03", "2026-12-11"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45, 45]
 ```
 
-2026-11-11 42 → 2026-12-10 45（+3）
+2026-11-12 43 → 2026-12-11 45（+2）
 
 
 ---

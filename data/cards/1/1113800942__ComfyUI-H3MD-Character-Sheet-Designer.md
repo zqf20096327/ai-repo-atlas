@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1113800942/ComfyUI-H3MD-Character-Sheet-Designer 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "1113800942/ComfyUI-H3MD-Character-Sheet-Designer 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 10 --> 14
-    line [11, 13]
+    line [11, 13, 13]
 ```
 
-2026-12-09 11 → 2026-12-10 13（+2）
+2026-12-09 11 → 2026-12-11 13（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 37,343 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) · [官网](https://mahipal.engineer/Anthropic-Cybersecurity-Skills/) · 个人维护
 
-**为 AI 代理提供网络安全技能库：818 条技能，映射 6 大框架**
+**为 AI agent 提供 818 个网络安全技能的知识库**
 
-面向 AI 代理的网络安全技能库，收录 818 条遵循 agentskills.io 标准的结构化技能，覆盖 34 个安全领域，并映射到 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 与 MITRE F3 六个框架。每条技能以 YAML frontmatter 加 Markdown 正文组织，支持渐进式加载（扫描约 30 tokens，完整加载 500–2,000 tokens）。通过 npx 或 git clone 获取，可在 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 等平台直接使用。README 声明为独立社区项目，与 Anthropic PBC 无隶属关系，并要求仅在授权合法场景下使用。
+社区维护的 agentskills.io 标准技能库，含 818 个结构化网络安全技能（SKILL.md：YAML frontmatter + 分步 Markdown），覆盖 34 个安全域，并映射到 MITRE ATT&CK v19.1、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 与 MITRE F3 六个框架。技能采用渐进披露设计（frontmatter 约 30 token 扫描，完整加载 500–2000 token），供 Claude Code、Codex CLI 等兼容平台上的 agent 加载使用。声明为独立社区项目，与 Anthropic PBC 无隶属关系。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 818 条技能覆盖 34 个安全领域，映射 6 个行业框架
-- 每条技能带 YAML frontmatter，扫描约 30 tokens、完整加载 500–2,000 tokens 的渐进式披露架构
-- ATT&CK v19.1 映射经官方 mitreattack-python 库校验，覆盖 290 个技术 ID
-- 通过 npx skills add 或 git clone 安装，兼容 agentskills.io 标准平台
+- 818 个技能覆盖 34 个安全域，映射 6 个行业框架
+- agentskills.io 标准：YAML frontmatter 支持亚秒级发现
+- 渐进披露：每个技能约 30 token 扫描、500–2000 token 全量加载
+- 支持 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 等平台
 
 ## 适用场景
 
-- 给安全分析类 AI 代理加载内存取证、威胁狩猎等结构化工作流
-- 按 MITRE ATT&CK/NIST CSF 框架组织团队的安全技能资产
-- 用于红队、DFIR、渗透测试等授权安全场景的代理指导
+- 让 agent 按资深分析师流程执行内存取证、威胁狩猎等任务
+- 构建覆盖云安全、红队、事件响应等领域的 agent 技能库
+- 在授权渗透测试与安全研究中给 agent 提供结构化工作流
 
 ## 场景标签
 
-`网络安全` `精选清单` · 领域:学习与行业
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L34: This repo contains **818 structured cybersecurity skills** spanning **34 security domains**, each following the age
-> L137: **Anthropic Cybersecurity Skills** is not a collection of scripts or checklists. It is an **AI-native knowledge ba
-> L101: Works immediately with Claude Code, GitHub Copilot, OpenAI Codex CLI, Cursor, Gemini CLI, and any agentskills.io-c
+> L33: This repo contains **818 structured cybersecurity skills** spanning **34 security domains**, each following the age
+> L123: **Anthropic Cybersecurity Skills** is not a collection of scripts or checklists. It is an **AI-native knowledge ba
+> L91: ```bash
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mukul975/Anthropic-Cybersecurity-Skills 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 35785 --> 37484
-    line [35926, 35996, 36085, 36139, 36191, 36250, 36305, 36362, 36413, 36463, 36504, 36570, 36634, 36759, 36821, 36865, 36892, 36932, 36989, 37038, 37099, 37154, 37190, 37230, 37275, 37343]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 35862 --> 37477
+    line [35996, 36085, 36139, 36191, 36250, 36305, 36362, 36413, 36463, 36504, 36570, 36634, 36759, 36821, 36865, 36892, 36932, 36989, 37038, 37099, 37154, 37190, 37230, 37275, 37343, 37343]
 ```
 
-2026-11-11 35,926 → 2026-12-10 37,343（+1,417）
+2026-11-12 35,996 → 2026-12-11 37,343（+1,347）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `6cce8399490c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6df27f09ebdd` · [字段定义](../../DATASET.md)*

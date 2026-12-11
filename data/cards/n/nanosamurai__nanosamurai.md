@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanosamurai/nanosamurai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-10"]
+    title "nanosamurai/nanosamurai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 24
-    line [10, 23]
+    line [10, 23, 23]
 ```
 
-2026-11-26 10 → 2026-12-10 23（+13）
+2026-11-26 10 → 2026-12-11 23（+13）
 
 
 ---

@@ -46,12 +46,12 @@ sitepatch 接受一句自然语言请求，由 LLM 输出受约束的补丁 spec
 ```mermaid
 xychart-beta
     title "dadwritestech/sitepatch 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-11 3 → 2026-12-10 3（+0）
+2026-11-12 3 → 2026-12-11 3（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L33: - **多提供商与模型支持**：内置 34 个主流提供商预设（DeepSeek、硅基流动 SiliconFlow、OpenAI、Anthropic、Google Gemini、OpenRouter、xAI 等），支持一键在线拉取 
 > L35: - **本地项目与工具能力**：支持项目文件夹读写、命令执行（含操作确认弹窗）、历史会话管理、上下文压缩、本地 Skills 与 MCP 服务接入。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jiefing/OLD-agent 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `54cb816aeb79` · [字段定义](../../DATASET.md)*

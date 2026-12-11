@@ -41,6 +41,18 @@
 > L5: `serve.sh` starts it with the measured config and checks the engine, the model and the VRAM before and after the sta
 > L49: ## Run it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sudoingX/qwen4-35b-mtp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-10 27 → 2026-12-11 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `cd91e552182a` · [字段定义](../../DATASET.md)*

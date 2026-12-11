@@ -40,6 +40,18 @@
 > L31: NexusHub is an open-source, **self-hosted platform for building, running and managing AI agents** — think Dify or L
 > L33: It is built on one core idea: **you cannot ship an agent you cannot measure.** Every run is traced — every model ca
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abolfazlrwm/NexusHub 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b03461d41644` · [字段定义](../../DATASET.md)*

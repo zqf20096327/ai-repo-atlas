@@ -38,6 +38,18 @@
 > L3: Python reference implementation of textGrain.
 > L9: Embed and detect a watermark in a toy token sequence using an example key:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/textgrain 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-10 36 → 2026-12-11 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0342f83d8de8` · [字段定义](../../DATASET.md)*

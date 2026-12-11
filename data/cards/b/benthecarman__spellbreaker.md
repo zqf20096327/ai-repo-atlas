@@ -42,6 +42,18 @@
 > L18: - **Unified eval suite (`screen` & `qualify`)** — exact KL vs. base,
 > L25: - **`remote`** — drives rented GPUs (Vast.ai, or Modal via `--provider modal`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "benthecarman/spellbreaker 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-10 49 → 2026-12-11 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b66483a03179` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L38: |**Provider freedom**|OpenAI, Anthropic, Google, xAI, OpenRouter, Cursor, Codex, Claude Code, Ollama, Vertex/ADC an
 > L39: |**MCP gateway**|Discover, register and call local or remote MCP servers, plus workflows, automations, web/document
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "f1shyondrugs/metis 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `aaef36e65f94` · [字段定义](../../DATASET.md)*

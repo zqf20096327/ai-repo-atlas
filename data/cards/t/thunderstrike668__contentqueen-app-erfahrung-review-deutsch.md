@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thunderstrike668/contentqueen-app-erfahrung-review-deutsch 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "thunderstrike668/contentqueen-app-erfahrung-review-deutsch 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 26 --> 29
-    line [28, 27]
+    line [28, 27, 27]
 ```
 
-2026-11-11 28 → 2026-12-10 27（-1）
+2026-11-12 28 → 2026-12-11 27（-1）
 
 
 ---

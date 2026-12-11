@@ -38,6 +38,18 @@
 > L3: Standalone **Lean 4** formalizations of mathematical and computer science works from 2025, built on the shared `Pape
 > L5: For repository structure, build/verification instructions, contributing guidelines, licensing, and source-attributio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "google-deepmind/formal-papers-2025 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0b371cab8a6d` · [字段定义](../../DATASET.md)*

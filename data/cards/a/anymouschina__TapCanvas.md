@@ -41,6 +41,18 @@
 > L147: - **Agent 原生执行（DeepSeek Harness Bridge）**：`POST /public/agents/chat` 统一接入 Agents 运行时，按真实项目与画布状态自主调度 Skills、MCP、子代理
 > L149: - **统一多模型网关（鲁班 API）**：文本、图像、视频与音频模型由 `apps/new-api` 统一接入、计量与动态下发，前端不写死模型列表。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anymouschina/TapCanvas 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 747 --> 749
+    line [748, 748]
+```
+
+2026-12-10 748 → 2026-12-11 748（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `88eb5fb352ff` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Nous Research Hermes Agent 的 Rust 重写版：以单一静态二进制（约 1
 
 ```mermaid
 xychart-beta
-    title "Lumio-Research/hermes-agent-rs 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-05", "2026-12-10"]
+    title "Lumio-Research/hermes-agent-rs 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 103 --> 110
-    line [104, 105, 106, 109]
+    line [104, 105, 106, 109, 109]
 ```
 
-2026-11-11 104 → 2026-12-10 109（+5）
+2026-11-12 104 → 2026-12-11 109（+5）
 
 
 ---

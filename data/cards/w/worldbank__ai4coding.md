@@ -41,6 +41,18 @@
 > L9: The purpose of this course is to equip economists who regularly use Stata and
 > L34: ### Day 1 — Introduction to AI-Assisted Coding (3 hours)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "worldbank/ai4coding 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `1833292d3b61` · [字段定义](../../DATASET.md)*

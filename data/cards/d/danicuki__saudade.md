@@ -42,6 +42,18 @@ Saudade 从 Gmail Takeout、通讯录、Signal、WhatsApp、Telegram、LinkedIn�
 > L10: and how to reach them today, so you can reconnect on purpose. Everything runs on your machine,
 > L114:  come straight from SQLite; open-ended questions are answered by the local model reading
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danicuki/saudade 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5fea0d1e5871` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ AgentLens 是 trust-first 的 AI Agent 市场与工作台：用户可发现任�
 
 ```mermaid
 xychart-beta
-    title "ZhangJinHaHaHa/AgentLens 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "ZhangJinHaHaHa/AgentLens 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 1010 --> 1015
-    line [1014, 1013, 1011]
+    line [1014, 1013, 1011, 1011]
 ```
 
-2026-11-11 1,014 → 2026-12-10 1,011（-3）
+2026-11-12 1,014 → 2026-12-11 1,011（-3）
 
 
 ---

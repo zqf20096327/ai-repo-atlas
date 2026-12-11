@@ -41,6 +41,18 @@
 > L9: **OLO Orchestration** runs bots with configured agents, models and triggers.
 > L149: |Tools, packages and MCP servers|Tool catalog, Tool Builder, server packages and governed upstream MCP servers|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olo-labs/olo-toolgate 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `ac5b82c059c5` · [字段定义](../../DATASET.md)*

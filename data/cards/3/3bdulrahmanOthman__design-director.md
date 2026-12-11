@@ -45,13 +45,13 @@ Design Director 是一个 provider-neutral 的 agent skill，以 SKILL.md 为入
 
 ```mermaid
 xychart-beta
-    title "3bdulrahmanOthman/design-director 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "3bdulrahmanOthman/design-director 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 4 --> 15
-    line [5, 7, 8, 13, 14]
+    line [5, 7, 8, 13, 14, 14]
 ```
 
-2026-12-04 5 → 2026-12-10 14（+9）
+2026-12-04 5 → 2026-12-11 14（+9）
 
 
 ---

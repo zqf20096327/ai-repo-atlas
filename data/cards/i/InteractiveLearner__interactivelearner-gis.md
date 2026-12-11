@@ -40,6 +40,18 @@
 > L5: Your one-stop shop for all things GIS! Easily learn about GIS in an interactive environment.
 > L12: Mapmakers use maps as a form of graphical communication. Map readers (such as yourself) vary in levels of map liter
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "InteractiveLearner/interactivelearner-gis 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9c3e1b454eb8` · [字段定义](../../DATASET.md)*

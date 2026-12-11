@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "marian-kamenistak/sap-ai-skills 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-10"]
+    title "marian-kamenistak/sap-ai-skills 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-11-21 4 → 2026-12-10 6（+2）
+2026-11-21 4 → 2026-12-11 6（+2）
 
 
 ---

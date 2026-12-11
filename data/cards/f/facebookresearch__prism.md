@@ -46,13 +46,13 @@ PRISM 是面向 AI 研究集群中共享 POSIX 文件系统的供应商中立基
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/prism 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-10"]
+    title "facebookresearch/prism 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-06 3 → 2026-12-10 4（+1）
+2026-12-06 3 → 2026-12-11 4（+1）
 
 
 ---

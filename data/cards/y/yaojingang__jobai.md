@@ -41,6 +41,18 @@
 > L22: 4. 后台自动剥离姓名与手机号后交由评分模型（DeepSeek / Claude / 任意 OpenAI 兼容网关 / Mock）进行多维打分、证据摘录与推荐分级（A / B / C / D），并实时通知招聘团队。
 > L43:  - 后台「系统设置 → 模型配置」支持热插拔多供应商（DeepSeek、Anthropic Claude、OpenAI 兼容聚合网关），支持按任务（初面评分 / 简历初筛 / AI 建岗）独立路由。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yaojingang/jobai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `48e015e367c4` · [字段定义](../../DATASET.md)*

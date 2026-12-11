@@ -44,13 +44,13 @@ Fleet-RLM 是运行递归语言模型（RLM）的开源工作区：agent 在 Day
 
 ```mermaid
 xychart-beta
-    title "Qredence/fleet-rlm 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Qredence/fleet-rlm 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-11 54 → 2026-12-10 55（+1）
+2026-11-12 54 → 2026-12-11 55（+1）
 
 
 ---

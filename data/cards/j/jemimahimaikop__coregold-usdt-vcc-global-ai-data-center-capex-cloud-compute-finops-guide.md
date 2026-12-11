@@ -41,6 +41,18 @@
 > L10: Metered cloud compute is both a superpower and a budget hazard: a single misconfigured auto-scaling group, forgotte
 > L37: Visit the **CoreGold Official Platform**: https://app.coregold.io/signup?invite_code=ADvlj9b, register using your r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-10 19 → 2026-12-11 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `6a375009f369` · [字段定义](../../DATASET.md)*

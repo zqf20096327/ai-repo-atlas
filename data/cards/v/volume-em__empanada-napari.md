@@ -45,13 +45,13 @@ empanada-napari 是一个 napari 插件，用于对细胞 2D/3D 电子显微镜�
 
 ```mermaid
 xychart-beta
-    title "volume-em/empanada-napari 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-10"]
+    title "volume-em/empanada-napari 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 37 --> 41
-    line [38, 39, 40]
+    line [38, 39, 40, 40]
 ```
 
-2026-11-11 38 → 2026-12-10 40（+2）
+2026-11-12 38 → 2026-12-11 40（+2）
 
 
 ---

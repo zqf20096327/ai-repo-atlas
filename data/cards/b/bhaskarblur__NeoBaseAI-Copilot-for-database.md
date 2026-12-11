@@ -46,12 +46,12 @@ NeoBase 是开源自托管的数据库对话式分析工具：通过自然语言
 ```mermaid
 xychart-beta
     title "bhaskarblur/NeoBaseAI-Copilot-for-database 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-11 69 → 2026-12-10 69（+0）
+2026-11-12 69 → 2026-12-11 69（+0）
 
 
 ---

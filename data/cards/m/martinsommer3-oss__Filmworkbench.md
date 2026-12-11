@@ -40,6 +40,18 @@ Filmworkbench 是一套在本地生成 AI 短片的工作流：chat agent（Clau
 > L3: Tell a chat agent what film you want. The agent (Claude Code, OpenAI Codex or a local model) writes the story, plans
 > L36: - **Graphics card:** tested only on an NVIDIA RTX 5090 (32 GB) with 128 GB RAM on Windows. Nobody has tested smalle
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "martinsommer3-oss/Filmworkbench 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-10 17 → 2026-12-11 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a0bb2fe94766` · [字段定义](../../DATASET.md)*

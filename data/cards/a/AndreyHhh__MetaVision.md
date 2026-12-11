@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AndreyHhh/MetaVision 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-10"]
+    title "AndreyHhh/MetaVision 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 73 --> 78
-    line [74, 77]
+    line [74, 77, 77]
 ```
 
-2026-12-05 74 → 2026-12-10 77（+3）
+2026-12-05 74 → 2026-12-11 77（+3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 953 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
 
-**Weaviate 向量数据库功能与集成的端到端示例笔记本集**
+**Weaviate 向量数据库端到端示例笔记本合集**
 
-Weaviate 官方维护的食谱仓库，以 Jupyter Notebook 形式提供端到端示例，内容分为数据集、集成、Weaviate 功能和 Query Agent 四类；覆盖向量/混合/生成式搜索、重排序、多租户、量化压缩、图像视频检索、KNN 与零样本分类等功能，并列出与云厂商、LLM/Agent 框架、数据平台、可观测运维工具的集成文档入口，另附将笔记本转为文档的贡献指南。
+Weaviate 官方维护的示例笔记本仓库，按四类组织：可直接导入集群的数据集、与其他技术配合的集成笔记本、覆盖向量/混合/生成式搜索与重排序、多租户、量化等功能特性的笔记本，以及 Query Agent 构建示例。内容以 Jupyter Notebook 形式提供，并附贡献指南说明如何将配方转换为文档格式。仓库声明为持续更新中的项目，通过 GitHub issue 接收功能建议。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ Weaviate 官方维护的食谱仓库，以 Jupyter Notebook 形式提供端到�
 
 ## 能力要点
 
-- 按数据集/集成/功能/Query Agent 四类组织的 Notebook 示例集
-- 覆盖向量、混合与生成式搜索、重排序、多租户与量化压缩
-- Query Agent 提供 Ask/Search/Suggest 三种模式示例
-- 附笔记本转文档的贡献指南
+- 按数据集、集成、功能特性、Query Agent 四类组织的端到端笔记本
+- 集成章节列出云、计算、LLM/Agent 框架、数据平台、运维等类别的外部技术
+- 功能示例覆盖 HNSW 过滤策略对比、PQ/RQ 量化、命名向量与索引管理等
+- 提供配方转文档格式的贡献指南
 
 ## 适用场景
 
-- 学习 Weaviate 向量检索与混合搜索的用法
-- 查阅 Weaviate 与 LangChain、Ollama 等框架集成的示例
-- 为搜索系统添加重排序、量化或多租户功能时参考示例
+- 按笔记本示例学习 Weaviate 的向量与混合搜索功能
+- 查找 Weaviate 与 LangChain、LlamaIndex 等框架的集成方式
+- 为 Weaviate 集群准备可导入的现成数据集
+- 参考 Query Agent 示例构建问答式检索应用
 
 ## 场景标签
 
-`RAG` `教程课程` · 领域:知识与检索
+`向量数据库` `RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: This repository covers end-to-end examples of the various features and integrations with Weaviate.
+> L10: |Integrations|Notebooks showing you how to use Weaviate plus another technology|
 > L11: |Weaviate Features|Notebooks covering vector, hybrid and generative search, reranking, multi-tenancy, and more|
 
 ## 星数曲线
@@ -45,13 +47,13 @@ Weaviate 官方维护的食谱仓库，以 Jupyter Notebook 形式提供端到�
 ```mermaid
 xychart-beta
     title "weaviate/recipes 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-11"]
     y-axis "stars" 950 --> 954
     line [953, 952, 951, 952, 953, 953]
 ```
 
-2026-11-11 953 → 2026-12-10 953（+0）
+2026-11-12 953 → 2026-12-11 953（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9cfa08024a66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3ac44eadf295` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: - **一个文件的服务端**：`server.py` 只用 Python 标准库，负责启动守护进程、做显卡覆盖、加载模型、提供网页和 `/v1` 接口。
 > L103: Base URL : http://127.0.0.1:8790/v1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daishuge/qwen4-8gb-local-chat 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f4ab9d4e5aa0` · [字段定义](../../DATASET.md)*

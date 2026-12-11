@@ -44,13 +44,13 @@ AAAI-26 与 ICML 2026 两篇论文的官方代码库，以 pip 包形式提供�
 
 ```mermaid
 xychart-beta
-    title "roychowdhuryresearch/gsw-memory 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
+    title "roychowdhuryresearch/gsw-memory 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-02", "2026-12-10", "2026-12-11"]
     y-axis "stars" 23 --> 27
-    line [26, 25, 24]
+    line [26, 25, 24, 24]
 ```
 
-2026-11-11 26 → 2026-12-10 24（-2）
+2026-11-12 26 → 2026-12-11 24（-2）
 
 
 ---

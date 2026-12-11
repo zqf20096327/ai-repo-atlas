@@ -42,6 +42,18 @@
 > L53: - **Working-Memory Pager & Context GC (`RAM`)**: Mount intact pages (`doc.md#p4`) under a strict token budget with 
 > L120: |Built-in MCP Server + Web Inspector|Varies|No|External|No|**Yes (1 binary)**|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yichen11818/pagevm 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `aa53744f978d` · [字段定义](../../DATASET.md)*

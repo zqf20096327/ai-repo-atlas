@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ProjectOpenSea/opensea-mcp-next-sample 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-19", "2026-12-05", "2026-12-10"]
+    title "ProjectOpenSea/opensea-mcp-next-sample 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-11 11 → 2026-12-10 14（+3）
+2026-11-12 11 → 2026-12-11 14（+3）
 
 
 ---

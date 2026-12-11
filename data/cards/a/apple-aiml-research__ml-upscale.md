@@ -44,12 +44,12 @@ Apple 研究团队发布的 ICML 2023 论文 UPSCALE 配套库：对训练后模
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-upscale 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-11 74 → 2026-12-10 74（+0）
+2026-11-12 74 → 2026-12-11 74（+0）
 
 
 ---

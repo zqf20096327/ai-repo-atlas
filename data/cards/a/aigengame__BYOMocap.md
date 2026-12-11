@@ -41,6 +41,18 @@
 > L110:  - **Mode A — Full ComfyUI E2E Pipeline (Steps 2–7)**: `git clone` this repo directly into `ComfyUI/custom_nodes/B
 > L112: - **Default 3D Body Recovery (`flowhmr_base` + `--static_camera`)**: Preserves explosive martial poses (airborne t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aigengame/BYOMocap 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0cc781805aaf` · [字段定义](../../DATASET.md)*

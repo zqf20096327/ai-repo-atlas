@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Furox-Art/deterministic-media-enhancer 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Furox-Art/deterministic-media-enhancer 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-10 4（+1）
+2026-12-09 3 → 2026-12-11 4（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 1,892 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/timescale/pg-aiguide) · 组织维护
 
-**给 AI 编码工具提供 PostgreSQL 知识的 MCP 服务器与技能包**
+**为 AI 编码工具提供 PostgreSQL 知识的 MCP 服务与技能集**
 
-由 Timescale（TigerData）维护的 PostgreSQL 专业知识供给层：以公开 MCP 服务器形式提供对官方 PostgreSQL 手册（按版本）、TimescaleDB 与 PostGIS 文档的语义（向量）与 BM25 关键词统一搜索（search_docs 工具）；同时以技能（skills）形式提供面向 AI agent 的 schema 设计、索引、约束、性能调优等最佳实践（view_skill 工具）。可经 npx skills、Claude Code 插件市场或 MCP 配置接入 Claude Code、Cursor、Codex、Gemini CLI、VS Code 等 40+ agent。pgvector 文档标注 coming soon。
+由 Timescale 发布的 PostgreSQL 知识供给组件，以三种方式使用：通过 npx skills 安装的 Agent Skills（含 Postgres 最佳实践与 schema 探索技能）、公共 MCP 服务器（对 PostgreSQL 官方手册按版本做语义与 BM25 混合检索，覆盖 TimescaleDB/PostGIS 文档）、以及 Claude Code 插件。安装方式按环境给出 Claude Code、Codex、Cursor、Gemini CLI、VS Code、Windsurf 等配置示例；MCP 端点由 TigerData 托管，本地开发另行参见 DEVELOPMENT.md。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,47 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- search_docs 统一语义（向量）与 BM25 关键词搜索，覆盖 PostgreSQL/TimescaleDB/PostGIS 文档
-- PostgreSQL 手册搜索按版本区分
-- AI 优化技能覆盖 schema 设计、索引策略、约束、性能调优等主题
-- 支持 Claude Code、Cursor、Codex、Gemini CLI、VS Code 等 40+ agent 接入
+- search_docs 工具：语义（向量相似度）+ BM25 关键词混合检索多文档源
+- PostgreSQL 官方手册按版本限定范围的检索
+- curated Postgres 最佳实践技能（schema 设计、索引、约束、命名、调优等）
+- 提供 Claude Code 插件市场安装路径
 
 ## 适用场景
 
-- 让我常用的 AI 编码助手生成符合现代 PostgreSQL 特性的建表语句
-- 给 agent 提供按版本检索官方 PostgreSQL 文档的能力
-- 用现成技能约束 AI 生成的 schema 的索引与数据完整性设计
+- 让 AI 编码助手生成符合现行 PG 版本特性的建表 schema
+- 让 agent 探索既有 PostgreSQL 数据库结构
+- 为团队统一 AI 生成 SQL 的最佳实践基准
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L5: pg-aiguide helps AI coding tools write dramatically better PostgreSQL code. It provides:
 > L13: - **Agent Skills** via `npx skills` — works with Claude Code, Cursor, Codex, Gemini CLI, and 40+ other agents
 > L14: - a **public MCP server** that can be used with any AI coding agent, or
-> L225: - **`search_docs`**
-> L233: - **`view_skill`**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "timescale/pg-aiguide 星数(近 14 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10"]
+    title "timescale/pg-aiguide 星数(近 13 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-11"]
     y-axis "stars" 1882 --> 1893
-    line [1884, 1883, 1884, 1885, 1886, 1887, 1889, 1890, 1889, 1891, 1892, 1891, 1892, 1892]
+    line [1883, 1884, 1885, 1886, 1887, 1889, 1890, 1889, 1891, 1892, 1891, 1892, 1892]
 ```
 
-2026-11-11 1,884 → 2026-12-10 1,892（+8）
+2026-11-12 1,883 → 2026-12-11 1,892（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `994fb9b06e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `79f9acc6cd04` · [字段定义](../../DATASET.md)*

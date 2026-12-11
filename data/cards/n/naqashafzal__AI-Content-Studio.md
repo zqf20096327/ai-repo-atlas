@@ -2,9 +2,9 @@
 
 ⭐ 1,024 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/naqashafzal/AI-Content-Studio) · [官网](http://ai.nullpk.com) · 个人维护
 
-**AI 视频内容自动化工具：自动写脚本、配音、生成并上传视频**
+**给内容创作者的开源自托管 AI 视频生产与 YouTube 自动发布工具**
 
-面向 YouTube/短视频创作者的内容生产系统：多 agent 流水线覆盖选题研究、脚本撰写、QA 重写、配音 TTS、剪辑渲染与字幕烧录，并支持从长视频切出竖版短片。内置 SQLite 任务队列支持断点恢复，多模型网关连接 Gemini、OpenAI 兼容端点与本地 Ollama，支持乌尔都语语音校正。部署需 Python 3.12、Node.js 22+、FFmpeg 与 Gemini API key，MIT 许可。
+Next.js + FastAPI 两层本地全栈应用，覆盖从选题到发布的流程：通过 Google News RSS/Wikipedia/HackerNews 做带来源引用的趋势与事实研究，7 个专职 Agent 组成监督式多智能体流水线规划、质检（低于 80/100 自动重写）并生成逐场景分镜；Edge-TTS 配音、FFmpeg GPU 编码渲染 MP4，产出标题/缩略图/章节并 OAuth 上传 YouTube。本地优先路由到 Ollama，可选接入 Gemini/Claude/OpenAI/OpenRouter 等云 API，设 24 小时 SQLite 缓存与美元预算上限；另有多语言配音、保留率模拟、系列连续性保险库等 15 个工作区。
 
 ## 筛选速览
 
@@ -12,47 +12,48 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 agent 监督编排：研究、脚本、QA 评分低于 80 自动重写
-- Magic Clipper 融合 Whisper 转写、音量峰值与 OpenCV 直方图切镜定位高光片段
-- 多模型网关：Gemini、OpenAI 兼容端点、本地 Ollama，自动故障切换
-- 文本式波纹剪辑：删除转写文字即自动剪切对应视频音频
+- 多智能体生产流水线：规划、质检自愈重写与逐场景分镜编辑
+- 本地优先模型路由（Ollama/Edge-TTS/Whisper）与 24h SQLite 响应缓存、USD 预算上限
+- 基于 Google News RSS/Wikipedia/HackerNews 的带引用事实研究，无需搜索 API key
+- 8 语言多语言配音、5 人格观众保留率模拟、OAuth 自动上传 YouTube
 
 ## 适用场景
 
-- 批量自动化产出 YouTube 短视频并定时发布
-- 把长视频/播客切成分发到 TikTok/Reels 的竖版短片
-- 生成乌尔都语/罗马乌尔都语配音的教育解说视频
+- 自动批量生成短视频并一键发布到 YouTube
+- 为本地硬件上零成本运行视频生产流程寻找方案
+- 把已有脚本多渠道改写为章节、推文、LinkedIn 帖等 10 种内容
+- 多语言配音与本地化以触达全球观众
 
 ## 场景标签
 
-`多智能体` `语音合成` `模型网关` `视频生成` · 领域:Agent 开发
+`视频生成` `AI 写作` `工作流自动化` `语音合成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: **AI Content Studio Next-Gen (v2.0)** transforms video generation from a rigid script-to-video pipeline into an aut
-> L45: - **Multi-Model Router:** Unified provider gateway supporting Google Gemini, OpenAI-compatible endpoints, and local
-> L76: - **Server:** FastAPI (Python 3.12) & Uvicorn
+> L50: 2. **Supervisory Multi-Agent Direction** — Specialized AI agents (`StrategyAgent`, `TrendDiscoveryAgent`, `Research
+> L52: 4. **FrugalGPT Local-First & Zero-Waste Credit Guard** — Runs locally via **Ollama**, **Edge-TTS**, **Whisper / fas
+> L93: AI Content Studio is a **2-tier local full-stack engine**: a responsive **Next.js 16 (Turbopack)** web interface on
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "naqashafzal/AI-Content-Studio 星数(近 25 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 918 --> 1033
-    line [927, 929, 930, 934, 940, 944, 946, 950, 956, 957, 958, 960, 964, 970, 976, 983, 988, 991, 995, 999, 1000, 1003, 1014, 1019, 1024]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 920 --> 1033
+    line [929, 930, 934, 940, 944, 946, 950, 956, 957, 958, 960, 964, 970, 976, 983, 988, 991, 995, 999, 1000, 1003, 1014, 1019, 1024, 1024]
 ```
 
-2026-11-11 927 → 2026-12-10 1,024（+97）
+2026-11-12 929 → 2026-12-11 1,024（+95）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `6f5b657658e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `9d36f56fa1c7` · [字段定义](../../DATASET.md)*

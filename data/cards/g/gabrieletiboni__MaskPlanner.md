@@ -44,13 +44,13 @@ MaskPlanner 是面向以物体为中心运动生成（OCMG）的深度学习方�
 
 ```mermaid
 xychart-beta
-    title "gabrieletiboni/MaskPlanner 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "gabrieletiboni/MaskPlanner 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-11 32 → 2026-12-10 33（+1）
+2026-11-12 33 → 2026-12-11 33（+0）
 
 
 ---

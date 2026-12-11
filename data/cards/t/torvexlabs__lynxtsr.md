@@ -40,6 +40,18 @@ LynxTSR 是表格结构识别库：一次前向预测行线与列线并合并跨
 > L16: **LynxTSR reads the structure of a table from its picture: its rows, its columns and its merged cells, in one pass,
 > L28: - **Runs on your machine.** No server and nothing uploaded: a laptop's CPU or GPU, or a browser tab.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "torvexlabs/lynxtsr 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b2328af6cd24` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ DRAGON 是围绕既有 AI 编码 agent（OpenCode、OpenAI Codex、Google Antigr
 > L7:  One engineering core. Multiple coding agents.
 > L37: Modern coding agents can already perform many of these tasks. What is difficult is keeping the work consistent, sel
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dragon-aurora-labs/dragon-public 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `3ad7d6f21918` · [字段定义](../../DATASET.md)*

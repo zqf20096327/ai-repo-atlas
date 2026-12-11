@@ -40,6 +40,18 @@
 > L8: 每当海外众筹平台（如 Kickstarter、Indiegogo）、北美硬件独立站或品牌官网上新 AI 眼镜、智能穿戴外设时，国内科技博主、硬核极客与跨境买手总是第一时间抢购评测。但海外硬件官网往往存在两大消费门槛：**① 硬件下单
 > L34: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟上手）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-10 16 → 2026-12-11 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9633e7112ff0` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: Embeds a workspace-scoped LanceDB table at `~/.hermes/lancedb/memories.lance` and exposes four tools to the agent: `
 > L37: - Hermes Agent installed locally
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lancedb/hermes-agent-memory 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `a2b2f4917e36` · [字段定义](../../DATASET.md)*

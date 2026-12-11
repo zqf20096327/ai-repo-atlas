@@ -46,12 +46,12 @@ SelfDB 的精简实现，提供 FastAPI 后端、React+TypeScript 前端、Postg
 ```mermaid
 xychart-beta
     title "Selfdb-io/SelfDB-mini 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-11 26 → 2026-12-10 26（+0）
+2026-11-12 26 → 2026-12-11 26（+0）
 
 
 ---

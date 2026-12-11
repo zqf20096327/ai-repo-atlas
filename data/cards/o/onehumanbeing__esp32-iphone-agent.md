@@ -2,9 +2,9 @@
 
 ⭐ 6,054 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32 板让 AI 模型操作真实 iPhone**
+**让 AI 通过 $7 ESP32 板操控真实 iPhone/Android 执行任务**
 
-通过 ESP32-S3 开发板实现 AI 对真实 iPhone 的操作：板子经 AirPlay 接收屏幕镜像（作为眼睛），经 USB/蓝牙 HID 注入点击与滑动（作为手），iPhone 上的配套 App 运行 planner/actor 模型闭环执行任务，无需 Mac、开发者账号或越狱。支持 iPhone 8 至最新机型（iOS 16.4+）及 Android 6.0+，内置免费模型线路或接入任意 OpenAI 兼容视觉端点；另提供 MCP server、CLI（npm 安装）供编码 agent 驱动手机，固件与 iOS App 可从源码构建。限制包括镜像 480×1040@5fps、密码/Apple Pay/DRM 画面不可见等。
+开源 AI agent 项目：用 ESP32-S3 板充当 iPhone 的"眼睛"（AirPlay 屏幕镜像）与"手"（USB/蓝牙 HID 模拟触控），配合内建免费模型线、Manina API 或任意 OpenAI 兼容视觉模型，在手机上闭环运行 planner+actor 模型完成点击、滑动等操作，无需 Mac、Xcode、开发者账号或越狱。支持 iPhone 8 起（iOS 16.4+）与 Android 6.0+，提供 TestFlight 安装的 iOS 应用、Android 应用、Web 一键烧录固件、MCP server 与 CLI（esp32agent/manina），并发布自研 Manina-4B 视觉定位模型（ScreenSpot-v2 mobile 96.81%）。限制包括镜像分辨率 480×1040、最高 5 fps、每步需数秒。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ESP32-S3 经 AirPlay 取屏 + USB/蓝牙 HID 模拟点击，替代 Mac+tether 方案
-- 任意 OpenAI 兼容视觉端点可用（vLLM/SGLang/llama.cpp/Ollama/云 API）
-- 提供 MCP server 与 Manina CLI，供 Claude Code/Cursor 等 agent 驱动手机
-- 自研 Manina-4B-HD/Lite 开放权重模型，ScreenSpot-v2 mobile 96.81%
+- $7 ESP32-S3 板经 AirPlay 取屏、USB/蓝牙 HID 注入操作，无需 Mac/越狱
+- 内建免费 AI 线，或接入任意 OpenAI 兼容视觉 API（含本地 vLLM/llama.cpp/Ollama）
+- 提供 MCP server 与 CLI，可从 Claude Code、Cursor 等 coding agent 驱动真机
+- 发布自研 Manina-4B-HD 开源权重定位模型，ScreenSpot-v2 mobile 96.81%
 
 ## 适用场景
 
-- 让 AI 自动完成 iPhone 上的应用操作任务
-- 通过 MCP 让本地编码 agent 控制真机做端到端测试
-- 无 Mac 环境下做 iOS 自动化
+- 让 AI 在真实手机上自动完成 App 内操作（如刷课、设置）
+- 通过 MCP 让 Claude Code/Cursor 操控 iPhone 做端到端测试
+- 在无 Mac、不越狱的条件下实现 iOS 自动化
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L16:  An AI agent that uses a real iPhone like a person.
-> L17:  A $7 ESP32-S3 board is its eyes (AirPlay) and hands (USB or Bluetooth HID). No jailbreak, no computer, open source
 > L85: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + ac
+> L100: |**Vision model**|Built-in free line, Manina API, or any OpenAI-compatible vision endpoint.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "onehumanbeing/esp32-iphone-agent 星数(近 26 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 4685 --> 6178
-    line [4809, 4850, 4888, 4911, 4950, 4990, 5027, 5067, 5106, 5158, 5189, 5227, 5276, 5340, 5361, 5416, 5458, 5566, 5699, 5796, 5847, 5880, 5898, 5921, 5960, 6054]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 4730 --> 6174
+    line [4850, 4888, 4911, 4950, 4990, 5027, 5067, 5106, 5158, 5189, 5227, 5276, 5340, 5361, 5416, 5458, 5566, 5699, 5796, 5847, 5880, 5898, 5921, 5960, 6054, 6054]
 ```
 
-2026-11-10 4,809 → 2026-12-10 6,054（+1,245）
+2026-11-11 4,850 → 2026-12-11 6,054（+1,204）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c6044eb28e4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b507950142c9` · [字段定义](../../DATASET.md)*

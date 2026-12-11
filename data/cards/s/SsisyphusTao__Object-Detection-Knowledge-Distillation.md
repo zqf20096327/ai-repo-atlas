@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SsisyphusTao/Object-Detection-Knowledge-Distillation 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-22", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
     y-axis "stars" 225 --> 228
     line [226, 227, 227]
 ```
 
-2026-11-11 226 → 2026-12-10 227（+1）
+2026-11-12 226 → 2026-12-11 227（+1）
 
 
 ---

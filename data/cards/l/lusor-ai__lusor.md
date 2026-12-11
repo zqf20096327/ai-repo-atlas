@@ -45,13 +45,13 @@ Lusor 提供让 AI agent 操作真实 iPhone/Android 应用（自有手机或云
 
 ```mermaid
 xychart-beta
-    title "lusor-ai/lusor 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "lusor-ai/lusor 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 151 --> 310
-    line [164, 297]
+    line [164, 297, 297]
 ```
 
-2026-12-09 164 → 2026-12-10 297（+133）
+2026-12-09 164 → 2026-12-11 297（+133）
 
 
 ---

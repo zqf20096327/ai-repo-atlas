@@ -43,13 +43,13 @@ MRI 超分辨率深度学习综述（arXiv）的官方配套资源仓库，由 H
 
 ```mermaid
 xychart-beta
-    title "mkhateri/Awesome-MRI-Super-Resolution 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "mkhateri/Awesome-MRI-Super-Resolution 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-11 40 → 2026-12-10 41（+1）
+2026-11-12 41 → 2026-12-11 41（+0）
 
 
 ---

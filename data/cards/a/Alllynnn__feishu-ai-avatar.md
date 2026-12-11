@@ -41,6 +41,18 @@
 > L126: 本框架通过标准 JSON + `HMAC-SHA256` 签名 Webhook 与本地 CLI 完全解耦（完整说明见 docs/architecture.md）：
 > L31: - **轻路由 · 重执行（不串台、不越聊越傻）**：前台总控只花 10～20 秒识别意图和归属项目，把重活派给绑定真实代码仓的独立专职线程；群话题自动按 `topic:*` 绑定复用，P2P 私聊动态按上下文分流绝不死绑。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alllynnn/feishu-ai-avatar 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f91374d95a95` · [字段定义](../../DATASET.md)*

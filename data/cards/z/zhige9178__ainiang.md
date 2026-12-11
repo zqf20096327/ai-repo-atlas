@@ -41,6 +41,18 @@
 > L7: > No server. No account. Nothing uploaded. Chat runs on whatever AI endpoint you plug in.
 > L104: - **20 built-in personas** — each with a distinct personality, speech pattern, and set of hidden preferences. Clau
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhige9178/ainiang 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3739ee838f14` · [字段定义](../../DATASET.md)*

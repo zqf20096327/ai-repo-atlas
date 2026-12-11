@@ -40,6 +40,18 @@
 > L9: GPT Crawler collects content from one or more website URLs into knowledge files. Use it to prepare website documenta
 > L83: - POST a configuration JSON body to `/crawl` to run a crawl.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-10 116 → 2026-12-11 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `712475cd7767` · [字段定义](../../DATASET.md)*

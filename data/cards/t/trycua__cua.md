@@ -2,9 +2,9 @@
 
 ⭐ 35,289 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
 
-**为 computer-use agent 提供桌面自动化驱动、沙箱与评测基准**
+**为 computer-use agent 提供跨 OS 自动化驱动、沙箱与评测基准**
 
-Cua 是一套面向 computer-use agent 的工具集合：Cua Driver 提供在 macOS/Windows/Linux 上检查和操作原生应用与浏览器的接口（CLI/MCP/SDK 接入）；Lume 基于 Apple Virtualization.Framework 管理本地 macOS/Linux 虚拟机；cua SDK/CLI 提供 Python、TypeScript、Rust 的沙箱 API 与 gVisor 容器；CUA-S1 是用于表单类计算机操作决策的小型专用模型（权重托管在 Hugging Face）；Cua Bench 用于构建任务、评测 agent 并导出轨迹。Cua Spaces 桌面应用为 FSL-1.1-MIT 源码可用许可并含付费档位。
+面向 computer-use agent 开发的多组件仓库：Cua Driver 提供在 macOS/Windows/Linux 上检查与操作原生应用和浏览器的工具（CLI/MCP/SDK 接入）；Lume 基于 Apple Virtualization.Framework 管理本地 macOS/Linux VM；cua SDK/CLI 提供 Python/TypeScript/Rust 沙箱 API 与 gVisor 容器；CUA-S1 是表单决策小型模型的研究发布（权重在 Hugging Face）；Cua Bench 用于构建任务、评测 agent 并导出训练轨迹。Spaces 应用为 source-available（FSL-1.1-MIT），有付费档位；其余组件 MIT。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ Cua 是一套面向 computer-use agent 的工具集合：Cua Driver 提供在 ma
 
 ## 能力要点
 
-- Cua Driver 支持通过 CLI、MCP、typed SDK 驱动 macOS/Windows/Linux 应用
-- Python/TypeScript/Rust 三语言 SDK 与 `cua` CLI，沙箱内无需 agent
-- Lume 在 Apple Silicon 上创建和管理 macOS/Linux VM
-- Cua Bench 构建任务、评测 agent、导出训练轨迹
+- Cua Driver 支持 macOS/Windows/Linux 三平台桌面自动化，可经 CLI/MCP/SDK 接入
+- cua SDK 提供 Python/TypeScript/Rust 三语言沙箱 API，沙箱内无需 agent
+- Cua Bench 构建任务、评测 agent 并导出训练用轨迹
+- Lume 在 Apple Silicon 上用 Virtualization.Framework 管理 macOS/Linux VM
 
 ## 适用场景
 
-- 让 agent 在真实桌面应用中执行并验证操作结果
-- 为 agent 搭建可复现的 macOS/Linux 沙箱环境
-- 构建 computer-use 评测任务并导出轨迹用于训练
-- 评估不同 agent 在同一桌面任务上的表现
+- 让 agent 在沙箱桌面中操作真实应用完成图形界面任务
+- 为 computer-use agent 搭建训练与评测环境
+- 在 Apple Silicon 上创建和管理本地 macOS/Linux 虚拟机
 
 ## 场景标签
 
@@ -47,20 +46,20 @@ Cua 是一套面向 computer-use agent 的工具集合：Cua Driver 提供在 ma
 
 > L7:  Combine your existing computers into one supercomputer. Cua Spaces: your computers, shared by your team and its age
 > L71: Give your agent tools to inspect and operate native desktop apps and browsers on macOS, Windows, and Linux. Connect
-> L189: |cua-bench|Benchmarks and RL environments for computer-use|
+> L163: Build computer-use tasks, evaluate agents, and export trajectories for training. Start with a simulated task that 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trycua/cua 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 31888 --> 35598
-    line [32197, 32251, 32305, 32345, 32388, 32454, 32533, 32611, 32683, 32712, 32749, 32782, 32833, 32924, 33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 31948 --> 35592
+    line [32251, 32305, 32345, 32388, 32454, 32533, 32611, 32683, 32712, 32749, 32782, 32833, 32924, 33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289, 35289]
 ```
 
-2026-11-11 32,197 → 2026-12-10 35,289（+3,092）
+2026-11-12 32,251 → 2026-12-11 35,289（+3,038）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5b473636c983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `54107191f911` · [字段定义](../../DATASET.md)*

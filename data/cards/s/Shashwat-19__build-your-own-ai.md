@@ -40,6 +40,18 @@
 > L3: A curated, free and open-source list of **110+ step-by-step guides and small, readable codebases across 33 topics** 
 > L12: Every resource here is **free to read or watch**. Each entry is tagged with the language you will write, or **Expla
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shashwat-19/build-your-own-ai 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `cf119ee2bc30` · [字段定义](../../DATASET.md)*

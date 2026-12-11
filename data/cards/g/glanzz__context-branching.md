@@ -40,6 +40,18 @@
 > L9: **Solution:** Context Branching SDK provides Git-like branching for LLM conversations:
 > L126: - `get_current_context() -> List[Message]` - Get full context for LLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "glanzz/context-branching 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-10 10 → 2026-12-11 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `bebea8804bec` · [字段定义](../../DATASET.md)*

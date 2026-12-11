@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YGao2005/scholar-feed-mcp 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "YGao2005/scholar-feed-mcp 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-11 13 → 2026-12-10 14（+1）
+2026-11-12 14 → 2026-12-11 14（+0）
 
 
 ---

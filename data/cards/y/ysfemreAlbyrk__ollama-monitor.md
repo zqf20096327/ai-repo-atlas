@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ysfemreAlbyrk/ollama-monitor 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-12-10"]
+    title "ysfemreAlbyrk/ollama-monitor 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
     y-axis "stars" 29 --> 32
-    line [31, 30, 31, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-11 31 → 2026-12-10 31（+0）
+2026-11-12 30 → 2026-12-11 31（+1）
 
 
 ---

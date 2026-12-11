@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "louisbrulenaudet/genai-api 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    title "louisbrulenaudet/genai-api 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 112 --> 114
+    line [113, 113]
 ```
 
-2026-11-11 112 → 2026-12-10 113（+1）
+2026-11-12 113 → 2026-12-11 113（+0）
 
 
 ---

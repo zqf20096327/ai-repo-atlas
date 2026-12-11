@@ -42,6 +42,18 @@
 > L20: Harness203 is an AI agent built on Pi, bundled directly into a Chrome extension that sits beside any open tab.
 > L31: Each request, step by step. 1: you ask in the side panel, for example Summarize negative reviews. 2: the model pick
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mathaix/harness203 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0db9384abafa` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ PANDORA 是由 aTomic Lab 开发维护的研究平台，针对生物医学高维
 > L10: `PANDORA` is a research platform developed and maintained by aTomic Lab. It leverages advanced statistical methodol
 > L33: docker run --rm --detach --name genular --tty --interactive --env IS_DOCKER='true' --env TZ=Europe/London --oom-kil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "genular/pandora 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 140 --> 142
+    line [141, 141]
+```
+
+2026-12-10 141 → 2026-12-11 141（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d54c66680284` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39,215 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CopilotKit/CopilotKit) · [官网](https://docs.copilotkit.ai) · 组织维护
 
-**给 AI Agent 加前端界面的开源 React/Angular 等框架**
+**为开发者把已有 AI agent 接入前端界面的 React 等组件栈**
 
-将已有 Agent 接入真实用户界面的前端技术栈：提供 React、Angular、Vue、React Native、Slack、Teams 等表面的聊天组件、生成式 UI、共享状态与 human-in-the-loop 能力，Agent 侧支持 LangGraph、CrewAI、Mastra、PydanticAI 等框架接入，事件通过其主导的 AG-UI 协议流式传输。生产层另有云托管或自托管的 CopilotKit Intelligence（Continual Learning、跨会话记忆、分析、频道基础设施）。核心 SDK 为 MIT 许可，Soar 为商业产品。
+开源 SDK 与运行时：开发者把已构建的 agent（LangGraph、CrewAI、Mastra 等）接入 React、Angular、Vue、React Native、Slack、Teams 等前端界面，提供聊天组件、Generative UI、agent 与 UI 的共享状态、human-in-the-loop 暂停审批等能力。事件流基于其发起的 AG-UI 协议，后端 agent 逻辑无需改动。安装通过 npm/npx 完成。生产层 CopilotKit Intelligence 为云托管或自托管服务，Developer 计划免费；OpenBot for Business 为商业产品。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 支持 React/Angular/Vue/React Native/Slack/Teams 多前端表面
-- 生成式 UI 三种模式：注册组件、A2UI 声明式 spec、沙箱化 MCP Apps
-- 基于 AG-UI 事件协议连接 Agent 与用户，支持工具调用渲染 UI 与人工审批
-- useAgent 等底层 hooks 提供对 Agent 连接的程序化控制
+- React/Angular/Vue/React Native/Slack/Teams 多前端接入同一 agent
+- AG-UI 事件流：agent 实时展示过程、读取用户视图、调用渲染 UI 的工具
+- Generative UI 三种方式：注册组件、A2UI 结构化规范、沙箱 MCP Apps
+- 共享状态层与 human-in-the-loop 暂停确认机制
 
 ## 适用场景
 
-- 为已构建的 LangGraph/CrewAI Agent 加上聊天与生成式 UI 界面
-- 构建需要人工确认环节的 Agent 应用
-- 将 Agent 接入 Slack 或 Microsoft Teams 频道
+- 把已有的 LangGraph/CrewAI agent 接入 React 应用界面
+- 在 Slack 或 Teams 中为已有 agent 提供对话入口
+- 构建需要用户确认后执行的 agent 产品界面
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 ## 证据(README 行号)
 
 > L19: **CopilotKit is the open-source stack for putting AI agents in front of real users.** Bring the agent you already b
-> L84: Your agent handles reasoning and execution. CopilotKit turns its work into a product experience. Events stream over
+> L23: We're also the team behind **AG-UI**, the open Agent–User Interaction protocol adopted by Google, Microsoft, AWS, L
 > L141: **Agent frameworks.** LangGraph · Deep Agents · CrewAI · Mastra · Google ADK · PydanticAI · Microsoft Agent Framew
 
 ## 星数曲线
@@ -53,13 +53,13 @@
 ```mermaid
 xychart-beta
     title "CopilotKit/CopilotKit 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 38584 --> 39272
-    line [38641, 38669, 38690, 38700, 38713, 38740, 38775, 38800, 38822, 38849, 38864, 38885, 38916, 38977, 38998, 39017, 39032, 39050, 39069, 39090, 39120, 39136, 39145, 39156, 39177, 39215]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 38615 --> 39269
+    line [38669, 38690, 38700, 38713, 38740, 38775, 38800, 38822, 38849, 38864, 38885, 38916, 38977, 38998, 39017, 39032, 39050, 39069, 39090, 39120, 39136, 39145, 39156, 39177, 39215, 39215]
 ```
 
-2026-11-11 38,641 → 2026-12-10 39,215（+574）
+2026-11-12 38,669 → 2026-12-11 39,215（+546）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `d68f0c768a03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c33d667c3591` · [字段定义](../../DATASET.md)*

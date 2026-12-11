@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "carnoba/FINRIX-Quant-Trading-Terminal 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    title "carnoba/FINRIX-Quant-Trading-Terminal 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 4 --> 7
-    line [5, 6, 5]
+    line [5, 6, 5, 5]
 ```
 
-2026-11-11 5 → 2026-12-10 5（+0）
+2026-11-12 5 → 2026-12-11 5（+0）
 
 
 ---

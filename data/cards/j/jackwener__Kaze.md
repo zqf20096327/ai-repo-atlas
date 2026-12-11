@@ -41,6 +41,18 @@
 > L22: browser often doesn't make a good everyday browser. Kaze is built to be both: a real browser for
 > L117: |**Its own tabs, never yours**|The agent works in background tabs gathered in a group named for the task. Your tab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jackwener/Kaze 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 319 --> 321
+    line [320, 320]
+```
+
+2026-12-10 320 → 2026-12-11 320（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0eabd43a0982` · [字段定义](../../DATASET.md)*

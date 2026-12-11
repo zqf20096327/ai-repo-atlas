@@ -44,13 +44,13 @@ MARBLE（Material Recomposition and Blending in CLIP-Space）的官方代码实�
 
 ```mermaid
 xychart-beta
-    title "Stability-AI/marble 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-23", "2026-12-10"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    title "Stability-AI/marble 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
+    y-axis "stars" 40 --> 43
+    line [41, 42, 42]
 ```
 
-2026-11-11 40 → 2026-12-10 42（+2）
+2026-11-12 41 → 2026-12-11 42（+1）
 
 
 ---

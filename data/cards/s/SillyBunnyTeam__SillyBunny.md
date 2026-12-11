@@ -46,12 +46,12 @@ SillyTavern 的 fork，前端经重设计为 GNOME/KDE 风格的图形 shell，�
 ```mermaid
 xychart-beta
     title "SillyBunnyTeam/SillyBunny 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-11"]
     y-axis "stars" 165 --> 168
     line [166, 167, 167]
 ```
 
-2026-12-07 166 → 2026-12-10 167（+1）
+2026-12-07 166 → 2026-12-11 167（+1）
 
 
 ---

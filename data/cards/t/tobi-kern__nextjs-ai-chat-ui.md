@@ -41,6 +41,18 @@
 > L13: ✨ Light and Fast AI Assistant,with Claude, DeepSeek, GPT4 & Gemini Pro support.
 > L21: NextChatAI / iOS APP / Web App Demo / Desktop App / Enterprise Edition
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tobi-kern/nextjs-ai-chat-ui 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c79a1e6856ec` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L1: This repository contains code for the five experiments in the accompanying blog post, and the agents' prompts for fo
 > L16: * For the first four experiments, `python -m harness run EXPERIMENT --help` lists the conditions (`no-intervention`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthropics/multi-agent-political-economy 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-10 13 → 2026-12-11 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `241557935a2c` · [字段定义](../../DATASET.md)*

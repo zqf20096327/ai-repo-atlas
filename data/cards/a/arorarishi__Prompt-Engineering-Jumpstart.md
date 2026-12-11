@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arorarishi/Prompt-Engineering-Jumpstart 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-27", "2026-12-10"]
-    y-axis "stars" 220 --> 224
-    line [221, 222, 223, 223]
+    title "arorarishi/Prompt-Engineering-Jumpstart 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    y-axis "stars" 221 --> 224
+    line [222, 223, 223]
 ```
 
-2026-11-11 221 → 2026-12-10 223（+2）
+2026-11-12 222 → 2026-12-11 223（+1）
 
 
 ---

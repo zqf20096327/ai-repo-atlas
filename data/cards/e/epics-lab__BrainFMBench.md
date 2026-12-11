@@ -41,6 +41,18 @@
 > L16: Every model runs as a frozen encoder on the same subjects from five Reproducible Brain Charts cohorts,
 > L126: Dependencies are pinned (scikit-learn 1.7.1, numpy 2.4.2, pandas 2.2.3) so the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "epics-lab/BrainFMBench 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-10 22 → 2026-12-11 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d1750f27b9c` · [字段定义](../../DATASET.md)*

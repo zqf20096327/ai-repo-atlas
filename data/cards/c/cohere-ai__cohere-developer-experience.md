@@ -45,12 +45,12 @@ Cohere 公司维护的一站式开发者资源仓库：存放 docs.cohere.com �
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-developer-experience 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 123 --> 125
     line [124, 124]
 ```
 
-2026-11-11 124 → 2026-12-10 124（+0）
+2026-11-12 124 → 2026-12-11 124（+0）
 
 
 ---

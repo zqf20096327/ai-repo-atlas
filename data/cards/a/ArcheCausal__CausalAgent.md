@@ -46,12 +46,12 @@ CausalAgent 是面向表格数据的因果分析 Web 应用：用户上传数据
 ```mermaid
 xychart-beta
     title "ArcheCausal/CausalAgent 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-11 39 → 2026-12-10 39（+0）
+2026-11-12 39 → 2026-12-11 39（+0）
 
 
 ---

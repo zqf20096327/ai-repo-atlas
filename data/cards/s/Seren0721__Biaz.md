@@ -41,6 +41,18 @@ Go 后端 + React 前端的本地工作台，把移动应用安全审查拆成�
 > L32: - **本地优先。** Go 服务、React 工作台和 SQLite 都跑在测试人员自己的电脑上；只有你主动配置外部模型时，任务上下文才会发到对应服务地址。
 > L169: |`internal/agent/`|Go 实现的 Agent 运行时：会话、turn 状态机、上下文预算、工具调度、子 Agent|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Seren0721/Biaz 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a891d1c1b2f2` · [字段定义](../../DATASET.md)*

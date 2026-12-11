@@ -41,6 +41,18 @@
 > L23: 1. **Zero Cloud Disclosure (`IRC § 7216`-Safe by Architecture):** Under `Treas. Reg. § 301.7216-1(b)(5)`, sending i
 > L49: ### Zero-Screen Agent Mode (Grok Bot, Claude Code & MCP)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mfzeidan/localcpa 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `cce79dd34eec` · [字段定义](../../DATASET.md)*

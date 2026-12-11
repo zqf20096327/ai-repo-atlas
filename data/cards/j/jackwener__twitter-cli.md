@@ -41,6 +41,18 @@
 > L40: - Structured output: export any data as YAML or JSON for scripting and AI agent integration
 > L278: twitter-cli ships with a `SKILL.md` so AI agents can execute common X/Twitter workflows.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jackwener/twitter-cli 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3057 --> 3059
+    line [3058, 3058]
+```
+
+2026-12-10 3,058 → 2026-12-11 3,058（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `ef22196ef48e` · [字段定义](../../DATASET.md)*

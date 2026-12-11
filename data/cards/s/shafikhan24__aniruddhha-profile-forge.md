@@ -46,12 +46,12 @@ CraftMyProfile 是一个可自托管的职业档案精修环境：以 YAML 结�
 ```mermaid
 xychart-beta
     title "shafikhan24/aniruddhha-profile-forge 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-11 54 → 2026-12-10 54（+0）
+2026-11-12 54 → 2026-12-11 54（+0）
 
 
 ---

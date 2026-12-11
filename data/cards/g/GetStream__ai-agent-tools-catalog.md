@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GetStream/ai-agent-tools-catalog 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "GetStream/ai-agent-tools-catalog 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 250 --> 257
-    line [251, 252, 256]
+    line [251, 252, 256, 256]
 ```
 
-2026-12-07 251 → 2026-12-10 256（+5）
+2026-12-07 251 → 2026-12-11 256（+5）
 
 
 ---

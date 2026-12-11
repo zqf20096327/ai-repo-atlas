@@ -46,12 +46,12 @@ swagger-digest 是面向 AI 编码代理的 API 上下文引擎，提供两种�
 ```mermaid
 xychart-beta
     title "VladLegkowski/swagger-digest 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-11 5 → 2026-12-10 5（+0）
+2026-11-12 5 → 2026-12-11 5（+0）
 
 
 ---

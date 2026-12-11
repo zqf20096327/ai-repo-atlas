@@ -42,6 +42,18 @@
 > L45:  所有邮箱，一个收件箱 多个 Gmail、163、126、QQ 放进一个窗口。「全部收件箱」一次看完，搜索一次搜遍。IMAP 直连邮箱服务器，邮件不经过任何第三方。
 > L48:  AI Agent 走小门 Claude Code、Codex、Cursor 等 Agent 经 MCP 读写邮件，必须先申请、你批准；只能写草稿，发信要你点；每一步写进审计日志。Wicket 能找到本机装了哪些 Agent，一键
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "webkubor/wicket 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `3b0cf9f3bee1` · [字段定义](../../DATASET.md)*

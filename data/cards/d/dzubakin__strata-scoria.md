@@ -42,6 +42,18 @@ Strata 的分支（基于 v0.2.29，MIT），定位为本地 LLM 推理引擎。
 > L34: It is for one setup: a big mixture-of-experts model such as Qwen3.8-Flash-Next or
 > L35: Qwen4-35B-A3B on a consumer card with 8-16 GB of VRAM, on Linux. Every fork change is opt-in: with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dzubakin/strata-scoria 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `300a250d8092` · [字段定义](../../DATASET.md)*

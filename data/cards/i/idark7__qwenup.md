@@ -42,6 +42,18 @@
 > L76: 2. **How Qwen4 will run.** It recommends the right llama.cpp build for your hardware and lets you pick another:
 > L40: |**Use it with your agents**|Gives you one stable API model ID (`qwen4-mod`) and sets up your coding agents for you
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "idark7/qwenup 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dea7acce4bfc` · [字段定义](../../DATASET.md)*

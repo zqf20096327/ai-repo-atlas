@@ -41,6 +41,18 @@
 > L5: Venice's API is billed separately: a Pro account includes only $1 a month of API use. Chat on the venice.ai **websit
 > L91: - **Base URL:** `http://127.0.0.1:3456/v1` on the same computer, or `http://<the proxy computer's IP>:3456/v1` from
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vednix/venice-web-proxy 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `65ff5e2025b4` · [字段定义](../../DATASET.md)*

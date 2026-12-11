@@ -46,12 +46,12 @@ Memcortex 是一个 Go 编写的概念验证（PoC）项目，为对话 agent �
 ```mermaid
 xychart-beta
     title "sobowalebukola/memcortex 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-11 21 → 2026-12-10 21（+0）
+2026-11-12 21 → 2026-12-11 21（+0）
 
 
 ---

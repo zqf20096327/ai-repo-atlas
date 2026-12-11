@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "not-manu/filemention.nvim 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 69 --> 72
-    line [71, 70, 70]
+    title "not-manu/filemention.nvim 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-11 71 → 2026-12-10 70（-1）
+2026-11-12 70 → 2026-12-11 70（+0）
 
 
 ---

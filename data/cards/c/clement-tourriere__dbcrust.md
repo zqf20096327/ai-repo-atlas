@@ -45,13 +45,13 @@ psql 风格的数据库命令行工具：通过统一 URL 语法连接 PostgreSQ
 
 ```mermaid
 xychart-beta
-    title "clement-tourriere/dbcrust 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-02", "2026-12-10"]
+    title "clement-tourriere/dbcrust 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-02", "2026-12-10", "2026-12-11"]
     y-axis "stars" 91 --> 95
-    line [92, 93, 94]
+    line [92, 93, 94, 94]
 ```
 
-2026-11-11 92 → 2026-12-10 94（+2）
+2026-11-12 92 → 2026-12-11 94（+2）
 
 
 ---

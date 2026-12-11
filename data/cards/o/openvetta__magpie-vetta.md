@@ -40,6 +40,18 @@
 > L3: Vetta 官方维护的 Magpie 插件，为 Vetta Desktop 提供 Magpie Agent 集成，随 Vetta 版本同步更新。在 Magpie 的 Agents 页打开 Vetta，Magpie 的模型就会出现在 
 > L46: 需要 Vetta 0.6.27 及以上版本。Vetta 从这个版本起认得 Magpie 写入的模型配置，并把 Magpie 作为唯一入口：之前在 Vetta 设置里启用的 Magpie 会在升级后首次启动时移除，并弹窗提示改在 M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openvetta/magpie-vetta 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `094674745734` · [字段定义](../../DATASET.md)*

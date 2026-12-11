@@ -41,6 +41,18 @@
 > L18: **Hi0 Computer** gives external AI agents (Claude Code, Codex, Cursor, Antigravity, Windsurf, OpenCode, OpenClaw, G
 > L41: Hi0 Computer exposes a compact 4-tool Code Mode surface over Streamable HTTP (`http://127.0.0.1:17700/mcp`) and std
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rowtion/hi0-computer 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `aa9eb0d2bf69` · [字段定义](../../DATASET.md)*

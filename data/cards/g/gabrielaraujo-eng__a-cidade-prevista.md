@@ -40,6 +40,18 @@
 > L9: > **Campanha jogável de dez salas.** Explore uma planta tática em papel, com quatro níveis de dificuldade e uma máqu
 > L18: Um puzzle tático em turnos no qual o jogador tenta escapar de uma máquina que anuncia suas ações e aprende seus háb
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gabrielaraujo-eng/a-cidade-prevista 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `bfe81a071d09` · [字段定义](../../DATASET.md)*

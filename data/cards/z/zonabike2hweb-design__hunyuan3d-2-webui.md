@@ -40,6 +40,18 @@
 > L15: To create a textured 3D mesh, upload a reference image and let Hunyuan3D 2 WebUI generate a bare shape before synth
 > L19: - **Image-Driven Shape Generation** — Upload a reference image and create a bare mesh whose geometry follows the im
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zonabike2hweb-design/hunyuan3d-2-webui 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
+```
+
+2026-12-10 80 → 2026-12-11 80（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `22adfb4338f2` · [字段定义](../../DATASET.md)*

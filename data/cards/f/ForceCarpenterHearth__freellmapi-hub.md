@@ -45,13 +45,13 @@ tashfeenahmed/freellmapi 的社区分支：把上游需自行部署的 LLM 网�
 
 ```mermaid
 xychart-beta
-    title "ForceCarpenterHearth/freellmapi-hub 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
+    title "ForceCarpenterHearth/freellmapi-hub 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 210 --> 216
-    line [213, 212, 211, 215]
+    line [213, 212, 211, 215, 215]
 ```
 
-2026-12-05 213 → 2026-12-10 215（+2）
+2026-12-05 213 → 2026-12-11 215（+2）
 
 
 ---

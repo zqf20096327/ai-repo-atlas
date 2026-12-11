@@ -45,13 +45,13 @@ dsh-opencode-patch 是 DeepSeek Harness（DSH）的宿主插件，修复 DSH 直
 
 ```mermaid
 xychart-beta
-    title "viztor/dsh-opencode-patch 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-10"]
+    title "viztor/dsh-opencode-patch 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-11"]
     y-axis "stars" 5 --> 11
-    line [8, 6, 9, 10, 10]
+    line [6, 9, 10, 10]
 ```
 
-2026-11-02 8 → 2026-12-10 10（+2）
+2026-11-06 6 → 2026-12-11 10（+4）
 
 
 ---

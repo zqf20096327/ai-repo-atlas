@@ -45,12 +45,12 @@ SoftwareMill 维护的 sttp 项目家族成员，为 OpenAI、Claude（Anthropic
 ```mermaid
 xychart-beta
     title "softwaremill/sttp-ai 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-11 106 → 2026-12-10 106（+0）
+2026-11-12 106 → 2026-12-11 106（+0）
 
 
 ---

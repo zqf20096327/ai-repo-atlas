@@ -41,6 +41,18 @@
 > L19:  fingerprint and a 256-dim embedding from a custom **2.5M-parameter** (`2,488,557` params) 2D ResNet ONNX
 > L26:  closest in pitch to the match. An opt-in **Deep Match** mode (`models/basic_pitch_nmp.onnx`) transcribes
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eternalyouthy/serum-finder 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c240146469b4` · [字段定义](../../DATASET.md)*

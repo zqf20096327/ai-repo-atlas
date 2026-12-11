@@ -46,13 +46,13 @@ Source-available 的 NetSuite MCP 客户端，提供聊天 UI 接入 NetSuite AI
 
 ```mermaid
 xychart-beta
-    title "unstackedapps/opensuitemcp 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-10"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    title "unstackedapps/opensuitemcp 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-11"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35, 35]
 ```
 
-2026-11-11 31 → 2026-12-10 35（+4）
+2026-11-12 32 → 2026-12-11 35（+3）
 
 
 ---

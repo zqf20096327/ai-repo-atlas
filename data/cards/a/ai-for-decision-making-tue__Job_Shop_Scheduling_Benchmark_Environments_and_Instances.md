@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances 星数(近 6 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-18", "2026-12-04", "2026-12-05", "2026-12-10"]
+    title "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances 星数(近 7 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 218 --> 225
-    line [219, 220, 221, 222, 223, 224]
+    line [219, 220, 221, 222, 223, 224, 224]
 ```
 
-2026-11-11 219 → 2026-12-10 224（+5）
+2026-11-12 219 → 2026-12-11 224（+5）
 
 
 ---

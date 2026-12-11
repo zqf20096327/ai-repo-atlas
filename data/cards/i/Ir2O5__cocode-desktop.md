@@ -41,6 +41,18 @@
 > L86: 不同模型对工具调用格式和上下文结构有各自习惯，CoCode 按模型家族接入对应的原生运行时，并在切换引擎时自动处理衔接：
 > L111: - **外部连接器与插件**：支持本地 stdio 或 Streamable HTTP 协议的 MCP 服务器热加载、基于 `@wecom/cli` 的企业微信扫码接入，以及沙箱隔离的 DeepSeek Harness 插件运行
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ir2O5/cocode-desktop 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-10 4 → 2026-12-11 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `677b8695551c` · [字段定义](../../DATASET.md)*

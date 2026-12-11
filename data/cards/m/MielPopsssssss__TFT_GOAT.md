@@ -41,6 +41,18 @@ TFT_GOAT 按 Riot 在 GDC 2024 描述的思路构建 TFT agent：用强化学习
 > L24: - a **neural surrogate** `P(win | board A, board B)` **trained on that engine** — a *fast*
 > L83: |2. Macro Environment + placeholder combat|✅|Playable end-to-end PettingZoo 8-player env|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MielPopsssssss/TFT_GOAT 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b5d491392b3f` · [字段定义](../../DATASET.md)*

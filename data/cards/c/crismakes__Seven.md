@@ -42,6 +42,18 @@
 > L22: Seven brings the everyday screen workflows that naturally connect—translation, screenshots, annotations, pinning, a
 > L66: - **On-device OCR and smart layout** — Apple Vision recognizes text offline, with direct selection on the original 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crismakes/Seven 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
+```
+
+2026-12-10 76 → 2026-12-11 76（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `edcb289edbf4` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-Prompt-Development/llm-token-optimization 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    title "AI-Prompt-Development/llm-token-optimization 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-04 11 → 2026-12-10 12（+1）
+2026-12-04 11 → 2026-12-11 12（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 1,157 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
 
-**给 Linux 内核与 AI 基础设施提供内核级可观测性**
+**面向云原生/Linux 内核的 eBPF 可观测性平台**
 
-滴滴开源、CCF 孵化的云原生操作系统可观测性项目，整合 kprobes、tracepoints、ftrace 与 eBPF 实现内核级监控，性能开销低于 1%。提供内核全栈洞察（内存、CPU 调度、网络、块 I/O）、事件驱动的运行时上下文捕获、自动快照保留的 AutoTracing 与持续性能剖析，覆盖 GPU/NPU 等异构硬件，并与 Prometheus、Grafana、Elasticsearch 等栈集成，关联 Kubernetes 容器标签。已在滴滴生产环境规模化部署。
+滴滴开源、CCF 孵化的云原生操作系统可观测性项目，基于 kprobes、tracepoints、ftrace、eBPF 等内核动态追踪技术，提供内存、CPU 调度、网络、块 I/O 等内核级指标与运行时上下文自动捕获，覆盖 AutoTracing 与持续性能剖析，并可观测 GPU/NPU 等加速器。已在滴滴生产环境大规模部署。支持内核 4.18 及以上，通过 Docker 运行，与 Prometheus、Grafana、Elasticsearch 等栈集成，提供 Go 客户端。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 基于 eBPF 的内核级全栈可观测，性能开销低于 1%
-- AutoTracing 自动快照保留，处理 CPU idle 下降、I/O 激增等抖动
-- 覆盖 GPU/NPU 等异构 AI 计算硬件
-- 集成 Prometheus/Grafana/Pyroscope/Elasticsearch，自动关联 K8s 容器标签
+- eBPF 内核级观测，性能开销低于 1%
+- 事件驱动的运行时上下文捕获与 AutoTracing 快照留存
+- 覆盖 CPU/内存/I/O/锁的持续性能剖析
+- 与 Prometheus/Grafana/Pyroscope/Elasticsearch 集成并关联 K8s 容器标签
 
 ## 适用场景
 
-- 排查云原生环境下的系统故障与性能抖动
-- 对 AI 计算基础设施做内核级持续监控
-- 对操作系统与应用做持续性能剖析
-- 零侵入接入现有可观测性技术栈
+- 排查云原生环境下的 CPU idle 下降、I/O 突增等性能抖动
+- 对操作系统和应用做持续性能剖析
+- 观测含 GPU/NPU 的异构计算基础设施
+- Kubernetes 集群的内核级监控与告警数据采集
 
 ## 场景标签
 
- · 领域:系统运维/可观测性
+ · 领域:基础设施/可观测性
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ccfos/huatuo 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-20", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 1146 --> 1158
-    line [1147, 1148, 1151, 1152, 1153, 1154, 1155, 1156, 1157]
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 1147 --> 1158
+    line [1148, 1151, 1152, 1153, 1154, 1155, 1156, 1157, 1157]
 ```
 
-2026-11-11 1,147 → 2026-12-10 1,157（+10）
+2026-11-12 1,148 → 2026-12-11 1,157（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9cc7edefb1b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d1d6ffde99de` · [字段定义](../../DATASET.md)*

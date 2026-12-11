@@ -41,6 +41,18 @@
 > L19: - **Collects** 11 public benchmarks and converts each to one JSONL file with the same ten fields
 > L30: I ran no chat or vision model for any of this. Every model score here is one the benchmark's authors
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AimadLakSD/aec-llm-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c1941f8c5c0d` · [字段定义](../../DATASET.md)*

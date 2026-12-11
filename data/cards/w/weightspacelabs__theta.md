@@ -41,6 +41,18 @@ Theta 是权重空间学习基础模型：将 PyTorch 模型权重编码进可�
 > L26: Its largest checkpoint is a 3B-parameter transformer
 > L89: Use Theta to obtain an embedding for a PyTorch model and decode it back into a PyTorch model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weightspacelabs/theta 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 496 --> 498
+    line [497, 497]
+```
+
+2026-12-10 497 → 2026-12-11 497（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `318ecd726c46` · [字段定义](../../DATASET.md)*

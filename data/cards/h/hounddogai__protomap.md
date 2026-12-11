@@ -47,12 +47,12 @@ ProtoMap 由 HoundDog.ai 开发，扫描仓库中的 .proto 文件与 Go/C#/Java
 ```mermaid
 xychart-beta
     title "hounddogai/protomap 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-11"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-21 10 → 2026-12-10 11（+1）
+2026-11-21 10 → 2026-12-11 11（+1）
 
 
 ---

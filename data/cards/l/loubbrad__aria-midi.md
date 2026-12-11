@@ -40,6 +40,18 @@ Aria-MIDI 数据集收录 1,186,253 个 MIDI 文件，约 100,629 小时由公�
 > L5: The Aria-MIDI dataset is a collection of 1,186,253 MIDI files, comprising approximately 100,629 hours of transcribed
 > L24: As detailed in our paper, Aria-MIDI was created by transcribing publicly available solo-piano audio recordings into
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loubbrad/aria-midi 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
+```
+
+2026-12-10 102 → 2026-12-11 102（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `191c7e1f7bfb` · [字段定义](../../DATASET.md)*

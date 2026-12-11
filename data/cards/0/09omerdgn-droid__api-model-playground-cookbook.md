@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "09omerdgn-droid/api-model-playground-cookbook 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    title "09omerdgn-droid/api-model-playground-cookbook 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
 ```
 
-2026-11-11 115 → 2026-12-10 116（+1）
+2026-11-12 116 → 2026-12-11 116（+0）
 
 
 ---

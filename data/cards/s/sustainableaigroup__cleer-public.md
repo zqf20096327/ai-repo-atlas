@@ -40,6 +40,18 @@ Sustainable AI Group 维护的 CLEER Dashboard 公开数据与代码仓库，用
 > L4: Sustainable AI Group, which estimates the energy and carbon of
 > L37: - Public launch of the CLEER Dashboard: 51 models (35 closed, 16 open) across chat and agentic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sustainableaigroup/cleer-public 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-10 20 → 2026-12-11 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `2d890f2b1d2d` · [字段定义](../../DATASET.md)*

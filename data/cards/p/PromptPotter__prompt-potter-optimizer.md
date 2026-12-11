@@ -46,13 +46,13 @@ PromptPotter 以标注数据为输入，通过 LLM 提出候选版本、贝叶�
 
 ```mermaid
 xychart-beta
-    title "PromptPotter/prompt-potter-optimizer 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "PromptPotter/prompt-potter-optimizer 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-09 11 → 2026-12-10 12（+1）
+2026-12-09 11 → 2026-12-11 12（+1）
 
 
 ---

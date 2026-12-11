@@ -40,6 +40,18 @@
 > L3: A serving recipe for **Qwen3.8-Flash-Next** (125B MoE, 3B active) on a single **Olares One** (RTX 5090 Laptop, 24 GB
 > L67: Prerequisites: a 24 GB sm_120 card with ~90 GB of system RAM, CUDA 13.0, a Python venv for Strata, and Strata insta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yushell/Qwen3.8-Flash-Next-SC117-IQ3_S-Strata-Olares-One 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8f40d0c9b924` · [字段定义](../../DATASET.md)*

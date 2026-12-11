@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 12 --> 88
-    line [18, 49, 64, 73, 81, 82]
+    line [18, 49, 64, 73, 81, 82, 82]
 ```
 
-2026-12-02 18 → 2026-12-10 82（+64）
+2026-12-02 18 → 2026-12-11 82（+64）
 
 
 ---

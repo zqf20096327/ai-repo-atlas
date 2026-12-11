@@ -45,13 +45,13 @@ PyGrinder 是 PyPOTS 生态中的缺失模拟层，独立发布，用于向完�
 
 ```mermaid
 xychart-beta
-    title "WenjieDu/PyGrinder 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "WenjieDu/PyGrinder 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 70 --> 73
-    line [71, 72]
+    line [71, 72, 72]
 ```
 
-2026-11-11 71 → 2026-12-10 72（+1）
+2026-11-12 71 → 2026-12-11 72（+1）
 
 
 ---

@@ -40,6 +40,18 @@ Pulla 是自托管的 pull 式 AI 工单平台：工单只声明业务意图、�
 > L5: *Self-hosted, source-available pull-based AI work orders — real file deliverables, sealed enterprise connectors, hum
 > L122: Don't force engineers or analysts to abandon the tools they already love. Pulla ships a built-in **MCP Server + MC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pulla-ai/pulla 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b13924c9d862` · [字段定义](../../DATASET.md)*

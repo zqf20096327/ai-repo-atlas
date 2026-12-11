@@ -2,9 +2,9 @@
 
 ⭐ 3,236 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenLM/Qwen-MM-Plugins) · 组织维护 · 中文 README
 
-**为 agent harness 提供原生气多模态插件的 Qwen 工具集**
+**让任意 agent harness 具备原生多模态能力的 Qwen 插件集**
 
-Qwen 团队发布的插件集，将图像、视频、文档、音频与 3D 文件的读取和处理能力以 Skill 加可选 MCP server 的形式安装到各类 agent harness 中。每个能力独立安装并按主模型类型分组：通用能力（core 本地读图/视频/文档、api 调模型服务、search、mhs 操作硬件）、面向 Qwen VL 系列的能力（长视频记忆、视频编辑、3D 空间问答、Blender/FreeCAD 驱动、教育视频生成）与面向 Qwen Omni 系列的能力（视频切剪、视频转笔记、技能生成、视听记忆、深度研究）。提供 curl 引导安装器与 update 命令，共享配置位于 ~/.qwen-mm-plugins/config。
+Qwen 团队发布的插件体系，以 Skill + 可选 MCP server 的形式为各类 agent harness 附加多模态能力：本地读取图像/视频帧/文档/3D 模型（core）、长视频记忆与问答、媒体生成与剪辑、驱动 Blender/FreeCAD 做 3D 与参数化 CAD、医学 NIfTI 影像切片、3D 空间推理、深度研究报告等。能力按模型族分组，部分依赖 DashScope 密钥及 ffmpeg/Node/Blender 等外部组件。提供面向 agent 的指引安装与面向用户的 curl 引导安装脚本，支持更新与本地源码安装、Windows/WSL2。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Qwen 团队发布的插件集，将图像、视频、文档、音频与 3D 文�
 
 ## 能力要点
 
-- 每个能力独立安装为 Skill 加可选 MCP server（qwen-mm-plugins-<capability>）
-- core 插件默认原生模式读图/视频/文件，无需 API key
-- 引导安装器支持 Claude Code、Codex、Qwen Code 等多种 harness
-- mhs 插件经 Model Hardware Standard 适配器操作真实硬件，含安全限制与紧急停止
+- 每个能力独立安装为 Skill + 可选 MCP server（qwen-mm-plugins-<capability>）
+- core 插件默认本地原生读取图像/视频/文件，无需 API key
+- 覆盖视频记忆、生成剪辑、3D 建模/CAD、医学影像、语音转写等能力
+- 引导安装器支持 Claude Code、Codex、Qwen Code、Gemini CLI 等多种 harness
 
 ## 适用场景
 
-- 让 agent 直接读取并总结本地 PDF、视频与图片
-- 用 Omni 模型给带说话人标签的会议视频做转录
-- 把教程视频转成带插图的 PDF 笔记
-- 通过 agent 驱动 Blender/FreeCAD 做建模与参数化 CAD
+- 给 agent 添加本地图像/视频/文档/3D 文件的读取理解能力
+- 把长视频教程转成图文 PDF 笔记或构建可检索的视频记忆
+- 通过对话驱动 Blender/FreeCAD 进行 3D 建模与 CAD 建模
+- 用 omni 系列插件做带说话人标签的音视频转写与深度研究报告
 
 ## 场景标签
 
-`多模态` `文档解析` · 领域:知识与检索
+`多模态` `语音识别` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Native multimodal plugins for Qwen models. Make any agent harness multimodal-native.
-> L64: Each capability is installed independently as a **Skill** plus an optional **MCP server**, named
+> L65: Each capability is installed independently as a **Skill** plus an optional **MCP server**, named
+> L66: `qwen-mm-plugins-<capability>`. Pick by your agent's main model. We strongly recommend the `core`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QwenLM/Qwen-MM-Plugins 星数(近 20 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 3199 --> 3239
-    line [3202, 3203, 3205, 3207, 3209, 3210, 3208, 3209, 3207, 3210, 3212, 3214, 3216, 3226, 3227, 3229, 3232, 3231, 3235, 3236]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 3200 --> 3239
+    line [3203, 3205, 3207, 3209, 3210, 3208, 3209, 3207, 3210, 3212, 3214, 3216, 3226, 3227, 3229, 3232, 3231, 3235, 3236, 3236]
 ```
 
-2026-11-11 3,202 → 2026-12-10 3,236（+34）
+2026-11-12 3,203 → 2026-12-11 3,236（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a5a5d6921fa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `34b27a101ad0` · [字段定义](../../DATASET.md)*

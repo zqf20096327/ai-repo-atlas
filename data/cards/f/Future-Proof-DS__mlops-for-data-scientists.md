@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Future-Proof-DS/mlops-for-data-scientists 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Future-Proof-DS/mlops-for-data-scientists 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 0 --> 129
-    line [4, 118]
+    line [4, 118, 118]
 ```
 
-2026-12-09 4 → 2026-12-10 118（+114）
+2026-12-09 4 → 2026-12-11 118（+114）
 
 
 ---

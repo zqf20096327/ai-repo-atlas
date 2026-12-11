@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "egorVasile/beecode 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 3 --> 17
-    line [4, 16, 16]
+    title "egorVasile/beecode 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-07 4 → 2026-12-10 16（+12）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

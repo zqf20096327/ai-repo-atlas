@@ -45,12 +45,12 @@ Agent Skill 形式的 ROS 2 机器人控制工具：AI agent 读取 SKILL.md 理
 ```mermaid
 xychart-beta
     title "adityakamath/ros2-skill 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-11 21 → 2026-12-10 21（+0）
+2026-11-12 21 → 2026-12-11 21（+0）
 
 
 ---

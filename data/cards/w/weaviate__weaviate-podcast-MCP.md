@@ -42,12 +42,12 @@ Weaviate 官方为其播客节目构建的 MCP 服务器项目，使 MCP 客户�
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-podcast-MCP 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-11 58 → 2026-12-10 58（+0）
+2026-11-12 58 → 2026-12-11 58（+0）
 
 
 ---

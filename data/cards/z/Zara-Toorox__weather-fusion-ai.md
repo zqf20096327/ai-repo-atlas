@@ -45,13 +45,13 @@ Home Assistant 自定义集成，将 Open-Meteo(GFS)、Bright Sky(ICON)、wttr.i
 
 ```mermaid
 xychart-beta
-    title "Zara-Toorox/weather-fusion-ai 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "Zara-Toorox/weather-fusion-ai 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-11 43 → 2026-12-10 44（+1）
+2026-11-12 44 → 2026-12-11 44（+0）
 
 
 ---

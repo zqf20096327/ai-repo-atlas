@@ -45,12 +45,12 @@ ZnTrack 是构建在 DVC 之上的 Python 包，将现有 Python 代码结构化
 ```mermaid
 xychart-beta
     title "zincware/ZnTrack 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-11 57 → 2026-12-10 57（+0）
+2026-11-12 57 → 2026-12-11 57（+0）
 
 
 ---

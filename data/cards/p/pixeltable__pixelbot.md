@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixeltable/pixelbot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "pixeltable/pixelbot 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 87 --> 92
-    line [88, 91]
+    line [88, 91, 91]
 ```
 
-2026-11-11 88 → 2026-12-10 91（+3）
+2026-11-12 88 → 2026-12-11 91（+3）
 
 
 ---

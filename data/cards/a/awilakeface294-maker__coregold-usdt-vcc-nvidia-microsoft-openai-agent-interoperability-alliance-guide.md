@@ -38,6 +38,18 @@ README 以一则 AI 智能体数据互通联盟的新闻为引子，主体内容
 > L10: ### 🔍 核心干货：跨平台 AI 智能体协作的 6 个实战控费法则
 > L32: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-10 26 → 2026-12-11 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `938463e0a3a5` · [字段定义](../../DATASET.md)*

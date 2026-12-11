@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "turmyshevd/openclawgotchi 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-25", "2026-12-10"]
+    title "turmyshevd/openclawgotchi 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-25", "2026-12-10", "2026-12-11"]
     y-axis "stars" 52 --> 56
-    line [53, 54, 55]
+    line [53, 54, 55, 55]
 ```
 
-2026-11-11 53 → 2026-12-10 55（+2）
+2026-11-12 53 → 2026-12-11 55（+2）
 
 
 ---

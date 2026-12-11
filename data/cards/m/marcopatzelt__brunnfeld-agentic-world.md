@@ -44,13 +44,13 @@ Node.js/TypeScript 实现的 LLM 多智能体经济模拟引擎：22 个地点�
 
 ```mermaid
 xychart-beta
-    title "marcopatzelt/brunnfeld-agentic-world 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-03", "2026-12-10"]
+    title "marcopatzelt/brunnfeld-agentic-world 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 139 --> 145
-    line [140, 141, 142, 144]
+    line [140, 141, 142, 144, 144]
 ```
 
-2026-11-11 140 → 2026-12-10 144（+4）
+2026-11-12 140 → 2026-12-11 144（+4）
 
 
 ---

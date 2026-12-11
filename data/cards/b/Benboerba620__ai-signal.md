@@ -42,6 +42,18 @@
 > L7: **这份清单本身就是产品。**
 > L66: > AI Signal 是 **Agent-first** 架构：中央只供料，不替每个用户生成最终日报。真正的总结、翻译、格式定制，都由用户自己的 Agent 完成。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Benboerba620/ai-signal 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-12-10 86 → 2026-12-11 86（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `59c6e888dcc8` · [字段定义](../../DATASET.md)*

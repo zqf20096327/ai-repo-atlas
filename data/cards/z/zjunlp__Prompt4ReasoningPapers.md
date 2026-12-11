@@ -46,12 +46,12 @@ ACL 2023 综述《Reasoning with Language Model Prompting: A Survey》的配套�
 ```mermaid
 xychart-beta
     title "zjunlp/Prompt4ReasoningPapers 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-10"]
+    x-axis ["2026-12-02", "2026-12-11"]
     y-axis "stars" 1007 --> 1009
     line [1008, 1008]
 ```
 
-2026-12-02 1,008 → 2026-12-10 1,008（+0）
+2026-12-02 1,008 → 2026-12-11 1,008（+0）
 
 
 ---

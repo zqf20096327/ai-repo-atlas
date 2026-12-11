@@ -40,6 +40,18 @@
 > L8: 制作一部高质量 AI 短剧或漫剧，背后往往是一整条海外工具流水线：**分镜概念图用海外视觉生成工具，动态镜头与口型驱动用国际 AI 视频引擎，背景配乐与多语种配音用音频生成 SaaS，成片渲染与素材备份还要用海外云存储。** 这些视
 > L34: #### 第一步：注册 CoreGold 账号
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-10 23 → 2026-12-11 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `48aeb388dc20` · [字段定义](../../DATASET.md)*

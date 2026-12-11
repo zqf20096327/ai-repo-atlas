@@ -45,13 +45,13 @@ QuantInsti 算法交易会议 2026 开场研讨会材料。内容为：一个编
 
 ```mermaid
 xychart-beta
-    title "ml4t/agentic-ai-in-trading 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "ml4t/agentic-ai-in-trading 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-11-11 14 → 2026-12-10 15（+1）
+2026-11-12 14 → 2026-12-11 15（+1）
 
 
 ---

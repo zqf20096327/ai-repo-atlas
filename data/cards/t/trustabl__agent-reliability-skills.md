@@ -45,13 +45,13 @@ Trustabl Forge 的 MCP 服务器：读取仓库的依赖清单（package.json、
 
 ```mermaid
 xychart-beta
-    title "trustabl/agent-reliability-skills 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-10"]
+    title "trustabl/agent-reliability-skills 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 61 --> 70
-    line [62, 68, 67, 68, 69]
+    line [62, 68, 67, 68, 69, 69]
 ```
 
-2026-11-21 62 → 2026-12-10 69（+7）
+2026-11-21 62 → 2026-12-11 69（+7）
 
 
 ---

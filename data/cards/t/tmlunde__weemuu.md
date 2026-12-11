@@ -41,6 +41,18 @@ weemuu 在用户自己的 Linux/Mac 服务器上运行一组带角色与思维�
 > L17: Every task goes the same way: **brief, design, plan, build, verify, ship**. Each step has a weemuu who owns it, and
 > L57: - PostgreSQL 16 or newer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tmlunde/weemuu 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `e059c76b8a0a` · [字段定义](../../DATASET.md)*

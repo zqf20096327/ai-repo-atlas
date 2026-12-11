@@ -41,6 +41,18 @@
 > L5: muse2api 是一个自托管的**网页反代网关**：对外提供 `/v1/chat/completions`、`/v1/responses`、`/v1/images/generations`、`/v1/videos` 这些标准的 O
 > L7: 它不点浏览器、不往聊天框里粘贴提示词，而是直接使用 muse.ai 自己的会话、线程、附件、客户端工具和生图/生视频通道。任何 OpenAI SDK、聊天客户端或 Agent 框架，把 `base_url` 指过来就能用。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yonglanws/muse2api 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f1635fe701e6` · [字段定义](../../DATASET.md)*

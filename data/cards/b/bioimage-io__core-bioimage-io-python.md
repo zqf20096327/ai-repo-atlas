@@ -45,12 +45,12 @@ bioimageio.core 是一个 Python 包，实现对 bioimage.io 模型的预测，�
 ```mermaid
 xychart-beta
     title "bioimage-io/core-bioimage-io-python 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-11 40 → 2026-12-10 40（+0）
+2026-11-12 40 → 2026-12-11 40（+0）
 
 
 ---

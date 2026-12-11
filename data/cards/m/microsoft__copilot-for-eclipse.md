@@ -46,13 +46,13 @@ Microsoft 维护的 Eclipse IDE 插件，将 GitHub Copilot 的 AI 辅助编码�
 
 ```mermaid
 xychart-beta
-    title "microsoft/copilot-for-eclipse 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-11-26", "2026-12-10"]
+    title "microsoft/copilot-for-eclipse 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-11"]
     y-axis "stars" 127 --> 133
-    line [128, 129, 130, 132]
+    line [128, 129, 130, 132, 132]
 ```
 
-2026-11-11 128 → 2026-12-10 132（+4）
+2026-11-12 128 → 2026-12-11 132（+4）
 
 
 ---

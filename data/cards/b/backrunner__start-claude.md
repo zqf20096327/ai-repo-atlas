@@ -42,6 +42,18 @@
 > L15: - ⚖️ **Advanced Load Balancer**: Intelligent load balancing with health monitoring, automatic failover, and configu
 > L16: - 🔄 **Transformer Support**: Convert between different AI API formats (OpenAI, custom providers)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "backrunner/start-claude 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-10 33 → 2026-12-11 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a9e8871e4d7b` · [字段定义](../../DATASET.md)*

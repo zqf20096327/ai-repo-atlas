@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeremynahim99/ai-trading-bot-starter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-10"]
+    title "jeremynahim99/ai-trading-bot-starter 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [4, 3]
+    line [4, 3, 3]
 ```
 
-2026-11-30 4 → 2026-12-10 3（-1）
+2026-11-30 4 → 2026-12-11 3（-1）
 
 
 ---

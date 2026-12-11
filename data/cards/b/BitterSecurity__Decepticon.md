@@ -2,9 +2,9 @@
 
 ⭐ 10,119 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**给红队的自主渗透测试 Agent：执行完整攻击链**
+**自主红队渗透测试 Agent：执行侦察到 C2 的完整攻击链**
 
-开源 CLI/TUI 形态的自主红队 Agent：读取经操作者授权的目标与 RoE，按杀伤链阶段组织 16 个专项 Agent（侦察、利用、提权、横向移动、C2 等），在 Kali Linux 沙箱的 tmux 持久会话中执行交互式命令。运行依赖 Docker Compose 启动的本地服务栈（LiteLLM、PostgreSQL、Neo4j、LangGraph），专项负载（BloodHound CE、Sliver C2、REA/Ghidra）按需启动。提供 pip SDK、MCP server 接入 Claude Code/Codex，附带 XBOW 基准结果。项目正在向 Rust 移植并准备桌面版。
+面向授权红队场景的自主渗透测试 Agent，按杀伤链阶段组织 16 个专职 Agent，读取 OPPLAN 后执行侦察、漏洞利用、提权、横向移动、C2 等攻击链。所有命令在 Kali Linux 沙箱内持久 tmux 会话运行，管理面与沙箱面双网络隔离。基于 LangGraph 编排，经 LiteLLM 网关按分层回退链路由多家模型。提供 Docker Compose 安装脚本、pip SDK（客户端形式，需指向运行时服务）、以及可注册进 Claude Code/Codex 的 MCP server。附 XBOW 基准结果与致谢清单。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 16 个按杀伤链阶段组织的专项 Agent，每个目标独立上下文窗口
-- Kali 沙箱双网络隔离，tmux 持久会话支持交互式工具
-- 按凭证优先级构建的分层 provider 回退链，含 Ollama 本地模型
-- 可作为 pip 客户端 SDK 或 MCP server 被其他 agent 调用
+- 16 个按杀伤链阶段组织的专职 Agent，每个目标使用独立上下文窗口
+- Kali Linux 沙箱内 tmux 持久会话执行交互式工具（msfconsole、sliver-client 等）
+- 分层模型回退链，覆盖多家云与本地（Ollama）供应商及订阅 OAuth
+- 提供 Docker 全栈安装、pip 客户端 SDK 与 MCP server 接入
 
 ## 适用场景
 
-- 在授权范围内执行自动化红队攻击链演练
-- 为编码 agent 接入渗透测试 MCP 工具
-- 以 Python SDK 构建自定义安全编排器
-- 对蓝队防御能力做持续性验证
+- 对获得书面授权的目标执行自主红队评估
+- 把 Agent 作为 MCP 工具接入 Claude Code 或 Codex 编码代理
+- 在自托管 web workspace 中观察 Agent 操作终端、浏览器、Ghidra 与 BloodHound
+- 基于 SDK 构建自定义编排器或研究集成
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L147: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
-> L189: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
-> L121: `decepticon` is a **client SDK**: it ships the agent factories, middleware, tools, and skills, and routes LLM call
+> L163: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L189: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
+> L205: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BitterSecurity/Decepticon 星数(近 26 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 6229 --> 10472
-    line [6582, 6586, 6598, 6601, 6610, 6625, 6633, 6643, 6651, 6659, 6663, 6664, 6676, 6726, 6833, 6893, 6933, 6972, 7010, 7036, 7135, 7184, 7474, 7737, 8635, 10119]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 6233 --> 10472
+    line [6586, 6598, 6601, 6610, 6625, 6633, 6643, 6651, 6659, 6663, 6664, 6676, 6726, 6833, 6893, 6933, 6972, 7010, 7036, 7135, 7184, 7474, 7737, 8635, 10119, 10119]
 ```
 
-2026-11-11 6,582 → 2026-12-10 10,119（+3,537）
+2026-11-12 6,586 → 2026-12-11 10,119（+3,533）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fbe56b1aa826` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `95147ad1f223` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@ WelSim 公司维护的应用集合仓库：除旗舰有限元分析软件 WELSIM
 
 ```mermaid
 xychart-beta
-    title "WelSimLLC/WelSim-Apps 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "WelSimLLC/WelSim-Apps 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-11-11 46 → 2026-12-10 47（+1）
+2026-11-12 46 → 2026-12-11 47（+1）
 
 
 ---

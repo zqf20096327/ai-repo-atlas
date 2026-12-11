@@ -46,13 +46,13 @@ Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端�
 
 ```mermaid
 xychart-beta
-    title "Chatway-app/chatway-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "Chatway-app/chatway-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-11-11 34 → 2026-12-10 35（+1）
+2026-11-12 34 → 2026-12-11 35（+1）
 
 
 ---

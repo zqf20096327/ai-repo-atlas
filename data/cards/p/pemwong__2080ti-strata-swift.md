@@ -41,6 +41,18 @@
 > L19: > ⚠️ **This is a "ledger with numbers", not an extrapolable benchmark** — the headline gain carries an un-separated
 > L27: This repo answers one concrete question: **how to tune this stack to a usable state on a consumer card modded to 22
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pemwong/2080ti-strata-swift 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `11a7d8124c5e` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L107: All four engines are listed and start like any other; nothing is bundled in the installer. Each build is downloade
 > L137: `plinth.exe` ships next to the app on Windows (`%LOCALAPPDATA%\Plinth` by default; Settings has "Add plinth to my 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Scorp1o117/plinth 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-10 37 → 2026-12-11 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0a6325e8b19d` · [字段定义](../../DATASET.md)*

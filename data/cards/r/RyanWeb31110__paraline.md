@@ -42,6 +42,18 @@
 > L47: ### 1. Smart Web Bilingual Reading (`⌥T` / `Alt+T`)
 > L70: - **Native Protocols**: Google Gemini (`generateContent` / `streamGenerateContent` with thought filtering), Anthrop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RyanWeb31110/paraline 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `7613b9f9f159` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ ATOM 是一款 Android 端的开源 AI agent 应用（GPL-3.0，APK 约 7MB）�
 > L1: ATOM. Your phone finally has an agent of its own. It reads the screen, taps through apps, runs real Linux tools and 
 > L42: **14 providers built in:** OpenAI, Anthropic, Gemini (AI Studio and Vertex AI), DeepSeek, Qwen (Alibaba Bailian), K
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "namanwtf/atom 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-10 3 → 2026-12-11 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0f0ddf4c8e74` · [字段定义](../../DATASET.md)*

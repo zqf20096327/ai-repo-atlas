@@ -41,6 +41,18 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 > L7: **An AI coding agent for your terminal, with a desktop app.**
 > L12: and see exactly what the agent did. Use it with 17 model providers, or local models through Ollama.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kernel-Hunter/vesper 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `653ae4a11d64` · [字段定义](../../DATASET.md)*

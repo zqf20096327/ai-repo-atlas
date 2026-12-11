@@ -40,6 +40,18 @@
 > L21: You need Node.js 16 or later to run locally.
 > L72: For containerized execution, configure `config.ts` in the `containerapp` directory. Its `outputFileName` is configu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PentagonHunterSpike/GPT-Crawler-Knowledge 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-10 116 → 2026-12-11 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b27106b5decd` · [字段定义](../../DATASET.md)*

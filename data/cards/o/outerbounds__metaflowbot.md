@@ -45,12 +45,12 @@ Metaflowbot 是一个 Slack 机器人，用于查询和监控 Metaflow 的历史
 ```mermaid
 xychart-beta
     title "outerbounds/metaflowbot 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    x-axis ["2026-12-04", "2026-12-11"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-04 29 → 2026-12-10 29（+0）
+2026-12-04 29 → 2026-12-11 29（+0）
 
 
 ---

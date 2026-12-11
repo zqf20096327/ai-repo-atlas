@@ -41,6 +41,18 @@
 > L12: CellGemma (`google/cellgemma-e4b`) is a Gemma-based model that predicts how a cell's genes respond to a drug or a g
 > L31: |**Self host everything**|An NVIDIA GPU with about 24 GB of memory.|Full control. Nothing leaves your machine.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "healthlabstech/opencell 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-10 7 → 2026-12-11 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `1c605a25067c` · [字段定义](../../DATASET.md)*

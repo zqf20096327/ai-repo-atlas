@@ -40,6 +40,18 @@
 > L2: 2026 年 12 月 8 日，谷歌正式发布新一代图像模型 Nano Banana 3，大幅强化画面精细控制、多场景角色一致性与多轮图像编辑能力——深度拆解设计师、电商卖家与视觉创作者在高频调用海外生图引擎时，怎么用 CoreGol
 > L35: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-10 12 → 2026-12-11 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 low · 依据 README sha `f92cf3001cd7` · [字段定义](../../DATASET.md)*

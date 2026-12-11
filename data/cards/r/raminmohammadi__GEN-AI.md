@@ -44,12 +44,12 @@ Northeastern University DADS 7650 课程仓库，收录深度生成模型课程�
 ```mermaid
 xychart-beta
     title "raminmohammadi/GEN-AI 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-11 72 → 2026-12-10 72（+0）
+2026-11-12 72 → 2026-12-11 72（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Presidio 生态的数据科学配套包（PyPI 包名 presidio-evaluator）：�
 
 ```mermaid
 xychart-beta
-    title "data-privacy-stack/presidio-research 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-06", "2026-12-10"]
+    title "data-privacy-stack/presidio-research 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-06", "2026-12-10", "2026-12-11"]
     y-axis "stars" 320 --> 324
-    line [321, 322, 323]
+    line [321, 322, 323, 323]
 ```
 
-2026-11-11 321 → 2026-12-10 323（+2）
+2026-11-12 321 → 2026-12-11 323（+2）
 
 
 ---

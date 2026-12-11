@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vmDeshpande/ai-agent-automation 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-10"]
+    title "vmDeshpande/ai-agent-automation 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 177 --> 180
-    line [179, 178, 179]
+    line [179, 178, 179, 179]
 ```
 
-2026-11-11 179 → 2026-12-10 179（+0）
+2026-11-12 179 → 2026-12-11 179（+0）
 
 
 ---

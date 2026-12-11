@@ -45,12 +45,12 @@ Minerva 的开源 harness：在 Cloudflare 上运行 agent 回合的引擎，含
 ```mermaid
 xychart-beta
     title "minervacomputing/harness 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-11 19 → 2026-12-10 18（-1）
+2026-11-12 19 → 2026-12-11 18（-1）
 
 
 ---

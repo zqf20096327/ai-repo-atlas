@@ -2,9 +2,9 @@
 
 ⭐ 37,335 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/pytorch-image-models) · [官网](https://huggingface.co/docs/timm) · 组织维护
 
-**PyTorch 图像编码器/骨干网络库：训练、评估、推理与预训练权重**
+**PyTorch 图像编码器/骨干网络集合库，含训练与推理脚本**
 
-timm 提供大量 PyTorch 图像分类编码器/骨干网络的模型定义与预训练权重（ResNet、EfficientNet、ViT、Swin、ConvNeXt 等），附带 train.py / validate.py / inference.py / export 脚本。机制上覆盖多标签分类、优化器与学习率调度（WSD、plateau 弃用声明）、`forward_intermediates()`、`features_only`、`reset_classifier()`、`set_input_size()`、ONNX 导出与分布式训练。以 pip 库形式发布，面向图像分类/视觉骨干网络使用者。
+PyTorch Image Models（timm）是 PyTorch 图像编码器/骨干网络库，收录 ResNet、EfficientNet、ViT、Swin、ConvNeXt 等多类模型，提供预训练权重加载、train/eval/inference/export 脚本，支持分布式训练、多标签分类、ONNX 导出与 Hugging Face Hub 权重下载。近版本更新包括多标签训练评估、WSD 学习率调度器、超参 sweep 脚本、多种优化器改进与安全修复。面向需要图像分类/特征提取模型的开发者与研究者。
 
 ## 筛选速览
 
@@ -25,39 +25,40 @@ timm 提供大量 PyTorch 图像分类编码器/骨干网络的模型定义与�
 
 ## 能力要点
 
-- 收录 ResNet/EfficientNet/ViT/Swin/ConvNeXt 等多族模型定义与预训练权重
-- 提供训练、评估、推理、导出脚本，支持多标签分类与分布式训练
-- 模型 API 支持 forward_intermediates()、features_only、reset_classifier() 与 set_input_size()
-- 新增 sweep.py 超参数网格/随机搜索，支持本地 GPU 池与断点续跑
+- 提供多系列图像模型实现与预训练权重（timm Hub）
+- train.py/validate.py/inference.py 等训练评估推理导出脚本
+- 支持多标签分类（BCE/ASL 损失、mAP/F1 评估）与 --task multilabel
+- 全模型支持 forward_intermediates() 与 prune_intermediate_layers()
 
 ## 适用场景
 
-- 为下游视觉任务加载预训练图像编码器/骨干网络
-- 在 ImageNet 类数据上训练或微调图像分类模型
-- 导出 ONNX 格式用于部署
-- 在新数据集上做多标签图像分类训练与评估
+- 为图像分类任务挑选并加载预训练骨干网络
+- 在 ImageNet 等数据集上做分布式训练与超参搜索
+- 把训练好的模型导出为 ONNX 部署
+- 作为下游检测/分割模型的 backbone 提供特征
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L1: # PyTorch Image Models
-> L19: * `forward_intermediates()` and `prune_intermediate_layers()` are now supported by every model. Newly added for CSP
+> L44: * `forward_intermediates()` and `prune_intermediate_layers()` are now supported by every model. Newly added for CSP
+> L84: * Multi-label classification support
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huggingface/pytorch-image-models 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 37276 --> 37340
-    line [37281, 37282, 37283, 37284, 37287, 37289, 37290, 37292, 37298, 37300, 37303, 37306, 37313, 37315, 37317, 37315, 37317, 37321, 37322, 37325, 37324, 37328, 37335]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 37277 --> 37340
+    line [37282, 37283, 37284, 37287, 37289, 37290, 37292, 37298, 37300, 37303, 37306, 37313, 37315, 37317, 37315, 37317, 37321, 37322, 37325, 37324, 37328, 37335, 37335]
 ```
 
-2026-11-11 37,281 → 2026-12-10 37,335（+54）
+2026-11-12 37,282 → 2026-12-11 37,335（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `d3c03d2a03a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b1997067eb91` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L86: - `crates/nsh-ui-agent`: Pure-Rust `nsh-agent/0.3` semantic Agent Bridge (`AgentRegistry`, `ActionContext`, multi-l
 > L88: - `crates/nsh-ui-nsh`: `nsh-core 0.9.0` integration providing root bootstrap (`use_agent_root`), fail-closed IPC he
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "realmorrisliu/nsh-ui-sdk 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `8f60a8f1983f` · [字段定义](../../DATASET.md)*

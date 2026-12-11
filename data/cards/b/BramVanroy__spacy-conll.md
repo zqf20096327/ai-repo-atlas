@@ -40,6 +40,18 @@
 > L8: spacy-conll is a spaCy pipeline component that formats parsed documents as CoNLL-U. It also reads CoNLL-U into spaCy
 > L10: The output labels are those of the model that you use. For Universal Dependencies labels, use the UDPipe backend. `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BramVanroy/spacy-conll 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 81 --> 83
+    line [82, 82]
+```
+
+2026-12-10 82 → 2026-12-11 82（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6dc2b1db002d` · [字段定义](../../DATASET.md)*

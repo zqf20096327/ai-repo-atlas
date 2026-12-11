@@ -46,12 +46,12 @@ Google 团队发布的 Unity Package（v1.0.0，需 Unity v6000.0+，Apache 2.0�
 ```mermaid
 xychart-beta
     title "google/embardiment 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-11 30 → 2026-12-10 30（+0）
+2026-11-12 30 → 2026-12-11 30（+0）
 
 
 ---

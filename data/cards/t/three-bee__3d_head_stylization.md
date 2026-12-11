@@ -45,12 +45,12 @@ ICCV 2025 论文官方代码：基于 PanoHead 3D GAN，从 360 度视角对 3D 
 ```mermaid
 xychart-beta
     title "three-bee/3d_head_stylization 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-11 16 → 2026-12-10 16（+0）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

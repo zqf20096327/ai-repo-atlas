@@ -45,13 +45,13 @@ SIGIR 2026 论文 Learning to Retrieve from Agent Trajectories 的实现：提�
 
 ```mermaid
 xychart-beta
-    title "Yuqi-Zhou/LRAT 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-29", "2026-12-02", "2026-12-10"]
+    title "Yuqi-Zhou/LRAT 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-11"]
     y-axis "stars" 63 --> 66
-    line [64, 65, 64, 65]
+    line [64, 65, 64, 65, 65]
 ```
 
-2026-11-11 64 → 2026-12-10 65（+1）
+2026-11-12 64 → 2026-12-11 65（+1）
 
 
 ---

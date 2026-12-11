@@ -2,9 +2,9 @@
 
 ⭐ 679 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/evanca/flutter-ai-rules) · 个人维护
 
-**Flutter/Dart 开发者的 AI 编程代理技能集（36 条）**
+**给 Flutter/Dart 开发者的 AI 编码代理技能与规则集（36 条）**
 
-面向使用 Claude Code、Codex、Cursor 等 AI 编程代理的 Flutter 开发者，提供 36 个以 SKILL.md 文件夹形式组织的技能，内容全部取自 Flutter、Dart、Firebase 及各包的官方文档，按基础、状态管理、测试、Firebase、发布等类别划分，代理按任务描述自动加载对应技能。安装方式包括 Skills CLI（需 Node 22.20+）、各代理的插件市场、手动复制到技能目录；另保留旧式 rules 与 combined 规则文件供不支持技能的代理（如 GitHub Copilot）使用。内容按上游文档定期重新抓取更新。
+为 Claude Code、Codex、Cursor、Antigravity 等 AI 编码代理提供 36 个 Flutter 与 Dart 技能（每个为含 SKILL.md 的文件夹），代理按任务自动加载对应指南；内容全部取自 Flutter、Dart、Firebase 及相关包的官方文档，并按上游文档定期重新抓取。安装途径包括 npx skills CLI、各代理的插件市场、手动复制到技能目录；另保留 legacy 的 rules 文件与 combined 合集，并收录各工具规则/SKILL.md 文件大小限制对照表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 36 个技能覆盖 Flutter/Dart 基础、状态管理、测试、Firebase 与发布
-- 内容全部来源官方文档并附 ATTRIBUTION 归属，定期从上游文档重新抓取
-- 支持 Skills CLI、Claude Code/Codex/Cursor/Antigravity 插件市场与手动复制多种安装方式
-- 为不支持 SKILL.md 的代理（GitHub Copilot）提供 rules 与 combined 规则文件替代方案
+- 36 个 Flutter/Dart/Firebase 技能，代理按任务自动加载
+- 内容全部源自官方文档，并定期从上游重新抓取
+- 提供 npx CLI、插件市场与手动复制多种安装路径
+- 收录各工具规则与 SKILL.md 文件大小限制对照表
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等代理写 Flutter 代码时自动加载官方最佳实践
-- 写 Bloc/Riverpod 状态管理或 Firebase 集成时获取对应技能指引
-- 在不支持技能机制的代理中通过规则文件获得相同指导
+- 让编码代理在写 Flutter 代码时自动加载官方最佳实践
+- 按需安装单个技能（如 Firebase Auth 或 Bloc）
+- 为不支持 SKILL.md 的工具（如 GitHub Copilot）提供规则文件方案
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: **36 Flutter and Dart skills your coding agent loads by itself, sourced only from official documentation.**
-> L7: A skill is a folder with a `SKILL.md` file. Your agent reads the description, decides a task matches, and pulls in t
+> L9: A comprehensive, (almost) non-opinionated collection: everything here is derived from official Flutter, Dart, Fireba
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "evanca/flutter-ai-rules 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10"]
+    title "evanca/flutter-ai-rules 星数(近 11 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-11"]
     y-axis "stars" 669 --> 680
-    line [670, 671, 672, 673, 674, 675, 676, 677, 678, 679]
+    line [670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 679]
 ```
 
-2026-11-11 670 → 2026-12-10 679（+9）
+2026-11-12 670 → 2026-12-11 679（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7876bd7e2ea2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ccdf0e481265` · [字段定义](../../DATASET.md)*

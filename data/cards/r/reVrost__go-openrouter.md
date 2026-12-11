@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "reVrost/go-openrouter 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 126 --> 129
-    line [128, 127, 127]
+    title "reVrost/go-openrouter 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 126 --> 128
+    line [127, 127]
 ```
 
-2026-11-11 128 → 2026-12-10 127（-1）
+2026-11-12 127 → 2026-12-11 127（+0）
 
 
 ---

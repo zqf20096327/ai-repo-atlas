@@ -45,13 +45,13 @@ Python 库 + CLI + 本地 GUI + HTTP + MCP 的长期记忆层：写入时用 LLM
 
 ```mermaid
 xychart-beta
-    title "memseekai/membukkit 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "memseekai/membukkit 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 21 --> 25
-    line [22, 24]
+    line [22, 24, 24]
 ```
 
-2026-11-11 22 → 2026-12-10 24（+2）
+2026-11-12 22 → 2026-12-11 24（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10"]
+    title "bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 6 --> 47
-    line [9, 18, 29, 44]
+    line [9, 18, 29, 44, 44]
 ```
 
-2026-12-04 9 → 2026-12-10 44（+35）
+2026-12-04 9 → 2026-12-11 44（+35）
 
 
 ---

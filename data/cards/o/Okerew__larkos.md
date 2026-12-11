@@ -45,12 +45,12 @@ Larkos（Lattice-Associated Recursive Knowledge Organization System）是一个�
 ```mermaid
 xychart-beta
     title "Okerew/larkos 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-11 17 → 2026-12-10 17（+0）
+2026-11-12 17 → 2026-12-11 17（+0）
 
 
 ---

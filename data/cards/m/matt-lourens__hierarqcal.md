@@ -45,12 +45,12 @@ HierarQcal 是一个开源、框架无关的量子电路构建 Python 包，提�
 ```mermaid
 xychart-beta
     title "matt-lourens/hierarqcal 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-11 54 → 2026-12-10 54（+0）
+2026-11-12 54 → 2026-12-11 54（+0）
 
 
 ---

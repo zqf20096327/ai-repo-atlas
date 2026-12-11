@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "manuelgscom/askmdb 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "manuelgscom/askmdb 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-11 4 → 2026-12-10 5（+1）
+2026-11-12 5 → 2026-12-11 5（+0）
 
 
 ---

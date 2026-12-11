@@ -41,6 +41,18 @@
 > L9: It is **not** a chatbot and it does not train or host models. It orchestrates
 > L12: **Status:** early development (0.1.0). The server runs and serves its API; there
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azzammohammadalazzam4-maker/NEXUS-AI 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `640633042a5e` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ TMLR 2025 论文的官方实现，来自马里兰大学 CASE Lab 等机构。提
 
 ```mermaid
 xychart-beta
-    title "CASE-Lab-UMD/Unified-MoE-Compression 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "CASE-Lab-UMD/Unified-MoE-Compression 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 92 --> 95
-    line [93, 94]
+    line [93, 94, 94]
 ```
 
-2026-11-11 93 → 2026-12-10 94（+1）
+2026-11-12 93 → 2026-12-11 94（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "however-yir/knowledgeops-agent 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "however-yir/knowledgeops-agent 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 166 --> 169
-    line [167, 168]
+    line [167, 168, 168]
 ```
 
-2026-11-11 167 → 2026-12-10 168（+1）
+2026-11-12 167 → 2026-12-11 168（+1）
 
 
 ---

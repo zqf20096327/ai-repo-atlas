@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agencyenterprise/jev-recipes 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 26 --> 38
-    line [27, 37, 37]
+    title "agencyenterprise/jev-recipes 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-11 27 → 2026-12-10 37（+10）
+2026-11-12 37 → 2026-12-11 37（+0）
 
 
 ---

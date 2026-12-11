@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEmotionStudio/ComfyUI-EnhancedLinksandNodes 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-05", "2026-12-10"]
+    title "AEmotionStudio/ComfyUI-EnhancedLinksandNodes 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 85 --> 89
-    line [86, 87, 88]
+    line [86, 87, 88, 88]
 ```
 
-2026-11-11 86 → 2026-12-10 88（+2）
+2026-11-12 86 → 2026-12-11 88（+2）
 
 
 ---

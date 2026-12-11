@@ -44,13 +44,13 @@ Rust 编写的 AI agent 构建框架，通过单一 YAML 规范定义 agent，�
 
 ```mermaid
 xychart-beta
-    title "geminik23/ai-agents 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "geminik23/ai-agents 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 37 --> 40
-    line [39, 38]
+    line [39, 38, 38]
 ```
 
-2026-11-11 39 → 2026-12-10 38（-1）
+2026-11-12 39 → 2026-12-11 38（-1）
 
 
 ---

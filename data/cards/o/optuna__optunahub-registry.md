@@ -44,13 +44,13 @@ Optuna 官方组织的注册表仓库：为用户自定义 Optuna 包（采样�
 
 ```mermaid
 xychart-beta
-    title "optuna/optunahub-registry 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-16", "2026-12-10"]
+    title "optuna/optunahub-registry 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-12-10", "2026-12-11"]
     y-axis "stars" 58 --> 62
-    line [59, 60, 61]
+    line [59, 60, 61, 61]
 ```
 
-2026-11-11 59 → 2026-12-10 61（+2）
+2026-11-12 59 → 2026-12-11 61（+2）
 
 
 ---

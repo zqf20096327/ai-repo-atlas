@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "aflanameenv-oss/heartdisease-ml-prediction 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-25", "2026-11-29", "2026-12-10"]
-    y-axis "stars" 2 --> 13
-    line [3, 9, 11, 12, 12]
+    title "aflanameenv-oss/heartdisease-ml-prediction 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-11-25", "2026-11-29", "2026-12-11"]
+    y-axis "stars" 8 --> 13
+    line [9, 11, 12, 12]
 ```
 
-2026-11-11 3 → 2026-12-10 12（+9）
+2026-11-12 9 → 2026-12-11 12（+3）
 
 
 ---

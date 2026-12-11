@@ -44,13 +44,13 @@ commonplot.co 背后的摄取引擎（core）：以 Cloudflare Worker 形式运�
 
 ```mermaid
 xychart-beta
-    title "chyyynh/commonplot 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "chyyynh/commonplot 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-11 10 → 2026-12-10 11（+1）
+2026-11-12 10 → 2026-12-11 11（+1）
 
 
 ---

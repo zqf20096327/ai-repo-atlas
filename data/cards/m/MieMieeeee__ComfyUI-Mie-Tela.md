@@ -40,6 +40,18 @@
 > L13: Generate MiniMax H3 video with audio in ComfyUI using the official Tela runtime. **Windows and Linux default to Tel
 > L49: In **Tela H3 Models**, choose the **Main Model (FL2VA / Ref2VA)** that matches the connected sampler, the **Text En
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MieMieeeee/ComfyUI-Mie-Tela 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
+```
+
+2026-12-10 88 → 2026-12-11 88（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dd9486e7eb02` · [字段定义](../../DATASET.md)*

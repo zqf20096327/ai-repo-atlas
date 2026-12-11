@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 264 --> 266
     line [265, 265]
 ```
 
-2026-11-11 265 → 2026-12-10 265（+0）
+2026-11-12 265 → 2026-12-11 265（+0）
 
 
 ---

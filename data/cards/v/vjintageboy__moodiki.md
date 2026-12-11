@@ -41,6 +41,18 @@
 > L12: - AI chatbot support
 > L22: - Google Gemini API (AI chatbot)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vjintageboy/moodiki 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `45172bc052ca` · [字段定义](../../DATASET.md)*

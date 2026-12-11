@@ -46,13 +46,13 @@ Eva 是一个运行在用户自己计算机上的私有 AI 工作空间，由后
 
 ```mermaid
 xychart-beta
-    title "jamesarslan/eva-agent-workspace 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "jamesarslan/eva-agent-workspace 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 4 --> 10
-    line [5, 9]
+    line [5, 9, 9]
 ```
 
-2026-12-09 5 → 2026-12-10 9（+4）
+2026-12-09 5 → 2026-12-11 9（+4）
 
 
 ---

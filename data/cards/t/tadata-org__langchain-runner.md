@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tadata-org/langchain-runner 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 16]
+    title "tadata-org/langchain-runner 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-11 17 → 2026-12-10 16（-1）
+2026-11-12 16 → 2026-12-11 16（+0）
 
 
 ---

@@ -46,13 +46,13 @@ ooz 是一个开源 CLI，把 agent harness（Claude Code、Codex、mini-swe-age
 
 ```mermaid
 xychart-beta
-    title "jb41/ooz 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "jb41/ooz 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 9
-    line [3, 8]
+    line [3, 8, 8]
 ```
 
-2026-12-09 3 → 2026-12-10 8（+5）
+2026-12-09 3 → 2026-12-11 8（+5）
 
 
 ---

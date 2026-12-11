@@ -40,6 +40,18 @@
 > L10: 快速将Makdown文档或PDF文档(由Doc2X进行转换)翻译为Markdown/Word，同时保留原有公式/表格/图片格式。
 > L12: 内置支持多种翻译器，支持多线程翻译：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoEdgeAI/Doc2XAPITranslate 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 136 --> 138
+    line [137, 137]
+```
+
+2026-12-10 137 → 2026-12-11 137（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `0fa0ba685e9b` · [字段定义](../../DATASET.md)*

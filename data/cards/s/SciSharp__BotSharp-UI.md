@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SciSharp/BotSharp-UI 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 158 --> 161
-    line [159, 160, 160]
+    title "SciSharp/BotSharp-UI 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 159 --> 161
+    line [160, 160]
 ```
 
-2026-11-11 159 → 2026-12-10 160（+1）
+2026-11-12 160 → 2026-12-11 160（+0）
 
 
 ---

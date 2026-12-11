@@ -42,6 +42,18 @@ Cache-DiT 是一个 PyTorch 原生的 DiT 推理引擎，提供缓存加速、�
 > L5:  Cache-DiT is fast, easy to use, and flexible for various DiTs. It is a PyTorch-native inference engine with cache, 
 > L24:  Serve CLI : To serve a model through the OpenAI-compatible API, use cache_dit.serve . The MiniMax-H3 command below
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vipshop/cache-dit 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 1316 --> 1318
+    line [1317, 1317]
+```
+
+2026-12-10 1,317 → 2026-12-11 1,317（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `724da13256fd` · [字段定义](../../DATASET.md)*

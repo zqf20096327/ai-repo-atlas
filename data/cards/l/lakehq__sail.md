@@ -2,9 +2,9 @@
 
 ⭐ 3,544 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lakehq/sail) · [官网](https://lakesail.com) · 组织维护
 
-**Rust 编写的 Spark 替代引擎：统一批处理、流处理与 AI 工作负载**
+**Rust 编写的 Apache Spark 替代引擎，统一批、流与 AI 负载处理**
 
-以 Rust 实现的分布式多模态计算引擎，兼容 Spark Connect 协议，无需改写代码即可运行 Spark SQL 与 DataFrame API，并提供 Python/Pandas/Arrow UDF 支持。通过 PyPI 包安装，支持本地服务器、CLI 或 Kubernetes 集群部署。原生支持 Delta Lake 与 Apache Iceberg 表格式，集成多个 catalog 提供方与多种存储后端；README 同时给出迁移检查脚本与基准测试结果。
+Sail 是用 Rust 实现的分布式多模态计算引擎，自称 Apache Spark 的 drop-in 替代品。它兼容 Spark Connect 协议，支持 Spark SQL 与 DataFrame API，无需改写现有 PySpark 代码即可接入。基于 Apache Arrow 与 DataFusion 构建列式向量化执行，无 JVM 依赖。原生支持 Delta Lake、Apache Iceberg 表格式及多种目录服务与存储后端。通过 PyPI 安装，提供 CLI、Python API 与 Kubernetes 集群部署方式；附带 Spark-to-Sail 兼容性扫描工具与实验性 PySpark 函数检查脚本。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 兼容 Spark Connect 协议，现有 PySpark 代码无需改写
-- 基于 Apache Arrow 与 DataFusion 的列式向量化执行
-- 原生支持 Delta Lake、Apache Iceberg 表格式与多类 catalog
-- 提供 Spark-to-Sail 兼容性扫描脚本辅助迁移
+- 兼容 Spark Connect 协议，支持 Spark SQL 与 DataFrame API，无需代码改写
+- 100% Rust 原生实现，基于 Arrow 与 DataFusion 的列式向量化执行
+- 原生支持 Delta Lake 与 Apache Iceberg 表格式，集成 AWS Glue、Unity Catalog 等目录服务
+- 提供 Spark-to-Sail 扫描器与兼容性检查脚本评估迁移可行性
 
 ## 适用场景
 
-- 用 PySpark 代码接入 Sail 服务器执行批处理 ETL
-- 在 Kubernetes 上以集群模式运行分布式数据处理
-- 迁移现有 Spark 工作负载并检查函数兼容性
-- 读取写入 S3、HDFS 等多种存储上的湖仓表格式
+- 在不改写 PySpark 代码的前提下迁移到 Rust 引擎运行 SQL/DataFrame 任务
+- 在 Kubernetes 集群上部署分布式批处理与流处理
+- 运行计算密集型机器学习负载
+- 使用 Delta Lake/Iceberg 湖仓格式配合 S3、Azure 等存储后端
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:大数据/数据工程
 
 ## 证据(README 行号)
 
 > L8: Sail is a **drop-in Apache Spark replacement** written in Rust, unifying batch processing, stream processing, and co
-> L10: - **Compatible** with the Spark Connect protocol, supporting the Spark SQL and DataFrame API with no code rewrites 
-> L55: **Option 3: Kubernetes.** You can deploy Sail on Kubernetes and run Sail in cluster mode for distributed processing
+> L10: - **Compatible** with the Spark Connect protocol, supporting Spark SQL and the Spark DataFrame API with no code rew
+> L97: Sail provides native support for the Delta Lake and Apache Iceberg table formats.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lakehq/sail 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 3492 --> 3548
-    line [3496, 3497, 3498, 3502, 3504, 3505, 3507, 3506, 3508, 3509, 3510, 3516, 3521, 3530, 3532, 3533, 3536, 3541, 3544]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 3493 --> 3548
+    line [3497, 3498, 3502, 3504, 3505, 3507, 3506, 3508, 3509, 3510, 3516, 3521, 3530, 3532, 3533, 3536, 3541, 3544, 3544]
 ```
 
-2026-11-11 3,496 → 2026-12-10 3,544（+48）
+2026-11-12 3,497 → 2026-12-11 3,544（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `58cb4ca3f6fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `262bc7d96196` · [字段定义](../../DATASET.md)*

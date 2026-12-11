@@ -41,6 +41,18 @@
 > L34: It's trained from scratch on 60K synthetic conversations across 60 topics, runs on a single GPU in ~5 minutes, and 
 > L70: Runs entirely in your browser via WebAssembly. Downloads a quantized ONNX model (~10 MB) and runs inference locally
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arman-bd/guppylm 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4116 --> 4118
+    line [4117, 4117]
+```
+
+2026-12-10 4,117 → 2026-12-11 4,117（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `685bc3d49e35` · [字段定义](../../DATASET.md)*

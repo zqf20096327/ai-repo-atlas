@@ -46,12 +46,12 @@ Weaviate 官方 Java 客户端（artifactId: client6），通过 Maven 依赖引
 ```mermaid
 xychart-beta
     title "weaviate/java-client 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-11 34 → 2026-12-10 34（+0）
+2026-11-12 34 → 2026-12-11 34（+0）
 
 
 ---

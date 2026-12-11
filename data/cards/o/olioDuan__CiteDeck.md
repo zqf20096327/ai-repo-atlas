@@ -42,6 +42,18 @@
 > L26: - **Runs locally.** Embeddings (`all-MiniLM-L6-v2`), the FAISS index and the LLM
 > L71: |`citedeck serve [--host H] [--port P] [--share]`|Launch the Gradio UI (Chat / PCA Maps / Evaluation tabs)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olioDuan/CiteDeck 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 82 --> 84
+    line [83, 83]
+```
+
+2026-12-10 83 → 2026-12-11 83（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `58c24a5720b7` · [字段定义](../../DATASET.md)*

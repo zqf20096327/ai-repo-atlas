@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10"]
+    title "microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator 星数(近 6 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 138 --> 144
-    line [139, 140, 141, 142, 143]
+    line [139, 140, 141, 142, 143, 143]
 ```
 
-2026-11-11 139 → 2026-12-10 143（+4）
+2026-11-12 139 → 2026-12-11 143（+4）
 
 
 ---

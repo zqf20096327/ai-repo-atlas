@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chncaesar/opencode-plugin-memory 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-10"]
+    title "chncaesar/opencode-plugin-memory 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
     y-axis "stars" 12 --> 36
-    line [14, 34]
+    line [14, 34, 34]
 ```
 
-2026-12-04 14 → 2026-12-10 34（+20）
+2026-12-04 14 → 2026-12-11 34（+20）
 
 
 ---

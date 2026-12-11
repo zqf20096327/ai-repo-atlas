@@ -1,10 +1,10 @@
 # ROCm/FastFlowLM
 
-⭐ 2,142 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
+⭐ 2,142 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护 · 中文 README
 
 **在 AMD Ryzen AI NPU/iGPU 上本地运行 LLM 的运行时**
 
-FastFlowLM（FLM）是面向 AMD Ryzen AI 芯片（XDNA2 NPU，覆盖 Strix、Strix Halo、Kraken、Gorgon Point）的本地 LLM 运行时，支持 NPU 与 iGPU 双后端，提供 Vision、Audio、Embedding、MoE 模型支持，上下文最长 256k token。用户通过 CLI 命令或本地服务器（端口 52625，兼容 REST 与 OpenAI API）运行模型，模型从 HuggingFace 下载。Windows 提供 MSI 安装包，Linux 有指南；源码构建需 CMake/C++20。编排代码与 NPU 后端源码为 MIT 许可，NPU 二进制内核采用专有但免费再分发的许可。
+FastFlowLM（FLM）是一个面向 AMD Ryzen™ AI 平台的本地 LLM 推理运行时，支持 NPU 与 iGPU 执行，涵盖文本、视觉（VLM）、音频、Embedding 与 MoE 模型，上下文窗口最高 256k。提供 CLI（flm run/pull/serve/list）与本地 Server 模式（默认端口 52625），对外暴露 REST 与 OpenAI 兼容 API；模型从 HuggingFace 或 ModelScope 下载，需 NPU 驱动 32.0.203.311 以上。Windows 提供 msi 安装包，Linux 与源码构建见文档。NPU 后端（引擎、内核、权重转换器）已开源在 flm-dev-kit/。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ FastFlowLM（FLM）是面向 AMD Ryzen AI 芯片（XDNA2 NPU，覆盖 Strix、St
 
 ## 能力要点
 
-- 17 MB 轻量运行时，单命令运行模型（flm run）
-- NPU 与 iGPU 双后端，完整 SoC 支持，无需独立 GPU
-- Server Mode 兼容 REST 与 OpenAI API，支持自动模型切换
-- NPU 后端设计（引擎、内核、权重转换器）已开源于 flm-dev-kit/
+- CLI 一条命令运行模型，本地 Server 暴露 REST 与 OpenAI 兼容 API
+- 支持 NPU 与 iGPU（HIP EP 后端）全 SoC 执行，无需独立 GPU
+- NPU 后端设计全开源（引擎、NPU 内核、权重转换器）
+- 支持长上下文至 256k tokens，运行时体积 17 MB
 
 ## 适用场景
 
-- 在 Ryzen AI 笔记本上离线运行本地 LLM/VLM
-- 通过 OpenAI 兼容 API 在本地接入自建应用
-- 在 NPU 上运行机器人 VLA 策略模型（如 SmolVLA）
+- 在 Ryzen AI PC 上离线私密地运行和对话 LLM/VLM
+- 通过 OpenAI 兼容 API 把本地 NPU 推理接入自己的应用
+- 在中国大陆网络环境下用 --modelscope 从 ModelScope 下载模型
 
 ## 场景标签
 
- · 领域:AI 推理运行时/边缘计算
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: FastFlowLM runs LLMs with **Vision**, **Audio**, **Embedding**, and **MoE** support on AMD Ryzen™ AI, on both the **
-> L95: - 🧰 Simple CLI and API (REST and OpenAI API)
-> L124: - Inspired by the widely adopted llama.cpp and Ollama
+> L103: - 🧰 Simple CLI and API (REST and OpenAI API)
+> L110: - **Dedicated to AMD Ryzen™ AI** — runs on the NPU and the iGPU for full SoC support, no discrete GPU needed
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ROCm/FastFlowLM 星数(近 23 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 2031 --> 2152
-    line [2041, 2042, 2043, 2048, 2053, 2055, 2056, 2064, 2072, 2075, 2079, 2086, 2091, 2094, 2100, 2102, 2107, 2112, 2114, 2115, 2116, 2121, 2142]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 2032 --> 2152
+    line [2042, 2043, 2048, 2053, 2055, 2056, 2064, 2072, 2075, 2079, 2086, 2091, 2094, 2100, 2102, 2107, 2112, 2114, 2115, 2116, 2121, 2142, 2142]
 ```
 
-2026-11-11 2,041 → 2026-12-10 2,142（+101）
+2026-11-12 2,042 → 2026-12-11 2,142（+100）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4dc09775f68f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b68f53dd0e37` · [字段定义](../../DATASET.md)*

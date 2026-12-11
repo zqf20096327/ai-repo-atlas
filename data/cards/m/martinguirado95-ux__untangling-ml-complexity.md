@@ -46,12 +46,12 @@ Python 机器学习框架 MLForge，以声明式 DAG 管道组织预处理、模
 ```mermaid
 xychart-beta
     title "martinguirado95-ux/untangling-ml-complexity 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-11 56 → 2026-12-10 56（+0）
+2026-11-12 56 → 2026-12-11 56（+0）
 
 
 ---

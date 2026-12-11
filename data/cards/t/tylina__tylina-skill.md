@@ -41,6 +41,18 @@
 > L11: One **`tylina`** tool connects the workflow; writing and design Skills load as needed.
 > L97: The Skill format works with coding Agents such as Codex and Claude Code; each client still needs a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tylina/tylina-skill 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-10 15 → 2026-12-11 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5667e38250b6` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ PRAXO-CORE 合约的 Swift 实现，面向在自己应用中嵌入 agent 执行�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-swift 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-10"]
+    x-axis ["2026-11-29", "2026-12-11"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-10 4（+0）
+2026-11-29 4 → 2026-12-11 4（+0）
 
 
 ---

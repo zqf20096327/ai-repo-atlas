@@ -40,6 +40,18 @@
 > L3: 这是独立的 Windows x64 Rust 工程，不加载旧 TwinFile EXE、Qt 或 Python。旧源码、旧程序与旧配置保留原样。当前产物为开发预览，不是旧版的完整替代品；以 功能对照表 为准。
 > L7: 解压预览包进入新目录，双击 TwinFileRust.exe；也可直接运行本工程 dist 目录下的可执行文件。TwinFileRustDownloader.exe 直接开启下载器界面。两个入口都不需要在运行环境安装 Rust 或 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cloverchara/TwinFile 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `30aaa5e7a82c` · [字段定义](../../DATASET.md)*

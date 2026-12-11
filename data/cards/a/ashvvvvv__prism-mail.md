@@ -41,6 +41,18 @@ PrismMail 是一套自托管邮件管理系统：在部署 Postfix 与 Dovecot �
 > L22: 1. **自有域名邮局管理与外部信箱聚合**：在已部署 Postfix 与 Dovecot 的 Linux 主机上管理多个自定义域名及虚拟邮箱，同时通过标准 IMAP/SMTP 协议接入 Gmail、QQ 邮箱、网易 163/12
 > L23: 2. **程序化邮件读取与验证码提取**：为自动化脚本、MCP 服务及各类 AI Agent 提供结构化 HTTP 接口（`/api/agent/*`），支持按邮箱检索邮件、提取一次性验证码（OTP）或登录验证链接（Magic L
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashvvvvv/prism-mail 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-10 25 → 2026-12-11 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `28b0b7456dde` · [字段定义](../../DATASET.md)*

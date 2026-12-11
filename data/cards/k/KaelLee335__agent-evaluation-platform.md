@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "KaelLee335/agent-evaluation-platform 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10"]
+    title "KaelLee335/agent-evaluation-platform 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 14 --> 71
-    line [18, 66, 67]
+    line [18, 66, 67, 67]
 ```
 
-2026-12-07 18 → 2026-12-10 67（+49）
+2026-12-07 18 → 2026-12-11 67（+49）
 
 
 ---

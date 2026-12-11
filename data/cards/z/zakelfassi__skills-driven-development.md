@@ -46,12 +46,12 @@ Skills-Driven Development（SkDD）是一套让 AI agent 在实际工作中按�
 ```mermaid
 xychart-beta
     title "zakelfassi/skills-driven-development 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-11"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-11 18 → 2026-12-10 18（+0）
+2026-11-12 18 → 2026-12-11 18（+0）
 
 
 ---

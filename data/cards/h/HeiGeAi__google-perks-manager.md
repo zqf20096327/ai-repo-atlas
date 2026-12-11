@@ -42,6 +42,18 @@
 > L29: Google 订阅会员（Google One / Google AI Pro / Google AI Ultra）与开发者计划包含大量分散在不同域名的隐藏权益（Cloud 结算抵用金、Colab 算力单位、Flow 创作点数、No
 > L36: |一键部署与音视频创作|在指定账号的 Colab 实例上一键部署私有 ComfyUI、MiniMax H3（带音轨视频）、Wan2.2 TI2V 5B、Breeze TTS 2 配音或 Qwen3 0.6B，生成后自动校验拉回本机
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HeiGeAi/google-perks-manager 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-10 8 → 2026-12-11 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `948bedce8a43` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dababonpro/human-approved-agents 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    title "dababonpro/human-approved-agents 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-11 3 → 2026-12-10 5（+2）
+2026-11-12 5 → 2026-12-11 5（+0）
 
 
 ---

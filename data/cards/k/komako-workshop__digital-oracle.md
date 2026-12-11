@@ -1,10 +1,10 @@
 # komako-workshop/digital-oracle
 
-⭐ 924 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 组织维护 · 中文 README
+⭐ 924 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护 · 中文 README
 
-**AI Agent 技能：从金融数据挖掘宏观事件的概率估计**
+**给 AI agent 用的技能：读 24 个免密钥金融数据源回答市场概率问题**
 
-面向 OpenClaw / Claude Code / Cursor / Codex 的 agent skill：接入 Polymarket、Kalshi、美国国债收益率、CFTC 持仓、SEC 内部人交易、央行利率、加密衍生品及 A 股资金流等 13 个金融数据源，不读新闻文章，仅从交易数据中挖掘信号，回答房价、黄金、比特币、地缘冲突等宏观问题，输出结构化概率估计与推理链。所有 API 免费、无需 Key；12/13 个 provider 仅用 Python 标准库，通过 clawhub install 或让 agent 自行 clone 并读取 SKILL.md 安装。
+以 SKILL.md 形式分发的 agent 技能，让用户的 AI agent 从市场价格而非新闻观点回答概率类问题（衰退概率、金价、AI 泡沫等）。核心机制：24 个零 API 密钥数据提供方并行抓取，每个信号先在代码中算成 SignalCard（数值、数据日期、7/30 天变化、方向、陈旧标记），模型只做解读不做算术；按 24 源信号图谱路由、分层加权证据、报告以可证伪条件收尾。附 Python 包与 CLI。限制：22/24 提供方仅用标准库，Yahoo 相关功能需 yfinance（经 uv 自动供给）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 接入 13 个免费无 Key 的金融数据源（Polymarket/Kalshi/CFTC/SEC 等）
-- 输出结构化概率估计与多层信号表格、场景分析
-- 12/13 provider 零外部依赖（纯 Python 标准库）
-- 支持部分失败容忍与快照测试（CI 无网络可跑）
+- 24 个数据源全部免费且不需要 API 密钥
+- 信号在代码中确定性计算为 SignalCard，模型不自行做数值运算
+- 8 个预设主题快照一次并行抓取（recession/gold/btc_crypto/ai_bubble 等）
+- 提供 pip 安装的 Python 包与 digital-oracle CLI
 
 ## 适用场景
 
-- 让编程 agent 基于交易数据回答宏观趋势问题
-- 获取房价、黄金、比特币等事件的市场定价概率估计
-- 在 Claude Code / Cursor / Codex 中作为金融分析技能调用
+- 问 agent「明年美国衰退概率是多少」并要求给出带日期证据的报告
+- 快速查看黄金、BTC、中国宏观等主题的市场定价快照
+- 将同一数据源作为 Python 库或命令行工具独立使用
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: Digital Oracle 是一款让 AI Agent 基于从海量金融数据中，挖掘出宏观事件发展趋势的开源 Skill。
-> L19: 它不看报纸不读新闻，不消费文章、短视频、播客，只通过从金融数据中挖掘出的价值信号，来回答房价涨跌、黄金走势、比特币周期、军事冲突概率这类问题，并给出结构化的概率估计和推理链。
-> L32: 只要有市场在定价这件事，Digital Oracle 就能给出一个基于交易数据的概率估计。
+> L7: **An Agent Skill that answers "what are the odds?" from market prices instead of opinions.**
+> L19: Ask your agent *"Will the US enter a recession next year?"* and most will summarise the news. Digital Oracle makes 
+> L51: **Requirements:** Python 3.10+. Twenty-two of the twenty-four providers — and all signal cards, topic snapshots and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "komako-workshop/digital-oracle 星数(近 12 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10"]
-    y-axis "stars" 910 --> 925
-    line [911, 912, 913, 914, 915, 916, 917, 916, 917, 919, 920, 924]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
+    y-axis "stars" 911 --> 925
+    line [912, 913, 914, 915, 916, 917, 916, 917, 919, 920, 924, 924]
 ```
 
-2026-11-11 911 → 2026-12-10 924（+13）
+2026-11-12 912 → 2026-12-11 924（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `006779b68a37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0384a60757fa` · [字段定义](../../DATASET.md)*

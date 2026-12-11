@@ -45,13 +45,13 @@ Syne Tune 是一个 Python 超参数优化（HPO）库，面向机器学习开�
 
 ```mermaid
 xychart-beta
-    title "syne-tune/syne-tune 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "syne-tune/syne-tune 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 426 --> 429
-    line [427, 428]
+    line [427, 428, 428]
 ```
 
-2026-11-11 427 → 2026-12-10 428（+1）
+2026-11-12 427 → 2026-12-11 428（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DefensePoint/keycloak-adaptive-mfa-engine 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-05", "2026-12-10"]
+    title "DefensePoint/keycloak-adaptive-mfa-engine 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-05", "2026-12-10", "2026-12-11"]
     y-axis "stars" 6 --> 12
-    line [7, 8, 10, 11]
+    line [7, 8, 10, 11, 11]
 ```
 
-2026-10-18 7 → 2026-12-10 11（+4）
+2026-10-18 7 → 2026-12-11 11（+4）
 
 
 ---

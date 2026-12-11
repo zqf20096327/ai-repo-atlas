@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Baobababab/ai-benchmark-check 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-12-10"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    title "Baobababab/ai-benchmark-check 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-11 3 → 2026-12-10 6（+3）
+2026-11-12 5 → 2026-12-11 6（+1）
 
 
 ---

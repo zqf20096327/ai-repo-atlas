@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RayenMlayeh/jevcrawl 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-12-10"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "RayenMlayeh/jevcrawl 星数(近 2 点)"
+    x-axis ["2026-11-12", "2026-12-11"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-11 88 → 2026-12-10 89（+1）
+2026-11-12 89 → 2026-12-11 89（+0）
 
 
 ---

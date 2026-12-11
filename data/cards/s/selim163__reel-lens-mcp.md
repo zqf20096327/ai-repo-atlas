@@ -41,6 +41,18 @@
 > L30: reel-lens is a local MCP server that gives Claude what it needs to understand a video:
 > L68: **AI apps:** tested in Claude Code and Claude Desktop (Windows 11). Every app that can start a local MCP server can
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "selim163/reel-lens-mcp 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-10 6 → 2026-12-11 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6bb079555a34` · [字段定义](../../DATASET.md)*

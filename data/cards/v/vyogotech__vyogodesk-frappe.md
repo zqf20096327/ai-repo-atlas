@@ -41,6 +41,18 @@
 > L53: - **Metadata-Driven Desk Views:** `SmartForm` (with Desk-parity child-table column & `GridView` width resolution an
 > L56: - **Keyboard-First & AI-Ready:** Global `⌘K` Command Palette, retained workspace context across sidebar navigation,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vyogotech/vyogodesk-frappe 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-10 11 → 2026-12-11 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `df9255c1ac61` · [字段定义](../../DATASET.md)*

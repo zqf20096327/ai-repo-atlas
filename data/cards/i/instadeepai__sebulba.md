@@ -45,12 +45,12 @@ InstaDeep 对 Google DeepMind Podracer 论文提出的 Sebulba 分布式 RL 架�
 ```mermaid
 xychart-beta
     title "instadeepai/sebulba 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-04", "2026-12-10"]
+    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-11 62 → 2026-12-10 63（+1）
+2026-11-12 62 → 2026-12-11 63（+1）
 
 
 ---

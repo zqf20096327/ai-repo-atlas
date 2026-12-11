@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mattbusel/tokio-prompt-orchestrator 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-20", "2026-12-10"]
+    title "Mattbusel/tokio-prompt-orchestrator 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-20", "2026-12-10", "2026-12-11"]
     y-axis "stars" 59 --> 63
-    line [60, 61, 62, 61]
+    line [60, 61, 62, 61, 61]
 ```
 
-2026-11-11 60 → 2026-12-10 61（+1）
+2026-11-12 60 → 2026-12-11 61（+1）
 
 
 ---

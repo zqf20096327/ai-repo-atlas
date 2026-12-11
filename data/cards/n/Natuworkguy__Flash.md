@@ -46,13 +46,13 @@ FLASH（Fast Local Agent Shell）是一个命令行 AI agent 界面，通过本�
 
 ```mermaid
 xychart-beta
-    title "Natuworkguy/Flash 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-07", "2026-12-10"]
+    title "Natuworkguy/Flash 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-07", "2026-12-10", "2026-12-11"]
     y-axis "stars" 18 --> 24
-    line [19, 20, 23]
+    line [19, 20, 23, 23]
 ```
 
-2026-11-11 19 → 2026-12-10 23（+4）
+2026-11-12 19 → 2026-12-11 23（+4）
 
 
 ---

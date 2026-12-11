@@ -45,13 +45,13 @@ Hermes-native 的 agentic 渗透测试 profile，覆盖从侦察到安全利用�
 
 ```mermaid
 xychart-beta
-    title "Strategic-Automation/violin 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-10"]
+    title "Strategic-Automation/violin 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
     y-axis "stars" 169 --> 172
-    line [170, 171]
+    line [170, 171, 171]
 ```
 
-2026-12-09 170 → 2026-12-10 171（+1）
+2026-12-09 170 → 2026-12-11 171（+1）
 
 
 ---

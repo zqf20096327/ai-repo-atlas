@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sthunaivi-ai/thunaivi-voice-ai 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-10"]
+    x-axis ["2026-12-07", "2026-12-11"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-07 8 → 2026-12-10 8（+0）
+2026-12-07 8 → 2026-12-11 8（+0）
 
 
 ---

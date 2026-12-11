@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eduardomatheusok-crypto/assistente-estudo-rag 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "eduardomatheusok-crypto/assistente-estudo-rag 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-11 3 → 2026-12-10 4（+1）
+2026-11-12 3 → 2026-12-11 4（+1）
 
 
 ---

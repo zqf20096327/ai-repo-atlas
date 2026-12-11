@@ -40,6 +40,18 @@
 > L13: 五阶段演进路径
 > L65: - 强制 `cache_n = 0` 下，128K 主力档在 `4K → 16K → 64K → 126K` Decode 稳在 `90.7 → 95.1 → 97.9 → 83.5 tok/s`；256K 档在 `250.6K`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hslion111/qwen4-35b-8gb-vram-tuning 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-10 5 → 2026-12-11 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f790572def1b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,473 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/wb14123/seq2seq-couplet) · [官网](https://ai.binwang.me/couplet) · 个人维护 · 中文 README
 
-**用 seq2seq 深度学习模型生成对联的项目**
+**用 seq2seq 深度学习模型生成对联的模型与演示项目**
 
-基于 TensorFlow 的 seq2seq 模型项目，用户输入上联可生成对应下联。提供训练脚本 couplet.py（可在 TensorBoard 查看损失与 bleu 分数、支持断点续训）与 server.py 启动的 Web 服务，另可构建 Docker 镜像部署。运行需自备数据集（作者提供下载），作者在 GTX-1080 GPU 上训练约 4 天。提供在线演示页面。
+基于 TensorFlow 实现的 seq2seq 模型项目，用于根据上联生成下联。提供训练脚本 couplet.py（可配置数据位置与超参，经 TensorBoard 查看训练损失与 bleu 分数，支持断点续训）与 server.py 启动 Web 服务运行已训练模型，也提供 Dockerfile 构建 Docker 镜像部署。需要自行下载数据集，作者在 Nvidia GTX-1080 GPU 上训练约 4 天。在线演示位于 ai.binwang.me/couplet。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - seq2seq 模型根据上联生成下联
-- 提供训练脚本，支持断点恢复继续训练
-- server.py 启动 Web 服务对联
-- 支持 Docker 镜像部署
+- 提供训练脚本，TensorBoard 查看训练损失与 bleu 分数，支持 restore_model 续训
+- server.py 启动 Web 服务运行已训练模型
+- 提供 Dockerfile 可构建 Docker 镜像部署
 
 ## 适用场景
 
-- 在线体验 AI 对对联
-- 自行训练/微调 seq2seq 模型
-- 部署对联生成 Web 服务
+- 训练自己的 seq2seq 对对联模型
+- 部署在线对对联演示服务
+- 作为 seq2seq 学习与实验的示例项目
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L1: This is a project use seq2seq model to play couplets (对对联)。 This project is written with Tensorflow. You can try the
-> L19: Open `couplet.py` and config the file locations and hyperparams. Then run `python couplet.py` to train the model. Y
 > L29: Open `server.py` and config the `vocab_file` and `model_dir` params. Then run `python server.py` will start a web s
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "wb14123/seq2seq-couplet 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-10"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-11"]
     y-axis "stars" 5472 --> 5475
     line [5474, 5473, 5474, 5473, 5473]
 ```
 
-2026-11-28 5,474 → 2026-12-10 5,473（-1）
+2026-11-28 5,474 → 2026-12-11 5,473（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `23e03ced3a27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `55ddd8f55730` · [字段定义](../../DATASET.md)*

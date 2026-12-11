@@ -46,12 +46,12 @@ qlaude 是一个 POSIX sh 单脚本启动器，用于将 Claude Code（Anthropic
 ```mermaid
 xychart-beta
     title "trail-openers/qlaude 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-10"]
+    x-axis ["2026-12-03", "2026-12-11"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-10 3（+0）
+2026-12-03 3 → 2026-12-11 3（+0）
 
 
 ---

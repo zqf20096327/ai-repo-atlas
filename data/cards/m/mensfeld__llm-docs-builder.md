@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mensfeld/llm-docs-builder 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-10"]
+    title "mensfeld/llm-docs-builder 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
     y-axis "stars" 94 --> 97
-    line [95, 96]
+    line [95, 96, 96]
 ```
 
-2026-11-11 95 → 2026-12-10 96（+1）
+2026-11-12 95 → 2026-12-11 96（+1）
 
 
 ---

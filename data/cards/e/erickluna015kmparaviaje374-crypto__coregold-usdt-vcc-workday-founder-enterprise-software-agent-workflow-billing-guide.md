@@ -40,6 +40,18 @@
 > L8: 随着智能体驱动的客服系统、自动化招聘工具、智能销售助手与云端开发平台层出不穷，越来越多成长型企业与出海团队都在快速引入海外新一代 SaaS 工具。然而，传统的企业用卡方式往往跟不上软件迭代速度：**要么全公司共用一张实体信用卡，员工
 > L35: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-10", "2026-12-11"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-10 22 → 2026-12-11 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `e0c328aed0fd` · [字段定义](../../DATASET.md)*
