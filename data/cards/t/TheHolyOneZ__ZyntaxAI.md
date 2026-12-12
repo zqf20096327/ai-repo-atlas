@@ -1,6 +1,6 @@
 # TheHolyOneZ/ZyntaxAI
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/TheHolyOneZ/ZyntaxAI) · [官网](https://zsync.eu/zyntaxai/) · 个人维护
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/TheHolyOneZ/ZyntaxAI) · [官网](https://zsync.eu/zyntaxai/) · 个人维护
 
 **桌面全局热键文本纠错/改写/翻译工具，支持本地离线运行**
 

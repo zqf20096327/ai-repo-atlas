@@ -1,6 +1,6 @@
 # erdogant/LLMlight
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/erdogant/LLMlight) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/erdogant/LLMlight) · 个人维护
 
 **本地运行 LLM 的轻量 Python 编排框架**
 

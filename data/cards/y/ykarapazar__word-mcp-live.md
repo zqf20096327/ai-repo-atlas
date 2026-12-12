@@ -1,6 +1,6 @@
 # ykarapazar/word-mcp-live
 
-⭐ 303 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ykarapazar/word-mcp-live) · 个人维护
+⭐ 304 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ykarapazar/word-mcp-live) · 个人维护
 
 **让 MCP AI 客户端在 Word 打开状态下直接编辑文档的 MCP 服务器**
 

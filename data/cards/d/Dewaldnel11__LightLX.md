@@ -1,6 +1,6 @@
 # Dewaldnel11/LightLX
 
-⭐ 17 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/Dewaldnel11/LightLX) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Dewaldnel11/LightLX) · 个人维护
 
 **Apple Silicon 上从磁盘流式运行超出内存的模型的 MLX 运行时**
 

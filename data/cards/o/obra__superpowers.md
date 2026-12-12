@@ -1,10 +1,10 @@
 # obra/superpowers
 
-⭐ 336,104 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/obra/superpowers) · 个人维护
+⭐ 336,544 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/obra/superpowers) · 个人维护
 
-**为编码 Agent 安装的技能化软件开发方法论框架**
+**为编码 Agent 提供可组合技能库与软件开发方法论**
 
-Superpowers 以可组合技能集合加初始指令的形式，为各类编码 Agent（Claude Code、Codex、Cursor、Gemini CLI 等 15+ 种宿主）提供一套开发方法论：先通过头脑风暴技能引出需求与设计文档，再生成实施计划，随后以子代理驱动流程逐任务执行，全程强制 TDD、代码评审与分支收尾。技能按阶段自动触发，提供会话诊断技能用于排查异常。各宿主分别通过插件市场或命令安装，MIT 许可。
+Superpowers 以插件形式安装到多种编码 Agent 工具（Claude Code、Codex、Cursor 等），注入一组自动触发的技能：先通过 brainstorming 澄清需求并产出设计文档，再生成实施计划，随后以 subagent-driven-development 或内联方式逐任务执行，强制 TDD（RED-GREEN-REFACTOR）、代码审查与 git worktree 隔离。技能含系统性调试、会话故障诊断等，可自建新技能。按不同 harness 分别安装，MIT 许可，另提供企业商业支持联系方式。
 
 ## 筛选速览
 
@@ -25,25 +25,25 @@ Superpowers 以可组合技能集合加初始指令的形式，为各类编码 A
 
 ## 能力要点
 
-- brainstorming→writing-plans→subagent-driven-development 的完整 SDLC 工作流
-- 强制 RED-GREEN-REFACTOR 测试驱动开发技能
+- 覆盖需求澄清到分支收尾的 7 步开发工作流技能
+- subagent-driven-development：每任务派发子代理并审查
+- 强制 TDD 流程，删除先于测试编写的代码
 - diagnosing-superpowers 技能读取会话记录定位异常
-- 支持 Claude Code、Codex、Cursor、Gemini CLI 等多种宿主的插件安装
 
 ## 适用场景
 
 - 让编码 Agent 在写代码前先澄清需求并产出设计文档
-- 以子代理方式按计划自主执行工程任务并逐项评审
-- 为团队统一 TDD 与代码评审流程规范
+- 以子代理逐任务执行实施计划并自动审查
+- 在编码 Agent 中推行一致的 TDD 与调试流程
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Superpowers is a complete software development methodology for your coding agents, built on top of a set of composab
-> L25: Installation differs by harness. If you use more than one, install Superpowers separately for each one.
+> L23: ## Installation
 > L295: **The agent checks for relevant skills before any task.** Mandatory workflows, not suggestions.
 
 ## 星数曲线
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `31271a91514f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3531f31b0e65` · [字段定义](../../DATASET.md)*

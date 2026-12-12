@@ -1,6 +1,6 @@
 # lasermaze/Cellar
 
-⭐ 14 · Swift · MIT · 推送 2026-05-05 · [GitHub](https://github.com/lasermaze/Cellar) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-05-05 · [GitHub](https://github.com/lasermaze/Cellar) · 个人维护
 
 **用 AI agent 自动配置 Wine、在 Mac 上运行老 Windows 游戏的工具**
 

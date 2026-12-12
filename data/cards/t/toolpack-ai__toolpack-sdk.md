@@ -1,6 +1,6 @@
 # toolpack-ai/toolpack-sdk
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toolpack-ai/toolpack-sdk) · [官网](https://toolpacksdk.com/) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toolpack-ai/toolpack-sdk) · [官网](https://toolpacksdk.com/) · 组织维护
 
 **TypeScript 统一 SDK：一个 API 接多家 AI 提供商构建 agent**
 

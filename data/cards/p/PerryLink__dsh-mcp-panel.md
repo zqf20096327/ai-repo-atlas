@@ -1,6 +1,6 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
+⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness MCP 客户端提供可视化服务器管理与工具试用面板**
 

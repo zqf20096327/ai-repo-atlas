@@ -1,6 +1,6 @@
 # msz-legend/dsh-mobile-agent
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/msz-legend/dsh-mobile-agent) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/msz-legend/dsh-mobile-agent) · 个人维护 · 中文 README
 
 **手机安全接入 DSH Desktop 并让 Agent 操作安卓的插件**
 

@@ -1,6 +1,6 @@
 # InternLM/Sage-Evolve
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
 
 **给模型训练者的自动化后训练自进化框架：诊断→建数据→训练→评测闭环**
 

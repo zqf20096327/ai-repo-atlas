@@ -1,6 +1,6 @@
 # go-taas/go-taas
 
-⭐ 112 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
+⭐ 112 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
 
 **面向企业的 Kubernetes 上 LLM 部署、计量与计费平台**
 

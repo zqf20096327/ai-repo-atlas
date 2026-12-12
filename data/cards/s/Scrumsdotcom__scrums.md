@@ -1,6 +1,6 @@
 # Scrumsdotcom/scrums
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Scrumsdotcom/scrums) · [官网](https://www.scrums.com) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Scrumsdotcom/scrums) · [官网](https://www.scrums.com) · 组织维护
 
 **企业软件工程 AI 平台的文档与开源组件仓库**
 

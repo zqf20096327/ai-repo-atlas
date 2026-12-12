@@ -1,6 +1,6 @@
 # Joanium/Joanium-Classic
 
-⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Joanium/Joanium-Classic) · [官网](https://www.joanium.com) · 组织维护
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Joanium/Joanium-Classic) · [官网](https://www.joanium.com) · 组织维护
 
 **本地优先的 AI 桌面助手：多模型聊天、定时自动化与后台 agent**
 

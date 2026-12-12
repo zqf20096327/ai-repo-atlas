@@ -1,6 +1,6 @@
 # Galileo-Galilei/kedro-mlflow
 
-⭐ 238 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 组织维护
+⭐ 238 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 组织维护
 
 **Kedro 插件：在 Kedro 项目中集成 MLflow 实验追踪与模型打包**
 

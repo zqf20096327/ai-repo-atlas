@@ -1,6 +1,6 @@
 # HG-ha/Argusai
 
-⭐ 50 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HG-ha/Argusai) · [官网](https://argusai.sh) · 组织维护 · 中文 README
+⭐ 50 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/HG-ha/Argusai) · [官网](https://argusai.sh) · 组织维护 · 中文 README
 
 **给安全人员用的 Agent 原生安全工作台，覆盖审查、验证与逆向**
 

@@ -1,10 +1,10 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,395 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,441 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**小企业主的多 Agent 办公室：每个成员是分工的 Claude Code 代理**
+**给小企业主的多 AI 员工桌面办公应用：对话分派业务工作**
 
-基于 Electron 的 macOS/Windows 桌面应用，为小企业运行一组本地 AI 团队成员：每个成员是带角色描述、独立文件夹与记忆的 Claude Code 代理（财务、客服、销售、市场等），Michael 作为办公室经理路由任务、每小时开站会，只把需要决策的事项提交给用户。支持按业务类型推荐起步团队、为每个成员分配独立邮箱（IMAP/Gmail 等）并设发送审批策略、定时任务、1:1 对话、熔断与重启机制。依赖用户已有的 Claude 订阅或 Anthropic API key，状态为 early release。
+基于 Electron 的桌面应用，在本地运行一支由 Claude Code agent 组成的虚拟办公室：每名团队成员有明确角色、独立文件夹与记忆，管理者 Michael 负责接收指令、按角色路由任务、每小时开站会。支持按业务类型生成 starter 团队、为每个成员分配独立邮箱（Gmail/IMAP 等）并按 Can send/Send on approval/Draft only 控制发信权限、定时任务、持久记忆整理、审批看板与办公室可视化。运行依赖已有的 Claude 订阅或 Anthropic API key，平台为 macOS 与 Windows 11，状态为 early release。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 每个团队成员是带独立文件夹与记忆的 Claude Code 代理
-- 按业务类型提供 Office Pack 推荐团队，雇佣向导可检测岗位重叠
-- 多邮箱分配与分级发送权限：直接发送/审批后发送/仅草稿
-- 记忆后台整理合并，循环失败代理被引导、暂停或由应用重启
+- 每个成员是带角色描述、独立文件夹与持久记忆的 Claude Code agent
+- 按成员分配邮箱，支持免审批/审批后发送/仅草稿三级发信控制
+- 同一类邮件审批一次后可免问发送，附带快速合规检查
+- 本地运行，凭据加密存储，循环失败的任务被接管或停止
 
 ## 适用场景
 
-- 让多个代理分管小企业的客服、销售、财务邮箱
-- 代理定时整理收件箱并回复，重要邮件经我审批后发出
-- 通过 Michael 集中派活，只在需要决策时被打断
+- 让 AI 团队分部门处理客户支持、销售、财务等日常邮件
+- 由办公室管理者自动分派任务，只在需要决策时打扰老板
+- 定时检查支持邮箱并自动分类回复
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L37: Don't Be Michael is a desktop app that runs a small office of AI team members for your business.
+> L14: Every team member is an AI agent with a clear job, its own folder, and its own memory. Everything
 > L39: Each team member is a Claude Code agent with a specific role
 > L44: Everything runs on your computer, on the Claude plan you already have. Each team member has a
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `7905fc5a3a84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `05c2415eb8c0` · [字段定义](../../DATASET.md)*

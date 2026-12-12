@@ -1,6 +1,6 @@
 # MacPaw/project-echo
 
-⭐ 23 · Swift · MIT · 推送 2026-09-21 · [GitHub](https://github.com/MacPaw/project-echo) · 组织维护
+⭐ 23 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MacPaw/project-echo) · 组织维护
 
 **macOS 原型应用：用 AI 与辅助功能 API 操作前台应用的文本区**
 

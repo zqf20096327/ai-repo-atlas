@@ -1,6 +1,6 @@
 # browser-use/sdk
 
-⭐ 32 · Python · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/sdk) · [官网](https://docs.browser-use.com) · 组织维护
+⭐ 32 · Python · 推送 2026-12-12 · [GitHub](https://github.com/browser-use/sdk) · [官网](https://docs.browser-use.com) · 组织维护
 
 **Browser Use Cloud 官方多语言 SDK：接入云端浏览器代理与托管浏览器**
 

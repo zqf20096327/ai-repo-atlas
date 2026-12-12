@@ -1,6 +1,6 @@
 # aaryansamanta/aaryansamanta.github.io
 
-⭐ 319 · HTML · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/aaryansamanta/aaryansamanta.github.io) · 个人维护
+⭐ 319 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/aaryansamanta/aaryansamanta.github.io) · 个人维护
 
 **AI/计算生物研究者 Aaryan Samanta 的个人静态主页与研究作品集**
 

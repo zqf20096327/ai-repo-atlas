@@ -1,10 +1,10 @@
 # Marker-Inc-Korea/AutoRAG
 
-⭐ 7,010 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · 组织维护
+⭐ 6,680 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · 组织维护
 
-**个人图书馆 Agent：检索、阅读并引用你电脑上的文件**
+**本地优先的私人图书馆员 Agent：检索、问答并引用本机文件**
 
-本仓库为 AutoRAG 2.0，定位为个人图书馆 agent，可在终端 UI、CLI、Telegram/Discord、MCP server、TypeScript API 等多种入口运行，桌面应用 Dazzi 为其配套 app。核心机制包括混合关键词+语义检索与 reranker、带引用链接的回答、重复文件检测、文件夹自动化，以及通过 MinSync 的本地 EmbeddingGemma 引擎在本机做语义索引；支持接入 Slack、KakaoTalk、邮件、GitHub、Obsidian 等数据源。原 RAG AutoML 工具移入 legacy/ 目录，处于维护模式，仍通过 PyPI 发布。
+开源（Apache-2.0）的本地 agentic RAG 引擎，配套 Dazzi 桌面应用。对本地文件与已登录的消息源（Slack、Telegram、KakaoTalk、GitHub、Obsidian 等）做混合检索（关键词+语义+重排序），回答的每个声明附带出处片段，并提供两阶段答案校验、重复文件归并、Quick Look 预览与文件夹自动化。引擎以 npm 包形式独立运行于 CLI/TUI/MCP server/TypeScript API 多种入口，最低 8 GB 内存。原 RAG AutoML 版本移入 legacy/ 目录，维护模式下继续发布。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 混合关键词+语义检索带 reranker，回答附出处引用
-- 本地 EmbeddingGemma 引擎在本机运行语义索引
-- 重复文件检测与版本堆叠（Latest/Similar/Exact）
-- 提供 CLI、TUI、Telegram/Discord、MCP server、TypeScript API 多入口
+- 混合检索（SPLADE 稀疏 + 本地 EmbeddingGemma 2 向量 + 重排序），索引在本地机器上运行
+- 两阶段验证回答与 EvidenceLedger 证据台账，声明与出处片段关联
+- 提供 MCP server 与 Lite 模式，可被 Claude Code、Codex、Cursor 等调用
+- 多入口：桌面应用、TUI、CLI、Messenger（Telegram/Discord）、TypeScript SDK
 
 ## 适用场景
 
-- 用自然语言提问并让 agent 读取本地文件给出带引用的回答
-- 让 coding agent 通过 MCP server 检索本地文件
-- 整理与去重大量文档副本并追踪版本历史
-- 从 Telegram/Discord 等聊天应用查询文件
+- 用自然语言提问并让回答引用本机文件中的原文
+- 把消息软件、网盘、GitHub 等来源与本地文件放在同一个搜索里
+- 让编码类 Agent 通过 MCP 无模型地检索本机文件
+- 对新增文件设置触发器自动分类整理
 
 ## 场景标签
 
-`知识库管理` `RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档问答` `语义搜索` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **Your personal librarian agent: it finds, reads, and cites anything on your computer.**
-> L35: > This repository now hosts **AutoRAG 2.0**, a complete reimagining of AutoRAG as a personal librarian agent for yo
-> L139: |**MCP server**|Feeding retrieval to Claude Code, Codex, and other agents|AutoRAG Lite MCP Server|
+> L5: **Your personal librarian agent: an open-source (Apache-2.0) local-first agentic RAG harness that finds, reads, veri
+> L99: - **Two-phase verified answers & evidence ledger:** Streams a fast first answer, then verifies claims in place (`re
+> L152: |**MCP server**|Feeding retrieval to Claude Code, Codex, Cursor, and Hermes|AutoRAG Lite MCP Server|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4c933f0f6658` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `18a561e302a5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://razinaleksandr.github.io/real-app/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
 **为开发者集中管理 Claude Code/Codex 会话的 macOS 原生应用**
 

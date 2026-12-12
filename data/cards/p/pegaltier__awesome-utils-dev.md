@@ -1,6 +1,6 @@
 # pegaltier/awesome-utils-dev
 
-⭐ 312 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/pegaltier/awesome-utils-dev) · 个人维护
+⭐ 311 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/pegaltier/awesome-utils-dev) · 个人维护
 
 **面向开发者的 IT 工具与资源策展清单**
 

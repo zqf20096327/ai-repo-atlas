@@ -1,6 +1,6 @@
 # cloudgpu-app/cloudgpu-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cloudgpu-app/cloudgpu-mcp) · [官网](https://cloudgpu.app/docs/mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 提供 GPU 租用与比价的 MCP 服务器和 CLI**
 
@@ -11,7 +11,7 @@ CloudGPU 以本地 stdio 与远程 Streamable HTTP 两种方式提供 MCP 服务
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

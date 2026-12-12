@@ -1,6 +1,6 @@
 # byte5ai/idaria
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
 
 **自托管的 multi-agent 编排运行时：企业团队运行与审计 AI agents**
 

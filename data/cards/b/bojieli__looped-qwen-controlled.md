@@ -1,6 +1,6 @@
 # bojieli/looped-qwen-controlled
 
-⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bojieli/looped-qwen-controlled) · [官网](https://huggingface.co/boj-pine/looped-qwen-controlled-adapters) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bojieli/looped-qwen-controlled) · [官网](https://huggingface.co/boj-pine/looped-qwen-controlled-adapters) · 个人维护
 
 **8 个 Qwen 模型上 looped adapter 推理效果的控制实验代码与数据**
 

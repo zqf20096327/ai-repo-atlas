@@ -1,6 +1,6 @@
 # siqiwang0712-commits/financial-risk-agent
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/siqiwang0712-commits/financial-risk-agent) · [官网](https://financial-risk-agent.vercel.app) · 个人维护 · 中文 README
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/siqiwang0712-commits/financial-risk-agent) · [官网](https://financial-risk-agent.vercel.app) · 个人维护 · 中文 README
 
 **基于 SEC 财报的证据可溯源金融风险分析与复核工具**
 

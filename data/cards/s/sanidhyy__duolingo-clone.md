@@ -1,6 +1,6 @@
 # sanidhyy/duolingo-clone
 
-⭐ 745 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sanidhyy/duolingo-clone) · [官网](https://lingo-clone.vercel.app) · 个人维护
+⭐ 745 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sanidhyy/duolingo-clone) · [官网](https://lingo-clone.vercel.app) · 个人维护
 
 **开发者用的语言学习平台克隆项目（Next.js 全栈模板）**
 

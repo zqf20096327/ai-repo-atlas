@@ -1,6 +1,6 @@
 # YeonwooSung/ai_book
 
-⭐ 35 · Jupyter Notebook · 推送 2026-04-08 · [GitHub](https://github.com/YeonwooSung/ai_book) · 个人维护
+⭐ 34 · Jupyter Notebook · 推送 2026-04-08 · [GitHub](https://github.com/YeonwooSung/ai_book) · 个人维护
 
 **面向大众的免费 AI 在线学习书籍**
 

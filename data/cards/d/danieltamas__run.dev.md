@@ -1,6 +1,6 @@
 # danieltamas/run.dev
 
-⭐ 11 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/danieltamas/run.dev) · [官网](https://getrun.dev) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/danieltamas/run.dev) · [官网](https://getrun.dev) · 个人维护
 
 **Rust 单二进制本地开发环境：TUI 管理服务+本地域名HTTPS+AI诊断**
 

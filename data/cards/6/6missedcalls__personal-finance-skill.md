@@ -1,6 +1,6 @@
 # 6missedcalls/personal-finance-skill
 
-⭐ 35 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/6missedcalls/personal-finance-skill) · [官网](https://agentskills.io) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/6missedcalls/personal-finance-skill) · [官网](https://agentskills.io) · 个人维护
 
 **面向 AI agent 的个人金融技能包：75 个工具覆盖银行/交易/税务**
 

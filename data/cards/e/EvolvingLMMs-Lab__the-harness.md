@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/the-harness
 
-⭐ 209 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
+⭐ 210 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
 
 **自主运行的开源 Agent（Ghost Bot）及其本地运行时（The Harness）**
 

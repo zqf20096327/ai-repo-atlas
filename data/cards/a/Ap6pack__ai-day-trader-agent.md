@@ -1,6 +1,6 @@
 # Ap6pack/ai-day-trader-agent
 
-⭐ 20 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Ap6pack/ai-day-trader-agent) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Ap6pack/ai-day-trader-agent) · 个人维护
 
 **构建于 Claude Code 的日内交易助手：分析行情与新闻并下单**
 

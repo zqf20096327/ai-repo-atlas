@@ -1,6 +1,6 @@
 # truvaagents/truva-g3
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/truvaagents/truva-g3) · [官网](https://truvag3.dev) · 组织维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/truvaagents/truva-g3) · [官网](https://truvag3.dev) · 组织维护
 
 **Go 微代理框架：agent/工具经共享注册表动态发现、去中心化协作**
 

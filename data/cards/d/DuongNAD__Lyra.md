@@ -1,6 +1,6 @@
 # DuongNAD/Lyra
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/DuongNAD/Lyra) · 个人维护 · 中文 README
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/DuongNAD/Lyra) · 个人维护 · 中文 README
 
 **Windows 本地优先桌面 AI 助手：语音、记忆与桌面自动化**
 

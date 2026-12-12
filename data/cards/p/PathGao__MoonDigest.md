@@ -1,6 +1,6 @@
 # PathGao/MoonDigest
 
-⭐ 335 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PathGao/MoonDigest) · [官网](https://chromewebstore.google.com/detail/bnjihpbocpimaipifanfkjjpfdbigggd) · 个人维护 · 中文 README
+⭐ 336 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PathGao/MoonDigest) · [官网](https://chromewebstore.google.com/detail/bnjihpbocpimaipifanfkjjpfdbigggd) · 个人维护 · 中文 README
 
 **帮 B站收藏夹用户用 AI 读完视频并整理收藏的 Chrome 扩展**
 

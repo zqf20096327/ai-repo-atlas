@@ -1,6 +1,6 @@
 # PerryLink/dsh-research-report
 
-⭐ 223 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-research-report) · [官网](https://www.npmjs.com/package/dsh-research-report) · 个人维护 · 中文 README
+⭐ 223 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-research-report) · [官网](https://www.npmjs.com/package/dsh-research-report) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户提供逐条可离线复核的封存研究报告**
 

@@ -1,6 +1,6 @@
 # joexk1/JoeBro
 
-⭐ 108 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/joexk1/JoeBro) · [官网](https://joebro.pages.dev) · 个人维护
+⭐ 110 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/joexk1/JoeBro) · [官网](https://joebro.pages.dev) · 个人维护
 
 **本地优先的 Mac 工作台：统一管理 Claude Code 等 agent 与自选模型**
 

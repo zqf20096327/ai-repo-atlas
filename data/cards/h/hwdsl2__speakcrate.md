@@ -1,6 +1,6 @@
 # hwdsl2/speakcrate
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 组织维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 组织维护 · 中文 README
 
 **自托管 TTS API：兼容 OpenAI 语音端点，本地生成语音**
 

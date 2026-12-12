@@ -1,6 +1,6 @@
 # tryvinci/vinci-clips
 
-⭐ 171 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/tryvinci/vinci-clips) · [官网](https://tryvinci.com/clips) · 个人维护
+⭐ 171 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tryvinci/vinci-clips) · [官网](https://tryvinci.com/clips) · 个人维护
 
 **自托管平台：把长视频自动切成带字幕的社交媒体竖屏短片**
 

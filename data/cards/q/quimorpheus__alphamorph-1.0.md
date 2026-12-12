@@ -1,6 +1,6 @@
 # quimorpheus/alphamorph-1.0
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
 
 **面向研究者的开源人工大脑实验库：电路脑+进化搜索+可复现研究**
 

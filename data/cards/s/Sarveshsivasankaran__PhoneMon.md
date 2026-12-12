@@ -1,6 +1,6 @@
 # Sarveshsivasankaran/PhoneMon
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Sarveshsivasankaran/PhoneMon) · [官网](https://sarveshsivasankaran.github.io/PhoneMon/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Sarveshsivasankaran/PhoneMon) · [官网](https://sarveshsivasankaran.github.io/PhoneMon/) · 个人维护
 
 **把旧安卓手机变成电脑桌面面板与触摸控制台**
 

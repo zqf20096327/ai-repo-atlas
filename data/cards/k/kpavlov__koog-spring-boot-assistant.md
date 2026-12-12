@@ -1,6 +1,6 @@
 # kpavlov/koog-spring-boot-assistant
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kpavlov/koog-spring-boot-assistant) · [官网](https://kpavlov.github.io/koog-spring-boot-assistant/) · 个人维护
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kpavlov/koog-spring-boot-assistant) · [官网](https://kpavlov.github.io/koog-spring-boot-assistant/) · 个人维护
 
 **Kotlin+Spring Boot 构建的 Koog 框架 AI 聊天助手示例**
 

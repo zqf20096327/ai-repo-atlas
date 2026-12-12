@@ -1,6 +1,6 @@
 # Control-C/PMSG
 
-⭐ 53 · C++ · 推送 2026-12-09 · [GitHub](https://github.com/Control-C/PMSG) · [官网](https://pmsg.online/) · 个人维护
+⭐ 54 · C++ · 推送 2026-12-09 · [GitHub](https://github.com/Control-C/PMSG) · [官网](https://pmsg.online/) · 个人维护
 
 **DIY 智能眼镜开源硬件项目：基于 XIAO 的镜腿 PCBA 与固件**
 

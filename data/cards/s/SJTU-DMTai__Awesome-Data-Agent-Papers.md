@@ -1,6 +1,6 @@
 # SJTU-DMTai/Awesome-Data-Agent-Papers
 
-⭐ 66 · Python · 推送 2026-07-31 · [GitHub](https://github.com/SJTU-DMTai/Awesome-Data-Agent-Papers) · 组织维护 · 中文 README
+⭐ 67 · Python · 推送 2026-07-31 · [GitHub](https://github.com/SJTU-DMTai/Awesome-Data-Agent-Papers) · 组织维护 · 中文 README
 
 **LLM 数据 agent 论文策展清单：306 篇，覆盖数据全生命周期**
 

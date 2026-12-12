@@ -1,6 +1,6 @@
 # MuhammadUsmanGM/code-stick
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/MuhammadUsmanGM/code-stick) · [官网](https://www.npmjs.com/package/code-stick) · 个人维护
+⭐ 66 · TypeScript · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/MuhammadUsmanGM/code-stick) · [官网](https://www.npmjs.com/package/code-stick) · 个人维护
 
 **装进 USB 的离线 AI 编程代理：即插即用零安装**
 

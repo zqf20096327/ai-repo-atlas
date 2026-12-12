@@ -1,6 +1,6 @@
 # avibe-bot/avibe
 
-⭐ 660 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/avibe-bot/avibe) · [官网](https://avibe.bot) · 组织维护 · 中文 README
+⭐ 660 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/avibe-bot/avibe) · [官网](https://avibe.bot) · 组织维护 · 中文 README
 
 **把个人电脑变成 AI 伙伴之家的本地优先 Agent OS**
 

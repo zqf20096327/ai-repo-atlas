@@ -1,6 +1,6 @@
 # YuvrajSingh-mist/NeatRL
 
-⭐ 242 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/YuvrajSingh-mist/NeatRL) · [官网](https://www.neatrl.com) · 个人维护
+⭐ 243 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/YuvrajSingh-mist/NeatRL) · [官网](https://www.neatrl.com) · 个人维护
 
 **研究者可用的单文件 PyTorch 深度强化学习算法库**
 

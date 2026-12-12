@@ -1,6 +1,6 @@
 # tidymodels/mlfeatures
 
-⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tidymodels/mlfeatures) · [官网](https://tidymodels.github.io/mlfeatures/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tidymodels/mlfeatures) · [官网](https://tidymodels.github.io/mlfeatures/) · 组织维护
 
 **声明式特征工程 pipeline 库：一次拟合，处处一致转换**
 

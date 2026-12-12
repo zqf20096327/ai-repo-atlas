@@ -1,6 +1,6 @@
 # getcellm/cellm
 
-⭐ 955 · C# · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/getcellm/cellm) · [官网](https://getcellm.com) · 组织维护
+⭐ 956 · C# · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/getcellm/cellm) · [官网](https://getcellm.com) · 组织维护
 
 **在 Excel 公式中调用 LLM 的加载项，批量处理多行数据**
 

@@ -1,6 +1,6 @@
 # SAOS-3624/dsh-video-storyboard
 
-⭐ 643 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SAOS-3624/dsh-video-storyboard) · [官网](https://github.com/SAOS-3624/dsh-video-storyboard) · 个人维护 · 中文 README
+⭐ 645 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SAOS-3624/dsh-video-storyboard) · [官网](https://github.com/SAOS-3624/dsh-video-storyboard) · 个人维护 · 中文 README
 
 **DSH 插件：把视频压成宫格分镜图与带时间码清单供模型阅读**
 

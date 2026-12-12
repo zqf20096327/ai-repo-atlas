@@ -1,6 +1,6 @@
 # adithya-s-k/AI-Engineering.academy
 
-⭐ 2,409 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/adithya-s-k/AI-Engineering.academy) · [官网](https://aiengineering.academy) · 组织维护
+⭐ 2,408 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/adithya-s-k/AI-Engineering.academy) · [官网](https://aiengineering.academy) · 组织维护
 
 **面向 AI 工程的学习路径课程库：从提示工程到 AI Agent**
 

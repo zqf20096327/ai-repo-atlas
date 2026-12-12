@@ -1,6 +1,6 @@
 # cyberlife-coder/VelesDB
 
-⭐ 106 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 个人维护
+⭐ 106 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 个人维护
 
 **本地优先的 AI agent 可解释记忆引擎数据库**
 

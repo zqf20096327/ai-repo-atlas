@@ -1,6 +1,6 @@
 # Rkcr7/Aura-AI
 
-⭐ 122 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Rkcr7/Aura-AI) · [官网](https://aura-ai-stealth.netlify.app/) · 个人维护
+⭐ 124 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Rkcr7/Aura-AI) · [官网](https://aura-ai-stealth.netlify.app/) · 个人维护
 
 **隐形屏幕悬浮 AI 助手：面试考试实时答题与截图解析**
 

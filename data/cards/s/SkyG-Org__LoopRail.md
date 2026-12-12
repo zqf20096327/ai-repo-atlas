@@ -1,6 +1,6 @@
 # SkyG-Org/LoopRail
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
 
 **面向 agent 的受控工作流运行器：强制检查门与断点续跑**
 

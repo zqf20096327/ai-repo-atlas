@@ -1,6 +1,6 @@
 # Azornes/Comfyui-Model-Resolver
 
-⭐ 56 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Azornes/Comfyui-Model-Resolver) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azornes/Comfyui-Model-Resolver) · 个人维护
 
 **ComfyUI 扩展：自动定位工作流缺失模型并下载更新路径**
 

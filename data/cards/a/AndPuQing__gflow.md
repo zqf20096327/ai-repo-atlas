@@ -1,6 +1,6 @@
 # AndPuQing/gflow
 
-⭐ 110 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndPuQing/gflow) · [官网](https://runqd.com) · 个人维护 · 中文 README
+⭐ 110 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AndPuQing/gflow) · [官网](https://runqd.com) · 个人维护 · 中文 README
 
 **单机 GPU 作业调度器：给共享工作站带来类 Slurm 工作流**
 

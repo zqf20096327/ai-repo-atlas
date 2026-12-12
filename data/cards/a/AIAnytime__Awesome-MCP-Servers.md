@@ -1,6 +1,6 @@
 # AIAnytime/Awesome-MCP-Servers
 
-⭐ 97 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
+⭐ 97 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
 
 **面向 MCP 使用者的服务器目录：每晚实测可用性并附 Python 示例**
 

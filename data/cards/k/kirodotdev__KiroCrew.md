@@ -1,10 +1,10 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,308 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,324 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
-**开发者的持久化 AI 工作区：跨会话记忆、无人值守持续运行**
+**跨会话持续运行、自我改进的开发工作 Agent 工作区**
 
-本地或远程自托管的开发工作区，核心是 Gateway 架构：会话、记忆、调度、审批与应用状态存于 Gateway 主机，桌面端、Web 仪表盘、CLI 与 Slack/Discord 等入口共用同一运行时。任务以检查点方式长期执行，失败重试后可恢复；纠错与失败转化为持久 lessons，重复模式合成为可复用技能。默认 agent 通过 ACP 运行时接 `kiro-cli`，需单独安装登录。提供桌面安装包、一行安装脚本、Docker 镜像与源码构建四种方式，内置工具审批、OS 沙箱与审计等安全层。
+一个可本地或远程运行在自有硬件上的开源开发工作区，以 Gateway 架构承载 Agent 会话、记忆、调度与审批状态。会话、记忆与任务检查点在 Gateway 重启后保留，纠正与失败记录转化为可编辑的经验教训，重复模式合成为可复用技能。多步任务可无人值守执行并按检查点恢复，支持定时任务、子代理并行委派，桌面应用、Web 仪表盘、CLI 与 Slack/Discord 等界面接入同一 Gateway。默认代理运行在 kiro-cli 上，需单独安装登录；Apache 2.0 许可，默认发送匿名心跳遥测，可通过设置或命令行关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 会话、记忆、调度与检查点跨 Gateway 重启持久保留
-- 纠错/失败转为 lessons，重复模式合成可编辑技能
-- 定时任务与 webhook 事件可无人值守运行，无需模型调用也可执行确定性脚本
-- 多入口共享同一 Gateway：桌面/Web/CLI/Slack/Discord
+- 持久化会话与记忆，跨 Gateway 重启保留
+- 纠正/失败转化为 lessons，重复模式合成为可编辑技能
+- 多步任务无人值守执行，支持检查点恢复与定时任务
+- Gateway 分离运行与交互界面，MCP 工具与子代理委派
 
 ## 适用场景
 
-- 让迁移实现等长任务在检查点守护下无人值守跑完
-- 工作日定时总结待评审事项并推送到消息渠道
-- 并行派发多个隔离 subagent 研究方案再汇总
+- 长周期开发任务无人值守运行并在中断后继续
+- 把重复性工作沉淀为团队可复用的技能
+- 通过 Slack/Discord 继续同一工作流的会话
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Kiro Crew is an open source development workspace that runs locally or remotely on
-> L177:     A["Agent sessions<br/>ACP runtime · selected harness · MCP tools · models"]
+> L173: ```mermaid
 > L181: The Gateway separates where the agent runs from where you work. Each
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `91c123745be3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7e2251bdc1d5` · [字段定义](../../DATASET.md)*

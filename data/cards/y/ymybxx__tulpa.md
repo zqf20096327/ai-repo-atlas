@@ -1,6 +1,6 @@
 # ymybxx/tulpa
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
+⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
 
 **桌面 AI 陪伴应用：看屏、听声、长期记忆、Live2D 形象**
 

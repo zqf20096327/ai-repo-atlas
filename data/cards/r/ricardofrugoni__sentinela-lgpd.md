@@ -1,6 +1,6 @@
 # ricardofrugoni/sentinela-lgpd
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ricardofrugoni/sentinela-lgpd) · 个人维护
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ricardofrugoni/sentinela-lgpd) · 个人维护
 
 **企业向 LLM 发送文本前匿名化巴西个人数据并回填**
 

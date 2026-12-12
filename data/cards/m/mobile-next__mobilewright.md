@@ -1,6 +1,6 @@
 # mobile-next/mobilewright
 
-⭐ 538 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mobile-next/mobilewright) · [官网](https://mobilewright.dev) · 组织维护
+⭐ 541 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mobile-next/mobilewright) · [官网](https://mobilewright.dev) · 组织维护
 
 **移动端自动化测试框架：统一 API 驱动 iOS/Android 真机与模拟器**
 

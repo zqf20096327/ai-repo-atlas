@@ -1,6 +1,6 @@
 # bghira/SimpleTuner
 
-⭐ 2,967 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/bghira/SimpleTuner) · 个人维护
+⭐ 2,966 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/bghira/SimpleTuner) · 个人维护
 
 **面向图像/视频/音频扩散模型的通用微调训练套件**
 

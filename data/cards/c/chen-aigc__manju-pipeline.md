@@ -1,6 +1,6 @@
 # chen-aigc/manju-pipeline
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
 
 **给内容团队用的 AI 漫剧自动化生产管线**
 

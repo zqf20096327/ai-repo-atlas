@@ -1,6 +1,6 @@
 # Kentucky-ai/opentakeoff
 
-⭐ 1,112 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
+⭐ 1,127 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
 
 **给建筑投标人的本地算量估价工具，AI 可选读图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

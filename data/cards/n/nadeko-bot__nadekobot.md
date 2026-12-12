@@ -1,6 +1,6 @@
 # nadeko-bot/nadekobot
 
-⭐ 82 · C# · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/nadeko-bot/nadekobot) · [官网](https://nadeko.bot) · 组织维护
+⭐ 83 · C# · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/nadeko-bot/nadekobot) · [官网](https://nadeko.bot) · 组织维护
 
 **多功能自托管 Discord 机器人：管理、等级、经济、游戏、音乐**
 

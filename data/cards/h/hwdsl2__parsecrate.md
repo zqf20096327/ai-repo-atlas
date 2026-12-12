@@ -1,6 +1,6 @@
 # hwdsl2/parsecrate
 
-⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/hwdsl2/parsecrate) · [官网](https://parsecrate.com) · 个人维护 · 中文 README
+⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/parsecrate) · [官网](https://parsecrate.com) · 个人维护 · 中文 README
 
 **自托管文档处理 API：将 PDF/Office/HTML 等转为 Markdown/JSON**
 

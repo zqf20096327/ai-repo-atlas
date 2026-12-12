@@ -1,6 +1,6 @@
 # shihabcodes/Cogniflow_AI
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shihabcodes/Cogniflow_AI) · [官网](https://cogniflow-ai-eight.vercel.app) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shihabcodes/Cogniflow_AI) · [官网](https://cogniflow-ai-eight.vercel.app) · 个人维护
 
 **浏览器内 RAG 应用：对视频/播客/PDF 提问并给出带引用的回答**
 

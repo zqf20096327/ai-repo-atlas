@@ -1,6 +1,6 @@
 # cloud-apim/otoroshi-llm-extension
 
-⭐ 19 · Scala · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/cloud-apim/otoroshi-llm-extension) · [官网](https://cloud-apim.github.io/otoroshi-llm-extension/) · 组织维护
+⭐ 19 · Scala · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/cloud-apim/otoroshi-llm-extension) · [官网](https://cloud-apim.github.io/otoroshi-llm-extension/) · 组织维护
 
 **Otoroshi 的 LLM 网关扩展：统一/兼容 OpenAI 的 API 管理多模型**
 

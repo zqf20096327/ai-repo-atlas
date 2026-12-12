@@ -1,6 +1,6 @@
 # simplyzee/leash
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/simplyzee/leash) · [官网](https://leash.simplyzee.dev) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/simplyzee/leash) · [官网](https://leash.simplyzee.dev) · 个人维护
 
 **K8s 中 AI agent 工作负载的护栏 operator：出网白名单、预算与审批**
 

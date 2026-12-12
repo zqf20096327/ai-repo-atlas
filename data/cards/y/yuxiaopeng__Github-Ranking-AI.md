@@ -1,6 +1,6 @@
 # yuxiaopeng/Github-Ranking-AI
 
-⭐ 629 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/yuxiaopeng/Github-Ranking-AI) · [官网](https://yuxiaopeng.com/Github-Ranking-AI/) · 个人维护 · 中文 README
+⭐ 630 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/yuxiaopeng/Github-Ranking-AI) · [官网](https://yuxiaopeng.com/Github-Ranking-AI/) · 个人维护 · 中文 README
 
 **面向关注 AI 生态的用户：按 star 数排名的 GitHub AI 仓库榜单，每日自动更新**
 

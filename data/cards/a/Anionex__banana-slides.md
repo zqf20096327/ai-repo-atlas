@@ -1,6 +1,6 @@
 # Anionex/banana-slides
 
-⭐ 16,198 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Anionex/banana-slides) · [官网](https://bananaslides.online) · 个人维护 · 中文 README
+⭐ 16,209 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Anionex/banana-slides) · [官网](https://bananaslides.online) · 个人维护 · 中文 README
 
 **基于图像生成模型的原生 AI PPT 应用，几分钟生成幻灯片**
 

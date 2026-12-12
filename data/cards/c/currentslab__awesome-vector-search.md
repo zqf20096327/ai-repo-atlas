@@ -1,6 +1,6 @@
 # currentslab/awesome-vector-search
 
-⭐ 1,596 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/currentslab/awesome-vector-search) · 个人维护
+⭐ 1,597 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/currentslab/awesome-vector-search) · 个人维护
 
 **向量检索引擎/库/云服务与研究论文的策展清单**
 

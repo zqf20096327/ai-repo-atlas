@@ -1,6 +1,6 @@
 # Chamanrajragu/purffle-vision
 
-⭐ 14 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Chamanrajragu/purffle-vision) · [官网](https://purffle.com/purffle-vision/) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Chamanrajragu/purffle-vision) · [官网](https://purffle.com/purffle-vision/) · 个人维护
 
 **从任意主题自动生成 YouTube 视频的 Flask 平台**
 

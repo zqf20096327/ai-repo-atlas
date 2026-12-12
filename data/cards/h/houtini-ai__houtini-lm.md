@@ -1,6 +1,6 @@
 # houtini-ai/houtini-lm
 
-⭐ 125 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/houtini-ai/houtini-lm) · [官网](https://houtini.com/how-to-cut-your-claude-code-bill-with-houtini-lm/) · 个人维护
+⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/houtini-ai/houtini-lm) · [官网](https://houtini.com/how-to-cut-your-claude-code-bill-with-houtini-lm/) · 个人维护
 
 **MCP 服务器：把 Claude Code 的有界任务分流给本地或云端 LLM**
 

@@ -1,6 +1,6 @@
 # willmakes1/Pandora-Station
 
-⭐ 3 · Python · 0BSD · 推送 2026-12-10 · [GitHub](https://github.com/willmakes1/Pandora-Station) · [官网](https://github.com/willmakes1/Pandora-Station/wiki) · 个人维护
+⭐ 3 · Python · 0BSD · 推送 2026-12-11 · [GitHub](https://github.com/willmakes1/Pandora-Station) · [官网](https://github.com/willmakes1/Pandora-Station/wiki) · 个人维护
 
 **本地 AI Agent 工作台：对话、记忆、工具与沙箱一体**
 

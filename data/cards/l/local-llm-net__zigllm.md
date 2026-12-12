@@ -1,6 +1,6 @@
 # local-llm-net/zigllm
 
-⭐ 13 · Zig · MIT · 推送 2026-12-10 · [GitHub](https://github.com/local-llm-net/zigllm) · [官网](https://zigllm.local-llm.net) · 组织维护
+⭐ 13 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/local-llm-net/zigllm) · [官网](https://zigllm.local-llm.net) · 组织维护
 
 **用 Zig 从零构建 LLM 的教学实现，学习 transformer 原理**
 

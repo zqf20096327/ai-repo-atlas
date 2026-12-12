@@ -1,6 +1,6 @@
 # ReliableAgent-Tools/shadow-ai
 
-⭐ 6 · 推送 2026-12-09 · [GitHub](https://github.com/ReliableAgent-Tools/shadow-ai) · 组织维护
+⭐ 6 · 推送 2026-12-12 · [GitHub](https://github.com/ReliableAgent-Tools/shadow-ai) · 组织维护
 
 **影子 AI agent 发现与清点工具的开源策展清单**
 

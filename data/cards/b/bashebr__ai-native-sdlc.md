@@ -1,6 +1,6 @@
 # bashebr/ai-native-sdlc
 
-⭐ 100 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/bashebr/ai-native-sdlc) · 个人维护
+⭐ 99 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/bashebr/ai-native-sdlc) · 个人维护
 
 **给编码代理团队用的 AI 原生 SDLC 工作流技能/插件**
 

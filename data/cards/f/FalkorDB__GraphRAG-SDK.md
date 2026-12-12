@@ -1,6 +1,6 @@
 # FalkorDB/GraphRAG-SDK
 
-⭐ 1,046 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/FalkorDB/GraphRAG-SDK) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 1,047 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/FalkorDB/GraphRAG-SDK) · [官网](https://www.falkordb.com/) · 组织维护
 
 **基于 FalkorDB 的 GraphRAG SDK：开发者构建知识图谱 RAG 应用**
 

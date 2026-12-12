@@ -1,6 +1,6 @@
 # 441777523/gemini-local-master-hub
 
-⭐ 109 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
+⭐ 115 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
 
 **把 Gemini 网页/桌面端接入本机 48 个工具与多智能体派活的 MCP hub**
 

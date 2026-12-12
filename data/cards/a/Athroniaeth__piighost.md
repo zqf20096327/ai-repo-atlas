@@ -1,6 +1,6 @@
 # Athroniaeth/piighost
 
-⭐ 23 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Athroniaeth/piighost) · [官网](https://piighost.dev) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Athroniaeth/piighost) · [官网](https://piighost.dev) · 个人维护
 
 **LLM 应用的可逆 PII 脱敏库：占位符替换并在回复与工具调用中还原**
 

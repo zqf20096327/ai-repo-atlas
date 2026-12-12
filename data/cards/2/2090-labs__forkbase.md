@@ -1,6 +1,6 @@
 # 2090-labs/forkbase
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/2090-labs/forkbase) · [官网](https://forkbase.tech) · 组织维护
+⭐ 15 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/2090-labs/forkbase) · [官网](https://forkbase.tech) · 组织维护
 
 **面向 AI Agent 的后端平台：数据 fork、策略合并、逐行撤销**
 

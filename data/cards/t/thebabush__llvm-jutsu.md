@@ -1,6 +1,6 @@
 # thebabush/llvm-jutsu
 
-⭐ 254 · C++ · MIT · 推送 2025-12-22 · [GitHub](https://github.com/thebabush/llvm-jutsu) · 个人维护
+⭐ 253 · C++ · MIT · 推送 2025-12-22 · [GitHub](https://github.com/thebabush/llvm-jutsu) · 个人维护
 
 **LLVM 混淆 pass：把整数常量编码成手势图阻碍 LLM 逆向**
 

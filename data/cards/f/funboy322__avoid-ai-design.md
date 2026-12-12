@@ -1,6 +1,6 @@
 # funboy322/avoid-ai-design
 
-⭐ 188 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/funboy322/avoid-ai-design) · 个人维护
+⭐ 190 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/funboy322/avoid-ai-design) · 个人维护
 
 **给 AI 生成的前端代码做审计并重写、去除 AI 模板化设计痕迹的 Claude Code 技能**
 

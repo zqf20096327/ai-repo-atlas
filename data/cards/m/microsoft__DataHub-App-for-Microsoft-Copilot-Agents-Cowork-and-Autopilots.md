@@ -1,6 +1,6 @@
 # microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots) · 组织维护
 
 **分析组织内 Microsoft 365 Copilot 与 agent 使用量及价值估算的报表应用**
 

@@ -1,6 +1,6 @@
 # moeru-ai/xsai
 
-⭐ 670 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/moeru-ai/xsai) · [官网](https://xsai.js.org) · 组织维护
+⭐ 671 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/moeru-ai/xsai) · [官网](https://xsai.js.org) · 组织维护
 
 **给开发者的超小型 TypeScript AI SDK，按协议适配多家模型服务**
 

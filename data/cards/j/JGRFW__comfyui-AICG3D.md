@@ -1,10 +1,10 @@
 # JGRFW/comfyui-AICG3D
 
-⭐ 807 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D) · [官网](https://github.com/JGRFW/comfyui-AICG3D) · 个人维护 · 中文 README
+⭐ 812 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D) · [官网](https://github.com/JGRFW/comfyui-AICG3D) · 个人维护 · 中文 README
 
-**给 AI 视频创作者的 ComfyUI 插件：MiniMax H3 本地无限长视频工作流**
+**ComfyUI 本地短剧/长视频生成插件包，集成 MiniMax H3 工作流**
 
-ComfyUI 自定义节点插件包，围绕 MiniMax H3 模型组织视频生成流程：剧本自动分段（PromptSplit）、无限分段长视频、二采放大与 SeedVR2/RTX VSR/VOSR2 修复链、角色音色库（内置 Spark-TTS 推理源码，权重需单独下载）、素材资源库引用等。采用 AICG3D_H3_ 唯一命名空间避免与同名 H3 插件冲突。核心包零强制依赖，TTS/提示词优化/FFmpeg 合成为可选依赖；面向专业 AI 视频创作者。
+面向 AI 视频创作者的 ComfyUI 自定义节点包，将 MiniMax H3 视频生成、剧本分段解析、二采放大与无限分段拼接整合为一体。功能覆盖五种 H3 任务模式、六角色音色库（基于内置 Spark-TTS 推理源码）、SeedVR2/RTX VSR/VOSR2 修复引擎、资源库素材引用与工作流模板。节点采用 AICG3D_H3_ 前缀的强制唯一命名空间以避免与其他 MiniMax 分支插件冲突。Python 要求 3.10 以上，FFmpeg 与音色相关依赖为可选安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ComfyUI 自定义节点插件包，围绕 MiniMax H3 模型组织视频生成流
 
 ## 能力要点
 
-- 13 号无限分段长视频工作流：FL2VA+REF2VA 混合路线、接缝曝光锁定、最终合成
-- 六角色音色库：描述音色与 5～15 秒参考音频克隆，跨段音色锁定
-- DMAD 四步加速（LoRA 强度 1.0、步数 4）与外部采样器/Sigmas 接口
-- AICG3D_H3_ 强制唯一命名空间，避免同名插件节点覆盖
+- 13 号无限分段工作流支持本地连续分段、尾帧续写与最终合成
+- 内置 Spark-TTS 推理源码与六角色音色库，支持描述音色与参考音频克隆
+- 二采链支持 SeedVR2、RTX VSR、VOSR2 三种修复引擎逐级接续
+- 节点使用 AICG3D_H3_ 强制唯一命名空间，避免同名冲突
 
 ## 适用场景
 
-- 本地生成无限时长的分段短剧视频
-- 制作多角色对白并克隆固定音色的数字人视频
-- 对成片进行二采放大与逐级修复
+- 在 ComfyUI 中本地生成分段连续的短剧长视频
+- 为多角色短剧生成并克隆固定音色的对白
+- 将长剧本自动分段并映射到视频时间轴生成
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ ComfyUI 自定义节点插件包，围绕 MiniMax H3 模型组织视频生成流
 
 ## 证据(README 行号)
 
-> L7:  ComfyUI · MiniMax H3 · 本地无限长视频生成工作流
 > L11: 短剧工作台（comfyui-AICG3D）是一个专为专业 AI 视频创作者打造的深度整合插件包。它将 MiniMax H3 的核心生成能力、智能分段解析与高阶渲染策略集成于一体，旨在为用户提供一个**节点命名空间隔离、可维护、可预
-> L296: 推荐直接在 **ComfyUI Manager / Comfy Registry** 搜索 `AICG3D`、`短剧工作台` 或 `MiniMax H3` 安装。核心包保持零强制依赖；角色音色、试听、提示词远程优化和 FFmpe
+> L289: 针对 ComfyUI 生态中常见的节点同名冲突（Node Collision）问题，本插件采用了 **Forced Unique Namespace (强制唯一命名空间)** 架构。
+> L303: 1. **快速安装**：将 `comfyui-AICG3D` 文件夹复制到 ComfyUI 的 `custom_nodes/` 目录下。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b5f6925e9f61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `180490e2e8aa` · [字段定义](../../DATASET.md)*

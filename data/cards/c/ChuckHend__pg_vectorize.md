@@ -1,6 +1,6 @@
 # ChuckHend/pg_vectorize
 
-⭐ 836 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/ChuckHend/pg_vectorize) · [官网](https://chuckhend.github.io/pg_vectorize/) · 个人维护
+⭐ 837 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/ChuckHend/pg_vectorize) · [官网](https://chuckhend.github.io/pg_vectorize/) · 个人维护
 
 **在 Postgres 上自动做向量/全文/混合搜索的扩展与 HTTP 服务**
 

@@ -1,6 +1,6 @@
 # sunyilgdx/LLM-KnowledgeAccessControl-Survey
 
-⭐ 6 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sunyilgdx/LLM-KnowledgeAccessControl-Survey) · [官网](https://arxiv.org/abs/2612.15133) · 组织维护 · 中文 README
+⭐ 7 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sunyilgdx/LLM-KnowledgeAccessControl-Survey) · [官网](https://arxiv.org/abs/2612.15133) · 组织维护 · 中文 README
 
 **LLM 知识访问控制综述论文官方页：分类法+评估基线**
 

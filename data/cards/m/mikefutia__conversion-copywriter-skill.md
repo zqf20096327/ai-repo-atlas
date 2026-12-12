@@ -1,6 +1,6 @@
 # mikefutia/conversion-copywriter-skill
 
-⭐ 12 · HTML · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/mikefutia/conversion-copywriter-skill) · 个人维护
+⭐ 13 · HTML · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/mikefutia/conversion-copywriter-skill) · 个人维护
 
 **Claude Code 写作技能：按三规则生成转化文案（落地页/邮件/FB广告）**
 

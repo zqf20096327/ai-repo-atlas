@@ -1,6 +1,6 @@
 # izhaorui/Zr.Admin.NET
 
-⭐ 1,665 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/izhaorui/Zr.Admin.NET) · [官网](http://www.izhaorui.cn) · 个人维护 · 中文 README
+⭐ 1,666 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/izhaorui/Zr.Admin.NET) · [官网](http://www.izhaorui.cn) · 个人维护 · 中文 README
 
 **基于 .NET + Vue3 的企业级 RBAC 后台管理框架，内置 AI 助手**
 

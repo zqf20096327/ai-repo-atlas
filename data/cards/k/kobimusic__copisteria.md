@@ -1,6 +1,6 @@
 # kobimusic/copisteria
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kobimusic/copisteria) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kobimusic/copisteria) · 个人维护
 
 **光学乐谱识别读取器：扫描乐谱页面转 MusicXML**
 

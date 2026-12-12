@@ -1,6 +1,6 @@
 # hometrix/SplashMonitor
 
-⭐ 35 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hometrix/SplashMonitor) · 个人维护
+⭐ 36 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hometrix/SplashMonitor) · 个人维护
 
 **监控 Inco AI Splash 本地推理引擎的 macOS 原生桌面应用**
 

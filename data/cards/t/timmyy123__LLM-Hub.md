@@ -1,6 +1,6 @@
 # timmyy123/LLM-Hub
 
-⭐ 688 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
+⭐ 689 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
 
 **手机与桌面上本地运行 LLM 聊天、图像/视频/音乐生成的应用**
 

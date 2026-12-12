@@ -1,6 +1,6 @@
 # Return7-T/yt-decision-scout
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Return7-T/yt-decision-scout) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Return7-T/yt-decision-scout) · 个人维护 · 中文 README
 
 **给 YouTube 封面叠加 Gemini AI 评分的 Chrome 插件**
 

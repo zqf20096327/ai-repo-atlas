@@ -1,6 +1,6 @@
 # georgedouzas/imbalanced-learn-extra
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/georgedouzas/imbalanced-learn-extra) · [官网](https://georgedouzas.github.io/imbalanced-learn-extra/) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/georgedouzas/imbalanced-learn-extra) · [官网](https://georgedouzas.github.io/imbalanced-learn-extra/) · 个人维护
 
 **为 imbalanced-learn 扩展新颖过采样算法的 Python 库**
 

@@ -1,6 +1,6 @@
 # dextermiguel/brood
 
-⭐ 13 · Elixir · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
+⭐ 13 · Elixir · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
 **Elixir/OTP 守护进程上运行的多 agent 编码集群调度框架**
 

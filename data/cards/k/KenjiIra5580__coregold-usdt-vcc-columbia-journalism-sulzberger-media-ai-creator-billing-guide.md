@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide
 
-⭐ 45 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 67 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向内容创作者的 CoreGold 虚拟卡注册与绑卡操作指南**
 

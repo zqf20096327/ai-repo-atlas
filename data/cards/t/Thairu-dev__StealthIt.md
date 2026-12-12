@@ -1,6 +1,6 @@
 # Thairu-dev/StealthIt
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Thairu-dev/StealthIt) · [官网](https://stealthit-web.vercel.app/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Thairu-dev/StealthIt) · [官网](https://stealthit-web.vercel.app/) · 个人维护
 
 **悬浮式隐形 AI 桌面助手：实时会议转录与屏幕分析，屏幕共享中不可见**
 

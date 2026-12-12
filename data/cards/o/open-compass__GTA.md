@@ -1,6 +1,6 @@
 # open-compass/GTA
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
+⭐ 154 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
 
 **通用工具 Agent 的基准数据集与评测套件（GTA/GTA-2）**
 

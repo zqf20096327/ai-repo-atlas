@@ -1,10 +1,10 @@
 # lokicorvus/crosspet
 
-⭐ 745 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
+⭐ 757 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
 
-**跨 AI 桌宠：跟随你使用的 AI 客户端换形象与做动作**
+**跨 AI 桌宠：跟随你用的 AI 换形象、跟其工作状态做动作**
 
-一款桌面吉祥物程序，运行于 macOS 13+、Windows 10+ 与实验性 Linux，支持 Claude、GPT、DeepSeek、Gemini、GLM 等 15 类 AI 客户端：通过钩子、插件或增强版 mod 监听 Claude Code、Codex、Antigravity 等工具的工作事件，按当前模型切换角色立绘与动作（思考、读文件、跑命令、出错等），并显示各家额度/余额。带多桌宠、好感度、皮肤、久坐提醒等互动功能。接入通过 python3 脚本写入各客户端的钩子配置，只添加自身条目并先备份。
+一款浮在桌面角落的桌宠应用，覆盖 macOS（13+）、Windows（10+）与实验性 Linux 支持。接入 Claude Code、Codex、DeepSeek Harness、Antigravity 等十余个 AI 编程工具后，按当前使用的 AI/模型切换对应角色形象，并根据 AI 的工作状态（读文件、跑命令、出错、等你回答）播放动作；名牌下显示各家额度或余额。通过钩子/插件机制接入，安装后另提供久坐提醒、贴边、多桌宠、皮肤换装等互动功能。非官方同人项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 监听 AI 客户端工作状态，按当前模型切换角色与动作
-- 显示 Claude/GPT/DeepSeek/Gemini 等额度与余额
-- 通过钩子/插件接入 Claude Code、Codex、Antigravity、Cursor 等 15 类客户端
-- 多桌宠同显、好感度系统与多套皮肤
+- 按当前使用的 AI/模型自动切换角色形象（8+ 个角色）
+- 通过钩子/插件读取 AI 工作状态并播放对应动作与动画
+- 名牌下显示各家额度/余额（Claude、Codex、DeepSeek、Gemini）
+- 提供 curl 一键脚本、安装包、源码三种安装方式
 
 ## 适用场景
 
-- 写代码时让桌宠跟随 Claude Code/Codex 的状态演出
-- 在桌面上集中查看各家 AI 的额度与余额
-- 同时开多个 AI 客户端时各角色一起陪伴
+- 写代码时让桌宠跟着 Claude Code/Codex 的干活状态演动作
+- 同时开多个 AI 工具时让每家各出一只角色
+- 在桌面上直接查看各家 AI 的额度与余额
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `db7708008223` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a28b0301355f` · [字段定义](../../DATASET.md)*

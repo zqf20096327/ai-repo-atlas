@@ -1,6 +1,6 @@
 # tsquare-js/tsquare
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/tsquare-js/tsquare) · [官网](https://tsquare.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/tsquare-js/tsquare) · [官网](https://tsquare.dev) · 个人维护
 
 **供 LLM 撰写线框图的纯文本 DSL，渲染为 SVG/PNG**
 

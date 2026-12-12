@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceLivenessDetection-Android
 
-⭐ 47 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-Android) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
+⭐ 48 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-Android) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
 
 **面向 Android 开发者的设备端人脸活体检测与防伪 SDK**
 

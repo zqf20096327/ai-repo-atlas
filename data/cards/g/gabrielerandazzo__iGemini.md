@@ -1,6 +1,6 @@
 # gabrielerandazzo/iGemini
 
-⭐ 68 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/gabrielerandazzo/iGemini) · 个人维护
+⭐ 69 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/gabrielerandazzo/iGemini) · 个人维护
 
 **在 Apple 生态调用 Google Gemini 的快捷指令（Shortcuts）**
 

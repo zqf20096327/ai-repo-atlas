@@ -1,6 +1,6 @@
 # dengsgo/echofs
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
 
 **单二进制 Rust HTTP 文件服务器：目录秒变带 Web UI 的站点**
 

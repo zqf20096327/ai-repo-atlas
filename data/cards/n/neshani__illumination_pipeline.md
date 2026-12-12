@@ -1,6 +1,6 @@
 # neshani/illumination_pipeline
 
-⭐ 12 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/neshani/illumination_pipeline) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/neshani/illumination_pipeline) · 个人维护
 
 **把 EPUB 电子书自动转为配图插画的本地 AI 命令行流水线**
 

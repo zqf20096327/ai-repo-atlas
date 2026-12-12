@@ -1,6 +1,6 @@
 # jannatul-fredaues/AquaVision-AI
 
-⭐ 19 · Python · 推送 2026-06-18 · [GitHub](https://github.com/jannatul-fredaues/AquaVision-AI) · [官网](https://aquavision-ai-one.vercel.app/) · 个人维护
+⭐ 19 · Python · 推送 2026-12-12 · [GitHub](https://github.com/jannatul-fredaues/AquaVision-AI) · [官网](https://aquavision-ai-one.vercel.app/) · 个人维护
 
 **水族馆鱼类图像识别系统：上传图片自动鉴定鱼种**
 

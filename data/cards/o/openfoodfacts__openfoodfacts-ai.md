@@ -1,6 +1,6 @@
 # openfoodfacts/openfoodfacts-ai
 
-⭐ 279 · Python · 推送 2026-12-06 · [GitHub](https://github.com/openfoodfacts/openfoodfacts-ai) · 组织维护
+⭐ 278 · Python · 推送 2026-12-06 · [GitHub](https://github.com/openfoodfacts/openfoodfacts-ai) · 组织维护
 
 **Open Food Facts 的 AI 实验追踪仓库：记录模型训练与项目清单**
 

@@ -1,6 +1,6 @@
 # openai/textgrain
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openai/textgrain) · 个人维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openai/textgrain) · 个人维护
 
 **语言模型文本水印的熵校准算法参考实现**
 

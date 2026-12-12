@@ -1,10 +1,10 @@
 # tickernelz/opencode-mem
 
-⭐ 1,931 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
+⭐ 1,936 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
 
-**为 OpenCode 编码 agent 提供跨会话持久记忆的插件**
+**为 OpenCode 编码 agent 提供本地向量库持久记忆的插件**
 
-以 OpenCode 插件形式安装（npm 包或本地源码检出），用内嵌 Turso/libSQL 向量数据库存储项目记忆。会话空闲时通过后台 AI 请求自动抽取记忆，检索后注入模型上下文，并跨项目学习用户偏好画像。支持 12+ 本地 CPU 嵌入模型或任意 OpenAI 兼容嵌入 API，配备 Web UI、凭据脱敏、Markdown 导出与导入。自动捕获要求能返回结构化/工具调用的 provider；musl Linux 与 Intel Mac 无本地数据库绑定。
+OpenCode 插件，通过内嵌 Turso/libSQL 向量数据库为 AI 编码 agent 提供跨会话的持久记忆。会话空闲时由后台 AI 请求自动提取记忆，并在后续请求中将相关记忆与用户画像注入模型上下文；支持去重、可恢复回收站与 consolidation。多 provider 支持（OpenCode 配置或 OpenAI/Anthropic/MiniMax API），嵌入模型 12+ 种本地 CPU 模型或 OpenAI 兼容 API。捕获前对凭据脱敏，支持加密与 Markdown 导出。仅支持特定平台（glibc Linux/Apple Silicon/x64 Windows），不支持 musl 与 Intel Mac。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内嵌 Turso/libSQL 向量库，无需独立向量数据库服务
-- 会话空闲后台 AI 请求自动抽取记忆并注入模型上下文
-- 捕获前凭据脱敏（API key、PEM 私钥、<private> 标签）
-- 12+ 本地 CPU 嵌入模型或 OpenAI 兼容嵌入 API，无需 GPU
+- 内嵌 Turso/libSQL 向量搜索，无需独立向量数据库
+- 会话空闲后台 AI 自动捕获记忆并注入上下文
+- 12+ 本地 CPU 嵌入模型，无需 GPU
+- 凭据脱敏、<private> 标签与可选静态加密
 
 ## 适用场景
 
-- 让 OpenCode 编码 agent 记住项目技术决策并在下次会话复用
-- 跨项目沉淀个人编码偏好与工作流画像
-- 在本地离线保存记忆并防止凭据写入记忆库
+- 让编码 agent 在多次会话间保留项目上下文
+- 跨项目学习用户偏好与工作流模式
+- 在隐私敏感环境下本地存储 agent 记忆
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14: A persistent memory system for AI coding agents that enables long-term context retention across sessions using loca
-> L19: - **Intelligent prompt-based memory extraction (auto-capture):** when a session goes idle, a background AI request 
 > L23: - **Multi-provider AI support:** any provider configured in OpenCode (`opencodeProvider` / `opencodeModel`), or a m
+> L62: This plugin uses embedded Turso (`@tursodatabase/database`) with `F32_BLOB` vectors and exact cosine search via `ve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `614e3b09c9e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1387921872f1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # iflytek/skillhub
 
-⭐ 5,569 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/iflytek/skillhub) · [官网](https://skill.xfyun.cn) · 组织维护 · 中文 README
+⭐ 5,560 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/iflytek/skillhub) · [官网](https://skill.xfyun.cn) · 组织维护 · 中文 README
 
-**企业自托管的 agent 技能注册中心：发布、发现与治理技能包**
+**企业自托管 agent 技能注册表：发布、检索、治理技能包**
 
-自托管平台，为团队提供私有、受治理的 agent 技能共享环境：上传带语义化版本与标签的技能包，推送至命名空间，其他成员通过全文搜索发现或经 CLI 安装。治理机制包括命名空间级 RBAC（Owner/Admin/Member）、平台管理员对全局范围的晋升门控、审计日志记录治理操作。支持防火墙后的本地部署，存储可插拔（本地文件系统/S3/MinIO），提供 REST API 与兼容 ClawHub 风格客户端的协议层。
+SkillHub 是一个可自托管的 agent 技能包注册表平台，团队可发布带语义化版本与标签的技能包，成员通过全文检索发现并通过 CLI 安装。治理机制包括命名空间（Owner/Admin/Member 角色）、RBAC 可见性规则、团队与全局两级审核，治理操作写入审计日志。存储可插拔（本地文件系统 / S3 / MinIO），提供 REST API 与兼容 ClawHub 风格客户端的协议层，通过 Docker 或 Kubernetes 在防火墙内部署。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 技能包语义化版本管理与 latest 自动跟踪
-- 命名空间级 RBAC 与晋升门控，治理操作记入审计日志
-- 全文搜索，按命名空间、下载量、评分过滤，含可见性规则
-- CLI 优先：原生 REST API 外加 ClawHub 风格客户端兼容层
+- 技能包发布与语义化版本管理（beta/stable 标签、latest 自动跟踪）
+- 命名空间级 RBAC 与两级审核，治理操作审计日志
+- CLI 优先：REST API 外加 ClawHub 风格注册表客户端兼容层
+- 可插拔存储：本地文件系统开发、S3/MinIO 生产
 
 ## 适用场景
 
-- 企业内部自建私有 agent 技能注册中心
-- 按团队命名空间管理技能的发布与审批
-- 在防火墙内部署并保留数据主权
+- 在防火墙内部署私有技能注册表共享团队 agent 技能
+- 按命名空间给团队分配发布与审核权限
+- 通过 CLI 检索并安装组织内可复用的技能包
 
 ## 场景标签
 
- · 领域:AI 基础设施/技能注册中心
+ · 领域:AI 基础设施/agent 技能管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a3afdd0ebfd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `06e968849afd` · [字段定义](../../DATASET.md)*

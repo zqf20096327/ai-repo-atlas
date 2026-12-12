@@ -1,6 +1,6 @@
 # triggerdotdev/trigger.dev
 
-⭐ 16,942 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/triggerdotdev/trigger.dev) · [官网](https://trigger.dev/changelog) · 组织维护
+⭐ 16,946 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/triggerdotdev/trigger.dev) · [官网](https://trigger.dev/changelog) · 组织维护
 
 **给开发者的 TypeScript 长时运行 AI agent 工作流平台**
 

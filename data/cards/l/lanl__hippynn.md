@@ -1,6 +1,6 @@
 # lanl/hippynn
 
-⭐ 99 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lanl/hippynn) · [官网](https://lanl.github.io/hippynn/) · 组织维护
+⭐ 99 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lanl/hippynn) · [官网](https://lanl.github.io/hippynn/) · 组织维护
 
 **基于 PyTorch 的原子体系机器学习库，训练分子/材料模型**
 

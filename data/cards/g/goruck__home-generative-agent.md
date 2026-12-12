@@ -1,6 +1,6 @@
 # goruck/home-generative-agent
 
-⭐ 391 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
+⭐ 391 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
 
 **让 Home Assistant 用户用自然语言控制全屋并生成自动化的 AI agent 集成**
 

@@ -1,6 +1,6 @@
 # model-delivery/registry
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
 **自托管模型注册表：镜像一次，从自有基础设施向 HF 客户端提供下载**
 

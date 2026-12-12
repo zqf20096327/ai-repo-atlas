@@ -1,6 +1,6 @@
 # receptron/SlashGPT
 
-⭐ 275 · Jupyter Notebook · MIT · 推送 2026-05-12 · [GitHub](https://github.com/receptron/SlashGPT) · 个人维护
+⭐ 274 · Jupyter Notebook · MIT · 推送 2026-05-12 · [GitHub](https://github.com/receptron/SlashGPT) · 个人维护
 
 **开发者快速原型化 LLM agent 的命令行 playground**
 

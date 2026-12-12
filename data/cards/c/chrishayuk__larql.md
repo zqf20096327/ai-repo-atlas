@@ -1,6 +1,6 @@
 # chrishayuk/larql
 
-⭐ 1,200 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
+⭐ 1,199 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
 
 **Rust 模型运行时：运行、服务、查询并编辑模型，观察内部状态**
 

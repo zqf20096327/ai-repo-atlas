@@ -1,6 +1,6 @@
 # turri-oss/turri-cli
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 个人维护
 
 **面向开发者的再生软件编码代理 CLI：维护系统定义而非代码**
 

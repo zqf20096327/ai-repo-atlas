@@ -1,10 +1,10 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 15,022 · JavaScript · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
+⭐ 15,115 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护 · 中文 README
 
-**永久免费 LLM API 清单：供开发者按免费额度选择接口**
+**为开发者汇总提供永久免费档 LLM API 的清单**
 
-收录提供永久免费层级的 LLM 文本推理 API 的清单，按 Provider APIs（模型训练方自营）与 Inference providers（第三方托管开源权重模型）两类组织；每个条目列出获取 API key 的链接、Base URL、模型上下文长度、最大输出、模态与速率限制，并注明是否需要信用卡、地区限制与商业化条款。多数提供商提供 OpenAI 兼容端点。清单由 manifest.build 赞助维护。
+Awesome 格式的免费 LLM API 清单，收录带永久免费层的文本推理接口，按官方 Provider APIs 与第三方 Inference providers 两类组织。每个条目给出 API key 获取链接、Base URL（原生与 OpenAI 兼容地址）、模型名称、上下文长度、最大输出、模态与速率限制表格，并标注是否需要信用卡、配额及地区。由 manifest.build 赞助维护，声明列表保持免费并持续更新。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 Provider APIs 与 Inference providers 两类组织条目
-- 每条记录 Base URL、上下文长度、最大输出、模态与速率限制
-- 标注多数提供商的 OpenAI 兼容端点
-- 标注信用卡要求、地区与商用限制条款
+- 每个 Provider 给出原生与 OpenAI 兼容 Base URL 及 API key 页面链接
+- 模型表列出上下文长度、最大输出、模态与速率限制
+- 标注是否需要信用卡、配额周期与使用限制（如免费档提示词可能被用于改进产品）
+- 区分官方 Provider APIs 与第三方 Inference providers 两类
 
 ## 适用场景
 
-- 为个人项目挑选不收费的 LLM API 并注册 API key
-- 按速率限制与上下文长度对比各免费 API 额度
-- 查找 OpenAI 兼容端点的免费推理服务
+- 为个人项目挑选有永久免费层的 LLM API
+- 对比各免费 API 的速率限制与模型上下文长度
+- 查找 OpenAI 兼容端点以接入现有工具链
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9:  LLM APIs with permanent free tiers for text inference.
-> L75: ## Provider APIs
-> L146: Third-party platforms that host open-weight models from various sources.
+> L83: ## Provider APIs
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f1040266ec3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5de7e2b0bc89` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # easymcpai/Easy-MCP-AI-Wordpress-MCP-Server
 
-⭐ 15 · GPL-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/easymcpai/Easy-MCP-AI-Wordpress-MCP-Server) · [官网](https://easymcpai.com/) · 组织维护
+⭐ 16 · GPL-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/easymcpai/Easy-MCP-AI-Wordpress-MCP-Server) · [官网](https://easymcpai.com/) · 组织维护
 
 **把 WordPress 站点暴露为远程 MCP 服务器的插件（214 工具）**
 

@@ -1,6 +1,6 @@
 # zenstory-ai/zenstory
 
-⭐ 119 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/zenstory-ai/zenstory) · [官网](https://zenstory.ai/zh/workbench) · 组织维护 · 中文 README
+⭐ 122 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/zenstory-ai/zenstory) · [官网](https://zenstory.ai/zh/workbench) · 组织维护 · 中文 README
 
 **网文与短剧作者的浏览器内 AI 写作工作台**
 

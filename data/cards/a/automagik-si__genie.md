@@ -1,6 +1,6 @@
 # automagik-si/genie
 
-⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.dev/genie) · 组织维护
+⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.dev/genie) · 组织维护
 
 **面向编码 agent 的任务交付框架：一次 /wish 直达可合并 PR**
 

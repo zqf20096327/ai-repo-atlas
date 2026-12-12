@@ -1,6 +1,6 @@
 # Avierovich/openpitch
 
-⭐ 15 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Avierovich/openpitch) · [官网](https://avierovich.github.io/openpitch/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Avierovich/openpitch) · [官网](https://avierovich.github.io/openpitch/) · 个人维护
 
 **给投资人与 agent 使用的开源 AI 创业公司情报数据源**
 

@@ -1,6 +1,6 @@
 # fitguyfitguy/Chompass
 
-⭐ 19 · Kotlin · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fitguyfitguy/Chompass) · [官网](https://chompass.app/) · 个人维护
+⭐ 19 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/fitguyfitguy/Chompass) · [官网](https://chompass.app/) · 个人维护
 
 **带 AI 食物识别的私有热量追踪应用（PWA/Android）**
 

@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 253 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 293 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini 网页端接入为本地 Coding Agent 或 Claude Code 等宿主的子代理**
 

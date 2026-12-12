@@ -1,6 +1,6 @@
 # Mixar-AI/mixar-app
 
-⭐ 655 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Mixar-AI/mixar-app) · [官网](https://www.mixar.app) · 组织维护
+⭐ 657 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Mixar-AI/mixar-app) · [官网](https://www.mixar.app) · 组织维护
 
 **基于 Blender 的 AI 3D 创作桌面应用，内置可驱动场景的对话 Agent**
 

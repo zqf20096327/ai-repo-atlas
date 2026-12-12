@@ -1,6 +1,6 @@
 # devel0mer/text-chipper
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/devel0mer/text-chipper) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/devel0mer/text-chipper) · 个人维护
 
 **面向 RAG/LLM 管道的 Markdown 感知文本分块库（Rust+Python）**
 

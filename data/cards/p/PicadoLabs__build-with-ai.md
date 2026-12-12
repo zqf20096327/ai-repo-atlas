@@ -1,6 +1,6 @@
 # PicadoLabs/build-with-ai
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
 
 **分阶段引导 AI 构建软件项目的 CLI 与 MCP 服务器**
 

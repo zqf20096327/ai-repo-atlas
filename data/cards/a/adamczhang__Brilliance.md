@@ -1,6 +1,6 @@
 # adamczhang/Brilliance
 
-⭐ 31 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
 
 **AMD R9700 显卡的 Windows 原生 LLM 推理服务器**
 

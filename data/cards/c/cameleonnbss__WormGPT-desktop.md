@@ -1,6 +1,6 @@
 # cameleonnbss/WormGPT-desktop
 
-⭐ 12 · Python · 推送 2026-09-15 · [GitHub](https://github.com/cameleonnbss/WormGPT-desktop) · 个人维护
+⭐ 11 · Python · 推送 2026-09-15 · [GitHub](https://github.com/cameleonnbss/WormGPT-desktop) · 个人维护
 
 **Windows 本地离线 AI 桌面应用：聊天、视觉、图像生成、agent 模式**
 

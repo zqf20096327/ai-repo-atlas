@@ -1,6 +1,6 @@
 # ZhuLinsen/alphaevo
 
-⭐ 271 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ZhuLinsen/alphaevo) · 个人维护 · 中文 README
+⭐ 273 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ZhuLinsen/alphaevo) · 个人维护 · 中文 README
 
 **给量化研究者的股票策略回测与自我进化 Agent 工作室**
 

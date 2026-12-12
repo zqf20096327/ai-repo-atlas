@@ -1,6 +1,6 @@
 # HyxiaoGe/LingDraft
 
-⭐ 12 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HyxiaoGe/LingDraft) · [官网](https://lingdraft.seanfield.org) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HyxiaoGe/LingDraft) · [官网](https://lingdraft.seanfield.org) · 个人维护 · 中文 README
 
 **面向用户的 AI 对话 agent：搜索、读文件、标来源、写成文档出版本**
 

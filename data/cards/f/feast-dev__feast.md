@@ -1,6 +1,6 @@
 # feast-dev/feast
 
-⭐ 7,391 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/feast-dev/feast) · [官网](https://feast.dev) · 组织维护
+⭐ 7,392 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/feast-dev/feast) · [官网](https://feast.dev) · 组织维护
 
 **开源 ML 特征存储：统一管理训练与在线推理的特征数据**
 

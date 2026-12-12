@@ -1,6 +1,6 @@
 # aimacode/aima-julia
 
-⭐ 129 · Julia · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-julia) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 129 · Julia · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aimacode/aima-julia) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Julia 实现库，供学习者运行验证**
 

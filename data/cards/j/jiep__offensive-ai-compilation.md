@@ -1,6 +1,6 @@
 # jiep/offensive-ai-compilation
 
-⭐ 1,455 · HTML · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
+⭐ 1,454 · HTML · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
 
 **面向安全研究者的攻击性 AI 资源清单**
 

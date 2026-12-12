@@ -1,6 +1,6 @@
 # hailo-ai/hailo_model_zoo
 
-⭐ 728 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hailo-ai/hailo_model_zoo) · 组织维护
+⭐ 729 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hailo-ai/hailo_model_zoo) · 组织维护
 
 **为 Hailo 加速硬件提供预训练模型与编译评估环境**
 

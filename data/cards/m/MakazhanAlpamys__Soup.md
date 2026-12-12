@@ -1,6 +1,6 @@
 # MakazhanAlpamys/Soup
 
-⭐ 11,175 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护 · 中文 README
+⭐ 11,179 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护 · 中文 README
 
 **一个 YAML 命令微调 LLM 的 CLI，低显存 GPU 可训 8B**
 

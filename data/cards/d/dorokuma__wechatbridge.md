@@ -1,6 +1,6 @@
 # dorokuma/wechatbridge
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
 
 **把个人微信消息桥接到终端编码 agent，回复与文件双向回传**
 

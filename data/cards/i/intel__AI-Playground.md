@@ -1,10 +1,10 @@
 # intel/AI-Playground
 
-⭐ 1,060 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
+⭐ 1,062 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
 
-**面向 Intel AI PC 用户的离线生成式 AI 应用套件**
+**Intel AI PC 用户的本地生成式 AI 应用套件**
 
-Intel 开源的 AI PC 生成式 AI 应用套件，覆盖聊天助手、图像生成/编辑、视频生成、语音（语音转文字/文字转语音）、文档 RAG、代码辅助与 MCP 工具调用，通过 Llama.cpp（Vulkan/GGUF）与 OpenVINO 后端在本地离线运行模型，也可选 Hybrid Cloud 模式凭 API key 调用云端前沿模型。目标硬件为 Intel Core Ultra/Arc GPU（8GB+ vRAM），另有实验性 NVIDIA CUDA 模式。提供 Windows/Linux 打包安装器，源码方式需 Node.js ≥20 并通过 npm 脚本安装、获取外部资源后运行。
+Intel 开源的 AI PC 生成式 AI 应用，提供聊天、图像生成与编辑、视频生成、代码辅助、文档检索、语音识别与合成等功能。后端按硬件模式配置 Llama.cpp、OpenVINO、ComfyUI 等组件，支持 Intel Core Ultra/Arc GPU 及实验性 NVIDIA RTX；也可选配置 API key 接入云端模型（Hybrid Cloud）。面向消费者与 AI 爱好者，定位为无需自行管理后端框架的本地/离线单应用。提供 Windows/Linux 安装包及源码构建方式。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Intel 开源的 AI PC 生成式 AI 应用套件，覆盖聊天助手、图像生
 
 ## 能力要点
 
-- 聊天/图像生成/图像编辑/视频生成/语音/文档 RAG 一体应用
-- Llama.cpp 与 OpenVINO 双本地后端，Model Manager 浏览与下载模型
-- 工具调用与 MCP 连接内置媒体工具及外部应用（如 Blender）
-- Home Agent 可经 Telegram、Slack 或 LAN 网页远程访问家中 PC
+- 集成 Llama.cpp 与 OpenVINO 运行 GGUF/LLM 与图像扩散模型
+- Chat Assistant 预设覆盖视觉、RAG、工具调用与 MCP
+- Home Agent 支持经 Telegram/Slack/LAN 网页远程调用本机 AI Playground
+- 可选 Hybrid Cloud 模式用 API key 接入托管模型
 
 ## 适用场景
 
-- 在 Intel Arc/Core Ultra PC 上离线运行聊天与 RAG 问答
-- 本地生成与编辑图像、生成视频片段
-- 无需安装多个 AI 后端框架，一个应用内使用多种生成式功能
-- 通过手机上的 Telegram/Slack 远程操控家中 PC 运行 AI 任务
+- 在 Intel Arc GPU 笔记本上离线运行聊天与图像/视频生成
+- 不想把个人数据上传第三方服务的本地生成式 AI 使用
+- 通过手机远程控制家中 PC 的 AI 应用执行任务
 
 ## 场景标签
 
-`AI 助手` `图像生成` `视频生成` `RAG` · 领域:对话与助手
+`聊天机器人` `图像生成` `视频生成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1b2f1ee8c8b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `91d335efe234` · [字段定义](../../DATASET.md)*

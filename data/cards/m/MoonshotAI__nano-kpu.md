@@ -1,6 +1,6 @@
 # MoonshotAI/nano-kpu
 
-⭐ 146 · Verilog · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MoonshotAI/nano-kpu) · 组织维护 · 中文 README
+⭐ 145 · Verilog · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MoonshotAI/nano-kpu) · 组织维护 · 中文 README
 
 **由 Kimi-K3 设计的纳米级混合架构推理芯片 RTL 及仿真测试流程**
 

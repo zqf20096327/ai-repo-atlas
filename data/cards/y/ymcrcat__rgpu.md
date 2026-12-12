@@ -1,6 +1,6 @@
 # ymcrcat/rgpu
 
-⭐ 82 · C++ · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ymcrcat/rgpu) · [官网](https://rgpu.dev) · 个人维护
+⭐ 83 · C++ · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ymcrcat/rgpu) · [官网](https://rgpu.dev) · 个人维护
 
 **远程 GPU 运行时：本机 Python/PyTorch 程序在远端 NVIDIA GPU 上执行**
 

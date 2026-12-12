@@ -1,6 +1,6 @@
 # molecule-dev/molecule
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
 
 **供 AI 代理正确装配的可组合全栈组件包目录**
 

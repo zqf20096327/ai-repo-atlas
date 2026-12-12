@@ -1,6 +1,6 @@
 # VaAndCob/TuneBar
 
-⭐ 10 · C · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/VaAndCob/TuneBar) · 个人维护
+⭐ 11 · C · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/VaAndCob/TuneBar) · 个人维护
 
 **基于 ESP32-S3 的掌上网络收音机/音乐播放器，附天气与空气质量显示**
 

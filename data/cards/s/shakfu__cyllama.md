@@ -1,6 +1,6 @@
 # shakfu/cyllama
 
-⭐ 36 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shakfu/cyllama) · [官网](https://shakfu.github.io/cyllama/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shakfu/cyllama) · [官网](https://shakfu.github.io/cyllama/) · 个人维护
 
 **本地 AI 推理 Python 库：封装 llama/whisper/stable-diffusion.cpp**
 

@@ -1,6 +1,6 @@
 # steve1316/uma-android-automation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 143 · Kotlin · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/steve1316/uma-android-automation) · 个人维护
 
 **全自动跑《闪耀！优俊少女》育成的 Android 自动化应用**
 
@@ -11,7 +11,7 @@ Kotlin 编写、React Native (Expo) 作前端的 Android 应用，通过 MediaPr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

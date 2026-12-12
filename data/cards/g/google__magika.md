@@ -1,6 +1,6 @@
 # google/magika
 
-⭐ 18,919 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google/magika) · [官网](https://securityresearch.google/magika/) · 组织维护
+⭐ 18,916 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/magika) · [官网](https://securityresearch.google/magika/) · 组织维护
 
 **给开发者/安全场景用的 AI 文件类型检测工具**
 

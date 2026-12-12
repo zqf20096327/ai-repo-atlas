@@ -1,10 +1,10 @@
 # debpalash/VoiceStudio
 
-⭐ 125,782 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护
+⭐ 126,164 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护
 
-**本地运行的语音工作台：克隆、配音、转写与有声书制作**
+**全本地语音工作室：克隆、配音、转写与有声书制作**
 
-以桌面/移动应用形式提供的全本地语音工作室，默认引擎为 k2-fsa/OmniVoice，可在 Model Manager 中选择其他引擎并按需下载模型。功能包括语音克隆、按文字描述生成声音、视频翻译配音、悬浮听写组件、本地转写、有声书与批处理任务，覆盖 646 种语言。通过本地 API、MCP、recipes 与 watch folders 支持自动化。AGPL-3.0 许可；另提供付费 Pro（商业许可、多机协作）与尚未上线的 Cloud 托管 API；模型权重许可需逐一查看。
+VoiceStudio 是运行在本地设备上的开源语音应用（AGPL-3.0），提供语音克隆、语音设计、视频配音翻译、听写与本地转写、有声书与批量语音生成，支持 646 种语言。默认引擎为 k2-fsa/OmniVoice，Model Manager 中可选用其他引擎并按需下载模型。覆盖 macOS/Windows/Linux/Android/iOS 桌面与移动端，提供 Docker 镜像、本地 API、MCP、CLI 与 watch folders 自动化。可选的 Pro 版提供商业许可，Cloud 为未上线的托管 API。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 语音克隆、声音设计、视频配音、听写、转写与有声书在单一应用内完成
-- 本地优先运行，CPU 可用，支持 CUDA/ROCm/Vulkan/Metal 加速
-- Model Manager 按需下载模型与引擎，含 dozens 种引擎可选
-- 提供本地 API、MCP、CLI 与 watch folders 的自动化接口
+- 语音克隆、语音设计、视频配音、听写转写、有声书生成（646 种语言）
+- 默认引擎 k2-fsa/OmniVoice，Model Manager 按需下载模型
+- 本地 API、MCP、CLI、recipes 与 watch folders 自动化
+- 覆盖 macOS/Windows/Linux/Android/iOS 及 Docker，CPU 可运行
 
 ## 适用场景
 
-- 在本地把参考录音克隆成目标语音并批量生成
-- 给视频做按时长对齐的多语种配音
-- 无 GPU 设备上离线听写与转写
-- 把长文本批量制作为有声书
+- 在本地设备上克隆声音并生成语音
+- 给视频做多语言配音
+- 离线转写录音或制作有声书
+- 通过本地 API 批量自动化语音任务
 
 ## 场景标签
 
@@ -46,8 +46,9 @@
 ## 证据(README 行号)
 
 > L5:  AI voice studio. On your device.
-> L70: Start with **VoiceStudio** (default, powered by k2-fsa/OmniVoice), or pick from dozens of other engines in the Mode
-> L76: Everything above is free, runs on your own hardware and needs no account. Pro and Cloud are optional.
+> L6:  Clone, design, dub, dictate, transcribe and narrate in 646 languages.
+> L46:  Voice cloning
+> L51:  Translate and dub videos with speech timed to the original.
 
 ## 星数曲线
 
@@ -63,4 +64,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d1e7c3a3f45f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f996b2ebc67e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Zyora-Dev/zse
 
-⭐ 242 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Zyora-Dev/zse) · [官网](https://zyoralabs.com) · 组织维护
+⭐ 242 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Zyora-Dev/zse) · [官网](https://zyoralabs.com) · 组织维护
 
 **零依赖 LLM 推理引擎：纯 Python 自研全栈，秒级冷启动**
 

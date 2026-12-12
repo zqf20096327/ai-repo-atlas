@@ -1,6 +1,6 @@
 # jamesarslan/eva-agent-workspace
 
-⭐ 9 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
 
 **本地运行的个人 AI 工作台，托管和审批编码 agent 任务**
 

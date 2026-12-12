@@ -1,6 +1,6 @@
 # rergards/mempalace-code
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rergards/mempalace-code) · [官网](https://pypi.org/project/mempalace-code/) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rergards/mempalace-code) · [官网](https://pypi.org/project/mempalace-code/) · 个人维护
 
 **本地优先的 AI 编程记忆层：29 个 MCP 工具+时序知识图谱+本地向量检索**
 

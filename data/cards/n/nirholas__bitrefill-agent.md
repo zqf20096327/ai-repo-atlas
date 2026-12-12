@@ -1,6 +1,6 @@
 # nirholas/bitrefill-agent
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nirholas/bitrefill-agent) · [官网](https://github.com/nirholas/bitrefill-agent#readme) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/bitrefill-agent) · [官网](https://github.com/nirholas/bitrefill-agent#readme) · 个人维护
 
 **SperaxOS 上的 Bitrefill 购物助手 Agent**
 

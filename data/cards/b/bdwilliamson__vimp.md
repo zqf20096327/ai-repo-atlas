@@ -1,6 +1,6 @@
 # bdwilliamson/vimp
 
-⭐ 24 · R · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/bdwilliamson/vimp) · [官网](http://bdwilliamson.github.io/vimp/) · 个人维护
+⭐ 24 · R · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/bdwilliamson/vimp) · [官网](http://bdwilliamson.github.io/vimp/) · 个人维护
 
 **R 包：对算法无关的变量重要性做统计推断**
 

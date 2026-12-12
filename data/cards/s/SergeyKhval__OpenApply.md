@@ -1,6 +1,6 @@
 # SergeyKhval/OpenApply
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SergeyKhval/OpenApply) · [官网](https://openapply.app) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SergeyKhval/OpenApply) · [官网](https://openapply.app) · 个人维护
 
 **可自托管的开源求职申请追踪器，带 AI 简历评审与求职信生成**
 

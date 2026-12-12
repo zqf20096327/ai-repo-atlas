@@ -1,6 +1,6 @@
 # ericgandrade/agentic-sdlc
 
-⭐ 115 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ericgandrade/agentic-sdlc) · [官网](https://www.npmjs.com/package/agentic-sdlc-method) · 个人维护
+⭐ 116 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ericgandrade/agentic-sdlc) · [官网](https://www.npmjs.com/package/agentic-sdlc-method) · 个人维护
 
 **给用 AI 编码代理的团队：带治理与证据的 SDLC 方法**
 

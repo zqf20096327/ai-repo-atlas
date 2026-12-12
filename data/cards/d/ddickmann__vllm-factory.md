@@ -1,6 +1,6 @@
 # ddickmann/vllm-factory
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/ddickmann/vllm-factory) · 个人维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/ddickmann/vllm-factory) · 个人维护
 
 **以 vLLM 插件形式生产化部署编码器模型（ColBERT/GLiNER/ColPali 等）**
 

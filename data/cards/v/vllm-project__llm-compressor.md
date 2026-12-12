@@ -1,10 +1,10 @@
 # vllm-project/llm-compressor
 
-⭐ 4,019 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vllm-project/llm-compressor) · [官网](https://docs.vllm.ai/projects/llm-compressor) · 组织维护 · 中文 README
+⭐ 4,021 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vllm-project/llm-compressor) · [官网](https://docs.vllm.ai/projects/llm-compressor) · 组织维护 · 中文 README
 
-**为 vLLM 部署压缩 LLM 的量化库**
+**面向 vLLM 部署的 LLM 压缩量化库**
 
-llmcompressor 是一个面向 vLLM 部署的模型优化库：提供权重、激活、KV cache 与 attention 的量化算法与变换，覆盖 GPTQ、AWQ、SmoothQuant、AutoRound、SpinQuant/QuIP 旋转与 REAP 专家剪枝等算法，输出 compressed-tensors 格式检查点供 vLLM 加载。与 Hugging Face 模型和仓库集成，支持 DDP 与磁盘 offloading 以压缩超大模型，提供 oneshot、model_free_ptq 等 API，通过 pip 安装，由 Red Hat AI 与 vLLM Project 维护。
+llmcompressor 是为 vLLM 部署场景构建的模型优化库，提供权重、激活、KV Cache 与注意力量化算法（GPTQ/AWQ/SmoothQuant/AutoRound/SpinQuant/REAP 剪枝等），兼容 Hugging Face 模型与仓库，以 compressed-tensors 格式保存检查点。支持 DDP 与磁盘卸载以压缩大模型，通过 oneshot API 调用。由 Red Hat AI 与 vLLM Project 维护，PyPI 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ llmcompressor 是一个面向 vLLM 部署的模型优化库：提供权重、激
 
 ## 能力要点
 
-- 支持 W8A8、NVFP4/MXFP4、W4A16 等多种量化精度与低比特量化
-- 支持 GPTQ、AWQ、SmoothQuant、AutoRound、REAP 等量化算法
-- DDP 与磁盘 offloading 支持超大模型压缩
-- 输出 compressed-tensors 格式，可在 vLLM 中加载运行
+- 支持权重/激活/KV Cache/注意力多类量化与 W8A8、NVFP4、MXFP4 等精度格式
+- 集成 GPTQ、AWQ、SmoothQuant、AutoRound、SpinQuant、REAP 专家剪枝等算法
+- 以 compressed-tensors 格式保存，可在 vLLM 中加载运行
+- 支持 DDP 分布式与磁盘卸载压缩大模型
 
 ## 适用场景
 
-- 为 vLLM 生产推理准备量化后的模型检查点
-- 将超大模型按层顺序压缩以降低显存需求
-- 对 MoE、视觉语言、音频语言模型做架构特定的量化
+- 为 vLLM 部署准备量化后的模型检查点
+- 将超大模型压到单卡可部署的精度（如 FP4/INT4）
+- 对 MoE、多模态模型做架构定制量化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ llmcompressor 是一个面向 vLLM 部署的模型优化库：提供权重、激
 ## 证据(README 行号)
 
 > L19: `llmcompressor` is the fast, efficient, and easy-to-use library for optimizing models for deployment with vLLM, inc
+> L21: * Comprehensive set of quantization algorithms and transforms for weight, activation, KV cache, and attention quant
 > L23: * Models saved in the `compressed-tensors` format, compatible with vLLM
-> L104: ### Supported Algorithms
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a5d4a2960cab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9fb0fdb93191` · [字段定义](../../DATASET.md)*

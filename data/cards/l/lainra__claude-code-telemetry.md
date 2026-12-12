@@ -1,6 +1,6 @@
 # lainra/claude-code-telemetry
 
-⭐ 46 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lainra/claude-code-telemetry) · [官网](https://github.com/lainra/claude-code-telemetry#readme) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lainra/claude-code-telemetry) · [官网](https://github.com/lainra/claude-code-telemetry#readme) · 个人维护
 
 **将 Claude Code 遥测数据转发到 Langfuse 的本地监控桥**
 

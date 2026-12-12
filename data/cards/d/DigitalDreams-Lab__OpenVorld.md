@@ -1,6 +1,6 @@
 # DigitalDreams-Lab/OpenVorld
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/DigitalDreams-Lab/OpenVorld) · [官网](https://openvorld.com) · 组织维护
+⭐ 40 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DigitalDreams-Lab/OpenVorld) · [官网](https://openvorld.com) · 组织维护
 
 **开源 AI agent 编排台：以像素 RPG 世界可视化团队协作**
 

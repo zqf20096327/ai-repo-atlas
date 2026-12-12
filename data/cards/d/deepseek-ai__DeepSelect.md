@@ -1,6 +1,6 @@
 # deepseek-ai/DeepSelect
 
-⭐ 569 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deepseek-ai/DeepSelect) · 组织维护 · 中文 README
+⭐ 571 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deepseek-ai/DeepSelect) · 组织维护 · 中文 README
 
 **给开发者提供 DeepSeek 稀疏注意力用的高性能 TopK 算子**
 

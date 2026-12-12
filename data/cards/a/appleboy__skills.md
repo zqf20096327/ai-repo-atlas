@@ -1,6 +1,6 @@
 # appleboy/skills
 
-⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/appleboy/skills) · 个人维护
+⭐ 24 · 推送 2026-12-02 · [GitHub](https://github.com/appleboy/skills) · 个人维护
 
 **面向 Claude Code/Codex 的 agent 技能插件集合**
 

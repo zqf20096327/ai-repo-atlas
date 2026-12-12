@@ -1,6 +1,6 @@
 # maziyarpanahi/openmed
 
-⭐ 6,195 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护
+⭐ 6,207 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护
 
 **本地运行的临床 NER 与 HIPAA PII 去标识化 SDK**
 

@@ -1,6 +1,6 @@
 # alloevil/weibo-chat-auto
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alloevil/weibo-chat-auto) · [官网](https://github.com/alloevil/weibo-chat-auto/releases/latest) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/alloevil/weibo-chat-auto) · [官网](https://github.com/alloevil/weibo-chat-auto/releases/latest) · 个人维护 · 中文 README
 
 **微博群聊消息自动归档的本地桌面应用，含 AI 摘要与问答**
 

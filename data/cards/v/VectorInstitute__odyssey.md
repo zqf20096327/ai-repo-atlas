@@ -1,6 +1,6 @@
 # VectorInstitute/odyssey
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/VectorInstitute/odyssey) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/VectorInstitute/odyssey) · 组织维护
 
 **可解释临床时间线 EHR 基础模型：事件预测与预警评测框架**
 

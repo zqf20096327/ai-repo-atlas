@@ -1,6 +1,6 @@
 # RohanMuppa/brightspace-mcp-server
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
 **让学生用自然语言查询 Brightspace 课程信息的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # SaseQ/discord-mcp
 
-⭐ 647 · Java · MIT · 推送 2026-10-23 · [GitHub](https://github.com/SaseQ/discord-mcp) · 个人维护
+⭐ 649 · Java · MIT · 推送 2026-10-23 · [GitHub](https://github.com/SaseQ/discord-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 协议操作 Discord 的 Java 服务器**
 

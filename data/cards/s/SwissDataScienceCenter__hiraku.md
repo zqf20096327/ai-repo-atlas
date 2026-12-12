@@ -1,6 +1,6 @@
 # SwissDataScienceCenter/hiraku
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/SwissDataScienceCenter/hiraku) · [官网](https://swissdatasciencecenter.github.io/hiraku/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SwissDataScienceCenter/hiraku) · [官网](https://swissdatasciencecenter.github.io/hiraku/) · 组织维护
 
 **人机协作的数据科学研究工作流工具包**
 

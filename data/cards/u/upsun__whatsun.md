@@ -1,6 +1,6 @@
 # upsun/whatsun
 
-⭐ 12 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/upsun/whatsun) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/upsun/whatsun) · 组织维护
 
 **生成仓库摘要供 LLM 上下文使用的代码分析工具**
 

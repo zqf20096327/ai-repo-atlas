@@ -1,6 +1,6 @@
 # NeptuneHub/AudioMuse-AI-NV-plugin
 
-⭐ 585 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
+⭐ 586 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
 
 **Navidrome 插件：接入 AudioMuse-AI 声学分析实现实时相似歌曲队列**
 

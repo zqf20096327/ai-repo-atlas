@@ -1,6 +1,6 @@
 # 777genius/agent-teams-ai
 
-⭐ 2,631 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
+⭐ 2,637 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
 **把 AI 编码代理组队分工协作的开源桌面工作台**
 

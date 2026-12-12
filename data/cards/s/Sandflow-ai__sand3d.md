@@ -1,6 +1,6 @@
 # Sandflow-ai/sand3d
 
-⭐ 2,581 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Sandflow-ai/sand3d) · [官网](https://sandflow.ai/sand3d/) · 组织维护
+⭐ 2,586 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Sandflow-ai/sand3d) · [官网](https://sandflow.ai/sand3d/) · 组织维护
 
 **面向 LLM 的 Python 3D 建模库：用短程序描述物体**
 

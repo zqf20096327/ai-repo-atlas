@@ -1,6 +1,6 @@
 # oooscoos/Benzi
 
-⭐ 180 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/oooscoos/Benzi) · [官网](https://varianttech.net/demo) · 个人维护
+⭐ 181 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/oooscoos/Benzi) · [官网](https://varianttech.net/demo) · 个人维护
 
 **为 AI 编码模型提供代码智能索引的基础设施**
 

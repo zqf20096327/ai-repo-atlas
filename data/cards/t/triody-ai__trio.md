@@ -1,6 +1,6 @@
 # triody-ai/trio
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/triody-ai/trio) · [官网](https://triody.io) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/triody-ai/trio) · [官网](https://triody.io) · 组织维护
 
 **实时推理引擎：为语音/视频实时会话模型提供低延迟服务**
 

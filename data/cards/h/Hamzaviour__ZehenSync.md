@@ -1,6 +1,6 @@
 # Hamzaviour/ZehenSync
 
-⭐ 15 · HTML · 推送 2026-11-22 · [GitHub](https://github.com/Hamzaviour/ZehenSync) · [官网](https://zehensync-landing.vercel.app) · 组织维护
+⭐ 14 · HTML · 推送 2026-11-22 · [GitHub](https://github.com/Hamzaviour/ZehenSync) · [官网](https://zehensync-landing.vercel.app) · 组织维护
 
 **面向患者与心理医生的多模态心理健康筛查辅助平台**
 

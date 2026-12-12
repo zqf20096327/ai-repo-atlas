@@ -1,6 +1,6 @@
 # symgraph/IDAssist
 
-⭐ 916 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/symgraph/IDAssist) · 个人维护
+⭐ 915 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/symgraph/IDAssist) · 个人维护
 
 **为逆向工程师提供 IDA Pro 内 LLM 辅助二进制分析插件**
 

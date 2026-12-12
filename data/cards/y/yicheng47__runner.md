@@ -1,6 +1,6 @@
 # yicheng47/runner
 
-⭐ 620 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
+⭐ 622 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
 
 **在同一任务中协同运行多个终端编码 agent 的桌面应用**
 

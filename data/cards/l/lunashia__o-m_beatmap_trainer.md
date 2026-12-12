@@ -1,6 +1,6 @@
 # lunashia/o-m_beatmap_trainer
 
-⭐ 28 · Python · 推送 2026-05-06 · [GitHub](https://github.com/lunashia/o-m_beatmap_trainer) · 个人维护
+⭐ 27 · Python · 推送 2026-05-06 · [GitHub](https://github.com/lunashia/o-m_beatmap_trainer) · 个人维护
 
 **训练 osu!mania 7k next-event 模型的流水线（音频驱动谱面生成上游）**
 

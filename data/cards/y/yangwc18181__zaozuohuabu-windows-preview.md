@@ -1,6 +1,6 @@
 # yangwc18181/zaozuohuabu-windows-preview
 
-⭐ 25 · 推送 2026-09-16 · [GitHub](https://github.com/yangwc18181/zaozuohuabu-windows-preview) · [官网](https://acaiy.cn/infinite-canvas) · 组织维护 · 中文 README
+⭐ 26 · 推送 2026-09-16 · [GitHub](https://github.com/yangwc18181/zaozuohuabu-windows-preview) · [官网](https://acaiy.cn/infinite-canvas) · 组织维护 · 中文 README
 
 **面向设计师的 Windows 本地 AI 无限画布，整合图片/视频/音频工作流**
 

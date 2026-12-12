@@ -1,6 +1,6 @@
 # token03/bobert
 
-⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
 
 **将 osu! 谱面编码为向量的 Transformer 模型，用于相似检索与推荐**
 

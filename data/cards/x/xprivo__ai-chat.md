@@ -1,6 +1,6 @@
 # xprivo/ai-chat
 
-⭐ 138 · TypeScript · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/xprivo/ai-chat) · [官网](https://www.xprivo.com/) · 组织维护
+⭐ 139 · TypeScript · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/xprivo/ai-chat) · [官网](https://www.xprivo.com/) · 组织维护
 
 **可自托管的隐私优先 AI 聊天界面，自带 API key 即用**
 

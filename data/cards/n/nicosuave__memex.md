@@ -1,6 +1,6 @@
 # nicosuave/memex
 
-⭐ 344 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
+⭐ 345 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
 
 **给多工具 Agent 会话历史建索引的本地搜索与恢复工具**
 

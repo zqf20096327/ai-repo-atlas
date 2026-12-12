@@ -1,10 +1,10 @@
 # DietrichGebert/ponytail
 
-⭐ 208,672 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
+⭐ 209,648 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
 
-**让 AI 编码代理按极简原则写代码的提示词技能包**
+**让 AI 编码代理按最小实现原则写代码的提示词/技能包**
 
-Ponytail 是一个以单一提示词（SKILL.md/AGENTS.md）为核心的 AI 编码代理技能包：在代理写代码前按七级阶梯（复用现有代码→标准库→平台特性→依赖→一行→最小实现）选择实现路径，并保证校验、错误处理、安全与可访问性不被削减。提供 /ponytail-review 差异评审、/ponytail-audit 全库审计、/ponytail-debt 技术债收集等命令；在 Claude Code 中附带成本/token/复用率状态栏与本地看板。安装方式为 Claude Code/Codex 插件市场，或复制规则文件到任意代理。
+以单个提示词（skills/ponytail/SKILL.md 与 AGENTS.md 规则文件）为核心的行为约束包，装入 Claude Code、Codex 等代理后，代理写代码前按七级阶梯判定（已有实现→标准库→平台特性→最小实现），并附带 /ponytail-review 代码审查、/ponytail-audit 全仓审计、/ponytail-debt 捷径登记、成本/token 统计面板（band/board）等命令。README 基于其基准数据声称减少代码量、成本与 token，要求带技能的主机才能使用命令。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Ponytail 是一个以单一提示词（SKILL.md/AGENTS.md）为核心的 AI 编�
 
 ## 能力要点
 
-- 七级复用阶梯决定写码路径，逻辑代码附带小测试
-- /ponytail-review 读取变更触及的代码而非仅 diff，覆盖 bug/安全/负载/测试
-- Claude Code 专属状态栏显示成本、token、agent 时间与复用率
-- 单一提示词文件（SKILL.md）可在多种代理间移植
+- 七级实现阶梯提示词：优先复用已有代码、标准库与平台特性
+- /ponytail-review 读取变更触及的全部代码，检查 bug/安全/测试缺失
+- /ponytail-audit 全仓审计并按优先级排序修复项
+- Claude Code 内成本/token/复用率统计 band 与本地 board 页面
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码代理少写冗余代码、降低 token 成本
-- 对当前 diff 或整个仓库做侧重安全与测试的代码评审
-- 收集代理留下的 shortcut 注释形成技术债台账
+- 约束 AI 编码代理少写不必要的代码
+- 对当前 diff 或整个仓库做安全与测试审查
+- 统计各项目的代理耗时、成本与 token 消耗
 
 ## 场景标签
 
@@ -44,7 +44,7 @@ Ponytail 是一个以单一提示词（SKILL.md/AGENTS.md）为核心的 AI 编�
 ## 证据(README 行号)
 
 > L108: Ponytail is one prompt: `skills/ponytail/SKILL.md`. The compact version, for agents that read a rules file, is `AG
-> L151: Commands need a skill-capable host (Claude Code, Codex, Devin CLI, OpenCode, Gemini, Antigravity CLI, pi, Hermes A
+> L152: Commands need a skill-capable host (Claude Code, Codex, Devin CLI, OpenCode, Gemini, Antigravity CLI, pi, Hermes A
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `58d507f10d47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1502fc384e3a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Snailclimb/JavaGuide
 
-⭐ 159,848 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Snailclimb/JavaGuide) · [官网](https://javaguide.cn) · 个人维护 · 中文 README
+⭐ 159,856 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Snailclimb/JavaGuide) · [官网](https://javaguide.cn) · 个人维护 · 中文 README
 
 **Java 后端求职者的面试知识指南与学习路线**
 

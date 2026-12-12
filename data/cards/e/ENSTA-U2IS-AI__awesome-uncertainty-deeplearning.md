@@ -1,6 +1,6 @@
 # ENSTA-U2IS-AI/awesome-uncertainty-deeplearning
 
-⭐ 830 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) · 组织维护
+⭐ 831 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) · 组织维护
 
 **深度学习不确定性估计的论文与代码汇编清单**
 

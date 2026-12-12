@@ -1,6 +1,6 @@
 # pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow
 
-⭐ 187 · 推送 2026-12-10 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow) · [官网](https://pixelaigc.cc) · 个人维护 · 中文 README
+⭐ 191 · 推送 2026-12-10 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow) · [官网](https://pixelaigc.cc) · 个人维护 · 中文 README
 
 **ComfyUI 首尾帧音视频生成工作流，面向 RTX 3060 用户**
 

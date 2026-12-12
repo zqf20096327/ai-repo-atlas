@@ -1,6 +1,6 @@
 # inkeep/open-knowledge
 
-⭐ 4,978 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/inkeep/open-knowledge) · [官网](https://openknowledge.ai) · 组织维护
+⭐ 4,985 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/inkeep/open-knowledge) · [官网](https://openknowledge.ai) · 组织维护
 
 **给知识库/wiki 使用者的 AI 原生 Markdown 编辑器**
 

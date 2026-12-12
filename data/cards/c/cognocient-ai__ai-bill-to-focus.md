@@ -1,6 +1,6 @@
 # cognocient-ai/ai-bill-to-focus
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/cognocient-ai/ai-bill-to-focus) · [官网](https://www.cognocient.com/tools/focus-checker) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/cognocient-ai/ai-bill-to-focus) · [官网](https://www.cognocient.com/tools/focus-checker) · 组织维护
 
 **把 Anthropic/OpenAI/Together AI 账单转成 FinOps FOCUS CSV 的本地 CLI**
 

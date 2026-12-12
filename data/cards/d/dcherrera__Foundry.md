@@ -1,6 +1,6 @@
 # dcherrera/Foundry
 
-⭐ 5 · C · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/dcherrera/Foundry) · [官网](https://teamide.dev/research/) · 个人维护
+⭐ 5 · C · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/dcherrera/Foundry) · [官网](https://teamide.dev/research/) · 个人维护
 
 **用纯 C 重写 11 个核心 Python ML 工具，零依赖可嵌入**
 

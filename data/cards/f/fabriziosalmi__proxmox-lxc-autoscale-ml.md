@@ -1,6 +1,6 @@
 # fabriziosalmi/proxmox-lxc-autoscale-ml
 
-⭐ 36 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fabriziosalmi/proxmox-lxc-autoscale-ml) · [官网](https://fabriziosalmi.github.io/proxmox-lxc-autoscale-ml/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/proxmox-lxc-autoscale-ml) · [官网](https://fabriziosalmi.github.io/proxmox-lxc-autoscale-ml/) · 个人维护
 
 **给 Proxmox 管理员：用机器学习自动伸缩 LXC 容器 CPU/内存**
 

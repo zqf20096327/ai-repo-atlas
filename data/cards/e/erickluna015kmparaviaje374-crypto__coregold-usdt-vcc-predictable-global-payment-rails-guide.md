@@ -1,6 +1,6 @@
 # erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide
 
-⭐ 121 · 推送 2026-11-25 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 122 · 推送 2026-11-25 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具付费用户的 USDT 虚拟卡自注册操作指南**
 

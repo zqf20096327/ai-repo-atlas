@@ -1,6 +1,6 @@
 # Hankaws/aperture
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
 
 **为 AI agent 的 PR 提供确定性检查的代码审查工具**
 

@@ -1,6 +1,6 @@
 # dadafeiGeorge/zheqimingsi
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dadafeiGeorge/zheqimingsi) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dadafeiGeorge/zheqimingsi) · 个人维护 · 中文 README
 
 **面向哲学读者的离线典藏阅读器，带 AI 伴读、翻译与电台**
 

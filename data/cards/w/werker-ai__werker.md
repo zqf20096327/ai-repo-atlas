@@ -1,6 +1,6 @@
 # werker-ai/werker
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
 
 **描述任务即可生成 agent 团队并在沙箱中运行的开源编排平台**
 

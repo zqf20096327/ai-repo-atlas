@@ -1,6 +1,6 @@
 # microsoft/skills-for-fabric
 
-⭐ 1,428 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
+⭐ 1,430 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
 
 **为 AI 编码工具提供操作 Microsoft Fabric 的技能与 MCP 集合**
 

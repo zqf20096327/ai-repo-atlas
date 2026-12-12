@@ -1,6 +1,6 @@
 # VeriSilicon/acuity-models
 
-⭐ 164 · JavaScript · 推送 2026-09-10 · [GitHub](https://github.com/VeriSilicon/acuity-models) · [官网](https://verisilicon.github.io/acuity-models/) · 组织维护
+⭐ 164 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/VeriSilicon/acuity-models) · [官网](https://verisilicon.github.io/acuity-models/) · 组织维护
 
 **面向 Vivante NPU 硬件的神经网络模型库（Acuity Model Zoo）**
 

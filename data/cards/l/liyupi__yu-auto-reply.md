@@ -1,6 +1,6 @@
 # liyupi/yu-auto-reply
 
-⭐ 889 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-auto-reply) · 个人维护 · 中文 README
+⭐ 888 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-auto-reply) · 个人维护 · 中文 README
 
 **给社区运营者的多平台监控 AI 自动回复客服工具**
 

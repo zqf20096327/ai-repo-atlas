@@ -1,6 +1,6 @@
 # SilverCrocus/OpenMacro
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/SilverCrocus/OpenMacro) · 个人维护
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/SilverCrocus/OpenMacro) · 个人维护
 
 **安卓本地优先营养教练：自适应热量目标与 AI 拍照记录**
 

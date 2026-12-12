@@ -1,6 +1,6 @@
 # agent0ai/a0-lite
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/agent0ai/a0-lite) · [官网](https://agent-zero.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **极简终端 AI 编码 Agent，以单一终端工具运行**
 
@@ -11,7 +11,7 @@ Agent Zero 的精简重建版本：将扩展系统、插件与代码执行重建
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

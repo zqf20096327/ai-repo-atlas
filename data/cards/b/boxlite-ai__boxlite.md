@@ -1,6 +1,6 @@
 # boxlite-ai/boxlite
 
-⭐ 2,758 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/boxlite-ai/boxlite) · [官网](https://boxlite.ai/) · 组织维护 · 中文 README
+⭐ 2,760 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/boxlite-ai/boxlite) · [官网](https://boxlite.ai/) · 组织维护 · 中文 README
 
 **为 AI agent 提供可嵌入的硬件隔离微 VM 沙箱**
 

@@ -1,6 +1,6 @@
 # apirathaiya/aiistream-q3.6
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/apirathaiya/aiistream-q3.6) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/apirathaiya/aiistream-q3.6) · 个人维护
 
 **在 16GB Mac 上逐字节一致地流式运行 Qwen3.6-35B MoE 的引擎**
 

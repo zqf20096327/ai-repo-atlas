@@ -1,6 +1,6 @@
 # microsoft/Power-CAT-Copilot-Studio-Kit
 
-⭐ 490 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) · [官网](https://microsoft.github.io/Power-CAT-Copilot-Studio-Kit/) · 组织维护
+⭐ 491 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) · [官网](https://microsoft.github.io/Power-CAT-Copilot-Studio-Kit/) · 组织维护
 
 **面向 Microsoft Copilot Studio 制作者的智能体开发、治理与测试工具包**
 

@@ -1,6 +1,6 @@
 # lschiweck/LLM-NPC-Agents
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/lschiweck/LLM-NPC-Agents) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/lschiweck/LLM-NPC-Agents) · 个人维护
 
 **面向游戏 NPC 的实时语音 AI 后端框架（STT+LLM+TTS）**
 

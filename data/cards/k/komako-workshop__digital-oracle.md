@@ -1,16 +1,16 @@
 # komako-workshop/digital-oracle
 
-⭐ 938 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护 · 中文 README
+⭐ 957 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护
 
-**给 AI agent 用的技能：读 24 个免密钥金融数据源回答市场概率问题**
+**给 AI agent 用的预测市场与宏观金融数据技能包**
 
-以 SKILL.md 形式分发的 agent 技能，让用户的 AI agent 从市场价格而非新闻观点回答概率类问题（衰退概率、金价、AI 泡沫等）。核心机制：24 个零 API 密钥数据提供方并行抓取，每个信号先在代码中算成 SignalCard（数值、数据日期、7/30 天变化、方向、陈旧标记），模型只做解读不做算术；按 24 源信号图谱路由、分层加权证据、报告以可证伪条件收尾。附 Python 包与 CLI。限制：22/24 提供方仅用标准库，Yahoo 相关功能需 yfinance（经 uv 自动供给）。
+以 SKILL.md 形式发布的 agent 技能：内置 24 个零 API key 的免费数据源（Polymarket、Kalshi、FRED、CFTC、CBOE、NY Fed、Hyperliquid 等），供 Claude Code、Cursor、Codex、Gemini CLI 等 agent 读取预测市场赔率与宏观数据。核心机制是把数值计算留在 Python 代码中，生成带数据日期、陈旧标记、7/30 天变化与方向的确定性 SignalCard，避免模型做算术；另提供 8 个预设主题快照和可独立使用的 Python 包与 CLI。运行要求 Python 3.10+，22 个源仅用标准库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 24 个数据源全部免费且不需要 API 密钥
-- 信号在代码中确定性计算为 SignalCard，模型不自行做数值运算
-- 8 个预设主题快照一次并行抓取（recession/gold/btc_crypto/ai_bubble 等）
-- 提供 pip 安装的 Python 包与 digital-oracle CLI
+- 24 个免费数据源，全部无需 API key
+- SignalCard 机制：数值变化在代码中确定性计算，附带 [STALE] 陈旧标记
+- 8 个预设主题快照（recession/gold/ai_bubble 等）一次并行取数
+- 可脱离 agent 作为 Python 包和 CLI 使用（pip install .）
 
 ## 适用场景
 
-- 问 agent「明年美国衰退概率是多少」并要求给出带日期证据的报告
-- 快速查看黄金、BTC、中国宏观等主题的市场定价快照
-- 将同一数据源作为 Python 库或命令行工具独立使用
+- 让 Claude Code 或 Cursor 直接查询 Polymarket/Kalshi 赔率并生成分析
+- 检查衰退、美联储利率、黄金、AI 泡沫等主题的市场定价
+- 把 FRED、CFTC 等宏观数据接入自己的 agent 工作流
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **An Agent Skill that answers "what are the odds?" from market prices instead of opinions.**
-> L19: Ask your agent *"Will the US enter a recession next year?"* and most will summarise the news. Digital Oracle makes 
-> L51: **Requirements:** Python 3.10+. Twenty-two of the twenty-four providers — and all signal cards, topic snapshots and
+> L7: **A prediction market and macro forecasting skill for AI agents. Compare Polymarket and Kalshi odds with signals fro
+> L29: That one command works for Claude Code, Cursor, Codex, Gemini CLI and other agents — add `-a claude-code` (or anoth
+> L49: **Requirements:** Python 3.10+. Twenty-two of the twenty-four providers — and all signal cards, topic snapshots and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0384a60757fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `731239e597db` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AInVFX/ainvfx-paintaplate
 
-⭐ 282 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/AInVFX/ainvfx-paintaplate) · [官网](www.ainvfx.com/open-source/) · 组织维护
+⭐ 286 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/AInVFX/ainvfx-paintaplate) · [官网](www.ainvfx.com/open-source/) · 组织维护
 
 **给 VFX 合成师的 ComfyUI 节点包：首帧涂抹让擦除/添加/重打光贯穿整个镜头**
 

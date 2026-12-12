@@ -1,6 +1,6 @@
 # AbsoluteMode/whytap
 
-⭐ 15 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
 
 **Mac 刘海区一站式工具：听写/会议纪要/Agent/截图等合于一体**
 

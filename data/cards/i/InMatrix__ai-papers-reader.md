@@ -1,6 +1,6 @@
 # InMatrix/ai-papers-reader
 
-⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/InMatrix/ai-papers-reader) · [官网](https://ai-papers-reader.taodong.net/) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/InMatrix/ai-papers-reader) · [官网](https://ai-papers-reader.taodong.net/) · 个人维护
 
 **为研究者生成每周 AI 论文个性化摘要的 agent**
 

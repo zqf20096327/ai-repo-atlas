@@ -1,6 +1,6 @@
 # vercel/streamdown
 
-⭐ 5,810 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/vercel/streamdown) · [官网](https://streamdown.ai) · 组织维护
+⭐ 5,812 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/vercel/streamdown) · [官网](https://streamdown.ai) · 组织维护
 
 **为 AI 流式输出设计的 Markdown React 渲染组件**
 

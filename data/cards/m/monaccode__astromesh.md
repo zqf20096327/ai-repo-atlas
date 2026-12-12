@@ -1,6 +1,6 @@
 # monaccode/astromesh
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/monaccode/astromesh) · [官网](https://monaccode.github.io/astromesh/) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/monaccode/astromesh) · [官网](https://monaccode.github.io/astromesh/) · 个人维护
 
 **面向开发者的多模型 AI agent 运行时，YAML 定义+API 部署**
 

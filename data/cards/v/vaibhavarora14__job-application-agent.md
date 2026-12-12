@@ -1,6 +1,6 @@
 # vaibhavarora14/job-application-agent
 
-⭐ 185 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vaibhavarora14/job-application-agent) · [官网](https://jobappagent.com) · 个人维护
+⭐ 185 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vaibhavarora14/job-application-agent) · [官网](https://jobappagent.com) · 个人维护
 
 **面向求职者的 AI 投递 Agent：按规则搜索、匹配简历并跟踪投递**
 

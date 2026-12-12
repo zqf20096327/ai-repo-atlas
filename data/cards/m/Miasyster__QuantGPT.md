@@ -1,6 +1,6 @@
 # Miasyster/QuantGPT
 
-⭐ 533 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Miasyster/QuantGPT) · 个人维护 · 中文 README
+⭐ 534 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Miasyster/QuantGPT) · 个人维护 · 中文 README
 
 **LLM Agent 自治挖掘、回测并验证 A 股 alpha 因子的研究引擎**
 

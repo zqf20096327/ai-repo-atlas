@@ -1,6 +1,6 @@
 # li4nee/Ailoom
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/li4nee/Ailoom) · [官网](https://li4nee.github.io/Ailoom/) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/li4nee/Ailoom) · [官网](https://li4nee.github.io/Ailoom/) · 个人维护
 
 **自托管 AI 客服系统：知识库问答、人工接管与共享收件箱**
 

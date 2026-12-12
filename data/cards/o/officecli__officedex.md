@@ -1,10 +1,10 @@
 # officecli/officedex
 
-⭐ 1,067 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officecli.io) · 组织维护 · 中文 README
+⭐ 1,067 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officecli.io) · 组织维护 · 中文 README
 
-**面向办公用户的桌面应用：一句话生成 Word/PPT/Excel 文档**
+**面向文档用户的 AI 原生桌面 Office 生成工作台**
 
-OfficeDex 是 OfficeCLI 命令行工具的桌面 GUI 外壳，基于 Wails（Go 后端 + React 前端）构建。用户输入自然语言后，由解耦的 officecli 子进程（JSON-RPC 通信）生成原生 .docx/.pptx/.xlsx 文件，支持行内预览（无需安装 Office）、图片输入、多 agent 协作（规划/写作/排版分工）与跨会话样式记忆。LLM 需用户自行配置（OpenAI/Anthropic/Azure 兼容协议或本地模型），默认本地运行，生成需联网或本地模型。提供 macOS/Windows 安装包，Linux 需从源码运行。
+OfficeCLI 命令行工具的官方桌面应用，通过自然语言生成 .docx/.pptx/.xlsx/.pdf 文件。机制上原生处理 OOXML 格式（不经过 HTML 中间层），带跨会话的风格记忆与多 Agent 协作（规划结构/撰写内容/处理格式），支持图片输入的视觉理解、DOCX/PPTX/XLSX/PDF 内联预览（基于 docx-preview/pdfjs-dist/xlsx）、生成过程中实时流式交互与追问。桌面与预览完全离线，文档生成需配置 LLM；OfficeCLI 引擎本身为闭源独立分发。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ OfficeDex 是 OfficeCLI 命令行工具的桌面 GUI 外壳，基于 Wails（Go 
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言直接生成原生 OOXML 文件（.docx/.pptx/.xlsx），无中间 HTML
-- DOCX/PPTX/XLSX/PDF 行内预览，无需安装 Office
-- 多 agent 协作（结构规划/内容写作/格式处理）与跨会话样式记忆
-- 可配置任意 LLM：OpenAI 兼容协议、Anthropic、Azure、自托管或本地模型
+- 自然语言直接生成原生 .docx/.pptx/.xlsx，输出即最终文件
+- 内联预览 DOCX/PPTX/XLSX/PDF，无需安装 Office
+- 自定义 LLM 配置：OpenAI 兼容协议/Anthropic/Azure/自托管，含本地模型离线生成
+- 跨会话风格记忆与多 Agent 协作生成
 
 ## 适用场景
 
-- 用一句话生成季度销售分析报告、PPT 与数据表格
-- 本地模型环境下离线生成办公文档
-- 上传 .docx/.pdf/.md 素材或截图作为参考生成文档
-- 不打开 Office 即可预览生成的文档
+- 用一句话生成季度销售分析报告等 Word 文档
+- 从内置模板快速产出项目启动、产品发布类幻灯片
+- 不安装 Office 直接预览和交付办公文档
+- 配置本地 Ollama/vLLM 实现完全离线的文档生成
 
 ## 场景标签
 
-`多智能体` `AI 写作` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L85: In one sentence: **Tell it what you want — it generates Word / PPT / Excel for you.**
-> L91: - ⚙️ **Run locally or hosted** — Bring your own LLM (OpenAI / Claude / self-hosted) or use the OfficeCLI hosted run
-> L251: OfficeCLI is the underlying command-line tool (a separate Go repo) that handles actual document generation, LLM ca
+> L83: In one sentence: **Tell it what you want — it generates Word / PPT / Excel for you.**
+> L89: - ⚙️ **Run locally or hosted** — Bring your own LLM (OpenAI / Claude / self-hosted) or use the OfficeCLI hosted run
+> L231: OfficeDex is the open-source desktop workspace. OfficeCLI is a separately
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9266c84c725c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cd57e74330d4` · [字段定义](../../DATASET.md)*

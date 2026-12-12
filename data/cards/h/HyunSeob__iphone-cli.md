@@ -1,6 +1,6 @@
 # HyunSeob/iphone-cli
 
-⭐ 206 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
+⭐ 209 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
 
 **用 AI 代理（Claude/Cursor）通过 MCP 控制和自动化 iPhone 的 CLI 工具**
 

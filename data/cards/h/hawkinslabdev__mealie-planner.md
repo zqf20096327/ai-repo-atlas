@@ -1,6 +1,6 @@
 # hawkinslabdev/mealie-planner
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/hawkinslabdev/mealie-planner) · 组织维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/hawkinslabdev/mealie-planner) · 组织维护
 
 **为 Mealie 用户提供自托管周视图膳食计划应用**
 

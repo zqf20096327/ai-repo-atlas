@@ -1,6 +1,6 @@
 # f1shyondrugs/metis
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/f1shyondrugs/metis) · [官网](https://metis.f1shy312.com) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/f1shyondrugs/metis) · [官网](https://metis.f1shy312.com) · 个人维护
 
 **自托管的 AI Agent 工作台：会话、工具、浏览器与记忆一体化**
 

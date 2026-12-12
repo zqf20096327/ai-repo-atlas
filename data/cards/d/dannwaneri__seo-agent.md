@@ -1,6 +1,6 @@
 # dannwaneri/seo-agent
 
-⭐ 60 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/dannwaneri/seo-agent) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dannwaneri/seo-agent) · 个人维护
 
 **本地 SEO 审计 agent：真实浏览器巡检与多引擎 AI 引用追踪**
 

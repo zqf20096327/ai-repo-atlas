@@ -1,6 +1,6 @@
 # 0PeterAdel/free-device-to-mcp
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · [官网](https://0peteradel.github.io/free-device-to-mcp/) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · [官网](https://0peteradel.github.io/free-device-to-mcp/) · 个人维护
 
 **自托管 MCP 桥，把 ChatGPT 接到本机执行命令与读文件**
 

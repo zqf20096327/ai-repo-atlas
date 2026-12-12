@@ -1,6 +1,6 @@
 # cameleonnbss/Portable-USB-AI-Studio
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cameleonnbss/Portable-USB-AI-Studio) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cameleonnbss/Portable-USB-AI-Studio) · 个人维护
 
 **从 U 盘运行的完全离线本地 AI 工作室（文生图/聊天/语音）**
 

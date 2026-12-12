@@ -1,6 +1,6 @@
 # hexabot-ai/Hexabot
 
-⭐ 1,166 · TypeScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/hexabot-ai/Hexabot) · [官网](https://docs.hexabot.ai) · 组织维护
+⭐ 1,166 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hexabot-ai/Hexabot) · [官网](https://docs.hexabot.ai) · 组织维护
 
 **给开发者的 AI 工作流自动化平台：YAML 构建跨渠道 agentic 工作流**
 

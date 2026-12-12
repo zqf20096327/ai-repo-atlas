@@ -1,6 +1,6 @@
 # hongfaqiu/rokbot
 
-⭐ 313 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
+⭐ 316 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
 
 **自部署私有 AI 助手：六端接入、数据留本地的 Bot 服务器**
 

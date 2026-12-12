@@ -1,6 +1,6 @@
 # xsg22/talktuck
 
-⭐ 6 · Swift · 推送 2026-12-07 · [GitHub](https://github.com/xsg22/talktuck) · [官网](https://talktuck.tech/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 本地录音与转录工具，支持 Agent/MCP 查询定稿**
 

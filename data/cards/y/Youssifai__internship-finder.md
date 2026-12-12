@@ -1,6 +1,6 @@
 # Youssifai/internship-finder
 
-⭐ 10 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/Youssifai/internship-finder) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/Youssifai/internship-finder) · 个人维护
 
 **基于 Claude Code 的求职工作台：评分职位并生成定制申请材料**
 

@@ -1,6 +1,6 @@
 # san-digital/tokspur
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
 **Mac 本地运行 Qwen3.8 Flash-Next 的私有推理引擎**
 

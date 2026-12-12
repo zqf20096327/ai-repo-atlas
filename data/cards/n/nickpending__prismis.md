@@ -1,6 +1,6 @@
 # nickpending/prismis
 
-⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nickpending/prismis) · [官网](https://prismis.io) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nickpending/prismis) · [官网](https://prismis.io) · 个人维护
 
 **本地优先的内容智能守护进程：AI 给 RSS/Reddit/YouTube 信息流评分**
 

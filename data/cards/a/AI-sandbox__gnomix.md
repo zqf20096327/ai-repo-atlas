@@ -1,6 +1,6 @@
 # AI-sandbox/gnomix
 
-⭐ 134 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
 
 **基因组本地祖先推断工具：为遗传数据预测区段祖先来源**
 

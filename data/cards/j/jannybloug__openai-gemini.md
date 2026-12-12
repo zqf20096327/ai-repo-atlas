@@ -1,6 +1,6 @@
 # jannybloug/openai-gemini
 
-⭐ 34 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/jannybloug/openai-gemini) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/jannybloug/openai-gemini) · 个人维护
 
 **把 Gemini API 代理为 OpenAI 兼容接口的 serverless 转发层**
 

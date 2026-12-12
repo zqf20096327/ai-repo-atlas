@@ -1,6 +1,6 @@
 # PKU-DAIR/AutoSci
 
-⭐ 1,746 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
+⭐ 1,748 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
 
 **面向科研人员的持久化研究 Agent：覆盖读文献到写论文全流程**
 

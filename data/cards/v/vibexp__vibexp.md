@@ -1,6 +1,6 @@
 # vibexp/vibexp
 
-⭐ 18 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vibexp/vibexp) · [官网](https://vibexp.io) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vibexp/vibexp) · [官网](https://vibexp.io) · 组织维护
 
 **团队共享 AI 知识库：让所有 AI 工具读写同一份上下文**
 

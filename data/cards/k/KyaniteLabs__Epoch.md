@@ -1,6 +1,6 @@
 # KyaniteLabs/Epoch
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/KyaniteLabs/Epoch) · [官网](https://kyanitelabs.github.io/Epoch/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/KyaniteLabs/Epoch) · [官网](https://kyanitelabs.github.io/Epoch/) · 组织维护
 
 **给 AI agent 提供时间估算工具的 MCP 服务器**
 

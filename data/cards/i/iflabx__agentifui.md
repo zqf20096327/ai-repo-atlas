@@ -1,6 +1,6 @@
 # iflabx/agentifui
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/iflabx/agentifui) · [官网](https://www.agentifui.com) · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/iflabx/agentifui) · [官网](https://www.agentifui.com) · 组织维护
 
 **面向企业的 Dify/LangChain 应用统一 Web UI**
 

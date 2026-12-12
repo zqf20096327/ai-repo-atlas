@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 97 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 97 · Dart · MIT · 推送 2026-12-12 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **给 Flutter/Dart 开发者的端侧 LLM 推理库**
 

@@ -1,6 +1,6 @@
 # phodal/coca
 
-⭐ 989 · Go · MPL-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/phodal/coca) · [官网](https://coca.migration.ink/) · 个人维护 · 中文 README
+⭐ 988 · Go · MPL-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/phodal/coca) · [官网](https://coca.migration.ink/) · 个人维护 · 中文 README
 
 **遗留系统重构与分析工具箱：调用图、坏味道、依赖与 Git 分析**
 

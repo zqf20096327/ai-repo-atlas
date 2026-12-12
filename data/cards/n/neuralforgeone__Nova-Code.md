@@ -1,6 +1,6 @@
 # neuralforgeone/Nova-Code
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/neuralforgeone/Nova-Code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的桌面应用：并行运行多个 AI 编码代理并管理其产出**
 
@@ -11,7 +11,7 @@ Tauri + Rust + SolidJS 构建的桌面应用，用于并行运行 AI 编码代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # aitomatic/semikong
 
-⭐ 446 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/aitomatic/semikong) · 组织维护
+⭐ 445 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/aitomatic/semikong) · 组织维护
 
 **面向半导体行业的开源领域语言模型与本体知识图谱项目**
 

@@ -1,6 +1,6 @@
 # RouteWorks/RouterArena
 
-⭐ 166 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RouteWorks/RouterArena) · [官网](https://routeworks.github.io/) · 组织维护
+⭐ 167 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RouteWorks/RouterArena) · [官网](https://routeworks.github.io/) · 组织维护
 
 **LLM 路由器的开源评测平台与实时排行榜**
 

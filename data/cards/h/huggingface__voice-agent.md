@@ -1,6 +1,6 @@
 # huggingface/voice-agent
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/voice-agent) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/voice-agent) · 组织维护
 
 **桌面像素吉祥物语音助手，语音启动和管理编程代理任务**
 

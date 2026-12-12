@@ -1,6 +1,6 @@
 # langwatch/langwatch
 
-⭐ 5,074 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/langwatch/langwatch) · [官网](https://langwatch.ai) · 组织维护
+⭐ 5,074 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langwatch/langwatch) · [官网](https://langwatch.ai) · 组织维护
 
 **AI 平台团队的 Agent 观测与评测开源平台**
 

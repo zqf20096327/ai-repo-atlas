@@ -1,6 +1,6 @@
 # tiborequiem/framelens
 
-⭐ 52 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
+⭐ 58 · Jupyter Notebook · 推送 2026-12-11 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
 
 **逐句检测新闻媒体偏见的可解释机器学习工作台**
 

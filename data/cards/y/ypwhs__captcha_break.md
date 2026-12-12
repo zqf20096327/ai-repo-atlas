@@ -1,6 +1,6 @@
 # ypwhs/captcha_break
 
-⭐ 2,818 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ypwhs/captcha_break) · 个人维护 · 中文 README
+⭐ 2,819 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ypwhs/captcha_break) · 个人维护 · 中文 README
 
 **深度学习破解 captcha 验证码的教程代码**
 

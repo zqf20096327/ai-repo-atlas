@@ -1,10 +1,10 @@
 # strands-agents/samples
 
-⭐ 965 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/samples) · [官网](https://strandsagents.com) · 组织维护
+⭐ 964 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/samples) · [官网](https://strandsagents.com) · 组织维护
 
-**Strands Agents SDK 的示例集：帮开发者上手构建 AI Agent**
+**Strands Agents SDK 的官方示例与教程仓库**
 
-Strands Agents 官方示例仓库，收录 Python 与 TypeScript 两种 SDK 的可运行示例，按 8 个目录组织：SDK 教程、Lambda/Fargate/AgentCore 部署模式、AWS 服务与数据库集成、金融/医疗/零售等行业用例、Agentic RAG 等架构模式、评测教程、全栈 UX 演示，以及边缘设备与机器人集成。README 提供虚拟环境创建、pip/uv/npm 安装与首个 Agent 示例代码，并声明示例仅用于演示与教学，投入生产前需自行补充安全与测试流程。
+Strands Agents 的示例仓库，覆盖 Python、TypeScript、Rust 三种 SDK，按 learn/deploy/integrate/industry/technical/evaluate/ux-demos/edge 等目录组织演示与教学样例；含 25 课的端到端客服 Agent 构建路径。仓库明确声明示例仅用于演示与教学，不用于生产环境，生产前需自行做安全与测试；许多样例需按各自 README 与 requirements.txt 安装额外依赖。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Strands Agents 官方示例仓库，收录 Python 与 TypeScript 两种 SDK 的�
 
 ## 能力要点
 
-- Python 与 TypeScript 双 SDK 示例，首个 Agent 仅需数行代码
-- 覆盖部署（Lambda/Fargate/AgentCore）、集成、评测、边缘/机器人等 8 类目录
-- 支持 pip 与 uv 两种 Python 安装路径
-- 官方声明示例仅供演示教学，不建议直接用于生产
+- Python、TypeScript、Rust 三语言 SDK 示例
+- 25 课端到端客服 Agent 教程（Learn/Integrate/Deploy/Operate/Extend）
+- 按 8 类场景组织的 Python 示例目录（含 Agentic RAG、边缘设备、行业用例）
+- 声明示例仅限演示与教学用途
 
 ## 适用场景
 
-- 按教程逐步学习 Strands Agents SDK 的基础与多 Agent 系统
-- 参考行业用例示例搭建金融、医疗、零售领域的 Agent 应用
-- 查阅 Agentic RAG 等架构模式的参考实现
-- 了解 Agent 在 Lambda/Fargate/AgentCore 上的部署方式
+- 照着示例学习用 Strands SDK 构建第一个 AI Agent
+- 参考部署样例把 Agent 跑到 Lambda/Fargate/AgentCore
+- 查找行业与架构模式（如 Agentic RAG）的参考实现
 
 ## 场景标签
 
-`教程课程` `多智能体` `RAG` `模型评测` · 领域:Agent 开发
+`教程课程` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L29: Welcome to the Strands Agents Samples repository!
+> L31: Explore easy-to-use examples to get started with Strands Agents.
 > L33: The examples in this repository are for **demonstration and educational purposes** only. They demonstrate concepts 
-> L135: - **01-learn** - SDK tutorials covering fundamentals, multi-agent systems, and streaming
+> L147: - **01-learn** - SDK tutorials covering fundamentals, multi-agent systems, and streaming
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `3c0483268723` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `d8df7e0bb8e4` · [字段定义](../../DATASET.md)*

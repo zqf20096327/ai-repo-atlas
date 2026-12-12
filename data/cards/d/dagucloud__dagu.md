@@ -1,6 +1,6 @@
 # dagucloud/dagu
 
-⭐ 4,804 · Go · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
+⭐ 4,809 · Go · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
 **给非编排岗团队的单二进制工作流编排器，YAML 定义 DAG**
 

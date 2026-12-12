@@ -1,6 +1,6 @@
 # cloudflare/agents
 
-⭐ 6,257 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cloudflare/agents) · [官网](https://developers.cloudflare.com/agents/) · 组织维护
+⭐ 6,260 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cloudflare/agents) · [官网](https://developers.cloudflare.com/agents/) · 组织维护
 
 **在 Cloudflare 上构建部署有状态 AI Agent 的 SDK**
 

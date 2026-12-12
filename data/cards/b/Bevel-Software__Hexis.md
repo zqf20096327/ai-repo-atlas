@@ -1,6 +1,6 @@
 # Bevel-Software/Hexis
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
+⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
 
 **自托管 Git 化平台：集中管理组织 AI agent 的技能与权限**
 

@@ -1,6 +1,6 @@
 # AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio
 
-⭐ 175 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio) · 组织维护
+⭐ 176 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio) · 组织维护
 
 **低显存 NVIDIA GPU 上的多模型 LoRA 训练工作台**
 

@@ -1,6 +1,6 @@
 # bravenewxyz/agent-c
 
-⭐ 445 · C · 推送 2026-03-05 · [GitHub](https://github.com/bravenewxyz/agent-c) · [官网](https://bravenew.xyz) · 个人维护
+⭐ 444 · C · 推送 2026-03-05 · [GitHub](https://github.com/bravenewxyz/agent-c) · [官网](https://bravenew.xyz) · 个人维护
 
 **C 语言编写的超轻量 AI Agent，接入 OpenRouter 执行 shell 命令**
 

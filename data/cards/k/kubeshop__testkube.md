@@ -1,6 +1,6 @@
 # kubeshop/testkube
 
-⭐ 1,692 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/kubeshop/testkube) · [官网](https://testkube.io) · 组织维护
+⭐ 1,692 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/kubeshop/testkube) · [官网](https://testkube.io) · 组织维护
 
 **在 Kubernetes 集群中编排、执行与分析各类测试的平台**
 

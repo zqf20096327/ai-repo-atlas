@@ -1,6 +1,6 @@
 # PDykun/fbc-gui
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/PDykun/fbc-gui) · [官网](https://pashka.eu/fbc_gui/) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/PDykun/fbc-gui) · [官网](https://pashka.eu/fbc_gui/) · 个人维护
 
 **面向电子书用户的桌面 FB2/INPX 书库与格式转换工作台**
 

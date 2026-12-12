@@ -1,6 +1,6 @@
 # ykarapazar/fontes
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护 · 中文 README
 
 **MCP 服务器：让 AI 应用实时检索 130 个司法辖区的判例与法规**
 

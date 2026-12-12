@@ -1,6 +1,6 @@
 # vectara/hallucination-leaderboard
 
-⭐ 3,335 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/vectara/hallucination-leaderboard) · [官网](https://vectara.com) · 组织维护
+⭐ 3,334 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/vectara/hallucination-leaderboard) · [官网](https://vectara.com) · 组织维护
 
 **评估 LLM 摘要文档时产生幻觉频率的排行榜**
 

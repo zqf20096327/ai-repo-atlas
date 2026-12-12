@@ -1,6 +1,6 @@
 # ZeZhan/aurix-ai-agent
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ZeZhan/aurix-ai-agent) · [官网](https://zezhan.github.io/aurix-ai-agent/) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ZeZhan/aurix-ai-agent) · [官网](https://zezhan.github.io/aurix-ai-agent/) · 个人维护 · 中文 README
 
 **VS Code 中用 Copilot+MCP 生成、编译、烧写 AURIX 固件的助手**
 

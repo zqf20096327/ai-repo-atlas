@@ -1,6 +1,6 @@
 # ashlesh-t/cognirepo
 
-⭐ 17 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ashlesh-t/cognirepo) · [官网](https://ashlesh-t.github.io/cognirepo-site/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ashlesh-t/cognirepo) · [官网](https://ashlesh-t.github.io/cognirepo-site/) · 个人维护
 
 **AI 编码代理的本地记忆与仓库索引基础设施（MCP 工具）**
 

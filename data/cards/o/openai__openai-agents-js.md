@@ -1,6 +1,6 @@
 # openai/openai-agents-js
 
-⭐ 4,082 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openai/openai-agents-js) · [官网](https://openai.github.io/openai-agents-js/) · 组织维护
+⭐ 4,087 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/openai/openai-agents-js) · [官网](https://openai.github.io/openai-agents-js/) · 组织维护
 
 **JS/TS 多智能体工作流与语音智能体开发框架**
 

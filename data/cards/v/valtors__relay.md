@@ -1,6 +1,6 @@
 # valtors/relay
 
-⭐ 12 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/valtors/relay) · [官网](https://valtors.github.io/relay) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/valtors/relay) · [官网](https://valtors.github.io/relay) · 个人维护
 
 **单一 Go 二进制的 MCP 服务器：40 个工具供 AI agent 调用**
 

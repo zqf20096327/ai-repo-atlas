@@ -1,6 +1,6 @@
 # RecursiveIntell/turbo-quant
 
-⭐ 28 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RecursiveIntell/turbo-quant) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RecursiveIntell/turbo-quant) · 组织维护
 
 **Rust 向量压缩 sidecar 编解码库：近似候选生成+精确重排**
 

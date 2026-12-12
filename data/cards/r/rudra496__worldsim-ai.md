@@ -1,6 +1,6 @@
 # rudra496/worldsim-ai
 
-⭐ 16 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/rudra496/worldsim-ai) · [官网](https://rudra496.github.io/worldsim-ai/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rudra496/worldsim-ai) · [官网](https://rudra496.github.io/worldsim-ai/) · 个人维护
 
 **AI 驱动的数字孪生仿真平台：建模预测优化现实系统**
 

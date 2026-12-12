@@ -1,6 +1,6 @@
 # Alphainfix/AlphainZ
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Alphainfix/AlphainZ) · [官网](https://alphain.app/z/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Alphainfix/AlphainZ) · [官网](https://alphain.app/z/) · 个人维护 · 中文 README
 
 **Zotero 内的文献研究助手，用你自己的模型与 API key**
 

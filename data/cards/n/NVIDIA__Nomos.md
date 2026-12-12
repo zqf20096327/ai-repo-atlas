@@ -1,6 +1,6 @@
 # NVIDIA/Nomos
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
 
 **给 AI Agent 的操作审批层：按上下文审查动作并签发执行凭证**
 

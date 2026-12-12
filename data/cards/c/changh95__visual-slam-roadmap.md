@@ -1,6 +1,6 @@
 # changh95/visual-slam-roadmap
 
-⭐ 1,842 · Astro · MIT · 推送 2026-12-08 · [GitHub](https://github.com/changh95/visual-slam-roadmap) · [官网](https://www.cv-learn.com/visual-slam-roadmap/) · 个人维护
+⭐ 1,843 · Astro · MIT · 推送 2026-12-08 · [GitHub](https://github.com/changh95/visual-slam-roadmap) · [官网](https://www.cv-learn.com/visual-slam-roadmap/) · 个人维护
 
 **面向初学者的 Visual-SLAM 学习路线图与主题清单**
 

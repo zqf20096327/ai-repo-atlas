@@ -1,6 +1,6 @@
 # ythx-101/x-tweet-fetcher
 
-⭐ 1,026 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/x-tweet-fetcher) · [官网](https://github.com/ythx-101/openclaw-qa) · 个人维护 · 中文 README
+⭐ 1,028 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/x-tweet-fetcher) · [官网](https://github.com/ythx-101/openclaw-qa) · 个人维护 · 中文 README
 
 **免登录免 API 给 AI agent 抓取推特内容的 CLI/库**
 

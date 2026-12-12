@@ -1,6 +1,6 @@
 # fmind/mlops-coding-skills
 
-⭐ 23 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fmind/mlops-coding-skills) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 24 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fmind/mlops-coding-skills) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **配套 MLOps 课程的教学用 Agent Skills 集合（7 个技能）**
 

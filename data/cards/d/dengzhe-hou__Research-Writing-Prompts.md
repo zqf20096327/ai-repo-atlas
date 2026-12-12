@@ -1,6 +1,6 @@
 # dengzhe-hou/Research-Writing-Prompts
 
-⭐ 28 · Python · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/dengzhe-hou/Research-Writing-Prompts) · [官网](https://dengzhe-hou.github.io/Research-Writing-Prompts/) · 个人维护 · 中文 README
+⭐ 29 · Python · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/dengzhe-hou/Research-Writing-Prompts) · [官网](https://dengzhe-hou.github.io/Research-Writing-Prompts/) · 个人维护 · 中文 README
 
 **面向科研人员的论文写作 Prompt 合集：26 类任务、47 条模板**
 

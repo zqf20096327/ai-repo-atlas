@@ -1,6 +1,6 @@
 # Ontos-AI/knowhere
 
-⭐ 4,311 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Ontos-AI/knowhere) · [官网](https://knowhereto.ai) · 组织维护 · 中文 README
+⭐ 4,315 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Ontos-AI/knowhere) · [官网](https://knowhereto.ai) · 组织维护 · 中文 README
 
 **给 AI Agent 和 RAG 提供结构化文档解析与检索的文档智能基础设施**
 

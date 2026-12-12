@@ -1,6 +1,6 @@
 # weijt606/anti-vibe-writing
 
-⭐ 139 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/weijt606/anti-vibe-writing) · 个人维护 · 中文 README
+⭐ 139 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/weijt606/anti-vibe-writing) · 个人维护 · 中文 README
 
 **给 agent 用的去 AI 味写作技能：去除模板腔保留原意**
 

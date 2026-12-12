@@ -1,6 +1,6 @@
 # nailuoGG/anki-mcp-server
 
-⭐ 258 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/nailuoGG/anki-mcp-server) · 个人维护
+⭐ 258 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/nailuoGG/anki-mcp-server) · 个人维护
 
 **让 LLM 通过 MCP 操作 Anki 记忆卡片库的服务器**
 

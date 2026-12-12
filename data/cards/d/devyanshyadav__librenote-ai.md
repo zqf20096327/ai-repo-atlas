@@ -1,6 +1,6 @@
 # devyanshyadav/librenote-ai
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devyanshyadav/librenote-ai) · [官网](https://librenote-ai.vercel.app) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devyanshyadav/librenote-ai) · [官网](https://librenote-ai.vercel.app) · 个人维护
 
 **自托管的 NotebookLM 替代品：上传资料对话并生成学习产物**
 

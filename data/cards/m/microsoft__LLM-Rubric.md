@@ -1,6 +1,6 @@
 # microsoft/LLM-Rubric
 
-⭐ 46 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/microsoft/LLM-Rubric) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/microsoft/LLM-Rubric) · 组织维护
 
 **面向研究者的 LLM 文本多维评估框架（ACL 2024 论文代码）**
 

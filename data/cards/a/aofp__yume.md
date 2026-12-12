@@ -1,6 +1,6 @@
 # aofp/yume
 
-⭐ 155 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 组织维护
+⭐ 155 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 组织维护
 
 **多 agent CLI 的桌面工作台：并排管理 Claude Code 等会话**
 

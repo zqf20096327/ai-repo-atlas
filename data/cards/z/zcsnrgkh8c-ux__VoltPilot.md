@@ -1,6 +1,6 @@
 # zcsnrgkh8c-ux/VoltPilot
 
-⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zcsnrgkh8c-ux/VoltPilot) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zcsnrgkh8c-ux/VoltPilot) · 个人维护 · 中文 README
 
 **面向 AI Agent 的零许可证 OpenDSS 配电网计算 MCP 服务器**
 

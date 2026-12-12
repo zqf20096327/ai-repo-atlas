@@ -1,6 +1,6 @@
 # getan/golder
 
-⭐ 33 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
+⭐ 33 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
 **开源 Go AI 编码 agent，覆盖桌面 GUI、Android 与终端/CLI**
 

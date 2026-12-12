@@ -1,6 +1,6 @@
 # software-mansion/runntime
 
-⭐ 132 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
+⭐ 132 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
 
 **在浏览器/Electron/React Native 本地 GPU 运行 AI 模型的引擎**
 

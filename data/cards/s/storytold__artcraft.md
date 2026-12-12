@@ -1,10 +1,10 @@
 # storytold/artcraft
 
-⭐ 43,458 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/storytold/artcraft) · [官网](https://getartcraft.com) · 组织维护
+⭐ 43,538 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/storytold/artcraft) · [官网](https://getartcraft.com) · 组织维护
 
-**面向艺术家/设计师/电影人的 AI 图像与视频创作 IDE**
+**面向艺术家与电影人的 AI 图像视频创作 IDE**
 
-ArtCraft 是用于交互式 AI 图像与视频创作的桌面 IDE：用户先通过 2D 画布合成、3D 场景搭建（图像转 3D 网格、角色摆姿、场景分镜、背景移除）控制构图与镜头，再调用多种图像/视频/音频/3D 模型生成结果；也可直接用文本提示生成图像与视频。支持 Grok、Midjourney、Sora、World Labs 等服务商及多家族模型（部分标注禁用或桌面端不可用）。提供 Windows/macOS/Linux 稳定版安装包、多种 Linux 打包格式与源码构建路径，代码以 MIT 或 Apache-2.0 双许可发布。
+ArtCraft 是一个交互式 AI 图像与视频创作 IDE：用户可在 2D 画布合成、3D 场景中布景（角色摆姿、镜头定位、kitbashing 场景搭建），再调用多种模型生成图像、视频、音乐音效、3D 网格与世界（Gaussian splats）。内置 Image to Location、Image to 3D Mesh、Character Identity Transfer 等工艺功能，支持文本提示、提示编辑、蒙版与 inpainting 画布编辑。提供 Windows/macOS/Linux 安装包及源码构建。
 
 ## 筛选速览
 
@@ -25,26 +25,25 @@ ArtCraft 是用于交互式 AI 图像与视频创作的桌面 IDE：用户先通
 
 ## 能力要点
 
-- 2D 画布与 3D 场景搭建工具（图像转 3D 网格、角色摆姿、Kitbashing 分镜）
-- 多服务商模型接入：图像、视频、音乐/音效、3D 网格、Gaussian splats 世界生成
-- 画布式图像编辑：绘图、遮罩与 inpainting 控制修改区域
-- 提供 Windows/macOS/Linux 安装包及 AppImage/DEB/RPM/Arch/Flatpak 打包
+- 2D 合成与 3D 布景工具（摆姿、镜头、kitbashing）先行于生成
+- 多模型接入：图像、视频、音乐音效、3D 网格、世界生成
+- 画布编辑支持绘制、蒙版与 inpainting
+- MIT 或 Apache-2.0 双许可
 
 ## 适用场景
 
-- 生成前先用 3D 场景控制构图、角色身份与机位
-- 用文本提示在多种图像/视频模型间探索创意
-- 将图像生成为可摆位旋转的 3D 物体并规划多镜头
+- 为角色在一致环境中规划多个镜头
+- 通过 3D 布景精确控制构图与镜头位置再生成
+- 将图像转为可摆放旋转的 3D 物体
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L21: ArtCraft is the IDE for interactive AI image and video creation. Compose in 2D, stage scenes in 3D, and choose the 
-> L56: |Provider|Models and workflows|
-> L116: - Stable releases for Windows, macOS, and Linux
+> L54: ## Models and Providers Supported within ArtCraft
 
 ## 星数曲线
 
@@ -60,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f19607f82bda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3b907e18c6bd` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # coko7/latuicon
 
-⭐ 57 · Rust · MIT · 推送 2026-11-06 · [GitHub](https://github.com/coko7/latuicon) · 个人维护
+⭐ 57 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/coko7/latuicon) · 个人维护
 
 **终端里的图标选择器：emoji/颜文字/Unicode/Nerd Font**
 

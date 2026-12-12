@@ -1,10 +1,10 @@
 # apify/apify-mcp-server
 
-⭐ 20,297 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
+⭐ 20,430 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
 
-**给 AI agent 提供 Apify 网页抓取与自动化工具的 MCP 服务器**
+**让 AI agent 接入 Apify 数千抓取/自动化工具的 MCP 服务器**
 
-Apify 官方 MCP 服务器，把 Apify Store 上数千个 Actor（抓取、爬虫、浏览器自动化工具）以 MCP 工具形式暴露给 AI agent。agent 通过 search-actors 搜索、fetch-actor-details 查看输入/输出模式与定价、call-actor 运行、get-dataset-items 读取结果，无需为每个网站单独装 MCP 服务器。支持托管端点（OAuth/Bearer token）与本地 stdio（npx，Node.js 22+）两种运行方式，工具集默认加载 actors 与 docs 类别，其余按类别或工具名选择加入。
+Apify 官方的 Model Context Protocol 服务器，托管端点为 https://mcp.apify.com，也可通过 npx 本地以 stdio 运行。agent 通过 search-actors、fetch-actor-details、call-actor、get-dataset-items 四步搜索 Apify Store、查看输入模式与定价、运行 Actor 并读取结构化结果；工具按类别或名称选择加载，支持暴露单个 Actor 为独立工具，以及调用自带 MCP 服务器的 Actor。托管模式用 OAuth 或 Bearer token 认证，本地模式用 APIFY_TOKEN 环境变量或 Apify CLI 登录。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Apify 官方 MCP 服务器，把 Apify Store 上数千个 Actor（抓取、爬�
 
 ## 能力要点
 
-- 将数千个 Apify Store Actor 转为 agent 可发现的 MCP 工具
-- search→details→call→get-dataset-items 四步调用流程
-- 托管端点（OAuth）与本地 stdio（npx @apify/actors-mcp-server）双模式
-- 可声明 Actor 输出 schema（JSON Schema，上限 64 KB）供 agent 预知返回结构
+- 四步工具链：搜索 Actor→查看详情→调用→读取数据集结果
+- 托管（Streamable HTTP + OAuth）与本地 stdio 两种运行模式
+- 单个 Actor 可按其输入 schema 自动生成为独立工具
+- 附带 Apify 平台文档搜索、运行/存储管理等 helper 工具
 
 ## 适用场景
 
-- 让 agent 抓取 Google Maps、社交媒体、电商网站数据
+- 让 agent 从社交媒体、搜索引擎、电商等网站抓取数据
 - 为 RAG 抓取网页内容
-- SERP 监控与销售线索获取
-- 统一入口替代为每个网站单独安装抓取类 MCP 服务器
+- agent 自主在 Apify Store 发现并选用合适的工具
 
 ## 场景标签
 
-`网页抓取` `浏览器自动化` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: **The official Apify Model Context Protocol (MCP) server gives AI agents web scraping, data extraction, and browser
 > L23: Your agent searches Apify Store, checks an Actor's input and pricing, runs it, and reads the structured results, so
-> L21: Apify is the marketplace of ready-to-run tools for AI agents. One connection to the Apify MCP server gives your age
+> L138: Actors are serverless programs on the Apify platform. Each one does a specific job, like scraping Google Maps, cra
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c418a84b5ab9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7863cb7833fb` · [字段定义](../../DATASET.md)*

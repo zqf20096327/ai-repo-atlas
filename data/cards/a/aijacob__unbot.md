@@ -1,6 +1,6 @@
 # aijacob/unbot
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aijacob/unbot) · [官网](https://github.com/marketplace/actions/unbot-ai-writing-lint) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aijacob/unbot) · [官网](https://github.com/marketplace/actions/unbot-ai-writing-lint) · 个人维护
 
 **为开发者检测并改写文档中 AI 痕迹文风的 Linter**
 

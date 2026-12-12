@@ -1,6 +1,6 @@
 # johnson7788/TrainPPTAgent
 
-⭐ 532 · Vue · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/johnson7788/TrainPPTAgent) · 个人维护 · 中文 README
+⭐ 531 · Vue · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/johnson7788/TrainPPTAgent) · 个人维护 · 中文 README
 
 **输入主题自动生成套用模板的 PPT 的 AI 应用**
 

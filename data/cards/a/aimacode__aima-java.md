@@ -1,6 +1,6 @@
 # aimacode/aima-java
 
-⭐ 1,622 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-java) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,623 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-java) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **《AI:现代方法》教材算法的 Java 参考实现**
 

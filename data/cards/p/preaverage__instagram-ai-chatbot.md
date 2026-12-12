@@ -1,6 +1,6 @@
 # preaverage/instagram-ai-chatbot
 
-⭐ 64 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/preaverage/instagram-ai-chatbot) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/preaverage/instagram-ai-chatbot) · 个人维护
 
 **用 ChatGPT 自动回复 Instagram 私信的拟人机器人**
 

@@ -1,6 +1,6 @@
 # desplega-ai/ai-toolbox
 
-⭐ 38 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/desplega-ai/ai-toolbox) · [官网](https://desplega.ai) · 组织维护
+⭐ 38 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/desplega-ai/ai-toolbox) · [官网](https://desplega.ai) · 组织维护
 
 **面向 agent 开发者的 AI 开发工具与 Claude Code 插件集合**
 

@@ -1,6 +1,6 @@
 # jrzaurin/pytorch-widedeep
 
-⭐ 1,413 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/jrzaurin/pytorch-widedeep) · 个人维护
+⭐ 1,412 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/jrzaurin/pytorch-widedeep) · 个人维护
 
 **PyTorch 多模态深度学习库：表格数据结合文本与图像建模**
 

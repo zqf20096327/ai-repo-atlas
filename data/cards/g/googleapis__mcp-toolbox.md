@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox
 
-⭐ 17,199 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/googleapis/mcp-toolbox) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 17,205 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/googleapis/mcp-toolbox) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **连接 AI agent/IDE 与企业数据库的开源 MCP 服务器**
 

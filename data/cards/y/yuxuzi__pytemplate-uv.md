@@ -1,6 +1,6 @@
 # yuxuzi/pytemplate-uv
 
-⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
 
 **面向 Python 开发者的 uv 项目脚手架生成器**
 

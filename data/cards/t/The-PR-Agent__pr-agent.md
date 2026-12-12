@@ -1,6 +1,6 @@
 # The-PR-Agent/pr-agent
 
-⭐ 17,008 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/The-PR-Agent/pr-agent) · [官网](https://www.pr-agent.ai) · 组织维护
+⭐ 17,022 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/The-PR-Agent/pr-agent) · [官网](https://www.pr-agent.ai) · 组织维护
 
 **AI 驱动的开源 PR 代码审查 agent，供开发团队自动化审查拉取请求**
 

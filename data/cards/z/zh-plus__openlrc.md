@@ -1,6 +1,6 @@
 # zh-plus/openlrc
 
-⭐ 684 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/zh-plus/openlrc) · [官网](https://zh-plus.github.io/openlrc/) · 个人维护 · 中文 README
+⭐ 685 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/zh-plus/openlrc) · [官网](https://zh-plus.github.io/openlrc/) · 个人维护 · 中文 README
 
 **用 Whisper+LLM 将音频转录翻译为 LRC 字幕的 Python 库**
 

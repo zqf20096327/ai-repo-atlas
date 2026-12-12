@@ -1,6 +1,6 @@
 # luohui1/CETPath
 
-⭐ 232 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/luohui1/CETPath) · [官网](https://yingyu-preview.vercel.app) · 个人维护 · 中文 README
+⭐ 234 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/luohui1/CETPath) · [官网](https://yingyu-preview.vercel.app) · 个人维护 · 中文 README
 
 **面向四六级/考研等考生的纯前端英语真题研习与 AI 背词工作台**
 

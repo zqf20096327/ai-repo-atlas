@@ -1,6 +1,6 @@
 # systasys/skeptopus
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/systasys/skeptopus) · [官网](https://skeptopus.systasys.com/) · 组织维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/systasys/skeptopus) · [官网](https://skeptopus.systasys.com/) · 组织维护
 
 **给 AI 编码代理的声明做本地核验的检查工具**
 

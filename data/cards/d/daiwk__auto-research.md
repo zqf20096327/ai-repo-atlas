@@ -1,6 +1,6 @@
 # daiwk/auto-research
 
-⭐ 53 · Python · 推送 2026-12-11 · [GitHub](https://github.com/daiwk/auto-research) · [官网](https://daiwk.github.io/auto-research/) · 个人维护 · 中文 README
+⭐ 54 · Python · 推送 2026-12-11 · [GitHub](https://github.com/daiwk/auto-research) · [官网](https://daiwk.github.io/auto-research/) · 个人维护 · 中文 README
 
 **给 AI 研究者：410+ 论文代码实现、精读卡片与实验看板**
 

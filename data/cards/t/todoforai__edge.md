@@ -1,6 +1,6 @@
 # todoforai/edge
 
-⭐ 86 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/todoforai/edge) · [官网](https://todofor.ai) · 组织维护
+⭐ 85 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/todoforai/edge) · [官网](https://todofor.ai) · 组织维护
 
 **将本地机器接入 TODO for AI 服务器的连接器，供 agent 执行本地操作**
 

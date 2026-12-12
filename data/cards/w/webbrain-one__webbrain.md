@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,880 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,885 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
-**浏览器扩展 AI agent：在侧栏对话网页并自动化多步操作**
+**面向浏览器用户的 AI 代理扩展：对话页面并自动执行多步任务**
 
-面向 Chrome、Firefox、Edge 的浏览器扩展，在侧栏提供 AI agent：可读取当前页面回答问题（Ask），或执行点击、输入、导航、填表等操作完成任务（Act），Dev 模式还支持读取源码、控制台与可逆页面编辑。支持多种模型来源：托管默认模型、OpenAI 兼容的本地服务器（llama.cpp/Ollama/vLLM 等）及多家云 API。提供多步工具循环、保存工作流、定时与页面监视任务、token 感知上下文压缩。永久安装 Firefox 版需通过 addons.mozilla.org 签名。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI 代理：可读取页面内容、回答提问，或按任务执行点击、输入、导航、表单填写等操作。运行时支持三种 Ask/Act/Dev 模式与本地模型（llama.cpp、Ollama、vLLM 等 OpenAI 兼容服务器）、云端 API 或免配置的托管默认模型。多步代理循环可配置至 195 步，支持保存可复用工作流、定时任务、页面轮询监视与技能加载。安装走各浏览器应用商店，或从源码加载。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- Ask/Act/Dev 三种模式控制 agent 权限，支持 /ask /act /dev 前缀切换
-- 本地模型支持：llama.cpp、Ollama、vLLM、LM Studio、Jan 等 OpenAI 兼容服务器
-- 多步 agent 循环（可配置至 195 步）、可保存/导出/分享的工作流与演示录制（/teach）
-- 经无障碍树读取页面，附 Vision 截图坐标模式与 Act 前计划审批
+- Ask/Act/Dev 三种权限模式，逐步骤上限 195 步的多步代理循环
+- 支持 157 个内置模型提供方卡片（Chromium）与本地 OpenAI 兼容服务器
+- Vision 模式以截图坐标执行操作，仅发送屏幕变化区域
+- 保存工作流、/schedule 定时任务、/watch 页面轮询监视
 
 ## 适用场景
 
-- 让 AI 读取当前页面并总结、提取链接信息
-- 把填表、搜索、导航等多步浏览器操作交给 agent 执行
-- 定时监视页面变化并在条件满足时触发动作
-- 接本地模型在无云 API 的情况下运行浏览器 agent
+- 让 AI 总结当前页面或提取页面中的特定链接
+- 自动填写表单并在多个站点间导航完成任务
+- 定时轮询页面，在满足条件时执行动作
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `3741be19404f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9a236fb74f41` · [字段定义](../../DATASET.md)*

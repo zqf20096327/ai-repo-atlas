@@ -1,6 +1,6 @@
 # impossibleG/phorminx
 
-⭐ 116 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
+⭐ 116 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
 
 **本地优先的 Windows 听写与会议转录笔记应用**
 

@@ -1,6 +1,6 @@
 # deepsleep520/DSHHarness
 
-⭐ 20 · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/deepsleep520/DSHHarness) · [官网](https://github.com/deepsleep520/DSHHarness/releases/latest) · 个人维护 · 中文 README
+⭐ 19 · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/deepsleep520/DSHHarness) · [官网](https://github.com/deepsleep520/DSHHarness/releases/latest) · 个人维护 · 中文 README
 
 **安卓 App：PRoot 沙箱内跑 Alpine Linux 与 AI 编程助手 dsh**
 

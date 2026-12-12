@@ -1,6 +1,6 @@
 # heilcheng/openevals
 
-⭐ 139 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/heilcheng/openevals) · [官网](http://haileycheng.com/openevals/) · 个人维护
+⭐ 138 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/heilcheng/openevals) · [官网](http://haileycheng.com/openevals/) · 个人维护
 
 **给开发者在任意 OpenAI 兼容服务上评测开源权重 LLM 的 Rust 基准套件**
 

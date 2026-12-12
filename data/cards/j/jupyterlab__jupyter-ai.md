@@ -1,6 +1,6 @@
 # jupyterlab/jupyter-ai
 
-⭐ 4,464 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/jupyterlab/jupyter-ai) · [官网](https://jupyter-ai.readthedocs.io/) · 组织维护
+⭐ 4,463 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/jupyterlab/jupyter-ai) · [官网](https://jupyter-ai.readthedocs.io/) · 组织维护
 
 **将 AI agent 接入 JupyterLab 计算笔记本的扩展**
 

@@ -1,6 +1,6 @@
 # paperless-ngx/paperless-ngx
 
-⭐ 49,145 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/paperless-ngx/paperless-ngx) · [官网](http://docs.paperless-ngx.com/) · 组织维护
+⭐ 49,197 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/paperless-ngx/paperless-ngx) · [官网](http://docs.paperless-ngx.com/) · 组织维护
 
 **将纸质文档扫描、索引并归档为可搜索在线档案的文档管理系统**
 

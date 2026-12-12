@@ -1,6 +1,6 @@
 # ashlrai/phantom
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ashlrai/phantom) · [官网](https://phm.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ashlrai/phantom) · [官网](https://phm.dev) · 个人维护
 
 **给开发者的编码 agent 舰队协调工作台**
 

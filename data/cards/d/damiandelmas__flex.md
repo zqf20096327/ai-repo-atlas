@@ -1,6 +1,6 @@
 # damiandelmas/flex
 
-⭐ 20 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
 
 **面向 AI agent 的本地检索工具：把会话/仓库编译成可查询的 SQLite 知识单元**
 

@@ -1,6 +1,6 @@
 # arhxam/coc-agent
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/arhxam/coc-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/arhxam/coc-agent) · 个人维护
 
 **在 Mac 上自动玩部落冲突的 Claude 代理**
 

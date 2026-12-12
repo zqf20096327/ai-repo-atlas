@@ -1,6 +1,6 @@
 # upzare/Waffy
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
 
 **面向浏览器用户的 AI 助手扩展：摘要、写作、研究与自动化**
 

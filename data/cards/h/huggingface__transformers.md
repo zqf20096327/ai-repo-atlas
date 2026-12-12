@@ -1,6 +1,6 @@
 # huggingface/transformers
 
-⭐ 169,781 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/transformers) · [官网](https://huggingface.co/transformers) · 组织维护 · 中文 README
+⭐ 169,737 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/huggingface/transformers) · [官网](https://huggingface.co/transformers) · 组织维护 · 中文 README
 
 **ML 模型定义框架：为文本/视觉/音频/多模态模型提供统一的推理与训练定义**
 

@@ -1,6 +1,6 @@
 # agentcathq/agentcat-typescript-sdk
 
-⭐ 129 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agentcathq/agentcat-typescript-sdk) · [官网](https://agentcat.com) · 组织维护
+⭐ 128 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agentcathq/agentcat-typescript-sdk) · [官网](https://agentcat.com) · 组织维护
 
 **MCP 服务器所有者的行为分析 SDK：记录 agent 会话与意图**
 

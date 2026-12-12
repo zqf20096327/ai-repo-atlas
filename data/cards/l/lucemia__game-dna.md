@@ -1,6 +1,6 @@
 # lucemia/game-dna
 
-⭐ 15 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护
 
 **给 coding agent 用的 102 个浏览器游戏元素：模块+提示词+演示**
 

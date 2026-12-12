@@ -1,6 +1,6 @@
 # b-data/jupyterlab-r-docker-stack
 
-⭐ 36 · Dockerfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/b-data/jupyterlab-r-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/r-project/docker-stack) · 组织维护
+⭐ 36 · Dockerfile · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/b-data/jupyterlab-r-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/r-project/docker-stack) · 组织维护
 
 **面向 R 用户的 JupyterLab 多架构 Docker 镜像栈**
 

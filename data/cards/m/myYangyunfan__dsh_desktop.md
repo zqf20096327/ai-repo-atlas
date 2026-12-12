@@ -1,6 +1,6 @@
 # myYangyunfan/dsh_desktop
 
-⭐ 776 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
+⭐ 773 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
 
 **给 Windows/macOS/Linux 用户的 DeepSeek Harness 开箱即用桌面客户端**
 

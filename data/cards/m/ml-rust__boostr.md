@@ -1,6 +1,6 @@
 # ml-rust/boostr
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
 
 **Rust 编写的 ML 框架：同一份代码运行于 CPU/CUDA/WebGPU**
 

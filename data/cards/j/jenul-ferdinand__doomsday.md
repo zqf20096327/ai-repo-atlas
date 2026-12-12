@@ -1,6 +1,6 @@
 # jenul-ferdinand/doomsday
 
-⭐ 4 · Shell · 推送 2026-10-27 · [GitHub](https://github.com/jenul-ferdinand/doomsday) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **核爆求生指南与离线资料/本地 AI/网状网络工具栈**
 

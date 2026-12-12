@@ -1,6 +1,6 @@
 # 2218342221/llm-post-training-book
 
-⭐ 14 · TeX · 推送 2026-08-01 · [GitHub](https://github.com/2218342221/llm-post-training-book) · [官网](https://2218342221.github.io/llm-post-training-book/) · 个人维护 · 中文 README
+⭐ 15 · TeX · 推送 2026-08-01 · [GitHub](https://github.com/2218342221/llm-post-training-book) · [官网](https://2218342221.github.io/llm-post-training-book/) · 个人维护 · 中文 README
 
 **面向研究生的双语 LLM 后训练教材**
 

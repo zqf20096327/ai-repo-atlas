@@ -1,6 +1,6 @@
 # Greal-dev/goldenbrain
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Greal-dev/goldenbrain) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Greal-dev/goldenbrain) · 个人维护
 
 **本地的 AI 编码 agent 任务编排台：任务即 Markdown 笔记**
 

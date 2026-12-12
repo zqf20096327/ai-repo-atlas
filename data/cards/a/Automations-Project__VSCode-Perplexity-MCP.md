@@ -1,6 +1,6 @@
 # Automations-Project/VSCode-Perplexity-MCP
 
-⭐ 80 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Automations-Project/VSCode-Perplexity-MCP) · [官网](https://www.npmjs.com/package/perplexity-user-mcp) · 组织维护
+⭐ 81 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Automations-Project/VSCode-Perplexity-MCP) · [官网](https://www.npmjs.com/package/perplexity-user-mcp) · 组织维护
 
 **把 Perplexity 账号封装为 MCP 工具的 VS Code 扩展与独立服务器**
 

@@ -1,6 +1,6 @@
 # qwwiwi/codex-cli-telegram-plugin
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
 
 **把 OpenAI Codex CLI 接入私人 Telegram 聊天的桥接服务**
 

@@ -1,6 +1,6 @@
 # Comui520/second-eye
 
-⭐ 28 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Comui520/second-eye) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Comui520/second-eye) · 个人维护 · 中文 README
 
 **闲鱼二手商品盯价工具：关键词监控+AI品相分析+多渠道推送**
 

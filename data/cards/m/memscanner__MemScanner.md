@@ -1,6 +1,6 @@
 # memscanner/MemScanner
 
-⭐ 4 · 推送 2026-11-15 · [GitHub](https://github.com/memscanner/MemScanner) · [官网](https://memscanner.nixiang.tech) · 组织维护 · 中文 README
+⭐ 5 · 推送 2026-11-15 · [GitHub](https://github.com/memscanner/MemScanner) · [官网](https://memscanner.nixiang.tech) · 组织维护 · 中文 README
 
 **给 Android 开发者与安全研究者的内核级内存调试台，可交 AI 操作**
 

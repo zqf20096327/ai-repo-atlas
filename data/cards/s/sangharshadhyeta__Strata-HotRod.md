@@ -1,6 +1,6 @@
 # sangharshadhyeta/Strata-HotRod
 
-⭐ 111 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
+⭐ 113 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
 **在 RTX 3060 12GB 上本地运行 125B MoE 模型的推理引擎分支**
 

@@ -1,6 +1,6 @@
 # byteuser1977/ColaMD-themes
 
-⭐ 81 · CSS · MIT · 推送 2026-12-10 · [GitHub](https://github.com/byteuser1977/ColaMD-themes) · [官网](https://colamd-themes.traesite.cn/) · 个人维护 · 中文 README
+⭐ 101 · CSS · MIT · 推送 2026-12-10 · [GitHub](https://github.com/byteuser1977/ColaMD-themes) · [官网](https://colamd-themes.traesite.cn/) · 个人维护 · 中文 README
 
 **给 ColaMD 用户的 69 套 Markdown 主题与多格式导出工具包**
 

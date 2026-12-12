@@ -1,6 +1,6 @@
 # tensorflow/tflite-micro
 
-⭐ 3,186 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tensorflow/tflite-micro) · 组织维护
+⭐ 3,187 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tensorflow/tflite-micro) · 组织维护
 
 **在微控制器等资源受限嵌入式设备上运行深度学习模型的推理框架**
 

@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-2024
 
-⭐ 16 · Lean · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/formal-papers-2024) · 组织维护
+⭐ 16 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-2024) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **DeepMind 2024 年数学与计算机科学论文的 Lean 4 形式化合集**
 

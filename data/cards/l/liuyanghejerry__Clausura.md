@@ -1,6 +1,6 @@
 # liuyanghejerry/Clausura
 
-⭐ 205 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
+⭐ 205 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
 
 **面向 CI/CD 流水线的 LLM agent 门禁 CLI 工具**
 

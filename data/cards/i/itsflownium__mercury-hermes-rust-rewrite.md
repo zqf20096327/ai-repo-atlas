@@ -1,6 +1,6 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 133 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 167 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
 
 **跨平台桌面 AI 助手的原生 Rust 重写版，含持久记忆**
 

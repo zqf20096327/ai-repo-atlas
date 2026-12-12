@@ -1,6 +1,6 @@
 # Ebony-Vinyl/EAC-Desktop
 
-⭐ 4,044 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) · 组织维护 · 中文 README
+⭐ 4,058 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) · 组织维护 · 中文 README
 
 **面向普通用户的 DeepSeek Harness 桌面 Agent 工作台**
 

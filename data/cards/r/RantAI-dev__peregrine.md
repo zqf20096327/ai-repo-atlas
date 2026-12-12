@@ -1,6 +1,6 @@
 # RantAI-dev/peregrine
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/RantAI-dev/peregrine) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/RantAI-dev/peregrine) · 组织维护
 
 **面向开发者/终端用户的 CPU 端语言模型推理引擎（Rust/GGUF）**
 

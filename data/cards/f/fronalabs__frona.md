@@ -1,6 +1,6 @@
 # fronalabs/frona
 
-⭐ 203 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/fronalabs/frona) · [官网](https://docs.frona.ai) · 组织维护
+⭐ 203 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/fronalabs/frona) · [官网](https://docs.frona.ai) · 组织维护
 
 **自托管个人 AI 助手平台：自主 agent 配工具并对话协作**
 

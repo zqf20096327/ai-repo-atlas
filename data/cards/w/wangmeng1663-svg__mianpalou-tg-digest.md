@@ -1,6 +1,6 @@
 # wangmeng1663-svg/mianpalou-tg-digest
 
-⭐ 3 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/wangmeng1663-svg/mianpalou-tg-digest) · [官网](https://t.me/qunribaobot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自部署 TG 群日报机器人：每天把 24h 群聊精炼成一张长图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

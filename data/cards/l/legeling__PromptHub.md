@@ -1,10 +1,10 @@
 # legeling/PromptHub
 
-⭐ 1,848 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/legeling/PromptHub) · [官网](https://prompthub.click) · 个人维护 · 中文 README
+⭐ 1,846 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/legeling/PromptHub) · [官网](https://prompthub.click) · 个人维护 · 中文 README
 
-**给 AI 编程用户的一站式 Prompt/Skill/Agent 资产管理工作台**
+**本地优先的 Prompt/Skill/Agent 资产管理工作台**
 
-本地优先的桌面工作台（Electron + React + SQLite），集中管理 Prompt、SKILL.md、Rules、MCP、Plugin 等 AI 编程资产。核心机制包括：把同一份 Skill 以 symlink/copy 两种模式一键安装到 15+ 个 AI 编程工具目录、Prompt 保存时自动写版本历史并支持差异对比回滚、通过 WebDAV/S3 或自部署 Web 做同步与不可变快照备份。内置 AI 测试需自行配置 OpenAI、Anthropic、Gemini 等端点；数据默认存本地，私密文件夹仅应用内隐藏、不加密。另提供需自行打包安装的 CLI 与 Docker 自部署网页版。
+基于 Electron 的桌面工作台，把 Prompt、SKILL.md、MCP、Plugin 与 Rules 等AI编程资产集中在一个本地工作区管理。核心机制包括：技能商店与一键分发（symlink/copy 双模式安装到 15+ 编码工具平台）、模板变量、FTS5 全文搜索、每次保存自动写入的版本历史与回滚、WebDAV/S3 同步与 .phub.gz 全量备份。数据默认存本地。附带 Docker 自部署网页版（用于备份快照）与单独打包的 CLI。AI 测试与生成功能需用户自行配置模型服务商端点。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Skill 一键安装到 Claude Code、Cursor 等 15+ 平台，支持 symlink/copy 双模式
-- Prompt/Skill/Rules 版本历史、差异对比与一键回滚
-- 本地优先存储，WebDAV/S3 同步与自部署 Web 不可变快照备份
-- 多模型并行测试同一 Prompt，支持文本与图像模型
+- Skill 一键分发到 Claude Code、Cursor、Codex 等 15+ 平台，支持 symlink/copy 双模式
+- Prompt 与 Skill 的自动版本历史、差异对比与回滚
+- WebDAV/S3 同步、自部署 Web 不可变快照备份、.phub.gz 全量备份
+- 内置 AI 测试支持多模型并行对比，端点由用户自行配置
 
 ## 适用场景
 
-- 在多个 AI 编程工具间同步分发同一套 Skill，避免手动复制粘贴
-- 管理团队或个人的提示词库并追踪每次修改历史
-- 在 NAS/局域网自部署备份，保持数据不出本地
+- 集中管理散落在多个 AI 编码工具目录里的 SKILL.md 与规则文件
+- 为团队统一分发和更新 Agent 技能资产
+- 对同一 Prompt 做多模型对比测试
+- 在多台设备间同步并备份 Prompt 库
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c6b2e84af9df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0c783fdfe534` · [字段定义](../../DATASET.md)*

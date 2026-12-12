@@ -1,6 +1,6 @@
 # Trash-Makers/awsquick-2api
 
-⭐ 19 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Trash-Makers/awsquick-2api) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Trash-Makers/awsquick-2api) · 个人维护 · 中文 README
 
 **把 AWS Quick 对话能力转为 OpenAI 兼容接口的本地网关**
 

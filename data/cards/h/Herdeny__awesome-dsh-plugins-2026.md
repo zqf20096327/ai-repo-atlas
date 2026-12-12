@@ -1,6 +1,6 @@
 # Herdeny/awesome-dsh-plugins-2026
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2026) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2026) · 组织维护 · 中文 README
 
 **面向中文开发者的 DSH 插件/Skill/客户端策展目录（358 项）**
 

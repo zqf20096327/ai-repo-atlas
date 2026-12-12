@@ -1,6 +1,6 @@
 # chainstacklabs/pumpfun-cli
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/chainstacklabs/pumpfun-cli) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chainstacklabs/pumpfun-cli) · 组织维护
 
 **pump.fun 代币发行与交易的命令行工具**
 

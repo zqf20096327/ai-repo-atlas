@@ -1,6 +1,6 @@
 # atlas-bear/osint-ai-guide
 
-⭐ 104 · Python · CC-BY-4.0 · 推送 2026-10-14 · [GitHub](https://github.com/atlas-bear/osint-ai-guide) · [官网](https://library.ab-labs.io/osint-ai-guide/) · 组织维护
+⭐ 103 · Python · CC-BY-4.0 · 推送 2026-10-14 · [GitHub](https://github.com/atlas-bear/osint-ai-guide) · [官网](https://library.ab-labs.io/osint-ai-guide/) · 组织维护
 
 **AI 应用于 OSINT 情报工作的实践指南**
 

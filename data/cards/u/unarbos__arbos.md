@@ -1,6 +1,6 @@
 # unarbos/arbos
 
-⭐ 33 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
+⭐ 32 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
 
 **自托管的多 agent 协作信使：一个项目一个 agent，聊天即干活**
 

@@ -1,6 +1,6 @@
 # ThirdKeyAI/SchemaPin
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ThirdKeyAI/SchemaPin) · [官网](https://schemapin.org) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ThirdKeyAI/SchemaPin) · [官网](https://schemapin.org) · 组织维护
 
 **为 AI agent 工具 schema 提供加密签名与验签的开源协议**
 

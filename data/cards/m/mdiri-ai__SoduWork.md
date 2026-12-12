@@ -1,6 +1,6 @@
 # mdiri-ai/SoduWork
 
-⭐ 10,459 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mdiri-ai/SoduWork) · [官网](https://www.soduwork.ai) · 组织维护 · 中文 README
+⭐ 10,490 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mdiri-ai/SoduWork) · [官网](https://www.soduwork.ai) · 组织维护 · 中文 README
 
 **团队与 agent 的自托管工作引擎：请求、执行、验收闭环**
 

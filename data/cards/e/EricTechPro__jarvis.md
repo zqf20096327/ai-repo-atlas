@@ -1,6 +1,6 @@
 # EricTechPro/jarvis
 
-⭐ 521 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
+⭐ 530 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
 
 **语音驱动的桌面 AI 助手：看屏、指点、画图、点击并调用工具**
 

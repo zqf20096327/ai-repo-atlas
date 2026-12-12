@@ -1,6 +1,6 @@
 # waifuai/waifu-companion
 
-⭐ 44 · JavaScript · MIT-0 · 推送 2026-11-19 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 个人维护
+⭐ 45 · JavaScript · MIT-0 · 推送 2026-11-19 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 个人维护
 
 **浏览器端 Live2D AI 伴侣：语音对话、长期记忆、可自定义人格**
 

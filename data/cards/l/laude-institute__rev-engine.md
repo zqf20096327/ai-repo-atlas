@@ -1,6 +1,6 @@
 # laude-institute/rev-engine
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/laude-institute/rev-engine) · 组织维护
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/laude-institute/rev-engine) · 组织维护
 
 **以 GitHub Action 形式运行的 AI 代码审查工具**
 

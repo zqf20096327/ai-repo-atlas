@@ -1,6 +1,6 @@
 # Furox-Art/deterministic-media-enhancer
 
-⭐ 4 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Furox-Art/deterministic-media-enhancer) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Furox-Art/deterministic-media-enhancer) · 个人维护
 
 **面向 AI agent 的本地离线图像/视频增强技能，无训练模型**
 

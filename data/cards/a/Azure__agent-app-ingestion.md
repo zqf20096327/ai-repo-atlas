@@ -1,6 +1,6 @@
 # Azure/agent-app-ingestion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 189 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Azure/agent-app-ingestion) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **为 Agent Landing Zone 生成 RAG 知识的文档摄取服务**
 
@@ -11,7 +11,7 @@ Python 3.12 编写的摄取服务，属于 Agent Landing Zone 体系：对文档
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

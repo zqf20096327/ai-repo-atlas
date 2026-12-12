@@ -1,6 +1,6 @@
 # ph1p/yuhwa
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
 
 **文本生成 SVG 图表的语言工具，支持 AI agent 起草与校验**
 

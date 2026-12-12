@@ -1,6 +1,6 @@
 # mimshins/ork
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mimshins/ork) · [官网](https://github.com/mimshins/ork/blob/main/docs/README.md) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mimshins/ork) · [官网](https://github.com/mimshins/ork/blob/main/docs/README.md) · 个人维护
 
 **本地运行编码 Agent 工作流的编排框架**
 

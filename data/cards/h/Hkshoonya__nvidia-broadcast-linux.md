@@ -1,6 +1,6 @@
 # Hkshoonya/nvidia-broadcast-linux
 
-⭐ 234 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Hkshoonya/nvidia-broadcast-linux) · [官网](https://nvbroadcast.com) · 个人维护
+⭐ 236 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Hkshoonya/nvidia-broadcast-linux) · [官网](https://nvbroadcast.com) · 个人维护
 
 **Linux/macOS 开源虚拟摄像头与麦克风 AI 效果工具（NVIDIA Broadcast 类）**
 

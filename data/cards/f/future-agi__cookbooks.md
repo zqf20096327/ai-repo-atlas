@@ -1,6 +1,6 @@
 # future-agi/cookbooks
 
-⭐ 28 · Python · 推送 2026-11-27 · [GitHub](https://github.com/future-agi/cookbooks) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 29 · Python · 推送 2026-11-27 · [GitHub](https://github.com/future-agi/cookbooks) · [官网](https://app.futureagi.com) · 组织维护
 
 **Future AGI 技术栈集成示例项目集（TraceAI 评测与追踪）**
 

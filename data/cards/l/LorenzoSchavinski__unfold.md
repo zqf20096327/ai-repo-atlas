@@ -1,6 +1,6 @@
 # LorenzoSchavinski/unfold
 
-⭐ 6 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LorenzoSchavinski/unfold) · 个人维护
+⭐ 6 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LorenzoSchavinski/unfold) · 个人维护
 
 **Windows 全局悬停解释浮窗工具，内置离线本地模型或复用 Claude/Codex CLI**
 

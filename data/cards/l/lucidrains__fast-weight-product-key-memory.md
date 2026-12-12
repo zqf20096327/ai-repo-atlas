@@ -1,6 +1,6 @@
 # lucidrains/fast-weight-product-key-memory
 
-⭐ 21 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/lucidrains/fast-weight-product-key-memory) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lucidrains/fast-weight-product-key-memory) · 个人维护
 
 **Sakana AI 快速权重乘积键记忆（fwPKM）的 PyTorch 实现**
 

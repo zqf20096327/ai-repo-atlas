@@ -1,6 +1,6 @@
 # federico-busato/A-More-Objective-View-of-AI
 
-⭐ 35 · HTML · CC-BY-SA-4.0 · 推送 2026-08-28 · [GitHub](https://github.com/federico-busato/A-More-Objective-View-of-AI) · 个人维护
+⭐ 36 · HTML · CC-BY-SA-4.0 · 推送 2026-08-28 · [GitHub](https://github.com/federico-busato/A-More-Objective-View-of-AI) · 个人维护
 
 **AI 能力与局限的循证综述笔记（PDF/HTML，双许可）**
 

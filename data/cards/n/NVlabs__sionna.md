@@ -1,6 +1,6 @@
 # NVlabs/sionna
 
-⭐ 1,742 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVlabs/sionna) · [官网](https://nvlabs.github.io/sionna/) · 组织维护
+⭐ 1,747 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVlabs/sionna) · [官网](https://nvlabs.github.io/sionna/) · 组织维护
 
 **面向通信系统研究的开源 Python 仿真库**
 

@@ -1,6 +1,6 @@
 # TNT-Likely/PanWatch
 
-⭐ 2,670 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
+⭐ 2,679 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
 
 **自托管的 A股/港股/美股 AI 盯盘与持仓分析平台**
 

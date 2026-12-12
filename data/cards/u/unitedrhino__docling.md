@@ -1,6 +1,6 @@
 # unitedrhino/docling
 
-⭐ 115 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/unitedrhino/docling) · [官网](https://www.unitedrhino.com/) · 组织维护 · 中文 README
+⭐ 117 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/unitedrhino/docling) · [官网](https://www.unitedrhino.com/) · 组织维护 · 中文 README
 
 **为 RAG/LLM 场景解析文档的纯 Go 单二进制库**
 

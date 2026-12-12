@@ -1,6 +1,6 @@
 # qelos-io/qelos
 
-⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/qelos-io/qelos) · [官网](https://qelos.io) · 组织维护
+⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/qelos-io/qelos) · [官网](https://qelos.io) · 组织维护
 
 **AI 优先的应用层网关：为应用提供后端 API、AI agent 与权限管理**
 

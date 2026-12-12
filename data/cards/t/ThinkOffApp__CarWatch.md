@@ -1,6 +1,6 @@
 # ThinkOffApp/CarWatch
 
-⭐ 307 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/CarWatch) · [官网](https://carwatch.dev) · 个人维护
+⭐ 308 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/CarWatch) · [官网](https://carwatch.dev) · 个人维护
 
 **让汽车成为聊天群里的离线本地 AI agent（树莓派 5）**
 

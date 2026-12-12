@@ -1,6 +1,6 @@
 # anywhere-labs/Agents-Anywhere
 
-⭐ 4,050 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/anywhere-labs/Agents-Anywhere) · [官网](https://agents-anywhere.com) · 组织维护 · 中文 README
+⭐ 4,068 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/anywhere-labs/Agents-Anywhere) · [官网](https://agents-anywhere.com) · 组织维护 · 中文 README
 
 **跨设备管理 AI Agent 会话与任务的开源工作台**
 

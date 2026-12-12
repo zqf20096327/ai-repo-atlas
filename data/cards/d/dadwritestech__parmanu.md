@@ -1,6 +1,6 @@
 # dadwritestech/parmanu
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
 
 **面向小型本地开放权重模型的终端编码 Agent**
 

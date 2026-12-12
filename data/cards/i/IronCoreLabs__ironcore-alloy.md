@@ -1,6 +1,6 @@
 # IronCoreLabs/ironcore-alloy
 
-⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/IronCoreLabs/ironcore-alloy) · [官网](https://ironcorelabs.com/) · 组织维护
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/IronCoreLabs/ironcore-alloy) · [官网](https://ironcorelabs.com/) · 组织维护
 
 **应用层加密 SDK，含面向 AI 数据的向量加密**
 

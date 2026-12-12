@@ -1,6 +1,6 @@
 # WelliJohn/AI-Mate
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
 
 **本地优先桌面 AI 工作台：对话、Agent 与办公文档生成**
 

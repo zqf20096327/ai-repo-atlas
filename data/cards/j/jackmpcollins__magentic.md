@@ -1,6 +1,6 @@
 # jackmpcollins/magentic
 
-⭐ 2,431 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jackmpcollins/magentic) · [官网](https://magentic.dev/) · 个人维护
+⭐ 2,430 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jackmpcollins/magentic) · [官网](https://magentic.dev/) · 个人维护
 
 **将 LLM 集成为 Python 函数的装饰器框架**
 

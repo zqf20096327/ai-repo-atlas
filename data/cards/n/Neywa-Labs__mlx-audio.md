@@ -1,6 +1,6 @@
 # Neywa-Labs/mlx-audio
 
-⭐ 8,422 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护 · 中文 README
+⭐ 8,429 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护 · 中文 README
 
 **在 Apple Silicon Mac 本地运行的语音任务引擎库**
 

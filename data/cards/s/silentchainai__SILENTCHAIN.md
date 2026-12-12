@@ -1,6 +1,6 @@
 # silentchainai/SILENTCHAIN
 
-⭐ 473 · Java · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/silentchainai/SILENTCHAIN) · [官网](https://silentchain.ai) · 组织维护
+⭐ 472 · Java · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/silentchainai/SILENTCHAIN) · [官网](https://silentchain.ai) · 组织维护
 
 **Burp Suite 扩展：用 AI 被动分析流量检测 Web 漏洞**
 

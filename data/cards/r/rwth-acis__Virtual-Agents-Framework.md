@@ -1,6 +1,6 @@
 # rwth-acis/Virtual-Agents-Framework
 
-⭐ 25 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rwth-acis/Virtual-Agents-Framework) · [官网](https://rwth-acis.github.io/Virtual-Agents-Framework/) · 组织维护
+⭐ 25 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rwth-acis/Virtual-Agents-Framework) · [官网](https://rwth-acis.github.io/Virtual-Agents-Framework/) · 组织维护
 
 **Unity 虚拟智能体（NPC）创建框架，提供架构、资源与示例**
 

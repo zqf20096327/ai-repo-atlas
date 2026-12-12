@@ -1,6 +1,6 @@
 # PurpleDoubleD/locally-uncensored
 
-⭐ 7,676 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) · [官网](https://locallyuncensored.com) · 个人维护
+⭐ 8,023 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) · [官网](https://locallyuncensored.com) · 个人维护
 
 **本地桌面 AI 一体化工作台：聊天、图像视频生成与编码代理**
 

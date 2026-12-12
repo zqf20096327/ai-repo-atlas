@@ -1,6 +1,6 @@
 # nameforjt-afk/session-knowledge
 
-⭐ 240 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/nameforjt-afk/session-knowledge) · 个人维护 · 中文 README
+⭐ 237 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/nameforjt-afk/session-knowledge) · 个人维护 · 中文 README
 
 **把 Claude Code 会话历史索引成可搜索的本地知识库**
 

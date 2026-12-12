@@ -1,6 +1,6 @@
 # xorbitsai/xagent
 
-⭐ 310 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/xorbitsai/xagent) · [官网](https://docs.xagent.co) · 组织维护
+⭐ 310 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/xorbitsai/xagent) · [官网](https://docs.xagent.co) · 组织维护
 
 **企业级 agent 平台：构建、部署并运营 AI teammates**
 

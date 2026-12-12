@@ -1,6 +1,6 @@
 # ganbo-gab/open-storyboard-canvas
 
-⭐ 413 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ganbo-gab/open-storyboard-canvas) · [官网](https://ganbo-gab.github.io/open-storyboard-canvas/) · 个人维护 · 中文 README
+⭐ 414 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ganbo-gab/open-storyboard-canvas) · [官网](https://ganbo-gab.github.io/open-storyboard-canvas/) · 个人维护 · 中文 README
 
 **面向分镜创作者的本地优先 AI 分镜节点画布桌面应用**
 

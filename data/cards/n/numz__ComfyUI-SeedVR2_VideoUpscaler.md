@@ -1,6 +1,6 @@
 # numz/ComfyUI-SeedVR2_VideoUpscaler
 
-⭐ 3,032 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) · 组织维护
+⭐ 3,031 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) · 组织维护
 
 **ComfyUI 的 SeedVR2 视频与图像超分辨率自定义节点**
 

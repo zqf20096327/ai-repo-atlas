@@ -1,6 +1,6 @@
 # XztCloud/parse_video
 
-⭐ 17 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/XztCloud/parse_video) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/XztCloud/parse_video) · 个人维护 · 中文 README
 
 **短视频解析与 AI 剧本复刻的一键成片 Web 应用**
 

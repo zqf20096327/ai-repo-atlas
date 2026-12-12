@@ -1,6 +1,6 @@
 # jesseoue/opencode-configs
 
-⭐ 31 · Shell · 推送 2026-11-21 · [GitHub](https://github.com/jesseoue/opencode-configs) · [官网](https://openrouter.ai) · 个人维护
+⭐ 32 · Shell · 推送 2026-11-21 · [GitHub](https://github.com/jesseoue/opencode-configs) · [官网](https://openrouter.ai) · 个人维护
 
 **为 OpenCode 编码代理提供一键部署的配置即代码栈**
 

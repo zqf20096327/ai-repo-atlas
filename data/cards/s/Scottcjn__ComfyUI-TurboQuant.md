@@ -1,6 +1,6 @@
 # Scottcjn/ComfyUI-TurboQuant
 
-⭐ 41 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/ComfyUI-TurboQuant) · [官网](https://elyanlabs.ai) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/ComfyUI-TurboQuant) · [官网](https://elyanlabs.ai) · 个人维护
 
 **ComfyUI 节点：TQ3 三比特量化压缩注意力 KV cache**
 

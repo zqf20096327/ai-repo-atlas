@@ -1,6 +1,6 @@
 # achen20030701/StudyUp
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/achen20030701/StudyUp) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/achen20030701/StudyUp) · 个人维护 · 中文 README
 
 **面向学习者的 AI 学习工作台：测量→规划→教学→练习闭环**
 

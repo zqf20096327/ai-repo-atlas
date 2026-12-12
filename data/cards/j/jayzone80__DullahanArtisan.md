@@ -1,6 +1,6 @@
 # jayzone80/DullahanArtisan
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jayzone80/DullahanArtisan) · 个人维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jayzone80/DullahanArtisan) · 个人维护 · 中文 README
 
 **为零依赖 Rust CLI 游戏资产编译器，面向 LLM 作者**
 

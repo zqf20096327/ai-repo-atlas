@@ -1,6 +1,6 @@
 # sh4den/Montscan
 
-⭐ 464 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sh4den/Montscan) · [官网](https://montscan.github.io) · 个人维护
+⭐ 480 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sh4den/Montscan) · [官网](https://montscan.github.io) · 个人维护
 
 **自托管扫描文档处理器：本地视觉模型自动命名归档**
 

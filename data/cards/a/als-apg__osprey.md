@@ -1,6 +1,6 @@
 # als-apg/osprey
 
-⭐ 86 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/als-apg/osprey) · [官网](https://als-apg.github.io/osprey/) · 组织维护
+⭐ 87 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/als-apg/osprey) · [官网](https://als-apg.github.io/osprey/) · 组织维护
 
 **科研控制系统的代理接口与安全护栏框架**
 

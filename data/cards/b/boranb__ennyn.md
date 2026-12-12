@@ -1,6 +1,6 @@
 # boranb/ennyn
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/boranb/ennyn) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boranb/ennyn) · 个人维护
 
 **给 Claude Code 编码代理提供工作流程例行程序的工具**
 

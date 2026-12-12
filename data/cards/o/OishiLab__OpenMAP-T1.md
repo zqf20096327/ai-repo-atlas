@@ -1,6 +1,6 @@
 # OishiLab/OpenMAP-T1
 
-⭐ 50 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护 · 中文 README
+⭐ 50 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护 · 中文 README
 
 **深度学习工具：对 3D T1 脑 MRI 做 280 区域全脑分割**
 

@@ -1,6 +1,6 @@
 # Haibarakiku/abaqus-ml-skills
 
-⭐ 12 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Haibarakiku/abaqus-ml-skills) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Haibarakiku/abaqus-ml-skills) · 个人维护
 
 **驱动 Abaqus FEA 到 ML 代理模型流水线的 Claude Code 技能包**
 

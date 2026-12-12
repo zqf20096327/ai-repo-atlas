@@ -1,6 +1,6 @@
 # Panniantong/Agent-Reach
 
-⭐ 119,469 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Panniantong/Agent-Reach) · 个人维护 · 中文 README
+⭐ 119,685 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Panniantong/Agent-Reach) · 个人维护 · 中文 README
 
 **为 AI Agent 提供多平台网页搜索与读取的 CLI 工具**
 

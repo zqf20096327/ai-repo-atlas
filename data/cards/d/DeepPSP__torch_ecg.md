@@ -1,6 +1,6 @@
 # DeepPSP/torch_ecg
 
-⭐ 275 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DeepPSP/torch_ecg) · 个人维护
+⭐ 275 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DeepPSP/torch_ecg) · 个人维护
 
 **面向心电研究者的 PyTorch 深度学习 ECG 模型框架**
 

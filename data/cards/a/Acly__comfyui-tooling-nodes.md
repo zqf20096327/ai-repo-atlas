@@ -1,6 +1,6 @@
 # Acly/comfyui-tooling-nodes
 
-⭐ 685 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Acly/comfyui-tooling-nodes) · 个人维护
+⭐ 686 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Acly/comfyui-tooling-nodes) · 个人维护
 
 **让外部工具把 ComfyUI 当后端的节点与 API 扩展**
 

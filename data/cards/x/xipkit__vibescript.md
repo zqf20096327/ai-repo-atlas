@@ -1,6 +1,6 @@
 # xipkit/vibescript
 
-⭐ 17 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/xipkit/vibescript) · [官网](https://vibescript-lang.org) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xipkit/vibescript) · [官网](https://vibescript-lang.org) · 个人维护
 
 **面向 AI 编写的可嵌入静态类型脚本语言（Rust 实现）**
 

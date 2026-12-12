@@ -1,6 +1,6 @@
 # withoutthem/agent_king
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/withoutthem/agent_king) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/withoutthem/agent_king) · 个人维护
 
 **macOS 桌面应用：编排 Claude Code/Codex 工人并行完成 TODO 任务**
 

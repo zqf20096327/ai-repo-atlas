@@ -1,6 +1,6 @@
 # rickysarraf/debian-cosmic
 
-⭐ 13 · Python · 推送 2026-12-06 · [GitHub](https://github.com/rickysarraf/debian-cosmic) · 个人维护
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/rickysarraf/debian-cosmic) · 个人维护
 
 **为 Debian Testing/Sid 打包 System76 COSMIC 桌面环境的项目**
 

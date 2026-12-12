@@ -1,6 +1,6 @@
 # sdcxb/codem
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 编程工作台，Agent 循环可视化可审查**
 

@@ -1,10 +1,10 @@
 # TrenTorch/TrenTorch
 
-⭐ 973 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
+⭐ 979 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**从零用 NumPy 亲手构建 ML 框架的学习课程与题库**
+**从零用 NumPy 构建 ML 框架的学习课程与 1647 道浏览器编程题**
 
-提供两种学习路径：浏览器版（trentorch.com，1647 道编程题、12 个主题区，Python 经 Pyodide 在浏览器运行并即时判题）与 CLI 版（20 个模块，从张量、autograd 到 capstone，逐步构建一个 NumPy 框架），并可在自建框架上复现感知机、反向传播、Transformer 等历史里程碑。CLI 基于 Harvard CS249r 的 TinyTorch 课程重建扩展，全程不 import torch/PyTorch/TensorFlow，仅依赖 CPU 与 NumPy，要求 Python 3.11.5+。采用 PolyForm Noncommercial 1.0.0 许可，商业用途需另行联系。
+以“自己动手实现”方式学习机器学习的课程项目：CLI 侧提供 20 个模块，从张量、autograd 到优化与 capstone，逐步在 NumPy 上构建一个完整框架并复现 Perceptron、CNN、Transformer 等历史里程碑；Web 侧提供 1647 道编程题（12 个主题区，涵盖经典 ML、深度学习、推理系统、RL 等），基于 Pyodide 在浏览器内运行并即时判题，无需安装。CLI 需 Python 3.11.5+，Web 需 Node.js 22 本地部署。许可证为 PolyForm Noncommercial，商业用途需另行联系。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 浏览器内运行与判题（Pyodide），无需安装即可做题
-- CLI 课程 20 模块从零构建完整框架（张量到 capstone）
-- 解锁感知机/反向传播/Transformer/MLPerf 等里程碑复现
-- 课程全程不使用 PyTorch/TensorFlow，仅用 NumPy 与 CPU
+- 20 模块 CLI 课程从零构建 ML 框架（张量/autograd/训练/Transformer/量化）
+- 1647 道浏览器编程题，Pyodide 即时判题，无需安装
+- 解锁 Perceptron 至 Transformer 等历史里程碑复现
+- 全程仅用 NumPy，不导入 PyTorch/TensorFlow，CPU 即可运行
 
 ## 适用场景
 
-- 备面试时刷 ML 编程题（自称 leetcode-alternative）
-- 想理解 autograd、注意力、量化等机制而不是只会调用库
-- 在自建的小框架上复现经典 ML 结果
+- 准备 ML 面试时通过编码题练习底层原理
+- 想在浏览器里零安装刷机器学习编程题
+- 从零实现一个深度学习框架以理解 autograd 与训练循环
+- 复现感知机、CNN、Transformer 等经典结果
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Learn ML by building it: a from-scratch machine learning framework in NumPy, and hundreds of coding questions that
-> L83: ## Curriculum
-> L396: No. Everything runs on the CPU with NumPy, and the curriculum never imports PyTorch or TensorFlow. The CLI needs P
+> L90: |**What**|1647 coding problems in 12 topic areas|20 modules that build a framework, from tensors to a capstone|
+> L108: |Inference|Attention mechanisms, KV cache and decoding, quantization, batching and serving metrics|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b4c9d1014a41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b1988806a55e` · [字段定义](../../DATASET.md)*

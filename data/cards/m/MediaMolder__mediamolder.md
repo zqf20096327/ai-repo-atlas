@@ -1,6 +1,6 @@
 # MediaMolder/mediamolder
 
-⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-09 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
+⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-12 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
 
 **以可视化图编辑替代 FFmpeg 命令行的媒体处理引擎**
 

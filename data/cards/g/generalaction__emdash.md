@@ -1,6 +1,6 @@
 # generalaction/emdash
 
-⭐ 6,370 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/generalaction/emdash) · [官网](https://emdash.com/classic) · 组织维护
+⭐ 6,371 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/generalaction/emdash) · [官网](https://emdash.com/classic) · 组织维护
 
 **并行运行多个编码 agent 的开源桌面应用**
 

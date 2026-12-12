@@ -1,6 +1,6 @@
 # AMC-official/Ollama-tui
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AMC-official/Ollama-tui) · [官网](https://github.com/AMC-official/Ollama-tui/releases) · 个人维护
+⭐ 3 · Go · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AMC-official/Ollama-tui) · [官网](https://github.com/AMC-official/Ollama-tui/releases) · 个人维护
 
 **为 Ollama 提供键盘优先的终端聊天客户端（TUI）**
 

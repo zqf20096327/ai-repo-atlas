@@ -1,6 +1,6 @@
 # NaufalRizqullah/opensource-clipping
 
-⭐ 631 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
+⭐ 634 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
 **把长视频/播客自动切条成带字幕的短视频的 AI 工具**
 

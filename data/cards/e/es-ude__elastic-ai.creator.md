@@ -1,6 +1,6 @@
 # es-ude/elastic-ai.creator
 
-⭐ 28 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/es-ude/elastic-ai.creator) · [官网](https://es-ude.github.io/elastic-ai.creator/) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/es-ude/elastic-ai.creator) · [官网](https://es-ude.github.io/elastic-ai.creator/) · 组织维护
 
 **面向 FPGA 的神经网络设计训练与 VHDL 生成库**
 

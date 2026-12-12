@@ -1,6 +1,6 @@
 # datawhalechina/hello-agents
 
-⭐ 89,711 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/hello-agents) · [官网](https://hello-agents.datawhale.cc) · 组织维护 · 中文 README
+⭐ 89,775 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/hello-agents) · [官网](https://hello-agents.datawhale.cc) · 组织维护 · 中文 README
 
 **开源免费的中文智能体系统原理与实践学习教程**
 

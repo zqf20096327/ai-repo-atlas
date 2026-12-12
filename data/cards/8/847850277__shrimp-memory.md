@@ -1,6 +1,6 @@
 # 847850277/shrimp-memory
 
-⭐ 29 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 提供本地化时态记忆树的 MCP 服务器**
 

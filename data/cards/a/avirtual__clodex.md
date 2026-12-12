@@ -1,6 +1,6 @@
 # avirtual/clodex
 
-⭐ 142 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
+⭐ 142 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
 
 **管理 Claude Code/Codex agent 舰队的会话管理器**
 

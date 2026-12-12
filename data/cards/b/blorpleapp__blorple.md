@@ -1,6 +1,6 @@
 # blorpleapp/blorple
 
-⭐ 49 · Dart · MIT · 推送 2026-12-10 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
+⭐ 51 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
 
 **Android 离线 AI 聊天应用：手机本地运行 GGUF 模型**
 

@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/Automodel
 
-⭐ 1,154 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
+⭐ 1,154 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
 
-**面向开发者的 LLM/VLM PyTorch 分布式微调训练库**
+**基于 PyTorch 分布式的 LLM/VLM 微调训练库，原生支持 Hugging Face 模型**
 
-NeMo AutoModel 是基于 PyTorch 分布式原生的训练库，用于大语言模型与视觉语言模型的微调，提供对 Hugging Face 模型的开箱即用支持。核心机制包括 FSDP2、专家并行（EP）、流水线并行（PP）、上下文并行（CP）、packed sequence 训练，以及 SFT/LoRA/全参数微调配方（recipes）；News 部分按时间列出对各厂商 MoE/稠密/VLM/文生图模型的适配记录，并提供投机采样 drafter 训练与 RL 训练-推理一致性相关实现。面向需要在大规模 GPU 集群上微调大模型的开发者。
+NVIDIA 维护的 PyTorch 原生分布式训练库，面向 LLM 与 VLM 的微调场景：支持全参数 SFT、LoRA/PEFT、预训练、128K 长上下文打包序列、专家并行（EP）、流水线并行（PP）、上下文并行（CP）与 FSDP2，并提供 SFT/LoRA recipe、模型覆盖页与评估教程；包含 speculative decoding drafter 训练与 REINFORCE-Zero 类 RL 训练一致性支持。面向需要微调大模型的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NeMo AutoModel 是基于 PyTorch 分布式原生的训练库，用于大语言�
 
 ## 能力要点
 
-- PyTorch 分布式原生训练，支持 FSDP2/EP/PP/CP 并行策略
-- 对 Hugging Face 模型开箱即用，按 News 列出大量模型适配记录
-- 提供 SFT、LoRA、全参数微调与 128K/256K packed 长序列配方
-- 支持 EAGLE/DFlash 等投机采样 drafter 的端到端训练
+- 支持 SFT、LoRA、全参数微调与预训练 recipe
+- 支持专家/流水线/上下文并行与 FSDP2、打包长上下文序列
+- 支持 EAGLE/DFlash 等 speculative decoding drafter 端到端训练
+- 覆盖文本、视觉语言、图像生成与全模态（文本·图像·音频）模型
 
 ## 适用场景
 
-- 在 H100/GB200 集群上对开源 MoE 大模型做全参数微调
-- 用 LoRA 配方微调视觉语言模型或文生图模型
-- 为特定下游任务准备 SFT/预训练训练配方
+- 在自己数据上微调 LLM/VLM（SFT 或 LoRA）
+- 多节点 GPU 集群上做大规模 MoE 模型微调
+- 长上下文（128K/256K）打包序列训练
+- 训练 speculative decoding 的 drafter 模型
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: 📖 Documentation • 🔥 Ready-to-Use Recipes • 💡 Examples • Model Coverage • Performance • 🤝 Contributing
 > L19: - [11/04/2026]**REINFORCE-Zero** We added a train-inference consistency skill: the trainer calls the rollout engine
-> L49: - [07/29/2026]**Kimi K3** We now support full-parameter fine-tuning for Moonshot AI's 2.8T-parameter MoE model on N
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ce9e0f0623ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7aa95ec37d1d` · [字段定义](../../DATASET.md)*

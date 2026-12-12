@@ -1,6 +1,6 @@
 # shafisma/StudyWise
 
-⭐ 52 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/shafisma/StudyWise) · [官网](https://study-wise-orcin.vercel.app) · 个人维护
+⭐ 50 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/shafisma/StudyWise) · [官网](https://study-wise-orcin.vercel.app) · 个人维护
 
 **面向学生的学习助手：把文本/PDF/视频转成笔记、闪卡与测验**
 

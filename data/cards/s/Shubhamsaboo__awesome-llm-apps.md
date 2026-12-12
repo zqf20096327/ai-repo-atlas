@@ -1,10 +1,10 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 147,603 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
+⭐ 147,678 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
 
-**100+ 开源 AI Agent、Agent 技能与 RAG 应用模板集合**
+**为开发者提供的 100+ 开源 AI Agent 与 RAG 应用模板合集**
 
-以仓库形式收录的模板集合，按 Agent Skills、编码 Agent 插件、独立应用、入门/高级 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 等类别组织，每个条目附功能描述与子目录。入门类为单文件应用，仅需 API key 即可运行；技能类通过 npx skills add 一条命令安装到编码 Agent，并经安全与评测 CI 门控。每周更新新模板，另通过 Unwind AI 提供教程。
+按类别组织的开源模板集合，收录 100+ 个 AI Agent、Agent Skills 与 RAG 应用，分为 Agent Skills、编码代理插件、独立应用、入门级 Agent、高级 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 等板块。每个模板附带源码，入门级模板仅需 API key 即可运行；技能条目经安全与评测 CI 检查，通过 npx 命令安装到编码代理。许可证为 Apache-2.0。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 100+ 模板按 10+ 类别组织，Apache-2.0 许可
-- Agent Skills 通过 npx skills add 一条命令安装，兼容 Claude Code、Codex、Cursor 等编码 Agent
-- 入门 Agent 为单文件，仅需 API key 即可运行
-- 覆盖语音、MCP、生成式 UI、多 Agent 团队等多类场景
+- 100+ 模板按 11 个板块分类组织，均附源码
+- Agent Skills 通过 npx 一条命令安装，兼容 Claude Code、Codex、Cursor 等编码代理
+- 入门级单文件 Agent 仅需 API key 即可运行
+- Apache-2.0 许可，允许克隆与商用
 
 ## 适用场景
 
-- 为编码 Agent 找现成技能并一条命令安装
-- 克隆模板快速搭建旅行规划、数据分析、金融研究等 Agent
-- 参考多 Agent 团队与语音 Agent 的实现方式
+- 给编码代理安装现成的 Agent Skill
+- 克隆模板作为自己 Agent 项目的起点
+- 学习多 Agent 团队、MCP、语音 Agent 等模式的实现方式
 
 ## 场景标签
 
-`多智能体` `RAG` `数据分析` `金融量化` · 领域:Agent 开发
+`精选清单` `多智能体` `RAG` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # Awesome LLM Apps
 > L3: **100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0.**
 > L54: ## 📂 Browse all templates
-> L86: *Single-file agents that run with just an API key - a great place to start.*
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `73d083e7d1dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `72a0efc52aca` · [字段定义](../../DATASET.md)*

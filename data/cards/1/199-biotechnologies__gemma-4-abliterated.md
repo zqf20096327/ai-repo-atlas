@@ -1,6 +1,6 @@
 # 199-biotechnologies/gemma-4-abliterated
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/199-biotechnologies/gemma-4-abliterated) · [官网](https://paperfoot.si) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/199-biotechnologies/gemma-4-abliterated) · [官网](https://paperfoot.si) · 组织维护
 
 **Gemma 4 31B 的去拒答权重编辑模型（MLX 4-bit）**
 

@@ -1,6 +1,6 @@
 # pixano/pixano
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
 
 **为计算机视觉数据集提供 AI 辅助探索与标注的 Python 工具**
 

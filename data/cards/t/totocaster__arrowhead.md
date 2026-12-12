@@ -1,6 +1,6 @@
 # totocaster/arrowhead
 
-⭐ 45 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/totocaster/arrowhead) · [官网](https://ttvl.co/arrowhead) · 个人维护
+⭐ 45 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/totocaster/arrowhead) · [官网](https://ttvl.co/arrowhead) · 个人维护
 
 **Obsidian 知识库的常驻索引守护进程，供人与 AI agent 快速检索**
 

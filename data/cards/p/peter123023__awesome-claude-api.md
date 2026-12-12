@@ -1,6 +1,6 @@
 # peter123023/awesome-claude-api
 
-⭐ 545 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/peter123023/awesome-claude-api) · [官网](https://panovast.com/claude-api-relay) · 个人维护 · 中文 README
+⭐ 546 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/peter123023/awesome-claude-api) · [官网](https://panovast.com/claude-api-relay) · 个人维护 · 中文 README
 
 **为开发者汇总 Claude/OpenAI 中转 API 渠道资源清单**
 

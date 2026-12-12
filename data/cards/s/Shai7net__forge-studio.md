@@ -1,6 +1,6 @@
 # Shai7net/forge-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
 
 **为 8 GB 显卡 Windows PC 打造的一体化 AI 图像视频工作室**
 

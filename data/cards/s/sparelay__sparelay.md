@@ -1,6 +1,6 @@
 # sparelay/sparelay
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sparelay/sparelay) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sparelay/sparelay) · 个人维护
 
 **自托管搜索网关：为 OpenWebUI、LLM agent 与 RAG 聚合搜索 API**
 

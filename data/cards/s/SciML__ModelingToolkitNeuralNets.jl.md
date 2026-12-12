@@ -1,6 +1,6 @@
 # SciML/ModelingToolkitNeuralNets.jl
 
-⭐ 43 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
+⭐ 43 · Julia · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
 
 **面向科研的 Julia 库：在符号建模系统中嵌入神经网络求解 UDE**
 

@@ -1,6 +1,6 @@
 # clarkhjc/qllama
 
-⭐ 13 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
+⭐ 13 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
 
 **macOS 本地 LLM 聊天客户端，离线对话与模型下载**
 

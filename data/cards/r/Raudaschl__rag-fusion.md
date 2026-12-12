@@ -1,6 +1,6 @@
 # Raudaschl/rag-fusion
 
-⭐ 963 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Raudaschl/rag-fusion) · [官网](https://adrianraudaschl.com/projects/rag-fusion/) · 个人维护
+⭐ 964 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Raudaschl/rag-fusion) · [官网](https://adrianraudaschl.com/projects/rag-fusion/) · 个人维护
 
 **面向开发者的 RAG-Fusion 检索技术实现与评测工具集**
 

@@ -1,6 +1,6 @@
 # chenwr727/ShortDeck
 
-⭐ 260 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
+⭐ 260 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
 
 **把文章链接转成可发布竖屏短视频的桌面工具**
 

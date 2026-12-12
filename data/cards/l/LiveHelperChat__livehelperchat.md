@@ -1,10 +1,10 @@
 # LiveHelperChat/livehelperchat
 
-⭐ 2,260 · PHP · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/LiveHelperChat/livehelperchat) · [官网](http://livehelperchat.com) · 个人维护
+⭐ 2,261 · PHP · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/LiveHelperChat/livehelperchat) · [官网](http://livehelperchat.com) · 个人维护
 
-**给网站提供开源在线客服系统的应用**
+**网站在线客服系统：多渠道接入、机器人与音视频支持**
 
-开源自托管Live Support应用，为网站提供访客聊天、客服工位与消息分发能力。支持多客服同时处理会话、部门与队列管理、会话存档与统计、主动邀请、地理与访问轨迹追踪，并提供Web与移动端、Windows/Linux/Mac桌面客户端。机器人层可接入第三方AI服务（ChatGPT、Ollama、Rasa、Dialogflow、Gemini等），另支持Telegram、WhatsApp、Messenger等渠道及语音视频与屏幕共享（Agora/Jitsi）。安装需PHP 8.2以上并通过composer或release包部署。
+为网站提供在线客服的开源 PHP 应用，覆盖聊天窗口嵌入、多坐席管理、聊天队列与归档、统计、主动邀请、访客追踪等功能。支持 Telegram、WhatsApp、Facebook Messenger 等渠道接入，bot 可对接第三方 AI（Rasa、ChatGPT、Ollama、Gemini、Dialogflow），并有基于 DeepPavlov 的侮辱检测与情感分析。安装需 PHP 8.2+ 与 composer，提供 Docker、移动端与桌面端应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Bot支持接入任意第三方AI（ChatGPT/Ollama/Rasa/Dialogflow/Gemini集成文档）
-- 多渠道接入：Telegram、Viber、Discord、WhatsApp（Twilio/open-wa）、Messenger
-- 基于Agora（付费）与Jitsi（免费）的语音、视频与屏幕共享
-- 桌面（Electron）与移动端（Flutter）客户端，Windows/Linux/Mac原生应用
+- bot 可接入第三方 AI：Rasa/ChatGPT/Ollama/Gemini/Dialogflow
+- 支持 Telegram、Twilio WhatsApp、Facebook Messenger 等渠道
+- Agora/Jitsi 语音、视频与屏幕共享集成
+- 提供 Web、移动端（Flutter）与桌面端（Electron）应用
 
 ## 适用场景
 
-- 给公司网站嵌入在线客服窗口，客服团队多坐席接待
-- 用机器人接入AI自动回复访客常见问题
-- 统一管理Telegram、WhatsApp等渠道的客户消息
+- 给网站添加在线客服与聊天窗口
+- 通过机器人自动回复后再转人工坐席
+- 统一管理来自 Telegram/WhatsApp/Messenger 的客户消息
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: It's an open-source powered application that brings simplicity and usability into one place. With Live Helper Chat, 
 > L54:  * Bot with the possibility to integrate any third-party AI
+> L182:  * Bot with the possibility to integrate any third-party AI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `e64d04bdcc9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `fc396fefab3c` · [字段定义](../../DATASET.md)*

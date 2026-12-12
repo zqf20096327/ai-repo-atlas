@@ -1,6 +1,6 @@
 # sitor-ai/frametell
 
-⭐ 571 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/sitor-ai/frametell) · [官网](https://frametell.ai) · 组织维护 · 中文 README
+⭐ 573 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/sitor-ai/frametell) · [官网](https://frametell.ai) · 组织维护 · 中文 README
 
 **面向知识创作者：用 AI 导演把想法/素材生成为讲解视频**
 

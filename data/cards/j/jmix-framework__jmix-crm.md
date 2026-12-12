@@ -1,6 +1,6 @@
 # jmix-framework/jmix-crm
 
-⭐ 32 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jmix-framework/jmix-crm) · [官网](https://demo.jmix.io/b2b-crm) · 组织维护
+⭐ 32 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmix-framework/jmix-crm) · [官网](https://demo.jmix.io/b2b-crm) · 组织维护
 
 **面向企业的 Jmix B2B CRM 演示应用，含 AI 助手**
 

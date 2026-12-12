@@ -1,6 +1,6 @@
 # nowledge-co/OpenKL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nowledge-co/OpenKL) · [官网](https://nowled.ge/kl) · 组织维护
 
 **给个人 AI agent 的本地优先知识与记忆层**
 
@@ -11,7 +11,7 @@ OpenKL 是面向个人 agent 的本地优先开源知识与记忆层，提供统
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

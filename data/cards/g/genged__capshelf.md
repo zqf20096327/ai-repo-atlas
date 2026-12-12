@@ -1,6 +1,6 @@
 # genged/capshelf
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/genged/capshelf) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/genged/capshelf) · 个人维护
 
 **跨仓库共享 AI agent 技能、配置与 MCP 的版本管理 CLI**
 

@@ -1,6 +1,6 @@
 # kiyanstenke/cbase
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/kiyanstenke/cbase) · 个人维护
+⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/kiyanstenke/cbase) · 个人维护
 
 **自托管工作台：在隔离容器中长时运行 coding agents**
 

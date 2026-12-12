@@ -2,9 +2,9 @@
 
 ⭐ 2,547 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/chemprop/chemprop) · [官网](https://chemprop.csail.mit.edu) · 组织维护
 
-**用于分子性质预测的消息传递神经网络（MPNN）软件包**
+**面向化学/药物研究者的分子性质预测图神经网络库**
 
-Chemprop 是面向化学与药物发现场景的机器学习软件包，实现消息传递神经网络（MPNN），从分子图（以及反应的缩合图表示）预测化学性质。v2.0.0 完成重写，提供 CLI、文档、examples/ 目录中的教程 notebook 与可解释性示例（基于可解释子结构论文）；包含原子/键级预测功能。已被用于抗生素发现（Halicin、MRSA 选择性抗生素类）与 ADMET-AI 等研究。v1 已停止支持，遗留 bug 标记 v1-wontfix，官方提供 v1→v2 迁移指南。
+Chemprop 是一个基于消息传递神经网络的分子性质预测机器学习包，提供 v2.0 重写后的 CLI 与 Python 接口，文档与示例 notebook 位于 examples 目录，并配有 v1 到 v2 的迁移指南。定位为科研工具，要求用户在发表成果时引用相关论文。v1 已停止支持，仅接受 bug 报告并标记 v1-wontfix。应用案例包括抗生素活性预测与 ADMET 评估。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Chemprop 是面向化学与药物发现场景的机器学习软件包，实现�
 
 ## 能力要点
 
-- 基于消息传递神经网络的分子/反应性质预测
-- v2 重写提供 CLI、文档与教程 notebook，含可解释性示例
-- 原子级与键级预测功能（基于 QM 描述符论文）
-- 已用于抗生素发现与 ADMET-AI 等发表研究
+- 消息传递神经网络用于分子性质预测
+- v2.0 完成底层重写并提供 v1→v2 迁移指南
+- 提供解释性方法与原子/键级别预测功能（v2 以示例 notebook 提供）
+- 相关模型检查点发布于 Zenodo，可复现已发表应用
 
 ## 适用场景
 
-- 训练模型预测分子的化学/生物性质
-- 药物发现中筛选与评估候选分子
-- 通过可解释性方法分析分子子结构贡献
+- 预测候选分子的性质（如 ADMET、抗生素活性）
+- 训练自己的分子性质预测模型
+- 复现或扩展论文中的分子机器学习基线
 
 ## 场景标签
 
- · 领域:化学/药物发现（分子机器学习）
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L15: Chemprop is a repository containing message passing neural networks for molecular property prediction.
-> L29: - **Theory**: The theory underpinning Chemprop was initially described in the papers Analyzing Learned Molecular Re
+> L27: - **Version 1**: Chemprop: A Machine Learning Package for Chemical Property Prediction.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `add00d403647` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d539d475c99a` · [字段定义](../../DATASET.md)*

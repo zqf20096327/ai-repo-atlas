@@ -1,6 +1,6 @@
 # devcristianlopez/lemoria-agents
 
-⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/devcristianlopez/lemoria-agents) · [官网](https://agents.lemoria.org/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/devcristianlopez/lemoria-agents) · [官网](https://agents.lemoria.org/) · 个人维护
 
 **连接 OpenCode 与 Lemoria 记忆平台的 Agent/skill 安装包**
 

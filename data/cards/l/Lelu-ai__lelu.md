@@ -1,6 +1,6 @@
 # Lelu-ai/lelu
 
-⭐ 99 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
+⭐ 100 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
 **给 AI agent 加授权门控的引擎：审查每个动作并留审计记录**
 

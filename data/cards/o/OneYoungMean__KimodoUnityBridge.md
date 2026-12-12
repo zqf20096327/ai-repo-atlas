@@ -1,6 +1,6 @@
 # OneYoungMean/KimodoUnityBridge
 
-⭐ 118 · C# · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge) · 个人维护 · 中文 README
+⭐ 118 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge) · 个人维护 · 中文 README
 
 **为 Unity 项目添加本地 AI 生成角色动画的工具**
 

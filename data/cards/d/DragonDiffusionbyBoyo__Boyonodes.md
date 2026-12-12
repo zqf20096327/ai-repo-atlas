@@ -1,6 +1,6 @@
 # DragonDiffusionbyBoyo/Boyonodes
 
-⭐ 21 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/DragonDiffusionbyBoyo/Boyonodes) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DragonDiffusionbyBoyo/Boyonodes) · 个人维护
 
 **ComfyUI 自定义节点集：覆盖 TTS、视频、LoRA、循环工作流等**
 

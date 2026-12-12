@@ -1,6 +1,6 @@
 # hackerlolord/roblox-shorts-skill-suite
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
+⭐ 36 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
 
 **给 AI agent 的一句话生成 9:16 Roblox 风格短片的技能包**
 

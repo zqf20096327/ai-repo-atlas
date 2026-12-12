@@ -1,6 +1,6 @@
 # general-molecular-simulations/so3lr
 
-⭐ 307 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
+⭐ 308 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
 
 **覆盖全元素的预训练机器学习力场，用于反应性分子动力学模拟**
 

@@ -1,6 +1,6 @@
 # w93139/rag-eval-workflow
 
-⭐ 11 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/w93139/rag-eval-workflow) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/w93139/rag-eval-workflow) · 个人维护 · 中文 README
 
 **给 Codex agent 用的 RAG 评测技能：金标集与回归门禁**
 

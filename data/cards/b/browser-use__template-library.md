@@ -1,6 +1,6 @@
 # browser-use/template-library
 
-⭐ 28 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/browser-use/template-library) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/template-library) · 组织维护
 
 **browser-use CLI 的项目模板集合，供 init 命令加载**
 

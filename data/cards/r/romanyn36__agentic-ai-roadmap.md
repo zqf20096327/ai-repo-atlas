@@ -1,6 +1,6 @@
 # romanyn36/agentic-ai-roadmap
 
-⭐ 139 · MIT · 推送 2026-08-21 · [GitHub](https://github.com/romanyn36/agentic-ai-roadmap) · [官网](https://1toskill.com/roadmap/ai-engineer) · 个人维护
+⭐ 140 · MIT · 推送 2026-08-21 · [GitHub](https://github.com/romanyn36/agentic-ai-roadmap) · [官网](https://1toskill.com/roadmap/ai-engineer) · 个人维护
 
 **AI 工程师学习路线图：从 Python/数学到 Agentic AI 部署**
 

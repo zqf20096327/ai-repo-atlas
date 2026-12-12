@@ -1,6 +1,6 @@
 # keyuchen21/agentic-engineering-handbook
 
-⭐ 615 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/keyuchen21/agentic-engineering-handbook) · 个人维护
+⭐ 617 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/keyuchen21/agentic-engineering-handbook) · 个人维护
 
 **面向 AI 工程师的 Agentic 开发学习路线图与资源手册**
 

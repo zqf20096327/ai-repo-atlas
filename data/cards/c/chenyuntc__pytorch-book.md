@@ -1,6 +1,6 @@
 # chenyuntc/pytorch-book
 
-⭐ 12,850 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
+⭐ 12,849 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
 
 **PyTorch 中文入门教程与实战项目代码库**
 

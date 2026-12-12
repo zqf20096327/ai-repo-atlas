@@ -1,6 +1,6 @@
 # philexohf/gleamlm
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
 
 **从零实现的大语言模型全栈训练平台，双轨设计，12GB 显卡可训**
 

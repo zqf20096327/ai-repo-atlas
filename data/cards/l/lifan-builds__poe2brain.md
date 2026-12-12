@@ -1,6 +1,6 @@
 # lifan-builds/poe2brain
 
-⭐ 289 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 304 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
 **面向 AI 助手的 PoE2 游戏数据引擎：提供 61 个 MCP 工具与 JSON CLI**
 

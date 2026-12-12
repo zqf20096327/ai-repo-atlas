@@ -1,6 +1,6 @@
 # huggingface/agents-course
 
-⭐ 36,201 · MDX · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/agents-course) · 组织维护
+⭐ 36,291 · MDX · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/agents-course) · 组织维护
 
 **面向学习者的免费 AI Agent 入门课程（4 单元+认证）**
 

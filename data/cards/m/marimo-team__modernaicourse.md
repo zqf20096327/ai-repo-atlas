@@ -1,6 +1,6 @@
 # marimo-team/modernaicourse
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/modernaicourse) · [官网](https://modernaicourse.org) · 组织维护
+⭐ 126 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/modernaicourse) · [官网](https://modernaicourse.org) · 组织维护
 
 **CMU 现代 AI 导论课程配套 notebook 仓库：从零训练 LLM**
 

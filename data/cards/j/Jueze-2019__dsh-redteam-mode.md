@@ -1,6 +1,6 @@
 # Jueze-2019/dsh-redteam-mode
 
-⭐ 324 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Jueze-2019/dsh-redteam-mode) · 个人维护 · 中文 README
+⭐ 323 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Jueze-2019/dsh-redteam-mode) · 个人维护 · 中文 README
 
 **红队测试的 AI 智能体编排插件：四角色协作+SQLite 战果库**
 

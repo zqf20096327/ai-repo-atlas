@@ -1,6 +1,6 @@
 # Luban-Agents/Luban
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
 
 **面向机器人任务的具身智能体组装框架：规划-执行-验证闭环**
 

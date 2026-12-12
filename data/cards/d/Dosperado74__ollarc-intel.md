@@ -1,6 +1,6 @@
 # Dosperado74/ollarc-intel
 
-⭐ 5 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Dosperado74/ollarc-intel) · 个人维护
+⭐ 5 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Dosperado74/ollarc-intel) · 个人维护
 
 **Intel Arc/Xe iGPU 上运行 Ollama 的 SYCL 加速 Docker 镜像**
 

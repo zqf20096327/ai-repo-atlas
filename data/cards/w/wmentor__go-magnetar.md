@@ -1,6 +1,6 @@
 # wmentor/go-magnetar
 
-⭐ 31 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
 **开发者的 AI 智能终端 CLI：聊天、执行命令并支持 RAG**
 

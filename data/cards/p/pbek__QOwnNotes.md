@@ -1,6 +1,6 @@
 # pbek/QOwnNotes
 
-⭐ 5,995 · C++ · GPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pbek/QOwnNotes) · [官网](https://www.qownnotes.org/) · 个人维护
+⭐ 5,996 · C++ · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pbek/QOwnNotes) · [官网](https://www.qownnotes.org/) · 个人维护
 
 **面向个人用户的本地 Markdown 笔记与待办管理软件**
 

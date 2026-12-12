@@ -1,6 +1,6 @@
 # bzdvdn/reactifact
 
-⭐ 54 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
 **Python 反应式 agent 运行时：以类型化 artifact 为状态，内置可审计回放**
 

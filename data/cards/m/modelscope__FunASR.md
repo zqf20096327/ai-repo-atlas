@@ -1,6 +1,6 @@
 # modelscope/FunASR
 
-⭐ 21,281 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
+⭐ 21,284 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
 
 **语音识别工具包：训练/推理/流式 ASR、VAD、标点与说话人分离**
 

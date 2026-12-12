@@ -1,6 +1,6 @@
 # bodo-ai/PyDough
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bodo-ai/PyDough) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/bodo-ai/PyDough) · 组织维护
 
 **Python 分析型 DSL：以逻辑文档模型表达问题并翻译为 SQL 执行**
 

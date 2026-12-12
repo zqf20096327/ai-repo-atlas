@@ -1,6 +1,6 @@
 # Jinb101/pet
 
-⭐ 3 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/Jinb101/pet) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **互动直播玩法工具：复刻抖音 AI 虚拟主播打工互动**
 

@@ -1,6 +1,6 @@
 # padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server
 
-⭐ 40 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server) · 个人维护
 
 **基于 POM 的 Playwright 测试框架，经 MCP 服务器供 AI agent 运行与分析**
 

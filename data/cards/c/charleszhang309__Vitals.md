@@ -1,6 +1,6 @@
 # charleszhang309/Vitals
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/charleszhang309/Vitals) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/charleszhang309/Vitals) · 个人维护 · 中文 README
 
 **本地优先的个人状态面板与跨设备控制中心，带可选 AI 助手**
 

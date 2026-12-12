@@ -1,6 +1,6 @@
 # nandlabs/golly
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nandlabs/golly) · [官网](https://golly.nandlabs.io) · 组织维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nandlabs/golly) · [官网](https://golly.nandlabs.io) · 组织维护
 
 **Go 语言企业级通用工具库：HTTP/编解码/密钥/GenAI 集成**
 

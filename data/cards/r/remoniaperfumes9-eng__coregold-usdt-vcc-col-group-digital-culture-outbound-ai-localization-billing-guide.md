@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide
 
-⭐ 8 · 推送 2026-12-10 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 33 · 推送 2026-12-10 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向出海内容工作室的 USDT 充值虚拟卡平台使用指南**
 

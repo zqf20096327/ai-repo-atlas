@@ -1,6 +1,6 @@
 # agrumery/aGrUM
 
-⭐ 62 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/agrumery/aGrUM) · [官网](https://agrum.org) · 组织维护
+⭐ 62 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/agrumery/aGrUM) · [官网](https://agrum.org) · 组织维护
 
 **给开发者的贝叶斯网络等图模型 C++/Python 库**
 

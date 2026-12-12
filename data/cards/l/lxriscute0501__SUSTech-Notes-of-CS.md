@@ -1,6 +1,6 @@
 # lxriscute0501/SUSTech-Notes-of-CS
 
-⭐ 16 · Jupyter Notebook · 推送 2026-06-19 · [GitHub](https://github.com/lxriscute0501/SUSTech-Notes-of-CS) · 个人维护 · 中文 README
+⭐ 18 · Jupyter Notebook · 推送 2026-06-19 · [GitHub](https://github.com/lxriscute0501/SUSTech-Notes-of-CS) · 个人维护 · 中文 README
 
 **南科大计算机系本科课程学习资料合集**
 

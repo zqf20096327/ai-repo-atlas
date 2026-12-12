@@ -1,6 +1,6 @@
 # Pal-AI-Lab/Cortico
 
-⭐ 395 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pal-AI-Lab/Cortico) · [官网](https://palailab.org) · 组织维护 · 中文 README
+⭐ 394 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pal-AI-Lab/Cortico) · [官网](https://palailab.org) · 组织维护 · 中文 README
 
 **事件流 AI Agent 框架：构建持续运行的人格化机器人**
 

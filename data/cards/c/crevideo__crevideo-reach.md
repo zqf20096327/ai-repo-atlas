@@ -1,6 +1,6 @@
 # crevideo/crevideo-reach
 
-⭐ 12 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/crevideo/crevideo-reach) · [官网](https://www.crevideo.com) · 组织维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/crevideo/crevideo-reach) · [官网](https://www.crevideo.com) · 组织维护 · 中文 README
 
 **TikTok Shop 达人建联营销的 Claude 插件（9 技能 + 79 MCP 工具）**
 

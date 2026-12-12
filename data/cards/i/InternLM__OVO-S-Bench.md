@@ -1,6 +1,6 @@
 # InternLM/OVO-S-Bench
 
-⭐ 67 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/InternLM/OVO-S-Bench) · 组织维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/InternLM/OVO-S-Bench) · 组织维护 · 中文 README
 
 **多模态 LLM 流式空间智能评测基准：1,680 题人工标注数据集**
 

@@ -1,10 +1,10 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 2,092 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 个人维护 · 中文 README
+⭐ 2,719 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
-**浏览器端 Zero-SDK Live2D 工作室：角色立绘拆层生成可交互模型**
+**面向创作者的零 SDK WebGL2 Live2D 角色工作台，支持本地面捕**
 
-以 LangCore（语核酱）角色为核心的浏览器 WebGL2 Live2D 工作室：单张角色设定图经 Nano Banana 3 拆分为 47 层像素对齐 RGBA 图层，引擎自实现贝塞尔 FFD、硬件模板遮罩与 Physics3 物理，另有 MediaPipe ARKit 52 本地面部追踪、透明桌宠模式与 5 语言 UI。仓库附可复用的 Agent Skill，供 AI 编码代理复刻整套制作流程。代码 AGPL-3.0，素材 CC BY-NC-ND 4.0。
+浏览器端 Live2D 工作台：自研 WebGL2 2.5D 引擎实现贝塞尔曲面变形、Physics3 物理与 MediaPipe 本地 52 项 ARKit 面部追踪，附带透明桌宠浮窗、5 语言 UI 与移动端适配。角色层可由 Nano Banana 3 从一张设定图拆出 47 个图层（也可手绘拆件）。内置可复用 Agent Skill 供 AI Coding Agent 按 6 阶段流程复现整套 Studio。代码 AGPL-3.0，立绘素材 CC BY-NC-ND 4.0，商业授权需联系维护者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 47 层角色拆层 rig：多层眼部/嘴部结构与 Physics3 多摆链物理
-- Zero-SDK WebGL2 引擎，不依赖闭源 Cubism SDK
-- 100% 本地 MediaPipe ARKit 52 面部追踪与麦克风口型同步，默认隐私模式
-- 随仓库提供 nb3-live2d-studio Agent Skill 供 AI 编码代理复用
+- 零 SDK 自研 WebGL2 引擎（FFD 变形、FK 前向运动学、二次元渲染约定）
+- 纯本地 MediaPipe Face Landmarker 面捕（ARKit 52）+ 隐私点云模式
+- Physics3 多段摆锤物理驱动发丝、猫耳、裙摆与飘带
+- 内置 Agent Skill（SKILL.md），可被 Claude Code/Cursor 等读取复现
 
 ## 适用场景
 
-- 从单张角色设定图制作可交互的 Live2D 模型
-- 用摄像头面部驱动虚拟形象进行直播或展示
-- 以透明桌宠形式在桌面常驻展示 Live2D 角色
-- 让 AI 编码代理按 SKILL.md 为新角色复刻制作流程
+- 把一张角色设定图端到端做成网页 Live2D 角色
+- 本地面捕驱动的虚拟形象直播或桌宠
+- 通过 GitHub 扩展包分享自制角色与表情插件
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:虚拟形象/创意工具
 
 ## 证据(README 行号)
 
-> L131: - **Zero-SDK WebGL2 2.5D Engine** (`src/engine/`): No closed-source Cubism SDK dependency. Features 4×4 Cubic Bézi
-> L133: - **100% Local Privacy Face Tracking** (`src/engine/faceTracker.ts`): Bundled MediaPipe Face Landmarker (ARKit 52)
-> L140: This repository ships a complete, production-tested **Agent Skill** at `.agents/skills/nb3-live2d-studio/SKILL.md`
+> L94: - **零 SDK 自研 WebGL2 2.5D 引擎**（`src/engine/`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Neck → Head`
+> L96: - **纯本地隐私面捕**（`src/engine/faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 +
+> L103: 本仓库内置了一套完整封装、经过实战验证的 **Agent Skill**：`.agents/skills/nb3-live2d-studio/SKILL.md`。任何支持 Skill 的 AI Coding Agent（如 An
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `01d1567e6461` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `8cd02f0393ab` · [字段定义](../../DATASET.md)*

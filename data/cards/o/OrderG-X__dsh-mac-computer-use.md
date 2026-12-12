@@ -1,6 +1,6 @@
 # OrderG-X/dsh-mac-computer-use
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OrderG-X/dsh-mac-computer-use) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OrderG-X/dsh-mac-computer-use) · 个人维护 · 中文 README
 
 **DSH 插件：让模型看屏幕截图操作 Mac 桌面**
 

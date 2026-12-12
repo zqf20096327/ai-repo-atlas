@@ -1,6 +1,6 @@
 # mingle1998/AISuspendedBallChat
 
-⭐ 38 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/mingle1998/AISuspendedBallChat) · [官网](https://www.npmjs.com/package/ai-suspended-ball-chat) · 个人维护 · 中文 README
+⭐ 38 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mingle1998/AISuspendedBallChat) · [官网](https://www.npmjs.com/package/ai-suspended-ball-chat) · 个人维护 · 中文 README
 
 **Vue3 悬浮球 AI 聊天组件：为业务接入 AI 对话界面**
 

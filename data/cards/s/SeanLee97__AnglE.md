@@ -1,6 +1,6 @@
 # SeanLee97/AnglE
 
-⭐ 576 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/SeanLee97/AnglE) · [官网](https://arxiv.org/abs/2309.12871) · 个人维护 · 中文 README
+⭐ 577 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/SeanLee97/AnglE) · [官网](https://arxiv.org/abs/2309.12871) · 个人维护 · 中文 README
 
 **面向开发者的句子嵌入训练与推理库（BERT/LLM 主干）**
 

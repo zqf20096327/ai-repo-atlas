@@ -1,6 +1,6 @@
 # fcwu/deskduet
 
-⭐ 4,217 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
+⭐ 4,217 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
 
 **浏览器中的 Ubuntu/Debian 桌面容器，供人与 AI agent 共同操作**
 

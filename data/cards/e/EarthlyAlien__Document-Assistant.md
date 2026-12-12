@@ -1,6 +1,6 @@
 # EarthlyAlien/Document-Assistant
 
-⭐ 21 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/EarthlyAlien/Document-Assistant) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/EarthlyAlien/Document-Assistant) · 个人维护
 
 **基于 RAG 的 PDF 文档问答助手（Streamlit 界面）**
 

@@ -1,6 +1,6 @@
 # DeveloperPuneet/NinjaDuel
 
-⭐ 7 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DeveloperPuneet/NinjaDuel) · [官网](https://developerpuneet.github.io/NinjaDuel/) · 个人维护
+⭐ 7 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DeveloperPuneet/NinjaDuel) · [官网](https://developerpuneet.github.io/NinjaDuel/) · 个人维护
 
 **单文件浏览器忍者格斗游戏，对手为 Q-learning 自适应 AI**
 

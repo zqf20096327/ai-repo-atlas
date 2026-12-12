@@ -1,6 +1,6 @@
 # kornia/kornia
 
-⭐ 12,547 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护 · 中文 README
+⭐ 12,544 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护 · 中文 README
 
 **基于 PyTorch 的可微分几何计算机视觉库**
 

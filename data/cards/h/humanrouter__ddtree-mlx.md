@@ -1,6 +1,6 @@
 # humanrouter/ddtree-mlx
 
-⭐ 146 · Python · 推送 2026-04-15 · [GitHub](https://github.com/humanrouter/ddtree-mlx) · 组织维护
+⭐ 145 · Python · 推送 2026-04-15 · [GitHub](https://github.com/humanrouter/ddtree-mlx) · 组织维护
 
 **Apple Silicon 上的树状投机解码实现，加速 MLX 推理**
 

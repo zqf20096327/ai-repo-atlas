@@ -1,6 +1,6 @@
 # microsoft/copilot-camp
 
-⭐ 683 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/copilot-camp) · 组织维护
+⭐ 683 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/copilot-camp) · 组织维护
 
 **微软官方 Microsoft 365 Copilot 扩展开发实训课程仓库**
 

@@ -1,6 +1,6 @@
 # cablate/mcp-google-map
 
-⭐ 511 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/cablate/mcp-google-map) · [官网](https://www.npmjs.com/package/@cablate/mcp-google-map) · 个人维护 · 中文 README
+⭐ 512 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/cablate/mcp-google-map) · [官网](https://www.npmjs.com/package/@cablate/mcp-google-map) · 个人维护 · 中文 README
 
 **为 AI agent 提供 Google Maps 位置查询与行程规划的 MCP 工具集**
 

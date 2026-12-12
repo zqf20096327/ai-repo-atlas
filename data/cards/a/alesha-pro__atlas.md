@@ -1,6 +1,6 @@
 # alesha-pro/atlas
 
-⭐ 83 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/alesha-pro/atlas) · [官网](https://atlas.alesha.pro) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/alesha-pro/atlas) · [官网](https://atlas.alesha.pro) · 个人维护
 
 **逐张量解剖 LLM 检查点的交互式可视化画布**
 

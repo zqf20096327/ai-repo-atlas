@@ -1,6 +1,6 @@
 # lucadellalib/zipcodec
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/lucadellalib/zipcodec) · [官网](https://lucadellalib.github.io/zipcodec-web/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/lucadellalib/zipcodec) · [官网](https://lucadellalib.github.io/zipcodec-web/) · 个人维护
 
 **6.25 Hz 低码率流式神经音频编解码器，基于 WavLM**
 

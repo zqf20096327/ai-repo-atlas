@@ -1,6 +1,6 @@
 # sweetcornna/free-search-mcp
 
-⭐ 202 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sweetcornna/free-search-mcp) · [官网](https://github.com/ymylive/free-search-mcp) · 个人维护
+⭐ 203 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sweetcornna/free-search-mcp) · [官网](https://github.com/ymylive/free-search-mcp) · 个人维护
 
 **无需 API key 的本地 MCP 搜索服务器，供 AI 客户端检索网页与文献**
 

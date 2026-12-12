@@ -1,6 +1,6 @@
 # TopSea/Alive
 
-⭐ 95 · 推送 2026-04-19 · [GitHub](https://github.com/TopSea/Alive) · 个人维护 · 中文 README
+⭐ 94 · 推送 2026-04-19 · [GitHub](https://github.com/TopSea/Alive) · 个人维护 · 中文 README
 
 **可连接自部署 AI 服务的跨平台桌面宠物软件**
 

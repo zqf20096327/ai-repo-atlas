@@ -1,6 +1,6 @@
 # cwdaniel/medvault
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/cwdaniel/medvault) · 个人维护
+⭐ 35 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/cwdaniel/medvault) · 个人维护
 
 **本地隐私医学影像工作站：读取 CT/MRI/X 光光盘并生成 AI 标注与通俗摘要**
 

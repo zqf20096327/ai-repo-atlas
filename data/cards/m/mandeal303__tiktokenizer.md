@@ -1,6 +1,6 @@
 # mandeal303/tiktokenizer
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mandeal303/tiktokenizer) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mandeal303/tiktokenizer) · 个人维护
 
 **在线对比不同语言模型分词效果的交互式 playground**
 

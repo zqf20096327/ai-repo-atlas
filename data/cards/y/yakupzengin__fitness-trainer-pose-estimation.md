@@ -1,6 +1,6 @@
 # yakupzengin/fitness-trainer-pose-estimation
 
-⭐ 116 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yakupzengin/fitness-trainer-pose-estimation) · 个人维护
+⭐ 118 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yakupzengin/fitness-trainer-pose-estimation) · 个人维护
 
 **健身者的实时姿态估计锻炼计数与动作纠错 Web 应用**
 

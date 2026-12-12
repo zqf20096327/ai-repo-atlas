@@ -1,10 +1,10 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 760 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 790 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
-**Chrome 扩展：把 Gemini 网页版与 AI Studio 接入本地 MCP 工具编程闭环**
+**把 Gemini 网页版与 AI Studio 接到本地 MCP 工具的 Chrome 扩展**
 
-基于原版 MCP SuperAssistant v0.7.3 的社区增强分支 Chrome 扩展，将 Google AI Studio 与 Gemini 网页版订阅连接到本地项目：自动完成多轮读取代码、编辑文件、运行构建测试并回传结果的工具调用闭环。提供 WebCodex 适配（本地文件/终端 MCP 工具）、RTK 输出压缩、Compact 精简工具说明、自动执行/自动发送、双语界面与分层超时机制。通过 GitHub Releases 提供 .zip 免构建安装，实测支持 Windows 11 与 macOS Chrome，暂不支持 Linux 与 Firefox。
+基于原版 MCP SuperAssistant v0.7.3 的社区增强分支 Chrome 扩展：在 Gemini 网页版与 Google AI Studio 页面注入侧栏，通过本地 Proxy（SSE）连接 MCP 服务器与 WebCodex，使网页端模型能读写本地项目文件、执行终端命令，并支持多轮工具调用自动合批与自动发送。提供 Compact 精简工具说明、RTK 输出压缩开关、双语界面与跨平台预构建 .zip 免构建安装；复用已有订阅额度，无需另行购买 API。暂不支持 Firefox。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 复用 Gemini 网页版/AI Studio 订阅额度，无需另行购买 API
-- 多轮工具调用自动闭环：并发合批、慢工具等待、历史回放拦截
-- WebCodex 深度适配与 Windows/macOS 一键启动脚本，兼容任意 MCP 服务器
-- Compact 精简指令与可选 RTK 压缩冗长命令输出
+- 通过本地 Proxy 将 SSE 桥接到 WebCodex / 标准 MCP 服务器
+- 多工具并发合批、超 60 秒慢调用等待与自动发送闭环
+- Compact 精简工具说明与可选 RTK 终端输出压缩
+- Windows/macOS/Linux 预构建 .zip 免源码编译加载
 
 ## 适用场景
 
-- 用已有的 Gemini 订阅在网页端读写本地代码项目
-- 让网页 AI 自动跑构建与测试并回传结果
-- 通过本地 Proxy 汇总多个 MCP 服务器接入浏览器
+- 让 Gemini 网页版订阅直接读写和修改本地代码项目
+- 在 AI Studio 中自动完成读码改码跑测试的多轮闭环
+- 压缩高噪声命令输出以节省上下文占用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L21: **MCP SuperAssistant G** 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），把已有的大模型订阅直接接到本地项目上。三条核心价值：
-> L23: 1. **零 API 账单焦虑，直连顶级长上下文模型。** 复用 Google AI Studio 免费额度，或直接使用你已订阅的 Gemini 网页版额度，无需另行购买 API。内置 **Compact** 精简工具说明控制上下
-> L74: WebCodex（Windows 实测 v0.5.0 并兼容 v0.5.1，macOS 实测 v0.5.1）可以把你电脑上的代码目录打包成"读文件 / 搜代码 / 跑终端命令"等 MCP 工具，让网页里的 Gemini 或 AI 
+> L59: 如果已经有扩展可访问的 MCP 服务地址，直接在侧栏配置相应的连接类型和地址。有本地 `stdio` 工具，或希望把多个服务汇总成一个地址时，可以使用原版 MCP SuperAssistant Proxy。
+> L74: WebCodex（Windows 实测 v0.5.0 并兼容 v0.5.1，macOS 与 Ubuntu 24.04 x86_64 实测 v0.5.1）可以把本机代码目录封装为「读文件 / 搜代码 / 执行终端命令」等 MCP 工
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `834f34bb7316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `b3b4d81b7713` · [字段定义](../../DATASET.md)*

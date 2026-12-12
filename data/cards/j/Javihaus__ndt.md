@@ -1,6 +1,6 @@
 # Javihaus/ndt
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Javihaus/ndt) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Javihaus/ndt) · 个人维护
 
 **训练期神经网络表征维度监测与检测器效度验证库**
 

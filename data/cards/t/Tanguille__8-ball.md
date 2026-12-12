@@ -1,6 +1,6 @@
 # Tanguille/8-ball
 
-⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Tanguille/8-ball) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Tanguille/8-ball) · 个人维护
 
 **给 AI agent 提供类型化决策判定的 Rust 决策模型工具**
 

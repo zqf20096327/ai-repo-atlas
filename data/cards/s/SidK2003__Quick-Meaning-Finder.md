@@ -1,6 +1,6 @@
 # SidK2003/Quick-Meaning-Finder
 
-⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
 
 **Windows 托盘应用：划词后本地 LLM 弹窗解释词句**
 

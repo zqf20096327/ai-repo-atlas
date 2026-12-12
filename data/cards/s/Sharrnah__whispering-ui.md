@@ -1,6 +1,6 @@
 # Sharrnah/whispering-ui
 
-⭐ 342 · Go · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Sharrnah/whispering-ui) · [官网](https://whispering-tiger.github.io/) · 个人维护
+⭐ 344 · Go · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Sharrnah/whispering-ui) · [官网](https://whispering-tiger.github.io/) · 个人维护
 
 **本地实时语音转写/翻译桌面应用（Whispering Tiger 原生 UI）**
 

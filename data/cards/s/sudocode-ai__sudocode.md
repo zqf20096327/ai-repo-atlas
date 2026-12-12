@@ -1,6 +1,6 @@
 # sudocode-ai/sudocode
 
-⭐ 295 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/sudocode-ai/sudocode) · [官网](https://sudocode.ai) · 组织维护
+⭐ 296 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/sudocode-ai/sudocode) · [官网](https://sudocode.ai) · 组织维护
 
 **开发者工具：在代码仓库内编排与记忆多 coding agent 协作**
 

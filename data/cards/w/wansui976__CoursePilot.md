@@ -1,6 +1,6 @@
 # wansui976/CoursePilot
 
-⭐ 115 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/wansui976/CoursePilot) · [官网](https://wansui976.github.io/CoursePilot/) · 个人维护 · 中文 README
+⭐ 115 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wansui976/CoursePilot) · [官网](https://wansui976.github.io/CoursePilot/) · 个人维护 · 中文 README
 
 **本地优先的 AI 网课学习工作台：字幕笔记脑图问答复习一体**
 

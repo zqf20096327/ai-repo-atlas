@@ -1,6 +1,6 @@
 # jianminggan/wechat-video-subtitle
 
-⭐ 14 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/jianminggan/wechat-video-subtitle) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/jianminggan/wechat-video-subtitle) · 个人维护 · 中文 README
 
 **下载微信视频号视频与直播回放并转写逐字稿的 Agent Skill**
 

@@ -1,6 +1,6 @@
 # manjunathshiva/turboquant-mlx
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/manjunathshiva/turboquant-mlx) · [官网](https://pypi.org/project/turboquant-mlx-full/) · 个人维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/manjunathshiva/turboquant-mlx) · [官网](https://pypi.org/project/turboquant-mlx-full/) · 个人维护
 
 **面向 Apple Silicon 的 LLM 权重与 KV cache 极限压缩工具（TurboQuant 的 MLX 实现）**
 

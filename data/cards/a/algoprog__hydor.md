@@ -1,6 +1,6 @@
 # algoprog/hydor
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
 
 **统一托管多种 AI 编码代理的桌面应用，提供共享记忆与调度**
 

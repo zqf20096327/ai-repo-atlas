@@ -1,6 +1,6 @@
 # kardaneh/IPSL-AID
 
-⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/kardaneh/IPSL-AID) · [官网](https://kardaneh.github.io/IPSL-AID/index.html) · 组织维护
+⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/kardaneh/IPSL-AID) · [官网](https://kardaneh.github.io/IPSL-AID/index.html) · 组织维护
 
 **面向 GPU 集群/HPC 的气候数据降尺度扩散模型研究框架**
 

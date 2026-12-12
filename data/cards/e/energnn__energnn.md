@@ -1,6 +1,6 @@
 # energnn/energnn
 
-⭐ 36 · Python · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/energnn/energnn) · [官网](https://energnn.readthedocs.io) · 组织维护
+⭐ 36 · Python · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/energnn/energnn) · [官网](https://energnn.readthedocs.io) · 组织维护
 
 **面向真实能源网络的图神经网络库**
 

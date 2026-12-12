@@ -1,6 +1,6 @@
 # MWDLH/kaleidosec
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
 
 **给 AI Agent 的渗透测试决策协议，以 Claude Code 插件分发**
 

@@ -1,6 +1,6 @@
 # lucaperl/paperless-local-ai
 
-⭐ 22 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucaperl/paperless-local-ai) · [官网](https://lucaperl.github.io/paperless-local-ai/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucaperl/paperless-local-ai) · [官网](https://lucaperl.github.io/paperless-local-ai/) · 个人维护
 
 **为 Paperless-ngx 提供本地 OCR、元数据自动化与文档对话的 AI 插件**
 

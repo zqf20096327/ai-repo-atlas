@@ -1,6 +1,6 @@
 # BlinkDL/RWKV-LM
 
-⭐ 14,808 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/BlinkDL/RWKV-LM) · 个人维护
+⭐ 14,806 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/BlinkDL/RWKV-LM) · 个人维护
 
 **RWKV 线性 RNN 架构官方实现：训练与推理语言模型**
 

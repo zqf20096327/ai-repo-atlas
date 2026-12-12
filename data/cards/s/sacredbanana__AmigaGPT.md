@@ -1,6 +1,6 @@
 # sacredbanana/AmigaGPT
 
-⭐ 81 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/sacredbanana/AmigaGPT) · 个人维护
+⭐ 81 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sacredbanana/AmigaGPT) · 个人维护
 
 **AmigaOS/MorphOS 上的多供应商 AI 客户端**
 

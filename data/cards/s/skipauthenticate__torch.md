@@ -1,6 +1,6 @@
 # skipauthenticate/torch
 
-⭐ 5 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/skipauthenticate/torch) · 个人维护
+⭐ 8 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/skipauthenticate/torch) · 个人维护
 
 **在 Jetson AGX Orin 上本地运行 MoE LLM 的推理引擎**
 

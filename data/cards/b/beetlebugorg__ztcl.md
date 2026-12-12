@@ -1,6 +1,6 @@
 # beetlebugorg/ztcl
 
-⭐ 7 · Zig · BSD-2-Clause · 推送 2026-12-11 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
+⭐ 7 · Zig · BSD-2-Clause · 推送 2026-12-12 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
 
 **沙箱化 Tcl 解释器，面向 AI 时代的脚本语言运行时**
 

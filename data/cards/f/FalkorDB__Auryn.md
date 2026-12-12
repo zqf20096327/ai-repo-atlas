@@ -1,6 +1,6 @@
 # FalkorDB/Auryn
 
-⭐ 470 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
+⭐ 474 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
 **把代码库构建为可查询代码图，供编码 agent 经 MCP 引用查询**
 

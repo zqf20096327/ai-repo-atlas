@@ -1,6 +1,6 @@
 # louisfb01/ai-engineering-cheatsheets
 
-⭐ 364 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 组织维护
+⭐ 365 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 组织维护
 
 **AI 工程决策速查表：查表选模型、RAG、Agent 方案**
 

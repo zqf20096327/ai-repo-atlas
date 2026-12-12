@@ -1,6 +1,6 @@
 # eggp-dev/manifesto-core
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/eggp-dev/manifesto-core) · [官网](https://manifesto-ai.dev) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/eggp-dev/manifesto-core) · [官网](https://manifesto-ai.dev) · 个人维护
 
 **声明式领域状态语义层：为应用与 agent 提供确定性状态迁移**
 

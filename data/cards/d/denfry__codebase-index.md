@@ -1,6 +1,6 @@
 # denfry/codebase-index
 
-⭐ 14 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/denfry/codebase-index) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/denfry/codebase-index) · 个人维护
 
 **给 AI 编程 agent 用的本地代码索引：查找、追踪、影响预测**
 

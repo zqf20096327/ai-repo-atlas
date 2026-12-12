@@ -1,6 +1,6 @@
 # MrMebelMan/bambuddy-mcp
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/MrMebelMan/bambuddy-mcp) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/MrMebelMan/bambuddy-mcp) · 个人维护
 
 **将 Bambuddy API 暴露给 AI 助手的 MCP 服务器**
 

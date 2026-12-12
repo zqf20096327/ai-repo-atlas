@@ -1,6 +1,6 @@
 # infracv/rf-detr-cpp
 
-⭐ 217 · C++ · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/infracv/rf-detr-cpp) · [官网](https://infracv.com) · 组织维护
+⭐ 216 · C++ · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/infracv/rf-detr-cpp) · [官网](https://infracv.com) · 组织维护
 
 **面向生产部署的 RF-DETR C++/TensorRT 推理引擎**
 

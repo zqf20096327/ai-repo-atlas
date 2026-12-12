@@ -1,6 +1,6 @@
 # mwell70/node2vec
 
-⭐ 33 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mwell70/node2vec) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mwell70/node2vec) · 个人维护
 
 **node2vec 算法的 Python 实现：为网络节点生成向量嵌入**
 

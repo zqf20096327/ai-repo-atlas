@@ -1,6 +1,6 @@
 # kahz12/Grimore-MD
 
-⭐ 35 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kahz12/Grimore-MD) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kahz12/Grimore-MD) · 个人维护
 
 **本地优先的 Markdown 知识库自动管理守护进程：语义索引、自动打标、问答**
 

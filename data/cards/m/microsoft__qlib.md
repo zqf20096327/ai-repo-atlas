@@ -1,6 +1,6 @@
 # microsoft/qlib
 
-⭐ 50,984 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/qlib) · [官网](https://qlib.readthedocs.io/en/latest/) · 组织维护
+⭐ 51,006 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/qlib) · [官网](https://qlib.readthedocs.io/en/latest/) · 组织维护
 
 **面向量化研究的 AI 量化投资平台**
 

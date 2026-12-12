@@ -1,6 +1,6 @@
 # xukp20/agy-lens
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
 
 **Antigravity Desktop/CLI 的本地只读遥测侧边栏：缓存与成本观测**
 

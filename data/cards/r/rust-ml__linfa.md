@@ -1,6 +1,6 @@
 # rust-ml/linfa
 
-⭐ 4,787 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rust-ml/linfa) · 组织维护
+⭐ 4,788 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rust-ml/linfa) · 组织维护
 
 **Rust 机器学习工具箱：提供经典 ML 算法与预处理**
 

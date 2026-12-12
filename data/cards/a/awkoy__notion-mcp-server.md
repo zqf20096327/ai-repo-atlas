@@ -1,6 +1,6 @@
 # awkoy/notion-mcp-server
 
-⭐ 187 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/awkoy/notion-mcp-server) · [官网](https://www.npmjs.com/package/notion-mcp-server) · 个人维护
+⭐ 187 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/awkoy/notion-mcp-server) · [官网](https://www.npmjs.com/package/notion-mcp-server) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端用 token 读写 Notion 的服务器**
 

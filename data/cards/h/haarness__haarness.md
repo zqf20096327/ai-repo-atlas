@@ -1,6 +1,6 @@
 # haarness/haarness
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/haarness/haarness) · [官网](https://haarness.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源 AI 编码代理：终端、桌面与编辑器多端协作**
 
@@ -11,7 +11,7 @@ Haarness 是一个支持任意模型的开源 AI 编码代理，以单个 Rust �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

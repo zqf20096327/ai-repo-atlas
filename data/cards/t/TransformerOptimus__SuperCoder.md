@@ -1,6 +1,6 @@
 # TransformerOptimus/SuperCoder
 
-⭐ 1,005 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/TransformerOptimus/SuperCoder) · [官网](https://superagi.com) · 个人维护
+⭐ 1,004 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/TransformerOptimus/SuperCoder) · [官网](https://superagi.com) · 个人维护
 
 **本地优先的开源桌面 AI 编程助手，自带 LLM key 使用**
 

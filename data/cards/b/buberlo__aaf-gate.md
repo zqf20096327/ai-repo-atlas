@@ -1,6 +1,6 @@
 # buberlo/aaf-gate
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/buberlo/aaf-gate) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/buberlo/aaf-gate) · 个人维护
 
 **为 AI agent 运行时提供确定性策略门控与审计的组件**
 

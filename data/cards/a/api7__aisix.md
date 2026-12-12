@@ -1,6 +1,6 @@
 # api7/aisix
 
-⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
+⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
 
 **为平台团队统一管理 LLM 与 Agent 流量的开源 Rust 网关**
 

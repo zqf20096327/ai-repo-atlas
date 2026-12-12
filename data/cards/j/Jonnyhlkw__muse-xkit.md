@@ -1,6 +1,6 @@
 # Jonnyhlkw/muse-xkit
 
-⭐ 97 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
+⭐ 290 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
 
 **给 AI Agent 免登录免费读取与搜索 X 的 Python 技能包**
 

@@ -1,6 +1,6 @@
 # JacobPEvans-ai/ai-assistant-instructions
 
-⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/JacobPEvans-ai/ai-assistant-instructions) · 个人维护
+⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/JacobPEvans-ai/ai-assistant-instructions) · 个人维护
 
 **跨 AI 编码助手的统一指令与工作流配置框架**
 

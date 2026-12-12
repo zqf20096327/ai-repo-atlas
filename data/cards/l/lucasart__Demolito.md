@@ -1,6 +1,6 @@
 # lucasart/Demolito
 
-⭐ 55 · C · GPL-3.0 · 推送 2025-12-16 · [GitHub](https://github.com/lucasart/Demolito) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C 语言编写的 UCI 国际象棋引擎，供 GUI 调用对弈**
 
@@ -11,7 +11,7 @@ Demolito 是用 C 编写的 UCI 协议命令行国际象棋引擎，不直接面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

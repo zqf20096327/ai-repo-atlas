@@ -1,6 +1,6 @@
 # kirillsaidov/ollama-mcp-example
 
-⭐ 26 · Python · Unlicense · 推送 2026-07-10 · [GitHub](https://github.com/kirillsaidov/ollama-mcp-example) · 个人维护
+⭐ 27 · Python · Unlicense · 推送 2026-07-10 · [GitHub](https://github.com/kirillsaidov/ollama-mcp-example) · 个人维护
 
 **面向初学者的 Ollama MCP 服务器/客户端搭建示例**
 

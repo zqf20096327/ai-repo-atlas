@@ -1,6 +1,6 @@
 # kovrichard/catalyst
 
-⭐ 471 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/kovrichard/catalyst) · [官网](https://catalyst.konvert7.com) · 个人维护
+⭐ 471 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/kovrichard/catalyst) · [官网](https://catalyst.konvert7.com) · 个人维护
 
 **面向开发者的 Next.js 脚手架，内置 agent 自检与只读 MCP 服务**
 

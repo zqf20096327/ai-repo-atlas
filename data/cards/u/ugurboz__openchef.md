@@ -1,6 +1,6 @@
 # ugurboz/openchef
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ugurboz/openchef) · [官网](https://openchef-agent.vercel.app) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ugurboz/openchef) · [官网](https://openchef-agent.vercel.app) · 组织维护
 
 **把已付费的 AI 编码订阅编排成协作团队的本地调度器**
 

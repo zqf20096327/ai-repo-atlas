@@ -1,6 +1,6 @@
 # enmerasoftware/ai-design-check
 
-⭐ 296 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
+⭐ 297 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
 
 **检测并修复 AI 生成界面痕迹的开发者检查工具**
 

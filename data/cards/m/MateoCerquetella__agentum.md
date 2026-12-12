@@ -1,6 +1,6 @@
 # MateoCerquetella/agentum
 
-⭐ 10 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MateoCerquetella/agentum) · [官网](https://agentum.sh) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MateoCerquetella/agentum) · [官网](https://agentum.sh) · 个人维护
 
 **自托管邮件/日历/笔记与编码代理的统一管理应用**
 

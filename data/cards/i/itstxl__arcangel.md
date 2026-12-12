@@ -1,6 +1,6 @@
 # itstxl/arcangel
 
-⭐ 63 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/itstxl/arcangel) · 组织维护
+⭐ 66 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/itstxl/arcangel) · 组织维护
 
 **面向 Intel Arc Xe2 GPU 的本地 LLM 推理引擎**
 

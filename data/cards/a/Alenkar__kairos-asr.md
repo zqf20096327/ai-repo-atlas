@@ -1,6 +1,6 @@
 # Alenkar/kairos-asr
 
-⭐ 18 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Alenkar/kairos-asr) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/Alenkar/kairos-asr) · 个人维护 · 中文 README
 
 **俄语语音识别 Python/CLI 库：ONNX 推理的 GigaAM RNN-T 转写**
 

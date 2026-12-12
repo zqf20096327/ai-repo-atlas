@@ -1,6 +1,6 @@
 # iskandaryv/meetingly-ai
 
-⭐ 700 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/iskandaryv/meetingly-ai) · [官网](https://meetinglyai.com) · 组织维护 · 中文 README
+⭐ 703 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/iskandaryv/meetingly-ai) · [官网](https://meetinglyai.com) · 组织维护 · 中文 README
 
 **面试与会议中的 AI 实时应答助手，支持 Zoom/Meet/Teams**
 

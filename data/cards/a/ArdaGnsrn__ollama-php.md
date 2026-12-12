@@ -1,6 +1,6 @@
 # ArdaGnsrn/ollama-php
 
-⭐ 214 · PHP · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ArdaGnsrn/ollama-php) · [官网](https://packagist.org/packages/ardagnsrn/ollama-php) · 个人维护
+⭐ 215 · PHP · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ArdaGnsrn/ollama-php) · [官网](https://packagist.org/packages/ardagnsrn/ollama-php) · 个人维护
 
 **Ollama 的 PHP 客户端库，供 PHP 应用调用本地 LLM 服务**
 

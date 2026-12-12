@@ -1,10 +1,10 @@
 # sunlabuiuc/PyHealth
 
-⭐ 1,724 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sunlabuiuc/PyHealth) · [官网](https://pyhealth.dev) · 组织维护
+⭐ 1,725 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sunlabuiuc/PyHealth) · [官网](https://pyhealth.dev) · 组织维护
 
-**面向医疗研究的临床深度学习训练工具包**
+**面向医疗研究者的临床深度学习工具包：从原始 EHR 到训练评估模型**
 
-基于 PyTorch 的医疗 AI 工具包，按五阶段流水线组织：数据集读取（MIMIC-III/IV、eICU、OMOP-CDM、睡眠 EEG、胸片等）、任务样本构建（死亡率、再入院、药物推荐、睡眠分期等）、模型训练（33+ 模型，统一接口，可一行切换）、训练器（自动保存最优检查点）与评估指标（校准、bootstrap 置信区间）。附带独立的医学编码查询与映射模块（ICD/CCS/ATC/NDC/RxNorm）和代码 tokenizer。主要面向临床研究人员与开发者。要求 Python 3.12–3.13。
+基于 PyTorch 的开源医疗 AI 工具包，提供五阶段流水线：数据集加载（MIMIC-III/IV、eICU、OMOP-CDM、EEG、胸片等）、任务定义（死亡率、再入院、住院时长、药物推荐、睡眠分期等）、33+ 模型（RNN/Transformer/RETAIN/SafeDrug 等，一行代码切换）、训练器与评估指标。附医疗编码查询与跨体系映射模块（ICD/CCS/ATC/NDC/RxNorm）及医学代码分词器，各模块可独立使用。数据层用 Polars 流式处理并带磁盘缓存。要求 Python 3.12–3.13。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 MIMIC-III/IV、eICU、OMOP-CDM、EHRShot、睡眠与 EEG 数据集的读取
-- 33+ 模型统一接口（RETAIN、SafeDrug、GAMENet、StageNet 等），换模型改一行
-- 患者级数据划分、校准指标与 bootstrap 置信区间的可复现评估
-- 医学编码查询与跨系统映射模块可独立使用
+- 支持 MIMIC-III/IV、eICU、OMOP-CDM、EHRShot、睡眠与 EEG 数据集、胸片与临床文本的加载器
+- 内置死亡率、再入院、住院时长、药物推荐、医学编码、睡眠分期等现成临床任务
+- 33+ 模型统一接口，RNN、Transformer 与 Hugging Face 模型一行切换
+- pyhealth.codemap 提供 ICD/CCS/ATC/NDC/RxNorm 的编码查询与跨体系映射，可独立使用
 
 ## 适用场景
 
-- 在 MIMIC 数据上训练院内死亡率或再入院预测模型
-- 复现已发表的临床预测基准实验
-- 在 ICD、ATC、RxNorm 等编码系统间做术语映射
-- 对临床文本、生理信号与医学影像建模
+- 用 MIMIC 数据训练院内死亡率或再入院预测模型
+- 做药物推荐、医学编码等临床任务的基准复现
+- 在 ICD、ATC、RxNorm 等编码体系间做代码映射
+- 用睡眠/EEG 数据集进行睡眠分期建模
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: **Deep learning for healthcare: from raw EHR data to a trained, evaluated model in about 15 lines.**
 > L5: PyHealth is an open-source PyTorch toolkit for building, benchmarking and reproducing clinical AI models. It works w
-> L51: - **Ready-made clinical tasks.** Mortality, readmission, length of stay, drug recommendation, medical coding, sleep
-> L128: - **ML models**: ``RNN``, ``LSTM``, ``GRU``, ``Transformer``, ``RETAIN``, ``SafeDrug``, ``GAMENet``, ``MoleRec``, 
+> L52: - **33+ models, one interface.** RNN, Transformer and Hugging Face models through RETAIN, SafeDrug, GAMENet, StageN
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `73ab486afaed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `55b15c19c76b` · [字段定义](../../DATASET.md)*

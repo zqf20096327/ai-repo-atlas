@@ -1,6 +1,6 @@
 # industrial-edge/ai-sdk-tutorials
 
-⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/industrial-edge/ai-sdk-tutorials) · [官网](https://docs.industrial-operations-x.siemens.cloud/access?ft:clusterId=AI_SDK) · 组织维护
+⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/industrial-edge/ai-sdk-tutorials) · [官网](https://docs.industrial-operations-x.siemens.cloud/access?ft:clusterId=AI_SDK) · 组织维护
 
 **西门子工业 AI SDK 的端到端教程与示例笔记本集合**
 

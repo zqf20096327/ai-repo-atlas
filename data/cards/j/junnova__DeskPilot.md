@@ -1,6 +1,6 @@
 # junnova/DeskPilot
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/junnova/DeskPilot) · [官网](https://www.npmjs.com/package/deskpilot-cli) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/junnova/DeskPilot) · [官网](https://www.npmjs.com/package/deskpilot-cli) · 个人维护 · 中文 README
 
 **手机远程控制桌面与 SSH 主机上的 AI 编码 Agent**
 

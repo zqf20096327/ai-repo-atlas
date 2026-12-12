@@ -1,6 +1,6 @@
 # asaotomo/FofaMap
 
-⭐ 782 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/asaotomo/FofaMap) · [官网](https://www.hx0.store/products/fofamap) · 组织维护 · 中文 README
+⭐ 784 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/asaotomo/FofaMap) · [官网](https://www.hx0.store/products/fofamap) · 组织维护 · 中文 README
 
 **给安全人员用的AI资产测绘工具：串联FOFA查询、验证与报告**
 

@@ -1,6 +1,6 @@
 # DataScienceUIBK/Rankify
 
-⭐ 685 · Python · 推送 2026-12-09 · [GitHub](https://github.com/DataScienceUIBK/Rankify) · [官网](https://rankify.readthedocs.io/) · 组织维护
+⭐ 685 · Python · 推送 2026-12-12 · [GitHub](https://github.com/DataScienceUIBK/Rankify) · [官网](https://rankify.readthedocs.io/) · 组织维护
 
 **检索、重排序与 RAG 的 Python 工具包，面向研究评测与开发**
 

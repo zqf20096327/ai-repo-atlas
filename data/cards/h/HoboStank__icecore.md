@@ -1,6 +1,6 @@
 # HoboStank/icecore
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
 
 **本地查看 GGUF 模型文件内部的逐层可视化工具**
 

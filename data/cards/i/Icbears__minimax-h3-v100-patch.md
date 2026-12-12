@@ -1,6 +1,6 @@
 # Icbears/minimax-h3-v100-patch
 
-⭐ 41 · Python · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/Icbears/minimax-h3-v100-patch) · 个人维护 · 中文 README
+⭐ 42 · Python · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/Icbears/minimax-h3-v100-patch) · 个人维护 · 中文 README
 
 **在 NVIDIA V100 上加速 MiniMax H3 推理的 ComfyUI 混合精度补丁节点**
 

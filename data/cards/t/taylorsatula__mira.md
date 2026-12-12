@@ -1,6 +1,6 @@
 # taylorsatula/mira
 
-⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
+⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
 
 **自托管个人 AI 助手：单线程对话+自管理长期记忆实现持久性**
 

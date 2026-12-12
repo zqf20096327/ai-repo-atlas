@@ -1,6 +1,6 @@
 # nevermore-glimpse/pkmn_translator
 
-⭐ 18 · Ruby · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nevermore-glimpse/pkmn_translator) · 个人维护 · 中文 README
+⭐ 19 · Ruby · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nevermore-glimpse/pkmn_translator) · 个人维护 · 中文 README
 
 **面向玩家的宝可梦同人游戏批量汉化工具，本地/云端 LLM 驱动**
 

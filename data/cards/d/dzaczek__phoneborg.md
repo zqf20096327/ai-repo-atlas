@@ -1,6 +1,6 @@
 # dzaczek/phoneborg
 
-⭐ 84 · Go · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dzaczek/phoneborg) · 个人维护
+⭐ 86 · Go · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dzaczek/phoneborg) · 个人维护
 
 **把闲置安卓手机组建成 LLM 推理集群的工具**
 

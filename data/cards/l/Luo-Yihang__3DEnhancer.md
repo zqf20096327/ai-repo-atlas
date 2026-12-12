@@ -1,6 +1,6 @@
 # Luo-Yihang/3DEnhancer
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/Luo-Yihang/3DEnhancer) · [官网](https://yihangluo.com/projects/3DEnhancer) · 组织维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/Luo-Yihang/3DEnhancer) · [官网](https://yihangluo.com/projects/3DEnhancer) · 组织维护
 
 **CVPR 2025 多视角扩散模型：增强低质量多视角图像以提升 3D 模型**
 

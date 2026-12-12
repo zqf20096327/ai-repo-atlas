@@ -1,6 +1,6 @@
 # h2oai/h2o-3
 
-⭐ 7,536 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/h2oai/h2o-3) · [官网](http://h2o.ai) · 组织维护
+⭐ 7,538 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/h2oai/h2o-3) · [官网](http://h2o.ai) · 组织维护
 
 **分布式内存机器学习平台，供数据科学家用多语言接口建模**
 

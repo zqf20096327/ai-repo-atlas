@@ -1,6 +1,6 @@
 # aniketcodes/flowmap-cli
 
-⭐ 15 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/aniketcodes/flowmap-cli) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/aniketcodes/flowmap-cli) · 个人维护
 
 **面向 LLM 的跨仓库代码语义搜索 CLI**
 

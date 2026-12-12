@@ -1,6 +1,6 @@
 # realspqrk/harness-subagent
 
-⭐ 19 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/realspqrk/harness-subagent) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/realspqrk/harness-subagent) · 个人维护
 
 **把 Codex/Grok 等编码 agent CLI 作为一次性子代理调度的 Claude 技能**
 

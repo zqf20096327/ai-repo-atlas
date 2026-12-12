@@ -1,6 +1,6 @@
 # yyh-001/llm-value-rankings
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yyh-001/llm-value-rankings) · [官网](https://yyh-001.github.io/llm-value-rankings/) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yyh-001/llm-value-rankings) · [官网](https://yyh-001.github.io/llm-value-rankings/) · 个人维护 · 中文 README
 
 **每日更新的 300+ 大模型性价比排行榜静态站点**
 

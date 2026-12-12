@@ -1,6 +1,6 @@
 # Q-shuang-dot/ai-coding-welfare
 
-⭐ 112 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Q-shuang-dot/ai-coding-welfare) · [官网](https://q-shuang-dot.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 112 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Q-shuang-dot/ai-coding-welfare) · [官网](https://q-shuang-dot.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
 **开发者找 Claude Code / Codex 免费额度的中转站导航清单**
 

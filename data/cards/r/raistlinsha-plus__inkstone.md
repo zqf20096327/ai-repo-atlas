@@ -1,6 +1,6 @@
 # raistlinsha-plus/inkstone
 
-⭐ 7 · HTML · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/raistlinsha-plus/inkstone) · [官网](https://raistlinsha-plus.github.io/inkstone/) · 个人维护 · 中文 README
+⭐ 7 · HTML · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/raistlinsha-plus/inkstone) · [官网](https://raistlinsha-plus.github.io/inkstone/) · 个人维护 · 中文 README
 
 **面向 macOS 用户的本地优先 Markdown 工作台，支持带引用的文档问答**
 

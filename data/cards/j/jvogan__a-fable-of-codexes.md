@@ -1,6 +1,6 @@
 # jvogan/a-fable-of-codexes
 
-⭐ 56 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jvogan/a-fable-of-codexes) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jvogan/a-fable-of-codexes) · 个人维护
 
 **让 Claude 调度 Codex 工作者集群的 Claude Code 技能**
 

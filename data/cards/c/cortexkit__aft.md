@@ -1,6 +1,6 @@
 # cortexkit/aft
 
-⭐ 354 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cortexkit/aft) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
+⭐ 354 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cortexkit/aft) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
 
 **给编码 agent 提供 IDE 级代码工具的插件**
 

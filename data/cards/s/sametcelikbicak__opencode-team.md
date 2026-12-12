@@ -1,6 +1,6 @@
 # sametcelikbicak/opencode-team
 
-⭐ 74 · PowerShell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/sametcelikbicak/opencode-team) · [官网](https://sametcelikbicak.github.io/opencode-team/) · 个人维护
+⭐ 74 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sametcelikbicak/opencode-team) · [官网](https://sametcelikbicak.github.io/opencode-team/) · 个人维护
 
 **基于 opencode 的 14 角色 AI 软件团队流水线（构思到发布）**
 

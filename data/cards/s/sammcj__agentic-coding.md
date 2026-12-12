@@ -1,6 +1,6 @@
 # sammcj/agentic-coding
 
-⭐ 173 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sammcj/agentic-coding) · [官网](https://smcleod.net) · 个人维护
+⭐ 174 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sammcj/agentic-coding) · [官网](https://smcleod.net) · 个人维护
 
 **面向开发者的 agentic coding 规则、技能与模板集**
 

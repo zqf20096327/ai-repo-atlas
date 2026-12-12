@@ -1,6 +1,6 @@
 # BeamNG/BeamNGpy
 
-⭐ 410 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/BeamNG/BeamNGpy) · [官网](https://beamng.tech) · 组织维护
+⭐ 409 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/BeamNG/BeamNGpy) · [官网](https://beamng.tech) · 组织维护
 
 **BeamNG.tech 模拟器的官方 Python API 控制库**
 

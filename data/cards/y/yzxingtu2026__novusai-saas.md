@@ -1,6 +1,6 @@
 # yzxingtu2026/novusai-saas
 
-⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 个人维护 · 中文 README
 
 **给企业开发者提供带 AI Agent/RAG 链路的多租户 SaaS 框架**
 

@@ -1,6 +1,6 @@
 # Leo0426/comfyUI-workflow
 
-⭐ 232 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Leo0426/comfyUI-workflow) · 个人维护 · 中文 README
+⭐ 233 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Leo0426/comfyUI-workflow) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户提供 584 个多场景生图工作流的合集**
 

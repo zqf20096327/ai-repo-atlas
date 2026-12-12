@@ -1,6 +1,6 @@
 # ealcobaca/pymfe
 
-⭐ 147 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ealcobaca/pymfe) · [官网](https://pymfe.readthedocs.io) · 组织维护
+⭐ 148 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ealcobaca/pymfe) · [官网](https://pymfe.readthedocs.io) · 组织维护
 
 **为机器学习研究者提供数据集元特征提取的 Python 库**
 

@@ -1,6 +1,6 @@
 # jisungk/deepjazz
 
-⭐ 2,894 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/jisungk/deepjazz) · [官网](http://deepjazz.io) · 个人维护
+⭐ 2,893 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/jisungk/deepjazz) · [官网](http://deepjazz.io) · 个人维护
 
 **用 Keras/Theano LSTM 从 MIDI 学习并生成爵士乐的项目**
 

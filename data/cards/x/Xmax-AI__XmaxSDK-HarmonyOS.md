@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-HarmonyOS
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-HarmonyOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-HarmonyOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **HarmonyOS 实时交互视频生成 SDK：接入 Xmax 模型 API**
 

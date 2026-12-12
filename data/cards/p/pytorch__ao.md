@@ -1,6 +1,6 @@
 # pytorch/ao
 
-⭐ 3,044 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/pytorch/ao) · [官网](https://pytorch.org/ao/stable/index.html) · 组织维护
+⭐ 3,045 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pytorch/ao) · [官网](https://pytorch.org/ao/stable/index.html) · 组织维护
 
 **PyTorch 原生量化库：为训练与推理提供低精度量化工作流**
 

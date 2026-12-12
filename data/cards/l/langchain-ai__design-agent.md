@@ -1,6 +1,6 @@
 # langchain-ai/design-agent
 
-⭐ 813 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/design-agent) · 组织维护 · 中文 README
+⭐ 815 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/design-agent) · 组织维护 · 中文 README
 
 **面向团队的品牌设计 agent：对话中产出成品设计文件**
 

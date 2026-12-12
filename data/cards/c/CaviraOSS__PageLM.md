@@ -1,6 +1,6 @@
 # CaviraOSS/PageLM
 
-⭐ 2,086 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
+⭐ 2,085 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
 
 **开源 AI 教育平台：把学习材料转为测验/闪卡/笔记/播客**
 

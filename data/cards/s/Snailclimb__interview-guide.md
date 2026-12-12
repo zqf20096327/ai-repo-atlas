@@ -1,6 +1,6 @@
 # Snailclimb/interview-guide
 
-⭐ 3,593 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Snailclimb/interview-guide) · [官网](https://javaguide.cn/zhuanlan/interview-guide.html) · 个人维护 · 中文 README
+⭐ 3,596 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Snailclimb/interview-guide) · [官网](https://javaguide.cn/zhuanlan/interview-guide.html) · 个人维护 · 中文 README
 
 **为求职者与 HR 提供简历分析、模拟面试与 RAG 知识库的 AI 平台**
 

@@ -1,6 +1,6 @@
 # walkinglabs/learn-harness-engineering
 
-⭐ 27,103 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/walkinglabs/learn-harness-engineering) · [官网](https://walkinglabs.github.io/learn-harness-engineering/) · 组织维护 · 中文 README
+⭐ 27,126 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/walkinglabs/learn-harness-engineering) · [官网](https://walkinglabs.github.io/learn-harness-engineering/) · 组织维护 · 中文 README
 
 **面向开发者的 AI 编码 Agent 环境工程课程（14 讲 8 项目）**
 

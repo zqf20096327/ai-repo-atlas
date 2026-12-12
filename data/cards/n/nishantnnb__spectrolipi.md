@@ -1,6 +1,6 @@
 # nishantnnb/spectrolipi
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/nishantnnb/spectrolipi) · [官网](https://spectrolipi.com) · 个人维护
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nishantnnb/spectrolipi) · [官网](https://spectrolipi.com) · 个人维护
 
 **浏览器内生物声学频谱图标注与 BirdNET 辅助分析工具**
 

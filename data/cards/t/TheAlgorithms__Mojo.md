@@ -1,6 +1,6 @@
 # TheAlgorithms/Mojo
 
-⭐ 65 · Mojo · MIT · 推送 2026-02-09 · [GitHub](https://github.com/TheAlgorithms/Mojo) · 组织维护
+⭐ 66 · Mojo · MIT · 推送 2026-02-09 · [GitHub](https://github.com/TheAlgorithms/Mojo) · 组织维护
 
 **用 Mojo 实现的算法合集，面向教学**
 

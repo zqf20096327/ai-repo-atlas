@@ -1,6 +1,6 @@
 # kabmo-labs/kabmo
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kabmo-labs/kabmo) · [官网](https://kabmo-labs.github.io/kabmo) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kabmo-labs/kabmo) · [官网](https://kabmo-labs.github.io/kabmo) · 组织维护
 
 **AI 编码 agent 的 Web 控制台与诊断工作台，默认接 omp**
 

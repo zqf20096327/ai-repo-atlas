@@ -1,6 +1,6 @@
 # zinin/sketchup-mcp2
 
-⭐ 90 · Ruby · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zinin/sketchup-mcp2) · 个人维护
+⭐ 91 · Ruby · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zinin/sketchup-mcp2) · 个人维护
 
 **让 Claude 等 MCP 客户端对 SketchUp 进行提示驱动的 3D 建模**
 

@@ -1,6 +1,6 @@
 # roryclear/clearcam
 
-⭐ 2,986 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/roryclear/clearcam) · [官网](https://clearcam.org) · 个人维护
+⭐ 2,989 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/roryclear/clearcam) · [官网](https://clearcam.org) · 个人维护
 
 **给任意 RTSP 监控摄像头添加目标检测、追踪与通知的 NVR**
 

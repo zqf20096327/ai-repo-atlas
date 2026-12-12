@@ -1,6 +1,6 @@
 # Loqira-Labs/agentkot
 
-⭐ 16 · 推送 2026-12-09 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 组织维护 · 中文 README
+⭐ 16 · 推送 2026-12-11 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 组织维护 · 中文 README
 
 **自托管单文件多 provider AI agent 编排运行时**
 

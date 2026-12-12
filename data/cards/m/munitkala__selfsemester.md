@@ -1,6 +1,6 @@
 # munitkala/selfsemester
 
-⭐ 122 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/munitkala/selfsemester) · 个人维护
+⭐ 123 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/munitkala/selfsemester) · 个人维护
 
 **把任何学科变成按日程授课打分的桌面大学式课程**
 

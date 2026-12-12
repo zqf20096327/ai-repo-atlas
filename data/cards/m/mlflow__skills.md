@@ -1,6 +1,6 @@
 # mlflow/skills
 
-⭐ 93 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mlflow/skills) · 组织维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mlflow/skills) · 组织维护
 
 **给编码 Agent 装上 MLflow LLMOps 技能包，构建调试评测 GenAI 应用**
 

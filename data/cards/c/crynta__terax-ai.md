@@ -1,16 +1,16 @@
 # crynta/terax-ai
 
-⭐ 9,517 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 组织维护 · 中文 README
+⭐ 9,516 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 个人维护
 
-**轻量终端优先的 AI 原生开发环境（约 7-8MB）**
+**给开发者的终端优先 AI 原生开发环境，集成 Agent 面板**
 
-基于 Tauri 2 + Rust + React 19 的桌面开发工作区：原生 PTY 后端的 WebGL 终端（多标签、分屏、WSL 工作区）、CodeMirror 6 代码编辑器、带提交图的源代码管理、文件浏览器与本地 dev server 的 Web 预览。AI 部分为侧边栏 Agent：支持 BYOK（OpenAI/Anthropic/Gemini 等）与本地推理（Ollama/LM Studio/MLX），可编排 Claude Code，API key 存入 OS 钥匙串。v0.9.0 正在从 xterm.js 迁移到 libghostty + WebGPU。安装包约 7-8MB，无遥测、无账号。
+基于 Tauri 2 + Rust 与 Solid 构建的轻量（约 7-8 MB）终端优先 AI 原生开发环境，内置原生 PTY 后端（zsh/bash/pwsh/fish/cmd）、libghostty-vt + WebGPU 渲染（含 WebGL 回退）、CodeMirror 6 代码编辑器、git 图形化版本控制、文件浏览器与本地 dev server 预览面板。AI 部分提供侧边栏 Agent 工作流（计划、子 Agent、TERAX.md 项目记忆、文件读写与需审批的 bash）、内联补全、编辑 diff 逐块接受/拒绝，可接入自有 API key 或本地模型。密钥经 OS keychain 存储，无遥测、无账号。Windows/macOS/Linux 提供安装包，可从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原生 PTY 终端 + WebGL 渲染，约 7-8MB 磁盘占用
-- BYOK 多提供商与 Ollama/LM Studio/MLX 本地模型支持
-- Agent 工作流：计划、子代理、文件工具、审批门控 bash、项目记忆 TERAX.md
-- API key 写入 OS 钥匙串，不落盘
+- Agent 工作流：计划、子 Agent、项目记忆、需审批的 bash 与文件编辑工具
+- BYOK 多 Provider 加 OpenAI 兼容端点，支持 LM Studio/MLX/Ollama 本地推理
+- 块式 GPU 加速终端，原生 libghostty-vt 与 WebGPU 渲染
+- 可编排 Claude Code：在终端中启动并检查其输出
 
 ## 适用场景
 
-- 在一个轻量桌面应用里完成终端、编辑、Git 与预览的开发流程
-- 用自己的 API key 或本地模型驱动 AI 编码助手
-- 在 Windows 上以 WSL 发行版作为工作区环境
+- 在终端优先的工作区里用 AI Agent 读写和修改代码
+- 接入自己的 API key 或本地模型进行编码辅助
+- 用带 git 图的图形面板管理版本控制与分支
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L30: Terax is a lightweight open-source terminal-first AI-native development environment (ADE) built on Tauri 2 + Rust a
+> L102: - **Agentic workflow:** plans, sub-agents, project memory via `TERAX.md`, file read / write / edit / multi-edit / 
 > L100: - **BYOK providers:** OpenAI, Anthropic, Google (Gemini), Groq, xAI (Grok), Cerebras, OpenRouter, DeepSeek, Mistra
-> L101: - **Local / offline:** LM Studio, MLX, Ollama
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `a9fe56793e71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f4696bac3689` · [字段定义](../../DATASET.md)*

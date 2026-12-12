@@ -1,6 +1,6 @@
 # vahapogut/Theft-Detection
 
-⭐ 37 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/vahapogut/Theft-Detection) · [官网](https://theft-detection-dusky.vercel.app) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/vahapogut/Theft-Detection) · [官网](https://theft-detection-dusky.vercel.app) · 个人维护
 
 **面向零售的 AI 盗窃检测与安防事件审查系统**
 

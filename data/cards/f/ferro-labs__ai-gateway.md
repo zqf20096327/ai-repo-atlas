@@ -1,6 +1,6 @@
 # ferro-labs/ai-gateway
 
-⭐ 320 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ferro-labs/ai-gateway) · [官网](https://docs.ferrolabs.ai) · 组织维护
+⭐ 322 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ferro-labs/ai-gateway) · [官网](https://docs.ferrolabs.ai) · 组织维护
 
 **Go 编写的开源 LLM 网关：统一 API 路由 30 家提供商**
 

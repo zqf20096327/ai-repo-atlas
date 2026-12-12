@@ -1,6 +1,6 @@
 # Quazmoz/InferBridge
 
-⭐ 60 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Quazmoz/InferBridge) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Quazmoz/InferBridge) · 个人维护
 
 **面向 Intel 硬件的 OpenAI 兼容本地 LLM 服务器**
 

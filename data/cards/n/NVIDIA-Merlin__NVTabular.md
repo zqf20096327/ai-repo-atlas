@@ -1,6 +1,6 @@
 # NVIDIA-Merlin/NVTabular
 
-⭐ 1,153 · Python · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/NVIDIA-Merlin/NVTabular) · 组织维护
+⭐ 1,152 · Python · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/NVIDIA-Merlin/NVTabular) · 组织维护
 
 **面向推荐系统的表格数据 GPU 特征工程与预处理库**
 

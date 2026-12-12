@@ -1,6 +1,6 @@
 # byrishi/punchcutter
 
-⭐ 38 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/byrishi/punchcutter) · [官网](https://byrishi.github.io/punchcutter/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/byrishi/punchcutter) · [官网](https://byrishi.github.io/punchcutter/) · 个人维护
 
 **给 AI agent 用的字体铸造工具：描述或拍照即生成完整字族**
 

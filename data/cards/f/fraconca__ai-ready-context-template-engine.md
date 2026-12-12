@@ -1,6 +1,6 @@
 # fraconca/ai-ready-context-template-engine
 
-⭐ 11 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fraconca/ai-ready-context-template-engine) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fraconca/ai-ready-context-template-engine) · 个人维护
 
 **为 AI 辅助开发生成标准化项目工作区结构的模板生成器**
 

@@ -1,6 +1,6 @@
 # nengo/nengo-dl
 
-⭐ 96 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/nengo-dl) · [官网](https://www.nengo.ai/nengo-dl) · 组织维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/nengo-dl) · [官网](https://www.nengo.ai/nengo-dl) · 组织维护
 
 **基于 TensorFlow 的 Nengo 脉冲神经网络模拟器与训练工具**
 

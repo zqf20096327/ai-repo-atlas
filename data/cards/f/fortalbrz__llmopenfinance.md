@@ -1,6 +1,6 @@
 # fortalbrz/llmopenfinance
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fortalbrz/llmopenfinance) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fortalbrz/llmopenfinance) · 个人维护
 
 **面向个人用户的银行数据 LLM 财务问答助手**
 

@@ -1,6 +1,6 @@
 # bubblelabai/BubbleLab
 
-⭐ 1,097 · TypeScript · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/bubblelabai/BubbleLab) · [官网](https://bubblelab.ai/) · 组织维护
+⭐ 1,096 · TypeScript · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/bubblelabai/BubbleLab) · [官网](https://bubblelab.ai/) · 组织维护
 
 **开源工作流引擎：供团队在 Slack 内用 AI 助手自动化运维工作**
 

@@ -1,6 +1,6 @@
 # Eas00000n/persona-loop
 
-⭐ 173 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eas00000n/persona-loop) · 个人维护 · 中文 README
+⭐ 175 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eas00000n/persona-loop) · 个人维护 · 中文 README
 
 **给 AI 角色调人设的 agent skill：盲审循环改到像人说话**
 

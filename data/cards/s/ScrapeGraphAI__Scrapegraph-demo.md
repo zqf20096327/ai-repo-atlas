@@ -1,6 +1,6 @@
 # ScrapeGraphAI/Scrapegraph-demo
 
-⭐ 121 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ScrapeGraphAI/Scrapegraph-demo) · [官网](https://scrapegraph-ai-demo.streamlit.app/) · 组织维护
+⭐ 121 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ScrapeGraphAI/Scrapegraph-demo) · [官网](https://scrapegraph-ai-demo.streamlit.app/) · 组织维护
 
 **ScrapeGraphAI 官方 SDK 的 Streamlit 演示应用**
 

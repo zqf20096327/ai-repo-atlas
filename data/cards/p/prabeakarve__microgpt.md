@@ -1,6 +1,6 @@
 # prabeakarve/microgpt
 
-⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/prabeakarve/microgpt) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/prabeakarve/microgpt) · 个人维护 · 中文 README
 
 **给学习者的纯 NumPy 从零实现 GPT：可读可训练的语言模型**
 

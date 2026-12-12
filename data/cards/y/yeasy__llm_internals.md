@@ -1,6 +1,6 @@
 # yeasy/llm_internals
 
-⭐ 145 · Python · 推送 2026-12-10 · [GitHub](https://github.com/yeasy/llm_internals) · [官网](https://yeasy.gitbook.io/llm_internals/) · 个人维护 · 中文 README
+⭐ 145 · Python · 推送 2026-12-11 · [GitHub](https://github.com/yeasy/llm_internals) · [官网](https://yeasy.gitbook.io/llm_internals/) · 个人维护 · 中文 README
 
 **面向 LLM 学习者的原理与架构中文教程书**
 

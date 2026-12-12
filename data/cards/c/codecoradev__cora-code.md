@@ -1,6 +1,6 @@
 # codecoradev/cora-code
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护 · 中文 README
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护 · 中文 README
 
 **给开发者的终端 AI 代码审查 CLI：BYOK 接任意模型**
 

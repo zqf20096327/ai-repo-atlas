@@ -1,6 +1,6 @@
 # JettHu/ComfyUI-TCD
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/JettHu/ComfyUI-TCD) · 个人维护 · 中文 README
+⭐ 141 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/JettHu/ComfyUI-TCD) · 个人维护 · 中文 README
 
 **ComfyUI 的 TCD 采样器自定义节点，实现少步数图像生成**
 

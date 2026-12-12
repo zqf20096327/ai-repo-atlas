@@ -1,6 +1,6 @@
 # knecht-works/knecht-cloud
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
+⭐ 58 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
 
 **自托管平台：AI 代理在沙箱中复现、修复并验证 DDEV 项目 bug**
 

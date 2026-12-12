@@ -1,16 +1,16 @@
 # openclaw/clawsweeper
 
-⭐ 2,006 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,008 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**OpenClaw 仓库的保守型 issue/PR 评审机器人，给出关闭建议**
+**面向 OpenClaw 仓库的保守型 issue/PR 审阅机器人：提出可关单建议**
 
-面向 OpenClaw 系仓库的自动化积压评审机器人：按周定时扫描开放 issue 与 PR，也可经 OIDC 事件通道做单项即时评审；每项生成含决策、证据、维护者评论与快照哈希的报告记录，同步一条可编辑的公开评审评论，并把结论投射为咨询性 GitHub 标签。仅当命中明确规则（已在 main 实现、不可复现、重复、过期等）时提出关闭建议，apply 前经确定性安全门校验；修复/自动合并类命令已退役。
+ClawSweeper 是针对 OpenClaw 组织仓库的 GitHub 审阅机器人：按周调度扫描开放的 issue 与 PR，也可通过 OIDC Worker 事件触发单项审阅；每次审阅写入带决策、证据与评论草稿的报告文件，并同步每条目单一可编辑的公开评论。只有满足明确关闭标准（已在 main 实现、不可复现、重复、低信号 PR 等）才会提出关单建议，apply 阶段还要经过标签、维护者身份、快照漂移等多重安全门校验。状态存储于 Cloudflare Durable Object 与 R2，提供维护者评论命令与只读仪表盘。部署依赖 npm 工作流与 Cloudflare 控制面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 定时扫描+事件驱动的 issue/PR 评审，报告含证据与快照哈希
-- 仅在高置信场景提出关闭建议，apply 前多重安全门校验
-- 每项维护单一可编辑评论与咨询性标签，不直接触发修复/合并
-- Cloudflare Durable Object/R2 存储评审记录与只读仪表盘
+- 按周调度扫描开放 issue/PR，支持事件触发单项审阅
+- 确定性安全门：关单仅在清单内高置信场景且通过 apply 校验后执行
+- 每条目单一标记评论原地编辑，附带隐藏归属标记
+- 维护者评论命令 review/re-review/explain/stop
 
 ## 适用场景
 
-- 让机器人定期评审开源仓库积压的 issue 与 PR
-- 通过 @clawsweeper review 请求对单项做只读评审
-- 用咨询性标签在项目视图中筛选可关闭/待补信息条目
+- 为活跃开源仓库持续清理积压的过期与重复 issue/PR
+- 维护者通过仪表盘过滤和查看建议标签分诊问题
+- 审阅外部 PR 是否提供了真实行为证明
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`工作流自动化` `代码审查` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
 > L25: Scheduled runs scan open issues and pull requests, while target repositories can
-> L57: decision. Reviews also persist a typed, proposal-only root-cause assessment with
+> L113: ClawSweeper may propose a close only when the item is clearly one of these:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `6149562eb426` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `eda3619b8bc1` · [字段定义](../../DATASET.md)*

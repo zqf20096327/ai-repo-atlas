@@ -1,6 +1,6 @@
 # tangeai/xiaotai-esp32
 
-⭐ 20 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tangeai/xiaotai-esp32) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
+⭐ 21 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tangeai/xiaotai-esp32) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
 
 **ESP32 开发板的 AI 语音对话与通话固件，网页一键烧录**
 

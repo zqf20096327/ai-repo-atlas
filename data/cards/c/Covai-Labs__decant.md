@@ -1,6 +1,6 @@
 # Covai-Labs/decant
 
-⭐ 11 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Covai-Labs/decant) · [官网](http://decant.js.org/) · 组织维护
+⭐ 11 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Covai-Labs/decant) · [官网](http://decant.js.org/) · 组织维护
 
 **AI 对话与网页文章的共享提取解析层，供开发者复用**
 

@@ -1,6 +1,6 @@
 # ch-sa/labelCloud
 
-⭐ 811 · Python · GPL-3.0 · 推送 2026-05-02 · [GitHub](https://github.com/ch-sa/labelCloud) · [官网](https://ch-sa.github.io/labelCloud/) · 个人维护
+⭐ 810 · Python · GPL-3.0 · 推送 2026-05-02 · [GitHub](https://github.com/ch-sa/labelCloud) · [官网](https://ch-sa.github.io/labelCloud/) · 个人维护
 
 **点云 3D 边界框标注工具：为 3D 目标检测制作标签**
 

@@ -1,10 +1,10 @@
 # chu0119/Pojun
 
-⭐ 823 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
+⭐ 834 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
 
-**面向授权渗透测试的多 Agent 自主红队平台**
+**AI 自主渗透测试平台：从一句话目标到漏洞报告**
 
-Go 单体后端 + Next.js 前端 + PostgreSQL 的 AI 自主渗透测试平台：planner/worker/mainagent 多 Agent 事件驱动推进，覆盖小程序、APK、源码、云/K8s、AD、中间件等多攻击面。关键机制包括 goal_met 目标闸门、L1–L4 证据分级与四类流量绑定、双图架构（资产图×探索图）、三层上下文经济、多通道 LLM 轮询与预算闸门。交付 Word/Markdown 报告；硬范围约束仅覆盖原生 HTTP 执行面，Bash/MCP 为提示词自律。
+基于 Go 单体后端 + Next.js 前端 + PostgreSQL 的红队作战平台。planner 派意图、worker 领取执行、mainagent 接管对话，事件驱动推进渗透任务；内置 24 Skill / 10 MCP / 92 工具，攻击面覆盖小程序、APK、云、AD、中间件、LLM 应用等。核心机制包括目标 criteria 与 goal_met 闸门、L1–L4 证据分级、finding 回归库、三层上下文、多通道 LLM 轮询与预算闸门、任务级 scope 硬约束。提供一键安装脚本、Docker 镜像与单 skill 版 pojun-skill。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Go 单体后端 + Next.js 前端 + PostgreSQL 的 AI 自主渗透测试平台：
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- planner/worker/mainagent 多 Agent 事件驱动，goal_met 目标闸门判定完成
-- L1–L4 证据分级 + 四类流量绑定 + 可重放的确定性回归
-- 多通道 LLM 轮询、熔断、角色路由与任务级预算闸门
-- 24 Skill / 10 MCP / 92 工具全部 UI 配置，支持 Docker 内置工具链
+- 多 Agent 自主推进：planner 派意图、worker 执行、mainagent 接管对话
+- 目标闸门与 L1–L4 证据分级，critical/high 必须可复现才进报告
+- LLM 多通道轮询、熔断、角色路由与 token/USD 预算闸门
+- 32 个方法论技能与 20 个内置评测场景
 
 ## 适用场景
 
-- 授权 SRC/众测项目中按 Program Profile 硬约束自主推进渗透任务
-- 生成带流量证据与复测入口的 Word 级漏洞交付报告
-- 对微信小程序/APK/源码等非 Web 攻击面做专项审计
-- 漏洞修复后回放 proof 流量做确定性回归验证
+- 授权渗透测试项目中的自主推进与证据留存
+- SRC/众测任务按 scope、RPS、时间窗硬约束执行
+- 漏洞修复后用回归库重放 proof 流量复测
+- 微信小程序与 APK 的安全审计
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `abc96c606d64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e5ed638bf8da` · [字段定义](../../DATASET.md)*

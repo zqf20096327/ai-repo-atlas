@@ -1,6 +1,6 @@
 # tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide
 
-⭐ 50 · 推送 2026-12-07 · [GitHub](https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 71 · 推送 2026-12-07 · [GitHub](https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **USDT 兑换 Visa/万事达虚拟卡的使用教程与产品介绍**
 

@@ -1,6 +1,6 @@
 # enapt/SwarmLLM
 
-⭐ 99 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
+⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
 **本地运行开源聊天模型并联网协同跑大模型的应用**
 

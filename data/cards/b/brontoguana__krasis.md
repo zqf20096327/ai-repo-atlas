@@ -1,6 +1,6 @@
 # brontoguana/krasis
 
-⭐ 531 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/brontoguana/krasis) · 组织维护
+⭐ 530 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/brontoguana/krasis) · 组织维护
 
 **在消费级 NVIDIA GPU 上本地运行大型 MoE 模型的推理运行时**
 

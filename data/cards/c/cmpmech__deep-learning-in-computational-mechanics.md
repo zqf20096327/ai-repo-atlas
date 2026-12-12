@@ -1,6 +1,6 @@
 # cmpmech/deep-learning-in-computational-mechanics
 
-⭐ 47 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/cmpmech/deep-learning-in-computational-mechanics) · [官网](https://doi.org/10.1007/978-3-031-89529-6) · 组织维护
+⭐ 48 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/cmpmech/deep-learning-in-computational-mechanics) · [官网](https://doi.org/10.1007/978-3-031-89529-6) · 组织维护
 
 **《计算力学中的深度学习》教材配套习题、演示与讲义**
 

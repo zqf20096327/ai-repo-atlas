@@ -1,6 +1,6 @@
 # Open-Quant/openquant
 
-⭐ 57 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Open-Quant/openquant) · [官网](https://open-quant.github.io/openquant/) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Open-Quant/openquant) · [官网](https://open-quant.github.io/openquant/) · 组织维护
 
 **金融机器学习方法 AFML 的 Rust 实现，带 Python 绑定**
 

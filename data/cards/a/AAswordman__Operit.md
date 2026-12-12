@@ -1,6 +1,6 @@
 # AAswordman/Operit
 
-⭐ 10,125 · Kotlin · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AAswordman/Operit) · [官网](https://operit.app) · 个人维护 · 中文 README
+⭐ 10,138 · Kotlin · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AAswordman/Operit) · [官网](https://operit.app) · 个人维护 · 中文 README
 
 **面向 Android 用户的 AI Agent 平台，连接模型与设备能力执行任务**
 

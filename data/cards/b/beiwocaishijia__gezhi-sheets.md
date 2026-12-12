@@ -1,6 +1,6 @@
 # beiwocaishijia/gezhi-sheets
 
-⭐ 607 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/beiwocaishijia/gezhi-sheets) · 个人维护 · 中文 README
+⭐ 607 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/beiwocaishijia/gezhi-sheets) · [官网](https://beiwocaishijia.github.io/gezhi-sheets/) · 个人维护 · 中文 README
 
 **本地 AI 表格助手：一句话对表格提取、整理与计算**
 

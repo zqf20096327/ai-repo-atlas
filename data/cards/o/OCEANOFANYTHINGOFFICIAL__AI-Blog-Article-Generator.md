@@ -1,6 +1,6 @@
 # OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator) · [官网](https://ocean-of-anything.gitbook.io/ai-blog-article-generator) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator) · [官网](https://ocean-of-anything.gitbook.io/ai-blog-article-generator) · 个人维护
 
 **用 Cohere API 生成 SEO 博客文章的 Python 命令行工具**
 

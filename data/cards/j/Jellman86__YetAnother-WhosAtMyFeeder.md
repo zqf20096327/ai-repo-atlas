@@ -1,6 +1,6 @@
 # Jellman86/YetAnother-WhosAtMyFeeder
 
-⭐ 69 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Jellman86/YetAnother-WhosAtMyFeeder) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jellman86/YetAnother-WhosAtMyFeeder) · 个人维护
 
 **为 Frigate NVR 摄像头喂鸟器提供本地鸟类识别与访问记录看板**
 

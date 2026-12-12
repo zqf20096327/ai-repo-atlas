@@ -1,10 +1,10 @@
 # DLR-RM/stable-baselines3
 
-⭐ 14,118 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DLR-RM/stable-baselines3) · [官网](https://stable-baselines3.readthedocs.io) · 组织维护
+⭐ 14,120 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DLR-RM/stable-baselines3) · [官网](https://stable-baselines3.readthedocs.io) · 组织维护
 
-**给 RL 研究者与工程团队提供的 PyTorch 强化学习算法实现库**
+**强化学习算法的 PyTorch 可靠实现库，供研究者复用与对比**
 
-以 PyTorch 实现的强化学习算法集合，是 Stable Baselines 的下一代版本，覆盖 PPO、SAC、DQN、TD3、A2C、TRPO 等算法，支持自定义环境、自定义策略、Dict 观测空间、Tensorboard 与回调机制，各算法接口统一并采用类似 sklearn 的调用语法。面向需要复现、改进与对比 RL 方法的研究者与从业者，也供初学者上手。要求使用者具备 RL 基础知识，需 Python 3.11+ 与 PyTorch >= 2.8。配套 SB3-Contrib、SBX 与 RL Zoo 等关联仓库，另有 JMLR 论文与 Colab 在线示例。
+Stable-Baselines3 提供 A2C、PPO、DQN、SAC、TD3 等强化学习算法的 PyTorch 实现，统一接口支持自定义环境、自定义策略、Dict 观测空间、Tensorboard 日志与回调机制。面向研究者与工业用户，用作新算法的基线和复现工具，也供初学者使用。要求使用者具备强化学习基础，Python 3.11+ 且依赖 PyTorch >= 2.8。配套 SB3-Contrib（实验性算法）、SBX（Jax 版）与 RL Zoo 训练框架。官方声明不提供技术支持与咨询服务。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 提供 15+ 种强化学习算法的统一接口实现（含 Recurrent PPO、TQC、QR-DQN 等）
-- 支持 Gymnasium 环境、自定义策略、Dict 观测空间与 Tensorboard
-- sklearn 风格 API，一行代码即可训练模型
-- 与 Weights & Biases、Hugging Face 集成用于实验跟踪与模型分享
+- 提供 17 种 RL 算法实现（含 SB3 Contrib 与 SBX 仓库）
+- 统一接口，支持自定义环境、策略与回调，兼容 Gymnasium
+- sklearn 风格 API，一行代码训练模型
+- 集成 Weights & Biases 实验追踪与 Hugging Face 模型分享
 
 ## 适用场景
 
-- 为新的 RL 算法研究提供对比基线
-- 在自定义环境中训练和评估强化学习智能体
-- 教学或入门时复现经典 RL 实验
-- 训练机器人控制方向的策略模型
+- 为新的强化学习算法提供对比基线
+- 在自定义环境中训练和评估 RL 智能体
+- 机器人或游戏环境中的策略训练实验
+- 复现与改进已发表的 RL 研究结果
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L7: Stable Baselines3 (SB3) is a set of reliable implementations of reinforcement learning algorithms in PyTorch. It is 
-> L120: Here is a quick example of how to train and run PPO on a cartpole environment:
-> L164: |PPO|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+> L11: These algorithms will make it easier for the research community and industry to replicate, refine, and identify new
+> L172: |PPO|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d125c0556ba7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `bc1c8d8870a8` · [字段定义](../../DATASET.md)*

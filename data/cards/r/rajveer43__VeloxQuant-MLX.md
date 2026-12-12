@@ -1,6 +1,6 @@
 # rajveer43/VeloxQuant-MLX
 
-⭐ 37 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
 **为 Apple Silicon 上的 mlx_lm 提供 KV-cache 量化压缩的推理库**
 

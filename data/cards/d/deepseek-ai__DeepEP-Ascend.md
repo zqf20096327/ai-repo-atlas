@@ -1,6 +1,6 @@
 # deepseek-ai/DeepEP-Ascend
 
-⭐ 375 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/deepseek-ai/DeepEP-Ascend) · 组织维护 · 中文 README
+⭐ 377 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/deepseek-ai/DeepEP-Ascend) · 组织维护 · 中文 README
 
 **面向昇腾 NPU 的 MoE 训练推理通信库**
 

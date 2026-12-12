@@ -1,6 +1,6 @@
 # 1yefuwang1/vectorlite
 
-⭐ 360 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
+⭐ 360 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
 **SQLite 可加载扩展：为任意语言提供 SQL 接口的进程内向量检索**
 

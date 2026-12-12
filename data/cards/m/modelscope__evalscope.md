@@ -1,6 +1,6 @@
 # modelscope/evalscope
 
-⭐ 3,800 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
+⭐ 3,804 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
 
 **给开发者的大模型评测与性能压测一站式框架**
 

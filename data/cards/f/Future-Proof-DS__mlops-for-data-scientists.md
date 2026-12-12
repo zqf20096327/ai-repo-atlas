@@ -1,6 +1,6 @@
 # Future-Proof-DS/mlops-for-data-scientists
 
-⭐ 131 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
 
 **面向数据科学家的免费 5 部分 MLOps 动手课程**
 

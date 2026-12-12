@@ -1,6 +1,6 @@
 # ArtJack/lab-control-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ArtJack/lab-control-mcp) · [官网](https://artjeck.com) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ArtJack/lab-control-mcp) · [官网](https://artjeck.com) · 个人维护
 
 **MCP server：通过对话客户端远程运维家庭 AI 实验室**
 

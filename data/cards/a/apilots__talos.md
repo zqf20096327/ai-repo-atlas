@@ -1,6 +1,6 @@
 # apilots/talos
 
-⭐ 23 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 组织维护 · 中文 README
+⭐ 26 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 组织维护 · 中文 README
 
 **Rust 编写的开源 AI agent 运行时：持久化、可回放的会话管理**
 

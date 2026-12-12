@@ -1,6 +1,6 @@
 # crismakes/Seven
 
-⭐ 76 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/crismakes/Seven) · 个人维护 · 中文 README
+⭐ 84 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/crismakes/Seven) · 个人维护 · 中文 README
 
 **原生 macOS 菜单栏工具：AI 翻译、截图标注、长截图与本机 OCR**
 

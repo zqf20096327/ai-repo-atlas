@@ -1,6 +1,6 @@
 # radicalbit/radicalbit-ai-gateway
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/radicalbit/radicalbit-ai-gateway) · [官网](https://docs.ai-gateway.radicalbit.ai/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/radicalbit/radicalbit-ai-gateway) · [官网](https://docs.ai-gateway.radicalbit.ai/) · 组织维护
 
 **面向开发者的 LLM 网关：统一代理模型并提供护栏与路由**
 

@@ -1,6 +1,6 @@
 # ikhsan3adi/gemini-web2api
 
-⭐ 72 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
+⭐ 74 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
 
 **将 Gemini 网页版转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
 

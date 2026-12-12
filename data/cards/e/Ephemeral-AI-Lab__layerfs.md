@@ -1,10 +1,10 @@
 # Ephemeral-AI-Lab/layerfs
 
-⭐ 2,982 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
+⭐ 2,983 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
 
-**为 AI Agent 提供可写工作区与共享提交历史的分层文件系统**
+**给 AI agent 提供可写工作区与共享提交历史的文件系统**
 
-LayerFS 是面向 agent 的文件系统层：每个 agent 挂载一个完整可写的 Workspace，底层不复制基线数据，写入进入自身 overlay，提交时以内容分块去重方式保存为 Commit。多个 agent 可并行工作，支持分支（Branch）、递归 fork、合并与冲突拒绝（含 .lww 规则），Store 后端支持 SQLite 与 PostgreSQL，备份到 Cloudflare R2/MinIO，提供 CLI、Node 包与 MCP server 共 85 个调用。限制：不承诺掉电持久性，FUSE 视图省略部分 POSIX 节点类型，顺序写性能低于对比基线。
+基于 FUSE 的文件系统层：每个 agent 挂载一个完整可写的 Workspace，工作在共享的提交历史之上，无需复制基础数据。agent 并行工作后以去重检查点形式提交变更，支持分支、回退与合并，并提供冲突规则。提供 CLI 命令族（home/machine/store/branch/commit 等）、Node 包与 MCP server，Store 支持 SQLite 和 PostgreSQL。当前为 2.0.0-rc.2 预发布版本，README 声明尚未提供断电持久性保证，2.0 与 1.1.0 不兼容。支持 macOS、Linux 与 Windows（WSL2）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ LayerFS 是面向 agent 的文件系统层：每个 agent 挂载一个完整可�
 
 ## 能力要点
 
-- 每个 agent 挂载完整可写 Workspace，写入保存为去重 Commit
-- 多 agent 并行：分支、递归 fork、合并、冲突拒绝与 .lww 规则
-- Store 支持 SQLite 与 PostgreSQL，备份至 Cloudflare R2/MinIO
-- 统一调用表：CLI、Node 包与 MCP server，85 个调用
+- 每个 agent 独立可写 Workspace，共享去重提交历史
+- 提交式检查点，支持分支、回退与合并及冲突检测
+- Store 支持 SQLite（单机）与 PostgreSQL（多机共享）
+- 提供 CLI、Node 包（@layerfs/node）与 MCP server
 
 ## 适用场景
 
-- 多个 agent 并行修改同一项目文件时的分支与合并
-- agent 每步操作自动生成可回溯的 checkpoint
-- 新挂载即时带上依赖与被忽略文件，避免重复安装
+- 多个 coding agent 在同一项目上并行开发
+- 给每个 agent 任务创建独立分支并合并结果
+- 为 agent 环境提供免重装依赖的即时挂载
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  LayerFS is the substrate under your agents. Each one mounts a complete, writable
-> L96: To see agents use it, try **LayerFS × DSH**, the `dsh-layerfs` plugin for
+> L33:  03 · Multiagent Coordination
+> L109: (`@layerfs/node`) and an MCP server: see api/.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ceb2fcb78811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2a5657a54439` · [字段定义](../../DATASET.md)*

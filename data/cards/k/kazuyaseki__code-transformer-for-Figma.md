@@ -1,6 +1,6 @@
 # kazuyaseki/code-transformer-for-Figma
 
-⭐ 71 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/kazuyaseki/code-transformer-for-Figma) · 个人维护
+⭐ 71 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/kazuyaseki/code-transformer-for-Figma) · 个人维护
 
 **Figma 插件：用 OpenAI API 从设计稿生成代码**
 

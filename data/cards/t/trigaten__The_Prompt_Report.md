@@ -1,6 +1,6 @@
 # trigaten/The_Prompt_Report
 
-⭐ 403 · HTML · MIT · 推送 2026-02-25 · [GitHub](https://github.com/trigaten/The_Prompt_Report) · [官网](https://trigaten.github.io/Prompt_Survey_Site/) · 组织维护
+⭐ 404 · HTML · MIT · 推送 2026-02-25 · [GitHub](https://github.com/trigaten/The_Prompt_Report) · [官网](https://trigaten.github.io/Prompt_Survey_Site/) · 组织维护
 
 **The Prompt Report 研究代码：提示技术的系统性综述与实验**
 

@@ -1,6 +1,6 @@
 # MRDK80/v8unpack-agent
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MRDK80/v8unpack-agent) · [官网](https://infostart.ru/1c/articles/2794715/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MRDK80/v8unpack-agent) · [官网](https://infostart.ru/1c/articles/2794715/) · 个人维护
 
 **为 LLM 工具解析 1С 配置的 Python 库与 CLI**
 

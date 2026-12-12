@@ -1,6 +1,6 @@
 # PanStudio/zulipchat-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PanStudio/zulipchat-mcp) · [官网](https://pypi.org/project/zulipchat-mcp/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PanStudio/zulipchat-mcp) · [官网](https://pypi.org/project/zulipchat-mcp/) · 组织维护
 
 **把 Claude Code 等 MCP 客户端接入 Zulip 聊天的服务器**
 

@@ -1,6 +1,6 @@
 # lufox-digital/agent-rules-skill
 
-⭐ 95 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
+⭐ 95 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
 
 **为开发者生成符合 agents.md 规范的 AGENTS.md 文件的 Skill**
 

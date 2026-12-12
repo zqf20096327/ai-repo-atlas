@@ -1,6 +1,6 @@
 # DomaAI/Codo
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DomaAI/Codo) · [官网](https://domaai.pl/en/codo) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DomaAI/Codo) · [官网](https://domaai.pl/en/codo) · 组织维护
 
 **给已有付费 coding agent 与 API 的开发者：一个终端里接通所有模型**
 

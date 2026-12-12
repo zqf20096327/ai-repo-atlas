@@ -1,6 +1,6 @@
 # thegeekyb0y/learnpython
 
-⭐ 1,091 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/thegeekyb0y/learnpython) · [官网](https://thegeekyb0y.github.io/learnpython/) · 个人维护
+⭐ 1,094 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/thegeekyb0y/learnpython) · [官网](https://thegeekyb0y.github.io/learnpython/) · 个人维护
 
 **为 Python 学习者整理的教程、速查表与 AI 开发资源链接清单**
 

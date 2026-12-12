@@ -1,6 +1,6 @@
 # LEVOGNE/airust
 
-⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
 
 **Rust 模块化知识检索库：词法搜索、文本匹配、可选语义检索**
 

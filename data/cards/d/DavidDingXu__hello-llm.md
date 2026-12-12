@@ -1,6 +1,6 @@
 # DavidDingXu/hello-llm
 
-⭐ 41 · HTML · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/DavidDingXu/hello-llm) · [官网](https://daviddingxu.github.io/hello-llm/) · 组织维护 · 中文 README
+⭐ 42 · HTML · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/DavidDingXu/hello-llm) · [官网](https://daviddingxu.github.io/hello-llm/) · 组织维护 · 中文 README
 
 **LLM 入门图解课程：20 讲手写 92,352 参数小模型**
 

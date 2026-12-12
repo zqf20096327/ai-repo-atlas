@@ -1,6 +1,6 @@
 # Natxo09/Eris.
 
-⭐ 99 · Swift · MIT · 推送 2026-06-23 · [GitHub](https://github.com/Natxo09/Eris.) · [官网](https://eris.natxo.dev) · 个人维护
+⭐ 100 · Swift · MIT · 推送 2026-06-23 · [GitHub](https://github.com/Natxo09/Eris.) · [官网](https://eris.natxo.dev) · 个人维护
 
 **iPhone/iPad 上完全离线运行的私有 AI 聊天应用**
 

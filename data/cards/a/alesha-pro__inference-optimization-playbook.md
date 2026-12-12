@@ -1,6 +1,6 @@
 # alesha-pro/inference-optimization-playbook
 
-⭐ 190 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alesha-pro/inference-optimization-playbook) · 个人维护
+⭐ 191 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/alesha-pro/inference-optimization-playbook) · 个人维护
 
 **消费级 GPU 上 MoE 大模型推理调优的实验记录手册**
 

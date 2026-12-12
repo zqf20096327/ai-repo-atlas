@@ -1,6 +1,6 @@
 # lechmazur/nyt-connections
 
-⭐ 253 · Python · 推送 2026-12-02 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
+⭐ 253 · Python · 推送 2026-12-11 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
 
 **用940个扩展版NYT Connections谜题评测LLM词语关联推理**
 

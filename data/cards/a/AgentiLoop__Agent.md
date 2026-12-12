@@ -1,6 +1,6 @@
 # AgentiLoop/Agent
 
-⭐ 662 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AgentiLoop/Agent) · [官网](https://agentiloop.ai) · 个人维护
+⭐ 664 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AgentiLoop/Agent) · [官网](https://agentiloop.ai) · 个人维护
 
 **Mac 原生自主 agent：驱动任意应用、写码与自动化执行任务**
 

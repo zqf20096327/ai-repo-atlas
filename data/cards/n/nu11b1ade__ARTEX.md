@@ -1,6 +1,6 @@
 # nu11b1ade/ARTEX
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nu11b1ade/ARTEX) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nu11b1ade/ARTEX) · 个人维护 · 中文 README
 
 **AI 自主渗透测试系统（Go 后端+Next.js 前端）**
 

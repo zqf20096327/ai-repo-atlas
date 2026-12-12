@@ -1,6 +1,6 @@
 # blakeblackshear/frigate
 
-⭐ 38,471 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blakeblackshear/frigate) · [官网](https://frigate.video) · 组织维护 · 中文 README
+⭐ 38,515 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/blakeblackshear/frigate) · [官网](https://frigate.video) · 组织维护 · 中文 README
 
 **本地实时目标检测的 IP 摄像头 NVR**
 

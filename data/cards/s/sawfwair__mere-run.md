@@ -1,6 +1,6 @@
 # sawfwair/mere-run
 
-⭐ 101 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 个人维护
+⭐ 101 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 个人维护
 
 **面向开发者和创作者的本地 AI 媒体生成与推理运行时**
 

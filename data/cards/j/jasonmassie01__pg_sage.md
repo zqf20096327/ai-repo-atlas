@@ -1,6 +1,6 @@
 # jasonmassie01/pg_sage
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
 
 **PostgreSQL 14-18 的 Agent 化 DBA：监控、分析并执行优化动作**
 

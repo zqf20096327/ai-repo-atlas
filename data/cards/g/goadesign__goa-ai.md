@@ -1,6 +1,6 @@
 # goadesign/goa-ai
 
-⭐ 16 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/goadesign/goa-ai) · [官网](https://goa.design/docs/2-goa-ai/) · 组织维护
+⭐ 16 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/goadesign/goa-ai) · [官网](https://goa.design/docs/2-goa-ai/) · 组织维护
 
 **Go 语言设计优先的 AI agent/MCP 框架：声明式生成类型化运行时**
 

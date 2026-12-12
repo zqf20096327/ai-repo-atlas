@@ -1,6 +1,6 @@
 # vllm-project/semantic-router
 
-⭐ 6,682 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/semantic-router) · [官网](https://vllm-sr.ai) · 组织维护
+⭐ 6,688 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vllm-project/semantic-router) · [官网](https://vllm-sr.ai) · 组织维护
 
 **为智能体提供多模型统一 API 的可编程推理路由网关**
 

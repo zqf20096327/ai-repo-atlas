@@ -1,6 +1,6 @@
 # saratbanik/Predict-House-Price
 
-⭐ 7 · Python · 推送 2026-10-27 · [GitHub](https://github.com/saratbanik/Predict-House-Price) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **三特征线性回归预测房价的教学项目（Streamlit 界面）**
 

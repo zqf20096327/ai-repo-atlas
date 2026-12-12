@@ -1,6 +1,6 @@
 # yuseferi/opencode-model-orchestrator
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yuseferi/opencode-model-orchestrator) · [官网](https://www.npmjs.com/package/opencode-model-orchestrator) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuseferi/opencode-model-orchestrator) · [官网](https://www.npmjs.com/package/opencode-model-orchestrator) · 个人维护
 
 **OpenCode 的成本感知子代理路由插件：主模型规划，便宜模型干活**
 

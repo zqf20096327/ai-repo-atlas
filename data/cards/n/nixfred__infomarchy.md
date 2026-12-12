@@ -1,6 +1,6 @@
 # nixfred/infomarchy
 
-⭐ 149 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
 
 **把 Linux 壁纸变成显示本机 AI agent 会话的信息面板**
 

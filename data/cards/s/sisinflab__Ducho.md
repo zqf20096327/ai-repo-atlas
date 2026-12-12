@@ -1,6 +1,6 @@
 # sisinflab/Ducho
 
-⭐ 30 · Python · 推送 2026-06-24 · [GitHub](https://github.com/sisinflab/Ducho) · [官网](https://dl.acm.org/doi/10.1145/3589335.3651440) · 组织维护
+⭐ 29 · Python · 推送 2026-06-24 · [GitHub](https://github.com/sisinflab/Ducho) · [官网](https://dl.acm.org/doi/10.1145/3589335.3651440) · 组织维护
 
 **面向多模态推荐的特征抽取框架：统一接口抽取物品/交互特征**
 

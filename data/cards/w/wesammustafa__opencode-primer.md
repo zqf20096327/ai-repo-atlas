@@ -1,6 +1,6 @@
 # wesammustafa/opencode-primer
 
-⭐ 424 · JavaScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/wesammustafa/opencode-primer) · 个人维护
+⭐ 425 · JavaScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/wesammustafa/opencode-primer) · 个人维护
 
 **社区维护的 OpenCode（开源 AI 编程 agent）使用指南**
 

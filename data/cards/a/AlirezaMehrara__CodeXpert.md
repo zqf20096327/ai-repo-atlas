@@ -1,6 +1,6 @@
 # AlirezaMehrara/CodeXpert
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/AlirezaMehrara/CodeXpert) · 个人维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AlirezaMehrara/CodeXpert) · 个人维护
 
 **开源免费的类 GitHub Copilot 代码补全 VS Code 扩展**
 

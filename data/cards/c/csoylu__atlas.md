@@ -1,6 +1,6 @@
 # csoylu/atlas
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
 
 **本地运行的 AI agent 团队看板编排引擎**
 

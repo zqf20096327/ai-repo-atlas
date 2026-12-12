@@ -1,6 +1,6 @@
 # Positronic-Robotics/positronic
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Positronic-Robotics/positronic) · [官网](https://positronic.ro/) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Positronic-Robotics/positronic) · [官网](https://positronic.ro/) · 组织维护
 
 **机器人 ML 全生命周期 Python 工具栈：采集数据、训练评估、部署推理**
 

@@ -1,6 +1,6 @@
 # BasaltIsBetter/dot
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BasaltIsBetter/dot) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BasaltIsBetter/dot) · 个人维护
 
 **为 Claude 编程代理提供的单色终端界面客户端**
 

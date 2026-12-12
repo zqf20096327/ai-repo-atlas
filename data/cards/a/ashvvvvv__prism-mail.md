@@ -1,6 +1,6 @@
 # ashvvvvv/prism-mail
 
-⭐ 25 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ashvvvvv/prism-mail) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ashvvvvv/prism-mail) · 个人维护 · 中文 README
 
 **面向个人与小团队的自建多域名邮局，为 AI Agent 提供邮件 API**
 

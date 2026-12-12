@@ -1,6 +1,6 @@
 # ClickHouse/loom
 
-⭐ 309 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护
+⭐ 313 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护
 
 **给编码 agent 提供与代码关联的共享长期记忆与文档检索**
 

@@ -1,6 +1,6 @@
 # fusor-rs/voice-call-wasm
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fusor-rs/voice-call-wasm) · [官网](https://huggingface.co/spaces/fusorlabs/voice-call-wasm) · 组织维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fusor-rs/voice-call-wasm) · [官网](https://huggingface.co/spaces/fusorlabs/voice-call-wasm) · 组织维护
 
 **浏览器内全 CPU 语音通话：ASR+LLM+TTS 三模型协作**
 

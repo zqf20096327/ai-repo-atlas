@@ -1,6 +1,6 @@
 # fabriziosalmi/naso
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/fabriziosalmi/naso) · [官网](https://fabriziosalmi.github.io/naso/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/fabriziosalmi/naso) · [官网](https://fabriziosalmi.github.io/naso/) · 个人维护
 
 **自托管的数据泄露与暗网暴露监控平台，本地 LLM 协助分诊**
 

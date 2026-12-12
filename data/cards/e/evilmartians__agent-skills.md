@@ -1,6 +1,6 @@
 # evilmartians/agent-skills
 
-⭐ 70 · Shell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/evilmartians/agent-skills) · [官网](https://evilmartians.com/agent-skills) · 组织维护
+⭐ 71 · Shell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/evilmartians/agent-skills) · [官网](https://evilmartians.com/agent-skills) · 组织维护
 
 **给 AI 编码代理安装的技能合集：六个 SKILL.md 专长包**
 

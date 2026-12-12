@@ -1,6 +1,6 @@
 # anthropics/claude-plugins-community
 
-⭐ 5,004 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anthropics/claude-plugins-community) · 组织维护
+⭐ 5,008 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/anthropics/claude-plugins-community) · 组织维护
 
 **Claude Cowork/Code 的社区插件市场只读镜像**
 

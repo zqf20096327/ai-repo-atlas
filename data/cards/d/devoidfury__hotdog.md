@@ -1,6 +1,6 @@
 # devoidfury/hotdog
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/devoidfury/hotdog) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/devoidfury/hotdog) · 个人维护
 
 **面向本地开源模型的零依赖 AI agent 运行框架**
 

@@ -1,6 +1,6 @@
 # lufox-digital/typo3-extension-upgrade-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/typo3-extension-upgrade-skill) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lufox-digital/typo3-extension-upgrade-skill) · 组织维护
 
 **面向扩展开发者的 TYPO3 扩展升级 Agent Skill**
 

@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 1,239 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
+⭐ 1,261 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
 
-**面向 AI agent 开发者的 React 组件库：呈现运行、工具调用与审批**
+**为 AI Agent 产品提供的 React UI 组件库**
 
-一套 React 组件库，用于渲染 agent 应用的界面：agent 树、工具调用卡片、trace 时间线、handoff、审批收件箱，以及按钮、表单、图表等通用组件。每个组件为单个 .tsx 文件、样式内嵌，无需 Tailwind 或 CSS 配置。通过 shadcn CLI 的 registry URL 安装，或经 MCP 服务器由 Claude Code、Cursor、Codex 等工具自动添加，安装后为用户自有源码。仓库收录 75 个免费条目，另有 Pro 部分不在本仓库。要求 React 19。
+affectUI 是一套 React 组件库，覆盖 agent 运行（runs）、工具调用、trace 瀑布图、agent 交接、审批、上下文窗口等 agent 界面场景，也包含按钮、卡片、表单等通用组件。每个组件为单个 .tsx 文件、样式内嵌，不需要 Tailwind 或动画库；通过 shadcn CLI 安装，或通过 MCP server 让 Claude Code、Cursor、Codex 自动添加。React 19 要求，MIT 许可，另有不在仓库内的 Pro 付费条目。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- agent 专属组件：agent 树、tool call 卡片、trace 瀑布（含每步成本）、handoff、审批/决策收件箱
-- 每个组件为单一 .tsx 文件、样式内嵌，无 CSS 框架与动画库依赖
-- 提供 MCP 服务器与 llms.txt，供 Claude Code/Cursor/Codex/v0 搜索并添加组件
-- 内建暗色模式、可访问性支持与容器查询响应式适配
+- 每个组件为单个 .tsx 文件，样式内嵌，无 Tailwind/CSS/动画库依赖
+- 提供 MCP server 与 llms.txt，供编码助手搜索并自动安装组件
+- agent 专属组件：Agent Tree、Tool Call Card、Trace Waterfall、Agent Inbox、Context Map 等
+- 内置暗色模式、无障碍支持、容器查询响应式与 prefers-reduced-motion
 
 ## 适用场景
 
-- 为 agent 应用构建运行进度、任务计划与人工审批界面
-- 展示 agent 的工具调用、子 agent 树与成本/耗时 trace
-- 用 AI 编码助手通过 MCP 自动搜索并安装组件
-- 搭建 AI 聊天界面：输入框、流式回答、引用与回复操作
+- 为 agent 产品搭建运行进度、审批与决策界面
+- 展示 agent 的工具调用、成本与 trace 时间线
+- 构建人机协同的操作审批（human in the loop）界面
+- 在 Next.js/Vite/Remix 等 React 项目中添加 AI 聊天与通用 UI 组件
 
 ## 场景标签
 
- · 领域:前端开发/AI agent UI 组件
+ · 领域:前端开发/Agent UI
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
-> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
 > L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0cbe5e6f00ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c87e4831bfef` · [字段定义](../../DATASET.md)*

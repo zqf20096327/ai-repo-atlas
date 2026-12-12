@@ -1,6 +1,6 @@
 # yuyang2230/taobao-shop-growth
 
-⭐ 19 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuyang2230/taobao-shop-growth) · [官网](https://yuyang2230.github.io/taobao-shop-growth/) · 个人维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuyang2230/taobao-shop-growth) · [官网](https://yuyang2230.github.io/taobao-shop-growth/) · 个人维护 · 中文 README
 
 **淘宝个人小店获客优化的 AI 技能包与 SOP 库**
 

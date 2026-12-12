@@ -1,6 +1,6 @@
 # abi-aryan/awesome-cogsci
 
-⭐ 135 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/abi-aryan/awesome-cogsci) · [官网](https://abi-aryan.github.io/awesome-cogsci/) · 个人维护
+⭐ 136 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/abi-aryan/awesome-cogsci) · [官网](https://abi-aryan.github.io/awesome-cogsci/) · 个人维护
 
 **认知科学交叉领域学习资源清单：书、课程、实验室与研究者**
 

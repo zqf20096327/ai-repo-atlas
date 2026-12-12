@@ -1,6 +1,6 @@
 # KimYx0207/AI-Coding-Guide-Zh
 
-⭐ 6,624 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/KimYx0207/AI-Coding-Guide-Zh) · 个人维护 · 中文 README
+⭐ 6,622 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/KimYx0207/AI-Coding-Guide-Zh) · 个人维护 · 中文 README
 
 **面向零基础中文用户的 Claude Code/Codex/WorkBuddy/OpenClaw 教程集**
 

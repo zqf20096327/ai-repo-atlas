@@ -1,6 +1,6 @@
 # munitkala/tapewake
 
-⭐ 30 · HTML · MIT · 推送 2026-11-08 · [GitHub](https://github.com/munitkala/tapewake) · 个人维护
+⭐ 31 · HTML · MIT · 推送 2026-11-08 · [GitHub](https://github.com/munitkala/tapewake) · 个人维护
 
 **本地修复老 VHS/家庭录像的桌面应用：去隔行+AI 超分+人脸与声音修复**
 

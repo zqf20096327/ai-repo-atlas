@@ -1,6 +1,6 @@
 # southleft/story-ui
 
-⭐ 249 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/southleft/story-ui) · 个人维护
+⭐ 249 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/southleft/story-ui) · 个人维护
 
 **在 Storybook 中用自然语言生成设计系统组件页面的工具**
 

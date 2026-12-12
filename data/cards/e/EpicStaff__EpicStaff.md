@@ -1,6 +1,6 @@
 # EpicStaff/EpicStaff
 
-⭐ 512 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/EpicStaff/EpicStaff) · [官网](https://www.epicstaff.com/) · 组织维护
+⭐ 512 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/EpicStaff/EpicStaff) · [官网](https://www.epicstaff.com/) · 组织维护
 
 **给运营团队构建 AI agent 流程的自托管可视化编排平台**
 

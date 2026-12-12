@@ -1,6 +1,6 @@
 # SAILResearch/awesome-ai-leaderboard
 
-⭐ 385 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护 · 中文 README
+⭐ 386 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护 · 中文 README
 
 **AI 排行榜/基准评测资源的策展清单**
 

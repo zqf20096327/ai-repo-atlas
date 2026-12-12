@@ -1,6 +1,6 @@
 # PromptPotter/prompt-potter-optimizer
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/PromptPotter/prompt-potter-optimizer) · [官网](https://promptpotter.com/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/PromptPotter/prompt-potter-optimizer) · [官网](https://promptpotter.com/) · 个人维护
 
 **面向开发者的 LLM 驱动提示词与管线参数优化器**
 

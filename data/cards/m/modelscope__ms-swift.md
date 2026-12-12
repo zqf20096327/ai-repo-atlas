@@ -1,10 +1,10 @@
 # modelscope/ms-swift
 
-⭐ 16,293 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 16,299 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
-**ModelScope 出品的 LLM/多模态模型微调训练框架**
+**面向开发者的文本与多模态模型训练/微调/部署框架**
 
-ms-swift 是 ModelScope 社区的纯文本与多模态模型训练框架，覆盖 600+ 文本模型与 400+ 多模态模型。核心机制：提供 CLI（pt/sft/rl/infer/deploy/eval/export/merge）与 Python API（swift.dev 配置类）两条路径，支持 transformers 与 Megatron 双后端及 TP/PP/CP/EP/VPP 并行；内置 GRPO/PPO/GKD/DPO 等 RLHF 与偏好学习方法，支持 LoRA 与全参数训练、量化导出（GPTQ/AWQ/FP8/BNB）和 OpenAI 兼容端点部署；v5 引入远程训练（twinkle-server）与 TrainBench WebUI。使用需自行安装 PyTorch，双 CLI 通过环境变量切换 v4/v5。
+ModelScope 官方的训练框架，覆盖预训练（CPT）、微调（SFT）、偏好对齐（DPO/ORPO 等）与在线强化学习（GRPO/PPO/GKD 等），支持 600+ 纯文本与 400+ 多模态模型。提供 transformers 与 Megatron 双后端、TP/PP/EP 等并行配置、CLI 与 Python API（swift.dev）、Ray 分布式、远程训练模式与量化导出（GPTQ/AWQ/FP8）。双 CLI 设计：v4 为稳定线，v5 为开发线，通过环境变量切换。提供 npm 安装的 TrainBench WebUI 管理训练任务。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@ ms-swift 是 ModelScope 社区的纯文本与多模态模型训练框架，覆�
 
 ## 能力要点
 
-- 支持 transformers 与 Megatron 双后端，CLI 配置分布式并行（TP/PP/CP/EP/VPP）
-- GRPO/DAPO/GSPO/PPO/GKD/DPO 等 RLHF 与偏好训练算法，含 Agentic RL 沙箱
-- 覆盖 NVIDIA/AMD GPU、Ascend NPU、昆仑芯、摩尔线程等 8 类硬件平台
-- 内置 150+ 数据集，支持量化导出与 OpenAI 兼容端点部署
+- 600+ 文本模型与 400+ 多模态模型的 CPT/SFT/DPO/GRPO 训练
+- transformers 与 Megatron 双后端，支持 TP/PP/CP/EP/VPP 并行
+- GRPO 变体（DAPO/GSPO/CISPO）、PPO、GKD 与 Agentic RL（沙箱/工具调用）
+- 多硬件平台支持：NVIDIA/AMD GPU、Ascend NPU、Kunlunxin XPU、Apple MPS、CPU
 
 ## 适用场景
 
-- 对开源 LLM 或多模态模型做 LoRA 或全参数微调
-- 用 GRPO/PPO 等方法做在线强化学习与蒸馏训练
-- 在昇腾/昆仑芯等国产硬件上训练大模型
-- 训练后量化导出并部署推理端点
+- 对 Qwen、DeepSeek 等开源模型做 LoRA 或全参数微调
+- 跑 GRPO/PPO 等在线强化学习与蒸馏训练
+- 无本地 GPU 时通过远程模式连接 twinkle-server 训练
+- 训练后部署 OpenAI 兼容接口并导出量化模型
 
 ## 场景标签
 
-`微调` `强化学习` `模型量化` · 领域:训练与推理
+`微调` `模型训练` `强化学习` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L19: **ms-swift** is ModelScope's training framework for text-only and multimodal models. It supports **600+ text-only m
 > L22: - **Configure distributed training from the CLI.** Select the transformers or Megatron backend with `--backend` and
+> L93: |CLI|`swift pt / sft / rl / infer / deploy / eval / export / merge`|Training, inference and deployment with a fixed
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `7db7e5a1f9b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cc448721c674` · [字段定义](../../DATASET.md)*

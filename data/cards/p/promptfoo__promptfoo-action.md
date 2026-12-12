@@ -1,6 +1,6 @@
 # promptfoo/promptfoo-action
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
 
 **在 CI 中对提示、Agent、RAG 做评测的 GitHub Action**
 

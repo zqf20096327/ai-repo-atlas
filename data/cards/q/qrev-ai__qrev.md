@@ -1,6 +1,6 @@
 # qrev-ai/qrev
 
-⭐ 364 · JavaScript · AGPL-3.0 · 推送 2026-02-07 · [GitHub](https://github.com/qrev-ai/qrev) · [官网](https://qrev.ai) · 组织维护
+⭐ 362 · JavaScript · AGPL-3.0 · 推送 2026-02-07 · [GitHub](https://github.com/qrev-ai/qrev) · [官网](https://qrev.ai) · 组织维护
 
 **开源 AI 优先的 Salesforce 替代品：AI Agent 驱动销售组织**
 

@@ -1,6 +1,6 @@
 # SergiioB/xe-serve
 
-⭐ 69 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
+⭐ 78 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
 **面向 Intel Arc Xe2 GPU 的独立 LLM 推理引擎与 OpenAI 兼容服务器**
 

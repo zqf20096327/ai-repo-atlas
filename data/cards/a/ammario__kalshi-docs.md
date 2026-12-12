@@ -1,6 +1,6 @@
 # ammario/kalshi-docs
 
-⭐ 10 · TypeScript · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/ammario/kalshi-docs) · 个人维护
+⭐ 10 · TypeScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/ammario/kalshi-docs) · 个人维护
 
 **给 AI 编码代理用的 Kalshi API 文档 Markdown 仓库**
 

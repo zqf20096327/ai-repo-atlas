@@ -1,6 +1,6 @@
 # iii-hq/iii
 
-⭐ 18,997 · Rust · 推送 2026-12-11 · [GitHub](https://github.com/iii-hq/iii) · [官网](https://iii.dev) · 组织维护
+⭐ 18,998 · Rust · 推送 2026-12-12 · [GitHub](https://github.com/iii-hq/iii) · [官网](https://iii.dev) · 组织维护
 
 **连接函数、agent、API 与模型为可组合系统的引擎**
 

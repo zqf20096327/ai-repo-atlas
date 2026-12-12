@@ -1,6 +1,6 @@
 # YellowSeaa/PromptWorks
 
-⭐ 268 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/YellowSeaa/PromptWorks) · 个人维护 · 中文 README
+⭐ 267 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/YellowSeaa/PromptWorks) · 个人维护 · 中文 README
 
 **面向团队的 Prompt 管理、批量评估与 AI 优化平台**
 

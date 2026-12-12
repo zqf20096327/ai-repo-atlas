@@ -1,6 +1,6 @@
 # SuperdeMan/cockpit-agent
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/SuperdeMan/cockpit-agent) · 个人维护 · 中文 README
+⭐ 35 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/SuperdeMan/cockpit-agent) · 个人维护 · 中文 README
 
 **面向智能座舱的云边协同 Multi-Agent 语音助手系统**
 

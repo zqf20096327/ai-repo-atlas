@@ -1,6 +1,6 @@
 # elchemista/spectre
 
-⭐ 13 · Elixir · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/elchemista/spectre) · [官网](https://spectre.guide) · 个人维护
+⭐ 13 · Elixir · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/elchemista/spectre) · [官网](https://spectre.guide) · 个人维护
 
 **Elixir 的 OTP 原生 agent 构建运行时框架**
 

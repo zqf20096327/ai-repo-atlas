@@ -1,6 +1,6 @@
 # yyydsz/doubao2api
 
-⭐ 50 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yyydsz/doubao2api) · 个人维护 · 中文 README
+⭐ 51 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yyydsz/doubao2api) · 个人维护 · 中文 README
 
 **把豆包工作模式封装为 OpenAI 兼容 API 的号池网关**
 

@@ -1,6 +1,6 @@
 # openai/mcp-extensions
 
-⭐ 1,216 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/mcp-extensions) · 组织维护
+⭐ 1,219 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/mcp-extensions) · 组织维护
 
 **为开发者扩展 MCP 以构建 ChatGPT 原生插件**
 

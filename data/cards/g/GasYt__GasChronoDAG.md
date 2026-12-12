@@ -1,6 +1,6 @@
 # GasYt/GasChronoDAG
 
-⭐ 28 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GasYt/GasChronoDAG) · [官网](https://gasyt.github.io/GasChronoDAG/) · 个人维护 · 中文 README
+⭐ 23 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GasYt/GasChronoDAG) · [官网](https://gasyt.github.io/GasChronoDAG/) · 个人维护 · 中文 README
 
 **为 AI/MCP agent 提供确定性录制回放、KV-Cache 诊断与上下文编译的调试工具**
 

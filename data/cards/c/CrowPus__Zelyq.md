@@ -1,6 +1,6 @@
 # CrowPus/Zelyq
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/CrowPus/Zelyq) · [官网](https://zelyq.dev) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/CrowPus/Zelyq) · [官网](https://zelyq.dev) · 组织维护
 
 **自托管 AI 应用构建平台：描述需求，Agent 在真实工作区生成并部署应用**
 

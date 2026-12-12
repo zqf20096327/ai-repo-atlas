@@ -1,6 +1,6 @@
 # sectr-dev/sectr
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sectr-dev/sectr) · [官网](https://sectr.dev) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sectr-dev/sectr) · [官网](https://sectr.dev) · 组织维护
 
 **为 AI agent 前端与计算之间提供会话存储、流式与恢复的协调服务**
 

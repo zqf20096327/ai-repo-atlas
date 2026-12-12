@@ -1,6 +1,6 @@
 # ray-project/deltacat
 
-⭐ 286 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/ray-project/deltacat) · 组织维护
+⭐ 287 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/ray-project/deltacat) · 组织维护
 
 **基于 Ray 的多模态 Lakehouse，面向 ML/分析数据管理**
 

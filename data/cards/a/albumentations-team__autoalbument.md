@@ -1,6 +1,6 @@
 # albumentations-team/autoalbument
 
-⭐ 206 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/albumentations-team/autoalbument) · [官网](https://albumentations.ai/docs/autoalbument/) · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/albumentations-team/autoalbument) · [官网](https://albumentations.ai/docs/autoalbument/) · 组织维护
 
 **为图像分类/分割任务自动搜索增强策略的 AutoML 工具**
 

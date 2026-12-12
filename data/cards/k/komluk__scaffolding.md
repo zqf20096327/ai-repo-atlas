@@ -1,6 +1,6 @@
 # komluk/scaffolding
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
 
 **Claude Code 的纯 markdown 多 agent 编排插件：13 agent+技能+守卫钩子**
 

@@ -1,6 +1,6 @@
 # machinelearningZH/audio-transcription
 
-⭐ 103 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/machinelearningZH/audio-transcription) · 组织维护
+⭐ 102 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/machinelearningZH/audio-transcription) · 组织维护
 
 **本地音频/视频转写工具，含说话人分离与 HTML 编辑器**
 

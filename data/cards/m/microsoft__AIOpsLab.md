@@ -1,6 +1,6 @@
 # microsoft/AIOpsLab
 
-⭐ 1,050 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/AIOpsLab) · 组织维护
+⭐ 1,049 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/AIOpsLab) · 组织维护
 
 **微软的 AIOps 智能体设计、开发与评测框架及基准套件**
 

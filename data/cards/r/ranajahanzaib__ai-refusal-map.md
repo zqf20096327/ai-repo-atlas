@@ -1,6 +1,6 @@
 # ranajahanzaib/ai-refusal-map
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ranajahanzaib/ai-refusal-map) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ranajahanzaib/ai-refusal-map) · 个人维护
 
 **给安全研究者用的 LLM 拒答行为标注与分析观测台**
 

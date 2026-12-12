@@ -1,6 +1,6 @@
 # lichuang/semquery
 
-⭐ 71 · Rust · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/lichuang/semquery) · 个人维护 · 中文 README
+⭐ 73 · Rust · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/lichuang/semquery) · 个人维护 · 中文 README
 
 **本地离线文档搜索与问答 CLI：RAG 答案带引用**
 

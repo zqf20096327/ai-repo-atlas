@@ -1,6 +1,6 @@
 # usestrix/strix
 
-⭐ 79,952 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/usestrix/strix) · [官网](https://strix.ai) · 组织维护
+⭐ 80,086 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/usestrix/strix) · [官网](https://strix.ai) · 组织维护
 
 **给开发与安全团队的自主 AI 渗透测试 agent 工具**
 

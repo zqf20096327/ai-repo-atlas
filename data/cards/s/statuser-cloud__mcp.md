@@ -1,6 +1,6 @@
 # statuser-cloud/mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/statuser-cloud/mcp) · [官网](https://statuser.cloud) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/statuser-cloud/mcp) · [官网](https://statuser.cloud) · 组织维护
 
 **Statuser 监控服务的官方 MCP 服务器，供 AI 客户端管理服务器与状态页**
 

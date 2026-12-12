@@ -1,6 +1,6 @@
 # aimacode/aima-javascript
 
-⭐ 576 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 575 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **《AI: A Modern Approach》教材算法的 JavaScript 可视化与实现**
 

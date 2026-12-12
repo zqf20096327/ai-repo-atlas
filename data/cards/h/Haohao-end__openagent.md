@@ -2,9 +2,9 @@
 
 ⭐ 758 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Haohao-end/openagent) · [官网](https://openllm.cloud) · 个人维护 · 中文 README
 
-**团队构建与运营 AI 应用的全栈 agent 平台**
+**面向团队构建、编排与发布 AI 应用的全栈 agent 平台**
 
-OpenAgent 是面向团队构建 AI 应用的全栈平台，由 Flask 后端、Celery worker、Vue 3 前端组成。支持可视化工作流编排（LLM/工具/数据集检索/HTTP/分支等节点）、数据集与文档管理、Deep Research 多步推理执行、通过 A2A 路由到已发布 agent 的首页助手，以及以 REST/SSE OpenAPI 形式发布应用。检索侧使用 Weaviate 与 FAISS，支持多语言界面。安装依赖 Docker Compose 全栈部署，需配置至少一个模型服务商 API key。
+OpenAgent 提供从构建到交付的完整栈：Flask + Celery 后端、Vue 3 前端、可视化工作流编辑器、数据集与文档管理、应用发布与 OpenAPI（REST/SSE）交付。支持 Deep Research 多步推理模式、A2A 将请求路由到已发布 agent、RAG 检索（Weaviate/FAISS）、沙箱脚本执行与产物导出。安装依赖 Docker Compose 全栈部署，或本地开发模式下单独启动数据库等支撑服务；运行需至少一个模型服务商的 API key。界面支持 7 种语言，默认简体中文。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ OpenAgent 是面向团队构建 AI 应用的全栈平台，由 Flask 后端、Ce
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可视化工作流编辑器，节点覆盖 LLM、工具、检索、代码、HTTP、参数抽取等
-- Deep Research 模式将复杂任务分解为多步执行并协调绑定能力
-- 数据集管理加 RAG 混合检索（Weaviate/FAISS）
-- 发布应用后经 POST /api/openapi/chat 提供 REST/SSE 交付
+- 可视化工作流节点：LLM、工具调用、数据集检索、代码执行、HTTP、参数抽取等
+- Deep Research 模式将复杂任务分解为多步并协调已绑定能力
+- A2A 路由：首页助手将请求分发给已发布的公共 agent
+- 发布应用经 POST /api/openapi/chat 提供 REST 与流式调用
 
 ## 适用场景
 
-- 为团队搭建带草稿、发布、版本对比流程的 AI 应用
-- 用可视化工作流编排 LLM 与数据集检索节点
-- 将配置好的 agent 以 OpenAPI 形式交付给外部系统调用
-- 通过自然语言让首页助手路由到已发布的公共 agent
+- 为团队搭建可发布、可版本管理的 AI 应用
+- 用可视化工作流编排 LLM、检索与工具节点
+- 上传文档建数据集，为 agent 与工作流接入知识检索
+- 将 agent 应用通过 OpenAPI 交付给外部系统调用
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  An end-to-end AI agent platform for building, orchestrating, publishing, and operating AI applications.
 > L29: OpenAgent is a full-stack platform for teams building AI applications rather than a single chat demo. The repositor
 > L57: - AI framework and orchestration: LangChain, LangGraph, workflow orchestration, tool calling, A2A delegation, skill
+> L61: - Infrastructure and delivery: Docker Compose, Nginx, OpenAPI, SSE
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a7a383aad996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `57064e31a6d4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # leeue14/SparkDot
 
-⭐ 3 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/leeue14/SparkDot) · [官网](https://leeue14.github.io/SparkDot/) · 个人维护 · 中文 README
+⭐ 3 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/leeue14/SparkDot) · [官网](https://leeue14.github.io/SparkDot/) · 个人维护 · 中文 README
 
 **macOS 效率工具：访达右键增强、冻结截图 OCR 覆译与窗口平铺**
 

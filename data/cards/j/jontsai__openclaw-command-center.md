@@ -1,6 +1,6 @@
 # jontsai/openclaw-command-center
 
-⭐ 251 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jontsai/openclaw-command-center) · [官网](https://clawhub.ai/jontsai/command-center) · 个人维护 · 中文 README
+⭐ 251 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jontsai/openclaw-command-center) · [官网](https://clawhub.ai/jontsai/command-center) · 个人维护 · 中文 README
 
 **OpenClaw AI agent 部署的实时监控仪表盘**
 

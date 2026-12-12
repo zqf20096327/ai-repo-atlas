@@ -1,6 +1,6 @@
 # dfl-rlab/dddmr_navigation
 
-⭐ 622 · C++ · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/dfl-rlab/dddmr_navigation) · 组织维护
+⭐ 622 · C++ · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/dfl-rlab/dddmr_navigation) · 组织维护
 
 **面向移动机器人的开源 3D 自主导航与语义 SLAM 套件**
 

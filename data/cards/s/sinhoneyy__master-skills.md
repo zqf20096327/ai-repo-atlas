@@ -1,6 +1,6 @@
 # sinhoneyy/master-skills
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sinhoneyy/master-skills) · [官网](https://master-skills-website.vercel.app) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sinhoneyy/master-skills) · [官网](https://master-skills-website.vercel.app) · 个人维护
 
 **面向 Claude/Codex/Cursor 等 agent 的统一技能目录（2,658 条，15 域）**
 

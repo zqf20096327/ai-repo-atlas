@@ -1,6 +1,6 @@
 # virgiliojr94/book-to-skill
 
-⭐ 40,175 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
+⭐ 40,229 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
 
 **把书籍与文档转成 Agent Skills 供各 AI agent 按需调用的工具**
 

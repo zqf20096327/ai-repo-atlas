@@ -1,6 +1,6 @@
 # WaHaiLong/KingdeeMCP
 
-⭐ 164 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/WaHaiLong/KingdeeMCP) · [官网](https://wahailong.github.io/KingdeeMCP/) · 个人维护 · 中文 README
+⭐ 163 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/WaHaiLong/KingdeeMCP) · [官网](https://wahailong.github.io/KingdeeMCP/) · 个人维护 · 中文 README
 
 **金蝶云星空 ERP 的 MCP 服务端，AI 助手自然语言操作 ERP**
 

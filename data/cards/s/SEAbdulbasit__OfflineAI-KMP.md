@@ -1,6 +1,6 @@
 # SEAbdulbasit/OfflineAI-KMP
 
-⭐ 66 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/SEAbdulbasit/OfflineAI-KMP) · 个人维护
+⭐ 67 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/SEAbdulbasit/OfflineAI-KMP) · 个人维护
 
 **开发者在 Android/iOS 离线运行 Gemma 模型的 KMP 聊天应用**
 

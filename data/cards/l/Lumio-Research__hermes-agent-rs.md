@@ -1,6 +1,6 @@
 # Lumio-Research/hermes-agent-rs
 
-⭐ 109 · Rust · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Lumio-Research/hermes-agent-rs) · [官网](https://github.com/Lumio-Research/hermes-agent-rust#readme) · 组织维护 · 中文 README
+⭐ 110 · Rust · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Lumio-Research/hermes-agent-rs) · [官网](https://github.com/Lumio-Research/hermes-agent-rust#readme) · 组织维护 · 中文 README
 
 **Rust 单二进制自进化 AI agent，接 10 家 LLM、30+ 工具**
 

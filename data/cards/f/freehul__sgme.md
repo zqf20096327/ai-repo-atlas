@@ -1,6 +1,6 @@
 # freehul/sgme
 
-⭐ 20 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/freehul/sgme) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/freehul/sgme) · 个人维护 · 中文 README
 
 **给 AI 助手提供跨会话共享长期记忆的自托管记忆引擎**
 

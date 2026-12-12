@@ -1,6 +1,6 @@
 # elixir-nx/ortex
 
-⭐ 213 · Elixir · MIT · 推送 2026-11-09 · [GitHub](https://github.com/elixir-nx/ortex) · 组织维护
+⭐ 214 · Elixir · MIT · 推送 2026-11-09 · [GitHub](https://github.com/elixir-nx/ortex) · 组织维护
 
 **Elixir 的 ONNX Runtime 绑定：在 BEAM 应用中加载并运行 ONNX 推理**
 

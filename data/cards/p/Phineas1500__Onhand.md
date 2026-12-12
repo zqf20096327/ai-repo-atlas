@@ -1,6 +1,6 @@
 # Phineas1500/Onhand
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Phineas1500/Onhand) · [官网](https://useonhand.com) · 个人维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Phineas1500/Onhand) · [官网](https://useonhand.com) · 个人维护
 
 **浏览器 AI 阅读助手：在当前网页/PDF 上定位并高亮答案**
 

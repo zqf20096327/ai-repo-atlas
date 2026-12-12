@@ -1,6 +1,6 @@
 # groundgrounder/Hortus
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护 · 中文 README
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护 · 中文 README
 
 **面向 AI agent 的原生 macOS Markdown 知识库阅读器**
 

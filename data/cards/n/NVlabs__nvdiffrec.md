@@ -1,6 +1,6 @@
 # NVlabs/nvdiffrec
 
-⭐ 2,304 · Python · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/NVlabs/nvdiffrec) · 组织维护
+⭐ 2,303 · Python · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/NVlabs/nvdiffrec) · 组织维护
 
 **CVPR 2022 论文官方代码：从多视角图像重建三角网格 3D 模型、材质与光照**
 

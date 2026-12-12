@@ -1,6 +1,6 @@
 # Martossien/transcria
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Martossien/transcria) · 个人维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护 · 中文 README
 
 **自托管会议转录门户：录音转说话人标注转录稿、摘要与会议纪要**
 

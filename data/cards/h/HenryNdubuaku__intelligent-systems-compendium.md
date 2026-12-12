@@ -1,6 +1,6 @@
 # HenryNdubuaku/intelligent-systems-compendium
 
-⭐ 7,838 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
+⭐ 7,842 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
 
 **面向工程师/研究者的开源 AI-数学-计算教科书（26 章）**
 

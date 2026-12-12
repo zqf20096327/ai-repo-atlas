@@ -1,6 +1,6 @@
 # nalinbhardwaj/botscent
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nalinbhardwaj/botscent) · [官网](https://botscent.nibnalin.me) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nalinbhardwaj/botscent) · [官网](https://botscent.nibnalin.me) · 个人维护
 
 **网站检测 AI agent 访问并识别其身份的前端/服务端库**
 

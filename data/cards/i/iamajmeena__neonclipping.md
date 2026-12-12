@@ -1,6 +1,6 @@
 # iamajmeena/neonclipping
 
-⭐ 3,494 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/iamajmeena/neonclipping) · 个人维护
+⭐ 3,522 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/iamajmeena/neonclipping) · 个人维护
 
 **把长视频本地转成带字幕竖屏短片段的剪辑引擎**
 

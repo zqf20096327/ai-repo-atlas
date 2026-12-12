@@ -1,6 +1,6 @@
 # unstoppableweb/unstoppable-code
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/unstoppableweb/unstoppable-code) · [官网](https://unstoppable.ai) · 组织维护
+⭐ 93 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/unstoppableweb/unstoppable-code) · [官网](https://unstoppable.ai) · 组织维护
 
 **并行运行多个编码 agent 的 AI IDE，含移动端提醒**
 

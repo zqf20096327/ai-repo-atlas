@@ -1,6 +1,6 @@
 # bd4sur/Nano
 
-⭐ 300 · C · 推送 2026-12-11 · [GitHub](https://github.com/bd4sur/Nano) · [官网](https://bd4sur.com/Nano/infer/web) · 个人维护 · 中文 README
+⭐ 300 · C · 推送 2026-12-12 · [GitHub](https://github.com/bd4sur/Nano) · [官网](https://bd4sur.com/Nano/infer/web) · 个人维护 · 中文 README
 
 **供个人学习与端侧部署实验的小型Transformer语言模型**
 

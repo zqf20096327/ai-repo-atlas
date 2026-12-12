@@ -1,6 +1,6 @@
 # EricLBuehler/mistral.rs
 
-⭐ 7,928 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EricLBuehler/mistral.rs) · 个人维护
+⭐ 7,926 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EricLBuehler/mistral.rs) · 个人维护
 
 **Rust 实现的 LLM 推理引擎：本地运行多模态模型并暴露 API**
 

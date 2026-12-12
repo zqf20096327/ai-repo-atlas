@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-gif
 
-⭐ 35 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-gif) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-gif) · [官网](https://agricidaniel.com) · 个人维护
 
 **Claude Code 的 GIF 生成技能：6 条管线制作与优化 GIF**
 

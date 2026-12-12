@@ -1,6 +1,6 @@
 # mia03ther/agent-savepoint
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mia03ther/agent-savepoint) · [官网](https://linux.do/t/topic/3322666) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mia03ther/agent-savepoint) · [官网](https://linux.do/t/topic/3322666) · 个人维护 · 中文 README
 
 **长任务 Agent 的自动存档读档 CLI：崩溃/限流后可续跑**
 

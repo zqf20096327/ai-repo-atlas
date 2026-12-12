@@ -1,6 +1,6 @@
 # process-intelligence-solutions/pm4py
 
-⭐ 1,099 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/process-intelligence-solutions/pm4py) · [官网](https://processintelligence.solutions/pm4py) · 组织维护
+⭐ 1,100 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/process-intelligence-solutions/pm4py) · [官网](https://processintelligence.solutions/pm4py) · 组织维护
 
 **给流程分析师与开发者提供 Python 流程挖掘算法库**
 

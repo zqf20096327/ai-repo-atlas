@@ -1,6 +1,6 @@
 # ENDEVSOLS/Long-Trainer
 
-⭐ 30 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ENDEVSOLS/Long-Trainer) · [官网](https://endevsols.com/open-source/longtrainer) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ENDEVSOLS/Long-Trainer) · [官网](https://endevsols.com/open-source/longtrainer) · 组织维护
 
 **构建多租户 RAG 聊天机器人的 Python 框架**
 

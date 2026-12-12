@@ -1,6 +1,6 @@
 # HongZhaoHua/jstarcraft-ai
 
-⭐ 232 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/HongZhaoHua/jstarcraft-ai) · 个人维护 · 中文 README
+⭐ 232 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/HongZhaoHua/jstarcraft-ai) · 个人维护 · 中文 README
 
 **Java 机器学习框架，连接学术界与工业界的研发人员**
 

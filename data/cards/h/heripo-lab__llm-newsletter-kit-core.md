@@ -1,6 +1,6 @@
 # heripo-lab/llm-newsletter-kit-core
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
 
 **给开发者的 LLM 自动化新闻简报生成框架**
 

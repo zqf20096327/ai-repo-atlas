@@ -1,6 +1,6 @@
 # dramaclaw/dramaclaw
 
-⭐ 6,543 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
+⭐ 6,542 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
 
 **自托管的 AI 剧集成片流水线，从剧本到成片**
 

@@ -1,6 +1,6 @@
 # InternScience/SGI-Bench
 
-⭐ 172 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/InternScience/SGI-Bench) · [官网](https://internscience.github.io/SGI-Page/) · 组织维护 · 中文 README
+⭐ 173 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/InternScience/SGI-Bench) · [官网](https://internscience.github.io/SGI-Page/) · 组织维护 · 中文 README
 
 **评测 LLM 科学通用智能的科学家对齐基准与评测框架**
 

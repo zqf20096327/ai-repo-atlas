@@ -1,10 +1,10 @@
 # hevnsnt/CVEngine
 
-⭐ 847 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
+⭐ 849 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
 
-**自托管外部攻击面评估平台：持续发现资产并验证漏洞**
+**自托管外部攻击面评估平台：资产发现与CVE验证**
 
-自托管的外部攻击面与漏洞评估平台：输入域名后持续发现子域名、地址与证书，形成可搜索的 Shodan 式资产清单，并用开源扫描器评估每个主机。核心机制是 CVE 订阅源比对、带边界版本范围的匹配，以及由 Sentinel 以只读检查复现并保留证据；AI 分工为起草检测模板与复核误报，但默认关闭、且规则优先于 AI，无模型时发现、扫描、匹配与验证仍可运行。通过 Docker Compose 自托管，浏览器向导完成初始化。
+自托管的外部攻击面管理与漏洞评估平台：用户提供域名，平台持续发现暴露的子域名、地址与证书，形成 Shodan 风格的可搜索资产清单，并用开源扫描器对主机评估。CVE 匹配后由 Sentinel 以只读检查复现并保留证据；AI 审查者与 AI 起草的 Nuclei 模板默认关闭、经系统验证后才运行，且无模型时发现、扫描、匹配、验证功能照常工作。通过 Docker Compose 自托管，含安装向导、周报邮件与 SARIF/JSON 导出。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 持续发现暴露资产并生成 Shodan 式可搜索清单
-- CVE 订阅源每 30 分钟至每小时读取，按版本范围匹配主机
-- Sentinel 只读复现检查并保留证据，规则优先于 AI，模型不能单独确认发现
-- 暴露密钥实时核验，列表可导出 SARIF 或 JSON
+- 持续资产发现与 Shodan 风格主机/端口/证书清单
+- CVE 按 30/60 分钟读取多源情报并匹配受影响主机
+- Sentinel 只读复现检查并保留命令与结果证据
+- AI 审查者/AI 模板默认关闭，主机名脱敏且模型无工具
 
 ## 适用场景
 
-- 持续盘点公司互联网暴露的域名、端口与证书资产
-- 在新 CVE 出现时确认哪些主机实际受影响并保留复现证据
-- 对漏洞扫描结果做排序分诊，减少误报处理量
+- 持续盘点组织互联网暴露面与被遗忘资产
+- 新 CVE 公告后核实哪些主机真正受影响
+- 对漏洞发现做证据分级、降低误报处理量
+- 导出 SARIF/JSON 与 CycloneDX CBOM 报告
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L27: **Bring your own AI:** Anthropic, OpenAI or OpenRouter on your own key, or fully local with Ollama, LM Studio or vL
 > L45: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
-> L11:  Self-hosted with Docker Compose
+> L56: |**You hold the switches**|The AI reviewer, AI-written checks and anything else that costs money stay off until an 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e348528de4b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a903670eb9b3` · [字段定义](../../DATASET.md)*

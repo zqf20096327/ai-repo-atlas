@@ -1,6 +1,6 @@
 # apache/wayang
 
-⭐ 286 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
+⭐ 287 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
 
 **跨平台大数据处理框架：一次编写管道，多引擎运行**
 

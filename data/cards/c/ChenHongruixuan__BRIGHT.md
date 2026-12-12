@@ -1,6 +1,6 @@
 # ChenHongruixuan/BRIGHT
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/ChenHongruixuan/BRIGHT) · [官网](https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html) · 组织维护
+⭐ 270 · Python · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/ChenHongruixuan/BRIGHT) · [官网](https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html) · 组织维护
 
 **全球分布多模态 VHR 灾害响应数据集与基准代码**
 

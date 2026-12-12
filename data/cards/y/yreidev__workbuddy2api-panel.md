@@ -1,6 +1,6 @@
 # yreidev/workbuddy2api-panel
 
-⭐ 281 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
+⭐ 285 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
 
 **把腾讯 WorkBuddy 账号池变成 OpenAI 兼容 API 的自托管网关**
 

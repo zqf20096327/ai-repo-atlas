@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipes
 
-⭐ 18 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
+⭐ 19 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
 **AMD RX 9070 XT 上运行 EXL3 量化模型的本地推理方案集**
 

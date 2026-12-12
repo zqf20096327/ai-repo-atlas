@@ -1,6 +1,6 @@
 # salmanashraf/mobile-ai-agents
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
 **为 AI 编码客户端装上移动端工程全流程的系统**
 

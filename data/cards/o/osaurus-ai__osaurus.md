@@ -1,6 +1,6 @@
 # osaurus-ai/osaurus
 
-⭐ 8,290 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/osaurus-ai/osaurus) · [官网](https://osaurus.ai) · 组织维护
+⭐ 8,292 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/osaurus-ai/osaurus) · [官网](https://osaurus.ai) · 组织维护
 
 **macOS 本地 AI 代理运行器：内存、技能与工具留在本机**
 

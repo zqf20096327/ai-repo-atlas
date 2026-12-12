@@ -1,6 +1,6 @@
 # TaurusGGBOY/your-live-eye
 
-⭐ 6 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/TaurusGGBOY/your-live-eye) · [官网](https://your-live-eye-demo.pages.dev/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Agent 的 B 站直播弹幕分类分析与页面生成工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

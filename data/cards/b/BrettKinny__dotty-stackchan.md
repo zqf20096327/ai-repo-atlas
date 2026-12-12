@@ -1,6 +1,6 @@
 # BrettKinny/dotty-stackchan
 
-⭐ 140 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BrettKinny/dotty-stackchan) · [官网](https://www.youtube.com/@dotty-stackchan) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BrettKinny/dotty-stackchan) · [官网](https://www.youtube.com/@dotty-stackchan) · 个人维护
 
 **自托管语音助手栈：让 M5Stack StackChan 桌面机器人本地运行对话**
 

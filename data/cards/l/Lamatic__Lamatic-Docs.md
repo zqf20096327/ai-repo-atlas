@@ -1,6 +1,6 @@
 # Lamatic/Lamatic-Docs
 
-⭐ 18 · MDX · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Lamatic/Lamatic-Docs) · [官网](https://lamatic.ai/docs) · 组织维护
+⭐ 18 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Lamatic/Lamatic-Docs) · [官网](https://lamatic.ai/docs) · 组织维护
 
 **Lamatic.ai 托管平台的产品文档仓库**
 

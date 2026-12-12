@@ -1,10 +1,10 @@
 # ROCm/FastFlowLM
 
-⭐ 2,144 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
+⭐ 2,150 · C++ · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
 
-**在 AMD Ryzen AI NPU 上本地运行 LLM 的运行时**
+**在 AMD Ryzen AI NPU/iGPU 上本地运行 LLM 的运行时**
 
-FastFlowLM（FLM）是一个面向 AMD Ryzen AI 芯片（XDNA2 NPU）的本地 LLM 推理运行时，同时支持 NPU 与 iGPU 执行。提供 CLI（flm run）与本地 Server 模式（REST 与 OpenAI 兼容 API），支持视觉、音频、嵌入模型与长上下文（最高 256k token），可从 Hugging Face 或 ModelScope 拉取模型。Windows 提供安装包，Linux 及源码构建文档齐备；NPU 后端引擎、内核与权重转换器已开源到 flm-dev-kit/。需较新 AMD NPU 驱动。
+FastFlowLM (FLM) 是面向 AMD Ryzen AI 芯片（XDNA2 NPU：Strix、Strix Halo、Kraken、Gorgon Point）的本地 LLM 运行时，支持 NPU 与 iGPU 两条执行路径，覆盖 Vision、Audio、Embedding 与 MoE 模型。提供 CLI（flm run/serve/pull）与本地 REST/OpenAI 兼容 API 服务器（默认端口 52625），模型从 Hugging Face 或 ModelScope 下载，支持最长 256k 上下文。Windows 提供 .msi 安装包，Linux 走源码构建；要求 NPU 驱动 32.0.203.311 及以上。许可为 MIT 开源编排代码加独立 NPU 二进制内核许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FastFlowLM（FLM）是一个面向 AMD Ryzen AI 芯片（XDNA2 NPU）的本地 L
 
 ## 能力要点
 
-- 单命令 CLI 与本地 Server 模式（端口 52625，REST/OpenAI API）
-- 17 MB 轻量运行时，支持 NPU 与 iGPU 双后端
-- NPU 引擎、内核与权重转换器开源在 flm-dev-kit/
-- 256k 长上下文，模型可从 HuggingFace/ModelScope 下载
+- 单命令 CLI 与 REST/OpenAI 兼容本地 API 服务器
+- NPU 与 iGPU 双路径运行，覆盖 Vision/Audio/Embedding/MoE 模型
+- 17 MB 轻量运行时，上下文窗口最长 256k tokens
+- NPU 后端设计（引擎、内核、权重转换器）已开源在 flm-dev-kit/
 
 ## 适用场景
 
-- 在 Ryzen AI PC 上离线本地对话与视觉/音频推理
-- 通过 OpenAI 兼容 API 接入本地应用
-- 开发者从源码构建 NPU 引擎与内核
+- 在 Ryzen AI PC 上离线本地对话运行 LLM/VLM
+- 为本地应用提供 OpenAI 兼容的推理 API 端点
+- 通过 ModelScope 在 HuggingFace 不可达地区下载模型
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ FastFlowLM（FLM）是一个面向 AMD Ryzen AI 芯片（XDNA2 NPU）的本地 L
 ## 证据(README 行号)
 
 > L11: FastFlowLM runs LLMs with **Vision**, **Audio**, **Embedding**, and **MoE** support on AMD Ryzen™ AI, on both the *
-> L106: - 🧰 Simple CLI and API (REST and OpenAI API)
+> L19: - 📦 **Dedicated to Ryzen™ AI.** The only out-of-box runtime built exclusively for Ryzen™ AI, with both NPU and iGPU
+> L108: - 🧰 Simple CLI and API (REST and OpenAI API)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b928bc068988` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3e8c8f148d69` · [字段定义](../../DATASET.md)*

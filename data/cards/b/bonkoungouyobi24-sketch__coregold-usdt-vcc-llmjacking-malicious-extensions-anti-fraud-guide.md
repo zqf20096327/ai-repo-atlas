@@ -1,6 +1,6 @@
 # bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide
 
-⭐ 96 · 推送 2026-11-28 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 98 · 推送 2026-11-28 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 LLM API 防盗刷与虚拟卡止损配置指南**
 

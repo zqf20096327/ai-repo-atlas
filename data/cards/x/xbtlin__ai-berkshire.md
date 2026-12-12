@@ -1,6 +1,6 @@
 # xbtlin/ai-berkshire
 
-⭐ 17,418 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
+⭐ 17,425 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
 
 **给个人投资者的 AI 价值投研 Skill 框架（Claude Code/Codex）**
 

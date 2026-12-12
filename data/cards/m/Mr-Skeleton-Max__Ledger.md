@@ -1,6 +1,6 @@
 # Mr-Skeleton-Max/Ledger
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Mr-Skeleton-Max/Ledger) · 个人维护 · 中文 README
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mr-Skeleton-Max/Ledger) · 个人维护 · 中文 README
 
 **亚线性 KV 缓存稀疏注意力方法的官方实现库**
 

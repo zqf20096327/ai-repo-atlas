@@ -1,6 +1,6 @@
 # xigh/open-weight-models
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/xigh/open-weight-models) · [官网](https://philippe-anel.fr/en/blog/2026/04/04/panorama-llm-open-source-2026/) · 个人维护
+⭐ 139 · Python · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/xigh/open-weight-models) · [官网](https://philippe-anel.fr/en/blog/2026/04/04/panorama-llm-open-source-2026/) · 个人维护
 
 **可商用许可开源权重模型策展清单：筛选与基准核验**
 

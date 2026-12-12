@@ -1,6 +1,6 @@
 # The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder) · 个人维护
 
 **给 ComfyUI 用户的 MiniMax H3 角色设定图生成节点包**
 

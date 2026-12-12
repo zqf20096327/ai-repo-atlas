@@ -1,6 +1,6 @@
 # shayu1314/ARTEX
 
-⭐ 4 · C · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/shayu1314/ARTEX) · 个人维护 · 中文 README
+⭐ 5 · C · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/shayu1314/ARTEX) · 个人维护 · 中文 README
 
 **LLM 多 Agent 驱动的自主渗透测试平台，供红队自动化执行**
 

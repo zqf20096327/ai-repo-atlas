@@ -1,6 +1,6 @@
 # adipandas/multi-object-tracker
 
-⭐ 697 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/adipandas/multi-object-tracker) · [官网](https://adipandas.github.io/multi-object-tracker/) · 个人维护
+⭐ 696 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/adipandas/multi-object-tracker) · [官网](https://adipandas.github.io/multi-object-tracker/) · 个人维护
 
 **Python 多目标跟踪库：提供多种跟踪器与检测器接口**
 

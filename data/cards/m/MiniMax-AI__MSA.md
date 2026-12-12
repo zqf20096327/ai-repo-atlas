@@ -1,6 +1,6 @@
 # MiniMax-AI/MSA
 
-⭐ 485 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MiniMax-AI/MSA) · 组织维护
+⭐ 486 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MiniMax-AI/MSA) · 组织维护
 
 **面向 NVIDIA SM100 的稀疏注意力内核库，供长上下文训练推理使用**
 

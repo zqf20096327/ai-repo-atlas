@@ -1,6 +1,6 @@
 # AnnenkovLabs/flecten
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AnnenkovLabs/flecten) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AnnenkovLabs/flecten) · 个人维护 · 中文 README
 
 **编码 Agent 的桌面工作台：对话、文件与 IDE 集于一窗**
 

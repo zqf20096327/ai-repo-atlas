@@ -1,6 +1,6 @@
 # shaharia-lab/agento
 
-⭐ 34 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/agento) · [官网](https://myagento.app/) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shaharia-lab/agento) · [官网](https://myagento.app/) · 个人维护
 
 **Claude Code 用户的桌面平台：会话成本分析与个人 Agent 运行**
 

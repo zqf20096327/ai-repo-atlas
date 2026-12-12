@@ -1,6 +1,6 @@
 # PteroLabsAI/PteroSim-UAV-Simulator
 
-⭐ 163 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator) · [官网](https://pterolabs.ai/) · 组织维护
+⭐ 164 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator) · [官网](https://pterolabs.ai/) · 组织维护
 
 **面向无人机开发者的仿真平台，提供6自由度动力学与可编程API**
 

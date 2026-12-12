@@ -1,6 +1,6 @@
 # coderamp-labs/gitingest
 
-⭐ 16,309 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/coderamp-labs/gitingest) · [官网](https://gitingest.com) · 组织维护 · 中文 README
+⭐ 16,319 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/coderamp-labs/gitingest) · [官网](https://gitingest.com) · 组织维护 · 中文 README
 
 **把 Git 仓库转成 LLM 可用文本摘要的开发者工具**
 

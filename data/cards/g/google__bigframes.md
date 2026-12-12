@@ -1,6 +1,6 @@
 # google/bigframes
 
-⭐ 300 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/google/bigframes) · [官网](https://dataframes.bigquery.dev/) · 组织维护
+⭐ 300 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/google/bigframes) · [官网](https://dataframes.bigquery.dev/) · 组织维护
 
 **给数据分析师/科学家：用 pandas 风格 API 在 BigQuery 上做大规模分析与 ML**
 

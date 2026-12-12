@@ -1,6 +1,6 @@
 # JordiCorbilla/stock-prediction-deep-neural-learning
 
-⭐ 695 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/JordiCorbilla/stock-prediction-deep-neural-learning) · [官网](https://jordicorbilla.github.io/stock-prediction-deep-neural-learning/) · 个人维护
+⭐ 696 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/JordiCorbilla/stock-prediction-deep-neural-learning) · [官网](https://jordicorbilla.github.io/stock-prediction-deep-neural-learning/) · 个人维护
 
 **金融时序 LSTM 预测研究库：可复现训练与基准评测**
 

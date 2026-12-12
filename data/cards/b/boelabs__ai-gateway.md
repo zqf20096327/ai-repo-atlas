@@ -1,6 +1,6 @@
 # boelabs/ai-gateway
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/boelabs/ai-gateway) · [官网](https://boelabs.com/ai-gateway) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boelabs/ai-gateway) · [官网](https://boelabs.com/ai-gateway) · 组织维护
 
 **给产品团队的多供应商 AI 网关：统一 API、路由与密钥管理**
 

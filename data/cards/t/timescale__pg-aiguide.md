@@ -1,6 +1,6 @@
 # timescale/pg-aiguide
 
-⭐ 1,893 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/timescale/pg-aiguide) · 组织维护
+⭐ 1,894 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/timescale/pg-aiguide) · 组织维护
 
 **为 AI 编码工具提供 PostgreSQL 知识的 MCP 服务与技能集**
 

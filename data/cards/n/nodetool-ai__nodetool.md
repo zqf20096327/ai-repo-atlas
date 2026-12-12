@@ -1,6 +1,6 @@
 # nodetool-ai/nodetool
 
-⭐ 697 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护
+⭐ 698 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护
 
 **面向创作者的开源 AI 工作室：分镜、生成并剪辑视频**
 

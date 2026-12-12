@@ -1,6 +1,6 @@
 # mlr-org/mlr3extralearners
 
-⭐ 115 · R · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mlr-org/mlr3extralearners) · [官网](https://mlr3extralearners.mlr-org.com/) · 组织维护
+⭐ 115 · R · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/mlr-org/mlr3extralearners) · [官网](https://mlr3extralearners.mlr-org.com/) · 组织维护
 
 **mlr3 的额外机器学习学习器集合，供 R 用户扩展模型种类**
 

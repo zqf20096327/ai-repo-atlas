@@ -1,6 +1,6 @@
 # netease-youdao/Confucius4-TTS
 
-⭐ 871 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/netease-youdao/Confucius4-TTS) · 组织维护
+⭐ 872 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/netease-youdao/Confucius4-TTS) · 组织维护
 
 **多语种零样本 TTS 引擎：一句话克隆声音跨 14 语言合成**
 

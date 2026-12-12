@@ -1,16 +1,16 @@
 # hashintel/hash
 
-⭐ 1,703 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hashintel/hash) · [官网](https://hash.dev) · 组织维护
+⭐ 1,703 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hashintel/hash) · [官网](https://hash.dev) · 组织维护
 
-**多租户自建知识图谱与仿真平台，供技术用户搭建图谱底座**
+**面向企业与开发者的自建知识图谱与流程模拟数据库平台**
 
-HASH 是一个开源 monorepo，提供多租户知识图谱数据库：将原始信息整合为实体（数据）与类型（schema），支持双时态记录（事件发生时间与知晓时间分开存储），可部署自治 agent 从公共互联网与私有数据源采集、校验、维护数据库。使用方式包括托管的 hash.ai 账号、本地运行（需 Docker、mise、Node/Rust 工具链，图谱层 Rust 编译冷启动 10–20 分钟，可改用容器镜像）及云自托管部署。AI 功能需配置 OpenAI/Anthropic 等 API 密钥，其他功能可用占位值运行。
+HASH 是一个多租户的开源数据库平台，将原始信息整合为知识图谱与流程图（graph-backed world models），支持双时态（bitemporality）记录与查询。用户（含非技术用户）可可视化浏览和管理实体与类型 schema；可部署自主 agent 从公开互联网及私有数据源采集、校验、维护数据。提供三种使用方式：hash.ai 托管账号、本地源码运行（Rust 图层编译 + 容器化基础设施）、自托管云部署。AI 相关功能需配置真实 API key，其余功能可用占位值运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ HASH 是一个开源 monorepo，提供多租户知识图谱数据库：将原始
 
 ## 能力要点
 
-- 自建知识图谱数据库，实体与 schema 可视化浏览管理，面向非技术用户开放
-- 双时态支持：分别记录事件发生时间与知晓时间
-- 可部署自治 agent 从公共互联网与私有源采集、校验、维护数据库
-- 提供托管（hash.ai）、本地运行、云自托管三种途径
+- 自建（self-building）知识图谱数据库，支持双时态记录与查询
+- 支持部署自主 agent 增长、校验和维护数据库
+- 非技术用户可可视化浏览与管理实体和 schema 类型
+- 提供托管（hash.ai）、本地源码、自托管三种运行方式
 
 ## 适用场景
 
-- 整合公共互联网与私有数据源构建知识图谱
-- 以图谱支撑流程自动化与决策
-- 非技术用户可视化管理实体与类型
+- 将多来源数据整合为标准化语义的知识图谱
+- 用 agent 自动化采集和结构化公开互联网信息
+- 以图为基础支撑流程自动化与决策支持
+- 自托管部署企业级数据源管理平台
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ HASH 是一个开源 monorepo，提供多租户知识图谱数据库：将原始
 ## 证据(README 行号)
 
 > L11: **HASH supports turning raw information into knowledge and process graphs, helping create graph-backed _world model
-> L37: These instructions set up HASH for **working on the codebase** — the app services run natively with hot-reload agai
+> L83: 4. Create a `.env.local` in the repository root. Real keys are only needed for AI features — dummy values work othe
+> L102: 6. Start HASH. The simplest is to run everything natively (this compiles the graph from Rust, 10–20 min on a cold 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f65209f64b2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b2ecec4750dc` · [字段定义](../../DATASET.md)*

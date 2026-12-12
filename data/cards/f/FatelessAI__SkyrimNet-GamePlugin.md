@@ -1,6 +1,6 @@
 # FatelessAI/SkyrimNet-GamePlugin
 
-⭐ 397 · Papyrus · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
+⭐ 398 · Papyrus · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
 
 **让 Skyrim 全部 NPC 可实时语音对话、记忆并行动的 AI 模组**
 

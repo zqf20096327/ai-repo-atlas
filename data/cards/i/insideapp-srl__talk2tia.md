@@ -1,6 +1,6 @@
 # insideapp-srl/talk2tia
 
-⭐ 6 · C# · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/insideapp-srl/talk2tia) · [官网](https://talk2tia.insideapp.it) · 组织维护
+⭐ 6 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/insideapp-srl/talk2tia) · [官网](https://talk2tia.insideapp.it) · 组织维护
 
 **MCP 服务器：让 AI 助手通过 Openness 操作 TIA Portal 工程**
 

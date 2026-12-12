@@ -1,6 +1,6 @@
 # fabriziosalmi/nginx-waf-ai
 
-⭐ 12 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fabriziosalmi/nginx-waf-ai) · 个人维护
+⭐ 12 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/nginx-waf-ai) · 个人维护
 
 **用机器学习检测 HTTP 威胁并自动生成部署 nginx WAF 规则的系统**
 

@@ -1,6 +1,6 @@
 # kalininalab/ALPAR
 
-⭐ 13 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 组织维护
 
 **抗菌素耐药性（AMR）自动化机器学习流水线，供基因组学研究者使用**
 

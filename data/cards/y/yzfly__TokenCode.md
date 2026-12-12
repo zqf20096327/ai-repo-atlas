@@ -1,6 +1,6 @@
 # yzfly/TokenCode
 
-⭐ 37 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
+⭐ 39 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
 
 **给终端开发者的极简 Rust 编码 Agent，单静态二进制**
 

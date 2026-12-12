@@ -1,6 +1,6 @@
 # google-deepmind/code-verification
 
-⭐ 345 · Lean · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
+⭐ 349 · Lean · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
 **Signal 协议编译后机器代码安全性的 Lean 形式化证明集**
 

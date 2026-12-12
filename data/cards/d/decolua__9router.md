@@ -1,6 +1,6 @@
 # decolua/9router
 
-⭐ 33,359 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 组织维护 · 中文 README
+⭐ 33,372 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 组织维护 · 中文 README
 
 **面向 AI 编码工具的本地 LLM 路由网关与省 Token 工具**
 

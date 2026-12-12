@@ -1,6 +1,6 @@
 # Vincentwei1021/video-talkcraft
 
-⭐ 2,782 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vincentwei1021/video-talkcraft) · [官网](https://vincentwei1021.github.io/video-talkcraft/) · 个人维护
+⭐ 2,800 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vincentwei1021/video-talkcraft) · [官网](https://vincentwei1021.github.io/video-talkcraft/) · 个人维护
 
 **把 Claude Code/Codex 变成口播视频动效工作室的 agent skill**
 

@@ -1,6 +1,6 @@
 # otwld/ollama-helm
 
-⭐ 596 · Go Template · MIT · 推送 2026-12-04 · [GitHub](https://github.com/otwld/ollama-helm) · [官网](https://artifacthub.io/packages/helm/ollama-helm/ollama) · 组织维护
+⭐ 596 · Go Template · MIT · 推送 2026-12-12 · [GitHub](https://github.com/otwld/ollama-helm) · [官网](https://artifacthub.io/packages/helm/ollama-helm/ollama) · 组织维护
 
 **在 Kubernetes 上部署 Ollama 的社区 Helm chart**
 

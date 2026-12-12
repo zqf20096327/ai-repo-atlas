@@ -1,6 +1,6 @@
 # hwdsl2/self-hosted-ai-stack
 
-⭐ 184 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
+⭐ 185 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
 
 **Docker Compose 一键部署本地 AI 服务栈：聊天/语音/文档/RAG/MCP**
 

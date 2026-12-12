@@ -1,6 +1,6 @@
 # sustainableaigroup/cleer-public
 
-⭐ 20 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sustainableaigroup/cleer-public) · [官网](https://cleerdash.sustainableaigroup.com/) · 组织维护
+⭐ 20 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sustainableaigroup/cleer-public) · [官网](https://cleerdash.sustainableaigroup.com/) · 组织维护
 
 **估算 AI 推理能耗与碳排放的公开数据仪表盘**
 

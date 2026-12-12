@@ -1,6 +1,6 @@
 # scraperapi/scraperapi-skills
 
-⭐ 11 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/scraperapi/scraperapi-skills) · 组织维护
+⭐ 11 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scraperapi/scraperapi-skills) · 组织维护
 
 **为 Claude Code agent 提供 ScraperAPI 全套网页抓取技能**
 

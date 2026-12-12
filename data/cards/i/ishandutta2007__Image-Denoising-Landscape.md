@@ -1,6 +1,6 @@
 # ishandutta2007/Image-Denoising-Landscape
 
-⭐ 23 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ishandutta2007/Image-Denoising-Landscape) · 个人维护
+⭐ 22 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ishandutta2007/Image-Denoising-Landscape) · 个人维护
 
 **图像去噪研究/模型/数据集/工具的策展清单**
 

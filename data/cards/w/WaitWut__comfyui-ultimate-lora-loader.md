@@ -1,6 +1,6 @@
 # WaitWut/comfyui-ultimate-lora-loader
 
-⭐ 13 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/comfyui-ultimate-lora-loader) · [官网](https://registry.comfy.org/nodes/ultimate-lora-loader) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/comfyui-ultimate-lora-loader) · [官网](https://registry.comfy.org/nodes/ultimate-lora-loader) · 个人维护
 
 **ComfyUI 堆叠式 LoRA 加载节点：文件夹浏览与逐行强度调节**
 

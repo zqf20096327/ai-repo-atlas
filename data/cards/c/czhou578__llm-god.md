@@ -1,6 +1,6 @@
 # czhou578/llm-god
 
-⭐ 284 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/czhou578/llm-god) · 个人维护
+⭐ 283 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/czhou578/llm-god) · 个人维护
 
 **同时向多个 LLM 网页界面发送同一提示的 Windows 桌面客户端**
 

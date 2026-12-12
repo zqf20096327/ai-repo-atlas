@@ -1,6 +1,6 @@
 # jinchenma94/jinchenma-ip-skills
 
-⭐ 75 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/jinchenma94/jinchenma-ip-skills) · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jinchenma94/jinchenma-ip-skills) · 个人维护 · 中文 README
 
 **为文章生成统一画风人物 IP 插图的 Agent Skills**
 

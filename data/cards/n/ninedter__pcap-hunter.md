@@ -1,6 +1,6 @@
 # ninedter/pcap-hunter
 
-⭐ 178 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ninedter/pcap-hunter) · 个人维护 · 中文 README
+⭐ 178 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ninedter/pcap-hunter) · 个人维护 · 中文 README
 
 **面向 SOC/DFIR 分析师的 PCAP 威胁狩猎工作台**
 

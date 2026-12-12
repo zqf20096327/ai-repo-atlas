@@ -1,6 +1,6 @@
 # amiriguesss/new-ai-checker
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/amiriguesss/new-ai-checker) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/amiriguesss/new-ai-checker) · 个人维护
 
 **面向 AI 从业者：5 分钟轮询各大实验室博客，推送新模型发布到 Telegram**
 

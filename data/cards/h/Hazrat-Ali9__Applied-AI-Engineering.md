@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Applied-AI-Engineering
 
-⭐ 54 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Applied-AI-Engineering) · [官网](https://github.com/Hazrat-Ali9/Applied-AI-Engineering) · 个人维护
+⭐ 56 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Applied-AI-Engineering) · [官网](https://github.com/Hazrat-Ali9/Applied-AI-Engineering) · 个人维护
 
 **应用 AI 工程知识图谱：面向工程师梳理 LLM/RAG/Agent 等领域全貌**
 

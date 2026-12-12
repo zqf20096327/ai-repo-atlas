@@ -1,6 +1,6 @@
 # Dodaios/Dodaios
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 488 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Dodaios/Dodaios) · [官网](https://dodaios.ai) · 个人维护
 
 **本地桌面助手：统一指挥多个编程 Agent 的编排工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

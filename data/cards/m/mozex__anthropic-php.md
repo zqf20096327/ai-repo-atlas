@@ -1,6 +1,6 @@
 # mozex/anthropic-php
 
-⭐ 49 · PHP · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
+⭐ 49 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
 
 **给 PHP 开发者的 Anthropic API 社区 SDK**
 

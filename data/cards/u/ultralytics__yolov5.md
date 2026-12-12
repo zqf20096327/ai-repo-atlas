@@ -1,6 +1,6 @@
 # ultralytics/yolov5
 
-⭐ 58,377 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ 58,380 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
 
 **给视觉开发者提供目标检测/实例分割/分类模型的训练与推理工具**
 

@@ -1,6 +1,6 @@
 # hope1026/weppy-roblox-mcp
 
-⭐ 95 · PowerShell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
+⭐ 96 · PowerShell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
 **把 Claude Code 等 AI 代理接入 Roblox Studio 的 MCP 服务器与插件**
 

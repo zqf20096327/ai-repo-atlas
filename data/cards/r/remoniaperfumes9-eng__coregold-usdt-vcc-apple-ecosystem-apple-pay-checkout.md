@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout
 
-⭐ 119 · 推送 2026-11-23 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 122 · 推送 2026-11-23 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 Apple 用户的教程：USDT 开虚拟卡绑定 Apple Pay 付费**
 

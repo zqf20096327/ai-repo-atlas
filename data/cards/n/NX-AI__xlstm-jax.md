@@ -1,6 +1,6 @@
 # NX-AI/xlstm-jax
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/xlstm-jax) · [官网](https://xlstm-jax.readthedocs.io/en/latest/) · 组织维护
+⭐ 105 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/xlstm-jax) · [官网](https://xlstm-jax.readthedocs.io/en/latest/) · 组织维护
 
 **xLSTM 循环神经网络架构的官方 JAX 训练与推理实现**
 

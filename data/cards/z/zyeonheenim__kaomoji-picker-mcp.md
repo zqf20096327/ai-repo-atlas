@@ -1,6 +1,6 @@
 # zyeonheenim/kaomoji-picker-mcp
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zyeonheenim/kaomoji-picker-mcp) · [官网](https://github.com/zyeonheenim/kaomoji-picker-mcp) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zyeonheenim/kaomoji-picker-mcp) · [官网](https://github.com/zyeonheenim/kaomoji-picker-mcp) · 个人维护 · 中文 README
 
 **给 MCP 客户端按情绪挑颜文字的服务器**
 

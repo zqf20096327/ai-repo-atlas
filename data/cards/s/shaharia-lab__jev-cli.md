@@ -1,6 +1,6 @@
 # shaharia-lab/jev-cli
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
 
 **对任意文本提问并返回校准概率的终端/CI/Agent 工具**
 

@@ -1,6 +1,6 @@
 # natnew/Awesome-Prompt-Engineering
 
-⭐ 116 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/natnew/Awesome-Prompt-Engineering) · [官网](https://natnew.github.io/Awesome-Prompt-Engineering/) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/natnew/Awesome-Prompt-Engineering) · [官网](https://natnew.github.io/Awesome-Prompt-Engineering/) · 个人维护
 
 **提示词工程资源清单：从入门技巧到上下文工程**
 

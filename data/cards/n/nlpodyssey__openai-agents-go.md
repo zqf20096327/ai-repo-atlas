@@ -1,6 +1,6 @@
 # nlpodyssey/openai-agents-go
 
-⭐ 280 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 个人维护
+⭐ 281 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 个人维护
 
 **Go 版多 Agent 工作流框架，供 Go 开发者构建 LLM 智能体应用**
 

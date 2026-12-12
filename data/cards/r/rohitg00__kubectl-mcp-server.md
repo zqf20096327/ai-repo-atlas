@@ -1,6 +1,6 @@
 # rohitg00/kubectl-mcp-server
 
-⭐ 975 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/rohitg00/kubectl-mcp-server) · [官网](https://hub.docker.com/mcp/server/kubectl-mcp-server/overview) · 个人维护
+⭐ 976 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/rohitg00/kubectl-mcp-server) · [官网](https://hub.docker.com/mcp/server/kubectl-mcp-server/overview) · 个人维护
 
 **通过自然语言对话管理 Kubernetes 集群的 MCP 服务器**
 

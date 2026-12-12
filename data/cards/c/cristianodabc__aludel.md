@@ -1,6 +1,6 @@
 # cristianodabc/aludel
 
-⭐ 41 · Elixir · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cristianodabc/aludel) · [官网](https://hexdocs.pm/aludel) · 个人维护
+⭐ 41 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/cristianodabc/aludel) · [官网](https://hexdocs.pm/aludel) · 个人维护
 
 **为 Elixir/Phoenix 应用提供 LLM 评测与提示词测试工作台**
 

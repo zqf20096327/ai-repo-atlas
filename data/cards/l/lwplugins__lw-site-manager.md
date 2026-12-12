@@ -1,6 +1,6 @@
 # lwplugins/lw-site-manager
 
-⭐ 11 · PHP · GPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lwplugins/lw-site-manager) · 组织维护
+⭐ 11 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lwplugins/lw-site-manager) · 组织维护
 
 **面向 AI Agent 的 WordPress 站点维护插件（190 个 abilities + MCP 服务器）**
 

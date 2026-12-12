@@ -1,6 +1,6 @@
 # google/llm-sidebar-with-context
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google/llm-sidebar-with-context) · 组织维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google/llm-sidebar-with-context) · 组织维护
 
 **浏览器侧边栏扩展：以多标签页为上下文与 LLM 对话**
 

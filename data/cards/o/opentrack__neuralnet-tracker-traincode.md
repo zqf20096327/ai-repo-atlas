@@ -1,6 +1,6 @@
 # opentrack/neuralnet-tracker-traincode
 
-⭐ 43 · Jupyter Notebook · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/opentrack/neuralnet-tracker-traincode) · 组织维护
+⭐ 43 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/opentrack/neuralnet-tracker-traincode) · 组织维护
 
 **OpenTrack 头部姿态追踪神经网络的训练与评估代码**
 

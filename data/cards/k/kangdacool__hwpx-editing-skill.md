@@ -1,6 +1,6 @@
 # kangdacool/hwpx-editing-skill
 
-⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kangdacool/hwpx-editing-skill) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kangdacool/hwpx-editing-skill) · 个人维护
 
 **教 LLM agent 无损编辑韩文 .hwpx 文件的技能包**
 

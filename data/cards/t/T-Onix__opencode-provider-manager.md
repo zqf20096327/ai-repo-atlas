@@ -1,6 +1,6 @@
 # T-Onix/opencode-provider-manager
 
-⭐ 4 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/T-Onix/opencode-provider-manager) · 个人维护
+⭐ 4 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/T-Onix/opencode-provider-manager) · 个人维护
 
 **OpenCode 插件：在 TUI 中添加管理自定义 AI Provider**
 

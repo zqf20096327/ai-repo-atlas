@@ -1,6 +1,6 @@
 # ARMANDSnow/make-ur-Agent-writer
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ARMANDSnow/make-ur-Agent-writer) · 个人维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ARMANDSnow/make-ur-Agent-writer) · 个人维护 · 中文 README
 
 **本地多 agent 长篇小说续写流水线，研究性质个人创作工具**
 

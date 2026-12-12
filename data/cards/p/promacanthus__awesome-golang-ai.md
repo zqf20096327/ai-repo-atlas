@@ -1,6 +1,6 @@
 # promacanthus/awesome-golang-ai
 
-⭐ 126 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护
+⭐ 125 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护
 
 **Go 语言 AI/ML 开发资源的策展清单**
 

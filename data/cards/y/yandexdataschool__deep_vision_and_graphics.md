@@ -1,6 +1,6 @@
 # yandexdataschool/deep_vision_and_graphics
 
-⭐ 417 · Jupyter Notebook · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yandexdataschool/deep_vision_and_graphics) · 组织维护
+⭐ 418 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yandexdataschool/deep_vision_and_graphics) · 组织维护
 
 **YSDA 计算机视觉与图形学深度学习课程资料库**
 

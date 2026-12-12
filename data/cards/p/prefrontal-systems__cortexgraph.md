@@ -1,6 +1,6 @@
 # prefrontal-systems/cortexgraph
 
-⭐ 40 · HTML · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/prefrontal-systems/cortexgraph) · 组织维护
+⭐ 40 · HTML · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/prefrontal-systems/cortexgraph) · 组织维护
 
 **为 AI 助手提供类人遗忘曲线的时序记忆 MCP 服务器**
 

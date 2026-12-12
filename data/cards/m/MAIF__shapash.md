@@ -1,6 +1,6 @@
 # MAIF/shapash
 
-⭐ 3,299 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/MAIF/shapash) · [官网](https://maif.github.io/shapash/) · 组织维护
+⭐ 3,299 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MAIF/shapash) · [官网](https://maif.github.io/shapash/) · 组织维护
 
 **机器学习模型可解释性 Python 库，生成解释可视化与审计报告**
 

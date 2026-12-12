@@ -1,6 +1,6 @@
 # LiowNathan/helio
 
-⭐ 112 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LiowNathan/helio) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LiowNathan/helio) · 组织维护
 
 **内嵌 Helius 文档的助手：解答 RPC 调用与流订阅问题**
 

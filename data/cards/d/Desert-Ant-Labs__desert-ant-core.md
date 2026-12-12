@@ -1,6 +1,6 @@
 # Desert-Ant-Labs/desert-ant-core
 
-⭐ 476 · Swift · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-core) · [官网](https://desertant.com) · 组织维护
+⭐ 477 · Swift · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-core) · [官网](https://desertant.com) · 组织维护
 
 **给移动/桌面/网页应用的离线端侧 AI 模型 SDK 套件**
 

@@ -1,6 +1,6 @@
 # botAGI/AGmind64
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/botAGI/AGmind64) · [官网](https://agmind.dev) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/botAGI/AGmind64) · [官网](https://agmind.dev) · 组织维护
 
 **单机自托管 LLM/RAG 平台：一条命令部署全套私有 AI 栈**
 

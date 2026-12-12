@@ -1,6 +1,6 @@
 # Rishab87/tarn
 
-⭐ 10 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Rishab87/tarn) · [官网](https://www.tarndesk.com) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Rishab87/tarn) · [官网](https://www.tarndesk.com) · 个人维护
 
 **在 Mac 本地运行开源模型的隐私 AI 聊天应用**
 

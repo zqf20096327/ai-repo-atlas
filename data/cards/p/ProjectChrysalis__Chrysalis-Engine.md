@@ -1,6 +1,6 @@
 # ProjectChrysalis/Chrysalis-Engine
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ProjectChrysalis/Chrysalis-Engine) · [官网](https://projectchrysalis.github.io) · 组织维护
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ProjectChrysalis/Chrysalis-Engine) · [官网](https://projectchrysalis.github.io) · 组织维护
 
 **可通过对话改造的自托管 AI 前端：内置 agent 修改应用**
 

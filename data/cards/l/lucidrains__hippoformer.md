@@ -1,6 +1,6 @@
 # lucidrains/hippoformer
 
-⭐ 58 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/hippoformer) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/hippoformer) · 个人维护
 
 **Hippoformer 的非官方实现：海马体启发的空间记忆与 Transformer 结合**
 

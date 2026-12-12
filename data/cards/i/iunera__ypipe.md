@@ -1,6 +1,6 @@
 # iunera/ypipe
 
-⭐ 15 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/iunera/ypipe) · [官网](https://ypipe.com) · 组织维护
+⭐ 16 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/iunera/ypipe) · [官网](https://ypipe.com) · 组织维护
 
 **企业本地 AI 客户端与 MCP 编排引擎（Java 单体）**
 

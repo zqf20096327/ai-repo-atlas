@@ -1,10 +1,10 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 877 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
+⭐ 877 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
-**扫描 Reddit 中英文 AI 社区，自动生成每日趋势报告**
+**自动扫描 Reddit AI 社区并生成中英文趋势日报**
 
-通过 Reddit 官方 API 抓取 AI 相关子版块帖子，调用 Groq 或 OpenRouter 提供的 LLM（含 DeepSeek、Gemini、Qwen）分析帖子、总结讨论并追踪趋势，按日生成英文与中文报告，存储于按年/月/日组织的目录并自动更新 README 链接。支持图片视觉分析、YouTube 字幕提取、Firecrawl 网页内容抓取等可选富化步骤，所有富化数据均有数据库缓存以降低 API 成本。需 Reddit API 凭据与 LLM API key，提供 Docker Compose 部署与手动定时运行两种方式。
+通过 Reddit Official API 采集 AI 相关 subreddit 的帖子，调用 LLM（Groq/OpenRouter）分析并生成每日趋势报告，含当日要点、周度对比与月度技术演进；支持视觉模型分析帖子图片、YouTube 字幕摘取、Firecrawl 网页摘要与评论集成（带机器人过滤）。所有增强数据入库缓存以降低 API 成本，报告按年/月/日目录存储并自动更新 README 链接。部署依赖 Docker 与 MongoDB，需自备 Reddit 与 LLM API 密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 抓取多 subreddit 数据并生成每日/周度/月度趋势对比报告
-- 支持 Groq 与 OpenRouter 两种 API 通道，报告支持英文与中文
-- 可选富化：视觉模型分析图片、YouTube 字幕总结、Firecrawl 网页抓取、评论集成与机器人过滤
-- 数据库缓存富化结果，Docker Compose 一键部署，MongoDB 持久化历史数据
+- 扫描英文与中文 AI 社区，生成双语趋势报告
+- 视觉模型分析帖子图片、YouTube 转录与网页摘要等可选增强
+- 支持 Groq 与 OpenRouter 多 LLM 提供方，数据库缓存降低 API 成本
+- Docker Compose 部署，支持定时（如每 24 小时）生成
 
 ## 适用场景
 
-- 每天自动追踪 Reddit AI 社区的热门话题与新兴技术
-- 以中英文双语生成 AI 领域趋势报告供团队阅读
-- 对比历史数据发现新兴趋势模式
+- 每天自动追踪 AI 社区的新兴话题排行
+- 对比当前讨论与历史数据发现趋势模式
+- 关注小型 AI 社区中易被忽略的讨论
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Automatically generate trend reports from AI-related Reddit communities, supporting both English and Chinese languag
-> L14: - **Real-time AI Trend Monitoring**: Track emerging AI technologies, discussions, and breakthroughs as they happen
 > L23: - **Multiple LLM Providers**: Supports both Groq and OpenRouter APIs
+> L27: - **Docker Deployment**: Easy containerized deployment
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `586bb2bf4601` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fa4ed773a5be` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide
 
-⭐ 38 · 推送 2026-12-08 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 60 · 推送 2026-12-08 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **教 AI 短剧团队用 CoreGold 虚拟卡管理海外渲染账单的指南**
 

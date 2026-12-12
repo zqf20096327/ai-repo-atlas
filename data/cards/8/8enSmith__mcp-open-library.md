@@ -1,6 +1,6 @@
 # 8enSmith/mcp-open-library
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
+⭐ 105 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
 
 **面向 AI 助手的 Open Library 图书检索 MCP 服务器**
 

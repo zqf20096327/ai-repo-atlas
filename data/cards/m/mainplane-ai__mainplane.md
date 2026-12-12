@@ -1,6 +1,6 @@
 # mainplane-ai/mainplane
 
-⭐ 1,042 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
+⭐ 1,042 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
 
 **自托管 agent 编排平台：在自己的机器上运行并管理多个 AI bot**
 

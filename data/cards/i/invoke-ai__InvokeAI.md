@@ -1,6 +1,6 @@
 # invoke-ai/InvokeAI
 
-⭐ 29,323 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/invoke-ai/InvokeAI) · [官网](https://invoke.ai) · 组织维护
+⭐ 29,331 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/invoke-ai/InvokeAI) · [官网](https://invoke.ai) · 组织维护
 
 **给创作者的本地开源 AI 图像/视频生成工作台**
 

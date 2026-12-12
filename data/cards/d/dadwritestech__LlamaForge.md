@@ -1,6 +1,6 @@
 # dadwritestech/LlamaForge
 
-⭐ 132 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dadwritestech/LlamaForge) · [官网](https://dadwritestech.github.io/LlamaForge/) · 个人维护 · 中文 README
+⭐ 134 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dadwritestech/LlamaForge) · [官网](https://dadwritestech.github.io/LlamaForge/) · 个人维护 · 中文 README
 
 **为本地用户管理 llama.cpp 服务的浏览器控制面板**
 

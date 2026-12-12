@@ -1,6 +1,6 @@
 # glossyio/traffic-monitor
 
-⭐ 138 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/glossyio/traffic-monitor) · [官网](https://www.trafficmonitor.ai) · 组织维护
+⭐ 138 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/glossyio/traffic-monitor) · [官网](https://www.trafficmonitor.ai) · 组织维护
 
 **开源智慧交通监测设备软件：边缘检测计数与雷达测速**
 

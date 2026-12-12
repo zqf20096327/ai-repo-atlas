@@ -1,6 +1,6 @@
 # CX-ArtLab/BoopFace
 
-⭐ 256 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 组织维护 · 中文 README
+⭐ 256 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 组织维护 · 中文 README
 
 **为 AI 机器人提供可表达情绪状态的机器人头像组件**
 

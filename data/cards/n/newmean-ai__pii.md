@@ -1,6 +1,6 @@
 # newmean-ai/pii
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护
 
 **在文本发送给 LLM 前本地遮蔽 PII 的多语言 SDK**
 

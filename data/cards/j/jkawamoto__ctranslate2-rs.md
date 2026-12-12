@@ -1,6 +1,6 @@
 # jkawamoto/ctranslate2-rs
 
-⭐ 65 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jkawamoto/ctranslate2-rs) · [官网](https://docs.rs/ct2rs) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jkawamoto/ctranslate2-rs) · [官网](https://docs.rs/ct2rs) · 个人维护
 
 **CTranslate2 的 Rust 绑定：让 Rust 程序运行转换后的推理模型**
 

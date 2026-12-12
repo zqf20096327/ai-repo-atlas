@@ -1,6 +1,6 @@
 # PerryLink/dsh-doublecheck
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的交付质量门禁插件：用证据裁决可交付或返工**
 

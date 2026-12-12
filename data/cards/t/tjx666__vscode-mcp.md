@@ -1,6 +1,6 @@
 # tjx666/vscode-mcp
 
-⭐ 106 · TypeScript · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/tjx666/vscode-mcp) · 个人维护
+⭐ 107 · TypeScript · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/tjx666/vscode-mcp) · 个人维护
 
 **让 AI 编程代理实时获取 VSCode LSP 诊断与代码导航的 MCP server**
 

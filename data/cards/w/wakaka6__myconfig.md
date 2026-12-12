@@ -1,6 +1,6 @@
 # wakaka6/myconfig
 
-⭐ 12 · Lua · 推送 2026-12-08 · [GitHub](https://github.com/wakaka6/myconfig) · 个人维护 · 中文 README
+⭐ 12 · Lua · 推送 2026-12-11 · [GitHub](https://github.com/wakaka6/myconfig) · 个人维护 · 中文 README
 
 **个人 Linux/macOS 桌面与终端配置（dotfiles）集合及安装脚本**
 

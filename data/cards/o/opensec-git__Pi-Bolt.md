@@ -1,16 +1,16 @@
 # opensec-git/Pi-Bolt
 
-⭐ 923 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
+⭐ 948 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
 
-**将 Pi 编码 agent 预编译为单一原生可执行文件，供开发者快速启动**
+**提前编译为原生可执行文件的 Pi 编码 agent**
 
-Pi-Bolt 把 Pi 编码 agent 在构建时编译为机器码，发布为覆盖 Linux x86-64/ARM64、macOS（Apple silicon）、Windows x64 与 Android（Termux）的单一可执行文件，运行无需 Node.js、Bun 或 npm。与 Node/Bun 上的 Pi 使用相同命令、会话、设置、providers 与扩展，配置复用 ~/.pi/agent；通过 pi-bolt compile 可把常用扩展编译进可执行文件，重负载扩展可切换 JIT 构建变体。支持 curl/PowerShell 脚本、Homebrew、Scoop、mise、npm、AUR 等安装途径，并可通过 --acp 接入 Zed/JetBrains/VS Code/Neovim 编辑器、通过 --mcp 作为 MCP server 供其他 agent 调用。
+将 Pi 编码 agent 以 ahead-of-time 方式编译为单个原生可执行文件，启动、流式输出、内存占用等指标相对 Node/Bun 版 Pi 有差异；命令、会话、设置、providers 与扩展与 Pi 兼容，运行无需 Node.js 或 Bun。提供 Linux/macOS/Windows/ARM64 与 Android (Termux) 构建，支持 curl/PowerShell、Homebrew、Scoop、npm、mise、AUR 多种安装方式，并可作为 ACP 编辑器 agent 面板或 MCP 服务器接入其他 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Pi-Bolt 把 Pi 编码 agent 在构建时编译为机器码，发布为覆盖 Lin
 
 ## 能力要点
 
-- 单一原生可执行文件，无需 Node.js/Bun/npm 运行环境
-- 与 Pi 共用命令、会话、设置、providers 与扩展，配置在 ~/.pi/agent
-- --acp 接入 Zed、JetBrains、VS Code、Neovim 等编辑器 agent 面板；--mcp 作为 MCP server
-- pi-bolt compile 将扩展编译进可执行文件；提供 JIT 变体支持 bun:ffi 重负载插件
+- 单个原生可执行文件，无需 Node.js/Bun/JIT
+- 兼容 Pi 的命令、会话、设置、providers 与扩展
+- 可作为 ACP 编辑器 agent（Zed/JetBrains/VS Code/Neovim）或 MCP 服务器
+- 提供 pi-bolt compile 将扩展编译进可执行文件
 
 ## 适用场景
 
-- 在无 Node 环境的机器上直接运行 Pi 编码 agent
-- 在 Termux 的 Android 设备上使用编码 agent
-- 在 Zed/JetBrains/VS Code 等编辑器中运行 agent 面板
-- 让 Claude Code 等其他 agent 通过 MCP 调用 Pi-Bolt 执行任务
+- 在终端项目中启动编码 agent
+- 接入 Zed/VS Code 等 ACP 编辑器的 agent 面板
+- 作为 MCP 服务器被 Claude Code 等其他 agent 调用
+- 在 Termux/树莓派等环境运行编码 agent
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Pi-Bolt 把 Pi 编码 agent 在构建时编译为机器码，发布为覆盖 Lin
 ## 证据(README 行号)
 
 > L7:  The Pi coding agent, compiled ahead of time to native code.
-> L194: - **Editors:** `pi-bolt --acp` runs Pi-Bolt in the agent panel of Zed, JetBrains IDEs, VS Code, Neovim and other
+> L36: Pi-Bolt is the Pi you already use, with the same commands, sessions, settings, providers and extensions, but every 
+> L110: New to Pi? Run `/login` to connect a provider. Your Pi configuration in `~/.pi/agent` is used as is. Pi-Bolt insta
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `85feaf3b9baf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d0dc0e4a95b0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Zonghang-FU/Meeting-Me
 
-⭐ 18 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
 
 **macOS 原生 Swift 会议助手：本地双语实时翻译、转录与 RAG 问答**
 

@@ -1,10 +1,10 @@
 # mathworks/MATLAB-Simulink-Challenge-Project-Hub
 
-⭐ 2,298 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub) · 组织维护
+⭐ 2,300 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub) · 组织维护
 
-**为本科生/研究生提供 MATLAB+Simulink 挑战课题清单**
+**MATLAB/Simulink 工程挑战项目清单，面向学生**
 
-MathWorks 维护的挑战项目目录，列出带产业背景的设计与研究课题，覆盖 AI、自动驾驶、计算机视觉、无人机、能源、机器人、无线通信等方向。每个条目给出问题描述、影响说明与所需技能，标注行业合作方与提交情况；参与者通过报名表提交意向，开放成果可获得 MathWorks 证书与背书。提交需遵守生成式 AI 使用指南，未经验证的 AI 产出不被接受；课题以 MATLAB/Simulink 工具链为核心。
+MathWorks 维护的挑战项目想法列表，涵盖 AI、自动驾驶、计算机视觉、无人机、能源等领域，每个条目含项目描述、影响力说明、所需技能与行业伙伴链接。用户通过项目描述页报名，完成后将成果开放可获得 MathWorks 证书与认可；提交前需遵守生成式 AI 使用指南，未经验证的 AI 产出不被接受。提供交互式 Project Explorer 按技术、应用领域、工具筛选项目，并附学生 MATLAB/Simulink 学习资源与社区竞赛入口。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ MathWorks 维护的挑战项目目录，列出带产业背景的设计与研究�
 
 ## 能力要点
 
-- 按技术趋势分类的挑战课题清单（AI、自动驾驶、CV、能源等 10 类）
-- 每个课题标注所需技能、影响与行业合作方
-- 提供交互式 Project Explorer 按技术/领域筛选课题
-- 完成开放项目可获 MathWorks 证书与背书
+- 按 10 个技术趋势分类的项目清单（AI、自动驾驶、无人机、可再生能源等）
+- 交互式 Project Explorer 可按技术、应用领域、MATLAB/Simulink 工具筛选
+- 完成项目可获 MathWorks 证书与认可
+- 部分项目与 Microchip、Analog Devices、Arm、ST 等行业伙伴合作
 
 ## 适用场景
 
-- 为毕业设计或学位论文寻找有产业背景的 MATLAB/Simulink 课题
-- 通过完成挑战项目获得 MathWorks 的证书与认可
-- 按技术方向筛选适合自己技能积累的项目
+- 查找毕业设计/硕士论文级的 MATLAB 项目选题
+- 通过解决行业挑战题练习 Simulink 与深度学习技能
+- 参加 MathWorks 社区竞赛赢取奖励
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: Are you looking for a design or research project idea with real industry relevance and societal impact?
-> L30: ## Projects by technology trends :file_cabinet:
 > L31: - Artificial Intelligence
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `85e5d2103008` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6ea47eeed414` · [字段定义](../../DATASET.md)*

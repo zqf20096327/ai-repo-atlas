@@ -1,6 +1,6 @@
 # tensorflow/tflite-support
 
-⭐ 441 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tensorflow/tflite-support) · 组织维护
+⭐ 441 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tensorflow/tflite-support) · 组织维护
 
 **帮助开发者将 TFLite 模型部署到移动设备的工具库**
 

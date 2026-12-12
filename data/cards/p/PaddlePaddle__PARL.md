@@ -1,6 +1,6 @@
 # PaddlePaddle/PARL
 
-⭐ 3,455 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/PaddlePaddle/PARL) · [官网](https://parl.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 3,454 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/PaddlePaddle/PARL) · [官网](https://parl.readthedocs.io/) · 组织维护 · 中文 README
 
 **分布式强化学习训练框架：并行化与算法复用**
 

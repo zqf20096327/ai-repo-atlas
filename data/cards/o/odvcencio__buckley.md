@@ -1,6 +1,6 @@
 # odvcencio/buckley
 
-⭐ 10 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/odvcencio/buckley) · [官网](https://m31labs.dev/buckley) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/odvcencio/buckley) · [官网](https://m31labs.dev/buckley) · 个人维护
 
 **面向仓库级开发任务的工具优先 AI agent 框架**
 

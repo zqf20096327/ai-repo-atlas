@@ -1,6 +1,6 @@
 # studyloopkit/study-loop-kit
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/studyloopkit/study-loop-kit) · [官网](http://studyloopkit.org/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/studyloopkit/study-loop-kit) · [官网](http://studyloopkit.org/) · 个人维护
 
 **家长用复习工具包：外部 AI 助手按教材照片生成课程与影片**
 

@@ -1,6 +1,6 @@
 # NVIDIA-Merlin/Merlin
 
-⭐ 919 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/NVIDIA-Merlin/Merlin) · 组织维护
+⭐ 920 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/NVIDIA-Merlin/Merlin) · 组织维护
 
 **GPU 加速的端到端推荐系统开源库，覆盖 ETL/训练/部署**
 

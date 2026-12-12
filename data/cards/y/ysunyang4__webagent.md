@@ -1,6 +1,6 @@
 # ysunyang4/webagent
 
-⭐ 208 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ysunyang4/webagent) · [官网](blog.ycu.de5.net) · 个人维护 · 中文 README
+⭐ 209 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ysunyang4/webagent) · [官网](blog.ycu.de5.net) · 个人维护 · 中文 README
 
 **将网页 AI 助手接入本地 Nexus 执行层的浏览器扩展**
 

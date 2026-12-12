@@ -1,6 +1,6 @@
 # pdl-openair/OpenAIR
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/pdl-openair/OpenAIR) · [官网](https://pdl-openair.github.io/OpenAIR/) · 组织维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/pdl-openair/OpenAIR) · [官网](https://pdl-openair.github.io/OpenAIR/) · 组织维护 · 中文 README
 
 **面向科研四阶段闭环的智能体编排平台，材料发现首发场景**
 

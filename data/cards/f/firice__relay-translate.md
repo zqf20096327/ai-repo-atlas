@@ -1,6 +1,6 @@
 # firice/relay-translate
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
 **个人自用的免费翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议**
 

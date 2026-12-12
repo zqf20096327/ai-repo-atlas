@@ -1,6 +1,6 @@
 # hivementality-ai/hivemind
 
-⭐ 93 · Ruby · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/hivementality-ai/hivemind) · [官网](https://hivementality.ai) · 组织维护
+⭐ 94 · Ruby · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/hivementality-ai/hivemind) · [官网](https://hivementality.ai) · 组织维护
 
 **自托管多智能体团队平台：让 AI agent 协作、用工具、接入消息渠道**
 

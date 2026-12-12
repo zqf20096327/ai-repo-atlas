@@ -1,6 +1,6 @@
 # makecindy/cindy-official-plugins
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
 
 **Cindy 插件市场官方插件源码仓：提交合入即自动上架**
 

@@ -1,6 +1,6 @@
 # kvcache-ai/Mooncake
 
-⭐ 7,253 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
+⭐ 7,260 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
 
 **为 LLM 推理/训练提供 KVCache 分布式缓存池与传输引擎的平台**
 

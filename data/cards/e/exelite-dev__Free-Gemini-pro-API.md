@@ -1,6 +1,6 @@
 # exelite-dev/Free-Gemini-pro-API
 
-⭐ 40 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/exelite-dev/Free-Gemini-pro-API) · 个人维护
+⭐ 53 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/exelite-dev/Free-Gemini-pro-API) · 个人维护
 
 **自托管 API 代理：将 Gemini 等网页会话转为 OpenAI/Anthropic 兼容接口**
 

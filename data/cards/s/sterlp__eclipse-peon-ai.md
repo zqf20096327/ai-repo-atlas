@@ -1,6 +1,6 @@
 # sterlp/eclipse-peon-ai
 
-⭐ 33 · Java · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
+⭐ 33 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
 
 **面向 Eclipse 用户的 IDE 内 LLM 助手插件，支持本地离线推理**
 

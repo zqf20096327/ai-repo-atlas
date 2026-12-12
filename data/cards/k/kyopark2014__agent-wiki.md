@@ -1,6 +1,6 @@
 # kyopark2014/agent-wiki
 
-⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kyopark2014/agent-wiki) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kyopark2014/agent-wiki) · 个人维护
 
 **把对话语料自动编译成知识图谱的 Web Agent 应用**
 

@@ -1,6 +1,6 @@
 # shootthesound/comfyui-mesh
 
-⭐ 127 · Python · 推送 2026-05-17 · [GitHub](https://github.com/shootthesound/comfyui-mesh) · 个人维护
+⭐ 126 · Python · 推送 2026-05-17 · [GitHub](https://github.com/shootthesound/comfyui-mesh) · 个人维护
 
 **ComfyUI 双 GPU 分布式推理组件：拆分 FLUX.2/LTX 2.3 跨机运行**
 

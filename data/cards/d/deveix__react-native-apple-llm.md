@@ -1,6 +1,6 @@
 # deveix/react-native-apple-llm
 
-⭐ 346 · Swift · MIT · 推送 2026-01-17 · [GitHub](https://github.com/deveix/react-native-apple-llm) · 个人维护
+⭐ 347 · Swift · MIT · 推送 2026-01-17 · [GitHub](https://github.com/deveix/react-native-apple-llm) · 个人维护
 
 **React Native 插件：调用 Apple 端侧 Foundation Models**
 

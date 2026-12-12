@@ -1,6 +1,6 @@
 # monbooru/monbooru
 
-⭐ 178 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://monbooru.github.io/demo/) · 个人维护
+⭐ 179 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://monbooru.github.io/demo/) · 个人维护
 
 **个人媒体库的自托管 Danbooru 风格标签画廊**
 

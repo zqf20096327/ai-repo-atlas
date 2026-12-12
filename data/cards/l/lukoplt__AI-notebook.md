@@ -1,6 +1,6 @@
 # lukoplt/AI-notebook
 
-⭐ 20 · Swift · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lukoplt/AI-notebook) · [官网](https://lukoplt.github.io/AI-notebook/) · 个人维护
+⭐ 21 · Swift · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lukoplt/AI-notebook) · [官网](https://lukoplt.github.io/AI-notebook/) · 个人维护
 
 **本地优先的桌面研究笔记本：与自有文档对话并给出引用**
 

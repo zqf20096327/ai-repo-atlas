@@ -1,6 +1,6 @@
 # Neywa-Labs/mlx-vlm
 
-⭐ 5,998 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
+⭐ 6,003 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
 
 **在 Apple Silicon Mac 上本地推理与微调视觉语言模型的 Python 包**
 

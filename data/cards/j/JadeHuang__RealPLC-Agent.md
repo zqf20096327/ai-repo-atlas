@@ -1,6 +1,6 @@
 # JadeHuang/RealPLC-Agent
 
-⭐ 50 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
+⭐ 50 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
 **给 PLC 工程师用 AI 在 CODESYS/TIA 里验证生成代码**
 

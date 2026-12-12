@@ -1,6 +1,6 @@
 # jpoindexter/design-md-extractor
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/design-md-extractor) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/design-md-extractor) · 个人维护
 
 **从网站提取设计系统并生成 DESIGN.md 与设计 tokens 的工具**
 

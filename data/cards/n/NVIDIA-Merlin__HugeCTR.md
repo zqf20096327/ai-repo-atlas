@@ -1,6 +1,6 @@
 # NVIDIA-Merlin/HugeCTR
 
-⭐ 1,076 · C++ · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/NVIDIA-Merlin/HugeCTR) · 组织维护
+⭐ 1,075 · C++ · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/NVIDIA-Merlin/HugeCTR) · 组织维护
 
 **GPU 加速的推荐系统深度学习训练与推理框架**
 

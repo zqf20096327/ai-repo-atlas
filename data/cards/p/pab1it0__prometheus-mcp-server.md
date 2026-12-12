@@ -1,6 +1,6 @@
 # pab1it0/prometheus-mcp-server
 
-⭐ 528 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · 个人维护
+⭐ 529 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · 个人维护
 
 **让 AI 助手通过 MCP 协议查询和分析 Prometheus 指标的服务器**
 

@@ -1,6 +1,6 @@
 # miuuyy/Octopus-SI-OS
 
-⭐ 1,394 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/miuuyy/Octopus-SI-OS) · [官网](octopus-os.si) · 个人维护 · 中文 README
+⭐ 1,394 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/miuuyy/Octopus-SI-OS) · [官网](octopus-os.si) · 个人维护 · 中文 README
 
 **面向长时段自治 agent 工作的实验性自进化操作系统**
 

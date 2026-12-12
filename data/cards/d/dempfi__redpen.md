@@ -1,6 +1,6 @@
 # dempfi/redpen
 
-⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/dempfi/redpen) · [官网](https://huggingface.co/dempfi/redpen-slop-11m) · 个人维护
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/dempfi/redpen) · [官网](https://huggingface.co/dempfi/redpen-slop-11m) · 个人维护
 
 **SillyTavern 用户的 LLM 回复去 slop 工具：本地分类器只删不写**
 

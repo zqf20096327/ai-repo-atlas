@@ -1,6 +1,6 @@
 # IHUI-INF-AI/IHUI-AI
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/IHUI-INF-AI/IHUI-AI) · [官网](https://aizhs.top) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/IHUI-INF-AI/IHUI-AI) · [官网](https://aizhs.top) · 个人维护 · 中文 README
 
 **面向自托管需求的全栈 AI 平台：模型网关+Agent 编排+多租户后端+8 端前端**
 

@@ -1,6 +1,6 @@
 # superdoc/docx-corpus
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
 
 **73.6万+ 真实 Word 文档的分类语料库及构建流水线**
 

@@ -1,6 +1,6 @@
 # huggingface/finetrainers
 
-⭐ 1,367 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/finetrainers) · 组织维护
+⭐ 1,366 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/finetrainers) · 组织维护
 
 **扩散模型微调训练库：LoRA/全参训练视频与图像生成模型**
 

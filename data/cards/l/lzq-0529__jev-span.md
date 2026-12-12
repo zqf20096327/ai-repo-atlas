@@ -1,6 +1,6 @@
 # lzq-0529/jev-span
 
-⭐ 16 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/lzq-0529/jev-span) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/lzq-0529/jev-span) · 个人维护 · 中文 README
 
 **零样本中英文命名实体识别 CLI/库，用自然语言定义实体类型**
 

@@ -1,6 +1,6 @@
 # tonone-ai/tonone
 
-⭐ 86 · Go Template · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
+⭐ 87 · Go Template · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
 
 **面向 Claude Code 等 CLI 的 140 个专业 agent 插件包**
 

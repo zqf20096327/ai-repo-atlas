@@ -1,6 +1,6 @@
 # replit/amuse
 
-⭐ 208 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/replit/amuse) · 组织维护
+⭐ 209 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/replit/amuse) · 组织维护
 
 **自托管个人 AI 助理：联网研究、实时浏览器、提醒与小应用**
 

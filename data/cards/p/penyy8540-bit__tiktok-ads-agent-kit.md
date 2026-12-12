@@ -1,6 +1,6 @@
 # penyy8540-bit/tiktok-ads-agent-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/penyy8540-bit/tiktok-ads-agent-kit) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/penyy8540-bit/tiktok-ads-agent-kit) · 个人维护 · 中文 README
 
 **给 AI 接入 TikTok 广告数据的工具包：报表、盯盘、导出**
 

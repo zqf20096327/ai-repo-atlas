@@ -1,6 +1,6 @@
 # light-cloud-com/out-loud
 
-⭐ 103 · TypeScript · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/light-cloud-com/out-loud) · [官网](https://out-loud.io) · 组织维护
+⭐ 104 · TypeScript · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/light-cloud-com/out-loud) · [官网](https://out-loud.io) · 组织维护
 
 **100% 离线 AI 文字转语音桌面应用，读文本为自然语音**
 

@@ -1,6 +1,6 @@
 # Greebbie/LLM-Agent-Core_Concept_Code
 
-⭐ 25 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/Greebbie/LLM-Agent-Core_Concept_Code) · 个人维护 · 中文 README
+⭐ 26 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/Greebbie/LLM-Agent-Core_Concept_Code) · 个人维护 · 中文 README
 
 **中文 LLM 与 Agent 实战教程：从 Transformer 原理到可运行 Agent 系统**
 

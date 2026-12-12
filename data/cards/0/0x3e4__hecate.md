@@ -1,6 +1,6 @@
 # 0x3e4/hecate
 
-⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/0x3e4/hecate) · [官网](https://hecate.pw) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/0x3e4/hecate) · [官网](https://hecate.pw) · 个人维护
 
 **自托管漏洞管理平台：聚合 9 个 CVE 源并提供 SCA 扫描与 SBOM/VEX**
 

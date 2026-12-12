@@ -1,6 +1,6 @@
 # n0an/VivaDicta
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 145 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/n0an/VivaDicta) · [官网](https://vivadicta.com/ios) · 个人维护
 
 **iOS/watchOS 语音转写应用：全系统 AI 语音键盘与笔记 RAG 问答**
 
@@ -11,7 +11,7 @@ VivaDicta 是一款 iOS/watchOS 应用，录制语音并通过本地（WhisperKi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

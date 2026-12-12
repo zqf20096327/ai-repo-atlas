@@ -1,6 +1,6 @@
 # Sansay411/jarvis-island
 
-⭐ 5 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Sansay411/jarvis-island) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Sansay411/jarvis-island) · 个人维护
 
 **Windows 灵动岛形态的语音 AI 代理，可代为操作电脑**
 

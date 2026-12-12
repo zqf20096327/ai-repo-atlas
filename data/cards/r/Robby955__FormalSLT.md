@@ -1,6 +1,6 @@
 # Robby955/FormalSLT
 
-⭐ 34 · Lean · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
+⭐ 35 · Lean · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
 
 **面向科研的统计学习理论 Lean 4 机器校验证明库**
 

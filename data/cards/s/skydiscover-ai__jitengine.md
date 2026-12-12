@@ -1,6 +1,6 @@
 # skydiscover-ai/jitengine
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/skydiscover-ai/jitengine) · [官网](https://jitengine.ai) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/skydiscover-ai/jitengine) · [官网](https://jitengine.ai) · 组织维护
 
 **为 Apple silicon Mac 定制的本地 LLM 推理服务引擎合集**
 

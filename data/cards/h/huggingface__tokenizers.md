@@ -1,6 +1,6 @@
 # huggingface/tokenizers
 
-⭐ 11,455 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
+⭐ 11,449 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
 
 **Rust 实现的多语言分词库，支持 Python/Node/WASM 绑定**
 

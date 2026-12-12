@@ -1,6 +1,6 @@
 # dominikbraun/openlune
 
-⭐ 162 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
+⭐ 172 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
 
 **为多 AI 客户端统一声明并配置指令、Agent、技能与 MCP 服务器的工具**
 

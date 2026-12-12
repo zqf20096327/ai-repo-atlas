@@ -1,6 +1,6 @@
 # langchain-ai/langchain-academy
 
-⭐ 3,072 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/langchain-academy) · [官网](https://academy.langchain.com) · 组织维护
+⭐ 3,073 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/langchain-academy) · [官网](https://academy.langchain.com) · 组织维护
 
 **面向开发者的 LangGraph 基础概念课程配套 notebook 仓库**
 

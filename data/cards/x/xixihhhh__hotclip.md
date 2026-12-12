@@ -1,6 +1,6 @@
 # xixihhhh/hotclip
 
-⭐ 573 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
+⭐ 574 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
 **给内容创作者的本地 AI 切片工具：长视频一键切竖屏短视频**
 

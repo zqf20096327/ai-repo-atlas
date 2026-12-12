@@ -1,6 +1,6 @@
 # risense-ai/respire-magpie
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/risense-ai/respire-magpie) · 组织维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/risense-ai/respire-magpie) · 组织维护 · 中文 README
 
 **给 AI Agent 装上持续记忆的 Magpie 插件**
 

@@ -1,10 +1,10 @@
 # awizemann/scarf
 
-⭐ 942 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护
+⭐ 942 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护 · 中文 README
 
-**为 Hermes AI agent 提供原生 macOS/iOS 图形管理客户端**
+**Hermes AI agent 的原生 macOS/iOS 图形客户端**
 
-Scarf 是 Hermes 终端 agent 的原生 Swift/SwiftUI 客户端，提供多窗口、多服务器（本地与 SSH 远程）管理界面：会话查看与全文搜索、富文本流式聊天（ACP）与真实终端两种模式、记忆与技能编辑、cron 与 MCP 服务器管理、token/成本仪表盘、配置 YAML 编辑。对 Hermes 版本做能力探测，旧版主机隐藏新功能界面；Hermes 状态以只读方式打开，管理操作经 hermes CLI 写入。iOS 端 ScarfGo 提供 SSH 连接与设备端语音输入。
+为终端型 Hermes agent 提供原生 GUI（Swift 6/SwiftUI，非 Electron）：以侧边栏呈现项目、会话、仪表盘、记忆、技能、cron、MCP 服务器等管理面，聊天走 ACP 流式或内嵌终端；本地读取 ~/.hermes/，远程主机经系统 SSH 连接，Hermes 状态只读打开、管理操作经 hermes CLI 写入。按主机 Hermes 版本做能力门控（v0.6–v1.0 兼容表）。iOS 伴侣应用 ScarfGo 上架 App Store，提供手机端 SSH 连接、聊天与端上语音识别。macOS 收集可退出的匿名使用统计。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Scarf 是 Hermes 终端 agent 的原生 Swift/SwiftUI 客户端，提供多窗�
 
 ## 能力要点
 
-- 多窗口多服务器：本地 ~/.hermes/ 与任意远程主机经系统 SSH 连接
-- Rich Chat（ACP 流式）与真实终端两种聊天模式，支持会话恢复与自动重连
-- token/成本仪表盘、会话历史全文搜索、活动实时流
-- 按主机 Hermes 版本做能力探测，界面按版本特性显隐
+- 多窗口多服务器：本地 + SSH 远程，无中间服务
+- Rich Chat 走 ACP 协议，含工具调用可视化与权限审批
+- 模型面板提供本地模型发现（Ollama/LM Studio/vLLM/llama.cpp）
+- 版本自适应 UI，Hermes v0.6–v1.0 能力门控
 
 ## 适用场景
 
-- 用 GUI 管理本地或远程主机上的 Hermes agent 会话与配置
-- 在 iPhone 上通过 SSH 随时查看项目仪表盘并继续对话
-- 追踪 agent 的 token 用量与分模型成本
-- 集中管理 cron、MCP 服务器与消息平台网关
+- 在 Mac 上以 GUI 管理多台主机的 Hermes agent 会话与配置
+- 用 iPhone 通过 SSH 随时查看项目仪表盘并续聊
+- 查看 token 用量与按模型成本分解
+- 图形化管理 MCP 服务器、cron 与消息平台接入
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:AI agent 工具/客户端
 
 ## 证据(README 行号)
 
 > L5:  The native Mac &amp; iOS app for your Hermes AI agent.
 > L37: - **Full control.** Chat with rich streaming (ACP) or a real terminal, edit memory and skills, manage cron, gateway
-> L118: Scarf is a multi-window app — each window binds to one Hermes server. Your local `~/.hermes/` appears automaticall
+> L117: Scarf is a multi-window app — each window binds to one Hermes server. Your local `~/.hermes/` appears automaticall
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2a991b0c9f10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `521e2ce2838b` · [字段定义](../../DATASET.md)*

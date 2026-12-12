@@ -1,6 +1,6 @@
 # sktime/skpro
 
-⭐ 343 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
+⭐ 344 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
 
 **Python 表格概率回归与生存预测的统一框架**
 

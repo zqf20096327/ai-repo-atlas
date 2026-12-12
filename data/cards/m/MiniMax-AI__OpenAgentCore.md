@@ -1,6 +1,6 @@
 # MiniMax-AI/OpenAgentCore
 
-⭐ 366 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MiniMax-AI/OpenAgentCore) · [官网](https://openagentcore.dev/) · 组织维护 · 中文 README
+⭐ 367 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MiniMax-AI/OpenAgentCore) · [官网](https://openagentcore.dev/) · 组织维护 · 中文 README
 
 **自托管的 OpenAI Agents API 兼容运行时，运行 Codex/Claude Code 等 coding agent**
 

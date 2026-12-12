@@ -1,6 +1,6 @@
 # L-Forster/open-jet
 
-⭐ 154 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/L-Forster/open-jet) · [官网](https://www.openjet.dev/) · 个人维护
+⭐ 155 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/L-Forster/open-jet) · [官网](https://www.openjet.dev/) · 个人维护
 
 **本地模型的离线编码 agent 与推理引擎，一条命令配好 GPU 可跑的模型**
 

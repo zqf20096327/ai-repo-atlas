@@ -1,6 +1,6 @@
 # eellak/glossAPI
 
-⭐ 140 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/eellak/glossAPI) · [官网](https://glossapi.gr/) · 组织维护
+⭐ 139 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/eellak/glossAPI) · [官网](https://glossapi.gr/) · 组织维护
 
 **把学术 PDF 批量转为结构化 Markdown 与语料数据的处理管线**
 

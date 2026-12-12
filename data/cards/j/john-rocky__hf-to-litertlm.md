@@ -1,6 +1,6 @@
 # john-rocky/hf-to-litertlm
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **把 HuggingFace 开源 LLM/VLM 转成端侧 LiteRT-LM 格式的转换器**
 

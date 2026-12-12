@@ -1,6 +1,6 @@
 # Musheer360/SwiftSlate-Desktop
 
-⭐ 37 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/Musheer360/SwiftSlate-Desktop) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Musheer360/SwiftSlate-Desktop) · 个人维护
 
 **Windows 全局 AI 文本改写工具：任意应用内触发词即时替换文本**
 

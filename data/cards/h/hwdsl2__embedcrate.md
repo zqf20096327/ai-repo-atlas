@@ -1,6 +1,6 @@
 # hwdsl2/embedcrate
 
-⭐ 11 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/embedcrate) · [官网](https://embedcrate.com) · 组织维护
+⭐ 11 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/embedcrate) · [官网](https://embedcrate.com) · 组织维护
 
 **自托管文本嵌入与重排 API 服务器，供开发者本地运行**
 

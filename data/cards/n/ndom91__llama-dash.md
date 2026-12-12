@@ -1,6 +1,6 @@
 # ndom91/llama-dash
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
 
 **为本地 llama-swap/llama.cpp 栈提供仪表盘与 API 网关**
 

@@ -1,6 +1,6 @@
 # dxx/agent-template
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dxx/agent-template) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dxx/agent-template) · 个人维护 · 中文 README
 
 **基于 LangChain/LangGraph 的 AI Agent 服务工程模板**
 

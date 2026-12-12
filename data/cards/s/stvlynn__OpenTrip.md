@@ -1,6 +1,6 @@
 # stvlynn/OpenTrip
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/stvlynn/OpenTrip) · [官网](https://opentrip.im) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/stvlynn/OpenTrip) · [官网](https://opentrip.im) · 个人维护 · 中文 README
 
 **小组协作旅行规划 SaaS：地图行程、投票与费用分摊**
 

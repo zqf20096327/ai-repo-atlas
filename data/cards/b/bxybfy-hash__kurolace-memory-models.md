@@ -1,6 +1,6 @@
 # bxybfy-hash/kurolace-memory-models
 
-⭐ 18 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
+⭐ 19 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
 
 **陪伴式 AI 记忆库用的中文端侧嵌入与重排模型系列**
 

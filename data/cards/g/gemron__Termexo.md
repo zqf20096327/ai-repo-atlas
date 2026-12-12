@@ -1,6 +1,6 @@
 # gemron/Termexo
 
-⭐ 127 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 128 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
 **本地优先的 AI coding agent 管理工作台：让 AI 通过 MCP 操作其他 agent 终端**
 

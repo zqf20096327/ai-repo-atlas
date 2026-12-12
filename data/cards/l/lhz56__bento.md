@@ -1,6 +1,6 @@
 # lhz56/bento
 
-⭐ 340 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护 · 中文 README
+⭐ 345 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护 · 中文 README
 
 **Mac 应用：粘贴 GitHub 仓库，用已有 AI 套餐生成可运行教程**
 

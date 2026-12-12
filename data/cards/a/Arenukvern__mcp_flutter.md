@@ -1,6 +1,6 @@
 # Arenukvern/mcp_flutter
 
-⭐ 402 · Dart · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Arenukvern/mcp_flutter) · [官网](https://docs.page/arenukvern/mcp_flutter) · 个人维护
+⭐ 403 · Dart · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Arenukvern/mcp_flutter) · [官网](https://docs.page/arenukvern/mcp_flutter) · 个人维护
 
 **让 AI 代理检查并驱动运行中 Flutter 应用的 MCP 工具包**
 

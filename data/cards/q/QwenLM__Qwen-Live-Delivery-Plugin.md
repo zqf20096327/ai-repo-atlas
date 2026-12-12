@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Live-Delivery-Plugin
 
-⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/QwenLM/Qwen-Live-Delivery-Plugin) · 组织维护 · 中文 README
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/QwenLM/Qwen-Live-Delivery-Plugin) · 组织维护 · 中文 README
 
 **面向 Codex 等 agent 的边交付边纠偏任务插件**
 

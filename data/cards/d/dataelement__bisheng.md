@@ -1,6 +1,6 @@
 # dataelement/bisheng
 
-⭐ 12,580 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dataelement/bisheng) · [官网](http://www.bisheng.ai) · 组织维护 · 中文 README
+⭐ 12,588 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dataelement/bisheng) · [官网](http://www.bisheng.ai) · 组织维护 · 中文 README
 
 **企业级开源 Agent 平台：构建、部署与管理 AI 应用**
 

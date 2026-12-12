@@ -1,6 +1,6 @@
 # Getty/langertha
 
-⭐ 11 · Perl · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Getty/langertha) · [官网](https://metacpan.org/dist/Langertha) · 个人维护
+⭐ 11 · Perl · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Getty/langertha) · [官网](https://metacpan.org/dist/Langertha) · 个人维护
 
 **Perl 开发者的统一 LLM API 接口框架**
 

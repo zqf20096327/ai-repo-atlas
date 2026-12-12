@@ -1,6 +1,6 @@
 # mobiledevloperlab/nimotehost
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mobiledevloperlab/nimotehost) · [官网](https://nimotecode.com/docs/host) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mobiledevloperlab/nimotehost) · [官网](https://nimotecode.com/docs/host) · 个人维护 · 中文 README
 
 **自托管主机端 companion：在服务器上保持 AI 编码 agent 会话持续运行**
 

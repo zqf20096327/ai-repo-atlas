@@ -1,6 +1,6 @@
 # boldaxolotl/booley
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
 
 **面向 RTL 设计与验证的开源 Agent 开发环境**
 

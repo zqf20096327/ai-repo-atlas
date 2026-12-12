@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-MT2
 
-⭐ 1,861 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT2) · 组织维护 · 中文 README
+⭐ 1,862 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT2) · 组织维护 · 中文 README
 
 **腾讯开源的多语言翻译模型系列（1.8B/7B/30B-A3B，33 种语言）**
 

@@ -1,6 +1,6 @@
 # NVIDIA/auto-ontology
 
-⭐ 19,906 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ 19,965 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
 
 **给 agent 构建语义本体层的 Python 库，支撑可解释的数据问答**
 

@@ -1,6 +1,6 @@
 # ymh0000123/dsh-client-masquerade
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ymh0000123/dsh-client-masquerade) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ymh0000123/dsh-client-masquerade) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：让自定义 provider 伪装成 Claude Code/Codex 客户端**
 

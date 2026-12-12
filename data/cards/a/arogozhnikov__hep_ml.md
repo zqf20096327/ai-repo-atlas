@@ -1,6 +1,6 @@
 # arogozhnikov/hep_ml
 
-⭐ 199 · Jupyter Notebook · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/arogozhnikov/hep_ml) · [官网](https://arogozhnikov.github.io/hep_ml/) · 个人维护
+⭐ 196 · Jupyter Notebook · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/arogozhnikov/hep_ml) · [官网](https://arogozhnikov.github.io/hep_ml/) · 个人维护
 
 **面向高能物理的机器学习 Python 库：均匀分类器与多维重加权**
 

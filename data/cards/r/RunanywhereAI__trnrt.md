@@ -1,6 +1,6 @@
 # RunanywhereAI/trnrt
 
-⭐ 1,662 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/RunanywhereAI/trnrt) · [官网](https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels) · 组织维护
+⭐ 1,663 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/RunanywhereAI/trnrt) · [官网](https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels) · 组织维护
 
 **面向 AWS Trainium 的开源 LLM 推理引擎，提供 OpenAI 兼容 API**
 

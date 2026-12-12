@@ -1,10 +1,10 @@
 # tradytics/surpriver
 
-⭐ 1,895 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://www.tradytics.com/) · 组织维护
+⭐ 1,894 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://tradytics.com/docs/options-flow?utm_source=github&utm_medium=about&utm_campaign=surpriver) · 个人维护
 
-**用异常检测在股价大波动前筛出异动股票的工具**
+**用机器学习与异常检测筛选异动股票的工具**
 
-基于 Python 的股票异常检测工具：从 Yahoo Finance 或 Binance 下载量价数据，生成收益率与技术指标特征，用异常检测模型对每只股票计算异常分数，输出分数最低（越异常）的 top N 股票清单，支持 CLI 或 JSON 输出。用户可编辑股票清单、设置K线粒度与最小成交量，并可用 is_test/future_bars 参数在历史数据上回测预测效果。限制：只找异常行为，不预测涨跌方向。
+基于异常检测与机器学习的命令行工具：读取 Yahoo Finance 或 Binance 的价格与成交量数据，生成收益率特征与技术指标，运行检测引擎输出异常得分最高的股票列表。支持 1-60 分钟多档 K 线粒度、成交量过滤、数据字典缓存、CLI/JSON 输出，并可在历史数据上回测预测效果。不预测涨跌方向，需用户自行判断。提供 Docker 运行方式，License 为 GPL v3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对量价与技术指标特征计算异常分数并排名
-- 支持 1min–60min 多种K线粒度与成交量过滤
-- 提供历史回测模式，输出相关性等统计结果
-- 数据源可选 Yahoo Finance 与 Binance（加密货币）
+- 对价格与成交量做异常检测并给出异常得分
+- 支持 1min-60min 多档数据粒度与成交量过滤
+- is_test/future_bars 参数支持历史数据回测
+- 支持 yahoo_finance 与 binance 两种数据源
 
 ## 适用场景
 
-- 每日扫描自选股票池找出异常量价模式的标的
-- 在历史数据上回测异常分数与后续涨跌的关系
-- 将加密货币加入扫描范围
+- 筛选当前异常波动概率较高的股票清单
+- 在历史数据上检验异常股后续表现
+- 用 Binance 数据源扫描加密货币标的
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L2: Find high moving stocks before they move using anomaly detection and machine learning. Surpriver uses machine learni
-> L17: | detection_engine.py | Main module for running anomaly detection on data and finding stocks with most unusual pric
+> L16: | detection_engine.py | Main module for running anomaly detection on data and finding stocks with most unusual pric
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `1858d4173ed4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a75b526ed63f` · [字段定义](../../DATASET.md)*

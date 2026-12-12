@@ -1,6 +1,6 @@
 # capsulerun/vpod
 
-⭐ 85 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/capsulerun/vpod) · [官网](https://docs.vpod.sh/) · 组织维护
+⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/capsulerun/vpod) · [官网](https://docs.vpod.sh/) · 组织维护
 
 **面向不可信代码的轻量 Linux 沙箱：浏览器与服务器均可运行**
 

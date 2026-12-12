@@ -1,6 +1,6 @@
 # PerryLink/dsh-laya
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-laya) · [官网](https://perrylink.github.io/plugins/dsh-laya/) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-laya) · [官网](https://perrylink.github.io/plugins/dsh-laya/) · 个人维护 · 中文 README
 
 **将 Laya 决策模型接入 DeepSeek Harness 的插件，state 不出本机**
 

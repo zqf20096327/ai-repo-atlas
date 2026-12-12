@@ -1,6 +1,6 @@
 # Intrect-io/OpenSwarm
 
-⭐ 873 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Intrect-io/OpenSwarm) · 组织维护
+⭐ 872 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Intrect-io/OpenSwarm) · 组织维护
 
 **用多模型 Agent 做 PR 评审门与自主开发编排的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # dl-cv/OpenIVS
 
-⭐ 289 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dl-cv/OpenIVS) · [官网](https://dlcv.com.cn) · 个人维护 · 中文 README
+⭐ 289 · C# · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dl-cv/OpenIVS) · [官网](https://dlcv.com.cn) · 个人维护 · 中文 README
 
 **给工业自动化开发者的视觉检测软件框架**
 

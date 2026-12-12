@@ -1,6 +1,6 @@
 # badhope/moneyhelper
 
-⭐ 113 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/badhope/moneyhelper) · [官网](https://badhope.github.io/moneyhelper/) · 个人维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/badhope/moneyhelper) · [官网](https://badhope.github.io/moneyhelper/) · 个人维护 · 中文 README
 
 **自托管记账软件：一句话生成凭证、对账并结账**
 

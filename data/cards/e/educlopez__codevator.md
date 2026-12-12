@@ -1,6 +1,6 @@
 # educlopez/codevator
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/educlopez/codevator) · [官网](https://codevator.dev) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/educlopez/codevator) · [官网](https://codevator.dev) · 个人维护
 
 **为 AI 编码 agent 播放背景音乐、agent 停止时静音的 CLI 工具**
 

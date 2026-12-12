@@ -1,6 +1,6 @@
 # aventisia/avintra
 
-⭐ 8 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aventisia/avintra) · [官网](https://aventisia.com/avintra/) · 组织维护
+⭐ 9 · C# · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/aventisia/avintra) · [官网](https://aventisia.com/avintra/) · 组织维护
 
 **企业自托管平台：构建、运行并治理执行实际业务的 AI agents**
 

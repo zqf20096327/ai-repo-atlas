@@ -1,6 +1,6 @@
 # Qingyon-AI/Revornix
 
-⭐ 292 · TypeScript · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/Qingyon-AI/Revornix) · [官网](https://revornix.com) · 组织维护 · 中文 README
+⭐ 291 · TypeScript · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/Qingyon-AI/Revornix) · [官网](https://revornix.com) · 组织维护 · 中文 README
 
 **个人与团队的自托管 AI 信息工作台：收集内容并生成知识与播客**
 

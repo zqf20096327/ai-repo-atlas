@@ -1,6 +1,6 @@
 # lakehq/sail
 
-⭐ 3,548 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lakehq/sail) · [官网](https://lakesail.com) · 组织维护
+⭐ 3,552 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lakehq/sail) · [官网](https://lakesail.com) · 组织维护
 
 **Rust 编写的 Apache Spark 替代引擎，统一批、流与 AI 负载处理**
 

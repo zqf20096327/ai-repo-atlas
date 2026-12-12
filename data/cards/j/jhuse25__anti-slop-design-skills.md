@@ -1,6 +1,6 @@
 # jhuse25/anti-slop-design-skills
 
-⭐ 15 · PowerShell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jhuse25/anti-slop-design-skills) · 个人维护
+⭐ 16 · PowerShell · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jhuse25/anti-slop-design-skills) · 个人维护
 
 **供 AI 编码工具使用的反 AI 味设计技能与 agent 包**
 

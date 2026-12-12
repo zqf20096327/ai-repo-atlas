@@ -1,6 +1,6 @@
 # casinca/LLM-quest
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/casinca/LLM-quest) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/casinca/LLM-quest) · 个人维护
 
 **从零复现 LLM 架构与研究论文的教学代码库**
 

@@ -1,6 +1,6 @@
 # jackwener/twitter-cli
 
-⭐ 3,063 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/twitter-cli) · 个人维护 · 中文 README
+⭐ 3,067 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/twitter-cli) · 个人维护 · 中文 README
 
 **面向人类与 AI agent 的 Twitter/X 终端命令行工具**
 

@@ -1,6 +1,6 @@
 # microsoft/semantic-kernel
 
-⭐ 28,866 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/semantic-kernel) · [官网](https://aka.ms/semantic-kernel) · 组织维护
+⭐ 28,872 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/semantic-kernel) · [官网](https://aka.ms/semantic-kernel) · 组织维护
 
 **面向开发者的 LLM Agent 编排 SDK（Python/.NET/Java）**
 

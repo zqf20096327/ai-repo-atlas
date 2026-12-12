@@ -1,10 +1,10 @@
 # shootthesound/Fizgig
 
-⭐ 869 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
+⭐ 873 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
 
-**为消费级 GPU 提供 LoRA 训练、修复与微调的工作台，覆盖图像/视频/音乐模型**
+**为 Onlooker 构建可组合 ETL 管道的声明式编排框架**
 
-面向消费级 GPU（低至 8 GB 显存）的 LoRA 与基座模型训练工作台：对 Klein 9B、Krea 2、MiniMax H3、Qwen Image 2.1、Anima、Z-Image Turbo、SDXL、ACE-Step 1.5 XL 等模型进行 LoRA/LoKR 训练、全量微调、损坏 LoRA 修复与 epoch 目测挑选。配套 Studio 渲染工作台、数据集标注与图片准备工具，训练照片、视频、声音与语音。无 GPU 可经 RunPod 一键租用部署；提供 Windows/Linux 安装器与视频教程。
+README 未提供，无法核验其功能、目标用户、机制与安装方式，仅有仓库元信息（名称 Onlooker、Python 语言、单次提交）。按框架定位推断需以 YAML 声明管道结构，以 func 实现节点逻辑，返回的 DAGContext 承载运行期数据。以上均为不可验证的推断，实际能力与限制以仓库正文为准。
 
 ## 筛选速览
 
@@ -20,26 +20,15 @@
 
 ## 能力要点
 
-- 对多个图像、视频、音乐模型训练 LoRA 与 LoKR，支持掩码训练与 CAME/Prodigy 等优化器预设
-- 低至 8 GB 显存自动适配，含 int8 加载与 block swap 降显存机制
-- 提供 LoRA 修复（无需重训）、LoRA Isolation、风格预设与 Frankenstein 块混合实验
-- Studio 渲染工作台可切换 LoRA、队列渲染并按 AdaFace ViT 评分相似度
+- 无 README 内容，能力清单不可核验
 
 ## 适用场景
 
-- 在自家显卡上用照片集训练人物/风格 LoRA
-- 修复训练效果不佳的已有 LoRA 而不重新训练
-- 租用 RunPod GPU 免安装跑训练任务
-- 为视频与音乐模型微调并预览样本
+- 需要阅读仓库源码或 README 后再确认适用场景
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
-
-## 证据(README 行号)
-
-> L3:  Fine-tune base models on consumer GPUs — down to 8 GB. Fix broken LoRAs without retraining. Find the best epoch by 
-> L4:  A train · fine-tune · repair · explore workbench built end-to-end for Flux 2 Klein 9B , Flux 3 Image Klein , Fibo 2
+ · 领域:无法确定
 
 ## 星数曲线
 
@@ -55,4 +44,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `f250227d151e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `5253a7454fc6` · [字段定义](../../DATASET.md)*

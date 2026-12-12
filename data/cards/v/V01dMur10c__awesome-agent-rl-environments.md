@@ -1,6 +1,6 @@
 # V01dMur10c/awesome-agent-rl-environments
 
-⭐ 12 · CC0-1.0 · 推送 2026-11-17 · [GitHub](https://github.com/V01dMur10c/awesome-agent-rl-environments) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/V01dMur10c/awesome-agent-rl-environments) · 个人维护
 
 **LLM/VLM 智能体训练与评估环境策展清单（周更）**
 

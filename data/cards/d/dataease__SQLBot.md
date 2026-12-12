@@ -1,6 +1,6 @@
 # dataease/SQLBot
 
-⭐ 7,332 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dataease/SQLBot) · [官网](https://sqlbot.org/) · 组织维护 · 中文 README
+⭐ 7,329 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dataease/SQLBot) · [官网](https://sqlbot.org/) · 组织维护 · 中文 README
 
 **基于大模型与 RAG 的对话式数据分析（ChatBI）问数系统**
 

@@ -1,6 +1,6 @@
 # DanielDeshmukh/awesome-nvidia-nim
 
-⭐ 12 · CC0-1.0 · 推送 2026-07-22 · [GitHub](https://github.com/DanielDeshmukh/awesome-nvidia-nim) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-07-22 · [GitHub](https://github.com/DanielDeshmukh/awesome-nvidia-nim) · 个人维护
 
 **为用 NVIDIA NIM 构建推理应用的开发者聚合资源清单**
 

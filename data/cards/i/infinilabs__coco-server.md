@@ -1,6 +1,6 @@
 # infinilabs/coco-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 151 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/infinilabs/coco-server) · [官网](https://coco.rs/) · 组织维护
 
 **企业统一搜索与协作平台 Coco AI 的服务端组件**
 
@@ -11,7 +11,7 @@ Coco AI 项目（coco.rs）的服务端核心组件，定位为连接与协作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

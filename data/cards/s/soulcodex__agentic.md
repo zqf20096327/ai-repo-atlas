@@ -1,6 +1,6 @@
 # soulcodex/agentic
 
-⭐ 10 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/soulcodex/agentic) · [官网](http://agentic.soulcodex.link/) · 组织维护
+⭐ 10 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/soulcodex/agentic) · [官网](http://agentic.soulcodex.link/) · 组织维护
 
 **统一管理多 AI 编码工具配置的 CLI 与配置库**
 

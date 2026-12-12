@@ -1,6 +1,6 @@
 # usmannazir95/DeBG
 
-⭐ 15 · JavaScript · MIT · 推送 2026-05-24 · [GitHub](https://github.com/usmannazir95/DeBG) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-05-24 · [GitHub](https://github.com/usmannazir95/DeBG) · 个人维护
 
 **Windows 离线批量抠图桌面应用，本地运行 AI 模型产出透明 PNG**
 

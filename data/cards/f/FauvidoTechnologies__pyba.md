@@ -1,6 +1,6 @@
 # FauvidoTechnologies/pyba
 
-⭐ 31 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/FauvidoTechnologies/pyba) · [官网](https://pyba.readthedocs.io/) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/FauvidoTechnologies/pyba) · [官网](https://pyba.readthedocs.io/) · 组织维护
 
 **用自然语言驱动浏览器自动化的 OSINT 工具，可导出 Playwright 脚本**
 

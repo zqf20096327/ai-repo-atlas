@@ -1,6 +1,6 @@
 # n2ns/n2n-nexus
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
 
 **本地优先的 MCP 协调中枢：让多个 AI 助手共享项目状态**
 

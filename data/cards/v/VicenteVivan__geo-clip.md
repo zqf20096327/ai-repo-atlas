@@ -1,6 +1,6 @@
 # VicenteVivan/geo-clip
 
-⭐ 426 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/VicenteVivan/geo-clip) · [官网](https://arxiv.org/abs/2309.16020) · 组织维护
+⭐ 425 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/VicenteVivan/geo-clip) · [官网](https://arxiv.org/abs/2309.16020) · 组织维护
 
 **图像地理定位研究者：从图片预测全球 GPS 位置**
 

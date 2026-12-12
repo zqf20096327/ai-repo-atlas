@@ -1,6 +1,6 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,424 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,428 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
 **Rust 开发者构建模块化 LLM 应用与终端 coding agent 的框架**
 

@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **Apple Silicon Mac 上的本地大模型运行器：内存不够时从 SSD 流式读取**
 

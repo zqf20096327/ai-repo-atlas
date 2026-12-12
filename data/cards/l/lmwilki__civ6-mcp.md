@@ -1,6 +1,6 @@
 # lmwilki/civ6-mcp
 
-⭐ 261 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
 
 **让 LLM agent 通过 MCP 玩《文明 VI》的服务器**
 

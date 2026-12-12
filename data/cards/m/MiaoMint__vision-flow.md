@@ -1,6 +1,6 @@
 # MiaoMint/vision-flow
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-01-24 · [GitHub](https://github.com/MiaoMint/vision-flow) · [官网](https://vision-flow.art) · 个人维护 · 中文 README
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-01-24 · [GitHub](https://github.com/MiaoMint/vision-flow) · [官网](https://vision-flow.art) · 个人维护 · 中文 README
 
 **节点式 AI 内容生成工作流编辑器：桌面端编排文本/图像/视频/音频生成**
 

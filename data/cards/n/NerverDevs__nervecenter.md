@@ -1,45 +1,46 @@
 # NerverDevs/nervecenter
 
-⭐ 979 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
+⭐ 997 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
 
-**面向 CLI 用户的多厂商模型代理服务器与账号接入管理**
+**中转站站长与用户的 new-api/sub2api 多站点账号与 Key 监控台**
 
-CLIProxyAPI 是一个代理服务器，为本地与多账号场景提供 OpenAI/Gemini/Claude/Grok 兼容的 API 接口，供任意兼容客户端或 SDK 访问 Kimi、OpenAI、Anthropic、Gemini、xAI、Meta、Devin 等厂商模型。支持 OAuth 登录接入 Codex/Claude Code/Grok Build，多账号轮询负载均衡，流式/非流式/WebSocket 响应，函数调用与多模态输入；内置用量统计自 v6.10.0 起移除，改由第三方面板承担。提供 Go SDK 供嵌入，另有 EasyCLIProxyAPI 桌面客户端提供图形化配置。
+闭源托管服务（仓库仅展示文档与部分前端代码），将用户在各 new-api / sub2api 中转面板上的账号汇入统一控制台：定时同步余额、API Key、调用记录与分组倍率，提供比价榜与告警推送。另提供模型验真（50+ 检测项）、Claude 签名溯源、0 注入检测、Claude KYC 提取/生成 API 及 Telegram 群管机器人。通过 F12 复制登录、浏览器扩展或云浏览器接入面板。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 OpenAI/Gemini/Claude/Grok 兼容 API 端点
-- OAuth 登录接入 Codex、Claude Code、Grok Build
-- 多账号轮询负载均衡与 CLI 认证流程
-- 可复用 Go SDK 供嵌入代理功能
+- 多站点余额、Key、用量与倍率集中监控，每 10/30 分钟比对倍率与模型列表变化
+- 模型验真套件：50+ 检测项、签名溯源与 0 注入探针检测
+- Telegram 机器人覆盖随身控制台、群播报与 AI 群管
+- 信封加密（AES-256-GCM）与全程审计的凭据管理机制
 
 ## 适用场景
 
-- 用已有订阅账号给本地 AI 编码工具提供模型接口
-- 在多个厂商账号间做轮询与配额分摊
-- 通过 SDK 把代理能力嵌入自己的应用
+- 集中查看多个中转站的余额与 Key，设置余额预警
+- 核验中转渠道是否为官方原生模型、有无签名复用或提示词注入
+- 对比同一模型在各中转站的价格与稳定性
+- 管理 Telegram 用户群并自动推送倍率/模型变更
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/账号与渠道管理
 
 ## 证据(README 行号)
 
-> L7: CLIProxyAPI is a proxy server that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces for CLI.
-> L39: - OpenAI/Gemini/Claude/Grok compatible API endpoints for CLI models
-> L46: - Multiple accounts with round-robin load balancing (Gemini, OpenAI, Claude, Grok)
+> L3:  new-api / sub2api 中转站账号管理中心与模型验真平台：多站点余额、API Key、用量、倍率监控、模型验真、签名溯源与群管机器人，汇入同一个控制台。
+> L9:  Closed source, showcase only
+> L23: > 本仓库只包含产品介绍、更新时序、几张网站截图和一小部分网页前端代码，用于展示，不是完整源码，也无法单独构建运行。NerveCenter 服务本身不开源。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `61fd5edd8897` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a033680c86b8` · [字段定义](../../DATASET.md)*

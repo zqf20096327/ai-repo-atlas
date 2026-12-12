@@ -1,6 +1,6 @@
 # huifer/local-router
 
-⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/huifer/local-router) · [官网](https://github.com/huifer/local-router#readme) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/huifer/local-router) · [官网](https://github.com/huifer/local-router#readme) · 个人维护 · 中文 README
 
 **本地 AI 网关：为编码 agent 统一接入多个模型提供方**
 

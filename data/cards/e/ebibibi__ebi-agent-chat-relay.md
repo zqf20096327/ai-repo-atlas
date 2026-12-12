@@ -1,6 +1,6 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 68 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
 
 **统一驾驶舱：在一个界面并行运行并监督多个 coding agent**
 

@@ -1,6 +1,6 @@
 # awslabs/dgl-ke
 
-⭐ 1,337 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/awslabs/dgl-ke) · [官网](https://dglke.dgl.ai/doc/) · 组织维护
+⭐ 1,336 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/awslabs/dgl-ke) · [官网](https://dglke.dgl.ai/doc/) · 组织维护
 
 **大规模知识图谱嵌入训练工具包，供图学习开发者使用**
 

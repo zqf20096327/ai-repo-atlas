@@ -1,6 +1,6 @@
 # aimclub/FEDOT
 
-⭐ 715 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/aimclub/FEDOT) · [官网](https://fedot.readthedocs.io) · 组织维护 · 中文 README
+⭐ 716 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/aimclub/FEDOT) · [官网](https://fedot.readthedocs.io) · 组织维护 · 中文 README
 
 **面向 AutoML 的自动机器学习流水线生成框架**
 

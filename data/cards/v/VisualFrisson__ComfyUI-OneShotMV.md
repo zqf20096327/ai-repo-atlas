@@ -1,6 +1,6 @@
 # VisualFrisson/ComfyUI-OneShotMV
 
-⭐ 35 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisualFrisson/ComfyUI-OneShotMV) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisualFrisson/ComfyUI-OneShotMV) · 个人维护
 
 **给音乐人和创作者：一首歌加一句话生成本地口型音乐视频**
 

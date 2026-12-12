@@ -1,6 +1,6 @@
 # SoftCreatR/php-perplexity-ai-sdk
 
-⭐ 15 · PHP · ISC · 推送 2026-11-19 · [GitHub](https://github.com/SoftCreatR/php-perplexity-ai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-perplexity-ai-sdk) · 个人维护
+⭐ 14 · PHP · ISC · 推送 2026-11-19 · [GitHub](https://github.com/SoftCreatR/php-perplexity-ai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-perplexity-ai-sdk) · 个人维护
 
 **接入 Perplexity API 的 PHP SDK，覆盖 Agent/搜索/嵌入等端点**
 

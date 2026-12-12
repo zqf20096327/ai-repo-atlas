@@ -1,6 +1,6 @@
 # Fast-Editor/Lynkr
 
-⭐ 645 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Fast-Editor/Lynkr) · [官网](http://lynkrhq.com/) · 个人维护
+⭐ 645 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Fast-Editor/Lynkr) · [官网](http://lynkrhq.com/) · 个人维护
 
 **面向 AI 编程工具的 LLM 网关：分层路由压缩 token**
 

@@ -1,6 +1,6 @@
 # edwardjones7/keepos
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
 
 **在 Obsidian 库内常驻运行的个人 Telegram AI agent**
 

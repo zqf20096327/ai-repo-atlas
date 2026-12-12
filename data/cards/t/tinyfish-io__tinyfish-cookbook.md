@@ -1,10 +1,10 @@
 # tinyfish-io/tinyfish-cookbook
 
-⭐ 2,359 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
+⭐ 2,359 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
 
-**为开发者提供的 TinyFish web agent 示例与配方合集**
+**基于 TinyFish Web Agent 的示例应用与配方集**
 
-TinyFish 官方维护的示例仓库，收录基于其 web agent 四个端点（Search/Fetch/Agent/Browser）构建的配方项目、n8n 工作流与 hackathon 获奖作品，按购物、旅行、研究、金融等领域分类。使用方式覆盖 REST API、MCP Server 接入 Claude Code/Cursor 等客户端、CLI、Agent Skill 一行安装及 Python/TypeScript SDK。Search 与 Fetch 端点免费，Agent 与 Browser 按量计费；社区贡献内容以 AS-IS 方式提供，官方不承担维护义务。
+围绕 TinyFish（面向 AI agent 的网页层：Search/Fetch/Agent/Browser 四个端点）构建的示例与配方集合，按购物比价、旅行、研究情报、教育、开发者工具、金融、生活健康等类别组织，每个文件夹为独立项目；部分项目提供在线 demo。同时给出 REST API、MCP Server、CLI、Raycast 脚本、Agent Skill 与 Python/TypeScript SDK 的接入方式。Search 与 Fetch 端点免费，Agent 与 Browser 按量计费；仓库内容由社区贡献，按 AS-IS 提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TinyFish 官方维护的示例仓库，收录基于其 web agent 四个端点（
 
 ## 能力要点
 
-- 四个分层端点：Search、Fetch（免费）、Agent、Browser（按量计费）
-- MCP Server URL 可接入 Claude Code、Cursor、Codex、ChatGPT desktop 等客户端
-- 提供 CLI、Raycast 脚本、Agent Skill 与 Python/TypeScript 双 SDK
-- 按应用领域分类的配方项目合集，新配方每周更新
+- 四个分层端点：Search/Fetch（免费）、Agent/Browser（按量计费）
+- MCP Server 可接入 Claude Code、Cursor、Codex、ChatGPT desktop 等 MCP 客户端
+- 提供 Python/TypeScript SDK、CLI 与 npx 一行安装的 Agent Skill
+- 数十个分类示例项目，部分附在线 demo
 
 ## 适用场景
 
-- 为 agent 添加实时网页搜索与页面读取能力
-- 将无 API 的网站转化为可编程数据源
-- 参考配方项目学习构建多步骤浏览器自动化流程
-- 通过 n8n 工作流实现竞品跟踪、内容聚合等定时任务
+- 学习如何用 TinyFish 让 agent 读取无 API 的网站
+- 参考示例构建比价、信息聚合、供应链追踪类应用
+- 把 TinyFish 接入自己的编码 agent 或 n8n 工作流
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `教程课程` · 领域:效率与自动化
+`教程课程` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L22: Welcome to the **TinyFish Cookbook!** A growing collection of recipes, demos, and automations built on TinyFish — t
 > L116: Each folder is a standalone project. Categorized below by what they do, not what's under the hood.
+> L30: |Endpoint|What it does|Best for|Speed|Pricing|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3ae86c72a21c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `68d0f832ea76` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AbsoluteMode/session-recall
 
-⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AbsoluteMode/session-recall) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AbsoluteMode/session-recall) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex/Cursor 的共享语义记忆 MCP 工具**
 

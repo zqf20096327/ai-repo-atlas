@@ -1,6 +1,6 @@
 # jayli/vim-easycomplete
 
-⭐ 434 · Vim Script · MIT · 推送 2025-12-16 · [GitHub](https://github.com/jayli/vim-easycomplete) · [官网](https://github.com/jayli/vim-easycomplete/wiki) · 个人维护 · 中文 README
+⭐ 434 · Vim Script · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jayli/vim-easycomplete) · [官网](https://github.com/jayli/vim-easycomplete/wiki) · 个人维护 · 中文 README
 
 **Vim/Neovim 开箱即用代码补全插件，含 LSP 与 Tabnine AI 补全**
 

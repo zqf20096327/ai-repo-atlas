@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/opencode-agent-evaluator
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-agent-evaluator) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-agent-evaluator) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-agent-evaluator) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-agent-evaluator) · 组织维护
 
 **在 OpenCode 上评测 AI 编程 agent 并追踪 token 去向的 CLI**
 

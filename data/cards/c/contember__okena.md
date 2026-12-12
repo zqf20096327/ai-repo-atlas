@@ -1,6 +1,6 @@
 # contember/okena
 
-⭐ 109 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
+⭐ 109 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
 **用 Rust/GPUI 构建的终端复用器：多项目工作区与工作区恢复**
 

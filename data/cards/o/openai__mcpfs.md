@@ -1,6 +1,6 @@
 # openai/mcpfs
 
-⭐ 3,725 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openai/mcpfs) · 组织维护
+⭐ 3,831 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openai/mcpfs) · 组织维护
 
 **把 MCP 服务器挂载为只读文件系统的开发者工具**
 

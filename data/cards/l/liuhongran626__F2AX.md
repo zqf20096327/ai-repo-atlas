@@ -1,6 +1,6 @@
 # liuhongran626/F2AX
 
-⭐ 19 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liuhongran626/F2AX) · [官网](https://liuhongran626.github.io/F2AX/?lang=zh) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liuhongran626/F2AX) · [官网](https://liuhongran626.github.io/F2AX/?lang=zh) · 个人维护 · 中文 README
 
 **把 Figma 设计稿转成 Android XML 布局的命令行 Skill**
 

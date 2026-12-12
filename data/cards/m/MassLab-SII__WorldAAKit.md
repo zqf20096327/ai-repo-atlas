@@ -1,6 +1,6 @@
 # MassLab-SII/WorldAAKit
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MassLab-SII/WorldAAKit) · [官网](https://worldaa.sii.sh.cn/) · 组织维护
+⭐ 141 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MassLab-SII/WorldAAKit) · [官网](https://worldaa.sii.sh.cn/) · 组织维护
 
 **面向研究者的世界模型统一评测工具包（四类任务/八维能力）**
 

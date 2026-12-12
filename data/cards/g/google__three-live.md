@@ -1,6 +1,6 @@
 # google/three-live
 
-⭐ 581 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
+⭐ 588 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
 **把 AI 生成的 Three.js 编译为原生 3D/XR 应用的运行时**
 

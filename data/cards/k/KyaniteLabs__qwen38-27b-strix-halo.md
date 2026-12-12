@@ -1,6 +1,6 @@
 # KyaniteLabs/qwen38-27b-strix-halo
 
-⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 组织维护
 
 **在 AMD Strix Halo 上运行 Qwen3.8-27B 的实测调优配置仓库**
 

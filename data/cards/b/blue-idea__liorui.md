@@ -1,6 +1,6 @@
 # blue-idea/liorui
 
-⭐ 118 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 个人维护
+⭐ 113 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 个人维护
 
 **面向开发者的本地优先桌面 AI UI 原型生成器**
 

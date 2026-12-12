@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 122,536 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护 · 中文 README
+⭐ 122,626 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为 coding agent 提供跨会话持久记忆的插件工具**
+**给编码 Agent 跨会话保存记忆的持久化上下文工具**
 
-Claude-Mem 在用户的 coding agent 旁运行一个观察 agent，记录会话中的操作并用 AI 压缩为记忆，下一次会话以紧凑索引形式注入相关上下文，按需展开细节。支持 Claude Code、Codex、Cursor、OpenCode 等 13 个 agent，部分 agent（Copilot CLI、Goose、Roo Code 等）仅支持记忆搜索。通过 npx 安装器或 Claude Code 插件市场部署，记忆默认存于本地 ~/.claude-mem，云同步为可选项；Claude Code 内提供 My Work 工作台页面查看请求、规则与回顾。
+Claude-Mem 在编码 Agent 运行时旁边另起一个记录代理，捕获会话中的操作观察，用模型压缩后存入本地 ~/.claude-mem，下个会话以分层索引注入相关上下文，按需展开细节。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ Agent，部分客户端仅可搜索记忆不被记录。提供 My Work 网页查看请求与规则、mem-search 三步检索、隐私块过滤、团队共享（TeamBrain）与可选云同步。经 npx 或 Claude Code 插件市场安装；npm -g 仅装 SDK 库。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@ Claude-Mem 在用户的 coding agent 旁运行一个观察 agent，记录会话�
 
 ## 能力要点
 
-- 旁路观察 agent 自动记录并压缩会话内容，新会话自动注入上下文索引
-- 一个安装器（npx claude-mem install）覆盖 13 个受支持的 agent，可用 --ide 单独安装
-- 记忆默认存本地 ~/.claude-mem，云同步 opt-in，<private> 块在存储前移除
-- 内置 mem-search 技能按索引/时间线/详情三步检索项目历史
+- 会话观察自动捕获与压缩，新会话注入分层记忆索引
+- mem-search 按索引→时间线→详情三步检索历史
+- 支持多个记忆提供方：本地 observer、OpenRouter/Gemini key 或 Anthropic 计划
+- My Work 本地网页：请求跟踪、规则建议、审查卡片
 
 ## 适用场景
 
-- 让 Claude Code 的新会话延续上次会话的修复记录与决策
-- 在多个 agent 之间共享同一份项目记忆
-- 通过 My Work 页面追踪各 agent 的待办与产出
+- 让 Claude Code 新会话自动接续上次工作的上下文
+- 跨多个 Agent 工具查询项目历史与过往决策
+- 团队通过 TeamBrain 共享工作清单
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L50:  Your coding agent forgets everything between sessions. Claude-Mem remembers for it.
 > L108:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
-> L215: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
+> L118: The installer finds the agents on your machine and asks which ones to set up. Then just start working: observation
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d29bac6bf5c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1b3a59780a38` · [字段定义](../../DATASET.md)*

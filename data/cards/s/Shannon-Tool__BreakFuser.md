@@ -1,6 +1,6 @@
 # Shannon-Tool/BreakFuser
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
 
 **运行时模型融合网关：将任意模型与无审查模型融合为单一 OpenAI 兼容端点**
 

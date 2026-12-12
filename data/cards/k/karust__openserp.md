@@ -1,6 +1,6 @@
 # karust/openserp
 
-⭐ 1,658 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/karust/openserp) · [官网](https://openserp.org) · 个人维护
+⭐ 1,660 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/karust/openserp) · [官网](https://openserp.org) · 个人维护
 
 **自托管网页搜索 API/CLI：为 AI agent 与 SEO 返回结构化搜索结果**
 

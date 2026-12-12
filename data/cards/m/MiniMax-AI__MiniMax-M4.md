@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M4
 
-⭐ 1,289 · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · 组织维护 · 中文 README
+⭐ 1,299 · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · 组织维护 · 中文 README
 
 **MiniMax 开放权重多模态 MoE 大模型（权重即将发布）**
 

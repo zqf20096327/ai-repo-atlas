@@ -1,6 +1,6 @@
 # Anil-matcha/seedance2-comfyui
 
-⭐ 50 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Anil-matcha/seedance2-comfyui) · [官网](https://muapi.ai/playground/seedance-2.0-mini-image-to-video) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Anil-matcha/seedance2-comfyui) · [官网](https://muapi.ai/playground/seedance-2.0-mini-image-to-video) · 个人维护
 
 **在 ComfyUI 中调用 Seedance 2.0/2 Mini 生成视频的节点包**
 

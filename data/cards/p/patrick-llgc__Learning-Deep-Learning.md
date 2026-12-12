@@ -1,6 +1,6 @@
 # patrick-llgc/Learning-Deep-Learning
 
-⭐ 1,282 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/patrick-llgc/Learning-Deep-Learning) · 个人维护 · 中文 README
+⭐ 1,281 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/patrick-llgc/Learning-Deep-Learning) · 个人维护 · 中文 README
 
 **深度学习与自动驾驶方向的论文阅读笔记清单**
 

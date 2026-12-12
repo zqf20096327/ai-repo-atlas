@@ -1,6 +1,6 @@
 # alibaizhanov/mengram
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/alibaizhanov/mengram) · [官网](https://mengram.io) · 个人维护
 
 **为 AI agent 提供语义/情景/程序三类持久记忆的服务**
 
@@ -11,7 +11,7 @@ Mengram 是面向 AI agent 的记忆层：存储语义记忆（事实/偏好）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # bxmaximum/bitrix-framework-skills
 
-⭐ 89 · PHP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum)
+⭐ 88 · PHP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum)
 
 **让 AI 编码代理按 1С-Битрикс D7 规范写代码的 51 个技能包**
 

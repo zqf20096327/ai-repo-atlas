@@ -1,6 +1,6 @@
 # mblode/agent-skills
 
-⭐ 245 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
+⭐ 245 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
 
 **给编码 agent 用的按需技能集，覆盖设计、写作与交付审查**
 

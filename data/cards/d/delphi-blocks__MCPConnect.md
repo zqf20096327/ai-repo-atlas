@@ -1,6 +1,6 @@
 # delphi-blocks/MCPConnect
 
-⭐ 49 · Pascal · MIT · 推送 2026-12-06 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
+⭐ 50 · Pascal · MIT · 推送 2026-12-06 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
 
 **给 Delphi 开发者提供构建 MCP 服务器 的属性驱动框架**
 

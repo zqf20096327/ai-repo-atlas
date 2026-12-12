@@ -1,6 +1,6 @@
 # MacPaw/portable-memory
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MacPaw/portable-memory) · [官网](https://research.macpaw.com/publications/portable-memory) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MacPaw/portable-memory) · [官网](https://research.macpaw.com/publications/portable-memory) · 组织维护
 
 **跨厂商可携带的开放 AI 记忆格式与协议（含 Python SDK）**
 

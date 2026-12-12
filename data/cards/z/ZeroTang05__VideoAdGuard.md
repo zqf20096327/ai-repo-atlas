@@ -1,6 +1,6 @@
 # ZeroTang05/VideoAdGuard
 
-⭐ 854 · TypeScript · GPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ZeroTang05/VideoAdGuard) · [官网](https://vag.xiaobaozi.cn) · 个人维护 · 中文 README
+⭐ 855 · TypeScript · GPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ZeroTang05/VideoAdGuard) · [官网](https://vag.xiaobaozi.cn) · 个人维护 · 中文 README
 
 **B 站用户的 AI 文案与 AI 评论识别浏览器扩展**
 

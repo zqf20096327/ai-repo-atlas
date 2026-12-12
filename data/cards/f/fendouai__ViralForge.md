@@ -1,6 +1,6 @@
 # fendouai/ViralForge
 
-⭐ 581 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fendouai/ViralForge) · [官网](https://wearai.net/ai-video-generator) · 组织维护 · 中文 README
+⭐ 582 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fendouai/ViralForge) · [官网](https://wearai.net/ai-video-generator) · 组织维护 · 中文 README
 
 **面向增长/电商团队的爆款短视频拆解与复刻工作室**
 

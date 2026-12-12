@@ -1,6 +1,6 @@
 # kawayiYokami/P-ai
 
-⭐ 112 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kawayiYokami/P-ai) · [官网](https://github.com/kawayiYokami/P-ai) · 个人维护 · 中文 README
+⭐ 113 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/kawayiYokami/P-ai) · [官网](https://github.com/kawayiYokami/P-ai) · 个人维护 · 中文 README
 
 **开箱即用的自我成长型桌面 AI 助理，面向长期任务与记忆**
 

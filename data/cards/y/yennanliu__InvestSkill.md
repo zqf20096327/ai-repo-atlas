@@ -1,6 +1,6 @@
 # yennanliu/InvestSkill
 
-⭐ 299 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yennanliu/InvestSkill) · [官网](http://yennj12.js.org/InvestSkill/) · 个人维护 · 中文 README
+⭐ 300 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yennanliu/InvestSkill) · [官网](http://yennj12.js.org/InvestSkill/) · 个人维护 · 中文 README
 
 **为 LLM 助手提供 34 个美股投资分析框架提示词集**
 

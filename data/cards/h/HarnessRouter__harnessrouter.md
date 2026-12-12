@@ -1,10 +1,10 @@
 # HarnessRouter/harnessrouter
 
-⭐ 4,668 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
+⭐ 4,673 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
-**为开发者把多类 agent harness 统一成一个自托管 API 的基础设施层**
+**让开发者在自托管环境通过统一 API 运行多个 agent harness**
 
-自托管的 agent harness 统一接口：将 Codex、Claude Code、Hermes 等 34 种 harness 封装为可插拔后端，实现 Unified Harness Protocol（UHP），并提供 OpenAI Responses 兼容 API。支持持久会话、流式进度、文件传输、任务取消、幂等重试与结构化错误。通过 Docker 单命令部署，需自带模型 provider API key（无内置模型），支持 W3C Trace Context 链路关联与密钥引用/脱敏机制。面向要把 agent 能力嵌入产品后端的开发者。
+提供 agent harness 的统一接口层：将 Codex、Claude Code、Hermes 等已有 harness 封装为可插拔后端，实现 Unified Harness Protocol（UHP）与 OpenAI Responses 兼容 API，覆盖持久会话、流式进度、文件、取消与结构化失败处理。面向要在自身产品中运行 agent 任务的开发者，通过 Docker 自托管，自带 provider API key 配置、控制台与幂等重试、W3C Trace Context 链路追踪等机制。不捆绑模型或试用 key，需自备约 4GB 磁盘与 provider key。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 34 种 agent harness（Codex、Claude Code、Hermes 等）经统一协议接入一个 API
-- OpenAI Responses 兼容接口，metadata.harness_id 切换 harness
-- 持久会话、流式 SSE、文件上传/产出、任务取消与幂等重试（Idempotency-Key）
-- W3C Trace Context 透传与 vault 密钥引用及其在输出/追踪中的脱敏
+- 实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API
+- 支持 34 种 harness 基座作为可插拔后端，通过 metadata.harness_id 切换
+- 幂等键重试机制：同 key 请求不重复执行任务
+- W3C Trace Context 链路关联与敏感值引用/脱敏（env map、vault:）
 
 ## 适用场景
 
-- 在产品后端通过一个 API 调用多种 coding agent 执行任务
-- 同一任务在不同 harness×模型配置间切换以控制成本与延迟
-- 构建幻灯片、表格处理、仪表盘、视频等 agent 驱动功能（Starter Kits）
-- 在自有基础设施上自托管运行 agent 任务并接入自有模型 key
+- 在自己的产品后端接入 agent 任务，统一管理多个 harness
+- 在自托管基础设施上用自带 provider key 运行 agent
+- 用 Slides/Sheets/Dashboards 等 Starter Kit 构建知识工作自动化功能
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **Build agent products without handling harness engineering.** HarnessRouter is the infrastructure layer that turns
 > L26: HarnessRouter implements the Unified Harness Protocol (UHP) and provides an OpenAI Responses-compatible API, handli
-> L34: **34 harness bases today:** Codex, Claude Code, Hermes, Pi, DeepSeek Harness, OpenCode, Kilo Code, Qwen Code, Gemin
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `01d2d5bfe123` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b930a27cd3a7` · [字段定义](../../DATASET.md)*

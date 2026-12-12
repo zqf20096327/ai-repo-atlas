@@ -1,6 +1,6 @@
 # romkravets/autoTestScreen
 
-⭐ 14 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/romkravets/autoTestScreen) · 个人维护
+⭐ 14 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/romkravets/autoTestScreen) · 个人维护
 
 **面向 vseosvita.ua 教师的 AI 试题生成与自动填站工具**
 

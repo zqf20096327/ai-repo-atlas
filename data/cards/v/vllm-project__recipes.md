@@ -1,6 +1,6 @@
 # vllm-project/recipes
 
-⭐ 1,119 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/recipes) · [官网](https://recipes.vllm.ai) · 组织维护
+⭐ 1,119 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vllm-project/recipes) · [官网](https://recipes.vllm.ai) · 组织维护
 
 **为开发者提供在各硬件上运行 vLLM 模型的社区配方集**
 

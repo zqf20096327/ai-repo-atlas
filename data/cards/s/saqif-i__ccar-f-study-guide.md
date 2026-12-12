@@ -1,6 +1,6 @@
 # saqif-i/ccar-f-study-guide
 
-⭐ 13 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
+⭐ 14 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
 
 **Claude 认证架构师（CCAR-F）考试的免费学习资料集**
 

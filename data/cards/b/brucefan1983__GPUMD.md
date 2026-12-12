@@ -1,10 +1,10 @@
 # brucefan1983/GPUMD
 
-⭐ 881 · Cuda · 推送 2026-12-11 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护 · 中文 README
+⭐ 881 · Cuda · 推送 2026-12-11 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护
 
-**GPU 上的分子动力学模拟软件包，供科研人员模拟材料性质**
+**科研人员的 GPU 分子动力学模拟与机器学习势训练包**
 
-基于 GPU 实现的通用分子动力学软件包，包含三个主程序：gpumd 执行经验势或 NEP 模型的分子动力学与静态计算，nep 用于 NEP 模型训练与预测，nesk 训练 NeSK 紧束缚模型并预测电子能带。应用涵盖热输运、热力学与力学性质、晶格动力学、冲击压缩、路径积分分子动力学和粗粒化模拟。需从源码编译，NVIDIA/CUDA 版本要求支持 CUDA 的 NVIDIA GPU 与相应工具链，CMake 构建可支持 AMD GPU（ROCm/HIP）。
+基于 CUDA 实现的通用分子动力学软件包，包含三个可执行程序：gpumd 执行经验势或 NEP 模型的动力学模拟与静态计算，nep 负责 NEP 模型的训练与预测，nesk 支持神经 Slater-Koster 紧束缚模型的训练与能带预测。应用涵盖热输运、热力学与力学性质、晶格动力学、冲击压缩、路径积分分子动力学和粗粒化模拟。需从源码编译，NVIDIA/CUDA 为默认构建路径，另支持 CMake 构建与 AMD GPU（ROCm/HIP）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持经验原子间势与神经演化势（NEP）模型
-- nep 程序提供 NEP 模型训练与预测
-- nesk 程序支持 NeSK 紧束缚模型训练与能带预测
-- 提供 Colab 教程与 nep-data 模型/数据集仓库
+- 三个主程序：gpumd（模拟）、nep（NEP 训练/预测）、nesk（NeSK 训练/能带预测）
+- 支持经验原子间势与神经演化势（NEP），提供 NEP_CPU 版本及 LAMMPS 接口
+- 配套 nep-data 已发布模型库与 potentials/ 势文件
+- 多 GPU 执行与 GPU 选择，另提供 ROCm/HIP 的 AMD GPU 构建
 
 ## 适用场景
 
-- 模拟材料的热输运与晶格动力学性质
+- 计算材料的热输运与晶格动力学性质
 - 训练 NEP 机器学习势并用于原子模拟
-- 预测电子能带（NeSK 模型）
-- 在 Google Colab 上运行 NEP 构建与模拟工作流
+- 冲击压缩与路径积分分子动力学研究
+- 在 Colab 上跑通 NEP 构建到模拟的完整工作流
 
 ## 场景标签
 
-`科研工具` `模型训练` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: GPUMD is a high-performance, general-purpose molecular dynamics package implemented on GPUs. It supports empirical i
-> L15: |`gpumd`|Molecular dynamics simulations and static calculations with empirical or NEP models.|`run.in`, `model.xyz`
 > L16: |`nep`|Training and prediction with NEP models.|`nep.in` and datasets such as `train.xyz`.|
+> L25: For the NVIDIA/CUDA build, you need a CUDA-capable NVIDIA GPU, a compatible NVIDIA driver and CUDA toolkit, a suppo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `337fc8f15c96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9cbbadf478d2` · [字段定义](../../DATASET.md)*

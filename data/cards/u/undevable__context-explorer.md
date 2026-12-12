@@ -1,6 +1,6 @@
 # undevable/context-explorer
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/undevable/context-explorer) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/undevable/context-explorer) · 个人维护
 
 **为编码 agent 提供单次 MCP 调用按预算返回所需代码片段的本地上下文引擎**
 

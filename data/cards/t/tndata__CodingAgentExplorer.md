@@ -1,6 +1,6 @@
 # tndata/CodingAgentExplorer
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
+⭐ 55 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
 
 **给 Claude Code 用户的 API 调用实时代理与检查仪表盘**
 

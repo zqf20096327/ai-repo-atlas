@@ -1,10 +1,10 @@
 # Pipelex/pipelex
 
-⭐ 951 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
+⭐ 951 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
 
-**用编码 agent 构建 AI 方法并以 MCP/Webapp/API 运行的运行时**
+**让编码 agent 构建并运行可复用 AI 方法（.mthds）的运行时**
 
-Pipelex 是一个 Python 运行时与配套体系：用户用自然语言描述工作流程，编码 agent（Claude Code/Codex）通过插件生成以 MTHDS 语言编写的 .mthds 文件——一种类型化、多步骤的确定性 AI 过程，可串联 LLM、OCR、图像生成等。同一方法可通过 CLI、Python/TypeScript SDK、REST API、MCP、n8n 等多种目标执行；运行时可自托管或使用托管 API，支持多家模型提供商及本地模型。采用 Elastic License 2.0，插件部分需 Node.js。
+Pipelex 提供一种用 MTHDS（开放标准）描述的多步骤确定性 AI 过程：每步显式、输出带类型、可重复运行。用户在编码 agent（Claude Code/Codex/Mistral Vibe）中通过插件让 agent 生成方法，再以 CLI、托管 API、聊天机器人 MCP 连接器、生成的 webapp 或 TypeScript/Python SDK 运行。运行时可托管（无需自备 provider key）或本地自备各 provider key/本地模型。以 Python 包（uv 安装）分发，附 VS Code 扩展做语法高亮与流程图可视化。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Pipelex 是一个 Python 运行时与配套体系：用户用自然语言描述�
 
 ## 能力要点
 
-- 以 MTHDS 开放标准描述多步 AI 方法，运行时负责模型路由、结构化输出解析与流水线编排
-- 同一 .mthds 文件可在 CLI、Python、TypeScript、REST API、MCP、n8n 等目标运行
-- 提供 Claude Code 与 Codex 插件，含技能、每次编辑的检查钩子与工具
-- 支持托管 API、自带密钥的各家提供商及 Ollama/vLLM/LM Studio/llama.cpp 本地模型
+- .mthds 开放标准文件声明式定义 AI 方法，支持链式组合与嵌套
+- 跨 provider 模型路由、结构化输出解析与流水线编排
+- 同一方法可经 CLI/托管 API/MCP/webapp/SDK 多种目标运行
+- 提供 Claude Code/Codex/Vibe 插件与 .mthds 编辑器扩展
 
 ## 适用场景
 
-- 让编码 agent 把业务流程（如发票提取）构建为可复用的 AI 方法
-- 把 AI 方法接入聊天机器人作为 MCP 工具调用
-- 以 SDK 或 API 将 AI 方法集成进自己的软件
+- 用自然语言让编码 agent 生成发票信息抽取等 AI 流程
+- 把团队的专业流程封装为方法供聊天机器人直接调用
+- 在自有软件中通过 API 或类型化 SDK 调用 AI 方法
+- 用本地模型（无 API key）运行 AI 流程
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L4:  Describe how the work gets done in plain English, and your coding agent builds it into a method with the Pipelex pl
-> L75: This repository is the Pipelex runtime: the Python package that reads a `.mthds` file and runs it. Install it and r
-> L176: The same `.mthds` file runs from multiple execution targets:
+> L96: This repository is the Pipelex runtime: the Python package that reads a `.mthds` file and runs it. Install it and r
+> L186: From here, Pipelex handles model routing across providers, structured output parsing, and pipeline orchestration.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `19ae684c112c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `deec7feadca0` · [字段定义](../../DATASET.md)*

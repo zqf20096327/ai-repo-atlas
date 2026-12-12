@@ -1,6 +1,6 @@
 # STUkh/sparq-assistant
 
-⭐ 31 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/STUkh/sparq-assistant) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/STUkh/sparq-assistant) · 个人维护
 
 **为 QA 工程师与开发者生成手工测试与 E2E 自动化测试的 AI 助手**
 

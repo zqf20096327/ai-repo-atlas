@@ -1,6 +1,6 @@
 # shashankpandya/claude-code-freellmapi
 
-⭐ 34 · MIT · 推送 2026-08-17 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · 个人维护
+⭐ 35 · MIT · 推送 2026-08-17 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · 个人维护
 
 **让 Claude Code 经 FreeLLMAPI+LiteLLM 运行的配置指南仓库**
 

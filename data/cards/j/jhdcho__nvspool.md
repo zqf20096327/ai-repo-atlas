@@ -1,6 +1,6 @@
 # jhdcho/nvspool
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
 
 **Apple Silicon 本地推理运行时：用 NVMe 换出 MoE 专家，6–10 GB 内存跑 26B–56B 模型**
 

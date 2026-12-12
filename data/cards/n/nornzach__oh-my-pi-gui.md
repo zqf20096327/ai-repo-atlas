@@ -1,6 +1,6 @@
 # nornzach/oh-my-pi-gui
 
-⭐ 237 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nornzach/oh-my-pi-gui) · [官网](https://nornzach.github.io/oh-my-pi-gui/) · 个人维护 · 中文 README
+⭐ 240 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nornzach/oh-my-pi-gui) · [官网](https://nornzach.github.io/oh-my-pi-gui/) · 个人维护 · 中文 README
 
 **omp 编码 agent 的桌面 GUI：并行会话与可视化管理**
 

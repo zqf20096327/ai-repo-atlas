@@ -1,6 +1,6 @@
 # krishbuilds01/MockRoom
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krishbuilds01/MockRoom) · [官网](https://beta-mockroom.vercel.app) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krishbuilds01/MockRoom) · [官网](https://beta-mockroom.vercel.app) · 个人维护
 
 **面向 CS 学生与应届生的免费 AI 模拟面试网站**
 

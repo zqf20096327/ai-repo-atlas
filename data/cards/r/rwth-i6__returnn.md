@@ -1,6 +1,6 @@
 # rwth-i6/returnn
 
-⭐ 379 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/rwth-i6/returnn) · [官网](http://returnn.readthedocs.io/) · 组织维护
+⭐ 378 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/rwth-i6/returnn) · [官网](http://returnn.readthedocs.io/) · 组织维护
 
 **RWTH 大学的循环神经网络训练框架，面向 ASR/MT 研究**
 

@@ -1,6 +1,6 @@
 # Muanyan-mjq/zotero-interlinear
 
-⭐ 120 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Muanyan-mjq/zotero-interlinear) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Muanyan-mjq/zotero-interlinear) · 个人维护 · 中文 README
 
 **Zotero 双语逐段对照阅读插件：原文下方即时显示译文**
 

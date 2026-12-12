@@ -1,6 +1,6 @@
 # hashgraph-online/hol-cigar
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hashgraph-online/hol-cigar) · [官网](https://hol.org/cigar) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/hashgraph-online/hol-cigar) · [官网](https://hol.org/cigar) · 组织维护
 
 **面向 AI agent 的上下文工程协议与运行时：受限检索+引用+审计**
 

@@ -1,6 +1,6 @@
 # GroundedCoreAI/nexusdesk
 
-⭐ 200 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
+⭐ 200 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
 
 **自托管企业 AI 员工运行平台，首个应用为 AI 客服**
 

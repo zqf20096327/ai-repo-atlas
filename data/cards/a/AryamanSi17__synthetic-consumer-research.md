@@ -1,6 +1,6 @@
 # AryamanSi17/synthetic-consumer-research
 
-⭐ 15 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AryamanSi17/synthetic-consumer-research) · [官网](https://synthetic.aryaman.club) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AryamanSi17/synthetic-consumer-research) · [官网](https://synthetic.aryaman.club) · 个人维护
 
 **面向产品人的 LLM 合成消费者调研 Agent Skill（SSR 评分）**
 

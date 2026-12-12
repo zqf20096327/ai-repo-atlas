@@ -1,6 +1,6 @@
 # matrixmapai/OpenABCode
 
-⭐ 492 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/matrixmapai/OpenABCode) · [官网](https://openabcode.com) · 个人维护
+⭐ 493 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/matrixmapai/OpenABCode) · [官网](https://openabcode.com) · 个人维护
 
 **面向开发者的终端编码代理，按任务类型自动路由到不同模型**
 

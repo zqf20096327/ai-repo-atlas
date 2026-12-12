@@ -1,6 +1,6 @@
 # vercel-labs/screen-relay
 
-⭐ 538 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vercel-labs/screen-relay) · [官网](https://screen-relay.dev) · 组织维护
+⭐ 540 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vercel-labs/screen-relay) · [官网](https://screen-relay.dev) · 组织维护
 
 **供人类与 AI agent 低延迟观看和操控桌面的流式工具**
 

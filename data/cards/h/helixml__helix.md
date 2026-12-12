@@ -1,6 +1,6 @@
 # helixml/helix
 
-⭐ 832 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/helixml/helix) · [官网](https://helix.ml) · 组织维护
+⭐ 832 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/helixml/helix) · [官网](https://helix.ml) · 组织维护
 
 **私有部署的多 agent 编队平台：spec 驱动并行编码**
 

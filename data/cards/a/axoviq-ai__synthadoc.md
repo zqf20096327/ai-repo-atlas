@@ -1,16 +1,16 @@
 # axoviq-ai/synthadoc
 
-⭐ 1,963 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ 1,964 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
 
-**把原始文档编译为可审计本地 wiki 的 LLM 知识引擎**
+**把原始文档编译成带引用的可维护本地 Markdown 知识库**
 
-Python 工具，读取 PDF、表格、PPT、网页、图片、视频、Word、TXT 与 AI 会话转录等源文档，在摄取阶段用 LLM 将其合成为本地 Markdown wiki。关键机制：摄取时矛盾检测与五态生命周期管理、每条声明带 ^[file:L-L] 行级引用、不可变审计日志（audit.db）与成本软警告/硬门限、九个对话式维护工作流（预览 diff、可回滚）。提供 CLI、REST API、12 工具 MCP 服务器、Obsidian 插件与 Web UI 四种接口，AGPL-3.0 许可。
+Synthadoc 读取 PDF、表格、PPT、网页、图片、视频等原始文档，用 LLM 在摄取时编译成持久化、结构化的本地 Markdown wiki：自动建立交叉引用、检测矛盾、标记孤页，每条声明带 ^[file:L-L] 行级引用。提供 CLI、REST API、12 工具 MCP server、Obsidian 插件与 Web UI 四种接口，所有操作写入不可变 audit.db，支持软警告与硬门槛的花费控制、3 层缓存和 5 状态页面生命周期，AGPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Python 工具，读取 PDF、表格、PPT、网页、图片、视频、Word、TX
 
 ## 能力要点
 
-- 摄取时合成知识，矛盾检测与 `status: contradicted` 标记
-- 每条声明带 `^[file:L-L]` 引用，Obsidian Source Viewer 溯源
-- 不可变 audit.db 审计日志、3 层缓存与成本阈值门控
-- CLI、REST API、MCP 服务器、Obsidian、Web UI 四种接口
+- 摄取时编译知识，每条声明带 ^[file:L-L] 行级引用与忠实性检查
+- 九个对话式维护工作流：矛盾/孤页/断链修复，预览 diff 后经确认写入并可回滚
+- 不可变 audit.db 记录每次摄取、查询、生命周期变更与成本事件
+- CLI、REST API、12 工具 MCP server、Obsidian 插件与 Web UI 四种接口
 
 ## 适用场景
 
-- 构建随文档积累保持准确的企业内部知识库
-- 合规敏感场景下本地化、可审计的知识管理
-- 个人研究 wiki，用 Gemini Flash 或本地 Ollama 零成本运行
-- 跨多个已注册 wiki 的联合查询与知识缺口检测
+- 把积累的原始文档整理成可持续维护的个人研究 wiki
+- 搭建必须留在本地的合规敏感企业知识库
+- 多 wiki 间跨库提问并标注知识缺口
+- 用 git 与任意编辑器备份、同步纯 Markdown 知识库
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Python 工具，读取 PDF、表格、PPT、网页、图片、视频、Word、TX
 ## 证据(README 行号)
 
 > L33: Synthadoc reads your raw source documents — PDFs, spreadsheets, PPTs, web pages, images, videos, Word files, TXTs, 
+> L98: Most knowledge-management tools retrieve and summarize at query time. Synthadoc inverts this: it **compiles knowled
 > L109: |Provider choice|LLM backends including free-tier Gemini and Groq, paid Anthropic/OpenAI/DeepSeek/MiniMax/Qwen (Da
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `2fcc35086815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `664ea18b1afb` · [字段定义](../../DATASET.md)*

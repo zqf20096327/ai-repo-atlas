@@ -1,6 +1,6 @@
 # pulla-ai/pulla
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/pulla-ai/pulla) · 组织维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pulla-ai/pulla) · 组织维护 · 中文 README
 
 **企业自托管 AI 工单系统：以文件交付与人工确认约束 agent 执行**
 

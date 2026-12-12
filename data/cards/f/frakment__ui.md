@@ -1,6 +1,6 @@
 # frakment/ui
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/frakment/ui) · [官网](https://arrafi.dev/frakment) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/frakment/ui) · [官网](https://arrafi.dev/frakment) · 个人维护
 
 **面向 React 开发者的可组合可访问 UI 原语组件库**
 

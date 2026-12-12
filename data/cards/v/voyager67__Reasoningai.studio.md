@@ -1,6 +1,6 @@
 # voyager67/Reasoningai.studio
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/voyager67/Reasoningai.studio) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/voyager67/Reasoningai.studio) · 个人维护
 
 **面向 AI agent 与科研人员的循证研究技能包：64 个技能覆盖科研全流程**
 

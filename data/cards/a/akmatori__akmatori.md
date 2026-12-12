@@ -1,6 +1,6 @@
 # akmatori/akmatori
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/akmatori/akmatori) · [官网](https://akmatori.com) · 组织维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/akmatori/akmatori) · [官网](https://akmatori.com) · 组织维护
 
 **给 SRE 团队的自托管 AIOps 平台：LLM agent 调查告警并辅助修复**
 

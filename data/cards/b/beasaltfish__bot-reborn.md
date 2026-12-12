@@ -1,6 +1,6 @@
 # beasaltfish/bot-reborn
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beasaltfish/bot-reborn) · [官网](https://bot-reborn.agentlenshq.com) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beasaltfish/bot-reborn) · [官网](https://bot-reborn.agentlenshq.com) · 个人维护 · 中文 README
 
 **为 DIY 语音机器人配置 AI 大脑并烧录 ESP32 的工作台**
 

@@ -1,6 +1,6 @@
 # huisezhiyin/sdd-riper
 
-⭐ 343 · Python · 推送 2026-11-29 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护 · 中文 README
+⭐ 344 · Python · 推送 2026-11-29 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护 · 中文 README
 
 **面向 agentic coding 的轻量控制框架：人掌舵、模型推进、留存证据**
 

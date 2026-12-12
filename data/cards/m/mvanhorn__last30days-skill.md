@@ -1,45 +1,44 @@
 # mvanhorn/last30days-skill
 
-⭐ 83,320 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 83,630 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
-**给 AI agent 用的社交搜索技能：聚合 20+ 平台近 30 天讨论**
+**AI agent 技能：跨 20+ 社交平台搜索近30天热点并合成简报**
 
-以 Agent Skill 形式分发的命令行技能，按 30 天时间窗并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket、GitHub 等平台内容，按点赞、浏览、赔率等用户参与度信号排序，并由 AI agent 汇总为一份简报。零配置即可用 Reddit/HN/Polymarket/GitHub 等免费源，其余源需用户自备 API key、浏览器会话或安装可选的配套 CLI。安装方式为 Claude Code 插件市场或 npx skills 命令。
+以 Agent Skills 规范（SKILL.md）分发的社交搜索技能：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等来源，按点赞、浏览、赔率等互动数据打分，由 agent judge 合成一份近30天简报。零配置即可用 Reddit/HN/Polymarket/GitHub，其余来源通过 setup wizard 配置 API key 或浏览器会话解锁；部分来源依赖本地 PATH 上的配套 CLI 工具。通过 Claude Code 插件市场或 npx 安装到 50+ 兼容宿主。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行检索 20+ 社交与数据源，按真实用户参与度信号打分排序
-- AI agent judge 将多源结果合成为单一简报
-- 支持发现模式：输出按动量排序的 5-10 个上升话题
-- 部分源免 API key，其余通过用户自带 key/浏览器会话/可选 CLI 解锁
+- 并行检索 20+ 来源并按真实用户互动数据打分
+- 零配置：Reddit、HN、Polymarket、GitHub 即刻可用
+- 支持 50+ Agent Skills 宿主（Claude Code、Codex、Cursor 等）
+- 发现模式：输出按增速排序的 5-10 个新兴话题
 
 ## 适用场景
 
-- 会面前检索某个人近 30 天的动态与社区讨论
-- 出货前了解某公司正在构建什么（招聘、专利、股价）
-- 发现 AI 等领域正在爆发的上升话题
-- 某事件发生时汇总各平台的真实反应
+- 重要会议前查某人/某公司最近30天的动态
+- 公司发布产品前了解其招聘与专利信号
+- 调研某话题在 AI 圈的新兴讨论热点
 
 ## 场景标签
 
- · 领域:信息检索/聚合
+ · 领域:AI 基础设施/Agent 工具
 
 ## 证据(README 行号)
 
-> L19: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
-> L39: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
+> L21: This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is th
+> L29: **Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:**
 > L31: npx skills add mvanhorn/last30days-skill -g
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `59a6337dcb07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `615c5177b14f` · [字段定义](../../DATASET.md)*

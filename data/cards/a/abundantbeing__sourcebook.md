@@ -1,6 +1,6 @@
 # abundantbeing/sourcebook
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/abundantbeing/sourcebook) · 个人维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/abundantbeing/sourcebook) · 个人维护
 
 **为 Hermes Desktop 提供带出处的本地研究笔记本插件**
 

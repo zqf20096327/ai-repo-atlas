@@ -1,6 +1,6 @@
 # anthropics/claude-quickstarts
 
-⭐ 22,353 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/claude-quickstarts) · 组织维护
+⭐ 22,415 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/claude-quickstarts) · 组织维护
 
 **帮开发者快速上手 Claude API 构建应用的示例项目集**
 

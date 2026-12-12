@@ -1,6 +1,6 @@
 # 54dsb1/dsh-stream-agent
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/54dsb1/dsh-stream-agent) · [官网](https://www.npmjs.com/package/@hugesb/dsh-stream-agent) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/54dsb1/dsh-stream-agent) · [官网](https://www.npmjs.com/package/@hugesb/dsh-stream-agent) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供单流 agent 协议的插件**
 

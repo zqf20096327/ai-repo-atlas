@@ -1,6 +1,6 @@
 # shap/shap
 
-⭐ 25,920 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shap/shap) · [官网](https://shap.readthedocs.io) · 组织维护
+⭐ 25,923 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shap/shap) · [官网](https://shap.readthedocs.io) · 组织维护
 
 **给机器学习模型输出做 Shapley 值归因解释的 Python 库**
 

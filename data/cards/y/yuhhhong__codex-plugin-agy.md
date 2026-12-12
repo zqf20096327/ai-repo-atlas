@@ -1,6 +1,6 @@
 # yuhhhong/codex-plugin-agy
 
-⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yuhhhong/codex-plugin-agy) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yuhhhong/codex-plugin-agy) · 个人维护 · 中文 README
 
 **Antigravity 插件：调用本机 Codex CLI 做代码审查与任务委派**
 

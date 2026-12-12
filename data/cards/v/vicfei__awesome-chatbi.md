@@ -1,6 +1,6 @@
 # vicfei/awesome-chatbi
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/vicfei/awesome-chatbi) · 个人维护 · 中文 README
+⭐ 3 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/vicfei/awesome-chatbi) · 个人维护 · 中文 README
 
 **面向选型者的 ChatBI/text2SQL 系统与基准清单**
 

@@ -1,6 +1,6 @@
 # WikG1018/FreeSeekApp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/WikG1018/FreeSeekApp) · [官网](https://wikg1018.github.io/FreeSeekApp/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/WikG1018/FreeSeekApp) · [官网](https://wikg1018.github.io/FreeSeekApp/) · 个人维护 · 中文 README
 
 **自带 API Key 的开源 AI 聊天客户端，跨 Android/Windows/网页**
 

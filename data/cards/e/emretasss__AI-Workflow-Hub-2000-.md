@@ -1,6 +1,6 @@
 # emretasss/AI-Workflow-Hub-2000-
 
-⭐ 326 · 推送 2026-07-17 · [GitHub](https://github.com/emretasss/AI-Workflow-Hub-2000-) · [官网](https://ai-workflow-hub-flax.vercel.app/) · 个人维护
+⭐ 327 · 推送 2026-07-17 · [GitHub](https://github.com/emretasss/AI-Workflow-Hub-2000-) · [官网](https://ai-workflow-hub-flax.vercel.app/) · 个人维护
 
 **2000+ 免费 N8N AI 自动化工作流模板合集，可复制导入使用**
 

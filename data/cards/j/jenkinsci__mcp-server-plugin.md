@@ -1,6 +1,6 @@
 # jenkinsci/mcp-server-plugin
 
-⭐ 119 · Java · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
+⭐ 119 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
 
 **让 Jenkins 作为 MCP 服务器向 AI 客户端暴露 CI 工具的插件**
 

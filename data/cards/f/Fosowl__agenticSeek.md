@@ -1,6 +1,6 @@
 # Fosowl/agenticSeek
 
-⭐ 27,738 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Fosowl/agenticSeek) · [官网](http://agenticseek.tech) · 个人维护
+⭐ 27,743 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Fosowl/agenticSeek) · [官网](http://agenticseek.tech) · 个人维护
 
 **完全本地运行的自主 AI 助手，浏览网页与写代码不依赖云**
 

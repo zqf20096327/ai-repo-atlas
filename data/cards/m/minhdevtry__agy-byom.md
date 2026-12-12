@@ -1,6 +1,6 @@
 # minhdevtry/agy-byom
 
-⭐ 152 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
+⭐ 154 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
 
 **向 Google Antigravity 接入自定义模型密钥的本地网关**
 

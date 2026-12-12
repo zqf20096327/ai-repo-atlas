@@ -1,6 +1,6 @@
 # LynnMerkyor/Lynn
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/LynnMerkyor/Lynn) · [官网](https://github.com/MerkyorLynn/Lynn) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/LynnMerkyor/Lynn) · [官网](https://github.com/MerkyorLynn/Lynn) · 个人维护 · 中文 README
 
 **开源桌面 AI 助手与 CLI Agent：对话、语音、本地模型与无头 worker**
 

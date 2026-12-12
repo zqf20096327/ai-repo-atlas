@@ -1,6 +1,6 @@
 # warifmust/maktabah-knowledge-base
 
-⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/warifmust/maktabah-knowledge-base) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/warifmust/maktabah-knowledge-base) · 个人维护
 
 **即插即用的伊斯兰 RAG 知识库（圣训/祷词/教法/经注）向量数据**
 

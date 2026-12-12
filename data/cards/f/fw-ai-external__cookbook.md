@@ -1,6 +1,6 @@
 # fw-ai-external/cookbook
 
-⭐ 252 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/fw-ai-external/cookbook) · [官网](https://fireworks.ai/docs) · 组织维护
+⭐ 252 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fw-ai-external/cookbook) · [官网](https://fireworks.ai/docs) · 组织维护
 
 **面向开发者的 Fireworks 训练配方库与 AI agent 技能集**
 

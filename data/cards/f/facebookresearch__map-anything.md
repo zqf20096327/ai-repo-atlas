@@ -1,10 +1,10 @@
 # facebookresearch/map-anything
 
-⭐ 4,008 · Python · Apache-2.0 · 推送 2026-08-07 · [GitHub](https://github.com/facebookresearch/map-anything) · 组织维护
+⭐ 4,015 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/facebookresearch/map-anything) · 组织维护
 
-**通用度量 3D 重建研究框架：单前馈模型支持 12+ 重建任务**
+**面向研究者的通用前馈度量三维重建框架**
 
-Meta 与 CMU 合作的开源研究框架，核心为端到端训练的 transformer 模型，直接回归场景的度量 3D 几何，支持多图 SfM、多视图立体重建、单目度量深度估计、配准、深度补全等 12+ 种任务。输入可灵活组合（图像、标定、位姿、深度，共 64 种配置）。提供数据处理、训练、推理与性能剖析的完整栈，通过统一接口可互换运行 VGGT、DUSt3R、MASt3R 等外部模型并输出统一格式以供基准比较。需从源码安装，依赖 PyTorch/CUDA（版本自选）。
+开源研究框架，核心是端到端训练的 transformer 模型，输入图像、标定、位姿或深度即可直接回归场景的度量三维几何；单一前馈模型支持多视图 SfM、多视图立体、单目度量深度估计、配准、深度补全等 12 类以上任务。框架提供数据处理、训练、推理与性能剖析的完整链路，模块化设计允许 VGGT、DUSt3R、MASt3R 等模型经统一接口互换使用，输出格式统一以便对比与基准测试。安装基于 git clone 与 pip editable，未固定 PyTorch/CUDA 版本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Meta 与 CMU 合作的开源研究框架，核心为端到端训练的 transform
 
 ## 能力要点
 
-- 单一前馈模型支持 12+ 种 3D 重建任务
-- 输入灵活组合（图像/标定/位姿/深度，64 种配置）
-- 统一接口互换运行 VGGT、DUSt3R、MASt3R、π³ 等 14 个模型
-- 提供 GPU 内存/速度剖析脚本与内存高效模式（140GB 上 2000 视图）
+- 单一前馈模型支持 12 类以上三维重建任务（SfM/MVS/单目深度/配准/深度补全等）
+- 模块化模型工厂接口，可互换运行 VGGT、DUSt3R、MASt3R、MUSt3R、π³ 等外部模型并输出统一格式
+- 提供 Gradio 本地演示、Hugging Face 在线演示与 Rerun 三维可视化演示
+- 支持 GPU 内存/速度剖析脚本与省内存推理模式（140GB 上至 2000 视图）
 
 ## 适用场景
 
-- 从图像或多模态输入直接生成度量 3D 重建与深度图
-- 统一格式下对比/基准测试多个 3D 重建模型
-- 在 COLMAP 输出上运行 MVS 推理并导出 COLMAP/GLB
-- 剖析不同模型在不同视图数下的 GPU 显存与速度
+- 从多张图像直接重建场景的度量三维点云与相机位姿
+- 在统一接口下对比评测多个三维重建模型的速度与显存占用
+- 读取 COLMAP 输出并以 MVS 模式运行重建、导出 COLMAP/GLB 结果
+- 本地启动 Gradio 界面上传图像/视频做交互式重建
 
 ## 场景标签
 
- · 领域:计算机视觉/3D 重建
+ · 领域:计算机视觉/三维重建
 
 ## 证据(README 行号)
 
 > L46: MapAnything is an **open-source research framework** for universal metric 3D reconstruction. At its core is a simpl
 > L48: The framework provides the **complete stack**—data processing, training, inference, and profiling—with a **modular 
+> L65: Note that we don't pin a specific version of PyTorch or CUDA in our requirements. Please feel free to install PyTor
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `30cc9358d24b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3fae79d84bbb` · [字段定义](../../DATASET.md)*

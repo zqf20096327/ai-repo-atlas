@@ -1,6 +1,6 @@
 # mhajder/librenms-mcp
 
-⭐ 47 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mhajder/librenms-mcp) · [官网](https://pypi.org/project/librenms-mcp/) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mhajder/librenms-mcp) · [官网](https://pypi.org/project/librenms-mcp/) · 个人维护
 
 **让 AI agent 通过 MCP 查询和管理 LibreNMS 网络监控的 Python 服务器**
 

@@ -1,6 +1,6 @@
 # robbinpanda/TeacherDB
 
-⭐ 32 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/robbinpanda/TeacherDB) · [官网](https://teacherdb.cn) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/robbinpanda/TeacherDB) · [官网](https://teacherdb.cn) · 个人维护 · 中文 README
 
 **给中小学教师的本地优先 AI 题库与智能组卷工作台**
 

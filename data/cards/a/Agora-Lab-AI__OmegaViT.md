@@ -1,6 +1,6 @@
 # Agora-Lab-AI/OmegaViT
 
-⭐ 15 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Agora-Lab-AI/OmegaViT) · [官网](https://agoralab.xyz) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Agora-Lab-AI/OmegaViT) · [官网](https://agoralab.xyz) · 组织维护
 
 **融合 MQA、SSM 与 MoE 的视觉 Transformer 架构库**
 

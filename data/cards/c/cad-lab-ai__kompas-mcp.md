@@ -1,6 +1,6 @@
 # cad-lab-ai/kompas-mcp
 
-⭐ 10 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cad-lab-ai/kompas-mcp) · [官网](https://cad-lab.xyz/app/?utm_source=github&utm_medium=referral&utm_campaign=desktop_download&utm_content=kompas-mcp-about#download) · 组织维护
+⭐ 11 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cad-lab-ai/kompas-mcp) · [官网](https://cad-lab.xyz/app/?utm_source=github&utm_medium=referral&utm_campaign=desktop_download&utm_content=kompas-mcp-about#download) · 组织维护
 
 **让 MCP 代理在已打开的 KOMPAS-3D 模型中设计与修改零件的连接器**
 

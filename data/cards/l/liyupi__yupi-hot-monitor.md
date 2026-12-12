@@ -1,6 +1,6 @@
 # liyupi/yupi-hot-monitor
 
-⭐ 731 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yupi-hot-monitor) · [官网](https://www.codefather.cn/course/2026625439052627970) · 组织维护 · 中文 README
+⭐ 732 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yupi-hot-monitor) · [官网](https://www.codefather.cn/course/2026625439052627970) · 组织维护 · 中文 README
 
 **给信息追踪者的多平台 AI 热点监控与聚合工具**
 

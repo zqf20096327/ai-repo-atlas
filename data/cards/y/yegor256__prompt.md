@@ -1,6 +1,6 @@
 # yegor256/prompt
 
-⭐ 169 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yegor256/prompt) · 个人维护
+⭐ 169 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yegor256/prompt) · 个人维护
 
 **给 Claude 编码代理使用的高质量编码规范纯文本提示词**
 

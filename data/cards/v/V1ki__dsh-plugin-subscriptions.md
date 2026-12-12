@@ -1,6 +1,6 @@
 # V1ki/dsh-plugin-subscriptions
 
-⭐ 669 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护
+⭐ 672 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护
 
 **把 ChatGPT/Claude/Grok 等订阅转为 DeepSeek Harness 的 LLM 供应商插件**
 

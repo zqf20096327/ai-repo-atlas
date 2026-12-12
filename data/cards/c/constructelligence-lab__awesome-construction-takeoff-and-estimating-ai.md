@@ -1,6 +1,6 @@
 # constructelligence-lab/awesome-construction-takeoff-and-estimating-ai
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
+⭐ 4 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
 
 **建筑算量与造价估算开源项目清单，含许可与活跃度核验**
 

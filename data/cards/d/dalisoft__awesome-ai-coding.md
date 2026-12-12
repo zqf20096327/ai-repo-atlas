@@ -1,6 +1,6 @@
 # dalisoft/awesome-ai-coding
 
-⭐ 50 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护 · 中文 README
+⭐ 50 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护 · 中文 README
 
 **按最低套餐价格分类的 AI 编码工具清单**
 

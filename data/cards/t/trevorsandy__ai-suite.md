@@ -1,6 +1,6 @@
 # trevorsandy/ai-suite
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-07-19 · [GitHub](https://github.com/trevorsandy/ai-suite) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-07-19 · [GitHub](https://github.com/trevorsandy/ai-suite) · 个人维护
 
 **自托管本地 AI 全家桶：Docker Compose 一键编排 n8n、Ollama 等 19 个服务**
 

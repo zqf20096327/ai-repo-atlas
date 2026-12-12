@@ -1,6 +1,6 @@
 # stripe/ai
 
-⭐ 2,131 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/stripe/ai) · [官网](https://docs.stripe.com/agents) · 组织维护
+⭐ 2,133 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/stripe/ai) · [官网](https://docs.stripe.com/agents) · 组织维护
 
 **给开发者在 Stripe 上构建 AI 产品的 agent 插件与技能集**
 

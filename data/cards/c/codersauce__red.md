@@ -1,6 +1,6 @@
 # codersauce/red
 
-⭐ 307 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
+⭐ 309 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
 **面向 Vim 用户的终端模态编辑器，内置编辑器感知的编码 agent**
 

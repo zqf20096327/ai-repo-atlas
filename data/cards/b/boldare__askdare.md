@@ -1,6 +1,6 @@
 # boldare/askdare
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/boldare/askdare) · [官网](https://askdare.vercel.app) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/boldare/askdare) · [官网](https://askdare.vercel.app) · 组织维护
 
 **给网站加 AI 聊天机器人：一条路由一个脚本标签即接入**
 

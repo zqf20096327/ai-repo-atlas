@@ -1,6 +1,6 @@
 # akowynia/vane-community
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/akowynia/vane-community) · [官网](https://lowcyai.pl/vane-community-architektura-i-wdrozenie-prywatnego-silnika-odpowiedzi-ai/) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/akowynia/vane-community) · [官网](https://lowcyai.pl/vane-community-architektura-i-wdrozenie-prywatnego-silnika-odpowiedzi-ai/) · 个人维护
 
 **自托管隐私优先的 AI 搜索问答引擎，支持本地与云端模型**
 

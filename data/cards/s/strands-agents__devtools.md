@@ -1,6 +1,6 @@
 # strands-agents/devtools
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/devtools) · [官网](https://strandsagents.com) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/devtools) · [官网](https://strandsagents.com) · 组织维护
 
 **为 Strands Agents 组织提供复用 CI/CD 工作流与共享工具**
 

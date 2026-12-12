@@ -1,6 +1,6 @@
 # N1nEmAn/sapper-v2
 
-⭐ 2,996 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/N1nEmAn/sapper-v2) · [官网](https://github.com/N1nEmAn/nvwabase) · 个人维护 · 中文 README
+⭐ 3,011 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/N1nEmAn/sapper-v2) · [官网](https://github.com/N1nEmAn/nvwabase) · 个人维护 · 中文 README
 
 **多智能体自主渗透测试编排框架，面向授权安全测试**
 

@@ -1,6 +1,6 @@
 # libxsmm/tpp-mlir
 
-⭐ 167 · MLIR · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
+⭐ 167 · MLIR · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
 
 **基于 MLIR 的线性代数 TPP 编译器实验，自动选择最优微内核**
 

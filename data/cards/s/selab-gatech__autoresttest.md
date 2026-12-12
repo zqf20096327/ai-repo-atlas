@@ -1,6 +1,6 @@
 # selab-gatech/autoresttest
 
-⭐ 58 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/selab-gatech/autoresttest) · 组织维护
+⭐ 57 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/selab-gatech/autoresttest) · 组织维护
 
 **面向测试人员的自动化 REST API 黑盒测试工具**
 

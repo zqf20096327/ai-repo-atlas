@@ -1,6 +1,6 @@
 # getrespec/getrespec
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/getrespec/getrespec) · [官网](https://www.getrespec.dev/) · 组织维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/getrespec/getrespec) · [官网](https://www.getrespec.dev/) · 组织维护
 
 **让编程 agent 变身职业导师的转型课程文件夹**
 

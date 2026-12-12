@@ -1,6 +1,6 @@
 # singjc/redeem
 
-⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/singjc/redeem) · 个人维护
+⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/singjc/redeem) · 个人维护
 
 **质谱蛋白质组学深度学习模型库（Rust），预测肽段性质**
 

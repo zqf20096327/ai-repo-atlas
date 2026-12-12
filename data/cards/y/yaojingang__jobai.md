@@ -1,6 +1,6 @@
 # yaojingang/jobai
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yaojingang/jobai) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yaojingang/jobai) · 个人维护 · 中文 README
 
 **给 HR 用的 BYO-AI 初面招聘系统：候选人在自己 AI 工作台完成面试**
 

@@ -1,6 +1,6 @@
 # datastax/jvector
 
-⭐ 1,758 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
+⭐ 1,759 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
 
 **Java 语言的近似最近邻向量搜索库，构建可增量更新的图索引**
 

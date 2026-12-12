@@ -1,6 +1,6 @@
 # PerryLink/dsh-memento
 
-⭐ 147 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-memento) · [官网](https://www.npmjs.com/package/dsh-memento) · 个人维护 · 中文 README
+⭐ 147 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-memento) · [官网](https://www.npmjs.com/package/dsh-memento) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加审批门控跨会话记忆的插件**
 

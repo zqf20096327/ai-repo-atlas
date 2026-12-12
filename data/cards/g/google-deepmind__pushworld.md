@@ -1,6 +1,6 @@
 # google-deepmind/pushworld
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/google-deepmind/pushworld) · 组织维护
+⭐ 99 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/google-deepmind/pushworld) · 组织维护
 
 **操作规划基准：含工具与可动障碍的推动谜题集合与求解器对比**
 

@@ -1,6 +1,6 @@
 # frontsteplabs/SkillsAllYouNeed
 
-⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/frontsteplabs/SkillsAllYouNeed) · [官网](https://frontsteplabs.github.io/SkillsAllYouNeed/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **覆盖 13 个 AI 助手生态的 229 条第一方技能检索目录**
 
@@ -11,7 +11,7 @@ SkillsAllYouNeed 是一个可搜索、可过滤的参考目录，收录 Claude�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

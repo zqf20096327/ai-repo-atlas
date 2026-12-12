@@ -1,6 +1,6 @@
 # pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide
 
-⭐ 58 · 推送 2026-12-03 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 78 · 推送 2026-12-03 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 USDT 开通 Visa/Mastercard 虚拟卡的 CoreGold 使用指南**
 

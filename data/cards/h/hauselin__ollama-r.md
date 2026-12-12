@@ -1,6 +1,6 @@
 # hauselin/ollama-r
 
-⭐ 130 · R · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/hauselin/ollama-r) · [官网](https://hauselin.github.io/ollama-r/) · 个人维护
+⭐ 131 · R · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/hauselin/ollama-r) · [官网](https://hauselin.github.io/ollama-r/) · 个人维护
 
 **R 开发者本地运行 Ollama 语言模型的 R 库**
 

@@ -1,6 +1,6 @@
 # PythonicNinja/ColabLLM
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
 
 **把 Colab GPU/TPU 上的开源 LLM 暴露为本地 OpenAI 兼容 API**
 

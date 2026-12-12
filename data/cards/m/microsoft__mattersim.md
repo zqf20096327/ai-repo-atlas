@@ -1,6 +1,6 @@
 # microsoft/mattersim
 
-⭐ 617 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/mattersim) · [官网](https://microsoft.github.io/mattersim/) · 组织维护
+⭐ 616 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/mattersim) · [官网](https://microsoft.github.io/mattersim/) · 组织维护
 
 **面向材料研究者跨元素/温度/压力的深度学习原子模拟模型**
 

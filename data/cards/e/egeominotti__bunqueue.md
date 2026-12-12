@@ -1,6 +1,6 @@
 # egeominotti/bunqueue
 
-⭐ 602 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 602 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
 **面向 AI agent/LLM/GPU 负载的 Bun 任务队列与工作流基础设施**
 

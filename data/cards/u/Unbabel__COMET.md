@@ -1,6 +1,6 @@
 # Unbabel/COMET
 
-⭐ 793 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Unbabel/COMET) · [官网](https://unbabel.github.io/COMET/html/index.html) · 组织维护
+⭐ 793 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Unbabel/COMET) · [官网](https://unbabel.github.io/COMET/html/index.html) · 组织维护
 
 **机器翻译质量评测框架：为译文打分并定位错误**
 

@@ -1,6 +1,6 @@
 # eee1723/dsh-houdini
 
-⭐ 127 · Python · 推送 2026-11-23 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
+⭐ 128 · Python · 推送 2026-11-23 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
 
 **DeepSeek Harness 桌面插件：让 AI Agent 用自然语言构建 Houdini 工程**
 

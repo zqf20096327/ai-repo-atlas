@@ -1,6 +1,6 @@
 # JackyST0/awesome-agent-skills
 
-⭐ 675 · JavaScript · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
+⭐ 675 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
 
 **AI 编程工具可用的 Agent Skills 精选目录**
 

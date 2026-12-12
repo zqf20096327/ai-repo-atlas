@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-docling
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/quarkiverse/quarkus-docling) · [官网](https://docs.quarkiverse.io/quarkus-docling/dev) · 组织维护
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/quarkiverse/quarkus-docling) · [官网](https://docs.quarkiverse.io/quarkus-docling/dev) · 组织维护
 
 **Quarkus 的 Docling 文档解析扩展，接入 RAG 数据摄取**
 

@@ -1,6 +1,6 @@
 # ThorstenDoherr/searchengine
 
-⭐ 14 · xBase · MIT · 推送 2026-09-25 · [GitHub](https://github.com/ThorstenDoherr/searchengine) · 个人维护
+⭐ 14 · xBase · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ThorstenDoherr/searchengine) · 个人维护
 
 **Windows 下的数据库模糊匹配工具：按地址等模糊准则匹配大型数据**
 

@@ -1,6 +1,6 @@
 # mario-andreschak/FLUJO
 
-⭐ 678 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
+⭐ 678 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
 **本地优先的可视化多 Agent 构建与自动化工作台**
 

@@ -1,6 +1,6 @@
 # blepping/ComfyUI-bleh
 
-⭐ 157 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/blepping/ComfyUI-bleh) · 个人维护
+⭐ 157 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/blepping/ComfyUI-bleh) · 个人维护
 
 **ComfyUI 节点集：改进 TAESD 预览与模型 patch 功能**
 

@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/JOSIE
 
-⭐ 74 · 推送 2026-12-11 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
+⭐ 77 · 推送 2026-12-11 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
 **macOS 本地实时全双工语音与聊天助手，可操作 Apple 应用**
 

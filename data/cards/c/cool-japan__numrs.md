@@ -1,6 +1,6 @@
 # cool-japan/numrs
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/numrs) · [官网](https://github.com/cool-japan/numrs) · 个人维护
+⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/numrs) · [官网](https://github.com/cool-japan/numrs) · 个人维护
 
 **Rust 高性能数值计算库，NumPy 的 Rust 原生替代**
 

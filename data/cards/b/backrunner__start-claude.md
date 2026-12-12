@@ -1,6 +1,6 @@
 # backrunner/start-claude
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/backrunner/start-claude) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/backrunner/start-claude) · 个人维护
 
 **管理并启动 Claude Code 多配置的 CLI 工具**
 

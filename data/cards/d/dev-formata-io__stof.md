@@ -1,6 +1,6 @@
 # dev-formata-io/stof
 
-⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
+⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
 
 **给开发者一个数据与逻辑同文档的沙箱 DSL，AI 按需补全函数体**
 

@@ -1,6 +1,6 @@
 # kuafuai/andee
 
-⭐ 5,289 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kuafuai/andee) · [官网](https://heyandee.com) · 组织维护 · 中文 README
+⭐ 5,051 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kuafuai/andee) · [官网](https://heyandee.com) · 组织维护 · 中文 README
 
 **住在手机/Mac 上的个人 agent：像人一样操作任意 App**
 

@@ -1,6 +1,6 @@
 # databendlabs/databend
 
-⭐ 9,523 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/databendlabs/databend) · [官网](https://docs.databend.com) · 组织维护
+⭐ 9,525 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/databendlabs/databend) · [官网](https://docs.databend.com) · 组织维护
 
 **面向企业与 Agent 的统一数据仓库：SQL 分析、向量与全文检索一体**
 

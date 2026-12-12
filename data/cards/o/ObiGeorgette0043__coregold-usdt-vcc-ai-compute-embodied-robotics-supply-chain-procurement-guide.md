@@ -1,6 +1,6 @@
 # ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide
 
-⭐ 43 · 推送 2026-12-08 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 64 · 推送 2026-12-08 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向硬件采购团队的 USDT 充值虚拟卡使用教程**
 

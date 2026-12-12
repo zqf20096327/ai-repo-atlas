@@ -1,6 +1,6 @@
 # parkerluxu/Awesome-agent-cases
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/parkerluxu/Awesome-agent-cases) · [官网](https://agentcaseshare.cn/) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/parkerluxu/Awesome-agent-cases) · [官网](https://agentcaseshare.cn/) · 个人维护 · 中文 README
 
 **面向 agent 开发者与研究者的双语 AI Agent 案例与资讯知识库**
 

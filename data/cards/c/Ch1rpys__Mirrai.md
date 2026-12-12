@@ -1,6 +1,6 @@
 # Ch1rpys/Mirrai
 
-⭐ 1,274 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Ch1rpys/Mirrai) · 个人维护 · 中文 README
+⭐ 1,273 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Ch1rpys/Mirrai) · 个人维护 · 中文 README
 
 **上传聊天记录重建数字分身的开源 AI 陪伴应用**
 

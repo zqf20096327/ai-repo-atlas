@@ -1,10 +1,10 @@
 # basicmachines-co/basic-memory
 
-⭐ 4,908 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
+⭐ 4,915 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
 
-**本地 Markdown 知识图谱 MCP 服务：让 AI 客户端长期记住项目上下文**
+**给 AI 客户端提供 Markdown 本地持久记忆的 MCP 服务器**
 
-以本地 Markdown 文件为存储的知识图谱服务，通过 MCP 协议接入 Claude Desktop、Claude Code、Codex、Cursor、VS Code、ChatGPT 等 AI 客户端，AI 与人类可读写同一批笔记；观察记录与 wikilink 组成图谱，支持语义检索与可选 cross-encoder 重排（默认本地 FastEmbed，可切换 LiteLLM/cohere）。本地版 AGPL-3.0 免费且可离线，另有按订阅计费的云版提供多设备同步、快照备份与团队协作。
+以 MCP 服务器形式为 Claude、Codex、Cursor、ChatGPT 等 AI 客户端提供持久化记忆层：知识以本地 Markdown 文件存储，支持人机双向读写与同步，Observations 与 wikilinks 构成知识图，支持语义检索（可选 cross-encoder 重排序）。提供本地安装（uv，需 Python 3.12+，AGPL-3.0）与付费云托管两条路径；另从同一源码树发布 Claude Code 插件、共享技能、Hermes 与 OpenClaw 插件及 Pydantic AI 集成。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 服务端：任何支持 MCP 的 AI 客户端均可接入
-- 知识以本地纯 Markdown 存储，AI 与人双向读写并同步
-- 语义检索支持可选 cross-encoder 重排（FastEmbed/LiteLLM）
-- 附带 Claude Code 插件、共享 skills 及 Hermes/OpenClaw 插件包
+- 知识以本地 Markdown 存储，AI 与人读写同一批文件
+- MCP 协议接入，兼容多种 AI 客户端与 IDE
+- Observations + wikilinks 构成知识图，支持语义检索与可选重排序
+- 官方发布 Claude Code 插件、技能包、Hermes/OpenClaw 插件
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话记住项目决策与工作日志
-- 在 Obsidian 中直接查看和编辑 AI 写入的笔记
-- 团队共享一个知识库供成员及其 AI 助手共同读写
+- 让 AI 助手跨会话记住项目上下文，不必每次重新解释
+- 在 Obsidian 中查看并编辑 AI 写下的笔记
+- 团队共享一个知识库供成员与其 AI 助手共同使用
 
 ## 场景标签
 
-`知识库管理` `知识图谱` `语义搜索` · 领域:知识与检索
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: anything that speaks MCP. Your knowledge
+> L29: lives as Markdown files that both you and your AI can read, write, and
 > L37: - **MCP-native.** Works with every major AI client and IDE.
+> L177: agent packages. The core Python package, Claude Code plugin, shared skills,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `205bb1dee8a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `a095ca7e5f68` · [字段定义](../../DATASET.md)*

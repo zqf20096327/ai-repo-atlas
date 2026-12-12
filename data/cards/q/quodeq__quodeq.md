@@ -1,6 +1,6 @@
 # quodeq/quodeq
 
-⭐ 32 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/quodeq/quodeq) · [官网](https://quodeq.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地运行的 AI 代码质量与安全扫描器，按可自定义标准评分**
 
@@ -11,7 +11,7 @@ Quodeq 是 MIT 许可的开源 CLI/仪表盘工具，用用户选择的 AI 模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

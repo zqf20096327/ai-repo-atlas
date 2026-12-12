@@ -1,6 +1,6 @@
 # owayo/noslop
 
-⭐ 13 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/owayo/noslop) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/owayo/noslop) · 个人维护 · 中文 README
 
 **检测日语文章中 AI 写作惯用痕迹的 Rust Linter**
 

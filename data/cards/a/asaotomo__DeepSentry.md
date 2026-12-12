@@ -1,6 +1,6 @@
 # asaotomo/DeepSentry
 
-⭐ 43 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 个人维护 · 中文 README
+⭐ 43 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 个人维护 · 中文 README
 
 **本机运行的 AI 安全应急与运维 Agent，用自然语言做巡检与处置**
 

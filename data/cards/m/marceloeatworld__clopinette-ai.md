@@ -1,6 +1,6 @@
 # marceloeatworld/clopinette-ai
 
-⭐ 29 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/marceloeatworld/clopinette-ai) · [官网](https://clopinette.app) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/marceloeatworld/clopinette-ai) · [官网](https://clopinette.app) · 个人维护
 
 **部署在 Cloudflare Workers 上的自托管多平台 AI agent，带持久记忆与 13 工具**
 

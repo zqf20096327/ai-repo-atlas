@@ -1,10 +1,10 @@
 # jamiepine/voicebox
 
-⭐ 62,568 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
+⭐ 62,658 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
 
-**本地运行的 AI 语音工作室：克隆声音、生成语音、全局听写**
+**本地运行的 AI 语音工作室：克隆、合成、听写**
 
-开源本地语音应用，集成 9 个 TTS 引擎（Qwen3-TTS、Chatterbox、Kokoro、OmniVoice 等）支持零样本声音克隆与 23 种语言生成；内置 Whisper 语音识别实现全局热键听写并可自动粘贴到任意应用；通过 voicebox_speak 工具与 MCP 协议为 AI agent 提供语音输出；附带 OpenAI 兼容 REST API、8 种后期音频效果、无限长度自动分块与多轨故事编辑器。提供 macOS/Windows/Linux 安装包与 Docker 部署，模型与数据不离开本机。
+本地优先的 AI 语音应用，整合 TTS 与 STT 两个方向：提供 9 个可切换的 TTS 引擎（含 Qwen3-TTS、Chatterbox、Kokoro 等），支持从数秒音频零样本克隆声音、23 种语言合成、音频后处理效果、多轨 Stories 编辑器与导出；语音输入侧提供全局快捷键听写、Whisper 转写与 LLM 润色。通过 REST API 与内置 MCP 服务器把语音 I/O 接入应用与 agent。模型与数据全部留在本机运行。提供 macOS/Windows/Linux 安装包与 Docker。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 9 个 TTS 引擎可按代切换，覆盖 23 种语言的零样本声音克隆
-- Whisper 驱动的全局听写热键，macOS 上无障碍自动粘贴
-- 内置 MCP 服务器与 OpenAI 兼容 API（/v1/audio/speech、/v1/models）
-- Tauri/Rust 构建，支持 macOS MLX/Metal、Windows CUDA、Linux CUDA/ROCm
+- 9 个 TTS 引擎、23 种语言，支持零样本语音克隆与 50+ 预设音色
+- 基于 Whisper 的本地 STT 与全局听写快捷键
+- 提供 OpenAI 兼容 API（/v1/audio/speech）与内置 MCP 服务器
+- 自动分块与交叉淡入支持长文本，导出 M4B/MP3
 
 ## 适用场景
 
-- 克隆自己的声音给播客或有声书配音
-- 全局热键把语音转文字输入到任意应用
-- 让 Claude Code/Cursor 等 agent 用我克隆的声音说话
-- 完全本地运行处理语音数据，不上传云端
+- 用自己的声音给文案、文章生成配音与有声书
+- 在任何应用中用全局快捷键语音听写输入文字
+- 给支持 MCP 的 agent 配置自定义语音输出
+- 制作多角色对话、播客等多轨音频
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 
 > L73: Voicebox is a **local-first AI voice studio** — a free and open-source alternative to **ElevenLabs** and **WisprFlo
 > L85: - **Voice input** — global dictation hotkey with push-to-talk and toggle modes, accessibility-verified auto-paste o
-> L214: Voicebox runs OpenAI Whisper for transcription — the same model that backs dictation, the Captures tab, and the `/
+> L88: - **API-first** — REST API plus a built-in MCP server for integrating voice I/O into your own apps and agents
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7f021fa20c28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `827a907f3163` · [字段定义](../../DATASET.md)*

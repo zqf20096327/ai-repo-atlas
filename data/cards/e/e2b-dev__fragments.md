@@ -1,6 +1,6 @@
 # e2b-dev/fragments
 
-⭐ 6,422 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/e2b-dev/fragments) · [官网](https://fragments.e2b.dev) · 组织维护
+⭐ 6,423 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/e2b-dev/fragments) · [官网](https://fragments.e2b.dev) · 组织维护
 
 **AI 生成全栈应用的 Next.js 模板（Claude Artifacts/v0 开源版）**
 

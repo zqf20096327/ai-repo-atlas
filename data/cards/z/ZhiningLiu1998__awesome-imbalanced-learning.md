@@ -1,6 +1,6 @@
 # ZhiningLiu1998/awesome-imbalanced-learning
 
-⭐ 1,533 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) · 个人维护 · 中文 README
+⭐ 1,534 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) · 个人维护 · 中文 README
 
 **类别不平衡/长尾学习研究者的论文与工具库清单**
 

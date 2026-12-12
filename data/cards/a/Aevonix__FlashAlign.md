@@ -1,6 +1,6 @@
 # Aevonix/FlashAlign
 
-⭐ 198 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Aevonix/FlashAlign) · [官网](https://aevonix.com) · 组织维护
+⭐ 200 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Aevonix/FlashAlign) · [官网](https://aevonix.com) · 组织维护
 
 **按请求对 LLM 施加对齐配置的运行时网关工具**
 

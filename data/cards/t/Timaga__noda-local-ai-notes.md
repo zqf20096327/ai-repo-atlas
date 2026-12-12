@@ -1,6 +1,6 @@
 # Timaga/noda-local-ai-notes
 
-⭐ 105 · JavaScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Timaga/noda-local-ai-notes) · 个人维护
+⭐ 103 · JavaScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Timaga/noda-local-ai-notes) · 个人维护
 
 **给 Windows 用户的本地 AI Markdown 笔记与知识库应用**
 

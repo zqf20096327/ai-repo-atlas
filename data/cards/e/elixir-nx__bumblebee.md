@@ -1,6 +1,6 @@
 # elixir-nx/bumblebee
 
-⭐ 1,678 · Elixir · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/elixir-nx/bumblebee) · 组织维护
+⭐ 1,679 · Elixir · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/elixir-nx/bumblebee) · 组织维护
 
 **Elixir 预训练模型库：数行代码加载并运行 HF 模型任务**
 

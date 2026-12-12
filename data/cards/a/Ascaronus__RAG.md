@@ -1,6 +1,6 @@
 # Ascaronus/RAG
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Ascaronus/RAG) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ascaronus/RAG) · 个人维护
 
 **面向开发者的本地检索式知识库：对代码/任务/用例做语义搜索**
 

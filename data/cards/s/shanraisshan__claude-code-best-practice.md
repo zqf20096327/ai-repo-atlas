@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 69,817 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 69,834 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**Claude Code 用户的最佳实践与工作流知识库**
+**给 Claude Code 使用者的最佳实践与工作流编目**
 
-汇总 Claude Code 使用方法的知识型仓库：按概念（Subagents、Commands、Skills、Hooks、MCP、Plugins、Memory 等）给出配置位置与实践条目，收录 Command→Agent→Skill 编排工作流、13 套社区开发工作流、跨模型协作机制（Plugin/MCP/Router）、技能与子代理清单仓库索引，以及 84 条来自 Boris Cherny、Thariq 等来源的使用技巧。内容持续随 Claude Code 版本更新，面向使用 Claude Code 进行工程开发的用户。
+汇总 Claude Code 的功能清单（Subagents/Commands/Skills/Hooks/MCP/Plugins/Memory 等）及其配置文件位置，整理编排工作流（Command→Agent→Skill 模式）、十余个社区开发工作流、跨模型协作机制（Plugin/MCP/Router 三种方式）、技能与子代理仓库列表，以及 84 条来源标注的使用技巧（提示、规划、上下文管理等）。内容以清单和表格形式组织，标注各条目的来源链接。面向使用 Claude Code 进行开发工作的工程师。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@
 
 ## 能力要点
 
-- 按概念分类的 Claude Code 配置位置与实践清单（Agents/Commands/Skills/Hooks/MCP 等）
-- 收录 Command → Agent → Skill 编排工作流的实现说明
-- 跨模型协作三种机制：Plugin、MCP、Router，并列举路由工具
-- 84 条来源标注的提示、规划、上下文管理技巧
+- Claude Code 功能清单与对应配置文件位置（.claude/ 目录结构）
+- Command→Agent→Skill 编排工作流及实现细节链接
+- 跨模型协作三种机制：Plugin、MCP、Router
+- 84 条标注来源的提示/规划/上下文管理技巧
 
 ## 适用场景
 
-- 学习 Claude Code 的子代理、技能、钩子等特性的配置方式
-- 为自己的开发流程挑选一套社区工作流方法论
-- 让 Claude Code 与其他模型（如 Codex、Ollama 本地模型）协作开发
+- 配置 Claude Code 的子代理、命令与技能目录结构
+- 参考社区工作流组织计划-实现-评审的开发流程
+- 通过路由或 MCP 让 Claude Code 调用其他模型
+- 学习上下文管理与会话控制的使用技巧
 
 ## 场景标签
 
-`编码 Agent` `教程课程` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L20: ## 🧠 CONCEPTS
-> L83: See orchestration-workflow for implementation details of **Command** → **Agent** → **Skill** pattern.
+> L100: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
 > L178: ## 💡 TIPS AND TRICKS (84)
 
 ## 星数曲线
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8c7df26246a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f6a366769e22` · [字段定义](../../DATASET.md)*

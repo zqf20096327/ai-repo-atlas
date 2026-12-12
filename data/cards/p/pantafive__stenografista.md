@@ -1,6 +1,6 @@
 # pantafive/stenografista
 
-⭐ 14 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
+⭐ 14 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
 
 **macOS 通话录制应用：本地转录、说话人分离与摘要**
 

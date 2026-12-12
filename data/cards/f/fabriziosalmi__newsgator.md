@@ -1,6 +1,6 @@
 # fabriziosalmi/newsgator
 
-⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fabriziosalmi/newsgator) · [官网](https://fabriziosalmi.github.io/newsgator/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/newsgator) · [官网](https://fabriziosalmi.github.io/newsgator/) · 个人维护
 
 **自托管 RSS 聚合器：抓取新闻并用 LLM 翻译改写为意大利语报纸版式**
 

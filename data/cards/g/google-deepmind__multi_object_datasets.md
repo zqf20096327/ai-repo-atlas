@@ -1,6 +1,6 @@
 # google-deepmind/multi_object_datasets
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/google-deepmind/multi_object_datasets) · 组织维护
+⭐ 289 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/google-deepmind/multi_object_datasets) · 组织维护
 
 **多物体场景表示学习数据集：带真值分割掩码与生成因子**
 

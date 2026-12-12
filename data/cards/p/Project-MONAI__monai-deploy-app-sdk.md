@@ -1,6 +1,6 @@
 # Project-MONAI/monai-deploy-app-sdk
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Project-MONAI/monai-deploy-app-sdk) · 组织维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Project-MONAI/monai-deploy-app-sdk) · 组织维护
 
 **医疗影像 AI 推理应用的开发打包框架**
 

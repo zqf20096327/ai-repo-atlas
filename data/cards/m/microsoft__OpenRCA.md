@@ -1,6 +1,6 @@
 # microsoft/OpenRCA
 
-⭐ 463 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/OpenRCA) · [官网](https://aka.ms/openrca) · 组织维护
+⭐ 463 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/OpenRCA) · [官网](https://aka.ms/openrca) · 组织维护
 
 **评测 LLM 软件故障根因分析能力的基准及基线 agent**
 

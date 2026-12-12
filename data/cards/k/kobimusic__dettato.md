@@ -1,6 +1,6 @@
 # kobimusic/dettato
 
-⭐ 430 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kobimusic/dettato) · [官网](https://huggingface.co/collections/kobimusic/dettato) · 个人维护
+⭐ 434 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kobimusic/dettato) · [官网](https://huggingface.co/collections/kobimusic/dettato) · 个人维护
 
 **给音频录音生成多乐器 MIDI 文件的转写模型包**
 

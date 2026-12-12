@@ -1,6 +1,6 @@
 # Shaurya-Sethi/circuitron
 
-⭐ 133 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/Shaurya-Sethi/circuitron) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/Shaurya-Sethi/circuitron) · 个人维护
 
 **多 agent 把自然语言电路需求转成 KiCad 原理图与 PCB**
 

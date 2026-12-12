@@ -1,6 +1,6 @@
 # symfony/ai-store
 
-⭐ 25 · PHP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/symfony/ai-store) · [官网](https://symfony.com/packages/ai-store) · 组织维护
+⭐ 25 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/symfony/ai-store) · [官网](https://symfony.com/packages/ai-store) · 组织维护
 
 **向量存储的 PHP 抽象层组件，统一文档存取接口**
 

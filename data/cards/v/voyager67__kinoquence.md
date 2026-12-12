@@ -1,6 +1,6 @@
 # voyager67/kinoquence
 
-⭐ 7 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/voyager67/kinoquence) · [官网](https://voyager67.github.io/kinoquence/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/voyager67/kinoquence) · [官网](https://voyager67.github.io/kinoquence/) · 个人维护
 
 **面向创作者的本地优先 AI 动画短片制作工具包**
 

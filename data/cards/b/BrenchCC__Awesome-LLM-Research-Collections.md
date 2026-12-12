@@ -1,6 +1,6 @@
 # BrenchCC/Awesome-LLM-Research-Collections
 
-⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BrenchCC/Awesome-LLM-Research-Collections) · [官网](https://brenchcc.github.io/Awesome-LLM-Research-Collections/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BrenchCC/Awesome-LLM-Research-Collections) · [官网](https://brenchcc.github.io/Awesome-LLM-Research-Collections/) · 个人维护 · 中文 README
 
 **LLM 研究论文与仓库的个人策展清单**
 

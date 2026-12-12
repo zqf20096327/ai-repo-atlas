@@ -1,6 +1,6 @@
 # microsoft/hummingbird
 
-⭐ 3,556 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/hummingbird) · 组织维护
+⭐ 3,555 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/hummingbird) · 组织维护
 
 **把传统 ML 模型编译为张量计算以加速推理的库**
 

@@ -1,6 +1,6 @@
 # yiqianjiu/bid-bench
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/yiqianjiu/bid-bench) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/yiqianjiu/bid-bench) · 个人维护 · 中文 README
 
 **给投标专员的本地工作台：招标分析、写标书、核查与归档**
 

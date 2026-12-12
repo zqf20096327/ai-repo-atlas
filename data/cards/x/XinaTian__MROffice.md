@@ -1,6 +1,6 @@
 # XinaTian/MROffice
 
-⭐ 5,136 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/XinaTian/MROffice) · [官网](https://mr-note.com) · 组织维护
+⭐ 5,019 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/XinaTian/MROffice) · [官网](https://mr-note.com) · 组织维护
 
 **开源 Office 类编辑器套件：AI 直接编辑 Word/Excel/PPT 文件**
 

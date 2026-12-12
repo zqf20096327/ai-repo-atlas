@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-Anima-Wardrobe-V6
 
-⭐ 110 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V6) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 114 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V6) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **ComfyUI 提示词装配节点：角色/场景/服装随机构建提示词**
 

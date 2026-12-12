@@ -1,6 +1,6 @@
 # matinsizen/ai-3d-animator-skill
 
-⭐ 101 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/matinsizen/ai-3d-animator-skill) · [官网](https://matinsizen.github.io/ai-3d-animator-skill/) · 个人维护
+⭐ 103 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/matinsizen/ai-3d-animator-skill) · [官网](https://matinsizen.github.io/ai-3d-animator-skill/) · 个人维护
 
 **让任意 LLM agent 掌握专业 3D 建模与动画制作的技能知识包**
 

@@ -1,6 +1,6 @@
 # oguzhankayan/turkish-native
 
-⭐ 95 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oguzhankayan/turkish-native) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oguzhankayan/turkish-native) · 个人维护
 
 **写作原生土耳其语、消除翻译腔的 agent 技能包**
 

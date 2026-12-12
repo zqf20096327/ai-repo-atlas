@@ -1,6 +1,6 @@
 # gligli/tilemotion
 
-⭐ 15 · Pascal · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gligli/tilemotion) · [官网](https://gligli.github.io/tilemotion/) · 个人维护
+⭐ 15 · Pascal · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/gligli/tilemotion) · [官网](https://gligli.github.io/tilemotion/) · 个人维护
 
 **解码端极简的视频编解码器，解码器仅需 JavaScript/Canvas**
 

@@ -1,6 +1,6 @@
 # ForLegalAI/mcp-ms-office-documents
 
-⭐ 49 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ForLegalAI/mcp-ms-office-documents) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ForLegalAI/mcp-ms-office-documents) · 组织维护
 
 **MCP 服务器：让 AI 助手生成 Office 文档与邮件**
 

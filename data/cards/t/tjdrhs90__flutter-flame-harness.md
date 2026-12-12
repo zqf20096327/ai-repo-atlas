@@ -1,6 +1,6 @@
 # tjdrhs90/flutter-flame-harness
 
-⭐ 61 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tjdrhs90/flutter-flame-harness) · 个人维护
+⭐ 61 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tjdrhs90/flutter-flame-harness) · 个人维护
 
 **让 AI agent 把 Flutter/Flame 游戏从想法推进到上架的流程编排工具**
 

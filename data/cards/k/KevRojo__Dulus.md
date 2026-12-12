@@ -1,6 +1,6 @@
 # KevRojo/Dulus
 
-⭐ 2,389 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/KevRojo/Dulus) · [官网](https://dulus.ai/benchmarks) · 个人维护
+⭐ 2,390 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/KevRojo/Dulus) · [官网](https://dulus.ai/benchmarks) · 个人维护
 
 **桌面与终端的多模型 AI agent，带记忆与多 agent 协作**
 

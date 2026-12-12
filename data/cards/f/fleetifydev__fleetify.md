@@ -1,6 +1,6 @@
 # fleetifydev/fleetify
 
-⭐ 16 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
 
 **在一个桌面应用中并行运行多个 AI 编码代理的控制中心**
 

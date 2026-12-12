@@ -1,6 +1,6 @@
 # starpastoral/Dexter
 
-⭐ 18 · Rust · 推送 2026-02-08 · [GitHub](https://github.com/starpastoral/Dexter) · 个人维护
+⭐ 19 · Rust · 推送 2026-02-08 · [GitHub](https://github.com/starpastoral/Dexter) · 个人维护
 
 **终端 AI 命令助手：把自然语言路由到 CLI 工具并执行**
 

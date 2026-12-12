@@ -1,6 +1,6 @@
 # SammyTourani/evestack
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SammyTourani/evestack) · [官网](https://evestack.vercel.app) · 个人维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SammyTourani/evestack) · [官网](https://evestack.vercel.app) · 个人维护
 
 **本地自托管的 AI agent 运行栈：会话、沙箱、审批与仪表盘**
 

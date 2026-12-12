@@ -1,6 +1,6 @@
 # kyegomez/MM1
 
-⭐ 26 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MM1) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MM1) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
 
 **论文 MM1 的 PyTorch 实现：多模态 LLM 预训练架构组件**
 

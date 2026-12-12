@@ -1,6 +1,6 @@
 # microsoft/vscode-tools-for-ai
 
-⭐ 338 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/vscode-tools-for-ai) · 组织维护
+⭐ 338 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/vscode-tools-for-ai) · 组织维护
 
 **VS Code 扩展：在编辑器内用 Azure ML 构建、训练与部署模型**
 

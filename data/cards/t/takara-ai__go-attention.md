@@ -1,6 +1,6 @@
 # takara-ai/go-attention
 
-⭐ 479 · Go · MIT · 推送 2026-06-15 · [GitHub](https://github.com/takara-ai/go-attention) · 组织维护
+⭐ 478 · Go · MIT · 推送 2026-06-15 · [GitHub](https://github.com/takara-ai/go-attention) · 组织维护
 
 **纯 Go 实现的注意力机制与 Transformer 层库，面向生产与边缘部署**
 

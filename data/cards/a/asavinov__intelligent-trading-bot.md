@@ -1,6 +1,6 @@
 # asavinov/intelligent-trading-bot
 
-⭐ 1,911 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/asavinov/intelligent-trading-bot) · [官网](https://t.me/intelligent_trading_signals) · 个人维护
+⭐ 1,913 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/asavinov/intelligent-trading-bot) · [官网](https://t.me/intelligent_trading_signals) · 个人维护
 
 **给交易者的 ML 时间序列预测与自动交易信号框架**
 

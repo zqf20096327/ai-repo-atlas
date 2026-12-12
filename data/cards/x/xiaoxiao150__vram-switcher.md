@@ -1,6 +1,6 @@
 # xiaoxiao150/vram-switcher
 
-⭐ 76 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xiaoxiao150/vram-switcher) · [官网](https://github.com/xiaoxiao150/vram-switcher#readme) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xiaoxiao150/vram-switcher) · [官网](https://github.com/xiaoxiao150/vram-switcher#readme) · 个人维护 · 中文 README
 
 **为 AstrBot/DSH 本地 AI 陪伴接入的 GPU 显存调度器**
 

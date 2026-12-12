@@ -1,6 +1,6 @@
 # hazratali/awesome-ai-summerschool
 
-⭐ 758 · 推送 2026-12-08 · [GitHub](https://github.com/hazratali/awesome-ai-summerschool) · 个人维护
+⭐ 759 · 推送 2026-12-08 · [GitHub](https://github.com/hazratali/awesome-ai-summerschool) · 个人维护
 
 **AI/ML/医疗领域暑期学校信息清单**
 

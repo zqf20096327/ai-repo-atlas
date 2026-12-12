@@ -1,6 +1,6 @@
 # mrtrunghieu1/awesome-weight-space-programming
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/mrtrunghieu1/awesome-weight-space-programming) · 个人维护
+⭐ 3 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/mrtrunghieu1/awesome-weight-space-programming) · 个人维护
 
 **面向研究者的权重空间编程（WSP）论文策展清单**
 

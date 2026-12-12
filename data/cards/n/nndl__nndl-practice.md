@@ -1,6 +1,6 @@
 # nndl/nndl-practice
 
-⭐ 3,583 · Jupyter Notebook · 推送 2026-12-11 · [GitHub](https://github.com/nndl/nndl-practice) · [官网](https://nndl.ai/nndl-practice/) · 组织维护 · 中文 README
+⭐ 3,584 · Jupyter Notebook · 推送 2026-12-11 · [GitHub](https://github.com/nndl/nndl-practice) · [官网](https://nndl.ai/nndl-practice/) · 组织维护 · 中文 README
 
 **深度学习教材配套 PyTorch 实践代码：面向学生的 10 章 Notebook**
 

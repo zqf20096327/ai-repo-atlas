@@ -1,6 +1,6 @@
 # axioma-ai-labs/awesome-ai-agent-frameworks
 
-⭐ 37 · 推送 2026-11-29 · [GitHub](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks) · 组织维护
+⭐ 37 · 推送 2026-12-11 · [GitHub](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks) · 组织维护
 
 **AI Agent 框架策展清单：按评测维度排序并给出选型分析**
 

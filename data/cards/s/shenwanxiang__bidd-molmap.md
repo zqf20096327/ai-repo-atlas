@@ -1,6 +1,6 @@
 # shenwanxiang/bidd-molmap
 
-⭐ 146 · Jupyter Notebook · NOASSERTION · 推送 2026-04-08 · [GitHub](https://github.com/shenwanxiang/bidd-molmap) · [官网](https://molmap.readthedocs.io/en/latest/) · 个人维护
+⭐ 147 · Jupyter Notebook · NOASSERTION · 推送 2026-04-08 · [GitHub](https://github.com/shenwanxiang/bidd-molmap) · [官网](https://molmap.readthedocs.io/en/latest/) · 个人维护
 
 **分子深度学习库：把分子描述符/指纹转为特征图并用 CNN 建模**
 

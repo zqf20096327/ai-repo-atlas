@@ -1,6 +1,6 @@
 # MisterCatYes/Project-KATBOT
 
-⭐ 4 · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/MisterCatYes/Project-KATBOT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Discord 服务器主的 Gemini 驱动聊天与服务器管理机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

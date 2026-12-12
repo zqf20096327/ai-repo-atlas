@@ -1,6 +1,6 @@
 # MemTensor/MemT-1.0
 
-⭐ 669 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/MemTensor/MemT-1.0) · 组织维护 · 中文 README
+⭐ 671 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/MemTensor/MemT-1.0) · 组织维护 · 中文 README
 
 **记忆原生基础模型系列：以持久记忆承载长程历史对话**
 

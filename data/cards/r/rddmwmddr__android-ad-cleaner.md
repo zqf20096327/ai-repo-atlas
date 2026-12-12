@@ -1,6 +1,6 @@
 # rddmwmddr/android-ad-cleaner
 
-⭐ 9,576 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rddmwmddr/android-ad-cleaner) · 个人维护 · 中文 README
+⭐ 9,614 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rddmwmddr/android-ad-cleaner) · 个人维护 · 中文 README
 
 **关闭国产安卓手机系统广告与营销推送的可还原工具**
 

@@ -1,6 +1,6 @@
 # cn-vhql/StoryCraft
 
-⭐ 247 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/cn-vhql/StoryCraft) · 个人维护 · 中文 README
+⭐ 255 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/cn-vhql/StoryCraft) · 个人维护 · 中文 README
 
 **为 3-5 岁儿童生成 AI 图文绘本并导出 Kindle PDF 的工具**
 

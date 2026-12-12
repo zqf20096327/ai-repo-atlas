@@ -1,6 +1,6 @@
 # pluja/anysub
 
-⭐ 3,120 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pluja/anysub) · 个人维护
+⭐ 3,117 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pluja/anysub) · 个人维护
 
 **自托管网页工具：音视频转字幕并在线编辑导出**
 

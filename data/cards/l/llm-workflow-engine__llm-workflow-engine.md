@@ -1,6 +1,6 @@
 # llm-workflow-engine/llm-workflow-engine
 
-⭐ 3,715 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/llm-workflow-engine/llm-workflow-engine) · 组织维护
+⭐ 3,715 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/llm-workflow-engine/llm-workflow-engine) · 组织维护
 
 **面向 LLM 的命令行工具与工作流管理器**
 

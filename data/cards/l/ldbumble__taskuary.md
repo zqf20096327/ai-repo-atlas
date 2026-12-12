@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 157 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
 **把邮件/聊天/工单聚成一列、由 agent 处理且需人工批准的本地工作台**
 

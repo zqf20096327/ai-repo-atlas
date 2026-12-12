@@ -1,6 +1,6 @@
 # SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide
 
-⭐ 43 · 推送 2026-12-08 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 65 · 推送 2026-12-08 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **用 CoreGold USDT 虚拟卡管理 AI 算力账单的指南**
 

@@ -1,6 +1,6 @@
 # RumenDamyanov/php-chatbot
 
-⭐ 15 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/RumenDamyanov/php-chatbot) · 个人维护
+⭐ 15 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RumenDamyanov/php-chatbot) · 个人维护
 
 **PHP 聊天弹窗组件包：为 Web 应用接入多供应商 AI 对话**
 

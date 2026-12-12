@@ -1,6 +1,6 @@
 # mljar/automl-app
 
-⭐ 179 · Jupyter Notebook · MIT · 推送 2026-10-05 · [GitHub](https://github.com/mljar/automl-app) · [官网](https://mljar.com/automl/) · 组织维护
+⭐ 178 · Jupyter Notebook · MIT · 推送 2026-10-05 · [GitHub](https://github.com/mljar/automl-app) · [官网](https://mljar.com/automl/) · 组织维护
 
 **面向使用者的 AutoML 网页应用：上传 CSV 训练模型并批量预测**
 

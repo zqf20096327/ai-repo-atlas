@@ -1,6 +1,6 @@
 # amark/gun
 
-⭐ 19,175 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/amark/gun) · [官网](https://gun.eco/docs) · 个人维护
+⭐ 19,173 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/amark/gun) · [官网](https://gun.eco/docs) · 个人维护
 
 **去中心化图数据同步协议，供开发者构建 P2P 加密应用**
 

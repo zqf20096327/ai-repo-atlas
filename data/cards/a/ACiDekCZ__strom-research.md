@@ -1,6 +1,6 @@
 # ACiDekCZ/strom-research
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/ACiDekCZ/strom-research) · [官网](https://stromapp.info) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ACiDekCZ/strom-research) · [官网](https://stromapp.info) · 个人维护 · 中文 README
 
 **把 AI agent 变成家谱研究员：查教区档案、留证据、生成 GEDCOM**
 

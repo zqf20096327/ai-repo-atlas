@@ -1,6 +1,6 @@
 # demo112/yunqu-ai-skills
 
-⭐ 57 · HTML · MIT · 推送 2026-05-13 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
+⭐ 59 · HTML · MIT · 推送 2026-05-13 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
 
 **付费的 15 个 Claude 技能包，覆盖开发与中文营销**
 

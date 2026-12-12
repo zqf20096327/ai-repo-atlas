@@ -1,6 +1,6 @@
 # gokhantos/opencrow
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/gokhantos/opencrow) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/gokhantos/opencrow) · 个人维护
 
 **自托管多 agent 平台：在 Telegram/WhatsApp/Web 运行专属 AI agent**
 

@@ -1,6 +1,6 @@
 # voocel/ainovel-cli
 
-⭐ 2,447 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/voocel/ainovel-cli) · 个人维护
+⭐ 2,451 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/voocel/ainovel-cli) · 个人维护
 
 **多模型接入配置与本地运行时支持的工具（依据候选标注编目）**
 

@@ -1,6 +1,6 @@
 # aowang-ai/awesome-finance-agents
 
-⭐ 116 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
+⭐ 116 · JavaScript · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
 **开源金融 Agent 策展清单：按金融职能组织的双语目录**
 

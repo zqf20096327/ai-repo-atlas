@@ -1,6 +1,6 @@
 # ayazelrico/Milyonus-Agent-5.5
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
 
 **带验证记忆核心的开源自主 Agent，防记忆投毒**
 

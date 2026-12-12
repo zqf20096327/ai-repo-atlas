@@ -1,6 +1,6 @@
 # oh-Aerox/live-a-long-life
 
-⭐ 8 · Dart · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/oh-Aerox/live-a-long-life) · 个人维护 · 中文 README
+⭐ 8 · Dart · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/oh-Aerox/live-a-long-life) · 个人维护 · 中文 README
 
 **本地优先健康记录应用：聊天式记录饮食睡眠，病历单据结构化留存**
 

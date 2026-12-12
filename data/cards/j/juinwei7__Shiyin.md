@@ -1,6 +1,6 @@
 # juinwei7/Shiyin
 
-⭐ 224 · C# · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
+⭐ 226 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
 
 **给 Mac 用户的本地会议记录应用：无机器人录制 Zoom/Meet/Teams**
 

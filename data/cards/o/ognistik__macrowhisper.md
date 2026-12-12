@@ -1,6 +1,6 @@
 # ognistik/macrowhisper
 
-⭐ 230 · Swift · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ognistik/macrowhisper) · 个人维护
+⭐ 231 · Swift · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ognistik/macrowhisper) · 个人维护
 
 **Superwhisper 听写结果的自动化助手：按规则执行粘贴/开链接/跑脚本**
 

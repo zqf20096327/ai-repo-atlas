@@ -1,6 +1,6 @@
 # Derrors/reelay
 
-⭐ 41 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
 
 **自托管工具：把 Telegram 影视资源转存整理进 115 网盘媒体库**
 

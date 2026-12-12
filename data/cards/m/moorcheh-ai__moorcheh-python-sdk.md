@@ -1,6 +1,6 @@
 # moorcheh-ai/moorcheh-python-sdk
 
-⭐ 53 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/moorcheh-ai/moorcheh-python-sdk) · [官网](https://www.moorcheh.ai/) · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/moorcheh-ai/moorcheh-python-sdk) · [官网](https://www.moorcheh.ai/) · 组织维护
 
 **面向 Moorcheh 语义搜索 API 的 Python SDK**
 

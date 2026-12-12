@@ -1,6 +1,6 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,386 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,401 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
 **让 Claude/ChatGPT 等 AI 助手配置和自动化 Home Assistant 的 MCP 服务器**
 

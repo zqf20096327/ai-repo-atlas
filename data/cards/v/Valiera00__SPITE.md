@@ -1,6 +1,6 @@
 # Valiera00/SPITE
 
-⭐ 39 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/Valiera00/SPITE) · [官网](https://spite.run/) · 个人维护
+⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/Valiera00/SPITE) · [官网](https://spite.run/) · 个人维护
 
 **面向影视创作者的 AI 前期制作节点画布，自托管接入生图生视频模型**
 

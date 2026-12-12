@@ -1,6 +1,6 @@
 # theYahia/YaAll
 
-⭐ 20 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/theYahia/YaAll) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/theYahia/YaAll) · 个人维护
 
 **为 MCP 客户端提供 10 个 Yandex 服务 MCP 服务器合集**
 

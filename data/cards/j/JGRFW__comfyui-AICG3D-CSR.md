@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D-CSR
 
-⭐ 61 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-CSR) · [官网](https://aigcsi.cn) · 个人维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-CSR) · [官网](https://aigcsi.cn) · 个人维护 · 中文 README
 
 **ComfyUI 单链五节点插件：替换视频中人物与场景**
 

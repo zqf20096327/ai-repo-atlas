@@ -1,6 +1,6 @@
 # wzyn20051216/solidworks-automation-skill
 
-⭐ 3,164 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
+⭐ 3,179 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
 
 **让 Codex/Claude/Cursor 等 Agent 经 Skill/MCP 驱动桌面 CAD 并验证结果**
 

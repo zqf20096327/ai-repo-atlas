@@ -1,10 +1,10 @@
 # ahmedkhaleel2004/gitdiagram
 
-⭐ 19,756 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) · [官网](https://gitdiagram.com) · 个人维护
+⭐ 19,854 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) · [官网](https://gitdiagram.com) · 个人维护
 
-**把任意 GitHub 仓库变成可交互架构图与一分钟讲解视频**
+**给开发者把 GitHub 仓库转成交互式架构图与讲解视频**
 
-面向开发者的代码库可视化工具：将公开或私有 GitHub 仓库转换为 AI 生成的交互式架构图，附流式讲解，点击组件可跳转到对应文件，支持导出 PNG 或复制 Mermaid 源码；新增功能可将仓库生成为约一分钟的解说视频（横屏/竖屏 MP4，内嵌字幕），视频生成处于早期访问阶段。同时提供远程 MCP 服务器（无需密钥），供 AI agent 读取架构说明、组件与连接关系。本地运行需 Bun、Cloudflare R2、Upstash Redis 及 OpenAI 或 OpenRouter API key。
+将任意公开或私有 GitHub 仓库转换为可交互的架构图，并支持生成约一分钟的解说视频；点击图中组件可跳转到对应文件或目录，图可导出为 PNG 或 Mermaid 源码。私有仓库通过 GitHub token 访问。同时提供远程 MCP 服务器（无需密钥登录），供 AI agent 读取仓库架构说明、组件、连接与 Mermaid 源码，并可检索已存储的图表。本地运行需 Bun、Cloudflare R2、Redis 兼容 HTTP 端点及 OpenAI 或 OpenRouter API key。视频生成默认关闭，需额外配置并处于 early access。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
@@ -27,26 +27,24 @@
 
 ## 能力要点
 
-- 仓库 URL 将 hub 替换为 diagram 即可生成架构图
-- 点击图组件跳转到对应文件或目录
-- 远程 MCP 服务器供 AI agent 读取图表与 Mermaid 源码
-- 支持生成一分钟解说视频（早期访问）
+- 仓库 URL 中将 hub 替换为 diagram 即可生成架构图
+- 远程 MCP 服务器供 AI agent 读取与检索图表
+- 导出 PNG 或复制 Mermaid 源码，组件可跳转源码文件
+- 生成约一分钟的解说视频（MP4，横屏/竖屏，含字幕）
 
 ## 适用场景
 
-- 快速了解陌生开源仓库的整体架构
-- 为私有仓库生成架构图做团队讲解
-- 让 AI agent 通过 MCP 读取代码库结构信息
-- 为项目生成一分钟介绍视频
+- 快速了解不熟悉的开源仓库的整体结构
+- 向团队讲解项目架构并导出图表
+- 让 AI agent 通过 MCP 查询仓库架构信息
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:开发者工具/代码可视化
 
 ## 证据(README 行号)
 
 > L3: Visualize any codebase: turn any public or private GitHub repository into an interactive architecture diagram, or wa
-> L27: - **Explore the architecture** with an AI-generated diagram and streamed explanation.
 > L34: GitDiagram is a remote MCP server at `https://gitdiagram.com/mcp` (no key or sign-in). Agents can read a public rep
 
 ## 星数曲线
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1ba1e3b1508a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f1937774c254` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # felladrin/awesome-ai-web-search
 
-⭐ 1,542 · HTML · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
+⭐ 1,544 · HTML · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
 
 **AI 网页搜索软件策展清单：开源/闭源/搜索 API 三类按时间线收录**
 

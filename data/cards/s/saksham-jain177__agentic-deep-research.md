@@ -1,6 +1,6 @@
 # saksham-jain177/agentic-deep-research
 
-⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/saksham-jain177/agentic-deep-research) · [官网](https://deep-research-ai-agent.streamlit.app/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/saksham-jain177/agentic-deep-research) · [官网](https://deep-research-ai-agent.streamlit.app/) · 个人维护
 
 **自动化网络调研并生成结构化报告的双 Agent 系统工具**
 

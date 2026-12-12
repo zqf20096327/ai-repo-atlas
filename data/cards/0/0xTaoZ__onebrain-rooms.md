@@ -1,6 +1,6 @@
 # 0xTaoZ/onebrain-rooms
 
-⭐ 93 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
+⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
 
 **让多个编程 Agent 在 Mac 群聊共享一份记忆的桌面应用**
 

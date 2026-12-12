@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/stickman-qcomic-factory
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
 
 **给小说作者/漫剧创作者：把小说原文转成条漫逐格生图提示词**
 

@@ -1,6 +1,6 @@
 # rryam/LumoKit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 130 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rryam/LumoKit) · 个人维护
 
 **Swift 端侧 RAG 库：文档解析入库与语义检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

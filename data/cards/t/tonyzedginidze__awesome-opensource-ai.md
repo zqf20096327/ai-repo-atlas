@@ -1,10 +1,10 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,115 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
+⭐ 5,116 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
-**开源 AI 项目精选清单：帮助 AI 开发者查找模型、库与工具**
+**面向 AI 开发者的开源项目精选清单，按类别组织**
 
-面向使用 AI 进行构建的开发者的开源项目策展清单，按深度学习框架、高性能计算库、Rust/Julia ML 框架、NLP 与 Transformers、数据处理等类别组织条目，并标注许可证信息。软件条目需满足许可、公开可得性、采用度与可用性方面的收录要求。README 自述每日更新，条目以一句话描述加 GitHub 链接形式呈现，本清单自身不提供可安装的软件。
+一份策展型 awesome 清单，收录开源 AI 模型、框架、库、基础设施与开发者工具，按深度学习框架、高性能计算库、多语言 ML 框架、NLP/Transformer、数据处理等章节组织。条目附简要说明与许可信息（如 Apache-2.0、MIT），声明软件项目需满足许可、公开可得性、采用度与可用性等收录标准，目标是帮助读者在不用翻目录堆的情况下找到模型、库、工具与学习资源。README 声称每日更新。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Core Frameworks、Compute Libraries、NLP、Data Processing 等类别组织的条目结构
-- 条目覆盖 PyTorch、JAX、Hugging Face Transformers、Pandas 等开源项目并附一句话说明
-- 声明收录标准涵盖许可证、公开可得性、采用度与可用性
+- 按深度学习框架、Rust/Julia ML、NLP、数据处理等类别组织的条目结构
+- 条目附一句话说明、许可类型与 GitHub stars 链接
+- 声明收录标准覆盖许可、公开可得性、采用度与可用性
 
 ## 适用场景
 
-- 为 AI 项目选型时查找相应类别的开源模型、库或工具
-- 了解某一类别（如 Rust ML 框架、GPU 数据处理库）的开源选项
-- 查找带许可证标注的开源 AI 项目列表
+- 寻找构建、训练或运行 AI 系统所需的开源库与框架
+- 按类别浏览开源 AI 生态的工具与基础设施
+- 为技术选型收集候选项目清单
 
 ## 场景标签
 
@@ -37,7 +37,8 @@
 ## 证据(README 行号)
 
 > L19: Awesome Open Source AI is a curated list of open-source projects for people building with AI.
-> L25: Good entries should have a clear reason to exist. They should help people build, study, run, evaluate, or understan
+> L21: The goal is to help readers find useful models, libraries, tools, infrastructure, datasets, and learning resources 
+> L27: ## 1. Core Frameworks & Libraries
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `0eaed2f3d103` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `92fffed4807a` · [字段定义](../../DATASET.md)*

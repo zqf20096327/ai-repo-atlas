@@ -1,6 +1,6 @@
 # jim60105/copilot-prompt
 
-⭐ 22 · Python · GFDL-1.3 · 推送 2026-11-29 · [GitHub](https://github.com/jim60105/copilot-prompt) · 个人维护 · 中文 README
+⭐ 22 · Python · GFDL-1.3 · 推送 2026-12-11 · [GitHub](https://github.com/jim60105/copilot-prompt) · 个人维护 · 中文 README
 
 **个人 GitHub Copilot 提示词与指令配置仓库**
 

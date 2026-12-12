@@ -1,6 +1,6 @@
 # Geekgineer/needle-rs
 
-⭐ 112 · Rust · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/Geekgineer/needle-rs) · [官网](https://needle-rs.pages.dev) · 个人维护
+⭐ 111 · Rust · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/Geekgineer/needle-rs) · [官网](https://needle-rs.pages.dev) · 个人维护
 
 **Needle AI 工具调用模型的纯 Rust/WASM 推理运行时**
 

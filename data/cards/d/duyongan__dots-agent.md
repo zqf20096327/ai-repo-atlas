@@ -1,6 +1,6 @@
 # duyongan/dots-agent
 
-⭐ 509 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/duyongan/dots-agent) · 个人维护 · 中文 README
+⭐ 513 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/duyongan/dots-agent) · 个人维护 · 中文 README
 
 **给开发者的主动值守智能体：自主发现任务并执行**
 

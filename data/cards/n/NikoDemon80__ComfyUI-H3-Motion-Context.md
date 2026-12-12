@@ -1,6 +1,6 @@
 # NikoDemon80/ComfyUI-H3-Motion-Context
 
-⭐ 1,513 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
+⭐ 1,515 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
 
 **ComfyUI 节点包：衔接 MiniMax H3 视频片段使运动与音频跨接续**
 

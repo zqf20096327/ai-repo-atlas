@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 60 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
 
 **在 Blackwell GPU 上用 Basalt 量化部署 Qwen4-35B-A3B 的验证配方集**
 

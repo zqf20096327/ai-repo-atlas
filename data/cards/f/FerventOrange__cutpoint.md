@@ -1,6 +1,6 @@
 # FerventOrange/cutpoint
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/FerventOrange/cutpoint) · [官网](https://pypi.org/project/cutpoint/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/FerventOrange/cutpoint) · [官网](https://pypi.org/project/cutpoint/) · 个人维护
 
 **本地 AI 视频剪辑工具：自动找精彩片段并剪成成片**
 

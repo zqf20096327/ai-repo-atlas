@@ -1,6 +1,6 @@
 # John201-del/phrasesplice
 
-⭐ 208 · C++ · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/John201-del/phrasesplice) · 个人维护 · 中文 README
+⭐ 222 · C++ · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/John201-del/phrasesplice) · 个人维护 · 中文 README
 
 **面向创作者的自然语言 AI 视频剪辑工作台**
 

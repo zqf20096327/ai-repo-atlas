@@ -1,6 +1,6 @@
 # Jungroo-AI/redefiner
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Jungroo-AI/redefiner) · [官网](https://jungroo.com/redefiner/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Jungroo-AI/redefiner) · [官网](https://jungroo.com/redefiner/) · 组织维护
 
 **本地 CPU 运行的 0.8B 模型：按英文规则书抽取自定义实体**
 

@@ -1,6 +1,6 @@
 # DHT-AI-Studio/RAPTOR
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/DHT-AI-Studio/RAPTOR) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/DHT-AI-Studio/RAPTOR) · 组织维护
 
 **构建多模态智能体应用的企业级开源 AI 运行时框架**
 

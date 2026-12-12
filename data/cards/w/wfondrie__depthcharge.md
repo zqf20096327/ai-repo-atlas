@@ -1,6 +1,6 @@
 # wfondrie/depthcharge
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wfondrie/depthcharge) · [官网](https://wfondrie.github.io/depthcharge/) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/wfondrie/depthcharge) · [官网](https://wfondrie.github.io/depthcharge/) · 个人维护
 
 **质谱数据深度学习工具包：PyTorch 组件快速搭建 Transformer 模型**
 

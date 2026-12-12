@@ -1,6 +1,6 @@
 # sharifino/codebrief
 
-⭐ 3 · Dart · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/sharifino/codebrief) · 个人维护
+⭐ 4 · Dart · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/sharifino/codebrief) · 个人维护
 
 **为开发者打包免密、预算可控的代码库上下文供 AI 聊天使用**
 

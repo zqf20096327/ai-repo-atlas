@@ -1,6 +1,6 @@
 # boost-R/mboost
 
-⭐ 77 · HTML · 推送 2026-11-13 · [GitHub](https://github.com/boost-R/mboost) · 组织维护
+⭐ 76 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/boost-R/mboost) · 组织维护
 
 **R 包：用 boosting 拟合广义线性/可加/交互模型**
 

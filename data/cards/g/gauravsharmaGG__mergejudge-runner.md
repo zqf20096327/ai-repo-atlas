@@ -1,6 +1,6 @@
 # gauravsharmaGG/mergejudge-runner
 
-⭐ 53 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/gauravsharmaGG/mergejudge-runner) · [官网](https://mergejudge.si) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gauravsharmaGG/mergejudge-runner) · [官网](https://mergejudge.si) · 个人维护
 
 **自托管 AI PR 代码审查 GitHub Action，按风险车道做合并门禁**
 

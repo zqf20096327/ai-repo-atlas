@@ -1,6 +1,6 @@
 # gabury1/newbie-job-hunt
 
-⭐ 12 · Python · 推送 2026-12-10 · [GitHub](https://github.com/gabury1/newbie-job-hunt) · 个人维护
+⭐ 13 · Python · 推送 2026-12-11 · [GitHub](https://github.com/gabury1/newbie-job-hunt) · 个人维护
 
 **韩国开发新人/初级岗位每日整理的 AI 可读招聘公告数据集**
 

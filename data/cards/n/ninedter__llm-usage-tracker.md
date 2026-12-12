@@ -1,6 +1,6 @@
 # ninedter/llm-usage-tracker
 
-⭐ 21 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/ninedter/llm-usage-tracker) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/ninedter/llm-usage-tracker) · 个人维护
 
 **监测 Claude/OpenAI 订阅配额并追踪 agent 会话的自托管仪表盘**
 

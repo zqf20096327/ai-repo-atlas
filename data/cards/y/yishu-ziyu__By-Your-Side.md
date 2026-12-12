@@ -1,6 +1,6 @@
 # yishu-ziyu/By-Your-Side
 
-⭐ 11 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
 
 **Chrome 侧边栏 AI agent：读网页并代你在登录浏览器中执行多步操作**
 

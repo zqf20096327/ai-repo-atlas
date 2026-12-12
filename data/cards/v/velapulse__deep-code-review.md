@@ -1,6 +1,6 @@
 # velapulse/deep-code-review
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/velapulse/deep-code-review) · [官网](https://github.com/Luo-root/deep-code-review) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/velapulse/deep-code-review) · [官网](https://github.com/Luo-root/deep-code-review) · 个人维护 · 中文 README
 
 **给 AI Agent 用的证据驱动多维代码审查 skill**
 

@@ -1,6 +1,6 @@
 # microsoft/apm
 
-⭐ 4,550 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,559 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
 **为 coding agent 的 skills/插件/MCP 服务器提供依赖管理与治理**
 

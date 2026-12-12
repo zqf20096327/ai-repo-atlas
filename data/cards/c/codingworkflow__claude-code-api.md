@@ -1,6 +1,6 @@
 # codingworkflow/claude-code-api
 
-⭐ 337 · Python · GPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/codingworkflow/claude-code-api) · [官网](https://www.codingworkflow.com/) · 个人维护
+⭐ 336 · Python · GPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/codingworkflow/claude-code-api) · [官网](https://www.codingworkflow.com/) · 个人维护
 
 **为 Claude Code CLI 提供 OpenAI 兼容接口的 API 网关**
 

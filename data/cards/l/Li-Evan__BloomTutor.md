@@ -1,6 +1,6 @@
 # Li-Evan/BloomTutor
 
-⭐ 359 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Li-Evan/BloomTutor) · [官网](https://bloomtutor.app/) · 个人维护 · 中文 README
+⭐ 362 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Li-Evan/BloomTutor) · [官网](https://bloomtutor.app/) · 个人维护 · 中文 README
 
 **给自学者的开源 AI 一对一家教，提供苏格拉底式自适应课程**
 

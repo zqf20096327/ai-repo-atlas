@@ -1,6 +1,6 @@
 # philipbrembeck/pi-advisor
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
+⭐ 79 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
 
 **给 Pi 编码代理提供第二意见顾问工作流的插件**
 

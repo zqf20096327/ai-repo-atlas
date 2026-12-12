@@ -1,10 +1,10 @@
 # AnotiaWang/awesome-decision-models
 
-⭐ 775 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护 · 中文 README
+⭐ 776 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护
 
-**决策模型（System One）资源清单：托管 API、开源模型、运行时、论文**
+**System One/类型化决策模型资源清单：API、开源模型、运行时与论文**
 
-社区维护的决策模型策展清单，收录 System One/typed decision models 相关资源：托管 API、可下载的开源权重模型、运行时、SDK、应用、基准与论文。清单定义决策模型为读取状态（文本/JSON/媒体）并返回预定义答案概率、不生成自由文本的模型，涵盖 Noul/Choice/Score 问题类型。声明与任何模型提供商无隶属关系，接受 PR，提供英文与简体中文版本及网站。
+社区维护的决策模型（System One / typed decision models）资源清单，收录托管 API、开源权重模型、运行时、SDK、应用、基准与论文。清单按托管 API 与开源模型分节，开源模型再按公司/实验室与社区模型组织。决策模型读取状态输入（文本/JSON/媒体）与预定义问题，返回各选项概率而不生成自由文本，常见问题类型为 Noul、Choice、Score；许多条目兼容 `/v1/systemone` 请求格式。清单声明独立于任何模型提供商。
 
 ## 筛选速览
 
@@ -13,22 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按托管 API、公司/实验室开源模型、社区模型三类组织条目
-- 收录十余个托管 API 与 20 余个开源权重决策模型条目
-- 声明社区维护、不隶属于任何模型提供商
+- 收录托管 API 与开源权重模型两类决策模型资源
+- 多数条目兼容 `/v1/systemone` 请求格式
+- 开源模型部分标注许可证（Apache-2.0 / CC BY-NC 等）
+- 提供英文与简体中文双语版本
 
 ## 适用场景
 
-- 为应用选型时查找可用的决策模型 API 或开源权重
-- 调研 /v1/systemone 兼容生态的模型与运行时
-- 寻找训练自定义决策模型的论文与教程资源
+- 为应用选型决策模型 API 或开源模型
+- 查找可在本地运行的类型化决策模型与推理引擎
+- 了解各决策模型在自报基准上的表现
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `369f6c5c2099` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4eb28307a607` · [字段定义](../../DATASET.md)*

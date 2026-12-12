@@ -1,6 +1,6 @@
 # chencore/deep-live-cam-tutorial
 
-⭐ 137 · 推送 2026-04-04 · [GitHub](https://github.com/chencore/deep-live-cam-tutorial) · 个人维护 · 中文 README
+⭐ 138 · 推送 2026-04-04 · [GitHub](https://github.com/chencore/deep-live-cam-tutorial) · 个人维护 · 中文 README
 
 **Deep-Live-Cam 实时换脸工具的中文安装使用教程**
 

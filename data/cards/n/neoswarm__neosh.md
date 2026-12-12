@@ -1,6 +1,6 @@
 # neoswarm/neosh
 
-⭐ 34 · Rust · MIT · 推送 2026-10-17 · [GitHub](https://github.com/neoswarm/neosh) · [官网](https://neoswarm.dev) · 组织维护
+⭐ 33 · Rust · MIT · 推送 2026-10-17 · [GitHub](https://github.com/neoswarm/neosh) · [官网](https://neoswarm.dev) · 组织维护
 
 **面向高级用户的终端 AI agent 编排工作区（TUI）**
 

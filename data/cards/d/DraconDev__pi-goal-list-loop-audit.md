@@ -1,6 +1,6 @@
 # DraconDev/pi-goal-list-loop-audit
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
 
 **为 Pi 编码 agent 提供目标监督、独立审计与中断恢复的扩展**
 

@@ -1,6 +1,6 @@
 # tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide
 
-⭐ 82 · 推送 2026-11-30 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-11-30 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **给海外 AI 工具订阅用户的 USDT 充值虚拟卡开卡与绑卡操作指南**
 

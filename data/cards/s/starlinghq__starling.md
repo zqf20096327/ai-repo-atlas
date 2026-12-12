@@ -1,6 +1,6 @@
 # starlinghq/starling
 
-⭐ 165 · C# · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/starlinghq/starling) · [官网](https://starling.rocks) · 个人维护
+⭐ 98 · C# · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/starlinghq/starling) · [官网](https://starling.rocks) · 个人维护
 
 **.NET 开发者的本地 AI 推理 NuGet 库：无需 Python 与 API key**
 

@@ -1,6 +1,6 @@
 # opencoredev/sandbox-sdk
 
-⭐ 123 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
+⭐ 123 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
 
 **给服务端 TypeScript 与 AI agent 提供统一沙箱代码执行 API**
 

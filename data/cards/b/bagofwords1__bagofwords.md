@@ -1,6 +1,6 @@
 # bagofwords1/bagofwords
 
-⭐ 466 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
+⭐ 466 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
 
 **给团队的数据智能体分析平台：连 LLM 与数据源，内置记忆、规则与可观测性**
 

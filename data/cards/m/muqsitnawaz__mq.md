@@ -1,6 +1,6 @@
 # muqsitnawaz/mq
 
-⭐ 67 · Go · MIT · 推送 2026-07-31 · [GitHub](https://github.com/muqsitnawaz/mq) · 个人维护
+⭐ 67 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/muqsitnawaz/mq) · 个人维护
 
 **供 AI agent 用的结构化文档查询 CLI，按需提取内容省 token**
 

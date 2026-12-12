@@ -1,6 +1,6 @@
 # potnuruharshavardhan77319-bit/forge-webui-local-ai
 
-⭐ 80 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/potnuruharshavardhan77319-bit/forge-webui-local-ai) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/potnuruharshavardhan77319-bit/forge-webui-local-ai) · 个人维护
 
 **在浏览器中通过本地 Stable Diffusion 模型生成图像的 Web 界面**
 

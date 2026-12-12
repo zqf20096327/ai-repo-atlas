@@ -1,6 +1,6 @@
 # seesee75-commits/ComfyUI-MiniMaxH3-Director
 
-⭐ 373 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director) · 个人维护
+⭐ 374 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director) · 个人维护
 
 **ComfyUI 时间线编辑节点：用 MiniMax H3 分镜生成任意长度带声视频**
 

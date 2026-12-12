@@ -1,6 +1,6 @@
 # xxDoman/strata-gfx906
 
-⭐ 33 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/xxDoman/strata-gfx906) · [官网](https://hub.docker.com/r/xxdoman/strata-mi50) · 个人维护
+⭐ 34 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/xxDoman/strata-gfx906) · [官网](https://hub.docker.com/r/xxdoman/strata-mi50) · 个人维护
 
 **在 AMD MI50/MI60/Radeon VII 上通过 Docker 运行 Strata 推理引擎**
 

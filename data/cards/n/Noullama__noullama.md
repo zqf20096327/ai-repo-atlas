@@ -1,6 +1,6 @@
 # Noullama/noullama
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Noullama/noullama) · [官网](https://noullama.dev) · 个人维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Noullama/noullama) · [官网](https://noullama.dev) · 个人维护
 
 **在本地运行决策模型的工作台与 API**
 

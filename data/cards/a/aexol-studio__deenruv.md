@@ -1,6 +1,6 @@
 # aexol-studio/deenruv
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/aexol-studio/deenruv) · [官网](https://deenruv.com) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/aexol-studio/deenruv) · [官网](https://deenruv.com) · 组织维护
 
 **开源 headless 电商框架：GraphQL API+React 管理后台+插件体系**
 

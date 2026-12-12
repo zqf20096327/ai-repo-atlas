@@ -1,10 +1,10 @@
 # microsoft/agent-governance-toolkit
 
-⭐ 6,665 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/agent-governance-toolkit) · 组织维护
+⭐ 6,655 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/agent-governance-toolkit) · 组织维护 · 中文 README
 
-**为自主 AI Agent 提供策略执行、身份与沙箱治理的工具包**
+**给 AI Agent 加策略管控、身份与审计的治理工具包**
 
-微软出品的 Agent 治理工具包：在应用代码层拦截每次工具调用、消息发送与代理委托，依据 YAML/OPA/Cedar 策略做确定性 fail-closed 判定，记录防篡改审计日志；配套零信任身份（SPIFFE/DID/mTLS）、四特权环执行沙箱、kill switch 与 SLO 监控。提供 Python/TypeScript/.NET/Rust/Go 五种 SDK 与 agt CLI（合规校验、提示注入审计），并支持 Claude Code 等插件式接入。需 Python 3.10+，Azure 集成为可选。
+微软发布的面向自治 AI Agent 的治理工具包，覆盖策略执行、零信任身份、执行沙箱与 SRE 可靠性，宣称覆盖 OWASP Agentic Top 10。核心机制是在工具调用到达执行层前由确定性策略引擎拦截：govern() 包装器对每次调用评估 YAML 策略、写审计日志并在违规时抛出 GovernanceDenied。以 Python 为主（v4.1.0 起将 45 个包合并为 5 个分发），另提供 TypeScript/.NET/Rust/Go SDK 与 agt CLI（安装检查、OWASP 验证、策略 lint、提示注入审计）。各层可选，多数场景仅需策略执行加审计。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每次工具调用经确定性策略引擎判定，拒绝时抛出 GovernanceDenied
-- 防篡改审计日志记录策略版本、请求与允许/拒绝原因
-- 五语言 SDK（Python/TS/.NET/Rust/Go）+ agt CLI（agt verify/red-team 等）
-- 覆盖 10/10 OWASP Agentic Top 10（自述）
+- govern() 两行代码包装任意工具函数并强制策略
+- 策略引擎 + 身份（SPIFFE/DID/mTLS）+ 防篡改审计日志分层架构
+- 五个语言 SDK 与 agt CLI（OWASP 合规验证、红队扫描）
+- 支持 14+ Agent 框架集成（原生/适配器/插件）
 
 ## 适用场景
 
-- 多 Agent 系统中为每次工具调用做策略准入与审计
-- 满足审计/监管对决策记录的可追溯要求
-- 对 prompts 做提示注入红队扫描并纳入 CI 门禁
+- 给多 Agent 系统的每个工具调用加策略门控与审计
+- 满足审计方对 Agent 决策可追溯记录的要求
+- 上线前对提示注入做自动化审计与 CI 门禁
+- 在多语言技术栈中统一接入 Agent 治理
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L30: Policy enforcement, identity, sandboxing, and SRE for autonomous AI agents. One `pip install`, any framework.
-> L44: AGT does not try to win that fight inside the prompt. Every tool call, message send, and delegation is intercepted 
-> L173: Agent ──► Policy Engine ──► Identity ──► Audit Log
+> L29: Policy enforcement, identity, sandboxing, and SRE for autonomous AI agents. One `pip install`, any framework.
+> L178: Every layer is optional. Start with `govern()` and add layers as your risk profile grows. Most teams run policy en
+> L247: |Framework|Integration|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `570725821dd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `66df494f9cf7` · [字段定义](../../DATASET.md)*

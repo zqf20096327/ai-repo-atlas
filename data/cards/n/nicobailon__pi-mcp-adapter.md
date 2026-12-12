@@ -1,6 +1,6 @@
 # nicobailon/pi-mcp-adapter
 
-⭐ 1,675 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/nicobailon/pi-mcp-adapter) · 个人维护
+⭐ 1,676 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/nicobailon/pi-mcp-adapter) · 个人维护
 
 **Pi 编码代理的 MCP 适配器：按需加载工具以节省上下文**
 

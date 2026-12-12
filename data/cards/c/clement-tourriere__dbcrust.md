@@ -1,6 +1,6 @@
 # clement-tourriere/dbcrust
 
-⭐ 94 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/clement-tourriere/dbcrust) · [官网](https://clement-tourriere.github.io/dbcrust/) · 个人维护
+⭐ 95 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/clement-tourriere/dbcrust) · [官网](https://clement-tourriere.github.io/dbcrust/) · 个人维护
 
 **终端多数据库 CLI/工作台，AI 助手为可选功能**
 

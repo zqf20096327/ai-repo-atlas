@@ -1,6 +1,6 @@
 # mukul975/mcp-web-scrape
 
-⭐ 53 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/mukul975/mcp-web-scrape) · [官网](https://github.com/mukul975/mcp-web-scrape#readme) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/mukul975/mcp-web-scrape) · [官网](https://github.com/mukul975/mcp-web-scrape#readme) · 个人维护
 
 **面向 AI agent 的网页内容抓取 MCP 服务器：抓取 URL 输出带引用的 Markdown**
 

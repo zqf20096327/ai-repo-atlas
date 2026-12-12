@@ -1,6 +1,6 @@
 # sap-tutorials/tutorials-ims
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sap-tutorials/tutorials-ims) · [官网](https://sap-tutorials.github.io/tutorials-ims/) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sap-tutorials/tutorials-ims) · [官网](https://sap-tutorials.github.io/tutorials-ims/) · 组织维护
 
 **SAP 开发者门户的教程托管平台：构建时拉取 GitHub 教程并静态渲染**
 

@@ -1,6 +1,6 @@
 # sammargolis/OpenScribe
 
-⭐ 243 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sammargolis/OpenScribe) · [官网](https://openscribe.org) · 个人维护
+⭐ 245 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sammargolis/OpenScribe) · [官网](https://openscribe.org) · 个人维护
 
 **给临床医生的录音转结构化病历开源工具**
 

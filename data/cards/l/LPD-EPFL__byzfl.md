@@ -1,6 +1,6 @@
 # LPD-EPFL/byzfl
 
-⭐ 37 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/LPD-EPFL/byzfl) · [官网](https://byzfl.epfl.ch/) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/LPD-EPFL/byzfl) · [官网](https://byzfl.epfl.ch/) · 组织维护
 
 **健壮联邦学习 Python 库：抗拜占庭聚合与攻击仿真**
 

@@ -1,6 +1,6 @@
 # bjh0222/AIEdu
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/bjh0222/AIEdu) · 个人维护 · 中文 README
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/bjh0222/AIEdu) · 个人维护 · 中文 README
 
 **本地优先的 AI 学习材料生成与阅读工作台**
 

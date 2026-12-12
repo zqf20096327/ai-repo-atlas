@@ -1,10 +1,10 @@
 # jegly/Box
 
-⭐ 1,085 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
+⭐ 1,088 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
 
-**Android 全离线端侧 AI 应用套件（Google AI Edge Gallery 分叉）**
+**Android 全离线端侧 AI 应用：文生图、语音、视觉、RAG 一体**
 
-面向 Android 用户的完全离线端侧 AI 套件，为 Google AI Edge Gallery 的分叉，自称较上游多出 50+ 功能。功能覆盖端侧图像生成、Box Assist 视障语音辅助、图像放大、人脸识别、照片擦除/修补、音乐与声音生成、语音对话、文档分析与问答、视觉 AI、RAG、MCP 服务器支持、加密聊天记录与生物识别锁等。引擎基于 llama.cpp、stable-diffusion.cpp、whisper.cpp 与 LiteRT，支持 GGUF 模型导入及 Snapdragon/Tensor/MediaTek NPU 与 GPU 加速；通过 APK 或 Obtainium 安装，提供 Main 与 custom-rom-support 两个版本。
+Google AI Edge Gallery 的安全加固分支，面向 Android 用户提供完全离线运行的端侧 AI 套件：设备端图像生成（Bonsai Image 4B、FLUX.2 klein、Z-Image Turbo、iris-3b Turbo）、语音模式、语音输入与多语言 TTS、视觉 AI、文档分析与问答、人脸识别、抠图/扩图、音乐生成、RAG 与 MCP 服务器支持。通过 LiteRT 与 llama.cpp 混合引擎运行，支持 Snapdragon/Tensor/MediaTek NPU 与 GPU 加速，内置 GGUF 模型导入、生物识别锁与加密聊天记录。以 APK 分发，支持主流 ROM 与无 Google 服务的自定义 ROM 版本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 llama.cpp / LiteRT 的全离线端侧推理，支持 GGUF 模型导入
-- 端侧扩散模型图像生成（Bonsai Image 4B、FLUX.2 klein、iris-3b Turbo 等）
+- 端侧图像生成：iris-3b Turbo 768×768、13.7 GB，纯 GPU 运行不出设备
+- llama.cpp 引擎支持与 GGUF 模型导入
 - Snapdragon/Tensor/MediaTek NPU 与 Vulkan GPU 加速
-- Box Assist：面向视障与低视力用户的语音相机辅助
+- 生物识别锁、SQLCipher 加密聊天记录与 PQC ML-DSA-87 签名发布
 
 ## 适用场景
 
-- 在无网络或去 Google 化 ROM 的手机上运行本地 AI 模型
-- 端侧生成图像、放大照片、擦除背景与修补图片
-- 视障用户通过语音获得相机画面辅助
-- 本地加密存储聊天记录并需生物识别锁保护隐私
+- 在无网络环境下在手机上运行文本/图像/语音模型
+- 在 GrapheneOS 等无 Google 服务的自定义 ROM 上使用端侧 AI
+- 为视障用户提供语音摄像头辅助（Box Assist）
+- 手机端导入 GGUF 模型做本地推理
 
 ## 场景标签
 
-`图像生成` `人脸识别` `RAG` `语音 Agent` · 领域:对话与助手
+`图像生成` `语音合成` `RAG` `人脸识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L78: **Box is a security-hardened, feature rich fork of Google AI Edge Gallery — with on-device image generation (Bonsai
-> L41: Download Box v3.5.8 APK
-> L59: |**Main**|Stock Android (Pixel, Samsung, etc.)|
+> L94: |v3.5.8|**🧠 New models: Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B-Instruct-2507**|Three Alibaba Qwen3 text models (Apache-2.
+> L100: |v3.5.6|**🎨 iris-3b Turbo — 768×768 image generation**|A fourth on-device image generator and the highest-resoluti
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `164fef7ef031` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3014c0877ba8` · [字段定义](../../DATASET.md)*

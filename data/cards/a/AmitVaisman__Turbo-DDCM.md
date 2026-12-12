@@ -1,6 +1,6 @@
 # AmitVaisman/Turbo-DDCM
 
-⭐ 19 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/AmitVaisman/Turbo-DDCM) · [官网](https://amitvaisman.github.io/turbo_ddcm/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/AmitVaisman/Turbo-DDCM) · [官网](https://amitvaisman.github.io/turbo_ddcm/) · 组织维护
 
 **基于扩散模型的零样本图像压缩论文官方代码（ICLR 2026）**
 

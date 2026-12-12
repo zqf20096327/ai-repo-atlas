@@ -1,6 +1,6 @@
 # code10/OMega
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/code10/OMega) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/code10/OMega) · 个人维护
 
 **本地优先的 Node.js agent 运行时：构建并控制自有 agent**
 

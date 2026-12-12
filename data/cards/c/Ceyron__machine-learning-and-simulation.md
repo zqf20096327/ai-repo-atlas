@@ -1,6 +1,6 @@
 # Ceyron/machine-learning-and-simulation
 
-⭐ 1,213 · Jupyter Notebook · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Ceyron/machine-learning-and-simulation) · 个人维护
+⭐ 1,214 · Jupyter Notebook · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Ceyron/machine-learning-and-simulation) · 个人维护
 
 **面向 ML 与仿真的 YouTube 教学笔记与源码合集（英/德）**
 

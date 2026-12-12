@@ -1,6 +1,6 @@
 # criptogus/agentic-crm
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/criptogus/agentic-crm) · [官网](https://zeroagency.ai/products/agentic-crm) · 个人维护 · 中文 README
+⭐ 8 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/criptogus/agentic-crm) · [官网](https://zeroagency.ai/products/agentic-crm) · 个人维护 · 中文 README
 
 **给 AI agent 团队用的自托管 CRM，记录每个承诺的证据**
 

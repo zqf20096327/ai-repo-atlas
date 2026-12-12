@@ -1,6 +1,6 @@
 # langchain-ai/lca-lc-foundations
 
-⭐ 765 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-lc-foundations) · 组织维护
+⭐ 766 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-lc-foundations) · 组织维护
 
 **面向开发者的 LangChain 入门课程配套 Notebook 仓库**
 

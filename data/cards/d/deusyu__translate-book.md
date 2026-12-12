@@ -1,6 +1,6 @@
 # deusyu/translate-book
 
-⭐ 2,558 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,569 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
 **面向 Agent Skills 兼容代理的整本书并行翻译技能**
 

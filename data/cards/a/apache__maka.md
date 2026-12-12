@@ -1,6 +1,6 @@
 # apache/maka
 
-⭐ 6,032 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/apache/maka) · 组织维护
+⭐ 6,032 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/apache/maka) · 组织维护
 
 **面向终端与桌面的本地优先 agent 工作台，记录完整执行轨迹**
 

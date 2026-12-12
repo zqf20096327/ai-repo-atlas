@@ -1,6 +1,6 @@
 # Cloud-Cad-Ai/solidworks-mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Cloud-Cad-Ai/solidworks-mcp) · [官网](https://www.cloudcadai.com/product/solidworks-mcp/) · 组织维护
 
 **让 Claude/Cursor/Codex 用自然语言操控 SolidWorks 的本地 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

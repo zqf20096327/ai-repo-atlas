@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide
 
-⭐ 59 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 80 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 虚拟卡支付海外算力与模型账单的指南**
 

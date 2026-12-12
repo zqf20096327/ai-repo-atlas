@@ -1,6 +1,6 @@
 # AntigmaLabs/ante
 
-⭐ 2,191 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,223 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
 **自带推理引擎的 Rust 单二进制终端编码 agent 运行时**
 

@@ -1,6 +1,6 @@
 # RitechSolutions/genassist
 
-⭐ 64 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/RitechSolutions/genassist) · [官网](https://genassist.ai/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RitechSolutions/genassist) · [官网](https://genassist.ai/) · 组织维护
 
 **构建、管理和部署 AI agent 的自托管平台，含对话与分析**
 

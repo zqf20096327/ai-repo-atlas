@@ -1,6 +1,6 @@
 # ConardLi/garden-skills
 
-⭐ 16,564 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ConardLi/garden-skills) · [官网](https://github.com/ConardLi/garden-skills) · 个人维护 · 中文 README
+⭐ 16,599 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ConardLi/garden-skills) · [官网](https://github.com/ConardLi/garden-skills) · 个人维护 · 中文 README
 
 **为 AI 编码 agent 提供网页设计、检索、图像生成等技能合集**
 

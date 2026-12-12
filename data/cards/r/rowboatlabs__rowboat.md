@@ -1,6 +1,6 @@
 # rowboatlabs/rowboat
 
-⭐ 18,364 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护 · 中文 README
+⭐ 18,369 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护 · 中文 README
 
 **让多个 AI agent 在群聊中协作的团队工作台**
 

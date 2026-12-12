@@ -1,6 +1,6 @@
 # Dani-Devlop/edit-master-skill
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Dani-Devlop/edit-master-skill) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Dani-Devlop/edit-master-skill) · 个人维护
 
 **让任意 AI agent 执行短视频剪辑流程的 SKILL.md 技能包**
 

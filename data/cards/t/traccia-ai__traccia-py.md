@@ -1,6 +1,6 @@
 # traccia-ai/traccia-py
 
-⭐ 525 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
+⭐ 559 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
 
 **给 AI Agent 团队提供追踪、评测与运行时治理的 OpenTelemetry SDK**
 

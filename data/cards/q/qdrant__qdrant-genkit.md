@@ -1,6 +1,6 @@
 # qdrant/qdrant-genkit
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/qdrant/qdrant-genkit) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/qdrant/qdrant-genkit) · 组织维护
 
 **为 Genkit 开发者提供 Qdrant 索引与检索插件**
 

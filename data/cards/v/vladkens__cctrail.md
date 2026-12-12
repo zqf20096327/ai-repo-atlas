@@ -1,6 +1,6 @@
 # vladkens/cctrail
 
-⭐ 12 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
 
 **给 AI 编码工具用户的本地用时/Token/费用统计 CLI**
 

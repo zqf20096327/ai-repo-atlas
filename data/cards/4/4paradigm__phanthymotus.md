@@ -1,6 +1,6 @@
 # 4paradigm/phanthymotus
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/4paradigm/phanthymotus) · [官网](https://motus.phanthy.com/) · 组织维护 · 中文 README
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/4paradigm/phanthymotus) · [官网](https://motus.phanthy.com/) · 组织维护 · 中文 README
 
 **给具身 AI 智能体提供感知-决策-执行框架的平台**
 

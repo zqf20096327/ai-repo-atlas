@@ -1,6 +1,6 @@
 # jjang-ai/mlxstudio
 
-⭐ 1,004 · 推送 2026-12-09 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
+⭐ 1,007 · 推送 2026-12-09 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
 
 **Mac 用户本地运行 LLM 的原生推理服务应用**
 

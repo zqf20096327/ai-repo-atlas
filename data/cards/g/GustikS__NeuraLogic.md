@@ -1,6 +1,6 @@
 # GustikS/NeuraLogic
 
-⭐ 122 · Java · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GustikS/NeuraLogic) · 组织维护
+⭐ 121 · Java · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GustikS/NeuraLogic) · 组织维护
 
 **通过可微逻辑编程整合深度与关系学习的 Java 框架**
 

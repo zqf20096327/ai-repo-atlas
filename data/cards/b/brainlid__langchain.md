@@ -1,6 +1,6 @@
 # brainlid/langchain
 
-⭐ 1,219 · Elixir · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/brainlid/langchain) · [官网](https://hexdocs.pm/langchain/) · 个人维护
+⭐ 1,220 · Elixir · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/brainlid/langchain) · [官网](https://hexdocs.pm/langchain/) · 个人维护
 
 **Elixir 开发者用 LLM 接入框架，链接多模型与应用数据**
 

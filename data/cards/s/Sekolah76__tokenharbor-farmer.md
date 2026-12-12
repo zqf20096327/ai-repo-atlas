@@ -1,6 +1,6 @@
 # Sekolah76/tokenharbor-farmer
 
-⭐ 12 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
 
 **批量注册 TokenHarbor 账号生成 API key 并注入 9Router 的 CLI 工具**
 

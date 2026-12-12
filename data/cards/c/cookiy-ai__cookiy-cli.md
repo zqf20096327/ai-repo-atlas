@@ -1,6 +1,6 @@
 # cookiy-ai/cookiy-cli
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/cookiy-ai/cookiy-cli) · [官网](https://cookiy.ai) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cookiy-ai/cookiy-cli) · [官网](https://cookiy.ai) · 组织维护
 
 **Cookiy AI 的命令行客户端：终端执行用户研究与量化调研**
 

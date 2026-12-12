@@ -1,6 +1,6 @@
 # lucidrains/fast-weight-attention
 
-⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/fast-weight-attention) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lucidrains/fast-weight-attention) · 个人维护
 
 **快速权重情景记忆注意力机制的 PyTorch 实现**
 

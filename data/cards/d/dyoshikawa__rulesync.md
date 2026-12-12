@@ -1,10 +1,10 @@
 # dyoshikawa/rulesync
 
-⭐ 1,715 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,716 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为 AI 编码工具统一生成规则、命令、MCP 等配置文件的 CLI**
+**为多款 AI 编程工具统一生成/转换配置文件的 CLI**
 
-Node.js CLI 工具，从统一的 AI 规则文件（.rulesync/）为多种 AI 开发工具自动生成配置文件，覆盖 rules、commands、MCP、ignore、subagents、skills 等功能类型。支持从既有配置（CLAUDE.md、.cursorrules 等）导入，可将配置直接在工具间转换；也可通过 init 创建示例规则与配置。安装途径包括 npm 全局安装、Homebrew tap 与单二进制脚本安装。README 维护了 70 余个目标工具的支持矩阵及弃用说明，如 ignore 功能由 permissions 取代、部分上游停更工具的兼容策略等。
+Node.js 命令行工具，从统一的 AI 规则文件（.rulesync/ 作为唯一事实源）为各类 AI 开发工具自动生成配置文件，覆盖 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性。支持直接导入现有配置（如 CLAUDE.md、.cursorrules）与一键跨工具转换（convert 命令），支持表格列出的约 70 个工具及 AGENTS.md 等开放标准。通过 npm、Homebrew tap 或独立二进制脚本安装，并设有特性弃用与迁移说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Node.js CLI 工具，从统一的 AI 规则文件（.rulesync/）为多种 AI �
 
 ## 能力要点
 
-- 从统一规则文件为多种 AI 编码工具批量生成配置
-- 支持导入既有配置与工具间直接转换（rulesync convert）
-- 覆盖 rules、commands、MCP、subagents、skills 等多种配置类型
-- 支持 npm、Homebrew 与单二进制安装
+- 以 .rulesync/ 目录为唯一事实源，为约 70 个 AI 编程工具生成配置
+- rulesync import 可从 CLAUDE.md、.cursorrules、copilot-instructions.md 等导入
+- rulesync convert 无需 .rulesync/ 文件即可跨工具直接转换配置
+- 支持 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性
 
 ## 适用场景
 
-- 团队同时使用多个 AI 编码工具时统一维护规则文件
-- 将 Cursor 规则转换为 Copilot/Claude Code 配置
-- 导入存量 CLAUDE.md、.cursorrules 等配置到统一工作流
+- 团队同时使用多个 AI 编程工具时统一维护一套规则文件
+- 将现有 Cursor 规则一键转换为 Claude Code 与 Copilot 配置
+- 初始化新项目时生成各 AI 工具的示例规则与配置骨架
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码工具配置管理
+ · 领域:开发者工具/AI 编程基础设施
 
 ## 证据(README 行号)
 
 > L14: A Node.js CLI tool that automatically generates configuration files for various AI development tools from unified A
+> L76: The tables below show whether each tool supports a given feature (✅ = supported, blank = not supported). A ✅ means 
 > L80: |Tool|rules|ignore|mcp|models|commands|subagents|skills|hooks|permissions|checks|workflows|
-> L168: - ⚠️: Deprecated — still supported, but see the note below
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f6a90cbd278f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `09b1844f5bf7` · [字段定义](../../DATASET.md)*

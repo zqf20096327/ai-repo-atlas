@@ -1,6 +1,6 @@
 # microsoft/hve-squad
 
-⭐ 27 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
+⭐ 30 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
 
 **面向 Copilot 环境的多 Agent 协作插件：分发请求并行执行**
 

@@ -1,6 +1,6 @@
 # Onion99/KMP-MineStableDiffusion
 
-⭐ 134 · Kotlin · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Onion99/KMP-MineStableDiffusion) · 个人维护 · 中文 README
+⭐ 135 · Kotlin · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Onion99/KMP-MineStableDiffusion) · 个人维护 · 中文 README
 
 **安卓/iOS/桌面本地离线运行 Stable Diffusion 生图应用**
 

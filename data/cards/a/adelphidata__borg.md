@@ -1,6 +1,6 @@
 # adelphidata/borg
 
-⭐ 11 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/adelphidata/borg) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/adelphidata/borg) · 组织维护
 
 **本地运行的安全优先个人 AI 助理，可接管任务与设备**
 

@@ -1,6 +1,6 @@
 # 123Cx330Yrx/riftcoach-agent
 
-⭐ 98 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/123Cx330Yrx/riftcoach-agent) · 个人维护 · 中文 README
+⭐ 98 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/123Cx330Yrx/riftcoach-agent) · 个人维护 · 中文 README
 
 **为英雄联盟玩家生成质量门控赛后复盘报告的 Agent 引擎**
 

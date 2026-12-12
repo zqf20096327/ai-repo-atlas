@@ -1,6 +1,6 @@
 # ChenLiu-1996/LM-Dispersion
 
-⭐ 132 · Python · NOASSERTION · 推送 2026-06-21 · [GitHub](https://github.com/ChenLiu-1996/LM-Dispersion) · [官网](https://chenliu-1996.github.io/projects/LM-Dispersion/) · 个人维护
+⭐ 133 · Python · NOASSERTION · 推送 2026-06-21 · [GitHub](https://github.com/ChenLiu-1996/LM-Dispersion) · [官网](https://chenliu-1996.github.io/projects/LM-Dispersion/) · 个人维护
 
 **ICML 2026 论文官方代码：embedding 凝聚现象观测与 dispersion loss 训练目标**
 

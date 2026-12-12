@@ -1,6 +1,6 @@
 # pmady/llmops
 
-⭐ 21 · Shell · CC0-1.0 · 推送 2026-07-05 · [GitHub](https://github.com/pmady/llmops) · 个人维护
+⭐ 20 · Shell · CC0-1.0 · 推送 2026-07-05 · [GitHub](https://github.com/pmady/llmops) · 个人维护
 
 **LLMOps 工具、框架与资源的策展清单**
 

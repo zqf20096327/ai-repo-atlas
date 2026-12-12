@@ -1,6 +1,6 @@
 # modelflare-ai/AnyModelBot
 
-⭐ 5,389 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/modelflare-ai/AnyModelBot) · [官网](https://anymodel.bot/) · 组织维护 · 中文 README
+⭐ 5,391 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/modelflare-ai/AnyModelBot) · [官网](https://anymodel.bot/) · 组织维护 · 中文 README
 
 **本地优先的多模型 AI 机器人桌面应用，可接入聊天渠道干活**
 

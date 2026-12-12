@@ -1,6 +1,6 @@
 # junginho0901/Kubeast
 
-⭐ 14 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护 · 中文 README
 
 **多集群 Kubernetes 控制台，内置按用户权限操作的 AI 助手**
 

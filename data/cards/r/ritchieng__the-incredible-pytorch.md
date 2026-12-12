@@ -1,6 +1,6 @@
 # ritchieng/the-incredible-pytorch
 
-⭐ 12,670 · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ritchieng/the-incredible-pytorch) · 个人维护
+⭐ 12,669 · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ritchieng/the-incredible-pytorch) · 个人维护
 
 **PyTorch 相关教程、论文、项目与社区的资源清单**
 

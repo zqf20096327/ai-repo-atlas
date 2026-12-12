@@ -1,6 +1,6 @@
 # MoonshotAI/kosong
 
-⭐ 524 · 推送 2026-07-16 · [GitHub](https://github.com/MoonshotAI/kosong) · [官网](https://moonshotai.github.io/kosong/) · 组织维护 · 中文 README
+⭐ 523 · 推送 2026-07-16 · [GitHub](https://github.com/MoonshotAI/kosong) · [官网](https://moonshotai.github.io/kosong/) · 组织维护 · 中文 README
 
 **面向 AI agent 应用的 LLM 抽象层（已迁移至 kimi-cli monorepo）**
 

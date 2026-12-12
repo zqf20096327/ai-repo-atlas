@@ -1,6 +1,6 @@
 # Nari-Ab/agent-roast
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nari-Ab/agent-roast) · [官网](https://nari-ab.github.io/agent-roast/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Nari-Ab/agent-roast) · [官网](https://nari-ab.github.io/agent-roast/) · 个人维护
 
 **拦截 AI 编码代理削弱测试或 CI 门槛的审查工具**
 

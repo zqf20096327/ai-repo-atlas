@@ -1,6 +1,6 @@
 # 0xdea/oneiromancer
 
-⭐ 152 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/0xdea/oneiromancer) · [官网](https://ollama.com) · 个人维护
+⭐ 152 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/0xdea/oneiromancer) · [官网](https://ollama.com) · 个人维护
 
 **逆向工程助手：用本地微调 LLM 分析 Hex-Rays 伪代码**
 

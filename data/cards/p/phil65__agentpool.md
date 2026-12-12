@@ -1,6 +1,6 @@
 # phil65/agentpool
 
-⭐ 204 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
+⭐ 205 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
 
 **多 AI agent 的统一编排枢纽：YAML 配置、标准协议暴露**
 

@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,365 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
+⭐ 3,392 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
 
-**面向 Pi 的编码 agent 终端工作区：编排会话、变更与审查**
+**给开发者的终端 AI 编码代理工作台：编排、审查与记忆一体**
 
-构建于 Pi 之上的终端工作区，将编码 agent 的编排、任务、Git 变更与审查流程收拢在一个界面中。核心机制包括：el Gentleman 六步工作流（意图→范围→执行→可审查证据）、ODD 七步开发流程与可恢复的特性文档、按理解/风险/可恢复性路由的聚焦子代理（只读 explorer、并行 writer、独立 verifier），以及内置 diff 查看器、本地 Web 视图 Gentle Tower 和持久记忆 Engram。通过 npm 提供 MIT 许可包。
+面向 Pi 环境的终端工作台，将编码代理编排、实时任务、Git diff 查看、持久记忆（Engram）与权限控制整合在一个界面。核心机制包括：六步 el Gentleman 工作流、七步 Organic Driven Development（ODD，默认开启且可关闭）、按理解程度与风险路由任务的聚焦子代理（只读探索者、并行写入者、独立验证者）、风险分级的原生审查路径，以及仅监听 127.0.0.1 的本地 Web 视图 Gentle Tower。以 npm 包分发，MIT 许可，由用户赞助资助。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 并行子代理编排：只读 explorer、并行 writer、独立 verifier，父会话负责最终结果
-- Gentle Changes 聚合当前仓库及各 worktree 的未提交变更视图
-- Gentle Tower 本地 Web 视图：每个会话一层楼，支持查看任务、发消息、调整权限
-- ODD 流程用单一特性文档跨会话恢复进度，交接按原文引用 spec
+- 子代理编排：只读探索者、并行写入者、独立验证者按规则路由
+- ODD 特性文档镜像到 Engram，进度可跨会话恢复
+- Gentle Changes 汇总主仓库与各 worktree 的未提交变更
+- Gentle Tower 本地 Web 视图（仅 127.0.0.1，每次启动新 token）
 
 ## 适用场景
 
-- 在终端里同时管理多个并行编码 agent 会话
-- 审查 agent 产生的未提交 diff 并决定是否提交
-- 高风险变更让独立 verifier 出证据后再合入
-- 通过浏览器查看各会话的 agent 状态与任务进度
+- 在终端同时管理多个并行编码代理会话
+- 审查代理留下的未提交变更与逐文件 diff
+- 长任务中断后依据特性文档恢复进度
+- 在浏览器里查看各代理会话状态并下发消息
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21:  Your terminal can run an agent. Your workspace should help you lead it. gentle-shell is your coding agent, bringin
+> L68: **Organic Driven Development (ODD)** is the everyday path: questions, reviews and proposals stay read-only until yo
 > L121: A bare terminal answers "what is the agent doing?" only with scrollback. gentle-shell turns your Pi session into a
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e70c32878712` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ed624e78b147` · [字段定义](../../DATASET.md)*

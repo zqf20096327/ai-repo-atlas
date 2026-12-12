@@ -1,6 +1,6 @@
 # xiabai2008/ruoyi-scan
 
-⭐ 80 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xiabai2008/ruoyi-scan) · [官网](https://xiabai2008.github.io/ruoyi-scan/) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xiabai2008/ruoyi-scan) · [官网](https://xiabai2008.github.io/ruoyi-scan/) · 个人维护 · 中文 README
 
 **面向安全人员的若依（RuoYi）框架专项漏洞扫描器**
 

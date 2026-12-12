@@ -1,6 +1,6 @@
 # DSXiangLi/DecryptPrompt
 
-⭐ 3,453 · 推送 2026-12-09 · [GitHub](https://github.com/DSXiangLi/DecryptPrompt) · 个人维护 · 中文 README
+⭐ 3,452 · 推送 2026-12-09 · [GitHub](https://github.com/DSXiangLi/DecryptPrompt) · 个人维护 · 中文 README
 
 **面向LLM学习者的Prompt/Agent论文解读与资源汇总清单**
 

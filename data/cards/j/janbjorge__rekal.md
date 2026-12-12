@@ -1,6 +1,6 @@
 # janbjorge/rekal
 
-⭐ 53 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/janbjorge/rekal) · [官网](https://janbjorge.github.io/rekal/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/janbjorge/rekal) · [官网](https://janbjorge.github.io/rekal/) · 个人维护
 
 **为 AI 编码 agent 提供本地 SQLite 长期记忆的 CLI 工具**
 

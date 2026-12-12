@@ -1,6 +1,6 @@
 # plasmate-labs/plasmate
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
 **面向 agent 的浏览器引擎：HTML 输入，输出结构化 SOM**
 

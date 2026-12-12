@@ -1,6 +1,6 @@
 # 21pounder/anvil
 
-⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/21pounder/anvil) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/21pounder/anvil) · 个人维护 · 中文 README
 
 **终端 AI 编码 agent：从粗略想法到可运行代码**
 

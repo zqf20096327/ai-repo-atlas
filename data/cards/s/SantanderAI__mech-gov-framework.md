@@ -1,6 +1,6 @@
 # SantanderAI/mech-gov-framework
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/mech-gov-framework) · [官网](https://github.com/SantanderAI) · 组织维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/mech-gov-framework) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **LLM 高风险决策的机械治理框架：硬门禁与治理度量**
 

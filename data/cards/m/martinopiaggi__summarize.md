@@ -1,6 +1,6 @@
 # martinopiaggi/summarize
 
-⭐ 239 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
+⭐ 241 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
 
 **从 11+ 来源生成视频 AI 摘要的多接口工具**
 

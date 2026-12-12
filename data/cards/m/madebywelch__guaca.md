@@ -1,6 +1,6 @@
 # madebywelch/guaca
 
-⭐ 60 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
+⭐ 61 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
 
 **自托管多 agent 协作组：后台静默干活，重要事项才通知你**
 

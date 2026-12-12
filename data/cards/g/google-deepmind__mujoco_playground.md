@@ -1,6 +1,6 @@
 # google-deepmind/mujoco_playground
 
-⭐ 2,386 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/mujoco_playground) · [官网](https://playground.mujoco.org) · 组织维护
+⭐ 2,390 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/mujoco_playground) · [官网](https://playground.mujoco.org) · 组织维护
 
 **面向机器人研究者的仿真与真机 RL 训练环境库**
 

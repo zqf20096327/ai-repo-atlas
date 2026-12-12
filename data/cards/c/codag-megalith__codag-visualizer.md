@@ -1,6 +1,6 @@
 # codag-megalith/codag-visualizer
 
-⭐ 677 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/codag-megalith/codag-visualizer) · [官网](https://codag.ai/) · 个人维护
+⭐ 676 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/codag-megalith/codag-visualizer) · [官网](https://codag.ai/) · 个人维护
 
 **在 VSCode 中可视化代码库中 AI/LLM 工作流的扩展**
 

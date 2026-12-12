@@ -1,6 +1,6 @@
 # roampal-ai/roampal
 
-⭐ 125 · Python · NOASSERTION · 推送 2026-05-12 · [GitHub](https://github.com/roampal-ai/roampal) · [官网](https://roampal.ai/) · 组织维护
+⭐ 126 · Python · NOASSERTION · 推送 2026-05-12 · [GitHub](https://github.com/roampal-ai/roampal) · [官网](https://roampal.ai/) · 组织维护
 
 **本地优先的带持久记忆 AI 聊天桌面应用**
 

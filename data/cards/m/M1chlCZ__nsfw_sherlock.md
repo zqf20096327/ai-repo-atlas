@@ -1,6 +1,6 @@
 # M1chlCZ/nsfw_sherlock
 
-⭐ 32 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
+⭐ 32 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
 
 **自托管的 NSFW 图片审核 API，本地运行无按量费用**
 

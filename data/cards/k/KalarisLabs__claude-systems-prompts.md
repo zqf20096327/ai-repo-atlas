@@ -1,6 +1,6 @@
 # KalarisLabs/claude-systems-prompts
 
-⭐ 243 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/KalarisLabs/claude-systems-prompts) · 个人维护
+⭐ 244 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/KalarisLabs/claude-systems-prompts) · 个人维护
 
 **Anthropic 官方 Claude 系统提示词存档库（23 个模型）**
 

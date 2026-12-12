@@ -1,6 +1,6 @@
 # aincient-labs/atelier-cms
 
-⭐ 26 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
+⭐ 26 · PHP · GPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
 
 **自托管 AI 原生 CMS：通过对话管理 Drupal 站点并导出静态站**
 

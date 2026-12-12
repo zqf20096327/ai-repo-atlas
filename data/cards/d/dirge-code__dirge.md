@@ -1,6 +1,6 @@
 # dirge-code/dirge
 
-⭐ 396 · Rust · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/dirge-code/dirge) · 个人维护
+⭐ 398 · Rust · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/dirge-code/dirge) · 个人维护
 
 **Rust 编写的极简编码 agent：多模型路由+跨会话项目记忆**
 

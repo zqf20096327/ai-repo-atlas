@@ -1,6 +1,6 @@
 # Schneewittchelchen/elysium-cms
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Schneewittchelchen/elysium-cms) · [官网](https://schneewittchelchen.github.io/elysium-cms/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Schneewittchelchen/elysium-cms) · [官网](https://schneewittchelchen.github.io/elysium-cms/) · 个人维护 · 中文 README
 
 **面向非开发编辑的 Headless CMS，内置 AI 辅助**
 

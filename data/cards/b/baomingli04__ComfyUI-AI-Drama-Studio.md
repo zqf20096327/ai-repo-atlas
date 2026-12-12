@@ -1,6 +1,6 @@
 # baomingli04/ComfyUI-AI-Drama-Studio
 
-⭐ 23 · Python · 推送 2026-11-08 · [GitHub](https://github.com/baomingli04/ComfyUI-AI-Drama-Studio) · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2026-11-08 · [GitHub](https://github.com/baomingli04/ComfyUI-AI-Drama-Studio) · 个人维护 · 中文 README
 
 **本地运行的 AI 漫剧/短剧一站式生产平台，从剧本到成片**
 

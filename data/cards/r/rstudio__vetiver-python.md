@@ -1,6 +1,6 @@
 # rstudio/vetiver-python
 
-⭐ 71 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rstudio/vetiver-python) · [官网](https://rstudio.github.io/vetiver-python/stable/) · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rstudio/vetiver-python) · [官网](https://rstudio.github.io/vetiver-python/stable/) · 组织维护
 
 **训练模型的版本化、部署与监控工具库（MLOps）**
 

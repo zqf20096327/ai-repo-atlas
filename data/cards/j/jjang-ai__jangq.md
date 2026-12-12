@@ -1,6 +1,6 @@
 # jjang-ai/jangq
 
-⭐ 234 · Python · 推送 2026-11-22 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
+⭐ 233 · Python · 推送 2026-11-22 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
 
 **Apple Silicon 上的 MLX 混合精度量化格式与运行时**
 

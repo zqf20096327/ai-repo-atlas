@@ -1,6 +1,6 @@
 # google/esmeralda
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/esmeralda) · [官网](https://google.github.io/esmeralda/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/esmeralda) · [官网](https://google.github.io/esmeralda/) · 组织维护
 
 **企业团队在 Google Cloud 部署治理型多智能体平台的参考架构**
 

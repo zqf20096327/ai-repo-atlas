@@ -1,6 +1,6 @@
 # trustabl/trustabl-azure-devops
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/trustabl/trustabl-azure-devops) · 组织维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-azure-devops) · 组织维护
 
 **在 Azure Pipelines 中扫描 AI agent 代码库可靠性的扩展任务**
 

@@ -1,6 +1,6 @@
 # itsmarsss/kahootgpt
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/itsmarsss/kahootgpt) · [官网](https://itsmarsss.github.io/kahootgpt/) · 个人维护
+⭐ 15 · JavaScript · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/itsmarsss/kahootgpt) · [官网](https://itsmarsss.github.io/kahootgpt/) · 个人维护
 
 **用 GPT 自动作答 Kahoot 答题游戏的浏览器扩展**
 

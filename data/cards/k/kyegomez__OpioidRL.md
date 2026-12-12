@@ -1,6 +1,6 @@
 # kyegomez/OpioidRL
 
-⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/OpioidRL) · [官网](https://discord.com/servers/agora-999382051935506503) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kyegomez/OpioidRL) · [官网](https://discord.com/servers/agora-999382051935506503) · 组织维护
 
 **模拟药物成瘾行为的强化学习环境库**
 

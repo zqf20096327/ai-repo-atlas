@@ -1,6 +1,6 @@
 # Vinay-Umrethe/heretic
 
-⭐ 982 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
+⭐ 1,024 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
 
 **本地对开源 LLM 做免训练行为修改的工具**
 

@@ -1,6 +1,6 @@
 # bhensley5/overgraph
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bhensley5/overgraph) · [官网](https://overgraph.io) · 个人维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bhensley5/overgraph) · [官网](https://overgraph.io) · 个人维护
 
 **面向 AI agent 记忆与 RAG 场景的嵌入式图数据库**
 

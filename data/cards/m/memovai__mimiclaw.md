@@ -1,6 +1,6 @@
 # memovai/mimiclaw
 
-⭐ 5,849 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
+⭐ 5,852 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
 
 **把 ESP32-S3 五美元芯片变成 Telegram 个人 AI 助手的固件**
 

@@ -1,6 +1,6 @@
 # a19836/bloxtor
 
-⭐ 27 · PHP · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/a19836/bloxtor) · [官网](https://www.bloxtor.com) · 个人维护
+⭐ 26 · PHP · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/a19836/bloxtor) · [官网](https://www.bloxtor.com) · 个人维护
 
 **面向无代码/低代码/代码开发者的可视化 Web 应用构建框架**
 

@@ -1,6 +1,6 @@
 # markusbegerow/local-llm-odoo
 
-⭐ 10 · Python · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/markusbegerow/local-llm-odoo) · [官网](https://apps.odoo.com/apps/modules/18.0/local_llm_odoo) · 个人维护
+⭐ 11 · Python · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/markusbegerow/local-llm-odoo) · [官网](https://apps.odoo.com/apps/modules/18.0/local_llm_odoo) · 个人维护
 
 **在 Odoo 18 中接入本地 LLM 的聊天模块**
 

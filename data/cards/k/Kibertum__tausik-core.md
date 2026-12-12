@@ -1,6 +1,6 @@
 # Kibertum/tausik-core
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Kibertum/tausik-core) · [官网](https://tausik.tech) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Kibertum/tausik-core) · [官网](https://tausik.tech) · 个人维护 · 中文 README
 
 **AI 编码代理的验证与控制层：无证据不得关闭任务**
 

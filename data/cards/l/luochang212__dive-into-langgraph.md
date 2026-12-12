@@ -1,6 +1,6 @@
 # luochang212/dive-into-langgraph
 
-⭐ 481 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/luochang212/dive-into-langgraph) · [官网](http://www.luochang.ink/dive-into-langgraph/) · 个人维护 · 中文 README
+⭐ 482 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/luochang212/dive-into-langgraph) · [官网](http://www.luochang.ink/dive-into-langgraph/) · 个人维护 · 中文 README
 
 **面向 Agent 开发者的 LangGraph 1.0 中文电子书教程**
 

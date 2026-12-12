@@ -1,6 +1,6 @@
 # UditAkhourii/cdaf
 
-⭐ 224 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/UditAkhourii/cdaf) · [官网](https://zenodo.org/records/22110594) · 个人维护
+⭐ 225 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/UditAkhourii/cdaf) · [官网](https://zenodo.org/records/22110594) · 个人维护
 
 **视频旁车描述格式与工具链：让 AI 代理读文本代替重复看视频**
 

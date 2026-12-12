@@ -1,6 +1,6 @@
 # goosehouse-llc/redde
 
-⭐ 130 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/goosehouse-llc/redde) · [官网](https://redde.goosehouse.org) · 组织维护
+⭐ 130 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/goosehouse-llc/redde) · [官网](https://redde.goosehouse.org) · 组织维护
 
 **iPhone/iPad/CarPlay 上的 Hermes AI 代理客户端，兼容 OpenAI 格式模型服务**
 

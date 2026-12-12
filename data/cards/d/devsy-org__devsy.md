@@ -1,6 +1,6 @@
 # devsy-org/devsy
 
-⭐ 153 · Go · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/devsy-org/devsy) · [官网](https://devsy.sh) · 组织维护
+⭐ 154 · Go · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/devsy-org/devsy) · [官网](https://devsy.sh) · 组织维护
 
 **为团队和 AI 编码代理提供标准化隔离工作区**
 

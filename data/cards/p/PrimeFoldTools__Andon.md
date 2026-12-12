@@ -1,6 +1,6 @@
 # PrimeFoldTools/Andon
 
-⭐ 173 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
 
 **为 AI 编程 agent 提供缺陷记录与防误报 done 的 hook 工具集**
 

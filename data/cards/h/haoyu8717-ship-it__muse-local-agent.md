@@ -1,6 +1,6 @@
 # haoyu8717-ship-it/muse-local-agent
 
-⭐ 8 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/haoyu8717-ship-it/muse-local-agent) · 个人维护
+⭐ 9 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/haoyu8717-ship-it/muse-local-agent) · 个人维护
 
 **让 Muse AI 代理把 Windows PC、Linux 云 VM 和 Android 手机当一套系统操作的技能配方**
 

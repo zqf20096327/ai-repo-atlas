@@ -1,6 +1,6 @@
 # crow-hq/llm-wiki-v2
 
-⭐ 356 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/crow-hq/llm-wiki-v2) · [官网](https://pypi.org/project/llmwiki2/) · 组织维护
+⭐ 356 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/crow-hq/llm-wiki-v2) · [官网](https://crowllmwiki.com/llm-wiki/) · 组织维护
 
 **把个人文档归档为可读 Markdown wiki 并带引用作答的本地工具**
 

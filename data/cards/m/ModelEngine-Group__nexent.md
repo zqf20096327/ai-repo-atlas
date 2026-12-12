@@ -1,6 +1,6 @@
 # ModelEngine-Group/nexent
 
-⭐ 6,367 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ModelEngine-Group/nexent) · [官网](http://modelengine-group.github.io/nexent/) · 组织维护 · 中文 README
+⭐ 6,371 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ModelEngine-Group/nexent) · [官网](http://modelengine-group.github.io/nexent/) · 组织维护 · 中文 README
 
 **面向开发者的零代码平台，用自然语言生成生产级 AI Agent**
 

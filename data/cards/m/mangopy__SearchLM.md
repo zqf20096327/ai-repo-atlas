@@ -1,6 +1,6 @@
 # mangopy/SearchLM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mangopy/SearchLM) · [官网](https://arxiv.org/abs/2505.20128) · 组织维护
 
 **NeurIPS 2025 论文官方代码：EM 迭代训练 LLM 搜索代理**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 论文《Iterative Self-Incentivization Empowers Large Language Mod
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

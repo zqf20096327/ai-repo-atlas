@@ -1,6 +1,6 @@
 # janus-sh/Janus
 
-⭐ 6,564 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/janus-sh/Janus) · 个人维护
+⭐ 6,563 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/janus-sh/Janus) · 个人维护
 
 **终端里用免费模型的编码 agent：读码、改文件、跑命令**
 

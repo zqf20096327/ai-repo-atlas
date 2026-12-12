@@ -1,6 +1,6 @@
 # maneja81/OpenOrbit
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/maneja81/OpenOrbit) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/maneja81/OpenOrbit) · 个人维护
 
 **本地优先的桌面 AI 多智能体编排应用**
 

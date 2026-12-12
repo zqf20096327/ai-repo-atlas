@@ -1,10 +1,10 @@
 # MiniMax-AI/minimax-code
 
-⭐ 3,131 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://code.minimax.cn/about) · 组织维护 · 中文 README
+⭐ 3,413 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://code.minimax.cn/about) · 组织维护 · 中文 README
 
-**面向开发者的开源编程 agent 运行时：终端 TUI、CLI、SDK 与 ACP 服务器**
+**开源 agentic 编码 harness 与本地运行时（TUI/CLI/SDK/ACP）**
 
-MiniMax Code（mcode）将交互式终端编程 agent 与进程内 agentic 运行时组合在一起，提供 TUI、无头 CLI（exec 与 diff review）、TypeScript/Python SDK、ACP 编辑器服务器，以及 Bunny 多工作线协调器（SQLite 状态账本、Spaces、Assignments）。默认启用 QuickJS WASM 的 PTC 工具编排以批量调用并压缩输出，支持自动 compaction、子 agent、后台任务与远程 MCP OAuth。可通过 MiniMax 账号登录，或以四协议 BYOK（OpenAI/Anthropic/Gemini 等）接入第三方端点。提供 macOS/Windows 安装包与脚本安装，npm 全局安装需 Node.js 22.19+。
+MiniMax Code（mcode）将交互式终端编码 agent 与进程内 agentic 运行时组合：提供终端 TUI、headless CLI、TypeScript 与 Python SDK、ACP 服务器及 Bunny 多工作线协调器（预览）。接入方式为 MiniMax 账号/Token Plan 或 4 协议 BYOK（OpenAI、Anthropic、Gemini 协议）。关键机制包括默认开启的 QuickJS WASM 编程式工具调用（run_code）、token 预算自动压缩、子代理与后台任务、远程 MCP OAuth 与插件系统。兼容 Node.js 22.19+ 等版本，MIT 许可；Alpine/musl 不受一键安装器支持。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ MiniMax Code（mcode）将交互式终端编程 agent 与进程内 agentic 运�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多形态入口共享同一本地运行时：TUI、无头 CLI、TS/Python SDK、ACP 服务器
-- 默认 QuickJS WASM PTC 编排：批量工具调用并在本地过滤大输出
-- 四协议 BYOK 接入（anthropic-messages/openai-completions/openai-responses/generative-ai）与多 key 轮换
-- Bunny 协调器（Preview）：SQLite 状态账本、Spaces 工作线与委托 Assignments
+- 默认开启的 QuickJS WebAssembly 编程式工具调用（run_code）批量执行 read/grep/glob/web_fetch
+- 多表面运行时：TUI、headless CLI、TS/Python SDK、ACP 编辑器服务器
+- 4 协议 BYOK 接入第三方与自托管端点，支持多 key 轮换
+- Bunny 协调器（预览）：SQLite 工作状态账本、Spaces 工作线与 Assignments 委派
 
 ## 适用场景
 
-- 在终端中交互式完成编码、计划与 diff 审查
-- 在 CI 流水线中以结构化输出运行无头 agent 任务
-- 从 Node.js 或 Python 应用嵌入编程 agent 能力
-- 通过 ACP 在 Zed、JetBrains、Neovim 等编辑器中接入
+- 在终端中进行日常编码、计划与 diff 审查
+- 在 CI 流水线中运行结构化输出的 headless 自动化任务
+- 从 Node.js 或 Python 应用中嵌入多轮编码 agent 线程
+- 在 Zed/JetBrains/Neovim 等编辑器中通过 ACP 接入 agent
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4:  Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, AC
-> L22: **MiniMax Code (`mcode`, v0.8.5)** pairs an interactive terminal coding agent with an in-process agentic runtime. U
-> L28: |**Multi-Surface Runtime**|Interactive terminal TUI (`mcode`), headless CI runner (`mcode exec` & `exec review`), o
+> L23: **MiniMax Code (`mcode`, v0.8.5)** pairs an interactive terminal coding agent with an in-process agentic runtime. U
+> L29: |**Multi-Surface Runtime**|Interactive terminal TUI (`mcode`), headless CI runner (`mcode exec` & `exec review`), o
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `78968fc26046` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `97d9da56f8e4` · [字段定义](../../DATASET.md)*

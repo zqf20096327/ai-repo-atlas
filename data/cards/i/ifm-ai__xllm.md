@@ -1,6 +1,6 @@
 # ifm-ai/xllm
 
-⭐ 151 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ifm-ai/xllm) · [官网](https://ifm.ai/) · 组织维护
+⭐ 151 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ifm-ai/xllm) · [官网](https://ifm.ai/) · 组织维护
 
 **长上下文 LLM 预训练框架：分布式训练与数据处理一体化**
 

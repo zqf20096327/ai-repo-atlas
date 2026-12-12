@@ -1,6 +1,6 @@
 # BlackTechX011/HacxGPT-Jailbreak-prompts
 
-⭐ 233 · MIT · 推送 2026-03-15 · [GitHub](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · [官网](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · 个人维护
+⭐ 232 · MIT · 推送 2026-03-15 · [GitHub](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · [官网](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · 个人维护
 
 **LLM 越狱提示词研究集合：记录绕过模型安全协议的提示技术**
 

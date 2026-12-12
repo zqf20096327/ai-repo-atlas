@@ -1,6 +1,6 @@
 # nomadicmehul/CloudCaptain
 
-⭐ 316 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护 · 中文 README
+⭐ 317 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护 · 中文 README
 
 **从零构建云/DevOps/AIOps 工具的实操课程（113 课，附 AI 导师）**
 

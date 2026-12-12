@@ -1,6 +1,6 @@
 # OpenCognit/OpenCognit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 160 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
 **本地一窗口并排运行多个编程 agent 的桌面编排器**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

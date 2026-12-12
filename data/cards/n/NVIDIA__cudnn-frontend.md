@@ -1,6 +1,6 @@
 # NVIDIA/cudnn-frontend
 
-⭐ 1,028 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
+⭐ 1,027 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
 
 **NVIDIA cuDNN 库的 C++/Python 前端接口，供开发者在 Hopper/Blackwell GPU 上构建和运行深度学习算子子图**
 

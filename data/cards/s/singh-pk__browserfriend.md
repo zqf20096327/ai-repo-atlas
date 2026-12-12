@@ -1,6 +1,6 @@
 # singh-pk/browserfriend
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/singh-pk/browserfriend) · [官网](https://browserfriend.pages.dev) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/singh-pk/browserfriend) · [官网](https://browserfriend.pages.dev) · 个人维护
 
 **让 AI agent 以人类节奏操作真实 Chrome 的 MCP 服务器**
 

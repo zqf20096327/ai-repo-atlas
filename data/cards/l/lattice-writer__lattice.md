@@ -1,6 +1,6 @@
 # lattice-writer/lattice
 
-⭐ 604 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
+⭐ 603 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
 
 **面向 macOS 学术写作者的本地优先 LaTeX 工作区，内置 AI agent**
 

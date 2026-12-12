@@ -1,6 +1,6 @@
 # ModernOps888/mcplex
 
-⭐ 15 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ModernOps888/mcplex) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ModernOps888/mcplex) · [官网](https://infinitytechstack.uk/mcplex) · 个人维护
 
 **MCP 智能网关：为 AI agent 做语义工具路由与安全管控**
 

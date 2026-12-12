@@ -1,6 +1,6 @@
 # Dr-Beck/minimax-studio-lite
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
 
 **NVIDIA 显卡上本地生成与剪辑 AI 视频，无需搭节点图**
 

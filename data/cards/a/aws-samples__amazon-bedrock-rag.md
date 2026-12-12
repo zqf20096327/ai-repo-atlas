@@ -1,6 +1,6 @@
 # aws-samples/amazon-bedrock-rag
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 213 · JavaScript · MIT-0 · 推送 2026-07-27 · [GitHub](https://github.com/aws-samples/amazon-bedrock-rag) · 组织维护
 
 **基于 Knowledge Bases for Amazon Bedrock 的全托管 RAG 部署方案**
 
@@ -11,7 +11,7 @@ AWS 官方 samples 项目：用 AWS CDK 部署一套全托管 RAG 后端（API G
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

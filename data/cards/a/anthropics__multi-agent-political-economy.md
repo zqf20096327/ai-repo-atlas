@@ -1,6 +1,6 @@
 # anthropics/multi-agent-political-economy
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/multi-agent-political-economy) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/multi-agent-political-economy) · 组织维护
 
 **五个多智能体政治经济学模拟实验的提示词与实验框架**
 

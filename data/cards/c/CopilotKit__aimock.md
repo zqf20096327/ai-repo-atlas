@@ -1,10 +1,10 @@
 # CopilotKit/aimock
 
-⭐ 1,047 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
+⭐ 1,048 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
 
-**为 AI 应用测试提供本地确定性 mock 服务的工具**
+**为 AI 应用测试提供本地 mock 服务器：模拟 LLM API、MCP、向量库等**
 
-aimock 是面向 AI 应用测试的本地 mock 基础设施：将 SDK 指向一个本地端口即可获得确定性的模拟响应。覆盖 LLM API（OpenAI/Claude/Gemini/Ollama 等 11 个 provider 的 22 个 API 面）、MCP 工具、A2A agent 协议、AG-UI 事件流、向量数据库、搜索、rerank 与内容审核接口。核心机制包括录制真实 API 后离线回放的 record & replay、支持 TTFT/tps/jitter 配置的流式时序模拟、混沌测试（500/429/断流）与请求日志。以 npm 包分发，提供 Docker 镜像与 Helm chart，MIT 许可。
+面向 AI 应用开发与测试团队的基础设施工具：将 SDK 指向一个本地端口后，以确定性方式模拟应用所依赖的各类服务，包括多家 LLM API、图像/语音/视频生成、转录、嵌入、MCP 工具、A2A agent、AG-UI 事件流、向量数据库、搜索与 rerank 等接口。支持录制真实 API 生成 fixture 并离线回放，提供混沌测试（错误、断流、限流）、请求日志、漂移检测与 Prometheus 指标。以 npm 包分发，零依赖，可用 CLI 或编程 API 组合使用。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ aimock 是面向 AI 应用测试的本地 mock 基础设施：将 SDK 指向一�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个包、一个端口 mock LLM API、MCP、A2A、AG-UI、向量库与搜索，无外部依赖
-- Record & Replay：代理真实 API 保存为 fixture 后可确定性离线回放，请求变更会被标记为 stale
-- 混沌测试与模型异常行为注入（500 错误、429 限流、schema 违规、拒答、断流）
-- 提供请求日志、Prometheus 指标、Vitest/Jest 插件与 Docker + Helm 部署
+- 单包单端口模拟 LLM、MCP、A2A、AG-UI、向量库、搜索等多类服务，无需密钥与网络
+- 录制真实 API 为 fixture 并确定性回放，含 token 用量与成本数据
+- 混沌测试：500 错误、畸形 JSON、断流、429 限流与延迟注入
+- 请求日志、OpenAPI 路由目录与 Prometheus 指标
 
 ## 适用场景
 
-- 为 AI 应用编写无网络、无 API key 的确定性单元测试与 e2e 测试
-- 录制真实 provider 响应后在 CI 中离线回放
-- 用混沌注入测试应用的限流、断流与错误处理路径
-- 测试 MCP 工具调用与 agent 协议交互
+- 本地离线跑 AI 应用的端到端测试，不产生真实 API 账单
+- 测试 agent 在工具报错、限流、断流等异常路径下的行为
+- 通过录制回放做回归测试与漂移检测
 
 ## 场景标签
 
- · 领域:AI 应用测试基础设施
+ · 领域:AI 应用测试/开发工具
 
 ## 证据(README 行号)
 
 > L3: **Mock infrastructure for AI application testing — point your SDK at one local port and every provider, protocol, an
 > L14: One package, one port, zero dependencies. LLM APIs, image generation and
 > L35: aimock mocks everything your AI app talks to:
+> L46: Run them all on one port with `npx @copilotkit/aimock --config aimock.json`, or use the programmatic API to compose
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7bb77ab0db14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `5d03db7219bd` · [字段定义](../../DATASET.md)*

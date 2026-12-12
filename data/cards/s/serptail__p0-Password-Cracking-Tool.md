@@ -1,6 +1,6 @@
 # serptail/p0-Password-Cracking-Tool
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/serptail/p0-Password-Cracking-Tool) · [官网](https://serptail.github.io/p0-Password-Cracking-Tool/) · 个人维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/serptail/p0-Password-Cracking-Tool) · [官网](https://serptail.github.io/p0-Password-Cracking-Tool/) · 个人维护
 
 **带 AI 候选生成的桌面级哈希破解工具（hashcat 后端）**
 

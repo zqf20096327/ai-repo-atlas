@@ -1,6 +1,6 @@
 # react-minecraft/plugin
 
-⭐ 3 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/react-minecraft/plugin) · [官网](https://www.react-ac.space) · 组织维护
+⭐ 3 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/react-minecraft/plugin) · [官网](https://www.react-ac.space) · 组织维护
 
 **Minecraft 服务器反作弊插件：用 AI 转向分析检测瞄准作弊**
 

@@ -1,6 +1,6 @@
 # IT-Shelter-Labs/SpaceShelter
 
-⭐ 26 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/IT-Shelter-Labs/SpaceShelter) · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/IT-Shelter-Labs/SpaceShelter) · 组织维护
 
 **带本地 AI 辅助的磁盘空间分析与清理工具**
 

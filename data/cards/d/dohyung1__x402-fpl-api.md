@@ -1,6 +1,6 @@
 # dohyung1/x402-fpl-api
 
-⭐ 11 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/dohyung1/x402-fpl-api) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/dohyung1/x402-fpl-api) · 个人维护
 
 **让 Claude 分析英超幻想足球（FPL）的 MCP 服务器**
 

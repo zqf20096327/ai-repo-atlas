@@ -1,6 +1,6 @@
 # hidai25/eval-view
 
-⭐ 144 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/hidai25/eval-view) · [官网](https://evalview.com)
+⭐ 144 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hidai25/eval-view) · [官网](https://evalview.com)
 
 **AI agent 行为快照回归测试工具：CI 中捕获回归**
 

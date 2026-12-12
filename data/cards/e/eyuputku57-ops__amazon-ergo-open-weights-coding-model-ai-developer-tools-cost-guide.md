@@ -1,6 +1,6 @@
 # eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide
 
-⭐ 61 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 开发者的模型选型与海外工具成本指南**
 

@@ -1,6 +1,6 @@
 # withvibe/withvibe
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/withvibe/withvibe) · [官网](https://withvibe.dev) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/withvibe/withvibe) · [官网](https://withvibe.dev) · 组织维护
 
 **研发团队自托管的共享 AI 编码环境平台**
 

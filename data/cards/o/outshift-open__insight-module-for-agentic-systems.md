@@ -1,6 +1,6 @@
 # outshift-open/insight-module-for-agentic-systems
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/outshift-open/insight-module-for-agentic-systems) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/outshift-open/insight-module-for-agentic-systems) · 组织维护
 
 **为 OpenClaw 提供 OpenTelemetry 追踪与指标的观测插件**
 

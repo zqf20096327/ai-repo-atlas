@@ -1,6 +1,6 @@
 # VectorArc/avp-python
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/VectorArc/avp-python) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/VectorArc/avp-python) · 组织维护
 
 **多智能体间直接传输 KV-cache 的 Python SDK**
 

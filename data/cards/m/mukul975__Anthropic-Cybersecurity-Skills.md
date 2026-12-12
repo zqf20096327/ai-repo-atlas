@@ -1,6 +1,6 @@
 # mukul975/Anthropic-Cybersecurity-Skills
 
-⭐ 37,400 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) · [官网](https://mahipal.engineer/Anthropic-Cybersecurity-Skills/) · 个人维护
+⭐ 37,437 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) · [官网](https://mahipal.engineer/Anthropic-Cybersecurity-Skills/) · 个人维护
 
 **为 AI agent 提供 818 个网络安全技能的知识库**
 

@@ -1,10 +1,10 @@
 # TestSprite/testsprite-cli
 
-⭐ 5,262 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
+⭐ 5,264 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
 
-**供开发者与编码 agent 使用的终端自动化测试 CLI**
+**给编码 agent 与开发者做自动化测试的官方 CLI**
 
-TestSprite 云端测试平台的官方 CLI：在终端或 CI 中对在线运行的前端/后端产品执行自动化测试，agent 生成测试计划、执行后返回单条结果（失败步骤、原因与修复建议）并附截图、视频等证据。通过 npm 全局安装，需 Node.js 20.19+ 及 workspace API key；测试在云端 runner 执行，本地环境经隧道接入。测试以 JSON 契约输出，退出码可作 CI 判定。
+TestSprite AI 测试平台的官方命令行工具：面向在终端或 CI 中工作的开发者与编码 agent，针对线上运行的真实前端/API 执行云端测试，而非 mock。核心工作流为 plan→apply→run→result get→fix 循环：agent 提议测试计划、保存、运行并读取结构化 JSON 结果（含失败步骤、原因与修复建议、截图等证据）；`setup` 会向检测到的编码 agent 安装 skill 文件。测试在云端运行，本地环境通过隧道接入。依赖 Node.js 20.19+/22.13+/24+，0.16 及以下版本将于 2027-01-15 停止工作。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TestSprite 云端测试平台的官方 CLI：在终端或 CI 中对在线运行�
 
 ## 能力要点
 
-- plan → apply → run → result get 的测试闭环，每次通过结果累积为持久套件
-- 面向 agent 的输出契约：runId/resultId、稳定 --output json 与可预测退出码
-- testsprite setup 自动为检测到的编码 agent 安装技能文件
-- CI 集成：GitHub Actions PR 门控、JUnit 报告、--dry-run 预检
+- plan→apply→run→result get→fix→run 的测试闭环，覆盖结果持久累积
+- 面向 agent 的结构化输出：稳定 JSON 契约、可预测退出码、--dry-run
+- testsprite setup 为检测到的编码 agent 安装现成 skill 文件
+- GitHub Actions PR 门禁，支持 JUnit 报告与::error::注解
 
 ## 适用场景
 
-- 让编码 agent 在提交代码后自动验证行为是否破坏既有功能
-- 在 CI 中以测试结果作为 PR 合入门控
-- 对本地起的前端应用（如 localhost:3000）运行云端测试
+- 让编码 agent 在改完代码后自动验证未破坏既有功能
+- 把 PR 测试门禁接入 GitHub Actions 或其他 CI
+- 通过隧道对本地开发环境执行云端 E2E 测试
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ TestSprite 云端测试平台的官方 CLI：在终端或 CI 中对在线运行�
 
 > L33: TestSprite is the AI testing platform 100,000+ teams use to test their software, frontend and backend — in the clou
 > L35: It puts that platform in your coding agent's hands: the agent verifies every behavior it ships, and what broke come
-> L122: - 🔌 **One command to onboard your agent.** `testsprite setup` drops ready-made skill files into your repo — for th
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ff4383bc6e51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `523411622f09` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kmontag/macher
 
-⭐ 163 · Emacs Lisp · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/kmontag/macher) · 个人维护
+⭐ 164 · Emacs Lisp · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/kmontag/macher) · 个人维护
 
 **Emacs 项目内多文件 LLM 编辑工具集，基于 gptel**
 

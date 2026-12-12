@@ -1,6 +1,6 @@
 # vpv-group/dream-starter-kit
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vpv-group/dream-starter-kit) · [官网](https://meetdream.com/) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vpv-group/dream-starter-kit) · [官网](https://meetdream.com/) · 组织维护
 
 **全栈 Web+iOS/Android 应用起步模板：认证、CMS、支付、推送、AI 助手一体**
 

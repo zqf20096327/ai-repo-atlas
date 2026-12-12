@@ -1,6 +1,6 @@
 # sibidharan/zealphp
 
-⭐ 73 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sibidharan/zealphp) · [官网](https://php.zeal.ninja) · 个人维护
+⭐ 74 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sibidharan/zealphp) · [官网](https://php.zeal.ninja) · 个人维护
 
 **让现有 PHP 代码以常驻服务器方式运行的 HTTP 框架**
 

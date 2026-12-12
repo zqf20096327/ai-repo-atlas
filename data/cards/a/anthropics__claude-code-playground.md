@@ -1,6 +1,6 @@
 # anthropics/claude-code-playground
 
-⭐ 1,600 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/claude-code-playground) · 组织维护
+⭐ 1,606 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/claude-code-playground) · 组织维护
 
 **Anthropic DevRel 的 Claude Code 配置、技能与演示示例合集**
 

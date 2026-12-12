@@ -1,6 +1,6 @@
 # Hndrd0/Removal
 
-⭐ 29 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/Hndrd0/Removal) · [官网](https://removal.ai.studio) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/Hndrd0/Removal) · [官网](https://removal.ai.studio) · 个人维护
 
 **浏览器端 AI 抠图工具：本地去除图片背景生成透明 PNG**
 

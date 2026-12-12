@@ -1,6 +1,6 @@
 # CatCatUncle/AijentraWork
 
-⭐ 464 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
+⭐ 462 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
 
 **企业私有化部署的 AI 智能体平台：一句话生成交付文件**
 

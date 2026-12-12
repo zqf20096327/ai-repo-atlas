@@ -1,6 +1,6 @@
 # Oeditus/yoke
 
-⭐ 59 · Elixir · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Oeditus/yoke) · [官网](https://yoke.yokerhood.com/) · 个人维护
+⭐ 59 · Elixir · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Oeditus/yoke) · [官网](https://yoke.yokerhood.com/) · 个人维护
 
 **面向 DeepSeek 等模型的 Elixir CLI 编码代理 harness**
 

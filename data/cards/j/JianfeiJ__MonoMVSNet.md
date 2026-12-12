@@ -1,6 +1,6 @@
 # JianfeiJ/MonoMVSNet
 
-⭐ 43 · Python · MIT · 推送 2025-12-16 · [GitHub](https://github.com/JianfeiJ/MonoMVSNet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单目先验引导的多视图立体网络：从多视图图像生成深度图与稠密点云**
 
@@ -11,7 +11,7 @@ ICCV 2025 论文 MonoMVSNet 的官方代码，面向三维重建与多视图立�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

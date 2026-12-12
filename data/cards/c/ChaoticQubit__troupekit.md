@@ -1,6 +1,6 @@
 # ChaoticQubit/troupekit
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
 
 **Rust 编写的 LLM agent 框架：工具、记忆、RAG 与可恢复工作流**
 

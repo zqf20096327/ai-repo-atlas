@@ -1,6 +1,6 @@
 # Balanov/baiagent-director
 
-⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Balanov/baiagent-director) · [官网](https://baiagent.ru/free/) · 个人维护
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Balanov/baiagent-director) · [官网](https://baiagent.ru/free/) · 个人维护
 
 **本地优先的 AI 商业顾问：调研带证据、生成可验证试点方案**
 

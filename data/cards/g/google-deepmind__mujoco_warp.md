@@ -1,6 +1,6 @@
 # google-deepmind/mujoco_warp
 
-⭐ 1,697 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
+⭐ 1,699 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
 
 **面向 NVIDIA GPU 的 MuJoCo 物理仿真加速版本**
 

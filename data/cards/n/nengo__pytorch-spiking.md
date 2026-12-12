@@ -1,6 +1,6 @@
 # nengo/pytorch-spiking
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/pytorch-spiking) · [官网](https://www.nengo.ai/pytorch-spiking/) · 组织维护
+⭐ 43 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/pytorch-spiking) · [官网](https://www.nengo.ai/pytorch-spiking/) · 组织维护
 
 **PyTorch 脉冲神经网络训练与运行库**
 

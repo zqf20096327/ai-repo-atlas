@@ -1,10 +1,10 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,038 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护 · 中文 README
+⭐ 1,038 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
-**日语 NLP 资源清单：收录 Python 库、LLM、词典与语料**
+**日语 NLP 资源清单：收录 Python 库、LLM、词典、语料**
 
-面向日语自然语言处理的资源策展清单，收录 912 个 GitHub 仓库与 611 个 Hugging Face 模型/数据集条目，按形态分析、句法解析、字符转换、预处理、分句等任务分类组织，并为每类附下载量、star 数与最近提交的统计表。附带 Claude Code 与 Codex 插件，提供 search/discover/compare/research 四个技能，可对内置的 1,450+ 条资源数据集进行检索与对比；另有按任务、热度与更新时间浏览的网站。许可证为 CC0-1.0。
+面向日语自然语言处理任务的资源聚合清单，收录 912 个 GitHub 仓库、611 个 Hugging Face 模型与数据集，以及 168 个支持日语的多语库/模型/数据集，按形态分析、句法解析、字符转换、预处理、分句等任务类别组织，条目附下载量、星标与最近提交信息。另提供 Claude Code 与 Codex 插件，内置四个技能（search/discover/compare/research），可对捆绑的 1,450+ 资源数据集进行检索与对比，并按查询语言自动选择应答语种。仓库以 CC0-1.0 许可发布，同时上线配套网站。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 收录 912 个 GitHub 仓库与 611 个 Hugging Face 模型/数据集条目
-- 按任务分类（形态分析/解析/转换/预处理/分句等）并附下载量与活跃度统计表
-- 提供 Claude Code 与 Codex 插件，内置四个检索/对比/调研技能
-- 支持英语、日语、繁/简中文多语言 README
+- 收录 912 个 GitHub 仓库与 611 个 Hugging Face 模型/数据集
+- Claude Code 与 Codex 插件内置 search/discover/compare/research 四个技能
+- 捆绑 1,450+ 条资源的可检索数据集
+- CC0-1.0 许可，提供英/日/繁中/简中多语 README
 
 ## 适用场景
 
-- 为日语分词或句法解析任务寻找合适的 Python 库
-- 查找日语语料、词典与 Hugging Face 模型数据集
-- 在 Claude Code 中直接检索和对比日语 NLP 工具
-- 了解日语 NLP 生态的最新收录动态
+- 为日语分词、句法解析等任务查找 Python 库
+- 检索日语 LLM、词典、语料与数据集资源
+- 在 Claude Code/Codex 中按用例对比多个日语 NLP 工具
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
+> L12: - Listed information on 912 GitHub repositories
 > L26: ## Claude Code & Codex Plugin
-> L46: The plugin ships four skills:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ceab5d64eb7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c9d5d3e3dd89` · [字段定义](../../DATASET.md)*

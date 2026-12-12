@@ -1,6 +1,6 @@
 # ddkeeper/easy-llm-alignment
 
-⭐ 4 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · [官网](https://www.bilibili.com/video/BV1gsxm6QE3s/?vd_source=0034741cbe350a95fe85ffdab1bdc34a) · 个人维护 · 中文 README
+⭐ 5 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · [官网](https://www.bilibili.com/video/BV1gsxm6QE3s/?vd_source=0034741cbe350a95fe85ffdab1bdc34a) · 个人维护 · 中文 README
 
 **斯坦福 CS336 作业 5 配套的后训练入门代码与讲解**
 

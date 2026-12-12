@@ -1,6 +1,6 @@
 # khoj-ai/openpaper
 
-⭐ 532 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/khoj-ai/openpaper) · [官网](https://openpaper.ai) · 组织维护
+⭐ 532 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/khoj-ai/openpaper) · [官网](https://openpaper.ai) · 组织维护
 
 **研究论文阅读与文献综述的 AI 工作台应用**
 

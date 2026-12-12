@@ -1,6 +1,6 @@
 # shaharia-lab/goai
 
-⭐ 10 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/goai) · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shaharia-lab/goai) · 组织维护
 
 **Go 开发者的 LLM 接入 SDK：统一接口对接多家模型与向量存储**
 

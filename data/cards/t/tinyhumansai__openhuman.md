@@ -1,6 +1,6 @@
 # tinyhumansai/openhuman
 
-⭐ 43,126 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/tinyhumansai/openhuman) · [官网](https://tinyhumans.ai/openhuman) · 组织维护
+⭐ 43,139 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/tinyhumansai/openhuman) · [官网](https://tinyhumans.ai/openhuman) · 组织维护
 
 **面向个人与开发者的多 agent 运行框架（桌面应用+Rust 库）**
 

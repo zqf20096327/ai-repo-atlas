@@ -1,6 +1,6 @@
 # JulianChen-AI/UOOC-GOD
 
-⭐ 3 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/JulianChen-AI/UOOC-GOD) · [官网](https://julianchen-ai.github.io/UOOC-GOD/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **深大学生的 UOOC 课程自动学习控制台，AI 自动答题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

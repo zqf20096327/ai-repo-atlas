@@ -1,6 +1,6 @@
 # M1dwix/opencode-gamedev-studio
 
-⭐ 3 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/M1dwix/opencode-gamedev-studio) · 个人维护
+⭐ 5 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/M1dwix/opencode-gamedev-studio) · 个人维护
 
 **为游戏开发者一键配置 OpenCode 工作室（58 agent、38 技能、引擎 MCP 连接）**
 

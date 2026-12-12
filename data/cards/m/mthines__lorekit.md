@@ -1,6 +1,6 @@
 # mthines/lorekit
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
 
 **为 AI 编程 agent 提供本地/远程持久记忆的 MCP 工具**
 

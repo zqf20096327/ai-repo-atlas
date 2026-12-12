@@ -1,6 +1,6 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 461 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 461 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 生态的插件与工具策展清单**
 

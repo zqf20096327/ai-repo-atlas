@@ -1,6 +1,6 @@
 # autonomous-ai/autonomous-grid
 
-⭐ 285 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/autonomous-ai/autonomous-grid) · [官网](https://www.autonomous.ai/grid) · 组织维护
+⭐ 284 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/autonomous-ai/autonomous-grid) · [官网](https://www.autonomous.ai/grid) · 组织维护
 
 **把家里多台电脑组成本地模型内网，统一 OpenAI 端点**
 

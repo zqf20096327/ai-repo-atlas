@@ -1,6 +1,6 @@
 # SonderSaid/ComfyUI-Sonder-Editor
 
-⭐ 58 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
+⭐ 59 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
 
 **ComfyUI 时间线视频编辑器：管理场景并迭代生成**
 

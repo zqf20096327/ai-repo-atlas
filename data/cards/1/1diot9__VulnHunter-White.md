@@ -1,6 +1,6 @@
 # 1diot9/VulnHunter-White
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/1diot9/VulnHunter-White) · 个人维护 · 中文 README
+⭐ 45 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/1diot9/VulnHunter-White) · 个人维护 · 中文 README
 
 **给安全研究者的 LLM 白盒漏洞挖掘 Agent 平台**
 

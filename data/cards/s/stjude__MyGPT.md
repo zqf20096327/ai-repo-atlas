@@ -1,6 +1,6 @@
 # stjude/MyGPT
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
 
 **隐私优先的自托管 RAG 平台：对文献库提问并给出带出处的答案**
 

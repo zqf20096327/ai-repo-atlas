@@ -1,6 +1,6 @@
 # regolo-ai/brick-SR1
 
-⭐ 135 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/regolo-ai/brick-SR1) · [官网](https://regolo.ai) · 组织维护
+⭐ 136 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/regolo-ai/brick-SR1) · [官网](https://regolo.ai) · 组织维护
 
 **面向开发者的 LLM 路由网关：按查询能力向量选模型**
 

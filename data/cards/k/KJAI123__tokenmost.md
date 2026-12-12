@@ -1,6 +1,6 @@
 # KJAI123/tokenmost
 
-⭐ 4 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/KJAI123/tokenmost) · [官网](https://tokenmost.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为开发者聚合各平台大模型免费额度与折扣码情报**
 

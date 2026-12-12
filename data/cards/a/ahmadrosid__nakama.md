@@ -1,6 +1,6 @@
 # ahmadrosid/nakama
 
-⭐ 882 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ahmadrosid/nakama) · [官网](https://ahmadrosid.github.io/nakama) · 个人维护
+⭐ 882 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ahmadrosid/nakama) · [官网](https://ahmadrosid.github.io/nakama) · 个人维护
 
 **团队共享 AI agent 的平台：集中托管代理、技能与自动化**
 

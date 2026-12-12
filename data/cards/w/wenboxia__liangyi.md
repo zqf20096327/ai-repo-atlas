@@ -1,6 +1,6 @@
 # wenboxia/liangyi
 
-⭐ 58 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wenboxia/liangyi) · [官网](https://liangyi-five.vercel.app) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wenboxia/liangyi) · [官网](https://liangyi-five.vercel.app) · 个人维护 · 中文 README
 
 **跨厂商多 Agent 工作流：用对抗批判链把产品想法打磨成方案**
 

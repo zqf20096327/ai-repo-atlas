@@ -1,6 +1,6 @@
 # hoophq/hoop
 
-⭐ 879 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
+⭐ 883 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
 
 **AI 代理的运行时安全旁路：屏蔽敏感数据并拦截破坏性命令**
 

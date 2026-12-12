@@ -1,6 +1,6 @@
 # foodaka/openllmrank
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/foodaka/openllmrank) · [官网](https://openllmrank.io) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/foodaka/openllmrank) · [官网](https://openllmrank.io) · 个人维护
 
 **CLI 工具：测量各大 AI 引擎对品牌的引用与竞品差距**
 

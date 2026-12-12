@@ -1,6 +1,6 @@
 # siva-sub/NekoSpeak
 
-⭐ 223 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/siva-sub/NekoSpeak) · 个人维护
+⭐ 226 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/siva-sub/NekoSpeak) · 个人维护
 
 **为 Android 用户提供完全离线的设备端文本转语音**
 

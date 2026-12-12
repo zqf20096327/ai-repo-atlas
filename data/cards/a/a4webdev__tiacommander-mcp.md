@@ -1,6 +1,6 @@
 # a4webdev/tiacommander-mcp
 
-⭐ 75 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
+⭐ 78 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
 
 **通过 MCP 将 AI 助手接入西门子 TIA Portal 的服务器**
 

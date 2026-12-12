@@ -1,6 +1,6 @@
 # datalab-to/indra
 
-⭐ 2,109 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/datalab-to/indra) · [官网](https://www.datalab.to) · 组织维护
+⭐ 2,116 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datalab-to/indra) · [官网](https://www.datalab.to) · 组织维护
 
 **给开发者 CPU 上运行的紧凑 OCR 管线，把 PDF/图片转 markdown**
 

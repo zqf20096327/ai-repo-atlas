@@ -1,6 +1,6 @@
 # chryzxc/herm
 
-⭐ 63 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
+⭐ 64 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
 **给 Hermes Agent 用的原生 macOS 客户端与 agent 开发环境**
 

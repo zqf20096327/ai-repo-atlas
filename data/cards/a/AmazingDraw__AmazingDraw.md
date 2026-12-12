@@ -1,6 +1,6 @@
 # AmazingDraw/AmazingDraw
 
-⭐ 131 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AmazingDraw/AmazingDraw) · [官网](https://t.me/AmazingDraw) · 个人维护 · 中文 README
+⭐ 132 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AmazingDraw/AmazingDraw) · [官网](https://t.me/AmazingDraw) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 ComfyUI 抽卡技能包：一句话生成提示词出图**
 

@@ -1,6 +1,6 @@
 # yemrealtanay/llm-hasher
 
-⭐ 23 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
 
 **LLM 管线中的 PII 令牌化中间件：发送前脱敏、返回时还原**
 

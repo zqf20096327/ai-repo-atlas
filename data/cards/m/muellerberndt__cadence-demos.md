@@ -1,6 +1,6 @@
 # muellerberndt/cadence-demos
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
+⭐ 21 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
 **Cadence 学习大脑的示例应用集：演示在线学习与定居机制**
 

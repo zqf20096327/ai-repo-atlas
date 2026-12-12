@@ -1,6 +1,6 @@
 # jonathanwvd/awesome-industrial-datasets
 
-⭐ 658 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/jonathanwvd/awesome-industrial-datasets) · 个人维护
+⭐ 660 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/jonathanwvd/awesome-industrial-datasets) · 个人维护
 
 **面向研究者的公开工业数据集编目清单（398 条）**
 

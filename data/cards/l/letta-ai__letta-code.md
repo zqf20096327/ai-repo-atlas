@@ -1,6 +1,6 @@
 # letta-ai/letta-code
 
-⭐ 4,000 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/letta-ai/letta-code) · [官网](https://www.letta.com/agent) · 组织维护
+⭐ 4,004 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/letta-ai/letta-code) · [官网](https://www.letta.com/agent) · 组织维护
 
 **给开发者的有状态 agent 运行框架：记忆、自我改写与多端交互**
 

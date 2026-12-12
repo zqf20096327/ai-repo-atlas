@@ -1,6 +1,6 @@
 # gizmax/Sandcastle
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/gizmax/Sandcastle) · [官网](https://sandcastle-ai.eu) · 组织维护
+⭐ 93 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/gizmax/Sandcastle) · [官网](https://sandcastle-ai.eu) · 组织维护
 
 **面向主权与合规场景的开源 AI agent 工作流编排器**
 

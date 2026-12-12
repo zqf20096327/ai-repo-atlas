@@ -1,6 +1,6 @@
 # zry98/pomumd
 
-⭐ 10 · Swift · MIT · 推送 2026-02-12 · [GitHub](https://github.com/zry98/pomumd) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zry98/pomumd) · 个人维护
 
 **iOS/macOS 设备本地运行的 Wyoming TTS/STT 与 LLM 服务器**
 

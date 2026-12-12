@@ -1,6 +1,6 @@
 # techiescamp/mlops-for-devops
 
-⭐ 564 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/techiescamp/mlops-for-devops) · [官网](https://devopscube.com/devops-to-mlops/) · 组织维护
+⭐ 569 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/techiescamp/mlops-for-devops) · [官网](https://devopscube.com/devops-to-mlops/) · 组织维护
 
 **面向 DevOps 工程师的 MLOps 实操教程仓库**
 

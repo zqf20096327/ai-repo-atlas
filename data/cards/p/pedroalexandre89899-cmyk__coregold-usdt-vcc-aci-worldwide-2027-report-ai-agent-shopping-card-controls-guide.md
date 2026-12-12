@@ -1,6 +1,6 @@
 # pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide
 
-⭐ 36 · 推送 2026-12-08 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 56 · 推送 2026-12-08 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向跨境网购者的 USDT 充值虚拟卡平台使用指南**
 

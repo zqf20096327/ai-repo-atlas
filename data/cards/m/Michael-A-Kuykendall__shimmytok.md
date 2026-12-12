@@ -1,6 +1,6 @@
 # Michael-A-Kuykendall/shimmytok
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护
 
 **纯 Rust 的 GGUF 分词器库：直接从模型文件读取并运行 tokenizer**
 

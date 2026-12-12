@@ -1,6 +1,6 @@
 # Keyvanhardani/mythos-research
 
-⭐ 47 · Shell · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/Keyvanhardani/mythos-research) · [官网](https://doi.org/10.5281/zenodo.19727857) · 个人维护
+⭐ 46 · Shell · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/Keyvanhardani/mythos-research) · [官网](https://doi.org/10.5281/zenodo.19727857) · 个人维护
 
 **开源 agentic 漏洞发现脚手架：复现 Anthropic Mythos/Glasswing**
 

@@ -1,6 +1,6 @@
 # fengyiqicoder/onetag
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fengyiqicoder/onetag) · [官网](https://onetagai.com) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fengyiqicoder/onetag) · [官网](https://onetagai.com) · 个人维护
 
 **把 Claude Code 会话接入 Telegram/Discord/Slack 群聊的 CLI**
 

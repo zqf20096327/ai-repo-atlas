@@ -1,6 +1,6 @@
 # DevExpress/agent-skills
 
-⭐ 70 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
+⭐ 71 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
 
 **给 AI 编码助手注入 DevExpress 产品知识的技能包仓库**
 

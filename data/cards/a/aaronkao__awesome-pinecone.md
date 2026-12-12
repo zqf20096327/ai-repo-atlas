@@ -1,6 +1,6 @@
 # aaronkao/awesome-pinecone
 
-⭐ 18 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/aaronkao/awesome-pinecone) · 个人维护
+⭐ 17 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/aaronkao/awesome-pinecone) · 个人维护
 
 **Pinecone 资源策展清单：SDK、工具与应用聚合**
 

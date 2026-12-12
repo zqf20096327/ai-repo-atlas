@@ -1,6 +1,6 @@
 # sdsrss/claude-mem-lite
 
-⭐ 70 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sdsrss/claude-mem-lite) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sdsrss/claude-mem-lite) · 个人维护 · 中文 README
 
 **给 Claude Code 加跨会话持久记忆的 MCP 插件**
 

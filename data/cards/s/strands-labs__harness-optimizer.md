@@ -1,6 +1,6 @@
 # strands-labs/harness-optimizer
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/strands-labs/harness-optimizer) · [官网](https://strandsagents.com) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/strands-labs/harness-optimizer) · [官网](https://strandsagents.com) · 组织维护
 
 **面向 LLM agent 的 harness 优化框架，用可调 Formula 与轨迹驱动优化器**
 

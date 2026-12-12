@@ -1,6 +1,6 @@
 # 2389-research/claude-plugins
 
-⭐ 111 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2389-research/claude-plugins) · [官网](https://2389.ai/research/products/skills-marketplace/) · 组织维护
+⭐ 111 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/2389-research/claude-plugins) · [官网](https://2389.ai/research/products/skills-marketplace/) · 组织维护
 
 **为 Claude Code 等 agent 提供的插件与 MCP 服务器合集**
 

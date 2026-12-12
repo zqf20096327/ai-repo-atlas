@@ -1,6 +1,6 @@
 # joreilly/OnDeviceAI
 
-⭐ 51 · Kotlin · 推送 2026-12-08 · [GitHub](https://github.com/joreilly/OnDeviceAI) · 个人维护
+⭐ 51 · Kotlin · 推送 2026-12-11 · [GitHub](https://github.com/joreilly/OnDeviceAI) · 个人维护
 
 **演示 iOS/Android 端侧 AI 的 Compose Multiplatform 极简示例**
 

@@ -1,6 +1,6 @@
 # bbruceyuan/LLMs-Zero-to-Hero
 
-⭐ 2,334 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) · [官网](https://yuanchaofa.com/llms-zero-to-hero/) · 个人维护 · 中文 README
+⭐ 2,335 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) · [官网](https://yuanchaofa.com/llms-zero-to-hero/) · 个人维护 · 中文 README
 
 **面向初学者的从零手写大模型中文教程仓库**
 

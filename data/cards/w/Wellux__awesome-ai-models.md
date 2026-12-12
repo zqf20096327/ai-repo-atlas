@@ -1,6 +1,6 @@
 # Wellux/awesome-ai-models
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/Wellux/awesome-ai-models) · [官网](https://well-ux.com) · 组织维护
+⭐ 3 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Wellux/awesome-ai-models) · [官网](https://well-ux.com) · 组织维护
 
 **AI 模型运行/路由/训练工具的 awesome 精选清单（625 仓库 12 类）**
 

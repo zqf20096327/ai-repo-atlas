@@ -1,6 +1,6 @@
 # liusheng22/wxkit
 
-⭐ 5 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://github.com/liusheng22/wxkit/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 7 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://github.com/liusheng22/wxkit/blob/main/README.md) · 个人维护 · 中文 README
 
 **微信电脑版本地数据 CLI：查询导出聊天记录、盘点清理磁盘**
 

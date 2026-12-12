@@ -1,6 +1,6 @@
 # Ricardozm2020/MeLi
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Ricardozm2020/MeLi) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Ricardozm2020/MeLi) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent：隐私网关+可查记忆+E2EE 消息**
 

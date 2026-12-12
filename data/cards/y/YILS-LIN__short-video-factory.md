@@ -1,10 +1,10 @@
 # YILS-LIN/short-video-factory
 
-⭐ 6,450 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/YILS-LIN/short-video-factory) · [官网](https://short-video-factory.yils.blog) · 个人维护 · 中文 README
+⭐ 6,454 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/YILS-LIN/short-video-factory) · [官网](https://short-video-factory.yils.blog) · 个人维护 · 中文 README
 
-**面向营销与内容创作者的 AI 批量短视频生成桌面工具**
+**给营销与内容创作者：提示词+素材一键批量生成短视频**
 
-开源桌面端应用，用户输入提示词文本与视频分镜素材后，自动完成文案生成、语音合成、视频剪辑、字幕与特效合成并输出短视频；支持批量任务按预设持续合成。文案生成兼容通用 OpenAI 接口格式，语音合成使用 EdgeTTS，完全本地化运行。安装方式为从 GitHub Release 下载安装包，支持 Windows、macOS 与 Linux。
+短视频工厂是一个开源桌面端应用，通过提示词文本加视频分镜素材自动剪辑短视频。流程覆盖文案生成（兼容 OpenAI 接口格式）、EdgeTTS 语音合成、视频/音频/字幕自动合成与混剪，支持批量任务按预设持续产出，界面提供中英文等多语言。通过 GitHub Release 下载安装包，无需复杂配置，宣称完全本地化运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提示词+分镜素材一键生成短视频，支持批量任务自动持续合成
 - 文案生成兼容通用 OpenAI 接口格式
 - 语音合成基于 EdgeTTS
-- 完全本地化运行，支持 Windows/macOS/Linux
+- 批量任务按预设自动持续合成视频
+- 支持 Windows、macOS、Linux 桌面端
 
 ## 适用场景
 
-- 批量生成产品营销短视频
-- 从提示词和素材自动产出语录类内容视频
-- 本地离线批量剪辑合成视频
+- 批量产出产品营销短视频
+- 用提示词加素材自动生成语录类内容视频
+- 本地化运行制作多语言短视频
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L33: 短视频工厂是一个开源的桌面端应用，旨在通过AI技术简化短视频的制作流程。用户可以通过简单的提示词文本+视频分镜素材，快速且自动的剪辑出高质量的产品营销和泛内容短视频。该项目集成了AI驱动的文案生成、语音合成、视频剪辑、字幕特效等功
-> L76: - [x] 文案生成，兼容通用的 OpenAI 接口格式
+> L87: - [x] 文案生成，兼容通用的 OpenAI 接口格式
+> L88: - [x] 语音合成，支持EdgeTTS
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d4660b3de91c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8e52d5135827` · [字段定义](../../DATASET.md)*

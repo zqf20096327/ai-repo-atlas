@@ -1,6 +1,6 @@
 # alberthild/vainplex-openclaw
 
-⭐ 13 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/alberthild/vainplex-openclaw) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/alberthild/vainplex-openclaw) · 个人维护
 
 **为 OpenClaw 自主 agent 提供治理、记忆与审计的六插件套件**
 

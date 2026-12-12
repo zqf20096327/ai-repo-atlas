@@ -1,6 +1,6 @@
 # mahirgul/AiPBX
 
-⭐ 165 · PHP · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
+⭐ 166 · PHP · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
 **自托管企业 IP PBX：内置 AI 语音客服的 unified 通信系统**
 

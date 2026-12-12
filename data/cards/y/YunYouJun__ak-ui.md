@@ -1,6 +1,6 @@
 # YunYouJun/ak-ui
 
-⭐ 80 · SCSS · MIT · 推送 2026-10-18 · [GitHub](https://github.com/YunYouJun/ak-ui) · [官网](https://ak-ui.yyj.moe) · 个人维护 · 中文 README
+⭐ 79 · SCSS · MIT · 推送 2026-10-18 · [GitHub](https://github.com/YunYouJun/ak-ui) · [官网](https://ak-ui.yyj.moe) · 个人维护 · 中文 README
 
 **明日方舟风格的 UI 设计令牌与 CSS 基础库，附 Agent Skill**
 

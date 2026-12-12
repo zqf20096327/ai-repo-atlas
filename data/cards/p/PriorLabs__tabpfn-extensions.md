@@ -1,6 +1,6 @@
 # PriorLabs/tabpfn-extensions
 
-⭐ 348 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/PriorLabs/tabpfn-extensions) · [官网](https://www.priorlabs.ai) · 组织维护
+⭐ 349 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/PriorLabs/tabpfn-extensions) · [官网](https://www.priorlabs.ai) · 组织维护
 
 **TabPFN 表格基础模型的社区扩展集合，供数据科学者使用**
 

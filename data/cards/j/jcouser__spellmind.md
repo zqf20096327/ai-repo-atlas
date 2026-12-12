@@ -1,6 +1,6 @@
 # jcouser/spellmind
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jcouser/spellmind) · [官网](https://github.com/jcouser/spellmind) · 个人维护
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/jcouser/spellmind) · [官网](https://github.com/jcouser/spellmind) · 个人维护
 
 **给魔兽世界玩家用的游戏内 AI 问答伴侣插件+桌面应用**
 

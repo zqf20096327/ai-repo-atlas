@@ -1,6 +1,6 @@
 # Heyosseus/sloppy
 
-⭐ 244 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Heyosseus/sloppy) · 个人维护
+⭐ 245 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Heyosseus/sloppy) · 个人维护
 
 **检查 AI agent 留下 PHP 技术债务的静态分析器：34 条规则、确定性本地运行**
 

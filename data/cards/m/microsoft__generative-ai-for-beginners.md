@@ -1,10 +1,10 @@
 # microsoft/generative-ai-for-beginners
 
-⭐ 125,196 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/generative-ai-for-beginners) · 组织维护
+⭐ 125,247 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/generative-ai-for-beginners) · 组织维护
 
-**面向初学者的 21 课生成式 AI 应用开发课程**
+**面向初学者的 21 课时生成式 AI 应用开发课程**
 
-微软 Cloud Advocates 出品的 21 课生成式 AI 课程，覆盖 LLM 原理、模型选择、提示工程、文本/聊天/图像生成、向量检索、RAG、Agent、微调等主题。课程分 "Learn" 概念课与 "Build" 代码课，代码示例使用 Python 和 TypeScript，第 17 课提供 Python 与 .NET 双版本。运行代码可选 Azure OpenAI Service、Microsoft Foundry Models、OpenAI API 或离线运行的 Foundry Local，并配有课程设置课、视频与 Discord 学习社区。仓库含 50+ 语言翻译，可通过 sparse checkout 减小克隆体积。
+Microsoft Cloud Advocates 出品的 21 课时课程，讲授构建生成式 AI 应用的基础；课程分 Learn（概念）与 Build（Python/TypeScript 代码示例，第 17 课含 .NET Agent 示例）两类，涵盖提示工程、文本/图像生成、RAG、向量数据库、函数调用、AI 安全与 LLMOps 等主题。每课附视频、文字讲义、代码样例与扩展资源；运行代码可选 Azure OpenAI、OpenAI API、Microsoft Foundry Models 或本地 Foundry Local，需 Python 3.12+ 或 .NET 8+。提供 50+ 语言翻译。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 21 课覆盖从 LLM 原理到 RAG、Agent、微调的完整路径
-- 代码示例提供 Python 与 TypeScript 双语言版本
-- 提供 50+ 语言翻译，支持 sparse checkout 快速克隆
-- 支持 Azure OpenAI、Foundry Models、OpenAI API 与离线 Foundry Local 四种运行方式
+- 21 课时覆盖提示工程、RAG、函数调用、Agent、微调与 SLM 等主题
+- 每课含视频、讲义与 Python/TypeScript（第 17 课含 .NET）代码样例
+- 支持四种模型接入路径，含可完全离线运行的 Foundry Local
+- 50+ 语言翻译，可 sparse checkout 克隆以减小下载体积
 
 ## 适用场景
 
-- 系统学习构建生成式 AI 应用的基础知识
-- 按提示工程、RAG、Agent 等主题跳读相关课时
-- 跟随代码示例动手搭建文本生成、聊天或图像生成应用
+- 零基础入门生成式 AI 应用开发
+- 学习提示工程与 RAG 等技术并动手写代码
+- 为团队搭建生成式 AI 培训课程材料
 
 ## 场景标签
 
@@ -44,8 +44,8 @@
 ## 证据(README 行号)
 
 > L3: ### 21 Lessons teaching everything you need to know to start building Generative AI applications
+> L43: # Generative AI for Beginners (Version 3) - A Course
 > L45: Learn the fundamentals of building Generative AI applications with our 21-lesson comprehensive course by Microsoft 
-> L51: Lessons are labeled either "Learn" lessons explaining a Generative AI concept or "Build" lessons that explain a con
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `72f924b7477a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `327c1382c984` · [字段定义](../../DATASET.md)*

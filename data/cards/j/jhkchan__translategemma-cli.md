@@ -1,6 +1,6 @@
 # jhkchan/translategemma-cli
 
-⭐ 22 · Python · MIT · 推送 2026-01-16 · [GitHub](https://github.com/jhkchan/translategemma-cli) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-01-16 · [GitHub](https://github.com/jhkchan/translategemma-cli) · 个人维护 · 中文 README
 
 **本地运行 Google TranslateGemma 翻译模型的命令行工具**
 

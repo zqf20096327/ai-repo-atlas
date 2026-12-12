@@ -1,6 +1,6 @@
 # mina-nasralla/flutterfolio
 
-⭐ 10 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mina-nasralla/flutterfolio) · [官网](https://mina-nasralla.github.io/portfolio/) · 个人维护
+⭐ 14 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mina-nasralla/flutterfolio) · [官网](https://mina-nasralla.github.io/portfolio/) · 个人维护
 
 **给 Flutter 工程师的自主 AI 技能：批量截图并生成作品集材料**
 

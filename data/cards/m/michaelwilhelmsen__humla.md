@@ -1,6 +1,6 @@
 # michaelwilhelmsen/humla
 
-⭐ 373 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/michaelwilhelmsen/humla) · [官网](https://humla.team) · 个人维护
+⭐ 374 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/michaelwilhelmsen/humla) · [官网](https://humla.team) · 个人维护
 
 **macOS 本地优先会议笔记应用：录音转写并生成摘要**
 

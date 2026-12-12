@@ -1,6 +1,6 @@
 # yw0nam/YUI
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
 **桌面 VRM 陪伴角色：为任意 OpenAI 兼容后端提供形象、语音与桌面存在感**
 

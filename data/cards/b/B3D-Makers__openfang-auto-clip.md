@@ -1,6 +1,6 @@
 # B3D-Makers/openfang-auto-clip
 
-⭐ 120 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
+⭐ 120 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
 
 **面向内容创作者的本地视频自动切片与竖版剪辑工具**
 

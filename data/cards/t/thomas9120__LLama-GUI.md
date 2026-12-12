@@ -1,6 +1,6 @@
 # thomas9120/LLama-GUI
 
-⭐ 157 · JavaScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/thomas9120/LLama-GUI) · 个人维护
+⭐ 158 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/thomas9120/LLama-GUI) · 个人维护
 
 **给本地 llama.cpp 用户的浏览器图形启动器与控制面板**
 

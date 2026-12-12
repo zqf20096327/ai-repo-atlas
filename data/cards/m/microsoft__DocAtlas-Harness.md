@@ -1,6 +1,6 @@
 # microsoft/DocAtlas-Harness
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
 
 **面向长篇多模态文档理解的开源 agent harness，供模型接入**
 

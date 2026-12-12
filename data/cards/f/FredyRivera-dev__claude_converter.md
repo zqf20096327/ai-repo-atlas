@@ -1,6 +1,6 @@
 # FredyRivera-dev/claude_converter
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/FredyRivera-dev/claude_converter) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/FredyRivera-dev/claude_converter) · 个人维护
 
 **零依赖 Python 库：把编程 agent 会话 JSONL 转为 Hugging Face messages 格式**
 

@@ -1,6 +1,6 @@
 # kubeflow/trainer
 
-⭐ 2,307 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kubeflow/trainer) · [官网](https://trainer.kubeflow.org/en/latest/) · 组织维护
+⭐ 2,306 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kubeflow/trainer) · [官网](https://trainer.kubeflow.org/en/latest/) · 组织维护
 
 **在 Kubernetes 上做分布式模型训练与 LLM 微调的平台**
 

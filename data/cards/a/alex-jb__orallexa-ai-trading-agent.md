@@ -1,6 +1,6 @@
 # alex-jb/orallexa-ai-trading-agent
 
-⭐ 73 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alex-jb/orallexa-ai-trading-agent) · [官网](https://orallexa-ui.vercel.app) · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alex-jb/orallexa-ai-trading-agent) · [官网](https://orallexa-ui.vercel.app) · 个人维护 · 中文 README
 
 **多智能体 AI 交易决策系统：8 源信号融合与辩论式分析，仅纸面交易**
 

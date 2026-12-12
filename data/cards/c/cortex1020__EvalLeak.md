@@ -1,6 +1,6 @@
 # cortex1020/EvalLeak
 
-⭐ 27 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cortex1020/EvalLeak) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cortex1020/EvalLeak) · 个人维护
 
 **检测训练/评估切分间数据污染的确定性 CLI 工具**
 

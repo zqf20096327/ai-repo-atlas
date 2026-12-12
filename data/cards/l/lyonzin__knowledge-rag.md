@@ -1,6 +1,6 @@
 # lyonzin/knowledge-rag
 
-⭐ 316 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lyonzin/knowledge-rag) · [官网](https://pypi.org/project/knowledge-rag/) · 个人维护
+⭐ 316 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lyonzin/knowledge-rag) · [官网](https://pypi.org/project/knowledge-rag/) · 个人维护
 
 **面向 MCP 客户端的本地 RAG 服务器：混合检索本地文档**
 

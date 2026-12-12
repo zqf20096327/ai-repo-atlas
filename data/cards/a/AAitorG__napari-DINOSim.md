@@ -1,6 +1,6 @@
 # AAitorG/napari-DINOSim
 
-⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 组织维护
 
 **基于 DINOv2 的零样本显微图像分割 napari 插件**
 

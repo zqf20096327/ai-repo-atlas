@@ -1,6 +1,6 @@
 # janosh/ffonons
 
-⭐ 23 · Python · 推送 2026-03-22 · [GitHub](https://github.com/janosh/ffonons) · [官网](https://janosh.github.io/ffonons/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习力场基础模型预测材料谐振声子的分析工具**
 

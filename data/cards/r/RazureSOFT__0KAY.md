@@ -1,6 +1,6 @@
 # RazureSOFT/0KAY
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RazureSOFT/0KAY) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RazureSOFT/0KAY) · 组织维护 · 中文 README
 
 **自托管、可记事带情绪的本地 AI 伙伴平台**
 

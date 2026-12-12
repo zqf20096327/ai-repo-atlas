@@ -1,6 +1,6 @@
 # volekerb/hivemill
 
-⭐ 53 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/volekerb/hivemill) · [官网](https://hivemill.dev) · 个人维护
+⭐ 53 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/volekerb/hivemill) · [官网](https://hivemill.dev) · 个人维护
 
 **自托管 Claude Code 代理运行器：带证明门与法官合并关卡**
 

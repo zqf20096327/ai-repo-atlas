@@ -1,6 +1,6 @@
 # TwelveNights/ComfyUI-3D-rocm
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TwelveNights/ComfyUI-3D-rocm) · [官网](https://registry.comfy.org/nodes/comfyui-3d-rocm) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TwelveNights/ComfyUI-3D-rocm) · [官网](https://registry.comfy.org/nodes/comfyui-3d-rocm) · 个人维护
 
 **AMD GPU 上在 ComfyUI 内图生带 PBR 纹理 3D 资产的节点包**
 

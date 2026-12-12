@@ -1,6 +1,6 @@
 # frankzch/ai-news-brief
 
-⭐ 54 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/frankzch/ai-news-brief) · [官网](https://inbrief.info) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/frankzch/ai-news-brief) · [官网](https://inbrief.info) · 个人维护 · 中文 README
 
 **自托管的 AI 新闻聚合引擎：370+ 来源生成中英双语日报**
 

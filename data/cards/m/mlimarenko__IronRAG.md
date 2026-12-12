@@ -1,6 +1,6 @@
 # mlimarenko/IronRAG
 
-⭐ 52 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
+⭐ 53 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
 
 **团队与 AI 代理的自托管文档检索与有据问答系统**
 

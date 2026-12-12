@@ -1,18 +1,18 @@
 # avinashkranjan/Amazing-Python-Scripts
 
-⭐ 3,737 · Jupyter Notebook · MIT · 推送 2026-11-07 · [GitHub](https://github.com/avinashkranjan/Amazing-Python-Scripts) · [官网](https://amazing-python-scripts.avinashranjan.com) · 个人维护
+⭐ 3,737 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/avinashkranjan/Amazing-Python-Scripts) · [官网](https://amazing-python-scripts.avinashranjan.com) · 个人维护
 
-**Python 脚本合集：基础到进阶与自动化任务脚本策展**
+**给 Python 学习者与开发者提供 700+ 分类脚本合集及菜单运行器**
 
-由 avinashkranjan 维护的 Python 脚本策展仓库，收录从基础到进阶的脚本及自动化任务脚本，完整清单在 SCRIPTS.md 中列出。面向开发者与学习者，可用于查找 PDF 下载、社交平台自动化等实用脚本，也是个人提交新脚本的参与空间（Hacktoberfest 标签、贡献指南、Issue 认领流程）。脚本主题标签涉及机器学习、语音、摄像头等，但 README 未描述具体实现机制。
+将 715 个 Python 脚本按 18 个类别组织，每脚本独立文件夹含代码、README 与 requirements.txt。提供 aps 交互式菜单，支持浏览、搜索、传参运行脚本；--venv 为脚本创建独立虚拟环境避免依赖冲突；wheel 安装时用 sparse git checkout 仅拉取所需脚本文件夹。亦可作为 Python 库导入 Catalog 与 run 使用。覆盖 AI/ML、爬虫、自动化、游戏、计算机视觉等类别。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 许可风险 | `viral` | GPL-3.0 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 策展式脚本合集，范围从基础到进阶与自动化任务
-- 脚本清单集中列于 SCRIPTS.md
-- 提供贡献指南与 Issue 认领流程，开放社区提交
+- 715 个脚本按 18 类组织，每脚本附 README 与 requirements.txt
+- aps 交互菜单：搜索、运行、传参、独立 venv 隔离依赖
+- 支持作为 Python 库导入（Catalog, run）
+- wheel 安装时通过 sparse git checkout 拉取单个脚本文件夹
 
 ## 适用场景
 
-- 查找现成 Python 脚本解决自动化小任务
-- 通过认领 Issue 和提交 PR 参与开源贡献
-- 作为 Python 学习与练手项目来源
+- 按类别查找并直接运行现成 Python 自动化脚本
+- 阅读脚本源码学习 Python 实现方式
+- 为项目快速找到爬虫、PDF 处理、图像处理等可复用代码
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: A curated collection of **Amazing Python scripts** from **_Basics to Advance with automation task scripts_**. This 
-> L19:  📃 Scripts Available
+> L22: A curated collection of **700+ Python scripts**, from basics to advanced automation, sorted into categories and run
+> L26: - 🧭 **Menu-driven:** browse, search and run any script with the interactive `aps` menu (#831).
+> L105: |**AI / Machine Learning**|96|Prediction models, NLP, EDA notebooks and deep learning.|
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `89fbbb9146c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `45f8b544a177` · [字段定义](../../DATASET.md)*

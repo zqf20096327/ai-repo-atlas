@@ -1,6 +1,6 @@
 # IvanMurzak/Unity-MCP
 
-⭐ 4,826 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 4,832 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
 
 **把 AI agent 接入 Unity 编辑器与运行中游戏的 MCP 工具与 CLI**
 

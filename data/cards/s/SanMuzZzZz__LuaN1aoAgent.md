@@ -1,6 +1,6 @@
 # SanMuzZzZz/LuaN1aoAgent
 
-⭐ 1,512 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/SanMuzZzZz/LuaN1aoAgent) · 个人维护 · 中文 README
+⭐ 1,517 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/SanMuzZzZz/LuaN1aoAgent) · 个人维护 · 中文 README
 
 **面向授权安全研究的自主渗透测试 AI Agent**
 

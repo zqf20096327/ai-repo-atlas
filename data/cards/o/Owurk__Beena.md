@@ -1,6 +1,6 @@
 # Owurk/Beena
 
-⭐ 3 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Owurk/Beena) · [官网](https://beena.vahedclassifyui.ir) · 个人维护
+⭐ 3 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Owurk/Beena) · [官网](https://beena.cam) · 个人维护
 
 **自托管家庭安防守护：本地检测+AI 场景描述+Telegram 告警**
 

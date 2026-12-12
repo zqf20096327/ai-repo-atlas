@@ -1,6 +1,6 @@
 # Nigh/show-me-the-story
 
-⭐ 666 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nigh/show-me-the-story) · 个人维护 · 中文 README
+⭐ 667 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Nigh/show-me-the-story) · 个人维护 · 中文 README
 
 **给小说作者的单文件本地 AI 长篇小说写作应用**
 

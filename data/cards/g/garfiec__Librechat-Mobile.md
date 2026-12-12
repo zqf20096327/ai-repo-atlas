@@ -1,6 +1,6 @@
 # garfiec/Librechat-Mobile
 
-⭐ 173 · Kotlin · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/garfiec/Librechat-Mobile) · [官网](https://garfiec.com/Librechat-Mobile/) · 个人维护
+⭐ 175 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/garfiec/Librechat-Mobile) · [官网](https://garfiec.com/Librechat-Mobile/) · 个人维护
 
 **LibreChat 原生 Android/iOS 移动客户端：手机端连接自建 AI 服务**
 

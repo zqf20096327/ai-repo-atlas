@@ -1,6 +1,6 @@
 # ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide
 
-⭐ 6 · 推送 2026-12-10 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-10 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人 AI 用户的海外订阅虚拟卡（CoreGold）使用指南**
 

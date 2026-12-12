@@ -1,6 +1,6 @@
 # dimetron/pi-go
 
-⭐ 239 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dimetron/pi-go) · [官网](https://pi-go.sh) · 个人维护
+⭐ 239 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dimetron/pi-go) · [官网](https://pi-go.sh) · 个人维护
 
 **终端里的 AI 编码代理：接入多模型为开发者执行代码任务**
 

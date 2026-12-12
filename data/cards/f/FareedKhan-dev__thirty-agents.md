@@ -1,6 +1,6 @@
 # FareedKhan-dev/thirty-agents
 
-⭐ 31 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
+⭐ 35 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
 
 **30 种 agent 架构课程：每种都对比最简设计的实测结果**
 

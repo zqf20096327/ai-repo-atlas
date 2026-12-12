@@ -1,6 +1,6 @@
 # enwove/flyx
 
-⭐ 285 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
+⭐ 293 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
 **零依赖本地 LLM 推理引擎，单文件运行并兼容 OpenAI/Anthropic API**
 

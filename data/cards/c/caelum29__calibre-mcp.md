@@ -1,6 +1,6 @@
 # caelum29/calibre-mcp
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/caelum29/calibre-mcp) · [官网](https://www.npmjs.com/package/calibre-mcp) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/caelum29/calibre-mcp) · [官网](https://www.npmjs.com/package/calibre-mcp) · 个人维护
 
 **连接 Claude 等 MCP 客户端与 Calibre 书库的 MCP 服务器**
 

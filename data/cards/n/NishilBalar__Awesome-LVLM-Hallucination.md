@@ -1,6 +1,6 @@
 # NishilBalar/Awesome-LVLM-Hallucination
 
-⭐ 337 · 推送 2026-08-28 · [GitHub](https://github.com/NishilBalar/Awesome-LVLM-Hallucination) · 个人维护
+⭐ 338 · 推送 2026-08-28 · [GitHub](https://github.com/NishilBalar/Awesome-LVLM-Hallucination) · 个人维护
 
 **LVLM 幻觉研究论文与基准的策展清单**
 

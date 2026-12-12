@@ -1,6 +1,6 @@
 # Mubelotix/SimRepo
 
-⭐ 490 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Mubelotix/SimRepo) · [官网](https://simrepo.dera.page) · 个人维护
+⭐ 491 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Mubelotix/SimRepo) · [官网](https://simrepo.dera.page) · 个人维护
 
 **为开发者提供 GitHub 星标历史图表与相似仓库发现**
 

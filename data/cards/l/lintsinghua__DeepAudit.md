@@ -1,6 +1,6 @@
 # lintsinghua/DeepAudit
 
-⭐ 7,422 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
+⭐ 7,425 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
 
 **让非专业者也能运行的 AI 多智能体代码安全审计平台**
 

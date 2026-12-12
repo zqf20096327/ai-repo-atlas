@@ -1,6 +1,6 @@
 # OpenOSINT/OpenOSINT
 
-⭐ 2,083 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
+⭐ 2,088 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
 
 **为调查者提供自然语言对话式开源情报（OSINT）查询工具**
 

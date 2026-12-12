@@ -1,6 +1,6 @@
 # gary23w/nl-veil
 
-⭐ 119 · Zig · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gary23w/nl-veil) · [官网](https://veil.garrettstimpson.ca/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的本地多智能体 AI 编程桌面应用，带持久项目记忆**
 
@@ -11,7 +11,7 @@ the Veil 是一个开源桌面应用，用于在本地与 AI 协作编写软件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # tony-antonelli/officellm
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/tony-antonelli/officellm) · [官网](https://officellm.vn) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/tony-antonelli/officellm) · [官网](https://officellm.vn) · 个人维护
 
 **调用本机 AI agent CLI 撰写 LaTeX/HTML 文档的桌面应用**
 

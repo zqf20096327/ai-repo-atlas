@@ -1,10 +1,10 @@
 # daggerhashimoto/openclaw-nerve
 
-⭐ 874 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
+⭐ 874 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**为 OpenClaw 提供浏览器端控制台：语音、看板、会话与用量管理**
+**OpenClaw 的实时 Web 驾驶舱：语音、看板、会话与用量管理**
 
-面向 OpenClaw 用户的 Web 控制台，部署于网关之前（默认端口 3080），将多个 agent 的操作集中到一个界面：Desk 待办视图、会话树与子 agent、kanban 任务板与审批流、cron 调度、工作区文件浏览与编辑、本地 Whisper 语音转录与多 TTS、图表/diff/地图等富输出渲染，以及 token 用量与成本跟踪。支持本地/混合/云/Tailscale 四种部署模式，默认绑定 127.0.0.1，可开启密码认证。依赖 Node.js 22+、git 与 OpenClaw 网关。
+面向 OpenClaw 用户的浏览器端控制面，部署于 gateway 之前，通过 WS/SSE/REST 代理连接网关。提供多 agent 车队管理（每个 agent 有独立 workspace、子 agent、memory 与 skills）、待办 Desk、kanban 任务板、cron 调度、子 agent 会话树、实时富输出（图表、diff、地图、数学公式）、token 用量与成本面板、语音交互（本地 Whisper 转录、多 TTS provider）。前端 React 19/Vite，后端 Hono/Node.js。需 Node.js 22+ 与 openclaw CLI，支持本地/混合/云/Tailscale 部署，默认绑定 127.0.0.1 并提供密码认证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 agent 集群控制面：工作区、记忆、身份、技能按 agent 隔离
-- 本地 Whisper 转录与四个 TTS 提供商的语音交互
-- kanban 任务板、子 agent 会话树与审批/提案收件箱
-- token 用量、成本与上下文压力跟踪
+- 多 agent 车队控制面：workspace、memory、identity、skills 逐 agent 管理
+- 语音交互：push-to-talk、wake word、本地 Whisper 转录、多 TTS provider
+- kanban 任务板与 review 流、proposal inbox、cron 调度作为 agent 运行操作面
+- 用量可见性：token 用量、成本、上下文压力与 Claude Code/Codex plan limits
 
 ## 适用场景
 
-- 在一个界面管理并监督多个 OpenClaw agent 的运行
-- 通过看板把任务派发给 agent 并审批产出
-- 用语音与 agent 对话并查看富媒体回复
-- 跟踪长任务的 token 花费与上下文压力
+- 从一处运行和监控多个 OpenClaw agent
+- 把任务委托到看板上并审批 agent 返回结果
+- 长任务执行中跟踪 token 用量与上下文压力
+- 通过语音与 agent 对话并实时编辑其 workspace
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 运维界面
+`多智能体` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L167: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
-> L177: OpenClaw remains the engine. Nerve gives it a cockpit.
+> L42: Run multiple agents from one place. Each agent can have its own workspace, subagents, memory, identity, soul, and s
+> L169: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8f3a79537ca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5117414cbc3a` · [字段定义](../../DATASET.md)*

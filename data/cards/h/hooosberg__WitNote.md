@@ -1,6 +1,6 @@
 # hooosberg/WitNote
 
-⭐ 572 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
+⭐ 572 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
 **Apple 设备上的本地优先离线 AI Markdown 编辑器**
 

@@ -1,6 +1,6 @@
 # dongsheng123132/u-claw-linux
 
-⭐ 14 · PowerShell · MIT · 推送 2026-11-06 · [GitHub](https://github.com/dongsheng123132/u-claw-linux) · [官网](https://www.hequbing.com) · 个人维护 · 中文 README
+⭐ 15 · PowerShell · MIT · 推送 2026-11-06 · [GitHub](https://github.com/dongsheng123132/u-claw-linux) · [官网](https://www.hequbing.com) · 个人维护 · 中文 README
 
 **可启动 Linux AI 工作站 U 盘：插盘开机即用 AI 助手**
 

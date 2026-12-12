@@ -1,6 +1,6 @@
 # majiayu000/awesome-grok-bot
 
-⭐ 225 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
+⭐ 226 · JavaScript · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
 **Grok Bot 公开分享页的可搜索目录：发现、预览并添加现成机器人**
 

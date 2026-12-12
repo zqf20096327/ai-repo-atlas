@@ -1,10 +1,10 @@
 # intel/auto-round
 
-⭐ 1,721 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/intel/auto-round) · 组织维护 · 中文 README
+⭐ 1,723 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/intel/auto-round) · 组织维护
 
-**面向 LLM/VLM 的训练后量化工具包**
+**面向 LLM/VLM 开发者的低比特训练后量化工具包**
 
-AutoRound 是 Intel 维护的针对大语言模型与视觉语言模型的训练后量化工具包，核心算法为 SignRoundV1/V2，通过优化 rounding 值在低比特位保持精度。支持 WNA16、MXFP4、NVFP4、FP8 等数据类型与 GGUF 格式导出，提供 auto-round-best/light/opt-rtn/rtn 多种量化配方，并可通过算法组合（AWQ、QuaRot 等）提升精度。提供 CLI 与 Python API，支持 ModelScope 下载模型，量化结果可部署于 Transformers、vLLM、SGLang 生态。
+AutoRound 是针对大语言模型与视觉语言模型的训练后量化（PTQ）工具包，核心算法为 SignRoundV1/V2，支持 WNA16、MXFP4、NVFP4、FP8 等数据类型及 GGUF 导出格式，提供 auto-round-best/light/opt-rtn/rtn 多种配方与 AutoScheme 混合比特方案生成。CLI 与 Python API 双入口，7B 模型单卡约 10 分钟完成量化。已集成进 Transformers、vLLM、SGLang，支持 Intel CPU/XPU、Gaudi 与 NVIDIA GPU 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AutoRound 是 Intel 维护的针对大语言模型与视觉语言模型的训练
 
 ## 能力要点
 
-- SignRoundV1/V2 低比特量化算法，支持 2-4 bit 及混合精度方案
-- 导出 AutoRound/AutoAWQ/AutoGPTQ/GGUF 多种格式
-- 与 Transformers、vLLM、SGLang 生态集成
-- CLI 与 Python API 双入口，支持多 GPU 量化与多校准数据集
+- SignRoundV1/V2 量化算法与 AutoScheme 混合比特方案生成
+- 支持 AutoRound、AutoAWQ、AutoGPTQ、GGUF 多格式导出
+- 已集成进 Transformers、vLLM、SGLang 生态
+- 支持 10+ 视觉语言模型量化与 10+ 运行时后端
 
 ## 适用场景
 
-- 将 7B 模型量化为 INT4/GGUF 以便本地或服务端部署
-- 对视觉语言模型做低比特量化
-- 用 AutoScheme 生成混合比特精度配方
+- 将 LLM/VLM 量化到 2-4 比特以降低部署成本
+- 为 vLLM/SGLang/Transformers 推理生成量化模型
+- 导出 GGUF 格式用于本地推理
 - 在 Intel CPU/XPU、Gaudi 或 NVIDIA GPU 上部署量化模型
 
 ## 场景标签
@@ -40,6 +40,7 @@ AutoRound 是 Intel 维护的针对大语言模型与视觉语言模型的训练
 
 > L20: AutoRound is an easy-to-use post-training quantization toolkit for Large Language Models (LLMs) and Vision-Language
 > L23: It integrates with popular ecosystems including Transformers, vLLM, and SGLang, and supports deployment across Inte
+> L47: * [2026/06] **Community adoption update.** AutoRound is now fully integrated into vLLM-Omni *vLLM blog*, following 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `77fa67081050` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `26ea228f5c0b` · [字段定义](../../DATASET.md)*

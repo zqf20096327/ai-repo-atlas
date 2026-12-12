@@ -1,6 +1,6 @@
 # JopenChen/dsh-go
 
-⭐ 28 · Go · MIT · 推送 2026-09-12 · [GitHub](https://github.com/JopenChen/dsh-go) · 个人维护 · 中文 README
+⭐ 30 · Go · MIT · 推送 2026-09-12 · [GitHub](https://github.com/JopenChen/dsh-go) · 个人维护 · 中文 README
 
 **纯 Go 进程内 DeepSeek Harness Agent 参考实现，供阅读复刻内核**
 

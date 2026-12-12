@@ -1,6 +1,6 @@
 # chuanqisun/iter
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/chuanqisun/iter) · [官网](https://chuanqisun.github.io/iter/) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chuanqisun/iter) · [官网](https://chuanqisun.github.io/iter/) · 个人维护
 
 **面向提示词快速迭代的 Gen AI 聊天前端**
 

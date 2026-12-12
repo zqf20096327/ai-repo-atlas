@@ -1,6 +1,6 @@
 # voyager67/Neural-Networks-Playground
 
-⭐ 9 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/voyager67/Neural-Networks-Playground) · [官网](https://voyager67.github.io/Neural-Networks-Playground/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/voyager67/Neural-Networks-Playground) · [官网](https://voyager67.github.io/Neural-Networks-Playground/) · 个人维护
 
 **在浏览器中训练小型 MLP 并可视化权重、梯度与决策边界的教学实验台**
 

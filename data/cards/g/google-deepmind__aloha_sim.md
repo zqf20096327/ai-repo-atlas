@@ -1,6 +1,6 @@
 # google-deepmind/aloha_sim
 
-⭐ 326 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/aloha_sim) · 组织维护
+⭐ 327 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/aloha_sim) · 组织维护
 
 **Aloha 机器人的 MuJoCo 桌面任务仿真与评测环境库**
 

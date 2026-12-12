@@ -1,6 +1,6 @@
 # Pick-Your-AI/pick-your-ai-research
 
-⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pick-Your-AI/pick-your-ai-research) · [官网](https://github.com/orgs/Pick-Your-AI/projects/1) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Pick-Your-AI/pick-your-ai-research) · [官网](https://github.com/orgs/Pick-Your-AI/projects/1) · 组织维护
 
 **AI 系统选型规划工具的研究与数据契约仓库（类 PCPartPicker）**
 

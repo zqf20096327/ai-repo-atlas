@@ -1,6 +1,6 @@
 # nodstep/nodstep
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nodstep/nodstep) · [官网](https://nodstep.com) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nodstep/nodstep) · [官网](https://nodstep.com) · 组织维护
 
 **让 AI 执行业务流程步骤、人工按规则审批的开源自托管平台**
 

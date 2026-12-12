@@ -1,6 +1,6 @@
 # enowdev/antares
 
-⭐ 98 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/enowdev/antares) · [官网](https://antares.enowx.ai) · 个人维护
+⭐ 99 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/enowdev/antares) · [官网](https://antares.enowx.ai) · 个人维护
 
 **自托管 AI 渗透测试 agent，单二进制运行，面向授权安全测试**
 

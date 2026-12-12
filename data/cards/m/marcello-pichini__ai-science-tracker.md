@@ -1,6 +1,6 @@
 # marcello-pichini/ai-science-tracker
 
-⭐ 3 · HTML · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/marcello-pichini/ai-science-tracker) · [官网](https://aisciencetracker.org/) · 个人维护
+⭐ 3 · HTML · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/marcello-pichini/ai-science-tracker) · [官网](https://aisciencetracker.org/) · 个人维护
 
 **AI 驱动的科学发现策展目录，关联模型族与原始来源**
 

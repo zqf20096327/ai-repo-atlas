@@ -1,10 +1,10 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 886 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 901 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
-**让手机远程查看会话、审批、传文件的自托管 AI 客户端**
+**DeepSeek Harness 的手机远程插件：看会话、审批、管文件**
 
-DeepSeek Harness 的移动端插件，由 iOS/Android/鸿蒙 App 与电脑侧插件组成，经 relay v2 出站隧道、局域网直连、自建穿透等多条线路连接自托管的 DSH 实例。手机上可看会话、流式读回复、点审批卡、排队插话、执行 Git 操作、传文件、管理插件与模型渠道。移动 API 仅开放手机所需端点，不暴露 shell 与任意文件写入；会话采用设备密钥派生的逐请求加密，配对按完整档授权，撤销靠解绑设备。
+安装在 DeepSeek Harness（DSH）上的插件，配套 iOS/Android/鸿蒙 App，经中转隧道或局域网直连用户自建电脑上的 DSH，实现会话查看与续聊、审批卡点操作、文件上传、Git 操作、插件市场管理、模型渠道切换和定时任务/子代理控制。连接采用出站隧道方式，不要求公网 IP 或路由器端口映射；移动 API 仅开放受限端点，配对按完整档授权且设备可单独吊销。插件经 DSH 插件市场安装，支持自动更新与 Ed25519 OTA 签名校验，另支持无头服务器部署。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@ DeepSeek Harness 的移动端插件，由 iOS/Android/鸿蒙 App 与电脑侧插
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 经 relay v2 出站隧道或局域网直连，不要求公网 IP 与路由器端口映射
-- 手机端可点审批卡、排队插话、执行 Git 暂存/提交/推送
-- 移动 API 仅开放 /api/mobile/v1/*，不暴露 shell 与任意文件写入
-- 桌面完整包 OTA 更新带 Ed25519 签名校验
+- 手机端查看会话、流式回复、点审批、排队插话
+- relay v2 隧道+局域网直连等多线路自动选路，无需公网 IP
+- 移动 API 仅开放受限端点，会话密钥逐请求加密
+- 支持无头部署与 OTA 更新签名校验
 
 ## 适用场景
 
-- 离开电脑后查看 AI 任务进度并回复消息
-- 手机上点掉卡住的权限审批与选择题
-- 在无公网 IP 的家里网络远程连回自己的 DSH 实例
-- 在无屏幕服务器上以无头方式部署后用手机管理
+- 离开电脑后查看 DSH 任务进度并远程审批
+- 在手机上继续与自建的 DeepSeek Harness 会话
+- 远程给电脑传文件、操作 Git、切换模型渠道
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: **这是DeepSeek Harness 的插件。** 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。
 > L55: 移动 API 只开手机需要的口子（`/api/mobile/v1/*`）—— 不暴露 shell、系统设置与任意文件写入。
-> L83: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cb09c6c1d5ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `1c717dbda367` · [字段定义](../../DATASET.md)*

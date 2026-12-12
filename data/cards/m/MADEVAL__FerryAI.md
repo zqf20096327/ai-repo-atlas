@@ -1,6 +1,6 @@
 # MADEVAL/FerryAI
 
-⭐ 60 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MADEVAL/FerryAI) · [官网](https://github.com/MADEVAL/FerryAI) · 个人维护
+⭐ 59 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MADEVAL/FerryAI) · [官网](https://github.com/MADEVAL/FerryAI) · 个人维护
 
 **PHP 8.3+ 进程内原生 AI 推理库：FFI 直驱 ONNX/GGUF/RubixML**
 

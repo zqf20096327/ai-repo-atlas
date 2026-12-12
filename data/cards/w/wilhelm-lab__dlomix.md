@@ -1,6 +1,6 @@
 # wilhelm-lab/dlomix
 
-⭐ 45 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
 
 **蛋白质组学深度学习框架：多后端实现肽段预测模型**
 

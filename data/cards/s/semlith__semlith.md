@@ -1,6 +1,6 @@
 # semlith/semlith
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/semlith/semlith) · [官网](https://semlith.com) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/semlith/semlith) · [官网](https://semlith.com) · 个人维护
 
 **为 AI agent 提供本地代码与文档搜索的 MCP 服务**
 

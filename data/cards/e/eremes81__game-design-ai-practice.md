@@ -1,6 +1,6 @@
 # eremes81/game-design-ai-practice
 
-⭐ 124 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/eremes81/game-design-ai-practice) · [官网](https://bookk.co.kr/bookStore/6a298be0ff49b1a6034c7703) · 个人维护
+⭐ 124 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/eremes81/game-design-ai-practice) · [官网](https://bookk.co.kr/bookStore/6a298be0ff49b1a6034c7703) · 个人维护
 
 **游戏策划用 Claude Code 的 24 部韩文实战书稿（CC 授权公开）**
 

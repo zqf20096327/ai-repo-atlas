@@ -1,6 +1,6 @@
 # OpenMOSS/MOSS-TTS
 
-⭐ 4,449 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/OpenMOSS/MOSS-TTS) · [官网](https://www.moss-ai.com/models/moss-tts) · 组织维护 · 中文 README
+⭐ 4,452 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/OpenMOSS/MOSS-TTS) · [官网](https://www.moss-ai.com/models/moss-tts) · 组织维护 · 中文 README
 
 **开源语音/声音生成模型家族：长语音、对话、音色设计与流式 TTS**
 

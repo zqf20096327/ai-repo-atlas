@@ -1,6 +1,6 @@
 # PerryLink/dsh-data-quality
 
-⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
 **DeepSeek Harness 数据质量插件：CSV 梳理、清洗与可回查核查**
 

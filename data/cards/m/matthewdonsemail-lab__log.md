@@ -1,6 +1,6 @@
 # matthewdonsemail-lab/log
 
-⭐ 108 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/matthewdonsemail-lab/log) · [官网](https://log.listeningkit.com) · 组织维护
+⭐ 108 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/matthewdonsemail-lab/log) · [官网](https://log.listeningkit.com) · 组织维护
 
 **让 AI agent 读取并代管多平台社交私信与回复的 CLI/MCP 服务**
 

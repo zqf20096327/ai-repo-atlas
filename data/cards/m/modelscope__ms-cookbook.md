@@ -1,6 +1,6 @@
 # modelscope/ms-cookbook
 
-⭐ 555 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/ms-cookbook) · [官网](https://modelscope.cn/active/ms-cookbook) · 组织维护 · 中文 README
+⭐ 558 · HTML · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/ms-cookbook) · [官网](https://modelscope.cn/active/ms-cookbook) · 组织维护 · 中文 README
 
 **面向开发者的开源模型应用实战教程书（8篇41章）**
 

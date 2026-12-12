@@ -1,6 +1,6 @@
 # tetherto/qvac
 
-⭐ 909 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tetherto/qvac) · [官网](https://qvac.tether.io) · 组织维护
+⭐ 921 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tetherto/qvac) · [官网](https://qvac.tether.io) · 组织维护
 
 **本地 AI SDK：让开发者在设备端离线运行多种 AI 模型**
 

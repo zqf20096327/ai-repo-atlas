@@ -1,6 +1,6 @@
 # keon/deep-q-learning
 
-⭐ 1,335 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/deep-q-learning) · [官网](https://keon.kim/writing/deep-q-learning/) · 个人维护
+⭐ 1,334 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/deep-q-learning) · [官网](https://keon.kim/writing/deep-q-learning/) · 个人维护
 
 **Keras 实现的极简 DQN/DDQN 深度强化学习示例代码**
 

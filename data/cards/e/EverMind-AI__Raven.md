@@ -1,10 +1,10 @@
 # EverMind-AI/Raven
 
-⭐ 6,474 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护
+⭐ 6,477 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护 · 中文 README
 
-**多智能体编排平台：协调多个 agent 完成复杂任务**
+**多智能体编排与自进化框架：组织内置及第三方 agent 协作完成任务**
 
-Raven 是一个多智能体编排系统，以 Host Agent 身份将内置与第三方 agent 组成 DAG 工作流。内置 Raven-Research、Raven-Code、Raven-Design、Raven-Oncall 四个 agent，分别承担研究、编码、视觉设计与无人值守自动化。架构上把 agent 循环拆为 Memory/Planning/Capability/Action 四个策略模块，实验性的 Curator 工具对 harness 做验证后迭代改进；EverOS 提供跨会话记忆。安装支持脚本、Docker 容器与源码方式，通过 ACP、CLI 或 OpenAI 兼容 API 接入 17 种第三方 agent。
+Raven 定位为多智能体编排系统（Host Agent），生成 DAG 并协调多个专用 agent 执行复杂任务。内置四个 agent（Research/Code/Design/Oncall）覆盖研究、编码、视觉设计与无人值守自动化；运行时将 agent 循环拆分为 Memory/Planning/Capability/Action 四个模块，由 Curator 迭代改写并通过验证后安装。支持通过 ACP、CLI 或 OpenAI 兼容 API 接入 17 个第三方 agent 预设；依赖 EverOS 跨会话保持记忆与上下文。安装脚本与 Docker 路径均需 Git。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Raven 是一个多智能体编排系统，以 Host Agent 身份将内置与第�
 
 ## 能力要点
 
-- 一个界面编排多个专项 agent，自动生成任务 DAG
-- 内置研究、编码、设计、值守自动化四个 agent
-- ACP/CLI/OpenAI 兼容 API 三种方式接入第三方 agent，含 17 个预设
-- 实验性 Curator 对 agent harness 做验证后迭代更新
+- 生成 DAG 并编排多个专用 agent 的多智能体工作流
+- 运行时自进化：Curator 改写四个策略模块，变更经验证后安装
+- 接入 17 个第三方 agent（ACP/CLI/OpenAI 兼容 API）
+- 提供多智能体编排基准与各 agent 的领域基准评测
 
 ## 适用场景
 
-- 让多个专项 agent 协作完成从需求到交付的完整项目
-- 长时间无人值守跑实验与优化任务
-- 接入自己已有的 agent 统一编排与调度
-- 用 Curator 持续改进某个 agent 的工作策略
+- 让多个专用 agent 按共享工作流协作完成复杂项目
+- 自动化实验、优化与持续监控的无人值守流程
+- 在一个界面统一接入和调度多个第三方 agent
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `95042f0d6e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9bd14718670c` · [字段定义](../../DATASET.md)*

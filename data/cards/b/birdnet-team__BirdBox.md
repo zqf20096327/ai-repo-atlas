@@ -1,6 +1,6 @@
 # birdnet-team/BirdBox
 
-⭐ 49 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
 
 **用深度学习模型检测音频中鸟鸣的声学分析系统**
 

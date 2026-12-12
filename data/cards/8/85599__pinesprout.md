@@ -1,6 +1,6 @@
 # 85599/pinesprout
 
-⭐ 10 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/85599/pinesprout) · [官网](https://pinesprout-khushaljain023.streamlit.app/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/85599/pinesprout) · [官网](https://pinesprout-khushaljain023.streamlit.app/) · 个人维护
 
 **面向 TradingView 开发者的 Pine Script v5/v6 CLI 工具集**
 

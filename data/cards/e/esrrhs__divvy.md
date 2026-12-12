@@ -1,6 +1,6 @@
 # esrrhs/divvy
 
-⭐ 62 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
 **操控桌面 AI Agent 应用窗口的统一代理层，单 exe**
 

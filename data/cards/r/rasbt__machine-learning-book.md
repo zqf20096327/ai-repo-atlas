@@ -1,6 +1,6 @@
 # rasbt/machine-learning-book
 
-⭐ 5,509 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rasbt/machine-learning-book) · [官网](https://sebastianraschka.com/books/#machine-learning-with-pytorch-and-scikit-learn) · 个人维护
+⭐ 5,511 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rasbt/machine-learning-book) · [官网](https://sebastianraschka.com/books/#machine-learning-with-pytorch-and-scikit-learn) · 个人维护
 
 **《Machine Learning with PyTorch and Scikit-Learn》一书配套代码仓库**
 

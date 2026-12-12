@@ -1,6 +1,6 @@
 # lumingye/glintcore
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
 
 **自托管安卓桌面小组件系统：让 AI 在桌面放置可交互卡片**
 

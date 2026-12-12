@@ -1,6 +1,6 @@
 # grichard99/omalumo
 
-⭐ 6 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/grichard99/omalumo) · [官网](https://lumo.proton.me) · 个人维护
+⭐ 6 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/grichard99/omalumo) · [官网](https://lumo.proton.me) · 个人维护
 
 **Omarchy 插件：一键安装并以快捷键调出 Proton Lumo 桌面 AI**
 

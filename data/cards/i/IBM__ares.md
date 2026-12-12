@@ -1,6 +1,6 @@
 # IBM/ares
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/IBM/ares) · [官网](https://ibm.github.io/ares/) · 组织维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/IBM/ares) · [官网](https://ibm.github.io/ares/) · 组织维护
 
 **给研究者与安全团队做 LLM 红队测试的编排框架**
 

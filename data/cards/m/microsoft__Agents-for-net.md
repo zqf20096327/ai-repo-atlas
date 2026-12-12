@@ -1,6 +1,6 @@
 # microsoft/Agents-for-net
 
-⭐ 187 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/Agents-for-net) · 组织维护
+⭐ 187 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Agents-for-net) · 组织维护
 
 **.NET 构建 M365/Teams 等平台多渠道 agent 的 SDK**
 

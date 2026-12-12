@@ -1,6 +1,6 @@
 # rafaelpierre/openai-agents-redis
 
-⭐ 17 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/rafaelpierre/openai-agents-redis) · [官网](https://pypi.org/project/openai-agents-redis/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/rafaelpierre/openai-agents-redis) · [官网](https://pypi.org/project/openai-agents-redis/) · 个人维护
 
 **用 Redis 做持久层的 OpenAI Agents SDK 会话管理实现**
 

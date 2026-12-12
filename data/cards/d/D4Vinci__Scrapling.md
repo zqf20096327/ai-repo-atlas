@@ -1,6 +1,6 @@
 # D4Vinci/Scrapling
 
-⭐ 108,968 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
+⭐ 109,098 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
 
 **Python 网页抓取框架，覆盖请求、解析、爬取与 AI 代理接入**
 

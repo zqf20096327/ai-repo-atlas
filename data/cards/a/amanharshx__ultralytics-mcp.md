@@ -1,6 +1,6 @@
 # amanharshx/ultralytics-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/amanharshx/ultralytics-mcp) · [官网](https://www.npmjs.com/package/ultralytics-mcp) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/amanharshx/ultralytics-mcp) · [官网](https://www.npmjs.com/package/ultralytics-mcp) · 个人维护
 
 **给 MCP 客户端接入 Ultralytics 平台的流程与模型操作服务器**
 

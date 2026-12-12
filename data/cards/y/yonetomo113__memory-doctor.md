@@ -1,6 +1,6 @@
 # yonetomo113/memory-doctor
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yonetomo113/memory-doctor) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yonetomo113/memory-doctor) · 个人维护 · 中文 README
 
 **维护文件型 AI agent 记忆的 Python CLI 检查工具**
 

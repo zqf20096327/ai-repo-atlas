@@ -1,6 +1,6 @@
 # Yamz-Labs/kyojin
 
-⭐ 250 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Yamz-Labs/kyojin) · [官网](https://yamzlabs.com) · 组织维护
+⭐ 249 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Yamz-Labs/kyojin) · [官网](https://yamzlabs.com) · 组织维护
 
 **让单台桌面机运行百 GB 级开源大模型的推理引擎**
 

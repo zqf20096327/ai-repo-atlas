@@ -1,6 +1,6 @@
 # kontext-security/kontext
 
-⭐ 234 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kontext-security/kontext) · [官网](https://kontext.security) · 组织维护
+⭐ 234 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kontext-security/kontext) · [官网](https://kontext.security) · 组织维护
 
 **为 AI agent 提供本地策略拦截与授权审计的安全运行时**
 

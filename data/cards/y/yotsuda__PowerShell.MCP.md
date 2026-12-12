@@ -1,6 +1,6 @@
 # yotsuda/PowerShell.MCP
 
-⭐ 123 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
+⭐ 123 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
 
 **让 Claude Code 等 MCP 客户端在可见控制台运行 PowerShell 与 CLI 工具**
 

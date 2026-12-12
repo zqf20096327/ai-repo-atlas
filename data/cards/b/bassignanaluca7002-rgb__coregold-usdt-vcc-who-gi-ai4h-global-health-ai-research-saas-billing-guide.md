@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide
 
-⭐ 36 · 推送 2026-12-08 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 58 · 推送 2026-12-08 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向科研团队的 USDT 虚拟卡平台 CoreGold 开卡充值指南**
 

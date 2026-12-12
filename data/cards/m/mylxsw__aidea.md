@@ -1,6 +1,6 @@
 # mylxsw/aidea
 
-⭐ 6,930 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mylxsw/aidea) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
+⭐ 6,929 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mylxsw/aidea) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
 **Flutter 多模型聊天客户端，正演化为自托管个人 AI Agent**
 

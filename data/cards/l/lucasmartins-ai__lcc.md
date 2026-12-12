@@ -1,6 +1,6 @@
 # lucasmartins-ai/lcc
 
-⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lucasmartins-ai/lcc) · [官网](https://lookadev.com/en/lcc) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucasmartins-ai/lcc) · [官网](https://lookadev.com/en/lcc) · 个人维护
 
 **为编程 agent 精简上下文的本地工具，逐字保留、可回溯**
 

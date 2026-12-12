@@ -1,6 +1,6 @@
 # LlamaToaster/LlamaToaster
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LlamaToaster/LlamaToaster) · [官网](https://llamatoaster.com) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LlamaToaster/LlamaToaster) · [官网](https://llamatoaster.com) · 组织维护
 
 **在自有硬件上实测 GGUF/llama.cpp 性能与可行性的基准平台**
 

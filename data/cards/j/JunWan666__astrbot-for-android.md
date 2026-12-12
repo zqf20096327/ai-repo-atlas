@@ -1,6 +1,6 @@
 # JunWan666/astrbot-for-android
 
-⭐ 464 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JunWan666/astrbot-for-android) · 个人维护 · 中文 README
+⭐ 467 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JunWan666/astrbot-for-android) · 个人维护 · 中文 README
 
 **在 Android 手机上本地部署和管理 AstrBot 的管理器**
 

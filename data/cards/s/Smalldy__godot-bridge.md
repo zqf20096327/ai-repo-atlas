@@ -1,6 +1,6 @@
 # Smalldy/godot-bridge
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
 
 **让 AI agent 通过 TCP 驱动 Godot 游戏开发的 DSH 插件**
 

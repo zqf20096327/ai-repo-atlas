@@ -1,6 +1,6 @@
 # zendev-sh/goai
 
-⭐ 251 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zendev-sh/goai) · [官网](https://goai.sh/) · 组织维护
+⭐ 252 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zendev-sh/goai) · [官网](https://goai.sh/) · 组织维护
 
 **给 Go 开发者的统一 LLM SDK，一个 API 接 25+ 提供商**
 

@@ -1,10 +1,10 @@
 # speedyapply/2027-AI-College-Jobs
 
-⭐ 6,707 · 推送 2026-12-11 · [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) · [官网](https://speedyapply.com/discord) · 组织维护
+⭐ 6,712 · 推送 2026-12-12 · [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) · [官网](https://speedyapply.com/discord) · 组织维护
 
-**面向大学生的 AI/ML 实习与校招岗位日更清单**
+**面向学生的 AI/ML 实习与应届岗位每日更新清单**
 
-收录面向在校学生的 AI/ML 与数据科学岗位信息，按美国和国际两类组织，再分实习与新毕业生分组，并按 FAANG+、Quant、Other 标注；岗位每日更新，优先保留发布 120 天以内的职位，每条含公司、职位、地点、时薪、申请链接与发布天数。同一维护者还提供 SWE 岗位清单、网站、Discord 服务器与 Chrome 扩展。
+汇总面向在校学生的 AI/ML 与数据科学实习及应届全职岗位的清单仓库：按美国与国际、实习与新毕业生分节组织，收录岗位数量、公司、职位、地点、薪资与发布天数，每日更新并保留 120 天内发布的岗位。README 附带关联的求职市场网站、Discord 社区与 SpeedyApply Chrome 扩展链接，另指向同团队的软件工程岗位清单。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 美国实习岗位 937 个、新毕业生岗位 601 个（README 标注数）
-- 国际实习 736 个、新毕业生 769 个（README 标注数）
 - 每日更新，优先保留 120 天内发布的岗位
-- 每条岗位含公司、职位、地点、薪资与发布天数
+- 分美国/国际与实习/新毕业四类统计（合计 3000+ 岗位条目）
+- 表格字段含公司、职位、地点、薪资与发布天数
+- 配套求职网站、Discord 社区与 Chrome 扩展
 
 ## 适用场景
 
-- 查找 AI/ML 方向的实习岗位
-- 查找面向应届生的全职岗位
-- 跟踪 FAANG 等公司最新校招职位发布时间
+- 查找 AI/ML 方向的实习岗位投递链接
+- 应届毕业生筛选新毕业全职岗位
+- 按薪资与发布时间比较各公司岗位
 
 ## 场景标签
 
- · 领域:职业/招聘信息聚合
+ · 领域:求职/就业信息聚合
 
 ## 证据(README 行号)
 
-> L1: # 2027 Artificial Intelligence Internship & New Grad Positions
 > L3: This repository is a comprehensive list of AI/ML & Data Science jobs for college students in search of **internships
 > L26: ## 2027 USA AI Internships :books::eagle:
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f44f5601f4f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `37225a84587e` · [字段定义](../../DATASET.md)*

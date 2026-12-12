@@ -1,6 +1,6 @@
 # PacifAIst/survany
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/PacifAIst/survany) · [官网](https://survany.com) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/PacifAIst/survany) · [官网](https://survany.com) · 组织维护
 
 **浏览器扩展：监控任意标签页或摄像头，人工批准后经 Telegram/邮件告警**
 

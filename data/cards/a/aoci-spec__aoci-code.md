@@ -1,10 +1,10 @@
 # aoci-spec/aoci-code
 
-⭐ 3,301 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
+⭐ 3,315 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
 
-**为编码 agent 提供持久化代码库索引的本地 MCP 服务器与 CLI**
+**为编码 Agent 提供 Git 版本化的代码库与数据库索引（MCP 服务）**
 
-用 Go 编写的本地 MCP 服务器与 CLI，让 Codex、Claude Code、Cursor、OpenCode 等编码 agent 在任务开始前读取一份 Git 版本化的代码库索引：模型为每个文件和数据库表各写一条 FRAS 条目（职责、关联读取、调用方依赖、不可违背约束），索引存于仓库内随 Git 版本化，MCP 服务器检测代码变更并提示 agent 增量更新。支持 MySQL/PostgreSQL/openGauss/SQLite 的表级数据库索引。本地只读运行，不联网、不存凭证。需源码编译或验证签名安装包。
+以 Go 编写的本地 MCP 服务器与 CLI，让编码代理在仓库内维护一份持久化、Git 版本化的纯文本索引：每个文件和数据库表一条条目，记录职责、关联、公共契约与兼容约束。代理在任务前先读索引以获得全系统上下文，MCP 服务器检测代码变更并提示需更新的条目。支持 PostgreSQL、MySQL、openGauss 6.0.5 与 SQLite 的表级索引；仅本地运行、不联网、凭据经环境变量引用而不存储。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个文件一条 FRAS 索引条目，数百条覆盖整个系统供 agent 一次读取
-- 索引存于仓库并由 Git 版本化，跨 agent、会话、维护者复用
-- 支持 MySQL/PostgreSQL/openGauss/SQLite 的表级数据库索引
-- 本地运行：只读代码与表结构、不联网上传、凭证仅引用环境变量名
+- 每文件一条的 FRAS 条目格式：职责、需联读文件、调用方依赖、不可从代码推断的约束
+- 索引随仓库走、由 Git 版本化，可在人员/代理/会话切换时复用
+- MCP 服务器检测变更并驱动增量维护，无需人工重写索引
+- 支持 MySQL、PostgreSQL、openGauss 6.0.5 与 SQLite 的表级数据库索引
 
 ## 适用场景
 
-- 让编码 agent 接手数十万行的既有系统而无需逐次重读代码库
-- 项目换人、换 agent 或新开会话时通过一次读取索引继续开发
-- 为带数据库的系统同时提供代码与表结构上下文
+- 让代理在 50 万行级既有代码库上接手开发前先建立索引
+- 多会话或多代理协作时避免反复重读仓库
+- 为代理同时提供代码与数据库表结构的联合上下文
+- 非专业开发者在代理辅助下持续迭代自己的系统
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L89: **AOCI (AI-Oriented Cognition Infrastructure)** is the method and protocol: a layer between coding agents and softw
 > L20: **Build large systems without losing the plot.** In Codex, Claude Code, Cursor, OpenCode, and similar agents, your 
-> L5: **A persistent, Git-versioned map of your entire codebase — written by your coding agent, governed by a local MCP se
+> L101: **AOCI (AI-Oriented Cognition Infrastructure)** is the method and protocol: a layer between coding agents and soft
+> L103: AOCI-CODE distills what actually matters for understanding and changing a system into a dense, plain-text index th
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e18f38c36cc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `33791e894d37` · [字段定义](../../DATASET.md)*

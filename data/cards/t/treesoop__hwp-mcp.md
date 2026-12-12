@@ -1,6 +1,6 @@
 # treesoop/hwp-mcp
 
-⭐ 117 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/treesoop/hwp-mcp) · [官网](https://github.com/treesoop/hwp-mcp) · 组织维护
+⭐ 118 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/treesoop/hwp-mcp) · [官网](https://github.com/treesoop/hwp-mcp) · 组织维护
 
 **让 Claude/Cursor/ChatGPT 等AI 读取和编写韩文 HWP/HWPX 文档的 MCP 服务器**
 

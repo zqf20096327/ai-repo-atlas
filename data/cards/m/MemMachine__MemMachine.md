@@ -1,6 +1,6 @@
 # MemMachine/MemMachine
 
-⭐ 3,103 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/MemMachine/MemMachine) · [官网](https://memmachine.ai) · 组织维护
+⭐ 3,103 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MemMachine/MemMachine) · [官网](https://memmachine.ai) · 组织维护
 
 **为 AI Agent 提供跨会话长期记忆存储与检索的层**
 

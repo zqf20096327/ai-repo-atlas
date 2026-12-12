@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/MixGRPO
 
-⭐ 1,190 · Python · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/Tencent-Hunyuan/MixGRPO) · [官网](https://tulvgengenr.github.io/MixGRPO-Project-Page/) · 组织维护 · 中文 README
+⭐ 1,191 · Python · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/Tencent-Hunyuan/MixGRPO) · [官网](https://tulvgengenr.github.io/MixGRPO-Project-Page/) · 组织维护 · 中文 README
 
 **面向流式扩散模型的混合 ODE-SDE GRPO 强化学习后训练算法**
 

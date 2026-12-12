@@ -1,6 +1,6 @@
 # TorchTrade/torchtrade
 
-⭐ 429 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TorchTrade/torchtrade) · [官网](https://torchtrade.github.io/torchtrade.io/) · 组织维护
+⭐ 430 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TorchTrade/torchtrade) · [官网](https://torchtrade.github.io/torchtrade.io/) · 组织维护
 
 **面向算法交易的模块化强化学习框架，基于 TorchRL 构建**
 

@@ -1,6 +1,6 @@
 # LucasColas/Poker-AI
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/LucasColas/Poker-AI) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/LucasColas/Poker-AI) · 个人维护
 
 **多种策略打德州扑克的 AI agent 集合及玩家类型聚类**
 

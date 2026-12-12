@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-retrieval-augmented-gen-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 170 · Jupyter Notebook · 推送 2026-02-17 · [GitHub](https://github.com/sinanuozdemir/oreilly-retrieval-augmented-gen-ai) · [官网](https://learning.oreilly.com/live-events/retrieval-augmented-generation-rag-and-agents-using-llms/0642572007797) · 个人维护
 
 **RAG 与 Agent 的教学代码仓库（O'Reilly 视频配套）**
 

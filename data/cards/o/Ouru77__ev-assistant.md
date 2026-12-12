@@ -1,6 +1,6 @@
 # Ouru77/ev-assistant
 
-⭐ 70 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Ouru77/ev-assistant) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Ouru77/ev-assistant) · 个人维护
 
 **本地离线语音助手：Whisper+Ollama 驱动，可控制 PC 并记忆**
 

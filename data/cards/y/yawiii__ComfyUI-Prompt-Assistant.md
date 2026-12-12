@@ -1,6 +1,6 @@
 # yawiii/ComfyUI-Prompt-Assistant
 
-⭐ 2,595 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/yawiii/ComfyUI-Prompt-Assistant) · [官网](https://space.bilibili.com/520680644) · 个人维护 · 中文 README
+⭐ 2,597 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/yawiii/ComfyUI-Prompt-Assistant) · [官网](https://space.bilibili.com/520680644) · 个人维护 · 中文 README
 
 **ComfyUI 提示词插件：接入多家 LLM 实现翻译、扩写与图像反推**
 

@@ -1,6 +1,6 @@
 # Miri-Labs/MoMo-Agent
 
-⭐ 42 · Swift · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
+⭐ 42 · Swift · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
 
 **自托管于 Mac 的 24/7 个人代理，覆盖 Apple Watch/iPhone**
 

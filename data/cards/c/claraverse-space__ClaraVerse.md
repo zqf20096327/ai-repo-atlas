@@ -1,6 +1,6 @@
 # claraverse-space/ClaraVerse
 
-⭐ 3,901 · TypeScript · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/claraverse-space/ClaraVerse) · [官网](https://claraverse.space) · 组织维护
+⭐ 3,903 · TypeScript · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/claraverse-space/ClaraVerse) · [官网](https://claraverse.space) · 组织维护
 
 **自托管的私有 AI 工作台：聊天、多 Agent 团队与工作流**
 

@@ -1,10 +1,10 @@
 # pulseaiclub/phi
 
-⭐ 1,016 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://usephiagent.com) · 组织维护
+⭐ 1,017 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://usephiagent.com) · 组织维护
 
-**终端里的 AI 编程 agent：TUI 对话驱动读写编辑代码**
+**终端中的轻量 AI 编码 agent，TUI 界面直连主流 LLM**
 
-用 Go 编写的终端 AI 编程 agent，提供 TUI 交互界面与 headless 的 `phi run -p` 单轮执行。模型通过 read/write/edit/bash/grep/find/ls 等工具完成代码任务，支持 sub-agents、SKILL.md 技能、渐进式 MCP 服务器管理与 PXB 扩展。内置 `/diff` 全屏 git 审查（可留行注记交给 agent）、`/code` 源码与 Mermaid 查看器、分支切换、会话持久化与 `/compact` 上下文压缩。安装脚本覆盖 macOS/Linux/Windows，亦可 Go 源码构建；首启需配置模型与 API key。
+用 Go 编写的终端编码 agent，以 TUI 形式提供：模型通过 read/write/edit/bash/grep/find/ls 等工具读写代码与执行命令；支持 sub-agents、渐进式 MCP 服务器管理、SKILL.md 技能文件、扩展插件、会话持久化与分叉、内建 git diff 全屏审查与源码查看器。通过安装脚本分发约 15 MB 的单二进制（无 Node/Python 运行时），配置走 ~/.phi/config.yaml 或环境变量，路由字段指定 OpenAI/Anthropic/Gemini 三种 API 协议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- TUI 四核心工具 read/write/edit/bash 加 grep/find/ls，模型自主完成代码任务
-- sub-agents、SKILL.md 技能、MCP 服务器管理与扩展机制
-- 内置 /diff git 审查、/code 源码/Mermaid 查看器与分支切换
-- 会话按工作目录持久化为 JSONL，支持 fork 与上下文压缩
+- TUI 内提供模型可调用的 read/write/edit/bash 等工具集
+- sub-agents 任务、MCP 服务器管理与扩展插件机制
+- 内建 /diff 全屏 git 审查，可逐行留注并交给 agent 处理
+- 单二进制约 15 MB，仅依赖系统库（无 Node/Electron/Python）
 
 ## 适用场景
 
-- 在终端里用自然语言让 agent 修改和审查代码
-- 配置 MCP 服务器扩展 agent 的工具能力
-- 用 headless 模式跑单轮自动化代码任务
-- 多语言开发者的本地会话管理与 git diff 审查
+- 在终端里用自然语言驱动的 agent 修改和审查代码
+- 为不同任务角色配置不同模型并分叉管理会话
+- 通过 MCP 接入外部工具扩展 agent 能力
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L3:  Lean, high-performance AI coding agent for your terminal.
 > L83: The TUI gives the model four core tools — `read`, `write`, `edit`, and
+> L168: Provider routing uses the explicit `api` field (`OpenAI` / `Anthropic` /
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `bdbfcd93b849` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f0ec2b7de04a` · [字段定义](../../DATASET.md)*

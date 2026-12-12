@@ -1,6 +1,6 @@
 # JoyWoonGamer/gameanima-mcp
 
-⭐ 4 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/JoyWoonGamer/gameanima-mcp) · [官网](https://gameanima.com/public/docs.html) · 组织维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/JoyWoonGamer/gameanima-mcp) · [官网](https://gameanima.com/public/docs.html) · 组织维护 · 中文 README
 
 **给游戏设计师与 AI agent 提供带出处的游戏设计决策知识 MCP 接入材料**
 

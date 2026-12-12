@@ -1,6 +1,6 @@
 # AutoEmbed/AutoEmbed
 
-⭐ 49 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AutoEmbed/AutoEmbed) · [官网](https://autoembed.github.io) · 组织维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AutoEmbed/AutoEmbed) · [官网](https://autoembed.github.io) · 组织维护 · 中文 README
 
 **面向通用嵌入式 IoT 系统的 LLM 自动化开发平台：自然语言到硬件验证代码**
 

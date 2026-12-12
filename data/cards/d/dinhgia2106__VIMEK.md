@@ -1,6 +1,6 @@
 # dinhgia2106/VIMEK
 
-⭐ 19 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://vimek.vn) · 个人维护
+⭐ 19 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://vimek.vn) · 个人维护
 
 **Windows/macOS 越南语输入法，带离线 AI 声调建议**
 

@@ -1,6 +1,6 @@
 # Dankpaws/DankAttn
 
-⭐ 29 · Objective-C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
+⭐ 29 · Objective-C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
 
 **Apple Silicon 上的 Metal 4 本地推理引擎，提供 OpenAI 兼容接口**
 

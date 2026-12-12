@@ -1,6 +1,6 @@
 # velloo-design/velloo
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 个人维护
 
 **给 AI 编码 agent 用的本地优先设计画布，可回写代码**
 

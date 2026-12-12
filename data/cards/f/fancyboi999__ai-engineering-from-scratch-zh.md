@@ -1,6 +1,6 @@
 # fancyboi999/ai-engineering-from-scratch-zh
 
-⭐ 1,405 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) · [官网](https://aieng-zh.cn) · 个人维护 · 中文 README
+⭐ 1,406 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) · [官网](https://aieng-zh.cn) · 个人维护 · 中文 README
 
 **AI 工程课程的中文全量翻译：20 阶段 542 课从零学习路径**
 

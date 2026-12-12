@@ -1,6 +1,6 @@
 # Stravia-AI/StraviaPlatform
 
-⭐ 115 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Stravia-AI/StraviaPlatform) · [官网](https://www.stravia.cn/) · 组织维护 · 中文 README
+⭐ 115 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Stravia-AI/StraviaPlatform) · [官网](https://www.stravia.cn/) · 组织维护 · 中文 README
 
 **给 AI 编码客户端统一接入点与路由/凭据保护的本地自托管网关**
 

@@ -1,6 +1,6 @@
 # rushter/MLAlgorithms
 
-⭐ 11,189 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/rushter/MLAlgorithms) · 个人维护
+⭐ 11,187 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/rushter/MLAlgorithms) · 个人维护
 
 **面向学习者的机器学习算法最小化实现合集**
 

@@ -1,6 +1,6 @@
 # zcbacxc/movie-narrator
 
-⭐ 1,162 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zcbacxc/movie-narrator) · 个人维护 · 中文 README
+⭐ 1,164 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zcbacxc/movie-narrator) · 个人维护 · 中文 README
 
 **一条命令生成带旁白字幕的电影解说视频**
 

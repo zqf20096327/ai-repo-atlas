@@ -1,6 +1,6 @@
 # wiresage/routeros-skills
 
-⭐ 13 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wiresage/routeros-skills) · [官网](https://mikrotik-mcp.com) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wiresage/routeros-skills) · [官网](https://mikrotik-mcp.com) · 组织维护
 
 **教 AI 编码代理使用 MikroTik RouterOS 的技能库**
 

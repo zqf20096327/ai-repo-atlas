@@ -1,6 +1,6 @@
 # dkozlov/awesome-knowledge-distillation
 
-⭐ 3,924 · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dkozlov/awesome-knowledge-distillation) · 个人维护
+⭐ 3,923 · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/dkozlov/awesome-knowledge-distillation) · 个人维护
 
 **知识蒸馏与模型压缩领域的论文清单**
 

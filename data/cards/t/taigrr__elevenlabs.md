@@ -1,6 +1,6 @@
 # taigrr/elevenlabs
 
-⭐ 69 · Go · 0BSD · 推送 2026-11-28 · [GitHub](https://github.com/taigrr/elevenlabs) · [官网](https://pkg.go.dev/github.com/taigrr/elevenlabs) · 个人维护
+⭐ 69 · Go · 0BSD · 推送 2026-12-11 · [GitHub](https://github.com/taigrr/elevenlabs) · [官网](https://pkg.go.dev/github.com/taigrr/elevenlabs) · 个人维护
 
 **ElevenLabs API 的非官方 Go 客户端，提供语音合成等接口**
 

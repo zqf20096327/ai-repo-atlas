@@ -1,6 +1,6 @@
 # pm-bhatt/everything-gemini-cli
 
-⭐ 38 · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/pm-bhatt/everything-gemini-cli) · 个人维护
+⭐ 39 · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/pm-bhatt/everything-gemini-cli) · 个人维护
 
 **面向 Gemini CLI 的开发命令/技能/规范扩展包**
 

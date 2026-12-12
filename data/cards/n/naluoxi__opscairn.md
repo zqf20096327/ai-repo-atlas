@@ -1,6 +1,6 @@
 # naluoxi/opscairn
 
-⭐ 5 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/naluoxi/opscairn) · [官网](https://opscairn.dev) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/naluoxi/opscairn) · [官网](https://opscairn.dev) · 个人维护 · 中文 README
 
 **自托管运维控制台：服务器、数据库管理与 AI 协助排障**
 

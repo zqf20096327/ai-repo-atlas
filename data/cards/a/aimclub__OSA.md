@@ -1,6 +1,6 @@
 # aimclub/OSA
 
-⭐ 153 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/aimclub/OSA) · [官网](https://aimclub.github.io/OSA/) · 组织维护 · 中文 README
+⭐ 152 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/aimclub/OSA) · [官网](https://aimclub.github.io/OSA/) · 组织维护 · 中文 README
 
 **用 LLM agent 提升科研开源项目质量的工具**
 

@@ -1,6 +1,6 @@
 # ozankenangungor/ClearScroll
 
-⭐ 146 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
+⭐ 145 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
 
 **浏览器扩展：在本地按语义过滤网页文本，隐私优先**
 

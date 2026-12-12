@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ 2,645 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ 2,646 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
 **为 Python 开发者提供的 Supabase 官方客户端库**
 

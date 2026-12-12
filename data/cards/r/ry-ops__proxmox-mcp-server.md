@@ -1,6 +1,6 @@
 # ry-ops/proxmox-mcp-server
 
-⭐ 145 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ry-ops/proxmox-mcp-server) · [官网](https://ry-ops.github.io/proxmox-mcp-server/) · 个人维护
+⭐ 149 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ry-ops/proxmox-mcp-server) · [官网](https://ry-ops.github.io/proxmox-mcp-server/) · 个人维护
 
 **让 Claude 等 AI 助手通过 MCP 管理 Proxmox VE 集群的服务器**
 

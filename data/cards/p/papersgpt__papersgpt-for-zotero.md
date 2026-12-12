@@ -1,6 +1,6 @@
 # papersgpt/papersgpt-for-zotero
 
-⭐ 2,731 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
+⭐ 2,732 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
 
 **面向 Zotero 用户的 AI 科研代理插件：深度研究、全库检索与多 PDF 问答**
 

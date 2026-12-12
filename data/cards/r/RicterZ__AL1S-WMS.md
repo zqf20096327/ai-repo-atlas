@@ -1,6 +1,6 @@
 # RicterZ/AL1S-WMS
 
-⭐ 41 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/RicterZ/AL1S-WMS) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RicterZ/AL1S-WMS) · 个人维护 · 中文 README
 
 **给家庭管理库存/采购/开支的自托管系统，支持 AI agent 经 MCP 协助**
 

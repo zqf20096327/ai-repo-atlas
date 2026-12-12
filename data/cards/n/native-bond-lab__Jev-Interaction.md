@@ -1,6 +1,6 @@
 # native-bond-lab/Jev-Interaction
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/native-bond-lab/Jev-Interaction) · [官网](https://pupunpu-jev-interaction.hf.space/) · 组织维护 · 中文 README
+⭐ 235 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/native-bond-lab/Jev-Interaction) · [官网](https://pupunpu-jev-interaction.hf.space/) · 组织维护 · 中文 README
 
 **全双工语音交互引擎：用自然语言决策控制话轮转换**
 

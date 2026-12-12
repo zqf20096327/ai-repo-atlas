@@ -1,6 +1,6 @@
 # google-deepmind/cryptids
 
-⭐ 81 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
+⭐ 81 · Lean · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
 **图灵机停机问题与数学猜想的 Lean 4 形式化证明库**
 

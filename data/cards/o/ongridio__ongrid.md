@@ -1,6 +1,6 @@
 # ongridio/ongrid
 
-⭐ 1,315 · Go · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
+⭐ 1,320 · Go · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
 
 **运维 AI Agent：理解基础设施、定位根因并修复，接入 IM**
 

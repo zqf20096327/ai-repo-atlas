@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured
 
-⭐ 15,845 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Unstructured-IO/unstructured) · [官网](https://www.unstructured.io/) · 组织维护
+⭐ 15,849 · HTML · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Unstructured-IO/unstructured) · [官网](https://www.unstructured.io/) · 组织维护
 
 **面向 LLM 的文档 ETL 库：把 PDF/HTML/Word 等转为结构化数据**
 

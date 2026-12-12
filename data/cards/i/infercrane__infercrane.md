@@ -1,6 +1,6 @@
 # infercrane/infercrane
 
-⭐ 339 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
+⭐ 337 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
 
 **开源 LLM 推理优化平台：在自己 GPU 上省算力并验证效果**
 

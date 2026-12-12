@@ -1,6 +1,6 @@
 # haseeb-heaven/open-agent
 
-⭐ 279 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/haseeb-heaven/open-agent) · [官网](https://www.npmjs.com/package/@haseeb_heaven/open-agent) · 个人维护
+⭐ 280 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/haseeb-heaven/open-agent) · [官网](https://www.npmjs.com/package/@haseeb_heaven/open-agent) · 个人维护
 
 **终端里的开源 AI agent：自然语言下任务，多模型本地/云端执行**
 

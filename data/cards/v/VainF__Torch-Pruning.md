@@ -1,6 +1,6 @@
 # VainF/Torch-Pruning
 
-⭐ 3,380 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/VainF/Torch-Pruning) · [官网](https://arxiv.org/abs/2301.12900) · 组织维护 · 中文 README
+⭐ 3,381 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/VainF/Torch-Pruning) · [官网](https://arxiv.org/abs/2301.12900) · 组织维护 · 中文 README
 
 **通用结构化剪枝框架：自动识别层依赖并移除耦合参数**
 

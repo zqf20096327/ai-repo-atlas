@@ -1,10 +1,10 @@
 # xenodium/agent-shell
 
-⭐ 2,144 · Emacs Lisp · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
+⭐ 2,146 · Emacs Lisp · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
 
-**把 AI 编码 agent 接入 Emacs 的 shell 客户端，基于 ACP 协议**
+**在 Emacs 中运行 AI 编码 agent 的客户端，基于 ACP 协议**
 
-一个 Emacs 包（MELPA 发布），通过 Agent Client Protocol（ACP）在 Emacs 原生 buffer 中运行外部 AI 编码 agent，复用用户既有的 Emacs 快捷键与工作流，不依赖终端模拟。当前声明可配合 26 个支持 ACP 的 agent 使用，依赖 acp.el 进行协议通信；使用 Claude Agent、Codex 等 agent 需另行通过 npm 全局安装对应的 ACP 适配器并加入 PATH，Gemini CLI 需支持 --experimental-acp 标志的版本。作者通过 GitHub Sponsors 寻求资助维护。
+agent-shell 是一个 Emacs 包（MELPA 上分发），把支持 ACP（Agent Client Protocol）的 AI agent 接入 Emacs：用户在熟悉的 Emacs buffer 与按键绑定中与 Claude Agent、Codex、Gemini CLI 等 26 个 agent 交互，不依赖终端模拟。底层依赖作者自己的 acp.el 与 agent 通信。各 agent 需单独安装并放入 PATH（如 claude-agent-acp、codex-acp 通过 npm 全局安装），并自行配置订阅/API 账号；README 主要内容为兼容 agent 清单、周边扩展包与博客/视频资源。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 ACP（Agent Client Protocol）与外部 agent 通信，依赖 acp.el
-- 声明可配合 26 个 agent 使用（Claude Agent、Codex、Gemini CLI、Goose 等）
-- 在 Emacs 原生 buffer 中运行，复用既有快捷键，无终端模拟
-- MELPA 包发布，作者博客持续记录版本更新
+- 通过 ACP 协议接入 26 个 agent，及任何讲 ACP 的其他 agent
+- 在 Emacs 原生 buffer 与按键绑定中运行，无终端模拟
+- 提供 30 余个社区扩展包（通知、会话管理、多 agent 协作等）
+- 依赖 acp.el 处理与 agent 的 ACP 通信
 
 ## 适用场景
 
-- 在 Emacs 内直接与 Claude Agent / Codex 等 AI 编码 agent 对话协作
-- 在熟悉的 Emacs buffer 与快捷键中管理多个 agent 会话
-- 配合社区扩展（org 转写、会话队列、代码评审界面等）搭建 agent 工作流
+- 在 Emacs 里直接与 Claude Agent 或 Codex 等编码 agent 对话协作
+- 用统一的界面管理多个不同的 AI agent 会话
+- 通过 Org Babel 或 org-roam 集成把 agent 会话纳入 Emacs 工作流
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4e75cac4baa0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `99ec2eb1e701` · [字段定义](../../DATASET.md)*

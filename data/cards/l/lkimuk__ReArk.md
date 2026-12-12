@@ -1,6 +1,6 @@
 # lkimuk/ReArk
 
-⭐ 1,051 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lkimuk/ReArk) · 个人维护 · 中文 README
+⭐ 1,050 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/lkimuk/ReArk) · 个人维护 · 中文 README
 
 **面向鸿蒙/安卓/iOS 应用的桌面逆向与 AI 辅助分析工具**
 

@@ -1,6 +1,6 @@
 # yukkcat/klong-studio
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
 
 **面向创作者的一体化 AI 生图/生视频/多智能体工作台**
 

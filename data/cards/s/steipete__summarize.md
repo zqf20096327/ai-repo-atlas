@@ -1,6 +1,6 @@
 # steipete/summarize
 
-⭐ 6,903 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
+⭐ 6,906 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
 **开发者用的内容摘要 CLI：输入 URL/视频/播客即得要点**
 

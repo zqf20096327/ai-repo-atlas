@@ -1,6 +1,6 @@
 # besoeasy/yantr
 
-⭐ 221 · Vue · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/besoeasy/yantr) · [官网](https://yantr.org) · 个人维护
+⭐ 222 · Vue · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/besoeasy/yantr) · [官网](https://yantr.org) · 个人维护
 
 **给 homelab 用户的 Linux 自托管应用目录与一键部署工具**
 

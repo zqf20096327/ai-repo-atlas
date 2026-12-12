@@ -1,6 +1,6 @@
 # ginkida/gokin
 
-⭐ 111 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ginkida/gokin) · [官网](https://gokin.ginkida.dev) · 个人维护
+⭐ 112 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ginkida/gokin) · [官网](https://gokin.ginkida.dev) · 个人维护
 
 **开源终端 AI 编码助手，支持 GLM/DeepSeek/Ollama 三家模型**
 

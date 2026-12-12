@@ -1,6 +1,6 @@
 # chowderai/chowder
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
 
 **面向多模态数据分析的 AI 原生 SQL 引擎**
 

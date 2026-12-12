@@ -1,6 +1,6 @@
 # devops-thiago/ThrillhouseBot
 
-⭐ 40 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
+⭐ 40 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
 **自托管 GitHub App：用 AI 审查 PR 差异并在线贴建议**
 

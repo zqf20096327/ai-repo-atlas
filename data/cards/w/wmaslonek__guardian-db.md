@@ -1,6 +1,6 @@
 # wmaslonek/guardian-db
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 214 · Rust · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/wmaslonek/guardian-db) · [官网](https://www.willsearch.com.br) · 个人维护
 
 **基于 Rust 与 Iroh 的本地优先 P2P 去中心化数据库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

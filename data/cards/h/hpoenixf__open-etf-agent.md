@@ -1,6 +1,6 @@
 # hpoenixf/open-etf-agent
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hpoenixf/open-etf-agent) · [官网](https://hpoenixf.com/eff-agent-article/open-etf-agent) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hpoenixf/open-etf-agent) · [官网](https://hpoenixf.com/eff-agent-article/open-etf-agent) · 个人维护 · 中文 README
 
 **逐模块构建 ETF 投研 Agent 的自托管研究工作台与教程**
 

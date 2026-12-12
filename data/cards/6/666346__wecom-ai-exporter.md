@@ -1,6 +1,6 @@
 # 666346/wecom-ai-exporter
 
-⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/666346/wecom-ai-exporter) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/666346/wecom-ai-exporter) · 个人维护 · 中文 README
 
 **把企业微信本地聊天记录导出为 ZIP 喂给 AI 的工具**
 

@@ -1,6 +1,6 @@
 # 01NGVI-QINGYI/ARIA-X
 
-⭐ 128 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · 个人维护 · 中文 README
+⭐ 129 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · 个人维护 · 中文 README
 
 **面向安全研究的本地自主推理 Agent：产出可核验发现与报告**
 

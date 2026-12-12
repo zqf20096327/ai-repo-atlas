@@ -1,6 +1,6 @@
 # stxnext/docspeaker
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stxnext/docspeaker) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stxnext/docspeaker) · 组织维护
 
 **模块化 RAG 平台：解析/分块/检索/生成策略可热插拔，本地与云端 LLM 皆可接入**
 

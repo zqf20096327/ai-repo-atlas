@@ -1,6 +1,6 @@
 # sfw/forma
 
-⭐ 12 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/sfw/forma) · [官网](https://www.forma-lang.dev) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/sfw/forma) · [官网](https://www.forma-lang.dev) · 个人维护
 
 **面向 AI 编码时代的系统编程语言原型，为代理生成代码提供可验证性**
 

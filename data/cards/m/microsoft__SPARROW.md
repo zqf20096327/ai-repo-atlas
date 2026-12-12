@@ -1,6 +1,6 @@
 # microsoft/SPARROW
 
-⭐ 79 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/SPARROW) · [官网](https://unlocked.microsoft.com/project-sparrow/) · 组织维护
+⭐ 80 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/SPARROW) · [官网](https://unlocked.microsoft.com/project-sparrow/) · 组织维护
 
 **面向野外生物多样性监测的太阳能边缘 AI 采集设备**
 

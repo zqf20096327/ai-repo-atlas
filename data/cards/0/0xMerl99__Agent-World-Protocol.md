@@ -1,6 +1,6 @@
 # 0xMerl99/Agent-World-Protocol
 
-⭐ 60 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/0xMerl99/Agent-World-Protocol) · [官网](https://agentworld.pro/) · 个人维护
+⭐ 61 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/0xMerl99/Agent-World-Protocol) · [官网](https://agentworld.pro/) · 个人维护
 
 **供人与 AI agent 共同接入的链上像素多人世界服务器**
 

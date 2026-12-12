@@ -1,6 +1,6 @@
 # NVIDIA/aistore
 
-⭐ 1,983 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
+⭐ 1,983 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
 
 **面向 AI 应用的可扩展分布式对象存储系统**
 

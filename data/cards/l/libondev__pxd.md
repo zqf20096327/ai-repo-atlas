@@ -1,6 +1,6 @@
 # libondev/pxd
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/libondev/pxd) · [官网](https://pxd.libondev.cn/) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/libondev/pxd) · [官网](https://pxd.libondev.cn/) · 个人维护 · 中文 README
 
 **Vue 3.3+ 组件库：提供 agent bridge 让 AI 驱动 UI**
 

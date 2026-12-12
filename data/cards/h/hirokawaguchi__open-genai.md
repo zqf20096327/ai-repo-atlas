@@ -1,6 +1,6 @@
 # hirokawaguchi/open-genai
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
+⭐ 142 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
 
 **让日本数字厅源内(GENAI)完全本地化运行的非官方项目**
 

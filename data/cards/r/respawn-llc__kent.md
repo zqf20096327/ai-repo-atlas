@@ -1,6 +1,6 @@
 # respawn-llc/kent
 
-⭐ 104 · Go · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/respawn-llc/kent) · [官网](https://kent.sh) · 组织维护
+⭐ 105 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/respawn-llc/kent) · [官网](https://kent.sh) · 组织维护
 
 **面向专业软件工程的 agentic 编码平台：用工作流图自动完成开发全程**
 

@@ -1,6 +1,6 @@
 # acryldev/acryl
 
-⭐ 295 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/acryldev/acryl) · [官网](https://acryl.dev) · 组织维护
+⭐ 296 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/acryldev/acryl) · [官网](https://acryl.dev) · 组织维护
 
 **用插件拼装 agentic 应用的开源平台，用户可用 agent 继续构建**
 

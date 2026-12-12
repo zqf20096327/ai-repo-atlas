@@ -1,6 +1,6 @@
 # murataslan1/local-ai-coding-guide
 
-⭐ 31 · Python · MIT · 推送 2026-01-02 · [GitHub](https://github.com/murataslan1/local-ai-coding-guide) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-01-02 · [GitHub](https://github.com/murataslan1/local-ai-coding-guide) · 个人维护
 
 **本地化 AI 编程助手搭建指南：模型选择、运行时与工作流**
 

@@ -1,6 +1,6 @@
 # qdrant/landing_page
 
-⭐ 64 · SCSS · 推送 2026-12-10 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
+⭐ 64 · SCSS · 推送 2026-12-11 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
 **qdrant.tech 官网与文档站的源码，基于 Hugo 构建**
 

@@ -1,6 +1,6 @@
 # FerroxLabs/wayland-core
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/FerroxLabs/wayland-core) · [官网](https://getwayland.com) · 组织维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/wayland-core) · [官网](https://getwayland.com) · 组织维护
 
 **Rust 编写的多供应商自进化 AI agent 命令行引擎**
 

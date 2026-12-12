@@ -1,6 +1,6 @@
 # ackness/covel
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 组织维护 · 中文 README
+⭐ 93 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 组织维护 · 中文 README
 
 **AI RPG 框架与可玩工作室：插件化驱动互动故事与世界观**
 

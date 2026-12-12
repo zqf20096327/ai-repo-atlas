@@ -1,6 +1,6 @@
 # RKHJ-XNWU/Kewe
 
-⭐ 4 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-12 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
 
 **Android Termux 本地大模型工作台：语音通话/同传/ADB 自动化**
 

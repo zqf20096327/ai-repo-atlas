@@ -1,6 +1,6 @@
 # rekursiv-ai/sagent
 
-⭐ 161 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/rekursiv-ai/sagent) · [官网](https://rekursiv.ai) · 组织维护
+⭐ 165 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rekursiv-ai/sagent) · [官网](https://rekursiv.ai) · 组织维护
 
 **给开发者的编码 Agent 运行时：多提供商 CLI/TUI/Python 库**
 

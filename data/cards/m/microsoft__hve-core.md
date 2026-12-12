@@ -1,6 +1,6 @@
 # microsoft/hve-core
 
-⭐ 1,675 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
+⭐ 1,677 · PowerShell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
 
 **为 GitHub Copilot 用户提供可复用的 Agent SDLC 工作流组件集**
 

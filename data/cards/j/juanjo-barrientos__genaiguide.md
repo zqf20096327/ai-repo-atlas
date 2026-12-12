@@ -1,6 +1,6 @@
 # juanjo-barrientos/genaiguide
 
-⭐ 14 · CC0-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/juanjo-barrientos/genaiguide) · 个人维护
+⭐ 15 · CC0-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/juanjo-barrientos/genaiguide) · 个人维护
 
 **西班牙语生成式 AI 进阶免费学习指南（311 页 PDF）**
 

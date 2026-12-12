@@ -1,6 +1,6 @@
 # ElyMeteor/JKLinenet
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ElyMeteor/JKLinenet) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ElyMeteor/JKLinenet) · 个人维护 · 中文 README
 
 **面向动漫创作者与开发者的轻量级线稿提取模型**
 

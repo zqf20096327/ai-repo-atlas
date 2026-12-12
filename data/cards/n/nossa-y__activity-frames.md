@@ -1,6 +1,6 @@
 # nossa-y/activity-frames
 
-⭐ 527 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/nossa-y/activity-frames) · 个人维护
+⭐ 526 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/nossa-y/activity-frames) · 个人维护
 
 **本地录制屏幕活动并编译为 agent 可用的结构化记忆与可执行工作流**
 

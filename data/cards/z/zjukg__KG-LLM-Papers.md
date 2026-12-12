@@ -1,6 +1,6 @@
 # zjukg/KG-LLM-Papers
 
-⭐ 2,243 · MIT · 推送 2026-03-02 · [GitHub](https://github.com/zjukg/KG-LLM-Papers) · 组织维护
+⭐ 2,244 · MIT · 推送 2026-03-02 · [GitHub](https://github.com/zjukg/KG-LLM-Papers) · 组织维护
 
 **知识图谱与大模型结合方向的论文收录清单**
 

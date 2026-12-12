@@ -1,6 +1,6 @@
 # nshkrdotcom/agent_session_manager
 
-⭐ 11 · Elixir · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nshkrdotcom/agent_session_manager) · 个人维护
+⭐ 11 · Elixir · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nshkrdotcom/agent_session_manager) · 个人维护
 
 **Elixir/OTP 多轮 AI agent 会话运行时，统一五种 CLI provider**
 

@@ -1,6 +1,6 @@
 # di37/system-design-skills
 
-⭐ 7 · Markdown · 推送 2026-12-05 · [GitHub](https://github.com/di37/system-design-skills) · 个人维护
+⭐ 9 · Markdown · 推送 2026-12-05 · [GitHub](https://github.com/di37/system-design-skills) · 个人维护
 
 **给 Claude 用户做后端架构设计/评审/质询的两个技能包**
 

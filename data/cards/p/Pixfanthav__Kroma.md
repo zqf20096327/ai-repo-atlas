@@ -1,6 +1,6 @@
 # Pixfanthav/Kroma
 
-⭐ 6 · Kotlin · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Pixfanthav/Kroma) · 个人维护
+⭐ 10 · Kotlin · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Pixfanthav/Kroma) · 个人维护
 
 **在骁龙手机 NPU 上离线运行图像生成模型的安卓应用**
 

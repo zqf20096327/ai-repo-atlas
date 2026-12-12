@@ -1,6 +1,6 @@
 # microsoft/obeaver
 
-⭐ 41 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/obeaver) · [官网](https://microsoft.github.io/obeaver/) · 组织维护 · 中文 README
+⭐ 42 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/obeaver) · [官网](https://microsoft.github.io/obeaver/) · 组织维护 · 中文 README
 
 **本地 LLM 推理工具包：OpenAI 兼容 API，数据不出本机**
 

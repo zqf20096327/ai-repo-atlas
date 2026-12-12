@@ -1,6 +1,6 @@
 # ZenyaDAR/PlayGuard
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ZenyaDAR/PlayGuard) · [官网](https://playguard.dev/) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZenyaDAR/PlayGuard) · [官网](https://playguard.dev/) · 个人维护
 
 **给 AI agent 用的 MCP 代理：优化 Playwright/Figma 工具响应**
 

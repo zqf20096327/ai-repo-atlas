@@ -1,6 +1,6 @@
 # steipete/brabble
 
-⭐ 179 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/steipete/brabble) · [官网](https://brabble.dev) · 个人维护
+⭐ 179 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/brabble) · [官网](https://brabble.dev) · 个人维护
 
 **macOS/Linux 本地常驻语音守护进程：唤醒词转写并触发命令**
 

@@ -1,10 +1,10 @@
 # intuitem/ciso-assistant-community
 
-⭐ 4,747 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
+⭐ 4,753 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
 
-**给安全与合规团队的一站式 GRC 风险管理平台**
+**面向安全团队的一站式 GRC 合规与风险管理平台**
 
-覆盖风险管理、应用安全、合规审计、第三方风险（TPRM）、业务影响分析（BIA）、隐私与报表的 GRC 平台。核心机制是将合规要求与安全控制解耦，实现跨框架复用与自动映射；内置 200+ 全球合规框架（ISO 27001、NIST CSF、DORA、GDPR 等）及威胁库，提供风险评估、整改跟踪工作流，API-first 设计支持 UI 与外部自动化。通过 Docker Compose 自托管部署，亦提供云试用版；集成 REST API、CLI、Kafka、SSO/RBAC，含 RAG AI 助手。
+覆盖风险管理、应用安全、合规审计、第三方风险、BIA、隐私与报告的 GRC 平台，内置 200+ 全球框架（ISO 27001、NIST CSF、SOC 2、DORA 等）与自动控制映射。核心设计为合规与安全控制解耦、对象间智能关联、API-first（UI 与自动化并存），提供 REST API、CLI、Kafka 集成、RBAC/SSO/MFA，支持 Docker Compose 与 Kubernetes 部署，界面支持 28 种语言。另含 RAG AI 助手与本地 AI 引擎配置说明。
 
 ## 筛选速览
 
@@ -21,26 +21,26 @@
 ## 能力要点
 
 - 内置 200+ 合规框架并支持自动控制映射与自定义框架
-- 合规与安全控制解耦设计，支持跨框架复用评估
-- REST API、CLI、Kafka、webhook 等多种集成通道
-- 提供 RAG AI 助手、EBIOS RM 模块与 DORA 信息登记
+- 风险评估、整改跟踪、EBIOS RM、网络风险量化等工作流
+- REST API、CLI、Kafka、webhook 等自动化与集成通道
+- RBAC、SSO(SAML/OIDC)、MFA、审计日志等访问控制
 
 ## 适用场景
 
-- 企业按 ISO 27001、NIST CSF 等框架做合规自评估与审计
-- 集中管理风险评估、风险登记册与整改行动计划
-- 对供应商做第三方风险管理并维护 DORA 登记信息
-- 用 API/CLI 把 GRC 数据接入现有自动化流程
+- 统一管理 ISO 27001、NIS2、DORA 等多框架合规审计
+- 开展风险评估、风险登记册与整改行动跟踪
+- 对供应商与合同进行第三方风险管理
+- 生成面向管理层的安全态势报告与仪表盘
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L25: CISO Assistant offers a fresh perspective on Cybersecurity Management and **GRC** (Governance, Risk, and Compliance
-> L159: - MCP support
 > L160: - AI assistant with RAG
+> L183: - Kubernetes (Helm) deployment
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `0e2e84e526e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `28ff018364db` · [字段定义](../../DATASET.md)*

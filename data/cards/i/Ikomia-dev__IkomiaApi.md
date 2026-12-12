@@ -1,6 +1,6 @@
 # Ikomia-dev/IkomiaApi
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Ikomia-dev/IkomiaApi) · [官网](https://ikomia-dev.github.io/python-api-documentation/) · 组织维护
+⭐ 246 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Ikomia-dev/IkomiaApi) · [官网](https://ikomia-dev.github.io/python-api-documentation/) · 组织维护
 
 **数行代码部署计算机视觉算法的 Python 工作流库**
 

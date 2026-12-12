@@ -1,6 +1,6 @@
 # EKKOLearnAI/ekko-studio
 
-⭐ 11,950 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/EKKOLearnAI/ekko-studio) · [官网](https://ekkostudio.xyz) · 组织维护 · 中文 README
+⭐ 11,961 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/EKKOLearnAI/ekko-studio) · [官网](https://ekkostudio.xyz) · 组织维护 · 中文 README
 
 **本地优先的多 agent 聊天、编码与可视化工作台**
 

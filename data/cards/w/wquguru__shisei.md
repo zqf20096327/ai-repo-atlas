@@ -1,6 +1,6 @@
 # wquguru/shisei
 
-⭐ 622 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/wquguru/shisei) · [官网](https://shisei.indaloop.app) · 个人维护 · 中文 README
+⭐ 623 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/wquguru/shisei) · [官网](https://shisei.indaloop.app) · 个人维护 · 中文 README
 
 **CC0 姿势参考图库：供 AI 绘图工具使用的线稿人偶素材**
 

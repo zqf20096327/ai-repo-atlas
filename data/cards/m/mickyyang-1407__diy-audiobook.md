@@ -1,6 +1,6 @@
 # mickyyang-1407/diy-audiobook
 
-⭐ 7 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/mickyyang-1407/diy-audiobook) · [官网](https://mickyyang-1407.github.io/diy-audiobook/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/mickyyang-1407/diy-audiobook) · [官网](https://mickyyang-1407.github.io/diy-audiobook/) · 个人维护 · 中文 README
 
 **Claude Code 技能：一句话生成多角色有声书/广播剧**
 

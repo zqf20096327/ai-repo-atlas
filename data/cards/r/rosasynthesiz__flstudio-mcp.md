@@ -1,6 +1,6 @@
 # rosasynthesiz/flstudio-mcp
 
-⭐ 195 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rosasynthesiz/flstudio-mcp) · [官网](https://rosasynthesiz.com/products/fl-studio-mcp) · 个人维护
+⭐ 196 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rosasynthesiz/flstudio-mcp) · [官网](https://rosasynthesiz.com/products/fl-studio-mcp) · 个人维护
 
 **用 Claude 等 AI 助手以自然语言控制 FL Studio 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # cobanov/PS5LM
 
-⭐ 916 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
+⭐ 920 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
 
 **破解版 PS5 上的 llama.cpp 模型服务器：电视上跑 GGUF 模型并供全屋调用**
 

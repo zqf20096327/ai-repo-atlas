@@ -1,6 +1,6 @@
 # zylos-ai/zylos-core
 
-⭐ 1,171 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护
+⭐ 1,171 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护
 
 **让 AI Agent 在自有服务器上长期运行的托管基础设施**
 

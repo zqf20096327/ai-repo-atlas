@@ -1,6 +1,6 @@
 # jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide
 
-⭐ 25 · 推送 2026-12-09 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 46 · 推送 2026-12-09 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 CoreGold USDT 虚拟卡开卡充值教程**
 

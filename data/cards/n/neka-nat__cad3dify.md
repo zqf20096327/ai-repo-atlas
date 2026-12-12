@@ -1,6 +1,6 @@
 # neka-nat/cad3dify
 
-⭐ 339 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/neka-nat/cad3dify) · 个人维护
+⭐ 340 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/neka-nat/cad3dify) · 个人维护
 
 **用 VLM 从 2D CAD 图像生成 3D CAD 模型（STEP 文件）**
 

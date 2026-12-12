@@ -1,10 +1,10 @@
 # microsoft/waza
 
-⭐ 1,536 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
+⭐ 1,536 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**给 AI agent 开发者用的 CLI，评估 agent 工作流与技能**
+**微软出品的 AI agent 评测 CLI：可复现场景、评分与证据**
 
-Go 编写的命令行工具，用于评估 skills、prompts、agent 工作流与自定义 agent：编写仓库、CLI 与 MCP 场景，运行带评分的试验并检查证据。支持 CI 回归门禁、durable execution（checkpoint/lineage）、OpenTelemetry 遥测导出、Harbor 互操作与 azd 扩展形态；提供生成的 llms.txt 供 agent 直接消费文档。使用遥测默认开启（CI 中不采集），可用参数关闭。
+Go 编写的命令行工具，用于评测技能、prompt、agent 工作流与自定义 agent：编写仓库、CLI 与 MCP 场景，运行带评分的试验（graders），并查看证据。支持 CI 回归门禁、离线 harness、Harbor 导入导出、checkpoint 与持久执行、OpenTelemetry 遥测导出。提供二进制安装脚本、源码构建与 azd 扩展三种获取方式；内置 Copilot CLI 执行器，首次使用时解压到本地缓存。含可选 Lab 面板与默认开启的产品遥测（可用参数关闭）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Go 编写的命令行工具，用于评估 skills、prompts、agent 工作流与
 
 ## 能力要点
 
-- 可重复场景评分试验：graders、证据记录与 CI 回归门禁
-- durable execution：checkpoint 创建/恢复与执行 lineage 记录
-- 支持 Harbor 导入导出与 --engine harbor 互操作
-- 生成 llms.txt/llms-full.txt 供 AI agent 直接读取文档
+- 场景化评分试验与证据（evidence）检查
+- CI 回归门禁与生成式 CI 集成
+- Harbor 导入导出与 --engine harbor 互操作
+- checkpoint 创建/恢复与执行血统（lineage）记录
 
 ## 适用场景
 
-- 为 agent 工作流建立可重复的评估场景与评分
-- 在 CI 中做回归门禁防止 agent 行为退化
-- 导出执行遥测到 OTLP 收集器做运行观测
+- 为 agent 工作流建立可复现的评测场景与评分标准
+- 在 CI 中做 agent 回归测试门禁
+- 记录并审计 agent 运行的执行证据与遥测
+- 以 azd 扩展形式在 Azure 开发流程中运行评测
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: A Go CLI for evaluating skills, prompts, agent workflows, and custom agents — author repository, CLI, and MCP scenar
-> L17: Mock success checks the harness, not agent quality or live service safety.
-> L96: **v0.40.0 added** bounded
+> L16: → CI regression gates.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7dcd7b83135e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4d2e2a1cbef2` · [字段定义](../../DATASET.md)*

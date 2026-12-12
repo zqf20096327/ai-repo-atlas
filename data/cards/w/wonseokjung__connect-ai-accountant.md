@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-accountant
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wonseokjung/connect-ai-accountant) · [官网](https://wonseokjung.github.io/connect-ai-accountant/) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wonseokjung/connect-ai-accountant) · [官网](https://wonseokjung.github.io/connect-ai-accountant/) · 个人维护
 
 **面向韩国个体创业者的 AI 记账/税务代理（CFO 报告）**
 

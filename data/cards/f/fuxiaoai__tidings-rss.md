@@ -1,6 +1,6 @@
 # fuxiaoai/tidings-rss
 
-⭐ 695 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/fuxiaoai/tidings-rss) · [官网](https://tidings.info/) · 组织维护 · 中文 README
+⭐ 696 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/fuxiaoai/tidings-rss) · [官网](https://tidings.info/) · 组织维护 · 中文 README
 
 **为 RSS 用户提供经活体验证的 AI/科技/研究等 OPML 订阅源合集**
 

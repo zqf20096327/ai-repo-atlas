@@ -1,6 +1,6 @@
 # GetBindu/Bindu
 
-⭐ 9,924 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/GetBindu/Bindu) · [官网](https://docs.getbindu.com) · 组织维护
+⭐ 9,921 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/GetBindu/Bindu) · [官网](https://docs.getbindu.com) · 组织维护
 
 **为 AI agent 提供身份、通信与支付基础设施的框架**
 

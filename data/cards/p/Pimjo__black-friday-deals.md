@@ -1,6 +1,6 @@
 # Pimjo/black-friday-deals
 
-⭐ 84 · 推送 2026-11-30 · [GitHub](https://github.com/Pimjo/black-friday-deals) · [官网](https://pimjo.com/black-friday-cyber-monday-deal) · 个人维护
+⭐ 83 · 推送 2026-11-30 · [GitHub](https://github.com/Pimjo/black-friday-deals) · [官网](https://pimjo.com/black-friday-cyber-monday-deal) · 个人维护
 
 **面向开发者与设计师的 2026 黑五 AI/SaaS 折扣清单**
 

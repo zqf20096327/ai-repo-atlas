@@ -1,6 +1,6 @@
 # ldxm666/android-root-mcp
 
-⭐ 8 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ldxm666/android-root-mcp) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ldxm666/android-root-mcp) · 个人维护 · 中文 README
 
 **供 AI agent 通过 MCP 驱动已 root 安卓手机的语义控制服务器**
 

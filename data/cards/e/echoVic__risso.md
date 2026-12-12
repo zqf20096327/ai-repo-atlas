@@ -1,6 +1,6 @@
 # echoVic/risso
 
-⭐ 521 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
+⭐ 521 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
 
 **DeepSeek 原生的终端编码 agent，读码改码跑命令直至完成任务**
 

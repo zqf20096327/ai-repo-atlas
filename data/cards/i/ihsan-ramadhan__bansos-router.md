@@ -1,6 +1,6 @@
 # ihsan-ramadhan/bansos-router
 
-⭐ 253 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ihsan-ramadhan/bansos-router) · [官网](https://ihsan-ramadhan.github.io/bansos-router/) · 个人维护
+⭐ 254 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ihsan-ramadhan/bansos-router) · [官网](https://ihsan-ramadhan.github.io/bansos-router/) · 个人维护
 
 **本地免费编程模型路由守护进程：一处端点接入多种 coding harness**
 

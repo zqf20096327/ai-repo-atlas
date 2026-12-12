@@ -1,6 +1,6 @@
 # NicolasHug/Surprise
 
-⭐ 6,826 · Python · BSD-3-Clause · 推送 2026-05-30 · [GitHub](https://github.com/NicolasHug/Surprise) · [官网](http://surpriselib.com) · 个人维护
+⭐ 6,824 · Python · BSD-3-Clause · 推送 2026-05-30 · [GitHub](https://github.com/NicolasHug/Surprise) · [官网](http://surpriselib.com) · 个人维护
 
 **Python 推荐系统库：构建与分析显式评分预测算法**
 

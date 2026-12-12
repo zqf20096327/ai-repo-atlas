@@ -1,6 +1,6 @@
 # bgavran/Category_Theory_Machine_Learning
 
-⭐ 1,561 · Python · 推送 2026-12-09 · [GitHub](https://github.com/bgavran/Category_Theory_Machine_Learning) · 个人维护
+⭐ 1,560 · Python · 推送 2026-12-09 · [GitHub](https://github.com/bgavran/Category_Theory_Machine_Learning) · 个人维护
 
 **面向 ML 研究者的范畴论机器学习论文清单**
 

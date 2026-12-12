@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 907 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 978 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
 **让编码 Agent 将仓库改写为保留指定行为的精简版本**
 

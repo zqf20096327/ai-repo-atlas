@@ -1,6 +1,6 @@
 # biasvariancelabs/aitlas
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/biasvariancelabs/aitlas) · [官网](https://aitlas.readthedocs.io/) · 组织维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/biasvariancelabs/aitlas) · [官网](https://aitlas.readthedocs.io/) · 组织维护
 
 **面向地球观测专家的卫星影像 AI 分析工具箱**
 

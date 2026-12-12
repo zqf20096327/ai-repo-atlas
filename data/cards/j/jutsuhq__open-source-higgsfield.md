@@ -1,6 +1,6 @@
 # jutsuhq/open-source-higgsfield
 
-⭐ 167 · JavaScript · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/jutsuhq/open-source-higgsfield) · [官网](https://jutsustudio.com/open-source-higgsfield/) · 组织维护
+⭐ 169 · JavaScript · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/jutsuhq/open-source-higgsfield) · [官网](https://jutsustudio.com/open-source-higgsfield/) · 组织维护
 
 **开源 Higgsfield 替代品清单：138 个 AI 视频项目分类编目**
 

@@ -1,6 +1,6 @@
 # microsoft/ai-agent-runbooks
 
-⭐ 82 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/ai-agent-runbooks) · 组织维护
+⭐ 83 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/ai-agent-runbooks) · 组织维护
 
 **面向企业的 AI Agent 生产部署手册与场景蓝图集**
 

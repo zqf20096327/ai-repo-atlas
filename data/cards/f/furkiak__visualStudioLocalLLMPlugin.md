@@ -1,6 +1,6 @@
 # furkiak/visualStudioLocalLLMPlugin
 
-⭐ 21 · C# · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/furkiak/visualStudioLocalLLMPlugin) · [官网](https://marketplace.visualstudio.com/publishers/VisualStudioLocalLLMPlugin-WithOllama-ExtraTool) · 个人维护 · 中文 README
+⭐ 22 · C# · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/furkiak/visualStudioLocalLLMPlugin) · [官网](https://marketplace.visualstudio.com/publishers/VisualStudioLocalLLMPlugin-WithOllama-ExtraTool) · 个人维护 · 中文 README
 
 **Visual Studio 内的 AI 编程助手，支持本地与云端模型**
 

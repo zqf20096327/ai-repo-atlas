@@ -1,6 +1,6 @@
 # fabriziosalmi/brutal-coding-tool
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/fabriziosalmi/brutal-coding-tool) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/brutal-coding-tool) · 个人维护
 
 **浏览器端工具：粘贴 GitHub 仓库 URL，用 Gemini 生成代码质量审计报告**
 

@@ -1,6 +1,6 @@
 # SakuraMathcraft/LaTeXSnipper
 
-⭐ 1,166 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/SakuraMathcraft/LaTeXSnipper) · [官网](https://latexsnipper.interknot.dpdns.org/) · 个人维护 · 中文 README
+⭐ 1,167 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/SakuraMathcraft/LaTeXSnipper) · [官网](https://latexsnipper.interknot.dpdns.org/) · 个人维护 · 中文 README
 
 **把截图/图片/PDF/手写公式识别为可编辑 LaTeX/Markdown 的桌面工具**
 

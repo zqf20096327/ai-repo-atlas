@@ -1,6 +1,6 @@
 # huggingface/hf-agents
 
-⭐ 447 · Shell · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/huggingface/hf-agents) · 组织维护
+⭐ 446 · Shell · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/huggingface/hf-agents) · 组织维护
 
 **HF CLI 扩展：检测硬件推荐模型并启动本地编码 agent**
 

@@ -1,6 +1,6 @@
 # nudgebee/nudgebee
 
-⭐ 523 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
+⭐ 521 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
 
 **面向云/SRE/DevOps/FinOps 团队的自托管 agentic 运维平台**
 

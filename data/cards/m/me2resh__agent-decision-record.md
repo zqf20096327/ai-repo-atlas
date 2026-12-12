@@ -1,6 +1,6 @@
 # me2resh/agent-decision-record
 
-⭐ 55 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/me2resh/agent-decision-record) · [官网](https://agdr.dev) · 个人维护
+⭐ 55 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/me2resh/agent-decision-record) · [官网](https://agdr.dev) · 个人维护
 
 **让 AI 编码代理实时记录技术决策的开放文档标准（AgDR）**
 

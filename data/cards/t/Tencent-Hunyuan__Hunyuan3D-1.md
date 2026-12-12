@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-1
 
-⭐ 3,512 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-1) · [官网](https://3d.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ 3,510 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-1) · [官网](https://3d.hunyuan.tencent.com/) · 组织维护 · 中文 README
 
 **文本/图像生成 3D 资产的模型框架，含 lite 与 std 两版**
 

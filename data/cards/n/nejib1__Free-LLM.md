@@ -1,35 +1,35 @@
 # nejib1/Free-LLM
 
-⭐ 1,301 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,309 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**面向开发者追踪免费 LLM API 的清单，附本地路由器**
+**为开发者聚合 82 家免费 LLM API 提供商与 470+ 免费模型的目录**
 
-该仓库每日核验并汇总 80 家服务商的 470+ 免费模型入口，标注注册门槛（是否需卡/手机/邮箱）与速率限制，数据每晚从 free-llm.com 数据库重建，含免费额度变更日志、状态页与 JSON feed。附带的 Free-LLM Router 在本机把多个免费 key 聚合为一个 OpenAI/Anthropic 兼容地址，请求按可用性 failover，key 加密本地存储，提供一键配置 Claude Code/Codex/Cursor/OpenCode 的命令。
+每晚从 free-llm.com 数据库重建的免费 LLM API 清单：按永久免费档、付费试用、限时限额三类区分提供商，逐条标注是否需要信用卡/手机号/邮箱及速率限额，并每日验证可用性。附带 Free-LLM Router：本地运行的 OpenAI/Anthropic 兼容端点，将多个免费 key 聚合到单一地址并提供故障转移；另提供 15 个框架的接入示例、Agent Skill、JSON 数据集与 CLI 安装脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 80 家服务商、470+ 免费模型的每日核验清单与变更日志
-- 标注各免费方案的注册门槛与速率限制
-- Free-LLM Router 聚合多 key 为单一兼容端点并 failover
-- 提供 JSON feed、Agent Skill 与 15 个框架的接入示例
+- 82 家提供商、470+ 免费模型的目录，标注各家的注册门槛与速率限额
+- 提供商每日测试验证，免费档变动有 changelog 与 RSS
+- Free-LLM Router 在本地提供 OpenAI/Anthropic 兼容单端点与故障转移
+- 提供 JSON 数据集、Agent Skill 与 15 个框架的接入示例
 
 ## 适用场景
 
-- 为项目寻找无需信用卡的免费 LLM API
-- 把 Claude Code、Cursor 等编码工具切到免费模型
-- 在多个小额度免费 key 间自动切换避免 429
+- 为编码代理（Claude Code/Codex/Cursor）找免费模型接入方式
+- 在多个免费提供商之间切换避免撞限额
+- 本地聚合多个免费 key 为一个统一端点
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: Free-LLM — Every Free LLM API in One Place
 > L20: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
+> L92: ## ⚡ Free-LLM Router: many small free plans, one big one
 > L94: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e97c3443cce0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `899df22d4b8c` · [字段定义](../../DATASET.md)*

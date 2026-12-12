@@ -1,6 +1,6 @@
 # b-editor/beutl
 
-⭐ 1,255 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 组织维护
+⭐ 1,256 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 组织维护
 
 **人机共用时间轴的开源动态图形与视频合成软件**
 

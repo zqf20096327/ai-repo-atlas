@@ -1,6 +1,6 @@
 # yiqiu-go/yiqiu-go.github.io
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiqiu-go/yiqiu-go.github.io) · [官网](https://yiqiu-go.github.io) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiqiu-go/yiqiu-go.github.io) · [官网](https://yiqiu-go.github.io) · 个人维护 · 中文 README
 
 **围棋爱好者：把 KataGo 胜率变化背后的棋理讲成白话**
 

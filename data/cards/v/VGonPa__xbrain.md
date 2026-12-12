@@ -1,6 +1,6 @@
 # VGonPa/xbrain
 
-⭐ 16 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/VGonPa/xbrain) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/VGonPa/xbrain) · 个人维护
 
 **把 X 书签与推文转成可检索的 Obsidian 三层知识库**
 

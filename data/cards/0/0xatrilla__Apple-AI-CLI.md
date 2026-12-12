@@ -1,6 +1,6 @@
 # 0xatrilla/Apple-AI-CLI
 
-⭐ 36 · TypeScript · MIT · 推送 2025-12-16 · [GitHub](https://github.com/0xatrilla/Apple-AI-CLI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Apple 设备端模型的代码生成 CLI 工具**
 
@@ -11,7 +11,7 @@ TypeScript 编写的 macOS 命令行代码助手，调用 Apple Intelligence 的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

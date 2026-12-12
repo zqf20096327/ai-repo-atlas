@@ -1,6 +1,6 @@
 # SuperJJ007/papermachine
 
-⭐ 66 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/SuperJJ007/papermachine) · 个人维护 · 中文 README
+⭐ 65 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/SuperJJ007/papermachine) · 个人维护 · 中文 README
 
 **展示分析全过程的 AI 数据分析桌面应用：本地跑 Python 和 R**
 

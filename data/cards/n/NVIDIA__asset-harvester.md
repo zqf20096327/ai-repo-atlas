@@ -1,6 +1,6 @@
 # NVIDIA/asset-harvester
 
-⭐ 285 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/asset-harvester) · 组织维护
+⭐ 286 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/asset-harvester) · 组织维护
 
 **从驾驶日志提取仿真用 3D 高斯资产生成模型（NVIDIA）**
 

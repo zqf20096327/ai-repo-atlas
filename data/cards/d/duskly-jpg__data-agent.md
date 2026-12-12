@@ -1,6 +1,6 @@
 # duskly-jpg/data-agent
 
-⭐ 44 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/duskly-jpg/data-agent) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/duskly-jpg/data-agent) · 个人维护 · 中文 README
 
 **自然语言问数 DataAgent：自动出 SQL 与结论并治理幻觉**
 

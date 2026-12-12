@@ -1,6 +1,6 @@
 # 19thLabs/19th-runtime
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/19thLabs/19th-runtime) · [官网](https://www.19th.com/docs/runtimes) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/19thLabs/19th-runtime) · [官网](https://www.19th.com/docs/runtimes) · 组织维护
 
 **本地 CPU 运行 .tfpb 表格模型的微秒级推理运行时**
 

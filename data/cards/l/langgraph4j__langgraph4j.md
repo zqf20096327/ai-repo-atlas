@@ -1,6 +1,6 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,143 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
+⭐ 2,144 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
 
 **Java 生态构建有状态多 Agent 图应用的框架库**
 

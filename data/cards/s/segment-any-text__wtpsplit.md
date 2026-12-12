@@ -1,6 +1,6 @@
 # segment-any-text/wtpsplit
 
-⭐ 1,388 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/segment-any-text/wtpsplit) · 组织维护
+⭐ 1,390 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/segment-any-text/wtpsplit) · 组织维护
 
 **多语言句子与段落切分工具库（SaT/WtP 模型，85 语言）**
 

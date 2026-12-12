@@ -1,6 +1,6 @@
 # OliverHennhoefer/awesome-ts-anomaly-detection-datasets
 
-⭐ 14 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets) · [官网](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) · 个人维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets) · [官网](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) · 个人维护
 
 **时间序列异常检测公开数据集策展清单**
 

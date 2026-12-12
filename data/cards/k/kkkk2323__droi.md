@@ -1,6 +1,6 @@
 # kkkk2323/droi
 
-⭐ 15 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
 
 **Factory Droid 编码代理的 Mac/Windows/iPhone 原生客户端**
 

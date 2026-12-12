@@ -1,6 +1,6 @@
 # yangfeng20/ai-job
 
-⭐ 749 · Java · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yangfeng20/ai-job) · 个人维护 · 中文 README
+⭐ 750 · Java · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yangfeng20/ai-job) · 个人维护 · 中文 README
 
 **面向 BOSS 直聘求职者的 AI 自动投递与智能回复油猴脚本+后端**
 

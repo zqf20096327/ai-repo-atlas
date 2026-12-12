@@ -1,6 +1,6 @@
 # Eternal-Xstar/workbuddy2api-plus
 
-⭐ 4 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Eternal-Xstar/workbuddy2api-plus) · [官网](https://github.com/Eternal-Xstar/workbuddy2api-plus/wiki) · 个人维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Eternal-Xstar/workbuddy2api-plus) · [官网](https://github.com/Eternal-Xstar/workbuddy2api-plus/wiki) · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 账号包装成 OpenAI 兼容 API 的多账号网关**
 

@@ -1,6 +1,6 @@
 # treeleaves30760/all-code
 
-⭐ 13 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
 
 **一次配置多家 LLM 提供方，启动 Claude Code/Codex CLI 等编码代理**
 

@@ -1,6 +1,6 @@
 # VoidEclipseAI/ReFrameVideo
 
-⭐ 35 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/VoidEclipseAI/ReFrameVideo) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/VoidEclipseAI/ReFrameVideo) · 个人维护 · 中文 README
 
 **开源视频分层编辑工具：改画面元素后由 AI 重生成整段视频**
 

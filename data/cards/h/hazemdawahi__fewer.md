@@ -1,6 +1,6 @@
 # hazemdawahi/fewer
 
-⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hazemdawahi/fewer) · [官网](https://hazemdawahi.github.io/fewer/) · 个人维护
+⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hazemdawahi/fewer) · [官网](https://hazemdawahi.github.io/fewer/) · 个人维护
 
 **Claude Code 用户的 token 节省代理：同答少耗 86% tokens**
 

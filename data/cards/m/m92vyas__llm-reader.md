@@ -1,6 +1,6 @@
 # m92vyas/llm-reader
 
-⭐ 317 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/m92vyas/llm-reader) · [官网](https://parseextract.com) · 个人维护
+⭐ 318 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/m92vyas/llm-reader) · [官网](https://parseextract.com) · 个人维护
 
 **把网页转为 LLM 友好文本的 Python 库，服务于 RAG 与抓取**
 

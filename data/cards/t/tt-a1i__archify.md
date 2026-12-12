@@ -1,10 +1,10 @@
 # tt-a1i/archify
 
-⭐ 107,610 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 108,101 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**让编码代理把想法/代码库变成交互式图表与单页答案的 Agent Skill**
+**把想法、计划或代码库变成可交互图表的 Agent Skill**
 
-Archify 是一个安装到 AI 编码代理中的 Skill：用户向代理描述想法、问题或仓库，由代理生成可交互探索的单文件 HTML，覆盖 10 种图表类型、4 种风格的单页答案（Explainer）、架构诊断与 1080p 故事视频导出。架构诊断读取仓库并报告依赖环、耦合模块、复杂度热点与层级规则违反，支持 JS/TS、Python、Java、Go、Rust、C/C++。输出为自包含 HTML，查看无需安装 Archify。可在全局规则文件中配置 Explainer 触发模式（offer/on-demand/proactive/always-on）。
+Archify 是一个面向 AI 编码代理（Claude Code、Codex、Cursor、OpenCode、GitHub Copilot）的 Agent Skill：用户向代理描述想法或让它读取仓库，生成 10 种类型的可交互 HTML 图表、4 种风格的单页解答（Explainer）、架构诊断（依赖环、耦合模块、复杂度热点、层级违规，支持 JS/TS、Python、Java、Go、Rust、C/C++）以及 1080p 故事视频与 PR/MR 走查。输出为自包含 HTML，查看无需安装 Archify。官网之外存在第三方付费服务，与本项目本身无关。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@ Archify 是一个安装到 AI 编码代理中的 Skill：用户向代理描述�
 
 ## 能力要点
 
-- 10 种图表类型与结论优先的单页 Explainer 答案（声明带编号来源引用）
-- Architecture Diagnosis 读取仓库，输出依赖环、耦合与热点并附修复任务
-- Story 模式导出 1080p/60fps 的 WebM 或 MP4 视频，PR/MR 变更标注在图上
-- 输出为自包含 HTML，支持 PNG/WebP/JPG 导出与打印 PDF
+- 10 种图表类型与单页 Explainer（结论先行、来源编号引用、可导出长图/PDF）
+- Architecture Diagnosis 读取仓库生成依赖环、耦合与热点分析，支持 6 种语言
+- Story 视频导出（1080p/60fps，WebM 或 MP4）与 PR/MR 图表走查（archify-pr Skill）
+- 输出为自包含离线 HTML，可通过代理继续对话式修改
 
 ## 适用场景
 
 - 让代理读取仓库生成有来源依据的架构图
-- 向代理提问技术问题并获得图文单页解答
-- 诊断代码库的依赖循环与耦合热点
-- 把 PR 变更以图解视频或图上标注讲给团队
+- 排查 API 延迟等问题时生成一页式解答报告
+- 为 PR 或分支生成图表化的变更走查并附到 GitHub/GitLab
+- 把旅行计划、学习路线等想法变成可交互页面
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive H
-> L28:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
-> L138: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
+> L141: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
+> L154: - **PR walkthrough.** Ask your agent to explain a pull request or branch: Archify marks what changed directly on t
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `51a5e51edfea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `43d9b211e5cb` · [字段定义](../../DATASET.md)*

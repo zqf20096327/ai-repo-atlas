@@ -1,6 +1,6 @@
 # youssef-jad/GYO-AGENTS
 
-⭐ 66 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/youssef-jad/GYO-AGENTS) · [官网](https://github.com/youssef-jad/GYO-AGENTS#readme) · 个人维护
+⭐ 69 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/youssef-jad/GYO-AGENTS) · [官网](https://github.com/youssef-jad/GYO-AGENTS#readme) · 个人维护
 
 **为 AI 编码 agent 生成 AGENTS.md 并提供共享持久记忆的 MCP server**
 

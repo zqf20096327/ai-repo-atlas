@@ -1,6 +1,6 @@
 # netaart/cohub
 
-⭐ 612 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/netaart/cohub) · [官网](https://cohub.live) · 组织维护 · 中文 README
+⭐ 612 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/netaart/cohub) · [官网](https://cohub.live) · 组织维护 · 中文 README
 
 **人与 agent 共同创作、分享的在线协作空间**
 

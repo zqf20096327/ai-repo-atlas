@@ -1,10 +1,10 @@
 # AnalyseDeCircuit/oxideterm
 
-⭐ 2,200 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AnalyseDeCircuit/oxideterm) · [官网](https://oxideterm.app) · 个人维护 · 中文 README
+⭐ 2,212 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AnalyseDeCircuit/oxideterm) · [官网](https://oxideterm.app) · 组织维护 · 中文 README
 
-**给远程服务器运维者的原生化一体化 SSH 客户端，集成 AI 与 IDE**
+**给开发者的一体化原生 SSH 客户端，含 AI/MCP 能力**
 
-面向需要在多台服务器间切换终端、文件传输、配置编辑与负载监控的用户，将 SSH/Mosh/SFTP/端口转发/远程 IDE/远程桌面整合进单一原生窗口。使用 Rust 与 GPUI 直接在 GPU 上绘制，无 Electron/WebView，README 给出 1.x（Tauri）到 2.0 的空闲内存对比数据。AI 部分：通过 ACP 接入 Claude Code 与 Codex，一键启动 agent CLI，MCP 让 agent 读取终端与连接主机，带权限撤销机制，并提供 SKILL.md 技能。插件市场提供 Mosh、ET、RDP/VNC 等扩展能力，支持自托管加密云同步。
+面向远程服务器运维与开发的免费原生 SSH 客户端，覆盖 macOS、Windows 和 Linux。将终端、SFTP 文件管理、远程 IDE、端口转发、Docker、串口/Telnet/BLE、RDP/VNC/SPICE 远程桌面整合在单窗口，最多 16 分屏。采用 Rust + GPUI 原生 GPU 渲染，无 Electron/WebView/遥测。AI 部分默认关闭、按需开启，通过 MCP 让 agent 读取终端并连接主机，支持 Claude Code/Codex 经 ACP 接入，自带 SKILL.md 技能与远程 IDE。连接数据可自托管加密同步，支持 --offline 离线模式适配隔离网络。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 ACP 接入 Claude Code/Codex，MCP 让 agent 读取终端与连接主机（权限可撤销）
-- Rust + GPUI 原生绘制，README 记载 macOS 空闲 81 MB / Windows 24 MB
-- 支持 SSH/Mosh/ET/SFTP/Docker/Serial/Telnet/BLE 及 RDP/VNC/SPICE，跨 x64/ARM64/RISC-V/LoongArch64
-- 从 ~/.ssh/config 及 SecureCRT/Xshell/Termius 等 8 款客户端导入会话
+- 支持 SSH、Mosh、ET、SFTP、Docker、Serial、Telnet、BLE、RDP/VNC/SPICE 等多种连接方式
+- MCP 集成：agent 可读取打开的终端、连接主机，权限可撤销；Claude Code/Codex 经 ACP 接入
+- GPUI 原生 GPU 渲染，README 称 macOS 空闲内存约 81 MB、Windows 约 24 MB
+- 支持从 ~/.ssh/config 及 8 种主流客户端导入会话，加密自托管云同步
 
 ## 适用场景
 
-- 用一个窗口完成服务器终端、文件传输、端口转发与远程编辑
-- 让 Claude Code 等 coding agent 通过 MCP 操作终端与连接主机
+- 一站式管理服务器终端、文件、端口转发与远程桌面
+- 让 AI agent 通过 MCP 读取终端并操作远程主机
 - 从其他 SSH 客户端批量迁移已有会话配置
-- 在低配置机器上运行占用更少的远程连接工具
+- 隔离网络环境下的离线服务器运维
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/终端与远程连接
 
 ## 证据(README 行号)
 
 > L23: OxideTerm is a free, open-source native SSH client for macOS, Windows and Linux. Working on a server usually means 
-> L32: - **Built for coding agents.** Claude Code and Codex connect over ACP, other agent CLIs launch in one click, and MC
+> L32: - **Offline-ready, AI optional.** One switch, or the `--offline` flag, turns off update checks, version history and
+> L33: - **Built for coding agents.** Claude Code and Codex connect over ACP, other agent CLIs launch in one click, and MC
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1d64f9efb7de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3315b087c27d` · [字段定义](../../DATASET.md)*

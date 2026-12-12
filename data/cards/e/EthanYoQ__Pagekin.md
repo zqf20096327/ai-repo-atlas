@@ -1,10 +1,10 @@
 # EthanYoQ/Pagekin
 
-⭐ 3,232 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
+⭐ 3,251 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护
 
-**面向长篇小说与网文作者的免费开源 AI 写作桌面软件**
+**面向小说作者的本地优先 AI 长篇写作桌面软件**
 
-基于 Electron 的桌面应用，按小说写作流程组织功能：设定、架构、角色、章节蓝图到正文写稿、审稿、修稿、定稿。软件不带模型，用户自行配置 API Key 或本地推理服务；作品存在本机 SQLite 数据库和作品文件夹。关键机制包括人物状态按章取值的时间线、伏笔线索到期提醒、蓝图一致性检查、按章组装上下文的知识库检索，以及修改以差异呈现、由用户逐条接受的审稿流程。支持 Windows x64 与 macOS 安装包，可从源码构建。
+基于 Electron 的桌面应用，面向长篇小说与网文作者：以章节蓝图、按章取值的人物状态时间线和带到期提醒的伏笔追踪管理跨章状态，每章按需组装上下文供模型使用；提供续写、审稿、修稿、批注、拆书仿写、知识库等功能，改稿逐段对比、由作者决定采纳。作品存储在本机文件夹与 SQLite 数据库，模型由用户自行配置（云端 API Key 或本地 Ollama）。Windows/macOS 提供安装包，GPL-3.0 开源，安装包未做代码签名或公证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 人物状态与关系按章取值的时间线，避免前后矛盾
-- 伏笔线索按到期章节提醒并写进提示词
-- 上下文按章组装，支持向量检索与可选重排模型
-- 支持 OpenAI 兼容、Gemini 原生、Anthropic 三种调用协议与本地模型
+- 章节蓝图、按章取值的人物时间线与伏笔到期提醒
+- 支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议及 Ollama 本地运行
+- 作品存本机（文件夹 + SQLite），本地优先
+- 导入 .txt/.md/.epub 原稿从下一章接着写
 
 ## 适用场景
 
-- 一章一章连载长篇小说或网文，管理人物与伏笔
-- 导入已有原稿或参考小说，续写或仿写
-- 配置本地模型离线写作，作品不出本机
+- 连载长篇网文时管理人物状态与伏笔
+- 让 AI 起草再逐段审稿修稿
+- 导入已有小说旧稿接着续写
+- 用 Ollama 全本地离线写作
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9:  书童（Pagekin）是一款免费开源的 AI 小说写作软件，适合在 Windows 和 macOS 上进行长篇小说和网文写作。
-> L11:  本地优先：作品存在你自己的电脑上。软件不带模型：接你自己的 API Key（DeepSeek、OpenAI、Gemini、智谱等），或用 Ollama 跑本地模型。
+> L7: **作者主导的开源 AI 长篇写作软件：你主笔，书童打下手。**
+> L33: - **本地优先，模型自选：** 作品存在本机的作品文件夹和 SQLite 数据库，支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议，可以用 Ollama 全本地运行。GPL-3.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `a88333d67b53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0fb00285d918` · [字段定义](../../DATASET.md)*

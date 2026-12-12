@@ -1,6 +1,6 @@
 # jammaru/sakutto
 
-⭐ 332 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jammaru/sakutto) · [官网](https://chrome.google.com/webstore/detail/mhlbjjijfkoghmcjndgdimhdlfkhadfl) · 个人维护 · 中文 README
+⭐ 337 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jammaru/sakutto) · [官网](https://chrome.google.com/webstore/detail/mhlbjjijfkoghmcjndgdimhdlfkhadfl) · 个人维护 · 中文 README
 
 **本地 LLM 驱动的浏览器翻译扩展：页面/PDF/字幕全离线翻译**
 

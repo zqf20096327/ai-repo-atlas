@@ -1,6 +1,6 @@
 # Nbill27/muse-opencode
 
-⭐ 19 · Python · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/muse-opencode) · 个人维护
+⭐ 21 · Python · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/muse-opencode) · 个人维护
 
 **把 muse.ai 网页聊天封装成 OpenAI 兼容 API 的本地中继**
 

@@ -1,6 +1,6 @@
 # modelcontextprotocol/ext-apps
 
-⭐ 3,229 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/modelcontextprotocol/ext-apps) · [官网](https://apps.extensions.modelcontextprotocol.io/) · 组织维护
+⭐ 3,231 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/modelcontextprotocol/ext-apps) · [官网](https://apps.extensions.modelcontextprotocol.io/) · 组织维护
 
 **为 MCP 工具构建内嵌聊天界面交互 UI 的协议规范与 SDK**
 

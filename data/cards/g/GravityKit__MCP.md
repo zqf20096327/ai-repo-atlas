@@ -1,6 +1,6 @@
 # GravityKit/MCP
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/GravityKit/MCP) · [官网](https://www.gravitykit.com/mcp/) · 组织维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/GravityKit/MCP) · [官网](https://www.gravitykit.com/mcp/) · 组织维护
 
 **MCP 服务器：让 AI 客户端操作 WordPress Gravity Forms 表单**
 

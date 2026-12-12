@@ -1,6 +1,6 @@
 # yaojingang/GEOFlow
 
-⭐ 4,283 · PHP · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yaojingang/GEOFlow) · [官网](https://www.geoflow.me) · 个人维护 · 中文 README
+⭐ 4,288 · PHP · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yaojingang/GEOFlow) · [官网](https://www.geoflow.me) · 个人维护 · 中文 README
 
 **面向企业官网团队的 GEO 内容生产与多站点分发系统**
 

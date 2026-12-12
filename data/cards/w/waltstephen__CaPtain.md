@@ -1,6 +1,6 @@
 # waltstephen/CaPtain
 
-⭐ 169 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/waltstephen/CaPtain) · 个人维护
+⭐ 170 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/waltstephen/CaPtain) · 个人维护
 
 **机器人 Code-as-Policy agent 的全开源后训练管线（SFT+RL）**
 

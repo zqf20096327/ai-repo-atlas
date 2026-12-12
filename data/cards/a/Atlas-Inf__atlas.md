@@ -1,6 +1,6 @@
 # Atlas-Inf/atlas
 
-⭐ 52 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
+⭐ 53 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
 
 **本地 LLM 推理引擎：在自有硬件上一条命令运行模型**
 

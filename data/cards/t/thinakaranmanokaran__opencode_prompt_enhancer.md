@@ -1,6 +1,6 @@
 # thinakaranmanokaran/opencode_prompt_enhancer
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thinakaranmanokaran/opencode_prompt_enhancer) · [官网](https://thinakaranmanokaran.github.io/opencode_prompt_enhancer/) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thinakaranmanokaran/opencode_prompt_enhancer) · [官网](https://thinakaranmanokaran.github.io/opencode_prompt_enhancer/) · 个人维护
 
 **OpenCode 的 /enhance 插件：把草稿改写为更精确的提示词**
 

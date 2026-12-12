@@ -1,6 +1,6 @@
 # paname-lib/paname
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护
 
 **评估 AI 模型训练数据记忆的隐私审计库**
 

@@ -1,6 +1,6 @@
 # notcoderhuman/resume-intelligence
 
-⭐ 17 · JavaScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/notcoderhuman/resume-intelligence)
+⭐ 18 · JavaScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/notcoderhuman/resume-intelligence)
 
 **给求职者的证据可溯简历-岗位匹配与技能差距分析工具**
 

@@ -1,6 +1,6 @@
 # JaydenTeoh/NextLat
 
-⭐ 222 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JaydenTeoh/NextLat) · [官网](https://jaydenteoh.github.io/blog/2026/nextlat) · 个人维护
+⭐ 221 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JaydenTeoh/NextLat) · [官网](https://jaydenteoh.github.io/blog/2026/nextlat) · 个人维护
 
 **NextLat 论文官方代码库：复现世界模型训练实验**
 

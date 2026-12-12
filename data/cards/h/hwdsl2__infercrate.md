@@ -1,6 +1,6 @@
 # hwdsl2/infercrate
 
-⭐ 11 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hwdsl2/infercrate) · [官网](https://infercrate.com) · 组织维护 · 中文 README
+⭐ 11 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/infercrate) · [官网](https://infercrate.com) · 组织维护 · 中文 README
 
 **基于 Ollama 的自托管本地 LLM 服务器 Docker 镜像**
 

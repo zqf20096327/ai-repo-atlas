@@ -1,6 +1,6 @@
 # UMass-Embodied-AGI/SyncWorld
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/UMass-Embodied-AGI/SyncWorld) · [官网](https://umass-embodied-agi.github.io/SyncWorld/) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/UMass-Embodied-AGI/SyncWorld) · [官网](https://umass-embodied-agi.github.io/SyncWorld/) · 组织维护
 
 **视觉校准世界模型：单一检查点零样本充当未见过环境的模拟器**
 

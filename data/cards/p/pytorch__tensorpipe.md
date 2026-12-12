@@ -1,6 +1,6 @@
 # pytorch/tensorpipe
 
-⭐ 290 · C++ · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/pytorch/tensorpipe) · 组织维护
+⭐ 289 · C++ · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/pytorch/tensorpipe) · 组织维护
 
 **面向张量的进程间点对点通信库，为机器学习传输富对象**
 

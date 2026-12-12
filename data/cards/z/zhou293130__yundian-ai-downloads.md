@@ -1,6 +1,6 @@
 # zhou293130/yundian-ai-downloads
 
-⭐ 12 · 推送 2026-12-06 · [GitHub](https://github.com/zhou293130/yundian-ai-downloads) · [官网](https://www.ai-yundian.com/) · 组织维护 · 中文 README
+⭐ 13 · 推送 2026-12-06 · [GitHub](https://github.com/zhou293130/yundian-ai-downloads) · [官网](https://www.ai-yundian.com/) · 组织维护 · 中文 README
 
 **面向电商商家的 Windows 自动化工作台：AI 生图与批量上架**
 

@@ -1,6 +1,6 @@
 # agentailor/fullstack-langgraph-nextjs-agent
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentailor/fullstack-langgraph-nextjs-agent) · 个人维护
+⭐ 136 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentailor/fullstack-langgraph-nextjs-agent) · 个人维护
 
 **基于 Next.js 与 LangGraph.js 的全栈 AI Agent 开发模板**
 

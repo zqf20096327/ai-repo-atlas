@@ -1,6 +1,6 @@
 # danielegrattarola/spektral
 
-⭐ 2,403 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/danielegrattarola/spektral) · [官网](https://graphneural.network) · 个人维护
+⭐ 2,402 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/danielegrattarola/spektral) · [官网](https://graphneural.network) · 个人维护
 
 **基于 Keras/TensorFlow 2 的图神经网络 Python 库**
 

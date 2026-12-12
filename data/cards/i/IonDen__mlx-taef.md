@@ -1,6 +1,6 @@
 # IonDen/mlx-taef
 
-⭐ 13 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/IonDen/mlx-taef) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/IonDen/mlx-taef) · 个人维护
 
 **Apple Silicon 上的微型扩散 VAE 解码器库：毫秒级潜空间预览与低内存解码**
 

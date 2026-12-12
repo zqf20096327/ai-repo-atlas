@@ -1,6 +1,6 @@
 # dashscope/dashscope-sdk-python
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dashscope/dashscope-sdk-python) · [官网](https://dashscope.github.io/dashscope-sdk-python/) · 组织维护 · 中文 README
+⭐ 85 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dashscope/dashscope-sdk-python) · [官网](https://dashscope.github.io/dashscope-sdk-python/) · 组织维护 · 中文 README
 
 **阿里云百炼（DashScope）官方 Python SDK 客户端**
 

@@ -1,6 +1,6 @@
 # agents-io/PokeClaw
 
-⭐ 1,189 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agents-io/PokeClaw) · 个人维护 · 中文 README
+⭐ 1,191 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agents-io/PokeClaw) · 个人维护 · 中文 README
 
 **在安卓手机本机运行 LLM 控制手机的 AI 代理应用**
 

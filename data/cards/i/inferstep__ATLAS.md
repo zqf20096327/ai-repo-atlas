@@ -1,10 +1,10 @@
 # inferstep/ATLAS
 
-⭐ 2,110 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/inferstep/ATLAS) · [官网](https://inferstep.com) · 组织维护
+⭐ 2,110 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/inferstep/ATLAS) · [官网](https://inferstep.com) · 组织维护 · 中文 README
 
-**本地编码 agent：让小模型在自己硬件上完成软件工作**
+**本地运行的开源编码 Agent：让小型模型在自有硬件完成软件工作**
 
-自托管的本地编码 agent，围绕 GGUF 小模型构建规划、候选生成、质量评分、沙箱测试与修复的系统层。组件包括 Bubbletea TUI 客户端、Go 编写的 agent 代理、多阶段 V3 生成管线、基于嵌入的能量评分 Lens，以及多语言沙箱执行环境。通过 llama-server 在消费级 GPU 上做量化推理，无需托管 API 或第三方 key。README 声明状态为实验性，3.1 版本存在已知缺陷，官方基准数字已撤回。
+ATLAS 是一个自托管的本地编码 Agent，围绕紧凑开源模型（GGUF）构建：atlas-tui 终端聊天客户端、atlas-proxy 代理循环（工具路由、GBNF 语法约束、安全限额）、V3 多阶段代码生成管线（PlanSearch、DivSampling、Budget Forcing、PR-CoT 修复、沙箱验证循环）、Geometric Lens 候选打分与沙箱构建验证。推理由本地 llama-server 完成，单张消费级 GPU 运行，无需托管 API 或第三方 API key。README 标注 3.1 线存在已知验证缺陷，基准数字已撤回。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- V3 多阶段管线：PlanSearch 规划、DivSampling 多候选、PR-CoT 自修复与沙箱迭代
-- Geometric Lens 基于模型自身嵌入做候选评分，无需外部 oracle
-- 支持 NVIDIA CUDA、AMD ROCm、Apple Metal、Vulkan 与 CPU 的 GGUF 量化推理
-- 沙箱默认禁止外网（ATLAS_SANDBOX_NET_INTERNAL=true）
+- V3 多阶段管线：规划、多样化候选生成、预算分配与 PR-CoT 修复
+- Geometric Lens 基于模型自身嵌入的候选打分，支持本地训练与在环重训
+- 沙箱内编译、测试与修复，支持 Python/Rust/Go/C/Shell 等多语言
+- GPU 加速量化推理覆盖 NVIDIA CUDA、AMD ROCm、Apple Metal 与 Vulkan
 
 ## 适用场景
 
-- 在无 API key 的本地硬件上运行编码 agent 完成代码修改
-- 为自托管模型构建生成-验证-修复的闭环工作流
-- 针对自有工作负载训练 Lens 与 ASA 校准工件
+- 在自有 GPU 上用小型开源模型处理真实代码编辑任务
+- 生成的代码先在隔离沙箱编译测试后再接受
+- 为其他 GGUF 模型训练 Lens 打分与 ASA 校准工件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L26: **ATLAS is a local coding agent that brings frontier-style reasoning and verification to compact open models.** It 
-> L33: * **Run your own model.** Use a compatible GGUF model on NVIDIA, AMD, Apple Silicon, Vulkan, or CPU-supported hardw
-> L73: 3. **V3 Pipeline** - multi-phase code generation; turns a single prompt into a verified candidate.
+> L63: 1. **atlas-tui** - native Bubbletea terminal UI; the canonical chat client. Type `atlas` in any project directory t
+> L92: 6. **llama-server** - local LLM inference on one consumer GPU.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1734a5f99ccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a069490a89a7` · [字段定义](../../DATASET.md)*

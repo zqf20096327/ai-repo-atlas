@@ -1,10 +1,10 @@
 # youssofal/MTPLX
 
-⭐ 3,010 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
+⭐ 3,019 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
 
-**Apple Silicon 本地 LLM 推理引擎与 Mac 应用，提供 MTP 加速**
+**在 Apple Silicon Mac 上本地运行 Qwen 等 LLM 的推理引擎**
 
-MTPLX 是面向 Apple Silicon Mac 的本地推理引擎，以原生应用与 CLI 分发，内置 C++/Metal 推理路径，支持 Qwen 4 35B-A3B、Flash Next 125B、Inkling 2 Mini 等模型的下载与运行。机制上默认无损输出（全精度 KV cache、经拒绝采样校验的投机解码），提供默认关闭的 S-Mode 提速开关；应用自动检测内存并推荐模型档位，通过 OpenAI/Anthropic 兼容 API 在本地端口供客户端接入。限制：仅支持 Apple Silicon（M1+）与 macOS 14+，不同模型档位有最低内存要求。
+MTPLX 提供 macOS 原生应用与 CLI，以自研 C++/Metal 引擎在 M1–M5 Apple Silicon 上运行 Qwen 4 35B-A3B、Qwen 3.8 Flash Next 125B、Inkling 2 Mini 等模型。默认无损执行（全精度 KV cache、DFlash2 块草稿、经拒绝采样验证的 MTP 投机解码），S-Mode 为默认关闭的可选开关。内置 `mtplx serve` 兼容 OpenAI/Anthropic API，供 Claude Code、Cursor 等客户端接入；应用按内存自动推荐模型档位。仅支持 macOS 14+ 的 Apple Silicon。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ MTPLX 是面向 Apple Silicon Mac 的本地推理引擎，以原生应用与 CLI
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- C++/Metal 引擎支持 M1 至 M5 Ultra 的 Apple Silicon Mac
-- 默认无损推理：全精度 KV cache + 经拒绝采样验证的 MTP 投机解码
-- Mac 应用自动检测硬件、按内存推荐并下载模型，CLI 提供 serve/pull/start 命令
-- 本地 OpenAI/Anthropic 兼容 API 端点，可接入 OpenCode、Claude Code、Cursor 等客户端
+- 自研 C++/Metal 引擎覆盖 M1 至 M5 Ultra，去 Python 化的解码/草稿/验证循环
+- 无损 MTP 投机解码：拒绝采样+残差校正，无第二草稿模型
+- S-Mode 为单开关选项（默认关闭），INT8 prefill/KV cache 换速度
+- 内置 Anthropic/OpenAI 兼容本地服务端，支持 Claude Code/Codex/Cursor 等客户端
 
 ## 适用场景
 
-- 在 Mac 上本地运行 Qwen/Inkling 等模型做编码与视觉任务
-- 为 Claude Code、Cursor 等编程客户端提供本地推理后端
-- 按自身 Mac 内存选择合适的模型精度档位
+- 在 M 系列芯片 Mac 上本地跑大模型写代码
+- 把本地模型接入 Claude Code/OpenCode/Cursor 等编码客户端
+- 按统一内存大小（16–256GB）选择适配的模型量化包
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ MTPLX 是面向 Apple Silicon Mac 的本地推理引擎，以原生应用与 CLI
 
 > L11: MTPLX is the project that brought native multi-token prediction (MTP) to the Mac, rebuilt in custom C++ and Metal f
 > L111: Then point OpenCode, Pi, Hermes, Claude Code, Cline, Cursor or anything that speaks the OpenAI or Anthropic API at
-> L72: Requirements: Apple Silicon (M1 or newer), macOS 14+. The app and CLI use
+> L66: brew install youssofal/mtplx/mtplx
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7b36cfb36dbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `bf04bdb77339` · [字段定义](../../DATASET.md)*

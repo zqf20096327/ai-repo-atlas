@@ -1,6 +1,6 @@
 # SAOS-3624/dsh-see-now
 
-⭐ 851 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAOS-3624/dsh-see-now) · 个人维护 · 中文 README
+⭐ 853 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SAOS-3624/dsh-see-now) · 个人维护 · 中文 README
 
 **让 DSH 里的 AI 实时看屏幕：按变化筛帧省 token**
 

@@ -1,6 +1,6 @@
 # KhiopsML/khiops
 
-⭐ 79 · C++ · BSD-3-Clause-Clear · 推送 2026-12-10 · [GitHub](https://github.com/KhiopsML/khiops) · [官网](https://khiops.org) · 组织维护
+⭐ 80 · C++ · BSD-3-Clause-Clear · 推送 2026-12-11 · [GitHub](https://github.com/KhiopsML/khiops) · [官网](https://khiops.org) · 组织维护
 
 **面向数据科学的监督/无监督 AutoML 工具套件**
 

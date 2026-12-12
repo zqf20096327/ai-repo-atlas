@@ -1,6 +1,6 @@
 # halalboro/fpga-accelerators
 
-⭐ 16 · C++ · 推送 2025-12-16 · [GitHub](https://github.com/halalboro/fpga-accelerators) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **FPGA 视觉加速器开发教程与资源汇编（Vitis-AI 工具流）**
 

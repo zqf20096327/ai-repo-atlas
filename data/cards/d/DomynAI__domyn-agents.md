@@ -1,6 +1,6 @@
 # DomynAI/domyn-agents
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
 
 **Python/YAML 构建与运行 AI agent 的框架与终端客户端**
 

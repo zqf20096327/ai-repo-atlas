@@ -1,6 +1,6 @@
 # maidis/awesome-machine-translation
 
-⭐ 203 · CC0-1.0 · 推送 2026-10-07 · [GitHub](https://github.com/maidis/awesome-machine-translation) · 个人维护
+⭐ 202 · CC0-1.0 · 推送 2026-10-07 · [GitHub](https://github.com/maidis/awesome-machine-translation) · 个人维护
 
 **机器翻译框架、库、软件与论文的策展清单**
 

@@ -1,6 +1,6 @@
 # Djarvur/go-ultimate
 
-⭐ 33 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Djarvur/go-ultimate) · [官网](https://github.com/Djarvur/cc-mplace) · 个人维护
+⭐ 33 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Djarvur/go-ultimate) · [官网](https://github.com/Djarvur/cc-mplace) · 个人维护
 
 **面向 AI 编码代理的 Go 开发技能包（SKILL.md 格式）**
 

@@ -1,6 +1,6 @@
 # Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification
 
-⭐ 29 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification) · 个人维护
 
 **核查 LLM agent 对 PyTorch 训练代码修复的诊断与验证工具**
 

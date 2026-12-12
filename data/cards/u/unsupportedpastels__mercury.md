@@ -1,6 +1,6 @@
 # unsupportedpastels/mercury
 
-⭐ 62 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/unsupportedpastels/mercury) · 个人维护
+⭐ 62 · Kotlin · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unsupportedpastels/mercury) · 个人维护
 
 **Hermes Agent 的非官方开源移动客户端（Android + iOS）**
 

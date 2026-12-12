@@ -1,6 +1,6 @@
 # Silk-Compute/silkcompute-cli
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Silk-Compute/silkcompute-cli) · [官网](https://silkcompute.com) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Silk-Compute/silkcompute-cli) · [官网](https://silkcompute.com) · 组织维护
 
 **一行命令把 Silk Compute 模型接入本地编程 Agent**
 

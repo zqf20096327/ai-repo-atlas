@@ -1,6 +1,6 @@
 # tavern-labs-ai/persona-ai-sdk
 
-⭐ 172 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tavern-labs-ai/persona-ai-sdk) · [官网](https://www.npmjs.com/package/ai-persona-sdk) · 组织维护
+⭐ 171 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tavern-labs-ai/persona-ai-sdk) · [官网](https://www.npmjs.com/package/ai-persona-sdk) · 组织维护
 
 **给开发者的 AI 角色人设 SDK：内置人设卡、持久记忆与模型适配器**
 

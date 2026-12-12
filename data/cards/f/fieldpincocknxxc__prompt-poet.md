@@ -1,6 +1,6 @@
 # fieldpincocknxxc/prompt-poet
 
-⭐ 33 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fieldpincocknxxc/prompt-poet) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fieldpincocknxxc/prompt-poet) · 组织维护
 
 **低代码 LLM 提示词模板库：YAML+Jinja2、token 计数与缓存感知截断**
 

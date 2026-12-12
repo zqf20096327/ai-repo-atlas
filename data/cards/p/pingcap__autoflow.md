@@ -1,6 +1,6 @@
 # pingcap/autoflow
 
-⭐ 2,994 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
+⭐ 2,991 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
 
 **基于 GraphRAG 的对话式知识库工具，供网站构建问答搜索**
 

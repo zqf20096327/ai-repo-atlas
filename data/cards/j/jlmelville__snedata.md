@@ -1,6 +1,6 @@
 # jlmelville/snedata
 
-⭐ 13 · R · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/jlmelville/snedata) · [官网](http://jlmelville.github.io/snedata/) · 个人维护
+⭐ 13 · R · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/jlmelville/snedata) · [官网](http://jlmelville.github.io/snedata/) · 个人维护
 
 **R 包：生成/获取降维方法用的模拟与经典数据集**
 

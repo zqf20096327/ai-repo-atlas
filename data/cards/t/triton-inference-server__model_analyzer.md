@@ -1,6 +1,6 @@
 # triton-inference-server/model_analyzer
 
-⭐ 532 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/triton-inference-server/model_analyzer) · 组织维护
+⭐ 531 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/triton-inference-server/model_analyzer) · 组织维护
 
 **CLI 工具：为 Triton 推理服务模型搜索最优配置并生成报告**
 

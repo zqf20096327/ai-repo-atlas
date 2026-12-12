@@ -1,6 +1,6 @@
 # sheldon123z/Zotero-Notion-Paper-Flow
 
-⭐ 79 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/sheldon123z/Zotero-Notion-Paper-Flow) · 个人维护 · 中文 README
+⭐ 80 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/sheldon123z/Zotero-Notion-Paper-Flow) · 个人维护 · 中文 README
 
 **自动抓取 HuggingFace/arXiv 论文并 LLM 总结同步到 Notion/Zotero 的工具**
 

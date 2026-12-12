@@ -1,6 +1,6 @@
 # vibestackdev/vibe-stack
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibestackdev/vibe-stack) · [官网](https://vibestack0.gumroad.com/l/vibe-stack) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vibestackdev/vibe-stack) · [官网](https://vibestack0.gumroad.com/l/vibe-stack) · 个人维护
 
 **带 29 条架构规则的 Next.js 15 + Supabase 样板，约束 AI 编码助手**
 

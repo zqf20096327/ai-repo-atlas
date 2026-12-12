@@ -1,6 +1,6 @@
 # Onelevenvy/flock
 
-⭐ 1,131 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Onelevenvy/flock) · 个人维护 · 中文 README
+⭐ 1,132 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Onelevenvy/flock) · 个人维护 · 中文 README
 
 **给开发者/用户的桌面多 Agent 编排器：可视化工作流与沙箱执行**
 

@@ -1,6 +1,6 @@
 # CoderLuii/HolyClaude
 
-⭐ 2,691 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
+⭐ 2,688 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
 
 **容器化 AI 编码工作站：Claude Code+Web UI+多 CLI 一键启动**
 

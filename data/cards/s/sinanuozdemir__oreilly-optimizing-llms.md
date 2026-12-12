@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-optimizing-llms
 
-⭐ 87 · Jupyter Notebook · 推送 2025-12-16 · [GitHub](https://github.com/sinanuozdemir/oreilly-optimizing-llms) · [官网](https://www.oreilly.com/live-events/optimizing-llms-with-fine-tuning-and-prompt-engineering/0642572011351) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **O'Reilly LLM 微调与提示工程课程配套代码集**
 

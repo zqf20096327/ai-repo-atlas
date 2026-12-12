@@ -1,6 +1,6 @@
 # sobranie2406/modureader
 
-⭐ 701 · Dart · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sobranie2406/modureader) · [官网](https://github.com/sobranie2406/modureader/releases/latest) · 个人维护 · 中文 README
+⭐ 713 · Dart · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sobranie2406/modureader) · [官网](https://github.com/sobranie2406/modureader/releases/latest) · 个人维护 · 中文 README
 
 **开源跨平台电子书/PDF 阅读器，带 AI 阅读与 OCR**
 

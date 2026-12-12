@@ -1,6 +1,6 @@
 # CharlieJamesGwapo/project-memory-mcp
 
-⭐ 4 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CharlieJamesGwapo/project-memory-mcp) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CharlieJamesGwapo/project-memory-mcp) · 个人维护
 
 **本地 Rust+SQLite 项目记忆 MCP 服务器：跨 AI 会话留存项目决策与上下文**
 

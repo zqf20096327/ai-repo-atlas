@@ -1,6 +1,6 @@
 # COSS-India/VoicEra
 
-⭐ 325 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/COSS-India/VoicEra) · [官网](https://voicera.mintlify.app/docs/guides) · 组织维护
+⭐ 325 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/COSS-India/VoicEra) · [官网](https://voicera.mintlify.app/docs/guides) · 组织维护
 
 **自托管语音 AI 平台：组合 STT/TTS/LLM 与电话构建语音代理**
 

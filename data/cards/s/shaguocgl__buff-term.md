@@ -1,6 +1,6 @@
 # shaguocgl/buff-term
 
-⭐ 27 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
+⭐ 26 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
 
 **带 AI Agent 与 MCP 服务器能力的桌面 SSH 运维工具**
 

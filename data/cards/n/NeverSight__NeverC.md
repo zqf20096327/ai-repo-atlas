@@ -1,6 +1,6 @@
 # NeverSight/NeverC
 
-⭐ 112 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/NeverSight/NeverC) · 组织维护 · 中文 README
+⭐ 114 · C · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/NeverSight/NeverC) · 组织维护 · 中文 README
 
 **面向安全研究的 AI 友好 C23 编译器，基于 LLVM**
 

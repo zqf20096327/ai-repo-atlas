@@ -1,6 +1,6 @@
 # tumourlove/monolith
 
-⭐ 392 · C++ · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tumourlove/monolith) · [官网](https://github.com/tumourlove/monolith/wiki) · 个人维护
+⭐ 393 · C++ · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tumourlove/monolith) · [官网](https://github.com/tumourlove/monolith/wiki) · 个人维护
 
 **UE5 编辑器 MCP 插件：让 AI 助手读写蓝图/材质/动画等项目资源**
 

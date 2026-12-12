@@ -1,6 +1,6 @@
 # axisvela/praxo-core-php
 
-⭐ 3 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
+⭐ 3 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
 
 **给 PHP 应用内嵌的 AI agent 框架：策略、工具、事件与检查点**
 

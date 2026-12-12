@@ -1,6 +1,6 @@
 # ysunyang4/Nexus
 
-⭐ 544 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ysunyang4/Nexus) · [官网](https://blog.ycu.de5.net) · 个人维护
+⭐ 548 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ysunyang4/Nexus) · [官网](https://blog.ycu.de5.net) · 个人维护
 
 **给 AI 客户端用的本地执行层：任务、记忆与回滚存于本机**
 

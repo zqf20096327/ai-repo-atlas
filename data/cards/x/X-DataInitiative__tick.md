@@ -1,6 +1,6 @@
 # X-DataInitiative/tick
 
-⭐ 650 · Python · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/X-DataInitiative/tick) · [官网](https://x-datainitiative.github.io/tick/) · 组织维护
+⭐ 651 · Python · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/X-DataInitiative/tick) · [官网](https://x-datainitiative.github.io/tick/) · 组织维护
 
 **面向时间依赖建模的 Python 统计学习库**
 

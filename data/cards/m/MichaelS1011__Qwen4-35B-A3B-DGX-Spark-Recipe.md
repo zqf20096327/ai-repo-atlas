@@ -1,6 +1,6 @@
 # MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
 
 **在 DGX Spark 上本地运行 Qwen4-35B-A3B 的实测调优配方**
 

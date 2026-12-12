@@ -1,6 +1,6 @@
 # Strategic-Automation/violin
 
-⭐ 173 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
 
 **给 Hermes Agent 用的受监督渗透测试配置档案**
 

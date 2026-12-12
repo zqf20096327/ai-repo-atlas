@@ -1,6 +1,6 @@
 # microsoft/PyRIT
 
-⭐ 5,335 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/PyRIT) · [官网](https://microsoft.github.io/PyRIT/) · 组织维护
+⭐ 5,340 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/PyRIT) · [官网](https://microsoft.github.io/PyRIT/) · 组织维护
 
 **微软开源的生成式 AI 红队测试工具包**
 

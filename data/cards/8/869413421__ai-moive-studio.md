@@ -1,6 +1,6 @@
 # 869413421/ai-moive-studio
 
-⭐ 1,684 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/869413421/ai-moive-studio) · [官网](https://aicon-studio.com) · 个人维护 · 中文 README
+⭐ 1,687 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/869413421/ai-moive-studio) · [官网](https://aicon-studio.com) · 个人维护 · 中文 README
 
 **面向创作者的自然语言驱动无限画布 AI 视频创作工作台**
 

@@ -1,10 +1,10 @@
 # simonw/llm
 
-⭐ 13,007 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/simonw/llm) · [官网](https://llm.datasette.io) · 个人维护
+⭐ 12,998 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/simonw/llm) · [官网](https://llm.datasette.io) · 个人维护
 
-**开发者在命令行与 Python 中调用多家大语言模型的 CLI 工具**
+**命令行调用多家大语言模型的 CLI 工具与 Python 库**
 
-LLM 是一个 CLI 工具兼 Python 库，用于从命令行运行 prompt、发起聊天、存储历史到 SQLite、生成与保存 embeddings、从文本和图像提取结构化内容，并允许模型执行工具。通过插件机制接入不同厂商 API 与本地模型，可对接任意 OpenAI 兼容端点（如 LM Studio）。提供 pip、Homebrew、pipx、uv 等安装方式，模型密钥通过 llm keys set 配置。
+LLM 是一个 CLI 工具和 Python 库，用于从命令行访问 OpenAI、Anthropic、Gemini、Qwen、Kimi、DeepSeek、Mistral 等数十个大语言模型，支持远程 API 与本地运行模型两种方式。核心机制：通过插件体系接入各提供商（llm-gemini、llm-ollama 等），将提示与响应存入 SQLite，支持生成嵌入、从文本和图像提取结构化内容、授予模型工具执行能力、本地 OpenAI 兼容端点直连。安装支持 pip/Homebrew/pipx/uv。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ LLM 是一个 CLI 工具兼 Python 库，用于从命令行运行 prompt、发�
 
 ## 能力要点
 
-- CLI 与 Python 库双形态，prompt 与对话结果可存入 SQLite
-- 插件机制接入 Gemini、Anthropic、Ollama 本地模型等
-- 支持 embeddings 生成、结构化内容提取与工具执行
-- 可对任意 OpenAI 兼容 Chat Completions 端点发 prompt
+- 单一 CLI 访问数十家模型提供商，插件化扩展
+- 提示与响应持久化到 SQLite，支持生成嵌入
+- 支持工具调用（tools）与结构化数据提取（schemas）
+- 支持本地模型：OpenAI 兼容端点与 Ollama 插件
 
 ## 适用场景
 
-- 在终端直接向 GPT/Gemini/本地模型提问或对话
-- 把模型响应持久化到 SQLite 供后续分析
-- 为本机运行的模型生成 embeddings 做检索
-- 让模型在终端中调用工具完成任务
+- 在终端里直接向不同厂商的大模型发送提示并保存历史
+- 用本地 Ollama 模型离线运行命令行提示
+- 从文本和图像中提取结构化数据并存库
+- 为模型配置工具执行能力，构建命令行自动化流程
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ LLM 是一个 CLI 工具兼 Python 库，用于从命令行运行 prompt、发�
 ## 证据(README 行号)
 
 > L11: A CLI tool and Python library for interacting with **OpenAI**, **Anthropic’s Claude**, **Google’s Gemini**, **Qwen*
-> L15: With LLM you can:
-> L26: First, install LLM using `pip` or Homebrew or `pipx` or `uv`:
+> L17: - Run prompts from the command-line
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f88ead707ffd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `120a35d06077` · [字段定义](../../DATASET.md)*

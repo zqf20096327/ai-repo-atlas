@@ -1,6 +1,6 @@
 # JNPRAutomate/fw-skills-share
 
-⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
 
 **为防火墙工程师提供 34 个 agent 技能：解析、审计、转换配置与合规映射**
 

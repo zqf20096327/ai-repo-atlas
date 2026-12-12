@@ -1,6 +1,6 @@
 # video-db/Director
 
-⭐ 1,606 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/video-db/Director) · [官网](https://chat.videodb.io) · 组织维护
+⭐ 1,607 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/video-db/Director) · [官网](https://chat.videodb.io) · 组织维护
 
 **构建视频 AI Agent 的框架：搜索、剪辑、生成等视频工作流**
 

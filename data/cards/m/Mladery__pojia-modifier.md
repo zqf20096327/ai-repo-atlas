@@ -1,6 +1,6 @@
 # Mladery/pojia-modifier
 
-⭐ 133 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Mladery/pojia-modifier) · 个人维护 · 中文 README
+⭐ 136 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Mladery/pojia-modifier) · 个人维护 · 中文 README
 
 **给本机 20 个 AI 客户端统一替换内置提示词的修改工具**
 

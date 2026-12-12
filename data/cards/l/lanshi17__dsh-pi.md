@@ -1,6 +1,6 @@
 # lanshi17/dsh-pi
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lanshi17/dsh-pi) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lanshi17/dsh-pi) · 个人维护 · 中文 README
 
 **DeepSeek Harness 代理的 omp 风格终端 TUI 皮肤与扩展**
 

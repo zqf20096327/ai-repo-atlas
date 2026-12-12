@@ -1,6 +1,6 @@
 # paulilaaso/luova
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/paulilaaso/luova) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/paulilaaso/luova) · 个人维护
 
 **面向设计/前端开发者的本地 AI 无限画布，生成 React 代码**
 

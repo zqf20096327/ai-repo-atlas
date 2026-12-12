@@ -1,6 +1,6 @@
 # flwrlabs/flower
 
-⭐ 7,242 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/flwrlabs/flower) · [官网](https://flower.ai) · 组织维护
+⭐ 7,242 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/flwrlabs/flower) · [官网](https://flower.ai) · 组织维护
 
 **面向构建联邦 AI 系统的开源框架**
 

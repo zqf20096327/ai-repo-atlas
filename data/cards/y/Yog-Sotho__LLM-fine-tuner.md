@@ -1,6 +1,6 @@
 # Yog-Sotho/LLM-fine-tuner
 
-⭐ 38 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Yog-Sotho/LLM-fine-tuner) · [官网](https://yog-sotho.github.io/LLM-fine-tuner/) · 个人维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Yog-Sotho/LLM-fine-tuner) · [官网](https://yog-sotho.github.io/LLM-fine-tuner/) · 个人维护
 
 **无代码 LLM 微调工具：上传数据点击训练得到可导出模型**
 

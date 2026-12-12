@@ -1,6 +1,6 @@
 # yangchen0226/lingo-ai
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
 
 **给产品经理托管 AI 生成的 HTML 原型，并提供批注、PRD 与 MCP 接入**
 

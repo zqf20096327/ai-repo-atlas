@@ -1,6 +1,6 @@
 # koala73/worldmonitor
 
-⭐ 92,456 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/koala73/worldmonitor) · [官网](https://www.worldmonitor.app) · 个人维护
+⭐ 93,089 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/koala73/worldmonitor) · [官网](https://www.worldmonitor.app) · 个人维护
 
 **实时全球情报仪表盘：地缘政治、冲突、市场与国家风险监控**
 

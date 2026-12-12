@@ -1,6 +1,6 @@
 # MikkoParkkola/mcp-gateway
 
-⭐ 94 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
+⭐ 95 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
 
 **自托管 MCP 网关：为 AI 客户端聚合工具目录并按需调用**
 

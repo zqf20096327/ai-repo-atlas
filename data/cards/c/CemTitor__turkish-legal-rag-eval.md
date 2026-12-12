@@ -1,6 +1,6 @@
 # CemTitor/turkish-legal-rag-eval
 
-⭐ 3 · Python · 推送 2026-12-10 · [GitHub](https://github.com/CemTitor/turkish-legal-rag-eval) · 个人维护
+⭐ 3 · Python · 推送 2026-12-11 · [GitHub](https://github.com/CemTitor/turkish-legal-rag-eval) · 个人维护
 
 **土耳其法律条文 RAG 问答与检索评测基础设施**
 

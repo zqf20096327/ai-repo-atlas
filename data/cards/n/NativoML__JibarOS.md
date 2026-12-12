@@ -1,6 +1,6 @@
 # NativoML/JibarOS
 
-⭐ 30 · Shell · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/NativoML/JibarOS) · [官网](https://github.com/Jibar-OS/JibarOS) · 组织维护
+⭐ 31 · Shell · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/NativoML/JibarOS) · [官网](https://github.com/Jibar-OS/JibarOS) · 组织维护
 
 **Android 16 fork：把 12 项端侧 AI 能力做成平台级共享运行时**
 

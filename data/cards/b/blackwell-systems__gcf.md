@@ -1,6 +1,6 @@
 # blackwell-systems/gcf
 
-⭐ 64 · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/blackwell-systems/gcf) · [官网](http://www.gcformat.com/) · 组织维护 · 中文 README
+⭐ 64 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/blackwell-systems/gcf) · [官网](http://www.gcformat.com/) · 组织维护 · 中文 README
 
 **面向 LLM agent 的结构化数据序列化格式与多语言编解码 SDK**
 

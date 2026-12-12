@@ -1,6 +1,6 @@
 # aramis-lab/clinica
 
-⭐ 300 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/aramis-lab/clinica) · [官网](https://aramislab.paris.inria.fr/clinica/docs/public/latest) · 组织维护
+⭐ 300 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aramis-lab/clinica) · [官网](https://aramislab.paris.inria.fr/clinica/docs/public/latest) · 组织维护
 
 **临床神经影像研究软件平台：BIDS 转换与处理流水线**
 

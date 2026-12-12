@@ -1,6 +1,6 @@
 # google/doubleml-pipeline
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google/doubleml-pipeline) · [官网](https://pypi.org/project/doubleml-pipeline/) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google/doubleml-pipeline) · [官网](https://pypi.org/project/doubleml-pipeline/) · 组织维护
 
 **营销分析者的因果推断自动化库：估计促销/定价/媒体的增量效果与 ROI**
 

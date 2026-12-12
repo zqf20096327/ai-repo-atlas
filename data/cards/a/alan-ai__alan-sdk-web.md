@@ -1,6 +1,6 @@
 # alan-ai/alan-sdk-web
 
-⭐ 2,422 · 推送 2026-10-30 · [GitHub](https://github.com/alan-ai/alan-sdk-web) · [官网](https://alan.app/) · 组织维护
+⭐ 2,420 · 推送 2026-10-30 · [GitHub](https://github.com/alan-ai/alan-sdk-web) · [官网](https://alan.app/) · 组织维护
 
 **将 Alan AI 生成式智能体嵌入 Web 应用的官方 SDK**
 

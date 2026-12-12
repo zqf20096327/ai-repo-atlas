@@ -1,6 +1,6 @@
 # TelivityAI/careerops
 
-⭐ 52 · JavaScript · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/TelivityAI/careerops) · 组织维护
+⭐ 53 · JavaScript · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/TelivityAI/careerops) · 组织维护
 
 **本地优先的求职与职业记录应用：成果记忆、简历、面试、offer 一体**
 

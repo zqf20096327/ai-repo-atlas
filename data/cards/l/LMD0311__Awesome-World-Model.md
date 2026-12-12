@@ -1,10 +1,10 @@
 # LMD0311/Awesome-World-Model
 
-⭐ 2,308 · 推送 2026-12-10 · [GitHub](https://github.com/LMD0311/Awesome-World-Model) · [官网](https://arxiv.org/abs/2502.10498) · 组织维护
+⭐ 2,308 · 推送 2026-12-12 · [GitHub](https://github.com/LMD0311/Awesome-World-Model) · [官网](https://arxiv.org/abs/2502.10498) · 组织维护
 
-**面向自动驾驶研究者的世界模型论文追踪清单**
+**自动驾驶（含机器人）世界模型论文追踪清单**
 
-作为其综述论文的补充资料库，该仓库记录、追踪并组织近年世界模型方法论文，覆盖自动驾驶与机器人方向。内容按 Workshop 与 Challenge、原始论文、技术博客/视频、综述、按年份分类的论文列表组织，每条附论文/代码/项目页链接，接受社区通过 PR 与 issue 补充遗漏论文。附 BibTeX 引用信息。
+作为配套 survey 的文献记录仓库，收集并跟踪面向自动驾驶与机器人的世界模型方法论文：条目按原始论文、技术博客/视频、综述、年份组织，每条附论文/代码/项目页链接，并汇总 CVPR 等相关 Workshop & Challenge 信息。维护者接受 pull request 与 issue 补充被忽略的论文，仓库本身不含可运行代码或安装流程，读者为该领域研究者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 记录并追踪自动驾驶与机器人方向的世界模型论文
-- 组织 CVPR 等世界模型相关 Workshop 与 Challenge 信息
-- 收录综述、技术博客与视频等多类型资料
-- 接受社区 PR 与 issue 补充条目
+- 收录自动驾驶与机器人领域的世界模型论文并持续跟踪
+- 配套作者发表的 Comprehensive Survey（提供 BibTeX 引用）
+- 汇总 OpenDriveLab、WorldModelBench 等 Workshop & Challenge 信息
+- 接受 PR 与 issue 补充条目
 
 ## 适用场景
 
-- 查找自动驾驶世界模型方向的论文与代码链接
-- 跟踪世界模型领域最新会议论文
-- 撰写相关综述时收集参考资料
+- 调研自动驾驶世界模型方向的最新论文
+- 查找某篇世界模型工作的代码或项目页入口
+- 了解相关竞赛与 workshop 议题
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `451e7bd2093d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fedd817755b4` · [字段定义](../../DATASET.md)*

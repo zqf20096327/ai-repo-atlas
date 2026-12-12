@@ -1,6 +1,6 @@
 # ncoevoet/facet
 
-⭐ 440 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 个人维护
+⭐ 443 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 个人维护
 
 **本地照片打分与选片引擎：评分、整理并浏览照片库**
 

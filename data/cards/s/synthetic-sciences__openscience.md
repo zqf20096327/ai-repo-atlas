@@ -1,6 +1,6 @@
 # synthetic-sciences/openscience
 
-⭐ 4,495 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/synthetic-sciences/openscience) · [官网](https://openscience.sh) · 组织维护
+⭐ 4,496 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/synthetic-sciences/openscience) · [官网](https://openscience.sh) · 组织维护
 
 **科研工作台的 AI 研究 agent：读文献、跑实验、写报告**
 

@@ -1,6 +1,6 @@
 # slashman413/cowork
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
 
 **给多 agent CLI 用户的自托管任务队列与 MCP 控制面**
 

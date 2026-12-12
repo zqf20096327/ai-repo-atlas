@@ -1,6 +1,6 @@
 # hexeosis-prime/nightshift
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/hexeosis-prime/nightshift) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/hexeosis-prime/nightshift) · 个人维护
 
 **本地 ComfyUI 音乐视频生成流水线，可由 agent 经 MCP 驱动**
 

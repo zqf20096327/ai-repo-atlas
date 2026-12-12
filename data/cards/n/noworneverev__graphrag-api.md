@@ -1,6 +1,6 @@
 # noworneverev/graphrag-api
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 113 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/noworneverev/graphrag-api) · 个人维护
 
 **将 Microsoft GraphRAG 封装为 FastAPI 查询服务的 API 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

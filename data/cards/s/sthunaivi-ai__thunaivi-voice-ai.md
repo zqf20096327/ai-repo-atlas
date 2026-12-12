@@ -1,6 +1,6 @@
 # sthunaivi-ai/thunaivi-voice-ai
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sthunaivi-ai/thunaivi-voice-ai) · [官网](https://thunaivi.io/voice-ai/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sthunaivi-ai/thunaivi-voice-ai) · [官网](https://thunaivi.io/voice-ai/) · 个人维护
 
 **给中小商家用的自托管泰米尔语 AI 电话接线员**
 

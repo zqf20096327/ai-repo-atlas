@@ -1,6 +1,6 @@
 # ollama/ollama-python
 
-⭐ 10,794 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ollama/ollama-python) · [官网](https://ollama.com) · 组织维护
+⭐ 10,799 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ollama/ollama-python) · [官网](https://ollama.com) · 组织维护
 
 **Python 开发者接入 Ollama 运行本地/云端模型的官方库**
 

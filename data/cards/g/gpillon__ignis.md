@@ -1,6 +1,6 @@
 # gpillon/ignis
 
-⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
+⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
 **面向编码 agent 的单卡 NVIDIA RTX 推理引擎，提供 OpenAI 兼容 API**
 

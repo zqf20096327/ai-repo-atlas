@@ -1,6 +1,6 @@
 # SamBroomy/is-it-slop
 
-⭐ 18 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
 
 **检测文本是否为 AI 生成的轻量分类器（Rust 二进制+多语言绑定）**
 

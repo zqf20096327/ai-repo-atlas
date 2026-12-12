@@ -1,6 +1,6 @@
 # sacdallago/biotrainer
 
-⭐ 56 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sacdallago/biotrainer) · [官网](https://biocentral.cloud/app) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sacdallago/biotrainer) · [官网](https://biocentral.cloud/app) · 个人维护
 
 **蛋白质机器学习框架：简化蛋白质预测模型训练与评测**
 

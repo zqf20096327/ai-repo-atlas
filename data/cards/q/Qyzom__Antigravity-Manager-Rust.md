@@ -1,6 +1,6 @@
 # Qyzom/Antigravity-Manager-Rust
 
-⭐ 4 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Qyzom/Antigravity-Manager-Rust) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Qyzom/Antigravity-Manager-Rust) · 个人维护
 
 **为 AI 编码工具提供多账号配额管理的 API 网关**
 

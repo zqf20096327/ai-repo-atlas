@@ -1,6 +1,6 @@
 # Blivius/dispach
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Blivius/dispach) · [官网](https://dispach.blivius.com) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Blivius/dispach) · [官网](https://dispach.blivius.com) · 组织维护
 
 **自托管 agent 运行时：产品经 HTTP 调用带记忆/工具/审批的 agent**
 

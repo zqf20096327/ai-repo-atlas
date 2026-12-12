@@ -1,6 +1,6 @@
 # JUNERDD/Atd
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JUNERDD/Atd) · [官网](https://atd.best) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/JUNERDD/Atd) · [官网](https://atd.best) · 个人维护
 
 **macOS 开源 AI 桌面 Agent：对话、电脑操作与 MCP 工具**
 

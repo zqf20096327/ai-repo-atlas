@@ -1,6 +1,6 @@
 # jeshraghian/snntorch
 
-⭐ 2,118 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeshraghian/snntorch) · [官网](https://snntorch.readthedocs.io/en/latest/) · 个人维护
+⭐ 2,117 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeshraghian/snntorch) · [官网](https://snntorch.readthedocs.io/en/latest/) · 个人维护
 
 **基于 PyTorch 的脉冲神经网络梯度训练 Python 库**
 

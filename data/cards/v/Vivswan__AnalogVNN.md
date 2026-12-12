@@ -1,6 +1,6 @@
 # Vivswan/AnalogVNN
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-01-19 · [GitHub](https://github.com/Vivswan/AnalogVNN) · [官网](https://analogvnn.readthedocs.io) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-01-19 · [GitHub](https://github.com/Vivswan/AnalogVNN) · [官网](https://analogvnn.readthedocs.io) · 个人维护
 
 **模拟光子模拟神经网络效应的 PyTorch 框架，供研究者建模优化**
 

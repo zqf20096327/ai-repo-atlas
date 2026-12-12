@@ -1,6 +1,6 @@
 # Fatollahsalimi13/MigrationSentinel
 
-⭐ 3 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Fatollahsalimi13/MigrationSentinel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **.NET/EF Core 数据库迁移零停机风险扫描 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

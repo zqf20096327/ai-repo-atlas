@@ -1,6 +1,6 @@
 # toki-plus/ai-video-workflow
 
-⭐ 116 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-video-workflow) · 组织维护 · 中文 README
+⭐ 115 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-video-workflow) · 组织维护 · 中文 README
 
 **多模型协同的 AIGC 短视频生成桌面工作流原型**
 

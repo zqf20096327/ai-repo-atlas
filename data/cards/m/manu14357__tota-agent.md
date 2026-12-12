@@ -1,6 +1,6 @@
 # manu14357/tota-agent
 
-⭐ 12 · TypeScript · MIT · 推送 2026-06-17 · [GitHub](https://github.com/manu14357/tota-agent) · [官网](https://tota-agent.vercel.app/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-06-17 · [GitHub](https://github.com/manu14357/tota-agent) · [官网](https://tota-agent.vercel.app/) · 个人维护
 
 **多通道运行的个人 AI agent，带权限控制与持久记忆**
 

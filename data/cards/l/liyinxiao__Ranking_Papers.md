@@ -1,6 +1,6 @@
 # liyinxiao/Ranking_Papers
 
-⭐ 52 · Python · 推送 2026-12-10 · [GitHub](https://github.com/liyinxiao/Ranking_Papers) · 个人维护
+⭐ 52 · Python · 推送 2026-12-12 · [GitHub](https://github.com/liyinxiao/Ranking_Papers) · 个人维护
 
 **给搜索/推荐排序从业者提供的论文与演讲集合**
 

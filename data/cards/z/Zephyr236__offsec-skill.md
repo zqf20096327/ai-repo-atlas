@@ -1,6 +1,6 @@
 # Zephyr236/offsec-skill
 
-⭐ 4 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Zephyr236/offsec-skill) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Zephyr236/offsec-skill) · 个人维护 · 中文 README
 
 **让接入 DeepSeek 的 Claude Code 顺畅处理授权安全开发任务的 skill 协议**
 

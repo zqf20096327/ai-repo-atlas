@@ -1,6 +1,6 @@
 # Oxen-AI/Oxen
 
-⭐ 1,218 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Oxen-AI/Oxen) · [官网](https://oxen.ai) · 组织维护
+⭐ 1,217 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Oxen-AI/Oxen) · [官网](https://oxen.ai) · 组织维护
 
 **面向大数据集的版本控制系统，类 git 管理百万级文件**
 

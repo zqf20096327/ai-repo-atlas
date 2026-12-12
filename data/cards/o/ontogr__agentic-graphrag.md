@@ -1,6 +1,6 @@
 # ontogr/agentic-graphrag
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ontogr/agentic-graphrag) · [官网](https://ontogr.github.io/agentic-graphrag/) · 个人维护
+⭐ 206 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ontogr/agentic-graphrag) · [官网](https://ontogr.github.io/agentic-graphrag/) · 个人维护
 
 **为企业知识、对话与决策记录构建可溯源图谱的 GraphRAG 框架**
 

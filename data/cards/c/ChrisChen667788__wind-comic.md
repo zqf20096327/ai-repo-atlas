@@ -1,6 +1,6 @@
 # ChrisChen667788/wind-comic
 
-⭐ 835 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
+⭐ 839 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
 
 **一句话生成完整短剧（剧本/分镜/配音/视频）的多 Agent 工作室**
 

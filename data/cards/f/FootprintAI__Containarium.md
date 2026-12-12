@@ -1,6 +1,6 @@
 # FootprintAI/Containarium
 
-⭐ 323 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
+⭐ 325 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
 
 **给 AI agent 提供持久 SSH 沙箱运行时的自托管平台**
 

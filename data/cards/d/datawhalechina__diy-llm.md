@@ -1,6 +1,6 @@
 # datawhalechina/diy-llm
 
-⭐ 3,224 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/datawhalechina/diy-llm) · [官网](https://datawhalechina.github.io/diy-llm/) · 组织维护 · 中文 README
+⭐ 3,230 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/datawhalechina/diy-llm) · [官网](https://datawhalechina.github.io/diy-llm/) · 组织维护 · 中文 README
 
 **面向中文学习者的 LLM 全栈中文教程与 6 项代码作业**
 

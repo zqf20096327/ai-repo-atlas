@@ -1,10 +1,10 @@
 # ShinMegamiBoson/lookatmyquant
 
-⭐ 970 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
+⭐ 1,060 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
 **面向 Apple Silicon/CUDA/iOS 的 LLM 量化编译器与多平台运行时**
 
-提供量化编译器与多平台运行时：按 KL 散度度量逐块压缩对输出的影响，在给定体积预算内选择编码，使模型装入目标内存；支持 Apple Silicon（MLX）、NVIDIA GPU（CUDA）与 iOS/macOS（Swift），并包含磁盘流式 MoE 分片、4-bit 投机解码与本地监视器。已发布多个量化模型检查点于 Hugging Face，代码采用 MIT 许可。
+提供量化编译器与多平台推理运行时：按存储片段以 KL 散度衡量压缩损伤，为每段选择编码使模型在大小预算内损失最小。发布 Qwen4-35B-A3B、Inkling-2-Mini 等量化版本，含移动端磁盘流式 split、原生 MTP 投机解码、4 级视觉编码压缩与本地 deception monitor。运行时覆盖 Apple Silicon（MLX）、NVIDIA CUDA 与 Swift/iOS，checkpoint 发布于 Hugging Face，MIT 许可，论文与方法在其网站。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 KL 散度逐块选择的量化编译器，支持体积预算约束
-- 提供 MLX/CUDA/Swift 三类运行时
-- 支持磁盘流式 MoE 分片（Compact/FullTable 双版本）
-- Turbo4 4-bit 投机解码保持与稠密 4-bit 解码 bit-exact
+- KL 散度驱动的按片段量化编译，支持大小预算下的编码选择
+- Qwen4-35B-A3B 多档量化版本：3.5 GB 移动端磁盘流式 split 至 18.6 GB 全精度对齐
+- 原生 3-bit MTP 投机解码与 4 级压缩视觉编码器（2.5bpw/bf16）
+- 运行时覆盖 MLX、CUDA 与 Swift/iOS，含 0.39–4.5 GB 本地 Sentinel 监控
 
 ## 适用场景
 
-- 把大参数量 MoE 模型压缩到手机内存可运行的体积
-- 在 Apple Silicon 与 NVIDIA GPU 上本地运行量化模型
-- 发布按内存分级的多档量化模型检查点
+- 在手机内存预算内运行 26.4B MoE 模型
+- 在 Apple Silicon 或 NVIDIA GPU 上运行量化 LLM 推理
+- 对发布模型进行本地监控推理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `efd2058010fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `ed626e96d136` · [字段定义](../../DATASET.md)*

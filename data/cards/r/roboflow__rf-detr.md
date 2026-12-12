@@ -1,10 +1,10 @@
 # roboflow/rf-detr
 
-⭐ 10,297 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/roboflow/rf-detr) · [官网](https://rfdetr.roboflow.com) · 组织维护
+⭐ 10,308 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/roboflow/rf-detr) · [官网](https://rfdetr.roboflow.com) · 组织维护
 
-**面向开发者的实时目标检测/分割模型，支持微调**
+**实时目标检测/分割/关键点模型架构，面向微调场景**
 
-Roboflow 开发的实时 transformer 模型架构，支持目标检测、实例分割与关键点检测（预览），基于 DINOv2 视觉 backbone（Atto/Femto/Pico 使用 PE-Core-T），通过 pip 以 rfdetr 包发布。提供 Nano 到 2XLarge 多种尺寸与统一 API，针对 COCO 与 RF100-VL 在 NVIDIA T4（TensorRT, FP16, batch=1）上报告精度与延迟基准。多数尺寸按 Apache 2.0 许可发布，Atto/Femto/Pico/XL/2XL 在可选的 rfdetr[plus] 扩展包中按 Roboflow PML 1.0 发布。也可通过 Inference 库运行，配套 HF Space、cookbooks 与 Discord。
+Roboflow 开发的实时 transformer 检测架构，基于 DINOv2 视觉骨干（部分小尺寸使用 PE-Core-T），通过单一 API 提供目标检测、实例分割与关键点检测（预览）。模型尺寸从 Atto 到 2XLarge，部分由神经架构搜索生成，并可在 Roboflow 平台上用自己的数据集训练 NAS。核心包与多数尺寸按 Apache 2.0 发布；Atto/Femto/Pico/XL/2XL 位于可选 `rfdetr[plus]` 扩展，按 PML 1.0 许可，商业自托管需 Enterprise 附加项。安装通过 pip，Python>=3.10，也可从源码安装开发分支。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Roboflow 开发的实时 transformer 模型架构，支持目标检测、实例�
 
 ## 能力要点
 
-- 单一 API 支持检测、实例分割与关键点检测三种任务
-- Nano 至 2XLarge 多种模型尺寸，附 COCO/RF100-VL 基准表
-- 核心尺寸按 Apache 2.0 许可，声明可商用；部分尺寸在 rfdetr[plus] 下按 PML 1.0 发布
-- 基于 DINOv2/PE-Core-T backbone，尺寸由神经架构搜索（NAS）生成
+- 单一 API 覆盖目标检测、实例分割与关键点检测（预览）
+- 模型尺寸从 Atto 到 2XLarge，含 NAS 生成的发布尺寸
+- 基准在 COCO 与 RF100-VL 上报告，延迟基于 NVIDIA T4/TensorRT/FP16 测量
+- 可通过 Inference 库或 supervision 配合运行
 
 ## 适用场景
 
 - 在自定义数据集上微调实时目标检测模型
-- 部署实例分割或关键点检测推理
-- 按精度-延迟需求选择不同模型尺寸进行部署
+- 需要实例分割或关键点检测的视觉任务
+- 在 COCO 预训练权重上直接推理并获取类别名
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Roboflow 开发的实时 transformer 模型架构，支持目标检测、实例�
 
 > L13: RF-DETR is a real-time transformer architecture for object detection, instance segmentation, and keypoint detection
 > L15: RF-DETR supports object detection, instance segmentation, and keypoint detection (preview) in a single, consistent 
+> L17: **Commercially usable under Apache 2.0.** The `rfdetr` package, RF-DETR Nano, Small, Medium and Large detection, ev
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7b29c7158491` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d77932bab785` · [字段定义](../../DATASET.md)*

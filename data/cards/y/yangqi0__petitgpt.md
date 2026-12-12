@@ -1,6 +1,6 @@
 # yangqi0/petitgpt
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/yangqi0/petitgpt) · [官网](https://huggingface.co/yqi0/petitgpt) · 个人维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/yangqi0/petitgpt) · [官网](https://huggingface.co/yqi0/petitgpt) · 个人维护
 
 **单卡 RTX 4090 从零训练的 124.6M 研究型 LLM 及全流程复现**
 

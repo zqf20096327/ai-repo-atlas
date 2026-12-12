@@ -1,6 +1,6 @@
 # nachifur/MulimgViewer
 
-⭐ 1,411 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
+⭐ 1,412 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
 
 **多图像并排查看器：一界面内对比与拼接多来源图像视频**
 

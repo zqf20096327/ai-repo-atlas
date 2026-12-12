@@ -1,6 +1,6 @@
 # Shuijing725/awesome-robot-social-navigation
 
-⭐ 476 · BSD-3-Clause · 推送 2026-08-31 · [GitHub](https://github.com/Shuijing725/awesome-robot-social-navigation) · 个人维护
+⭐ 477 · BSD-3-Clause · 推送 2026-08-31 · [GitHub](https://github.com/Shuijing725/awesome-robot-social-navigation) · 个人维护
 
 **机器人社交导航研究论文策展清单，面向科研人员**
 

@@ -1,6 +1,6 @@
 # an1zy/web2pc-mcp
 
-⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/an1zy/web2pc-mcp) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/an1zy/web2pc-mcp) · 个人维护 · 中文 README
 
 **把本地文件/shell/MCP 工具经隧道暴露给网页 AI 聊天的桥接服务器**
 

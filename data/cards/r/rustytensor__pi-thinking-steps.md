@@ -1,6 +1,6 @@
 # rustytensor/pi-thinking-steps
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rustytensor/pi-thinking-steps) · [官网](https://www.npmjs.com/package/pi-thinking-steps) · 个人维护
+⭐ 144 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rustytensor/pi-thinking-steps) · [官网](https://www.npmjs.com/package/pi-thinking-steps) · 个人维护
 
 **Pi 终端代理的思考过程可视化扩展：三模式展示与审查导出**
 

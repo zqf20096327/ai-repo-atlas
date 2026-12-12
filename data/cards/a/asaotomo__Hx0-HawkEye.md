@@ -1,6 +1,6 @@
 # asaotomo/Hx0-HawkEye
 
-⭐ 103 · 推送 2026-11-04 · [GitHub](https://github.com/asaotomo/Hx0-HawkEye) · [官网](https://www.hx0.store/products/hawkeye) · 个人维护 · 中文 README
+⭐ 103 · 推送 2026-12-12 · [GitHub](https://github.com/asaotomo/Hx0-HawkEye) · [官网](https://www.hx0.store/products/hawkeye) · 个人维护 · 中文 README
 
 **面向安全测试人员的浏览器抓包/改包/Fuzz 扩展，集成 AI 分析**
 

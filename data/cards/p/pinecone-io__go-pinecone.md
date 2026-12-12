@@ -1,6 +1,6 @@
 # pinecone-io/go-pinecone
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pinecone-io/go-pinecone) · [官网](https://pkg.go.dev/github.com/pinecone-io/go-pinecone/v5/pinecone) · 组织维护
+⭐ 69 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pinecone-io/go-pinecone) · [官网](https://pkg.go.dev/github.com/pinecone-io/go-pinecone/v5/pinecone) · 组织维护
 
 **Pinecone 向量数据库的 Go 官方客户端 SDK**
 

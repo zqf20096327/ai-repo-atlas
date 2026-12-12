@@ -1,6 +1,6 @@
 # vaexio/vaex
 
-⭐ 8,528 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/vaexio/vaex) · [官网](https://vaex.io) · 组织维护
+⭐ 8,527 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/vaexio/vaex) · [官网](https://vaex.io) · 组织维护
 
 **给数据科学家处理十亿行级表格数据的 Python Out-of-Core DataFrame 库**
 

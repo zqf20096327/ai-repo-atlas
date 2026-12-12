@@ -1,6 +1,6 @@
 # Mai-with-u/MaiBot
 
-⭐ 7,219 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Mai-with-u/MaiBot) · [官网](https://maibot.chat/) · 组织维护 · 中文 README
+⭐ 7,223 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mai-with-u/MaiBot) · [官网](https://maibot.chat/) · 组织维护 · 中文 README
 
 **QQ 群聊中拟人化对话的 LLM 数字生命智能体**
 

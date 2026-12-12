@@ -1,6 +1,6 @@
 # opendataloader-project/opendataloader-pdf
 
-⭐ 30,443 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/opendataloader-project/opendataloader-pdf) · [官网](https://opendataloader.org) · 组织维护
+⭐ 30,446 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/opendataloader-project/opendataloader-pdf) · [官网](https://opendataloader.org) · 组织维护
 
 **面向 AI 数据准备的 PDF 解析器：输出 Markdown/JSON/HTML**
 

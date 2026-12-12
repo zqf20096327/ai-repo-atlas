@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-mcp-server
 
-⭐ 698 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
+⭐ 700 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
 
 **让 AI agent 接入 SonarQube 获取代码质量与安全结果的 MCP 服务器**
 

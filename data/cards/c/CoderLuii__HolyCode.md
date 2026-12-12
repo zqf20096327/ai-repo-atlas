@@ -1,6 +1,6 @@
 # CoderLuii/HolyCode
 
-⭐ 92 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
 
 **预装 OpenCode 与 50+ 开发工具的 AI 编码容器工作站**
 

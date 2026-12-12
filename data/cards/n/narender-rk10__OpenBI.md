@@ -1,6 +1,6 @@
 # narender-rk10/OpenBI
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/narender-rk10/OpenBI) · 个人维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/narender-rk10/OpenBI) · 个人维护
 
 **自托管 AI 商业智能平台：对话查询 90+ 数据源并生成仪表盘**
 

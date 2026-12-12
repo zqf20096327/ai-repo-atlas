@@ -1,6 +1,6 @@
 # lfai/lfai-landscape
 
-⭐ 393 · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lfai/lfai-landscape) · [官网](https://l.lfai.foundation/) · 组织维护
+⭐ 392 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lfai/lfai-landscape) · [官网](https://l.lfai.foundation/) · 组织维护
 
 **开源 AI 与数据生态项目全景图（LF AI 基金会官方景观图）**
 

@@ -1,6 +1,6 @@
 # LthreeC/pyruns
 
-⭐ 41 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
 **磁盘优先的 Python 实验与终端任务运行管理器**
 

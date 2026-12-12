@@ -1,6 +1,6 @@
 # Cedriceuh/freetoken-rdna3
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
 
 **在 AMD RDNA3 消费级显卡上本地运行 Qwen3.8-Flash-Next 的推理服务器**
 

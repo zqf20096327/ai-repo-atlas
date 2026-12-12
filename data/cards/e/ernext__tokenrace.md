@@ -1,6 +1,6 @@
 # ernext/tokenrace
 
-⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ernext/tokenrace) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ernext/tokenrace) · 个人维护
 
 **在本地硬件上以统一计时对比各本地 LLM 推理服务器的测速工具**
 

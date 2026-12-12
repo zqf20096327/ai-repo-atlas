@@ -1,6 +1,6 @@
 # rentruewang/aioway
 
-⭐ 1,821 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rentruewang/aioway) · [官网](https://aioway.rentruewang.com/) · 个人维护
+⭐ 1,821 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/rentruewang/aioway) · [官网](https://aioway.rentruewang.com/) · 个人维护
 
 **白盒深度学习管线库：用优化编译器方式构建透明模型**
 

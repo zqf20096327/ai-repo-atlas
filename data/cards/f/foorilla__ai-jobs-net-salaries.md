@@ -1,6 +1,6 @@
 # foorilla/ai-jobs-net-salaries
 
-⭐ 30 · CC0-1.0 · 推送 2026-03-01 · [GitHub](https://github.com/foorilla/ai-jobs-net-salaries) · [官网](https://aijobs.net/salaries) · 组织维护
+⭐ 31 · CC0-1.0 · 推送 2026-03-01 · [GitHub](https://github.com/foorilla/ai-jobs-net-salaries) · [官网](https://aijobs.net/salaries) · 组织维护
 
 **全球 AI/ML/大数据岗位薪资数据集（2021-2025）**
 

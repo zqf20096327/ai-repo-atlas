@@ -1,6 +1,6 @@
 # magic5644/Graph-It-Live
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
 
 **面向开发者：将代码库可视化为依赖图，供 VS Code/CLI/AI 助手调用**
 

@@ -1,6 +1,6 @@
 # LyoSU/capka
 
-⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/LyoSU/capka) · [官网](https://capka.app) · 个人维护
+⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/LyoSU/capka) · [官网](https://capka.app) · 个人维护
 
 **自托管的 AI 协作者：把任务和文件交给它，取回成品文件**
 

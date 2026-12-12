@@ -1,6 +1,6 @@
 # SolidLao/GenDB
 
-⭐ 74 · C++ · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/SolidLao/GenDB) · [官网](https://genlang-v.github.io/GenDB-V/) · 个人维护
+⭐ 75 · C++ · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/SolidLao/GenDB) · [官网](https://genlang-v.github.io/GenDB-V/) · 个人维护
 
 **面向开发者的 LLM 生成式查询引擎，为数据与硬件定制执行代码**
 

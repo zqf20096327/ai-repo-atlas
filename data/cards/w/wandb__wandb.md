@@ -1,6 +1,6 @@
 # wandb/wandb
 
-⭐ 11,353 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wandb/wandb) · [官网](https://wandb.ai) · 组织维护
+⭐ 11,352 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wandb/wandb) · [官网](https://wandb.ai) · 组织维护
 
 **ML 实验跟踪与模型管理平台，供训练调参开发者使用**
 

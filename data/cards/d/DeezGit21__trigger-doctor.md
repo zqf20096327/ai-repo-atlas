@@ -1,6 +1,6 @@
 # DeezGit21/trigger-doctor
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DeezGit21/trigger-doctor) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DeezGit21/trigger-doctor) · 个人维护
 
 **Hermes Agent 技能：扫描并修复永不触发的技能触发条件**
 

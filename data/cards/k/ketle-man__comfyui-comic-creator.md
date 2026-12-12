@@ -1,6 +1,6 @@
 # ketle-man/comfyui-comic-creator
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
 
 **基于 ComfyUI 的漫画页面制作 SPA：分格排版到导出一体化**
 

@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-cyberdelia-metadata
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata) · 组织维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata) · 组织维护
 
 **ComfyUI 图像保存节点：写入 Civitai 兼容的 PNG/JPG/WebP 元数据**
 

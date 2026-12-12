@@ -1,6 +1,6 @@
 # hehee9/CSAT-benchmark
 
-⭐ 162 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hehee9/CSAT-benchmark) · [官网](https://hehee9.github.io/CSAT-benchmark/) · 个人维护
+⭐ 162 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hehee9/CSAT-benchmark) · [官网](https://hehee9.github.io/CSAT-benchmark/) · 个人维护
 
 **韩国高考（수능）各 LLM 答题成绩记录与统计数据集**
 

@@ -1,6 +1,6 @@
 # xiaohei-info/awesome-personal-agent
 
-⭐ 9 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
+⭐ 9 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
 
 **自托管的个人 Agent 工作台：跟踪事项、待决问题与权限**
 

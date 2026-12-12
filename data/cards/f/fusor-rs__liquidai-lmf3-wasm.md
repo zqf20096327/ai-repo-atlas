@@ -1,6 +1,6 @@
 # fusor-rs/liquidai-lmf3-wasm
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fusor-rs/liquidai-lmf3-wasm) · [官网](https://huggingface.co/spaces/fusorlabs/liquidai-lmf3-wasm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在浏览器 CPU 上运行 LiquidAI LFM3 全系模型的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

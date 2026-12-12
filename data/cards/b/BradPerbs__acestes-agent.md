@@ -1,6 +1,6 @@
 # BradPerbs/acestes-agent
 
-⭐ 81 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 个人维护 · 中文 README
+⭐ 82 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 个人维护 · 中文 README
 
 **面向开发者与运维的桌面 agent 工作台，统一管理多个编码 agent**
 

@@ -1,6 +1,6 @@
 # Kai-Jungsthoefel/SOMA
 
-⭐ 618 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kai-Jungsthoefel/SOMA) · [官网](https://somacad.app/) · 个人维护 · 中文 README
+⭐ 628 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kai-Jungsthoefel/SOMA) · [官网](https://somacad.app/) · 个人维护 · 中文 README
 
 **与编码 agent 协作设计参数化 3D 模型的桌面 CAD 应用**
 

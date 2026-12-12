@@ -1,6 +1,6 @@
 # salespeak-ai/buyer-eval-skill
 
-⭐ 71 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/salespeak-ai/buyer-eval-skill) · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/salespeak-ai/buyer-eval-skill) · 组织维护
 
 **给采购者用的 Claude Code 技能：调查 B2B 供应商声明并评分**
 

@@ -1,6 +1,6 @@
 # alaliqing/AlphaAD
 
-⭐ 37 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
+⭐ 37 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
 
 **每日自动更新的自动驾驶 arXiv 论文精选目录**
 

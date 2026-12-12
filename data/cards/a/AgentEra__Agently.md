@@ -1,10 +1,10 @@
 # AgentEra/Agently
 
-⭐ 1,681 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/AgentEra/Agently) · [官网](http://agently.tech) · 组织维护
+⭐ 1,680 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgentEra/Agently) · [官网](http://agently.tech) · 个人维护 · 中文 README
 
-**Python AI 应用运行时框架：构建可靠 GenAI 服务后端**
+**给开发者构建可靠 AI 应用的 Python 运行时框架**
 
-面向从模型原型走向可靠应用的工程团队，提供 Python 运行时框架：结构化输出契约（.output schema、字段校验、重试）、可观测 Actions 与运行时 Skills、MCP 能力、事件驱动的 TriggerFlow 工作流（支持暂停/恢复/快照）、模型池切换及 FastAPI 服务化辅助。统一 provider 设置与响应解析契约，使更换模型不需重写业务逻辑。要求 Python ≥3.10，pip 安装。
+Agently 是一个 Python 编写的 AI 应用运行时框架，提供结构化输出契约、可观测 Action 运行时、不可变 Skill 库、事件驱动的 TriggerFlow 工作流与动态任务图。框架将 provider 配置、prompt 槽位、响应解析、重试校验归一为统一请求契约，使模型切换不需改写业务逻辑。定位为模型应用的工程层，面向需要稳定接口、调试与生产交接的团队。要求 Python >=3.10，4.2 起将要求 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一请求/运行时契约，切换模型供应商无需重写业务逻辑
-- 结构化输出框架级保障：schema、ensure_keys、校验与重试
-- TriggerFlow 事件驱动工作流：fan-out、暂停/恢复、保存/加载
-- instant 流式模式在最终 token 前暴露结构化字段
+- 结构化输出由框架层保证：schema 即 prompt、必填字段抽取、解析反馈与校验处理器
+- instant 模式在流式输出结束前暴露结构化字段，可用于 UI 更新与 SSE 路由
+- TriggerFlow 支持事件、fan-out、暂停/恢复、保存/加载与子流程
+- 模型池（model_pool）支持同一应用按 key 切换多个模型
 
 ## 适用场景
 
-- 构建 AI 助手、内部 copilot 或知识类后端服务
-- 搭建需要在更换模型后保持稳定的 AI API 服务
-- 用 TriggerFlow 编排带人工介入的多步骤 GenAI 流程
-- 为复杂模型应用补充可观测性与调试能力
+- 构建助手、内部 copilot、知识工具或 AI 后端 API
+- 需要在不同模型 provider 间切换而不改业务代码
+- 用事件信号驱动多步骤 GenAI 工作流
+- 把模型生成的计划转为可校验的任务图执行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: # Agently 4.1.4.11 - AI Application Runtime Framework
-> L5: > Build AI service backends with structured outputs, observable Actions, runtime Skills, MCP capabilities, process s
-> L22: Agently is for teams moving from "the model can do it once" to "the application must do it reliably":
+> L3: # Agently 4.1.4.13 - AI Application Runtime Framework
+> L58: - **Model switching should not rewrite business logic** - Agently normalizes provider setup, prompt slots, response
+> L99: pip install -U agently
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `69332eb9384c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `374d43743bdc` · [字段定义](../../DATASET.md)*

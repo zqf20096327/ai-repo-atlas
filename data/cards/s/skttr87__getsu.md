@@ -1,6 +1,6 @@
 # skttr87/getsu
 
-⭐ 31 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
 
 **给 Windows 用户替代 Krisp 的本地 AI 降噪工具**
 

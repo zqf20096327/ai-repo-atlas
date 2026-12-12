@@ -1,6 +1,6 @@
 # hamedgitty/bloks
 
-⭐ 356 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/hamedgitty/bloks) · [官网](https://bloks.dev) · 个人维护
+⭐ 358 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/hamedgitty/bloks) · [官网](https://bloks.dev) · 个人维护
 
 **本地运行的桌面端 AI agent 团队消息式客户端**
 

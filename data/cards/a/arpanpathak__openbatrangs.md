@@ -1,6 +1,6 @@
 # arpanpathak/openbatrangs
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/arpanpathak/openbatrangs) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/arpanpathak/openbatrangs) · 个人维护
 
 **终端编码 agent：接本地模型在自有硬件上写代码**
 

@@ -1,6 +1,6 @@
 # Nano-Collective/prompt-scrubber
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber) · 组织维护
 
 **本地优先的提示词脱敏工具：发送云端 LLM 前替换敏感信息**
 

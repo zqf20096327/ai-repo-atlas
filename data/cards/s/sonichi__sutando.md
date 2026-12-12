@@ -1,6 +1,6 @@
 # sonichi/sutando
 
-⭐ 414 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
+⭐ 414 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
 
 **macOS 上的个人 AI 代理：语音/屏幕/电话协作与自主改进**
 

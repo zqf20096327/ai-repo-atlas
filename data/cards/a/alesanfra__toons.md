@@ -1,6 +1,6 @@
 # alesanfra/toons
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/alesanfra/toons) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/alesanfra/toons) · 个人维护
 
 **Python 的 TOON 格式解析/序列化库，面向 LLM 上下文省 token**
 

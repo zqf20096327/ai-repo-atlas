@@ -1,6 +1,6 @@
 # ethbak/icon-composer-mcp
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ethbak/icon-composer-mcp) · [官网](https://www.npmjs.com/package/icon-composer-mcp) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ethbak/icon-composer-mcp) · [官网](https://www.npmjs.com/package/icon-composer-mcp) · 个人维护
 
 **面向 AI agent 的图标 CLI/MCP server：程序化生成 .icon 包**
 

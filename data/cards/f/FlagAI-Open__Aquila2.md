@@ -1,6 +1,6 @@
 # FlagAI-Open/Aquila2
 
-⭐ 448 · Python · 推送 2026-11-20 · [GitHub](https://github.com/FlagAI-Open/Aquila2) · 组织维护 · 中文 README
+⭐ 447 · Python · 推送 2026-11-20 · [GitHub](https://github.com/FlagAI-Open/Aquila2) · 组织维护 · 中文 README
 
 **BAAI 开源的 Aquila2 系列大语言模型仓库：预训练与对话模型下载、推理与微调**
 

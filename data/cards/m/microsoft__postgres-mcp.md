@@ -1,6 +1,6 @@
 # microsoft/postgres-mcp
 
-⭐ 102 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/postgres-mcp) · 组织维护
+⭐ 103 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/postgres-mcp) · 组织维护
 
 **把编码 agent 安全接入 PostgreSQL 的 MCP 服务器**
 

@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,608 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,617 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen 系列模型**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen 系列**
 
-针对 AMD Strix Halo（Ryzen AI Max+ 395）单 GPU 与 Qwen3.8-Flash-Next 模型家族编写的推理服务器，内核为该硬件与模型定制，无通用回退路径；通过一个端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API，服务编码 Agent 长会话场景。同一镜像支持 Qwen3.8-27B、Qwen4-35B-A3B（含图像输入）、llama.cpp GGUF 直接运行及 Flint、Inkling-2-Mini 预览镜像；支持投机解码输出一致性保证、量化自有微调、/metrics 与 /slots 监控，以 Docker/Podman 镜像分发，权重从 Hugging Face 下载，要求设置 BIOS UMA carve-out。
+针对单一 GPU（AMD Ryzen AI Max+ 395/Strix Halo）与特定模型家族逐 kernel 编写的本地推理服务器：通过一个端口同时提供 OpenAI 与 Anthropic 兼容 API，附带 NPU 小模型支持。内置投机解码（draft head 与 prompt lookup）并声明输出与贪心解码字节一致；支持多会话并发（KV slots）、/metrics 与 /slots 监控、自有微调量化（halogen quant）、直接读取 llama.cpp GGUF。以容器镜像分发，README 强调仅在唯一硬件上运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API
-- 直接读取 llama.cpp GGUF 文件，无需转换
-- 支持量化自有 Qwen 微调为 halogen 检查点（halogen quant）
-- 投机解码在 temperature 0 下输出与串行贪心解码逐字节一致
+- 单端口同时提供 OpenAI 与 Anthropic 兼容 API
+- 投机解码带输出一致性保证（temperature 0 下字节等同贪心解码）
+- 直接运行 llama.cpp GGUF 文件，无需转换
+- 支持自有微调量化为 halogen checkpoint，NPU 小模型服务
 
 ## 适用场景
 
-- 在 Strix Halo 机器上本地运行 Qwen 模型驱动编码 Agent
-- 用 Claude Code 或 Codex 等客户端接入本地推理服务
-- 在本地跑多个并发会话的长上下文推理
+- 在 Strix Halo 机器上为 coding agent 提供本地长上下文推理
+- 用 OpenAI/Anthropic 兼容接口接入 Codex、Claude Code 等客户端
+- 同时服务多个会话的本地 LLM 部署（KV slots 配置）
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d622267f1cd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `673ad09e4f32` · [字段定义](../../DATASET.md)*

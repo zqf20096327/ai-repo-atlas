@@ -1,19 +1,19 @@
 # danielmiessler/LifeOS
 
-⭐ 20,889 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/danielmiessler/LifeOS) · [官网](https://ourlifeos.ai) · 个人维护
+⭐ 20,904 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/danielmiessler/LifeOS) · [官网](https://ourlifeos.ai) · 个人维护
 
-**个人 AI 生活操作系统：由 AI 安装的个人 AI harness**
+**面向个人的 AI 意图工程平台：把你的意图传递给 AI 并验证产出**
 
-LifeOS 是运行在 AI coding harness（如 Claude Code）之上的通用 AI Harness：通过 TELOS 目标体系、意图工程、持久记忆（Cortex）、技能/Hook 系统、输入路由（Synapse）与自我改进机制，把用户是谁、关心什么、目标何在固化为系统上下文，辅助用户完成工作与生活任务。安装由 AI agent 读取安装页完成，或提供 curl 脚本；需要 bun 运行时。作者声明安全特性在各版本间变动、安全责任由使用者承担。本地模型支持在路线图中，尚未实现。
+LifeOS 是构建在 Claude Code 之上的个人 AI 系统框架，定位为 intent engineering 平台：通过 TELOS 文件捕获用户的使命、目标与偏好，在每次任务中把意图传达给 AI，并按可验证标准核对输出。核心机制包括 The Algorithm 迭代循环、ISA 完成标准文档、Cortex 持久记忆、Pulse 本地守护进程（语音通知、定时任务、仪表盘）、Council 多模型交叉质询与 Fleet SSH 多机分发。以自包含技能目录分发，需 macOS 或 Linux 与可用的 Claude Code 环境，支持终端一行安装与 AI 引导安装，卸载可预览并保留用户数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,26 +27,27 @@ LifeOS 是运行在 AI coding harness（如 Claude Code）之上的通用 AI Har
 
 ## 能力要点
 
-- 内置 97 个公开技能，覆盖研究、安全、写作、视频等领域
-- TELOS/Algorithm/ISA 等核心组件实现目标驱动的工作流
-- 持久记忆与自我改进：系统按学习结果修改自身
-- harness 无关设计，代码为 TypeScript 与 Bash
+- TELOS 意图文件 + ISA 可验证完成标准，构成意图工程闭环
+- 22 个 Core 技能开箱即用，发布共含 96 个技能，lifeos add 按需安装
+- Council 向 Anthropic、OpenAI、Google 各一强模型盲询后交叉质询
+- Cortex 类型化记忆跨会话持久（KNOWLEDGE/WORK/LEARNING）
 
 ## 适用场景
 
-- 让 AI 长期记住我的目标、联系人与偏好，无需每次重述
-- 在 Claude Code 等 harness 上构建个性化工作流与路由
-- 组织个人研究、写作、项目开发等日常任务
+- 让个人 AI 助手按我的使命与偏好处理研究与写作任务
+- 把模糊目标拆成可验证的标准并逐步推进
+- 在多台机器上通过 SSH 分发 worker 执行任务
+- 本地仪表盘查看通知、定时任务与个人数据
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: **LifeOS** is a General Purpose AI Harness for doing anything you want to do in life and work with AI. It captures 
-> L46: **Give it to your AI.** LifeOS is installed *by* an AI, so the install is just a prompt. Paste this into your AI co
-> L90: Any high-end one. LifeOS is harness-agnostic by design — it's built on universal primitives (hooks, skills, context
+> L25: **LifeOS** is the AI harness that moves you from your current state to your ideal state. Models are already extraor
+> L57: - `lifeos` starts in the folder you ran it from and keeps your `ANTHROPIC_API_KEY` unless you set subscription-only
+> L117: - **Skills** — A fresh install places the 22 Core skills, general-purpose ones for research, writing, development,
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `04b0f968b483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `66d0472ec4c0` · [字段定义](../../DATASET.md)*

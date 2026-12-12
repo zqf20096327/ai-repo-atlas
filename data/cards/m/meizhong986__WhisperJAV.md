@@ -1,6 +1,6 @@
 # meizhong986/WhisperJAV
 
-⭐ 2,554 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/meizhong986/WhisperJAV) · [官网](https://github.com/meizhong986/WhisperJAV/releases/latest) · 个人维护
+⭐ 2,557 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/meizhong986/WhisperJAV) · [官网](https://github.com/meizhong986/WhisperJAV/releases/latest) · 个人维护
 
 **为 JAV 音频生成日文字幕的本地 ASR 字幕工具**
 

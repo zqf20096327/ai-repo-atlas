@@ -1,6 +1,6 @@
 # RevEngAI/plugin-ida
 
-⭐ 164 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/RevEngAI/plugin-ida) · [官网](https://reveng.ai) · 组织维护
+⭐ 163 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RevEngAI/plugin-ida) · [官网](https://reveng.ai) · 组织维护
 
 **逆向工程师在 IDA Pro 中调用 RevEng.AI API 分析二进制**
 

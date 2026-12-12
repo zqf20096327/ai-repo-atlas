@@ -1,10 +1,10 @@
 # bethington/ghidra-mcp
 
-⭐ 6,480 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
+⭐ 6,487 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
 
-**面向逆向工程工作流的 Ghidra MCP 服务器，供 AI 客户端调用**
+**为 AI 客户端提供 227 个 MCP 工具的 Ghidra 逆向工程桥接服务器**
 
-将 Ghidra 的逆向工程能力通过 Model Context Protocol 暴露给 AI 客户端与自动化框架的桥接服务器，包含 Ghidra 扩展（HTTP 服务）与 Python MCP bridge 两个组件。提供 219 个工具，覆盖反编译、调用图、P-code 仿真、调试器端点、批量重命名/注释、跨二进制文档迁移等读写操作；在工具层强制命名与类型约定，支持 GUI 与 headless 模式及 Docker 部署。安装需 Ghidra 12.2、Java 25 与 uv，bridge 通过 release wheel 安装，可从源码构建。
+由 Ghidra 扩展与 Python MCP bridge 组成的双层架构：扩展在 Ghidra 内以 HTTP 提供服务，bridge 作为 MCP 服务器与 AI 客户端对接，共 227 个工具覆盖反编译、调用图、P-code 模拟、调试器、批量重命名与跨版本文档传播。工具层内置命名约定执行（自动修复/警告/拒绝三级）。需 Ghidra 12.2 与 Java 25，扩展仅加载于对应精确版本；原生无 bridge 的 MCP 服务器尚未发布。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 219 个 MCP 工具，含写操作（重命名/类型/注释/脚本执行）
-- P-code 仿真与 16 个调试器端点（dbgeng/gdb/lldb）
-- 工具层约定强制：auto-fix/warn/reject 三级行为
-- headless 模式支持 Docker 与 CI/CD 部署
+- 227 个 MCP 工具，含写操作、P-code 模拟与 16 个调试器端点
+- 工具层强制命名/类型/文档约定（Auto-fix/Warn/Reject 三级）
+- SHA-256 函数哈希匹配实现跨二进制版本文档自动传播
+- 支持 headless 运行与 Docker，可用于 CI/CD
 
 ## 适用场景
 
-- 在 AI 客户端中让模型分析、注释和重命名二进制函数
-- 批量文档化大型二进制并在版本间迁移注释
-- 无 GUI 的流水线中自动化运行 Ghidra 分析
+- 让 AI 客户端直接调用 Ghidra 完成反编译与函数文档化
+- 批量重命名/注释/类型标注并保证跨会话命名一致
+- 在无 GUI 的 CI/CD 环境自动运行二进制分析
+- 对接共享 Ghidra Server 做多用户协作与版本控制
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L25: A production-ready Model Context Protocol (MCP) server that bridges Ghidra's powerful reverse engineering capabilit
 > L34: > the MCP server your AI client talks to. The bridge is current and supported.
-> L92: - **Headless and GUI modes** — Run with or without the Ghidra GUI. Docker-ready for CI/CD pipelines and automated a
+> L117: - **Full MCP Compatibility** — Complete implementation of Model Context Protocol
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `16ffcf1f1800` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `720ceb444aa1` · [字段定义](../../DATASET.md)*

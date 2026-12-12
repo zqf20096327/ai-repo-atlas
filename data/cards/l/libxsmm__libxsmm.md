@@ -1,6 +1,6 @@
 # libxsmm/libxsmm
 
-⭐ 982 · C · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
+⭐ 982 · C · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
 
 **小规模稠密/稀疏矩阵运算与深度学习原语的高性能库**
 

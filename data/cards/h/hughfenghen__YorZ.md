@@ -1,6 +1,6 @@
 # hughfenghen/YorZ
 
-⭐ 22 · TypeScript · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hughfenghen/YorZ) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/hughfenghen/YorZ) · 个人维护 · 中文 README
 
 **面向 AI Coding Agent 的 Spec 驱动开发与可视化定制 UI**
 

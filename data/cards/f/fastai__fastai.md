@@ -1,6 +1,6 @@
 # fastai/fastai
 
-⭐ 28,289 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/fastai/fastai) · [官网](http://docs.fast.ai) · 组织维护
+⭐ 28,290 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/fastai/fastai) · [官网](http://docs.fast.ai) · 组织维护
 
 **面向实践者与研究者的 PyTorch 深度学习训练库**
 

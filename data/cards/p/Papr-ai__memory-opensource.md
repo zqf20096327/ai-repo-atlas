@@ -1,6 +1,6 @@
 # Papr-ai/memory-opensource
 
-⭐ 75 · Python · AGPL-3.0 · 推送 2026-04-16 · [GitHub](https://github.com/Papr-ai/memory-opensource) · [官网](https://papr.ai) · 组织维护
+⭐ 75 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Papr-ai/memory-opensource) · [官网](https://papr.ai) · 组织维护
 
 **面向 AI agent 的预测性记忆层，存储/检索/关联记忆**
 

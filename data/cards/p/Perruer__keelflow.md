@@ -1,6 +1,6 @@
 # Perruer/keelflow
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Perruer/keelflow) · [官网](https://github.com/Perruer/keelflow#quick-start) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Perruer/keelflow) · [官网](https://github.com/Perruer/keelflow#quick-start) · 个人维护 · 中文 README
 
 **Flowise 的安全维护分支：可视化构建 AI agent 与 LLM 工作流**
 

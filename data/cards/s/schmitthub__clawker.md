@@ -1,6 +1,6 @@
 # schmitthub/clawker
 
-⭐ 61 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/schmitthub/clawker) · [官网](https://docs.clawker.dev) · 个人维护
+⭐ 61 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/schmitthub/clawker) · [官网](https://docs.clawker.dev) · 个人维护
 
 **在 Docker 容器中隔离运行 AI coding agent 的自托管 CLI**
 

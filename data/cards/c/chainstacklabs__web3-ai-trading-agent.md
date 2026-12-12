@@ -1,6 +1,6 @@
 # chainstacklabs/web3-ai-trading-agent
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/chainstacklabs/web3-ai-trading-agent) · [官网](https://chainstack.com) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chainstacklabs/web3-ai-trading-agent) · [官网](https://chainstack.com) · 组织维护
 
 **教程：教开发者本地搭建 Web3 AI 交易代理**
 

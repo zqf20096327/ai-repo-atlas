@@ -1,6 +1,6 @@
 # Devasy/RepForge
 
-⭐ 10 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Devasy/RepForge) · 个人维护
+⭐ 11 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Devasy/RepForge) · 个人维护
 
 **开源 Android 健身记录应用，可选接入 Gemini AI 教练分析训练数据**
 

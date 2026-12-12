@@ -1,6 +1,6 @@
 # signerlabs/ShipSwift
 
-⭐ 3,298 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/signerlabs/ShipSwift) · [官网](https://shipswift.app) · 组织维护 · 中文 README
+⭐ 3,300 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/signerlabs/ShipSwift) · [官网](https://shipswift.app) · 组织维护 · 中文 README
 
 **为 iOS 开发者提供 AI 编码代理可调用的 SwiftUI 组件库与技能包**
 

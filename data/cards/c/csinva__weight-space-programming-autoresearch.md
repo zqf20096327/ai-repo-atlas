@@ -1,6 +1,6 @@
 # csinva/weight-space-programming-autoresearch
 
-⭐ 161 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/weight-space-programming-autoresearch) · [官网](https://arxiv.org/abs/2611.18114) · 组织维护
+⭐ 162 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/weight-space-programming-autoresearch) · [官网](https://arxiv.org/abs/2611.18114) · 组织维护
 
 **用 LLM agent 手写权重构建可解释 transformer 与脑编码模型的论文代码**
 

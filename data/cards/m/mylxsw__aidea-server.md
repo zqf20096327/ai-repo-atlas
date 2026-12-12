@@ -1,6 +1,6 @@
 # mylxsw/aidea-server
 
-⭐ 1,771 · Go · 推送 2026-12-06 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
+⭐ 1,772 · Go · 推送 2026-12-06 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
 **AIdea 应用的后端服务：接入多款大模型与文生图**
 

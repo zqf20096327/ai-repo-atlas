@@ -1,6 +1,6 @@
 # asteroid-team/asteroid
 
-⭐ 2,605 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/asteroid-team/asteroid) · [官网](https://asteroid-team.github.io/) · 组织维护
+⭐ 2,604 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/asteroid-team/asteroid) · [官网](https://asteroid-team.github.io/) · 组织维护
 
 **面向研究者的 PyTorch 音频源分离工具包**
 

@@ -1,6 +1,6 @@
 # apphp/awesome-php-ml
 
-⭐ 116 · PHP · MIT · 推送 2026-11-12 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 组织维护
+⭐ 117 · PHP · MIT · 推送 2026-11-12 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 组织维护
 
 **PHP 开发者的机器学习与 AI 库策展清单**
 

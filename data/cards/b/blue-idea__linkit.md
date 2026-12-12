@@ -1,6 +1,6 @@
 # blue-idea/linkit
 
-⭐ 426 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/blue-idea/linkit) · [官网](https://github.com/blue-idea/linkit/releases) · 个人维护 · 中文 README
+⭐ 427 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/blue-idea/linkit) · [官网](https://github.com/blue-idea/linkit/releases) · 个人维护 · 中文 README
 
 **本地优先的桌面书签管理器，配 AI 摘要与语义搜索**
 

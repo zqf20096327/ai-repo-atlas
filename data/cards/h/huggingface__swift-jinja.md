@@ -1,6 +1,6 @@
 # huggingface/swift-jinja
 
-⭐ 141 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/swift-jinja) · 组织维护
+⭐ 140 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/swift-jinja) · 组织维护
 
 **Swift 版 Jinja 模板引擎库：解析渲染 LLM 聊天模板**
 

@@ -1,6 +1,6 @@
 # xm2284/oppo-notes-exporter
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/oppo-notes-exporter) · [官网](https://github.com/xm2284/oppo-notes-exporter#readme) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/oppo-notes-exporter) · [官网](https://github.com/xm2284/oppo-notes-exporter#readme) · 个人维护 · 中文 README
 
 **OPPO/一加便签全量导出工具：一键导出 Markdown/CSV/JSON**
 

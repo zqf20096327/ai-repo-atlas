@@ -1,6 +1,6 @@
 # Ultimate-Multisite/superdav-ai-agent
 
-⭐ 33 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Ultimate-Multisite/superdav-ai-agent) · [官网](https://sdaiagent.com/) · 组织维护
+⭐ 33 · PHP · GPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Ultimate-Multisite/superdav-ai-agent) · [官网](https://sdaiagent.com/) · 组织维护
 
 **WordPress 站点的 AI Agent 插件：对话生成与管理站点内容**
 

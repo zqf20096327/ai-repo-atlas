@@ -1,6 +1,6 @@
 # lobehub/awesome-rsi
 
-⭐ 1,231 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
+⭐ 1,240 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
 
 **面向研究者的递归自我改进（RSI）论文与研究策展清单**
 

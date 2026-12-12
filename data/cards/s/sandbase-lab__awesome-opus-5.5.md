@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-opus-5.5
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-opus-5.5) · [官网](https://www.sandbase.ai/lab/ai-videos/opus-5-5) · 组织维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-opus-5.5) · [官网](https://www.sandbase.ai/lab/ai-videos/opus-5-5) · 组织维护 · 中文 README
 
 **Claude Opus 5.5 生成作品策展清单：视频、提示词与教程**
 

@@ -1,6 +1,6 @@
 # kkjiangk/agent-py
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 101 · Python · 推送 2026-10-04 · [GitHub](https://github.com/kkjiangk/agent-py) · 个人维护 · 中文 README
 
 **个人 AIOps 工程：用 agent 诊断告警并生成带证据的处置报告**
 

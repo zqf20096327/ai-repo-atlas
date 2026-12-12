@@ -1,6 +1,6 @@
 # terraphim/terraphim-ai
 
-⭐ 90 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/terraphim/terraphim-ai) · [官网](https://terraphim.ai) · 组织维护
+⭐ 90 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/terraphim/terraphim-ai) · [官网](https://terraphim.ai) · 组织维护
 
 **本地优先的确定性 AI 助手：跨知识库语义搜索**
 

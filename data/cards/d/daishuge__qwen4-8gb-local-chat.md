@@ -1,6 +1,6 @@
 # daishuge/qwen4-8gb-local-chat
 
-⭐ 6 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daishuge/qwen4-8gb-local-chat) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daishuge/qwen4-8gb-local-chat) · 个人维护 · 中文 README
 
 **在 8GB 显存笔记本上运行 Qwen4-35B-A3B 的本地聊天服务**
 

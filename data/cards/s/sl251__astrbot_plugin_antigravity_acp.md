@@ -1,6 +1,6 @@
 # sl251/astrbot_plugin_antigravity_acp
 
-⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护
 
 **把 Google Antigravity 经 agy CLI 接成 AstrBot 原生 Provider 的插件**
 

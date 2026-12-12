@@ -1,6 +1,6 @@
 # bristinmaralina/zsh_codex
 
-⭐ 31 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bristinmaralina/zsh_codex) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bristinmaralina/zsh_codex) · 个人维护
 
 **把自然语言注释转成 shell 命令的 Zsh 插件**
 

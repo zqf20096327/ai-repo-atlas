@@ -1,6 +1,6 @@
 # vcaesar/riot
 
-⭐ 6,072 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vcaesar/riot) · 个人维护 · 中文 README
+⭐ 6,070 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vcaesar/riot) · 个人维护 · 中文 README
 
 **Go 语言分布式文本/向量检索引擎库**
 

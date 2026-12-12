@@ -1,6 +1,6 @@
 # PrismML-Eng/Bonsai-demo
 
-⭐ 3,789 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/PrismML-Eng/Bonsai-demo) · [官网](https://prismml.com/) · 组织维护
+⭐ 3,791 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/PrismML-Eng/Bonsai-demo) · [官网](https://prismml.com/) · 组织维护
 
 **在 Mac/CUDA/Vulkan/ROCm/CPU 本地运行 Bonsai 系列小模型的服务器与脚本集**
 

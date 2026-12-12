@@ -1,6 +1,6 @@
 # southleft/figmalint
 
-⭐ 91 · TypeScript · ISC · 推送 2026-11-26 · [GitHub](https://github.com/southleft/figmalint) · [官网](https://southleft.com) · 组织维护
+⭐ 92 · TypeScript · ISC · 推送 2026-11-26 · [GitHub](https://github.com/southleft/figmalint) · [官网](https://southleft.com) · 组织维护
 
 **Figma 设计系统合规审计插件，可选 AI 增强**
 

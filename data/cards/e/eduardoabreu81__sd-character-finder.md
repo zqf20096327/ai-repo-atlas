@@ -1,6 +1,6 @@
 # eduardoabreu81/sd-character-finder
 
-⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eduardoabreu81/sd-character-finder) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/eduardoabreu81/sd-character-finder) · 个人维护
 
 **SD WebUI 扩展：离线浏览 39,006 个角色标签与 19,800+ 画师风格**
 

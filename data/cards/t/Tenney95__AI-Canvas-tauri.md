@@ -1,6 +1,6 @@
 # Tenney95/AI-Canvas-tauri
 
-⭐ 470 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
+⭐ 475 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
 
 **面向短剧创作者的本地优先 AI 无限画布与资产管理桌面应用**
 

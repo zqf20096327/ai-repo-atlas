@@ -1,6 +1,6 @@
 # Jepez00/FlashbackMCP
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Jepez00/FlashbackMCP) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Jepez00/FlashbackMCP) · 个人维护
 
 **让 AI 客户端操控 Minecraft Flashback 回放剪辑的本地 MCP 服务器**
 

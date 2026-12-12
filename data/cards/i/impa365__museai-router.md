@@ -1,6 +1,6 @@
 # impa365/museai-router
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/impa365/museai-router) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/impa365/museai-router) · 个人维护
 
 **为开发者提供 muse.ai 的 OpenAI 兼容本地 API 网关**
 

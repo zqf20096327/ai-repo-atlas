@@ -1,6 +1,6 @@
 # microsoft/clarity-mcp-server
 
-⭐ 154 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/clarity-mcp-server) · [官网](https://clarity.microsoft.com) · 组织维护
+⭐ 155 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/clarity-mcp-server) · [官网](https://clarity.microsoft.com) · 组织维护
 
 **让 MCP 客户端用自然语言查询 Microsoft Clarity 分析数据的服务器**
 

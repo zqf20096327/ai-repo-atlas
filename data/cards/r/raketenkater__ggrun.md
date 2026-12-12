@@ -1,6 +1,6 @@
 # raketenkater/ggrun
 
-⭐ 286 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
+⭐ 286 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
 
 **跨不均质多 GPU 分层加载大 MoE 模型的 llama.cpp 启动器**
 

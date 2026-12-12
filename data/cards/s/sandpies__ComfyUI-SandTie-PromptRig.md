@@ -1,6 +1,6 @@
 # sandpies/ComfyUI-SandTie-PromptRig
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
 
 **ComfyUI 节点：为 MiniMax H3 视频工作流组装六字段提示词**
 

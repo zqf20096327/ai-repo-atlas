@@ -1,6 +1,6 @@
 # DevanshDaxini/Sports-EV-Bot
 
-⭐ 17 · Python · 推送 2026-05-26 · [GitHub](https://github.com/DevanshDaxini/Sports-EV-Bot) · 个人维护
+⭐ 18 · Python · 推送 2026-05-26 · [GitHub](https://github.com/DevanshDaxini/Sports-EV-Bot) · 个人维护
 
 **多运动球员道具博彩分析引擎：XGBoost 预测对比盘口找正 EV 机会**
 

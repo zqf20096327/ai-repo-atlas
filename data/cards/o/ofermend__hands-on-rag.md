@@ -1,6 +1,6 @@
 # ofermend/hands-on-rag
 
-⭐ 57 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/ofermend/hands-on-rag) · 个人维护
+⭐ 58 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/ofermend/hands-on-rag) · 个人维护
 
 **O'Reilly RAG 书籍配套代码仓库：35 个可运行笔记本**
 

@@ -1,6 +1,6 @@
 # LuqP2/Image-MetaHub
 
-⭐ 345 · TypeScript · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/LuqP2/Image-MetaHub) · [官网](https://imagemetahub.com) · 个人维护
+⭐ 345 · TypeScript · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/LuqP2/Image-MetaHub) · [官网](https://imagemetahub.com) · 个人维护
 
 **本地优先的 AI 生成图库管理器：按提示词/模型/相似度检索**
 

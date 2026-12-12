@@ -1,6 +1,6 @@
 # PiaoyangGuohai1/cli-anything-zotero
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/PiaoyangGuohai1/cli-anything-zotero) · [官网](https://pypi.org/project/cli-anything-zotero/) · 个人维护 · 中文 README
+⭐ 144 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/PiaoyangGuohai1/cli-anything-zotero) · [官网](https://pypi.org/project/cli-anything-zotero/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 CLI 管理本地 Zotero 文献库的工具**
 

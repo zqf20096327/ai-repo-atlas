@@ -1,6 +1,6 @@
 # aaronsb/google-workspace-mcp
 
-⭐ 213 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
+⭐ 215 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aaronsb/google-workspace-mcp) · 个人维护
 
 **让 AI agent 通过 MCP 访问 Google Workspace 的服务器**
 

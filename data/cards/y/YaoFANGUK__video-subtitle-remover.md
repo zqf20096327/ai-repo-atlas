@@ -1,6 +1,6 @@
 # YaoFANGUK/video-subtitle-remover
 
-⭐ 14,103 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/YaoFANGUK/video-subtitle-remover) · 个人维护 · 中文 README
+⭐ 14,113 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/YaoFANGUK/video-subtitle-remover) · 个人维护 · 中文 README
 
 **本地 AI 去除视频硬字幕与图片文本水印的工具**
 

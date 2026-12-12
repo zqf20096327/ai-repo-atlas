@@ -1,6 +1,6 @@
 # aaditya-v-more/claude-graft
 
-⭐ 133 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aaditya-v-more/claude-graft) · [官网](https://graft.aadityamore.com/) · 个人维护
+⭐ 134 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aaditya-v-more/claude-graft) · [官网](https://graft.aadityamore.com/) · 个人维护
 
 **多账户并行运行 Claude Desktop 并共享用量的 Mac/Windows 工具**
 

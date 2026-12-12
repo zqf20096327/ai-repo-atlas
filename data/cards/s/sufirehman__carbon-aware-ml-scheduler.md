@@ -1,6 +1,6 @@
 # sufirehman/carbon-aware-ml-scheduler
 
-⭐ 19 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · 个人维护
 
 **面向研究者的碳感知 ML 训练调度器：按 UK 电网碳强度择时**
 

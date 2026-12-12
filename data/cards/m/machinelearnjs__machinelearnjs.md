@@ -1,6 +1,6 @@
 # machinelearnjs/machinelearnjs
 
-⭐ 541 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/machinelearnjs/machinelearnjs) · [官网](https://machinelearnjs.github.io/) · 组织维护
+⭐ 540 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/machinelearnjs/machinelearnjs) · [官网](https://machinelearnjs.github.io/) · 组织维护
 
 **面向浏览器与 Node.js 的 TypeScript 机器学习库**
 

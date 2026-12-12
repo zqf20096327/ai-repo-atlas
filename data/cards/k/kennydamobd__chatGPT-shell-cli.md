@@ -1,6 +1,6 @@
 # kennydamobd/chatGPT-shell-cli
 
-⭐ 34 · Shell · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kennydamobd/chatGPT-shell-cli) · 个人维护
+⭐ 31 · Shell · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kennydamobd/chatGPT-shell-cli) · 个人维护
 
 **终端调用 OpenAI 聊天与 DALL-E 图像生成的 shell 脚本**
 

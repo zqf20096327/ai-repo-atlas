@@ -1,6 +1,6 @@
 # ChiHoc/ai-system-design-guide-zh
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ChiHoc/ai-system-design-guide-zh) · [官网](https://chihoc.github.io/ai-system-design-guide-zh/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ChiHoc/ai-system-design-guide-zh) · [官网](https://chihoc.github.io/ai-system-design-guide-zh/) · 个人维护 · 中文 README
 
 **AI 系统设计指南的简体中文镜像阅读站，面向面试与生产参考**
 

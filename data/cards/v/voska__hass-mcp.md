@@ -1,6 +1,6 @@
 # voska/hass-mcp
 
-⭐ 353 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/voska/hass-mcp) · 个人维护
+⭐ 353 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/voska/hass-mcp) · 个人维护
 
 **让 Claude 等 LLM 控制 Home Assistant 的 MCP 服务器**
 

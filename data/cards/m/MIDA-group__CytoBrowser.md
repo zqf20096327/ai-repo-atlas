@@ -1,6 +1,6 @@
 # MIDA-group/CytoBrowser
 
-⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MIDA-group/CytoBrowser) · 组织维护
+⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MIDA-group/CytoBrowser) · 组织维护
 
 **供科研人员协同查看与标注超大型显微图像的 Web 平台**
 

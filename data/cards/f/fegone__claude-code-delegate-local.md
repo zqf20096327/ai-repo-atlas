@@ -1,6 +1,6 @@
 # fegone/claude-code-delegate-local
 
-⭐ 22 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fegone/claude-code-delegate-local) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fegone/claude-code-delegate-local) · 个人维护
 
 **将 Claude Code 子代理委派给本地/第三方模型后端的 MCP 服务器**
 

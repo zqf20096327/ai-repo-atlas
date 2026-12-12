@@ -1,10 +1,10 @@
 # ForceInjection/AI-fundamentals
 
-⭐ 3,738 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
+⭐ 3,746 · HTML · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**面向 AI 工程师的基础设施学习资源合集：GPU/CUDA/LLM 全栈**
+**AI 工程师的基础设施与 GPU/CUDA/LLM 学习资源合集**
 
-以中文教程与文章链接为主体的学习资源集合，按 8 个章节组织：硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生 AI 基础设施、CUDA/TileLang 底层编程、LLM 应用开发（Spring AI/LangGraph/Coze/n8n）、机器学习基础、LLM 理论、大模型训练。仓库提供 11 处可运行 Demo 的索引，包含 NPU 编程与 Qwen2 微调等实战 Notebook，主要面向 AI 工程师、系统架构师与 GPU 编程开发者。
+本仓库是 AI 基础设施主题的学习资源集合，按硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生平台、CUDA 与 NPU/DPU 编程、LLM 应用开发、机器学习基础、LLM 理论与大模型训练八个章节组织文档链接，覆盖 PCIe/NVLink、HAMi GPU 虚拟化、JuiceFS 存储、TileLang 算子开发、LangGraph、Agent 设计等主题，并标注 11 处可运行 Demo 的索引。内容以文章/教程存档为主，面向 AI 工程师、架构师与研究人员提供学习路径。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 GPU 架构、CUDA 编程到集群运维、云原生部署的完整技术栈路径
-- 含 HAMi GPU 虚拟化、JuiceFS/DeepSeek 3FS 存储等云原生专题文章
-- 提供 11 处可运行 Demo 的总索引（含依赖要求与验证状态）
-- 含华为 Ascend NPU/CANN 编程与 Qwen 微调实战内容
+- 八个章节覆盖从 GPU 硬件架构到大模型训练的完整学习路径
+- 11 处可运行 Demo 总索引，含依赖要求与验证状态
+- 含 HAMi GPU 虚拟化专题、TileLang/CUDA 算子拆解与源码级分析
+- 整理 Ascend NPU/CANN、DPU/DOCA 等国产与异构硬件编程教程
 
 ## 适用场景
 
-- 系统学习 GPU 架构与 CUDA 并行编程
-- 搭建 Kubernetes 上的大模型推理与 GPU 资源管理平台前做知识准备
-- 为 Java 团队引入 Spring AI 接入 LLM 找参考实践
-- 按阅读地图从芯片到 Agent 补齐 AI 基础设施知识
+- 系统学习 GPU 架构与 CUDA 编程
+- 搭建 Kubernetes 上的 GPU 资源管理与推理调度
+- 入门昇腾 NPU 上的 LLM 推理与 LoRA 微调
+- 查阅 LLM 理论、Agent 与工作流编排的学习资料
 
 ## 场景标签
 
-`教程课程` `微调` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: 本仓库是一个全面的人工智能基础设施（AI Infrastructure）学习资源集合，涵盖从硬件基础到高级应用的完整技术栈。内容包括 GPU 架构与编程、CUDA 开发、大语言模型、AI 系统设计、性能优化、企业级部署等核心领域，旨
+> L5: > - **适用人群**：AI 工程师、系统架构师、GPU 编程开发者、大模型应用开发者、技术研究人员。
 > L7: > - **想直接跑代码？** 全仓库 11 处可运行 Demo 的总索引见 **Demos 总索引**——含依赖要求、对应文章与验证状态。
-> L321: - 从芯片到 Agent：AI 基础设施的阅读地图 - 按本仓库章节体系组织的系统书单，覆盖硬件、集群、云原生、GPU 编程、LLM 理论/训练/推理、Agent、RAG 全链路。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3b6352d7b50e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `bcee708f2c72` · [字段定义](../../DATASET.md)*

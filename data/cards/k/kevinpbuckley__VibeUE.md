@@ -1,10 +1,10 @@
 # kevinpbuckley/VibeUE
 
-⭐ 853 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kevinpbuckley/VibeUE) · [官网](https://www.vibeue.com) · 个人维护
+⭐ 855 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kevinpbuckley/VibeUE) · [官网](https://www.vibeue.com) · 个人维护
 
-**为 Unreal Engine 5.9 MCP 扩充编辑器 AI 工具集的插件**
+**UE5.9 编辑器的 MCP 扩展与 AI 工具集，供 agent 驱动编辑器**
 
-VibeUE 是接入 Unreal Engine 5.9 内置 MCP 服务器与 AI 工具集的扩展插件：以 ToolsetRegistry 注册服务，使方法成为 MCP 端点上可调用的工具，并提供 34 个 markdown 技能包。覆盖地形/植被、音频、动画资产、Niagara、UMG、StateTree 绑定、性能分析等引擎自带工具集未覆盖的领域。安装需先启用引擎原生 Unreal MCP 插件并启动服务器，再以 git clone 方式放入项目 Plugins 目录并用构建脚本编译运行。任何支持 MCP 的 agent（Claude Code、Cursor、Copilot 等）可通过引擎标准 MCP 端点驱动编辑器。
+面向 Unreal Engine 5.9+ 的 MCP 扩展插件：接入引擎自带的 MCP 服务器与 ToolsetRegistry，注册地形、植被、音频、动画资产、Niagara、StateTree 绑定、性能分析等引擎自带工具集未覆盖的编辑器能力，并通过引擎的 AgentSkill 系统提供 34 个 markdown 技能包。任何支持 MCP 的 agent（Claude Code、Cursor、Copilot 等）可经标准 MCP 端点调用这些工具。需先启用引擎原生 Unreal MCP 插件；服务方法亦可从 Python 以 unreal.*Service 调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ VibeUE 是接入 Unreal Engine 5.9 内置 MCP 服务器与 AI 工具集的扩展
 
 ## 能力要点
 
-- 作为 UE 5.9 原生 MCP 的扩展插件，无独立服务器
-- 服务注册进 ToolsetRegistry，方法同时可从 Python 调用
-- 34 个 markdown 技能包经引擎 AgentSkill 系统原生发现
-- 覆盖地形/植被、动画、Niagara、StateTree 绑定与性能分析等工具
+- 以 UToolsetDefinition 注册工具，方法同时可通过 MCP 与 Python（unreal.*Service）调用
+- 覆盖引擎自带工具集之外的地形、植被、Niagara、StateTree 绑定、性能分析等领域
+- 经 AgentSkill 系统提供 34 个 markdown 技能包，由 ListSkills/GetSkills 按需加载
+- terrain_data 等两个工具直接注册在 MCP 端点；真实地形工具需免费 API key
 
 ## 适用场景
 
-- 让 MCP agent 通过对话操作 Unreal 编辑器完成地形与蓝图编辑
-- 用 AI 工具读取 .utrace 与日志生成性能摘要
-- 从 GPS 坐标生成真实世界地形高度图与要素掩膜
+- 让 Claude Code 或 Cursor 通过 MCP 端点编辑 Landscape、Foliage、Niagara 等编辑器资产
+- 用 agent 读取 .utrace 与日志生成性能摘要
+- 在无人工值守场景下运行独立进程的性能采样
 
 ## 场景标签
 
- · 领域:游戏开发工具
+ · 领域:游戏开发/AI 辅助编辑器工具
 
 ## 证据(README 行号)
 
 > L17: **VibeUE is the MCP Expansion + AI Editor Toolset for Unreal Engine 5.9+.** Unreal 5.8 added a
 > L23: Unreal's native `AgentSkill` system. Any MCP-capable agent (Claude Code, Cursor, Copilot, …) drives
-> L124: 1. **Toolsets** (`ToolsetRegistry`) — VibeUE's services register as `UToolsetDefinition`s, so their
+> L127: 1. **Toolsets** (`ToolsetRegistry`) — VibeUE's services register as `UToolsetDefinition`s, so their
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0db5a1797c9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cfbc6bd8e3f0` · [字段定义](../../DATASET.md)*

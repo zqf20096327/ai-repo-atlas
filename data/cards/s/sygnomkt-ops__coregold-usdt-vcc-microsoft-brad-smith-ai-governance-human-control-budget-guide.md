@@ -1,6 +1,6 @@
 # sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide
 
-⭐ 24 · 推送 2026-12-09 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 46 · 推送 2026-12-09 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向企业的海外 AI 工具采购虚拟卡使用指南**
 

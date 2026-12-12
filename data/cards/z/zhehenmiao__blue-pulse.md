@@ -1,6 +1,6 @@
 # zhehenmiao/blue-pulse
 
-⭐ 4 · Dart · 推送 2026-12-10 · [GitHub](https://github.com/zhehenmiao/blue-pulse) · 个人维护 · 中文 README
+⭐ 5 · Dart · 推送 2026-12-10 · [GitHub](https://github.com/zhehenmiao/blue-pulse) · 个人维护 · 中文 README
 
 **面向 AI/Agent 求职者的游戏化面试备考移动应用**
 

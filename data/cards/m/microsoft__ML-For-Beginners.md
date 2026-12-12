@@ -1,6 +1,6 @@
 # microsoft/ML-For-Beginners
 
-⭐ 92,734 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/ML-For-Beginners) · 组织维护
+⭐ 92,749 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/ML-For-Beginners) · 组织维护
 
 **面向初学者的 12 周 26 课经典机器学习课程**
 

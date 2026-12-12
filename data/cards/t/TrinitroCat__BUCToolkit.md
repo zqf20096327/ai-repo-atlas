@@ -1,6 +1,6 @@
 # TrinitroCat/BUCToolkit
 
-⭐ 11 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TrinitroCat/BUCToolkit) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/TrinitroCat/BUCToolkit) · 个人维护 · 中文 README
 
 **面向计算化学/催化的 PyTorch 批量模拟软件包**
 

@@ -1,10 +1,10 @@
 # modelscope/ms-agent
 
-⭐ 4,443 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/modelscope/ms-agent) · [官网](https://ms-agent-en.readthedocs.io) · 组织维护 · 中文 README
+⭐ 4,444 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/modelscope/ms-agent) · [官网](https://ms-agent-en.readthedocs.io) · 组织维护 · 中文 README
 
-**面向开发者的轻量级 Agent 框架，编排模型/工具/子智能体执行长任务**
+**面向开发者的模块化 agent 框架，用于构建长时复杂任务执行**
 
-由 ModelScope 团队发布的模块化开源 Agent 框架，用于构建执行复杂、长时间运行任务的智能体：通过可定制 harness 管理规划、上下文、权限与执行反馈，支持项目记忆与自动调度。CLI、TUI、WebUI 共享同一 Python SDK 运行时；支持 MCP 工具接入、技能系统（兼容 Anthropic Agent Skills 协议）、深度研究工作流（Agentic Insight/FinResearch）、多模态输入及上下文压缩与分层记忆架构。
+MS-Agent 是 ModelScope 团队维护的开源 agent 框架，通过可定制 harness 管理规划、上下文、权限与执行反馈，组合模型、工具、技能与子 agent 完成复杂长时任务。统一 Python SDK 支撑 CLI、TUI 与 WebUI 三种界面，提供多层上下文与跨会话记忆、细粒度执行控制（Hooks、Cron 调度、权限审批）、技能生命周期管理与 Agent Hub 跨框架迁移；附带 DeepResearch、代码生成、金融研究等应用。通过 PyPI 与 Docker 发布。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CLI/TUI/WebUI 共享统一 Python SDK 运行时
-- 多层级上下文与记忆架构，支持上下文压缩与跨会话持久记忆
-- 支持 MCP 协议及 Anthropic Agent Skills 协议实现
-- 内置深度研究工作流 Agentic Insight 与金融研究 FinResearch
+- 共享 Python SDK 同时支撑 CLI、TUI 与 WebUI
+- 多层上下文与持久跨会话记忆（可插拔 mem0/ReMe 适配器）
+- 原生复用 Claude Code、Codex、OpenClaw 格式的社区插件，支持 ACP/A2A 协议
+- 内置 Agentic Insight（深度研究）、Code Genesis、FinResearch 等应用
 
 ## 适用场景
 
-- 构建执行深度研究并生成报告的智能体
-- 开发复杂代码生成任务的工作流
-- 通过 MCP 接入工具构建可长期运行的生产力助手
+- 构建可长时运行、可中途干预的自动化工作助手
+- 搭建多 agent 深度研究或金融研究流水线
+- 跨框架迁移与同步 agent 的指令、技能与记忆
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `e701aa8655e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `a0defcfdab48` · [字段定义](../../DATASET.md)*

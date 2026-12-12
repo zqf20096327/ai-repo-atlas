@@ -1,6 +1,6 @@
 # fullread/DeepADB
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/fullread/DeepADB) · 个人维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/fullread/DeepADB) · 个人维护
 
 **让 AI agent 通过 ADB/Termux 检查与控制 Android 设备的 MCP 服务器**
 

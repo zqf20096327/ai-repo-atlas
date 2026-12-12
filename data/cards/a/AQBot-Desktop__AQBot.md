@@ -1,6 +1,6 @@
 # AQBot-Desktop/AQBot
 
-⭐ 960 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/AQBot-Desktop/AQBot) · [官网](https://app.aqbot.top) · 组织维护 · 中文 README
+⭐ 961 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/AQBot-Desktop/AQBot) · [官网](https://app.aqbot.top) · 组织维护 · 中文 README
 
 **本地优先的跨平台桌面 AI 工作台：对话、Agent、知识库与本地 API 网关**
 

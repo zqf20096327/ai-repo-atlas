@@ -1,6 +1,6 @@
 # Noamcelermajer/comfyui-text-to-sprite-mcp
 
-⭐ 7 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Noamcelermajer/comfyui-text-to-sprite-mcp) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Noamcelermajer/comfyui-text-to-sprite-mcp) · 个人维护
 
 **为游戏开发者在本机 GPU 上生成 2D 美术资产的 MCP 服务器**
 

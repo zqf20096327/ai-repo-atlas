@@ -1,6 +1,6 @@
 # zhou2040321-prog/free-ai-api
 
-⭐ 37 · 推送 2026-11-29 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
+⭐ 38 · 推送 2026-11-29 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
 
 **面向开发者的免费 AI API 中转站，提供模型接口调用**
 

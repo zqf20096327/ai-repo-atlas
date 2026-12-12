@@ -1,6 +1,6 @@
 # sou350121/VLA-Handbook
 
-⭐ 818 · HTML · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/sou350121/VLA-Handbook) · 个人维护 · 中文 README
+⭐ 818 · HTML · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/sou350121/VLA-Handbook) · 个人维护 · 中文 README
 
 **面向 VLA 算法工程师的全中文学习与面试手册**
 

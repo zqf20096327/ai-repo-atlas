@@ -1,6 +1,6 @@
 # h2oai/sparkling-water
 
-⭐ 982 · Scala · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/h2oai/sparkling-water) · [官网](https://docs.h2o.ai/sparkling-water/3.3/latest-stable/doc/index.html) · 组织维护
+⭐ 982 · Scala · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/h2oai/sparkling-water) · [官网](https://docs.h2o.ai/sparkling-water/3.3/latest-stable/doc/index.html) · 组织维护
 
 **将 H2O-3 机器学习引擎集成进 Spark 集群的库**
 

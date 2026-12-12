@@ -1,6 +1,6 @@
 # Willen131/Co-op-Code
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Willen131/Co-op-Code) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Willen131/Co-op-Code) · 个人维护 · 中文 README
 
 **本地优先的编程多智能体桌面工作区，手机经 Tailscale 配对管理**
 

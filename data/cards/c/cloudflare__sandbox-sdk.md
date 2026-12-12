@@ -1,6 +1,6 @@
 # cloudflare/sandbox-sdk
 
-⭐ 1,180 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/cloudflare/sandbox-sdk) · [官网](https://sandbox.cloudflare.com/) · 组织维护
+⭐ 1,181 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/cloudflare/sandbox-sdk) · [官网](https://sandbox.cloudflare.com/) · 组织维护
 
 **在 Cloudflare 边缘运行沙箱代码环境的 SDK**
 

@@ -1,6 +1,6 @@
 # nipreps/mriqc
 
-⭐ 383 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nipreps/mriqc) · [官网](http://mriqc.readthedocs.io) · 组织维护
+⭐ 383 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nipreps/mriqc) · [官网](http://mriqc.readthedocs.io) · 组织维护
 
 **为科研人员自动提取脑 MRI 影像质量指标并生成质控报告**
 

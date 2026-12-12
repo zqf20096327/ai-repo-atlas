@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 939 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 939 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**中文开发者的 Claude Code Skills 精选清单与原创技能集**
+**面向中文开发者的 Claude Code Skills 精选集与原创技能包**
 
-面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 456+ 条经核验的第三方技能资源，按平台运营、开发效率、内容创作、学术科研、AI Agent、金融商业、中文专属等场景分类，每条附中文说明、安装方式与限制提示；另含 22 个自研原创中文技能（skill-translator、zh-code-reviewer、zh-readme、api-tester 等），可通过 Claude Code 插件市场一键安装，或以 git clone / npx skills 按需单装，并给出 Codex、Cursor、Gemini CLI、OpenClaw 的技能目录路径对照。MIT 许可。
+面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 466+ 个按场景分类的第三方技能（平台运营、开发效率、内容创作、学术科研、AI Agent、金融/商业、中文专属等），并附 22 个自研原创中文技能，如 skill-translator（英文技能汉化与安全预检）、zh-code-reviewer（只读中文代码审查）等。安装路径包括 Claude Code 插件市场命令、npx skills CLI、git clone 复制到技能目录，并给出 Claude Code/Codex/Cursor/Gemini CLI/OpenClaw 的技能路径对照表。MIT 许可，声称持续核验与更新。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 456+ 条第三方技能按场景分类，附中文说明与限制提示
-- 22 个原创中文技能，支持插件市场一条命令安装
-- skill-translator 可将英文 SKILL.md/AGENTS.md 无损转中文触发版
-- 提供 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 技能路径速查表
+- 466+ 个第三方技能按场景分类，每条附中文说明
+- 22 个原创中文技能，插件市场一条命令安装
+- skill-translator 将英文 SKILL.md 转为中文触发版并做 Windows 兼容预检
+- 提供跨 5 个工具的技能目录路径速查表
 
 ## 适用场景
 
-- 为 Claude Code / Codex 快速查找并安装中文场景技能
-- 把英文高星技能汉化为中文触发版本
-- 按公众号、小红书、飞书、企业微信等国内平台场景找技能
-- 提交 PR 前用中文代码审查技能做只读检查
+- 为 Claude Code / Codex / Cursor 快速补充代码审查、测试、重构等技能
+- 查找公众号、小红书、飞书、企微等国内平台运营相关技能
+- 把英文高星 Skill 汉化为中文触发版后安装使用
 
 ## 场景标签
 
-`提示工程` `代码审查` `精选清单` · 领域:Agent 开发
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 456+ | 按场景分类 | 复制即装 | 持续更新
-> L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**456+** 个
+> L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**466+** 个
 > L92: |分类|一句话说明|常见场景|
+> L131: Claude Code Skills 是可复用的指令模块，让 Claude Code 拥有特定领域的专业能力。只需一个 `SKILL.md` 文件，就能让 Claude 变成代码审查专家、安全审计师、文档写手…
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `ef0faac66ad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `3ff8060980aa` · [字段定义](../../DATASET.md)*

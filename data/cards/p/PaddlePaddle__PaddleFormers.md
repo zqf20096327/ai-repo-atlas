@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleFormers
 
-⭐ 12,964 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/PaddlePaddle/PaddleFormers) · 组织维护 · 中文 README
+⭐ 12,963 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/PaddlePaddle/PaddleFormers) · 组织维护 · 中文 README
 
 **基于 PaddlePaddle 的大模型训练 Transformers 库**
 

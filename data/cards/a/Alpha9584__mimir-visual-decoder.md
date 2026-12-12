@@ -1,6 +1,6 @@
 # Alpha9584/mimir-visual-decoder
 
-⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Alpha9584/mimir-visual-decoder) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Alpha9584/mimir-visual-decoder) · 个人维护
 
 **消费级 GPU 上从 7T fMRI 重建所见图像的脑解码模型**
 

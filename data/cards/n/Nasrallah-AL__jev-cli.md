@@ -1,6 +1,6 @@
 # Nasrallah-AL/jev-cli
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Nasrallah-AL/jev-cli) · [官网](https://jevcli.vectorz.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Nasrallah-AL/jev-cli) · [官网](https://jevcli.vectorz.app/) · 个人维护
 
 **调用 TypeSafe Jev 模型做 AI 判断的命令行工具**
 

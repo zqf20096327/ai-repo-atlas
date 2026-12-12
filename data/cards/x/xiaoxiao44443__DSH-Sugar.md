@@ -1,6 +1,6 @@
 # xiaoxiao44443/DSH-Sugar
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xiaoxiao44443/DSH-Sugar) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiaoxiao44443/DSH-Sugar) · 个人维护 · 中文 README
 
 **在 Android 手机上运行 DeepSeek Harness 的 AI Agent 客户端**
 

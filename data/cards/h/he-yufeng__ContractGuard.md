@@ -1,6 +1,6 @@
 # he-yufeng/ContractGuard
 
-⭐ 154 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
+⭐ 155 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
 **面向普通人的合同风险 AI 审查 CLI：上传合同即出红旗条款与公平评分**
 

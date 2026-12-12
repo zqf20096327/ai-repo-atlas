@@ -1,6 +1,6 @@
 # jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide
 
-⭐ 107 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 109 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 Google Cloud/Workspace MCP 计费绑卡操作指南**
 

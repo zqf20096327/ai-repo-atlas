@@ -1,6 +1,6 @@
 # AnySwarm/anyswarm
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
 **多智能体 Harness 的 TypeScript SDK 与 CLI：隔离运行可观测**
 

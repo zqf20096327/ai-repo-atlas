@@ -1,6 +1,6 @@
 # mishrasanjeev/grantex
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
 **为 AI agent 提供委托授权、身份与审计的基础设施**
 

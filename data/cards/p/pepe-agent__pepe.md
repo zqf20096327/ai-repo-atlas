@@ -1,6 +1,6 @@
 # pepe-agent/pepe
 
-⭐ 76 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
+⭐ 76 · Elixir · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
 
 **Elixir/OTP AI agent 运行时：定义 agent、接入模型并运行工具调用循环**
 

@@ -1,6 +1,6 @@
 # kaito-project/kaito
 
-⭐ 1,051 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/kaito-project/kaito) · [官网](https://kaito-project.github.io/kaito.sh/) · 组织维护
+⭐ 1,051 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/kaito-project/kaito) · [官网](https://kaito-project.github.io/kaito.sh/) · 组织维护
 
 **在 Kubernetes 集群中自动化部署 LLM 推理/微调/RAG 服务的 Operator**
 

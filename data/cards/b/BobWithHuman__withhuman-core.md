@@ -1,6 +1,6 @@
 # BobWithHuman/withhuman-core
 
-⭐ 13 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BobWithHuman/withhuman-core) · [官网](https://withhuman.org/) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BobWithHuman/withhuman-core) · [官网](https://withhuman.org/) · 组织维护
 
 **为 AI 编码 agent 提供运行时安全审计的引擎**
 

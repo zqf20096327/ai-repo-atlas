@@ -1,6 +1,6 @@
 # oh-jon-paul/awesome-i18n
 
-⭐ 412 · 推送 2026-10-21 · [GitHub](https://github.com/oh-jon-paul/awesome-i18n) · 个人维护
+⭐ 411 · 推送 2026-10-21 · [GitHub](https://github.com/oh-jon-paul/awesome-i18n) · 个人维护
 
 **i18n 资源策展清单：收录各语言框架的国际化工具与教程**
 

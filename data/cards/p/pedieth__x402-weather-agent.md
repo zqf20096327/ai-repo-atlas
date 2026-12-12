@@ -1,6 +1,6 @@
 # pedieth/x402-weather-agent
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
 
 **在 Celo 上用 x402 按次购买数据并出售天气简报的 agent**
 

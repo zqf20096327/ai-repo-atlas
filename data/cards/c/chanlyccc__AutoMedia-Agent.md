@@ -1,6 +1,6 @@
 # chanlyccc/AutoMedia-Agent
 
-⭐ 120 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
+⭐ 116 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
 
 **小红书调研与内容创作的本地 AI 工作台**
 

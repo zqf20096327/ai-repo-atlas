@@ -1,10 +1,10 @@
 # w01fb0ss/PiBot
 
-⭐ 953 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护
+⭐ 960 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
 
-**本地优先的桌面 AI Bot 团队应用：分组协作、批准后再执行**
+**本地优先的多 AI Bot 桌面应用：分派任务、风险步骤需手机或本机确认**
 
-Pi Bot 是一款 Electron 桌面应用，用户在个人电脑上组建多个具名 Bot（开发者/研究员/写手等角色），可直接对话或放入群组由协调者拆解任务；Bot 在指定工作目录内规划、执行命令、编辑文件，每次工具调用经统一策略引擎并在沙箱中运行，风险步骤需用户批准，macOS 支持检查点回滚。通过 Android 应用端到端加密连接远程批准。聊天、文件、密钥留在本地，无遥测，Apache-2.0 许可。
+基于 Electron 的桌面应用，用户可与多个具名 Bot 单聊或群聊，Bot 在指定工作文件夹内规划、运行命令、编辑文件并互相交接，群聊由协调者拆分与汇总步骤。安全机制：命令在沙箱运行，所有工具调用经统一策略引擎，变更清单可审查，macOS 支持自动检查点回滚，操作写入审计日志；Android 应用经端到端加密连接远程审批。模型可走 Ollama 本地模型、OpenRouter 或自有 API key，聊天/文件/密钥留在本地，无遥测。安装方式为官网下载安装包，或 Node/pnpm 从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Pi Bot 是一款 Electron 桌面应用，用户在个人电脑上组建多个具
 
 ## 能力要点
 
-- 多个 Bot 群组协作：协调者规划任务并分发、汇总结果，执行前需用户确认
-- 统一策略引擎与沙箱（@anthropic-ai/sandbox-runtime），操作写入审计日志
-- Claude Code、Codex、Cursor、OpenCode、Antigravity 可作为 Bot 加入
-- Android 应用端到端加密连接，手机远程批准执行步骤
+- 群聊多 Bot 协作，协调者规划分工、成员执行后汇总
+- 命令沙箱运行 + 统一策略引擎审批 + macOS 自动检查点回滚
+- Android 应用端到端加密远程审批，iOS 处于公开测试
+- 支持 Ollama 本地模型、OpenRouter 与自有 API key，无遥测
 
 ## 适用场景
 
-- 让多个 AI Bot 在本地文件夹协作完成编码/研究/写作任务
-- 高风险命令执行前在手机上远程批准
-- 接入 MCP 服务器、技能与知识库扩展 Bot 能力
-- 配置定时、文件夹触发或连接触发的例行任务
+- 让多个 AI Bot 协作完成编码、写作等本地文件任务
+- 高风险操作执行前在本机或手机上逐项确认
+- 在本地模型下离线运行 AI 助手团队
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
+`多智能体` `浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
-> L30: commands, edit files and hand work to each other, while every risky step waits for your approval.
-> L42: - **Bots and roles.** Create Bots with a name, a role (developer, researcher, writer, translator,
+> L12: - **Bring your coding agents.** Claude Code, Codex, Cursor, OpenCode and Antigravity join as Bots
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `941e98816769` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e3bfcf426c35` · [字段定义](../../DATASET.md)*

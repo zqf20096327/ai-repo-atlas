@@ -1,6 +1,6 @@
 # samihalawa/visual-ui-debug-agent-mcp
 
-⭐ 86 · JavaScript · ISC · 推送 2026-12-01 · [GitHub](https://github.com/samihalawa/visual-ui-debug-agent-mcp) · [官网](https://www.npmjs.com/package/visual-ui-debug-agent-mcp) · 个人维护
+⭐ 86 · TypeScript · ISC · 推送 2026-12-11 · [GitHub](https://github.com/samihalawa/visual-ui-debug-agent-mcp) · [官网](https://www.npmjs.com/package/visual-ui-debug-agent-mcp) · 个人维护
 
 **给 MCP 客户端提供浏览器 UI 检查与测试能力的 MCP 服务器**
 

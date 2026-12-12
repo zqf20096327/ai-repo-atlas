@@ -1,6 +1,6 @@
 # MerkyorLynn/Lynn
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
 
 **给个人用户的开源桌面 AI 助手与 CLI，提供对话、任务执行与本地模型运行**
 

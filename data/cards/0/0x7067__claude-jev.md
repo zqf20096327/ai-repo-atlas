@@ -1,6 +1,6 @@
 # 0x7067/claude-jev
 
-⭐ 27 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/0x7067/claude-jev) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/0x7067/claude-jev) · 个人维护
 
 **Claude Code 插件：用 Jev 做规则检查、逐行压缩与提示路由**
 

@@ -1,6 +1,6 @@
 # lufox-digital/composer-agent-skill-plugin
 
-⭐ 11 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lufox-digital/composer-agent-skill-plugin) · 组织维护
+⭐ 12 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lufox-digital/composer-agent-skill-plugin) · 组织维护
 
 **为 PHP 项目通过 Composer 分发管理 AI Agent 技能的插件**
 

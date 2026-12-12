@@ -1,6 +1,6 @@
 # Smart-AI-Memory/attune-ai
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Smart-AI-Memory/attune-ai) · [官网](https://attune-ai.dev) · 组织维护
+⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Smart-AI-Memory/attune-ai) · [官网](https://attune-ai.dev) · 组织维护
 
 **为 Claude Code 提供持久记忆与凭证验证工作流的插件/CLI**
 

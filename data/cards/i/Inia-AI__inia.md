@@ -1,6 +1,6 @@
 # Inia-AI/inia
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Inia-AI/inia) · [官网](https://www.inia.ai) · 组织维护
+⭐ 3 · C# · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Inia-AI/inia) · [官网](https://www.inia.ai) · 组织维护
 
 **面向分析师的文档生成带引用草稿报告平台**
 

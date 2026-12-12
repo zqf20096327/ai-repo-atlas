@@ -1,6 +1,6 @@
 # lennix1337/Genexus18MCP
 
-⭐ 50 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
+⭐ 50 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
 
 **让 AI 客户端读写 GeneXus 知识库的 MCP 服务器**
 

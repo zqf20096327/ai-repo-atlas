@@ -1,6 +1,6 @@
 # ChrisChen667788/office-zoo
 
-⭐ 91 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ChrisChen667788/office-zoo) · [官网](https://github.com/ChrisChen667788/office-zoo) · 个人维护 · 中文 README
+⭐ 91 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/office-zoo) · [官网](https://github.com/ChrisChen667788/office-zoo) · 个人维护 · 中文 README
 
 **面向打工人的 AI 自演职场狼人杀模拟剧场，可玩可学劳动法**
 

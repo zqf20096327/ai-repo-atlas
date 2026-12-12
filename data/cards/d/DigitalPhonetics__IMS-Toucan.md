@@ -1,6 +1,6 @@
 # DigitalPhonetics/IMS-Toucan
 
-⭐ 2,212 · Python · Apache-2.0 · 推送 2026-01-25 · [GitHub](https://github.com/DigitalPhonetics/IMS-Toucan) · 组织维护
+⭐ 2,213 · Python · Apache-2.0 · 推送 2026-01-25 · [GitHub](https://github.com/DigitalPhonetics/IMS-Toucan) · 组织维护
 
 **覆盖7000+语言的文本转语音（TTS）工具包，支持训练与推理**
 

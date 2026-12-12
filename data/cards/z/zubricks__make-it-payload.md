@@ -1,6 +1,6 @@
 # zubricks/make-it-payload
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zubricks/make-it-payload) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zubricks/make-it-payload) · 组织维护
 
 **帮助 AI agent 按 Payload 3/4 原生模式开发的技能包**
 

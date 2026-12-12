@@ -1,6 +1,6 @@
 # Kiln-AI/Kiln
 
-⭐ 5,334 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Kiln-AI/Kiln) · [官网](https://kiln.app) · 组织维护
+⭐ 5,336 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Kiln-AI/Kiln) · [官网](https://kiln.app) · 组织维护
 
 **团队协作的 AI 开发全流程工作台：评测、RAG、微调、合成数据**
 

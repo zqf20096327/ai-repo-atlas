@@ -1,6 +1,6 @@
 # alibaba/pipcook
 
-⭐ 2,592 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/alibaba/pipcook) · [官网](https://alibaba.github.io/pipcook/) · 组织维护 · 中文 README
+⭐ 2,591 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/alibaba/pipcook) · [官网](https://alibaba.github.io/pipcook/) · 组织维护 · 中文 README
 
 **面向 Web 工程师的 JavaScript 机器学习应用框架**
 

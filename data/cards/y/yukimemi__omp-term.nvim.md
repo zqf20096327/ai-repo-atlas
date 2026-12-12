@@ -1,6 +1,6 @@
 # yukimemi/omp-term.nvim
 
-⭐ 3 · Lua · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
+⭐ 3 · Lua · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
 
 **在 Neovim 终端缓冲区中运行 omp 编码代理的插件**
 

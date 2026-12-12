@@ -1,6 +1,6 @@
 # ltmoerdani/opencode-copilot-chat
 
-⭐ 216 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ltmoerdani/opencode-copilot-chat) · [官网](https://opencode.ai) · 个人维护
+⭐ 218 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ltmoerdani/opencode-copilot-chat) · [官网](https://opencode.ai) · 个人维护
 
 **把 OpenCode 网关模型接入 GitHub Copilot Chat 的 VS Code 扩展**
 

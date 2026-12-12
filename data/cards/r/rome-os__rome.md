@@ -1,6 +1,6 @@
 # rome-os/rome
 
-⭐ 1,109 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rome-os/rome) · [官网](https://romeos.cc) · 组织维护
+⭐ 1,113 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rome-os/rome) · [官网](https://romeos.cc) · 组织维护
 
 **自托管的个人 AI agent 操作系统，支持持久代理与定时任务**
 

@@ -1,6 +1,6 @@
 # microsoft/typeagent-py
 
-⭐ 898 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/typeagent-py) · 组织维护
+⭐ 899 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/typeagent-py) · 组织维护
 
 **面向开发者的结构化 RAG Python 库：摄入、索引、查询**
 

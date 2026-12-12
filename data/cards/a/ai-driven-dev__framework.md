@@ -1,6 +1,6 @@
 # ai-driven-dev/framework
 
-⭐ 607 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai-driven-dev/framework) · [官网](https://www.ai-driven-development.org) · 组织维护 · 中文 README
+⭐ 607 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ai-driven-dev/framework) · [官网](https://www.ai-driven-development.org) · 组织维护 · 中文 README
 
 **为 AI 编码工具提供标准化 SDLC 工作流的插件框架**
 

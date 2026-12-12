@@ -1,6 +1,6 @@
 # willmartAQE/SyndicateAI
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
 
 **给开发者的本地优先 AI 编码助手，支持分布式闲置算力交换**
 

@@ -1,6 +1,6 @@
 # MoFox-Studio/Neo-MoFox
 
-⭐ 135 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/MoFox-Studio/Neo-MoFox) · 组织维护 · 中文 README
+⭐ 134 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/MoFox-Studio/Neo-MoFox) · 组织维护 · 中文 README
 
 **可插拔的 AI 聊天机器人框架：构建带情感与记忆的数字伙伴**
 

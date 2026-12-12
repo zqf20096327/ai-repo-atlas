@@ -1,6 +1,6 @@
 # meepolabs/routectl
 
-⭐ 21 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
 
 **本地 LLM 路由器：统一 OpenAI/Anthropic 端点，跨供应商故障转移**
 

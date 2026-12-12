@@ -1,6 +1,6 @@
 # Shikasar7/CicaTavern
 
-⭐ 149 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护
+⭐ 150 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护
 
 **为角色扮演玩家运行酒馆角色卡的本地客户端，自带配图与朗读**
 

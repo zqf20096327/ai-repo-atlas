@@ -1,6 +1,6 @@
 # NotJoeMartinez/yt-fts
 
-⭐ 1,815 · Python · Unlicense · 推送 2026-01-22 · [GitHub](https://github.com/NotJoeMartinez/yt-fts) · 个人维护
+⭐ 1,814 · Python · Unlicense · 推送 2026-01-22 · [GitHub](https://github.com/NotJoeMartinez/yt-fts) · 个人维护
 
 **命令行抓取 YouTube 频道字幕并做全文/语义检索的工具**
 

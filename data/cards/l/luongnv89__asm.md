@@ -2,9 +2,9 @@
 
 ⭐ 978 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**为 AI 编码 agent 统一安装与管理技能的 CLI**
+**为 AI 编码 agent 安装与审计 skills 的 CLI 管理器**
 
-面向 AI agent 与自动化的可脚本化 CLI：跨 Claude Code、Codex、Cursor 等 21 个 provider 统一列出、搜索、安装、审计技能，目录收录 88 个仓库的 7,298 条技能。所有命令支持 --json 与 --yes 实现非交互使用；安装前做 frontmatter 校验与安全扫描（shell 执行、网络访问、凭据暴露）；提供常驻上下文 token 统计与 residency 审计，以及不安装、仅输出 SKILL.md 正文的 asm get 参考层。需 Node.js 22+ 与 git 2.20+，MIT 许可，无账号与遥测。
+agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化 CLI，用于跨 Claude Code、Codex、Cursor 等 21 个 provider 安装、搜索、审计与组织 skills。每个命令支持 --json 与 --yes 以便非交互使用，另提供可选 TUI。机制包括安装前 frontmatter 校验与安全扫描（shell 执行/网络访问/凭据暴露）、registry commit 锁定、常驻上下文 token 统计、重复与语义重叠审计、--library 本地库与跨工具链接。需 Node.js 22+ 与 git 2.20+；MIT 许可，无账号与遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 跨 21 个 provider 的统一技能清单与管理（list/search/install/audit）
-- 全部命令支持 --json/--yes，供 agent 与 CI 非交互调用
-- 安装前安全扫描（shell exec、网络访问、凭据暴露）与注册表 commit 锁定
-- 常驻 token 统计、residency 审计与零常驻的 asm get 参考层
+- 跨 21 个 provider 的 skills 统一清单（asm list --json）
+- 安装前安全扫描：检测 shell 执行、网络访问、凭据暴露
+- 常驻 token 成本统计与 residency 审计（stats --tokens / audit residency）
+- asm get 免安装读取 SKILL.md 正文，零常驻成本
 
 ## 适用场景
 
-- 多个 AI 编码工具各装了一份技能时统一盘点与去重
-- 让 agent 脚本化地搜索、安装、审计技能并解析 JSON 输出
-- 控制技能描述占用的上下文 token 预算
-- 安装前扫描技能是否含危险命令或凭据暴露
+- 统一查看分散在多个 agent 工具目录下的已安装 skills
+- 安装前扫描第三方 skill 的安全风险
+- 统计并削减 skills 占用的 agent 上下文成本
+- 在 CI 或脚本中用 JSON 输出驱动 skill 的安装与清理
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发者工具/AI agent 生态
 
 ## 证据(README 行号)
 
-> L10: # CLI to install and manage agent skills
 > L12: **agent-skill-manager** (`asm`) is a scriptable CLI built for AI agents and automation — install, search, audit, an
+> L33: |**Providers**|21 providers (Agents, Claude Code, Pi, OpenCode, Codex, …)|
+> L47: 1. Install `asm` once (npm or curl).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `50b80066dc07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `6f87783baaeb` · [字段定义](../../DATASET.md)*

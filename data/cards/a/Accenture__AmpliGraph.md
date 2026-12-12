@@ -1,6 +1,6 @@
 # Accenture/AmpliGraph
 
-⭐ 2,247 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Accenture/AmpliGraph) · 组织维护
+⭐ 2,246 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Accenture/AmpliGraph) · 组织维护
 
 **面向开发者的知识图谱表示学习与链接预测 Python 库**
 

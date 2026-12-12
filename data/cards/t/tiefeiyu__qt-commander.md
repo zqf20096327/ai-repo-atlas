@@ -1,6 +1,6 @@
 # tiefeiyu/qt-commander
 
-⭐ 11 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tiefeiyu/qt-commander) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tiefeiyu/qt-commander) · 个人维护
 
 **给 AI agent 提供实时 Qt GUI 自动化的 MCP server**
 

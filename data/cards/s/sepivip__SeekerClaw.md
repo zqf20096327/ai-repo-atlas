@@ -1,6 +1,6 @@
 # sepivip/SeekerClaw
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
+⭐ 322 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
 
 **把 Android 手机变成 24/7 个人 AI agent 的应用**
 

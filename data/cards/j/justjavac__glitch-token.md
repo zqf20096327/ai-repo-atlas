@@ -1,6 +1,6 @@
 # justjavac/glitch-token
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/justjavac/glitch-token) · [官网](https://glitch-token.denohub.com) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/justjavac/glitch-token) · [官网](https://glitch-token.denohub.com) · 个人维护 · 中文 README
 
 **LLM 故障 token 资料库：103 条异常 token 考据与检索**
 

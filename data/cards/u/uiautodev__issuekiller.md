@@ -1,6 +1,6 @@
 # uiautodev/issuekiller
 
-⭐ 4 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
 
 **看板式守护进程：从 GitHub issue 驱动编码 agent 自动开 PR 并合并**
 

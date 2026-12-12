@@ -1,6 +1,6 @@
 # yf-hao/haomd
 
-⭐ 55 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/yf-hao/haomd) · 个人维护 · 中文 README
+⭐ 55 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/yf-hao/haomd) · 个人维护 · 中文 README
 
 **面向写作者的跨平台 AI Markdown 编辑器**
 

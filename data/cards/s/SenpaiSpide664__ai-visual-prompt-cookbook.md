@@ -1,6 +1,6 @@
 # SenpaiSpide664/ai-visual-prompt-cookbook
 
-⭐ 161 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
+⭐ 161 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
 
 **给图像生成者的可复用 JSON 风格提示词数据集**
 

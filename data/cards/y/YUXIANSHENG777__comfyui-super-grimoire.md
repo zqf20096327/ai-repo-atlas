@@ -1,6 +1,6 @@
 # YUXIANSHENG777/comfyui-super-grimoire
 
-⭐ 22 · HTML · 推送 2026-07-13 · [GitHub](https://github.com/YUXIANSHENG777/comfyui-super-grimoire) · 个人维护 · 中文 README
+⭐ 23 · HTML · 推送 2026-07-13 · [GitHub](https://github.com/YUXIANSHENG777/comfyui-super-grimoire) · 个人维护 · 中文 README
 
 **AI绘画提示词组合器：标签管理与ComfyUI生图Web前端**
 

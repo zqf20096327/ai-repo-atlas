@@ -1,6 +1,6 @@
 # RumenDamyanov/php-seo
 
-⭐ 10 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/RumenDamyanov/php-seo) · 个人维护
+⭐ 10 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RumenDamyanov/php-seo) · 个人维护
 
 **面向 PHP 开发者的 AI 生成 SEO 元标签的框架无关库**
 

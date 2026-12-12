@@ -1,6 +1,6 @@
 # n8n-io/n8n
 
-⭐ 213,799 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/n8n-io/n8n) · [官网](https://n8n.io) · 组织维护
+⭐ 213,894 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/n8n-io/n8n) · [官网](https://n8n.io) · 组织维护
 
 **给开发/运维团队的 AI Agent 与工作流自动化平台**
 

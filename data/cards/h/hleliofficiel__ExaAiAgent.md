@@ -1,6 +1,6 @@
 # hleliofficiel/ExaAiAgent
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hleliofficiel/ExaAiAgent) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hleliofficiel/ExaAiAgent) · 个人维护
 
 **给开发与安全团队的 AI 渗透测试框架，自动发现并验证漏洞**
 

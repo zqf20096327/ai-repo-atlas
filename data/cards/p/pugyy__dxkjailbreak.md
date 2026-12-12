@@ -1,6 +1,6 @@
 # pugyy/dxkjailbreak
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供多域安全工作流预设的插件**
 

@@ -1,6 +1,6 @@
 # g4sk0/mergen-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/g4sk0/mergen-mcp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-02-26 · [GitHub](https://github.com/g4sk0/mergen-mcp) · 个人维护
 
 **面向渗透测试人员的 MCP 服务器：让 AI 代理调度 44+ 安全工具**
 

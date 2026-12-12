@@ -1,6 +1,6 @@
 # BESSER-PEARL/llm-agora
 
-⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BESSER-PEARL/llm-agora) · [官网](https://llm-agora.besser-pearl.org/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BESSER-PEARL/llm-agora) · [官网](https://llm-agora.besser-pearl.org/) · 组织维护
 
 **多 LLM 答案的治理选型演示应用：评审盲投+可执行策略**
 

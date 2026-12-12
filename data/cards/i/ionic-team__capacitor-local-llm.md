@@ -1,6 +1,6 @@
 # ionic-team/capacitor-local-llm
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ionic-team/capacitor-local-llm) · 组织维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ionic-team/capacitor-local-llm) · 组织维护
 
 **Capacitor 插件：在 iOS/Android 应用内运行端侧 LLM**
 

@@ -1,6 +1,6 @@
 # Rapace7/RapaceGo
 
-⭐ 26 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/Rapace7/RapaceGo) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/Rapace7/RapaceGo) · 个人维护 · 中文 README
 
 **本地 AI 围棋对弈与复盘讲解的 Windows 桌面工具**
 

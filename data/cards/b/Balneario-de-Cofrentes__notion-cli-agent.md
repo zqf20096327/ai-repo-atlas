@@ -1,6 +1,6 @@
 # Balneario-de-Cofrentes/notion-cli-agent
 
-⭐ 92 · TypeScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Balneario-de-Cofrentes/notion-cli-agent) · [官网](https://www.npmjs.com/package/notion-cli-agent) · 个人维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Balneario-de-Cofrentes/notion-cli-agent) · [官网](https://www.npmjs.com/package/notion-cli-agent) · 个人维护
 
 **供 AI agent 调用的 Notion 命令行工具：读写工作区与批量操作**
 

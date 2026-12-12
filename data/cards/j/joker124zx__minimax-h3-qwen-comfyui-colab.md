@@ -1,6 +1,6 @@
 # joker124zx/minimax-h3-qwen-comfyui-colab
 
-⭐ 23 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/joker124zx/minimax-h3-qwen-comfyui-colab) · 个人维护 · 中文 README
+⭐ 24 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/joker124zx/minimax-h3-qwen-comfyui-colab) · 个人维护 · 中文 README
 
 **给内容创作者的单文件 Colab：一键云端部署 ComfyUI 跑视频/图像生成**
 

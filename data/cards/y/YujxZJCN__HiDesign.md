@@ -1,6 +1,6 @@
 # YujxZJCN/HiDesign
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/YujxZJCN/HiDesign) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/YujxZJCN/HiDesign) · 个人维护 · 中文 README
 
 **给产品团队的原型工作台：从想法对齐到可交互 HTML 原型**
 

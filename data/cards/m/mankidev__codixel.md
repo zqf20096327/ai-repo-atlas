@@ -1,6 +1,6 @@
 # mankidev/codixel
 
-⭐ 448 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mankidev/codixel) · 个人维护
+⭐ 451 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mankidev/codixel) · 个人维护
 
 **教 Claude Code 用代码制作像素画与游戏动画技能包**
 

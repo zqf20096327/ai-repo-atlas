@@ -1,6 +1,6 @@
 # uf0rs/wopps-agent
 
-⭐ 3 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/uf0rs/wopps-agent) · [官网](https://github.com/uf0rs/wopps-agent/releases/latest) · 组织维护
+⭐ 4 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/uf0rs/wopps-agent) · [官网](https://github.com/uf0rs/wopps-agent/releases/latest) · 组织维护
 
 **面向终端用户的本地终端 AI 助手，含对话式视频剪辑功能**
 

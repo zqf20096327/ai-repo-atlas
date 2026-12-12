@@ -1,6 +1,6 @@
 # qlqqs/ROOMusic
 
-⭐ 43 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
+⭐ 46 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
 
 **自托管音乐串流服务器：AI 管家整理曲库资料**
 

@@ -1,6 +1,6 @@
 # google-deepmind/dm_control
 
-⭐ 4,752 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/dm_control) · 组织维护
+⭐ 4,751 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/dm_control) · 组织维护
 
 **基于 MuJoCo 物理引擎的强化学习环境库**
 

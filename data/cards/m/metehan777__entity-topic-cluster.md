@@ -1,6 +1,6 @@
 # metehan777/entity-topic-cluster
 
-⭐ 40 · JavaScript · MIT · 推送 2026-02-26 · [GitHub](https://github.com/metehan777/entity-topic-cluster) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-02-26 · [GitHub](https://github.com/metehan777/entity-topic-cluster) · 个人维护
 
 **浏览器内运行的开源实体主题聚类与知识图谱可视化工具**
 

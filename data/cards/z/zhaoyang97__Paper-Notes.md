@@ -1,10 +1,10 @@
 # zhaoyang97/Paper-Notes
 
-⭐ 2,523 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 个人维护 · 中文 README
+⭐ 2,523 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 组织维护 · 中文 README
 
-**给研究者快速读懂顶会论文的解读笔记集**
+**面向 AI 研究者的顶会论文中文解读集合站**
 
-收录 33000+ 篇 AI/LLM/NLP/CV 顶会论文解读，覆盖 ACL、CVPR、ICLR、NeurIPS、ICML 等 15 个会议，按 49 个研究方向（LLM 推理、多模态 VLM、Agent、自动驾驶等）组织为 Markdown 目录，经 MkDocs 文档站在线阅读并支持全站搜索。内容持续按会议版本更新，采用 CC BY-NC-SA 4.0 授权（非商业使用），提供在线站点、Issue/邮件反馈与 QQ 交流群渠道。
+以仓库与在线站点形式组织的 AI 论文解读合集，收录 33,000+ 篇 ACL、CVPR、ICLR、NeurIPS、ICML 等 15 个会议的论文笔记，按 40 多个研究方向（LLM 推理、多模态 VLM、Agent、RAG 等）分类存放，提供全站搜索、会议论文清单与研究方向 Top100 精选，内容采用 CC BY-NC-SA 4.0 授权（非商业使用），并有按会议分版本的发布记录与更新路线图。适合需要快速了解论文核心思想的研究者与学习者阅读。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 33000+ 篇顶会论文解读，覆盖 15 个会议
-- 按 49 个研究方向分类组织，附各领域笔记数统计
-- 提供在线阅读站点与全站搜索
-- 内容采用 CC BY-NC-SA 4.0 授权
+- 收录 33,000+ 篇顶会论文解读，覆盖 15 个会议
+- 按 40+ 研究方向分类组织，每领域提供笔记清单
+- 提供在线站点（papernotes.org）与全站搜索
+- 研究方向 Top100 精选与会议论文完整清单
 
 ## 适用场景
 
-- 5 分钟了解一篇顶会论文的核心思想
-- 按研究方向（如 LLM 推理、图像生成）浏览领域论文
-- 跟踪最新会议（AAAI 2027、NeurIPS 2026）论文进展
+- 快速了解某篇顶会论文的核心思想
+- 按研究方向（如 LLM Agent、多模态）查找相关论文
+- 跟踪最新会议（CVPR 2026、NeurIPS 2026）的论文进展
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`教程课程` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: - 📖 **33000+** 篇 AI · LLM · NLP · CV 顶会论文解读
-> L74: |文件夹|领域|笔记数|
-> L16: **https://papernotes.org/** · 按领域精选 Top 100（LLM · 多模态 VLM · 视觉感知 · 自动驾驶 · 经典论文深度解读）
+> L10: **5分钟读懂一篇顶会论文，一个仓库读懂最新 AI 进展。**
+> L11: - 📖 **33000+** 篇 AI · LLM · NLP · CV 顶会论文解读
+> L88: |文件夹|领域|笔记数|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `977f4cf5c047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `967c7907e68d` · [字段定义](../../DATASET.md)*

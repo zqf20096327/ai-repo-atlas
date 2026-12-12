@@ -1,6 +1,6 @@
 # PerryLink/dsh-defend
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的提示注入/越狱/密钥泄露防护插件**
 

@@ -1,6 +1,6 @@
 # google-deepmind/origami-design
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
 
 **把 3D 树状骨架转为可平折折纸折痕图与 3D 模型的 Python 管线**
 

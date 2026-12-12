@@ -1,6 +1,6 @@
 # eth-sri/matharena
 
-⭐ 302 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/eth-sri/matharena) · [官网](https://matharena.ai) · 组织维护
+⭐ 303 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/eth-sri/matharena) · [官网](https://matharena.ai) · 组织维护
 
 **在最新数学竞赛与奥赛上评测 LLM 的平台**
 

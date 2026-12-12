@@ -1,6 +1,6 @@
 # DeHor-Labs/transcreve-ai
 
-⭐ 11 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/DeHor-Labs/transcreve-ai) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DeHor-Labs/transcreve-ai) · 个人维护 · 中文 README
 
 **把视频链接转为可检索多模态知识档案的 CLI 管线**
 

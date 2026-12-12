@@ -1,6 +1,6 @@
 # JMINN0/ai-background-screen
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
 
 **让 AI agent 在 Android 虚拟屏上后台操作 App 的 MCP 工具**
 

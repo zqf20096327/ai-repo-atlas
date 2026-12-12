@@ -1,6 +1,6 @@
 # lioensky/VCPToolBox
 
-⭐ 2,485 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lioensky/VCPToolBox) · [官网](https://www.vcptoolbox.com) · 个人维护 · 中文 README
+⭐ 2,484 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/lioensky/VCPToolBox) · [官网](https://www.vcptoolbox.com) · 个人维护 · 中文 README
 
 **部署在 LLM API 与前端之间的 Agent 运行时与记忆/插件中间层**
 

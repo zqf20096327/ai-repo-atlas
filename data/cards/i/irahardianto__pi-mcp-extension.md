@@ -1,6 +1,6 @@
 # irahardianto/pi-mcp-extension
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/irahardianto/pi-mcp-extension) · [官网](https://pi.dev/packages/pi-mcp-extension) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/irahardianto/pi-mcp-extension) · [官网](https://pi.dev/packages/pi-mcp-extension) · 个人维护
 
 **为 Pi 编码代理接入任意 MCP 服务器的客户端扩展**
 

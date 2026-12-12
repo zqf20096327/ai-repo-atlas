@@ -1,6 +1,6 @@
 # lupingQAQ/inkblade
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/lupingQAQ/inkblade) · [官网](https://lupingqaq.github.io/inkblade/) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/lupingQAQ/inkblade) · [官网](https://lupingqaq.github.io/inkblade/) · 个人维护 · 中文 README
 
 **面向 LLM 训练/推理集群的授权渗透测试框架**
 

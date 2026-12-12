@@ -1,6 +1,6 @@
 # badchars/hackbrowser-mcp
 
-⭐ 30 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/hackbrowser-mcp) · [官网](https://github.com/badchars/hackbrowser-mcp#quick-start) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/hackbrowser-mcp) · [官网](https://github.com/badchars/hackbrowser-mcp#quick-start) · 个人维护
 
 **面向安全测试的浏览器 MCP 服务器：给 AI agent 一台 Firefox 做渗透测试**
 

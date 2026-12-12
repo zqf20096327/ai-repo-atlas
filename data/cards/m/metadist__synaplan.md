@@ -1,6 +1,6 @@
 # metadist/synaplan
 
-⭐ 1,796 · PHP · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/metadist/synaplan) · [官网](https://www.synaplan.com) · 组织维护
+⭐ 1,704 · PHP · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/metadist/synaplan) · [官网](https://www.synaplan.com) · 组织维护
 
 **自托管 AI 助手平台：接知识、模型与多渠道对话**
 

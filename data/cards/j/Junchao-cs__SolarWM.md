@@ -1,6 +1,6 @@
 # Junchao-cs/SolarWM
 
-⭐ 912 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Junchao-cs/SolarWM) · [官网](https://junchao-cs.github.io/SolarWM-Web/) · 组织维护
+⭐ 913 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Junchao-cs/SolarWM) · [官网](https://junchao-cs.github.io/SolarWM-Web/) · 组织维护
 
 **交互式视频世界模型开源框架：数据+训练+实时部署**
 

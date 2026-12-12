@@ -1,6 +1,6 @@
 # genai-nantes-meetup/meetups
 
-⭐ 50 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/genai-nantes-meetup/meetups) · [官网](https://www.meetup.com/generative-ai-nantes/) · 组织维护
+⭐ 50 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/genai-nantes-meetup/meetups) · [官网](https://www.meetup.com/generative-ai-nantes/) · 组织维护
 
 **法国南特 GenAI 聚会的活动资料与日程索引**
 

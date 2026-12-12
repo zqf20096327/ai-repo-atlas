@@ -1,6 +1,6 @@
 # mittal-parth/hackathon-curation-agent
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-05-03 · [GitHub](https://github.com/mittal-parth/hackathon-curation-agent) · [官网](https://webclub.nitk.ac.in/hackclub_nitk) · 组织维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-05-03 · [GitHub](https://github.com/mittal-parth/hackathon-curation-agent) · [官网](https://webclub.nitk.ac.in/hackclub_nitk) · 组织维护
 
 **从 Gmail 通讯中自动筛选招 Hackathon 并推送到表格与 Twitter 的 AI 代理**
 

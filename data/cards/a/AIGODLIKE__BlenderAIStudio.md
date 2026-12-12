@@ -1,6 +1,6 @@
 # AIGODLIKE/BlenderAIStudio
 
-⭐ 150 · Python · GPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/AIGODLIKE/BlenderAIStudio) · 组织维护
+⭐ 149 · Python · GPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/AIGODLIKE/BlenderAIStudio) · 组织维护
 
 **Blender 插件：调用 AI 模型将 3D 场景渲染图生成海报/概念图**
 

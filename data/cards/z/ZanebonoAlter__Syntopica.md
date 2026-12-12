@@ -1,6 +1,6 @@
 # ZanebonoAlter/Syntopica
 
-⭐ 29 · Go · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
+⭐ 29 · Go · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
 
 **面向个人研究的语义化 RSS 信息工作台：把订阅整理成主题脉络**
 

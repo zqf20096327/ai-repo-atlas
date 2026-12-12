@@ -1,6 +1,6 @@
 # matrixarkai/TemporalStore
 
-⭐ 213 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
+⭐ 213 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
 
 **Rust 存储引擎：统一承载在线特征、LLM 上下文与风控状态**
 

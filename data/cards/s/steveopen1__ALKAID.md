@@ -1,6 +1,6 @@
 # steveopen1/ALKAID
 
-⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/steveopen1/ALKAID) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给授权渗透测试人员的 AI 自主渗透测试平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

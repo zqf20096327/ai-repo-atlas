@@ -1,6 +1,6 @@
 # Prescott-Data/jarviscore-framework
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Prescott-Data/jarviscore-framework) · [官网](https://jarviscore.developers.prescottdata.io/) · 组织维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Prescott-Data/jarviscore-framework) · [官网](https://jarviscore.developers.prescottdata.io/) · 组织维护
 
 **多 AI agent 对等网格运行时，供开发者构建协作代理**
 

@@ -1,6 +1,6 @@
 # DataZooDE/anofox-ml
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DataZooDE/anofox-ml) · 组织维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DataZooDE/anofox-ml) · 组织维护
 
 **让 DuckDB 用户在 SQL 中按组拟合 196 个 scikit-learn 兼容模型**
 

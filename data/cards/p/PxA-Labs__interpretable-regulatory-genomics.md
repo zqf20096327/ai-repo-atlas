@@ -1,6 +1,6 @@
 # PxA-Labs/interpretable-regulatory-genomics
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PxA-Labs/interpretable-regulatory-genomics) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PxA-Labs/interpretable-regulatory-genomics) · 组织维护
 
 **用可解释 ML 从 ENCODE 数据识别非编码 DNA 调控开关**
 

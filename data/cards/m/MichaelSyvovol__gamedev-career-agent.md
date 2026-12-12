@@ -1,6 +1,6 @@
 # MichaelSyvovol/gamedev-career-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MichaelSyvovol/gamedev-career-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MichaelSyvovol/gamedev-career-agent) · 个人维护
 
 **游戏行业求职的 Claude Code 插件：抓取评分岗位、看板跟踪、人工审批外发**
 

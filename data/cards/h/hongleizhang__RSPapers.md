@@ -1,6 +1,6 @@
 # hongleizhang/RSPapers
 
-⭐ 6,515 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/hongleizhang/RSPapers) · 个人维护
+⭐ 6,516 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/hongleizhang/RSPapers) · 个人维护
 
 **推荐系统必读论文与教程的策展清单**
 

@@ -1,6 +1,6 @@
 # EnragedAntelope/comfyui-identity-forge
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · 个人维护
 
 **ComfyUI 角色提示词生成节点：下拉选择生成可复现角色描述**
 

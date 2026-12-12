@@ -1,6 +1,6 @@
 # chmonitor/chmonitor
 
-⭐ 307 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
+⭐ 307 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
 
 **面向 ClickHouse 运维者的监控仪表盘与 AI 建议顾问**
 

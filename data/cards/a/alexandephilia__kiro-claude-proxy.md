@@ -1,6 +1,6 @@
 # alexandephilia/kiro-claude-proxy
 
-⭐ 27 · Go · 推送 2026-03-11 · [GitHub](https://github.com/alexandephilia/kiro-claude-proxy) · 个人维护
+⭐ 26 · Go · 推送 2026-03-11 · [GitHub](https://github.com/alexandephilia/kiro-claude-proxy) · 个人维护
 
 **Go 本地代理：用 Kiro/AWS 凭证让 Claude Code 免 Anthropic 计费后端运行**
 

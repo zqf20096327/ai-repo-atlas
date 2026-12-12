@@ -1,6 +1,6 @@
 # SYSTRAN/faster-whisper
 
-⭐ 27,420 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/SYSTRAN/faster-whisper) · 组织维护
+⭐ 27,449 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/SYSTRAN/faster-whisper) · 组织维护
 
 **Whisper 的 CTranslate2 重实现，语音转文字推理库**
 

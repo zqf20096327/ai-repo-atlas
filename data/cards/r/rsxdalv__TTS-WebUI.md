@@ -1,10 +1,10 @@
 # rsxdalv/TTS-WebUI
 
-⭐ 3,327 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
+⭐ 3,327 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
 
-**集成多引擎的语音合成与音乐生成网页界面**
+**整合多种 TTS/音频生成模型的 WebUI**
 
-基于 Gradio 与 React 的单界面 WebUI，聚合文本转语音、音频/音乐生成与音频转换三类模型（如 Bark、XTTSv2、MusicGen、RVC、Demucs 等），多数模型以扩展形式从启动器按需安装到独立 venv。提供 winget 安装包、zip 二进制、源码与 Docker 四种途径；内置 OpenAI 兼容 API（localhost:7778），可接入 SillyTavern、OpenWebUI 等客户端。依赖各模型许可可能有所不同，代码库本身为 MIT。
+基于 Gradio 与 React 的单一 WebUI，通过扩展机制集成数十个文本转语音、音乐/音频生成与音频转换模型（如 Bark、XTTSv2、GPT-SoVITS、CosyVoice、MusicGen、RVC 等）。默认安装部分模型，其余以扩展形式从界面内安装，每个引擎使用独立 venv。提供 winget 安装包、zip 二进制、源码构建与 Docker 部署，并暴露 OpenAI 兼容 API 供 SillyTavern、OpenWebUI 等调用。更新需手动操作，扩展间可能存在兼容性问题。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 聚合 40+ TTS、音乐生成与音频转换模型，多数以扩展按需安装
-- 各引擎独立 venv 安装，互不污染
-- 内置 OpenAI 兼容 TTS API（/v1/audio/speech）
-- 支持 winget、zip 二进制、源码与 Docker 多种安装方式
+- 单一 Gradio + React WebUI 集成 30+ 语音/音频模型
+- 扩展机制：非默认模型从界面内按需安装，各自独立 venv
+- 提供 OpenAI 兼容 TTS API 端点（localhost:7778）
+- 支持 winget 安装包、zip 二进制、源码与 Docker 多种安装方式
 
 ## 适用场景
 
-- 在本地网页界面中用多个 TTS 模型生成语音
-- 用 MusicGen/ACE-Step 等模型生成音乐音频
-- 把本地 TTS 接入 SillyTavern 或 OpenWebUI 做语音输出
-- 用 RVC/Demucs 做变声与音轨分离
+- 在本地网页界面集中使用多个开源 TTS 模型生成语音
+- 生成音乐/音频（MusicGen、Stable Audio、ACE-Step 等）
+- 通过 OpenAI 兼容 API 给 SillyTavern、OpenWebUI 接入 TTS
+- 使用 RVC/Demucs 等工具做声音转换与音频处理
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: TTS WebUI
 > L37: ## Supported Models
-> L69: \* These models are not installed by default, instead they are available as extensions.
-> L124: 4. Start the app, and install the engines you use from the Extensions page. Python, uv and ffmpeg are fetched into
+> L170: Extensions are available to install from the webui itself, or using React UI. They can also be installed using the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `72132e4596eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9e3eb40df979` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # guohuiyuan/novel-scan
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/guohuiyuan/novel-scan) · 个人维护 · 中文 README
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/guohuiyuan/novel-scan) · 个人维护 · 中文 README
 
 **把网文 .txt 生成可发布扫书稿的 Agent Skill**
 

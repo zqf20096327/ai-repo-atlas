@@ -1,6 +1,6 @@
 # stanislavkozlovski/dclaude
 
-⭐ 16 · Python · 推送 2026-12-10 · [GitHub](https://github.com/stanislavkozlovski/dclaude) · 个人维护
+⭐ 16 · Python · 推送 2026-12-12 · [GitHub](https://github.com/stanislavkozlovski/dclaude) · 个人维护
 
 **在 Docker 容器内全权限运行 Claude Code / Codex 的封装器**
 

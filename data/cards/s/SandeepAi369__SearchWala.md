@@ -1,6 +1,6 @@
 # SandeepAi369/SearchWala
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SandeepAi369/SearchWala) · [官网](https://sandeepai369.github.io/SearchWala/) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SandeepAi369/SearchWala) · [官网](https://sandeepai369.github.io/SearchWala/) · 个人维护
 
 **本地运行的元搜索与网页抓取 MCP 服务器，生成带引用的答案**
 

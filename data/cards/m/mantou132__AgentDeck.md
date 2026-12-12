@@ -1,6 +1,6 @@
 # mantou132/AgentDeck
 
-⭐ 11 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
 
 **在手机上远程控制与审批电脑端编码 Agent 的应用**
 

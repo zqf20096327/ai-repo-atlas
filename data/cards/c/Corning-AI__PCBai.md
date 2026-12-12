@@ -1,6 +1,6 @@
 # Corning-AI/PCBai
 
-⭐ 33 · 推送 2026-01-05 · [GitHub](https://github.com/Corning-AI/PCBai) · 组织维护
+⭐ 32 · 推送 2026-01-05 · [GitHub](https://github.com/Corning-AI/PCBai) · 组织维护
 
 **对话式 PCB 设计 agent：用自然语言生成与优化电路板**
 

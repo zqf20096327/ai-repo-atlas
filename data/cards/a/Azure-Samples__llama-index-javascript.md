@@ -1,6 +1,6 @@
 # Azure-Samples/llama-index-javascript
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Azure-Samples/llama-index-javascript) · 组织维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Azure-Samples/llama-index-javascript) · 组织维护
 
 **Azure 上快速上手 LlamaIndex.TS 的 RAG 聊天示例模板**
 

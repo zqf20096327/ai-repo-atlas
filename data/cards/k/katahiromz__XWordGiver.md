@@ -1,6 +1,6 @@
 # katahiromz/XWordGiver
 
-⭐ 17 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/katahiromz/XWordGiver) · [官网](https://katahiromz.web.fc2.com/xword/en/) · 个人维护
+⭐ 17 · C++ · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/katahiromz/XWordGiver) · [官网](https://katahiromz.web.fc2.com/xword/en/) · 个人维护
 
 **Windows 免费填字游戏（ crossword）数据生成器，面向日语字谜**
 

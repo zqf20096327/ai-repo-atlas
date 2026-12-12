@@ -1,6 +1,6 @@
 # Vivek0712/document-ai-ontology-patterns-on-aws
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Vivek0712/document-ai-ontology-patterns-on-aws) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Vivek0712/document-ai-ontology-patterns-on-aws) · 个人维护
 
 **企业文档 RAG 的可复用模式集：答案逐条溯源到页面区域**
 

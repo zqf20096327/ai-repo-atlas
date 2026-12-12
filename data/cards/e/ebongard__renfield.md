@@ -1,6 +1,6 @@
 # ebongard/renfield
 
-⭐ 47 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ebongard/renfield) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ebongard/renfield) · 个人维护
 
 **自托管语音 AI 助手：本地运行、100+ 工具集成与 RAG 知识库**
 

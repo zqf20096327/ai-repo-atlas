@@ -1,6 +1,6 @@
 # NVIDIA/rumpelpod
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/rumpelpod) · 组织维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/rumpelpod) · 组织维护
 
 **在容器中编排多个 LLM 编码 agent 并行工作的工具**
 

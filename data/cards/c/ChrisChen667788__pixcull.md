@@ -1,6 +1,6 @@
 # ChrisChen667788/pixcull
 
-⭐ 145 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
+⭐ 145 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
 **本地运行的 AI 照片选片工具，为摄影师提供六轴评分与理由**
 

@@ -1,6 +1,6 @@
 # s0rlie/research-grant-mentors
 
-⭐ 26 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/s0rlie/research-grant-mentors) · 个人维护
+⭐ 27 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/s0rlie/research-grant-mentors) · 个人维护
 
 **三套科研基金申请辅导系统提示词（FRIPRO/ERC/MSCA DN）**
 

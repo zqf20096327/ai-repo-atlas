@@ -1,6 +1,6 @@
 # noname-tools/noname
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
 
 **为 Claude Code 提供的 Rust 编写终端界面客户端**
 

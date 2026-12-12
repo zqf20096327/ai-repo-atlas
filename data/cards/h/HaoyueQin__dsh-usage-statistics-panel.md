@@ -1,6 +1,6 @@
 # HaoyueQin/dsh-usage-statistics-panel
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/HaoyueQin/dsh-usage-statistics-panel) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/HaoyueQin/dsh-usage-statistics-panel) · 个人维护 · 中文 README
 
 **DSH 插件：Token 用量统计面板，含热力图与命中率曲线**
 

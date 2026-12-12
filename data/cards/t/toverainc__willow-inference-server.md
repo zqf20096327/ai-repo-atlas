@@ -1,6 +1,6 @@
 # toverainc/willow-inference-server
 
-⭐ 512 · Python · Apache-2.0 · 推送 2026-02-12 · [GitHub](https://github.com/toverainc/willow-inference-server) · 组织维护
+⭐ 513 · Python · Apache-2.0 · 推送 2026-02-12 · [GitHub](https://github.com/toverainc/willow-inference-server) · 组织维护
 
 **自托管本地推理服务器：提供 ASR/STT、TTS 与 LLM 推理接口**
 

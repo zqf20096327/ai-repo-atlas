@@ -1,6 +1,6 @@
 # furey/mongodb-lens
 
-⭐ 207 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/furey/mongodb-lens) · [官网](https://www.npmjs.com/package/mongodb-lens) · 个人维护
+⭐ 207 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/furey/mongodb-lens) · [官网](https://www.npmjs.com/package/mongodb-lens) · 个人维护
 
 **让 LLM 通过自然语言操作 MongoDB 的 MCP 服务器**
 

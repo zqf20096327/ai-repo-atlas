@@ -1,6 +1,6 @@
 # jolovicdev/bowerbird
 
-⭐ 22 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
 
 **开源本地优先研究笔记应用：问答 PDF/网页/视频，引文逐句核验**
 

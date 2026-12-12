@@ -1,6 +1,6 @@
 # heymrun/heym
 
-⭐ 2,058 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 个人维护
+⭐ 1,807 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 个人维护
 
 **自托管的 agentic 系统运行时与编排平台，含人工审核检查点**
 

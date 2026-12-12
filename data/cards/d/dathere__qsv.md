@@ -1,10 +1,10 @@
 # dathere/qsv
 
-⭐ 3,999 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
+⭐ 3,988 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
 
-**数据工程工具箱：查询/清洗/校验/富化表格数据并支持 LLM 推断**
+**面向数据处理者的神经符号表格数据清洗与增强工具包**
 
-用 Rust 编写的表格数据处理 CLI 工具集（qsv），覆盖 CSV/TSV/JSONL/Parquet/Excel 等格式的查询、切片、排序、统计、过滤、连接、地理编码、格式转换与文档化。含 100+ 可组合命令，部分命令支持索引加速与多线程。AI 相关机制：describegpt/profile 等命令可接入任意 OpenAI API 兼容的云端或本地 LLM，推断数据字典、描述与标签，或以确定性 SQL RAG 回答数据问题；另提供 MCP Server 与 Cowork Plugin 形态。安装途径含预编译二进制与源码构建。
+qsv 是一个用于查询、切片、排序、分析、过滤、富化、转换、校验、地理编码、格式转换、可视化、FAIR 化、对话、连接与编目表格数据（CSV/TSV/SSV、JSONL、parquet、电子表格等）的工具包，命令简单、可组合，以 CLI、MCP Server 与 Cowork 插件形式安装。部分命令集成 LLM 能力：`apply summarize` 使用任意 OpenAI API 兼容的本地/商业 LLM 压缩列内容，`describegpt` 基于可配置提示文件生成数据字典、描述与标签并支持 SQL RAG 问答；`geocode` 提供离线 Geonames/GeoLite2 与在线 OpenCage、NYC Geoclient、US Census 地理编码。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- describegpt 支持任意 OpenAI API 兼容 LLM，推断数据字典/描述/标签并支持确定性 SQL RAG
-- luau 脚本引擎作为内置 DSL 构建生产数据管道
-- geocode 支持离线 Geonames/GeoLite2 数据库，离线路径 geocoding 吞吐量达 36 万条/秒
-- 提供 CLI、MCP Server、Cowork Plugin 三种安装/使用形态
+- 支持 CSV/TSV/SSV、JSONL、parquet、Excel/ODS 等多种格式输入与转换
+- describegpt/apply 可接入任意 OpenAI API 兼容的云端或本地 LLM
+- geocode 支持离线 Geonames/GeoLite2 数据库及在线 OpenCage、Geoclient、US Census 服务
+- luau 脚本作为内置 DSL 构建生产级数据管道
 
 ## 适用场景
 
-- 批量清洗、校验与转换大型 CSV 数据集
-- 为开放数据集自动生成数据字典与 DCAT 元数据（FAIRification）
-- 用本地或云端 LLM 对表格数据提问与描述
-- 对地址/位置数据做批量地理编码富化
+- 清洗、校验和转换大规模 CSV 数据文件
+- 为数据集生成数据字典、标签与 DCAT 元数据实现 FAIR 化
+- 对地址数据进行批量离线/在线地理编码
+- 通过对话式 SQL RAG 询问 CSV 数据相关问题
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: qsv logo _Hi-ho "Quicksilver" away!_ original logo details * Base AI-reimagined logo * Event logo archive |qsv is a
-> L34: |describegpt 📇🗃️🤖🌐🪄📚⛩️ CKAN|Infer a "neuro-symbolic" Data Dictionary, Description & Tags or ask questions about a C
 > L22: |apply✨ 📇🧠🤖🚀🔣👆⛩️|Apply series of string, date, math & currency transformations to given CSV column/s. It also has s
+> L34: |describegpt 📇🗃️🤖🌐🪄📚⛩️ CKAN|Infer a "neuro-symbolic" Data Dictionary, Description & Tags or ask questions about a C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `26cef11f59ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `1341dedf0d54` · [字段定义](../../DATASET.md)*

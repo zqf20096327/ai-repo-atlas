@@ -1,6 +1,6 @@
 # kritiksoman/GIMP-ML
 
-⭐ 1,557 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/kritiksoman/GIMP-ML) · [官网](https://kritiksoman.github.io/GIMP-ML-Docs/guide.html) · 个人维护
+⭐ 1,556 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/kritiksoman/GIMP-ML) · [官网](https://kritiksoman.github.io/GIMP-ML-Docs/guide.html) · 个人维护
 
 **在 GIMP 3 中调用 Gemini 生成和编辑图像的插件**
 

@@ -1,6 +1,6 @@
 # proximasan/tadpole-studio
 
-⭐ 80 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/proximasan/tadpole-studio) · 个人维护
+⭐ 81 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/proximasan/tadpole-studio) · 个人维护
 
 **本地优先的 AI 音乐生成工作室，基于 ACE-Step 1.5**
 

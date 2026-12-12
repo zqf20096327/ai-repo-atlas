@@ -1,6 +1,6 @@
 # pwittchen/aictl
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/pwittchen/aictl) · [官网](https://aictl.app) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pwittchen/aictl) · [官网](https://aictl.app) · 个人维护
 
 **运行云端与本地模型的终端/macOS AI agent 运行时**
 

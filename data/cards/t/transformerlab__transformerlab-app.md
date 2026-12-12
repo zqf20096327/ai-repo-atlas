@@ -1,6 +1,6 @@
 # transformerlab/transformerlab-app
 
-⭐ 5,203 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/transformerlab/transformerlab-app) · [官网](https://lab.cloud) · 组织维护
+⭐ 5,204 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/transformerlab/transformerlab-app) · [官网](https://lab.cloud) · 组织维护
 
 **面向 AI 研究者的开源训练/评测/推理一体化平台**
 

@@ -1,6 +1,6 @@
 # embedded-society/altium-designer-mcp
 
-⭐ 104 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/embedded-society/altium-designer-mcp) · [官网](https://github.com/embedded-society/altium-designer-mcp) · 组织维护
+⭐ 103 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/embedded-society/altium-designer-mcp) · [官网](https://github.com/embedded-society/altium-designer-mcp) · 组织维护
 
 **让 AI 助手读写 Altium Designer 元件库的 MCP server**
 

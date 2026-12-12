@@ -1,6 +1,6 @@
 # shanraisshan/codex-cli-best-practice
 
-⭐ 1,048 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/shanraisshan/codex-cli-best-practice) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 1,051 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/shanraisshan/codex-cli-best-practice) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **Codex CLI 的最佳实践与技巧汇编指南**
 

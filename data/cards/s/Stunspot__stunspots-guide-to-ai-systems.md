@@ -1,6 +1,6 @@
 # Stunspot/stunspots-guide-to-ai-systems
 
-⭐ 50 · PowerShell · CC-BY-4.0 · 推送 2026-08-30 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-ai-systems) · [官网](https://stunspot.github.io/stunspots-guide-to-ai-systems/) · 个人维护
+⭐ 51 · PowerShell · CC-BY-4.0 · 推送 2026-08-30 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-ai-systems) · [官网](https://stunspot.github.io/stunspots-guide-to-ai-systems/) · 个人维护
 
 **面向 AI 工程师的生产级 AI 系统设计知识典（37 篇/12 卷）**
 

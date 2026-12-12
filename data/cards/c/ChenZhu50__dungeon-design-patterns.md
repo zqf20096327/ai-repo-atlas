@@ -1,6 +1,6 @@
 # ChenZhu50/dungeon-design-patterns
 
-⭐ 27 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ChenZhu50/dungeon-design-patterns) · [官网](https://chenzhu50.github.io/dungeon-design-patterns/) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ChenZhu50/dungeon-design-patterns) · [官网](https://chenzhu50.github.io/dungeon-design-patterns/) · 个人维护 · 中文 README
 
 **AI 导师驱动的 Kotlin 设计模式实战课程：借 3D 地牢吃透 16 种模式**
 

@@ -1,6 +1,6 @@
 # hannesrudolph/imessage-query-fastmcp-mcp-server
 
-⭐ 85 · Python · 推送 2026-02-03 · [GitHub](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) · 个人维护
+⭐ 86 · Python · 推送 2026-02-03 · [GitHub](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) · 个人维护
 
 **让 LLM 安全查询 macOS iMessage 数据库的 MCP 服务器**
 

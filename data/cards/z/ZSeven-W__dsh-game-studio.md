@@ -1,10 +1,10 @@
 # ZSeven-W/dsh-game-studio
 
-⭐ 1,208 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
+⭐ 1,214 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
 
-**用一句话生成可玩小游戏的 agent 插件：预览、AI 配图、一键发布**
+**让 agent 从一句话生成并发布小游戏的多宿主插件**
 
-面向 DSH/Codex/Claude 等 agent 宿主的插件，提供 16 个工具：从一句话描述基于 2D（collector）或 3D voxel（three.js）模板生成可玩游戏，在沙箱侧边栏实时预览；通过 OpenAI 图像 API 或 Codex CLI 按槽位生成候选美术素材，消费前出成本审批卡；无头 Chrome 自动试玩报告帧率与报错；每次改动存版本可回滚；导出单文件离线 HTML、小于 4MB 的微信小游戏包，经 gh CLI 发布到 GitHub Pages，或经 cloudflared 生成临时分享链接。
+以 npm 包形式发布的 agent 工具插件（16 个工具），接入 DeepSeek Harness 侧边栏及 Codex / Claude Code / Antigravity 等宿主。用户用一句话描述游戏，agent 基于 2D 或 3D voxel（three.js）模板生成可玩游戏并在侧边栏沙箱中实时预览；支持 headless 自动试玩测试、版本历史、AI 生成美术素材（OpenAI 图像 API 或 Codex CLI，消费前需批准）、导出单文件离线 HTML、微信小游戏包（<4MB）、GitHub Pages 发布与二维码分享链接。每次生成素材有费用审批卡，游戏运行在阻止网络访问的沙箱 iframe 中。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 16 个 agent 工具覆盖生成、试玩、配图、版本与发布全流程
-- 两种模板：2D 俯视与 3D voxel（three.js），按描述重塑角色、规则、关卡
-- AI 配图消费前需审批，支持参考图与 OpenAI 兼容网关
-- 导出零网络请求的离线 HTML 与微信小游戏目录（含 TapTap H5/微信设备模拟器）
+- 16 个 agent 工具：创建、构建、试玩、生成/应用素材、版本管理、导出与发布
+- headless Chrome/Edge 自动试玩并报告得分、帧率、脚本错误与截图
+- OpenAI 图像 API 或本地 Codex CLI 生成美术候选，消费前弹出审批卡
+- 导出单文件离线 HTML 与 <4MB 微信小游戏包，支持 GitHub Pages 一键发布
 
 ## 适用场景
 
-- 用一句话快速生成一个可玩的小游戏并立即试玩
-- 给代码绘制的角色换上 AI 生成的美术素材
-- 把做完的游戏一键发布到 GitHub Pages 或导出为微信小游戏
+- 用一句话让 agent 生成一个可立即试玩的小游戏
+- 为生成的游戏挑选 AI 美术候选并替换角色素材
+- 把做好的游戏发布到 GitHub Pages 或打包成微信小游戏
+- 在手机上通过临时链接试玩并分享游戏
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5:  Describe a small game in one sentence — play it in the DeepSeek Harness sidebar or build it in Codex / Claude Code 
-> L21: Ask the agent for a game in plain words — "a 3D game: a red panda collects bamboo shoots in a forest and dodges wil
-> L62: |`game_studio_create`|Create a playable game from the `collector` (2D) or `voxel` (3D) template, build it and show 
+> L6:  16 agent tools &bull; DSH + Codex Desktop + Claude Desktop/Code + Antigravity &bull; 2D and 3D voxel templates &bul
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f6cde919eda1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `72c023b7b510` · [字段定义](../../DATASET.md)*

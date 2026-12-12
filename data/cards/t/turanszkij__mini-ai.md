@@ -1,6 +1,6 @@
 # turanszkij/mini-ai
 
-⭐ 24 · C++ · 推送 2026-12-10 · [GitHub](https://github.com/turanszkij/mini-ai) · 个人维护
+⭐ 24 · C++ · 推送 2026-12-11 · [GitHub](https://github.com/turanszkij/mini-ai) · 个人维护
 
 **本地运行多模态 AI 生成的 Windows 图形小应用**
 

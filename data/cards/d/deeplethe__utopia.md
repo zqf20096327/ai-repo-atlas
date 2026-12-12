@@ -1,6 +1,6 @@
 # deeplethe/utopia
 
-⭐ 9,053 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/deeplethe/utopia) · 组织维护 · 中文 README
+⭐ 8,721 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/deeplethe/utopia) · 组织维护 · 中文 README
 
 **自托管企业级双时序知识图谱平台，供 agent 可信决策**
 

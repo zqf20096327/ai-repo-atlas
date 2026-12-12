@@ -1,6 +1,6 @@
 # huggingface/sentence-transformers
 
-⭐ 19,368 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/sentence-transformers) · [官网](https://www.sbert.net) · 组织维护
+⭐ 19,369 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/sentence-transformers) · [官网](https://www.sbert.net) · 组织维护
 
 **给开发者用的句子嵌入计算与训练框架**
 

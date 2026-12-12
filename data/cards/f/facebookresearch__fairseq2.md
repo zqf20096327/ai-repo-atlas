@@ -1,6 +1,6 @@
 # facebookresearch/fairseq2
 
-⭐ 1,155 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/facebookresearch/fairseq2) · [官网](https://facebookresearch.github.io/fairseq2/) · 组织维护
+⭐ 1,157 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/facebookresearch/fairseq2) · [官网](https://facebookresearch.github.io/fairseq2/) · 组织维护
 
 **面向研究者的序列建模工具包：训练自定义内容生成模型**
 

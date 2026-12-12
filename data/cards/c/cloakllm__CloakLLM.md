@@ -1,6 +1,6 @@
 # cloakllm/CloakLLM
 
-⭐ 29 · MIT · 推送 2026-10-09 · [GitHub](https://github.com/cloakllm/CloakLLM) · [官网](https://asciinema.org/a/odNEs0kWP51YRGtl) · 组织维护
+⭐ 30 · MIT · 推送 2026-10-09 · [GitHub](https://github.com/cloakllm/CloakLLM) · [官网](https://asciinema.org/a/odNEs0kWP51YRGtl) · 组织维护
 
 **LLM 调用前的 PII 脱敏中间件，附防篡改审计日志**
 

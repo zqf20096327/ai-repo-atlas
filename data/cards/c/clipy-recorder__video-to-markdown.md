@@ -1,6 +1,6 @@
 # clipy-recorder/video-to-markdown
 
-⭐ 13 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://arecformat.org) · 组织维护
+⭐ 64 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://arecformat.org) · 组织维护
 
 **把视频转为 AI agent 可读的 Markdown（转录+关键时刻+截图）**
 

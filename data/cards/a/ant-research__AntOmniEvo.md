@@ -1,6 +1,6 @@
 # ant-research/AntOmniEvo
 
-⭐ 1,244 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ant-research/AntOmniEvo) · 组织维护 · 中文 README
+⭐ 1,243 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ant-research/AntOmniEvo) · 组织维护 · 中文 README
 
 **面向 AI agent 系统的自动进化优化框架**
 

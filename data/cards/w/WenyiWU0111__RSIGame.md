@@ -1,6 +1,6 @@
 # WenyiWU0111/RSIGame
 
-⭐ 182 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 组织维护 · 中文 README
+⭐ 181 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 组织维护 · 中文 README
 
 **用智能体循环自主开发并迭代改进生成式游戏的框架**
 

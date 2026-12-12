@@ -1,6 +1,6 @@
 # stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide) · [官网](https://strata-manager.cosfoc.com/docs/community-gfx906.en) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide) · [官网](https://strata-manager.cosfoc.com/docs/community-gfx906.en) · 个人维护
 
 **在双 MI50 (gfx906) 上运行 Strata+Qwen4-35B-A3B 的实操手册**
 

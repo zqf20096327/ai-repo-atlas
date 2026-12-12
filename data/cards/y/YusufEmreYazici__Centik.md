@@ -1,6 +1,6 @@
 # YusufEmreYazici/Centik
 
-⭐ 13 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/YusufEmreYazici/Centik) · 个人维护
+⭐ 14 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/YusufEmreYazici/Centik) · 个人维护
 
 **macOS 刘海区工具岛：系统监控、音乐、剪贴板与 AI 对话**
 

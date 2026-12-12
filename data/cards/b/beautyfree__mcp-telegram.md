@@ -1,6 +1,6 @@
 # beautyfree/mcp-telegram
 
-⭐ 35 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/beautyfree/mcp-telegram) · [官网](https://npmjs.com/mcp-telegram) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/beautyfree/mcp-telegram) · [官网](https://npmjs.com/mcp-telegram) · 个人维护
 
 **把 Telegram 真人账号接入 MCP 客户端的工具服务器**
 

@@ -1,6 +1,6 @@
 # chanjoongx/microgpt-efficiency
 
-⭐ 24 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/chanjoongx/microgpt-efficiency) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/chanjoongx/microgpt-efficiency) · 个人维护
 
 **Karpathy microgpt 在四种后端下的效率基准与教学实现**
 

@@ -1,6 +1,6 @@
 # samirlindskog538-web/muse-wechat-ilink-skill
 
-⭐ 22 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill) · 个人维护 · 中文 README
+⭐ 24 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill) · 个人维护 · 中文 README
 
 **让 Muse agent 自主部署微信 iLink 接入的 skill**
 

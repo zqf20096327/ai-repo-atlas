@@ -1,10 +1,10 @@
 # maks-sh/scikit-uplift
 
-⭐ 820 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护
+⭐ 820 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
 
-**面向数据科学家的 scikit-learn 风格 uplift 建模 Python 库**
+**面向营销场景的 Python uplift 建模库**
 
-scikit-uplift (sklift) 是用于 uplift 建模的 Python 包，围绕 scikit-learn API 提供模型实现（S-learner、类变换、双模型等方法）、评估指标（uplift@k、Qini/AUUC 曲线）和可视化工具。用于估计干预的因果效应，识别行为最可能因营销活动而改变的用户；支持构建 scikit-learn pipeline 与交叉验证比较模型，并附带九个 uplift 数据集。要求 Python 3.11+，从 PyPI 或源码安装。
+scikit-uplift (sklift) 是一个用于 uplift 建模的 Python 包，提供多种模型实现（S-learner、类变换、双模型等方法）、评估指标与可视化工具，接口遵循 scikit-learn API 风格。核心用途是估计处理（如营销活动）的因果效应，识别行为最可能被改变的客户。支持构建 scikit-learn pipeline 与交叉验证比较模型，附带九个 uplift 数据集用于实验与基准测试。要求 Python 3.11+，可从 PyPI 或源码安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ scikit-uplift (sklift) 是用于 uplift 建模的 Python 包，围绕 scikit-lea
 
 ## 能力要点
 
-- 提供 S-learner、类变换、transformed outcomes、双模型等多种 uplift 建模方法
-- 提供 uplift@k、Qini、AUUC 等评估指标与曲线可视化
-- 附带九个 uplift 数据集用于研究与基准测试
-- 兼容 scikit-learn pipeline 与交叉验证流程
+- 支持 S-learner、类变换、transformed outcomes、双模型等多种 uplift 建模方法
+- 提供 uplift@k、Qini 曲线、uplift AUC 等评估指标与可视化
+- 附带九个 uplift 数据集供实验与基准测试
+- 兼容 scikit-learn 估计器并可构建 pipeline 与交叉验证
 
 ## 适用场景
 
-- 识别营销活动中最可能被改变行为的客户群体
-- 结合流失模型与 uplift 模型对易流失客户发放激励
-- 单人触达成本高时将活动聚焦于小范围高增量人群
+- 识别营销活动中行为最可能因干预而改变的客户
+- 将流失模型与 uplift 模型结合，对易流失客户发放奖励
+- 单个客户触达成本高时聚焦少量高价值目标人群
 
 ## 场景标签
 
- · 领域:机器学习/因果推断
+ · 领域:机器学习/因果推断与营销分析
 
 ## 证据(README 行号)
 
-> L45: **scikit-uplift (sklift)** is a Python package for uplift modeling, with fast model implementations, evaluation met
-> L47: Uplift modeling estimates the causal effect of a treatment, helping identify customers whose behavior is most likel
+> L33: **scikit-uplift (sklift)** is a Python package for uplift modeling, with fast model implementations, evaluation met
+> L35: Uplift modeling estimates the causal effect of a treatment, helping identify customers whose behavior is most likel
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `73f2583d8920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a15b65144260` · [字段定义](../../DATASET.md)*

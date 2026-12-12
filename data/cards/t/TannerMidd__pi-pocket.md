@@ -1,6 +1,6 @@
 # TannerMidd/pi-pocket
 
-⭐ 971 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/TannerMidd/pi-pocket) · [官网](https://tannermidd.github.io/pi-pocket/) · 个人维护
+⭐ 977 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/TannerMidd/pi-pocket) · [官网](https://tannermidd.github.io/pi-pocket/) · 个人维护
 
 **让开发者用手机查看并多人协作 Pi 编码代理会话的自托管 Web 应用**
 

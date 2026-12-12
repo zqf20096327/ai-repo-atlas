@@ -1,6 +1,6 @@
 # hakaru-dev/hakaru
 
-⭐ 319 · Haskell · BSD-3-Clause · 推送 2026-03-31 · [GitHub](https://github.com/hakaru-dev/hakaru) · 组织维护
+⭐ 320 · Haskell · BSD-3-Clause · 推送 2026-03-31 · [GitHub](https://github.com/hakaru-dev/hakaru) · 组织维护
 
 **简单类型概率编程语言，用于指定概率模型与推断算法**
 

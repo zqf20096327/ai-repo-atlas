@@ -1,6 +1,6 @@
 # amazon-mq/mcp-amqp-transport
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/amazon-mq/mcp-amqp-transport) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/amazon-mq/mcp-amqp-transport) · 组织维护
 
 **让 MCP 客户端与服务端通过 AMQP 消息代理通信的 SDK**
 

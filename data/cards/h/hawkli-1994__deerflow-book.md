@@ -1,6 +1,6 @@
 # hawkli-1994/deerflow-book
 
-⭐ 603 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hawkli-1994/deerflow-book) · [官网](https://hawkli-1994.github.io/deerflow-book) · 个人维护 · 中文 README
+⭐ 604 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hawkli-1994/deerflow-book) · [官网](https://hawkli-1994.github.io/deerflow-book) · 个人维护 · 中文 README
 
 **DeerFlow 2.0 框架的中文源码剖析与二次开发技术书**
 

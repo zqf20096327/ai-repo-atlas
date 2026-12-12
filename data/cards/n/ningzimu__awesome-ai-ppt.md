@@ -1,6 +1,6 @@
 # ningzimu/awesome-ai-ppt
 
-⭐ 206 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
+⭐ 207 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
 
 **AI PPT 与幻灯片工作流工具的策展清单**
 

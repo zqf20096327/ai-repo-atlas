@@ -1,6 +1,6 @@
 # xl0/lovely-numpy
 
-⭐ 74 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xl0/lovely-numpy) · [官网](https://xl0.github.io/lovely-numpy) · 个人维护
+⭐ 75 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xl0/lovely-numpy) · [官网](https://xl0.github.io/lovely-numpy) · 个人维护
 
 **给开发者调试 NumPy 数组的人类可读展示库**
 

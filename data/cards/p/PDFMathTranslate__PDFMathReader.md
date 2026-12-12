@@ -1,6 +1,6 @@
 # PDFMathTranslate/PDFMathReader
 
-⭐ 100 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
+⭐ 101 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
 
 **在任意平台实时翻译并阅读科学 PDF 文献**
 

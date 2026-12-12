@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-comfyui
 
-⭐ 87 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SamurAIGPT/muapi-comfyui) · [官网](https://muapi.ai/playground/nano-banana) · 组织维护
+⭐ 88 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SamurAIGPT/muapi-comfyui) · [官网](https://muapi.ai/playground/nano-banana) · 组织维护
 
 **在 ComfyUI 中通过 MuAPI 调用 Seedance/Wan 等视频生成模型的节点包**
 

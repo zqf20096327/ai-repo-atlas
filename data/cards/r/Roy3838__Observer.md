@@ -1,16 +1,16 @@
 # Roy3838/Observer
 
-⭐ 1,826 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Roy3838/Observer) · [官网](https://observer-ai.com/) · 个人维护
+⭐ 1,826 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Roy3838/Observer) · [官网](https://observer-ai.com/) · 个人维护
 
-**本地运行的多 agent 屏幕监控编排器，事件触发通知**
+**用本地模型监控屏幕/摄像头/音频并触发动作的微 agent 框架**
 
-一个部署微型 agent 的编排器：每个 micro-agent 以 Sensors → Model → Code 循环运行，读取屏幕截图、摄像头帧、剪贴板、麦克风/音频转录（Whisper via transformers.js）等传感器，由本地模型判断后执行 JavaScript 代码完成通知、记忆读写、录像或启动其他 agent。支持 Web 应用（浏览器内下载模型）、桌面应用（内置 llama.cpp，可运行任意 GGUF+mmproj 模型）、以及自定义 OpenAI 兼容服务器端点。桌面应用还打包 observe CLI；自托管 Docker 方案已标记弃用。以 AGPLv3 发布。
+Observer 是一个部署微 agent 的框架：agent 在循环（Sensors → Model → Code）中持续读取屏幕截图、摄像头帧、剪贴板、麦克风/音频转录（经 Whisper 转录）等传感器输入，由本地模型判断后执行 JavaScript 代码动作（邮件、Telegram、电话、短信等通知工具，视频录制、手机锁定）。支持 Web 版（浏览器内运行模型）、桌面版（内置 llama.cpp，可跑任意 GGUF+mmproj 模型）、以及 MCP 模式供 Claude Code 等 MCP 客户端构建和运行微 agent，还可连接任意 OpenAI 兼容模型端点。自托管 Docker 路径已标记弃用。许可证 AGPLv3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Sensors → Model → Code 的微 agent 监控循环
-- 屏幕/摄像头/麦克风/剪贴板等多传感器，Whisper 转录音频
-- 内置 llama.cpp，支持任意 GGUF+mmproj 模型与自定义 OpenAI 兼容端点
-- 决策模型以概率回答类型化问题（noul/choice/score）
+- 微 agent 循环：传感器（$SCREEN/$CAMERA/$MICROPHONE 等）→ 模型 → 代码
+- 决策模型：以概率回答类型化问题（noul/choice/score），不生成文本
+- 内置 llama.cpp，可运行任意 GGUF+mmproj 模型，支持自定义 OpenAI 兼容端点
+- MCP 模式：Claude Code 等 MCP 客户端可直接构建和运行微 agent
 
 ## 适用场景
 
-- 训练或渲染任务失败/完成时自动打电话或发消息
-- 排队出列、补货到货、预约放出时通知我
-- 长时间工作中分心时收到提醒
+- 训练/渲染/下载等长时间任务结束时自动打电话或发消息通知我
+- 监控屏幕活动，检测到分心时通过 WhatsApp 提醒
+- 摄像头监测房间是否有人，超过阈值自动发送 Telegram 告警
+- 在 Claude Code 中为 agent 添加'监控任意事件'的能力
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Observer is an agent that deploys micro-agents that monitor your screen, camera and audio, and take action when some
-> L36: Each micro-agent runs in a loop: **Sensors → Model → Code**.
+> L7: Observer is a framework that deploys micro-agents that monitor your screen, camera and audio, and take action when s
+> L54: **Desktop app (recommended):** download the latest release for macOS, Windows or Linux. It ships with llama.cpp, so
+> L28: Let Claude Code, OpenClaw, Hermes, (or any MCP client) build and run your micro-agents.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `0a22d8b36749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ffbcbd53b7d8` · [字段定义](../../DATASET.md)*

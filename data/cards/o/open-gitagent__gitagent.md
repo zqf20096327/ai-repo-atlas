@@ -1,6 +1,6 @@
 # open-gitagent/gitagent
 
-⭐ 760 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/open-gitagent/gitagent) · 组织维护
+⭐ 761 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/open-gitagent/gitagent) · 组织维护
 
 **以 git 仓库承载 agent 身份、记忆与技能的 agent 框架**
 

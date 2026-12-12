@@ -1,6 +1,6 @@
 # Grupo-OpenCV-BR/tutoriais-tecnologia
 
-⭐ 154 · 推送 2026-10-26 · [GitHub](https://github.com/Grupo-OpenCV-BR/tutoriais-tecnologia) · 组织维护
+⭐ 155 · 推送 2026-10-26 · [GitHub](https://github.com/Grupo-OpenCV-BR/tutoriais-tecnologia) · 组织维护
 
 **计算机视觉与图像处理学习教程站（巴西社区）**
 

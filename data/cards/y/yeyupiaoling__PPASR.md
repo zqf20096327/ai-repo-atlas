@@ -1,6 +1,6 @@
 # yeyupiaoling/PPASR
 
-⭐ 866 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/yeyupiaoling/PPASR) · 个人维护 · 中文 README
+⭐ 867 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/yeyupiaoling/PPASR) · 个人维护 · 中文 README
 
 **基于 PaddlePaddle 的中文语音识别训练与部署框架**
 

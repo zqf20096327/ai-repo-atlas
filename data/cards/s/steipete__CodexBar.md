@@ -1,10 +1,10 @@
 # steipete/CodexBar
 
-⭐ 23,685 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/steipete/CodexBar) · [官网](https://codex.bar) · 个人维护
+⭐ 23,698 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/CodexBar) · [官网](https://codex.bar) · 个人维护
 
-**菜单栏显示各 AI 编码服务用量与配额重置的桌面工具**
+**在菜单栏显示 116 家 AI 编码服务用量额度的工具**
 
-一个 macOS 14+ 菜单栏应用（另有 Linux Qt 桌面版与 CLI），将 116 个 AI 编码服务商的用量限额、额度余额、账单花销与配额重置倒计时集中展示，并提供服务商状态轮询与故障徽标。认证复用已有的 OAuth、设备码、API key、浏览器 cookie 或本地文件会话，不存储密码。可按服务商单独显示图标或合并显示。安装途径包括 Homebrew、AUR 与 GitHub Releases 预编译包。
+CodexBar 是一个 macOS 菜单栏应用（另有 Linux 桌面版与 CLI），用于读取并显示各 AI 编码服务的用量额度与重置倒计时，覆盖 116 个 provider。机制上复用已有会话凭证（OAuth、device flow、API key、浏览器 cookie、本地文件），不存储密码；提供会话/周/月额度窗口倒计时、余额与花费统计、provider 状态轮询与故障徽章。macOS 14+ 可通过 Homebrew 安装；Linux 版需 Qt 6.4+ 与 glibc 2.39+，并单独安装 CLI。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 汇总 116 个 AI 编码服务商的用量、余额与重置倒计时
-- 复用现有会话（OAuth/API key/浏览器 cookie/本地文件），不存储密码
-- 提供 macOS 菜单栏、Linux 桌面应用与 CLI 三种形态
-- 支持服务商状态轮询并在图标上显示故障徽标
+- 覆盖 116 个 AI 编码 provider 的用量与额度显示
+- 复用已有会话凭证（OAuth/API key/cookie/本地文件），不存储密码
+- 每 provider 一个状态图标，或合并图标模式加 provider 切换器
+- 提供 macOS 应用、Linux Qt 桌面应用与跨平台 CLI 三种形态
 
 ## 适用场景
 
-- 同时使用多个 AI 编码订阅时在菜单栏查看各自配额余量
-- 规划长时间编码任务前确认周/月窗口何时重置
-- 跟踪各服务商的额度余额与月度花销
+- 查看 Codex、Claude 等编码订阅的额度余量与重置时间
+- 规划长任务，避开用量窗口重置时段
+- 集中追踪多家 AI 服务的余额与花费
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 
 > L13: CodexBar — every AI coding limit in your menu bar. 116 providers.
 > L15: Tiny macOS 14+ menu bar app that keeps **AI coding-provider limits visible** and shows when each window resets. See
-> L98: - Claude — OAuth API, browser cookies, or CLI PTY fallback; session and weekly usage where available.
+> L93: ## Providers
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d0dbdcc78cda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a026fb3597a6` · [字段定义](../../DATASET.md)*

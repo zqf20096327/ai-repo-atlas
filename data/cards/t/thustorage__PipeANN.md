@@ -1,6 +1,6 @@
 # thustorage/PipeANN
 
-⭐ 165 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thustorage/PipeANN) · [官网](https://thustorage.github.io/PipeANN/) · 组织维护 · 中文 README
+⭐ 164 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thustorage/PipeANN) · [官网](https://thustorage.github.io/PipeANN/) · 组织维护 · 中文 README
 
 **SSD 上的十亿级可更新图索引向量存储，兼容 Milvus API**
 

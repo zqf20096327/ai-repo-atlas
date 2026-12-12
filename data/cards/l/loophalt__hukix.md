@@ -1,6 +1,6 @@
 # loophalt/hukix
 
-⭐ 18 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://frinjo.me/loophalt) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://hukix.dev) · 组织维护
 
 **终端编码 Agent：一个提示词生成 SEO 就绪的网站或应用**
 

@@ -1,6 +1,6 @@
 # modelplan/modelplan
 
-⭐ 41 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护
+⭐ 41 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护
 
 **为 AI 编码用户推荐模型、推理档位与套餐用量的工具集**
 

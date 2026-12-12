@@ -1,6 +1,6 @@
 # quangdang46/openproxy
 
-⭐ 33 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/quangdang46/openproxy) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/quangdang46/openproxy) · 个人维护
 
 **本地单二进制 AI 代理路由：把编码工具接入 40+ 供应商并自动降级**
 

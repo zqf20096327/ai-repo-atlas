@@ -1,6 +1,6 @@
 # orka-agents/orka
 
-⭐ 52 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/orka-agents/orka) · [官网](https://orka-agents.github.io/orka/) · 组织维护
+⭐ 52 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/orka-agents/orka) · [官网](https://orka-agents.github.io/orka/) · 组织维护
 
 **在 Kubernetes 集群上编排运行 AI 代理与编码代理的平台**
 

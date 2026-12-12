@@ -1,10 +1,10 @@
 # asheshgoplani/agent-deck
 
-⭐ 1,385 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/asheshgoplani/agent-deck) · [官网](https://discord.gg/e4xSs6NBN8) · 个人维护
+⭐ 1,387 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/asheshgoplani/agent-deck) · [官网](https://discord.gg/e4xSs6NBN8) · 个人维护
 
-**开发者终端 TUI：统一管理多个 AI 编码代理会话**
+**AI 编码 agent 的终端会话管理器：一个 TUI 管理多个 harness**
 
-一个终端会话管理器，把 Claude Code、Codex、Gemini CLI、Antigravity CLI、OpenCode 等多个 AI 编码代理运行在同一个终端内，并以 TUI 展示各代理的工作、等待或完成状态。基于 Go 与 Bubble Tea 构建，支持 macOS、Linux 和 Windows (WSL)，通过安装脚本或 Homebrew 安装。提供会话分组、搜索、快捷键操作、成本用量看板、Web UI、远程机器连接，以及让外部助手以只读方式接入会话的 connect 机制。
+用 Go 编写的单二进制工具，通过 tmux 在同一界面并列运行多个 AI agent harness（Claude Code、Codex、Gemini CLI、OpenCode 等），提供终端 TUI、CLI 与 Web UI 三种入口。支持按键切换会话、通过 session send/handoff 在 agent 间传递任务、让 agent 启动新 agent、克隆对话分支；conductor 长驻 agent 可经 Telegram/Slack/Discord/Mattermost 汇报；支持 SSH 远程主机与手机浏览器访问，每个会话可配置 git worktree、MCP 服务器与 skills。当前为 research preview，安全由用户自行负责，运行依赖 tmux。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 在单个终端 TUI 中运行并显示多个 AI 编码代理的状态（working/waiting/done）
-- 支持 Claude Code、Codex、Gemini CLI、Antigravity CLI、OpenCode 等代理
-- 提供成本与配额看板、`agent-deck usage` 用量统计
-- 支持 git worktree、Docker sandbox、远程机器与 Web UI
+- 一个界面并列运行多种 agent harness，按键切换并实时预览状态
+- session send/handoff 在 agent 之间传递任务与携带对话上下文
+- conductor agent 监视其他会话并经 Telegram/Slack/Discord/Mattermost 汇报
+- SSH 远程主机与 Web UI/手机布局访问，自动更新
 
 ## 适用场景
 
-- 同时管理多个 AI 编码代理会话并跟踪其状态
-- 通过成本看板查看各代理的用量与配额
-- 用 git worktree 与 Docker sandbox 隔离代理的工作环境
-- 在手机上通过远程与 watcher 运行代理集群
+- 在同一个项目上让 Claude Code 规划、Codex 实现、Gemini CLI 评审
+- 在多个 AI 编码会话间快速切换并互相移交任务
+- 通过手机或浏览器查看并管理远程机器上的 agent 会话
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: Agent Deck runs all your AI coding agents (Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and more) in o
-> L19: ## Installation
-> L59: Paste this into your assistant (Hermes, OpenClaw, Grok, Claude, ChatGPT, Codex...):
+> L15: Agent Deck is a research preview for orchestrating agent harnesses: Claude Code, Codex, Gemini CLI, Antigravity, Op
+> L19: - **Run several harnesses on one project.** Claude Code plans, Codex builds, Gemini CLI reviews, each in its own se
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cd25a8773f62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9a81bb5145a5` · [字段定义](../../DATASET.md)*

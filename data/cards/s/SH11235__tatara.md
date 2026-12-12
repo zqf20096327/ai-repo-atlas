@@ -1,6 +1,6 @@
 # SH11235/tatara
 
-⭐ 10 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SH11235/tatara) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SH11235/tatara) · 个人维护
 
 **面向将棋开发者的 Rust NNUE 评估网络 GPU 训练器**
 

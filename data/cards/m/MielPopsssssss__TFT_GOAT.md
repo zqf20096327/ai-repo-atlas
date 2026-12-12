@@ -1,6 +1,6 @@
 # MielPopsssssss/TFT_GOAT
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/MielPopsssssss/TFT_GOAT) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/MielPopsssssss/TFT_GOAT) · 个人维护 · 中文 README
 
 **通过自我博弈强化学习学习《云顶之弈》的开源 RL agent**
 

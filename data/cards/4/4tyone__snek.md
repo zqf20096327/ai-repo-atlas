@@ -1,6 +1,6 @@
 # 4tyone/snek
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/4tyone/snek) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可定制上下文的 AI 代码补全工具，支持 VS Code 与 Neovim**
 
@@ -11,7 +11,7 @@ Snek 是基于 LSP 的 AI tab 补全工具，运行于 VS Code 和 Neovim，核�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

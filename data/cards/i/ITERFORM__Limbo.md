@@ -1,6 +1,6 @@
 # ITERFORM/Limbo
 
-⭐ 3 · Cuda · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ITERFORM/Limbo) · 组织维护
+⭐ 3 · Cuda · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ITERFORM/Limbo) · 组织维护
 
 **面向消费级硬件的 C++20/CUDA 从零实现 LLM 推理引擎**
 

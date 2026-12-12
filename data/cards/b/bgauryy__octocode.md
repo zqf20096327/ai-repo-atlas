@@ -1,6 +1,6 @@
 # bgauryy/octocode
 
-⭐ 982 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bgauryy/octocode) · [官网](https://octocode.ai/) · 组织维护
+⭐ 982 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bgauryy/octocode) · [官网](https://octocode.ai/) · 组织维护
 
 **面向 AI agent 的代码研究工具集（MCP/CLI），带出处的代码问答**
 

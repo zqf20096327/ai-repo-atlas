@@ -1,6 +1,6 @@
 # PromptBranch/promptbranch
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/PromptBranch/promptbranch) · [官网](https://promptbranch.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/PromptBranch/promptbranch) · [官网](https://promptbranch.app) · 个人维护
 
 **本地优先的 AI 提示词库与版本控制工具**
 

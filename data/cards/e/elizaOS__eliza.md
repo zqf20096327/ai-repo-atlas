@@ -1,6 +1,6 @@
 # elizaOS/eliza
 
-⭐ 19,976 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/elizaOS/eliza) · [官网](https://elizaresearch.ai/) · 组织维护
+⭐ 19,979 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/elizaOS/eliza) · [官网](https://elizaresearch.ai/) · 组织维护
 
 **面向开发者的开源 agentic 操作系统：agent 运行内核与插件框架**
 

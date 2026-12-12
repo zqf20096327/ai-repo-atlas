@@ -1,6 +1,6 @@
 # clipy-recorder/claude-watch-video
 
-⭐ 20 · PowerShell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
+⭐ 62 · PowerShell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
 
 **给 Claude Code 等 agent 加 /watch 命令看视频并带时间戳回答**
 

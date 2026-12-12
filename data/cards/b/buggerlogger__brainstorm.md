@@ -1,6 +1,6 @@
 # buggerlogger/brainstorm
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/buggerlogger/brainstorm) · [官网](https://github.com/buggerlogger/brainstorm/releases/latest) · 个人维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/buggerlogger/brainstorm) · [官网](https://github.com/buggerlogger/brainstorm/releases/latest) · 个人维护
 
 **面向 Claude Code 用户的上下文调试与编辑器**
 

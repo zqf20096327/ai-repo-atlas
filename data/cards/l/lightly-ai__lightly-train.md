@@ -1,6 +1,6 @@
 # lightly-ai/lightly-train
 
-⭐ 1,755 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/lightly-ai/lightly-train) · [官网](https://docs.lightly.ai/train) · 组织维护
+⭐ 1,756 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/lightly-ai/lightly-train) · [官网](https://docs.lightly.ai/train) · 组织维护
 
 **视觉模型训练框架：预训练/微调/蒸馏检测分割深度模型**
 

@@ -1,6 +1,6 @@
 # atrislabs/atris
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
+⭐ 72 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
 **把仓库变成 agent 工作区的 CLI：给 agent 团队提供共享记忆与验证流程**
 

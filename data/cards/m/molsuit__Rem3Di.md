@@ -1,6 +1,6 @@
 # molsuit/Rem3Di
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/molsuit/Rem3Di) · [官网](https://arxiv.org/abs/2607.19977) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/molsuit/Rem3Di) · [官网](https://arxiv.org/abs/2607.19977) · 组织维护
 
 **从原子级基础模型学习平滑手性 3D 分子表示的研究库**
 

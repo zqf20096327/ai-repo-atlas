@@ -1,6 +1,6 @@
 # SkillMix/Brain
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SkillMix/Brain) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SkillMix/Brain) · 组织维护
 
 **给团队提供由 AI agent 维护、带来源与签核的公司知识库模板**
 

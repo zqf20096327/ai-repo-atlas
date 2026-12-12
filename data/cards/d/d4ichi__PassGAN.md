@@ -1,6 +1,6 @@
 # d4ichi/PassGAN
 
-⭐ 152 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/d4ichi/PassGAN) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/d4ichi/PassGAN) · 个人维护
 
 **用 GAN 生成密码样本的 PassGAN 更新版，供安全研究使用**
 

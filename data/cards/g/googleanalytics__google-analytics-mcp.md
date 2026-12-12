@@ -1,6 +1,6 @@
 # googleanalytics/google-analytics-mcp
 
-⭐ 3,958 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/googleanalytics/google-analytics-mcp) · 组织维护
+⭐ 3,968 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/googleanalytics/google-analytics-mcp) · 组织维护
 
 **让 Gemini/Claude 等 AI 助手查询 Google Analytics 数据的 MCP 服务器**
 

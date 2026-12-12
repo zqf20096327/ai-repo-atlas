@@ -1,6 +1,6 @@
 # arthjean/rust-doctor
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
 
 **审查 AI 生成 Rust 代码的本地静态分析工具**
 

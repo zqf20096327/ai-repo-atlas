@@ -1,6 +1,6 @@
 # linggen/linggen
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/linggen/linggen) · [官网](https://linggen.dev) · 组织维护 · 中文 README
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/linggen/linggen) · [官网](https://linggen.dev) · 组织维护 · 中文 README
 
 **本地优先的 macOS AI agent 运行时，附带多款个人应用**
 

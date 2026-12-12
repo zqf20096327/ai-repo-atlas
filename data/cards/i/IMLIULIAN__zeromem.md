@@ -1,6 +1,6 @@
 # IMLIULIAN/zeromem
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IMLIULIAN/zeromem) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IMLIULIAN/zeromem) · 个人维护 · 中文 README
 
 **面向 Qwen3.5-4B-Memory-V2 的零依赖本地 LLM 记忆引擎**
 

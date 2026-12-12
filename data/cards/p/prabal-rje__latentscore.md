@@ -1,6 +1,6 @@
 # prabal-rje/latentscore
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/prabal-rje/latentscore) · [官网](https://latentscore.com) · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/prabal-rje/latentscore) · [官网](https://latentscore.com) · 个人维护
 
 **本地无 GPU 从文本生成环境音乐的跨语言 SDK**
 

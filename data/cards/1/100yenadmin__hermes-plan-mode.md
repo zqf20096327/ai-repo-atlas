@@ -1,6 +1,6 @@
 # 100yenadmin/hermes-plan-mode
 
-⭐ 773 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
+⭐ 779 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
 
 **Hermes Agent 的计划模式插件：批准前锁定编辑工具**
 

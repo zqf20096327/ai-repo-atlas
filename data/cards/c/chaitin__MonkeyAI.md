@@ -1,6 +1,6 @@
 # chaitin/MonkeyAI
 
-⭐ 5,520 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/chaitin/MonkeyAI) · [官网](https://work.baizhi.cloud/) · 组织维护 · 中文 README
+⭐ 5,528 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/chaitin/MonkeyAI) · [官网](https://work.baizhi.cloud/) · 组织维护 · 中文 README
 
 **面向团队的开源 AI 工作台，支持办公、编程与设计任务**
 

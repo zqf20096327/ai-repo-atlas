@@ -1,6 +1,6 @@
 # ZhaoJun233/bot-agent
 
-⭐ 10 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZhaoJun233/bot-agent) · 个人维护 · 中文 README
+⭐ 10 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZhaoJun233/bot-agent) · 个人维护 · 中文 README
 
 **面向 Linux 的多聊天平台 QQ/飞书 Agent 常驻服务**
 

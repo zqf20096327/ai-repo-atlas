@@ -1,6 +1,6 @@
 # epics-lab/BrainFMBench
 
-⭐ 23 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](https://www.epics-lab.ca/BrainFMBench/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](https://www.epics-lab.ca/BrainFMBench/) · 组织维护
 
 **结构脑 MRI 基础模型的持续评测基准与公开排行榜**
 

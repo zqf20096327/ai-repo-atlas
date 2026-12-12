@@ -1,6 +1,6 @@
 # olo-labs/olo-toolgate
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/olo-labs/olo-toolgate) · [官网](https://ololabs.org/) · 组织维护
+⭐ 11 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/olo-labs/olo-toolgate) · [官网](https://ololabs.org/) · 组织维护
 
 **自托管的 AI agent 编排与受管控工具执行平台**
 

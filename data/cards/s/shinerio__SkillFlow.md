@@ -1,6 +1,6 @@
 # shinerio/SkillFlow
 
-⭐ 24 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shinerio/SkillFlow) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shinerio/SkillFlow) · 个人维护 · 中文 README
 
 **跨平台桌面应用：统一管理并同步技能、提示词与记忆到多个 AI agent**
 

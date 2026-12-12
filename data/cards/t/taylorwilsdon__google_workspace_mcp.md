@@ -1,10 +1,10 @@
 # taylorwilsdon/google_workspace_mcp
 
-⭐ 3,650 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
+⭐ 3,655 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
 
-**让 AI 助手经 MCP 全面操作 Google Workspace 十二项服务**
+**连接 AI 助手与 Google Workspace 十二项服务的 MCP 服务器**
 
-面向 AI 客户端的 Google Workspace MCP 服务器：将 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 封装为 120+ 工具，支持 OAuth 2.1 多用户认证、三级工具分层、只读模式、无状态容器部署，本地 stdio 与远程 HTTP 两种运行方式，另附 CLI 用于脚本化调用工具。需自备 Google Cloud OAuth 凭据，服务器本身不产出模型输出，是连接 AI 客户端与 Google 服务的中间层。
+一个 MCP 服务器，通过 120+ 工具将 AI 客户端接入 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 十二项 Google Workspace 服务。支持 OAuth 2.1 多用户认证、PKCE 模式、三级工具分层（core/extended/complete）、只读模式与每请求工具集；本地以 stdio 运行，远程走 streamable HTTP，提供无状态容器部署、服务账号域级委托与可选 OTel 追踪。附带 CLI 工具，需 Python 3.11+ 与自建 Google OAuth 客户端。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 十二项 Google Workspace 服务、120+ 工具经单一 MCP 服务器暴露
-- OAuth 2.1 多用户认证与 PKCE 模式，支持自托管
-- core/extended/complete 三级工具分层与只读模式控制上下文
-- 附 workspace-cli 命令行工具与无状态 Docker 部署
+- 120+ 工具覆盖十二项 Google Workspace 服务
+- OAuth 2.1 多用户认证与 PKCE 无密钥客户端连接
+- 三级工具分层（core/extended/complete）与只读模式
+- 支持 stdio 本地运行与 streamable HTTP 远程部署
 
 ## 适用场景
 
-- 让 Claude Desktop 或 ChatGPT 读写 Gmail、日程与文档
-- 公司自托管多用户 Workspace 接入并控制权限范围
-- 用 CLI 脚本化调用 Workspace 工具做自动化
+- 让 Claude Desktop、ChatGPT 等 MCP 客户端操作 Gmail 与日历
+- 企业自托管多用户 Workspace 访问，凭据留在自己环境内
+- 通过 CLI 脚本化调用 Workspace 工具（如列出未读邮件）
+- 锁定环境下以无状态容器模式部署
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 工具服务
+ · 领域:AI 生态/工具集成
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a4d61046f5e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0ce939c33482` · [字段定义](../../DATASET.md)*

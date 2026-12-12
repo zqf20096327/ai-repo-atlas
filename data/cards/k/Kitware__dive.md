@@ -1,6 +1,6 @@
 # Kitware/dive
 
-⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
 
 **面向视频/图像标注与 VIAME 算法运行的 Web 界面**
 

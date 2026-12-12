@@ -1,6 +1,6 @@
 # doem97/cvsm
 
-⭐ 124 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/doem97/cvsm) · [官网](https://doem97.github.io/cvsm/) · 个人维护 · 中文 README
+⭐ 123 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/doem97/cvsm) · [官网](https://doem97.github.io/cvsm/) · 个人维护 · 中文 README
 
 **让研究者用 coding agent 受控运行 ML 实验的状态机协议**
 

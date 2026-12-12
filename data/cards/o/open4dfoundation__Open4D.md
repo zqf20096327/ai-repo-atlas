@@ -1,6 +1,6 @@
 # open4dfoundation/Open4D
 
-⭐ 121 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
+⭐ 121 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
 
 **4D 动态几何的编解码、重建与流式传输 Python 库**
 

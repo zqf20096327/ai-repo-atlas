@@ -1,6 +1,6 @@
 # jgujerry/python-frameworks
 
-⭐ 60 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jgujerry/python-frameworks) · [官网](http://pythonframeworks.com) · 个人维护
+⭐ 61 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jgujerry/python-frameworks) · [官网](http://pythonframeworks.com) · 个人维护
 
 **Python 框架策展目录网站：分类收录框架并发布上线**
 

@@ -1,6 +1,6 @@
 # hyeok-yoo/ha-gemini-decision
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/hyeok-yoo/ha-gemini-decision) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hyeok-yoo/ha-gemini-decision) · 个人维护
 
 **智能家居用户：把 Gemini Decision 接入 HA，问是/否得到概率**
 

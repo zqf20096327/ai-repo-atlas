@@ -1,6 +1,6 @@
 # TrevTron/rtl-ml
 
-⭐ 253 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TrevTron/rtl-ml) · 个人维护
+⭐ 254 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TrevTron/rtl-ml) · 个人维护
 
 **RTL-SDR 无线电信号机器学习分类器，运行于 ARM 单板机**
 

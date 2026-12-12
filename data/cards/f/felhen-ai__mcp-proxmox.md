@@ -1,6 +1,6 @@
 # felhen-ai/mcp-proxmox
 
-⭐ 19 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/felhen-ai/mcp-proxmox) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/felhen-ai/mcp-proxmox) · 组织维护
 
 **让 AI 助手通过自然语言管理 Proxmox VE 集群的 MCP server**
 

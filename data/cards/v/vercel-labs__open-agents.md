@@ -1,6 +1,6 @@
 # vercel-labs/open-agents
 
-⭐ 5,933 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vercel-labs/open-agents) · [官网](https://open-agents.dev) · 组织维护
+⭐ 5,934 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vercel-labs/open-agents) · [官网](https://open-agents.dev) · 组织维护
 
 **云端后台编码 agent 模板，已迁移至 eve 框架**
 

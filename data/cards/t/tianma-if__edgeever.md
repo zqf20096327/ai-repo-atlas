@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,235 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,258 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**给个人知识管理者的开源笔记库，可免费用 Cloudflare 部署**
+**开源笔记与知识库工作区：三栏布局、多端同步、自托管部署**
 
-开源的笔记与知识库工作区，保留三栏布局（目录树·笔记列表·编辑器），支持富文本与 Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记。提供全平台客户端与浏览器剪藏扩展，可从 Evernote、Obsidian、Notion 等迁移数据。AI 侧提供侧边栏助手（BYOK，兼容 OpenAI/Anthropic/Gemini 及自定义端点）、内置 Remote MCP 与桌面 ACP 协议、音视频转写。可部署在 Cloudflare 免费额度或通过 Docker 自托管。
+EdgeEver 是一个开源笔记与知识库应用，保留树形视图·笔记列表·编辑器的三栏工作流，提供富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表、海报等多模态笔记，以及网页剪藏、浏览器扩展与全平台客户端。支持通过 AI 生成表格、思维导图、图表，内置 Remote MCP 与桌面 ACP 供外部 agent 读写笔记，AI 端点由用户自带 key（BYOK）。可部署在 Cloudflare 免费额度内或以 Docker 自托管，并提供 Evernote/Obsidian/Notion 等导入迁移。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Cloudflare 免费额度或 Docker 两种部署路径，无服务器也可运行
-- 内置 Remote MCP（全局/按笔记本白名单权限）与桌面 ACP 驱动本地 Agent
-- 20+ 平台结构化剪藏解析器与 Evernote/Obsidian/Notion 等一键迁移
-- 富文本/Markdown 双模式编辑、无限层级目录与全文搜索
+- 三栏工作流笔记编辑，支持富文本与 Markdown 切换、修订历史与全文搜索
+- Web Clipper 浏览器扩展，提供 20+ 平台的结构化剪藏解析
+- 内置 Remote MCP 与桌面 ACP，支持外部 agent 读写笔记（白名单权限）
+- GUI 导入 Evernote、Obsidian、Notion、SiYuan、flomo、Joplin 等来源
 
 ## 适用场景
 
-- 自托管一个多端同步的个人知识库
-- 把网页文章和小红书/B站等内容剪藏进笔记
-- 让跨设备 AI Agent 通过 MCP 直接读写我的笔记
-- 从 Evernote/Obsidian/Joplin 迁移旧笔记与附件
+- 在 Cloudflare 免费额度或自有服务器上自托管个人知识库
+- 用浏览器扩展把文章、社交媒体内容剪藏进自己的笔记库
+- 让 AI agent 通过 MCP 直接读写我的笔记
+- 把 Evernote/Obsidian/Notion 的旧笔记一键迁移过来
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `622ff6084173` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `77ec666754f8` · [字段定义](../../DATASET.md)*

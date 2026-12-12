@@ -1,6 +1,6 @@
 # enthropy7/YSCV
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
+⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
 
 **边缘设备 CPU 推理的纯 Rust 计算机视觉/深度学习框架**
 

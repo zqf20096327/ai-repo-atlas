@@ -1,6 +1,6 @@
 # patchorbit/domscribe
 
-⭐ 199 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
+⭐ 200 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
 
 **让 AI 编码代理看见运行中前端并按元素改代码的开发工具**
 

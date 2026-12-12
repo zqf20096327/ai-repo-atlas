@@ -1,6 +1,6 @@
 # shisuidata/Forge
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/shisuidata/Forge) · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/shisuidata/Forge) · 组织维护 · 中文 README
 
 **面向 AI 数据查询的可信中间层基础设施：受约束候选、确定性 SQL 编译、可审查执行**
 

@@ -1,6 +1,6 @@
 # georgezouq/awesome-ai-in-finance
 
-⭐ 6,817 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/georgezouq/awesome-ai-in-finance) · [官网](https://medium.com/@zousongqi0213/how-people-use-ai-in-finance-59f0a7512b4) · 个人维护 · 中文 README
+⭐ 6,818 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/georgezouq/awesome-ai-in-finance) · [官网](https://medium.com/@zousongqi0213/how-people-use-ai-in-finance-59f0a7512b4) · 个人维护 · 中文 README
 
 **金融领域 AI/LLM 资源策展清单，面向量化研究与实践者**
 

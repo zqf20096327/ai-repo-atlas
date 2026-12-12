@@ -1,6 +1,6 @@
 # bhuvan-somisetty/crucible
 
-⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bhuvan-somisetty/crucible) · [官网](https://bhuvan-somisetty.github.io/crucible/) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bhuvan-somisetty/crucible) · [官网](https://bhuvan-somisetty.github.io/crucible/) · 个人维护
 
 **工具调用 LLM agent 的评测框架：沙箱任务+状态评分+安全检查**
 

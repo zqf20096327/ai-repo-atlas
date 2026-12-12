@@ -1,6 +1,6 @@
 # PaddlePaddle/FlashMask
 
-⭐ 68 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/PaddlePaddle/FlashMask) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向长上下文训练的稀疏掩码高效注意力核库**
 
@@ -11,7 +11,7 @@ FlashMask 是一个支持灵活稀疏掩码的高效注意力核库，源自 Pad
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

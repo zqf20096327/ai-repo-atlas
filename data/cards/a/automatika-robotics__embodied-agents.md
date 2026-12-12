@@ -1,6 +1,6 @@
 # automatika-robotics/embodied-agents
 
-⭐ 83 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/automatika-robotics/embodied-agents) · [官网](https://emos.automatikarobotics.com) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/automatika-robotics/embodied-agents) · [官网](https://emos.automatikarobotics.com) · 组织维护
 
 **ROS 2 机器人具身智能框架：把模型组成可重配置的智能体**
 

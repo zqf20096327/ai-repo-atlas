@@ -1,6 +1,6 @@
 # apache/pinot
 
-⭐ 6,181 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/apache/pinot) · [官网](https://pinot.apache.org/) · 组织维护
+⭐ 6,181 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/apache/pinot) · [官网](https://pinot.apache.org/) · 组织维护
 
 **面向低延迟 SQL 与向量检索的实时分布式 OLAP 分析数据库**
 

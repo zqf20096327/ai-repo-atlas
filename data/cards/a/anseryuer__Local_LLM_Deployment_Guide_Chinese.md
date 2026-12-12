@@ -1,6 +1,6 @@
 # anseryuer/Local_LLM_Deployment_Guide_Chinese
 
-⭐ 58 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/anseryuer/Local_LLM_Deployment_Guide_Chinese) · 个人维护 · 中文 README
+⭐ 59 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/anseryuer/Local_LLM_Deployment_Guide_Chinese) · 个人维护 · 中文 README
 
 **面向新手的本地大语言模型部署中文教程**
 

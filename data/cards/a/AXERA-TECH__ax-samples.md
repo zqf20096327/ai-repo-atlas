@@ -1,6 +1,6 @@
 # AXERA-TECH/ax-samples
 
-⭐ 306 · CMake · BSD-3-Clause · 推送 2026-10-13 · [GitHub](https://github.com/AXERA-TECH/ax-samples) · 组织维护 · 中文 README
+⭐ 307 · CMake · BSD-3-Clause · 推送 2026-10-13 · [GitHub](https://github.com/AXERA-TECH/ax-samples) · 组织维护 · 中文 README
 
 **爱芯元智 AI SoC 上的深度学习算法示例代码集**
 

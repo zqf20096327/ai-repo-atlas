@@ -1,6 +1,6 @@
 # mrajaeim/image-pipes
 
-⭐ 138 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mrajaeim/image-pipes) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mrajaeim/image-pipes) · 个人维护
 
 **可视化计算机视觉流水线构建器，实时预览并导出 Python**
 

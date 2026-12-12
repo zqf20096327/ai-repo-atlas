@@ -1,6 +1,6 @@
 # re999/script.program.sub-ai-translator
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/re999/script.program.sub-ai-translator) · [官网](https://github.com/re999/script.program.sub-ai-translator) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/re999/script.program.sub-ai-translator) · [官网](https://github.com/re999/script.program.sub-ai-translator) · 个人维护
 
 **Kodi 字幕翻译插件：用 LLM 翻译 .srt 字幕**
 

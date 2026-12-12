@@ -1,6 +1,6 @@
 # JustVugg/agentmw
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/JustVugg/agentmw) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/JustVugg/agentmw) · 个人维护
 
 **AI agent 中间件：运行中故障检测、上下文压缩与推理记忆库**
 

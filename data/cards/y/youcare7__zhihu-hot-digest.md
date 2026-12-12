@@ -1,6 +1,6 @@
 # youcare7/zhihu-hot-digest
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/youcare7/zhihu-hot-digest) · [官网](https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com/) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/youcare7/zhihu-hot-digest) · [官网](https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com/) · 组织维护 · 中文 README
 
 **知乎热榜 AI 三态裁决简报：10 分钟看懂当日争议**
 

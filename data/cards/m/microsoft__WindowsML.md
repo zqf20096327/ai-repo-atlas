@@ -1,6 +1,6 @@
 # microsoft/WindowsML
 
-⭐ 57 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/WindowsML) · [官网](https://aka.ms/winml) · 组织维护
+⭐ 56 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/WindowsML) · [官网](https://aka.ms/winml) · 组织维护
 
 **Windows 本地 AI 推理框架：开发者在本地硬件运行模型**
 

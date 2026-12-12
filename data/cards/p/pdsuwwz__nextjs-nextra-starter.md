@@ -1,6 +1,6 @@
 # pdsuwwz/nextjs-nextra-starter
 
-⭐ 319 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/pdsuwwz/nextjs-nextra-starter) · [官网](https://nextra.likemashang.com/zh) · 个人维护 · 中文 README
+⭐ 320 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/pdsuwwz/nextjs-nextra-starter) · [官网](https://nextra.likemashang.com/zh) · 个人维护 · 中文 README
 
 **面向独立开发者与小团队的 Next.js 博客/文档/AI SaaS 落地页模板**
 

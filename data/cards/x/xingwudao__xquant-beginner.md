@@ -1,6 +1,6 @@
 # xingwudao/xquant-beginner
 
-⭐ 916 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/xingwudao/xquant-beginner) · [官网](https://xingwudao.github.io/xquant-beginner/) · 个人维护 · 中文 README
+⭐ 918 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/xingwudao/xquant-beginner) · [官网](https://xingwudao.github.io/xquant-beginner/) · 个人维护 · 中文 README
 
 **面向零基础读者的量化交易自学开源书：用 AI 与 Python 跑通回测**
 

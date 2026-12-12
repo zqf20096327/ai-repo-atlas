@@ -1,6 +1,6 @@
 # Undertaker-afk/minimal-code
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Undertaker-afk/minimal-code) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Undertaker-afk/minimal-code) · 个人维护
 
 **为开发者提供的低 token 消耗编码 agent（Rust+GPUI）**
 

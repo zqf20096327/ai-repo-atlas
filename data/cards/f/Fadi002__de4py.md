@@ -1,6 +1,6 @@
 # Fadi002/de4py
 
-⭐ 1,020 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Fadi002/de4py) · 个人维护
+⭐ 1,019 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Fadi002/de4py) · 个人维护
 
 **面向逆向工程师的 Python 反混淆工具箱（含 AI 反混淆引擎）**
 

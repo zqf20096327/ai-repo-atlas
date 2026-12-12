@@ -1,6 +1,6 @@
 # 3DOM-FBK/COLMAP_SLAM
 
-⭐ 312 · C++ · 推送 2026-12-10 · [GitHub](https://github.com/3DOM-FBK/COLMAP_SLAM) · 组织维护
+⭐ 312 · C++ · 推送 2026-12-11 · [GitHub](https://github.com/3DOM-FBK/COLMAP_SLAM) · 组织维护
 
 **基于 COLMAP 的深度学习视觉 SLAM 系统**
 

@@ -1,6 +1,6 @@
 # moonaiai/learn-codex
 
-⭐ 34 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/moonaiai/learn-codex) · [官网](https://moonaiai.github.io/learn-codex/) · 组织维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/moonaiai/learn-codex) · [官网](https://moonaiai.github.io/learn-codex/) · 组织维护 · 中文 README
 
 **用 TypeScript 逐章重建 Codex 式编程 Agent harness 的双语教程**
 

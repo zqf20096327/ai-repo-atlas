@@ -1,6 +1,6 @@
 # microsoft/PowerPlatform-DataverseClient-Python
 
-⭐ 64 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/PowerPlatform-DataverseClient-Python) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/PowerPlatform-DataverseClient-Python) · 组织维护
 
 **微软 Dataverse 官方 Python SDK：以 Python 访问与操作业务数据**
 

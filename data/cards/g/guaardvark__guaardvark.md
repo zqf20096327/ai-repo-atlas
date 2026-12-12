@@ -1,6 +1,6 @@
 # guaardvark/guaardvark
 
-⭐ 403 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
+⭐ 406 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
 
 **自托管 AI 工作室：本机 GPU 上跑聊天、RAG、代理与多媒体生成**
 

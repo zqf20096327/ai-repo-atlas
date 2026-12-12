@@ -1,6 +1,6 @@
 # mateaix/mateclaw
 
-⭐ 1,226 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mateaix/mateclaw) · [官网](https://claw.mate.vip) · 组织维护 · 中文 README
+⭐ 1,226 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mateaix/mateclaw) · [官网](https://claw.mate.vip) · 组织维护 · 中文 README
 
 **自托管的多智能体数字员工平台：记忆、知识、IM 渠道一体**
 

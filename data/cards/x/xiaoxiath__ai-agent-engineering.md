@@ -1,6 +1,6 @@
 # xiaoxiath/ai-agent-engineering
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/xiaoxiath/ai-agent-engineering) · [官网](https://github.com/xiaoxiath/ai-agent-engineering/releases/tag/v2-2026-12) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/xiaoxiath/ai-agent-engineering) · [官网](https://github.com/xiaoxiath/ai-agent-engineering/releases/tag/v2-2026-12) · 个人维护 · 中文 README
 
 **面向工程师与架构师的 AI Agent 生产工程开源电子书**
 

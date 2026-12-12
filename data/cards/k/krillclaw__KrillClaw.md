@@ -1,6 +1,6 @@
 # krillclaw/KrillClaw
 
-⭐ 198 · Zig · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/krillclaw/KrillClaw) · [官网](https://krillclaw.com) · 个人维护
+⭐ 199 · Zig · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/krillclaw/KrillClaw) · [官网](https://krillclaw.com) · 个人维护
 
 **Zig 编写的微型 AI agent 运行时，可跑在微控制器上**
 

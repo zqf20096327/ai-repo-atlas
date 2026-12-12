@@ -1,6 +1,6 @@
 # Generative-Engine-Marketing/GEM-Bench
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Generative-Engine-Marketing/GEM-Bench) · [官网](https://gem-bench.org) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Generative-Engine-Marketing/GEM-Bench) · [官网](https://gem-bench.org) · 组织维护
 
 **生成式引擎营销（GEM）的广告注入回答生成与评测基准**
 

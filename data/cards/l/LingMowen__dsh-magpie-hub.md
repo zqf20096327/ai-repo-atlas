@@ -1,6 +1,6 @@
 # LingMowen/dsh-magpie-hub
 
-⭐ 8 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/LingMowen/dsh-magpie-hub) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/LingMowen/dsh-magpie-hub) · 个人维护 · 中文 README
 
 **让 DSH 用户在 DeepSeek Harness 内直接运行 magpie 供应商插件**
 

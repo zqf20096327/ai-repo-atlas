@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-android
 
-⭐ 80 · Java · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
+⭐ 115 · Java · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
 **在 Android 手机 GPU 上离线运行 Qwen4-35B 的语音/文字聊天应用**
 

@@ -1,6 +1,6 @@
 # karawash-projects/harnis
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/karawash-projects/harnis) · [官网](https://karawash-projects.github.io/harnis/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/karawash-projects/harnis) · [官网](https://karawash-projects.github.io/harnis/) · 组织维护
 
 **企业内安全运行 AI agent 的自托管平台**
 

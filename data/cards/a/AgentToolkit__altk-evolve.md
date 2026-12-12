@@ -1,6 +1,6 @@
 # AgentToolkit/altk-evolve
 
-⭐ 144 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AgentToolkit/altk-evolve) · [官网](https://agenttoolkit.github.io/altk-evolve/) · 组织维护
+⭐ 144 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AgentToolkit/altk-evolve) · [官网](https://agenttoolkit.github.io/altk-evolve/) · 组织维护
 
 **让 AI agent 从历史轨迹学习可复用准则的记忆中间件**
 

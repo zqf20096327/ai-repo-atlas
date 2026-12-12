@@ -1,6 +1,6 @@
 # NVIDIA/SkillSpector
 
-⭐ 29,431 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
+⭐ 29,511 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
 
 **安装前扫描 AI agent 技能安全风险的检测工具**
 

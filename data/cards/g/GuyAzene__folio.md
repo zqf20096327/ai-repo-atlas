@@ -1,6 +1,6 @@
 # GuyAzene/folio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/GuyAzene/folio) · [官网](https://github.com/GuyAzene/folio/releases/latest) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GuyAzene/folio) · [官网](https://github.com/GuyAzene/folio/releases/latest) · 个人维护
 
 **本地优先的桌面课程学习空间，内置基于课程内容的 AI 导师**
 

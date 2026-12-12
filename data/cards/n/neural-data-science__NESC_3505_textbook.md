@@ -1,6 +1,6 @@
 # neural-data-science/NESC_3505_textbook
 
-⭐ 141 · Jupyter Notebook · NOASSERTION · 推送 2026-06-13 · [GitHub](https://github.com/neural-data-science/NESC_3505_textbook) · [官网](https://neural-data-science.github.io/NESC_3505_textbook/) · 组织维护
+⭐ 141 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/neural-data-science/NESC_3505_textbook) · [官网](https://neural-data-science.github.io/NESC_3505_textbook/) · 组织维护
 
 **达尔豪斯大学神经数据科学课程的开源教材（Jupyter Book）**
 

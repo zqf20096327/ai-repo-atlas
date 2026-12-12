@@ -1,10 +1,10 @@
 # fainir/most-capable-agent-system-prompt
 
-⭐ 900 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
+⭐ 900 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
-**给编程 agent 用户的系统提示词：让 agent 自建自我改进系统**
+**让编码 Agent 自建自我改进型代理系统的系统提示词**
 
-一段可复制粘贴的系统提示词（MIT 许可），面向使用 Claude Code、Codex、Cursor 等编程 agent 的用户。粘贴后指示 agent 为通用计算机工作搭建一套带文件记忆（AGENTS.md、tasks.md 等）、任务图、验证闭环、eval 与自我改进循环的 agent 系统，可作为现有 agent 的 harness 包装或从零构建。Quick start 提供终端命令复制提示词，并给出 CSV 清理、SQL 报告核查等首个验证任务示例；README 还包含作者其他产品（Plainer、Betterloop 等）的大量试用指引。
+一段可复制粘贴的系统提示词，面向使用 Claude Code、Codex、Cursor 等编码 Agent 的用户：粘贴后指示 Agent 检查工作区、建立基于文件的文件系统（AGENTS.md、tasks.md 等）、构建任务图、验证、记忆、评估与自我改进循环，目标是一个可跨软件工程、科研、数据分析、自动化等场景持续工作的代理系统。以 MIT 许可发布，README 另含大量关联产品（Betterloop、Plainer 等）的验证练习与付费服务说明。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单条系统提示词，指示 agent 搭建任务图、验证、文件记忆、eval 与自我改进循环
-- 以文件为基础的项目操作系统（AGENTS.md、plan.md、tasks.md 等），兼容 agent 可从文件夹续接
-- 提供 macOS/Linux 终端命令一键复制提示词
-- 附带首个闭环任务示例（CSV 清理、SQL 报告核查等）
+- 通过粘贴提示词让 Agent 按 BUILD ORDER 顺序构建代理系统
+- 文件型项目操作系统，任意兼容 Agent 可从文件夹接续工作
+- 支持 Claude Code、Codex、Cursor、OpenHands、Claude Agent SDK 等多种 Agent
+- 首个里程碑为端到端闭环：目标→任务图→执行→验证→记忆更新
 
 ## 适用场景
 
-- 让我的编程 agent 在项目里建立可跨会话延续的任务与记忆体系
-- 为 agent 长期任务加验证环节，避免未核实就宣布完成
-- 从零引导搭建一个持续自我改进的 agent 系统
+- 为自己的编码 Agent 搭建跨会话记忆与验证机制
+- 让 Agent 系统在多月的长期项目中保持可续接
+- 建立带评估与治理的自动化工作流
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+ · 领域:AI Agent 基础设施/提示工程
 
 ## 证据(README 行号)
 
 > L5: A copy-paste system prompt for people who use coding agents like Claude Code, Codex, or Cursor: paste it in, and you
-> L68: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
+> L11: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once 
+> L82: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c7f0ac3beb9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `6389a9a7f4e9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zhuobichen/weflow-cli
 
-⭐ 246 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
+⭐ 248 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
 
 **给微信用户的本地数据工具：查询导出记录并接 MCP**
 

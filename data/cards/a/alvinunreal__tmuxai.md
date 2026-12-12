@@ -1,6 +1,6 @@
 # alvinunreal/tmuxai
 
-⭐ 1,991 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/alvinunreal/tmuxai) · [官网](https://tmuxai.dev) · 组织维护
+⭐ 1,993 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/alvinunreal/tmuxai) · [官网](https://tmuxai.dev) · 组织维护
 
 **tmux 会话内的终端 AI 助手：读取面板内容并代执行命令**
 

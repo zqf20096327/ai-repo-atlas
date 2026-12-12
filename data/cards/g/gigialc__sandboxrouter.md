@@ -1,6 +1,6 @@
 # gigialc/sandboxrouter
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
 
 **为 AI agent 统一接入 30+ 代码沙箱供应商的路由器**
 

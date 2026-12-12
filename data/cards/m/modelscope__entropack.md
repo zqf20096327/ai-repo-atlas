@@ -1,6 +1,6 @@
 # modelscope/entropack
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
 
 **PyTorch 张量压缩库：无损/有损压缩模型权重**
 

@@ -1,6 +1,6 @@
 # decisionintelligence/TFB
 
-⭐ 1,776 · Shell · MIT · 推送 2026-10-08 · [GitHub](https://github.com/decisionintelligence/TFB) · [官网](https://www.vldb.org/pvldb/vol17/p2363-hu.pdf) · 组织维护 · 中文 README
+⭐ 1,775 · Shell · MIT · 推送 2026-10-08 · [GitHub](https://github.com/decisionintelligence/TFB) · [官网](https://www.vldb.org/pvldb/vol17/p2363-hu.pdf) · 组织维护 · 中文 README
 
 **面向研究者的时间序列预测方法端到端评测基准库**
 

@@ -1,6 +1,6 @@
 # HelTi/daily-hot-api
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HelTi/daily-hot-api) · [官网](https://helti.github.io/daily-hot-api/) · 个人维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HelTi/daily-hot-api) · [官网](https://helti.github.io/daily-hot-api/) · 个人维护 · 中文 README
 
 **给开发者与站长：聚合 60+ 平台热榜并生成 AI 每日简报的自托管 API**
 

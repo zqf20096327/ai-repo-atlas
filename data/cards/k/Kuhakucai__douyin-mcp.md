@@ -1,6 +1,6 @@
 # Kuhakucai/douyin-mcp
 
-⭐ 96 · Python · AGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Kuhakucai/douyin-mcp) · 个人维护 · 中文 README
+⭐ 97 · Python · AGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Kuhakucai/douyin-mcp) · 个人维护 · 中文 README
 
 **本地运行的抖音创作者数据 MCP Server，供 AI 读取并复盘作品表现**
 

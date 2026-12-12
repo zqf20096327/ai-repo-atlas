@@ -1,10 +1,10 @@
 # sbi-dev/sbi
 
-⭐ 895 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
+⭐ 896 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
 
-**科研与工程用户的贝叶斯仿真推断 Python 库**
+**面向科研与工程者的仿真推断 Python 库：估计参数后验分布**
 
-面向科研人员与实践者的仿真推断（SBI）工具包：给定模拟真实过程的 simulator，基于观测数据估计参数的完整后验分布，并量化不确定性、揭示参数间交互。提供低层接口精细控制流程，也提供高层接口快速实现推断任务；实现摊销式与序贯式两类方法（NPE/NLE/NRE/NVI/MNLE 等系列算法），并内置后验验证工具与可视化分析函数。要求 Python 3.11+，GPU 非必需。
+基于 PyTorch 的 simulation-based inference 工具包：给定仿真器与观测数据，用神经网络方法（NPE/SNPE、NLE/SNLE、NRE/SNRE、SNVI、MNLE、FMPE、NPSE、Simformer 等）估计仿真器参数的完整后验分布，并量化不确定性。提供低层细粒度控制与高层易用接口两类 API，内置后验验证工具与可视化分析函数。安装要求 Python 3.11+，GPU 非必需；Pyro 与 PyMC MCMC 采样器为可选扩展。以 PyPI/conda 等方式分发，Apache-2.0 许可，附 JOSS 论文与 Jupyter 教程。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 低层/高层两套接口，兼顾控制粒度与易用性
-- 实现 NPE/NLE/NRE/NVI/MNLE 等多系列推断算法（摊销式与序贯式）
-- 内置后验验证工具与绘图分析函数
-- 提供 Pyro/PyMC MCMC 采样器可选扩展
+- 实现多种推断算法：NPE/SNPE、NLE、NRE、SNVI、MNLE、FMPE、NPSE、Simformer 等
+- 摊销方法可跨观测复用后验估计器，顺序方法优化仿真次数
+- 内置后验验证与可视化分析工具
+- 可选集成 Pyro 与 PyMC 的 HMC/NUTS/Slice 采样器
 
 ## 适用场景
 
-- 在只有模拟器、无似然函数的场景下做参数估计
-- 需要后验分布与不确定性量化而非点估计的科研问题
-- 复用训练好的后验估计器处理多组观测（摊销推断）
-- 对推断结果做验证与可视化诊断
+- 用仿真模型做参数估计并量化不确定性
+- 对单个观测做减少仿真次数的顺序推断
+- 验证推断得到的后验分布是否准确
+- 复现论文中的 likelihood-free 推断方法
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L15: `sbi` is a Python package for simulation-based inference, designed to meet the needs of
 > L19: With `sbi`, you can perform parameter inference using Bayesian inference: Given a
-> L36: In addition, `sbi` supports a wide range of state-of-the-art inference algorithms (see
+> L20: simulator that models a real-world process, SBI estimates the full posterior
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `209a14e7e69a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `817811835cc6` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # trymirai/uzu
 
-⭐ 3,623 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
+⭐ 3,629 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
 
-**AI 模型高性能推理引擎，面向 Apple Silicon 等多平台本地部署**
+**面向 AI 模型的本地推理引擎，支持多语言 SDK 与服务端部署**
 
-Rust 编写的推理引擎，通过 mirai CLI 与桌面应用提供模型浏览、下载与对话，内置 OpenAI 兼容 HTTP 服务器（/v1/chat/completions、流式输出、图像输入）和面向决策模型的 TypeSafe System One API。提供 Rust、Python、Swift、TypeScript、Kotlin 五种语言 SDK，底层绑定 uniffi-rs/pyo3/napi-rs。模型以自研 Mirai 量化格式分发，Metal 后端为主，Vulkan（实验性）与 CPU 可用，支持 macOS、Linux、Windows 及 Android。Vulkan 后端声明尚未达到 Metal 的质量与稳定性。
+基于 Rust 的推理引擎，以 Rust crate 为核心，通过 uniffi-rs、pyo3、napi-rs 提供 Swift、Kotlin、Python、TypeScript 绑定。附带 mirai 桌面应用与 CLI，可浏览、下载模型并对话；`mirai server` 提供 OpenAI 兼容的 HTTP 服务，支持流式输出、图像输入，并为决策模型提供 TypeSafe System One API。使用自研 Mirai 量化格式（含 Mirai-M/L/S 档位），checkpoint 存放于 Hugging Face collections。运行平台为 Apple Silicon（Metal）、Linux/Windows（Vulkan，实验性）与 Android（arm64 + Vulkan 1.3）。Vulkan 后端质量与稳定性尚未与 Metal 对齐。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的推理引擎，通过 mirai CLI 与桌面应用提供模型浏览�
 
 ## 能力要点
 
-- OpenAI 兼容 HTTP 服务器，支持流式输出与图像输入
-- Rust/Python/Swift/TypeScript/Kotlin 五语言 SDK
-- 自研 Mirai 量化格式，checkpoint 经 lalamo 导出为 uzu 格式
-- 跨平台后端：Metal、Vulkan（实验性）与 CPU
+- 提供 Rust、Python、Swift、TypeScript、Kotlin 五种语言 SDK 绑定
+- OpenAI 兼容 HTTP 服务端，支持流式、图像输入与结构化决策问答 API
+- 自研 Mirai 量化格式（M/L/S 档位），为解码性能做了硬件友好取舍
+- Metal / Vulkan / CPU 后端，支持 macOS、Linux、Windows 与 Android
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行并对话大模型
-- 通过 OpenAI 兼容接口把本地模型接入应用
-- 在 Kotlin/Android 应用中嵌入推理引擎
-- 用 System One API 做结构化决策问答
+- 在 Apple Silicon Mac 上本地运行并对话大语言模型
+- 通过 OpenAI 兼容 API 在本地集成模型推理
+- 在移动端（Android）应用中嵌入本地推理能力
+- 用决策模型对状态文本做结构化判断问答
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Rust 编写的推理引擎，通过 mirai CLI 与桌面应用提供模型浏览�
 ## 证据(README 行号)
 
 > L3: A high-performance inference engine for AI models.
-> L44: `mirai server` runs an OpenAI-compatible HTTP server:
 > L242: `uzu` is a Rust crate with bindings for Swift and Kotlin (uniffi-rs), Python (pyo3) and TypeScript (napi-rs). It r
+> L44: `mirai server` runs an OpenAI-compatible HTTP server:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f908231b461a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9a022a1b6e94` · [字段定义](../../DATASET.md)*

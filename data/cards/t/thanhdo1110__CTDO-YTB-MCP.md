@@ -1,6 +1,6 @@
 # thanhdo1110/CTDO-YTB-MCP
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/thanhdo1110/CTDO-YTB-MCP) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/thanhdo1110/CTDO-YTB-MCP) · 个人维护
 
 **给 AI 客户端提供 YouTube 数据与管理工具的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # usnistgov/ns3-oran
 
-⭐ 59 · C++ · NOASSERTION · 推送 2026-05-26 · [GitHub](https://github.com/usnistgov/ns3-oran) · 组织维护
+⭐ 59 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/usnistgov/ns3-oran) · 组织维护
 
 **NIST 开发的 ns-3 O-RAN 网络仿真建模模块**
 

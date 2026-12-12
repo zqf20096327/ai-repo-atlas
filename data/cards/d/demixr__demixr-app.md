@@ -1,6 +1,6 @@
 # demixr/demixr-app
 
-⭐ 104 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
+⭐ 104 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
 
 **面向移动端用户的音乐源分离应用：将歌曲拆为人声/贝斯/鼓/其他四轨**
 

@@ -1,6 +1,6 @@
 # agnt-gg/agnt
 
-⭐ 601 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agnt-gg/agnt) · [官网](https://agnt.gg/) · 组织维护
+⭐ 604 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agnt-gg/agnt) · [官网](https://agnt.gg/) · 组织维护
 
 **本地优先的 AI Agent 操作系统：构建、运行与评估智能体工作流**
 

@@ -1,6 +1,6 @@
 # haymon-ai/dbmcp
 
-⭐ 34 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
 
 **面向 SQL 数据库的隐私优先 MCP 服务器**
 

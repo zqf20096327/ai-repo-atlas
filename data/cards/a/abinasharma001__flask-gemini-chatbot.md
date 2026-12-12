@@ -1,6 +1,6 @@
 # abinasharma001/flask-gemini-chatbot
 
-⭐ 36 · HTML · 推送 2026-01-17 · [GitHub](https://github.com/abinasharma001/flask-gemini-chatbot) · [官网](https://mr-a-your-ai-chatbot.onrender.com) · 个人维护
+⭐ 35 · HTML · 推送 2026-01-17 · [GitHub](https://github.com/abinasharma001/flask-gemini-chatbot) · [官网](https://mr-a-your-ai-chatbot.onrender.com) · 个人维护
 
 **基于 Flask 与 Gemini API 的网页聊天机器人**
 

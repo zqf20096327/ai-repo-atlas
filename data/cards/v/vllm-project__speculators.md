@@ -1,6 +1,6 @@
 # vllm-project/speculators
 
-⭐ 1,022 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vllm-project/speculators) · [官网](https://docs.vllm.ai/projects/speculators) · 组织维护
+⭐ 1,022 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/speculators) · [官网](https://docs.vllm.ai/projects/speculators) · 组织维护
 
 **训练、评估与存储投机解码草稿模型并部署到 vLLM 的库**
 

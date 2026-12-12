@@ -1,6 +1,6 @@
 # JAICHANGPARK/ASD-STE100
 
-⭐ 55 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JAICHANGPARK/ASD-STE100) · [官网](https://github.com/JAICHANGPARK/ASD-STE100#readme) · 个人维护
+⭐ 56 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JAICHANGPARK/ASD-STE100) · [官网](https://github.com/JAICHANGPARK/ASD-STE100#readme) · 个人维护
 
 **把 ASD-STE100 简明技术英语规范打包为 Claude Code 插件、技能与 linter**
 

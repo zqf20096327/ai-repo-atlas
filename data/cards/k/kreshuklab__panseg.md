@@ -1,6 +1,6 @@
 # kreshuklab/panseg
 
-⭐ 141 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kreshuklab/panseg) · [官网](https://kreshuklab.github.io/panseg/latest/) · 组织维护
+⭐ 141 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kreshuklab/panseg) · [官网](https://kreshuklab.github.io/panseg/latest/) · 组织维护
 
 **给研究人员做密集 3D 体积图像细胞实例分割的工具**
 

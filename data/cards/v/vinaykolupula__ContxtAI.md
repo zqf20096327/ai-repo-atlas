@@ -1,6 +1,6 @@
 # vinaykolupula/ContxtAI
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinaykolupula/ContxtAI) · [官网](https://contxtai.vinaykolupula.com) · 个人维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinaykolupula/ContxtAI) · [官网](https://contxtai.vinaykolupula.com) · 个人维护
 
 **隐私优先浏览器扩展：一次构建 AI 上下文，注入多个平台**
 

@@ -1,6 +1,6 @@
 # esephaneli/portable-ai
 
-⭐ 14 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/esephaneli/portable-ai) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/esephaneli/portable-ai) · 个人维护 · 中文 README
 
 **USB 便携全离线 AI 助手：加密历史、本地 RAG**
 

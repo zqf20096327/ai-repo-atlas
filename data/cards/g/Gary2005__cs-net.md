@@ -1,6 +1,6 @@
 # Gary2005/cs-net
 
-⭐ 137 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Gary2005/cs-net) · 个人维护 · 中文 README
+⭐ 139 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Gary2005/cs-net) · 个人维护 · 中文 README
 
 **本地运行的 CS2 比赛录像 AI 分析与 3D 回放工具**
 

@@ -1,6 +1,6 @@
 # grooverLab/fable
 
-⭐ 19 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/grooverLab/fable) · [官网](https://glama.ai/mcp/servers/grooverLab/fable) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/grooverLab/fable) · [官网](https://glama.ai/mcp/servers/grooverLab/fable) · 个人维护
 
 **Claude Code 会话记忆工具：索引全部历史，逐字召回与搜索**
 

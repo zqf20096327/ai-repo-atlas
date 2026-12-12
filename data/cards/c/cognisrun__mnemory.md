@@ -1,6 +1,6 @@
 # cognisrun/mnemory
 
-⭐ 288 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/cognisrun/mnemory) · 组织维护
+⭐ 290 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/cognisrun/mnemory) · 组织维护
 
 **自托管的 AI agent 长期记忆 MCP 服务器**
 

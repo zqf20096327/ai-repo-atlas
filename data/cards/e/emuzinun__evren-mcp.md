@@ -1,6 +1,6 @@
 # emuzinun/evren-mcp
 
-⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/emuzinun/evren-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/emuzinun/evren-mcp) · 个人维护
 
 **把 EVREN AI 平台接入 Claude Code 的非官方 MCP 服务器**
 

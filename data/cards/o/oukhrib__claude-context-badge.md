@@ -1,6 +1,6 @@
 # oukhrib/claude-context-badge
 
-⭐ 4 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
 
 **为 Claude Code 会话在侧边栏显示上下文与空闲时长**
 

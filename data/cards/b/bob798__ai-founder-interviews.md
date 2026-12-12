@@ -1,6 +1,6 @@
 # bob798/ai-founder-interviews
 
-⭐ 32 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/bob798/ai-founder-interviews) · [官网](https://bob798.github.io/ai-founder-interviews/) · 个人维护 · 中文 README
+⭐ 33 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/bob798/ai-founder-interviews) · [官网](https://bob798.github.io/ai-founder-interviews/) · 个人维护 · 中文 README
 
 **AI 创始人/研究员长访谈的结构化分析笔记库（12 篇）**
 

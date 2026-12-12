@@ -1,6 +1,6 @@
 # Ironsail-llc/genus-os
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ironsail-llc/genus-os) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Ironsail-llc/genus-os) · 组织维护
 
 **自托管的 AI agent 运行平台：企业可自有基础设施部署**
 

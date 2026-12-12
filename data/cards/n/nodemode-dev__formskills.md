@@ -1,6 +1,6 @@
 # nodemode-dev/formskills
 
-⭐ 8 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nodemode-dev/formskills) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 8 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/nodemode-dev/formskills) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **集中浏览、编辑并安装 FormAI 系列 agent 技能的桌面工具**
 

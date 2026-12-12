@@ -1,6 +1,6 @@
 # VanGong1999/ai-commerical-writing-personalagents
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/VanGong1999/ai-commerical-writing-personalagents) · [官网](https://vangong1999.github.io/ai-commerical-writing-personalagents/docs-public/site/) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/VanGong1999/ai-commerical-writing-personalagents) · [官网](https://vangong1999.github.io/ai-commerical-writing-personalagents/docs-public/site/) · 个人维护 · 中文 README
 
 **面向商业写作的多智能体工作台：从选题到投稿的可追踪流水线**
 

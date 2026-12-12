@@ -1,6 +1,6 @@
 # aadisang/hand-wave
 
-⭐ 23 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aadisang/hand-wave) · [官网](https://handwave.sh) · 个人维护
+⭐ 23 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aadisang/hand-wave) · [官网](https://handwave.sh) · 个人维护
 
 **基于智能眼镜与美国手语手指拼写的手势识别转语音应用**
 

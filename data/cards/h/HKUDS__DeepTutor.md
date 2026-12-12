@@ -1,6 +1,6 @@
 # HKUDS/DeepTutor
 
-⭐ 66,850 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
+⭐ 66,981 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
 
 **面向学习者的开源个性化 AI 导师与终身学习伴侣**
 

@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
 
 **给 AI 编码 agent 的开源 Mac 桌面 GUI：浏览器/iOS 模拟器/多 agent 并行**
 

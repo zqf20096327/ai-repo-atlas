@@ -1,6 +1,6 @@
 # M507/AI-SOC-Agent
 
-⭐ 57 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/M507/AI-SOC-Agent) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/M507/AI-SOC-Agent) · 个人维护
 
 **面向 SOC 团队的安全调查 AI 平台，经 MCP 暴露工具**
 

@@ -1,6 +1,6 @@
 # seira-bot/seira
 
-⭐ 109 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
 **把 Claude Code、Codex 等 20+ AI agent 以 bot 团队形式放进一个聊天应用**
 

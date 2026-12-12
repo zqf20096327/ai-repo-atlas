@@ -1,6 +1,6 @@
 # open-PASO/openPASO
 
-⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
 
 **MCP 服务器：让 AI 模型调用并运行 9 个有限元/多物理求解器**
 

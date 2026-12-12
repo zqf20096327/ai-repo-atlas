@@ -1,6 +1,6 @@
 # jlt-commons/writ
 
-⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jlt-commons/writ) · 组织维护
+⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jlt-commons/writ) · 组织维护
 
 **给 Clojure 开发者的规格验证 DSL：用证明和性质检验 LLM 写的代码**
 

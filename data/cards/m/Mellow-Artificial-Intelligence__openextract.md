@@ -1,6 +1,6 @@
 # Mellow-Artificial-Intelligence/openextract
 
-⭐ 18 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Mellow-Artificial-Intelligence/openextract) · [官网](https://mellow-artificial-intelligence.github.io/openextract/) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mellow-Artificial-Intelligence/openextract) · [官网](https://mellow-artificial-intelligence.github.io/openextract/) · 组织维护
 
 **Python 库：用 LLM 从文档/图像/音视频中抽取结构化数据**
 

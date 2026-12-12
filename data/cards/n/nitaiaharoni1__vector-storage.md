@@ -1,6 +1,6 @@
 # nitaiaharoni1/vector-storage
 
-⭐ 249 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/nitaiaharoni1/vector-storage) · [官网](https://www.npmjs.com/package/vector-storage) · 个人维护
+⭐ 250 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/nitaiaharoni1/vector-storage) · [官网](https://www.npmjs.com/package/vector-storage) · 个人维护
 
 **浏览器 IndexedDB 向量库：为前端提供文本语义相似检索**
 

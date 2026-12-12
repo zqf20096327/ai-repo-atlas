@@ -1,6 +1,6 @@
 # waw666waw666/awesome-ai-relay-and-cards
 
-⭐ 119 · Python · 推送 2026-11-26 · [GitHub](https://github.com/waw666waw666/awesome-ai-relay-and-cards) · [官网](https://github.com/waw666waw666/awesome-ai-relay-and-cards) · 个人维护 · 中文 README
+⭐ 121 · Python · 推送 2026-12-12 · [GitHub](https://github.com/waw666waw666/awesome-ai-relay-and-cards) · [官网](https://github.com/waw666waw666/awesome-ai-relay-and-cards) · 个人维护 · 中文 README
 
 **面向用户与开发者的 AI 发卡比价与 API 中转站评测清单**
 

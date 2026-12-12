@@ -1,6 +1,6 @@
 # unicodeveloper/competitor-analysis
 
-⭐ 39 · TypeScript · 推送 2026-04-20 · [GitHub](https://github.com/unicodeveloper/competitor-analysis) · [官网](https://competitor-analysis.up.railway.app) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-04-20 · [GitHub](https://github.com/unicodeveloper/competitor-analysis) · [官网](https://competitor-analysis.up.railway.app) · 个人维护
 
 **输入竞品网址自动生成深度调研报告的 Web 应用**
 

@@ -1,6 +1,6 @@
 # Meko1/llm-interview-guide
 
-⭐ 45 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
 
 **面向面试者与入门开发者的大模型知识地图与学习路径**
 

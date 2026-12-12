@@ -1,6 +1,6 @@
 # Arekejoker/qwen21-nsfw-pose-skill
 
-⭐ 5,447 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) · [官网](https://ai-pose-gallery.anhao.app/) · 个人维护 · 中文 README
+⭐ 5,531 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) · [官网](https://ai-pose-gallery.anhao.app/) · 个人维护 · 中文 README
 
 **Qwen-Image 2.1 NSFW/姿势出图配方：agent 技能+姿势库**
 

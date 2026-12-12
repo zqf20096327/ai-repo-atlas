@@ -1,6 +1,6 @@
 # himanshu5trpth/seed-of-doubt
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/himanshu5trpth/seed-of-doubt) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/himanshu5trpth/seed-of-doubt) · 个人维护
 
 **为 ML/科学实验提供种子协议审计与多 seed 复现检验的 CLI 技能**
 

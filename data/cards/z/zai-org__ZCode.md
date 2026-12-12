@@ -1,6 +1,6 @@
 # zai-org/ZCode
 
-⭐ 9,159 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/zai-org/ZCode) · [官网](https://zcode.z.ai/) · 组织维护 · 中文 README
+⭐ 9,170 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/zai-org/ZCode) · [官网](https://zcode.z.ai/) · 组织维护 · 中文 README
 
 **Z.ai 的 AI 编程工作台：桌面、Web 与终端 Agent**
 

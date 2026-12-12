@@ -1,6 +1,6 @@
 # TIBHannover/GeoEstimation
 
-⭐ 160 · 推送 2026-01-19 · [GitHub](https://github.com/TIBHannover/GeoEstimation) · [官网](https://labs.tib.eu/geoestimation) · 组织维护
+⭐ 159 · 推送 2026-01-19 · [GitHub](https://github.com/TIBHannover/GeoEstimation) · [官网](https://labs.tib.eu/geoestimation) · 组织维护
 
 **照片地理位置估计论文的官方仓库（代码与模型已撤除）**
 

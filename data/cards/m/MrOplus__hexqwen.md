@@ -1,6 +1,6 @@
 # MrOplus/hexqwen
 
-⭐ 6 · C · 推送 2026-12-10 · [GitHub](https://github.com/MrOplus/hexqwen) · 个人维护
+⭐ 9 · C · 推送 2026-12-10 · [GitHub](https://github.com/MrOplus/hexqwen) · 个人维护
 
 **在骁龙手机上运行 Qwen 35B MoE 的端侧推理引擎**
 

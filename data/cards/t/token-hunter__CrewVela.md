@@ -1,6 +1,6 @@
 # token-hunter/CrewVela
 
-⭐ 28 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
 
 **让多个编程 Agent 在同一桌面工作台沟通协作的 Tauri 应用**
 

@@ -1,6 +1,6 @@
 # openapi/gknowledge
 
-⭐ 32 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
 
 **GNOME 原生知识工作站：把文档变成 LLM 维护的知识库**
 

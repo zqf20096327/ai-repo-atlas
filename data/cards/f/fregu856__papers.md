@@ -1,6 +1,6 @@
 # fregu856/papers
 
-⭐ 415 · 推送 2026-12-06 · [GitHub](https://github.com/fregu856/papers) · [官网](http://www.fregu856.com/) · 个人维护
+⭐ 415 · 推送 2026-12-11 · [GitHub](https://github.com/fregu856/papers) · [官网](http://www.fregu856.com/) · 个人维护
 
 **研究者个人论文阅读笔记库：600+ 篇 ML/DL 论文的分类与批注**
 

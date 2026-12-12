@@ -1,6 +1,6 @@
 # pnnbao97/VieNeu-TTS
 
-⭐ 3,795 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/pnnbao97/VieNeu-TTS) · [官网](https://www.vieneu.io) · 个人维护
+⭐ 3,802 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/pnnbao97/VieNeu-TTS) · [官网](https://www.vieneu.io) · 个人维护
 
 **面向越南语场景的端侧 TTS：即时声音克隆与实时合成**
 

@@ -2,9 +2,9 @@
 
 ⭐ 784 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/markovka17/dla) · 组织维护
 
-**HSE 语音方向深度学习课程的教学材料仓库**
+**HSE 音频深度学习课程的讲义与实验材料库**
 
-HSE 计算机系秋季课程《Deep Learning for Audio》的讲义与研讨课材料仓库，按周组织于 week* 目录。内容覆盖数字信号处理（傅里叶变换、梅尔频谱、MFCC）、语音识别三讲（CTC、DeepSpeech2、Conformer、Whisper、wav2vec 2.0、HuBERT 等）、源分离与去噪（Demucs、DCCRN 等），并提供 YouTube 录课（俄语为主，部分周有英语版）、项目模板与 2020-2025 历年版本链接。课程进行至 week06，后续周与作业标注 TBA。
+HSE 计算机学院开设的音频深度学习课程（2026 秋季版）的教学仓库，按周组织讲义与研讨材料，覆盖数字信号处理、语音识别（CTC/DeepSpeech2/Whisper/wav2vec 2.0 等）、源分离（Demucs/ConvTasNet）、TTS（FastSpeech/HiFi-GAN/VITS）、声纹与伪造检测、音乐分析与生成等主题。材料位于 ./week* 目录，课程录像发布于 YouTube（俄语为主，部分周提供英语）。作业与项目部分标注 TBA，提供项目模板链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HSE 计算机系秋季课程《Deep Learning for Audio》的讲义与研讨课�
 
 ## 能力要点
 
-- 按周组织的讲义与研讨课材料（week* 目录）
-- 覆盖 DSP、ASR（CTC/Whisper/wav2vec 2.0/HuBERT）、源分离等主题
-- 提供项目模板与 YouTube 录课（俄语为主，部分英语）
-- 保留 2020-2025 历年课程版本链接
+- 13 周课程大纲，覆盖 DSP、ASR、源分离、TTS、声纹、音乐生成
+- 每周含 Lecture 与 Seminar 材料及自学指引
+- 课程录像发布于 YouTube，部分周提供英语版本
+- 提供课程项目模板
 
 ## 适用场景
 
-- 系统学习音频深度学习与语音识别基础知识
-- 配合课程周目录查找讲义与研讨材料
-- 参考其项目模板搭建语音相关作业工程
+- 系统学习音频深度学习的各分支主题
+- 查找 ASR/TTS/源分离等模型的讲解与实验材料
+- 按项目模板开展音频方向的课程作业
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ HSE 计算机系秋季课程《Deep Learning for Audio》的讲义与研讨课�
 ## 证据(README 行号)
 
 > L3: # Deep Learning for Audio (DLA)
+> L5: - Lecture and seminar materials for each week are in `./week*` folders, see `README.md` for materials and instructio
 > L7: - The current version of the course is conducted in **autumn 2026** at the CS Faculty of HSE.
-> L11: # Syllabus
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `1b60c6660ff4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2f426dc61254` · [字段定义](../../DATASET.md)*

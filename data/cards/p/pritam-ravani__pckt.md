@@ -1,6 +1,6 @@
 # pritam-ravani/pckt
 
-⭐ 12 · Dart · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/pritam-ravani/pckt) · [官网](https://github.com/pritam-ravani/pckt/releases/latest) · 个人维护
+⭐ 13 · Dart · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/pritam-ravani/pckt) · [官网](https://github.com/pritam-ravani/pckt/releases/latest) · 个人维护
 
 **面向个人用户的安卓本地记账应用：从银行短信/邮件自动生成账目**
 

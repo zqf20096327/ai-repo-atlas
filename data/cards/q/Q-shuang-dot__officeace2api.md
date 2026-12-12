@@ -1,6 +1,6 @@
 # Q-shuang-dot/officeace2api
 
-⭐ 43 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Q-shuang-dot/officeace2api) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Q-shuang-dot/officeace2api) · 个人维护 · 中文 README
 
 **把华为云 OfficeAce 模型网关反代成 OpenAI 兼容 API 的服务**
 

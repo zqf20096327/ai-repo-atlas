@@ -1,6 +1,6 @@
 # bigmacman1129/crypto-ai-trading-bot
 
-⭐ 204 · JavaScript · 推送 2026-08-25 · [GitHub](https://github.com/bigmacman1129/crypto-ai-trading-bot) · 个人维护
+⭐ 204 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/bigmacman1129/crypto-ai-trading-bot) · 个人维护
 
 **自托管加密做市与流动性信号交易机器人（Node.js）**
 

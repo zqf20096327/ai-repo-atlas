@@ -1,6 +1,6 @@
 # Tzohar/PassLLM
 
-⭐ 137 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护 · 中文 README
+⭐ 149 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护 · 中文 README
 
 **基于 PII 与 LoRA 微调的定向密码猜测工具**
 

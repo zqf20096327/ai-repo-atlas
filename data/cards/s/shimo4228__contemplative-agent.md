@@ -1,6 +1,6 @@
 # shimo4228/contemplative-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shimo4228/contemplative-agent) · [官网](https://doi.org/10.5281/zenodo.19212118) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shimo4228/contemplative-agent) · [官网](https://doi.org/10.5281/zenodo.19212118) · 个人维护 · 中文 README
 
 **研究者驱动的自主 agent 实验：本地 LLM 自主发帖并提议修改自身约束**
 

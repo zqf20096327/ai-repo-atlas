@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-langchain4j
 
-⭐ 325 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html)
+⭐ 325 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html)
 
 **面向 Quarkus 开发者的 LangChain4j 集成扩展，接入 LLM**
 

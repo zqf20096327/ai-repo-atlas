@@ -1,6 +1,6 @@
 # awss1i/assay
 
-⭐ 109 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/awss1i/assay) · [官网](https://pypi.org/project/assay-ui/) · 个人维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/awss1i/assay) · [官网](https://pypi.org/project/assay-ui/) · 个人维护 · 中文 README
 
 **无 LLM 的网页 QA CLI：自动发现控件并检查页面缺陷**
 

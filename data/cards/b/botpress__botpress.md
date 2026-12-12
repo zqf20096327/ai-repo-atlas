@@ -1,6 +1,6 @@
 # botpress/botpress
 
-⭐ 15,023 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
+⭐ 15,022 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
 
 **面向开发者的开源聊天机器人/Agent 构建与部署平台**
 

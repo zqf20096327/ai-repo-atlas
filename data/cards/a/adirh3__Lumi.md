@@ -1,6 +1,6 @@
 # adirh3/Lumi
 
-⭐ 37 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
+⭐ 37 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
 **开源桌面 AI 代理：接 Copilot/ChatGPT/API/本地模型执行任务**
 

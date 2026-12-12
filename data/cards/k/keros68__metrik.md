@@ -1,6 +1,6 @@
 # keros68/metrik
 
-⭐ 113 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/keros68/metrik) · 个人维护 · 中文 README
+⭐ 114 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/keros68/metrik) · 个人维护 · 中文 README
 
 **在桌面组件集中查看多个 AI 编程 Agent 的额度与 Token 用量**
 

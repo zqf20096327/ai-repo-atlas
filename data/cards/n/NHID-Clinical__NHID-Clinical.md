@@ -1,6 +1,6 @@
 # NHID-Clinical/NHID-Clinical
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NHID-Clinical/NHID-Clinical) · [官网](https://nhid-clinical.org/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NHID-Clinical/NHID-Clinical) · [官网](https://nhid-clinical.org/) · 组织维护
 
 **医疗语音 AI 代理合规评测框架：检查来电代理是否先亮明 AI 身份**
 

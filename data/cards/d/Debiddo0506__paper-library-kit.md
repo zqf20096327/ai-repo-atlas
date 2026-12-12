@@ -1,6 +1,6 @@
 # Debiddo0506/paper-library-kit
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Debiddo0506/paper-library-kit) · [官网](https://debiddo0506.github.io/paper-library-kit/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Debiddo0506/paper-library-kit) · [官网](https://debiddo0506.github.io/paper-library-kit/) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供的文献知识图谱与防幻觉论文库工具包**
 

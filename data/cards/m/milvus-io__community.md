@@ -1,6 +1,6 @@
 # milvus-io/community
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/milvus-io/community) · [官网](https://milvus-io.github.io/community/) · 组织维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/milvus-io/community) · [官网](https://milvus-io.github.io/community/) · 组织维护
 
 **Milvus 向量数据库的社区贡献与治理文档仓库**
 

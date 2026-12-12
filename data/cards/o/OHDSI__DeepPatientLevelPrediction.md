@@ -1,6 +1,6 @@
 # OHDSI/DeepPatientLevelPrediction
 
-⭐ 17 · R · 推送 2026-12-06 · [GitHub](https://github.com/OHDSI/DeepPatientLevelPrediction) · [官网](https://ohdsi.github.io/DeepPatientLevelPrediction) · 组织维护
+⭐ 17 · R · 推送 2026-12-11 · [GitHub](https://github.com/OHDSI/DeepPatientLevelPrediction) · [官网](https://ohdsi.github.io/DeepPatientLevelPrediction) · 组织维护
 
 **医疗观察数据上构建深度学习患者级预测模型的 R 包**
 

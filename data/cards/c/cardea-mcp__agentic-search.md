@@ -1,6 +1,6 @@
 # cardea-mcp/agentic-search
 
-⭐ 11 · Rust · 推送 2025-12-16 · [GitHub](https://github.com/cardea-mcp/agentic-search) · [官网](https://cardea.cc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MCP 服务器：为 agent 提供向量与全文搜索能力**
 

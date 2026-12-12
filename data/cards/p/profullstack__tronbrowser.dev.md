@@ -1,6 +1,6 @@
 # profullstack/tronbrowser.dev
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/profullstack/tronbrowser.dev) · [官网](https://tronbrowser.dev) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/profullstack/tronbrowser.dev) · [官网](https://tronbrowser.dev) · 组织维护
 
 **去谷歌化、隐私优先的 AI 浏览器（Ungoogled Chromium 分叉）**
 

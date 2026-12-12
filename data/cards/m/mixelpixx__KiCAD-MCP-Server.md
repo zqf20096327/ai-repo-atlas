@@ -1,6 +1,6 @@
 # mixelpixx/KiCAD-MCP-Server
 
-⭐ 3,881 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mixelpixx/KiCAD-MCP-Server) · [官网](https://kicad.orchis.ai) · 个人维护
+⭐ 3,894 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mixelpixx/KiCAD-MCP-Server) · [官网](https://kicad.orchis.ai) · 个人维护
 
 **让 Claude 等 AI 助手操作 KiCAD 完成 PCB 设计的 MCP 服务器**
 

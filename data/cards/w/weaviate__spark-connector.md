@@ -1,6 +1,6 @@
 # weaviate/spark-connector
 
-⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
+⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
 
 **Apache Spark 向 Weaviate 向量库写入数据的连接器**
 

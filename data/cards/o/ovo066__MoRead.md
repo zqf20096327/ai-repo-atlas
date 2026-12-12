@@ -1,6 +1,6 @@
 # ovo066/MoRead
 
-⭐ 151 · Kotlin · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/ovo066/MoRead) · 个人维护 · 中文 README
+⭐ 153 · Kotlin · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/ovo066/MoRead) · 个人维护 · 中文 README
 
 **本地小说阅读 Android 应用，可选接入自有 API key 的 AI 伴读**
 

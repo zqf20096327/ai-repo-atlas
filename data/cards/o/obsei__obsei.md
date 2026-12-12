@@ -1,6 +1,6 @@
 # obsei/obsei
 
-⭐ 1,460 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/obsei/obsei) · [官网](https://obsei.com/) · 组织维护
+⭐ 1,459 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/obsei/obsei) · [官网](https://obsei.com/) · 组织维护
 
 **自托管的隐私优先客户之声分析，先脱敏再交 LLM**
 

@@ -1,6 +1,6 @@
 # initMAX/zabbix-ai-skills
 
-⭐ 33 · AGPL-3.0 · 推送 2026-03-31 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
 
 **Zabbix 运维 AI 技能集：通过 MCP 自动执行监控管理任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

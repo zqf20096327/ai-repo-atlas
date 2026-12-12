@@ -1,6 +1,6 @@
 # gmberton/CosPlace
 
-⭐ 406 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/CosPlace) · 个人维护
+⭐ 405 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/CosPlace) · 个人维护
 
 **CVPR 2022 视觉地理定位方法 CosPlace 官方 PyTorch 实现**
 

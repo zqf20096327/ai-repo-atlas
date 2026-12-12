@@ -1,6 +1,6 @@
 # mozilla/ai-dev
 
-⭐ 584 · Python · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mozilla/ai-dev) · 组织维护
+⭐ 584 · Python · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mozilla/ai-dev) · 组织维护
 
 **Mozilla 软件工程 AI/ML 工具合集 monorepo**
 

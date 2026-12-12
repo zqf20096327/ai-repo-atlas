@@ -1,6 +1,6 @@
 # latere-ai/ai-as-an-infrastructure
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/latere-ai/ai-as-an-infrastructure) · [官网](https://aaai.latere.ai) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/latere-ai/ai-as-an-infrastructure) · [官网](https://aaai.latere.ai) · 个人维护 · 中文 README
 
 **面向系统工程师的 AI 基础设施交互式开放书**
 

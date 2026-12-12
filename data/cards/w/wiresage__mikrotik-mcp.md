@@ -1,6 +1,6 @@
 # wiresage/mikrotik-mcp
 
-⭐ 374 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wiresage/mikrotik-mcp) · [官网](https://mikrotik-mcp.com) · 组织维护
+⭐ 375 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wiresage/mikrotik-mcp) · [官网](https://mikrotik-mcp.com) · 组织维护
 
 **让 AI 助手通过自然语言管理 MikroTik RouterOS 设备的 MCP 服务器**
 

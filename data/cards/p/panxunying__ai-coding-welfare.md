@@ -1,10 +1,10 @@
 # panxunying/ai-coding-welfare
 
-⭐ 1,523 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 1,525 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**面向 AI 编程用户的免费 API 中转/公益站收录导航**
+**免费 Claude Code/Codex API 中转与公益站合集导航**
 
-以站点表格形式收录 17 个提供 Claude Code / Codex 免费额度的 API 中转站与公益站，条目含注册额度、签到规则、兼容协议与邀请码信息；模型价格、在线状态由脚本抓取站点公开接口自动生成，每 6 小时更新。附 quickstart.sh / quickstart.ps1 一键配置 Claude Code 环境变量脚本、Chrome/Edge 自动签到扩展、国内直连镜像与 Atom 订阅。README 标注各站计价单位与美元无公开换算，部分站点数据未经实测。
+收录约 18 个提供免费额度的 AI 编程 API 中转站与公益站，表格列出各站注册额度、签到机制、兼容协议与模型；站点在线状态、模型价格由脚本每 6 小时抓取公开接口自动更新。提供 Cloudflare Pages 国内直连镜像、配套自动签到浏览器扩展，以及一键配置脚本（bash/PowerShell）写入 Claude Code 环境变量。各站详情页附注册要求、接入配置示例与风险提示（站内计价单位非美元、倍率浮动等）。支持 Issue 投稿收录新站。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 17 个站点，表格列出首日额度、兼容协议、邀请码与注册条件
-- 模型价格与在线状态由脚本抓取站点公开接口自动生成
-- 提供 macOS/Linux 与 Windows 的 Claude Code 环境变量一键配置脚本
-- 配套国内直连镜像、自动签到浏览器扩展与 Atom 订阅
+- 18 个站点的一览表：首日额度、签到、兼容协议、模型
+- 站点状态与价格由脚本抓取接口每 6 小时自动更新
+- 一键配置脚本生成 Claude Code 环境变量（macOS/Linux/Windows）
+- 国内免梯子直连镜像与配套多站自动签到扩展
 
 ## 适用场景
 
-- 找免费额度的 API 中转站来跑 Claude Code 或 Codex CLI
-- 对比各站点支持的模型与兼容协议
-- 用一键脚本快速写好 Claude Code 环境变量
+- 寻找提供免费额度的 Claude Code / Codex 接入站点
+- 按兼容协议和模型覆盖挑选合适的 API 中转站
+- 跟踪各站点可用性变动与价格更新
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7:  收录站点
+> L5:  免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集
 > L53: |站点|状态|首日可得|额度构成|之后每天|兼容协议|模型|注册|邀请码|备注|
-> L73: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-11 06:07 UTC`。
+> L89: git clone --depth 1 https://github.com/panxunying/ai-coding-welfare.git && cd ai-coding-welfare
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `540cc85560a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `222b69ee2b1a` · [字段定义](../../DATASET.md)*

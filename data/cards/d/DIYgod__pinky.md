@@ -1,6 +1,6 @@
 # DIYgod/pinky
 
-⭐ 3,356 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
+⭐ 3,380 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
 **让 MCP agent 在你确认下操作 iPhone/Android 手机**
 

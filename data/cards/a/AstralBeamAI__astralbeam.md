@@ -1,6 +1,6 @@
 # AstralBeamAI/astralbeam
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
 
 **为应用快速嵌入 AI 助手的开源 agent SDK**
 

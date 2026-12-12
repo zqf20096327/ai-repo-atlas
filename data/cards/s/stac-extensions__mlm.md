@@ -1,6 +1,6 @@
 # stac-extensions/mlm
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/stac-extensions/mlm) · [官网](https://stac-extensions.github.io/mlm/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/stac-extensions/mlm) · [官网](https://stac-extensions.github.io/mlm/) · 组织维护
 
 **为遥感 ML 模型提供 STAC 标准元数据扩展规范**
 

@@ -1,6 +1,6 @@
 # geo-team-red/geo-optimizer
 
-⭐ 103 · Go · MIT · 推送 2026-03-27 · [GitHub](https://github.com/geo-team-red/geo-optimizer) · 组织维护
+⭐ 102 · Go · MIT · 推送 2026-03-27 · [GitHub](https://github.com/geo-team-red/geo-optimizer) · 组织维护
 
 **Go 编写的可插拔 GEO（生成式引擎优化）内容优化框架**
 

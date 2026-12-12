@@ -1,6 +1,6 @@
 # clawboo/clawboo
 
-⭐ 175 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clawboo/clawboo) · [官网](https://www.claw.boo) · 组织维护
+⭐ 176 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clawboo/clawboo) · [官网](https://www.claw.boo) · 组织维护
 
 **自托管的多 AI agent 团队编排工作室：一次提问自动分派协作**
 

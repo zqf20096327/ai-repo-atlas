@@ -1,6 +1,6 @@
 # 1113800942/ComfyUI-H3MD-Character-Sheet-Designer
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
 **ComfyUI 角色设定图画板：从一张参考图生成多视角角色表**
 

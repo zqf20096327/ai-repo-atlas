@@ -1,6 +1,6 @@
 # strands-agents/box
 
-⭐ 833 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/strands-agents/box) · [官网](https://strandsagents.com/box) · 组织维护
+⭐ 841 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/strands-agents/box) · [官网](https://strandsagents.com/box) · 组织维护
 
 **在受控沙箱中运行 coding agent 的工具**
 

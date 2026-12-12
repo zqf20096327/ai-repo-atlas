@@ -1,10 +1,10 @@
 # Kc1t/alethe-agents
 
-⭐ 1,271 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护
+⭐ 1,274 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护
 
-**本地优先桌面工作区：并行运行与编排多个编码 agent**
+**多编码 agent 的本地桌面工作区：并行运行、组织与会话恢复**
 
-基于 Tauri/Rust/React 的 Windows/Linux 桌面应用，让 Claude Code、Codex、Copilot 等 CLI agent 在真实 PTY 中并排运行，各自保留会话与历史；统一管理 agent 共享的 MCP 服务器、技能与对话（支持 Claude Code 会话移交 Codex）。带插件系统（含插件目录与 SHA-256 校验）、git 面板、PR 审查，以及可选的编排板/编排技能：由 lead agent 按剧本把任务派给多个 worker。macOS 版本在独立仓库。
+基于 Tauri/Rust/React/xterm.js 的 Windows 与 Linux 桌面应用（macOS 为独立仓库），把 Claude Code、Codex、Copilot 等多个编码 agent CLI 与 shell 放在同一工作区并行运行。每个 agent 运行在真实 PTY 中，具备独立会话与历史、持久化布局、崩溃后恢复会话、MCP 服务器统一管理与跨 agent 会话交接等机制；插件目录以 SHA-256 校验安装、默认关闭并经信任对话框启用。Orchestration 技能支持 lead agent 分派工作给多个 worker。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个 agent 运行在真实 PTY，会话可崩溃/重启后恢复
-- 统一管理各 agent 的 MCP 服务器与技能，支持会话在 agent 间移交
-- 插件系统：插件目录、SHA-256 校验、信任对话框与权限声明
-- 编排技能 alethe：lead agent 按剧本分派 Claude Code/Codex 等 worker
+- 多个 agent CLI 与 shell 在真实 PTY 中并行运行，支持会话恢复
+- MCP 服务器跨 agent 统一管理、验证与复制，写入原子提交
+- Claude Code 对话可经本地脱敏 context packet 交接给 Codex
+- Orchestration 编排：playbook 画布、worker 卡片报告状态/成本/token
 
 ## 适用场景
 
-- 在多个仓库同时并行运行多个编码 agent
-- 跨 agent 统一查看和管理 MCP 服务器配置
-- 用 lead agent 将重构任务分派给多个廉价 worker 并汇总结果
+- 同时管理跨多个仓库的多个编码 agent 会话
+- 统一管理机器上各 agent 共享的 MCP 服务器与技能
+- 用 lead agent 编排多个 worker 并行完成重构任务
+- 通过 LAN 网页视图在手机上跟进并回应 agent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7:  The multi-agent coding workspace.
 > L51: **Alethe is a desktop workspace built for that.** Every agent runs in a real PTY inside a persistent
-> L56: Windows-first desktop app for Windows and Linux, local-first, built with Tauri, Rust, React, and `xterm.js`.
+> L103: Agents can optionally be routed through 9router, a local proxy
+> L189: - **Orchestration board**: a lead agent delegates units of work to Claude and Codex workers that
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `36f2c312e940` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `7e5d2076e390` · [字段定义](../../DATASET.md)*

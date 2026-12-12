@@ -1,6 +1,6 @@
 # CaviraOSS/LongMemory
 
-⭐ 4,625 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
+⭐ 4,626 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
 **为 LLM 应用与 Agent 提供本地持久化记忆的引擎**
 

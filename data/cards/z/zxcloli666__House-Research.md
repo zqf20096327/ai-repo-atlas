@@ -1,6 +1,6 @@
 # zxcloli666/House-Research
 
-⭐ 26 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/zxcloli666/House-Research) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/zxcloli666/House-Research) · 个人维护 · 中文 README
 
 **自动化房产挂牌监控：抓取 Avito/ЦИАН 并由 AI 分析推送 Telegram**
 

@@ -1,6 +1,6 @@
 # oumi-ai/weights-lab
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/oumi-ai/weights-lab) · [官网](https://oumi.ai) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/oumi-ai/weights-lab) · [官网](https://oumi.ai) · 组织维护
 
 **让编码 Agent 以可逆方式编辑开源 LLM 权重的实验技能**
 

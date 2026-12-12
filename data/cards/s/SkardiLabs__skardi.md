@@ -1,6 +1,6 @@
 # SkardiLabs/skardi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
 
 **给 AI agent 提供自改进数据上下文的 Rust 框架**
 
@@ -11,7 +11,7 @@ Skardi 是一个面向 agent 的自改进上下文框架：agent 通过统一 SQ
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # contextforge-org/cpex
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/contextforge-org/cpex) · [官网](https://contextforge-org.github.io/cpex) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 开发者的策略执行运行时（Rust/Python/Go）**
 
@@ -11,7 +11,7 @@ CPEX 是面向 AI agent 的策略执行运行时，充当 agent 与其调用的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

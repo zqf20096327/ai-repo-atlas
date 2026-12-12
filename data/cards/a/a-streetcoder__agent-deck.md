@@ -1,6 +1,6 @@
 # a-streetcoder/agent-deck
 
-⭐ 126 · Swift · MIT · 推送 2026-08-01 · [GitHub](https://github.com/a-streetcoder/agent-deck) · [官网](https://agentdeck.site) · 个人维护
+⭐ 127 · Swift · MIT · 推送 2026-08-01 · [GitHub](https://github.com/a-streetcoder/agent-deck) · [官网](https://agentdeck.site) · 个人维护
 
 **运行 Pi 编码 agent 的原生 macOS 工作台应用**
 

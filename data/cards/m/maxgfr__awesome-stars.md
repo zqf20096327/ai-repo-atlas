@@ -1,6 +1,6 @@
 # maxgfr/awesome-stars
 
-⭐ 23 · 推送 2026-12-10 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
+⭐ 23 · 推送 2026-12-11 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
 
 **个人 GitHub Star 清单：按 AI 排序、可搜索、每日重建**
 

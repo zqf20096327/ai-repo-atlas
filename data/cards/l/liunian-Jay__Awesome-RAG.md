@@ -1,6 +1,6 @@
 # liunian-Jay/Awesome-RAG
 
-⭐ 522 · 推送 2026-12-08 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 组织维护 · 中文 README
+⭐ 522 · 推送 2026-12-11 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 组织维护 · 中文 README
 
 **面向研究者的 RAG 论文与资源追踪清单**
 

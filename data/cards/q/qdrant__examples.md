@@ -1,6 +1,6 @@
 # qdrant/examples
 
-⭐ 233 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qdrant/examples) · 组织维护
+⭐ 233 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/qdrant/examples) · 组织维护
 
 **Qdrant 向量检索引擎的教程与示例集**
 

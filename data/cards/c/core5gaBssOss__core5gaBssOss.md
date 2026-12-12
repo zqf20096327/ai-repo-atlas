@@ -1,6 +1,6 @@
 # core5gaBssOss/core5gaBssOss
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/core5gaBssOss/core5gaBssOss) · 个人维护
+⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/core5gaBssOss/core5gaBssOss) · 个人维护
 
 **给电信开发者的 3GPP R19 5G 核心网/计费/BSS 开源 C++ 参考实现**
 

@@ -1,6 +1,6 @@
 # DataScienceUIBK/RETECO
 
-⭐ 11 · Python · 推送 2026-12-06 · [GitHub](https://github.com/DataScienceUIBK/RETECO) · [官网](https://datascienceuibk.github.io/RETECO/) · 组织维护
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/DataScienceUIBK/RETECO) · [官网](https://datascienceuibk.github.io/RETECO/) · 组织维护
 
 **SemEval-2027 推理型检索评测任务的数据与基线套件**
 

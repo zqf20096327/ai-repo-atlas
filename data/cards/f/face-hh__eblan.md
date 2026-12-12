@@ -1,6 +1,6 @@
 # face-hh/eblan
 
-⭐ 159 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/face-hh/eblan) · [官网](https://eblan.basaltlabs.org) · 个人维护
+⭐ 160 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/face-hh/eblan) · [官网](https://eblan.basaltlabs.org) · 个人维护
 
 **基于 CS2 游戏聊天训练的毒性聊天机器人及基准**
 

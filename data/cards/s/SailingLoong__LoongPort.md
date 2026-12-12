@@ -1,6 +1,6 @@
 # SailingLoong/LoongPort
 
-⭐ 141 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SailingLoong/LoongPort) · [官网](https://loongport.dev) · 个人维护 · 中文 README
+⭐ 141 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SailingLoong/LoongPort) · [官网](https://loongport.dev) · 个人维护 · 中文 README
 
 **中转站专用的 AI CLI 配置客户端：填域名登录即用 Codex/Claude Code**
 

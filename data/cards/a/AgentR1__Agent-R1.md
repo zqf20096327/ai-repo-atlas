@@ -1,6 +1,6 @@
 # AgentR1/Agent-R1
 
-⭐ 1,730 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AgentR1/Agent-R1) · 组织维护 · 中文 README
+⭐ 1,729 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AgentR1/Agent-R1) · 组织维护 · 中文 README
 
 **训练多步 LLM Agent 的端到端强化学习框架**
 

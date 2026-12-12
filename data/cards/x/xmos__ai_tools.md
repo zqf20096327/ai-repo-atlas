@@ -1,6 +1,6 @@
 # xmos/ai_tools
 
-⭐ 30 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/xmos/ai_tools) · 组织维护
+⭐ 30 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/xmos/ai_tools) · 组织维护
 
 **面向 XMOS XCORE.AI 芯片的 TFLite 模型转换与主机解释器工具**
 

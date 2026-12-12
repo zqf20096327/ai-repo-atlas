@@ -1,6 +1,6 @@
 # kostja94/bricks
 
-⭐ 192 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kostja94/bricks) · [官网](https://alignify.co/products/bricks) · 个人维护
+⭐ 191 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kostja94/bricks) · [官网](https://alignify.co/products/bricks) · 个人维护
 
 **为编码 agent 提供组件契约层：生成贴合项目的设计系统组件**
 

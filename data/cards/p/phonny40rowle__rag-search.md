@@ -1,6 +1,6 @@
 # phonny40rowle/rag-search
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/phonny40rowle/rag-search) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/phonny40rowle/rag-search) · 个人维护
 
 **自托管的 RAG 搜索 API：联网检索、抽取、嵌入与答案生成**
 

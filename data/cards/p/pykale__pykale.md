@@ -1,6 +1,6 @@
 # pykale/pykale
 
-⭐ 493 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
+⭐ 493 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
 
 **面向跨学科研究的知识感知多源机器学习 PyTorch 库**
 

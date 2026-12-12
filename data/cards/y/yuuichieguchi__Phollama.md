@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 6 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **单二进制本地 LLM 运行时，提供 OpenAI/Ollama 兼容服务**
 

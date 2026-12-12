@@ -1,6 +1,6 @@
 # nplszfl/OmniTradeERP
 
-⭐ 148 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nplszfl/OmniTradeERP) · 个人维护 · 中文 README
+⭐ 149 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nplszfl/OmniTradeERP) · 个人维护 · 中文 README
 
 **跨境电商卖家的多平台开源ERP，含AI定价与客服**
 

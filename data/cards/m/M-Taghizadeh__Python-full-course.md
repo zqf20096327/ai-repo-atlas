@@ -1,6 +1,6 @@
 # M-Taghizadeh/Python-full-course
 
-⭐ 42 · Python · 推送 2025-12-16 · [GitHub](https://github.com/M-Taghizadeh/Python-full-course) · [官网](https://daneshjooyar.com/python) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI 工程方向的 Python 全程视频教程仓库（72 集/约22小时）**
 

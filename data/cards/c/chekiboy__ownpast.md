@@ -1,6 +1,6 @@
 # chekiboy/ownpast
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chekiboy/ownpast) · [官网](https://ownpast.com) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/chekiboy/ownpast) · [官网](https://ownpast.com) · 个人维护
 
 **本地优先的 AI agent 记忆与身份运行时**
 

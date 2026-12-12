@@ -1,6 +1,6 @@
 # x-man-git/Async
 
-⭐ 474 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/x-man-git/Async) · 个人维护 · 中文 README
+⭐ 474 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/x-man-git/Async) · 个人维护 · 中文 README
 
 **面向开发者的开源桌面 AI agent 编码工作区**
 

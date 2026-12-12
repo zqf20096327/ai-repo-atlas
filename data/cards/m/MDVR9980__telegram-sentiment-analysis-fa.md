@@ -1,6 +1,6 @@
 # MDVR9980/telegram-sentiment-analysis-fa
 
-⭐ 23 · Jupyter Notebook · 推送 2025-12-16 · [GitHub](https://github.com/MDVR9980/telegram-sentiment-analysis-fa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Gemma 3 经 Ollama 对百万条波斯语 Telegram 帖子做五年情感分析**
 

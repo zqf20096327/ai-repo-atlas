@@ -1,6 +1,6 @@
 # AstrBotDevs/AstrBot
 
-⭐ 48,269 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AstrBotDevs/AstrBot) · [官网](https://astrbot.app) · 组织维护 · 中文 README
+⭐ 48,318 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AstrBotDevs/AstrBot) · [官网](https://astrbot.app) · 组织维护 · 中文 README
 
 **接入主流 IM 与多 LLM 的开源 Agent 聊天机器人平台**
 

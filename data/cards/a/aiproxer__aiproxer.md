@@ -1,6 +1,6 @@
 # aiproxer/aiproxer
 
-⭐ 24 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 个人维护
 
 **本地 LLM 代理：把各类 AI 客户端接入多种推理后端并统一路由**
 

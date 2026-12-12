@@ -1,6 +1,6 @@
 # visual-layer/fastdup
 
-⭐ 1,923 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/visual-layer/fastdup) · [官网](https://docs.visual-layer.com/fastdup_docs_old/First%20Steps/getting-started) · 组织维护
+⭐ 1,924 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/visual-layer/fastdup) · [官网](https://docs.visual-layer.com/fastdup_docs_old/First%20Steps/getting-started) · 组织维护
 
 **图像/视频数据集质量分析工具：找重复、异常与错标**
 

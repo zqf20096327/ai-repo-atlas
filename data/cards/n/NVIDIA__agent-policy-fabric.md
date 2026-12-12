@@ -1,6 +1,6 @@
 # NVIDIA/agent-policy-fabric
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/NVIDIA/agent-policy-fabric) · [官网](https://docs.nvidia.com/agent-policy-fabric) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/NVIDIA/agent-policy-fabric) · [官网](https://docs.nvidia.com/agent-policy-fabric) · 组织维护
 
 **企业级 agent 策略层：一份签名策略在准入与每次请求时执行**
 

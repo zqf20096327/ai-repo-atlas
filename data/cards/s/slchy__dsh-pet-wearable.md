@@ -1,6 +1,6 @@
 # slchy/dsh-pet-wearable
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slchy/dsh-pet-wearable) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/slchy/dsh-pet-wearable) · 个人维护 · 中文 README
 
 **面向智能穿戴设备的云端全双工语音伴生 Agent**
 

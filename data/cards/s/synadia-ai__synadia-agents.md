@@ -1,6 +1,6 @@
 # synadia-ai/synadia-agents
 
-⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/synadia-ai/synadia-agents) · 组织维护
+⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/synadia-ai/synadia-agents) · 组织维护
 
 **将 AI agent 接入 NATS 的协议 SDK 与预构建通道插件集**
 

@@ -1,6 +1,6 @@
 # eyecan-ai/pipelime-python
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/eyecan-ai/pipelime-python) · [官网](https://pipelime-python.readthedocs.io/) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/eyecan-ai/pipelime-python) · [官网](https://pipelime-python.readthedocs.io/) · 组织维护
 
 **数据处理与数据流构建的 Python 框架，面向数据科学**
 

@@ -1,6 +1,6 @@
 # robotgamedevelopers/inky
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
 
 **在 Apple 芯片上本地运行 Inkling 2 Mini 的推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

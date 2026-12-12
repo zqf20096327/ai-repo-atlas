@@ -1,10 +1,10 @@
 # tradytics/eiten
 
-⭐ 3,342 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://www.tradytics.com/) · 组织维护
+⭐ 3,342 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://tradytics.com/docs/options-positioning?utm_source=github&utm_medium=about&utm_campaign=eiten) · 组织维护
 
-**为投资者生成统计与算法投资组合的开源工具包**
+**面向交易者的开源统计与算法投资组合构建工具包**
 
-Tradytics 开源的投资组合构建工具包，实现特征组合、最小方差、最大夏普比率与遗传算法四类策略。用户在 stocks.txt 中填入自选股票（建议 5-50 只），运行 portfolio_manager.py 后工具会基于 yahoo finance 历史数据生成多种组合权重，并用留出的样本外数据做回测与前向测试，还可与指定市场指数（如 SPY/QQQ）对比表现；协方差矩阵可用随机矩阵理论做噪声过滤。依赖 Scikit-learn/Numpy/Pandas/Yfinance 等包，以 Python 脚本形式运行。
+Tradytics 开源的 Python 工具包，实现四类组合策略：特征组合（Eigen Portfolios）、最小方差组合、最大夏普比率组合与遗传算法组合。用户编辑 stocks.txt 提供自选股票池后，运行 portfolio_manager.py 即可生成各策略的组合权重，并通过回测与样本外前向测试对比各组合与市场指数（如 QQQ/SPY）的表现；内置随机矩阵理论噪声过滤、蒙特卡洛价格模拟器与 Yahoo Finance 数据加载。要求 Python 3.11 虚拟环境。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ Tradytics 开源的投资组合构建工具包，实现特征组合、最小方�
 ## 能力要点
 
 - 四种组合策略：特征组合、最小方差、最大夏普比率、遗传算法
-- 内置回测与前向测试框架，可与市场指数对比
-- 随机矩阵理论噪声过滤协方差矩阵（可选开关）
-- 蒙特卡洛模拟器模拟组合未来价格
+- 随机矩阵理论过滤协方差矩阵噪声
+- 回测与样本外前向测试框架，并与市场指数对比
+- 基于历史收益的蒙特卡洛价格模拟
 
 ## 适用场景
 
-- 用自己挑选的一篮子股票构建多种算法投资组合
-- 对候选组合做样本外回测与指数对比
-- 用蒙特卡洛模拟组合未来价格走势
+- 用自选股票池构建并对比多种量化组合策略
+- 对组合做样本外前向测试评估稳健性
+- 用蒙特卡洛模拟组合未来价格路径
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Tradytics 开源的投资组合构建工具包，实现特征组合、最小方�
 ## 证据(README 行号)
 
 > L2: Eiten is an open source toolkit by Tradytics that implements various statistical and algorithmic investing strategie
-> L80: 4. **Genetic Algorithm (GA) based Portfolio**
+> L41: python portfolio_manager.py --is_test 1 --future_bars 90 --data_granularity_minutes 3600 --history_to_use all --app
+> L49: - **apply_noise_filtering**: This uses random matrix theory to filter out the covariance matrix from randomness thu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `1ef70f42dd74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `47979e92de14` · [字段定义](../../DATASET.md)*

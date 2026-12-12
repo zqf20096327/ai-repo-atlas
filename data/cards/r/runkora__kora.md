@@ -1,6 +1,6 @@
 # runkora/kora
 
-⭐ 166 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/runkora/kora) · [官网](https://runkora.io) · 组织维护
+⭐ 166 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/runkora/kora) · [官网](https://runkora.io) · 组织维护
 
 **在自有 Kubernetes 集群上运行和治理 agent 工厂的控制面**
 

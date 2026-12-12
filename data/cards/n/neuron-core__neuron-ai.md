@@ -1,6 +1,6 @@
 # neuron-core/neuron-ai
 
-⭐ 2,198 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/neuron-core/neuron-ai) · [官网](https://neuron-ai.dev) · 组织维护
+⭐ 2,202 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/neuron-core/neuron-ai) · [官网](https://neuron-ai.dev) · 组织维护
 
 **PHP 生态构建生产级 AI Agent 的框架**
 

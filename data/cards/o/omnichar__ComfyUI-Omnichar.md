@@ -1,6 +1,6 @@
 # omnichar/ComfyUI-Omnichar
 
-⭐ 145 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://www.omnichar.org) · 组织维护
+⭐ 146 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://www.omnichar.org) · 组织维护
 
 **ComfyUI 节点：跨模型保持角色一致的 .char 角色文件**
 

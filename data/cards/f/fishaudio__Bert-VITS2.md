@@ -1,6 +1,6 @@
 # fishaudio/Bert-VITS2
 
-⭐ 8,800 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fishaudio/Bert-VITS2) · 组织维护 · 中文 README
+⭐ 8,798 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/fishaudio/Bert-VITS2) · 组织维护 · 中文 README
 
 **融合多语言 BERT 的 VITS2 语音合成模型项目**
 

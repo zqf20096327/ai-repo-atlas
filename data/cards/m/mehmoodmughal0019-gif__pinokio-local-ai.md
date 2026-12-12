@@ -1,6 +1,6 @@
 # mehmoodmughal0019-gif/pinokio-local-ai
 
-⭐ 80 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) · 个人维护
 
 **Windows 11 用户的本地 AI 桌面客户端：一键安装运行开源 AI 工具**
 

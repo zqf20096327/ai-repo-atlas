@@ -1,6 +1,6 @@
 # tikoci/rosetta
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tikoci/rosetta) · [官网](https://tikoci.github.io/p/rosetta) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tikoci/rosetta) · [官网](https://tikoci.github.io/p/rosetta) · 个人维护
 
 **MCP 服务器：让 AI 助手可检索 MikroTik RouterOS 文档与命令库**
 

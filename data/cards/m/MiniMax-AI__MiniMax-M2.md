@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M2
 
-⭐ 2,605 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2) · [官网](https://www.minimax.io/) · 组织维护
+⭐ 2,604 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2) · [官网](https://www.minimax.io/) · 组织维护
 
 **开源 MoE 大模型权重，面向编码与 agent 工作流**
 

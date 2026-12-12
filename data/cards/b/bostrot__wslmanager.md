@@ -1,6 +1,6 @@
 # bostrot/wslmanager
 
-⭐ 4,100 · Dart · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护 · 中文 README
+⭐ 4,100 · Dart · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护 · 中文 README
 
 **WSL 发行版管理 GUI，附 AI 助手与 MCP 服务器**
 

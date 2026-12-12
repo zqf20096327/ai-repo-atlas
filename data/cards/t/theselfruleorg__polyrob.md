@@ -1,6 +1,6 @@
 # theselfruleorg/polyrob
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/theselfruleorg/polyrob) · [官网](https://polyrob.dev) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/theselfruleorg/polyrob) · [官网](https://polyrob.dev) · 组织维护
 
 **自托管自主 AI agent：在其机器上持续追求目标并学习**
 

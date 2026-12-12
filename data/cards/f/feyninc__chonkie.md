@@ -1,6 +1,6 @@
 # feyninc/chonkie
 
-⭐ 4,862 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/feyninc/chonkie) · [官网](https://docs.chonkie.ai) · 组织维护
+⭐ 4,863 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/feyninc/chonkie) · [官网](https://docs.chonkie.ai) · 组织维护
 
 **面向 RAG 流水线的轻量文本分块（chunking）库**
 

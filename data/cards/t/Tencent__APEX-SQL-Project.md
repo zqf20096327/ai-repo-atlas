@@ -1,6 +1,6 @@
 # Tencent/APEX-SQL-Project
 
-⭐ 24 · Python · 推送 2026-05-18 · [GitHub](https://github.com/Tencent/APEX-SQL-Project) · 组织维护 · 中文 README
+⭐ 25 · Python · 推送 2026-05-18 · [GitHub](https://github.com/Tencent/APEX-SQL-Project) · 组织维护 · 中文 README
 
 **Agentic Text-to-SQL 研究框架：假设-验证循环探索数据库生成 SQL**
 

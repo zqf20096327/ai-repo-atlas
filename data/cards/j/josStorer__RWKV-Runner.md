@@ -1,6 +1,6 @@
 # josStorer/RWKV-Runner
 
-⭐ 6,506 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/josStorer/RWKV-Runner) · [官网](https://www.rwkv.com) · 个人维护 · 中文 README
+⭐ 6,507 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/josStorer/RWKV-Runner) · [官网](https://www.rwkv.com) · 个人维护 · 中文 README
 
 **RWKV 模型管理与一键启动桌面工具，附带 OpenAI 兼容 API**
 

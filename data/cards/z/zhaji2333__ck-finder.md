@@ -1,6 +1,6 @@
 # zhaji2333/ck-finder
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/zhaji2333/ck-finder) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/zhaji2333/ck-finder) · 个人维护 · 中文 README
 
 **面向授权渗透测试与 SRC 挖洞的 LLM Agent 工具**
 

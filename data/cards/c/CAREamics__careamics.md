@@ -1,6 +1,6 @@
 # CAREamics/careamics
 
-⭐ 163 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/CAREamics/careamics) · [官网](https://careamics.github.io/) · 组织维护
+⭐ 164 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/CAREamics/careamics) · [官网](https://careamics.github.io/) · 组织维护
 
 **面向科研用户的图像去噪/复原 PyTorch 库**
 

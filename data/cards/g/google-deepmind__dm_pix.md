@@ -1,6 +1,6 @@
 # google-deepmind/dm_pix
 
-⭐ 453 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/google-deepmind/dm_pix) · [官网](https://dm-pix.readthedocs.io) · 组织维护
+⭐ 452 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/google-deepmind/dm_pix) · [官网](https://dm-pix.readthedocs.io) · 组织维护
 
 **面向 JAX 用户的图像处理函数库，可被 JIT 编译与并行化**
 

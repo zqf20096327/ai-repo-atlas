@@ -1,6 +1,6 @@
 # infiniflow/infinity
 
-⭐ 4,794 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/infiniflow/infinity) · [官网](https://infiniflow.org) · 组织维护
+⭐ 4,794 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/infiniflow/infinity) · [官网](https://infiniflow.org) · 组织维护
 
 **面向 LLM 应用的数据库：向量/全文混合检索**
 

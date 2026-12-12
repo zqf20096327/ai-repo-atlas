@@ -1,6 +1,6 @@
 # PriyanshuBh/DeepPr
 
-⭐ 111 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/PriyanshuBh/DeepPr) · [官网](https://deeppr.d1i2c97iv74gio.amplifyapp.com/) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/PriyanshuBh/DeepPr) · [官网](https://deeppr.d1i2c97iv74gio.amplifyapp.com/) · 个人维护
 
 **接入 GitHub 仓库的自动化 AI 代码审查应用，自动评审 Pull Request**
 

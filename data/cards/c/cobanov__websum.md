@@ -1,6 +1,6 @@
 # cobanov/websum
 
-⭐ 128 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cobanov/websum) · [官网](https://pypi.org/project/websum/) · 个人维护
+⭐ 129 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cobanov/websum) · [官网](https://pypi.org/project/websum/) · 个人维护
 
 **网页与 YouTube 视频摘要工具，可插拔 LLM 后端**
 

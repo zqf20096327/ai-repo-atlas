@@ -1,6 +1,6 @@
 # bzdvdn/speckeep
 
-⭐ 42 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
+⭐ 54 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
 **为 AI 编码 agent 提供 Proof Cards 任务化工作流的 CLI**
 

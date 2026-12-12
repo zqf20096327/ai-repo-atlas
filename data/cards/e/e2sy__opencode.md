@@ -1,6 +1,6 @@
 # e2sy/opencode
 
-⭐ 40 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/e2sy/opencode) · [官网](https://opencode.ai) · 个人维护
+⭐ 45 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/e2sy/opencode) · [官网](https://opencode.ai) · 个人维护
 
 **OpenCode 的人格层套件：一个脚本安装/一键还原固定语气 agent**
 

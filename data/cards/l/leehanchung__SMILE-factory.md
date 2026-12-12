@@ -1,6 +1,6 @@
 # leehanchung/SMILE-factory
 
-⭐ 106 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
 **合成数据与 RL 训练工厂：生成任务、跑 agent、评测并回喂训练**
 

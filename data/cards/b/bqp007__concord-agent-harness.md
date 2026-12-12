@@ -1,6 +1,6 @@
 # bqp007/concord-agent-harness
 
-⭐ 5 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bqp007/concord-agent-harness) · [官网](https://bqp007.github.io/concord-agent-harness/) · 个人维护
+⭐ 6 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bqp007/concord-agent-harness) · 个人维护
 
 **给 AI 编码代理加治理层的命令工作流：计划审批、测试先行、独立评审**
 

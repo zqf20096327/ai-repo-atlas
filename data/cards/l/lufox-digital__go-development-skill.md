@@ -1,6 +1,6 @@
 # lufox-digital/go-development-skill
 
-⭐ 15 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/go-development-skill) · 组织维护
+⭐ 15 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lufox-digital/go-development-skill) · 组织维护
 
 **给 AI 编码代理加载企业级 Go 开发模式知识的技能包**
 

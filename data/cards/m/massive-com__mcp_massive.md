@@ -1,6 +1,6 @@
 # massive-com/mcp_massive
 
-⭐ 405 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/massive-com/mcp_massive) · 组织维护
+⭐ 404 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/massive-com/mcp_massive) · 组织维护
 
 **面向 LLM 的 Massive.com 金融市场数据 MCP 服务器**
 

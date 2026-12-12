@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-go
 
-⭐ 1,268 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
+⭐ 1,270 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
 
 **Anthropic Claude API 的官方 Go SDK**
 

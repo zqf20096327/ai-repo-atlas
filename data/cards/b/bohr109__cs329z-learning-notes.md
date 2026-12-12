@@ -1,6 +1,6 @@
 # bohr109/cs329z-learning-notes
 
-⭐ 499 · JavaScript · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/bohr109/cs329z-learning-notes) · 个人维护
+⭐ 568 · JavaScript · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/bohr109/cs329z-learning-notes) · 个人维护
 
 **斯坦福 CS 329Z 非官方学习维基：AI agent 课程笔记与学习路径**
 

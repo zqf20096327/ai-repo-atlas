@@ -1,6 +1,6 @@
 # KaelLee335/agent-evaluation-platform
 
-⭐ 68 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KaelLee335/agent-evaluation-platform) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KaelLee335/agent-evaluation-platform) · 个人维护 · 中文 README
 
 **面向 tool-calling agent 的黑盒评测平台**
 

@@ -1,6 +1,6 @@
 # faltz009/Closure-SDK
 
-⭐ 28 · Rust · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/faltz009/Closure-SDK) · [官网](https://faltz009.github.io/Closure-SDK/) · 个人维护
+⭐ 27 · Rust · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/faltz009/Closure-SDK) · [官网](https://faltz009.github.io/Closure-SDK/) · 个人维护
 
 **用四元数旋转几何比对两条记录流，找出缺失/移动/变更**
 

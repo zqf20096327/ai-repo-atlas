@@ -1,6 +1,6 @@
 # healthlabstech/opencell
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/healthlabstech/opencell) · [官网](https://opencell.healthlabs.tech) · 组织维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/healthlabstech/opencell) · [官网](https://opencell.healthlabs.tech) · 组织维护
 
 **CellGemma 细胞模型的 3D 可视化界面：展示基因扰动预测结果**
 

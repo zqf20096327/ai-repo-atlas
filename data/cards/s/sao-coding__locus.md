@@ -1,6 +1,6 @@
 # sao-coding/locus
 
-⭐ 297 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
+⭐ 299 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
 
 **Windows 平台 GPU 渲染的数据库客户端**
 

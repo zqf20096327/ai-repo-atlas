@@ -1,10 +1,10 @@
 # ai-collection/ai-collection
 
-⭐ 9,313 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ai-collection/ai-collection) · [官网](https://www.thataicollection.com/) · 个人维护 · 中文 README
+⭐ 9,317 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai-collection/ai-collection) · [官网](https://www.thataicollection.com/) · 个人维护
 
-**生成式 AI 应用策展清单：按 70+ 类别收录产品目录**
+**生成式 AI 应用导航清单：按类别收录大量在线工具**
 
-自称 The Generative AI Landscape 的生成式 AI 应用聚合清单，维护于 thataicollection.com 网站。按 AI Agents、文本转图像、视频生成、写作助手、代码助手等 70+ 个类别组织条目，每个条目给出名称、简介、访问链接与定价页链接，另含 Top Picks 精选区与 Latest Additions 最新收录区。提供西班牙语、法语、俄语、印地语、简体中文等多语言翻译版本，并给出贡献指南。清单本身不运行任何应用，仅作为目录导航使用。
+一份生成式 AI 应用精选清单，按 AI Agent、图像、文本、音乐、视频、检测等约 80 个类别组织条目，每条提供名称、简介、访问链接与定价信息页，并设有 Top Picks 板块与多语言翻译版本。清单持续更新（含 Latest Additions 板块），并配有贡献指南；收录对象以在线 SaaS 工具为主，供使用者按用途查找相关应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 70+ 个应用场景类别组织的生成式 AI 产品目录
-- 每条目附简介、访问链接与 More Information and Pricing 页
-- 提供多语言翻译（含简体中文 README）
-- 含 Top Picks 精选与 Latest Additions 最新收录板块
+- 按约 80 个类别组织的生成式 AI 应用目录
+- 每个条目含简介、访问链接与定价信息
+- 提供 Top Picks 精选与 Latest Additions 更新板块
+- 支持多语言翻译（含简体中文）
 
 ## 适用场景
 
-- 按场景浏览有哪些生成式 AI 应用可选
-- 查找特定类别（如文本转视频、AI 检测）的产品入口
-- 为生成式 AI 产品提交收录
+- 按用途（图像/文本/视频/音乐生成等）查找生成式 AI 工具
+- 了解生成式 AI 应用生态的类别分布
+- 提交自己的 AI 应用申请收录
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5:  THE GENERATIVE AI LANDSCAPE
 > L58: ### A hand-picked list of awesome AI applications featured on AI Collection
 > L62: ## Index
-> L145: ## Latest Additions to AI Collection
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `87e9334dc65a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ad12086e071a` · [字段定义](../../DATASET.md)*

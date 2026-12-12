@@ -1,6 +1,6 @@
 # syalia-srl/beaver
 
-⭐ 38 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/syalia-srl/beaver) · [官网](https://syalia.com/beaver/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/syalia-srl/beaver) · [官网](https://syalia.com/beaver/) · 个人维护
 
 **本地嵌入式多模型数据库库：无需服务器管理关系/文档/向量/图数据**
 

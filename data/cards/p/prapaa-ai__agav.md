@@ -1,6 +1,6 @@
 # prapaa-ai/agav
 
-⭐ 208 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
+⭐ 208 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
 
 **终端内的 AI 编码助手：读代码、改文件、跑测试**
 

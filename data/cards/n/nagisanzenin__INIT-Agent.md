@@ -1,6 +1,6 @@
 # nagisanzenin/INIT-Agent
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nagisanzenin/INIT-Agent) · [官网](https://initlabs.si) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nagisanzenin/INIT-Agent) · [官网](https://initlabs.si) · 个人维护
 
 **可改写自身 harness 的自修改编码 agent（研究预览版）**
 

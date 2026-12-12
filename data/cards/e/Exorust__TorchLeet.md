@@ -1,6 +1,6 @@
 # Exorust/TorchLeet
 
-⭐ 2,688 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Exorust/TorchLeet) · [官网](https://torch-leet.vercel.app) · 个人维护
+⭐ 2,689 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Exorust/TorchLeet) · [官网](https://torch-leet.vercel.app) · 个人维护
 
 **面向 ML/AI 求职者的 68 道真实面试 PyTorch 题集**
 

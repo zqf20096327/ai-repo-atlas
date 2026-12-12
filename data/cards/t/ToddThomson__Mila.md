@@ -1,6 +1,6 @@
 # ToddThomson/Mila
 
-⭐ 10 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ToddThomson/Mila) · [官网](https://mila.toddt.me) · 个人维护
+⭐ 10 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ToddThomson/Mila) · [官网](https://mila.toddt.me) · 个人维护
 
 **面向研究者的 C++23 本地 LLM 推理与训练库**
 

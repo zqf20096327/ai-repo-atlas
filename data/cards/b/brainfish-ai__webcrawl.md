@@ -1,6 +1,6 @@
 # brainfish-ai/webcrawl
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brainfish-ai/webcrawl) · [官网](https://webcrawl.app) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/brainfish-ai/webcrawl) · [官网](https://webcrawl.app) · 组织维护
 
 **给 AI agent 提供本地网页搜索抓取的 CLI/MCP 工具**
 

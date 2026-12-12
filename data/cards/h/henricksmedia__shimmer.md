@@ -1,6 +1,6 @@
 # henricksmedia/shimmer
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
 
 **清理 AI 音乐生成伪影并完成发行母带处理的离线工具**
 

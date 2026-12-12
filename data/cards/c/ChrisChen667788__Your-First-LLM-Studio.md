@@ -1,6 +1,6 @@
 # ChrisChen667788/Your-First-LLM-Studio
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · 个人维护 · 中文 README
+⭐ 81 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · 个人维护 · 中文 README
 
 **Apple Silicon 本地优先 LLM 工作台：对比/微调/评测/遥测**
 

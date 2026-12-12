@@ -1,6 +1,6 @@
 # MarioSieg/magnetron
 
-⭐ 709 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/MarioSieg/magnetron) · 个人维护
+⭐ 708 · C · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/MarioSieg/magnetron) · 个人维护
 
 **给想掌控全栈的开发者：C 实现的零依赖 ML 运行时与 Python API**
 

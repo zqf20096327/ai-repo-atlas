@@ -1,6 +1,6 @@
 # agenticmail/agenticmail
 
-⭐ 268 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agenticmail/agenticmail) · [官网](https://www.npmjs.com/package/agenticmail) · 组织维护
+⭐ 269 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agenticmail/agenticmail) · [官网](https://www.npmjs.com/package/agenticmail) · 组织维护
 
 **给 AI agent 提供真实邮箱/短信/电话能力的通信基础设施**
 

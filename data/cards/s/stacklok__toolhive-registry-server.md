@@ -1,6 +1,6 @@
 # stacklok/toolhive-registry-server
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stacklok/toolhive-registry-server) · [官网](https://docs.stacklok.com/toolhive/guides-registry/) · 组织维护
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/stacklok/toolhive-registry-server) · [官网](https://docs.stacklok.com/toolhive/guides-registry/) · 组织维护
 
 **企业级 MCP 服务器/技能目录注册与访问治理服务**
 

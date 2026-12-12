@@ -1,6 +1,6 @@
 # zackchewa/awesome-china-mcp
 
-⭐ 196 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/zackchewa/awesome-china-mcp) · 个人维护 · 中文 README
+⭐ 199 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/zackchewa/awesome-china-mcp) · 个人维护 · 中文 README
 
 **面向中文应用的 MCP Server 策展索引：让 AI Agent 接入国内服务**
 

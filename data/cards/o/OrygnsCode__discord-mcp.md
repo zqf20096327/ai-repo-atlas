@@ -1,6 +1,6 @@
 # OrygnsCode/discord-mcp
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 管理 Discord 服务器的工具集**
 

@@ -1,6 +1,6 @@
 # wsaefulloh/klarity-releases
 
-⭐ 3 · 推送 2026-12-04 · [GitHub](https://github.com/wsaefulloh/klarity-releases) · 个人维护
+⭐ 3 · 推送 2026-12-11 · [GitHub](https://github.com/wsaefulloh/klarity-releases) · 个人维护
 
 **本地优先的预编码桌面工作台：需求规格、流程图与影响分析**
 

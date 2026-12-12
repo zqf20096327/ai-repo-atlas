@@ -1,6 +1,6 @@
 # aangelopoulos/ppi_py
 
-⭐ 312 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aangelopoulos/ppi_py) · 个人维护
+⭐ 313 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aangelopoulos/ppi_py) · 个人维护
 
 **预测赋能推断（PPI）Python 库：用机器学习预测做统计推断**
 

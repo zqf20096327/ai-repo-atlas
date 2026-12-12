@@ -1,6 +1,6 @@
 # Anil-matcha/seedance2.5-comfyui
 
-⭐ 18 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Anil-matcha/seedance2.5-comfyui) · 个人维护
+⭐ 18 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Anil-matcha/seedance2.5-comfyui) · 个人维护
 
 **在 ComfyUI 中调用 Seedance 2.5 视频生成 API 的自定义节点包**
 

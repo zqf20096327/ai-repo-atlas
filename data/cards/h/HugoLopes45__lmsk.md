@@ -1,6 +1,6 @@
 # HugoLopes45/lmsk
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HugoLopes45/lmsk) · [官网](https://hugolopes45.github.io/lmsk/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HugoLopes45/lmsk) · [官网](https://hugolopes45.github.io/lmsk/) · 个人维护
 
 **给 AI 编码代理发送内容前遮蔽密钥/密码/邮箱的本地代理**
 

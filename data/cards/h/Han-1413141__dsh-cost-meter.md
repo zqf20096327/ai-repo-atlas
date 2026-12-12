@@ -1,10 +1,10 @@
 # Han-1413141/dsh-cost-meter
 
-⭐ 811 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
+⭐ 815 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的成本与额度追踪插件，双语界面**
+**DeepSeek Harness 的用量计费插件：会话成本、token 与配额跟踪**
 
-以 DSH 插件形式安装的成本追踪组件：按会话、模型和调用记录费用与 token 用量，汇总账户余额、订阅额度与预算，区分 API 计费与 Plan 等价值，支持多供应商价格同步、峰谷时段提醒与中英文界面。可从侧边栏、输入区等位置展示数据，支持历史导入、保留与存储控制，并提供统计导出功能。
+作为 DeepSeek Harness 的插件运行，按会话、模型和调用记录成本与 token 用量，支持多服务商定价同步、峰谷计费时段提醒、日/月/自定义预算，以及余额与订阅配额卡片展示，可将 API 计费与套餐等价值分开统计。安装方式为 dsh 插件命令或 Windows PowerShell 安装脚本，要求 Node.js ≥ 20 与 pnpm，支持 DSH 0.2.x 与 0.3.0-alpha。提供中英双语界面、深色主题与移动端布局。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按会话/模型/调用三个维度记录成本与 token，含 parent/subagent 成本归属
-- 聚合多供应商订阅额度与余额（Codex/ChatGPT、Claude、GLM、Kimi、Qianwen 等）
-- 同步 DeepSeek 官方价格与 OpenRouter 目录，支持峰谷分时提醒与预算通知
-- 中英双语 UI、暗色主题与移动端布局
+- 按会话/模型/调用记录成本与 token，含父/子 agent 成本归因
+- 峰谷计费时段提醒与日/月/累计/自定义预算控制
+- 同步 DeepSeek 官方价格与 OpenRouter 目录，多服务商定价与倍率编辑
+- 统计趋势、排名、缓存命中率、token 热力图与导出
 
 ## 适用场景
 
-- 追踪 DeepSeek Harness 各会话的 API 花费与 token 用量
-- 集中查看多个模型服务的订阅额度与余额
-- 按日/月/累计预算控制 LLM 开支并在峰谷切换前收到提醒
+- 跟踪使用 DeepSeek Harness 时的每会话模型成本与 token 用量
+- 设置预算上限并在峰谷计费切换前收到提醒
+- 在一个面板查看多家服务商余额与套餐配额余量
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3:  Cost tracking and subscription quotas for DeepSeek Harness
 > L14: Track costs and tokens by conversation, model and call. View account balances, subscription quotas and budgets toge
+> L25: The plugin requires **Node.js ≥ 20** and pnpm available to DSH. It supports DSH 0.2.x starting at 0.2.0-rc.1 and DS
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cf50514c42ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `983e043397e7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # supabase/supabase
 
-⭐ 115,964 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/supabase/supabase) · [官网](https://supabase.com) · 组织维护 · 中文 README
+⭐ 115,910 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/supabase/supabase) · [官网](https://supabase.com) · 组织维护 · 中文 README
 
 **开源 Postgres 开发平台：为 Web/移动/AI 应用提供数据库**
 

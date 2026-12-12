@@ -1,6 +1,6 @@
 # goldmar/openclaw-code-agent
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
 
 **把 OpenClaw 聊天变成编码 agent 会话的控制插件**
 

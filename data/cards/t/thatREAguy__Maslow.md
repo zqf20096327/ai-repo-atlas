@@ -1,6 +1,6 @@
 # thatREAguy/Maslow
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/thatREAguy/Maslow) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/thatREAguy/Maslow) · 个人维护
 
 **Rust 研究原型：预算感知层级门控与从零训练的 Candle transformer**
 

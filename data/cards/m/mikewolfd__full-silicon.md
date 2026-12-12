@@ -1,6 +1,6 @@
 # mikewolfd/full-silicon
 
-⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mikewolfd/full-silicon) · [官网](https://mikewolfd.github.io/full-silicon/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mikewolfd/full-silicon) · [官网](https://mikewolfd.github.io/full-silicon/) · 个人维护
 
 **让 Apple Silicon 全芯片并行运转的离线批量推理引擎套件**
 

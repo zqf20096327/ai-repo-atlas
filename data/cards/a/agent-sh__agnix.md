@@ -1,6 +1,6 @@
 # agent-sh/agnix
 
-⭐ 516 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agent-sh/agnix) · 个人维护
+⭐ 517 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/agent-sh/agnix) · 个人维护
 
 **AI 编码助手配置的校验器：检查 agent 配置文件错误**
 

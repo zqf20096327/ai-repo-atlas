@@ -1,6 +1,6 @@
 # pixelpiano0/anima-local-studio
 
-⭐ 11 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
 
 **8GB+ NVIDIA 显卡本地用户的动漫生图与 LoRA 训练一体化工作台**
 

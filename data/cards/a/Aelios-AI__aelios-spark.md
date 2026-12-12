@@ -1,6 +1,6 @@
 # Aelios-AI/aelios-spark
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-07-16 · [GitHub](https://github.com/Aelios-AI/aelios-spark) · [官网](https://www.aeliosai.com/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-07-16 · [GitHub](https://github.com/Aelios-AI/aelios-spark) · [官网](https://www.aeliosai.com/) · 组织维护
 
 **给 Web 应用加 37 种语言语音控制的开源组件与 Agent 服务端**
 

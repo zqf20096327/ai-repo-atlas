@@ -1,6 +1,6 @@
 # mosecorg/mosec
 
-⭐ 905 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mosecorg/mosec) · [官网](https://mosecorg.github.io/mosec/) · 组织维护
+⭐ 905 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mosecorg/mosec) · [官网](https://mosecorg.github.io/mosec/) · 组织维护
 
 **面向开发者的 ML 模型服务化框架，支持动态批处理与流水线**
 

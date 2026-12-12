@@ -1,6 +1,6 @@
 # NanmiCoder/cc-haha
 
-⭐ 15,802 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NanmiCoder/cc-haha) · [官网](https://cchaha.ai) · 个人维护 · 中文 README
+⭐ 15,806 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/NanmiCoder/cc-haha) · [官网](https://cchaha.ai) · 个人维护 · 中文 README
 
 **给 Claude Code 用户的跨平台桌面工作台：多 Agent 协作与远程审批**
 

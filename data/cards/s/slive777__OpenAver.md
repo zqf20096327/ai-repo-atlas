@@ -1,6 +1,6 @@
 # slive777/OpenAver
 
-⭐ 387 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
+⭐ 388 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
 
 **给本地影片收藏做元数据整理与封面墙浏览的桌面应用**
 

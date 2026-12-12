@@ -1,6 +1,6 @@
 # AgentLatch/agent-latch
 
-⭐ 17 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AgentLatch/agent-latch) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AgentLatch/agent-latch) · 组织维护
 
 **给 AI agent 项目做本地安全扫描与 MCP 流量记录的工具**
 

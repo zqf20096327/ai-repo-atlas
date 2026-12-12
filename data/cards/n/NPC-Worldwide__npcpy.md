@@ -1,10 +1,10 @@
 # NPC-Worldwide/npcpy
 
-⭐ 1,539 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
+⭐ 1,539 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**多模态 LLM、Agent 与知识图谱研发的 Python 库**
+**面向开发者的多模态 LLM、Agent 与知识图谱 Python 开发库**
 
-npcpy 为多模态语言模型、agentic AI 与知识图谱的研发提供基础原语。核心机制包括：NPC 人设定义、Agent/ToolAgent/CodingAgent 多类智能体、NPCArray 多智能体辩论与并行执行、基于 .npc/.jinx/team.ctx 文件的团队编排、知识图谱的 sleep/dream 生命周期函数，以及通过 get_decision_response 返回带置信度的结构化决策。支持 llama.cpp、LM Studio、ollama、omlx 等本地后端和多家云服务商，提供 Flask 服务化、流式输出与 Pydantic 结构化输出。
+npcpy 提供多模态语言模型、agentic AI 与知识图谱研发所需的原始构件：NPC 人设对象、Agent/ToolAgent/CodingAgent、多智能体团队（NPCArray、Team）与 .npc/.jinx/team.ctx 文件格式，支持 MCP 服务器接入外部工具，并内置知识图谱的 sleep/dream 生命周期处理。通过统一接口调用本地（llama.cpp、LM Studio、ollama、omlx）与云端多家 provider，提供流式输出、JSON/Pydantic 结构化输出及图像、音频、视频生成函数；以 pip 包发布，另含 Flask 服务启动方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ npcpy 为多模态语言模型、agentic AI 与知识图谱的研发提供基础
 
 ## 能力要点
 
-- Agent/ToolAgent/CodingAgent 等多类智能体与 NPCArray 多智能体辩论
-- .npc/.jinx/team.ctx 文件格式定义团队，可直接执行
-- 知识图谱含 sleep/dream 生命周期处理函数
-- 决策模块返回 choice/noul/score 及置信度，各 provider 输出统一结构
+- 统一 get_llm_response 接口覆盖本地与云端多家 provider
+- NPC/Agent/ToolAgent/CodingAgent 与多智能体辩论（NPCArray）
+- .npc/.jinx/team.ctx 文件定义团队，可直接执行并访问 ctx 变量
+- MCP 服务器集成与知识图谱 sleep/dream 生命周期
 
 ## 适用场景
 
-- 构建多智能体团队自动完成研究与报告任务
-- 接入本地 ollama/llama.cpp 模型做离线开发实验
-- 让 Agent 自动生成并执行代码处理文件与数据
-- 为 LLM 输出附加知识图谱记忆与演化机制
+- 快速搭建带工具调用与自定义人设的多智能体应用
+- 在本地 ollama 模型上运行 agent 而无需 API key
+- 用 typed decision 接口获得可设阈值的分类/评分/是非判断
+- 通过 MCP 为团队接入搜索、后端托管等外部工具
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ npcpy 为多模态语言模型、agentic AI 与知识图谱的研发提供基础
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
 > L131: ### Agent with tools
+> L322:  MCP server integration
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a9448e04d10b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d4e4effead2b` · [字段定义](../../DATASET.md)*

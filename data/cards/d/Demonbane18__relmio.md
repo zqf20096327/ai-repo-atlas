@@ -1,6 +1,6 @@
 # Demonbane18/relmio
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
 **面向自托管 n8n 用户的本地浏览器向导，安装 OAuth 凭据 sidecar**
 

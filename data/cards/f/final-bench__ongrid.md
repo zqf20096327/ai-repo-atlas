@@ -1,6 +1,6 @@
 # final-bench/ongrid
 
-⭐ 38 · HTML · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/final-bench/ongrid) · [官网](https://huggingface.co/spaces/FINAL-Bench/ONGRID) · 组织维护 · 中文 README
+⭐ 39 · HTML · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/final-bench/ongrid) · [官网](https://huggingface.co/spaces/FINAL-Bench/ONGRID) · 组织维护 · 中文 README
 
 **3D 本体知识图谱 GraphRAG 引擎，附零 token 答案真伪判定**
 

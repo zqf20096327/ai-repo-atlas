@@ -1,6 +1,6 @@
 # Hadar933/AdaptiveSpectrumLayer
 
-⭐ 24 · Python · 推送 2025-12-16 · [GitHub](https://github.com/Hadar933/AdaptiveSpectrumLayer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **扑翼机器人翼的深度逆向映射模型（ICLR 2025）PyTorch 官方实现**
 

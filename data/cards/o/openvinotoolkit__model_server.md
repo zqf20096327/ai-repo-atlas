@@ -1,6 +1,6 @@
 # openvinotoolkit/model_server
 
-⭐ 977 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openvinotoolkit/model_server) · [官网](https://docs.openvino.ai/2026/model-server/ovms_what_is_openvino_model_server.html) · 组织维护
+⭐ 977 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openvinotoolkit/model_server) · [官网](https://docs.openvino.ai/2026/model-server/ovms_what_is_openvino_model_server.html) · 组织维护
 
 **面向开发者托管推理 OpenVINO 优化模型的服务器**
 

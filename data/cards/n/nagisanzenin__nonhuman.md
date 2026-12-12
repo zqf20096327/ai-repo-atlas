@@ -1,6 +1,6 @@
 # nagisanzenin/nonhuman
 
-⭐ 151 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
+⭐ 154 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
 
 **为编码 Agent 提供的 700-token 节省 token 模式技能**
 

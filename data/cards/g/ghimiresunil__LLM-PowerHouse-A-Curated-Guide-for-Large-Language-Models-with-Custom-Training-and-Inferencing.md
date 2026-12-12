@@ -1,6 +1,6 @@
 # ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing
 
-⭐ 735 · Jupyter Notebook · MIT · 推送 2026-03-13 · [GitHub](https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing) · 个人维护
+⭐ 734 · Jupyter Notebook · MIT · 推送 2026-03-13 · [GitHub](https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing) · 个人维护
 
 **LLM 训练与推理的策展教程清单：含代码示例与数据集**
 

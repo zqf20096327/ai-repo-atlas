@@ -1,6 +1,6 @@
 # hezo-ai/hezo
 
-⭐ 273 · TypeScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/hezo-ai/hezo) · [官网](https://hezo.ai) · 组织维护
+⭐ 273 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hezo-ai/hezo) · [官网](https://hezo.ai) · 组织维护
 
 **像运营公司一样运行 AI agent 团队的自托管服务器与 Web 应用**
 

@@ -1,6 +1,6 @@
 # sadanandpai/ai-learning-kit
 
-⭐ 211 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/sadanandpai/ai-learning-kit) · 个人维护
+⭐ 212 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/sadanandpai/ai-learning-kit) · 个人维护
 
 **AI/ML 学习资源策展清单：路线图、课程、仓库与练习平台分类汇编**
 

@@ -1,10 +1,10 @@
 # xerj-org/xerj
 
-⭐ 26,897 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
+⭐ 26,803 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
 
-**面向 agent 与 bot 的本地 AI 搜索引擎与 MCP 服务器**
+**给 AI agent 用的本地搜索引擎与 MCP 服务器：单二进制索引检索**
 
-单个 Rust 二进制提供本地优先的搜索引擎：自动索引代码、文档、日志、JSONL/CSV 与 PDF，支持 BM25 全文、向量与混合检索、基于 tree-sitter 的代码搜索，以及经 /_memory 提供的 agent 记忆，接口与 Elasticsearch API 兼容（无 JVM）。rc.101 引入专有的 XERJ Query-1 模型：把问题编译为对已存事实的程序，输出 UNKNOWN/CONFLICT，CPU 离线运行。引擎源码 Apache-2.0，模型 crates 随发布二进制分发但闭源，源码构建不含该模型。
+单二进制 Rust 实现的本地搜索引擎与 MCP 服务器：索引代码、文档、日志、JSONL/CSV、PDF 与 SQLite，提供 BM25 全文、向量与混合检索、代码搜索、/_memory agent 记忆与 RAG，对外暴露 Elasticsearch 兼容 API，可通过 xerj init 接入 Claude Code、Cursor 及任意 MCP 客户端。主打的 reference coding 流程让 agent 检索已索引的开源仓库片段而非逐文件读取；另有 XERJ Query 系列 facts 模型（专有、仅随发布二进制分发），可将问题编译为对已存事实的程序并输出 UNKNOWN/CONFLICT。引擎源码 Apache-2.0，模型训练数据未公开。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制 BM25/向量/混合检索与代码搜索，Elasticsearch 兼容 API 无 JVM
-- /_memory 与 MCP 工具对接 Claude Code、Cursor 等客户端
-- autoindex 命令一键索引任意文件夹（代码/文档/日志/PDF/SQLite/CSV）
-- XERJ Query-1 模型 CPU 离线运行，默认关闭，需发布版二进制与 --facts-model-dir
+- 单 Rust 二进制提供 BM25/向量/混合搜索、代码搜索与 agent 记忆
+- Elasticsearch 兼容 API，无 JVM 依赖；/_memory 命名空间与 MCP 工具
+- autoindex 自动索引任意文件夹，面向 reference coding 减少 agent 输出 token
+- XERJ Query-1/1.5 facts 模型离线运行于 CPU，无嵌入、无 GPU
 
 ## 适用场景
 
-- 给编码 agent 建参考代码库索引，检索他人解决方案再写码
-- 为 agent 提供本地记忆与 RAG 检索后端
-- 替代 Elasticsearch 做本地全文检索
-- 对本地数据集生成离线数据地图（HTML/Markdown）
+- 让编码 agent 通过检索已索引仓库复用解法，替代逐文件 grep
+- 为 Claude Code/Cursor 等 MCP 客户端接入本地代码与文档检索
+- 作为 Elasticsearch 兼容的本地检索后端替代方案
+- 为 agent 提供持久记忆命名空间与 RAG 数据源
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L102: **Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,
-> L103: logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search and agent
-> L104: memory, behind an Elasticsearch-compatible API. Works with Claude Code, Cursor and any MCP client.
+> L117: **Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,
+> L33:  Why XERJ, built for agents: search, memory and a familiar API in one Rust binary. Reference coding: 2.7 times fewe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `57209adeb126` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `cc2dc32e1760` · [字段定义](../../DATASET.md)*

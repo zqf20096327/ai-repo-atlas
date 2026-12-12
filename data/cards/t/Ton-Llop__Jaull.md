@@ -1,6 +1,6 @@
 # Ton-Llop/Jaull
 
-⭐ 36 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Ton-Llop/Jaull) · [官网](jaull.tech) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Ton-Llop/Jaull) · [官网](jaull.tech) · 个人维护 · 中文 README
 
 **为本地用户找出电脑能跑的 LLM 并实测验证**
 

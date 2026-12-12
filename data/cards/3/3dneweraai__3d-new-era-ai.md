@@ -1,6 +1,6 @@
 # 3dneweraai/3d-new-era-ai
 
-⭐ 379 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
+⭐ 383 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
 
 **Rust 开源家装与户型编辑器，内置 MCP 服务器供 AI 智能体操作设计**
 

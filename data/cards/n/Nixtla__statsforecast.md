@@ -1,6 +1,6 @@
 # Nixtla/statsforecast
 
-⭐ 5,018 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Nixtla/statsforecast) · [官网](https://nixtlaverse.nixtla.io/statsforecast) · 组织维护
+⭐ 5,019 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Nixtla/statsforecast) · [官网](https://nixtlaverse.nixtla.io/statsforecast) · 组织维护
 
 **单变量时间序列预测库：提供统计与计量经济学模型**
 

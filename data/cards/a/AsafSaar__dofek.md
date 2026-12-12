@@ -1,6 +1,6 @@
 # AsafSaar/dofek
 
-⭐ 17 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AsafSaar/dofek) · [官网](https://dofek.dev) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AsafSaar/dofek) · [官网](https://dofek.dev) · 个人维护
 
 **面向本地 AI 负载的跨平台系统监视器（TUI+GUI）**
 

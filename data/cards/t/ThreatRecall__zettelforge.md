@@ -1,6 +1,6 @@
 # ThreatRecall/zettelforge
 
-⭐ 72 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
 
 **面向 CTI 分析团队的 agentic 记忆系统：提取威胁情报并建知识图谱供检索**
 

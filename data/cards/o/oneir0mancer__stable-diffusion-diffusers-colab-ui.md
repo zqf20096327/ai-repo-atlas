@@ -1,6 +1,6 @@
 # oneir0mancer/stable-diffusion-diffusers-colab-ui
 
-⭐ 21 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/oneir0mancer/stable-diffusion-diffusers-colab-ui) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/oneir0mancer/stable-diffusion-diffusers-colab-ui) · 个人维护
 
 **在 Google Colab 用 IPython widgets 跑 Stable Diffusion 的 UI**
 

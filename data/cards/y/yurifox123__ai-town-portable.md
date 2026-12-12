@@ -1,6 +1,6 @@
 # yurifox123/ai-town-portable
 
-⭐ 16 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/yurifox123/ai-town-portable) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/yurifox123/ai-town-portable) · 个人维护 · 中文 README
 
 **浏览器中运行的多智能体生存模拟小镇（生成式智能体）**
 

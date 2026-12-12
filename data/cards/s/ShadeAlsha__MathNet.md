@@ -1,6 +1,6 @@
 # ShadeAlsha/MathNet
 
-⭐ 123 · 推送 2026-04-21 · [GitHub](https://github.com/ShadeAlsha/MathNet) · [官网](https://mathnet.mit.edu) · 组织维护
+⭐ 124 · 推送 2026-04-21 · [GitHub](https://github.com/ShadeAlsha/MathNet) · [官网](https://mathnet.mit.edu) · 组织维护
 
 **面向研究者的多语种奥数推理与检索基准数据集（30,676 题）**
 

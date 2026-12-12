@@ -1,6 +1,6 @@
 # workaipvlinh-byte/qwen4-35b-a3b-desktop-ui
 
-⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Qwen4-35B-A3B 本地桌面聊天界面**
 

@@ -1,6 +1,6 @@
 # wq2012/awesome-diarization
 
-⭐ 1,917 · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/wq2012/awesome-diarization) · [官网](https://wq2012.github.io/awesome-diarization/) · 个人维护
+⭐ 1,918 · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/wq2012/awesome-diarization) · [官网](https://wq2012.github.io/awesome-diarization/) · 个人维护
 
 **说话人分离领域的论文/库/数据集策展清单**
 

@@ -1,6 +1,6 @@
 # Geoalert/mapflow-qgis
 
-⭐ 35 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Geoalert/mapflow-qgis) · [官网](https://docs.mapflow.ai/api/qgis_mapflow.html) · 组织维护
+⭐ 35 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Geoalert/mapflow-qgis) · [官网](https://docs.mapflow.ai/api/qgis_mapflow.html) · 组织维护
 
 **QGIS 插件：在 QGIS 内用 AI 模型从影像提取建筑物、道路、林地等要素**
 

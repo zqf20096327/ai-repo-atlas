@@ -1,6 +1,6 @@
 # overmind-core/overmind
 
-⭐ 811 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
+⭐ 810 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
 
 **面向 agent 开发者的持续训练平台：用生产 trace 微调与评测模型**
 

@@ -1,6 +1,6 @@
 # ghaiszaher/Foggy-CycleGAN
 
-⭐ 82 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ghaiszaher/Foggy-CycleGAN) · [官网](http://ghaiszaher.me/Foggy-CycleGAN/) · 个人维护
+⭐ 82 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ghaiszaher/Foggy-CycleGAN) · [官网](http://ghaiszaher.me/Foggy-CycleGAN/) · 个人维护
 
 **用修改版 CycleGAN 为清晰图像合成雾效的研究实现**
 

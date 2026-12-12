@@ -1,6 +1,6 @@
 # georgebuilds/anneal
 
-⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
 
 **给 Go 开发者的张量编译器：以图重写做自动微分并出 GPU 内核**
 

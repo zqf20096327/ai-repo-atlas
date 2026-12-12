@@ -1,6 +1,6 @@
 # gfargo/coco
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gfargo/coco) · [官网](https://coco.griffen.codes) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gfargo/coco) · [官网](https://coco.griffen.codes) · 个人维护
 
 **CLI git 助手：AI 生成提交信息、变更日志、代码审查与 PR**
 

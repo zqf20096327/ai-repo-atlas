@@ -1,6 +1,6 @@
 # entity12208/EditorAI
 
-⭐ 44 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/entity12208/EditorAI) · [官网](https://editorai.pages.dev) · 个人维护
+⭐ 43 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/entity12208/EditorAI) · [官网](https://editorai.pages.dev) · 个人维护
 
 **Geometry Dash 关卡编辑器 AI 模组：描述需求由 AI 生成关卡**
 

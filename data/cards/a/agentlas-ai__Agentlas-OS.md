@@ -1,6 +1,6 @@
 # agentlas-ai/Agentlas-OS
 
-⭐ 1,414 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentlas-ai/Agentlas-OS) · [官网](https://agentlas.cloud) · 组织维护 · 中文 README
+⭐ 1,416 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/agentlas-ai/Agentlas-OS) · [官网](https://agentlas.cloud) · 组织维护 · 中文 README
 
 **在现有编码助手中构建、共享与调度 AI agent 的运行时**
 

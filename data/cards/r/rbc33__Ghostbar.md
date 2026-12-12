@@ -1,6 +1,6 @@
 # rbc33/Ghostbar
 
-⭐ 114 · Swift · 推送 2026-07-31 · [GitHub](https://github.com/rbc33/Ghostbar) · [官网](https://rbc33.github.io/Ghostbar/) · 个人维护
+⭐ 113 · Swift · 推送 2026-07-31 · [GitHub](https://github.com/rbc33/Ghostbar) · [官网](https://rbc33.github.io/Ghostbar/) · 个人维护
 
 **macOS 菜单栏 AI 聊天客户端，屏幕共享/录制不可见**
 

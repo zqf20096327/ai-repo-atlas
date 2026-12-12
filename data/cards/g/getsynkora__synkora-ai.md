@@ -1,6 +1,6 @@
 # getsynkora/synkora-ai
 
-⭐ 64 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/getsynkora/synkora-ai) · [官网](https://synkora.ai) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/getsynkora/synkora-ai) · [官网](https://synkora.ai) · 组织维护
 
 **自托管 AI agent 平台：构建、部署、管理多渠道团队 agent**
 

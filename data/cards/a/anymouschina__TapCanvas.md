@@ -1,6 +1,6 @@
 # anymouschina/TapCanvas
 
-⭐ 750 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anymouschina/TapCanvas) · [官网](https://tapcanvas.uk/) · 个人维护 · 中文 README
+⭐ 755 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anymouschina/TapCanvas) · [官网](https://tapcanvas.uk/) · 个人维护 · 中文 README
 
 **面向AI影视与漫剧创作者的Agent原生无限画布，一键成片**
 

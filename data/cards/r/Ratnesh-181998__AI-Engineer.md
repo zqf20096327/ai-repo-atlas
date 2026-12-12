@@ -1,6 +1,6 @@
 # Ratnesh-181998/AI-Engineer
 
-⭐ 215 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Ratnesh-181998/AI-Engineer) · [官网](https://www.youtube.com/@aiDotEngineer/videos) · 个人维护
+⭐ 216 · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Ratnesh-181998/AI-Engineer) · [官网](https://www.youtube.com/@aiDotEngineer/videos) · 个人维护
 
 **AI 工程学习者：聚合 Agentic AI 与 GenAI 主题图解讲解**
 

@@ -1,6 +1,6 @@
 # Xwh630/ai-agent-handbook
 
-⭐ 86 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
 
 **中文 AI Agent 31 章教程手册 + 项目体检 CLI**
 

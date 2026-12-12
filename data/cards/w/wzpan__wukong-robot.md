@@ -1,6 +1,6 @@
 # wzpan/wukong-robot
 
-⭐ 7,139 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wzpan/wukong-robot) · [官网](https://wukong.hahack.com/) · 个人维护 · 中文 README
+⭐ 7,138 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wzpan/wukong-robot) · [官网](https://wukong.hahack.com/) · 个人维护 · 中文 README
 
 **面向 Maker 的中文语音对话机器人/智能音箱项目**
 

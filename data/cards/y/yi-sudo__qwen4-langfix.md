@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
 
 **免训练修正 Qwen4-35B-A3B 非英文回答中的乱入字符**
 

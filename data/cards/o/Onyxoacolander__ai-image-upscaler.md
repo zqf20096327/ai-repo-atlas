@@ -1,6 +1,6 @@
 # Onyxoacolander/ai-image-upscaler
 
-⭐ 171 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
+⭐ 172 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
 
 **Windows 本地 AI 图片放大器：离线将照片放大 2x/4x**
 

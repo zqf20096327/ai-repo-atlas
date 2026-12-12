@@ -1,6 +1,6 @@
 # YuChenLiao/dsh-comfyui-workbench
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
+⭐ 71 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
 
 **给 DSH 宿主的 ComfyUI 工作台插件：工作流可被模型调用**
 

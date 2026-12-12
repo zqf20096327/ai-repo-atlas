@@ -1,6 +1,6 @@
 # genkit-ai/aws-bedrock-js-plugin
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/genkit-ai/aws-bedrock-js-plugin) · [官网](https://genkit-ai.github.io/aws-bedrock-js-plugin/) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/genkit-ai/aws-bedrock-js-plugin) · [官网](https://genkit-ai.github.io/aws-bedrock-js-plugin/) · 个人维护
 
 **让 Genkit 框架接入 AWS Bedrock 模型 API 的社区插件**
 

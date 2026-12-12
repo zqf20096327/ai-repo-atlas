@@ -1,6 +1,6 @@
 # tenstorrent/vllm-tt-plugin
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
 
 **将 Tenstorrent 硬件接入 vLLM 的后端插件，面向 TT 设备做 LLM 推理**
 

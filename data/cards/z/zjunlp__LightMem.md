@@ -1,6 +1,6 @@
 # zjunlp/LightMem
 
-⭐ 1,237 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/zjunlp/LightMem) · 组织维护
+⭐ 1,236 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/zjunlp/LightMem) · 组织维护
 
 **为 LLM 与 AI Agent 提供长期记忆的轻量管理框架**
 

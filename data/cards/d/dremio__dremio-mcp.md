@@ -1,6 +1,6 @@
 # dremio/dremio-mcp
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/dremio/dremio-mcp) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dremio/dremio-mcp) · 组织维护
 
 **连接 Dremio 数据平台的 MCP server，供 LLM 查询数据**
 

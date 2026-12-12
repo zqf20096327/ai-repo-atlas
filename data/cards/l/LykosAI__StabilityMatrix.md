@@ -1,10 +1,10 @@
 # LykosAI/StabilityMatrix
 
-⭐ 9,127 · C# · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/LykosAI/StabilityMatrix) · [官网](https://lykos.ai) · 组织维护
+⭐ 9,128 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LykosAI/StabilityMatrix) · [官网](https://lykos.ai) · 组织维护
 
-**Stable Diffusion 多平台包管理器与内置推理界面**
+**跨平台 Stable Diffusion 包管理器与推理界面**
 
-面向 Stable Diffusion 用户的多平台桌面应用：一键安装与更新多个 Stable Diffusion Web UI 包（Automatic1111、ComfyUI、Fooocus、InvokeAI、SD.Next 等），管理各包的插件扩展与 Python 依赖，内嵌 Git 与 Python 无需全局安装，数据目录可整体迁移。内置 Inference 推理界面（语法高亮、工作区项目文件、A1111 兼容元数据），并共享模型目录、从 CivitAI 与 HuggingFace 导入模型。提供 Windows、Linux（AppImage/AUR）、macOS 安装包，支持十余种语言界面。
+面向 Stable Diffusion 用户的桌面应用，提供一键安装与更新多种 Stable Diffusion Web UI 包（Automatic1111、ComfyUI、Fooocus、InvokeAI 等十余种）、管理各包的插件与 Python 依赖，内置 Git 与 Python 无需全局安装，数据目录可迁移。自带推理界面，支持工作区项目文件、可停靠面板与 A1111 兼容的图片元数据；提供检查点管理器、模型浏览器（从 CivitAI/HuggingFace 导入）及共享模型目录。提供 Windows、Linux（AppImage/AUR）、macOS 安装包，界面支持多语言。源码采用 AGPL 许可，二进制发布物采用 EULA。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一键安装/更新 20+ 个 Stable Diffusion Web UI 包
-- 内置 Inference 推理界面与 A1111 兼容元数据导出
-- 内嵌 Git 与 Python，无需全局安装，数据目录完全可移植
-- 从 CivitAI 与 HuggingFace 浏览导入模型并自动归类
+- 一键安装/更新十余种 Stable Diffusion Web UI 包并管理插件与依赖
+- 内置 Git 与 Python 依赖，无需全局安装，数据目录可移植
+- 推理界面生成含 ComfyUI 节点与 A1111 兼容元数据的图片
+- 模型浏览器从 CivitAI/HuggingFace 导入并自动归类，支持断点续传
 
 ## 适用场景
 
-- 统一管理多个 Stable Diffusion Web UI 安装与更新
-- 集中管理共享模型目录并在各包间复用
-- 直接在应用内通过内置推理界面生成图片
+- 在一台电脑上统一安装和管理多个 Stable Diffusion 前端
+- 不配置 Python 环境直接开始生成图像
+- 多个 UI 包共用同一份模型目录
+- 从 CivitAI 或 HuggingFace 浏览并下载模型
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: Header image for Stability Matrix, Multi-Platform Package Manager and Inference UI for Stable Diffusion
 > L17: Multi-Platform Package Manager and Inference UI for Stable Diffusion
 > L21: ### 🖱️ One click install and update for Stable Diffusion Web UI Packages
+> L41: ### ✨ Inference - A Reimagined Interface for Stable Diffusion, Built-In to Stability Matrix
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `7932f14d2335` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6fd2d03c3578` · [字段定义](../../DATASET.md)*

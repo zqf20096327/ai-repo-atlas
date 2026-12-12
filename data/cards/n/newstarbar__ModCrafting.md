@@ -1,6 +1,6 @@
 # newstarbar/ModCrafting
 
-⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 提供 43 个 Minecraft Fabric 模组开发 MCP 工具**
 

@@ -1,6 +1,6 @@
 # fendouai/Awesome-TensorFlow-Chinese
 
-⭐ 1,384 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/Awesome-TensorFlow-Chinese) · [官网](http://panchuang.net/) · 个人维护 · 中文 README
+⭐ 1,385 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/Awesome-TensorFlow-Chinese) · [官网](http://panchuang.net/) · 个人维护 · 中文 README
 
 **TensorFlow 中文学习资源精选清单：教程/项目/书籍/论文聚合**
 

@@ -1,6 +1,6 @@
 # Hikari-Tsai/ai-interview
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Hikari-Tsai/ai-interview) · [官网](https://hikari-tsai.github.io/ai-interview) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Hikari-Tsai/ai-interview) · [官网](https://hikari-tsai.github.io/ai-interview) · 个人维护 · 中文 README
 
 **AI 工程面试题库：多语言卡片练习与溯源学习笔记**
 

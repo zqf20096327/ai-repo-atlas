@@ -1,6 +1,6 @@
 # posit-dev/orbital
 
-⭐ 122 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/posit-dev/orbital) · [官网](https://posit-dev.github.io/orbital/) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/posit-dev/orbital) · [官网](https://posit-dev.github.io/orbital/) · 组织维护
 
 **将 SKLearn 流水线与 PyTorch 前馈网络转为 SQL 查询**
 

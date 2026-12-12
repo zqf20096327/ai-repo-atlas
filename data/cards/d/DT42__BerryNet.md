@@ -1,6 +1,6 @@
 # DT42/BerryNet
 
-⭐ 1,614 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DT42/BerryNet) · [官网](https://dt42.io) · 组织维护
+⭐ 1,613 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DT42/BerryNet) · [官网](https://dt42.io) · 组织维护
 
 **把树莓派变成离线深度学习网关，本地分析摄像头图像**
 

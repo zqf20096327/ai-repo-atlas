@@ -1,6 +1,6 @@
 # microsoft/Orchard-Agentic
 
-⭐ 570 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/microsoft/Orchard-Agentic) · [官网](https://microsoft.github.io/Orchard-Agentic/) · 组织维护
+⭐ 569 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/microsoft/Orchard-Agentic) · [官网](https://microsoft.github.io/Orchard-Agentic/) · 组织维护
 
 **微软的 agentic 建模开源研究项目集合与环境服务**
 

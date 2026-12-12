@@ -1,6 +1,6 @@
 # rikkurea-boop/DataForge
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/rikkurea-boop/DataForge) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rikkurea-boop/DataForge) · 个人维护
 
 **给开发者用的本地训练数据准备与微调桌面工具**
 

@@ -1,10 +1,10 @@
 # openai/openai-go
 
-⭐ 3,566 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openai/openai-go) · 组织维护
+⭐ 3,565 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
-**Go 开发者接入 OpenAI REST API 的官方 SDK**
+**面向 Go 开发者的 OpenAI API 官方 SDK**
 
-OpenAI 官方维护的 Go 语言库，从 Go 应用中访问 OpenAI REST API。以 go get 安装，要求 Go 1.26 及以上版本，并给出旧 Go 版本对应的 SDK 版本锁定指引。提供 Responses API（文本生成、多轮对话、流式输出、工具调用、结构化输出）、Responses 与 Realtime 两类 WebSocket 连接，文档覆盖 lane/turn/恢复机制、服务端压缩与服务端限制（连接时长、并发响应数、stream 上限）。
+OpenAI 官方提供的 Go 语言库，为 Go 应用提供对 OpenAI REST API 的访问。文档覆盖 Responses API 文本生成、多轮对话、Conversations、流式输出、工具调用与结构化输出，并提供 Responses WebSockets 与 Realtime WebSockets 连接能力，含 lane 路由、增量快照累积、恢复/重连与上下文压缩等协议细节。要求 Go 1.26 及以上，旧 Go 版本需固定旧版 SDK，且旧版不再保证安全修复。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ OpenAI 官方维护的 Go 语言库，从 Go 应用中访问 OpenAI REST API。�
 
 ## 能力要点
 
-- Responses API：文本生成、多轮对话、流式输出、工具调用、结构化输出
-- Responses WebSockets 与 Realtime WebSockets 连接支持
-- lane/turn 分路与断线恢复机制（Reconnect/Recover）
-- 版本要求 Go 1.26+，并给出旧版 Go 的 SDK 版本锁定方案
+- 通过 go get 安装的官方 Go SDK，要求 Go 1.26+
+- 支持 Responses API：文本生成、多轮对话、流式输出、工具调用、结构化输出
+- 提供 Responses 与 Realtime 的 WebSocket 连接、lane 复用与错误恢复机制
+- 提供 v3→v4 迁移指引与旧 Go 版本的版本固定方案
 
 ## 适用场景
 
-- 在 Go 后端服务中调用 OpenAI 模型生成文本
-- 构建需要流式输出与多轮对话的应用
-- 实现工具调用与结构化 JSON 输出
+- 在 Go 服务端接入 OpenAI API 生成文本
+- 构建带工具调用与结构化输出的多轮对话应用
+- 使用 WebSocket 建立长连接的流式/实时交互
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Go API Library
 > L5: The OpenAI Go library provides convenient access to the OpenAI REST API
 > L47: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `95f20733e39c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `79c5bc985c4e` · [字段定义](../../DATASET.md)*

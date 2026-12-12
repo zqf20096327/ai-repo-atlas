@@ -1,6 +1,6 @@
 # iap/hermes-guide
 
-⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/iap/hermes-guide) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/iap/hermes-guide) · 个人维护
 
 **Hermes Agent 的自诊断插件与故障排查技能集**
 

@@ -1,6 +1,6 @@
 # qpython-android/qpython
 
-⭐ 1,232 · Java · 推送 2026-04-14 · [GitHub](https://github.com/qpython-android/qpython) · [官网](https://www.qpython.org) · 组织维护 · 中文 README
+⭐ 1,231 · Java · 推送 2026-04-14 · [GitHub](https://github.com/qpython-android/qpython) · [官网](https://www.qpython.org) · 组织维护 · 中文 README
 
 **Android 上的 Python 引擎与 IDE，面向 Python 与 AI 学习者**
 

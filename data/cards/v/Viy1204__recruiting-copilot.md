@@ -1,6 +1,6 @@
 # Viy1204/recruiting-copilot
 
-⭐ 147 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Viy1204/recruiting-copilot) · 个人维护 · 中文 README
+⭐ 148 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Viy1204/recruiting-copilot) · 个人维护 · 中文 README
 
 **给 HR 和猎头的 AI 招聘工作流：寻源、初筛、台账与日报**
 

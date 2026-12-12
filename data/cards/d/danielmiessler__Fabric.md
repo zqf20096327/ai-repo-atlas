@@ -1,10 +1,10 @@
 # danielmiessler/Fabric
 
-⭐ 44,898 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 44,905 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**组织和复用 AI 提示词的命令行框架，让用户在各工具中调用**
+**用众包 AI 提示词模式解决具体任务的命令行框架**
 
-开源 AI 增强框架，将提示词组织为按真实任务分类的 Patterns，供用户在不同工具中收集、创建与调用；命令行用户可直接以 fabric 为接口，还提供 REST API 与 Swagger 文档。支持多种 AI 提供商接入（原生集成与 OpenAI 兼容路由），可按 Pattern 配置模型映射，并为所有 Patterns 生成 shell 别名。MIT 许可，提供跨平台安装脚本、二进制包、包管理器、Go 源码安装及 Docker 镜像。
+开源框架，将 AI 提示词组织为按真实任务分类的 Patterns（如总结视频/播客、摘要论文、改写文档等），供用户在各工具中复用；命令行用户可直接以 Fabric 为交互界面，另提供 REST API 与 Swagger 文档。以 Go 实现，支持跨平台二进制、Homebrew/Winget/Scoop/AUR 安装与 Docker 镜像；通过插件接入数十家 AI 供应商，支持按 Pattern 配置模型映射与全量 Pattern 别名。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 按真实任务组织众包提示词 Patterns，可在任意工具中使用
-- 命令行接口与 REST API 双入口，附 Swagger 交互文档
-- 原生接入多家提供商，另支持大量 OpenAI 兼容路由
-- 支持按 Pattern 用环境变量映射不同模型
+- 按真实任务组织的众包提示词库（Patterns），支持自定义 Pattern
+- 内置 REST API 与 Swagger 交互文档
+- 支持数十家 AI 供应商接入，含本地运行时与 OpenAI 兼容路由
+- 支持 --transcribe-file 语音转录与按 Pattern 的模型映射
 
 ## 适用场景
 
-- 把常用的 AI 提示词集中管理并在不同工具间复用
-- 在终端直接对文本/视频/论文执行摘要、提取、评分等任务
-- 企业内通过 Azure AI 网关或 Microsoft 365 Copilot 接入组织数据
-- 为不同 Pattern 指定不同模型并生成快捷别名命令
+- 把常用的提示词集中管理并在命令行直接调用
+- 提取 YouTube 视频与播客的核心内容
+- 总结晦涩的学术论文
+- 为不同 Pattern 指定不同的供应商与模型
 
 ## 场景标签
 
- · 领域:AI 基础设施/提示词框架
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
-> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
+> L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
 > L251: ### Supported AI Providers
 
 ## 星数曲线
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e4a34156bd2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b291225a9a87` · [字段定义](../../DATASET.md)*

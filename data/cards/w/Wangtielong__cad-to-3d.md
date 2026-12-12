@@ -1,6 +1,6 @@
 # Wangtielong/cad-to-3d
 
-⭐ 94 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Wangtielong/cad-to-3d) · 个人维护 · 中文 README
+⭐ 100 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Wangtielong/cad-to-3d) · 个人维护 · 中文 README
 
 **装进 AI 编程工具的 Skill：CAD 平面图生成可交互 3D 建筑白模**
 

@@ -1,10 +1,10 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,500 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,500 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
-**面向模型训练者的 JAX LLM 预训练与后训练库**
+**面向研究/生产团队的 JAX 大模型训练与后训练库**
 
-纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 进行训练。提供 Gemma、Llama、DeepSeek、Qwen、Mistral、Kimi 等模型库，支持从单主机到数万芯片规模的预训练，以及 SFT、GRPO、GSPO 等后训练技术；RL 采样借助 vLLM，多模态支持 Gemma 3/4 与 Llama 4 VLM。可从 PyPI 安装或使用预构建容器镜像，推荐 Python 3.12；也提供无 GCP 依赖的 decoupled 模式。
+MaxText 是纯 Python/JAX 编写的开源 LLM 库与参考实现，针对 Google Cloud TPU 和 GPU 进行预训练与后训练。提供 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，支持数万芯片规模的预训练及 SFT、GRPO、GSPO 等后训练技术。构建于 Flax、Tunix、Orbax、Optax、Grain 等 JAX 生态组件之上，从单主机扩展到大型集群。推荐 Python 3.12，支持 PyPI 安装或预构建容器镜像，另提供无 GCP 依赖的解耦模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持最高数万芯片的分布式预训练与 SFT/GRPO/GSPO 后训练
-- 内置 Gemma、Llama、DeepSeek、Qwen、Kimi、GLM 等多厂商模型实现
-- 支持 Gemma 3/4 与 Llama 4 多模态 VLM 训练
-- 提供 Streaming DiLoCo 跨多 TPU slice 低通信训练
+- 支持多种主流开源模型（Gemma/Llama/DeepSeek/Qwen/Mistral 等）的预训练与后训练
+- 基于 JAX 与 XLA 编译器，单主机至大型集群运行
+- 支持 SFT、GRPO、GSPO 等后训练技术，RL 采样经由 vLLM
+- 提供 agent skills 库（model-bringup、maxtext-goodput 等工作流）供 AI 编码助手使用
 
 ## 适用场景
 
-- 在 TPU/GPU 上从零预训练或改造开源大模型
-- 对已有模型做 SFT 或强化学习后训练
-- 训练后导出 checkpoint 用 vLLM 部署服务
-- 在大规模 MoE 模型上做分布式训练实验
+- 在 TPU/GPU 上从零预训练自定义 LLM 或 MoE 模型
+- 对开源或专有模型做 SFT/RL 后训练
+- 以参考实现为基础 fork 修改开展大规模训练研究
+- 将后训练后的模型通过 vLLM 部署服务
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` · 领域:训练与推理
+`微调` `模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: MaxText is a high performance, highly scalable, open-source LLM library and reference implementation written in pure
 > L11: MaxText provides a library of high performance models to choose from, including Gemma, Llama, DeepSeek, Qwen, and M
-> L91: MaxText leverages JAX AI libraries and presents a cohesive and comprehensive demonstration of training at scale by 
+> L104: If you are post-training a model, whether it is proprietary or open source, MaxText provides a scalable framework 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7892fa8115f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0ed3dcf7a50a` · [字段定义](../../DATASET.md)*

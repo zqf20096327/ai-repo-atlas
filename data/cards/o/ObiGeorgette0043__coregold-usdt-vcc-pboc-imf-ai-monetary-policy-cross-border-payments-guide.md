@@ -1,6 +1,6 @@
 # ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide
 
-⭐ 42 · 推送 2026-12-07 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 63 · 推送 2026-12-07 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向独立开发者与跨境团队的 USDT 充值虚拟卡使用指南**
 

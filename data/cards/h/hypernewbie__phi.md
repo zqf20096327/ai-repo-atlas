@@ -1,6 +1,6 @@
 # hypernewbie/phi
 
-⭐ 10 · TypeScript · 推送 2026-12-08 · [GitHub](https://github.com/hypernewbie/phi) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/hypernewbie/phi) · 个人维护
 
 **为 AI 编码助手提供浏览器统一控制台的终端复用器**
 

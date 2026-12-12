@@ -1,6 +1,6 @@
 # pytorch/benchmark
 
-⭐ 1,060 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/pytorch/benchmark) · 组织维护
+⭐ 1,061 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/pytorch/benchmark) · 组织维护
 
 **PyTorch 官方模型基准测试套件：评估 PyTorch 性能**
 

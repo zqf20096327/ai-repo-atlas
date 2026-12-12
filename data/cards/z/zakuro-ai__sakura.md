@@ -1,6 +1,6 @@
 # zakuro-ai/sakura
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-11-16 · [GitHub](https://github.com/zakuro-ai/sakura) · [官网](https://docs.zakuro-ai.com/sakura/overview) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/zakuro-ai/sakura) · [官网](https://docs.zakuro-ai.com/sakura/overview) · 组织维护
 
 **面向 PyTorch/Lightning/HF Trainer 的异步分布式训练加速库**
 

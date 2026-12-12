@@ -1,6 +1,6 @@
 # cesium-ml/cesium_web
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-01-06 · [GitHub](https://github.com/cesium-ml/cesium_web) · 组织维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-01-06 · [GitHub](https://github.com/cesium-ml/cesium_web) · 组织维护
 
 **cesium 时间序列机器学习库的 Web 前端**
 

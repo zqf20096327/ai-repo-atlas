@@ -1,6 +1,6 @@
 # langchain-ai/voice-demo
 
-⭐ 37 · Python · 推送 2026-09-29 · [GitHub](https://github.com/langchain-ai/voice-demo) · 组织维护
+⭐ 38 · Python · 推送 2026-09-29 · [GitHub](https://github.com/langchain-ai/voice-demo) · 组织维护
 
 **多框架语音 agent 后端示例集，统一接入 LangSmith 追踪**
 

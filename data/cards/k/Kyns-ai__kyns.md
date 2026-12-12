@@ -1,6 +1,6 @@
 # Kyns-ai/kyns
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kyns-ai/kyns) · [官网](https://kyns.ai) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Kyns-ai/kyns) · [官网](https://kyns.ai) · 组织维护
 
 **无审查自托管 AI 聊天平台：对话、角色扮演与图像生成**
 

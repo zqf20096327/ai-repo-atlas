@@ -1,6 +1,6 @@
 # Agenta-AI/awesome-ai-agent-platforms
 
-⭐ 181 · Astro · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/Agenta-AI/awesome-ai-agent-platforms) · [官网](https://aiagentplatforms.dev) · 组织维护
+⭐ 183 · Astro · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/Agenta-AI/awesome-ai-agent-platforms) · [官网](https://aiagentplatforms.dev) · 组织维护
 
 **开源 AI Agent 平台分类清单（带许可与托管信息）**
 

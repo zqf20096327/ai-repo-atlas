@@ -1,6 +1,6 @@
 # felan-ai/felan
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
 
 **面向开发者的本地终端编程 Agent，注重成本与可验证任务**
 

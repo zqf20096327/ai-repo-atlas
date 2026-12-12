@@ -1,6 +1,6 @@
 # run-llama/llama_index
 
-⭐ 53,213 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/run-llama/llama_index) · [官网](https://developers.llamaindex.ai) · 组织维护
+⭐ 53,233 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/run-llama/llama_index) · [官网](https://developers.llamaindex.ai) · 组织维护
 
 **构建 LLM/Agent 应用的开源数据框架（RAG 工具集）**
 

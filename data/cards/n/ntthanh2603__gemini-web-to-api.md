@@ -1,6 +1,6 @@
 # ntthanh2603/gemini-web-to-api
 
-⭐ 725 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
+⭐ 731 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
 
 **把 Gemini 网页版转为本地 REST API 服务器，免 API key**
 

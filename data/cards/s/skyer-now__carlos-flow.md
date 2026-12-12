@@ -1,6 +1,6 @@
 # skyer-now/carlos-flow
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/skyer-now/carlos-flow) · [官网](https://github.com/skyer-now/carlos-flow#readme) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skyer-now/carlos-flow) · [官网](https://github.com/skyer-now/carlos-flow#readme) · 个人维护 · 中文 README
 
 **为 AI 编码 Agent 提供机械门禁的工作流工具，约束执行范围与验证**
 

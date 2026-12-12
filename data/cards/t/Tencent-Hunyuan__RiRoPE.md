@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/RiRoPE
 
-⭐ 31 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
+⭐ 32 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
 
 **面向稀疏注意力研究者的位置编码重索引训练与评测代码库**
 

@@ -1,6 +1,6 @@
 # Tencent/AICGSecEval
 
-⭐ 668 · Python · NOASSERTION · 推送 2026-05-25 · [GitHub](https://github.com/Tencent/AICGSecEval) · [官网](https://aicgseceval.tencent.com) · 组织维护 · 中文 README
+⭐ 669 · Python · NOASSERTION · 推送 2026-05-25 · [GitHub](https://github.com/Tencent/AICGSecEval) · [官网](https://aicgseceval.tencent.com) · 组织维护 · 中文 README
 
 **腾讯团队维护的仓库级 AI 生成代码安全评测基准**
 

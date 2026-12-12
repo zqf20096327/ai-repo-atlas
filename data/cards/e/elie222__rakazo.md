@@ -1,10 +1,10 @@
 # elie222/rakazo
 
-⭐ 11,625 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护
+⭐ 11,696 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护 · 中文 README
 
-**自托管的开源 AI 机器人平台：给每个 AI 一个专属电脑与任务**
+**自托管开源 AI 智能体平台：给每个 bot 分配任务与电脑**
 
-Rakazo 是自托管的开源 AI 团队成员平台，定位为 Grok Bot 的替代方案。每个机器人拥有独立记忆、例行任务、应用集成和一台完整虚拟电脑（浏览器、终端、文件、桌面），可定时、邮件或 webhook 触发运行，支持群聊协作、子代理委派、语音通话、生成可分享的仪表盘与文档。沙箱可运行于本地 Docker、云端或自有机器；模型由用户自备 API key 接入。提供 Web、桌面（Electron/Exact）、iOS 与 Android 客户端，通过发布镜像安装器或源码运行。
+开源、自托管的 AI 智能体（bot）平台，自称是 Grok Bot 等多款产品的替代品。每个 bot 拥有独立记忆、例程、应用与一台可观察、可接管的虚拟电脑（浏览器、终端、文件、桌面）；支持群聊协作、定时/邮件/webhook 触发的例程、bot 生成可分享的仪表盘与文档、语音通话、数千应用集成与 MCP。模型由用户自选并使用自己的 API key。通过 Docker Compose 发布镜像安装，或 Node.js 24+/pnpm 从源码运行，提供 Web、Electron 桌面与 iOS/Android 客户端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rakazo 是自托管的开源 AI 团队成员平台，定位为 Grok Bot 的替�
 
 ## 能力要点
 
-- 每个机器人独享一台带浏览器/终端/桌面的虚拟电脑，可观看与接管
-- 群聊中 @mention 多机器人分工、互查并汇报
-- 例行任务支持定时、邮件、webhook 触发并记录每次运行
-- 沙箱支持本地 Docker、云端或自有机器，模型自选自带 key
+- 每个 bot 配备独立虚拟电脑（浏览器/终端/桌面），可观看与接管
+- 群聊中 @mention 多个 bot 分工协作，支持子代理委派
+- 沙箱支持本地 Docker、云端或自有机器（e2b/daytona/railway 等可选）
+- 任意模型自选 key，兼容 MCP 与 OpenAPI 工具
 
 ## 适用场景
 
-- 在自有服务器上运行多个长期值守的 AI 机器人
-- 让多个机器人群聊协作拆分并核对任务
-- 通过 Gmail/Slack/GitHub/Notion 等 app 集成与 MCP 接入工作流
-- 生成可分享链接的实时仪表盘与文档
+- 在自有服务器上运行持续在线的定时任务型 AI bot
+- 让多个 bot 群聊协作完成并互相检查工作
+- 让 bot 操作浏览器和终端完成自动化操作
+- 用 Gmail/Slack/GitHub/Notion 等应用集成构建个人 AI 助理
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Rakazo — AI teammates you actually own
-> L14: Give each AI bot a job. Each one has its own memory, routines, apps, and computer. Run it on your
-> L31: - Sandboxes in Docker, the cloud, or on your own machine
+> L12: Rakazo is an open source, self-hosted alternative to Grok Bot.
+> L36: - Any model, with your own keys
+> L90: Local Docker computers are on by default. Optional remote providers: `e2b`, `novita`, `daytona`, `createos`, `boat`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `139ff6a28cee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ed9471cd4cfc` · [字段定义](../../DATASET.md)*

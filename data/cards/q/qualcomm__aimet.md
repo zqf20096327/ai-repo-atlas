@@ -1,6 +1,6 @@
 # qualcomm/aimet
 
-⭐ 2,760 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/qualcomm/aimet) · [官网](https://qualcomm.github.io/aimet-pages/releases/latest/index.html) · 组织维护
+⭐ 2,760 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/qualcomm/aimet) · [官网](https://qualcomm.github.io/aimet-pages/releases/latest/index.html) · 组织维护
 
 **为开发者提供训练后模型量化与压缩的工具库**
 

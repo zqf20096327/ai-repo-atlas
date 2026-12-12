@@ -1,6 +1,6 @@
 # kendryte/k230_linux_sdk
 
-⭐ 69 · C · BSD-2-Clause · 推送 2026-12-10 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
+⭐ 69 · C · BSD-2-Clause · 推送 2026-12-11 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
 
 **K230 芯片的 Linux 系统构建 SDK，含 AI demo**
 

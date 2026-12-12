@@ -1,6 +1,6 @@
 # DeepTrackAI/DeepTrack2
 
-⭐ 250 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/DeepTrackAI/DeepTrack2) · [官网](https://deeptrackai.github.io/DeepTrack2/) · 组织维护
+⭐ 249 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/DeepTrackAI/DeepTrack2) · [官网](https://deeptrackai.github.io/DeepTrack2/) · 组织维护
 
 **面向显微成像的深度学习图像管线 Python 库**
 

@@ -1,6 +1,6 @@
 # B0yko/local-enough
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/B0yko/local-enough) · [官网](https://boiko.ai/work/local-enough/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **评测 AI 任务能否在本地硬件运行并测算千次成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

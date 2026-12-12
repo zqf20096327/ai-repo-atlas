@@ -1,6 +1,6 @@
 # spiceai/spiceai
 
-⭐ 3,146 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
+⭐ 3,147 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
 
 **为应用和 agent 提供加速 SQL 查询、搜索与 LLM 推理的运行时**
 

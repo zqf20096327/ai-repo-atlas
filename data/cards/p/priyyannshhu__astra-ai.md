@@ -1,6 +1,6 @@
 # priyyannshhu/astra-ai
 
-⭐ 12 · JavaScript · 推送 2026-05-07 · [GitHub](https://github.com/priyyannshhu/astra-ai) · [官网](https://astra-aii.vercel.app) · 个人维护
+⭐ 11 · JavaScript · 推送 2026-05-07 · [GitHub](https://github.com/priyyannshhu/astra-ai) · [官网](https://astra-aii.vercel.app) · 个人维护
 
 **把自然语言描述转化为可运行 React 应用的 AI 应用构建器**
 

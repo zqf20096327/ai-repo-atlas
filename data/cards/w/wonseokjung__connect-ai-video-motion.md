@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-video-motion
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/wonseokjung/connect-ai-video-motion) · [官网](https://wonseokjung.github.io/connect-ai-video-motion/) · 个人维护
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/wonseokjung/connect-ai-video-motion) · [官网](https://wonseokjung.github.io/connect-ai-video-motion/) · 个人维护
 
 **给编码 Agent 的视频动效技能包：在人像视频上叠加动态图形**
 

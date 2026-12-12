@@ -1,6 +1,6 @@
 # Nimbus318/dsh-niuma-broker
 
-⭐ 103 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
 
 **求职者的 DeepSeek Harness 职业经纪插件：寻岗、市场洞察与简历管理**
 

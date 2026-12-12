@@ -1,6 +1,6 @@
 # ydeng11/rulesify
 
-⭐ 19 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ydeng11/rulesify) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ydeng11/rulesify) · 个人维护
 
 **AI agent 技能管理 CLI：从策展仓库发现并安装预置技能**
 

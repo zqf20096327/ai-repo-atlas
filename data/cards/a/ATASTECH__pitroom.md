@@ -1,6 +1,6 @@
 # ATASTECH/pitroom
 
-⭐ 54 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
 
 **为编码 agent 分派廉价并行 worker 的开发工作流工具**
 

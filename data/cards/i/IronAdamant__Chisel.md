@@ -1,6 +1,6 @@
 # IronAdamant/Chisel
 
-⭐ 10 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/IronAdamant/Chisel) · [官网](https://github.com/IronAdamant/Chisel) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/IronAdamant/Chisel) · [官网](https://github.com/IronAdamant/Chisel) · 个人维护
 
 **为 AI 编码 agent 提供测试影响分析与代码情报的 MCP 工具**
 

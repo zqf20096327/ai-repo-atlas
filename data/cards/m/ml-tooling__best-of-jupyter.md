@@ -1,6 +1,6 @@
 # ml-tooling/best-of-jupyter
 
-⭐ 1,250 · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/ml-tooling/best-of-jupyter) · 组织维护
+⭐ 1,251 · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/ml-tooling/best-of-jupyter) · 组织维护
 
 **Jupyter 生态项目排名清单：300 个项目每周自动更新**
 

@@ -1,6 +1,6 @@
 # mbsantiago/whombat
 
-⭐ 96 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mbsantiago/whombat) · [官网](https://mbsantiago.github.io/whombat/) · 组织维护
+⭐ 96 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/mbsantiago/whombat) · [官网](https://mbsantiago.github.io/whombat/) · 组织维护
 
 **面向 ML 开发的开源网页音频标注工具（生物声学）**
 

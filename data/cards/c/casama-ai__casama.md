@@ -1,6 +1,6 @@
 # casama-ai/casama
 
-⭐ 8 · Dart · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
+⭐ 8 · Dart · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
 
 **开源自托管 AI Agent 平台：每个机器人配独立沙箱 Linux 电脑**
 

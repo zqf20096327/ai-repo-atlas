@@ -1,6 +1,6 @@
 # CodingFeng101/UniGraph
 
-⭐ 54 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/CodingFeng101/UniGraph) · [官网](https://unigraph.codingfgd.asia) · 组织维护 · 中文 README
+⭐ 55 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/CodingFeng101/UniGraph) · [官网](https://unigraph.codingfgd.asia) · 组织维护 · 中文 README
 
 **给企业从领域文档构建可追溯知识图谱与 GraphRAG 问答**
 

@@ -1,6 +1,6 @@
 # gridctl/gridctl
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
+⭐ 47 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
 
 **把 MCP 服务器栈声明为文件并通过单一网关运行的工具**
 

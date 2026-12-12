@@ -1,6 +1,6 @@
 # voocel/agentcore
 
-⭐ 75 · Go · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/voocel/agentcore) · 个人维护 · 中文 README
+⭐ 75 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voocel/agentcore) · 个人维护 · 中文 README
 
 **构建 AI Agent 的极简可组合 Go 库**
 

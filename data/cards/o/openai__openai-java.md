@@ -1,10 +1,10 @@
 # openai/openai-java
 
-⭐ 1,579 · Kotlin · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/openai-java) · 组织维护
+⭐ 1,579 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**Java 开发者接入 OpenAI REST API 的官方 SDK**
+**OpenAI 官方 Java SDK：在 Java 应用中调用 OpenAI API**
 
-OpenAI 官方 Java SDK，从 Java 应用访问 OpenAI REST API。通过 Gradle/Maven 安装，提供同步与异步客户端、流式响应处理、结构化输出（JSON Schema 映射到 Java 类）、Responses 历史归一化等能力。客户端支持系统属性/环境变量/手动三种配置方式，并提供云环境工作负载身份认证（Kubernetes/Azure/GCP/X.509 证书）。另有可选 openai-java-bedrock 模块调用 Amazon Bedrock 上的 OpenAI 兼容 API。要求 Java 8 或更高版本。
+OpenAI 官方发布的 Java 库，封装对 OpenAI REST API 的访问，主接口为 Responses API，支持从 Java 类派生 JSON schema 的结构化输出、同步/异步客户端、SSE/JSONL 流式响应与流累加器、Responses 历史本地归一化。通过 Gradle/Maven 安装，要求 Java 8+。支持系统属性与环境变量配置、多云工作负载身份认证（K8s/Azure/GCP）与 X.509 证书交换，并提供 openai-java-bedrock 附加构件以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenAI 官方 Java SDK，从 Java 应用访问 OpenAI REST API。通过 Gradle/M
 
 ## 能力要点
 
-- 同步/异步客户端与 SSE/JSONL 流式响应处理（StreamResponse、ResponseAccumulator）
-- 结构化输出：从 Java 类派生 JSON Schema 并反序列化响应
-- 云环境工作负载身份认证（K8s 服务账号、Azure Managed Identity、GCP、X.509）
-- 可选 Bedrock 模块，以 AWS 凭证签名调用 OpenAI 兼容 API
+- 官方 Java SDK，Maven Central 发布，提供 Responses-only 精简依赖
+- 同步/异步客户端与流式响应（StreamResponse/ResponseAccumulator）
+- 工作负载身份认证：K8s 服务账号、Azure Managed Identity、GCP ID token、X.509 证书
+- 结构化输出：从 Java 类派生 JSON schema 并反序列化为实例
 
 ## 适用场景
 
-- 在 Java 后端服务中调用 OpenAI 模型生成文本
-- 在 Kubernetes/Azure/GCP 云环境中用短时令牌替代长期 API key 认证
-- 需要流式输出或结构化 JSON 响应的 Java 应用
-- 通过 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容接口
+- 在 Java 后端服务中接入 OpenAI 模型生成文本
+- 在 Kubernetes/Azure/GCP 云环境用短生命周期凭证认证而非长期 API key
+- 需要流式输出或结构化 JSON 输出的应用开发
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: The OpenAI Java SDK provides convenient access to the OpenAI REST API from applications written in Java.
 > L57: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
+> L68: Use the optional `openai-java-bedrock` artifact to call OpenAI-compatible APIs on Amazon Bedrock
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e6f75f3f9809` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `275013a64d3b` · [字段定义](../../DATASET.md)*

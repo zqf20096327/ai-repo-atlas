@@ -1,6 +1,6 @@
 # ModernOps888/the-forge
 
-⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ModernOps888/the-forge) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ModernOps888/the-forge) · [官网](https://infinitytechstack.uk/the-forge) · 个人维护
 
 **多 LLM 竞争+进化育种生成代码的平台，编译器做裁判**
 

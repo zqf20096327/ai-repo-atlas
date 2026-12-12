@@ -1,6 +1,6 @@
 # usepersona-dev/persona
 
-⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/usepersona-dev/persona) · [官网](https://usepersona.dev) · 组织维护
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/usepersona-dev/persona) · [官网](https://usepersona.dev) · 组织维护
 
 **Agent 工厂：把带规则、技能与应用的 AI agent 部署到多渠道**
 

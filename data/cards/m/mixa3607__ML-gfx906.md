@@ -1,6 +1,6 @@
 # mixa3607/ML-gfx906
 
-⭐ 404 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mixa3607/ML-gfx906) · [官网](https://arkprojects.space/wiki/AMD_GFX906) · 个人维护
+⭐ 405 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mixa3607/ML-gfx906) · [官网](https://arkprojects.space/wiki/AMD_GFX906) · 个人维护
 
 **为 AMD gfx906 GPU 提供 ML 软件预构建包**
 

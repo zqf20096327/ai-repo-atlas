@@ -1,10 +1,10 @@
 # langchain4j/langchain4j
 
-⭐ 13,502 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/langchain4j/langchain4j) · [官网](https://docs.langchain4j.dev) · 组织维护
+⭐ 13,502 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/langchain4j/langchain4j) · [官网](https://docs.langchain4j.dev) · 组织维护
 
-**Java 开发者构建 LLM 应用与 agent 的 JVM 框架**
+**Java 开发者在 JVM 上构建 LLM 应用与 agent 的库**
 
-面向 JVM 的开源 Java 库，用于构建由大语言模型驱动的应用与 agent。提供覆盖 20+ LLM 提供商和 40+ 向量存储的统一 API，核心构件包括 AI Services（声明 Java 接口由框架实现）、工具调用与 MCP、RAG 管道、agent 工作流（可暂停/持久化/恢复）、结构化输出、聊天记忆、guardrails、可观测性与测试支持。需 Java 17 或更新版本，与 Quarkus、Spring Boot、Helidon、Micronaut、Jakarta EE 集成，通过 Maven 依赖引入。README 声明其并非 Python LangChain 的移植，API 与发布周期独立。
+面向 JVM 平台的 Java 库，提供覆盖 20+ LLM 提供商与 40+ 向量存储的统一 API，用于构建 LLM 驱动的应用与 agent。关键机制包括：声明 Java 接口由库自动实现的 AI Services、工具调用与 MCP、可定制的 RAG 管线、agent 工作流（可挂起/持久化/恢复）、结构化输出、guardrails、聊天记忆、可观测性与模型即评判的测试支持。需要 Java 17 或更新版本；-beta 模块与 @Experimental API 仍可能变化。多数集成由社区在 langchain4j-community 仓库维护。
 
 ## 筛选速览
 
@@ -25,17 +25,17 @@
 
 ## 能力要点
 
-- 统一 API 覆盖 20+ LLM 提供商与 40+ 向量存储，可切换实现而不改代码
-- AI Services：声明 Java 接口由框架实现，支持结构化输出与流式 token
-- 工具调用与 MCP 服务器工具接入，agent 工作流支持挂起、持久化与恢复
-- RAG 管道从 Easy RAG 到全定制，含文档加载、切分、嵌入与检索
+- 20+ LLM 提供商与 40+ 嵌入向量存储的统一 API，切换无需重写代码
+- AI Services：声明 Java 接口由库实现，方法可返回对象或 token 流
+- 工具调用与 MCP、agent 工作流（顺序/循环/并行、supervisor、A2A）
+- 支持 Quarkus、Spring Boot、Helidon、Micronaut、Jakarta EE 集成
 
 ## 适用场景
 
-- 在 Spring Boot 或 Quarkus 企业 Java 项目中接入大模型能力
-- 用 Java 接口声明式地实现工具调用 agent
-- 为文档构建检索增强生成（RAG）问答流程
-- 在不同 LLM 提供商之间切换而无需重写代码
+- 用 Java 接口快速接入 LLM 并实现工具调用
+- 在 Spring Boot / Quarkus 应用中集成 RAG 与聊天记忆
+- 构建带 guardrails 与可观测性的 LLM agent 工作流
+- 在 JVM 内运行嵌入模型，接入多种向量存储
 
 ## 场景标签
 
@@ -44,8 +44,8 @@
 ## 证据(README 行号)
 
 > L11: LangChain4j is an open-source Java library for building applications and agents powered by large language models
-> L14: - **One API for many providers:** 20+ LLM providers and 40+ embedding (vector) stores. Switch between them without
-> L17:  chat memory, observability and testing support.
+> L19: - **One API for many providers:** 20+ LLM providers and 40+ embedding (vector) stores. Switch between them without
+> L21: - **Building blocks that feel like plain Java:** AI Services, tools, MCP, RAG, agents, guardrails, structured outpu
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8eafcf18840c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `aad5c8e99fb2` · [字段定义](../../DATASET.md)*

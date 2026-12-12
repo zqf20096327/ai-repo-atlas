@@ -1,10 +1,10 @@
 # T8RIN/ImageToolbox
 
-⭐ 16,017 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/T8RIN/ImageToolbox) · 个人维护
+⭐ 16,038 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/T8RIN/ImageToolbox) · 个人维护 · 中文 README
 
-**Android 图像编辑应用：裁剪、滤镜、EXIF、抠图与 AI 增强处理**
+**面向安卓用户的高级图片编辑工具，含裁剪、滤镜、OCR、抠图**
 
-基于 Kotlin 与 Jetpack Compose 的 Android 图像编辑工具，支持批量处理与 600+ 滤镜链（色调、模糊、抖动、扭曲、HDR、LUT 3D 等），覆盖裁剪、EXIF 编辑、背景移除、OCR、二维码扫描、文档扫描等操作。提供 FOSS 与 Market 两种发行版本：FOSS 版不含 Google 依赖，背景移除用 ONNX，Market 版额外提供 ML Kit 的二维码扫描、文档扫描与 RAR 解密。安装途径包括 GitHub Releases APK、Google Play、F-Droid 与 Obtainium，也可克隆源码用 Gradle 构建。
+基于 Kotlin 与 Jetpack Compose 的安卓图像编辑应用，提供裁剪、滤镜链（600+ 滤镜）、EXIF 编辑、背景擦除、OCR、批处理、文档扫描、二维码扫描、红眼去除、去模糊、接缝裁剪、错误级别分析等功能。分 FOSS 与 Market 两个版本：FOSS 版背景擦除用 ONNX、扫描用 OpenCV/Zxing；Market 版额外接入 ML Kit、Junrar、Analytics、Crashlytics 等 Google 依赖。分发渠道包括 GitHub Releases、Google Play、F-Droid 与 Obtainium 的 APK，也可克隆仓库自行构建。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 批量处理与 600+ 滤镜链（含 3D LUT .cube 支持）
-- 基于 ONNX 的自动背景移除（FOSS 版可用）
-- EXIF 编辑、OCR、文档扫描、红眼自动去除
-- 提供 FOSS 与 Market 两种功能矩阵不同的发行版本
+- 600+ 滤镜链与批量处理
+- ONNX 自动背景擦除，Market 版另支持 ML Kit
+- EXIF 编辑、OCR、文档扫描、二维码扫描
+- FOSS 与 Market 双分发渠道（F-Droid/Google Play）
 
 ## 适用场景
 
-- 在手机上批量应用滤镜和裁剪调整照片
-- 移除图片背景或扫描文档
-- 查看和编辑照片的 EXIF 元数据
-- 通过 F-Droid 安装无 Google 依赖的版本
+- 手机上批量裁剪照片并应用滤镜链
+- 擦除照片背景或扫描文档
+- 查看与编辑图片 EXIF 元数据
+- 不装 Google 服务的设备使用 F-Droid 版本处理图片
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 
 > L42: ImageToolbox is a versatile image editing tool designed for efficient photo manipulation. It allows
 > L43: users to crop, apply filters, edit EXIF data, erase backgrounds, and even enhance images with AI.
-> L91: |**Feature**|**FOSS**|**Market**|
+> L94: |Auto Background Remover|ONNX|ONNX, ML Kit|
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6416ba6f6c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9391b943c659` · [字段定义](../../DATASET.md)*

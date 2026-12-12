@@ -1,6 +1,6 @@
 # yusong652/yade-mcp
 
-⭐ 27 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yusong652/yade-mcp) · [官网](https://pypi.org/project/yade-mcp/) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yusong652/yade-mcp) · [官网](https://pypi.org/project/yade-mcp/) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 直接运行 YADE 离散元仿真的服务器**
 

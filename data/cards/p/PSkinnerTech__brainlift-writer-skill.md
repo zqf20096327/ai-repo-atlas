@@ -1,6 +1,6 @@
 # PSkinnerTech/brainlift-writer-skill
 
-⭐ 10 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/PSkinnerTech/brainlift-writer-skill) · 个人维护
+⭐ 11 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/PSkinnerTech/brainlift-writer-skill) · 个人维护
 
 **面向 AI 使用者的 BrainLift 写作技能包：把研究笔记整理成结构化上下文文档**
 

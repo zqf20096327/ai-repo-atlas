@@ -1,6 +1,6 @@
 # MyoHub/myosuite
 
-⭐ 1,320 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/MyoHub/myosuite) · [官网](https://www.myosuite.org) · 组织维护
+⭐ 1,321 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/MyoHub/myosuite) · [官网](https://www.myosuite.org) · 组织维护
 
 **基于 MuJoCo 的肌肉骨骼 RL 环境套件，服务运动控制研究**
 

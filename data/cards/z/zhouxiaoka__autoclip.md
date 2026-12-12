@@ -1,10 +1,10 @@
 # zhouxiaoka/autoclip
 
-⭐ 23,785 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
+⭐ 23,864 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
 
-**本地运行的 AI 长视频自动切片工具，附 MCP 服务器**
+**开源 AI 视频剪辑桌面工具：长视频一键剪成多平台短视频**
 
-开源桌面工具（MIT），将链接、本地视频或直播回放中的播客、访谈、课程等长视频自动剪成竖版/横版短视频，烧录字幕、生成封面与发布文案，导出适配 TikTok、Shorts、Reels、抖音、小红书、B 站等平台。切片与渲染在本机执行，可自带 API key，或搭配 Ollama/LM Studio 与 Whisper/SenseVoice 完全离线运行。提供桌面安装包（Python 与 FFmpeg 内置）、CLI/MCP 接入与 Docker Web 版。Windows 安装包目前未签名。
+将视频链接、本地文件或直播回放自动剪成短视频：识别精彩片段、跟踪说话人、烧录字幕、生成封面与发布文案，导出适配 TikTok/Shorts/Reels/YouTube/抖音/小红书/Bilibili 的成片。切割与渲染在本地完成，无上传与订阅费；LLM 可自带 API key，也可配合 Ollama/LM Studio + Whisper/SenseVoice 全离线运行。提供桌面安装包（Apple Silicon macOS/Windows x64）、uvx/pip 安装的 CLI 与 MCP server、Docker/Web 三种形态，并内置 36 个模板与 AI 风格克隆功能。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 从链接/本地文件/直播回放生成分段短片、字幕、封面与文案
-- MCP 服务器（uvx autoclip-mcp）供 Claude Code、Cursor 等 agent 调用
-- 本地优先：切片与渲染在本机完成，无上传队列与订阅费
-- AI Style Cloner 将参考短片提取为可复用模板包
+- 本地切割渲染，支持自带 key 或 Ollama/LM Studio + Whisper/SenseVoice 全离线运行
+- 内置 MCP server（uvx autoclip-mcp），供 Claude Code/Cursor 等 AI agent 在终端调用剪辑
+- AI 风格克隆：从参考短视频提取排版/配色/动效生成可复用模板包
+- 6 种直播回放来源（OBS/Twitch/YouTube/Kick/Discord/本地录制）与游戏高光检测
 
 ## 适用场景
 
-- 把播客和访谈批量剪成短视频发布到各平台
-- 给直播录像自动切出高光片段
-- 让 AI 编码 agent 通过 MCP 直接在终端切片视频
+- 把播客、访谈、课程长视频批量剪成抖音/Shorts 短视频
+- 直播结束后自动从 OBS/Twitch 回放切出高光片段
+- 让 Claude Code 等 AI agent 通过 MCP 在终端直接完成剪辑任务
+- 为不同社交平台一键复用已生成的成片
 
 ## 场景标签
 
- · 领域:内容创作/视频工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** 
+> L47: Drop in a link, local video, or **live stream replay** — AutoClip finds the best moments, tracks the speaker, burns
 > L49: **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1bb2bef23eae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `20d8fe794a4c` · [字段定义](../../DATASET.md)*

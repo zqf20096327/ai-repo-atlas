@@ -1,6 +1,6 @@
 # NVIDIA/swe-serve
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA/swe-serve) · [官网](https://research.nvidia.com/benchmarks/swe-serve) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/swe-serve) · [官网](https://research.nvidia.com/benchmarks/swe-serve) · 组织维护
 
 **生产推理工程任务基准：53 个源自 SGLang PR 的 agent 评测**
 

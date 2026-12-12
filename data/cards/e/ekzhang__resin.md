@@ -1,6 +1,6 @@
 # ekzhang/resin
 
-⭐ 481 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ekzhang/resin) · 个人维护
+⭐ 482 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ekzhang/resin) · 个人维护
 
 **为开发者提供构建 LLM 推理引擎的组件库**
 

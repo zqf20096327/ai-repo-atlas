@@ -1,6 +1,6 @@
 # hec-ovi/gamentic
 
-⭐ 33 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/hec-ovi/gamentic) · [官网](https://hec-ovi.github.io/gamentic/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/hec-ovi/gamentic) · [官网](https://hec-ovi.github.io/gamentic/) · 组织维护
 
 **自托管本地 AI 地下城 RPG：浏览器游玩，全本地生成文本/图像/语音**
 

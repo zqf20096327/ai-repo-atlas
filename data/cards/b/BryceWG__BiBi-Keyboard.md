@@ -1,6 +1,6 @@
 # BryceWG/BiBi-Keyboard
 
-⭐ 958 · Kotlin · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/BryceWG/BiBi-Keyboard) · [官网](https://bibi.brycewg.com) · 个人维护 · 中文 README
+⭐ 958 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/BryceWG/BiBi-Keyboard) · [官网](https://bibi.brycewg.com) · 个人维护 · 中文 README
 
 **Android 平台基于 LLM 润色与云端/离线 ASR 的语音输入法键盘**
 

@@ -1,6 +1,6 @@
 # appdever01/tokenaires
 
-⭐ 40 · MIT · 推送 2026-11-20 · [GitHub](https://github.com/appdever01/tokenaires) · [官网](https://tokenaires.cc) · 个人维护
+⭐ 40 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/appdever01/tokenaires) · [官网](https://tokenaires.cc) · 个人维护
 
 **按 AI token 消耗量给开发者排名的 CLI 与榜单**
 

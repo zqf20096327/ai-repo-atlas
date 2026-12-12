@@ -1,6 +1,6 @@
 # mit-han-lab/EvolvingInfra
 
-⭐ 239 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mit-han-lab/EvolvingInfra) · [官网](https://inference-rsi.com/) · 组织维护
+⭐ 252 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mit-han-lab/EvolvingInfra) · [官网](https://inference-rsi.com/) · 组织维护
 
 **面向 agent 工作负载的自适应 LLM 推理服务系统**
 

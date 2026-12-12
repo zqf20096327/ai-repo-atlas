@@ -1,6 +1,6 @@
 # KalenHwei/PaperDuet
 
-⭐ 101 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护 · 中文 README
+⭐ 101 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护 · 中文 README
 
 **面向科研人员的本地 AI 论文双语对照阅读与翻译工具**
 

@@ -1,6 +1,6 @@
 # tarunnegi196/100-Days-of-ML-Handwritten-Notes
 
-⭐ 50 · 推送 2026-01-17 · [GitHub](https://github.com/tarunnegi196/100-Days-of-ML-Handwritten-Notes) · [官网](https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH) · 个人维护
+⭐ 51 · 推送 2026-01-17 · [GitHub](https://github.com/tarunnegi196/100-Days-of-ML-Handwritten-Notes) · [官网](https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH) · 个人维护
 
 **跟学 CampusX 机器学习课程的 50 页手写学习笔记**
 

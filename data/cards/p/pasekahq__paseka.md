@@ -1,6 +1,6 @@
 # pasekahq/paseka
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/pasekahq/paseka) · 个人维护
+⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/pasekahq/paseka) · 个人维护
 
 **个人 AI 助手的 agent 生态 Rust 工作区：自管 agent 循环**
 

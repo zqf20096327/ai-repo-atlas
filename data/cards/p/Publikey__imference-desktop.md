@@ -1,6 +1,6 @@
 # Publikey/imference-desktop
 
-⭐ 16 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Publikey/imference-desktop) · [官网](https://imference.com/desktop) · 组织维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Publikey/imference-desktop) · [官网](https://imference.com/desktop) · 组织维护 · 中文 README
 
 **本地 GPU 或云端生成 AI 图像/视频的一键桌面应用**
 

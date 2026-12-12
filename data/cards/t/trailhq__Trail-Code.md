@@ -1,10 +1,10 @@
 # trailhq/Trail-Code
 
-⭐ 11,760 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
+⭐ 11,771 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
 
-**为团队编码 agent 提供共享代码地图与决策记忆的 CLI**
+**为团队编码 agent 提供共享代码图谱与会话记忆的 CLI**
 
-由 npm CLI 安装的本地工具，面向使用 Claude Code、Cursor、Codex 等编码 agent 的开发团队。两部分机制：graft map 用 tree-sitter 在本机解析仓库生成函数/调用者图谱，24 种语言，无需模型与 API key，经 hooks 或 MCP 注入 agent 提示；learnings 从会话中自动保存团队决策，存为可读的 markdown 文件并随代码提交。支持个人/仓库/团队三级存放，trail check 在 PR 前比对学习记录。Node 22.3+ 或 20.16。
+Trail-code（前身为 graft）是一个 CLI 工具，为 Claude Code、Cursor、Codex 等编码 agent 提供两部分能力：一是用 tree-sitter 在本机解析仓库生成的代码图谱（graft map），覆盖文件、函数与调用关系，支持 24 种语言、无模型无 API key；二是 learnings——从用户与 agent 的会话中保存的团队决策与经验，按个人、仓库、团队三级存储。通过 hooks 与 MCP 把图谱内容注入各 agent 的提示。README 自报基准：162 次运行中工具调用减少 46%、时间减少 60%，SWE-bench Verified 50 题解决数从 27 升至 33。需 Node 22.3+，团队工作区功能标注为 soon。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- tree-sitter 解析 24 种语言生成代码调用图谱，无模型、无网络
-- learnings 从会话自动沉淀，随代码提交供团队共享
-- 通过 Claude Code hooks、MCP 工具接入多种编码 agent
-- trail check 在 PR 前标记与既有团队决策冲突的改动
+- tree-sitter 解析的代码图谱：文件/函数/调用关系，24 种语言，确定性、无模型、无网络
+- 从会话中自动保存 learnings，分个人（~/.trail）、仓库（.trail/ 提交）、团队三级
+- 通过 Claude Code hooks、MCP 工具与指令文件接入多种编码 agent
+- trail check 在 PR 前比对仓库 learnings，提示与既有决策冲突的改动
 
 ## 适用场景
 
-- 让新会话的 agent 直接接手团队之前的工作上下文
-- 减少编码 agent 重复探索代码库的 token 与时间开销
-- 团队把代码决策沉淀为文件并随代码提交共享
+- 让 agent 跨会话记住团队在代码上的决策，避免重复探索
+- 新成员的 agent 直接从队友已有的 learnings 起步
+- 在 PR 前检查改动是否推翻了团队此前的决定
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: ### The self-learning context layer for coding agents.
-> L54: 1. **The graft map: your code.** `trail init` parses your repo with tree-sitter into a map of every file, function 
-> L108: - **The right code with every prompt.** In Claude Code, hooks add the matching files and functions to each prompt,
+> L56: 1. **The graft map: your code.** `trail init` parses your repo with tree-sitter into a map of every file, function 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `5a68ea0b0dbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f61ee66e7dff` · [字段定义](../../DATASET.md)*

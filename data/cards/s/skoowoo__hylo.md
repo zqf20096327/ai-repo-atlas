@@ -1,6 +1,6 @@
 # skoowoo/hylo
 
-⭐ 114 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
+⭐ 114 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
 
 **内置个人 AI 的本地笔记应用：把笔记编译成 AI 可用上下文**
 

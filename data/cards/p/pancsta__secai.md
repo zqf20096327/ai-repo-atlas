@@ -1,6 +1,6 @@
 # pancsta/secai
 
-⭐ 93 · Go · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/pancsta/secai) · [官网](https://ai-gents.work) · 个人维护
+⭐ 93 · Go · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/pancsta/secai) · [官网](https://ai-gents.work) · 个人维护
 
 **Golang 本地优先 AI agent/工作流框架，含嵌入式开发工具**
 

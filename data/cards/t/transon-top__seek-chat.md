@@ -1,6 +1,6 @@
 # transon-top/seek-chat
 
-⭐ 3 · Dart · MIT · 推送 2026-12-04 · [GitHub](https://github.com/transon-top/seek-chat) · 个人维护 · 中文 README
+⭐ 3 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/transon-top/seek-chat) · 个人维护 · 中文 README
 
 **Android 上的 DeepSeek 聊天客户端：自备 API Key、无遥测**
 

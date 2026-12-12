@@ -1,6 +1,6 @@
 # earthwalker17/MiniDSH
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/earthwalker17/MiniDSH) · [官网](https://www.npmjs.com/package/minidsh) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/earthwalker17/MiniDSH) · [官网](https://www.npmjs.com/package/minidsh) · 个人维护
 
 **本地优先的极简编码 agent 运行框架，面向终端与浏览器**
 

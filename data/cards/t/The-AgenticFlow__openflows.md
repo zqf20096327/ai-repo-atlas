@@ -1,6 +1,6 @@
 # The-AgenticFlow/openflows
 
-⭐ 51 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/The-AgenticFlow/openflows) · [官网](https://openflows.dev) · 组织维护
+⭐ 51 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/The-AgenticFlow/openflows) · [官网](https://openflows.dev) · 组织维护
 
 **自托管 AI 开发团队：把 GitHub issue 自动变成已审查的 PR**
 

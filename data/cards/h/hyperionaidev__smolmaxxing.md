@@ -1,6 +1,6 @@
 # hyperionaidev/smolmaxxing
 
-⭐ 1,237 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
+⭐ 1,246 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
 
 **在电视盒/旧手机等极小硬件上运行大模型的 llama.cpp 补丁集**
 

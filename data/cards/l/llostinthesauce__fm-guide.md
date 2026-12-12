@@ -1,6 +1,6 @@
 # llostinthesauce/fm-guide
 
-⭐ 10 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/llostinthesauce/fm-guide) · 个人维护
+⭐ 11 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/llostinthesauce/fm-guide) · 个人维护
 
 **macOS 27 内置 fm Foundation Models CLI 的实战使用指南**
 

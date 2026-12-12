@@ -1,6 +1,6 @@
 # marcoaapfortes/Mantic.sh
 
-⭐ 552 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/marcoaapfortes/Mantic.sh) · [官网](https://www.npmjs.com/package/mantic.sh) · 个人维护
+⭐ 551 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/marcoaapfortes/Mantic.sh) · [官网](https://www.npmjs.com/package/mantic.sh) · 个人维护
 
 **为 AI agent 提供的相关性优先的结构化代码搜索/MCP 服务器**
 

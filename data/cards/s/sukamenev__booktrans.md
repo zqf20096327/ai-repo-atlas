@@ -1,6 +1,6 @@
 # sukamenev/booktrans
 
-⭐ 60 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
 
 **整本书翻译流水线 CLI： scout→翻译→编辑→校验一次完成**
 

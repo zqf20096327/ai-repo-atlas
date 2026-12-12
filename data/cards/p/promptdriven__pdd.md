@@ -1,10 +1,10 @@
 # promptdriven/pdd
 
-⭐ 1,444 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
+⭐ 1,468 · Markdown · MIT · 推送 2026-12-12 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
 
-**开发者以提示词为源的工作流工具：先验证提示再生成代码**
+**让开发者用提示词作为源、先验证行为再生成代码的工具**
 
-Prompt Driven Development 提供 pdd-cli，让提示词文件作为源、代码作为生成产物：在 Claude Code、Codex 等 coding agent 内运行，先从提示生成可点击预览（应用/CLI/API），调整提示后再由 agent 生成代码并自动校验其与提示一致，可开启 PR。提供 npm 与 Python（uv/pip）安装途径，npm 需 Node.js 16+；本地使用无需账号，实时预览需在 promptdriven.ai 登录。另含 Autopilot 自动处理 GitHub issues、pdd doctor 排障命令。
+PDD（Prompt Driven Development）将提示文件视为源代码，代码作为生成产物：开发者在 Claude Code、Codex 或 Antigravity 等编码代理中运行提示，先生成可点击的实时预览来验证行为，确认后由代理生成代码并自动校验代码与提示一致，可开 PR。通过 npm 或 PyPI 安装 pdd-cli，本地使用无需账号，实时预览登录可选；npm 安装需 Node.js 22.16 以上。附用法、提示词指南、7 命令 CLI 参考及 Autopilot 自动处理 GitHub issue 等文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Prompt Driven Development 提供 pdd-cli，让提示词文件作为源、代码�
 
 ## 能力要点
 
-- 提示词为源、代码为生成产物的工作流
-- 编码前从提示生成可交互预览并调整
-- 自动校验生成代码与提示一致，可开 PR
-- Autopilot 自动处理 GitHub issues；pdd doctor 排障
+- 提示词即源、代码为生成产物的开发方法与 CLI
+- 在编码代理内运行，编写代码前提供实时行为预览
+- 自动校验生成代码与提示一致并可开 PR
+- Autopilot 可自动处理 GitHub issue
 
 ## 适用场景
 
-- 写代码前先从提示词预览和验证应用行为
-- 在 Claude Code/Codex 工作流中以提示驱动开发
-- 让工具自动处理仓库中的 GitHub issues
+- 写代码前先通过提示词预览验证应用、CLI 或 API 行为
+- 在 Claude Code/Codex 工作流中生成并校验代码
+- 减少错误思路导致的反复重写与评审循环
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ Prompt Driven Development 提供 pdd-cli，让提示词文件作为源、代码�
 ## 证据(README 行号)
 
 > L8:  PDD runs inside Claude Code, Codex, and Antigravity — program and verify behavior in plain English prompts before g
-> L24: - **Prove the real code:** Prompts stay the source of truth, and automated checks verify your code matches the prom
 > L42:  Or run in your terminal: <code>npm install -g @promptdriven/pdd &amp;&amp; pdd setup</code> · Python/PyPI: <code>u
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `25a1c81d8e26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e736d339da85` · [字段定义](../../DATASET.md)*

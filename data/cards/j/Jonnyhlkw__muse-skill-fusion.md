@@ -1,6 +1,6 @@
 # Jonnyhlkw/muse-skill-fusion
 
-⭐ 5 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Jonnyhlkw/muse-skill-fusion) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jonnyhlkw/muse-skill-fusion) · 个人维护 · 中文 README
 
 **把多个开源工具合并升级为一个更强 Agent 技能的方法论**
 

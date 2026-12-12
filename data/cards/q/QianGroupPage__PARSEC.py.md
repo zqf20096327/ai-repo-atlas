@@ -1,6 +1,6 @@
 # QianGroupPage/PARSEC.py
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/QianGroupPage/PARSEC.py) · [官网](https://onlinelibrary.wiley.com/doi/10.1002/jcc.70482) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/QianGroupPage/PARSEC.py) · [官网](https://onlinelibrary.wiley.com/doi/10.1002/jcc.70482) · 组织维护
 
 **Python 实现的孤立体系实空间 Kohn-Sham DFT 求解器**
 

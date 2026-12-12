@@ -1,6 +1,6 @@
 # metaspartan/RAD
 
-⭐ 9 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
 
 **面向 AMD/NVIDIA GPU 的 Rust+ROCm/HIP LLM 推理引擎**
 

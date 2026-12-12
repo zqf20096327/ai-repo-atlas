@@ -1,6 +1,6 @@
 # QwenLM/Qwen-MM-Plugins
 
-⭐ 3,235 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenLM/Qwen-MM-Plugins) · 组织维护 · 中文 README
+⭐ 3,238 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenLM/Qwen-MM-Plugins) · 组织维护 · 中文 README
 
 **让任意 agent harness 具备原生多模态能力的 Qwen 插件集**
 

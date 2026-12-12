@@ -1,6 +1,6 @@
 # RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning
 
-⭐ 125 · Shell · 推送 2026-06-04 · [GitHub](https://github.com/RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning) · 个人维护
+⭐ 126 · Shell · 推送 2026-06-04 · [GitHub](https://github.com/RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning) · 个人维护
 
 **面向真实场景的半监督学习论文清单（类别不平衡/开集/开放世界）**
 

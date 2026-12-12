@@ -1,6 +1,6 @@
 # Layfate/StyleDNA
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Layfate/StyleDNA) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Layfate/StyleDNA) · 个人维护
 
 **把参考图分析为可复用 AI 风格技能的本地桌面应用**
 

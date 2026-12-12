@@ -1,6 +1,6 @@
 # elevenlabs/cli
 
-⭐ 116 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
+⭐ 116 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
 
 **面向开发者的 ElevenLabs 平台 CLI：全 API 接入与 Agents as Code 管理**
 

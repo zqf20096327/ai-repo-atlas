@@ -1,6 +1,6 @@
 # scverse/anndata
 
-⭐ 791 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/scverse/anndata) · [官网](http://anndata.scverse.org) · 组织维护
+⭐ 793 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/scverse/anndata) · [官网](http://anndata.scverse.org) · 组织维护
 
 **单细胞组学带注释数据矩阵的 Python 存储与操作包**
 

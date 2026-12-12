@@ -1,6 +1,6 @@
 # Artificial-Intelligence-HSBI-TDU/KI-Vorlesung
 
-⭐ 20 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung) · [官网](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung-W26) · 组织维护
+⭐ 20 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung) · [官网](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung-W26) · 组织维护
 
 **大学人工智能课程讲义：开放教学资源**
 

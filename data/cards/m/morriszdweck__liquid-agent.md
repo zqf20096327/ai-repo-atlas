@@ -1,6 +1,6 @@
 # morriszdweck/liquid-agent
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
 
 **macOS/Linux 本地运行的隐私 AI 代理，模型完全离线执行**
 

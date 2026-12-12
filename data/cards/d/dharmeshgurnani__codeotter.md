@@ -1,6 +1,6 @@
 # dharmeshgurnani/codeotter
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
 
 **自托管 AI 代码审查平台：为 PR 打分并设合并门禁**
 

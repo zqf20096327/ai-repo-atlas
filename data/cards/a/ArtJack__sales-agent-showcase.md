@@ -1,6 +1,6 @@
 # ArtJack/sales-agent-showcase
 
-⭐ 31 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ArtJack/sales-agent-showcase) · [官网](https://artjeck.com/work/sales) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ArtJack/sales-agent-showcase) · [官网](https://artjeck.com/work/sales) · 个人维护
 
 **给开发者的多市场转售自动化架构净化展示仓**
 

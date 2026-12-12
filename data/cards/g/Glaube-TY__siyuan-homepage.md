@@ -1,6 +1,6 @@
 # Glaube-TY/siyuan-homepage
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Glaube-TY/siyuan-homepage) · [官网](https://glaube-ty.top/sites/siyuan-homepage/index.html) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Glaube-TY/siyuan-homepage) · [官网](https://glaube-ty.top/sites/siyuan-homepage/index.html) · 个人维护 · 中文 README
 
 **为思源笔记用户提供可自由组合的首页信息聚合插件**
 

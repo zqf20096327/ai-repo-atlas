@@ -1,6 +1,6 @@
 # IJONIS/geo-lint
 
-⭐ 42 · TypeScript · MIT · 推送 2026-03-19 · [GitHub](https://github.com/IJONIS/geo-lint) · [官网](https://ijonis.com) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-03-19 · [GitHub](https://github.com/IJONIS/geo-lint) · [官网](https://ijonis.com) · 个人维护
 
 **面向 AI agent 的 GEO/SEO 内容检查器（97 条规则，可自动修复循环）**
 

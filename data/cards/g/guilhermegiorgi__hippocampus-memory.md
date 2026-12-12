@@ -1,6 +1,6 @@
 # guilhermegiorgi/hippocampus-memory
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/guilhermegiorgi/hippocampus-memory) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/guilhermegiorgi/hippocampus-memory) · 个人维护
 
 **给 AI 代理提供共享 Markdown 记忆的 MCP/REST 服务**
 

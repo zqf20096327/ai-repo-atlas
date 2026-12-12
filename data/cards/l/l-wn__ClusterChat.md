@@ -1,6 +1,6 @@
 # l-wn/ClusterChat
 
-⭐ 63 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
+⭐ 64 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
 **把一群人的 GPU 拼成浏览器里共享的一个 27B 模型**
 

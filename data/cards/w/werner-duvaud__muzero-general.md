@@ -1,6 +1,6 @@
 # werner-duvaud/muzero-general
 
-⭐ 2,885 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/werner-duvaud/muzero-general) · [官网](https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation) · 个人维护
+⭐ 2,884 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/werner-duvaud/muzero-general) · [官网](https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation) · 个人维护
 
 **给研究者的 MuZero 教学级 PyTorch 实现，可接入 Gymnasium 环境训练**
 

@@ -1,6 +1,6 @@
 # opsllama/opsllama
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
 
 **本地模型驱动的 Kubernetes/AWS SRE 诊断 CLI**
 

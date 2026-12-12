@@ -1,6 +1,6 @@
 # arminfabritzek/WatchMyBirds
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/arminfabritzek/WatchMyBirds) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/arminfabritzek/WatchMyBirds) · 个人维护
 
 **从摄像头实时检测与分类鸟类的自托管监控应用**
 

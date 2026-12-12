@@ -1,6 +1,6 @@
 # kieranjwood/deepm
 
-⭐ 26 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/deepm) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/deepm) · 组织维护
 
 **复现论文的宏观期货组合管理深度学习模型代码**
 

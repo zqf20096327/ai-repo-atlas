@@ -1,6 +1,6 @@
 # WebCoderT/olua
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
 
 **AI 全程编写代码的 2D 网页 RPG 三端开源实现**
 

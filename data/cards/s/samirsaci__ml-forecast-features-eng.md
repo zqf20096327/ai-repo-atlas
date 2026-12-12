@@ -1,6 +1,6 @@
 # samirsaci/ml-forecast-features-eng
 
-⭐ 75 · Jupyter Notebook · 推送 2026-09-17 · [GitHub](https://github.com/samirsaci/ml-forecast-features-eng) · [官网](https://www.samirsaci.com/machine-learning-for-retail-sales-forecasting-features-engineering/) · 个人维护
+⭐ 74 · Jupyter Notebook · 推送 2026-09-17 · [GitHub](https://github.com/samirsaci/ml-forecast-features-eng) · [官网](https://www.samirsaci.com/machine-learning-for-retail-sales-forecasting-features-engineering/) · 个人维护
 
 **零售销量预测的特征工程分析 Jupyter 教程**
 

@@ -1,6 +1,6 @@
 # rasidi3112/pondok-ai
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rasidi3112/pondok-ai) · [官网](https://www.npmjs.com/package/pondok-ai) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rasidi3112/pondok-ai) · [官网](https://www.npmjs.com/package/pondok-ai) · 个人维护
 
 **一条命令在本地搭建私有 AI 全栈（Ollama+Open WebUI+RAG+API）**
 

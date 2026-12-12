@@ -1,6 +1,6 @@
 # ThinkFlowLab/agentdescent
 
-⭐ 218 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
+⭐ 218 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
 
 **并行自进化 agent 框架：以 diff 为梯度迭代提示词与技能**
 

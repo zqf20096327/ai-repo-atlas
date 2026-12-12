@@ -1,6 +1,6 @@
 # raysonmeng/agent-bridge
 
-⭐ 445 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/raysonmeng/agent-bridge) · [官网](https://raysonmeng.github.io/agent-bridge/) · 个人维护 · 中文 README
+⭐ 445 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/raysonmeng/agent-bridge) · [官网](https://raysonmeng.github.io/agent-bridge/) · 个人维护 · 中文 README
 
 **让 Claude Code 与 Codex 在同一会话双向协作的本地桥接工具**
 

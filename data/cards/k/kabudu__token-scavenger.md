@@ -1,6 +1,6 @@
 # kabudu/token-scavenger
 
-⭐ 14 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kabudu/token-scavenger) · [官网](https://kabudu.github.io/token-scavenger/) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kabudu/token-scavenger) · [官网](https://kabudu.github.io/token-scavenger/) · 个人维护
 
 **自托管 OpenAI 兼容 LLM 路由器：优先本地与免费额度**
 

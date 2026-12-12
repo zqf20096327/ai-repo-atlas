@@ -1,6 +1,6 @@
 # EL4CTEO/godot-skills
 
-⭐ 79 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/EL4CTEO/godot-skills) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/EL4CTEO/godot-skills) · 个人维护
 
 **为 AI 编码 agent 提供 27 个 Godot 4.7 技能包**
 

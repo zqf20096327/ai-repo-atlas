@@ -1,6 +1,6 @@
 # synergyai-nl/svelte-langgraph
 
-⭐ 14 · TypeScript · Unlicense · 推送 2026-12-04 · [GitHub](https://github.com/synergyai-nl/svelte-langgraph) · [官网](https://svelte-langgraph-demo.synergyai.nl/) · 组织维护
+⭐ 14 · TypeScript · Unlicense · 推送 2026-12-11 · [GitHub](https://github.com/synergyai-nl/svelte-langgraph) · [官网](https://svelte-langgraph-demo.synergyai.nl/) · 组织维护
 
 **LangGraph agent 的 SvelteKit 前端与 Aegra 服务端全栈模板**
 

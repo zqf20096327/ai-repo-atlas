@@ -1,6 +1,6 @@
 # featureform/featureform
 
-⭐ 1,987 · Go · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/featureform/featureform) · [官网](https://www.featureform.com) · 组织维护
+⭐ 1,988 · Go · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/featureform/featureform) · [官网](https://www.featureform.com) · 组织维护
 
 **把现有数据基础设施编排成特征存储的虚拟特征平台**
 

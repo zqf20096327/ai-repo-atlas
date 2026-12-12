@@ -1,6 +1,6 @@
 # softprobe/openjob
 
-⭐ 3 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/softprobe/openjob) · [官网](https://openjob.softprobe.ai) · 组织维护
+⭐ 3 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/softprobe/openjob) · [官网](https://openjob.softprobe.ai) · 组织维护
 
 **供 AI agent 读取的公开职位数据库与招聘板**
 

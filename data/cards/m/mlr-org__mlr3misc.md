@@ -1,6 +1,6 @@
 # mlr-org/mlr3misc
 
-⭐ 13 · R · LGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/mlr-org/mlr3misc) · [官网](https://mlr3misc.mlr-org.com) · 组织维护
+⭐ 13 · R · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/mlr-org/mlr3misc) · [官网](https://mlr3misc.mlr-org.com) · 组织维护
 
 **mlr3 生态的 R 辅助函数工具包**
 

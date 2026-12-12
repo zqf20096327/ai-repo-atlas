@@ -1,6 +1,6 @@
 # autonomous-ai/lampOS
 
-⭐ 609 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/autonomous-ai/lampOS) · [官网](autonomous.ai/lamp) · 组织维护
+⭐ 611 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/autonomous-ai/lampOS) · [官网](autonomous.ai/lamp) · 组织维护
 
 **给桌面小台灯机器人的开发者 SDK 与操作系统，让灯能感知、说话、行动**
 

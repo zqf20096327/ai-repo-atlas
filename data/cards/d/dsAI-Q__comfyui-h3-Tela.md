@@ -1,6 +1,6 @@
 # dsAI-Q/comfyui-h3-Tela
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dsAI-Q/comfyui-h3-Tela) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dsAI-Q/comfyui-h3-Tela) · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 MiniMax-H3 视频生成的封装插件**
 

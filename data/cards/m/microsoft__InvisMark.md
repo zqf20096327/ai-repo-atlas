@@ -1,6 +1,6 @@
 # microsoft/InvisMark
 
-⭐ 67 · Jupyter Notebook · MIT · 推送 2026-04-13 · [GitHub](https://github.com/microsoft/InvisMark) · 组织维护
+⭐ 68 · Jupyter Notebook · MIT · 推送 2026-04-13 · [GitHub](https://github.com/microsoft/InvisMark) · 组织维护
 
 **AI 生成图像的不可见鲁棒水印方法论文代码**
 

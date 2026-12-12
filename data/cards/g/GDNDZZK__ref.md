@@ -1,6 +1,6 @@
 # GDNDZZK/ref
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/GDNDZZK/ref) · 个人维护 · 中文 README
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/GDNDZZK/ref) · 个人维护 · 中文 README
 
 **给开发者的多会话 Rust 编码代理：服务端与终端/桌面/网页三端界面解耦**
 

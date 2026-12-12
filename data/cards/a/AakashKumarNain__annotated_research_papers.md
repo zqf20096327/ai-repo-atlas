@@ -1,6 +1,6 @@
 # AakashKumarNain/annotated_research_papers
 
-⭐ 2,808 · MIT · 推送 2026-08-29 · [GitHub](https://github.com/AakashKumarNain/annotated_research_papers) · 个人维护
+⭐ 2,807 · MIT · 推送 2026-08-29 · [GitHub](https://github.com/AakashKumarNain/annotated_research_papers) · 个人维护
 
 **深度学习研究论文的批注共享库，帮助读者理解论文**
 

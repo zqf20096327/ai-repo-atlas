@@ -1,6 +1,6 @@
 # bhanuprassad/lifefetch
 
-⭐ 6 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bhanuprassad/lifefetch) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bhanuprassad/lifefetch) · 个人维护
 
 **Linux/macOS CLI 工具：评估硬件寿命与本地 LLM/游戏运行能力**
 

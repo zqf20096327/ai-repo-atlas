@@ -1,6 +1,6 @@
 # Lightning-AI/torchmetrics
 
-⭐ 2,486 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Lightning-AI/torchmetrics) · [官网](https://lightning.ai/docs/torchmetrics/) · 组织维护
+⭐ 2,487 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Lightning-AI/torchmetrics) · [官网](https://lightning.ai/docs/torchmetrics/) · 组织维护
 
 **为 PyTorch 开发者提供 100+ 机器学习指标实现与自定义 API**
 

@@ -1,6 +1,6 @@
 # ranausmanai/AgentBridge
 
-⭐ 22 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/ranausmanai/AgentBridge) · [官网](https://agentbridge.cc) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/ranausmanai/AgentBridge) · [官网](https://agentbridge.cc) · 个人维护
 
 **把任意 OpenAPI API 快速变为 AI agent 可调用的桥接工具**
 

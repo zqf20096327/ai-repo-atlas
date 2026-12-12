@@ -1,6 +1,6 @@
 # PyModel/verdict
 
-⭐ 120 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/PyModel/verdict) · [官网](https://verdict.pymodel.com/) · 组织维护
+⭐ 121 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/PyModel/verdict) · [官网](https://verdict.pymodel.com/) · 组织维护
 
 **在 Apple silicon 上本地运行 Decider 决策模型的 macOS 菜单栏应用**
 

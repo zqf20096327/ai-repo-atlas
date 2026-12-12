@@ -1,6 +1,6 @@
 # pantalytics/odoo-mcp-pro
 
-⭐ 98 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
+⭐ 99 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
 
 **将 AI 助手接入 Odoo ERP 的 MCP 连接器，用自然语言管理业务数据**
 

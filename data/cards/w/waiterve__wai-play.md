@@ -1,6 +1,6 @@
 # waiterve/wai-play
 
-⭐ 258 · Python · 推送 2026-08-31 · [GitHub](https://github.com/waiterve/wai-play) · 个人维护 · 中文 README
+⭐ 259 · Python · 推送 2026-08-31 · [GitHub](https://github.com/waiterve/wai-play) · 个人维护 · 中文 README
 
 **AI 自动试玩网页游戏并产出评分与优化建议的 Agent 平台**
 

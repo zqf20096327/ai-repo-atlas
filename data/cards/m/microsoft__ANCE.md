@@ -1,6 +1,6 @@
 # microsoft/ANCE
 
-⭐ 393 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/microsoft/ANCE) · 组织维护
+⭐ 392 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/microsoft/ANCE) · 组织维护
 
 **密集检索训练算法代码：用 ANN 索引构造负例训练 BERT 检索模型**
 

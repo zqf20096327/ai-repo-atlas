@@ -1,6 +1,6 @@
 # fraunhoferportugal/tsfel
 
-⭐ 1,123 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/fraunhoferportugal/tsfel) · [官网](https://tsfel.readthedocs.io) · 组织维护
+⭐ 1,123 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/fraunhoferportugal/tsfel) · [官网](https://tsfel.readthedocs.io) · 组织维护
 
 **时序特征提取 Python 库：统计/时域/频谱/分域 65+ 特征**
 

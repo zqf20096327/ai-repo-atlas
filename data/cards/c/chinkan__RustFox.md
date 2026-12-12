@@ -1,6 +1,6 @@
 # chinkan/RustFox
 
-⭐ 17 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
 
 **自托管的 Telegram AI 助手：Rust 单二进制，带沙箱工具与记忆**
 

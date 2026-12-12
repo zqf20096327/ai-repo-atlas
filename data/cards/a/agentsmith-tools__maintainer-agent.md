@@ -1,6 +1,6 @@
 # agentsmith-tools/maintainer-agent
 
-⭐ 78 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
+⭐ 80 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
 
 **给开源仓库的无人值守 AI 维护者：审 PR、发 issue、按证据合并**
 

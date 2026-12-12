@@ -1,6 +1,6 @@
 # rawmahn/brain-core
 
-⭐ 15 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rawmahn/brain-core) · [官网](https://github.com/rawmahn/brain-core#start-a-workspace) · 个人维护
+⭐ 15 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rawmahn/brain-core) · [官网](https://github.com/rawmahn/brain-core#start-a-workspace) · 个人维护
 
 **把记忆、仓库与任务队列集中在一个自有 Git 仓库的 AI agent 指挥中心**
 

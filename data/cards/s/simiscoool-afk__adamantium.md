@@ -1,6 +1,6 @@
 # simiscoool-afk/adamantium
 
-⭐ 3 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/simiscoool-afk/adamantium) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/simiscoool-afk/adamantium) · 个人维护
 
 **面向消费级 NVIDIA 卡的本地推理引擎：在 Ada/Ampere 上运行 Qwen3.8-Flash-Next**
 

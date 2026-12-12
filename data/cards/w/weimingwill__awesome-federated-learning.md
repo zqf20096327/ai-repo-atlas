@@ -1,6 +1,6 @@
 # weimingwill/awesome-federated-learning
 
-⭐ 737 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/weimingwill/awesome-federated-learning) · [官网](https://github.com/EasyFL-AI/EasyFL) · 个人维护
+⭐ 737 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/weimingwill/awesome-federated-learning) · [官网](https://github.com/EasyFL-AI/EasyFL) · 个人维护
 
 **联邦学习资料策展清单：博客/论文/视频/框架汇总**
 

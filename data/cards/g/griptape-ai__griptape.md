@@ -1,6 +1,6 @@
 # griptape-ai/griptape
 
-⭐ 2,595 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/griptape-ai/griptape) · [官网](https://www.griptape.ai) · 组织维护
+⭐ 2,596 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/griptape-ai/griptape) · [官网](https://www.griptape.ai) · 组织维护
 
 **面向开发者的 Python 生成式 AI 应用框架**
 

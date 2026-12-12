@@ -1,6 +1,6 @@
 # extropic-ai/thrml
 
-⭐ 1,180 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/extropic-ai/thrml) · [官网](https://docs.thrml.ai/en/latest/) · 组织维护
+⭐ 1,181 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/extropic-ai/thrml) · [官网](https://docs.thrml.ai/en/latest/) · 组织维护
 
 **面向概率图模型的 JAX 库：构建与块吉布斯采样**
 

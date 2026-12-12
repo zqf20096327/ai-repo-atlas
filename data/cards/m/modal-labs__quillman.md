@@ -1,6 +1,6 @@
 # modal-labs/quillman
 
-⭐ 1,216 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modal-labs/quillman) · [官网](https://modal.com/docs/examples/llm-voice-chat) · 组织维护
+⭐ 1,217 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modal-labs/quillman) · [官网](https://modal.com/docs/examples/llm-voice-chat) · 组织维护
 
 **基于 Moshi 语音大模型的全双工语音聊天应用**
 

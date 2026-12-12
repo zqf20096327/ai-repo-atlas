@@ -1,6 +1,6 @@
 # snoworwind/pocket-harness-ohos
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/snoworwind/pocket-harness-ohos) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/snoworwind/pocket-harness-ohos) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 编码 Agent 搬进 HarmonyOS 手机的原生壳**
 

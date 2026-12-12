@@ -1,6 +1,6 @@
 # HimanshuMohanty-Git24/kumokg
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/HimanshuMohanty-Git24/kumokg) · [官网](https://himanshumohanty-git24.github.io/kumokg/) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/HimanshuMohanty-Git24/kumokg) · [官网](https://himanshumohanty-git24.github.io/kumokg/) · 个人维护
 
 **为编码 agent 构建带出处校验和人工审核的知识图谱**
 

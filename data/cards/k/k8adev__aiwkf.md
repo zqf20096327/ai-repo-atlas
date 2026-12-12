@@ -1,6 +1,6 @@
 # k8adev/aiwkf
 
-⭐ 28 · Shell · 推送 2026-11-13 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
+⭐ 28 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
 
 **个人维护的 Claude Code 代理/技能/插件集合，兼容 Codex**
 

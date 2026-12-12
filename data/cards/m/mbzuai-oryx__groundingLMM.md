@@ -1,6 +1,6 @@
 # mbzuai-oryx/groundingLMM
 
-⭐ 970 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/groundingLMM) · [官网](https://grounding-anything.com) · 组织维护
+⭐ 969 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/groundingLMM) · [官网](https://grounding-anything.com) · 组织维护
 
 **像素级视觉定位大模型：生成对话并输出分割掩码**
 

@@ -1,6 +1,6 @@
 # ptn1411/skill
 
-⭐ 337 · Python · 推送 2026-11-28 · [GitHub](https://github.com/ptn1411/skill) · [官网](https://ptn1411.github.io/skill/skill_playbook.html) · 个人维护
+⭐ 338 · Python · 推送 2026-11-28 · [GitHub](https://github.com/ptn1411/skill) · [官网](https://ptn1411.github.io/skill/skill_playbook.html) · 个人维护
 
 **为 AI agent 提供授权范围内软件安全审计的技能与 CLI 工具集**
 

@@ -1,6 +1,6 @@
 # onlyphantom/llm-python
 
-⭐ 932 · Jupyter Notebook · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onlyphantom/llm-python) · [官网](https://www.youtube.com/playlist?list=PLXsFtK46HZxUQERRbOmuGoqbMD-KWLkOS) · 个人维护
+⭐ 931 · Jupyter Notebook · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onlyphantom/llm-python) · [官网](https://www.youtube.com/playlist?list=PLXsFtK46HZxUQERRbOmuGoqbMD-KWLkOS) · 个人维护
 
 **面向学习者的 LLM 应用与 Agent 开发教程代码集**
 

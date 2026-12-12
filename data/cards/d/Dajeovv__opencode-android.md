@@ -1,6 +1,6 @@
 # Dajeovv/opencode-android
 
-⭐ 71 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Dajeovv/opencode-android) · [官网](https://github.com/Dajeovv/opencode-android/releases/latest) · 个人维护
+⭐ 72 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Dajeovv/opencode-android) · [官网](https://github.com/Dajeovv/opencode-android/releases/latest) · 个人维护
 
 **在 Android 手机上原生运行 opencode 编码代理的非官方客户端**
 

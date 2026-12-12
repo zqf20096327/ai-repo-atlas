@@ -1,6 +1,6 @@
 # MrPeppersDev/agent-infrastructure-landscape
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MrPeppersDev/agent-infrastructure-landscape) · [官网](https://mrpeppersdev.github.io/agent-infrastructure-landscape/) · 个人维护
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/MrPeppersDev/agent-infrastructure-landscape) · [官网](https://mrpeppersdev.github.io/agent-infrastructure-landscape/) · 个人维护
 
 **为构建 agent 系统的开发者提供带引证的基础设施选型目录**
 

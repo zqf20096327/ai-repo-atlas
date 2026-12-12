@@ -1,6 +1,6 @@
 # metask-ai/metacodes
 
-⭐ 17 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护
+⭐ 17 · Zig · MIT · 推送 2026-12-12 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护
 
 **可嵌入任意宿主的 Zig 编码 agent 运行框架与 CLI**
 

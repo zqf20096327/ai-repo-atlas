@@ -1,6 +1,6 @@
 # hilmifuadi/ai-skills
 
-⭐ 3 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hilmifuadi/ai-skills) · 个人维护
+⭐ 3 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hilmifuadi/ai-skills) · 个人维护
 
 **面向消费者的二手 PC/手机比价选购 agent 技能包**
 

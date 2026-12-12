@@ -1,6 +1,6 @@
 # thesysdev/openui
 
-⭐ 22,541 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/thesysdev/openui) · [官网](https://www.openui.com) · 组织维护
+⭐ 22,873 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/thesysdev/openui) · [官网](https://www.openui.com) · 组织维护
 
 **生成式 UI 开源标准：让 LLM 流式输出结构化可交互 UI**
 

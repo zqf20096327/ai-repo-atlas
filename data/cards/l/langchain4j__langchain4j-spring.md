@@ -1,6 +1,6 @@
 # langchain4j/langchain4j-spring
 
-⭐ 392 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/langchain4j/langchain4j-spring) · [官网](https://docs.langchain4j.dev/tutorials/spring-boot-integration) · 组织维护
+⭐ 392 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langchain4j/langchain4j-spring) · [官网](https://docs.langchain4j.dev/tutorials/spring-boot-integration) · 组织维护
 
 **Spring Boot starters：以 Spring Bean 方式接入 LangChain4j**
 

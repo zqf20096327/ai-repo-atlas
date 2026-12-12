@@ -1,6 +1,6 @@
 # jmaczan/torch-webgpu
 
-⭐ 28 · C++ · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
+⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
 
 **PyTorch 的 WebGPU 编译器与运行时后端，可运行 LLM**
 

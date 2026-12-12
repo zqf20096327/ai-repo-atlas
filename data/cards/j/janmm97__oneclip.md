@@ -1,6 +1,6 @@
 # janmm97/oneclip
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/janmm97/oneclip) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/janmm97/oneclip) · 个人维护
 
 **本地运行的 AI 视频剪辑 CLI：从长视频找出高光并生成竖屏短视频**
 

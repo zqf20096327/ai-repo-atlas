@@ -1,6 +1,6 @@
 # ToryPan/ask-open-webui-everywhere
 
-⭐ 50 · JavaScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/ToryPan/ask-open-webui-everywhere) · 个人维护
+⭐ 51 · JavaScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/ToryPan/ask-open-webui-everywhere) · 个人维护
 
 **将 Open WebUI 嵌入浏览器侧栏、随时对网页提问的扩展**
 

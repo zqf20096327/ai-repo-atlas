@@ -1,6 +1,6 @@
 # ZaxbyHub/opencode-swarm
 
-⭐ 557 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZaxbyHub/opencode-swarm) · 组织维护
+⭐ 558 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZaxbyHub/opencode-swarm) · 组织维护
 
 **OpenCode 插件：架构师智能体分派编码任务并做质量门禁**
 

@@ -1,6 +1,6 @@
 # ax-llm/ax
 
-⭐ 3,003 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ax-llm/ax) · [官网](http://axllm.dev) · 个人维护
+⭐ 3,006 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ax-llm/ax) · [官网](http://axllm.dev) · 个人维护
 
 **TypeScript 优先的 DSPy 编程模型，跨多语言构建 LLM 应用**
 

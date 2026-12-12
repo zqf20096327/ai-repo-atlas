@@ -1,6 +1,6 @@
 # edgar4/yada
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/edgar4/yada) · [官网](https://yada.edgar.co.ke) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/edgar4/yada) · [官网](https://yada.edgar.co.ke) · 个人维护
 
 **TypeScript 后端的 AI agent 运行时：托管工具循环与人审动作**
 

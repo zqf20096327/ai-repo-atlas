@@ -1,6 +1,6 @@
 # anandapurva55/agentic-claims-adjudication-aws
 
-⭐ 284 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
+⭐ 285 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
 
 **面向车险理赔审核员的多 Agent 辅助理赔系统（AWS）**
 

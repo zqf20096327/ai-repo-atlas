@@ -1,6 +1,6 @@
 # benjiyaya/Calliope
 
-⭐ 326 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/benjiyaya/Calliope) · 个人维护
+⭐ 327 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/benjiyaya/Calliope) · 个人维护
 
 **本地运行的从故事创意到视频生成的工作室，驱动自有 ComfyUI**
 

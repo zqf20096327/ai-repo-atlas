@@ -1,6 +1,6 @@
 # karamage/cc-harness-studio
 
-⭐ 20 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供可视化设计、仿真与验证 AI harness 的桌面工作室**
 

@@ -1,6 +1,6 @@
 # qelphybox/tg-mcp
 
-⭐ 3 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/qelphybox/tg-mcp) · [官网](https://tgmcp.dev) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/qelphybox/tg-mcp) · [官网](https://tgmcp.dev) · 个人维护
 
 **把个人 Telegram 账号接入 AI 客户端的远程 MCP 服务器**
 

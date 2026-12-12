@@ -1,6 +1,6 @@
 # Clemspace/Candide
 
-⭐ 14 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Clemspace/Candide) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Clemspace/Candide) · 组织维护
 
 **面向研究的透明 Transformer 训练框架，供研究者与学生使用**
 

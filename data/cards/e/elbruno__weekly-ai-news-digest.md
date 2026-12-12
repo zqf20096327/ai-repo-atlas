@@ -1,6 +1,6 @@
 # elbruno/weekly-ai-news-digest
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elbruno/weekly-ai-news-digest) · [官网](https://elbruno.github.io/weekly-ai-news-digest) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/elbruno/weekly-ai-news-digest) · [官网](https://elbruno.github.io/weekly-ai-news-digest) · 个人维护
 
 **用 GitHub Agentic Workflows 每日自动生成的 AI 新闻摘要站**
 

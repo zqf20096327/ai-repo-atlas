@@ -1,6 +1,6 @@
 # feenlace/mcp-1c
 
-⭐ 271 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 个人维护
+⭐ 272 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 个人维护
 
 **将 AI 助手接入 1С:Enterprise 配置并生成 BSL 代码的 MCP 服务器**
 

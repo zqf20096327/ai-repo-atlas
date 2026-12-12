@@ -1,6 +1,6 @@
 # google-deepmind/tapnet
 
-⭐ 2,291 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/google-deepmind/tapnet) · [官网](https://deepmind-tapir.github.io/blogpost.html) · 组织维护
+⭐ 2,293 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/google-deepmind/tapnet) · [官网](https://deepmind-tapir.github.io/blogpost.html) · 组织维护
 
 **视频任意点跟踪的模型、数据集与评测基准官方仓库**
 

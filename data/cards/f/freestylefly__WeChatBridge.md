@@ -1,6 +1,6 @@
 # freestylefly/WeChatBridge
 
-⭐ 2,801 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/freestylefly/WeChatBridge) · [官网](https://render.qmuse.pub/p/muse/2413870555736078/index.html) · 组织维护 · 中文 README
+⭐ 2,807 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/freestylefly/WeChatBridge) · [官网](https://render.qmuse.pub/p/muse/2413870555736078/index.html) · 组织维护 · 中文 README
 
 **把微信聊天记录一键转发给 AI Agent 与 Obsidian 的 macOS 工具**
 

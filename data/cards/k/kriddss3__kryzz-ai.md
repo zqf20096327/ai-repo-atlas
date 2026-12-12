@@ -1,6 +1,6 @@
 # kriddss3/kryzz-ai
 
-⭐ 19 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kriddss3/kryzz-ai) · [官网](https://github.com/kriddss3/kryzz-ai/releases/latest) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kriddss3/kryzz-ai) · [官网](https://github.com/kriddss3/kryzz-ai/releases/latest) · 个人维护
 
 **Android 本地优先 AI 工作台：自带 API key 的聊天/语音/Agent**
 

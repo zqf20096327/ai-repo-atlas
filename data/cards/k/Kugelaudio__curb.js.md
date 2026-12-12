@@ -1,6 +1,6 @@
 # Kugelaudio/curb.js
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kugelaudio/curb.js) · [官网](https://curbjs.com) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Kugelaudio/curb.js) · [官网](https://curbjs.com) · 组织维护
 
 **生产级语音 agent 框架：用 React 组件写提示与工具**
 

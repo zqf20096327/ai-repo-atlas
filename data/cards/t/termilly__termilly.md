@@ -1,6 +1,6 @@
 # termilly/termilly
 
-⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/termilly/termilly) · [官网](https://termilly.com) · 个人维护
+⭐ 71 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/termilly/termilly) · [官网](https://termilly.com) · 个人维护
 
 **给开发者的跨平台终端：把终端与编码 agent 纳入同一窗口管理**
 

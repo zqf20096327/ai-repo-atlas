@@ -1,6 +1,6 @@
 # wearetheone777/dumate2api
 
-⭐ 81 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wearetheone777/dumate2api) · [官网](https://github.com/wearetheone777/dumate2api#readme) · 个人维护 · 中文 README
+⭐ 82 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wearetheone777/dumate2api) · [官网](https://github.com/wearetheone777/dumate2api#readme) · 个人维护 · 中文 README
 
 **把五个上游服务转成 OpenAI/Anthropic/Google 兼容 API 的网关**
 

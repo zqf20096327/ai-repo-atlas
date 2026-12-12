@@ -1,6 +1,6 @@
 # ItisShikhar/captioncat
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ItisShikhar/captioncat) · [官网](https://itisshikhar.github.io/captioncat/captioncat-preset-studio/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ItisShikhar/captioncat) · [官网](https://itisshikhar.github.io/captioncat/captioncat-preset-studio/) · 个人维护
 
 **开发者用代码设计并渲染动画字幕的 Node.js 引擎**
 

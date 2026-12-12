@@ -1,6 +1,6 @@
 # generalbots/generalbots
 
-⭐ 102 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护
+⭐ 102 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护
 
 **自托管多智能体平台：企业在其基础设施上运行 80 个 AI 应用**
 

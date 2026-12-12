@@ -1,6 +1,6 @@
 # h2oai/h2o4gpu
 
-⭐ 467 · C++ · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/h2oai/h2o4gpu) · 组织维护
+⭐ 466 · C++ · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/h2oai/h2o4gpu) · 组织维护
 
 **H2O.ai 的 GPU 机器学习求解器库，可替换 scikit-learn**
 

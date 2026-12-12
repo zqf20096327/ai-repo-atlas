@@ -1,10 +1,10 @@
 # CodeWithCJ/SparkyFitness
 
-⭐ 7,048 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 组织维护
+⭐ 7,096 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 个人维护
 
-**自托管家庭健康追踪平台：饮食/运动/身体数据一站式记录**
+**家庭自托管健康追踪平台：记录饮食运动与身体数据**
 
-自托管的健康追踪平台，由后端服务、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，数据存储在用户自有基础设施上。功能覆盖营养、运动、饮水、睡眠、断食、情绪与身体测量追踪，支持多用户档案与家庭权限共享，可与 8+ 可穿戴及健康平台同步，并接入 13 个食物营养数据库。AI 功能（对话记录、食物图片识别记录）为可选项，需自备 LLM 密钥，支持本地与云端多种提供商。注意：源码可得但非开源许可，商用需授权。
+自托管的健身与健康追踪平台，由后端服务、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，数据存储在用户自控的基础设施上。功能覆盖营养、运动、饮水、睡眠、禁食、情绪与身体测量记录，支持多用户与家庭共享、OIDC/TOTP/Passkey 认证，并集成多种穿戴设备平台与食物营养数据库。AI 功能（对话式记录、拍照识别餐食）为可选 Beta，采用 BYOK 模式由用户自带 LLM。注意声明为 source-available 非商业许可，非开源。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 营养、运动、睡眠、断食、身体测量等多类追踪与长期报告
-- 家庭共享与细粒度权限（7 种权限）
-- 接入 Apple Health、Garmin、Fitbit、Oura 等 8+ 健康平台同步
-- 可选 AI 功能：对话记录数据、食物图片自动记录，支持 Ollama 等本地模型
+- 自托管架构：后端 + Web 前端 + iOS/Android 原生应用 + 手表伴侣应用
+- 集成 10+ 穿戴/健康平台（Garmin、Fitbit、Oura 等）与 13 个食物营养数据源
+- SparkyAI 对话式记录与食物图片自动记录（Beta，BYOK，支持 Ollama/vLLM 等本地模型）
+- 多用户家庭共享、OIDC/TOTP/Passkey/MFA 认证、Home Assistant 集成
 
 ## 适用场景
 
-- 家庭共享的健康与饮食数据追踪
-- 在不依赖第三方云服务的情况下管理自己的健康数据
-- 通过聊天或拍照让 AI 代为记录饮食
+- 家庭共享的健康与营养追踪，数据留在自己的服务器上
+- 用对话或拍照的方式快速记录每日饮食
+- 汇总 Garmin/Fitbit/Oura 等多个穿戴设备数据到一处看报告
 
 ## 场景标签
 
- · 领域:健康/生活工具
+ · 领域:健康健身/自托管应用
 
 ## 证据(README 行号)
 
 > L24: A self-hosted, privacy-first alternative to MyFitnessPal, Flo, Hevy, Shotsy & more. Track nutrition, exercise, body
-> L140: ## Optional AI Features (Beta)
-> L153: Note: AI features are completely optional.
+> L142: ## Optional AI Features (Beta)
+> L155: Note: AI features are completely optional.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `807e19965f63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f8aa18cc7430` · [字段定义](../../DATASET.md)*

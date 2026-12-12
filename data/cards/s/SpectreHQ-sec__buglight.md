@@ -1,6 +1,6 @@
 # SpectreHQ-sec/buglight
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/SpectreHQ-sec/buglight) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/SpectreHQ-sec/buglight) · 个人维护
 
 **本地运行的 LLM 驱动漏洞挖掘工作台：自动侦察并出具带证据的报告**
 

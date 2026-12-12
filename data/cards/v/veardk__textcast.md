@@ -1,6 +1,6 @@
 # veardk/textcast
 
-⭐ 3 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/veardk/textcast) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/veardk/textcast) · 个人维护 · 中文 README
 
 **把播客/视频转为可阅读的双语字幕页，支持边读边与 agent 对话**
 

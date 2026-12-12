@@ -1,6 +1,6 @@
 # shyringo/qwen3.8-flash-next-in-c
 
-⭐ 26 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-flash-next-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
+⭐ 27 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-flash-next-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
 
 **纯 C 实现的 Qwen3.8-Flash-Next CPU 本地推理引擎**
 

@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-java
 
-⭐ 396 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
+⭐ 398 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
 
 **Java 应用接入 Claude API 的官方 SDK**
 

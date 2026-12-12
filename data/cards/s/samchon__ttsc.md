@@ -1,6 +1,6 @@
 # samchon/ttsc
 
-⭐ 371 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/samchon/ttsc) · [官网](https://ttsc.dev/) · 个人维护
+⭐ 371 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/samchon/ttsc) · [官网](https://ttsc.dev/) · 个人维护
 
 **TypeScript 工具链：tsc 替代品，含类型检查执行、lint、证据图与 MCP 代码图**
 

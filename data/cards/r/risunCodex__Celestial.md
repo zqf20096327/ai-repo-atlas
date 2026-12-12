@@ -1,6 +1,6 @@
 # risunCodex/Celestial
 
-⭐ 3 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/risunCodex/Celestial) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/risunCodex/Celestial) · 个人维护
 
 **为 Antigravity IDE 做 MITM 代理的桌面路由器，转换请求方言并显示配额**
 

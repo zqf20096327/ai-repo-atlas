@@ -1,6 +1,6 @@
 # youmulijiang/AuthKit
 
-⭐ 51 · Java · 推送 2026-11-08 · [GitHub](https://github.com/youmulijiang/AuthKit) · 个人维护 · 中文 README
+⭐ 52 · Java · 推送 2026-11-08 · [GitHub](https://github.com/youmulijiang/AuthKit) · 个人维护 · 中文 README
 
 **Burp Suite 越权漏洞辅助检测插件，支持 AI 分析**
 

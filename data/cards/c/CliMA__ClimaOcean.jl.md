@@ -1,6 +1,6 @@
 # CliMA/ClimaOcean.jl
 
-⭐ 66 · Julia · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/CliMA/ClimaOcean.jl) · [官网](https://clima.github.io/ClimaOceanDocumentation/stable/) · 组织维护
+⭐ 66 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/CliMA/ClimaOcean.jl) · [官网](https://clima.github.io/ClimaOceanDocumentation/stable/) · 组织维护
 
 **面向海洋科研的全球海洋-海冰耦合模拟 Julia 库**
 

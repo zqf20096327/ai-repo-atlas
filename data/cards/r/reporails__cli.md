@@ -1,6 +1,6 @@
 # reporails/cli
 
-⭐ 140 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/reporails/cli) · [官网](https://reporails.com/) · 组织维护
+⭐ 141 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/reporails/cli) · [官网](https://reporails.com/) · 组织维护
 
 **为 coding agent 的指令文件提供诊断与评分的 CLI**
 

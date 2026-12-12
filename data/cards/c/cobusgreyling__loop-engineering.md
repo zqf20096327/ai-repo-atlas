@@ -1,6 +1,6 @@
 # cobusgreyling/loop-engineering
 
-⭐ 11,907 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cobusgreyling/loop-engineering) · [官网](https://cobusgreyling.github.io/loop-engineering/) · 个人维护 · 中文 README
+⭐ 11,911 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cobusgreyling/loop-engineering) · [官网](https://cobusgreyling.github.io/loop-engineering/) · 个人维护 · 中文 README
 
 **AI 编程代理的循环工程模式库与 CLI 工具集**
 

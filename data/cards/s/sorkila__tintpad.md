@@ -1,6 +1,6 @@
 # sorkila/tintpad
 
-⭐ 18 · Swift · MIT · 推送 2026-11-08 · [GitHub](https://github.com/sorkila/tintpad) · [官网](https://tintpad.com) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-11-08 · [GitHub](https://github.com/sorkila/tintpad) · [官网](https://tintpad.com) · 个人维护
 
 **从 MacBook 刘海弹出的 macOS 启动器：快捷键直达仓库并启动 agent**
 

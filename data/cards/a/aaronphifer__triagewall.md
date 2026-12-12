@@ -1,6 +1,6 @@
 # aaronphifer/triagewall
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/aaronphifer/triagewall) · [官网](https://triagewall.io) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/aaronphifer/triagewall) · [官网](https://triagewall.io) · 个人维护
 
 **面向自托管 SOC 的本地 LLM 告警分诊工具**
 

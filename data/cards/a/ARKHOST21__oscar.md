@@ -1,6 +1,6 @@
 # ARKHOST21/oscar
 
-⭐ 4 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ARKHOST21/oscar) · [官网](https://oscar-agent.com) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ARKHOST21/oscar) · [官网](https://oscar-agent.com) · 个人维护
 
 **单二进制本地个人 AI 代理：终端与多聊天网关，工具执行带审批门控**
 

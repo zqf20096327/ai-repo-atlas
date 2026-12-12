@@ -1,6 +1,6 @@
 # whoisjayd/notewise
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/whoisjayd/notewise) · [官网](https://www.notewise.click/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/whoisjayd/notewise) · [官网](https://www.notewise.click/) · 个人维护
 
 **给学习者的终端工具：把 YouTube 视频转成本地学习笔记**
 

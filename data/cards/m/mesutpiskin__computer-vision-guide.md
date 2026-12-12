@@ -1,6 +1,6 @@
 # mesutpiskin/computer-vision-guide
 
-⭐ 428 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/mesutpiskin/computer-vision-guide) · 个人维护
+⭐ 427 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/mesutpiskin/computer-vision-guide) · 个人维护
 
 **土耳其语计算机视觉教程：31 章，从 OpenCV 到 ViT/扩散模型**
 

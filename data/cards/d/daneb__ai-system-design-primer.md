@@ -1,6 +1,6 @@
 # daneb/ai-system-design-primer
 
-⭐ 14 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/daneb/ai-system-design-primer) · [官网](https://daneb.github.io/ai-system-design-primer/) · 个人维护
+⭐ 14 · Python · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/daneb/ai-system-design-primer) · [官网](https://daneb.github.io/ai-system-design-primer/) · 个人维护
 
 **面向工程师的 LLM 系统设计学习指南，附 Anki 卡片**
 

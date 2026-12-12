@@ -1,6 +1,6 @@
 # dimssrmdn01/gold-price-forecast-ml
 
-⭐ 19 · Python · 推送 2026-12-10 · [GitHub](https://github.com/dimssrmdn01/gold-price-forecast-ml) · [官网](https://dimas-xauusd-engine.streamlit.app) · 个人维护
+⭐ 19 · Python · 推送 2026-12-11 · [GitHub](https://github.com/dimssrmdn01/gold-price-forecast-ml) · [官网](https://dimas-xauusd-engine.streamlit.app) · 个人维护
 
 **金融预测与回测仪表盘：LSTM/Lasso 预测价格并自带 LLM 分析代理**
 

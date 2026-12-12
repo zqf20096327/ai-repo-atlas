@@ -1,6 +1,6 @@
 # TomasLucasUTN/godot-mcp-bridge
 
-⭐ 20 · GDScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/TomasLucasUTN/godot-mcp-bridge) · [官网](https://github.com/TomasLucasUTN/godot-mcp-bridge) · 个人维护
+⭐ 19 · GDScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/TomasLucasUTN/godot-mcp-bridge) · [官网](https://github.com/TomasLucasUTN/godot-mcp-bridge) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端操作 Godot 4 编辑器的 MCP 服务器**
 

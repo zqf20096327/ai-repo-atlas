@@ -1,6 +1,6 @@
 # Wing900/ManimCat
 
-⭐ 526 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/Wing900/ManimCat) · [官网](https://manimcat.5051001.xyz/) · 个人维护 · 中文 README
+⭐ 527 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/Wing900/ManimCat) · [官网](https://manimcat.5051001.xyz/) · 个人维护 · 中文 README
 
 **面向数学教学者的自然语言生成 Manim 动画与静态图像工具**
 

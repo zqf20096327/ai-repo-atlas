@@ -1,6 +1,6 @@
 # kumi-stack/diagrams
 
-⭐ 14 · Svelte · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/kumi-stack/diagrams) · 组织维护
+⭐ 15 · Svelte · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/kumi-stack/diagrams) · 组织维护
 
 **面向开发者的本地 Mermaid 图表桌面编辑器，可配 Ollama 本地 AI**
 

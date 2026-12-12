@@ -1,6 +1,6 @@
 # MODSetter/SurfSense
 
-⭐ 17,467 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MODSetter/SurfSense) · [官网](https://www.surfsense.com) · 个人维护
+⭐ 17,479 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MODSetter/SurfSense) · [官网](https://www.surfsense.com) · 个人维护
 
 **本地离线运行的机密文档 AI 桌面应用，开源 NotebookLM 替代**
 

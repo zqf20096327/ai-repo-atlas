@@ -1,6 +1,6 @@
 # AdrianSilvadoNascimento/guider
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AdrianSilvadoNascimento/guider) · [官网](https://www.npmjs.com/package/@adrianfsf/guider) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AdrianSilvadoNascimento/guider) · [官网](https://www.npmjs.com/package/@adrianfsf/guider) · 个人维护
 
 **为 Claude/Codex 等编码 Agent 生成并强制执行工程规范的开源技能**
 

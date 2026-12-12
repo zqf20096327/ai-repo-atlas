@@ -1,6 +1,6 @@
 # cocoonstack/cocoon
 
-⭐ 274 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
+⭐ 275 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
 
 **面向 AI 沙箱等场景的轻量 MicroVM 引擎**
 

@@ -1,6 +1,6 @@
 # Sibyl-Labs/Sibyl-Memory
 
-⭐ 200 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Sibyl-Labs/Sibyl-Memory) · [官网](https://sibyllabs.org/products/memory) · 组织维护
+⭐ 201 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Sibyl-Labs/Sibyl-Memory) · [官网](https://sibyllabs.org/products/memory) · 组织维护
 
 **为 AI agent 提供本地文件式长期记忆的插件族**
 

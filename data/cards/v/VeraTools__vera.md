@@ -1,6 +1,6 @@
 # VeraTools/vera
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 163 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/VeraTools/vera) · 组织维护
 
 **面向 AI 编码 agent 的本地代码检索工具：混合排序返回符号级结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

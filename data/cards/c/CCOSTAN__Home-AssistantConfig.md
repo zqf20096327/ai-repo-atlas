@@ -1,10 +1,10 @@
 # CCOSTAN/Home-AssistantConfig
 
-⭐ 5,348 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
+⭐ 5,348 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
 
-**公开的 Home Assistant 家庭自动化配置参考，供浏览与借鉴**
+**个人智能家居 Home Assistant 配置示例库，供浏览借鉴**
 
-Carlo Costanzo（Bear Stone Smart Home / vCloudInfo）公开的个人 Home Assistant 配置仓库：以 config/ 目录组织可复用的自动化、脚本、场景、仪表盘与包配置，并按功能罗列特色示例（夜间灯光、漏水响应、Tesla 告警、Frigate 车位检测、HVAC 维护提醒等）。明确声明这不是一键可运行的部署模板，实体 ID、密钥与本地端点需自行替换；配套 YouTube 视频、博客与硬件清单提供背景。Issues 兼作变更记录。
+Carlo Costanzo（Bear Stone Smart Home / vCloudInfo）公开的自用 Home Assistant 配置仓库，收录真实运行中的自动化、脚本、场景与仪表盘 YAML，按夜间亮度、安防报警、车库、漏水响应、HVAC、太阳能电池、天气联动等主题给出精选示例，并配套 YouTube 演示与博客说明。仓库明确声明这是浏览与借鉴指南，不是开箱即用的部署方案，复用需自行调整实体、密钥与端点；配置由 GitHub Actions 做 YAML 校验，当前运行于 Docker/compose。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Carlo Costanzo（Bear Stone Smart Home / vCloudInfo）公开的个人 Home Assis
 
 ## 能力要点
 
-- config/ 下按功能组织的自动化、脚本、场景与仪表盘 YAML 示例
-- GitHub Actions 对公开 YAML 与仪表盘做验证
-- 示例与真实硬件清单对应（Garadget、Phyn Plus、Rachio、Powerwall 等）
-- 含 Frigate 对象检测与本地包裹识别、Codex 技能（可选）等配置
+- 真实运行环境的自动化、脚本、场景配置示例，附视频与博客讲解
+- GitHub Actions 持续校验公开 YAML 与仪表盘
+- 附硬件清单（Garadget、Phyn、Rachio、Powerwall、Nest 等）与对应配置文件映射
+- 可选的 Home Assistant Codex Skills 附加仓库
 
 ## 适用场景
 
-- 为自建 Home Assistant 自动化寻找可借鉴的真实配置写法
-- 参考漏水、车库、HVAC、清洁机器人等家庭场景的自动化实现
-- 对照硬件清单了解设备与配置文件的对应关系
+- 搭建自己的 Home Assistant 自动化时找真实可参考的配置写法
+- 借鉴漏水、车库、暖通、安防等场景的自动化模式
+- 参考 Docker add-on（Cloudflared、Duplicati 等）的部署组合
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:智能家居/家庭自动化
 
 ## 证据(README 行号)
 
 > L14: Live, personal Home Assistant configuration shared for **browsing and inspiration**. This is not a turnkey clone-an
-> L45: - Runs on Docker/compose today; this README is a browsing guide, not a how-to-install. Current HA version is tracke
+> L68: - Local Frigate package reminders (setup and validation notes): `frigate_classification.yaml`. Watch local package 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e7294ea781a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `6a9aa7dbe6db` · [字段定义](../../DATASET.md)*

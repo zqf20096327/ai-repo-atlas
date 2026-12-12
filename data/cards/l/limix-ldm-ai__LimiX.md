@@ -1,6 +1,6 @@
 # limix-ldm-ai/LimiX
 
-⭐ 4,437 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/limix-ldm-ai/LimiX) · [官网](https://www.limix.ai) · 组织维护 · 中文 README
+⭐ 4,436 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/limix-ldm-ai/LimiX) · [官网](https://www.limix.ai) · 组织维护 · 中文 README
 
 **面向表格数据的结构化基础模型，支持分类/回归/插补**
 

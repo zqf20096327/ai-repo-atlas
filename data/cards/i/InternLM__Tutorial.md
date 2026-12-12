@@ -1,6 +1,6 @@
 # InternLM/Tutorial
 
-⭐ 1,985 · Python · 推送 2026-04-22 · [GitHub](https://github.com/InternLM/Tutorial) · 组织维护 · 中文 README
+⭐ 1,984 · Python · 推送 2026-04-22 · [GitHub](https://github.com/InternLM/Tutorial) · 组织维护 · 中文 README
 
 **书生大模型实战营第三期课程：分关卡的大模型学习教程**
 

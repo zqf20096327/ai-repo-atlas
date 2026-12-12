@@ -1,6 +1,6 @@
 # Faixiang/Moodle-MCP
 
-⭐ 210 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护
+⭐ 211 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护
 
 **给 MCP 客户端接入 Moodle 课程/作业/截止日期的只读 MCP 服务器**
 

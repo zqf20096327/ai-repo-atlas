@@ -1,6 +1,6 @@
 # nairiai/nairid
 
-⭐ 25 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 组织维护
 
 **运行 AI 编码 agent 并接入 Slack/Discord 协作的守护进程**
 

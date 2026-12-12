@@ -1,6 +1,6 @@
 # fruyorsan/Kiro
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
 
 **替换 Windows/Linux 任务栏的灵动岛与 Dock 桌面工具**
 

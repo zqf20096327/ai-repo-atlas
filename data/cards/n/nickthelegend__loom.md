@@ -1,6 +1,6 @@
 # nickthelegend/loom
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nickthelegend/loom) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nickthelegend/loom) · 个人维护
 
 **本地优先的编码 agent 控制面：多 CLI 共享记忆与接力协作**
 

@@ -1,6 +1,6 @@
 # arvarik/contrack
 
-⭐ 124 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/arvarik/contrack) · [官网](https://arvarik.com/contrack) · 个人维护
+⭐ 123 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/arvarik/contrack) · [官网](https://arvarik.com/contrack) · 个人维护
 
 **自托管的个人联系人管理与追踪应用，支持 AI 富化**
 

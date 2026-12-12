@@ -1,6 +1,6 @@
 # yourbossdonpely/musecodeicon
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yourbossdonpely/musecodeicon) · [官网](https://github.com/yourbossdonpely/musecodeicon/releases/latest) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/yourbossdonpely/musecodeicon) · [官网](https://github.com/yourbossdonpely/musecodeicon/releases/latest) · 个人维护
 
 **为 Muse Code CLI 提供桌面 GUI 的非官方客户端**
 

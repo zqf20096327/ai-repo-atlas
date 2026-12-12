@@ -1,6 +1,6 @@
 # sei-studio/sei
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/sei-studio/sei) · [官网](https://sei.gg) · 组织维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/sei-studio/sei) · [官网](https://sei.gg) · 组织维护
 
 **面向玩家的桌面 AI 伴侣平台：陪伴游戏、通话与屏幕共享**
 

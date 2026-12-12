@@ -1,6 +1,6 @@
 # hideaki/human-distillation
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hideaki/human-distillation) · [官网](https://claude.ai/artifact/DT4Eotmtno3AZhJtxc7fA5) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hideaki/human-distillation) · [官网](https://claude.ai/artifact/DT4Eotmtno3AZhJtxc7fA5) · 个人维护
 
 **面向学习者的树状分支 AI 对话界面，可对答案任意部分追问**
 

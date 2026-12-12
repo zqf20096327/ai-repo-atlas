@@ -1,6 +1,6 @@
 # Donglai-Wang/scholar-board
 
-⭐ 579 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
+⭐ 589 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
 
 **给国际高中生的 Canvas 学习桌面应用：成绩课表笔记升学一站管理**
 

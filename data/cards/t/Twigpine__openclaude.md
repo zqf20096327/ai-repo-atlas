@@ -1,6 +1,6 @@
 # Twigpine/openclaude
 
-⭐ 34,722 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
+⭐ 34,743 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
 
 **终端编码 Agent CLI：一套工作流接入云端与本地模型后端**
 

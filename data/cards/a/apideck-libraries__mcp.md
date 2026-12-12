@@ -1,6 +1,6 @@
 # apideck-libraries/mcp
 
-⭐ 20 · Dockerfile · MIT · 推送 2026-12-10 · [GitHub](https://github.com/apideck-libraries/mcp) · [官网](https://mcp.apideck.dev/mcp) · 组织维护
+⭐ 20 · Dockerfile · MIT · 推送 2026-12-11 · [GitHub](https://github.com/apideck-libraries/mcp) · [官网](https://mcp.apideck.dev/mcp) · 组织维护
 
 **连接 200+ SaaS 连接器的 Apideck MCP 服务器，供 agent 调用**
 

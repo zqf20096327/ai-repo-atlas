@@ -1,6 +1,6 @@
 # graph-robots/graph-as-policy
 
-⭐ 247 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/graph-robots/graph-as-policy) · 组织维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/graph-robots/graph-as-policy) · 组织维护
 
 **把自然语言任务编译为可验证机器人技能图并执行的框架**
 

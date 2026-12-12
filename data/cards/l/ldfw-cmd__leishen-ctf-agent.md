@@ -1,6 +1,6 @@
 # ldfw-cmd/leishen-ctf-agent
 
-⭐ 9 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ldfw-cmd/leishen-ctf-agent) · 个人维护 · 中文 README
+⭐ 9 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ldfw-cmd/leishen-ctf-agent) · 个人维护 · 中文 README
 
 **本地优先的 CTF 自主解题控制台，多 Agent 闭环解题**
 

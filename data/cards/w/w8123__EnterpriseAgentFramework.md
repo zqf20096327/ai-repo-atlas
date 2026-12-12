@@ -1,6 +1,6 @@
 # w8123/EnterpriseAgentFramework
 
-⭐ 1,170 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 个人维护 · 中文 README
+⭐ 1,169 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 个人维护 · 中文 README
 
 **给企业把已有 OA/ERP/CRM 系统智能化改造的企业级 Agent 平台**
 

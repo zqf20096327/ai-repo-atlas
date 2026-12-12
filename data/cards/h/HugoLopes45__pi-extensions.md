@@ -1,6 +1,6 @@
 # HugoLopes45/pi-extensions
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/HugoLopes45/pi-extensions) · [官网](https://pi.dev) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HugoLopes45/pi-extensions) · [官网](https://pi.dev) · 个人维护
 
 **Pi 编码 agent 的个人扩展集，各扩展可独立安装**
 

@@ -1,6 +1,6 @@
 # ACADLab/SPICEPilot
 
-⭐ 50 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/ACADLab/SPICEPilot) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/ACADLab/SPICEPilot) · 组织维护
 
 **面向电路设计的 LLM 生成 SPICE 代码框架与基准**
 

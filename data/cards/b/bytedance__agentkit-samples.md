@@ -1,6 +1,6 @@
 # bytedance/agentkit-samples
 
-⭐ 501 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bytedance/agentkit-samples) · 组织维护 · 中文 README
+⭐ 502 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/bytedance/agentkit-samples) · 组织维护 · 中文 README
 
 **火山引擎 AgentKit 平台的智能体示例与教程集**
 

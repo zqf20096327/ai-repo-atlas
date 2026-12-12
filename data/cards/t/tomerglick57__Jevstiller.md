@@ -1,6 +1,6 @@
 # tomerglick57/Jevstiller
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
 
 **给重复调用 Jev 分类接口的服务，在本地蒸馏出替代小模型**
 

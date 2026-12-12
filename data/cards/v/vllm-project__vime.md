@@ -1,6 +1,6 @@
 # vllm-project/vime
 
-⭐ 514 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
+⭐ 515 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
 
 **面向 RL scaling 的 LLM 后训练框架，基于 slime 与 vLLM**
 

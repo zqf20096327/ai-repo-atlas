@@ -1,6 +1,6 @@
 # alexeyvolkoff/direct
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/alexeyvolkoff/direct) · [官网](https://disk.direct) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/alexeyvolkoff/direct) · [官网](https://disk.direct) · 个人维护
 
 **自托管个人云与本地 AI 助手，P2P WebRTC 直连**
 

@@ -1,6 +1,6 @@
 # closedloop-ai/claude-plugins
 
-⭐ 124 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/closedloop-ai/claude-plugins) · 组织维护
+⭐ 124 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/closedloop-ai/claude-plugins) · 组织维护
 
 **给软件开发团队用的 Claude Code 多智能体插件集**
 

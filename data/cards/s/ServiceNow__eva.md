@@ -1,6 +1,6 @@
 # ServiceNow/eva
 
-⭐ 249 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ServiceNow/eva) · [官网](https://servicenow.github.io/eva/) · 组织维护
+⭐ 249 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ServiceNow/eva) · [官网](https://servicenow.github.io/eva/) · 组织维护
 
 **面向对话语音 Agent 的端到端自动评测框架**
 

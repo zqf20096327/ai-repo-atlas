@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 47,730 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 47,981 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**把已购的各 AI 订阅池化到本地网关，供任意 agent 使用**
+**把已订阅的多家模型套餐池化，供任意 agent 共用与故障切换**
 
-本地运行的网关应用：将用户已付费的 Claude/ChatGPT/Copilot/GLM/Kimi 等订阅与 API key 汇聚到 127.0.0.1:3425 网关，翻译 OpenAI/Anthropic/Gemini 协议并互相转发（含流式、工具调用、推理）。支持为每个 agent 改写其配置中的 base URL/key、配额用尽后按路由组故障转移（smart/order/rotate/usage/pace 五种模式）、本地离线掩码隐私信息、插件扩展。提供菜单栏、GUI、TUI、Web UI、CLI 与 Docker 形态，支持 macOS/Windows/Linux/Termux。
+本地网关应用：把用户付费的各模型订阅与 API key（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 及按量 key、本地模型）统一池化，agent 侧通过 127.0.0.1:3425 网关以 OpenAI/Anthropic/Gemini 协议访问，额度耗尽时按路由组在账户与模型间切换。提供模型选择器、订阅账户发现（可关闭）、本地隐私脱敏（默认关闭）、多种路由模式（smart/order/rotate/usage/pace）。提供菜单栏、TUI、Web UI、CLI、Docker 与 Termux 形态，单账户无路由组时无法切换。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI Chat/Responses、Anthropic Messages、Gemini 协议
-- 路由组故障转移与意图路由，配额用尽自动切换账号/模型
-- 本地掩码敏感值（规则+可选本机模型），响应中原样还原
-- 支持约百种 agent，任一接受 base URL 的工具亦可接入
+- 本地网关 127.0.0.1:3425 翻译 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议，含流式、工具调用与推理
+- 路由组支持 smart/order/rotate/usage/pace 五种切换模式，账户间 failover
+- 本地隐私脱敏：规则匹配加可选本机模型，占位符在回复中还原，值仅存内存
+- 读取 agent 的登录凭据发现订阅（Keychain/Secret Service/Credential Manager 可隔离）
 
 ## 适用场景
 
-- 在 Claude Code 中使用 ChatGPT 订阅的模型
-- 多账号/多订阅配额自动接力，避免中断
-- 发送前在本机掩码 prompt 中的密钥与邮箱
+- 多个 agent（Claude Code、Codex 等）共用我买的各家订阅与 key
+- 一个套餐额度用完自动切到下一个账户或模型
+- 在 prompt 中隐藏 API key 等敏感信息再发给厂商
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L80:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
+> L132: A **routing group** is several models an agent picks as one, such as `group/daily-coding`. The gateway spreads req
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `33418b3baae6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7ee0c5d58d5f` · [字段定义](../../DATASET.md)*

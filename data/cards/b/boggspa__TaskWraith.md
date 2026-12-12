@@ -1,6 +1,6 @@
 # boggspa/TaskWraith
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/boggspa/TaskWraith) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/boggspa/TaskWraith) · 组织维护
 
 **本地优先的桌面控制台：统一运行与审查多家 AI 编码 agent**
 

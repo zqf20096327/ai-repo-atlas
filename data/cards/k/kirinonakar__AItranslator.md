@@ -1,6 +1,6 @@
 # kirinonakar/AItranslator
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kirinonakar/AItranslator) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kirinonakar/AItranslator) · 个人维护
 
 **桌面端文本翻译与摘要应用，接入本地/云端 LLM**
 

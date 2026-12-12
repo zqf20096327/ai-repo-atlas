@@ -1,6 +1,6 @@
 # continuousintelligence/ci
 
-⭐ 98 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
+⭐ 101 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
 
 **时序预测基础模型库：零配置输出带不确定性的预测**
 

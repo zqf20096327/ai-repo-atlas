@@ -1,6 +1,6 @@
 # vaddisrinivas/gtabs
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vaddisrinivas/gtabs) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vaddisrinivas/gtabs) · 个人维护
 
 **用 LLM 自动整理 Chrome 标签页的浏览器扩展**
 

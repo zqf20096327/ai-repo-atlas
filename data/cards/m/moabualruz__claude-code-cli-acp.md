@@ -1,6 +1,6 @@
 # moabualruz/claude-code-cli-acp
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/moabualruz/claude-code-cli-acp) · [官网](https://www.npmjs.com/package/claude-code-cli-acp) · 个人维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/moabualruz/claude-code-cli-acp) · [官网](https://www.npmjs.com/package/claude-code-cli-acp) · 个人维护
 
 **把 Claude Code CLI 接入 ACP 编辑器（如 Zed）的 Rust 适配器**
 

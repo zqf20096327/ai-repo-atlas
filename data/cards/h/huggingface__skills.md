@@ -1,6 +1,6 @@
 # huggingface/skills
 
-⭐ 11,495 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/skills) · [官网](https://huggingface.co) · 组织维护
+⭐ 11,497 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/skills) · [官网](https://huggingface.co) · 组织维护
 
 **让 AI agent 使用 Hugging Face 生态的技能定义仓库**
 

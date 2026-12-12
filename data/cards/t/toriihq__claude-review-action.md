@@ -1,6 +1,6 @@
 # toriihq/claude-review-action
 
-⭐ 33 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toriihq/claude-review-action) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的 GitHub Action：用 Claude 自动审查 PR 代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

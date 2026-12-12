@@ -1,6 +1,6 @@
 # siropkin/chrome-bridge
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/siropkin/chrome-bridge) · [官网](https://chromewebstore.google.com/detail/chrome-bridge/kmhjlnokjigmnimgjjmiahlinjbcebkg) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/siropkin/chrome-bridge) · [官网](https://chromewebstore.google.com/detail/chrome-bridge/kmhjlnokjigmnimgjjmiahlinjbcebkg) · 个人维护 · 中文 README
 
 **让 AI agent 驱动用户已登录真实 Chrome 的桥接工具**
 

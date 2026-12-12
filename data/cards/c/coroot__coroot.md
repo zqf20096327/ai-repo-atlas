@@ -1,6 +1,6 @@
 # coroot/coroot
 
-⭐ 8,052 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/coroot/coroot) · [官网](https://coroot.com) · 组织维护
+⭐ 8,051 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/coroot/coroot) · [官网](https://coroot.com) · 组织维护
 
 **为云原生团队提供无侵入可观测性与 AI 根因分析**
 

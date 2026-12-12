@@ -1,6 +1,6 @@
 # vllm-project/tpu-inference
 
-⭐ 488 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/tpu-inference) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
+⭐ 490 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vllm-project/tpu-inference) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
 
 **vLLM 的 TPU 推理后端，聚焦 JAX 模型服务**
 

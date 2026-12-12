@@ -1,6 +1,6 @@
 # Yuuzulight/Mana
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Yuuzulight/Mana) · 个人维护
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Yuuzulight/Mana) · 个人维护
 
 **Windows 本地优先 AI 桌面伴侣：语音+Live2D 全程不离机**
 

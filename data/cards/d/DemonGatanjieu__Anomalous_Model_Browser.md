@@ -1,6 +1,6 @@
 # DemonGatanjieu/Anomalous_Model_Browser
 
-⭐ 274 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) · 个人维护 · 中文 README
+⭐ 275 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) · 个人维护 · 中文 README
 
 **ComfyUI 的零自定义节点本地伴侣：管理模型资产并修复缺模型**
 

@@ -1,6 +1,6 @@
 # kaso-shit/claude-purge
 
-⭐ 20 · JavaScript · 推送 2026-11-18 · [GitHub](https://github.com/kaso-shit/claude-purge) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · 推送 2026-11-18 · [GitHub](https://github.com/kaso-shit/claude-purge) · 个人维护 · 中文 README
 
 **给个人学习者的 Claude Desktop 本地 harness 层补丁工具**
 

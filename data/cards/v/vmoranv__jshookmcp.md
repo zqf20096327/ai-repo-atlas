@@ -1,6 +1,6 @@
 # vmoranv/jshookmcp
 
-⭐ 2,154 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
+⭐ 2,155 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
 
 **给 AI agent 的搜索优先逆向工程 MCP 服务器**
 

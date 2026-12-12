@@ -1,6 +1,6 @@
 # geekjourneyx/md2wechat-skill
 
-⭐ 3,846 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/geekjourneyx/md2wechat-skill) · [官网](https://md2wechat.cn) · 个人维护 · 中文 README
+⭐ 3,845 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/geekjourneyx/md2wechat-skill) · [官网](https://md2wechat.cn) · 个人维护 · 中文 README
 
 **给 AI Agent 用的微信公众号排版与草稿发布 CLI**
 

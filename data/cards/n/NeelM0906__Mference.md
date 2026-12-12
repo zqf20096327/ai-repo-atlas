@@ -1,6 +1,6 @@
 # NeelM0906/Mference
 
-⭐ 133 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
+⭐ 133 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
 **Mac 本地 AI 应用：与文件对话、按内容找文件、邮件日历笔记**
 

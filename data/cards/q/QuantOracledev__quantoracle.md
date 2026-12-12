@@ -1,6 +1,6 @@
 # QuantOracledev/quantoracle
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/QuantOracledev/quantoracle) · [官网](https://quantoracle.dev) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/QuantOracledev/quantoracle) · [官网](https://quantoracle.dev) · 个人维护
 
 **面向金融 agent 的 63 个确定性量化计算 API 服务**
 

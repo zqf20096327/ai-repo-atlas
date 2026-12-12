@@ -1,6 +1,6 @@
 # koltyakov/varro
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
 
 **VS Code 中的 OpenCode 工作台：项目感知聊天与并行会话**
 

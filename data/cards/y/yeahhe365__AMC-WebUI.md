@@ -1,10 +1,10 @@
 # yeahhe365/AMC-WebUI
 
-⭐ 927 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yeahhe365/AMC-WebUI) · [官网](https://all-model-chat.pages.dev/) · 个人维护 · 中文 README
+⭐ 927 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yeahhe365/AMC-WebUI) · [官网](https://all-model-chat.pages.dev/) · 个人维护 · 中文 README
 
-**面向 Gemini 用户的本地优先多模态 AI 聊天 WebUI**
+**面向 Gemini 用户的本地优先多模型聊天 WebUI**
 
-基于 React 18 + Vite 的 Web 控制台，主打 Gemini 原生能力：深度推理可视化、Live API 实时音视频、语音合成与转录、图片生成、浏览器端 Python 沙箱（Pyodide）、深度搜索、MCP 工具桥接与多 Key 轮询管理。同时提供 OpenAI 兼容聊天模式（独立 Key/Base URL/模型列表，不走 Gemini 工具链）。聊天数据默认存浏览器 IndexedDB；支持本地开发、Docker 双容器部署与静态前端加独立 Node API 三种形态。
+基于 React 19 + Vite 的 All-in-one Model Console WebUI，主打 Gemini 原生能力（Thinking、Live API 实时音视频、Deep Search、代码执行、图片生成、TTS 与转写），另提供 OpenAI 兼容标准聊天模式与独立的第三方服务商配置。聊天数据默认存于浏览器 IndexedDB，支持 Docker 双容器（web+api）部署以托管密钥与代理请求，内置 MCP 桥接、Pyodide 浏览器端 Python 沙箱、PWA 安装与日志价格统计。README 声明代理方案定位于受信任自托管环境，公开暴露需自行加鉴权。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Gemini 原生能力：Thinking、Live API、深度搜索、TTS/转录、图片生成
-- 浏览器端 Pyodide Python 沙箱，按需加载 numpy/pandas 等科学包
-- MCP 支持（stdio/SSE/Streamable HTTP）与工具调用默认弹窗授权
-- 多 Key 轮询、七种界面语言、PWA 可安装与离线 Shell
+- Gemini 原生模式支持 Live API 双向音视频、Deep Search、代码执行与图片生成
+- 浏览器端 Pyodide (WASM) Python 沙箱，按需自动加载 numpy/pandas 等依赖
+- 支持 MCP 协议（stdio/SSE/Streamable HTTP）及 Node API 服务端桥接
+- Local-First：聊天数据存 IndexedDB，支持 Docker 双容器与服务端托管密钥
 
 ## 适用场景
 
-- 在浏览器中与 Gemini 进行多模态聊天与实时语音通话
-- 自托管部署一个 BYOK 的 Gemini 前端并代理请求
-- 通过 MCP 接入自定义工具并管理提示词与资源
-- 用浏览器 Python 沙箱执行数据分析并下载结果
+- 在浏览器中集中使用 Gemini 的多模态聊天与实时语音通话
+- 自托管部署并让服务端托管 Gemini 密钥、代理请求
+- 对话中运行浏览器端 Python 代码并生成图表
+- 通过 MCP 接入外部工具并管理工具批准策略
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L33: **AMC WebUI** 是一款基于 React 18 的 All-in-one Model Console WebUI，主打 Google Gemini 原生能力，并提供额外的 **OpenAI 兼容标准聊天模式**。项目坚持
-> L49: - 项目的主能力路径，适用于 Thinking、Live API、Gemini Files API、Deep Search、Google Search、代码执行、图片生成等 Gemini 专属能力
+> L5:  All-in-one Model Console WebUI，以 Gemini 原生能力为主，同时支持 OpenAI 兼容标准聊天 API
+> L33: **AMC WebUI** 是一款基于 React 19 的 All-in-one Model Console WebUI，主打 Google Gemini 原生能力，并提供额外的 **OpenAI 兼容标准聊天模式**。项目坚持
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2e3591542011` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `6bbd7761d58f` · [字段定义](../../DATASET.md)*

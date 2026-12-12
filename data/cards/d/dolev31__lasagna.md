@@ -1,6 +1,6 @@
 # dolev31/lasagna
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dolev31/lasagna) · [官网](https://dolev31.github.io/lasagna/) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dolev31/lasagna) · [官网](https://dolev31.github.io/lasagna/) · 组织维护
 
 **RAG 组件组合效应的测量框架：替换单级并检验增益**
 

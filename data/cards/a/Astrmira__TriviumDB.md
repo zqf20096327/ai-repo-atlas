@@ -1,6 +1,6 @@
 # Astrmira/TriviumDB
 
-⭐ 195 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Astrmira/TriviumDB) · [官网](https://triviumdb.com) · 个人维护 · 中文 README
+⭐ 195 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Astrmira/TriviumDB) · [官网](https://triviumdb.com) · 个人维护 · 中文 README
 
 **面向 Agent/RAG 的嵌入式向量×图×文档三模数据库引擎**
 

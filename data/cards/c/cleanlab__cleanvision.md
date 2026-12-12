@@ -1,6 +1,6 @@
 # cleanlab/cleanvision
 
-⭐ 1,215 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/cleanlab/cleanvision) · [官网](https://cleanvision.readthedocs.io/) · 组织维护
+⭐ 1,216 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/cleanlab/cleanvision) · [官网](https://cleanvision.readthedocs.io/) · 组织维护
 
 **自动检测图像数据集质量问题的 Python 库，供 CV 项目先审数据**
 

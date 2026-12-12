@@ -1,6 +1,6 @@
 # off-grid-ai/OGAD
 
-⭐ 203 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
+⭐ 205 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
 
 **本地运行的开源 AI 助手应用：聊天/图像/语音全在设备上**
 

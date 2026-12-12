@@ -1,6 +1,6 @@
 # mai211/flux-1-dev-gguf-portable-dararin
 
-⭐ 109 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/mai211/flux-1-dev-gguf-portable-dararin) · 个人维护
+⭐ 109 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/mai211/flux-1-dev-gguf-portable-dararin) · 个人维护
 
 **为 Windows 用户提供 Flux.1 Dev 的 GGUF 量化权重包**
 

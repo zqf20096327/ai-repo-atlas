@@ -1,46 +1,46 @@
 # Javis603/token-monitor
 
-⭐ 4,272 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
+⭐ 4,287 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
 
-**跨 56+ AI 编码工具的本地桌面用量监控器，多设备同步**
+**监测 56+ AI 编码工具 token 用量、成本与额度的多设备同步桌面应用**
 
-读取本机各 AI 编码工具的日志与数据库（如 ~/.claude/、~/.codex/），汇总 token 用量、费用、配额窗口与会话明细，并按工具、设备、模型、会话、项目维度展示历史趋势；通过 SSE 推送实现多设备近实时同步，支持自托管 hub、Cloudflare Worker、无桌面环境的 headless agent 与 iOS 小组件。数据本地优先保存，提示词与源码内容不上传；以桌面应用分发于 macOS/Windows/Linux，界面覆盖刘海面板、屏幕边缘、菜单栏、系统托盘与原生小组件。
+一款本地优先的桌面应用，读取本机各 AI 编码工具的本地日志与转录文件，汇总展示 token 用量、成本、额度窗口与会话明细，支持按工具/设备/模型/会话/项目分解，并通过自建 hub（SSE、Node CLI、Cloudflare Worker）实现多设备近实时同步。覆盖 Claude Code、Codex、Cursor、GitHub Copilot 等 56+ 工具，提供刘海面板、菜单栏、屏幕边缘停靠、浮动气泡、macOS 原生小组件等多种展示面，支持 CSV/JSON 导出与自托管同步后端。单设备使用无需服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 56+ AI 编码工具的本地日志，实时追踪 token 用量与生成速率
-- 检测各 provider 的会话/日/周/账单/额度窗口，支持多账户与一键切换 Codex 账户
-- 多设备同步：自托管 hub、Node CLI、Cloudflare Worker，另有无桌面 headless agent
-- 用量导出为 CSV+JSON，可对接 Obsidian/Grafana/脚本
+- 读取本地日志追踪 56+ AI 编码工具的 token 用量与成本
+- 基于 hub 的多设备实时同步（SSE/iCloud/自托管 Worker）
+- AI Tool Limits 额度检测：会话/日/周/计费/credits 窗口
+- 多展示面：刘海面板、菜单栏、Edge Dock、浮动气泡、macOS 小组件
 
 ## 适用场景
 
-- 同时用多台机器多个 AI 编码工具时集中查看用量与费用
-- 监控各 provider 的额度窗口避免用量中断
-- 在服务器/SSH 环境通过 headless agent 上报用量
-- 导出用量数据做自定义分析或看板
+- 我在多台机器上使用不同 AI 编码工具，想在一个面板看总用量和成本
+- 需要监控多个账号的额度消耗和重置时间
+- 想把用量数据导出 CSV 供 Grafana 或表格分析
+- 关注隐私，希望用量统计不离开本机
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
 > L20: A desktop app that shows live token usage and AI Tool Limits across 56+ AI coding tools — Claude Code, Codex, Curso
 > L121: Most usage monitors are useful on the machine they run on. Token Monitor is built for multi-device work: each devi
-> L167: - **Self-hosted sync backend** — in-widget hub, Node CLI hub, or Cloudflare Worker
+> L166: - **Local-first** — no servers needed for single-device use
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e63628c22331` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `46dd7d4ee23c` · [字段定义](../../DATASET.md)*

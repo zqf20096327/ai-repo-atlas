@@ -1,6 +1,6 @@
 # sixtysevenlf/dsh-blender-plugin
 
-⭐ 2,477 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
+⭐ 2,481 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
 
 **让 AI Agent 驱动 Blender 建模渲染的 DSH 插件**
 

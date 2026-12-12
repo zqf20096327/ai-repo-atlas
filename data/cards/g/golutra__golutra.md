@@ -1,6 +1,6 @@
 # golutra/golutra
 
-⭐ 3,892 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/golutra/golutra) · [官网](https://www.golutra.com) · 个人维护 · 中文 README
+⭐ 3,891 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/golutra/golutra) · [官网](https://www.golutra.com) · 个人维护 · 中文 README
 
 **多智能体编排桌面平台：统一调度已有 AI CLI 工具并行协作**
 

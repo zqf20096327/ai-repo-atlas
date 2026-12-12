@@ -1,6 +1,6 @@
 # Skyzi000/openclaw-open-webui-channels
 
-⭐ 58 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/Skyzi000/openclaw-open-webui-channels) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/Skyzi000/openclaw-open-webui-channels) · 个人维护
 
 **让 OpenClaw 以用户身份接入 Open WebUI 频道的插件**
 

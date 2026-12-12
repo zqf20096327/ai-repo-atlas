@@ -1,6 +1,6 @@
 # NeoZi12/dispatchseo
 
-⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
+⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
 
 **给网站主用的 SEO 自动化后端：AI 研究关键词并生成文章发到你仓库**
 

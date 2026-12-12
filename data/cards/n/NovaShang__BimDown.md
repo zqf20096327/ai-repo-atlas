@@ -1,6 +1,6 @@
 # NovaShang/BimDown
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/NovaShang/BimDown) · [官网](https://bim.jouledown.com) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NovaShang/BimDown) · [官网](https://bim.jouledown.com) · 个人维护 · 中文 README
 
 **给建筑师与 AI agent 用的纯文本 BIM 文件格式及配套工具**
 

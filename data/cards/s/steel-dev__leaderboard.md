@@ -1,6 +1,6 @@
 # steel-dev/leaderboard
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
 
 **浏览器 Agent 与编码 Agent 基准排行榜的开放参考**
 

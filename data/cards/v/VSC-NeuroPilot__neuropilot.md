@@ -1,6 +1,6 @@
 # VSC-NeuroPilot/neuropilot
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VSC-NeuroPilot/neuropilot) · [官网](https://vsc-neuropilot.github.io/neuropilot/) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/VSC-NeuroPilot/neuropilot) · [官网](https://vsc-neuropilot.github.io/neuropilot/) · 组织维护
 
 **通过 Neuro API 控制 VS Code 的扩展**
 

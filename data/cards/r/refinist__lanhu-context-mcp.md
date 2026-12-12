@@ -1,6 +1,6 @@
 # refinist/lanhu-context-mcp
 
-⭐ 54 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/refinist/lanhu-context-mcp) · [官网](https://lanhu.refineup.com) · 组织维护 · 中文 README
+⭐ 55 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/refinist/lanhu-context-mcp) · [官网](https://lanhu.refineup.com) · 组织维护 · 中文 README
 
 **把蓝湖设计稿转成 AI 生成代码所需上下文的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # X-Lucifer/X.SuperResolution
 
-⭐ 127 · C# · 推送 2026-11-30 · [GitHub](https://github.com/X-Lucifer/X.SuperResolution) · 个人维护 · 中文 README
+⭐ 128 · C# · 推送 2026-11-30 · [GitHub](https://github.com/X-Lucifer/X.SuperResolution) · 个人维护 · 中文 README
 
 **本地离线的 AI 图片超分桌面工具，放大降噪增强**
 

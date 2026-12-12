@@ -1,6 +1,6 @@
 # mims-harvard/Madrigal
 
-⭐ 45 · Jupyter Notebook · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
+⭐ 45 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
 
 **多模态模型，从临床前数据预测药物联用效果**
 

@@ -1,6 +1,6 @@
 # luyilong2015/open-webui-pipeline-for-ragflow
 
-⭐ 178 · Python · Unlicense · 推送 2026-10-28 · [GitHub](https://github.com/luyilong2015/open-webui-pipeline-for-ragflow) · 个人维护 · 中文 README
+⭐ 179 · Python · Unlicense · 推送 2026-10-28 · [GitHub](https://github.com/luyilong2015/open-webui-pipeline-for-ragflow) · 个人维护 · 中文 README
 
 **为开发者提供在 open-webui 中调用 ragflow 知识库对话的管道脚本**
 

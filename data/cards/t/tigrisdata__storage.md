@@ -1,6 +1,6 @@
 # tigrisdata/storage
 
-⭐ 96 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tigrisdata/storage) · [官网](https://www.tigrisdata.com) · 组织维护
+⭐ 96 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tigrisdata/storage) · [官网](https://www.tigrisdata.com) · 组织维护
 
 **Tigris 对象存储的 JavaScript/TypeScript SDK 合集（含 AI agent 工具）**
 

@@ -1,6 +1,6 @@
 # benchflow-ai/awesome-evals
 
-⭐ 1,067 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/benchflow-ai/awesome-evals) · 组织维护
+⭐ 1,069 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/benchflow-ai/awesome-evals) · 组织维护
 
 **为构建与评测 AI Agent 的开发者整理的论文/博客/工具/基准清单**
 

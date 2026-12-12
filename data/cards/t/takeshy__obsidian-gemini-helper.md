@@ -1,6 +1,6 @@
 # takeshy/obsidian-gemini-helper
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
 **给 Obsidian 用户的 Gemini 驱动 AI 助手插件：聊天、工作流自动化与 RAG**
 

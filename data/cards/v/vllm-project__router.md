@@ -1,6 +1,6 @@
 # vllm-project/router
 
-⭐ 565 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/router) · 组织维护
+⭐ 567 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/router) · 组织维护
 
 **为 vLLM 大规模部署提供请求路由与负载均衡的组件**
 

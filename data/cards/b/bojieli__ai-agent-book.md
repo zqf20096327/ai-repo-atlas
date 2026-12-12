@@ -1,6 +1,6 @@
 # bojieli/ai-agent-book
 
-⭐ 61,293 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bojieli/ai-agent-book) · 个人维护 · 中文 README
+⭐ 61,353 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bojieli/ai-agent-book) · 个人维护 · 中文 README
 
 **AI Agent 开源教材：10 章正文与 111 个配套实验**
 

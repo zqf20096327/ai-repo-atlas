@@ -1,6 +1,6 @@
 # foo123/FILTER.js
 
-⭐ 402 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/foo123/FILTER.js) · [官网](https://foo123.github.io/examples/filter/) · 个人维护
+⭐ 401 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/foo123/FILTER.js) · [官网](https://foo123.github.io/examples/filter/) · 个人维护
 
 **浏览器/Node.js 纯 JS 图像视频处理与计算机视觉库**
 

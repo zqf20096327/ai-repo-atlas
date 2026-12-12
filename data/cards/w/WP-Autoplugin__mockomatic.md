@@ -1,6 +1,6 @@
 # WP-Autoplugin/mockomatic
 
-⭐ 10 · PHP · 推送 2025-12-16 · [GitHub](https://github.com/WP-Autoplugin/mockomatic) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 AI 生成 WordPress 演示站点内容的插件**
 

@@ -1,6 +1,6 @@
 # AIScientists-Dev/academic-humanizer
 
-⭐ 7,465 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 组织维护 · 中文 README
+⭐ 7,502 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 组织维护 · 中文 README
 
 **去除学术论文/基金申请书 AI 痕迹的 Claude Code 技能**
 

@@ -1,6 +1,6 @@
 # Seazer-x/Bone_Age_Predict
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Seazer-x/Bone_Age_Predict) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Seazer-x/Bone_Age_Predict) · 个人维护 · 中文 README
 
 **从手部 X 光片估计骨龄的开源 YOLOv5 + RUS-CHN 工具**
 

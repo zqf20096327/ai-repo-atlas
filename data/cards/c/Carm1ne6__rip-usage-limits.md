@@ -1,6 +1,6 @@
 # Carm1ne6/rip-usage-limits
 
-⭐ 38 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Carm1ne6/rip-usage-limits) · [官网](https://nolimitai.app) · 个人维护
+⭐ 93 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Carm1ne6/rip-usage-limits) · [官网](https://nolimitai.app) · 个人维护
 
 **用量打满时把编码 Agent 切到本地无审查模型继续干活**
 

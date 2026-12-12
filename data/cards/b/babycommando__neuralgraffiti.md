@@ -1,6 +1,6 @@
 # babycommando/neuralgraffiti
 
-⭐ 274 · Jupyter Notebook · 推送 2026-08-30 · [GitHub](https://github.com/babycommando/neuralgraffiti) · [官网](https://colab.research.google.com/drive/1EeJ-8nzKIOdHaK8jhMdB0jgwnTsSfN-8?usp=sharing) · 个人维护
+⭐ 273 · Jupyter Notebook · 推送 2026-08-30 · [GitHub](https://github.com/babycommando/neuralgraffiti) · [官网](https://colab.research.google.com/drive/1EeJ-8nzKIOdHaK8jhMdB0jgwnTsSfN-8?usp=sharing) · 个人维护
 
 **给预训练 LLM 实时注入神经可塑记忆的实验层**
 

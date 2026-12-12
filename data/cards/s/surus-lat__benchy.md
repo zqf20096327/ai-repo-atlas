@@ -1,6 +1,6 @@
 # surus-lat/benchy
 
-⭐ 12 · Python · 推送 2026-12-03 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 个人维护
+⭐ 12 · Python · 推送 2026-12-11 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 个人维护
 
 **为 AI 系统创建并运行任务基准的评测引擎**
 

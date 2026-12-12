@@ -1,6 +1,6 @@
 # Nixtla/nixtla
 
-⭐ 4,059 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Nixtla/nixtla) · [官网](https://www.nixtla.io/docs) · 组织维护
+⭐ 4,060 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Nixtla/nixtla) · [官网](https://www.nixtla.io/docs) · 组织维护
 
 **面向开发者的时序预测与异常检测预训练模型 SDK 客户端**
 

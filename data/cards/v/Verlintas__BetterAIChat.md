@@ -1,6 +1,6 @@
 # Verlintas/BetterAIChat
 
-⭐ 142 · Kotlin · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Verlintas/BetterAIChat) · 个人维护 · 中文 README
+⭐ 143 · Kotlin · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Verlintas/BetterAIChat) · 个人维护 · 中文 README
 
 **本地优先的 Android AI 助手：自带 API key，AI 可操作手机**
 

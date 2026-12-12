@@ -1,6 +1,6 @@
 # turbot/steampipe-mcp
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/turbot/steampipe-mcp) · 组织维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/turbot/steampipe-mcp) · 组织维护
 
 **让 AI 助手用自然语言查询云基础设施数据的 MCP 服务器**
 

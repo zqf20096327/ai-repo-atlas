@@ -1,6 +1,6 @@
 # SirAllap/agentglass
 
-⭐ 351 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SirAllap/agentglass) · [官网](https://sirallap.github.io/agentglass/) · 个人维护
+⭐ 351 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SirAllap/agentglass) · [官网](https://sirallap.github.io/agentglass/) · 个人维护
 
 **把多个编码 agent 的终端、成本与审批集中到一个桌面窗口**
 

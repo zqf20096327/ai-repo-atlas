@@ -1,6 +1,6 @@
 # manuelgscom/inside-llm
 
-⭐ 155 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/inside-llm) · [官网](https://manuelgs.com/en/inside-llm/) · 个人维护
+⭐ 156 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/inside-llm) · [官网](https://manuelgs.com/en/inside-llm/) · 个人维护
 
 **浏览器中逐 token 观察两个 GGUF 量化模型分歧的可视化工具**
 

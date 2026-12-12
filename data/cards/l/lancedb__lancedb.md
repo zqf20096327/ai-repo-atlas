@@ -1,6 +1,6 @@
 # lancedb/lancedb
 
-⭐ 12,071 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lancedb/lancedb) · [官网](https://lancedb.com/docs) · 组织维护
+⭐ 12,071 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lancedb/lancedb) · [官网](https://lancedb.com/docs) · 组织维护
 
 **面向多模态 AI 的嵌入式检索库：存储、特征、搜索、训练**
 

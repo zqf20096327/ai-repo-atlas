@@ -1,6 +1,6 @@
 # sanity-labs/starters
 
-⭐ 10 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/sanity-labs/starters) · [官网](https://www.sanity.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Sanity 开发者提供的生产就绪项目启动模板合集**
 

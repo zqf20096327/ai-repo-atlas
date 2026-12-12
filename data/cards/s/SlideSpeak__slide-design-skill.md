@@ -1,6 +1,6 @@
 # SlideSpeak/slide-design-skill
 
-⭐ 48 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/SlideSpeak/slide-design-skill) · [官网](https://slidespeak.co) · 组织维护
+⭐ 49 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/SlideSpeak/slide-design-skill) · [官网](https://slidespeak.co) · 组织维护
 
 **为 agent 提供的 AI 演示文稿引擎：从简报生成 1920×1080 HTML 幻灯片**
 

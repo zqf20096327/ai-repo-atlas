@@ -1,10 +1,10 @@
 # sligter/LandPPT
 
-⭐ 3,667 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
+⭐ 3,668 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 个人维护 · 中文 README
 
-**给需要做演示的用户：从文档/主题自动生成可编辑 PPT**
+**基于 LLM 的 PPT 生成平台：文档或主题一键转演示文稿**
 
-基于大语言模型的演示文稿生成平台，输入主题或上传 PDF/Word/Excel/PowerPoint/Markdown 等文档，经大纲生成、可选深度研究（Tavily/SearXNG）、并行生成 HTML 幻灯片等阶段产出演示文稿，支持侧边栏 AI 对话编辑、讲稿与 Edge-TTS 逐页讲解音频、1080p 讲解视频导出及 PDF/PPTX/图片/DOCX 等多格式导出。可按角色（大纲/幻灯片/讲稿等）路由不同模型以控制成本。本地默认 SQLite 即可运行，生产推荐 Docker Compose 编排 PostgreSQL/Valkey/MinIO/Worker。基于生成依赖至少一个 AI Provider Key，纯图片幻灯片或旧版二进制 Office 格式不支持解析。
+基于大语言模型的演示文稿平台，将「输入 → 大纲 → HTML 幻灯片 → 配图 → 讲稿 → 导出」整合为工作流：支持上传 PDF/Word/Excel/PowerPoint/Markdown/图片等文档（经 MarkItDown/MinerU 解析），并行生成 HTML 幻灯片，提供三源配图（本地图库/网络图库/AI 生成）、Tavily+SearXNG 深度研究、Edge-TTS 逐页讲解与 1080p 视频导出。提供 FastAPI Web 界面、OpenAI 兼容与 REST API、模板包工作流与多格式导出（PDF/HTML/PPTX/图片/DOCX/Markdown）。基础生成至少需要一个 AI Provider Key；本地默认 SQLite+内存缓存，生产推荐 Docker Compose 多服务编排。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 主题/文档到完整 PPT 的工作流：大纲→HTML 幻灯片→讲稿→导出
-- 按角色路由不同 AI 模型（大纲/幻灯片/编辑/模板/讲稿）
-- 三源配图：本地图库/网络图库（Pixabay、Unsplash）/AI 生成
-- 导出多种 PPTX 类型：可编辑、SVG 对象、SVG 矢量、图片型
+- 主题或文档一键生成可编辑 HTML PPT，支持并行生成
+- 多 AI 提供商：OpenAI/Claude/Gemini/Azure/OpenAI 协议接口/Ollama 本地模型，按角色路由模型
+- 讲稿 + Edge-TTS 逐页讲解，可导出 1080p 讲解视频与多格式文件
+- 快速模式模板包：AI 生成内容后自动匹配版式并填充 SVG
 
 ## 适用场景
 
-- 把整理好的文档快速转成可编辑的演示文稿
-- 制作带逐页讲解音频和字幕的分享页
-- 通过 API 把 PPT 生成接入脚本或 n8n 等自动化流程
+- 把工作文档或报告快速转成演示文稿
+- 生成带讲稿和配音的教学课件或讲解视频
+- 通过 API 把 PPT 生成接入脚本或 n8n 自动化流程
+- 用 Ollama 本地模型在离线环境生成演示文稿
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: **一句话：** LandPPT 是基于大语言模型的智能演示文稿平台——输入主题或上传文档，自动生成可编辑的专业 PPT，并支持讲稿、讲解视频与多格式导出。
+> L58: LandPPT 将「写大纲 → 做版式 → 配图 → 写讲稿 → 导出」整合成一条 AI 工作流：
 > L73: - OpenAI GPT、Anthropic Claude、Google Gemini、Azure OpenAI
-> L144: |基础生成（大纲 / HTML PPT）|至少一个 AI Provider Key|**必需**|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b52c678e2ad2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `28b422c87357` · [字段定义](../../DATASET.md)*

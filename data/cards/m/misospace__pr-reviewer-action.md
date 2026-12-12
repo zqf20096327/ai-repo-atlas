@@ -1,6 +1,6 @@
 # misospace/pr-reviewer-action
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 个人维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 个人维护
 
 **AI 辅助 GitHub PR 审查 Action：接入任意 OpenAI/Anthropic 兼容模型**
 

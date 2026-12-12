@@ -1,6 +1,6 @@
 # lavinal712/AutoencoderKL
 
-⭐ 93 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
 **面向研究者的 AutoencoderKL（VAE）训练与评测工具包**
 

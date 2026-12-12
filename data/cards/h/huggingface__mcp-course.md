@@ -1,6 +1,6 @@
 # huggingface/mcp-course
 
-⭐ 935 · MDX · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/mcp-course) · 组织维护
+⭐ 936 · MDX · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/mcp-course) · 组织维护
 
 **Hugging Face 的 MCP 协议教学课程仓库**
 

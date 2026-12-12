@@ -1,6 +1,6 @@
 # lalipa2003-arch/JailbreakHub
 
-⭐ 984 · Roff · Unlicense · 推送 2026-12-09 · [GitHub](https://github.com/lalipa2003-arch/JailbreakHub) · 个人维护
+⭐ 992 · Roff · Unlicense · 推送 2026-12-11 · [GitHub](https://github.com/lalipa2003-arch/JailbreakHub) · 个人维护
 
 **面向研究者的 LLM 越狱提示词与技术方法合集**
 

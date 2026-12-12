@@ -1,6 +1,6 @@
 # dllm-labs/mojo-dllm
 
-⭐ 616 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dllm-labs/mojo-dllm) · [官网](https://dllm-labs.github.io/mojo-dllm/) · 组织维护
+⭐ 617 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dllm-labs/mojo-dllm) · [官网](https://dllm-labs.github.io/mojo-dllm/) · 组织维护
 
 **Mojo 编写的扩散语言模型本地推理运行时**
 

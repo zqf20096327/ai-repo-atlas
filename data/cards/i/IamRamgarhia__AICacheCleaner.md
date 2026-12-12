@@ -1,6 +1,6 @@
 # IamRamgarhia/AICacheCleaner
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/IamRamgarhia/AICacheCleaner) · [官网](https://iamramgarhia.github.io/AICacheCleaner/) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/IamRamgarhia/AICacheCleaner) · [官网](https://iamramgarhia.github.io/AICacheCleaner/) · 个人维护
 
 **面向 Windows 用户的 AI 工具缓存清理与磁盘回收应用**
 

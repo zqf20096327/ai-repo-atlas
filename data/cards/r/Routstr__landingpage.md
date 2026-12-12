@@ -1,6 +1,6 @@
 # Routstr/landingpage
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Routstr/landingpage) · [官网](https://routstr.com) · 组织维护
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Routstr/landingpage) · [官网](https://routstr.com) · 组织维护
 
 **去中心化 LLM 路由市场的 Next.js 前端界面**
 

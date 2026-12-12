@@ -1,6 +1,6 @@
 # ranuts/document
 
-⭐ 2,058 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护 · 中文 README
+⭐ 2,060 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护 · 中文 README
 
 **浏览器本地编辑 Office 文档与 PDF 的编辑器，带可选 AI 助手**
 

@@ -1,6 +1,6 @@
 # cmu-sei/rangerai
 
-⭐ 11 · C# · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/cmu-sei/rangerai) · [官网](https://cmu-sei.github.io/rangerai/) · 组织维护
+⭐ 11 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/cmu-sei/rangerai) · [官网](https://cmu-sei.github.io/rangerai/) · 组织维护
 
 **面向网络靶场训练/演练/实验的自动化编排 AI 基础设施**
 

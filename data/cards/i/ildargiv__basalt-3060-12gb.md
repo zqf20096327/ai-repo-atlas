@@ -1,6 +1,6 @@
 # ildargiv/basalt-3060-12gb
 
-⭐ 18 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
+⭐ 24 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
 
 **在单张 RTX 3060 12GB 上本地运行 35B MoE 模型的 Basalt 分支**
 

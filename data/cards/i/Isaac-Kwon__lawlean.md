@@ -1,6 +1,6 @@
 # Isaac-Kwon/lawlean
 
-⭐ 11 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Isaac-Kwon/lawlean) · [官网](http://isaack.dev/lawlean/) · 个人维护
+⭐ 14 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Isaac-Kwon/lawlean) · [官网](http://isaack.dev/lawlean/) · 个人维护
 
 **把韩国法令语料形式化为 Lean 4 代码的法律计算流水线**
 

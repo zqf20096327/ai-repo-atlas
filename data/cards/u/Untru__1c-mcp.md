@@ -1,6 +1,6 @@
 # Untru/1c-mcp
 
-⭐ 271 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Untru/1c-mcp) · 个人维护
+⭐ 272 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Untru/1c-mcp) · 个人维护
 
 **面向 1C:Enterprise 生态的 MCP 服务器目录清单**
 

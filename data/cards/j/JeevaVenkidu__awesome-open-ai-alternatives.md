@@ -1,6 +1,6 @@
 # JeevaVenkidu/awesome-open-ai-alternatives
 
-⭐ 15 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/JeevaVenkidu/awesome-open-ai-alternatives) · 个人维护
+⭐ 16 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/JeevaVenkidu/awesome-open-ai-alternatives) · 个人维护
 
 **开源 AI 工具替代方案策展清单：LLM、Agent、RAG、本地部署**
 

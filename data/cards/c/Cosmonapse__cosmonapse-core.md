@@ -1,6 +1,6 @@
 # Cosmonapse/cosmonapse-core
 
-⭐ 588 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Cosmonapse/cosmonapse-core) · [官网](https://cosmonapse.com) · 组织维护
+⭐ 570 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Cosmonapse/cosmonapse-core) · [官网](https://cosmonapse.com) · 组织维护
 
 **事件驱动的分布式 AI agent 运行时：以信号总线替代中央编排**
 

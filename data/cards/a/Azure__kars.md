@@ -1,6 +1,6 @@
 # Azure/kars
 
-⭐ 50 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure/kars) · 组织维护
+⭐ 50 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Azure/kars) · 组织维护
 
 **在 Kubernetes 上安全运行 AI agent 的参考实现栈**
 

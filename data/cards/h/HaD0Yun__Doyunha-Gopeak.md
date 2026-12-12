@@ -1,6 +1,6 @@
 # HaD0Yun/Doyunha-Gopeak
 
-⭐ 277 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HaD0Yun/Doyunha-Gopeak) · [官网](https://had0yun.github.io/Doyunha-Gopeak/) · 个人维护 · 中文 README
+⭐ 278 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HaD0Yun/Doyunha-Gopeak) · [官网](https://had0yun.github.io/Doyunha-Gopeak/) · 个人维护 · 中文 README
 
 **给 Godot 开发者的 MCP 服务器：让 AI 助手编辑、运行、调试游戏项目**
 

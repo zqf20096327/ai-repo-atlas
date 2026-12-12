@@ -1,6 +1,6 @@
 # xialing114514/mioha-prompt-station
 
-⭐ 34 · 推送 2026-12-05 · [GitHub](https://github.com/xialing114514/mioha-prompt-station) · [官网](https://github.com/xialing114514/mioha-prompt-station/releases/latest) · 个人维护 · 中文 README
+⭐ 35 · 推送 2026-12-05 · [GitHub](https://github.com/xialing114514/mioha-prompt-station) · [官网](https://github.com/xialing114514/mioha-prompt-station/releases/latest) · 个人维护 · 中文 README
 
 **面向绘图创作者的本地提示词整理与多引擎生图工作台**
 

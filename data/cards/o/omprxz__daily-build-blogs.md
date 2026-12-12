@@ -1,6 +1,6 @@
 # omprxz/daily-build-blogs
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/omprxz/daily-build-blogs) · [官网](https://blogs.dailybuild.tech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向技术出版团队的自动化 AI 新闻发布平台**
 
@@ -11,7 +11,7 @@ Node.js/React 自托管的内容发布平台：自动抓取 RSS 源、SHA-256 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

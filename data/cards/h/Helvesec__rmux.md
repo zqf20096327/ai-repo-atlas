@@ -1,6 +1,6 @@
 # Helvesec/rmux
 
-⭐ 2,719 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Helvesec/rmux) · [官网](https://rmux.io) · 组织维护
+⭐ 2,721 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Helvesec/rmux) · [官网](https://rmux.io) · 组织维护
 
 **Rust 编写的跨平台终端复用器，可从代码驱动 CLI/TUI 应用**
 

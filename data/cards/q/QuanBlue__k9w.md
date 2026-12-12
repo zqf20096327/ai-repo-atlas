@@ -1,6 +1,6 @@
 # QuanBlue/k9w
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
 
 **面向运维的浏览器版 k9s 风格 Kubernetes Web UI**
 

@@ -1,6 +1,6 @@
 # mintlify/agent-traffic
 
-⭐ 91 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mintlify/agent-traffic) · [官网](https://agent-traffic.mintlify.site) · 组织维护
+⭐ 90 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mintlify/agent-traffic) · [官网](https://agent-traffic.mintlify.site) · 组织维护
 
 **区分人类与 AI 代理/爬虫/机器人的请求分类库**
 

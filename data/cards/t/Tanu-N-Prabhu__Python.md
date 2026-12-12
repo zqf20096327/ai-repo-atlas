@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,342 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,342 · Jupyter Notebook · 推送 2026-12-11 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
 **面向初学者的 Python、数据科学与机器学习教程合集**
 
-以 Jupyter Notebook 为主的教学内容仓库，组织为两大部分：Python 编程（基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习题、测验与面试题、设计原则）与机器学习/数据科学材料（回归、分类、聚类、神经网络、模型部署、端到端项目）。内容以 Google Colab 运行为主，无需本地安装，README 同时推荐 VS Code 与 Jupyter Notebook 作为工具。适合自学 Python 与机器学习的入门者及准备面试的学习者。
+以 Jupyter Notebook 组织的教程仓库，内容分三部分：Python 编程（基础概念、内置函数、常用库、API 调用、练习题、面试题、设计原则）、数据科学（数据加载、网页抓取、预处理、特征工程）与机器学习（回归、分类、聚类、神经网络、模型部署与监控）。每个主题对应一个 notebook，含多个端到端项目（房价预测、欺诈检测、推荐系统等）。使用方式为在本地 Jupyter 或 Google Colab 中运行笔记，无安装步骤与依赖声明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按章节组织的 Python 基础到进阶 Notebook 教程（语法、库、API、练习、测验、面试题）
-- 机器学习材料覆盖回归、分类、聚类、深度学习、MLOps 与 10 余个端到端项目
-- 数据科学部分含网页抓取、EDA 技巧与 25 道数据分析问答
-- 支持 Gitpod 在线打开，主推 Google Colab 免安装运行
+- 按章节组织的 Python、数据科学、机器学习三级教程体系
+- 10+ 个端到端机器学习项目（房价预测、欺诈检测、MNIST 等）
+- 含练习题、测验与面试准备材料
+- 推荐 Google Colab 免安装云端运行
 
 ## 适用场景
 
-- 从零开始系统学习 Python 基础与常用库
-- 跟着端到端项目练习机器学习建模流程
-- 准备 Python/机器学习岗位的编程面试
+- 从零开始系统学习 Python 语法与常用库
+- 通过 notebook 动手练习数据分析与机器学习流程
+- 准备 Python 或机器学习岗位面试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
 > L130: #### 4. Machine Learning Materials
 > L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
-> L201: |Google Colab|Run Python notebooks in the cloud, no installation needed.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1e38d9ee1ae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e74f64cb373e` · [字段定义](../../DATASET.md)*

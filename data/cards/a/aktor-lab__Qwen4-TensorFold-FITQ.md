@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-TensorFold-FITQ
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
 
 **Qwen4-35B FITQ 量化权重与 TensorFold 服务化实测配方**
 

@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
 **以 LaTeX 方程建图的常微分系统模拟器，可数字孪生与导出 FMU**
 

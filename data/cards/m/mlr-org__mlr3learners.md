@@ -1,6 +1,6 @@
 # mlr-org/mlr3learners
 
-⭐ 99 · R · LGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mlr-org/mlr3learners) · [官网](https://mlr3learners.mlr-org.com) · 组织维护
+⭐ 99 · R · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/mlr-org/mlr3learners) · [官网](https://mlr3learners.mlr-org.com) · 组织维护
 
 **为 mlr3 提供常用分类与回归学习器的 R 扩展包**
 

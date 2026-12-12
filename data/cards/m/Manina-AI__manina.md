@@ -1,6 +1,6 @@
 # Manina-AI/manina
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
+⭐ 62 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
 
 **终端操控真实手机执行任务的 agent CLI**
 

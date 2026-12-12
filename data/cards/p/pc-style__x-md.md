@@ -1,6 +1,6 @@
 # pc-style/x-md
 
-⭐ 205 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pc-style/x-md) · [官网](https://mdfromx.com) · 个人维护
+⭐ 205 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pc-style/x-md) · [官网](https://mdfromx.com) · 个人维护
 
 **给 agent 用的 X 内容转 Markdown/JSON API 服务**
 

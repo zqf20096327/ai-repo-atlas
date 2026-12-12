@@ -1,6 +1,6 @@
 # linsaftw/lean-agents
 
-⭐ 76 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/linsaftw/lean-agents) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/linsaftw/lean-agents) · 个人维护
 
 **给编码 agent 的精简提示词工作流：共享策略+并行分工**
 

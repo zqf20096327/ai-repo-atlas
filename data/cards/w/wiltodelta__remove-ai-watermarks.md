@@ -1,10 +1,10 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,713 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,725 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**为自生成内容移除可见/隐形 AI 水印与溯源元数据的工具**
+**移除自制图像/视频/音频中 AI 水印与溯源元数据的 Python 库与 CLI**
 
-以 Python 库、CLI 与 agent skill 形式发布，针对用户自生成的图像、视频、音频与文本：识别并移除已知可见 AI 标记（Gemini sparkle、Sora/Veo/Kling 等十余种视频标记）、剥离 C2PA/EXIF/XMP/IPTC 与 TC260 AIGC 元数据、通过扩散重生成或局部修补干扰隐形像素水印（需 CUDA）、检测与清理兼容的公开音频水印，并提供基于像素的 10 提供商来源分类。安装采用 uv tool 的 extras 按需组合；官方另有托管服务提供免费与付费档位。声明仅限对自有内容的合法使用。
+面向用户自生成内容的 AI 溯源信号处理工具：识别并移除可见 AI 标记（Gemini 火花、Sora/Veo/Seedance/豆包/可灵等）、通过扩散再生破坏不可见像素水印、清理 C2PA/EXIF/XMP/IPTC 元数据，并处理兼容的公开音频水印。以 Python 库、CLI（uv tool install）和 agent skill 三种形态分发，按功能划分多个 extras 安装档位；不可见水印移除依赖 CUDA GPU。声明仅限对自有内容的合法使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 图像/视频/音频/文本四类内容的 AI 水印与 C2PA 等元数据处理
-- 兼容公开音频水印检测（AudioSeal、wavmark、perth、silentcipher）
-- 像素来源分类器独立发行于 Hugging Face（67 MB，CPU 运行）
-- 可作 agent skill 安装到 Claude Code、Codex、Cursor 等 agent
+- 图像/视频/音频三模态的元数据剥离与可见水印移除
+- 扩散再生破坏不可见水印（图像需 CUDA，视频支持 Wan 2.1/MPS）
+- 10-provider 像素来源分类器（CPU 可跑，配套 Hugging Face 模型）
+- 提供 agent skill 形态，可安装到 Claude Code/Codex/Cursor 等 agent
 
 ## 适用场景
 
-- 清理我自己用 AI 生成的图片上的可见水印和元数据
-- 批量检测并移除视频里的 AI 标记与 AIGC 标签
-- 检查音频文件是否带公开模型的水印并清理
+- 清理自己生成的 AI 图像中的可见水印与元数据
+- 批量检测视频文件的 AI 溯源标记
+- 检查音频文件中的兼容公开水印并清理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Remove AI provenance marks from images, video, and audio you generated yourself:
 > L6: - invisible pixel watermarks through direct local-format disruption or diffusion regeneration;
-> L60: |Classify likely AI provider and model version from pixels (opt-in, not provenance)|`classify-source`|No|
+> L48: > This is a research project on AI provenance signals, for lawful use on content
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `56c0c276b6c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `563e2d3213e2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mcp2cli/source-code
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mcp2cli/source-code) · [官网](https://mcp2cli.dev) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mcp2cli/source-code) · [官网](https://mcp2cli.dev) · 组织维护
 
 **将 MCP 服务器自动转换为可发现、可脚本化 CLI 工具的适配器**
 

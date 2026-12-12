@@ -1,6 +1,6 @@
 # pgEdge/pgedge-docloader
 
-⭐ 12 · Go · PostgreSQL · 推送 2026-12-08 · [GitHub](https://github.com/pgEdge/pgedge-docloader) · [官网](https://docs.pgedge.com/pgedge-docloader) · 组织维护
+⭐ 12 · Go · PostgreSQL · 推送 2026-12-11 · [GitHub](https://github.com/pgEdge/pgedge-docloader) · [官网](https://docs.pgedge.com/pgedge-docloader) · 组织维护
 
 **命令行工具：将 HTML/RST 等文档转为 Markdown 并载入 PostgreSQL**
 

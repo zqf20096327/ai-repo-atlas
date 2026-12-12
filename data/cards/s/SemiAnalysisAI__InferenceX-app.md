@@ -1,6 +1,6 @@
 # SemiAnalysisAI/InferenceX-app
 
-⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/SemiAnalysisAI/InferenceX-app) · [官网](https://inferencex.com) · 组织维护 · 中文 README
+⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/SemiAnalysisAI/InferenceX-app) · [官网](https://inferencex.com) · 组织维护 · 中文 README
 
 **为 InferenceX 基准数据提供可视化的 Next.js 仪表板**
 

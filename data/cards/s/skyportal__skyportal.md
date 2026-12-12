@@ -1,6 +1,6 @@
 # skyportal/skyportal
 
-⭐ 136 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/skyportal/skyportal) · [官网](https://skyportal.io) · 组织维护
+⭐ 136 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/skyportal/skyportal) · [官网](https://skyportal.io) · 组织维护
 
 **面向天文研究团队的时域天文数据协作平台**
 

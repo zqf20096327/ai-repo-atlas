@@ -1,6 +1,6 @@
 # boxxy-dev/boxxy
 
-⭐ 151 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/boxxy-dev/boxxy) · [官网](https://boxxy.dev) · 组织维护
+⭐ 151 · Rust · 推送 2026-12-11 · [GitHub](https://github.com/boxxy-dev/boxxy) · [官网](https://boxxy.dev) · 组织维护
 
 **内置 AI agent 层的 Linux 终端模拟器**
 

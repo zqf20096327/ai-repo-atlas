@@ -1,6 +1,6 @@
 # HKUDS/TokenWise
 
-⭐ 2,296 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
+⭐ 2,295 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
 **给 AI Agent 削减上下文 token 的自进化插件**
 

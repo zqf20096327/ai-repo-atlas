@@ -1,6 +1,6 @@
 # datawhalechina/hugging-infra
 
-⭐ 854 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/datawhalechina/hugging-infra) · [官网](https://hugging-infra.datawhale.cc/) · 组织维护 · 中文 README
+⭐ 855 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/datawhalechina/hugging-infra) · [官网](https://hugging-infra.datawhale.cc/) · 组织维护 · 中文 README
 
 **LLM 训练推理与算子优化教程：用 Notebook 实验学原理**
 

@@ -1,6 +1,6 @@
 # OscarKjell/text
 
-⭐ 160 · R · 推送 2026-11-12 · [GitHub](https://github.com/OscarKjell/text) · [官网](https://r-text.org) · 个人维护
+⭐ 160 · R · 推送 2026-12-11 · [GitHub](https://github.com/OscarKjell/text) · [官网](https://r-text.org) · 个人维护
 
 **让 R 用户用 Hugging Face transformers 做文本嵌入与分析**
 

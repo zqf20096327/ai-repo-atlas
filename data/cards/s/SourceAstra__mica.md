@@ -1,6 +1,6 @@
 # SourceAstra/mica
 
-⭐ 8 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
 
 **自托管个人 AI 智库：订阅降噪、伴读溯源与知识产出**
 

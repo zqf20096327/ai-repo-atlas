@@ -1,6 +1,6 @@
 # howardpen9/kimi-code-reviewer
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/howardpen9/kimi-code-reviewer) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/howardpen9/kimi-code-reviewer) · 个人维护 · 中文 README
 
 **用 Kimi 大模型为 GitHub PR 生成代码审查的 Action**
 

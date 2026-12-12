@@ -1,6 +1,6 @@
 # mflux-community/mflux
 
-⭐ 2,704 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
+⭐ 2,711 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
 
 **在 Mac 上以 MLX 本地运行前沿文生图/视频模型**
 

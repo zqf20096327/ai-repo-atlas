@@ -1,6 +1,6 @@
 # angelmariserg-glitch/diffusion-forge-lab
 
-⭐ 56 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/angelmariserg-glitch/diffusion-forge-lab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Diffusers 生态的声明式 LoRA/适配器微调编排框架**
 

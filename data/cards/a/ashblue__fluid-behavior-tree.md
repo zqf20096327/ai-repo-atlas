@@ -1,6 +1,6 @@
 # ashblue/fluid-behavior-tree
 
-⭐ 1,189 · C# · MIT · 推送 2026-05-08 · [GitHub](https://github.com/ashblue/fluid-behavior-tree) · 个人维护
+⭐ 1,190 · C# · MIT · 推送 2026-05-08 · [GitHub](https://github.com/ashblue/fluid-behavior-tree) · 个人维护
 
 **面向 Unity3D 项目的代码驱动行为树库（builder 模式）**
 

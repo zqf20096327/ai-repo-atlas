@@ -1,6 +1,6 @@
 # pinkpixel-dev/mem0-mcp
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pinkpixel-dev/mem0-mcp) · [官网](https://pinkpixel.dev) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pinkpixel-dev/mem0-mcp) · [官网](https://pinkpixel.dev) · 组织维护
 
 **为 AI agent 提供跨会话长期记忆的 Mem0 MCP 服务器**
 

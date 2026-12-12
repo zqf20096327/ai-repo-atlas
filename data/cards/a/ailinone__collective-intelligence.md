@@ -1,6 +1,6 @@
 # ailinone/collective-intelligence
 
-⭐ 229 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
+⭐ 233 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
 
 **多模型协作引擎：按策略调度大量模型协同产出并留审计**
 

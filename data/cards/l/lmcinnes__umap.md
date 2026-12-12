@@ -1,10 +1,10 @@
 # lmcinnes/umap
 
-⭐ 8,353 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
+⭐ 8,352 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
 
-**面向数据科学者的非线性降维与可视化 Python 库**
+**给科研与开发者的非线性降维与可视化库（UMAP）**
 
-UMAP（Uniform Manifold Approximation and Projection）是一种流形学习降维技术，基于黎曼流形的三个假设构建模糊拓扑结构，通过搜索低维投影实现嵌入。既可用于类似 t-SNE 的可视化，也可作为通用非线性降维用于其他机器学习任务的前置步骤。接口继承 sklearn 类，遵循相同的调用 API，支持稀疏矩阵、监督与半监督降维、向已有嵌入添加新点（transform）、inverse transform 及超曲空间嵌入等。支持 densMAP 保留局部密度信息；最近邻图构建依赖 pynndescent，可选 RINND 加速。Python 库形式分发于 PyPI 与 conda-forge，另附 ArXiv 与 JOSS 论文链接。
+UMAP（Uniform Manifold Approximation and Projection）是通用非线性降维技术实现，可用于可视化及作为其他机器学习任务的预处理步骤。算法基于黎曼流形与模糊拓扑结构假设建模，通过搜索保持拓扑结构的低维投影得到嵌入。继承 sklearn 类接口，支持 fit_transform 与 transform，可嵌入 sklearn pipeline；支持有监督/半监督降维、稀疏矩阵、多种距离度量、新样本加入已有嵌入，并集成 densMAP 与 UMATO 变体。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ UMAP（Uniform Manifold Approximation and Projection）是一种流形学习降�
 
 ## 能力要点
 
-- 通用非线性降维，嵌入维度可扩展，不限于二维可视化
-- 支持监督/半监督降维、transform 新点与 inverse transform
-- 支持稀疏矩阵与多种距离度量（含 cosine、correlation）
-- densMAP 与 Parametric UMAP 作为扩展功能提供
+- 继承 sklearn transformer 接口，可作 pipeline 预处理步骤
+- 支持有监督/半监督降维与稀疏矩阵输入
+- 支持余弦、相关等非度量距离及逆变换、双曲嵌入等实验特性
+- 内置 densMAP 与 UMATO 算法支持
 
 ## 适用场景
 
-- 高维数据（如单细胞转录组）的二维可视化探索
-- 作为 sklearn pipeline 中的预处理降维步骤
-- 降维后配合 hdbscan 做聚类
-- 词向量等数据的 cosine 距离嵌入
+- 高维数据（如 MNIST、单细胞转录组）的二维可视化
+- 聚类前用 UMAP 做降维预处理并配合 hdbscan
+- 词向量等需要余弦距离的嵌入可视化
+- 为监督降维任务利用已有标签信息
 
 ## 场景标签
 
- · 领域:机器学习/数据科学工具
+ · 领域:机器学习/数据降维与可视化
 
 ## 证据(README 行号)
 
 > L45: Uniform Manifold Approximation and Projection (UMAP) is a dimension reduction
-> L46: technique that can be used for visualisation similarly to t-SNE, but also for
-> L201: The umap package inherits from sklearn classes, and thus drops in neatly
+> L210: The umap package inherits from sklearn classes, and thus drops in neatly
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `6bbb410a3259` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9fbde4c13111` · [字段定义](../../DATASET.md)*

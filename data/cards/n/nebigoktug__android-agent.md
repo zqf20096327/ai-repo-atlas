@@ -1,6 +1,6 @@
 # nebigoktug/android-agent
 
-⭐ 9 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/nebigoktug/android-agent) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/nebigoktug/android-agent) · 个人维护
 
 **让 AI agent 通过文本方式操作安卓手机与应用的工具**
 

@@ -1,6 +1,6 @@
 # langchain-ai/lca-deepagents
 
-⭐ 55 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/langchain-ai/lca-deepagents) · 组织维护
+⭐ 55 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/langchain-ai/lca-deepagents) · 组织维护
 
 **LangChain Academy 深度 Agent 课程配套材料**
 

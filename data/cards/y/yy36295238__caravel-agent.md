@@ -1,6 +1,6 @@
 # yy36295238/caravel-agent
 
-⭐ 40 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yy36295238/caravel-agent) · [官网](https://www.caravelai.top/) · 组织维护 · 中文 README
+⭐ 40 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yy36295238/caravel-agent) · [官网](https://www.caravelai.top/) · 组织维护 · 中文 README
 
 **本地优先的多 AI 编码 Agent 并行工作台，给开发者集中派任务与验收代码**
 

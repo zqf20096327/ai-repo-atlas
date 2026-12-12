@@ -1,6 +1,6 @@
 # arman-bd/guppylm
 
-⭐ 4,122 · Python · 推送 2026-12-09 · [GitHub](https://github.com/arman-bd/guppylm) · [官网](https://arman-bd.github.io/guppylm/) · 个人维护
+⭐ 4,138 · Python · 推送 2026-12-09 · [GitHub](https://github.com/arman-bd/guppylm) · [官网](https://arman-bd.github.io/guppylm/) · 个人维护
 
 **9M 参数小鱼角色玩具语言模型，教学从零训练全流程**
 

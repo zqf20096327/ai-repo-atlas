@@ -1,6 +1,6 @@
 # chriswritescode-dev/opencode-manager
 
-⭐ 1,122 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) · [官网](https://opencodemanager.app) · 个人维护
+⭐ 1,123 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) · [官网](https://opencodemanager.app) · 个人维护
 
 **自托管的 OpenCode 会话管理 Web 控制台，支持手机与桌面访问**
 

@@ -1,6 +1,6 @@
 # xuliang2024/wechat-notify-agent
 
-⭐ 496 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xuliang2024/wechat-notify-agent) · [官网](https://botcall.me) · 个人维护
+⭐ 461 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xuliang2024/wechat-notify-agent) · [官网](https://botcall.me) · 个人维护
 
 **自托管企业微信通知网关：一条 HTTP 让 AI Agent 消息推到个人微信**
 

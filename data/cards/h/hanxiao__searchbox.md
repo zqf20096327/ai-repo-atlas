@@ -1,6 +1,6 @@
 # hanxiao/searchbox
 
-⭐ 57 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/hanxiao/searchbox) · [官网](https://hanxiao.io/searchbox) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/hanxiao/searchbox) · [官网](https://hanxiao.io/searchbox) · 个人维护
 
 **隔离网环境下的封闭语料问答测试台：本地 Qwen agent 在 token 预算内探索 .zip 资料库并作答**
 

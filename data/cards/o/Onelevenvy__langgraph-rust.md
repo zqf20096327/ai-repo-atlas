@@ -1,6 +1,6 @@
 # Onelevenvy/langgraph-rust
 
-⭐ 11 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Onelevenvy/langgraph-rust) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Onelevenvy/langgraph-rust) · 个人维护
 
 **LangGraph 的 Rust 实现：构建有状态多 actor LLM 应用框架**
 

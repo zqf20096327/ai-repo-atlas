@@ -1,6 +1,6 @@
 # ryannli/secondbrain
 
-⭐ 64 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ryannli/secondbrain) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ryannli/secondbrain) · 个人维护
 
 **本地优先的个人知识库，内置 agent 帮知识工作者筛选与管理阅读**
 

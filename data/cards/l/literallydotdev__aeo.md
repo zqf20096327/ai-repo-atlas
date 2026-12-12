@@ -1,6 +1,6 @@
 # literallydotdev/aeo
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/literallydotdev/aeo) · [官网](https://www.literally.dev) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/literallydotdev/aeo) · [官网](https://www.literally.dev) · 组织维护
 
 **本地运行的 AI 可见性（AEO）审计 CLI：检查 AI 助手是否提及并引用你的品牌**
 

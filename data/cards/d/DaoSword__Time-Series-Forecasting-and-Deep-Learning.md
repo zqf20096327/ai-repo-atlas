@@ -2,9 +2,9 @@
 
 ⭐ 814 · Python · 推送 2026-12-11 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · 个人维护
 
-**时序预测与深度学习研究资源清单（648 篇论文）**
+**时间序列预测与深度学习论文及资源合集**
 
-按年份组织的时序预测与深度学习资源合集：收录 648 篇研究论文（2017–2026），每条含作者、日期与官方代码链接；覆盖异常检测、分类、插补、生成与表示学习等相邻任务。另设基准评测（FinTSB、GIFT-Eval、TIME、QuitoBench）、应用案例（TimeGPT）等章节，提供竞赛、数据集、课程、博客等资源入口。面向研究者与学习者查阅追踪领域文献。
+一个以时间序列预测为主题的资源清单，收录 649 篇按年份（2017–2026）组织的研究论文，多数条目附官方代码链接；范围还包括相邻任务（异常检测、分类、插补、生成、表示学习）以及基准、竞赛、数据集、课程、博客等资源。清单自身不包含可运行的代码或安装流程，仅作为文献与资源导航使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 648 篇时序预测论文（2017–2026），多数附官方代码链接
-- 覆盖预测、异常检测、分类、插补、生成、表示学习等任务
-- 整理 FinTSB、GIFT-Eval、TIME、QuitoBench 等基准与排行榜
-- 目录含竞赛、数据集、课程、博客等资源分类
+- 按年份组织 649 篇时间序列预测论文条目
+- 多数论文条目附官方代码仓库链接
+- 覆盖基准、数据集、课程、博客等多类资源
+- 范围含异常检测、分类、插补、生成等相邻任务
 
 ## 适用场景
 
-- 调研时序预测领域最新论文与官方代码实现
-- 为模型评估寻找合适的公开基准与排行榜
-- 按年份追踪深度学习时序预测的研究趋势
+- 查找时间序列预测方向的研究论文与官方实现
+- 了解时间序列基础模型与基准的最新进展
+- 入门时间序列深度学习时收集课程与资料
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: List of research papers focus on time series forecasting and deep learning, as well as other resources like competit
-> L15: This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including 
-> L43: **Paper count:** **648**
+> L43: **Paper count:** **649**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `23934e6379e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `daccf9f2c6c1` · [字段定义](../../DATASET.md)*

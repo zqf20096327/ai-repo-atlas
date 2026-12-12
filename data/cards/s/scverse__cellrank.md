@@ -1,6 +1,6 @@
 # scverse/cellrank
 
-⭐ 459 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/scverse/cellrank) · [官网](https://cellrank.readthedocs.io/en/latest/) · 组织维护
+⭐ 459 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/scverse/cellrank) · [官网](https://cellrank.readthedocs.io/en/latest/) · 组织维护
 
 **单细胞数据命运映射框架：基于马尔可夫状态建模推断细胞动态**
 

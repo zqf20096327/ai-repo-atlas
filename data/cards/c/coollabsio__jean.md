@@ -1,10 +1,10 @@
 # coollabsio/jean
 
-⭐ 1,468 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 个人维护
+⭐ 1,469 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 组织维护
 
-**AI 编码 agent 的并行开发工作区：每个任务一个 git worktree**
+**为 AI 编程 agent 提供并行开发环境：worktree 隔离+集成工作流**
 
-Jean 为 AI 编码 agent 提供统一的开发工作区：每个任务自动创建独立 git worktree，多个 agent 会话并行运行，并集成 GitHub/Linear/Sentry、多终端、diff 审阅与命令面板等开发工具。支持 Claude、Codex、Cursor 等 10 种 agent CLI 后端，可按模式指定模型与推理档位。以桌面应用（macOS/Windows/Linux）或无头 jean-server 形式运行，所有实例可提供基于 token 认证的浏览器访问；依赖用户已有的 CLI 安装与订阅，无供应商锁定。
+Jean 是一个 AI agent 工作区应用：每个任务分配独立 git worktree，支持并行运行多个 agent 会话，并整合 git 操作、diff 评审、终端、GitHub/Linear/Sentry 集成于同一界面。可作桌面应用（macOS/Windows/Linux）或 Linux 无头服务器运行，桌面端可同时管理本地与远程项目。使用用户自有的各 CLI 安装与订阅，不提供模型托管；桌面依赖系统 webview，服务器版提供 Web Access 与 token 认证。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ Jean 为 AI 编码 agent 提供统一的开发工作区：每个任务自动创�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每任务一个 git worktree，agent 并行会话运行
-- 接入 10 种 agent CLI 后端，支持 MCP、多 agent 协作与模型选择
-- GitHub Issues/PRs/安全告警、Linear、Sentry 集成，可从 issue 起始会话
-- 桌面应用与无头 jean-server 均可经 HTTP/WebSocket 提供 token 认证的 Web UI
+- 每个任务独立 git worktree，多 agent 并行会话与 recap
+- 支持 Claude/Codex/Cursor/OpenCode 等 10 种 AI CLI 后端，含模型选择与 MCP 支持
+- GitHub/Linear/Sentry/CodeRabbit 集成，可从 issue/PR 启动会话
+- 桌面应用、无头服务器（含 systemd 安装脚本与 Docker 镜像）、手机浏览器访问三种形态
 
 ## 适用场景
 
-- 在同一项目里并行运行多个 AI 编码会话而互不冲突
-- 从 GitHub issue 或 Linear 任务一键发起 agent 会话
-- 在远程 Linux 服务器上跑 agent，用浏览器或手机访问会话
+- 同时让多个 AI agent 在不同 worktree 并行改代码
+- 从 GitHub issue 自动建 worktree 出计划并执行
+- 在自有服务器上远程管理 AI 编码会话并从手机查看
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9badfccfc629` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e6831aa7ea87` · [字段定义](../../DATASET.md)*

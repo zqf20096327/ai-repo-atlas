@@ -1,10 +1,10 @@
 # ginlix-ai/LangAlpha
 
-⭐ 2,389 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护
+⭐ 2,391 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护 · 中文 README
 
-**给交易者的开源 AI 交易代理 harness：研究、建仓、监控一体**
+**让 AI agent 以受控权限研究市场并在券商账户交易的开源框架**
 
-开源的 agentic trading harness：用户提出问题后由多个并行分析师子代理读取财报、拉取行情与宏观数据并运行代码，产出 Excel 模型、PDF/HTML 报告、幻灯片与交互式仪表盘等交付物；每个论题（thesis）对应一个持久化 workspace，支持定时简报与价格触发自动化，并可按用户设定的权限边界连接四家券商（Robinhood、Interactive Brokers、moomoo、Webull）下单。提供托管版（beta）、桌面应用与 Docker/源码自托管路径，支持接入 Claude/ChatGPT 订阅或任意 API key、本地模型。Apache 2.0 许可，Python 3.13+。
+面向投资的 agent 工作台：围绕单个论点维护持久化 workspace，多 agent 并行研读财报、行情与宏观数据，产出 Excel 模型、PDF/HTML 报告、幻灯片与交互式仪表盘；支持定时简报与价格触发自动化，结果可投递到 Slack、Discord、Telegram、飞书、iMessage。交易侧由主机端强制权限边界，订单走单一受治理路径，可设只读/模拟/实盘，支持 Robinhood、Interactive Brokers、moomoo、Webull 四家券商。模型可接入 Claude/ChatGPT 订阅、多家 API key 或本地模型。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多分析师子代理并行研究，可中途追加指令重定向
-- 按 thesis 组织的持久化 workspace，文件/对话/代理笔记跨会话留存
-- 定时任务与价格触发自动化，结果可推送 Slack/Discord/Telegram/飞书/iMessage
-- 订单在宿主机单一受治理路径上执行，权限与审批由代码强制
+- 订单路径代码开源、主机端强制执行权限与一次性执行
+- 四大券商接入，能力粒度从只读到实盘可配置
+- 多 agent 并行研究 + workspace 持久化（文件、会话、agent 笔记）
+- 内置 DCF、comps、initiating coverage 等投研技能与图表绘制
 
 ## 适用场景
 
-- 让 AI 代理团队完成一只股票的尽调并生成 initation 报告
-- 设定价格阈值和周期检查，让代理自动盯盘并推送通知
-- 连接自己的券商账户，在权限边界内让代理代为下单
-- 从历史研究文件构建交互式行情/财务仪表盘
+- 让 agent 按我的论点跟踪个股并在触发条件时提醒我
+- 自动生成卖方风格的 initiate coverage 报告和 Excel 模型
+- 在设定好的权限下让 agent 操作我的券商账户
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  The harness for agentic trading.
 > L5:  Open-source AI agents that research the market, build the thesis,
-> L6:  and trade your own brokerage account within the permissions you set.
+> L31: Coding agents got good once they had a harness built for code: a codebase that persists, where every commit builds 
+> L106: ## Agentic trading
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `1420d7e0a435` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `b02530d4c07a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # microsoft/AI-For-Beginners
 
-⭐ 71,728 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/AI-For-Beginners) · 组织维护
+⭐ 71,747 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/AI-For-Beginners) · 组织维护
 
-**面向初学者的 12 周 24 课时 AI 课程**
+**微软面向初学者的 12 周 24 课 AI 课程**
 
-微软出品的 AI 入门课程仓库：12 周 24 课时，覆盖符号式 AI（知识表示与推理）、神经网络与深度学习（用 PyTorch/TensorFlow 代码演示）、计算机视觉（CNN、目标检测、分割、GAN）、NLP（RNN、Transformer、BERT、LLM）、遗传算法、多智能体系统与 AI 伦理。每课含预习材料、可运行 Jupyter Notebook、部分含 Lab，另有测验应用（可本地运行或部署到 Azure）。明确不覆盖经典机器学习、Azure 认知服务应用、聊天机器人与深层数学。
+微软出品的 12 周、24 课时人工智能入门课程仓库，内容覆盖符号 AI（知识表示与推理）、神经网络与深度学习、计算机视觉（CNN/目标检测/分割）、自然语言处理（RNN/Transformer/LLM）、遗传算法、多智能体系统与 AI 伦理等模块。每课含预习材料、可执行 Jupyter Notebook（PyTorch 或 TensorFlow 版）和部分实验（Lab），配套在线或本地运行的测验应用。课程明确不覆盖经典机器学习、AI 商业应用与 Azure 云服务等主题，并指向其他微软课程作为补充。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 24 课时含可运行 Jupyter Notebook 与 Lab
-- 代码示例基于 PyTorch 与 TensorFlow 两个框架
-- 提供 50+ 语言翻译与 Binder 在线运行入口
-- 测验应用可本地运行或部署到 Azure
+- 12 周 24 课的课程结构，含测验与实验
+- 提供 PyTorch 与 TensorFlow 双版本可执行 Jupyter Notebook
+- 仓库含 50+ 语言翻译版本，支持 sparse checkout 精简克隆
+- 配套 quiz-app 可本地运行或部署到 Azure
 
 ## 适用场景
 
-- AI 初学者系统学习神经网络、计算机视觉与 NLP
-- 教师找现成课程结构与 Lab 用于教学
-- 想通过 Notebook 动手实践理解 AI 概念的学习者
+- 零基础入门神经网络与深度学习并动手跑 Notebook
+- 教师按现成课程大纲组织 AI 教学并使用测验应用
+- 系统了解 CV、NLP、强化学习等方向的入门路径
 
 ## 场景标签
 
@@ -43,9 +43,9 @@
 
 ## 证据(README 行号)
 
+> L15: # Artificial Intelligence for Beginners - A Curriculum
 > L21: Explore the world of **Artificial Intelligence** (AI) with our 12-week, 24-lesson curriculum! It includes practical
-> L64: * Different approaches to Artificial Intelligence, including the "good old" symbolic approach with **Knowledge Repr
-> L84: ||Lesson Link|PyTorch/Keras/TensorFlow|Lab|
+> L124: * Executable Jupyter Notebooks, which are often specific to the framework (**PyTorch** or **TensorFlow**). The exe
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `edbaf86714c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `407bf9136da4` · [字段定义](../../DATASET.md)*

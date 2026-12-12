@@ -1,6 +1,6 @@
 # vfaner/muask
 
-⭐ 31 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/vfaner/muask) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/vfaner/muask) · 个人维护 · 中文 README
 
 **面向开发/测试/运维的中文 Text2SQL 桌面客户端**
 

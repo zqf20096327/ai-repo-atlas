@@ -1,10 +1,10 @@
 # openai/openai-python
 
-⭐ 32,345 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
+⭐ 32,348 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
-**Python 开发者接入 OpenAI API 的官方 SDK 客户端库**
+**Python 开发者接入 OpenAI REST API 的官方 SDK**
 
-OpenAI 官方 Python 库，从 OpenAPI 规范自动生成，供 Python 3.10+ 应用访问 OpenAI REST API。提供全量请求/响应类型定义、同步与异步（HTTPX2）双客户端、SSE 流式响应、Realtime WebSocket API、自动分页迭代器、文件上传、Webhook 签名校验（unwrap/verify_signature）以及结构化错误类型。支持 API key 与多种工作负载身份认证（Kubernetes 服务账号、Azure 托管标识、GCP、X.509 mTLS），X.509 模式不支持 Realtime/WebSocket。
+从 OpenAPI 规范生成的官方 Python 库，为 OpenAI REST API 提供类型定义、同步与异步客户端（基于 HTTPX2）。覆盖 Responses API 文本生成、图像理解、流式响应、Realtime WebSocket 多模态会话、分页迭代器、文件上传、webhook 签名校验与统一错误类型。支持 API key、python-dotenv 环境变量，以及 Kubernetes/Azure/GCP 工作负载身份与 X.509 mTLS 认证。要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ OpenAI 官方 Python 库，从 OpenAPI 规范自动生成，供 Python 3.10+ 应
 
 ## 能力要点
 
-- 同步与异步双客户端，默认基于 HTTPX2，可选 aiohttp 传输
-- 支持流式响应（SSE）与 Realtime WebSocket 多模态会话
-- 多种工作负载身份认证：K8s/Azure/GCP/X.509 mTLS
-- 自动分页迭代器与 Pydantic/TypedDict 类型定义
+- 同步与异步双客户端，HTTPX2 默认、可选 aiohttp 传输
+- 支持 API key、K8s/Azure/GCP 工作负载身份与 X.509 mTLS 认证
+- 流式响应（SSE）与 Realtime WebSocket 音视频多模态会话
+- webhook 签名验证与分页、文件上传、类型化请求响应
 
 ## 适用场景
 
 - 在 Python 应用中调用 OpenAI 模型生成文本
-- 构建低延迟多模态实时对话应用
-- 在云托管环境中用短期令牌替代长期 API key
-- 对接 OpenAI Webhook 并验证签名
+- 构建基于 Realtime API 的低延迟语音对话应用
+- 在云上自动环境中用短时令牌替代长期 API key
+- 处理 OpenAI webhook 事件并校验签名
 
 ## 场景标签
 
@@ -45,8 +45,9 @@ OpenAI 官方 Python 库，从 OpenAPI 规范自动生成，供 Python 3.10+ 应
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Python API library
 > L5: The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+
-> L7: and offers both synchronous and asynchronous clients powered by HTTPX2.
+> L26: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0a52052fae24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `88a305ec8e75` · [字段定义](../../DATASET.md)*

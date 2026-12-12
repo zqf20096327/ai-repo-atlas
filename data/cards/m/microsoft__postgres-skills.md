@@ -1,6 +1,6 @@
 # microsoft/postgres-skills
 
-⭐ 69 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/postgres-skills) · 组织维护
+⭐ 71 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/postgres-skills) · 组织维护
 
 **为 AI 编码代理装备 PostgreSQL 指导与数据库工具的插件**
 

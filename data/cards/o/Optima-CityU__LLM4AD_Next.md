@@ -1,6 +1,6 @@
 # Optima-CityU/LLM4AD_Next
 
-⭐ 730 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
+⭐ 729 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
 
 **面向科研与开发者的 LLM 驱动自动算法设计平台**
 

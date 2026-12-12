@@ -1,6 +1,6 @@
 # harentius/GrammifyAI
 
-⭐ 26 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/harentius/GrammifyAI) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/harentius/GrammifyAI) · 个人维护
 
 **macOS 全局文本语法检查工具：选中文本按快捷键即获 LLM 修正**
 

@@ -1,6 +1,6 @@
 # johngbl/qwenproxy
 
-⭐ 50 · TypeScript · ISC · 推送 2026-12-10 · [GitHub](https://github.com/johngbl/qwenproxy) · [官网](https://www.npmjs.com/package/qwenproxy-cli) · 个人维护
+⭐ 50 · TypeScript · ISC · 推送 2026-12-12 · [GitHub](https://github.com/johngbl/qwenproxy) · [官网](https://www.npmjs.com/package/qwenproxy-cli) · 个人维护
 
 **为 AI 编码客户端提供 Qwen 网页版兼容 API 的本地网关**
 

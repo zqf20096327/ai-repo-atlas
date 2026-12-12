@@ -1,6 +1,6 @@
 # MinaSaad1/n8n-ai-agents
 
-⭐ 13 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/MinaSaad1/n8n-ai-agents) · [官网](https://www.mina-saad.com) · 个人维护
+⭐ 14 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/MinaSaad1/n8n-ai-agents) · [官网](https://www.mina-saad.com) · 个人维护
 
 **17 个生产级 n8n AI agent 模板策展目录**
 

@@ -1,6 +1,6 @@
 # jpezzulli/sglang-rtxpro6000
 
-⭐ 220 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jpezzulli/sglang-rtxpro6000) · [官网](https://msoexpert.com) · 个人维护
+⭐ 220 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jpezzulli/sglang-rtxpro6000) · [官网](https://msoexpert.com) · 个人维护
 
 **单卡 RTX PRO 6000 上运行 Qwen3.8 Flash-Next 的 SGLang 派生推理运行时**
 

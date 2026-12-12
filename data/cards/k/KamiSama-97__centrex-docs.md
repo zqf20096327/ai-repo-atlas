@@ -1,6 +1,6 @@
 # KamiSama-97/centrex-docs
 
-⭐ 4 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/KamiSama-97/centrex-docs) · [官网](https://goateddev.com/centrex/) · 组织维护
+⭐ 5 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/KamiSama-97/centrex-docs) · [官网](https://goateddev.com/centrex/) · 组织维护
 
 **给客服中心管理员用的 Genesys Cloud MCP 服务器，AI 安全读写组织**
 

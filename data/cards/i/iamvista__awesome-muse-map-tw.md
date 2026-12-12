@@ -1,6 +1,6 @@
 # iamvista/awesome-muse-map-tw
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/iamvista/awesome-muse-map-tw) · [官网](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/iamvista/awesome-muse-map-tw) · [官网](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide) · 个人维护 · 中文 README
 
 **台湾用户的 Meta Muse 个人 AI 代理学习资源地图（清单）**
 

@@ -1,6 +1,6 @@
 # allenai/allenact
 
-⭐ 382 · Python · NOASSERTION · 推送 2026-05-19 · [GitHub](https://github.com/allenai/allenact) · [官网](https://www.allenact.org) · 组织维护
+⭐ 383 · Python · NOASSERTION · 推送 2026-05-19 · [GitHub](https://github.com/allenai/allenact) · [官网](https://www.allenact.org) · 组织维护
 
 **面向具身 AI 研究的模块化强化学习框架**
 

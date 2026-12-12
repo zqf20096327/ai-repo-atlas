@@ -1,6 +1,6 @@
 # darshankabariya/zkvm-inference
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/darshankabariya/zkvm-inference) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/darshankabariya/zkvm-inference) · 个人维护
 
 **研究者：在通用 zkVM 中为 LLM 推理生成可验证证明**
 

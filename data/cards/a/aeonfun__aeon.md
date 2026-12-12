@@ -1,6 +1,6 @@
 # aeonfun/aeon
 
-⭐ 806 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aeonfun/aeon) · [官网](https://www.aeon.fun) · 个人维护
+⭐ 806 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aeonfun/aeon) · [官网](https://www.aeon.fun) · 个人维护
 
 **让个人在 GitHub Actions 上 24/7 无人值守运行 agent 技能群的框架**
 

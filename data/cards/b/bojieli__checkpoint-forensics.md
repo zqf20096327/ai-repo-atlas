@@ -1,6 +1,6 @@
 # bojieli/checkpoint-forensics
 
-⭐ 12 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/bojieli/checkpoint-forensics) · [官网](https://01.me/en/2026/11/checkpoint-forensics/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/bojieli/checkpoint-forensics) · [官网](https://01.me/en/2026/11/checkpoint-forensics/) · 个人维护 · 中文 README
 
 **从开源权重模型读取初始化所用 GPU 线程数的取证工具**
 

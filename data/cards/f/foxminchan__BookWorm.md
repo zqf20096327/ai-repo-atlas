@@ -1,6 +1,6 @@
 # foxminchan/BookWorm
 
-⭐ 508 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 508 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
 **基于 Aspire 微服务构建多智能体应用的参考架构**
 

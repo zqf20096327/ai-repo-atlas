@@ -1,6 +1,6 @@
 # wgcyeo/WorldMM
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/wgcyeo/WorldMM) · [官网](https://worldmm.github.io) · 组织维护
+⭐ 139 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/wgcyeo/WorldMM) · [官网](https://worldmm.github.io) · 组织维护
 
 **长视频推理的动态多模态记忆 agent 研究框架**
 

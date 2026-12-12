@@ -1,6 +1,6 @@
 # himanshu5trpth/too-many-agents
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/himanshu5trpth/too-many-agents) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/himanshu5trpth/too-many-agents) · 个人维护
 
 **给多 AI agent 团队提供终端统一编排与共享世界模型的控制平面**
 

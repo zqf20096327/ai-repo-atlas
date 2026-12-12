@@ -1,6 +1,6 @@
 # akabe/ocaml-jupyter
 
-⭐ 318 · Jupyter Notebook · MIT · 推送 2026-03-12 · [GitHub](https://github.com/akabe/ocaml-jupyter) · [官网](https://akabe.github.io/ocaml-jupyter/) · 个人维护
+⭐ 317 · Jupyter Notebook · MIT · 推送 2026-03-12 · [GitHub](https://github.com/akabe/ocaml-jupyter) · [官网](https://akabe.github.io/ocaml-jupyter/) · 个人维护
 
 **面向 Jupyter 的 OCaml 内核：在笔记本中提供 OCaml REPL**
 

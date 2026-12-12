@@ -1,6 +1,6 @@
 # gunthercox/ChatterBot
 
-⭐ 14,526 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/gunthercox/ChatterBot) · [官网](http://docs.chatterbot.us/) · 个人维护
+⭐ 14,525 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/gunthercox/ChatterBot) · [官网](http://docs.chatterbot.us/) · 个人维护
 
 **面向开发者的 Python 机器学习对话引擎，用于创建聊天机器人**
 

@@ -1,6 +1,6 @@
 # foldl/chatllm.cpp
 
-⭐ 946 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/foldl/chatllm.cpp) · 个人维护 · 中文 README
+⭐ 947 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/foldl/chatllm.cpp) · 个人维护 · 中文 README
 
 **纯 C++ 本地大模型推理引擎，CPU/GPU 实时对话**
 

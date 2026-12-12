@@ -1,6 +1,6 @@
 # xinshuowl/DeltaForce-Trader
 
-⭐ 10 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/xinshuowl/DeltaForce-Trader) · [官网](https://github.com/xinshuowl/DeltaForce-Trader/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/xinshuowl/DeltaForce-Trader) · [官网](https://github.com/xinshuowl/DeltaForce-Trader/releases/latest) · 个人维护 · 中文 README
 
 **三角洲行动玩家用的交易行自动批量上架/下架工具**
 

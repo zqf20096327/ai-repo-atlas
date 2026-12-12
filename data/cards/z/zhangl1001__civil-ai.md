@@ -1,6 +1,6 @@
 # zhangl1001/civil-ai
 
-⭐ 41 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/zhangl1001/civil-ai) · [官网](https://github.com/zhangl1001/civil-ai/releases/latest) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/zhangl1001/civil-ai) · [官网](https://github.com/zhangl1001/civil-ai/releases/latest) · 个人维护 · 中文 README
 
 **面向教育开发者的本地优先自适应教学 Agent 基础实现**
 

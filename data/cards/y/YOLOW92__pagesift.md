@@ -1,6 +1,6 @@
 # YOLOW92/pagesift
 
-⭐ 322 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/YOLOW92/pagesift) · [官网](https://pagesift.tech) · 个人维护 · 中文 README
+⭐ 323 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/YOLOW92/pagesift) · [官网](https://pagesift.tech) · 个人维护 · 中文 README
 
 **给开发者的本地优先 Rust 网页与文档抓取解析引擎**
 

@@ -1,6 +1,6 @@
 # RobbsLuo/Coding2API
 
-⭐ 63 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
+⭐ 65 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
 **给开发者的多渠道编码订阅凭证池，封装为 OpenAI 兼容 API**
 

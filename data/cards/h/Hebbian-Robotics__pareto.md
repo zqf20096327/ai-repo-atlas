@@ -1,6 +1,6 @@
 # Hebbian-Robotics/pareto
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Hebbian-Robotics/pareto) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Hebbian-Robotics/pareto) · 组织维护
 
 **为机器人团队从演示数据中筛选训练样本的数据策展系统**
 

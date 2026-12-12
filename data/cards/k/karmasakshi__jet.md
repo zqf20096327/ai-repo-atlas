@@ -1,6 +1,6 @@
 # karmasakshi/jet
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
 
 **面向开发者的 Angular PWA 起步套件，内置 AI/MCP 样板**
 

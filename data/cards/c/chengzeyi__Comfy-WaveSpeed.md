@@ -1,6 +1,6 @@
 # chengzeyi/Comfy-WaveSpeed
 
-⭐ 1,239 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/chengzeyi/Comfy-WaveSpeed) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=Comfy-WaveSpeed) · 个人维护
+⭐ 1,240 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/chengzeyi/Comfy-WaveSpeed) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=Comfy-WaveSpeed) · 个人维护
 
 **ComfyUI 本地扩散模型推理加速插件（缓存+编译）**
 

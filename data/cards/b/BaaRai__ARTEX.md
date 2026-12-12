@@ -1,10 +1,10 @@
 # BaaRai/ARTEX
 
-⭐ 37,080 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
+⭐ 38,323 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
 
-**自托管的 LLM 多智能体自主渗透测试平台**
+**自托管多 Agent 自主渗透测试平台：发现绑定证据**
 
-ARTEX 是一个自托管、模型无关的 LLM 驱动渗透测试平台：规划器将目标拆解为意图，worker 调用真实工具执行并回写结果，结果写入资产图与探索图两张关联图。每个发现可绑定捕获的 HTTP 请求/响应作为证据，所有自主操作经过范围规则、人工审批门与预算控制。单个 Go 二进制内嵌 Next.js UI，依赖 PostgreSQL，通过 Docker Compose 部署，AGPL-3.0 许可。
+ARTEX 是自托管、LLM 驱动的渗透测试平台：planner 将目标分解为 intent，worker 调用真实工具执行并写回资产图与探索图两张关联图结构；每条发现可绑定捕获的请求/响应证据，自主动作经作用域规则、审批门与预算约束。单 Go 二进制内嵌 Next.js UI，后端 PostgreSQL，经 Docker Compose 部署，支持多 LLM 配置轮换与故障转移。另提供 MITM 录制代理、浏览器流量捕获扩展与共享浏览器接管机制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ARTEX 是一个自托管、模型无关的 LLM 驱动渗透测试平台：规划
 
 ## 能力要点
 
-- 双图架构：资产图记录目标认知，探索图记录测试进程，锚点关联并计算覆盖度
-- MITM 记录代理与浏览器扩展捕获真实流量，发现绑定逐字证据并支持复测循环
-- 多 provider worker 轮换：按顺序在多个 LLM 配置间分配意图并支持故障转移
-- 人工在环审批、argv 前缀规则、token 与回合预算等自主性约束机制
+- 双图架构：共享资产图 + 每任务探索图，锚点互链
+- 录制 MITM 代理与浏览器扩展捕获真实流量作为发现证据
+- 人机协同审批、argv 前缀规则、作用域/拒绝门与 token/回合预算
+- 多 LLM worker 轮换与任务级故障转移
 
 ## 适用场景
 
-- 对自有资产发起自主渗透测试并留存可审计证据链
-- 多 LLM 配置轮换执行长期多步攻击链任务
-- 对已报告漏洞做自动化复测并更新修复状态
-- 生成带流量快照的渗透测试报告与导出
+- 对授权目标执行自主渗透测试并留存可复核证据
+- 漏洞复测：retester agent 重跑发现并记录是否可复现
+- 人机协同场景下审批 Agent 的关键动作与拦截请求
+- 按资产覆盖图追踪测试进度与盲区
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ ARTEX 是一个自托管、模型无关的 LLM 驱动渗透测试平台：规划
 
 ## 证据(README 行号)
 
+> L7: Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
 > L21: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-> L35: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
+> L152: The **planner** reads the exploration graph, judges goals, and dispatches intents only when there
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fe263cc4f3ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2185701d8815` · [字段定义](../../DATASET.md)*

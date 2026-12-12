@@ -1,6 +1,6 @@
 # xiaofang142/hivemtk
 
-⭐ 260 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/xiaofang142/hivemtk) · [官网](https://xapptool.cn/) · 组织维护 · 中文 README
+⭐ 263 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/xiaofang142/hivemtk) · [官网](https://xapptool.cn/) · 组织维护 · 中文 README
 
 **私域运营团队的自托管 AI 营销系统，多渠道触达且数据零出域**
 

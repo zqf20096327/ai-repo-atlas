@@ -1,6 +1,6 @@
 # winyunq/UnrealMotionGraphicsMCP
 
-⭐ 228 · C++ · MIT · 推送 2026-08-02 · [GitHub](https://github.com/winyunq/UnrealMotionGraphicsMCP) · [官网](https://winyunq.github.io/UnrealMotionGraphicsMCP/) · 个人维护 · 中文 README
+⭐ 229 · C++ · MIT · 推送 2026-08-02 · [GitHub](https://github.com/winyunq/UnrealMotionGraphicsMCP) · [官网](https://winyunq.github.io/UnrealMotionGraphicsMCP/) · 个人维护 · 中文 README
 
 **面向 UE5 UMG 界面的 MCP 插件：AI agent 读写界面结构与蓝图**
 

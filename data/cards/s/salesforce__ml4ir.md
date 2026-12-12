@@ -1,6 +1,6 @@
 # salesforce/ml4ir
 
-⭐ 105 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/ml4ir) · 组织维护
+⭐ 104 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/ml4ir) · 组织维护
 
 **面向搜索应用的深度学习模型训练与部署库**
 

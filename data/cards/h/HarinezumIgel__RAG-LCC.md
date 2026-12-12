@@ -1,6 +1,6 @@
 # HarinezumIgel/RAG-LCC
 
-⭐ 37 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
 
 **本地 RAG 实验实验室：定位检索与上下文组装失败原因**
 

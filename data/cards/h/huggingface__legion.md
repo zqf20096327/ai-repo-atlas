@@ -1,6 +1,6 @@
 # huggingface/legion
 
-⭐ 139 · Python · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/legion) · 组织维护
+⭐ 140 · Python · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
 **在容器中运行协作 agent 团队，执行 Harbor 任务并汇报进度**
 

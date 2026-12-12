@@ -1,6 +1,6 @@
 # erayendes/kortext
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/erayendes/kortext) · [官网](https://www.npmjs.com/package/kortext) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/erayendes/kortext) · [官网](https://www.npmjs.com/package/kortext) · 个人维护
 
 **为 AI 驱动开发生成项目宪法文档的本地 CLI 工具**
 

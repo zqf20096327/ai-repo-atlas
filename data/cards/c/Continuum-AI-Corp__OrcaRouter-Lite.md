@@ -1,6 +1,6 @@
 # Continuum-AI-Corp/OrcaRouter-Lite
 
-⭐ 4,311 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) · [官网](https://www.orcarouter.ai) · 组织维护 · 中文 README
+⭐ 4,336 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) · [官网](https://www.orcarouter.ai) · 组织维护 · 中文 README
 
 **给开发者和团队自托管的 LLM 路由网关：按 agent 计费与预算控制**
 

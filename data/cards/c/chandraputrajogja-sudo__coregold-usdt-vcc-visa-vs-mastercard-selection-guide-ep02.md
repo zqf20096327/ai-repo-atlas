@@ -1,6 +1,6 @@
 # chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02
 
-⭐ 54 · 推送 2026-12-03 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 77 · 推送 2026-12-03 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 USDT 虚拟卡用户的 VISA/Mastercard 选型教程海报**
 

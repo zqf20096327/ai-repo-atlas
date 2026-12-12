@@ -1,6 +1,6 @@
 # AbdoKnbGit/tau
 
-⭐ 437 · TypeScript · 推送 2026-12-08 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
+⭐ 437 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
 **面向开发者的终端自适应编码 agent，多 provider 直连**
 

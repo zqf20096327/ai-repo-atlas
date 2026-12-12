@@ -1,6 +1,6 @@
 # samzong/gmc
 
-⭐ 27 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/samzong/gmc) · [官网](https://gmc.samzong.me) · 个人维护
+⭐ 27 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/samzong/gmc) · [官网](https://gmc.samzong.me) · 个人维护
 
 **面向 AI 编码时代的 Git worktree 工作流 CLI，支持并行 agent 与 AI 提交信息**
 

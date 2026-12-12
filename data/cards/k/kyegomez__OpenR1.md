@@ -1,6 +1,6 @@
 # kyegomez/OpenR1
 
-⭐ 31 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/OpenR1) · [官网](https://swarms.ai) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kyegomez/OpenR1) · [官网](https://swarms.ai) · 个人维护 · 中文 README
 
 **DeepSeek R1 的开源复现，提供 GRPO 强化学习训练流程**
 

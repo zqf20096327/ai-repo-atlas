@@ -1,6 +1,6 @@
 # openai/transformer-debugger
 
-⭐ 4,122 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/transformer-debugger) · 组织维护
+⭐ 4,123 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/transformer-debugger) · 组织维护
 
 **OpenAI 出品的小语言模型行为调查工具（可解释性）**
 

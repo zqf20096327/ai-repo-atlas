@@ -1,6 +1,6 @@
 # scottstirling/pi2llm
 
-⭐ 19 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/scottstirling/pi2llm) · [官网](https://scottstirling.github.io/pi2llm/) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scottstirling/pi2llm) · [官网](https://scottstirling.github.io/pi2llm/) · 个人维护
 
 **在 PixInsight 内调用 LLM 的天文摄影处理助手脚本**
 

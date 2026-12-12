@@ -1,6 +1,6 @@
 # PAIR-code/lumi
 
-⭐ 211 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PAIR-code/lumi) · [官网](https://lumi.withgoogle.com) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/PAIR-code/lumi) · [官网](https://lumi.withgoogle.com) · 组织维护
 
 **帮助读者快速阅读理解 arXiv 论文的 AI 辅助阅读应用**
 

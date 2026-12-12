@@ -1,6 +1,6 @@
 # SMTG-Bham/AmorphGen
 
-⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
 
 **科研用户的非晶结构生成工具：熔淬 MD 与随机放置**
 

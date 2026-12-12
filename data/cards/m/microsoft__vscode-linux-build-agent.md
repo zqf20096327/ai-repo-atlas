@@ -1,6 +1,6 @@
 # microsoft/vscode-linux-build-agent
 
-⭐ 47 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/vscode-linux-build-agent) · 组织维护
+⭐ 48 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/vscode-linux-build-agent) · 组织维护
 
 **VS Code 项目使用的 Linux CI 构建代理配置仓库**
 

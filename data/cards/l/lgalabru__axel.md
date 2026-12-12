@@ -1,6 +1,6 @@
 # lgalabru/axel
 
-⭐ 367 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 组织维护
+⭐ 369 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lgalabru/axel) · [官网](https://axel.md) · 组织维护
 
 **为 Rex 终端编排多个编码 agent 的线程与命名代理管理器**
 

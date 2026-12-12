@@ -1,6 +1,6 @@
 # anthropics/tailscale-hint-extension
 
-⭐ 25 · HTML · 推送 2025-12-29 · [GitHub](https://github.com/anthropics/tailscale-hint-extension) · 组织维护
+⭐ 24 · HTML · 推送 2025-12-29 · [GitHub](https://github.com/anthropics/tailscale-hint-extension) · 组织维护
 
 **Tailscale .local 域名解析失败时显示排障提示的 Chrome 扩展**
 

@@ -1,6 +1,6 @@
 # gebruder/wirken
 
-⭐ 223 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 组织维护
+⭐ 224 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 组织维护
 
 **为自主 agent 提供身份隔离、凭据保管与审计的企业网关**
 

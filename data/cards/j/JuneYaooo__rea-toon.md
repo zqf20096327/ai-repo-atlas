@@ -1,6 +1,6 @@
 # JuneYaooo/rea-toon
 
-⭐ 381 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/JuneYaooo/rea-toon) · 个人维护 · 中文 README
+⭐ 384 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/JuneYaooo/rea-toon) · 个人维护 · 中文 README
 
 **用 AI agent 拆解短剧：为什么火、剧本与分镜怎么写**
 

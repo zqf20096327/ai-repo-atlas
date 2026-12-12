@@ -1,6 +1,6 @@
 # HeiGeAi/google-perks-manager
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HeiGeAi/google-perks-manager) · [官网](https://www.heigeai.com/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HeiGeAi/google-perks-manager) · [官网](https://www.heigeai.com/) · 个人维护 · 中文 README
 
 **多账号 Google AI 订阅权益与 Colab 算力的本地桌面管理工具**
 

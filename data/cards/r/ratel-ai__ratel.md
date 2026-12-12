@@ -1,6 +1,6 @@
 # ratel-ai/ratel
 
-⭐ 587 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ratel-ai/ratel) · [官网](https://www.ratel.sh/) · 组织维护
+⭐ 588 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ratel-ai/ratel) · [官网](https://www.ratel.sh/) · 组织维护
 
 **自托管的 AI agent 追踪分析与改进平台**
 

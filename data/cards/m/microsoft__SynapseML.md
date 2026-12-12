@@ -1,6 +1,6 @@
 # microsoft/SynapseML
 
-⭐ 5,263 · Scala · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/SynapseML) · [官网](http://aka.ms/spark) · 组织维护
+⭐ 5,263 · Scala · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/SynapseML) · [官网](http://aka.ms/spark) · 组织维护
 
 **构建在 Apache Spark 上的分布式机器学习 Python 库**
 

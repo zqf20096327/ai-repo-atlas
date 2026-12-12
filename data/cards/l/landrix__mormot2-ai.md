@@ -1,6 +1,6 @@
 # landrix/mormot2-ai
 
-⭐ 12 · Pascal · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/landrix/mormot2-ai) · 个人维护
+⭐ 12 · Pascal · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/landrix/mormot2-ai) · 个人维护
 
 **为 FPC/Delphi 开发者提供 MCP 服务、LLM 客户端、向量检索与 RAG 的 mORMot2 扩展库**
 

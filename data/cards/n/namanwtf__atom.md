@@ -1,6 +1,6 @@
 # namanwtf/atom
 
-⭐ 3 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/namanwtf/atom) · [官网](https://namanwtf.github.io/atom/) · 个人维护
+⭐ 3 · Kotlin · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/namanwtf/atom) · [官网](https://namanwtf.github.io/atom/) · 个人维护
 
 **安卓设备上的开源 AI agent：替你操作应用并本地跑 Linux**
 

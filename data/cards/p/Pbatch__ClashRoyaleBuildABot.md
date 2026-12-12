@@ -1,6 +1,6 @@
 # Pbatch/ClashRoyaleBuildABot
 
-⭐ 415 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Pbatch/ClashRoyaleBuildABot) · [官网](https://pbatch.github.io/ClashRoyaleBuildABot/) · 组织维护
+⭐ 419 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Pbatch/ClashRoyaleBuildABot) · [官网](https://pbatch.github.io/ClashRoyaleBuildABot/) · 组织维护
 
 **在安卓手机/模拟器上自动玩皇室战争的机器人平台**
 

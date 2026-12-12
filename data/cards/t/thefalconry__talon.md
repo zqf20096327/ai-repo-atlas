@@ -1,6 +1,6 @@
 # thefalconry/talon
 
-⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 组织维护
+⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 组织维护
 
 **多平台 agentic AI 守护进程：接入 Telegram/Discord 等前端与可插拔后端**
 

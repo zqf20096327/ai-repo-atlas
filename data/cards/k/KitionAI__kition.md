@@ -1,10 +1,10 @@
 # KitionAI/kition
 
-⭐ 826 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
+⭐ 828 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
 
-**人与 AI agent 共用同一文件的多编辑器桌面套件**
+**人与 AI agent 共同编辑文件的 16 合 1 开源桌面编辑套件**
 
-一个桌面应用，内置 16 个专业编辑器（kit），覆盖办公、设计、媒体与工程四类文件：Markdown、表格、幻灯片、PDF、.psd 分层图、.dxf CAD 图、3D 场景等，文件保留原格式保存在本地文件夹。内置 AI agent 通过与人工相同的约 6,000 条命令直接编辑用户已有文件，逐步列出操作并在草稿副本中待用户合并或丢弃。agent 可接入用户自己的模型提供商；Claude Code、Codex、Cursor 等 MCP 客户端也可经 npm CLI 不经应用使用同一批编辑器。提供 SDK、KHP 开放协议与自托管团队版 Kition One。当前为 beta，Linux 版为实验性。
+Kition Desktop 将文档、表格、幻灯片、PDF、分层图像、视频时间线、CAD 与 3D 场景等 16 种编辑器（kit）整合进一个桌面应用，文件保存在本地文件夹。内置 AI agent 通过 Kit Harness Protocol（KHP）调用与编辑器相同的命令来修改打开的文件，支持 Live（直接编辑、可撤销）与 Draft（先审阅后合并）两种模式；也可连接自有模型提供商或使用官方托管服务。macOS/Windows 提供下载，Linux 为实验性版本，当前处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 16 个编辑器直接打开并保存原格式文件（.docx/.xlsx/.psd/.dxf 等）
-- AI agent 与用户运行同一套约 6,000 条编辑命令
-- 逐步操作日志与草稿副本，合并前不覆盖用户改动
-- KHP 开放协议，MCP 客户端（Claude Code/Codex/Cursor）可脱离应用使用 kits
+- 16 种 kit 编辑器覆盖办公、设计、媒体与工程场景
+- agent 与用户通过同一命令集编辑同一文档，操作步骤可在面板查看
+- 开放协议 KHP，任何 agent 或 MCP 客户端（Claude Code、Codex、Cursor）可不经应用直接使用 kit
+- 本地编辑无需账号，无使用数据收集与广告
 
 ## 适用场景
 
-- 让 agent 修改现有 .psd/.docx/.xlsx 文件的指定部分而不破坏其余内容
-- 人工与 AI 在同一文件上交替编辑
-- 通过 SDK 把编辑器嵌入自己的产品并暴露给 AI agent
+- 让 AI agent 修改我打开中的 .psd 图层或 .xlsx 公式
+- 在同一个桌面应用里完成文档、表格、幻灯片和 CAD 图纸的编辑
+- 通过 MCP 客户端把 16 种编辑器接入已有的 agent 工作流
+- 用 Kition SDK 把编辑器嵌入自己的网页产品
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:办公/创意编辑软件
 
 ## 证据(README 行号)
 
-> L30: Kition is a desktop app where every file opens in a real editor: a Word document, a spreadsheet,
-> L34: An AI agent works in the same editors. It does not hand you a new file to replace yours: it opens
-> L152: Kition Desktop has an agent built in: connect your own model provider or use Kition's hosted one.
+> L6:  Sixteen professional editors in one free desktop app, used by you and your AI agent on the same files.
+> L146: Kition Desktop has an agent built in: connect your own model provider or use Kition's hosted one.
+> L158: - **Open source.** Kition Desktop, the sixteen kits and the Kition SDK are Apache-2.0.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6cf4f103870f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0270e44cd9a1` · [字段定义](../../DATASET.md)*

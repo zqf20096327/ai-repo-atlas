@@ -1,6 +1,6 @@
 # MicTx/spec-harness
 
-⭐ 320 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
+⭐ 320 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
 **给 AI 编程智能体的任务包工作流：冻结目标、证据门禁、Git 交付**
 

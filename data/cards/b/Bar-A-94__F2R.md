@@ -1,6 +1,6 @@
 # Bar-A-94/F2R
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Bar-A-94/F2R) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Bar-A-94/F2R) · 个人维护
 
 **F2R：让 LLM 多数投票在首个重复答案即停止的自适应采样库**
 

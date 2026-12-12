@@ -1,6 +1,6 @@
 # rajpoot-8047/Stonic-AI-Cracked
 
-⭐ 3 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rajpoot-8047/Stonic-AI-Cracked) · [官网](https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest) · 个人维护
+⭐ 5 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rajpoot-8047/Stonic-AI-Cracked) · [官网](https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest) · 个人维护
 
 **本地优先的 Windows AI 桌面伴侣：语音交互与自主桌面控制**
 

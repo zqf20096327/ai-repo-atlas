@@ -1,6 +1,6 @@
 # JuliaML/MLDatasets.jl
 
-⭐ 239 · Julia · MIT · 推送 2026-10-21 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable) · 组织维护
+⭐ 238 · Julia · MIT · 推送 2026-10-21 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable) · 组织维护
 
 **Julia 机器学习基准数据集的下载与访问通用接口包**
 

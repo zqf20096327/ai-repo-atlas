@@ -1,6 +1,6 @@
 # XZZKANY/StoryForge
 
-⭐ 32 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XZZKANY/StoryForge) · [官网](https://github.com/XZZKANY/StoryForge/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XZZKANY/StoryForge) · [官网](https://github.com/XZZKANY/StoryForge/releases/latest) · 个人维护 · 中文 README
 
 **给长篇小说作者的本地优先 AI 写作 IDE：审稿改稿、防吃书**
 

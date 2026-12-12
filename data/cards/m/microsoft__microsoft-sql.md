@@ -1,6 +1,6 @@
 # microsoft/microsoft-sql
 
-⭐ 80 · PowerShell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/microsoft-sql) · 组织维护
+⭐ 81 · PowerShell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/microsoft-sql) · 组织维护
 
 **微软 SQL 团队发布的可安装 agent 技能插件市场**
 

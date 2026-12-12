@@ -1,6 +1,6 @@
 # neosun100/cosyvoice-docker
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/neosun100/cosyvoice-docker) · 个人维护 · 中文 README
+⭐ 90 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/neosun100/cosyvoice-docker) · 个人维护 · 中文 README
 
 **CosyVoice 语音合成的 All-in-One Docker 服务：Web UI + API + 声音克隆**
 

@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 96,992 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 97,378 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**给 dsh 用户的免费模型接入插件，免登录免 Key**
+**dsh 插件：免账号免 Key 使用多个免费模型车道**
 
-DeepSeek Harness（dsh）的模型 provider 插件，以纯挂载方式运行，不改内核、无构建步骤、零运行时依赖。装上后在模型选择器中提供免费车道（OpenCode 免密网关、Kilo 公共网关）、十个账号渠道、77 家提供商的聚合渠道及降级路由链；内置本地网关（Chat Completions/Responses/Anthropic Messages 三种协议）、用量看板与十四个设置页。免费额度由上游单方面提供，可能限流或下线，Kilo 免费池声明 prompt 可能被上游记录。
+DeepSeek Harness（dsh）的模型 provider 插件，安装后在模型选择器中新增免费车道（OpenCode 免密网关、Kilo 公共网关）等多个模型来源。提供十个账号渠道接入、77 家提供商的 Key 聚合、思考预算下发、本地 OpenAI 兼容/Anthropic Messages 网关、降级路由链与用量看板。以纯插件方式挂载：不改宿主内核、无构建步骤、零运行时依赖；免费额度由上游单方面提供，可能限流或下线，README 明确提示勿经免费车道发送敏感内容。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ DeepSeek Harness（dsh）的模型 provider 插件，以纯挂载方式运行，
 
 ## 能力要点
 
-- 免费车道无需账号、Key 或后台配额
+- 免费车道无需登录、注册或 API Key
 - 本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议
-- 十三个/十四个设置页含路由链、用量看板、插件升级
-- 思考强度下发真实 token 预算，tool_result 就地重写省 token
+- 聚合渠道内置 77 家提供商，支持按 provider/model 配置
+- 多模型降级链（combo）与本地 Token 用量看板
 
 ## 适用场景
 
-- 在 dsh 里不填 Key 直接使用免费模型对话
-- 把自有账号与自有 Key 模型串成降级链
-- 通过本地网关让本机其它工具复用模型通道
+- 在不填 API Key 的情况下让 dsh 调用免费模型
+- 把自有账号渠道与自购 Key 的模型串成降级链
+- 通过本地网关让本机其它工具复用同一模型清单
 
 ## 场景标签
 
@@ -45,6 +45,7 @@ DeepSeek Harness（dsh）的模型 provider 插件，以纯挂载方式运行，
 ## 证据(README 行号)
 
 > L66: dsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。
+> L68: 插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。
 > L80: |让本机其它工具复用|本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议|
 
 ## 星数曲线
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `547e336e4e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `480c7f965e98` · [字段定义](../../DATASET.md)*

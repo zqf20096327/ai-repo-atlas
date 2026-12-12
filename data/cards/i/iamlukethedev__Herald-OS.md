@@ -1,6 +1,6 @@
 # iamlukethedev/Herald-OS
 
-⭐ 682 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/iamlukethedev/Herald-OS) · 个人维护
+⭐ 681 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/iamlukethedev/Herald-OS) · 个人维护
 
 **以 Hermes Agent 为交互界面的 agent 原生操作系统**
 

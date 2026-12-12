@@ -1,6 +1,6 @@
 # CheswickDEV/claude-fable-5-prompt-optimizer
 
-⭐ 15 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/CheswickDEV/claude-fable-5-prompt-optimizer) · 个人维护
+⭐ 16 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/CheswickDEV/claude-fable-5-prompt-optimizer) · 个人维护
 
 **面向 Claude Fable 5 的提示词优化器（claude.ai Project 形式）**
 

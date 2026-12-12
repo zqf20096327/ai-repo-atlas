@@ -1,6 +1,6 @@
 # MemTensor/memmy-agent
 
-⭐ 2,387 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MemTensor/memmy-agent) · [官网](https://memmy.bot) · 组织维护 · 中文 README
+⭐ 2,388 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MemTensor/memmy-agent) · [官网](https://memmy.bot) · 组织维护 · 中文 README
 
 **给多个 AI agent 提供共享本地记忆与上下文的个人 agent 中枢**
 

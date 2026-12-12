@@ -1,10 +1,10 @@
 # pallavi-shekhar/ai-engineering-interview-questions-company-wise
 
-⭐ 2,266 · Markdown · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
+⭐ 2,269 · Markdown · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
 
-**面向 AI 工程面试者的 35 家公司面试真题与答案集**
+**面向 AI 工程求职者的 35 家公司面试题答案速查清单**
 
-按公司组织的 AI 工程面试题库：汇总 35 家公司公开报道的面试题，覆盖 LLM 内部机制、推理与 GPU 性能、RAG 检索、Agent 与工具调用等主题；每题标注出题公司，有答案的附外部文章或视频链接。使用方式为阅读与检索，无安装或运行环节。内容来自公开面经，作者声明面试流程因团队、级别和地区而异，仅供参考。
+由 Outcome School 维护的 AI 工程面试题清单，收录公开报道的 35 家公司面试题并逐公司组织，覆盖 AI Engineer、LLM Engineer、MLOps 等 15 类岗位。内容按 LLM 内部机制、推理与 GPU 性能、RAG 检索、Agent 与工具调用等主题分组，跨公司高频题单独列出并标注提问公司，部分题目附外部答案链接。README 明确说明题目非机密、面试流程会变化，仅作参考地图使用，并持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 35 家公司的 AI 工程面试题并按公司分节
-- 按主题分组：LLM 架构、推理与 GPU 性能、RAG、Agent
-- 跨公司高频题单独汇总，每题标注出题公司
-- 有答案的题目附外部文章/视频链接
+- 收录 35 家公司的公开面试题，按公司逐个组织并标注提问来源
+- 覆盖 LLM 架构、推理优化、RAG、Agent 四大主题的题目分组
+- 跨公司高频题单列一份，避免与公司章节重复
+- 部分题目附链接至官方频道的解答内容
 
 ## 适用场景
 
-- 准备 AI/LLM 工程岗位的面试
-- 按目标公司查看其面试考察重点
-- 系统梳理 LLM 推理与 RAG 知识点
+- 准备 AI/LLM 工程岗位面试前按目标公司刷题
+- 对照目标公司的公开面试流程了解考察重点
+- 系统梳理 transformer、推理优化、RAG、Agent 等知识点
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: > Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with an
-> L44: ## How to use this
-> L51: ## Common Questions Asked Across Companies
+> L46: - Questions are compiled from publicly reported interview experiences. Nothing here is confidential. Interview loop
+> L55: ### LLM Internals and Architecture
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6ed96806ccf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0f7db2fbecba` · [字段定义](../../DATASET.md)*

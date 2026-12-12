@@ -1,6 +1,6 @@
 # Videmak/VidemakResearchAI
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Videmak/VidemakResearchAI) · [官网](https://videmak.net) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Videmak/VidemakResearchAI) · [官网](https://videmak.net) · 组织维护
 
 **面向学术写作者的 AI 编辑器：自动补全并引用真实文献**
 

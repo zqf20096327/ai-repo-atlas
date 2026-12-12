@@ -1,6 +1,6 @@
 # XHToken/Spark-MLX-LLM
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/XHToken/Spark-MLX-LLM) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/XHToken/Spark-MLX-LLM) · 个人维护 · 中文 README
 
 **在 Apple Silicon 上本地推理部署 Spark 模型的 MLX 适配运行时**
 

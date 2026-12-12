@@ -1,6 +1,6 @@
 # Jubstaaa/hono-telescope
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jubstaaa/hono-telescope) · [官网](https://hono-telescope.ilkerbalcilar.com/telescope) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jubstaaa/hono-telescope) · [官网](https://hono-telescope.ilkerbalcilar.com/telescope) · 个人维护
 
 **Hono 应用的 Telescope 式调试面板，附带供 AI agent 读取遥测的 MCP 服务**
 

@@ -1,6 +1,6 @@
 # tomsnunes/rocmroll
 
-⭐ 11 · PowerShell · MIT · 推送 2026-10-20 · [GitHub](https://github.com/tomsnunes/rocmroll) · 个人维护
+⭐ 11 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tomsnunes/rocmroll) · 个人维护
 
 **Windows 上管理便携 ComfyUI+ROCm 实例的 PowerShell 平台管理器**
 

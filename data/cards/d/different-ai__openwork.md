@@ -1,6 +1,6 @@
 # different-ai/openwork
 
-⭐ 24,750 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/different-ai/openwork) · [官网](https://openworklabs.com) · 组织维护
+⭐ 24,755 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/different-ai/openwork) · [官网](https://openworklabs.com) · 组织维护
 
 **给团队用 AI 代理处理本地文件的桌面应用**
 

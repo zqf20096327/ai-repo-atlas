@@ -1,6 +1,6 @@
 # Amer-CN/super-official-writer
 
-⭐ 19 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Amer-CN/super-official-writer) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Amer-CN/super-official-writer) · 个人维护 · 中文 README
 
 **装进 Agent 的中文公文写作技能：知识库+国标 Word 排版**
 

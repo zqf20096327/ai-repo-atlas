@@ -1,6 +1,6 @@
 # kIieret/TraceAI
 
-⭐ 28 · Python · 推送 2026-11-22 · [GitHub](https://github.com/kIieret/TraceAI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 OpenTelemetry 的 AI 应用可观测性工具，追踪 LLM 调用与 agent 决策**
 

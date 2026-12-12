@@ -1,6 +1,6 @@
 # zhoujinjian/ai-testing-guide
 
-⭐ 241 · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/zhoujinjian/ai-testing-guide) · [官网](https://ai.testfather.cn/) · 个人维护 · 中文 README
+⭐ 242 · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/zhoujinjian/ai-testing-guide) · [官网](https://ai.testfather.cn/) · 个人维护 · 中文 README
 
 **测试工程师的 AI 测试开发学习路线与资源导航**
 

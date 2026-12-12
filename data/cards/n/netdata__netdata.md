@@ -1,10 +1,10 @@
 # netdata/netdata
 
-⭐ 81,862 · Go · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/netdata/netdata) · [官网](https://www.netdata.cloud) · 组织维护
+⭐ 81,869 · Go · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/netdata/netdata) · [官网](https://www.netdata.cloud) · 组织维护
 
-**给基础设施与应用团队的全栈可观测性监控平台**
+**为基础设施团队提供全栈可观测性与 AI 根因分析**
 
-Netdata 是分布式实时可观测性平台：Agent 在数据产生处按秒采集、存储、分析并告警，覆盖指标、日志、追踪、网络流、拓扑、APM、数字体验与云服务，通过 2000+ 集成监控 10 万+ 节点。每个指标由机器学习做异常检测，异常聚类用于根因与影响分析；内置 MCP server 可向任意 AI 助手提供证据。Agent 为开源 GPL v3+，Netdata Cloud 提供 SaaS 或企业本地部署及免费社区版，UI 经 CDN 分发。
+Netdata 是一个全栈可观测性平台，覆盖指标、日志、追踪、网络流、拓扑与应用性能监控，支持 2000+ 集成。Agent 在数据产生处按秒采集并用机器学习对每个指标做异常检测；Parents 与 Netdata Cloud 将多节点汇总为统一视图而不集中数据。关键机制包括自动根因分析、自主运行的 AI SRE、内置 MCP server 供 AI 助手调用同一证据。Agent 为 GPL v3+ 开源，Cloud 提供免费社区层；Cloud 为可选项，数据保留在自有基础设施。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@ Netdata 是分布式实时可观测性平台：Agent 在数据产生处按秒采
 
 ## 能力要点
 
-- 每秒采集并对每个指标做机器学习异常检测
-- 2,000+ 集成覆盖系统、容器、K8s、数据库、云服务
-- 内置 MCP server，向任意 AI 助手提供排查证据
-- 支持 S3 日志 offload、分层存储约 0.6 字节/样本
+- 每个指标按秒采集并做机器学习异常检测
+- AI 根因分析：返回原因、影响与时间线及证据
+- 内置 MCP server，任何 AI 助手可接入同一证据
+- 1000+ 预置告警与 30+ 通知集成（Slack/Telegram/PagerDuty 等）
 
 ## 适用场景
 
-- 监控服务器、容器和 Kubernetes 集群的实时指标与日志
-- 为基础设施和应用配置告警与通知集成
-- 用异常检测与根因分析排查线上故障
+- 对服务器、容器和 Kubernetes 集群做按秒级监控
+- 故障发生时让 AI 自动给出根因、影响与时间线
 - 通过 SNMP/NetFlow 监控网络设备与流量
+- 统一查看分布在不同节点上的日志、追踪与指标
 
 ## 场景标签
 
- · 领域:运维监控/可观测性
+ · 领域:运维/可观测性
 
 ## 证据(README 行号)
 
-> L45: Netdata is a full-stack observability platform: infrastructure, application performance monitoring (OpenTelemetry t
-> L56: * **AI at the core** – Machine learning, a scoring engine and AI work together to deliver automated root-cause and 
-> L98: |**Netdata Agent**|• Core engine: collection, storage, machine learning, alerting, streaming, export • Also a hub: 
+> L49: Netdata is a full-stack observability platform with automated, evidence-first root cause analysis: infrastructure, 
+> L60: * **AI at the core** – Machine learning, a scoring engine and AI work together to deliver automated root-cause and 
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `575791e04fd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `91dc37eb9b98` · [字段定义](../../DATASET.md)*

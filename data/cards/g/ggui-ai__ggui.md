@@ -1,6 +1,6 @@
 # ggui-ai/ggui
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ggui-ai/ggui) · [官网](https://ggui.ai) · 组织维护
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ggui-ai/ggui) · [官网](https://ggui.ai) · 组织维护
 
 **为 AI agent 按需生成交互式 UI 的开放协议与参考运行时**
 

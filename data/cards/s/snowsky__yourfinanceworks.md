@@ -1,6 +1,6 @@
 # snowsky/yourfinanceworks
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/snowsky/yourfinanceworks) · [官网](https://www.yourfinanceworks.com) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/snowsky/yourfinanceworks) · [官网](https://www.yourfinanceworks.com) · 个人维护
 
 **面向开发者与小微企业的自托管 AI 财务管理平台**
 

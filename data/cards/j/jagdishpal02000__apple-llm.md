@@ -1,6 +1,6 @@
 # jagdishpal02000/apple-llm
 
-⭐ 41 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jagdishpal02000/apple-llm) · [官网](https://jagdishpal02000.github.io/apple-llm/) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jagdishpal02000/apple-llm) · [官网](https://jagdishpal02000.github.io/apple-llm/) · 个人维护
 
 **调用 Mac 内置 Apple 模型与语音能力的 Node/Python 库**
 

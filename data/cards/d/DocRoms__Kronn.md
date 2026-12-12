@@ -1,6 +1,6 @@
 # DocRoms/Kronn
 
-⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
+⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
 
 **自托管 AI 编程 agent 控制面：统一运行多个 CLI agent 与本地模型**
 

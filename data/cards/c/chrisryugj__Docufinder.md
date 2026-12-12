@@ -1,6 +1,6 @@
 # chrisryugj/Docufinder
 
-⭐ 689 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/chrisryugj/Docufinder) · 个人维护
+⭐ 690 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/chrisryugj/Docufinder) · 个人维护
 
 **面向韩文用户的本地文档全文搜索工具，按内容查找 HWP/PDF/Office 文件**
 

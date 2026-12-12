@@ -1,6 +1,6 @@
 # Wellux/awesome-agent-memory
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/Wellux/awesome-agent-memory) · [官网](https://well-ux.com) · 个人维护
+⭐ 3 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Wellux/awesome-agent-memory) · [官网](https://well-ux.com) · 个人维护
 
 **Agent 记忆相关仓库精选清单：312 个项目按任务分类**
 

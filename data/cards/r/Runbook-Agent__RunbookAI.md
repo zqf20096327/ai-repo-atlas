@@ -1,6 +1,6 @@
 # Runbook-Agent/RunbookAI
 
-⭐ 12 · TypeScript · 推送 2026-03-02 · [GitHub](https://github.com/Runbook-Agent/RunbookAI) · [官网](https://userunbook.ai) · 组织维护
+⭐ 11 · TypeScript · 推送 2026-03-02 · [GitHub](https://github.com/Runbook-Agent/RunbookAI) · [官网](https://userunbook.ai) · 组织维护
 
 **面向 SRE 的告警根因假设驱动调查 agent**
 

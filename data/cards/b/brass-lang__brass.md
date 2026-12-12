@@ -1,6 +1,6 @@
 # brass-lang/brass
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/brass-lang/brass) · [官网](https://brass-lang.github.io/brass/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编写、人类审核而设计的编程语言及配套工具**
 
@@ -11,7 +11,7 @@ Brass 是一门编程语言加配套命令行工具，目标是用更少的 toke
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

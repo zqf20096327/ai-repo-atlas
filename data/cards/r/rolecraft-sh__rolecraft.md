@@ -1,6 +1,6 @@
 # rolecraft-sh/rolecraft
 
-⭐ 99 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rolecraft-sh/rolecraft) · [官网](https://rolecraft-sh.github.io/rolecraft/) · 组织维护
+⭐ 99 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rolecraft-sh/rolecraft) · [官网](https://rolecraft-sh.github.io/rolecraft/) · 组织维护
 
 **面向 AI agent 的技能/MCP 管理器，安装前做静态安全扫描**
 

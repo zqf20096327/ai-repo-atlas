@@ -1,6 +1,6 @@
 # Kallamo/Kallamo
 
-⭐ 54 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
+⭐ 54 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
 
 **本地优先的角色扮演与长篇写作桌面工作室**
 

@@ -1,6 +1,6 @@
 # Prysai/Prysai-LLM-Playbook
 
-⭐ 442 · Python · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/Prysai/Prysai-LLM-Playbook) · [官网](https://docs.prysai.com/llm-playbook/) · 组织维护 · 中文 README
+⭐ 442 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Prysai/Prysai-LLM-Playbook) · [官网](https://docs.prysai.com/llm-playbook/) · 组织维护 · 中文 README
 
 **面向学习者的 LLM 使用课程：五单元基础路线与平台适配层**
 

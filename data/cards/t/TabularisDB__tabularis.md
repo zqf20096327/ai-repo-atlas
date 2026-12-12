@@ -1,10 +1,10 @@
 # TabularisDB/tabularis
 
-⭐ 5,649 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
+⭐ 5,657 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
 
-**给开发者的桌面 SQL 工作台，内置 MCP 服务器供 AI 代理读库**
+**面向开发者的开源桌面 SQL 工作台，内置 MCP 服务器供 AI agent 查询数据库**
 
-桌面 SQL 工作台，内置 PostgreSQL、MySQL/MariaDB、SQLite 三种驱动，另提供 30 个可安装驱动插件（DuckDB、ClickHouse、Redis、SQL Server 等）。功能包括 SQL 编辑器（Monaco）、SQL 笔记本、ER 图、可视化查询构建器、可视化 EXPLAIN 与数据网格。内置 MCP 服务器，使 Claude、Cursor、Devin 可读取模式并执行查询；支持通过本地模型 Ollama 做 AI text-to-SQL。跨平台分发：winget、Homebrew、Snap、Flatpak、AppImage、AUR、eopkg 及安装包。
+Tauri 风格的桌面 SQL 工作台：内置 PostgreSQL、MySQL/MariaDB、SQLite 三种驱动，另提供 30 个可安装的驱动插件（DuckDB、ClickHouse、Redis、SQL Server、Oracle 等）。核心功能包括 Monaco 编辑器、SQL 笔记本（SQL+Markdown 单元格、跨单元格变量、图表）、可视化查询构建器、可视化 EXPLAIN、ER 图、数据网格导出。AI 相关：内置 MCP 服务器供 Claude、Cursor、Devin 读取 schema 并执行查询，支持基于本地模型（Ollama）的 text-to-SQL 与 AI 辅助分析。提供 WinGet/brew/snap/Flatpak/AppImage/AUR 等多平台安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器，Claude/Cursor/Devin 可读模式并执行查询
-- AI text-to-SQL 支持本地模型（Ollama）
-- 30 个可安装驱动插件，插件以 JSON-RPC 2.0 over stdio 用任意语言编写
-- SQL 笔记本（SQL+Markdown 单元格、跨单元格变量、图表）与可视化 EXPLAIN
+- 内置 MCP 服务器，Claude/Cursor/Devin 可读取 schema 并执行查询
+- 3 个内置驱动 + 30 个驱动插件，插件以 JSON-RPC over stdio 用任意语言编写
+- 基于本地模型（Ollama）的 text-to-SQL 与 AI 辅助 EXPLAIN 分析
+- SQL 笔记本支持跨单元格变量、类型化参数与图表导出
 
 ## 适用场景
 
-- 在一个桌面应用里连接多种数据库并编写、执行 SQL
-- 让 AI 代理通过 MCP 读取表结构并代为查询
-- 用 SQL 笔记本组织带图表和参数的分析文档
-- 通过可视化查询构建器和 EXPLAIN 图排查慢查询
+- 在桌面端统一连接和管理多种数据库连接
+- 通过 MCP 让本地 AI agent 查询我的数据库 schema 与数据
+- 用 SQL 笔记本做带参数和图表的数据分析
+- 可视化查看和优化 SQL 执行计划
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L6: Tabularis is an open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins
-> L215: - Support for **MySQL/MariaDB**, **PostgreSQL** (with multi-schema support) and **SQLite**, with multi-database se
-> L290: Tabularis is **hackable with an external plugin system**. Plugins are standalone executables that communicate with
+> L78: |AI text-to-SQL with **local models** (Ollama)|✅|Cloud-based AI assistant|❌|❌|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4c0bb21c3759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `1e3f328554ec` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kekko7072/flutter_local_ai
 
-⭐ 52 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
+⭐ 53 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
 **Flutter 开发者调用 iOS/Android/Windows 系统自带 AI 模型的统一插件**
 

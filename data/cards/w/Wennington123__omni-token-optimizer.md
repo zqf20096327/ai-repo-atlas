@@ -1,6 +1,6 @@
 # Wennington123/omni-token-optimizer
 
-⭐ 18 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
 
 **给 AI agent 用的本地 token 优化套件：hooks+行为 skill 降消耗**
 

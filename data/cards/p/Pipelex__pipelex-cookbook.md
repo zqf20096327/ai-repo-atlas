@@ -1,6 +1,6 @@
 # Pipelex/pipelex-cookbook
 
-⭐ 39 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Pipelex/pipelex-cookbook) · [官网](https://pipelex.com) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Pipelex/pipelex-cookbook) · [官网](https://pipelex.com) · 组织维护
 
 **以 MTHDS 编写、通过 Pipelex 运行的 AI 方法示例集**
 

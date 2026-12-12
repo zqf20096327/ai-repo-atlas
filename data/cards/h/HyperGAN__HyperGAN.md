@@ -1,10 +1,10 @@
 # HyperGAN/HyperGAN
 
-⭐ 1,182 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
+⭐ 1,181 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
-**面向开发者的 GAN 训练框架：TOML 配方训练并导出生成器**
+**面向开发者的 GAN 生成模型训练框架，带 CLI 与 Web 观测台**
 
-基于 PyTorch 的 GAN 训练框架，从 hypergan-model/1 TOML 声明式配方训练生成模型，提供 Docker 风格 CLI 与惰性加载的 Python API（129 个公开符号）。内置运行注册表（Run ID/Slug/Tag）、运行对比、多 GPU NCCL 队列、垃圾回收与 Web Observatory 实时观测界面。支持将 EMA 生成器导出为 bundle/pt2/onnx/safetensors 四种独立格式供部署。CPU 与 NVIDIA GPU（CUDA 13.0）两条安装路径均有说明，多主机训练标注为实验性。
+基于 PyTorch 的生成对抗网络训练框架，从 TOML 声明式配方（hypergan-model/1）训练生成模型，内置 5 个打包配方（gaussian-grid、image-folder-128、colorization-128、CIFAR-10 等）。提供 Docker 风格的运行管理 CLI（train/ps/tag/gc/rm）、Python API（129 个类型化符号）、本地 Web Observatory 实时查看训练曲线，支持 NCCL 多 GPU 训练，并将 EMA 生成器导出为 bundle/pt2/onnx/safetensors 四种独立格式。多主机训练标注为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个打包配方（gaussian-grid、image-folder-128、colorization-128、cifar10 等）随 wheel 分发
-- Docker 风格 CLI 管理训练运行：ps/tag/compare/gc/rm 等子命令与全局注册表
-- EMA 生成器导出为 bundle(.pt)/pt2/onnx/safetensors 四种独立格式
-- 本地 Web Observatory 实时展示学习曲线、吞吐量与 GPU VRAM
+- TOML 声明式配方驱动，hypergan new 可从图片文件夹自动检测分辨率并配置模型
+- Docker 风格运行注册表：Run ID、Slug、Tag，任意目录下管理训练
+- 本地 Web Observatory 实时查看学习曲线与逐层架构表
+- EMA 生成器导出为 .pt/pt2/onnx/safetensors 四种格式
 
 ## 适用场景
 
-- 用 TOML 配方在本地训练图像 GAN 并在线查看训练曲线
-- 将训练好的生成器导出为 ONNX 等格式部署到服务环境
-- 在多 GPU 环境下排队与对比多组训练运行
+- 在自己的图片数据集上训练生成对抗网络模型
+- 用命令行跟踪、对比和恢复多个训练运行
+- 将训练好的生成器导出为 onnx/safetensors 用于部署
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L8: **Train generative models. Follow their progress. Export the result.**
-> L18: HyperGAN 2.4.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
-> L201: ## Python Developer API (`import hypergan as hg`)
+> L18: HyperGAN 2.5.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
+> L28: |**5 Packaged Wheel Recipes**|`gaussian-grid`, `image-folder-128`, `colorization-128`, `cifar10-tiny-transformer`, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4ef23d97f3a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `dbfa765ad2ca` · [字段定义](../../DATASET.md)*

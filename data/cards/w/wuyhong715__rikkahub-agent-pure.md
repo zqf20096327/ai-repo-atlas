@@ -1,6 +1,6 @@
 # wuyhong715/rikkahub-agent-pure
 
-⭐ 97 · Kotlin · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/wuyhong715/rikkahub-agent-pure) · [官网](https://github.com/wuyhong715/rikkahub-agent-pure/releases/latest) · 个人维护 · 中文 README
+⭐ 98 · Kotlin · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/wuyhong715/rikkahub-agent-pure) · [官网](https://github.com/wuyhong715/rikkahub-agent-pure/releases/latest) · 个人维护 · 中文 README
 
 **面向长时间无人值守运行的 Android 本地 AI agent 应用**
 

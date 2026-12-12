@@ -1,6 +1,6 @@
 # BarbCabbieConform/ChatGPT-Ultimate-Tools
 
-⭐ 32 · 推送 2026-12-09 · [GitHub](https://github.com/BarbCabbieConform/ChatGPT-Ultimate-Tools) · 个人维护
+⭐ 30 · 推送 2026-12-09 · [GitHub](https://github.com/BarbCabbieConform/ChatGPT-Ultimate-Tools) · 个人维护
 
 **非官方 ChatGPT 对话导出工具，支持 PDF/MD/TXT/JSON**
 

@@ -1,6 +1,6 @@
 # words-with-agents/vite-doctor
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.onmax.me) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.onmax.me) · 组织维护
 
 **检测 Nuxt/Vue/Vite 项目中通用 linter 与 agent 易漏框架 bug 的 CLI**
 

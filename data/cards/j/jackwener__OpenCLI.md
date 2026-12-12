@@ -1,6 +1,6 @@
 # jackwener/OpenCLI
 
-⭐ 33,106 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
+⭐ 33,197 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
 
 **把网站变成 CLI 的浏览器自动化工具，供 AI agent 调用**
 

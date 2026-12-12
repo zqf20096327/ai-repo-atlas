@@ -1,6 +1,6 @@
 # fazer-ai/agents
 
-⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
+⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
 
 **面向客服团队的 self-hosted AI 客服代理平台，支持任意模型**
 

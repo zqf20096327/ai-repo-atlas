@@ -1,6 +1,6 @@
 # Palm1r/llmqore
 
-⭐ 56 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
+⭐ 56 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
 
 **Qt/C++ 库：统一接入云与本地 LLM、MCP 客户端/服务器与 ACP agent**
 

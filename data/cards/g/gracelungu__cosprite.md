@@ -1,6 +1,6 @@
 # gracelungu/cosprite
 
-⭐ 126 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
+⭐ 127 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
 **AI 协作像素画编辑器：Agent 画图，你来审阅修改**
 

@@ -1,6 +1,6 @@
 # open-nvr/ai-adapter
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/open-nvr/ai-adapter) · [官网](https://opennvr.org) · 组织维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/open-nvr/ai-adapter) · [官网](https://opennvr.org) · 组织维护
 
 **让任意 AI 模型接入 OpenNVR 监控系统的可插拔推理适配层**
 

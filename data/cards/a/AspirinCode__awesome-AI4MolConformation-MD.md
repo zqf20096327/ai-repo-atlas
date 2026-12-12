@@ -1,6 +1,6 @@
 # AspirinCode/awesome-AI4MolConformation-MD
 
-⭐ 312 · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
+⭐ 312 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
 **面向计算生物研究者的 AI 分子构象与分子动力学论文清单**
 

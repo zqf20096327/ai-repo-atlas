@@ -1,6 +1,6 @@
 # Hartmann1995/ComfyMediaViewer
 
-⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
 
 **给 ComfyUI 出图目录做检索管理的桌面图库工具**
 

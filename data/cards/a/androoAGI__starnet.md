@@ -1,6 +1,6 @@
 # androoAGI/starnet
 
-⭐ 2,050 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/androoAGI/starnet) · [官网](https://github.com/androoAGI/starnet-releases/releases/latest) · 个人维护
+⭐ 2,055 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/androoAGI/starnet) · [官网](https://github.com/androoAGI/starnet-releases/releases/latest) · 个人维护
 
 **像素风桌面 AI agent 基地：本地运行真实模型与工具的 agent 编排站**
 

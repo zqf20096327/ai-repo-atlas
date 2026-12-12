@@ -1,16 +1,16 @@
 # heygen-com/hyperframes
 
-⭐ 98,473 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
+⭐ 98,830 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
 
-**开源 AI 视频编辑器：写 HTML 渲染 MP4，供人与 agent 使用**
+**面向用户与 AI agent 的开源 HTML 视频编辑器，渲染 MP4**
 
-HeyGen 出品的视频创作工具：底层是以 Apache 2.0 许可的开源框架，把 HTML、CSS、JavaScript、媒体与可 seek 的动画确定性渲染为 MP4，无需 React。提供四种使用方式：浏览器版 Studio、Mac/Windows/Linux 桌面 Studio（含内置 agent）、供 Claude Code/Codex/Cursor/Gemini CLI 等编码 agent 使用的 9 个 skills、以及可手动的 hyperframes CLI。Studio 免费计划含 agent 与一次性 20,000 积分，Pro 订阅（$25/月）增加视频/图像/语音/音乐模型与月度积分。运行要求 Node.js 22.19+ 与 FFmpeg，支持云端渲染或 AWS Lambda。
+HyperFrames 是 HeyGen 开源的 AI 视频编辑器：底层为 Apache 2.0 框架，将 HTML、CSS、JavaScript、媒体与可寻址动画确定性地渲染为 MP4。使用方式包括浏览器版与桌面版 Studio（内置编辑 agent，需免费 HeyGen 账号）、接入 Claude Code/Codex/Cursor 等编码 agent 的 skills、以及本地 CLI（npx init/preview/render）。提供 9 个 skills 与约 450 个目录组件；支持视频重制、字幕、图表动画等。依赖 Node.js 22.19+ 与 FFmpeg；云渲染与 AWS Lambda 渲染可选。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,17 +27,17 @@ HeyGen 出品的视频创作工具：底层是以 Apache 2.0 许可的开源框�
 
 ## 能力要点
 
-- HTML/CSS/JS 到 MP4 的确定性渲染框架，Apache 2.0 许可
-- 9 个 agent skills 覆盖制作、CLI、组件库、媒体、逆向视频等环节
-- 提供浏览器版与桌面版 Studio，内置编辑 agent
-- 约 450 个可编辑的 blocks/components 注册表
+- HTML/CSS/JS 到确定性 MP4 的渲染框架（Apache 2.0，无需 React）
+- 9 个 agent skills 教会编码 agent 完成规划、写 HTML、预览、渲染的生产流程
+- 约 450 个可编辑源码形式的目录组件（转场、字幕、图表、地图、3D 等）
+- CLI/云渲染/AWS Lambda 三种渲染途径及视频分享审阅系统
 
 ## 适用场景
 
-- 把手机素材做成带字幕、音乐、文字钩子的社媒视频
-- 用自然语言让编码 agent 生成产品介绍或解说视频
-- 把任意已有视频重建为可逐帧编辑的 HyperFrames 项目
-- 用代码替代 After Effects 做可进入自动化流水线的动效
+- 用手机素材生成带字幕与音乐的 TikTok/Instagram 短视频
+- 通过对话让编码 agent 生成产品介绍、教程或解释类视频
+- 把已有视频重制为可逐帧编辑的项目（/reverse-any-video）
+- 用代码替代 After Effects 做自动化流水线里的动态图形
 
 ## 场景标签
 
@@ -45,8 +45,9 @@ HeyGen 出品的视频创作工具：底层是以 Apache 2.0 许可的开源框�
 
 ## 证据(README 行号)
 
+> L11:  The open-source AI video editor: create, edit, remake.
 > L30: Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and 
-> L38: |**Your coding agent or the CLI**|Claude Code, Codex, Cursor, Gemini CLI and other agents, or the `hyperframes` CLI
+> L109: Requirements: Node.js 22.19+ and FFmpeg. Render in the cloud with `hyperframes cloud render`, or on your own AWS L
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d6624047a803` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7f6c1f13f31e` · [字段定义](../../DATASET.md)*

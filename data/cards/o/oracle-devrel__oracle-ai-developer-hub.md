@@ -1,6 +1,6 @@
 # oracle-devrel/oracle-ai-developer-hub
 
-⭐ 4,522 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
+⭐ 4,521 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
 
 **为 AI 开发者提供 Oracle AI Database 上的 RAG/Agent 示例与教程集**
 

@@ -1,6 +1,6 @@
 # flowForges/myFlowForge
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flowForges/myFlowForge) · [官网](https://myflowforge.wzcu.com) · 个人维护 · 中文 README
+⭐ 65 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flowForges/myFlowForge) · [官网](https://myflowforge.wzcu.com) · 个人维护 · 中文 README
 
 **一个 GUI 管理多端本机 CLI coding agent**
 

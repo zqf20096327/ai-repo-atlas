@@ -1,6 +1,6 @@
 # Li-Evan/awesome-jev
 
-⭐ 31 · HTML · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/Li-Evan/awesome-jev) · [官网](https://li-evan.github.io/awesome-jev/) · 组织维护 · 中文 README
+⭐ 32 · HTML · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/Li-Evan/awesome-jev) · [官网](https://li-evan.github.io/awesome-jev/) · 组织维护 · 中文 README
 
 **Jev（TypeSafe System One）模型应用项目策展清单（3,398 条，16 类）**
 

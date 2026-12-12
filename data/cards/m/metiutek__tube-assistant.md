@@ -1,6 +1,6 @@
 # metiutek/tube-assistant
 
-⭐ 44 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
 
 **全自动 YouTube 内容 agent：写稿、配音、剪辑、上传无人值守**
 

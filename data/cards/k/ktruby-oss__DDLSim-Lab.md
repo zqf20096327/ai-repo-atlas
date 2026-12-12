@@ -1,6 +1,6 @@
 # ktruby-oss/DDLSim-Lab
 
-⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ktruby-oss/DDLSim-Lab) · [官网](https://ktruby-oss.github.io/DDLSIM/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ktruby-oss/DDLSim-Lab) · [官网](https://ktruby-oss.github.io/DDLSIM/) · 个人维护
 
 **用裸金属节点做分布式系统与安全研究的仿真环境**
 

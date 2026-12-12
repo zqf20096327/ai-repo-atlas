@@ -1,6 +1,6 @@
 # searchfit/searchfit-seo
 
-⭐ 19 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
+⭐ 19 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
 
 **Claude Code 的 SEO 技能包：审计、内容规划与 AI 可见性追踪**
 

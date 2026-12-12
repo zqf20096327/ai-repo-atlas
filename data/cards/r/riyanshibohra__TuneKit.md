@@ -1,6 +1,6 @@
 # riyanshibohra/TuneKit
 
-⭐ 151 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/riyanshibohra/TuneKit) · [官网](https://tunekit.app/) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/riyanshibohra/TuneKit) · [官网](https://tunekit.app/) · 个人维护
 
 **上传数据即生成 Colab 微调笔记本的工具，免费微调 SLM**
 

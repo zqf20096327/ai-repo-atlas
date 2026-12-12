@@ -1,6 +1,6 @@
 # ashishpatel26/agent-harness-engineering-pattern
 
-⭐ 9 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/ashishpatel26/agent-harness-engineering-pattern) · [官网](https://ashishpatel26.github.io/agent-harness-engineering-pattern/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **agent 运行框架工程模式知识仓库**
 

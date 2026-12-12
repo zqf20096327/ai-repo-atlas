@@ -1,6 +1,6 @@
 # nubank/fklearn
 
-⭐ 1,549 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/nubank/fklearn) · 组织维护
+⭐ 1,548 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/nubank/fklearn) · 组织维护
 
 **函数式机器学习 Python 库，供构建可复现、生产就绪的模型**
 

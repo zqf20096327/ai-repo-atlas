@@ -1,6 +1,6 @@
 # ana-joker/antigravity-uncensored
 
-⭐ 11 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/ana-joker/antigravity-uncensored) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/ana-joker/antigravity-uncensored) · 个人维护
 
 **给开发者提供去除 AGY CLI 限制的补丁工具与已打补丁二进制**
 

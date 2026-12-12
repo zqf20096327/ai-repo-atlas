@@ -1,6 +1,6 @@
 # heterodoxin/AbliteratedOutTheBox
 
-⭐ 245 · C++ · MIT · 推送 2026-11-22 · [GitHub](https://github.com/heterodoxin/AbliteratedOutTheBox) · 个人维护
+⭐ 246 · C++ · MIT · 推送 2026-11-22 · [GitHub](https://github.com/heterodoxin/AbliteratedOutTheBox) · 个人维护
 
 **推理时消融拒绝行为的 llama.cpp fork 工具**
 

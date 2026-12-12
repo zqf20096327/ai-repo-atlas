@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 32,979 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
+⭐ 33,064 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
 
-**面向开发者/DBA 的轻量跨平台数据库客户端，含 AI 助手**
+**面向开发者/DBA的轻量级跨平台数据库管理客户端**
 
-以 Rust 构建的数据库管理工具，单个约 25 MB 二进制，无需 Java/Python/Chromium 运行时；支持 MySQL、PostgreSQL、达梦、KingbaseES 等 100+ 数据库及 Kafka、Redis 等消息队列/中间件控制台。功能覆盖查询编辑器、数据表格、Schema 工具、数据导入导出与迁移、SSH 隧道连接。AI 部分包括自然语言生成/解释/优化 SQL 的内置助手（可接 Claude、OpenAI、Ollama 或任意 OpenAI 兼容端点，SQL 执行前有安全检查），以及独立分发的 MCP 服务器供 AI 编码代理复用已配置的数据库连接，带只读/读写/完全访问三级权限模式。提供桌面端、Docker/Web、CLI 与插件系统（Go/TypeScript SDK）。
+用 Rust 构建的数据库客户端，单个约 25 MB 二进制，无需 JRE/Python/Chromium，支持 100+ 数据库与 Kafka、Redis 等消息队列和中间件控制台。功能覆盖 SQL 编辑器、数据表格、模式工具、数据导入导出、SSH 隧道与插件商店。AI 部分包括自然语言生成 SQL 的内置助手（配合 Claude、OpenAI 或本地模型）和独立分发的 MCP Server，允许 AI 编码代理通过已配置连接查询数据库。桌面端外另有 Web、Docker 与 CLI 形态。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 单文件约 25 MB，无 JRE/Python/Chromium 依赖
-- 内置 AI SQL 助手，支持 Claude/OpenAI/Ollama 及 OpenAI 兼容端点，SQL 执行前安全检查
-- 独立 MCP 服务器，供 Claude Code/Cursor 等 agent 查询数据库，含连接白名单与三级权限模式
-- 100+ 数据库驱动，含达梦、OceanBase、TiDB 等国产数据库
+- 支持 100+ 数据库与消息队列/中间件控制台
+- 内置 AI SQL 助手，带生成 SQL 运行前的安全检查
+- 独立分发的 MCP Server，供 AI 代理查询数据库（read_only/safe_write/high_risk_write 三档权限）
+- 单二进制约 25 MB，提供桌面、Web、Docker、CLI 多形态
 
 ## 适用场景
 
-- 用一个工具管理多种数据库和消息队列连接
-- 用自然语言生成并执行 SQL 查询
-- 让 AI 编码代理通过 MCP 查询已配置的数据库
-- 团队通过 Docker/Web 自托管共享数据库访问
+- 用一个工具管理多种关系型/NoSQL 数据库连接
+- 通过自然语言生成并执行 SQL 查询
+- 让 Claude Code/Cursor 等 AI 代理读取自有数据库
+- 团队通过 Docker 自托管共享数据库访问
 
 ## 场景标签
 
@@ -46,8 +46,8 @@
 ## 证据(README 行号)
 
 > L1: 100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.
-> L112:  No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect
-> L195: DBX provides a separate Rust-powered MCP server that lets AI coding agents query databases using connections confi
+> L105:  No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect
+> L108:  Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works with Claude, OpenAI,
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3cd063e0db62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b0ae3cc49d04` · [字段定义](../../DATASET.md)*

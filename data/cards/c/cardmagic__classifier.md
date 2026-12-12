@@ -1,6 +1,6 @@
 # cardmagic/classifier
 
-⭐ 743 · Ruby · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
+⭐ 746 · Ruby · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
 
 **Ruby 开发者的文本分类库：Bayes/LSI/KNN/LR/TF-IDF 加 CLI**
 

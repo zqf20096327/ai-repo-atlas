@@ -1,6 +1,6 @@
 # Arvin385/plasma-dynamic-island
 
-⭐ 12 · QML · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
+⭐ 12 · QML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
 
 **KDE Plasma 6 面板动态岛小组件：显示本地 LLM、媒体与系统状态**
 

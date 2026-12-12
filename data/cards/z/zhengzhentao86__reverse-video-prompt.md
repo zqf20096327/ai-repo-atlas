@@ -1,6 +1,6 @@
 # zhengzhentao86/reverse-video-prompt
 
-⭐ 68 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/reverse-video-prompt) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/reverse-video-prompt) · 个人维护 · 中文 README
 
 **短视频反推提示词的 Codex 技能：从参考片还原镜头**
 

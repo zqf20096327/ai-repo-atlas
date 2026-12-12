@@ -1,6 +1,6 @@
 # datawhalechina/whale-tutor
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/datawhalechina/whale-tutor) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/datawhalechina/whale-tutor) · 组织维护 · 中文 README
 
 **AI 驱动的交互式课程学习引擎：markdown 讲稿一键生成可学课程**
 

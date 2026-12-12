@@ -1,6 +1,6 @@
 # HPAI-BSC/TuRTLe
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/HPAI-BSC/TuRTLe) · [官网](https://huggingface.co/spaces/HPAI-BSC/TuRTLe-Leaderboard) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/HPAI-BSC/TuRTLe) · [官网](https://huggingface.co/spaces/HPAI-BSC/TuRTLe-Leaderboard) · 组织维护
 
 **面向 RTL 生成任务的 LLM 统一评测框架**
 

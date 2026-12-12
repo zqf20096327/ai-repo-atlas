@@ -1,6 +1,6 @@
 # CDDLeiden/QSPRpred
 
-⭐ 98 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CDDLeiden/QSPRpred) · [官网](https://cddleiden.github.io/QSPRpred/docs/) · 组织维护
+⭐ 98 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CDDLeiden/QSPRpred) · [官网](https://cddleiden.github.io/QSPRpred/docs/) · 组织维护
 
 **构建 QSPR/QSAR 定量构效关系模型的化学信息学库**
 

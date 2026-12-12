@@ -1,6 +1,6 @@
 # 1in0511/janus-ai
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/1in0511/janus-ai) · 个人维护 · 中文 README
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/1in0511/janus-ai) · 个人维护 · 中文 README
 
 **基于重建帧上下文架构的桌面 AI agent 应用**
 

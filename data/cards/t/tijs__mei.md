@@ -1,6 +1,6 @@
 # tijs/mei
 
-⭐ 10 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tijs/mei) · [官网](https://mei.computer/) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tijs/mei) · [官网](https://mei.computer/) · 个人维护
 
 **Apple Silicon 上的本地推理服务器：OpenAI 兼容 API 接入应用**
 

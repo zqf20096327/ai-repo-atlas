@@ -1,6 +1,6 @@
 # TarikSeyceri/OllamaOptivus.ai
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
 
 **视频分析 AI 服务：OCR/物体检测/语音转录后经 Ollama 生成摘要**
 

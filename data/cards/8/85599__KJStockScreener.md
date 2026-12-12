@@ -1,6 +1,6 @@
 # 85599/KJStockScreener
 
-⭐ 12 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/85599/KJStockScreener) · [官网](https://kjstockscreener.streamlit.app/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/85599/KJStockScreener) · [官网](https://kjstockscreener.streamlit.app/) · 个人维护
 
 **面向 NSE 印度股市的 AI 选股器：突破扫描+AI 交易代理**
 

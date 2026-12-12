@@ -1,6 +1,6 @@
 # chipmates/agoracosmica
 
-⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/chipmates/agoracosmica) · [官网](https://agoracosmica.org)
+⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/chipmates/agoracosmica) · [官网](https://agoracosmica.org)
 
 **面向学习者：可对话的30位历史人物语音故事图书馆（英/德）**
 

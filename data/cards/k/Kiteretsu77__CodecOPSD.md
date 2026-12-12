@@ -1,6 +1,6 @@
 # Kiteretsu77/CodecOPSD
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
+⭐ 176 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
 
 **视频生成模型的条件 token 剪枝与自蒸馏加速库**
 

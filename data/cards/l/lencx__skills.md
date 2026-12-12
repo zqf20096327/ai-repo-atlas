@@ -1,6 +1,6 @@
 # lencx/skills
 
-⭐ 311 · Shell · MIT · 推送 2026-08-21 · [GitHub](https://github.com/lencx/skills) · [官网](https://skills.lencx.me) · 个人维护 · 中文 README
+⭐ 312 · Shell · MIT · 推送 2026-08-21 · [GitHub](https://github.com/lencx/skills) · [官网](https://skills.lencx.me) · 个人维护 · 中文 README
 
 **面向 Claude Code/Codex 的个人技能库：架构治理与编码协议**
 

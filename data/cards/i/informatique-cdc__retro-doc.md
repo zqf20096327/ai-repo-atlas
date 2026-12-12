@@ -1,6 +1,6 @@
 # informatique-cdc/retro-doc
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/informatique-cdc/retro-doc) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/informatique-cdc/retro-doc) · 组织维护
 
 **面向存量代码库的自动化逆向文档生成与分析平台**
 

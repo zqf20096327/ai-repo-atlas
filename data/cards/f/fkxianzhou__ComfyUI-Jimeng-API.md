@@ -1,6 +1,6 @@
 # fkxianzhou/ComfyUI-Jimeng-API
 
-⭐ 91 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fkxianzhou/ComfyUI-Jimeng-API) · 个人维护 · 中文 README
+⭐ 91 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fkxianzhou/ComfyUI-Jimeng-API) · 个人维护 · 中文 README
 
 **在 ComfyUI 中调用火山方舟即梦/豆包模型生成图像与视频**
 

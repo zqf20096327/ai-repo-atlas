@@ -1,6 +1,6 @@
 # pierridotite/explore-compile-replay
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · 个人维护
 
 **AI agent 探索一次、编译为标准测试、在 CI 无模型回放的工具**
 

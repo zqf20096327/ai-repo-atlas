@@ -1,6 +1,6 @@
 # niaka3dayo/agent-skills-vrc-udon
 
-⭐ 380 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/niaka3dayo/agent-skills-vrc-udon) · 个人维护
+⭐ 380 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/niaka3dayo/agent-skills-vrc-udon) · 个人维护
 
 **教 AI 编码代理生成正确 UdonSharp 代码的技能知识库**
 

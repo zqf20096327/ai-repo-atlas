@@ -1,6 +1,6 @@
 # ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver) · 个人维护
 
 **求解类氦原子薛定谔方程波函数的 PINN 代码**
 

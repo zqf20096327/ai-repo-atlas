@@ -1,10 +1,10 @@
 # iFurySt/open-computer-use
 
-⭐ 3,224 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/iFurySt/open-computer-use) · 个人维护 · 中文 README
+⭐ 3,231 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iFurySt/open-computer-use) · 个人维护 · 中文 README
 
-**为 AI agent 提供 MCP 封装的跨平台 Computer Use 服务**
+**以 MCP 封装的跨平台开源 Computer Use 服务**
 
-将 Computer Use 能力封装为 MCP 服务的开源项目，任何 AI agent 或 MCP 客户端可接入后在 macOS、Linux、Windows 上执行桌面自动化操作。基于系统 Accessibility 实现非侵入式 CUA，灵感来自 OpenAI Codex Computer Use。提供 npm/Homebrew 安装，内置 install-codex-mcp 命令写入客户端配置，支持 Codex App/CLI 与 Gemini CLI 演示，并提供可安装到 Codex/Claude Code 的 skill。macOS 运行时要求 14.0+ 并需授予辅助功能与屏幕录制权限。
+将 Computer Use 能力封装为 MCP 服务的开源项目，供任意 AI agent 或 MCP 客户端在 macOS、Linux、Windows 上执行桌面操作。项目受 OpenAI Codex Computer Use 启发，基于系统 Accessibility 构建非侵入式 CUA。提供 npm 全局安装与 macOS Homebrew 安装，内置向 Codex 写入 MCP 配置的命令，并支持以 skill 形式安装到 Codex 与 Claude Code；macOS 运行时需授予辅助功能与屏幕录制权限，且要求 macOS 14.0 以上。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 以 MCP 服务形式向任意 agent/MCP 客户端提供 Computer Use 能力
-- 跨平台支持 macOS、Linux、Windows
-- 基于 Accessibility 的非侵入式实现
-- 提供 install-codex-mcp 一键接入与 Codex/Claude Code skill 安装
+- 封装为 MCP 服务，任意 AI agent 或 MCP 客户端可接入
+- 支持 macOS、Linux、Windows 跨平台运行
+- 提供 install-codex-mcp 一键写入 Codex 配置
+- 支持以 skill 形式安装到 Codex 与 Claude Code；macOS 支持 Locked Use
 
 ## 适用场景
 
-- 让 Codex CLI/Gemini CLI 等客户端通过 MCP 执行桌面操作
-- 为 agent 补充跨平台 Computer Use 能力
-- macOS 锁屏状态下让 agent 持续执行任务（Locked Use）
+- 为 Codex App/CLI 或 Gemini CLI 接入桌面 Computer Use 能力
+- 跨平台自动化桌面操作流程
+- macOS 锁屏后让 agent 临时解锁继续执行任务
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: `open-computer-use` is an open-source `Computer Use` service wrapped as `MCP`. Any AI agent or MCP client can use i
-> L69: Before using it, install it into your agent:
-> L74: ocu install-codex-mcp
+> L14: This project was inspired by OpenAI's Codex Computer Use. It showed that non-intrusive CUA can be built on top of A
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f47279d4d65f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1018abf8795c` · [字段定义](../../DATASET.md)*

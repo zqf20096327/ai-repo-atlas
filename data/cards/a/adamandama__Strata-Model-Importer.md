@@ -1,6 +1,6 @@
 # adamandama/Strata-Model-Importer
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/adamandama/Strata-Model-Importer) · 个人维护 · 中文 README
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/adamandama/Strata-Model-Importer) · 个人维护 · 中文 README
 
 **Windows 用户一键把 GGUF 模型接入 Strata 推理引擎的 GUI 工具**
 

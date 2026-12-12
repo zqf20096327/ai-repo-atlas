@@ -1,6 +1,6 @@
 # LukasZahradnik/PyNeuraLogic
 
-⭐ 314 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/LukasZahradnik/PyNeuraLogic) · [官网](https://pyneuralogic.readthedocs.io/) · 个人维护
+⭐ 313 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/LukasZahradnik/PyNeuraLogic) · [官网](https://pyneuralogic.readthedocs.io/) · 个人维护
 
 **用 Python 编写可微分逻辑程序的关系学习框架**
 

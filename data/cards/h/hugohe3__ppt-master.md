@@ -1,6 +1,6 @@
 # hugohe3/ppt-master
 
-⭐ 83,867 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
+⭐ 84,039 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
 **在任意 AI Agent 工具中运行，把文档或主题生成原生可编辑 PPTX**
 

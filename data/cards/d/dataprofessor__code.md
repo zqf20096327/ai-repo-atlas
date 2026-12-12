@@ -1,6 +1,6 @@
 # dataprofessor/code
 
-⭐ 1,058 · Jupyter Notebook · 推送 2026-01-10 · [GitHub](https://github.com/dataprofessor/code) · [官网](http://youtube.com/dataprofessor) · 组织维护
+⭐ 1,057 · Jupyter Notebook · 推送 2026-01-10 · [GitHub](https://github.com/dataprofessor/code) · [官网](http://youtube.com/dataprofessor) · 组织维护
 
 **Data Professor 频道 R/Python 数据科学教程代码合集**
 

@@ -1,6 +1,6 @@
 # Zhou-Yujing114514/deepseek-harness-linux
 
-⭐ 230 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Zhou-Yujing114514/deepseek-harness-linux) · [官网](https://github.com/Zhou-Yujing114514/deepseek-harness-linux/releases) · 个人维护 · 中文 README
+⭐ 231 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Zhou-Yujing114514/deepseek-harness-linux) · [官网](https://github.com/Zhou-Yujing114514/deepseek-harness-linux/releases) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 桌面端提供 Linux 打包分发**
 

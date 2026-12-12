@@ -1,10 +1,10 @@
 # Prism-Shadow/penguin-harness
 
-⭐ 3,494 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Prism-Shadow/penguin-harness) · [官网](https://penguin.ooo/) · 组织维护 · 中文 README
+⭐ 3,799 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Prism-Shadow/penguin-harness) · [官网](https://penguin.ooo/) · 组织维护 · 中文 README
 
-**自进化 Agent 应用基础平台：一条语句生成并持续调优 agent 应用**
+**面向 agent 应用的自进化 Harness OS：调度模型与记忆并自我改进**
 
-PenguinHarness 是一个承载多个 agent 应用的统一基础平台：桌面应用、Web App、CLI 与 SDK 四种形态共享模型令牌调度与 Agent Memory。核心机制包括 Self-Evolution Workbench（Optimizer 与并行 Evaluators 在 Benchmark 上打分，仅在得分更高时保留新版本）、20+ 种自进化算法（OPRO、APE、ACE 等）在模型固定前提下调优提示词、Skills、工具与 hooks。限制：成本对比与基准排名均为项目自述数据。
+以桌面应用、Web App、CLI 和 SDK 形式提供的 Harness OS：多个 agent 应用共享同一基座，由基座统一调度模型 token 与 Agent Memory。内置 20+ 种 RSI 自进化算法（OPRO、APE、ACE 等），通过 Optimizer 与并行 Evaluators 在 Benchmark 上改进 agent 的提示词、Skills、工具与 hooks，仅保留得分更高的版本；模型本身保持固定。还提供浏览器自动化、Computer Use、插件市场、远程机器接入、沙箱与成本统计。桌面版从官网下载，CLI 经 npm 或安装脚本分发。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ PenguinHarness 是一个承载多个 agent 应用的统一基础平台：桌面�
 
 ## 能力要点
 
-- 20+ RSI 自进化算法，模型固定下调优提示词/Skills/工具/hooks
-- Self-Evolution Workbench：得分更高才保留版本的自动迭代机制
-- 一句话生成 agent 应用并热重载，支持版本回滚
-- 内置浏览器自动化、Computer Use、Sandbox 与 MCP 支持
+- 20+ RSI 自进化算法，一句话生成 agent 应用并热重载
+- 多 agent 应用共享基座，统一调度模型 token 与 Agent Memory
+- 浏览器自动化、Computer Use、插件市场与 Agent Sandbox
+- 桌面应用、Web App、CLI、SDK 四种形态，1000+ 模型目录
 
 ## 适用场景
 
-- 用一句话描述需求，让 agent 自动生成并迭代应用
-- 在统一平台上管理多个 agent 应用的令牌与记忆
-- 对现有 agent 在 Benchmark 上做低成本自动调优
-- 通过 Feishu/Telegram/QQ/WeChat 机器人远程控制 agent
+- 用一句话描述并生成 agent 应用，随后迭代改进
+- 在 Benchmark 上自动优化 agent 的提示词与 Skills
+- 让 agent 长时间按目标或公司模式持续运行任务
+- 通过 Feishu/Telegram/QQ/WeChat 机器人远程控制对话
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `提示工程` `模型评测` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `提示工程` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: PenguinHarness is a Harness OS: your agent apps run on one base that shares model tokens and Agent Memory, and they
-> L41: - 🔁 **Self-evolving**: **20+ RSI algorithms** out of the box tune an agent from one sentence for under US$2, on a h
-> L68: |SDK and CLI|Embed the engine with `@prismshadow/penguin-core`, or run tasks from the `penguin` command.|SDK, CLI|
+> L39: - 🧩 **Harness OS**: Manage **many agent apps** on one base that schedules model tokens and Agent Memory for all of 
+> L55: |RSI algorithms|20+ self-evolution algorithms, such as OPRO, APE and ACE, improve an agent's prompts, Skills, tools
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `40f7d75e0987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6f2af009e04d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Knuckles-Team/vector-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Knuckles-Team/vector-mcp) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Knuckles-Team/vector-mcp) · 组织维护
 
 **面向 AI agent 的向量数据库 MCP 服务器，支持多后端**
 

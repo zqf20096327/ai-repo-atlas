@@ -1,6 +1,6 @@
 # iterative/cml
 
-⭐ 4,189 · JavaScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/iterative/cml) · [官网](http://cml.dev) · 组织维护
+⭐ 4,190 · JavaScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/iterative/cml) · [官网](http://cml.dev) · 组织维护
 
 **面向 MLOps 的开源 CI/CD CLI 工具，自动训练评估模型并生成报告**
 

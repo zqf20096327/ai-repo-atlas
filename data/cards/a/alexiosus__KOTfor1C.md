@@ -1,6 +1,6 @@
 # alexiosus/KOTfor1C
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
 
 **1C 自动化测试开发者的 VS Code 扩展：编写、运行与维护测试**
 

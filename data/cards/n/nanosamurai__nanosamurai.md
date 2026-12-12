@@ -1,6 +1,6 @@
 # nanosamurai/nanosamurai
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nanosamurai/nanosamurai) · [官网](https://nanosamur.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanosamurai/nanosamurai) · [官网](https://nanosamur.ai) · 组织维护
 
 **自托管语音转写平台：敏感对话不出本地基础设施**
 

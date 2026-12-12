@@ -1,6 +1,6 @@
 # Niruthiya04/echomind-voice-assistant
 
-⭐ 163 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
+⭐ 163 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
 
 **本地优先的语音转录与 RAG 记忆问答桌面助手**
 

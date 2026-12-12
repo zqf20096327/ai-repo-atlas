@@ -1,6 +1,6 @@
 # heripo-lab/heripo-engine
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/heripo-lab/heripo-engine) · [官网](https://engine-demo.heripo.org) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/heripo-lab/heripo-engine) · [官网](https://engine-demo.heripo.org) · 组织维护
 
 **从考古发掘报告 PDF 抽取结构化数据的 TypeScript 库**
 

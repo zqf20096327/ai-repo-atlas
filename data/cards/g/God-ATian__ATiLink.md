@@ -1,6 +1,6 @@
 # God-ATian/ATiLink
 
-⭐ 5 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/God-ATian/ATiLink) · [官网](https://gitee.com/ata-is-not-serious/atilink-update) · 个人维护 · 中文 README
+⭐ 6 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/God-ATian/ATiLink) · [官网](https://gitee.com/ata-is-not-serious/atilink-update) · 个人维护 · 中文 README
 
 **Windows 本地 AI 聊天客户端，内置记忆星图与 SnowLuma**
 

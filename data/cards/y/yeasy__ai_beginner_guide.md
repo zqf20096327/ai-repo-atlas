@@ -1,6 +1,6 @@
 # yeasy/ai_beginner_guide
 
-⭐ 245 · Python · 推送 2026-12-10 · [GitHub](https://github.com/yeasy/ai_beginner_guide) · [官网](https://yeasy.gitbook.io/ai_beginner_guide/) · 个人维护 · 中文 README
+⭐ 245 · Python · 推送 2026-12-11 · [GitHub](https://github.com/yeasy/ai_beginner_guide) · [官网](https://yeasy.gitbook.io/ai_beginner_guide/) · 个人维护 · 中文 README
 
 **面向零基础普通读者的 AI 入门教程书**
 

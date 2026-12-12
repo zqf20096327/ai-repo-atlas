@@ -1,6 +1,6 @@
 # Azure-Samples/serverless-chat-langchainjs-purview
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs-purview) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs-purview) · 组织维护
 
 **示例项目：RAG 聊天应用集成 Purview API 审计与防护 AI 提示与响应**
 

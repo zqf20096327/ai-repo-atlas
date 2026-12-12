@@ -1,6 +1,6 @@
 # Manoj7ar/LogicLoRA
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manoj7ar/LogicLoRA) · [官网](https://huggingface.co/manoj07ar/LogicLoRA-Qwen3-4B) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 QLoRA 微调 Qwen3-4B 解逻辑网格谜题的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

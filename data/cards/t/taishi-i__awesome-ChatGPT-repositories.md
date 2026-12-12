@@ -1,6 +1,6 @@
 # taishi-i/awesome-ChatGPT-repositories
 
-⭐ 3,424 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/taishi-i/awesome-ChatGPT-repositories) · [官网](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search) · 个人维护 · 中文 README
+⭐ 3,425 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/taishi-i/awesome-ChatGPT-repositories) · [官网](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search) · 个人维护 · 中文 README
 
 **ChatGPT/OpenAI API 相关开源仓库策展清单，可经 agent 技能检索**
 

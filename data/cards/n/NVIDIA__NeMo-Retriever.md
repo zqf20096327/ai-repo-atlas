@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Retriever
 
-⭐ 3,021 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/NeMo-Retriever) · [官网](https://nvidia.github.io/NeMo-Retriever/) · 组织维护
+⭐ 3,021 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/NeMo-Retriever) · [官网](https://nvidia.github.io/NeMo-Retriever/) · 组织维护
 
 **面向 RAG 的文档内容与元数据提取微服务框架**
 

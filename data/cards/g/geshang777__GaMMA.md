@@ -1,6 +1,6 @@
 # geshang777/GaMMA
 
-⭐ 58 · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/geshang777/GaMMA) · 组织维护
+⭐ 59 · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/geshang777/GaMMA) · 组织维护
 
 **音乐理解多模态大模型：统一处理全局语义与时序推理**
 

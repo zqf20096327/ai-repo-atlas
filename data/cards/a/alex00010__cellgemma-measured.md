@@ -1,6 +1,6 @@
 # alex00010/cellgemma-measured
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alex00010/cellgemma-measured) · [官网](https://huggingface.co/google/cellgemma-e4b/discussions/30) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alex00010/cellgemma-measured) · [官网](https://huggingface.co/google/cellgemma-e4b/discussions/30) · 个人维护
 
 **对 google/cellgemma-e4b 的 37 项可复现实测声明与 17 项撤回记录**
 

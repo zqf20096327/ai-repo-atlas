@@ -1,6 +1,6 @@
 # 0pen-Sourcer/Hearth
 
-⭐ 38 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/0pen-Sourcer/Hearth) · [官网](https://inglen.app) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/0pen-Sourcer/Hearth) · [官网](https://inglen.app) · 个人维护
 
 **运行在自己 PC 上的个人 AI 助手应用：语音、记忆、桌面操作与多 agent 协作**
 

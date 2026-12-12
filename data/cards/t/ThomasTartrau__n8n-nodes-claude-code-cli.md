@@ -1,6 +1,6 @@
 # ThomasTartrau/n8n-nodes-claude-code-cli
 
-⭐ 77 · TypeScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/ThomasTartrau/n8n-nodes-claude-code-cli) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ThomasTartrau/n8n-nodes-claude-code-cli) · 个人维护
 
 **在 n8n 工作流中运行 Claude Code 的社区节点**
 

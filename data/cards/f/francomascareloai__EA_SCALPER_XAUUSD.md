@@ -1,6 +1,6 @@
 # francomascareloai/EA_SCALPER_XAUUSD
 
-⭐ 331 · MQL5 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/francomascareloai/EA_SCALPER_XAUUSD) · 个人维护
+⭐ 333 · MQL5 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/francomascareloai/EA_SCALPER_XAUUSD) · 个人维护
 
 **个人 XAUUSD 量化交易研究实验室的公开 MQL5 快照**
 

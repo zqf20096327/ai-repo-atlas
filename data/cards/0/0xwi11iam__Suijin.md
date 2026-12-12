@@ -1,6 +1,6 @@
 # 0xwi11iam/Suijin
 
-⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/0xwi11iam/Suijin) · 个人维护
+⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/0xwi11iam/Suijin) · 个人维护
 
 **给漏洞赏金猎人与 CTF 选手的自主 Web 渗透测试 agent 框架**
 

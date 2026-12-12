@@ -1,6 +1,6 @@
 # atuizz/posewear
 
-⭐ 2,635 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/atuizz/posewear) · [官网](https://posewear.pages.dev) · 个人维护 · 中文 README
+⭐ 2,646 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/atuizz/posewear) · [官网](https://posewear.pages.dev) · 个人维护 · 中文 README
 
 **给画师与 AI 生图用户的视觉参考图库与浏览器画布创作台**
 

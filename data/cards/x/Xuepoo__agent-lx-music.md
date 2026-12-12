@@ -1,6 +1,6 @@
 # Xuepoo/agent-lx-music
 
-⭐ 10 · Rust · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Xuepoo/agent-lx-music) · [官网](https://lx.xuepoo.xyz) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Xuepoo/agent-lx-music) · [官网](https://lx.xuepoo.xyz) · 个人维护 · 中文 README
 
 **给命令行用户的 Rust 音乐播放器，兼容 lx-music 音源并提供 MCP Agent 集成**
 

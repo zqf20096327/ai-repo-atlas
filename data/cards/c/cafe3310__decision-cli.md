@@ -1,6 +1,6 @@
 # cafe3310/decision-cli
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/cafe3310/decision-cli) · 个人维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/cafe3310/decision-cli) · 个人维护 · 中文 README
 
 **macOS 上本地部署 LLM 做分类判定任务的 CLI**
 

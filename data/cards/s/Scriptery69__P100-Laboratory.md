@@ -1,6 +1,6 @@
 # Scriptery69/P100-Laboratory
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Scriptery69/P100-Laboratory) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Scriptery69/P100-Laboratory) · 个人维护
 
 **在 4 张 Tesla P100 上运行现代 MoE 大模型的实验记录**
 

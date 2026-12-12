@@ -1,6 +1,6 @@
 # smorsic/pacwich
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/smorsic/pacwich) · [官网](https://pacwich.dev) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/smorsic/pacwich) · [官网](https://pacwich.dev) · 个人维护
 
 **面向 JS/TS monorepo 的零配置工作区脚本编排 CLI 与库**
 

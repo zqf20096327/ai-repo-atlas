@@ -1,6 +1,6 @@
 # catex-lab/opc-agent
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/catex-lab/opc-agent) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/catex-lab/opc-agent) · 个人维护 · 中文 README
 
 **给本机装了多个 Agent CLI 的开发者一个 IM 界面来单聊/群聊协作**
 

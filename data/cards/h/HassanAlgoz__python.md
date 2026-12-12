@@ -1,6 +1,6 @@
 # HassanAlgoz/python
 
-⭐ 16 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/HassanAlgoz/python) · [官网](https://halgoz.quarto.pub/pythonia/) · 个人维护
+⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/HassanAlgoz/python) · [官网](https://halgoz.quarto.pub/pythonia/) · 个人维护
 
 **面向非技术背景读者的阿拉伯语 Python 编程教材**
 

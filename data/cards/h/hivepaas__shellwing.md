@@ -1,6 +1,6 @@
 # hivepaas/shellwing
 
-⭐ 178 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/hivepaas/shellwing) · [官网](https://shellwing.app) · 组织维护
+⭐ 179 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hivepaas/shellwing) · [官网](https://shellwing.app) · 组织维护
 
 **面向 SSH 用户的客户端：让 AI 代理安全地操作服务器**
 

@@ -1,10 +1,10 @@
 # pbakaus/impeccable
 
-⭐ 125,119 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 125,535 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
-**为编码 agent 提供设计词汇与审查命令的工具包**
+**给编码 Agent 用的设计词汇与审查技能包，拦截 AI 糟粕**
 
-以技能（skills）形式安装进各类编码 agent 的设计工具集：提供 24 个斜杠命令，覆盖风格调整（bolder/quieter/polish 等）、UX 评审（critique 打分）、技术审计（audit 按可访问性/性能/主题/响应式分 P0-P3 级）、活体迭代（live 在浏览器内选定元素并换变体）等。含 62 条确定性反套版式（slop）检测规则，无需 LLM 与 API key，可在 agent 钩子、CI/终端 CLI、Chrome 扩展三种方式运行，CLI 支持 SARIF 上传 GitHub code scanning。通过 npx 安装，支持约 20 种编码工具，也可 git submodule 或手动复制。
+安装到 Claude Code、Codex CLI、Gemini CLI 等编码 Agent 内的技能集：24 个斜杠命令按 steer/review/finish/iterate/plan 五组组织，可对页面或组件发出 bolder、critique、audit、harden 等指令。配套一个 62 条确定性规则的 slop 检测器（无 LLM、无 API key），可在 Agent 钩子、CLI/CI（含 SARIF 上传 GitHub code scanning）和 Chrome 扩展三种方式中运行。通过 npx 安装器、插件市场、git submodule 或手动复制分发。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 24 个斜杠命令，覆盖 steer/review/finish/iterate/plan 五类
+- 24 个面向编码 Agent 的设计命令（steer/review/finish 等）
 - 62 条确定性 slop 检测规则，无 LLM、无 API key
-- 三种检测运行方式：agent 钩子、CI/终端 CLI、Chrome 扩展
-- live 模式在浏览器中选元素换变体并回写源码，支持 Vite/Next/SvelteKit/Astro/Nuxt
+- 检测器可接入 CI，输出 SARIF 并上传 GitHub code scanning
+- live 模式在浏览器中选中元素并热替换变体，写回源码
 
 ## 适用场景
 
-- 让编码 agent 生成的界面避免套用默认灰紫渐变风格
-- 在 CI 中对页面做可访问性与设计规则检查并拦截 PR
-- 对现有组件做 UX 打分与修复优先级排序
-- 团队通过 git submodule 固定版本共享设计规范
+- 让编码 Agent 生成的前端页面不落入千篇一律的模板样式
+- 在 CI 中对 UI 目录做设计问题扫描并阻断新增问题
+- 对已有页面按可用性启发式打分并按 P0-P3 排序修复项
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's
 > L11: It installs the skills for your coding tools. No account needed.
-> L15: Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google An
+> L31: - **A slop detector.** 62 deterministic rules flag the tells above, plus quality problems like cramped padding and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `31a092c6ad7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3cd283b1fcb7` · [字段定义](../../DATASET.md)*

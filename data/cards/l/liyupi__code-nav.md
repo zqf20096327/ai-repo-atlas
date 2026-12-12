@@ -1,6 +1,6 @@
 # liyupi/code-nav
 
-⭐ 2,737 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/code-nav) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
+⭐ 2,738 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/code-nav) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
 
 **程序员编程学习社区，本仓库为其1.0开源导航站源码**
 

@@ -1,6 +1,6 @@
 # Fistacho/ha-nexus-agent
 
-⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Fistacho/ha-nexus-agent) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Fistacho/ha-nexus-agent) · 个人维护
 
 **让 AI 助手通过 MCP 全面控制 Home Assistant 的工具服务器**
 

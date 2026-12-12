@@ -1,6 +1,6 @@
 # aimh-lab/visione
 
-⭐ 65 · JavaScript · EUPL-1.2 · 推送 2026-12-10 · [GitHub](https://github.com/aimh-lab/visione) · [官网](https://visione.isti.cnr.it/) · 组织维护
+⭐ 65 · JavaScript · EUPL-1.2 · 推送 2026-12-11 · [GitHub](https://github.com/aimh-lab/visione) · [官网](https://visione.isti.cnr.it/) · 组织维护
 
 **面向视频集合的交互式 AI 检索系统：文本/图像/对象多方式搜索视频**
 

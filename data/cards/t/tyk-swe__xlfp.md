@@ -1,6 +1,6 @@
 # tyk-swe/xlfp
 
-⭐ 4 · Go · GPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/tyk-swe/xlfp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 token 计数取证识别 LLM API 背后模型家族的 CLI 审计工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lee-to/hlv
 
-⭐ 81 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lee-to/hlv) · [官网](https://hlv.cutcode.dev) · 个人维护
+⭐ 82 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lee-to/hlv) · [官网](https://hlv.cutcode.dev) · 个人维护
 
 **校验 LLM 生成代码是否符合规格的 Rust 命令行工具**
 

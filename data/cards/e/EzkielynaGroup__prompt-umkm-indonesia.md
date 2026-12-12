@@ -1,6 +1,6 @@
 # EzkielynaGroup/prompt-umkm-indonesia
 
-⭐ 6 · Python · CC-BY-4.0 · 推送 2026-11-11 · [GitHub](https://github.com/EzkielynaGroup/prompt-umkm-indonesia) · [官网](https://ezkielyna.com/open-source) · 个人维护
+⭐ 6 · Python · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/EzkielynaGroup/prompt-umkm-indonesia) · [官网](https://ezkielyna.com/open-source) · 个人维护
 
 **面向印尼小企业与开发者的45条印尼语即用 AI 提示词合集**
 

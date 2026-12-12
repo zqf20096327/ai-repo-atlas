@@ -1,6 +1,6 @@
 # TKY-27/Mackani
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/TKY-27/Mackani) · [官网](https://github.com/TKY-27/Mackani/releases/latest) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/TKY-27/Mackani) · [官网](https://github.com/TKY-27/Mackani/releases/latest) · 个人维护
 
 **macOS 本地 LLM 推理引擎：运行 YASAKANI 模型并附带聊天应用**
 

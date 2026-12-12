@@ -1,6 +1,6 @@
 # jhljx/RecSys-Industrial-Book
 
-⭐ 512 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
+⭐ 510 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
 
 **推荐系统开源书稿：为学习者提供章节 PDF、知识地图与本地学习 Agent**
 

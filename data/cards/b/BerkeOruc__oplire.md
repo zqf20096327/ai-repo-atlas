@@ -1,6 +1,6 @@
 # BerkeOruc/oplire
 
-⭐ 73 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BerkeOruc/oplire) · [官网](https://berkeai.com) · 个人维护
+⭐ 72 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BerkeOruc/oplire) · [官网](https://berkeai.com) · 个人维护
 
 **把 Anthropic Messages 请求转换到 OpenAI 上游的本地代理工具**
 

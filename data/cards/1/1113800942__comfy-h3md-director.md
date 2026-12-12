@@ -1,6 +1,6 @@
 # 1113800942/comfy-h3md-director
 
-⭐ 75 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/1113800942/comfy-h3md-director) · [官网](https://registry.comfy.org/nodes/comfyui-h3md-director) · 个人维护 · 中文 README
+⭐ 79 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/1113800942/comfy-h3md-director) · [官网](https://registry.comfy.org/nodes/comfyui-h3md-director) · 个人维护 · 中文 README
 
 **ComfyUI 节点集：用 MiniMax H3 单次生成 2 分钟以上 1080p 长视频**
 

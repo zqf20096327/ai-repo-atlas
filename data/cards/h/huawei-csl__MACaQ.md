@@ -1,6 +1,6 @@
 # huawei-csl/MACaQ
 
-⭐ 440 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huawei-csl/MACaQ) · [官网](https://huawei-csl.com/blog/macaq/) · 组织维护 · 中文 README
+⭐ 443 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huawei-csl/MACaQ) · [官网](https://huawei-csl.com/blog/macaq/) · 组织维护 · 中文 README
 
 **面向本地推理的多模态模型量化工具，支持文本/图像/视频/音频**
 

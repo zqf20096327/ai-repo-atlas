@@ -1,6 +1,6 @@
 # Alation/alation-ai-agent-sdk
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Alation/alation-ai-agent-sdk) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Alation/alation-ai-agent-sdk) · 组织维护
 
 **让 AI agent 接入 Alation 数据目录的 Python SDK 与 MCP 服务器**
 

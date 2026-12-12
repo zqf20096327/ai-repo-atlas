@@ -1,6 +1,6 @@
 # ruvnet/RuVector
 
-⭐ 4,742 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ruvnet/RuVector) · [官网](https://ruv.io) · 个人维护
+⭐ 4,744 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ruvnet/RuVector) · [官网](https://ruv.io) · 个人维护
 
 **给 AI agent 提供持久记忆、向量检索与本地决策的 Rust 向量数据库**
 

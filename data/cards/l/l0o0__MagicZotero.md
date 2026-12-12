@@ -1,6 +1,6 @@
 # l0o0/MagicZotero
 
-⭐ 36 · 推送 2026-12-03 · [GitHub](https://github.com/l0o0/MagicZotero) · [官网](https://www.magiczotero.top/) · 组织维护 · 中文 README
+⭐ 36 · 推送 2026-12-11 · [GitHub](https://github.com/l0o0/MagicZotero) · [官网](https://www.magiczotero.top/) · 组织维护 · 中文 README
 
 **Zotero 插件：文献全文翻译与 AI 总结，付费订阅制**
 

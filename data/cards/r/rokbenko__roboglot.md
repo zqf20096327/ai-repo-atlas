@@ -1,6 +1,6 @@
 # rokbenko/roboglot
 
-⭐ 305 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
+⭐ 306 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
 
 **用自然语言经 LLM 驱动机器人并让多机器人协作的通信层**
 

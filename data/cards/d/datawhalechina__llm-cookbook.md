@@ -1,6 +1,6 @@
 # datawhalechina/llm-cookbook
 
-⭐ 25,002 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
+⭐ 25,001 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
 
 **面向国内开发者的 LLM 入门中文教程（吴恩达课程翻译复现）**
 

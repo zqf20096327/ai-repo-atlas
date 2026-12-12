@@ -1,6 +1,6 @@
 # a2aproject/a2a-java
 
-⭐ 522 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/a2aproject/a2a-java) · [官网](https://a2aproject.github.io/a2a-java/) · 组织维护
+⭐ 522 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/a2aproject/a2a-java) · [官网](https://a2aproject.github.io/a2a-java/) · 组织维护
 
 **Java 开发者将 agentic 应用接入 A2A 协议的官方 SDK**
 

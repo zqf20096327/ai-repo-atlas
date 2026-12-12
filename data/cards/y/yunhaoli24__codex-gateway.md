@@ -1,6 +1,6 @@
 # yunhaoli24/codex-gateway
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
 
 **为官方 Codex app-server 提供自托管 Web 前端与 SSH 网关**
 

@@ -1,6 +1,6 @@
 # xRahul/GroupingMessages
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xRahul/GroupingMessages) · [官网](https://github.com/xRahul/GroupingMessages/releases/latest) · 个人维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/xRahul/GroupingMessages) · [官网](https://github.com/xRahul/GroupingMessages/releases/latest) · 个人维护
 
 **自动将短信归入自定义类别的 Android 应用（端侧学习）**
 

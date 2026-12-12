@@ -1,6 +1,6 @@
 # lennney/agent-search-mcp
 
-⭐ 114 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lennney/agent-search-mcp) · [官网](https://take-a-deep-breath0.com/en/agent-search-mcp) · 个人维护 · 中文 README
+⭐ 113 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lennney/agent-search-mcp) · [官网](https://take-a-deep-breath0.com/en/agent-search-mcp) · 个人维护 · 中文 README
 
 **给 AI agent 提供免密钥中英文网页搜索的 MCP 服务器与 CLI**
 

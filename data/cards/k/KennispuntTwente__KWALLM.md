@@ -1,6 +1,6 @@
 # KennispuntTwente/KWALLM
 
-⭐ 19 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/KennispuntTwente/KWALLM) · [官网](https://kennispunttwente.nl) · 组织维护
+⭐ 19 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/KennispuntTwente/KWALLM) · [官网](https://kennispunttwente.nl) · 组织维护
 
 **面向非技术用户的 LLM 定性文本分析应用（分类/评分/主题/编码）**
 

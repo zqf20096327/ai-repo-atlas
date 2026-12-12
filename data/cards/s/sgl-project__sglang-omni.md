@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,044 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
+⭐ 2,056 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
-**多阶段多模态与语音模型服务运行时，面向部署者**
+**面向开发者的多模态与语音模型多阶段推理服务运行时**
 
-面向 omni、语音与 TTS 模型的多阶段服务运行时：将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、声码器等协调阶段，由各阶段专属调度器驱动，控制面协调请求、数据面经共享内存、NCCL、NIXL、Mooncake 传输张量，并对外提供 OpenAI 兼容端点（多模态聊天、语音生成、转录、实时全双工）。与 SGLang 组合完成自回归调度与模型执行。支持 CUDA（默认）、Apple Silicon（实验性）与 Intel XPU 后端，PyPI 安装。
+SGLang-Omni 是一个多阶段 serving 运行时，面向 omni、语音和 TTS 模型，将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、vocoder 等协调阶段，负责管线拓扑、阶段生命周期、阶段间传输（shared-memory/NCCL/NIXL/Mooncake）与 OpenAI 兼容 API 层，并与 SGLang 组合完成自回归调度与模型执行。服务范围覆盖多模态对话、全双工实时通话、级联语音助手、语音/音乐生成、音频转录、说话人分离与语音翻译。默认后端为 NVIDIA CUDA，另支持 Intel XPU，Apple Silicon 为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多阶段运行时：阶段拓扑、生命周期与阶段间传输由运行时管理
-- OpenAI 兼容端点覆盖多模态聊天、TTS、ASR 转录与 /v1/realtime 全双工
-- 支持级联语音助手：ASR→LLM→TTS 组合，含 VAD、打断与轮次管理
-- 三种硬件后端：CUDA 默认、Apple Silicon 实验性、Intel XPU 支持
+- 多阶段运行时：模型生成拆分为不同计算模式的协调阶段
+- OpenAI 兼容端点：多模态 chat、语音生成、流式语音、转录等
+- 支持全双工实时对话（/v1/realtime）与级联 ASR→LLM→TTS 语音助手
+- NVIDIA CUDA 默认后端，Intel XPU 支持大量模型端到端运行
 
 ## 适用场景
 
-- 部署 TTS/ASR/全双工语音模型的推理服务
-- 组合 ASR、LLM、TTS 搭建流式语音助手
-- 在 Intel Arc GPU 上运行多模态与语音模型服务
+- 为语音/TTS/omni 模型搭建生产级推理服务
+- 构建流式全双工语音对话或级联语音助手
+- 部署音频转录与说话人分离服务
+- 通过 OpenAI 兼容 API 提供语音与多模态生成能力
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L38: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
 > L43: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
-> L62: |**NVIDIA CUDA**|Supported|Default backend with full model coverage.|
+> L60: |Backend|Status|Notes|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `de5cbfe3be42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2219252663be` · [字段定义](../../DATASET.md)*

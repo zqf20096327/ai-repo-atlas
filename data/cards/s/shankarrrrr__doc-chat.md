@@ -1,6 +1,6 @@
 # shankarrrrr/doc-chat
 
-⭐ 18 · Python · 推送 2026-01-29 · [GitHub](https://github.com/shankarrrrr/doc-chat) · 组织维护
+⭐ 16 · Python · 推送 2026-01-29 · [GitHub](https://github.com/shankarrrrr/doc-chat) · 组织维护
 
 **面向患者与医生的 AI 医疗平台：ECG 分析、语音症状采集、医患门户**
 

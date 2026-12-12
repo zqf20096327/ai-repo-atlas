@@ -1,6 +1,6 @@
 # fyrr-ai/fyrr
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/fyrr-ai/fyrr) · [官网](https://fyrr.dev) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fyrr-ai/fyrr) · [官网](https://fyrr.dev) · 组织维护
 
 **给 AI agent 提供权限感知检索的无服务器上下文层**
 

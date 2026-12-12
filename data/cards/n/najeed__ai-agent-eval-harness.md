@@ -1,6 +1,6 @@
 # najeed/ai-agent-eval-harness
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/najeed/ai-agent-eval-harness) · [官网](https://najeed.github.io/ai-agent-eval-harness/) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/najeed/ai-agent-eval-harness) · [官网](https://najeed.github.io/ai-agent-eval-harness/) · 个人维护
 
 **企业 AI agent 的评测与验证框架：核验行为、状态与合规**
 

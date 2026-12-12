@@ -1,6 +1,6 @@
 # alchaincyf/karpathy-skill
 
-⭐ 341 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护 · 中文 README
+⭐ 342 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护 · 中文 README
 
 **为 AI agent 提供以 Karpathy 认知视角分析问题的技能包**
 

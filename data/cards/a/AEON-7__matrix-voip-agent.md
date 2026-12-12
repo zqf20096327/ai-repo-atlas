@@ -1,6 +1,6 @@
 # AEON-7/matrix-voip-agent
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 组织维护
 
 **Matrix 语音/视频通话 AI 代理：自动接听并桥接 STT/LLM/TTS 对话**
 

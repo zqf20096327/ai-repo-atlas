@@ -1,6 +1,6 @@
 # langchain-ai/streaming-cookbook
 
-⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/langchain-ai/streaming-cookbook) · 组织维护
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/streaming-cookbook) · 组织维护
 
 **LangChain 生态流式能力的可运行示例与文档集**
 

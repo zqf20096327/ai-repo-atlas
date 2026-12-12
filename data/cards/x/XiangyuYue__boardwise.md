@@ -1,6 +1,6 @@
 # XiangyuYue/boardwise
 
-⭐ 16 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
 
 **硬件工程师的 EasyEDA Pro AI 审图工具：AI 读原理图做审查与编辑**
 

@@ -1,6 +1,6 @@
 # gpustack/gpustack
 
-⭐ 6,213 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/gpustack/gpustack) · [官网](https://gpustack.ai) · 组织维护 · 中文 README
+⭐ 6,217 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gpustack/gpustack) · [官网](https://gpustack.ai) · 组织维护 · 中文 README
 
 **AI 模型服务的 GPU 集群管理器：调度推理引擎与 GPU 实例**
 

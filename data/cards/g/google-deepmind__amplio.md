@@ -1,6 +1,6 @@
 # google-deepmind/amplio
 
-⭐ 111 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-deepmind/amplio) · 组织维护
+⭐ 112 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/google-deepmind/amplio) · 组织维护
 
 **轻量多智能体运行框架：面向长周期任务，崩溃可恢复**
 

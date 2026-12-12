@@ -1,6 +1,6 @@
 # ilmoi/MML-Book
 
-⭐ 1,273 · Jupyter Notebook · 推送 2026-09-30 · [GitHub](https://github.com/ilmoi/MML-Book) · 个人维护
+⭐ 1,272 · Jupyter Notebook · 推送 2026-09-30 · [GitHub](https://github.com/ilmoi/MML-Book) · 个人维护
 
 **《Mathematics for Machine Learning》自学代码与章节习题解答集**
 

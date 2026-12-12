@@ -1,6 +1,6 @@
 # LayerNorm/overlay
 
-⭐ 204 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/LayerNorm/overlay) · [官网](https://overlay.works/) · 组织维护
+⭐ 204 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/LayerNorm/overlay) · [官网](https://overlay.works/) · 组织维护
 
 **团队与 AI agent 协作的工作台，分配任务并监督执行**
 

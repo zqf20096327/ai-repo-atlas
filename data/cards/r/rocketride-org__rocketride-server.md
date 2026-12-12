@@ -1,10 +1,10 @@
 # rocketride-org/rocketride-server
 
-⭐ 19,892 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
+⭐ 19,886 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
-**面向企业的 C++ AI 编排运行时：构建、测试、部署 agent 流水线**
+**C++ 运行时的开源 agent 编排引擎：构建、测试、部署生产级 agent**
 
-以 C++ 引擎为运行时、MIT 许可的开源 AI 元框架（meta-harness），覆盖构建、暂存、测试、发布与维护全周期。提供 IDE 内可视化画布编辑 .pipe（JSON）流水线，节点库含 LLM 接入、向量数据库、OCR、NER、PII 匿名化等，支持 CrewAI/LangChain/LlamaIndex 多 agent 工作流。可本地运行、Docker 部署、自托管或使用 RocketRide Cloud；内置 MCP 服务器供编码 agent 驱动。
+自称为开源 AI meta-harness，覆盖 AI 开发生命周期：构建、暂存、测试、发布、维护。以 .pipe（JSON）文件定义 agent 管线，由 C++ 引擎进程运行；提供 VS Code/IDE 扩展的可视化画布、MCP 服务器、CLI 与 Python/TypeScript SDK 四种接入方式。内置节点库覆盖 LLM provider、向量/图/SQL 数据库、OCR、NER、PII 匿名化、chunking 等，节点可 Python 扩展。支持 Docker/本地自托管或其 Cloud 部署；MIT 许可，无企业付费版。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- C++ 高吞吐运行时，节点均为 Python 可扩展
-- 可视化画布编辑 JSON 流水线，带 token/延迟/调用树观测
-- Python 与 TypeScript SDK 及内置 MCP 服务器
-- 内置 CrewAI、LangChain、LlamaIndex、Deep Agents 支持
+- .pipe JSON 管线格式，可在 IDE 画布、CLI、SDK、MCP 中运行
+- 内置 CrewAI、LangChain、LlamaIndex、Deep Agents 多 agent 工作流支持
+- C++ 引擎进程独立运行，自管理 Python/Java/Tika 等节点依赖
+- 实时可观测性跟踪 token 用量、LLM 调用与延迟
 
 ## 适用场景
 
-- 在 IDE 里搭建并调试 RAG 或文档处理流水线
-- 用自然语言通过编码 agent 构建和部署 agent 工作流
-- 自托管引擎在自己的基础设施上运行 AI 流水线
+- 用 .pipe 文件编排带记忆与工具的多 agent 工作流
+- 在编码 agent（Claude Code/Cursor）里通过 MCP 用自然语言构建并部署管线
+- 对文档做 RAG 问答，本地运行 Qdrant 与 LLM
+- 搭建支持工单自动分派到专科 agent 的管线
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  RocketRide is an open source AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-b
-> L14:  RocketRide gives you one place to compose, debug, observe, and deploy AI runtimes from the tools you already use: 
+> L14:  RocketRide gives you one place to build, run, debug and deploy AI agents, alone or as multi-agent systems, from th
 > L16:  Under the hood, RocketRide is an open source meta-harness spanning the full AI Development Lifecycle (AIDLC): buil
+> L66: |**Multi-Agent Workflows**|Built-in CrewAI, LangChain, LlamaIndex and Deep Agents support. Chain agents and manage 
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dfb0dd91aee9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `17ac37db7983` · [字段定义](../../DATASET.md)*

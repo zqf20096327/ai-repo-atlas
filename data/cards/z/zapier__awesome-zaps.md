@@ -1,6 +1,6 @@
 # zapier/awesome-zaps
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zapier/awesome-zaps) · [官网](https://docs.zapier.com/sdk) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zapier/awesome-zaps) · [官网](https://docs.zapier.com/sdk) · 组织维护
 
 **给 AI agent 用户的一行安装式 Zap 自动化模板清单**
 

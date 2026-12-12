@@ -1,6 +1,6 @@
 # BlockRunAI/Franklin
 
-⭐ 573 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
+⭐ 573 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
 **自带 USDC 钱包的自主经济 agent：按结果付费执行交易与研究任务**
 

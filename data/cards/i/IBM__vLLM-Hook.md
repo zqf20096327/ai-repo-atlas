@@ -1,6 +1,6 @@
 # IBM/vLLM-Hook
 
-⭐ 179 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
+⭐ 180 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
 
 **vLLM 插件库：检视、分析与干预运行中 LLM 的内部状态**
 

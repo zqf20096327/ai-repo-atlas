@@ -1,6 +1,6 @@
 # sergqwer/geode
 
-⭐ 9 · C++ · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sergqwer/geode) · [官网](https://geode.tifu.xyz) · 个人维护
+⭐ 11 · C++ · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sergqwer/geode) · [官网](https://geode.tifu.xyz) · 个人维护
 
 **在 Android 手机本地离线运行大模型的聊天、作曲与生图应用**
 

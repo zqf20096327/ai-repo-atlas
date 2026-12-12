@@ -1,6 +1,6 @@
 # aporthq/aport-agent-guardrails
 
-⭐ 30 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aporthq/aport-agent-guardrails) · [官网](https://aport.io/frameworks) · 组织维护
+⭐ 30 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/aporthq/aport-agent-guardrails) · [官网](https://aport.io/frameworks) · 组织维护
 
 **AI agent 工具调用的前置授权护栏，防提示注入绕过策略**
 

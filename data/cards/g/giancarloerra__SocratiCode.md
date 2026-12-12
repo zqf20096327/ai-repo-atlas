@@ -1,6 +1,6 @@
 # giancarloerra/SocratiCode
 
-⭐ 3,402 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/giancarloerra/SocratiCode) · [官网](https://socraticode.cloud) · 个人维护
+⭐ 3,402 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/giancarloerra/SocratiCode) · [官网](https://socraticode.cloud) · 个人维护
 
 **给 AI 编程助手提供代码库语义理解与检索的 MCP 上下文引擎**
 

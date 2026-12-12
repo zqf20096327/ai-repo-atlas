@@ -1,10 +1,10 @@
 # ddalcu/mlx-serve
 
-⭐ 2,821 · Zig · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
+⭐ 2,833 · Zig · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护 · 中文 README
 
-**macOS 本地 LLM 与媒体推理服务器，兼容 OpenAI/Anthropic/Ollama API**
+**Apple Silicon 本地 LLM 推理服务器，兼容 OpenAI/Anthropic API**
 
-面向 Apple Silicon 的本地推理服务器与 macOS 应用：通过 MLX 与 llama.cpp 运行开放模型，提供聊天、图像、视频、音乐、语音与 3D 生成，单端口同时暴露 OpenAI、Anthropic 与 Ollama 三种 API。提供桌面应用、CLI 与 Homebrew 安装，无需 Python、可离线运行、MIT 许可；应用按 Mac 内存推荐模型，支持把专家权重从 SSD 流式读取以运行更大模型，iPhone 版需 A17 Pro 及以上。
+面向 Apple Silicon Mac 的本地推理服务器与 macOS 原生应用：运行开源模型提供聊天、代码 agent、图像/视频/音乐/语音/3D 生成与语音转写。服务器监听本地端口并同时提供 OpenAI、Anthropic 与 Ollama 三种 API，可接入 Claude Code、Codex 等 agent 工具；应用侧可按内存推荐模型，支持模型从 SSD 读取专家权重、多机协同。需 macOS 26.2+，MIT 许可，构建不依赖 Python。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单端口同时提供 OpenAI、Anthropic Messages 与 Ollama API，含流式、工具调用与 JSON schema
-- 支持图像/视频/音乐/语音（30 种语言转写）/3D 生成等媒体端点
-- 本地模型驱动编码代理：可启动 Claude Code、Codex 等
-- 按 Mac 内存分档推荐模型，支持 SSD 流式读取专家权重与多机协作
+- 单端口同时提供 OpenAI、Anthropic、Ollama API，含流式、工具调用、JSON schema、视觉与推理
+- 本地启动 Claude Code/Codex 等 coding agent 并按模型真实上下文窗口配置
+- 媒体生成覆盖图像、视频、音乐、TTS 语音克隆、3D 与 30 语言语音转写
+- 128 GB Mac 可运行专家权重从 SSD 读取的大模型，双机 Thunderbolt 5 联合推理
 
 ## 适用场景
 
-- 在 Mac 上离线运行开放模型并通过 OpenAI 兼容 API 接入现有工具
-- 让 Claude Code/Codex 等编码代理使用本地模型
-- 在本地生成图片、视频、音乐并做会议转写
-- 在 128 GB Mac 上运行超出内存的大模型
+- 在 Mac 上离线运行本地模型替代云端 API 做日常聊天
+- 让 Claude Code 等 agent 工具接入本地开源模型
+- 本地批量生成图像、视频、音乐与语音
+- 按内存表为不同配置的 Mac 选择合适模型
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `794b34205b00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c4c0546a345c` · [字段定义](../../DATASET.md)*

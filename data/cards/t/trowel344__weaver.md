@@ -1,6 +1,6 @@
 # trowel344/weaver
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/trowel344/weaver) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/trowel344/weaver) · 个人维护
 
 **本地 MoE 大模型推理引擎：热专家驻显存、其余从 NVMe 流式读取**
 

@@ -1,6 +1,6 @@
 # xcisxc29/dsh-wechat
 
-⭐ 452 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/xcisxc29/dsh-wechat) · 个人维护 · 中文 README
+⭐ 453 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/xcisxc29/dsh-wechat) · 个人维护 · 中文 README
 
 **通过微信远程控制电脑上 DeepSeek Harness agent 的 DSH 插件**
 

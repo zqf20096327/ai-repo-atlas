@@ -1,6 +1,6 @@
 # karthikrshet/x-agent-kit
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/karthikrshet/x-agent-kit) · [官网](https://github.com/karthikrshet/x-agent-kit#readme) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/karthikrshet/x-agent-kit) · [官网](https://github.com/karthikrshet/x-agent-kit#readme) · 个人维护
 
 **为开源开发者把仓库动态转化为 X 每日帖子的 agent 工具包**
 

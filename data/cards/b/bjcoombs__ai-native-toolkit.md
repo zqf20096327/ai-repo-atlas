@@ -1,6 +1,6 @@
 # bjcoombs/ai-native-toolkit
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bjcoombs/ai-native-toolkit) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/bjcoombs/ai-native-toolkit) · 个人维护
 
 **为 AI 参与开发的仓库提供就绪度评估与技能集的 Claude Code 插件**
 

@@ -1,6 +1,6 @@
 # rockbenben/thousand-lives
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rockbenben/thousand-lives) · [官网](https://lives.newzone.top) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rockbenben/thousand-lives) · [官网](https://lives.newzone.top) · 个人维护 · 中文 README
 
 **10 个中文剧本的 AI 文字人生模拟器，浏览器即玩**
 

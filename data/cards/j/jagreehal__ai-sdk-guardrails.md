@@ -1,6 +1,6 @@
 # jagreehal/ai-sdk-guardrails
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/jagreehal/ai-sdk-guardrails) · [官网](https://www.npmjs.com/package/ai-sdk-guardrails) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/jagreehal/ai-sdk-guardrails) · [官网](https://www.npmjs.com/package/ai-sdk-guardrails) · 个人维护
 
 **给 Vercel AI SDK 应用加安全与质量中间件的库**
 

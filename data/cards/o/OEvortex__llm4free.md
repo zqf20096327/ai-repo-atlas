@@ -1,6 +1,6 @@
 # OEvortex/llm4free
 
-⭐ 389 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
+⭐ 389 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
 
 **将 40+ 逆向第三方 AI 网站后端统一为 OpenAI 兼容接口的 Python 工具包**
 

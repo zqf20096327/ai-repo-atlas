@@ -1,6 +1,6 @@
 # agentmorris/MegaDetector
 
-⭐ 355 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/agentmorris/MegaDetector) · 组织维护
+⭐ 356 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agentmorris/MegaDetector) · 组织维护
 
 **生态研究者的相机陷阱图像检测模型：识别动物/人/车辆**
 

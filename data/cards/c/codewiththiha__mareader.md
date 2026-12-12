@@ -1,6 +1,6 @@
 # codewiththiha/mareader
 
-⭐ 159 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/codewiththiha/mareader) · 个人维护
+⭐ 159 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/codewiththiha/mareader) · 个人维护
 
 **跨平台 PDF/EPUB 阅读器，支持并排阅读、笔记、离线朗读与 AI 释义**
 

@@ -1,6 +1,6 @@
 # ngxpert/smart-date-input
 
-⭐ 11 · HTML · 推送 2025-12-16 · [GitHub](https://github.com/ngxpert/smart-date-input) · [官网](https://stackblitz.com/github/ngxpert/smart-date-input) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Chrome 内置 Writer API 解析自然语言日期的 Angular 指令**
 

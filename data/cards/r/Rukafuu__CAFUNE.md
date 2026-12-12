@@ -1,6 +1,6 @@
 # Rukafuu/CAFUNE
 
-⭐ 10 · Julia · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/Rukafuu/CAFUNE) · 个人维护
+⭐ 10 · Julia · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Rukafuu/CAFUNE) · 个人维护
 
 **面向研究者的 Julia 语言模型引擎：双向掩码扩散结合 SNN 动力学**
 

@@ -1,6 +1,6 @@
 # lufox-digital/git-workflow-skill
 
-⭐ 66 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
+⭐ 66 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
 
 **为 AI Agent 提供工作流最佳实践的开源技能包**
 

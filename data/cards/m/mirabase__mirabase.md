@@ -1,6 +1,6 @@
 # mirabase/mirabase
 
-⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
+⭐ 113 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
 
 **AI agent 的文件系统+知识库+长期记忆引擎**
 

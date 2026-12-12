@@ -1,6 +1,6 @@
 # KartikLabhshetwar/lazycommit
 
-⭐ 235 · TypeScript · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/KartikLabhshetwar/lazycommit) · [官网](https://www.npmjs.com/package/lazycommitt) · 个人维护
+⭐ 234 · TypeScript · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/KartikLabhshetwar/lazycommit) · [官网](https://www.npmjs.com/package/lazycommitt) · 个人维护
 
 **用 AI 从暂存改动生成 git 提交信息的命令行工具**
 

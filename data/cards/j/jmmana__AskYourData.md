@@ -1,6 +1,6 @@
 # jmmana/AskYourData
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmmana/AskYourData) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jmmana/AskYourData) · 个人维护
 
 **让业务人员用自然语言查询数据库的 AI 聊天（NL2SQL）**
 

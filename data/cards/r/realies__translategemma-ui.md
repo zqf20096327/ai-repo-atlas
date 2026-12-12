@@ -1,6 +1,6 @@
 # realies/translategemma-ui
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/realies/translategemma-ui) · [官网](https://hub.docker.com/r/realies/translategemma-ui) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/realies/translategemma-ui) · [官网](https://hub.docker.com/r/realies/translategemma-ui) · 个人维护
 
 **自托管 Web 界面：通过 Ollama 本地运行 TranslateGemma 翻译模型**
 

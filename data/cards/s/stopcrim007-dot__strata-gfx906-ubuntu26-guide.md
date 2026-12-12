@@ -1,6 +1,6 @@
 # stopcrim007-dot/strata-gfx906-ubuntu26-guide
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/stopcrim007-dot/strata-gfx906-ubuntu26-guide) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/stopcrim007-dot/strata-gfx906-ubuntu26-guide) · 个人维护 · 中文 README
 
 **在双 MI50 GPU 上运行 Strata+Qwen 模型的部署手册**
 

@@ -1,6 +1,6 @@
 # beyondtahir/beyondgtaclips
 
-⭐ 178 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/beyondtahir/beyondgtaclips) · 个人维护
+⭐ 181 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/beyondtahir/beyondgtaclips) · 个人维护
 
 **让 AI 助手自动把 GTA 6 长直播剪成 9:16 短视频**
 

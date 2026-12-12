@@ -1,6 +1,6 @@
 # zai-org/CogAgent
 
-⭐ 1,203 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/zai-org/CogAgent) · 组织维护 · 中文 README
+⭐ 1,202 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/zai-org/CogAgent) · 组织维护 · 中文 README
 
 **开源 VLM GUI Agent 模型：看屏幕截图执行跨平台界面操作**
 

@@ -1,6 +1,6 @@
 # liebridunin1973/meshmuse
 
-⭐ 1,429 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liebridunin1973/meshmuse) · 组织维护
+⭐ 1,435 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liebridunin1973/meshmuse) · 组织维护
 
 **Blender 内置 AI 助手与 MCP 桥：对话驱动建模布光**
 

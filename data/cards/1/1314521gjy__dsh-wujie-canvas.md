@@ -1,6 +1,6 @@
 # 1314521gjy/dsh-wujie-canvas
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/1314521gjy/dsh-wujie-canvas) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/1314521gjy/dsh-wujie-canvas) · 个人维护 · 中文 README
 
 **把无界画布接入 DeepSeek Harness 的左侧栏无限画布插件**
 

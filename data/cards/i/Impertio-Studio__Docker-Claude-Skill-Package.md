@@ -1,6 +1,6 @@
 # Impertio-Studio/Docker-Claude-Skill-Package
 
-⭐ 11 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Docker-Claude-Skill-Package) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude 用户的 Docker 技能包：22 条确定性技能教模型写与调试容器配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

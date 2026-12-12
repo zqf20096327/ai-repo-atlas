@@ -1,6 +1,6 @@
 # nacivageer/dsh-see-now-more
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nacivageer/dsh-see-now-more) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nacivageer/dsh-see-now-more) · 个人维护 · 中文 README
 
 **让 DSH 像视频通话一样边看你的屏幕边聊天的插件**
 

@@ -1,6 +1,6 @@
 # bubbuild/republic
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/bubbuild/republic) · [官网](https://getrepublic.org) · 组织维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/bubbuild/republic) · [官网](https://getrepublic.org) · 组织维护
 
 **统一 Python 接口调用多家 AI 提供商的 SDK**
 

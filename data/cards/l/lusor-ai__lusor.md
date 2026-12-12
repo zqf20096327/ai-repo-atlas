@@ -1,6 +1,6 @@
 # lusor-ai/lusor
 
-⭐ 411 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
+⭐ 390 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
 **让 AI agent 在真实手机应用上执行任务的 API 与 SDK**
 

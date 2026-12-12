@@ -1,6 +1,6 @@
 # aalmada/agent-package-manager-extension
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aalmada/agent-package-manager-extension) · [官网](https://antaoalmada.dev/agent-package-manager-extension/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aalmada/agent-package-manager-extension) · [官网](https://antaoalmada.dev/agent-package-manager-extension/) · 个人维护
 
 **独立开发的 VS Code 扩展：在编辑器内浏览管理 APM agent 包**
 

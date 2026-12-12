@@ -1,6 +1,6 @@
 # memrohq/memro
 
-⭐ 30 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
+⭐ 30 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
 **为 AI 编码工具提供跨工具共享长期记忆的 MCP 服务器与 SDK**
 

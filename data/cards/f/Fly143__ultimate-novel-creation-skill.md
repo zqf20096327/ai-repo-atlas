@@ -1,6 +1,6 @@
 # Fly143/ultimate-novel-creation-skill
 
-⭐ 60 · PowerShell · 推送 2026-11-14 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
+⭐ 60 · PowerShell · 推送 2026-12-12 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
 
 **面向 AI Agent 的全流程长篇小说创作技能包**
 

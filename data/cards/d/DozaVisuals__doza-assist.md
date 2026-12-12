@@ -1,6 +1,6 @@
 # DozaVisuals/doza-assist
 
-⭐ 58 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/DozaVisuals/doza-assist) · [官网](https://doza.ai) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/DozaVisuals/doza-assist) · [官网](https://doza.ai) · 组织维护
 
 **本地优先的 Mac AI 剪辑助手：从采访素材生成粗剪**
 

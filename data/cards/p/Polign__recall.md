@@ -1,6 +1,6 @@
 # Polign/recall
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Polign/recall) · [官网](https://polign.com/recall) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Polign/recall) · [官网](https://polign.com/recall) · 组织维护
 
 **给 AI agent 的记忆与状态库：保留每次更正，可从自身记录恢复运行**
 

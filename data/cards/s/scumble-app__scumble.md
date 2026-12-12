@@ -1,6 +1,6 @@
 # scumble-app/scumble
 
-⭐ 196 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
+⭐ 198 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
 
 **面向 AI 图像修补的桌面编辑器：框选、写提示词、生成分层结果**
 

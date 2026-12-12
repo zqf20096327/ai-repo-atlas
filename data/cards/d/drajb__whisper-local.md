@@ -1,6 +1,6 @@
 # drajb/whisper-local
 
-⭐ 216 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drajb/whisper-local) · [官网](https://gekro.com) · 个人维护
+⭐ 217 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drajb/whisper-local) · [官网](https://gekro.com) · 个人维护
 
 **Windows/macOS 全离线语音听写工具：按键说话即出文字**
 

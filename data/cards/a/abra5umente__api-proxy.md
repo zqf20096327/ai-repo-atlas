@@ -1,6 +1,6 @@
 # abra5umente/api-proxy
 
-⭐ 17 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/abra5umente/api-proxy) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/abra5umente/api-proxy) · 个人维护
 
 **让 Claude Skills 经家庭住宅 IP 代理访问封锁数据中心 IP 的 API**
 

@@ -1,6 +1,6 @@
 # shipfastlabs/bashbox
 
-⭐ 49 · PHP · MIT · 推送 2026-10-19 · [GitHub](https://github.com/shipfastlabs/bashbox) · 组织维护
+⭐ 49 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shipfastlabs/bashbox) · 组织维护
 
 **给 AI agent 用的沙箱化 bash 解释器（纯 PHP 实现）**
 

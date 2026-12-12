@@ -1,6 +1,6 @@
 # lucidrains/tab-transformer-pytorch
 
-⭐ 1,097 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/lucidrains/tab-transformer-pytorch) · 个人维护
+⭐ 1,096 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/lucidrains/tab-transformer-pytorch) · 个人维护
 
 **TabTransformer 表格数据注意力网络的 PyTorch 实现**
 

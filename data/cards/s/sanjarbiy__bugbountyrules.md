@@ -1,6 +1,6 @@
 # sanjarbiy/bugbountyrules
 
-⭐ 41 · Shell · MIT · 推送 2026-08-18 · [GitHub](https://github.com/sanjarbiy/bugbountyrules) · 个人维护
+⭐ 44 · Shell · MIT · 推送 2026-08-18 · [GitHub](https://github.com/sanjarbiy/bugbountyrules) · 个人维护
 
 **AI agent 行为约束技能：42 条规则约束授权渗透测试流程**
 

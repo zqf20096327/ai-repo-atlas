@@ -1,6 +1,6 @@
 # luumlabs/aula
 
-⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://github.com/luumlabs/aula/releases/latest) · 个人维护
+⭐ 106 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://github.com/luumlabs/aula/releases/latest) · 个人维护
 
 **面向学生的本地 AI 学习应用：把课程资料变成课程、卡片与模拟考**
 

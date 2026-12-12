@@ -1,6 +1,6 @@
 # lucidrains/RLT
 
-⭐ 62 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/lucidrains/RLT) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/lucidrains/RLT) · 个人维护
 
 **循环环路 Transformer 的 PyTorch 非官方实现，供研究者实验**
 

@@ -1,6 +1,6 @@
 # mynaparrot/plugNmeet-server
 
-⭐ 585 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mynaparrot/plugNmeet-server) · [官网](https://www.plugnmeet.org) · 组织维护
+⭐ 585 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mynaparrot/plugNmeet-server) · [官网](https://www.plugnmeet.org) · 组织维护
 
 **自托管开源视频会议服务器，内嵌实时 AI 会议代理**
 

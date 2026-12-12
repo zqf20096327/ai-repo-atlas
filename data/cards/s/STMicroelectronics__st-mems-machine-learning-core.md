@@ -1,6 +1,6 @@
 # STMicroelectronics/st-mems-machine-learning-core
 
-⭐ 32 · MATLAB · BSD-3-Clause · 推送 2026-11-11 · [GitHub](https://github.com/STMicroelectronics/st-mems-machine-learning-core) · 组织维护
+⭐ 33 · MATLAB · BSD-3-Clause · 推送 2026-11-11 · [GitHub](https://github.com/STMicroelectronics/st-mems-machine-learning-core) · 组织维护
 
 **ST 传感器内嵌机器学习核心 MLC 的示例、教程与工具集**
 

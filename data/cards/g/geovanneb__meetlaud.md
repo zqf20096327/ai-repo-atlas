@@ -1,6 +1,6 @@
 # geovanneb/meetlaud
 
-⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/geovanneb/meetlaud) · 个人维护
+⭐ 6 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/geovanneb/meetlaud) · 个人维护
 
 **iOS/Android 离线会议记录应用：录音、转写、区分说话人、摘要与提问全在本机**
 

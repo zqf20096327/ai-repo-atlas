@@ -1,6 +1,6 @@
 # streamer45/streamkit
 
-⭐ 27 · Rust · MPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/streamer45/streamkit) · [官网](http://streamkit.dev) · 个人维护
+⭐ 26 · Rust · MPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/streamer45/streamkit) · [官网](http://streamkit.dev) · 个人维护
 
 **自托管实时媒体处理引擎：节点图构建视频合成与语音管道**
 

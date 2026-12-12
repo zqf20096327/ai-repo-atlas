@@ -1,6 +1,6 @@
 # Abhishek-Aditya-bs/CodeGraph
 
-⭐ 23 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Abhishek-Aditya-bs/CodeGraph) · [官网](https://codegraph-website.pages.dev) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Abhishek-Aditya-bs/CodeGraph) · [官网](https://codegraph-website.pages.dev) · 个人维护
 
 **把任意代码库转为 Neo4j 知识图谱并用自然语言查询的 GraphRAG 工具**
 

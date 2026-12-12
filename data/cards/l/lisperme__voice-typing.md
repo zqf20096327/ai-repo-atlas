@@ -1,6 +1,6 @@
 # lisperme/voice-typing
 
-⭐ 8 · 推送 2026-11-13 · [GitHub](https://github.com/lisperme/voice-typing) · [官网](https://lisper.me) · 组织维护 · 中文 README
+⭐ 12 · 推送 2026-11-13 · [GitHub](https://github.com/lisperme/voice-typing) · [官网](https://lisper.me) · 组织维护 · 中文 README
 
 **Windows 语音输入应用：按热键说话转文字，BYOK 自带 API key**
 

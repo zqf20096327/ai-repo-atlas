@@ -1,6 +1,6 @@
 # dapr/proposals
 
-⭐ 17 · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/dapr/proposals) · [官网](https://docs.dapr.io/contributing) · 组织维护
+⭐ 17 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dapr/proposals) · [官网](https://docs.dapr.io/contributing) · 组织维护
 
 **Dapr 新功能设计提案库：社区评审式的设计文档存档**
 

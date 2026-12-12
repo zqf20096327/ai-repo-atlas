@@ -1,10 +1,10 @@
 # can4hou6joeng4/boss-agent-cli
 
-⭐ 2,355 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
+⭐ 2,356 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
 
-**求职者与招聘者用 CLI/MCP 操作 BOSS 直聘全流程**
+**面向真人与 AI Agent 的 BOSS 直聘招聘流程 CLI 与 MCP 工具**
 
-面向真人与 AI Agent 双受众的 BOSS 直聘命令行工具：真人运行 `boss` 进入终端向导，Agent 通过 MCP、subprocess JSON 或 Python SDK 调用同一套 workflow。功能覆盖职位搜索与 8 维筛选、福利 AND 匹配、HR 活跃度过滤、本地候选池、简历投递沟通、招聘者候选人处理与可恢复批量采集。stdout 仅输出七键 JSON 信封，`boss schema` 为能力真源，可导出 openai-tools/anthropic-tools/mcp-tools 定义；长流程受预算、checkpoint 与 stop 控制，命中平台风控即停止并返回恢复命令。
+把职位发现、福利筛选、本地简历与 AI、投递沟通、招聘者候选人处理和可恢复采集统一到一个 CLI。真人直接运行 boss 进入纯终端向导；Agent 通过 MCP、subprocess JSON 信封或 Python API 调用同一套 workflow 与状态，boss schema 暴露 39 个命令并作为能力真源。提供平台风控 stop 控制、预算约束与 checkpoint 断点恢复，长流程可安全停止。登录态使用 Fernet 机器绑定加密，批量采集为可选 extra。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 39 个顶层命令 + 15 个招聘者子命令，`boss schema` 暴露能力目录
-- 福利筛选按 AND 逻辑真实匹配并支持本地匹配分排序
-- 七键 JSON 信封 + 结构化错误码（code/recoverable/recovery_action）
-- 批量采集含 SQLite 断点与预算/停止控制，导出脱敏
+- schema 驱动，七键 JSON 信封输出，支持导出 openai-tools/anthropic-tools/mcp-tools 工具定义
+- AI 求职功能支持 Ollama/vLLM OpenAI 兼容接口的本地模型
+- 可恢复采集：SQLite 断点、JSON/CSV/XLSX 增量产物与预算约束、安全点停止
+- 双受众 hints：Agent 后继命令与真人操作者自然语言指引
 
 ## 适用场景
 
-- 用福利筛选和 HR 活跃度过滤精准找岗位再投递
-- 让 Claude 等 Agent 通过 MCP 代为执行搜索与沟通
-- 招聘者批量处理候选人、简历与职位管理
-- 可恢复的批量采集并导出 CSV/XLSX 做离线复盘
+- 求职者在终端搜索筛选岗位并管理本地候选池
+- 让 AI Agent 通过 MCP 代为执行职位搜索与投递流程
+- 招聘者批量处理候选人搜索、招呼与简历接收
+- 本地离线模型下做 JD 分析、简历润色与模拟面试
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L25: boss-agent-cli 把职位发现、福利筛选、本地简历与 AI、投递沟通、招聘者候选人处理和可恢复采集统一到一个 CLI。真人直接运行 `boss` 进入纯终端向导；Agent 使用 JSON、schema、MCP 或 Py
-> L42: - **Schema 驱动 + JSON 信封**：stdout 只输出 `{ok, schema_version, command, data, pagination, error, hints}` 七键信封，`boss sch
+> L27: 对 Agent 而言，它是一个可发现、可约束、可恢复的招聘 harness：`boss schema` 暴露能力，七键信封统一结果，MCP 与 Python API 复用同一套 workflow，长流程受平台风控边界与预算约束。
+> L28: 它不是通用 Agent 运行时：接入方负责规划与工具选择，本项目负责执行招聘领域的命令和有状态流程。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a5b5002322a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f03d4ac42093` · [字段定义](../../DATASET.md)*

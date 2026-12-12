@@ -1,6 +1,6 @@
 # Capybaraclette/BibuLM
 
-⭐ 6 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Capybaraclette/BibuLM) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Capybaraclette/BibuLM) · 个人维护
 
 **本地 LLM 桌面工作台：运行、压测并提供 OpenAI/Anthropic 兼容网关**
 

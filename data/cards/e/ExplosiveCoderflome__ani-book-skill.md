@@ -1,6 +1,6 @@
 # ExplosiveCoderflome/ani-book-skill
 
-⭐ 128 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://www.agensi.io/skills/produce-long-form-novel-one-sentence-to-a-chinese-novel) · 个人维护 · 中文 README
+⭐ 130 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://www.agensi.io/skills/produce-long-form-novel-one-sentence-to-a-chinese-novel) · 个人维护 · 中文 README
 
 **面向中文长篇小说作者的 Codex 写作 Skill**
 

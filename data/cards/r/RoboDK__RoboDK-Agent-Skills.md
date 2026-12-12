@@ -1,6 +1,6 @@
 # RoboDK/RoboDK-Agent-Skills
 
-⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/RoboDK/RoboDK-Agent-Skills) · [官网](https://robodk.com/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RoboDK/RoboDK-Agent-Skills) · [官网](https://robodk.com/) · 组织维护
 
 **教 AI agent 操作 RoboDK 的技能包：建模、写 API 代码、生成机器人程序**
 

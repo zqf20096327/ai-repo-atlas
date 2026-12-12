@@ -1,6 +1,6 @@
 # DavidCarliez/cover
 
-⭐ 63 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/DavidCarliez/cover) · 个人维护
+⭐ 64 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/DavidCarliez/cover) · 个人维护
 
 **面向 AI 编程代理的双向隐私代理，防止敏感数据外泄**
 

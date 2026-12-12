@@ -1,6 +1,6 @@
 # Silakge/arxiv-radar
 
-⭐ 10 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Silakge/arxiv-radar) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Silakge/arxiv-radar) · 个人维护
 
 **科研人员的 arXiv 日报自动化工具：抓取、评分并生成订阅摘要**
 

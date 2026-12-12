@@ -1,6 +1,6 @@
 # october-dev/car-use
 
-⭐ 18 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/october-dev/car-use) · [官网](https://car-use.dev) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/october-dev/car-use) · [官网](https://car-use.dev) · 组织维护
 
 **让 AI agent 通过 OBD-II 读取并诊断真实车辆的工具**
 

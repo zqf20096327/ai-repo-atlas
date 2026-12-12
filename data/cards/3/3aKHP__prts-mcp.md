@@ -1,6 +1,6 @@
 # 3aKHP/prts-mcp
 
-⭐ 16 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/3aKHP/prts-mcp) · 个人维护 · 中文 README
+⭐ 17 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/3aKHP/prts-mcp) · 个人维护 · 中文 README
 
 **向 AI agent 提供明日方舟 Wiki 与游戏数据的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # precis1onz/tokenation
 
-⭐ 55 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/precis1onz/tokenation) · 个人维护
+⭐ 54 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/precis1onz/tokenation) · 个人维护
 
 **免费 LLM API 优惠清单：每日核验更新并打分**
 

@@ -1,6 +1,6 @@
 # dropicallus/memnc
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dropicallus/memnc) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dropicallus/memnc) · 个人维护
 
 **自托管多节点多智能体协作框架，数据不出本地网络**
 

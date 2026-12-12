@@ -1,10 +1,10 @@
 # Azure-Samples/serverless-chat-langchainjs
 
-⭐ 870 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
+⭐ 870 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
 
-**Azure 官方的 Serverless RAG 聊天应用示例模板**
+**开发者示例：用 LangChain.js 在 Azure 上搭建 RAG 聊天应用**
 
-由 Azure-Samples 维护的示例项目：演示如何用 LangChain.js、TypeScript 与 Azure 服务构建带 RAG 的无服务器 AI 聊天应用。架构含 Lit 构建的 Web 组件（Azure Static Web Apps 托管）、Azure Functions 无服务器 API（负责文档摄取与回答生成）、Azure Cosmos DB for NoSQL 作为向量库与 Azure Blob Storage 存储文档。附带虚构公司 Contoso Real Estate 的示例数据；支持部署到 Azure，或用 Ollama（llama3.1 + nomic-embed-text）完全本地运行，无需云资源费用。本地运行限制：小模型对引用与追问格式的遵循可能不完整。
+Azure 官方示例模板，演示如何构建无服务器 RAG 聊天应用：前端为 Lit 聊天组件托管于 Azure Static Web Apps，API 用 Azure Functions + LangChain.js 做文档摄取与回答生成，向量库为 Azure Cosmos DB for NoSQL，文档存于 Blob Storage。支持 azd up 一键部署到 Azure（Azure OpenAI 模型），也支持用 Ollama 在本地完全离线运行而不需 Azure 账号；附 CodeTour 代码导读、聊天历史、引用核验指引与 CI/CD 配置说明。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Azure Functions + Static Web Apps + Cosmos DB 的无服务器架构
-- 支持 Ollama（llama3.1/nomic-embed-text）完全本地运行
-- azd up 一键部署并自动构建搜索索引
-- 提供 GitHub Codespaces / VS Code Dev Container 预配置环境
+- LangChain.js + Azure Cosmos DB NoSQL 向量库的 RAG 管线
+- azd up 一键部署，含 GitHub Actions CI/CD 配置流程
+- Ollama 本地运行路径（llama3.1 + nomic-embed-text），无需 Azure 账号
+- CodeTour 无需启动应用即可浏览架构与文档摄取流程
 
 ## 适用场景
 
-- 以此模板为起点构建企业文档问答应用
-- 学习 LangChain.js + Azure 的 RAG 实现方式
-- 本地用 Ollama 零成本测试 RAG 聊天应用
+- 作为起点搭建企业文档问答聊天应用
+- 无 Azure 账号时用 Ollama 本地体验 RAG 全流程
+- 学习 LangChain.js 文档摄取、向量化与流式回答的实现
+- 在 Azure 上部署并按指南加固企业级安全配置
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`聊天机器人` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21: This sample shows how to build a serverless AI chat experience with Retrieval-Augmented Generation using LangChain.
-> L28: Building AI applications can be complex and time-consuming, but using LangChain.js and Azure serverless technologie
+> L48: - **Serverless Architecture**: Utilizes Azure Functions and Azure Static Web Apps for a fully serverless deployment
+> L58: The quickest way is to use GitHub Codespaces that provides a preconfigured environment for you. Alternatively, you 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `c0ab9c73c24c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4b6e55daeaac` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide
 
-⭐ 26 · 推送 2026-12-09 · [GitHub](https://github.com/blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide) · [官网]( https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 48 · 推送 2026-12-09 · [GitHub](https://github.com/blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide) · [官网]( https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海内容团队的 CoreGold 虚拟卡开卡充值使用指南**
 

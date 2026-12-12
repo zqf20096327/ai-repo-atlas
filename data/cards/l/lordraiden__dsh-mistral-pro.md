@@ -1,6 +1,6 @@
 # lordraiden/dsh-mistral-pro
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/lordraiden/dsh-mistral-pro) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/lordraiden/dsh-mistral-pro) · 个人维护 · 中文 README
 
 **为 DSH 接入 Mistral 订阅的插件：多账号切换与用量面板**
 

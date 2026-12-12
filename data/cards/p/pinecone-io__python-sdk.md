@@ -1,6 +1,6 @@
 # pinecone-io/python-sdk
 
-⭐ 457 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
+⭐ 457 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
 
 **Pinecone 向量数据库官方 Python 客户端 SDK**
 

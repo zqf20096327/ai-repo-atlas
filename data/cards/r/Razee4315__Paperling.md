@@ -1,6 +1,6 @@
 # Razee4315/Paperling
 
-⭐ 609 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Razee4315/Paperling) · [官网](https://razee4315.github.io/Paperling/) · 个人维护
+⭐ 610 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Razee4315/Paperling) · [官网](https://razee4315.github.io/Paperling/) · 个人维护
 
 **面向开发者与写作者的免配置 Markdown 编辑器，附可选 AI 编辑**
 

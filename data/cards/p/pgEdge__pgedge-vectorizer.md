@@ -1,6 +1,6 @@
 # pgEdge/pgedge-vectorizer
 
-⭐ 42 · PLpgSQL · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pgEdge/pgedge-vectorizer) · [官网](https://docs.pgedge.com/pgedge-vectorizer/) · 组织维护
+⭐ 42 · PLpgSQL · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pgEdge/pgedge-vectorizer) · [官网](https://docs.pgedge.com/pgedge-vectorizer/) · 组织维护
 
 **给开发者的 PostgreSQL 扩展：自动分块并生成向量嵌入**
 

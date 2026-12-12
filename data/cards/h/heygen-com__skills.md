@@ -1,6 +1,6 @@
 # heygen-com/skills
 
-⭐ 600 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/heygen-com/skills) · [官网](https://developers.heygen.com/docs/quick-start) · 组织维护
+⭐ 604 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/heygen-com/skills) · [官网](https://developers.heygen.com/docs/quick-start) · 组织维护
 
 **让 AI 编码代理生成数字人视频的 HeyGen 技能包**
 

@@ -1,6 +1,6 @@
 # shixuanaa11/SKU-Lint
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shixuanaa11/SKU-Lint) · [官网](https://www.sku-lint.cn) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shixuanaa11/SKU-Lint) · [官网](https://www.sku-lint.cn) · 个人维护 · 中文 README
 
 **跨境电商卖家/团队：本地检测商品图平台合规并写AI披露元数据**
 

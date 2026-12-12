@@ -1,6 +1,6 @@
 # simplexai-labs/linger
 
-⭐ 6,529 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
+⭐ 6,691 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
 
 **完全本地运行的个人 AI 代理，面向日常 PC/Mac 用户**
 

@@ -1,6 +1,6 @@
 # winstonkoh87/Athena-Public
 
-⭐ 659 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/winstonkoh87/Athena-Public) · [官网](https://winstonkoh87.com/athena/) · 个人维护
+⭐ 659 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/winstonkoh87/Athena-Public) · [官网](https://winstonkoh87.com/athena/) · 个人维护
 
 **给 AI 编码助手加本地持久记忆与治理层的框架**
 

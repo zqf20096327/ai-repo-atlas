@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,517 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,536 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Strix Halo 单机的开源 AI 推理引擎，提供 OpenAI 兼容 API**
+**面向 AMD Strix Halo 单机的开源推理引擎，提供 OpenAI 兼容 API**
 
-Gufo 是针对 AMD Strix Halo（Ryzen AI MAX+ 395，Radeon 8060S/gfx1151，最高 128 GiB 统一内存）这一款硬件的开源推理引擎，以单个二进制提供文本、嵌入、语音、图像与视频模型的推理服务，对外暴露 OpenAI 兼容 API，内核针对该芯片调优。每个用例只支持一个模型，并对照原始参考输出做质量报告；缓存针对编码 agent 重发长对话的场景设计；可通过扩展注册表添加自定义模型。运行于 Linux（发布构建与测试平台）与 Windows 原生环境，提供 Debian 包、Nix、源码构建与容器运行方式。
+针对 AMD Ryzen AI MAX+ 395（gfx1151，最高 128 GiB 统一内存）的推理引擎，单个二进制内提供文本、嵌入、语音、图像与视频模型服务，通过 OpenAI 兼容 API 暴露，支持 Linux 与 Windows。机制上为每个用例固定一个模型并对照原始参考做质量报告，缓存针对 coding agent 的长对话重发场景设计，扩展机制允许接入更多模型。自身代码 MIT，模型权重沿用各发布方许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Gufo 是针对 AMD Strix Halo（Ryzen AI MAX+ 395，Radeon 8060S/gfx1151，最�
 
 ## 能力要点
 
-- 以单二进制服务文本、嵌入、语音、图像与视频模型，OpenAI 兼容 API
-- 内核针对 Strix Halo（gfx1151）与 128 GiB 统一内存调优
-- 面向编码 agent 的长对话缓存机制
-- 扩展注册表可在不改动引擎的情况下添加模型
+- 文本/嵌入/语音/图像/视频模型由单二进制提供，OpenAI 兼容 API
+- 针对 gfx1151 芯片调优内核，支持最高 128 GiB 统一内存
+- 缓存为 coding agent 重发长对话场景设计
+- 扩展注册表可安装社区模型扩展
 
 ## 适用场景
 
-- 在 Strix Halo 单机上通过 OpenAI 兼容 API 提供本地模型服务
-- 为编码 agent 提供长对话缓存的推理后端
-- 接入 Open WebUI、OpenAI SDK、Codex 等 OpenAI 客户端
+- 在 Strix Halo 主机上用 OpenAI SDK 或 Codex 等 agent 调用本地模型
+- 为本地应用提供语音识别、TTS、图像与视频生成接口
+- 长上下文 coding agent 场景下的本地推理服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音合成` `图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L14: Gufo is an open-source inference engine for one machine: AMD Strix Halo, the
 > L17: OpenAI-compatible APIs, from a single binary with kernels tuned for that chip.
-> L22: against the original before optimizing it. Its cache is built for coding agents
+> L89: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0c0969d83bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3f7c82b6e694` · [字段定义](../../DATASET.md)*

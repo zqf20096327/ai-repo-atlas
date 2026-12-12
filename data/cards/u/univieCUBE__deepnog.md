@@ -1,6 +1,6 @@
 # univieCUBE/deepnog
 
-⭐ 30 · Python · BSD-3-Clause · 推送 2025-12-16 · [GitHub](https://github.com/univieCUBE/deepnog) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用深度网络将蛋白质序列分配到直系同源组的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

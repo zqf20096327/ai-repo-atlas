@@ -1,6 +1,6 @@
 # rvion/CushyStudio
 
-⭐ 815 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/rvion/CushyStudio) · [官网](https://docs.cushystudio.com/) · 个人维护
+⭐ 815 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/rvion/CushyStudio) · [官网](https://docs.cushystudio.com/) · 个人维护
 
 **面向创作者的生成式 AI 平台：制作图像、视频与 3D**
 

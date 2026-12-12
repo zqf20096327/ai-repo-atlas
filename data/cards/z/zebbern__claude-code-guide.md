@@ -1,6 +1,6 @@
 # zebbern/claude-code-guide
 
-⭐ 4,742 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zebbern/claude-code-guide) · 个人维护
+⭐ 4,743 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zebbern/claude-code-guide) · 个人维护
 
 **Claude Code 使用指南：从安装到高级工作流的命令与技巧手册**
 

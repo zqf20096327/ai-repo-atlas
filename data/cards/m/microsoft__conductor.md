@@ -1,6 +1,6 @@
 # microsoft/conductor
 
-⭐ 526 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/conductor) · 组织维护
+⭐ 527 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/conductor) · 组织维护
 
 **面向开发者的多 agent 工作流编排 CLI，用 YAML 定义可复现流程**
 

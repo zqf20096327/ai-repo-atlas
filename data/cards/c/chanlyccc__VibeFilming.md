@@ -1,6 +1,6 @@
 # chanlyccc/VibeFilming
 
-⭐ 121 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
 
 **面向音乐视频创作者的 AI 导演工具，生成卡点剪辑与歌词字幕**
 

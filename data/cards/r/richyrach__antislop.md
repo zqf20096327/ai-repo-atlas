@@ -1,6 +1,6 @@
 # richyrach/antislop
 
-⭐ 4 · HTML · MIT · 推送 2026-11-12 · [GitHub](https://github.com/richyrach/antislop) · [官网](https://richyrach.github.io/antislop/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/richyrach/antislop) · [官网](https://richyrach.github.io/antislop/) · 个人维护
 
 **供 AI 在设计与生成 UI 前阅读的 Markdown 指南**
 

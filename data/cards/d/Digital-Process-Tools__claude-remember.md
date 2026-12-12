@@ -1,6 +1,6 @@
 # Digital-Process-Tools/claude-remember
 
-⭐ 224 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
+⭐ 225 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
 
 **为编码 agent 提供跨会话持久记忆的插件**
 

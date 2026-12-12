@@ -1,6 +1,6 @@
 # artiz/kate-chat
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/artiz/kate-chat) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/artiz/kate-chat) · 个人维护
 
 **自托管通用聊天机器人平台：多 LLM 切换 + RAG + MCP**
 

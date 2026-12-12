@@ -1,6 +1,6 @@
 # nano-muse/nanoMuse
 
-⭐ 4,425 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 个人维护 · 中文 README
+⭐ 4,456 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 个人维护 · 中文 README
 
 **跨手机、桌面、浏览器的开源个人 agent，替你执行任务**
 

@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 47 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
+⭐ 46 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
 
 **给 AI agent 无打扰复用 Chrome 登录态的 MCP 浏览器工具**
 

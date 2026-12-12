@@ -1,6 +1,6 @@
 # meltforce/FreeReps
 
-⭐ 32 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
 
 **自托管健康数据服务器：聚合多源数据并以 MCP 接口供 LLM 查询**
 

@@ -1,6 +1,6 @@
 # wwbin2017/bailing
 
-⭐ 1,799 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/wwbin2017/bailing) · 个人维护 · 中文 README
+⭐ 1,798 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/wwbin2017/bailing) · 个人维护 · 中文 README
 
 **开源语音对话助手：ASR+LLM+TTS 实现低时延语音交互**
 

@@ -1,6 +1,6 @@
 # Mt-Youya/dsh-plugins
 
-⭐ 162 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Mt-Youya/dsh-plugins) · [官网](https://npmjs.com/package/@cyrusdoyle/dsh-plugins) · 个人维护
+⭐ 167 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Mt-Youya/dsh-plugins) · [官网](https://npmjs.com/package/@cyrusdoyle/dsh-plugins) · 个人维护
 
 **DSH 的会话洞察插件包：拆解 AI 会话每轮真实上下文构成**
 

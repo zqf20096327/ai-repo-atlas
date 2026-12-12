@@ -1,6 +1,6 @@
 # erkamyaman/ionic-capacitor-skills
 
-⭐ 20 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/erkamyaman/ionic-capacitor-skills) · [官网](https://www.skills.sh/erkamyaman/ionic-capacitor-skills) · 个人维护
+⭐ 20 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/erkamyaman/ionic-capacitor-skills) · [官网](https://www.skills.sh/erkamyaman/ionic-capacitor-skills) · 个人维护
 
 **面向 AI 编码 agent 的 Ionic/Capacitor 移动应用技能集合**
 

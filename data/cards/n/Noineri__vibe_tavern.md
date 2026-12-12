@@ -1,6 +1,6 @@
 # Noineri/vibe_tavern
 
-⭐ 87 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Noineri/vibe_tavern) · [官网](https://vibe-tavern.com) · 个人维护
+⭐ 88 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Noineri/vibe_tavern) · [官网](https://vibe-tavern.com) · 个人维护
 
 **本地优先的 AI 角色扮演客户端：聊天、角色卡、语音一站式自托管**
 

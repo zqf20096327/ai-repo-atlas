@@ -1,6 +1,6 @@
 # asimfish/awesome_loop_transformer
 
-⭐ 24 · HTML · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
+⭐ 25 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
 
 **循环/递归深度 Transformer 论文策展清单与深度解读报告**
 

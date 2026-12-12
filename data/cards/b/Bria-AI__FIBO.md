@@ -1,6 +1,6 @@
 # Bria-AI/FIBO
 
-⭐ 367 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Bria-AI/FIBO) · [官网](https://bria.ai) · 组织维护
+⭐ 368 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Bria-AI/FIBO) · [官网](https://bria.ai) · 组织维护
 
 **面向专业工作流的 JSON 原生开源文生图模型**
 

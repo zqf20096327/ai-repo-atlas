@@ -1,6 +1,6 @@
 # 1cyberlangke1/moss-image-mini-encoder
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/1cyberlangke1/moss-image-mini-encoder) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/1cyberlangke1/moss-image-mini-encoder) · 个人维护 · 中文 README
 
 **用小型 Qwen3.5 替换 MOSS-Image 9B 文本编码器的投影方案**
 

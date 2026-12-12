@@ -1,6 +1,6 @@
 # wehhew/moonbit-corpus
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
 
 **编译器与 Wasm 沙箱校验的 MoonBit 1.0 LLM 训练语料与评测集**
 

@@ -1,10 +1,10 @@
 # chthollyphile/folia-major
 
-⭐ 14,348 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
+⭐ 14,399 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
 
-**以全屏歌词动画为核心的多源音乐播放器**
+**音乐播放器：为本地/Navidrome/在线音源提供全屏歌词动画**
 
-Folia 是一款在线音乐播放器，支持网易云、酷狗、QQ 音乐、Navidrome 与本地音乐库，桌面端另支持波点音乐、YouTube Music 和 Spotify。核心机制包括智能歌词匹配（按网易云、QQ、酷狗依次回退，支持手动修正）、多种可调参数的全屏歌词动画、基于歌曲情绪与歌词内容的 AI 主题生成，以及 Folium 模组系统（桌面版可安装歌词动画、音源等模组）。提供 Electron 桌面安装包与可部署到 Vercel/Cloudflare/Docker 的 Web 版，另有可选的自托管 Sync Server 同步设置。
+以全屏沉浸式歌词播放为核心的在线音乐播放器，接入酷狗、QQ 音乐、Navidrome 与本地音乐库，桌面端另支持波点音乐、YouTube Music 和 Spotify，并可经第三方音源模组扩展。提供智能歌词匹配、AI 生成配色主题、多种可调参数的全屏歌词动画与响应式布局。桌面端通过模组系统（Folium 2）扩展动画、背景与音源，附应用内模组市场；另有可选的自托管 sync-server 同步设置与主题。AI 主题生成依赖歌词内容与情绪分析。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Folia 是一款在线音乐播放器，支持网易云、酷狗、QQ 音乐、Na
 
 ## 能力要点
 
-- 自动加载 .lrc/.vtt/.ttml/.qrc/.yrc/.krc 等多种歌词文件格式
-- AI 主题生成：基于歌曲情绪与歌词内容生成背景与视觉参数
-- Folium 模组系统支持歌词动画、音源等扩展，内置模组市场
-- 桌面安装包、Vercel/Cloudflare 一键部署、Docker Compose 自托管多途径获取
+- 多种可调参数的全屏歌词动画与响应式布局
+- AI 基于歌曲情绪与歌词内容生成配色主题
+- Folium 模组系统：扩展动画、背景、音源，含签名认证机制
+- 识别 .lrc/.vtt/.ttml/.qrc/.yrc/.krc 等多格式歌词文件
 
 ## 适用场景
 
-- 为本地和 Navidrome 音乐库播放带逐字歌词动画的界面
-- 在手机上以 PWA 方式使用自托管或部署的 Web 版
-- 通过模组系统添加自定义歌词动画或第三方音源
-- 多设备间同步外观设置与 AI 主题库
+- 在桌面或浏览器上以歌词动画方式听本地与在线音乐
+- 连接 Navidrome 私人音乐库播放
+- 部署 Web 版在移动端以 PWA 使用
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Folia 是一款在线音乐播放器，支持网易云、酷狗、QQ 音乐、Na
 
 ## 证据(README 行号)
 
-> L30: Folia是一个以全屏沉浸式歌词播放为核心的在线音乐播放器，支持网易云、酷狗、QQ 音乐、Navidrome 和本地音乐库，桌面端还支持波点音乐、YouTube Music 和 Spotify，通过智能歌词匹配，AI生成配色主题，
+> L30: Folia是一个以全屏沉浸式歌词播放为核心的在线音乐播放器，支持酷狗、QQ 音乐、Navidrome 和本地音乐库，桌面端还支持波点音乐、YouTube Music 和 Spotify，并可经音源模组接入更多平台（网易云由第三方音
 > L104: |AI 主题生成|基于歌曲情绪与歌词内容生成沉浸式背景与视觉参数。|
-> L106: |模组系统|桌面版可通过 Folium 模组添加歌词动画、背景、播放页图层、命令、音源等；模组市场就在「设置 → 模组」里，安装、更新、卸载都在应用内完成。详见 模组系统。|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9f5325478b4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e2b24fd88dd2` · [字段定义](../../DATASET.md)*

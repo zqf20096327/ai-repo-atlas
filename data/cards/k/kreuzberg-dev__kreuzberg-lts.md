@@ -1,6 +1,6 @@
 # kreuzberg-dev/kreuzberg-lts
 
-⭐ 23 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kreuzberg-dev/kreuzberg-lts) · [官网](https://kreuzberg.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多语言文档文本提取库：97+格式解析、OCR 与代码结构分析**
 
@@ -11,7 +11,7 @@ Rust 核心的文档解析库，从 PDF、Office、图像、HTML、邮件、归�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MacPaw/Gliner2Swift
 
-⭐ 43 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MacPaw/Gliner2Swift) · 组织维护
+⭐ 43 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MacPaw/Gliner2Swift) · 组织维护
 
 **为 Swift/iOS 开发者提供的 GLiNER2 信息抽取 Swift/MLX 实现**
 

@@ -1,6 +1,6 @@
 # use-junction/usejunction
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/use-junction/usejunction) · [官网](https://usejunction.dev) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/use-junction/usejunction) · [官网](https://usejunction.dev) · 组织维护
 
 **工程团队的 AI 编码支出与用量管理平台**
 

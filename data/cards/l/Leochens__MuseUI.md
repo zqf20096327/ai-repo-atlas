@@ -1,6 +1,6 @@
 # Leochens/MuseUI
 
-⭐ 61 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/Leochens/MuseUI) · [官网](https://muse.guantou.site/) · 组织维护 · 中文 README
+⭐ 60 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/Leochens/MuseUI) · [官网](https://muse.guantou.site/) · 组织维护 · 中文 README
 
 **浏览器端 AI 图像生成器：用提示词生成 UI 稿与视觉设计**
 

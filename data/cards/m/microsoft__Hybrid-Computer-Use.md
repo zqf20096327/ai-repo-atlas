@@ -1,6 +1,6 @@
 # microsoft/Hybrid-Computer-Use
 
-⭐ 104 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/Hybrid-Computer-Use) · [官网](https://microsoft.github.io/Hybrid-Computer-Use/) · 组织维护
+⭐ 105 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/Hybrid-Computer-Use) · [官网](https://microsoft.github.io/Hybrid-Computer-Use/) · 组织维护
 
 **为 coding agent 提供桌面操作 MCP 服务器的 Go 实现**
 

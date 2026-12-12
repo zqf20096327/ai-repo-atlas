@@ -1,6 +1,6 @@
 # guoqingbao/xinfer
 
-⭐ 363 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
+⭐ 363 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
 
 **纯 Rust 的 LLM 推理引擎，无需 PyTorch/Python 运行时**
 

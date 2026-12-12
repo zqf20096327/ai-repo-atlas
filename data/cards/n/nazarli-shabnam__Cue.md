@@ -1,6 +1,6 @@
 # nazarli-shabnam/Cue
 
-⭐ 3 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
 
 **Windows 桌面 AI 助手：隐形 HUD 实时转写答疑 + 点击式视觉教程引导**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

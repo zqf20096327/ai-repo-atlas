@@ -1,6 +1,6 @@
 # Elwyn921/ConcreteBench
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://huggingface.co/datasets/EWAN921/ConcreteBench) · 组织维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://huggingface.co/datasets/EWAN921/ConcreteBench) · 组织维护 · 中文 README
 
 **面向混凝土材料研究的混凝土配比与抗压强度开源数据集**
 

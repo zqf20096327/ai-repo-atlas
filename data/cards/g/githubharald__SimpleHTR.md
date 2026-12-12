@@ -1,6 +1,6 @@
 # githubharald/SimpleHTR
 
-⭐ 2,197 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/githubharald/SimpleHTR) · [官网](https://harald-scheidl.medium.com/2326a3487cd5) · 个人维护
+⭐ 2,196 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/githubharald/SimpleHTR) · [官网](https://harald-scheidl.medium.com/2326a3487cd5) · 个人维护
 
 **基于 TensorFlow 的手写文本识别系统，输入词/行图像输出文本**
 

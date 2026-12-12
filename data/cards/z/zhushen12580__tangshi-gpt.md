@@ -1,6 +1,6 @@
 # zhushen12580/tangshi-gpt
 
-⭐ 80 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
+⭐ 118 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
 
 **浏览器内从零训练 1M 参数 GPT 生成五言绝句的教学演示**
 

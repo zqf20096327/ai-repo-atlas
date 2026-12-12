@@ -1,6 +1,6 @@
 # forger-labs-hq/researchforge
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 个人维护
 
 **让 coding agent 隔夜跑实验的协议：冻结基线只留改进**
 

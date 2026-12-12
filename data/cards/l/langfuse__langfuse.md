@@ -1,6 +1,6 @@
 # langfuse/langfuse
 
-⭐ 38,493 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/langfuse/langfuse) · [官网](https://langfuse.com) · 组织维护 · 中文 README
+⭐ 38,519 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/langfuse/langfuse) · [官网](https://langfuse.com) · 组织维护 · 中文 README
 
 **面向 AI 工程团队的 LLM 可观测、评测与网关平台**
 

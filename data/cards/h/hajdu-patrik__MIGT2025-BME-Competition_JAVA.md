@@ -1,6 +1,6 @@
 # hajdu-patrik/MIGT2025-BME-Competition_JAVA
 
-⭐ 14 · Java · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/hajdu-patrik/MIGT2025-BME-Competition_JAVA) · [官网](https://vik.hk/verseny/mesterseges-intelligencia/) · 个人维护
+⭐ 13 · Java · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/hajdu-patrik/MIGT2025-BME-Competition_JAVA) · [官网](https://vik.hk/verseny/mesterseges-intelligencia/) · 个人维护
 
 **BME 2025 学生竞赛参赛解：USAR 多智能体协同策略**
 

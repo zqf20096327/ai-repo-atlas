@@ -1,6 +1,6 @@
 # bmad-code-org/BMAD-METHOD
 
-⭐ 56,506 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
+⭐ 56,562 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
 
 **为 AI 编码工具提供敏捷 AI 驱动开发的技能模块与方法框架**
 

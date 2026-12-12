@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/HospitalSim
 
-⭐ 33 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/The-Swarm-Corporation/HospitalSim) · [官网](https://swarms.ai/simulations) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/The-Swarm-Corporation/HospitalSim) · [官网](https://swarms.ai/simulations) · 组织维护
 
 **多智能体医院管理与模拟系统：模拟患者就诊全流程**
 

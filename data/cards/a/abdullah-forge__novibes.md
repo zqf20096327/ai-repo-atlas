@@ -1,6 +1,6 @@
 # abdullah-forge/novibes
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/abdullah-forge/novibes) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/abdullah-forge/novibes) · 个人维护 · 中文 README
 
 **给编码 Agent 用的 ML 流水线技能包：每阶段留凭据防数据泄漏**
 

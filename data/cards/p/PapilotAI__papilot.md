@@ -1,6 +1,6 @@
 # PapilotAI/papilot
 
-⭐ 527 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PapilotAI/papilot) · [官网](https://papilot.ai) · 组织维护
+⭐ 529 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PapilotAI/papilot) · [官网](https://papilot.ai) · 组织维护
 
 **面向论文作者的 AI LaTeX 编辑器：在 PDF 上标注并审阅 agent 改动**
 

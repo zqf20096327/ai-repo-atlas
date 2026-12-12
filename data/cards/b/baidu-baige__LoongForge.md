@@ -1,10 +1,10 @@
 # baidu-baige/LoongForge
 
-⭐ 1,051 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
+⭐ 1,062 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
 
-**百度开源的训练框架：在 GPU/昆仑 XPU 上训练 LLM/VLM/扩散与具身模型**
+**面向开发者的 LLM/VLM/扩散/具身模型训练框架**
 
-百度智能云千帆团队开源的训练框架，基于 Megatron-LM 与 torch-native 双后端：Megatron 后端服务 LLM、VLM 与扩散模型的大规模预训练、mid-training、SFT 与 LoRA，torch-native 后端以 DDP/ZeRO-1/FSDP/HSDP 训练 Pi0.5、GR00T、DreamZero 等具身模型。提供 40+ 模型的即用配置、checkpoint 转换与数据预处理工具、LIBERO 等仿真器闭环评测，统一 Docker 镜像分发，支持 NVIDIA GPU 与昆仑 XPU。源自 AIAK-Training-LLM。
+百度智能云千帆团队开源的训练框架，基于 Megatron-LM 与 torch-native 双后端架构：Megatron 后端服务 LLM/VLM/扩散模型的预训练、mid-training、SFT 与 LoRA，torch-native 后端以 DDP/ZeRO-1/FSDP/HSDP 训练 VLA/WAM 具身模型，并内置 LIBERO 等仿真器的闭环评测模块。提供 40+ 模型的配置与启动脚本、checkpoint 转换与数据预处理工具，提供预构建 Docker 镜像，支持 NVIDIA GPU 与昆仑 XPU。前身为 AIAK-Training-LLM。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Megatron 与 torch-native 双后端架构，覆盖 LLM/VLM/扩散/具身四类模型
-- 支持 MoE 并行优化、FP8 训练、长序列 Context Parallel
-- 具身模型统一数据加载（LeRobot v2/v3）、训练与 LIBERO/CALVIN 等仿真评测
-- Megatron 与 HuggingFace 离线双向转换及在线原生读写
+- Megatron 与 torch-native 双后端，覆盖 LLM/VLM/扩散/具身四类模型
+- 支持预训练、mid-training、SFT 与 LoRA 四种训练范式
+- 具身模型数据、训练、评测一体化，含 ego2robot 数据生成管线
+- Megatron ↔ HuggingFace 双向离线转换与在线原生加载
 
 ## 适用场景
 
-- 在 NVIDIA GPU 或昆仑 XPU 集群上预训练或微调开源大模型
-- 训练 Vision-Language-Action 具身模型并在仿真器中评测
-- 组装自定义 VLM（可互换 ViT 与 LLM 组件）
-- 对扩散模型做长视频序列的分布式训练
+- 在 NVIDIA GPU 或昆仑 XPU 集群上做大规模 LLM 预训练与 SFT
+- 训练 Pi0.5、GR00T 等 VLA 机器人模型
+- 在 LIBERO/RoboTwin 等仿真环境中评测训练后的策略
+- 组装自定义 VLM（如 GLM + 第三方 ViT 组件）
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L33: **LoongForge** is an open-source training framework developed by the Baidu AI Cloud Baige team, built to deliver fa
 > L55: - **Megatron Backend** — For LLM, VLM, and diffusion models, extended with MoE parallelism, per-component heterogen
-> L56: - **torch-native Backend** — For embodied models (VLA and WAM). Built on native PyTorch with **DDP / ZeRO-1 / FSDP 
+> L79: - **[2026/07]** 🤖 Released **LoongForge-Embodied**, a torch-native DDP/FSDP training subsystem for embodied models 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2c58d9f64de0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2330c7b3c5e5` · [字段定义](../../DATASET.md)*

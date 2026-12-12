@@ -1,6 +1,6 @@
 # xunbu/docutranslate
 
-⭐ 1,399 · Python · MPL-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xunbu/docutranslate) · 个人维护 · 中文 README
+⭐ 1,400 · Python · MPL-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xunbu/docutranslate) · 个人维护 · 中文 README
 
 **基于 LLM 的本地文档翻译工具：pdf/word/excel/字幕等格式**
 

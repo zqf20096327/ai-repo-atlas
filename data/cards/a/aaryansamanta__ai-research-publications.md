@@ -1,6 +1,6 @@
 # aaryansamanta/ai-research-publications
 
-⭐ 664 · HTML · 推送 2026-11-20 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
+⭐ 664 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
 
 **高中生的计算研究作品集：14个项目+论文集展示**
 

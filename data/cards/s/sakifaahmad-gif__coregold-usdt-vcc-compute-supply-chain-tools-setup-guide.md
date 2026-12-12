@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide
 
-⭐ 77 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 81 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者与投资者的 USDT 虚拟卡开卡与绑定教程**
 

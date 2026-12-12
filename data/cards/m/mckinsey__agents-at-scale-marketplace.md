@@ -1,6 +1,6 @@
 # mckinsey/agents-at-scale-marketplace
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mckinsey/agents-at-scale-marketplace) · [官网](https://mckinsey.github.io/agents-at-scale-marketplace/) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/mckinsey/agents-at-scale-marketplace) · [官网](https://mckinsey.github.io/agents-at-scale-marketplace/) · 组织维护
 
 **面向 Ark 平台的 AI 服务 Helm 应用市场：一键部署代理相关服务**
 

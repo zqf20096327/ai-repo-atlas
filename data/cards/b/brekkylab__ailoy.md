@@ -1,6 +1,6 @@
 # brekkylab/ailoy
 
-⭐ 305 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/brekkylab/ailoy) · [官网](https://ailoy.co) · 组织维护
+⭐ 306 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/brekkylab/ailoy) · [官网](https://ailoy.co) · 组织维护
 
 **给每个 Agent 配独立 microVM 沙箱的多语言 SDK**
 

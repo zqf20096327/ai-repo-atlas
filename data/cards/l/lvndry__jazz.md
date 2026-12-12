@@ -1,6 +1,6 @@
 # lvndry/jazz
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
 
 **Agent 运行框架：把模型配置成可无人值守运行的助手**
 

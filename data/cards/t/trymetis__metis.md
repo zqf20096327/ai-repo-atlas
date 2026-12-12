@@ -1,6 +1,6 @@
 # trymetis/metis
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/trymetis/metis) · [官网](https://www.trymetis.email) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/trymetis/metis) · [官网](https://www.trymetis.email) · 组织维护
 
 **自托管邮件/日历/网盘客户端，整合多账户并带 BYOM AI 助手**
 

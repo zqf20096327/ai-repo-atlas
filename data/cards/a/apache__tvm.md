@@ -1,6 +1,6 @@
 # apache/tvm
 
-⭐ 13,948 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/apache/tvm) · [官网](https://tvm.apache.org/) · 组织维护
+⭐ 13,946 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/apache/tvm) · [官网](https://tvm.apache.org/) · 组织维护
 
 **面向 ML 开发者的开源机器学习编译框架**
 

@@ -1,6 +1,6 @@
 # simple-agent-lab/RSIHub
 
-⭐ 408 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/simple-agent-lab/RSIHub) · 组织维护 · 中文 README
+⭐ 409 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/simple-agent-lab/RSIHub) · 组织维护 · 中文 README
 
 **面向 agent 研究者的自改进进化框架：冻结评测器、可验证谱系**
 

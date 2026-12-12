@@ -1,10 +1,10 @@
 # xming521/WeClone
 
-⭐ 18,474 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xming521/WeClone) · [官网](https://weclone.love) · 个人维护 · 中文 README
+⭐ 18,475 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/xming521/WeClone) · [官网](https://weclone.love) · 个人维护 · 中文 README
 
-**从聊天记录构建个人生活肖像与分身，供助手调用**
+**从聊天记录构建个人生活画像与 AI 分身的个人工具**
 
-WeClone 从用户的数字生活（当前支持 Telegram 与 WhatsApp 导出的文本消息）中提取组织为工作、家庭、健康等领域的生活肖像，每个事实可溯源、可审阅、可编辑。肖像通过 MCP 或导出文本作为个人助手（Claude Code、Codex 等）的长期记忆。另保留原微调工作流：基于聊天记录 LoRA 微调 Qwen2.5-7B-Instruct，经 AstrBot 或 LangBot 接入聊天平台。肖像提取默认经 Codex CLI，兼容任何 OpenAI-compatible API；本地加密存储，事实带隐私级别，训练数据用 Microsoft Presidio 过滤个人信息。
+从 Telegram、WhatsApp 等聊天记录提取个人生活画像，按工作、家庭、健康等领域组织，每条事实可溯源、可审阅编辑，通过 MCP 或记忆导出供 Claude Code、Codex 等个人助手读取。保留原微调流程：make-dataset 构建训练数据（Microsoft Presidio 过滤个人信息）、LoRA 微调默认 Qwen2.5-7B-Instruct、启动 OpenAI 兼容 API，经 AstrBot/LangBot 部署到聊天平台。本地加密存储，每条事实带隐私级别。画像提取提示词目前为中文，英文聊天未测试。
 
 ## 筛选速览
 
@@ -27,25 +27,26 @@ WeClone 从用户的数字生活（当前支持 Telegram 与 WhatsApp 导出的�
 
 ## 能力要点
 
-- 生活肖像按领域组织，每个事实可溯源、可逐条审阅编辑
-- 通过 MCP 或肖像摘要为 Claude Code、Codex 等助手提供长期记忆
-- LoRA 微调开源模型生成聊天分身，部署到多聊天平台
-- 179 项十类说话风格分析；本地加密存储与隐私级别控制
+- 按领域组织的生活画像，事实逐条溯源与审阅
+- 通过 MCP 或记忆导出供个人助手使用，可控制领域与隐私级别
+- 10 类 179 项说话风格特征分析
+- 可选 LoRA 微调克隆，训练数据过滤个人信息
 
 ## 适用场景
 
-- 把 Telegram/WhatsApp 聊天记录整理成可审阅的个人生活肖像
-- 让个人 AI 助手通过 MCP 读取带隐私级别的长期记忆
-- 用自己的聊天记录微调模型并接入聊天平台作为分身
+- 把个人聊天记录整理成可审阅、可分享的生活画像
+- 让 Claude Code 等助手通过 MCP 读取自己的长期记忆
+- 用微调后的模型在 Telegram 等平台部署个人分身
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `微调` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` `微调` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: WeClone distills your identity, goals, preferences and current situation from your digital life into a life portrai
-> L33: - 🎭 **Your own AI clone**: fine-tune an open model on your chat history and deploy it to Telegram, Discord, Slack, 
+> L32: - 🎭 **Your own AI clone**: fine-tune an LLM on your chat history for AI that feels more human. Deploy it to Telegra
+> L34: - 🧠 **Connect personal assistants**: Claude Code, Codex, dots, Muse, Grok Bot and other personal assistants use you
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `17e6dc01c155` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `819543651065` · [字段定义](../../DATASET.md)*

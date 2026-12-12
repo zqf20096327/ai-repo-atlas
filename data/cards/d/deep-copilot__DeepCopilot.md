@@ -1,6 +1,6 @@
 # deep-copilot/DeepCopilot
 
-⭐ 80 · JavaScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/deep-copilot/DeepCopilot) · [官网](https://marketplace.visualstudio.com/items?itemName=ZhouChaunge.deep-copilot) · 个人维护 · 中文 README
+⭐ 81 · JavaScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/deep-copilot/DeepCopilot) · [官网](https://marketplace.visualstudio.com/items?itemName=ZhouChaunge.deep-copilot) · 个人维护 · 中文 README
 
 **VS Code 侧边栏 AI 编程助手：DeepSeek 驱动的对话式 Agent**
 

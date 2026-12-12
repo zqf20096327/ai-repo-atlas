@@ -1,10 +1,10 @@
 # dstackai/dstack
 
-⭐ 2,339 · Python · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
+⭐ 2,340 · Python · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
 
-**为团队统一编排 GPU 云、K8s 与本地集群的训练推理算力**
+**为 AI 团队统一编排 GPU 云、K8s 与本地集群算力**
 
-dstack 提供一个 GPU 供给与编排的控制平面，通过 server + CLI + YAML 配置管理跨 GPU 云、Kubernetes、VM 与本地集群的计算资源，支持 fleets、开发环境、任务、推理服务、卷等配置类型，自动处理供给、排队、自动伸缩与端口转发；开箱支持 NVIDIA、AMD、TPU、Tenstorrent 加速器，并提供 agent skills 让 Claude/Codex/Cursor 等 AI 代理代为管理集群与提交任务。服务器需 Git 与 OpenSSH，支持 Linux/macOS/Windows（WSL 2）。
+dstack 提供一个统一的 GPU 供给与编排控制平面，支持在 GPU 云、Kubernetes、虚拟机或裸金属集群上运行开发环境、训练任务与推理服务。通过 YAML 配置文件定义 fleets、tasks、services、volumes 等，用 CLI、API 或 AI agent skills 提交，自动管理供给、排队、自动扩缩容、网络与端口转发。支持 NVIDIA、AMD、TPU、Tenstorrent 加速器，服务器可装于 Linux/macOS/Windows(WSL 2)，需 Git 与 OpenSSH，采用 MPL 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ dstack 提供一个 GPU 供给与编排的控制平面，通过 server + CLI + Y
 
 ## 能力要点
 
-- 统一控制平面：跨 GPU 云、Kubernetes、本地集群供给与管理算力
-- 开箱支持 NVIDIA、AMD、Google TPU、Tenstorrent 加速器
-- fleets/dev 环境/tasks/services/volumes 等 YAML 配置类型
-- agent skills：AI 代理可创建集群并代为提交任务
+- 统一管理 GPU 云、Kubernetes、SSH 本地集群的计算资源
+- 支持 NVIDIA/AMD/Google TPU/Tenstorrent 加速器
+- 模型推理可部署为安全可扩展的 endpoints（Services）
+- 提供 agent skills，Claude/Codex/Cursor 等 AI agent 可代为创建 fleet 与提交任务
 
 ## 适用场景
 
-- 在多家 GPU 云与自有 Kubernetes 集群间统一管理训练任务
-- 把模型推理部署为安全可扩展的服务端点
-- 让 AI 代理代替我创建 fleet 和提交工作负载
-- 用 SSH fleet 接管现有本地服务器无需配置云后端
+- 在多家 GPU 云与自有集群间统一调度训练与微调任务
+- 将模型推理部署为可扩展的服务端点
+- 让 AI agent 通过 skills 代管集群与提交工作负载
+- 为开发环境按需供给 GPU 实例
 
 ## 场景标签
 
- · 领域:AI 基础设施/算力编排
+`微调` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: `dstack` is a unified control plane for GPU provisioning and orchestration that works with any GPU cloud, Kubernete
-> L90: * Fleets &mdash; Provision and manage clusters across clouds, Kubernetes, and on-prem
-> L93: * Services &mdash; Deploy model inference as secure and scalable endpoints
+> L84: AI agents like Claude, Codex, and Cursor can now create and manage fleets and submit workloads on your behalf.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `971fc475ddf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cfda36702cc8` · [字段定义](../../DATASET.md)*

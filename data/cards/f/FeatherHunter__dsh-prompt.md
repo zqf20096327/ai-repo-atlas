@@ -1,6 +1,6 @@
 # FeatherHunter/dsh-prompt
 
-⭐ 195 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/FeatherHunter/dsh-prompt) · [官网](https://www.npmjs.com/package/dsh-prompt) · 个人维护 · 中文 README
+⭐ 196 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/FeatherHunter/dsh-prompt) · [官网](https://www.npmjs.com/package/dsh-prompt) · 个人维护 · 中文 README
 
 **DSH 的 Prompt 模板工具箱插件：一键注入常用提示词**
 

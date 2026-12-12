@@ -1,6 +1,6 @@
 # awslabs/Humorphizer
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/awslabs/Humorphizer) · 组织维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/awslabs/Humorphizer) · 组织维护
 
 **帮设计师把工具型 AI 原型改造成队友型体验的 Kiro/Claude Code/Codex 技能**
 

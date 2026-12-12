@@ -1,6 +1,6 @@
 # noahcao/OC_SORT
 
-⭐ 1,170 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/noahcao/OC_SORT) · 个人维护
+⭐ 1,171 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/noahcao/OC_SORT) · 个人维护
 
 **视频多目标跟踪器：纯运动模型，遮挡与非线性运动下保持鲁棒**
 

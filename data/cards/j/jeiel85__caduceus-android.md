@@ -1,6 +1,6 @@
 # jeiel85/caduceus-android
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jeiel85/caduceus-android) · [官网](https://jeiel85.github.io/caduceus-android/) · 个人维护
+⭐ 4 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jeiel85/caduceus-android) · [官网](https://jeiel85.github.io/caduceus-android/) · 个人维护
 
 **自托管 Hermes Agent 的非官方 Android 移动控制台**
 

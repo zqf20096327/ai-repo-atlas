@@ -1,6 +1,6 @@
 # drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide
 
-⭐ 59 · 推送 2026-12-02 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 80 · 推送 2026-12-02 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向自动化开发者的 USDT 虚拟卡开卡与预算管理操作指南**
 

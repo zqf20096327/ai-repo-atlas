@@ -1,6 +1,6 @@
 # EricRhysTaylor/radial-timeline
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
 
 **给小说作者的可视化工具：把手稿场景排成径向时间线**
 

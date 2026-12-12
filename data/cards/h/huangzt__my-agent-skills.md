@@ -1,6 +1,6 @@
 # huangzt/my-agent-skills
 
-⭐ 21 · Python · MIT · 推送 2025-12-21 · [GitHub](https://github.com/huangzt/my-agent-skills) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2025-12-21 · [GitHub](https://github.com/huangzt/my-agent-skills) · 个人维护 · 中文 README
 
 **为 AI 代理提供数据库操作技能集，兼容 Openskills**
 

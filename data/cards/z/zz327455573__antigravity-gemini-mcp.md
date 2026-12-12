@@ -1,6 +1,6 @@
 # zz327455573/antigravity-gemini-mcp
 
-⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zz327455573/antigravity-gemini-mcp) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zz327455573/antigravity-gemini-mcp) · 个人维护 · 中文 README
 
 **让 Gemini 手机应用远程驱动本地 Antigravity IDE 的 MCP 网关**
 

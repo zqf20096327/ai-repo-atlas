@@ -1,6 +1,6 @@
 # RxNaison/Gemini-Pro
 
-⭐ 93 · Kotlin · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/RxNaison/Gemini-Pro) · 个人维护
+⭐ 92 · Kotlin · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/RxNaison/Gemini-Pro) · 个人维护
 
 **Android WebView 客户端：封装 Google AI Studio 并加增强功能**
 

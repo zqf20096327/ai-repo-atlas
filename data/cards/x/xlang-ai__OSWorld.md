@@ -1,10 +1,10 @@
 # xlang-ai/OSWorld
 
-⭐ 3,297 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
+⭐ 3,298 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
 
-**面向研究者的多模态计算机操控 Agent 基准环境**
+**面向研究者的多模态 Agent 真实计算机环境基准**
 
-NeurIPS 2024 发布的基准测试：在真实计算机环境（Ubuntu/Windows 虚拟机）中评测多模态 Agent 完成开放式任务的能力，覆盖 Office、Daily、Professional 等类别的任务集，输出按域成功率与总分。环境通过 VMware/VirtualBox、Docker（KVM）、Modal、Daytona、AWS 等多种 provider 托管虚拟机，提供 quickstart 脚本、GPT-4o 截图设定的基线 Agent、手动任务核查工具与公开 verified leaderboard 流程。运行需配置虚拟化平台或云沙箱，部分任务需 Google 账号 OAuth 与代理配置。
+OSWorld 是一个评测多模态 Agent 在真实计算机环境中完成开放任务表现的基准（NeurIPS 2024 论文配套），提供可运行的环境与任务集，覆盖 Office、日常、专业类任务并按域统计成功率。环境支持 VMware/VirtualBox、Docker（需 KVM）、Modal、Daytona、AWS 等多种 provider 托管虚拟机，附基线 Agent 运行脚本、结果统计工具、手动任务检查工具；公开评测需与维护方预约运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NeurIPS 2024 发布的基准测试：在真实计算机环境（Ubuntu/Windows �
 
 ## 能力要点
 
-- 多 provider 虚拟机托管：VMware/VirtualBox、Docker、Modal、Daytona、AWS
-- 提供 GPT-4o 纯截图设定的基线 Agent 与并行评测脚本
-- 手动任务核查工具：截图/视频记录执行过程并核验指标
-- OSWorld-Verified 更新：AWS 并行评测可缩短至 1 小时内
+- 多 provider 托管：VMware/VirtualBox、Docker(KVM)、Modal、Daytona、AWS
+- 结果输出按域/类别成功率与总分，支持并行评测
+- 提供基线 Agent（如 GPT-4o 截图设定）与手动任务检查工具
+- OSWorld-Verified 更新：AWS 并行化可缩短评测至 1 小时内
 
 ## 适用场景
 
-- 在真实桌面环境中评测自己实现的多模态 Agent
-- 申请进入 verified leaderboard 公示评测结果
-- 手动核查具体基准任务的正确性与指标
+- 在真实桌面环境中评测我的多模态 Agent 完成任务的成功率
+- 用 Docker/AWS 并行跑大规模基准评测
+- 手动检查和验证特定任务的环境与指标
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NeurIPS 2024 发布的基准测试：在真实计算机环境（Ubuntu/Windows �
 
 > L28: - 2025-07-28: Introducing **OSWorld-Verified**! We have made major updates, fixed several issues reported by the co
 > L137: ## 🧪 Experiments
-> L224: Correctly implement the agent interface and import your customized version in the `run.py` (for single-threaded ex
+> L226: ## Evaluation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d42e7d52555f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `45899048d2c8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aws-controllers-k8s/sagemaker-controller
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aws-controllers-k8s/sagemaker-controller) · [官网](https://aws-controllers-k8s.github.io/community/docs/tutorials/sagemaker-example/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aws-controllers-k8s/sagemaker-controller) · [官网](https://aws-controllers-k8s.github.io/community/docs/tutorials/sagemaker-example/) · 组织维护
 
 **Kubernetes 控制器：用 CRD 管理 Amazon SageMaker 资源**
 

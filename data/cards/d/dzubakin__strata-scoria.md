@@ -1,6 +1,6 @@
 # dzubakin/strata-scoria
 
-⭐ 5 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dzubakin/strata-scoria) · 个人维护 · 中文 README
+⭐ 5 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dzubakin/strata-scoria) · 个人维护 · 中文 README
 
 **面向 8-16 GB 显卡运行大型 MoE 模型的本地 LLM 引擎分支**
 

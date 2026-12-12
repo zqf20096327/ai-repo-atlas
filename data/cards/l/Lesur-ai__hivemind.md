@@ -1,6 +1,6 @@
 # Lesur-ai/hivemind
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Lesur-ai/hivemind) · [官网](https://lesur.ai/hivemind) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Lesur-ai/hivemind) · [官网](https://lesur.ai/hivemind) · 组织维护
 
 **给多厂商 AI agent 提供共享长期记忆与上下文的自托管 MCP 服务**
 

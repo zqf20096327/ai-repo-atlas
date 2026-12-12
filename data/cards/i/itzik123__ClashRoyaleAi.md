@@ -1,6 +1,6 @@
 # itzik123/ClashRoyaleAi
 
-⭐ 44 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/itzik123/ClashRoyaleAi) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/itzik123/ClashRoyaleAi) · 个人维护
 
 **为 RL 研究提供的 C++ 皇室战争模拟器与训练栈**
 

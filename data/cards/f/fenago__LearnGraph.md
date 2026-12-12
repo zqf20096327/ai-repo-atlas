@@ -1,6 +1,6 @@
 # fenago/LearnGraph
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/fenago/LearnGraph) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/fenago/LearnGraph) · 个人维护
 
 **给任意 LLM 提供学习者画像与知识图谱的个性化教育知识库**
 

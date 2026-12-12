@@ -1,6 +1,6 @@
 # weibaohui/k8m
 
-⭐ 900 · Go · MIT · 推送 2026-11-07 · [GitHub](https://github.com/weibaohui/k8m) · [官网](https://github.com/weibaohui/k8m) · 个人维护 · 中文 README
+⭐ 901 · Go · MIT · 推送 2026-11-07 · [GitHub](https://github.com/weibaohui/k8m) · [官网](https://github.com/weibaohui/k8m) · 个人维护 · 中文 README
 
 **AI 驱动的轻量级 Kubernetes 管理控制台，辅助集群运维**
 

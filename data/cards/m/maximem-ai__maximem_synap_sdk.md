@@ -1,6 +1,6 @@
 # maximem-ai/maximem_synap_sdk
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/maximem-ai/maximem_synap_sdk) · [官网](https://www.maximem.ai/synap) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/maximem-ai/maximem_synap_sdk) · [官网](https://www.maximem.ai/synap) · 组织维护
 
 **为生产级 AI agent 提供跨会话持久记忆与上下文管理的 SDK**
 

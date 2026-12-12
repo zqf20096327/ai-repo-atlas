@@ -1,6 +1,6 @@
 # runpod/runpod-python
 
-⭐ 318 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/runpod/runpod-python) · [官网](https://pypi.org/project/runpod/) · 组织维护
+⭐ 318 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/runpod/runpod-python) · [官网](https://pypi.org/project/runpod/) · 组织维护
 
 **让开发者用 Python 装饰器在 Runpod 云端运行 GPU 函数**
 

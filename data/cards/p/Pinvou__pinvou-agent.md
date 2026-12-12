@@ -1,6 +1,6 @@
 # Pinvou/pinvou-agent
 
-⭐ 3,050 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pinvou/pinvou-agent) · [官网](https://pinvou.com/) · 组织维护 · 中文 README
+⭐ 3,051 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Pinvou/pinvou-agent) · [官网](https://pinvou.com/) · 组织维护 · 中文 README
 
 **开源桌面 AI agent 工作台，产出文件等实际交付物**
 

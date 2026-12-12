@@ -1,6 +1,6 @@
 # amanharshx/YOLO-Ndjson-Zip
 
-⭐ 11 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/amanharshx/YOLO-Ndjson-Zip) · [官网](https://yolondjson.zip) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/amanharshx/YOLO-Ndjson-Zip) · [官网](https://yolondjson.zip) · 个人维护
 
 **把 Ultralytics NDJSON 标注导出转成 YOLO/COCO/VOC 等训练格式的本地桌面工具**
 

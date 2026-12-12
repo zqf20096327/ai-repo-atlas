@@ -1,6 +1,6 @@
 # AndrewDryga/coop
 
-⭐ 100 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
+⭐ 100 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
 
 **在受限沙箱容器中运行 coding agent 的工具**
 

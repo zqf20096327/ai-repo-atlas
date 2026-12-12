@@ -1,6 +1,6 @@
 # mindaxis-ai/alchemy-furnace
 
-⭐ 60 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
+⭐ 60 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
 
 **桌面工作台：构建具人格的对话 Agent 并进行人格融合实验**
 

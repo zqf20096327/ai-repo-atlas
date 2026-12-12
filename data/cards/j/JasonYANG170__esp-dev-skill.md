@@ -1,6 +1,6 @@
 # JasonYANG170/esp-dev-skill
 
-⭐ 32 · Python · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/esp-dev-skill) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/esp-dev-skill) · 个人维护 · 中文 README
 
 **聚合 41 个 Espressif 仓库开发知识的 AI Agent 技能包**
 

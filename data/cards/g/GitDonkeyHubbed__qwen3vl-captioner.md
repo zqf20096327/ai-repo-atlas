@@ -1,6 +1,6 @@
 # GitDonkeyHubbed/qwen3vl-captioner
 
-⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/GitDonkeyHubbed/qwen3vl-captioner) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GitDonkeyHubbed/qwen3vl-captioner) · 个人维护
 
 **用 Qwen3-VL GGUF/MLX 模型批量生成图像描述的桌面 GUI 应用**
 

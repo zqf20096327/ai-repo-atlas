@@ -1,6 +1,6 @@
 # openagents-org/openagents
 
-⭐ 4,541 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openagents-org/openagents) · [官网](https://openagents.org) · 组织维护
+⭐ 4,544 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openagents-org/openagents) · [官网](https://openagents.org) · 组织维护
 
 **将 Claude Code、Codex 等编码 agent 接入同一协作工作区的平台**
 

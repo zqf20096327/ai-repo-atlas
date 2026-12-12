@@ -1,6 +1,6 @@
 # qdrant/java-client
 
-⭐ 101 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/qdrant/java-client) · [官网](https://qdrant.github.io/java-client) · 组织维护
+⭐ 101 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/qdrant/java-client) · [官网](https://qdrant.github.io/java-client) · 组织维护
 
 **Qdrant 向量数据库的官方 Java 客户端库**
 

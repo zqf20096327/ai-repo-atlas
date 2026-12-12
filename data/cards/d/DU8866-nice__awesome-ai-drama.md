@@ -1,6 +1,6 @@
 # DU8866-nice/awesome-ai-drama
 
-⭐ 45 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/DU8866-nice/awesome-ai-drama) · 个人维护 · 中文 README
+⭐ 46 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/DU8866-nice/awesome-ai-drama) · 个人维护 · 中文 README
 
 **AI 短剧/漫剧全流程开源工具的策展清单**
 

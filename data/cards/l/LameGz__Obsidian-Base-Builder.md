@@ -1,6 +1,6 @@
 # LameGz/Obsidian-Base-Builder
 
-⭐ 13 · Python · 推送 2026-12-04 · [GitHub](https://github.com/LameGz/Obsidian-Base-Builder) · [官网](https://github.com/LameGz/Obsidian-Base-Builder/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-12-12 · [GitHub](https://github.com/LameGz/Obsidian-Base-Builder) · [官网](https://github.com/LameGz/Obsidian-Base-Builder/releases/latest) · 个人维护 · 中文 README
 
 **一条命令把 Obsidian 变成中文 PARA 知识库与 AI 智能体会话记忆库**
 

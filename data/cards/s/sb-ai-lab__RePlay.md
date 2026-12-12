@@ -1,6 +1,6 @@
 # sb-ai-lab/RePlay
 
-⭐ 416 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sb-ai-lab/RePlay) · [官网](https://sb-ai-lab.github.io/RePlay/) · 组织维护
+⭐ 416 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sb-ai-lab/RePlay) · [官网](https://sb-ai-lab.github.io/RePlay/) · 组织维护
 
 **推荐系统全流程开发与评估框架：数据处理到上线**
 

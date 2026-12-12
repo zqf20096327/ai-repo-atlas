@@ -1,6 +1,6 @@
 # nocobase/NocoReach
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nocobase/NocoReach) · [官网](https://www.nocobase.com/solution-reach/) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nocobase/NocoReach) · [官网](https://www.nocobase.com/solution-reach/) · 组织维护 · 中文 README
 
 **AI 增长运营平台：发现增长机会并交由 Agent 执行**
 

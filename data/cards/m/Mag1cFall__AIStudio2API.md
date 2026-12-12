@@ -1,10 +1,10 @@
 # Mag1cFall/AIStudio2API
 
-⭐ 1,434 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
+⭐ 1,450 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
 **把 Google AI Studio 网页转成 OpenAI/Anthropic/Gemini 兼容 API 的代理服务**
 
-基于 Go 的代理服务，将 Google AI Studio 网页协议（Playground 生成与 Build 对话通道）转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini 四套兼容 API，供 Claude Code、Codex 等 Agent 客户端接入。核心机制：多账户轮询高并发、SpiderMonkey/Camoufox 双 WAA proof 后端反指纹检测、Web 管理页管理账户与用量。限制：需登录 Google 账户，Build 通道默认关闭且曾被谷歌风控。
+基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口，支持多账户轮询、函数调用、流式输出、TTS、图片与视频生成、Deep Research 等。通过 SpiderMonkey 或 Camoufox 后端生成官方 WAA proof，提供网页管理界面管理账户、用量与配置。提供 Windows/macOS/Linux 桌面版、命令行版与 Docker 部署。
 
 ## 筛选速览
 
@@ -13,30 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四套 API 协议：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户轮询，识别 Free/Pro/Ultra/Plus 权益与实时模型目录
-- SpiderMonkey 进程内与 Camoufox 两种 WAA 后端，固定 Firefox 指纹
-- 支持函数调用、TTS、Nano Banana 图片生成、Gemini Omni 视频生成
+- 四套 API 协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
+- 多账户高并发，识别 Free/Pro/Ultra/Plus 权益并按实时模型目录轮询
+- SpiderMonkey（默认）与 Camoufox 两种 WAA 后端
+- 网页管理界面：账户、日志、用量统计、模型目录与在线更新
 
 ## 适用场景
 
-- 给 Claude Code、Codex 等 Agent 客户端提供本地 API 端点
-- 在 Cherry Studio 等客户端中通过 OpenAI 兼容接口使用 AI Studio 模型
-- 多 Google 账户统一管理额度与请求用量
+- 把 AI Studio 账户接入 Claude Code、Codex 等 Agent 客户端
+- 为 SillyTavern 等前端提供 OpenAI 兼容接口
+- 在本地统一管理多个 Google 账户的 API 用量与额度
 
 ## 场景标签
 
-`模型网关` `语音合成` `图像生成` `视频生成` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7:  一个基于 Go 的高性能代理服务
 > L8:  将 Google AI Studio 网页协议转换为 OpenAI、Responses、Anthropic 和 Gemini 兼容 API
 > L55: - **四套 API 协议**: OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent；Responses 支持 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c6531bf10507` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `db6eb754d5a5` · [字段定义](../../DATASET.md)*

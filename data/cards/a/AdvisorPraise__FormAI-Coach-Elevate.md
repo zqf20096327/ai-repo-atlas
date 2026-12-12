@@ -1,6 +1,6 @@
 # AdvisorPraise/FormAI-Coach-Elevate
 
-⭐ 85 · 推送 2026-12-10 · [GitHub](https://github.com/AdvisorPraise/FormAI-Coach-Elevate) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者与自托管者的健身动作轨迹预测引擎**
 

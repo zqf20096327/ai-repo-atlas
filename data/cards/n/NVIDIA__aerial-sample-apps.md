@@ -1,6 +1,6 @@
 # NVIDIA/aerial-sample-apps
 
-⭐ 30 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/aerial-sample-apps) · 组织维护
+⭐ 32 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/aerial-sample-apps) · 组织维护
 
 **NVIDIA AI Aerial 平台的示例应用与参考实现集合**
 

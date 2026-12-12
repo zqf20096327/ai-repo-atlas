@@ -1,6 +1,6 @@
 # BerriAI/moyai
 
-⭐ 368 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
+⭐ 369 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
 
 **自托管共享 AI 工作区：对话式完成编码与连接服务任务**
 

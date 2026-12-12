@@ -1,6 +1,6 @@
 # labring/FastGPT
 
-⭐ 30,192 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/labring/FastGPT) · [官网](https://fastgpt.cn) · 组织维护 · 中文 README
+⭐ 30,191 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/labring/FastGPT) · [官网](https://fastgpt.cn) · 组织维护 · 中文 README
 
 **给开发者的可视化 AI Agent/RAG 问答系统构建平台**
 

@@ -1,6 +1,6 @@
 # tin2tin/Pallaidium
 
-⭐ 1,570 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/tin2tin/Pallaidium) · [官网](https://tin2tin.github.io/Pallaidium/) · 个人维护
+⭐ 1,571 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/tin2tin/Pallaidium) · [官网](https://tin2tin.github.io/Pallaidium/) · 个人维护
 
 **集成于 Blender 视频编辑器的生成式 AI 电影制作插件**
 

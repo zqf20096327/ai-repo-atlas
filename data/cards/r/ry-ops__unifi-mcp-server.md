@@ -1,6 +1,6 @@
 # ry-ops/unifi-mcp-server
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.dev/unifi-mcp-server/) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.dev/unifi-mcp-server/) · 个人维护
 
 **面向 Claude 等 MCP 客户端的 UniFi 网络管理服务器**
 

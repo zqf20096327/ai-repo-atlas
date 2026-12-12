@@ -1,6 +1,6 @@
 # Cloudgeni-ai/opengeni
 
-⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Cloudgeni-ai/opengeni) · [官网](https://opengeni.ai/) · 组织维护
+⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Cloudgeni-ai/opengeni) · [官网](https://opengeni.ai/) · 组织维护
 
 **给团队自托管共享 AI Agent 的运行时平台：审批、预算与持久会话**
 

@@ -1,6 +1,6 @@
 # ZhiningLiu1998/self-paced-ensemble
 
-⭐ 261 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ZhiningLiu1998/self-paced-ensemble) · [官网](https://arxiv.org/abs/1909.03500v3) · 个人维护 · 中文 README
+⭐ 262 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ZhiningLiu1998/self-paced-ensemble) · [官网](https://arxiv.org/abs/1909.03500v3) · 个人维护 · 中文 README
 
 **面向科研的类别不平衡分类集成学习框架**
 

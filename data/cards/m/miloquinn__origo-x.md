@@ -1,6 +1,6 @@
 # miloquinn/origo-x
 
-⭐ 285 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
+⭐ 286 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
 
 **跨平台电子书阅读器，提供本地排版阅读与 AI 阅读辅助**
 

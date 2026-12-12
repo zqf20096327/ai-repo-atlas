@@ -1,6 +1,6 @@
 # dcc123456/browser-copilot
 
-⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
+⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
 **Chrome/Firefox 浏览器 AI 侧边栏助手：读取页面并代为操作，支持工作流录制与重放**
 

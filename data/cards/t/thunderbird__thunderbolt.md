@@ -1,6 +1,6 @@
 # thunderbird/thunderbolt
 
-⭐ 4,839 · TypeScript · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/thunderbird/thunderbolt) · [官网](https://thunderbolt.io) · 组织维护
+⭐ 4,837 · TypeScript · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/thunderbird/thunderbolt) · [官网](https://thunderbolt.io) · 组织维护
 
 **可本地/私有化部署的开源跨平台 AI 客户端**
 

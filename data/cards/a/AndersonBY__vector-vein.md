@@ -1,6 +1,6 @@
 # AndersonBY/vector-vein
 
-⭐ 938 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AndersonBY/vector-vein) · [官网](https://vectorvein.ai) · 个人维护 · 中文 README
+⭐ 938 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AndersonBY/vector-vein) · [官网](https://vectorvein.ai) · 个人维护 · 中文 README
 
 **本地桌面端 AI 工作流工具：可视化编排节点任务并供 Agent 调用**
 

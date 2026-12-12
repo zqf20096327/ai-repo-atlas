@@ -1,6 +1,6 @@
 # fabriziosalmi/DevGPT
 
-⭐ 71 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/fabriziosalmi/DevGPT) · [官网](https://chat.openai.com/g/g-eN7HtAqXW-code-togheter) · 个人维护
+⭐ 71 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/DevGPT) · [官网](https://chat.openai.com/g/g-eN7HtAqXW-code-togheter) · 个人维护
 
 **面向开发者的 GPT 编程提示词包：对话式生成完整项目代码**
 

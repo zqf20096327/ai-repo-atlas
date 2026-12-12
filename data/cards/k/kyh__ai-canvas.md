@@ -1,6 +1,6 @@
 # kyh/ai-canvas
 
-⭐ 41 · TypeScript · 推送 2026-10-16 · [GitHub](https://github.com/kyh/ai-canvas) · [官网](https://canvas.kyh.io) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-10-16 · [GitHub](https://github.com/kyh/ai-canvas) · [官网](https://canvas.kyh.io) · 个人维护
 
 **可 Fork 的 Next.js AI 设计画布模板：自然语言生成编辑画布内容**
 

@@ -1,6 +1,6 @@
 # amazon-science/chronos-forecasting
 
-⭐ 6,514 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://arxiv.org/abs/2510.15821) · 组织维护
+⭐ 6,522 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://arxiv.org/abs/2510.15821) · 组织维护
 
 **时间序列预测预训练模型库：直接产出概率预测**
 

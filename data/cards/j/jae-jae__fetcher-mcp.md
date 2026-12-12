@@ -1,6 +1,6 @@
 # jae-jae/fetcher-mcp
 
-⭐ 1,088 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jae-jae/fetcher-mcp) · [官网](https://1team.top) · 个人维护 · 中文 README
+⭐ 1,089 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jae-jae/fetcher-mcp) · [官网](https://1team.top) · 个人维护 · 中文 README
 
 **供 MCP 客户端调用的网页抓取 MCP 服务器，基于 Playwright**
 

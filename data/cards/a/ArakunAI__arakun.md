@@ -1,6 +1,6 @@
 # ArakunAI/arakun
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
 
 **给开发者的原生桌面应用：集中管理多个编码 agent 会话**
 

@@ -1,6 +1,6 @@
 # rhgs/crewai-go
 
-⭐ 17 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
+⭐ 18 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
 
 **Go 语言多智能体编排框架，CrewAI 的惯用移植**
 

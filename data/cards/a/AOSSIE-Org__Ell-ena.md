@@ -1,6 +1,6 @@
 # AOSSIE-Org/Ell-ena
 
-⭐ 62 · Dart · 推送 2026-11-16 · [GitHub](https://github.com/AOSSIE-Org/Ell-ena) · [官网](https://play.google.com/store/apps/details?id=org.aossie.ellena) · 组织维护
+⭐ 61 · Dart · 推送 2026-11-16 · [GitHub](https://github.com/AOSSIE-Org/Ell-ena) · [官网](https://play.google.com/store/apps/details?id=org.aossie.ellena) · 组织维护
 
 **面向任务与会议管理的 AI 产品经理聊天应用**
 

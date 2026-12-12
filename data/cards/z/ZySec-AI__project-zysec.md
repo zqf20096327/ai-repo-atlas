@@ -1,6 +1,6 @@
 # ZySec-AI/project-zysec
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ZySec-AI/project-zysec) · [官网](https://www.zysec.ai) · 个人维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ZySec-AI/project-zysec) · [官网](https://www.zysec.ai) · 个人维护
 
 **面向安全专业人员的私有化网络安全 AI 助手（ZySec 7B）**
 

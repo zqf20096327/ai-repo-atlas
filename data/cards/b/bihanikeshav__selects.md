@@ -1,6 +1,6 @@
 # bihanikeshav/selects
 
-⭐ 10 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/bihanikeshav/selects) · [官网](http://selects.best) · 个人维护
+⭐ 10 · Kotlin · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bihanikeshav/selects) · [官网](http://selects.best) · 个人维护
 
 **为旅行摄影师提供本地离线的 AI 照片筛选与管理**
 

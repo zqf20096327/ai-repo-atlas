@@ -1,6 +1,6 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,667 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,670 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
 **面向职场人的 Claude/多 Agent 技能库：教 AI 完成专业任务**
 

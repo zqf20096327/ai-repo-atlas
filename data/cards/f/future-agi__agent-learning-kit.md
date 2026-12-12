@@ -1,6 +1,6 @@
 # future-agi/agent-learning-kit
 
-⭐ 130 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
+⭐ 130 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
 **面向 AI agent 开发者的本地优先测试、仿真、红队与优化 SDK/CLI**
 

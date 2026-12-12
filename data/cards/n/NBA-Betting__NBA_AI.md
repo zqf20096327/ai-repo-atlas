@@ -1,6 +1,6 @@
 # NBA-Betting/NBA_AI
 
-⭐ 133 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/NBA-Betting/NBA_AI) · [官网](https://nba-ai.us) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NBA-Betting/NBA_AI) · [官网](https://nba-ai.us) · 个人维护
 
 **用深度学习与 ML 模型预测 NBA 比赛让分与胜负的系统**
 

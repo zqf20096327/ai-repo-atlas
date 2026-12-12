@@ -1,6 +1,6 @@
 # kortix-ai/CompanyOS
 
-⭐ 20,893 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/kortix-ai/CompanyOS) · [官网](https://kortix.com) · 组织维护
+⭐ 20,901 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/kortix-ai/CompanyOS) · [官网](https://kortix.com) · 组织维护
 
 **企业 AI agent 操作系统：编排 agent、连接数据、git 仓库管理**
 

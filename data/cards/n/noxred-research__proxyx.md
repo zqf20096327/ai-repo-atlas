@@ -1,6 +1,6 @@
 # noxred-research/proxyx
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/noxred-research/proxyx) · [官网](https://proxyx.dev) · 组织维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/noxred-research/proxyx) · [官网](https://proxyx.dev) · 组织维护
 
 **面向授权安全研究的 AI/LLM 原生代理网关与流量捕获平台**
 

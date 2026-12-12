@@ -1,6 +1,6 @@
 # chefroger/smart-trade-ai
 
-⭐ 120 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/chefroger/smart-trade-ai) · [官网](https://waimaopal.com) · 个人维护 · 中文 README
+⭐ 120 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/chefroger/smart-trade-ai) · [官网](https://waimaopal.com) · 个人维护 · 中文 README
 
 **外贸业务员的本地 AI 助手：开发信/背调/客户管理 45 技能**
 

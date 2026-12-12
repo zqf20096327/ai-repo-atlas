@@ -1,6 +1,6 @@
 # NX-AI/mlstm_kernels
 
-⭐ 97 · Jupyter Notebook · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/mlstm_kernels) · [官网](https://arxiv.org/abs/2503.14376) · 组织维护
+⭐ 98 · Jupyter Notebook · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/mlstm_kernels) · [官网](https://arxiv.org/abs/2503.14376) · 组织维护
 
 **面向 xLSTM/mLSTM 的高效 Triton 训练与推理内核库**
 

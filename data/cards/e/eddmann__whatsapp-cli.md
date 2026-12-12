@@ -1,6 +1,6 @@
 # eddmann/whatsapp-cli
 
-⭐ 31 · Go · MIT · 推送 2026-05-26 · [GitHub](https://github.com/eddmann/whatsapp-cli) · [官网](https://eddmann.com/whatsapp-cli/) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-05-26 · [GitHub](https://github.com/eddmann/whatsapp-cli) · [官网](https://eddmann.com/whatsapp-cli/) · 个人维护
 
 **终端 WhatsApp 客户端 CLI，可作 AI agent 技能使用**
 

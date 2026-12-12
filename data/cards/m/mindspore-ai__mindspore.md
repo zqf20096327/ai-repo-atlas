@@ -1,6 +1,6 @@
 # mindspore-ai/mindspore
 
-⭐ 4,729 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mindspore-ai/mindspore) · [官网](https://gitee.com/mindspore/mindspore) · 组织维护 · 中文 README
+⭐ 4,729 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mindspore-ai/mindspore) · [官网](https://gitee.com/mindspore/mindspore) · 组织维护 · 中文 README
 
 **面向移动/边缘/云的深度学习训练推理框架**
 

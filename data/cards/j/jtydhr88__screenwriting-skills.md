@@ -1,6 +1,6 @@
 # jtydhr88/screenwriting-skills
 
-⭐ 2,316 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jtydhr88/screenwriting-skills) · 个人维护 · 中文 README
+⭐ 2,327 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jtydhr88/screenwriting-skills) · 个人维护 · 中文 README
 
 **面向编剧/影视写作的 27 个 agent 技能合集**
 

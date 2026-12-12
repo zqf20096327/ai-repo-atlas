@@ -1,6 +1,6 @@
 # DataTalksClub/mlops-zoomcamp
 
-⭐ 15,647 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/DataTalksClub/mlops-zoomcamp) · [官网](https://datatalks.club/courses/mlops-zoomcamp) · 组织维护
+⭐ 15,650 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/DataTalksClub/mlops-zoomcamp) · [官网](https://datatalks.club/courses/mlops-zoomcamp) · 组织维护
 
 **面向数据从业者的免费 MLOps 实战课程**
 

@@ -1,6 +1,6 @@
 # utra-robosoccer/soccerbot
 
-⭐ 164 · C · BSD-3-Clause · 推送 2026-06-13 · [GitHub](https://github.com/utra-robosoccer/soccerbot) · [官网](https://utra-robosoccer.github.io/) · 组织维护
+⭐ 162 · C · BSD-3-Clause · 推送 2026-06-13 · [GitHub](https://github.com/utra-robosoccer/soccerbot) · [官网](https://utra-robosoccer.github.io/) · 组织维护
 
 **多伦多大学 RoboCup 人形机器人足球队的机器人软件栈**
 

@@ -1,6 +1,6 @@
 # csinva/imodels
 
-⭐ 1,631 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 个人维护
+⭐ 1,632 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 个人维护
 
 **给数据科学者的可解释预测建模 Python 库，兼容 sklearn**
 

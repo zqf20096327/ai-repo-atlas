@@ -1,6 +1,6 @@
 # Gnosil/semantix
 
-⭐ 814 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Gnosil/semantix) · [官网](https://semantix.ensureok.ai) · 个人维护 · 中文 README
+⭐ 813 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Gnosil/semantix) · [官网](https://semantix.ensureok.ai) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供跨会话记忆复用与缓存优化的内核**
 

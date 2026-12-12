@@ -1,6 +1,6 @@
 # rlaope/oh-my-hermes
 
-⭐ 6,596 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
+⭐ 6,634 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
 
 **为 Hermes Agent 提供多模型并行协作与任务图编排的运行层**
 

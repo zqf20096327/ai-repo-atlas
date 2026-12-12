@@ -1,6 +1,6 @@
 # ayushi-agarwall/everything-ai
 
-⭐ 22 · GPL-3.0 · 推送 2026-02-27 · [GitHub](https://github.com/ayushi-agarwall/everything-ai) · 个人维护
+⭐ 23 · GPL-3.0 · 推送 2026-02-27 · [GitHub](https://github.com/ayushi-agarwall/everything-ai) · 个人维护
 
 **AI/生成式 AI 学习与资源路线图清单：课程、资助、社群**
 

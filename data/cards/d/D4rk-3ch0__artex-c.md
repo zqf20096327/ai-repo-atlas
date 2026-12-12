@@ -1,6 +1,6 @@
 # D4rk-3ch0/artex-c
 
-⭐ 12 · Go · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/D4rk-3ch0/artex-c) · 个人维护 · 中文 README
+⭐ 13 · Go · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/D4rk-3ch0/artex-c) · 个人维护 · 中文 README
 
 **授权环境下的 LLM 多 agent 自主渗透测试系统**
 

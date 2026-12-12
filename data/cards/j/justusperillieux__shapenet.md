@@ -1,6 +1,6 @@
 # justusperillieux/shapenet
 
-⭐ 348 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/justusperillieux/shapenet) · [官网](https://shapenet.rtfd.io) · 组织维护
+⭐ 347 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/justusperillieux/shapenet) · [官网](https://shapenet.rtfd.io) · 组织维护
 
 **PyTorch 实现论文模型的面部关键点检测与形状拟合库**
 

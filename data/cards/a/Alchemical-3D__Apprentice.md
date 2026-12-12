@@ -1,6 +1,6 @@
 # Alchemical-3D/Apprentice
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · [官网](https://pypi.org/project/apprentice-mcp/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · [官网](https://pypi.org/project/apprentice-mcp/) · 个人维护
 
 **为云端 AI 编码助手降压的本地 MCP sidecar：缩减负载与配额消耗**
 

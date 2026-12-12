@@ -1,6 +1,6 @@
 # 913688905/Qwen4-8G-32G-Six-Modes
 
-⭐ 23 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/913688905/Qwen4-8G-32G-Six-Modes) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/913688905/Qwen4-8G-32G-Six-Modes) · 个人维护 · 中文 README
 
 **低显存笔电部署 Qwen4-35B-A3B 的六套实测配置包**
 

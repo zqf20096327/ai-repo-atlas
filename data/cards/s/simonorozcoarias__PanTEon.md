@@ -1,6 +1,6 @@
 # simonorozcoarias/PanTEon
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/simonorozcoarias/PanTEon) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/simonorozcoarias/PanTEon) · 个人维护
 
 **转座子识别与注释的深度学习框架，附24万条TE数据库**
 

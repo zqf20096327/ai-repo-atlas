@@ -1,6 +1,6 @@
 # smyrgeorge/agent-workflow
 
-⭐ 3 · Emacs Lisp · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/smyrgeorge/agent-workflow) · 个人维护
+⭐ 3 · Emacs Lisp · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/smyrgeorge/agent-workflow) · 个人维护
 
 **在 Emacs 中以 jobs/steps 编排 issue 工作流的包**
 

@@ -1,6 +1,6 @@
 # tibuntu/renovate-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tibuntu/renovate-mcp) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tibuntu/renovate-mcp) · 个人维护
 
 **交互式设计 Renovate 配置的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # intel/dokimi
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/intel/dokimi) · 组织维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
 
 **度量 skill/文档等上下文是否真正帮助 coding agent 的评测工具**
 

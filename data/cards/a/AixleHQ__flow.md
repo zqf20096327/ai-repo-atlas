@@ -1,6 +1,6 @@
 # AixleHQ/flow
 
-⭐ 49 · Ruby · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
+⭐ 50 · Ruby · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
 
 **团队级 AI 编码 agent 编排控制台：看板触发容器化工作流**
 

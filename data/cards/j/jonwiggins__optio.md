@@ -1,6 +1,6 @@
 # jonwiggins/optio
 
-⭐ 1,147 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
+⭐ 1,149 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
 
 **自托管的编码 agent 编排层：在 Kubernetes 上统一运行 AI agent 工作流**
 

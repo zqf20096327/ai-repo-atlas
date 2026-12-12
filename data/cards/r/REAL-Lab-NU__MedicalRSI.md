@@ -1,6 +1,6 @@
 # REAL-Lab-NU/MedicalRSI
 
-⭐ 17 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/REAL-Lab-NU/MedicalRSI) · [官网](https://real-lab-nu.github.io/MedicalRSI/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/REAL-Lab-NU/MedicalRSI) · [官网](https://real-lab-nu.github.io/MedicalRSI/) · 组织维护
 
 **给科研人员的医疗递归自我改进 Agent 训练框架**
 

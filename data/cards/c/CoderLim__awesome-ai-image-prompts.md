@@ -1,6 +1,6 @@
 # CoderLim/awesome-ai-image-prompts
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/CoderLim/awesome-ai-image-prompts) · [官网](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CoderLim/awesome-ai-image-prompts) · [官网](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts) · 个人维护 · 中文 README
 
 **AI 图像提示词精选清单：1728 条含示例图的分类目录**
 

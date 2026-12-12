@@ -1,6 +1,6 @@
 # flyingriverhorse/Koloni
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/flyingriverhorse/Koloni) · [官网](https://koloni.skyulf.com) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/flyingriverhorse/Koloni) · [官网](https://koloni.skyulf.com) · 个人维护
 
 **让多个 AI 编码 CLI 以团队协作的本地工作台**
 

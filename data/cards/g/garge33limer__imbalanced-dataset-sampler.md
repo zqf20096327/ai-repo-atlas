@@ -1,6 +1,6 @@
 # garge33limer/imbalanced-dataset-sampler
 
-⭐ 36 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/garge33limer/imbalanced-dataset-sampler) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/garge33limer/imbalanced-dataset-sampler) · 个人维护
 
 **PyTorch 训练采样器：重采样缓解类别不平衡**
 

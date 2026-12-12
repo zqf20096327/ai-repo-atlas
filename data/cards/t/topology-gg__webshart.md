@@ -1,6 +1,6 @@
 # topology-gg/webshart
 
-⭐ 10 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/topology-gg/webshart) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 webdataset tar 分片的快速读取器与数据加载器**
 
@@ -11,7 +11,7 @@ Rust 核心加 Python 绑定的 webdataset tar 分片读取库：通过为每个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

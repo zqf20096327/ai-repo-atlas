@@ -1,6 +1,6 @@
 # AIPythoner/pymidscene
 
-⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AIPythoner/pymidscene) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AIPythoner/pymidscene) · 个人维护 · 中文 README
 
 **AI 驱动的自然语言 UI 自动化 Python SDK，用中文描述即可操作浏览器与手机**
 

@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 207 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 208 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
 **本地 LLM 推理引擎：单张 RTX 跑 Qwen/Gemma 模型并供工具接入**
 

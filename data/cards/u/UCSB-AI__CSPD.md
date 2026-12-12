@@ -1,6 +1,6 @@
 # UCSB-AI/CSPD
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/UCSB-AI/CSPD) · [官网](https://arxiv.org/abs/2611.27376) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/UCSB-AI/CSPD) · [官网](https://arxiv.org/abs/2611.27376) · 组织维护
 
 **给 RL 研究者：把各领域 RL 专家蒸馏为可拼接的软提示**
 

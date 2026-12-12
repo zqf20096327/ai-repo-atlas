@@ -1,6 +1,6 @@
 # XuexGao/free-llm-router
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
 
 **把 15 家供应商账号池聚合成一个 OpenAI/Anthropic 兼容 API 的网关**
 

@@ -1,6 +1,6 @@
 # geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide
 
-⭐ 16 · 推送 2026-12-10 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 40 · 推送 2026-12-10 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向科研与设计团队的云 GPU 预算管理指南（CoreGold 虚拟卡）**
 

@@ -1,6 +1,6 @@
 # nagi-studio/nagi-bench
 
-⭐ 86 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
+⭐ 86 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
 **面向社区的一次性生成 LLM 测评案例集：同提示词并排对比不同 Agent 产出**
 

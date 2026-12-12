@@ -1,6 +1,6 @@
 # openclaw/Tachikoma
 
-⭐ 302 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/openclaw/Tachikoma) · [官网](http://tachikoma.build) · 组织维护
+⭐ 302 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/openclaw/Tachikoma) · [官网](http://tachikoma.build) · 组织维护
 
 **Swift 开发者的多 AI 提供商统一 SDK**
 

@@ -1,6 +1,6 @@
 # brainsaysno/mocko
 
-⭐ 24 · TypeScript · 推送 2026-01-27 · [GitHub](https://github.com/brainsaysno/mocko) · [官网](https://mocko.nrusso.dev) · 个人维护
+⭐ 24 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/brainsaysno/mocko) · 个人维护
 
 **面向开发者的 mock 数据生成与一键表单填充工具**
 

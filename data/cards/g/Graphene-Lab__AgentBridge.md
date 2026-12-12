@@ -1,6 +1,6 @@
 # Graphene-Lab/AgentBridge
 
-⭐ 24 · C# · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
+⭐ 24 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
 
 **自托管 AI 办公助理服务器：终端 TUI + OpenAI 协议 API**
 

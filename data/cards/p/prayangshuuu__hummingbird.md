@@ -1,6 +1,6 @@
 # prayangshuuu/hummingbird
 
-⭐ 70 · C · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
+⭐ 70 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
 
 **零依赖 C17 LLM 推理运行时：统一 SSD/RAM/VRAM 跑超大 MoE 模型**
 

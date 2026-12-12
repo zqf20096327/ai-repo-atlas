@@ -1,6 +1,6 @@
 # pasrom/meeting-transcriber
 
-⭐ 290 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
+⭐ 290 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
 **macOS 本地会议转写器：自动录制 Teams/Zoom/Webex 并离线生成纪要**
 

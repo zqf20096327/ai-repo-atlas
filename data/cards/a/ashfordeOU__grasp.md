@@ -1,6 +1,6 @@
 # ashfordeOU/grasp
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/ashfordeOU/grasp) · [官网](https://ashfordeou.github.io/grasp) · 个人维护
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/ashfordeOU/grasp) · [官网](https://ashfordeou.github.io/grasp) · 个人维护
 
 **给开发者的代码架构可视化与 150 工具 MCP 服务器**
 

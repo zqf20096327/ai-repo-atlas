@@ -1,6 +1,6 @@
 # liu673/Awesome-LLM4Security
 
-⭐ 361 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/liu673/Awesome-LLM4Security) · 个人维护 · 中文 README
+⭐ 362 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/liu673/Awesome-LLM4Security) · 个人维护 · 中文 README
 
 **网络安全 LLM 资源精选清单：项目、论文、数据与产品汇总**
 

@@ -1,16 +1,16 @@
 # 1Panel-dev/MaxKB
 
-⭐ 23,300 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1Panel-dev/MaxKB) · [官网](https://maxkb.cn) · 组织维护 · 中文 README
+⭐ 23,301 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1Panel-dev/MaxKB) · [官网](https://maxkb.cn) · 组织维护 · 中文 README
 
-**给企业搭建智能体的开源平台：RAG+工作流+MCP 工具调用**
+**企业级智能体搭建平台：RAG 知识库+工作流编排**
 
-MaxKB（Max Knowledge Brain）是一个构建企业级智能体的开源平台，集成 RAG 管道（文档上传/在线文档抓取、自动分块、向量化）、工作流引擎、函数库与 MCP 工具调用能力，支持文本/图像/音频/视频多模态输入输出，可零编码接入第三方业务系统。技术栈为 Vue.js + Django + LangChain + PostgreSQL/pgvector，采用 GPL v3 协议，通过 Docker 容器一键启动，适用智能客服、企业内部知识库、学术研究与教育等场景。
+MaxKB 是一个用于搭建企业级智能体的开源平台，集成 RAG 流水线，将企业文档、图片、表格解析、分块并向量化为可查询的私有知识资产；以 Workflow 节点与 Agent 编排为核心，把重复人工步骤转为可执行的 AI 工作流；通过标准化 MCP 接口对外暴露智能体与知识能力；支持零改动嵌入第三方业务系统提供智能问答。典型场景包括智能客服、企业内部知识库、学术研究与教育。技术栈为 Vue.js、Python/Django、LangChain、PostgreSQL+pgvector，提供 Docker 一键启动及离线安装文档。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,27 +27,26 @@ MaxKB（Max Knowledge Brain）是一个构建企业级智能体的开源平台�
 
 ## 能力要点
 
-- RAG 管道：文档上传/自动抓取、自动分块与向量化
-- Agentic 工作流引擎、函数库与 MCP 工具调用
-- 多模型接入：私有模型与公开模型均支持
-- 原生支持文本、图像、音频、视频多模态
+- RAG 流水线自动完成文档解析、分块与向量化
+- Workflow 节点与 Agent 编排执行业务自动化
+- 标准化 MCP 接口接入 AI 办公生态
+- 零代码嵌入第三方业务系统的智能问答
 
 ## 适用场景
 
-- 搭建企业智能客服系统
-- 建设公司内部知识库问答
-- 学术研究和教育场景的问答应用
-- 为零代码接入现有业务系统添加问答能力
+- 搭建企业内部知识库问答机器人
+- 构建智能客服系统
+- 把知识问答能力嵌入现有业务系统
 
 ## 场景标签
 
-`RAG` `聊天机器人` `文档问答` `工作流自动化` · 领域:效率与自动化
+`RAG` `Agent 框架` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L2:  Open-source platform for building enterprise-grade agents
 > L14: MaxKB = Max Knowledge Brain, it is an open-source platform for building enterprise-grade agents. MaxKB integrates R
-> L19: - **Model-Agnostic**: Supports various large models, including private models (such as DeepSeek, Llama, Qwen, etc.)
-> L27: docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb
+> L55: - LLM Framework：LangChain
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `bebb67ed7097` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `23b4a23d3c37` · [字段定义](../../DATASET.md)*

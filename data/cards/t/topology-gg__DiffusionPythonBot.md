@@ -1,6 +1,6 @@
 # topology-gg/DiffusionPythonBot
 
-⭐ 21 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/topology-gg/DiffusionPythonBot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Stable Diffusion 生图的 Discord 机器人**
 
@@ -11,7 +11,7 @@ Python 实现的 Discord 机器人，通过 PyTorch 在本地硬件上运行 Sta
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

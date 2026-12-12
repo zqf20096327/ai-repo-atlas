@@ -1,6 +1,6 @@
 # nanafy/memhole
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
 **为多个编码 agent 提供本地共享聊天记忆的检索层**
 

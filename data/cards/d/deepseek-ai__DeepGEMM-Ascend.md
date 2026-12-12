@@ -1,6 +1,6 @@
 # deepseek-ai/DeepGEMM-Ascend
 
-⭐ 683 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deepseek-ai/DeepGEMM-Ascend) · 组织维护 · 中文 README
+⭐ 686 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deepseek-ai/DeepGEMM-Ascend) · 组织维护 · 中文 README
 
 **昇腾 NPU 上的 GEMM 矩阵乘 kernel 库，兼容 DeepGEMM API**
 

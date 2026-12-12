@@ -1,10 +1,10 @@
 # diodiogod/TTS-Audio-Suite
 
-⭐ 1,298 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
+⭐ 1,298 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
-**ComfyUI 多引擎本地 TTS/语音转换节点套件，含 SRT 字幕工作流**
+**ComfyUI 多引擎本地 TTS/语音转换/字幕合成节点套件**
 
-为 ComfyUI 提供统一节点的多引擎扩展，源自 ChatterBox Voice 项目：集成 21 个引擎（F5-TTS、ChatterBox、Higgs Audio 2/v3、IndexTTS-2、CosyVoice3、Qwen3-TTS、DramaBox、RVC 等），覆盖文本转语音、语音转换、ASR 转写、音效生成、音频后处理与 RVC 模型训练。SRT 字幕是核心场景：可转写生成 SRT、从编辑后文稿重建字幕、按字幕时间轴生成语音并提供分段缓存。采用运行时隔离架构，主环境运行 Transformers 5，脆弱旧引擎使用隔离运行时；可选接入 Audio.cpp 引擎扩展本地模型目录。
+面向 ComfyUI 的通用多引擎 TTS 扩展，由 ChatterBox Voice 项目演化而来，统一接入 21 个本地引擎（F5-TTS、ChatterBox、Higgs Audio、IndexTTS、CosyVoice3、Qwen3-TTS、MOSS-TTS 等），提供文本转语音、语音转换、ASR 转写、SRT 字幕对齐生成、RVC 模型训练与音频后处理节点；可选 Audio.cpp 引擎接入 GGUF 本地模型目录。架构采用 Transformers 5 主环境加隔离运行时以容纳旧栈引擎；部分引擎有显存与语言范围限制。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 21 个引擎统一接入：TTS、语音转换、ASR、音效生成
-- SRT 字幕工作流：转写、重建、时间轴对齐与分段级缓存
-- 集成 RVC 训练工作流与统一模型训练节点
-- 运行时隔离架构：主环境 Transformers 5，旧引擎隔离运行时
+- 统一节点接入 21 个本地 TTS/ASR/VC 引擎
+- SRT 字幕工作流：转写生成 SRT、按编辑稿重建、智能分段时间与缓存
+- 集成 RVC 训练工作流与 Voice Designer 声音设计
+- Transformers 5 主环境 + 隔离运行时容纳脆弱引擎
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成多语言语音和配音
-- 按 SRT 字幕时间轴批量生成配音并只重生成修改的分段
-- 训练 RVC 语音转换模型
-- 从音频转写生成带词级时间戳的 SRT 字幕
+- 在 ComfyUI 工作流中用本地模型批量生成多语言语音
+- 为视频生成与字幕时间轴同步的配音 SRT
+- 用参考音频做声音克隆与语音转换
+- 训练自己的 RVC 声音转换模型
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `模型训练` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L11: *Universal multi-engine TTS extension for ComfyUI - evolved from the original ChatterBox Voice project.*
 > L15: A comprehensive ComfyUI extension providing unified Text-to-Speech, Voice Conversion, Audio Editing, and integrated
-> L17: Subtitle workflows are still a core focus: the suite can transcribe to SRT, rebuild subtitles from edited transcrip
+> L108: - 🎤 **Multi-Engine TTS**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2ecbdeba37fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `be33f090fd0e` · [字段定义](../../DATASET.md)*

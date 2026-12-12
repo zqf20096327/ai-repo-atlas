@@ -1,6 +1,6 @@
 # Speicherstadt/abgeholt
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
 
 **自托管的账单抓取工具：从在线门户取回发票并转发**
 

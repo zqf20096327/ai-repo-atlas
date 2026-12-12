@@ -1,6 +1,6 @@
 # kraina-ai/srai
 
-⭐ 393 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kraina-ai/srai) · [官网](https://kraina-ai.github.io/srai/) · 组织维护
+⭐ 394 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kraina-ai/srai) · [官网](https://kraina-ai.github.io/srai/) · 组织维护
 
 **给地理空间机器学习研究者提供区域化与空间嵌入的 Python 工具库**
 

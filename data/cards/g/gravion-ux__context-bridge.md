@@ -1,6 +1,6 @@
 # gravion-ux/context-bridge
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gravion-ux/context-bridge) · [官网](https://gravion-ux.github.io/portfolio/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 辅助编码会话生成含密钥脱敏的 Markdown 交接文档**
 
@@ -11,7 +11,7 @@ VS Code 扩展，用于在聊天结束、换模型或换 agent 时把工作上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

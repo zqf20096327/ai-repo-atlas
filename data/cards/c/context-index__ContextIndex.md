@@ -1,6 +1,6 @@
 # context-index/ContextIndex
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/context-index/ContextIndex) · [官网](https://contextindex.ch) · 组织维护
+⭐ 3 · C# · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/context-index/ContextIndex) · [官网](https://contextindex.ch) · 组织维护
 
 **面向开发者与 AI 编程代理的离线代码知识引擎**
 

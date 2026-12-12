@@ -1,6 +1,6 @@
 # modelscope/leapflow
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/modelscope/leapflow) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/leapflow) · 组织维护 · 中文 README
 
 **信号驱动的自进化 agent 框架，开发者接入 LLM 与硬件**
 

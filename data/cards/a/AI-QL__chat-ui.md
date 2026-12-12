@@ -1,6 +1,6 @@
 # AI-QL/chat-ui
 
-⭐ 99 · HTML · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/AI-QL/chat-ui) · [官网](https://chat.aiql.com) · 组织维护
+⭐ 100 · HTML · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/AI-QL/chat-ui) · [官网](https://chat.aiql.com) · 组织维护
 
 **单 HTML 文件的多模态聊天机器人前端界面**
 

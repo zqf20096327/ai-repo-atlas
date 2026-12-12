@@ -1,6 +1,6 @@
 # pyxelr/recommendations-for-engineers
 
-⭐ 165 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
+⭐ 165 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
 
 **面向工程师的学习资源推荐清单：博客、书籍、课程与工具**
 

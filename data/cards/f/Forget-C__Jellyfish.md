@@ -1,6 +1,6 @@
 # Forget-C/Jellyfish
 
-⭐ 7,637 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Forget-C/Jellyfish) · [官网](https://www.jellyfishai.cc/) · 个人维护 · 中文 README
+⭐ 7,646 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Forget-C/Jellyfish) · [官网](https://www.jellyfishai.cc/) · 个人维护 · 中文 README
 
 **面向短剧创作者的剧本拆解与分镜视频生成工作台**
 

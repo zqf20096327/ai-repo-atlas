@@ -1,6 +1,6 @@
 # DGouron/review-flow
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DGouron/review-flow) · [官网](https://dgouron.github.io/review-flow) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DGouron/review-flow) · [官网](https://dgouron.github.io/review-flow) · 个人维护
 
 **AI 代码审查服务：自动审查 GitLab MR 与 GitHub PR 并给出裁决**
 

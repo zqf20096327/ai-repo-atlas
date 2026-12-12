@@ -1,6 +1,6 @@
 # wearepal/EthicML
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/wearepal/EthicML) · [官网](https://wearepal.ai/EthicML/) · 组织维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/wearepal/EthicML) · [官网](https://wearepal.ai/EthicML/) · 组织维护
 
 **算法公平性评估与研究工具库**
 

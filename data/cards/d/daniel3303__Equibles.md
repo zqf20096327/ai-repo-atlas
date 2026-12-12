@@ -1,6 +1,6 @@
 # daniel3303/Equibles
 
-⭐ 258 · C# · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/daniel3303/Equibles) · [官网](https://equibles.com) · 个人维护
+⭐ 258 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/daniel3303/Equibles) · [官网](https://equibles.com) · 个人维护
 
 **自托管金融数据 MCP 服务器：供 AI 代理查询 SEC/市场数据**
 

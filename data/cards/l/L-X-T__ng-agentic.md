@@ -1,6 +1,6 @@
 # L-X-T/ng-agentic
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://agentic-software.io/agentic) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://agentic-software.io/agentic) · 个人维护
 
 **为 Angular 开发者提供 AI 编码就绪的工作区脚手架**
 

@@ -1,6 +1,6 @@
 # mingdui/AI-Product-Skills
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/mingdui/AI-Product-Skills) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/mingdui/AI-Product-Skills) · 个人维护 · 中文 README
 
 **面向产品经理的 11 个 agent skill：需求→PRD→可交互原型**
 

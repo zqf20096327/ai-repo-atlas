@@ -1,6 +1,6 @@
 # Avafly/PaddleOCR-ncnn-CPP
 
-⭐ 111 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Avafly/PaddleOCR-ncnn-CPP) · 个人维护
+⭐ 112 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Avafly/PaddleOCR-ncnn-CPP) · 个人维护
 
 **PP-OCRv3/4/5/6 的 C++ ncnn 推理实现，供本地部署文字识别**
 

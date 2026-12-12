@@ -1,6 +1,6 @@
 # GeneploreAI/gibberifier
 
-⭐ 124 · HTML · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/GeneploreAI/gibberifier) · [官网](https://gibberifier.com) · 个人维护
+⭐ 124 · HTML · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/GeneploreAI/gibberifier) · [官网](https://gibberifier.com) · 个人维护
 
 **用零宽 Unicode 字符使文本干扰 LLM 处理的工具**
 

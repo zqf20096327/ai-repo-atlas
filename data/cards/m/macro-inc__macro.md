@@ -1,6 +1,6 @@
 # macro-inc/macro
 
-⭐ 6,952 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/macro-inc/macro) · [官网](https://macro.com) · 组织维护
+⭐ 6,970 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/macro-inc/macro) · [官网](https://macro.com) · 组织维护
 
 **团队一体化工作区：邮件/聊天/文档/任务/Agent/CRM 统一共享记忆**
 

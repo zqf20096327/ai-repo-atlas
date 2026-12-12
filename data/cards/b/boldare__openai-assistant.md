@@ -1,6 +1,6 @@
 # boldare/openai-assistant
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/boldare/openai-assistant) · [官网](https://askdare.vercel.app) · 组织维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boldare/openai-assistant) · [官网](https://askdare.vercel.app) · 组织维护
 
 **基于 NestJS 与 OpenAI Assistants API 的聊天机器人库（已弃用）**
 

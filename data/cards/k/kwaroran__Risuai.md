@@ -1,6 +1,6 @@
 # kwaroran/Risuai
 
-⭐ 1,906 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/kwaroran/Risuai) · [官网](https://risuai.net) · 个人维护
+⭐ 1,907 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/kwaroran/Risuai) · [官网](https://risuai.net) · 个人维护
 
 **面向用户的跨平台 LLM 角色扮演聊天应用**
 

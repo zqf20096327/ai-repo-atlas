@@ -1,6 +1,6 @@
 # guithepc/resume-optimizer-star-ats
 
-⭐ 26 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/resume-optimizer-star-ats) · 个人维护
+⭐ 27 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/resume-optimizer-star-ats) · 个人维护
 
 **改写简历要点的 Claude 技能：STAR/XYZ 框架加 ATS 关键词审计**
 

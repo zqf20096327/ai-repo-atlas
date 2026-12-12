@@ -1,6 +1,6 @@
 # fluxmailai/fluxmail
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fluxmailai/fluxmail) · [官网](https://fluxmail.ai) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/fluxmailai/fluxmail) · [官网](https://fluxmail.ai) · 组织维护
 
 **自托管邮件 MCP 服务器：让 AI agent 收发管理邮件**
 

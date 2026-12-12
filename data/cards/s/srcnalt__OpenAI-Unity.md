@@ -1,6 +1,6 @@
 # srcnalt/OpenAI-Unity
 
-⭐ 843 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/srcnalt/OpenAI-Unity) · [官网](https://neocortex.link) · 个人维护
+⭐ 844 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/srcnalt/OpenAI-Unity) · [官网](https://neocortex.link) · 个人维护
 
 **在 Unity 游戏引擎中直接调用 OpenAI API 的非官方包**
 

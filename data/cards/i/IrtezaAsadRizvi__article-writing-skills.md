@@ -1,6 +1,6 @@
 # IrtezaAsadRizvi/article-writing-skills
 
-⭐ 27 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IrtezaAsadRizvi/article-writing-skills) · 个人维护
+⭐ 28 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IrtezaAsadRizvi/article-writing-skills) · 个人维护
 
 **以知名工程师思维为范式的写作提示词/技能合集**
 

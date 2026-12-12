@@ -1,6 +1,6 @@
 # AliceLJY/recallnest
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AliceLJY/recallnest) · [官网](https://aliceljy.github.io/recallnest/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AliceLJY/recallnest) · [官网](https://aliceljy.github.io/recallnest/) · 个人维护 · 中文 README
 
 **给各类 AI 客户端共享的本地长期记忆层**
 

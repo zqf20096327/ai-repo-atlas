@@ -1,6 +1,6 @@
 # apify/actor-rag-web-browser
 
-⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/apify/actor-rag-web-browser) · [官网](https://apify.com/apify/rag-web-browser) · 组织维护
+⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/apify/actor-rag-web-browser) · [官网](https://apify.com/apify/rag-web-browser) · 组织维护
 
 **为 RAG 管道抓取网页并提供清洗后 Markdown 内容的 Apify Actor**
 

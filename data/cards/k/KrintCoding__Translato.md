@@ -1,6 +1,6 @@
 # KrintCoding/Translato
 
-⭐ 23 · C# · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/KrintCoding/Translato) · 个人维护
+⭐ 23 · C# · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/KrintCoding/Translato) · 个人维护
 
 **屏幕文字就地翻译覆盖工具，面向游戏与视频字幕用户**
 

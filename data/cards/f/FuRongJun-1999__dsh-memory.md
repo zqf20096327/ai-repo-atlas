@@ -1,6 +1,6 @@
 # FuRongJun-1999/dsh-memory
 
-⭐ 791 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/main/docs/灵枢使用教程.md) · 个人维护 · 中文 README
+⭐ 793 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/main/docs/灵枢使用教程.md) · 个人维护 · 中文 README
 
 **为 AI Agent 提供可追溯本地长期记忆的 MCP 插件**
 

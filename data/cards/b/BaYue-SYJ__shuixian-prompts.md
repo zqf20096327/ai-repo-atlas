@@ -1,6 +1,6 @@
 # BaYue-SYJ/shuixian-prompts
 
-⭐ 652 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/BaYue-SYJ/shuixian-prompts) · [官网](https://prompt.qqsrc.com/) · 个人维护 · 中文 README
+⭐ 655 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/BaYue-SYJ/shuixian-prompts) · [官网](https://prompt.qqsrc.com/) · 个人维护 · 中文 README
 
 **中文 AI 绘画提示词库：检索/分类/一键复制 5,736 条**
 

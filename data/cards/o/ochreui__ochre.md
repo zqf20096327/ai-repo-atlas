@@ -1,6 +1,6 @@
 # ochreui/ochre
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ochreui/ochre) · [官网](https://ochreui.dev) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ochreui/ochre) · [官网](https://ochreui.dev) · 组织维护
 
 **面向 AI 产品的 Angular 组件库：单文件复制、零依赖**
 

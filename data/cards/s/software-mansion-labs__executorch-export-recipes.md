@@ -1,6 +1,6 @@
 # software-mansion-labs/executorch-export-recipes
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/software-mansion-labs/executorch-export-recipes) · [官网](https://executorch.swmansion.com) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/software-mansion-labs/executorch-export-recipes) · [官网](https://executorch.swmansion.com) · 组织维护
 
 **为开发者提供面向 ExecuTorch 的模型导出、验证与优化的配方集**
 

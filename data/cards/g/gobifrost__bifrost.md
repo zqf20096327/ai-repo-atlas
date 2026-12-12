@@ -1,6 +1,6 @@
 # gobifrost/bifrost
 
-⭐ 77 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/gobifrost/bifrost) · [官网](https://gobifrost.com) · 个人维护
+⭐ 77 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/gobifrost/bifrost) · [官网](https://gobifrost.com) · 个人维护
 
 **面向 MSP 的开源多租户自动化集成平台**
 

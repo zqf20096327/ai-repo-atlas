@@ -1,6 +1,6 @@
 # jiseokson/PageBrain
 
-⭐ 15 · Python · 推送 2026-07-19 · [GitHub](https://github.com/jiseokson/PageBrain) · [官网](https://www.youtube.com/watch?v=OtP-kwvESks&t=379s) · 个人维护
+⭐ 15 · Python · 推送 2026-12-12 · [GitHub](https://github.com/jiseokson/PageBrain) · [官网](https://www.youtube.com/watch?v=OtP-kwvESks&t=379s) · 个人维护
 
 **单 GPU 上轻量 LLM 推理服务系统，自研 PagedAttention 与分页 KV 缓存**
 

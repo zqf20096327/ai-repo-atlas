@@ -1,6 +1,6 @@
 # zerolovesea/Brevia
 
-⭐ 97 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
+⭐ 98 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
 
 **本地优先的 AI 会议助手：手机录音，电脑转写生成纪要**
 

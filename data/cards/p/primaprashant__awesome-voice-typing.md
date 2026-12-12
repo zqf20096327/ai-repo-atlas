@@ -1,6 +1,6 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 225 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
+⭐ 226 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
 **开源语音输入/听写工具的跨平台策展清单**
 

@@ -1,6 +1,6 @@
 # tigu77/tiguclaw
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tigu77/tiguclaw) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tigu77/tiguclaw) · 个人维护
 
 **自托管常驻个人 AI 助手：一个入口按目标自动组建 agent 组织**
 

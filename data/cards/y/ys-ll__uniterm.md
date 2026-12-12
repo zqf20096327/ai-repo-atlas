@@ -1,10 +1,10 @@
 # ys-ll/uniterm
 
-⭐ 1,405 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
+⭐ 1,408 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
-**内置 AI Agent 的多协议终端，覆盖 SSH/SFTP/RDP/K8s 等**
+**内置 AI Agent 的跨平台一体化终端，支持 30+ 协议**
 
-基于 Wails v3（Go 后端 + Vue 3 前端）的跨平台终端工具，提供远程/本地/串口终端、双栏文件传输、远程桌面、30+ 数据库客户端和容器管理，并带服务器实时监控。AI 部分：侧边栏 Agent 可多轮规划并直接在当前终端标签执行 shell 命令，支持 Anthropic/OpenAI 兼容 API 自行配置接入；内置 MCP Server 允许外部 AI 工具通过已保存连接执行命令（凭据不出应用）；支持技能工作流与 AI 智能补全。提供 Windows/macOS/Linux/Android/Docker 多端安装，无代码签名证书可能导致杀软误报。
+基于 Wails v3（Go 后端 + Vue 3 前端）的桌面终端应用，覆盖远程终端（SSH/Telnet/Mosh/串口）、文件传输（SFTP/SCP/SMB/WebDAV/S3 等）、远程桌面（RDP/VNC/SPICE）、30+ 数据库客户端和容器管理（Kubernetes/Docker/Podman/nerdctl）。AI 部分：可在终端中自主规划并多轮执行 shell 命令的 Agent，支持 Anthropic/OpenAI 兼容 API，内置 MCP Server 供外部 agent 调用，并提供 AI 补全与技能工作流。提供 Windows/macOS/Linux/Android 安装包、包管理器及 Docker 多租户部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自主多轮执行 shell 命令的终端内 AI Agent，四种人工监督级别
-- 内置 MCP Server，外部 AI 工具可在已保存连接上执行命令与传文件
-- 30+ 数据库客户端支持 AI 自然语言查询
-- 覆盖 SSH/SFTP/RDP/VNC/Kubernetes/Docker 等 30+ 协议
+- AI Agent 在终端内自主规划、执行并迭代多轮 shell 命令，提供四种执行确认模式
+- 内置 MCP Server，外部 AI agent（Claude Code、Codex、Gemini CLI 等）可通过它执行命令与传输文件
+- 30+ 数据库客户端支持 AI 自然语言查询，覆盖 MySQL/PostgreSQL/Oracle/达梦/人大金仓等
+- 五种模式的加密云同步（Git/WebDAV/SFTP/S3/SMB）与 11 语言界面
 
 ## 适用场景
 
-- 用一站式终端管理服务器 SSH/SFTP 与远程桌面连接
-- 让 AI Agent 在终端里多轮执行运维命令并观察结果
-- 用 AI 自然语言查询 MySQL/Redis/Elasticsearch 等数据
-- 通过浏览器多租户 Docker 部署给团队提供隔离终端工作区
+- 用 SSH/SFTP/RDP/VNC 集中管理服务器、NAS 与虚拟机
+- 在终端里让 AI Agent 代为执行多步骤命令任务
+- 一站式浏览 Kubernetes 集群与 Docker/Podman 容器
+- 通过 AI 自然语言查询和编辑数据库数据
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发运维工具/终端
 
 ## 证据(README 行号)
 
 > L3:  The All-in-One Terminal with a Built-in AI Agent SSH, SFTP, RDP, VNC, serial, databases, Kubernetes — 30+ protocols
-> L42: - **Autonomous AI Agent** — The AI Agent can plan, execute, observe results, and iterate across multiple rounds of 
-> L29: Remote terminal, local & serial terminal, file transfer, remote desktop, database, containers, and server monitor —
+> L40: Autonomous AI Agent that independently plans and executes multi-turn shell commands directly in your terminal.
+> L223: This is a personal hobby project maintained in the author's spare time, with no commercialization or sponsorship p
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `496a084b6284` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e35dc2acf3b4` · [字段定义](../../DATASET.md)*

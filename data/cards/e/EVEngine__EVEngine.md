@@ -1,6 +1,6 @@
 # EVEngine/EVEngine
 
-⭐ 67 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/EVEngine/EVEngine) · [官网](https://evengine.github.io/) · 组织维护 · 中文 README
+⭐ 67 · C++ · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/EVEngine/EVEngine) · [官网](https://evengine.github.io/) · 组织维护 · 中文 README
 
 **AI 可驱动的开源 2D/3D 游戏引擎，供个人开发者快速迭代**
 

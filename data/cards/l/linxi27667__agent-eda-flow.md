@@ -1,6 +1,6 @@
 # linxi27667/agent-eda-flow
 
-⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
 
 **面向嘉立创 EDA 用户的 AI Agent PCB 设计引擎**
 

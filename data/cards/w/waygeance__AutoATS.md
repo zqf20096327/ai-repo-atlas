@@ -1,6 +1,6 @@
 # waygeance/AutoATS
 
-⭐ 59 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/waygeance/AutoATS) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/waygeance/AutoATS) · 个人维护
 
 **为求职者按职位描述定制 ATS 友好简历的本地 AI 工具**
 

@@ -1,6 +1,6 @@
 # mohitsoni48/TurboLLM
 
-⭐ 300 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
+⭐ 300 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
 
 **本地 LLM 推理工作区：在自有 GPU 上运行模型并接入编码 Agent**
 

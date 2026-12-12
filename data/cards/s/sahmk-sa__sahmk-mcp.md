@@ -1,6 +1,6 @@
 # sahmk-sa/sahmk-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
 
 **让 AI agent 查询沙特股市数据的 MCP 服务器**
 

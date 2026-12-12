@@ -1,6 +1,6 @@
 # mattn/go-tflite
 
-⭐ 322 · Jupyter Notebook · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mattn/go-tflite) · 个人维护
+⭐ 321 · Jupyter Notebook · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mattn/go-tflite) · 个人维护
 
 **TensorFlow Lite 的 Go 语言绑定库，供 Go 加载运行 tflite 模型**
 

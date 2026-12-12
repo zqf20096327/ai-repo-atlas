@@ -1,6 +1,6 @@
 # a-r-j/CPDB
 
-⭐ 36 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
 
 **供科研开发者把 PDB 蛋白结构文件解析为 DataFrame 的 Cython 库**
 

@@ -1,10 +1,10 @@
 # huggingface/Repo2RLEnv
 
-⭐ 867 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
+⭐ 870 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
 
-**把代码仓库转成可训练可评测的 RL 环境任务**
+**把代码仓库转成可训练评测的 RL 环境任务**
 
-Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式任务，每个任务包含 instruction、起始环境、verifier 与参考解；生成后经审查与校验器探测，任务带 unverified/verified/needs_repair/blocked 标签。内置 pr_diff、pr_runtime、Tasksmith 等多条流水线及 16 种研究配方。代码执行依赖本地 Docker 或 Modal/Daytona 工作节点，PR-diff 评分需模型裁判与 API key。以 PyPI 包发布，任务数据集可发布到 Hugging Face Hub。
+Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式任务，每个任务含指令、起始环境、验证器与参考解；生成后经检查与审查流程，任务带 unverified/verified/needs_repair/blocked 标签。提供 pr_diff、pr_runtime、Tasksmith 及多项研究配方等 pipeline，可发布数据集到 Hugging Face Hub。需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker 与模型裁判 API key，PR-diff 评分依赖模型裁判，缺席则判为未评分。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式�
 
 ## 能力要点
 
-- 从 PR/轨迹/种子生成含 instruction、环境、verifier 与参考解的 Harbor 任务
-- Tasksmith 用 LangGraph 驱动 agent 自动设计任务与校验器
-- 内置 SWE-smith、R2E-Gym 等 16 种研究配方流水线
-- 任务带统一质量标签，配套 FineEnvs 数据集集合
+- 多类 pipeline：pr_diff/pr_runtime/code_instruct/trajectory_to_env 等
+- Tasksmith 用 agent 自动调研 PR 并构建任务与验证器
+- 任务统一标签体系（unverified/verified/needs_repair/blocked）
+- 内置 SWE-smith、R2E-Gym 等多项研究配方的实现
 
 ## 适用场景
 
-- 为 coding agent 构建可训练的 RL 训练环境
-- 从合并的 PR 或 agent 轨迹批量生成评测任务
+- 为编码 agent 构建可验证的强化学习训练任务
+- 把已合并的 PR 或 agent 轨迹转换成评测环境
 - 在 Hugging Face Hub 上发布和分享任务数据集
 
 ## 场景标签
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `0bfdc5fbb4c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4cca81380b96` · [字段定义](../../DATASET.md)*

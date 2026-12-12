@@ -1,6 +1,6 @@
 # gergchen/astock-market-engine
 
-⭐ 24 · Python · MIT · 推送 2026-05-31 · [GitHub](https://github.com/gergchen/astock-market-engine) · [官网](https://github.com/gergchen/astock-market-engine) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-05-31 · [GitHub](https://github.com/gergchen/astock-market-engine) · [官网](https://github.com/gergchen/astock-market-engine) · 个人维护 · 中文 README
 
 **面向个人用户的 A 股市场分析 AI 助手（非自动交易）**
 

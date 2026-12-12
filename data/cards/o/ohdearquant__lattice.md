@@ -1,6 +1,6 @@
 # ohdearquant/lattice
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
 **面向 Apple Silicon 的纯 Rust 本地 Transformer 推理引擎与 macOS 应用**
 

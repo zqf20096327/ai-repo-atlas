@@ -1,6 +1,6 @@
 # pyRiemann/pyRiemann
 
-⭐ 788 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/pyRiemann/pyRiemann) · [官网](https://pyriemann.readthedocs.io) · 组织维护
+⭐ 786 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/pyRiemann/pyRiemann) · [官网](https://pyriemann.readthedocs.io) · 组织维护
 
 **基于黎曼几何处理多元数据的 scikit-learn 风格 Python 机器学习库**
 

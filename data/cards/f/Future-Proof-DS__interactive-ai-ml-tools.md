@@ -1,6 +1,6 @@
 # Future-Proof-DS/interactive-ai-ml-tools
 
-⭐ 307 · 推送 2026-11-02 · [GitHub](https://github.com/Future-Proof-DS/interactive-ai-ml-tools) · [官网](https://futureproofds.com/tools?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=interactive_tools) · 个人维护
+⭐ 308 · 推送 2026-11-02 · [GitHub](https://github.com/Future-Proof-DS/interactive-ai-ml-tools) · [官网](https://futureproofds.com/tools?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=interactive_tools) · 个人维护
 
 **面向数据科学家的交互式 MLOps/ML 系统设计/agentic 分析学习工具集**
 

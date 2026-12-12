@@ -1,6 +1,6 @@
 # dssg/hitchhikers-guide
 
-⭐ 1,053 · Jupyter Notebook · 推送 2026-07-16 · [GitHub](https://github.com/dssg/hitchhikers-guide) · [官网](https://dssg.github.io/hitchhikers-guide/) · 组织维护
+⭐ 1,052 · Jupyter Notebook · 推送 2026-07-16 · [GitHub](https://github.com/dssg/hitchhikers-guide) · [官网](https://dssg.github.io/hitchhikers-guide/) · 组织维护
 
 **面向社会公益的数据科学训练营课程与教程合集**
 

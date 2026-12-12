@@ -1,6 +1,6 @@
 # deepgram/deepgram-js-sdk
 
-⭐ 291 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/deepgram/deepgram-js-sdk) · [官网](https://developers.deepgram.com) · 组织维护
+⭐ 291 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/deepgram/deepgram-js-sdk) · [官网](https://developers.deepgram.com) · 组织维护
 
 **Deepgram 官方 JS/TS SDK：在应用中接入语音识别、TTS 与语音 Agent API**
 

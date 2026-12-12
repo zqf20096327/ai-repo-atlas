@@ -1,6 +1,6 @@
 # arifszn/slide-wright
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arifszn/slide-wright) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/arifszn/slide-wright) · 个人维护
 
 **让编码 agent 从主题生成演示文稿的技能，支持导出 PPT/PDF**
 

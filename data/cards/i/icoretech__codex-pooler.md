@@ -1,6 +1,6 @@
 # icoretech/codex-pooler
 
-⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
+⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
 
 **自托管 Codex 网关：为团队聚合多账号 Codex 访问**
 

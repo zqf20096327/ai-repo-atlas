@@ -1,6 +1,6 @@
 # workagi/jianwei
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/workagi/jianwei) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/workagi/jianwei) · 组织维护 · 中文 README
 
 **自托管信息聚合监控：统一跟踪 X、公众号、搜索与 RSS 更新**
 

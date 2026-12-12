@@ -1,6 +1,6 @@
 # Egv2/awesome-agentos
 
-⭐ 114 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Egv2/awesome-agentos) · 个人维护
+⭐ 115 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Egv2/awesome-agentos) · 个人维护
 
 **构建智能体操作系统与 AI Agent 的开源项目清单**
 

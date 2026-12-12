@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 237 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · 组织维护
+⭐ 237 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · 组织维护
 
 **给 agent 接入浏览器的 Python 工具：页面控件索引驱动、回答逐条引用原文**
 

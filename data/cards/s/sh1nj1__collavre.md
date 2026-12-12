@@ -1,6 +1,6 @@
 # sh1nj1/collavre
 
-⭐ 14 · Ruby · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sh1nj1/collavre) · [官网](https://collavre.com) · 个人维护
+⭐ 14 · Ruby · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sh1nj1/collavre) · [官网](https://collavre.com) · 个人维护
 
 **自托管的文档-任务-讨论- agent 上下文一体化工作区**
 
